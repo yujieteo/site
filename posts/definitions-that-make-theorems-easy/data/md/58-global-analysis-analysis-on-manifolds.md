@@ -1074,6 +1074,26 @@
 - [Antonio Ambrosetti and Paul H. Rabinowitz, Dual variational methods in critical point theory and applications (1973)](https://doi.org/10.1016/0022-1236(73)90051-7)
 - [Richard S. Palais and Stephen Smale, A generalized Morse theory (1964)](https://doi.org/10.1090/S0002-9904-1964-11062-4)
 
+### Evenness and growing spheres give infinitely many critical values
+
+**Remember:** Symmetry turns one mountain pass into infinitely many.
+
+*Makes the theorem clean to state or prove.* MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces), 35J20. arXiv math.AP. Level 3: graduate.
+
+**Definition.** An even C¹ functional I has symmetric mountain pass geometry if I(0) = 0 and I ≥ μ &gt; 0 on some sphere about 0. Also, on each finite-dimensional subspace, I ≤ 0 outside a large ball. Evenness lets levels be indexed by the Krasnoselskii genus, the least k with a continuous odd map from the set into ℝᵏ minus 0.
+
+**Problem.** An even C¹ functional on an infinite-dimensional Banach space with symmetric mountain pass geometry and the Palais–Smale condition has an unbounded sequence of critical values. For example, −Δu = \|u\|ᵖ⁻²u with 2 &lt; p &lt; 2N/(N − 2) on a bounded domain has infinitely many solutions.
+
+**How the definition helps.** The k-th level minimizes max I over symmetric sets of genus at least k built from odd images of balls (our own). A Borsuk–Ulam argument makes each such set meet the sphere where I ≥ μ, so every level is at least μ (our own). Odd deformations make each level critical, and a genus count shows that the levels are unbounded (our own).
+
+**Paper or page:** [Fractional double phase Robin problem involving variable order-exponents without Ambrosetti-Rabinowitz condition](https://arxiv.org/abs/2102.00304). It says: “Then Φ poses an unbounded sequence of critical values characterized by a minimax argument.”
+
+**Sources:**
+
+- [A. Ambrosetti and P. H. Rabinowitz, Dual variational methods in critical point theory and applications, J. Funct. Anal. 14 (1973) 349–381](https://doi.org/10.1016/0022-1236(73)90051-7)
+- [T. Bartsch, Infinitely many solutions of a symmetric Dirichlet problem, Nonlinear Anal. 20 (1993) 1205–1216](https://doi.org/10.1016/0362-546X(93)90151-H)
+- [P. H. Rabinowitz, Minimax Methods in Critical Point Theory with Applications to Differential Equations, CBMS Regional Conference Series in Mathematics 65, AMS (1986)](https://doi.org/10.1090/cbms/065)
+
 ### Fixed directions suffice for criticality
 
 **Remember:** Fixed directions survive every symmetry, and averaging produces a fixed direction.
@@ -1110,6 +1130,24 @@
 **Sources:**
 
 - [Richard S. Palais, Morse theory on Hilbert manifolds (1963)](https://doi.org/10.1016/0040-9383(63)90013-2)
+
+### Linking finds solutions of superlinear problems at every eigenvalue level
+
+**Remember:** A half-cylinder pinned at its boundary must pierce the sphere.
+
+*Makes the theorem clean to state or prove.* MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces), 35J20. arXiv math.AP. Level 3: graduate.
+
+**Definition.** Split X = Y ⊕ Z with Y finite-dimensional, and fix a unit vector z in Z. Let Q be the half-cylinder of points y + tz with y ∈ Y, t ≥ 0 and norm at most R. A small sphere in Z links the boundary of Q: every deformation of Q that fixes its boundary meets the sphere.
+
+**Problem.** Let Ω ⊂ ℝᴺ, N ≥ 3, be bounded, let 2 &lt; p &lt; 2N/(N − 2), and let λ be real. Then −Δu = λu + \|u\|ᵖ⁻²u with zero boundary values has a nonzero solution, even when λ exceeds the first eigenvalue.
+
+**How the definition helps.** For λ in \[λₖ, λₖ₊₁), let Y be spanned by the first k Dirichlet eigenfunctions (our own). The energy is at most 0 on the boundary of Q and positive on a small sphere in Z (our own). The Ambrosetti–Rabinowitz bound gives the Palais–Smale condition, so the positive minimax level is critical (our own).
+
+**Paper or page:** [Existence of solution for two classes of quasilinear systems defined on a non-reflexive Orlicz-Sobolev Spaces](https://arxiv.org/abs/2401.13955). It says: “(The linking theorem) Let X be a real Banach space with X = Y ⊕ Z, where Y is finite dimensional.”
+
+**Sources:**
+
+- [P. H. Rabinowitz, Minimax Methods in Critical Point Theory with Applications to Differential Equations, CBMS Regional Conference Series in Mathematics 65, AMS (1986)](https://doi.org/10.1090/cbms/065)
 
 ### Metric slopes find almost critical points
 
@@ -1314,6 +1352,24 @@
 
 - [Wilhelm Klingenberg, Lectures on Closed Geodesics (1978)](https://doi.org/10.1007/978-3-642-61881-9)
 
+### Volume normalization makes Einstein metrics the critical points of total scalar curvature
+
+**Remember:** Divide by the right power of volume, and Einstein metrics appear.
+
+*Makes the theorem clean to state or prove.* MSC 58E11 (Critical metrics), 53C25, 53C21. arXiv math.DG. Level 3: graduate.
+
+**Definition.** On a closed n-manifold, the normalized total scalar curvature of g is ∫R dV divided by the volume to the power (n − 2)/n. The power is chosen so that multiplying g by a constant does not change the value.
+
+**Problem.** For n ≥ 3, a metric is a critical point of this functional exactly when it is Einstein, that is, Ric = λg for a constant λ. Among metrics in one conformal class, the critical points are exactly the metrics of constant scalar curvature.
+
+**How the definition helps.** The volume factor adds a multiple of g to the gradient of the functional, so Einstein metrics with λ ≠ 0 can be critical (our own). The gradient is (R/2 − c)g − Ric for a constant c, so a critical metric has Ric equal to a function times g (our own). Schur's lemma makes that function constant for n ≥ 3 (our own). In a conformal class only variations φg are allowed, and criticality then says only that R is constant (our own).
+
+**Wikipedia:** [Yamabe invariant](https://en.wikipedia.org/wiki/Yamabe_invariant). It says: “The exponent in the denominator is chosen so that the functional is scale-invariant: for every positive real constant c, it satisfies ℰ(cg) = ℰ(g).”
+
+**Sources:**
+
+- [J. M. Lee and T. H. Parker, The Yamabe problem, Bull. Amer. Math. Soc. 17 (1987) 37–91](https://doi.org/10.1090/s0273-0979-1987-15514-5)
+
 ### Free boundary coordinates are Steklov eigenfunctions
 
 **Remember:** The outward unit conormal is the position vector.
@@ -1470,6 +1526,25 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### Nonpositive target curvature keeps the harmonic map heat flow from blowing up
+
+**Remember:** Negatively curved targets give energy nowhere to concentrate.
+
+*Rules out counterexamples.* MSC 58E20 (Harmonic maps, etc.), 53E99, 35K55. arXiv math.DG, math.AP. Level 3: graduate.
+
+**Definition.** The harmonic map heat flow moves a map in the direction of its tension field, the negative gradient of the Dirichlet energy. Let the target have nonpositive sectional curvature. Then the energy density e satisfies (∂/∂t − Δ)e ≤ Ce along the flow, where C bounds the negative part of the domain's Ricci curvature.
+
+**Problem.** For closed M and N with N of nonpositive sectional curvature, the flow from every smooth map exists for all time and subconverges to a homotopic harmonic map (Eells–Sampson). Without the curvature condition the flow can blow up in finite time.
+
+**How the definition helps.** Together with the decreasing energy, the inequality bounds the gradient for all time by a mean-value argument, so the flow never blows up (our own). Chang, Ding and Ye found flows from the disk into the round 2-sphere, with fixed boundary values, that blow up in finite time (our own). There a harmonic sphere bubbles off, and a target of nonpositive curvature has no nonconstant harmonic spheres (our own).
+
+**Wikipedia:** [Harmonic map](https://en.wikipedia.org/wiki/Harmonic_map). It says: “Then for any continuously differentiable map f from M to N, the maximal harmonic map heat flow { fₜ : 0 &lt; t &lt; T } with initial data f has T = ∞”
+
+**Sources:**
+
+- [J. Eells and J. H. Sampson, Harmonic mappings of Riemannian manifolds, Amer. J. Math. 86 (1964) 109–160](https://doi.org/10.2307/2373037)
+- [K.-C. Chang, W. Y. Ding and R. Ye, Finite-time blow-up of the heat flow of harmonic maps from surfaces, J. Differential Geom. 36 (1992) 507–515](https://doi.org/10.4310/jdg/1214448751)
+
 ### Product energy separates harmonic maps
 
 **Remember:** Split the energy to read off the harmonic factors.
@@ -1625,6 +1700,22 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### Antipodal symmetry of symbols makes indices vanish in odd dimensions
+
+**Remember:** Flipping covectors reverses orientation in odd dimension but keeps the symbol class.
+
+*True by definition.* MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 19L64. arXiv math.DG, math.KT. Level 3: graduate.
+
+**Definition.** The topological index of an elliptic operator is computed from the K-theory class of its principal symbol on the cotangent bundle, which has compact support. For a differential operator of order m, the symbol satisfies σ(x, −ξ) = (−1)ᵐσ(x, ξ).
+
+**Problem.** On a closed odd-dimensional manifold, every elliptic differential operator has index zero.
+
+**How the definition helps.** In odd dimension the map ξ ↦ −ξ reverses the orientation of the cotangent bundle, so it changes the sign of the topological index. It fixes the symbol class, because multiplication by (−1)ᵐ is homotopic to the identity through unit complex numbers (our own). So the topological index equals its own negative. The work moves into the index theorem; pseudodifferential symbols need not have this symmetry.
+
+**Wikipedia:** [Atiyah–Singer index theorem](https://en.wikipedia.org/wiki/Atiyah%E2%80%93Singer_index_theorem). It says: “It also vanishes if the manifold X has odd dimension, though there are pseudodifferential elliptic operators whose index does not vanish in odd dimensions.”
+
+**Sources:** none listed. No primary source with a working link was found.
+
 ### Eta phases forget the filling
 
 **Remember:** Every filling pays the same fractional boundary correction.
@@ -1642,6 +1733,22 @@
 **Sources:**
 
 - [Michael F. Atiyah, Vijay K. Patodi and Isadore M. Singer, Spectral asymmetry and Riemannian Geometry. I (1975)](https://doi.org/10.1017/S0305004100049410)
+
+### Graded tensor products make indices of product operators multiply
+
+**Remember:** Squares add, kernels tensor, and superdimensions multiply.
+
+*True by definition.* MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 19K56. arXiv math.DG, math.KT. Level 3: graduate.
+
+**Definition.** Write a first-order elliptic operator P as the odd self-adjoint operator D<sub>P</sub> = \[\[0, P\*\], \[P, 0\]\] on a graded space. Its index is the superdimension of ker D<sub>P</sub>, the even dimension minus the odd dimension. The product of P and Q is D = D<sub>P</sub> ⊗ 1 + ε ⊗ D<sub>Q</sub>, with ε the grading operator.
+
+**Problem.** Let P and Q be first-order elliptic operators on closed manifolds X and Y. Their graded product on X × Y is elliptic, and its index is ind(P)·ind(Q).
+
+**How the definition helps.** The sign ε makes the cross terms cancel, so D² = D<sub>P</sub>² ⊗ 1 + 1 ⊗ D<sub>Q</sub>². Both squares are nonnegative, so ker D = ker D<sub>P</sub> ⊗ ker D<sub>Q</sub>, and superdimension is multiplicative on graded tensor products (our own). The work moves into showing that the product operator is elliptic and Fredholm. This multiplicativity is one of the properties used in the cobordism and K-theory proofs of the index theorem.
+
+**Wikipedia:** [Atiyah–Singer index theorem](https://en.wikipedia.org/wiki/Atiyah%E2%80%93Singer_index_theorem). It says: “Then one checks that these two functions are in fact both ring homomorphisms.”
+
+**Sources:** none listed. No primary source with a working link was found.
 
 ### Hodge–Dirac index counts Euler characteristic
 
@@ -1748,6 +1855,42 @@
 **Sources:**
 
 - [Michael F. Atiyah and Isadore M. Singer, The Index of Elliptic Operators I (1968)](https://doi.org/10.2307/1970715)
+
+### When higher Dolbeault cohomology vanishes, every holomorphic self-map has a fixed point
+
+**Remember:** The constants give trace one, so a fixed point must exist.
+
+*True by definition.* MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 32H50. arXiv math.CV, math.DG. Level 3: graduate.
+
+**Definition.** The holomorphic Lefschetz number of a holomorphic map f of a compact complex manifold M is Σ<sub>q</sub> (−1)<sup>q</sup> tr(f\* on H<sup>0,q</sup>(M)). It is the Atiyah–Bott Lefschetz number of the Dolbeault complex, where H<sup>0,q</sup> is Dolbeault cohomology.
+
+**Problem.** Let M be a compact connected complex manifold with H<sup>0,q</sup>(M) = 0 for all q &gt; 0, such as a projective space or a rational surface. Then every holomorphic map from M to M has a fixed point.
+
+**How the definition helps.** On such M the only cohomology is H<sup>0,0</sup>, the constants, where f\* acts as the identity, so the Lefschetz number is 1 (our own). A map with no fixed points is transverse, and the Atiyah–Bott formula then gives the empty sum 0 (our own). So a fixed point exists. The work sits in the Atiyah–Bott fixed-point theorem for the Dolbeault complex.
+
+**Wikipedia:** [Atiyah–Bott fixed-point theorem](https://en.wikipedia.org/wiki/Atiyah%E2%80%93Bott_fixed-point_theorem). It says: “which by definition is the alternating sum of its traces on each graded part of the homology of the elliptic complex.”
+
+**Sources:**
+
+- [M. F. Atiyah and R. Bott, A Lefschetz fixed point formula for elliptic complexes I, Annals of Mathematics 86 (1967) 374–407](https://doi.org/10.2307/1970694)
+
+### Reversing orientation conjugates the exponentiated eta invariant
+
+**Remember:** Flip the orientation, flip the spectrum, conjugate the phase.
+
+*True by definition.* MSC 58J28 (Eta-invariants, Chern-Simons invariants), 53C27. arXiv math.DG. Level 3: graduate.
+
+**Definition.** On a closed odd-dimensional spin Riemannian manifold M, reversing the orientation replaces the Dirac operator D by an operator equivalent to −D. The eta invariant η counts positive minus negative eigenvalues, and ξ = (η + dim ker D)/2.
+
+**Problem.** Then ξ(M̄) ≡ −ξ(M) modulo ℤ, so exp(2πiξ(M̄)) is the complex conjugate of exp(2πiξ(M)). If M has an orientation-reversing isometry compatible with its spin structure, then 2ξ(M) is an integer.
+
+**How the definition helps.** Negating D negates every eigenvalue, so η(−D) = −η(D), while dim ker D is unchanged; hence ξ(M̄) = −ξ(M) + dim ker D (our own). Such an isometry gives ξ(M) = ξ(M̄), so 2ξ(M) ≡ 0 modulo ℤ (our own). The work moves into the spinor fact that the two Clifford modules in odd dimensions give the Dirac operators D and −D (our own).
+
+**Wikipedia:** [Eta invariant](https://en.wikipedia.org/wiki/Eta_invariant). It says: “is formally the number of positive eigenvalues minus the number of negative eigenvalues”
+
+**Sources:**
+
+- [Michael F. Atiyah, V. K. Patodi and I. M. Singer, Spectral asymmetry and Riemannian geometry. I, Mathematical Proceedings of the Cambridge Philosophical Society 77 (1975) 43–69](https://doi.org/10.1017/S0305004100049410)
 
 ### Signed heat traces recover eta
 
@@ -1916,6 +2059,25 @@
 **Sources:**
 
 - [Lars Hörmander, Fourier integral operators. I (1971)](https://doi.org/10.1007/BF02392052)
+
+### Defining semiclassical measures by symbol tests makes their flow invariance immediate
+
+**Remember:** Test a sequence against every symbol, and keep the limits.
+
+*Makes the theorem clean to state or prove.* MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds), 81Q20, 35S05. arXiv math.AP, math-ph. Level 3: graduate.
+
+**Definition.** A semiclassical measure of a bounded family uₕ in L² is a measure μ on the cotangent bundle T\*M, the phase space. It satisfies (Opₕ(a)uₕ, uₕ) → ∫ a dμ along a subsequence h → 0, for every compactly supported symbol a. Here Opₕ(a) quantizes a with Planck constant h.
+
+**Problem.** Let Pₕ be self-adjoint and semiclassical with real principal symbol p on a compact manifold, and let (Pₕ − E)uₕ = o(h) with ‖uₕ‖ = 1. Then every semiclassical measure of uₕ lies on {p = E} and is invariant under the Hamiltonian flow of p.
+
+**How the definition helps.** By definition, ∫{p, a} dμ is the limit of the expectation of (i/h)\[Pₕ, Opₕ(a)\], whose symbol is {p, a} up to O(h) (our own). That expectation is o(1), since Pₕ is self-adjoint and (Pₕ − E)uₕ = o(h), so ∫{p, a} dμ = 0, which is invariance (our own). The work went into the symbol calculus for the commutator and into the positivity that makes the limits measures (our own).
+
+**Paper or page:** [Sharp decay rate for the damped wave equation with convex-shaped damping](https://arxiv.org/abs/2106.11782v3), [Lecture notes for pseudodifferential operators and microlocal analysis](https://arxiv.org/abs/2107.12839v1). It says: “The semiclassical measure μ is invariant by the flow φₜ, i.e. φₜ\*μ=μ.”
+
+**Sources:**
+
+- [Gérard, P. (1991). Microlocal defect measures. Communications in Partial Differential Equations 16, 1761–1794.](https://doi.org/10.1080/03605309108820822)
+- [Sharp decay rate for the damped wave equation with convex-shaped damping, arXiv:2106.11782v3](https://arxiv.org/abs/2106.11782v3)
 
 ### Invertible symbols give Fredholm operators
 
@@ -2502,6 +2664,24 @@
 **Sources:**
 
 - [Emilio Minichiello, Diffeological Principal Bundles and Principal Infinity Bundles](https://arxiv.org/abs/2202.11023v4)
+
+### Maps from the odd line make 0\|1 field theories closed differential forms
+
+**Remember:** Functions on maps from the odd line are forms; translation invariance is closedness.
+
+*True by definition. Confidence: medium.* MSC 58A50 (Supermanifolds and graded manifolds), 58A10, 81T45. arXiv math.AT, math-ph. Level 4: research.
+
+**Definition.** A 0\|1-dimensional topological field theory over a manifold X assigns numbers to the odd line ℝ<sup>0\|1</sup> with maps to X, invariantly under its automorphisms. Such data is a function on the supermanifold of maps ℝ<sup>0\|1</sup> → X. Two theories are concordant if one theory over X × ℝ restricts to them at 0 and 1.
+
+**Problem.** Degree-n 0\|1-dimensional topological field theories over X are the closed n-forms on X (Hohnhold–Kreck–Stolz–Teichner). Their concordance classes are the de Rham cohomology group Hⁿ(X).
+
+**How the definition helps.** The mapping supermanifold is the odd tangent bundle ΠTX, and its functions are the differential forms on X (our own explanation). Odd translations of ℝ<sup>0\|1</sup> act on them by the exterior derivative d, so invariance means closedness (our own). For concordance, a closed form on X × ℝ joining two forms is a de Rham homotopy between them (our own).
+
+**nLab:** [shifted tangent bundle](https://ncatlab.org/nlab/show/shifted+tangent+bundle). It says: “ΠTX = \[ℝ<sup>0\|1</sup>, X\] is the internal hom object in the category of supermanifolds of maps from ℝ<sup>0\|1</sup> to X.”
+
+**Sources:**
+
+- [H. Hohnhold, M. Kreck, S. Stolz and P. Teichner, Differential forms and 0-dimensional supersymmetric field theories, Quantum Topology 2 (2011), 1–41](https://doi.org/10.4171/QT/12)
 
 ### Maps of graded manifolds are detected by probes with one ordinary point
 
@@ -3246,6 +3426,24 @@
 
 - [The Stacey-Roberts Lemma for Banach Manifolds](https://arxiv.org/abs/2411.00587)
 
+### Clarke's generalized gradient extends the mountain pass theorem to Lipschitz energies
+
+**Remember:** Collect all nearby slopes, and ask that zero be among them.
+
+*Makes the theorem clean to state or prove.* MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces), 49J52, 35J20. arXiv math.AP, math.FA. Level 4: research.
+
+**Definition.** The Clarke derivative of a locally Lipschitz I at u in direction v is lim sup (I(w + tv) − I(w))/t over w → u, t ↓ 0. The generalized gradient ∂I(u) is the convex set of functionals that this derivative bounds. A critical point is a u with 0 ∈ ∂I(u).
+
+**Problem.** Let a locally Lipschitz I have mountain pass geometry and satisfy the nonsmooth Palais–Smale condition at its mountain pass level c. Then some u has I(u) = c and 0 ∈ ∂I(u), so elliptic problems with discontinuous nonlinearities have solutions as differential inclusions.
+
+**How the definition helps.** The least norm in ∂I replaces ‖I′‖, and it is lower semicontinuous, so a Lipschitz pseudo-gradient field exists where it stays positive (our own). Its flow lowers I uniformly near level c, which contradicts the minimax definition unless c is critical (our own). For a discontinuous f, the inclusion 0 ∈ ∂I(u) puts −Δu between the lower and upper limits of f at u (our own).
+
+**Paper or page:** [On a quasilinear elliptic problem involving the 1-laplacian operator and a discontinuous nonlinearity](https://arxiv.org/abs/2210.10889). It says: “Then c ≥ α and there is a sequence (uₙ) ⊂ E satisfying I(uₙ) → c and Λ<sub>I</sub>(uₙ) → 0. If, in addition, I satisfies the nonsmooth (PS)<sub>c</sub>-condition, then c is a critical value of I.”
+
+**Sources:**
+
+- [K.-C. Chang, Variational methods for non-differentiable functionals and their applications to partial differential equations, J. Math. Anal. Appl. 80 (1981) 102–129](https://doi.org/10.1016/0022-247X(81)90095-0)
+
 ### Coincident genus levels force critical pairs
 
 **Remember:** Repeated levels concentrate genus on the critical set.
@@ -3282,6 +3480,24 @@
 **Sources:**
 
 - [Gongbao Li, Xiao Luo, Tao Yang, Normalized solutions to a class of Kirchhoff equations with Sobolev critical exponent](https://arxiv.org/abs/2103.08106)
+
+### Monotone families give bounded Palais–Smale sequences for almost every parameter
+
+**Remember:** A monotone level has a derivative almost everywhere, and that bounds sequences.
+
+*Makes the theorem clean to state or prove.* MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces), 35J20. arXiv math.AP. Level 4: research.
+
+**Definition.** Embed the energy in a family Iλ(u) = A(u) − λB(u), with B ≥ 0 and λ in an interval. Each Iλ has mountain pass geometry with the same two endpoints, and c(λ) is its mountain pass level. Since Iλ decreases in λ, the function c(λ) is monotone, so it is differentiable at almost every λ.
+
+**Problem.** Suppose A(u) → +∞ or B(u) → +∞ as ‖u‖ → ∞. Then for almost every λ in the interval, Iλ has a bounded Palais–Smale sequence at the level c(λ).
+
+**How the definition helps.** At a λ where c is differentiable, the difference quotient of c controls B along nearly optimal paths for nearby parameters (our own). Near the top of such a path, B is at most about −c′(λ), so A is bounded too (our own). The growth assumption then bounds the norm, and the work moves to reaching the wanted λ, often through Pohozaev's identity (our own).
+
+**Paper or page:** [Dual variational methods for a nonlinear Helmholtz equation with sign-changing nonlinearity](https://arxiv.org/abs/2011.07808). It says: “Then for almost all ν ∈ M there is a bounded Palais-Smale sequence (BPS) for I\_ν at the level c\_ν.”
+
+**Sources:**
+
+- [L. Jeanjean, On the existence of bounded Palais–Smale sequences and application to a Landesman–Lazer-type problem set on ℝᴺ, Proc. Roy. Soc. Edinburgh Sect. A 129 (1999) 787–809](https://doi.org/10.1017/S0308210500013147)
 
 ### Morse–Bott perturbations add indices
 
@@ -3375,6 +3591,25 @@
 - [N. J. Korevaar and R. M. Schoen, Sobolev spaces and harmonic maps for metric space targets (1993)](https://doi.org/10.4310/cag.1993.v1.n4.a4)
 - [A. Detaille and K. Mazowiecka, Generic non-uniqueness of minimizing harmonic maps from a ball to a sphere](https://arxiv.org/abs/2403.12662v1)
 
+### Distance-based energy lets harmonic map theory work for nonpositively curved metric targets
+
+**Remember:** Measure stretching by distances alone, and no target smoothness is needed.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 58E20 (Harmonic maps, etc.), 53C23, 53C43. arXiv math.DG, math.MG. Level 4: research.
+
+**Definition.** The Korevaar–Schoen energy of a map u from a Riemannian domain into a metric space is a limit as ε → 0. One averages d(u(x), u(y))²/ε² over y on the sphere of radius ε around x, then integrates over x. It uses only distances, so it makes sense for targets such as trees and buildings.
+
+**Problem.** Let the target be a complete metric space of nonpositive curvature in Alexandrov's sense, where triangles are no fatter than flat ones. Then the Dirichlet problem for this energy has a minimizer, and every minimizer is locally Lipschitz in the interior (Korevaar–Schoen).
+
+**How the definition helps.** Only distances enter the energy, so the variational problem makes sense for singular targets, and lower semicontinuity gives a minimizer (our own). In such a space the squared distance to a point is convex (our own). Composed with a minimizer it gives a subharmonic function, which drives the Lipschitz bound (our own). Gromov and Schoen had built this theory for maps into buildings, where it gave p-adic superrigidity for lattices (our own).
+
+**Wikipedia:** [Harmonic map](https://en.wikipedia.org/wiki/Harmonic_map). It says: “Mikhael Gromov and Richard Schoen extended much of the theory of harmonic maps to allow (N, h) to be replaced by a metric space.”
+
+**Sources:**
+
+- [N. J. Korevaar and R. M. Schoen, Sobolev spaces and harmonic maps for metric space targets, Comm. Anal. Geom. 1 (1993) 561–659](https://doi.org/10.4310/cag.1993.v1.n4.a4)
+- [M. Gromov and R. Schoen, Harmonic maps into singular spaces and p-adic superrigidity for lattices in groups of rank one, Publ. Math. IHÉS 76 (1992) 165–246](https://doi.org/10.1007/bf02699433)
+
 ### Half-harmonic maps become free boundary equations
 
 **Remember:** Half-energy is the full energy of the harmonic extension.
@@ -3390,6 +3625,82 @@
 **Paper or page:** [Non-degeneracy and quantitative stability of half-harmonic maps from ℝ to 𝕊](https://arxiv.org/abs/2107.08521v1). It says: “Let U be the harmonic extension of u”
 
 **Sources:** none listed. No primary source with a working link was found.
+
+### Monotone normalized energy makes tangent maps homogeneous and bounds singular sets
+
+**Remember:** Zoom in on a minimizer and you see a cone.
+
+*Makes the theorem clean to state or prove.* MSC 58E20 (Harmonic maps, etc.), 35B65, 49Q20. arXiv math.AP, math.DG. Level 4: research.
+
+**Definition.** An energy-minimizing map minimizes the Dirichlet energy among maps with the same boundary values. Its normalized energy, r²⁻ⁿ times the energy in the ball B(x, r), is nondecreasing in r. A tangent map at x is a limit of the rescaled maps y ↦ u(x + ry) as r → 0.
+
+**Problem.** Every tangent map of an energy-minimizing harmonic map is homogeneous of degree zero. The singular set of the map has Hausdorff dimension at most n − 3 (Schoen–Uhlenbeck).
+
+**How the definition helps.** The normalized energy of u at radius r equals that of the rescaled map at radius 1, so tangent maps have constant normalized energy (our own). In the monotonicity formula the radial derivative then vanishes, so the tangent map is homogeneous of degree zero (our own). Federer's dimension reduction, an induction on dimension through tangent maps, then gives the bound n − 3, because minimizers in dimension two are smooth (our own).
+
+**Paper or page:** [Geometric Analysis of Energy Minimizing Maps: Tangent Maps and Singularities](https://arxiv.org/abs/2405.09661). It says: “dim sing(u) ≤ n−3, and if N is a 2-dimensional surface of genus ≥ 1, then dim sing(u) ≤ n−4.”
+
+**Sources:**
+
+- [R. Schoen and K. Uhlenbeck, A regularity theory for harmonic maps, J. Differential Geom. 17 (1982) 307–335](https://doi.org/10.4310/jdg/1214436923)
+
+### Requiring decreasing energy makes weak harmonic map flow on surfaces unique
+
+**Remember:** Energy may drop at a bubble, but never rise.
+
+*Rules out counterexamples. Confidence: medium.* MSC 58E20 (Harmonic maps, etc.), 35K55, 53E99. arXiv math.AP, math.DG. Level 4: research.
+
+**Definition.** A weak solution of the harmonic map heat flow from a closed surface has finite energy and solves the flow in the sense of distributions. Freire's class adds one condition: the Dirichlet energy never increases in time.
+
+**Problem.** For maps from a closed surface into a closed manifold, every initial map of finite energy has exactly one weak solution with nonincreasing energy (Freire). It is Struwe's solution, smooth away from finitely many points in space-time.
+
+**How the definition helps.** Struwe's solution has nonincreasing energy, and Freire proved that this condition pins down the weak solution uniquely (our own). At a singular point of Struwe's solution a harmonic sphere bubbles off, and the energy drops (our own). Topping, and Bertsch, Dal Passo and van der Hout on the disk, built weak solutions that glue a bubble back in (our own).
+
+**Paper or page:** [Lojasiewicz inequalities for maps of the 2-sphere](https://arxiv.org/abs/2312.16686). It says: “Given a Struwe solution u(t) : S² → S² of harmonic map flow with E(u(0)) ≤ 4πk, pass to any subsequence such that u(tᵢ) → u∞, where u∞ is harmonic.”
+
+**Sources:**
+
+- [M. Struwe, On the evolution of harmonic mappings of Riemannian surfaces, Comment. Math. Helv. 60 (1985) 558–581](https://doi.org/10.1007/bf02567432)
+- [A. Freire, Uniqueness for the harmonic map flow in two dimensions, Calc. Var. Partial Differential Equations 3 (1995) 95–105](https://doi.org/10.1007/bf01190893)
+- [M. Bertsch, R. Dal Passo and R. van der Hout, Nonuniqueness for the heat flow of harmonic maps on the disk, Arch. Ration. Mech. Anal. 161 (2002) 93–112](https://doi.org/10.1007/s002050100171)
+
+### Requiring stationarity excludes everywhere discontinuous weakly harmonic maps
+
+**Remember:** Critical under domain moves, a harmonic map controls its own energy.
+
+*Rules out counterexamples. Confidence: medium.* MSC 58E20 (Harmonic maps, etc.), 35B65, 35J47. arXiv math.AP, math.DG. Level 4: research.
+
+**Definition.** A weakly harmonic map has finite Dirichlet energy and solves the harmonic map equation in the sense of distributions. It is stationary if the energy is also critical under reparametrizations of the domain. Stationarity gives the monotonicity formula: r²⁻ⁿ times the energy in the ball B(x, r) increases with r (our own).
+
+**Problem.** A stationary harmonic map from an n-dimensional domain into a closed manifold is smooth outside a closed set of zero (n − 2)-dimensional measure (Evans; Bethuel). Weakly harmonic maps need not be: Rivière built weakly harmonic maps from the 3-ball into the 2-sphere that are discontinuous everywhere.
+
+**How the definition helps.** By monotonicity, small normalized energy on one ball stays small on all smaller balls, and an ε-regularity theorem then gives smoothness there (our own). The points where the normalized energy stays above ε form a set of zero (n − 2)-dimensional measure by a covering argument (our own). Rivière's maps solve the equation weakly but are not stationary, so they fail monotonicity and are the counterexample removed (our own).
+
+**Wikipedia:** [Tristan Rivière](https://en.wikipedia.org/wiki/Tristan_Rivi%C3%A8re). It says: “Everywhere discontinuous Harmonic Maps into Spheres.”
+
+**Sources:**
+
+- [T. Rivière, Everywhere discontinuous harmonic maps into spheres, Acta Math. 175 (1995) 197–226](https://doi.org/10.1007/bf02393305)
+- [F. Bethuel, On the singular set of stationary harmonic maps, Manuscripta Math. 78 (1993) 417–443](https://doi.org/10.1007/bf02599324)
+- [L. C. Evans, Partial regularity for stationary harmonic maps into spheres, Arch. Ration. Mech. Anal. 116 (1991) 101–113](https://doi.org/10.1007/bf00375587)
+
+### Siu's strongly negative curvature makes harmonic maps between Kähler manifolds holomorphic
+
+**Remember:** Define negativity by the one term Siu's Bochner formula needs.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 58E20 (Harmonic maps, etc.), 53C55, 32Q15. arXiv math.DG, math.CV. Level 4: research.
+
+**Definition.** A Kähler manifold is a complex manifold with a compatible Riemannian metric whose 2-form is closed. It has strongly negative curvature, in Siu's sense, if its curvature tensor is negative on every nonzero vector of the form A ⊗ B̄ − C ⊗ D̄. The condition is chosen so that Siu's ∂∂̄-Bochner formula for a harmonic map has a sign (our own).
+
+**Problem.** Let f be a harmonic map between compact Kähler manifolds whose target has strongly negative curvature, with df of real rank at least four somewhere. Then f is holomorphic or antiholomorphic, so homotopy equivalent such manifolds of complex dimension at least two are biholomorphic or antibiholomorphic (Siu).
+
+**How the definition helps.** Siu's ∂∂̄-Bochner formula integrates a form built from ∂̄f, and strong negativity is exactly the sign that makes its curvature term useful (our own). The formula then makes f pluriharmonic, and the rank condition makes it holomorphic or antiholomorphic (our own). Eells and Sampson's theorem gives a harmonic map homotopic to the homotopy equivalence, which gives the rigidity statement (our own).
+
+**Wikipedia:** [Harmonic map](https://en.wikipedia.org/wiki/Harmonic_map). It says: “Yum-Tong Siu found an important complex-analytic version of the Bochner formula, asserting that a harmonic map between Kähler manifolds must be holomorphic, provided that the target manifold has appropriately negative curvature.”
+
+**Sources:**
+
+- [Y.-T. Siu, The complex-analyticity of harmonic maps and the strong rigidity of compact Kähler manifolds, Ann. of Math. 112 (1980) 73–111](https://doi.org/10.2307/1971321)
 
 ### Small energy excludes harmonic sphere bubbles
 
@@ -3563,6 +3874,24 @@
 
 - [Edward Witten, Supersymmetry and Morse theory (1982)](https://doi.org/10.4310/jdg/1214437492)
 
+### Borel–Weil makes Weyl's character formula a fixed-point sum on flag varieties
+
+**Remember:** Characters become Lefschetz numbers, and the fixed points are the Weyl group.
+
+*True by definition. Confidence: medium.* MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 22E46, 14M15. arXiv math.RT, math.DG. Level 4: research.
+
+**Definition.** Borel–Weil–Bott realizes the irreducible representation V\_λ of a compact connected Lie group G as H⁰(G/B, L\_λ), the holomorphic sections of a line bundle on the flag variety G/B. The higher Dolbeault cohomology of L\_λ vanishes. So the holomorphic Lefschetz number of a torus element t is the character of V\_λ at t.
+
+**Problem.** For a regular element t of the maximal torus, the character of V\_λ at t is Σ over the Weyl group W of e<sup>wλ</sup>(t) / ∏<sub>α&gt;0</sub> (1 − e<sup>−wα</sup>(t)). This is the Weyl character formula.
+
+**How the definition helps.** A regular t has the \|W\| isolated fixed points wB on G/B, and each is transverse (our own). At wB the Atiyah–Bott formula gives the weight of t on the fibre of L\_λ, divided by a product of factors 1 − e<sup>−wα</sup>(t) from the tangent weights (our own). Weyl's own proof used his integration formula on the group; here the work moves into the Borel–Weil–Bott vanishing theorem and the holomorphic Lefschetz formula.
+
+**Wikipedia:** [Atiyah–Bott fixed-point theorem](https://en.wikipedia.org/wiki/Atiyah%E2%80%93Bott_fixed-point_theorem). It says: “A famous application of the Atiyah–Bott theorem is a simple proof of the Weyl character formula in the theory of Lie groups.”
+
+**Sources:**
+
+- [M. F. Atiyah and R. Bott, A Lefschetz fixed point formula for elliptic complexes II. Applications, Annals of Mathematics 88 (1968) 451–491](https://doi.org/10.2307/1970721)
+
 ### Boundary indices add by spectral flow
 
 **Remember:** Counting crossings turns a cut in time into a sum.
@@ -3654,6 +3983,24 @@
 **Sources:**
 
 - [Michael F. Atiyah, Vijay K. Patodi and Isadore M. Singer, Spectral asymmetry and Riemannian Geometry. I (1975)](https://doi.org/10.1017/S0305004100049410)
+
+### Getzler's grading makes the small-time heat supertrace the Â form
+
+**Remember:** Count Clifford factors as derivatives, and the heat kernel becomes an oscillator.
+
+*True by definition. Confidence: medium.* MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 58J35, 53C27. arXiv math.DG, math-ph. Level 4: research.
+
+**Definition.** Getzler's grading gives each derivative and each Clifford multiplication degree one, each coordinate degree minus one, and time degree two. Under it a Clifford element is weighed like a differential form of the same degree. The supertrace on spinors, the trace on even spinors minus the trace on odd spinors, sees only the top-degree Clifford part.
+
+**Problem.** Let D be a spin Dirac operator twisted by a Hermitian bundle W on a closed even-dimensional spin manifold M. As t → 0, the pointwise heat-kernel supertrace of D² tends to the top-degree part of Â(TM)·ch(W), up to powers of 2πi.
+
+**How the definition helps.** In this grading every singular term of the small-time expansion has degree below the dimension (our own). The supertrace kills such terms, so the limit exists and is local, with no invariance theory as in Atiyah–Bott–Patodi. The rescaled limit of D² is a harmonic oscillator whose frequencies are the curvature two-forms (our own). The work moves into Mehler's formula, whose square-root determinant gives Â, and into the Lichnerowicz formula.
+
+**Wikipedia:** [Atiyah–Singer index theorem](https://en.wikipedia.org/wiki/Atiyah%E2%80%93Singer_index_theorem). It says: “gave a short proof of the local index theorem for operators that are locally Dirac operators”
+
+**Sources:**
+
+- [E. Getzler, A short proof of the local Atiyah–Singer index theorem, Topology 25 (1986) 111–117](https://doi.org/10.1016/0040-9383(86)90008-X)
 
 ### Heat supertraces give Lefschetz numbers
 
@@ -3782,6 +4129,101 @@
 **Sources:**
 
 - [M. F. Atiyah, Elliptic operators, discrete groups and von Neumann algebras, Astérisque 32–33 (1976) 43–72](https://mathscinet.ams.org/mathscinet-getitem?mr=0420729)
+
+### Defining the Witten genus by twisted Dirac indices makes its q-expansion integral
+
+**Remember:** Each coefficient is an index, and indices are integers.
+
+*True by definition.* MSC 58J26 (Elliptic genera), 58J20. arXiv math.AT, math.DG. Level 4: research.
+
+**Definition.** Let M be a closed spin manifold of dimension d, and write Sym(t; V) = ∑ tʲ Symʲ(V). Define the Witten genus as the q-series of Dirac indices twisted by the tensor product over n ≥ 1 of Sym(qⁿ; T\_ℂM − d). So the coefficient of qᵐ is the Dirac index twisted by an explicit virtual vector bundle Eₘ.
+
+**Problem.** For every closed spin manifold, each coefficient of the q-expansion of its Witten genus is an integer. The constant term is the Â-genus.
+
+**How the definition helps.** Each coefficient is the index of a Dirac operator twisted by a virtual bundle, a difference of kernel dimensions, so it is an integer. The work moves into the Atiyah–Singer index theorem, which equates each index with ⟨Â(M) ch(Eₘ), \[M\]⟩. It also moves into expanding the product over n, which turns this q-series into the characteristic series of the Witten genus (our own).
+
+**nLab:** [(2\|1)-dimensional Euclidean field theories and tmf](https://ncatlab.org/nlab/show/%282%7C1%29-dimensional+Euclidean+field+theories+and+tmf). It says: “where a<sub>k</sub> = index(D<sub>X</sub> ⊗ E<sub>k</sub>) where E<sub>k</sub> is some explicit vector bundle over X.”
+
+**Sources:**
+
+- [Edward Witten, Elliptic genera and quantum field theory, Comm. Math. Phys. 109 (1987) 525–536](https://doi.org/10.1007/BF01208956)
+
+### Eisenstein series make the Witten genus modular when p₁ vanishes
+
+**Remember:** Only G₂ is not modular, and G₂ multiplies p₁.
+
+*True by definition.* MSC 58J26 (Elliptic genera), 11F11, 57R20. arXiv math.AT, math.NT. Level 4: research.
+
+**Definition.** The Witten genus is the genus with characteristic series (z/2)/sinh(z/2) times the product over n ≥ 1 of (1 − qⁿ)²/((1 − qⁿeᶻ)(1 − qⁿe⁻ᶻ)). Its logarithm is the sum over k ≥ 1 of 2G₂ₖ(q)z²ᵏ/(2k)!, where G₂ₖ is the Eisenstein series of weight 2k. Here a genus is a ring map from a cobordism ring, computed from a power series by the splitting principle.
+
+**Problem.** Let M be a closed spin manifold of dimension 4m whose first Pontryagin class p₁(M) is zero in rational cohomology. Then the Witten genus of M is a modular form of weight 2m for SL₂(ℤ).
+
+**How the definition helps.** The only Eisenstein series that is not modular is G₂. In the Eisenstein form, ⟨exp(∑ 2G₂ₖs₂ₖ/(2k)!), \[M\]⟩ with s₂ₖ = ∑ xᵢ²ᵏ in the Pontryagin roots, G₂ multiplies s₂ = p₁ = 0 (our own). Each remaining term has weight equal to half its cohomological degree, so the top part has weight 2m (our own). The work moves into the identity between the product form and the Eisenstein form, a computation with the Weierstrass sigma function (Zagier).
+
+**Wikipedia:** [Genus of a multiplicative sequence](https://en.wikipedia.org/wiki/Genus_of_a_multiplicative_sequence). It says: “The Witten genus of a 4k dimensional compact oriented smooth spin manifold with vanishing first Pontryagin class is a modular form of weight 2k, with integral Fourier coefficients.”
+
+**Sources:**
+
+- [Don Zagier, Note on the Landweber–Stong elliptic genus, in Elliptic Curves and Modular Forms in Algebraic Topology, Lecture Notes in Mathematics 1326 (1988) 216–224](https://doi.org/10.1007/BFb0078047)
+
+### Elliptic logarithms show the signature and Â-genus vanish on projective bundles
+
+**Remember:** Two one-line integrals put signature and Â among the elliptic genera.
+
+*True by definition. Confidence: medium.* MSC 58J26 (Elliptic genera), 57R20. arXiv math.AT, math.DG. Level 4: research.
+
+**Definition.** Call a genus elliptic when its logarithm is ∫₀ᵘ (1 − 2δt² + εt⁴)<sup>−1/2</sup> dt for constants δ and ε. Let ℂP(ξ) be the bundle of complex lines in a complex vector bundle ξ. Ochanine's theorem says the elliptic genera are exactly the genera that vanish on every ℂP(ξ), for ξ of even rank over a closed oriented manifold.
+
+**Problem.** The signature and the Â-genus both vanish on ℂP(ξ) for every complex vector bundle ξ of even rank over a closed oriented manifold.
+
+**How the definition helps.** With δ = ε = 1 the integral is ∫ dt/(1 − t²) = artanh u, the logarithm of the L-genus, which gives the signature. With δ = −1/8 and ε = 0 it is ∫ dt/√(1 + t²/4) = 2 arsinh(u/2), the logarithm of the Â-genus (our own). So both are elliptic by one integral each. The work moves into Ochanine's theorem, which turns an elliptic logarithm into vanishing on all such projective bundles.
+
+**nLab:** [elliptic genus](https://ncatlab.org/nlab/show/elliptic+genus). It says: “an genus of oriented manifolds is called an elliptic genus if it vanishes on manifolds which are projective spaces of the form ℂP(ξ) for ξ an even-dimensional complex vector bundle over an oriented closed manifold.”
+
+**Wikipedia:** [Genus of a multiplicative sequence](https://en.wikipedia.org/wiki/Genus_of_a_multiplicative_sequence). It says: “δ = ε = 1, f(z) = tanh(z). This is the L-genus.”
+
+**Sources:**
+
+- [Serge Ochanine, Sur les genres multiplicatifs définis par des intégrales elliptiques, Topology 26 (1987) 143–151](https://doi.org/10.1016/0040-9383(87)90055-3)
+
+### Weighted parameters δ and ε make elliptic genera Γ₀(2) modular forms
+
+**Remember:** A weighted polynomial in two modular forms is a modular form.
+
+*True by definition.* MSC 58J26 (Elliptic genera), 11F11, 57R20. arXiv math.AT, math.NT. Level 4: research.
+
+**Definition.** An elliptic genus, in Ochanine's sense, is a genus of oriented manifolds with logarithm ∫₀ᵘ (1 − 2δt² + εt⁴)<sup>−1/2</sup> dt for parameters δ, ε. Give δ weight 2 and ε weight 4. Then the universal elliptic genus sends a 4n-manifold to a polynomial in δ and ε of weight 2n.
+
+**Problem.** Let δ and ε be the standard Γ₀(2) modular forms of weights 2 and 4, from the Jacobi quartic Y² = 1 − 2δX² + εX⁴. Then the elliptic genus of every closed oriented 4n-manifold is a modular form of weight 2n for Γ₀(2).
+
+**How the definition helps.** The genus is a homogeneous polynomial in δ and ε of the right weight. So substituting modular forms gives a modular form at once (our own); for example, ℍP² has genus ε. The work moves into showing that the upper half plane parametrizes the Jacobi quartic, with δ and ε as Γ₀(2) forms. It also moves into matching this with the q-series of twisted signature operators of Witten and Landweber–Stong (Zagier).
+
+**nLab:** [elliptic genus](https://ncatlab.org/nlab/show/elliptic+genus). It says: “Viewed this way the collection of all elliptic genera provides a single genus with coefficients in this ring MF•(Γ₀(2)) of modular forms”
+
+**Sources:**
+
+- [Serge Ochanine, Sur les genres multiplicatifs définis par des intégrales elliptiques, Topology 26 (1987) 143–151](https://doi.org/10.1016/0040-9383(87)90055-3)
+- [Peter S. Landweber and Robert E. Stong, Circle actions on spin manifolds and characteristic numbers, Topology 27 (1988) 145–161](https://doi.org/10.1016/0040-9383(88)90034-1)
+- [Don Zagier, Note on the Landweber–Stong elliptic genus, in Elliptic Curves and Modular Forms in Algebraic Topology, Lecture Notes in Mathematics 1326 (1988) 216–224](https://doi.org/10.1007/BFb0078047)
+
+### A vanishing anomaly polynomial makes exponentiated eta a bordism invariant
+
+**Remember:** With no index density, every boundary has integer eta.
+
+*True by definition.* MSC 58J28 (Eta-invariants, Chern-Simons invariants), 81T50, 55N22. arXiv math-ph, hep-th. Level 4: research.
+
+**Definition.** For a system of fermions in n dimensions, the anomaly theory assigns to a closed (n+1)-manifold Y the phase exp(−2πiξ(Y)). Here ξ = (η + dim ker)/2 for the Dirac operator on Y, and η is its eta invariant. The anomaly polynomial I is the index density of degree n + 2, Â times the Chern character, summed over the fermions.
+
+**Problem.** Suppose I vanishes identically as a polynomial in the curvatures. Then exp(−2πiξ(Y)) does not depend on the metric or the connection, and it depends only on the bordism class of Y. It defines a homomorphism Ωᴴₙ₊₁ → U(1), where H includes the background gauge fields.
+
+**How the definition helps.** The Atiyah–Patodi–Singer theorem gives ind = ∫<sub>X</sub> I − ξ(Y) for X with boundary Y and product metric near Y. With I = 0, ξ(Y) is an integer whenever Y bounds, so the phase is 1 on boundaries (our own). The variation of ξ modulo integers is the integral of a form built from I, so it vanishes too (our own). The work sits in the APS theorem and its variation formula.
+
+**Wikipedia:** [Anomaly (physics)](https://en.wikipedia.org/wiki/Anomaly_%28physics%29). It says: “This eta invariant is a cobordism invariant whenever the perturbative local anomalies vanish.”
+
+**Sources:**
+
+- [Michael F. Atiyah, V. K. Patodi and I. M. Singer, Spectral asymmetry and Riemannian geometry. I, Mathematical Proceedings of the Cambridge Philosophical Society 77 (1975) 43–69](https://doi.org/10.1017/S0305004100049410)
+- [Edward Witten and Kazuya Yonekura, Anomaly inflow and the η-invariant, Memorial Volume for Shoucheng Zhang (2021) 283–352](https://doi.org/10.1142/9789811231711_0014)
 
 ### Boundary eta varies covariantly
 
@@ -4237,6 +4679,24 @@
 
 - [Maxim Kontsevich and Simeon Vishik, Determinants of elliptic pseudo-differential operators (1994)](https://www.ihes.fr/~maxim/TEXTS/determinants_elliptic_11.pdf)
 
+### Representation-valued symbols turn maximal hypoellipticity into an injectivity test
+
+**Remember:** At each point the symbol is a family of group representations.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds), 35H20, 35R03. arXiv math.AP, math.DG. Level 4: research.
+
+**Definition.** For vector fields satisfying Hörmander's bracket condition, the principal symbol σ̃(D, x, π) of D at x is an operator, not a number. There is one such operator for each π in a set of representations attached to x. These π are irreducible unitary representations of nilpotent Lie groups that model the fields near x.
+
+**Problem.** D is maximally hypoelliptic if and only if σ̃(D, x, π) is injective on smooth vectors for every x and every nontrivial π. Maximal hypoellipticity means that Du ∈ H̃ˢ forces u ∈ H̃ˢ⁺ᵏ, in Sobolev spaces adapted to the fields, where k is the order of D.
+
+**How the definition helps.** With this symbol, the theorem takes the elliptic form, where an invertible principal symbol gives regularity and a Fredholm operator (our own). The work went into building a pseudodifferential calculus whose principal symbols are these representation families (our own). The equivalence was conjectured by Helffer and Nourrigat, and the quoted paper proves it.
+
+**Paper or page:** [A pseudodifferential calculus for maximally hypoelliptic operators and the Helffer-Nourrigat conjecture](https://arxiv.org/abs/2201.12060v2). It says: “For every x∈M and π∈𝒯\*ₓℱ∖{0}, σ̃(D,x,π) is injective on C∞(π). For every (or for some) s∈ℝ, and every distribution u on M, Du∈H̃ˢ(M) implies u∈H̃ˢ⁺ᵏ(M).”
+
+**Sources:**
+
+- [A pseudodifferential calculus for maximally hypoelliptic operators and the Helffer-Nourrigat conjecture, arXiv:2201.12060v2](https://arxiv.org/abs/2201.12060v2)
+
 ### Spectral and heat-kernel fractional Laplacians differ only through lost heat mass
 
 **Remember:** Lost heat is the only gap between the two formulas.
@@ -4272,6 +4732,24 @@
 **Sources:**
 
 - [Nathan Couchet and Robert Yuncken, A groupoid approach to the Wodzicki residue (2024)](https://doi.org/10.1016/j.jfa.2023.110268)
+
+### Completeness plus finite wave speed makes the Laplacian essentially self-adjoint
+
+**Remember:** On a complete manifold, waves cannot leak out through a missing edge.
+
+*Rules out counterexamples.* MSC 58J45 (Hyperbolic equations on manifolds), 47B25, 35L05. arXiv math.AP, math.SP. Level 4: research.
+
+**Definition.** A Riemannian manifold is complete when its closed bounded sets are compact. On such a manifold, finite speed of propagation keeps waves with smooth compactly supported data smooth and compactly supported for all time.
+
+**Problem.** On a complete Riemannian manifold M, the Laplacian on smooth compactly supported functions has exactly one self-adjoint extension in L²(M). On the incomplete half-line (0, ∞), −d²/dx² has many, one for each boundary condition at 0.
+
+**How the definition helps.** Completeness makes the smooth compactly supported functions invariant under the wave group (our own). Chernoff showed that such an invariant dense set determines the closure of the generator. On the half-line, waves reach the missing end point, where Dirichlet and each Robin condition u′(0) = βu(0) give different self-adjoint extensions (our own).
+
+**Paper or page:** [Logarithmic Laplacian on General Riemannian Manifolds](https://arxiv.org/abs/2506.19311). It says: “If (M,g) is complete, the operator −Δ defined on C∞c(M) is essentially self-adjoint”
+
+**Sources:**
+
+- [P. R. Chernoff, Essential self-adjointness of powers of generators of hyperbolic equations, J. Funct. Anal. 12 (1973) 401–414](https://doi.org/10.1016/0022-1236(73)90003-7)
 
 ### Aperiodicity removes the sphere’s Weyl obstruction
 
@@ -4324,6 +4802,46 @@
 **Paper or page:** [Compact polyhedral surfaces of an arbitrary genus and determinants of Laplacians](https://arxiv.org/abs/0906.0717). It says: “Let Δ be the Friedrichs extension of the Laplacian defined on functions from C∞₀(𝒳 ∖ {P₁,…,Pₙ}).”
 
 **Sources:** none listed. No primary source with a working link was found.
+
+### Wave traces are singular only at lengths of closed geodesics
+
+**Remember:** Closed geodesics ring as singularities in the trace of the wave group.
+
+*Makes the theorem clean to state or prove.* MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds), 58J40, 35P20. arXiv math.AP, math.SP. Level 4: research.
+
+**Definition.** The wave trace S(t) = ∑ⱼ exp(−itλⱼ) is the trace of the wave group exp(−it√Δ), where λⱼ² are the Laplace eigenvalues of a compact manifold. That group is a Fourier integral operator, an operator given by an oscillatory integral. Its canonical relation, the map it induces on covectors, is the graph of the geodesic flow at time t.
+
+**Problem.** Duistermaat–Guillemin: S(t) is smooth away from 0 and from plus or minus the lengths of closed geodesics. For nondegenerate closed geodesics of length T, the singularity at T has a leading term computed from their Poincaré maps and Maslov indices.
+
+**How the definition helps.** The trace restricts the Schwartz kernel to the diagonal and integrates, so singularities appear only at times when the flow has fixed points (our own). Those times are the lengths of closed geodesics (our own). Nondegeneracy makes the fixed-point set clean, so stationary phase gives the leading term (our own).
+
+**Paper or page:** [Steklov isospectrality of conformal metrics](https://arxiv.org/abs/2501.15535v2). It says: “S(t):=Tr(U(t)) is a tempered distribution on ℝ admitting an isolated singularity in t=T given by a Lagrangian distribution e<sub>T</sub> with Suppsing(e<sub>T</sub>)={T}”
+
+**Sources:**
+
+- [Duistermaat, J. J.; Guillemin, V. W. (1975). The spectrum of positive elliptic operators and periodic bicharacteristics. Inventiones Mathematicae 29, 39–79.](https://doi.org/10.1007/BF01405172)
+
+### A density-one exceptional set lets quantum ergodicity survive scarred eigenfunctions
+
+**Remember:** Almost all eigenfunctions spread out, not necessarily every one.
+
+*Rules out counterexamples.* MSC 58J51 (Relations between spectral theory and ergodic theory, e.g., quantum unique ergodicity), 81Q50, 58J40. arXiv math.AP, math.SP. Level 4: research.
+
+**Definition.** A subsequence of eigenvalues has density one when the proportion of the first N eigenvalues that it contains tends to 1. Eigenfunctions φⱼ equidistribute when (Op(a)φⱼ, φⱼ) tends to the average of a's principal symbol over unit covectors, for every Op(a) of order zero.
+
+**Problem.** Quantum ergodicity theorem: if the geodesic flow of a compact Riemannian manifold is ergodic, then a density-one subsequence of any orthonormal Laplace eigenbasis equidistributes. Shnirelman, Zelditch and Colin de Verdière proved it.
+
+**How the definition helps.** The proof bounds the average over j of \|(Op(a)φⱼ, φⱼ) − ∫a\|², and a small average controls all but a density-zero set (our own). Hassell proved that almost every Bunimovich stadium, an ergodic billiard where the theorem also holds, has eigenfunctions that fail to equidistribute (our own). So the density-one clause cannot be removed in general (our own).
+
+**Wikipedia:** [Quantum ergodicity](https://en.wikipedia.org/wiki/Quantum_ergodicity). It says: “tends weakly to the uniform distribution on the unit cotangent bundle as n → ∞ in a subset of the natural numbers of natural density equal to one.”
+
+**Paper or page:** [Semiclassical analysis on compact nilmanifolds](https://arxiv.org/abs/2101.07027v3). It says: “There exists a subsequence (jₖ) of density one”
+
+**Sources:**
+
+- [Zelditch, S. (1987). Uniform distribution of eigenfunctions on compact hyperbolic surfaces. Duke Mathematical Journal 55, 919–941.](https://doi.org/10.1215/S0012-7094-87-05546-3)
+- [Colin de Verdière, Y. (1985). Ergodicité et fonctions propres du laplacien. Communications in Mathematical Physics 102, 497–502.](https://doi.org/10.1007/BF01209296)
+- [Hassell, A. (2010). Ergodic billiards that are not quantum unique ergodic. Annals of Mathematics 171, 605–618.](https://doi.org/10.4007/annals.2010.171.605)
 
 ### Bounding spin removes holonomy signs
 
@@ -4381,6 +4899,25 @@
 
 - [Dai and Freed, η-invariants and determinant lines (1994)](https://web.math.ucsb.edu/~dai/paper/dfJMP.pdf)
 
+### Determinant lines carry the first Chern class of the index bundle
+
+**Remember:** Taking determinants keeps the first Chern class of a virtual bundle.
+
+*True by definition.* MSC 58J52 (Determinants and determinant bundles, analytic torsion), 19K56. arXiv math.DG, math-ph. Level 4: research.
+
+**Definition.** For a family of Fredholm operators Dₜ over a space X, the determinant line is det Dₜ = Λᵗᵒᵖ ker Dₜ ⊗ (Λᵗᵒᵖ coker Dₜ)\*. Together these lines form det ind(D), the determinant of the index class ker D − coker D in K(X). Here the determinant of a virtual bundle is det(E − F) = det E ⊗ (det F)\*.
+
+**Problem.** Over a compact space X, the determinant line bundle of a Fredholm family has the first Chern class of the index bundle in H²(X; ℤ). For Dirac families, the families index theorem gives this class in real cohomology as the degree-two part of the fibre integral of Â·ch.
+
+**How the definition helps.** The class c₁ is additive on virtual bundles and satisfies c₁(det E) = c₁(E), so the equality holds for every K-theory class (our own). The work moves into two theorems. Quillen’s construction makes the lines a genuine line bundle although the kernels jump. The families index theorem of Atiyah and Singer computes c₁ of the index bundle.
+
+**Wikipedia:** [Quillen metric](https://en.wikipedia.org/wiki/Quillen_metric). It says: “This genuine line bundle over the topological space X has the same first Chern class as the virtual index bundle, and this may be computed from the index theorem.”
+
+**Sources:**
+
+- [Daniel Quillen, Determinants of Cauchy-Riemann operators over a Riemann surface, Functional Analysis and Its Applications 19 (1985) 31–34](https://doi.org/10.1007/BF01086022)
+- [Jean-Michel Bismut and Daniel S. Freed, The analysis of elliptic families. I. Metrics and connections on determinant bundles, Communications in Mathematical Physics 106 (1986) 159–176](https://doi.org/10.1007/BF01210930)
+
 ### Determinant sections detect noninvertibility
 
 **Remember:** Locally a square matrix, whose determinant vanishes where inversion fails.
@@ -4416,6 +4953,24 @@
 **Sources:**
 
 - [Daniel Ray and Isadore Singer, R-Torsion and the Laplacian on Riemannian Manifolds (1971)](https://doi.org/10.1016/0001-8708(71)90045-4)
+
+### Finite stabilization makes determinant lines a locally trivial bundle
+
+**Remember:** Fix one finite target space, and the jumping kernels stop mattering.
+
+*True by definition.* MSC 58J52 (Determinants and determinant bundles, analytic torsion), 47A53. arXiv math.DG, math.FA. Level 4: research.
+
+**Definition.** Let D: H₀ → H₁ be a Fredholm operator, and let F ⊂ H₁ be a finite-dimensional subspace with im D + F = H₁. The exact sequence 0 → ker D → D⁻¹(F) → F → coker D → 0 gives a canonical isomorphism det D ≅ Λᵗᵒᵖ D⁻¹(F) ⊗ (Λᵗᵒᵖ F)\*. So the determinant line can be defined from the finite-dimensional map D⁻¹(F) → F.
+
+**Problem.** For a continuous family of Fredholm operators Dₜ over X, the determinant lines det Dₜ form a locally trivial line bundle. This holds even where the dimension of ker Dₜ jumps.
+
+**How the definition helps.** Near a point t₀, one subspace F with im Dₜ₀ + F = H₁ also works for all nearby t, because this condition is open (our own). Then Dₜ⁻¹(F) has the constant dimension dim F + index and forms a vector bundle, so Λᵗᵒᵖ Dₜ⁻¹(F) ⊗ (Λᵗᵒᵖ F)\* is a line bundle near t₀ (our own). The work moves into checking that the canonical isomorphisms agree when F changes, so that the local pieces glue (our own).
+
+**Wikipedia:** [Quillen metric](https://en.wikipedia.org/wiki/Quillen_metric). It says: “the dimension of the kernel and cokernel may jump discontinuously for a family of differential operators”
+
+**Sources:**
+
+- [Daniel Quillen, Determinants of Cauchy-Riemann operators over a Riemann surface, Functional Analysis and Its Applications 19 (1985) 31–34](https://doi.org/10.1007/BF01086022)
 
 ### Odd genera give self-dual torsion
 
@@ -4506,6 +5061,24 @@
 **Sources:**
 
 - [Bunke, String Structures and Trivialisations of a Pfaffian Line Bundle (2011)](https://doi.org/10.1007/s00220-011-1348-0)
+
+### The Quillen determinant line on curves is the determinant of cohomology
+
+**Remember:** Kernel and cokernel of the ∂̄ operator are the two cohomology groups.
+
+*True by definition.* MSC 58J52 (Determinants and determinant bundles, analytic torsion), 14C40, 14H10. arXiv math.AG, math.DG. Level 4: research.
+
+**Definition.** For a holomorphic bundle E on a compact Riemann surface, the Dolbeault operator ∂̄<sub>E</sub> has kernel H⁰(E) and cokernel H¹(E). So its determinant line is det H⁰(E) ⊗ (det H¹(E))\*, the determinant of cohomology.
+
+**Problem.** For a holomorphic family of curves π: 𝒞 → S with a bundle E on 𝒞, the Quillen determinant line bundle is det Rπ\_\*E. By Grothendieck–Riemann–Roch, its first Chern class is the codimension-one part of π\_\*(ch(E) td(T\_π)), with T\_π the relative tangent bundle.
+
+**How the definition helps.** Dolbeault’s theorem identifies the kernel and cokernel of ∂̄<sub>E</sub> with H⁰(E) and H¹(E) on each fibre (our own). So the determinant line bundle is det Rπ\_\*E by definition, and Grothendieck–Riemann–Roch applies (our own). The work moves into matching Quillen’s analytic metric and its curvature with this algebraic line (our own).
+
+**Wikipedia:** [Quillen metric](https://en.wikipedia.org/wiki/Quillen_metric). It says: “The Quillen metric was used by Quillen to give a differential-geometric interpretation of the ample line bundle over the moduli space of vector bundles on a compact Riemann surface”
+
+**Sources:**
+
+- [Daniel Quillen, Determinants of Cauchy-Riemann operators over a Riemann surface, Functional Analysis and Its Applications 19 (1985) 31–34](https://doi.org/10.1007/BF01086022)
 
 ### Torsion corrects the harmonic norm
 

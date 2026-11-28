@@ -798,6 +798,24 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### A Young measure is a point mass exactly under convergence in measure
+
+**Remember:** No spread in the limiting values means no oscillation.
+
+*Makes the theorem clean to state or prove.* MSC 28A33 (Spaces of measures, convergence of measures), 49J45. arXiv math.AP, math.FA. Level 3: graduate.
+
+**Definition.** A sequence zⱼ generates the Young measure ν when F(zⱼ) converges weakly-\* in L∞ to x ↦ ∫F dνₓ for every bounded continuous F. Here each νₓ is a probability measure on the possible values, the limiting distribution of the values of zⱼ near x.
+
+**Problem.** On a set E of finite measure, let zⱼ generate the Young measure ν. Then zⱼ converges in measure to z if and only if νₓ is the point mass at z(x) for almost every x.
+
+**How the definition helps.** If νₓ is the point mass at z(x), the test min(\|λ − z(x)\|, 1) gives ∫min(\|zⱼ − z\|, 1) dx → 0 (our own). On a set of finite measure, that is convergence in measure (our own). Conversely, convergence in measure sends the bounded functions F(zⱼ) − F(z) to 0 in measure, hence weakly, so νₓ is the point mass at z(x) (our own). The work lies in the fundamental theorem that allows tests F(x, λ) that also depend on x (our own).
+
+**Paper or page:** [A Norton-Hoff model with an elastic and inelastic constitutive relationships dependent on temperature](https://arxiv.org/abs/2109.13998). It says: “Let us assume that a sequence zⱼ of measurable functions from E to ℝᵐ generates the Young measure ν : E → 𝓜(ℝᵐ). Then zⱼ → z in measure if and only if νₓ = δ<sub>z</sub>(x) a.e.”
+
+**Sources:**
+
+- [J. M. Ball, A version of the fundamental theorem for Young measures, Lecture Notes in Physics 344 (1989), 207–215](https://doi.org/10.1007/BFb0024945)
+
 ### Bounded mass controls vague tests
 
 **Remember:** Bounded total mass keeps far-out tails small in every integral.
@@ -829,6 +847,24 @@
 **Wikipedia:** [Convergence of measures](https://en.wikipedia.org/wiki/Convergence_of_measures). It says: “lim sup Pₙ(C) ≤ P(C) for all closed sets C of space S”
 
 **Sources:** none listed. No primary source with a working link was found.
+
+### Strongly converging factors enter Young measures as point masses
+
+**Remember:** A factor that converges strongly brings no oscillation of its own.
+
+*Makes the theorem clean to state or prove.* MSC 28A33 (Spaces of measures, convergence of measures), 49J45. arXiv math.AP, math.FA. Level 3: graduate.
+
+**Definition.** A sequence vⱼ generates the Young measure ν when, for every bounded continuous G, the functions G(vⱼ) converge weakly-\* in L∞ to x ↦ ∫G dνₓ. Each νₓ is a probability measure that records the limiting spread of the values of vⱼ near x.
+
+**Problem.** On a set of finite measure, let uⱼ → u almost everywhere and let vⱼ generate the Young measure ν. Then for every bounded continuous G, the functions G(uⱼ, vⱼ) converge weakly-\* to x ↦ ∫G(u(x), λ) dνₓ(λ).
+
+**How the definition helps.** A factor that converges almost everywhere has a point mass as its Young measure, so the pair generates the product of that point mass with νₓ (our own). The proof compares (uⱼ, vⱼ) with (u, vⱼ); they differ by a sequence that tends to 0 in measure, which does not change the Young measure (our own). This is how a nonlinear term f(u, ∇u) passes to the limit when u converges strongly and only ∇u oscillates (our own).
+
+**Paper or page:** [A Norton-Hoff model with an elastic and inelastic constitutive relationships dependent on temperature](https://arxiv.org/abs/2109.13998). It says: “suppose that uⱼ → u a.e. while vⱼ generates the Young measure ν. Then the sequence of pairs (uⱼ, vⱼ) : E → ℝⁿ⁺ᵐ generates the Young measure x → δ<sub>u</sub>(x) ⊗ νₓ.”
+
+**Sources:**
+
+- [J. M. Ball, A version of the fundamental theorem for Young measures, Lecture Notes in Physics 344 (1989), 207–215](https://doi.org/10.1007/BFb0024945)
 
 ### Countable covers by finite rectangles determine product measures
 

@@ -1152,6 +1152,24 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### Eventually norm-continuous semigroups let the spectrum decide exponential stability
+
+**Remember:** Norm continuity stops growth hiding outside the spectrum.
+
+*Rules out counterexamples.* MSC 47D06 (One-parameter semigroups and linear evolution equations), 35B35. arXiv math.AP, math.FA. Level 3: graduate.
+
+**Definition.** A strongly continuous semigroup T(t) is eventually norm-continuous if t ↦ T(t) is continuous in operator norm for all t beyond some time. Analytic semigroups, such as those that uniformly elliptic operators generate, have this property. The growth bound of T(t) is the infimum of all ω with ‖T(t)‖ ≤ M exp(ωt) for some M.
+
+**Problem.** For an eventually norm-continuous semigroup, the growth bound equals the largest real part in the spectrum of the generator A. So the semigroup decays exponentially exactly when that largest real part is negative.
+
+**How the definition helps.** Norm continuity gives the spectral mapping theorem σ(T(t)) ∖ {0} = exp(tσ(A)), and the spectral radius of T(t) is always exp(t times the growth bound) (our own). Without the condition the two bounds can differ: Zabczyk built a semigroup on a Hilbert space whose spectral bound is below its growth bound. So for parabolic equations, whose semigroups are analytic, linear stability can be read off the spectrum (our own).
+
+**Wikipedia:** [C0-semigroup](https://en.wikipedia.org/wiki/C0-semigroup). It says: “There are examples where s(A) &lt; ω₀(T). If s(A) = ω₀(T), then T is said to satisfy the spectral determined growth condition. Eventually norm-continuous semigroups satisfy the spectral determined growth condition.”
+
+**Sources:**
+
+- [K.-J. Engel and R. Nagel, One-Parameter Semigroups for Linear Evolution Equations, Graduate Texts in Mathematics 194, Springer, 2000](https://doi.org/10.1007/b97696)
+
 ### Mild solutions make well-posedness the same as generating a semigroup
 
 **Remember:** Integrate once, and the solution makes sense for every starting point.
@@ -1362,6 +1380,22 @@
 
 - [B. V. Rajarama Bhat, Anindya Ghatak, and Santhosh Kumar Pamula, Block decompositions of operator moment dilations (2025).](https://doi.org/10.1007/s43037-025-00411-y)
 
+### Outgoing subspaces make a unitary group unitarily equivalent to a translation
+
+**Remember:** A subspace that only moves outward forces the group to be translation.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 47A40 (Scattering theory of linear operators), 35P25, 35L05. arXiv math.AP, math.FA. Level 4: research.
+
+**Definition.** A closed subspace D₊ is outgoing for a unitary group U(t) when three things hold. U(t)D₊ ⊆ D₊ for t ≥ 0, the spaces U(t)D₊ meet only in 0, and their union is dense. For free waves in odd dimension, D₊ holds the data whose solutions vanish where \|x\| &lt; t, for t &gt; 0.
+
+**Problem.** A unitary group with an outgoing subspace is unitarily equivalent to translation on L²(ℝ, 𝓜) for some Hilbert space 𝓜. The equivalence sends D₊ to the functions supported on a half-line.
+
+**How the definition helps.** The three conditions make U(t) on D₊ a pure semigroup of isometries, and the Wold decomposition then gives the translation model (our own). For free waves, forward invariance is immediate, because U(s)f gives the wave u(t + s), which vanishes where \|x\| &lt; t + s (our own). The work moves into checking the other two conditions for a given scattering problem (our own).
+
+**Paper or page:** [Outgoing monotone geodesics of standard subspaces](https://arxiv.org/abs/2409.08184). It says: “Then (𝓔,𝓔₊,U) is outgoing, if and only if there exists a complex Hilbert space 𝓜 and a unitary map ψ : 𝓔 → L²(ℝ,𝓜) such that ψ(𝓔₊) = L²(ℝ₊,𝓜) and ψ∘Uₜ = Ŝₜ∘ψ”
+
+**Sources:** none listed. No primary source with a working link was found.
+
 ### Inessential perturbations preserve Fredholmness
 
 **Remember:** Inessential means I − SK stays Fredholm for every S.
@@ -1395,6 +1429,24 @@
 **Sources:**
 
 - [Maxim Braverman and Ahmad Reza Haj Saeedi Sadegh, On the ℤ₂-valued index of elliptic odd symmetric operators on non-compact manifolds (2024)](https://doi.org/10.1007/s40316-024-00228-5)
+
+### Paired eigenvalues make the mod 2 index of skew-adjoint operators invariant
+
+**Remember:** Nonzero eigenvalues of a real skew operator come in pairs.
+
+*True by definition.* MSC 47A53 ((Semi-) Fredholm operators; index theories), 19K56, 58J20. arXiv math.FA, math.KT. Level 4: research.
+
+**Definition.** A real skew-adjoint Fredholm operator T has T\* = −T and a finite-dimensional kernel, and its mod 2 index is dim ker T modulo 2. On an eigenspace of T\*T with eigenvalue λ² &gt; 0, the map T/λ squares to −1. So it is a complex structure, and the eigenspace has even real dimension.
+
+**Problem.** Along any norm-continuous path of real skew-adjoint Fredholm operators, the dimension of the kernel modulo 2 stays constant.
+
+**How the definition helps.** Nonzero eigenspaces of T\*T carry the complex structures T/λ, so the kernel can change only by an even number (our own). The ordinary index is always zero for skew-adjoint T, so this parity is the useful invariant (our own). Near a given operator, the spectral subspace of T\*T below a small gap varies continuously, so its dimension is fixed (our own). The deeper work is Atiyah and Singer's identification of the components of this operator space with KO⁻¹(point) = ℤ/2.
+
+**Wikipedia:** [Kervaire semi-characteristic](https://en.wikipedia.org/wiki/Kervaire_semi-characteristic). It says: “showed that the Kervaire semi-characteristic of a differentiable manifold is given by the index of a skew-adjoint elliptic operator”
+
+**Sources:**
+
+- [M. F. Atiyah and I. M. Singer, Index theory for skew-adjoint Fredholm operators, Publ. Math. IHÉS 37 (1969) 5–26](https://doi.org/10.1007/BF02684885)
 
 ### A shifted inverse detects eigenvectors
 
@@ -1589,6 +1641,24 @@
 **Sources:**
 
 - [Haihao Lu, Jinwen Yang, On a Unified and Simplified Proof for the Ergodic Convergence Rates of PPM, PDHG and ADMM, arXiv:2305.02165v2 (2023)](https://arxiv.org/abs/2305.02165v2)
+
+### The evolution variational inequality gives gradient flows finite energy at once
+
+**Remember:** The flow moves toward every point with lower energy.
+
+*True by definition.* MSC 47J35 (Nonlinear evolution equations), 35K55, 49J40. arXiv math.AP, math.FA. Level 4: research.
+
+**Definition.** Let E be a convex, lower semicontinuous energy on a Hilbert space. A curve u(t) solves the evolution variational inequality if ½(d/dt)‖u(t)−v‖² + E(u(t)) ≤ E(v) for every v. With distance in place of norm, this also defines gradient flows in metric spaces.
+
+**Problem.** Such a flow satisfies E(u(t)) ≤ E(v) + ‖u(0)−v‖²/(2t) for every v and t &gt; 0, so u(t) has finite energy at once. For the heat equation on a bounded domain with zero boundary values, the L² gradient flow of ½∫\|∇u\|², this gives ‖∇u(t)‖₂² ≤ ‖u(0)‖₂²/t.
+
+**How the definition helps.** Integrate the defining inequality from 0 to t, drop ½‖u(t)−v‖², and use that E(u(s)) does not increase in s (our own). This gives tE(u(t)) ≤ tE(v) + ½‖u(0)−v‖² at once, while the usual definition u′ ∈ −∂E(u), with ∂E the subdifferential, needs a separate argument (our own). The work went into existence and energy monotonicity, proved by Brezis in Hilbert spaces and by Ambrosio, Gigli and Savaré in metric spaces.
+
+**Paper or page:** [Hidden dissipation and convexity for Kimura equations](https://arxiv.org/abs/2209.15361). It says: “Regularizing effect: γ is locally Lipschitz, γₜ∈Dom(\|∂E\|)⊂Dom(E) for all t&gt;0, and t∈\[0,∞)↦E(γₜ) is nonincreasing”
+
+**Sources:**
+
+- [L. Ambrosio, N. Gigli and G. Savaré, Gradient Flows in Metric Spaces and in the Space of Probability Measures, Birkhäuser, 2nd ed. 2008](https://doi.org/10.1007/978-3-7643-8722-8)
 
 ### An operator-space spectral radius detects joint similarity to strict contractions
 

@@ -973,6 +973,126 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### A weak bound on time derivatives gives the compactness Galerkin limits need
+
+**Remember:** Spatial compactness plus a crude clock gives compactness in space-time.
+
+*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 46E40, 35K55. arXiv math.AP, math.FA. Level 3: graduate.
+
+**Definition.** Let X₀ ⊂ X ⊂ X₁ be Banach spaces, with X₀ compactly embedded in X and X continuously embedded in X₁. W holds the u in Lᵖ(0, T; X₀) with time derivative in Lᵠ(0, T; X₁), where 1 ≤ q ≤ ∞. So the time derivative is controlled only in the large space X₁.
+
+**Problem.** For 1 ≤ p &lt; ∞, bounded sets in W are relatively compact in Lᵖ(0, T; X). For example, functions bounded in L²(0, T; H₀¹(Ω)) with time derivatives bounded in L²(0, T; H⁻¹(Ω)) have a subsequence converging in L²(0, T; L²(Ω)).
+
+**How the definition helps.** The equation bounds the time derivatives of Galerkin approximations in a dual space such as H⁻¹, which is all that W asks (our own). The compact embedding gives compactness in space, and the derivative bound gives equicontinuity in time (our own). Strong convergence then lets nonlinear terms pass to the limit, which weak convergence does not allow (our own).
+
+**Wikipedia:** [Aubin–Lions lemma](https://en.wikipedia.org/wiki/Aubin%E2%80%93Lions_lemma). It says: “Typically, to prove the existence of solutions one first constructs approximate solutions (for example, by a Galerkin method or by mollification of the equation), then uses the compactness lemma”
+
+**Sources:**
+
+- [J. Simon, Compact sets in the space Lᵖ(0, T; B), Annali di Matematica Pura ed Applicata 146 (1986) 65–96](https://doi.org/10.1007/BF01762360)
+
+### A weak derivative is what gives Sobolev functions boundary values
+
+**Remember:** Boundary values cost one derivative; Lᵖ alone cannot pay.
+
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate.
+
+**Definition.** On a bounded Lipschitz domain Ω, the trace is the bounded linear map from W¹,ᵖ(Ω) to Lᵖ(∂Ω) that restricts smooth functions. Here W¹,ᵖ, with 1 ≤ p &lt; ∞, holds the Lᵖ functions with first weak derivatives in Lᵖ. The W¹,ᵖ norm controls a first derivative, and that derivative controls boundary values.
+
+**Problem.** Every W¹,ᵖ function on a bounded Lipschitz domain has a boundary trace in Lᵖ(∂Ω) that depends continuously on it. No bounded linear map on Lᵖ(Ω) extends restriction to the boundary of smooth functions.
+
+**How the definition helps.** The derivative term bounds boundary values, by the fundamental theorem of calculus along short segments entering Ω (our own). Without it, smooth compactly supported functions converge in Lᵖ to the constant 1, yet their boundary values are all 0 (our own). So no restriction map can be continuous for the Lᵖ norm alone.
+
+**Wikipedia:** [Trace operator](https://en.wikipedia.org/wiki/Trace_operator). It says: “There is no sensible extension of the concept of traces to Lᵖ(Ω) for 1 ≤ p &lt; ∞ since any bounded linear operator which extends the classical trace must be zero on the space of test functions”
+
+**Sources:** none listed. No primary source with a working link was found.
+
+### Absolute continuity on lines gives the chain rule for positive parts
+
+**Remember:** A Sobolev function is absolutely continuous on almost every line.
+
+*True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26B30. arXiv math.FA, math.AP. Level 3: graduate.
+
+**Definition.** By Nikodym's characterization, u is in W¹,ᵖ(Ω) exactly when a representative is absolutely continuous on almost every segment parallel to an axis. Also u and these classical partial derivatives must lie in Lᵖ. The weak and classical partial derivatives then agree almost everywhere.
+
+**Problem.** If u ∈ W¹,ᵖ(Ω), then the positive part u⁺ = max(u, 0) lies in W¹,ᵖ(Ω). Its weak gradient equals ∇u almost everywhere on {u &gt; 0} and 0 almost everywhere on {u ≤ 0}.
+
+**How the definition helps.** On almost every axis-parallel line, u⁺ is absolutely continuous, with derivative ∂ᵢu where u &gt; 0 and 0 almost everywhere else (our own). The second fact holds because an absolutely continuous function has zero derivative almost everywhere on each level set (our own). The work sits in Nikodym's characterization, which turns these line facts into a weak gradient without the usual smoothing by √(u² + ε²) (our own).
+
+**Wikipedia:** [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space). It says: “If a function is in W¹,ᵖ(Ω), then, possibly after modifying the function on a set of measure zero, the restriction to almost every line parallel to the coordinate directions in ℝⁿ is absolutely continuous”
+
+**Sources:** none listed. No primary source with a working link was found.
+
+### Campanato's description of Hölder continuity turns Poincaré's inequality into Morrey's embedding
+
+**Remember:** Hölder continuity is mean oscillation shrinking like a power of radius.
+
+*True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26A16. arXiv math.FA, math.AP. Level 3: graduate.
+
+**Definition.** A function u is Campanato of order α ∈ (0, 1) if its mean oscillation on balls of radius r is at most K rᵅ. The mean oscillation on B is the mean over B of \|u − m(B)\|, where m(B) is the mean of u on B. Campanato's theorem says such u are Hölder continuous with exponent α.
+
+**Problem.** If p &gt; n and u ∈ W¹,ᵖ(ℝⁿ), then u has a representative that is Hölder continuous with exponent 1 − n/p. Its Hölder constant is at most C(n, p)‖∇u‖ₚ.
+
+**How the definition helps.** Poincaré's and Hölder's inequalities bound the mean oscillation on a ball of radius r by C‖∇u‖ₚ r to the power 1 − n/p (our own). That is Campanato's condition of order 1 − n/p, so Hölder continuity follows at once (our own). Morrey's usual proof compares u(x) and u(y) through averages over a ball holding both; here that work sits in Campanato's theorem (our own).
+
+**Paper or page:** [A nonlinear elliptic PDE from atmospheric science: well-posedness and regularity at cloud edge](https://arxiv.org/abs/2301.07611). It says: “Let u ∈ L²(𝕋ᵈ) be Campanato of order α, for some α ∈ (0, 1), with Campanato constant K. Then u is Hölder continuous with exponent α”
+
+**Sources:**
+
+- [A nonlinear elliptic PDE from atmospheric science: well-posedness and regularity at cloud edge (arXiv:2301.07611)](https://arxiv.org/abs/2301.07611)
+
+### Connectedness excludes locally constant counterexamples to the Poincaré–Wirtinger inequality
+
+**Remember:** Zero slope means constant only if the domain is one piece.
+
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26D10. arXiv math.FA, math.AP. Level 3: graduate.
+
+**Definition.** A domain is a connected open set. On a domain, a W¹,ᵖ function with zero weak gradient is constant, because it is constant near each point and connectedness spreads one constant everywhere.
+
+**Problem.** Let Ω be a bounded Lipschitz domain, 1 ≤ p ≤ ∞ and m the mean of u. Then ‖u − m‖ₚ ≤ C‖∇u‖ₚ for each u in W¹,ᵖ(Ω), but this fails on two disjoint balls.
+
+**How the definition helps.** If it failed, some functions would have mean 0, norm 1 and gradients tending to 0 (our own). Rellich compactness gives a limit with mean 0, norm 1 and zero gradient, which connectedness makes constant and the mean makes 0 (our own). On two equal disjoint balls, the function equal to 1 on one and −1 on the other has mean 0 and zero gradient (our own).
+
+**Wikipedia:** [Poincaré inequality](https://en.wikipedia.org/wiki/Poincar%C3%A9_inequality), [Rellich–Kondrachov theorem](https://en.wikipedia.org/wiki/Rellich%E2%80%93Kondrachov_theorem). It says: “Assume that 1 ≤ p ≤ ∞ and that Ω is a bounded connected open subset of the n-dimensional Euclidean space ℝⁿ with a Lipschitz boundary”
+
+**Sources:** none listed. No primary source with a working link was found.
+
+### Every W¹,ⁿ function has bounded mean oscillation, though some are unbounded
+
+**Remember:** Measure how far a function strays from its own local averages.
+
+*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 42B35. arXiv math.FA, math.CA. Level 3: graduate.
+
+**Definition.** A locally integrable u has bounded mean oscillation if, over all balls B, the mean of \|u − m(B)\| on B is bounded. Here m(B) is the mean of u on B. The test compares u only with its own local means, so slow logarithmic growth is allowed.
+
+**Problem.** Every u in W¹,ⁿ(ℝⁿ) has bounded mean oscillation, with seminorm at most C(n)‖∇u‖ₙ. For n ≥ 2 such functions need not be bounded.
+
+**How the definition helps.** Poincaré's inequality on a ball of radius r bounds the mean oscillation by C r times the mean of \|∇u\| (our own). Hölder's inequality bounds this by C‖∇u‖ₙ, since the powers of r cancel exactly when p = n (our own). The function log log(1/\|x\|), cut off near \|x\| = 1/2, lies in W¹,ⁿ for n ≥ 2 but is unbounded (our own).
+
+**Wikipedia:** [Sobolev inequality](https://en.wikipedia.org/wiki/Sobolev_inequality), [Bounded mean oscillation](https://en.wikipedia.org/wiki/Bounded_mean_oscillation). It says: “This estimate is a corollary of the Poincaré inequality.”
+
+**Sources:**
+
+- [F. John and L. Nirenberg, On functions of bounded mean oscillation, Communications on Pure and Applied Mathematics 14 (1961) 415–426](https://doi.org/10.1002/cpa.3160140317)
+
+### Extension domains inherit every whole-space Sobolev embedding, but outward cusps do not
+
+**Remember:** If you can extend, every inequality on all of space comes along.
+
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate.
+
+**Definition.** A domain Ω is a W¹,ᵖ extension domain if a bounded linear map E sends W¹,ᵖ(Ω) to W¹,ᵖ(ℝⁿ) with Eu = u on Ω. Bounded Lipschitz domains are extension domains, and so are the more general domains of Jones.
+
+**Problem.** On a bounded W¹,ᵖ extension domain, Sobolev's embedding into Lⁿᵖᐟ⁽ⁿ⁻ᵖ⁾ holds for p &lt; n, and Morrey's embedding holds for p &gt; n. Both fail on a planar outward cusp \|y\| &lt; xᵃ, 0 &lt; x &lt; 1, with a &gt; 1.
+
+**How the definition helps.** Apply the whole-space inequality to Eu and restrict to Ω; the constant gains only the norm of E (our own). On the cusp, u = x⁻ᵇ has ∫\|u\|ᵠ finite exactly when bq &lt; a + 1 (our own). Its gradient is in Lᵖ exactly when (b + 1)p &lt; a + 1, and suitable b and a break both facts (our own).
+
+**Wikipedia:** [Sobolev inequality](https://en.wikipedia.org/wiki/Sobolev_inequality). It says: “This version of the inequality follows from the previous one by applying the norm-preserving extension of W¹,ᵖ(U) to W¹,ᵖ(ℝⁿ).”
+
+**Sources:**
+
+- [P. W. Jones, Quasiconformal mappings and extendability of functions in Sobolev spaces, Acta Mathematica 147 (1981) 71–88](https://doi.org/10.1007/BF02392869)
+
 ### Fourier Sobolev norms make higher-to-lower order circle embeddings compact
 
 **Remember:** High frequencies are shrunk by weights that tend to zero.
@@ -1053,6 +1173,60 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### Fourier weights above half the dimension close Sobolev spaces under multiplication
+
+**Remember:** A product's frequency must come mostly from one factor.
+
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 42B10. arXiv math.FA, math.AP. Level 3: graduate.
+
+**Definition.** Hˢ(ℝⁿ) holds the L² functions u with ⟨ξ⟩ˢ û(ξ) in L², where û is the Fourier transform and ⟨ξ⟩ = √(1 + \|ξ\|²). The weight satisfies ⟨ξ⟩ˢ ≤ 2ˢ(⟨ξ − η⟩ˢ + ⟨η⟩ˢ), which sends the frequency of a product to one of its two factors.
+
+**Problem.** For s &gt; n/2, Hˢ(ℝⁿ) is a Banach algebra: ‖uv‖ in Hˢ is at most C‖u‖ in Hˢ times ‖v‖ in Hˢ. For s = 0 the bound fails, since a cut-off \|x\| to the power −1/3 lies in L²(ℝ) but its square does not.
+
+**How the definition helps.** The transform of uv is û convolved with v̂, and the weight inequality bounds its Hˢ norm by ‖⟨·⟩ˢû‖₂‖v̂‖₁ plus the symmetric term (our own). Cauchy–Schwarz gives ‖v̂‖₁ ≤ C‖v‖ in Hˢ, because ⟨ξ⟩ to the power −2s is integrable exactly when s &gt; n/2 (our own). Young's inequality for a convolution of an L² and an L¹ function completes the bound (our own).
+
+**Wikipedia:** [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space). It says: “functions behaving like \|x\|⁻¹ᐟ³ at the origin are in L², but the product of two such functions is not in L²”
+
+**Paper or page:** [Finite time blow-up for a nonlinear parabolic equation with smooth coefficients](https://arxiv.org/abs/2502.03931). It says: “Let f, g ∈ Hˢ(ℝⁿ), for s &gt; n/2. Then, Hˢ(ℝⁿ) is a Banach algebra.”
+
+**Sources:**
+
+- [Finite time blow-up for a nonlinear parabolic equation with smooth coefficients (arXiv:2502.03931)](https://arxiv.org/abs/2502.03931)
+
+### Gagliardo's fractional seminorm describes exactly the boundary values of W¹,ᵖ functions
+
+**Remember:** Restricting to the boundary costs exactly 1/p of a derivative.
+
+*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate.
+
+**Definition.** For 1 &lt; p &lt; ∞, the boundary space W¹⁻¹ᐟᵖ,ᵖ(∂Ω) holds the g in Lᵖ(∂Ω) whose Gagliardo double integral is finite. That integral is ∫∫\|g(x) − g(y)\|ᵖ/\|x − y\|ⁿ⁺ᵖ⁻² over ∂Ω × ∂Ω, for Ω in ℝⁿ. It is an Lᵖ form of Hölder continuity of order 1 − 1/p.
+
+**Problem.** On a bounded Lipschitz domain and for 1 &lt; p &lt; ∞, the trace maps W¹,ᵖ(Ω) onto this space, with a bounded linear right inverse. For p = 1, it maps W¹,¹(Ω) onto all of L¹(∂Ω).
+
+**How the definition helps.** The image of the trace is W¹,ᵖ(Ω) modulo the zero-trace functions, so the theorem says Gagliardo's seminorm is equivalent to the quotient norm (our own). One bound integrates ∇u along short paths between boundary points (our own). The other extends g by averaging over boundary balls of radius equal to the distance to the boundary (our own).
+
+**Wikipedia:** [Trace operator](https://en.wikipedia.org/wiki/Trace_operator). It says: “The space W¹⁻¹ᐟᵖ,ᵖ(∂Ω) can then be identified as the image of the trace operator”
+
+**Sources:** none listed. No primary source with a working link was found.
+
+### Perimeter as total variation gives the sharp W¹,¹ Sobolev inequality
+
+**Remember:** A function's total slope is the sum of its level sets' perimeters.
+
+*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 49Q20, 26B30. arXiv math.FA, math.AP. Level 3: graduate.
+
+**Definition.** De Giorgi's perimeter of a set E is the total variation of its indicator. It is the supremum of ∫ div φ over E, for smooth compactly supported fields φ with \|φ\| ≤ 1. With it, the coarea formula ∫\|∇u\| = ∫Per({u &gt; t}) dt holds for every u in W¹,¹(ℝⁿ).
+
+**Problem.** For n ≥ 2 and every u in W¹,¹(ℝⁿ), the Lⁿᐟ⁽ⁿ⁻¹⁾ norm of u is at most ‖∇u‖₁/(n ωₙ to the power 1/n). Here ωₙ is the volume of the unit ball, and this inequality is equivalent to the isoperimetric inequality.
+
+**How the definition helps.** The coarea formula splits ‖∇u‖₁ into the perimeters of the level sets, and the isoperimetric inequality bounds each perimeter from below (our own). Writing \|u\| as the integral over t &gt; 0 of the indicators of {\|u\| &gt; t}, Minkowski's inequality adds up these bounds (our own). Conversely, smoothed indicators of a set E have gradient norms tending to Per(E), which gives back the isoperimetric inequality (our own).
+
+**Wikipedia:** [Coarea formula](https://en.wikipedia.org/wiki/Coarea_formula). It says: “Combining the coarea formula with the isoperimetric inequality gives a proof of the Sobolev inequality for W¹,¹ with best constant”
+
+**Sources:**
+
+- [H. Federer and W. H. Fleming, Normal and integral currents, Annals of Mathematics 72 (1960) 458–520](https://doi.org/10.2307/1970227)
+
 ### Sobolev spaces make Dirichlet's principle true
 
 **Remember:** Widen the space until the minimizing sequence has somewhere to converge.
@@ -1105,6 +1279,24 @@
 
 - [Norman G. Meyers and James Serrin, H = W (1964)](https://doi.org/10.1073/pnas.51.6.1055)
 
+### The critical Sobolev space embeds into an exponential Orlicz space
+
+**Remember:** Critical Sobolev functions may be unbounded, but only exponentially rarely large.
+
+*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 46E30. arXiv math.FA, math.AP. Level 3: graduate.
+
+**Definition.** Let φ(t) = exp(\|t\| to the power n/(n − 1)) − 1. Its Orlicz space holds the u with ∫φ(u/λ) ≤ 1 for some λ &gt; 0, normed by the least such λ. On a bounded domain it lies strictly between L∞ and every Lᵠ with q &lt; ∞.
+
+**Problem.** For a bounded Lipschitz domain Ω ⊂ ℝⁿ with n ≥ 2, the space W₀¹,ⁿ(Ω) embeds continuously into this Orlicz space. This is Trudinger's inequality: ∫exp((\|u\|/(C₁‖∇u‖ₙ)) to the power n/(n − 1)) ≤ C₂\|Ω\|.
+
+**How the definition helps.** The embedding sums the bounds ‖u‖ in Lᵠ ≤ Cq¹⁻¹ᐟⁿ‖∇u‖ₙ over the exponential series (our own). Such bounds follow from writing u as a Riesz potential of ∇u (our own). Since a cut-off log log(1/\|x\|) lies in W₀¹,ⁿ, L∞ is too small a target (our own).
+
+**Wikipedia:** [Orlicz space](https://en.wikipedia.org/wiki/Orlicz_space). It says: “This is the analytical content of the Trudinger inequality: For X ⊆ ℝⁿ open and bounded with Lipschitz boundary ∂X, consider the space W₀ᵏ,ᵖ(X) with kp = n and p &gt; 1.”
+
+**Sources:**
+
+- [N. S. Trudinger, On imbeddings into Orlicz spaces and some applications, Indiana University Mathematics Journal 17 (1967) 473–483](https://doi.org/10.1512/iumj.1968.17.17028)
+
 ### The Fourier definition of Bessel potentials makes their orders add
 
 **Remember:** Multiplying powers of one weight adds their exponents.
@@ -1139,6 +1331,24 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### The segment condition makes functions smooth up to the boundary dense
+
+**Remember:** Near every boundary point, one fixed nudge pushes everything inside.
+
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate.
+
+**Definition.** An open set Ω has the segment condition if each boundary point has a neighbourhood U and a nonzero vector y. These must satisfy z + ty ∈ Ω for every z in the closure of Ω ∩ U and every 0 &lt; t &lt; 1. So a small shift moves the nearby part of the closure of Ω into Ω.
+
+**Problem.** If Ω satisfies the segment condition and 1 ≤ p &lt; ∞, restrictions of smooth compactly supported functions on ℝⁿ are dense in W¹,ᵖ(Ω). On the slit disk, the unit disk minus a radius, they are not dense.
+
+**How the definition helps.** Shifting each local piece of u by ty and then mollifying gives functions smooth across the boundary (our own). On the slit disk, take u = ψ(\|x\|)θ(x), with θ the polar angle and ψ a smooth cutoff vanishing near 0 (our own). This u has bounded gradient but jumps across the slit, and W¹,ᵖ limits of functions smooth across the slit cannot jump (our own).
+
+**Paper or page:** [The extension property for domains with one singular point](https://arxiv.org/abs/2110.07565). It says: “If a domain Ω ⊂ ℝⁿ satisfies the segment condition, then the set of restrictions to Ω of functions in C₀∞(ℝⁿ) is dense in W¹,ᵖ(Ω) for 1 ≤ p &lt; ∞.”
+
+**Sources:**
+
+- [The extension property for domains with one singular point (arXiv:2110.07565)](https://arxiv.org/abs/2110.07565)
+
 ### Weak derivatives make first-order Sobolev spaces complete
 
 **Remember:** The integration-by-parts identity survives limits, so the space is closed.
@@ -1152,6 +1362,22 @@
 **How the definition helps.** In a Cauchy sequence for this norm, the functions and their first derivatives converge in Lᵖ to some u and gⱼ (our own). Hölder's inequality passes both sides of the defining identity to the limit, so gⱼ is the weak derivative of u. Continuously differentiable functions alone are not complete: for finite p on (−1, 1), √(x² + ε²) converges in this norm to \|x\|, which has no classical derivative at 0.
 
 **Wikipedia:** [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space). It says: “The derivatives are understood in a suitable weak sense to make the space complete, i.e. a Banach space.”
+
+**Sources:** none listed. No primary source with a working link was found.
+
+### Weak derivatives make Rademacher's theorem a special case of Calderón's
+
+**Remember:** Lipschitz functions are Sobolev functions with the best possible exponent.
+
+*True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26B05. arXiv math.FA, math.CA. Level 3: graduate.
+
+**Definition.** A weak derivative of u is a function g with ∫u ∂ᵢφ = −∫gφ for every smooth compactly supported φ. A Lipschitz function has weak first derivatives in L∞, since its difference quotients are bounded and have weak-star convergent subsequences. So it lies in W¹,ᵖ on every bounded open set, for every p &gt; n.
+
+**Problem.** Every Lipschitz function on an open subset of ℝⁿ is differentiable almost everywhere.
+
+**How the definition helps.** Lipschitz functions lie locally in W¹,ᵖ for p &gt; n, and Calderón proved that such functions are differentiable almost everywhere. His proof applies Morrey's inequality to u minus its linear approximation at a Lebesgue point of ∇u (our own). So the work sits in Morrey's inequality and Lebesgue differentiation, not in the usual proof by directional derivatives (our own).
+
+**Wikipedia:** [Rademacher's theorem](https://en.wikipedia.org/wiki/Rademacher%27s_theorem). It says: “Calderón's theorem is a relatively direct corollary of the Lebesgue differentiation theorem and Sobolev embedding theorem. Rademacher's theorem is a special case, due to the fact that any Lipschitz function on Ω is an element of the space W¹,∞(Ω).”
 
 **Sources:** none listed. No primary source with a working link was found.
 
@@ -1171,6 +1397,22 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### Zero boundary values give Poincaré's inequality on domains bounded in one direction
+
+**Remember:** One bounded direction traps a function that vanishes at the edge.
+
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26D10. arXiv math.FA, math.AP. Level 3: graduate.
+
+**Definition.** W₀¹,ᵖ(Ω) is the closure in W¹,ᵖ of the smooth functions with compact support in Ω. So an inequality between ‖u‖ₚ and ‖∇u‖ₚ needs checking only for such functions, which vanish at both ends of each line across a bounded direction.
+
+**Problem.** If Ω lies in a slab 0 &lt; x₁ &lt; L and 1 ≤ p &lt; ∞, then ‖u‖ₚ ≤ L‖∂₁u‖ₚ on W₀¹,ᵖ(Ω). On all of ℝⁿ no such inequality holds.
+
+**How the definition helps.** For a test function, u(x) is the integral of ∂₁u along the x₁-line from the slab's edge (our own). Hölder's inequality and integration over the line give the bound, and the closure definition carries it to all of W₀¹,ᵖ (our own). On ℝⁿ, dilates u(x/λ) of one test function have ‖u‖ₚ/‖∇u‖ₚ growing like λ (our own).
+
+**Wikipedia:** [Poincaré inequality](https://en.wikipedia.org/wiki/Poincar%C3%A9_inequality). It says: “Let p, so that 1 ≤ p &lt; ∞ and Ω a subset bounded at least in one direction.”
+
+**Sources:** none listed. No primary source with a working link was found.
+
 ### Zero boundary values make gradient norms complete
 
 **Remember:** Zero boundary values let the gradient control the whole function.
@@ -1184,6 +1426,22 @@
 **How the definition helps.** The Poincaré inequality makes the gradient norm equivalent to the full Sobolev norm on H₀¹, which is complete (our own). Zero boundary values are needed: the constant one on a bounded interval lies in the full Sobolev space and has zero gradient (our own).
 
 **Paper or page:** [The S-resolvent estimates for the Dirac operator on hyperbolic and spherical spaces](https://arxiv.org/abs/2504.12725v1). It says: “∥F∥₍L²₎ ≤ Cₚ(Ω)∥F∥ᴅ, F ∈ H₀¹(Ω).”
+
+**Sources:** none listed. No primary source with a working link was found.
+
+### Zero boundary values make Rellich compactness hold on every bounded open set
+
+**Remember:** Functions that vanish at the edge cannot hide in rough boundaries.
+
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 35J25. arXiv math.FA, math.AP. Level 3: graduate.
+
+**Definition.** H₀¹(Ω) is the closure in H¹(Ω) of the smooth functions with compact support in Ω. Extension by zero maps it isometrically into H¹ of a large ball, whatever the shape of the boundary of Ω.
+
+**Problem.** For every bounded open Ω ⊂ ℝⁿ, the inclusion of H₀¹(Ω) into L²(Ω) is compact. For the full space H¹(Ω), the same statement fails on some bounded open sets.
+
+**How the definition helps.** Extension by zero puts H₀¹(Ω) inside H¹ of a ball, where Rellich's theorem holds (our own). For H¹, let Ω be infinitely many disjoint balls Bₖ in one ball, and let fₖ be 1/√\|Bₖ\| on Bₖ and 0 elsewhere (our own). These have zero gradient, unit L² norm and are orthogonal, so no subsequence converges in L² (our own).
+
+**Wikipedia:** [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space). It says: “When Ω is bounded, the injection from H¹₀(Ω) to L²(Ω), is compact.”
 
 **Sources:** none listed. No primary source with a working link was found.
 
@@ -2163,6 +2421,24 @@
 
 - [Bastian Dittrich, Daniel Wachsmuth, The Largest-K-Norm for General Measure Spaces and a DC Reformulation for L⁰-Constrained Problems in Function Spaces, arXiv:2403.19437v2 (2024)](https://arxiv.org/abs/2403.19437v2)
 
+### Capacity defined by the Sobolev norm makes every H¹ function quasicontinuous
+
+**Remember:** Measure exceptional sets with the same norm that measures the functions.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 31B15. arXiv math.FA, math.AP. Level 4: research.
+
+**Definition.** The capacity of an open G ⊂ ℝⁿ is the infimum of ‖v‖² in H¹(ℝⁿ) over all v ≥ 1 almost everywhere on G. Any other set gets the least capacity of an open set containing it. Capacity-zero sets are smaller than null sets: in the plane a segment has measure zero but positive capacity (our own).
+
+**Problem.** Every u in H¹(ℝⁿ) has a quasicontinuous representative: for each ε &gt; 0 it is continuous outside an open set of capacity less than ε. Two quasicontinuous representatives agree outside a set of capacity zero.
+
+**How the definition helps.** The definition bounds the capacity of {\|u\| &gt; λ} by ‖u‖²/λ² for continuous u, so H¹ convergence controls where convergence fails (our own). Pick continuous uₖ → u with ‖uₖ₊₁ − uₖ‖ ≤ 4⁻ᵏ, so {\|uₖ₊₁ − uₖ\| &gt; 2⁻ᵏ} has capacity at most 4⁻ᵏ (our own). By countable subadditivity these sets for k ≥ m have small total capacity, and off them uₖ converges uniformly to a continuous limit (our own).
+
+**Paper or page:** [Domination of nonlinear semigroups generated by regular, local Dirichlet forms](https://arxiv.org/abs/2311.16341). It says: “Let f₁, f₂ : X → ℝ be two quasicontinuous representatives of some f ∈ L²(X, m). Then f₁ = f₂ quasi everywhere on X.”
+
+**Sources:**
+
+- [Domination of nonlinear semigroups generated by regular, local Dirichlet forms (arXiv:2311.16341)](https://arxiv.org/abs/2311.16341)
+
 ### Chains of short steps define Sobolev spaces where continuous curves are missing
 
 **Remember:** Short steps can measure variation even when continuous paths are missing.
@@ -2181,6 +2457,22 @@
 
 - [Emanuele Caputo, Nicola Cavallucci, Sobolev spaces via chains in metric measure spaces, arXiv:2408.15071v1 (2024)](https://arxiv.org/abs/2408.15071v1)
 
+### Extension by zero fails exactly at half-integer orders of smoothness
+
+**Remember:** At half-integer orders, vanishing at the edge is not enough.
+
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 4: research.
+
+**Definition.** On a bounded smooth domain Ω, Hˢ(Ω) holds the restrictions to Ω of functions in Hˢ(ℝⁿ). Hˢ₀(Ω) is the closure in Hˢ(Ω) of the smooth functions with compact support in Ω. The zero extension ũ equals u on Ω and 0 elsewhere.
+
+**Problem.** For s &gt; 1/2, extension by zero is continuous from Hˢ₀(Ω) into Hˢ(ℝⁿ) exactly when s − 1/2 is not an integer. It also fails at s = 1/2, where Hˢ₀(Ω) equals Hˢ(Ω).
+
+**How the definition helps.** For 0 &lt; s &lt; 1, zero extension adds to the seminorm a term comparable to ∫\|u\|²d⁻²ˢ, where d is the boundary distance (our own). So continuity is a Hardy inequality on Hˢ₀(Ω), which holds for s ≠ 1/2 and fails for s = 1/2 (our own). On (0, 1), the constant 1 lies in H¹ᐟ²₀, but ∫1/d diverges (our own).
+
+**Wikipedia:** [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space). It says: “Let s &gt; ½. The map u ↦ ũ is continuous into Hˢ(ℝⁿ) if and only if s is not of the form n + ½ for n an integer.”
+
+**Sources:** none listed. No primary source with a working link was found.
+
 ### Lipschitz-domain harmonic functions of Sobolev order one-half with zero trace vanish
 
 **Remember:** Define the boundary value before asking whether it vanishes.
@@ -2198,6 +2490,25 @@
 **Sources:**
 
 - [Chérif Amrouche, Mohand Moussaoui, Maximal regularity of Dirichlet problem for the Laplacian in Lipschitz domains, arXiv:2509.08543v2 (2025)](https://arxiv.org/abs/2509.08543v2)
+
+### Normalizing by 1 − s makes fractional seminorms tend to gradient norms
+
+**Remember:** Renormalize the blow-up, and fractional smoothness tends to one derivative.
+
+*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 4: research.
+
+**Definition.** For 0 &lt; s &lt; 1 and 1 &lt; p &lt; ∞, Gagliardo's seminorm is ∫∫\|u(x) − u(y)\|ᵖ/\|x − y\|ⁿ⁺ˢᵖ over Ω × Ω. Bourgain, Brezis and Mironescu multiply it by 1 − s. That factor is the rate at which the seminorm of a smooth function blows up as s → 1.
+
+**Problem.** Let Ω be bounded and smooth, 1 &lt; p &lt; ∞ and u in Lᵖ(Ω). As s → 1, (1 − s) times the Gagliardo integral tends to K(n, p)∫\|∇u\|ᵖ when u ∈ W¹,ᵖ(Ω), and to infinity otherwise.
+
+**How the definition helps.** For smooth u, u(x) − u(y) is close to ∇u(x)·(x − y) (our own). The integral of \|h\|ᵖ⁻ⁿ⁻ˢᵖ over the unit ball is \|𝕊ⁿ⁻¹\|/(p(1 − s)), so the factor 1 − s cancels this blow-up (our own). Without the factor, Brezis showed that the integral with s = 1 is finite only for constants on connected domains (our own).
+
+**Paper or page:** [The Bourgain-Brézis-Mironescu formula in arbitrary bounded domains](https://arxiv.org/abs/2012.14505). It says: “If 1 &lt; p &lt; ∞ and f ∈ Lᵖ(Ω), lim s↗1 (1 − s) ∫Ω ∫\|x−y\|&lt;τd(x) \|f(y) − f(x)\|ᵖ/\|x − y\|ⁿ⁺ˢᵖ dy dx = Kₙ,ₚ ∫Ω \|∇f(x)\|ᵖ dx”
+
+**Sources:**
+
+- [H. Brezis, How to recognize constant functions. Connections with Sobolev spaces, Russian Mathematical Surveys 57 (2002) 693–708](https://doi.org/10.1070/RM2002v057n04ABEH000533)
+- [The Bourgain-Brézis-Mironescu formula in arbitrary bounded domains (arXiv:2012.14505)](https://arxiv.org/abs/2012.14505)
 
 ### Upper gradients give Sobolev spaces on metric spaces that match classical ones
 

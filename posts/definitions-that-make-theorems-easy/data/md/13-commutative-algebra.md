@@ -3300,6 +3300,24 @@
 
 - [D. Eisenbud, Homological algebra on a complete intersection, with an application to group representations, Transactions of the American Mathematical Society 260 (1980), 35–64.](https://doi.org/10.1090/s0002-9947-1980-0570778-7)
 
+### Tensoring factorizations of V and W gives one of V + W
+
+**Remember:** Curvatures add under tensor product because the cross terms cancel.
+
+*True by definition.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 18G35. arXiv math.AC, math.AG. Level 4: research.
+
+**Definition.** View a matrix factorization of W as a ℤ/2-graded free module E with an odd map d such that d² = W. The tensor product of (E, d) and (F, d′) is E ⊗ F with the map d ⊗ 1 + 1 ⊗ d′. Here (1 ⊗ d′)(e ⊗ f) = (−1)<sup>\|e\|</sup> e ⊗ d′f.
+
+**Problem.** If E factors V and F factors W over the same ring, then E ⊗ F is a matrix factorization of V + W. In particular, factorizations of V(x) and W(y) give factorizations of V(x) + W(y).
+
+**How the definition helps.** Squaring d ⊗ 1 + 1 ⊗ d′ gives d² ⊗ 1 + 1 ⊗ d′² plus two cross terms (our own). The sign rule makes the cross terms cancel because both maps are odd, so the square is V + W (our own). The work moves into theorems that this product is an equivalence in good cases. Examples are Knörrer periodicity, which tensors with the factorization (u, v) of uv, and the Thom–Sebastiani theorem.
+
+**nLab:** [curved dg-algebra](https://ncatlab.org/nlab/show/curved+dg-algebra). It says: “A curved dg-algebra is like a dg-algebra, but instead of the differential squaring to 0, it squares to the graded commutator with a fixed element of the algebra: its "curvature".”
+
+**Sources:**
+
+- [Horst Knörrer, Cohen–Macaulay modules on hypersurface singularities I, Invent. Math. 88 (1987) 153–164](https://doi.org/10.1007/BF01405095)
+
 ### Weak proregularity makes derived completion agree with completion
 
 **Remember:** Positive Koszul homology dies along the tower of powers.
@@ -3355,6 +3373,26 @@
 **Sources:**
 
 - [D. Eisenbud and F.-O. Schreyer, Betti numbers of graded modules and cohomology of vector bundles, Journal of the American Mathematical Society 22 (2009), 859–888.](https://doi.org/10.1090/s0894-0347-08-00620-6)
+
+### Writing W as a sum of products gives Koszul matrix factorizations
+
+**Remember:** Each product aᵢbᵢ is a factorization, and tensoring adds them up.
+
+*True by definition.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 14B05. arXiv math.AC, math.AG. Level 4: research.
+
+**Definition.** For elements a and b of a ring, the pair (a, b) of 1 × 1 matrices is a matrix factorization of ab. The Koszul matrix factorization of a₁b₁ + ⋯ + aₙbₙ is the tensor product of the n factorizations (aᵢ, bᵢ).
+
+**Problem.** If W = a₁b₁ + ⋯ + aₙbₙ in a commutative ring R, then W has a matrix factorization by two square matrices of size 2ⁿ⁻¹. So every polynomial with W(0) = 0 has one, since W = x₁W₁ + ⋯ + xₙWₙ.
+
+**How the definition helps.** By the tensor product rule, the tensor product of the factorizations (aᵢ, bᵢ) is a factorization of Σ aᵢbᵢ (our own). Its total rank is 2ⁿ, split evenly between the two parts (our own). The 2 × 2 example for x² + y² on Wikipedia is this construction with a = b = (x, y) (our own). The work moves into Dyckerhoff's theorem that, for an isolated critical point at 0, the factorization built from the xᵢ generates the category.
+
+**nLab:** [matrix factorization](https://ncatlab.org/nlab/show/matrix+factorization). It says: “A matrix factorization of an element x in a commutative ring A is an ordered pair of maps of free A-modules (φ:F→G,ψ: G→F) such that φ∘ψ = x·1<sub>G</sub> and ψ∘φ = x·1<sub>F</sub>.”
+
+**Wikipedia:** [Matrix factorization of a polynomial](https://en.wikipedia.org/wiki/Matrix_factorization_of_a_polynomial). It says: “The polynomial x² + y² is irreducible over ℝ\[x,y\], but can be written as”
+
+**Sources:**
+
+- [Tobias Dyckerhoff, Compact generators in categories of matrix factorizations, Duke Math. J. 159 (2011) 223–274](https://doi.org/10.1215/00127094-1415869)
 
 ### Complete intersection dimension gives Serre's criterion for complete intersections
 

@@ -474,6 +474,22 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### Spectral flattening keeps every symmetry, so gapped Hamiltonians retract onto involutions
+
+**Remember:** An odd real function of H keeps every symmetry of H.
+
+*True by definition.* MSC 81Q10 (Selfadjoint operator theory in quantum theory, including spectral analysis), 55R50. arXiv math-ph, cond-mat.mes-hall. Level 3: graduate.
+
+**Definition.** The flattening of an invertible Hermitian matrix H is sign(H) = H\|H\|⁻¹. It is +1 on eigenvectors with positive eigenvalue and −1 on the others. A symmetry class is a set of unitary or antiunitary operators that commute or anticommute with H.
+
+**Problem.** In each symmetry class, the space of gapped Hamiltonians deformation retracts onto the flat ones, those with H² = 1. For example, in class AI with N bands the flat ones form the union of the real Grassmannians Gr(n, N).
+
+**How the definition helps.** sign is an odd real function, so sign(H) commutes with every operator, unitary or antiunitary, that commutes with H, and anticommutes with every one that anticommutes with H. So the path (1 − t)H + t·sign(H) stays in the class, and it stays gapped because each eigenvalue moves between λ and sign(λ) without crossing 0 (our own). The work that remains is to identify the space of flat Hamiltonians with a classifying space of K-theory.
+
+**Wikipedia:** [Periodic table of topological insulators and topological superconductors](https://en.wikipedia.org/wiki/Periodic_table_of_topological_insulators_and_topological_superconductors). It says: “For each of the symmetry classes, the question can be simplified by deforming the Hamiltonian into a "projective" Hamiltonian”
+
+**Sources:** none listed. No primary source with a working link was found.
+
 ### Connected graphs have unique ground modes
 
 **Remember:** Zero energy means one constant per connected component.
@@ -1062,6 +1078,24 @@
 
 - [Graeme Segal, The Definition of Conformal Field Theory](https://doi.org/10.1017/CBO9780511526398.019)
 
+### The Sugawara construction turns translation invariance into the KZ equations
+
+**Remember:** Translation is a Casimir, so derivatives become sums over other points.
+
+*True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B67, 32G34. arXiv math.QA, math-ph. Level 3: graduate.
+
+**Definition.** In the Sugawara construction, L₋₁ = (1/(k+h∨)) Σₐ Σₘ≥₀ Jᵃ₋₁₋ₘ Jᵃₘ, and L₋₁ is the translation operator. On a primary vector v, killed by all modes of positive index, this reduces to L₋₁v = (1/(k+h∨)) Σₐ Jᵃ₋₁Jᵃ₀v.
+
+**Problem.** Let Ψ be a genus-zero conformal block of primary fields at points z₁, …, zₙ, at level k ≠ −h∨. Then (k + h∨) ∂Ψ/∂zᵢ = Σⱼ≠ᵢ ΩᵢⱼΨ/(zᵢ − zⱼ), where Ωᵢⱼ is the Casimir tensor on factors i and j, up to a convention-dependent sign.
+
+**How the definition helps.** Because L₋₁ is translation, it acts on the field at zᵢ as ∂/∂zᵢ, and the Sugawara formula replaces it by (1/(k+h∨)) Σₐ Jᵃ₋₁Jᵃ₀ there. The Ward identity, the invariance of blocks under global currents, moves Jᵃ₋₁ from zᵢ to the other points (our own summary). At zⱼ it acts by Jᵃ₀ divided by zᵢ − zⱼ, up to sign, which gives the Casimir terms. The work moves into the Sugawara theorem that this L₋₁ is the translation operator.
+
+**Wikipedia:** [Knizhnik–Zamolodchikov equations](https://en.wikipedia.org/wiki/Knizhnik%E2%80%93Zamolodchikov_equations). It says: “The Knizhnik–Zamolodchikov equations result from the Sugawara construction of the Virasoro algebra from the affine Lie algebra.”
+
+**Sources:**
+
+- [V. G. Knizhnik, A. B. Zamolodchikov, Current algebra and Wess-Zumino model in two dimensions, Nuclear Physics B 247 (1984)](https://doi.org/10.1016/0550-3213(84)90374-2)
+
 ### Integer levels preserve Chern–Simons phases
 
 **Remember:** Integer levels make a winding change invisible to the phase.
@@ -1099,6 +1133,40 @@
 **Sources:**
 
 - [Daniel S. Freed, Classical Chern–Simons theory, 1](https://doi.org/10.1006/aima.1995.1039)
+
+### BV cohomology turns an expectation value into a cohomology class
+
+**Remember:** Functions are top forms, and top cohomology is one number.
+
+*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 58A12. arXiv math-ph, math.DG. Level 3: graduate.
+
+**Definition.** Let X be a closed connected oriented n-manifold with volume form μ<sub>S</sub> = e<sup>S/ħ</sup>μ. Contraction with μ<sub>S</sub> matches k-vector fields with (n − k)-forms. The BV operator Δ on polyvector fields is the de Rham differential moved across this matching.
+
+**Problem.** For a function f, its class in the degree-0 BV cohomology is ⟨f⟩ times the class of 1. Here ⟨f⟩ = ∫ f μ<sub>S</sub> / ∫ μ<sub>S</sub> is the expectation value of f.
+
+**How the definition helps.** Under the matching, functions are top forms, so degree-0 BV cohomology is the top de Rham cohomology Hⁿ(X) ≅ ℝ, detected by integration. So f − ⟨f⟩ is a divergence, because (f − ⟨f⟩)μ<sub>S</sub> has integral zero and is therefore exact (our own). The work moves into Δ being d by construction and into the fact that top cohomology of a closed connected oriented manifold is ℝ.
+
+**nLab:** [BV-BRST formalism](https://ncatlab.org/nlab/show/BV-BRST+formalism). It says: “regard the cochain cohomology of the deformed complex as the definition of quantum expectation values of observables.”
+
+**Sources:** none listed. No primary source with a working link was found.
+
+### Disjoint intervals make a locally constant prefactorization algebra on ℝ associative
+
+**Remember:** Three intervals in a row give associativity, because both groupings give the same map.
+
+*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 18M60. arXiv math.QA, math-ph. Level 3: graduate.
+
+**Definition.** A prefactorization algebra F on ℝ gives a vector space F(U) for each open set U. It also gives a map F(U₁) ⊗ … ⊗ F(Uₙ) → F(V) whenever the Uᵢ are pairwise disjoint opens inside V, and these maps compose. F is locally constant if F(I) → F(J) is an isomorphism for every inclusion of open intervals I ⊂ J.
+
+**Problem.** For a locally constant prefactorization algebra F on ℝ, the space A = F((0,1)) is a unital associative algebra, with product given by a left and a right subinterval. Every associative algebra arises this way.
+
+**How the definition helps.** Associativity is the composition axiom: the map for (0,⅓), (⅓,⅔), (⅔,1) inside (0,1) factors both through (0,⅔) and through (⅓,1) (our own). Local constancy identifies the values on all intervals, so the product does not depend on the chosen subintervals (our own). The converse is the Wikipedia example. The deeper work is the homotopy version, where locally constant factorization algebras on ℝ correspond to A∞-algebras.
+
+**Wikipedia:** [Factorization algebra](https://en.wikipedia.org/wiki/Factorization_algebra). It says: “Any associative algebra A can be realized as a prefactorization algebra Aᶠ on ℝ.”
+
+**Sources:**
+
+- [Kevin Costello, Owen Gwilliam, Factorization Algebras in Quantum Field Theory, Volume 1, Cambridge University Press (2016)](https://doi.org/10.1017/9781316678626)
 
 ### Unitary conjugation preserves spectral actions
 
@@ -1641,6 +1709,24 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 **Sources:**
 
 - [An introduction to singular stochastic PDEs: Allen-Cahn equations, metastability and regularity structures](https://arxiv.org/abs/1901.07420)
+
+### Chern–Simons theory with ghosts and antifields is the AKSZ model on 𝔤\[1\]
+
+**Remember:** Plug the whole superfield into the Chern–Simons formula.
+
+*True by definition.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory), 81T70, 57R56. arXiv math-ph, hep-th. Level 4: research.
+
+**Definition.** For a Lie algebra 𝔤 with an invariant inner product, take the graded target 𝔤\[1\], with the Chevalley–Eilenberg differential as Q and the inner product as a symplectic form of degree 2. An AKSZ field on a closed oriented 3-manifold M is a superfield 𝒜 in Ω•(M) ⊗ 𝔤 of total degree 1. It packs the ghost, the connection and their two antifields into one form.
+
+**Problem.** The full BV action of Chern–Simons theory is S(𝒜) = ∫<sub>M</sub> (½⟨𝒜, d𝒜⟩ + ⅙⟨𝒜, \[𝒜, 𝒜\]⟩), the Chern–Simons functional of the superfield, and it satisfies the classical master equation.
+
+**How the definition helps.** The AKSZ recipe gives this formula directly: the kinetic term comes from the symplectic form, and the cubic term comes from the Hamiltonian ⅙⟨c, \[c, c\]⟩ of Q. The master equation then holds by the general AKSZ argument. In the older approach one adds ghosts and antifields by hand and checks the master equation term by term (our own).
+
+**nLab:** [AKSZ sigma-model](https://ncatlab.org/nlab/show/AKSZ+sigma-model). It says: “In (AKSZ) it was already noticed that ordinary Chern-Simons theory is a special case of this for ω of grade 2”
+
+**Sources:**
+
+- [M. Alexandrov, M. Kontsevich, A. Schwarz and O. Zaboronsky, The geometry of the master equation and topological quantum field theory, Int. J. Mod. Phys. A 12 (1997) 1405–1429](https://doi.org/10.1142/S0217751X97001031)
 
 ### Heat-kernel weights survive face subdivision
 
@@ -2629,6 +2715,24 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 - [Krzysztof Gawędzki, Rafał R. Suszek and Konrad Waldorf, Global gauge anomalies in two-dimensional bosonic sigma models](https://doi.org/10.1007/s00220-010-1162-0)
 
+### Kan extension of an open theory makes closed states Hochschild homology
+
+**Remember:** A closed string is the universal way to glue open strings cyclically.
+
+*True by definition. Confidence: medium.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 16E40, 18G70. arXiv math.QA, math.AT. Level 4: research.
+
+**Definition.** An open topological conformal field theory assigns chain complexes to intervals, with boundary labels called D-branes, and chain maps to open surfaces. Costello showed that these are Calabi–Yau A∞-categories. The universal open–closed extension is the homotopy left Kan extension along the inclusion of open into open–closed bordisms.
+
+**Problem.** For every Calabi–Yau A∞-category, the homology of the closed states of its universal open–closed theory is the Hochschild homology of the category (Costello).
+
+**How the definition helps.** The Kan extension computes the circle by gluing intervals around it, so its value is a cyclic tensor product of morphism complexes (our own explanation). That cyclic tensor product is the Hochschild complex. The work moved into Costello's cell decompositions of moduli spaces of Riemann surfaces.
+
+**nLab:** [TCFT](https://ncatlab.org/nlab/show/TCFT). It says: “The homology of the chain complex of closed states of the universal extension of an open TCFT to an open-closed TCFT is the Hochschild homology of the corresponding Calabi-Yau category.”
+
+**Sources:**
+
+- [K. Costello, Topological conformal field theories and Calabi–Yau categories, Advances in Mathematics 210 (2007), 165–214](https://doi.org/10.1016/j.aim.2006.06.004)
+
 ### Projectively flat blocks give actions
 
 **Remember:** Transport lines around loops to get the mapping class action.
@@ -2867,6 +2971,24 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 - [Jeff Cheeger and James Simons, Differential characters and geometric invariants](https://doi.org/10.1007/bfb0075216)
 - [Michael J. Hopkins and Isadore M. Singer, Quadratic functions in geometry, topology, and M-theory](https://doi.org/10.4310/jdg/1143642908)
 
+### Levels in H⁴(BG; ℤ) make finite-group levels exactly Dijkgraaf–Witten twists
+
+**Remember:** For finite groups, the Bockstein turns integral four-classes into circle-valued three-classes.
+
+*True by definition.* MSC 81T45 (Topological field theories in quantum mechanics), 20J06, 55R35. arXiv math-ph, math.AT. Level 4: research.
+
+**Definition.** The level of Chern–Simons theory with compact gauge group G is a class in H⁴(BG; ℤ), the degree-four integral cohomology of the classifying space BG. The same definition applies when G is finite.
+
+**Problem.** For a finite group G, Chern–Simons levels are the same as Dijkgraaf–Witten twists: the Bockstein map gives an isomorphism H³(G; U(1)) ≅ H⁴(BG; ℤ).
+
+**How the definition helps.** The exact sequence ℤ → ℝ → U(1) gives a long exact sequence in cohomology. A finite group has zero real cohomology in positive degrees, so the Bockstein map H³(BG; U(1)) → H⁴(BG; ℤ) is an isomorphism (our own). So one definition of level covers both theories. The work moves into the Lie case, where Chern–Weil theory turns the class into an invariant inner product.
+
+**nLab:** [level (Chern-Simons theory)](https://ncatlab.org/nlab/show/level+%28Chern-Simons+theory%29). It says: “the level is identified with a choice of universal characteristic class, hence an element \[c\] ∈ H⁴(BG, ℤ) in the integral cohomology of the classifying space of G.”
+
+**Sources:**
+
+- [R. Dijkgraaf and E. Witten, Topological gauge theories and group cohomology, Communications in Mathematical Physics 129 (1990), 393–429](https://doi.org/10.1007/BF02096988)
+
 ### Spin fillings allow odd Chern–Simons levels
 
 **Remember:** On spin four-manifolds every square is even, so halves are safe.
@@ -2884,6 +3006,25 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 **Sources:**
 
 - [Robbert Dijkgraaf and Edward Witten, Topological gauge theories and group cohomology, section 5](https://doi.org/10.1007/BF02096988)
+
+### The inertia groupoid gives the simple labels of twisted Dijkgraaf–Witten theory
+
+**Remember:** A bundle on the circle is a conjugacy class, with its centralizer as symmetries.
+
+*True by definition. Confidence: medium.* MSC 81T45 (Topological field theories in quantum mechanics), 20C25, 20J06. arXiv math.QA, math.AT. Level 4: research.
+
+**Definition.** Twisted Dijkgraaf–Witten theory with ω ∈ H³(G; U(1)) gives the circle a category of twisted vector bundles on the groupoid of G-bundles on the circle. This is the inertia groupoid: its objects are the elements of G, and conjugation gives its arrows. Transgression turns ω into a 2-cocycle τ(ω) on this groupoid.
+
+**Problem.** The simple objects of the circle category are pairs of a conjugacy class \[g\] and an irreducible τ<sub>g</sub>(ω)-projective representation of the centralizer C<sub>g</sub>. They are also the simple modules of the twisted Drinfeld double D<sup>ω</sup>(G).
+
+**How the definition helps.** The inertia groupoid is equivalent to the disjoint union of the one-object groupoids BC<sub>g</sub> over conjugacy classes. So a twisted vector bundle on it is a twisted representation of each centralizer, with the restricted 2-cocycle (our own). The work moves into Willerton's comparison of this twisted groupoid algebra with the twisted Drinfeld double of Dijkgraaf, Pasquier and Roche.
+
+**nLab:** [transgression in group cohomology](https://ncatlab.org/nlab/show/transgression+in+group+cohomology), [Dijkgraaf-Witten theory](https://ncatlab.org/nlab/show/Dijkgraaf-Witten+theory). It says: “Since the inertia groupoid of the delooping groupoid is equivalent to a disjoint union over conjugacy classes \[g\] ∈ G<sup>ad</sup>/G of delooping groupoids of centralizer subgroups C<sub>g</sub>, with C<sub>e</sub> = G,”
+
+**Sources:**
+
+- [S. Willerton, The twisted Drinfeld double of a finite group via gerbes and finite groupoids, Algebraic &amp; Geometric Topology 8 (2008), 1419–1457](https://doi.org/10.2140/agt.2008.8.1419)
+- [D. S. Freed and F. Quinn, Chern–Simons theory with finite gauge group, Communications in Mathematical Physics 156 (1993), 435–472](https://doi.org/10.1007/BF02096860)
 
 ### The pentagon governs tetrahedron moves
 
@@ -3033,6 +3174,43 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 - [Edward Witten, On flux quantization in M-theory and the effective action](https://doi.org/10.1016/s0393-0440(96)00042-3)
 - [Michael J. Hopkins and Isadore M. Singer, Quadratic functions in geometry, topology, and M-theory](https://doi.org/10.4310/jdg/1143642908)
 
+### The sewing law reduces filling independence to closed manifolds
+
+**Remember:** Two fillings glue into one closed manifold.
+
+*True by definition. Confidence: medium.* MSC 81T50 (Anomalies in quantum field theory), 57R56, 58J28. arXiv math-ph, hep-th. Level 4: research.
+
+**Definition.** Let α be an invertible (n+1)-dimensional theory, and F an n-dimensional theory relative to it, so F(M) lies in the line α(M). A compact (n+1)-manifold X with boundary M gives the reversed manifold X̄, a bordism from M to the empty set, and so a functional α(X̄) on α(M). The filling turns F(M) into the number Z<sub>X</sub>(M) = α(X̄)(F(M)).
+
+**Problem.** For two fillings X and X′ of M, Z<sub>X</sub>(M)/Z<sub>X</sub>′(M) = α(X′ ∪<sub>M</sub> X̄)/α(X′ ∪<sub>M</sub> X̄′). So if α takes the value 1 on every closed (n+1)-manifold, Z<sub>X</sub>(M) does not depend on the filling.
+
+**How the definition helps.** Since α(M) is a line, the two functionals α(X̄) and α(X̄′) can be compared on any nonzero vector, for example α(X′) instead of F(M) (our own). The sewing law turns each pairing into the value of α on a closed glued manifold (our own). The work moves into constructing α with a sewing law; for fermions this is the Dai–Freed theorem on the exponentiated eta invariant.
+
+**Wikipedia:** [Anomaly (physics)](https://en.wikipedia.org/wiki/Anomaly_%28physics%29). It says: “There is also a formulation of both perturbative local and nonperturbative global description of anomaly inflow in terms of Atiyah, Patodi, and Singer eta invariant in one higher dimension.”
+
+**Sources:**
+
+- [Xianzhe Dai and Daniel S. Freed, η-invariants and determinant lines, Journal of Mathematical Physics 35 (1994) 5155–5194](https://doi.org/10.1063/1.530747)
+- [Edward Witten and Kazuya Yonekura, Anomaly inflow and the η-invariant, Memorial Volume for Shoucheng Zhang (2021) 283–352](https://doi.org/10.1142/9789811231711_0014)
+
+### The Wess–Zumino consistency condition is the Lie algebra cocycle condition
+
+**Remember:** The gauge variation of an action is automatically a closed one-cochain.
+
+*True by definition.* MSC 81T50 (Anomalies in quantum field theory), 17B56, 81T70. arXiv hep-th, math-ph. Level 4: research.
+
+**Definition.** Let the gauge Lie algebra 𝔤 act on the space 𝒜 of connections by vector fields X ↦ X̂, with signs chosen to preserve brackets. If W is the effective action, a function on 𝒜, its anomaly is A(X) = X̂W, the change of W under the infinitesimal gauge transformation X.
+
+**Problem.** The anomaly satisfies X̂A(Y) − ŶA(X) = A(\[X, Y\]) for all X and Y in 𝔤. So A is a one-cocycle in the Chevalley–Eilenberg complex of 𝔤 with values in functions on 𝒜. A local counterterm F added to W changes A by the coboundary of F.
+
+**How the definition helps.** A is the coboundary of the zero-cochain W, and the coboundary of a coboundary is zero (our own). Concretely, X̂ŶW − ŶX̂W = \[X̂, Ŷ\]W, and this is A(\[X, Y\]) because X ↦ X̂ preserves brackets (our own). W itself is not local, so A can still be nonzero in the cohomology of local cochains, the degree-one BRST cohomology of the nLab (our own). The work moves into computing this class, by descent from the anomaly polynomial (our own).
+
+**nLab:** [quantum anomaly](https://ncatlab.org/nlab/show/quantum+anomaly). It says: “The fact that the anomaly sits in degree-1 BRST cohomology corresponds to the consistency condition”
+
+**Sources:**
+
+- [Julius Wess and Bruno Zumino, Consequences of anomalous Ward identities, Physics Letters B 37 (1971) 95–97](https://doi.org/10.1016/0370-2693(71)90582-X)
+
 ### Twisted spin lifts test brane anomalies
 
 **Remember:** The brane’s spinᶜ obstruction must match the B-field.
@@ -3050,6 +3228,131 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 **Sources:**
 
 - [Daniel S. Freed and Edward Witten, Anomalies in string theory with D-branes](https://doi.org/10.4310/ajm.1999.v3.n4.a6)
+
+### Two cancellations of the same anomaly differ by an invertible theory
+
+**Remember:** Paths between two points form a torsor for the loops.
+
+*True by definition.* MSC 81T50 (Anomalies in quantum field theory), 55P42, 57R56. arXiv math-ph, math.AT. Level 4: research.
+
+**Definition.** In the Freed–Hopkins model, a topological anomaly theory for n-dimensional theories is a map of spectra α: MTH → Σⁿ⁺¹ I\_ℂˣ. A cancellation, or trivialization, of α is a homotopy from α to the constant map.
+
+**Problem.** If α has a trivialization, the homotopy classes of trivializations form a torsor for \[MTH, Σⁿ I\_ℂˣ\] = Hom(Ωᴴₙ, ℂˣ). So two cancellations of the same anomaly differ by stacking with an n-dimensional invertible theory, given by a bordism character.
+
+**How the definition helps.** Homotopy classes of paths from α to 0 in the mapping space form a torsor under its loops at 0, and the loop spectrum of Σⁿ⁺¹ I\_ℂˣ is Σⁿ I\_ℂˣ (our own). The defining property of I\_ℂˣ then gives the characters (our own). The work moves into the model itself: the theorem that topological invertible theories are such maps of spectra.
+
+**nLab:** [invertible field theory](https://ncatlab.org/nlab/show/invertible+field+theory). It says: “The proposal to understand quantum anomalies of lower-dimensional non-invertible (and possibly non-topological) quantum field theories as invertible topological field theories”
+
+**Sources:**
+
+- [Daniel S. Freed, Anomalies and invertible field theories, Proceedings of Symposia in Pure Mathematics 88 (2014) 25–45](https://doi.org/10.1090/pspum/088/01462)
+- [Daniel S. Freed and Michael J. Hopkins, Reflection positivity and invertible topological phases, Geometry &amp; Topology 25 (2021) 1165–1330](https://doi.org/10.2140/gt.2021.25.1165)
+
+### Equivariant parameters give the Coulomb branch a map with commuting coordinates
+
+**Remember:** A commutative subalgebra of the quantization Poisson-commutes classically.
+
+*True by definition. Confidence: medium.* MSC 81T60 (Supersymmetric field theories in quantum mechanics), 55N91, 53D17. arXiv math.RT, hep-th. Level 4: research.
+
+**Definition.** The equivariant cohomology of a point, H\*<sub>G</sub>(pt) = ℂ\[𝔱\]<sup>W</sup>, acts on G(𝒪)-equivariant homology and sits inside the Coulomb branch ring and its quantization A\_ħ. This gives a map from the Coulomb branch to 𝔱/W.
+
+**Problem.** The coordinate functions of the map from the Coulomb branch to 𝔱/W Poisson-commute. With the dimension count dim = 2 rank G, the map is an integrable system.
+
+**How the definition helps.** ℂ\[𝔱\]<sup>W</sup> is a commutative subalgebra of the quantized algebra A\_ħ, so the Poisson bracket of two of its elements is zero (our own). The work moves into the dimension (our own summary). Localization to the torus shows that the Coulomb branch is birational to (𝔱 × T∨)/W, of dimension 2 rank G.
+
+**nLab:** [Coulomb branch](https://ncatlab.org/nlab/show/Coulomb+branch). It says: “the Coulomb branch is defined as the spectrum of the ring given by equivariant Borel-Moore homology H<sub>•</sub><sup>G\_𝒪</sup>(ℛ) with convolution product.”
+
+**Sources:**
+
+- [A. Braverman, M. Finkelberg, H. Nakajima, Towards a mathematical definition of Coulomb branches of 3-dimensional N = 4 gauge theories, II, Adv. Theor. Math. Phys. 22 (2018) 1071–1147](https://doi.org/10.4310/ATMP.2018.v22.n5.a1)
+
+### The homology definition makes the pure torus Coulomb branch T\*T∨
+
+**Remember:** Torus Grassmannian is a lattice of points, so homology is a group ring.
+
+*True by definition.* MSC 81T60 (Supersymmetric field theories in quantum mechanics), 55N91, 22E67. arXiv math.RT, hep-th. Level 4: research.
+
+**Definition.** Let G be a complex reductive group and N a representation, called the matter. Braverman, Finkelberg and Nakajima define the Coulomb branch as the spectrum of the G(𝒪)-equivariant Borel–Moore homology of a space ℛ of triples, with convolution product. For N = 0, ℛ is the affine Grassmannian of G.
+
+**Problem.** For a complex torus T and no matter, the Coulomb branch is 𝔱 × T∨, the cotangent bundle of the dual torus.
+
+**How the definition helps.** The reduced affine Grassmannian of T is the discrete lattice X\_\*(T), and each point contributes H<sub>T</sub>(pt) = ℂ\[𝔱\] (our own). Convolution adds lattice points, so the ring is ℂ\[𝔱\] ⊗ ℂ\[X\_\*(T)\], and ℂ\[X\_\*(T)\] is the coordinate ring of the dual torus T∨ (our own). For nonabelian G with matter the work returns: Euler classes of the matter enter the products, and one needs commutativity and finite generation (our own).
+
+**nLab:** [Coulomb branch](https://ncatlab.org/nlab/show/Coulomb+branch). It says: “If N=0, this gives the Bezrukavnikov-Finkelberg-Mirkovic (BFM) space for the Langlands dual ᴸG.”
+
+**Sources:**
+
+- [A. Braverman, M. Finkelberg, H. Nakajima, Towards a mathematical definition of Coulomb branches of 3-dimensional N = 4 gauge theories, II, Adv. Theor. Math. Phys. 22 (2018) 1071–1147](https://doi.org/10.4310/ATMP.2018.v22.n5.a1)
+
+### The super semigroup structure forces (1\|1) partition functions to be constant integers
+
+**Remember:** The Hamiltonian is a square, so the supertrace counts only zero modes.
+
+*True by definition. Confidence: medium.* MSC 81T60 (Supersymmetric field theories in quantum mechanics), 58J20, 58A50. arXiv math-ph, math.AT. Level 4: research.
+
+**Definition.** A (1\|1)-dimensional Euclidean field theory assigns an operator E(I<sub>t,θ</sub>) on a ℤ/2-graded space to each super interval, with length t &gt; 0 and odd parameter θ. Gluing makes super intervals a super semigroup with product (t,θ)(t′,θ′) = (t + t′ + θθ′, θ + θ′). The partition function Z(t) is the value on the circle of length t, a supertrace.
+
+**Problem.** In a (1\|1)-dimensional Euclidean field theory, E(I<sub>t,θ</sub>) = exp(−tD² + θD) for one odd operator D. If exp(−tD²) is trace class, then Z(t) = str exp(−tD²) does not depend on t and is an integer; for a spin manifold M it is Â(M).
+
+**How the definition helps.** The product rule says that the odd generator squares to the even one. So the generator in the t direction is −D² for an odd operator D (our own). On each nonzero eigenspace of D², D swaps the even and odd parts isomorphically, so they cancel in the supertrace and leave the index of D. The work moves into the analytic conditions and, for a spin manifold, into the Atiyah–Singer index theorem.
+
+**nLab:** [(1\|1)-dimensional Euclidean field theories and K-theory](https://ncatlab.org/nlab/show/%281%7C1%29-dimensional+Euclidean+field+theories+and+K-theory). It says: “So due to supersymmetry, the partition function has two very special properties: it is constant -- in that it does not depend on t, it takes integer values”
+
+**Sources:**
+
+- [Henning Hohnhold, Stephan Stolz and Peter Teichner, From minimal geodesics to supersymmetric field theories, CRM Proceedings and Lecture Notes 50 (2010) 207–274](https://doi.org/10.1090/crmp/050/20)
+
+### Torus partition functions ignore the choice of lattice basis by definition
+
+**Remember:** A function of tori cannot see which lattice basis you chose.
+
+*True by definition. Confidence: medium.* MSC 81T60 (Supersymmetric field theories in quantum mechanics), 11F11, 55N34. arXiv math.AT, math-ph. Level 4: research.
+
+**Definition.** Stolz and Teichner define a (2\|1)-dimensional Euclidean field theory as a smooth symmetric monoidal functor from bordisms of (2\|1)-dimensional Euclidean supermanifolds to topological vector spaces. Its partition function Z(τ) is its value on the flat torus ℂ/(ℤ + ℤτ), a closed bordism. So Z is a function on tori up to isometry.
+
+**Problem.** The partition function of a (2\|1)-dimensional Euclidean field theory of degree zero is an integral weakly holomorphic modular function: SL₂(ℤ)-invariant, holomorphic in τ, with integer q-coefficients. Every such function arises this way (Stolz–Teichner).
+
+**How the definition helps.** For A in SL₂(ℤ), the lattices of τ and Aτ differ only by a change of basis and a complex scale factor (our own). So the definition gives invariance under change of basis for free. The rest is analytic (our own summary): supersymmetry removes the dependence on scale and makes Z holomorphic. The structure of the space of states makes the coefficients integers.
+
+**nLab:** [(2\|1)-dimensional Euclidean field theories and tmf](https://ncatlab.org/nlab/show/%282%7C1%29-dimensional+Euclidean+field+theories+and+tmf). It says: “There is a precise definition of (2\|1)-EFTs E such that the partition function Z<sub>E</sub> is an integral modular function”
+
+**Sources:**
+
+- [Stephan Stolz and Peter Teichner, Supersymmetric field theories and generalized cohomology, in Mathematical Foundations of Quantum Field Theory and Perturbative String Theory, Proc. Sympos. Pure Math. 83 (2011) 279–340](https://doi.org/10.1090/pspum/083/2742432)
+
+### AKSZ actions solve the master equation because their differential squares to zero
+
+**Remember:** The action generates d plus Q, and d plus Q squares to zero.
+
+*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 58A50, 81T45. arXiv math-ph, hep-th. Level 4: research.
+
+**Definition.** Let Σ be a closed oriented (n+1)-manifold and X a graded manifold with a symplectic form ω of degree n and a homological vector field Q, one with Q² = 0, that preserves ω. The AKSZ field space is the graded mapping space Maps(T\[1\]Σ, X). Transgressing ω gives it a symplectic form of degree −1, and the AKSZ action S is a Hamiltonian for the vector field d\_Σ + Q.
+
+**Problem.** The AKSZ action satisfies the classical master equation {S, S} = 0, so it defines a classical BV theory.
+
+**How the definition helps.** The bracket {S, S} is a Hamiltonian for the square of d\_Σ + Q, and that square vanishes because d\_Σ² = 0, Q² = 0 and the two act on different factors. A Hamiltonian of the zero vector field is locally constant, and {S, S} has degree 1, so it is zero (our own). The work moves into building the symplectic form on mapping space and showing that d\_Σ + Q is Hamiltonian, which uses that Σ is closed and that the degrees match.
+
+**nLab:** [AKSZ sigma-model](https://ncatlab.org/nlab/show/AKSZ+sigma-model). It says: “One nice aspect of this construction is that it follows immediately that the full Hamiltonian S on mapping space satisfies {S, S} = 0.”
+
+**Sources:**
+
+- [M. Alexandrov, M. Kontsevich, A. Schwarz and O. Zaboronsky, The geometry of the master equation and topological quantum field theory, Int. J. Mod. Phys. A 12 (1997) 1405–1429](https://doi.org/10.1142/S0217751X97001031)
+
+### As a derived critical locus, the classical BV complex carries its antibracket
+
+**Remember:** The differential is a bracket with S, so it respects the bracket.
+
+*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 53D17, 14A30. arXiv math-ph, math.AG. Level 4: research.
+
+**Definition.** For a function S on a smooth manifold X, the classical BV complex is the algebra of polyvector fields, with k-vector fields in degree −k and differential contraction with dS. These are the functions on the derived critical locus of S, which is the shifted cotangent bundle T\*\[−1\]X with differential {S, −}.
+
+**Problem.** The Schouten bracket makes the classical BV complex a differential graded Poisson 0-algebra. The differential squares to zero and is a derivation of both the product and the bracket.
+
+**How the definition helps.** Contraction with dS equals, up to sign, the Schouten bracket with the function S. So the Jacobi identity of the Schouten bracket makes it a derivation of the bracket, and its square is the bracket with {S, S}, which is zero because the bracket of two functions vanishes (our own). The general version, that a (−1)-shifted symplectic structure induces such a bracket, is the work of Pantev, Toën, Vaquié, Vezzosi and Calaque.
+
+**nLab:** [BV-BRST formalism](https://ncatlab.org/nlab/show/BV-BRST+formalism). It says: “A classical BV complex is a cochain complex equipped with the structure of a Poisson 0-algebra.”
+
+**Sources:** none listed. No primary source with a working link was found.
 
 ### Boundary obstructions live in degree two
 
@@ -3266,6 +3569,24 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 **Sources:**
 
 - [James Maunder, Homotopy transfer for L-infinity structures and the BV-formalism](https://arxiv.org/abs/2408.12461v1)
+
+### The Beilinson–Drinfeld relation makes the bracket null-homotopic once ħ is inverted
+
+**Remember:** The bracket is the differential's commutator with multiplication, so it is homotopically zero.
+
+*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 17B63. arXiv math-ph, math.QA. Level 4: research.
+
+**Definition.** A Beilinson–Drinfeld algebra is a graded commutative algebra over ℝ\[\[ħ\]\] with a differential Δ and a Poisson bracket {−,−} of degree one. They satisfy Δ(ab) = (Δa)b + (−1)<sup>\|a\|</sup>aΔb + ħ{a,b}. Costello and Gwilliam use these algebras for quantum observables in the Batalin–Vilkovisky formalism.
+
+**Problem.** After ħ is inverted, the bracket is chain homotopic to zero as a map A ⊗ A → A. So the bracket of any two Δ-closed elements is Δ-exact: ħ{a,b} = Δ(ab).
+
+**How the definition helps.** The defining relation says that ħ{−,−} is the commutator of Δ with the multiplication map m. A commutator with the differential is null-homotopic, here with homotopy m/ħ (our own). At ħ = 0 this homotopy disappears, so the classical limit keeps a genuine shifted Poisson bracket. The work moves into the quantization itself: building a Beilinson–Drinfeld algebra with a given classical limit.
+
+**nLab:** [Beilinson-Drinfeld algebra](https://ncatlab.org/nlab/show/Beilinson-Drinfeld+algebra). It says: “Accordingly, in the context of BD-algebra then for ħ ≠ 0 the bracket is actually trivial up to homotopy.”
+
+**Sources:**
+
+- [Kevin Costello, Owen Gwilliam, Factorization Algebras in Quantum Field Theory, Volume 2, Cambridge University Press (2021)](https://doi.org/10.1017/9781316678664)
 
 ### The master action gives a differential
 

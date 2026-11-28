@@ -1868,6 +1868,22 @@
 
 - [A. V. Skorokhod, Limit Theorems for Stochastic Processes, Theory of Probability and Its Applications 1 (1956)](https://doi.org/10.1137/1101022)
 
+### Least superharmonic majorants make the contact set the optimal stopping region
+
+**Remember:** Keep walking while the expected reward beats the payoff in hand.
+
+*Makes the theorem clean to state or prove.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 35R35. arXiv math.PR, math.AP. Level 3: graduate.
+
+**Definition.** Run Brownian motion from x in a bounded domain, stop it no later than its exit, and receive the payoff ψ at the stopped position. The value u(x) is the largest expected payoff over all stopping times. This value is the least superharmonic function above ψ with boundary values ψ, so it solves the obstacle problem.
+
+**Problem.** For a continuous payoff ψ, the first time the motion reaches the contact set {u = ψ} is an optimal stopping time. The contact set includes the boundary, so this time comes no later than the exit.
+
+**How the definition helps.** Because u is superharmonic and above ψ, it is a supermartingale along Brownian paths, so it bounds every expected payoff (our own). Off the contact set u is harmonic, so it is a martingale until the path hits the contact set, where u = ψ (our own). So stopping there attains u; the work moved into identifying the value with this majorant (our own).
+
+**Wikipedia:** [Obstacle problem](https://en.wikipedia.org/wiki/Obstacle_problem). It says: “The stopping criterion is simply that one should stop upon reaching the contact set.”
+
+**Sources:** none listed. No primary source with a working link was found.
+
 ### The cumulative event test makes minima and maxima stopping times
 
 **Remember:** Whether the stop has happened by time t is known at t.
@@ -2316,6 +2332,24 @@
 
 - [Feynman-Kac formula for the heat equation driven by time-homogeneous white noise potential](https://arxiv.org/abs/2108.12406)
 
+### Wasserstein-Lipschitz coefficients make McKean–Vlasov equations well posed
+
+**Remember:** Measure laws by coupling, and the self-referential equation contracts.
+
+*Makes the theorem clean to state or prove.* MSC 60H10 (Stochastic ordinary differential equations (aspects of stochastic analysis)), 35Q84. arXiv math.PR. Level 3: graduate.
+
+**Definition.** A McKean–Vlasov equation dXₜ = b(Xₜ, μₜ) dt + σ(Xₜ, μₜ) dWₜ has coefficients that depend on μₜ, the law of the solution itself. The coefficients are Lipschitz in the point and in the law. Laws are compared by the Wasserstein distance W₂, the least L² distance between random variables with those laws.
+
+**Problem.** If b and σ are globally Lipschitz in this sense and X₀ has finite variance, the McKean–Vlasov equation has a unique strong solution on every interval \[0,T\]. Its law is the unique solution of the nonlinear Fokker–Planck equation.
+
+**How the definition helps.** Freeze a path of laws, solve the ordinary SDE, and take the law of its solution; a solution is a fixed point of this map (our own). W₂ is at most the L² distance of any pair of random variables with the given laws (our own). So standard SDE estimates make the map contract over short times (our own). Repeating it covers \[0,T\] (our own).
+
+**Wikipedia:** [McKean–Vlasov process](https://en.wikipedia.org/wiki/McKean%E2%80%93Vlasov_process). It says: “Then for any T&gt;0 there is a unique strong solution to the McKean-Vlasov system of equations on \[0,T\]. Furthermore, its law is the unique solution to the non-linear Fokker–Planck equation”
+
+**Sources:**
+
+- [A.-S. Sznitman, Topics in propagation of chaos, École d'Été de Probabilités de Saint-Flour XIX — 1989, Lecture Notes in Mathematics 1464 (1991), 165–251](https://doi.org/10.1007/bfb0085169)
+
 ### Weak solutions give Tanaka's equation a solution where strong solutions fail
 
 **Remember:** Let the solution pick its own noise, and Tanaka's equation works.
@@ -2333,6 +2367,64 @@
 **Sources:**
 
 - [T. Yamada and S. Watanabe, On the uniqueness of solutions of stochastic differential equations, Journal of Mathematics of Kyoto University 11 (1971)](https://doi.org/10.1215/kjm/1250523691)
+
+### Hilbert–Schmidt integrals show stochastic heat solutions are functions only in dimension one
+
+**Remember:** White noise is integrable only against Hilbert–Schmidt operators.
+
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35R60, 35K05. arXiv math.PR, math.AP. Level 3: graduate.
+
+**Definition.** Let W be a cylindrical Wiener process on a Hilbert space U, a model of white noise whose covariance is the identity. The stochastic integral ∫Φ dW of operators Φ(s) from U to a Hilbert space H is defined exactly when ∫‖Φ(s)‖²HS ds is finite. Here ‖Φ‖²HS, the squared Hilbert–Schmidt norm, is the sum of ‖Φeᵢ‖² over an orthonormal basis (eᵢ), and the Itô isometry gives E‖∫Φ dW‖² = E∫‖Φ‖²HS ds.
+
+**Problem.** On the d-dimensional torus, the stochastic convolution ∫₀ᵗ exp((t−s)Δ) dW(s), with W space-time white noise, is an L²-valued random variable exactly when d = 1. So the linear stochastic heat equation has a function-valued mild solution only in dimension one.
+
+**How the definition helps.** By the Itô isometry, the question is only whether ∫₀ᵗ ‖exp(sΔ)‖²HS ds is finite (our own). This number is t plus the sum of (1 − exp(−2t\|k\|²))/(2\|k\|²) over the nonzero k in ℤᵈ (our own). That sum is finite exactly when the sum of 1/\|k\|² is finite, that is, when d = 1 (our own).
+
+**Wikipedia:** [Stochastic partial differential equation](https://en.wikipedia.org/wiki/Stochastic_partial_differential_equation). It says: “For dimensions two and higher, solutions are not even function-valued, but can be made sense of as random distributions.”
+
+**Paper or page:** [Introduction to SPDEs from Probability and PDE](https://arxiv.org/abs/2111.13160v3). It says: “is a continuous, H-valued, square integrable, local martingale.”
+
+**Sources:**
+
+- [A. Mayorcas, Introduction to SPDEs from Probability and PDE, arXiv:2111.13160](https://arxiv.org/abs/2111.13160)
+- [G. Da Prato and J. Zabczyk, Stochastic Equations in Infinite Dimensions, Cambridge University Press (1992)](https://doi.org/10.1017/CBO9780511666223)
+
+### Mild solutions let one-dimensional stochastic Allen–Cahn be solved by a fixed point
+
+**Remember:** Integrate the heat flow, and derivatives of the solution never appear.
+
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35K57, 35R60. arXiv math.PR, math.AP. Level 3: graduate.
+
+**Definition.** A mild solution of ∂ₜφ = Δφ + F(φ) + ξ satisfies φ(t) = exp(tΔ)φ₀ + ∫₀ᵗ exp((t−s)Δ)F(φ(s)) ds + Z(t), where exp(tΔ) is the heat semigroup. Here Z, the stochastic convolution, solves the linear equation driven by the noise ξ. No derivative of φ appears, so φ needs only to be a continuous function.
+
+**Problem.** With space-time white noise and locally Lipschitz F on the one-dimensional torus, the equation has a unique maximal mild solution, continuous in space and time. For the Allen–Cahn term F(φ) = φ − φ³, this solution exists for all time (our own).
+
+**How the definition helps.** In dimension one Z is a continuous function, so the mild equation is a fixed-point problem with a continuous random forcing (our own). The contraction mapping theorem solves it path by path (our own). The solution is nowhere differentiable in space, so the equation cannot hold in the classical sense (our own).
+
+**Paper or page:** [An introduction to singular stochastic PDEs: Allen-Cahn equations, metastability and regularity structures](https://arxiv.org/abs/1901.07420v2). It says: “admits a unique maximal local mild solution φ taking values in 𝒞⁰. Moreover, this solution has continuous sample paths”
+
+**Sources:**
+
+- [N. Berglund, An introduction to singular stochastic PDEs: Allen–Cahn equations, metastability and regularity structures, arXiv:1901.07420](https://arxiv.org/abs/1901.07420)
+- [G. Da Prato and J. Zabczyk, Stochastic Equations in Infinite Dimensions, Cambridge University Press (1992)](https://doi.org/10.1017/CBO9780511666223)
+
+### Monotone coercive operators give unique variational solutions of stochastic PDE
+
+**Remember:** Monotone drifts cannot push two solutions apart.
+
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 47H05, 35K92. arXiv math.PR, math.AP. Level 3: graduate.
+
+**Definition.** A variational solution of du = A(u) dt + B(u) dW uses a Gelfand triple V ⊂ H ⊂ V\*. Here V is a reflexive space inside a Hilbert space H, and H is identified with its own dual. The solution lies in L²(0,T;V), has continuous paths in H, and satisfies the equation as an identity in V\*.
+
+**Problem.** Let A and B be coercive, monotone, of linear growth and hemicontinuous. Then each square-integrable initial value has exactly one variational solution, and E supₜ ‖u(t)‖²H is finite.
+
+**How the definition helps.** Itô's formula for ‖u‖²H in the Gelfand triple, due to Krylov and Rozovskii, turns monotonicity into E‖u(t) − v(t)‖²H ≤ exp(Ct) E‖u(0) − v(0)‖²H (our own). Existence comes from Galerkin approximations and Minty's monotonicity trick, which identifies the weak limit of A(uₙ) without strong compactness (our own). With growth of order p − 1 in place of linear growth, the same method covers the stochastic p-Laplace and porous medium equations (our own).
+
+**Paper or page:** [Introduction to SPDEs from Probability and PDE](https://arxiv.org/abs/2111.13160v3). It says: “Then there exists a unique, weak solution (uₜ)ₜ∈\[0,T\] to , in the sense of Definition . Furthermore, 𝔼(supₜ∈\[0,T\] ‖uₜ‖²H) &lt; ∞.”
+
+**Sources:**
+
+- [N. V. Krylov and B. L. Rozovskii, Stochastic evolution equations, Journal of Soviet Mathematics 16 (1981), 1233–1277](https://doi.org/10.1007/bf01084893)
 
 ### Test functions realize white noise
 
@@ -2745,6 +2837,190 @@
 
 - [A scaling limit of the parabolic Anderson model with exclusion interaction](https://arxiv.org/abs/2103.13479)
 
+### Asymptotic strong Feller gives unique ergodicity for degenerately forced Navier–Stokes
+
+**Remember:** Smoothing need not happen now, only eventually.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 37L40, 76D05. arXiv math.PR. Level 4: research.
+
+**Definition.** A Markov semigroup is asymptotically strong Feller at x if, for some times tₙ → ∞, transition probabilities from points near x become close as n grows. Closeness is measured by Wasserstein distances for metrics dₙ that increase to the metric equal to 1 for all distinct points. It asks for smoothing only in the limit of long times, not at a fixed time.
+
+**Problem.** If a Markov semigroup is asymptotically strong Feller at a point in the support of every invariant measure, it has at most one invariant measure. So the two-dimensional stochastic Navier–Stokes equations forced in only a few Fourier modes have exactly one invariant measure.
+
+**How the definition helps.** A point where the property holds cannot lie in the supports of two distinct ergodic invariant measures, so only one can exist (our own). With noise in a few modes the strong Feller property is not known, since the nonlinearity spreads the noise to other modes only gradually (our own). The work went into a Malliavin-calculus bound for the derivative of the semigroup with a remainder that decays in time (our own).
+
+**Paper or page:** [Ergodicity for the hyperbolic P(Φ)<sub>2</sub>-model](https://arxiv.org/abs/2310.02190v1). It says: “The semigroup Pₜ has the asymptotic strong Feller property”
+
+**Sources:**
+
+- [M. Hairer and J. C. Mattingly, Ergodicity of the 2D Navier–Stokes equations with degenerate stochastic forcing, Annals of Mathematics 164 (2006), 993–1032](https://doi.org/10.4007/annals.2006.164.993)
+
+### Cole–Hopf solutions give the KPZ equation a global solution
+
+**Remember:** Exponentiate the height, and the nonlinearity becomes multiplicative noise.
+
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35R60, 82C24. arXiv math.PR. Level 4: research.
+
+**Definition.** The Cole–Hopf solution of the KPZ equation ∂ₜh = ∂ₓ²h + (∂ₓh)² + ξ, with ξ space-time white noise, is h = log Z. Here Z solves the linear stochastic heat equation ∂ₜZ = ∂ₓ²Z + Zξ in the Itô sense, with Z(0) = exp(h(0)). This avoids the square of ∂ₓh, a distribution with no square.
+
+**Problem.** For every continuous initial height on the circle, the Cole–Hopf solution of the KPZ equation exists for all time and has continuous paths.
+
+**How the definition helps.** The stochastic heat equation is linear, so it has a global solution, and by Mueller's theorem Z stays positive, so log Z exists for all time (our own). Formally, Itô's formula turns log Z into KPZ with an infinite constant subtracted, so the definition already contains the renormalisation (our own). Bertini and Giacomin used it to show that height functions of weakly asymmetric exclusion converge to KPZ (our own).
+
+**Wikipedia:** [Kardar–Parisi–Zhang equation](https://en.wikipedia.org/wiki/Kardar%E2%80%93Parisi%E2%80%93Zhang_equation). It says: “ordinarily, tempered distributions have no square, but the divergence associated with the KPZ model can be mollified after applying the Hopf-Cole transformation.”
+
+**Sources:**
+
+- [C. Mueller, On the support of solutions to the heat equation with noise, Stochastics and Stochastic Reports 37 (1991), 225–245](https://doi.org/10.1080/17442509108833738)
+- [L. Bertini and G. Giacomin, Stochastic Burgers and KPZ equations from particle systems, Communications in Mathematical Physics 183 (1997), 571–607](https://doi.org/10.1007/s002200050044)
+
+### Continuity in the model makes renormalised three-dimensional Allen–Cahn solutions converge
+
+**Remember:** Renormalise the noise data, not the equation, and continuity does the rest.
+
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 81T08, 60L30. arXiv math.PR, math-ph. Level 4: research.
+
+**Definition.** In regularity structures, a model is the random data Π, built from the noise, that give meaning to the products in local expansions of the solution. Renormalisation is a change of model that subtracts diverging constants inside Π. Solutions built from the changed model solve the same equation with explicit extra terms.
+
+**Problem.** With smoothed noise ξδ in three dimensions, solutions of ∂ₜφ = Δφ + (1 + Cδ)φ − φ³ + ξδ converge in probability for suitable constants Cδ → ∞. The limit, the dynamic Φ⁴₃ model, exists locally in time and does not depend on the smoothing.
+
+**How the definition helps.** Hairer's theorem makes the solution a continuous function of the initial data and the model (our own). So convergence of solutions reduces to convergence of the renormalised models, a statement about finitely many explicit random distributions, each a polynomial in the Gaussian noise (our own). The models without renormalisation do not converge, which is why the counterterm Cδφ is needed (our own).
+
+**Paper or page:** [An introduction to singular stochastic PDEs: Allen-Cahn equations, metastability and regularity structures](https://arxiv.org/abs/1901.07420v2). It says: “admits a sequence φδ of local solutions converging in probability, as δ↘0, to a limit φ. This limit is independent of the choice of mollifier ϱ.”
+
+**Sources:**
+
+- [M. Hairer, A theory of regularity structures, Inventiones Mathematicae 198 (2014), 269–504](https://doi.org/10.1007/s00222-014-0505-4)
+
+### Kinetic solutions of stochastic conservation laws are unique
+
+**Remember:** Lift the shock to one dimension higher, where the equation is linear.
+
+*Rules out counterexamples.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35L65, 35R60. arXiv math.AP, math.PR. Level 4: research.
+
+**Definition.** The kinetic function of u is the indicator of the set {ξ &lt; u(t,x)} in the variables (t,x,ξ). A kinetic solution of du + div(A(u)) dt = Φ(u) dW is a u whose kinetic function solves a linear transport equation. The equation has noise terms and a term ∂ξm, where the random measure m ≥ 0 records the entropy lost at shocks.
+
+**Problem.** For bounded initial data on the torus and noise coefficients satisfying Lipschitz-type bounds, the stochastic scalar conservation law has exactly one kinetic solution. Two kinetic solutions driven by the same noise satisfy E‖u(t) − v(t)‖L¹ ≤ E‖u(0) − v(0)‖L¹.
+
+**How the definition helps.** The kinetic equation is linear in the indicator, so two solutions can be compared by doubling variables, and the sign of m gives the L¹ contraction (our own). The condition m ≥ 0 is the entropy condition, and it removes the classic failure of uniqueness for weak solutions (our own). Take Burgers' equation with data −1 for x &lt; 0 and +1 for x &gt; 0. The standing shock and the rarefaction fan are both weak solutions, but only the fan is kinetic (our own).
+
+**Paper or page:** [Stochastic fractional conservation laws](https://arxiv.org/abs/2205.06005v1). It says: “Then there exists a unique kinetic solution”
+
+**Sources:**
+
+- [A. Debussche and J. Vovelle, Scalar conservation laws with stochastic forcing, Journal of Functional Analysis 259 (2010), 1014–1042](https://doi.org/10.1016/j.jfa.2010.02.016)
+
+### Martingale solutions give the three-dimensional stochastic Navier–Stokes equations global solutions
+
+**Remember:** Let the solution choose its own probability space.
+
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35Q30, 35R60. arXiv math.PR, math.AP. Level 4: research.
+
+**Definition.** A martingale solution of a stochastic PDE is a probability space with a filtration, a Wiener process and a process solving the equation with that noise. The probability space and the noise are part of the solution, so a compactness argument may produce them.
+
+**Problem.** For every square-integrable divergence-free initial velocity and suitable noise, the stochastic Navier–Stokes equations on a bounded domain in ℝ³ have a martingale solution with finite expected energy.
+
+**How the definition helps.** The definition lets the probability space and the noise change, so convergence in law of approximations is enough (our own). Energy estimates keep the laws of Galerkin approximations from escaping to infinity, so Skorokhod's theorem gives copies that converge almost surely on a new space (our own). A solution on the original space would need pathwise uniqueness, which is unknown in three dimensions (our own).
+
+**Paper or page:** [The Existence of Anomalous Dissipation over Bounded Interior Domains](https://arxiv.org/abs/2501.00705v2). It says: “There exists a martingale solution”
+
+**Sources:**
+
+- [F. Flandoli and D. Gatarek, Martingale and stationary solutions for stochastic Navier–Stokes equations, Probability Theory and Related Fields 102 (1995), 367–391](https://doi.org/10.1007/BF01192467)
+
+### One spectral integral decides existence for noise-driven heat and wave equations
+
+**Remember:** One integral of the noise spectrum decides whether solutions are functions.
+
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35R60, 35L05. arXiv math.PR. Level 4: research.
+
+**Definition.** Gaussian noise that is white in time and spatially homogeneous is described by a spectral measure μ. This is the measure whose Fourier transform is the spatial covariance of the noise. Dalang's condition says that the integral of 1/(1 + \|ξ\|²) against μ is finite.
+
+**Problem.** For such noise, the linear stochastic heat equation in every dimension has a random-field solution, one defined at each point (t,x), exactly when Dalang's condition holds. The same is true for the linear stochastic wave equation in dimensions 1, 2 and 3.
+
+**How the definition helps.** The variance of the solution at a point is ∫₀ᵗ ∫ \|Ĝ(s,ξ)\|² μ(dξ) ds, where G is the fundamental solution (our own). For the heat and wave kernels, the time integral is comparable to 1/(1 + \|ξ\|²) (our own). The work went into Dalang's extension of Walsh's stochastic integral to integrands that are measures, as the wave kernel in dimension 3 is (our own).
+
+**Paper or page:** [Hyperbolic Anderson equations with general time-independent Gaussian noise: Stratonovich regime](https://arxiv.org/abs/2403.08603v1). It says: “Under Dalang’s condition ∫ℝᵈ 1/(1+\|ξ\|²) μ(dξ) &lt; ∞ the equation has a solution in the sense of Definition”
+
+**Sources:**
+
+- [R. C. Dalang, Extending the martingale measure stochastic integral with applications to spatially homogeneous s.p.d.e.'s, Electronic Journal of Probability 4 (1999), 1–29](https://doi.org/10.1214/EJP.v4-43)
+
+### Stationary energy solutions of the stochastic Burgers equation are unique
+
+**Remember:** Ask only what particle systems can prove, and still get uniqueness.
+
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 82C22, 35R60. arXiv math.PR. Level 4: research.
+
+**Definition.** An energy solution of the stochastic Burgers equation ∂ₜu = ∂ₓ²u + λ∂ₓ(u²) + ∂ₓξ is a process with the law of white noise at each time. Its nonlinear term is the limit of ∂ₓ((ρε∗u)²) for smoothings ρε, and it satisfies an energy estimate and martingale conditions, also for the time-reversed process. It asks only for properties that particle systems keep in the limit.
+
+**Problem.** For every coupling constant λ, the stochastic Burgers equation has a stationary energy solution, unique up to indistinguishability. It is the spatial derivative of the Cole–Hopf solution of the KPZ equation.
+
+**How the definition helps.** The definition needs only stationarity and energy bounds, so many stationary particle models, such as weakly asymmetric exclusion, converge to energy solutions (our own). Uniqueness then identifies every such limit: Gubinelli and Perkowski show that the exponential of the integral of u solves the stochastic heat equation (our own).
+
+**Paper or page:** [From ABC to KPZ](https://arxiv.org/abs/2304.02344v3). It says: “For any value of λ ∈ ℝ and σ ≠ 0, the stochastic Burgers’ equation has a stationary energy solution, given in Definition, which is unique up to indistinguishability.”
+
+**Sources:**
+
+- [M. Gubinelli and N. Perkowski, Energy solutions of KPZ are unique, Journal of the American Mathematical Society 31 (2018), 427–471](https://doi.org/10.1090/jams/889)
+
+### Stratonovich transport noise keeps the maximum principle for stochastic transport
+
+**Remember:** Stratonovich noise only moves the values; it never creates new ones.
+
+*True by definition. Confidence: medium.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35R60, 35F10. arXiv math.PR, math.AP. Level 4: research.
+
+**Definition.** In the stochastic transport equation du + b·∇u dt + σ·∇u ∘ dW = 0, the noise enters through the Stratonovich integral ∘. This integral obeys the ordinary chain rule. So the equation keeps the form of a transport equation, and β(u) solves the same equation for every smooth β.
+
+**Problem.** Under Zhang's Sobolev-type conditions on b and σ, every bounded initial datum gives exactly one bounded distributional solution. It is renormalized and satisfies ‖u(t)‖∞ ≤ ‖u₀‖∞ almost surely.
+
+**How the definition helps.** With Stratonovich noise the solution is u₀ composed with the inverse stochastic flow of dX = b dt + σ ∘ dW (our own). Composing with a map cannot create larger values, so the bound holds path by path (our own). The work went into Zhang's theorem that this flow exists and is unique (our own). The Itô form without its correction term is no transport: for divergence-free σ, it gives d∫u² = ∫\|σ·∇u\|² dt, so the L² norm grows (our own).
+
+**Paper or page:** [Stochastic Flows of SDEs with Irregular Coefficients and Stochastic Transport Equations](https://arxiv.org/abs/0907.4866v3), [Stochastic Flows of SDEs with Irregular Coefficients and Stochastic Transport Equations](https://arxiv.org/abs/0907.4866v3). It says: “there exists a unique distributional solution u ∈ L∞(\[0,T\]×Ω×ℝᵈ) (also a renormalized solution in the sense of Definition) to stochastic transport equation satisfying ‖uₜ(ω)‖∞ ⩽ ‖u₀‖∞.”
+
+**Sources:**
+
+- [X. Zhang, Stochastic flows of SDEs with irregular coefficients and stochastic transport equations, Bulletin des Sciences Mathématiques 134 (2010), 340–378](https://doi.org/10.1016/j.bulsci.2009.12.004)
+
+### Strong Feller plus irreducibility gives stochastic PDE one invariant measure
+
+**Remember:** Noise that smooths every observable leaves room for one equilibrium.
+
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 37L40. arXiv math.PR. Level 4: research.
+
+**Definition.** A Markov semigroup Pₜ is strong Feller if Pₜ maps every bounded measurable function to a continuous function, for each t &gt; 0. It is irreducible if, from every starting point, the process enters every open set with positive probability.
+
+**Problem.** A strong Feller, irreducible Markov semigroup has at most one invariant probability measure (Doob and Khasminskii). For example, the renormalised two-dimensional stochastic Allen–Cahn equation has the Gibbs measure as its unique invariant measure.
+
+**How the definition helps.** Strong Feller and irreducibility make all transition probabilities Pₜ(x,·) have the same null sets, so all invariant measures have the same null sets too (our own). Distinct ergodic invariant measures are mutually singular, so there is at most one (our own). The definition fails when noise acts on only a few directions, which is why Hairer and Mattingly weakened it (our own).
+
+**Paper or page:** [An introduction to singular stochastic PDEs: Allen-Cahn equations, metastability and regularity structures](https://arxiv.org/abs/1901.07420v2). It says: “satisfies the strong Feller property, that is, it maps bounded measurable functions to continuous functions for every t&gt;0. The Gibbs measure π(dφ) is the unique invariant measure of the dynamics, and is reversible.”
+
+**Sources:**
+
+- [N. Berglund, An introduction to singular stochastic PDEs: Allen–Cahn equations, metastability and regularity structures, arXiv:1901.07420](https://arxiv.org/abs/1901.07420)
+- [G. Da Prato and J. Zabczyk, Ergodicity for Infinite Dimensional Systems, Cambridge University Press (1996)](https://doi.org/10.1017/CBO9780511662829)
+
+### Wick powers and the Da Prato–Debussche split solve two-dimensional stochastic Allen–Cahn
+
+**Remember:** Peel off the rough linear part, and Wick-order what multiplies it.
+
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 81T08, 35K57. arXiv math.PR, math.AP. Level 4: research.
+
+**Definition.** On the two-dimensional torus, write the solution of ∂ₜφ = Δφ + φ − φ³ + ξ as φ = Z + ψ, with Z the linear solution driven by the noise. The Wick powers :Z²: and :Z³: are the limits of Zδ² − Cδ and Zδ³ − 3CδZδ for smoothed noise, where Cδ is the diverging variance of Zδ. They are random distributions in the Hölder–Besov space of order −α for every α &gt; 0.
+
+**Problem.** The remainder ψ solves a random PDE driven by Z, :Z²: and :Z³:, and it has an almost surely unique global solution. So solutions with smoothed noise and the counterterm 3Cδφ converge in probability as the smoothing is removed.
+
+**How the definition helps.** Z is only a distribution, so φ³ has no meaning, but ψ has positive regularity (our own). So products such as ψ·:Z²: are defined, because the two regularities add up to more than zero (our own). The work went into the convergence of the Wick powers, a Gaussian moment computation, and into bounds that make the local solution global (our own).
+
+**Wikipedia:** [Stochastic partial differential equation](https://en.wikipedia.org/wiki/Stochastic_partial_differential_equation). It says: “An early attempt to circumvent such problems for some specific equations was the so called da Prato–Debussche trick which involved studying such non-linear equations as perturbations of linear ones.”
+
+**Paper or page:** [An introduction to singular stochastic PDEs: Allen-Cahn equations, metastability and regularity structures](https://arxiv.org/abs/1901.07420v2). It says: “admits an almost surely unique global solution”
+
+**Sources:**
+
+- [G. Da Prato and A. Debussche, Strong solutions to the stochastic quantization equations, Annals of Probability 31 (2003), 1900–1916](https://doi.org/10.1214/aop/1068646370)
+
 ### Optimal strong stationary times give quasi-stationary laws without an absorbing state
 
 **Remember:** Not yet stationary takes the place of not yet absorbed.
@@ -2854,3 +3130,23 @@
 
 - [Thomas Cass, William F. Turner, Topologies on unparameterised path space, arXiv:2206.11153 (2022)](https://arxiv.org/abs/2206.11153v2)
 - [Hambly, Lyons, Uniqueness for the signature of a path of bounded variation and the reduced path group, Annals of Mathematics 171 (2010), 109–167](https://doi.org/10.4007/annals.2010.171.109)
+
+### Modelled distributions of positive order have exactly one reconstruction
+
+**Remember:** A distribution is rebuilt from its local jets, like Taylor polynomials.
+
+*Makes the theorem clean to state or prove.* MSC 60L30 (Regularity structures), 60H15. arXiv math.PR, math.AP. Level 4: research.
+
+**Definition.** A model gives, at each point x, a map Πₓ from abstract symbols to distributions, with maps Γₓᵧ that re-expand around x an expansion based at y. A modelled distribution f of order γ assigns a symbol f(x) to each point x. Its local expansions Πₓ f(x) at nearby points differ by errors of order \|x − y\| to the power γ, as Taylor jets do.
+
+**Problem.** Let γ &gt; 0 and let f be a modelled distribution of order γ. Then exactly one distribution ℛf agrees with each Πₓf(x) at scales λ near x, up to errors of order λ to the power γ.
+
+**How the definition helps.** Uniqueness is short: two candidates differ by a distribution whose tests at scale λ are of order λ to the power γ near every point (our own). Since γ &gt; 0, a partition of unity at scale λ with λ → 0 shows that this distribution vanishes (our own). Existence is the real work, done with wavelets, and it turns a fixed point in a space of jets into a distribution (our own).
+
+**Wikipedia:** [Regularity structure](https://en.wikipedia.org/wiki/Regularity_structure). It says: “A key advantage of regularity structures over previous methods is its ability to pose the solution of singular non-linear stochastic equations in terms of fixed-point arguments in a space of “controlled distributions” over a fixed regularity structure.”
+
+**Paper or page:** [An introduction to singular stochastic PDEs: Allen-Cahn equations, metastability and regularity structures](https://arxiv.org/abs/1901.07420v2). It says: “Then for every γ∈ℝ, there exists a continuous map ℛ”
+
+**Sources:**
+
+- [M. Hairer, A theory of regularity structures, Inventiones Mathematicae 198 (2014), 269–504](https://doi.org/10.1007/s00222-014-0505-4)

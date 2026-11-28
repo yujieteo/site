@@ -1482,6 +1482,43 @@
 - [P. Gajer, Geometry of Deligne cohomology](https://doi.org/10.1007/s002220050118)
 - [K. Waldorf, Geometric T-duality: Buscher rules in general topology](https://arxiv.org/abs/2207.11799)
 
+### Harmonic coordinates make Ricci curvature elliptic, so Einstein metrics are analytic
+
+**Remember:** Choose coordinates that are harmonic, and Ricci becomes a Laplacian.
+
+*Makes the theorem clean to state or prove.* MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 58J05, 53C25. arXiv math.DG. Level 3: graduate.
+
+**Definition.** Harmonic coordinates are local coordinates whose coordinate functions solve the Laplace equation of the metric. In them, the Ricci tensor equals −½ times the Laplacian of each metric component, plus terms that use only the metric and its first derivatives.
+
+**Problem.** An Einstein metric, with Ric = λg, is real analytic in harmonic coordinates. So every Einstein metric gives its manifold a real-analytic structure (DeTurck–Kazdan).
+
+**How the definition helps.** In harmonic coordinates the Einstein equation is a quasilinear elliptic system for the metric components, with analytic dependence on them (our own). Elliptic regularity and Morrey's analyticity theorem make the solution analytic (our own). In general coordinates the Ricci operator is not elliptic, because pulling back by diffeomorphisms gives infinitely many solutions with the same curvature (our own).
+
+**Wikipedia:** [Harmonic coordinates](https://en.wikipedia.org/wiki/Harmonic_coordinates). It says: “As a further application of Lanczos' formula, it follows that an Einstein metric is analytic in harmonic coordinates.”
+
+**Sources:**
+
+- [D. M. DeTurck and J. L. Kazdan, Some regularity theorems in Riemannian geometry, Ann. Sci. École Norm. Sup. 14 (1981) 249–260](https://doi.org/10.24033/asens.1405)
+
+### Staying below the sphere's Yamabe constant prevents bubbling of minimizing sequences
+
+**Remember:** A bubble costs exactly the sphere's energy.
+
+*Rules out counterexamples.* MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 35J61, 58E11. arXiv math.DG, math.AP. Level 3: graduate.
+
+**Definition.** The Yamabe constant of a conformal class is the infimum over the class of total scalar curvature divided by volume to the power (n − 2)/n. For the round sphere Sⁿ it is 4(n − 1)/(n − 2) times the sharp Sobolev constant of ℝⁿ (our own). A bubble, a minimizing sequence that concentrates at a point, has quotient at least this value (our own).
+
+**Problem.** If a closed manifold of dimension n ≥ 3 has Yamabe constant strictly less than that of the round sphere, the Yamabe quotient attains its minimum. The minimizer gives a conformal metric of constant scalar curvature (Trudinger and Aubin).
+
+**How the definition helps.** A minimizing sequence that does not converge must concentrate, and then its quotient is at least the sphere's value by the sharp Sobolev inequality (our own). The strict inequality excludes concentration, so the sequence converges to a minimizer (our own). On the round sphere conformal maps push a minimizer into a bubble, and Schoen proved the strict inequality for every other conformal class (our own).
+
+**Paper or page:** [A Variational Approach to the Yamabe Problem: Conformal Transformations and Scalar Curvature on Compact Riemannian Manifolds](https://arxiv.org/abs/2309.02397). It says: “Suppose λ(M)&lt;λ(Sⁿ). Then there exists a minimizer of λ(M) and hence a solution of the Yamabe problem on M.”
+
+**Sources:**
+
+- [J. M. Lee and T. H. Parker, The Yamabe problem, Bull. Amer. Math. Soc. 17 (1987) 37–91](https://doi.org/10.1090/s0273-0979-1987-15514-5)
+- [R. Schoen, Conformal deformation of a Riemannian metric to constant scalar curvature, J. Differential Geom. 20 (1984) 479–495](https://doi.org/10.4310/jdg/1214439291)
+
 ### Synge's theorem needs orientability, which excludes the real projective plane
 
 **Remember:** A nowhere-zero volume form chooses an orientation everywhere.
@@ -1500,6 +1537,60 @@
 
 - [L. F. Cavenaghi and L. D. Sperança, The curvature of convex sum of metrics and applications, arXiv:2106.14781 (2021)](https://arxiv.org/abs/2106.14781)
 - [J. L. Synge, On the connectivity of spaces of positive curvature, Quarterly Journal of Mathematics 7 (1936) 316–320](https://doi.org/10.1093/qmath/os-7.1.316)
+
+### The exponent 4/(n − 2) makes the Yamabe problem a semilinear equation
+
+**Remember:** The right power of the conformal factor cancels the gradient term.
+
+*Makes the theorem clean to state or prove.* MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 35J61. arXiv math.DG, math.AP. Level 3: graduate.
+
+**Definition.** Write a conformal metric as u⁴ᐟ⁽ⁿ⁻²⁾g with u &gt; 0, in dimension n ≥ 3. With this exponent, the new scalar curvature is u to the power −(n + 2)/(n − 2) times Lu (our own). Here L = −4(n − 1)/(n − 2) Δ + R is the conformal Laplacian, a linear operator (our own).
+
+**Problem.** The metric u⁴ᐟ⁽ⁿ⁻²⁾g has constant scalar curvature c exactly when Lu = c u⁽ⁿ⁺²⁾ᐟ⁽ⁿ⁻²⁾. So the Yamabe problem is a semilinear elliptic equation with the critical Sobolev exponent.
+
+**How the definition helps.** With this exponent the gradient terms cancel, so the new scalar curvature is a power of u times the linear expression Lu (our own). With the usual factor e²ᶠ, the new scalar curvature contains \|∇f\|², which is quadratic in the unknown (our own). The work moves to existence for this critical equation, done by Trudinger, Aubin and Schoen (our own).
+
+**Wikipedia:** [Yamabe problem](https://en.wikipedia.org/wiki/Yamabe_problem). It says: “By computing a formula for how the scalar curvature of fg relates to that of g, this statement can be rephrased in the following form”
+
+**Sources:**
+
+- [J. M. Lee and T. H. Parker, The Yamabe problem, Bull. Amer. Math. Soc. 17 (1987) 37–91](https://doi.org/10.1090/s0273-0979-1987-15514-5)
+
+### The Weitzenböck formula makes harmonic 1-forms parallel under nonnegative Ricci curvature
+
+**Remember:** Two Laplacians differ by exactly the Ricci curvature.
+
+*True by definition.* MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 58A14. arXiv math.DG. Level 3: graduate.
+
+**Definition.** The rough Laplacian ∇\*∇ uses only the covariant derivative, so integrating ⟨∇\*∇ω, ω⟩ gives ∫\|∇ω\|². The Weitzenböck formula says that on 1-forms the Hodge Laplacian dδ + δd equals ∇\*∇ + Ric (our own).
+
+**Problem.** On a closed Riemannian manifold with nonnegative Ricci curvature, every harmonic 1-form is parallel, so the first Betti number is at most the dimension. If the Ricci curvature is also positive at one point, the first Betti number is zero (Bochner).
+
+**How the definition helps.** Pairing the formula with a harmonic 1-form ω and integrating gives 0 = ∫\|∇ω\|² + ∫Ric(ω, ω), a sum of two nonnegative terms (our own). So ∇ω = 0, which bounds the first Betti number by n through Hodge's theorem, and positive Ricci curvature at one point forces ω = 0 (our own). The Hodge Laplacian alone shows no curvature, so the work went into the pointwise computation behind the Weitzenböck formula (our own).
+
+**Wikipedia:** [Weitzenböck identity](https://en.wikipedia.org/wiki/Weitzenb%C3%B6ck_identity). It says: “The Weitzenböck formula then asserts that Δ′ − Δ = A where A is a linear operator of order zero involving only the curvature.”
+
+**Sources:**
+
+- [S. Bochner, Vector fields and Ricci curvature, Bull. Amer. Math. Soc. 52 (1946) 776–797](https://doi.org/10.1090/s0002-9904-1946-08647-4)
+
+### The Yamabe constant's sign decides positive scalar curvature in a conformal class
+
+**Remember:** One number per conformal class decides the sign of scalar curvature.
+
+*Makes the theorem clean to state or prove.* MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 53C18. arXiv math.DG. Level 3: graduate.
+
+**Definition.** A conformal class is the set of metrics φg with φ a positive function. Its Yamabe constant is the infimum, over the class, of the total scalar curvature divided by the volume to the power (n − 2)/n. Its sign is the sign of the first eigenvalue of the conformal Laplacian −4(n − 1)/(n − 2) Δ + R (our own).
+
+**Problem.** On a closed manifold of dimension n ≥ 3, a conformal class contains a metric of positive scalar curvature exactly when its Yamabe constant is positive. The same holds with zero and with negative in place of positive.
+
+**How the definition helps.** The Yamabe constant has the sign of the first eigenvalue λ, and that sign is the same for every metric in the class (our own). If λ &gt; 0, rescaling by the positive first eigenfunction gives positive scalar curvature, and positive scalar curvature forces λ &gt; 0 (our own). The same argument works for zero and negative signs, with no need to solve the Yamabe equation (our own).
+
+**Paper or page:** [A surgery formula for the second Yamabe invariant](https://arxiv.org/abs/1211.6617). It says: “if g is a Riemannian metric on M, the conformal class \[g\] of g contains a metric of positive scalar curvature if and only if μ(M,g)&gt;0.”
+
+**Sources:**
+
+- [J. M. Lee and T. H. Parker, The Yamabe problem, Bull. Amer. Math. Soc. 17 (1987) 37–91](https://doi.org/10.1090/s0273-0979-1987-15514-5)
 
 ### Defining Jacobi fields as geodesic variations makes Killing fields Jacobi
 
@@ -3075,6 +3166,22 @@
 
 - [Lie groups of Poisson diffeomorphisms, Proposition 1.2](https://arxiv.org/abs/2108.11490v2)
 
+### The Schouten form of Jacobi makes every bivector on a surface Poisson
+
+**Remember:** On a surface there are no trivectors, so nothing can break Jacobi.
+
+*True by definition.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 17B63. arXiv math.SG, math.DG. Level 3: graduate.
+
+**Definition.** A bivector field π on a manifold gives a bracket {f,g} = π(df,dg), which is skew and a derivation in each slot. The bracket obeys the Jacobi identity exactly when the Schouten–Nijenhuis bracket \[π,π\] is zero. Here \[π,π\] is a trivector field, a section of the third exterior power of the tangent bundle.
+
+**Problem.** On a 2-dimensional manifold, every bivector field is a Poisson structure. For example, {f,g} = h·(∂ₓf ∂ᵧg − ∂ᵧf ∂ₓg) obeys the Jacobi identity on the plane for every smooth function h.
+
+**How the definition helps.** The Jacobi condition is \[π,π\] = 0. A trivector field on a surface is zero, because the third exterior power of a 2-dimensional space is zero. The work moves into showing that the Jacobiator of the bracket is a constant times \[π,π\](df,dg,dh), a computation in local coordinates (our own).
+
+**Wikipedia:** [Poisson manifold](https://en.wikipedia.org/wiki/Poisson_manifold). It says: “Any bivector field on a 2-dimensional manifold is automatically a Poisson structure; indeed, \[π,π\] is a 3-vector field, which is always zero in dimension 2.”
+
+**Sources:** none listed. No primary source with a working link was found.
+
 ### A momentum map is exactly an equivariantly closed extension of ω
 
 **Remember:** Add the momentum map, and ω becomes equivariantly closed.
@@ -4086,6 +4193,24 @@
 - [M. Gromov, Pseudo holomorphic curves in symplectic manifolds, Invent. Math. 82 (1985) 307–347](https://doi.org/10.1007/BF01388806)
 - [Y. Ruan and G. Tian, A mathematical theory of quantum cohomology, J. Differential Geom. 42 (1995) 259–367](https://doi.org/10.4310/jdg/1214457234)
 
+### The big quantum product determines every genus-zero Gromov–Witten invariant
+
+**Remember:** Taylor coefficients of the big product are the invariants.
+
+*True by definition.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds), 14N35. arXiv math.AG, math.SG. Level 3: graduate.
+
+**Definition.** Fix a point t of the even cohomology H. The big quantum product is defined by ⟨x ∘ₜ y, z⟩ = Σₙ Σ<sub>A</sub> (qᴬ/n!) GW<sub>0,n+3</sub><sup>X,A</sup>(x, y, z, t, …, t). Here GW<sub>0,m</sub><sup>X,A</sup> is the genus-zero, m-point Gromov–Witten invariant in curve class A.
+
+**Problem.** The big quantum product, as a function of t, determines every genus-zero Gromov–Witten invariant of even classes with at least three marked points. The small product uses only three-point invariants and in general does not determine the rest.
+
+**How the definition helps.** The degree-n part of ⟨x ∘ₜ y, z⟩ is the symmetric n-linear form t ↦ GW<sub>0,n+3</sub>(x, y, z, t, …, t) (our own). In characteristic zero a symmetric form is determined by its values on the diagonal (our own). So every invariant comes back. The hard direction is reconstruction, which Kontsevich and Manin prove when H²(X) generates H\*(X).
+
+**Wikipedia:** [Quantum cohomology](https://en.wikipedia.org/wiki/Quantum_cohomology). It says: “All of the genus-0 Gromov–Witten invariants are recoverable from it; in general, the same is not true of the simpler small quantum cohomology.”
+
+**Sources:**
+
+- [M. Kontsevich, Yu. Manin, Gromov–Witten classes, quantum cohomology, and enumerative geometry, Comm. Math. Phys. 164 (1994) 525–562](https://doi.org/10.1007/BF02101490)
+
 ### The Novikov finiteness condition makes the quantum product well defined
 
 **Remember:** Allow infinitely many curve classes, but only finitely many below each energy.
@@ -4104,6 +4229,24 @@
 
 - [M. Gromov, Pseudo holomorphic curves in symplectic manifolds, Invent. Math. 82 (1985) 307–347](https://doi.org/10.1007/BF01388806)
 - [Y. Ruan and G. Tian, A mathematical theory of quantum cohomology, J. Differential Geom. 42 (1995) 259–367](https://doi.org/10.4310/jdg/1214457234)
+
+### Third-derivative quantum products are commutative and keep the pairing invariant
+
+**Remember:** Mixed partial derivatives commute, so the quantum product does too.
+
+*True by definition.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds), 14N35. arXiv math.AG, math.SG. Level 3: graduate.
+
+**Definition.** The genus-zero Gromov–Witten potential Φ of a smooth projective variety X is the generating function of its genus-zero invariants, virtual counts of rational curves. The big quantum product on H\*(X) is defined by (a∘b, c) = ∂ₐ∂<sub>b</sub>∂<sub>c</sub> Φ, where ( , ) is the Poincaré pairing.
+
+**Problem.** The quantum product is graded commutative, and the Poincaré pairing is invariant under it: (a∘b, c) = (a, b∘c). So once associativity is known, quantum cohomology is a Frobenius algebra.
+
+**How the definition helps.** Both identities compare the same third partial derivative of one function, and mixed partial derivatives commute up to the sign for odd classes (our own). The only input is that Gromov–Witten invariants are symmetric in their insertions, which comes from relabelling the marked points (our own). Associativity is not free: it is the WDVV equation, and its proof needs the splitting of four-pointed genus-zero curves (our own).
+
+**Wikipedia:** [Quantum cohomology](https://en.wikipedia.org/wiki/Quantum_cohomology). It says: “This pairing satisfies the associativity property ⟨a \* b, c⟩ = ⟨a, b \* c⟩.”
+
+**Sources:**
+
+- [M. Kontsevich, Yu. Manin, Gromov–Witten classes, quantum cohomology, and enumerative geometry, Comm. Math. Phys. 164 (1994) 525–562](https://doi.org/10.1007/BF02101490)
 
 ### Zero area recovers cup multiplication
 
@@ -4382,6 +4525,62 @@
 
 - [Michael Dütsch, Deformation quantization of the free theory, chapter 2 of From Classical Field Theory to Perturbative Quantum Field Theory, Progress in Mathematical Physics 74, Birkhäuser (2019) 45–69](https://doi.org/10.1007/978-3-030-04738-2_2)
 
+### Embeddedness excludes every curve-shortening singularity except shrinking to a round point
+
+**Remember:** No crossings, so nothing pinches off before the end.
+
+*Rules out counterexamples.* MSC 53E10 (Flows related to mean curvature), 35K55. arXiv math.DG, math.AP. Level 3: graduate.
+
+**Definition.** Curve-shortening flow moves each point of a plane curve in the direction of its curvature vector, with speed equal to the curvature. A curve is embedded if it has no self-crossings, and the flow keeps embedded curves embedded.
+
+**Problem.** Under curve-shortening flow, every smooth embedded closed curve in the plane becomes convex (Grayson). It then shrinks to a point in finite time and becomes round in the limit (Gage–Hamilton).
+
+**How the definition helps.** Two parts of an embedded curve cannot touch, by the maximum principle, so the only singularity left is collapse to a point (our own). A figure eight with loops of equal area is an excluded counterexample: it collapses without becoming round (our own). Grayson proved that an embedded curve becomes convex before any singularity, and Gage and Hamilton proved that convex curves shrink to round points (our own).
+
+**Wikipedia:** [Curve-shortening flow](https://en.wikipedia.org/wiki/Curve-shortening_flow). It says: “For a smooth curve without crossings, the only possible singularity happens when the curve collapses to a point, but immersed curves can have other types of singularity.”
+
+**Sources:**
+
+- [M. A. Grayson, The heat equation shrinks embedded plane curves to round points, J. Differential Geom. 26 (1987) 285–314](https://doi.org/10.4310/jdg/1214441371)
+- [M. A. Grayson, The shape of a figure-eight under the curve shortening flow, Invent. Math. 96 (1989) 177–180](https://doi.org/10.1007/BF01393973)
+- [M. Gage and R. S. Hamilton, The heat equation shrinking convex plane curves, J. Differential Geom. 23 (1986) 69–96](https://doi.org/10.4310/jdg/1214439902)
+
+### Mean curvature flow moves position by a heat equation, bounding its lifetime
+
+**Remember:** Each coordinate of a moving surface is a temperature.
+
+*True by definition.* MSC 53E10 (Flows related to mean curvature), 35K55. arXiv math.DG, math.AP. Level 3: graduate.
+
+**Definition.** Mean curvature flow of a closed hypersurface F(·,t) in ℝⁿ⁺¹ can be written ∂F/∂t = ΔF. Here Δ is the Laplace–Beltrami operator of the metric induced at time t. This agrees with the usual definition, because the Laplacian of the position of any submanifold is its mean curvature vector.
+
+**Problem.** A closed n-dimensional hypersurface that lies in a ball of radius R becomes singular under mean curvature flow by time R²/(2n). The shrinking round sphere of radius R shows that this bound is sharp.
+
+**How the definition helps.** Each coordinate of F solves the heat equation along the flow, and \|∇F\|² = n, so \|F−x₀\|² + 2nt also solves it (our own). The maximum principle keeps this function at most R², so \|F−x₀\|² ≤ R² − 2nt, which is impossible after time R²/(2n) (our own). The sphere's radius √(R²−2nt) reaches zero exactly at that time.
+
+**Wikipedia:** [Mean curvature flow](https://en.wikipedia.org/wiki/Mean_curvature_flow). It says: “The solution of this ODE (obtained, e.g., by separation of variables) is R(t) = √(R₀² − 2mt), which exists for t ∈ (−∞,R₀²/2m).”
+
+**Sources:**
+
+- [C. Mantegazza, Lecture Notes on Mean Curvature Flow, Birkhäuser, 2011](https://doi.org/10.1007/978-3-0348-0145-4)
+
+### The DeTurck term makes Ricci flow strictly parabolic, giving short-time existence
+
+**Remember:** Fix a gauge for time, and Ricci flow becomes a heat equation.
+
+*Makes the theorem clean to state or prove.* MSC 53E20 (Ricci flows), 53C21, 35K59. arXiv math.DG, math.AP. Level 3: graduate.
+
+**Definition.** The Ricci–DeTurck flow adds to Ricci flow the Lie derivative of the metric along a vector field W. Here W is the trace of the difference between the Levi-Civita connections of g and of a fixed background metric. This term removes the degenerate directions that diffeomorphism invariance creates, so the new flow is strictly parabolic.
+
+**Problem.** On a closed manifold, Ricci flow starting from any smooth metric has a unique smooth solution for a short time (Hamilton; DeTurck).
+
+**How the definition helps.** The DeTurck term turns the symbol into that of the Laplacian on each component, so standard parabolic theory gives a short-time solution (our own). Pulling it back by the diffeomorphisms that W generates gives a Ricci flow (our own). Without the term, Ricci flow is only weakly parabolic, and Hamilton needed the Nash–Moser theorem (our own).
+
+**Wikipedia:** [Ricci flow](https://en.wikipedia.org/wiki/Ricci_flow). It says: “Dennis DeTurck subsequently gave a proof of the above results which uses the Banach implicit function theorem instead.”
+
+**Sources:**
+
+- [D. M. DeTurck, Deforming metrics in the direction of their Ricci tensors, J. Differential Geom. 18 (1983) 157–162](https://doi.org/10.4310/jdg/1214509286)
+
 ### Weierstrass data make symmetry an integral test
 
 **Remember:** Match the derivative everywhere and the position at one point.
@@ -4452,6 +4651,24 @@
 **nLab:** [Spin(7)-instanton](https://ncatlab.org/nlab/show/Spin%287%29-instanton). It says: “On a Spin(7) manifold the differential 2-forms decompose into two irreducible representations, Λ₇ and Λ₂₁ under the action of Spin(7)”
 
 **Sources:** none listed. No primary source with a working link was found.
+
+### Coulomb gauges turn curvature bounds into compactness of connections
+
+**Remember:** Fix the gauge, and curvature controls the whole connection.
+
+*Makes the theorem clean to state or prove.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)), 58E15, 81T13. arXiv math.DG, math.AP. Level 4: research.
+
+**Definition.** A connection d + a over a ball is in Coulomb gauge when d\*a = 0. Uhlenbeck proved that if the curvature is small in Lⁿᐟ², the critical norm, a gauge change puts the connection in Coulomb gauge. Then, for n/2 ≤ p &lt; n, the W¹,ᵖ norm of a is at most a constant times the Lᵖ norm of the curvature.
+
+**Problem.** On a compact n-dimensional Riemannian manifold, take p &gt; n/2 and a sequence of connections whose curvatures are bounded in Lᵖ. After gauge transformations, a subsequence converges weakly in W¹,ᵖ.
+
+**How the definition helps.** In Coulomb gauge the curvature is da + a∧a and d\*a = 0, so the elliptic operator d + d\* controls all first derivatives of a (our own). The curvature bound becomes a Sobolev bound, and weak compactness in W¹ᵖ, after patching local gauges, gives the limit (our own). The work moves into the existence of the Coulomb gauge, which Uhlenbeck proved by a continuity method (our own).
+
+**Wikipedia:** [Uhlenbeck's compactness theorem](https://en.wikipedia.org/wiki/Uhlenbeck%27s_compactness_theorem). It says: “Then there exists a sequence uₘ ∈ 𝒢<sup>2,p</sup>(P) of gauge transformations, so that uₘ\*Aₘ converges weakly.”
+
+**Sources:**
+
+- [K. Uhlenbeck, Connections with Lᵖ bounds on curvature, Comm. Math. Phys. 83 (1982) 31–42](https://doi.org/10.1007/BF01947069)
 
 ### Ideal instantons retain lost charge
 
@@ -5475,6 +5692,24 @@
 
 - [H. Nakajima, Instantons on ALE spaces, quiver varieties, and Kac–Moody algebras, Duke Math. J. 76 (1994) 365–416](https://doi.org/10.1215/S0012-7094-94-07613-8)
 
+### Hitchin's mod 2 index forces harmonic spinors for every metric
+
+**Remember:** An odd count of harmonic spinors cannot drop to zero.
+
+*True by definition. Confidence: medium.* MSC 53C27 (Spin and Spin<sup>c</sup> geometry), 58J20, 53C21. arXiv math.DG, math.GT. Level 4: research.
+
+**Definition.** Let M be a closed spin manifold of dimension 8k + 1 or 8k + 2. Hitchin's invariant α(M) in ℤ/2 is the mod 2 index of the real Clifford-linear Dirac operator. It is the parity of a suitable dimension of the space of harmonic spinors, the solutions of Dψ = 0.
+
+**Problem.** If α(M) ≠ 0, then the Dirac operator has nonzero harmonic spinors for every Riemannian metric on M. In particular M has no metric of positive scalar curvature.
+
+**How the definition helps.** The mod 2 index does not depend on the metric, so a nonzero value rules out a zero kernel for every metric. The Lichnerowicz formula D² = ∇\*∇ + s/4 shows that positive scalar curvature s forces a zero kernel (our own). The work moves into showing that α is a spin bordism invariant. It also moves into showing that some exotic spheres in these dimensions have α ≠ 0.
+
+**Wikipedia:** [Scalar curvature](https://en.wikipedia.org/wiki/Scalar_curvature). It says: “Nigel Hitchin proved that in certain dimensions there are exotic spheres which do not have any Riemannian metrics of positive scalar curvature.”
+
+**Sources:**
+
+- [N. Hitchin, Harmonic spinors, Adv. Math. 14 (1974) 1–55](https://doi.org/10.1016/0001-8708(74)90021-8)
+
 ### Curvature as a measure lets any total 2πχ be realized
 
 **Remember:** Let curvature be a measure, and cone points join smooth surfaces.
@@ -5766,6 +6001,24 @@
 **Sources:**
 
 - [P. Biran and O. Cornea, Lagrangian cobordism. I, J. Amer. Math. Soc. 26 (2013) 295–340](https://doi.org/10.1090/S0894-0347-2012-00756-5)
+
+### Derived fibre products make composites of shifted Lagrangian correspondences Lagrangian
+
+**Remember:** Derived fibre products always exist, so composition needs no transversality.
+
+*True by definition. Confidence: medium.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 14A30. arXiv math.AG, math.SG. Level 4: research.
+
+**Definition.** For n-shifted symplectic stacks X₀ and X₁, a Lagrangian correspondence is a map L → X₀ × X₁ with a Lagrangian structure for the form −ω₀ + ω₁. Two correspondences L₀₁ and L₁₂ compose by the derived fibre product L₀₁ ×<sub>X₁</sub> L₁₂.
+
+**Problem.** For n-shifted symplectic X₀, X₁ and X₂, the composite of two Lagrangian correspondences is always a Lagrangian correspondence from X₀ to X₂. No transversality or clean intersection is needed.
+
+**How the definition helps.** The derived fibre product always exists, and its tangent complex is the homotopy fibre product of the tangent complexes. So the two isotropy homotopies combine, and nondegeneracy becomes a statement about exact triangles (our own). The work moves into Calaque's composition theorem, whose case X₀ = X₂ = point is the Lagrangian intersection theorem.
+
+**nLab:** [Lagrangian correspondence](https://ncatlab.org/nlab/show/Lagrangian+correspondence). It says: “which is itself a Lagrangian correspondence in X₀⁻ × X₂ if everything is suitably smoothly embedded by π₀₂”
+
+**Sources:**
+
+- [Damien Calaque, Lagrangian structures on mapping stacks and semi-classical TFTs, Contemp. Math. 643 (2015) 1–23](https://doi.org/10.1090/conm/643/12894)
 
 ### Disk potentials distinguish monotone tori that no symplectomorphism relates
 
@@ -6081,6 +6334,24 @@
 **Sources:**
 
 - [M. Crainic, R. L. Fernandes, Integrability of Poisson brackets, J. Differential Geom. 66 (2004) 71–137](https://doi.org/10.4310/jdg/1090415030)
+
+### Conormal bundles make coisotropic submanifolds Lagrangian dg submanifolds of T\*\[1\]M
+
+**Remember:** Conormals are always Lagrangian, and Q is tangent exactly for coisotropic C.
+
+*True by definition.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 53D12, 81T45. arXiv math.SG, math-ph. Level 4: research.
+
+**Definition.** A Poisson manifold (M, π) gives the graded manifold T\*\[1\]M with its degree-1 symplectic form and the homological vector field Q = \[π, −\]. A submanifold C ⊂ M is coisotropic if π maps every pair of covectors that vanish on TC to zero.
+
+**Problem.** The shifted conormal bundle N\*\[1\]C is a Lagrangian submanifold of T\*\[1\]M for every submanifold C. The vector field Q is tangent to it exactly when C is coisotropic.
+
+**How the definition helps.** Conormal bundles are Lagrangian in every cotangent bundle, shifted or not. Q is the Hamiltonian vector field of the function π on T\*\[1\]M, and it is tangent to a Lagrangian exactly when π is locally constant there (our own). Since π is quadratic on the fibres, this says π(N\*C, N\*C) = 0. The work moves into Cattaneo and Felder's result that these are the right boundary conditions, or branes, for the Poisson sigma model.
+
+**nLab:** [Poisson sigma-model](https://ncatlab.org/nlab/show/Poisson+sigma-model). It says: “coisotropic submanifolds of the underlying Poisson manifold. Notice that these are the Lagrangian dg-submanifolds of the Poisson Lie algebroid.”
+
+**Sources:**
+
+- [Alberto S. Cattaneo and Giovanni Felder, Coisotropic submanifolds in Poisson geometry and branes in the Poisson sigma model, Lett. Math. Phys. 69 (2004) 157–175](https://doi.org/10.1007/s11005-004-0609-7)
 
 ### Defining the modular class in Poisson cohomology makes it volume independent
 
@@ -6776,6 +7047,25 @@
 
 - [E. Lerman, Symplectic cuts, Mathematical Research Letters 2 (1995) 247–258](https://doi.org/10.4310/mrl.1995.v2.n3.a2)
 
+### Derived Lagrangian intersection makes every Hamiltonian reduction 0-shifted symplectic
+
+**Remember:** Reduction is a Lagrangian intersection, so it is symplectic without conditions.
+
+*True by definition. Confidence: medium.* MSC 53D20 (Momentum maps; symplectic reduction), 14A30. arXiv math.SG, math.AG. Level 4: research.
+
+**Definition.** For a reductive group G with Lie algebra 𝔤, the quotient stack \[𝔤\*/G\] is 1-shifted symplectic. A Hamiltonian G-variety X with moment map μ gives a map \[X/G\] → \[𝔤\*/G\], and the origin gives a map \[0/G\] → \[𝔤\*/G\].
+
+**Problem.** For every moment map, the derived Hamiltonian reduction \[μ⁻¹(0)/G\], with μ⁻¹(0) the derived zero fibre, is 0-shifted symplectic. Neither a regular value nor a free action is needed.
+
+**How the definition helps.** Both maps to \[𝔤\*/G\] carry Lagrangian structures, and the reduction is their derived intersection, so the intersection theorem lowers the shift from 1 to 0. Classically one needs 0 to be a regular value and the action to be free to get a symplectic manifold. The work moves into showing that the moment map condition is exactly a Lagrangian structure on \[X/G\] → \[𝔤\*/G\].
+
+**nLab:** [BV-BRST formalism](https://ncatlab.org/nlab/show/BV-BRST+formalism). It says: “is a tool in homological algebra, higher differential geometry and derived geometry to handle the intersection- and quotient-constructions that appear”
+
+**Sources:**
+
+- [Tony Pantev, Bertrand Toën, Michel Vaquié and Gabriele Vezzosi, Shifted symplectic structures, Publ. Math. IHÉS 117 (2013) 271–328](https://doi.org/10.1007/s10240-013-0054-1)
+- [Damien Calaque, Lagrangian structures on mapping stacks and semi-classical TFTs, Contemp. Math. 643 (2015) 1–23](https://doi.org/10.1090/conm/643/12894)
+
 ### Labelling facets with integers lets polytopes classify toric orbifolds
 
 **Remember:** Each label records how far the torus is from acting freely.
@@ -7039,6 +7329,24 @@
 - [T. Pantev, B. Toën, M. Vaquié, G. Vezzosi, Shifted symplectic structures, Publ. Math. IHÉS 117 (2013) 271–328](https://doi.org/10.1007/s10240-013-0054-1)
 - [S. Mukai, Symplectic structure of the moduli space of sheaves on an abelian or K3 surface, Invent. Math. 77 (1984) 101–116](https://doi.org/10.1007/BF01389137)
 
+### Projective flatness makes surface Yang–Mills minima projective unitary representations
+
+**Remember:** Central curvature leaves only a scalar loop around the whole surface.
+
+*True by definition. Confidence: medium.* MSC 53D30 (Symplectic structures of moduli spaces), 14D20, 81T13. arXiv math.SG, math.AG. Level 4: research.
+
+**Definition.** Let E be a unitary bundle of rank n and degree d over a closed oriented surface Σ of genus g. A unitary connection on E is projectively flat when its curvature is the identity times a fixed 2-form. By Chern–Weil, that 2-form has integral −2πi d/n.
+
+**Problem.** Gauge classes of projectively flat unitary connections on E match conjugacy classes of homomorphisms to U(n) from a central extension of π₁(Σ). This extension has generators a₁, b₁, …, a<sub>g</sub>, b<sub>g</sub> and a central c with ∏\[aᵢ, bᵢ\] = c, and c goes to e<sup>(2πi d/n)</sup> (for one sign convention).
+
+**How the definition helps.** Because the curvature is central, the induced connection on PU(n) is flat, so its holonomy is a representation of π₁(Σ) into PU(n) (our own). Lifting to U(n), the product of commutators is a scalar, and Stokes's theorem fixes it from the degree (our own). The work moves into the Narasimhan–Seshadri theorem and into Atiyah and Bott's proof that these connections minimize the Yang–Mills functional.
+
+**Wikipedia:** [Gauge theory (mathematics)](https://en.wikipedia.org/wiki/Gauge_theory_%28mathematics%29). It says: “Atiyah and Bott observed that since the Yang–Mills connections are projectively flat, their holonomy gives projective unitary representations of the fundamental group of the Riemann surface”
+
+**Sources:**
+
+- [M. F. Atiyah and R. Bott, The Yang–Mills equations over Riemann surfaces, Philosophical Transactions of the Royal Society of London A 308 (1983), 523–615](https://doi.org/10.1098/rsta.1983.0017)
+
 ### Shifted symplectic structures make Lagrangian intersections symplectic, one degree lower
 
 **Remember:** Up to homotopy, two Lagrangians always meet in a shifted symplectic space.
@@ -7056,6 +7364,26 @@
 **Sources:**
 
 - [T. Pantev, B. Toën, M. Vaquié, G. Vezzosi, Shifted symplectic structures, Publ. Math. IHÉS 117 (2013) 271–328](https://doi.org/10.1007/s10240-013-0054-1)
+
+### Transgressing the 2-shifted form on BG makes the Goldman form closed
+
+**Remember:** Integrate BG's form over the surface and the degree drops by two.
+
+*True by definition. Confidence: medium.* MSC 53D30 (Symplectic structures of moduli spaces), 14D23, 14A30. arXiv math.AG, math.SG. Level 4: research.
+
+**Definition.** For a reductive group G with a nondegenerate invariant form on 𝔤, the classifying stack BG has a 2-shifted symplectic structure. The derived stack of G-local systems on a closed oriented surface Σ is the mapping stack from the constant (Betti) stack of Σ to BG.
+
+**Problem.** The derived stack of G-local systems on a closed oriented surface is 0-shifted symplectic. On the smooth locus it gives the Goldman form ω(a, b) = ∫\_Σ ⟨a ∪ b⟩ on H¹(Σ, ad ρ), and this form is closed.
+
+**How the definition helps.** The mapping stack theorem pulls the closed form on BG back along the evaluation map and integrates it over the fundamental class of Σ, which lowers the degree by 2. Closedness survives because both pullback and integration commute with the de Rham differential. Classically closedness needs extra work, for example the infinite-dimensional reduction of Atiyah and Bott (our own); here the work moves into the mapping stack theorem.
+
+**nLab:** [moduli space of flat connections](https://ncatlab.org/nlab/show/moduli+space+of+flat+connections). It says: “Given a space X and a group G, a G-flat connection or G-local system is a map X → ♭BG, or equivalently a map Π(X) → BG.”
+
+**Wikipedia:** [Glossary of symplectic geometry](https://en.wikipedia.org/wiki/Glossary_of_symplectic_geometry). It says: “the concept of symplectic structure on smooth algebraic varieties is recovered when the degree is zero”
+
+**Sources:**
+
+- [Tony Pantev, Bertrand Toën, Michel Vaquié and Gabriele Vezzosi, Shifted symplectic structures, Publ. Math. IHÉS 117 (2013) 271–328](https://doi.org/10.1007/s10240-013-0054-1)
 
 ### A circle-valued contact coordinate blocks the scaling that squeezes everything
 
@@ -7242,6 +7570,24 @@
 **Sources:**
 
 - [S. Ganatra, J. Pardon and V. Shende, Sectorial descent for wrapped Fukaya categories, J. Amer. Math. Soc. 37 (2024) 499–635](https://doi.org/10.1090/jams/1035)
+
+### Seidel's directed category makes vanishing cycles an exceptional collection by construction
+
+**Remember:** Throw away backward morphisms, and the collection becomes exceptional automatically.
+
+*True by definition. Confidence: medium.* MSC 53D37 (Symplectic aspects of mirror symmetry, homological mirror symmetry, and Fukaya category), 14J33, 18G80. arXiv math.SG, math.AG. Level 4: research.
+
+**Definition.** Fix a Lefschetz fibration over ℂ and an ordered basis of vanishing paths. Seidel's directed A∞ category has the vanishing cycles V₁, …, V<sub>m</sub> as objects. Its morphism spaces are CF(V<sub>i</sub>, V<sub>j</sub>) for i &lt; j, k for i = j, and zero for i &gt; j.
+
+**Problem.** The Fukaya–Seidel category, the derived category of this directed category, has a full exceptional collection given by the vanishing cycles. A Hurwitz move on the basis of paths changes the collection by a mutation.
+
+**How the definition helps.** Endomorphisms are k and backward morphisms are zero by definition, which is the exceptional condition (our own). The objects generate the derived category by construction. The work moves into Seidel's theorem that the result does not depend on the choices, with Hurwitz moves acting as mutations.
+
+**nLab:** [exceptional collection](https://ncatlab.org/nlab/show/exceptional+collection). It says: “an exceptional collection of object is a set of objects such that the Ext-groups (hom-spaces) between them are concentrated in degree 0. It is a full exceptional collection if in addition it generates the category.”
+
+**Sources:**
+
+- [Paul Seidel, Fukaya categories and Picard–Lefschetz theory, Zurich Lectures in Advanced Mathematics, European Mathematical Society, 2008](https://doi.org/10.4171/063)
 
 ### Spin structures orient index bundles
 
@@ -7468,6 +7814,24 @@
 
 - [S. Rezchikov, Integral Arnol'd conjecture, arXiv:2209.11165 (2022)](https://arxiv.org/abs/2209.11165)
 - [S. Bai and G. Xu, Arnold conjecture over integers, arXiv:2209.08599 (2022)](https://arxiv.org/abs/2209.08599)
+
+### Generating Floer complexes by intersection points makes their Euler characteristic topological
+
+**Remember:** The differential can change homology but never the signed count of generators.
+
+*True by definition.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D37, 53D12. arXiv math.SG. Level 4: research.
+
+**Definition.** For transverse oriented Lagrangian submanifolds L₀ and L₁, the Floer complex CF(L₀, L₁) has one generator for each intersection point. Each generator has a mod 2 degree given by the local intersection sign, and the differential counts holomorphic strips.
+
+**Problem.** Let L₀ and L₁ be oriented, and let Floer cohomology HF(L₀, L₁) be defined with its ℤ/2 grading. Its Euler characteristic equals the intersection number \[L₀\]·\[L₁\], up to a sign that depends only on the dimension.
+
+**How the definition helps.** A finite complex and its cohomology have the same Euler characteristic, whatever the differential is (our own). Here that Euler characteristic is the signed count of intersection points, which is the homological intersection number (our own). The work moves into the analysis that makes the differential well defined, square to zero and invariant under Hamiltonian isotopy (Floer).
+
+**Wikipedia:** [Fukaya category](https://en.wikipedia.org/wiki/Fukaya_category). It says: “For each pair of Lagrangian submanifolds L₀, L₁ ⊂ X that intersect transversely, one defines the Floer cochain complex CF\*(L₀, L₁) which is a module generated by intersection points L₀ ∩ L₁.”
+
+**Sources:**
+
+- [Andreas Floer, Morse theory for Lagrangian intersections, Journal of Differential Geometry 28 (1988) 513–547](https://doi.org/10.4310/jdg/1214442477)
 
 ### Heavy and superheavy sets meet each other by definition
 
@@ -8242,6 +8606,24 @@
 
 - [Maxim Kontsevich, Deformation Quantization of Poisson Manifolds](https://doi.org/10.1023/B:MATH.0000027508.00421.bf)
 
+### Loop rotation makes the Coulomb branch Poisson by definition
+
+**Remember:** A commutator that vanishes at ħ = 0, divided by ħ, is a Poisson bracket.
+
+*True by definition.* MSC 53D55 (Deformation quantization, star products), 55N91, 81T60. arXiv math.RT, math.QA. Level 4: research.
+
+**Definition.** The quantized Coulomb branch A\_ħ is the Borel–Moore homology of ℛ, equivariant for G(𝒪) and for loop rotation ℂ\*. Here ħ is the equivariant parameter of ℂ\*. A\_ħ is an algebra over ℂ\[ħ\] whose quotient by ħ is the commutative Coulomb branch ring A.
+
+**Problem.** The Coulomb branch ring A carries a Poisson bracket {a, b} = \[ã, b̃\]/ħ mod ħ, where ã and b̃ are lifts to A\_ħ.
+
+**How the definition helps.** Since A is commutative, every commutator in A\_ħ lies in ħA\_ħ, and division by ħ is well defined because A\_ħ has no ħ-torsion (our own). The Jacobi identity and the Leibniz rule come from the same identities for commutators (our own). The work moves into the commutativity of A and the freeness of A\_ħ over ℂ\[ħ\], which Braverman, Finkelberg and Nakajima prove (our own summary).
+
+**nLab:** [Coulomb branch](https://ncatlab.org/nlab/show/Coulomb+branch). It says: “By including ℂ\* equivariance as well, this gives a non-commutative deformation. This gives a Poisson structure at the classical level.”
+
+**Sources:**
+
+- [A. Braverman, M. Finkelberg, H. Nakajima, Towards a mathematical definition of Coulomb branches of 3-dimensional N = 4 gauge theories, II, Adv. Theor. Math. Phys. 22 (2018) 1071–1147](https://doi.org/10.4310/ATMP.2018.v22.n5.a1)
+
 ### L∞ quasi-isomorphisms make Kontsevich formality give deformation quantization
 
 **Remember:** Matching Maurer–Cartan solutions match Poisson structures with star products.
@@ -8370,6 +8752,60 @@
 
 - [Boris M. Elfimov, Alexey A. Sharapov, Wick-type deformation quantization of contact metric manifolds](https://arxiv.org/abs/2311.12767v1)
 
+### A backward heat kernel weight makes mean curvature flow monotone
+
+**Remember:** Gaussian area stays constant only for self-similar shrinkers.
+
+*Makes the theorem clean to state or prove.* MSC 53E10 (Flows related to mean curvature), 35K55. arXiv math.DG, math.AP. Level 4: research.
+
+**Definition.** Huisken's Gaussian area of an evolving hypersurface Mₜ in ℝⁿ⁺¹ is ∫Φdμₜ, where dμₜ is the area element at time t. The weight Φ(x,t) is the n-dimensional backward heat kernel centred at the point x₀ and the time t₀. It equals (4π(t₀−t)) to the power −n/2 times exp(−\|x−x₀\|²/(4(t₀−t))).
+
+**Problem.** Under mean curvature flow, the Gaussian area has derivative −∫Φ\|H⃗+(x−x₀)⊥/(2(t₀−t))\|²dμₜ, where H⃗ is the mean curvature vector and ⊥ marks the normal part. So it never increases, and it is constant exactly for surfaces that shrink self-similarly to x₀ at time t₀.
+
+**How the definition helps.** With the normalization in dimension n, the change of Φ along the flow and the area loss −\|H⃗\|²dμₜ combine into a perfect square (our own). The square vanishes exactly when H⃗ = −(x−x₀)⊥/(2(t₀−t)), the self-shrinker equation (our own). So under Huisken's type I bound, where curvature grows at most like (t₀−t) to the power −1/2, rescalings near a singularity converge to self-shrinkers (our own).
+
+**Wikipedia:** [Huisken's monotonicity formula](https://en.wikipedia.org/wiki/Huisken%27s_monotonicity_formula). It says: “In particular, the only surfaces for which the convolution with the heat kernel remains constant rather than decreasing are ones that stay self-similar as they evolve”
+
+**Sources:**
+
+- [G. Huisken, Asymptotic behavior for singularities of the mean curvature flow, J. Differential Geom. 31 (1990), 285–299](https://doi.org/10.4310/jdg/1214444099)
+
+### A supremum over centers and scales makes entropy monotone
+
+**Remember:** The worst Gaussian area over all places and sizes.
+
+*True by definition.* MSC 53E10 (Flows related to mean curvature), 49Q20. arXiv math.DG. Level 4: research.
+
+**Definition.** The Gaussian area of a k-dimensional submanifold M of ℝᴺ at center x₀ and scale t₀ &gt; 0 is (4πt₀)⁻ᵏᐟ² ∫ exp(−\|x − x₀\|²/4t₀) over M. The Colding–Minicozzi entropy λ(M) is the supremum of these over all centers and scales. It is a supremum of the quantities in Huisken's monotonicity formula.
+
+**Problem.** Entropy is unchanged by translations and dilations, and it does not increase along mean curvature flow. So every tangent flow at a singularity is a self-shrinker whose entropy is at most that of the initial surface.
+
+**How the definition helps.** A single Gaussian area depends on a chosen center and scale, but the supremum does not, so translations and dilations leave it unchanged (our own). Each Gaussian area is nonincreasing along the flow by Huisken's formula, where all the work lies, so the supremum is too (our own). Tangent flows are self-shrinkers by Huisken's formula, and entropy cannot jump up in such limits (our own).
+
+**Paper or page:** [Curvature-Torsion Entropy for Twisted Curves under Curve Shortening Flow](https://arxiv.org/abs/2305.07171). It says: “Suppose that γ is a smooth curve whose entropy λ(γ)=sup<sub>x₀ ∈ ℝⁿ, t₀&gt;0</sub>(4πt₀)<sup>−1/2</sup> ∫<sub>γₜ</sub> e<sup>−\|x−x₀\|²/4t₀</sup> dμ satisfies λ(γ) ≤ 2”
+
+**Sources:**
+
+- [T. H. Colding and W. P. Minicozzi II, Generic mean curvature flow I; generic singularities, Ann. of Math. 175 (2012) 755–833](https://doi.org/10.4007/annals.2012.175.2.7)
+
+### Level-set viscosity solutions define mean curvature flow uniquely through singularities
+
+**Remember:** Move all level sets at once, and keep the zero set.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 53E10 (Flows related to mean curvature), 35D40. arXiv math.AP, math.DG. Level 4: research.
+
+**Definition.** Take any continuous function u₀ with zero set Γ₀, and let u be the viscosity solution of uₜ = \|∇u\| div(∇u/\|∇u\|) from u₀. The level-set flow of Γ₀ is the family of zero sets of u(·, t). The equation is geometric: if u solves it, so does φ(u) for every increasing function φ.
+
+**Problem.** Every compact set in ℝⁿ⁺¹ has a level-set flow that exists for all time, is unique, and does not depend on the choice of u₀. It agrees with the smooth mean curvature flow for as long as the smooth flow exists (Evans–Spruck; Chen–Giga–Goto).
+
+**How the definition helps.** Viscosity solutions give existence, uniqueness and a comparison principle for this degenerate equation, so the flow continues past singularities (our own). Two choices of u₀ with the same zero set give the same zero sets later, by geometric invariance and comparison (our own). The price is fattening: for some initial sets, the zero set later has interior points (our own).
+
+**Paper or page:** [Mean Curvature Flow from Conical Singularities](https://arxiv.org/abs/2312.00759). It says: “Suppose that F is a closed subset of ℝⁿ⁺¹, and let ℳ ⊂ ℝⁿ⁺¹ × ℝ⁺ be its level set flow.”
+
+**Sources:**
+
+- [L. C. Evans and J. Spruck, Motion of level sets by mean curvature. I, J. Differential Geom. 33 (1991) 635–681](https://doi.org/10.4310/jdg/1214446559)
+
 ### Outer-minimizing starts make the weak flow's area grow exactly like eᵗ
 
 **Remember:** Start at least area outside, and the area grows exactly like eᵗ.
@@ -8388,3 +8824,58 @@
 
 - [B. Harvie, On weak inverse mean curvature flow and Minkowski-type inequalities in hyperbolic space, arXiv:2404.08410 (2024)](https://arxiv.org/abs/2404.08410)
 - [G. Huisken and T. Ilmanen, The inverse mean curvature flow and the Riemannian Penrose inequality, Journal of Differential Geometry 59 (2001) 353–437](https://doi.org/10.4310/jdg/1090349447)
+
+### Hamilton's convex-set maximum principle reduces curvature preservation to an ODE
+
+**Remember:** Diffusion averages, and averages stay inside convex sets.
+
+*Makes the theorem clean to state or prove.* MSC 53E20 (Ricci flows), 35B50, 53C21. arXiv math.DG, math.AP. Level 4: research.
+
+**Definition.** Under Ricci flow the curvature operator evolves by a heat equation with a reaction term Q(Rm), a quadratic expression without derivatives. Hamilton's maximum principle concerns a closed convex set of curvature operators that is invariant under parallel transport. If the ODE dRm/dt = Q(Rm) preserves the set, so does the flow.
+
+**Problem.** On a closed manifold, Ricci flow preserves nonnegative curvature operator in every dimension, and nonnegative Ricci curvature in dimension three.
+
+**How the definition helps.** The diffusion part only averages the curvature, and averages cannot leave a convex set, so only the reaction term needs checking (our own). That check is a finite-dimensional algebra problem: Q must point into the set at its boundary (our own). For nonnegative curvature operator, Q(Rm) = Rm² + Rm\#, and on a null eigenvector of Rm the first term is zero and the second is nonnegative (our own).
+
+**Wikipedia:** [Ricci flow](https://en.wikipedia.org/wiki/Ricci_flow). It says: “Hamilton (1986) found a novel formulation of the maximum principle in terms of trapping by convex sets”
+
+**Sources:**
+
+- [R. S. Hamilton, Four-manifolds with positive curvature operator, J. Differential Geom. 24 (1986) 153–179](https://doi.org/10.4310/jdg/1214440433)
+
+### Perelman's noncollapsing supplies the injectivity bound that Hamilton's compactness needs
+
+**Remember:** Balls of bounded curvature must keep a fixed fraction of volume.
+
+*Rules out counterexamples.* MSC 53E20 (Ricci flows), 53C21. arXiv math.DG. Level 4: research.
+
+**Definition.** A Ricci flow is κ-noncollapsed at scale ρ if every ball of radius r &lt; ρ on which \|Rm\| ≤ r⁻² has volume at least κrⁿ. With the curvature bound, this gives a lower bound for the injectivity radius by the theorem of Cheeger, Gromov and Taylor.
+
+**Problem.** Rescale a Ricci flow on a closed manifold by the curvature at points where the curvature is largest so far, as a finite-time singularity forms. Then a subsequence converges smoothly to a complete ancient Ricci flow, called a singularity model.
+
+**How the definition helps.** Hamilton's compactness theorem needs uniform curvature bounds and a uniform lower bound on the injectivity radius at the base points (our own). Without that bound the limit can collapse: flat tori with one circle factor of length tending to zero converge to a lower-dimensional torus (our own). Perelman's monotone entropy shows that every flow on a closed manifold is κ-noncollapsed on finite time intervals, which excludes such collapse (our own).
+
+**Wikipedia:** [Ricci flow](https://en.wikipedia.org/wiki/Ricci_flow). It says: “The noncollapsing theorem allows application of Hamilton's compactness theorem (Hamilton 1995) to construct "singularity models", which are Ricci flows on new three-dimensional manifolds.”
+
+**Sources:**
+
+- [R. S. Hamilton, A compactness property for solutions of the Ricci flow, Amer. J. Math. 117 (1995) 545–572](https://doi.org/10.2307/2375080)
+
+### Type I curvature bounds make Ricci flow blow-up limits shrinking solitons
+
+**Remember:** Curvature growing at the parabolic rate sees only self-similar shrinking.
+
+*Makes the theorem clean to state or prove.* MSC 53E20 (Ricci flows), 53C25. arXiv math.DG. Level 4: research.
+
+**Definition.** A finite-time singularity at time T of a Ricci flow is of Type I if \|Rm\| ≤ C/(T − t) for some constant C. A gradient shrinking Ricci soliton is a metric with Ric + Hess f = λg for some λ &gt; 0. Under Ricci flow it moves only by shrinking and diffeomorphisms.
+
+**Problem.** At a Type I singularity, parabolic rescalings around a singular point subconverge to a nonflat gradient shrinking Ricci soliton (Naber; Enders–Müller–Topping).
+
+**How the definition helps.** The Type I bound is exactly what keeps curvature bounded after rescaling by 1/(T − t), and Perelman's noncollapsing then gives a limit (our own). Perelman's reduced volume is monotone and invariant under rescaling, so in the limit it is constant (our own). Constant reduced volume holds only on gradient shrinking solitons, which identifies the limit (our own).
+
+**Wikipedia:** [Ricci flow](https://en.wikipedia.org/wiki/Ricci_flow). It says: “It is known that the blow-up limits of Type I singularities are gradient shrinking Ricci solitons.”
+
+**Sources:**
+
+- [J. Enders, R. Müller and P. M. Topping, On Type-I singularities in Ricci flow, Comm. Anal. Geom. 19 (2011) 905–922](https://doi.org/10.4310/cag.2011.v19.n5.a4)
+- [A. Naber, Noncompact shrinking four solitons with nonnegative curvature, J. Reine Angew. Math. 645 (2010) 125–153](https://doi.org/10.1515/crelle.2010.062)

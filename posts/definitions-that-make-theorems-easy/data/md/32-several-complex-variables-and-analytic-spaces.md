@@ -1479,6 +1479,24 @@
 
 - [P. A. Griffiths, Periods of Integrals on Algebraic Manifolds, II: Local Study of the Period Mapping](https://doi.org/10.2307/2373485)
 
+### Infinitesimal braid relations make the Knizhnik–Zamolodchikov connection flat
+
+**Remember:** The braid relations are exactly what makes ω∧ω vanish.
+
+*True by definition.* MSC 32G34 (Moduli and deformations for ordinary differential equations (e.g., Knizhnik-Zamolodchikov equation)), 20F36, 17B81. arXiv math.QA, math.GT. Level 3: graduate.
+
+**Definition.** The Drinfeld–Kohno Lie algebra tₙ has generators tᵢⱼ = tⱼᵢ for i ≠ j. Its relations are \[tᵢⱼ, tₖₗ\] = 0 for four distinct indices and \[tᵢⱼ, tᵢₖ + tⱼₖ\] = 0 for three distinct indices. The universal Knizhnik–Zamolodchikov (KZ) form on the space Xₙ of n distinct points in ℂ is ω = Σᵢ&lt;ⱼ tᵢⱼ d log(zᵢ − zⱼ).
+
+**Problem.** The connection d − ħω on Xₙ is flat for every number ħ. So for a Lie algebra with an invariant inner product and representations V₁, …, Vₙ, the KZ connection on V₁ ⊗ … ⊗ Vₙ, built from the Casimir operators Ωᵢⱼ, is flat.
+
+**How the definition helps.** Each form d log(zᵢ − zⱼ) is closed, so flatness reduces to ω∧ω = 0. Arnold's relation among these forms on each triple of indices, with the defining relations of tₙ, makes every term of ω∧ω cancel (our own). The work moves into Arnold's relation and into checking that the Casimir operators Ωᵢⱼ satisfy the relations of tₙ, which follows from invariance (our own). Kohno showed that these relations are exactly the flatness conditions.
+
+**nLab:** [Drinfeld-Kohno Lie algebra](https://ncatlab.org/nlab/show/Drinfeld-Kohno+Lie+algebra), [infinitesimal braid relation](https://ncatlab.org/nlab/show/infinitesimal+braid+relation). It says: “Hence, it can be used to define a flat connection on Xₙ, which is universal among Knizhnik-Zamolodchikov equations.”
+
+**Sources:**
+
+- [Toshitake Kohno, Monodromy representations of braid groups and Yang-Baxter equations, Annales de l'Institut Fourier 37 (1987) 139–160](https://doi.org/10.5802/aif.1114)
+
 ### Proper maps have analytic images
 
 **Remember:** Proper maps keep points from escaping as their images converge.
@@ -4015,6 +4033,22 @@
 
 - [W. Schmid, Variation of Hodge Structure: The Singularities of the Period Mapping](https://doi.org/10.1007/BF01389674)
 
+### Defining the KZ associator as a transport makes the pentagon a loop
+
+**Remember:** Transport around a contractible pentagon is the identity.
+
+*True by definition. Confidence: medium.* MSC 32G34 (Moduli and deformations for ordinary differential equations (e.g., Knizhnik-Zamolodchikov equation)), 18M15, 17B37. arXiv math.QA, math.AG. Level 4: research.
+
+**Definition.** The KZ associator Φ<sub>KZ</sub> comes from the universal equation dG/dz = (a/z + b/(z − 1))G with noncommuting a and b. Let G₀ be the solution that behaves like zᵃ near 0 and G₁ the solution that behaves like (1 − z)ᵇ near 1. Then Φ<sub>KZ</sub> = G₁⁻¹G₀, a renormalized parallel transport from 0 to 1.
+
+**Problem.** Φ<sub>KZ</sub> satisfies Drinfeld's pentagon equation in the completed enveloping algebra of the Drinfeld–Kohno Lie algebra t₄.
+
+**How the definition helps.** Each of the five factors is the transport of the flat universal KZ connection along one edge of a pentagon (our own summary). The pentagon is a cell of the real part of the compactified moduli space of five points on the projective line. It bounds a disc on which the connection is flat, so the product of the five transports is the identity. The work moves into flatness on five-point configurations and into the asymptotics that identify each edge transport with a copy of Φ<sub>KZ</sub>.
+
+**nLab:** [Drinfeld associator](https://ncatlab.org/nlab/show/Drinfeld+associator). It says: “An explicit associator over ℂ was constructed by Drinfeld from the monodromy of a universal version of the Knizhnik-Zamolodchikov equation.”
+
+**Sources:** none listed. No primary source with a working link was found.
+
 ### Condition R transfers boundary smoothness
 
 **Remember:** If the projection keeps smoothness, holomorphic isomorphisms keep it too.
@@ -4443,6 +4477,22 @@
 
 - [H. Hofer, V. Lizan and J.-C. Sikorav, On genericity for holomorphic curves in four-dimensional almost-complex manifolds, J. Geom. Anal. 7 (1997) 149–159](https://doi.org/10.1007/BF02921708)
 
+### Defining the residue pairing through the product makes the Jacobian algebra Frobenius
+
+**Remember:** A pairing that only sees the product gh is automatically invariant.
+
+*True by definition. Confidence: medium.* MSC 32S05 (Local complex singularities), 14B05. arXiv math.AG, math.CV. Level 4: research.
+
+**Definition.** Let f be a holomorphic germ at 0 in ℂⁿ with an isolated critical point. Its Jacobian algebra Jac(f) is the ring of germs modulo the partial derivatives ∂ᵢf. Define ⟨g, h⟩ as the Grothendieck residue of gh dx₁∧⋯∧dxₙ with respect to ∂₁f, …, ∂ₙf.
+
+**Problem.** The residue pairing is a symmetric bilinear form on Jac(f) with ⟨gh, k⟩ = ⟨g, hk⟩. It is nondegenerate, so Jac(f) is a commutative Frobenius algebra, the algebra at the base point of Saito's Frobenius manifold.
+
+**How the definition helps.** The pairing depends on g and h only through their product gh, so symmetry and ⟨gh, k⟩ = ⟨g, hk⟩ hold at once (our own). It is well defined on Jac(f) because the residue vanishes on the ideal of the partial derivatives (our own). The work moves into nondegeneracy, which is Grothendieck local duality (our own).
+
+**Wikipedia:** [Frobenius algebra](https://en.wikipedia.org/wiki/Frobenius_algebra). It says: “Commutative, local Frobenius algebras are precisely the zero-dimensional local Gorenstein rings containing their residue field and finite-dimensional over it.”
+
+**Sources:** none listed. No primary source with a working link was found.
+
 ### Integral closure preserves Łojasiewicz exponents
 
 **Remember:** Integral closure changes generators but not their least order along an arc.
@@ -4548,6 +4598,25 @@
 **Sources:**
 
 - [Equinormalizability and topologically triviality of deformations of isolated curve singularities over smooth base spaces](https://arxiv.org/abs/1504.01296v1)
+
+### The Kodaira–Spencer map gives an unfolding base a commutative product with unit
+
+**Remember:** Borrow the multiplication of functions on the critical locus.
+
+*True by definition.* MSC 32S30 (Deformations of complex singularities; vanishing cycles), 53D45. arXiv math.AG, math.DG. Level 4: research.
+
+**Definition.** Let F(x, t) be a miniversal unfolding of an isolated singularity f, with base M ⊂ ℂ<sup>μ</sup>. Let C be the critical locus where all ∂F/∂xᵢ vanish. The Kodaira–Spencer map sends a tangent vector ∂/∂tⱼ to the function ∂F/∂tⱼ restricted to C.
+
+**Problem.** The tangent bundle of the base M carries a commutative, associative product with a unit field. It makes M an F-manifold, and Saito's primitive form makes it a Frobenius manifold.
+
+**How the definition helps.** Miniversality makes the Kodaira–Spencer map an isomorphism from the tangent sheaf to the functions on C (our own). So the product is copied from a commutative ring with unit, and commutativity, associativity and the unit need no further proof (our own). The work moves into the integrability condition of an F-manifold, proved by Hertling and Manin. It also moves into Saito's existence of a primitive form, which gives the flat metric.
+
+**Wikipedia:** [Frobenius manifold](https://en.wikipedia.org/wiki/Frobenius_manifold). It says: “Namely, the space of miniversal deformations of an isolated singularity has a Frobenius manifold structure.”
+
+**Sources:**
+
+- [Claus Hertling, Frobenius Manifolds and Moduli Spaces for Singularities, Cambridge University Press (2002)](https://doi.org/10.1017/CBO9780511543104)
+- [Kyoji Saito, Period mapping associated to a primitive form, Publ. RIMS 19 (1983) 1231–1264](https://doi.org/10.2977/prims/1195182028)
 
 ### Tjurina bases parametrize deformations
 

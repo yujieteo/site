@@ -1245,6 +1245,24 @@ a parallelogram.”
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### Surface area measures give the Minkowski problem an exact answer
+
+**Remember:** Prescribe how much boundary faces each direction.
+
+*Makes the theorem clean to state or prove.* MSC 52A39 (Mixed volumes and related topics in convex geometry), 35J96. arXiv math.MG, math.AP. Level 3: graduate.
+
+**Definition.** The surface area measure of a convex body K gives each set of unit vectors the area of the boundary part with outer normals in it. It needs no smoothness. For a smooth body with positive curvature it is 1/(Gauss curvature) times area on the sphere, so prescribing it is a Monge–Ampère equation.
+
+**Problem.** A Borel measure μ on the unit sphere is a surface area measure exactly when μ has centroid 0 and does not live on a great subsphere. The convex body, which has interior, is then unique up to translation.
+
+**How the definition helps.** Measures pass to weak limits, so one solves the problem for finitely many point masses with polytopes and takes limits by Blaschke’s compactness theorem (our own). Both conditions are necessary: area-weighted outer normals sum to zero, and a body with interior has normals off every great subsphere (our own). Uniqueness comes from the equality case of Minkowski’s inequality for mixed volumes (our own).
+
+**Wikipedia:** [Minkowski problem](https://en.wikipedia.org/wiki/Minkowski_problem). It says: “a Borel measure μ on the unit sphere is the surface area measure of a convex body if and only if μ has centroid at the origin and is not concentrated on a great subsphere.”
+
+**Sources:**
+
+- [Hermann Minkowski, Volumen und Oberfläche, Mathematische Annalen 57 (1903), 447–495](https://doi.org/10.1007/BF01445180)
+
 ### John’s contacts bound symmetric bodies
 
 **Remember:** Weighted contact directions measure every squared length.

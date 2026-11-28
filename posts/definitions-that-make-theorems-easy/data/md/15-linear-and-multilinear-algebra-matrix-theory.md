@@ -2916,6 +2916,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Kenneth Beard, Aaron Welters, Matrix monotonicity and concavity of the principal pivot transform](https://arxiv.org/abs/2302.04293v2)
 
+### Berezin integrals make the Pfaffian square to the determinant
+
+**Remember:** Two Pfaffian integrals combine into one determinant integral.
+
+*True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75, 58A50. arXiv math.RA, math-ph. Level 3: graduate.
+
+**Definition.** The Berezin integral on the exterior algebra in θ₁, …, θₙ is the linear map that keeps only the coefficient of the top product θₙ⋯θ₁. The Pfaffian of a skew-symmetric matrix M is the Berezin integral of exp(−½θᵀMθ). The determinant of any matrix A is the Berezin integral of exp(−θᵀAη) over two sets of generators.
+
+**Problem.** For every complex skew-symmetric 2n × 2n matrix M, Pf(M)² = det M.
+
+**How the definition helps.** Pf(M)² is a Berezin integral over two independent copies θ and η. The substitution χ = (θ + iη)/√2, χ̄ = (θ − iη)/√2 turns the exponent into −χ̄ᵀMχ, whose integral is det M (our own). The Berezin change-of-variables rule contributes only a constant sign, which one example, such as M built from 2 × 2 blocks, fixes (our own).
+
+**nLab:** [Pfaffian](https://ncatlab.org/nlab/show/Pfaffian). It says: “The relation Det(A) = (Pf(A))² follows readily”
+
+**Wikipedia:** [Berezin integral](https://en.wikipedia.org/wiki/Berezin_integral). It says: “with M being a complex skew-symmetric n × n matrix, and Pf M being the Pfaffian of M, which fulfills (Pf M)² = det M.”
+
+**Sources:** none listed. No primary source with a working link was found.
+
 ### Defining minors through the wedge pairing gives Jacobi's complementary minor theorem
 
 **Remember:** Complementary wedges pair into volumes, which A scales by det A.

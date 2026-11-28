@@ -1096,6 +1096,25 @@
 
 - [Armand Borel, Jean-Pierre Serre, Le théorème de Riemann-Roch, Bulletin de la Société Mathématique de France (1958) 97–136](https://doi.org/10.24033/bsmf.1500)
 
+### Virtual classes of zero loci push forward to top Chern classes
+
+**Remember:** Excess zero loci still count c<sub>top</sub> of the bundle.
+
+*True by definition.* MSC 14C17 (Intersection theory, characteristic classes, intersection multiplicities in algebraic geometry), 14N35. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let s be a section of a rank-r vector bundle E on a smooth variety Y, with zero scheme X. Its virtual class is Fulton's localized top Chern class: the normal cone of X in Y, inside E\|<sub>X</sub>, intersected with the zero section. It is the virtual class of the obstruction theory \[E<sup>∨\|<sub>X</sub></sup> → Ω<sub>Y</sub>\|<sub>X</sub>\].
+
+**Problem.** The pushforward of \[X\]<sup>vir</sup> to Y is c<sub>r</sub>(E) ∩ \[Y\], whatever the actual dimension of X. So after pushforward the virtual class does not depend on the section, and it equals \[X\] when s meets the zero section transversely.
+
+**How the definition helps.** The localized class refines the self-intersection of the zero section of E. So pushing it to Y forgets the refinement and leaves c<sub>r</sub>(E) ∩ \[Y\]; this is Fulton's Proposition 14.1 (our own). The work went into Fulton and MacPherson's deformation to the normal cone, which builds such refined intersections (our own). Behrend and Fantechi showed that their general virtual class agrees with this one for zero loci (our own).
+
+**nLab:** [virtual fundamental class](https://ncatlab.org/nlab/show/virtual+fundamental+class). It says: “The correct class to work with is then the top Chern class of the vector bundle (cf. Fulton ch.14), which could be called the virtual class of the zero locus.”
+
+**Sources:**
+
+- [W. Fulton, Intersection Theory, 2nd ed., Springer (1998)](https://doi.org/10.1007/978-1-4612-1700-8)
+- [K. Behrend, B. Fantechi, The intrinsic normal cone, Invent. Math. 128 (1997) 45–88](https://doi.org/10.1007/s002220050136)
+
 ### Ampleness through powers can be tested by intersection numbers
 
 **Remember:** Take effective curves, identify equal degrees, and close their cone.
@@ -2609,6 +2628,24 @@ $$”
 
 - [Robin Hartshorne, Generalized divisors on Gorenstein curves and a theorem of Noether, Journal of Mathematics of Kyoto University 26 (1986) 375–386](https://doi.org/10.1215/kjm/1250520873)
 
+### Reading theta parity as an Arf invariant counts the even theta characteristics
+
+**Remember:** Even theta characteristics are the quadratic forms with Arf invariant zero.
+
+*True by definition. Confidence: medium.* MSC 14H42 (Theta functions and curves; Schottky problem), 57R15. arXiv math.AG, math.GT. Level 3: graduate.
+
+**Definition.** A theta characteristic L on a curve of genus g is even or odd as dim H⁰(L) is even or odd. Each L gives a quadratic form q<sub>L</sub> on H¹(C, ℤ/2) whose associated bilinear form is the intersection form. The parity of L equals the Arf invariant of q<sub>L</sub>, the value that q<sub>L</sub> takes on most vectors.
+
+**Problem.** A compact Riemann surface of genus g has exactly 2ᵍ⁻¹(2ᵍ + 1) even and 2ᵍ⁻¹(2ᵍ − 1) odd theta characteristics.
+
+**How the definition helps.** Once parity is the Arf invariant, the count is a count of quadratic forms over ℤ/2 on a symplectic space of dimension 2g. An induction on g, splitting off one hyperbolic plane at a time, gives 2ᵍ⁻¹(2ᵍ + 1) forms of Arf invariant zero (our own). The work moves into the theorem of Atiyah and Mumford that dim H⁰(L) modulo 2 equals the Arf invariant of q<sub>L</sub>.
+
+**Wikipedia:** [Theta characteristic](https://en.wikipedia.org/wiki/Theta_characteristic). It says: “It turns out that on C there are 2ᵍ⁻¹(2ᵍ + 1) even and 2ᵍ⁻¹(2ᵍ − 1) odd theta characteristics.”
+
+**Sources:**
+
+- [D. Mumford, Theta characteristics of an algebraic curve, Ann. Sci. École Norm. Sup. (4) 4 (1971) 181–192](https://doi.org/10.24033/asens.1209)
+
 ### With arithmetic genus, every plane curve has genus (d−1)(d−2)/2
 
 **Remember:** Degree alone fixes the arithmetic genus of a plane curve.
@@ -2711,6 +2748,26 @@ $$”
 
 - [Joseph H. Silverman, The Arithmetic of Elliptic Curves, Chapter III, §8 (2009)](https://doi.org/10.1007/978-0-387-09494-6)
 
+### Minus degree plus i times rank as central charge recovers slope stability
+
+**Remember:** The slope is minus the cotangent of the phase, so they rise together.
+
+*True by definition.* MSC 14H60 (Vector bundles on curves and their moduli), 14F08, 18G80. arXiv math.AG. Level 3: graduate.
+
+**Definition.** On a smooth projective curve C, the central charge is Z(E) = −deg E + i·rank E on coherent sheaves. An object is semistable for Z when no nonzero subobject has larger phase, where the phase is the argument of Z divided by π.
+
+**Problem.** Every nonzero coherent sheaf on C has Z(E) in the upper half-plane or on the negative real axis. A vector bundle is slope semistable exactly when it is Z-semistable, and with Harder–Narasimhan filtrations this gives a Bridgeland stability condition on Dᵇ(C).
+
+**How the definition helps.** For rank r &gt; 0 we have Z(E) = r(−μ + i) with slope μ = deg/r, so the phase increases with μ (our own). A torsion sheaf has rank 0 and positive degree, so it lands on the negative real axis (our own). So comparing phases of subsheaves is comparing slopes. The work moves into the Harder–Narasimhan theorem, which gives the filtrations.
+
+**nLab:** [Bridgeland stability condition](https://ncatlab.org/nlab/show/Bridgeland+stability+condition). It says: “One can immediately see that a vector bundle/coherent sheaf is slope (semi-)stable if and only if it is (semi-)stable with respect to this stability function”
+
+**Wikipedia:** [Bridgeland stability condition](https://en.wikipedia.org/wiki/Bridgeland_stability_condition). It says: “This inequality of slopes can be equivalently stated by saying the complex number Z(W) = −deg(W) + i rank(W) has a greater argument than analogously defined Z(V).”
+
+**Sources:**
+
+- [Tom Bridgeland, Stability conditions on triangulated categories, Annals of Mathematics 166 (2007) 317–345](https://doi.org/10.4007/annals.2007.166.317)
+
 ### Stability is exactly what lets a bundle come from a unitary representation
 
 **Remember:** No subbundle may be steeper than the whole bundle.
@@ -2750,6 +2807,24 @@ $$”
 
 - [S. He, R. Mazzeo, X. Na and R. Wentworth, The Algebraic and Analytic Compactifications of the Hitchin Moduli Space, Moduli 1 (2024) e2](https://arxiv.org/abs/2304.08198)
 - [N. J. Hitchin, The Self-Duality Equations on a Riemann Surface, Proceedings of the London Mathematical Society s3-55 (1987)](https://doi.org/10.1112/plms/s3-55.1.59)
+
+### A holomorphic volume form makes Calabi–Yau threefold complex moduli number h<sup>(2,1)</sup>
+
+**Remember:** Feeding vectors into the volume form turns tangent vectors into 2-forms.
+
+*True by definition.* MSC 14J32 (Calabi-Yau manifolds (algebro-geometric aspects)), 32G05, 14J33. arXiv math.AG, math.DG. Level 3: graduate.
+
+**Definition.** A Calabi–Yau threefold X is a compact Kähler threefold with a nowhere-vanishing holomorphic 3-form Ω, so its canonical bundle is trivial. First-order deformations of its complex structure form H¹(X, T<sub>X</sub>).
+
+**Problem.** For a Calabi–Yau threefold X, the space H¹(X, T<sub>X</sub>) of first-order complex deformations has dimension h<sup>(2,1)</sup>(X). In a mirror pair this number equals h<sup>(1,1)</sup> of the mirror, which counts Kähler deformations.
+
+**How the definition helps.** Contraction with Ω identifies T<sub>X</sub> with Ω²<sub>X</sub>, so H¹(T<sub>X</sub>) ≅ H¹(Ω²) = H<sup>(2,1)</sup> (our own). The work moves into the Bogomolov–Tian–Todorov theorem, which says these deformations are unobstructed, so the moduli space is smooth of this dimension.
+
+**Wikipedia:** [Serre duality](https://en.wikipedia.org/wiki/Serre_duality). It says: “Since the Calabi–Yau property ensures K<sub>X</sub> ≅ 𝒪<sub>X</sub> Serre duality shows us that H¹(X,TX) ≅ H²(X, 𝒪<sub>X</sub>⊗Ω<sub>X</sub>) ≅ H²(X, Ω<sub>X</sub>) showing the number of complex moduli is equal to h<sup>(2,1)</sup> in the Hodge diamond.”
+
+**Sources:**
+
+- [A. N. Todorov, The Weil–Petersson geometry of the moduli space of SU(n ≥ 3) (Calabi–Yau) manifolds I, Communications in Mathematical Physics 126 (1989), 325–346](https://doi.org/10.1007/BF02125128)
 
 ### Defining isogeny degree by function fields makes degrees multiply under composition
 
@@ -2983,6 +3058,24 @@ $$”
 - [Oscar Zariski, Foundations of a general theory of birational correspondences, Transactions of the American Mathematical Society 53 (1943) 490–542](https://doi.org/10.1090/S0002-9947-1943-0008468-9)
 - [Oscar Zariski, Some results in the arithmetic theory of algebraic varieties, American Journal of Mathematics 61 (1939) 249–294](https://doi.org/10.2307/2371499)
 
+### Bounded lattices make the affine Grassmannian of GLₙ ind-projective
+
+**Remember:** A bounded lattice is a t-stable subspace of a finite-dimensional quotient.
+
+*True by definition.* MSC 14M15 (Grassmannians, Schubert varieties, flag manifolds), 22E67. arXiv math.AG, math.RT. Level 3: graduate.
+
+**Definition.** The affine Grassmannian of GLₙ is the functor that sends a ring R to the set of R-families of lattices in R((t))ⁿ. A family is bounded by N when tᴺR\[\[t\]\]ⁿ ⊂ Λ ⊂ t⁻ᴺR\[\[t\]\]ⁿ.
+
+**Problem.** The affine Grassmannian of GLₙ is an increasing union of projective schemes. So it is an ind-projective ind-scheme.
+
+**How the definition helps.** A lattice bounded by N is the same as a t-stable subspace of the finite-dimensional space t⁻ᴺℂ\[\[t\]\]ⁿ/tᴺℂ\[\[t\]\]ⁿ (our own). Being t-stable is a closed condition in an ordinary Grassmannian, which is projective. Every lattice is bounded by some N, so these closed pieces exhaust the affine Grassmannian (our own). For a general reductive G the work moves into showing that a faithful representation gives a closed embedding of affine Grassmannians (our own).
+
+**nLab:** [affine Grassmannian](https://ncatlab.org/nlab/show/affine+Grassmannian). It says: “An R-family of lattices in k((t))ⁿ is a finitely generated projective submodule Λ of R((t))ⁿ such that Λ ⊗<sub>R</sub>\[\[t\]\] R((t)) = R((t))ⁿ.”
+
+**Wikipedia:** [Affine Grassmannian](https://en.wikipedia.org/wiki/Affine_Grassmannian). It says: “When G is a reductive group, Gr<sub>G</sub> is in fact ind-projective, i.e., an inductive limit of projective schemes.”
+
+**Sources:** none listed. No primary source with a working link was found.
+
 ### Plücker coordinates make the Grassmannian a projective variety
 
 **Remember:** A subspace becomes one wedge, up to scale.
@@ -3091,6 +3184,24 @@ $$”
 
 - [M. Kontsevich and Yu. Manin, Gromov–Witten classes, quantum cohomology, and enumerative geometry, Comm. Math. Phys. 164 (1994) 525–562](https://doi.org/10.1007/BF02101490)
 - [W. Fulton and R. Pandharipande, Notes on stable maps and quantum cohomology, Proc. Sympos. Pure Math. 62.2 (1997) 45–96](https://doi.org/10.1090/pspum/062.2/1492534)
+
+### Degree-zero stable maps make the classical genus-zero potential cubic
+
+**Remember:** Constant maps give only the triple cup product.
+
+*True by definition.* MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 53D45. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A stable map of degree zero is constant, so its data are a stable marked curve and a point of X. Hence for n ≥ 3, M̄<sub>0,n</sub>(X,0) ≅ M̄<sub>0,n</sub> × X, and every evaluation map is the projection to X. The space is smooth of the expected dimension, so its virtual class is its fundamental class.
+
+**Problem.** Degree-zero genus-zero invariants vanish when there are four or more insertions, and with three insertions they equal ∫<sub>X</sub> a ∪ b ∪ c. So the degree-zero part of the genus-zero potential is the cubic (1/6)∫<sub>X</sub> t ∪ t ∪ t.
+
+**How the definition helps.** All insertions are pulled back from the factor X, so the integrand has no degree on the factor M̄<sub>0,n</sub> (our own). That factor has dimension n − 3, so the integral is zero unless n = 3, where M̄<sub>0,3</sub> is a point (our own). The work went into knowing that the space is unobstructed (our own). H¹ of the trivial bundle on a tree of rational curves is zero, so the virtual class is the ordinary one (our own).
+
+**Wikipedia:** [Stable map](https://en.wikipedia.org/wiki/Stable_map). It says: “When β = 0, the image of a stable map is just a point in X, so we have M̄<sub>g,n</sub>(X, 0) ≅ M̄<sub>g,n</sub> × X via the map (C, p₁, …, pₙ, f) → (C, f(C)).”
+
+**Sources:**
+
+- [M. Kontsevich, Yu. Manin, Gromov–Witten classes, quantum cohomology, and enumerative geometry, Comm. Math. Phys. 164 (1994) 525–562](https://doi.org/10.1007/BF02101490)
 
 ### Forgetful maps make the fundamental class the quantum identity
 
@@ -3449,6 +3560,44 @@ $$”
 - [M. Artin and M. Van den Bergh, Twisted homogeneous coordinate rings, Journal of Algebra 133 (1990)](https://doi.org/10.1016/0021-8693(90)90269-t)
 - [M. Artin, J. Tate and M. Van den Bergh, Some algebras associated to automorphisms of elliptic curves, The Grothendieck Festschrift, Vol. I, Progress in Mathematics 86 (1990); Birkhäuser reprint 2007](https://doi.org/10.1007/978-0-8176-4574-8_3)
 
+### A quasi-smooth derived structure gives a perfect obstruction theory by definition
+
+**Remember:** Derived structure first; the obstruction theory comes free.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14N35, 14D23. arXiv math.AG. Level 4: research.
+
+**Definition.** A derived scheme X is quasi-smooth when its cotangent complex L<sub>X</sub> is perfect with amplitude \[−1, 0\]. Restricting along the inclusion j: t₀X → X of the classical truncation gives a map j\*L<sub>X</sub> → L<sub>t₀X</sub>.
+
+**Problem.** For quasi-smooth X, the map j\*L<sub>X</sub> → L<sub>t₀X</sub> is a perfect obstruction theory on the classical scheme t₀X. So any moduli space that is the truncation of a quasi-smooth derived moduli space gets a virtual class.
+
+**How the definition helps.** The inclusion j is an isomorphism on π₀ of structure sheaves, so its relative cotangent complex lives in degrees −2 and below (our own). Hence the map is an isomorphism on h⁰ and onto on h⁻¹, which is the definition of an obstruction theory (our own). The work moved into constructing the derived moduli space and proving it is quasi-smooth (our own).
+
+**nLab:** [perfect obstruction theory](https://ncatlab.org/nlab/show/perfect+obstruction+theory). It says: “This morphism of quasicoherent sheaves is a perfect obstruction theory.”
+
+**Wikipedia:** [Perfect obstruction theory](https://en.wikipedia.org/wiki/Perfect_obstruction_theory). It says: “a morphism φ: E → 𝐋<sub>X</sub>, where 𝐋<sub>X</sub> is the cotangent complex of X, that induces an isomorphism on h⁰ and an epimorphism on h⁻¹.”
+
+**Sources:**
+
+- [B. Toën, Derived algebraic geometry, EMS Surv. Math. Sci. 1 (2014) 153–240](https://doi.org/10.4171/EMSS/4)
+
+### An exact Liouville form makes shifted cotangent stacks closed by construction
+
+**Remember:** An exact form needs no closing homotopies.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 53D05. arXiv math.AG, math.SG. Level 4: research.
+
+**Definition.** For a derived Artin stack X, the n-shifted cotangent stack T\*\[n\]X is the total space of the cotangent complex shifted by n. It carries a tautological Liouville 1-form λ, and its candidate symplectic form is ω = dλ.
+
+**Problem.** For every derived Artin stack X locally of finite presentation and every integer n, the form dλ makes T\*\[n\]X an n-shifted symplectic stack.
+
+**How the definition helps.** A shifted closed form needs a whole tower of closing homotopies, but an exact form dλ comes with them for free, so closedness holds by construction (our own). The work moves into nondegeneracy, which Calaque proves by comparing the tangent complex of T\*\[n\]X with its shifted dual.
+
+**Wikipedia:** [Glossary of symplectic geometry](https://en.wikipedia.org/wiki/Glossary_of_symplectic_geometry). It says: “A generalization of symplectic structure, defined on derived Artin stacks and characterized by an integer degree”
+
+**Sources:**
+
+- [Damien Calaque, Shifted cotangent stacks are shifted symplectic, Ann. Fac. Sci. Toulouse Math. 28 (2019) 67–90](https://doi.org/10.5802/afst.1593)
+
 ### Derived Azumaya algebras realize the whole bigger Brauer group
 
 **Remember:** A derived Azumaya algebra has a module category invertible under tensor product.
@@ -3561,6 +3710,44 @@ $$”
 **Sources:**
 
 - [Jacob Lurie, Derived Algebraic Geometry V: Structured Spaces, 2009, arXiv:0905.0459](https://arxiv.org/abs/0905.0459)
+
+### The Koszul model makes derived critical loci classical when ∂f is regular
+
+**Remember:** Contracting with df is the Koszul complex of the partial derivatives.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 13D02. arXiv math.AG, math.AC. Level 4: research.
+
+**Definition.** For a function f on a smooth n-dimensional variety M, the derived critical locus is the derived fibre product of the zero section and the graph of df in T\*M. Its functions are the polyvector fields, with ∧<sup>i</sup> T<sub>M</sub> in degree −i and differential given by contraction with df.
+
+**Problem.** The degree-0 cohomology of the derived critical locus is the Jacobian ring 𝒪<sub>M</sub>/(∂f/∂x₁, …, ∂f/∂xₙ), the functions on the ordinary critical locus. All other cohomology vanishes exactly when the partial derivatives form a regular sequence near each critical point, for example when the critical points are isolated.
+
+**How the definition helps.** In local coordinates, contraction with df on polyvector fields is the Koszul complex of the sequence ∂f/∂x₁, …, ∂f/∂xₙ. So degree 0 is the quotient by these, and the Koszul complex is exact in negative degrees exactly for a regular sequence. The work moves into the theory of Koszul complexes and into the fact that this resolution computes the derived fibre product.
+
+**nLab:** [derived critical locus](https://ncatlab.org/nlab/show/derived+critical+locus). It says: “The concept of derived critical locus is the refinement of the notion of critical locus from geometry to derived geometry.”
+
+**Wikipedia:** [Derived scheme](https://en.wikipedia.org/wiki/Derived_scheme). It says: “The derived enhancement of Crit(f), the derived critical locus, is given by the differential graded scheme (M, 𝒜•, Q) where the underlying graded ring are the polyvector fields”
+
+**Sources:** none listed. No primary source with a working link was found.
+
+### Differentiating d² = W makes the Jacobian ideal kill morphisms of factorizations
+
+**Remember:** Differentiate d² = W, and each ∂ᵢd becomes a homotopy for ∂ᵢW.
+
+*True by definition.* MSC 14B05 (Singularities in algebraic geometry), 13D02. arXiv math.AG, math.AC. Level 4: research.
+
+**Definition.** Let W be a polynomial over a field k of characteristic not 2. A matrix factorization (E, d) of W has an odd map d with d² = W. A morphism in the homotopy category is a closed map modulo maps of the form Dh, with D the Hom differential.
+
+**Problem.** Every morphism space between matrix factorizations of W in the homotopy category is a module over the Tjurina algebra k\[x\]/(W, ∂₁W, …, ∂ₙW). So when that algebra is finite-dimensional, for example for an isolated singularity, every morphism space is finite-dimensional.
+
+**How the definition helps.** Differentiating d² = W in xᵢ gives (∂ᵢd)d + d(∂ᵢd) = ∂ᵢW, so multiplication by ∂ᵢW is D(∂ᵢd), a null-homotopic map (our own). Likewise W·1 = D(d/2) (our own). Composing a closed map with a null-homotopic one gives a null-homotopic map, so these elements act by zero (our own). The work moves into finiteness of the Hom complexes and into Dyckerhoff's identification of Hochschild homology with the Jacobian ring.
+
+**nLab:** [matrix factorization](https://ncatlab.org/nlab/show/matrix+factorization). It says: “Dyckerhoff has proved that the Hochschild homology of the matrix factorizations category of an isolated singularity is the Jacobian ring of the singularity.”
+
+**Wikipedia:** [Jacobian ideal](https://en.wikipedia.org/wiki/Jacobian_ideal). It says: “In mathematics, the Jacobian ideal or gradient ideal is the ideal generated by the Jacobian of a function or function germ.”
+
+**Sources:**
+
+- [Tobias Dyckerhoff, Compact generators in categories of matrix factorizations, Duke Math. J. 159 (2011) 223–274](https://doi.org/10.1215/00127094-1415869)
 
 ### Smooth hypersurfaces have contractible matrix factorizations
 
@@ -3781,6 +3968,26 @@ $$”
 
 - [James Carlson, The geometry of the extension class of a mixed Hodge structure](https://doi.org/10.1090/pspum/046.2/927981)
 
+### Defining the virtual class through the Todd class makes virtual Riemann–Roch immediate
+
+**Remember:** Put the inverse Todd class in the definition; Riemann–Roch follows.
+
+*True by definition. Confidence: medium.* MSC 14C40 (Riemann-Roch theorems), 14A30, 19E08. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let X be a quasi-smooth derived scheme, whose cotangent complex is perfect in degrees −1 and 0, with virtual tangent bundle T<sup>vir</sup>. Toën defines the virtual class as Td(T<sup>vir</sup>)⁻¹ ∩ τ(\[X\]). Here \[X\] is the K-theoretic virtual class and τ is the Riemann–Roch map from coherent K-theory to rational Chow groups.
+
+**Problem.** Virtual Riemann–Roch holds. If t₀X is proper, then for every vector bundle V on it, χ(\[X\] ⊗ V) = ∫<sub>\[X\]<sup>vir</sub></sup> ch(V) Td(T<sup>vir</sup>).
+
+**How the definition helps.** The Riemann–Roch map satisfies τ(F ⊗ V) = ch(V) τ(F), and its degree-zero part computes χ(F) on a proper scheme (our own). Substituting τ(\[X\]) = Td(T<sup>vir</sup>) ∩ \[X\]<sup>vir</sup> gives the formula in one line (our own). The work moved into showing that this class agrees with the Behrend–Fantechi virtual class (our own). For that class, Fantechi and Göttsche, and also Ciocan-Fontanine and Kapranov, proved virtual Riemann–Roch directly (our own).
+
+**nLab:** [virtual fundamental class](https://ncatlab.org/nlab/show/virtual+fundamental+class). It says: “With the above assumptions and notation, the virtual fundamental class of X is the evaluation of the inverse of the Todd class Td(𝕋<sup>vir</sup>) on τ(\[X\])”
+
+**Sources:**
+
+- [B. Toën, Derived algebraic geometry, EMS Surv. Math. Sci. 1 (2014) 153–240](https://doi.org/10.4171/EMSS/4)
+- [B. Fantechi, L. Göttsche, Riemann–Roch theorems and elliptic genus for virtually smooth schemes, Geom. Topol. 14 (2010) 83–115](https://doi.org/10.2140/gt.2010.14.83)
+- [I. Ciocan-Fontanine, M. Kapranov, Virtual fundamental classes via dg-manifolds, Geom. Topol. 13 (2009) 1779–1804](https://doi.org/10.2140/gt.2009.13.1779)
+
 ### Homogeneous torsion removes genus corrections
 
 **Remember:** Homogeneous analytic torsion is the correction theory whose additive genus is zero.
@@ -3872,6 +4079,63 @@ $$”
 
 - [Ben Moore, The de Rham period map for punctured elliptic curves and the KZB equation](https://arxiv.org/abs/2306.02171)
 
+### An equivariant-integral definition makes the Nekrasov partition function a sum over partitions
+
+**Remember:** Fixed sheaves are tuples of Young diagrams, so instanton sums become partition sums.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14D21 (Applications of vector bundles and moduli spaces in mathematical physics (twistor theory, instantons, quantum field theory)), 81T13, 05E10. arXiv math.AG, hep-th. Level 4: research.
+
+**Definition.** Let M(r,n) be the moduli space of framed torsion-free sheaves of rank r and second Chern class n on the projective plane, a smooth space that contains the framed U(r) instantons on ℝ⁴. A torus T of dimension r + 2 acts on it. The Nekrasov partition function is Z = Σ<sub>n</sub> qⁿ ∫<sub>M(r,n)</sub> 1, where the noncompact integral is defined as the sum that the localization formula gives over the T-fixed points.
+
+**Problem.** Each coefficient of Z is a finite sum of rational functions of ε₁, ε₂ and a over r-tuples of Young diagrams with n boxes in all. Moreover ε₁ε₂ log Z tends to the instanton part of the Seiberg–Witten prepotential as ε₁, ε₂ → 0.
+
+**How the definition helps.** The fixed points of T are the direct sums of r monomial ideals, one for each Young diagram, and they are isolated (our own). So the localization definition gives a finite sum of inverse tangent weights, with no compactness needed. With Z defined this way, Nekrasov's conjecture about its limit is a precise claim. Nekrasov and Okounkov, and Nakajima and Yoshioka, proved it in 2003–2005.
+
+**Wikipedia:** [Seiberg–Witten theory](https://en.wikipedia.org/wiki/Seiberg%E2%80%93Witten_theory). It says: “The Seiberg–Witten prepotential can then be extracted using the localization approach of Nikita Nekrasov. It arises in the flat space limit ε₁, ε₂ → 0, of the partition function of the theory subject to the so-called Ω-background.”
+
+**Sources:**
+
+- [N. A. Nekrasov, Seiberg–Witten prepotential from instanton counting, Advances in Theoretical and Mathematical Physics 7 (2003) 831–864](https://doi.org/10.4310/ATMP.2003.v7.n5.a4)
+- [H. Nakajima and K. Yoshioka, Instanton counting on blowup. I. 4-dimensional pure gauge theory, Inventiones Mathematicae 162 (2005) 313–355](https://doi.org/10.1007/s00222-005-0444-1)
+- [N. A. Nekrasov and A. Okounkov, Seiberg–Witten theory and random partitions, in The Unity of Mathematics, Progress in Mathematics 244 (2006) 525–596](https://doi.org/10.1007/0-8176-4467-9_15)
+
+### Connections form an affine space, so gauge-equivariant cohomology is that of B𝒢
+
+**Remember:** Divide a contractible space by a group and get its classifying space.
+
+*True by definition.* MSC 14D21 (Applications of vector bundles and moduli spaces in mathematical physics (twistor theory, instantons, quantum field theory)), 55N91, 53C07. arXiv math.AG, math.DG. Level 4: research.
+
+**Definition.** Borel equivariant cohomology is H\*<sub>G</sub>(X) = H\*(EG ×<sub>G</sub> X), the cohomology of the homotopy quotient. Atiyah and Bott apply it to the gauge group 𝒢 of a bundle P over a Riemann surface Σ acting on the space 𝒜 of all connections on P.
+
+**Problem.** For a principal U(n)-bundle P over a closed Riemann surface Σ, H\*\_𝒢(𝒜) is the cohomology of B𝒢. Here B𝒢 is homotopy equivalent to the component of the mapping space Map(Σ, BU(n)) that classifies P.
+
+**How the definition helps.** 𝒜 is an affine space, so it is contractible, and then EG ×<sub>G</sub> 𝒜 ≃ B𝒢 by the definition of the homotopy quotient. B𝒢 is a component of Map(Σ, BU(n)) because 𝒢 acts freely on the contractible space of U(n)-equivariant maps P → EU(n) (our own). The work moves into the Yang–Mills stratification of 𝒜. Atiyah and Bott prove it is equivariantly perfect, so the Poincaré series of B𝒢 splits into strata and gives the Betti numbers of moduli spaces of stable bundles (our own).
+
+**Wikipedia:** [Equivariant cohomology](https://en.wikipedia.org/wiki/Equivariant_cohomology). It says: “If X is contractible, it reduces to the cohomology ring of the classifying space BG”
+
+**Sources:**
+
+- [M. F. Atiyah and R. Bott, The Yang–Mills equations over Riemann surfaces, Philosophical Transactions of the Royal Society A 308 (1983) 523–615](https://doi.org/10.1098/rsta.1983.0017)
+
+### Shifting the ADHM moment map level gives smooth moduli and U(1) instantons
+
+**Remember:** A nonzero level frees the U(k) action and resolves the singularities.
+
+*True by definition. Confidence: medium.* MSC 14D21 (Applications of vector bundles and moduli spaces in mathematical physics (twistor theory, instantons, quantum field theory)), 53C26, 14C05. arXiv math.AG, hep-th. Level 4: research.
+
+**Definition.** ADHM data of rank r and charge k are k × k matrices B₁, B₂ and maps I: ℂʳ → ℂᵏ and J: ℂᵏ → ℂʳ. The moment maps are μ\_ℂ = \[B₁,B₂\] + IJ and μ\_ℝ = \[B₁,B₁†\] + \[B₂,B₂†\] + II† − J†J. The deformed moduli space takes μ\_ℂ = 0 and μ\_ℝ = ζ·1 with ζ ≠ 0, modulo U(k), instead of ζ = 0.
+
+**Problem.** For ζ ≠ 0 the deformed ADHM moduli space is a smooth hyperkähler manifold of real dimension 4kr. For r = 1 it is the Hilbert scheme of k points in ℂ², so it is nonempty, although ordinary U(1) instantons of nonzero charge on ℝ⁴ do not exist.
+
+**How the definition helps.** At a nonzero level, U(k) acts freely on the solutions, so the hyperkähler quotient is smooth of dimension 4(k² + kr) − 4k² (our own). For r = 1, the data with ζ &gt; 0 force J = 0 and make the image of I generate ℂᵏ under B₁ and B₂ (our own). Such data are exactly the ideals of colength k in ℂ\[x, y\]. The work moves into this stability argument (Nakajima's lectures, chapter 1) and into the identification of the quotient with framed sheaves on the projective plane.
+
+**Wikipedia:** [ADHM construction](https://en.wikipedia.org/wiki/ADHM_construction). It says: “the moment map μ⃗ is set equal to the self-dual projection of the noncommutativity matrix of the spacetime times the identity matrix. In this case instantons exist even when the gauge group is U(1).”
+
+**Sources:**
+
+- [N. Nekrasov and A. Schwarz, Instantons on noncommutative ℝ⁴, and (2,0) superconformal six dimensional theory, Communications in Mathematical Physics 198 (1998) 689–703](https://doi.org/10.1007/s002200050490)
+- [H. Nakajima, Lectures on Hilbert schemes of points on surfaces, University Lecture Series 18, American Mathematical Society (1999)](https://doi.org/10.1090/ulect/018)
+
 ### Defining good moduli spaces by exact invariants gives their geometry for free
 
 **Remember:** Exact pushforward that keeps every function: a stack behaves like a quotient.
@@ -3890,6 +4154,22 @@ $$”
 
 - [J. Alper, Stacks and Moduli (lecture notes), main theorem on properties of good moduli spaces](https://sites.math.washington.edu//~jarod/moduli.pdf)
 - [J. Alper, Good moduli spaces for Artin stacks, Annales de l'Institut Fourier 63 (2013) 2349–2402](https://doi.org/10.5802/aif.2833)
+
+### Derived local systems on M have virtual dimension −χ(M)·dim G
+
+**Remember:** Count cells, multiply by dim G, and change the sign.
+
+*True by definition. Confidence: medium.* MSC 14D23 (Stacks and moduli problems), 14A30. arXiv math.AG, math.GT. Level 4: research.
+
+**Definition.** The derived stack of G-local systems on a finite CW complex M is the mapping stack from the constant stack of M to BG. Its tangent complex at a local system ρ is the cochain complex C•(M, ad ρ) shifted by one. Its virtual dimension is the Euler characteristic of the tangent complex.
+
+**Problem.** The derived stack of G-local systems on M has virtual dimension −χ(M)·dim G at every point. For a closed surface of genus g this is (2g − 2)·dim G, and for a closed odd-dimensional manifold it is 0.
+
+**How the definition helps.** The Euler characteristic of the cochains C•(M, ad ρ) is χ(M) times the rank dim 𝔤 of the local system, by counting cells, and the shift by one changes its sign (our own). The work moves into identifying the tangent complex of the mapping stack with these shifted cochains.
+
+**nLab:** [moduli space of flat connections](https://ncatlab.org/nlab/show/moduli+space+of+flat+connections). It says: “Given a space X and a group G, a G-flat connection or G-local system is a map X → ♭BG, or equivalently a map Π(X) → BG.”
+
+**Sources:** none listed. No primary source with a working link was found.
 
 ### Fixed points with chosen isomorphisms give the real points of a stack
 
@@ -3945,6 +4225,81 @@ $$”
 
 - [Xucheng Zhang, S-equivalence for algebraic stacks, arXiv:2411.04053v1 (2024)](https://arxiv.org/abs/2411.04053v1)
 - [C. S. Seshadri, Space of unitary vector bundles on a compact Riemann surface, Annals of Mathematics 85 (1967)](https://doi.org/10.2307/1970444)
+
+### A Tannakian definition makes Hecke eigenvalues local systems for the dual group
+
+**Remember:** Eigenvalues that respect tensor products are a dual-group local system.
+
+*True by definition. Confidence: medium.* MSC 14D24 (Geometric Langlands program (algebro-geometric aspects)), 22E57. arXiv math.AG, math.RT. Level 4: research.
+
+**Definition.** For a group H, an H-local system on a curve X can be defined as an exact tensor functor from representations of H to local systems on X. Let Bun<sub>G</sub> be the moduli stack of G-bundles on X, with a Hecke functor H<sub>V</sub> for each representation V of the dual group ᴸG. A Hecke eigensheaf is a sheaf F on Bun<sub>G</sub> with isomorphisms H<sub>V</sub>(F) ≅ E<sub>V</sub> ⊠ F.
+
+**Problem.** The eigenvalues V ↦ E<sub>V</sub> of a Hecke eigensheaf, with their compatibilities with tensor products, form an ᴸG-local system on X.
+
+**How the definition helps.** The compatibilities make V ↦ E<sub>V</sub> an exact tensor functor. By the Tannakian definition, rather than one by principal bundles, such a functor is an ᴸG-local system (our own). The work goes into geometric Satake, which makes the Hecke functors compose like tensor products of representations (our own). Without it, the compatibilities could not even be stated.
+
+**nLab:** [Hecke eigensheaf](https://ncatlab.org/nlab/show/Hecke+eigensheaf). It says: “A Hecke eigensheaf is an object that is taken to a tensor-multiple of itself under the integral transform induced by a Hecke correspondence.”
+
+**Sources:**
+
+- [E. Frenkel, Lectures on the Langlands program and conformal field theory, in Frontiers in Number Theory, Physics, and Geometry II, Springer (2007) 387–533](https://doi.org/10.1007/978-3-540-30308-4_11)
+
+### Bundles trivialized off finite sets make the Beilinson–Drinfeld Grassmannian factorize
+
+**Remember:** Distinct points carry independent local data, coincident points carry one.
+
+*True by definition.* MSC 14D24 (Geometric Langlands program (algebro-geometric aspects)), 14M15, 22E67. arXiv math.AG, math.RT. Level 4: research.
+
+**Definition.** Fix a smooth curve X and a group G. Over points x₁, …, xₙ of X, the Beilinson–Drinfeld Grassmannian classifies G-bundles on X with a trivialization off {x₁, …, xₙ}. For n = 1 this is the affine Grassmannian at x₁.
+
+**Problem.** Over pairwise distinct points the fibre is a product of n affine Grassmannians, and over the small diagonal it is one affine Grassmannian. More generally the fibre has one factor for each distinct point, which makes the Beilinson–Drinfeld Grassmannian a factorization space.
+
+**How the definition helps.** Because the definition uses bundles on the whole curve, the local data sit on formal discs around the points (our own). By the Beauville–Laszlo theorem, such a bundle is the trivial bundle off the points, glued to bundles on these discs. Distinct points have disjoint discs, so the data split into one piece per point. The work moves into the Beauville–Laszlo gluing theorem.
+
+**Wikipedia:** [Affine Grassmannian](https://en.wikipedia.org/wiki/Affine_Grassmannian). It says: “By the Beauville–Laszlo theorem, it is also possible to specify this data by fixing an algebraic curve X over k, a k-point x on X, and taking E to be a G-bundle on X<sub>A</sub>”
+
+**Sources:**
+
+- [Alexander Beilinson, Vladimir Drinfeld, Chiral Algebras, AMS Colloquium Publications 51 (2004)](https://doi.org/10.1090/coll/051)
+
+### Equal Weyl groups give dual groups the same Hitchin base
+
+**Remember:** Same Weyl group, same invariant degrees, same Hitchin base.
+
+*True by definition.* MSC 14D24 (Geometric Langlands program (algebro-geometric aspects)), 14H60, 14H70. arXiv math.AG, hep-th. Level 4: research.
+
+**Definition.** Let d₁, …, d<sub>r</sub> be the degrees of the basic invariant polynomials on the Lie algebra 𝔤 of a reductive group G. The Hitchin base of G on a curve X is ⊕ᵢ H⁰(X, K<sup>dᵢ</sup>). By Chevalley's theorem, these invariants are the Weyl-group invariants on a Cartan subalgebra 𝔱.
+
+**Problem.** A reductive group G and its Langlands dual ᴸG have isomorphic Hitchin bases. So their Hitchin fibrations sit over the same space.
+
+**How the definition helps.** The dual group has Cartan subalgebra 𝔱\* with the same Weyl group acting dually (our own). A finite reflection group has the same invariant degrees on a representation and on its dual, so the degrees dᵢ and the bases agree (our own). The work moves into the Donagi–Pantev theorem that the generic fibres over a common point are dual abelian varieties (our own summary).
+
+**nLab:** [Kapustin-Witten TQFT](https://ncatlab.org/nlab/show/Kapustin-Witten+TQFT). It says: “S-duality manifests as mirror symmetry between ℳ<sub>H</sub>(G) and ℳ<sub>H</sub>(ᴸG), where ᴸG is the Langlands dual group of G.”
+
+**Sources:**
+
+- [R. Donagi, T. Pantev, Langlands duality for Hitchin systems, Inventiones mathematicae 189 (2012) 653–735](https://doi.org/10.1007/s00222-012-0373-8)
+- [A. Kapustin, E. Witten, Electric-magnetic duality and the geometric Langlands program, Communications in Number Theory and Physics 1 (2007) 1–236](https://doi.org/10.4310/CNTP.2007.v1.n1.a1)
+
+### Multiplicative local systems on the Picard variety are Hecke eigensheaves for GL₁
+
+**Remember:** Translation by 𝒪(x) multiplies a character sheaf by its value at 𝒪(x).
+
+*True by definition.* MSC 14D24 (Geometric Langlands program (algebro-geometric aspects)), 14H40. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** For G = GL₁, bundles are line bundles, so Bun<sub>G</sub> is the Picard variety Pic(X). The Hecke functor at a point x pulls back along L ↦ L ⊗ 𝒪(x). A character sheaf on Pic(X) is a rank-one local system A with m\*A ≅ A ⊠ A, where m is tensor product of line bundles.
+
+**Problem.** Let E be a rank-one local system on a smooth projective curve X. A character sheaf A on Pic(X) whose pullback along x ↦ 𝒪(x) is E is a Hecke eigensheaf with eigenvalue E.
+
+**How the definition helps.** Multiplicativity turns the Hecke functor at x, pullback by translation by 𝒪(x), into tensoring with the stalk of A at 𝒪(x), which is E<sub>x</sub> (our own). The work is Deligne's construction of A from E (our own summary). For d &gt; 2g − 2, the map Sym<sup>d</sup> X → Pic<sup>d</sup>(X) has projective spaces as fibres, so the d-th symmetric power of E descends to Pic<sup>d</sup>(X).
+
+**nLab:** [Hecke correspondence](https://ncatlab.org/nlab/show/Hecke+correspondence). It says: “instead of X₀ we have the Hecke stack Hck, which parametrizes pairs of bundles ℰ₁, ℰ₂ together with a modification which is an isomorphism between ℰ₁ and ℰ₂ away from some points”
+
+**Wikipedia:** [Geometric Langlands correspondence](https://en.wikipedia.org/wiki/Geometric_Langlands_correspondence). It says: “The geometric Langlands conjecture was proved for GL(1) by Pierre Deligne and for GL(2) by Drinfeld in 1983.”
+
+**Sources:**
+
+- [E. Frenkel, Lectures on the Langlands program and conformal field theory, in Frontiers in Number Theory, Physics, and Geometry II, Springer (2007) 387–533](https://doi.org/10.1007/978-3-540-30308-4_11)
 
 ### Nilpotent singular support makes the geometric Langlands equivalence true
 
@@ -4128,6 +4483,26 @@ $$”
 - [S. Mukai, Duality between D(X) and D(X̂) with its application to Picard sheaves, Nagoya Mathematical Journal 81 (1981) 153–175](https://doi.org/10.1017/S002776300001922X)
 - [D. Huybrechts, Fourier–Mukai Transforms in Algebraic Geometry, Oxford University Press (2006)](https://doi.org/10.1093/acprof:oso/9780199296866.001.0001)
 
+### Defining Hochschild homology through the category makes Hodge diagonals derived invariants
+
+**Remember:** An invariant of the category cannot tell derived equivalent varieties apart.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 16E40, 14A22. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Define the Hochschild homology HH\_\*(X) of a smooth projective variety X as the Hochschild homology of its dg category of perfect complexes. Then it depends only on that category up to quasi-equivalence.
+
+**Problem.** Let smooth projective complex varieties X and Y have equivalent bounded derived categories. Then for every integer i, the sums of Hodge numbers h<sup>(p,q)</sup> with p − q = i agree for X and Y.
+
+**How the definition helps.** The categorical definition makes HH\_\* the same for X and Y once the equivalence lifts to dg categories (our own). Orlov's theorem gives the lift, since the equivalence is a Fourier–Mukai transform. Then the Hochschild–Kostant–Rosenberg isomorphism HH<sub>i</sub>(X) ≅ ⊕\_(p−q=i) H<sup>q</sup>(X, Ωᵖ) finishes the proof (Căldăraru).
+
+**nLab:** [cyclic homology](https://ncatlab.org/nlab/show/cyclic+homology). It says: “Like Hochschild homology, cyclic homology is an additive invariant of dg-categories or stable infinity-categories, in the sense of noncommutative motives.”
+
+**Wikipedia:** [Hochschild homology](https://en.wikipedia.org/wiki/Hochschild_homology). It says: “In the smooth case, i.e. for a smooth algebra A, the Hochschild-Kostant-Rosenberg theorem states there is an isomorphism Ωⁿ\_(A/k) ≅ HH<sub>n</sub>(A/k) for every n ≥ 0.”
+
+**Sources:**
+
+- [Andrei Căldăraru, The Mukai pairing II: the Hochschild–Kostant–Rosenberg isomorphism, Advances in Mathematics 194 (2005) 34–66](https://doi.org/10.1016/j.aim.2004.05.012)
+
 ### Defining mutations as projections keeps exceptional pairs exceptional
 
 **Remember:** Mutate by projecting away from E, and the pair stays exceptional.
@@ -4145,6 +4520,24 @@ $$”
 **Sources:**
 
 - [A. I. Bondal and M. M. Kapranov, Representable functors, Serre functors, and mutations, Mathematics of the USSR-Izvestiya 35 (1990) 519–541](https://doi.org/10.1070/IM1990v035n03ABEH000716)
+
+### Defining spherical twists by cones makes them Picard–Lefschetz reflections on K-theory
+
+**Remember:** The class of a cone is a difference, so the twist subtracts copies of S.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 53D37, 14D05. arXiv math.AG, math.SG. Level 4: research.
+
+**Definition.** An object S of an n-Calabi–Yau category is spherical when Ext\*(S, S) ≅ H\*(Sⁿ). Seidel and Thomas define the twist T<sub>S</sub>(F) as the cone of the evaluation map Hom•(S, F) ⊗ S → F. It is the mirror of a Dehn twist about a Lagrangian sphere.
+
+**Problem.** On the Grothendieck group, the twist acts by \[T<sub>S</sub> F\] = \[F\] − χ(S, F)\[S\]. For even n, χ(S, S) = 2 and this is the reflection in \[S\], the algebraic Picard–Lefschetz formula; for odd n it is a transvection.
+
+**How the definition helps.** In an exact triangle A → F → T<sub>S</sub> F, the classes satisfy \[T<sub>S</sub> F\] = \[F\] − \[A\] (our own). The class of Hom•(S, F) ⊗ S is χ(S, F)\[S\], the Euler characteristic of a graded vector space times \[S\] (our own). The work moves into Seidel and Thomas's theorem that T<sub>S</sub> is an autoequivalence, and into Seidel's comparison with Dehn twists.
+
+**nLab:** [Picard-Lefschetz theory](https://ncatlab.org/nlab/show/Picard-Lefschetz+theory). It says: “The starting point is the Picard-Lefschetz formula describing monodromy at a critical point.”
+
+**Sources:**
+
+- [Paul Seidel and Richard Thomas, Braid group actions on derived categories of coherent sheaves, Duke Mathematical Journal 108 (2001) 37–108](https://doi.org/10.1215/S0012-7094-01-10812-0)
 
 ### Point objects let Dᵇ(X) determine X with ample or anti-ample ω
 
@@ -5117,6 +5510,24 @@ $$”
 **Sources:**
 
 - [Hien and Roucairol, Integral representations for solutions of exponential Gauß-Manin systems](https://doi.org/10.24033/bsmf.2564)
+
+### Wedging with dW makes the top twisted cohomology the Jacobian ring
+
+**Remember:** Wedging an (n−1)-form with dW produces exactly the Jacobian ideal.
+
+*True by definition.* MSC 14F40 (de Rham cohomology and algebraic geometry), 32S25. arXiv math.AG, math.AC. Level 4: research.
+
+**Definition.** For a polynomial W on ℂⁿ, take the complex of algebraic differential forms with differential ω ↦ dW ∧ ω. This is the Koszul complex of the partial derivatives ∂ᵢW, written with forms.
+
+**Problem.** The top cohomology Ωⁿ / dW ∧ Ωⁿ⁻¹ equals the Jacobian ring ℂ\[x\]/(∂₁W, …, ∂ₙW) times dx₁ ∧ ⋯ ∧ dxₙ. When W has finitely many critical points, this is the only nonzero cohomology, and its dimension is the total Milnor number.
+
+**How the definition helps.** Each (n − 1)-form is a sum of gᵢ times the volume form with dxᵢ left out (our own). Wedging with dW gives ±gᵢ ∂ᵢW dx₁ ∧ ⋯ ∧ dxₙ, so the image is the Jacobian ideal times the volume form (our own). The work moves into the vanishing of the lower cohomology, which needs the partial derivatives to form a regular sequence. It also moves into Dyckerhoff's theorem that the Hochschild homology of matrix factorizations is this Jacobian ring.
+
+**nLab:** [matrix factorization](https://ncatlab.org/nlab/show/matrix+factorization). It says: “this result has been anticipated for some time, as the closed state space of a Landau-Ginzburg B-model is the Jacobian ring.”
+
+**Sources:**
+
+- [Tobias Dyckerhoff, Compact generators in categories of matrix factorizations, Duke Math. J. 159 (2011) 223–274](https://doi.org/10.1215/00127094-1415869)
 
 ### Building motives by inverting affine-line projections makes M(X × 𝔸¹) ≅ M(X)
 
@@ -6305,6 +6716,63 @@ $$”
 
 - [Michel Brion, Actions of finite group schemes on curves, arXiv:2207.08209v2 (2024)](https://arxiv.org/abs/2207.08209v2)
 
+### Theta characteristics as spin structures make their parity deformation invariant
+
+**Remember:** Sections of a square root of K flip parity only in pairs.
+
+*True by definition. Confidence: medium.* MSC 14H42 (Theta functions and curves; Schottky problem), 58J20, 53C27. arXiv math.AG, math.DG. Level 4: research.
+
+**Definition.** A theta characteristic on a compact Riemann surface is a holomorphic line bundle L with L ⊗ L ≅ K, the canonical bundle. Atiyah read L as a spin structure, so H⁰(L) is the kernel of the chiral Dirac operator. In dimension two this operator, combined with a conjugate-linear structure from L² ≅ K, becomes a real skew-adjoint elliptic operator.
+
+**Problem.** Let a compact Riemann surface and a theta characteristic L on it vary continuously in a family. Then dim H⁰(L) modulo 2 stays constant along the family.
+
+**How the definition helps.** Atiyah's definition makes the parity of dim H⁰(L) a mod 2 index of a real skew-adjoint elliptic operator (our own summary). Such an index cannot change under deformation. The work moves into identifying theta characteristics with spin structures and into building the skew-adjoint operator. Mumford gave an algebraic proof for families of algebraic curves.
+
+**Wikipedia:** [Theta characteristic](https://en.wikipedia.org/wiki/Theta_characteristic). It says: “for a compact complex manifold, choices of theta characteristics correspond bijectively to spin structures”
+
+**Sources:**
+
+- [M. F. Atiyah, Riemann surfaces and spin structures, Ann. Sci. École Norm. Sup. (4) 4 (1971) 47–62](https://doi.org/10.24033/asens.1205)
+- [D. Mumford, Theta characteristics of an algebraic curve, Ann. Sci. École Norm. Sup. (4) 4 (1971) 181–192](https://doi.org/10.24033/asens.1209)
+
+### A determinant Euler form makes elliptic curve autoequivalences act through SL(2,ℤ)
+
+**Remember:** Equivalences keep the Euler form, and here the Euler form is a determinant.
+
+*True by definition.* MSC 14H52 (Elliptic curves), 14F08, 14J33. arXiv math.AG, math.SG. Level 4: research.
+
+**Definition.** Record each object F of the derived category of an elliptic curve X by its rank and degree v(F) = (r, d) in ℤ². The Euler form χ(F, G) is the alternating sum of the dimensions of Hom(F, G\[i\]). By Riemann–Roch on a curve of genus one, χ(F, G) = r(F)d(G) − d(F)r(G), the determinant of the two vectors.
+
+**Problem.** Every exact autoequivalence of Dᵇ(X) acts on the lattice ℤ² of ranks and degrees by a matrix in SL(2, ℤ). On the mirror torus, Dehn twists act on first homology through the same group.
+
+**How the definition helps.** An exact equivalence keeps Hom groups and shifts, so it keeps χ (our own). So it acts on ℤ², which is K₀ modulo the kernel of χ (our own). An integer matrix that keeps the determinant form has determinant 1 (our own). That every matrix occurs comes from tensoring by 𝒪(p) and from Mukai's transform with the Poincaré bundle (our own).
+
+**nLab:** [Dehn twist](https://ncatlab.org/nlab/show/Dehn+twist). It says: “Here the canonical map MCG(Σ) → Aut(π₁(Σ)) ≅ Aut(ℤ × ℤ) is an isomorphism (where automorphisms of ℤ are required to preserve orientation, i.e., are elements of the group SL₂(ℤ)”
+
+**Wikipedia:** [Bridgeland stability condition](https://en.wikipedia.org/wiki/Bridgeland_stability_condition). It says: “There is an analysis by Bridgeland for the case of elliptic curves. He finds there is an equivalence Stab(X)/Aut(X) ≅ GL⁺(2,ℝ)/SL(2,ℤ)”
+
+**Sources:**
+
+- [Tom Bridgeland, Stability conditions on triangulated categories, Annals of Mathematics 166 (2007) 317–345](https://doi.org/10.4007/annals.2007.166.317)
+
+### Phases and Serre duality leave stable elliptic bundles one Ext group
+
+**Remember:** Duality and phase order leave only one nonzero Ext group between stable bundles.
+
+*True by definition.* MSC 14H52 (Elliptic curves), 14J33, 53D37. arXiv math.AG, math.SG. Level 4: research.
+
+**Definition.** On an elliptic curve X, stable bundles are the stable objects of slope stability. There is no nonzero Hom from a semistable object to one of smaller phase. Serre duality with trivial canonical bundle says Ext¹(E, F) is dual to Hom(F, E).
+
+**Problem.** Let E and F be non-isomorphic stable bundles on X with μ(E) ≤ μ(F). Then Ext¹(E, F) = 0, and Hom(E, F) has dimension r(E)d(F) − d(E)r(F).
+
+**How the definition helps.** Ext¹(E, F) is dual to Hom(F, E) (our own). This Hom is zero because F has larger phase, or the same phase and is not isomorphic to E (our own). So the Euler form χ(E, F) = r(E)d(F) − d(E)r(F) is the dimension of Hom(E, F). On the mirror torus, lines of these slopes meet in exactly that many points, as Polishchuk and Zaslow use.
+
+**Wikipedia:** [Homological mirror symmetry](https://en.wikipedia.org/wiki/Homological_mirror_symmetry). It says: “Following this route, Alexander Polishchuk and Eric Zaslow provided a proof of a version of the conjecture for elliptic curves.”
+
+**Sources:**
+
+- [Alexander Polishchuk and Eric Zaslow, Categorical mirror symmetry: the elliptic curve, Advances in Theoretical and Mathematical Physics 2 (1998) 443–470](https://doi.org/10.4310/ATMP.1998.v2.n2.a9)
+
 ### The chord rule gives elliptic curves a structure without a chosen zero
 
 **Remember:** The third point on a chord defines the operation.
@@ -6341,6 +6809,24 @@ $$”
 
 - [Lieven Le Bruyn, Three arithmetic sites](https://arxiv.org/abs/2003.01387)
 
+### Companion-matrix Higgs fields give the Hitchin fibration a section
+
+**Remember:** A companion matrix realizes every characteristic polynomial.
+
+*True by definition.* MSC 14H60 (Vector bundles on curves and their moduli), 14D20, 14H70. arXiv math.AG, math.DG. Level 4: research.
+
+**Definition.** Take E = 𝒪 ⊕ K⁻¹ ⊕ … ⊕ K⁻⁽ⁿ⁻¹⁾ on a curve X of genus g ≥ 2. Let φ: E → E ⊗ K be a companion matrix, with identity maps K⁻ⁱ → K⁻⁽ⁱ⁺¹⁾ ⊗ K just below the diagonal. Its last column holds given sections aₖ ∈ H⁰(Kᵏ), k = 1, …, n.
+
+**Problem.** The Hitchin map from Higgs bundles of rank n to the base ⊕ₖ H⁰(X, Kᵏ) is surjective. It even has an algebraic section.
+
+**How the definition helps.** The characteristic polynomial of a companion matrix has the entries of its last column as coefficients, up to sign (our own). So every point (a₁, …, aₙ) of the base is hit. The work moves into stability: Hitchin shows that these Higgs bundles are stable, so the section lands in the moduli space (our own summary). For SLₙ one uses a square root of K to make the determinant trivial.
+
+**Wikipedia:** [Hitchin system](https://en.wikipedia.org/wiki/Hitchin_system). It says: “The Hitchin fibration is the map from the moduli space of Hitchin pairs to characteristic polynomials, a higher genus analogue of the map Garnier used to define the spectral curves.”
+
+**Sources:**
+
+- [N. Hitchin, Lie groups and Teichmüller space, Topology 31 (1992) 449–473](https://doi.org/10.1016/0040-9383(92)90044-I)
+
 ### Parabolic slope gives Harder–Narasimhan strata for bundles with weighted flags
 
 **Remember:** Count the flag weights in the slope.
@@ -6359,6 +6845,96 @@ $$”
 
 - [Andres Fernandez Herrero, Harder-Narasimhan stratification for the moduli stack of parabolic vector bundles, arXiv:2101.08871 (2021)](https://arxiv.org/abs/2101.08871v3)
 - [V. B. Mehta and C. S. Seshadri, Moduli of vector bundles on curves with parabolic structures, Mathematische Annalen (1980)](https://doi.org/10.1007/BF01420526)
+
+### The oper condition makes an SL₂-oper's line subbundle a theta characteristic
+
+**Remember:** Trivial determinant plus an isomorphic second fundamental form force L² = K.
+
+*True by definition.* MSC 14H60 (Vector bundles on curves and their moduli), 34M45, 17B80. arXiv math.AG, math-ph. Level 4: research.
+
+**Definition.** An SL₂-oper on a curve X is a rank-two bundle E with trivial determinant, a holomorphic connection ∇, and a line subbundle L. The oper condition says that the second fundamental form L → (E/L) ⊗ K, sending s to ∇s modulo L, is an isomorphism.
+
+**Problem.** The line subbundle L of an SL₂-oper is a square root of the canonical bundle K. So every SL₂-oper picks out a theta characteristic of X.
+
+**How the definition helps.** Trivial determinant gives E/L ≅ L⁻¹, and the oper condition gives L ≅ L⁻¹ ⊗ K, so L² ≅ K (our own). The second fundamental form is 𝒪-linear because ∇ obeys the Leibniz rule (our own). The deeper theorem is that SL₂-opers form an affine space over H⁰(K²), as projective structures do (our own).
+
+**Wikipedia:** [Oper (mathematics)](https://en.wikipedia.org/wiki/Oper_%28mathematics%29). It says: “A G-oper on X is a triple (𝔉, ∇, 𝔉<sub>B</sub>) where 𝔉 is a principal G-bundle, ∇ is a connection on 𝔉 and 𝔉<sub>B</sub> is a B-reduction of 𝔉”
+
+**Sources:**
+
+- [V. Drinfeld, V. Sokolov, Lie algebras and equations of Korteweg–de Vries type, Journal of Soviet Mathematics 30 (1985) 1975–2036](https://doi.org/10.1007/BF02105860)
+
+### Uniformization by loop groups identifies generalized theta functions with conformal blocks
+
+**Remember:** Sections on a double quotient are invariant sections upstairs.
+
+*True by definition.* MSC 14H60 (Vector bundles on curves and their moduli), 14D20, 81T40. arXiv math.AG, math-ph. Level 4: research.
+
+**Definition.** Let X be a smooth projective curve and p a point, with 𝒪ₚ and 𝒦ₚ the formal power series and Laurent series at p. Uniformization writes the moduli stack of SLᵣ-bundles on X as the quotient of the affine Grassmannian SLᵣ(𝒦ₚ)/SLᵣ(𝒪ₚ) by the group SLᵣ(𝒪(X − p)). Here 𝒪(X − p) is the ring of regular functions on X − p.
+
+**Problem.** Sections of the k-th power of the determinant line bundle on the moduli stack of SLᵣ-bundles on X are exactly the level k conformal blocks. These blocks are the linear forms on the level k vacuum representation of the affine Lie algebra that vanish on the image of 𝔰𝔩ᵣ ⊗ 𝒪(X − p).
+
+**How the definition helps.** By uniformization, sections over the moduli stack are the sections over the affine Grassmannian that are invariant under SLᵣ(𝒪(X − p)) (our own summary). Sections of the k-th power over the affine Grassmannian form the dual of the level k vacuum representation. Invariance under the connected group becomes invariance under its Lie algebra, which is the definition of conformal blocks. The work moves into the uniformization theorem and this Borel–Weil type theorem.
+
+**nLab:** [conformal block](https://ncatlab.org/nlab/show/conformal+block). It says: “From a point of view closer to number theory and geometric Langlands correspondence elements of conformal blocks are naturally thought of (Beauville-Laszlo 93) as generalized theta functions”
+
+**Sources:**
+
+- [Arnaud Beauville, Yves Laszlo, Conformal blocks and generalized theta functions, Communications in Mathematical Physics 164 (1994)](https://doi.org/10.1007/BF02101707)
+
+### A trivial canonical bundle on T\*X gives the spectral genus by adjunction
+
+**Remember:** Adjunction on a surface with trivial canonical bundle: K\_Σ is the normal bundle.
+
+*True by definition.* MSC 14H70 (Relationships between algebraic curves and integrable systems), 14D20. arXiv math.AG. Level 4: research.
+
+**Definition.** Let X be a curve of genus g with canonical bundle K. The spectral curve Σ of a rank-n Higgs bundle lies in the surface T\*X, the total space of K. It is the zero set of a section of π\*Kⁿ, where π: T\*X → X is the projection, and T\*X has trivial canonical bundle.
+
+**Problem.** A smooth spectral curve of a rank-n Higgs bundle on a curve of genus g has genus n²(g − 1) + 1. This equals the dimension of the moduli of rank-n bundles and of the Hitchin base when g ≥ 2.
+
+**How the definition helps.** Placing Σ in a surface with trivial canonical bundle makes the genus one line of adjunction, with no count of branch points by Riemann–Hurwitz (our own). Adjunction gives K\_Σ as the normal bundle π\*Kⁿ restricted to Σ, of degree n · n(2g − 2), so 2g\_Σ − 2 = n²(2g − 2) (our own). Riemann–Roch for H⁰(Kᵏ), k = 1, …, n, gives the same number for the dimension of the Hitchin base (our own).
+
+**Wikipedia:** [Hitchin system](https://en.wikipedia.org/wiki/Hitchin_system). It says: “For trivial reasons these functions are algebraically independent, and some calculations show that their number is exactly half of the dimension of the phase space.”
+
+**Sources:**
+
+- [A. Beauville, M. S. Narasimhan, S. Ramanan, Spectral curves and the generalised theta divisor, J. reine angew. Math. 398 (1989) 169–179](https://doi.org/10.1515/crll.1989.398.169)
+
+### Hitchin's Hamiltonians commute because they depend only on the Higgs field
+
+**Remember:** Functions of momentum alone always Poisson-commute.
+
+*True by definition. Confidence: medium.* MSC 14H70 (Relationships between algebraic curves and integrable systems), 14H60, 53D20. arXiv math.AG, math.SG. Level 4: research.
+
+**Definition.** Hitchin's phase space is the cotangent bundle of the moduli space of stable bundles on a curve. It is a symplectic reduction, by the gauge group, of T\*𝒜, where 𝒜 is the affine space of holomorphic structures and the fibre coordinate is the Higgs field φ. The Hamiltonians pair tr(φᵏ) ∈ H⁰(Kᵏ) with classes in the Serre-dual space H¹(K¹⁻ᵏ).
+
+**Problem.** Hitchin's Hamiltonians Poisson-commute on the cotangent bundle of the moduli space of stable bundles.
+
+**How the definition helps.** Upstairs, each Hamiltonian is a gauge-invariant function of the fibre coordinate φ alone (our own). On the cotangent bundle of a vector space, two functions of the fibre coordinate alone have zero bracket. Brackets of gauge-invariant functions descend through symplectic reduction, so the Hamiltonians commute downstairs (our own). The work moves into the reduction picture and the count of independent Hamiltonians (our own).
+
+**Wikipedia:** [Hitchin system](https://en.wikipedia.org/wiki/Hitchin_system). It says: “The nontrivial part is a proof of Poisson commutativity of these functions.”
+
+**Sources:**
+
+- [N. Hitchin, Stable bundles and integrable systems, Duke Mathematical Journal 54 (1987) 91–114](https://doi.org/10.1215/S0012-7094-87-05408-1)
+
+### Seeing Higgs bundles as sheaves on the cotangent surface gives spectral data
+
+**Remember:** A Higgs field is the action of the cotangent coordinate.
+
+*True by definition.* MSC 14H70 (Relationships between algebraic curves and integrable systems), 14H60, 14H40. arXiv math.AG. Level 4: research.
+
+**Definition.** A Higgs bundle on a curve X is a vector bundle E with a map φ: E → E ⊗ K, where K is the canonical bundle. Equivalently, it is a coherent sheaf F on the total space of K, finite over X, with pushforward E: the fibre coordinate acts on F as φ. The spectral curve Σ is the zero set of the characteristic polynomial of φ in the total space of K.
+
+**Problem.** When Σ is integral, rank-n Higgs bundles with a given characteristic polynomial correspond one to one with torsion-free rank-one sheaves on Σ. For smooth Σ the Hitchin fibre is a torsor for the Jacobian of Σ.
+
+**How the definition helps.** The Cayley–Hamilton theorem says that the characteristic polynomial kills φ, so the sheaf F is supported on Σ (our own). Since Σ → X has degree n and E has rank n, F has rank one on Σ (our own). The work goes into torsion-freeness and the inverse map by pushforward, which Beauville, Narasimhan and Ramanan check (our own summary).
+
+**nLab:** [spectral curve](https://ncatlab.org/nlab/show/spectral+curve). It says: “A point in the cotangent bundle of this bundle is a stable vector bundle equipped with a 1-form valued endomorphism; to each such datum one associates a spectral curve.”
+
+**Sources:**
+
+- [A. Beauville, M. S. Narasimhan, S. Ramanan, Spectral curves and the generalised theta divisor, J. reine angew. Math. 398 (1989) 169–179](https://doi.org/10.1515/crll.1989.398.169)
 
 ### Saturation recovers torsion sections
 
@@ -6391,6 +6967,24 @@ $$”
 **Paper or page:** [Elliptic fibrations on toric K3 hypersurfaces and mirror symmetry derived from Fano polytopes](https://arxiv.org/abs/2208.01465v2). It says: “There is an isomorphism MW(π, O) ≃ NS(S)/T of groups.”
 
 **Sources:** none listed. No primary source with a working link was found.
+
+### Translation-invariant line bundles make Fourier–Mukai turn convolution into tensor product
+
+**Remember:** Line bundles that split over addition make the transform split convolutions.
+
+*True by definition.* MSC 14K05 (Algebraic theory of abelian varieties), 14F08. arXiv math.AG. Level 4: research.
+
+**Definition.** The dual abelian variety Â parametrizes the line bundles L on A with m\*L ≅ p\*L ⊗ q\*L, where m is the group law. The Poincaré bundle P on A × Â is the universal family. The Pontryagin product of F and G is the convolution F ∗ G = Rm\_\*(F ⊠ G).
+
+**Problem.** Mukai's Fourier transform S(F) = Rp̂\_\*(p\*F ⊗ P) satisfies S(F ∗ G) ≅ S(F) ⊗ S(G) for objects F and G of Dᵇ(A). So it turns convolution into tensor product, as the classical Fourier transform does.
+
+**How the definition helps.** The defining property of Pic⁰, with the seesaw principle, gives (m × 1)\*P ≅ P₁₃ ⊗ P₂₃ on A × A × Â (our own). The projection formula and flat base change then write both sides as one push-forward from A × A × Â (our own). The work moves into constructing Â and P, and into Mukai's theorem that S is an equivalence.
+
+**Wikipedia:** [Dual abelian variety](https://en.wikipedia.org/wiki/Dual_abelian_variety), [Fourier–Mukai transform](https://en.wikipedia.org/wiki/Fourier%E2%80%93Mukai_transform). It says: “We define Pic⁰(A) ⊂ Pic(A) to be the subgroup of the Picard group consisting of line bundles L such that m\*L ≅ p\*L ⊗ q\*L, where m, p, q are the multiplication and projection maps”
+
+**Sources:**
+
+- [Shigeru Mukai, Duality between D(X) and D(X̂) with its application to Picard sheaves, Nagoya Mathematical Journal 81 (1981) 153–175](https://doi.org/10.1017/S002776300001922X)
 
 ### Néron models survive smooth pullback
 
@@ -6482,6 +7076,42 @@ $$”
 
 - [Jarosław Buczyński, Hanieh Keneshlou, Cactus scheme, catalecticant minors, and scheme theoretic equations, arXiv:2410.21908 (2024)](https://arxiv.org/abs/2410.21908v1)
 
+### A Calabi–Yau threefold makes moduli of stable sheaves have virtual dimension zero
+
+**Remember:** On a Calabi–Yau threefold, obstructions are dual to deformations and cancel them.
+
+*True by definition.* MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 14D20, 14J32. arXiv math.AG. Level 4: research.
+
+**Definition.** A Calabi–Yau threefold Y has trivial canonical bundle ω<sub>Y</sub> ≅ 𝒪<sub>Y</sub>. So Serre duality reads Extⁱ(E, F) ≅ Ext³⁻ⁱ(F, E)<sup>∨</sup>, which says that Dᵇ(Y) is a 3-Calabi–Yau category. First-order deformations of a sheaf E lie in Ext¹(E, E), and obstructions lie in Ext²(E, E).
+
+**Problem.** On a Calabi–Yau threefold, the moduli space of stable sheaves with fixed Chern character has virtual dimension zero. When stable equals semistable, the space is proper, and the Donaldson–Thomas invariant, the degree of its virtual class, is an integer.
+
+**How the definition helps.** The virtual dimension is dim Ext¹(E, E) − dim Ext²(E, E), and the duality makes these equal (our own). The work moves into Thomas's perfect obstruction theory on the moduli space, built from trace-free Ext groups. It also needs properness of the moduli space.
+
+**Wikipedia:** [Donaldson–Thomas theory](https://en.wikipedia.org/wiki/Donaldson%E2%80%93Thomas_theory). It says: “Now because Y is Calabi–Yau, Serre duality implies Ext²(ℰ,ℰ) ≅ Ext¹(ℰ,ℰ⊗ω<sub>Y</sub>)<sup>∨</sup> ≅ Ext¹(ℰ,ℰ)<sup>∨</sup> which gives a perfect obstruction theory of dimension 0.”
+
+**Sources:**
+
+- [Richard P. Thomas, A holomorphic Casson invariant for Calabi–Yau 3-folds, and bundles on K3 fibrations, Journal of Differential Geometry 54 (2000) 367–438](https://doi.org/10.4310/jdg/1214341649)
+
+### Behrend's weighted Euler characteristic makes Donaldson–Thomas counts independent of the obstruction theory
+
+**Remember:** The weight sees only the scheme, so the count does too.
+
+*True by definition.* MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 14B05, 32S55. arXiv math.AG. Level 4: research.
+
+**Definition.** The Behrend function ν<sub>M</sub> of a scheme M is an integer-valued constructible function built from M alone. It is the local Euler obstruction of a cycle made from the intrinsic normal cone of M. If M is locally the critical locus of f on a smooth n-dimensional space, then ν<sub>M</sub>(p) = (−1)ⁿ(1 − χ(F<sub>p</sub>)), with F<sub>p</sub> the Milnor fibre of f at p.
+
+**Problem.** For a proper scheme M with a symmetric obstruction theory, the virtual count ∫<sub>\[M\]<sup>vir</sub></sup> 1 equals the weighted Euler characteristic χ(M, ν<sub>M</sub>) = Σ<sub>k</sub> k·χ({ν<sub>M</sub> = k}). In particular, any two symmetric obstruction theories on M give the same count.
+
+**How the definition helps.** The weighted Euler characteristic never mentions the obstruction theory, so the independence is immediate (our own). The work went into Behrend's theorem that the two sides agree (our own). Its proof uses microlocal geometry: for a symmetric theory, the obstruction cone is a conic Lagrangian cycle in the cotangent bundle (our own).
+
+**Wikipedia:** [Donaldson–Thomas theory](https://en.wikipedia.org/wiki/Donaldson%E2%80%93Thomas_theory), [Behrend function](https://en.wikipedia.org/wiki/Behrend_function). It says: “The Donaldson–Thomas invariant of the moduli space M is equal to the weighted Euler characteristic of M. The weight function associates to every point in M an analogue of the Milnor number of a hyperplane singularity.”
+
+**Sources:**
+
+- [K. Behrend, Donaldson–Thomas type invariants via microlocal geometry, Ann. of Math. 170 (2009) 1307–1338](https://doi.org/10.4007/annals.2009.170.1307)
+
 ### Central differences give genus recursions
 
 **Remember:** Shift t both ways by λ/2π; odd derivatives cancel.
@@ -6536,6 +7166,25 @@ $$”
 **Sources:**
 
 - [Coates and Givental, Quantum Riemann–Roch, Lefschetz and Serre](https://doi.org/10.4007/annals.2007.165.15)
+
+### Defining Donaldson–Thomas invariants by a virtual class makes them deformation invariant
+
+**Remember:** Virtual classes specialize in families, so the count stays fixed.
+
+*True by definition.* MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 14J32, 14D20. arXiv math.AG. Level 4: research.
+
+**Definition.** Thomas defined the Donaldson–Thomas invariant of a proper moduli space M of stable sheaves on a Calabi–Yau threefold as ∫<sub>\[M\]<sup>vir</sub></sup> 1. The virtual class comes from the obstruction theory given by Ext groups of the sheaves.
+
+**Problem.** For a smooth family Y<sub>t</sub> of Calabi–Yau threefolds, Thomas's invariants do not depend on t.
+
+**How the definition helps.** The Ext groups define an obstruction theory relative to the base of the family. Its virtual class restricts to the virtual class of each fibre, so the degree is locally constant in t (our own). The work went into the relative obstruction theory and into properness of the family of moduli spaces (our own). Behrend's weighted Euler characteristic gives the same number but has no evident reason to be deformation invariant (our own).
+
+**Wikipedia:** [Donaldson–Thomas theory](https://en.wikipedia.org/wiki/Donaldson%E2%80%93Thomas_theory). It says: “It was proved by Thomas that for a smooth family Y<sub>t</sub> the invariant defined above does not change.”
+
+**Sources:**
+
+- [R. P. Thomas, A holomorphic Casson invariant for Calabi–Yau 3-folds, and bundles on K3 fibrations, J. Differential Geom. 54 (2000) 367–438](https://doi.org/10.4310/jdg/1214341649)
+- [K. Behrend, B. Fantechi, The intrinsic normal cone, Invent. Math. 128 (1997) 45–88](https://doi.org/10.1007/s002220050136)
 
 ### Degree-zero division matches stable pairs
 
@@ -6629,6 +7278,26 @@ $$”
 - [Aspinwall and Morrison, Topological field theory and rational curves](https://doi.org/10.1007/bf02096768)
 - [Intrinsic non-perturbative topological strings](https://arxiv.org/abs/2102.07776v2)
 
+### On smooth moduli spaces the virtual class is the obstruction Euler class
+
+**Remember:** Smooth but too big: cap with the obstruction bundle's top Chern class.
+
+*True by definition.* MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 14C17, 14D23. arXiv math.AG. Level 4: research.
+
+**Definition.** A perfect obstruction theory on M is a two-term complex E with a map to the cotangent complex of M. The map is an isomorphism on h⁰ and onto on h⁻¹. The virtual class intersects the intrinsic normal cone of M, placed inside the vector bundle stack of E, with its zero section (Behrend–Fantechi).
+
+**Problem.** If M is smooth and the obstruction sheaf Ob = h¹(E<sup>∨</sup>) is a vector bundle, then \[M\]<sup>vir</sup> = c<sub>top</sub>(Ob) ∩ \[M\]. For example, M̄<sub>1,1</sub>(X,0) = M̄<sub>1,1</sub> × X has Ob = 𝔼<sup>∨</sup> ⊠ T<sub>X</sub>, which for a threefold X gives the invariant −(1/24)∫<sub>X</sub> D ∪ c₂(X) of a divisor D.
+
+**How the definition helps.** On smooth M the intrinsic normal cone is the classifying stack of T<sub>M</sub>. So inside E₁ = (E⁻¹)<sup>∨</sup> the cone is just the image of E₀ = (E⁰)<sup>∨</sup> (our own). Intersecting it with the zero section gives the top Chern class of E₁/E₀ = Ob (our own). The work went into building the intrinsic normal cone and proving it does not depend on local embeddings; the example uses ∫ λ₁ = 1/24 (our own).
+
+**nLab:** [virtual fundamental class](https://ncatlab.org/nlab/show/virtual+fundamental+class). It says: “The virtual fundamental class is the top Chern class of the obstruction bundle (cap the topological fundamental class).”
+
+**Wikipedia:** [Normal cone (algebraic geometry)](https://en.wikipedia.org/wiki/Normal_cone_%28algebraic_geometry%29). It says: “In particular, if X is smooth, then ℭ<sub>X</sub> = 𝔑<sub>X</sub> = B T<sub>X</sub> is the classifying stack of the tangent bundle T<sub>X</sub>, which is a commutative group scheme over X.”
+
+**Sources:**
+
+- [K. Behrend, B. Fantechi, The intrinsic normal cone, Invent. Math. 128 (1997) 45–88](https://doi.org/10.1007/s002220050136)
+
 ### Packaging intersection numbers in one generating function makes Witten's conjecture statable
 
 **Remember:** One function holds every intersection number of every genus.
@@ -6701,6 +7370,43 @@ $$”
 
 - [Abramovich, Graber and Vistoli, Gromov-Witten theory of Deligne-Mumford stacks](https://doi.org/10.1353/ajm.0.0017)
 
+### Smooth spaces with symmetric obstruction theories count the signed Euler characteristic
+
+**Remember:** Obstructions are the cotangent bundle, so count (−1)ⁿχ.
+
+*True by definition.* MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 14C17. arXiv math.AG. Level 4: research.
+
+**Definition.** For a symmetric obstruction theory E ≅ E<sup>∨</sup>\[1\] on M, the obstruction sheaf h¹(E<sup>∨</sup>) is h⁰(E), which is the cotangent sheaf Ω<sub>M</sub>. So the obstructions are dual to the deformations.
+
+**Problem.** Let M be smooth and proper of dimension n, with a symmetric obstruction theory. Then its virtual count is ∫<sub>\[M\]<sup>vir</sub></sup> 1 = (−1)ⁿ χ(M), where χ is the topological Euler characteristic.
+
+**How the definition helps.** On smooth M the virtual class is the top Chern class of the obstruction bundle, here Ω<sub>M</sub> (our own). Since c<sub>n</sub>(Ω<sub>M</sub>) = (−1)ⁿ c<sub>n</sub>(T<sub>M</sub>), the Gauss–Bonnet theorem gives (−1)ⁿ χ(M) (our own). The work went into Behrend's theorem, which extends this to singular M with a weight function in place of the sign (our own).
+
+**Wikipedia:** [Behrend function](https://en.wikipedia.org/wiki/Behrend_function). It says: “the weighted Euler characteristic χ(X, ν<sub>X</sub>) = ∑ₙ n χ({ν<sub>X</sub> = n}) is the degree of the virtual fundamental class \[X\]<sup>vir</sup> of X”
+
+**Sources:**
+
+- [K. Behrend, Donaldson–Thomas type invariants via microlocal geometry, Ann. of Math. 170 (2009) 1307–1338](https://doi.org/10.4007/annals.2009.170.1307)
+
+### The Hessian makes every critical locus carry a symmetric obstruction theory
+
+**Remember:** A symmetric Hessian gives a symmetric obstruction theory.
+
+*True by definition.* MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 14C05, 14B05. arXiv math.AG. Level 4: research.
+
+**Definition.** Let f be a regular function on a smooth variety V, and let X = Crit(f) be the zero scheme of df. The complex \[T<sub>V</sub>\|<sub>X</sub> → Ω<sub>V</sub>\|<sub>X</sub>\], whose map is the Hessian of f, is a perfect obstruction theory for X.
+
+**Problem.** This obstruction theory on a critical locus is symmetric. For example, the Hilbert scheme of n points on ℂ³ is the critical locus of tr(A\[B,C\]) on a smooth space of matrix triples, so it carries a symmetric obstruction theory.
+
+**How the definition helps.** Dualizing \[T<sub>V</sub> → Ω<sub>V</sub>\] and shifting by one gives the same complex with the transposed Hessian, and a Hessian is a symmetric matrix (our own). So the symmetry holds by construction. The work went into writing a moduli space as a critical locus (our own). For points on ℂ³ the matrix model does this globally; in general it holds only locally.
+
+**Wikipedia:** [Perfect obstruction theory](https://en.wikipedia.org/wiki/Perfect_obstruction_theory). It says: “Let f be a regular function on a smooth variety (or stack). Then the set of critical points of f carries a symmetric obstruction theory in a canonical way.”
+
+**Sources:**
+
+- [K. Behrend, B. Fantechi, Symmetric obstruction theories and Hilbert schemes of points on threefolds, Algebra Number Theory 2 (2008) 313–345](https://doi.org/10.2140/ant.2008.2.313)
+- [K. Behrend, Donaldson–Thomas type invariants via microlocal geometry, Ann. of Math. 170 (2009) 1307–1338](https://doi.org/10.4007/annals.2009.170.1307)
+
 ### Virtual classes make curve counts invariant under deformation of the target
 
 **Remember:** Count with the virtual class and special targets stop being special.
@@ -6718,6 +7424,25 @@ $$”
 **Sources:**
 
 - [K. Behrend and B. Fantechi, The intrinsic normal cone, Invent. Math. 128 (1997) 45–88](https://doi.org/10.1007/s002220050136)
+
+### Weighted Euler characteristics make degree-zero Donaldson–Thomas invariants of ℂ³ count plane partitions
+
+**Remember:** Euler characteristics localize to torus-fixed monomial ideals.
+
+*True by definition. Confidence: medium.* MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 14C05, 05A17. arXiv math.AG, math.CO. Level 4: research.
+
+**Definition.** The Hilbert scheme of n points on ℂ³ is not proper. So its Donaldson–Thomas invariant is defined as Behrend's weighted Euler characteristic DTₙ = χ(Hilbⁿ(ℂ³), ν). Euler characteristics add over pieces and equal those of the fixed points of a torus action.
+
+**Problem.** The generating series is Σₙ DTₙ qⁿ = M(−q), where M(q) = ∏<sub>k≥1</sub>(1 − qᵏ)<sup>−k</sup> is MacMahon's function. So DTₙ is (−1)ⁿ times the number of plane partitions of n.
+
+**How the definition helps.** The torus (ℂ\*)³ acts with isolated fixed points, the monomial ideals, and these match plane partitions of n (our own). So χ(Hilbⁿ, ν) is the sum of ν over them, and ν = (−1)ⁿ at each one (our own). The work went into Behrend and Fantechi's theorem on the tangent spaces at these points (our own). Each has dimension of the same parity as n.
+
+**Wikipedia:** [Donaldson–Thomas theory](https://en.wikipedia.org/wiki/Donaldson%E2%80%93Thomas_theory). It says: “The Donaldson–Thomas invariant of the moduli space M is equal to the weighted Euler characteristic of M.”
+
+**Sources:**
+
+- [K. Behrend, B. Fantechi, Symmetric obstruction theories and Hilbert schemes of points on threefolds, Algebra Number Theory 2 (2008) 313–345](https://doi.org/10.2140/ant.2008.2.313)
+- [D. Maulik, N. Nekrasov, A. Okounkov, R. Pandharipande, Gromov–Witten theory and Donaldson–Thomas theory, I, Compos. Math. 142 (2006) 1263–1285](https://doi.org/10.1112/S0010437X06002302)
 
 ### Extra coordinates descend exponential periods
 

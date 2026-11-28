@@ -3549,6 +3549,24 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### A shift Serre functor makes the Euler form symmetric or antisymmetric
+
+**Remember:** Duality pairs degree i with degree n − i, costing a sign (−1)ⁿ.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 14J32, 14F08. arXiv math.AG, math.CT. Level 3: graduate.
+
+**Definition.** A triangulated category with finite-dimensional Hom spaces is n-Calabi–Yau when Hom(E, F) is naturally dual to Hom(F, E\[n\]); its Serre functor is the shift \[n\]. The derived category of a smooth projective variety with trivial canonical bundle of dimension n is an example. The Euler form is χ(E, F) = Σᵢ (−1)ⁱ dim Hom(E, F\[i\]).
+
+**Problem.** In an n-Calabi–Yau category, χ(F, E) = (−1)ⁿ χ(E, F) for all objects. So χ is antisymmetric on an elliptic curve, where χ(E, E) = 0, and symmetric on a K3 surface.
+
+**How the definition helps.** The duality matches term i of χ(E, F) with term n − i of χ(F, E) (our own). The signs (−1)ⁱ and (−1)ⁿ⁻ⁱ differ by (−1)ⁿ (our own). The work moves into Serre duality on the variety, or into building the cyclic pairing on a Fukaya category.
+
+**nLab:** [Calabi-Yau category](https://ncatlab.org/nlab/show/Calabi-Yau+category). It says: “A Calabi-Yau A∞-category of dimension d ∈ ℕ is an A-∞ category C equipped with, for each pair a,b of objects, a morphism of chain complexes ⟨−,−⟩\_(a,b) : C(a,b) ⊗ C(b,a) → k\[d\]”
+
+**Sources:**
+
+- [Maxim Kontsevich, Homological algebra of mirror symmetry, Proceedings of the International Congress of Mathematicians (Zürich 1994), 1995, 120–139](https://doi.org/10.1007/978-3-0348-9078-6_11)
+
 ### Axioms of a t-structure make truncation right adjoint to inclusion
 
 **Remember:** Maps from low objects cannot see the high part.
@@ -3862,6 +3880,40 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### The Koszul sign makes the odd super line's self-braiding equal −1
+
+**Remember:** Swapping two odd things costs a sign.
+
+*True by definition.* MSC 18M05 (Monoidal categories, symmetric monoidal categories), 57R56. arXiv math.CT, math-ph. Level 3: graduate.
+
+**Definition.** A super line is a one-dimensional complex vector space of degree 0 (even) or 1 (odd). Super lines form a symmetric monoidal groupoid under tensor product, whose symmetry is v ⊗ w ↦ (−1)<sup>\|v\|\|w\|</sup> w ⊗ v.
+
+**Problem.** This groupoid has π₀ = ℤ/2 and π₁ = ℂˣ, but it is not symmetric monoidally equivalent to ℤ/2 times the groupoid of ordinary lines with the trivial symmetry. The symmetry of the odd line L with itself, an automorphism of L ⊗ L, is −1.
+
+**How the definition helps.** For L odd, every v ⊗ v′ in L ⊗ L picks up (−1)<sup>1·1</sup> = −1 under the swap, so the self-symmetry is −1 by definition. A symmetric monoidal equivalence preserves self-symmetries, and in the product with trivial symmetry every self-symmetry is +1 (our own). The work moves into the classification of such groupoids by π₀, π₁ and this self-symmetry map ℤ/2 → {±1}, the data that fermionic invertible theories see (our own).
+
+**Wikipedia:** [Super vector space](https://en.wikipedia.org/wiki/Super_vector_space). It says: “It effectively says that a minus sign is picked up whenever two odd elements are interchanged.”
+
+**Sources:** none listed. No primary source with a working link was found.
+
+### Equivariant bundles on G make the center of Rep(G) explicit
+
+**Remember:** A bundle on a conjugacy class is one centralizer representation.
+
+*True by definition. Confidence: medium.* MSC 18M15 (Braided monoidal categories and ribbon categories), 16T05, 19L47. arXiv math.QA, math.CT. Level 3: graduate.
+
+**Definition.** The Drinfeld center of a monoidal category has objects V with a half-braiding, a natural isomorphism V ⊗ W → W ⊗ V for every W. For a finite group G acting on itself by conjugation, a G-equivariant vector bundle on G is a graded space ⊕V<sub>g</sub> with h·V<sub>g</sub> = V\_(hgh⁻¹).
+
+**Problem.** For a finite group G over ℂ, the Drinfeld center of Rep(G) is equivalent to conjugation-equivariant vector bundles on G. So its simple objects are pairs of a conjugacy class \[a\] and an irreducible representation of the centralizer C(a), and its K₀ is the equivariant K-group K<sub>G</sub>(G).
+
+**How the definition helps.** An equivariant bundle on G splits over conjugacy classes. On the class of a, it is fixed by its fiber at a, a C(a)-representation (our own). So the classification of simple objects is immediate on the bundle side. The work moves into Hinich's equivalence between half-braidings and G-gradings. Freed, Hopkins and Teleman's theorem is the compact Lie group analogue, where twisted K<sub>G</sub>(G) gives the Verlinde ring (our own).
+
+**Wikipedia:** [Center (category theory)](https://en.wikipedia.org/wiki/Center_%28category_theory%29). It says: “the center of the category of G-representations (with respect to some ground field k) is equivalent to the category consisting of G-graded k-vector spaces”
+
+**Sources:**
+
+- [Vladimir Hinich, Drinfeld double for orbifolds, in Quantum groups, Proceedings of a conference in memory of Joseph Donin, AMS (2007) 251–265](https://arxiv.org/abs/math/0511476)
+
 ### The braid category as a free braided category makes braid groups act
 
 **Remember:** Braids are free, so any object can be braided like strands.
@@ -3953,6 +4005,24 @@
 **Sources:**
 
 - [Graeme Segal, The Definition of Conformal Field Theory](https://doi.org/10.1017/CBO9780511526398.019)
+
+### The pentagon for a twisted associator is the group 3-cocycle condition
+
+**Remember:** On one-dimensional pieces, the pentagon is the equation dω = 1.
+
+*True by definition.* MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 20J06. arXiv math.QA, math.CT. Level 3: graduate.
+
+**Definition.** Let G be a finite group and ω: G × G × G → ℂˣ a function. The category Vec<sub>G</sub><sup>ω</sup> has G-graded vector spaces as objects and the usual graded tensor product. Its associator on simple objects δ<sub>g</sub>, δ<sub>h</sub>, δ<sub>k</sub> is multiplication by ω(g, h, k).
+
+**Problem.** Vec<sub>G</sub><sup>ω</sup> is a monoidal category exactly when ω is a normalized 3-cocycle of G. It is then a fusion category whose simple objects are the elements of G.
+
+**How the definition helps.** Each tensor product of simple objects is one-dimensional, so the pentagon axiom on δ<sub>g</sub>, δ<sub>h</sub>, δ<sub>k</sub>, δ<sub>l</sub> is one equation of numbers. That equation is ω(h,k,l) ω(g,hk,l) ω(g,h,k) = ω(gh,k,l) ω(g,h,kl), the 3-cocycle identity (our own computation). The triangle axiom asks only that ω is normalized (our own). The remaining work is small: each δ<sub>g</sub> is invertible, so duals exist.
+
+**nLab:** [fusion category](https://ncatlab.org/nlab/show/fusion+category). It says: “the above construction but with associator multiplied by the 3-cocycle applied to the G-degrees of the 3 factors is again a fusion category”
+
+**Sources:**
+
+- [P. Etingof, D. Nikshych and V. Ostrik, On fusion categories, Annals of Mathematics 162 (2005), 581–642](https://doi.org/10.4007/annals.2005.162.581)
 
 ### Tannaka reconstruction works because the forgetful functor is kept
 
@@ -6946,6 +7016,25 @@
 
 - [B. Keller, On differential graded categories, Proceedings of the ICM, Madrid 2006, vol. II](https://doi.org/10.4171/022-2/8)
 
+### The Hom differential between factorizations squares to the difference of potentials
+
+**Remember:** Hom subtracts curvatures, so equal potentials give an honest complex.
+
+*True by definition.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 13D02. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let (P, p) be a matrix factorization of V and (Q, q) one of W over a ring R. The module of all R-linear maps from P to Q is ℤ/2-graded, with differential Df = q ∘ f − (−1)<sup>\|f\|</sup> f ∘ p.
+
+**Problem.** The map D satisfies D² = (W − V)·1. So when V = W the morphisms form a genuine ℤ/2-graded complex, and matrix factorizations of W form a differential graded category.
+
+**How the definition helps.** Expanding D²f, the two middle terms cancel by the sign, and what is left is q²f − fp² = (W − V)f (our own). Taking Q = R with q = 0 shows that the dual of a factorization of V is a factorization of −V (our own). The work moves into computing the cohomology of these complexes, for example Dyckerhoff's computation of Hochschild homology.
+
+**Wikipedia:** [Derived noncommutative algebraic geometry](https://en.wikipedia.org/wiki/Derived_noncommutative_algebraic_geometry). It says: “where the grading is given by (i − j) mod 2 and differential acting on degree d homogeneous elements by Df = q ∘ f − (−1)ᵈ f ∘ p”
+
+**Sources:**
+
+- [Anton Kapustin and Yi Li, D-branes in Landau–Ginzburg models and algebraic geometry, J. High Energy Phys. 2003, no. 12, 005](https://doi.org/10.1088/1126-6708/2003/12/005)
+- [Tobias Dyckerhoff, Compact generators in categories of matrix factorizations, Duke Math. J. 159 (2011) 223–274](https://doi.org/10.1215/00127094-1415869)
+
 ### Cartan–Eilenberg systems determine poset-filtered complexes up to filtered chain equivalence
 
 **Remember:** Keep each interval’s homology, with its induced and connecting maps.
@@ -7240,6 +7329,24 @@
 
 - [G. Faonte, A∞-functors and homotopy theory of dg-categories, J. Noncommut. Geom. 11 (2017)](https://doi.org/10.4171/jncg/11-3-6)
 - [A. Canonaco, M. Ornaghi and P. Stellari, Localizations of the category of A∞ categories and internal Homs, Doc. Math. (2019)](https://doi.org/10.4171/dm/731)
+
+### Cyclic symmetry makes Maurer–Cartan solutions the critical points of a potential
+
+**Remember:** Cyclic symmetry turns the Maurer–Cartan equation into the derivative of one function.
+
+*True by definition. Confidence: medium.* MSC 18G70 (A<sub>∞</sub>-categories, relations with homological mirror symmetry), 14J32, 53D37. arXiv math.QA, math.AG. Level 4: research.
+
+**Definition.** A cyclic A∞ algebra of dimension 3 has products m<sub>k</sub> and a nondegenerate pairing ⟨ , ⟩ of degree 3. The form ⟨m<sub>k</sub>(a₁, …, a<sub>k</sub>), a₀⟩ is invariant, up to sign, under cyclic rotation of the inputs. Its potential on degree-one elements is W(x) = Σ<sub>k</sub> ⟨m<sub>k</sub>(x, …, x), x⟩/(k + 1).
+
+**Problem.** Over a field of characteristic zero, a degree-one x solves the Maurer–Cartan equation Σ<sub>k</sub> m<sub>k</sub>(x, …, x) = 0 exactly when dW vanishes at x. So deformations of an object in a Calabi–Yau threefold category form a critical locus.
+
+**How the definition helps.** Cyclic symmetry makes all k + 1 terms of the y-derivative of ⟨m<sub>k</sub>(x, …, x), x⟩ equal to ⟨m<sub>k</sub>(x, …, x), y⟩ (our own). This cancels 1/(k + 1), so dW at x is ⟨Σ m<sub>k</sub>(x, …, x), −⟩ (our own). Nondegeneracy then gives the claim. The work moves into building a cyclic minimal model, for example from Serre duality.
+
+**nLab:** [Calabi-Yau category](https://ncatlab.org/nlab/show/Calabi-Yau+category). It says: “this is cyclically invariant in that for all elements (αᵢ) is the respective hom-complexes we have”
+
+**Sources:**
+
+- [Hiroshige Kajiura, Noncommutative homotopy algebras associated with open strings, Reviews in Mathematical Physics 19 (2007) 1–99](https://doi.org/10.1142/S0129055X07002912)
 
 ### Twisted complexes over an A∞-category model the triangulated category its objects generate
 
@@ -7554,6 +7661,26 @@
 
 - [Paul Balmer, The spectrum of prime ideals in tensor triangulated categories, J. Reine Angew. Math. 588 (2005) 149–168](https://doi.org/10.1515/crll.2005.2005.588.149)
 
+### Killing perfect complexes makes every singular object a shifted coherent sheaf
+
+**Remember:** Cut a vector bundle resolution far left; the perfect right part vanishes.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 14F08. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let X be a Noetherian separated scheme of finite Krull dimension in which every coherent sheaf is a quotient of a vector bundle. The singularity category Dsg(X) is the bounded derived category of coherent sheaves divided by perfect complexes. In this quotient, perfect complexes become zero.
+
+**Problem.** Every object of the singularity category Dsg(X) is isomorphic to F\[k\] for some coherent sheaf F and some integer k (Orlov).
+
+**How the definition helps.** Resolve a bounded complex C by a bounded-above complex P of vector bundles (our own). Then cut P at a degree N far below the cohomology of C. The part in degrees N and above is perfect, so it becomes zero, and C is isomorphic to the part below N (our own). That part has only one cohomology sheaf, so it is a shifted coherent sheaf (our own).
+
+**nLab:** [triangulated category of singularities](https://ncatlab.org/nlab/show/triangulated+category+of+singularities). It says: “The quotient Dᵇ(X)/Perf(X) hence serves as the derived category of the singularities themselves.”
+
+**Wikipedia:** [Derived noncommutative algebraic geometry](https://en.wikipedia.org/wiki/Derived_noncommutative_algebraic_geometry). It says: “In particular, objects in D<sub>sg</sub>(X) are isomorphic to ℱ\[+k\] for some coherent sheaf ℱ.”
+
+**Sources:**
+
+- [Dmitri Orlov, Triangulated categories of singularities and D-branes in Landau–Ginzburg models, Proc. Steklov Inst. Math. 246 (2004) 227–248](https://arxiv.org/abs/math/0302304)
+
 ### Killing the objects supported off U makes the spectrum exactly U
 
 **Remember:** Kill what lives on V, and only U is left.
@@ -7661,6 +7788,24 @@
 
 - [Henning Krause, Localization theory for triangulated categories, in Triangulated Categories, LMS Lecture Note Ser. 375, Cambridge Univ. Press (2010) 161–235](https://doi.org/10.1017/CBO9781139107075.005)
 
+### Shift-periodicity makes the shift functor rotate stability conditions
+
+**Remember:** Shifting an object once turns its central charge through half a circle.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 14F08. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** In a Bridgeland stability condition (Z, P), the slicing must satisfy P(φ + 1) = P(φ)\[1\]. A nonzero object of P(φ) has central charge m·exp(iπφ) with mass m &gt; 0. A real number x rotates stability conditions: (Z, P) goes to (exp(−iπx)·Z, P′) with P′(φ) = P(φ + x).
+
+**Problem.** The shift functor \[1\] acts on stability conditions as rotation by 1: it negates Z and moves every phase by one. So no stability condition on a nonzero category is fixed by \[2\].
+
+**How the definition helps.** The class of E\[−1\] in K₀ is −\[E\], so Z ∘ \[1\]⁻¹ = −Z (our own). The axiom P(φ)\[1\] = P(φ + 1) relabels the slices, which is rotation by 1 (our own). If \[2\] fixed a stability condition, a nonzero E in P(φ) would also lie in P(φ + 2) (our own). Then Hom-vanishing kills the identity of E, a contradiction (our own).
+
+**Wikipedia:** [Bridgeland stability condition](https://en.wikipedia.org/wiki/Bridgeland_stability_condition). It says: “Shift-periodicity: An object A lies in 𝒫(φ) if and only if A\[1\] ∈ 𝒫(φ+1).”
+
+**Sources:**
+
+- [Tom Bridgeland, Stability conditions on triangulated categories, Annals of Mathematics 166 (2007) 317–345](https://doi.org/10.4007/annals.2007.166.317)
+
 ### Silting subcategories reduce a triangulated Grothendieck group to direct sums
 
 **Remember:** Silting objects generate up to summands and have no positive maps between them.
@@ -7717,6 +7862,27 @@
 
 - [Alexei Bondal and Michel Van den Bergh, Generators and representability of functors in commutative and noncommutative geometry, Moscow Math. J. 3 (2003) 1–36](https://doi.org/10.17323/1609-4514-2003-3-1-1-36)
 
+### Swapping and negating makes the matrix factorization shift square to the identity
+
+**Remember:** Swap twice and negate twice, and you are back where you started.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 13D09. arXiv math.AG, math.AC. Level 4: research.
+
+**Definition.** A matrix factorization of W in a commutative ring R is a pair of maps of free modules, p₁: P₁ → P₀ and p₀: P₀ → P₁. Both composites are multiplication by W. Its shift swaps the two modules and negates both maps.
+
+**Problem.** In the homotopy category of matrix factorizations of W, applying the shift functor twice gives the identity functor. So this triangulated category is 2-periodic, and by Orlov's theorem so is the singularity category of the hypersurface W = 0.
+
+**How the definition helps.** Shifting twice swaps the modules back and multiplies each map by (−1)² = 1 (our own). So the shift squared is the identity on the nose. In the singularity category itself, the same fact is Eisenbud's theorem that resolutions become 2-periodic (existing entry r12-04-13). The work moves into Orlov's equivalence between matrix factorizations and the singularity category of the zero fibre.
+
+**nLab:** [periodic triangulated category](https://ncatlab.org/nlab/show/periodic+triangulated+category). It says: “Triangulated categories of matrix factorizations are 2-periodic.”
+
+**Wikipedia:** [Derived noncommutative algebraic geometry](https://en.wikipedia.org/wiki/Derived_noncommutative_algebraic_geometry). It says: “There is also a shift functor \[+1\] send P̄ to P̄\[+1\] = (−p₀: P₀ → P₁, −p₁: P₁ → P₀).”
+
+**Sources:**
+
+- [Dmitri Orlov, Triangulated categories of singularities and D-branes in Landau–Ginzburg models, Proc. Steklov Inst. Math. 246 (2004) 227–248](https://arxiv.org/abs/math/0302304)
+- [David Eisenbud, Homological algebra on a complete intersection, with an application to group representations, Trans. Amer. Math. Soc. 260 (1980) 35–64](https://doi.org/10.1090/S0002-9947-1980-0570778-7)
+
 ### The Balmer spectrum is the final space carrying a tensor support
 
 **Remember:** At each point, the objects missing that point form its prime.
@@ -7737,6 +7903,24 @@
 
 - [Paul Balmer, The spectrum of prime ideals in tensor triangulated categories, J. Reine Angew. Math. 588 (2005) 149–168](https://doi.org/10.1515/crll.2005.2005.588.149)
 
+### The orthogonality axiom makes Harder–Narasimhan filtrations of a slicing unique
+
+**Remember:** With no maps running downhill in phase, each object splits uniquely by phase.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 14F08. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A slicing of a triangulated category D is a family of full subcategories P(φ), φ ∈ ℝ, with P(φ + 1) = P(φ)\[1\]. It requires Hom(A, B) = 0 when A ∈ P(φ₁), B ∈ P(φ₂) and φ₁ &gt; φ₂. Every object must have a Harder–Narasimhan filtration, a finite chain of triangles whose factors lie in slices of strictly decreasing phase.
+
+**Problem.** In any slicing, the Harder–Narasimhan filtration of an object is unique up to unique isomorphism. So the factors of an object and their phases are well defined.
+
+**How the definition helps.** Fix a real t. The filtration gives a triangle E′ → E → E″, with E′ from slices above t and E″ from slices at most t (our own). No maps run from the first kind to the second, even shifted by −1 (our own). So the triangle is unique up to unique isomorphism, like a truncation for a t-structure.
+
+**Wikipedia:** [Bridgeland stability condition](https://en.wikipedia.org/wiki/Bridgeland_stability_condition). It says: “Right-orthogonality: If A ∈ 𝒫(φ₁), B ∈ 𝒫(φ₂), and φ₁ &gt; φ₂, then Hom(A,B) = 0.”
+
+**Sources:**
+
+- [Tom Bridgeland, Stability conditions on triangulated categories, Annals of Mathematics 166 (2007) 317–345](https://doi.org/10.4007/annals.2007.166.317)
+
 ### Torsion pairs give exactly the hearts between a heart and its shift
 
 **Remember:** Shift the torsion-free part left by one, and a new heart appears.
@@ -7754,6 +7938,24 @@
 **Sources:**
 
 - [Dieter Happel, Idun Reiten and Sverre O. Smalø, Tilting in abelian categories and quasitilted algebras, Mem. Amer. Math. Soc. 575 (1996)](https://doi.org/10.1090/memo/0575)
+
+### Triangle-built axioms let autoequivalences act on Bridgeland stability conditions
+
+**Remember:** Axioms written with triangles alone survive every equivalence that keeps triangles.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 14F08. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A Bridgeland stability condition on a triangulated category D is a pair (Z, P). Here Z: K₀(D) → ℂ is the central charge, and P(φ) is a subcategory of semistable objects of each real phase φ. The axioms use only shifts, Hom groups, exact triangles and classes in K₀.
+
+**Problem.** Every exact autoequivalence Φ of D sends a stability condition (Z, P) to the stability condition (Z ∘ Φ⁻¹, Φ(P)). So the group of autoequivalences acts on the space Stab(D) of stability conditions.
+
+**How the definition helps.** Bridgeland puts stability on the triangulated category, not on an abelian category of sheaves (our own explanation). A derived equivalence such as a Fourier–Mukai transform need not keep the heart of coherent sheaves, so it cannot act on slope stability. It does keep shifts, Hom groups, triangles and K₀, so each axiom moves along Φ (our own). Bridgeland's deformation theorem then makes Stab(D) a complex manifold with this action.
+
+**Wikipedia:** [Bridgeland stability condition](https://en.wikipedia.org/wiki/Bridgeland_stability_condition). It says: “The group of autoequivalences of 𝒟 has a left action on the stability manifold Stab(𝒟), where the equivalence Φ: 𝒟 → 𝒟 acts by the isometry Φ · (Z, 𝒫) = (Z ∘ Φ⁻¹, Φ ∘ 𝒫).”
+
+**Sources:**
+
+- [Tom Bridgeland, Stability conditions on triangulated categories, Annals of Mathematics 166 (2007) 317–345](https://doi.org/10.4007/annals.2007.166.317)
 
 ### Defining bimonads through their algebras makes those algebras tensor together
 
@@ -7862,6 +8064,22 @@
 **Sources:**
 
 - [Categories generated by a trivalent vertex (arXiv 1501.06869v3)](https://arxiv.org/abs/1501.06869v3)
+
+### Associator equations copy coherence axioms, so they give braided module categories
+
+**Remember:** Universal pentagon and hexagon equations specialize to the category axioms.
+
+*True by definition.* MSC 18M15 (Braided monoidal categories and ribbon categories), 17B37, 16T05. arXiv math.QA, math.CT. Level 4: research.
+
+**Definition.** A Drinfeld λ-associator is a formal power series Φ(a,b) in two noncommuting variables that is the exponential of a Lie series. It satisfies a pentagon equation in the completed enveloping algebra of the Drinfeld–Kohno Lie algebra t₄, and a hexagon equation involving exp(λa/2).
+
+**Problem.** Let 𝔤 be a Lie algebra with a nondegenerate invariant symmetric tensor t, and let Φ be a λ-associator. Then Φ(ħt₁₂, ħt₂₃) as associativity map and exp(ħλt/2) composed with the flip as braiding make modules over U(𝔤)\[\[ħ\]\] a braided monoidal category.
+
+**How the definition helps.** The pentagon and hexagon equations for Φ are universal copies of the pentagon and hexagon axioms of a braided monoidal category. Send each generator tᵢⱼ of t₄ to t acting on factors i and j. This is an algebra map because these tensors satisfy the Drinfeld–Kohno relations, and it carries the universal equations onto the axioms (our own). The work moves into the existence of associators, which Drinfeld obtained from the monodromy of the KZ equation.
+
+**nLab:** [Drinfeld associator](https://ncatlab.org/nlab/show/Drinfeld+associator). It says: “These equations are modelled on the defining axioms of braided monoidal categories.”
+
+**Sources:** none listed. No primary source with a working link was found.
 
 ### Defining the Drinfeld center by transformations makes its braiding an interchange
 
@@ -8004,6 +8222,26 @@
 **Sources:**
 
 - [Pavel Etingof, Dmitri Nikshych, and Viktor Ostrik, On fusion categories (2005)](https://doi.org/10.4007/annals.2005.162.581)
+
+### Fusion rules plus 6j symbols determine a fusion category up to gauge
+
+**Remember:** Up to gauge, a fusion category is its fusion rules and associator numbers.
+
+*True by definition.* MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 18M05. arXiv math.QA, math.CT. Level 4: research.
+
+**Definition.** In a multiplicity-free fusion category, fix a nonzero basis vector of each nonzero space Hom(A ⊗ B, C) for simple A, B, C. The 6j symbols are the entries of the associator in these bases. A change of the chosen vectors is called a gauge transformation.
+
+**Problem.** Two multiplicity-free fusion categories with the same fusion rules and gauge-equivalent 6j symbols are monoidally equivalent. So the 6j symbols hold exactly the information that the Grothendieck ring forgets.
+
+**How the definition helps.** A semisimple category is equivalent to its skeleton, one copy of the vector spaces for each simple object. On the skeleton the fusion rules fix the tensor product, and the only remaining data is the associator, which the 6j symbols record (our own). A gauge transformation is a tensor structure on the identity functor, so gauge-equivalent symbols give equivalent categories (our own). The work moves into the pentagon equations, which decide which arrays of numbers are allowed.
+
+**nLab:** [6j symbol](https://ncatlab.org/nlab/show/6j+symbol). It says: “The 6j symbols along with the fusion ring is enough data to uniquely reconstruct the category.”
+
+**Wikipedia:** [6-j symbol](https://en.wikipedia.org/wiki/6-j_symbol). It says: “In abstract terms, the 6-j symbols are precisely the information that is lost when passing from a semisimple monoidal category to its Grothendieck ring”
+
+**Sources:**
+
+- [P. Etingof, D. Nikshych and V. Ostrik, On fusion categories, Annals of Mathematics 162 (2005), 581–642](https://doi.org/10.4007/annals.2005.162.581)
 
 ### Local modules inherit braiding
 
@@ -8207,6 +8445,25 @@
 **Sources:**
 
 - [G. S. H. Cruttwell, M. A. Shulman, A unified framework for generalized multicategories, Theory Appl. Categ. 24 (2010) 580–655, arXiv:0907.2460](https://arxiv.org/abs/0907.2460)
+
+### Formality of the little disks operad makes every Poisson n-algebra quantizable
+
+**Remember:** Once Eₙ equals its homology, Poisson data are already Eₙ data.
+
+*True by definition.* MSC 18M70 (Algebraic operads, cooperads, and Koszul duality), 55P48, 53D55. arXiv math.QA, math.AT. Level 4: research.
+
+**Definition.** For n ≥ 2, the homology of the little n-disks operad Eₙ is the operad of Poisson n-algebras. These are commutative algebras with a Lie bracket of degree 1 − n acting by derivations. Eₙ is formal over a field of characteristic zero if its chain operad is quasi-isomorphic, as an operad, to its homology.
+
+**Problem.** Over a field of characteristic zero and for n ≥ 2, Eₙ-algebras and Poisson n-algebras have equivalent homotopy theories. So every Poisson n-algebra comes from an Eₙ-algebra, a deformation quantization in the sense of factorization algebras.
+
+**How the definition helps.** Quasi-isomorphic operads have equivalent homotopy theories of algebras in characteristic zero. So once Eₙ is formal, quantization is transport along a chosen quasi-isomorphism (our own). The work moves into the formality theorem of Kontsevich and Tamarkin. The choices of formality map form a torsor under the homotopy automorphisms of Eₙ, a higher analogue of the Grothendieck–Teichmüller group.
+
+**nLab:** [Poisson n-algebra](https://ncatlab.org/nlab/show/Poisson+n-algebra), [Kontsevich formality](https://ncatlab.org/nlab/show/Kontsevich+formality). It says: “the E-n operad is formal (see the little n-disk operad is formal), hence equivalent to its homology, and so in this context Eₙ-algebras are equivalent to Poisson n-algebras.”
+
+**Sources:**
+
+- [Maxim Kontsevich, Operads and Motives in Deformation Quantization, Letters in Mathematical Physics 48 (1999) 35–72](https://doi.org/10.1023/A:1007555725247)
+- [Dmitry E. Tamarkin, Formality of Chain Operad of Little Discs, Letters in Mathematical Physics 66 (2003) 65–72](https://doi.org/10.1023/B:MATH.0000017651.12703.a1)
 
 ### Defined as pseudonatural transformations, Schur functors compose associatively by a universal property
 

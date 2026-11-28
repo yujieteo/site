@@ -1858,6 +1858,26 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### Lifting w₂ makes every spinᶜ class square to the signature mod 8
+
+**Remember:** Spinᶜ classes are characteristic, so the expected dimension is a whole number.
+
+*True by definition.* MSC 57K41 (Invariants of 4-manifolds (including Donaldson and Seiberg-Witten invariants)), 57R15. arXiv math.GT. Level 3: graduate.
+
+**Definition.** A spinᶜ structure on an oriented four-manifold is a lift of the frame bundle to the group Spinᶜ(4). Its class K = c₁(L) is the first Chern class of the determinant line bundle of the spinor bundles. K reduces modulo 2 to w₂(M), the second Stiefel–Whitney class.
+
+**Problem.** For every spinᶜ structure on a closed oriented four-manifold, K·x ≡ x·x mod 2 for all x, and K² ≡ σ(M) mod 8. So the Seiberg–Witten expected dimension (K² − 2χ − 3σ)/4 is always an integer.
+
+**How the definition helps.** K reduces to w₂ by definition, and the Wu formula says that w₂ ∪ x = x ∪ x mod 2 (our own). So K is a characteristic element of the intersection form, and van der Blij's lemma gives K² ≡ σ mod 8 (our own). Since χ + σ = 2 − 2b₁ + 2b₂⁺ is even, K² − 2χ − 3σ is divisible by 4 (our own). The work sits in the Wu formula and van der Blij's lemma.
+
+**nLab:** [Seiberg-Witten moduli space](https://ncatlab.org/nlab/show/Seiberg-Witten+moduli+space). It says: “Since the determinant line bundle preserves the first Chern class, one has c₁(𝔰) ≔ c₁(L) = c₁(W±) with c₁(𝔰) mod 2 = w₂(M).”
+
+**Wikipedia:** [Seiberg–Witten invariants](https://en.wikipedia.org/wiki/Seiberg%E2%80%93Witten_invariants). It says: “The existence of a Spinᶜ structure is equivalent to the existence of a lift of the second Stiefel–Whitney class w₂(M) ∈ H²(M,ℤ/2ℤ) to a class K ∈ H²(M,ℤ).”
+
+**Sources:**
+
+- [E. Witten, Monopoles and four-manifolds, Mathematical Research Letters 1 (1994) 769–796](https://doi.org/10.4310/MRL.1994.v1.n6.a13)
+
 ### Blowing up base points turns a pencil into a fibration with sections
 
 **Remember:** A base point is a blow-up waiting to happen.
@@ -2447,6 +2467,42 @@
 
 - [Thom, R. (1952). Espaces fibrés en sphères et carrés de Steenrod. Annales scientifiques de l'École normale supérieure 69, 109–182.](https://doi.org/10.24033/asens.998)
 
+### Treating signature and L-genus as genera reduces Hirzebruch's theorem to projective spaces
+
+**Remember:** Two ring maps that agree on generators agree everywhere.
+
+*True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 55N22, 58J20. arXiv math.AT, math.GT. Level 3: graduate.
+
+**Definition.** A genus is a ring homomorphism from the oriented cobordism ring Ω<sup>SO</sup> to a ring. The L-genus is the genus with characteristic power series x/tanh x, so its value on M⁴ⁿ is ⟨Lₙ(p₁, …, pₙ), \[M\]⟩ in the Pontryagin classes.
+
+**Problem.** For a closed oriented smooth 4n-manifold M, the signature of its intersection form on H²ⁿ(M; ℚ) equals the L-genus ⟨Lₙ(p₁(M), …, pₙ(M)), \[M\]⟩. This is Hirzebruch's signature theorem.
+
+**How the definition helps.** Signature and L-genus are both ring homomorphisms Ω<sup>SO</sup> ⊗ ℚ → ℚ, so they agree once they agree on generators. On ℂP²ⁱ both equal 1, because x²ⁱ has coefficient 1 in (x/tanh x)²ⁱ⁺¹ (our own). The work moves into Thom's theorem that Ω<sup>SO</sup> ⊗ ℚ is the polynomial ring on the classes of ℂP²ⁱ. It also moves into showing that the signature is a cobordism invariant and multiplicative.
+
+**Wikipedia:** [Hirzebruch signature theorem](https://en.wikipedia.org/wiki/Hirzebruch_signature_theorem). It says: “it is enough to verify that σ(ℙ²ⁱ) = 1 = ⟨Lᵢ(p₁(ℙ²ⁱ), …, pₙ(ℙ²ⁱ)), \[ℙ²ⁱ\]⟩ for all i.”
+
+**Sources:**
+
+- [Friedrich Hirzebruch, Topological Methods in Algebraic Geometry, Classics in Mathematics, Springer (1995 reprint of the 3rd edition, first German edition 1956)](https://en.wikipedia.org/wiki/Hirzebruch_signature_theorem)
+
+### Wu classes make integral lifts characteristic, giving intersection forms quadratic refinements
+
+**Remember:** The Wu class is the cup square in disguise.
+
+*True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 55S10, 11E39. arXiv math.AT, math.GT. Level 3: graduate.
+
+**Definition.** On a closed oriented manifold M of dimension 4k, the Wu class ν₂ₖ is the mod 2 class with Sq²ᵏ(x) = ν₂ₖ ∪ x for every x in H²ᵏ(M;ℤ/2). A characteristic element of a symmetric integer form is an element λ with ⟨x,x⟩ ≡ ⟨x,λ⟩ mod 2 for every x.
+
+**Problem.** Let λ ∈ H²ᵏ(M;ℤ) reduce mod 2 to ν₂ₖ. Then q(x) = ½(∫ x∪x + ∫ x∪λ) is an integer for every x, and q(x + y) − q(x) − q(y) = ∫ x∪y.
+
+**How the definition helps.** Sq²ᵏ on degree 2k is the cup square, so the Wu definition gives x∪x ≡ x∪λ mod 2 at once. So the factor ½ is legal, and the refinement identity is two lines of algebra. The work moves into choosing an integral lift of ν₂ₖ, an integral Wu structure, which Hopkins and Singer refine to differential cohomology.
+
+**nLab:** [Wu class](https://ncatlab.org/nlab/show/Wu+class), [characteristic element of a bilinear form](https://ncatlab.org/nlab/show/characteristic+element+of+a+bilinear+form), [Quadratic Functions in Geometry, Topology, and M-Theory](https://ncatlab.org/nlab/show/Quadratic+Functions+in+Geometry%2C+Topology%2C+and+M-Theory). It says: “In other words this says that the lifts of Wu classes to integral cohomology (integral Wu structures) are characteristic elements of the intersection product on integral cohomology, inducing quadratic refinements.”
+
+**Sources:**
+
+- [Michael J. Hopkins and Isadore M. Singer, Quadratic functions in geometry, topology, and M-theory, J. Differential Geom. 70 (2005) 329–452](https://doi.org/10.4310/jdg/1143642908)
+
 ### Wu classes make tangent Stiefel–Whitney classes homotopy invariant
 
 **Remember:** Wu classes represent Steenrod squares under cup product.
@@ -2729,6 +2785,25 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### A one-dimensional sphere space makes field theory invariants multiplicative under connected sum
+
+**Remember:** Through a one-dimensional sphere space, a connected sum factors like scalars.
+
+*True by definition. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 57K31. arXiv math.GT, hep-th. Level 3: graduate.
+
+**Definition.** An n-dimensional topological field theory gives a number Z(M) for each closed n-manifold and a vector space Z(Sⁿ⁻¹) for the sphere. Gluing bordisms along a common boundary becomes composition, or pairing, of the values.
+
+**Problem.** Suppose that Z(Sⁿ⁻¹) is one-dimensional. Then every pair of closed connected oriented n-manifolds M and N satisfies Z(M \# N) · Z(Sⁿ) = Z(M) · Z(N).
+
+**How the definition helps.** Cut each of M, N and Sⁿ along a small sphere, so each manifold in the identity glues two pieces along Sⁿ⁻¹ (our own explanation). Each invariant is then a pairing of two vectors in Z(Sⁿ⁻¹) and its dual. In a one-dimensional space each pairing is a product of coordinates, so both sides are the same product of four numbers (our own). Witten used this for 3-manifold invariants, where Z(S²) is one-dimensional.
+
+**Wikipedia:** [Topological quantum field theory](https://en.wikipedia.org/wiki/Topological_quantum_field_theory). It says: “Z is multiplicative.”
+
+**Sources:**
+
+- [E. Witten, Quantum field theory and the Jones polynomial, Communications in Mathematical Physics 121 (1989), 351–399](https://doi.org/10.1007/BF01217730)
+- [M. Atiyah, Topological quantum field theory, Publications Mathématiques de l'IHÉS 68 (1988), 175–186](https://doi.org/10.1007/BF02698547)
+
 ### Defining field theories as functors makes mapping torus values traces
 
 **Remember:** Closing a cylinder takes the trace of its map.
@@ -2765,6 +2840,25 @@
 
 - [Jacob Lurie, On the Classification of Topological Field Theories, Current Developments in Mathematics 2008 (2009) 129–280, arXiv:0905.0465](https://arxiv.org/abs/0905.0465)
 
+### Finite gauge theory computes Mednykh's count of surface group homomorphisms
+
+**Remember:** Count bundles directly, or glue pants with characters, and compare.
+
+*True by definition. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 20C15, 81T45. arXiv math.GT, math.RT. Level 3: graduate.
+
+**Definition.** For a finite group G, the untwisted Dijkgraaf–Witten theory gives a closed surface the groupoid cardinality of its G-bundles. This is the sum of 1/\|Aut P\| over isomorphism classes of bundles P. Its circle algebra is the center of the group algebra ℂ\[G\], with trace ε(g) = 1/\|G\| if g = 1 and 0 otherwise.
+
+**Problem.** Let Σ<sub>g</sub> be the closed orientable surface of genus g. Then \|Hom(π₁(Σ<sub>g</sub>), G)\| = \|G\| · Σ\_χ (\|G\| / dim χ)<sup>(2g−2)</sup>, summed over irreducible complex characters χ (Mednykh's formula).
+
+**How the definition helps.** By the definition as a bundle count, Z(Σ<sub>g</sub>) = \|Hom(π₁Σ<sub>g</sub>, G)\| / \|G\| (our own explanation). By gluing pants, Z(Σ<sub>g</sub>) = Σ θ\_χ<sup>(1−g)</sup>, where the central idempotents e\_χ have trace θ\_χ = (dim χ / \|G\|)² (our own computation). The usual proof instead counts solutions of a product of commutators with Frobenius's character formula. Here the work went into the theorem of Dijkgraaf–Witten and Freed–Quinn that bundle counting glues.
+
+**nLab:** [Dijkgraaf-Witten theory](https://ncatlab.org/nlab/show/Dijkgraaf-Witten+theory). It says: “The propagator on Σ of dimension n is given by the path integral computed with measure the groupoid cardinality of BG and integral kernel given by the action functional”
+
+**Sources:**
+
+- [R. Dijkgraaf and E. Witten, Topological gauge theories and group cohomology, Communications in Mathematical Physics 129 (1990), 393–429](https://doi.org/10.1007/BF02096988)
+- [D. S. Freed and F. Quinn, Chern–Simons theory with finite gauge group, Communications in Mathematical Physics 156 (1993), 435–472](https://doi.org/10.1007/BF02096860)
+
 ### Functorial field theories have finite-dimensional state spaces through bordism duality
 
 **Remember:** Bent cylinders make a dual, and duals in vector spaces are finite.
@@ -2782,6 +2876,115 @@
 **Sources:**
 
 - [Michael Atiyah, Topological quantum field theory (1988)](https://doi.org/10.1007/BF02698547)
+
+### Hermitian field theories give each double the squared norm of its half
+
+**Remember:** Gluing a piece to its mirror pairs a vector with itself.
+
+*True by definition.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 81T45. arXiv math-ph, math.GT. Level 3: graduate.
+
+**Definition.** Atiyah’s Hermitian axiom asks that reversing orientation conjugates the theory: Z(M\*) is the complex conjugate of Z(M), where Z(∂M) carries a Hermitian form. The double of a manifold M with boundary Σ is the closed manifold M ∪\_Σ M\*.
+
+**Problem.** In a Hermitian theory, Z(M ∪\_Σ M\*) = ⟨Z(M), Z(M)⟩. So the partition function of every double is real, and it is nonnegative when the form on Z(Σ) is positive definite, as reflection positivity requires.
+
+**How the definition helps.** Gluing pairs the vector Z(M) in Z(Σ) with the covector Z(M\*), and the Hermitian axiom makes that covector the Hermitian dual of Z(M) (our own). The work moves into positivity itself. Freed and Hopkins impose it as reflection positivity and use it to classify invertible theories (our own summary).
+
+**Wikipedia:** [Topological quantum field theory](https://en.wikipedia.org/wiki/Topological_quantum_field_theory). It says: “For a manifold M with boundary Σ we can always form the double”
+
+**Sources:**
+
+- [Michael Atiyah, Topological quantum field theory, Publications Mathématiques de l’IHÉS 68 (1988) 175–186](https://doi.org/10.1007/BF02698547)
+- [Daniel S. Freed and Michael J. Hopkins, Reflection positivity and invertible topological phases, Geometry &amp; Topology 25 (2021) 1165–1330](https://doi.org/10.2140/gt.2021.25.1165)
+
+### Invertible field theories have line state spaces and nonzero partition functions
+
+**Remember:** Only lines have inverses under tensor product.
+
+*True by definition.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 18M05. arXiv math.AT, math-ph. Level 3: graduate.
+
+**Definition.** A field theory Z with values in vector spaces is invertible if some theory Z′ has Z ⊗ Z′ isomorphic to the trivial theory. The trivial theory assigns ℂ to every closed (n−1)-manifold and the identity to every bordism.
+
+**Problem.** An invertible theory assigns a line to every closed (n−1)-manifold and a nonzero number to every closed n-manifold. It sends every bordism to an isomorphism of lines.
+
+**How the definition helps.** Z(Y) ⊗ Z′(Y) ≅ ℂ forces dim Z(Y) · dim Z′(Y) = 1 (our own). Likewise Z(M)Z′(M) = 1 for closed M, and a linear map between lines whose tensor product with another map is invertible is itself nonzero, hence invertible (our own). The work moves into the stable homotopy theory of the resulting targets, the Picard groupoids.
+
+**nLab:** [invertible field theory](https://ncatlab.org/nlab/show/invertible+field+theory). It says: “An invertible (extended) functorial field theory is one which is an invertible object under the tensor product on TQFTs”
+
+**Sources:**
+
+- [Daniel S. Freed and Gregory W. Moore, Setting the quantum integrand of M-theory, Communications in Mathematical Physics 263 (2006) 89–132](https://doi.org/10.1007/s00220-005-1482-7)
+
+### Isotopy-invariant bordisms make state spaces mapping class group representations
+
+**Remember:** Isotopic diffeomorphisms give the same cylinder, so only mapping classes act.
+
+*True by definition.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 57K20, 81T45. arXiv math.GT, math-ph. Level 3: graduate.
+
+**Definition.** A topological field theory Z is a symmetric monoidal functor from bordisms to vector spaces. Bordisms are taken up to diffeomorphism fixing the boundary, so a diffeomorphism f of a closed manifold Σ gives the mapping cylinder of f, a bordism from Σ to Σ.
+
+**Problem.** For every closed oriented manifold Σ, the state space Z(Σ) is a linear representation of the mapping class group of Σ. This group consists of orientation-preserving diffeomorphisms of Σ up to isotopy.
+
+**How the definition helps.** The action is Z applied to mapping cylinders. The cylinder of a composite is the composite of the cylinders, so functoriality gives a homomorphism (our own explanation). The work is one lemma about manifolds: an isotopy from f to g gives a diffeomorphism between their mapping cylinders that fixes the boundary (our own). So the action of a diffeomorphism depends only on its isotopy class.
+
+**Wikipedia:** [Topological quantum field theory](https://en.wikipedia.org/wiki/Topological_quantum_field_theory). It says: “Z is functorial with respect to orientation preserving diffeomorphisms of Σ and M”
+
+**Sources:**
+
+- [M. Atiyah, Topological quantum field theory, Publications Mathématiques de l'IHÉS 68 (1988), 175–186](https://doi.org/10.1007/BF02698547)
+
+### Orientation-reversing symmetries make Hermitian partition functions real
+
+**Remember:** A manifold that equals its mirror has a real partition function.
+
+*True by definition.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 81T45. arXiv math-ph, math.GT. Level 3: graduate.
+
+**Definition.** In Atiyah’s axioms, Z is natural under orientation-preserving diffeomorphisms. The Hermitian axiom says that Z(M\*), for M with the opposite orientation, is the complex conjugate of Z(M).
+
+**Problem.** If a closed manifold M has an orientation-reversing diffeomorphism that preserves any extra structure, then Z(M) is a real number. For an invertible theory whose values have modulus one, Z(M) = ±1.
+
+**How the definition helps.** An orientation-reversing diffeomorphism of M is an orientation-preserving diffeomorphism M → M\*, so Z(M) = Z(M\*), the conjugate of Z(M) (our own). A real number of modulus one is ±1. The work lies in checking that the diffeomorphism preserves the extra structure, such as a spin structure or a background field (our own).
+
+**Wikipedia:** [Topological quantum field theory](https://en.wikipedia.org/wiki/Topological_quantum_field_theory). It says: “Z is functorial with respect to orientation preserving diffeomorphisms of Σ and M”
+
+**Sources:**
+
+- [Michael Atiyah, Topological quantum field theory, Publications Mathématiques de l’IHÉS 68 (1988) 175–186](https://doi.org/10.1007/BF02698547)
+
+### Pairing with the fundamental class makes the Dijkgraaf–Witten action a bordism invariant
+
+**Remember:** A boundary has zero fundamental class in its filling.
+
+*True by definition.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 20J06, 55N22. arXiv math.GT, math-ph. Level 3: graduate.
+
+**Definition.** Fix a finite group G and a class ω in Hⁿ(BG; ℝ/ℤ). The classical Dijkgraaf–Witten action of a closed oriented n-manifold M with a principal G-bundle P is S(M, P) = ⟨f\*ω, \[M\]⟩. Here f: M → BG classifies P, and \[M\] is the fundamental class.
+
+**Problem.** S depends only on the bordism class of (M, P) in Ωₙˢᴼ(BG), and it is additive under disjoint union. So S is a homomorphism Ωₙˢᴼ(BG) → ℝ/ℤ, an invertible topological theory on closed manifolds.
+
+**How the definition helps.** Pairing with the fundamental class needs no triangulation, and a boundary has zero fundamental class in its filling (our own). If (M, P) bounds (W, Q), the inclusion i: M → W sends \[M\] to zero in Hₙ(W), so ⟨f\*ω, \[M\]⟩ = ⟨g\*ω, i\_\*\[M\]⟩ = 0, with g classifying Q (our own). A definition as a sum of cocycle values over simplices would also need a check that it does not depend on the triangulation (our own). The work moves into extending S to manifolds with boundary, with values in lines (our own).
+
+**nLab:** [Dijkgraaf-Witten theory](https://ncatlab.org/nlab/show/Dijkgraaf-Witten+theory). It says: “that sends a field φ to the evaluation of α(φ) on the fundamental class of Σ”
+
+**Sources:**
+
+- [Robbert Dijkgraaf and Edward Witten, Topological gauge theories and group cohomology, Communications in Mathematical Physics 129 (1990) 393–429](https://doi.org/10.1007/BF02096988)
+
+### Pants decompositions make genus-g values of semisimple 2D theories power sums
+
+**Remember:** Each handle multiplies by ω, so a genus-g surface gives ε(ωᵍ).
+
+*True by definition.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 16L60, 81T45. arXiv math.QA, math.GT. Level 3: graduate.
+
+**Definition.** A 2D topological field theory gives a commutative Frobenius algebra A = Z(S¹). Its product m comes from the pair of pants, its unit from the cup, its coproduct Δ from the reversed pants and its trace ε from the cap. The handle element is ω = m(Δ(1)), the value of a torus with one boundary circle.
+
+**Problem.** For a closed surface Σ<sub>g</sub> of genus g, Z(Σ<sub>g</sub>) = ε(ωᵍ). If A is semisimple with primitive idempotents e₁, …, e<sub>r</sub> and θᵢ = ε(eᵢ), then Z(Σ<sub>g</sub>) = θ₁<sup>(1−g)</sup> + … + θ<sub>r</sub><sup>(1−g)</sup>.
+
+**How the definition helps.** Σ<sub>g</sub> is a cup, then g handles, then a cap, and each handle multiplies by ω, so functoriality gives ε(ωᵍ) at once (our own). For a semisimple algebra, Δ(1) = Σ eᵢ ⊗ eᵢ/θᵢ, so ω = Σ eᵢ/θᵢ and ε(ωᵍ) = Σ θᵢ<sup>(1−g)</sup> (our own). The work went into Abrams's theorem that every commutative Frobenius algebra gives such a theory.
+
+**Wikipedia:** [Frobenius algebra](https://en.wikipedia.org/wiki/Frobenius_algebra). It says: “A commutative Frobenius algebra determines uniquely (up to isomorphism) a (1+1)-dimensional TQFT.”
+
+**Sources:**
+
+- [L. Abrams, Two-dimensional topological quantum field theories and Frobenius algebras, Journal of Knot Theory and Its Ramifications 5 (1996), 569–587](https://doi.org/10.1142/S0218216596000333)
 
 ### Quadratic refinements make spin signs multiply
 
@@ -2801,6 +3004,24 @@
 
 - [Johnson, Spin Structures and Quadratic forms on Surfaces](https://math.mit.edu/~hrm/palestine/johnson-spin-structures.pdf)
 - [Runkel and Szegedy, Topological field theory on r-spin surfaces and the Arf-invariant](https://research-explorer.ista.ac.at/record/10176)
+
+### Special Frobenius algebras give two-dimensional theories blind to genus
+
+**Remember:** If a handle acts as the identity, genus cannot be seen.
+
+*True by definition.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 16L60. arXiv math.QA, math.GT. Level 3: graduate.
+
+**Definition.** A commutative Frobenius algebra A is special if its product undoes its coproduct, m ∘ Δ = id. In the matching 2D theory, m ∘ Δ is the value of a cylinder with one handle added.
+
+**Problem.** For a special commutative Frobenius algebra, the 2D theory gives every closed connected surface the same value ε(1), whatever its genus. More generally, a connected surface depends only on its numbers of incoming and outgoing circles.
+
+**How the definition helps.** Specialness says that each handle acts as the identity, so it can be removed (our own explanation). By the normal form for 2D bordisms (Abrams; Kock), every connected surface is pants, then handles, then pants, with caps and cups. Removing the handles leaves a surface of genus zero. The work lies in that normal form theorem.
+
+**nLab:** [Frobenius algebra](https://ncatlab.org/nlab/show/Frobenius+algebra). It says: “A special commutative Frobenius algebra gives a 2d TQFT that is insensitive to the genus of a 2-manifold”
+
+**Sources:**
+
+- [L. Abrams, Two-dimensional topological quantum field theories and Frobenius algebras, Journal of Knot Theory and Its Ramifications 5 (1996), 569–587](https://doi.org/10.1142/S0218216596000333)
 
 ### Sphere lines make connected sums multiply
 
@@ -3279,6 +3500,25 @@
 
 - [Reshetikhin and Turaev, Invariants of 3-manifolds via link polynomials and quantum groups](https://link.springer.com/article/10.1007/BF01239527)
 
+### Reduction on a circle gives the Verlinde formula from the fusion algebra
+
+**Remember:** The dimension of a state space is its value times a circle.
+
+*True by definition. Confidence: medium.* MSC 57K16 (Finite-type and quantum invariants, topological quantum field theories (TQFT)), 18M20, 81T45. arXiv math.QA, hep-th. Level 4: research.
+
+**Definition.** Let Z be the 3D Reshetikhin–Turaev theory of a modular tensor category with simple objects 0, 1, …, r, where 0 is the unit. Set W(Σ) = Z(Σ × S¹). Then W is a 2D theory whose circle algebra Z(T²) is the Verlinde algebra, the complexified fusion ring.
+
+**Problem.** The state space of the genus-g surface has dimension dim Z(Σ<sub>g</sub>) = Σᵢ S₀ᵢ<sup>(2−2g)</sup>, summed over the simple objects i.
+
+**How the definition helps.** The value of Σ × S¹ is the trace of the identity on Z(Σ), so dim Z(Σ<sub>g</sub>) = Z(Σ<sub>g</sub> × S¹) (our own explanation). So the dimension is the genus-g value of the 2D theory W, and the genus formula for semisimple Frobenius algebras applies (our own). The work moved into the Verlinde formula itself: the S-matrix diagonalizes fusion, so the idempotents have traces S₀ᵢ² (our own).
+
+**nLab:** [Verlinde formula](https://ncatlab.org/nlab/show/Verlinde+formula). It says: “Generally, a Verlinde formula gives the dimension of a space of states of Chern-Simons theory for a given gauge group G.”
+
+**Sources:**
+
+- [N. Reshetikhin and V. G. Turaev, Invariants of 3-manifolds via link polynomials and quantum groups, Inventiones Mathematicae 103 (1991), 547–597](https://doi.org/10.1007/BF01239527)
+- [E. Verlinde, Fusion rules and modular transformations in 2D conformal field theory, Nuclear Physics B 300 (1988), 360–376](https://doi.org/10.1016/0550-3213(88)90603-7)
+
 ### Vassiliev’s crossing difference makes top values depend on chord diagrams
 
 **Remember:** With all double points used up, crossing changes cost nothing.
@@ -3357,6 +3597,63 @@
 - [M. Song, Homology cobordism group of homology cylinders and invariants related to lower central series, arXiv:2012.13165 (2020)](https://arxiv.org/abs/2012.13165)
 - [Garoufalidis, Levine, Tree-level invariants of three-manifolds, Massey products and the Johnson homomorphism, Proc. Sympos. Pure Math. 73 (2005)](https://doi.org/10.1090/pspum/073/2131016)
 
+### At A = −1, skein relations become SL₂ trace identities
+
+**Remember:** At A = −1, each crossing obeys the rule for traces of SL₂ matrices.
+
+*True by definition. Confidence: medium.* MSC 57K31 (Invariants of 3-manifolds (including skein modules, character varieties)), 57K16, 14D20. arXiv math.GT, math.QA. Level 4: research.
+
+**Definition.** The Kauffman bracket skein algebra of a surface Σ is spanned by framed links in Σ × \[0, 1\]. It uses the relation L = A L₀ + A⁻¹ L∞ at a crossing and the rule that a trivial circle equals −A² − A⁻². Multiplication stacks one link above the other.
+
+**Problem.** At A = −1, the rule γ ↦ (ρ ↦ −tr ρ(γ)) is a map of algebras to functions on the SL₂(ℂ) character variety of π₁(Σ). Bullock showed that it is onto with nilpotent kernel, and Przytycki and Sikora showed that the kernel is zero.
+
+**How the definition helps.** At A = −1 the skein relation reads L = −L₀ − L∞, and a trivial circle equals −2. After the sign change to −tr, this matches tr(a) tr(b) = tr(ab) + tr(ab⁻¹) for curves meeting once, and tr(I) = 2 (our own computation). So the map respects every relation. The work moves into showing that the map is onto and into computing its kernel.
+
+**Wikipedia:** [Character variety](https://en.wikipedia.org/wiki/Character_variety). It says: “The skein module is roughly a deformation (or quantization) of the character variety.”
+
+**Sources:**
+
+- [D. Bullock, Rings of SL₂(ℂ)-characters and the Kauffman bracket skein module, Commentarii Mathematici Helvetici 72 (1997), 521–542](https://doi.org/10.1007/s000140050032)
+- [J. H. Przytycki and A. S. Sikora, On skein algebras and SL₂(ℂ)-character varieties, Topology 39 (2000), 115–148](https://doi.org/10.1016/S0040-9383(98)00062-7)
+
+### Evaluating pulled-back cocycles on the fundamental class makes Dijkgraaf–Witten triangulation-free
+
+**Remember:** Pull ω back along each bundle, evaluate on M, then average.
+
+*True by definition.* MSC 57K31 (Invariants of 3-manifolds (including skein modules, character varieties)), 20J06, 81T45. arXiv math.GT, hep-th. Level 4: research.
+
+**Definition.** Fix a finite group G and a class ω ∈ H³(BG; U(1)). For a closed, connected, oriented 3-manifold M, set Z(M) = (1/\|G\|) Σ\_φ ⟨φ\*ω, \[M\]⟩. The sum runs over homomorphisms φ: π₁(M) → G, each read as a map M → BG, and \[M\] is the fundamental class.
+
+**Problem.** The Dijkgraaf–Witten value of a closed oriented 3-manifold is a topological invariant. It depends on the cocycle only through its cohomology class, and reversing the orientation of M replaces it by its complex conjugate.
+
+**How the definition helps.** Each term pairs a cohomology class with a homology class, so no triangulation and no choice of cocycle enters (our own). Reversing orientation replaces \[M\] by −\[M\], which inverts each phase in U(1) (our own). The work moves into showing that the original sum of Dijkgraaf and Witten, over group labels on the edges of a triangulation, equals this formula. It also moves into the gluing laws proved by Freed and Quinn.
+
+**nLab:** [Dijkgraaf-Witten theory](https://ncatlab.org/nlab/show/Dijkgraaf-Witten+theory). It says: “that sends a field φ to the evaluation of α(φ) on the fundamental class of Σ”
+
+**Sources:**
+
+- [R. Dijkgraaf and E. Witten, Topological gauge theories and group cohomology, Communications in Mathematical Physics 129 (1990), 393–429](https://doi.org/10.1007/BF02096988)
+- [D. S. Freed and F. Quinn, Chern–Simons theory with finite gauge group, Communications in Mathematical Physics 156 (1993), 435–472](https://doi.org/10.1007/BF02096860)
+
+### Factoring a modular centre makes Turaev–Viro equal RT(M) times RT(−M)
+
+**Remember:** The centre is 𝒞 times its mirror, so Turaev–Viro is RT times mirror RT.
+
+*True by definition. Confidence: medium.* MSC 57K31 (Invariants of 3-manifolds (including skein modules, character varieties)), 18M20. arXiv math.GT, math.QA. Level 4: research.
+
+**Definition.** For a modular category 𝒞, the Drinfeld centre is equivalent to the product 𝒞 ⊠ 𝒞̄, where 𝒞̄ is 𝒞 with the reversed braiding. Take the Turaev–Viro invariant of 𝒞 to be the Reshetikhin–Turaev invariant of this centre.
+
+**Problem.** For a modular category 𝒞 and a closed oriented 3-manifold M, with Turaev's normalization, TV\_𝒞(M) = RT\_𝒞(M) · RT\_𝒞(−M). For a unitary 𝒞 this is \|RT\_𝒞(M)\|², so the Turaev–Viro invariant is real, nonnegative and blind to orientation.
+
+**How the definition helps.** The Reshetikhin–Turaev invariant of a product of two modular categories is the product of their invariants. Reversing the braiding gives the invariant of the oppositely oriented manifold −M (our own). So the identity follows from 𝒵(𝒞) ≃ 𝒞 ⊠ 𝒞̄. The work moves into Müger's factorization of the centre and into the theorem that Turaev–Viro equals Reshetikhin–Turaev of the centre.
+
+**nLab:** [Turaev-Viro model](https://ncatlab.org/nlab/show/Turaev-Viro+model). It says: “If 𝒞 is moreover a modular tensor category then there exists also the Reshetikhin-Turaev construction 3d TQFT. In this case the Turaev-Viro model is something like the "norm square" of the Reshetikhin-Turaev construction on 𝒞.”
+
+**Sources:**
+
+- [V. Turaev and A. Virelizier, Monoidal Categories and Topological Field Theory, Progress in Mathematics 322, Birkhäuser (2017)](https://doi.org/10.1007/978-3-319-49834-8)
+- [M. Müger, From subfactors to categories and topology II. The quantum double of tensor categories and subfactors, Journal of Pure and Applied Algebra 180 (2003), 159–219](https://doi.org/10.1016/S0022-4049(02)00248-7)
+
 ### Flattened Rogers values give complex volume
 
 **Remember:** Fix every logarithm's branch, then add Rogers values for complex volume.
@@ -3374,6 +3671,44 @@
 **Sources:**
 
 - [Walter D. Neumann, Extended Bloch group and the Cheeger–Chern–Simons class (2004)](https://msp.org/gt/2004/8-1/gt-v8-n1-p10-p.pdf)
+
+### For G-graded vector spaces the Turaev–Viro state sum counts flat G-labellings
+
+**Remember:** The fusion rule gh = k makes every allowed labelling a flat connection.
+
+*True by definition.* MSC 57K31 (Invariants of 3-manifolds (including skein modules, character varieties)), 18M20, 81T45. arXiv math.GT, math.QA. Level 4: research.
+
+**Definition.** The Turaev–Viro invariant of a triangulated closed 3-manifold labels the edges by simple objects of a spherical fusion category. It sums products of tetrahedron weights (6j symbols) and quantum dimensions, divided by the global dimension D² for each vertex. In Vec<sub>G</sub><sup>ω</sup> the simple objects are the elements of G, each of dimension one, with δ<sub>g</sub> ⊗ δ<sub>h</sub> = δ<sub>gh</sub>.
+
+**Problem.** For the category Vec<sub>G</sub><sup>ω</sup>, the Turaev–Viro invariant of a closed oriented 3-manifold equals its Dijkgraaf–Witten invariant with twist ω. With trivial twist and M connected, it is \|Hom(π₁(M), G)\| / \|G\|.
+
+**How the definition helps.** A labelling counts only when each triangle has labels g, h and gh. So the allowed labellings are flat G-labellings, that is, simplicial maps to BG (our own). All dimensions are one, D² = \|G\|, and each tetrahedron weight is ω or its inverse on three edge labels (our own). Dividing by \|G\| per vertex removes the gauge changes at vertices, which leaves the Dijkgraaf–Witten state sum.
+
+**nLab:** [Turaev-Viro model](https://ncatlab.org/nlab/show/Turaev-Viro+model). It says: “For G a finite group and 𝒞 = Vect<sub>G</sub> the category of G-graded vector spaces the Turaev-Viro model describes the G-Dijkgraaf-Witten theory, also the Levin-Wen model.”
+
+**Sources:**
+
+- [V. G. Turaev and O. Y. Viro, State sum invariants of 3-manifolds and quantum 6j-symbols, Topology 31 (1992), 865–902](https://doi.org/10.1016/0040-9383(92)90015-A)
+- [J. W. Barrett and B. W. Westbury, Invariants of piecewise-linear 3-manifolds, Transactions of the American Mathematical Society 348 (1996), 3997–4022](https://doi.org/10.1090/S0002-9947-96-01660-1)
+
+### Through the Drinfeld centre, Vec<sub>G</sub> and Rep G share Turaev–Viro invariants
+
+**Remember:** Turaev–Viro sees only the centre, and Morita-equivalent categories share centres.
+
+*True by definition.* MSC 57K31 (Invariants of 3-manifolds (including skein modules, character varieties)), 18M20. arXiv math.QA, math.GT. Level 4: research.
+
+**Definition.** Take the Turaev–Viro theory of a spherical fusion category 𝒞 to be the Reshetikhin–Turaev theory of its Drinfeld centre 𝒵(𝒞). An object of 𝒵(𝒞) is an object of 𝒞 with a natural way to pass every other object through it. Müger's theorem says that 𝒵(𝒞) is modular.
+
+**Problem.** Spherical fusion categories with equivalent Drinfeld centres give the same Turaev–Viro invariants of closed 3-manifolds. In particular, G-graded vector spaces and representations of a finite group G give the same invariants.
+
+**How the definition helps.** In this description the invariant depends on 𝒞 only through 𝒵(𝒞), so equivalent centres give equal invariants (our own). The work moves into the theorem of Turaev and Virelizier that the state sum of 𝒞 equals the surgery invariant of 𝒵(𝒞). It also moves into the equivalence 𝒵(Vec<sub>G</sub>) ≃ 𝒵(Rep G), which is the Morita equivalence of the two categories.
+
+**Wikipedia:** [Müger's theorem](https://en.wikipedia.org/wiki/M%C3%BCger%27s_theorem), [Modular tensor category](https://en.wikipedia.org/wiki/Modular_tensor_category). It says: “the Turaev–Viro model with input spherical fusion category 𝒞 is equivalent to the Reshetikhin-Turaev model with input modular tensor category 𝒵(𝒞).”
+
+**Sources:**
+
+- [V. Turaev and A. Virelizier, Monoidal Categories and Topological Field Theory, Progress in Mathematics 322, Birkhäuser (2017)](https://doi.org/10.1007/978-3-319-49834-8)
+- [M. Müger, From subfactors to categories and topology II. The quantum double of tensor categories and subfactors, Journal of Pure and Applied Algebra 180 (2003), 159–219](https://doi.org/10.1016/S0022-4049(02)00248-7)
 
 ### Transfer removes spurious two-torsion
 
@@ -3410,6 +3745,25 @@
 **Sources:**
 
 - [S. Friedl, S. Vidussi, Twisted Alexander polynomials detect fibered 3-manifolds, Ann. of Math. (2) 173 (2011) 1587-1643, arXiv:0805.1234](https://arxiv.org/abs/0805.1234)
+
+### Weighting labels by quantum dimension lets the Kirby colour absorb handle slides
+
+**Remember:** ω times X equals dim X times ω, so a slide costs nothing.
+
+*True by definition. Confidence: medium.* MSC 57K31 (Invariants of 3-manifolds (including skein modules, character varieties)), 18M15. arXiv math.GT, math.QA. Level 4: research.
+
+**Definition.** In a ribbon fusion category with simple objects Vᵢ of quantum dimension dᵢ, the Kirby colour is ω = Σᵢ dᵢ Vᵢ. The surgery formula colours every component of a framed link by ω and evaluates the link as a number.
+
+**Problem.** The ω-coloured evaluation of a framed link does not change under a handle slide, the Kirby move that slides one component over another. With a correction for the other Kirby move, this gives an invariant of closed 3-manifolds.
+
+**How the definition helps.** In the Grothendieck ring, ω · \[X\] = d(X) ω for every object X (our own computation). The reason is that Σᵢ dᵢ Nᵢⱼᵏ = dⱼ dₖ for the fusion multiplicities Nᵢⱼᵏ. So an ω-coloured loop absorbs any strand fused into it, which is the algebraic content of a slide. The work moves into the graphical sliding lemma, which uses semisimplicity to split two parallel strands.
+
+**Wikipedia:** [Reshetikhin–Turaev invariant](https://en.wikipedia.org/wiki/Reshetikhin%E2%80%93Turaev_invariant), [Kirby calculus](https://en.wikipedia.org/wiki/Kirby_calculus). It says: “the third bracket ensures that RT<sub>r</sub>(M<sub>L</sub>) is invariant under handle sliding (second Kirby move).”
+
+**Sources:**
+
+- [N. Reshetikhin and V. G. Turaev, Invariants of 3-manifolds via link polynomials and quantum groups, Inventiones Mathematicae 103 (1991), 547–597](https://doi.org/10.1007/BF01239527)
+- [R. Kirby, A calculus for framed links in S³, Inventiones Mathematicae 45 (1978), 35–56](https://doi.org/10.1007/BF01406222)
 
 ### Antisymmetric classes forget orientation
 
@@ -4082,6 +4436,62 @@
 - [P. Lambert-Cole, Constructions of symplectic forms on 4-manifolds, arXiv:2403.05512 (2024)](https://arxiv.org/abs/2403.05512)
 - [D. Gay, R. Kirby, Trisecting 4-manifolds, Geom. Topol. 20 (2016) 3097-3132](https://doi.org/10.2140/gt.2016.20.3097)
 
+### A pointwise spinor bound makes Seiberg–Witten moduli spaces compact without bubbling
+
+**Remember:** The spinor bound caps the curvature, so nothing can bubble off.
+
+*Rules out counterexamples.* MSC 57K41 (Invariants of 4-manifolds (including Donaldson and Seiberg-Witten invariants)), 58D27. arXiv math.GT, math.DG. Level 4: research.
+
+**Definition.** The Seiberg–Witten equations couple a U(1) connection A on the determinant line of a spinᶜ structure to a section φ of the positive spinor bundle. They say that the Dirac operator kills φ and that the self-dual part of the curvature, F⁺, equals a fixed quadratic expression σ(φ) in φ. The gauge group is the abelian group of maps M → U(1).
+
+**Problem.** On a closed oriented Riemannian four-manifold, the space of solutions of the Seiberg–Witten equations modulo gauge is compact.
+
+**How the definition helps.** The quadratic term σ(φ) is chosen so that the Weitzenböck formula gives, for solutions, ½Δ\|φ\|² + \|∇φ\|² + ¼s\|φ\|² + ¼\|φ\|⁴ = 0, where s is the scalar curvature (one standard normalization). At a maximum of \|φ\|² this gives \|φ\|² ≤ max(−s, 0), so \|F⁺\| is bounded too (our own for the second bound). After a gauge fixing, elliptic regularity turns these bounds into bounds in every Sobolev norm. For the anti-self-dual equations of Donaldson theory no such bound exists, and Uhlenbeck's compactification must add ideal points.
+
+**nLab:** [Seiberg-Witten moduli space](https://ncatlab.org/nlab/show/Seiberg-Witten+moduli+space). It says: “A very useful property of the Seiberg-Witten moduli space is that it is always compact, which is an improvement over the previously used Yang-Mills moduli space”
+
+**Wikipedia:** [Seiberg–Witten invariants](https://en.wikipedia.org/wiki/Seiberg%E2%80%93Witten_invariants). It says: “the Seiberg–Witten moduli space of solutions of the Seiberg–Witten equations up to gauge tends to be compact, so one avoids the hard problems involved in compactifying the Yang–Mills moduli space”
+
+**Sources:**
+
+- [E. Witten, Monopoles and four-manifolds, Mathematical Research Letters 1 (1994) 769–796](https://doi.org/10.4310/MRL.1994.v1.n6.a13)
+
+### Contractible configurations make the irreducible Seiberg–Witten orbit space a ℂP<sup>∞</sup>
+
+**Remember:** Divide a contractible space by a circle and you get ℂP<sup>∞</sup>.
+
+*True by definition.* MSC 57K41 (Invariants of 4-manifolds (including Donaldson and Seiberg-Witten invariants)), 58D27. arXiv math.GT, math.DG. Level 4: research.
+
+**Definition.** Let 𝒜\* be the pairs (A, φ) of a U(1) connection and a nonzero spinor, and 𝒢₀ the gauge maps M → U(1) that are 1 at a base point. Set B̃\* = 𝒜\*/𝒢₀ and B\* = 𝒜\*/𝒢, where 𝒢 is the full gauge group. The map B̃\* → B\* is a principal circle bundle, and the Seiberg–Witten invariant pairs powers of its Chern class with the moduli space.
+
+**Problem.** For a simply connected closed four-manifold, B\* is weakly homotopy equivalent to ℂP<sup>∞</sup>. So H\*(B\*) is a polynomial ring on one class u of degree 2, and the Seiberg–Witten invariant is ⟨uᵈ, \[moduli space\]⟩.
+
+**How the definition helps.** 𝒜\* is an affine space with a linear subspace removed, of infinite codimension, so it is contractible. When M is simply connected, the based gauge group 𝒢₀ is contractible too, so B̃\* is contractible. The long exact sequence of the circle bundle then makes B\* an Eilenberg–MacLane space K(ℤ, 2). The work sits in the slice theorem that makes B̃\* → B\* a principal bundle after a Sobolev completion.
+
+**nLab:** [Seiberg-Witten moduli space](https://ncatlab.org/nlab/show/Seiberg-Witten+moduli+space). It says: “For M simply connected, B̃\* is contractible, since 𝒜\* always is and 𝒢₀ is in this case as argued before.”
+
+**Sources:**
+
+- [E. Witten, Monopoles and four-manifolds, Mathematical Research Letters 1 (1994) 769–796](https://doi.org/10.4310/MRL.1994.v1.n6.a13)
+
+### Packaging Donaldson invariants into one series makes Kronheimer–Mrowka structure statable
+
+**Remember:** One exponential series holds all Donaldson invariants at once.
+
+*Makes the theorem clean to state or prove.* MSC 57K41 (Invariants of 4-manifolds (including Donaldson and Seiberg-Witten invariants)). arXiv math.GT. Level 4: research.
+
+**Definition.** The Donaldson series of a four-manifold M of simple type is 𝒟(x) = D((1 + p/2)eˣ), where D is the Donaldson invariant, extended linearly to power series in classes x ∈ H₂(M) and the point class p. Simple type means D(p²z) = 4D(z) for all z. The series packages the invariants of all instanton numbers into one function on H₂(M).
+
+**Problem.** For a simply connected four-manifold of Kronheimer–Mrowka simple type with b₂⁺ ≥ 3 odd, 𝒟(x) = exp(Q(x,x)/2) · Σ aᵣ exp(Kᵣ(x)) for finitely many classes Kᵣ and rationals aᵣ. Here Q is the intersection form, and each Kᵣ reduces modulo 2 to w₂(M).
+
+**How the definition helps.** The series turns infinitely many invariants of growing degree into one analytic function, so a closed form becomes a sensible claim. Kronheimer and Mrowka then prove this form from recurrence relations that come from embedded surfaces. Witten's conjecture, also stated through this series, says the classes Kᵣ are the Seiberg–Witten basic classes.
+
+**Wikipedia:** [Kronheimer–Mrowka basic class](https://en.wikipedia.org/wiki/Kronheimer%E2%80%93Mrowka_basic_class). It says: “Peter Kronheimer and Tomasz Mrowka introduced a condition known as Kronheimer–Mrowka simple type (KM simple type), which is sufficient to obtain the separate Donaldson invariants from their common Donaldson polynomial.”
+
+**Sources:**
+
+- [P. B. Kronheimer and T. S. Mrowka, Embedded surfaces and the structure of Donaldson's polynomial invariants, Journal of Differential Geometry 41 (1995) 573–734](https://doi.org/10.4310/jdg/1214456482)
+
 ### Perturbed Seiberg–Witten equations avoid reducible solutions
 
 **Remember:** Perturb the equations so that solutions with zero spinor are impossible.
@@ -4135,6 +4545,42 @@
 **Sources:**
 
 - [S. K. Donaldson, An application of gauge theory to four-dimensional topology (1983).](https://doi.org/10.4310/jdg/1214437665)
+
+### The a priori spinor bound leaves only finitely many Seiberg–Witten basic classes
+
+**Remember:** Bounded spinors bound curvature, and bounded curvature bounds the Chern class.
+
+*True by definition.* MSC 57K41 (Invariants of 4-manifolds (including Donaldson and Seiberg-Witten invariants)), 58D27. arXiv math.GT, math.DG. Level 4: research.
+
+**Definition.** A basic class of a closed four-manifold is the first Chern class K of a spinᶜ structure whose Seiberg–Witten invariant is not zero. The invariant counts solutions of the Seiberg–Witten equations, whose curvature equation is F⁺ = σ(φ) for the spinor φ.
+
+**Problem.** A closed oriented four-manifold with b₂⁺ ≥ 2 has only finitely many Seiberg–Witten basic classes.
+
+**How the definition helps.** The curvature equation ties F⁺ to \|φ\|², and the Weitzenböck bound on \|φ\| depends only on the metric. So the self-dual part of the harmonic form that represents c₁(L) is bounded for every spinᶜ structure with a solution (our own). The expected dimension (K² − 2χ − 3σ)/4 must also be at least zero, which bounds the anti-self-dual part, so K lies in a bounded set of a lattice (our own). For Donaldson invariants the matching finiteness needs the much harder Kronheimer–Mrowka structure theorem (our own).
+
+**Wikipedia:** [Seiberg–Witten invariants](https://en.wikipedia.org/wiki/Seiberg%E2%80%93Witten_invariants). It says: “There are therefore (for fixed ω) only finitely many K ∈ H²(M,ℤ), and hence only finitely many Spinᶜ structures, with a non empty moduli space.”
+
+**Sources:**
+
+- [E. Witten, Monopoles and four-manifolds, Mathematical Research Letters 1 (1994) 769–796](https://doi.org/10.4310/MRL.1994.v1.n6.a13)
+
+### The Weitzenböck formula makes positive scalar curvature kill Seiberg–Witten invariants
+
+**Remember:** Positive scalar curvature forces the spinor to vanish.
+
+*True by definition.* MSC 57K41 (Invariants of 4-manifolds (including Donaldson and Seiberg-Witten invariants)), 53C21. arXiv math.GT, math.DG. Level 4: research.
+
+**Definition.** The Seiberg–Witten invariant of a spinᶜ structure counts solutions (A, φ) of the Seiberg–Witten equations modulo gauge, for a generic metric and perturbation. A reducible solution is one with spinor φ = 0. Here b₂⁺ is the number of positive squares in the intersection form.
+
+**Problem.** If a closed oriented four-manifold with b₂⁺ ≥ 2 has a metric of positive scalar curvature, then all its Seiberg–Witten invariants are zero.
+
+**How the definition helps.** The Weitzenböck bound makes \|φ\|² at most a constant times max(−s, 0), so positive scalar curvature s forces φ = 0 and every solution is reducible. When b₂⁺ ≥ 1, a generic small perturbation leaves no reducible solutions, so the moduli space is empty and the count is zero (our own). When b₂⁺ ≥ 2 the count does not depend on the metric, so it is zero for every metric. The work sits in the metric independence, which uses a path of perturbations that avoids reducibles.
+
+**Wikipedia:** [Seiberg–Witten invariants](https://en.wikipedia.org/wiki/Seiberg%E2%80%93Witten_invariants). It says: “If the manifold M has a metric of positive scalar curvature and b₂⁺(M) ≥ 2 then all Seiberg–Witten invariants of M vanish.”
+
+**Sources:**
+
+- [E. Witten, Monopoles and four-manifolds, Mathematical Research Letters 1 (1994) 769–796](https://doi.org/10.4310/MRL.1994.v1.n6.a13)
 
 ### A classifying map to moduli space makes Lefschetz signatures characteristic numbers
 
@@ -4417,6 +4863,24 @@
 
 - [Ernesto Lupercio and Bernardo Uribe, Holonomy for gerbes over orbifolds (2006), §5](https://doi.org/10.1016/j.geomphys.2005.08.006)
 - [Ernesto Lupercio and Bernardo Uribe, An introduction to gerbes on orbifolds (2004), §§3–4](https://doi.org/10.5802/ambp.190)
+
+### A Gaussian Thom form turns Chern–Gauss–Bonnet into setting x to zero
+
+**Remember:** Restrict the Gaussian Thom form to zero and the Pfaffian of curvature remains.
+
+*True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 58A50, 81T45. arXiv math.DG, math-ph. Level 4: research.
+
+**Definition.** Let E be an oriented Euclidean vector bundle of rank 2m with a metric connection of curvature Ω. The Mathai–Quillen form U is a Berezin integral over odd fibre variables of a Gaussian in the fibre point x, with Ω in the exponent. It is closed, decays like exp(−\|x\|²) on each fibre and has fibre integral one, so it represents the Thom class.
+
+**Problem.** Let M be a closed oriented Riemannian manifold of dimension 2m, and let Ω be the curvature of its Levi-Civita connection. Then χ(M) is the integral over M of the Pfaffian of Ω/2π.
+
+**How the definition helps.** On the zero section x = 0 the Gaussian factor is one. So U restricts to the Berezin integral of the curvature exponential, which is the Pfaffian form (our own). The restriction of a Thom form to the zero section represents the Euler class, and the Euler class of TM evaluated on M is χ(M). The work moves into proving that U is closed with fibre integral one.
+
+**Wikipedia:** [Mathai–Quillen formalism](https://en.wikipedia.org/wiki/Mathai%E2%80%93Quillen_formalism). It says: “they obtained a nice Gaussian shape representative of the Thom class in cohomology, which has a peak along the zero section.”
+
+**Sources:**
+
+- [V. Mathai and D. Quillen, Superconnections, Thom classes, and equivariant differential forms, Topology 25 (1986) 85–110](https://doi.org/10.1016/0040-9383(86)90007-8)
 
 ### Antipodes force flat Euler two-torsion
 
@@ -4715,6 +5179,94 @@
 - [K. Yamazaki, Fibration structure for Gromov h-principle, arXiv:2102.03449 (2022)](https://arxiv.org/abs/2102.03449)
 - [M. Gromov, Partial Differential Relations, Springer (1986)](https://doi.org/10.1007/978-3-662-02267-2)
 
+### A sliding closed puncture puts the closed-to-open map in the center
+
+**Remember:** A closed puncture can move past open marks, so it commutes.
+
+*True by definition. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 16L60, 81T40. arXiv math.QA, hep-th. Level 4: research.
+
+**Definition.** An open–closed 2D theory has a commutative closed algebra C on the circle and a symmetric open algebra A on the interval. The zipper bordism gives a map i: C → A, and the reversed zipper gives j: A → C.
+
+**Problem.** In every open–closed 2D field theory, i is an algebra map from C into the center of A. Also j is adjoint to i: λ<sub>A</sub>(i(c)a) = λ<sub>C</sub>(c j(a)) for all c and a.
+
+**How the definition helps.** The products i(c)a and a·i(c) are discs with an interior hole on either side of a boundary mark (our own explanation). An isotopy moves the hole across, so they agree (our own). Both sides of the adjunction are the same annulus read in two ways (our own). Lauda and Pfeiffer show that these relations and the Cardy condition are complete.
+
+**nLab:** [2d TQFT -- table](https://ncatlab.org/nlab/show/2d+TQFT+--+table). It says: “Frobenius algebra A with trace map B → Z(A) and Cardy condition”
+
+**Sources:**
+
+- [A. D. Lauda and H. Pfeiffer, Open–closed strings: two-dimensional extended TQFTs and Frobenius algebras, Topology and its Applications 155 (2008), 623–666](https://doi.org/10.1016/j.topol.2007.11.005)
+
+### A trivial orthogonal action on correspondences makes unoriented theories spaces with O(n)-action
+
+**Remember:** If O(n) acts trivially, a fixed point is just an O(n)-space.
+
+*True by definition. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 18N65. arXiv math.AT, math.CT. Level 4: research.
+
+**Definition.** The (∞,n)-category of correspondences Corr<sub>n</sub> has spaces as objects and spans of spans as higher morphisms. Every object of Corr<sub>n</sub> is fully dualizable, and the canonical O(n) action on these objects is trivial.
+
+**Problem.** Unoriented fully extended n-dimensional theories with values in correspondences are equivalent to spaces X with an O(n)-action. For ∞-groupoids, the theory sends Σ to the space of lifts of its tangent map Σ → BO(n) to X//O(n).
+
+**How the definition helps.** Unoriented theories are O(n) homotopy fixed points, and a homotopy fixed point of a trivial action is an object with an O(n)-action (our own explanation). So the classification needs no further computation. The work went into the cobordism hypothesis and into the triviality of the O(n) action on correspondences, which the nLab states without proof.
+
+**nLab:** [cobordism hypothesis](https://ncatlab.org/nlab/show/cobordism+hypothesis). It says: “Local unoriented-topological field theory Bord<sub>n</sub><sup>⊔</sup> → Corr<sub>n</sub>(H)<sup>⊗</sup> are equivalent to objects X ∈ H equipped with an O(n)-∞-action.”
+
+**Sources:**
+
+- [J. Lurie, On the classification of topological field theories, Current Developments in Mathematics 2008 (2009), 129–280](https://doi.org/10.4310/CDM.2008.v2008.n1.a3)
+
+### An odd periodic circle forces the doubly periodic torus to give −1
+
+**Remember:** A periodic loop counts odd states with a minus sign.
+
+*True by definition. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 81T45, 57R15. arXiv math-ph, math.GT. Level 4: research.
+
+**Definition.** In a spin theory with values in super vector spaces, closing a cylinder Y × \[0, 1\] into Y × S¹ with the periodic (non-bounding) spin structure gives the supertrace. The supertrace is the trace with a sign −1 on odd vectors; the antiperiodic circle gives the ordinary trace.
+
+**Problem.** Suppose an invertible spin theory in dimension 2 assigns an odd line to the periodic circle. Then its partition function on the torus with both circles periodic is −1, and it is 1 on the other three spin tori. This is (−1) to the power of the Arf invariant, as in the Arf theory behind the Kitaev chain.
+
+**How the definition helps.** On the doubly periodic torus, the value is the supertrace of the identity on the odd line, which is −1 (our own). The antiperiodic circle bounds a disk, whose value is a nonzero even map from ℂ, so its line is even (our own). On the other three tori, either the line is even or the gluing gives the ordinary trace, so the value is 1 (our own). The work moves into constructing the Arf theory with this odd line (our own).
+
+**Wikipedia:** [Super vector space](https://en.wikipedia.org/wiki/Super_vector_space). It says: “It effectively says that a minus sign is picked up whenever two odd elements are interchanged.”
+
+**Sources:** none listed. No primary source with a working link was found.
+
+### Bordisms with maps to a space make 1D theories local systems
+
+**Remember:** A point mapped to X sees a vector space that moves with paths.
+
+*True by definition. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 18N65. arXiv math.AT, math-ph. Level 4: research.
+
+**Definition.** A 1D field theory over a space X assigns values to oriented 1-manifolds and bordisms equipped with maps to X. By the cobordism hypothesis, such theories are functors from the fundamental ∞-groupoid of X to the groupoid of fully dualizable objects.
+
+**Problem.** For a connected space X, 1D oriented field theories over X with values in vector spaces are equivalent to finite-dimensional representations of π₁(X). A loop γ in X, viewed as a circle over X, gets the trace of the holonomy of γ.
+
+**How the definition helps.** A point over x gives a finite-dimensional space V<sub>x</sub> (our own explanation). A path from x to y, read as an interval over X, gives an isomorphism V<sub>x</sub> → V<sub>y</sub> (our own). So the theory is a local system, and the circle over γ is the closed-up interval, whose value is the trace (our own). The work went into the cobordism hypothesis with maps to X.
+
+**nLab:** [cobordism hypothesis](https://ncatlab.org/nlab/show/cobordism+hypothesis). It says: “Such theories are classified by X-families of fully dualizable objects.”
+
+**Sources:**
+
+- [J. Lurie, On the classification of topological field theories, Current Developments in Mathematics 2008 (2009), 129–280](https://doi.org/10.4310/CDM.2008.v2008.n1.a3)
+
+### Boundary conditions as new generators become morphisms out of the unit
+
+**Remember:** A boundary condition is a vector in the theory's point value.
+
+*True by definition. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 18N65, 81T45. arXiv math.AT, hep-th. Level 4: research.
+
+**Definition.** In the bordism category with singularities, a boundary condition is a new generating 1-morphism from the empty manifold to the point. Bordisms may then end on a boundary that carries this label.
+
+**Problem.** Let C have all duals. Framed fully extended theories in C with one kind of boundary are equivalent to a fully dualizable object A with a morphism 1 → A.
+
+**How the definition helps.** The enlarged bordism category is free on the point and on the new generator (our own explanation). So a functor out of it is the image of the point together with the image of the generator, a morphism 1 → A. The work went into Lurie's cobordism hypothesis for manifolds with singularities.
+
+**nLab:** [cobordism hypothesis](https://ncatlab.org/nlab/show/cobordism+hypothesis). It says: “extended TQFTs with such boundary data and with coefficients in some symmetric monoidal (∞,n)-category C with all dual are equivalent to choices of morphisms 1 → A”
+
+**Sources:**
+
+- [J. Lurie, On the classification of topological field theories, Current Developments in Mathematics 2008 (2009), 129–280](https://doi.org/10.4310/CDM.2008.v2008.n1.a3)
+
 ### Counting bundles by groupoid cardinality makes Dijkgraaf–Witten values basepoint-free
 
 **Remember:** Weight each bundle by its symmetries, and no basepoint is needed.
@@ -4734,6 +5286,24 @@
 - [Robbert Dijkgraaf and Edward Witten, Topological gauge theories and group cohomology (1990)](https://doi.org/10.1007/BF02096988)
 - [Daniel Freed and Frank Quinn, Chern-Simons theory with finite gauge group (1993)](https://doi.org/10.1007/BF02096860)
 
+### Cutting a torus two ways gives the torus condition of crossed G-algebras
+
+**Remember:** A torus with one hole can be closed up along either loop.
+
+*True by definition. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 20J06, 81T45. arXiv math.GT, math.QA. Level 4: research.
+
+**Definition.** A 2D homotopy field theory with target K(G,1) is a theory of surfaces with principal G-bundles. A circle with holonomy g gets a space L<sub>g</sub>, and pants give products L<sub>g</sub> ⊗ L<sub>h</sub> → L<sub>gh</sub>. A crossed G-algebra adds a G-action with φ<sub>h</sub>(L<sub>g</sub>) = L<sub>hgh</sub>⁻¹ and a torus condition on traces.
+
+**Problem.** 2D homotopy quantum field theories with target K(G,1) are equivalent to crossed G-algebras (Turaev). For G trivial, this recovers commutative Frobenius algebras.
+
+**How the definition helps.** Take a torus with one hole whose two loops have holonomies g and h, with c inserted in the hole. It is a closed-up cylinder over the g-circle and also over the h-circle (our own explanation). Each reading gives the value as a trace, so the two traces agree, and that is the torus condition. The work went into Turaev's proof that the crossed axioms are the only relations.
+
+**nLab:** [HQFT](https://ncatlab.org/nlab/show/HQFT). It says: “If we look at the case n= 1 and with background an Eilenberg-Mac Lane space K(G,1) for a discrete group G, then HQFTs correspond to crossed G-algebras”
+
+**Sources:**
+
+- [V. Turaev, Homotopy Quantum Field Theory, EMS Tracts in Mathematics 10, European Mathematical Society (2010)](https://doi.org/10.4171/086)
+
 ### Derived sewing turns circles into loops
 
 **Remember:** Glue the diagonal to itself, derived, and get the loop space.
@@ -4751,6 +5321,43 @@
 **Sources:**
 
 - [Higher categories of push-pull spans, II: Matrix factorizations](https://arxiv.org/abs/2409.00219v2)
+
+### Dropping the cap makes noncompact 2D theories Calabi–Yau objects
+
+**Remember:** Keep the disc that ends a circle, drop the disc that starts one.
+
+*True by definition. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 18N65, 16E40. arXiv math.AT, math.QA. Level 4: research.
+
+**Definition.** In the noncompact 2D bordism (∞,2)-category, every surface component needs boundary on one fixed side. So the disc that ends a circle is allowed, and the disc that starts one is missing. A Calabi–Yau object is a dualizable object X with a circle-invariant map dim X → 1 that is a counit for evaluation and coevaluation.
+
+**Problem.** Functors from the noncompact 2D bordism category to C are equivalent to Calabi–Yau objects of C, by evaluation at the point (Lurie, Theorem 4.2.11). For algebras, these carry a circle-invariant trace on Hochschild homology that makes A self-dual.
+
+**How the definition helps.** The disappearing-circle bordism survives but its adjoint does not, so the point must carry exactly a counit and no unit (our own explanation). The definition of a Calabi–Yau object records this half of full dualizability. The work moved into the noncompact cobordism hypothesis, which in chain complexes is Costello's theorem on topological conformal field theories.
+
+**nLab:** [Calabi-Yau object](https://ncatlab.org/nlab/show/Calabi-Yau+object). It says: “out of a version of the (infinity,2)-category of cobordisms where all 2-cobordisms have at least one outgoing (ingoing) boundary component, are equivalently given by their value on the point, which is a Calabi-Yau object in C.”
+
+**Sources:**
+
+- [J. Lurie, On the classification of topological field theories, Current Developments in Mathematics 2008 (2009), 129–280](https://doi.org/10.4310/CDM.2008.v2008.n1.a3)
+- [K. Costello, Topological conformal field theories and Calabi–Yau categories, Advances in Mathematics 210 (2007), 165–214](https://doi.org/10.1016/j.aim.2006.06.004)
+
+### Duality as the O(1) action makes unoriented 1D theories inner product spaces
+
+**Remember:** Unoriented lines identify a space with its dual, which is a form.
+
+*True by definition.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 18N65, 81T45. arXiv math.AT, math.CT. Level 4: research.
+
+**Definition.** By the cobordism hypothesis, unoriented n-dimensional theories are the homotopy fixed points of an O(n) action on fully dualizable objects. In dimension 1, the group O(1) = ℤ/2 acts by sending a vector space V to its dual V\*.
+
+**Problem.** One-dimensional unoriented topological field theories with values in vector spaces are equivalent to finite-dimensional vector spaces with a nondegenerate symmetric bilinear form.
+
+**How the definition helps.** A homotopy fixed point for the duality action is an isomorphism V → V\* equal to its own transpose (our own explanation). That is a nondegenerate symmetric form. The work went into the cobordism hypothesis, which makes the O(1) action exist and classifies unoriented theories by its fixed points. Without orientations, a theory needs this extra structure, not just a property.
+
+**nLab:** [cobordism hypothesis](https://ncatlab.org/nlab/show/cobordism+hypothesis). It says: “In the 1d case, this O(1) action on dualizable objects takes every object to its dual, and an O(1) fixed point is indeed a vector space with a nondegenerate symmetric inner product.”
+
+**Sources:**
+
+- [J. Lurie, On the classification of topological field theories, Current Developments in Mathematics 2008 (2009), 129–280](https://doi.org/10.4310/CDM.2008.v2008.n1.a3)
 
 ### Gauge spans compose under sewing
 
@@ -4787,6 +5394,24 @@
 **Sources:**
 
 - [Graded Frobenius Algebras](https://arxiv.org/abs/2412.13909v2)
+
+### Homotopy cardinality of mapping spaces makes Quinn's finite homotopy theory glue
+
+**Remember:** Maps into B glue as fibre products, and cardinality multiplies along fibrations.
+
+*True by definition. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 55P15, 81T45. arXiv math.AT, math.GT. Level 4: research.
+
+**Definition.** Fix a space B with finitely many components and finitely many nonzero homotopy groups, all finite. The homotopy cardinality of such a space is the sum over its components of ∏ₖ \|πₖ\|<sup>((−1)ᵏ)</sup>. Quinn's theory assigns to a closed manifold M the homotopy cardinality of the mapping space Map(M, B).
+
+**Problem.** Let a closed manifold M be glued from W₁ and W₂ along Σ. Then Z(M) = Σ<sub>c</sub> Z(W₁)<sub>c</sub> Z(W₂)<sub>c</sub> \|Map(Σ, B)<sub>c</sub>\|, summed over components c of Map(Σ, B), where Z(W)<sub>c</sub> is the cardinality of the restriction fibre over c.
+
+**How the definition helps.** Map(M, B) is the homotopy fibre product of Map(W₁, B) and Map(W₂, B) over Map(Σ, B) (our own). Homotopy cardinality multiplies along fibrations, by the long exact sequence of homotopy groups, so the gluing law follows (our own). For B = BG this is untwisted Dijkgraaf–Witten theory. The work moves into finiteness: the mapping spaces must again have finitely many finite homotopy groups.
+
+**nLab:** [groupoid cardinality](https://ncatlab.org/nlab/show/groupoid+cardinality). It says: “This corresponds to what is referred to as the homotopy Euler characteristic by Kontsevich (1988) and the total homotopy order of a space by Quinn (1995)”
+
+**Sources:**
+
+- [F. Quinn, Lectures on axiomatic topological quantum field theory, in D. Freed and K. Uhlenbeck (eds.), Geometry and Quantum Field Theory, IAS/Park City Mathematics Series 1 (1995)](https://doi.org/10.1090/pcms/001)
 
 ### Homotopy fixed points retain orientation choices
 
@@ -4896,6 +5521,43 @@
 **Sources:**
 
 - [Universal construction in monoidal and non-monoidal settings, the Brauer envelope, and pseudocharacters](https://arxiv.org/abs/2303.02696v1)
+
+### Rotating boundary marks makes open 2D theories symmetric Frobenius algebras
+
+**Remember:** A disc can be rotated, so its trace is cyclic.
+
+*True by definition.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 16L60, 81T40. arXiv math.QA, math.GT. Level 4: research.
+
+**Definition.** An open 2D theory assigns a vector space A to the interval and linear maps to surfaces whose boundaries consist of intervals and free arcs. A disc with marked intervals on its boundary gives the product and a trace λ. Rotations of the disc are diffeomorphisms.
+
+**Problem.** Open 2D topological field theories are equivalent to symmetric Frobenius algebras, which need not be commutative. The trace λ satisfies λ(ab) = λ(ba), but ab ≠ ba is allowed.
+
+**How the definition helps.** The pairing a ⊗ b ↦ λ(ab) is a disc with two marked intervals (our own explanation). A half-turn of the disc swaps them, so λ(ab) = λ(ba) (our own). The cyclic order of the intervals stays fixed, so the product need not commute. The work went into Lauda and Pfeiffer's proof that these relations present the open bordism category.
+
+**nLab:** [Frobenius algebra](https://ncatlab.org/nlab/show/Frobenius+algebra). It says: “showed that the PROP for symmetric Frobenius algebras is the category of 'topological open strings'”
+
+**Sources:**
+
+- [A. D. Lauda and H. Pfeiffer, Open–closed strings: two-dimensional extended TQFTs and Frobenius algebras, Topology and its Applications 155 (2008), 623–666](https://doi.org/10.1016/j.topol.2007.11.005)
+
+### Trivializing the Serre automorphism gives a separable algebra a symmetric Frobenius form
+
+**Remember:** Orienting a separable algebra means identifying A with A\* as bimodules.
+
+*True by definition. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 16H05, 18N10. arXiv math.AT, math.QA. Level 4: research.
+
+**Definition.** For n = 2, the circle SO(2) acts on fully dualizable objects through the Serre automorphism, an invertible morphism from the object to itself. For an algebra A in the Morita bicategory, the Serre automorphism is the bimodule A\* = Hom(A, k) (our own statement). A symmetric Frobenius form is a nondegenerate linear map λ: A → k with λ(ab) = λ(ba).
+
+**Problem.** Oriented fully extended 2D field theories in algebras and bimodules over a field are classified by finite-dimensional separable algebras with a symmetric Frobenius form (Schommer-Pries).
+
+**How the definition helps.** An SO(2) homotopy fixed point includes a trivialization of the Serre automorphism, here a bimodule isomorphism A → A\* (our own explanation). Such an isomorphism is a ↦ λ(a · −) for one nondegenerate λ, and being a bimodule map makes λ symmetric (our own). Schommer-Pries carried the work, with a generators-and-relations presentation of the oriented 2D bordism bicategory.
+
+**nLab:** [cobordism hypothesis](https://ncatlab.org/nlab/show/cobordism+hypothesis). It says: “For an oriented theory n-dimensional theory need an SO(n)-fixed point, which for n=1 is nothing but for n=2 ends up meaning a Calabi-Yau category”
+
+**Sources:**
+
+- [C. Schommer-Pries, The classification of two-dimensional extended topological field theories, arXiv:1112.1000](https://arxiv.org/abs/1112.1000)
+- [J. Lurie, On the classification of topological field theories, Current Developments in Mathematics 2008 (2009), 129–280](https://doi.org/10.4310/CDM.2008.v2008.n1.a3)
 
 ### Pseudocycles represent exactly the integral homology classes
 

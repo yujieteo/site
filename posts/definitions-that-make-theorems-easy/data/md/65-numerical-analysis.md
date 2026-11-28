@@ -1392,6 +1392,24 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### Conservative schemes converge only to weak solutions with the right shock speeds
+
+**Remember:** What leaves one cell must enter its neighbour, exactly.
+
+*Rules out counterexamples.* MSC 65M08 (Finite volume methods for initial value and initial-boundary value problems involving PDEs), 35L65, 65M12. arXiv math.NA, math.AP. Level 3: graduate.
+
+**Definition.** A finite volume scheme is conservative if it updates cell averages by Uᵢⁿ⁺¹ = Uᵢⁿ − (Δt/Δx)(Fᵢ₊½ − Fᵢ₋½) with a consistent numerical flux F. What leaves one cell through an interface then enters the next one exactly.
+
+**Problem.** If the approximations of a conservative, consistent scheme converge in L¹ on bounded sets and keep bounded total variation, the limit is a weak solution. So its shocks move at the Rankine–Hugoniot speed.
+
+**How the definition helps.** Summing the scheme against a test function is a discrete integration by parts, and in the limit it gives the weak form of the equation (our own). For Burgers' equation, take the nonconservative scheme Uᵢⁿ⁺¹ = Uᵢⁿ − λUᵢⁿ(Uᵢⁿ − Uᵢ₋₁ⁿ), with λ = Δt/Δx (our own). It never moves a step from 1 to 0, though the true shock speed is 1/2 (our own). Conservation excludes this failure, but the limit may still violate the entropy condition (our own).
+
+**Paper or page:** [The Lax-Wendroff theorem for Patankar-type methods applied to hyperbolic conservation laws](https://arxiv.org/abs/2505.08387). It says: “If for any domain \[a,b\]×\[0,T\] the total variation TV(U⁽ˡ⁾(·,t)) is uniformly bounded for all l and t∈\[0,T\] and if U⁽ˡ⁾→u in L¹loc(ℝ×\[0,T)), then u is a weak solution of the conservation law”
+
+**Sources:**
+
+- [P. Lax and B. Wendroff, Systems of conservation laws, Comm. Pure Appl. Math. 13 (1960) 217–237](https://doi.org/10.1002/cpa.3160130205)
+
 ### Flux-form finite volume schemes conserve totals by construction
 
 **Remember:** One cell's outflow is its neighbour's inflow.
