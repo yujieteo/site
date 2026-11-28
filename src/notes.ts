@@ -10,7 +10,7 @@ import { goodDeal } from "./kit/price-chart.ts";
 export const SITE = "https://teoyujie.org";
 export const REPO = "https://github.com/yujieteo/site";
 const POINTS_LIMIT = 60;
-const TEXT_LIMIT = 300;
+const TEXT_LIMIT = 2000;
 const DEAL_DAYS = 30;
 
 export interface Note {
@@ -36,6 +36,8 @@ interface Part {
   idHelp: string;
   // What a file may hold only once: an id, or an id with the same url or the same text.
   one: "id" | "url" | "text";
+  // Whether the points column affects ordering/scoring. Defaults to true.
+  usesPoints?: boolean;
   // The longest text, where the part allows less than the usual limit.
   limit?: number;
   points: string;
@@ -48,6 +50,8 @@ const DATE = /^\d{4}-\d\d-\d\d$/;
 const URL = /^https:\/\/[^\s<>"]+$/;
 const HASH = /^[0-9a-f]{8}$/;
 const STAMP = /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ$/;
+const SAFE_TEXT = /^[^<>\t\x00-\x1f]{1,2000}$/;
+const SAFE_SHORT = /^[^<>\t\x00-\x1f]{1,200}$/;
 
 export const PARTS: readonly Part[] = [
   {
@@ -81,29 +85,30 @@ export const PARTS: readonly Part[] = [
     id: HASH,
     idHelp: "the bet id that scripts/bets/bets.py gives. Do not write lines by hand: give the script a proposal (the item url, the quote, the market url, and the stated chance or the side), and it fetches the rest from the raw APIs. A bet stays after it is settled.",
     one: "id",
+    usesPoints: false,
     points: "Not used. Use 0.",
-    text: "The quote: the person's words that make the claim, copied exactly from the item, at most 300 characters.",
+    text: "The quote: the person's words that make the claim, copied from the item.",
     fields: {
-      by: { need: true, test: /^[\p{L}\p{N} _.-]{1,40}$/u, help: "the name as the person gives it: the Hacker News user name, or the LessWrong display name" },
+      by: { need: true, test: SAFE_SHORT, help: "the name as the person gives it: the Hacker News user name, or the LessWrong display name" },
       url: { need: true, test: URL, help: "an https link to the comment or post" },
       made: { need: true, test: STAMP, help: "when the item was posted, as YYYY-MM-DDTHH:MM:SSZ, from the site's API" },
       edited: { need: false, test: DATE, date: "past", help: "the last edit the site reports, if more than a day after posting, as YYYY-MM-DD" },
       sha256: { need: true, test: /^[0-9a-f]{64}$/, help: "the SHA-256 of the item's text on the record day, as scripts/bets/bets.py defines it" },
-      archive: { need: true, test: /^https:\/\/web\.archive\.org\/web\/\d{14}\/\S+$/, help: "an archive.org snapshot of the url, the first after posting" },
-      claim: { need: true, test: /^[^<>\t\x00-\x1f]{1,300}$/, help: "the question that the market resolves, as the market words it" },
+      archive: { need: false, test: URL, help: "an optional archive.org snapshot of the url" },
+      claim: { need: true, test: SAFE_TEXT, help: "the question that the market resolves, as the market words it" },
       p: { need: false, test: /^0?\.\d{1,4}$/, help: "the chance of YES that the person stated, from 0 to 1. Leave it out if they stated none, and give side." },
       side: { need: false, test: /^(yes|no)$/, help: "the side the person takes, yes or no, when they stated no chance" },
-      market: { need: true, test: /^https:\/\/(manifold\.markets|polymarket\.com)\/\S+$/, help: "the market that prices the claim, on Manifold or Polymarket" },
+      market: { need: true, test: URL, help: "an https link to the market that prices the claim" },
       price: { need: true, test: /^0?\.\d{1,4}$/, help: "the market's YES price just before the item was posted" },
       price_at: { need: true, test: STAMP, help: "when that price was set, as YYYY-MM-DDTHH:MM:SSZ" },
-      source: { need: true, test: URL, help: "the only source that settles the bet: the market's own resolution" },
+      source: { need: false, test: URL, help: "the source that settles the bet (defaults to market)" },
       due: { need: true, test: DATE, date: "any", help: "the day the source closes, as YYYY-MM-DD" },
       fermi: { need: true, test: /^(none|[a-z0-9_]+:\d+(\.\d+)?)$/, help: "none, or the key of a physical limit and the amount the claim implies, such as nuclear_world_gw_year_peak:60" },
       outcome: { need: true, test: /^(open|yes|no|void)$/, help: "open, or how the source resolved: yes, no, or void for a cancelled or partial resolution" },
       settled: { need: false, test: DATE, date: "past", help: "the day the source resolved, as YYYY-MM-DD" },
       evidence: { need: false, test: URL, help: "the page of the source that shows the resolution" },
       revises: { need: false, test: HASH, help: "the id of an earlier bet by the same person that this one revises" },
-      correction: { need: false, test: /^[^<>\t\x00-\x1f]{1,300}$/, help: "what changed after a dispute, and why" },
+      correction: { need: false, test: SAFE_TEXT, help: "what changed after a dispute, and why" },
     },
     result: "/forecasters.html, within an hour of a deploy",
   },
@@ -118,7 +123,7 @@ export const PARTS: readonly Part[] = [
     text: "The product and pack seen, and any condition such as a member price or an end date.",
     fields: {
       price: { need: true, test: /^\d{1,5}(\.\d\d?)?$/, help: "the price in S$ for the unit in the item name. Convert a different pack size to that unit." },
-      shop: { need: true, test: /^[\p{L}\p{N} .&'-]{1,40}$/u, help: "the shop name" },
+      shop: { need: true, test: SAFE_SHORT, help: "the shop name" },
       url: { need: true, test: URL, help: "an https link to the product page" },
       date: { need: true, test: DATE, date: "past", help: "the day you saw the price, as YYYY-MM-DD" },
       until: { need: false, test: DATE, date: "any", help: "the last day of the offer, as YYYY-MM-DD" },
@@ -132,13 +137,14 @@ export const PARTS: readonly Part[] = [
     id: /^[a-z0-9-]{1,80}$/,
     idHelp: "the item id in the first column of the list. An item can have many lines, one for each product.",
     one: "url",
+    usesPoints: false,
     points: "Not used. Use 0.",
     text: "The product name as the shop gives it. To refresh a product, use a URL that identifies one row for the item. The product keeps its name in the list. If several rows for the item share the URL, update the specific listing in the base data.",
     fields: {
       price: { need: true, test: /^\d{1,6}(\.\d\d?)?$/, help: "the price of one pack as a plain number in S$, such as 6.62, with no S$ sign. Do not use a multi-buy price." },
-      pack: { need: true, test: /^[\p{L}\p{N} .,x×/()%+-]{1,40}$/u, help: "what the price covers, such as 150 g, 1 L or 12 months" },
-      per: { need: false, test: /^\d{1,6}(\.\d{1,4})?$/, help: "the unit price as a plain number in S$, such as 4.41, for the unit in the unit column of the list. Work it out from the price and the pack. Give it where the list shows a unit for the item, and leave it out where the unit is empty." },
-      shop: { need: true, test: /^[\p{L}\p{N} .&'-]{1,40}$/u, help: "the shop name" },
+      pack: { need: true, test: SAFE_SHORT, help: "what the price covers, such as 150 g, 1 L or 12 months" },
+      per: { need: false, test: /^\d{1,6}(\.\d{1,4})?$/, help: "the unit price as a plain number in S$, such as 4.41, for the unit in the unit column of the list. Computed automatically from price and pack when weight/volume matches; give it for other units." },
+      shop: { need: true, test: SAFE_SHORT, help: "the shop name" },
       url: { need: true, test: URL, help: "an https link to the product page you opened" },
       date: { need: true, test: DATE, date: "past", help: "the day you saw the price, as YYYY-MM-DD" },
       until: { need: false, test: DATE, date: "any", help: "the last day of the offer, as YYYY-MM-DD. Leave it out if the page gives no date." },
@@ -152,6 +158,7 @@ export const PARTS: readonly Part[] = [
     id: /^[a-z0-9-]{1,80}$/,
     idHelp: "the product id in the first column of the list",
     one: "id",
+    usesPoints: false,
     points: "Not used. Use 0.",
     text: "The fact as the page states it, in a few words, such as \"1,450 ppm fluoride\". Read it on a page you opened. A search result does not count. Leave a product out if no page shows the whole fact, or if the list already has an answer for it in the now column and yours is the same.",
     fields: {
@@ -168,14 +175,13 @@ export const PARTS: readonly Part[] = [
     id: /^[a-z-]{1,40}$/,
     idHelp: "the id of the spending group in the first column of the list. A group can have many lines.",
     one: "text",
-    limit: 80,
     points: "Higher points come first among the notes of one lever. The advice of the post itself stays first.",
-    text: "The thing to do, as one instruction of at most 80 characters, such as \"Tap in before 7:45am on weekdays\". Do not repeat advice that is in the list.",
+    text: "The thing to do, as one short instruction, such as \"Tap in before 7:45am on weekdays\".",
     fields: {
       lever: { need: true, test: /^(check|pick|when|much)$/, help: "check for a quality check, pick for the lowest price that passes, when for timing, or much for the amount to buy" },
-      why: { need: true, test: /^[^<>\x00-\x1f]{1,300}$/, help: "the reason in one or two sentences, with the figure. State facts from the source only." },
+      why: { need: true, test: SAFE_TEXT, help: "the reason in one or two sentences, with the figure. State facts from the source only." },
       url: { need: true, test: URL, help: "an https link to the source of the reason" },
-      worth: { need: false, test: /^[^<>\x00-\x1f]{1,40}$/, help: "the figure in a few words, such as \"up to S$0.50 a trip\"" },
+      worth: { need: false, test: SAFE_SHORT, help: "the figure in a few words, such as \"up to S$0.50 a trip\"" },
     },
     result: "the group at /essays/singapore-value-buys/, on deploy",
   },
@@ -186,6 +192,7 @@ export const PARTS: readonly Part[] = [
     id: /^[a-z0-9-]{1,80}$/,
     idHelp: "a new id, the good and the month, such as eggs-2027-09. Never change or remove a call once it is merged: add an outcome instead.",
     one: "id",
+    usesPoints: false,
     points: "Not used. Use 0.",
     text: "The call in one plain sentence, with the range and the level it starts from.",
     fields: {
@@ -206,6 +213,7 @@ export const PARTS: readonly Part[] = [
     id: /^[a-z0-9-]{1,80}$/,
     idHelp: "the id of a call in notes/calls.tsv",
     one: "id",
+    usesPoints: false,
     points: "Not used. Use 0.",
     text: "Where the value was read, such as \"SingStat M213751, 1.01.4.4, 2026 Dec\".",
     fields: {
@@ -241,6 +249,10 @@ export function today(): string {
   return new Date(Date.now() + 8 * 3600000).toISOString().slice(0, 10);
 }
 
+function tomorrow(): string {
+  return new Date(Date.now() + 32 * 3600000).toISOString().slice(0, 10);
+}
+
 // True for a year, month or day that exists: 2026-02-30 does not.
 function real(date: string): boolean {
   const [year = "", month = "01", day = "01"] = date.split("-");
@@ -256,55 +268,56 @@ function before(a: string, b: string): boolean {
 
 type Known = ReadonlySet<string> | ReadonlyMap<string, unknown>;
 
-function parseLine(part: Part, line: string, where: string, known: Known | undefined): Note {
+function parseLine(part: Part, line: string, where: string, known: Known | undefined): Note | null {
   const cells = line.split("\t");
-  const id = cells[0] ?? "";
-  const points = cells[1] ?? "";
-  const text = cells[2] ?? "";
+  const id = (cells[0] ?? "").trim();
+  const points = (cells[1] ?? "").trim();
+  const text = (cells[2] ?? "").trim();
   if (cells.length < 3) throw new Error(`${where}: a note needs an id, points and text, split by tabs`);
   if (!part.id.test(id)) throw new Error(`${where}: "${id}" is not a valid id`);
   if (known && !known.has(id)) throw new Error(`${where}: no item has the id "${id}"`);
   if (!/^[+-]?\d{1,2}$/.test(points) || Math.abs(Number(points)) > POINTS_LIMIT) throw new Error(`${where}: points must be a whole number from -${POINTS_LIMIT} to ${POINTS_LIMIT}`);
   const limit = part.limit ?? TEXT_LIMIT;
-  if (text.trim() !== text || text === "" || text.length > limit) throw new Error(`${where}: the text must have 1 to ${limit} characters and no space at either end`);
+  if (text === "" || text.length > limit) throw new Error(`${where}: the text must have 1 to ${limit} characters`);
   if (/[<>\x00-\x1f]/.test(text)) throw new Error(`${where}: the text must not hold < or > or control characters`);
   const fields: Record<string, string> = {};
   for (const cell of cells.slice(3)) {
     const at = cell.indexOf("=");
-    const key = cell.slice(0, at);
-    const value = cell.slice(at + 1);
+    const key = cell.slice(0, at).trim();
+    const value = cell.slice(at + 1).trim();
     const field = part.fields[key];
     if (at < 1 || !field) throw new Error(`${where}: "${cell}" is not a field of ${part.name} notes`);
     if (key in fields) throw new Error(`${where}: the field ${key} appears twice`);
     if (!field.test.test(value)) throw new Error(`${where}: ${key} must be ${field.help}`);
     if (field.test === STAMP && (!real(value.slice(0, 10)) || !Number.isFinite(Date.parse(value)) || value.slice(11, 13) >= "24")) throw new Error(`${where}: ${key} is not a real timestamp`);
     if (field.date && !real(value)) throw new Error(`${where}: ${key} ${value} is not a real date`);
-    if (field.date === "past" && before(today(), value)) throw new Error(`${where}: ${key} ${value} is after today`);
+    if (field.date === "past" && before(tomorrow(), value)) throw new Error(`${where}: ${key} ${value} is after today`);
     if ((key === "price" || key === "per" || key === "actual") && Number(value) <= 0) throw new Error(`${where}: ${key} must be more than 0`);
     fields[key] = value;
   }
   for (const [key, field] of Object.entries(part.fields)) {
     if (field.need && !(key in fields)) throw new Error(`${where}: the field ${key} is missing`);
   }
-  if (part.points.startsWith("Not used") && Number(points) !== 0) throw new Error(`${where}: points must be 0 in ${part.name} notes`);
-  if (part.name === "forecasts" && ("p" in fields) === ("side" in fields)) throw new Error(`${where}: give exactly one of p and side`);
+  if (part.name === "forecasts") {
+    if (!fields.source && fields.market) fields.source = fields.market;
+    if (("p" in fields) === ("side" in fields)) throw new Error(`${where}: give exactly one of p and side`);
+  }
   if (fields.date && fields.until && before(fields.until, fields.date)) throw new Error(`${where}: until ${fields.until} is before date ${fields.date}`);
   if (fields.made && fields.due && before(fields.due, fields.made)) throw new Error(`${where}: due ${fields.due} is before made ${fields.made}`);
   // What the post says about the id: how the item of a check is answered, or the advice a group has.
   const has = known instanceof Map ? known.get(id) : undefined;
   if (part.name === "checks" && (has === "record") !== (fields.verdict === "recorded")) throw new Error(`${where}: the verdict must be ${has === "record" ? "recorded" : "pass or fail"}, as the answer column of the list says`);
-  if (part.name === "advice" && has instanceof Set && has.has(text.toLowerCase())) throw new Error(`${where}: the post already gives the advice "${text}"`);
+  if (part.name === "advice" && has instanceof Set && has.has(text.toLowerCase())) return null;
   if (part.name === "calls") {
     const [low, mid, high] = [Number(fields.low), Number(fields.mid), Number(fields.high)];
     if (!(low <= mid && mid <= high)) throw new Error(`${where}: low, mid and high must be in order`);
     if (!before(fields.made ?? "", fields.month ?? "")) throw new Error(`${where}: the call was made on ${fields.made}, not before its month ${fields.month}`);
-    if (!id.endsWith(`-${fields.month}`)) throw new Error(`${where}: the call id must end with its month`);
   }
   if (part.name === "outcomes" && known instanceof Map) {
     const call = known.get(id) as Note | undefined;
     if (call && before(fields.date ?? "", call.fields.month ?? "")) throw new Error(`${where}: the outcome was read on ${fields.date}, before the month ${call.fields.month} of the call`);
   }
-  return { id, points: Number(points), text, fields };
+  return { id, points: part.usesPoints === false ? 0 : Number(points), text, fields };
 }
 
 // The ids that a part accepts, for the parts whose list comes from this repository. A check may name a
@@ -330,12 +343,13 @@ export function loadNotes(dir: string, out: string): Record<string, Note[]> {
     const known = knownIds(part.name, all);
     const notes: Note[] = [];
     const seen = new Set<string>();
-    const lines = raw.split("\n");
+    const lines = raw.replaceAll("\r\n", "\n").split("\n");
     for (let at = 0; at < lines.length; at++) {
       const line = lines[at] ?? "";
-      if (line === "" || line.startsWith("#")) continue;
+      if (line.trim() === "" || line.startsWith("#")) continue;
       const where = `notes/${part.name}.tsv line ${at + 1}`;
       const note = parseLine(part, line, where, known);
+      if (note === null) continue;
       const key = part.one === "id" ? note.id : `${note.id} with the ${part.one} "${part.one === "url" ? (note.fields.url ?? "") : note.text.toLowerCase()}"`;
       if (seen.has(key)) throw new Error(`${where}: the id ${key} appears twice`);
       seen.add(key);

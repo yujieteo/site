@@ -11,59 +11,6 @@ import { headCommit, lastChanged } from "./blame.ts";
 
 export { SITE };
 
-// The version of the tables in datapackage.json. A new column raises the minor number. A column is never
-// renamed, retyped or removed; tests/schema.test.ts checks that against tests/schema-frozen.json.
-export const SCHEMA_VERSION = "1.3.1";
-
-export const CHANGELOG: readonly { version: string; date: string; changes: readonly string[] }[] = [
-  {
-    version: "1.3.1",
-    date: "2026-11-25",
-    changes: [
-      "prices: good_deal_at_sgd is no longer required. It is empty for the goods that have no good-deal price (the three petrol grades, LPG and diesel), where 1.3.0 gave 0. deals: good_deal is false for those goods.",
-    ],
-  },
-  {
-    version: "1.3.0",
-    date: "2026-11-22",
-    changes: [
-      "singapore-policy-actionables gains note, the note for the document: what to do and by when, or the one fact worth knowing and that there is nothing to do. It is required, so a row that has no note yet fails validation.",
-    ],
-  },
-  {
-    version: "1.2.0",
-    date: "2026-11-20",
-    changes: [
-      "bets gains repeat_of, the ID of a person's first row on the same recorded market. A settled repeat keeps its quote and outcome but uses a neutral factor of 1.",
-    ],
-  },
-  {
-    version: "1.1.0",
-    date: "2026-11-15",
-    changes: [
-      "checks gains verdict_as_of, the day the check was read. as_of stays the later of that and the listing day.",
-      "advice gains share_as_of, the survey year of share (2023).",
-      "forecasters-feed gains match, which the server has written since the bets-only feed-update was installed on 2026-11-15. 1.0.0 did not list it, so that feed failed validation under 1.0.0.",
-      "llms.txt: cite a fact's own date column where it has one (price_at, verdict_as_of, share_as_of, prices_as_of, google_rating_as_of), and the row's as_of otherwise.",
-    ],
-  },
-  {
-    version: "1.0.0",
-    date: "2026-11-15",
-    changes: [
-      "First typed release. From here on, columns are only added, at the end of a table.",
-      "Every table gains an as_of column, and a source column where it had none. products uses its url column as source. bets keeps its own source column, which names the settling source.",
-      "products gains price_low_sgd, price_high_sgd, unit_price_low_sgd, unit_price_high_sgd, pick, listing, unit_price_per and until. calls gains good.",
-      "checks gains verdict and fact. advice gains why, worth, as_of and source.",
-      "Breaking, once, before the freeze: advice.share is a number (16.3), not a string (16.3%).",
-      "Breaking, once, before the freeze: tampines-places typical_sgd, low_sgd and high_sgd are empty where there is no price, not 0.",
-      "Breaking, once, before the freeze: bets.factor and bets.running_e are unrounded, not 4 significant figures.",
-      "Breaking, once, before the freeze: calls.txt and deals.txt are TSV tables, not Markdown. The call sentence is gone; its start value has its own columns.",
-      "Cut: /api/index.json (the manifest and this file replace it).",
-    ],
-  },
-];
-
 export interface Part {
   file: string;
   label: string;
@@ -124,8 +71,10 @@ export function postApi(post: Post, postsDir = "posts"): PostApi {
   for (const section of sections(textLines(post.source))) {
     const body = section.lines.join("\n").trim();
     if (body === "") continue;
-    const id = section.depth === 3 ? `${sectionId(section.parent)}--${sectionId(section.heading)}` : sectionId(section.heading);
-    if (id === "" || seen.has(id)) throw new Error(`${post.slug}: the section "${section.heading}" needs a name of its own`);
+    const base = (section.depth === 3 ? `${sectionId(section.parent)}--${sectionId(section.heading)}` : sectionId(section.heading)) || "section";
+    let id = base;
+    let suffix = 2;
+    while (seen.has(id)) id = `${base}-${suffix++}`;
     seen.add(id);
     const label = section.depth === 3 ? `${section.parent}: ${section.heading}` : section.heading;
     const text = `From "${post.title}", published ${post.date}, text as of ${asOf}. Section list: ${index}\n\n${"#".repeat(section.depth)} ${label}\n\n${body}\n`;
@@ -193,7 +142,7 @@ function llmsText(apis: PostApi[], all: Table[], files: Map<string, string>): st
   lines.push("", "## Live tables", "", `Written by the server, not on deploy. Tab-separated, no header row; lines that start with # are comments, and the first gives the build time. Hashes: ${SITE}/feeds-manifest.json.`, "");
   for (const feed of FEEDS) lines.push(`- [${feed.title}](${feed.path}): ${feed.description} Columns: ${feed.columns.map((c) => c.name).join(", ")}.`);
   lines.push("", "## Write", "", `- [How to write notes](${SITE}/api/notes.txt): writing needs git access. An agent adds lines to notes/PART.tsv in ${REPO} and opens a pull request; the owner merges and deploys. There is no write endpoint. Read this first.`);
-  lines.push("", "## Optional", "", `- [Table schemas](${SITE}/api/datapackage.json): Frictionless Table Schema for every table above, with a changelog.`, `- [Page for people](${SITE}/api/): this API explained.`);
+  lines.push("", "## Optional", "", `- [Table schemas](${SITE}/api/datapackage.json): Frictionless Table Schema for every table above.`, `- [Page for people](${SITE}/api/): this API explained.`);
   return `${lines.join("\n")}\n`;
 }
 
@@ -232,9 +181,9 @@ function datapackage(all: Table[], files: Map<string, string>, built: string): s
     schema: { fields: feed.columns.map(field), missingValues: [""] },
   }));
   const pack = {
-    profile: "tabular-data-package", name: "teoyujie-org", title: "teoyujie.org tables", version: SCHEMA_VERSION, created: built,
+    profile: "tabular-data-package", name: "teoyujie-org", title: "teoyujie.org tables", created: built,
     homepage: `${SITE}/api/`, description: "Every table of teoyujie.org. Each row of a deployed table has as_of and source. The live tables are rebuilt by the server and carry their hashes in /feeds-manifest.json.",
-    resources: [...resources, ...feeds], changelog: CHANGELOG,
+    resources: [...resources, ...feeds],
   };
   return `${JSON.stringify(pack, null, 1)}\n`;
 }

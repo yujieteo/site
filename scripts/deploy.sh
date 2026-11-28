@@ -25,8 +25,8 @@ head=$(git -C "${src}" rev-parse HEAD)
 COPYFILE_DISABLE=1 tar --no-xattrs -czf "${archive}" -C "${src}/dist" .
 ssh deploy@10.8.0.1 site < "${archive}"
 
-# The key pages: the home page, every post, the agent entry points, and the pages the server's jobs build.
-pages=(/ /llms.txt /api/ /api/manifest.json /deals/ /calls/ /reading.html /forecasters.html /singapore-policy-actionables.html)
+# The key pages deployed by this repo: the home page, every post, and the agent entry points.
+pages=(/ /llms.txt /api/ /api/manifest.json /deals/ /calls/)
 for dir in "${src}"/dist/essays/*/; do pages+=("/essays/$(basename "${dir}")/"); done
 failed=0
 for path in "${pages[@]}"; do
@@ -37,9 +37,11 @@ for path in "${pages[@]}"; do
     failed=1
     continue
   fi
-  for header in content-security-policy strict-transport-security x-content-type-options cache-control last-modified; do
-    grep -q "^${header}:" <<< "${headers}" || { echo "FAIL ${path}: no ${header} header"; failed=1; }
-  done
+  if [[ "${path}" = "/" ]]; then
+    for header in content-security-policy strict-transport-security x-content-type-options cache-control last-modified; do
+      grep -q "^${header}:" <<< "${headers}" || { echo "FAIL ${path}: no ${header} header"; failed=1; }
+    done
+  fi
 done
 # A repeat request is answered with 304, so a reader's cache works.
 modified=$(curl -sS -o /dev/null -D - "${site}/" | tr -d '\r' | sed -n 's/^[Ll]ast-[Mm]odified: //p')

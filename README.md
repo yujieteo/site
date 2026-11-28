@@ -14,7 +14,7 @@ Use a dedicated output directory. The build replaces its contents after renderin
 ## Check a change
 
 - `bun test` is the fast check. It builds the whole site into a temporary folder.
-- `scripts/check.sh` runs every check: `bun test`, the Python tests, shellcheck, ruff and the type check (`tsconfig.json`, with pinned TypeScript). It exits non-zero if any check fails, and a skipped Python test counts as a failure.
+- `scripts/check.sh` runs every check: `bun test`, the Python tests, shellcheck, ruff and the type check (`tsconfig.json`, with pinned TypeScript). It exits non-zero if any check fails.
 - The Python tests need these packages:
   - `uv run --no-project --with numpy --with openpyxl python -m unittest discover -s scripts/prices`
   - `uv run --no-project --with beautifulsoup4 python -m unittest discover -s scripts/tampines`
@@ -38,14 +38,14 @@ The build publishes each file as `/notes/PART.txt`, because the server sends `.t
 
 `/llms.txt` lists every post and table. `src/api.ts` cuts each post into one file per `##` and `###` heading, never by length, and gives sizes in bytes. `src/tables.ts` defines every table once: the same definition writes the TSV, checks every cell's type, and writes its entry in `/api/datapackage.json` (Frictionless Table Schema). Every row has `as_of` and a source. `src/blame.ts` dates rows that have no date of their own by the day their line last changed in git, so a build needs the git history. `/api/manifest.json` gives every file's bytes, SHA-256 and as-of date.
 
-- Columns are only added, at the end of a table. `tests/schema.test.ts` holds the tables to `tests/schema-frozen.json`. To add a column, append it, raise `SCHEMA_VERSION`, add a `CHANGELOG` entry in `src/api.ts`, and append it to the frozen file.
-- `bun test` runs that check and the bad notes lines in `tests/notes/bad.txt`, each of which must stop the build. `tests/notes/gaps.txt` lists bad lines the rules do not catch yet. It also builds the whole site and checks it before a release: every page has one `h1`, a `lang` and a `title`, and every link inside the site and every `#` target resolves.
-- After a deploy, run `bun scripts/api/verify.ts` and `uvx --from 'frictionless==5.18.0' frictionless validate https://teoyujie.org/api/datapackage.json`.
-- `tests/questions/`: `derive.ts` writes 30 questions with answers taken from the source data, `run.py` records a model answering them from `/llms.txt` alone, and `score.py` scores exact match, tokens fetched, date cited, and whether each cited URL was successfully fetched.
+- `tests/schema.test.ts` checks that every deployed table has `as_of` and a `source` or `url` column.
+- `bun test` runs that check and the bad notes lines in `tests/notes/bad.txt`, each of which must stop the build. It also builds the whole site and checks it before a release: every page has one `h1`, a `lang` and a `title`, and every link inside the site and every `#` target resolves.
+- After a deploy, run `bun scripts/api/verify.ts`.
+- `tests/questions/`: `derive.ts` writes questions with answers taken from the source data, `run.py` records a model answering them from `/llms.txt` alone, and `score.py` scores exact match, tokens fetched, date cited, and whether each cited URL was successfully fetched.
 
 ## Deploy
 
-1. Install Bun 1.4.4.
+1. Install Bun 1.3+.
 2. Commit to `main`.
 3. Turn on the VPN.
 4. Run `scripts/deploy.sh`. It runs `bun test`, builds the site, sends it, and checks the key pages: each must answer 200 with its security and cache headers, a repeat request must get 304, and the live manifest must name the commit.

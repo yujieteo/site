@@ -3,7 +3,6 @@
 The last test runs check.main() offline and needs beautifulsoup4, as check.py does.
 """
 import contextlib
-import importlib.util
 import io
 from pathlib import Path
 import tempfile
@@ -80,7 +79,6 @@ class EventDatesTest(unittest.TestCase):
         self.assertEqual(read_event_dates(Path("/nonexistent/closure-dates-reviewed.tsv"), {"p1"}), {})
 
 
-@unittest.skipUnless(importlib.util.find_spec("bs4"), "needs beautifulsoup4")
 class CheckerRunTest(unittest.TestCase):
     """Two checker runs: a closure seen on the deadline, then a later closure seen the day after."""
 

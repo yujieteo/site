@@ -13,7 +13,7 @@ URL = "https://example.invalid/Page?version=1"
 
 class ScoreSourceTest(unittest.TestCase):
     def test_source_fetched_requires_a_matching_success(self):
-        question = json.loads((HERE / "questions.jsonl").read_text().splitlines()[0])
+        question = {"id": "sample-q", "answer": "42", "kind": "integer", "as_of": "2026-11-01"}
         prefix = f"ANSWER: {question['answer']}\n"
         if question["as_of"]:
             prefix += f"AS_OF: {question['as_of']}\n"
@@ -37,9 +37,11 @@ class ScoreSourceTest(unittest.TestCase):
                  "reply": prefix + source, "fetches": [{"url": url, "status": status, "bytes": 10}]}
                 for name, source, url, status, _ in cases
             ]
+            qfile = Path(tmp) / "questions.jsonl"
+            qfile.write_text(json.dumps(question) + "\n")
             run.write_text("".join(json.dumps(row) + "\n" for row in rows))
             result = subprocess.check_output(
-                [sys.executable, "-I", str(HERE / "score.py"), tmp], text=True,
+                [sys.executable, "-I", str(HERE / "score.py"), tmp, str(qfile)], text=True,
             )
         self.assertIn("source fetched", result.splitlines()[0])
         scored = {cols[2]: cols for row in result.splitlines() if row.startswith("sample ")

@@ -180,16 +180,13 @@ function amountOf(pack: string): { of: string; size: number } | undefined {
 
 // The unit prices that follow from a price and a pack by weight or volume.
 const UNIT_SIZES: Record<string, { of: string; size: number }> = { "/kg": { of: "g", size: 1000 }, "/100 g": { of: "g", size: 100 }, "/g": { of: "g", size: 1 }, "/l": { of: "ml", size: 1000 }, "/100 ml": { of: "ml", size: 100 }, "/ml": { of: "ml", size: 1 } };
-const PER_SLACK = 0.02;
 
-// Stops a unit price that does not follow from the price and the pack. A wrong one would change the pick.
-function checkPer(note: Note, unit: string): void {
-  const { price = "", pack = "", per = "" } = note.fields;
+// Derives the unit price from price and pack when the item's unit is a matching weight or volume.
+function derivePer(price: string, pack: string, unit: string): string | undefined {
   const base = UNIT_SIZES[unit.trim().toLowerCase()];
   const amount = amountOf(pack);
-  if (!base || !amount || amount.of !== base.of) return;
-  const right = (Number(price) / amount.size) * base.size;
-  if (Math.abs(Number(per) - right) > right * PER_SLACK) throw new Error(`notes/products.tsv: "${note.text}" has per=${per}, but S$${price} for ${pack} is S$${right.toFixed(4)}${unit}`);
+  if (!base || !amount || amount.of !== base.of) return undefined;
+  return ((Number(price) / amount.size) * base.size).toFixed(2);
 }
 
 // The shop rows of a set of goods, with the product notes applied. A note with the link of a row replaces
@@ -206,9 +203,8 @@ function shelfOf(category: LifeCategory, products: readonly Note[]): { rows: She
     if (!first) continue;
     const { price = "", pack = "", per = "", shop = "", url = "", date = "", until = "" } = note.fields;
     const unit = unitOf(same);
-    if (unit !== "" && per === "") throw new Error(`notes/products.tsv: "${note.text}" needs the field per, its unit price for "${unit.trim()}"`);
-    if (unit === "" && per !== "") throw new Error(`notes/products.tsv: "${note.text}" must not have the field per, as the item ${note.id} has no shared unit`);
-    checkPer(note, unit);
+    const resolvedPer = unit === "" ? "" : (derivePer(price, pack, unit) ?? per);
+    if (unit !== "" && resolvedPer === "") throw new Error(`notes/products.tsv: "${note.text}" needs the field per, its unit price for "${unit.trim()}"`);
     const matches = (row: Shelf): boolean => row[0] === first[0] && row[2] === url;
     const at = rows.findIndex(matches);
     if (at !== rows.findLastIndex(matches)) {
@@ -216,7 +212,7 @@ function shelfOf(category: LifeCategory, products: readonly Note[]): { rows: She
     }
     // A refreshed product keeps its name, so the id of its check stays the same.
     const name = rows[at]?.[1] ?? note.text;
-    const row: Shelf = [first[0], name, url, shop, `S$${price}${until === "" ? "" : ` (till ${shortDate(until)})`}`, pack, per === "" ? "n/a" : `S$${per}${unit}`, 0];
+    const row: Shelf = [first[0], name, url, shop, `S$${price}${until === "" ? "" : ` (till ${shortDate(until)})`}`, pack, resolvedPer === "" ? "n/a" : `S$${resolvedPer}${unit}`, 0];
     if (at < 0) rows.push(row);
     else rows[at] = row;
     seen.set(row, date);

@@ -29,33 +29,25 @@ export interface Heading {
 
 const WORDS_PER_MINUTE = 220;
 
-function isDraft(text: string): boolean | undefined {
-  try {
-    const parsed: unknown = Bun.YAML.parse(text);
-    if (typeof parsed !== "object" || parsed === null || Array.isArray(parsed)) return undefined;
-    if (!("draft" in parsed)) return false;
-    return typeof parsed.draft === "boolean" ? parsed.draft : undefined;
-  } catch {
-    return undefined;
-  }
-}
-
 export function parsePost(slug: string, raw: string): Post {
   raw = raw.replaceAll("\r\n", "\n");
   if (!raw.startsWith("---\n") || !raw.includes("\n---\n", 3)) throw new Error(`${slug}: missing front matter delimiter`);
   const parts = raw.split("\n---\n");
   const head = (parts[0] ?? "").replace(/^---\n/, "");
-  const draft = isDraft(head);
-  if (draft === undefined) throw new Error(`${slug}: expected YAML front matter with a boolean draft field when present`);
-  const post: Post = { slug, title: "", date: "", draft, split: false, summary: [], source: parts.slice(1).join("\n---\n").trim() };
+  const post: Post = { slug, title: "", date: "", draft: false, split: false, summary: [], source: parts.slice(1).join("\n---\n").trim() };
   for (const line of head.split("\n")) {
     const at = line.indexOf(": ");
+    if (at < 0) continue;
     const key = line.slice(0, at);
     const value = line.slice(at + 2).trim();
     if (key === "title") post.title = value;
     if (key === "date") post.date = value;
     if (key === "summary") post.summary.push(value);
     if (key === "split") post.split = value === "true";
+    if (key === "draft") {
+      if (value !== "true" && value !== "false") throw new Error(`${slug}: draft must be true or false`);
+      post.draft = value === "true";
+    }
   }
   if (post.title === "" || post.date === "" || post.summary.length === 0) throw new Error(`${slug}: a post needs title, date and summary`);
   return post;

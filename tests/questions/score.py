@@ -16,7 +16,8 @@ from urllib.parse import urlsplit
 
 HERE = pathlib.Path(__file__).resolve().parent
 runs = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "runs"
-questions = {q["id"]: q for q in (json.loads(l) for l in (HERE / "questions.jsonl").read_text().splitlines() if l)}
+questions_path = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else HERE / "questions.jsonl"
+questions = {q["id"]: q for q in (json.loads(l) for l in questions_path.read_text().splitlines() if l)}
 try:
     import tiktoken
     enc = tiktoken.get_encoding("o200k_base")

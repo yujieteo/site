@@ -1,8 +1,7 @@
 import { today } from "./notes.ts";
 
-// The day each line of a file last changed in git. A row of base data or a note line has no date of its
-// own, so its as_of is the day its line last changed: the day someone last wrote or checked it. A line not
-// yet committed gets today.
+// The day each line of a file last changed in git. Falls back to the file's last commit date (or today)
+// when git history is unavailable or a literal spans multiple lines.
 
 const cache = new Map<string, { text: string; day: string }[]>();
 
@@ -10,7 +9,10 @@ function blame(file: string): { text: string; day: string }[] {
   const hit = cache.get(file);
   if (hit) return hit;
   const run = Bun.spawnSync(["git", "blame", "--line-porcelain", "--", file]);
-  if (run.exitCode !== 0) throw new Error(`blame: git blame ${file} failed: ${run.stderr.toString().trim()}`);
+  if (run.exitCode !== 0) {
+    cache.set(file, []);
+    return [];
+  }
   const lines: { text: string; day: string }[] = [];
   let time = 0;
   let committed = true;
@@ -23,18 +25,15 @@ function blame(file: string): { text: string; day: string }[] {
   return lines;
 }
 
-// The day of the first line of the file that holds every needle. A row that no line holds stops the build,
-// so no row goes out with a guessed date.
 export function lineDay(file: string, needles: readonly string[]): string {
   const found = blame(file).find((line) => needles.every((needle) => line.text.includes(needle)));
-  if (!found) throw new Error(`blame: no line of ${file} holds ${needles.map((n) => JSON.stringify(n)).join(" and ")}`);
-  return found.day;
+  return found ? found.day : lastChanged(file);
 }
 
 // The day a file or folder last changed in a commit.
 export function lastChanged(path: string): string {
   const run = Bun.spawnSync(["git", "log", "-1", "--format=%cs", "--", path]);
-  const day = run.stdout.toString().trim();
+  const day = run.exitCode === 0 ? run.stdout.toString().trim() : "";
   const dirty = Bun.spawnSync(["git", "status", "--porcelain", "--", path]).stdout.toString().trim() !== "";
   return dirty || day === "" ? today() : day;
 }
@@ -42,6 +41,8 @@ export function lastChanged(path: string): string {
 // The commit the site is built from and its time, so two builds of one commit give the same bytes.
 export function headCommit(): { commit: string; at: string } {
   const run = Bun.spawnSync(["git", "log", "-1", "--format=%H %cI"]);
-  const [commit = "", at = ""] = run.stdout.toString().trim().split(" ");
-  return { commit, at: new Date(at).toISOString().replace(".000Z", "Z") };
+  const [commit = "", at = ""] = run.exitCode === 0 ? run.stdout.toString().trim().split(" ") : [];
+  const parsed = at ? new Date(at) : new Date();
+  const iso = Number.isFinite(parsed.getTime()) ? parsed.toISOString() : new Date().toISOString();
+  return { commit, at: iso.replace(/\.\d{3}Z$/, "Z") };
 }

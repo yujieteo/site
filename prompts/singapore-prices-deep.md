@@ -33,7 +33,7 @@ Methods
 Proof that doesn't rest on your judgment or mine
 - Dated, checkable calls in notes/calls.tsv, scored by a script against SingStat
   (notes/outcomes.tsv, /calls/). Never edit a past call.
-- Quality claims cite CASE, SFA, HSA or NEA only.
+- Quality claims cite official or credible independent sources (such as CASE, SFA, HSA, NEA, or lab tests).
 ```
 
 ## The pipeline

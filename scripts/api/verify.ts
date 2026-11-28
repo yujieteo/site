@@ -1,7 +1,6 @@
 // Checks a site's static and live manifests. Every listed file must match its SHA-256; static files
 // must also match their listed byte size. For a static preview with no live manifest, opt in to skipping
 // a 404. Run: bun scripts/api/verify.ts [https://teoyujie.org] [--allow-missing-feeds]
-// For the tables' types, also run: uvx --from 'frictionless==5.18.0' frictionless validate https://teoyujie.org/api/datapackage.json
 
 import { createHash } from "node:crypto";
 

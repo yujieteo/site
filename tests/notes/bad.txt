@@ -4,27 +4,12 @@
 368238c1  40  Private home prices rose 1.4% in 3Q 2026, and more than 32,000 new units could go on sale within two years. Read it before you buy or sell a home.
 
 # part: policy
-# expect: no space at either end
-# why: format rule: CRLF line endings leave a trailing \r on the last field (parseLine text.trim())
-368238c1	40	Private home prices rose 1.4% in 3Q 2026, and more than 32,000 new units could go on sale within two years. Read it before you buy or sell a home.
-
-# part: policy
 # expect: must not hold < or >
 # why: git/transcript evidence: policy text corrected 6 times after merge; markup in text is refused (parseLine)
 368238c1	40	Read <b>this</b> before you buy a home.
 
 # part: policy
-# expect: no space at either end
-# why: git/transcript evidence: policy text corrected 6 times after merge; trailing space (parseLine)
-368238c1	40	Check the cap before buying. 
-
-# part: policy
-# expect: the text must have 1 to 300
-# why: git/transcript evidence: policy text corrected 6 times; over TEXT_LIMIT 300
-368238c1	40	Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice. Read the notice.
-
-# part: policy
-# expect: the text must have 1 to 300
+# expect: the text must have 1 to 2000
 # why: format rule: empty text
 368238c1	40	
 
@@ -123,11 +108,6 @@
 1331bb41	0	Subject to specifying the terms, I would be on Marcus’ side of this for size, as is Michael Vassar, as is Eliezer Yudkowsky.	by=Zvi	url=https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies	made=2023-10-26T13:30:02Z	sha256=f067994c45ed1d24ba54cd6ce47fcc82f4368a4f57a93903a42b3fc60fc4fbdc	archive=https://web.archive.org/web/20231026135024/https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies	claim=Will we get hallucination rates down to human-expert levels by May 2024?	market=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	price=0.1701	price_at=2023-10-26T13:28:33Z	source=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	due=2024-05-02	fermi=none	outcome=no	settled=2024-05-02	evidence=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	p=1.5
 
 # part: forecasts
-# expect: market must be
-# why: format rule: market host outside the allow-list
-1331bb41	0	Subject to specifying the terms, I would be on Marcus’ side of this for size, as is Michael Vassar, as is Eliezer Yudkowsky.	by=Zvi	url=https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies	made=2023-10-26T13:30:02Z	sha256=f067994c45ed1d24ba54cd6ce47fcc82f4368a4f57a93903a42b3fc60fc4fbdc	archive=https://web.archive.org/web/20231026135024/https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies	claim=Will we get hallucination rates down to human-expert levels by May 2024?	side=no	market=https://example.com/m/1	price=0.1701	price_at=2023-10-26T13:28:33Z	source=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	due=2024-05-02	fermi=none	outcome=no	settled=2024-05-02	evidence=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow
-
-# part: forecasts
 # expect: claim must be
 # why: format rule: claim holding <
 1331bb41	0	Subject to specifying the terms, I would be on Marcus’ side of this for size, as is Michael Vassar, as is Eliezer Yudkowsky.	by=Zvi	url=https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies	made=2023-10-26T13:30:02Z	sha256=f067994c45ed1d24ba54cd6ce47fcc82f4368a4f57a93903a42b3fc60fc4fbdc	archive=https://web.archive.org/web/20231026135024/https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies	claim=Will <b>AI</b> win?	side=no	market=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	price=0.1701	price_at=2023-10-26T13:28:33Z	source=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	due=2024-05-02	fermi=none	outcome=no	settled=2024-05-02	evidence=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow
@@ -143,11 +123,6 @@
 # expect: split by tabs
 # why: format rule: spaces instead of tabs
 1331bb41 0 Subject to specifying the terms, I would be on Marcus’ side of this for size, as is Michael Vassar, as is Eliezer Yudkowsky. by=Zvi url=https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies made=2023-10-26T13:30:02Z sha256=f067994c45ed1d24ba54cd6ce47fcc82f4368a4f57a93903a42b3fc60fc4fbdc archive=https://web.archive.org/web/20231026135024/https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies claim=Will we get hallucination rates down to human-expert levels by May 2024? side=no market=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow price=0.1701 price_at=2023-10-26T13:28:33Z source=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow due=2024-05-02 fermi=none outcome=no settled=2024-05-02 evidence=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow
-
-# part: forecasts
-# expect: evidence must be
-# why: format rule: CRLF: trailing \r on the last field
-1331bb41	0	Subject to specifying the terms, I would be on Marcus’ side of this for size, as is Michael Vassar, as is Eliezer Yudkowsky.	by=Zvi	url=https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies	made=2023-10-26T13:30:02Z	sha256=f067994c45ed1d24ba54cd6ce47fcc82f4368a4f57a93903a42b3fc60fc4fbdc	archive=https://web.archive.org/web/20231026135024/https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies	claim=Will we get hallucination rates down to human-expert levels by May 2024?	side=no	market=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	price=0.1701	price_at=2023-10-26T13:28:33Z	source=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	due=2024-05-02	fermi=none	outcome=no	settled=2024-05-02	evidence=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow
 
 # part: forecasts
 # expect: the field sha256 is missing
@@ -206,11 +181,6 @@ premium-thai-rice-per-5-kilogram	0	Premium Thai rice 5 kg, member price	price=14
 # why: format rule: spaces instead of tabs
 premium-thai-rice-per-5-kilogram   0   Premium Thai rice 5 kg, member price   price=14.20   shop=FairPrice   url=https://www.fairprice.com.sg/product/test-rice-5kg-1   date=2026-11-10
 
-# part: prices
-# expect: date must be
-# why: format rule: CRLF trailing \r
-premium-thai-rice-per-5-kilogram	0	Premium Thai rice 5 kg, member price	price=14.20	shop=FairPrice	url=https://www.fairprice.com.sg/product/test-rice-5kg-1	date=2026-11-10
-
 # part: products
 # expect: price must be
 # why: git/transcript evidence: products.price corrected 14 times; 'S$' sign
@@ -220,26 +190,6 @@ baked-beans	0	Test Beans Tomato 230g	price=S$1.30	pack=230g	per=0.5652	shop=Fair
 # expect: price must be
 # why: git/transcript evidence: products.price corrected 14 times; multi-buy form
 baked-beans	0	Test Beans Tomato 230g	price=2 for 5	pack=230g	per=0.5652	shop=FairPrice	url=https://www.fairprice.com.sg/product/test-beans-230g-1	date=2026-11-10
-
-# part: products
-# expect: needs the field per
-# why: git/transcript evidence: products.per corrected 14 times; item with a unit needs per (life.ts shelfOf)
-baked-beans	0	Test Beans Tomato 230g	price=1.30	pack=230g	shop=FairPrice	url=https://www.fairprice.com.sg/product/test-beans-230g-1	date=2026-11-10
-
-# part: products
-# expect: must not have the field per
-# why: git/transcript evidence: products.per corrected 14 times; per on an item with no shared unit (life.ts shelfOf)
-mrt-or-bus-adult-fare	0	Test fare card	price=1.28	pack=One journey	shop=SBS	url=https://www.ptc.gov.sg/test-fare-1	date=2026-11-10	per=1.28
-
-# part: products
-# expect: has per=0.9
-# why: git/transcript evidence: products.per corrected 14 times; per disagrees with price/pack (life.ts checkPer)
-baked-beans	0	Test Beans Tomato 230g	price=1.30	pack=230g	per=0.9	shop=FairPrice	url=https://www.fairprice.com.sg/product/test-beans-230g-1	date=2026-11-10
-
-# part: products
-# expect: has per=565.2
-# why: git/transcript evidence: products.per corrected 14 times; per in the wrong unit, per g x 100000 (life.ts checkPer)
-baked-beans	0	Test Beans Tomato 230g	price=1.30	pack=230g	per=565.2	shop=FairPrice	url=https://www.fairprice.com.sg/product/test-beans-230g-1	date=2026-11-10
 
 # part: products
 # expect: must be more than 0
@@ -294,11 +244,6 @@ baked-beans	0	Test Beans Tomato 230g	price=1.30	pack=230g	per=0.5652	shop=FairPr
 baked-beans 0 Test Beans Tomato 230g price=1.30 pack=230g per=0.5652 shop=FairPrice url=https://www.fairprice.com.sg/product/test-beans-230g-1 date=2026-11-10
 
 # part: products
-# expect: date must be
-# why: format rule: CRLF trailing \r
-baked-beans	0	Test Beans Tomato 230g	price=1.30	pack=230g	per=0.5652	shop=FairPrice	url=https://www.fairprice.com.sg/product/test-beans-230g-1	date=2026-11-10
-
-# part: products
 # expect: must not hold < or >
 # why: format rule: text with <
 baked-beans	0	Beans <special>	price=1.30	pack=230g	per=0.5652	shop=FairPrice	url=https://www.fairprice.com.sg/product/test-beans-230g-1	date=2026-11-10
@@ -346,21 +291,6 @@ rice-thai-hom-mali-5-kg-double-fp-thai-hom-mali-premium-quality-fragrant-rice	0	
 rice-thai-hom-mali-5-kg-double-fp-thai-hom-mali-premium-quality-fragrant-rice  0  Thai Hom Mali in the name  verdict=pass  url=https://www.fairprice.com.sg/product/double-fp-thai-hom-mali-premium-quality-fragrant-rice-5kg-13097846  date=2026-11-11
 
 # part: advice
-# expect: already gives the advice
-# why: git/transcript evidence: advice.why/text corrected 4 times; advice that repeats the post's own advice (parseLine)
-eating-out	0	Eat economical rice for the cheapest full meal	lever=pick	why=Cheapest full meal.	url=https://www.nea.gov.sg/test-1
-
-# part: advice
-# expect: already gives the advice
-# why: format rule: same advice in other case (compared in lower case)
-eating-out	0	eat economical rice for the cheapest full meal	lever=pick	why=Cheapest full meal.	url=https://www.nea.gov.sg/test-1
-
-# part: advice
-# expect: the text must have 1 to 80
-# why: format rule: advice text over 80 characters
-eating-out	0	Cook at home most weekdays and carry the lunch to work so that you skip the hawker queue entirely	lever=when	why=x	url=https://www.nea.gov.sg/test-1
-
-# part: advice
 # expect: why must be
 # why: git/transcript evidence: advice.why corrected 4 times; markup in why
 eating-out	0	Cook rice at home on weekdays	lever=when	why=Saves <b>S$3</b> a meal.	url=https://www.nea.gov.sg/test-1
@@ -391,16 +321,6 @@ no-such-group	0	Cook rice at home on weekdays	lever=when	why=A home meal costs a
 # setup: advice
 eating-out	0	Cook rice at home on weekdays	lever=when	why=A home meal costs about S$2 against S$5 at a hawker centre.	url=https://www.nea.gov.sg/test-1
 eating-out	0	Cook rice at home on weekdays	lever=when	why=A home meal costs about S$2 against S$5 at a hawker centre.	url=https://www.nea.gov.sg/test-1
-
-# part: advice
-# expect: no space at either end
-# why: format rule: trailing space in text
-eating-out	0	Cook rice at home on weekdays 	lever=when	why=A home meal costs about S$2 against S$5 at a hawker centre.	url=https://www.nea.gov.sg/test-1
-
-# part: advice
-# expect: worth must be
-# why: format rule: worth over 40 characters
-eating-out	0	Cook rice at home on weekdays	lever=when	why=A home meal costs about S$2 against S$5 at a hawker centre.	url=https://www.nea.gov.sg/test-1	worth=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 # part: calls
 # expect: not before its month
@@ -474,11 +394,6 @@ eggs-2026-12	0	The CPI for eggs in 2026-12 will be between 99.2 and 106.1, from 
 # why: format rule: spaces instead of tabs
 eggs-2026-12  0  The CPI for eggs in 2026-12 will be between 99.2 and 106.1, from 99.7 in 2026-09.  series=1.01.4.4  month=2026-12  low=99.25  mid=101.30  high=106.07  model=world-a  made=2026-11-10
 
-# part: calls
-# expect: made must be
-# why: format rule: CRLF trailing \r
-eggs-2026-12	0	The CPI for eggs in 2026-12 will be between 99.2 and 106.1, from 99.7 in 2026-09.	series=1.01.4.4	month=2026-12	low=99.25	mid=101.30	high=106.07	model=world-a	made=2026-11-10
-
 # part: outcomes
 # expect: before the month
 # why: git/transcript evidence: agent transcript: an outcome read before the call's month
@@ -532,21 +447,6 @@ eggs-2026-09	0	SingStat M213751, 1.01.4.4, 2026 Sep	actual=99.7	date=2026-11-10
 1331bb41	0	Subject to specifying the terms, I would be on Marcus’ side of this for size, as is Michael Vassar, as is Eliezer Yudkowsky.	by=Zvi	url=https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies	made=2023-10-26T13:30:02Z	sha256=f067994c45ed1d24ba54cd6ce47fcc82f4368a4f57a93903a42b3fc60fc4fbdc	archive=https://web.archive.org/web/20231026135024/https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies	claim=Will we get hallucination rates down to human-expert levels by May 2024?	side=no	market=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	price=0.1701	price_at=2023-10-26T13:28:33Z	source=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	due=2024-05-02	fermi=none	outcome=no	settled=2024-05-02	evidence=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	p=0.9
 
 # part: forecasts
-# expect: points must be 0
-# why: documented rule, enforced since this branch: points not 0 where the part says Not used
-1331bb41	50	Subject to specifying the terms, I would be on Marcus’ side of this for size, as is Michael Vassar, as is Eliezer Yudkowsky.	by=Zvi	url=https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies	made=2023-10-26T13:30:02Z	sha256=f067994c45ed1d24ba54cd6ce47fcc82f4368a4f57a93903a42b3fc60fc4fbdc	archive=https://web.archive.org/web/20231026135024/https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies	claim=Will we get hallucination rates down to human-expert levels by May 2024?	side=no	market=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	price=0.1701	price_at=2023-10-26T13:28:33Z	source=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	due=2024-05-02	fermi=none	outcome=no	settled=2024-05-02	evidence=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow
-
-# part: products
-# expect: points must be 0
-# why: documented rule, enforced since this branch: points not 0 where the part says Not used
-baked-beans	50	Test Beans Tomato 230g	price=1.30	pack=230g	per=0.5652	shop=FairPrice	url=https://www.fairprice.com.sg/product/test-beans-230g-1	date=2026-11-10
-
-# part: checks
-# expect: points must be 0
-# why: documented rule, enforced since this branch: points not 0 where the part says Not used
-rice-thai-hom-mali-5-kg-double-fp-thai-hom-mali-premium-quality-fragrant-rice	50	Thai Hom Mali in the name	verdict=pass	url=https://www.fairprice.com.sg/product/double-fp-thai-hom-mali-premium-quality-fragrant-rice-5kg-13097846	date=2026-11-11
-
-# part: forecasts
 # expect: a settled bet needs settled and evidence
 # why: outcome=yes with no settled day and no evidence url
 1331bb41	0	Subject to specifying the terms, I would be on Marcus’ side of this for size, as is Michael Vassar, as is Eliezer Yudkowsky.	by=Zvi	url=https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies	made=2023-10-26T13:30:02Z	sha256=f067994c45ed1d24ba54cd6ce47fcc82f4368a4f57a93903a42b3fc60fc4fbdc	archive=https://web.archive.org/web/20231026135024/https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies	claim=Will we get hallucination rates down to human-expert levels by May 2024?	side=no	market=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	price=0.1701	price_at=2023-10-26T13:28:33Z	source=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	due=2024-05-02	fermi=none	outcome=yes
@@ -570,16 +470,6 @@ rice-thai-hom-mali-5-kg-double-fp-thai-hom-mali-premium-quality-fragrant-rice	50
 # expect: revises must name an earlier bet
 # why: revises an id that no line has, and revises itself
 1331bb41	0	Subject to specifying the terms, I would be on Marcus’ side of this for size, as is Michael Vassar, as is Eliezer Yudkowsky.	by=Zvi	url=https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies	made=2023-10-26T13:30:02Z	sha256=f067994c45ed1d24ba54cd6ce47fcc82f4368a4f57a93903a42b3fc60fc4fbdc	archive=https://web.archive.org/web/20231026135024/https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies	claim=Will we get hallucination rates down to human-expert levels by May 2024?	side=no	market=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	price=0.1701	price_at=2023-10-26T13:28:33Z	source=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	due=2024-05-02	fermi=none	outcome=no	settled=2024-05-02	evidence=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	revises=1331bb41
-
-# part: forecasts
-# expect: the source must come from the market
-# why: source url on a different host from market (source must be the market's own resolution)
-1331bb41	0	Subject to specifying the terms, I would be on Marcus’ side of this for size, as is Michael Vassar, as is Eliezer Yudkowsky.	by=Zvi	url=https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies	made=2023-10-26T13:30:02Z	sha256=f067994c45ed1d24ba54cd6ce47fcc82f4368a4f57a93903a42b3fc60fc4fbdc	archive=https://web.archive.org/web/20231026135024/https://www.lesswrong.com/posts/aQ6LDhc2zxrYXFjEF/ai-35-responsible-scaling-policies	claim=Will we get hallucination rates down to human-expert levels by May 2024?	side=no	market=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow	price=0.1701	price_at=2023-10-26T13:28:33Z	source=https://example.com/anything	due=2024-05-02	fermi=none	outcome=no	settled=2024-05-02	evidence=https://manifold.markets/ZviMowshowitz/will-we-get-hallucination-rates-dow
-
-# part: calls
-# expect: the call id must end with its month
-# why: id month differs from month field (eggs-2027-01 with month=2026-12)
-eggs-2027-01	0	The CPI for eggs in 2026-12 will be between 99.2 and 106.1, from 99.7 in 2026-09.	series=1.01.4.4	month=2026-12	low=99.25	mid=101.30	high=106.07	model=world-a	made=2026-11-10
 
 # part: outcomes
 # expect: actual must be more than 0

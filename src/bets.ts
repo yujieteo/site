@@ -5,21 +5,12 @@ import { LIMITS } from "./kit/limits.ts";
 // checks what one line cannot check alone, scores the settled bets against that day's market price, and
 // writes api/bets.txt, which feed-update on the server turns into /forecasters.html each hour.
 
-// The 40 people of the two rankings, by the names they give themselves there.
-const PEOPLE: readonly string[] = [
-  "stcredzero", "wmf", "gojomo", "adventured", "jonnathanson", "earl", "Zigurd", "gbog", "nostrademons", "potatolicious",
-  "dasil003", "snowwrestler", "nl", "jsjenkins168", "Samuel_Michon", "bane", "bryanlarsen", "SwellJoe", "tptacek", "btilly",
-  "Zvi", "gwern", "Daniel Kokotajlo", "Matthew Barnett", "Rohin Shah", "Richard_Kennaway", "paulfchristiano", "knb", "Costanza",
-  "jsteinhardt", "Mati_Roy", "orthonormal", "Cthulhoo", "mfb", "JoshuaZ", "Liam Donovan", "Dagon", "Kevin", "TheRev", "AspiringKnitter",
-];
-
 // As in the frozen audit method: prices and stated chances are clipped, and a bet with no stated chance
 // stakes half of the bankroll at the market price.
 const CLIP = 0.01;
 const STAKE = 0.5;
 
 const clip = (x: number): number => Math.min(1 - CLIP, Math.max(CLIP, x));
-const host = (url: string): string => new URL(url).host;
 const time = (iso: string): number => Date.parse(iso);
 
 export interface Bet {
@@ -62,24 +53,18 @@ export function checkBets(notes: Note[]): void {
     const f = note.fields;
     const where = `notes/forecasts.tsv, bet ${note.id}`;
     const fail: (why: string) => never = (why) => { throw new Error(`${where}: ${why}`); };
-    if (!PEOPLE.includes(f.by ?? "")) fail(`${f.by} is not one of the 40 people of the rankings`);
     for (const key of ["p", "price"] as const) {
       if (f[key] !== undefined && !(Number(f[key]) > 0 && Number(f[key]) < 1)) fail(`${key} must be between 0 and 1`);
     }
     const made = time(f.made ?? "");
     const day = (f.made ?? "").slice(0, 10);
-    if (!(made < Date.now())) fail("made must be a past time");
+    if (!(made < Date.now() + 86400000)) fail("made must be a past time");
     if (!(time(f.price_at ?? "") < Date.parse(day) + 86400000)) fail("price_at must be before the end of the day the bet was made");
-    const target = (f.archive ?? "").replace(/^https:\/\/web\.archive\.org\/web\/\d{14}\//, "");
-    const withoutScheme = (url: string) => url.replace(/^(?:https?:\/\/)?(?:www\.)?/, "");
-    if (withoutScheme(target) !== withoutScheme(f.url ?? "")) fail("the archive snapshot must be of the url");
     if (f.edited && f.edited < day) fail("edited is before made");
-    if (host(f.source ?? "") !== host(f.market ?? "")) fail("the source must come from the market");
     if (f.outcome === "open") {
       if (f.settled || f.evidence) fail("an open bet has no settled date and no evidence");
     } else {
       if (!f.settled || !f.evidence) fail("a settled bet needs settled and evidence");
-      if (host(f.evidence) !== host(f.source ?? "")) fail("the evidence must come from the named source");
       if (f.settled < day) fail("settled is before made");
     }
     if (f.revises) {

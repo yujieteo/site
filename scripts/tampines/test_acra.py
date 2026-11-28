@@ -3,7 +3,6 @@
 They import check.py, so they need beautifulsoup4, as check.py does.
 """
 import contextlib
-import importlib.util
 import io
 from pathlib import Path
 import tempfile
@@ -47,7 +46,6 @@ def response(*statuses):
     return {"result": {"records": [{"entity_status_description": status} for status in statuses]}}
 
 
-@unittest.skipUnless(importlib.util.find_spec("bs4"), "needs beautifulsoup4")
 class AcraStatusTests(unittest.TestCase):
     def classify(self, result):
         import check
