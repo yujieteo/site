@@ -743,6 +743,22 @@
 
 - [Allen Hatcher, Algebraic Topology, Cambridge University Press (2002), Corollary 2.25](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
 
+### Chiral symmetry makes one-dimensional gapped Hamiltonians loops of invertible matrices
+
+**Remember:** Chiral symmetry leaves one block h, and det h winds.
+
+*True by definition.* MSC 55N15 (Topological K-theory), 81Q10. arXiv math-ph, cond-mat.mes-hall. Level 3: graduate.
+
+**Definition.** A Hermitian matrix H on ℂⁿ ⊕ ℂⁿ has chiral symmetry if S H S⁻¹ = −H for S = diag(1, −1). Then the diagonal blocks of H vanish, the off-diagonal blocks are h and h\*, and H is gapped exactly when h is invertible.
+
+**Problem.** Gapped chiral Bloch Hamiltonians k ↦ H(k) over the circle are classified, up to gapped chiral deformation, by the winding number of det h(k) around 0. So the phases form ℤ.
+
+**How the definition helps.** Anticommuting with S kills the diagonal blocks, and H² = diag(h\*h, hh\*), so gapped chiral families are exactly loops in GL<sub>n</sub>(ℂ). The group GL<sub>n</sub>(ℂ) is connected with abelian fundamental group ℤ, detected by det, so free homotopy classes of loops are winding numbers (our own). The work moves into the stable statement K¹(S¹) ≅ ℤ and into the count of edge states, which is the Toeplitz index theorem.
+
+**nLab:** [Su-Schrieffer-Heeger model](https://ncatlab.org/nlab/show/Su-Schrieffer-Heeger+model). It says: “has a non-trivial homotopy class and hence describes a topological insulator phase, namely it has Hopf degree ("winding number") equal to ±1 (depending on conventions)”
+
+**Sources:** none listed. No primary source with a working link was found.
+
 ### Defining reduced K-theory as a kernel makes it a direct summand
 
 **Remember:** Restriction to a point has a section given by trivial bundles.
@@ -758,6 +774,26 @@
 **nLab:** [topological K-theory](https://ncatlab.org/nlab/show/topological+K-theory). It says: “The kernel of this map is called the reduced K-theory group”
 
 **Sources:** none listed. No primary source with a working link was found.
+
+### Defining Â through the KO orientation makes it even in dimensions 8k+4
+
+**Remember:** In degree 8k+4, real K-theory lands on even complex classes.
+
+*True by definition.* MSC 55N15 (Topological K-theory), 57R15, 58J20. arXiv math.AT, math.GT. Level 3: graduate.
+
+**Definition.** The Atiyah–Bott–Shapiro orientation is a map of ring spectra MSpin → KO from spin bordism to real K-theory. It sends a closed spin n-manifold M to a class \[M\] in πₙKO. Define the Â-genus of M as the image of \[M\] in πₙKU ≅ ℤ under complexification, for n divisible by 4.
+
+**Problem.** The Â-genus of a closed spin manifold of dimension 8k+4 is an even integer. In dimension 4 the signature is −8 times Â, so 16 divides the signature (Rokhlin's theorem).
+
+**How the definition helps.** In degree 8k+4, π₈ₖ₊₄KO ≅ ℤ and complexification π₈ₖ₊₄KO → π₈ₖ₊₄KU ≅ ℤ is multiplication by 2, so the image is even (our own). The work moves into Bott periodicity, which gives these homotopy groups and this map. It also moves into showing that the homotopy image equals the characteristic number ⟨Â(M), \[M\]⟩, a Riemann–Roch statement for the orientation (our own).
+
+**nLab:** [A-hat genus](https://ncatlab.org/nlab/show/A-hat+genus). It says: “More abstractly, there is the universal orientation in generalized cohomology of KO over spin structure, known as the Atiyah-Bott-Shapiro orientation, which is a homomorphism of E-∞ rings of the form MSpin ⟶ KO”
+
+**Wikipedia:** [Rokhlin's theorem](https://en.wikipedia.org/wiki/Rokhlin%27s_theorem). It says: “If X is a smooth compact spin manifold of dimension divisible by 4 then the Â genus is an integer, and is even if the dimension of X is 4 mod 8.”
+
+**Sources:**
+
+- [Michael F. Atiyah, Raoul Bott and Arnold Shapiro, Clifford modules, Topology 3 (1964) 3–38](https://doi.org/10.1016/0040-9383(64)90003-5)
 
 ### Karoubi's Clifford-module K-theory makes real Bott periodicity follow from Clifford periodicity
 
@@ -958,6 +994,24 @@
 
 - [M. F. Atiyah, Bordism and Cobordism (1961), pp. 200–208](https://doi.org/10.1017/S0305004100035064)
 - [René Thom, Quelques propriétés globales des variétés différentiables (1954), pp. 17–86](https://doi.org/10.1007/BF02566923)
+
+### Defining the Todd genus through complex K-theory makes it an integer
+
+**Remember:** Values in π₂ₙKU are integers, so the Todd genus is too.
+
+*True by definition.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 57R77, 19L41. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** The Conner–Floyd orientation is a map of ring spectra MU → KU from complex cobordism to complex K-theory. Define the Todd genus of a closed stably almost complex 2n-manifold as the image of its cobordism class in π₂ₙ KU ≅ ℤ.
+
+**Problem.** For every closed stably almost complex manifold M, the Todd genus ⟨Td(M), \[M\]⟩, a rational combination of Chern numbers, is an integer.
+
+**How the definition helps.** In this definition the value lies in π₂ₙKU ≅ ℤ, so integrality is free. The work moves into showing that this value equals ⟨Td(M), \[M\]⟩. That holds because the Chern character of the K-theory Thom class is the Todd class, under the Thom isomorphisms. The multiplicative formal group of K-theory, with exponential 1 − e⁻ᶻ, gives the Todd series z/(1 − e⁻ᶻ) (our own).
+
+**nLab:** [rational Todd class is Chern character of Thom class](https://ncatlab.org/nlab/show/rational+Todd+class+is+Chern+character+of+Thom+class). It says: “In particular, on cohomology rings E• ≔ π•(E) ≔ Ẽ(S•) this composite of ring spectrum maps is the Todd genus on the complex cobordism ring”
+
+**Sources:**
+
+- [Pierre E. Conner and Edwin E. Floyd, The Relation of Cobordism to K-Theories, Lecture Notes in Mathematics 28, Springer (1966)](https://doi.org/10.1007/BFb0071091)
 
 ### Even ring spectra are always complex orientable, unlike KO
 
@@ -1562,6 +1616,24 @@
 **Sources:**
 
 - [J. P. May et al., Equivariant Homotopy and Cohomology Theory, CBMS Regional Conference Series in Mathematics 91, AMS (1996)](https://doi.org/10.1090/cbms/091)
+
+### Localizing the equivariant Euler class makes the Euler characteristic count fixed points
+
+**Remember:** Each isolated fixed point contributes its Euler class divided by itself, which is one.
+
+*True by definition.* MSC 55N91 (Equivariant homology and cohomology in algebraic topology), 57S15. arXiv math.AT, math.DG. Level 3: graduate.
+
+**Definition.** The equivariant Euler class e<sub>T</sub>(TM) of a torus action on M is the Euler class of the tangent bundle on the homotopy quotient. It restricts to the ordinary Euler class, whose integral is χ(M). At an isolated fixed point p, it restricts to e<sub>T</sub>(T<sub>pM</sub>), the product of the weights at p.
+
+**Problem.** If a torus acts on a compact oriented even-dimensional manifold M with only isolated fixed points, then χ(M) is the number of fixed points.
+
+**How the definition helps.** Apply the localization formula to α = e<sub>T</sub>(TM). At each fixed point p the normal bundle is T<sub>pM</sub>, so the contribution is e<sub>T</sub>(T<sub>pM</sub>)/e<sub>T</sub>(T<sub>pM</sub>) = 1 (our own). The left side is the number ∫<sub>M</sub> e<sub>T</sub>(TM), which is χ(M) by Gauss–Bonnet–Hopf. The usual proof instead applies the Poincaré–Hopf theorem to a generating vector field; here the work went into the localization theorem (our own).
+
+**Wikipedia:** [Localization formula for equivariant cohomology](https://en.wikipedia.org/wiki/Localization_formula_for_equivariant_cohomology). It says: “where the sum runs over all connected components F of the set Mᵀ of fixed points”
+
+**Sources:**
+
+- [M. F. Atiyah and R. Bott, The moment map and equivariant cohomology, Topology 23 (1984) 1–28](https://doi.org/10.1016/0040-9383(84)90021-1)
 
 ### The Borel construction gives free actions the cohomology of their quotient
 
@@ -2370,6 +2442,22 @@
 
 - [Milnor, J. W.; Stasheff, J. D. (1974). Characteristic Classes. Annals of Mathematics Studies 76. Princeton University Press.](https://doi.org/10.1515/9781400881826)
 
+### Defining a phase by its valence bundle makes gapped deformations change nothing
+
+**Remember:** A gap that never closes gives one bundle over the whole path.
+
+*True by definition.* MSC 55R50 (Stable classes of vector space bundles in algebraic topology and relations to K-theory), 81Q10. arXiv math-ph, math.KT. Level 3: graduate.
+
+**Definition.** Let k ↦ H(k) be a continuous family of Hermitian matrices over the Brillouin torus 𝕋<sup>d</sup> with no eigenvalue equal to the Fermi level μ. Its valence bundle is the bundle of eigenvectors with eigenvalues below μ, and its phase is the K-theory class of this bundle.
+
+**Problem.** If H<sub>t</sub> is a continuous path of such families and μ is never an eigenvalue, then H₀ and H₁ have isomorphic valence bundles, so they have the same K-theory class.
+
+**How the definition helps.** The valence bundles of the path form one vector bundle over 𝕋<sup>d</sup> × \[0,1\], and a bundle over a product with an interval is isomorphic at its two ends. The work moves into continuity of the spectral projection, the Riesz integral of (z − H)⁻¹ over a contour around the spectrum below μ; the gap lets one contour serve nearby H (our own).
+
+**nLab:** [valence bundle](https://ncatlab.org/nlab/show/valence+bundle). It says: “If the chemical potential of the electrons lies in a gap between two such electronic energy bands, then this Hilbert space bundle has a well-defined sub-bundle of Bloch states with energy below the chemical potential.”
+
+**Sources:** none listed. No primary source with a working link was found.
+
 ### Represented cohomology classifies operations by classes on Eilenberg–MacLane spaces
 
 **Remember:** An operation is determined by its value on the universal class.
@@ -2961,6 +3049,42 @@
 
 - [Norman Steenrod, A convenient category of topological spaces, Michigan Mathematical Journal 14 (1967) 133–152](https://doi.org/10.1307/mmj/1028999711)
 
+### Cl<sup>1,1</sup> being a matrix algebra makes Karoubi groups depend only on p−q
+
+**Remember:** One plus and one minus generator cancel as a 2 × 2 matrix algebra.
+
+*True by definition.* MSC 55N15 (Topological K-theory), 15A66. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** Karoubi's group K<sup>p,q</sup>(X) is built from bundles of graded Cl<sup>p,q+1</sup>-modules that are identified as Cl<sup>p,q</sup>-modules. Here Cl<sup>p,q</sup> has p generators with square +1 and q with square −1.
+
+**Problem.** For every compact space X, K<sup>p+1,q+1</sup>(X) ≅ K<sup>p,q</sup>(X), so Karoubi's groups depend only on p − q.
+
+**How the definition helps.** Cl<sup>1,1</sup> is isomorphic, as a graded algebra, to the endomorphisms of the graded plane ℝ<sup>1\|1</sup>. So tensoring with ℝ<sup>1\|1</sup> matches graded modules over Cl<sup>p,q</sup> and Cl<sup>p+1,q+1</sup>, together with the forgetful functors (our own). The work moves into Karoubi's Theorem 4.12, which identifies K<sup>p,q</sup> with topological K-theory in degree p − q.
+
+**nLab:** [Karoubi K-theory](https://ncatlab.org/nlab/show/Karoubi+K-theory). It says: “According to K78 Thm. 4.12 this definition reproduces the ordinary definition of topological K-theory groups in degree p-q.”
+
+**Wikipedia:** [Clifford module](https://en.wikipedia.org/wiki/Clifford_module). It says: “the Morita equivalence class of a Clifford algebra (the equivalence class of the category of Clifford modules over it) depends only on the signature p − q (mod 8)”
+
+**Sources:** none listed. No primary source with a working link was found.
+
+### Kitaev's Clifford extension problem makes the periodic table shift along diagonals
+
+**Remember:** Each new momentum direction is one more Clifford generator.
+
+*True by definition. Confidence: medium.* MSC 55N15 (Topological K-theory), 15A66. arXiv math-ph, cond-mat.mes-hall. Level 4: research.
+
+**Definition.** Kitaev states a gapped free-fermion phase as a Clifford extension problem. The symmetries and the momentum directions give anticommuting Clifford generators, and a phase is a choice of one more generator, the mass term, that anticommutes with all of them.
+
+**Problem.** With Kitaev's labelling of the classes, the group of strong invariants for class s in dimension d depends only on s − d, modulo 8 for real classes and modulo 2 for complex ones. So the table repeats along diagonals.
+
+**How the definition helps.** A new momentum direction adds one Clifford generator to the problem, which is the same change as one step around the Bott clock. In rigorous K-theory form this shift is Atiyah's (1,1)-periodicity for KR-theory, with momentum space carrying k ↦ −k (our own). The work moves into showing that every gapped Hamiltonian is stably deformable to a Dirac form, and into identifying the spaces of extensions with classifying spaces of K-theory.
+
+**Wikipedia:** [Periodic table of topological insulators and topological superconductors](https://en.wikipedia.org/wiki/Periodic_table_of_topological_insulators_and_topological_superconductors). It says: “The Bott clock can be understood by considering the problem of Clifford algebra extensions.”
+
+**Sources:**
+
+- [Alexei Kitaev, Periodic table for topological insulators and superconductors, AIP Conf. Proc. 1134 (2009) 22–30](https://doi.org/10.1063/1.3149495)
+
 ### Bordism holonomy forces integral periods
 
 **Remember:** Empty boundary, zero holonomy, so the curvature integral is an integer.
@@ -3236,6 +3360,25 @@
 - [Bunke, Nikolaus and Völkl, Differential cohomology theories as sheaves of spectra](https://math.mit.edu/juvitop/pastseminars/notes_2019_Fall/BNV.pdf)
 - [Hopkins and Singer, Quadratic functions in geometry, topology, and M-theory, §4 and Appendix D](https://doi.org/10.4310/jdg/1143642908)
 
+### Anderson duality splits anomalies into perturbative and global parts
+
+**Remember:** Integer classes split into an anomaly polynomial and a torsion bordism character.
+
+*True by definition.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 81T50, 55P42. arXiv math.AT, hep-th. Level 4: research.
+
+**Definition.** For a divisible group A, such as ℂ or ℂˣ, Brown representability gives a spectrum I<sub>A</sub> with \[X, Σᵏ I<sub>A</sub>\] = Hom(πₖX, A). The Anderson dual I\_ℤ is the fibre of the map I\_ℂ → I\_ℂˣ induced by z ↦ exp(2πiz).
+
+**Problem.** Let Ωᴴₖ be the bordism group of k-manifolds with tangential structure H, which is πₖMTH. Then \[MTH, Σⁿ⁺² I\_ℤ\], the group Freed and Hopkins use for anomalies of n-dimensional theories, is an extension of Hom(Ωᴴₙ₊₂, ℤ) by Ext(Ωᴴₙ₊₁, ℤ). If the bordism groups are finitely generated, the subgroup is Hom(tors Ωᴴₙ₊₁, ℚ/ℤ).
+
+**How the definition helps.** Defining I\_ℤ as the fibre of I\_ℂ → I\_ℂˣ gives a long exact sequence, because 0 → ℤ → ℂ → ℂˣ → 0 is an injective resolution of ℤ (our own). Its kernel term is Hom(Ωᴴₙ₊₂, ℤ), and its cokernel term is Ext(Ωᴴₙ₊₁, ℤ) (our own). The free quotient holds integer bordism invariants, such as integrals of the anomaly polynomial; the torsion subgroup holds the global anomalies. The work moves into the Freed–Hopkins theorem that identifies invertible theories with these maps of spectra.
+
+**Wikipedia:** [Anomaly (physics)](https://en.wikipedia.org/wiki/Anomaly_%28physics%29). It says: “the Feynman-Dyson graphs only captures the perturbative local anomalies classified by integer Z classes also known as the free part”
+
+**Sources:**
+
+- [Daniel S. Freed and Michael J. Hopkins, Reflection positivity and invertible topological phases, Geometry &amp; Topology 25 (2021) 1165–1330](https://doi.org/10.2140/gt.2021.25.1165)
+- [Edgar H. Brown and Michael Comenetz, Pontrjagin duality for generalized homology and cohomology theories, American Journal of Mathematics 98 (1976) 1–27](https://doi.org/10.2307/2373610)
+
 ### Bordism corrections preserve curvature
 
 **Remember:** Subtract the derivative of the correcting current to obtain smooth curvature.
@@ -3477,6 +3620,22 @@
 
 - [P. G. Goerss, M. J. Hopkins, Moduli spaces of commutative ring spectra, in Structured Ring Spectra, Cambridge University Press (2004)](https://doi.org/10.1017/cbo9780511529955.009)
 
+### Thom spectra of minus the universal bundle give tangential bordism
+
+**Remember:** The stable normal bundle is minus the tangent bundle.
+
+*True by definition.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 57R90, 57R15. arXiv math.AT. Level 4: research.
+
+**Definition.** For a tangential structure B → BO, the Madsen–Tillmann spectrum MTB is the Thom spectrum of minus the pulled-back universal bundle. The Pontryagin–Thom theorem computes the homotopy groups of a Thom spectrum as bordism of manifolds with the structure on their stable normal bundle.
+
+**Problem.** πₙMTB is the bordism group of n-manifolds with B-structure on the tangent bundle. In particular MTPin⁺ is MPin⁻, so pin⁺ bordism groups are the homotopy groups of the Thom spectrum of the universal pin⁻ bundle.
+
+**How the definition helps.** The stable normal bundle of M is −TM, so a B-structure on TM gives the normal map that Pontryagin–Thom needs for MTB (our own). For pin⁺, the work is the fact that V has a pin⁺ structure exactly when −V has a pin⁻ structure. It follows from w₁(−V) = w₁(V) and w₂(−V) = w₂(V) + w₁(V)², with pin⁺ meaning w₂ = 0 and pin⁻ meaning w₂ + w₁² = 0 (our own).
+
+**nLab:** [pin⁺ bordism](https://ncatlab.org/nlab/show/pin%E2%81%BA+bordism). It says: “Thus the homotopy groups of MTB are naturally isomorphic to the bordism groups of manifolds with (B, f)-structures on their tangent bundles.”
+
+**Sources:** none listed. No primary source with a working link was found.
+
 ### Transversality allows correction current pullback
 
 **Remember:** Keep singular directions away from the pullback map’s normal directions.
@@ -3515,6 +3674,98 @@
 - [Frédéric Chazal, David Cohen-Steiner, Marc Glisse, Leonidas Guibas, Steve Oudot, Proximity of persistence modules and their diagrams, Proc. 25th Symposium on Computational Geometry (2009) 237–246](https://doi.org/10.1145/1542362.1542407)
 - [Frédéric Chazal, Vin de Silva, Marc Glisse, Steve Oudot, Persistence modules, in The Structure and Stability of Persistence Modules, SpringerBriefs in Mathematics (2016) 15–29](https://doi.org/10.1007/978-3-319-42545-0_2)
 
+### An oriented derived elliptic curve forces its base ring to be elliptic
+
+**Remember:** Orient the curve, and periodicity and the formal group come with it.
+
+*True by definition. Confidence: medium.* MSC 55N34 (Elliptic cohomology), 14A30, 55P43. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** Let E be a derived elliptic curve over an E∞ ring A, and let ω be its cotangent line at the identity. Following Lurie, a preorientation is a class in π₂ of the space of A-points of E. It is an orientation when π₀E is smooth of relative dimension one and each induced map ω ⊗ πₙA → πₙ₊₂A is an isomorphism.
+
+**Problem.** If an E∞ ring A carries an oriented derived elliptic curve, then A is weakly 2-periodic and complex orientable. Its formal group Spf A⁰(ℂP∞) is the formal completion of the curve, so A is an elliptic cohomology theory.
+
+**How the definition helps.** For n = 0 the condition says π₂A ≅ ω ⊗ π₀A, an invertible module (our own). The other n give πₙ₊₂A ≅ πₙA ⊗ π₂A, which is weak 2-periodicity. Lurie shows that the orientation also makes A complex orientable, with formal group the formal completion of the curve (our own summary). The work moves into Lurie's moduli stack of oriented derived elliptic curves, whose global sections give tmf.
+
+**nLab:** [A Survey of Elliptic Cohomology - derived group schemes and (pre-)orientations](https://ncatlab.org/nlab/show/A+Survey+of+Elliptic+Cohomology+-+derived+group+schemes+and+%28pre-%29orientations). It says: “Note that (2) implies that A is weakly periodic. Conversely, if A is weakly periodic then (2) is equivalent to β being an isomorphism.”
+
+**Sources:**
+
+- [Jacob Lurie, A survey of elliptic cohomology, in Algebraic Topology, Abel Symposia 4, Springer (2009) 219–277](https://doi.org/10.1007/978-3-642-01200-6_9)
+
+### Building Ell from oriented cobordism makes the elliptic genus a spectrum map
+
+**Remember:** Kill the generators the genus ignores, and the genus becomes a quotient map.
+
+*True by definition. Confidence: medium.* MSC 55N34 (Elliptic cohomology), 58J26, 55N22. arXiv math.AT. Level 4: research.
+
+**Definition.** After inverting 2, the oriented cobordism ring is polynomial on \[ℂP²\], \[ℍP²\] and classes x₄ₖ (k ≥ 3) on which all elliptic genera vanish. Baas's construction kills the x₄ₖ and gives a homology theory Ell with coefficients ℤ\[1/2\]\[δ, ε\]. Landweber, Ravenel and Stong's periodic version also inverts Δ = ε(δ² − ε)².
+
+**Problem.** The universal Ochanine elliptic genus Ω<sup>SO</sup> → ℤ\[1/2\]\[δ, ε\] is the effect on homotopy groups of a map of ring spectra MSO\[1/2\] → Ell.
+
+**How the definition helps.** Ell is made by killing the generators on which the genus vanishes. So the quotient map from MSO\[1/2\] exists by construction and induces the genus on homotopy. The work moves into showing that the quotient is a homology theory, by Baas's construction or, after inverting Δ, by Landweber exactness. It also moves into choosing the generators and into Mironov's proof that the map is multiplicative.
+
+**nLab:** [SO orientation of elliptic cohomology](https://ncatlab.org/nlab/show/SO+orientation+of+elliptic+cohomology). It says: “By construction, this comes with a quotient map MSO\[½\] ⟶ Ell which is a map of ring spectra by (Mironov 78).”
+
+**Sources:**
+
+- [Peter S. Landweber, Douglas C. Ravenel and Robert E. Stong, Periodic cohomology theories defined by elliptic curves, Contemporary Mathematics 181 (1995) 317–337](https://doi.org/10.1090/conm/181/02040)
+
+### Defining tmf by global sections makes q-expansion a map to Tate K-theory
+
+**Remember:** Restrict the sheaf to the Tate curve, and you get q-expansions.
+
+*True by definition. Confidence: medium.* MSC 55N34 (Elliptic cohomology), 55P43, 11F11. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** The spectrum tmf is the connective cover of the global sections of a sheaf O<sup>top</sup> of E∞ ring spectra on the compactified moduli stack of elliptic curves. The Tate curve is an elliptic curve over ℤ((q)). It extends to a generalized elliptic curve over ℤ\[\[q\]\], so it maps to a neighbourhood of the cusp.
+
+**Problem.** There is a map of E∞ ring spectra tmf → KO\[\[q\]\], to Tate K-theory, which on homotopy modulo torsion is the q-expansion of modular forms. Its composite with the string orientation MString → tmf gives the Witten genus on homotopy.
+
+**How the definition helps.** A map out of global sections is restriction to a part of the stack. So restricting O<sup>top</sup> along the Tate curve gives the map at once, and it is E∞ because O<sup>top</sup> takes values in E∞ rings (our own). The work moves into extending O<sup>top</sup> over the compactified stack and the formal neighbourhood of its cusp. There the formal group is multiplicative and gives K-theory (Hill–Lawson).
+
+**nLab:** [tmf](https://ncatlab.org/nlab/show/tmf). It says: “Moreover, including not just the nodal curve cusp but its formal neighbourhood, which is the Tate curve, there is analogously a canonical map of E∞-rings tmf ⟶ KO\[\[q\]\] to Tate K-theory”
+
+**Sources:**
+
+- [Michael Hill and Tyler Lawson, Topological modular forms with level structure, Inventiones Mathematicae 203 (2016) 359–416](https://doi.org/10.1007/s00222-015-0589-5)
+- [Matthew Ando, Michael J. Hopkins and Neil P. Strickland, Elliptic spectra, the Witten genus and the theorem of the cube, Inventiones Mathematicae 146 (2001) 595–687](https://doi.org/10.1007/s002220100175)
+
+### The theorem of the cube gives every elliptic spectrum its sigma orientation
+
+**Remember:** Orientations are cubical structures, and each line bundle on an elliptic curve has one.
+
+*True by definition.* MSC 55N34 (Elliptic cohomology), 55N22, 14K25. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** An elliptic spectrum is an even periodic ring spectrum E with an elliptic curve C over π₀E, whose formal completion is identified with the formal group of E. A cubical structure on a line bundle L over a group scheme is a symmetric trivialization, with a cocycle rule, of a bundle Θ(L) on the triple product. The fibre of Θ(L) at (x, y, z) tensors the fibres of L at x+y+z, x, y, z with the duals at x+y, x+z, y+z, 0.
+
+**Problem.** Every elliptic spectrum has a canonical MU⟨6⟩-orientation, the sigma orientation, natural in maps of elliptic spectra; MU⟨6⟩ is the Thom spectrum of the 5-connected cover of BU. For the Tate curve, its characteristic series is that of the Witten genus.
+
+**How the definition helps.** Ando, Hopkins and Strickland show that ring maps MU⟨6⟩ → E up to homotopy are exactly cubical structures. These live on the line bundle of functions vanishing at zero, restricted to the formal group. The theorem of the cube (Breen) gives each such bundle on an elliptic curve exactly one cubical structure, and restricting it gives the orientation (our own summary). The work moves into computing E⁰(BU⟨6⟩); on the Tate curve the Weierstrass sigma function gives the Witten series (our own).
+
+**nLab:** [cubical structure on a line bundle](https://ncatlab.org/nlab/show/cubical+structure+on+a+line+bundle). It says: “In particular, homotopy classes of morphisms of E-infinity ring spectra MU⟨6⟩ → E from the Thom spectrum to E, and hence universal MU⟨6⟩-orientations (see there) of E are in natural bijection with these cubical structures.”
+
+**Sources:**
+
+- [Matthew Ando, Michael J. Hopkins and Neil P. Strickland, Elliptic spectra, the Witten genus and the theorem of the cube, Inventiones Mathematicae 146 (2001) 595–687](https://doi.org/10.1007/s002220100175)
+- [Michael J. Hopkins, Topological modular forms, the Witten genus, and the theorem of the cube, Proceedings of the ICM Zürich 1994, Birkhäuser (1995) 554–565](https://doi.org/10.1007/978-3-0348-9078-6_49)
+
+### Cartan-model forms are exact off the fixed points, which gives localization
+
+**Remember:** Away from fixed points, the action vector field makes every closed form exact.
+
+*True by definition.* MSC 55N91 (Equivariant homology and cohomology in algebraic topology), 58J20, 53D20. arXiv math.DG, math.SG. Level 4: research.
+
+**Definition.** For a torus T acting on M, an equivariant form is a polynomial map α from the Lie algebra to differential forms. The equivariant differential is (d\_𝔤α)(X) = dα(X) − ι<sub>X\#</sub>α(X), where X\# is the vector field generated by X. Equivariant cohomology is the cohomology of d\_𝔤 on invariant forms (Cartan's model).
+
+**Problem.** Let a torus act on a compact oriented manifold M, and let α be equivariantly closed. Then ∫<sub>M</sub> α = Σ<sub>F</sub> ∫<sub>F</sub> α\|<sub>F</sub> / e<sub>T</sub>(N<sub>F</sub>), summed over fixed components F, where e<sub>T</sub>(N<sub>F</sub>) is the equivariant Euler class of the normal bundle of F.
+
+**How the definition helps.** Pick an invariant 1-form θ with θ(X\#) ≠ 0 off the fixed set. Then d\_𝔤θ = dθ − θ(X\#) has an invertible degree-zero part, so off the fixed set α = d\_𝔤(θα/d\_𝔤θ) (our own). Stokes' theorem on M minus small tubes around the fixed set leaves only boundary terms. These terms tend to the fixed-point contributions as the tubes shrink. The work moves into this local calculation on a normal fibre, which produces the Euler class.
+
+**Wikipedia:** [Equivariant differential form](https://en.wikipedia.org/wiki/Equivariant_differential_form), [Localization formula for equivariant cohomology](https://en.wikipedia.org/wiki/Localization_formula_for_equivariant_cohomology). It says: “The integral of an equivariantly closed form may be evaluated from its restriction to the fixed point by means of the localization formula.”
+
+**Sources:**
+
+- [M. F. Atiyah and R. Bott, The moment map and equivariant cohomology, Topology 23 (1984) 1–28](https://doi.org/10.1016/0040-9383(84)90021-1)
+
 ### Grading Bredon cohomology by representations restores equivariant Poincaré duality
 
 **Remember:** A G-manifold sits inside a representation, so grade by representations.
@@ -3550,6 +3801,22 @@
 **Sources:**
 
 - [M. Goresky, R. Kottwitz and R. MacPherson, Equivariant cohomology, Koszul duality, and the localization theorem, Inventiones Mathematicae 131 (1998) 25–83](https://doi.org/10.1007/s002220050197)
+
+### The loop-group model makes the homology of the affine Grassmannian commutative
+
+**Remember:** Two interchanging products agree and commute: Eckmann–Hilton.
+
+*True by definition.* MSC 55P35 (Loop spaces), 22E67, 14M15. arXiv math.AT, math.RT. Level 4: research.
+
+**Definition.** Let K be a compact connected Lie group with complexification G. Pressley and Segal identify the affine Grassmannian of G, up to homotopy, with the based loop group ΩK. So the affine Grassmannian gets two products, pointwise multiplication and concatenation of loops.
+
+**Problem.** The homology H\_\*(Gr<sub>G</sub>; ℤ) of the affine Grassmannian, with the Pontryagin product from the loop-group model, is a commutative ring.
+
+**How the definition helps.** Pointwise product and concatenation satisfy the interchange law, so the Eckmann–Hilton argument makes the product homotopy commutative (our own). The homology lies in even degrees, from the Schubert cells, so graded commutativity is plain commutativity (our own). The work moves into the Pressley–Segal homotopy equivalence between the affine Grassmannian and ΩK (our own).
+
+**Wikipedia:** [Loop group](https://en.wikipedia.org/wiki/Loop_group). It says: “Its pointwise product and the usual concatenation of based loops are different operations, but they induce the same multiplication up to homotopy; this is a manifestation of the Eckmann–Hilton argument.”
+
+**Sources:** none listed. No primary source with a working link was found.
 
 ### Defining stabilization as a limit makes it commute with functor categories
 

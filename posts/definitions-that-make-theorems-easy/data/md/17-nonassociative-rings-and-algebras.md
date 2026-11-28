@@ -783,6 +783,79 @@
 - [Moody, R. V. (1967). Lie algebras associated with generalized Cartan matrices. Bulletin of the AMS 73, 217–222.](https://doi.org/10.1090/S0002-9904-1967-11688-4)
 - [Kac, V. G. (1968). Simple irreducible graded Lie algebras of finite growth. Mathematics of the USSR-Izvestiya 2.](https://doi.org/10.1070/IM1968v002n06ABEH000729)
 
+### The Sugawara construction makes conformal weights Casimir eigenvalues
+
+**Remember:** Positive modes die on the top, leaving only the Casimir.
+
+*True by definition.* MSC 17B67 (Kac-Moody (super)algebras; extended affine Lie algebras; toroidal Lie algebras), 17B68, 81R10. arXiv math.RT, math-ph. Level 3: graduate.
+
+**Definition.** Let 𝔤 be a simple Lie algebra, h∨ its dual Coxeter number, and k ≠ −h∨ a level. The Sugawara operators are Lₙ = (1/(2(k+h∨))) Σₐ Σₘ :Jᵃₘ Jᵃₙ₋ₘ:, where Jᵃ runs over an orthonormal basis for the normalized invariant form. Normal ordering :…: moves modes of positive index to the right.
+
+**Problem.** On the lowest space of a level k highest-weight module with highest weight λ, L₀ acts by the scalar (λ, λ + 2ρ)/(2(k + h∨)). Here ρ is half the sum of the positive roots, and this scalar is the conformal weight of the primary field.
+
+**How the definition helps.** The Sugawara L₀ is quadratic in the currents, not an abstract Virasoro generator, so its value on the lowest space is a direct computation (our own). Every mode Jᵃₘ with m &gt; 0 kills the lowest space, so only (1/(2(k+h∨))) Σₐ Jᵃ₀Jᵃ₀ survives (our own). That sum is the Casimir element divided by 2(k+h∨), and the Casimir acts by (λ, λ + 2ρ). The work moves into proving that the Lₙ satisfy the Virasoro relations, which needs k ≠ −h∨.
+
+**Wikipedia:** [Wess–Zumino–Witten model](https://en.wikipedia.org/wiki/Wess%E2%80%93Zumino%E2%80%93Witten_model). It says: “An affine primary field is also a primary field for the Virasoro algebra that results from the Sugawara construction.”
+
+**Sources:**
+
+- [Victor Kac, Vertex algebras for beginners, AMS University Lecture Series 10 (1998)](https://doi.org/10.1090/ulect/010)
+
+### Coset Virasoro operators inherit unitarity, giving the unitary discrete series
+
+**Remember:** Differences of unitary Sugawara operators stay unitary on multiplicity spaces.
+
+*True by definition.* MSC 17B68 (Virasoro and related algebras), 81R10, 17B67. arXiv math-ph, math.RT. Level 3: graduate.
+
+**Definition.** Take unitary highest-weight representations of affine sl₂ at levels k and 1. Their tensor product carries the diagonal action at level k + 1. The coset Virasoro operators are Lₙ = Lₙ⁽ᵏ⁾ + Lₙ⁽¹⁾ − Lₙ⁽ᵏ⁺¹⁾, differences of Sugawara operators.
+
+**Problem.** For every positive integer k, the Virasoro algebra has unitary highest-weight representations with central charge c = 1 − 6/((k+2)(k+3)). Every lowest weight h allowed by the Friedan–Qiu–Shenker conditions occurs.
+
+**How the definition helps.** The coset operators commute with the diagonal currents, so they act on the multiplicity spaces of the diagonal decomposition (our own). They inherit from the Sugawara operators the property that Lₙ is adjoint to L₋ₙ for a positive definite inner product, which is unitarity. The central charges subtract to 3k/(k+2) + 1 − 3(k+1)/(k+3) = 1 − 6/((k+2)(k+3)) (our own). The work moves into the commutation with diagonal currents and into branching rules that show which h occur.
+
+**Wikipedia:** [Vertex operator algebra](https://en.wikipedia.org/wiki/Vertex_operator_algebra). It says: “the embedding of SU(2) at level k+1 into the tensor product of two SU(2) algebras at levels k and 1 yields the Virasoro discrete series with p=k+2, q=k+3, and this was used to prove their existence in the 1980s.”
+
+**Sources:**
+
+- [Peter Goddard, Adrian Kent, David Olive, Unitary representations of the Virasoro and super-Virasoro algebras, Communications in Mathematical Physics 103 (1986)](https://doi.org/10.1007/BF01464283)
+
+### Borcherds' three-index identity contains the commutator and associativity formulas
+
+**Remember:** Set q = 0 for commutators and m = 0 for associativity.
+
+*True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures). arXiv math.QA, math.RA. Level 3: graduate.
+
+**Definition.** Write u(k) for the coefficient of z⁻ᵏ⁻¹ in the field Y(u,z) of a vertex algebra, and C(m,i) for binomial coefficients. Borcherds' identity says Σᵢ C(m,i) (u(q+i)v)(m+n−i)w = Σᵢ (−1)ⁱ C(q,i) \[u(m+q−i)v(n+i)w − (−1)<sup>q</sup> v(n+q−i)u(m+i)w\] for all integers m, n, q. This one identity can serve as the main axiom.
+
+**Problem.** In every vertex algebra the modes satisfy the commutator formula \[u(m), v(n)\] = Σᵢ≥₀ C(m,i) (u(i)v)(m+n−i). They also satisfy the associativity formula (u(q)v)(n) = Σᵢ≥₀ (−1)ⁱ C(q,i) \[u(q−i)v(n+i) − (−1)<sup>q</sup> v(n+q−i)u(i)\].
+
+**How the definition helps.** Put q = 0: C(0,i) vanishes unless i = 0, so the right side becomes u(m)v(n)w − v(n)u(m)w, which is the commutator formula (our own). Put m = 0 instead: the left side becomes the single term (u(q)v)(n)w, which is the associativity formula (our own). The work moves into the theorem that Borcherds' identity is equivalent to the usual axioms with locality (our own summary).
+
+**Wikipedia:** [Vertex operator algebra](https://en.wikipedia.org/wiki/Vertex_operator_algebra). It says: “He later gave a more expansive version that is equivalent but easier to use: for any u,v,w∈V and integers m,n,q we have”
+
+**Sources:**
+
+- [Richard Borcherds, Vertex algebras, Kac-Moody algebras, and the Monster, PNAS 83 (1986)](https://doi.org/10.1073/pnas.83.10.3068)
+- [Victor Kac, Vertex algebras for beginners, AMS University Lecture Series 10 (1998)](https://doi.org/10.1090/ulect/010)
+
+### Defining commutants by regular products makes them vertex subalgebras
+
+**Remember:** Killed by all nonnegative modes, the commutant stays closed under products.
+
+*True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81R10. arXiv math.QA. Level 3: graduate.
+
+**Definition.** Let V be a vertex algebra and S ⊂ V a subset. The commutant C(V,S) consists of the v ∈ V with Y(s,z)v ∈ V\[\[z\]\] for every s ∈ S. In modes, s(n)v = 0 for all s ∈ S and all n ≥ 0.
+
+**Problem.** The commutant C(V,S) contains the vacuum and is closed under all products a(m)b, so it is a vertex subalgebra of V. Its fields commute with the fields of S.
+
+**How the definition helps.** Take a, b in the commutant and n ≥ 0. The commutator formula gives s(n)(a(m)b) = a(m)(s(n)b) + Σᵢ C(n,i)(s(i)a)(n+m−i)b, and both terms vanish (our own). The same formula makes every bracket \[s(n), a(m)\] zero, so the fields commute (our own). All the work is in the commutator formula, which follows from locality.
+
+**Wikipedia:** [Vertex operator algebra](https://en.wikipedia.org/wiki/Vertex_operator_algebra). It says: “This turns out to be a vertex subalgebra, with Y, T, and identity inherited from V.”
+
+**Sources:**
+
+- [Peter Goddard, Adrian Kent, David Olive, Unitary representations of the Virasoro and super-Virasoro algebras, Communications in Mathematical Physics 103 (1986)](https://doi.org/10.1007/BF01464283)
+
 ### Locality and translation give skew symmetry
 
 **Remember:** Fields commute up to poles, and T slides the insertion point.
@@ -821,6 +894,43 @@
 - [Yongchang Zhu, Modular invariance of characters of vertex operator algebras](https://doi.org/10.1090/s0894-0347-96-00182-8)
 - [Chongying Dong, Vertex Algebras Associated with Even Lattices](https://doi.org/10.1006/jabr.1993.1217)
 
+### Regular fields make commutative vertex algebras commutative rings with derivation
+
+**Remember:** Without poles, a vertex algebra is a ring with a derivation.
+
+*True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 13N15. arXiv math.QA, math.AC. Level 3: graduate.
+
+**Definition.** A vertex algebra is commutative if every field Y(u,z) has no negative powers of z, so Y(u,z)v lies in V\[\[z\]\] for all u and v. Equivalently, all fields commute with each other.
+
+**Problem.** Commutative vertex algebras are the same as commutative unital algebras with a derivation. The product is uv = u(−1)v, the unit is the vacuum and the derivation is T; conversely Y(u,z)v = (exp(zT)u)·v defines the fields.
+
+**How the definition helps.** With no poles, all modes commute by the commutator formula, and the associativity formula at q = −1 gives (uv)w = u(vw) (our own). Skew symmetry at z = 0 gives uv = vu, and translation makes T a derivation (our own). For the converse, the fields Y(u,z)v = (exp(zT)u)·v satisfy the vacuum and translation axioms and commute, so locality holds (our own). The work sits in the skew symmetry and associativity theorems.
+
+**Wikipedia:** [Vertex operator algebra](https://en.wikipedia.org/wiki/Vertex_operator_algebra). It says: “Hence the commutative vertex algebra equips V with the structure of a commutative unital algebra with derivation.”
+
+**Sources:**
+
+- [Richard Borcherds, Vertex algebras, Kac-Moody algebras, and the Monster, PNAS 83 (1986)](https://doi.org/10.1073/pnas.83.10.3068)
+- [Edward Frenkel, David Ben-Zvi, Vertex Algebras and Algebraic Curves, AMS Mathematical Surveys and Monographs 88 (2004)](https://doi.org/10.1090/surv/088)
+
+### The universal Virasoro vertex algebra turns conformal vectors into homomorphisms
+
+**Remember:** A map out of a universal object is just its generator's image.
+
+*True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 17B68. arXiv math.QA, math.RT. Level 3: graduate.
+
+**Definition.** A Lie conformal algebra keeps only the singular part of operator products, recorded by a λ-bracket. The Virasoro conformal algebra has one generator L with \[L\_λ L\] = (∂ + 2λ)L + (c/12)λ³. The universal Virasoro vertex algebra Vir<sub>c</sub> is its image under the left adjoint of the forgetful functor from vertex algebras.
+
+**Problem.** Vertex algebra maps from Vir<sub>c</sub> to a vertex algebra V correspond to certain vectors ω ∈ V. These are the ω with ω(0)ω = Tω, ω(1)ω = 2ω, ω(2)ω = 0, ω(3)ω = (c/2)𝟏 and ω(j)ω = 0 for j ≥ 4.
+
+**How the definition helps.** The λ-bracket records the products ω(j)ω with j ≥ 0. So the conditions say that L ↦ ω is a map of Lie conformal algebras (our own). The adjunction turns such maps into vertex algebra maps from Vir<sub>c</sub>. The work moves into building the left adjoint, whose basis theorem identifies Vir<sub>c</sub> with an induced Virasoro vacuum module.
+
+**Wikipedia:** [Vertex operator algebra](https://en.wikipedia.org/wiki/Vertex_operator_algebra). It says: “There is a functor from vertex algebras to Lie conformal algebras that forgets the regular part of OPEs, and it has a left adjoint, called the "universal vertex algebra" functor.”
+
+**Sources:**
+
+- [Victor Kac, Vertex algebras for beginners, AMS University Lecture Series 10 (1998)](https://doi.org/10.1090/ulect/010)
+
 ### Truncation excludes evaluation modules
 
 **Remember:** High modes kill each vector, so every current is a field.
@@ -858,6 +968,24 @@
 
 - [Frenkel and Ben-Zvi, Vertex Algebras and Algebraic Curves](https://doi.org/10.1090/surv/088)
 - [Chongying Dong, Vertex Algebras Associated with Even Lattices](https://doi.org/10.1006/jabr.1993.1217)
+
+### Zero modes make V/TV a Lie algebra in every vertex algebra
+
+**Remember:** Residues of fields bracket like a Lie algebra once translations are discarded.
+
+*True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 17B65. arXiv math.QA, math.RA. Level 3: graduate.
+
+**Definition.** Let V be a vertex algebra with translation operator T, and write u(k) for the coefficient of z⁻ᵏ⁻¹ in Y(u,z). Put \[u,v\] = u(0)v, the residue of Y(u,z)v. Borcherds' commutator formula with both indices zero reads \[u(0), v(0)\] = (u(0)v)(0).
+
+**Problem.** The bracket \[u,v\] = u(0)v is well defined on the quotient V/TV and makes it a Lie algebra. The map u ↦ u(0) is a representation of this Lie algebra on V.
+
+**How the definition helps.** The commutator formula with both indices zero is the Jacobi identity for this bracket, and it shows that u ↦ u(0) preserves brackets. Translation gives (Tu)(0) = 0 and u(0)Tv = T(u(0)v), so the bracket and the representation are defined on V/TV (our own). Skew symmetry of fields gives u(0)v + v(0)u ∈ TV (our own). The work sits in the commutator formula and skew symmetry, which follow from the axioms.
+
+**Wikipedia:** [Vertex operator algebra](https://en.wikipedia.org/wiki/Vertex_operator_algebra). It says: “Borcherds formulated the notion of vertex algebra by axiomatizing the relations between the lattice vertex operators, producing an algebraic structure that allows one to construct new Lie algebras by following Frenkel's method.”
+
+**Sources:**
+
+- [Richard Borcherds, Vertex algebras, Kac-Moody algebras, and the Monster, PNAS 83 (1986)](https://doi.org/10.1073/pnas.83.10.3068)
 
 ### Parity signs give the supercommutator its Jacobi identity
 
@@ -1568,6 +1696,97 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### A volume form turns d into a Batalin–Vilkovisky operator on multivector fields
+
+**Remember:** Divergence on multivectors squares to zero because d does.
+
+*True by definition.* MSC 17B63 (Poisson algebras), 53D17. arXiv math.DG, math.QA. Level 4: research.
+
+**Definition.** On an oriented n-manifold with volume form ω, contraction with ω is an isomorphism from k-vector fields to (n−k)-forms. Define the operator Δ\_ω on multivector fields as the de Rham differential carried across this isomorphism. On vector fields, Δ\_ω is the divergence with respect to ω.
+
+**Problem.** The operator Δ\_ω squares to zero. With the wedge product, it makes multivector fields a Batalin–Vilkovisky algebra whose antibracket is the Schouten–Nijenhuis bracket, up to sign.
+
+**How the definition helps.** Δ\_ω² = 0 is d² = 0 carried across an isomorphism (our own). The work moves into showing that Δ\_ω has order two and that its failure to be a derivation is the Schouten bracket. This is a computation in coordinates where ω = dx₁ ∧ … ∧ dxₙ (our own).
+
+**nLab:** [BV-algebra](https://ncatlab.org/nlab/show/BV-algebra). It says: “Under this isomorphism the de Rham differential on forms becomes a BV-operator on multivector fields.”
+
+**Sources:**
+
+- [Jean-Louis Koszul, Crochet de Schouten-Nijenhuis et cohomologie, Astérisque S131 (1985) 257–271](http://www.numdam.org/item/?id=AST_1985__S131__257_0)
+
+### Leibniz extension makes Sym(𝔤\[n−1\]) the free Poisson n-algebra on 𝔤
+
+**Remember:** Free commutative algebra plus the Leibniz rule leaves no choices.
+
+*True by definition. Confidence: medium.* MSC 17B63 (Poisson algebras), 18M70. arXiv math.QA, math-ph. Level 4: research.
+
+**Definition.** A Poisson n-algebra is a differential graded commutative algebra with a Lie bracket of degree 1 − n that is a derivation in each slot. For a differential graded Lie algebra 𝔤, give the symmetric algebra Sym(𝔤\[n−1\]) the bracket of 𝔤 on generators, extended to products by the Leibniz rule.
+
+**Problem.** Sym(𝔤\[n−1\]) with this bracket is a Poisson n-algebra. Maps of Poisson n-algebras from it to B correspond to maps of differential graded Lie algebras from 𝔤 to B shifted by n − 1.
+
+**How the definition helps.** Sym is the free commutative algebra, so an algebra map from it is fixed by its values on generators. The Leibniz rule then fixes the bracket on products (our own). The Jacobi identity holds everywhere because it holds on generators, and the Jacobiator of a biderivation bracket is a derivation in each slot (our own). The real work is the derived version, which serves as the universal enveloping algebra in factorization algebra theory.
+
+**nLab:** [Poisson n-algebra](https://ncatlab.org/nlab/show/Poisson+n-algebra). It says: “Conversely, this functor has a derived left adjoint which sends a dg-Lie algebra (𝔤,d) to its universal enveloping Poisson n-algebra (Sym(𝔤\[n−1\], d)).”
+
+**Sources:**
+
+- [Kevin Costello, Owen Gwilliam, Factorization Algebras in Quantum Field Theory, Volume 2, Cambridge University Press (2021)](https://doi.org/10.1017/9781316678664)
+
+### Δ's antibracket is a derivation exactly when Δ has order two
+
+**Remember:** Each nested commutator measures how far the previous one is from a derivation.
+
+*True by definition.* MSC 17B63 (Poisson algebras), 81T70. arXiv math.QA, math-ph. Level 4: research.
+
+**Definition.** Let A be a graded commutative algebra with an operator Δ of degree −1 and Δ(1) = 0, and write L<sub>a</sub> for multiplication by a. The antibracket (a,b) = (−1)<sup>\|a\|</sup>\[\[Δ,L<sub>a</sub>\],L<sub>b</sub>\](1), with graded commutators, measures how far Δ is from a derivation. Δ has order at most two when \[\[\[Δ,L<sub>a</sub>\],L<sub>b</sub>\],L<sub>c</sub>\] = 0 for all a, b, c.
+
+**Problem.** The antibracket of Δ obeys the Leibniz rule (ab,c) = a(b,c) ± b(a,c) exactly when Δ has order at most two. If moreover Δ² = 0, the antibracket also obeys the graded Jacobi identity, so A is a Gerstenhaber algebra.
+
+**How the definition helps.** The failure of (−,c) to obey the Leibniz rule is the third nested commutator. So the Leibniz rule is the order-two condition word for word (our own). The Jacobi identity comes from expanding \[Δ,Δ\] = 2Δ² = 0 into nested commutators, where only the ordinary Jacobi identity survives once higher commutators vanish (our own). The remaining work is sign bookkeeping.
+
+**Wikipedia:** [Batalin–Vilkovisky formalism](https://en.wikipedia.org/wiki/Batalin%E2%80%93Vilkovisky_formalism). It says: “A Batalin–Vilkovisky algebra becomes a Gerstenhaber algebra if one defines the Gerstenhaber bracket by (a,b) := (−1)<sup>\|a\|</sup>Δ(ab) − (−1)<sup>\|a\|</sup>Δ(a)b − aΔ(b) + aΔ(1)b.”
+
+**Sources:**
+
+- [Jean-Louis Koszul, Crochet de Schouten-Nijenhuis et cohomologie, Astérisque S131 (1985) 257–271](http://www.numdam.org/item/?id=AST_1985__S131__257_0)
+
+### Associated varieties make integrable affine vertex algebras C₂-cofinite
+
+**Remember:** One vanishing power of e\_θ, spread by symmetry, kills every point.
+
+*True by definition. Confidence: medium.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 17B67. arXiv math.QA, math.RT. Level 4: research.
+
+**Definition.** Let 𝔤 be a simple Lie algebra and k a positive integer. Lₖ(𝔤) is the simple quotient of the universal affine vertex algebra of 𝔤 at level k. Its C₂-algebra is a quotient of the polynomial ring S(𝔤), and its associated variety is the zero set in 𝔤\* of the kernel.
+
+**Problem.** For every positive integer k, the simple affine vertex algebra Lₖ(𝔤) is C₂-cofinite: its C₂-algebra is finite-dimensional.
+
+**How the definition helps.** In Lₖ(𝔤) the vector e\_θ(−1)ᵏ⁺¹𝟏 is zero, where e\_θ is a root vector for the highest root θ. So e\_θᵏ⁺¹ vanishes in the C₂-algebra, and every point x of the associated variety has x(e\_θ) = 0 (our own). The kernel is stable under the adjoint group, and the conjugates of e\_θ span 𝔤, so x = 0 (our own). The one-point criterion then gives C₂-cofiniteness; the work is the vanishing of the singular vector, from the theory of integrable representations.
+
+**Wikipedia:** [Zhu algebra](https://en.wikipedia.org/wiki/Zhu_algebra). It says: “The algebra R<sub>V</sub> := V/C₂(V) with multiplication a·b = a₋₁b mod C₂(V) is called the C₂-algebra of V.”
+
+**Sources:**
+
+- [Tomoyuki Arakawa, A remark on the C2-cofiniteness condition on vertex algebras, Mathematische Zeitschrift 270 (2012)](https://doi.org/10.1007/s00209-010-0812-4)
+- [Igor Frenkel, Yongchang Zhu, Vertex operator algebras associated to representations of affine and Virasoro algebras, Duke Mathematical Journal 66 (1992)](https://doi.org/10.1215/S0012-7094-92-06604-X)
+
+### Associated varieties turn C₂-cofiniteness into the variety being one point
+
+**Remember:** A finite cone is just its tip.
+
+*True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math.RT. Level 4: research.
+
+**Definition.** For a vertex operator algebra V, C₂(V) is spanned by all products a(−2)b, and R<sub>V</sub> = V/C₂(V) is a commutative algebra under a·b = a(−1)b. The associated variety X<sub>V</sub> is the reduced spectrum of R<sub>V</sub>. V is C₂-cofinite when R<sub>V</sub> is finite-dimensional.
+
+**Problem.** Let V be graded by nonnegative integers with V₀ = ℂ𝟏, and let R<sub>V</sub> be finitely generated. Then V is C₂-cofinite exactly when its associated variety is a single point.
+
+**How the definition helps.** A finitely generated commutative algebra is finite-dimensional exactly when its spectrum is finite (our own). The grading passes to R<sub>V</sub> with only constants in degree zero. So ℂ<sup>×</sup> acts on X<sub>V</sub> by scaling, and every orbit except the origin is infinite (our own). Thus a finite X<sub>V</sub> is the origin alone, and R<sub>V</sub> is finitely generated whenever V is strongly generated by finitely many fields.
+
+**Wikipedia:** [Zhu algebra](https://en.wikipedia.org/wiki/Zhu_algebra). It says: “Because the C₂-algebra R<sub>V</sub> is a commutative algebra it may be studied using the language of algebraic geometry.”
+
+**Sources:**
+
+- [Tomoyuki Arakawa, A remark on the C2-cofiniteness condition on vertex algebras, Mathematische Zeitschrift 270 (2012)](https://doi.org/10.1007/s00209-010-0812-4)
+
 ### Free orbits preserve irreducibility
 
 **Remember:** A free module orbit has no stabilizer labels to split it.
@@ -1717,6 +1936,25 @@
 **Sources:**
 
 - [Yi-Zhi Huang, Two-Dimensional Conformal Geometry and Vertex Operator Algebras](https://doi.org/10.1007/978-1-4612-4276-5)
+
+### Twisting by the coordinate torsor makes vertex algebra bundles coordinate-free
+
+**Remember:** Let coordinates vary, and glue V along all their changes.
+
+*True by definition. Confidence: medium.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math.AG. Level 4: research.
+
+**Definition.** On a smooth curve X, the formal coordinates at all points form a principal bundle for Aut 𝒪, the group of coordinate changes z ↦ a₁z + a₂z² + … with a₁ ≠ 0. A vertex algebra V is quasi-conformal if its Lₙ with n ≥ 0 integrate to an action of Aut 𝒪. The bundle 𝒱 is associated with this principal bundle and this action.
+
+**Problem.** For every quasi-conformal vertex algebra V and smooth curve X, the bundle 𝒱 needs no choice of coordinate. It carries a flat connection given by L₋₁, and the vertex operation becomes a coordinate-independent structure that makes 𝒱 a chiral algebra on X.
+
+**How the definition helps.** An associated bundle depends only on the principal bundle and the group action, so 𝒱 is coordinate-free by construction. The work moves into integrating the Lₙ to an action of Aut 𝒪. It also moves into Huang's formula for how fields change under coordinate changes, which makes the vertex operation compatible with the gluing.
+
+**Wikipedia:** [Vertex operator algebra](https://en.wikipedia.org/wiki/Vertex_operator_algebra). It says: “there is a natural way to attach a chiral algebra on a smooth algebraic curve to any vertex operator algebra.”
+
+**Sources:**
+
+- [Edward Frenkel, David Ben-Zvi, Vertex Algebras and Algebraic Curves, AMS Mathematical Surveys and Monographs 88 (2004)](https://doi.org/10.1090/surv/088)
+- [Alexander Beilinson, Vladimir Drinfeld, Chiral Algebras, AMS Colloquium Publications 51 (2004)](https://doi.org/10.1090/coll/051)
 
 ### Zhu’s algebra detects endomorphisms
 

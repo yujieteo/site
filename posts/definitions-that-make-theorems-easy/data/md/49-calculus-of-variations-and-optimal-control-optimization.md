@@ -358,6 +358,24 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### Projection fixed points turn Brouwer's theorem into the Hartman–Stampacchia theorem
+
+**Remember:** A variational inequality solution is where the projected step stands still.
+
+*True by definition.* MSC 49J40 (Variational inequalities), 35J86. arXiv math.FA, math.AP. Level 3: graduate.
+
+**Definition.** Let K be a compact convex set in ℝⁿ and F a continuous map from K to ℝⁿ. A solution of the variational inequality is a point x of K with ⟨F(x), y − x⟩ ≥ 0 for all y in K. These are exactly the fixed points of the continuous self-map x ↦ P(x − F(x)) of K, with P the nearest-point projection onto K.
+
+**Problem.** Let K be a nonempty compact convex set in ℝⁿ. For every continuous map F from K to ℝⁿ, the variational inequality of F on K has a solution.
+
+**How the definition helps.** Through the fixed-point description, the theorem is Brouwer's fixed point theorem for the map x ↦ P(x − F(x)) (our own). The equivalence is the obtuse-angle property of the projection (our own). That property says that P(z) = x exactly when ⟨z − x, y − x⟩ ≤ 0 for all y in K (our own).
+
+**Paper or page:** [The Hartman-Stampacchia Theorem and the Maximum Displacements of Nonvanishing Continuous Vector-Valued Functions](https://arxiv.org/abs/2502.00746v1). It says: “Let K ⊂ ℝⁿ be a nonempty compact convex set and let f: K → ℝⁿ be a continuous vector-valued function. Then, there exists a point x̄ ∈ K such that ⟨f(x̄), y − x̄⟩ ≥ 0”
+
+**Sources:**
+
+- [P. Hartman and G. Stampacchia, On some non-linear elliptic differential-functional equations, Acta Math. 115 (1966) 271–310](https://doi.org/10.1007/BF02392210)
+
 ### Compactness keeps Γ-minima from escaping
 
 **Remember:** Compactness keeps minimizers where the limit can see them.
@@ -472,6 +490,24 @@
 
 - [Umberto Mosco, Convergence of convex sets and of solutions of variational inequalities (1969)](https://doi.org/10.1016/0001-8708(69)90009-7)
 
+### Polyconvexity gives elastic minimizers even when compression costs infinite energy
+
+**Remember:** Be convex in the minors, and weak limits respect you.
+
+*Makes the theorem clean to state or prove.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 74B20, 35A15. arXiv math.AP, math.OC. Level 3: graduate.
+
+**Definition.** A stored energy W on 3×3 matrices is polyconvex if W(F) = g(F, cof F, det F) for a convex g, possibly +∞. Here cof F is the cofactor matrix. Convexity is asked only in these minors, which pass to weak limits, so W may blow up as det F decreases to 0.
+
+**Problem.** Let W be polyconvex, equal to +∞ when det F ≤ 0, and coercive in F, cof F and det F with suitable powers. Then ∫W(∇u) has a minimizer for given boundary values, and det ∇u &gt; 0 almost everywhere.
+
+**How the definition helps.** The minors of ∇u are null Lagrangians, so with these exponents they converge weakly along a minimizing sequence (our own). A convex function of the minors is then weakly lower semicontinuous, and the direct method gives a minimizer (our own). The general quasiconvexity theorem does not apply, because it needs a finite W with p-growth (our own).
+
+**Wikipedia:** [Polyconvex function](https://en.wikipedia.org/wiki/Polyconvex_function). It says: “This led Ball to define the more restrictive notion of polyconvexity to prove the existence of energy minimizers in nonlinear elasticity.”
+
+**Sources:**
+
+- [J. M. Ball, Convexity conditions and existence theorems in nonlinear elasticity, Arch. Ration. Mech. Anal. 63 (1977) 337–403](https://doi.org/10.1007/BF00279992)
+
 ### Polyconvexity implies quasiconvexity by averaging
 
 **Remember:** Average the minors first, then use convexity.
@@ -487,6 +523,25 @@
 **Paper or page:** [On the local everywhere Hölder continuity for weak solutions of a class of not convex vectorial problems of the Calculus of Variations](https://arxiv.org/abs/2302.02387v1). It says: “f convex ⇒ f polyconvex ⇒ f quasiconvex ⇒ f rank one convex.”
 
 **Sources:** none listed. No primary source with a working link was found.
+
+### Quasiconvexity is exactly the condition for weak lower semicontinuity
+
+**Remember:** Affine maps cannot be beaten by wiggling them inside.
+
+*Makes the theorem clean to state or prove.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 35A15, 35J50. arXiv math.AP, math.OC. Level 3: graduate.
+
+**Definition.** A function f on m×d matrices is quasiconvex if the average of f(A + ∇φ) over the unit ball is at least f(A). This must hold for every matrix A and every Lipschitz map φ that vanishes on the boundary of the ball. So the affine map x ↦ Ax has the least energy among maps with its boundary values.
+
+**Problem.** Let f be continuous with 0 ≤ f(A) ≤ C(1 + \|A\|ᵖ) for some p &gt; 1. Then u ↦ ∫f(∇u) is weakly lower semicontinuous on W¹,ᵖ(Ω, ℝᵐ) exactly when f is quasiconvex, and with coercivity it then has minimizers.
+
+**How the definition helps.** Necessity is almost the definition: Ax + φ(kx)/k, with φ periodic, converges weakly to Ax, so lower semicontinuity forces the averaged inequality (our own). Sufficiency carries the work: Acerbi and Fusco compare uₖ with affine maps on small cubes after a Lipschitz truncation (our own). When m = 1 or d = 1, quasiconvexity is ordinary convexity, which recovers Tonelli's theorem (our own).
+
+**Wikipedia:** [Quasiconvexity (calculus of variations)](https://en.wikipedia.org/wiki/Quasiconvexity_%28calculus_of_variations%29). It says: “Under certain growth condition of the integrand, the sequential weakly lower semi-continuity (swlsc) of an integral functional in an appropriate Sobolev space is equivalent to the quasiconvexity of the integrand.”
+
+**Sources:**
+
+- [C. B. Morrey, Quasi-convexity and the lower semicontinuity of multiple integrals, Pacific J. Math. 2 (1952) 25–53](https://doi.org/10.2140/pjm.1952.2.25)
+- [E. Acerbi and N. Fusco, Semicontinuity problems in the calculus of variations, Arch. Ration. Mech. Anal. 86 (1984) 125–145](https://doi.org/10.1007/BF00275731)
 
 ### Young measures give a minimizer when no function attains the infimum
 
@@ -683,6 +738,27 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### The dynamic programming principle makes the value function a viscosity solution
+
+**Remember:** Best plan now equals a good first step plus best plan after.
+
+*Makes the theorem clean to state or prove.* MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 49L20, 35F21. arXiv math.OC, math.AP. Level 3: graduate.
+
+**Definition.** A continuous V is a viscosity solution when it satisfies the equation with ≤ at smooth φ touching it from above, and with ≥ from below. The value V(x, t) is the infimum over controls of ∫ℓ(y, a) up to time T plus g(y(T)), with y′ = f(y, a) and y(t) = x. It obeys the dynamic programming principle: V(x, t) is the least cost up to time t + h plus V at the state reached then.
+
+**Problem.** If f, ℓ and g are bounded and Lipschitz, V is a viscosity solution of −Vₜ + max over a of (−f(x, a)·DV − ℓ(x, a)) = 0, with V = g at time T. It is the only bounded uniformly continuous one.
+
+**How the definition helps.** Let φ touch V from above at (x, t), and use a constant control a in the principle. This gives φ(x, t) ≤ hℓ(x, a) + φ(y(t + h), t + h) + o(h), and dividing by h gives the subsolution test (our own). Nearly optimal controls give the supersolution test, and derivatives of V never appear (our own). V often has corners, so no classical solution exists, and comparison then gives uniqueness (our own).
+
+**Wikipedia:** [Value function](https://en.wikipedia.org/wiki/Value_function). It says: “The value function is the unique viscosity solution to the Hamilton–Jacobi–Bellman equation.”
+
+**Paper or page:** [Controlled Occupied Processes and Viscosity Solutions](https://arxiv.org/abs/2411.12080). It says: “Then, the value function v is the unique viscosity solution of the dynamic programming equation”
+
+**Sources:**
+
+- [M. Bardi and I. Capuzzo-Dolcetta, Optimal Control and Viscosity Solutions of Hamilton–Jacobi–Bellman Equations, Birkhäuser (1997)](https://doi.org/10.1007/978-0-8176-4755-1)
+- [M. G. Crandall, L. C. Evans and P.-L. Lions, Some properties of viscosity solutions of Hamilton–Jacobi equations, Transactions of the American Mathematical Society 282 (1984) 487–502](https://doi.org/10.1090/S0002-9947-1984-0732102-X)
+
 ### Linear penalties enforce exact feasibility
 
 **Remember:** A penalty steeper than the multiplier makes every violation too expensive.
@@ -735,6 +811,24 @@
 
 - [R. D. Smallwood and E. J. Sondik, The Optimal Control of Partially Observable Markov Processes over a Finite Horizon (1973)](https://doi.org/10.1287/opre.21.5.1071)
 
+### The bounded slope condition gives Lipschitz minimizers through affine barriers
+
+**Remember:** Every boundary point sits between two planes of bounded tilt.
+
+*True by definition.* MSC 49N60 (Regularity of solutions in optimal control), 35B65, 35J20. arXiv math.AP, math.OC. Level 3: graduate.
+
+**Definition.** Boundary values φ on ∂Ω satisfy the bounded slope condition with constant K when each boundary point y has two affine functions equal to φ(y) at y. Their gradients have length at most K. One lies above φ on all of ∂Ω, and the other lies below.
+
+**Problem.** Let L be strictly convex and depend only on ∇u, and let φ satisfy the bounded slope condition with constant K. Then ∫L(∇u) has a minimizer among Lipschitz functions equal to φ on ∂Ω, and its Lipschitz constant is at most K.
+
+**How the definition helps.** The two affine functions in the definition are barriers, since affine functions minimize ∫L(∇u) for their own boundary values (our own). Comparison traps u between them, so \|u(x) − u(y)\| ≤ K\|x − y\| when y lies on ∂Ω (our own). Translates u(x + h) are minimizers too, so comparison carries this bound inside, with no interior gradient estimate needed (our own). The usual route proves such estimates by elliptic regularity; here the work goes into the comparison principle for minimizers (our own).
+
+**Paper or page:** [On Lipschitz regularity for bounded minimizers of functionals with (p,q) growth](https://arxiv.org/abs/2108.06153). It says: “the integral given by I(u)=∫\_Ω H(∇u) dx attains its minimum in the class of all Lipschitz functions in Ω assuming that the boundary values satisfy the bounded slope condition”
+
+**Sources:**
+
+- [Philip Hartman and Guido Stampacchia, On some non-linear elliptic differential-functional equations, Acta Mathematica 115 (1966), 271–310](https://doi.org/10.1007/BF02392210)
+
 ### De Giorgi’s divergence definition of perimeter makes it lower semicontinuous
 
 **Remember:** A supremum of continuous tests is lower semicontinuous.
@@ -750,6 +844,44 @@
 **Wikipedia:** [Bounded variation](https://en.wikipedia.org/wiki/Bounded_variation). It says: “which is exactly the definition of lower semicontinuity.”
 
 **Sources:** none listed. No primary source with a working link was found.
+
+### Brenier maps make polar factorization of vector fields a one-line consequence
+
+**Remember:** Rearrange first, then apply one convex gradient.
+
+*True by definition.* MSC 49Q22 (Optimal transportation), 35J96. arXiv math.AP. Level 3: graduate.
+
+**Definition.** The Brenier map from μ to ν is the unique gradient of a convex function that pushes μ forward to ν, that is, carries μ onto ν. When both measures are absolutely continuous, its inverse is the gradient of the convex conjugate, which pushes ν back to μ.
+
+**Problem.** Let Ω be convex with an absolutely continuous measure μ, and let ξ: Ω → ℝⁿ be square-integrable with image measure ξ\#μ absolutely continuous. Then ξ = (∇φ)∘σ for a convex φ and a map σ that preserves μ, and both factors are unique almost everywhere.
+
+**How the definition helps.** Take ∇φ as the Brenier map from μ to ξ\#μ and set σ = ∇φ\*∘ξ; then (∇φ)∘σ = ξ almost everywhere (our own). The map σ preserves μ because ξ carries μ to ξ\#μ and ∇φ\* carries it back; uniqueness comes from Brenier’s theorem, where the work lies (our own). Take ξ(x) = Mx and μ uniform on a ball centred at 0. Then this is the polar decomposition M = PO, with P positive definite and O orthogonal (our own).
+
+**Wikipedia:** [Polar factorization theorem](https://en.wikipedia.org/wiki/Polar_factorization_theorem). It says: “Then there is a convex function φ : Ω → ℝ and a map σ : Ω → Ω preserving μ such that ξ = (∇φ) ∘ σ”
+
+**Sources:**
+
+- [Yann Brenier, Polar factorization and monotone rearrangement of vector-valued functions, Communications on Pure and Applied Mathematics 44 (1991), 375–417](https://doi.org/10.1002/cpa.3160440402)
+
+### For quadratic cost, Kantorovich potentials are convex functions in disguise
+
+**Remember:** Subtract the paraboloid and a convex function appears.
+
+*True by definition.* MSC 49Q22 (Optimal transportation), 35J96. arXiv math.AP, math.OC. Level 3: graduate.
+
+**Definition.** Kantorovich’s dual problem maximizes ∫ψ dμ + ∫φ dν over pairs with ψ(x) + φ(y) ≤ \|x − y\|²/2. Its optimal potentials satisfy ψ(x) = inf over y of (\|x − y\|²/2 − φ(y)), so paraboloids touch the graph of ψ from above. Expanding the square shows that \|x\|²/2 − ψ(x) is a supremum of affine functions, hence convex.
+
+**Problem.** Let μ and ν be probability measures on ℝⁿ with finite second moments, with μ absolutely continuous. Then the quadratic transport problem has exactly one optimal plan, and it lies on the graph of ∇φ for a convex function φ (Brenier’s theorem).
+
+**How the definition helps.** An optimal plan lives where ψ(x) + φ(y) = \|x − y\|²/2. There y is a slope of the convex function \|x\|²/2 − ψ at x (our own). A convex function is differentiable almost everywhere, so the slope is unique for μ-almost every x and the plan is the graph of a gradient (our own). The work is in Kantorovich duality, which supplies the potentials; uniqueness holds because the average of two optimal plans is optimal, hence again a graph (our own).
+
+**Wikipedia:** [Transportation theory (mathematics)](https://en.wikipedia.org/wiki/Transportation_theory_%28mathematics%29). It says: “If c(x, y) = ‖x − y‖², then φ is c-convex iff its graph could be touched from above by a tipped tool with the shape of a paraboloid.”
+
+**Paper or page:** [Hölder and Sobolev regularity of optimal transportation potentials with rough measures](https://arxiv.org/abs/2308.10804). It says: “any π ∈ Π(μ,ν) is optimal if and only if there is a convex, lower semi-continuous, function ψ : ℝⁿ → (−∞,+∞\] such that π is concentrated in the graph of ∂ψ”
+
+**Sources:**
+
+- [Yann Brenier, Polar factorization and monotone rearrangement of vector-valued functions, Communications on Pure and Applied Mathematics 44 (1991), 375–417](https://doi.org/10.1002/cpa.3160440402)
 
 ### Higher moments give Wasserstein compactness
 
@@ -800,6 +932,24 @@
 **Paper or page:** [On the Use of the Kantorovich-Rubinstein Distance for Dimensionality Reduction](https://arxiv.org/abs/2309.09442). It says: “W\_\\mathcal{Y}(\\varphi(\\mu<sub>1</sub>),\\varphi(\\mu<sub>2</sub>)) \\leq k\\, W\_\\mathcal{X}(\\mu<sub>1</sub>,\\mu<sub>2</sub>).”
 
 **Sources:** none listed. No primary source with a working link was found.
+
+### Strictly convex costs exclude the book-shifting tie in optimal transport
+
+**Remember:** Strict convexity makes many small moves beat one long move.
+
+*Rules out counterexamples.* MSC 49Q22 (Optimal transportation). arXiv math.AP, math.OC. Level 3: graduate.
+
+**Definition.** Use a cost c(x, y) = h(x − y) with h strictly convex and differentiable. Here ψ is an optimal potential of Kantorovich’s dual problem. Since ∇h is injective, the optimality condition ∇ψ(x) = ∇h(x − y) has at most one solution y for each x.
+
+**Problem.** Let μ be absolutely continuous, let h be strictly convex with mild growth conditions, and let some plan have finite cost. Then the cost h(x − y) has exactly one optimal transport map, while for the cost \|x − y\| optimal maps can fail to be unique.
+
+**How the definition helps.** Where ψ is differentiable, injectivity of ∇h solves the optimality condition for y, so every optimal plan lies on a graph (our own). With cost \|x − y\|, moving uniform mass on \[0, 2\] to \[1, 3\] costs 2 by the shift x ↦ x + 1 (our own). It also costs 2 by fixing \[1, 2\] and moving \[0, 1\] to \[2, 3\], while any strictly convex h makes the shift strictly cheaper (our own).
+
+**Wikipedia:** [Transportation theory (mathematics)](https://en.wikipedia.org/wiki/Transportation_theory_%28mathematics%29). It says: “If the cost function is proportional to Euclidean distance (c(x, y) = α‖x − y‖ for some α &gt; 0) then these two candidates are both optimal.”
+
+**Sources:**
+
+- [Wilfrid Gangbo and Robert J. McCann, The geometry of optimal transportation, Acta Mathematica 177 (1996), 113–161](https://doi.org/10.1007/BF02392620)
 
 ### The dual definition of Wasserstein distance gives its triangle inequality
 
@@ -925,6 +1075,42 @@
 
 - [Yet Another Distributional Bellman Equation](https://arxiv.org/abs/2505.21098v2)
 
+### Constrained viscosity solutions characterize value functions under state constraints
+
+**Remember:** At the wall, keep only the inequality that admissible paths give.
+
+*Makes the theorem clean to state or prove.* MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 35F30, 49J15. arXiv math.OC, math.AP. Level 4: research.
+
+**Definition.** Let u be continuous on the closure of a bounded open set Ω. It is a constrained viscosity solution when it is a subsolution in Ω and a supersolution on the closure, boundary points included. No boundary values are prescribed: the supersolution test at boundary points replaces them.
+
+**Problem.** Consider a discounted infinite-horizon control problem whose trajectories must stay in the closure of Ω, and suppose that at each boundary point some control points strictly into Ω. Then the value function is continuous and is the unique constrained viscosity solution of the Hamilton–Jacobi–Bellman equation (Soner).
+
+**How the definition helps.** The subsolution inequality uses arbitrary constant controls, which may leave the closed set at a boundary point. So the definition asks for it only inside (our own). The supersolution inequality comes from nearly optimal admissible controls, which exist at every point of the closed set, so it is kept up to the boundary (our own). Soner's comparison principle, which uses the inward-pointing condition, then gives uniqueness without any boundary data (our own).
+
+**Paper or page:** [Nonzero-sum stochastic impulse games with an application in competitive retail energy markets](https://arxiv.org/abs/2112.10213). It says: “The value function vκⁱ is continuous on \[0,T)×𝒮 and is the unique (in \[0,T)×𝒮) constrained viscosity solution to the system of QVIs”
+
+**Sources:**
+
+- [H. M. Soner, Optimal control with state-space constraint I, SIAM Journal on Control and Optimization 24 (1986) 552–561](https://doi.org/10.1137/0324032)
+
+### Under Isaacs' condition, nonanticipating strategies give differential games a value
+
+**Remember:** React to the past, never to the future.
+
+*Makes the theorem clean to state or prove.* MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 49N70, 91A23. arXiv math.OC, math.AP. Level 4: research.
+
+**Definition.** In a two-player zero-sum differential game, an Elliott–Kalton strategy is a nonanticipating map from the opponent's controls to one's own. The response up to time s depends only on the opponent's control up to time s. The lower value lets the minimizer answer with such a strategy, and the upper value lets the maximizer answer.
+
+**Problem.** Under standard Lipschitz and boundedness conditions, each value is a viscosity solution of its own Hamilton–Jacobi–Isaacs equation, with a max–min or a min–max Hamiltonian. If the two Hamiltonians are equal (the Isaacs condition), the values coincide, so the game has a value.
+
+**How the definition helps.** Nonanticipating strategies make each value satisfy a dynamic programming principle, so each is a viscosity solution of its own Isaacs equation (our own). Under the Isaacs condition the two equations are the same, and the comparison principle forces two solutions with the same terminal cost to agree (our own). Strategies are needed because a player who fixes a whole control in advance cannot react to the opponent (our own). The proof never builds a saddle point of strategies; comparison does the work (our own).
+
+**Paper or page:** [Well-posedness of Hamilton-Jacobi equations in the Wasserstein space: non-convex Hamiltonians and common noise](https://arxiv.org/abs/2312.02324). It says: “and that H⁺ = H⁻ (i.e. the Isaacs condition holds). Then U⁺ = U⁻.”
+
+**Sources:**
+
+- [L. C. Evans and P. E. Souganidis, Differential games and representation formulas for solutions of Hamilton–Jacobi–Isaacs equations, Indiana University Mathematics Journal 33 (1984) 773–797](https://doi.org/10.1512/iumj.1984.33.33040)
+
 ### Randomization mixes occupation measures
 
 **Remember:** Mix the rules before starting, and their expected visit counts mix.
@@ -996,6 +1182,24 @@
 **Paper or page:** [Remarks on multi-period martingale optimal transport](https://arxiv.org/abs/2506.05505). It says: “the set of martingale couplings \\Pi<sub>M</sub>(\\mu<sub>X</sub>, \\mu<sub>Y</sub>) is a singleton.”
 
 **Sources:** none listed. No primary source with a working link was found.
+
+### Momentum variables make the dynamic Wasserstein problem convex
+
+**Remember:** Trade velocity for momentum and the energy turns convex.
+
+*Makes the theorem clean to state or prove.* MSC 49Q22 (Optimal transportation). arXiv math.AP, math.OC. Level 4: research.
+
+**Definition.** Describe a path of measures by its density ρ(t, x) and its momentum m = ρv, not its velocity v. The constraint is then the linear continuity equation ∂ₜρ + div m = 0. The energy density \|m\|²/ρ is jointly convex in (ρ, m), because it is the perspective ρ·f(m/ρ) of f(m) = \|m\|².
+
+**Problem.** The squared Wasserstein distance W₂(μ, ν)² is the minimum of ∫₀¹∫\|m\|²/ρ dx dt. The minimum is over pairs (ρ, m) that solve the continuity equation and join μ to ν.
+
+**How the definition helps.** In the variables (ρ, m) both the constraint and the energy are convex, so convex duality and convex solvers apply, while in (ρ, v) neither is (our own). The equality with W₂² itself is the real work, and it rests on Brenier’s theorem (our own). The minimizer moves each particle along a straight line at constant speed, with displacement given by the Brenier map (our own).
+
+**Wikipedia:** [Wasserstein metric](https://en.wikipedia.org/wiki/Wasserstein_metric). It says: “Benamou &amp; Brenier found a dual representation of W₂ by fluid mechanics, which allows efficient solution by convex optimization.”
+
+**Sources:**
+
+- [Jean-David Benamou and Yann Brenier, A computational fluid mechanics solution to the Monge–Kantorovich mass transfer problem, Numerische Mathematik 84 (2000), 375–393](https://doi.org/10.1007/s002110050002)
 
 ### Path boundedness characterizes sets carrying transport potentials when costs can be infinite
 

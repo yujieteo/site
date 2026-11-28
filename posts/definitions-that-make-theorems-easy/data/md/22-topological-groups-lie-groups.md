@@ -919,3 +919,75 @@
 **Paper or page:** [The local Langlands conjecture](https://arxiv.org/abs/2510.00632v1). It says: “admits a unique irreducible quotient J(P,σ,ν).”
 
 **Sources:** none listed. No primary source with a working link was found.
+
+### A Tannakian dual group is functorial in automorphisms of G
+
+**Remember:** Define the dual group by its representations, and symmetries of G act on it.
+
+*True by definition. Confidence: medium.* MSC 22E57 (Geometric Langlands program: representation-theoretic aspects), 20G05, 18M05. arXiv math.RT, math.AG. Level 4: research.
+
+**Definition.** Mirković and Vilonen define the dual group as the group of tensor automorphisms of the cohomology functor on the Satake category. The Satake category consists of G(𝒪)-equivariant perverse sheaves on the affine Grassmannian, with convolution as tensor product.
+
+**Problem.** Every automorphism of G induces an automorphism of the Mirković–Vilonen dual group, compatibly with composition. The root-datum definition only gives the dual group up to an isomorphism that is not unique.
+
+**How the definition helps.** An automorphism of G acts on the affine Grassmannian and so on the Satake category, and it preserves convolution and cohomology (our own). A tensor autoequivalence that preserves the fibre functor induces an automorphism of the group of tensor automorphisms (our own). The work is the Mirković–Vilonen theorem that this group is reductive with the dual root datum, which uses weight functors from semi-infinite orbits (our own).
+
+**Wikipedia:** [Satake isomorphism](https://en.wikipedia.org/wiki/Satake_isomorphism). It says: “This can be obviously simplified to Perv(Gr) ⥲ Rep(ᴸG), which is a fortiori an equivalence of Tannakian categories”
+
+**Sources:**
+
+- [I. Mirković, K. Vilonen, Geometric Langlands duality and representations of algebraic groups over commutative rings, Annals of Mathematics 166 (2007) 95–143](https://doi.org/10.4007/annals.2007.166.95)
+
+### For a torus, geometric Satake holds because the affine Grassmannian is discrete
+
+**Remember:** A torus loop is a cocharacter times a disc loop.
+
+*True by definition.* MSC 22E57 (Geometric Langlands program: representation-theoretic aspects), 14D24. arXiv math.RT, math.AG. Level 4: research.
+
+**Definition.** The affine Grassmannian of an algebraic group G is the quotient G(ℂ((t)))/G(ℂ\[\[t\]\]) of Laurent-series loops by power-series loops. For a torus T, each Laurent loop is a power-series loop times tᵝ for a unique cocharacter β. So the reduced affine Grassmannian of T is the discrete set X\_\*(T) of cocharacters.
+
+**Problem.** For a complex torus T, the T(ℂ\[\[t\]\])-equivariant perverse sheaves on the affine Grassmannian, with convolution, form the tensor category of representations of the dual torus.
+
+**How the definition helps.** A discrete space carries only graded vector spaces, here graded by X\_\*(T), and convolution adds the grading (our own). The dual torus has X\_\*(T) as its character lattice, so its representations are also X\_\*(T)-graded vector spaces with the same tensor product (our own). The work for a general reductive group is the Mirković–Vilonen theorem, where the orbits are no longer points (our own).
+
+**nLab:** [geometric Satake equivalence](https://ncatlab.org/nlab/show/geometric+Satake+equivalence). It says: “Then one has an equivalence of symmetric monoidal abelian categories DMod(Gr<sub>G</sub>)<sup>𝓛⁺G</sup> ≃ Rep(ᴸG)”
+
+**Sources:**
+
+- [I. Mirković, K. Vilonen, Geometric Langlands duality and representations of algebraic groups over commutative rings, Annals of Mathematics 166 (2007) 95–143](https://doi.org/10.4007/annals.2007.166.95)
+
+### Fusion over two moving points makes spherical convolution commutative
+
+**Remember:** Swap the two points, and the product swaps its factors.
+
+*True by definition.* MSC 22E57 (Geometric Langlands program: representation-theoretic aspects), 14D24, 14M15. arXiv math.RT, math.AG. Level 4: research.
+
+**Definition.** Let Gr = G(𝒦)/G(𝒪) be the affine Grassmannian, with 𝒪 = ℂ\[\[t\]\] and 𝒦 = ℂ((t)). Over two points x, y of a curve, the Beilinson–Drinfeld Grassmannian has fibre Gr × Gr when x ≠ y and Gr when x = y. The fusion product of two perverse sheaves on Gr extends their external product from the locus x ≠ y and restricts it to the diagonal.
+
+**Problem.** G(𝒪)-equivariant perverse sheaves on Gr, with convolution as product, form a symmetric monoidal category with the commutativity constraint from fusion. After a sign change in this constraint, it is equivalent to representations of the Langlands dual group.
+
+**How the definition helps.** Swapping the two points is an automorphism of X × X that lifts to the Beilinson–Drinfeld Grassmannian. It exchanges A ⊠ B with B ⊠ A, so the fusion product is commutative by construction (our own summary). Convolution on Gr alone shows no such swap. The work moves into the theorem of Mirković and Vilonen that fusion agrees with convolution.
+
+**nLab:** [geometric Satake equivalence](https://ncatlab.org/nlab/show/geometric+Satake+equivalence). It says: “The construction of the correct commutativity constraint on the left hand side of this equivalence is subtle--we warn that this is an additional data and not merely a property of the monoidal structure.”
+
+**Sources:**
+
+- [Ivan Mirković, Kari Vilonen, Geometric Langlands duality and representations of algebraic groups over commutative rings, Annals of Mathematics 166 (2007)](https://doi.org/10.4007/annals.2007.166.95)
+
+### Lattices make the minuscule Schubert variety of GLₙ an ordinary Grassmannian
+
+**Remember:** Lattices between O and tO are subspaces of ℂⁿ.
+
+*True by definition.* MSC 22E57 (Geometric Langlands program: representation-theoretic aspects), 14M15. arXiv math.RT, math.AG. Level 4: research.
+
+**Definition.** For G = GLₙ, a point of the affine Grassmannian is a lattice: a ℂ\[\[t\]\]-submodule Λ of ℂ((t))ⁿ that is free of rank n. The orbit of the coweight ωₖ = (1,…,1,0,…,0), with k ones, consists of the lattices Λ with tℂ\[\[t\]\]ⁿ ⊂ Λ ⊂ ℂ\[\[t\]\]ⁿ and dim ℂ\[\[t\]\]ⁿ/Λ = k.
+
+**Problem.** The orbit of ωₖ in the affine Grassmannian of GLₙ is closed and equals the Grassmannian Gr(k, n) of k-dimensional quotients of ℂⁿ. Under geometric Satake its shifted constant sheaf matches a k-th exterior power of the standard representation, and both have dimension C(n, k).
+
+**How the definition helps.** A lattice between tℂ\[\[t\]\]ⁿ and ℂ\[\[t\]\]ⁿ is the same as a subspace of ℂ\[\[t\]\]ⁿ/tℂ\[\[t\]\]ⁿ = ℂⁿ, so the orbit is Gr(k, n) by definition (our own). The orbit is closed and smooth, so its intersection cohomology sheaf is the shifted constant sheaf (our own). Its cohomology has dimension C(n, k), the number of Schubert cells (our own). The work is in the geometric Satake equivalence, which sends this sheaf to that exterior power (our own).
+
+**nLab:** [affine Grassmannian](https://ncatlab.org/nlab/show/affine+Grassmannian). It says: “An R-family of lattices in k((t))ⁿ is a finitely generated projective submodule Λ of R((t))ⁿ such that Λ ⊗<sub>R</sub>\[\[t\]\] R((t)) = R((t))ⁿ.”
+
+**Sources:**
+
+- [I. Mirković, K. Vilonen, Geometric Langlands duality and representations of algebraic groups over commutative rings, Annals of Mathematics 166 (2007) 95–143](https://doi.org/10.4007/annals.2007.166.95)

@@ -1493,6 +1493,24 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### The Drinfeld double is built so its modules form the centre
+
+**Remember:** A compatible coaction is a half-braiding, so double modules are the centre.
+
+*True by definition.* MSC 16T05 (Hopf algebras and their applications), 18M15. arXiv math.QA, math.RT. Level 3: graduate.
+
+**Definition.** Let H be a finite-dimensional Hopf algebra. Its Drinfeld double D(H) is H\* ⊗ H with a product in which H and H\* act on each other. A D(H)-module is an H-module with a compatible H-coaction, called a Yetter–Drinfeld module.
+
+**Problem.** The braided category of D(H)-modules is equivalent to the Drinfeld centre of the category of H-modules. In particular, modules over the double of a finite group G form 𝒵(Rep G).
+
+**How the definition helps.** A natural way to pass a module V through every H-module X is fixed by its value on X = H (our own). That value is an H-coaction on V. The product rule of D(H) is exactly the condition that this coaction is compatible with the action. The element R = Σᵢ eᵢ ⊗ eⁱ from dual bases gives the braiding, and the work moves into checking that D(H) is a Hopf algebra.
+
+**nLab:** [Drinfeld center](https://ncatlab.org/nlab/show/Drinfeld+center). It says: “Under Tannaka duality, forming the Drinfeld center of a category of modules of some Hopf algebra corresponds to forming the category of modules over the corresponding Drinfeld double algebra”
+
+**Sources:**
+
+- [C. Kassel, Quantum Groups, Graduate Texts in Mathematics 155, Springer (1995), Chapter XIII](https://doi.org/10.1007/978-1-4612-0783-2)
+
 ### The Hopf algebra axioms are what make modules rigid monoidal
 
 **Remember:** Comultiplication gives tensor products of modules; the antipode gives their duals.
@@ -1699,6 +1717,24 @@
 
 - [Owen Gwilliam, Brian R. Williams, Holomorphic field theories and higher algebra](https://arxiv.org/abs/2508.07443v1)
 
+### Connes' operator through Calabi–Yau duality makes Hochschild cohomology Batalin–Vilkovisky
+
+**Remember:** Δ squares to zero because Connes' B does.
+
+*True by definition. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 17B63. arXiv math.KT, math.QA. Level 4: research.
+
+**Definition.** For a Calabi–Yau algebra A of dimension n, in Ginzburg's sense, Van den Bergh duality gives isomorphisms HHᵢ(A) ≅ HHⁿ⁻ⁱ(A) between Hochschild homology and cohomology. Define Δ on Hochschild cohomology as Connes' operator B on Hochschild homology carried across these isomorphisms.
+
+**Problem.** For a Calabi–Yau algebra, Hochschild cohomology with the cup product, the Gerstenhaber bracket and this Δ is a Batalin–Vilkovisky algebra. That is, Δ² = 0, and the failure of Δ to be a derivation is the Gerstenhaber bracket.
+
+**How the definition helps.** Δ² = 0 is B² = 0 carried across an isomorphism (our own). The work moves into Ginzburg's theorem that the failure of Δ to be a derivation of the cup product is the Gerstenhaber bracket. For a polynomial algebra this recovers the divergence operator on multivector fields (our own).
+
+**nLab:** [BV-BRST formalism](https://ncatlab.org/nlab/show/BV-BRST+formalism), [BV-algebra](https://ncatlab.org/nlab/show/BV-algebra). It says: “and this takes the Connes coboundary operator to the BV operator (Ginzburg).”
+
+**Sources:**
+
+- [Victor Ginzburg, Calabi–Yau algebras, arXiv:math/0612139](https://arxiv.org/abs/math/0612139)
+
 ### Dihedral homology retains loop reflections
 
 **Remember:** Rotate and flip the loop: use all of O(2).
@@ -1752,6 +1788,24 @@
 **Sources:**
 
 - [J. Stasheff, The intrinsic bracket on the deformation complex of an associative algebra, Journal of Pure and Applied Algebra 89 (1993)](https://doi.org/10.1016/0022-4049(93)90096-c)
+
+### Hochschild cochains as endomorphisms of the unit bimodule form an E₂-algebra
+
+**Remember:** Endomorphisms of a monoidal unit commute up to all higher homotopies.
+
+*True by definition. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 18N70, 55P48. arXiv math.AT, math.QA. Level 4: research.
+
+**Definition.** The Hochschild cochain complex of an associative algebra A is the derived endomorphism complex of A as an A-bimodule. In the monoidal category of A-bimodules under ⊗<sub>A</sub>, the bimodule A is the unit object. An E₂-algebra is an algebra over the little 2-disks operad.
+
+**Problem.** In a monoidal model category that is also a simplicial model category, the derived endomorphisms of the unit form an E₂-algebra (Kock–Toën). For A-bimodules, whose unit is A, the linear form of this is Deligne's conjecture: Hochschild cochains form an E₂-algebra lifting the Gerstenhaber structure.
+
+**How the definition helps.** Endomorphisms of the unit have two compatible products, composition and tensor product, and a homotopy Eckmann–Hilton argument makes them E₂. So once Hochschild cochains are endomorphisms of the unit bimodule, an E₂ structure comes for free in a suitable setting (our own). Kock and Toën prove this in the simplicial setting; chain complexes of bimodules need a separate argument (our own caveat). The work also moves into identifying these endomorphisms with the classical Hochschild complex (our own).
+
+**nLab:** [Deligne conjecture](https://ncatlab.org/nlab/show/Deligne+conjecture). It says: “In (KockToen) it is shown that in a monoidal model category that is also a simplicial model category the derived hom-space ℝ Hom(I,I) from the tensor unit to itself is a E-2 algebra.”
+
+**Sources:**
+
+- [Joachim Kock, Bertrand Toën, Simplicial localization of monoidal structures, and a non-linear version of Deligne's conjecture, Compositio Mathematica 141 (2005) 253–261](https://doi.org/10.1112/S0010437X04001009)
 
 ### Hochschild cohomology as bimodule Ext is a derived invariant
 
@@ -2040,6 +2094,42 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### Defining cluster categories as orbit categories makes them 2-Calabi–Yau
+
+**Remember:** Divide by τ⁻¹\[1\], and the Serre functor τ\[1\] becomes the shift \[2\].
+
+*True by definition.* MSC 16G20 (Representations of quivers and partially ordered sets), 13F60, 18G80. arXiv math.RT, math.CT. Level 4: research.
+
+**Definition.** For a finite acyclic quiver Q over a field k, the cluster category C<sub>Q</sub> is the orbit category of Dᵇ(mod kQ) by F = τ⁻¹\[1\]. Here τ is the Auslander–Reiten translation. Morphisms X → Y are the direct sum of Hom(X, FⁿY) over all integers n, which forces F ≅ id.
+
+**Problem.** The cluster category is 2-Calabi–Yau: Ext¹(X, Y) is naturally dual to Ext¹(Y, X) for all objects X and Y. So Ext¹(X, Y) = 0 exactly when Ext¹(Y, X) = 0, the symmetry behind cluster-tilting objects and their mutation.
+
+**How the definition helps.** The derived category Dᵇ(mod kQ) has Serre functor τ\[1\] (our own). In the orbit category τ⁻¹\[1\] ≅ id, so τ ≅ \[1\] and the Serre functor becomes \[2\] (our own). The work moves into Keller's theorem that this orbit category is triangulated, and into Happel's description of the Serre functor.
+
+**nLab:** [Timeline of category theory and related mathematics](https://ncatlab.org/nlab/show/Timeline+of+category+theory+and+related+mathematics). It says: “Cluster categories: Cluster categories are a special case of triangulated Calabi-Yau categories of Calabi-Yau dimension 2 and a generalization of cluster algebras”
+
+**Sources:**
+
+- [Aslak Bakke Buan, Robert Marsh, Markus Reineke, Idun Reiten and Gordana Todorov, Tilting theory and cluster combinatorics, Advances in Mathematics 204 (2006) 572–618](https://doi.org/10.1016/j.aim.2005.06.003)
+
+### Defining quiver varieties as hyperkähler quotients gives their dimension by counting
+
+**Remember:** Twice the framed edges minus twice the gauge group gives the dimension.
+
+*True by definition. Confidence: medium.* MSC 16G20 (Representations of quivers and partially ordered sets), 53C26, 14D21. arXiv math.AG, math.RT. Level 4: research.
+
+**Definition.** Fix a quiver with vertex set I, a dimension vector v and a framing vector w. A Nakajima quiver variety is μ⁻¹(ζ)/G<sub>v</sub>, where μ is the hyperkähler moment map on the cotangent space of framed representations, G<sub>v</sub> = ∏ U(v<sub>i</sub>), and ζ is a generic level. Its Cartan matrix is C = 2·1 − A, where A<sub>ij</sub> counts the edges between i and j in either direction and a loop counts twice.
+
+**Problem.** For generic ζ, a nonempty Nakajima quiver variety is a smooth holomorphic symplectic manifold of complex dimension 2v·w − v·Cv.
+
+**How the definition helps.** The space of framed representations of the doubled quiver has complex dimension 2(Σ<sub>edges</sub> v<sub>i</sub> v<sub>j</sub> + Σ v<sub>i</sub> w<sub>i</sub>). A free quotient of a level set of the moment map removes 2 dim G<sub>v</sub> = 2Σ v<sub>i</sub>², and the result is 2v·w − v·Cv (our own). For the Jordan quiver with v = n and w = 1 this gives 2n, the dimension of the Hilbert scheme of n points in ℂ² (our own). The work moves into showing that generic ζ makes the action free, and into deciding when the variety is nonempty.
+
+**nLab:** [quiver variety](https://ncatlab.org/nlab/show/quiver+variety). It says: “The most important are the Nakajima quiver varieties (Nakajima 98), which give the moduli of stable representations of preprojective algebras.”
+
+**Sources:**
+
+- [H. Nakajima, Instantons on ALE spaces, quiver varieties, and Kac–Moody algebras, Duke Mathematical Journal 76 (1994) 365–416](https://doi.org/10.1215/S0012-7094-94-07613-8)
+
 ### Eventually constant roots extend Gabriel's theorem to infinite quivers
 
 **Remember:** Let dimensions settle to a constant along infinite tails.
@@ -2112,6 +2202,25 @@
 **Sources:**
 
 - [Hipolito Treffinger, $τ$-tilting theory -- An introduction, arXiv:2106.00426 (2022)](https://arxiv.org/abs/2106.00426v3)
+
+### Bimodule projectivity makes separable algebras fully dualizable in the Morita bicategory
+
+**Remember:** Adjoints for the evaluation bimodule are exactly separability and finiteness.
+
+*True by definition.* MSC 16H05 (Separable algebras (e.g., quaternion algebras, Azumaya algebras, etc.)), 57R56, 18N10. arXiv math.QA, math.CT. Level 4: research.
+
+**Definition.** In the Morita bicategory, objects are algebras and morphisms are bimodules. Every algebra A has dual A<sup>op</sup>, with evaluation and coevaluation both given by A as a bimodule. A is separable if A is projective as a module over A ⊗ A<sup>op</sup>.
+
+**Problem.** Over a field k, an algebra is fully dualizable in the Morita bicategory exactly when it is finite-dimensional and separable. So fully extended framed 2D theories in this bicategory are classified by finite-dimensional separable algebras.
+
+**How the definition helps.** A bimodule has an adjoint exactly when it is finitely generated projective on the correct side (our own explanation). The evaluation bimodule A over A ⊗ A<sup>op</sup> has its adjoints when A is projective there, which is separability. Coevaluation has its adjoints when A is finite projective over k (our own). The work moves into the 2D cobordism hypothesis, which turns these objects into theories.
+
+**nLab:** [fully dualizable object](https://ncatlab.org/nlab/show/fully+dualizable+object). It says: “In the 2-category of associative algebras with bimodules between them as morphisms, over a commutative ring, fully dualizable objects are separable algebras which are projective modules over the base ring”
+
+**Sources:**
+
+- [J. Lurie, On the classification of topological field theories, Current Developments in Mathematics 2008 (2009), 129–280](https://doi.org/10.4310/CDM.2008.v2008.n1.a3)
+- [C. Schommer-Pries, The classification of two-dimensional extended topological field theories, arXiv:1112.1000](https://arxiv.org/abs/1112.1000)
 
 ### Nakayama automorphisms as dual-bimodule twists are unique up to inner automorphisms
 

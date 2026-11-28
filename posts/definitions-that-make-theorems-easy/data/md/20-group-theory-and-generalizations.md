@@ -2961,6 +2961,27 @@
 
 - [J. Tits, Free subgroups in linear groups, Journal of Algebra 20 (1972) 250–270](https://doi.org/10.1016/0021-8693(72)90058-0)
 
+### Braids as loops of configurations make KZ monodromy a braid representation
+
+**Remember:** Flat connections turn loops into matrices, and braids are loops.
+
+*True by definition.* MSC 20F36 (Braid groups; Artin groups), 32G34, 81T40. arXiv math.GT, math.QA. Level 3: graduate.
+
+**Definition.** The braid group Bₙ is defined as the fundamental group of the space of unordered sets of n distinct points in ℂ. This replaces Artin's definition by generators σ₁, …, σₙ₋₁ and braid relations.
+
+**Problem.** Let V represent a simple complex Lie algebra, and take the Knizhnik–Zamolodchikov (KZ) connection d − (1/κ) Σᵢ&lt;ⱼ Ωᵢⱼ d log(zᵢ − zⱼ) on V⊗ⁿ, with κ ≠ 0. Its parallel transport, followed by the matching permutation of tensor factors, gives a representation of Bₙ on V⊗ⁿ.
+
+**How the definition helps.** The KZ connection on ordered configurations is flat. It commutes with the symmetric group permuting points and tensor factors together, so it descends to unordered configurations (our own). Monodromy of a flat connection is a representation of the fundamental group, and that group is Bₙ by definition. The work moves into flatness and into the theorem that this fundamental group has Artin's presentation.
+
+**nLab:** [braid group](https://ncatlab.org/nlab/show/braid+group). It says: “The braid group is the fundamental group of the configuration space of n unordered points:”
+
+**Wikipedia:** [Knizhnik–Zamolodchikov equations](https://en.wikipedia.org/wiki/Knizhnik%E2%80%93Zamolodchikov_equations). It says: “Due to this analytic continuation, the holonomy of the KZ equation can be described by the braid group Bₙ introduced by Emil Artin.”
+
+**Sources:**
+
+- [Toshitake Kohno, Monodromy representations of braid groups and Yang-Baxter equations, Annales de l'Institut Fourier 37 (1987) 139–160](https://doi.org/10.5802/aif.1114)
+- [V. G. Knizhnik, A. B. Zamolodchikov, Current algebra and Wess-Zumino model in two dimensions, Nuclear Physics B 247 (1984)](https://doi.org/10.1016/0550-3213(84)90374-2)
+
 ### Configuration space proves braid groups have no torsion
 
 **Remember:** A finite-dimensional classifying space rules out torsion in its fundamental group.
@@ -3264,6 +3285,38 @@
 **Sources:**
 
 - [J. S. Milne, Algebraic Groups, version 2.00 (2015), Proposition 15.23 and 3.28](https://www.jmilne.org/math/CourseNotes/iAG200.pdf)
+
+### Swapping root data makes the dual of an adjoint group simply connected
+
+**Remember:** Adjoint means characters are spanned by roots; the swap turns that into simply connected.
+
+*True by definition.* MSC 20G07 (Structure theory for linear algebraic groups), 22E46. arXiv math.RT, math.GR. Level 3: graduate.
+
+**Definition.** A connected reductive group G has a root datum (X<sup>\*</sup>, Φ, X\_\*, Φ∨). Here X<sup>\*</sup> is the character lattice of a maximal torus, X\_\* its cocharacter lattice, Φ the roots and Φ∨ the coroots. The Langlands dual group ᴸG is the complex reductive group with root datum (X\_\*, Φ∨, X<sup>\*</sup>, Φ).
+
+**Problem.** If G has trivial centre, then ᴸG is simply connected. If G is simply connected, then ᴸG has trivial centre.
+
+**How the definition helps.** Trivial centre means that the roots span the character lattice, and simply connected means that the coroots span the cocharacter lattice (our own). The swap turns the first condition for G into the second condition for ᴸG, word for word (our own). The work is in the structure theorems that the centre has character group X<sup>\*</sup>/(root lattice) and the fundamental group is X\_\*/(coroot lattice) (our own).
+
+**Wikipedia:** [Langlands dual group](https://en.wikipedia.org/wiki/Langlands_dual_group). It says: “If G has trivial center then ᴸG is simply connected, and if G is simply connected then ᴸG has trivial center.”
+
+**Sources:** none listed. No primary source with a working link was found.
+
+### Lattices turn the Cartan decomposition of GLₙ into elementary divisors
+
+**Remember:** Relative position of two lattices is read off from Smith normal form.
+
+*True by definition.* MSC 20G25 (Linear algebraic groups over local fields and their integers), 14M15, 13F10. arXiv math.RT, math.AG. Level 3: graduate.
+
+**Definition.** Let 𝒪 = k\[\[t\]\] and 𝒦 = k((t)). A k-point of the affine Grassmannian of GLₙ is a lattice: a free 𝒪-submodule of rank n in 𝒦ⁿ. The group GLₙ(𝒪) acts on lattices, and its orbits are the relative positions of a lattice and the standard lattice 𝒪ⁿ.
+
+**Problem.** The double cosets of GLₙ(𝒪) on both sides of GLₙ(𝒦) correspond one to one with integer sequences λ₁ ≥ … ≥ λₙ, the dominant coweights of GLₙ. Each double coset contains exactly one diagonal matrix diag(t<sup>λ₁</sup>, …, t<sup>λₙ</sup>) with this ordering.
+
+**How the definition helps.** 𝒪 is a principal ideal domain, so the elementary divisor theorem applies to lattices in 𝒦ⁿ (our own). It gives a basis e₁, …, eₙ of 𝒪ⁿ such that t<sup>λ₁e₁</sup>, …, t<sup>λₙeₙ</sup> is a basis of the lattice. Once points are lattices, this is the double-coset statement (our own). The work is only the elementary divisor theorem; other reductive groups need the Cartan decomposition of Bruhat and Tits (our own).
+
+**Wikipedia:** [Affine Grassmannian](https://en.wikipedia.org/wiki/Affine_Grassmannian). It says: “By choosing a trivialization of E over all of Spec 𝒪, the set of k-points of Gr<sub>G</sub> is identified with the coset space G(𝒦) / G(𝒪).”
+
+**Sources:** none listed. No primary source with a working link was found.
 
 ### Building Tamagawa measure from one global form makes it independent of scaling
 
@@ -3989,6 +4042,24 @@
 
 - [B. Farb, Relatively hyperbolic groups, Geometric and Functional Analysis 8 (1998) 810–840](https://doi.org/10.1007/s000390050075)
 - [B. H. Bowditch, Relatively hyperbolic groups, International Journal of Algebra and Computation 22 (2012) 1250016](https://doi.org/10.1142/S0218196712500166)
+
+### Smallness of the Grothendieck–Springer map gives Weyl group actions on Springer fibres
+
+**Remember:** A small map pushes forward to an intersection cohomology sheaf, which remembers the cover.
+
+*True by definition.* MSC 20G05 (Representation theory for linear algebraic groups), 17B08, 32S60. arXiv math.RT, math.AG. Level 4: research.
+
+**Definition.** The Grothendieck–Springer map π sends pairs (x, 𝔟), with 𝔟 a Borel subalgebra containing x, to x in 𝔤. Over the regular semisimple elements it is a Galois cover with group the Weyl group W. Following Lusztig, one defines the Springer sheaf as π\_\*ℂ shifted, and one uses that π is small.
+
+**Problem.** The Weyl group W acts on the cohomology of every Springer fibre, the variety of Borel subalgebras that contain a given nilpotent element.
+
+**How the definition helps.** Smallness makes π\_\*ℂ\[dim 𝔤\] the intersection cohomology extension of the local system of the W-cover (our own). Intersection cohomology extension is fully faithful on local systems, so W acts on the whole sheaf (our own). Hence W acts on every stalk, which is the cohomology of a Springer fibre. The work is the dimension estimate that proves smallness (our own).
+
+**Wikipedia:** [Springer resolution](https://en.wikipedia.org/wiki/Springer_resolution). It says: “The Grothendieck–Springer resolution is defined similarly, except that U is replaced by the whole group G (or the whole Lie algebra of G).”
+
+**Sources:**
+
+- [G. Lusztig, Green polynomials and singularities of unipotent classes, Advances in Mathematics 42 (1981) 169–178](https://doi.org/10.1016/0001-8708(81)90038-4)
 
 ### Cohomological generator and relation counts make Golod–Shafarevich a statement about the group
 

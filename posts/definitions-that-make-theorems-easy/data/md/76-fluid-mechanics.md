@@ -250,6 +250,22 @@
 
 - [C. Grotta-Ragazzo, B. Gustafsson and J. Koiller, On the Interplay Between Vortices and Harmonic Flows: Hodge Decomposition of Euler’s Equations in 2d (2024).](https://doi.org/10.1134/s1560354724020011)
 
+### Defining the Stokes operator by its energy form gives an eigenfunction basis
+
+**Remember:** A symmetric coercive form on a compactly embedded space gives eigenfunctions.
+
+*True by definition.* MSC 76D07 (Stokes and related (Oseen, etc.) flows), 35P05, 35Q30. arXiv math.AP. Level 3: graduate.
+
+**Definition.** On a bounded domain, let V be the divergence-free fields in H¹₀ and H their closure in L². The Stokes operator A on H is defined by its energy form: ⟨Au, v⟩ = ∫∇u : ∇v for all v in V. Formally, A is minus the Leray projection of the Laplacian.
+
+**Problem.** The Stokes operator of a bounded domain is self-adjoint and positive, with compact inverse. So H has an orthonormal basis of Stokes eigenfunctions, with eigenvalues 0 &lt; λ₁ ≤ λ₂ ≤ … tending to infinity.
+
+**How the definition helps.** The form is symmetric and coercive on V by Poincaré's inequality, so Lax–Milgram makes A self-adjoint and positive with bounded inverse (our own). Rellich's theorem makes V embed compactly into H, so the inverse is compact and the spectral theorem gives the basis (our own). The usual definition, minus the projected Laplacian on H² fields, needs a smooth boundary, and Stokes regularity theory shows that the two agree (our own).
+
+**Paper or page:** [Natural convection in the horizontal annulus: critical Rayleigh number for the steady problem](https://arxiv.org/abs/2502.04994). It says: “The Stokes operator is an operator with a pure point spectrum.”
+
+**Sources:** none listed. No primary source with a working link was found.
+
 ### Minimum dissipation gives unique Stokes velocity
 
 **Remember:** Average two different minimizers and dissipation drops below both.
@@ -369,6 +385,24 @@
 **Paper or page:** [Rigorous derivation of the Whitham equations from the water waves equations in the shallow water regime](https://arxiv.org/abs/2101.02940v1). It says: “Let r and s be defined as r ≔ (ζ + Fμ\[∂ₓψ\])/2, s ≔ (ζ − Fμ\[∂ₓψ\])/2.”
 
 **Sources:** none listed. No primary source with a working link was found.
+
+### Striated regularity keeps vortex patch boundaries smooth for all time
+
+**Remember:** Smoothness along the boundary travels with the fluid.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 76B47 (Vortex flows for incompressible inviscid fluids), 35Q31, 76B03. arXiv math.AP. Level 4: research.
+
+**Definition.** A vortex patch is a planar Euler flow whose vorticity is the indicator function of a bounded domain D(t). Chemin measures boundary smoothness through a Hölder vector field X tangent to the boundary. He asks that the derivative of the vorticity along X be a Hölder distribution of negative order, which is called striated regularity.
+
+**Problem.** Suppose the initial boundary is C¹ with a γ-Hölder derivative, 0 &lt; γ &lt; 1. Then the boundary of D(t) keeps this regularity for all time, with bounds that grow at most double-exponentially in time.
+
+**How the definition helps.** The flow carries the definition: a tangent field pushed by the flow stays tangent, and the vorticity's derivative along it is transported (our own). Chemin bounds max\|∇u\| by max\|ω\| times a logarithm of the striated norm, so Gronwall's inequality closes with a double exponential (our own). Bounded vorticity alone gives only a log-Lipschitz velocity, which cannot guarantee that the boundary stays C¹ (our own).
+
+**Paper or page:** [The global regularity of vortex patches revisited](https://arxiv.org/abs/2110.00561). It says: “Let Γ a Jordan curve of class C¹⁺ᵞ in the plane and τ(x)=(τ₁(x),τ₂(x)), x∈Γ, a tangent vector to Γ at x with τ ∈ Cᵞ(Γ,ℝ²). Then there exists g(x)=(g₁(x),g₂(x))∈ Cᵞ(ℝ²,ℝ²) such that g=τ on Γ”
+
+**Sources:**
+
+- [Jean-Yves Chemin, Persistance de structures géométriques dans les fluides incompressibles bidimensionnels, Annales scientifiques de l'École normale supérieure 26 (1993), 517–542](https://doi.org/10.24033/asens.1679)
 
 ### A weighted sum reveals turbulent decay
 

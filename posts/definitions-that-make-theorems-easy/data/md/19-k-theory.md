@@ -976,6 +976,24 @@
 
 **Sources:** none listed. No primary source with a working link was found.
 
+### Defining Todd classes through K-theory Thom classes makes Thom Riemann–Roch immediate
+
+**Remember:** The Todd class measures how the Chern character moves Thom classes.
+
+*True by definition. Confidence: medium.* MSC 19L10 (Riemann-Roch theorems, Chern characters), 55R40, 57R20. arXiv math.KT, math.AT. Level 3: graduate.
+
+**Definition.** Let V be a complex vector bundle over a compact space X. The Thom isomorphisms φ<sub>K</sub> and φ<sub>H</sub> send K-theory and rational cohomology classes on X to classes on the Thom space Th(V). Define Td(V) as the class with φ<sub>H</sub>(Td(V)) = ch(th(V)), the Chern character of the K-theory Thom class.
+
+**Problem.** For every x ∈ K(X), ch(φ<sub>K</sub>(x)) = φ<sub>H</sub>(ch(x) ∪ Td(V)), where Td(V) is the class defined above. A computation on line bundles shows that Td(V) is a Todd-type power series in the Chern roots of V.
+
+**How the definition helps.** Both Thom isomorphisms multiply a pulled-back class by a Thom class, and ch is multiplicative and natural. So ch(φ<sub>K</sub>(x)) = π\*ch(x)·ch(th(V)) = φ<sub>H</sub>(ch(x)·Td(V)) in one line (our own). The work moves into the line bundle computation and the splitting principle, cited by the nLab as Karoubi, Chapter V, Theorem 4.4. Conventions matter: the Koszul Thom class from exterior powers of the dual bundle gives Td(V)⁻¹, the product of (1 − e<sup>(−xᵢ)</sup>)/xᵢ (our own).
+
+**nLab:** [rational Todd class is Chern character of Thom class](https://ncatlab.org/nlab/show/rational+Todd+class+is+Chern+character+of+Thom+class). It says: “the Todd class Td(V) ∈ Hᵉᵛ(X; ℚ) of V in rational cohomology equals the Chern character ch of the Thom class th(V) ∈ K(Th(V)) in the complex topological K-theory of the Thom space Th(V)”
+
+**Sources:**
+
+- [Max Karoubi, K-Theory: An Introduction, Springer (1978; reprinted in Classics in Mathematics), Chapter V](https://doi.org/10.1007/978-3-540-79890-3)
+
 ### Rational Chern characters kill precisely torsion
 
 **Remember:** Rationalization forgets precisely the classes killed by some nonzero integer.
@@ -1009,6 +1027,26 @@
 **Sources:**
 
 - [J. F. Adams, Vector Fields on Spheres (1962).](https://doi.org/10.2307/1970213)
+
+### Atiyah's Real bundles make KR-theory contain both KO-theory and K-theory
+
+**Remember:** Trivial involution gives KO, swapping two copies gives K.
+
+*True by definition.* MSC 19L47 (Equivariant K-theory), 55N15. arXiv math.KT, math.AT. Level 3: graduate.
+
+**Definition.** A Real space is a space X with an involution τ. A Real vector bundle over X is a complex vector bundle E with an antilinear involution that covers τ. KR(X) is the Grothendieck group of these bundles.
+
+**Problem.** If τ is the identity, then KR(X) ≅ KO(X). If X is two copies of a space Y and τ swaps them, then KR(X) ≅ K(Y).
+
+**How the definition helps.** When τ is the identity, the involution is a real structure on each fibre, and its fixed vectors form a real bundle whose complexification is E. When τ swaps the copies, the bundle on the second copy must be the conjugate of the bundle on the first, so it carries no extra data (our own). The work moves into Atiyah's (1,1)-periodicity theorem, which then gives real and complex Bott periodicity together.
+
+**nLab:** [KR cohomology theory](https://ncatlab.org/nlab/show/KR+cohomology+theory). It says: “Over manifolds with trivial involution these are precisely the complexification of real vector bundles and hence over such spaces KR-theory reduces to KO-theory.”
+
+**Wikipedia:** [KR-theory](https://en.wikipedia.org/wiki/KR-theory). It says: “A real vector bundle over a real space X is defined to be a complex vector bundle E over X that is also a real space”
+
+**Sources:**
+
+- [M. F. Atiyah, K-theory and reality, Quart. J. Math. 17 (1966) 367–386](https://doi.org/10.1093/qmath/17.1.367)
 
 ### Circle completion gives power series
 
@@ -1081,6 +1119,66 @@
 **Sources:**
 
 - [Graeme Segal, Equivariant K-theory (1968), example (ii)](https://www.numdam.org/item/PMIHES_1968__34__129_0/)
+
+### Defining twists as projective unitary bundles makes H³ classify them
+
+**Remember:** A contractible unitary group makes its phase quotient a K(ℤ,2).
+
+*True by definition.* MSC 19L50 (Twisted K-theory; differential K-theory), 55R15, 46L80. arXiv math.KT, math.AT. Level 3: graduate.
+
+**Definition.** A twist of K-theory on a space X is a principal bundle for PU(ℋ). This is the unitary group of an infinite-dimensional separable Hilbert space ℋ, modulo scalar phases. Twisted K-theory is the set of homotopy classes of sections of the associated bundle of Fredholm operators.
+
+**Problem.** For a CW complex X, isomorphism classes of principal PU(ℋ)-bundles on X correspond bijectively to H³(X;ℤ). So each degree-three integral class gives one twisted K-theory, up to isomorphism.
+
+**How the definition helps.** U(1) acts freely on U(ℋ), which is contractible, so the quotient PU(ℋ) is a model of BU(1) = K(ℤ,2). Then BPU(ℋ) is K(ℤ,3), and bundles on X are homotopy classes of maps X → K(ℤ,3), which form H³(X;ℤ) (our own last step). The work moves into Kuiper's theorem that U(ℋ) is contractible in the norm topology.
+
+**nLab:** [twisted K-theory](https://ncatlab.org/nlab/show/twisted+K-theory). It says: “Since the homotopy type of PU(ℋ) is that of an Eilenberg-MacLane space K(ℤ,2), there is precisely one isomorphism class of such bundles representing a class α ∈ H³(X, ℤ).”
+
+**Wikipedia:** [Projective unitary group](https://en.wikipedia.org/wiki/Projective_unitary_group), [Kuiper's theorem](https://en.wikipedia.org/wiki/Kuiper%27s_theorem). It says: “PU(ℋ) is defined precisely to be the space of orbits of the U(1) action on U(ℋ), thus PU(ℋ) is a realization of the classifying space BU(1).”
+
+**Sources:**
+
+- [Nicolaas H. Kuiper, The homotopy type of the unitary group of Hilbert space, Topology 3 (1965) 19–30](https://doi.org/10.1016/0040-9383(65)90067-4)
+- [Jonathan Rosenberg, Continuous-trace algebras from the bundle theoretic point of view, J. Austral. Math. Soc. (1989)](https://doi.org/10.1017/S1446788700033097)
+
+### Gluing two balls by a degree-n line bundle makes S³ charges ℤ/n
+
+**Remember:** One gluing matrix of determinant n gives the whole answer.
+
+*True by definition.* MSC 19L50 (Twisted K-theory; differential K-theory), 81T30. arXiv math.KT, hep-th. Level 3: graduate.
+
+**Definition.** Twisted K-theory of S³ with twist n ∈ H³(S³;ℤ) = ℤ can be built from two balls. Over each ball the twist is trivial. Along the equator S², twisted bundles on the two sides are glued after tensoring with Lⁿ, where L is the line bundle of degree one.
+
+**Problem.** For n ≠ 0, the twisted K-groups of the three-sphere are K⁰ = 0 and K¹ = ℤ/n. In string theory, this is the group of D-brane charges on SU(2) = S³ with n units of flux.
+
+**How the definition helps.** The twist enters only as multiplication by Lⁿ on the equator, so the computation is one 2 × 2 integer matrix. In the Mayer–Vietoris sequence, (a, b) in ℤ ⊕ ℤ goes to a − b·Lⁿ = (a − b) − nb(L − 1) in K⁰(S²) = ℤ ⊕ ℤ(L − 1). This matrix has determinant ±n, so it is injective with cokernel ℤ/n, and all odd groups of balls and S² vanish (our own). The Atiyah–Hirzebruch spectral sequence gives the same answer because d₃ is cup product with the twist.
+
+**Wikipedia:** [Twisted K-theory](https://en.wikipedia.org/wiki/Twisted_K-theory). It says: “Because the three-sphere is of dimension three, which is less than five, the third Steenrod square is trivial on its cohomology and so the first nontrivial differential is just d₃ = H.”
+
+**Sources:**
+
+- [Juan Maldacena, Gregory Moore and Nathan Seiberg, D-brane instantons and K-theory charges, JHEP 2001 (11) 062](https://doi.org/10.1088/1126-6708/2001/11/062)
+
+### Clifford multiplication makes spinor pairs represent the K-theory Thom class
+
+**Remember:** Clifford multiplication squares to length squared, so it vanishes only at zero.
+
+*True by definition.* MSC 19L64 (Geometric applications of topological K-theory), 15A66, 81T30. arXiv math.KT, hep-th. Level 3: graduate.
+
+**Definition.** A compactly supported K-class on a space Y is given by two vector bundles E and F and a bundle map T: E → F that is invertible outside a compact set. On V = ℂᵏ, take E and F to be the even and odd spinors of V, each of dimension 2ᵏ⁻¹, and let T at v be Clifford multiplication by v. In Witten's picture, E and F live on branes and antibranes and T is the tachyon field.
+
+**Problem.** This pair generates the compactly supported K-theory of ℂᵏ, which is ℤ. So the generator is made from two bundles of rank 2ᵏ⁻¹; in Witten’s picture, a brane of real codimension 2k comes from 2ᵏ⁻¹ brane–antibrane pairs.
+
+**How the definition helps.** T(v) composed with its adjoint is \|v\|² times the identity, so T is invertible away from v = 0, which is all the definition asks for. The work moves into Bott periodicity, which shows that this class generates. Over the normal bundle of a brane with a spinᶜ structure, the same construction gives the Thom class of Atiyah, Bott and Shapiro.
+
+**nLab:** [anti D-brane](https://ncatlab.org/nlab/show/anti+D-brane). It says: “pairs as above of the special form (W,W) are equivalent to pairs of the form (0,0).”
+
+**Wikipedia:** [K-theory (physics)](https://en.wikipedia.org/wiki/K-theory_%28physics%29). It says: “Ashoke Sen's realization of arbitrary D-brane configurations as stacks of D9 and anti-D9-branes after tachyon condensation”
+
+**Sources:**
+
+- [Michael F. Atiyah, Raoul Bott and Arnold Shapiro, Clifford modules, Topology 3 (1964) 3–38](https://doi.org/10.1016/0040-9383(64)90003-5)
+- [Edward Witten, D-branes and K-theory, JHEP 1998 (12) 019](https://doi.org/10.1088/1126-6708/1998/12/019)
 
 ### Classifying maps survive homotopy
 
@@ -1802,6 +1900,25 @@
 **Sources:**
 
 - [Thomas Nikolaus and Peter Scholze, On topological cyclic homology](https://people.mpim-bonn.mpg.de/scholze/CyclotomicSpectra.pdf)
+
+### Defining Hochschild homology by derived loops gives it a circle action
+
+**Remember:** Loops can be rotated, so functions on loops carry a circle action.
+
+*True by definition. Confidence: medium.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 16E40, 14F08. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** Let A be a commutative algebra over a field k, with X = Spec A. Define Hochschild homology as functions on the derived loop space LX = X ×\_(X×X) X. This is the derived space of maps from the circle S¹ to X.
+
+**Problem.** Hochschild homology carries a natural action of the circle group, and cyclic homology is its circle-equivariant version, given by homotopy orbits.
+
+**How the definition helps.** The circle acts on itself by rotation, so it acts on maps from the circle and on their functions, with no formula needed (our own). The work moves into showing that on the Hochschild complex this action is Connes' operator B. Ben-Zvi–Nadler and Toën–Vezzosi prove this comparison.
+
+**nLab:** [cyclic homology](https://ncatlab.org/nlab/show/cyclic+homology). It says: “Hochschild homology may be understood as the cohomology of free loop space objects (as described there). These free loop space objects are canonically equipped with a circle group-action that rotates the loops.”
+
+**Sources:**
+
+- [D. Ben-Zvi and D. Nadler, Loop spaces and connections, Journal of Topology 5 (2012), 377–430](https://doi.org/10.1112/jtopol/jts007)
+- [B. Toën and G. Vezzosi, Algèbres simpliciales S¹-équivariantes, théorie de de Rham et théorèmes HKR multiplicatifs, Compositio Mathematica 147 (2011), 1979–2000](https://doi.org/10.1112/S0010437X11005501)
 
 ### Fontaine's map is the initial complete thickening
 
@@ -3363,6 +3480,24 @@
 - [G. Yu, The coarse Baum–Connes conjecture for spaces which admit a uniform embedding into Hilbert space, Inventiones Mathematicae 139 (2000) 201–240](https://doi.org/10.1007/s002229900032)
 - [N. Higson, V. Lafforgue and G. Skandalis, Counterexamples to the Baum–Connes conjecture, Geometric and Functional Analysis (2002)](https://doi.org/10.1007/s00039-002-8249-5)
 
+### Defining edge invariants by the K-theory boundary map gives bulk-boundary correspondence
+
+**Remember:** The edge class is the boundary of the bulk class.
+
+*True by definition. Confidence: medium.* MSC 19K56 (Index theory), 46L80, 81V70. arXiv math-ph, math.KT. Level 4: research.
+
+**Definition.** The half-plane system is modelled by a Toeplitz extension 0 → A<sub>bdr</sub> → A<sub>full</sub> → A<sub>blk</sub> → 0 of C\*-algebras, with A<sub>blk</sub> the bulk algebra and A<sub>bdr</sub> the edge algebra. A bulk insulator gives a class in K₀(A<sub>blk</sub>) by its Fermi projection. Its edge class is the image under the connecting map ∂ into K₁(A<sub>bdr</sub>).
+
+**Problem.** For a two-dimensional insulator whose Fermi level lies in a spectral gap, the bulk Hall conductance, the Chern number of the Fermi projection, equals the edge conductance, a winding number of the edge unitary (with matching sign conventions).
+
+**How the definition helps.** Since the edge class is defined as ∂ of the bulk class, the two classes correspond by definition, and only the numbers must be compared. The work moves into showing that the Chern cocycle on the bulk and the winding cocycle on the edge are dual under ∂, so that pairing with them commutes with the boundary map.
+
+**nLab:** [bulk-boundary correspondence](https://ncatlab.org/nlab/show/bulk-boundary+correspondence). It says: “A general mathematical formalization of the correspondence goes back to Kellendonk, Richter &amp; Schulz-Baldes 2002, in the context of the K-theory classification of topological phases of matter”
+
+**Sources:**
+
+- [J. Kellendonk, T. Richter and H. Schulz-Baldes, Edge current channels and Chern numbers in the integer quantum Hall effect, Rev. Math. Phys. 14 (2002) 87–119](https://doi.org/10.1142/S0129055X02001107)
+
 ### Defining structure groups as K-theory makes Baum–Connes their vanishing
 
 **Remember:** Structure groups are K-theory of the pseudolocal operators.
@@ -3562,6 +3697,25 @@
 
 - [The spectral model of (Real) K-theory](https://arxiv.org/abs/2410.21606)
 
+### Defining brane charge as a K-theory pushforward gives the anomalous coupling formula
+
+**Remember:** Push forward in K-theory, then Riemann–Roch produces the curvature corrections.
+
+*True by definition.* MSC 19L10 (Riemann-Roch theorems, Chern characters), 57R20, 81T30. arXiv hep-th, math.KT. Level 4: research.
+
+**Definition.** Let f: W → X embed a closed spin brane worldvolume W in a closed spin spacetime X, with normal bundle N. A Chan–Paton bundle E on W gives the charge f\_!E in K(X), the K-theory pushforward along f. Its modified Chern character is ch(f\_!E)·√Â(X).
+
+**Problem.** The modified Chern character of the charge equals f\_\*(ch(E)·√(Â(TW)/Â(N))), where f\_\* is the pushforward in cohomology. The right side is the curvature-corrected brane charge that Green, Harvey and Moore found from anomaly inflow.
+
+**How the definition helps.** Riemann–Roch for the embedding gives ch(f\_!E)·Â(X) = f\_\*(ch(E)·Â(TW)), where N is spin because W and X are (our own). The splitting TX\|W = TW ⊕ N gives f\*Â(X) = Â(TW)·Â(N), and the projection formula moves 1/√Â(X) inside f\_\* (our own). So the formula follows in two lines. The work moves into the Riemann–Roch theorem of Atiyah and Hirzebruch.
+
+**nLab:** [D-brane](https://ncatlab.org/nlab/show/D-brane). It says: “the D-brane charge is the push-forward (Umkehr map) of this class to spacetime, using a K-orientation of the embedding of the D-brane (a spinᶜ structure)”
+
+**Sources:**
+
+- [Ruben Minasian and Gregory Moore, K-theory and Ramond-Ramond charge, JHEP 1997 (11) 002](https://doi.org/10.1088/1126-6708/1997/11/002)
+- [Michael B. Green, Jeffrey A. Harvey and Gregory Moore, I-brane inflow and anomalous couplings on D-branes, Class. Quantum Grav. 14 (1997) 47–52](https://doi.org/10.1088/0264-9381/14/1/008)
+
 ### Superconnection Chern forms are closed
 
 **Remember:** A commutes with its own square, and supertraces kill commutators.
@@ -3580,6 +3734,24 @@
 
 - [Daniel Quillen, Superconnections and the Chern character (1985)](https://doi.org/10.1016/0040-9383(85)90047-3)
 
+### The square root of Â makes the index pairing an intersection pairing
+
+**Remember:** Split Â into two square roots, one for each charge.
+
+*True by definition.* MSC 19L10 (Riemann-Roch theorems, Chern characters), 58J20, 81T30. arXiv hep-th, math.KT. Level 4: research.
+
+**Definition.** On a closed even-dimensional spin manifold X, the Minasian–Moore charge of a K-class x is Q(x) = ch(x)·√Â(X). Here ch is the Chern character, and Â(X) is the Â-class of the tangent bundle, a power series in Pontryagin classes that starts with 1.
+
+**Problem.** For K-classes x and y on X, the index of the Dirac operator twisted by x ⊗ ȳ equals ∫ Q(x)·σ(Q(y)) over X. Here ȳ is the complex conjugate class, and σ multiplies the degree-2j part of a form by (−1)ʲ.
+
+**How the definition helps.** The square root splits Â(X) into two equal factors, one for each charge. The Atiyah–Singer theorem gives the index as ∫ ch(x)·ch(ȳ)·Â(X), and ch(ȳ) = σ(ch(y)) (our own). Â(X) lives in degrees divisible by four, so σ fixes √Â(X), and the integrand is Q(x)·σ(Q(y)) (our own). The work stays in the index theorem.
+
+**nLab:** [geometry of physics -- flux quantization](https://ncatlab.org/nlab/show/geometry+of+physics+--+flux+quantization), [A-hat genus](https://ncatlab.org/nlab/show/A-hat+genus). It says: “these authors, and the literature following them, take the ℝ-rational D-brane charge to be expressed by the Chern character multiplied with the square root of the A-hat genus of the tangent bundle of spacetime.”
+
+**Sources:**
+
+- [Ruben Minasian and Gregory Moore, K-theory and Ramond-Ramond charge, JHEP 1997 (11) 002](https://doi.org/10.1088/1126-6708/1997/11/002)
+
 ### Connective K-theory modulo Bott gives integers
 
 **Remember:** Kill negative degrees, and β stops being invertible.
@@ -3595,6 +3767,42 @@
 **nLab:** [ku](https://ncatlab.org/nlab/show/ku), [Bott periodicity](https://ncatlab.org/nlab/show/Bott+periodicity). It says: “The ring spectrum commonly denoted ku is the connective cover of the spectrum KU, which represents complex topological K-theory.”
 
 **Sources:** none listed. No primary source with a working link was found.
+
+### Dirac induction as a pushforward makes every representation come from one orbit
+
+**Remember:** Push the orbit into the Lie algebra dual, then to a point.
+
+*True by definition. Confidence: medium.* MSC 19L47 (Equivariant K-theory), 22E46. arXiv math.KT, math.RT. Level 4: research.
+
+**Definition.** Dirac induction sends a twisted G-equivariant K-class on a coadjoint orbit O to its pushforward to a point. The result lies in K<sub>G</sub>(pt) = R(G), the representation ring of G. A coadjoint orbit is an orbit of G acting on 𝔤\*, the dual of its Lie algebra.
+
+**Problem.** Let G be a compact connected Lie group and O a regular coadjoint orbit. Every virtual representation of G, a formal difference of representations, is the Dirac index of a twisted equivariant K-class on O.
+
+**How the definition helps.** Pushforwards compose, so the index from O factors through the pushforward i\_! along the inclusion i of O into 𝔤\* (our own). On the vector space 𝔤\*, the index is the Thom isomorphism onto R(G), as the nLab records. So every representation comes from O exactly when i\_! is onto (our own). The work sits in that fact, a K-theory form of the Borel–Weil–Bott theorem, which Freed, Hopkins and Teleman treat (our own).
+
+**nLab:** [Dirac induction](https://ncatlab.org/nlab/show/Dirac+induction). It says: “the push-forward in compactly supported twisted G-equivariant K-theory to the point (the G-equivariant index) produces the Thom isomorphism”
+
+**Sources:**
+
+- [Daniel S. Freed, Michael J. Hopkins and Constantin Teleman, Loop groups and twisted K-theory II, J. Amer. Math. Soc. 26 (2013) 595–644](https://doi.org/10.1090/S0894-0347-2013-00761-4)
+
+### Representation-ring module structure makes the Verlinde ring a quotient of R(G)
+
+**Remember:** Representations act on twisted K-theory, so the Verlinde ring receives R(G).
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 19L47 (Equivariant K-theory), 22E67, 17B67. arXiv math.KT, math.RT. Level 4: research.
+
+**Definition.** Every G-equivariant twisted K-group is a module over K<sub>G</sub>(pt) = R(G), the representation ring, by tensor product with pulled-back representations. By the Freed–Hopkins–Teleman theorem, the Verlinde ring of a compact simply connected Lie group G at level k is a twisted K-group of G with the conjugation action.
+
+**Problem.** For compact simply connected G and level k, the Verlinde ring is R(G)/I. Here I consists of the characters vanishing at the regular elements of the kernel F of the isogeny T → T<sup>∨</sup> given by k plus the dual Coxeter number.
+
+**How the definition helps.** The module structure gives a ring map from R(G) to the Verlinde ring for free, by acting on the vacuum class (our own). The work moves into showing that this map is onto and finding its kernel. Freed, Hopkins and Teleman do this by localizing at conjugacy classes, where the twisted K-group is supported on the finite set of regular elements of F.
+
+**nLab:** [Loop Groups and Twisted K-Theory](https://ncatlab.org/nlab/show/Loop+Groups+and+Twisted+K-Theory). It says: “It is a quotient of the ring of representations R<sub>G</sub> by the ideal of characters vanishing at the regular points”
+
+**Sources:**
+
+- [Daniel S. Freed, Michael J. Hopkins and Constantin Teleman, Loop groups and twisted K-theory I, J. Topology 4 (2011) 737–798](https://doi.org/10.1112/jtopol/jtr019)
 
 ### Character averaging gives nondegenerate pairings
 
@@ -3938,6 +4146,25 @@
 
 - [Ulrich Bunke and Thomas Schick, Smooth K-theory (2009), Lemmas 3.10 and 3.20](https://www.numdam.org/item/AST_2009__328__45_0.pdf)
 
+### Pushing forward along group multiplication makes the Verlinde fusion product associative
+
+**Remember:** Multiplication is associative, and pushforwards compose.
+
+*True by definition. Confidence: medium.* MSC 19L50 (Twisted K-theory; differential K-theory), 22E67, 81T40. arXiv math.KT, math.RT. Level 4: research.
+
+**Definition.** Let G be a compact connected Lie group acting on itself by conjugation, with a twist that comes from a level. The product of two twisted K-classes on G is the pushforward of their external product along multiplication G × G → G. The Verlinde ring is the ring of positive-energy representations of the loop group LG at that level, under fusion.
+
+**Problem.** Fusion of positive-energy representations of the loop group LG at a fixed level is associative. Here LG is the group of smooth loops in G.
+
+**How the definition helps.** Both ways of multiplying three classes push forward along the same map G × G × G → G, and pushforwards compose, so associativity is automatic (our own). The work moves into the Freed–Hopkins–Teleman theorem that this K-theory ring is the Verlinde ring. It also needs a check that the twist on G × G matches the pullback of the twist along multiplication (our own).
+
+**nLab:** [Verlinde ring](https://ncatlab.org/nlab/show/Verlinde+ring), [Loop Groups and Twisted K-Theory](https://ncatlab.org/nlab/show/Loop+Groups+and+Twisted+K-Theory). It says: “The Verlinde ring is also understood as being the ring of equivariant twisted K-theory classes on G”
+
+**Sources:**
+
+- [Daniel S. Freed, Michael J. Hopkins and Constantin Teleman, Loop groups and twisted K-theory I, J. Topology 4 (2011) 737–798](https://doi.org/10.1112/jtopol/jtr019)
+- [Daniel S. Freed, Michael J. Hopkins and Constantin Teleman, Loop groups and twisted K-theory II, J. Amer. Math. Soc. 26 (2013) 595–644](https://doi.org/10.1090/S0894-0347-2013-00761-4)
+
 ### Sign transport kills constant curvature
 
 **Remember:** A constant carried around the circle must return with the opposite sign.
@@ -4028,6 +4255,25 @@
 **Sources:**
 
 - [Simons and Sullivan, Structured vector bundles define differential K-theory](https://math.mit.edu/juvitop/pastseminars/notes_2019_Fall/Simons-Sullivan.pdf)
+
+### Super division algebras make the ten-fold way the 2+8 Morita classes
+
+**Remember:** Ten symmetry classes, ten super division algebras, ten K-theory degrees.
+
+*True by definition. Confidence: medium.* MSC 19L50 (Twisted K-theory; differential K-theory), 16K50. arXiv math-ph, math.KT. Level 4: research.
+
+**Definition.** Freed and Moore describe a symmetry class of free fermions by a group with two homomorphisms to ℤ/2. One marks the antiunitary elements and the other marks the elements that anticommute with the Hamiltonian. Such data give a central simple superalgebra over ℝ or ℂ, and so a class in the graded Brauer group of Wall.
+
+**Problem.** The ten Altland–Zirnbauer symmetry classes match the graded Morita classes of complex Clifford algebras (two of them) and of real Clifford algebras (eight of them). So each class picks one degree of K-theory or KO-theory.
+
+**How the definition helps.** Once a symmetry class is a graded Morita class, the count is Wall's computation that the graded Brauer group is ℤ/2 over ℂ and ℤ/8 over ℝ. The Morita class then names the degree shift of the K-group that classifies the phases. The work moves into Wall's computation and into Freed and Moore's theorem that the symmetry data give such a superalgebra.
+
+**nLab:** [ten-fold way](https://ncatlab.org/nlab/show/ten-fold+way). It says: “related to the 2 + 8 topological K-theory-groups of the point up to Bott periodicity: 2 for KU and 8 for KO, which are unified in KR.”
+
+**Sources:**
+
+- [Daniel S. Freed and Gregory W. Moore, Twisted equivariant matter, Ann. Henri Poincaré 14 (2013) 1927–2023](https://doi.org/10.1007/s00023-013-0236-x)
+- [C. T. C. Wall, Graded Brauer groups, J. Reine Angew. Math. 213 (1964) 187–199](https://doi.org/10.1515/crll.1964.213.187)
 
 ### Suspension transfers the index theorem
 

@@ -1412,6 +1412,26 @@
 
 - [Semigroup property of fractional differential operators and its applications, Proposition 7](https://arxiv.org/abs/2107.08914v1)
 
+### Asking only for almost every trajectory makes BV flows unique
+
+**Remember:** Ignore single bad trajectories, and forbid crushing volume.
+
+*Rules out counterexamples. Confidence: medium.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations), 35F10. arXiv math.AP. Level 4: research.
+
+**Definition.** A regular Lagrangian flow of a vector field b is a map X(t,x) such that, for almost every x, the path t ↦ X(t,x) solves ẋ = b(t,x). Also, X(t,·) carries Lebesgue measure to a measure with bounded density. This density bound stops the flow from squeezing a set of positive volume into a null set, where b carries no information.
+
+**Problem.** Let b be bounded, of locally bounded variation in space, integrable in time, and nearly incompressible: it carries along a density bounded above and below. Then from each starting time b has exactly one regular Lagrangian flow.
+
+**How the definition helps.** Both conditions make the flow blind to null sets, so uniqueness of the flow reduces to uniqueness for the transport equation (our own). Ambrosio proved that for BV fields of bounded divergence, and Bianchini and Bonicatto for nearly incompressible ones (our own). The almost-every clause ignores failures at single points, as for b(x) = 2√\|x\|, where x(t) = 0 and x(t) = t² both start at 0 (our own). The density bound rules out b(x) = −2 sign(x)√\|x\|, whose flow sends \[−1, 1\] to 0 by time 1 and then depends on b at that one point (our own).
+
+**Wikipedia:** [Pierre-Louis Lions](https://en.wikipedia.org/wiki/Pierre-Louis_Lions). It says: “DiPerna and Lions' results on the transport equation were later extended by Luigi Ambrosio to the setting of bounded variation”
+
+**Paper or page:** [On the lack of selection for the transport equation over a dense set of vector fields](https://arxiv.org/abs/2404.19687v2). It says: “Assume that b ∈ L¹(I;BVloc(ℝᵈ;ℝᵈ)), and that b is nearly incompressible. Then, there exists a unique regular Lagrangian flow along b starting from s.”
+
+**Sources:**
+
+- [L. Ambrosio, Transport equation and Cauchy problem for BV vector fields, Inventiones Mathematicae 158 (2004), 227–260](https://doi.org/10.1007/s00222-004-0367-2)
+
 ### Inverse factors encode return derivatives
 
 **Remember:** V obeys the same linear equation as the initial-value derivative.
