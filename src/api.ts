@@ -95,6 +95,7 @@ function size(n: number): string {
 const POST_TABLES: Record<string, readonly string[]> = {
   "singapore-value-buys": ["prices", "products", "checks", "advice", "calls", "deals"],
   "tampines-food": ["tampines-places", "tampines-dishes"],
+  "singapore-food": ["singapore-food-places"],
   "hn-forecasters": ["bets"],
   "lw-forecasters": ["bets"],
 };

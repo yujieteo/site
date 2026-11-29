@@ -1,0 +1,201 @@
+kind	n	place_id	place	dish	verdict	note
+place	1	s10158	Hong Kong Lung Hwa 龍華燒臘·雞飯		right	
+place	2	s01811	MS BBQ		right	
+place	3	s07750	Ng Soon Kee Fish And Duck Porridge		right	
+place	4	s00796	Har Har Chicken		right	
+place	5	s04503	Lo Quay		right	
+place	6	s11714	Grandpa Homemade Cheung Fun		right	
+place	7	s04750	Ming Shan Mutton Soup		right	
+place	8	s04091	Ju Xing Home		right	
+place	9	s01236	Guo Jin Hotpot		right	
+place	10	s09630	NiuNiu Tea & DuDu Rice		right	
+place	11	s08779	Drip & Drool		right	
+place	12	s11226	Legendary Hong Kong		right	
+place	13	s09807	Ah Bowl Den		right	
+place	14	s08680	BeerThai House		right	
+place	15	s11636	Brewerkz		right	
+place	16	s08458	Chicken Supremo		right	
+place	17	s10735	Apollo Coffee Bar		right	
+place	18	s08942	Madam Tyrant		right	
+place	19	s02199	A More Exciting Direction for Po		wrong	the name is a phrase from the title; the place is Po
+place	20	s04258	KOMA Singapore		right	
+place	21	s11775	Kedai Makan Muhajirin		right	
+place	22	s00014	AMK S11		right	
+place	23	s08737	Chye Seng Huat Hardware		right	
+place	24	s02761	Café Quenino		right	
+place	25	s01336	Kiroi		right	
+place	26	s11967	Wok Hei Burger		right	
+place	27	s09953	You Fu Ban Mian & Pao Fan		right	
+place	28	s08607	Xiang Jiang Claypot Rice		right	
+place	29	s11378	Yi Pin Wei Braised Duck Kway Chap		right	
+place	30	s03196	Dragonfly Singapore		right	
+place	31	s04655	Mashi No Mashi		right	
+place	32	s08330	Lava Food House Canteen at IMM		right	
+place	33	s12032	Char Siu Lang		right	
+place	34	s05106	Orange Mocha Cafe		right	
+place	35	s03628	Guiga Korean BBQ Restaurant		right	
+place	36	s01000	Viet Corner		right	
+place	37	s10811	Kelim Dakdoritang		right	
+place	38	s11200	Kanada-Ya		right	
+place	39	s07693	Long Phung		right	
+place	40	s06892	You		wrong	the name is cut short; the place is You Are My Sunshine
+place	41	s07585	Havelock Hainanese Curry Rice		right	
+place	42	s08245	Aburi-EN		right	
+place	43	s00328	Bei-Ing Dimsum Club		right	
+place	44	s00972	Orang Orang Cafe		right	
+place	45	s02700	Bullock Cart Coffee		right	
+place	46	s05350	Premium		wrong	not a name; a label in the article
+place	47	s10424	Under Der Linden		right	
+place	48	s04432	Let's Kinn THAI		right	
+place	49	s02709	Burgs		right	
+place	50	s02484	Bao Er Cafe		right	
+place	51	s00885	Whyzee		right	
+place	52	s11456	Kang's Wanton Noodle		right	
+place	53	s02875	Chen Fa Fish Soup 臣發魚湯		right	
+place	54	s02693	Bugis Fish Head Steamboat		right	
+place	55	s04707	Mensho Tokyo		right	
+place	56	s10561	Sembawang Traditional Claypot Rice		right	
+place	57	s01268	Hock Shun Traditional Homemade Curry		right	
+place	58	s03549	Godaime		right	
+place	59	s11740	Hong Kong Style Kitchen		right	
+place	60	s11655	Chuan Kee Seafood		right	
+place	61	s10317	Queenstown Lontong		right	
+place	62	s10803	Isetan Food Fair At NEX		wrong	an event, not a place
+place	63	s10700	Thai Khanom Bananas		right	
+place	64	s07791	Popular Yan Ji Seafood Soup		right	
+place	65	s09319	Good Chai People		right	
+place	66	s11357	Tongue Tip Lanzhou Beef Noodles		right	
+place	67	s04241	Kko Kko Na Ra Express		right	
+place	68	s03738	Hazukido Singapore		right	
+place	69	s07517	Eat Pizza		right	
+place	70	s01702	Woksta		right	
+place	71	s00911	BOTANICT		right	
+place	72	s08264	Casa Vostra		right	
+place	73	s11755	II Piccolo Pizzeria		right	
+place	74	s08824	Golden Mile Fish Porridge & Seafood Soup		right	
+place	75	s03709	Hansik Dining Collective		right	
+place	76	s06020	Sushiro		right	
+place	77	s07174	Hock Lian Huat Ngoh Hiang Prawn Cracker		right	
+place	78	s04367	LaPasta		right	
+place	79	s11205	Keng Eng Kee		right	
+place	80	s01631	Tina's Cafe		right	
+place	81	s03874	Hup Ka Foon 合家歡		right	
+place	82	s00582	Oleh Oleh Bandung		right	
+place	83	s11826	Master Chippy		right	
+place	84	s09790	The Hainan Story Coffee House		right	
+place	85	s04964	Nibbies		right	
+place	86	s00738	284 Kway Chap		right	
+place	87	s07313	Roastworks Coffee		right	
+place	88	s06180	The Artisan Cafe		right	
+place	89	s07384	808 Eating House		right	
+place	90	s02715	Butahage		right	
+place	91	s05610	Scarpetta		right	
+place	92	s09407	Paradise Group		wrong	a restaurant group with three outlets, not one place
+place	93	s02426	Aw's Signature Minced Meat Noodles		right	
+place	94	s11707	Fullybooked		right	
+place	95	s06784	Xiao Jiao Tian		right	
+place	96	s01935	Fu Yuan Teochew Dining		right	
+place	97	s09550	Da Luca Italian Restaurant		right	
+place	98	s08855	Hong Kong Stars Cafe		right	
+place	99	s01384	LOTTE Mart Express		right	
+place	100	s11202	Kebab Konafa		right	
+price	1		Jeong's Jjajang	Jjamppong	right	
+price	2		Awfully Chocolate Bakery & Cafe	Really Fresh Chocolate Milk	right, but not a dish of a meal	a drink
+price	3		Tian Bakehouse	Sausage Sandwich	right	
+price	4		DJDH Ramen Restaurant	Herbal Ramen	right	
+price	5		Kin Leaw Chill Bistro	Mango Sticky Rice	right	
+price	6		Penang Kitchen	Char Kway Teow	right	
+price	7		RAMEN KIOU	Yawaraka Tamago Don	right	
+price	8		Waga Waga	Strawberry Cosmic	right, but not a dish of a meal	a drink
+price	9		Tian Tian Hainanese Curry Rice	Pork Chop + Veg	right	
+price	10		Come Daily Fried Hokkien Prawn Mee	Fried Hokkien Prawn Mee	right	
+price	11		Suka Ramai Mama Power	Mee Goreng	right	
+price	12		POCHA	Corndog	right	
+price	13		Sync Haus Cafe	Salmon Aglio Olio	right	
+price	14		Janggut Laksa	Laksa	right	
+price	15		Abang Curry	Abang Curry Noodle	right	
+price	16		Braissers Rice Bowl	Pork Jowl	right	
+price	17		Takagi Coffee	Rwanda CBC RW	right, but not a dish of a meal	a coffee
+price	18		Coexist Coffee Co	Banger & Mash	right	
+price	19		Kuro Kare	Iberico Pork Katsu Curry	right	
+price	20		Meat & Rice	Braised Pork Jowl Rice Bowl	right	
+price	21		Peh Gao Coffeeshop	Pho Original	right	
+price	22		SingaBola	Steamed Chicken Rice	right	
+price	23		Yap Kee Wanton Egg Noodles	Dumpling Egg Noodles	right	
+price	24		Zhong Zhong Fine Spice	Chicken Cutlet	right	
+price	25		Premium	Kaiho Don Goku Goku	wrong	wrong place: the place name is a label in the article
+price	26		Tomo Izakaya	Toro Salmon Aburi	right	
+price	27		Enak Enak Hong Kong Tea House	Salted Egg Sotong	right	
+price	28		Le Petit Atelier by Rituel	Croissant	right	
+price	29		Tambuah Mas	Sate Ayam	right	
+price	30		Ye Lai Xiang Tasty Barbecue	Mixed Grill	right	
+price	31		Activities	Soft Shell Crab Pad Thai	wrong	wrong place: the dish is from Kinn Derm
+price	32		Wong Fu Fu	Strawberry Milk Shaved Ice	right	
+price	33		Hello Arigato	Matcha Chokoreto	right, but not a dish of a meal	a drink
+price	34		Dopo Teatro	Gnocchi	right	
+price	35		Ah Mah Handmade Cake	Ondeh Ondeh	right	
+price	36		MediumRare	Plate 150g	right	
+price	37		Fu Zhou Oyster Cake原味福州蠔餅	Salmon + Pork	right	
+price	38		Star Kitchen by First Stop 星厨	Prawn Paste Chicken Wings	right	
+price	39		Sunnychoice	Plaster Blaster	right	
+price	40		Abundance	Red Hot Chilli Dumplings	right	
+price	41		Mrs Hen	Fried Frog with Spring Onions and Ginger	right	
+price	42		Nani Bowl	Mushroom Soup	not seen in the text shown	
+price	43		The Coastal Settlement	Char-Grilled Kurobuta	right	
+price	44		SAN REN XING 三人行	Ayam Penyet with Indomie	right	
+price	45		60 Alley Bakes & Coffee	Cookies	not seen in the text shown	
+price	46		Xiabu Xiabu	Spicy Fried Popcorn Chicken	right	
+price	47		Hong Peng La Mian Xiao Long Bao	Chicken Karaage Lor Mee	right	
+price	48		Homm	Mango Shokupan	right	
+price	49		Khao Hom by Rung Mama	Goong Ob Woon Sen	right	
+price	50		Pin Wei Chee Cheong Fun	Prawns	not seen in the text shown	
+price	51		Tempura Tendon Tenya	Calamari	right	
+price	52		Tim Hortons Singapore	Iced Peach Oolong	right, but not a dish of a meal	a drink
+price	53		Flippin Good	Smoked Salmon Flapjacks	right	
+price	54		ICE & TIME	Japan Kyoto Uji Toki	right	
+price	55		Orchard Central	Cookies	wrong	wrong place: the name is a mall
+price	56		Home Best Dessert	Fried Prawn	right	
+price	57		Chiko Pollo	Mentaiko Fries	right	
+price	58		The French Ladle	Confit de Conard	right	
+price	59		Zhen Zheng Handmade Pau	Braised Pork Pau	right	
+price	60		Soi 47 Thai Food	Salted Egg Prawn	right	
+price	61		Desert Dessert	Pistachio Berries	right	
+price	62		800 Woodfired Kitchen	Tartufo Pizza	right	
+price	63		Offsite	Buffalo Drumlets	right	
+price	64		Alley Wei	Youtiao	right	
+price	65		Mr Hainan	Jade Stir Fry	right	
+price	66		Keong Saik Bakery	Matcha Burnt Cheese Cruffins	right	
+price	67		Nanyang Fried Chicken Rice	Green Bean & Sago	wrong	wrong place: the dish is from a dessert stall in the same guide
+price	68		9 Brew Coffee House	Aerocano	right, but not a dish of a meal	a coffee
+price	69		Tanglin Beer Garden	Braised Duck Noodle	wrong	wrong place: the dish is from a duck rice stall in the same guide
+price	70		Little Farms Table	Vegan	wrong	not a dish
+price	71		The Daily Scoop	Churro Waffle	right	
+price	72		Abang Curry	Curry Puff	right	
+price	73		En Yeoh's Bak Kut Teh	Crispy Fresh Prawn Cake	right	
+price	74		Sizzling 喜滋滋	Beef	not seen in the text shown	
+price	75		Great Nanyang	Hor Ka Sai	right, but not a dish of a meal	a drink
+price	76		MTR Singapore	Uddina Vada	right	
+price	77		Gokul Raas Vegetarian Restaurant	Aloo Gobi	right	
+price	78		Khoon Coffeehouse Express	Truffle Egg Mayo	right	
+price	79		Penang Place	Sambal Fried Rice	right	
+price	80		Cu.Ra.Te	Beef Bomb	right	
+price	81		blob	Tako Floss Pretzel Ball	right	
+price	82		Ah Tan Wings	Atas Cutlet	right	
+price	83		Kelly Jie Seafood	Beancurd With Assorted Mushrooms	right	
+price	84		Al Forno	Costolette D'Agnello Alla Griglia	right	
+price	85		ANDO	Mentai Scallops Pasta	right	
+price	86		Eightisfy Western	Blue Moon Duck Ragout Pappardelle	right	
+price	87		Rejoicings	Beef Steak	right	
+price	88		Premium	Censer	wrong	wrong place, and a cocktail
+price	89		"""If I"	Ah Mah's Teochew Glutinous Rice	wrong	wrong place name: a phrase from a quote
+price	90		Bakery Brera	Ham Cheese Onion Danish	right	
+price	91		Spicy Hubby	Long Bean Sambal	right	
+price	92		SSADA GIMBAB	Kimchi Gimbab	right	
+price	93		Legendary Hong Kong	BBQ Platter 4 in 1	right, but not a dish of a meal	a sharing platter
+price	94		Moonchild	Cereal Prawn	right	
+price	95		Hey Slow Joe	Affogato	right	
+price	96		Pin Wei Chee Cheong Fun	Cheong Fun	right	
+price	97		O.BBa BBQ & Jjajang	Sausage	right, but not a dish of a meal	an add-on
+price	98		Renku Bar & Lounge	Mezze Platter	right	
+price	99		Robertson Walk	Tuna Risoni	wrong	wrong place: the name is a building
+price	100		Tash Tish Tosh	Bibimbap Karaage Chicken	right	

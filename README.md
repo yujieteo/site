@@ -18,6 +18,7 @@ Use a dedicated output directory. The build replaces its contents after renderin
 - The Python tests need these packages:
   - `uv run --no-project --with numpy --with openpyxl python -m unittest discover -s scripts/prices`
   - `uv run --no-project --with beautifulsoup4 python -m unittest discover -s scripts/tampines`
+  - `uv run --no-project --with beautifulsoup4 python -m unittest discover -s scripts/singapore-food`
   - `python3 -m unittest discover -s tests/questions`
 - Always build with `--out` and a temporary folder, such as `bun src/build.ts --out "$(mktemp -d)"`. A bare `bun src/build.ts` replaces `dist/`.
 - The build needs the full git history. It dates rows that are not committed yet as today.

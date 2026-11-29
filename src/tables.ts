@@ -4,6 +4,7 @@ import { LAST_MONTH } from "./kit/price-data.ts";
 import { priceRows, REPO, scoreCalls, SITE, type Deal, type Note } from "./notes.ts";
 import type { Bet } from "./bets.ts";
 import { lineDay } from "./blame.ts";
+import { existsSync, readFileSync } from "node:fs";
 
 // Every table of the agent API, in one place: its columns with types, and its rows as numbers, strings,
 // booleans or null. The same definition writes the TSV and its entry in /api/datapackage.json, so the two
@@ -335,8 +336,67 @@ export const FEEDS: readonly { name: string; path: string; title: string; descri
   },
 ];
 
+// The ranked places of the Singapore food post, from the fit that scripts/singapore-food/run.py writes.
+const SG_FOOD = "research/singapore-food/derived";
+
+function singaporePlaces(): Table {
+  const kind: Record<string, string> = { h: "hawker", r: "restaurant", c: "cafe", f: "fast food" };
+  const michelin: Record<string, string> = { "": "none", bib: "Bib Gourmand", star1: "1 star", star2: "2 stars", star3: "3 stars" };
+  const rows: Row[] = [];
+  if (existsSync(`${SG_FOOD}/places.tsv`) && existsSync(`${SG_FOOD}/summary.json`)) {
+    const asof = String((JSON.parse(readFileSync(`${SG_FOOD}/summary.json`, "utf8")) as { asof: string }).asof);
+    const lines = readFileSync(`${SG_FOOD}/places.tsv`, "utf8").trimEnd().split("\n");
+    const head = (lines[0] ?? "").split("\t");
+    const at = (name: string) => head.indexOf(name);
+    for (const line of lines.slice(1)) {
+      const c = line.split("\t");
+      const get = (name: string) => c[at(name)] ?? "";
+      if (get("ranked") !== "1") continue;
+      rows.push({
+        id: get("id"), name: get("name"), type: kind[get("kind")] ?? "restaurant", cuisine: get("cuisine"), town: get("town"), postal_code: get("postal"), unit: get("unit"),
+        michelin_2026: michelin[get("michelin")] ?? "none", named_by: get("named_by").split(";").filter((o) => o !== "").join("; "),
+        backing_percentile: Number(get("pct_p50")), backing_low: Number(get("pct_p10")), backing_high: Number(get("pct_p90")),
+        typical_sgd: Number(get("own_median")), low_sgd: Number(get("own_low")), high_sgd: Number(get("own_high")), price_rows: Number(get("price_rows")),
+        value_rank_low: Number(get("rank_value_p10")), value_rank_high: Number(get("rank_value_p90")), town_value_rank_low: Number(get("town_rank_value_p10")), town_value_rank_high: Number(get("town_rank_value_p90")),
+        as_of: asof, source: `${REPO}/blob/main/${SG_FOOD}/places.tsv`,
+      });
+    }
+  }
+  return {
+    name: "singapore-food-places", path: "api/singapore-food/places.txt", title: "Singapore food places, ranked",
+    description: "Places to eat in Singapore that have at least three dish prices in food articles since 2023, with a backing score from food guides and Michelin, a typical dish price and rank ranges. A script read the articles, so some names and prices are wrong: see the post.",
+    sources: [{ title: "The fit of the Singapore food study", path: `${REPO}/blob/main/${SG_FOOD}/places.tsv` }],
+    primaryKey: ["id"],
+    columns: [
+      { name: "id", type: "string", required: true, description: "The place id of this fit. A later fit can renumber the places." },
+      { name: "name", type: "string", required: true, description: "The place, as the articles write it." },
+      { name: "type", type: "string", required: true, enum: Object.values(kind), description: "The kind of place, from fixed rules." },
+      { name: "cuisine", type: "string", description: "The cuisine, from fixed keyword rules. Can be empty or wrong." },
+      { name: "town", type: "string", required: true, description: "The URA planning area. The Central Area planning areas count as one town." },
+      { name: "postal_code", type: "string", required: true, pattern: "^\\d{6}$", description: "The six-digit postal code." },
+      { name: "unit", type: "string", description: "The stall or shop unit. Can be empty." },
+      { name: "michelin_2026", type: "string", required: true, enum: Object.values(michelin), description: "The distinction on the 2026 Michelin list for Singapore." },
+      { name: "named_by", type: "string", description: "The outlets with a guide that names the place, separated by semicolons. Empty when no guide names it." },
+      { name: "backing_percentile", type: "number", required: true, description: "The median backing percentile among all places in the model, 0 to 100." },
+      { name: "backing_low", type: "number", required: true, description: "The 10th percentile of the backing percentile across model draws." },
+      { name: "backing_high", type: "number", required: true, description: "The 90th percentile of the backing percentile across model draws." },
+      SGD("typical_sgd", "The median of the place's dish prices, in dollars of the latest price index month.", true),
+      SGD("low_sgd", "The lowest dish price.", true),
+      SGD("high_sgd", "The highest dish price.", true),
+      { name: "price_rows", type: "integer", required: true, description: "The number of dish prices behind typical_sgd." },
+      { name: "value_rank_low", type: "integer", required: true, description: "The 10th percentile of the value rank among the ranked places. Value is the backing percentile per S$10." },
+      { name: "value_rank_high", type: "integer", required: true, description: "The 90th percentile of the value rank among the ranked places." },
+      { name: "town_value_rank_low", type: "integer", required: true, description: "The 10th percentile of the value rank among the ranked places of the same town." },
+      { name: "town_value_rank_high", type: "integer", required: true, description: "The 90th percentile of the value rank among the ranked places of the same town." },
+      asOf("The day of the fit."),
+      source("The table of the fit in the repository. The article of each dish price is in the post's list."),
+    ],
+    rows,
+  };
+}
+
 export function tables(input: { calls: Note[]; outcomes: Note[]; seen: Deal[]; bets: Bet[] }): Table[] {
-  return [prices(), products(), checks(), advice(), calls(input.calls, input.outcomes), deals(input.seen), bets(input.bets), places(), dishes()];
+  return [prices(), products(), checks(), advice(), calls(input.calls, input.outcomes), deals(input.seen), bets(input.bets), places(), dishes(), singaporePlaces()];
 }
 
 function cell(value: Value): string {
