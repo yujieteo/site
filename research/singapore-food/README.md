@@ -71,15 +71,27 @@ PRICES_CACHE=$HOME/.cache/singapore-food/singstat python3 scripts/singapore-food
 
 Calibrate, then fit. PyTensor's C backend does not link on macOS 27, so the model runs on JAX:
 
+The calibration runs as two shares, which can run side by side, and a merge:
+
 ```bash
-PYTENSOR_FLAGS=cxx= uv run --no-project -p 3.13 --with-requirements scripts/tampines/requirements.txt python scripts/singapore-food/run.py sbc
+PYTENSOR_FLAGS=cxx= uv run --no-project -p 3.13 --with-requirements scripts/tampines/requirements.txt python scripts/singapore-food/run.py sbc 0
 ```
 
 ```bash
-SGFOOD_DRAWS=1000 PYTENSOR_FLAGS=cxx= uv run --no-project -p 3.13 --with-requirements scripts/tampines/requirements.txt python scripts/singapore-food/run.py fit
+PYTENSOR_FLAGS=cxx= uv run --no-project -p 3.13 --with-requirements scripts/tampines/requirements.txt python scripts/singapore-food/run.py sbc 1
 ```
 
-`run.py fit` writes nothing but `derived/fit.md` when a gate fails. It writes `forecasts.tsv` only when the file does not exist and `SGFOOD_FREEZE=1` is set.
+```bash
+PYTENSOR_FLAGS=cxx= uv run --no-project -p 3.13 --with-requirements scripts/tampines/requirements.txt python scripts/singapore-food/run.py sbc merge
+```
+
+The real fit uses chains of 2,000 warm-up and 2,000 draws. The first fit, with 1,000 and 1,000, missed the R-hat gate (1.0103 against 1.01), and the pre-registered remedy is chains twice as long.
+
+```bash
+SGFOOD_DRAWS=2000 PYTENSOR_FLAGS=cxx= uv run --no-project -p 3.13 --with-requirements scripts/tampines/requirements.txt python scripts/singapore-food/run.py fit
+```
+
+`run.py fit` writes nothing but `derived/fit.md` when a gate fails. `run.py freeze` copies the forecasts of the fit to `forecasts.tsv`, once, when the calibration and the fit have both passed.
 
 Check the extraction and write the page data:
 
