@@ -1,0 +1,123 @@
+"""Download the articles of each outlet into $SGFOOD_CACHE/posts/OUTLET.jsonl.
+
+Six outlets run WordPress and serve their articles as JSON (wp-json/wp/v2/posts). The script reads
+that list page by page, at most one request a second per host. For the two outlets with no such
+list it fetches each address in the sitemap list. Run after sitemaps.py:
+
+    python3 scripts/singapore-food/posts.py eatbook            # all articles, with text
+    python3 scripts/singapore-food/posts.py thesmartlocal --titles   # titles only
+    python3 scripts/singapore-food/posts.py hungrygowhere --pages    # one request per article
+
+Each line: {"id", "url", "date", "modified", "title", "html"}. A second run adds only what is missing.
+"""
+import csv
+import json
+import re
+import sys
+import time
+import subprocess
+from concurrent.futures import ThreadPoolExecutor
+from html import unescape
+
+from web import CACHE, UA, fetch
+
+API = {
+    "eatbook": "https://eatbook.sg/wp-json/wp/v2/posts",
+    "sethlui": "https://sethlui.com/wp-json/wp/v2/posts",
+    "danielfooddiary": "https://danielfooddiary.com/wp-json/wp/v2/posts",
+    "ieatishootipost": "https://ieatishootipost.sg/wp-json/wp/v2/posts",
+    "thesmartlocal": "https://thesmartlocal.com/wp-json/wp/v2/posts",
+    "honeycombers": "https://thehoneycombers.com/singapore/wp-json/wp/v2/posts",
+}
+PER = 50
+
+
+def get(url: str) -> tuple[int, str]:
+    run = subprocess.run(["curl", "-s", "--compressed", "-m", "120", "-A", UA, "-w", "\n%{http_code}", url], capture_output=True, timeout=150)
+    body, _, code = run.stdout.rpartition(b"\n")
+    return int(code or 0), body.decode("utf-8", errors="replace")
+
+
+def seen(path) -> set[str]:
+    if not path.exists():
+        return set()
+    with path.open() as f:
+        return {json.loads(line)["url"] for line in f if line.strip()}
+
+
+def from_api(name: str, titles_only: bool, only: set[int] | None = None) -> None:
+    out = CACHE / "posts" / (f"{name}.titles.jsonl" if titles_only else f"{name}.jsonl")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    have = seen(out)
+    fields = "id,link,date,modified,title" + ("" if titles_only else ",content")
+    batches = [None] if only is None else [sorted(only)[i:i + PER] for i in range(0, len(only), PER)]
+    with out.open("a") as f:
+        for batch in batches:
+            page = 1
+            while True:
+                url = f"{API[name]}?per_page={100 if titles_only else PER}&page={page}&orderby=id&order=asc&_fields={fields}"
+                if batch is not None:
+                    url += "&include=" + ",".join(str(i) for i in batch)
+                code, body = get(url)
+                if code == 400:  # past the last page
+                    break
+                if code != 200:
+                    print(f"  {name} page {page}: HTTP {code}; waiting", file=sys.stderr, flush=True)
+                    time.sleep(20)
+                    code, body = get(url)
+                    if code != 200:
+                        print(f"  {name} page {page}: HTTP {code} again; skipped", file=sys.stderr, flush=True)
+                        page += 1
+                        if page > 2000:
+                            break
+                        continue
+                rows = json.loads(body)
+                if not rows:
+                    break
+                for r in rows:
+                    if r["link"] in have:
+                        continue
+                    have.add(r["link"])
+                    f.write(json.dumps({
+                        "id": r["id"], "url": r["link"], "date": r["date"][:10], "modified": r["modified"][:10],
+                        "title": unescape(re.sub(r"<[^>]+>", "", r["title"]["rendered"])),
+                        "html": "" if titles_only else r["content"]["rendered"],
+                    }) + "\n")
+                f.flush()
+                if page % 20 == 0:
+                    print(f"  {name}: page {page}, {len(have)} articles", flush=True)
+                if len(rows) < (100 if titles_only else PER) or batch is not None:
+                    break
+                page += 1
+                time.sleep(1.05)
+            time.sleep(1.05)
+    print(f"{name}: {len(have)} articles in {out.name}", flush=True)
+
+
+def from_pages(name: str) -> None:
+    """Fetch each sitemap address into the page cache. parse.py reads the pages from there."""
+    with (CACHE / "urls" / f"{name}.tsv").open() as f:
+        urls = [r["url"] for r in csv.DictReader(f, delimiter="\t")]
+    done = 0
+    with ThreadPoolExecutor(max_workers=1) as pool:
+        for _, info in pool.map(fetch, urls):
+            done += 1
+            if done % 200 == 0:
+                print(f"  {name}: {done} of {len(urls)}", flush=True)
+    print(f"{name}: {len(urls)} addresses fetched", flush=True)
+
+
+def main() -> None:
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    for name in args:
+        if "--pages" in sys.argv:
+            from_pages(name)
+        elif "--ids" in sys.argv:
+            ids = {int(x) for x in (CACHE / "posts" / f"{name}.ids").read_text().split()}
+            from_api(name, False, ids)
+        else:
+            from_api(name, "--titles" in sys.argv)
+
+
+if __name__ == "__main__":
+    main()
