@@ -4,11 +4,11 @@
 
 *True by definition.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** The coordinate map of an ordered basis sends each vector to its list of coefficients in that basis. It is a linear bijection onto Fⁿ, where the dimension n is the number of basis vectors.
+**Definition.** The coordinate map of an ordered basis sends each vector to its list of coefficients in that basis. The list lies in Fⁿ, where F is the field of scalars and n is the number of basis vectors.
 
 **Problem.** Two finite-dimensional vector spaces over the same field are isomorphic, meaning related by a linear map with a linear inverse, exactly when their dimensions agree.
 
-**How the definition helps.** Equal dimensions give both spaces coordinate maps onto the same Fⁿ, so one coordinate map followed by the inverse of the other is an isomorphism (our own). Conversely, an isomorphism takes a basis to a basis of the same size.
+**How the definition helps.** Each vector has exactly one list of coefficients, so a coordinate map is a linear bijection onto Fⁿ, with n the dimension. Equal dimensions give both spaces coordinate maps onto the same Fⁿ, so one coordinate map followed by the inverse of the other is an isomorphism (our own). Conversely, an isomorphism takes a basis to a basis of the same size.
 
 **Paper or page:** [Same Dimensional Vector Spaces are Isomorphic](https://proofwiki.org/wiki/Same_Dimensional_Vector_Spaces_are_Isomorphic). It says: “That is, V and W are isomorphic.”
 
@@ -22,11 +22,11 @@
 
 *Rules out counterexamples.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** A finite sum of subspaces is direct if the only way to write zero as a sum of one vector from each subspace uses zero from every subspace. Then each vector has only one such decomposition, since two decompositions differ by a decomposition of zero.
+**Definition.** A decomposition of a vector in a sum of finitely many subspaces writes it as a sum of one vector from each subspace. The sum is direct if the only decomposition of zero uses the zero vector from every subspace.
 
 **Problem.** In a finite direct sum, each vector has a unique component in each subspace. Keeping just that component gives a linear map called a projection.
 
-**How the definition helps.** Uniqueness lets the projection pick a component with no choice, and adding or scaling decompositions adds or scales components, so it is linear. Pairwise zero intersections are not enough: in the plane, the two axes and the diagonal meet pairwise only at zero, yet (1, 1) has two decompositions (our own).
+**How the definition helps.** Two decompositions of one vector differ by a decomposition of zero, which is all zeros, so the components are unique. Adding or scaling decompositions adds or scales components, so each projection is linear. Pairwise zero intersections are not enough (our own). In the plane, the two axes and the diagonal meet pairwise only at zero, yet (1, 1) has two decompositions (our own).
 
 **nLab:** [internal direct sum](https://ncatlab.org/nlab/show/internal+direct+sum). It says: “there is a unique I-tuple (nᵢ ∈ Nᵢ)”
 
@@ -66,7 +66,7 @@
 
 **Wikipedia:** [Rank (linear algebra)](https://en.wikipedia.org/wiki/Rank_%28linear_algebra%29). It says: “rank(AB) ≤ min(rank(A), rank(B)).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Independent columns make the least-squares coefficients unique
 
@@ -74,15 +74,15 @@
 
 *Rules out counterexamples.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability), 15A63. arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** A matrix A has full column rank if its columns are linearly independent, so that Ax = 0 forces x = 0. Then each vector in the column space equals Ax for only one x (our own).
+**Definition.** A matrix A has full column rank if its columns are linearly independent, so that Ax = 0 forces x = 0.
 
 **Problem.** For a real matrix A, the least-squares coefficients, the x that minimize ‖Ax − b‖, are unique for every b exactly when A has full column rank.
 
-**How the definition helps.** Each b has a unique closest vector in the column space, and full column rank gives that vector one coefficient list x (our own). With dependent columns, some nonzero h has Ah = 0, so x and x + h fit equally well (our own).
+**How the definition helps.** Each b has a unique closest vector in the column space (our own). Full column rank makes that vector equal Ax for only one x, because Ax = Ay forces A(x − y) = 0 (our own). With dependent columns, some nonzero h has Ah = 0, so x and x + h fit equally well (our own).
 
 **Wikipedia:** [Ordinary least squares](https://en.wikipedia.org/wiki/Ordinary_least_squares). It says: “the p columns of the matrix X are linearly independent”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Linear independence of families, not sets, matches the determinant test
 
@@ -90,15 +90,15 @@
 
 *Rules out counterexamples.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability), 15A15. arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** An indexed family of vectors, such as the columns of a matrix, is independent if no member is a combination of finitely many other members, so a family with a repeated vector is dependent. A set is independent when it is independent as a family indexed by itself.
+**Definition.** An indexed family of vectors, such as the columns of a matrix, is independent if no member is a linear combination of other members. A repeated vector counts as two members, so a family with a repeated vector is dependent. A set is independent when it is independent as a family indexed by itself.
 
-**Problem.** A square matrix over a field is invertible exactly when its indexed columns are linearly independent. Equivalently, its determinant is nonzero.
+**Problem.** A square matrix over a field is invertible exactly when its family of columns is independent. Equivalently, its determinant is nonzero.
 
 **How the definition helps.** Indexing keeps repeated columns, and a matrix with two equal columns is singular, so the family notion is the one the test needs. As a set, two copies of a nonzero plane vector collapse to one independent vector, though their matrix is singular (our own). The determinant criterion for a basis gives the equivalence (our own).
 
 **Wikipedia:** [Linear independence](https://en.wikipedia.org/wiki/Linear_independence). It says: “These two notions are not equivalent: the difference being that in a family we allow repeated elements, while in a set we do not.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Maximal independent sets give bases inside finite spanning sets
 
@@ -106,11 +106,11 @@
 
 *True by definition.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** A basis is an independent set that spans the space. A vector can join an independent set and keep it independent exactly when it lies outside the set's span.
+**Definition.** A set of vectors is independent if no vector in it is a linear combination of the others. A basis is an independent set that spans the space.
 
 **Problem.** If a finite spanning set contains an independent set, it contains a basis that extends that independent set.
 
-**How the definition helps.** Add vectors of the finite spanning set to the independent set one at a time while they lie outside the current span (our own). The process stops because the spanning set is finite. Then every spanning vector lies in the span, so the span is the whole space.
+**How the definition helps.** A vector outside the span of an independent set can join the set and keep it independent. So add vectors of the finite spanning set to the independent set one at a time while they lie outside the current span (our own). The process stops because the spanning set is finite. Then every spanning vector lies in the span, so the span is the whole space.
 
 **Paper or page:** [Vector Space has Basis Between Linearly Independent Set and Finite Spanning Set](https://proofwiki.org/wiki/Vector_Space_has_Basis_Between_Linearly_Independent_Set_and_Finite_Spanning_Set). It says: “Then there is a basis B for G such that H ⊆ B ⊆ F.”
 
@@ -180,11 +180,11 @@
 
 *True by definition.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** The sum U + W is the image of the addition map that sends a pair (u, w) in U × W to u + w. Its kernel, the pairs that cancel, consists of the pairs (x, −x) with x in U ∩ W.
+**Definition.** For subspaces U and W of one vector space, the addition map sends a pair (u, w) in U × W to u + w. Its image is the sum U + W.
 
 **Problem.** For finite-dimensional subspaces U and W of one vector space, dim(U + W) + dim(U ∩ W) = dim U + dim W.
 
-**How the definition helps.** Rank–nullity for the addition map gives dim(U + W) + dim(U ∩ W) = dim(U × W) = dim U + dim W (our own).
+**How the definition helps.** The kernel of the addition map is the set of pairs (x, −x) with x in U ∩ W, so it has the dimension of U ∩ W. Rank–nullity for the addition map then gives dim(U + W) + dim(U ∩ W) = dim(U × W) = dim U + dim W (our own).
 
 **Paper or page:** [Rank Plus Nullity Theorem](https://proofwiki.org/wiki/Rank_Plus_Nullity_Theorem). It says: “dim Img φ + dim ker φ = dim G”
 
@@ -206,7 +206,7 @@
 
 **Wikipedia:** [Basis (linear algebra)](https://en.wikipedia.org/wiki/Basis_%28linear_algebra%29), [Dimension (vector space)](https://en.wikipedia.org/wiki/Dimension_%28vector_space%29). It says: “The set X is nonempty since the empty set is an independent subset of V”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unique basis coordinates count vectors over finite fields
 
@@ -214,15 +214,15 @@
 
 *True by definition.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** An ordered basis b<sub>1</sub>, …, b<sub>n</sub> matches vectors with coefficient lists: each list (c<sub>1</sub>, …, c<sub>n</sub>) gives the vector c<sub>1b</sub><sub>1</sub> + … + c<sub>nb</sub><sub>n</sub>, and each vector comes from exactly one list.
+**Definition.** The coordinates of a vector in an ordered basis b₁, …, bₙ are scalars c₁, …, cₙ with c₁b₁ + … + cₙbₙ equal to the vector.
 
 **Problem.** A vector space of finite dimension n over a field with q elements has exactly qⁿ vectors.
 
-**How the definition helps.** So the vectors correspond to lists of n entries from the field, and there are qⁿ such lists. Spanning gives every vector a list, and independence makes the list unique (our own).
+**How the definition helps.** Spanning gives every vector a list of coordinates, and independence makes the list unique (our own). So the vectors correspond one-to-one to the lists of n entries from the field, and there are qⁿ such lists.
 
 **Paper or page:** [Cardinality of Finite Vector Space](https://proofwiki.org/wiki/Cardinality_of_Finite_Vector_Space). It says: “\|V\| = \|K\|ᵈⁱᵐ ⱽ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A two-sided inverse requires exactly one input per output
 
@@ -248,7 +248,7 @@
 
 *True by definition.* MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** The span of S is the set of all finite linear combinations a<sub>1s</sub><sub>1</sub> + … + a<sub>ks</sub><sub>k</sub> of vectors in S, including the empty sum, zero.
+**Definition.** The span of S is the set of all finite linear combinations a₁s₁ + … + aₖsₖ of vectors in S, including the empty sum, zero.
 
 **Problem.** For a linear map T, the image of the span of S equals the span of the images of vectors in S.
 
@@ -256,7 +256,7 @@
 
 **Paper or page:** [Image of Generating Set of Vector Space under Linear Transformation is Generating Set of Image](https://proofwiki.org/wiki/Image_of_Generating_Set_of_Vector_Space_under_Linear_Transformation_is_Generating_Set_of_Image). It says: “Then T\[G\] be a generating set for T\[X\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Homogeneity is needed in defining linear maps
 
@@ -282,17 +282,17 @@
 
 *True by definition.* MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** A projection is a linear map P from a space to itself with P² = P. Applying it twice does nothing new, so P fixes every vector in its image (our own).
+**Definition.** A projection is a linear map P from a vector space to itself with P² = P, so applying it twice is the same as applying it once.
 
 **Problem.** For a projection P, every vector is, in exactly one way, a vector in the image of P plus a vector in the kernel of P.
 
-**How the definition helps.** Write v = Pv + (v − Pv); the first term is in the image, and P(v − Pv) = Pv − P²v = 0 (our own). A vector in both the image and the kernel is fixed by P and sent to zero, so it is zero, and the decomposition is unique (our own).
+**How the definition helps.** Write v = Pv + (v − Pv); the first term is in the image, and P(v − Pv) = Pv − P²v = 0 (our own). A projection fixes each vector Pw in its image, because P(Pw) = Pw (our own). So a vector in both the image and the kernel is fixed by P and sent to zero, and it must be zero. Hence the decomposition is unique (our own).
 
 **nLab:** [idempotent](https://ncatlab.org/nlab/show/idempotent). It says: “it is an endomorphism e : X → X of some object X that "squares to itself”
 
 **Paper or page:** [Range of Idempotent is Kernel of Complementary Idempotent](https://proofwiki.org/wiki/Range_of_Idempotent_is_Kernel_of_Complementary_Idempotent). It says: “Rng A = ker(I − A)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Identity maps between coordinate systems give the change-of-basis formula
 
@@ -318,11 +318,11 @@
 
 *True by definition.* MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** With bases fixed for the domain and target, the matrix of a linear map has one column per input basis vector, listing the coordinates of its image. Every m × n matrix comes from exactly one linear map, because a map may take any values on a basis.
+**Definition.** Fix bases of the domain and the target. The matrix of a linear map has one column for each input basis vector, and that column lists the coordinates of the image of the vector.
 
 **Problem.** Over one field, the space of linear maps from an n-dimensional domain to an m-dimensional target has dimension mn.
 
-**How the definition helps.** Taking matrices is then a linear bijection from maps onto m × n matrices, which have mn free entries. The matrices with a single entry 1 and all others 0 give a basis (our own).
+**How the definition helps.** A linear map may take any values on a basis, and those values determine it, so every m × n matrix comes from exactly one linear map. Taking matrices is therefore a linear bijection from maps onto m × n matrices. The matrices with a single entry 1 and all others 0 form a basis with mn elements (our own).
 
 **Paper or page:** [Dimension of Set of Linear Transformations](https://proofwiki.org/wiki/Dimension_of_Set_of_Linear_Transformations). It says: “dim ℒR(G, H) = n m”
 
@@ -336,9 +336,9 @@
 
 *True by definition.* MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** Add linear maps and scale them at each input separately: (T + S)(x) = T(x) + S(x) and (aT)(x) = aT(x).
+**Definition.** The pointwise operations on linear maps add and scale them at each input separately: (T + S)(x) = T(x) + S(x) and (aT)(x) = aT(x).
 
-**Problem.** The linear maps between two vector spaces over the same field form a vector space with these operations.
+**Problem.** The linear maps between two vector spaces over the same field form a vector space with the pointwise operations.
 
 **How the definition helps.** Each vector-space law for maps reduces, at every input, to the same law in the target space. The one remaining check is that sums and scalar multiples of linear maps are again linear (our own).
 
@@ -362,7 +362,7 @@
 
 **nLab:** [affine space](https://ncatlab.org/nlab/show/affine+space). It says: “An affine space or affine linear space is a vector space that has forgotten its origin.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Invertible row operations preserve solutions
 
@@ -378,7 +378,7 @@
 
 **Paper or page:** [Elementary Row Operation on Augmented Matrix leads to Equivalent System of Simultaneous Linear Equations](https://proofwiki.org/wiki/Elementary_Row_Operation_on_Augmented_Matrix_leads_to_Equivalent_System_of_Simultaneous_Linear_Equations). It says: “Then S and S′ are equivalent.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Alternating multilinearity gives the determinant rules for row operations
 
@@ -386,7 +386,7 @@
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** The determinant of n × n matrices is the unique function that is linear in each row separately, is zero when two rows are equal, and is one on the identity.
+**Definition.** The determinant of n × n matrices is the unique function with three properties. It is linear in each row separately, zero when two rows are equal, and one on the identity matrix.
 
 **Problem.** Scaling a row scales the determinant, and swapping two rows negates it. Adding a multiple of one row to another leaves it unchanged.
 
@@ -394,7 +394,7 @@
 
 **Paper or page:** [Effect of Elementary Row Operations on Determinant](https://proofwiki.org/wiki/Effect_of_Elementary_Row_Operations_on_Determinant). It says: “Applying ERO 2 has no effect on det A.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the determinant by its properties makes the product rule easy
 
@@ -402,11 +402,11 @@
 
 *True by definition. Confidence: medium.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** Over a commutative ring, the determinant of n × n matrices is the unique function that is linear in each column, zero when two columns are equal, and one on the identity. Any function with the first two properties is its value at the identity times det (our own).
+**Definition.** Over a commutative ring, the determinant of n × n matrices is the unique function with three properties. It is linear in each column, zero when two columns are equal, and one on the identity matrix.
 
 **Problem.** Over a commutative ring, det(AB) = det(A)·det(B). A square matrix is invertible exactly when its determinant is invertible.
 
-**How the definition helps.** For fixed A, B ↦ det(AB) is linear in each column of B and zero on repeated columns, with value det(A) at I, so it equals det(A)·det(B) (our own). Then an inverse of A gives an inverse of det A (our own). Conversely, A⁻¹ = det(A)⁻¹ adj(A) when det A is a unit (our own).
+**How the definition helps.** Any function that is linear in each column and zero on equal columns is its value at the identity times det (our own). For fixed A, the function B ↦ det(AB) has both properties and value det(A) at I, so it equals det(A)·det(B) (our own). Then an inverse of A gives an inverse of det A (our own). Conversely, A⁻¹ = det(A)⁻¹ adj(A) when det A is a unit (our own).
 
 **Wikipedia:** [Determinant](https://en.wikipedia.org/wiki/Determinant). It says: “The determinant can be also defined as the unique alternating multilinear form of the columns (or the rows) that takes the value 1 on the identity matrix.”
 
@@ -440,13 +440,13 @@
 
 **Definition.** The Vandermonde polynomial of x₁, …, xₙ is the determinant of the matrix whose ith row is 1, xᵢ, xᵢ², …, xᵢⁿ⁻¹. Each variable occupies its own row.
 
-**Problem.** Swapping two variables multiplies the product of the differences xⱼ − xᵢ, over all pairs i &lt; j, by −1.
+**Problem.** Swapping two variables multiplies the Vandermonde polynomial by −1. So it also multiplies by −1 the product of the differences xⱼ − xᵢ over all pairs i &lt; j.
 
 **How the definition helps.** Swapping two variables swaps their rows, and swapping two rows negates a determinant. The Vandermonde factorization shows that this determinant equals the product of the differences (our own).
 
 **nLab:** [Vandermonde determinant](https://ncatlab.org/nlab/show/Vandermonde+determinant). It says: “because this corresponds to swapping the corresponding rows of the Vandermonde matrix”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Giving the empty matrix determinant 1 removes an exception from matrix inversion
 
@@ -462,7 +462,7 @@
 
 **Wikipedia:** [Determinant](https://en.wikipedia.org/wiki/Determinant). It says: “In the case n=1, the single entry of the adjugate matrix is the determinant of the empty matrix, which equals 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Linearity in each column gives Cramer’s rule
 
@@ -470,7 +470,7 @@
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** The determinant of n × n matrices is the unique function that is linear in each column separately, is zero when two columns are equal, and is one on the identity.
+**Definition.** The determinant of n × n matrices is the unique function with three properties. It is linear in each column separately, zero when two columns are equal, and one on the identity matrix.
 
 **Problem.** If A is invertible and Ax = b, the ith entry of x is det Aᵢ divided by det A. Here Aᵢ is A with column i replaced by b.
 
@@ -480,7 +480,7 @@
 
 **Paper or page:** [Cramer's Rule](https://proofwiki.org/wiki/Cramer's_Rule). It says: “xᵢ = det Aᵢ / det A”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Rectangular products have equal traces
 
@@ -488,15 +488,15 @@
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** The trace of a square matrix is the sum of its diagonal entries. For a product, tr(AB) is therefore the sum of aᵢⱼbⱼᵢ over all i and j (our own).
+**Definition.** The trace of a square matrix is the sum of its diagonal entries.
 
 **Problem.** For a real m × n matrix A and an n × m matrix B, tr(AB) = tr(BA), even when m ≠ n.
 
-**How the definition helps.** tr(BA) is the sum of bⱼᵢaᵢⱼ over the same pairs, so the two sums agree after commuting each pair of factors (our own calculation).
+**How the definition helps.** The ith diagonal entry of AB is the sum of aᵢⱼbⱼᵢ over j, so tr(AB) is the sum of aᵢⱼbⱼᵢ over all i and j (our own). In the same way, tr(BA) is the sum of bⱼᵢaᵢⱼ over the same pairs, so the two sums agree after commuting each pair of factors (our own calculation).
 
 **Paper or page:** [Trace of Product of Matrices](https://proofwiki.org/wiki/Trace_of_Product_of_Matrices). It says: “tr(AB) = tr(BA)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The adjugate works over any commutative ring, which proves Cayley–Hamilton
 
@@ -504,11 +504,11 @@
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A24. arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** For an n × n matrix M with n ≥ 1, the adjugate adj(M) has (i, j) entry (−1)ⁱ⁺ʲ times the determinant of M with row j and column i deleted. Its entries are polynomials in the entries of M, with no division, so M·adj(M) = det(M)·I holds over every commutative ring.
+**Definition.** For an n × n matrix M over a commutative ring, with n ≥ 1, the adjugate adj(M) is the matrix of signed minors. Its (i, j) entry is (−1)ⁱ⁺ʲ times the determinant of M with row j and column i deleted. So its entries are polynomials in the entries of M, with no division.
 
 **Problem.** Every square matrix A over a commutative ring satisfies its own characteristic polynomial p(t) = det(tI − A). That is, p(A) = 0.
 
-**How the definition helps.** Over the polynomial ring, apply the identity to tI − A to get (tI − A)·adj(tI − A) = p(t)·I. Write adj(tI − A) as a polynomial in t with matrix coefficients and compare the coefficients of each power of t. Multiply the equation for tᵏ on the left by Aᵏ and add: the left side telescopes to 0 and the right side is p(A).
+**How the definition helps.** The identity M·adj(M) = det(M)·I holds over every commutative ring, because the adjugate uses no division. Over the polynomial ring, apply it to tI − A to get (tI − A)·adj(tI − A) = p(t)·I. Write adj(tI − A) as a polynomial in t with matrix coefficients and compare the coefficients of each power of t. Multiply the equation for tᵏ on the left by Aᵏ and add: the left side telescopes to 0 and the right side is p(A).
 
 **Wikipedia:** [Cayley–Hamilton theorem](https://en.wikipedia.org/wiki/Cayley%E2%80%93Hamilton_theorem), [Adjugate matrix](https://en.wikipedia.org/wiki/Adjugate_matrix). It says: “Being a consequence of just algebraic expression manipulation, these relations are valid for matrices with entries in any commutative ring (commutativity must be assumed for determinants to be defined in the first place).”
 
@@ -530,7 +530,7 @@
 
 **Wikipedia:** [Trace (linear algebra)](https://en.wikipedia.org/wiki/Trace_%28linear_algebra%29). It says: “the trace of a matrix is equal to the sum of its eigenvalues (counted with algebraic multiplicities)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The permutation sum expands determinants along any row or column
 
@@ -538,7 +538,7 @@
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** The determinant of a square matrix is the sum, over all ways to pick one entry from each row and each column, of the product of those entries times a sign. The sign is plus for an even permutation of the columns and minus for an odd one.
+**Definition.** The determinant of a square matrix is a signed sum of products of entries. Each product takes one entry from each row and each column, and every such choice appears once. The sign is plus when the choice is an even permutation of the columns and minus when it is odd.
 
 **Problem.** Along any row or column, the determinant equals the sum of each entry times its cofactor. The cofactor is the determinant left after deleting that entry's row and column, negated when the two indices have odd sum.
 
@@ -546,7 +546,7 @@
 
 **Paper or page:** [Laplace Expansion Theorem for Determinants](https://proofwiki.org/wiki/Laplace_Expansion_Theorem_for_Determinants). It says: “Thus the value of a determinant can be found either by: multiplying all the elements in a row by their cofactors and adding up the products”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The signed permutation sum makes transposition preserve determinants
 
@@ -554,7 +554,7 @@
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** The determinant of a square matrix is the sum, over all ways to pick one entry from each row and each column, of the product of those entries times a sign. The sign is plus for an even permutation of the columns and minus for an odd one.
+**Definition.** The determinant of a square matrix is a signed sum of products of entries. Each product takes one entry from each row and each column, and every such choice appears once. The sign is plus when the choice is an even permutation of the columns and minus when it is odd.
 
 **Problem.** Exchanging rows with columns to form the transpose of a square matrix preserves its determinant.
 
@@ -562,7 +562,7 @@
 
 **Paper or page:** [Determinant of Transpose](https://proofwiki.org/wiki/Determinant_of_Transpose). It says: “det A = det Aᵀ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Matrix exponentials solve linear systems
 
@@ -580,7 +580,7 @@
 
 **Paper or page:** [Derivative of Matrix Exponential](https://proofwiki.org/wiki/Derivative_of_Matrix_Exponential). It says: “d/dt eᴬᵗ = A eᴬᵗ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Changing coordinates preserves eigenspace dimensions
 
@@ -596,7 +596,7 @@
 
 **Wikipedia:** [Change of basis](https://en.wikipedia.org/wiki/Change_of_basis). It says: “two matrices are similar if and only if they represent the same endomorphism on two different bases.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Characteristic roots give odd real matrices an eigenvalue
 
@@ -630,7 +630,7 @@
 
 **Paper or page:** [Powers of Diagonalizable Matrix](https://proofwiki.org/wiki/Powers_of_Diagonalizable_Matrix). It says: “Aⁿ = XDⁿX⁻¹”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Eigenvectors must be nonzero, so eigenvalues are roots of the characteristic polynomial
 
@@ -646,7 +646,7 @@
 
 **Wikipedia:** [Eigenvalues and eigenvectors](https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors). It says: “Equation (2) has a nonzero solution v if and only if the determinant of the matrix (A − λI) is zero.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Generalized eigenvectors give a Jordan basis when eigenvectors are too few
 
@@ -654,15 +654,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors), 15A20. arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** For an eigenvalue λ of a square matrix A, a generalized eigenvector of rank m is a nonzero x with (A − λI)ᵐx = 0, where m is the least such positive integer. For m ≥ 2, applying A − λI gives one of rank m − 1, so each one heads a chain that ends at an eigenvector (our own).
+**Definition.** Let λ be an eigenvalue of a square matrix A. A generalized eigenvector of rank m is a nonzero vector x with (A − λI)ᵐx = 0 and (A − λI)ᵐ⁻¹x ≠ 0.
 
-**Problem.** Every square matrix whose characteristic polynomial splits over the field, such as every complex square matrix, is similar to a Jordan normal form. Each block of that form has one eigenvalue on its diagonal, ones just above it, and zeros elsewhere.
+**Problem.** If the characteristic polynomial of a square matrix A splits into linear factors, the space has a basis of generalized eigenvectors of A. A suitable such basis puts A in Jordan normal form: each block has one eigenvalue on its diagonal, ones just above it and zeros elsewhere.
 
-**How the definition helps.** In a basis made of chains, A − λI sends each chain vector to the next lower one and the eigenvector to zero, which is exactly a Jordan block (our own). The Jordan chain decomposition theorem gives such a basis when the characteristic polynomial splits (our own).
+**How the definition helps.** Applying A − λI to a generalized eigenvector of rank m ≥ 2 gives one of rank m − 1 (our own). So each one heads a chain that ends at an eigenvector (our own). In a basis of chains, A − λI sends each chain vector to the next and the eigenvector to zero, which is a Jordan block (our own). The Jordan chain decomposition theorem gives such a basis when the characteristic polynomial splits (our own).
 
 **Wikipedia:** [Generalized eigenvector](https://en.wikipedia.org/wiki/Generalized_eigenvector), [Jordan normal form](https://en.wikipedia.org/wiki/Jordan_normal_form). It says: “Using generalized eigenvectors, a set of linearly independent eigenvectors of A can be extended, if necessary, to a complete basis for V.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Squaring restricts projection eigenvalues
 
@@ -680,7 +680,7 @@
 
 **Wikipedia:** [Projection (linear algebra)](https://en.wikipedia.org/wiki/Projection_%28linear_algebra%29). It says: “The eigenvalues of a projection matrix must be 0 or 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Leading ones alone in their columns make reduced echelon form unique
 
@@ -688,15 +688,15 @@
 
 *Rules out counterexamples.* MSC 15A21 (Canonical forms, reductions, classification), 15A06. arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** A matrix is in reduced row echelon form if zero rows are at the bottom, each nonzero row starts with a leading 1 further right than the row above, and each leading 1 is the only nonzero entry in its column.
+**Definition.** A matrix is in reduced row echelon form if it meets three conditions. Its zero rows are at the bottom, and the first nonzero entry of each other row is a 1, called a leading 1. Each leading 1 lies to the right of the leading 1 in the row above, and is the only nonzero entry in its column.
 
 **Problem.** Over a field, every matrix is row equivalent to exactly one reduced row echelon matrix. Two matrices of the same size are row equivalent exactly when their reduced forms agree.
 
-**How the definition helps.** The extra conditions remove the freedom, allowed in plain echelon form, to scale a pivot row or add a lower row to it (our own). Gaussian elimination gives existence (our own). In the row space, which row operations preserve, the pivots are exactly the possible leading positions, and each reduced row is fixed by its values at the pivots (our own).
+**How the definition helps.** The extra conditions remove the freedom, allowed in plain echelon form, to scale a row or add a lower row to it (our own). Gaussian elimination gives existence (our own). Row operations preserve the row space, and the leading 1 columns are exactly where its nonzero vectors can have their first nonzero entry (our own). Each reduced row is fixed by its values in those columns (our own).
 
 **Wikipedia:** [Row echelon form](https://en.wikipedia.org/wiki/Row_echelon_form). It says: “While a matrix may have several echelon forms, its reduced echelon form is unique.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Positive QR diagonals ensure uniqueness
 
@@ -714,7 +714,7 @@
 
 **Paper or page:** [On the Column and Row Ranks of a Matrix](https://arxiv.org/abs/2112.06638v1). It says: “Q is m × n with orthonormal columns and R is an n × n upper triangular matrix”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The image gives the smallest space through which a matrix factors
 
@@ -750,7 +750,7 @@
 
 **Paper or page:** [Transpose of Matrix Product](https://proofwiki.org/wiki/Transpose_of_Matrix_Product). It says: “(AB)ᵀ = BᵀAᵀ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Complex numbers as matrices make their absolute values multiply
 
@@ -758,15 +758,15 @@
 
 *True by definition.* MSC 15A30 (Algebraic systems of matrices), 15A15. arXiv math.RA, math.CV. Level 1: early undergraduate.
 
-**Definition.** Represent a + ib by the real matrix with rows (a, −b) and (b, a), so that matrix multiplication is complex multiplication. Its determinant is a² + b² (our own), and \|a + ib\| is the square root of that determinant.
+**Definition.** The matrix of a complex number a + ib is the real matrix with rows (a, −b) and (b, a). Define \|a + ib\| as the square root of the determinant of this matrix, which is a² + b² (our own).
 
 **Problem.** For any complex z and w, \|zw\| = \|z\|\|w\|.
 
-**How the definition helps.** The product rule det(AB) = det(A)det(B) gives \|zw\|² = \|z\|²\|w\|², and taking nonnegative square roots gives the identity.
+**How the definition helps.** Multiplying the matrices of z and w gives the matrix of zw. So the product rule det(AB) = det(A)det(B) gives \|zw\|² = \|z\|²\|w\|², and taking nonnegative square roots gives the identity.
 
 **Wikipedia:** [Complex number](https://en.wikipedia.org/wiki/Complex_number). It says: “This isomorphism associates the square of the absolute value of a complex number with the determinant of the corresponding matrix, and the conjugate of a complex number with the transpose of the matrix.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the matrix product as composition makes associativity automatic
 
@@ -774,7 +774,7 @@
 
 *True by definition.* MSC 15A30 (Algebraic systems of matrices), 15A04. arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** The matrix product is defined so that it represents composition: if A is the matrix of a map f and B the matrix of g, then BA is the matrix of g after f. The row-by-column formula follows from this.
+**Definition.** The matrix product is defined to represent composition of linear maps. If A is the matrix of a map f and B the matrix of g, then BA is the matrix of g after f. The row-by-column formula follows from this.
 
 **Problem.** For matrices of matching sizes, (AB)C = A(BC). With distributivity, this makes the n × n matrices a ring with the identity matrix as unit.
 
@@ -800,7 +800,7 @@
 
 **Paper or page:** [Supremum Operator Norm on Continuous Linear Transformation Space is Submultiplicative](https://proofwiki.org/wiki/Supremum_Operator_Norm_on_Continuous_Linear_Transformation_Space_is_Submultiplicative). It says: “‖A ∘ B‖ ≤ ‖A‖ · ‖B‖”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Trace proves Frobenius norm invariance
 
@@ -816,7 +816,7 @@
 
 **Wikipedia:** [Matrix norm](https://en.wikipedia.org/wiki/Matrix_norm). It says: “This property follows from the cyclic nature of the trace”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Gram matrices detect independent columns
 
@@ -824,15 +824,15 @@
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products), 15A03. arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** The Gram matrix of the columns of a real matrix V is VᵀV, whose entries are the dot products of pairs of columns. Its quadratic form is xᵀ(VᵀV)x = ‖Vx‖², the squared length of the column combination Vx (our own).
+**Definition.** The Gram matrix of the columns of a real matrix V is VᵀV, whose entries are the dot products of pairs of columns.
 
 **Problem.** The Gram matrix is positive definite exactly when the columns are linearly independent. Positive definite means its quadratic form is positive on every nonzero vector.
 
-**How the definition helps.** ‖Vx‖² is positive for every nonzero x exactly when Vx = 0 only for x = 0, which says the columns are linearly independent (our own).
+**How the definition helps.** The quadratic form of the Gram matrix is xᵀ(VᵀV)x = ‖Vx‖², the squared length of the column combination Vx (our own). This is positive for every nonzero x exactly when Vx = 0 only for x = 0, which says the columns are linearly independent (our own).
 
 **Wikipedia:** [Gram matrix](https://en.wikipedia.org/wiki/Gram_matrix). It says: “the Gramian matrix is positive definite if and only if the vectors vᵢ are linearly independent”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Orthogonal projection finds the closest point
 
@@ -848,7 +848,7 @@
 
 **Wikipedia:** [Projection (linear algebra)](https://en.wikipedia.org/wiki/Projection_%28linear_algebra%29). It says: “⟨Px, y − Py⟩ = ⟨x, (P − P²)y⟩ = 0”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Orthogonal residuals turn least squares into linear equations
 
@@ -856,15 +856,15 @@
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** A least-squares fit is the vector Ax closest to b, which is the orthogonal projection of b onto the column space of A. So the error b − Ax is perpendicular to every column of A.
+**Definition.** The orthogonal projection of b onto the column space of A is the vector Ax with b − Ax perpendicular to every column of A.
 
 **Problem.** For a real matrix A, x minimizes ‖Ax − b‖ exactly when AᵀAx = Aᵀb, even if the columns are dependent.
 
-**How the definition helps.** Perpendicular to every column means Aᵀ(b − Ax) = 0, which is exactly AᵀAx = Aᵀb (our own). The closest-point theorem for orthogonal projections shows that the closest vector is the one with perpendicular error (our own).
+**How the definition helps.** Perpendicular to every column means Aᵀ(b − Ax) = 0, which is exactly AᵀAx = Aᵀb (our own). The closest-point theorem for orthogonal projections shows that Ax is closest to b exactly when Ax is this orthogonal projection (our own).
 
 **Wikipedia:** [Ordinary least squares](https://en.wikipedia.org/wiki/Ordinary_least_squares). It says: “projected orthogonally onto the linear subspace spanned by the columns of X”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Orthonormal coordinates preserve dot products
 
@@ -882,7 +882,7 @@
 
 **Paper or page:** [Dot Product of Orthonormal Basis Vectors](https://proofwiki.org/wiki/Dot_Product_of_Orthonormal_Basis_Vectors). It says: “eᵢ · eⱼ = δᵢⱼ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Projecting onto a line gives Cauchy–Schwarz
 
@@ -890,7 +890,7 @@
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** The projection of x onto the line through a unit vector e is p = ⟨x,e⟩e, the point of the line whose remainder x − p is perpendicular to e (our own). Here ⟨x,e⟩ is linear in x.
+**Definition.** The projection of x onto the line through a unit vector e is p = ⟨x,e⟩e. It is the point of the line for which x − p is perpendicular to e (our own). Here ⟨x,e⟩ is linear in x.
 
 **Problem.** In a real or complex inner product space, \|⟨x,y⟩\| ≤ ‖x‖‖y‖. Equality holds exactly when one vector is a scalar multiple of the other.
 
@@ -916,7 +916,7 @@
 
 **Wikipedia:** [Definite matrix](https://en.wikipedia.org/wiki/Definite_matrix). It says: “If M and N are positive-definite, then the sum M + N is also positive-definite.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Strict positivity makes inner product length a norm
 
@@ -942,7 +942,7 @@
 
 *Rules out counterexamples.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** Represent a real quadratic form q, a homogeneous polynomial of degree two, by a symmetric matrix S with q(x) = xᵀSx, so each mixed coefficient splits equally between sᵢⱼ and sⱼᵢ.
+**Definition.** A real quadratic form q is a homogeneous polynomial of degree two in the coordinates x₁, …, xₙ. A symmetric matrix representation of q is a symmetric matrix S with q(x) = xᵀSx for every x.
 
 **Problem.** Every real quadratic form has exactly one symmetric matrix representation in fixed coordinates.
 
@@ -950,7 +950,7 @@
 
 **Wikipedia:** [Quadratic form](https://en.wikipedia.org/wiki/Quadratic_form). It says: “there is a one-to-one correspondence between quadratic forms and symmetric matrices that determine them.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The coordinate dot product is distributive by definition
 
@@ -966,7 +966,7 @@
 
 **Wikipedia:** [Dot product](https://en.wikipedia.org/wiki/Dot_product). It says: “The dot product may be defined algebraically or geometrically. The geometric definition is based on the notions of angle and distance (magnitude) of vectors. The equivalence of these two definitions relies on having a Cartesian coordinate system for Euclidean space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The orthogonal residual gives the complementary projection
 
@@ -974,9 +974,9 @@
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** The orthogonal projection P onto a subspace W splits each x as Px + (x − Px), with Px in W and the remainder x − Px perpendicular to W.
+**Definition.** The orthogonal projection P onto a subspace W splits each x as Px + (x − Px). Here Px is in W, and the remainder x − Px is perpendicular to W.
 
-**Problem.** In finite dimensions, I − P is the orthogonal projection onto W⊥, where I is the identity map.
+**Problem.** In finite dimensions, I − P is the orthogonal projection onto W⊥, the set of vectors perpendicular to W. Here I is the identity map.
 
 **How the definition helps.** Read the same split the other way: x − Px lies in W⊥, and the remainder Px lies in W, which is perpendicular to W⊥ (our own). The orthogonal decomposition theorem makes such a split unique in finite dimensions, so I − P is the projection onto W⊥ (our own).
 
@@ -992,7 +992,7 @@
 
 *True by definition. Confidence: medium.* MSC 15A72 (Vector and tensor algebra, theory of invariants), 15A15. arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** For a and b in ℝ³, a × b is the unique vector v with v · c = det(a, b, c) for every c, where a, b and c are the rows.
+**Definition.** For a and b in ℝ³, the cross product a × b is the unique vector v with v · c = det(a, b, c) for every c. Here det(a, b, c) is the determinant of the matrix with rows a, b and c.
 
 **Problem.** For all a and b in ℝ³, the cross product a × b is orthogonal to both a and b.
 
@@ -1000,7 +1000,7 @@
 
 **Wikipedia:** [Cross product](https://en.wikipedia.org/wiki/Cross_product), [Triple product](https://en.wikipedia.org/wiki/Triple_product). It says: “The cross product is always orthogonal to both vectors, and has magnitude zero when the vectors are parallel”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The determinant definition makes the scalar triple product cyclic
 
@@ -1016,7 +1016,7 @@
 
 **Wikipedia:** [Triple product](https://en.wikipedia.org/wiki/Triple_product). It says: “The scalar triple product can also be understood as the determinant of the 3 × 3 matrix that has the three vectors either as its rows or its columns”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The volume definition gives cross products a reflection sign
 
@@ -1024,7 +1024,7 @@
 
 *True by definition.* MSC 15A72 (Vector and tensor algebra, theory of invariants). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** In oriented Euclidean three-space, u × v is the vector whose dot product with each w is the signed volume det(u,v,w), taken in a positive orthonormal basis.
+**Definition.** In oriented Euclidean three-space, the cross product u × v is the vector whose dot product with each w is the signed volume det(u,v,w). The determinant is taken in a positively oriented orthonormal basis.
 
 **Problem.** For every orthogonal map Q, (Qu) × (Qv) = det(Q) Q(u × v). In particular, reflections add a minus sign to the ordinary vector transformation rule.
 
@@ -1034,7 +1034,7 @@
 
 **Wikipedia:** [Cross product](https://en.wikipedia.org/wiki/Cross_product). It says: “is changed into its opposite by an odd permutation of the basis vectors.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Distance-preserving maps compose and invert
 
@@ -1052,7 +1052,7 @@
 
 **Paper or page:** [Inverse of Orthogonal Matrix is Orthogonal](https://proofwiki.org/wiki/Inverse_of_Orthogonal_Matrix_is_Orthogonal). It says: “Then its inverse A⁻¹ is also orthogonal.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normal matrices are exactly the ones the spectral theorem diagonalizes
 
@@ -1068,7 +1068,7 @@
 
 **Wikipedia:** [Normal matrix](https://en.wikipedia.org/wiki/Normal_matrix). It says: “The concept of normality is important because normal matrices are precisely those to which the spectral theorem applies:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Self-adjointness makes distinct eigenspaces orthogonal
 
@@ -1078,13 +1078,13 @@
 
 **Definition.** A real square matrix A is self-adjoint if it moves across the dot product: (Ax) · y = x · (Ay) for all vectors x and y.
 
-**Problem.** Eigenvectors of a real symmetric matrix for distinct eigenvalues have dot product zero.
+**Problem.** Eigenvectors of a self-adjoint real matrix for distinct eigenvalues have dot product zero. A real square matrix is self-adjoint exactly when it is symmetric (our own).
 
 **How the definition helps.** For eigenvectors x and y with eigenvalues λ and μ, moving A across gives λ(x · y) = μ(x · y), so x · y = 0 when λ ≠ μ (our own). Since (Ax) · y = x · (Aᵀy), this condition is the same as Aᵀ = A (our own).
 
 **Paper or page:** [Eigenvectors of Symmetric Matrix are Orthogonal](https://proofwiki.org/wiki/Eigenvectors_of_Symmetric_Matrix_are_Orthogonal). It says: “Then v₁ and v₂ are orthogonal with respect to ⟨·, ·⟩.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Coset coordinates show how many dimensions a quotient removes
 
@@ -1092,11 +1092,11 @@
 
 *True by definition.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** Extend a basis of U to a basis of V. Then a coset of U, a class of vectors whose differences lie in U, is fixed by its coefficients on the added basis vectors.
+**Definition.** For a subspace U of V, a coset of U is a class of vectors of V whose differences lie in U. The quotient V/U is the vector space of these cosets, with sums and scalar multiples taken on representatives.
 
 **Problem.** If V is finite-dimensional and U is a subspace, then dim(V/U) = dim V − dim U.
 
-**How the definition helps.** So V/U has one free coordinate for each added vector, which gives dim V − dim U (our own). Two vectors share these coefficients exactly when their difference lies in U, every list occurs, and the operations act coordinate by coordinate (our own).
+**How the definition helps.** Extend a basis of U to a basis of V: each coset is then fixed by its coefficients on the added basis vectors (our own). Two vectors share these coefficients exactly when their difference lies in U, every list occurs, and the operations act coordinate by coordinate (our own). So V/U has one free coordinate for each added vector, which gives dim V − dim U (our own).
 
 **Paper or page:** [Dimension of Quotient Vector Space](https://proofwiki.org/wiki/Dimension_of_Quotient_Vector_Space). It says: “dim Y + dim X/Y = dim X”
 
@@ -1114,11 +1114,11 @@
 
 **Problem.** For two matrices A and B of the same size over a field, rank(A ∘ B) ≤ rank(A) · rank(B). Here A ∘ B is the entrywise product.
 
-**How the definition helps.** The entrywise product of xyᵀ and uvᵀ is the single rank-one term (x ∘ u)(y ∘ v)ᵀ, so expanding minimal decompositions of A and B writes A ∘ B with at most rank(A) · rank(B) such terms (our own). The rank factorization theorem shows that this count equals the usual column rank (our own).
+**How the definition helps.** The entrywise product of xyᵀ and uvᵀ is the single term (x ∘ u)(y ∘ v)ᵀ, which is rank-one or zero (our own). So expanding minimal decompositions of A and B writes A ∘ B with at most rank(A) · rank(B) rank-one terms (our own). The rank factorization theorem shows that this count equals the usual column rank (our own).
 
 **Paper or page:** [Computational Resolution of Hadamard Product Factorization for 4 × 4 Matrices](https://arxiv.org/abs/2508.14901). It says: “rank(A ∘ B) ≤ rank(A) · rank(B).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the double dual map by evaluation makes it natural
 
@@ -1126,15 +1126,15 @@
 
 *True by definition.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability), 15A04. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** For each vector space V, evaluation sends v ∈ V to the functional φ ↦ φ(v) on V\*, a rule that uses no basis.
+**Definition.** The evaluation map of a vector space V sends v to the functional φ ↦ φ(v) on the dual space V\*, using no basis. The transpose f\* of a linear map f sends a functional ψ to ψ ∘ f, and the double transpose is (f\*)\*.
 
-**Problem.** Let f: V → W be any linear map. Applying f and then evaluation gives the same result as applying evaluation and then the double transpose of f. For finite-dimensional spaces, evaluation is an isomorphism.
+**Problem.** For every linear map f: V → W, applying f and then evaluation equals applying evaluation and then the double transpose of f. For finite-dimensional V, evaluation is an isomorphism onto the double dual of V.
 
 **How the definition helps.** Both routes send v to the functional ψ ↦ ψ(f(v)) on W\*, so they agree (our own). In finite dimensions, a nonzero vector has a nonzero coordinate functional, so evaluation is injective, and equal dimensions give surjectivity (our own).
 
 **nLab:** [dual vector space](https://ncatlab.org/nlab/show/dual+vector+space). It says: “There is a natural transformation from V to its double dual:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Duals of quotients count the dimensions of annihilators
 
@@ -1142,11 +1142,11 @@
 
 *True by definition.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The annihilator of U is the set of linear functionals on V that vanish on U, which are exactly the functionals on the quotient V/U.
+**Definition.** The annihilator of a subspace U of a vector space V is the set of linear functionals on V that vanish on U.
 
 **Problem.** In an n-dimensional vector space, the annihilator of an m-dimensional subspace has dimension n − m.
 
-**How the definition helps.** So the annihilator is the dual space of V/U, which has dimension n − m (our own). A functional vanishing on U takes one value on each class, and each functional on V/U pulls back to such a map (our own).
+**How the definition helps.** A functional that vanishes on U takes one value on each class of V/U, and each functional on V/U pulls back to such a functional (our own). So the annihilator is the dual space of V/U, which has dimension n − m (our own).
 
 **Paper or page:** [Dimension of Annihilator on Algebraic Dual](https://proofwiki.org/wiki/Dimension_of_Annihilator_on_Algebraic_Dual). It says: “M° is an (n − m)-dimensional subspace of G∗.”
 
@@ -1160,11 +1160,11 @@
 
 *Rules out counterexamples.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The coordinate functionals of a basis read off one coefficient each, and their finite combinations are exactly the functionals that are nonzero on only finitely many basis vectors.
+**Definition.** For a basis of a vector space, the coordinate functional of a basis vector e sends each vector to its coefficient on e.
 
 **Problem.** For a finite basis, its coordinate functionals form a basis of the dual space. For an infinite basis, they remain independent but do not span the full dual.
 
-**How the definition helps.** For a finite basis every functional f qualifies and equals ∑ f(eᵢ)eᵢ\*, and testing a combination on each basis vector proves independence. For an infinite basis, the functional that is one on every basis vector is not such a combination (our own).
+**How the definition helps.** Testing a combination of coordinate functionals on each basis vector returns its coefficients, which proves independence. For a finite basis e₁, …, eₙ with coordinate functionals eᵢ\*, every functional f equals ∑ f(eᵢ)eᵢ\*. A finite combination of coordinate functionals is nonzero on only finitely many basis vectors (our own). So for an infinite basis, the functional that is one on every basis vector is not such a combination (our own).
 
 **nLab:** [dual vector space](https://ncatlab.org/nlab/show/dual+vector+space). It says: “However, if V has finite dimension, then B∗ is a basis of V∗.”
 
@@ -1178,15 +1178,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The direct sum of a family of spaces is the set of tuples with only finitely many nonzero entries.
+**Definition.** The direct sum of a family of vector spaces is the set of tuples, one entry from each space, with finitely many nonzero entries.
 
-**Problem.** If each space in a family has a chosen basis, the corresponding vectors in separate coordinates form a basis of the direct sum.
+**Problem.** Give each space in a family a basis. The tuples with a basis vector in one entry and zero in every other entry form a basis of the direct sum.
 
-**How the definition helps.** A finitely supported tuple expands through finitely many entries, each a finite combination of basis vectors, so the vectors span. Checking a zero combination entry by entry gives independence (our own). In the product of infinitely many real lines, the all-ones tuple is not a finite sum of these vectors.
+**How the definition helps.** A tuple with finitely many nonzero entries expands through those entries, each a finite combination of basis vectors, so these tuples span. Checking a zero combination entry by entry gives independence (our own). In the product of infinitely many real lines, the all-ones tuple is not a finite sum of these tuples.
 
 **nLab:** [direct sum](https://ncatlab.org/nlab/show/direct+sum). It says: “This makes it clear that the direct sum equals the direct product when there are only finitely many objects involved.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Quotient classes identify every complement with the same space
 
@@ -1194,11 +1194,11 @@
 
 *True by definition. Confidence: medium.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The quotient V/U groups vectors whose difference lies in U, and a complement W of U meets each such class in exactly one vector.
+**Definition.** The quotient V/U is the space of classes of vectors of V, where two vectors are in one class when their difference lies in U. A complement of U is a subspace W with U + W = V and U ∩ W = 0.
 
-**Problem.** For any complement W of U in V, the quotient map restricts to an isomorphism from W onto V/U.
+**Problem.** Let W be a complement of U in V. The quotient map, which sends each vector to its class, restricts to an isomorphism from W onto V/U.
 
-**How the definition helps.** The quotient map restricted to W is linear, and it is bijective because each class has exactly one representative in W (our own).
+**How the definition helps.** Each class meets W in exactly one vector, so the quotient map restricted to W is bijective, and it is linear (our own). The class of v = u + w, with u in U and w in W, contains w (our own). Two vectors of W in one class differ by an element of U ∩ W, which is zero (our own).
 
 **Wikipedia:** [Quotient space (linear algebra)](https://en.wikipedia.org/wiki/Quotient_space_%28linear_algebra%29). It says: “The mapping that associates to v ∈ V the equivalence class \[v\] is known as the quotient map.”
 
@@ -1230,11 +1230,11 @@
 
 *True by definition. Confidence: medium.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A direct sum gives each vector a unique decomposition into summand components, so a functional on it is the sum of its values on the components.
+**Definition.** A direct sum of subspaces, called summands, is a space where each vector is uniquely a sum of one component from each summand.
 
 **Problem.** The dual of a finite direct sum is canonically isomorphic to the direct sum of the dual spaces of its summands. The isomorphism takes a functional to its restrictions to the summands.
 
-**How the definition helps.** So a functional is fixed by its restrictions to the summands. Conversely, adding the values of one functional per summand defines a linear functional, because components add and scale separately (our own).
+**How the definition helps.** A functional adds its values on the components of a vector, so it is fixed by its restrictions to the summands. Conversely, adding the values of one functional per summand defines a linear functional, because components add and scale separately (our own).
 
 **nLab:** [internal direct sum](https://ncatlab.org/nlab/show/internal+direct+sum). It says: “there is a unique I-tuple (nᵢ ∈ Nᵢ)”
 
@@ -1250,7 +1250,7 @@
 
 **Definition.** The dual map of T sends a functional f on the target, a linear map to the scalars, to the composite f ∘ T.
 
-**Problem.** For a linear map T between finite-dimensional spaces, the kernel of its dual map is the annihilator of its image.
+**Problem.** For a linear map T between finite-dimensional spaces, the kernel of its dual map is the annihilator of its image. The annihilator of a subspace is the set of functionals that vanish on it.
 
 **How the definition helps.** The composite f ∘ T is zero exactly when f vanishes at every output of T, that is, on the image of T. The transpose matrix gives the same result in coordinates (our own).
 
@@ -1266,7 +1266,7 @@
 
 *True by definition.* MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** Define the rank of a linear map as the dimension of its domain modulo its kernel, where inputs that differ by a kernel vector form one class.
+**Definition.** Define the rank of a linear map as the dimension of the quotient of its domain by its kernel. In this quotient, inputs that differ by a kernel vector form one class.
 
 **Problem.** For a linear map from a finite-dimensional space, its rank plus its nullity, the dimension of its kernel, equals the dimension of its domain.
 
@@ -1284,11 +1284,11 @@
 
 *True by definition.* MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The dual map of T sends a functional f on the target to f ∘ T. A functional on the domain that vanishes on the kernel of T is the same as a functional on the image of T.
+**Definition.** The dual map of a linear map T sends a functional f on the target of T to the functional f ∘ T on the domain.
 
-**Problem.** For a linear map T between finite-dimensional spaces, the image of its dual map is the annihilator of its kernel.
+**Problem.** For a linear map T between finite-dimensional spaces, the image of its dual map is the annihilator of its kernel. The annihilator of a subspace is the set of functionals that vanish on it.
 
-**How the definition helps.** Every f ∘ T vanishes on the kernel. Conversely, read a functional that vanishes on the kernel as a functional on the image of T, and extend it to the target by zero on added basis vectors (our own).
+**How the definition helps.** Every f ∘ T vanishes on the kernel of T. Conversely, a functional g that vanishes on the kernel takes one value on all inputs with the same output (our own). So g = h ∘ T for a functional h on the image of T. Extend h to the target by zero on added basis vectors (our own).
 
 **Paper or page:** [Image of Transpose of Linear Transformation is Annihilator of Kernel](https://proofwiki.org/wiki/Image_of_Transpose_of_Linear_Transformation_is_Annihilator_of_Kernel). It says: “The image of uᵀ is the annihilator of ker u.”
 
@@ -1302,9 +1302,9 @@
 
 *True by definition.* MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A quotient of V by a subspace M is a linear map Q from V that sends M to zero and through which every such map passes. Each linear T from V with T(M) = 0 equals L ∘ Q for exactly one linear L.
+**Definition.** A quotient of V by a subspace M is a linear map Q from V with Q(M) = 0 that has the quotient property. The quotient property says that each linear T from V with T(M) = 0 equals L ∘ Q for exactly one linear L.
 
-**Problem.** The space V/M of classes of vectors differing by elements of M satisfies this quotient property.
+**Problem.** Let V/M be the space of classes v + M of vectors differing by elements of M. The map that sends v to its class v + M is a quotient of V by M.
 
 **How the definition helps.** T is constant on each class v + M, so sending the class of v to T(v) is well defined (our own). The rule is linear because classes inherit the operations from V, and unique because every class has a representative (our own).
 
@@ -1320,7 +1320,7 @@
 
 *True by definition.* MSC 15A09 (Theory of matrix inversion and generalized inverses), 15A10. arXiv math.NA, math.RA. Level 2: later undergraduate.
 
-**Definition.** For a real or complex matrix A and target b, find A⁺b in two steps: project b orthogonally onto the range of A, then take the unique preimage of that projection that is perpendicular to the kernel of A.
+**Definition.** The pseudoinverse A⁺ of a real or complex matrix A acts on a vector b in two steps. First it projects b orthogonally onto the range of A. Then it takes the unique preimage of that projection that is perpendicular to the kernel of A.
 
 **Problem.** For every vector b, the vector A⁺b minimizes ‖Ax − b‖. Among all minimizers, it is the unique one of least length.
 
@@ -1365,7 +1365,7 @@
 
 **Wikipedia:** [Condition number](https://en.wikipedia.org/wiki/Condition_number). It says: “The condition number is defined more precisely to be the maximum ratio of the relative error in x to the relative error in b.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Alternating rows give the factors of the Vandermonde determinant
 
@@ -1373,15 +1373,15 @@
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The Vandermonde determinant has ith row 1, xᵢ, xᵢ², …, xᵢⁿ⁻¹, so it is a polynomial in the xᵢ that vanishes whenever two inputs are equal.
+**Definition.** The Vandermonde determinant of x₁, …, xₙ is the determinant of the n × n matrix whose ith row is 1, xᵢ, xᵢ², …, xᵢⁿ⁻¹.
 
 **Problem.** The Vandermonde determinant is the product of xⱼ − xᵢ over all pairs i &lt; j.
 
-**How the definition helps.** Equal inputs give equal rows, so each xⱼ − xᵢ divides the polynomial, and these factors already have its total degree n(n − 1)/2 (our own). The diagonal term x₂x₃²⋯xₙⁿ⁻¹ has coefficient one on both sides, which fixes the constant (our own).
+**How the definition helps.** The determinant is a polynomial in the xᵢ, and setting xᵢ = xⱼ makes two rows equal, so each xⱼ − xᵢ divides it (our own). The product of these factors already has its total degree n(n − 1)/2 (our own). The diagonal term x₂x₃²⋯xₙⁿ⁻¹ has coefficient one on both sides, which fixes the constant (our own).
 
 **nLab:** [Vandermonde determinant](https://ncatlab.org/nlab/show/Vandermonde+determinant). It says: “since each of those values makes two rows equal (hence with zero determinant).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining characteristic coefficients as exterior-power traces makes them principal minor sums
 
@@ -1389,9 +1389,9 @@
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** For an endomorphism A of an n-dimensional space, its kth characteristic coefficient is the trace of ∧ᵏA, the map that applies A to every factor of a wedge of k vectors.
+**Definition.** For an endomorphism A of an n-dimensional space, ∧ᵏA is the map that applies A to every factor of a wedge of k vectors. The kth characteristic coefficient of A is the trace of ∧ᵏA.
 
-**Problem.** Let A be an n × n matrix. The coefficient of tⁿ⁻ᵏ in det(tI − A) is (−1)ᵏ times the sum of all k × k principal minors of A. A principal minor uses the same index set for its rows and its columns.
+**Problem.** For an n × n matrix A, the coefficient of tⁿ⁻ᵏ in det(tI − A) is (−1)ᵏ times the kth characteristic coefficient. The kth characteristic coefficient is the sum of the k × k principal minors, which use the same index set for rows and columns.
 
 **How the definition helps.** In the wedge basis, each diagonal entry of ∧ᵏA is the principal minor on the same index set, so the trace is their sum. Expanding the top wedge of tI − A and choosing k slots for −A gives (−1)ᵏ tr(∧ᵏA) as the coefficient of tⁿ⁻ᵏ (our own).
 
@@ -1399,7 +1399,7 @@
 
 **Wikipedia:** [Characteristic polynomial](https://en.wikipedia.org/wiki/Characteristic_polynomial). It says: “This trace may be computed as the sum of all principal minors of A of size k.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining compound matrices by exterior powers makes Cauchy–Binet a composition rule
 
@@ -1407,9 +1407,9 @@
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The rth compound matrix of A is the matrix of ∧ʳA, which applies A to each factor of a wedge of r vectors, in the increasing-index wedge bases. Its entries are the r × r minors of A.
+**Definition.** The map ∧ʳA applies A to each factor of a wedge of r vectors. The rth compound matrix of A is the matrix of ∧ʳA in the bases of wedges of basis vectors with increasing indices. Its entries are the r × r minors of A.
 
-**Problem.** Let A and B be matrices that can be multiplied. Each r × r minor of AB is a sum over the r-element index sets K. Each term is the minor of A with columns K times the minor of B with rows K.
+**Problem.** For matrices A and B that can be multiplied, each r × r minor of AB is a sum over the r-element index sets K. Each term is the minor of A with columns K times the minor of B with rows K.
 
 **How the definition helps.** Applying B and then A to each factor gives ∧ʳ(AB) = (∧ʳA)(∧ʳB). Reading off one entry of this matrix product gives the stated sum of products of minors (argument our own).
 
@@ -1417,7 +1417,7 @@
 
 **Paper or page:** [Cauchy-Binet Formula](https://proofwiki.org/wiki/Cauchy-Binet_Formula). It says: “Let A be an m × n matrix. Let B be an n × m matrix.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining determinants on the top exterior power makes block triangular determinants multiply
 
@@ -1425,15 +1425,15 @@
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The determinant of a linear map on an n-dimensional space V is the scalar by which it multiplies the top exterior power, the line spanned by the wedge of any basis.
+**Definition.** The top exterior power of an n-dimensional space V is the line spanned by the wedge of any basis. The determinant of a linear map on V is the scalar by which the map multiplies this line.
 
-**Problem.** Let a linear map A on V preserve a subspace W. Then det A is the determinant on W times the determinant of the induced map on V/W. In matrix terms, a block triangular matrix has determinant equal to the product of the determinants of its diagonal blocks.
+**Problem.** If a linear map A on V preserves a subspace W, then det A is its determinant on W times its determinant on V/W. In matrix terms, the determinant of a block triangular matrix is the product of the determinants of its diagonal blocks.
 
-**How the definition helps.** Take a basis of W followed by lifts of a basis of V/W. Applying A multiplies the wedge of the W-part by the determinant on W, and the W-components of the images of the lifts then vanish against that full wedge. What remains is the wedge of the quotient images, scaled by the determinant on V/W (our own).
+**How the definition helps.** Take a basis of W followed by lifts of a basis of V/W. Applying A multiplies the wedge of the W-part by the determinant on W. The W-components of the images of the lifts then vanish against that full wedge of W. What remains is the wedge of the quotient images, scaled by the determinant on V/W (our own).
 
 **nLab:** [determinant line](https://ncatlab.org/nlab/show/determinant+line). It says: “its determinant line is the 1-dimensional vector space”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the adjugate through the wedge pairing makes adj(AB) equal adj(B) adj(A)
 
@@ -1441,7 +1441,7 @@
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** Let V be free of finite rank n ≥ 1 over a commutative ring with identity. For an endomorphism T, its adjugate sends v to the unique w satisfying w ∧ u = v ∧ (∧ⁿ⁻¹T)(u) for every u ∈ ∧ⁿ⁻¹V.
+**Definition.** Let T be an endomorphism of a free module V of rank n ≥ 1 over a commutative ring with identity. The map ∧ⁿ⁻¹T applies T to each factor of a wedge of n − 1 vectors. The adjugate of T sends v to the unique w with w ∧ u = v ∧ (∧ⁿ⁻¹T)(u) for every u in ∧ⁿ⁻¹V.
 
 **Problem.** For n × n matrices A and B over a commutative ring, with n ≥ 1, adj(AB) = adj(B) adj(A).
 
@@ -1449,7 +1449,7 @@
 
 **Wikipedia:** [Adjugate matrix](https://en.wikipedia.org/wiki/Adjugate_matrix). It says: “The adjugate can be viewed in abstract terms using exterior algebras.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining trace as the derivative of det at I gives Jacobi's formula
 
@@ -1457,7 +1457,7 @@
 
 *True by definition. Confidence: medium.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** Define the trace of a square matrix X as the derivative of det(I + tX) at t = 0, the first-order change of the determinant at the identity.
+**Definition.** Define the trace of a square matrix X as the derivative of det(I + tX) at t = 0. This is the first-order change of the determinant at the identity.
 
 **Problem.** For a differentiable path A(t) of invertible real matrices, (det A)′ = det A · tr(A⁻¹A′).
 
@@ -1465,7 +1465,7 @@
 
 **Wikipedia:** [Jacobi's formula](https://en.wikipedia.org/wiki/Jacobi%27s_formula). It says: “the differential of det, evaluated at the identity matrix, is equal to the trace.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The exponential series gives the determinant from the trace
 
@@ -1473,15 +1473,15 @@
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A16. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The matrix exponential is the power series exp(A) = ∑ Aᵏ/k! over k ≥ 0, so on a triangular matrix it exponentiates each diagonal entry.
+**Definition.** The matrix exponential of a square matrix A is the power series exp(A) = ∑ Aᵏ/k! over k ≥ 0.
 
 **Problem.** For a real or complex square matrix A, det(exp(A)) = exp(tr(A)), where tr(A) is the sum of the diagonal entries.
 
-**How the definition helps.** Triangularize A over ℂ; then exp(A) is triangular with diagonal entries exp(λᵢ), so its determinant is ∏ exp(λᵢ) = exp(∑λᵢ) = exp(tr A) (our own). The series respects the change of basis, since exp(PAP⁻¹) = P exp(A) P⁻¹ (our own).
+**How the definition helps.** Powers of a triangular matrix are triangular, with the powers of its diagonal entries on the diagonal, so the series exponentiates each diagonal entry (our own). Triangularize A over ℂ, with diagonal entries λᵢ; then det(exp(A)) = ∏ exp(λᵢ) = exp(∑λᵢ) = exp(tr A) (our own). The series respects the change of basis, since exp(PAP⁻¹) = P exp(A) P⁻¹ (our own).
 
 **nLab:** [relation between determinant and trace](https://ncatlab.org/nlab/show/relation+between+determinant+and+trace). It says: “the determinant of its exponential equals the exponential of its trace”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unit determinants detect invertibility even over rings
 
@@ -1489,7 +1489,7 @@
 
 *Rules out counterexamples.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A unit of a ring is an element with a multiplicative inverse; over a field this means nonzero, but in ℤ only 1 and −1 are units.
+**Definition.** A unit of a ring is an element with a multiplicative inverse. Over a field this means nonzero, but in ℤ only 1 and −1 are units.
 
 **Problem.** A square matrix over a commutative ring with identity is invertible exactly when its determinant is a unit.
 
@@ -1497,7 +1497,7 @@
 
 **nLab:** [characteristic polynomial](https://ncatlab.org/nlab/show/characteristic+polynomial). It says: “Then there exists an n × n matrix Ã with entries in R, called the adjugate of A, such that AÃ = ÃA = det(A) · Iₙ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Companion maps defined as multiplication by x have minimal polynomial p
 
@@ -1505,7 +1505,7 @@
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors), 15A21. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** For a monic polynomial p of degree n ≥ 1 over a field F, the companion map C is multiplication by x on F\[x\]/(p), the polynomials modulo p. The companion matrix of p is the matrix of C in the basis 1, x, …, xⁿ⁻¹.
+**Definition.** Let p be a monic polynomial of degree n ≥ 1 over a field F. The companion map C is multiplication by x on F\[x\]/(p), the polynomials modulo p. The companion matrix of p is the matrix of C in the basis 1, x, …, xⁿ⁻¹.
 
 **Problem.** The minimal polynomial of the companion matrix of p is p itself.
 
@@ -1513,7 +1513,7 @@
 
 **Wikipedia:** [Companion matrix](https://en.wikipedia.org/wiki/Companion_matrix). It says: “the minimal polynomial of C(p) are equal to p(x).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defined by power growth, spectral radius is submultiplicative for commuting matrices
 
@@ -1529,7 +1529,7 @@
 
 **Paper or page:** [Gelfand's Spectral Radius Formula/Bounded Linear Operator](https://proofwiki.org/wiki/Gelfand's_Spectral_Radius_Formula/Bounded_Linear_Operator). It says: “\|σ(T)\| = lim<sub>n → ∞</sub> (‖Tⁿ‖<sub>B(X)</sub>)<sup>1/n</sup>”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining singular values as distances to lower-rank matrices makes them Lipschitz
 
@@ -1591,7 +1591,7 @@
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The algebraic multiplicity of an eigenvalue λ of a complex square matrix A is the dimension of its generalized eigenspace, the vectors killed by some positive power of A − λI.
+**Definition.** Let λ be an eigenvalue of a complex square matrix A. Its generalized eigenspace is the set of vectors killed by some positive power of A − λI. The algebraic multiplicity of λ is the dimension of this generalized eigenspace.
 
 **Problem.** The geometric multiplicity of an eigenvalue, the dimension of its ordinary eigenspace, cannot exceed its algebraic multiplicity.
 
@@ -1609,7 +1609,7 @@
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors), 15A15. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** Fix a square matrix A over a commutative ring with identity. Let a matrix polynomial ∑ CⱼXʲ act on a matrix M by M ↦ ∑ CⱼMAʲ, so coefficients act on the left and X acts as A on the right.
+**Definition.** Fix a square matrix A over a commutative ring with identity. A matrix polynomial ∑ CⱼXʲ, with matrix coefficients Cⱼ, acts on a matrix M by sending M to ∑ CⱼMAʲ. So the coefficients act on the left and X acts as A on the right.
 
 **Problem.** Every square matrix over a commutative ring with identity satisfies its characteristic polynomial.
 
@@ -1635,7 +1635,7 @@
 
 **Wikipedia:** [Minimal polynomial (linear algebra)](https://en.wikipedia.org/wiki/Minimal_polynomial_%28linear_algebra%29). It says: “any ideal is generated by a single polynomial, which is unique up to a unit in F\[t\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nonnegative eigenvalues select one matrix square root
 
@@ -1661,7 +1661,7 @@
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The singular value decomposition writes a real or complex matrix, in suitable orthonormal bases, as a rectangular diagonal matrix whose nonnegative diagonal entries are its singular values.
+**Definition.** The singular value decomposition writes a real or complex matrix, in suitable orthonormal bases, as a rectangular diagonal matrix with nonnegative entries. These diagonal entries are the singular values of the matrix.
 
 **Problem.** The rank of A is the number of positive singular values, with repeats counted.
 
@@ -1679,15 +1679,15 @@
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A complex square matrix A is normal if it commutes with its conjugate transpose Aᴴ. By the spectral theorem, this means it has an orthonormal eigenbasis (our own). Its singular values are the nonnegative square roots of the eigenvalues of AᴴA.
+**Definition.** A complex square matrix A is normal if it commutes with its conjugate transpose Aᴴ. The singular values of A are the nonnegative square roots of the eigenvalues of AᴴA.
 
 **Problem.** For a normal complex matrix, the singular values are the absolute values of its eigenvalues, counting repeats.
 
-**How the definition helps.** In an orthonormal eigenbasis with eigenvalues λᵢ, AᴴA is diagonal with entries \|λᵢ\|², so its singular values are the \|λᵢ\| (our own).
+**How the definition helps.** By the spectral theorem, a normal matrix has an orthonormal eigenbasis (our own). In that basis A is diagonal with its eigenvalues λᵢ, so AᴴA is diagonal with entries \|λᵢ\|², and the singular values are the \|λᵢ\| (our own).
 
 **Wikipedia:** [Singular value](https://en.wikipedia.org/wiki/Singular_value). It says: “its singular values are the absolute values of its eigenvalues”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Singular values show the largest stretch
 
@@ -1697,7 +1697,7 @@
 
 **Definition.** The singular value decomposition puts a matrix, in orthonormal bases, into diagonal form with nonnegative entries, its singular values. So the matrix stretches each new coordinate axis by one singular value (our own).
 
-**Problem.** For a matrix with at least one row and one column, the largest singular value equals its operator norm, the largest length of Ax over unit vectors x.
+**Problem.** For a matrix A with at least one row and one column, the largest singular value equals the operator norm. The operator norm is the largest length of Ax over unit vectors x.
 
 **How the definition helps.** Changes of orthonormal basis preserve length, so the matrix and its diagonal form have the same largest stretch (our own). A diagonal matrix stretches no unit vector by more than its largest entry, and it attains that along that entry's axis (our own).
 
@@ -1713,15 +1713,15 @@
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** For a finite set S of distinct eigenvalues of T and λ in S, the λ-projector is the product of (T − μI)/(λ − μ) over all μ in S other than λ. It fixes every λ-eigenvector and sends every eigenvector for the other eigenvalues in S to zero (our own).
+**Definition.** Let S be a finite set of eigenvalues of a linear map T, and let λ be in S. The λ-projector is the product of the maps (T − μI)/(λ − μ) over all μ in S other than λ.
 
 **Problem.** Nonzero eigenvectors for distinct eigenvalues of a linear map are linearly independent.
 
-**How the definition helps.** Apply the λ-projector to a linear relation among the eigenvectors: only the λ-term survives, so its coefficient is zero (our own). Each factor (T − μI)/(λ − μ) kills μ-eigenvectors and fixes λ-eigenvectors, which gives the two properties (our own).
+**How the definition helps.** Each factor (T − μI)/(λ − μ) kills μ-eigenvectors and fixes λ-eigenvectors (our own). So the λ-projector fixes every λ-eigenvector and kills every eigenvector for the other eigenvalues in S (our own). Let S hold the eigenvalues in a linear relation among the eigenvectors, and apply the λ-projector. Only the λ-term survives, so its coefficient is zero (our own).
 
 **Paper or page:** [Eigenvectors Corresponding to Distinct Eigenvalues of Linear Operator are Linearly Independent](https://proofwiki.org/wiki/Eigenvectors_Corresponding_to_Distinct_Eigenvalues_of_Linear_Operator_are_Linearly_Independent). It says: “Then {x₁, …, xₙ} is a linearly independent set.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The adjoint swaps singular directions without changing singular values
 
@@ -1729,11 +1729,11 @@
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The singular values of a matrix A are the diagonal entries of D in a factorization A = UDV\*, where U and V are unitary and D is a rectangular diagonal matrix with nonnegative entries. Taking the adjoint gives A\* = VDᵀU\*, a factorization of the same kind.
+**Definition.** A singular value decomposition of a matrix A is A = UDV\*, with U and V unitary and D rectangular diagonal with nonnegative entries. The singular values of A are the diagonal entries of D. Here \* is the conjugate transpose, also called the adjoint.
 
 **Problem.** A matrix and its adjoint have the same singular values, counting repeats and using the smaller matrix dimension for the list length.
 
-**How the definition helps.** A\* = VDᵀU\* has the same form with the two unitary bases swapped (our own). The transpose Dᵀ has the same diagonal entries as D, so the singular values agree (our own).
+**How the definition helps.** Taking the adjoint of A = UDV\* gives A\* = VDᵀU\*, a singular value decomposition with the two unitary matrices swapped (our own). The transpose Dᵀ has the same diagonal entries as D, so the singular values agree (our own).
 
 **nLab:** [adjoint operator](https://ncatlab.org/nlab/show/adjoint+operator). It says: “given by passage to the complex conjugate transpose matrix”
 
@@ -1747,7 +1747,7 @@
 
 *True by definition.* MSC 15A20 (Diagonalization, Jordan forms), 15A18. arXiv math.RA, math.AC. Level 2: later undergraduate.
 
-**Definition.** Factor the minimal polynomial of A into coprime powers (t − λᵢ)<sup>mᵢ</sup> with distinct λᵢ. The ith projector is Pᵢ = eᵢ(A), where eᵢ is a polynomial that is 1 modulo the ith power and 0 modulo every other power, as the Chinese remainder theorem provides.
+**Definition.** Factor the minimal polynomial of A into coprime powers (t − λᵢ)<sup>mᵢ</sup> with distinct λᵢ. The Chinese remainder theorem gives a polynomial eᵢ that is 1 modulo the ith power and 0 modulo every other power. The ith projector is Pᵢ = eᵢ(A).
 
 **Problem.** The projectors sum to the identity, each satisfies Pᵢ² = Pᵢ, and PᵢPⱼ = 0 when i ≠ j. The range of Pᵢ is the generalized eigenspace for λᵢ, the kernel of (A − λᵢI) to the power mᵢ.
 
@@ -1755,7 +1755,7 @@
 
 **Paper or page:** [Interplay between the Chinese Remainder Theorem and the Lagrange Interpolation Formula](https://arxiv.org/abs/2408.07360). It says: “Let R be a commutative, unital ring. Suppose that A₁, …, Aₙ are pairwise coprime ideals in R”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Potentially diagonalizable parts give the Jordan–Chevalley decomposition over perfect fields
 
@@ -1763,15 +1763,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 15A20 (Diagonalization, Jordan forms). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A Jordan–Chevalley decomposition writes x = s + n, where s and n commute, n is nilpotent, and s is potentially diagonalizable, meaning diagonalizable after some field extension.
+**Definition.** A linear map is potentially diagonalizable if it is diagonalizable after some field extension. A Jordan–Chevalley decomposition of x is x = s + n, where s and n commute, n is nilpotent and s is potentially diagonalizable. A polynomial is separable if it has no repeated root in any field extension.
 
-**Problem.** A finite-dimensional linear map x has a Jordan–Chevalley decomposition exactly when its minimal polynomial is a product of separable polynomials, and then it is unique with s and n polynomials in x. Over a perfect field, such as ℚ or a finite field, every x has one.
+**Problem.** A linear map x on a finite-dimensional space has a Jordan–Chevalley decomposition exactly when its minimal polynomial is a product of separable polynomials. Such a decomposition is unique, with s and n polynomials in x, and always exists over a perfect field such as ℚ.
 
 **How the definition helps.** Asking for diagonalizability only after extension lets the eigenvalues of s lie outside the field, while s and n still act over the original field. A real quarter-turn is such an s: it has no real eigenvector but is diagonalizable over ℂ (our own). The Jordan–Chevalley theorem gives the criterion and uniqueness, building s as a polynomial in x by using separability.
 
 **Wikipedia:** [Jordan–Chevalley decomposition](https://en.wikipedia.org/wiki/Jordan%E2%80%93Chevalley_decomposition). It says: “Then x admits a Jordan-Chevalley decomposition if and only if the minimal polynomial of x is a product of separable polynomials.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A common invariant flag triangularizes commuting matrices together
 
@@ -1779,7 +1779,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 15A21 (Canonical forms, reductions, classification), 15A18. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A common full invariant flag is a nested chain of subspaces, one of each dimension, that every matrix in the family maps into itself. A basis whose first k vectors span the k-dimensional subspace makes every matrix upper triangular (our own).
+**Definition.** A common full invariant flag is a nested chain of subspaces, one of each dimension, that every matrix in the family maps into itself. A basis is built along the flag if, for every k, its first k vectors span the k-dimensional subspace.
 
 **Problem.** Pairwise commuting complex square matrices of the same size have a common full invariant flag. A basis built along this flag makes every matrix upper triangular.
 
@@ -1797,7 +1797,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 15A21 (Canonical forms, reductions, classification). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A full invariant flag of a map is a nested chain of subspaces, one of each dimension, that the map sends into themselves. A basis whose first k vectors span the k-dimensional subspace is exactly a basis that makes the matrix upper triangular (our own).
+**Definition.** A full invariant flag of a map is a nested chain of subspaces, one of each dimension, that the map sends into themselves. A basis is built along the flag if, for every k, its first k vectors span the k-dimensional subspace.
 
 **Problem.** A square matrix has a full invariant flag over its field exactly when its characteristic polynomial splits into linear factors there. In a basis built along this flag, the matrix is upper triangular.
 
@@ -1823,7 +1823,7 @@
 
 **Wikipedia:** [Jordan normal form](https://en.wikipedia.org/wiki/Jordan_normal_form). It says: “the Jordan normal form is concerned with representing M in terms of blocks associated to the elementary divisors.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Distinct irreducible factors make semisimplicity pass to restrictions and quotients
 
@@ -1831,7 +1831,7 @@
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** An operator on a finite-dimensional space is semisimple if its minimal polynomial, the monic polynomial of least degree that kills it, has no repeated irreducible factor.
+**Definition.** The minimal polynomial of an operator on a finite-dimensional space is the monic polynomial of least degree that kills it. The operator is semisimple if its minimal polynomial has no repeated irreducible factor.
 
 **Problem.** A semisimple operator remains semisimple on each invariant subspace and on the quotient by that subspace.
 
@@ -1849,7 +1849,7 @@
 
 *Rules out counterexamples.* MSC 15A21 (Canonical forms, reductions, classification), 13C05. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The invariant factors of a matrix A over F are the monic nonconstant polynomials f₁, …, fₖ, each dividing the next, for which the space, with X acting as A, splits as the direct sum of the cyclic modules F\[X\]/(fᵢ).
+**Definition.** Let a square matrix A over a field F act on Fⁿ, and let the variable X of F\[X\] act as A. The invariant factors of A are monic nonconstant polynomials f₁, …, fₖ, each dividing the next. They are the ones for which Fⁿ splits as a direct sum of cyclic modules F\[X\]/(fᵢ).
 
 **Problem.** Two square matrices over a field are similar if and only if they have the same invariant factors. Equivalently, they have the same rational canonical form, the block matrix of companion matrices of the invariant factors.
 
@@ -1857,7 +1857,7 @@
 
 **Wikipedia:** [Frobenius normal form](https://en.wikipedia.org/wiki/Frobenius_normal_form). It says: “in the list of associated minimal polynomials each one must divide the next (and the constant polynomial 1 is forbidden to exclude trivial cyclic subspaces).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Invariant factors detect a cyclic vector
 
@@ -1865,15 +1865,15 @@
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The invariant factors of T are the nonconstant monic polynomials f₁, …, fₖ, each dividing the next, for which the space splits into cyclic pieces F\[x\]/(fᵢ), with x acting as T. The last factor is the minimal polynomial, and their product is the characteristic polynomial.
+**Definition.** Let T be a linear operator on a finite-dimensional space over a field F, and let x act as T. The invariant factors of T are nonconstant monic polynomials f₁, …, fₖ, each dividing the next. They are the ones for which the space splits into cyclic pieces F\[x\]/(fᵢ).
 
 **Problem.** A linear operator on a nonzero finite-dimensional space has a cyclic vector exactly when its minimal and characteristic polynomials agree. A cyclic vector and its iterates under the operator span the space.
 
-**How the definition helps.** Each factor has positive degree, so the last factor equals the product exactly when there is only one factor. A single piece F\[x\]/(f) has the class of 1 as a cyclic vector, and a cyclic vector makes the space one such piece (our own).
+**How the definition helps.** The last invariant factor is the minimal polynomial, and the product of all of them is the characteristic polynomial. Each factor has positive degree, so the last factor equals the product exactly when there is only one factor. A single piece F\[x\]/(f) has the class of 1 as a cyclic vector, and a cyclic vector makes the space one such piece (our own).
 
 **Wikipedia:** [Frobenius normal form](https://en.wikipedia.org/wiki/Frobenius_normal_form). It says: “When the minimal polynomial is identical to the characteristic polynomial (the case k = 1), the Frobenius normal form is the companion matrix of the characteristic polynomial.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Invariant factors give both matrix polynomials without determinant expansion
 
@@ -1881,11 +1881,11 @@
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification), 15A15. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** Split the space into nonzero invariant pieces, each spanned by the iterates of one vector, with minimal polynomials f₁, …, fₖ each dividing the next. These fᵢ are the invariant factors. On each piece, the characteristic and minimal polynomials both equal fᵢ (our own).
+**Definition.** For a square matrix, split the space into nonzero invariant pieces, each spanned by the iterates of one vector under the matrix. Choose the pieces so that their minimal polynomials f₁, …, fₖ each divide the next. These fᵢ are the invariant factors of the matrix.
 
 **Problem.** For a nonempty matrix, the characteristic polynomial is the product of the invariant factors. The minimal polynomial is the last invariant factor.
 
-**How the definition helps.** The characteristic polynomial of a block diagonal matrix is the product of the block polynomials (our own). A polynomial kills the matrix exactly when every fᵢ divides it, and fₖ is a multiple of all the others, so fₖ is the minimal polynomial (our own). The cyclic decomposition theorem supplies such pieces and makes the factors unique (our own).
+**How the definition helps.** On each piece, the characteristic and minimal polynomials both equal fᵢ (our own). The characteristic polynomial of a block diagonal matrix is the product of the block polynomials, which gives the product formula (our own). A polynomial kills the matrix exactly when every fᵢ divides it, and every fᵢ divides fₖ, so fₖ is the minimal polynomial (our own). The cyclic decomposition theorem supplies such pieces and makes the factors unique (our own).
 
 **Wikipedia:** [Frobenius normal form](https://en.wikipedia.org/wiki/Frobenius_normal_form). It says: “the product of the invariant factors gives the characteristic polynomial.”
 
@@ -1899,15 +1899,15 @@
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification), 15A18. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A Jordan chain for λ of length ℓ is a list of ℓ nonzero vectors that A − λI moves one step back, sending the first vector to zero. In a Jordan basis each chain spans one block, and on that block the kernel of (A − λI)ʲ is spanned by its first min(j, ℓ) vectors (our own).
+**Definition.** A Jordan chain of length ℓ for an eigenvalue λ of A is a list of ℓ nonzero vectors. The matrix A − λI sends each vector of the list to the one before it, and sends the first vector to zero. In a Jordan basis each chain spans one block.
 
 **Problem.** When the characteristic polynomial splits, the increase in kernel dimension from power j − 1 to j counts the λ-blocks of size at least j. These counts for all eigenvalues and all positive j determine the Jordan form up to block order.
 
-**How the definition helps.** So each λ-chain of length at least j adds exactly one dimension when the power rises from j − 1 to j (our own). Blocks for other eigenvalues add nothing, because A − λI is invertible on them (our own). Subtracting consecutive counts gives the number of blocks of each exact size, and the Jordan basis theorem supplies the chains (our own).
+**How the definition helps.** On the block of a chain of length ℓ, the kernel of (A − λI)ʲ is spanned by the first min(j, ℓ) chain vectors (our own). So each λ-chain of length at least j adds exactly one dimension when the power rises from j − 1 to j (our own). Blocks for other eigenvalues add nothing, because A − λI is invertible on them (our own). Subtracting consecutive counts gives the number of blocks of each exact size, and the Jordan basis theorem supplies the chains (our own).
 
 **Wikipedia:** [Jordan normal form](https://en.wikipedia.org/wiki/Jordan_normal_form). It says: “The number of Jordan blocks corresponding to λᵢ of size at least j is dim ker(A − λᵢI)ʲ − dim ker(A − λᵢI)ʲ⁻¹.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nilpotent powers make each Jordan block exponential a finite sum
 
@@ -1915,7 +1915,7 @@
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification), 15A16. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** Write a Jordan block of size m as λI + N, where the shift N sends each basis vector to its predecessor and the first to zero, so Nᵐ = 0 (our own). The matrix exponential is the series exp(A) = ∑ Aᵏ/k! over k ≥ 0.
+**Definition.** A Jordan block of size m at λ is λI + N. Here the shift N sends each basis vector to its predecessor and the first to zero, so Nᵐ = 0 (our own). The matrix exponential is the series exp(A) = ∑ Aᵏ/k! over k ≥ 0.
 
 **Problem.** The exponential of a Jordan block of size m at λ is exp(λ) times the first m terms of the exponential series for N.
 
@@ -1923,7 +1923,7 @@
 
 **Wikipedia:** [Matrix exponential](https://en.wikipedia.org/wiki/Matrix_exponential). It says: “the series terminates after a finite number of terms”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Polynomial scalar action gives rational canonical form
 
@@ -1931,7 +1931,7 @@
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** Make the space an F\[x\]-module by letting x act as the operator T. The companion matrix of a monic polynomial f of degree d is the matrix of multiplication by x on F\[x\]/(f) in the basis 1, x, …, xᵈ⁻¹.
+**Definition.** Make the space an F\[x\]-module by letting x act as the operator T. For a monic polynomial f of degree d, multiplication by x is a linear map on F\[x\]/(f). The companion matrix of f is the matrix of this map in the basis 1, x, …, xᵈ⁻¹.
 
 **Problem.** Every linear operator on a finite-dimensional space over a field has a rational canonical form over that field. Its blocks are companions of nonconstant monic polynomials, each dividing the next.
 
@@ -1939,7 +1939,7 @@
 
 **Wikipedia:** [Frobenius normal form](https://en.wikipedia.org/wiki/Frobenius_normal_form). It says: “Apply the structure theorem for finitely generated modules over a principal ideal domain to V, viewing it as an F\[X\]-module.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Preserved eigenspaces give commuting diagonalizable matrices a common basis
 
@@ -1947,11 +1947,11 @@
 
 *Rules out counterexamples.* MSC 15A21 (Canonical forms, reductions, classification), 15A18. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** Matrices commute in pairs when AB = BA for every two of them. Then each maps every eigenspace of another into itself, since Bv = μv gives B(Av) = μAv (our own). A common eigenbasis is one basis of eigenvectors for every matrix in the family.
+**Definition.** Matrices commute in pairs when AB = BA for every two of them. A common eigenbasis is one basis of eigenvectors for every matrix in the family.
 
 **Problem.** A finite family of diagonalizable matrices of the same size over one field has a common eigenbasis exactly when its matrices commute in pairs.
 
-**How the definition helps.** On an eigenspace of one matrix, each other matrix stays diagonalizable, because its minimal polynomial divides the original one (our own). So splitting eigenspaces matrix by matrix gives a common eigenbasis, and conversely diagonal matrices commute (our own). The diagonalizable projections (x,y) ↦ (x,0) and (x,y) ↦ (x + y,0) do not commute and share no eigenbasis (our own).
+**How the definition helps.** If AB = BA and Bv = μv, then B(Av) = μAv, so each matrix maps every eigenspace of another into itself (our own). On such an eigenspace, each other matrix stays diagonalizable, because its minimal polynomial there divides the original one (our own). So splitting eigenspaces matrix by matrix gives a common eigenbasis, and conversely diagonal matrices commute (our own). The diagonalizable projections (x,y) ↦ (x,0) and (x,y) ↦ (x + y,0) do not commute and share no eigenbasis (our own).
 
 **Wikipedia:** [Diagonalizable matrix](https://en.wikipedia.org/wiki/Diagonalizable_matrix). It says: “A set of diagonalizable matrices commutes if and only if the set is simultaneously diagonalizable.”
 
@@ -1965,15 +1965,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 15A21 (Canonical forms, reductions, classification). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A real Jordan block for a nonreal eigenvalue a + bi is its complex Jordan block with each entry replaced by its real 2 × 2 matrix of multiplication on ℂ, so a + bi becomes the matrix with rows (a, −b) and (b, a). It records the eigenvalue and its conjugate in one real block, and a real eigenvalue keeps its ordinary Jordan block.
+**Definition.** A real Jordan block replaces each entry z of a complex Jordan block for a nonreal eigenvalue by a real 2 × 2 matrix. This matrix is multiplication by z on ℂ, so a + bi becomes the matrix with rows (a, −b) and (b, a). For a real eigenvalue, the real Jordan block is the ordinary Jordan block.
 
 **Problem.** Every real square matrix has a real basis in which it is a direct sum of these real Jordan blocks.
 
-**How the definition helps.** A nonreal chain and its conjugate chain span a space with a real basis: the real parts and the negatives of the imaginary parts of the chain vectors (our own). In that basis the matrix acts exactly as the real block (our own). Complex Jordan form supplies the chains, which for a real matrix can be chosen in conjugate pairs (our own).
+**How the definition helps.** A nonreal chain and its conjugate chain span a space with a real basis (our own). The basis is the real parts and the negatives of the imaginary parts of the chain vectors (our own). In that basis the matrix acts exactly as the real block (our own). Complex Jordan form supplies the chains, which for a real matrix can be chosen in conjugate pairs (our own).
 
 **Wikipedia:** [Jordan normal form](https://en.wikipedia.org/wiki/Jordan_normal_form). It says: “For a real matrix the nonreal eigenvectors and generalized eigenvectors can always be chosen to form complex conjugate pairs.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Smith normal form separates the cyclic factors
 
@@ -1981,11 +1981,11 @@
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification), 20K25. arXiv math.GR. Level 2: later undergraduate.
 
-**Definition.** Write the group as generators modulo integer relations, recorded in a relation matrix. Invertible integer row and column operations bring this matrix to Smith normal form, with diagonal entries d₁, d₂, … ≥ 0, each dividing the next, so each relation now says that dᵢ times one new generator is zero.
+**Definition.** Present an abelian group by finitely many generators and integer relations among them. Its relation matrix has one row for each relation, listing the coefficients of the generators. A matrix is in Smith normal form if it is diagonal with entries d₁, d₂, … ≥ 0, each dividing the next.
 
 **Problem.** Every finitely generated abelian group is a finite direct sum of infinite cyclic groups and finite cyclic groups. The finite orders can be chosen so that each divides the next.
 
-**How the definition helps.** With diagonal relations, the group is the direct sum of the cyclic groups ℤ/dᵢ, with ℤ for dᵢ = 0 and for generators that no relation touches (our own explanation). Entries dᵢ = 1 give trivial summands, which drop out. The work lies in finding a finite presentation and applying the Smith theorem, which changes the two integer bases.
+**How the definition helps.** In Smith normal form, each relation says that dᵢ times one generator is zero, so the group is a direct sum of cyclic groups ℤ/dᵢ (our own explanation). A zero entry gives ℤ, as does a generator that no relation touches, and an entry dᵢ = 1 gives a trivial summand, which drops out. The Smith theorem brings any integer relation matrix to this form by invertible row and column operations, which only change the generators and the relations. The remaining work is to find a finite presentation of the group.
 
 **Paper or page:** [Theorem 7.1. (Smith normal form)](https://venhance.github.io/napkin/Napkin.pdf). It says: “Then we can select a pair of new bases for M and N such that T has only diagonal entries”
 
@@ -1999,15 +1999,15 @@
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** For an operator T on a finite-dimensional space, the kernels of Tⁿ grow and the images shrink until both stop changing at some power N (our own). The stable kernel ker(Tᴺ) is where T is nilpotent (our own), and the stable image im(Tᴺ) is mapped by T onto itself (our own).
+**Definition.** For an operator T on a finite-dimensional space, the kernels of Tⁿ grow and the images shrink until both stop changing at some power N (our own). The stable kernel is ker(Tᴺ) and the stable image is im(Tᴺ).
 
-**Problem.** Every finite-dimensional linear operator splits into a nilpotent restriction on its stable kernel and an invertible restriction on its stable image.
+**Problem.** For every linear operator T on a finite-dimensional space, the space is the direct sum of the stable kernel and the stable image. T is nilpotent on the stable kernel and invertible on the stable image.
 
-**How the definition helps.** T maps the stable image onto itself, so it is invertible there and the two spaces meet only at zero (our own). Rank plus nullity for Tᴺ makes their dimensions add up to the whole space (our own).
+**How the definition helps.** Tᴺ kills the stable kernel, so T is nilpotent there (our own). T maps the stable image onto itself, because im(Tᴺ⁺¹) = im(Tᴺ), so T is invertible there and the two spaces meet only at zero (our own). Rank plus nullity for Tᴺ makes their dimensions add up to the whole space (our own).
 
 **Wikipedia:** [Fitting lemma](https://en.wikipedia.org/wiki/Fitting_lemma). It says: “To prove Fitting's lemma, we take an endomorphism f of M and consider the following two chains of submodules:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The minimal polynomial as ideal generator divides every annihilating polynomial
 
@@ -2023,7 +2023,7 @@
 
 **Wikipedia:** [Minimal polynomial (linear algebra)](https://en.wikipedia.org/wiki/Minimal_polynomial_%28linear_algebra%29). It says: “The minimal polynomial is thus defined to be the monic polynomial that generates I<sub>T</sub>.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The rational canonical form makes similarity independent of the field
 
@@ -2031,15 +2031,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 15A21 (Canonical forms, reductions, classification), 13C05. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The rational canonical form of A over F is the block diagonal matrix of companion matrices of its invariant factors, monic polynomials each dividing the next. Its shape needs no factoring, so a matrix of this shape over F is also one over every larger field L.
+**Definition.** A matrix is in rational canonical form if it is block diagonal with companion matrices as blocks. The blocks belong to monic nonconstant polynomials, each dividing the next. The rational canonical form of A over a field F is the unique such matrix that is similar to A over F.
 
 **Problem.** Let F be a subfield of L, and let A and B have entries in F. If A and B are similar over L, then they are already similar over F.
 
-**How the definition helps.** The form of A over F is a matrix over L of the same shape, so uniqueness makes it the form over L as well. Matrices similar over L share that form, so A and B have the same form over F and are similar over F (our own).
+**How the definition helps.** This shape is defined without factoring polynomials, so the form of A over F is also in rational canonical form over L. Uniqueness makes it the form of A over L as well. Matrices similar over L share that form, so A and B have the same form over F and are similar over F (our own).
 
 **Wikipedia:** [Frobenius normal form](https://en.wikipedia.org/wiki/Frobenius_normal_form). It says: “The Frobenius normal form does not reflect any form of factorization of the characteristic polynomial, even if it does exist over the ground field F. This implies that it is invariant when F is replaced by a different field”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Preserving initial spans gives Schur’s unitary triangularization
 
@@ -2065,11 +2065,11 @@
 
 *Rules out counterexamples.* MSC 15A23 (Factorization of matrices). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** When the leading principal minors of a real symmetric matrix A are nonzero, elimination writes A = LDLᵀ. Here L is lower triangular with ones on its diagonal, and D is diagonal. The pivots, the entries of D, are ratios of consecutive leading minors, and xᵀAx = (Lᵀx)ᵀD(Lᵀx) (our own).
+**Definition.** An LDLᵀ factorization of a real symmetric matrix A is A = LDLᵀ, with D diagonal and L lower triangular with ones on its diagonal. The pivots of A are the diagonal entries of D.
 
 **Problem.** A real symmetric matrix is positive definite exactly when every leading principal minor is positive. These minors are the determinants of its upper left square blocks.
 
-**How the definition helps.** The sum of squares shows that A is positive definite exactly when every pivot is positive, which holds exactly when every leading minor is positive (our own). If A is positive definite, each leading block is positive definite, so its minor is nonzero and the factorization exists (our own). Weak inequalities fail: the diagonal matrix with entries 0 and −1 has leading minors 0 and 0 but is not positive definite (our own).
+**How the definition helps.** With y = Lᵀx, xᵀAx = yᵀDy is a sum of pivots times squares, so A is positive definite exactly when every pivot is positive (our own). Elimination gives the factorization when the leading minors are nonzero, and each pivot is a ratio of consecutive leading minors (our own). If A is positive definite, each leading block is positive definite, so its minor is nonzero (our own). Weak inequalities fail: the diagonal matrix with entries 0 and −1 has leading minors 0 and 0 but is not positive semidefinite (our own).
 
 **Wikipedia:** [Sylvester's criterion](https://en.wikipedia.org/wiki/Sylvester%27s_criterion). It says: “the leading principal minors are positive: det Mₖ &gt; 0”
 
@@ -2083,11 +2083,11 @@
 
 *True by definition.* MSC 15A42 (Inequalities involving eigenvalues and eigenvectors), 15A18. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The compression of a real symmetric matrix A to a subspace W sends x in W to the orthogonal projection of Ax onto W. It is the symmetric operator on W with the same quadratic form xᵀAx, so its min–max tests use only the subspaces that lie in W (our own).
+**Definition.** The compression of a real symmetric matrix A to a subspace W sends x in W to the orthogonal projection of Ax onto W. It is the symmetric operator on W with the same quadratic form xᵀAx as A (our own).
 
 **Problem.** List the eigenvalues of A and its compression in increasing order, counting repeats. If their sizes are n and m, compressed eigenvalue k lies between original eigenvalues k and k + n − m.
 
-**How the definition helps.** By the min–max theorem, each eigenvalue is an extreme value of the quadratic form over a family of subspaces, and the compression uses only those inside W (our own). A minimum over fewer k-dimensional subspaces is larger, so compressed eigenvalue k is at least eigenvalue k of A (our own). A maximum over fewer subspaces of dimension m − k + 1 is smaller, so it is at most eigenvalue k + n − m (our own).
+**How the definition helps.** By the min–max theorem, each eigenvalue is an extreme value of the quadratic form over a family of subspaces (our own). The compression has the same quadratic form, so its min–max tests use only the subspaces that lie in W (our own). A minimum over fewer k-dimensional subspaces is larger, so compressed eigenvalue k is at least eigenvalue k of A (our own). A maximum over fewer subspaces of dimension m − k + 1 is smaller, so it is at most eigenvalue k + n − m (our own).
 
 **Wikipedia:** [Min-max theorem](https://en.wikipedia.org/wiki/Min-max_theorem). It says: “When n − m = 1, we have αⱼ ≤ βⱼ ≤ αⱼ₊₁”
 
@@ -2101,7 +2101,7 @@
 
 *True by definition.* MSC 15A42 (Inequalities involving eigenvalues and eigenvectors), 15B57. arXiv math.RA, math.SP. Level 2: later undergraduate.
 
-**Definition.** For an n × n Hermitian matrix A, λₖ(A) is the maximum, over k-dimensional subspaces U, of the minimum of ⟨Ax,x⟩ over unit vectors x in U. By the Courant–Fischer theorem this is the kth largest eigenvalue.
+**Definition.** For a Hermitian matrix A and a subspace U, let m(U) be the minimum of ⟨Ax,x⟩ over unit vectors x in U. The kth variational eigenvalue λₖ(A) is the maximum of m(U) over all k-dimensional subspaces U. By the Courant–Fischer theorem, λₖ(A) is the kth largest eigenvalue of A.
 
 **Problem.** Let A and B be Hermitian matrices of the same size, with B − A positive semidefinite. Then λₖ(B) ≥ λₖ(A) for every k.
 
@@ -2109,7 +2109,7 @@
 
 **Wikipedia:** [Min-max theorem](https://en.wikipedia.org/wiki/Min-max_theorem). It says: “a result that gives a variational characterization of eigenvalues of compact Hermitian operators on Hilbert spaces.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Perpendicular heights give Hadamard’s determinant bound
 
@@ -2125,7 +2125,7 @@
 
 **Paper or page:** [Exterior powers and pointwise creation operators](https://arxiv.org/abs/2004.11993). It says: “\|det(A)\| ≤ ∏ⱼ₌₁ⁿ (∑ᵢ₌₁ⁿ \|aᵢⱼ\|²)¹⁄²”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Alternating forms have even rank over every field
 
@@ -2141,7 +2141,7 @@
 
 **nLab:** [bilinear form](https://ncatlab.org/nlab/show/bilinear+form). It says: “It is called alternating if ⟨x,x⟩ = 0 for all x ∈ V.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Complex polarization detects self-adjointness from diagonal values
 
@@ -2149,11 +2149,11 @@
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The quadratic form of a complex square matrix A is q(x) = xᴴAx, where ᴴ means conjugate transpose. Over ℂ, polarization recovers every pairing xᴴAy from q, so two matrices with the same quadratic form are equal.
+**Definition.** The quadratic form of a complex square matrix A is q(x) = xᴴAx, where ᴴ means conjugate transpose.
 
-**Problem.** A complex matrix is self-adjoint exactly when xᴴAx is real for every x.
+**Problem.** A complex square matrix A is self-adjoint, meaning A = Aᴴ, exactly when its quadratic form is real at every x.
 
-**How the definition helps.** The quadratic form of Aᴴ is the complex conjugate of that of A (our own). If q is real, A and Aᴴ have the same quadratic form, so polarization gives A = Aᴴ; the converse is immediate (our own). Polarization uses q at x ± y and x ± iy, which is why it needs complex scalars (our own).
+**How the definition helps.** Over ℂ, polarization recovers every pairing xᴴAy from the values of q at x ± y and x ± iy (our own). So two matrices with the same quadratic form are equal (our own). The quadratic form of Aᴴ is the complex conjugate of that of A (our own). If q is real, A and Aᴴ have the same quadratic form, so A = Aᴴ, and the converse is immediate (our own).
 
 **Paper or page:** [Operator is Hermitian iff Numerical Range is Real](https://proofwiki.org/wiki/Operator_is_Hermitian_iff_Numerical_Range_is_Real). It says: “∀ h ∈ ℋ: ⟨Ah,h⟩ℋ ∈ ℝ”
 
@@ -2167,7 +2167,7 @@
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The positive index of a real quadratic form q is the largest dimension of a subspace on which q is positive definite, and the negative index is the same for −q. This uses no basis, so it cannot depend on the chosen diagonalization.
+**Definition.** The positive index of a real quadratic form q is the largest dimension of a subspace on which q is positive definite. The negative index of q is the positive index of −q. These indices use no basis.
 
 **Problem.** In every basis that diagonalizes q, the numbers of positive and of negative diagonal entries are the same. This is Sylvester's law of inertia.
 
@@ -2175,7 +2175,7 @@
 
 **Wikipedia:** [Sylvester's law of inertia](https://en.wikipedia.org/wiki/Sylvester%27s_law_of_inertia). It says: “These dimensions are the positive and negative indices of inertia of q.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nondegeneracy gives the dimension of an orthogonal complement
 
@@ -2183,15 +2183,15 @@
 
 *Rules out counterexamples.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A symmetric bilinear form b on V is nondegenerate if only the zero vector pairs to zero with every vector. For a subspace W, W⊥ is the set of v with b(v,w) = 0 for every w in W. For finite-dimensional V, v ↦ b(v,·) maps V isomorphically onto its dual, carrying W⊥ onto the functionals vanishing on W (our own).
+**Definition.** A symmetric bilinear form b on V is nondegenerate if only the zero vector pairs to zero with every vector. For a subspace W, the orthogonal complement W⊥ is the set of v with b(v,w) = 0 for every w in W.
 
 **Problem.** For a nondegenerate symmetric bilinear form on a finite-dimensional space V, the dimension of W⊥ is the dimension of V minus the dimension of W.
 
-**How the definition helps.** The functionals that vanish on W form the kernel of restriction to W, which is onto because a basis of W extends to V (our own). So that space has dimension dim V − dim W (our own). For the pairing x₁y₁ on a plane, the second axis has the whole plane as its complement (our own).
+**How the definition helps.** For finite-dimensional V, nondegeneracy makes v ↦ b(v,·) an isomorphism from V onto its dual, carrying W⊥ onto the functionals vanishing on W (our own). The functionals that vanish on W form the kernel of restriction to W, which is onto because a basis of W extends to V (our own). So that space has dimension dim V − dim W (our own). For the pairing x₁y₁ on a plane, the second axis has the whole plane as its complement (our own).
 
 **nLab:** [bilinear form](https://ncatlab.org/nlab/show/bilinear+form). It says: “It is called nondegenerate if the mate V → V∗ = hom(V, k) is injective”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Polarization turns length preservation into inner product preservation
 
@@ -2199,11 +2199,11 @@
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A linear isometry is a linear map that preserves lengths. In a real inner product space, the inner product is a combination of two lengths: ⟨x,y⟩ = (‖x + y‖² − ‖x − y‖²)/4.
+**Definition.** A linear isometry between real inner product spaces is a linear map T that preserves lengths: ‖Tx‖ = ‖x‖ for every x.
 
 **Problem.** A linear isometry between real inner product spaces preserves all inner products.
 
-**How the definition helps.** A linear map T sends x ± y to Tx ± Ty, so it preserves both lengths in the formula and hence ⟨x,y⟩ (our own). Expanding the two squared lengths proves the formula (our own).
+**How the definition helps.** In a real inner product space, ⟨x,y⟩ = (‖x + y‖² − ‖x − y‖²)/4, so lengths fix the inner product. Expanding the two squared lengths proves this formula (our own). A linear isometry T sends x ± y to Tx ± Ty, so it preserves both lengths in the formula and hence ⟨x,y⟩ (our own).
 
 **Paper or page:** [Polarization Identity/Real Vector Space](https://proofwiki.org/wiki/Polarization_Identity/Real_Vector_Space). It says: “4⟨x,y⟩ = ‖x + y‖² − ‖x − y‖²”
 
@@ -2235,7 +2235,7 @@
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A bilinear form takes two vectors and returns a scalar, linearly in each. Its matrix A in a basis is the unique matrix that gives the value as xᵀAy, where x and y are the coordinate columns of the two vectors.
+**Definition.** A bilinear form takes two vectors and returns a scalar, linearly in each. Let x and y be the coordinate columns of the two vectors in a basis. The matrix of the form in that basis is the unique matrix A that gives the value as xᵀAy.
 
 **Problem.** If the columns of S are the new basis vectors in old coordinates, the new matrix of the form is SᵀAS.
 
@@ -2244,7 +2244,7 @@
 **Paper or page:** [Matrix of Bilinear Form Under Change of Basis](https://proofwiki.org/wiki/Matrix_of_Bilinear_Form_Under_Change_of_Basis). It says: “Then its matrix relative to 𝓑 equals:
 M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Self-adjoint projections are exactly orthogonal projections
 
@@ -2260,7 +2260,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **nLab:** [orthogonal projection](https://ncatlab.org/nlab/show/orthogonal+projection). It says: “An orthogonal projection is a projection operator onto an orthogonal linear subspace in an inner product space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The quadratic test detects positive eigenvalues
 
@@ -2268,15 +2268,15 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products), 15A18. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A real symmetric matrix A is positive definite when xᵀAx &gt; 0 for every nonzero x. On an eigenvector this value is the eigenvalue times the squared length (our own).
+**Definition.** A real symmetric matrix A is positive definite when xᵀAx &gt; 0 for every nonzero x.
 
 **Problem.** A real symmetric matrix is positive definite exactly when every eigenvalue is positive.
 
-**How the definition helps.** Testing an eigenvector shows that every eigenvalue is positive (our own). Conversely, an orthonormal eigenbasis from the real spectral theorem writes xᵀAx as a sum of eigenvalues times squared coordinates, which is positive for x ≠ 0 (our own).
+**How the definition helps.** On an eigenvector x, xᵀAx is the eigenvalue times the squared length of x, so positive definite forces every eigenvalue to be positive (our own). Conversely, an orthonormal eigenbasis from the real spectral theorem writes xᵀAx as a sum of eigenvalues times squared coordinates, which is positive for nonzero x (our own).
 
 **Paper or page:** [Real Symmetric Positive Definite Matrix has Positive Eigenvalues](https://proofwiki.org/wiki/Real_Symmetric_Positive_Definite_Matrix_has_Positive_Eigenvalues). It says: “Then λ is real with λ &gt; 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The quadratic test keeps inverses positive definite
 
@@ -2284,15 +2284,15 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A real symmetric matrix A is positive definite when xᵀAx &gt; 0 for every nonzero x. With x = Ay, the value xᵀA⁻¹x becomes yᵀAy, so the test for A⁻¹ is the test for A (our own).
+**Definition.** A real symmetric matrix A is positive definite when xᵀAx &gt; 0 for every nonzero x.
 
 **Problem.** A real symmetric positive definite matrix is invertible, and its inverse is positive definite.
 
-**How the definition helps.** A nonzero kernel vector x would give xᵀAx = 0, so A is invertible (our own). A⁻¹ is symmetric, and for nonzero x the vector y = A⁻¹x is nonzero with xᵀA⁻¹x = yᵀAy &gt; 0 (our own).
+**How the definition helps.** With x = Ay, the value xᵀA⁻¹x becomes yᵀAy, so the test for A⁻¹ is the test for A (our own). A nonzero kernel vector x would give xᵀAx = 0, so A is invertible (our own). A⁻¹ is symmetric, and for nonzero x the vector y = A⁻¹x is nonzero with xᵀA⁻¹x = yᵀAy &gt; 0 (our own).
 
 **Wikipedia:** [Definite matrix](https://en.wikipedia.org/wiki/Definite_matrix). It says: “Every positive definite matrix is invertible and its inverse is also positive definite.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A basis of pairs makes tensor dimensions multiply
 
@@ -2300,11 +2300,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** Given bases of V and W, model V ⊗ W as the scalar functions on pairs of basis vectors that are nonzero at only finitely many pairs. The tensor of two basis vectors is the function that is one at their pair and zero elsewhere, so these tensors form a basis with one element per pair (our own).
+**Definition.** Given bases of V and W, define the tensor product V ⊗ W as the space of scalar functions on pairs of basis vectors. Each function must be nonzero at only finitely many pairs. The tensor of two basis vectors is the function that is one at their pair and zero elsewhere.
 
 **Problem.** If V and W have dimensions m and n, then V ⊗ W has dimension mn. Its basis consists of the tensors of all pairs of basis vectors.
 
-**How the definition helps.** There are mn pairs of basis vectors, so the dimension is mn (our own). The work is to show that this model is a tensor product: any values on basis pairs extend uniquely to a bilinear map (our own).
+**How the definition helps.** The tensors of pairs of basis vectors form a basis of this space, with one element per pair, and there are mn pairs (our own). The work is to show that this model is a tensor product: any values on basis pairs extend uniquely to a bilinear map (our own).
 
 **Wikipedia:** [Tensor product](https://en.wikipedia.org/wiki/Tensor_product). It says: “is the product of the dimensions of V and W.”
 
@@ -2320,11 +2320,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A tensor product V ⊗ W comes with a map (v,w) ↦ v ⊗ w, linear in each input, through which every such bilinear map factors by exactly one linear map.
+**Definition.** A tensor product V ⊗ W is a space with a bilinear map (v,w) ↦ v ⊗ w, which means linear in each input. Every bilinear map from V × W to any space equals this map followed by exactly one linear map from V ⊗ W.
 
 **Problem.** The tensor product (U ⊕ V) ⊗ W is naturally isomorphic to (U ⊗ W) ⊕ (V ⊗ W).
 
-**How the definition helps.** A bilinear map out of (U ⊕ V) × W is exactly a pair of bilinear maps out of U × W and V × W (our own). So both sides have naturally the same linear maps to every target, and the universal property gives the isomorphism without building an inverse on formal sums (our own).
+**How the definition helps.** A bilinear map out of (U ⊕ V) × W is exactly a pair of bilinear maps out of U × W and V × W (our own). So both sides have naturally the same linear maps to every target, and the defining property of the tensor product then gives the isomorphism (our own).
 
 **Paper or page:** [Lemma 10.12.3.](https://stacks.math.columbia.edu/tag/00CY). It says: “induce unique isomorphisms”
 
@@ -2350,7 +2350,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Paper or page:** [Lemma 10.12.4.](https://stacks.math.columbia.edu/tag/00CZ). It says: “there exists a unique R-module homomorphism”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Contracting each factor makes tensor product traces multiply
 
@@ -2368,7 +2368,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Paper or page:** [Trace in Terms of Dual Basis](https://proofwiki.org/wiki/Trace_in_Terms_of_Dual_Basis). It says: “tr f = ∑ᵢ₌₁ⁿ eᵢ∗(f(eᵢ))”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Contraction gives the same trace in every basis
 
@@ -2376,17 +2376,17 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** On a finite-dimensional space V, identify w ⊗ λ with the map v ↦ λ(v)w. The trace is the linear extension of w ⊗ λ ↦ λ(w), so it is defined before any basis is chosen (our own).
+**Definition.** On a finite-dimensional space V, identify w ⊗ λ in V ⊗ V∗ with the linear map v ↦ λ(v)w. The contraction trace is the linear map that sends each w ⊗ λ to λ(w). So it is defined before any basis is chosen (our own).
 
 **Problem.** For a linear map from V to itself, the sum of its matrix diagonal entries equals its contraction trace in every basis.
 
-**How the definition helps.** In a basis, the tensor of A is the sum of Aeᵢ ⊗ eᵢ∗ (our own). Its trace is the sum of eᵢ∗(Aeᵢ), the diagonal entries (our own).
+**How the definition helps.** In a basis, the tensor of A is the sum of Aeᵢ ⊗ eᵢ∗ (our own). Its contraction trace is the sum of eᵢ∗(Aeᵢ), the diagonal entries (our own).
 
 **nLab:** [tensor contraction](https://ncatlab.org/nlab/show/tensor+contraction). It says: “The simplest case is the trace of a (1,1)-tensor”
 
 **Paper or page:** [Trace in Terms of Dual Basis](https://proofwiki.org/wiki/Trace_in_Terms_of_Dual_Basis). It says: “tr f = ∑ᵢ₌₁ⁿ eᵢ∗(f(eᵢ))”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining tensor products by a universal property makes basic facts automatic
 
@@ -2394,7 +2394,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A tensor product of V and W is a space T with a bilinear map b: V × W → T through which every bilinear map f out of V × W factors uniquely, as f = g ∘ b for exactly one linear map g.
+**Definition.** A tensor product of V and W is a space T with a bilinear map b: V × W → T that is universal. Universal means that every bilinear map f out of V × W equals g ∘ b for exactly one linear map g.
 
 **Problem.** The tensor product is unique up to a unique compatible isomorphism, independent of basis. Also V ⊗ W ≅ W ⊗ V, and over ℝ we have ℝ ⊗ ℝ ≅ ℝ.
 
@@ -2402,7 +2402,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Wikipedia:** [Tensor product](https://en.wikipedia.org/wiki/Tensor_product). It says: “A consequence of this approach is that every property of the tensor product can be deduced from the universal property, and that, in practice, one may forget the method that has been used to prove its existence.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dividing by the factorial makes diagonal evaluation reversible
 
@@ -2410,15 +2410,15 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *Rules out counterexamples.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** Over a field where k! is invertible, the polarization of a formal homogeneous polynomial P of degree k ≥ 1 is the symmetric k-linear form whose value at v₁, …, vₖ is the coefficient of t₁⋯tₖ in P(t₁v₁ + ⋯ + tₖvₖ), divided by k!. The factor k! counts the orderings of the k slots that the diagonal mixes together.
+**Definition.** Let P be a formal homogeneous polynomial of degree k ≥ 1 over a field where k! is invertible. Its polarization is the symmetric k-linear form whose value at v₁, …, vₖ is a coefficient divided by k!. The coefficient is that of t₁⋯tₖ in P(t₁v₁ + ⋯ + tₖvₖ).
 
-**Problem.** Substituting the same vector of formal coordinates in every slot identifies symmetric k-linear forms with homogeneous polynomials of degree k. Polarization gives the inverse.
+**Problem.** Over a field where k! is invertible, polarization is inverse to diagonal evaluation, which puts the same vector of formal coordinates in every slot. So symmetric k-linear forms correspond exactly to homogeneous polynomials of degree k.
 
 **How the definition helps.** For a symmetric form, that coefficient equals k! times the form, so dividing by k! recovers it (our own). Conversely, setting all inputs equal multiplies P by k! by the multinomial theorem, so the division returns P (our own). Over the field with two elements, B(v,w) = v₁w₂ + v₂w₁ is nonzero but vanishes on the diagonal (our own).
 
 **Wikipedia:** [Polarization of an algebraic form](https://en.wikipedia.org/wiki/Polarization_of_an_algebraic_form). It says: “polarization produces a unique symmetric multilinear form from which the original polynomial can be recovered by evaluating along a certain diagonal.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dual factors give the mixed tensor change of coordinates
 
@@ -2434,7 +2434,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Wikipedia:** [Covariance and contravariance of vectors](https://en.wikipedia.org/wiki/Covariance_and_contravariance_of_vectors). It says: “the matrix that transforms the vector components must be the inverse of the matrix that transforms the basis vectors.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Evaluating a paired slot makes contraction basis free
 
@@ -2442,7 +2442,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** To contract a V∗ slot with a V slot, evaluate the functional in the first on the vector in the second and scale the rest of the tensor by that number. Set this on simple tensors and extend linearly, with an empty remainder meaning the scalar 1.
+**Definition.** Contraction of a V∗ slot with a V slot evaluates the functional in the first slot on the vector in the second. It scales the rest of the tensor by that number. Define this on simple tensors and extend linearly, with an empty remainder meaning the scalar 1.
 
 **Problem.** Contraction is independent of the basis used for the tensor. In coordinates it sums over the shared index of a vector slot and its dual slot.
 
@@ -2450,7 +2450,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **nLab:** [tensor contraction](https://ncatlab.org/nlab/show/tensor+contraction). It says: “by pairing by the evaluation map”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Evaluating dual factors turns tensors into finite rank maps
 
@@ -2458,15 +2458,15 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** For λ in V∗ and w in W, let w ⊗ λ be the rank-one map v ↦ λ(v)w, and extend linearly to all of W ⊗ V∗. A finite sum of such terms has its image inside the span of the finitely many vectors w that it uses (our own).
+**Definition.** For a functional λ in V∗ and w in W, the tensor w ⊗ λ acts as the rank-one map v ↦ λ(v)w from V to W. Extend this rule linearly to all of W ⊗ V∗.
 
 **Problem.** For vector spaces V and W over one field, W ⊗ V∗ identifies naturally with the linear maps V → W of finite rank.
 
-**How the definition helps.** So each tensor gives a finite-rank map, and a finite-rank map gives a tensor through its coordinates in a basis of its image (our own). Write a tensor with independent output vectors; if its map is zero, independence forces every coefficient functional to be zero, so the identification is one-to-one (our own).
+**How the definition helps.** A finite sum of terms w ⊗ λ has its image inside the span of the finitely many vectors w that it uses (our own). So each tensor gives a finite-rank map, and a finite-rank map gives a tensor through its coordinates in a basis of its image (our own). Write a tensor with independent output vectors. If its map is zero, independence forces every coefficient functional to be zero, so the identification is one-to-one (our own).
 
 **Wikipedia:** [Tensor product](https://en.wikipedia.org/wiki/Tensor_product). It says: “(f⊗v)(u) = f(u)v.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite dimension makes all bilinear forms sums of separated terms
 
@@ -2474,15 +2474,15 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *Rules out counterexamples. Confidence: medium.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A separated bilinear form has the shape B(v,w) = λ(v)μ(w), with λ and μ linear functionals, and evaluation sends each tensor λ ⊗ μ to this form. If V has a finite basis eᵢ, every bilinear form splits as B(v,w) = ∑ eᵢ∗(v) B(eᵢ,w), one separated term per basis vector (our own).
+**Definition.** A separated bilinear form on V × W has the shape B(v,w) = λ(v)μ(w), with λ and μ linear functionals. Evaluation is the linear map that sends each tensor λ ⊗ μ in V∗ ⊗ W∗ to this form.
 
 **Problem.** If either input space is finite-dimensional, evaluation identifies V∗ ⊗ W∗ with all bilinear forms on V × W.
 
-**How the definition helps.** That sum shows that every bilinear form comes from a tensor, and the dual basis makes the tensor unique (our own). For two spaces of finitely supported sequences, the dot product is no finite separated sum (our own). Its maps w ↦ v·w span an infinite-dimensional space, while a finite separated sum gives only a finite-dimensional span (our own).
+**How the definition helps.** If V has a finite basis eᵢ, every bilinear form splits as B(v,w) = ∑ eᵢ∗(v) B(eᵢ,w), one separated term per basis vector (our own). So every bilinear form comes from a tensor, and the dual basis makes the tensor unique (our own). For two spaces of finitely supported sequences, the dot product is no finite separated sum (our own). Its maps w ↦ v·w span an infinite-dimensional space, while a finite separated sum gives only a finite-dimensional span (our own).
 
 **Paper or page:** [Lemma 10.12.8.](https://stacks.math.columbia.edu/tag/00DE). It says: “Homᵣ(M ⊗ᵣ N, P) ≅ Homᵣ(M, Homᵣ(N, P))”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tensor products turn bilinear maps into maps that return maps
 
@@ -2490,7 +2490,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A tensor product of U and V is a space T with a bilinear map b: U × V → T such that every bilinear map B out of U × V equals L ∘ b for exactly one linear map L.
+**Definition.** A tensor product of U and V is a space T with a bilinear map b: U × V → T that is universal. Universal means that every bilinear map B out of U × V equals L ∘ b for exactly one linear map L.
 
 **Problem.** Linear maps U ⊗ V → W correspond naturally to linear maps U → Hom(V,W). Here Hom(V,W) is the space of linear maps V → W.
 
@@ -2498,7 +2498,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Paper or page:** [Lemma 10.12.8.](https://stacks.math.columbia.edu/tag/00DE). It says: “Homᵣ(M ⊗ᵣ N, P) ≅ Homᵣ(M, Homᵣ(N, P))”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tensoring images makes Kronecker ranks multiply
 
@@ -2506,17 +2506,17 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A ⊗ B is the matrix, in the tensor product bases, of the map sending v ⊗ w to Av ⊗ Bw. Its image is therefore spanned by tensors of image vectors, so it is the tensor product of the two images (our own).
+**Definition.** The Kronecker product A ⊗ B is the matrix, in the tensor product bases, of the map sending v ⊗ w to Av ⊗ Bw.
 
 **Problem.** For matrices A and B over the same field, rank(A ⊗ B) = rank(A) rank(B).
 
-**How the definition helps.** The image of A ⊗ B is spanned by tensors of basis vectors of im A and im B, so its dimension is at most rank(A) rank(B) (our own). Extending those image bases to bases of the targets makes these tensors part of a tensor basis, so they are independent (our own).
+**How the definition helps.** The map sends v ⊗ w to Av ⊗ Bw, so tensors of basis vectors of im A and im B span its image (our own). So the rank of A ⊗ B is at most rank(A) rank(B). Extending those image bases to bases of the targets makes these tensors part of a tensor basis, so they are independent (our own).
 
 **Wikipedia:** [Kronecker product](https://en.wikipedia.org/wiki/Kronecker_product). It says: “rank(A⊗B) = rank A rank B.”
 
 **Paper or page:** [Tensor Product of Free Modules is Free](https://proofwiki.org/wiki/Tensor_Product_of_Free_Modules_is_Free). It says: “is a free A-module.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tensoring maps gives the Kronecker mixed product rule
 
@@ -2524,7 +2524,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A ⊗ B is the matrix, in the tensor product bases, of the map sending v ⊗ w to Av ⊗ Bw, so each factor acts on its own slot. The usual array replaces each entry of A by that entry times B.
+**Definition.** The Kronecker product A ⊗ B is the matrix, in the tensor product bases, of the map sending v ⊗ w to Av ⊗ Bw. So each factor acts on its own slot. The usual array replaces each entry of A by that entry times B.
 
 **Problem.** For matrices of compatible sizes, (A ⊗ B)(C ⊗ D) = (AC) ⊗ (BD).
 
@@ -2532,7 +2532,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Wikipedia:** [Kronecker product](https://en.wikipedia.org/wiki/Kronecker_product). It says: “(A⊗B)(C⊗D) = (AC)⊗(BD).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tensoring split sums preserves injections
 
@@ -2540,17 +2540,17 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A short exact sequence 0 → U → V → W → 0 splits when V can be identified with U ⊕ W so that its maps become inclusion and projection. Over a field every such sequence splits, because a basis of W lifts to V (our own).
+**Definition.** A sequence 0 → U → V → W → 0 of linear maps is exact when each image equals the next kernel. It splits when V can be identified with U ⊕ W so that the maps become inclusion and projection.
 
-**Problem.** Tensoring an exact sequence 0 → U → V → W → 0 with a vector space preserves exactness. Here exactness means that the image at each step equals the next kernel.
+**Problem.** Tensoring an exact sequence 0 → U → V → W → 0 of vector spaces with a vector space X gives an exact sequence.
 
-**How the definition helps.** Tensoring a split sequence with X gives inclusion and projection between U ⊗ X, (U ⊗ X) ⊕ (W ⊗ X) and W ⊗ X, because tensor products distribute over direct sums (our own). An inclusion followed by the matching projection is exact, so no direct kernel check is needed (our own).
+**How the definition helps.** Over a field every exact sequence 0 → U → V → W → 0 splits, because a basis of W lifts to V (our own). Tensor products distribute over direct sums, so V ⊗ X becomes (U ⊗ X) ⊕ (W ⊗ X) (our own). The maps stay inclusion and projection, and such a sequence is exact, so no direct kernel check is needed (our own).
 
 **Wikipedia:** [Tensor product](https://en.wikipedia.org/wiki/Tensor_product). It says: “every exact sequence is mapped to an exact sequence”
 
 **Paper or page:** [Lemma 10.12.3.](https://stacks.math.columbia.edu/tag/00CY). It says: “induce unique isomorphisms”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tensoring triangular maps gives the Kronecker eigenvalues
 
@@ -2558,15 +2558,15 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A ⊗ B is the matrix of the map v ⊗ w ↦ Av ⊗ Bw in the basis of pairs eᵢ ⊗ fⱼ. If A and B are triangular, then A ⊗ B is triangular in the lexicographic order of pairs, with diagonal entries aᵢᵢbⱼⱼ (our own).
+**Definition.** The Kronecker product A ⊗ B is the matrix of the map v ⊗ w ↦ Av ⊗ Bw. The basis is the pairs eᵢ ⊗ fⱼ in lexicographic order.
 
 **Problem.** For square matrices A and B over an algebraically closed field, eigenvalues of A⊗B are the pairwise products, counted with multiplicity. If A is m × m and B is n × n, then det(A⊗B) = (det A)ⁿ(det B)ᵐ over any field.
 
-**How the definition helps.** Over an algebraically closed field, choose bases that make A and B triangular, with eigenvalues λᵢ and μⱼ on their diagonals (our own). Then A ⊗ B is triangular with diagonal entries λᵢμⱼ, so these are its eigenvalues (our own). Multiplying them gives the determinant, and extending the field does not change determinants (our own).
+**How the definition helps.** If A and B are triangular, then A ⊗ B is triangular in the lexicographic order of pairs, with diagonal entries aᵢᵢbⱼⱼ (our own). Over an algebraically closed field, choose bases that make A and B triangular, with eigenvalues λᵢ and μⱼ on their diagonals (our own). So the eigenvalues of A ⊗ B are the products λᵢμⱼ (our own). Multiplying them gives the determinant, and extending the field does not change determinants (our own).
 
 **Wikipedia:** [Kronecker product](https://en.wikipedia.org/wiki/Kronecker_product). It says: “λᵢ μⱼ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Trilinear maps identify the two groupings of three tensor factors
 
@@ -2582,7 +2582,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Paper or page:** [Lemma 10.12.5.](https://stacks.math.columbia.edu/tag/00D0). It says: “are well-defined and are isomorphisms.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A wedge product is zero exactly when the vectors are dependent
 
@@ -2590,15 +2590,15 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A75 (Exterior algebra, Grassmann algebras), 15A03. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The exterior algebra of V is the algebra generated by V with the single rule v ∧ v = 0, so any wedge with a repeated vector is zero. Formally it is the tensor algebra of V modulo the ideal generated by all v ⊗ v.
+**Definition.** The exterior algebra of V is the algebra generated by V with the single rule v ∧ v = 0. Formally it is the tensor algebra of V modulo the ideal generated by all v ⊗ v.
 
 **Problem.** Vectors x₁, …, xₖ are linearly dependent if and only if x₁ ∧ ⋯ ∧ xₖ = 0.
 
-**How the definition helps.** If one vector is a combination of the others, expanding the wedge gives terms that each repeat a vector, so the wedge is zero. For the converse, extend the independent vectors to a basis. Their wedge is then one of the increasing basis wedges, which form a basis of the k-th exterior power, so it is not zero (our own).
+**How the definition helps.** The rule v ∧ v = 0 makes any wedge with a repeated vector zero. If one vector is a combination of the others, expanding the wedge gives terms that each repeat a vector, so the wedge is zero. For the converse, extend the independent vectors to a basis. Their wedge is then one of the increasing basis wedges, which form a basis of the k-th exterior power, so it is not zero (our own).
 
 **Wikipedia:** [Exterior algebra](https://en.wikipedia.org/wiki/Exterior_algebra). It says: “a necessary and sufficient condition for {x₁, x₂, …, xₖ} to be a linearly dependent set of vectors is that x₁ ∧ x₂ ∧ ⋯ ∧ xₖ = 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Alternating, not antisymmetric, wedges give the right exterior powers in characteristic 2
 
@@ -2606,7 +2606,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *Rules out counterexamples.* MSC 15A75 (Exterior algebra, Grassmann algebras), 15A03. arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The exterior algebra of V is its tensor algebra modulo the ideal generated by v ⊗ v for every v ∈ V, so every vector squares to zero. In characteristic 2 this is stronger than asking that wedges anticommute. Its k-th exterior power is the part of degree k.
+**Definition.** The exterior algebra of V is its tensor algebra modulo the ideal generated by v ⊗ v for every v in V. So every vector squares to zero, which in characteristic 2 is stronger than asking that wedges anticommute. The k-th exterior power of V is the part of degree k.
 
 **Problem.** For a vector space V of dimension n over any field, the k-th exterior power has dimension equal to the binomial coefficient n choose k. So the whole exterior algebra has dimension 2ⁿ and the top power is one-dimensional.
 
@@ -2614,7 +2614,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **nLab:** [exterior algebra](https://ncatlab.org/nlab/show/exterior+algebra). It says: “If we can divide by 2, then the relations … imply …, while the converse holds in any characteristic.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Complementary wedges give the dual basis functionals
 
@@ -2622,11 +2622,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A75 (Exterior algebra, Grassmann algebras). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** For an ordered basis e₁, …, eₙ with top wedge Ω = e₁ ∧ ⋯ ∧ eₙ, the i-th functional sends v to the coefficient of Ω in the wedge with eᵢ replaced by v.
+**Definition.** Take an ordered basis e₁, …, eₙ with top wedge Ω = e₁ ∧ ⋯ ∧ eₙ. The i-th wedge coefficient functional sends v to the coefficient of Ω in the wedge with eᵢ replaced by v.
 
-**Problem.** The functionals given by these wedge coefficients form the dual basis. Each takes value one on its own basis vector and zero on the others.
+**Problem.** The wedge coefficient functionals form the dual basis. Each takes value one on its own basis vector and zero on the others.
 
-**How the definition helps.** Putting eⱼ with j ≠ i in place of eᵢ repeats a factor, so the wedge is zero (our own). Putting eᵢ back gives Ω itself, so the value is one (our own). The exterior basis theorem makes Ω a nonzero basis of the top power, so the coefficient is well defined (our own).
+**How the definition helps.** Putting eⱼ with j ≠ i in place of eᵢ repeats a factor, so the wedge is zero (our own). Putting eᵢ back gives Ω itself, so the value is one (our own). The top exterior power has dimension one and Ω spans it, so the coefficient is well defined (our own).
 
 **nLab:** [dual vector space](https://ncatlab.org/nlab/show/dual+vector+space). It says: “bⁱ(bⱼ) = δⁱⱼ”
 
@@ -2640,7 +2640,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A75 (Exterior algebra, Grassmann algebras). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** In an oriented Euclidean space of dimension n, the Hodge star is the linear map that sends each wedge of k vectors from a positive orthonormal basis to the wedge of the other n − k vectors. Its sign is chosen so that the wedge followed by its image is the unit volume element.
+**Definition.** Fix a positive orthonormal basis of an oriented Euclidean space of dimension n. The Hodge star is the linear map that sends a wedge of k basis vectors to the wedge of the others, up to sign. The sign is chosen so that the wedge followed by its image is the unit volume element.
 
 **Problem.** On the kth exterior power, applying the Hodge star twice multiplies by −1 if k and n − k are both odd. Otherwise it gives the identity.
 
@@ -2658,15 +2658,15 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A75 (Exterior algebra, Grassmann algebras). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** Pair a wedge of k functionals φᵢ with a wedge of k vectors vⱼ by det(φᵢ(vⱼ)), the determinant of all their evaluations. A repeated row or column gives zero, so this pairing is well defined on both exterior powers.
+**Definition.** The determinant pairing sends a wedge of k functionals φᵢ and a wedge of k vectors vⱼ to det(φᵢ(vⱼ)). A repeated row or column gives zero, so this pairing is well defined on both exterior powers.
 
-**Problem.** For V of finite dimension, the kth exterior power of its dual is naturally the dual of the kth exterior power of V.
+**Problem.** For V of finite dimension, the determinant pairing makes the kth exterior power of the dual V∗ the dual of the kth exterior power of V.
 
-**How the definition helps.** For a basis and its dual basis, the pairing of two increasing wedges is 1 when the index lists match and 0 otherwise (our own). So the dual basis wedges form the dual basis of the basis wedges, which gives the isomorphism (our own). The exterior basis theorem supplies both bases (our own).
+**How the definition helps.** For a basis and its dual basis, the determinant pairing of two increasing wedges is 1 when the index lists match and 0 otherwise (our own). So the dual basis wedges form the dual basis of the basis wedges, which gives the isomorphism (our own). The increasing wedges of basis vectors form a basis of each exterior power, which supplies both bases (our own).
 
 **Wikipedia:** [Exterior algebra](https://en.wikipedia.org/wiki/Exterior_algebra). It says: “If V is finite-dimensional, then the latter is naturally isomorphic to ⋀ᵏ(V∗).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Exterior powers turn alternating forms into linear functionals
 
@@ -2684,7 +2684,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Wikipedia:** [Exterior algebra](https://en.wikipedia.org/wiki/Exterior_algebra). It says: “most general" alternating operator”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Inserting into alternating forms makes contractions anticommute
 
@@ -2700,7 +2700,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Wikipedia:** [Exterior algebra](https://en.wikipedia.org/wiki/Exterior_algebra). It says: “\\iota\_\\alpha\\circ \\iota\_\\alpha = 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Orthogonal wedge coordinates add squared projection volumes
 
@@ -2708,11 +2708,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A75 (Exterior algebra, Grassmann algebras). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** In a real inner product space with an orthonormal basis, give the k-th exterior power the inner product that makes the increasing basis wedges orthonormal. The coordinates of v₁ ∧ ⋯ ∧ vₖ are then k × k minors, each the signed volume of the projection onto one coordinate plane (our own).
+**Definition.** Take a real inner product space with an orthonormal basis. The induced inner product on the k-th exterior power is the one that makes the increasing basis wedges orthonormal.
 
 **Problem.** The squared k-dimensional volume of a parallelepiped equals a sum over all k-dimensional coordinate planes. Each term is the squared volume of its orthogonal projection onto that plane.
 
-**How the definition helps.** The squared length of the wedge is the sum of its squared coordinates, so it is the sum of the squared projected volumes (our own). The Cauchy–Binet formula shows that this squared length is the Gram determinant det(AAᵀ), the squared volume (our own).
+**How the definition helps.** The coordinates of v₁ ∧ ⋯ ∧ vₖ are k × k minors, each the signed volume of the projection onto one coordinate plane (our own). So the squared length of the wedge is the sum of the squared projected volumes (our own). The Cauchy–Binet formula shows that this squared length is det(AAᵀ), where the rows of A are the vᵢ (our own). This Gram determinant is the squared volume (our own).
 
 **Wikipedia:** [Exterior algebra](https://en.wikipedia.org/wiki/Exterior_algebra). It says: “magnitude of a k-blade”
 
@@ -2728,11 +2728,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A75 (Exterior algebra, Grassmann algebras). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The k-th exterior power of a linear map A sends v₁ ∧ ⋯ ∧ vₖ to Av₁ ∧ ⋯ ∧ Avₖ. That wedge is nonzero exactly when Av₁, …, Avₖ are linearly independent.
+**Definition.** The k-th exterior power of a linear map A is the linear map that sends v₁ ∧ ⋯ ∧ vₖ to Av₁ ∧ ⋯ ∧ Avₖ.
 
 **Problem.** For a linear map between finite-dimensional spaces, its rank is the largest k for which its kth exterior power is nonzero. Its zeroth exterior power acts as the identity on scalars.
 
-**How the definition helps.** So the k-th power is nonzero exactly when the image contains k independent vectors, that is, when k ≤ rank A (our own). Independent image vectors have preimages, so such a wedge occurs (our own). The dependence test comes from the exterior basis theorem (our own).
+**How the definition helps.** A wedge of k vectors is nonzero exactly when the vectors are linearly independent, because increasing basis wedges form a basis (our own). So the k-th exterior power of A is nonzero exactly when the image contains k independent vectors, that is, when k ≤ rank A (our own). Independent image vectors have preimages, so such a wedge occurs (our own).
 
 **Wikipedia:** [Exterior algebra](https://en.wikipedia.org/wiki/Exterior_algebra). It says: “lesser exterior powers”
 
@@ -2746,7 +2746,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A78 (Other algebras built from modules). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** The symmetric algebra of V is the free commutative unital algebra on V, so every linear map from V to a commutative unital algebra extends uniquely to a unital algebra map. Its k-th symmetric power is its part of total degree k.
+**Definition.** The symmetric algebra of V is the free commutative unital algebra on V. This means every linear map from V to a commutative unital algebra extends uniquely to a unital algebra map. The k-th symmetric power of V is its part of total degree k.
 
 **Problem.** For n ≥ 1 basis vectors and k ≥ 0, their degree k monomials form a basis of the kth symmetric power. Its dimension is the binomial coefficient (n + k − 1 choose k).
 
@@ -2758,7 +2758,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Paper or page:** [Lemma 10.13.1.](https://stacks.math.columbia.edu/tag/00DN). It says: “If M is a free R-module, so is each symmetric and exterior power.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Min-plus matrix powers give the cheapest walks of each length
 
@@ -2766,15 +2766,15 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition. Confidence: medium.* MSC 15A80 (Max-plus and related algebras), 05C38. arXiv math.CO, cs.DS. Level 2: later undergraduate.
 
-**Definition.** In the min-plus semiring, sum means minimum and product means ordinary addition, with ∞ as zero. A finite directed graph gives the matrix whose (i, j) entry is the cheapest edge cost from i to j, or ∞ if there is no edge. So entry (i, j) of a product is the cheapest cost to a middle vertex plus the cost from it (our own).
+**Definition.** In the min-plus semiring, sum means minimum and product means ordinary addition, with ∞ as zero. The cost matrix of a finite directed graph has (i, j) entry the cheapest edge cost from i to j, or ∞ without an edge.
 
-**Problem.** Fix an integer k ≥ 0. Entry (i,j) of the kth min-plus power gives the minimum cost of a k-edge walk from i to j. An empty set of walks has minimum cost ∞.
+**Problem.** Entry (i, j) of the kth min-plus power of the cost matrix is the minimum cost of a k-edge walk from i to j. Here k ≥ 0, and the minimum is ∞ when no such walk exists.
 
-**How the definition helps.** Each multiplication adds one more edge and minimizes over the vertex where it starts, so induction on k gives the claim (our own). The zeroth power has 0 on the diagonal and ∞ elsewhere, which matches walks of length zero.
+**How the definition helps.** Entry (i, j) of a min-plus product is the minimum over middle vertices m of entry (i, m) plus entry (m, j) (our own). So each multiplication adds one more edge and minimizes over the vertex where it starts, and induction on k gives the claim (our own). The zeroth power has 0 on the diagonal and ∞ elsewhere, which matches walks of length zero.
 
 **Wikipedia:** [Semiring](https://en.wikipedia.org/wiki/Semiring). It says: “The Floyd–Warshall algorithm for shortest paths can thus be reformulated as a computation over a (min, +) algebra.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Boolean semiring matrices compose relations by ordinary matrix multiplication
 
@@ -2790,7 +2790,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Wikipedia:** [Semiring](https://en.wikipedia.org/wiki/Semiring). It says: “matrix addition corresponds to union of relations, and matrix multiplication corresponds to composition of relations.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining positive semidefinite matrices as Gram matrices proves the Schur product theorem
 
@@ -2836,7 +2836,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Definition.** A nonnegative square matrix A is primitive if some power Aᵐ with m ≥ 1 has every entry strictly positive.
 
-**Problem.** If A is primitive, its Perron eigenvalue r is strictly larger in absolute value than every other eigenvalue. So the powers of A, divided by rᵏ, settle down to a fixed limit.
+**Problem.** If A is primitive, its spectral radius r is an eigenvalue, called the Perron eigenvalue. It is strictly larger in absolute value than every other eigenvalue, so the powers Aᵏ divided by rᵏ converge.
 
 **How the definition helps.** Perron–Frobenius for positive matrices applies to Aᵐ, so r is simple and every other eigenvalue is smaller in absolute value. After division by rᵏ, the other Jordan blocks tend to zero (our own). The matrix that swaps two coordinates has eigenvalues 1 and −1, no positive power, and alternating powers (our own).
 
@@ -2852,11 +2852,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15B99 (Special matrices), 53D05, 15A15. arXiv math.SG, math.RA. Level 2: later undergraduate.
 
-**Definition.** A matrix M is symplectic for a nondegenerate alternating form ω on a real or complex space of dimension 2n if ω(Mv, Mw) = ω(v, w) for all v, w. Nondegenerate means each nonzero v has some w with ω(v, w) ≠ 0. Then M also preserves ωⁿ, the n-th wedge power of ω, which is a nonzero volume form (our own).
+**Definition.** Let ω be a nondegenerate alternating form on a real or complex space of dimension 2n. Nondegenerate means each nonzero v has some w with ω(v, w) ≠ 0. A matrix M is symplectic if ω(Mv, Mw) = ω(v, w) for all v, w.
 
 **Problem.** Every real or complex symplectic matrix has determinant one.
 
-**How the definition helps.** A matrix multiplies every volume form by its determinant, so det M = 1 (our own). The form ωⁿ is nonzero because ω has the standard paired form in a suitable basis (our own). Taking determinants of the matrix equation alone gives only det(M)² = 1.
+**How the definition helps.** A symplectic matrix M preserves ω, so it preserves ωⁿ, the n-th wedge power of ω, which is a nonzero volume form (our own). A matrix multiplies every volume form by its determinant, so det M = 1 (our own). The form ωⁿ is nonzero because ω has the standard paired form in a suitable basis (our own). Taking determinants of the matrix equation alone gives only det(M)² = 1.
 
 **Wikipedia:** [Symplectic matrix](https://en.wikipedia.org/wiki/Symplectic_matrix). It says: “It follows easily from the definition that the determinant of any symplectic matrix is ±1. Actually, it turns out that the determinant is always +1 for any field.”
 
@@ -2870,11 +2870,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability), 13C40. arXiv math.AC, math.RA. Level 3: graduate.
 
-**Definition.** The McCoy rank of a matrix over a nonzero commutative ring is the largest t such that no nonzero scalar multiplies all t × t minors to zero. The empty 0 × 0 minor counts as 1 (formulation our own).
+**Definition.** Let A be a matrix over a nonzero commutative ring. Its McCoy rank is the largest t such that no nonzero scalar multiplies all t × t minors to zero. The empty 0 × 0 minor counts as 1 (formulation our own).
 
 **Problem.** Let R be a nonzero commutative ring and A an n × m matrix over R. Then Ax = 0 has a nonzero solution exactly when the McCoy rank of A is less than m.
 
-**How the definition helps.** McCoy's theorem says that Ax = 0 has a nonzero solution exactly when some nonzero scalar kills all m × m minors, with no such minors counting as all zero. That is the statement rank &lt; m, and it holds with zero divisors. Over ℤ/6, the matrix \[2\] has rank zero because 3 kills 2, and it sends 3 to 0 (our own).
+**How the definition helps.** McCoy's theorem says that Ax = 0 has a nonzero solution exactly when some nonzero scalar kills all m × m minors. If A has no m × m minors, every nonzero scalar counts. This is the statement that the McCoy rank is less than m, and it holds with zero divisors. Over ℤ/6, the matrix \[2\] has McCoy rank zero because 3 kills 2, and it sends 3 to 0 (our own).
 
 **Paper or page:** [The CRing Project, Various, Theorem 2.7 (McCoy)](https://math.uchicago.edu/~amathew/CRing.pdf), [The CRing Project, Various, Corollary 2.8](https://math.uchicago.edu/~amathew/CRing.pdf). It says: “If R is not the zero ring, the following are equivalent: (1) The columns α₁, …, αₘ are linearly dependent. (2) Equation … has a nontrivial solution. (3) rk(A) &lt; m.”
 
@@ -2896,7 +2896,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Wikipedia:** [Drazin inverse](https://en.wikipedia.org/wiki/Drazin_inverse). It says: “The Drazin inverse is then the operation that maps invertible Jordan blocks to their inverses, and nilpotent Jordan blocks to zero.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Matching kernels make pseudoinverses reverse order
 
@@ -2932,7 +2932,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Wikipedia:** [Berezin integral](https://en.wikipedia.org/wiki/Berezin_integral). It says: “with M being a complex skew-symmetric n × n matrix, and Pf M being the Pfaffian of M, which fulfills (Pf M)² = det M.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining minors through the wedge pairing gives Jacobi's complementary minor theorem
 
@@ -2940,17 +2940,17 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75. arXiv math.RA. Level 3: graduate.
 
-**Definition.** For V of dimension n, the wedge pairing sends u in the k-th exterior power and v in the (n − k)-th to u ∧ v in the top power, a line. In the increasing wedge bases, the exterior powers of a matrix A have the minors of A as entries.
+**Definition.** Let V have dimension n, so its top exterior power is a line. The wedge pairing sends u in the k-th exterior power and v in the (n − k)-th to u ∧ v in the top power. In the increasing wedge bases, the exterior powers of a matrix A have the minors of A as entries.
 
 **Problem.** Let A be an invertible n × n matrix, with k-element row set I, column set J and complements I′ and J′. The minor of A⁻¹ on rows I and columns J equals (−1)<sup>(ΣI + ΣJ)</sup> times the minor of A on rows J′ and columns I′, divided by det A.
 
-**How the definition helps.** Since Au ∧ Av = det A · (u ∧ v), the pairing turns the (n − k)-th power of A into det A times the transpose of the k-th power of A⁻¹ (our own argument). Comparing entries in the wedge bases gives minors on both sides, and pairing complementary basis wedges supplies the sign.
+**How the definition helps.** For u in the k-th power and v in the (n − k)-th, Au ∧ Av = det A · (u ∧ v) (our own argument). So the pairing turns the (n − k)-th power of A into det A times the transpose of the k-th power of A⁻¹. Comparing entries in the wedge bases gives minors on both sides, and pairing complementary basis wedges supplies the sign.
 
 **nLab:** [determinant](https://ncatlab.org/nlab/show/determinant). It says: “The determinant is the (essentially unique) universal alternating multilinear map.”
 
 **Wikipedia:** [Minor (linear algebra)](https://en.wikipedia.org/wiki/Minor_%28linear_algebra%29). It says: “denote the ordered sequences of indices (the indices are in natural order of magnitude, as above) complementary to I, J”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the Pfaffian by a wedge power makes pf(BABᵀ) equal det(B) pf(A)
 
@@ -2958,7 +2958,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75. arXiv math.RA. Level 3: graduate.
 
-**Definition.** For a skew-symmetric 2n × 2n matrix A over a field of characteristic zero, form the bivector ω = ∑ᵢ&lt;ⱼ aᵢⱼ eᵢ ∧ eⱼ. Then pf(A) is the coefficient of e₁ ∧ ⋯ ∧ e₂ₙ in ωⁿ/n!, a number read off in the top exterior power.
+**Definition.** For a skew-symmetric 2n × 2n matrix A over a field of characteristic zero, form the bivector ω = ∑ᵢ&lt;ⱼ aᵢⱼ eᵢ ∧ eⱼ. The Pfaffian pf(A) is the coefficient of e₁ ∧ ⋯ ∧ e₂ₙ in ωⁿ/n!, where ωⁿ is the wedge of n copies of ω.
 
 **Problem.** For a 2n × 2n skew-symmetric matrix A and any 2n × 2n matrix B, pf(BABᵀ) = det(B) pf(A).
 
@@ -2966,7 +2966,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Wikipedia:** [Pfaffian](https://en.wikipedia.org/wiki/Pfaffian). It says: “where ωⁿ denotes the wedge product of n copies of ω.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining trace by evaluation makes it survive extension of scalars
 
@@ -2974,15 +2974,15 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 13C10. arXiv math.AC. Level 3: graduate.
 
-**Definition.** For a finitely generated projective module P over a commutative ring R, every endomorphism is a sum of maps x ↦ φ(x)p, because P ⊗ P\* is identified with Endᵣ(P). The trace sends each such term p ⊗ φ to the scalar φ(p).
+**Definition.** Let P be a finitely generated projective module over a commutative ring R, that is, a direct summand of some Rⁿ. Every endomorphism of P is a sum of maps x ↦ φ(x)p, with p in P and φ a linear map P → R. The trace is the linear map that sends each such term to the scalar φ(p).
 
 **Problem.** Let R → S be a map of commutative rings, and let f be an endomorphism of P. Then the trace of the extended map f ⊗ S on P ⊗ S is the image in S of the trace of f.
 
-**How the definition helps.** Extending scalars to S sends each term p ⊗ φ to the extended term, and its evaluation φ(p) to the image of φ(p) in S (our own argument). Adding over the terms of f gives the claim.
+**How the definition helps.** Extending scalars to S sends each term x ↦ φ(x)p to the extended term, and its evaluation φ(p) to the image of φ(p) in S (our own argument). Adding over the terms of f gives the claim. The trace is well defined because the terms p ⊗ φ identify P ⊗ P\* with the endomorphisms of P, where P\* is the dual module.
 
 **nLab:** [tensor contraction](https://ncatlab.org/nlab/show/tensor+contraction). It says: “by pairing by the evaluation map”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Schur complements explain bordered minors
 
@@ -2990,11 +2990,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A24. arXiv math.CO, math.RA. Level 3: graduate.
 
-**Definition.** Write A in block rows (P, C) and (D, E), with P square and invertible, and let S = E − DP⁻¹C be the Schur complement of P. Let Bᵢⱼ be the determinant of P bordered by the i-th extra row and j-th extra column of A. Block elimination shows Bᵢⱼ = det P · Sᵢⱼ (our own).
+**Definition.** Write A in block rows (P, C) and (D, E), with P square and invertible. The Schur complement of P is S = E − DP⁻¹C. The bordered minor Bᵢⱼ is the determinant of P bordered by the i-th extra row and j-th extra column of A.
 
 **Problem.** For ℓ ≥ 1, an ℓ × ℓ minor of B equals det Q times (det P)<sup>(ℓ−1)</sup>. Here Q is P bordered by the corresponding ℓ rows and ℓ columns of A.
 
-**How the definition helps.** So B = (det P)S, and an ℓ × ℓ minor of B is (det P)ˡ times the matching minor of S (our own argument). Block elimination on Q gives det Q as det P times that minor of S. Dividing gives the stated factor (det P)<sup>(ℓ−1)</sup>.
+**How the definition helps.** Block elimination shows Bᵢⱼ = det P · Sᵢⱼ, so B = (det P)S (our own). So an ℓ × ℓ minor of B is (det P)ˡ times the matching minor of S (our own argument). Block elimination on Q gives det Q as det P times that minor of S. Dividing gives the stated factor (det P)<sup>(ℓ−1)</sup>.
 
 **Paper or page:** [Sufficient conditions for total positivity, compounds, and Dodgson condensation](https://arxiv.org/abs/2405.06069v1). It says: “det B\[δ, γ\] = (det A\[α\])ˡ⁻¹ det A\[α ∪ δ, α ∪ γ\].”
 
@@ -3010,7 +3010,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Definition.** The symmetrized tensor of m vectors is the sum of their tensor products in all m! orders, divided by √(m!). The permanent is the determinant without signs, the sum over permutations σ of ∏ᵢ aᵢσ(i).
 
-**Problem.** The inner product of the two symmetrized tensors is the permanent of the matrix of pairwise inner products.
+**Problem.** Take vectors u₁, …, uₘ and w₁, …, wₘ in an inner product space. The inner product of their two symmetrized tensors is the permanent of the matrix with entries ⟨uᵢ, wⱼ⟩.
 
 **How the definition helps.** Pairing one order of the first list with one order of the second gives ∏ᵢ⟨uᵢ, w\_π(i)⟩ for their relative permutation π (our own). Each π arises from m! pairs of orders, and this cancels the factor 1/m!.
 
@@ -3044,11 +3044,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *Makes the theorem clean to state or prove.* MSC 15A21 (Canonical forms, reductions, classification), 15B33. arXiv math.RA, math.NT. Level 3: graduate.
 
-**Definition.** Let θ be a root of a monic polynomial f of degree n over a principal ideal domain A, irreducible over the fraction field K. An ideal class is a nonzero finitely generated A\[θ\]-submodule of K(θ), up to multiplication by a nonzero element of K(θ). Each such ideal is free of rank n over A, and multiplication by θ in an A-basis is a matrix with characteristic polynomial f.
+**Definition.** Let θ be a root of a monic polynomial f of degree n over a principal ideal domain A, irreducible over the fraction field K. An ideal class is a nonzero finitely generated A\[θ\]-submodule of K(θ), up to multiplication by a nonzero element of K(θ).
 
 **Problem.** For n equal to the degree of f, these ideal classes classify n-by-n matrices over A with characteristic polynomial f up to similarity.
 
-**How the definition helps.** Changing the A-basis conjugates the matrix, and rescaling the ideal does not change it, so each class gives one similarity class. Conversely, a matrix M makes Aⁿ an A\[θ\]-module with θ acting as M (our own). Since Kⁿ is one-dimensional over K(θ), this module embeds in K(θ) as an ideal, unique up to scaling (our own).
+**How the definition helps.** Each such ideal is free of rank n over A, and multiplication by θ in an A-basis is a matrix with characteristic polynomial f. Changing the A-basis conjugates the matrix, and rescaling the ideal does not change it, so each class gives one similarity class. Conversely, a matrix M makes Aⁿ an A\[θ\]-module with θ acting as M (our own). Since Kⁿ is one-dimensional over K(θ), this module embeds in K(θ) as an ideal, unique up to scaling (our own).
 
 **Paper or page:** [Representatives of similarity classes of matrices over PIDs corresponding to ideal classes](https://arxiv.org/abs/2205.02094v2). It says: “There is a canonical bijection between the similarity classes of matrices in Mₙ(A) with characteristic polynomial f(x) and ideal classes in A\[θ\].”
 
@@ -3062,11 +3062,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification), 15A15. arXiv math.RA. Level 3: graduate.
 
-**Definition.** The k-th minor ideal of a matrix is generated by all its k × k minors, and invertible row and column changes do not change it. In Smith normal form, a diagonal d₁, d₂, … with each entry dividing the next, this ideal is generated by d₁⋯dₖ.
+**Definition.** The k-th minor ideal of a matrix over a commutative ring is the ideal generated by all its k × k minors. A Smith normal form is a diagonal matrix d₁, d₂, … with each entry dividing the next, reached by invertible row and column changes.
 
-**Problem.** Over a principal ideal domain, where every ideal has one generator, these ideals determine the nonzero Smith entries up to invertible factors.
+**Problem.** Over a principal ideal domain, where every ideal has one generator, the minor ideals of a matrix determine its nonzero Smith entries up to invertible factors.
 
-**How the definition helps.** In Smith form, d₁⋯dₖ is a minor and divides every k × k minor, so it generates the k-th ideal (our own). Successive quotients of these generators give the diagonal entries up to invertible factors. The invariance under row and column changes follows from the Cauchy–Binet formula.
+**How the definition helps.** Invertible row and column changes do not change the minor ideals, by the Cauchy–Binet formula. In Smith form, d₁⋯dₖ is a minor and divides every k × k minor, so it generates the k-th minor ideal (our own). Successive quotients of these generators give the diagonal entries up to invertible factors.
 
 **Paper or page:** [On integral Ext² between certain Weyl modules of GLn](https://arxiv.org/abs/2411.00675v1). It says: “Let δᵢ be a g.c.d of the determinants of the i × i submatrices of A.”
 
@@ -3082,7 +3082,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Definition.** Write a Hermitian matrix in block rows (A, B) and (B∗, D), and let D⁺ be the pseudoinverse of D. The generalized Schur complement is A − BD⁺B∗. Kernel compatibility asks that Bv = 0 whenever Dv = 0, so that D⁺ can still eliminate B.
 
-**Problem.** The whole matrix is positive semidefinite exactly when three conditions hold. Both D and the generalized Schur complement must be positive semidefinite. Also, B must vanish on the kernel of D.
+**Problem.** The whole matrix is positive semidefinite exactly when D and the generalized Schur complement are positive semidefinite and kernel compatibility holds.
 
 **How the definition helps.** Under kernel compatibility, elimination with D⁺ is a congruence to the block-diagonal matrix with blocks A − BD⁺B∗ and D, so positivity splits (our own). Without it, a coupling to a kernel vector of D makes the quadratic form negative. The matrix with zero diagonal and off-diagonal ones passes both diagonal tests but has eigenvalue −1.
 
@@ -3116,11 +3116,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A45 (Miscellaneous inequalities involving matrices), 15A39. arXiv math.FA, math.OA. Level 3: graduate.
 
-**Definition.** Build f as a positive mixture f(t) = ∫ hλ(t) dμ(λ) of the functions hλ(t) = 1/((1 − λ) + λ/t), with μ a finite positive measure on \[0, 1\]. Apply f to a positive definite matrix through its eigenvalues. So hλ(A) = ((1 − λ)I + λA⁻¹)⁻¹ uses two matrix inversions.
+**Definition.** For λ in \[0, 1\], let hλ(t) = 1/((1 − λ) + λ/t) for t &gt; 0. A harmonic mixture is a function f(t) = ∫ hλ(t) dμ(λ), with μ a finite positive measure on \[0, 1\]. Apply f to a positive definite matrix through its eigenvalues.
 
-**Problem.** The resulting function is operator monotone on positive definite matrices of every size. This means that if B − A is positive semidefinite, then so is f(B) − f(A).
+**Problem.** Every harmonic mixture f is operator monotone on positive definite matrices of every size. This means that if B − A is positive semidefinite, then so is f(B) − f(A).
 
-**How the definition helps.** Inversion reverses order on positive definite matrices, so the two inversions in hλ preserve it (our own). Integration against a positive measure keeps the inequality (our own).
+**How the definition helps.** Each hλ(A) = ((1 − λ)I + λA⁻¹)⁻¹ uses two matrix inversions, and inversion reverses order on positive definite matrices. So hλ preserves order (our own). Integration against a positive measure keeps the inequality (our own).
 
 **Paper or page:** [On a comprehensive review of a proof of Löwner's theorem](https://arxiv.org/abs/2510.00121v2). It says: “Conversely, any function given in this form is operator monotone.”
 
@@ -3134,11 +3134,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A66 (Clifford algebras, spinors), 35Q41, 81Q05. arXiv math-ph, hep-th. Level 3: graduate.
 
-**Definition.** Gamma matrices are four matrices with γμγν = −γνγμ for μ ≠ ν, γ₀² = I and γⱼ² = −I for j = 1, 2, 3. These rules make (∑μ γμ∂μ)² equal to the wave operator □ = ∂₀² − ∂₁² − ∂₂² − ∂₃² (our own). The free Dirac operator with mass m is i∑μ γμ∂μ − mI.
+**Definition.** Gamma matrices are four matrices γ₀, γ₁, γ₂, γ₃ with γμγν = −γνγμ for μ ≠ ν. Their squares are γ₀² = I and γⱼ² = −I for j = 1, 2, 3. The free Dirac operator with mass m is i∑μ γμ∂μ − mI.
 
-**Problem.** Each component of a solution to the free Dirac equation satisfies the Klein–Gordon wave equation with the same mass.
+**Problem.** If the free Dirac operator sends ψ to zero, then each component of ψ satisfies the Klein–Gordon equation (□ + m²)ψ = 0. Here □ = ∂₀² − ∂₁² − ∂₂² − ∂₃² is the wave operator.
 
-**How the definition helps.** Multiplying the Dirac operator by its partner with the opposite mass sign gives −(□ + m²), because mixed terms cancel in pairs (our own). So every solution satisfies the Klein–Gordon equation (□ + m²)ψ = 0 in each component (our own).
+**How the definition helps.** The rules for gamma matrices make (∑μ γμ∂μ)² equal to the wave operator □, because mixed terms cancel in pairs (our own). So multiplying the free Dirac operator by its partner with the opposite mass sign gives −(□ + m²) (our own). So every ψ that the free Dirac operator sends to zero satisfies (□ + m²)ψ = 0 in each component (our own).
 
 **Wikipedia:** [Dirac equation](https://en.wikipedia.org/wiki/Dirac_equation). It says: “As a result, any solution to the Dirac equation is also automatically a solution to the Klein–Gordon equation.”
 
@@ -3154,13 +3154,13 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Definition.** The Clifford algebra of a quadratic form Q on V is the unital algebra generated by V with v² = Q(v)1. It is universal for this rule, so every linear map f into a unital algebra with f(v)² = Q(v)1 extends uniquely to a unital algebra map.
 
-**Problem.** The Clifford algebra has an automorphism α sending i(v) to −i(v) and satisfying α² = 1. Over a field of characteristic other than two, its two eigenspaces give its even and odd parts.
+**Problem.** The Clifford algebra has an automorphism α that sends each v in V to −v and satisfies α² = 1. Over a field of characteristic other than two, its two eigenspaces give the even and odd parts.
 
 **How the definition helps.** The map v ↦ −v satisfies the same rule, since (−v)² = v², so it extends to α. Then α² fixes every generator, so it is the identity by uniqueness. Outside characteristic two, (x + α(x))/2 and (x − α(x))/2 give the even and odd parts (our own calculation).
 
 **Wikipedia:** [Clifford algebra](https://en.wikipedia.org/wiki/Clifford_algebra). It says: “the linear map on V defined by v ↦ −v (reflection through the origin) preserves the quadratic form Q and so by the universal property of Clifford algebras extends to an algebra automorphism”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Border rank restores best approximations
 
@@ -3168,11 +3168,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *Rules out counterexamples.* MSC 15A69 (Multilinear algebra, tensor calculus), 15A60. arXiv math.NA. Level 3: graduate.
 
-**Definition.** The rank of a tensor in a finite-dimensional real tensor product is the fewest products of vectors that sum to it. Its border rank is the least r such that it is a limit of tensors of rank at most r, so the tensors of border rank at most r form a closed set.
+**Definition.** The rank of a tensor in a finite-dimensional real tensor product is the fewest products of vectors that sum to it. Its border rank is the least r such that it is a limit of tensors of rank at most r.
 
 **Problem.** For any norm and any r ≥ 0, every tensor has a nearest tensor of border rank at most r. For rank at most r, a nearest tensor can fail to exist.
 
-**How the definition helps.** A minimizing sequence in a closed set is bounded, so a subsequence converges to a nearest point (our own proof). In ℝ² ⊗ ℝ² ⊗ ℝ², the tensor e₂⊗e₁⊗e₁ + e₁⊗e₂⊗e₁ + e₁⊗e₁⊗e₂ has rank three and border rank two. Its distance to rank at most two is zero, but no tensor of that rank attains it.
+**How the definition helps.** The tensors of border rank at most r form the closure of the tensors of rank at most r, so they form a closed set. A minimizing sequence in a closed set is bounded, so a subsequence converges to a nearest point (our own proof). In ℝ² ⊗ ℝ² ⊗ ℝ², the tensor e₂⊗e₁⊗e₁ + e₁⊗e₂⊗e₁ + e₁⊗e₁⊗e₂ has rank three and border rank two. Its distance to rank at most two is zero, but no tensor of that rank attains it.
 
 **Wikipedia:** [Tensor rank decomposition](https://en.wikipedia.org/wiki/Tensor_rank_decomposition). It says: “Therefore, its border rank is 2, which is strictly less than its rank.”
 
@@ -3194,7 +3194,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **nLab:** [divided power algebra](https://ncatlab.org/nlab/show/divided+power+algebra). It says: “We then have the relation (Sₙ(A\*))\* = Γₙ(A)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Derivative matrices bound symmetric border rank
 
@@ -3220,9 +3220,9 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus), 13C05. arXiv math.AC. Level 3: graduate.
 
-**Definition.** The tensor product M ⊗ N of modules over a commutative ring is the module through which every bilinear map out of M × N factors uniquely as a linear map. So linear maps out of M ⊗ N are the same as bilinear maps out of M × N.
+**Definition.** The tensor product M ⊗ N of two modules over a commutative ring is a module with a bilinear map from M × N. Every bilinear map out of M × N factors through it by exactly one linear map. So linear maps out of M ⊗ N are the same as bilinear maps out of M × N.
 
-**Problem.** Let U be a submodule of M. Then (M/U) ⊗ N is the quotient of M ⊗ N by the image of U ⊗ N. This is the right exactness of tensoring with N.
+**Problem.** For a submodule U of M, (M/U) ⊗ N is the quotient of M ⊗ N by the image of U ⊗ N. This is the right exactness of tensoring with N.
 
 **How the definition helps.** Linear maps out of (M/U) ⊗ N are bilinear maps on M × N that vanish on U × N (our own argument). Linear maps out of the quotient of M ⊗ N by the image of U ⊗ N are the same maps. So the universal property identifies the two modules.
 
@@ -3240,13 +3240,13 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Definition.** The exterior algebra of V is the algebra generated by V with v ∧ v = 0 for every v. Every linear map from V into an algebra in which each image squares to zero extends uniquely to an algebra map.
 
-**Problem.** For vector spaces V and W, the n-th exterior power of V ⊕ W is the direct sum over i + j = n of the i-th exterior power of V tensored with the j-th exterior power of W.
+**Problem.** For vector spaces V and W, the n-th exterior power of V ⊕ W splits as a direct sum over i + j = n. The term for (i, j) is the i-th exterior power of V tensored with the j-th exterior power of W.
 
-**How the definition helps.** In the graded tensor product of the two exterior algebras, elements of V and W anticommute, so (v + w)² = 0 (our own argument). So this algebra has the extension property for V ⊕ W and equals its exterior algebra. Taking degree n gives the direct sum.
+**How the definition helps.** Form the graded tensor product of the two exterior algebras, in which elements of V and W anticommute (our own argument). There (v + w)² = v² + vw + wv + w² = 0. So this algebra has the extension property for V ⊕ W and equals its exterior algebra. Taking degree n gives the direct sum.
 
 **nLab:** [exterior algebra](https://ncatlab.org/nlab/show/exterior+algebra). It says: “the identity v ∧ v = 0 for all v ∈ V.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Universal property of exterior algebras gives Λ(V/W) as ΛV modulo W
 
@@ -3262,7 +3262,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **nLab:** [exterior algebra](https://ncatlab.org/nlab/show/exterior+algebra). It says: “Then the exterior algebra ΛV is generated by the elements of V using these operations:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining symmetric algebras as free commutative algebras makes the coproduct coassociative
 
@@ -3278,7 +3278,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **nLab:** [symmetric algebra](https://ncatlab.org/nlab/show/symmetric+algebra). It says: “The symmetric algebra SV of a vector space is the free commutative algebra over V.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Trace matrices encode field multiplication
 
@@ -3286,11 +3286,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15B33 (Matrices over special rings (quaternions, finite fields, etc.)), 15A63. arXiv math.RA, math.NT. Level 3: graduate.
 
-**Definition.** For a degree-n extension L of a finite field k with basis e₁, …, eₙ, each a ∈ L gives the symmetric matrix with entries Tr(aeᵢeⱼ). It is the matrix of the form (x, y) ↦ Tr(axy), which is nondegenerate when a ≠ 0, so the matrix is invertible.
+**Definition.** Let L be a degree-n extension of a finite field k with basis e₁, …, eₙ and trace map Tr: L → k. The trace matrix of an element a of L is the symmetric matrix with entries Tr(aeᵢeⱼ). It is the matrix of the bilinear form (x, y) ↦ Tr(axy).
 
 **Problem.** For every n, there is an n-dimensional space of n-by-n symmetric matrices over a given finite field whose nonzero members are invertible.
 
-**How the definition helps.** The trace form (x, y) ↦ Tr(xy) is nondegenerate because finite field extensions are separable, and multiplication by a ≠ 0 is invertible, so Tr(axy) is nondegenerate too (our own). The map from a to its matrix is linear and injective, so its image is the required n-dimensional space.
+**How the definition helps.** The trace form (x, y) ↦ Tr(xy) is nondegenerate because finite field extensions are separable (our own). Multiplication by a ≠ 0 is invertible, so the form Tr(axy) is nondegenerate too, and the trace matrix of a is invertible (our own). The map from a to its trace matrix is linear and injective, so its image is the required n-dimensional space.
 
 **Paper or page:** [Properties of determinantal polynomials of subspaces of matrices over a finite field](https://arxiv.org/abs/2112.07293v1). It says: “For any positive integer n, there exists an n-dimensional subspace of symmetric matrices”
 
@@ -3304,11 +3304,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A03. arXiv math.OA, quant-ph. Level 3: graduate.
 
-**Definition.** The Choi matrix of a linear map Φ between complex matrix algebras is the block matrix whose (i, j) block is Φ(Eᵢⱼ), where Eᵢⱼ has a single 1 and zeros elsewhere. A Kraus term X ↦ VXV∗ has Choi matrix vv∗, of rank at most one, where v stacks the columns of V (our own).
+**Definition.** The Choi matrix of a linear map Φ between complex matrix algebras is the block matrix whose (i, j) block is Φ(Eᵢⱼ). Here Eᵢⱼ is the matrix with a single 1 in position (i, j). A Kraus term is a map X ↦ VXV∗ for a fixed matrix V.
 
-**Problem.** For a completely positive map between complex matrix algebras, the fewest Kraus terms needed to represent it equals the rank of its Choi matrix.
+**Problem.** Let Φ be a completely positive map between complex matrix algebras: Φ ⊗ id preserves positive semidefinite matrices for identity maps of every size. Then the fewest Kraus terms that sum to Φ equals the rank of its Choi matrix.
 
-**How the definition helps.** So a sum of r Kraus terms has a Choi matrix of rank at most r (our own). Conversely, Choi's theorem makes the Choi matrix positive, and writing it as a sum of rank-many outer products vv∗ gives that many Kraus terms.
+**How the definition helps.** A Kraus term X ↦ VXV∗ has Choi matrix vv∗, of rank at most one, where v stacks the columns of V (our own). So a sum of r Kraus terms has a Choi matrix of rank at most r (our own). Conversely, Choi's theorem makes the Choi matrix positive semidefinite, and writing it as a sum of rank-many outer products vv∗ gives that many Kraus terms.
 
 **Wikipedia:** [Choi's theorem on completely positive maps](https://en.wikipedia.org/wiki/Choi%27s_theorem_on_completely_positive_maps). It says: “any "square root" factorization of the Choi matrix CΦ = B∗B gives a set of Kraus operators.”
 
@@ -3322,9 +3322,9 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition. Confidence: medium.* MSC 15B48 (Positive matrices and their generalizations; cones of matrices). arXiv math.RA, math.CO. Level 3: graduate.
 
-**Definition.** Take a finite acyclic directed planar network with weighted edges, and sources and sinks on two boundary arcs, ordered so that disjoint path families always connect them in order. The path matrix has as (i, j) entry the sum, over paths from source i to sink j, of the product of edge weights.
+**Definition.** Take a finite acyclic directed planar network with weighted edges, with sources and sinks on two boundary arcs. Order them so that vertex-disjoint path families always connect sources to sinks in order. The path matrix has as (i, j) entry the sum, over paths from source i to sink j, of the product of edge weights.
 
-**Problem.** A matrix is totally positive if every square submatrix has positive determinant. With positive edge weights, this holds exactly when every equally sized choice of sources and sinks admits vertex-disjoint connecting paths.
+**Problem.** A matrix is totally positive if every square submatrix has positive determinant. With positive edge weights, the path matrix is totally positive exactly when every equally sized choice of sources and sinks admits vertex-disjoint connecting paths.
 
 **How the definition helps.** The Lindström–Gessel–Viennot lemma makes each minor a sum over vertex-disjoint path families, with a sign from how they match. The boundary order makes every sign positive, so the minor is positive exactly when such a family exists (our own deduction).
 
@@ -3348,7 +3348,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **nLab:** [totally positive matrix](https://ncatlab.org/nlab/show/totally+positive+matrix). It says: “Total positivity implies a number of remarkable properties; for example all eigenvalues are distinct and positive.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Positive limits keep eigenvalues nonnegative
 
@@ -3374,11 +3374,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *Rules out counterexamples.* MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A09. arXiv math.RA. Level 3: graduate.
 
-**Definition.** A nonsingular M-matrix is sI − B with B entrywise nonnegative and s larger than the spectral radius of B, the largest modulus of its eigenvalues. So B/s has spectral radius below one, and its geometric series converges.
+**Definition.** A nonsingular M-matrix is a matrix sI − B with B entrywise nonnegative and s larger than the spectral radius of B. The spectral radius is the largest modulus of an eigenvalue.
 
 **Problem.** A nonsingular M-matrix has an entrywise nonnegative inverse.
 
-**How the definition helps.** Then (sI − B)⁻¹ = (1/s)∑ₖ≥₀ (B/s)ᵏ, and every term is entrywise nonnegative (our own proof). If s only equals the spectral radius, the matrix can be singular: with B the 2 × 2 matrix of ones and s = 2, it sends (1, 1) to zero.
+**How the definition helps.** The matrix B/s has spectral radius below one, so its geometric series converges. So (sI − B)⁻¹ = (1/s)∑ₖ≥₀ (B/s)ᵏ, and every term is entrywise nonnegative (our own proof). If s only equals the spectral radius, the matrix can be singular. With B the 2 × 2 matrix of ones and s = 2, it sends (1, 1) to zero.
 
 **Wikipedia:** [M-matrix](https://en.wikipedia.org/wiki/M-matrix). It says: “A is inverse-positive. That is, A⁻¹ exists and A⁻¹ ≥ 0.”
 
@@ -3392,7 +3392,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *Makes the theorem clean to state or prove.* MSC 15A09 (Theory of matrix inversion and generalized inverses), 15A03, 65F55. arXiv math.NA, math.RA. Level 4: research.
 
-**Definition.** The pseudoinverse M⁺ of any matrix M undoes M from its column space back to its row space, and sends the orthogonal complement of the column space to zero. The generalized Wedderburn formula is A − AX(Y\*AX)⁺Y\*A, the usual formula with (Y\*AX)⁻¹ replaced by (Y\*AX)⁺.
+**Definition.** The pseudoinverse M⁺ of a matrix M undoes M from its column space back to its row space. It sends the orthogonal complement of the column space to zero. The generalized Wedderburn formula is A − AX(Y\*AX)⁺Y\*A, the usual formula with (Y\*AX)⁻¹ replaced by (Y\*AX)⁺.
 
 **Problem.** For matrices A, X and Y of compatible sizes, rank(A − AX(Y\*AX)⁺Y\*A) = rank A − rank(Y\*AX). Here Y\*AX may be singular or even rectangular.
 
@@ -3411,7 +3411,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition. Confidence: medium.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15B33, 15A09. arXiv math.RA. Level 4: research.
 
-**Definition.** For a square matrix A over a unital ring, delete row i and column j to get B, and let r and c be the rest of row i and column j. When B is invertible, the quasideterminant is \|A\|ᵢⱼ = aᵢⱼ − rB⁻¹c, the Schur complement of B.
+**Definition.** Let A be a square matrix over a unital ring. Delete row i and column j to get B, and let r and c be the rest of row i and column j. When B is invertible, the quasideterminant is \|A\|ᵢⱼ = aᵢⱼ − rB⁻¹c, the Schur complement of B.
 
 **Problem.** If all n² quasideterminants of A exist and are invertible, then A is invertible, and the (i, j) entry of A⁻¹ is (\|A\|ⱼᵢ)⁻¹.
 
@@ -3430,11 +3430,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification), 15A30. arXiv math.RA. Level 4: research.
 
-**Definition.** Two pairs (E, Q) of complex square matrices are equivalent when one is (UEV, U⁻ᵀQV) for the other and some invertible U and V, where U⁻ᵀ is the transpose of the inverse. The product EᵀQ then becomes VᵀEᵀQV, so the left change cancels and the right change acts by congruence.
+**Definition.** Pairs (E, Q) and (E₁, Q₁) of complex square matrices are equivalent when E₁ = UEV and Q₁ = U⁻ᵀQV for invertible U and V. Here U⁻ᵀ is the transpose of the inverse of U.
 
 **Problem.** Take two pairs whose first matrices are both invertible. They are equivalent exactly when their products EᵀQ are congruent, meaning one equals VᵀSV for the other product S and some invertible V.
 
-**How the definition helps.** So equivalent pairs have congruent products. Conversely, U = E⁻¹ and V = I reduce each pair to (I, EᵀQ), and on such pairs U = V⁻¹ realizes any congruence while keeping I (our own proof).
+**How the definition helps.** Under equivalence the product EᵀQ becomes VᵀEᵀQV, because the left change U cancels. So equivalent pairs have congruent products. Conversely, U = E⁻¹ and V = I reduce each pair to (I, EᵀQ). On such pairs, U = V⁻¹ realizes any congruence while keeping I (our own proof).
 
 **Paper or page:** [Canonical forms for pairs of matrices associated with Lagrangian and Dirac subspaces](https://arxiv.org/abs/2510.25631v1). It says: “EᵀQ (respectively, E∗Q) is ᵀ-congruent (respectively, ∗-congruent) to E₁ᵀQ₁ (respectively, E₁∗Q₁).”
 
@@ -3448,11 +3448,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 15A22 (Matrix pencils), 15A54, 65H17. arXiv math.NA, math.RA. Level 4: research.
 
-**Definition.** A linear system matrix with blocks (A, B) and (−C, D), with A(λ) regular, linearizes a rational matrix when its transfer matrix D + CA⁻¹B equals that matrix. It is strongly minimal when \[A B\] has full row rank and the stacked A, C have full column rank at every finite point. At infinity the same rank tests apply to the coefficients of λ.
+**Definition.** A linear system matrix has blocks (A, B) and (−C, D) of degree at most one in λ, with det A(λ) not identically zero. It linearizes a rational matrix R when its transfer matrix D + CA⁻¹B equals R. It is strongly minimal when \[A B\] has full row rank and the stacked A, C have full column rank, at every λ including infinity.
 
 **Problem.** Every rational matrix has a strongly minimal linearization, built from its Laurent expansion at infinity. If the matrix is Hermitian, skew-Hermitian, para-Hermitian or para-skew-Hermitian, the linearization can keep that structure.
 
-**How the definition helps.** Strong minimality is the condition that every rational matrix can meet, through a pencil built from its Laurent expansion at infinity. Earlier structure-preserving linearizations did not work for every structured rational or polynomial matrix. The rank conditions at infinity let the pencil carry the matrix's structure at infinity as well (our own).
+**How the definition helps.** Full rank at every point, infinity included, means that the linear system matrix hides no zero or pole of the rational matrix (our own). At infinity, the rank tests apply to the coefficients of λ. Every rational matrix meets this condition, through a linear system matrix built from its Laurent expansion at infinity. That construction keeps each of the four structures, which earlier constructions did not do for every rational matrix.
 
 **Paper or page:** [Strongly minimal self-conjugate linearizations for polynomial and rational matrices](https://arxiv.org/abs/2110.12470v1). It says: “The fact that they are valid for any rational matrix is an improvement on any other previous approach for constructing other classes of structure preserving linearizations”
 
@@ -3467,11 +3467,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *Rules out counterexamples.* MSC 15A24 (Matrix equations and identities), 15A22, 34A30. arXiv math.NA. Level 4: research.
 
-**Definition.** For square complex matrices B and C, a solvent is a matrix X with X² + BX + C = 0. Two solvents X and Z form a complete pair when X − Z is invertible, so their exponentials can match any initial position and velocity.
+**Definition.** For square complex matrices B and C, a solvent is a matrix X with X² + BX + C = 0. Two solvents X and Z form a complete pair when X − Z is invertible.
 
 **Problem.** Consider x″ + Bx′ + Cx = f. A complete pair X, Z reduces the initial value problem to computing the matrix exponentials exp(Xt) and exp(Zt).
 
-**How the definition helps.** The solution exp(Xt)a + exp(Zt)b matches any initial data: solve (X − Z)a = x′(0) − Zx(0) and set b = x(0) − a (our own argument). Convolving the forcing with (exp(Xt) − exp(Zt))(X − Z)⁻¹ adds the solution with zero initial data (our own). For the scalar equation x″ = 0 the only solvent is zero, and exponentials miss the solution x = t (our own example).
+**How the definition helps.** The function exp(Xt)a + exp(Zt)b solves the unforced equation and matches any initial data (our own argument). To match, solve (X − Z)a = x′(0) − Zx(0) and set b = x(0) − a. Convolving the forcing with (exp(Xt) − exp(Zt))(X − Z)⁻¹ adds the solution with zero initial data (our own). For the scalar equation x″ = 0 the only solvent is zero, and exponentials miss the solution x = t (our own example).
 
 **Paper or page:** [A complete pair of solvents of a quadratic matrix pencil](https://arxiv.org/abs/2405.07210v1). It says: “Knowing a complete pair of solvents X and Z allows us to reduce the solution of the initial value problem to the calculation of two matrix exponentials”
 
@@ -3487,9 +3487,9 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Definition.** For three Hermitian matrices A₁, A₂, A₃ of the same size, the joint numerical range is the image of the unit sphere under x ↦ (x\*A₁x, x\*A₂x, x\*A₃x).
 
-**Problem.** Suppose a sum of generalized Rayleigh quotients depends on a unit vector only through this triple. Its global minimizers on the sphere are the vectors whose triple globally minimizes the induced objective on the range, and local minima on the range lift to the sphere, but not conversely.
+**Problem.** Suppose a sum of generalized Rayleigh quotients depends on a unit vector only through this triple. Its global minimizers are the vectors whose triple minimizes the induced objective on the range, and local minimizers on the range lift to the sphere.
 
-**How the definition helps.** The range is exactly the image of the sphere and the objective is a function on it, so global minima correspond (our own). Continuity of the map lifts local minima from the range, while some local minima on the sphere have no counterpart there and so disappear (our own). The paper also uses convexity of the range to describe the optimum by a nonlinear eigenvalue problem.
+**How the definition helps.** The joint numerical range is exactly the image of the sphere and the objective is a function on it, so global minima correspond (our own). Continuity of the map lifts local minima from the range, while some local minima on the sphere have no counterpart there and so disappear (our own).
 
 **Paper or page:** [Eigenvalue backward errors of Rosenbrock systems and optimization of sums of Rayleigh quotient](https://arxiv.org/abs/2407.03784v1). It says: “This reformulation eliminates certain local minimizers of the original SRQ2 minimization and allows for convenient visualization of the solution.”
 
@@ -3503,7 +3503,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.AG. Level 4: research.
 
-**Definition.** View a complex symmetric tensor of degree at least two as a homogeneous polynomial. Its symmetric geometric rank is the codimension of the set where all its first partial derivatives vanish, that is, the number of variables minus that set's dimension.
+**Definition.** View a complex symmetric tensor of degree at least two as a homogeneous polynomial. Its symmetric geometric rank is the codimension of the set where all its first partial derivatives vanish. The codimension is the number of variables minus the dimension of that set.
 
 **Problem.** Symmetric geometric rank adds when two symmetric tensors of the same degree use disjoint variable sets.
 
@@ -3521,11 +3521,11 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 *True by definition.* MSC 15B48 (Positive matrices and their generalizations; cones of matrices). arXiv math.RA. Level 4: research.
 
-**Definition.** Orient the edges of a rectangular grid left and down, give each edge a positive weight, and put row entrances on the right and column exits below. The path matrix has entry (i, j) equal to the weighted sum of directed paths from entrance i to exit j. By Lindström's lemma, each minor is a sum of positive weights of disjoint path families.
+**Definition.** Orient the edges of a rectangular grid left and down, and give each edge a positive weight. Put row entrances on the right and column exits below. The path matrix has entry (i, j) equal to the sum, over directed paths from entrance i to exit j, of the product of edge weights.
 
-**Problem.** Every totally positive matrix can gain a top row while keeping all minors positive.
+**Problem.** Every totally positive matrix, one with all minors positive, can gain a top row and stay totally positive.
 
-**How the definition helps.** Every totally positive matrix is the path matrix of such a grid, by the positive grid parametrization theorem. Adding a top row of positively weighted edges adds a new matrix row and leaves old paths alone, since paths cannot climb. Every minor of the larger grid has a disjoint path family (our own argument), so Lindström's lemma makes it positive.
+**How the definition helps.** Every totally positive matrix is the path matrix of such a grid, by the positive grid parametrization theorem. Adding a top row of positively weighted edges adds a new matrix row and leaves old paths alone, since paths cannot climb. Lindström's lemma writes each minor as a sum of positive weights of disjoint path families. Every minor of the larger grid has such a family, so it is positive (our own argument).
 
 **Paper or page:** [Scaffoldings of Totally Positive Matrices and Line Insertion](https://arxiv.org/abs/2109.06369v1). It says: “the matrix X′ obtained from X by adding \[x₀₁ x₀₂ ⋯ x₀ₙ\] above the first row is totally positive.”
 

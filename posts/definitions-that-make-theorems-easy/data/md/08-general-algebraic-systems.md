@@ -4,11 +4,11 @@
 
 *Rules out counterexamples.* MSC 08A05 (Structure theory of algebraic structures). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** Treat a named constant as an operation on zero inputs. A homomorphism is a map that preserves each operation, including those with no inputs.
+**Definition.** A nullary operation is an operation with no inputs, so it names one constant element. A homomorphism is a map that preserves each operation, including the nullary ones.
 
 **Problem.** Every homomorphism between monoids preserves the unit as well as multiplication.
 
-**How the definition helps.** Treating the unit as a constant makes unit preservation one case of operation preservation. Without it, a map can preserve multiplication but not the unit (our own example). Send the sole element of the trivial monoid to 0 in the multiplicative monoid {0, 1}.
+**How the definition helps.** The unit of a monoid is a nullary operation, so unit preservation is one case of operation preservation. Without it, a map can preserve multiplication but not the unit (our own example). Send the sole element of the trivial monoid to 0 in the multiplicative monoid {0, 1}.
 
 **Wikipedia:** [Universal algebra](https://en.wikipedia.org/wiki/Universal_algebra). It says: “if e is a constant (nullary operation)”
 
@@ -22,7 +22,7 @@
 
 *Rules out counterexamples.* MSC 08A30 (Subalgebras, congruence relations). arXiv math.LO. Level 2: later undergraduate.
 
-**Definition.** A congruence is an equivalence relation for which replacing inputs by equivalent inputs gives equivalent outputs. So an operation on classes can use any representatives, and the class of the result does not depend on the choice.
+**Definition.** A congruence on an algebra is an equivalence relation such that every operation sends equivalent inputs to equivalent outputs.
 
 **Problem.** Every congruence defines a quotient algebra, and the map sending an element to its class preserves all operations.
 
@@ -32,7 +32,7 @@
 
 **Paper or page:** [Absolute Value induces Equivalence not Compatible with Integer Addition](https://proofwiki.org/wiki/Absolute_Value_induces_Equivalence_not_Compatible_with_Integer_Addition). It says: “Then R is not a congruence relation for integer addition.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Quasi-identities capture cancellation
 
@@ -48,7 +48,7 @@
 
 **Wikipedia:** [Variety (universal algebra)](https://en.wikipedia.org/wiki/Variety_%28universal_algebra%29). It says: “However, they do form a quasivariety as the implication defining the cancellation property is an example of a quasi-identity.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Torsion-free groups need quasi-identities
 
@@ -64,7 +64,7 @@
 
 **Wikipedia:** [Quasivariety](https://en.wikipedia.org/wiki/Quasivariety). It says: “Every variety is a quasivariety by virtue of an equation being a quasi-identity for which n = 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finitary closure makes subalgebra lattices algebraic
 
@@ -72,11 +72,11 @@
 
 *True by definition.* MSC 08A30 (Subalgebras, congruence relations), 06B23. arXiv math.RA. Level 3: graduate.
 
-**Definition.** A closure operator c on subsets is finitary if c(A) is the union of c(F) over the finite subsets F of A, as subalgebra generation is. A lattice element is compact if, whenever it lies below a join, it lies below the join of finitely many of the joined elements.
+**Definition.** A closure operator c on subsets is finitary if c(A) is the union of c(F) over the finite subsets F of A. A lattice element is compact if, whenever it lies below a join, it lies below the join of finitely many of the joined elements. A complete lattice is algebraic if every element is a join of compact elements.
 
-**Problem.** The subalgebras of a finitary algebra form an algebraic lattice when all subsets closed under its operations count as subalgebras. Its compact elements are exactly the finitely generated subalgebras.
+**Problem.** Let each operation of an algebra take finitely many inputs, and count all subsets closed under the operations as subalgebras. Then the subalgebras form an algebraic lattice, whose compact elements are exactly the finitely generated subalgebras.
 
-**How the definition helps.** Generation is finitary because each generated element uses finitely many inputs, so finitely generated subalgebras are compact and generate the lattice. If a join contains finitely many generators, finitely many joined subalgebras already supply them (our own argument). Conversely, a compact subalgebra is the join of its finitely generated parts, so finitely many suffice.
+**How the definition helps.** Subalgebra generation is a finitary closure operator, because each generated element uses finitely many inputs. So if a join contains finitely many generators, finitely many joined subalgebras already supply them, and finitely generated subalgebras are compact (our own argument). Each subalgebra is the join of its finitely generated parts, so the lattice is algebraic. A compact subalgebra lies below finitely many of these parts, so it is finitely generated.
 
 **Wikipedia:** [Closure operator](https://en.wikipedia.org/wiki/Closure_operator). It says: “Given a finitary closure operator on a set, the closures of finite sets are exactly the compact elements of the set C of closed sets. It follows that C is an algebraic poset.”
 
@@ -100,7 +100,7 @@
 
 **Wikipedia:** [Congruence relation](https://en.wikipedia.org/wiki/Congruence_relation). It says: “A congruence relation on the structure is then defined as an equivalence relation that is also compatible.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Discriminators build all finite operations
 
@@ -116,7 +116,7 @@
 
 **Paper or page:** [Proof complexity of universal algebra in a CSP dichotomy proof](https://arxiv.org/abs/2403.06704). It says: “A finite algebra is polynomially complete if and only if it has the ternary discriminator as a polynomial operation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Free generators recover natural operations
 
@@ -124,7 +124,7 @@
 
 *True by definition.* MSC 08A40 (Operations and polynomials in algebraic structures, primal algebras). arXiv math.LO. Level 3: graduate.
 
-**Definition.** A natural n-input operation picks a function f<sub>A</sub> on n-tuples in each algebra A of a variety and commutes with every homomorphism h. That is, h(f<sub>A</sub>(a)) = f<sub>B</sub>(h(a)), with h acting coordinatewise.
+**Definition.** A variety is a class of algebras defined by equations. A natural n-input operation on a variety picks a function f<sub>A</sub> on n-tuples in each algebra A and commutes with every homomorphism h. That is, h(f<sub>A</sub>(a)) = f<sub>B</sub>(h(a)), with h acting coordinatewise.
 
 **Problem.** In a variety, every natural n-input operation is given by a term. The term is unique up to the equations that hold in the variety.
 
@@ -132,7 +132,7 @@
 
 **nLab:** [Malcev variety](https://ncatlab.org/nlab/show/Malcev+variety). It says: “may be identified with elements of F(n), the free T-algebra on n generators”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Majority operations reconstruct from pairs
 
@@ -158,7 +158,7 @@
 
 *True by definition.* MSC 08A40 (Operations and polynomials in algebraic structures, primal algebras), 08A30. arXiv math.RA, math.LO. Level 3: graduate.
 
-**Definition.** Two algebras on the same set are term equivalent if each basic operation of either is a term operation of the other, built from basic operations and constants. So both algebras have the same term operations.
+**Definition.** Two algebras on the same set are term equivalent if each basic operation of either is a term operation of the other. A term operation is a composite of basic operations and coordinate projections.
 
 **Problem.** Term equivalent algebras have the same subalgebras, congruences and endomorphisms.
 
@@ -166,7 +166,7 @@
 
 **Wikipedia:** [Clone (algebra)](https://en.wikipedia.org/wiki/Clone_%28algebra%29), [Functional completeness](https://en.wikipedia.org/wiki/Functional_completeness). It says: “If A and B are algebras with the same carrier such that every basic function of A is a term function in B and vice versa, then A and B have the same clone.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Matching endpoints lets graph limits carry composition
 
@@ -182,7 +182,7 @@
 
 **nLab:** [essentially algebraic theory](https://ncatlab.org/nlab/show/essentially+algebraic+theory). It says: “As the domains of the operations are given by the solutions to equations, they may be understood using the notion of equalizer.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Pp-definitions are reductions between constraint problems
 
@@ -190,11 +190,11 @@
 
 *True by definition. Confidence: medium.* MSC 08A70 (Applications of universal algebra in computer science), 03C13, 68Q25. arXiv cs.CC, cs.LO. Level 3: graduate.
 
-**Definition.** A primitive positive formula is built from atomic relations and equality using only conjunction and existential quantifiers, so it is a gadget of constraints with hidden variables. A promise template (A, B) pp-defines (A′, B′) on the same domains if one such formula per new relation defines it in A′ from A and in B′ from B.
+**Definition.** A primitive positive (pp) formula is built from atomic relations and equality using only conjunction and existential quantifiers. A promise template is a pair (A, B) of relational structures with the same relation names and a homomorphism from A to B. It pp-defines (A′, B′) on the same domains if one pp formula per new relation defines that relation in A′ from A and in B′ from B.
 
-**Problem.** If a template (A, B) pp-defines (A′, B′), then PCSP(A′, B′) reduces to PCSP(A, B) in logarithmic space. In particular, adding a pp-definable relation to A does not make CSP(A) harder.
+**Problem.** If a promise template (A, B) pp-defines (A′, B′), then PCSP(A′, B′) reduces to PCSP(A, B) in logarithmic space. Here PCSP(A, B) is the problem of telling the instances satisfiable in A from those not satisfiable in B.
 
-**How the definition helps.** Each new constraint can be replaced by its defining gadget, with fresh variables for the existential witnesses (our own reduction). Witnesses extend each satisfying assignment, and restricting a solution recovers one, on either side of the template. Equalities merge variables, which logarithmic-space undirected connectivity handles, and fixed formulas let a logarithmic-space transducer list the constraints.
+**How the definition helps.** Replace each new constraint by its defining pp formula, read as a group of old constraints with fresh variables for the existential witnesses (our own reduction). Witnesses extend each satisfying assignment, and restricting a solution recovers one, on either side of the template. Equalities merge variables, which logarithmic-space undirected connectivity handles, and fixed formulas let a logarithmic-space transducer list the constraints. With A = B, this shows that adding a pp-definable relation to A does not make CSP(A) harder (our own).
 
 **Paper or page:** [1-in-3 vs. Not-All-Equal: Dichotomy of a broken promise](https://arxiv.org/abs/2302.03456), [Generalisations of Matrix Partitions : Complexity and Obstructions](https://arxiv.org/abs/2107.13809). It says: “Suppose the template (A,B) pp-defines (A′, B′). Then PCSP(A′, B′) reduces to PCSP(A, B) in logarithmic space.”
 
@@ -211,7 +211,7 @@
 
 **Definition.** A Mal'cev term is a ternary term t satisfying t(x,y,y) = x and t(x,x,y) = y for all x and y.
 
-**Problem.** In a variety with a Mal'cev operation, every reflexive relation that is a subalgebra is a congruence. Any two congruences permute, and the congruence lattice of each algebra is modular.
+**Problem.** On an algebra A with a Mal'cev term, every reflexive relation that is a subalgebra of A × A is a congruence. Any two congruences α and β permute, meaning α∘β = β∘α, and the congruence lattice is modular.
 
 **How the definition helps.** Closure under t gives symmetry from (x,x), (x,y), (y,y) ↦ (y,x) and transitivity from (x,y), (y,y), (y,z) ↦ (x,z) (our own proof). From x α y β z, the element t(x,y,z) is β-related to x and α-related to z, so congruences permute. Permuting equivalence relations always form a modular lattice.
 
@@ -245,9 +245,9 @@
 
 *True by definition.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.LO. Level 3: graduate.
 
-**Definition.** In a quasivariety, the algebra presented by generators X and equations Σ is the most general member generated by X in which Σ holds. It is the free algebra on X modulo the least congruence that imposes Σ with a quotient in the quasivariety.
+**Definition.** A quasivariety is a class of algebras defined by implications between equations. In it, the algebra presented by generators X and equations Σ is the most general member generated by X in which Σ holds. It is the free algebra on X modulo the least congruence that imposes Σ with a quotient in the quasivariety.
 
-**Problem.** An equation follows from the assumptions in a quasivariety exactly when its two sides agree on the named generators in this quotient.
+**Problem.** An equation in the variables X follows from Σ in a quasivariety exactly when its two sides are equal in the algebra presented by X and Σ. Here follows means that the equation holds under every assignment into a member that satisfies Σ.
 
 **How the definition helps.** Every assignment satisfying Σ in a member factors through the presented algebra, so equations true there hold under every such assignment. It factors because the induced homomorphism's kernel imposes Σ and its image lies in the quasivariety (our own proof). Conversely, the generators of the presented algebra themselves satisfy Σ.
 
@@ -271,7 +271,7 @@
 
 **nLab:** [Malcev variety](https://ncatlab.org/nlab/show/Malcev+variety). It says: “If T is a Malcev theory, then any internal reflexive relation in T-Alg is an internal equivalence relation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Profinite powers detect finite groups
 
@@ -299,11 +299,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 08B10 (Congruence modularity, congruence distributivity). arXiv math.RA. Level 3: graduate.
 
-**Definition.** Congruences on an algebra are distributive when C ∩ (D ∨ E) = (C ∩ D) ∨ (C ∩ E) always, where D ∨ E is the least congruence containing both. On A × B, apply this to the kernels P and Q of the two projections, which intersect in equality.
+**Definition.** The congruences of an algebra are distributive if C ∩ (D ∨ E) = (C ∩ D) ∨ (C ∩ E) for all congruences C, D and E. Here D ∨ E is the least congruence containing both.
 
-**Problem.** Suppose intersections distribute over joins of congruences on A × B. Then every congruence on A × B compares the two coordinates by separate congruences on A and B.
+**Problem.** Suppose the congruences of A × B are distributive. Then every congruence on A × B compares the two coordinates by separate congruences on A and B.
 
-**How the definition helps.** Distributivity splits C as (C ∨ P) ∩ (C ∨ Q), since P ∩ Q is equality. Each join contains a projection kernel, so it compares one coordinate by a congruence on that factor (our own proof). In the group ℤ/2 × ℤ/2, the diagonal subgroup's congruence compares coordinate sums, which no pair of separate tests expresses.
+**How the definition helps.** Let P and Q be the kernels of the two projections of A × B, which intersect in equality. Distributivity splits each congruence C as (C ∨ P) ∩ (C ∨ Q). Each join contains a projection kernel, so it compares one coordinate by a congruence on that factor (our own proof). In the group ℤ/2 × ℤ/2, the diagonal subgroup’s congruence compares coordinate sums, which no pair of separate tests expresses.
 
 **Paper or page:** [Cross-Relation is Congruence Relation](https://proofwiki.org/wiki/Cross-Relation_is_Congruence_Relation). It says: “The cross-relation ⊠ is a congruence relation on ⟨S₁ × S₂, ⊕⟩.”
 
@@ -353,11 +353,11 @@
 
 *True by definition.* MSC 08B20 (Free algebras). arXiv math.RA. Level 3: graduate.
 
-**Definition.** The variety generated by an algebra A is the class of algebras satisfying every equation valid in A. So two terms in n variables are equal in its free algebra exactly when they define the same n-input function on A.
+**Definition.** The variety generated by an algebra A is the class of algebras satisfying every equation valid in A.
 
 **Problem.** Every finitely generated member of the variety generated by a finite algebra is finite.
 
-**How the definition helps.** A finite algebra has only finitely many n-input functions, so the free algebra on n generators is finite (our own proof). Every n-generated member is a quotient of this free algebra.
+**How the definition helps.** Two terms in n variables are equal in the free algebra of the variety exactly when they define the same n-input function on A. A finite algebra has only finitely many n-input functions, so the free algebra on n generators is finite (our own proof). Every n-generated member is a quotient of this free algebra.
 
 **Wikipedia:** [Locally finite variety](https://en.wikipedia.org/wiki/Locally_finite_variety). It says: “One calls a variety locally finite if every finitely generated algebra has finite cardinality”
 
@@ -397,7 +397,7 @@
 
 **nLab:** [Jónsson-Tarski algebra](https://ncatlab.org/nlab/show/J%C3%B3nsson-Tarski+algebra). It says: “Any two Jónsson-Tarski algebras freely generated from finite non empty sets are isomorphic.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Terminating decomposition makes magmas free
 
@@ -423,15 +423,15 @@
 
 *Rules out counterexamples.* MSC 08B25 (Products, amalgamated products, and other kinds of limits and colimits). arXiv math.CT, math.RA. Level 3: graduate.
 
-**Definition.** Parallel homomorphisms f, g from A to B form a reflexive pair if they share a section. This is a homomorphism s from B to A with fs = gs = id<sub>B</sub>.
+**Definition.** Parallel homomorphisms f, g from A to B form a reflexive pair if they share a section. This is a homomorphism s from B to A with fs = gs = id<sub>B</sub>. The coequalizer of f and g is the most general quotient algebra of B that merges f(a) with g(a) for every a.
 
-**Problem.** Consider algebras defined by equations using operations with finitely many inputs. For a reflexive pair, the underlying set of its coequalizer is the set quotient identifying the paired outputs.
+**Problem.** Consider algebras defined by equations using operations with finitely many inputs. For a reflexive pair, the underlying set of the coequalizer is the set quotient of B that merges f(a) with g(a) for every a.
 
-**How the definition helps.** The section lifts fixed inputs b to s(b), so a step f(a) \~ g(a) can change one input of an operation (our own proof). Hence the generated equivalence respects operations, but without a section this fails: send the free generator x to a and to b in the free monoid on a, b. The set quotient merges a with b but keeps ab and bb apart.
+**How the definition helps.** The section lifts fixed inputs b to s(b), so a step f(a) \~ g(a) can change one input of an operation (our own proof). Hence the generated equivalence respects the operations. Without a section this fails: send the free generator x to a and to b in the free monoid on a, b. The set quotient merges a with b but keeps ab and bb apart.
 
 **nLab:** [cocompleteness of varieties of algebras](https://ncatlab.org/nlab/show/cocompleteness+of+varieties+of+algebras). It says: “If T is a finitary monad defined on a cocomplete cartesian closed category X, then T preserves reflexive coequalizers”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Malcev terms match quotient classes
 
@@ -439,15 +439,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 08B26 (Subdirect products and subdirect irreducibility). arXiv math.RA. Level 3: graduate.
 
-**Definition.** A subdirect product of A and B is a subalgebra R of A × B whose projections are onto. A Malcev variety has a term p with p(x,x,z) = z and p(x,z,z) = x, so R contains (a, v) whenever it contains (a, u), (b, u) and (b, v).
+**Definition.** A subdirect product of A and B is a subalgebra R of A × B whose projections are onto. A Malcev variety is a variety with a term p such that p(x,x,z) = z and p(x,z,z) = x.
 
 **Problem.** In a Malcev variety, every subdirect product R of two algebras A and B comes from an isomorphism between quotients A/α and B/β. A pair (a, b) lies in R exactly when this isomorphism sends the class of a to the class of b.
 
-**How the definition helps.** This rectangle rule makes R match whole classes (our own proof). On A, relate two elements when they share a partner in B, and similarly on B; the rectangle rule makes these equivalences with matching classes. Closure under the operations makes them congruences and the matching an isomorphism.
+**How the definition helps.** Applying p to pairs (a, u), (b, u), (b, v) of R gives (a, v), so R obeys a rectangle rule: it contains (a, v) too (our own proof). On A, relate two elements when they share a partner in B, and similarly on B. This rectangle rule makes these relations equivalences with matching classes. Closure under the operations makes them congruences and the matching an isomorphism.
 
 **Wikipedia:** [Goursat's lemma](https://en.wikipedia.org/wiki/Goursat%27s_lemma). It says: “It can be stated more generally in a Goursat variety (and consequently it also holds in any Maltsev variety)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### One pair detects subdirect irreducibility
 
@@ -491,15 +491,15 @@
 
 *True by definition.* MSC 08B30 (Injectives, projectives). arXiv math.LO. Level 3: graduate.
 
-**Definition.** An algebra P is a retract of F if homomorphisms i from P to F and r from F to P satisfy ri = id<sub>P</sub>. A free algebra lifts maps through surjections, because each generator's image has a preimage to send the generator to.
+**Definition.** An algebra P is a retract of F if homomorphisms i from P to F and r from F to P satisfy ri = id<sub>P</sub>. P lifts maps through surjections if every homomorphism g from P to C factors as g = qh through every surjective homomorphism q from B onto C.
 
 **Problem.** In a variety of algebras, every retract of a free algebra lifts maps through surjective homomorphisms.
 
-**How the definition helps.** Lift for the free algebra, then transfer to P through the retraction (our own proof). Precompose the given map with r, lift the result by choosing preimages of the generators' images, and compose the lift with i. This lifts the original map because ri = id<sub>P</sub>.
+**How the definition helps.** A free algebra lifts maps through surjections: send each generator to a preimage of its image. For a retract P, precompose the given map with r, lift the result from the free algebra, and compose the lift with i (our own proof). This lifts the original map because ri = id<sub>P</sub>.
 
 **Paper or page:** [Generalization of terms via universal algebra](https://arxiv.org/abs/2502.18259). It says: “If a class of algebras K contains all its free algebras, an algebra P is projective in K if and only if it is a retract of a free algebra in K.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Regular epimorphisms recover algebra surjections
 
@@ -515,7 +515,7 @@
 
 **nLab:** [regular epimorphism](https://ncatlab.org/nlab/show/regular+epimorphism), [epimorphism](https://ncatlab.org/nlab/show/epimorphism). It says: “the inclusion ℤ → ℚ is an epimorphism of rings, and of commutative rings.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Relative congruences keep quotients torsion-free
 
@@ -531,7 +531,7 @@
 
 **Wikipedia:** [Quasivariety](https://en.wikipedia.org/wiki/Quasivariety). It says: “K contains a trivial algebra and is closed under isomorphisms, subalgebras, direct products, and ultraproducts.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Clone inclusions detect formula definability
 
@@ -539,7 +539,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 08A40 (Operations and polynomials in algebraic structures, primal algebras). arXiv math.LO. Level 4: research.
 
-**Definition.** A polymorphism of a structure is an operation that preserves every basic relation: applied coordinatewise to member tuples, it gives a member tuple. Primitive positive formulas use atomic relations, equality, conjunction and existential quantifiers, with falsity allowed for the empty relation, and they only build relations that every polymorphism still preserves.
+**Definition.** A polymorphism of a structure is an operation that preserves every basic relation: applied coordinatewise to member tuples, it gives a member tuple. A primitive positive formula is built from basic relations, equality and falsity by conjunction and existential quantifiers.
 
 **Problem.** Take two relational structures on the same finite set. The first defines every relation of the second by primitive positive formulas exactly when its polymorphisms preserve those relations.
 
@@ -557,11 +557,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 08A70 (Applications of universal algebra in computer science), 08A40, 68Q25. arXiv cs.CC, math.RA. Level 4: research.
 
-**Definition.** An L-input polymorphism from H to H̃ is a homomorphism from Hᴸ to H̃. For odd L ≥ 3 it is alternating if it behaves like the integer sum x₁ − x₂ + x₃ − ⋯ + x<sub>L</sub> (our own picture). That is, permuting the odd positions or the even positions never changes its value, and neither does replacing equal last two inputs by any other equal pair.
+**Definition.** For relational structures H and H̃, an L-input polymorphism from H to H̃ is a homomorphism from the power Hᴸ to H̃. For odd L ≥ 3 it is alternating if permuting the odd positions, or the even positions, never changes its value. Replacing equal last two inputs by another equal pair must not change its value either.
 
-**Problem.** Fix a finite promise template (H,H̃). The affine integer programming relaxation solves PCSP(H,H̃) exactly when alternating polymorphisms exist for every odd arity L ≥ 3.
+**Problem.** For finite H that maps homomorphically to H̃, PCSP(H,H̃) asks to tell inputs that map to H from inputs that do not map to H̃. Affine integer programming, which relaxes the constraints to linear equations over the integers, solves it exactly when alternating polymorphisms exist for every odd L ≥ 3.
 
-**How the definition helps.** Alternating polymorphisms have the symmetries and cancellation of the alternating integer sums that the relaxation solves (our own explanation). The affine integer programming characterization of Barto, Bulín, Krokhin and Opršal turns correctness into existence of these operations at every odd arity.
+**How the definition helps.** An alternating polymorphism has the symmetries and cancellation of the integer sum x₁ − x₂ + x₃ − ⋯ + x<sub>L</sub>, the kind of sum that the relaxation solves (our own explanation). The affine integer programming characterization of Barto, Bulín, Krokhin and Opršal turns correctness into existence of these operations at every odd L.
 
 **Paper or page:** [Approximate Graph Colouring and Crystals](https://arxiv.org/abs/2210.08293). It says: “AIP solves PCSP(H, H̃) if and only if there exist L-ary alternating polymorphisms from H to H̃ for any odd L ≥ 3.”
 
@@ -576,9 +576,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 08A70 (Applications of universal algebra in computer science), 08A40, 68Q25. arXiv cs.CC, math.RA. Level 4: research.
 
-**Definition.** A polymorphism of a structure A is a map from Aⁿ to A that preserves every relation of A coordinatewise, and Pol(A) is the set of them. A polymorphism f is cyclic when rotating its inputs one place never changes its value: f(x₁, x₂, …, xₙ) = f(x₂, …, xₙ, x₁).
+**Definition.** A polymorphism of a structure A is a map from Aⁿ to A that preserves every relation of A coordinatewise. A polymorphism f is cyclic when rotating its inputs one place never changes its value: f(x₁, x₂, …, xₙ) = f(x₂, …, xₙ, x₁).
 
-**Problem.** Let A be a finite relational structure. Then CSP(A) is solvable in polynomial time if Pol(A) contains a cyclic polymorphism of arity at least 2, and NP-hard otherwise.
+**Problem.** Let A be a finite relational structure, and let CSP(A) ask whether a given finite structure maps homomorphically to A. Then CSP(A) is solvable in polynomial time if A has a cyclic polymorphism with at least 2 inputs, and NP-hard otherwise.
 
 **How the definition helps.** A single cyclic symmetry is the feature whose presence separates tractable templates from NP-hard ones (our own explanation). The finite CSP dichotomy theorem of Bulatov and Zhuk, in its cyclic polymorphism form, gives both conclusions.
 
@@ -596,9 +596,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 08A70 (Applications of universal algebra in computer science), 08A40, 68Q25. arXiv cs.CC, math.RA. Level 4: research.
 
-**Definition.** A minor of an n-input operation f gives each input one of m variables, so inputs may be merged or permuted and some variables may go unused. A minion homomorphism is an arity-preserving map between sets of operations closed under minors, and it commutes with taking minors: the image of a minor of f is the same minor of the image of f.
+**Definition.** A minor of an n-input operation f assigns one of m variables to each input, so it may merge or permute inputs. A minion is a set of operations closed under minors, such as the polymorphisms Pol(A,A′), the homomorphisms from powers Aⁿ to A′. A minion homomorphism is a map between minions that keeps the number of inputs and commutes with taking minors.
 
-**Problem.** For finite promise templates, PCSP(A,A′) gadget-reduces to PCSP(B,B′) exactly when a minion homomorphism sends Pol(B,B′) into Pol(A,A′).
+**Problem.** For finite A that maps homomorphically to A′, PCSP(A,A′) asks to tell inputs that map to A from inputs that do not map to A′. For two such pairs, PCSP(A,A′) reduces to PCSP(B,B′) by a gadget reduction exactly when a minion homomorphism sends Pol(B,B′) to Pol(A,A′).
 
 **How the definition helps.** A gadget reduction replaces each constraint by a pattern of constraints on renamed variables, and renaming variables in constraints matches taking minors of polymorphisms (our own explanation). The characterization of Barto, Bulín, Krokhin and Opršal turns such a reduction into a minion homomorphism in the reverse direction.
 
@@ -615,15 +615,15 @@
 
 *Rules out counterexamples.* MSC 08A70 (Applications of universal algebra in computer science). arXiv math.LO. Level 4: research.
 
-**Definition.** To name the constants of a finite core C, add the one-element relation {a} for each element a of C. A polymorphism preserves every basic relation coordinatewise, so on the constant tuple (a,…,a), whose entries lie in {a}, it must return a.
+**Definition.** A finite structure C is a core if every homomorphism from C to itself is a bijection. To name the constants of C, add the one-element relation {a} for each element a of C. A polymorphism is an operation that preserves every basic relation coordinatewise.
 
-**Problem.** Naming all elements of a finite core forces each polymorphism f to satisfy f(a,…,a) = a. For a fixed finite relational signature, this preserves the constraint problem up to polynomial-time reductions in both directions.
+**Problem.** Naming the constants of a finite core forces each polymorphism f to satisfy f(a,…,a) = a. With finitely many relations, the problem of deciding which finite structures map to the core keeps its complexity, up to polynomial-time reductions in both directions.
 
-**How the definition helps.** Preserving the singleton {a} forces f(a,…,a) = a (our own explanation). For example, swapping two elements preserves equality but preserves neither singleton (our own example). The cited core theorem gives polynomial-time reductions between the two constraint problems in both directions.
+**How the definition helps.** The constant tuple (a,…,a) has all entries in {a}, so a polymorphism that preserves {a} returns a on it (our own explanation). For example, swapping two elements preserves equality but preserves neither singleton (our own example). The cited core theorem gives polynomial-time reductions between the two constraint problems in both directions.
 
 **Paper or page:** [Mal'cev clones over a three-element set up to minor-equivalence](https://arxiv.org/abs/2508.06918v1). It says: “For a finite relational structure A, let A′ denote its core, extended by all constants. Then A pp-constructs A′ and vice-versa.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Constant terms select unique idempotents
 
@@ -631,11 +631,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.RA. Level 4: research.
 
-**Definition.** In a variety of nonempty algebras whose basic operations have positive arity, an element is idempotent if every basic operation returns it when all inputs equal it. The variety is polarized if one unary term takes a single constant value in each member, and that value is idempotent.
+**Definition.** A variety is a class of algebras defined by equations. An element of an algebra is idempotent if every basic operation returns it when all inputs equal it. The variety is polarized if some term t(x), an expression in x and the basic operations, is constant on each member with an idempotent value.
 
-**Problem.** A variety of this kind is polarized exactly when every member has exactly one idempotent.
+**Problem.** Take a variety of nonempty algebras whose basic operations all have at least one input. The variety is polarized exactly when every member has exactly one idempotent.
 
-**How the definition helps.** Every unary term fixes every idempotent, by induction on the term, so a constant term forces all idempotents to equal its value (our own proof). Conversely, the unique idempotent of the free algebra on one generator is a term t(x). Homomorphisms preserve idempotence, so t gives the unique idempotent, a constant, in every member.
+**How the definition helps.** Every term t(x) fixes every idempotent, by induction on the term, so a constant term forces all idempotents to equal its value (our own proof). Conversely, the unique idempotent of the free algebra on one generator is a term t(x). Homomorphisms preserve idempotence, so t gives the unique idempotent, a constant, in every member.
 
 **Paper or page:** [Mal'tsev products of varieties, I](https://arxiv.org/abs/2404.08841v1). It says: “Each algebra in V has precisely one idempotent if and only if the variety V is polarized.”
 
@@ -649,11 +649,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 08B05 (Equational logic, Mal'tsev conditions), 08A30, 06F05. arXiv math.LO, math.RA. Level 4: research.
 
-**Definition.** With a designated constant 1, an ideal term t(x,y) in tuples x and y satisfies t(x,1) = 1 identically. A 1-ideal is a set that contains 1 and is closed under every ideal term whose y-inputs come from the set, with any x-inputs.
+**Definition.** With a designated constant 1, an ideal term t(x,y) in tuples x and y satisfies t(x,1) = 1 identically. A 1-ideal is a set that contains 1 and is closed under every ideal term whose y-inputs come from the set, with any x-inputs. In a residuated lattice, a filter is a nonempty upward closed set that is closed under the product.
 
-**Problem.** In a commutative integral residuated lattice with normal operators, the 1-ideals are exactly the filters that are closed under the operators. So these filters form a modular lattice, the image of the congruence lattice under θ ↦ 1/θ.
+**Problem.** A commutative integral residuated lattice is a lattice with top element 1, a commutative associative product with unit 1, and a matching implication →. With added operations called normal operators, its 1-ideals are exactly the filters closed under the operators, and they form a modular lattice.
 
-**How the definition helps.** The cited filter characterization identifies the 1-ideals with the filters closed under the normal operators. In our own deduction, s(x,y) = y → x satisfies s(x,x) = 1 and s(x,1) = x, so the variety is subtractive. The ideal theorem for subtractive varieties then makes θ ↦ 1/θ a complete lattice homomorphism onto the modular ideal lattice.
+**How the definition helps.** The cited filter characterization identifies the 1-ideals with the filters closed under the normal operators. In our own deduction, s(x,y) = y → x satisfies s(x,x) = 1 and s(x,1) = x, so the variety is subtractive. The ideal theorem for subtractive varieties then makes the 1-ideals a modular lattice. It is the image of the congruence lattice when each congruence goes to its class of 1.
 
 **Paper or page:** [Why most papers on filters are really trivial (including this one)](https://arxiv.org/abs/2309.15022), [Why most papers on filters are really trivial (including this one)](https://arxiv.org/abs/2309.15022). It says: “If A is a commutative integral residuated lattice with normal operators, then the 1-ideals (which we may call the filters) of A are exactly the filters of the commutative residuated lattice reduct that are closed under fλ”
 
@@ -667,7 +667,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.LO. Level 4: research.
 
-**Definition.** A loop condition asks for one term t that takes equal values on two given lists of variables under every assignment; its pattern graph joins corresponding variables, left to right. A graph on an algebra is compatible if applying any operation coordinatewise to edges gives another edge.
+**Definition.** A loop condition asks for one term t with t(x₁,…,xₙ) = t(y₁,…,yₙ) identically, for two given lists of variables. Its pattern graph has the variables as vertices and an edge from each xᵢ to yᵢ. A directed graph on an algebra is compatible if applying any operation coordinatewise to edges gives another edge.
 
 **Problem.** A variety is a class of algebras defined by equations. A loop condition holds throughout a variety exactly when every compatible graph on a member that receives an edge-preserving map from the pattern graph has a loop.
 
@@ -687,9 +687,9 @@
 
 **Definition.** A theory is Malcev if some ternary term p satisfies p(x,x,y) = y and p(x,y,y) = x for all x and y. A simplicial set is Kan if, in every positive dimension, every horn, a simplex boundary with one face missing, extends to a full simplex.
 
-**Problem.** An algebraic theory is Malcev exactly when all its simplicial algebras are Kan complexes. For groups this is Moore's theorem that simplicial groups are Kan.
+**Problem.** An algebraic theory is Malcev exactly when all its simplicial algebras are Kan. A simplicial algebra is a simplicial set whose simplices in each dimension form an algebra of the theory, with homomorphisms as face and degeneracy maps.
 
-**How the definition helps.** The Malcev–Kan characterization turns one cancellation term into fillers for all horns. In our own explanation, p lets the filler construction correct one face while keeping the earlier faces matched. Conversely, the characterization recovers such a term from horn filling.
+**How the definition helps.** The Malcev–Kan characterization turns one cancellation term into fillers for all horns. In our own explanation, p lets the filler construction correct one face while keeping the earlier faces matched. Conversely, the characterization recovers such a term from horn filling. For groups, p(x,y,z) = xy⁻¹z gives Moore's theorem that simplicial groups are Kan (our own).
 
 **Paper or page:** [Examples and cofibrant generation of effective Kan fibrations](https://arxiv.org/abs/2402.10568). It says: “Let 𝒯 be an algebraic theory. The following are equivalent: (i) 𝒯 is a Malcev theory. … (iii) All simplicial algebras of 𝒯 are Kan complexes.”
 
@@ -703,11 +703,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.LO. Level 4: research.
 
-**Definition.** A pseudovariety is a class of finite algebras with the same operations, closed under quotients, subalgebras and finite products. It is uniformly locally finite if every subalgebra generated by k elements has size bounded by a number depending only on k. With finitely many basic operations, only finitely many k-generated members then exist up to isomorphism (our own).
+**Definition.** A pseudovariety is a class of finite algebras with the same operations, closed under quotients, subalgebras and finite products. It is uniformly locally finite if every subalgebra generated by k elements has size bounded by a number depending only on k.
 
 **Problem.** Fix k ≥ 1 and a uniformly locally finite pseudovariety with finitely many basic operations of finite arity. A finite table then decides whether two terms in k variables agree throughout the class.
 
-**How the definition helps.** Terms in k variables take only finitely many lists of values on the finitely many k-generated members with marked generators (our own). Pick one representative term for each list and tabulate each basic operation on the representatives (our own). Two terms agree throughout the class exactly when evaluating them through the table gives the same representative (our own).
+**How the definition helps.** With finitely many basic operations, the size bound leaves only finitely many k-generated members up to isomorphism (our own). So terms in k variables take only finitely many lists of values on these members with marked generators (our own). Pick one representative term for each list and tabulate each basic operation on the representatives (our own). Two terms agree throughout the class exactly when evaluating them through the table gives the same representative (our own).
 
 **Paper or page:** [Finite model theory for pseudovarieties and universal algebra: preservation, definability and complexity](https://arxiv.org/abs/2212.02653). It says: “for every term t(x⃗) there is a unique i ≤ ℓ such that K ⊨ t(x⃗) ≈ uᵢ(x⃗)”
 
@@ -721,9 +721,9 @@
 
 *True by definition.* MSC 08B10 (Congruence modularity, congruence distributivity). arXiv math.RA. Level 4: research.
 
-**Definition.** A k-input polynomial f, built from the operations, variables and fixed parameters, absorbs a tuple a if f(x) = f(a) whenever x agrees with a in at least one coordinate. In an algebra with a Malcev term, the higher commutator of α₁,…,α<sub>k</sub> is the congruence generated by the pairs (f(a),f(b)) with f absorbing a and each (aᵢ,bᵢ) in αᵢ.
+**Definition.** A polynomial of an algebra is an operation built from the basic operations and fixed elements. A k-input polynomial f absorbs a tuple a if f(x) = f(a) whenever x agrees with a in at least one coordinate. With a Malcev term, the higher commutator of congruences α₁,…,α<sub>k</sub> is the congruence generated by all (f(a),f(b)) with f absorbing a and each (aᵢ,bᵢ) in αᵢ.
 
-**Problem.** In an algebra with a Malcev term, permuting a list of congruences leaves its higher commutator unchanged.
+**Problem.** Let an algebra have a Malcev term, a term p with p(x,x,y) = y and p(x,y,y) = x. Then permuting a list of congruences leaves its higher commutator unchanged.
 
 **How the definition helps.** The generating set treats every coordinate alike, so permuting the congruences only reindexes it (our own proof). Reindexing the tuples and the polynomial's arguments together preserves absorption. So the permuted list has exactly the same generating pairs.
 
@@ -739,7 +739,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 08B26 (Subdirect products and subdirect irreducibility). arXiv math.RA. Level 4: research.
 
-**Definition.** A variety is congruence-distributive if each member's lattice of congruences satisfies the distributive law. A nontrivial algebra is subdirectly irreducible if it cannot be split: every embedding into a product with surjective coordinate maps has an injective coordinate map.
+**Definition.** A variety, a class of algebras defined by equations, is congruence-distributive if each member's lattice of congruences satisfies the distributive law. A nontrivial algebra is subdirectly irreducible if it cannot be split: every embedding into a product with surjective coordinate maps has an injective coordinate map.
 
 **Problem.** Suppose finitely many finite algebras generate a congruence-distributive variety. Each subdirectly irreducible member has at most as many elements as the largest generator.
 
@@ -759,9 +759,9 @@
 
 *True by definition.* MSC 08C15 (Quasivarieties), 08A45. arXiv math.RA. Level 4: research.
 
-**Definition.** A class K is equationally Noetherian if every system of equations in finitely many variables can be replaced by a finite subsystem with the same solutions in each member of K.
+**Definition.** Take a class K of algebras with the same operations, and systems of equations in finitely many variables. The class K is equationally Noetherian if every such system has a finite subsystem with the same solutions in each member of K.
 
-**Problem.** Let K be an equationally Noetherian class in one fixed signature. Every finitely generated member of the quasivariety generated by K embeds into a product of members of K.
+**Problem.** Let K be an equationally Noetherian class, and call an implication from finitely many equations to one equation a conditional equation. Every finitely generated member of its quasivariety, the algebras satisfying all conditional equations true in K, embeds into a product of members of K.
 
 **How the definition helps.** A finite subsystem turns all relations of a finite generating tuple into one conditional equation, so each pair of distinct elements is separated by some homomorphism into K (our own proof). Otherwise that conditional equation, concluding that the two elements are equal, would hold throughout the quasivariety, which contradicts their distinctness. The product of the separating homomorphisms is injective.
 

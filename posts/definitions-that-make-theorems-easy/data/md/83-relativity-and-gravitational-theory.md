@@ -48,7 +48,7 @@
 
 **Wikipedia:** [Proper time](https://en.wikipedia.org/wiki/Proper_time), [Minkowski spacetime](https://en.wikipedia.org/wiki/Minkowski_spacetime), [Twin paradox](https://en.wikipedia.org/wiki/Twin_paradox). It says: “For two similarly directed time-like vectors u and w, the inequality is ‖u + w‖ ≥ ‖u‖ + ‖w‖, where the equality holds when the vectors are linearly dependent.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Proper time makes four-acceleration perpendicular to four-velocity
 
@@ -56,15 +56,15 @@
 
 *True by definition.* MSC 83A05 (Special relativity), 70H40. arXiv physics.class-ph, gr-qc. Level 2: later undergraduate.
 
-**Definition.** Parametrize a future-directed timelike path by proper time τ, defined by c²dτ² = c²dt² − \|dx\|², so that the four-velocity U = dX/dτ has constant Minkowski square c² (our own). The four-acceleration is A = dU/dτ.
+**Definition.** Proper time τ along a future-directed timelike path X is defined by c²dτ² = c²dt² − \|dx\|². The four-velocity is U = dX/dτ, and the four-acceleration is A = dU/dτ.
 
 **Problem.** Along any twice differentiable timelike path in flat spacetime, four-velocity and four-acceleration are perpendicular. Perpendicularity uses the Minkowski scalar product, the spacetime version of a dot product.
 
-**How the definition helps.** Since U·U = c² is constant, differentiating it gives 2U·A = 0, which is the claimed perpendicularity (our own).
+**How the definition helps.** The definition of proper time makes the Minkowski square U·U equal to the constant c² (our own). Differentiating U·U = c² gives 2U·A = 0, which is the claimed perpendicularity (our own).
 
 **Wikipedia:** [Four-acceleration](https://en.wikipedia.org/wiki/Four-acceleration). It says: “The scalar product of a particle's four-velocity and its four-acceleration is always 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Rapidity makes relativistic velocities along one line simply add
 
@@ -116,7 +116,7 @@
 
 **Wikipedia:** [Reissner–Nordström metric](https://en.wikipedia.org/wiki/Reissner%E2%80%93Nordstr%C3%B6m_metric). It says: “have no event horizon (the term under the square root becomes negative) and would display a naked singularity.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Curvature density makes gravity coordinate invariant
 
@@ -132,7 +132,7 @@
 
 **nLab:** [Einstein-Hilbert action](https://ncatlab.org/nlab/show/Einstein-Hilbert+action). It says: “This functional is invariant under the action of diffeomorphisms on X”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Largest Cauchy developments are unique
 
@@ -140,7 +140,7 @@
 
 *True by definition.* MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)). arXiv gr-qc, math.DG. Level 3: graduate.
 
-**Definition.** A vacuum development solves Einstein’s vacuum equations and realizes the given initial data on a Cauchy surface, one crossed exactly once by every inextendible timelike path. A development is largest if every other development embeds into it, preserving the metric, the initial data and the time direction.
+**Definition.** A vacuum development is a spacetime that solves Einstein’s vacuum equations and realizes given initial data on a Cauchy surface. A Cauchy surface is one crossed exactly once by every inextendible timelike path. A development is largest if every other development embeds into it, preserving the metric, the initial data and the time direction.
 
 **Problem.** Given connected vacuum initial data, any two largest developments agree up to a map that preserves the spacetime metric and fixes the initial data.
 
@@ -158,15 +158,15 @@
 
 *True by definition.* MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)), 83C40. arXiv gr-qc, math.DG. Level 3: graduate.
 
-**Definition.** The Einstein tensor G = Ric − ½Rg subtracts half the trace R of the Ricci curvature Ric, times the metric g, so its divergence vanishes for every metric. Einstein’s equations set G proportional to the stress–energy tensor T, the density and flow of energy and momentum.
+**Definition.** The Einstein tensor is G = Ric − ½Rg, where Ric is the Ricci curvature, R is its trace and g is the metric. Einstein’s equations set G proportional to the stress–energy tensor T, the density and flow of energy and momentum.
 
 **Problem.** Einstein’s equations with a nonzero constant of proportionality force T to have zero covariant divergence. This is the local conservation law for energy and momentum in curved spacetime.
 
-**How the definition helps.** Taking the divergence of both sides of Einstein’s equations gives zero divergence for T at once. The contracted Bianchi identity says the divergence of Ric is half the gradient of R. The trace term subtracts exactly that gradient (our own). With Ric alone on the left, a conserved T would force R to be constant (our own).
+**How the definition helps.** The Einstein tensor has zero divergence for every metric, so taking the divergence of Einstein’s equations gives zero divergence for T at once. The contracted Bianchi identity says the divergence of Ric is half the gradient of R. The trace term subtracts exactly that gradient (our own). With Ric alone on the left, a conserved T would force R to be constant (our own).
 
 **Wikipedia:** [Einstein tensor](https://en.wikipedia.org/wiki/Einstein_tensor). It says: “The (contracted) Bianchi identities automatically ensure the covariant conservation of the stress–energy tensor in curved spacetimes:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Wave coordinates reveal Einstein’s wave operator
 
@@ -184,7 +184,7 @@
 
 **Paper or page:** [On Axially Symmetric Perturbations of Kerr Black Hole Spacetimes](https://arxiv.org/abs/2507.08326v1). It says: “The linearized Einstein equations in harmonic gauge is purely a hyperbolic differential equation system”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fermi–Walker transport keeps frames orthonormal
 
@@ -192,15 +192,15 @@
 
 *True by definition.* MSC 83C10 (Equations of motion in general relativity and gravitational theory), 83A05. arXiv gr-qc, math.DG. Level 3: graduate.
 
-**Definition.** Fermi–Walker transport moves a vector X along an observer with proper-time velocity U, normalized by g(U,U) = −1, and acceleration A. It adds a correction to parallel transport: ∇<sub>U</sub> X = g(A,X)U − g(U,X)A. This correction is an infinitesimal Lorentz transformation in the plane of U and A, so it preserves inner products (our own).
+**Definition.** Fermi–Walker transport moves a vector X along an observer with proper-time velocity U, normalized by g(U,U) = −1, and acceleration A. It adds a correction to parallel transport: ∇<sub>U</sub> X = g(A,X)U − g(U,X)A.
 
 **Problem.** Axes that start mutually perpendicular and normalized retain their inner products under Fermi–Walker transport. A time axis initially equal to U stays equal to U.
 
-**How the definition helps.** The correction is antisymmetric with respect to g, so the inner-product derivatives cancel (our own). For X = U the right side is A, since g(A,U) = 0 and g(U,U) = −1, so U itself is transported (our own). Uniqueness of solutions keeps a time axis that starts at U equal to U (our own).
+**How the definition helps.** The correction is an infinitesimal Lorentz transformation in the plane of U and A, antisymmetric with respect to g, so the inner-product derivatives cancel (our own). For X = U the right side is A, since g(A,U) = 0 and g(U,U) = −1, so U itself is transported (our own). Uniqueness of solutions keeps a time axis that starts at U equal to U (our own).
 
 **Wikipedia:** [Fermi–Walker transport](https://en.wikipedia.org/wiki/Fermi%E2%80%93Walker_transport). It says: “then the vector field X is Fermi–Walker transported along the curve.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Timelike geodesics give all test bodies the same free fall
 
@@ -208,7 +208,7 @@
 
 *True by definition. Confidence: medium.* MSC 83C10 (Equations of motion in general relativity and gravitational theory), 53C22. arXiv gr-qc, math.DG. Level 3: graduate.
 
-**Definition.** A test body, one with negligible self-gravity and internal structure, falls freely along a timelike geodesic: its proper-time velocity has zero covariant derivative along its path. This equation involves only the metric and the body’s position and velocity, not its mass (our own).
+**Definition.** A timelike geodesic is a path whose proper-time velocity has zero covariant derivative along the path. In general relativity, a test body, one with negligible self-gravity and internal structure, falls freely along a timelike geodesic. The geodesic equation involves only the metric and the body’s position and velocity, not its mass (our own).
 
 **Problem.** Two freely falling test bodies at the same event with the same initial velocity follow the same path as long as the geodesic exists.
 
@@ -216,7 +216,7 @@
 
 **Wikipedia:** [Geodesics in general relativity](https://en.wikipedia.org/wiki/Geodesics_in_general_relativity). It says: “Importantly, the world line of a particle free from all external, non-gravitational forces is a particular type of geodesic. In other words, a freely moving or falling particle always moves along a geodesic.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Null updates give linear metric inverses
 
@@ -224,7 +224,7 @@
 
 *True by definition.* MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory), 83C57. arXiv gr-qc, math-ph. Level 3: graduate.
 
-**Definition.** A Kerr–Schild metric is the flat metric η plus H k ⊗ k, where H is a scalar function. Here k is a null covector, one of zero squared length under the inverse of η, so raising one index makes the perturbation square to zero (our own).
+**Definition.** A Kerr–Schild metric is the flat metric η plus H k ⊗ k, for a scalar function H and a null covector k. Null means that k has zero squared length under the inverse of η.
 
 **Problem.** Write v for the vector corresponding to k under the flat metric. The inverse metric equals the inverse flat metric minus H v ⊗ v.
 
@@ -246,7 +246,7 @@
 
 **Problem.** A static metric admits local coordinates in which its coefficients are independent of time and all mixed time and space coefficients vanish. The rotating Kerr metric shows why stationarity alone does not suffice, even near spatial infinity.
 
-**How the definition helps.** Take coordinates on one perpendicular slice and carry them along the Killing flow, which preserves the metric, so the coefficients do not depend on time (our own). Perpendicularity of the field to the slices sets the mixed coefficients to zero (our own). Rotating Kerr is stationary near infinity but has no hypersurface-orthogonal timelike Killing field there.
+**How the definition helps.** Take coordinates on one perpendicular hypersurface and carry them along the flow of the field. The flow preserves the metric, so the coefficients do not depend on time (our own). Perpendicularity of the field to the hypersurfaces sets the mixed coefficients to zero (our own). Rotating Kerr is stationary near infinity, but there no timelike field with metric-preserving flow is perpendicular to a family of hypersurfaces.
 
 **Wikipedia:** [Static spacetime](https://en.wikipedia.org/wiki/Static_spacetime). It says: “Thus, the Kerr solution provides an example of a stationary spacetime that is not static”
 
@@ -260,7 +260,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory). arXiv gr-qc, math-ph. Level 3: graduate.
 
-**Definition.** The twist of the timelike Killing field K of a stationary metric measures how its flow lines wind around each other (our own). It is the one-form ⋆(α ∧ dα), where α is the one-form metric-dual to K and ⋆ is the Hodge dual in four oriented dimensions.
+**Definition.** Let K be a timelike Killing field, a vector field whose flow preserves the metric. Its twist is the one-form ⋆(α ∧ dα), with α the metric dual of K and ⋆ the Hodge dual in four oriented dimensions. The twist measures how the flow lines of K wind around each other (our own).
 
 **Problem.** If the Ricci tensor vanishes, the twist of K is locally the differential of a real function. A single such function exists on each simply connected region.
 
@@ -268,7 +268,7 @@
 
 **Wikipedia:** [Stationary spacetime](https://en.wikipedia.org/wiki/Stationary_spacetime). It says: “the twist 4-vector ωμ is curl-free”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Conformal rescaling extends flat spacetime to a finite diamond
 
@@ -276,7 +276,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory), 53C50. arXiv gr-qc, math.DG. Level 3: graduate.
 
-**Definition.** A conformal diagram multiplies the metric by a positive function that brings infinity to a finite boundary, in coordinates where the new metric extends smoothly to that boundary. Light rays keep their directions, because the rescaling does not change which vectors are null.
+**Definition.** A conformal diagram redraws a spacetime in coordinates of finite range and multiplies the metric by a positive function. The function is chosen so that the new metric extends smoothly to the boundary of that range, which stands for infinity. Light rays keep their directions, because the rescaling does not change which vectors are null.
 
 **Problem.** In two-dimensional Minkowski spacetime, the arctangent of each light coordinate maps the whole plane onto a finite square in light coordinates. In time and space coordinates this is a diamond with null edges.
 
@@ -322,7 +322,7 @@
 
 **Wikipedia:** [Killing vector field](https://en.wikipedia.org/wiki/Killing_vector_field). It says: “we can construct the conserved quantity Jᵃ := TᵃᵇXᵦ satisfying”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Komar flux ignores intervening vacuum
 
@@ -330,7 +330,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 83C40 (Gravitational energy and conservation laws; groups of motions). arXiv gr-qc, math-ph. Level 3: graduate.
 
-**Definition.** In an oriented four-dimensional stationary spacetime, let α be the one-form dual to the stationary Killing field. The Komar flux through an oriented closed surface S is the integral over S of ⋆dα, up to normalization. This integrand is closed wherever the Ricci tensor vanishes (our own).
+**Definition.** In an oriented four-dimensional stationary spacetime, let α be the one-form dual to the Killing field, the timelike vector field whose flow preserves the metric. The Komar flux through an oriented closed surface S is the integral over S of ⋆dα, up to normalization, with ⋆ the Hodge dual.
 
 **Problem.** Suppose two closed surfaces together bound a compact oriented three-dimensional region in four-dimensional spacetime. If the Ricci tensor vanishes throughout the region, the same stationary symmetry gives equal Komar fluxes with consistent orientations.
 
@@ -348,7 +348,7 @@
 
 *True by definition.* MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 3: graduate.
 
-**Definition.** Outside a Schwarzschild black hole of mass M &gt; 0, with G = c = 1, define advanced time v = t + r + 2M ln(r/(2M) − 1). It is constant along each ingoing radial light ray (our own), and it replaces t while the areal radius r and the angles stay.
+**Definition.** Outside a Schwarzschild black hole of mass M &gt; 0, use units with G = c = 1. Advanced time is v = t + r + 2M ln(r/(2M) − 1). It is constant along each ingoing radial light ray (our own), and it replaces t while the areal radius r and the angles stay.
 
 **Problem.** The Schwarzschild metric, which specifies spacetime intervals outside the black hole, extends smoothly across its future horizon in advanced time. It remains invertible there.
 
@@ -374,7 +374,7 @@
 
 **Wikipedia:** [Apparent horizon](https://en.wikipedia.org/wiki/Apparent_horizon). It says: “Event horizons can, in principle, arise and evolve in exactly flat regions of spacetime”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Irreducible mass bounds extraction
 
@@ -382,11 +382,11 @@
 
 *True by definition.* MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 3: graduate.
 
-**Definition.** The irreducible mass of a Kerr black hole is its horizon area A written as a mass, √(A/(16π)) in units G = c = 1. The Kerr mass formula M² = Mᵢᵣᵣ² + J²/(4Mᵢᵣᵣ²) shows that the total mass M is never below it.
+**Definition.** The irreducible mass Mᵢᵣᵣ of a Kerr black hole is its horizon area A written as a mass. In units G = c = 1, it is √(A/(16π)).
 
 **Problem.** Suppose a Kerr black hole settles into another Kerr black hole in a process covered by the classical area theorem. Then the final total mass is at least the initial irreducible mass.
 
-**How the definition helps.** The area theorem says horizon area never decreases, so the irreducible mass never decreases (our own). The Kerr mass formula then gives final mass ≥ final irreducible mass ≥ initial irreducible mass (our own).
+**How the definition helps.** The area theorem says horizon area never decreases, so the irreducible mass never decreases (our own). The Kerr mass formula M² = Mᵢᵣᵣ² + J²/(4Mᵢᵣᵣ²), with J the angular momentum, shows that the total mass M is at least Mᵢᵣᵣ. So final mass ≥ final irreducible mass ≥ initial irreducible mass (our own).
 
 **Wikipedia:** [Kerr metric](https://en.wikipedia.org/wiki/Kerr_metric). It says: “M² = Mᵢᵣᵣ² + J²c²/(4Mᵢᵣᵣ²G²).”
 
@@ -422,11 +422,11 @@
 
 *True by definition.* MSC 83C57 (Black holes), 83C15. arXiv gr-qc, math-ph. Level 3: graduate.
 
-**Definition.** Kruskal coordinates replace the Schwarzschild light coordinates t ∓ r\* by exponentials, U = −exp(−(t − r\*)/(4M)) and V = exp((t + r\*)/(4M)), where r\* = r + 2M ln(r/(2M) − 1), G = c = 1 and angles are unchanged. In them UV = (1 − r/(2M))exp(r/(2M)), and the dU dV coefficient −32M³exp(−r/(2M))/r stays smooth and nonzero at r = 2M (our own).
+**Definition.** With G = c = 1, set r\* = r + 2M ln(r/(2M) − 1) outside a Schwarzschild black hole of mass M. Kruskal coordinates replace the light coordinates t ∓ r\* by the exponentials U = −exp(−(t − r\*)/(4M)) and V = exp((t + r\*)/(4M)). The angles stay unchanged.
 
-**Problem.** In units G = c = 1, the Schwarzschild metric extends smoothly across its horizon at r = 2M. This radius is not a curvature singularity.
+**Problem.** In Kruskal coordinates, the Schwarzschild metric extends smoothly across its horizon at r = 2M. So this radius is not a curvature singularity.
 
-**How the definition helps.** The metric coefficient that blew up at r = 2M becomes smooth and nonzero, so the metric extends across the horizon (our own). Since UV has nonzero derivative in r at r = 2M, r is a smooth function of UV there, and the sphere part r² dΩ² stays regular (our own).
+**How the definition helps.** In Kruskal coordinates UV = (1 − r/(2M))exp(r/(2M)), and the dU dV coefficient of the metric is −32M³exp(−r/(2M))/r (our own). This coefficient is smooth and nonzero at r = 2M, so the metric extends across the horizon (our own). UV has nonzero derivative in r at r = 2M, so r is a smooth function of UV there (our own). Hence the sphere part r² dΩ² stays regular (our own).
 
 **nLab:** [Kruskal–Szekeres coordinates](https://ncatlab.org/nlab/show/Kruskal%E2%80%93Szekeres+coordinates). It says: “for maximaly extended Schwarzschild spacetime.”
 
@@ -442,15 +442,15 @@
 
 *True by definition.* MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 3: graduate.
 
-**Definition.** Outside a Schwarzschild black hole of mass M, with G = c = 1, the radial potential of a light ray is V(r) = L²(1 − 2M/r)/r². Here L is the ray's angular momentum and r is the areal radius, with sphere area 4πr². The ray moves radially like a particle with (dr/dλ)² = E² − V(r), so circular orbits sit at stationary points of V (our own).
+**Definition.** A light ray outside a Schwarzschild black hole of mass M has radial potential V(r) = L²(1 − 2M/r)/r². Here L is the ray’s angular momentum, r is the areal radius, with sphere area 4πr², and G = c = 1. The ray’s radius obeys (dr/dλ)² = E² − V(r), where λ is an affine parameter and E is the conserved energy (our own).
 
 **Problem.** Outside a Schwarzschild black hole of mass M, circular light orbits have areal radius 3M. They are unstable under radial perturbations.
 
-**How the definition helps.** A circular orbit needs V′(r) = 0, and for L ≠ 0 this holds outside the horizon only at r = 3M (our own). There V has a maximum, so a small radial push grows (our own).
+**How the definition helps.** Differentiating the radial equation shows that a circular orbit needs V′(r) = 0 (our own). For L ≠ 0 this holds outside the horizon only at r = 3M (our own). There V has a maximum, so a small radial push grows (our own).
 
 **Wikipedia:** [Schwarzschild geodesics](https://en.wikipedia.org/wiki/Schwarzschild_geodesics). It says: “the unstable orbit &lt;math&gt;r<sub>crit</sub> ={3\\over 2}r<sub>s</sub>&lt;/math&gt;.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Surface gravity detects affine flow
 
@@ -458,7 +458,7 @@
 
 *True by definition.* MSC 83C57 (Black holes). arXiv gr-qc. Level 3: graduate.
 
-**Definition.** On a Killing horizon, a null surface to which a Killing field K is normal, the surface gravity κ is the factor in ∇ₖK = κK wherever K ≠ 0. It measures how far the flow parameter of K is from an affine one, which has zero covariant acceleration.
+**Definition.** A Killing horizon is a null surface to which a Killing field K, a vector field whose flow preserves the metric, is normal. Its surface gravity κ is the factor in ∇ₖK = κK, wherever K ≠ 0. It measures how far the flow parameter of K is from an affine one, which has zero covariant acceleration.
 
 **Problem.** Along a horizon orbit where K ≠ 0, the flow parameter is affine exactly when κ vanishes along the orbit. At each such point, κ vanishes exactly when the gradient of the squared length g(K,K) vanishes.
 
@@ -476,7 +476,7 @@
 
 *True by definition.* MSC 83C60 (Spinor and twistor methods in general relativity and gravitational theory; Newman-Penrose formalism). arXiv gr-qc, math-ph. Level 3: graduate.
 
-**Definition.** Pick real null fields ℓ, n with g(ℓ,n) = −1 and orthonormal spacelike fields e₁, e₂ perpendicular to both, and set m = (e₁ + i e₂)/√2. The spin coefficient κ = −g(m, ∇ₗℓ) records the two sideways components of the acceleration ∇ₗℓ, in one sign convention (our own).
+**Definition.** Pick real null vector fields ℓ, n with g(ℓ,n) = −1 and orthonormal spacelike fields e₁, e₂ perpendicular to both. Set m = (e₁ + i e₂)/√2. The spin coefficient κ = −g(m, ∇ₗℓ) records the two sideways components of the acceleration ∇ₗℓ, in one sign convention (our own).
 
 **Problem.** The curves tangent to ℓ can be reparametrized as geodesics exactly when κ vanishes along them.
 
@@ -494,9 +494,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 83C75 (Space-time singularities, cosmic censorship, etc.), 53C50. arXiv gr-qc, math.DG. Level 3: graduate.
 
-**Definition.** A spacetime is geodesically incomplete if some geodesic, a path with parallel velocity in an affine parameter, stops at a finite parameter value and cannot be continued. The definition asks only that a path end, not that curvature blow up.
+**Definition.** A geodesic is a path whose velocity stays parallel along it, in an affine parameter. A spacetime is geodesically incomplete if some geodesic stops at a finite parameter value and cannot be continued. The definition asks only that a path end, not that curvature blow up.
 
-**Problem.** Assume a spacetime has a noncompact Cauchy surface, a closed future trapped surface, and Ric(k,k) ≥ 0 for every lightlike k. Then Penrose's theorem gives a future light ray that ends at finite affine parameter, and this alone does not require any curvature to diverge.
+**Problem.** Assume a spacetime has a noncompact Cauchy surface, a closed future trapped surface, and Ric(k,k) ≥ 0 for every lightlike k. Then, by Penrose's theorem, it is geodesically incomplete along some future light ray, with no claim that any curvature diverges.
 
 **How the definition helps.** Incompleteness only asks for a ray that stops, so curvature may stay bounded. For example, delete one event from flat spacetime: a straight light ray toward it stops at finite parameter, yet curvature is zero (our own). Penrose's theorem does the separate work of deriving incompleteness from trapping.
 
@@ -512,11 +512,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 83C75 (Space-time singularities, cosmic censorship, etc.). arXiv gr-qc. Level 3: graduate.
 
-**Definition.** The expansion θ of a family of light rays in four dimensions is the rate of change of log cross-sectional area density along each ray, in an affine parameter. Null convergence asks Ric(k,k) ≥ 0 for every null k, and then for rays leaving a surface orthogonally, which have no rotation, the Raychaudhuri equation gives θ′ ≤ −θ²/2 (our own).
+**Definition.** The expansion θ of a family of light rays in four dimensions is the rate of change of the logarithm of their cross-sectional area density. The rate is taken along each ray in an affine parameter. Null convergence asks Ric(k,k) ≥ 0 for every null vector k.
 
 **Problem.** Light rays leave a spacelike two-surface orthogonally, and one ray starts with expansion θ₀ &lt; 0. Under null convergence, that ray reaches a focal point, where the area density vanishes, within affine length 2/\|θ₀\| if it extends that far.
 
-**How the definition helps.** From θ′ ≤ −θ²/2 we get (1/θ)′ ≥ 1/2, so 1/θ climbs from −1/\|θ₀\| to 0 within affine length 2/\|θ₀\| (our own). Then θ tends to −∞, so the area density collapses there or earlier (our own).
+**How the definition helps.** Rays leaving a surface orthogonally have no rotation, so under null convergence the Raychaudhuri equation gives θ′ ≤ −θ²/2 (our own). Then (1/θ)′ ≥ 1/2, so 1/θ climbs from −1/\|θ₀\| to 0 within affine length 2/\|θ₀\| (our own). Then θ tends to −∞, so the area density collapses there or earlier (our own).
 
 **Wikipedia:** [Raychaudhuri equation](https://en.wikipedia.org/wiki/Raychaudhuri_equation). It says: “As the expansion gives the rate of change of the logarithm of the area density”
 
@@ -550,11 +550,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory), 83C40. arXiv gr-qc, math-ph. Level 4: research.
 
-**Definition.** Near outgoing light infinity in Bondi coordinates, write the angular metric as r²q + rC + O(1), with q the unit sphere metric and C the trace-free shear. The Bondi news N = ∂ᵤC is the rate of change of that shear in retarded time u, and Bondi energy is the sphere average of the Bondi mass aspect (our own).
+**Definition.** Bondi coordinates near outgoing light infinity give the angular metric r²q + rC + O(1), with q the unit sphere metric and C the shear. The Bondi news N = ∂ᵤC is the rate of change of the shear in retarded time u. Bondi energy is the sphere average of the mass aspect, a function read from the 1/r term of the metric (our own).
 
 **Problem.** In four-dimensional vacuum general relativity with a smooth asymptotically flat Bondi expansion, Bondi energy never increases with retarded time. It has zero instantaneous loss exactly when the news vanishes in every direction.
 
-**How the definition helps.** The vacuum Bondi mass-loss law makes the energy derivative a negative constant times the sphere integral of \|N\|², because the angular divergence term integrates to zero (our own). A continuous nonnegative integrand has zero integral exactly when it vanishes everywhere (our own).
+**How the definition helps.** The vacuum Bondi mass-loss law makes the energy derivative a negative constant times the sphere integral of \|N\|² (our own). The angular divergence term in that law integrates to zero over the sphere (our own). A continuous nonnegative integrand has zero integral exactly when it vanishes everywhere (our own).
 
 **Paper or page:** [Masses at null infinity for Einstein's equations in harmonic coordinates](https://arxiv.org/abs/2107.01487v2). It says: “They satisfy the Bondi mass loss law”
 
@@ -569,9 +569,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory). arXiv gr-qc. Level 4: research.
 
-**Definition.** A smooth conformal compactification adds a boundary on which the rescaled metric h = Ω²g extends smoothly and nondegenerately, where Ω &gt; 0 inside, Ω = 0 on the boundary and dΩ ≠ 0 there. The boundary keeps only a conformal metric, the induced metric up to smooth positive rescaling.
+**Definition.** A smooth conformal compactification adds a boundary to a spacetime with metric g and picks a smooth function Ω with Ω &gt; 0 inside. On the boundary Ω = 0 and dΩ ≠ 0, and the rescaled metric h = Ω²g extends smoothly and nondegenerately to it. The boundary keeps only a conformal metric, the induced metric up to smooth positive rescaling.
 
-**Problem.** Take a smooth conformal compactification with timelike boundary, whose induced metric has one negative direction. Any interior Killing field that extends smoothly to the boundary generates local maps that preserve the boundary metric up to positive rescaling.
+**Problem.** Take a smooth conformal compactification with timelike boundary, and a Killing field, whose flow preserves g, that extends smoothly to the boundary. The local flow of that field maps the boundary to itself and preserves its conformal metric.
 
 **How the definition helps.** A Killing field preserves g, so it changes h = Ω²g only by a factor: ℒₖh = 2(KΩ/Ω)h (our own). Taking the h-trace shows KΩ/Ω is smooth up to the boundary, so KΩ = 0 there and K is tangent to it (our own). Restricted to the boundary, the identity says the flow changes the induced metric only by scale (our own).
 
@@ -587,11 +587,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory). arXiv gr-qc. Level 4: research.
 
-**Definition.** On an oriented three-dimensional Lorentzian manifold, the Cotton–York tensor is the curl of Ric − (R/4)h: take its covariant derivative and contract the derivative index and first index with the volume form. It measures how curvature varies, and it is symmetric, trace-free and divergence-free for every metric h.
+**Definition.** On an oriented three-dimensional Lorentzian manifold with metric h, the Cotton–York tensor is the curl of Ric − (R/4)h. To take the curl, differentiate covariantly and contract the derivative index and the first index with the volume form. It measures how curvature varies.
 
 **Problem.** On a three-dimensional conformal boundary, whose metric h is fixed only up to a positive factor, take a constant multiple of the Cotton–York tensor as stress data. It is trace-free and divergence-free for each h, and changing h to Ω²h multiplies it by Ω⁻¹, as boundary stress data require.
 
-**How the definition helps.** Because the identities hold for every metric, the curvature-built tensor meets the stress constraints for all representatives at once (our own). Its rescaling law is the one required of boundary stress, so the choice is consistent across the conformal class. The work lies in proving those curvature identities (our own assessment).
+**How the definition helps.** The Cotton–York tensor is symmetric, trace-free and divergence-free for every metric h. So it meets the stress constraints for every choice of h in the conformal class at once (our own). Its rescaling law is the one required of boundary stress, so the choice is consistent across the conformal class. The work lies in proving those curvature identities (our own assessment).
 
 **Paper or page:** [Geometric reflective boundary conditions for asymptotically Anti-de Sitter spaces](https://arxiv.org/abs/2507.20661), [Geometric reflective boundary conditions for asymptotically Anti-de Sitter spaces](https://arxiv.org/abs/2507.20661). It says: “is symmetric, trace-free with respect to the metric h and divergence-free for the Levi-Civita connection D of h.”
 
@@ -623,11 +623,11 @@
 
 *Rules out counterexamples.* MSC 83C40 (Gravitational energy and conservation laws; groups of motions), 53C21. arXiv gr-qc, math.DG. Level 4: research.
 
-**Definition.** Nearly round spheres are surrounding spheres whose size is comparable to r, the least distance to a fixed point, and whose bending becomes equal in all directions faster than 1/r. Precisely, max distance ≤ Cr, intrinsic diameter ≤ Cr, area ≤ Cr², and the trace-free shape operator B obeys r¹⁺ᵗ sup\|B\| + r²⁺ᵗ sup\|∇B\| ≤ C, for the end's decay exponent t and one constant C.
+**Definition.** Nearly round spheres are spheres around a fixed point whose size is comparable to r, their least distance to that point. Comparable means that the largest distance and the intrinsic diameter are at most Cr and the area is at most Cr², for one constant C. Their trace-free shape operator B, which measures unequal bending, obeys r¹⁺ᵗ sup\|B\| + r²⁺ᵗ sup\|∇B\| ≤ C, with t the end’s decay rate.
 
 **Problem.** Assume a three-dimensional end approaches Euclidean space with two derivatives at decay rate t &gt; ½ and has integrable scalar curvature. Along nearly round spheres escaping to infinity, the Hawking mass calculated from area and mean curvature tends to the total mass at infinity.
 
-**How the definition helps.** The bound on B makes the error in the Hawking mass vanish as the spheres grow (our own). Without it, dilated copies of a fixed nonspherical Euclidean ellipsoid keep ∫H² a fixed amount above 16π by Gauss–Bonnet, so their Hawking mass tends to −∞ although Euclidean space has zero total mass (our own). The nearly round surface convergence theorem identifies the limit with total mass.
+**How the definition helps.** The bound on B makes the error in the Hawking mass vanish as the spheres grow (our own). Without it, dilated copies of a fixed nonspherical Euclidean ellipsoid keep ∫H² a fixed amount above 16π, by Gauss–Bonnet (our own). Their Hawking mass then tends to −∞, although Euclidean space has zero total mass (our own). The nearly round surface convergence theorem identifies the limit with total mass.
 
 **nLab:** [ADM mass](https://ncatlab.org/nlab/show/ADM+mass). It says: “a notion of total mass contained in asymptotically flat spacetimes.”
 
@@ -643,11 +643,11 @@
 
 *True by definition.* MSC 83C57 (Black holes). arXiv gr-qc. Level 4: research.
 
-**Definition.** In the extremal Reissner–Nordström exterior with mass M &gt; 0 and areal radius r &gt; M, in geometric units, inversion replaces r − M by M²/(r − M) and keeps time and angles. It multiplies the metric g by the square of new radius over old radius, so the rescaled metric g/r² is the natural one to compare (our own).
+**Definition.** Take the extremal Reissner–Nordström exterior with metric g, mass M &gt; 0 and areal radius r &gt; M, in geometric units. The inversion replaces r − M by M²/(r − M) and keeps time and angles. The rescaled metric is g/r².
 
 **Problem.** The inversion preserves the rescaled metric. On the extended exterior it exchanges the future horizon with the boundary reached by outgoing light, and similarly for the past.
 
-**How the definition helps.** Dividing by r² cancels exactly the factor that inversion puts on g (our own). Since inversion sends r − M → 0 to r − M → ∞, it swaps the horizon with the region reached by outgoing light (our own). A separate boundary argument identifies where incoming and outgoing rays end.
+**How the definition helps.** The inversion multiplies g by the square of new radius over old radius, and dividing by r² cancels exactly that factor (our own). Since inversion sends r − M → 0 to r − M → ∞, it swaps the horizon with the region reached by outgoing light (our own). A separate boundary argument identifies where incoming and outgoing rays end.
 
 **Paper or page:** [Peeling at extreme black hole horizons](https://arxiv.org/abs/2303.14574v1). It says: “It fixes the photon sphere and exchanges the future event horizon ℋ⁺ and the future null infinity ℐ⁺”
 
@@ -661,11 +661,11 @@
 
 *True by definition.* MSC 83C60 (Spinor and twistor methods in general relativity and gravitational theory; Newman-Penrose formalism). arXiv gr-qc, math-ph. Level 4: research.
 
-**Definition.** At a point of an oriented four-dimensional spacetime, let W be the trace-free part of curvature acting on the three-dimensional complex space of self-dual two-forms, those the Hodge star sends to i times themselves. Petrov type D means W is diagonalizable with eigenvalues λ, λ and −2λ for some λ ≠ 0, so (W − λI)(W + 2λI) = 0.
+**Definition.** At a point of an oriented four-dimensional spacetime, the self-dual two-forms are those that the Hodge star sends to i times themselves. They form a three-dimensional complex space, and the trace-free part of curvature acts on it as a linear map W. Petrov type D means that W is diagonalizable with eigenvalues λ, λ and −2λ for some λ ≠ 0.
 
 **Problem.** Suppose tr(W²) ≠ 0 and set λ = −tr(W³)/tr(W²). The curvature has Petrov type D exactly when W² + λW − 2λ²I = 0, where I is the identity.
 
-**How the definition helps.** For type D, tr(W²) = 6λ² and tr(W³) = −6λ³ recover λ, and the identity is the factored quadratic (our own). Conversely, λ = 0 would make the identity W² = 0, against tr(W²) ≠ 0 (our own). The distinct roots λ and −2λ then give diagonalizability, and zero trace in dimension three forces multiplicities two and one (our own).
+**How the definition helps.** For type D, the eigenvalues give (W − λI)(W + 2λI) = 0, which expands to the stated identity (our own). Also tr(W²) = 6λ² and tr(W³) = −6λ³, which recover λ (our own). Conversely, λ = 0 would make the identity W² = 0, against tr(W²) ≠ 0 (our own). The distinct roots λ and −2λ then give diagonalizability, and zero trace in dimension three forces multiplicities two and one (our own).
 
 **Paper or page:** [An ideal conformally covariant characterization of the Kerr conformal structure](https://arxiv.org/abs/2308.04783). It says: “is of “genuine” Petrov type D (Petrov type D, but not any of its specializations) if and only if\\begin{equation}  \\tilde{a}\\neq 0\\; ,\\quad \\tilde{\\mathcal{D}}<sub>abcd</sub>=0\\; ,  \\end{equation}”
 
@@ -679,9 +679,9 @@
 
 *Rules out counterexamples.* MSC 83C75 (Space-time singularities, cosmic censorship, etc.). arXiv gr-qc. Level 4: research.
 
-**Definition.** A C² extension identifies a spacetime with a proper open subset of a larger spacetime, keeping its metric, where the metric has continuous second derivatives in smooth coordinates. Then curvature is continuous in every smooth frame, while a C¹ extension, with only continuous first derivatives, allows curvature to blow up.
+**Definition.** A C² extension identifies a spacetime with a proper open subset of a larger spacetime, keeping its metric. The larger metric must have continuous second derivatives in smooth coordinates. A C¹ extension asks only for continuous first derivatives.
 
-**Problem.** Each interior Lorentzian Hawking–Page metric in the cited family extends across its specified lightlike boundary with continuous first derivatives. No extension across that boundary has continuous second derivatives.
+**Problem.** Each interior Lorentzian Hawking–Page metric in the cited family has a C¹ extension across its specified lightlike boundary. It has no C² extension across that boundary.
 
 **How the definition helps.** A C² metric has continuous curvature in every smooth local frame, so curvature that blows up at the boundary rules out any C² extension (our own explanation). The cited paper proves that the sectional curvature blows up along the boundary for every extension. Constructing the C¹ extension and proving that blow-up are the substantive results.
 
@@ -697,9 +697,9 @@
 
 *Rules out counterexamples.* MSC 83C75 (Space-time singularities, cosmic censorship, etc.), 83C57. arXiv gr-qc, math.DG. Level 4: research.
 
-**Definition.** In a spacelike Cauchy slice, take a smooth compact separating surface without boundary with a chosen outer side. It is outer trapped if its outgoing orthogonal light rays start with strictly shrinking area, that is, future outward null expansion θ⁺ &lt; 0 everywhere.
+**Definition.** A Cauchy slice is a spacelike hypersurface that every inextendible timelike path crosses exactly once. In it, take a smooth compact surface without boundary that separates the slice, with a chosen outer side. The surface is outer trapped if its outgoing orthogonal light rays start with strictly shrinking area, that is, expansion θ⁺ &lt; 0 everywhere.
 
-**Problem.** Assume a spacetime has a spacelike Cauchy surface and Ric(k,k) ≥ 0 for every lightlike k. If a connected outer trapped surface separates the slice and its outer side has noncompact closure, then some future light ray ends at finite affine parameter.
+**Problem.** Assume a spacetime has a Cauchy slice and Ric(k,k) ≥ 0 for every lightlike k. If a connected outer trapped surface in the slice has an outer side with noncompact closure, some future light ray ends at finite affine parameter.
 
 **How the definition helps.** Strict negativity excludes surfaces whose outgoing rays keep constant area (our own). An example is a fixed-time torus in flat spacetime with two directions made periodic: its expansion is zero and every ray extends forever (our own). The outer trapped surface singularity theorem turns strict focusing and the noncompact outside into null incompleteness.
 

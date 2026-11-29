@@ -12,7 +12,7 @@
 
 **Wikipedia:** [Internal rate of return](https://en.wikipedia.org/wiki/Internal_rate_of_return). It says: “In this case the NPV of the payment stream is a convex, strictly decreasing function of interest rate.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Mixed strategies give every finite zero-sum game a value
 
@@ -20,11 +20,11 @@
 
 *Rules out counterexamples.* MSC 91A05 (2-person games), 90C47. arXiv econ.TH, math.OC. Level 2: later undergraduate.
 
-**Definition.** A mixed strategy is a probability vector over a player's actions, so each player's strategy set is a simplex. In a finite two-player zero-sum game with payoff matrix A, mixed strategies x and y give player one the expected payoff xᵀAy, linear in each, and player two loses that amount.
+**Definition.** A mixed strategy is a probability vector over a player's actions, so each player's strategy set is a simplex. In a finite two-player zero-sum game with payoff matrix A, mixed strategies x and y give player one the expected payoff xᵀAy. Player two loses that amount.
 
 **Problem.** For a finite two-player zero-sum game, maxₓ minᵧ xᵀAy = minᵧ maxₓ xᵀAy over mixed strategies, and this common payoff is the game's value. With pure strategies only, the two sides can differ.
 
-**How the definition helps.** Compact convex strategy sets and a payoff linear in each strategy are what a minimax theorem needs. In matching pennies with payoffs ±1, the pure max-min is −1 and the pure min-max is +1, while fifty-fifty mixing makes both 0 (our own).
+**How the definition helps.** The simplexes are compact and convex, and xᵀAy is linear in each strategy, which is what von Neumann's minimax theorem needs. In matching pennies with payoffs ±1, the pure max-min is −1 and the pure min-max is +1, while fifty-fifty mixing makes both 0 (our own).
 
 **Wikipedia:** [Minimax theorem](https://en.wikipedia.org/wiki/Minimax_theorem). It says: “In the context of two-player zero-sum games, the sets X and Y correspond to the strategy sets of the first and second player, respectively, which consist of lotteries over their actions (so-called mixed strategies)”
 
@@ -112,9 +112,9 @@
 
 *Rules out counterexamples.* MSC 91B12 (Voting theory), 91B14. arXiv econ.TH. Level 2: later undergraduate.
 
-**Definition.** Strict rankings are single-peaked if the alternatives lie on one common line on which each voter has a favorite and prefers alternatives nearer that favorite on either side.
+**Definition.** Voters' strict rankings are single-peaked if the alternatives can be placed on one common line with the following property. Each voter has a favorite, called the peak, and on each side of the peak prefers the alternative nearer to it.
 
-**Problem.** With an odd number of at least three voters and finitely many alternatives, single-peaked rankings give an acyclic majority order in which the median voter's favorite beats every other alternative. On this domain majority rule satisfies unanimity, independence of irrelevant alternatives and nondictatorship.
+**Problem.** For an odd number of voters with single-peaked rankings, the majority order has no cycles, and the median peak beats every other alternative. With at least three voters and finitely many alternatives, majority rule on this domain satisfies unanimity, independence of irrelevant alternatives and nondictatorship.
 
 **How the definition helps.** Against any challenger, every voter whose peak is at the median peak or beyond it prefers the median peak, and these voters form a majority (our own). On any three alternatives in line order no voter ranks the middle one last, which rules out the cyclic profile A-B-C, B-C-A, C-A-B (our own). Black's theorem gives majority transitivity on this domain (our own).
 
@@ -131,11 +131,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 91B14 (Social choice), 91B12. arXiv econ.TH, cs.GT. Level 2: later undergraduate.
 
-**Definition.** Independence of irrelevant alternatives says that society's order of two alternatives depends only on the voters' orders of those two. It constrains a social welfare function, which turns every list of voters' rankings into one ranking for society, and it has force only when a third alternative exists.
+**Definition.** A social welfare function turns every list of voters' rankings into one ranking for society. It satisfies independence of irrelevant alternatives if society's order of two alternatives depends only on the voters' orders of those two.
 
-**Problem.** For finitely many voters and three or more alternatives, unanimity and independence force dictatorship on unrestricted strict rankings. With two alternatives and an odd electorate of at least three, majority rule satisfies both without a dictator, and May's theorem characterizes it by anonymity, neutrality and positive responsiveness.
+**Problem.** For finitely many voters and three or more alternatives, unanimity and independence of irrelevant alternatives force dictatorship on unrestricted strict rankings. With two alternatives and an odd number of voters, at least three, majority rule satisfies both conditions and has no dictator.
 
-**How the definition helps.** With two alternatives there is no third alternative to be irrelevant, so independence says nothing and majority rule passes every test. A Condorcet cycle, where majorities prefer A to B, B to C and C to A, needs three alternatives (our own).
+**How the definition helps.** With two alternatives there is no third alternative to be irrelevant, so independence says nothing and majority rule passes every test. A Condorcet cycle, where majorities prefer A to B, B to C and C to A, needs three alternatives (our own). May's theorem characterizes majority rule between two alternatives by anonymity, neutrality and positive responsiveness.
 
 **Wikipedia:** [May's theorem](https://en.wikipedia.org/wiki/May%27s_theorem), [Arrow's impossibility theorem](https://en.wikipedia.org/wiki/Arrow%27s_impossibility_theorem). It says: “Arrow's theorem does not apply to the case of two candidates (when there are trivially no "independent alternatives"), so this possibility result can be seen as the mirror analogue of that theorem.”
 
@@ -150,7 +150,7 @@
 
 *Rules out counterexamples.* MSC 91B16 (Utility theory), 91B06. arXiv econ.TH. Level 2: later undergraduate.
 
-**Definition.** Continuity says that no lottery is infinitely better or worse than another: whenever L ≼ M ≼ N, some p ∈ \[0,1\] makes M indifferent to the mixture pL + (1−p)N. A finite lottery assigns nonnegative probabilities summing to one to finitely many outcomes.
+**Definition.** A finite lottery assigns nonnegative probabilities summing to one to finitely many outcomes. A preference satisfies continuity if, whenever L ≼ M ≼ N, some mixture pL + (1−p)N with p in \[0,1\] is indifferent to M. So no lottery is infinitely better or worse than another.
 
 **Problem.** For finite lotteries, complete, transitive, continuous and independent preferences admit an expected utility representation. One lottery is weakly preferred to another exactly when its expected utility is at least as high.
 
@@ -168,15 +168,15 @@
 
 *True by definition.* MSC 91B42 (Consumer behavior, demand theory). arXiv econ.TH. Level 2: later undergraduate.
 
-**Definition.** Compensated demand selects a cheapest bundle that reaches a fixed level of satisfaction, called utility, so the same set of bundles competes at every price vector (our own).
+**Definition.** Compensated demand at a price vector is a cheapest bundle among those that reach a fixed level of satisfaction, called utility. The same set of bundles competes at every price vector (our own).
 
-**Problem.** If only one price rises, the cost-minimizing quantity of that good cannot increase, provided both minima exist.
+**Problem.** If only one price rises, compensated demand for that good cannot increase, provided a cheapest bundle exists at both price vectors.
 
 **How the definition helps.** Each chosen bundle costs no more than the other at its own prices, because both reach the utility level (our own). Adding the two inequalities cancels the unchanged prices and shows that the price change times the quantity change is at most zero (our own).
 
 **Wikipedia:** [Hicksian demand function](https://en.wikipedia.org/wiki/Hicksian_demand_function). It says: “Hicksian demand always slopes down.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Minimum expenditure is price-concave
 
@@ -184,15 +184,15 @@
 
 *True by definition.* MSC 91B42 (Consumer behavior, demand theory). arXiv econ.TH. Level 2: later undergraduate.
 
-**Definition.** The expenditure function gives, at each price vector, the least cost of a bundle reaching a fixed utility level, the infimum over those bundles of price times quantity. Each bundle's cost is linear in prices, and the same bundles compete at every price (our own).
+**Definition.** The expenditure function gives, at each price vector, the least cost of a bundle that reaches a fixed utility level. Precisely, it is the infimum over those bundles of price times quantity.
 
 **Problem.** At any fixed attainable utility level, minimum expenditure is concave in prices where its value is finite.
 
-**How the definition helps.** A pointwise infimum of linear functions is concave (our own). This avoids tracking how a consumer with a fixed budget switches between bundles (our own).
+**How the definition helps.** Each bundle's cost is linear in prices, and the same bundles compete at every price, so minimum expenditure is a pointwise infimum of linear functions (our own). Such an infimum is concave (our own). This avoids tracking how a consumer with a fixed budget switches between bundles (our own).
 
 **Wikipedia:** [Expenditure function](https://en.wikipedia.org/wiki/Expenditure_function). It says: “Concave in p”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Separate sides guarantee stable matching
 
@@ -218,11 +218,11 @@
 
 *True by definition.* MSC 91G10 (Portfolio theory), 91A60. arXiv q-fin.PM. Level 2: later undergraduate.
 
-**Definition.** The log return of a round is the logarithm of wealth after the round divided by wealth before it. Logarithms turn products into sums, so total log gain is the sum of the one-round log returns, and fixed betting fractions are compared by their expected one-round log return.
+**Definition.** The log return of a round is the logarithm of wealth after the round divided by wealth before it. The total log gain is the logarithm of final wealth divided by starting wealth.
 
-**Problem.** Suppose successive wealth multipliers are independent, identically distributed, positive, and have integrable logarithms. Total log wealth gain divided by the number of rounds converges almost surely to the expected one-round log return.
+**Problem.** Suppose successive wealth multipliers are independent, identically distributed, positive, and have integrable logarithms. The total log gain divided by the number of rounds converges almost surely to the expected one-round log return.
 
-**How the definition helps.** Total log gain is a sum of independent, identically distributed log returns, so the strong law of large numbers gives the limit of their average (our own proof). Comparing expected wealth gives a different choice: with even odds and a 60% chance of winning, betting everything maximizes expected wealth but loses everything at the first defeat (our own).
+**How the definition helps.** Logarithms turn products into sums, so the total log gain is the sum of the one-round log returns. These are independent and identically distributed, so the strong law of large numbers gives the limit of their average (our own proof). Comparing expected wealth gives a different choice (our own). With even odds and a 60% chance of winning, betting everything maximizes expected wealth but loses everything at the first defeat (our own).
 
 **Wikipedia:** [Kelly criterion](https://en.wikipedia.org/wiki/Kelly_criterion). It says: “maximizing the long-term expected value of the logarithm of wealth”
 
@@ -236,11 +236,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 91G10 (Portfolio theory). arXiv q-fin.PM. Level 2: later undergraduate.
 
-**Definition.** A minimum-variance portfolio at a target expected return is a weight vector summing to one, with negative weights allowed for short sales, that minimizes variance. With positive definite covariance, variance is a squared length, so this portfolio is the point nearest zero on the set cut out by two linear constraints (our own).
+**Definition.** A portfolio is a weight vector summing to one, with negative weights allowed for short sales. A minimum-variance portfolio at a target expected return minimizes variance among portfolios with that expected return.
 
-**Problem.** Assume a positive definite covariance matrix and asset means that are not all equal. Then all target-return minimizers lie on one line, and any two at different targets generate the others by combinations with coefficients summing to one.
+**Problem.** Assume a positive definite covariance matrix and asset means that are not all equal. Then all minimum-variance portfolios lie on one line, and any two at different targets give the others as combinations with coefficients summing to one.
 
-**How the definition helps.** The point nearest zero lies in the span of the two constraint normals in this inner product (our own). The budget equation cuts that plane in a line, and each target return picks one point on it (our own).
+**How the definition helps.** With positive definite covariance, variance is a squared length (our own). So a minimum-variance portfolio is the point nearest zero on a set cut out by two linear constraints (our own). That point lies in the span of the two constraint normals in this inner product (our own). The budget equation cuts that plane in a line, and each target return picks one point on it (our own).
 
 **Wikipedia:** [Mutual fund separation theorem](https://en.wikipedia.org/wiki/Mutual_fund_separation_theorem). It says: “Now consider two benchmark efficient portfolios constructed at benchmark expected returns”
 
@@ -254,7 +254,7 @@
 
 *True by definition.* MSC 91G15 (Financial markets). arXiv q-fin.MF. Level 2: later undergraduate.
 
-**Definition.** Risk-neutral probabilities make every asset price, in bank-account units, a fair game: it equals its expected next price given current information. They give positive weight to exactly the states the original probabilities allow, in a market with finitely many states and dates, a positive bank account and no dividends.
+**Definition.** Risk-neutral probabilities make every asset price, in bank-account units, a fair game: it equals its expected next price given current information. They give positive weight to exactly the states that the original probabilities allow. The market has finitely many states and dates, a positive bank account and no dividends.
 
 **Problem.** An arbitrage is a self-financing strategy, using only current information, that starts from zero, avoids terminal loss almost surely, and gains with positive probability. In a finite market with finitely many trading dates, risk-neutral probabilities rule out arbitrage.
 
@@ -274,7 +274,7 @@
 
 *True by definition.* MSC 91G20 (Derivative securities (option pricing, hedging, etc.)). arXiv q-fin.PR. Level 2: later undergraduate.
 
-**Definition.** A probability is risk-neutral if it keeps the same null events and makes each dividend-free price, in units of a positive bank account, equal its conditional expected next price. A self-financing exact hedge funds all trades internally and matches the claim at maturity in every possible state.
+**Definition.** A probability is risk-neutral if it keeps the same null events and makes each price a fair game. That is, each dividend-free price, in units of a positive bank account, equals its conditional expected next price. A self-financing exact hedge funds all trades internally and matches the claim at maturity in every possible state.
 
 **Problem.** In a finite-state, finite-period market without arbitrage, a self-financing exact hedge costs the expected discounted payoff under any risk-neutral probability.
 
@@ -310,7 +310,7 @@
 
 *Rules out counterexamples.* MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 2: later undergraduate.
 
-**Definition.** Expected shortfall at a tail fraction averages the loss quantiles over that top fraction of probability levels, so it covers exactly that fraction and takes only part of a tied loss at the cutoff. The loss quantile at level p is the smallest threshold with probability at least p that the loss is at or below it.
+**Definition.** The loss quantile at level p is the smallest threshold with probability at least p that the loss is at or below it. Expected shortfall at a tail fraction averages the loss quantiles over that top fraction of probability levels.
 
 **Problem.** Expected shortfall is finite for every integrable loss and every tail fraction strictly between zero and one. For a continuously distributed loss it equals the average loss conditional on exceeding the cutoff.
 
@@ -328,7 +328,7 @@
 
 *True by definition. Confidence: medium.* MSC 91A10 (Noncooperative games), 91A26. arXiv econ.TH, cs.GT. Level 3: graduate.
 
-**Definition.** A best-response set picks a nonempty set of pure strategies for each player of a finite game, such that every included strategy is a best reply, among all pure strategies, to some independent opponent mixtures on the opponents' sets. A strategy is rationalizable if it belongs to some best-response set.
+**Definition.** A best-response set picks a nonempty set of pure strategies for each player of a finite game, with the following property. Every included strategy is a best reply, among all pure strategies, to some independent mixtures of the opponents over their own sets. A strategy is rationalizable if it belongs to some best-response set.
 
 **Problem.** Every pure strategy played with positive probability in a Nash equilibrium is rationalizable.
 
@@ -346,11 +346,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 91A11 (Equilibrium refinements), 91A68. arXiv cs.GT, econ.TH. Level 3: graduate.
 
-**Definition.** A correlated equilibrium of a finite game is a distribution over action profiles under which obeying pays: each recommended action of positive probability yields at least the conditional expected payoff of every alternative. Multiplied by the recommendation's probability, each such condition is a linear inequality in the distribution (our own).
+**Definition.** A correlated equilibrium of a finite game is a distribution over action profiles, from which each player is told only their own action. Obeying must pay: given any recommended action of positive probability, it yields at least the conditional expected payoff of every alternative action.
 
 **Problem.** In a finite game, the correlated equilibria form a nonempty convex polytope. For rational payoffs, a linear program finds one in time polynomial in the payoff table’s bit length.
 
-**How the definition helps.** These linear inequalities cut out a polytope inside the probability simplex (our own). Nash's existence theorem supplies a feasible product distribution, so the polytope is nonempty (our own). The explicit payoff table bounds the linear program's encoding length polynomially (our own).
+**How the definition helps.** Multiplied by the recommendation's probability, each obedience condition is a linear inequality in the distribution (our own). These inequalities cut out a polytope inside the probability simplex (our own). Nash's existence theorem supplies a feasible product distribution, so the polytope is nonempty (our own). The explicit payoff table bounds the linear program's encoding length polynomially (our own).
 
 **Wikipedia:** [Correlated equilibrium](https://en.wikipedia.org/wiki/Correlated_equilibrium). It says: “computing a correlated equilibrium only requires solving a linear program whereas solving a Nash equilibrium requires finding its fixed point completely.”
 
@@ -365,11 +365,11 @@
 
 *Rules out counterexamples.* MSC 91A11 (Equilibrium refinements), 91A10. arXiv econ.TH, cs.GT. Level 3: graduate.
 
-**Definition.** A perfect equilibrium survives small mistakes: it is a limit of equilibria of perturbed games, in which every pure action must get at least a positive minimum probability, as all minima tend to zero. Each player's minima sum to less than one.
+**Definition.** A perturbed game requires every pure action to get at least a positive minimum probability, where each player's minima sum to less than one. A perfect equilibrium, also called trembling-hand perfect, is a limit of equilibria of perturbed games as all minima tend to zero. A strategy is weakly dominated if another strategy never does worse and sometimes does better.
 
-**Problem.** In 2×2 games, the perfect equilibria are exactly the Nash equilibria in which neither player uses a weakly dominated strategy, one that another strategy never does worse than and sometimes beats. Every finite game has at least one perfect equilibrium.
+**Problem.** In 2×2 games, the perfect equilibria are exactly the Nash equilibria in which neither player uses a weakly dominated strategy. Every finite game has at least one perfect equilibrium.
 
-**How the definition helps.** Against an opponent who plays every action with positive probability, a weakly dominated action does strictly worse, so it gets only its minimum probability and vanishes in the limit (our own). Each perturbed game has an equilibrium by a fixed-point argument, and compactness gives a convergent subsequence (our own). The quoted 2×2 characterization supplies the converse.
+**How the definition helps.** Against an opponent who plays every action with positive probability, a weakly dominated action does strictly worse than a strategy that dominates it (our own). So it gets only its minimum probability and vanishes in the limit (our own). Each perturbed game has an equilibrium by a fixed-point argument, and compactness gives a convergent subsequence (our own). The quoted 2×2 characterization supplies the converse.
 
 **Wikipedia:** [Trembling hand perfect equilibrium](https://en.wikipedia.org/wiki/Trembling_hand_perfect_equilibrium). It says: “For 2×2 games, the set of trembling-hand perfect equilibria coincides with the set of equilibria consisting of two undominated strategies.”
 
@@ -384,11 +384,11 @@
 
 *True by definition.* MSC 91A12 (Cooperative games). arXiv cs.GT, econ.TH. Level 3: graduate.
 
-**Definition.** Order the players of a finite cooperative game with v(∅) = 0 uniformly at random, and let each join the players before them. A player's Shapley value is the expected increase in coalition worth when that player joins.
+**Definition.** In a finite cooperative game, v(S) is the worth of coalition S, with v(∅) = 0. Order the players uniformly at random, and let each join the players before them. A player's Shapley value is the expected increase in coalition worth when that player joins.
 
 **Problem.** The Shapley values sum to the worth of the group of all players. This property is called efficiency.
 
-**How the definition helps.** In each order the increases telescope to v(N) − v(∅) = v(N), so their expectations also sum to v(N). The weighted-subset formula hides this cancellation in its coefficients (our own comparison).
+**How the definition helps.** In each order the increases telescope to v(N) − v(∅) = v(N), where N is the set of all players. So their expectations also sum to v(N). The weighted-subset formula hides this cancellation in its coefficients (our own comparison).
 
 **Wikipedia:** [Shapley value](https://en.wikipedia.org/wiki/Shapley_value). It says: “The sum of the Shapley values of all agents equals the value of the grand coalition, so that all the gain is distributed among the agents:”
 
@@ -402,11 +402,11 @@
 
 *True by definition.* MSC 91A12 (Cooperative games), 90C46. arXiv econ.TH, cs.GT. Level 3: graduate.
 
-**Definition.** A finite cooperative game gives worth v(S) to each coalition S of players in N, with v(∅) = 0, and its core is the set of payments totaling v(N) that give each coalition S at least v(S). The game is balanced if ∑ₛ α(S)v(S) ≤ v(N) for all nonnegative coalition weights α that add up to one at every player, so part-time coalitions never beat the grand coalition (our own gloss).
+**Definition.** A finite cooperative game gives a worth v(S) to each coalition S of players in N, with v(∅) = 0. Its core is the set of payments to the players that total v(N) and give each coalition S at least v(S). The game is balanced if ∑ₛ α(S)v(S) ≤ v(N) for all nonnegative coalition weights α that add up to one at every player.
 
-**Problem.** Bondareva–Shapley theorem: the core of a game is nonempty exactly when the game is balanced. It follows that market games and convex games have nonempty cores.
+**Problem.** The core of a finite cooperative game is nonempty exactly when the game is balanced. This is the Bondareva–Shapley theorem.
 
-**How the definition helps.** The core is nonempty exactly when the least total payment meeting every coalition's worth is at most v(N) (our own). The dual of that linear program maximizes weighted worth over balanced weights, so strong duality gives the criterion (our own). Standard balancedness results for market games and convex games give the two applications (our own).
+**How the definition helps.** The core is nonempty exactly when the least total payment meeting every coalition's worth is at most v(N) (our own). The dual of that linear program maximizes ∑ₛ α(S)v(S) over the weights α of the definition, so strong duality gives the criterion (our own).
 
 **Wikipedia:** [Bondareva–Shapley theorem](https://en.wikipedia.org/wiki/Bondareva%E2%80%93Shapley_theorem), [Core (game theory)](https://en.wikipedia.org/wiki/Core_%28game_theory%29). It says: “Specifically, the game's core is non-empty if and only if the game is balanced.”
 
@@ -420,15 +420,15 @@
 
 *True by definition. Confidence: medium.* MSC 91A12 (Cooperative games). arXiv cs.GT. Level 3: graduate.
 
-**Definition.** A coalition's Harsanyi dividend is its extra worth beyond what its proper subcoalitions already produce, v(S) minus the sum of the dividends of its proper subsets, in a finite game with v(∅) = 0. Each player's Shapley value sums an equal share of the dividend of every coalition containing that player.
+**Definition.** In a finite cooperative game with worth v(S) for each coalition S and v(∅) = 0, Harsanyi dividends are defined by induction on coalition size. The dividend of S is v(S) minus the sum of the dividends of the proper subsets of S. A player's Shapley value is the sum, over coalitions containing that player, of the dividend divided by the coalition's size.
 
 **Problem.** The Shapley value distributes the full worth, adds across games, treats interchangeable players equally, and pays nothing to players who never add worth.
 
-**How the definition helps.** The dividends of all coalitions sum to v(N), dividends add across games, and relabeling players relabels dividends, which gives three axioms at once. By induction on coalition size, every dividend of a coalition containing a player who never adds worth is zero, so that player gets nothing (our own).
+**How the definition helps.** The dividends of all coalitions sum to the worth of all players together. Dividends add across games, and relabeling players relabels dividends, so three axioms hold at once. By induction on coalition size, every dividend of a coalition containing a player who never adds worth is zero, so that player gets nothing (our own).
 
 **Wikipedia:** [Shapley value](https://en.wikipedia.org/wiki/Shapley_value). It says: “In other words, the synergy of each coalition is divided equally between all members.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Potential games always have pure equilibria
 
@@ -438,7 +438,7 @@
 
 **Definition.** A finite game has a generalized ordinal potential if some real function on pure profiles strictly increases whenever a unilateral move increases the mover's payoff.
 
-**Problem.** Every finite potential game has a pure-strategy Nash equilibrium. Improvement dynamics, in which one player at a time makes a move that raises their own payoff, always stop at one.
+**Problem.** Every finite game with a generalized ordinal potential has a pure-strategy Nash equilibrium. Improvement dynamics, in which one player at a time makes a move that raises their own payoff, always stop at one.
 
 **How the definition helps.** Each improving move strictly raises the potential, so an improvement path cannot cycle. In a finite game the path must stop, and where it stops no player can improve. The path can still be exponentially long (our own summary).
 
@@ -456,7 +456,7 @@
 
 *Rules out counterexamples.* MSC 91A18 (Games in extensive form), 91A10. arXiv econ.TH, cs.GT. Level 3: graduate.
 
-**Definition.** A player has perfect recall if any two nodes in one information set have the same sequence of that player's earlier information sets and actions, so the player never forgets what they knew or did. A mixed strategy randomizes over complete plans, and a behavior strategy randomizes independently at each information set.
+**Definition.** An information set is a set of decision nodes that its player cannot tell apart. A player has perfect recall if any two nodes in one information set have the same sequence of that player's earlier information sets and actions. A mixed strategy randomizes over complete plans, and a behavior strategy randomizes independently at each information set.
 
 **Problem.** Kuhn's theorem (1953): in a finite game with perfect recall, every mixed strategy has a behavior strategy with the same outcome probabilities, and conversely. So one can work with the much smaller behavior strategies.
 
@@ -511,11 +511,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 91A27 (Games with incomplete information, Bayesian games), 91A18. arXiv econ.TH, cs.GT. Level 3: graduate.
 
-**Definition.** In a finite Bayesian game, Nature first draws a type profile from a known common prior and tells each player only their own type. A mixed action rule assigns an action distribution to each type, and at a Bayesian Nash equilibrium each positive-probability type maximizes its conditional expected payoff given the others' rules.
+**Definition.** In a finite Bayesian game, Nature first draws a type profile from a known common prior and tells each player only their own type. A mixed strategy assigns a distribution over actions to each type of a player. At a Bayesian Nash equilibrium, each positive-probability type maximizes its conditional expected payoff, given the others' mixed strategies.
 
 **Problem.** Every finite Bayesian game has a Bayesian Nash equilibrium in mixed strategies.
 
-**How the definition helps.** Nature's move turns the game into an ordinary finite game with imperfect information. Treating each type as a separate player, Nash's existence theorem gives an equilibrium (our own). The common prior makes this possible, and it is a strong assumption (our own).
+**How the definition helps.** Nature's move turns the game into an ordinary finite game with imperfect information. Treating each type as a separate player, Nash's existence theorem gives an equilibrium (our own). The common prior is what makes the first step possible (our own).
 
 **Wikipedia:** [Bayesian game](https://en.wikipedia.org/wiki/Bayesian_game). It says: “both players are aware of this probability (common prior assumption, which can be converted into a complete-information game with imperfect information).”
 
@@ -533,7 +533,7 @@
 
 **Problem.** In every VCG mechanism, reporting one's true values is a dominant strategy, best whatever the others report. The Vickrey second-price auction is a special case.
 
-**How the definition helps.** Each agent's payoff becomes her true value plus the others' reported values, minus a term she cannot affect (our own). So she wants the outcome that maximizes that sum, and truthful reporting makes the mechanism pick it (our own). In a single-item auction, the pivot payment charges the winner the highest losing bid (our own).
+**How the definition helps.** Each agent's payoff becomes her true value plus the others' reported values, minus a term she cannot affect (our own). So she wants the outcome that maximizes that sum, and truthful reporting makes the mechanism pick it (our own). In a single-item auction, take the subtracted amount to be the highest bid among the others; then the winner pays the highest losing bid (our own).
 
 **Wikipedia:** [Vickrey–Clarke–Groves mechanism](https://en.wikipedia.org/wiki/Vickrey%E2%80%93Clarke%E2%80%93Groves_mechanism), [Quasilinear utility](https://en.wikipedia.org/wiki/Quasilinear_utility). It says: “The agent is paid the total value of the other agents; hence, together with its own value, the total welfare of the agent is exactly equal to the total welfare of society.”
 
@@ -549,7 +549,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 91B03 (Mechanism design theory), 91B14. arXiv econ.TH, cs.GT. Level 3: graduate.
 
-**Definition.** A direct mechanism asks each player only to report a preference, then picks the outcome from the reports. It is incentive-compatible if truthful reporting is an equilibrium, so it carries out a social choice function, a rule from preference lists to outcomes, by evaluating it at the true preferences.
+**Definition.** A direct mechanism asks each player only to report a preference, then picks the outcome from the reports. It is incentive-compatible if truthful reporting is an equilibrium. A mechanism implements a social choice function, a rule from preference profiles to outcomes, if an equilibrium always yields the rule's outcome.
 
 **Problem.** If some mechanism implements a social choice function in dominant strategies or in Bayesian Nash equilibrium, then a direct incentive-compatible mechanism implements it too.
 
@@ -586,11 +586,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 91B08 (Individual preferences), 91B15, 91B50. arXiv econ.TH. Level 3: graduate.
 
-**Definition.** A preference is locally nonsatiated if every bundle of goods has a strictly preferred bundle arbitrarily close to it: for every bundle x and every ε &gt; 0, some bundle within distance ε of x is strictly preferred. So a consumer never leaves money unspent at a best affordable bundle (our own).
+**Definition.** A preference is locally nonsatiated if every bundle of goods has a strictly preferred bundle arbitrarily close to it. That is, for every bundle x and every ε &gt; 0, some bundle within distance ε of x is strictly preferred.
 
 **Problem.** The first fundamental theorem of welfare economics: if preferences are locally nonsatiated, every competitive equilibrium allocation is Pareto optimal. That is, no feasible allocation makes someone better off and nobody worse off.
 
-**How the definition helps.** Local nonsatiation makes every bundle at least as good as a consumer's equilibrium bundle cost at least as much, and every strictly better bundle cost strictly more (our own). A Pareto improvement would then cost more in total at equilibrium prices than profit-maximizing firms can supply (our own).
+**How the definition helps.** By local nonsatiation, every bundle at least as good as a consumer's equilibrium bundle costs at least as much at equilibrium prices (our own). Every strictly better bundle costs strictly more, because the consumer chose a best affordable bundle (our own). A Pareto improvement would then cost more in total at equilibrium prices than profit-maximizing firms can supply (our own).
 
 **Wikipedia:** [Fundamental theorems of welfare economics](https://en.wikipedia.org/wiki/Fundamental_theorems_of_welfare_economics). It says: “If preferences are locally nonsatiated, and if (X\*, Y\*, p) is a price equilibrium with transfers, then the allocation (X\*, Y\*) is Pareto optimal.”
 
@@ -604,7 +604,7 @@
 
 *True by definition.* MSC 91B16 (Utility theory), 91B06. arXiv econ.TH, q-fin.RM. Level 3: graduate.
 
-**Definition.** For a twice differentiable utility of wealth u with u′ &gt; 0, the Arrow–Pratt coefficient of absolute risk aversion at c is the curvature divided by the slope, −u″(c)/u′(c). Dividing by the slope makes the measure ignore the units of utility.
+**Definition.** For a twice differentiable utility of wealth u with u′ &gt; 0, the Arrow–Pratt coefficient of absolute risk aversion at c is the curvature divided by the slope, −u″(c)/u′(c).
 
 **Problem.** Replacing u by αu + β with α &gt; 0 preserves expected-utility preferences and leaves the Arrow–Pratt coefficient unchanged.
 
@@ -622,11 +622,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 91B26 (Auctions, bargaining, bidding and selling, and other market models). arXiv econ.TH. Level 3: graduate.
 
-**Definition.** A bidder's win probability is her chance of winning as a function of her own private value, averaged over the other bidders' values and any randomness in the auction. In a truthful auction it is the slope of her expected surplus, value received minus payment, as her value varies (our own).
+**Definition.** A bidder's win probability is her chance of winning as a function of her own private value, averaged over the other bidders' values and any randomness in the auction.
 
 **Problem.** Suppose bidders have independent private values on closed intervals, maximize expected value received minus payment, and report truthfully in equilibrium in two auctions. If the auctions give the same win probability at each value and the same expected payment at each lowest value, they give the same expected payment at every value.
 
-**How the definition helps.** Truthful reporting makes expected surplus equal its value at the lowest type plus the integral of the win probability (our own). Expected payment is value times win probability minus surplus, so the same data fix it (our own).
+**How the definition helps.** Truthful reporting makes the slope of a bidder's expected surplus, as her value varies, equal to her win probability (our own). Here expected surplus is value times win probability minus expected payment. So expected surplus equals its amount at the lowest value plus the integral of the win probability (our own). Hence the win probabilities and the lowest-value payments fix every expected payment (our own).
 
 **Wikipedia:** [Revenue equivalence](https://en.wikipedia.org/wiki/Revenue_equivalence). It says: “The expected payments of all types are the same in both mechanisms, and hence:”
 
@@ -640,11 +640,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 91B26 (Auctions, bargaining, bidding and selling, and other market models), 91B03. arXiv cs.GT, econ.TH. Level 3: graduate.
 
-**Definition.** For a bidder with distribution function F and positive density f on \[0,b\], the virtual value at v is v − (1 − F(v))/f(v). Virtual surplus is the winner's virtual value, or zero with no sale, and a truthful auction's expected revenue is its expected virtual surplus, less the lowest types' expected utilities.
+**Definition.** For a bidder whose value has distribution function F and positive density f on \[0,b\], the virtual value at v is v − (1 − F(v))/f(v). The virtual surplus of an auction outcome is the winner's virtual value, or zero with no sale.
 
-**Problem.** Suppose risk-neutral bidders have independent private values and nondecreasing virtual values. Then giving the item to the highest positive virtual bidder, with fixed tie-breaking and threshold payments, maximizes expected revenue among truthful auctions giving each lowest-value type nonnegative expected utility.
+**Problem.** Suppose risk-neutral bidders have independent private values and nondecreasing virtual values, and compare truthful auctions that give each lowest value nonnegative expected utility. Expected revenue is largest when the bidder with the highest positive virtual value wins, with fixed tie-breaking, and pays the least value at which she still wins.
 
-**How the definition helps.** Since revenue is expected virtual surplus minus the lowest types' utilities, the best auction maximizes virtual surplus at every bid profile and leaves the lowest types zero (our own). Nondecreasing virtual values make this rule monotone in bids, with fixed tie-breaking preserving this (our own). Threshold payments then make it truthful with zero utility at value zero (our own).
+**How the definition helps.** A truthful auction's expected revenue equals its expected virtual surplus, minus the lowest types' expected utilities. So the best auction maximizes virtual surplus at every bid profile and leaves the lowest types zero utility (our own). Nondecreasing virtual values make this rule monotone in bids, and fixed tie-breaking preserves this (our own). Paying the least winning value then makes the auction truthful, with zero utility at value zero (our own).
 
 **Wikipedia:** [Virtual valuation](https://en.wikipedia.org/wiki/Virtual_valuation). It says: “The expected profit of any truthful mechanism is equal to its expected virtual surplus.”
 
@@ -658,7 +658,7 @@
 
 *Rules out counterexamples.* MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)), 91B50, 91B15. arXiv econ.TH, cs.GT. Level 3: graduate.
 
-**Definition.** An allocation is envy-free if no buyer strictly prefers another buyer's bundle. In a competitive equilibrium with equal incomes, all buyers face the same prices and the same budget, and each picks a best bundle she can afford, so every other buyer's bundle is affordable to her.
+**Definition.** An allocation is envy-free if no buyer strictly prefers another buyer's bundle. In a competitive equilibrium with equal incomes, all buyers face the same prices and have the same budget. Each buyer gets a best bundle among those that she can afford.
 
 **Problem.** Every competitive equilibrium with equal incomes is envy-free.
 
@@ -676,7 +676,7 @@
 
 *Rules out counterexamples.* MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)). arXiv econ.TH. Level 3: graduate.
 
-**Definition.** Each person owns one house and ranks the houses. A group blocks an assignment if, by trading only its members' original houses, it can make one member better off and no member worse off, and the strict core is the set of assignments no group blocks.
+**Definition.** Each person owns one house and ranks the houses. A group blocks an assignment if it can reassign its members' original houses so that one member is better off and none is worse off. The strict core is the set of assignments that no group blocks.
 
 **Problem.** With finitely many owners and strict rankings, the strict core has exactly one assignment, the one found by top trading cycles. In each round, owners point to the owners of their favorite remaining houses, trade along the resulting cycles, and leave.
 
@@ -695,11 +695,11 @@
 
 *Rules out counterexamples.* MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)). arXiv econ.TH. Level 3: graduate.
 
-**Definition.** With additive item values, an allocation is fractionally Pareto efficient if no allocation that may split items, with value proportional to the fraction, helps someone without hurting anyone. Splitting makes the set of reachable utility vectors a polytope (our own).
+**Definition.** With additive item values, an allocation is fractionally Pareto efficient if no allocation, even one that splits items, helps someone without hurting anyone. An agent values a fraction of an item at that fraction of the item's value.
 
-**Problem.** An allocation of finitely many goods with additive values is fractionally Pareto efficient exactly when it maximizes a strictly positive weighted sum of utilities.
+**Problem.** An allocation of finitely many goods with additive values is fractionally Pareto efficient exactly when it maximizes some strictly positive weighted sum of utilities over all allocations, split or not.
 
-**How the definition helps.** On a polytope every Pareto-efficient point has a supporting hyperplane with strictly positive weights, and a maximizer of a positively weighted sum cannot be Pareto improved (our own). For example, Alice values goods 1 and 2 at 3 and 2, George at 4 and 1, and Alice holds good 1 and George good 2 (our own). No whole-item change helps both, but splitting good 1 equally and giving Alice good 2 raises both utilities (our own).
+**How the definition helps.** Splitting makes the reachable utility vectors a polytope, and there every Pareto-efficient point maximizes a strictly positive weighted sum (our own). Conversely, a maximizer of such a sum cannot be Pareto improved (our own). For example, Alice values goods 1 and 2 at 3 and 2, George at 4 and 1, and Alice holds good 1 and George good 2 (our own). No whole-item change helps one without hurting the other, but splitting good 1 equally and giving Alice good 2 raises both utilities (our own).
 
 **Wikipedia:** [Pareto efficiency](https://en.wikipedia.org/wiki/Pareto_efficiency). It says: “it is not Pareto dominated even by an allocation in which some items are split between agents.”
 
@@ -713,15 +713,15 @@
 
 *True by definition. Confidence: medium.* MSC 91B38 (Production theory, theory of the firm), 52A41. arXiv econ.TH, math.OC. Level 3: graduate.
 
-**Definition.** Profit at prices p is the support function of the production set Y: the supremum of p·y over all feasible net output vectors y in Y, whether or not a maximizer exists. So profit is a supremum of functions that are linear in p.
+**Definition.** The profit function of a production set Y sends prices p to the supremum of p·y over all feasible net output vectors y in Y. This is the support function of Y, and no maximizer need exist.
 
 **Problem.** The profit function is convex and positively homogeneous in prices. If profit-maximizing plans y(p) and y(q) exist, then (p − q)·(y(p) − y(q)) ≥ 0.
 
-**How the definition helps.** A supremum of linear functions of p is convex, and scaling p by a positive constant scales it by the same constant. For the supply inequality, p·y(p) ≥ p·y(q) and q·y(q) ≥ q·y(p), and adding them gives the result (our own).
+**How the definition helps.** Profit is a supremum of functions p·y that are linear in p, so it is convex. Scaling p by a positive constant scales every p·y, and so the supremum, by the same constant. For the supply inequality, p·y(p) ≥ p·y(q) and q·y(q) ≥ q·y(p), and adding them gives the result (our own).
 
 **Wikipedia:** [Support function](https://en.wikipedia.org/wiki/Support_function), [Hotelling's lemma](https://en.wikipedia.org/wiki/Hotelling%27s_lemma). It says: “It follows directly from its definition that the support function is positive homogeneous”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Budget sets show why indirect utility is homogeneous and quasiconvex
 
@@ -729,7 +729,7 @@
 
 *True by definition. Confidence: medium.* MSC 91B42 (Consumer behavior, demand theory), 91B16. arXiv econ.TH. Level 3: graduate.
 
-**Definition.** Indirect utility v(p, w) is the supremum of utility over the budget set, the bundles x with p·x ≤ w. So it depends on prices and income only through that set.
+**Definition.** The indirect utility v(p, w) at prices p and income w is the supremum of utility over the budget set, the bundles x with p·x ≤ w.
 
 **Problem.** Scaling prices and income together by a positive number leaves indirect utility unchanged. Indirect utility is quasiconvex in prices and income, so its value at a mixture is at most the larger endpoint value.
 
@@ -737,7 +737,7 @@
 
 **Wikipedia:** [Indirect utility function](https://en.wikipedia.org/wiki/Indirect_utility_function). It says: “if prices and income are all multiplied by a given constant the same bundle of consumption represents a maximum, so optimal utility does not change”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Expenditure slopes give compensated demand
 
@@ -745,11 +745,11 @@
 
 *True by definition.* MSC 91B42 (Consumer behavior, demand theory). arXiv econ.TH. Level 3: graduate.
 
-**Definition.** Expenditure e(p, a) is the least cost of reaching utility at least a, the infimum of p·x over bundles x with u(x) ≥ a. So e lies below the cost line p′ ↦ p′·x\* of a minimizing bundle x\* at p, and touches it at p (our own).
+**Definition.** The expenditure e(p, a) at prices p is the least cost of reaching utility at least a, the infimum of p·x over bundles x with u(x) ≥ a.
 
 **Problem.** If expenditure is differentiable at a positive price vector and a minimizing bundle exists, its price gradient equals that bundle.
 
-**How the definition helps.** Where a differentiable function touches a linear one from below, their gradients agree, and the cost line has gradient x\* (our own). So the price gradient of expenditure is the minimizing bundle (our own).
+**How the definition helps.** Expenditure at any prices q is at most the cost q·x\* of a bundle x\* that is minimizing at p, with equality at q = p (our own). Where a differentiable function touches a linear one from below, their gradients agree, and q·x\* has gradient x\* (our own). So the price gradient of expenditure at p is x\* (our own).
 
 **Wikipedia:** [Shephard's lemma](https://en.wikipedia.org/wiki/Shephard%27s_lemma). It says: “the partial derivatives of the expenditure function with respect to the prices of goods equal the Hicksian demand functions for the relevant goods.”
 
@@ -763,15 +763,15 @@
 
 *True by definition.* MSC 91B44 (Economics of information). arXiv econ.TH. Level 3: graduate.
 
-**Definition.** One finite experiment is a garbling of another if its signal can be produced from the other's signal by one randomized map, the same in every hidden state.
+**Definition.** An experiment is a signal whose distribution depends on a hidden state. One finite experiment is a garbling of another if its signal can be produced from the other's signal by a randomized map. The map must be the same in every state.
 
 **Problem.** If one finite experiment is a garbling of another, the original yields at least as much optimal expected utility in every finite decision problem.
 
-**How the definition helps.** Whoever sees the original signal can run the garbling map and then any strategy for the garbled signal, getting the same action distribution and payoff in every state (our own). So the best original strategy does at least as well. Blackwell's theorem supplies the converse.
+**How the definition helps.** Whoever sees the original signal can run the randomized map and then use any strategy for the garbled signal (our own). This gives the same action distribution and payoff in every state, so the best strategy for the original signal does at least as well (our own).
 
 **Wikipedia:** [Blackwell's informativeness theorem](https://en.wikipedia.org/wiki/Blackwell%27s_informativeness_theorem). It says: “Intuitively, garbling is a way of adding "noise" to an information structure, such that the garbled information structure is considered to be less informative.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Gross substitutes ensure price equilibria
 
@@ -797,9 +797,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 91B52 (Special types of economic equilibria), 91B15, 91B50. arXiv econ.TH. Level 3: graduate.
 
-**Definition.** A price quasi-equilibrium with transfers is a feasible allocation with nonzero prices at which every firm maximizes profit and each consumer's bundle costs her assigned wealth. Every strictly preferred bundle must cost at least that wealth, a weak inequality, which is what a separating hyperplane gives.
+**Definition.** A price quasi-equilibrium with transfers is a feasible allocation with a nonzero price vector and a wealth level for each consumer. Every firm maximizes profit, and each consumer's bundle costs exactly her wealth. Every bundle that she strictly prefers costs at least her wealth, a weak inequality.
 
-**Problem.** Consider a finite-dimensional economy with convex consumption and production sets, convex locally nonsatiated preferences, and nonempty interior of the aggregate production set. Every Pareto-efficient allocation admits a price quasi-equilibrium with transfers.
+**Problem.** Consider a finite-dimensional economy with convex consumption sets, convex production sets, and convex preferences that are locally nonsatiated, with strictly preferred bundles arbitrarily near every bundle. Then every Pareto-efficient allocation is a price quasi-equilibrium with transfers for some prices and wealth levels.
 
 **How the definition helps.** A hyperplane separating the sums of strictly preferred bundles from the feasible totals gives prices that satisfy only weak inequalities, which is exactly the quasi-equilibrium condition. A genuine price equilibrium needs extra conditions, such as a cheaper bundle for each consumer.
 
@@ -819,11 +819,11 @@
 
 **Problem.** Suppose a numeraire portfolio exists and has finite expected terminal log wealth. It maximizes expected terminal log wealth among positive portfolios with equal initial wealth and finite expected logarithms.
 
-**How the definition helps.** Another portfolio with the same initial wealth has expected terminal wealth ratio to the benchmark at most one (our own). By Jensen's inequality for the concave logarithm, its expected log ratio is at most log 1 = 0 (our own). Existence of the benchmark is the market theorem's job.
+**How the definition helps.** By definition, another portfolio with the same initial wealth has expected terminal wealth ratio to the numeraire portfolio at most one (our own). By Jensen's inequality for the concave logarithm, its expected log ratio is at most log 1 = 0 (our own).
 
 **Paper or page:** [Signature Methods in Stochastic Portfolio Theory](https://arxiv.org/abs/2310.02322v3). It says: “the numeraire portfolio is the log-optimal portfolio.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Convex order tests whether two price laws admit a martingale
 
@@ -833,7 +833,7 @@
 
 **Definition.** One integrable law on ℝ lies below another in convex order if every convex function integrable under both has expectation no greater under the first. Roughly, the second law is a more spread-out version with the same mean (our own).
 
-**Problem.** Two real price distributions with finite first moments are the laws of X and Y for some martingale, E\[Y \| X\] = X, exactly when the first lies below the second in convex order.
+**Problem.** Take two distributions of a price on ℝ with finite first moments. They are the laws of X and Y for some martingale pair, E\[Y \| X\] = X, exactly when the first lies below the second in convex order.
 
 **How the definition helps.** For a martingale, conditional Jensen's inequality gives E\[φ(X)\] ≤ E\[φ(Y)\] for every convex φ, so convex order is necessary. Strassen's theorem gives the converse by constructing a joint law with the required conditional mean.
 
@@ -849,11 +849,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 91G20 (Derivative securities (option pricing, hedging, etc.)). arXiv q-fin.PR. Level 3: graduate.
 
-**Definition.** An exchange option lets its holder give one unit of the second asset for one unit of the first at expiry. Measured in units of the second asset, its payoff is the larger of zero and the price ratio minus one, a call on the ratio with exercise price one (our own).
+**Definition.** An exchange option lets its holder give one unit of the second asset for one unit of the first at expiry. Its price in units of the second asset is its money price divided by the second asset's price.
 
-**Problem.** Assume two dividend-free assets with positive prices follow correlated geometric Brownian motions with constant volatilities and correlation in a frictionless Black–Scholes market. The exchange option costs as much, in second-asset units, as a call on their ratio with exercise price one.
+**Problem.** Assume two dividend-free assets follow correlated geometric Brownian motions with constant volatilities and correlation, in a frictionless market. Then the exchange option's price, in units of the second asset, is the Black–Scholes price of a call on the price ratio with exercise price one and zero interest.
 
-**How the definition helps.** Using the second asset as the unit gives a pricing probability under which the price ratio is a martingale (our own). The ratio is lognormal, with variance from both volatilities and their correlation, so the call formula with zero interest prices it (our own).
+**How the definition helps.** In units of the second asset, the payoff is max(ratio − 1, 0), a call on the price ratio with exercise price one (our own). Using the second asset as the unit gives a pricing probability under which the price ratio is a martingale (our own). The ratio is lognormal, with variance from both volatilities and their correlation, so the call formula with zero interest prices it (our own).
 
 **Wikipedia:** [Margrabe's formula](https://en.wikipedia.org/wiki/Margrabe%27s_formula). It says: “has become a call option on the first asset (with its numeraire pricing) with a strike of 1 unit of the riskless asset.”
 
@@ -867,11 +867,11 @@
 
 *True by definition.* MSC 91G20 (Derivative securities (option pricing, hedging, etc.)). arXiv q-fin.PR. Level 3: graduate.
 
-**Definition.** For positive prices S₁,…,Sₙ at n fixed dates, the geometric average is the positive nth root of S₁⋯Sₙ. Its logarithm is the ordinary average of the log prices (our own).
+**Definition.** For positive prices S₁,…,Sₙ at n fixed dates, the geometric average is the positive nth root of S₁⋯Sₙ.
 
 **Problem.** Assume the stock’s log price follows Brownian motion with constant drift and volatility under the pricing probability, with a constant interest rate. Then the geometric average at fixed dates is lognormal, meaning its logarithm is normally distributed.
 
-**How the definition helps.** Under these assumptions the log prices are jointly normal, so their average is normal, with mean and variance set by the dates (our own). This gives a closed-form price for a geometric Asian call (our own).
+**How the definition helps.** The logarithm of the geometric average is the ordinary average of the log prices (our own). Under these assumptions the log prices are jointly normal, so their average is normal, with mean and variance set by the dates (our own). This gives a closed-form price for a call option on the geometric average (our own).
 
 **Wikipedia:** [Asian option](https://en.wikipedia.org/wiki/Asian_option). It says: “However, an exact result is easily obtained for Asian options with geometric averaging”
 
@@ -885,11 +885,11 @@
 
 *True by definition.* MSC 91G30 (Interest rates, asset pricing, etc. (stochastic models)). arXiv q-fin.PR. Level 3: graduate.
 
-**Definition.** Pick a strictly positive traded asset with known initial price as the new unit for quoting prices. Weight each outcome by the new unit's final discounted price, its price divided by the bank account, over its initial discounted price, so the weight cancels the division by the unit (our own).
+**Definition.** A numeraire is a strictly positive traded asset used as the unit for quoting prices. A change of numeraire reweights the pricing probability: each outcome gets weight equal to the numeraire's final discounted price divided by its initial discounted price. Here a discounted price is a price divided by the bank account.
 
-**Problem.** Consider dividend-free assets over a fixed finite horizon whose discounted prices, including the new unit's, equal their expected future values given current information. Under the reweighted probability, prices quoted in the new unit have the same property.
+**Problem.** Consider dividend-free assets over a fixed finite horizon whose discounted prices, including the numeraire's, are martingales: each equals its expected future value given current information. Under the reweighted probability, prices quoted in the numeraire are martingales too.
 
-**How the definition helps.** In the conditional average of a price quoted in the new unit, the weight cancels the unit and leaves the original discounted conditional average, divided by today's discounted unit (our own). The original pricing probability must exist, and the discounted unit must have constant expectation so that its weight defines a probability (our own).
+**How the definition helps.** In the conditional average of a price quoted in the numeraire, the weight cancels the division by the numeraire (our own). What remains is the original conditional average of the discounted price, divided by today's discounted numeraire, which is today's price in the numeraire (our own). The weight defines a probability because the discounted numeraire is a martingale, so the weight has expectation one (our own).
 
 **Wikipedia:** [Numéraire](https://en.wikipedia.org/wiki/Num%C3%A9raire). It says: “Then it can be shown that S(t) is a martingale under Qᴺ when priced in terms of the new numéraire N(t):”
 
@@ -911,7 +911,7 @@
 
 **Paper or page:** [A note on the induction of comonotonic additive risk measures from acceptance sets](https://arxiv.org/abs/2307.04647v2). It says: “If A is convex, then ρₐ is convex.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Firm tails bound systemic exposure
 
@@ -919,11 +919,11 @@
 
 *True by definition.* MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 3: graduate.
 
-**Definition.** Fix a tail fraction t in (0,1), with integrable losses and continuous loss distributions. A firm's expected shortfall averages its loss over its own worst fraction t, which is the largest average loss over any event of probability t (our own). Its marginal expected shortfall averages its loss over the market's worst fraction t, one such event.
+**Definition.** Fix a tail fraction t in (0,1), with integrable losses and continuous loss distributions. A firm's expected shortfall averages its loss over the firm's own worst fraction t of outcomes. Its marginal expected shortfall averages its loss over the market's worst fraction t of outcomes.
 
 **Problem.** A firm’s marginal expected shortfall cannot exceed its own expected shortfall. The bound is sharp when all losses increase with the same uniform random variable.
 
-**How the definition helps.** The market's tail is one candidate event in the maximum, so it gives an average no larger than the firm's own tail (our own). If every loss increases with the same uniform random variable, the market and the firm select the same tail, and equality holds (our own).
+**How the definition helps.** A firm's own worst fraction t gives the largest average of its loss over any event of probability t (our own). The market's worst fraction t is one such event, so it gives an average no larger (our own). If every loss increases with the same uniform random variable, the market and the firm select the same tail, and equality holds (our own).
 
 **Paper or page:** [Static marginal expected shortfall: Systemic risk measurement under dependence uncertainty](https://arxiv.org/abs/2504.19953v2), [An elementary proof of the dual representation of Expected Shortfall](https://arxiv.org/abs/2306.14506v1). It says: “The upper bound of MESₚ(Xᵢ, S) is M(p) = ESₚ(Xᵢ).”
 
@@ -945,7 +945,7 @@
 
 **Wikipedia:** [Entropic risk measure](https://en.wikipedia.org/wiki/Entropic_risk_measure). It says: “the entropic risk measure is a risk measure which depends on the risk aversion of the user through the exponential utility function.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Quantile averages handle tail ties
 
@@ -953,11 +953,11 @@
 
 *Rules out counterexamples.* MSC 91G70 (Statistical methods; risk measures), 90C15. arXiv q-fin.RM, math.OC. Level 3: graduate.
 
-**Definition.** For a tail fraction t in (0,1), expected shortfall is the average of the loss quantiles over levels from 1 − t to 1. Here the quantile at p is the smallest value with cumulative probability at least p, so the average takes exactly mass t from the top, splitting a tie at the cutoff (our own).
+**Definition.** For a tail fraction t in (0,1), expected shortfall is the average of the loss quantiles over levels from 1 − t to 1. Here the quantile at level p is the smallest value with cumulative probability at least p. So the average takes exactly probability mass t from the top and splits a tie at the cutoff (our own).
 
 **Problem.** For an integrable loss X and tail fraction t, expected shortfall equals the minimum over real thresholds c of c + E\[max(X − c, 0)\]/t.
 
-**How the definition helps.** Write X as Q(U), with Q the quantile function and U uniform on (0,1) (our own). For every c, max(Q(U) − c, 0) is at least Q(U) − c on the event U &gt; 1 − t, which gives the bound, with equality at the cutoff quantile (our own). Ties matter: a loss of 100 with probability 0.05 has expected shortfall 50 at t = 0.1, but averages 100 above zero (our own).
+**How the definition helps.** Write X as Q(U), with Q the quantile function and U uniform on (0,1) (our own). For every c, max(Q(U) − c, 0) is at least Q(U) − c on the event U &gt; 1 − t and at least 0 elsewhere (our own). Taking expectations gives the bound, with equality at the cutoff quantile (our own). Ties matter: a loss of 100 with probability 0.05, else 0, has expected shortfall 50 at t = 0.1, but averages 100 over outcomes above the cutoff 0 (our own).
 
 **Paper or page:** [Risk-Adaptive Approaches to Stochastic Optimization: A Survey](https://arxiv.org/abs/2212.00856v3). It says: “expectation of the α-tail distribution of ξ”
 
@@ -1009,11 +1009,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 91A05 (2-person games), 68Q32. arXiv cs.LG, cs.GT. Level 4: research.
 
-**Definition.** An infinite triangular subgame is a copy of the game 'larger number wins' inside a binary zero-sum game. It has distinct rows a₁, a₂, … and distinct columns b₁, b₂, …, with payoff one for i &lt; j and zero otherwise, or the reverse throughout.
+**Definition.** A binary zero-sum game has payoffs 0 and 1, and a subgame restricts each player to a nonempty set of actions. An infinite triangular subgame is a copy of the game 'larger number wins'. It has distinct rows a₁, a₂, … and distinct columns b₁, b₂, …, with payoff one for i &lt; j and zero otherwise, or the reverse throughout.
 
-**Problem.** Take a binary zero-sum game whose payoff functions have finite Vapnik–Chervonenkis dimension. Every subgame, a restriction to nonempty action sets, has equal upper and lower values over finitely supported mixed strategies exactly when there is no infinite triangular subgame.
+**Problem.** Take a binary zero-sum game whose payoff functions have finite Vapnik–Chervonenkis dimension. Every subgame has equal upper and lower values over finitely supported mixed strategies exactly when the game has no infinite triangular subgame.
 
-**How the definition helps.** In the larger-number game each player beats any finitely supported mixed strategy of the other by naming a larger index, so the upper value is 1 and the lower value 0 (Proposition 10 of the paper). The hard direction is the converse, which uses the finite dimension to handle infinitely many actions.
+**How the definition helps.** In the larger-number game each player beats any finitely supported mixed strategy of the other by naming a larger index. So the upper value is 1 and the lower value is 0 (Proposition 10 of the paper). The hard direction is the converse, which uses the finite dimension to handle infinitely many actions.
 
 **Paper or page:** [Online Learning with Simple Predictors and a Combinatorial Characterization of Minimax in 0/1 Games](https://arxiv.org/abs/2102.01646v1). It says: “for all subgames (𝒜′, ℬ′, val) if and only if it has no infinite triangular subgame.”
 
@@ -1045,11 +1045,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 91A14 (Potential and congestion games), 91A12, 05A18. arXiv econ.TH. Level 4: research.
 
-**Definition.** The potential of a finite cooperative game with v(∅) = 0 is zero for the empty game and drops by a player's Shapley value when that player is removed. It equals the sum over nonempty coalitions S of (\|S\|−1)!(n−\|S\|)!/n! times the worth of S (our own).
+**Definition.** In a finite cooperative game, a worth function v gives each coalition a number, with v(∅) = 0. The potential assigns a number to each such game. It is zero for the game with no players, and it drops by a player's Shapley value when that player is removed.
 
-**Problem.** Fix a random partition of n players. Its expected total block worth equals the potential for every game exactly when each nonempty coalition of size t has block probability (t−1)!(n−t)!/n!.
+**Problem.** Fix a random partition of n players. Its expected total block worth equals the potential for every game exactly when each coalition of size t ≥ 1 is a block with probability (t−1)!(n−t)!/n!.
 
-**How the definition helps.** Expected total block worth is the sum of each coalition's worth times its probability of being a block (our own). Matching the potential formula for every worth function forces, and is ensured by, equal coefficients (our own).
+**How the definition helps.** The potential equals the sum over nonempty coalitions S of (\|S\|−1)!(n−\|S\|)!/n! times the worth of S (our own). Expected total block worth is the sum of each coalition's worth times its probability of being a block (our own). The two sums agree for every worth function exactly when their coefficients agree (our own).
 
 **Paper or page:** [Random partitions, potential, value, and externalities](https://arxiv.org/abs/2402.00394v2). It says: “the expected accumulated worth of a random partition of the players.”
 
@@ -1063,11 +1063,11 @@
 
 *True by definition.* MSC 91A15 (Stochastic games, stochastic differential games), 91A50. arXiv econ.TH, cs.GT. Level 4: research.
 
-**Definition.** Past discounting with factor γ replaces the reward at step n by the sum of γⁿ⁻ᵏ rₖ over all k ≤ n, and future discounting with factor λ then scores a play by the sum of λⁿ times these new rewards. So each original reward rₖ gets weight λᵏ times 1 + γλ + (γλ)² + ⋯ (our own).
+**Definition.** Past discounting with factor γ replaces the reward rₙ at step n by the sum of γⁿ⁻ᵏ rₖ over all k ≤ n. Future discounting with factor λ then scores a play by the sum of λⁿ times these new rewards.
 
 **Problem.** Consider a stochastic game with bounded rewards and discount factors γ and λ in \[0,1). Its value with both discounts equals its ordinary λ-discounted value divided by 1 − γλ.
 
-**How the definition helps.** Bounded rewards let us exchange the two sums, and the geometric sum equals 1/(1 − γλ) (our own). So every play's payoff, and hence the value, is the λ-discounted one divided by 1 − γλ (our own).
+**How the definition helps.** Each original reward rₖ gets total weight λᵏ times 1 + γλ + (γλ)² + ⋯, which is λᵏ/(1 − γλ) (our own). Bounded rewards let us exchange the two sums to see this (our own). So every play's payoff, and hence the value, is the λ-discounted one divided by 1 − γλ (our own).
 
 **Paper or page:** [Discounting the Past](https://arxiv.org/abs/2102.06985v2). It says: “the values of these games may be computed via reductions to standard discounted and mean-payoff games.”
 
@@ -1099,11 +1099,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 91A26 (Rationality and learning in game theory), 91A44, 03B42. arXiv econ.TH. Level 4: research.
 
-**Definition.** A rationality notion says which strategies are acceptable, given the strategies still available. It is monotone if a strategy acceptable in a restriction of the game stays acceptable in every larger restriction, so elimination preserves the order of restrictions. Iterated elimination deletes unacceptable strategies and takes intersections at limit stages.
+**Definition.** A rationality notion says which strategies are acceptable, given the strategies still available. It is monotone if a strategy acceptable in a restriction of the game stays acceptable in every larger restriction. Iterated elimination deletes unacceptable strategies and takes intersections at limit stages.
 
 **Problem.** In any strategic game, finite or infinite, common knowledge of a monotone rationality notion implies that players choose only strategies that survive the elimination for that notion. The elimination may need transfinitely many steps.
 
-**How the definition helps.** On a common-knowledge event, rationality and monotonicity make every represented strategy acceptable within the restriction they form, so elimination deletes none of them (our own). Tarski's theorem puts every such restriction inside the greatest fixed point, which transfinite elimination from the full game reaches (our own).
+**How the definition helps.** On a common-knowledge event, take the restriction formed by the strategies that the players choose there. Rationality and monotonicity make each of these strategies acceptable within that restriction, so elimination deletes none of them (our own). Monotonicity also makes one elimination step preserve the inclusion order of restrictions. So Tarski's theorem puts every such restriction inside the greatest fixed point, which transfinite elimination from the full game reaches (our own).
 
 **Paper or page:** [The Role of Monotonicity in the Epistemic Analysis of Strategic Games](https://arxiv.org/abs/1010.5595v2). It says: “We establish a general theorem that deals with monotonic rationality notions and arbitrary strategic games and allows to strengthen the above result to arbitrary games, other rationality notions, and transfinite iterations of the elimination process.”
 
@@ -1117,11 +1117,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 91A27 (Games with incomplete information, Bayesian games), 91A44, 91B44. arXiv econ.TH. Level 4: research.
 
-**Definition.** A type structure gives each type of a player a conditional probability system, beliefs for each conditioning event linked by Bayes' rule, about the basic uncertainty and the other players' types. It is complete if every such system is the belief of some type, so the belief maps are onto.
+**Definition.** A conditional probability system gives a belief for each conditioning event, with the beliefs linked by Bayes' rule. A type structure gives each type of a player such a system about the basic uncertainty and the other players' types. It is complete if every such system is the belief of some type, so the belief maps are onto.
 
-**Problem.** A complete type structure that is compact with continuous belief maps represents all hierarchies of conditional beliefs, which the paper calls terminal. A complete Souslin structure, with spaces meeting a mild regularity condition, satisfies a weaker finite version.
+**Problem.** A complete type structure that is compact and has continuous belief maps represents all hierarchies of conditional beliefs. A complete Souslin structure, one whose spaces meet a mild regularity condition, satisfies a weaker version for finite levels of the hierarchies.
 
-**How the definition helps.** Onto belief maps supply a type for every belief needed at each finite level of a hierarchy (our own). Compactness and continuity carry this from all finite levels to whole hierarchies. The result extends Friedenberg's 2010 theorem to conditional beliefs.
+**How the definition helps.** Onto belief maps supply a type for every belief needed at each finite level of a hierarchy (our own). Compactness and continuity carry this from all finite levels to whole hierarchies.
 
 **Paper or page:** [Complete Conditional Type Structures (Extended Abstract)](https://arxiv.org/abs/2307.05630v1). It says: “We provide sufficient conditions under which a complete type structure represents all hierarchies of conditional beliefs.”
 
@@ -1135,11 +1135,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 91A28 (Signaling and communication in game theory), 91B44. arXiv econ.TH. Level 4: research.
 
-**Definition.** In Bayesian persuasion, a sender commits to a rule that sends messages depending on the state. The rule is credible if the sender cannot gain by reassigning states to messages while keeping each message's overall frequency, so the current joint law is a best coupling with those fixed marginals. A distribution over state–action pairs is cyclically monotone if no cyclic swap of actions among its support pairs raises the sender's total payoff.
+**Definition.** In Bayesian persuasion, a sender commits to a rule that sends messages depending on the state. The rule is credible if the sender cannot gain by reassigning states to messages while keeping each message's overall frequency. A distribution over state–action pairs is cyclically monotone if no cyclic swap of actions among its support pairs raises the sender's total payoff.
 
 **Problem.** In the paper's finite model, a disclosure rule is credible exactly when its distribution over states and actions is cyclically monotone for the sender's payoff.
 
-**How the definition helps.** Fixed message frequencies make the sender's deviations exactly the couplings with the same marginals, so credibility means the current coupling is optimal for the sender. On finite sets a coupling is optimal exactly when its support is cyclically monotone, the classical fact in the paper's Lemma 2.
+**How the definition helps.** With message frequencies fixed, the sender's deviations are exactly the joint laws of states and messages with the same two marginals. So credibility means that the current joint law is a best one for the sender among these. On finite sets a joint law is best for given marginals exactly when its support is cyclically monotone, the classical fact in the paper's Lemma 2.
 
 **Paper or page:** [Credible Persuasion](https://arxiv.org/abs/2205.03495v1). It says: “We show that the credibility of a disclosure policy is equivalent to a cyclical monotonicity condition on its induced distribution over states and actions.”
 
@@ -1153,7 +1153,7 @@
 
 *True by definition.* MSC 91A68 (Algorithmic game theory and complexity), 91A10. arXiv cs.GT. Level 4: research.
 
-**Definition.** Let C(a) be the total cost of all players at outcome a. A game is (λ, μ)-smooth, with λ ≥ 0 and μ &lt; 1, if for every pair of outcomes a and b, the players' costs of switching alone from aᵢ to bᵢ sum to at most λC(b) + μC(a).
+**Definition.** Let C(a) be the total cost of all players at outcome a. For outcomes a and b, let each player i in turn switch alone from aᵢ to bᵢ, and add up the switching players' resulting costs. A game is (λ, μ)-smooth, with λ ≥ 0 and μ &lt; 1, if this sum is at most λC(b) + μC(a) for all a and b.
 
 **Problem.** In a (λ, μ)-smooth game with positive optimal cost, every pure Nash equilibrium costs at most λ/(1 − μ) times the optimum. So the price of anarchy for pure equilibria is at most λ/(1 − μ).
 
@@ -1171,9 +1171,9 @@
 
 *True by definition.* MSC 91B03 (Mechanism design theory), 91B12. arXiv econ.TH, cs.GT. Level 4: research.
 
-**Definition.** Group voters into a partition. A procedure passes the obvious-truthfulness test if, at the first decision where truthful play and a deviation differ, the worst truthful outcome ranks at least as high as the best deviating outcome. Worst and best range over the other groups' actions, for each fixed choice of strategies of the other voters in one's own group.
+**Definition.** A voting procedure is obviously strategy-proof for a partition of the voters into groups if truthful play passes this test against every deviation. At the first decision where the two differ, the worst truthful outcome ranks at least as high as the best deviating outcome. Worst and best range over the other groups' actions, for each fixed choice of strategies of the other voters in one's own group.
 
-**Problem.** If a voting procedure passes this test for a partition of the voters, it passes after any groups merge.
+**Problem.** If a voting procedure is obviously strategy-proof for a partition of the voters, it is obviously strategy-proof for every partition obtained by merging groups.
 
 **How the definition helps.** Merging groups fixes more strategies, so both ranges of outcomes shrink (our own). The worst truthful outcome can only rise and the best deviating outcome can only fall, so the test still passes (our own).
 
@@ -1207,11 +1207,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 91B12 (Voting theory), 91B14, 91B03. arXiv econ.TH. Level 4: research.
 
-**Definition.** A voter manipulates obviously if some false ballot gives her a better best-case outcome, or a better worst-case outcome, than her true ballot, with cases ranging over all ballots of the other voters. A positional scoring rule gives each candidate points by its rank on each ballot.
+**Definition.** A voter manipulates obviously if some false ballot gives her a better best-case outcome, or a better worst-case outcome, than her true ballot. The cases range over all ballots of the other voters. A positional scoring rule gives each candidate points by its rank on each ballot, and the highest total wins.
 
-**Problem.** A strict positional scoring rule whose gaps between the scores of consecutive ranks weakly shrink down the ballot cannot be obviously manipulated. By contrast, the Gibbard–Satterthwaite theorem says every unanimous, non-dictatorial rule with at least three candidates can be manipulated.
+**Problem.** Take a positional scoring rule with strictly decreasing scores whose gaps between consecutive ranks weakly shrink down the ballot. No voter can obviously manipulate it.
 
-**How the definition helps.** The definition compares only the extremes, so manipulations that pay only at particular profiles of other ballots do not count. So the Gibbard–Satterthwaite theorem does not settle this weaker question. Theorem 4 proves that shrinking score gaps protect both extremes.
+**How the definition helps.** The definition compares only the two extreme cases, so a false ballot that pays only against particular ballots of the others does not count. In the best case the others make her top candidate win under her true ballot, so no false ballot improves it (our own). Theorem 4 of the paper proves that shrinking score gaps protect both extremes. By contrast, the Gibbard–Satterthwaite theorem says every unanimous, non-dictatorial rule with at least three candidates can be manipulated in the ordinary sense.
 
 **Paper or page:** [Obvious Manipulability of Voting Rules](https://arxiv.org/abs/2111.01983v3). It says: “In contrast to the Gibbard-Satterthwaite theorem, many of the rules we examined are not obviously manipulable.”
 
@@ -1225,11 +1225,11 @@
 
 *Rules out counterexamples.* MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)), 91A68. arXiv cs.GT, econ.TH. Level 4: research.
 
-**Definition.** An allocation of indivisible goods is envy-free up to one item if each agent weakly prefers her own bundle to any other agent's bundle once at most one good is removed from that other bundle.
+**Definition.** An allocation of indivisible goods is envy-free up to one item if any envy of one agent for another ends when some one good is removed from the other's bundle. Here an agent envies another if she strictly prefers the other's bundle to her own.
 
 **Problem.** For indivisible goods and monotone utilities, an allocation of all items that is envy-free up to one item always exists, although an envy-free one need not.
 
-**How the definition helps.** With one good and two agents who both want it, every allocation causes envy, but removing that good ends it (our own). The envy-cycle elimination algorithm keeps this one-good bound while it hands out the goods one at a time (our own).
+**How the definition helps.** Hand out the goods one at a time, each to an agent whom nobody envies. Any envy of that agent then ends when the new good is removed (our own). If everyone is envied, some agents envy each other in a cycle, and passing bundles around the cycle restores an unenvied agent (our own). Envy-freeness itself can fail: with one good and two agents who both want it, every allocation causes envy (our own).
 
 **Wikipedia:** [Envy-free item allocation](https://en.wikipedia.org/wiki/Envy-free_item_allocation). It says: “An EF1 allocation always exists and can be found efficiently by various procedures”
 
@@ -1248,7 +1248,7 @@
 
 **Problem.** In the finite fair-division model, with feasible allocations closed under exchanging agents' bundles, some allocation lottery is ex-ante envy-free and Pareto optimal in expected utility. A deterministic envy-free allocation need not exist.
 
-**How the definition helps.** Judging envy in expectation lets a lottery share what no single allocation can: two people who both want one item each get it with probability one half (our own). Existence in general is the theorem of Cole and Tao. This paper shows that finding such a lottery lies in PPAD.
+**How the definition helps.** Judging envy in expectation lets a lottery share what no single allocation can (our own). Two people who both want one item each get it with probability one half (our own). Existence in general is the theorem of Cole and Tao.
 
 **Paper or page:** [On the complexity of Pareto-optimal and envy-free lotteries](https://arxiv.org/abs/2307.12605v1). It says: “Cole and Tao (2021) have proved that an ex-ante envy-free and Pareto-optimal allocation lottery is always guaranteed to exist.”
 
@@ -1262,11 +1262,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)), 91A68. arXiv econ.TH, cs.GT. Level 4: research.
 
-**Definition.** Agents with entitlements, weights summing to one, divide indivisible goods. A share rule gives each agent a minimum value from her valuation and entitlement, and it is feasible if every instance has an allocation giving every agent her share.
+**Definition.** Agents with entitlements, weights summing to one, divide indivisible goods. A share rule gives each agent a minimum value computed from her valuation and entitlement. It is feasible if every instance has an allocation that gives every agent her share.
 
 **Problem.** Suppose agents value bundles additively and each picks her own feasible share rule. Then some allocation gives every agent at least half her chosen share, and one half cannot be improved in general.
 
-**How the definition helps.** Feasibility bounds each rule's shares by what one allocation can give everyone at once (our own). The quoted theorem turns this into one allocation meeting half of each agent's own rule, even when the rules differ. A separate worst-case instance shows one half is best possible (our own).
+**How the definition helps.** Feasibility bounds each rule's shares by what one allocation can give everyone at once (our own). The paper's theorem turns this into one allocation meeting half of each agent's own rule, even when the rules differ. A separate worst-case instance shows one half is best possible (our own).
 
 **Paper or page:** [Share-Based Fairness for Arbitrary Entitlements](https://arxiv.org/abs/2405.14575v1). It says: “there is an allocation that gives every agent at least half her share value, regardless of which feasible share-based fairness notion the agent wishes to use.”
 
@@ -1298,11 +1298,11 @@
 
 *True by definition.* MSC 91B44 (Economics of information). arXiv econ.TH. Level 4: research.
 
-**Definition.** A statistic h(Y) of the verifier's signal is unbiased for the target g(θ) if its conditional mean in each state θ equals g(θ). Since Y is independent of the analyst's information given θ, h(Y) then has conditional mean equal to the analyst's posterior mean of g(θ) (our own).
+**Definition.** A verifier sees a signal Y whose distribution depends on a hidden state θ. A statistic h(Y) is unbiased for a target g(θ) if its conditional mean in each state θ equals g(θ).
 
-**Problem.** For finite states and signals, an unbiased statistic lets a verifier pay a risk-neutral analyst, who maximizes expected payment, so that reporting the posterior mean is optimal.
+**Problem.** Suppose states and signals are finite, and Y is independent of the analyst's information given θ. Then an unbiased statistic lets the verifier pay an analyst who maximizes expected payment so that reporting her posterior mean of g(θ) is optimal.
 
-**How the definition helps.** Pay twice the report r times h(Y), minus r² (our own). Its expectation is 2rm − r², where m is the posterior mean, and this is uniquely maximized at r = m (our own).
+**How the definition helps.** By unbiasedness and conditional independence, h(Y) has conditional mean m given the analyst's information, where m is her posterior mean of g(θ) (our own). Pay twice the report r times h(Y), minus r² (our own). The expected payment is 2rm − r², which is uniquely maximized at r = m (our own).
 
 **Paper or page:** [Elicitability](https://arxiv.org/abs/2510.00879v1). It says: “then the mean of g(θ) is elicitable with (Y, π).”
 
@@ -1316,11 +1316,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 91B50 (General equilibrium theory), 91A12, 28B05. arXiv econ.TH. Level 4: research.
 
-**Definition.** An agent measure space is saturated if L¹ on every set of positive measure has no countable norm-dense subset, so Lyapunov's convexity theorem holds exactly, even in Banach spaces (our own). A fuzzy coalition joins a trade with measurable weights in \[0,1\], positive on a set of positive measure, and an ordinary coalition joins at full weight.
+**Definition.** A measure space of agents is saturated if, on every set of positive measure, the space L¹ of integrable functions has no countable norm-dense subset (our own). A fuzzy coalition joins a trade with measurable weights in \[0,1\] that are positive on a set of positive measure. An ordinary coalition is a set of positive measure that joins at full weight.
 
 **Problem.** If the measure space of agents is saturated, the core equals the fuzzy core, the allocations that no fuzzy coalition can block. This holds with commodities in any Banach space and minimal assumptions on preferences.
 
-**How the definition helps.** Exact Lyapunov convexity turns the integrals of a fuzzy block, with participation mass included, into those of an ordinary coalition of positive measure with the same totals (our own). Conversely, an ordinary coalition is a fuzzy one with weights 0 and 1 (our own).
+**How the definition helps.** On a saturated space, Lyapunov's convexity theorem holds exactly, even for integrals with values in a Banach space (our own). It turns the weighted integrals of a blocking fuzzy coalition into the integrals over an ordinary coalition of positive measure, with the same totals (our own). Conversely, an ordinary coalition is a fuzzy coalition with weights 0 and 1 (our own).
 
 **Paper or page:** [Fuzzy Core Equivalence in Large Economies: A Role for the Infinite-Dimensional Lyapunov Theorem](https://arxiv.org/abs/2112.15539v1). It says: “Due to the exact version of the Lyapunov convexity theorem in Banach spaces, we clarify that the additional structure of commodity spaces and preferences is unnecessary whenever the measure space of agents is "saturated".”
 
@@ -1354,9 +1354,9 @@
 
 **Definition.** A worker and firm block a matching if the worker prefers the firm and the firm would choose the worker from its staff plus that worker. A matching is worker-quasi-stable if all assignments are acceptable and every blocking pair has an unemployed worker. It is stable if all assignments are acceptable and there are no blocking pairs at all.
 
-**Problem.** Assume finitely many workers and firms, strict preferences, and substitutable firm choices. The paper's repair round maps worker-quasi-stable matchings to worker-quasi-stable matchings, and its fixed points are exactly the stable matchings.
+**Problem.** In the paper's repair round, each unemployed worker applies to her favorite blocking firm, and each firm then chooses from its staff and applicants (our own explanation). With finitely many agents, strict preferences and substitutable firm choices, a repair round keeps a worker-quasi-stable matching worker-quasi-stable, and its fixed points are exactly the stable matchings.
 
-**How the definition helps.** Quasi-stability confines blocks to unemployed workers, so a repair round lets each apply to their favorite blocking firm while firms choose from applicants and staff (our own explanation). The hard step shows that no employed worker can block afterwards. A fixed point therefore has no unemployed blocker either, so it is stable; a stable matching has no applicants, so it is fixed.
+**How the definition helps.** Quasi-stability confines blocks to unemployed workers, so a repair round needs to move only them (our own explanation). The hard step shows that no employed worker can block afterwards. At a fixed point no unemployed worker has a blocking firm, so the matching is stable. A stable matching has no applicants, so it is fixed.
 
 **Paper or page:** [The lattice of worker-quasi-stable matchings](https://arxiv.org/abs/2103.16330v4). It says: “T(μ) = μ if and only if μ is stable.”
 
@@ -1370,9 +1370,9 @@
 
 *True by definition.* MSC 91B68 (Matching models), 05C70, 90C27. arXiv econ.TH, cs.GT. Level 4: research.
 
-**Definition.** A matching M is popular if no rival matching wins more votes against it in a head-to-head vote. Weight each edge by the sum of its endpoints' votes, +1, 0 or −1 for preferring that partner to their partner in M, with unmatched ranked below acceptable partners. Give each vertex a self-loop weighted by its vote for being unmatched, so a rival's weight is its vote margin against M.
+**Definition.** A matching M is popular if no rival matching wins more votes than M in a head-to-head vote. A vertex votes +1 for a partner better than its partner in M, −1 for a worse one and 0 for the same, where being unmatched is worst. Weight each edge by the sum of its endpoints' votes, and give each vertex a self-loop weighted by its vote for being unmatched.
 
-**Problem.** With strict preferences on both sides and incomplete lists, M is popular exactly when it is a maximum-weight matching for these weights, a test due to Biró, Irving and Manlove (2010). The paper derives the separate graph-structural tests for popularity from it, and back.
+**Problem.** Take a bipartite graph with strict preferences and possibly incomplete lists, and complete each matching with self-loops at its unmatched vertices. Then M is popular exactly when M has maximum weight among all matchings.
 
 **How the definition helps.** A rival matching, completed with self-loops, counts each vertex's vote exactly once, so its weight is its vote margin against M, and M itself has weight zero (our own). So M is popular exactly when no matching has positive weight, that is, when M has maximum weight (our own).
 
@@ -1389,11 +1389,11 @@
 
 *True by definition.* MSC 91G10 (Portfolio theory), 90C20. arXiv q-fin.PM, math.OC. Level 4: research.
 
-**Definition.** An affine portfolio rule chooses weights w₀(h) + ∑ⱼ θⱼwⱼ(h) at each observed history h, with baseline weights summing to one, adjustment vectors summing to zero, and coefficients θⱼ as the decision variables. The next return is then affine in the θⱼ, however nonlinearly the weights depend on h.
+**Definition.** An affine portfolio rule chooses the asset weights w₀(h) + ∑ⱼ θⱼwⱼ(h) at each observed history h, where the coefficients θⱼ are the decision variables. The baseline weights w₀(h) sum to one, and each adjustment vector wⱼ(h) sums to zero.
 
 **Problem.** Assume the return terms have finite second moments. Minimizing return variance minus a nonnegative multiple of expected return gives a convex quadratic problem in the coefficients.
 
-**How the definition helps.** An affine return has expectation affine in θ and variance quadratic in θ, with a positive semidefinite covariance matrix (our own). So variance minus a nonnegative multiple of the mean is a convex quadratic (our own).
+**How the definition helps.** The portfolio return is the weights times the asset returns, so it is affine in the θⱼ, however nonlinearly the weights depend on h. An affine return has expectation affine in θ and variance quadratic in θ, with a positive semidefinite covariance matrix (our own). So variance minus a nonnegative multiple of the mean is a convex quadratic (our own).
 
 **Paper or page:** [Signature Methods in Stochastic Portfolio Theory](https://arxiv.org/abs/2310.02322v3). It says: “the following two optimization problems are convex quadratic optimization problems”
 
@@ -1407,11 +1407,11 @@
 
 *True by definition.* MSC 91G10 (Portfolio theory). arXiv q-fin.PM. Level 4: research.
 
-**Definition.** Split one unit of initial wealth into nonnegative shares summing to one, and let each account follow its own self-financing strategy. While total wealth is positive, the combined strategy weights each account's asset mix by that account's current share of total wealth, so it holds exactly the sum of the accounts' holdings (our own).
+**Definition.** Split one unit of initial wealth into nonnegative shares summing to one. Each account follows its own self-financing strategy, one that funds its own trades. The wealth-weighted combination weights each account's asset mix by that account's current share of total wealth, while total wealth is positive.
 
-**Problem.** Under the paper’s continuous-time trading assumptions, this mix funds its own trades. On each price path its wealth equals the sum of the separately funded accounts.
+**Problem.** Under the paper's continuous-time trading assumptions, the wealth-weighted combination is self-financing. On each price path its wealth equals the sum of the accounts' wealths.
 
-**How the definition helps.** Since the combined holdings are the sum of the separate holdings, its gains are the sum of their gains (our own). Fixed starting weights would instead need money moved between accounts when returns differ (our own). The paper checks that this rule is a valid continuous-time trading strategy path by path.
+**How the definition helps.** The wealth-weighted combination holds exactly the sum of the accounts' holdings, so its gains are the sum of their gains (our own). Fixed starting weights would instead need money moved between accounts when returns differ (our own). The paper checks that this rule is a valid continuous-time trading strategy path by path.
 
 **Paper or page:** [Model-free portfolio allocation in continuous-time](https://arxiv.org/abs/2411.05470v3). It says: “then θ̂(b) ∈ Θ and W(θ̂(b)) = ∑ₖ₌₁ᵐ bₖ W(θ⁽ᵏ⁾)”
 
@@ -1443,9 +1443,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 91G20 (Derivative securities (option pricing, hedging, etc.)). arXiv q-fin.PR. Level 4: research.
 
-**Definition.** Two payoffs X and Y are comonotonic when they rise and fall together: (X(s) − X(t))(Y(s) − Y(t)) ≥ 0 for every pair of states s, t. A pricing rule f is comonotonic additive when f(X + Y) = f(X) + f(Y) for every comonotonic pair.
+**Definition.** Two payoffs X and Y are comonotonic when they rise and fall together: (X(s) − X(t))(Y(s) − Y(t)) ≥ 0 for every pair of states s, t. A pricing rule f is comonotonic additive when f(X + Y) = f(X) + f(Y) for every comonotonic pair. It is monotone when it never prices a pointwise smaller payoff higher.
 
-**Problem.** For bounded measurable payoffs, a monotone pricing rule, one that never prices a pointwise smaller payoff higher, satisfies the paper’s put–call parity exactly when it is comonotonic additive.
+**Problem.** The paper's put–call parity prices a payoff as the sum of the prices of a call on it, a short put on it and the constant strike (our own). For bounded measurable payoffs, a monotone pricing rule satisfies this parity exactly when it is comonotonic additive.
 
 **How the definition helps.** A call, a short put and a constant strike rise together and sum to the underlying payoff, so comonotonic additivity prices the underlying as the sum of their prices (our own). The paper’s parity characterization proves the converse for monotone rules on bounded measurable payoffs.
 
@@ -1461,11 +1461,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 91G20 (Derivative securities (option pricing, hedging, etc.)). arXiv q-fin.PR. Level 4: research.
 
-**Definition.** Price both currencies in an intermediate unit in which they play symmetric roles: if one euro costs f dollars, one euro costs √f units and one dollar costs 1/√f units. A payoff has degree one if multiplying both its inputs by a positive factor multiplies the payoff by that factor.
+**Definition.** The intermediate currency is a unit in which euros and dollars play symmetric roles. If one euro costs f dollars, then one euro costs √f units and one dollar costs 1/√f units. A payoff has degree one if multiplying both its inputs by a positive factor multiplies the payoff by that factor.
 
 **Problem.** In the paper’s euro–dollar model, consider options payable only at expiry with degree-one payoffs. The same pricing probability values options written on euros and options written on dollars.
 
-**How the definition helps.** In the shared unit, options on euros and options on dollars are priced under one probability, and degree one lets the payoff be rescaled into that unit (our own). The paper constructs the intermediate interest rate and proves that this pricing probability exists.
+**How the definition helps.** In the intermediate currency, options on euros and options on dollars are priced under one probability, and degree one lets the payoff be rescaled into that currency (our own). The paper constructs the intermediate interest rate and proves that this pricing probability exists.
 
 **Paper or page:** [Pricing FX Options under Intermediate Currency](https://arxiv.org/abs/1912.01387v2), [Pricing FX Options under Intermediate Currency](https://arxiv.org/abs/1912.01387v2). It says: “Then the arbitrage price of a European option on EUR with a payoff g(x; K) being homogeneous function of order 1 and maturity time T is given by”
 
@@ -1481,9 +1481,9 @@
 
 **Definition.** Let A be an upward-closed set of acceptable positions and π a linear price on eligible trades, with an eligible U ≥ 0 of price one. Put B = A + ker π, the positions that some zero-price trade makes acceptable. Directional closure says that x lies in B whenever x + εU lies in B for every ε &gt; 0.
 
-**Problem.** Required capital is the infimum price of trades making a position safe. Fix any real budget m. Directional closure holds exactly when every position requiring at most m admits a trade costing m that makes it safe.
+**Problem.** Required capital is the infimum price of eligible trades that make a position acceptable. For any fixed real budget m, directional closure holds exactly when every position with required capital at most m becomes acceptable through some eligible trade of price m.
 
-**How the definition helps.** A trade costing m makes x safe exactly when x + mU lies in B, and capital at most m puts x + (m + ε)U in B for every ε &gt; 0 (our own). Closure then gives x + mU; conversely, budget attainment applied to y − mU puts y in B whenever every y + εU lies in B (our own). If only strictly positive balances are acceptable, every positive deposit works at the zero position but zero does not (our own).
+**How the definition helps.** A trade of price m makes x acceptable exactly when x + mU lies in B (our own). Required capital at most m puts x + (m + ε)U in B for every ε &gt; 0, so directional closure gives x + mU (our own). Conversely, the budget property applied to y − mU puts y in B whenever every y + εU lies in B (our own). If only strictly positive balances are acceptable, every positive deposit works at the zero position but zero does not (our own).
 
 **Paper or page:** [A new view on risk measures associated with acceptance sets](https://arxiv.org/abs/2109.12320v2). It says: “holds if and only if A + ker π is (−U)-directionally closed.”
 
@@ -1497,11 +1497,11 @@
 
 *True by definition.* MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 4: research.
 
-**Definition.** For a positive loss factor X, η(X) is the infimum price of a positive eligible payoff H that makes X/H acceptable, with positive prices. In logarithmic units, dividing by H becomes subtracting log H, at a cost equal to the logarithm of H's price. So log η(X) is the capital requirement for log X with these log payoffs and log costs (our own).
+**Definition.** For a positive loss factor X, the risk η(X) is the infimum price of a positive eligible payoff H that makes X/H acceptable, where prices are positive. The log risk of log X is the same infimum taken over the logarithms of the prices. In logarithmic units it is a capital requirement: dividing by H subtracts log H, at cost the logarithm of H's price (our own).
 
-**Problem.** Assume products stay in the loss domain and the risks are positive and finite. Then η(XY) ≤ η(X)η(Y) exactly when the corresponding risk on log losses is subadditive, meaning the risk of a sum never exceeds the summed risks.
+**Problem.** Assume products stay in the loss domain and the risks are positive and finite. Then η(XY) ≤ η(X)η(Y) exactly when the log risk is subadditive, meaning the log risk of a sum never exceeds the summed log risks.
 
-**How the definition helps.** Since log η(X) is the risk of log X, taking logarithms turns η(XY) ≤ η(X)η(Y) into subadditivity of the log risk (our own). The identity follows by translating every acceptable trade into log units and taking its infimum cost (our own).
+**How the definition helps.** The logarithm is increasing and continuous, so the log risk of log X equals log η(X) (our own). Since log(XY) = log X + log Y, taking logarithms turns η(XY) ≤ η(X)η(Y) into subadditivity of the log risk (our own).
 
 **Paper or page:** [Multi-asset return risk measures](https://arxiv.org/abs/2411.08763v2). It says: “is subadditive if and only if ηℜ is submultiplicative, i.e., ∀ X,Y ∈ C: ηℜ(XY) ≤ ηℜ(X)ηℜ(Y).”
 
@@ -1515,11 +1515,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 4: research.
 
-**Definition.** Quadratic transport distance is the least root mean square separation over all joint realizations of two finite-second-moment laws. The transport ball of radius ρ contains every such law within this distance ρ of the reference law. The Gelbrich set of radius ρ contains every such law whose mean and covariance lie within ρ of the reference’s, comparing moments by the transport distance between the matching Gaussian laws.
+**Definition.** Quadratic transport distance between two laws with finite second moments is the least root mean square separation over all their joint realizations. The transport ball of radius ρ contains every law within distance ρ of the reference law. The Gelbrich set of radius ρ contains every law whose Gaussian with the same mean and covariance lies within distance ρ of the reference's Gaussian.
 
 **Problem.** For the same reference law and radius, the supremum of risk over the Gelbrich set bounds the supremum over the transport ball from above.
 
-**How the definition helps.** By the Gelbrich inequality, replacing two laws by Gaussians with the same means and covariances never increases their transport distance, so the transport ball lies inside the Gelbrich set (our own). A supremum over a larger set is larger, for each fixed loss function.
+**How the definition helps.** By the Gelbrich inequality, replacing two laws by Gaussians with the same means and covariances never increases their transport distance (our own). So the transport ball lies inside the Gelbrich set, and a supremum over a larger set is at least as large.
 
 **Paper or page:** [Mean-Covariance Robust Risk Measurement](https://arxiv.org/abs/2112.09959v3), [Mean-Covariance Robust Risk Measurement](https://arxiv.org/abs/2112.09959v3). It says: “then we have 𝒲ᵨ(ℙ̂) ⊆ 𝒢ᵨ(μ̂, Σ̂).”
 

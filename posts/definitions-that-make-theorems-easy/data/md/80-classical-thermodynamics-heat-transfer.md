@@ -40,7 +40,7 @@
 
 *True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 1: early undergraduate.
 
-**Definition.** Enthalpy H = U + PV is internal energy plus pressure times volume. At constant pressure its change ΔU + PΔV is the energy change plus the expansion work done (our own), so it counts all the heat a closed system takes in.
+**Definition.** Enthalpy H = U + PV is internal energy U plus pressure P times volume V.
 
 **Problem.** Consider a closed system whose only work is expansion against a constant pressure equal to the system pressure. The heat supplied equals its enthalpy increase when bulk kinetic and potential energies stay fixed.
 
@@ -48,7 +48,7 @@
 
 **Wikipedia:** [Enthalpy](https://en.wikipedia.org/wiki/Enthalpy). It says: “at constant pressure the enthalpy change equals the energy exchanged with the environment by heat.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Thermal resistances add in series
 
@@ -56,7 +56,7 @@
 
 *True by definition.* MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 1: early undergraduate.
 
-**Definition.** For nonzero steady heat flow, a layer’s thermal resistance is its temperature drop divided by the heat flow rate, as voltage over current for an electrical resistor. For a uniform flat layer of thickness L, area A and constant conductivity k, it is L/(kA), a value also used at zero flow.
+**Definition.** A layer’s thermal resistance is its temperature drop divided by the heat flow rate through it, for nonzero steady flow. It is the analogue of voltage over current for an electrical resistor. For a uniform flat layer of thickness L, area A and constant conductivity k, it is L/(kA), a value also used at zero flow.
 
 **Problem.** In steady one-dimensional conduction with no internal heat sources, the total resistance of layers in series equals the sum of their resistances. Perfect contact introduces no extra resistance.
 
@@ -64,7 +64,7 @@
 
 **Wikipedia:** [Thermal conductance and resistance](https://en.wikipedia.org/wiki/Thermal_conductance_and_resistance). It says: “When resistances are in series, the total resistance is the sum of the resistances:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bit reset costs heat
 
@@ -72,11 +72,11 @@
 
 *Rules out counterexamples.* MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv cond-mat.stat-mech. Level 2: later undergraduate.
 
-**Definition.** A perfect reset sends both values of a bit to one fixed value, so it removes one bit of uncertainty, k ln 2 of entropy (our own). Assume the two values start equally likely, with equal internal entropy and no correlations with other systems, and that the final state has that same internal entropy.
+**Definition.** A perfect reset sends both values of a bit to one fixed value. When the two values are equally likely, it removes entropy k ln 2, where k is Boltzmann’s constant (our own). We assume the values have equal internal entropy, kept by the final state, and no correlations with other systems.
 
-**Problem.** Let the controller return to its initial state, with a single bath at absolute temperature T taking up all exported entropy. Resetting the bit sends at least kT ln 2 of heat to the bath, where k is Boltzmann’s constant.
+**Problem.** Let the controller return to its initial state, with a single bath at absolute temperature T taking up all exported entropy. A perfect reset of the bit sends at least kT ln 2 of heat to the bath.
 
-**How the definition helps.** The second law makes the bath gain at least the k ln 2 that the memory loses, and heat Q at temperature T carries entropy Q/T, so Q ≥ kT ln 2 (our own entropy balance). Requiring the bath to take all exported entropy excludes a reversible swap into a blank bit, which would keep the information instead.
+**How the definition helps.** The second law makes the bath gain at least the entropy k ln 2 that the memory loses. Heat Q into a bath at temperature T carries entropy Q/T, so Q ≥ kT ln 2 (our own entropy balance). Requiring the bath to take all exported entropy excludes a reversible swap into a blank bit, which would keep the information instead.
 
 **Wikipedia:** [Landauer's principle](https://en.wikipedia.org/wiki/Landauer%27s_principle). It says: “erasure resets a memory that may be in either of two distinguishable physical states into a fixed state”
 
@@ -90,7 +90,7 @@
 
 *True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate.
 
-**Definition.** A thermodynamic potential, for a simple compressible system of fixed composition, is an energy function whose first partial derivatives in its own variables are measurable: U(S,V) has derivatives T and −P, and F = U − TS has dF = −S dT − P dV. H = U + PV and G = H − TS do the same for the variable pairs (S,P) and (T,P).
+**Definition.** A thermodynamic potential of a simple compressible system of fixed composition is an energy function whose first derivatives in its own variables are measurable. For example, internal energy U(S,V) has derivatives T and −P, and F = U − TS has dF = −S dT − P dV. Enthalpy H = U + PV and Gibbs energy G = H − TS do the same for the pairs (S,P) and (T,P).
 
 **Problem.** If a potential has continuous second derivatives in its own variables, it gives one Maxwell relation between measurable derivatives. For F(T,V), this says that (∂S/∂V) at fixed T equals (∂P/∂T) at fixed V.
 
@@ -98,7 +98,7 @@
 
 **Wikipedia:** [Maxwell relations](https://en.wikipedia.org/wiki/Maxwell_relations). It says: “the order of differentiation of an analytic function of two variables is irrelevant”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Enthalpy survives insulated throttling
 
@@ -106,7 +106,7 @@
 
 *True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate.
 
-**Definition.** Specific enthalpy h = u + Pv is internal energy per unit mass plus the flow work Pv, the work needed to push a unit mass into or out of a region at pressure P. So h is the energy a unit mass carries through a valve, counting the push from the fluid behind it (our own balance).
+**Definition.** Specific enthalpy is h = u + Pv, for internal energy u and volume v per unit mass and pressure P. The term Pv is the flow work, the work needed to push a unit mass into or out of a region at pressure P. So h is the energy a unit mass carries through a valve, counting the push from the fluid behind it (our own balance).
 
 **Problem.** In the steady, insulated valve model with unchanged kinetic and gravitational energy and only pressure work, specific enthalpy is the same on both sides. An ideal gas of fixed composition with positive heat capacity therefore also keeps its temperature.
 
@@ -114,7 +114,7 @@
 
 **Wikipedia:** [Joule–Thomson effect](https://en.wikipedia.org/wiki/Joule%E2%80%93Thomson_effect). It says: “In a Joule–Thomson expansion the enthalpy remains constant.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Gibbs energy tracks total entropy
 
@@ -122,15 +122,15 @@
 
 *True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv cond-mat.stat-mech. Level 2: later undergraduate.
 
-**Definition.** Gibbs energy G = U + PV − TS is defined for a closed system at the same temperature T and pressure P as its surroundings. When heat comes from a reservoir at T and the only work is expansion at P, −ΔG/T is exactly the total entropy change of system and surroundings (our own).
+**Definition.** Gibbs energy G = U + PV − TS is defined for a closed system at the same temperature T and pressure P as its surroundings. Here U is internal energy, V volume and S entropy.
 
-**Problem.** Suppose the system exchanges heat with one temperature reservoir and does only expansion work against the fixed external pressure. Gibbs energy cannot increase in a spontaneous change between these states.
+**Problem.** Suppose the system exchanges heat with one reservoir at T and does only expansion work against the fixed external pressure P. Gibbs energy cannot increase in a spontaneous change between two states at this T and P.
 
 **How the definition helps.** The reservoir loses the heat ΔU + PΔV that the system gains, so the total entropy change is ΔS − (ΔU + PΔV)/T = −ΔG/T (our own calculation). The second law, that total entropy never decreases, then gives ΔG ≤ 0.
 
 **Wikipedia:** [Gibbs free energy](https://en.wikipedia.org/wiki/Gibbs_free_energy). It says: “The equation can be also seen from the perspective of the system taken together with its surroundings”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Grand potential gives bulk pressure
 
@@ -138,7 +138,7 @@
 
 *True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv cond-mat.stat-mech. Level 2: later undergraduate.
 
-**Definition.** For one species in equilibrium, the grand potential Ω = U − TS − μN subtracts from internal energy U the terms TS and μN of its Euler form. Here T is temperature, S entropy, μ chemical potential and N particle number.
+**Definition.** For one species in equilibrium, the grand potential is Ω = U − TS − μN. Here U is internal energy, T temperature, S entropy, μ chemical potential and N particle number.
 
 **Problem.** Suppose internal energy U is differentiable and scales linearly when entropy, volume and particle number all scale together. For this homogeneous bulk system, Ω = −PV, where P is pressure.
 
@@ -148,7 +148,7 @@
 
 **Wikipedia:** [Grand potential](https://en.wikipedia.org/wiki/Grand_potential). It says: “all extensive quantities (particle number, energy, entropy, potentials, ...) must grow linearly with volume”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Helmholtz energy bounds work
 
@@ -156,7 +156,7 @@
 
 *True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate.
 
-**Definition.** For a closed system exchanging heat with one bath at temperature T, Helmholtz energy F = U − TS is internal energy U minus T times entropy S, taken at equilibrium states at T. The term TS reflects the bound TΔS that the second law puts on heat drawn from the bath (our own).
+**Definition.** Helmholtz energy F = U − TS is internal energy U minus temperature T times entropy S. Here it is taken at equilibrium states of a closed system that exchanges heat with one bath at T. The term TS reflects the bound TΔS that the second law puts on heat drawn from the bath (our own).
 
 **Problem.** Between equilibrium states of a closed system in one heat bath at fixed temperature, delivered work is at most −ΔF. A reversible path, when available under the same constraints, achieves the bound.
 
@@ -164,7 +164,7 @@
 
 **Wikipedia:** [Helmholtz free energy](https://en.wikipedia.org/wiki/Helmholtz_free_energy). It says: “the total amount of work that can be extracted in an isothermal process is limited by the free-energy decrease”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Homogeneity of the energy turns Euler's theorem into the Gibbs–Duhem equation
 
@@ -172,7 +172,7 @@
 
 *True by definition.* MSC 80A10 (Classical and relativistic thermodynamics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate.
 
-**Definition.** Internal energy U(S,V,N) is homogeneous of degree one if scaling the whole system scales its energy: U(λS,λV,λN) = λU(S,V,N) for every λ &gt; 0 and every admissible state. Here S is entropy, V volume and N the vector of particle numbers.
+**Definition.** Internal energy U(S,V,N) is homogeneous of degree one if scaling the whole system scales its energy by the same factor. In symbols, U(λS,λV,λN) = λU(S,V,N) for every λ &gt; 0 and every admissible state. Here S is entropy, V volume and N the vector of particle numbers.
 
 **Problem.** For a homogeneous equilibrium system with twice differentiable internal energy, the intensive variables satisfy S dT − V dP + ∑ᵢ Nᵢ dμᵢ = 0. Temperature T, pressure P and chemical potentials μᵢ therefore cannot all vary independently.
 
@@ -180,7 +180,7 @@
 
 **Wikipedia:** [Gibbs–Duhem equation](https://en.wikipedia.org/wiki/Gibbs%E2%80%93Duhem_equation). It says: “The Gibbs−Duhem equation applies to homogeneous thermodynamic systems. It does not apply to inhomogeneous systems such as small thermodynamic systems”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Measuring hotness by β = 1/kT puts negative temperatures above infinite ones
 
@@ -190,7 +190,7 @@
 
 **Definition.** Coldness β = (1/k)∂S/∂E is the entropy a system gains per unit of energy it absorbs, with volume, particle numbers and other external parameters fixed. Here S is entropy, E energy and k Boltzmann’s constant, and β = 1/(kT) wherever temperature T is finite and nonzero.
 
-**Problem.** For two internally equilibrated systems with unequal β, coupled weakly so their entropies add and exchanging only heat, the entropy-increasing transfer goes from smaller β to larger β. So a negative-temperature system is hotter than any positive-temperature system in this sense.
+**Problem.** Take two systems in internal equilibrium with unequal β, coupled weakly so that their entropies add, exchanging only heat. The entropy-increasing heat transfer goes from the smaller β to the larger β, so a negative-temperature system is hotter than every positive-temperature system.
 
 **How the definition helps.** Moving energy dE from system 1 to system 2 changes total entropy by k(β₂ − β₁)dE, which is positive exactly when β₂ &gt; β₁ (our own derivation). Every negative β lies below every positive β, with β = 0 at infinite temperature, so there is no jump from +∞ to −∞.
 
@@ -215,7 +215,7 @@
 
 **Wikipedia:** [Gibbs–Helmholtz equation](https://en.wikipedia.org/wiki/Gibbs%E2%80%93Helmholtz_equation). It says: “The Gibbs–Helmholtz equation can be derived by this second master equation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Restricting the third law to perfect crystals excludes residual entropy
 
@@ -223,11 +223,11 @@
 
 *Rules out counterexamples.* MSC 80A10 (Classical and relativistic thermodynamics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate.
 
-**Definition.** A perfect crystal, for the third law, is an ordered, defect-free lattice with a nondegenerate ground state, meaning exactly one quantum state has the lowest energy. As temperature approaches zero it settles into only that one state, so its entropy tends to k ln 1 = 0 (our own).
+**Definition.** A perfect crystal, for the third law, is an ordered, defect-free lattice with a nondegenerate ground state, meaning exactly one quantum state has the lowest energy.
 
-**Problem.** For a pure perfect crystal in equilibrium with a unique ground state and a gap to excitations, entropy tends to zero as temperature approaches zero. Glasses and crystals with frozen disorder retain residual entropy when several configurations retain nonzero limiting probabilities.
+**Problem.** For a pure perfect crystal in equilibrium with a gap to excitations, entropy tends to zero as temperature approaches zero. Glasses and crystals with frozen disorder keep residual entropy when several configurations keep nonzero limiting probabilities.
 
-**How the definition helps.** As temperature falls, equilibrium occupation concentrates on the unique ground state, helped by the gap to excitations, so entropy tends to zero (our own argument). Frozen disorder keeps several configurations with nonzero probability, as in Pauling’s count of hydrogen arrangements in ice.
+**How the definition helps.** A perfect crystal has one ground state, so with a gap to excitations its equilibrium occupation concentrates there as temperature falls. Its entropy therefore tends to k ln 1 = 0, with k Boltzmann’s constant (our own argument). Frozen disorder keeps several configurations with nonzero probability, as in Pauling’s count of hydrogen arrangements in ice.
 
 **Wikipedia:** [Third law of thermodynamics](https://en.wikipedia.org/wiki/Third_law_of_thermodynamics). It says: “Some crystals form defects which cause a residual entropy. This residual entropy disappears when the kinetic barriers to transitioning to one ground state are overcome.”
 
@@ -249,7 +249,7 @@
 
 **Wikipedia:** [Logarithmic mean temperature difference](https://en.wikipedia.org/wiki/Logarithmic_mean_temperature_difference). It says: “When the two temperature differences are equal, this formula does not directly resolve, so the LMTD is conventionally taken to equal its limit value”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Effusivity weights contact temperature
 
@@ -257,15 +257,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 2: later undergraduate.
 
-**Definition.** Thermal effusivity e = √(kc), with conductivity k and heat capacity per unit volume c, measures how readily a material takes in or gives out heat at its surface. After a sudden surface temperature change ΔT, a half-space carries heat flux eΔT/√(πt) (our own).
+**Definition.** Thermal effusivity is e = √(kc), for conductivity k and heat capacity per unit volume c. It measures how readily a material takes in or gives out heat at its surface.
 
 **Problem.** Consider two homogeneous half-spaces with uniform initial temperatures and constant material properties in perfect planar contact, exchanging energy only by heat conduction. Their interface temperature stays constant at the mean of their initial temperatures weighted by their respective effusivities.
 
-**How the definition helps.** The heat equation gives each side a flux equal to its effusivity times its temperature drop divided by √(πt) (our own derivation). Matching the two fluxes cancels √(πt), so the contact temperature is the effusivity-weighted mean.
+**How the definition helps.** After a sudden surface temperature change ΔT, the heat equation gives a half-space the surface heat flux eΔT/√(πt) at time t (our own derivation). Matching the two fluxes at the interface cancels √(πt), so the contact temperature is the effusivity-weighted mean.
 
 **Wikipedia:** [Thermal effusivity](https://en.wikipedia.org/wiki/Thermal_effusivity). It says: “the temperature at the contact surface Tₘ will be a weighted mean based on their relative effusivities.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Area weighting makes view factors reciprocal
 
@@ -273,15 +273,15 @@
 
 *True by definition.* MSC 80A21 (Radiative heat transfer). arXiv physics.class-ph. Level 2: later undergraduate.
 
-**Definition.** The view factor from surface 1 to surface 2 is the fraction of power emitted diffusely by surface 1, equally per unit area and with cosine-law intensity, that reaches surface 2 directly through transparent space. Times the emitting area, it is a double integral over mutually visible point pairs of cos θ₁ cos θ₂/(πr²), which treats the two points alike (our own calculation).
+**Definition.** The view factor from surface 1 to surface 2 is the fraction of the power emitted by surface 1 that reaches surface 2 directly. Surface 1 emits diffusely: equally per unit area, with cosine-law intensity, into transparent space.
 
 **Problem.** For two diffusely emitting surfaces, each view factor times its emitting area is unchanged when the surfaces swap roles.
 
-**How the definition helps.** The kernel cos θ₁ cos θ₂/(πr²) is symmetric in the two points, so swapping the surfaces leaves area times view factor unchanged (our own proof). The physical step derives this kernel from diffuse emission and straight rays.
+**How the definition helps.** The view factor times the emitting area is a double integral of cos θ₁ cos θ₂/(πr²) over mutually visible point pairs (our own calculation). Here r is the distance between the points, and θ₁, θ₂ are the angles from the surface normals to the line joining them. This kernel is symmetric in the two points, so swapping the surfaces leaves area times view factor unchanged (our own proof). The physical step derives the kernel from diffuse emission and straight rays.
 
 **Wikipedia:** [View factor](https://en.wikipedia.org/wiki/View_factor). It says: “Aᵢ Fᵢ→ⱼ = Aⱼ Fⱼ→ᵢ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Radiosity linearizes enclosure radiation
 
@@ -289,15 +289,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 80A21 (Radiative heat transfer). arXiv physics.class-ph. Level 2: later undergraduate.
 
-**Definition.** Radiosity is all radiant power leaving a surface per unit area, emitted plus reflected. A diffuse surface sends out radiation equally bright in every direction, whatever direction the incoming radiation came from. So what arrives at each surface is a weighted sum of all radiosities, and radiosity is the only unknown needed (our own).
+**Definition.** Radiosity is all radiant power leaving a surface per unit area, emitted plus reflected. A diffuse surface sends out radiation equally bright in every direction, whatever direction the incoming radiation came from.
 
 **Problem.** Consider an enclosure of opaque surfaces at known temperatures in a transparent medium, each emitting and reflecting diffusely with wavelength-independent properties and uniform radiosity. Then the unknown radiosities satisfy a linear system.
 
-**How the definition helps.** Each surface receives a sum of radiosities weighted by view factors, the fractions of power leaving each surface that reach it (our own explanation). Its radiosity is its emission plus a fixed fraction of that sum, so each equation is linear (our own).
+**How the definition helps.** Diffuse surfaces send out radiosity equally in every direction, so each surface receives a sum of radiosities weighted by view factors (our own explanation). A view factor is the fraction of power leaving one surface that reaches another. Each radiosity is the surface’s emission plus a fixed fraction of that sum, so each equation is linear (our own).
 
 **Wikipedia:** [Radiosity (radiometry)](https://en.wikipedia.org/wiki/Radiosity_%28radiometry%29). It says: “this summation for each surface will generate N linear equations with N unknown radiosities”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Gibbs energy gives coexistence slopes
 
@@ -305,7 +305,7 @@
 
 *True by definition.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 2: later undergraduate.
 
-**Definition.** The molar Gibbs energy g = u + Pv − Ts of a pure substance is a function of temperature T and pressure P, with dg = v dP − s dT, where u, v and s are per mole. Two phases coexist when their molar Gibbs energies are equal (our own account).
+**Definition.** The molar Gibbs energy of a pure substance is g = u + Pv − Ts, with energy u, volume v and entropy s per mole. As a function of temperature T and pressure P it satisfies dg = v dP − s dT. Two phases coexist when their molar Gibbs energies are equal (our own account).
 
 **Problem.** Suppose two phases coexist along a smooth pressure curve P(T). Wherever their molar volumes differ, its slope is Δs/Δv, with both differences taken in the same phase order.
 
@@ -313,7 +313,7 @@
 
 **Wikipedia:** [Clausius–Clapeyron relation](https://en.wikipedia.org/wiki/Clausius%E2%80%93Clapeyron_relation). It says: “Their chemical potentials are related by μα = μβ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Energy change minus work defines heat
 
@@ -321,9 +321,9 @@
 
 *True by definition. Confidence: medium.* MSC 80A05 (Foundations of thermodynamics and heat transfer), 80A10. arXiv physics.class-ph. Level 3: graduate.
 
-**Definition.** Heat into a closed body at rest is the energy change that work does not explain: Q = ΔU − W, with W the work done on it in the actual process. The internal energy change ΔU between equilibrium states is fixed by adiabatic work, which is the same for every adiabatic process between them.
+**Definition.** Heat into a closed body at rest is the energy change that work does not explain: Q = ΔU − W. Here W is the work done on the body in the actual process. The internal energy change ΔU between two equilibrium states is the work of any adiabatic process between them.
 
-**Problem.** For every such process, the first law ΔU = Q + W holds without taking heat as a primitive quantity.
+**Problem.** For every process of a closed body at rest between equilibrium states, the first law ΔU = Q + W holds. Heat is not taken as a primitive quantity.
 
 **How the definition helps.** Rearranging the definition gives ΔU = Q + W. The physical input is that all adiabatic processes between the same states take the same work, so ΔU is well defined (our own reading).
 
@@ -339,7 +339,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv cond-mat.stat-mech. Level 3: graduate.
 
-**Definition.** When equilibrium entropy S(E,x) increases strictly with energy E, invert it to write energy as a function E(S,x) of entropy and the other variables x. The graph of this function is the entropy graph with the roles of energy and entropy swapped (our own).
+**Definition.** Let equilibrium entropy S(E,x) increase strictly with energy E, with x the other variables. The inverse energy function E(S,x) is the energy at which the entropy equals S. Its graph is the entropy graph with the roles of energy and entropy swapped (our own).
 
 **Problem.** Suppose S is continuously differentiable and concave on an open convex domain, with positive energy derivative. Its inverse energy function is convex on every convex subset of its domain.
 
@@ -357,11 +357,11 @@
 
 *True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 3: graduate.
 
-**Definition.** For a closed system of fixed composition at rest, with surroundings at temperature T₀ and pressure P₀, exergy is U + P₀V − T₀S minus its value at equilibrium with the surroundings. Here U, V and S are internal energy, volume and entropy. The term P₀V accounts for work against the atmosphere, and T₀S for heat exchanged with it (our own).
+**Definition.** Exergy of a closed system at rest, of fixed composition, is U + P₀V − T₀S minus its value at equilibrium with the surroundings. Here U, V and S are internal energy, volume and entropy, and T₀ and P₀ are the temperature and pressure of the surroundings. The term P₀V accounts for work against the surroundings, and T₀S for heat exchanged with them (our own).
 
-**Problem.** When heat exchange is only with the environment at T₀, the exergy drop equals the useful work delivered plus T₀ times the entropy generated. Useful work excludes the work against ambient pressure.
+**Problem.** When heat exchange is only with the surroundings at T₀, the exergy drop equals the useful work delivered plus T₀ times the entropy generated. Useful work excludes the work against the pressure of the surroundings.
 
-**How the definition helps.** The energy balance gives useful work −ΔU − P₀ΔV + Q, and the entropy balance gives Q = T₀(ΔS − S<sub>gen</sub>) for heat from the environment (our own calculation). Combining them, the exergy drop is useful work plus T₀S<sub>gen</sub>, and the second law makes S<sub>gen</sub> ≥ 0.
+**How the definition helps.** The energy balance gives useful work −ΔU − P₀ΔV + Q, for heat Q from the surroundings (our own calculation). The entropy balance gives Q = T₀(ΔS − S<sub>gen</sub>), with S<sub>gen</sub> the entropy generated (our own calculation). Combining them, the exergy drop is useful work plus T₀S<sub>gen</sub>, and the second law makes S<sub>gen</sub> ≥ 0.
 
 **Wikipedia:** [Exergy](https://en.wikipedia.org/wiki/Exergy). It says: “exergy is always destroyed when a process is non-ideal or irreversible”
 
@@ -375,11 +375,11 @@
 
 *True by definition.* MSC 80A17 (Thermodynamics of continua). arXiv cond-mat.stat-mech. Level 3: graduate.
 
-**Definition.** Pair each flux, the amount of a conserved quantity crossing unit area per unit time, with its force, the gradient of the derivative of entropy density with respect to that quantity’s density. With these pairs, entropy production is the sum of fluxes times forces; for energy, the force is the gradient of 1/T.
+**Definition.** A flux is the amount of a conserved quantity crossing unit area per unit time. Its thermodynamic force is the gradient of the derivative of entropy density with respect to that quantity’s density. For energy, the force is the gradient of 1/T, with T the temperature.
 
-**Problem.** Near equilibrium, suppose fluxes depend linearly on independently variable forces through a matrix L. The second law requires that the symmetric part of L have a nonnegative quadratic form.
+**Problem.** Near equilibrium, suppose fluxes depend linearly on independently variable thermodynamic forces through a matrix L. The second law requires that the symmetric part of L have a nonnegative quadratic form.
 
-**How the definition helps.** With linear fluxes J = LX, entropy production is the quadratic form XᵀLX, which the second law makes nonnegative for every choice of forces (our own explanation). The antisymmetric part of L contributes zero, so the condition falls on the symmetric part (our own).
+**How the definition helps.** With these forces, entropy production is the sum of fluxes times forces. For linear fluxes J = LX it is the quadratic form XᵀLX, which the second law makes nonnegative for every choice of forces (our own explanation). The antisymmetric part of L contributes zero, so the condition falls on the symmetric part (our own).
 
 **Wikipedia:** [Onsager reciprocal relations](https://en.wikipedia.org/wiki/Onsager_reciprocal_relations). It says: “since the entropy production must be non-negative, the Onsager matrix of phenomenological coefficients L₍αβ₎ is a positive semi-definite matrix.”
 
@@ -393,15 +393,15 @@
 
 *True by definition.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 3: graduate.
 
-**Definition.** At fixed temperature, replace the molar Helmholtz free energy f(v) by the largest convex function below its graph, which allows mixtures of phases. In a coexistence interval this function is a straight line touching the graph at the two pure phases, so the free energy changes linearly there.
+**Definition.** At fixed temperature, the convex envelope of the molar Helmholtz free energy f(v) is the largest convex function below its graph. It is the free energy when mixtures of phases are allowed. On a coexistence interval the envelope is a straight line that touches the graph at the two pure phases.
 
-**Problem.** If the supporting line touches two smooth points, its negative slope is the coexistence pressure. The signed areas between the original pressure curve and this pressure cancel on that interval.
+**Problem.** If that line touches the graph at two smooth points, its negative slope is the coexistence pressure. The signed areas between the original pressure curve −f′(v) and this pressure cancel on the interval.
 
-**How the definition helps.** Along the line, the free energy difference is minus the coexistence pressure times the volume change, and it is also minus the integral of the pressure curve, since pressure is minus the volume derivative (our own proof). Equating these gives zero signed area (our own). The straight line is justified by mixing bulk phases with negligible interface energy (our own).
+**How the definition helps.** Between the two touching points, the free energy difference is minus the coexistence pressure times the volume change (our own proof). It is also minus the integral of the pressure curve, since pressure is minus the volume derivative of f (our own proof). Equating these gives zero signed area (our own). The straight line is justified by mixing bulk phases with negligible interface energy (our own).
 
 **Wikipedia:** [Maxwell construction](https://en.wikipedia.org/wiki/Maxwell_construction). It says: “This line is the one for which the two areas, I and II, shown in the figure, are equal.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Chemical potential drives phase separation
 
@@ -409,7 +409,7 @@
 
 *True by definition.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 3: graduate.
 
-**Definition.** The chemical potential μ of a periodic concentration c is the derivative of the free energy E(c) = ∫\[f(c) + κ\|∇c\|²/2\] dV, with differentiable f and constant κ &gt; 0: changing c by a small periodic h changes E by ∫μh dV to first order. Integration by parts gives μ = f′(c) − κΔc.
+**Definition.** The free energy of a periodic concentration c is E(c) = ∫\[f(c) + κ\|∇c\|²/2\] dV, with differentiable f and constant κ &gt; 0. The chemical potential μ is the derivative of E: changing c by a small periodic h changes E by ∫μh dV to first order. Integration by parts gives μ = f′(c) − κΔc.
 
 **Problem.** Suppose concentration changes only by flow with flux −M∇μ, where M is a nonnegative coefficient measuring mobility. For a smooth solution with periodic boundaries, E cannot increase.
 
@@ -435,7 +435,7 @@
 
 **Wikipedia:** [Phase rule](https://en.wikipedia.org/wiki/Phase_rule). It says: “the minimum number of independent species necessary to define the composition of all phases of the system.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Stored latent heat gives the interface law
 
@@ -443,15 +443,15 @@
 
 *True by definition.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv physics.class-ph. Level 3: graduate.
 
-**Definition.** Use enthalpy per unit volume as the conserved energy density, with solid and liquid values at the melting temperature differing by the latent heat L per unit volume. Then melting a region costs L per unit volume even though its temperature does not change (our own).
+**Definition.** The enthalpy per unit volume is the conserved energy density of a melting material. At the melting temperature its liquid value exceeds its solid value by the latent heat L per unit volume. So melting a region costs L per unit volume even though its temperature does not change (our own).
 
-**Problem.** For smooth phases and a smooth melting front at the melting temperature, weak energy conservation gives the Stefan condition. The heat flux jump supplies the latent heat required to move the front.
+**Problem.** For smooth phases and a smooth melting front at the melting temperature, conservation of enthalpy in integral form gives the Stefan condition. It says that the heat flux jump across the front equals L times the front’s normal speed.
 
-**How the definition helps.** Energy conservation across a thin layer around the front says the net heat flux into the front equals L times the front’s normal speed (our own derivation). That is the Stefan condition, so no separate boundary law is needed (our own).
+**How the definition helps.** Crossing the front changes enthalpy by L per unit volume, so a front that moves at normal speed V absorbs LV per unit area and time. Energy conservation across a thin layer around the front makes the net heat flux into the front equal that rate (our own derivation). That is the Stefan condition, so no separate boundary law is needed (our own).
 
 **Wikipedia:** [Stefan problem](https://en.wikipedia.org/wiki/Stefan_problem). It says: “the discontinuity of heat flux at the boundary must be accounted for by the rate of latent heat release”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Heat polynomials satisfy diffusion automatically
 
@@ -459,7 +459,7 @@
 
 *True by definition.* MSC 80A23 (Inverse problems in thermodynamics and heat transfer). arXiv math.NA, math-ph. Level 3: graduate.
 
-**Definition.** The nth heat polynomial is n factorial times the coefficient of zⁿ in exp(zx + z²t), a function whose one time derivative equals its second space derivative.
+**Definition.** The nth heat polynomial is n factorial times the coefficient of zⁿ in the power series of exp(zx + z²t).
 
 **Problem.** Every finite linear combination of heat polynomials solves the heat equation ∂ₜu = ∂ₓ²u.
 
@@ -478,7 +478,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv cond-mat.stat-mech. Level 4: research.
 
-**Definition.** Write X ≺ Y when X can reach Y adiabatically, by a process whose only external change is a weight displacement, possibly zero. Fix references A ≺ B where B cannot return to A, and for X between them let S(X) be the least upper bound of fractions λ such that (1 − λ) of A plus λ of B can reach X.
+**Definition.** Write X ≺ Y when state X can reach state Y adiabatically, by a process whose only external change is a weight displacement. Fix reference states A ≺ B such that B cannot reach A. For X between them, the entropy S(X) is the least upper bound of fractions λ such that (1 − λ) of A plus λ of B can reach X.
 
 **Problem.** Assume the Lieb–Yngvason axioms for accessible processes and comparability of states in the relevant scaled and combined systems. On the calibrated interval, X ≺ Y exactly when S(X) ≤ S(Y).
 
@@ -496,9 +496,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv math.AP, math.PR. Level 4: research.
 
-**Definition.** Describe the freezing front by the freezing time s(x), the first time the front reaches or passes position x, instead of by the front position as a function of time. A jump of the front becomes a flat stretch of positions with the same freezing time, so s stays an ordinary function.
+**Definition.** The freezing time s(x) is the first time the freezing front reaches or passes position x. It describes the front in place of the front position as a function of time. A jump of the front becomes a flat stretch of positions with the same freezing time, so s stays an ordinary function.
 
-**Problem.** For the paper’s physical front, with initial profile a probability density on the nonnegative half-line, freezing time has a continuous derivative between the initial and limiting front positions. It has derivatives of all orders outside a relatively closed countable set.
+**Problem.** Take the paper’s physical front, whose initial profile is a probability density on the nonnegative half-line. Its freezing time has a continuous derivative between the initial and limiting front positions, and derivatives of all orders outside a countable relatively closed set.
 
 **How the definition helps.** Positions swallowed in a jump get the same freezing time, so jumps no longer break the description (our own explanation). The hard part is regularity at the ends of flat stretches and other singular points (our own). The proof uses an obstacle problem, an equation with a nonnegativity constraint on integrated temperature (our own).
 
@@ -514,9 +514,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv math.AP, math.PR. Level 4: research.
 
-**Definition.** For the paper’s melting solution, let w(t,x) be the temperature above melting at position x, integrated from time zero to t. Then w is positive exactly where melting has happened by time t, so the moving melted region becomes the set where w &gt; 0.
+**Definition.** The integrated temperature w(t,x) of the paper’s melting solution is the temperature above melting at position x, integrated from time zero to t. It is positive exactly where melting has happened by time t, so the melted region is the set where w &gt; 0.
 
-**Problem.** Assume bounded, compactly supported initial enthalpy μ above one on its support, unit latent heat, and the fractional Laplacian D as the model’s spatial heat operator. Then min(∂ₜw + Dw + 1 − μ, w) = 0, with w initially zero.
+**Problem.** Assume unit latent heat, initial enthalpy μ bounded, compactly supported and above one on its support, and spatial heat operator D, a fractional Laplacian. Then the integrated temperature satisfies min(∂ₜw + Dw + 1 − μ, w) = 0, with w initially zero.
 
 **How the definition helps.** The equation says that w ≥ 0, that the integrated heat balance ∂ₜw + Dw + 1 − μ is at least zero, and that it is zero where w &gt; 0 (our own explanation). So the moving boundary needs no separate tracking. The authors prove this equation for the evolution they construct.
 

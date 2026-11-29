@@ -30,7 +30,7 @@
 
 **nLab:** [signature of a permutation](https://ncatlab.org/nlab/show/signature+of+a+permutation). It says: “Each cycle of period k contributes a sign (−1)ᵏ⁻¹, and the overall sign is the product of these contributions taken over all the cycles.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Permutation matrices compose on basis vectors
 
@@ -46,7 +46,7 @@
 
 **Wikipedia:** [Permutation matrix](https://en.wikipedia.org/wiki/Permutation_matrix). It says: “pre-multiplying just once by the combined Cσ∘τ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reading a permutation backward gives Eulerian symmetry
 
@@ -62,7 +62,7 @@
 
 **Wikipedia:** [Eulerian number](https://en.wikipedia.org/wiki/Eulerian_number). It says: “Fully reversing a permutation with k ascents creates another permutation in which there are n-k-1 ascents.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Binomial coefficients outside Pascal's triangle are zero
 
@@ -78,7 +78,7 @@
 
 **Wikipedia:** [Binomial coefficient](https://en.wikipedia.org/wiki/Binomial_coefficient). It says: “this causes most binomial coefficient identities to fail, and thus is not widely used by the majority of definitions”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Binomial coefficients with any top number give Newton's series
 
@@ -94,7 +94,7 @@
 
 **Wikipedia:** [Binomial coefficient](https://en.wikipedia.org/wiki/Binomial_coefficient). It says: “If α is a nonnegative integer n, then all terms with k &gt; n are zero, and the infinite series becomes a finite sum, thereby recovering the binomial formula.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Choosing letters makes the multinomial theorem a count of words
 
@@ -102,17 +102,17 @@
 
 *True by definition.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions). arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** A multinomial coefficient counts the words of length n with k₁ copies of the first letter, k₂ copies of the second, and so on. Counting the n! orders of distinct copies and dividing by k₁!⋯kₘ! gives the same number.
+**Definition.** The multinomial coefficient of k₁, …, kₘ, nonnegative integers with sum n, counts words of length n. It counts those with k₁ copies of the first letter, k₂ copies of the second, and so on.
 
 **Problem.** In the nth power of a sum of distinct variables, each coefficient equals the multinomial coefficient for its exponents. The exponents are nonnegative integers with sum n.
 
-**How the definition helps.** Expanding the nth power picks one variable from each of the n factors, which is a word of length n. Words with the same letter counts give the same monomial, so its coefficient is the number of such words. The factorial formula follows because permuting copies of one letter leaves a word unchanged (our own).
+**How the definition helps.** Expanding the nth power picks one variable from each of the n factors, which is a word of length n. Words with the same letter counts give the same monomial, so its coefficient is the number of such words. The formula n!/(k₁!⋯kₘ!) follows because permuting the copies of one letter leaves a word unchanged (our own).
 
 **nLab:** [multinomial coefficient](https://ncatlab.org/nlab/show/multinomial+coefficient). It says: “This number is the number of ways of drawing k₁ elements and then k₂ elements and so forth from n elements, all in an unordered way.”
 
 **Paper or page:** [Multinomial Theorem](https://proofwiki.org/wiki/Multinomial_Theorem). It says: “(n choose k₁, k₂, …, kₘ) = n!/(k₁! k₂! ⋯ kₘ!) denotes a multinomial coefficient.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting ordered blocks factors multinomial coefficients into binomial coefficients
 
@@ -128,7 +128,7 @@
 
 **nLab:** [multinomial coefficient](https://ncatlab.org/nlab/show/multinomial+coefficient). It says: “This number is the number of ways of drawing k₁ elements and then k₂ elements and so forth from n elements, all in an unordered way.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting subsets makes binomial coefficients integers
 
@@ -136,17 +136,17 @@
 
 *True by definition.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions). arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** For nonnegative integers n and k, n choose k is the number of k-element subsets of an n-element set. As the size of a finite set, it is a nonnegative integer.
+**Definition.** For nonnegative integers n and k, n choose k is the number of k-element subsets of an n-element set.
 
-**Problem.** For integers 0 ≤ k ≤ n, the factorial quotient that gives n choose k is an integer.
+**Problem.** For integers 0 ≤ k ≤ n, the quotient n!/(k!(n − k)!) is an integer.
 
-**How the definition helps.** Integrality is immediate from the subset definition, so the work moves to showing that the factorial quotient equals the subset count. Count the n!/(n − k)! ordered choices of k distinct elements, then divide by the k! orders of each subset (our own).
+**How the definition helps.** A number of subsets is an integer, so n choose k is an integer. The work moves to showing that n choose k equals the quotient. Count the n!/(n − k)! ordered choices of k distinct elements, then divide by the k! orders of each subset (our own).
 
 **Wikipedia:** [Binomial coefficient](https://en.wikipedia.org/wiki/Binomial_coefficient). It says: “This shows in particular that (ⁿₖ) is a natural number for any natural numbers n and k.”
 
 **Paper or page:** [Binomial Coefficient is Integer](https://proofwiki.org/wiki/Binomial_Coefficient_is_Integer). It says: “Then (ⁿₖ) is an integer.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting subsets makes Pascal's rule a one-line split
 
@@ -162,7 +162,7 @@
 
 **Wikipedia:** [Pascal's rule](https://en.wikipedia.org/wiki/Pascal%27s_rule). It says: “Every subset of k elements either contains X or not.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting subsets makes the binomial theorem a matter of choosing factors
 
@@ -178,7 +178,7 @@
 
 **Wikipedia:** [Binomial theorem](https://en.wikipedia.org/wiki/Binomial_theorem). It says: “C(n, k), either by definition, or by a short combinatorial argument if one is defining C(n, k) as n!/(k! (n−k)!).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cycles give the Stirling recurrence
 
@@ -194,7 +194,7 @@
 
 **Wikipedia:** [Stirling numbers of the first kind](https://en.wikipedia.org/wiki/Stirling_numbers_of_the_first_kind). It says: “We prove the recurrence relation using the definition of Stirling numbers in terms of permutations with a given number of cycles”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining binomial coefficients as repeated sums of ones simplifies nested sums
 
@@ -202,9 +202,9 @@
 
 *True by definition.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 05A15. arXiv math.CO, math.GM. Level 1: early undergraduate.
 
-**Definition.** Start with a row of ones indexed from zero, and replace each term by the running total of all terms up to it. After k such steps, term n is C(n + k, k).
+**Definition.** Define binomial coefficients by repeated sums of ones. Start with a row of ones indexed from zero, and replace each term by the running total of all terms up to it. The binomial coefficient C(n + k, k) is term n after k such steps.
 
-**Problem.** For integers q ≤ n and m ≥ 1, m successive partial sums of a from q through n equal ∑ᵢ₌qⁿ C(n−i+m−1,m−1)aᵢ.
+**Problem.** Take the running totals of a sequence a from index q, and repeat this m ≥ 1 times in all. For n ≥ q, term n of the result is ∑ᵢ₌qⁿ C(n−i+m−1,m−1)aᵢ.
 
 **How the definition helps.** After m running-total steps, aᵢ is counted once for each chain of m − 1 weakly increasing indices from i to n (our own). Those chains are counted by m − 1 running totals of ones at index n − i. So the definition gives the weight C(n − i + m − 1, m − 1).
 
@@ -228,7 +228,7 @@
 
 **Paper or page:** [Forward Difference of Falling Factorial](https://proofwiki.org/wiki/Forward_Difference_of_Falling_Factorial). It says: “Δ(xᵐ̲) = m x⁽ᵐ⁻¹⁾̲”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Marked paths explain Pascal’s weights
 
@@ -262,7 +262,7 @@
 
 **Wikipedia:** [Double counting (proof technique)](https://en.wikipedia.org/wiki/Double_counting_%28proof_technique%29). It says: “Double counting can also be used to prove the following identity related to binomial coefficient”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Setting 0! = 1 keeps the binomial formulas exact
 
@@ -278,7 +278,7 @@
 
 **Wikipedia:** [Factorial](https://en.wikipedia.org/wiki/Factorial), [Empty product](https://en.wikipedia.org/wiki/Empty_product). It says: “This convention makes many identities in combinatorics valid for all valid choices of their parameters.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Setting 0⁰ = 1 makes the binomial theorem hold at zero
 
@@ -304,7 +304,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 05A15 (Exact enumeration problems, generating functions). arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** Fix one boundary edge of a triangulated convex polygon as the root. The triangle on the root edge cuts the rest into two smaller polygons, left and right in boundary order, just as a vertex of a full ordered binary tree has either no children or an ordered pair of two.
+**Definition.** A full ordered binary tree is a rooted tree in which each vertex has either no children or an ordered pair of children. In a triangulated convex polygon, fix one boundary edge as the root edge. The triangle on the root edge cuts the rest into two smaller polygons, left and right in boundary order.
 
 **Problem.** For n ≥ 1, triangulations of a fixed convex polygon with n + 2 vertices correspond to full ordered binary trees with n branching vertices.
 
@@ -312,7 +312,7 @@
 
 **Wikipedia:** [Catalan number](https://en.wikipedia.org/wiki/Catalan_number). It says: “The dark triangle is the root node, the light triangles correspond to internal nodes of the binary trees”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Balanced parentheses give the Catalan recurrence
 
@@ -328,7 +328,7 @@
 
 **nLab:** [Catalan number](https://ncatlab.org/nlab/show/Catalan+number). It says: “strings consisting of n well-balanced pairs of parentheses (also known as "Dyck words")”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bars make allocation counts binomial
 
@@ -336,7 +336,7 @@
 
 *True by definition.* MSC 05A15 (Exact enumeration problems, generating functions), 05A19. arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** An allocation of n identical objects to k labeled bins is a row of n stars and k − 1 bars: the stars before the first bar go in bin 1, those between the first two bars in bin 2, and so on. Runs of stars may be empty, so bins may be empty.
+**Definition.** An allocation puts n identical objects into k labeled bins, and bins may be empty. Its stars-and-bars code is a row of n stars and k − 1 bars. The stars before the first bar go in bin 1, those between the first two bars in bin 2, and so on.
 
 **Problem.** For integers n ≥ 0 and k ≥ 1, there are C(n+k−1,k−1) allocations of n identical objects to k labeled bins.
 
@@ -344,7 +344,7 @@
 
 **Wikipedia:** [Stars and bars (combinatorics)](https://en.wikipedia.org/wiki/Stars_and_bars_%28combinatorics%29). It says: “In terms of configurations involving objects and bins, bins are now allowed to be empty.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cycles give a short recurrence for derangements
 
@@ -360,7 +360,7 @@
 
 **Paper or page:** [Recurrence Relation for Number of Derangements on Finite Set](https://proofwiki.org/wiki/Recurrence_Relation_for_Number_of_Derangements_on_Finite_Set). It says: “Dₙ = (n − 1)(Dₙ₋₁ + Dₙ₋₂) where D₁ = 0, D₂ = 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Derangements count permutations with exactly a given number of fixed points
 
@@ -376,7 +376,7 @@
 
 **Wikipedia:** [Rencontres numbers](https://en.wikipedia.org/wiki/Rencontres_numbers). It says: “choose the k fixed points out of n”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dyck paths give the Catalan formula by reflection
 
@@ -384,17 +384,17 @@
 
 *Makes the theorem clean to state or prove.* MSC 05A15 (Exact enumeration problems, generating functions), 05A10. arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** A Dyck path goes from (0,0) to (n,n) by unit steps right or up and never rises above the diagonal y = x; C(n) counts them. A bad path, one that rises above the diagonal, must touch the line y = x + 1.
+**Definition.** A Dyck path goes from (0,0) to (n,n) by unit steps right or up and never rises above the diagonal y = x. The Catalan number C(n) counts the Dyck paths. A bad path is a path between the same points that does rise above the diagonal.
 
 **Problem.** For n ≥ 0, C(n) is (2n choose n) divided by n + 1.
 
-**How the definition helps.** Reflecting the tail of a bad path after its first touch of y = x + 1 gives a bijection with all paths to (n − 1, n + 1). So C(n) = (2n choose n) − (2n choose n + 1), which equals (2n choose n)/(n + 1) (our own). At n = 0 the empty path gives C(0) = 1.
+**How the definition helps.** A bad path must touch the line y = x + 1. Reflecting the tail of a bad path after its first touch of that line gives a bijection with all paths to (n − 1, n + 1). So C(n) = (2n choose n) − (2n choose n + 1), which equals (2n choose n)/(n + 1) (our own). At n = 0 the empty path gives C(0) = 1.
 
 **nLab:** [Catalan number](https://ncatlab.org/nlab/show/Catalan+number). It says: “Cₙ = 1/(n+1) (2n choose n)”
 
 **Wikipedia:** [Catalan number](https://en.wikipedia.org/wiki/Catalan_number). It says: “The part of the bad path from P to (n, n) reflected across the line y = x + 1 is the rest of the reflected path.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Generating functions turn partial sums into a geometric factor
 
@@ -412,7 +412,7 @@
 
 **Paper or page:** [Generating Function for Sequence of Partial Sums of Series](https://proofwiki.org/wiki/Generating_Function_for_Sequence_of_Partial_Sums_of_Series). It says: “Let {cₙ} denote the sequence of partial sums of s.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The last multiplication makes parenthesizations into binary trees
 
@@ -420,7 +420,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 05A15 (Exact enumeration problems, generating functions). arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** A full ordered binary tree is a leaf, or a root with a left and a right full ordered binary tree; its size is the number of vertices with children. A fully parenthesized product has the same shape: a single letter, or a product of a left and a right parenthesized product.
+**Definition.** A full ordered binary tree is a leaf, or a root with a left and a right full ordered binary tree. Its size is the number of vertices with children. A fully parenthesized product has the same shape: a single letter, or a product of a left and a right parenthesized product.
 
 **Problem.** For n ≥ 0, fully parenthesized products of n + 1 letters in fixed order correspond exactly to full ordered binary trees of size n.
 
@@ -430,7 +430,7 @@
 
 **Paper or page:** [Number of Distinct Parenthesizations on Word](https://proofwiki.org/wiki/Number_of_Distinct_Parenthesizations_on_Word). It says: “The number of distinct parenthesizations of wₙ is the Catalan number Cₙ₋₁”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### With (−1)!! = 1, double factorial formulas start at n = 0
 
@@ -446,7 +446,7 @@
 
 **nLab:** [double factorial](https://ncatlab.org/nlab/show/double+factorial). It says: “(2n−1)!! = (1/2ⁿ)(2n)!/n! so that in particular, (−1)!! is defined to be 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Binary counts match odd and distinct partitions
 
@@ -454,7 +454,7 @@
 
 *True by definition.* MSC 05A17 (Combinatorial aspects of partitions of integers), 11P81. arXiv math.CO, math.NT. Level 1: early undergraduate.
 
-**Definition.** Describe a partition of n into odd parts by how many times each odd part d appears, and write that number in binary. Each binary digit 1 in position i then stands for one part d·2ⁱ, and all these parts are distinct.
+**Definition.** Glaisher’s map acts on a partition of n into odd parts. For each odd part d, write the number of copies of d in binary. Replace those copies by one part d·2ⁱ for each binary digit 1 in position i.
 
 **Problem.** For every positive integer n, the number of partitions of n into odd parts equals the number into distinct parts.
 
@@ -462,7 +462,7 @@
 
 **Wikipedia:** [Glaisher's theorem](https://en.wikipedia.org/wiki/Glaisher%27s_theorem). It says: “the number of partitions of n into distinct parts is equal to the number of partitions of n into odd parts.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Positive parts give every n exactly 2ⁿ⁻¹ compositions
 
@@ -496,7 +496,7 @@
 
 **Wikipedia:** [Integer partition](https://en.wikipedia.org/wiki/Integer_partition). It says: “By taking conjugates, the number pₖ(n) of partitions of n into exactly k parts is equal to the number of partitions of n in which the largest part has size k.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Blocks of a partition are nonempty, so partitions match equivalence relations
 
@@ -530,7 +530,7 @@
 
 **Paper or page:** [Cardinality of Set of Surjections](https://proofwiki.org/wiki/Cardinality_of_Set_of_Surjections). It says: “Let C be the number of surjections from S to T. Then: C = n! {m brace n} where {m brace n} denotes a Stirling number of the second kind.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### One partition of the empty set makes B₀ = 1
 
@@ -556,7 +556,7 @@
 
 *True by definition.* MSC 05A19 (Combinatorial identities, bijective combinatorics), 97K20. arXiv math.CO, math.HO. Level 1: early undergraduate.
 
-**Definition.** C(n,k) is the number of k-element subsets of an n-element set. A subset of {0, 1, …, n} with l + m + 1 elements has one element of rank m + 1, with m elements below it and l above.
+**Definition.** C(n,k) is the number of k-element subsets of an n-element set. The rank of an element of a finite set of integers is its position when the set is listed in increasing order.
 
 **Problem.** Let l, m and n be nonnegative integers with l + m ≤ n. Summing C(k,m)C(n−k,l) from k = m through n−l gives C(n+1,l+m+1).
 
@@ -584,7 +584,7 @@
 
 **Paper or page:** [Inclusion-Exclusion Principle](https://proofwiki.org/wiki/Inclusion-Exclusion_Principle). It says: “Let A₁, A₂, …, Aₙ be finite sets.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Largest elements give hockey stick sums
 
@@ -600,7 +600,7 @@
 
 **Paper or page:** [Sum of Binomial Coefficients over Upper Index](https://proofwiki.org/wiki/Sum_of_Binomial_Coefficients_over_Upper_Index). It says: “(0 choose m) + (1 choose m) + (2 choose m) + ⋯ + (n choose m) = (n + 1 choose m + 1)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Subset counts give Vandermonde’s identity
 
@@ -616,7 +616,7 @@
 
 **Paper or page:** [Chu-Vandermonde Identity](https://proofwiki.org/wiki/Chu-Vandermonde_Identity). It says: “The sum of products of binomial coefficients binom r k and binom s n minus k, for k from 0 to n, equals binom r plus s n.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Toggling cancels alternating binomial sums
 
@@ -632,7 +632,7 @@
 
 **Paper or page:** [Alternating Sum and Difference of Binomial Coefficients for Given n](https://proofwiki.org/wiki/Alternating_Sum_and_Difference_of_Binomial_Coefficients_for_Given_n). It says: “∀ n ∈ ℤ≥0: ∑ᵢ₌₀ⁿ (−1)ⁱ (n choose i) = δₙ₀”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Missing symbol sets turn Latin rectangle completion into Hall’s theorem
 
@@ -648,7 +648,7 @@
 
 **Paper or page:** [Hall's marriage theorem](https://arxiv.org/abs/2503.23159v1). It says: “A Latin rectangle can be extended to a Latin square by adding extra rows.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting labelled trees gives Cayley's formula nⁿ⁻²
 
@@ -682,7 +682,7 @@
 
 **Wikipedia:** [Minimum spanning tree](https://en.wikipedia.org/wiki/Minimum_spanning_tree). It says: “If each edge has a distinct weight then there will be only one, unique minimum spanning tree”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite branching makes an infinite tree have an infinite path
 
@@ -690,15 +690,15 @@
 
 *Rules out counterexamples.* MSC 05C05 (Trees), 05C63. arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** A rooted tree is finitely branching if each vertex has only finitely many children, its neighbors one step farther from the root. Then a vertex with infinitely many descendants must have a child with infinitely many descendants.
+**Definition.** A rooted tree is finitely branching if each vertex has only finitely many children, its neighbors one step farther from the root.
 
 **Problem.** An infinite finitely branching rooted tree contains an infinite path starting at its root.
 
-**How the definition helps.** Start at the root, which has infinitely many descendants, and keep stepping to a child that also has infinitely many (our own). This never stops, so it builds an infinite path. Our own counterexample is a root with infinitely many children, all of them leaves.
+**How the definition helps.** With finitely many children, a vertex with infinitely many descendants must have a child with infinitely many descendants. Start at the root, which has infinitely many descendants, and keep stepping to such a child (our own). This never stops, so it builds an infinite path. Our own counterexample is a root with infinitely many children, all of them leaves.
 
 **Paper or page:** [König's Tree Lemma](https://proofwiki.org/wiki/König's_Tree_Lemma). It says: “each with a finite number of children. Then T has a branch of infinite length.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Minimal connectivity gives a spanning tree
 
@@ -714,7 +714,7 @@
 
 **Wikipedia:** [Tree (graph theory)](https://en.wikipedia.org/wiki/Tree_%28graph_theory%29). It says: “G is connected, but would become disconnected if any single edge is removed from G.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Parent edges count the edges of a forest
 
@@ -730,7 +730,7 @@
 
 **Paper or page:** [Number of Edges in Forest](https://proofwiki.org/wiki/Number_of_Edges_in_Forest). It says: “Then F contains n − m edges.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The graph with no vertices is not a tree
 
@@ -764,7 +764,7 @@
 
 **Paper or page:** [Edge of Tree is Bridge](https://proofwiki.org/wiki/Edge_of_Tree_is_Bridge). It says: “Let T be a tree. Let e be an edge of T. Then e is a bridge of T.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting a loop twice makes the degree sum formula hold
 
@@ -780,7 +780,7 @@
 
 **Wikipedia:** [Degree (graph theory)](https://en.wikipedia.org/wiki/Degree_%28graph_theory%29), [Handshaking lemma](https://en.wikipedia.org/wiki/Handshaking_lemma). It says: “For graphs that are allowed to contain loops connecting a vertex to itself, a loop should be counted as contributing two units to the degree of its endpoint for the purposes of the handshaking lemma.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting face sides makes the bipartite planar bound immediate
 
@@ -788,15 +788,15 @@
 
 *Rules out counterexamples.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory). arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** In a crossing-free drawing, the length of a face counts the edge sides on its boundary, both sides of a bridge included. Each edge has two sides, so the face lengths add up to 2e.
+**Definition.** In a crossing-free drawing of a graph, the length of a face is the number of edge sides on its boundary. A bridge has both of its sides on the same face, so it counts twice for that face.
 
 **Problem.** A simple bipartite planar graph with v ≥ 3 vertices has at most 2v − 4 edges.
 
-**How the definition helps.** In a bipartite graph every face boundary alternates between the two vertex parts, so each face has even length, at least 4 when v ≥ 3. Then 4f ≤ 2e, and Euler’s formula gives e ≤ 2v − 4. For a disconnected graph, first join its parts by bridges, swapping vertex parts as needed (our own).
+**How the definition helps.** Each edge has two sides, so the lengths of the f faces add up to 2e, where e is the number of edges. In a bipartite graph every face boundary alternates between the two vertex parts, so each face has even length, at least 4 when v ≥ 3. Then 4f ≤ 2e, and Euler’s formula gives e ≤ 2v − 4. For a disconnected graph, first join its parts by bridges, swapping vertex parts as needed (our own).
 
 **Wikipedia:** [Planar graph](https://en.wikipedia.org/wiki/Planar_graph). It says: “each edge contributes exactly two incidences.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Euler's formula for plane graphs needs connectedness, or a count of components
 
@@ -806,13 +806,13 @@
 
 **Definition.** A plane graph is a graph drawn in the plane without crossings. Its faces are the connected regions left when the drawing is removed, the unbounded outer region included.
 
-**Problem.** For a finite connected nonempty plane graph, V − E + F = 2. For a finite plane graph with C connected components, V − E + F = 1 + C.
+**Problem.** A finite connected nonempty plane graph with V vertices, E edges and F faces has V − E + F = 2. A finite plane graph with C connected components has V − E + F = 1 + C.
 
 **How the definition helps.** Deleting an edge on a cycle merges two faces, so V − E + F and the component count C stay the same (our own). Repeat until a spanning forest remains, with V − C edges and one face, giving 1 + C. Two disjoint triangles therefore give 3, not 2.
 
 **Wikipedia:** [Euler characteristic](https://en.wikipedia.org/wiki/Euler_characteristic), [Planar graph](https://en.wikipedia.org/wiki/Planar_graph). It says: “The Euler characteristic can be defined for connected plane graphs by the same V − E + F formula as for polyhedral surfaces, where F is the number of faces in the graph, including the exterior face.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Letting dual graphs have loops and parallel edges makes duality exact
 
@@ -838,15 +838,15 @@
 
 *Rules out counterexamples.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C35. arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** A simple graph has no loops and no parallel edges. So in a connected plane drawing with at least three vertices, every face, a region left by the drawing, is bounded by at least three edge sides.
+**Definition.** A simple graph has no loops and no parallel edges. A face of a plane drawing is a region left by the drawing, and its sides are the edge sides on its boundary.
 
 **Problem.** A finite simple planar graph with v ≥ 3 vertices has at most 3v − 6 edges. Consequently K₅ is nonplanar, and every nonempty finite simple planar graph has a vertex of degree at most 5.
 
-**How the definition helps.** Each edge has two sides, so 3f ≤ 2e, and Euler’s formula gives e ≤ 3v − 6; adding bridges reduces disconnected graphs to this case (our own). A triangle with a doubled edge shows why simplicity matters. K₅ has 10 &gt; 9 edges, and the bound keeps the average degree below 6, trivially so when v &lt; 3 (our own).
+**How the definition helps.** Simplicity gives every face of a connected plane drawing with at least three vertices at least three sides. Each edge has two sides, so 3f ≤ 2e for f faces and e edges, and Euler’s formula gives e ≤ 3v − 6. A triangle with a doubled edge breaks the bound, and adding bridges reduces disconnected graphs to the connected case (our own). K₅ has 10 &gt; 9 edges, and the bound keeps the average degree below 6, trivially so when v &lt; 3 (our own).
 
 **Wikipedia:** [Planar graph](https://en.wikipedia.org/wiki/Planar_graph). It says: “In a finite, connected, simple, planar graph, any face (except possibly the outer one) is bounded by at least three edges and every edge touches at most two faces, so 3f ≤ 2e”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Triangular faces force the maximal planar edge count
 
@@ -854,15 +854,15 @@
 
 *True by definition.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory). arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** A maximal planar graph is a simple planar graph to which no edge can be added without losing planarity. For v ≥ 3, every face of its drawing, the outer face included, is a triangle.
+**Definition.** A maximal planar graph is a simple planar graph to which no edge can be added so that the graph stays simple and planar.
 
 **Problem.** Every crossing-free plane drawing of a finite maximal planar graph with v ≥ 3 vertices has 3v − 6 edges and 2v − 4 faces.
 
-**How the definition helps.** Triangular faces give 3f = 2e, since each edge has two sides. Euler’s formula v − e + f = 2 then gives e = 3v − 6 and f = 2v − 4. The face augmentation lemma does the work, since a face that is not a triangle would admit a new edge.
+**How the definition helps.** Every face of the drawing is a triangle, the outer face included, because a face that is not a triangle would admit a new edge. Triangular faces give 3f = 2e for f faces and e edges, since each edge has two sides. Euler’s formula v − e + f = 2 then gives e = 3v − 6 and f = 2v − 4.
 
 **Wikipedia:** [Planar graph](https://en.wikipedia.org/wiki/Planar_graph). It says: “All faces (including the outer one) are then bounded by three edges”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Shortest walks give graph distance
 
@@ -870,15 +870,15 @@
 
 *True by definition.* MSC 05C12 (Distance in graphs). arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** The distance between two vertices is the least number of edges in a walk joining them, where a walk may repeat vertices, or ∞ if no walk exists.
+**Definition.** The distance between two vertices of a graph is the least number of edges in a walk that joins them. A walk may repeat vertices. If no walk joins them, the distance is ∞.
 
-**Problem.** Graph distance obeys the triangle inequality even between vertices in different connected components.
+**Problem.** Graph distance d obeys the triangle inequality d(u,v) ≤ d(u,w) + d(w,v), even between vertices in different connected components.
 
 **How the definition helps.** A shortest walk from u to w followed by one from w to v is a walk from u to v, so d(u,v) ≤ d(u,w) + d(w,v) (our own). If either term is ∞, the bound holds trivially. A shortest walk never repeats a vertex, so it is a path, as in the usual definition.
 
 **Wikipedia:** [Distance (graph theory)](https://en.wikipedia.org/wiki/Distance_%28graph_theory%29). It says: “is the number of edges in a shortest path (also called a graph geodesic) connecting them.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Graph colouring assumes no loops, so every graph has a chromatic number
 
@@ -888,9 +888,9 @@
 
 **Definition.** A proper vertex colouring gives the two ends of every edge different colours. Graphs here are loopless, since a loop, an edge from a vertex to itself, would need its vertex to differ from itself.
 
-**Problem.** Every finite loopless graph has a proper colouring, so its chromatic number is defined and is at most the number of vertices.
+**Problem.** Every finite loopless graph has a proper colouring. So its chromatic number, the least number of colours in a proper colouring, is defined and is at most the number of vertices.
 
-**How the definition helps.** Without loops, giving every vertex its own colour is proper, so the chromatic number exists and is at most n (our own). With a loop, no proper colouring exists. Parallel edges change nothing (our own).
+**How the definition helps.** Without loops, giving every vertex its own colour is proper, so the chromatic number exists and is at most the number of vertices (our own). With a loop, no proper colouring exists. Parallel edges change nothing (our own).
 
 **Wikipedia:** [Graph coloring](https://en.wikipedia.org/wiki/Graph_coloring), [Graph homomorphism](https://en.wikipedia.org/wiki/Graph_homomorphism). It says: “Since a vertex with a loop (i.e. a connection directly back to itself) could never be properly colored, it is understood that graphs in this context are loopless.”
 
@@ -904,15 +904,15 @@
 
 *True by definition.* MSC 05C15 (Coloring of graphs and hypergraphs), 05C69. arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** A proper vertex coloring splits the vertices into color classes with no edge inside any class. So each class is an independent set and has at most α vertices (our own).
+**Definition.** A proper vertex coloring gives the two ends of every edge different colors. Its color classes are the sets of vertices with one color, so no edge lies inside a class. An independent set is a set of vertices with no edge inside it.
 
 **Problem.** Suppose a finite loopless graph has n ≥ 1 vertices, and its largest independent set has size α. Every proper coloring uses at least ⌈n⁄α⌉ colors.
 
-**How the definition helps.** If k classes of at most α vertices cover all n vertices, then kα ≥ n, so k ≥ ⌈n⁄α⌉ (our own).
+**How the definition helps.** Each color class is an independent set, so it has at most α vertices (our own). If k classes of at most α vertices cover all n vertices, then kα ≥ n, so k ≥ ⌈n⁄α⌉ (our own).
 
 **Wikipedia:** [Graph coloring](https://en.wikipedia.org/wiki/Graph_coloring). It says: “every such class forms an independent set.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reachability orders acyclic graphs
 
@@ -920,11 +920,11 @@
 
 *Rules out counterexamples.* MSC 05C20 (Directed graphs (digraphs), tournaments). arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** In a finite directed graph, one vertex precedes another if a nonempty directed walk leads from the first to the second. With no directed cycles, no vertex precedes itself, so this is a strict partial order (our own).
+**Definition.** In a finite directed graph, one vertex precedes another if a nonempty directed walk leads from the first to the second.
 
-**Problem.** The vertices can be listed with every edge pointing forward exactly when the graph has no directed cycle.
+**Problem.** The vertices of a finite directed graph can be listed with every edge pointing forward exactly when the graph has no directed cycle.
 
-**How the definition helps.** Repeatedly list a vertex that no remaining vertex precedes, and every edge then points forward (our own). Conversely, a directed cycle would force some edge to point backward.
+**How the definition helps.** With no directed cycles, no vertex precedes itself, so precedence is a strict partial order (our own). A finite strict partial order has a minimal element, so repeatedly list a vertex that no remaining vertex precedes, and every edge then points forward (our own). Conversely, a directed cycle would force some edge to point backward.
 
 **Wikipedia:** [Topological sorting](https://en.wikipedia.org/wiki/Topological_sorting). It says: “A topological ordering is possible if and only if the graph has no directed cycles”
 
@@ -946,7 +946,7 @@
 
 **Wikipedia:** [Chromatic polynomial](https://en.wikipedia.org/wiki/Chromatic_polynomial). It says: “This follows from the observation that every k-coloring of G either gives different colors to u and v, or the same colors.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Distance parity detects bipartite graphs
 
@@ -964,7 +964,7 @@
 
 **Paper or page:** [Graph containing Closed Walk of Odd Length also contains Odd Cycle](https://proofwiki.org/wiki/Graph_containing_Closed_Walk_of_Odd_Length_also_contains_Odd_Cycle). It says: “Let G have a closed walk of odd length. Then G has an odd cycle.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting one remaining vertex gives Kₙ connectivity n − 1
 
@@ -972,9 +972,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05C40 (Connectivity). arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** The connectivity of a graph is the least number of vertices whose removal leaves a disconnected graph or a single vertex. The single-vertex clause gives Kₙ the value n − 1, although no removal disconnects it.
+**Definition.** The connectivity of a graph is the least number of vertices whose removal leaves a disconnected graph or a single vertex. The single-vertex clause gives the complete graph Kₙ the value n − 1, although no removal disconnects it.
 
-**Problem.** Let G be a finite simple graph with at least two vertices and k a positive integer. Its connectivity is at least k exactly when each pair of distinct vertices has k distinct paths between them sharing only their endpoints.
+**Problem.** Let G be a finite simple graph with at least two vertices and k a positive integer. Its connectivity is at least k exactly when every two distinct vertices are joined by k paths that share only their endpoints.
 
 **How the definition helps.** In Kₙ each pair has n − 1 paths sharing only their ends, which matches the value n − 1 (our own). These are the direct edge and one path through each other vertex. Whitney’s global form of Menger’s theorem gives the equivalence for general graphs.
 
@@ -998,7 +998,7 @@
 
 **Paper or page:** [Edge is Bridge iff in All Spanning Trees](https://proofwiki.org/wiki/Edge_is_Bridge_iff_in_All_Spanning_Trees). It says: “e belongs to every spanning tree for G.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nonadjacent endpoints make Menger’s vertex separator exist
 
@@ -1006,15 +1006,15 @@
 
 *Rules out counterexamples.* MSC 05C40 (Connectivity). arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** For two distinct nonadjacent vertices, a vertex separator is a set of other vertices whose removal leaves no path between them. Nonadjacency guarantees that one exists, since all other vertices will do (our own).
+**Definition.** For two distinct nonadjacent vertices of a graph, a vertex separator is a set of other vertices whose removal leaves no path between them.
 
-**Problem.** Fix two distinct nonadjacent vertices in a finite undirected graph. The minimum separator size equals the largest number of paths between them that share only their ends.
+**Problem.** Fix two distinct nonadjacent vertices in a finite undirected graph. The least size of a vertex separator equals the largest number of paths between them that share only their ends.
 
-**How the definition helps.** Without nonadjacency the minimum is undefined, because in the two-vertex complete graph there is a path but no separator (our own). Menger’s theorem does the work of finding as many such paths as the minimum separator size.
+**How the definition helps.** Nonadjacency guarantees that a vertex separator exists, since the set of all other vertices is one (our own). Without nonadjacency the minimum is undefined, because in the two-vertex complete graph there is a path but no separator (our own). Menger’s theorem does the work of finding as many such paths as the least size of a vertex separator.
 
 **Wikipedia:** [Menger's theorem](https://en.wikipedia.org/wiki/Menger%27s_theorem). It says: “the minimum number of vertices, distinct from x and y, whose removal disconnects x and y”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reachability classes make graph components partition the vertices
 
@@ -1032,7 +1032,7 @@
 
 **Paper or page:** [Graph Components are Equivalence Classes](https://proofwiki.org/wiki/Graph_Components_are_Equivalence_Classes). It says: “The components of a graph are equivalence classes under the relation is connected to on the set of vertices.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Euler tours need connected edges
 
@@ -1066,7 +1066,7 @@
 
 **nLab:** [adjacency matrix](https://ncatlab.org/nlab/show/adjacency+matrix). It says: “entry bᵢ,ⱼ in Aⁿ is the number of n-step walks between vertex vᵢ ∈ G and vⱼ ∈ G.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Free endpoints identify larger matchings
 
@@ -1074,11 +1074,11 @@
 
 *Rules out counterexamples.* MSC 05C70 (Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)). arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** A matching is a set of edges with no shared vertices. An augmenting path joins two distinct unmatched vertices and alternates between edges outside and inside the matching, so swapping its edges gives one more matching edge (our own).
+**Definition.** A matching is a set of edges with no shared vertices. An augmenting path joins two distinct unmatched vertices and alternates between edges outside and inside the matching.
 
 **Problem.** In a finite graph, a matching is largest exactly when it has no augmenting path.
 
-**How the definition helps.** Swapping along an augmenting path enlarges the matching, so a largest matching has none; an alternating path with a matched end gains nothing (our own). Conversely, compare the matching with a larger one, using the edges in exactly one of them (our own). These form alternating paths and cycles, and some path has more edges of the larger matching, so it is augmenting (our own).
+**How the definition helps.** Swapping the edges of an augmenting path gives one more matching edge, so a largest matching has no augmenting path (our own). An alternating path with a matched end gains nothing (our own). Conversely, compare the matching with a larger one, using the edges in exactly one of them (our own). These form alternating paths and cycles, and some path has more edges of the larger matching, so it is augmenting (our own).
 
 **Wikipedia:** [Berge's theorem](https://en.wikipedia.org/wiki/Berge%27s_theorem). It says: “a path that starts and ends on free (unmatched) vertices, and alternates between edges in and not in the matching”
 
@@ -1100,7 +1100,7 @@
 
 **Wikipedia:** [Line graph](https://en.wikipedia.org/wiki/Line_graph). It says: “corresponds to a set of vertices in L(G) no two of which are adjacent, that is, an independent set.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Complement pairs classify the largest intersecting families on 2k points
 
@@ -1108,15 +1108,15 @@
 
 *True by definition.* MSC 05D05 (Extremal set theory). arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** On a ground set of size 2k, with k ≥ 1, pair each k-element subset with its complement. Two k-element sets are disjoint exactly when they form such a pair.
+**Definition.** On a ground set of size 2k, with k ≥ 1, a complement pair is a k-element subset together with its complement. An intersecting family is a family of sets in which no two sets are disjoint.
 
-**Problem.** An intersecting family, one with no two disjoint sets, of k-element subsets of a 2k-element set contains at most half the k-element subsets. Any choice of one set from each complement pair attains the bound.
+**Problem.** An intersecting family of k-element subsets of a 2k-element set contains at most half the k-element subsets. Any choice of one set from each complement pair attains the bound.
 
-**How the definition helps.** An intersecting family takes at most one set from each complement pair, so it has at most half the sets (our own). A choice of one set per pair has no disjoint members, so it attains the bound.
+**How the definition helps.** Two k-element sets are disjoint exactly when they form a complement pair. So an intersecting family takes at most one set from each complement pair, and it has at most half the sets (our own). A choice of one set per pair has no disjoint members, so it attains the bound.
 
 **Paper or page:** [Stabilities of the Kleitman diameter theorem](https://arxiv.org/abs/2411.08325v2). It says: “Let $k \\geq 2$ and $n \\geq 2 k$ be integers. Let $\\mathcal{F} \\subseteq \\binom {\[n\]}{k}$ be an intersecting family. Then\\\[  \|\\mathcal{F}\|\\leq \\binom {n-1}{k-1}.  \\\]”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Coloring by differences turns Schur’s theorem into Ramsey’s theorem
 
@@ -1124,17 +1124,17 @@
 
 *True by definition.* MSC 05D10 (Ramsey theory). arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** Given a coloring of 1 to N, color each edge of the complete graph on vertices 0 to N by the color of the difference of its endpoints.
+**Definition.** Coloring by differences turns a coloring of 1, …, N into an edge coloring of the complete graph on vertices 0, …, N. Each edge gets the color of the difference of its endpoints.
 
 **Problem.** For each positive number of colors c, some N forces x, y and x + y to share a color in every c-coloring of 1,…,N. The summands may be equal.
 
-**How the definition helps.** In a triangle a &lt; b &lt; c, the differences b − a and c − b add up to c − a (our own). Ramsey’s theorem gives a one-color triangle when N is large, so x = b − a, y = c − b and x + y share a color.
+**How the definition helps.** In a triangle on vertices i &lt; j &lt; k, the differences j − i and k − j add up to k − i (our own). Ramsey’s theorem gives a one-color triangle when N is large, so x = j − i, y = k − j and x + y share a color.
 
 **Paper or page:** [Schur's Theorem (Ramsey Theory)](https://proofwiki.org/wiki/Schur's_Theorem_(Ramsey_Theory)). It says: “there exists a positive integer $S$ such that:
  for every partition of the integers $\\set {1, \\ldots, S}$ into $r$ parts, one of the parts contains integers $x$, $y$ and $z$ such that:
 $$x + y = z$”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting bad sets gives an exponential Ramsey lower bound
 
@@ -1144,13 +1144,13 @@ $$x + y = z$”
 
 **Definition.** Color each pair of n vertices red or blue independently, with equal chances. A bad set is a set of k vertices whose m = k(k − 1)/2 edges all share one color.
 
-**Problem.** For n ≥ k ≥ 2, let m = k(k − 1)/2. If (n choose k) &lt; 2ᵐ⁻¹, some coloring has no such set.
+**Problem.** For n ≥ k ≥ 2, let m = k(k − 1)/2. If (n choose k) &lt; 2ᵐ⁻¹, some red-blue coloring of the pairs of n vertices has no bad set.
 
 **How the definition helps.** Each k-set is bad with probability 2/2ᵐ, so the expected number of bad sets is (n choose k)2¹⁻ᵐ, which is below one (our own). Some coloring therefore has no bad set.
 
 **Wikipedia:** [Probabilistic method](https://en.wikipedia.org/wiki/Probabilistic_method). It says: “Color each edge independently with probability 1/2 of being red and 1/2 of being blue.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Mixed corners give Goodman’s lower bound on single-color triangles
 
@@ -1158,11 +1158,11 @@ $$x + y = z$”
 
 *True by definition.* MSC 05D10 (Ramsey theory). arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** Color every pair of n vertices red or blue. A mixed corner is a pair of edges of different colors at a shared vertex. A two-colored triangle contains exactly two mixed corners, and a one-color triangle none.
+**Definition.** Color every pair of n vertices red or blue. A mixed corner is a pair of edges of different colors at a shared vertex.
 
-**Problem.** Every such coloring has at least n(n − 1)(n − 5)/24 triangles with all three edges the same color.
+**Problem.** Every red-blue coloring of the pairs of n vertices has at least n(n − 1)(n − 5)/24 triangles with all three edges the same color.
 
-**How the definition helps.** Counting mixed corners at each vertex bounds the two-colored triangles. A vertex with r red edges has r(n − 1 − r) ≤ (n − 1)²/4 mixed corners, so there are at most n(n − 1)²/8 two-colored triangles. Our own subtraction from (n choose 3) gives the bound.
+**How the definition helps.** A two-colored triangle contains exactly two mixed corners, and a one-color triangle none, so counting mixed corners at each vertex bounds the two-colored triangles. A vertex with r red edges has r(n − 1 − r) ≤ (n − 1)²/4 mixed corners, so there are at most n(n − 1)²/8 two-colored triangles. Our own subtraction from (n choose 3) gives the bound.
 
 **Wikipedia:** [Goodman's theorem](https://en.wikipedia.org/wiki/Goodman%27s_theorem). It says: “Every nonmonochromatic triangle contributes such a pair at exactly two of its vertices, while a monochromatic triangle contributes none.”
 
@@ -1176,9 +1176,9 @@ $$x + y = z$”
 
 *True by definition.* MSC 05E05 (Symmetric functions and generalizations), 12D05. arXiv math.CO, math.AC. Level 1: early undergraduate.
 
-**Definition.** The elementary symmetric polynomial eₖ of n variables is the sum of the products of all choices of k of them. It is the degree-k part of (1 + r₁) ⋯ (1 + rₙ).
+**Definition.** The elementary symmetric polynomial eₖ of n variables r₁, …, rₙ is the sum of the products of all choices of k of them. It is the degree-k part of (1 + r₁) ⋯ (1 + rₙ).
 
-**Problem.** A complex polynomial with leading coefficient 1 has coefficient (−1)ᵏeₖ at the term k places below its leading term. The list counts each root as often as it occurs.
+**Problem.** Let a complex polynomial of degree n have leading coefficient 1 and roots r₁, …, rₙ, each listed as often as it occurs. Its coefficient k places below the leading term is (−1)ᵏeₖ(r₁, …, rₙ).
 
 **How the definition helps.** In (x − r₁) ⋯ (x − rₙ), the term k places below the top takes −rᵢ from k factors, giving (−1)ᵏeₖ (our own). The fundamental theorem of algebra supplies the factorization.
 
@@ -1186,7 +1186,7 @@ $$x + y = z$”
 
 **Paper or page:** [Elementary Symmetric Function/Examples/Monic Polynomial](https://proofwiki.org/wiki/Elementary_Symmetric_Function/Examples/Monic_Polynomial). It says: “has coefficients which are parity operators times an elementary symmetric function”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Factorial weights give binomial inversion by canceling exponentials
 
@@ -1194,17 +1194,17 @@ $$x + y = z$”
 
 *True by definition.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 05A15. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** The exponential generating function of a real sequence a is the formal power series ∑ₙ≥₀ a(n)xⁿ/n!. With these factorial weights, the binomial sum that defines b becomes multiplication by exp(x).
+**Definition.** The exponential generating function of a real sequence a is the formal power series ∑ₙ≥₀ a(n)xⁿ/n!.
 
-**Problem.** Suppose b(n) is the sum of (n choose k) a(k) over 0 ≤ k ≤ n. Then a(n) is the sum of (n choose k) (−1)ⁿ⁻ᵏ b(k) over the same range.
+**Problem.** Suppose that, for every n ≥ 0, b(n) is the sum of (n choose k) a(k) over 0 ≤ k ≤ n. Then, for every n ≥ 0, a(n) is the sum of (n choose k) (−1)ⁿ⁻ᵏ b(k) over the same range.
 
-**How the definition helps.** The series of b is exp(x) times the series of a, so multiplying by exp(−x) recovers a (our own). Reading the coefficient of xⁿ/n! in that product gives the alternating sum.
+**How the definition helps.** With factorial weights, the product of the series of a and of c has coefficient ∑ₖ (n choose k) a(k) c(n−k) at xⁿ/n!. So the series of b is exp(x) times the series of a, and multiplying by exp(−x) recovers a (our own). Reading the coefficient of xⁿ/n! in that product gives the alternating sum.
 
 **Wikipedia:** [Binomial transform](https://en.wikipedia.org/wiki/Binomial_transform). It says: “The binomial convolution arises naturally from the product of the exponential generating functions.”
 
 **Paper or page:** [Alternating Summation of Binomial Coefficient of Summation of Binomial Coefficient of Sequence](https://proofwiki.org/wiki/Alternating_Summation_of_Binomial_Coefficient_of_Summation_of_Binomial_Coefficient_of_Sequence). It says: “(−1)ⁿ bₙ = ∑ₛ₌₀ⁿ (n choose s) (−1)ˢ aₛ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Function fibers explain the Stirling expansion of powers
 
@@ -1222,7 +1222,7 @@ $$x + y = z$”
 
 **Paper or page:** [Stirling Numbers of the Second Kind/Examples/5th Power](https://proofwiki.org/wiki/Stirling_Numbers_of_the_Second_Kind/Examples/5th_Power). It says: “x⁵ = x⁵̲ + 10 x⁴̲ + 25 x³̲ + 15 x²̲ + x¹̲”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Sorting tied letters by position gives Worpitzky’s identity
 
@@ -1230,15 +1230,15 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 05A19. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A(n,d) counts permutations of 1 through n with d descents, steps to a smaller entry. Sort the n positions of a word with letters 1 to x by letter, breaking ties by position. The sorted order is a permutation, and a tie can occur only where consecutive sorted positions rise.
+**Definition.** The Eulerian number A(n,d) counts permutations of 1 through n with d descents, steps to a smaller entry. The sorted order of a word of length n with letters 1 to x lists its positions by increasing letter. Ties are broken by position, so the sorted order is a permutation.
 
 **Problem.** For positive integers n and x, summing A(n,d) × (x+n−1−d choose n) over 0 ≤ d &lt; n gives xⁿ. A binomial coefficient is zero when its upper number is smaller than its lower number.
 
-**How the definition helps.** So a sorted order with d descents forces d strict increases in the sorted letters. In our own proof, subtracting the forced increases leaves a nondecreasing list of n letters from 1 to x − d, counted by the binomial coefficient. Summing over permutations counts all xⁿ words.
+**How the definition helps.** In the sorted order, two consecutive positions can carry equal letters only where the positions rise. So a sorted order with d descents forces d strict increases in the sorted letters. In our own proof, subtracting the forced increases leaves a nondecreasing list of n letters from 1 to x − d, counted by the binomial coefficient. Summing over permutations counts all xⁿ words.
 
 **Wikipedia:** [Eulerian number](https://en.wikipedia.org/wiki/Eulerian_number). It says: “Worpitzky's identity expresses xⁿ as the linear combination of Eulerian numbers with binomial coefficients”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Additive size makes ordinary generating functions multiply
 
@@ -1254,7 +1254,7 @@ $$x + y = z$”
 
 **Wikipedia:** [Symbolic method (combinatorics)](https://en.wikipedia.org/wiki/Symbolic_method_%28combinatorics%29). It says: “The product of two combinatorial classes A and B is specified by defining the size of an ordered pair as the sum of the sizes of the elements in the pair.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Aperiodic necklaces let every class use the same divisor
 
@@ -1262,15 +1262,15 @@ $$x + y = z$”
 
 *Rules out counterexamples.* MSC 05A15 (Exact enumeration problems, generating functions), 05A05. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A necklace is a word up to cyclic shift. A word is aperiodic if it is not two or more copies of a shorter word, and then its n rotations are all different.
+**Definition.** A necklace is a word up to cyclic shift, that is, the set of all rotations of the word. A word is aperiodic if it is not two or more copies of a shorter word. An aperiodic necklace is the necklace of an aperiodic word.
 
 **Problem.** Fix a finite alphabet and n ≥ 1. The number of aperiodic necklaces of length n equals the number of aperiodic words of length n divided by n.
 
-**How the definition helps.** Each aperiodic necklace therefore contains exactly n words, so dividing by n counts necklaces. In our own proof, a rotation by j fixing a word makes it repeat a block of length gcd(n,j). By contrast, AA has two starting positions but only one distinct rotation.
+**How the definition helps.** The n rotations of an aperiodic word are all different, so each aperiodic necklace contains exactly n words, and dividing by n counts necklaces. In our own proof, a rotation by j fixing a word makes it repeat a block of length gcd(n,j). By contrast, AA has two starting positions but only one distinct rotation.
 
 **Wikipedia:** [Necklace (combinatorics)](https://en.wikipedia.org/wiki/Necklace_%28combinatorics%29). It says: “An aperiodic necklace of length n is a rotation equivalence class having size n”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cycles without singletons give the derangement exponential series
 
@@ -1278,7 +1278,7 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05A15 (Exact enumeration problems, generating functions), 05A05. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A derangement of n labels is a permutation with no fixed point, that is, an unordered set of disjoint cycles of length at least two that use every label.
+**Definition.** A derangement of n labels is a permutation with no fixed point. Equivalently, it is an unordered set of disjoint cycles of length at least two that use every label.
 
 **Problem.** If D(n) counts derangements on n labels, its exponential generating function, the sum of D(n)xⁿ/n!, equals exp(−x)/(1 − x). Thus D(n) equals n! times the sum of (−1)ᵏ/k! over 0 ≤ k ≤ n.
 
@@ -1288,7 +1288,7 @@ $$x + y = z$”
 
 **Paper or page:** [Closed Form for Number of Derangements on Finite Set](https://proofwiki.org/wiki/Closed_Form_for_Number_of_Derangements_on_Finite_Set). It says: “Dₙ = n! ∑ₖ₌₀ⁿ (−1)ᵏ/k!”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Forbidding objects of size zero makes sequence and set constructions countable
 
@@ -1314,15 +1314,15 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05A15 (Exact enumeration problems, generating functions), 05E18. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A finite group permutes a finite set of positions. For each permutation, take one factor uⱼ for each of its cycles of length j, because a fixed coloring is constant on each cycle. The cycle index averages these products over the group.
+**Definition.** The cycle index of a finite group that permutes a finite set of positions is a polynomial in variables u₁, u₂, …. For each group element, form the product of one factor uⱼ for each of its cycles of length j. The cycle index is the average of these products over the group.
 
-**Problem.** For finitely many colors, substituting the sum of the jth powers of their variables for uⱼ gives the polynomial counting colorings up to symmetry. Each coefficient counts the classes with the color totals given by its exponents.
+**Problem.** Give each of finitely many colors a variable, and substitute the sum of the jth powers of these variables for uⱼ in the cycle index. In the result, each coefficient counts the colorings up to symmetry with the color totals given by its exponents.
 
-**How the definition helps.** A cycle of length j takes one color for all j positions, so substituting the sum of jth powers counts fixed colorings by their color totals (our own). Burnside’s lemma then counts classes as the average number of fixed colorings.
+**How the definition helps.** A coloring fixed by a group element is constant on each of its cycles, so a cycle of length j takes one color for all j positions. So substituting the sum of jth powers counts the fixed colorings by their color totals (our own). Burnside’s lemma then counts classes as the average number of fixed colorings.
 
 **Wikipedia:** [Pólya enumeration theorem](https://en.wikipedia.org/wiki/P%C3%B3lya_enumeration_theorem). It says: “the function φ is constant on every cycle q of g.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Label choices become multiplication in exponential generating functions
 
@@ -1340,7 +1340,7 @@ $$x + y = z$”
 
 **Paper or page:** [Product of Exponential Generating Functions](https://proofwiki.org/wiki/Product_of_Exponential_Generating_Functions). It says: “∀ n ∈ ℤ≥₀: cₙ = ∑ₖ∈ℤ (n choose k) aₖ bₙ₋ₖ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Marked starts give the ballot probability even for repeated words
 
@@ -1348,7 +1348,7 @@ $$x + y = z$”
 
 *Rules out counterexamples.* MSC 05A15 (Exact enumeration problems, generating functions), 05A05. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A rooted circular vote order includes a chosen starting position. A root is good when every nonempty prefix from that position has more A votes than B votes.
+**Definition.** A rooted circular vote order is a circular arrangement of the votes with one chosen starting position, the root. A root is good when every nonempty prefix read from the root has more A votes than B votes.
 
 **Problem.** Suppose A has p votes and B has q, with p &gt; q ≥ 0. In a uniformly random order, A stays strictly ahead with probability (p − q)/(p + q).
 
@@ -1358,7 +1358,7 @@ $$x + y = z$”
 
 **Paper or page:** [Bertrand's Ballot Theorem](https://proofwiki.org/wiki/Bertrand's_Ballot_Theorem). It says: “In other words, the probability that candidate A is always ahead of candidate B in the count is: (p − q)/(p + q)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Multiplicity bounds give one factor for each part size
 
@@ -1374,7 +1374,7 @@ $$x + y = z$”
 
 **Wikipedia:** [Integer partition](https://en.wikipedia.org/wiki/Integer_partition). It says: “where m₁ is the number of 1's, m₂ is the number of 2's, etc.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nonattacking rook placements make forbidden positions count correctly
 
@@ -1400,15 +1400,15 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05A15 (Exact enumeration problems, generating functions), 05A18. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A set partition into k blocks is an unordered collection of k nonempty blocks that use each label once. One nonempty block has exponential generating function ∑ₙ≥₁ xⁿ/n! = exp(x) − 1, one block for each positive label count.
+**Definition.** A set partition into k blocks is an unordered collection of k nonempty blocks that use each label once. The exponential generating function of a count a(n) of structures on n labels is the series ∑ₙ≥₀ a(n)xⁿ/n!.
 
 **Problem.** For k ≥ 0, partitions into k blocks have exponential generating function (exp(x) − 1)ᵏ/k!.
 
-**How the definition helps.** The product rule for exponential generating functions makes (exp(x) − 1)ᵏ count k ordered nonempty blocks (our own). Each partition appears in k! orders, so dividing by k! gives the result.
+**How the definition helps.** There is one nonempty block on each positive number n of labels, so one block has exponential generating function ∑ₙ≥₁ xⁿ/n! = exp(x) − 1. The product rule for exponential generating functions makes (exp(x) − 1)ᵏ count k ordered nonempty blocks (our own). Each partition appears in k! orders, so dividing by k! gives the result.
 
 **Paper or page:** [Power Series Expansion for Integer Power of Exponential Function minus 1](https://proofwiki.org/wiki/Power_Series_Expansion_for_Integer_Power_of_Exponential_Function_minus_1). It says: “(eᶻ − 1)ⁿ = n! ∑ₖ∈ℤ {k brace n} zᵏ/k!”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A unique nearest pole gives one leading coefficient term
 
@@ -1434,11 +1434,11 @@ $$x + y = z$”
 
 *True by definition.* MSC 05A16 (Asymptotic enumeration), 39A06. arXiv math.CO, math.CA. Level 2: later undergraduate.
 
-**Definition.** Write each pole part of a rational function regular at zero as constants times (1 − z/ρ)⁻ʲ, for j from 1 to the pole’s order m. The constant at j = m is nonzero, and (1 − z/ρ)⁻ʲ has nth coefficient ρ⁻ⁿ(n + j − 1 choose j − 1) (our own).
+**Definition.** A normalized pole term of a rational function regular at zero is a constant times (1 − z/ρ)⁻ʲ. Here ρ is a pole of the function, and j is an integer from 1 to the order of that pole. It is the partial fraction term c/(z − ρ)ʲ with the constant factor (−ρ)⁻ʲ taken out.
 
 **Problem.** For a rational power series, the coefficients eventually equal a sum of terms ρ⁻ⁿ times polynomials in n, one for each pole ρ. Each polynomial has degree one less than the order of its pole.
 
-**How the definition helps.** That binomial coefficient is a polynomial in n of degree j − 1, so the top term j = m gives degree m − 1 (our own). Partial fractions supply the decomposition, whose polynomial part changes only finitely many coefficients.
+**How the definition helps.** The term (1 − z/ρ)⁻ʲ has nth coefficient ρ⁻ⁿ(n + j − 1 choose j − 1) (our own). That binomial coefficient is a polynomial in n of degree j − 1 (our own). For a pole of order m, the constant at j = m is nonzero, so the top degree is m − 1 (our own). Partial fractions supply the decomposition, whose polynomial part changes only finitely many coefficients.
 
 **Wikipedia:** [Generating function](https://en.wikipedia.org/wiki/Generating_function). It says: “we are able to extract an exact formula for the sequence by taking the partial fraction expansion of the last generating function.”
 
@@ -1452,15 +1452,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05A16 (Asymptotic enumeration), 05A15. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** The nth Catalan number Cₙ is (2n)! divided by (n!)²(n + 1), the central binomial coefficient divided by n + 1. It is also the nth coefficient of the series T(z) with constant term 1 that satisfies T(z) = 1 + zT(z)².
+**Definition.** The nth Catalan number Cₙ is (2n)! divided by (n!)²(n + 1), the central binomial coefficient divided by n + 1.
 
-**Problem.** The nth coefficient Cₙ of T(z) is asymptotic to 4ⁿ/(√π n√n).
+**Problem.** The nth Catalan number Cₙ is asymptotic to 4ⁿ/(√π n√n). It is the nth coefficient of the power series T(z) that satisfies T(z) = 1 + zT(z)².
 
-**How the definition helps.** Stirling’s formula gives (2n)!/(n!)² asymptotic to 4ⁿ/√(πn), and dividing by n + 1 gives the result (our own). Matching the closed form with the series coefficient needs solving the quadratic equation and expanding its square root.
+**How the definition helps.** Stirling’s formula gives (2n)!/(n!)² asymptotic to 4ⁿ/√(πn), and dividing by n + 1 gives the result (our own). To match the quotient with the series coefficient, solve the quadratic equation for T(z) and expand its square root.
 
 **nLab:** [generating function](https://ncatlab.org/nlab/show/generating+function). It says: “The coefficient of zⁿ in T(z) is the nth Catalan number”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Zero padding makes subtraction of a staircase reversible for partitions
 
@@ -1468,7 +1468,7 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05A17 (Combinatorial aspects of partitions of integers), 05A15. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** Write a partition with at most k parts as a nonincreasing list of exactly k nonnegative integers, padded with trailing zeros. Then every such list has k positions for the staircase (k, k − 1, …, 1).
+**Definition.** The padded form of a partition with at most k parts is a nonincreasing list of exactly k nonnegative integers, with trailing zeros added. The staircase is the list (k, k − 1, …, 1), which has the same k positions.
 
 **Problem.** Fix nonnegative integers n and k. Partitions of n into k distinct parts correspond to partitions of n − k(k + 1)/2 into at most k parts.
 
@@ -1476,7 +1476,7 @@ $$x + y = z$”
 
 **Wikipedia:** [Integer partition](https://en.wikipedia.org/wiki/Integer_partition). It says: “subtracting 1 from each part of such a partition yields a partition of n − M into at most M parts.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Set partitions make Stirling numbers nonnegative integers
 
@@ -1484,15 +1484,15 @@ $$x + y = z$”
 
 *True by definition. Confidence: medium.* MSC 05A18 (Partitions of sets), 05A10. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** For integers 0 ≤ k ≤ n, S(n,k) counts partitions of an n-element set into k nonempty unlabelled blocks. These blocks are the nonempty fibers of a map, its sets of inputs with a common output.
+**Definition.** For integers 0 ≤ k ≤ n, the Stirling number of the second kind S(n,k) counts partitions of an n-element set into k nonempty blocks. The falling factorial of degree k is x(x − 1)⋯(x − k + 1), with value 1 for k = 0.
 
-**Problem.** When xⁿ is written as a combination of falling factorials, every coefficient is a nonnegative integer.
+**Problem.** When xⁿ is written as a combination of falling factorials, the coefficient at degree k is S(n,k), so it is a nonnegative integer.
 
-**How the definition helps.** A map from n inputs to x outputs is a partition into k fibers plus k distinct outputs (our own). So xⁿ is the sum of S(n,k) x(x − 1)⋯(x − k + 1). This holds at every positive integer x, so it is a polynomial identity whose coefficients are counts.
+**How the definition helps.** A map from n inputs to x outputs amounts to a partition of the inputs by common output, plus distinct outputs for its k blocks (our own). So xⁿ is the sum of S(n,k) x(x − 1)⋯(x − k + 1). This holds at every positive integer x, so it is a polynomial identity whose coefficients are counts.
 
 **Wikipedia:** [Stirling numbers of the second kind](https://en.wikipedia.org/wiki/Stirling_numbers_of_the_second_kind). It says: “The Stirling numbers of the second kind may be characterized as the numbers that arise when one expresses powers of an indeterminate x in terms of the falling factorials”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Partitions in a box make Gaussian binomials nonnegative
 
@@ -1508,7 +1508,7 @@ $$x + y = z$”
 
 **Wikipedia:** [Gaussian binomial coefficient](https://en.wikipedia.org/wiki/Gaussian_binomial_coefficient). It says: “Although the formula at first appears to be a rational function, it actually is a polynomial, because the division is exact in Z\[q\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A fixed point turns one design level into the next lower one
 
@@ -1524,7 +1524,7 @@ $$x + y = z$”
 
 **nLab:** [block design](https://ncatlab.org/nlab/show/block+design). It says: “the number of b ∈ B such that {x₁,…,xₛ} ⊂ b is independent of the choice of such a subset and equals λ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Complementing blocks preserves design balance and order
 
@@ -1534,13 +1534,13 @@ $$x + y = z$”
 
 **Definition.** A 2-design has v points and b blocks of size k, with each point in r blocks and each distinct pair in λ blocks. Its order is r − λ. The complement design replaces each block by the points outside it.
 
-**Problem.** For 2 ≤ k ≤ v−2, each complement block has size v−k. Every point lies in b−r complement blocks, and every distinct pair lies in b−2r+λ. Both designs have the same order.
+**Problem.** For 2 ≤ k ≤ v−2, the complement design is a 2-design with blocks of size v−k and the same order. Each point lies in b−r of its blocks, and each distinct pair lies in b−2r+λ.
 
 **How the definition helps.** A pair lies in a complement block exactly when the old block misses both points, which by inclusion–exclusion happens b − 2r + λ times. A point lies in b − r complement blocks, and our own subtraction gives (b − r) − (b − 2r + λ) = r − λ.
 
 **Wikipedia:** [Block design](https://en.wikipedia.org/wiki/Block_design). It says: “A 2-design and its complement have the same order.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lines in a finite plane form a symmetric design
 
@@ -1550,13 +1550,13 @@ $$x + y = z$”
 
 **Definition.** A 2-design with parameters (v, k, λ) has v points, blocks of size k, and exactly λ blocks through each pair of points. Reading blocks as lines, λ = 1 says that two points lie on exactly one line.
 
-**Problem.** For integers q ≥ 2, projective planes of order q are exactly the 2-designs with parameters (q²+q+1, q+1, 1).
+**Problem.** For integers q ≥ 2, projective planes of order q are exactly the 2-designs with parameters (q²+q+1, q+1, 1). In such a plane two points lie on one line, two lines meet in one point, and each line has q + 1 points.
 
-**How the definition helps.** The condition λ = 1 is the axiom that two points span one line, and the parameters are the counts for a plane of order q (our own). Counting gives as many lines as points, so symmetric design duality makes two lines meet in one point. The sides of a triangle cover only 3q points, which leaves a fourth point for the last axiom.
+**How the definition helps.** The condition λ = 1 is the axiom that two points span one line, and the parameters are the counts for a plane of order q (our own). Counting gives as many lines as points, so symmetric design duality makes two lines meet in one point. The sides of a triangle cover only 3q points, which leaves a fourth point off them, as the last axiom of a plane requires.
 
 **Wikipedia:** [Bruck–Ryser–Chowla theorem](https://en.wikipedia.org/wiki/Bruck%E2%80%93Ryser%E2%80%93Chowla_theorem). It says: “the design parameters are v = b = q² + q + 1, r = k = q + 1, λ = 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Requiring incomplete blocks makes Fisher's inequality true
 
@@ -1608,7 +1608,7 @@ $$x + y = z$”
 
 **Wikipedia:** [Block design](https://en.wikipedia.org/wiki/Block_design). It says: “in a symmetric design every two distinct blocks meet in λ points.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Third points turn products of Steiner systems into coordinate calculations
 
@@ -1616,15 +1616,15 @@ $$x + y = z$”
 
 *True by definition. Confidence: medium.* MSC 05B07 (Triple systems), 05B05. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** In a Steiner triple system each pair of distinct points lies in exactly one triple, so x ⋆ y, the third point of that triple, is defined, and x ⋆ x = x. On the product of two such systems, apply ⋆ in each coordinate and take the sets {x, y, x ⋆ y} for distinct x and y as triples.
+**Definition.** In a Steiner triple system, each pair of distinct points lies in exactly one triple. Write x ⋆ y for the third point of the triple of x and y, and put x ⋆ x = x. The product of two such systems applies ⋆ in each coordinate of a pair, with triples {x, y, x ⋆ y} for distinct pairs x and y.
 
-**Problem.** The product of the point sets of any two Steiner triple systems carries a Steiner triple system.
+**Problem.** The product of any two Steiner triple systems is a Steiner triple system on the product of their point sets.
 
-**How the definition helps.** Checking the Steiner rule for product triples reduces to identities in each coordinate (our own proof). There x ⋆ x = x, x ⋆ y = y ⋆ x and x ⋆ (x ⋆ y) = y hold. So x ⋆ y differs from distinct x and y, and any two points of a triple give back the third, so each pair lies in exactly one triple.
+**How the definition helps.** Checking the Steiner rule for product triples reduces to identities in each coordinate (our own proof). There x ⋆ x = x, x ⋆ y = y ⋆ x and x ⋆ (x ⋆ y) = y hold. So x ⋆ y differs from x and from y when x ≠ y. Any two points of a triple give back the third, so each pair lies in exactly one triple.
 
 **nLab:** [Steiner system](https://ncatlab.org/nlab/show/Steiner+system). It says: “such that every l-element subset of S is in precisely one block.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Choosing one point per group encodes orthogonal Latin squares
 
@@ -1636,11 +1636,11 @@ $$x + y = z$”
 
 **Problem.** For k ≥ 3, a transversal design with k groups of size n exists exactly when there are k − 2 mutually orthogonal Latin squares of order n.
 
-**How the definition helps.** Write each cell as a block listing its row, its column and its symbol in each square, one entry per group (our own construction). The pair rule then says each cell has one entry for rows with columns, is the Latin rule for a row or column with a square, and is orthogonality for two squares. Reading the first two groups as cell coordinates reverses the construction (our own).
+**How the definition helps.** Write each cell as a block listing its row, its column and its symbol in each square, one entry per group (our own construction). For the row group and the column group, the pair rule says each cell gives exactly one block. For a row or column group with a square it is the Latin rule, and for two squares it is orthogonality. Reading the first two groups as cell coordinates reverses the construction (our own).
 
 **Paper or page:** [Combinatorial solutions to the Social Golfer Problem and Social Golfer Problem with Adjacent Group Sizes](https://arxiv.org/abs/2507.23376v2). It says: “The existence of a TD(k,n) is equivalent to the existence of k-2 MOLS of order n.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Disagreement classes complete an almost full set of orthogonal squares
 
@@ -1648,15 +1648,15 @@ $$x + y = z$”
 
 *True by definition. Confidence: medium.* MSC 05B15 (Orthogonal arrays, Latin squares, Room squares). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** Write n − 2 mutually orthogonal Latin squares of order n as an array with one row per cell, listing its row, column and symbols, so any two columns show each ordered pair exactly once. Call two array rows related when they are equal or disagree in every column.
+**Definition.** The orthogonal array of n − 2 mutually orthogonal Latin squares of order n has one row for each cell. The row lists the row of the cell, its column and its symbol in each square. Two array rows are related if they are equal or disagree in every column.
 
 **Problem.** For n ≥ 2, any n − 2 mutually orthogonal Latin squares of order n extend to n − 1 such squares.
 
-**How the definition helps.** The classes of this relation are the symbol classes of the missing square (our own construction). Two rows that disagree everywhere have the same n(n − 1) rows agreeing with them somewhere, so the relation is transitive. Its classes have size n and use each value once in every old column, so labelling each cell by its class gives a new orthogonal Latin square.
+**How the definition helps.** The classes of the relation are the symbol classes of the missing square (our own construction). Any two columns of the array show each ordered pair exactly once, by the Latin rule and orthogonality. So two rows that disagree everywhere have the same n(n − 1) rows agreeing with them somewhere, and the relation is transitive. Each class has n rows and shows each value once in every column, so labelling cells by class gives a new orthogonal Latin square.
 
 **Paper or page:** [New Nonuniform Group Divisible Designs and Mixed Steiner Systems](https://arxiv.org/abs/2510.24132v1). It says: “There exists a set of k-1 pairwise orthogonal Latin squares of order k if and only if there exists a set of k-2 pairwise orthogonal Latin squares of order k.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite field slopes give a full set of orthogonal Latin squares
 
@@ -1664,15 +1664,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05B15 (Orthogonal arrays, Latin squares, Room squares). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** Over the field of q elements, label rows and columns by field elements, and for each nonzero a let the slope square put ax + y in cell (x, y). Fixing a symbol in each of two slope squares gives two linear equations in x and y.
+**Definition.** Let F be the field of q elements. For each nonzero a in F, the slope square of a has rows and columns labelled by F and holds ax + y in cell (x, y).
 
-**Problem.** For each prime power q, the q − 1 slope squares are Latin, with each symbol once in every row and column. They are pairwise orthogonal, so every ordered symbol pair occurs in exactly one cell.
+**Problem.** For each prime power q, the q − 1 slope squares are Latin, with each symbol once in every row and column. They are pairwise orthogonal: for any two of them, every ordered symbol pair occurs in exactly one cell.
 
-**How the definition helps.** The equations ax + y = s and bx + y = t have exactly one solution when a ≠ b, which is orthogonality (our own). Within one square, fixing x or y makes the other coordinate run through every symbol, because a ≠ 0. A field of q elements exists for each prime power q.
+**How the definition helps.** Fixing symbols s and t in the slope squares of a and b gives the linear equations ax + y = s and bx + y = t. These have exactly one solution when a ≠ b, which is orthogonality (our own). Within one square, fixing x or y makes ax + y take every value once as the other varies, because a ≠ 0. A field of q elements exists for each prime power q.
 
 **Wikipedia:** [Mutually orthogonal Latin squares](https://en.wikipedia.org/wiki/Mutually_orthogonal_Latin_squares). It says: “exists whenever q is a prime or prime power.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Missing symbol degrees give Ryser’s Latin rectangle completion test
 
@@ -1680,15 +1680,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05B15 (Orthogonal arrays, Latin squares, Room squares), 05D15. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** Given an r × s Latin rectangle on n symbols, join each row to each symbol missing from it in a bipartite graph. Each row has n − s such edges, and a set of edges with no shared endpoint that covers every row is a valid new column.
+**Definition.** An r × s Latin rectangle on n symbols is an r × s array in which no symbol repeats in a row or a column. Its missing-symbol graph is the bipartite graph that joins each row to each symbol missing from that row.
 
-**Problem.** An r × s Latin rectangle on n symbols, with 1 ≤ r, s ≤ n, extends to an n × n Latin square exactly when each symbol occurs at least r + s − n times.
+**Problem.** Take an r × s Latin rectangle on n symbols, with 1 ≤ r, s ≤ n. It extends to an n × n Latin square exactly when each symbol occurs at least r + s − n times.
 
-**How the definition helps.** The threshold says each symbol is missing from at most n − s rows, so the graph has maximum degree n − s (our own proof). Kőnig's edge-colouring theorem splits its edges into n − s new columns, and the resulting r × n rectangle always completes to a square. A symbol missing from more rows cannot enter all of them in n − s columns.
+**How the definition helps.** The threshold says each symbol is missing from at most n − s rows, so the graph has maximum degree n − s (our own proof). Each row has exactly n − s edges, so Kőnig's edge-colouring theorem splits the edges into n − s matchings that each cover every row. Each matching is a valid new column, and the resulting r × n rectangle always completes to a square. A symbol missing from more rows cannot enter all of them in n − s columns.
 
 **Paper or page:** [Latin cubes with disjoint subcubes of two orders](https://arxiv.org/abs/2511.06768v1). It says: “Then L can be extended to an n × n latin square if and only if N(i) ≥ r + s − n for all i ∈ \[n\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Product symbols preserve orthogonality in Latin squares
 
@@ -1696,15 +1696,15 @@ $$x + y = z$”
 
 *True by definition. Confidence: medium.* MSC 05B15 (Orthogonal arrays, Latin squares, Room squares). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** The product of a Latin square A of order m and a Latin square B of order n has order mn. Its cell in row (i, k) and column (j, l) holds the pair (A(i, j), B(k, l)), so every check on the product splits into one check on A and one on B (our own).
+**Definition.** The product of a Latin square A of order m and a Latin square B of order n is a square of order mn. Its cell in row (i, k) and column (j, l) holds the pair (A(i, j), B(k, l)).
 
 **Problem.** If orders m and n each admit t pairwise orthogonal Latin squares, order mn does too.
 
-**How the definition helps.** Pair the i-th squares of the two collections (our own proof). Each pair of product symbols then fixes one cell in each factor, by the Latin rule within a square and by orthogonality between two squares. So it fixes exactly one product cell.
+**How the definition helps.** A product symbol is a pair, so every check on the product splits into one check on A and one on B (our own). Take the product of the i-th squares of the two collections, for each i (our own proof). A row and a symbol of a product fix the column in each factor by the Latin rule, and likewise for a column and a symbol. Two symbols from two different products fix one cell in each factor by orthogonality, so they fix exactly one product cell.
 
 **nLab:** [Latin square](https://ncatlab.org/nlab/show/Latin+square). It says: “a square array of numbers from 1 to n such that each row and each column contains every number from 1 to n.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Recording cell coordinates makes the bound on orthogonal squares a count
 
@@ -1712,15 +1712,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05B15 (Orthogonal arrays, Latin squares, Room squares). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** For mutually orthogonal Latin squares of order n, the orthogonal array has one row per cell, listing its row, its column and its symbol in each square. The Latin rule and orthogonality say any two columns show each ordered pair once, so two distinct array rows agree in at most one column.
+**Definition.** The orthogonal array of a set of mutually orthogonal Latin squares of order n has one row for each cell. The row lists the row of the cell, its column and its symbol in each square.
 
 **Problem.** A collection of mutually orthogonal Latin squares of order n has at most n − 1 squares when n ≥ 2.
 
-**How the definition helps.** Fix one array row: each column gives n − 1 other rows agreeing with it there, and these rows are all distinct (our own count). So c columns need c(n − 1) ≤ n² − 1, giving c ≤ n + 1. Two columns hold the coordinates, which leaves at most n − 1 squares.
+**How the definition helps.** The Latin rule and orthogonality say any two columns show each ordered pair once, so two distinct array rows agree in at most one column. Fix one array row: each column gives n − 1 other rows agreeing with it there, and these rows are all distinct (our own count). So c columns need c(n − 1) ≤ n² − 1, giving c ≤ n + 1. Two columns hold the coordinates, which leaves at most n − 1 squares.
 
 **Wikipedia:** [Mutually orthogonal Latin squares](https://en.wikipedia.org/wiki/Mutually_orthogonal_Latin_squares). It says: “every ordered pair of symbols appears in exactly one row of A”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Triples make every conjugate of a Latin square Latin
 
@@ -1728,15 +1728,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05B15 (Orthogonal arrays, Latin squares, Room squares). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A Latin square of order n is a set of n² triples (row, column, symbol) with entries from 1 to n, in which no two distinct triples agree in two positions. A conjugate applies one permutation of the three positions to every triple.
+**Definition.** A Latin square of order n is a set of n² triples (row, column, symbol) with entries from 1 to n. No two distinct triples agree in two positions. A conjugate applies one permutation of the three positions to every triple.
 
-**Problem.** Every permutation of the row, column and symbol roles produces another Latin square.
+**Problem.** Every conjugate of a Latin square is a Latin square.
 
 **How the definition helps.** The rule treats the three positions alike, so permuting them keeps it (our own proof). Each pair of positions then takes each of its n² value pairs exactly once. Reading the first two positions as a cell gives a table with each symbol once per row and column.
 
 **Wikipedia:** [Latin square](https://en.wikipedia.org/wiki/Latin_square). It says: “Altogether there are 6 possibilities including "do nothing", giving us 6 Latin squares called the conjugates (also parastrophes) of the original square.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Affine directions give cells and symbols for orthogonal Latin squares
 
@@ -1744,15 +1744,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05B25 (Combinatorial aspects of finite geometries), 05B15. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** In an affine plane of order n, a direction is a class of parallel lines, and there are n + 1 directions (our own). Two directions serve as row and column labels, so each point is a cell. Each other direction labels every point by its line in that direction.
+**Definition.** In an affine plane of order n, a direction is a class of parallel lines. Two chosen directions serve as row and column labels, so each point is a cell. Each other direction labels every point by its line in that direction.
 
 **Problem.** For n ≥ 2, affine planes of order n exist exactly when there are n−1 pairwise orthogonal Latin squares of order n.
 
-**How the definition helps.** Two lines from different directions meet in exactly one point, which gives the Latin rule and orthogonality for the n − 1 squares. Conversely, take the n² cells as points, and as lines the rows, columns and symbol classes of each square. Two cells agree in at most one label, and our own count of (n + 1)(n − 1) other cells through each cell shows every pair is joined.
+**How the definition helps.** There are n + 1 directions, and two lines from different directions meet in exactly one point (our own). So the n − 1 directions other than the two chosen give Latin squares that are pairwise orthogonal. Conversely, take the n² cells as points, and as lines the rows, columns and symbol classes of each square. Two cells agree in at most one label, and each cell shares a label with (n + 1)(n − 1) others, so every pair is joined (our own count).
 
 **Wikipedia:** [Affine plane (incidence geometry)](https://en.wikipedia.org/wiki/Affine_plane_%28incidence_geometry%29). It says: “construct a set of n − 1 mutually orthogonal latin squares.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Parallel classes become points in projective completion
 
@@ -1768,7 +1768,7 @@ $$x + y = z$”
 
 **Wikipedia:** [Affine plane (incidence geometry)](https://en.wikipedia.org/wiki/Affine_plane_%28incidence_geometry%29). It says: “each of whose points is that point at infinity where an equivalence class of parallel lines meets.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Subspace incidence constructs a projective plane over every finite field
 
@@ -1776,15 +1776,15 @@ $$x + y = z$”
 
 *True by definition. Confidence: medium.* MSC 05B25 (Combinatorial aspects of finite geometries), 05B05. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** Over the field of q elements, the points are the one-dimensional subspaces of a three-dimensional space, the lines are the two-dimensional subspaces, and incidence is inclusion. Two distinct points span a plane, and two distinct planes meet in a one-dimensional subspace.
+**Definition.** The projective plane over the field F of q elements has the one-dimensional subspaces of F³ as points and the two-dimensional subspaces as lines. A point lies on a line when the line contains it.
 
-**Problem.** For each prime power q, the subspace construction gives a plane with q + 1 points per line. Two points determine one line, two lines meet once, and some four points have no three on a line.
+**Problem.** For each prime power q, the projective plane over the field of q elements has q + 1 points on each line. Two points lie on exactly one line, two lines meet in exactly one point, and some four points have no three on a line.
 
-**How the definition helps.** Joining and meeting become span and intersection, so linear algebra in three dimensions gives both axioms (our own). A two-dimensional subspace has q² − 1 nonzero vectors, and dividing by the q − 1 scalars gives q + 1 points per line. The three coordinate axes and the span of (1, 1, 1) are four points with no three in one plane.
+**How the definition helps.** Joining and meeting become span and intersection, so linear algebra in three dimensions gives both axioms (our own). Two distinct points span a two-dimensional subspace, and two distinct two-dimensional subspaces of F³ meet in a one-dimensional subspace. A two-dimensional subspace has q² − 1 nonzero vectors, and dividing by the q − 1 scalars gives q + 1 points per line. The three coordinate axes and the span of (1, 1, 1) are four points with no three in one plane.
 
 **nLab:** [projective plane](https://ncatlab.org/nlab/show/projective+plane). It says: “As the set of lines through the origin in F³”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Every matroid has a dual, even when the graph is not planar
 
@@ -1792,11 +1792,11 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05C10. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A matroid on a finite set E is given by a nonempty family of bases with the exchange property: for bases B, C and e ∈ B ∖ C, some f ∈ C ∖ B makes (B ∖ {e}) ∪ {f} a basis. The dual matroid takes the complements E ∖ B as bases, and these again satisfy exchange (our own).
+**Definition.** A matroid on a finite set E is a nonempty family of subsets of E, called bases, with the exchange property. Exchange says that for bases B, C and e ∈ B ∖ C, some f ∈ C ∖ B makes (B ∖ {e}) ∪ {f} a basis. The dual matroid has the complements E ∖ B as its bases.
 
-**Problem.** Every finite matroid has a dual, including the cycle matroid of every finite graph. That cycle matroid has a graphic dual exactly when the graph is planar. In a plane embedding, the dual matroid is the cycle matroid of the dual graph.
+**Problem.** Every finite matroid has a dual matroid. The cycle matroid of a finite graph, whose bases are the maximal forests, has a dual that is a cycle matroid exactly when the graph is planar.
 
-**How the definition helps.** Complements of bases satisfy the exchange property, so every matroid has a dual (our own account). The cycle matroid of a graph has its maximal forests as bases. Whitney's planarity criterion says this dual is graphic exactly when the graph is planar, and then the plane dual graph represents it.
+**How the definition helps.** Complements of bases satisfy the exchange property, so every matroid has a dual (our own account). Whitney's planarity criterion says the dual of a cycle matroid is the cycle matroid of some graph exactly when the graph is planar. Then the dual graph of a plane drawing gives the dual matroid.
 
 **Wikipedia:** [Dual matroid](https://en.wikipedia.org/wiki/Dual_matroid), [Matroid](https://en.wikipedia.org/wiki/Matroid). It says: “The dual of a graphic matroid is itself graphic if and only if the underlying graph is planar; the matroid of the dual of a planar graph is the same as the dual of the matroid of the graph.”
 
@@ -1811,11 +1811,11 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO, cs.DS. Level 2: later undergraduate.
 
-**Definition.** A matroid on a finite set is a nonempty family of independent sets, closed under subsets, in which a smaller set can always grow from a larger one. That is, if \|A\| &lt; \|B\|, some x ∈ B ∖ A makes A ∪ {x} independent.
+**Definition.** A matroid on a finite set is a nonempty family of subsets, called independent sets, that is closed under subsets and has the augmentation property. Augmentation says that if A and B are independent and \|A\| &lt; \|B\|, some x ∈ B ∖ A makes A ∪ {x} independent. The greedy algorithm on a family of sets adds, at each step, the heaviest element that keeps the set in the family.
 
-**Problem.** Consider a nonempty family of subsets of a finite set, closed under taking subsets. Greedy finds a maximum-weight member for every assignment of nonnegative element weights exactly when the family defines a matroid.
+**Problem.** Take a nonempty family of subsets of a finite set, closed under subsets. The greedy algorithm finds a maximum-weight member for every choice of nonnegative weights exactly when the family is a matroid.
 
-**How the definition helps.** Augmentation makes greedy take as many elements as possible from every top-weight part of the order, which gives the best total weight (our own explanation). If augmentation fails, some nonnegative weights make greedy pick a worse set. The matroid greedy theorem proves both directions.
+**How the definition helps.** For every w, augmentation gives the greedy set at least as many elements of weight at least w as any independent set (our own explanation). So its total weight is largest (our own). If augmentation fails, some nonnegative weights make the greedy algorithm pick a worse set. The matroid greedy theorem proves both directions.
 
 **Wikipedia:** [Matroid](https://en.wikipedia.org/wiki/Matroid). It says: “no matter how the sets are weighted, the greedy algorithm finds a maximum-weight set in the family, then F must be the family of independent sets of a matroid.”
 
@@ -1849,11 +1849,11 @@ $$x + y = z$”
 
 *Rules out counterexamples. Confidence: medium.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A finite matroid is simple if it has no loops and no parallel pairs, so every singleton and every two-element set is independent. Then each element is its own flat of rank one, an atom of the lattice of flats, where a flat is a set whose rank grows when any outside element is added.
+**Definition.** A finite matroid is simple if every set of one or two elements is independent, so it has no loops and no parallel pairs. A flat is a set whose rank grows when any outside element is added. The flats, ordered by inclusion, form the lattice of flats.
 
-**Problem.** The flats of a simple matroid form a geometric lattice, a finite atomistic semimodular lattice. Every geometric lattice arises in this way from exactly one simple matroid, up to isomorphism.
+**Problem.** The flats of a simple matroid form a geometric lattice: a finite semimodular lattice in which every element is a join of atoms. Every geometric lattice arises in this way from exactly one simple matroid, up to isomorphism.
 
-**How the definition helps.** Simplicity makes the elements the atoms of the lattice, so the matroid can be read back from it, and the two constructions are inverse. A loop lies in every flat, and parallel elements lie in the same flats, so the lattice cannot see them (our own explanation). So a non-simple matroid cannot be recovered from its lattice.
+**How the definition helps.** In a simple matroid each single element is a flat of rank one, so the elements are the atoms of the lattice. So the matroid can be read back from the lattice, and the two constructions are inverse. A loop lies in every flat, and parallel elements lie in the same flats, so the lattice cannot see them (our own explanation). So a non-simple matroid cannot be recovered from its lattice.
 
 **Wikipedia:** [Geometric lattice](https://en.wikipedia.org/wiki/Geometric_lattice). It says: “These two constructions, of a simple matroid from a lattice and of a lattice from a matroid, are inverse to each other”
 
@@ -1867,7 +1867,7 @@ $$x + y = z$”
 
 *True by definition.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A matroid on a finite set is a nonempty family of independent sets, closed under subsets, in which a smaller set can always grow from a larger one. That is, if \|U\| &gt; \|V\|, some x ∈ U ∖ V makes V ∪ {x} independent, and a base is an independent set that is maximal under inclusion.
+**Definition.** A matroid on a finite set is a nonempty family of subsets, called independent sets, that is closed under subsets and satisfies the augmentation axiom. The axiom says that if U and V are independent and \|U\| &gt; \|V\|, some x ∈ U ∖ V makes V ∪ {x} independent. A base is an independent set that is maximal under inclusion.
 
 **Problem.** In a matroid, all bases have the same number of elements, and this number is the rank of the matroid.
 
@@ -1886,15 +1886,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C05 (Trees), 05C30. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** The Prüfer sequence of a tree on vertices labelled 1 to n, with n ≥ 2, records the neighbour of the smallest-labelled leaf and then deletes that leaf, until two vertices remain. Vertex i is recorded once for each edge it loses before its last, so it appears exactly dᵢ − 1 times.
+**Definition.** The Prüfer sequence of a tree on vertices labelled 1 to n, with n ≥ 2, is built by repeating one step. The step records the neighbour of the smallest-labelled leaf and then deletes that leaf. The steps stop when two vertices remain.
 
 **Problem.** Take n ≥ 2 labeled vertices with prescribed positive degrees d₁ through dₙ totaling 2n − 2. The number of trees with those degrees is (n − 2)! divided by the product of all (dᵢ − 1)!.
 
-**How the definition helps.** Prüfer sequences correspond one-to-one to labelled trees, so trees with degrees d₁ to dₙ match sequences of length n − 2 with i appearing dᵢ − 1 times. Arranging these labels gives the multinomial coefficient (n − 2)! / ∏(dᵢ − 1)! (our own count).
+**How the definition helps.** Vertex i is recorded once for each edge it loses before its last, so it appears exactly dᵢ − 1 times in the sequence. Prüfer sequences correspond one-to-one to labelled trees on n vertices. So trees with degrees d₁ to dₙ match sequences of length n − 2 in which each i appears dᵢ − 1 times. Arranging these labels gives the multinomial coefficient (n − 2)! / ∏(dᵢ − 1)! (our own count).
 
 **Wikipedia:** [Prüfer sequence](https://en.wikipedia.org/wiki/Pr%C3%BCfer_sequence). It says: “For each node set its degree to the number of times it appears in the sequence plus 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A dual bond corresponds to one simple cycle
 
@@ -1902,15 +1902,15 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C40. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A bond is a minimal cut: a nonempty set of edges whose deletion disconnects a connected graph, while no proper subset does. In the plane dual, with a vertex per face and an edge across each edge, the dual edges of a simple cycle are exactly those crossing the closed curve the cycle draws.
+**Definition.** A bond of a connected graph is a minimal cut: a nonempty set of edges whose deletion disconnects the graph, while no proper subset does. The plane dual of a plane graph has a vertex in each face and a dual edge across each edge.
 
 **Problem.** In a finite connected plane graph, the dual edges of any simple cycle form a bond of the dual, and every bond of the dual arises this way. A loop or a pair of parallel edges counts as a cycle.
 
-**How the definition helps.** By the Jordan curve theorem, a simple cycle splits the faces into an inside and an outside, each connected in the dual, and only its dual edges cross between them. Conversely, in our own argument, the original edges of a dual bond have even degree at every vertex, so they split into cycles. One cycle already separates the dual, so minimality leaves only that cycle.
+**How the definition helps.** By the Jordan curve theorem, a simple cycle splits the faces into an inside and an outside, and only its dual edges cross between them. Each side is connected in the dual, so these dual edges form a bond. Conversely, the original edges of a dual bond have even degree at every vertex, so they split into cycles (our own argument). One cycle already separates the dual, so minimality leaves only that cycle.
 
 **Wikipedia:** [Dual graph](https://en.wikipedia.org/wiki/Dual_graph). It says: “every simple cycle of G corresponds to a minimal cutset in the dual of G, and vice versa.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Euler's formula holds on every surface when each face is a disk
 
@@ -1918,9 +1918,9 @@ $$x + y = z$”
 
 *Rules out counterexamples.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 57K20. arXiv math.CO, math.GT. Level 2: later undergraduate.
 
-**Definition.** A cellular embedding draws a finite graph on a closed surface without crossings so that every face, each region of the complement, is an open disk. The vertices, edges and faces then form a cell decomposition of the surface.
+**Definition.** A cellular embedding draws a finite graph on a closed surface without crossings so that every face, each region of the complement, is an open disk.
 
-**Problem.** For a graph drawn on a closed surface S with every face a disk, the number of vertices minus edges plus faces equals χ(S).
+**Problem.** For a cellular embedding of a graph on a closed surface S, the number of vertices minus edges plus faces equals the Euler characteristic χ(S).
 
 **How the definition helps.** Disk faces make the drawing a cell decomposition of S, so the alternating count is χ(S) (our own explanation). Without the condition the count fails: one nonseparating loop on a torus leaves an annulus. That gives 1 − 1 + 1 = 1, although the torus has Euler characteristic zero.
 
@@ -1936,7 +1936,7 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C62. arXiv math.CO, math.GT. Level 2: later undergraduate.
 
-**Definition.** An embedding is cellular if every face is an open disk. A rotation system records, at each vertex, the cyclic order of the edge ends around it, counting the two ends of a loop separately, and following it traces the face boundaries.
+**Definition.** An embedding of a graph on a surface is cellular if every face is an open disk. A rotation system gives, at each vertex, a cyclic order of the edge ends at that vertex. The two ends of a loop count separately.
 
 **Problem.** Cellular embeddings of a connected multigraph on closed oriented surfaces, up to orientation-preserving homeomorphism, correspond one-to-one to rotation systems. So a topological question becomes a question about permutations.
 
@@ -1955,15 +1955,15 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C83. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A minor is what remains of a graph after deleting vertices or edges and contracting edges, where contracting merges the two ends and drops loops and duplicate edges. Contraction shrinks any path to one edge, so a subdivided K₅ or K₃,₃ in a graph gives K₅ or K₃,₃ as a minor.
+**Definition.** A minor of a graph is what remains after deleting vertices or edges and contracting edges. Contracting an edge merges its two ends and drops loops and duplicate edges.
 
 **Problem.** A finite simple graph is planar exactly when neither K₅ nor K₃,₃ is a minor. K₅ joins every pair of five vertices, and K₃,₃ joins each of three vertices to each of three others.
 
-**How the definition helps.** Kuratowski's theorem finds a subdivided K₅ or K₃,₃ in every nonplanar graph, and contraction turns it into K₅ or K₃,₃ itself. Conversely, both graphs are nonplanar, and taking minors preserves planarity (our own reduction).
+**How the definition helps.** Contraction shrinks any path to one edge, so a copy of K₅ or K₃,₃ with edges stretched into paths gives K₅ or K₃,₃ as a minor. Kuratowski's theorem finds such a stretched copy in every nonplanar graph. Conversely, both graphs are nonplanar, and taking minors preserves planarity (our own reduction).
 
 **nLab:** [planar graph](https://ncatlab.org/nlab/show/planar+graph). It says: “Wagner's theorem that this is the case iff K₅, K₃,₃ are not graph minors of G”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fáry's theorem holds for simple graphs, since parallel edges cannot be straight
 
@@ -1990,15 +1990,15 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C83. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A graph is outerplanar if it has a crossing-free drawing with every vertex on the outer face. Its cone adds one new vertex joined to every vertex, and in a drawing that vertex must sit in a face touching every old vertex.
+**Definition.** A graph is outerplanar if it has a crossing-free drawing with every vertex on the outer face. Its cone adds one new vertex joined to every old vertex.
 
 **Problem.** A finite simple graph is outerplanar exactly when its cone can be drawn without crossings.
 
-**How the definition helps.** In an outerplanar drawing, put the new vertex in the outer face and draw its edges there. Conversely, deleting the new vertex from a drawing of the cone merges its regions into one face touching every old vertex, which can be made the outer face (our own explanation).
+**How the definition helps.** In an outerplanar drawing, put the new vertex in the outer face and draw its edges there. Conversely, delete the new vertex from a crossing-free drawing of the cone. The regions around it merge into one face that touches every old vertex, and this face can be made the outer face (our own explanation).
 
 **Wikipedia:** [Outerplanar graph](https://en.wikipedia.org/wiki/Outerplanar_graph). It says: “the graph formed from G by adding a new vertex, with edges connecting it to all the other vertices, is a planar graph.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Subdivisions let two forbidden graphs characterize planarity
 
@@ -2032,7 +2032,7 @@ $$x + y = z$”
 
 **Wikipedia:** [Dual graph](https://en.wikipedia.org/wiki/Dual_graph). It says: “spanning trees are dual to the complements of spanning trees”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Landmark distances bound graph size
 
@@ -2040,11 +2040,11 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C12 (Distance in graphs). arXiv cs.DM. Level 2: later undergraduate.
 
-**Definition.** A set of β landmarks resolves a finite connected graph if every vertex has its own list of distances to the landmarks, in a fixed order. The metric dimension is the smallest such β, and the diameter D is the largest distance, so each vertex outside the set has a distinct list of β integers from 1 to D.
+**Definition.** A set of landmark vertices resolves a finite connected graph if no two vertices have the same list of distances to the landmarks. The metric dimension β is the size of a smallest resolving set. The diameter D is the largest distance between two vertices.
 
 **Problem.** Let β be the metric dimension and D the diameter of a finite connected graph. If β ≥ 1, the graph has at most Dᵝ + β vertices.
 
-**How the definition helps.** Distinct lists give a one-to-one map from the vertices outside the set into the Dᵝ lists of integers from 1 to D (our own explanation). Adding the β landmarks gives at most Dᵝ + β vertices.
+**How the definition helps.** Each vertex outside a smallest resolving set has its own list of β distances, each an integer from 1 to D. So these vertices map one-to-one into the Dᵝ such lists (our own explanation). Adding the β landmarks gives at most Dᵝ + β vertices.
 
 **Wikipedia:** [Metric dimension (graph theory)](https://en.wikipedia.org/wiki/Metric_dimension_%28graph_theory%29). It says: “each vertex that is not in the resolving set is uniquely determined by a distance vector”
 
@@ -2058,7 +2058,7 @@ $$x + y = z$”
 
 *Rules out counterexamples.* MSC 05C15 (Coloring of graphs and hypergraphs). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A graph is connected if a path joins every pair of vertices, so it is a single component, and simple if it has no loops or repeated edges. Its maximum degree Δ is the largest number of neighbours of a vertex.
+**Definition.** A graph is connected if a path joins every pair of vertices, so it is a single component. It is simple if it has no loops or repeated edges. Its maximum degree Δ is the largest number of neighbours of a vertex.
 
 **Problem.** Brooks' theorem says that a connected simple graph needs Δ + 1 colours only when it is an odd cycle or a complete graph.
 
@@ -2076,15 +2076,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C15 (Coloring of graphs and hypergraphs), 05C10. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** Colour faces with the four pairs of bits, added coordinatewise modulo two, so that faces across an edge get different colours. Label each edge by the sum of its two face colours, which is one of the three nonzero pairs.
+**Definition.** Take the four face colours to be the pairs of bits, added coordinatewise modulo two. The label of an edge is the sum of the colours of the two faces at that edge.
 
 **Problem.** Take a finite connected graph drawn without crossings, with three edges at each vertex and no edge whose removal disconnects it. Its faces admit a proper four-coloring exactly when its edges admit three colors with different colors at each vertex.
 
-**How the definition helps.** At each vertex the three faces have distinct colours, so the three edge labels are distinct and nonzero, giving three edge colours. Conversely, in our own proof, use the three nonzero pairs as edge labels; they sum to zero at each vertex, so labels crossed along any closed curve sum to zero. So adding labels along a path from a fixed face gives a well-defined face colour that changes across each edge.
+**How the definition helps.** At each vertex the three faces have distinct colours, so the three edge labels are distinct and nonzero, giving three edge colours. Conversely, use the three nonzero pairs as edge labels (our own proof). They sum to zero at each vertex, so the labels crossed along any closed curve sum to zero (our own). So adding labels along a path from a fixed face gives a well-defined face colour that changes across each edge.
 
 **Wikipedia:** [Graph coloring](https://en.wikipedia.org/wiki/Graph_coloring). It says: “every planar cubic bridgeless graph admits a Tait coloring.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### In the four colour theorem, touching at a corner is not adjacency
 
@@ -2111,17 +2111,17 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C15 (Coloring of graphs and hypergraphs), 05C70. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A regular completion of a bipartite graph with maximum degree Δ adds vertices and edges, parallel edges allowed, until both sides have equal size and every vertex has degree Δ. In a regular bipartite graph, a perfect matching takes one edge at every vertex and leaves a regular graph.
+**Definition.** A regular completion of a bipartite graph with maximum degree Δ adds vertices and edges until every vertex has degree Δ. Parallel edges are allowed. A perfect matching is a set of edges that takes exactly one edge at every vertex.
 
 **Problem.** If a finite bipartite graph has maximum degree Δ, its edges can be colored with Δ colors so that incident edges have different colors. Fewer colors cannot suffice.
 
-**How the definition helps.** Removing Δ perfect matchings from the completion one after another gives Δ colour classes, and Hall's theorem supplies each matching (our own construction). Discarding the added edges leaves a proper Δ-colouring of the original graph. A vertex of degree Δ needs all Δ colours.
+**How the definition helps.** Removing a perfect matching from a regular bipartite graph leaves a regular one, so Hall's theorem supplies Δ perfect matchings of the completion one after another (our own construction). These are Δ colour classes, and discarding the added edges leaves a proper Δ-colouring of the original graph. A vertex of degree Δ needs all Δ colours.
 
 **Wikipedia:** [Graph coloring](https://en.wikipedia.org/wiki/Graph_coloring). It says: “equivalent to the problem of partitioning the edge set into k matchings.”
 
 **Paper or page:** [Total coloring graphs with large minimum degree](https://arxiv.org/abs/2507.05548). It says: “Every bipartite multigraph G satisfies χ′(G) = Δ(G).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Vertex orders make the greedy colouring bound immediate
 
@@ -2129,7 +2129,7 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C15 (Coloring of graphs and hypergraphs). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** The colouring number κ of a graph is the least integer such that some vertex order gives each vertex fewer than κ earlier neighbours. It equals one plus the degeneracy, the largest minimum degree of a nonempty subgraph.
+**Definition.** The colouring number κ of a graph is the least integer such that some vertex order gives each vertex fewer than κ earlier neighbours.
 
 **Problem.** A finite nonempty simple graph has a proper colouring with at most its colouring number of colours.
 
@@ -2186,11 +2186,11 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C17 (Perfect graphs), 05C70. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A graph is perfect when, in it and in every induced subgraph, the fewest colours needed equals the size of the largest clique. In the complement of a bipartite graph, a clique is a set with no bipartite edge inside, and a colour class is one vertex or the two ends of a bipartite edge.
+**Definition.** A graph is perfect when, in it and in every induced subgraph, the fewest colours needed equals the size of the largest clique. A clique is a set of pairwise adjacent vertices.
 
 **Problem.** The complement of a bipartite graph is perfect. This is a restatement of Kőnig's theorem that in a bipartite graph the largest matching has the size of the smallest vertex cover.
 
-**How the definition helps.** So on n vertices the largest clique has n minus the smallest vertex cover, and the fewest colours is n minus the largest matching (our own count). Kőnig's theorem says the cover and matching sizes are equal. Every induced subgraph is again the complement of a bipartite graph, so the same holds there.
+**How the definition helps.** In the complement, cliques are the sets with no bipartite edge inside, and colour classes are single vertices or bipartite edges. So on n vertices the largest clique has n minus the smallest vertex cover, and the fewest colours is n minus the largest matching (our own count). Kőnig's theorem says the cover and matching sizes are equal. Every induced subgraph is again the complement of a bipartite graph, so the same holds there.
 
 **Wikipedia:** [Bipartite graph](https://en.wikipedia.org/wiki/Bipartite_graph), [Perfect graph](https://en.wikipedia.org/wiki/Perfect_graph). It says: “Perfection of bipartite graphs is easy to see (their chromatic number is two and their maximum clique size is also two) but perfection of the complements of bipartite graphs is less trivial, and is another restatement of Kőnig's theorem.”
 
@@ -2204,7 +2204,7 @@ $$x + y = z$”
 
 *Rules out counterexamples.* MSC 05C22 (Signed and weighted graphs), 05C38. arXiv cs.DM, cs.DS. Level 2: later undergraduate.
 
-**Definition.** An edge weighting of a simple undirected graph is conservative if every simple cycle has total weight at least zero, even though single edges may be negative.
+**Definition.** An edge weighting of a simple undirected graph is conservative if every simple cycle has total weight at least zero. Single edges may still be negative.
 
 **Problem.** Every closed walk that uses each negative edge at most once has nonnegative weight under a conservative weighting.
 
@@ -2222,7 +2222,7 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05C22 (Signed and weighted graphs). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A signed graph gives each edge a sign +1 or −1 and is balanced if every cycle has sign product +1. Switching picks a sign s(v) at each vertex and multiplies the sign of each edge uv by s(u)s(v), which leaves every cycle product unchanged.
+**Definition.** A signed graph gives each edge a sign +1 or −1 and is balanced if every cycle has sign product +1. Switching picks a sign s(v) at each vertex and multiplies the sign of each edge uv by s(u)s(v).
 
 **Problem.** Harary's balance theorem: a signed graph is balanced exactly when some switching makes every edge positive. Equivalently, the vertices split into two parts, with negative edges exactly between the parts.
 
@@ -2240,11 +2240,11 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C31 (Graph polynomials), 05C17. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A finite simple graph is chordal if its vertices have an order v₁, …, vₙ in which the later neighbours of each vertex form a clique, and Nᵢ counts those of vᵢ. The chromatic polynomial P(x) counts proper colourings with x available colours.
+**Definition.** A finite simple graph is chordal if its vertices have an order v₁, …, vₙ in which the later neighbours of each vertex form a clique. Let Nᵢ be the number of later neighbours of vᵢ. The chromatic polynomial P(x) counts the proper colourings with x available colours.
 
-**Problem.** For this vertex order, P(x) = (x − N₁)(x − N₂)⋯(x − Nₙ).
+**Problem.** For a chordal graph with such a vertex order, P(x) = (x − N₁)(x − N₂)⋯(x − Nₙ).
 
-**How the definition helps.** Colour in reverse order: the Nᵢ later neighbours of vᵢ are already coloured and form a clique, so they block exactly Nᵢ of the x colours (our own proof). Multiplying the choices gives the product for every x at least n, and hence as polynomials.
+**How the definition helps.** Colour in reverse order, so the Nᵢ later neighbours of vᵢ are already coloured when vᵢ is reached. They form a clique, so they block exactly Nᵢ of the x colours (our own proof). Multiplying the choices gives the product for every x at least n, and hence as polynomials.
 
 **Wikipedia:** [Chordal graph](https://en.wikipedia.org/wiki/Chordal_graph). It says: “The chromatic polynomial equals (x−N₁)(x−N₂)⋯(x−Nₙ).”
 
@@ -2260,13 +2260,13 @@ $$x + y = z$”
 
 **Definition.** For a finite graph, aₖ counts partitions of the vertices into k nonempty sets, none containing two adjacent vertices. These are the proper colourings with the colour names forgotten.
 
-**Problem.** For each nonnegative integer q, the number of proper colorings with q available colors is a polynomial in q. Its term for k classes is aₖ times the product of k descending factors starting at q.
+**Problem.** For every integer q ≥ 0, the number of proper colourings with q available colours is the sum over k of aₖ · q(q − 1)⋯(q − k + 1). So this number is a polynomial in q.
 
 **How the definition helps.** Each partition into k classes gets k distinct colour names in q(q − 1)⋯(q − k + 1) ways, and each colouring comes from exactly one partition (our own). Summing over k gives the polynomial, with the empty product equal to one when k = 0.
 
 **Wikipedia:** [Chromatic polynomial](https://en.wikipedia.org/wiki/Chromatic_polynomial). It says: “counts the number of partitions of the vertex set into k (non-empty) independent sets.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tutte subset sums count forests and spanning edge sets
 
@@ -2274,11 +2274,11 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C31 (Graph polynomials), 05C05. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** For a finite graph G = (V, E), the Tutte polynomial sums (x − 1)ᵃ(y − 1)ᵇ over all edge sets A ⊆ E, where k counts components, isolated vertices included. Here a = k(A) − k(E) is zero exactly when A connects each component of G. And b = \|A\| − \|V\| + k(A) is zero exactly when A has no cycle.
+**Definition.** For a finite graph G = (V, E), the Tutte polynomial T(x, y) sums (x − 1)ᵃ(y − 1)ᵇ over all edge sets A ⊆ E. Here a = k(A) − k(E) and b = \|A\| − \|V\| + k(A). The number k(A) counts the components of the graph (V, A), isolated vertices included.
 
 **Problem.** T(1,1) counts spanning forests, the edge sets with no cycle that connect each component of G. T(2,1) counts all edge sets with no cycle, and T(1,2) counts edge sets with the same components as G.
 
-**How the definition helps.** Setting a variable to 1 keeps only the terms whose exponent is zero, and setting it to 2 gives every term weight 1 in that variable (our own). So T(1,1) counts edge sets with a = b = 0, T(2,1) those with b = 0, and T(1,2) those with a = 0 (our own).
+**How the definition helps.** The exponent a is zero exactly when A connects each component of G, and b is zero exactly when A has no cycle. Setting a variable to 1 keeps only the terms whose exponent is zero (our own). Setting it to 2 gives every term weight 1 in that variable (our own). So T(1,1) counts edge sets with a = b = 0, T(2,1) those with b = 0, and T(1,2) those with a = 0 (our own).
 
 **Wikipedia:** [Tutte polynomial](https://en.wikipedia.org/wiki/Tutte_polynomial). It says: “T<sub>G</sub>(1,1) counts the number of spanning forests (edge subsets without cycles and the same number of connected components as G).”
 
@@ -2292,11 +2292,11 @@ $$x + y = z$”
 
 *True by definition. Confidence: medium.* MSC 05C31 (Graph polynomials). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** The Tutte polynomial of a finite graph sums (x − 1)ᵃ(y − 1)ᵇ over edge sets A ⊆ E, with a = r(E) − r(A) and b = \|A\| − r(A). The rank r(A), all vertices minus the components of the spanning subgraph on A, adds over disjoint pieces, as does \|A\|.
+**Definition.** The Tutte polynomial of a finite graph with edge set E sums (x − 1)ᵃ(y − 1)ᵇ over edge sets A ⊆ E. Here a = r(E) − r(A) and b = \|A\| − r(A). The rank r(A) is the number of vertices minus the number of components of the graph with all vertices and edge set A.
 
 **Problem.** The Tutte polynomial of a disjoint union of graphs is the product of their Tutte polynomials.
 
-**How the definition helps.** An edge set of a disjoint union is one edge set from each graph, and both exponents add, so each term is a product of two terms (our own proof). Summing over both choices multiplies the two polynomials.
+**How the definition helps.** The rank r(A) and the size \|A\| both add over disjoint pieces, so both exponents add. An edge set of a disjoint union is one edge set from each graph, so each term is a product of two terms (our own proof). Summing over both choices multiplies the two polynomials.
 
 **Wikipedia:** [Tutte polynomial](https://en.wikipedia.org/wiki/Tutte_polynomial). It says: “The Tutte polynomial factors into connected components. If G is the union of disjoint graphs H and H′ then T<sub>G</sub> = T<sub>H</sub> · T<sub>H′</sub>”
 
@@ -2310,11 +2310,11 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C35 (Extremal problems in graph theory). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** Give the vertices of a graph nonnegative weights summing to one, and add the product of the endpoint weights over all edges. Uniform weights give the edge count divided by n², and moving weight between nonadjacent vertices puts some best weighting on a clique, a set of pairwise joined vertices (our own).
+**Definition.** A weighting of a graph gives its vertices nonnegative weights that sum to one. The edge sum of a weighting adds the product of the two endpoint weights over all edges.
 
-**Problem.** A simple graph on n vertices without a clique of size r + 1 has at most (1 − 1/r)n²/2 edges for r ≥ 2.
+**Problem.** A simple graph on n vertices with no clique of r + 1 pairwise joined vertices has at most (1 − 1/r)n²/2 edges, for r ≥ 2.
 
-**How the definition helps.** Moving the weight of one of two nonadjacent vertices onto the one with more neighbour weight never lowers the sum, so a best weighting lives on a clique of at most r vertices (our own proof). There the sum is (1 − ∑ wᵢ²)/2 ≤ (1 − 1/r)/2. Uniform weights then give at most (1 − 1/r)n²/2 edges.
+**How the definition helps.** For two nonadjacent vertices, moving all weight from one onto the one with more neighbour weight never lowers the edge sum (our own proof). So some best weighting lives on a clique, which has at most r vertices, and there the edge sum is (1 − ∑ wᵢ²)/2 ≤ (1 − 1/r)/2 (our own). Uniform weights give an edge sum equal to the edge count divided by n², so the graph has at most (1 − 1/r)n²/2 edges (our own).
 
 **Paper or page:** [An edge-spectral Erdős-Stone-Simonovits theorem and its stability](https://arxiv.org/abs/2508.15271v1). It says: “\\sum <sub>ij \\in E(G)</sub> x<sub>ix</sub><sub>j</sub> \\le \\frac{1}{2}\\left( 1- \\frac{1}{r} \\right).”
 
@@ -2328,11 +2328,11 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C38 (Paths and cycles), 05C50. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** Write each edge set of a finite simple graph as a vector over the two-element field, and let the boundary map send it to its set of odd-degree vertices. The cycle space is the kernel, the edge sets with even degree at every vertex.
+**Definition.** Regard the edge sets of a finite simple graph as vectors over the two-element field, with symmetric difference as addition. The boundary map sends an edge set to its set of odd-degree vertices. The cycle space is the kernel of the boundary map, the edge sets with even degree at every vertex.
 
 **Problem.** A graph with m edges, n vertices and c connected components has a cycle space of dimension m − n + c.
 
-**How the definition helps.** By rank–nullity, the dimension is m minus the rank of the boundary map (our own proof). The boundaries are exactly the vertex sets with an even number of vertices in each component, since degree sums force this and paths joining paired vertices give every such set. These are c independent conditions, so the rank is n − c.
+**How the definition helps.** By rank–nullity, the dimension is m minus the rank of the boundary map (our own proof). Every boundary has an even number of vertices in each component, because the degrees in a component sum to an even number. Paths joining paired vertices give every such vertex set as a boundary. These are c independent conditions, so the rank is n − c.
 
 **Wikipedia:** [Cycle space](https://en.wikipedia.org/wiki/Cycle_space). It says: “consists of the elements of the edge space that map to the zero element of the vertex space; these are exactly the Eulerian subgraphs.”
 
@@ -2346,9 +2346,9 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C38 (Paths and cycles), 60K35. arXiv math.PR. Level 2: later undergraduate.
 
-**Definition.** An even subgraph of a finite graph has even degree at every vertex. With symmetric difference as addition, the even subgraphs form a vector space over the two-element field, and summing a chosen subset of the listed cycles is a linear map onto it (our own).
+**Definition.** An even subgraph of a finite graph is an edge set with even degree at every vertex. With symmetric difference as addition, the even subgraphs form a vector space over the two-element field, called the cycle space (our own).
 
-**Problem.** Choose any finite list of cycles that spans this space. Independently keep each listed cycle with probability one half. Their sum is uniform over all even subgraphs.
+**Problem.** Take any finite list of cycles that spans the cycle space, and keep each listed cycle independently with probability one half. The sum of the kept cycles is uniformly distributed over all even subgraphs.
 
 **How the definition helps.** The map from coin flips to sums of cycles is linear and onto, because the cycles span (our own). Every even subgraph has the same number of preimages, a translate of the kernel (our own). So fair independent flips give the uniform distribution (our own).
 
@@ -2364,15 +2364,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C40 (Connectivity), 05C38. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** In a finite simple undirected graph, call two edges related if they are equal or lie on a common simple cycle. A block is one class of this equivalence relation, so the blocks split the edges.
+**Definition.** In a finite simple undirected graph, two edges are related if they are equal or lie on a common simple cycle. A block is the set of all edges related to one given edge.
 
 **Problem.** Every edge lies in exactly one block. Distinct blocks can still share a vertex.
 
-**How the definition helps.** Classes of an equivalence relation partition the edges, so only transitivity needs proof. Two cycles sharing an edge have a 2-connected union, in which any two edges lie on a common cycle. In our own example, two cycles meeting at one vertex give distinct blocks sharing that vertex.
+**How the definition helps.** The relation is reflexive and symmetric, so the blocks partition the edges once the relation is transitive. Two cycles sharing an edge have a 2-connected union, in which any two edges lie on a common cycle. In our own example, two cycles meeting at one vertex give distinct blocks sharing that vertex.
 
 **Wikipedia:** [Biconnected component](https://en.wikipedia.org/wiki/Biconnected_component). It says: “Less obviously, this is a transitive relation: if there exists a simple cycle containing edges e and f, and another simple cycle containing edges f and g, then one can combine these two cycles”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Blocks and cut vertices give a tree of attachments
 
@@ -2380,15 +2380,15 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C40 (Connectivity). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** The block-cut graph has a vertex for each block, a maximal 2-connected subgraph, a bridge or an isolated vertex, and one for each cut vertex, a vertex whose removal disconnects the graph. Each block is joined to the cut vertices it contains.
+**Definition.** A cut vertex is a vertex whose removal disconnects the graph. A block is a maximal connected subgraph that has no cut vertex of its own. The block-cut graph has a vertex for each block and for each cut vertex, and joins each block to the cut vertices in it.
 
-**Problem.** For a finite connected graph, the resulting block-cut graph is a tree.
+**Problem.** The block-cut graph of a finite connected graph is a tree.
 
 **How the definition helps.** Paths in the graph give paths between blocks, so the block-cut graph is connected (our own argument). A cycle in it would give a ring of blocks whose union stays connected after deleting any one vertex. Then these blocks would lie in one block, which contradicts maximality.
 
 **Wikipedia:** [Biconnected component](https://en.wikipedia.org/wiki/Biconnected_component). It says: “There is an edge in the block-cut tree for each pair of a block and an articulation point that belongs to that block.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Leaving K₀ out of connected graphs makes the exponential formula work
 
@@ -2396,11 +2396,11 @@ $$x + y = z$”
 
 *Rules out counterexamples.* MSC 05C40 (Connectivity), 05C30, 05A15. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A connected graph has at least one vertex, and any two vertices are joined by a path, so the empty graph K₀ is not connected. Then every graph splits in exactly one way into a set of nonempty connected components.
+**Definition.** A graph is connected if it has at least one vertex and any two vertices are joined by a path. So the empty graph K₀, with no vertices, is not connected.
 
-**Problem.** Let G(x) be the exponential generating function of all labelled graphs and C(x) that of connected ones. Then G(x) = exp(C(x)). The same holds for any structure built as a set of connected pieces.
+**Problem.** Let G(x) be the sum of gₙxⁿ/n!, where gₙ counts the labelled graphs on n vertices, and let C(x) be the same series for connected graphs. Then G(x) = exp(C(x)).
 
-**How the definition helps.** Each labelled graph is exactly one set of connected graphs, which is what exp(C(x)) counts, and C(x) has no constant term, so exp(C(x)) is defined. If K₀ were connected, any number of empty components could be added, and the splitting would not be unique (our own remark). The empty graph appears once, as the set of zero components.
+**How the definition helps.** Every graph splits in exactly one way into a set of nonempty connected components, and exp(C(x)) counts such sets. Because K₀ is not connected, C(x) has no constant term, so exp(C(x)) is defined. If K₀ were connected, any number of empty components could be added, and the splitting would not be unique (our own remark). The empty graph appears once, as the set of zero components.
 
 **Wikipedia:** [Exponential formula](https://en.wikipedia.org/wiki/Exponential_formula), [Null graph](https://en.wikipedia.org/wiki/Null_graph). It says: “or the definition of connected graphs has to be modified not to include K₀”
 
@@ -2416,13 +2416,13 @@ $$x + y = z$”
 
 **Definition.** An open ear decomposition builds a graph from a cycle by adding paths, called ears, until every edge is used. Each ear hangs from two distinct vertices already present and has only new vertices inside.
 
-**Problem.** A finite simple graph with at least three vertices stays connected after any single vertex deletion exactly when it has an open ear decomposition.
+**Problem.** A finite simple graph with at least three vertices is 2-connected exactly when it has an open ear decomposition. Here 2-connected means connected, and still connected after deleting any one vertex.
 
-**How the definition helps.** An ear hung from two distinct vertices stays connected to the rest after any one vertex is deleted, so each step keeps the graph 2-connected. For our own converse, start from a cycle; any part not yet covered attaches at two different vertices, or its one attachment would be a cut vertex. A path through that part is the next ear, and a leftover edge is itself an ear.
+**How the definition helps.** An ear hung from two distinct vertices stays connected to the rest after any one vertex is deleted, so each step keeps the graph 2-connected. For the converse, start from a cycle in the graph (our own). Any part not yet covered attaches at two different vertices, because a single attachment would be a cut vertex (our own). A path through that part is the next ear, and a leftover edge is itself an ear.
 
 **Wikipedia:** [Ear decomposition](https://en.wikipedia.org/wiki/Ear_decomposition). It says: “is 2-vertex-connected if and only if it has an open ear decomposition.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Requiring more than three vertices keeps the triangle out of Steinitz's theorem
 
@@ -2430,7 +2430,7 @@ $$x + y = z$”
 
 *Rules out counterexamples.* MSC 05C40 (Connectivity), 05C10, 52B10. arXiv math.CO, math.MG. Level 2: later undergraduate.
 
-**Definition.** A graph is 3-connected if it has more than three vertices and stays connected after any two vertices are removed. The four-vertex floor keeps out the triangle, which passes the deletion test but is the graph of no solid (our own).
+**Definition.** A graph is 3-connected if it has more than three vertices and stays connected after any two vertices are removed.
 
 **Problem.** A finite simple graph is the graph of a three-dimensional convex polytope exactly when it is planar and 3-connected.
 
@@ -2449,7 +2449,7 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C40 (Connectivity), 05C21. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** Split each vertex other than s and t into an entrance and an exit, joined by an arc of capacity one, so at most one unit of flow can pass through it. Each edge from u to v becomes an arc of capacity n, the number of vertices, from u's exit to v's entrance (s and t serve as both).
+**Definition.** The split network of a directed graph with n vertices splits each vertex other than s and t into an entrance and an exit. A gate, an arc of capacity one, runs from the entrance to the exit. Each edge from u to v becomes an arc of capacity n from the exit of u to the entrance of v (s and t serve as both).
 
 **Problem.** Take distinct vertices s and t in a finite directed graph with no edge from s to t. The minimum number of internal vertices blocking all directed s-to-t paths equals the maximum number of such paths sharing only their ends.
 
@@ -2457,7 +2457,7 @@ $$x + y = z$”
 
 **Wikipedia:** [Menger's theorem](https://en.wikipedia.org/wiki/Menger%27s_theorem). It says: “equal to the maximum number of pairwise internally disjoint paths from x to y.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The two Menger theorems put vertex connectivity below edge connectivity
 
@@ -2473,7 +2473,7 @@ $$x + y = z$”
 
 **Wikipedia:** [Connectivity (graph theory)](https://en.wikipedia.org/wiki/Connectivity_%28graph_theory%29). It says: “The edge-connectivity for a graph with at least 2 vertices is less than or equal to the minimum degree of the graph”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Two internally disjoint paths put a pair on a cycle
 
@@ -2489,7 +2489,7 @@ $$x + y = z$”
 
 **Wikipedia:** [Connectivity (graph theory)](https://en.wikipedia.org/wiki/Connectivity_%28graph_theory%29). It says: “for every set of k vertices in the graph there is a cycle that passes through all the vertices in the set.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unit capacities turn edge Menger into max-flow min-cut
 
@@ -2497,15 +2497,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C40 (Connectivity), 05C21. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** Replace each edge of the undirected graph by two opposite arcs of capacity one, and cancel any flow that runs both ways along an edge. Then each edge carries at most one unit, so an integral flow is a set of edge-disjoint paths and a cut counts edges.
+**Definition.** The unit-capacity network of an undirected graph replaces each edge by two opposite arcs, each of capacity one.
 
 **Problem.** Between any two distinct vertices in a finite undirected graph, the largest number of edge-disjoint paths equals the fewest edge deletions that separate them.
 
-**How the definition helps.** The integral max-flow min-cut theorem equates the largest flow with the smallest cut. With unit capacities, the flow value counts edge-disjoint paths and the cut value counts edges (our own explanation). Cancelling two-way flow and splitting the flow into paths gives undirected paths.
+**How the definition helps.** With unit capacities, an integral flow is a set of edge-disjoint paths and the capacity of a cut counts its edges (our own explanation). The integral max-flow min-cut theorem equates the largest flow with the smallest cut. Cancelling flow that runs both ways along an edge leaves at most one unit on each edge, so the paths are edge-disjoint in the undirected graph.
 
 **Wikipedia:** [Max-flow min-cut theorem](https://en.wikipedia.org/wiki/Max-flow_min-cut_theorem). It says: “the maximum number of edge-disjoint s-t paths in an undirected graph is equal to the minimum number of edges in an s-t cut-set.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Hamiltonian closure makes the degree criteria immediate
 
@@ -2513,9 +2513,9 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C45 (Eulerian and Hamiltonian graphs). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** The Hamiltonian closure of a simple graph on n vertices comes from repeatedly joining two nonadjacent vertices whose current degrees sum to at least n, until no such pair remains.
+**Definition.** The Hamiltonian closure of a simple graph on n vertices is built by repeatedly joining two nonadjacent vertices whose current degrees sum to at least n. The joining stops when no such pair remains.
 
-**Problem.** A finite simple graph on n ≥ 3 vertices has a cycle through every vertex if every nonadjacent pair has degree sum at least n. In particular, minimum degree at least n⁄2 suffices.
+**Problem.** A finite simple graph on n ≥ 3 vertices has a Hamiltonian cycle, a cycle through every vertex, if every nonadjacent pair has degree sum at least n. In particular, minimum degree at least n⁄2 suffices.
 
 **How the definition helps.** If every nonadjacent pair already has degree sum at least n, the closure is the complete graph, which has a Hamiltonian cycle for n ≥ 3 (our own deduction). The Bondy–Chvátal theorem says a graph is Hamiltonian exactly when its closure is. Minimum degree at least n⁄2 makes every degree sum at least n.
 
@@ -2533,15 +2533,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** The Laplacian of a finite simple undirected graph is L = BBᵀ, where B is the incidence matrix of any orientation: one column per edge, with +1 at one end and −1 at the other. So xᵀLx is the squared length of Bᵀx, whose entries are the differences of x across the edges.
+**Definition.** The Laplacian of a finite simple undirected graph is L = BBᵀ, where B is the incidence matrix of any orientation. The matrix B has one row per vertex and one column per edge, with +1 at one end of the edge and −1 at the other.
 
 **Problem.** The real symmetric matrix L is positive semidefinite, meaning xᵀLx ≥ 0 for every real vector x. This quadratic form is the sum of (xᵤ − xᵥ)² over the edges uv.
 
-**How the definition helps.** A squared length is never negative, so L is positive semidefinite (our own). Each entry of Bᵀx is xᵤ − xᵥ for one edge uv, which gives the sum of squares (our own). Multiplying out BBᵀ recovers the usual degree-minus-adjacency matrix (our own).
+**How the definition helps.** The number xᵀLx = xᵀBBᵀx is the squared length of Bᵀx, which is never negative, so L is positive semidefinite (our own). Each entry of Bᵀx is xᵤ − xᵥ for one edge uv, which gives the sum of squares (our own). Multiplying out BBᵀ recovers the usual degree-minus-adjacency matrix (our own).
 
 **Wikipedia:** [Laplacian matrix](https://en.wikipedia.org/wiki/Laplacian_matrix). It says: “Even though the edges in this definition are technically directed, their directions can be arbitrary, still resulting in the same symmetric Laplacian \|v\| × \|v\| matrix L defined as L = BBᵀ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### An incidence factor makes the Laplacian kernel count components
 
@@ -2549,15 +2549,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C40. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** The Laplacian of a finite simple undirected graph is L = BBᵀ, where B is the incidence matrix of any orientation: one column per edge, with +1 at one end and −1 at the other. So xᵀLx is the sum of (xᵤ − xᵥ)² over the edges uv.
+**Definition.** The Laplacian of a finite simple undirected graph is L = BBᵀ, where B is the incidence matrix of any orientation. The matrix B has one row per vertex and one column per edge, with +1 at one end of the edge and −1 at the other.
 
 **Problem.** The real kernel of the Laplacian has dimension equal to the number of connected components.
 
-**How the definition helps.** If Lx = 0 then xᵀLx = 0, so every edge difference vanishes and x is constant on each connected component (our own proof). Conversely, every such vector is in the kernel, with one free value per component.
+**How the definition helps.** Since L = BBᵀ, the number xᵀLx is the squared length of Bᵀx, which is the sum of (xᵤ − xᵥ)² over the edges uv. If Lx = 0 then xᵀLx = 0, so every edge difference vanishes and x is constant on each connected component (our own proof). Conversely, every such vector is in the kernel, with one free value per component.
 
 **Wikipedia:** [Laplacian matrix](https://en.wikipedia.org/wiki/Laplacian_matrix). It says: “The number of connected components in the graph is the dimension of the nullspace of the Laplacian and the algebraic multiplicity of the 0 eigenvalue.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### An incidence matrix turns Kirchhoff’s determinant into a tree count
 
@@ -2565,15 +2565,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C05. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** The reduced incidence matrix B has one column per edge, with −1 at its tail and +1 at its head, and leaves out the row of one chosen vertex. Any n − 1 of its columns have determinant ±1 if those edges form a spanning tree, and 0 otherwise (our own).
+**Definition.** Orient each edge of a graph. The reduced incidence matrix B has one column per edge, with −1 in the row of its tail and +1 in the row of its head. It has one row per vertex, except one chosen vertex whose row is left out.
 
-**Problem.** For a finite simple graph with n ≥ 2 vertices, det(BBᵀ) counts the trees that contain every vertex and use only graph edges.
+**Problem.** For a finite simple graph with n ≥ 2 vertices, det(BBᵀ) is the number of spanning trees, the trees that contain every vertex and use only graph edges.
 
-**How the definition helps.** Cauchy–Binet writes det(BBᵀ) as the sum of the squared determinants of all choices of n − 1 columns, so each spanning tree adds 1 and every other choice adds 0 (our own proof). A choice with a cycle has dependent columns. A spanning tree gives ±1 by expanding along a leaf that is not the deleted vertex.
+**How the definition helps.** Any n − 1 columns of B have determinant ±1 if their edges form a spanning tree, and 0 otherwise (our own). Cauchy–Binet writes det(BBᵀ) as the sum of the squared determinants over all choices of n − 1 columns, so it counts spanning trees (our own proof). A choice with a cycle has dependent columns. A spanning tree gives ±1 by expanding along a leaf that is not the deleted vertex.
 
 **Wikipedia:** [Kirchhoff's theorem](https://en.wikipedia.org/wiki/Kirchhoff%27s_theorem). It says: “the Laplacian L can be factored into the product of the incidence matrix and its transpose”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Excluding trivial cases makes strongly regular graphs those with three eigenvalues
 
@@ -2585,7 +2585,7 @@ $$x + y = z$”
 
 **Problem.** A connected regular graph that is not complete is strongly regular exactly when its adjacency matrix has exactly three distinct eigenvalues.
 
-**How the definition helps.** The two counts say A² = kI + λA + μ(J − I − A), where J is the all-ones matrix, so A has at most two eigenvalues on vectors orthogonal to the constants (our own). Connectedness and noncompleteness give exactly two there besides k, and conversely two such eigenvalues a, b make (A − aI)(A − bI) a multiple of J. Without these exclusions, two disjoint triangles meet the counts with μ = 0 but have only two eigenvalues (our own example).
+**How the definition helps.** The two counts say A² = kI + λA + μ(J − I − A), where k is the degree and J is the all-ones matrix (our own). So A has at most two eigenvalues on vectors orthogonal to the constants (our own). Connectedness and noncompleteness give exactly two there besides k, and conversely two such eigenvalues a, b make (A − aI)(A − bI) a multiple of J. Without these exclusions, two disjoint triangles meet the counts with μ = 0 but have only two eigenvalues (our own example).
 
 **Wikipedia:** [Strongly regular graph](https://en.wikipedia.org/wiki/Strongly_regular_graph). It says: “By convention, graphs which satisfy the definition trivially are excluded from detailed studies and lists of strongly regular graphs.”
 
@@ -2599,7 +2599,7 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C38. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** Over the two-element field, the boundary matrix B sends each edge to the sum of its two endpoints, and its transpose sends a vertex set to the edges with exactly one end in it (our own). The cycle space is the kernel of B, and the cut space is the image of Bᵀ.
+**Definition.** Over the two-element field, the boundary matrix B sends each edge to the sum of its two endpoints. Its transpose Bᵀ sends a vertex set to the set of edges with exactly one end in it (our own). The cycle space is the kernel of B, and the cut space is the image of Bᵀ.
 
 **Problem.** The cut and cycle spaces are orthogonal complements. An edge set lies in either space exactly when it meets every set in the other space in an even number of edges.
 
@@ -2607,7 +2607,7 @@ $$x + y = z$”
 
 **Wikipedia:** [Cycle space](https://en.wikipedia.org/wiki/Cycle_space). It says: “the cycle space and the cut space of the graph (the family of edge sets that span the cuts of the graph) are the orthogonal complements of each other within the edge space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Colourings as maps to complete graphs make the Gallai–Roy theorem a composition
 
@@ -2615,11 +2615,11 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C60 (Isomorphism problems in graph theory (reconstruction conjecture, etc.) and homomorphisms (subgraph embedding, etc.)), 05C15, 05C20. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A k-colouring of a graph is a homomorphism to Kₖ, the complete graph on k vertices: a vertex map that sends every edge to an edge, so adjacent vertices get different colours.
+**Definition.** A homomorphism of graphs is a vertex map that sends every edge to an edge. A k-colouring of a graph is a homomorphism to Kₖ, the complete graph on k vertices, so adjacent vertices get different colours.
 
 **Problem.** A graph is k-colourable exactly when some orientation of it has no directed path with k + 1 vertices. This is the Gallai–Hasse–Roy–Vitaver theorem.
 
-**How the definition helps.** Orient each edge from the smaller colour to the larger, so every directed path climbs through distinct colours and has at most k vertices (our own argument). Conversely, the Gallai–Hasse–Roy–Vitaver theorem says every orientation has a directed path with at least as many vertices as the chromatic number, so a bound of k forces a map to Kₖ.
+**How the definition helps.** Orient each edge from the smaller colour to the larger, so every directed path climbs through distinct colours and has at most k vertices (our own argument). Conversely, keep a maximal set of arcs with no directed cycle (our own). Colour each vertex by the largest number of vertices on a directed path of kept arcs that ends there (our own). The colours run from 1 to k, and maximality makes the two ends of every arc differ, so this is a map to Kₖ (our own).
 
 **Wikipedia:** [Graph homomorphism](https://en.wikipedia.org/wiki/Graph_homomorphism). It says: “The k-colorings of G correspond exactly to homomorphisms from G to the complete graph Kₖ.”
 
@@ -2633,11 +2633,11 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C63 (Infinite graphs), 03C15, 05C80. arXiv math.CO, math.LO. Level 2: later undergraduate.
 
-**Definition.** A countable graph has the extension property if, for any two disjoint finite vertex sets U and V, some other vertex is joined to all of U and to none of V. The Rado graph is the countable graph with this property.
+**Definition.** Let U and V be disjoint finite sets of vertices of a graph. The extension property says that, for every such U and V, some other vertex is joined to all of U and to none of V. A Rado graph is a countably infinite graph with the extension property.
 
-**Problem.** Join every pair in a countably infinite vertex set independently with the same probability p, where 0 &lt; p &lt; 1. With probability one the graph is isomorphic to the Rado graph.
+**Problem.** Join every pair in a countably infinite vertex set independently with the same probability p, where 0 &lt; p &lt; 1. With probability one the result is a Rado graph, and any two Rado graphs are isomorphic.
 
-**How the definition helps.** The random graph has the extension property almost surely, since each of the countably many requests is met by infinitely many independent outside vertices with the same positive probability (our own). A back-and-forth argument, using the property alternately in each graph, shows any two countable graphs with it are isomorphic.
+**How the definition helps.** Each pair U, V is one of countably many requests, and each outside vertex meets a request independently with the same positive probability (our own). So with probability one every request is met, and the random graph has the extension property (our own). A back-and-forth argument, using the property alternately in each graph, shows any two Rado graphs are isomorphic.
 
 **Wikipedia:** [Rado graph](https://en.wikipedia.org/wiki/Rado_graph). It says: “The Rado graph is uniquely defined, among countable graphs, by an extension property that guarantees the correctness of this algorithm”
 
@@ -2656,7 +2656,7 @@ $$x + y = z$”
 
 **Problem.** Every finite bridgeless cubic graph has a perfect matching, which matches every vertex exactly once.
 
-**How the definition helps.** Delete a vertex set S and take an odd component C of what remains: 3\|C\| is odd, so an odd number of edges join C to S, and bridgelessness makes it at least three (our own count). S sends out at most 3\|S\| edges, so there are at most \|S\| odd components. Tutte's matching theorem then gives a perfect matching.
+**How the definition helps.** Delete a vertex set S and take a component C of what remains with an odd number of vertices. The degree sum 3\|C\| is odd, so an odd number of edges join C to S, and bridgelessness makes it at least three (our own count). S sends out at most 3\|S\| edges, so there are at most \|S\| odd components. Tutte's matching theorem then gives a perfect matching.
 
 **Wikipedia:** [Petersen's theorem](https://en.wikipedia.org/wiki/Petersen%27s_theorem). It says: “Every cubic, bridgeless graph contains a perfect matching.”
 
@@ -2670,11 +2670,11 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C70 (Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)), 05C21. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** The left deficiency d of a bipartite graph is the largest shortfall \|S\| − \|N(S)\| over all sets S of left vertices, where N(S) is the set of their neighbours. The empty set gives 0, so d ≥ 0.
+**Definition.** The left deficiency d of a bipartite graph is the largest shortfall \|S\| − \|N(S)\| over all sets S of left vertices. Here N(S) is the set of neighbours of S. The empty set gives 0, so d ≥ 0.
 
 **Problem.** In a finite bipartite graph with m left vertices, the largest matching, a set of edges with no shared endpoints, has m − d edges. It covers every left vertex exactly when d = 0.
 
-**How the definition helps.** A set S with shortfall d leaves at least d of its vertices unmatched, so no matching has more than m − d edges. In our own flow proof, give source and sink arcs capacity one and middle edges capacity m + 1, so the cheapest cut with left set S on the source side costs m − \|S\| + \|N(S)\|. Integral max-flow min-cut gives a matching of size m − d.
+**How the definition helps.** A set S with shortfall d leaves at least d of its vertices unmatched, so no matching has more than m − d edges. For the converse, give source and sink arcs capacity one and middle edges capacity m + 1 (our own flow proof). Then the cheapest cut with left set S on the source side costs m − \|S\| + \|N(S)\|, which is at least m − d. Integral max-flow min-cut gives a matching of size m − d.
 
 **Wikipedia:** [Hall's marriage theorem](https://en.wikipedia.org/wiki/Hall%27s_marriage_theorem). It says: “The max-flow min-cut theorem”
 
@@ -2690,15 +2690,15 @@ $$x + y = z$”
 
 *True by definition. Confidence: medium.* MSC 05C70 (Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)), 05B45. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** Make a graph whose vertices are the squares, joining two squares that share a side, so every edge joins a black square to a white one. A domino tiling is then a perfect matching, a set of edges covering every square exactly once.
+**Definition.** The grid graph of a region of squares has the squares as vertices and joins two squares that share a side. A perfect matching is a set of edges that covers every vertex exactly once.
 
 **Problem.** Color a finite region of squares like a chessboard, with equally many black and white squares. The region has a domino tiling exactly when every set of black squares has at least as many white neighbors.
 
-**How the definition helps.** A domino covers two adjacent squares, so a tiling is exactly a perfect matching of this bipartite graph (our own application). Hall's theorem gives a matching covering all black squares exactly under the neighbour condition. Equal colour counts make that matching cover all white squares too.
+**How the definition helps.** A domino covers two adjacent squares, so a domino tiling is exactly a perfect matching of the grid graph (our own application). Every edge joins a black square to a white one, so the grid graph is bipartite. Hall's theorem gives a matching covering all black squares exactly under the neighbour condition. Equal colour counts make that matching cover all white squares too.
 
 **Wikipedia:** [Domino tiling](https://en.wikipedia.org/wiki/Domino_tiling). It says: “Equivalently, it is a perfect matching in the grid graph formed by placing a vertex at the center of each square of the region”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Splitting heads and tails gives the even regular factorization
 
@@ -2706,11 +2706,11 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C70 (Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)), 05C45. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** Orient a 2k-regular graph along an Euler circuit of each component, so every vertex has k arrivals and k departures. Split each vertex into a tail copy and a head copy, and turn each arrow from u to v into an edge from u's tail copy to v's head copy.
+**Definition.** Orient a 2k-regular graph along an Euler circuit of each component. The split graph of this orientation has a tail copy and a head copy of each vertex. Each arrow from u to v becomes an edge from the tail copy of u to the head copy of v.
 
 **Problem.** The edges of a finite 2k-regular simple graph, for k ≥ 1, partition into k spanning subgraphs of degree two.
 
-**How the definition helps.** The split graph is k-regular and bipartite, and a perfect matching of it picks one departure and one arrival at each vertex, which is a spanning subgraph of degree two (our own proof). Kőnig's edge-colouring theorem splits it into k perfect matchings.
+**How the definition helps.** Every vertex has k arrivals and k departures, so the split graph is k-regular and bipartite (our own). A perfect matching of it picks one departure and one arrival at each vertex, which is a spanning subgraph of degree two (our own proof). Kőnig's edge-colouring theorem splits the split graph into k perfect matchings.
 
 **Wikipedia:** [2-factor theorem](https://en.wikipedia.org/wiki/2-factor_theorem). It says: “the edges of G can be partitioned into k edge-disjoint 2-factors.”
 
@@ -2728,7 +2728,7 @@ $$x + y = z$”
 
 **Problem.** The number of spanning trees satisfies t(G) = t(G minus e) + t(G contract e) for any edge e that is not a loop. The Tutte polynomial and the chromatic polynomial satisfy similar recursions.
 
-**How the definition helps.** Spanning trees that avoid e are the spanning trees of G minus e, and those that use e match the spanning trees of G contract e, because each other edge keeps its identity. For a triangle, deletion leaves one tree and contraction leaves two parallel edges, which give the other two trees (our own example).
+**How the definition helps.** Spanning trees that avoid e are the spanning trees of G minus e. Those that use e match the spanning trees of G contract e, because every other edge is kept. For a triangle, deletion leaves one tree and contraction leaves two parallel edges, which give the other two trees (our own example).
 
 **Wikipedia:** [Edge contraction](https://en.wikipedia.org/wiki/Edge_contraction), [Deletion–contraction formula](https://en.wikipedia.org/wiki/Deletion%E2%80%93contraction_formula), [Tutte polynomial](https://en.wikipedia.org/wiki/Tutte_polynomial). It says: “As defined below, an edge contraction operation may result in a graph with multiple edges even if the original graph was a simple graph.”
 
@@ -2747,7 +2747,7 @@ $$x + y = z$”
 
 **Problem.** A finite simple graph with at least one edge has treewidth 1 exactly when it is a forest.
 
-**How the definition helps.** A forest has a decomposition of width one (our own construction). Give each vertex of a rooted forest a bag with itself and its parent, link bags along edges, and join the root bags into a tree. Conversely, a graph of treewidth one has a vertex of degree at most one, found in a leaf bag, so deleting it and inducting shows the graph is a forest.
+**How the definition helps.** A forest has a decomposition of width one (our own construction). Give each vertex of a rooted forest a bag with itself and its parent, link bags along edges, and join the root bags into a tree. Conversely, a graph of treewidth one has a vertex of degree at most one, found in a leaf bag. Deleting it and inducting shows the graph is a forest.
 
 **Wikipedia:** [Treewidth](https://en.wikipedia.org/wiki/Treewidth), [Null graph](https://en.wikipedia.org/wiki/Null_graph). It says: “In this definition, the size of the largest set is diminished by one in order to make the treewidth of a tree equal to one.”
 
@@ -2780,7 +2780,7 @@ $$x + y = z$”
 
 *Rules out counterexamples.* MSC 05C85 (Graph algorithms (graph-theoretic aspects)), 05C12. arXiv cs.DS, cs.DM. Level 2: later undergraduate.
 
-**Definition.** The distance from s to t is the infimum of the costs of all walks from s to t, which may repeat vertices, or infinity if no walk exists. A cheapest walk is one whose cost equals this infimum.
+**Definition.** The distance from s to t is the infimum of the costs of all walks from s to t, which may repeat vertices. It is infinity if no walk exists. A cheapest walk is one whose cost equals this infimum.
 
 **Problem.** For a reachable target in a finite directed graph, a cheapest walk exists exactly when no negative cycle lies on a source-to-target walk.
 
@@ -2788,7 +2788,7 @@ $$x + y = z$”
 
 **Wikipedia:** [Bellman–Ford algorithm](https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm). It says: “any path that has a point on the negative cycle can be made cheaper by one more walk around the negative cycle.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Restricted paths give Floyd’s recurrence
 
@@ -2796,9 +2796,9 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C85 (Graph algorithms (graph-theoretic aspects)), 68W05. arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** Number the vertices of a finite directed graph with real edge weights and no negative cycles. For each pair and index k, take the minimum cost of walks whose interior vertices all have numbers at most k. Allow an empty walk at each vertex and use infinity when no walk exists.
+**Definition.** Number the vertices of a finite directed graph with real edge weights and no negative cycles. The k-restricted distance dₖ(u, v) is the least cost of a walk from u to v whose interior vertices all have numbers at most k. An empty walk at a vertex is allowed, and the distance is infinity when no walk exists.
 
-**Problem.** When the next vertex becomes available, the new distance equals the smaller of two costs. These are the old distance and the sum of the two old distances through that vertex.
+**Problem.** For every k ≥ 1 and all vertices u and v, dₖ(u, v) is the smaller of dₖ₋₁(u, v) and dₖ₋₁(u, k) + dₖ₋₁(k, v).
 
 **How the definition helps.** A cheapest walk allowed once vertex k is available either avoids k inside it or passes through k (our own proof). With no negative cycles it can be taken as a path, which meets k once and splits there into two walks allowed before. Conversely, joining two such walks at k gives an allowed walk.
 
@@ -2814,11 +2814,11 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C85 (Graph algorithms (graph-theoretic aspects)), 68W05. arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** Walk a rooted tree from the root, returning along each edge after visiting its descendants. Record the vertex and its depth at every visit. Use the first recorded visit to represent each queried vertex.
+**Definition.** The Euler tour of a rooted tree walks from the root and returns along each edge after visiting the descendants below it. It records the vertex and its depth at every visit.
 
-**Problem.** The lowest common ancestor, the deepest ancestor of both queried vertices, is the shallowest vertex between their first visits, including the endpoints. Count each vertex as its own ancestor.
+**Problem.** The lowest common ancestor of two vertices is their deepest common ancestor, where each vertex counts as its own ancestor. It is the shallowest vertex that the Euler tour records between their first visits, endpoints included.
 
-**How the definition helps.** Between the first visits to the two queried vertices, the tour stays inside the subtree of their lowest common ancestor and passes through that ancestor, or starts there (our own proof). So a lowest common ancestor query becomes a search for the minimum depth in an interval.
+**How the definition helps.** Between the first visits to the two vertices, the Euler tour stays inside the subtree of their lowest common ancestor (our own proof). It also passes through that ancestor, or starts there (our own). So a lowest common ancestor query becomes a search for the minimum depth in an interval.
 
 **Wikipedia:** [Lowest common ancestor](https://en.wikipedia.org/wiki/Lowest_common_ancestor). It says: “a lowest common ancestor query can then be transformed into a query that seeks the minimum value occurring within some subinterval of this sequence of numbers.”
 
@@ -2836,11 +2836,11 @@ $$x + y = z$”
 
 **Problem.** Take integers k ≥ 0 and r ≥ 3. A family of rank at most k with more than k!(r−1)ᵏ distinct sets contains a sunflower with r members.
 
-**How the definition helps.** The rank bound excludes long nested chains, which contain no three-set sunflower (our own example). Pad each set to exactly k points with new private points, which keeps intersections; a maximal disjoint subfamily then gives r petals, or at most k(r − 1) points meet every set (our own reduction). So some point lies in more than (k − 1)!(r − 1)ᵏ⁻¹ sets, and removing it gives induction on k.
+**How the definition helps.** The rank bound excludes long nested chains, which contain no three-set sunflower (our own example). Pad each set to exactly k points with new private points, which keeps all intersections (our own reduction). A maximal disjoint subfamily either contains r sets, which form a sunflower, or has at most k(r − 1) points that meet every set (our own). So some point lies in more than (k − 1)!(r − 1)ᵏ⁻¹ sets, and removing it gives induction on k.
 
 **Wikipedia:** [Sunflower (mathematics)](https://en.wikipedia.org/wiki/Sunflower_%28mathematics%29). It says: “the pairwise intersections must be the exact same set, not just the same size.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A uniform random chain turns the LYM inequality into an expectation
 
@@ -2868,11 +2868,11 @@ $$x + y = z$”
 
 *True by definition.* MSC 05D05 (Extremal set theory). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** Fix a cyclic order of the n points; a k-interval is a run of k consecutive points, wrapping past the end. When n ≥ 2k, an intersecting family, one with no two disjoint sets, contains at most k of the n intervals (our own).
+**Definition.** Fix a cyclic order of the n points. A k-interval is a run of k consecutive points, wrapping past the end. An intersecting family is a family of sets with no two disjoint members.
 
-**Problem.** Suppose n ≥ 2k and k ≥ 1. Among intersecting families of k-element sets on n points, a star attains the maximum size (n−1 choose k−1).
+**Problem.** For n ≥ 2k ≥ 2, an intersecting family of k-element sets on n points has at most (n−1 choose k−1) members. A star, all k-sets through one point, attains this bound.
 
-**How the definition helps.** Given one interval in the family, the other intervals that meet it fall into k − 1 pairs of disjoint intervals, so at most k intervals are in the family (our own argument). Averaging over random cyclic orders, each k-set is an interval with probability n/(n choose k), so the family has at most (n−1 choose k−1) members. A star, all k-sets through one point, attains this.
+**How the definition helps.** For n ≥ 2k, an intersecting family contains at most k of the n k-intervals of a cyclic order (our own). Indeed, given one interval in the family, the other intervals that meet it fall into k − 1 pairs of disjoint intervals (our own argument). In a random cyclic order, each k-set is an interval with probability n/(n choose k). So the family has at most k/n times (n choose k) members, which is (n−1 choose k−1).
 
 **Wikipedia:** [Erdős–Ko–Rado theorem](https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Ko%E2%80%93Rado_theorem). It says: “The two intervals that separate these elements are disjoint”
 
@@ -2886,15 +2886,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05D05 (Extremal set theory). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A Bollobás system is a finite list of pairs of finite sets (Aᵢ, Bᵢ) with Aᵢ ∩ Bⱼ empty exactly when i = j. Under a uniformly random order of all points, event i says that every element of Aᵢ comes before every element of Bᵢ, and no two such events can happen together.
+**Definition.** A Bollobás system is a finite list of pairs of finite sets (Aᵢ, Bᵢ) with Aᵢ ∩ Bⱼ empty exactly when i = j. Order all points uniformly at random. The precedence event of pair i says that every element of Aᵢ comes before every element of Bᵢ.
 
 **Problem.** For a finite Bollobás system, the sum of 1/(\|A\| + \|B\| choose \|A\|) over its pairs is at most one.
 
-**How the definition helps.** The events are disjoint, so their probabilities sum to at most one (our own proof). For i ≠ j, pick x in Aᵢ ∩ Bⱼ and y in Aⱼ ∩ Bᵢ: event i puts x before y and event j puts y before x. Event i has probability 1/(\|Aᵢ\| + \|Bᵢ\| choose \|Aᵢ\|), since all placements of Aᵢ within Aᵢ ∪ Bᵢ are equally likely.
+**How the definition helps.** No two precedence events can happen together, so their probabilities sum to at most one (our own proof). For i ≠ j, pick x in Aᵢ ∩ Bⱼ and y in Aⱼ ∩ Bᵢ: event i puts x before y and event j puts y before x. Event i has probability 1/(\|Aᵢ\| + \|Bᵢ\| choose \|Aᵢ\|), since all placements of Aᵢ within Aᵢ ∪ Bᵢ are equally likely.
 
 **Paper or page:** [Some new Bollobás-type inequalities](https://arxiv.org/abs/2405.17639v2). It says: “\\sum <sub>i=1</sub><sup>m\\frac{1}{\\binom</sup> {\|A<sub>i</sub>\|+\|B<sub>i</sub>\|}{\|A<sub>i</sub>\|}}\\leqslant 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Symmetric chains give the largest family avoiding a long chain
 
@@ -2902,15 +2902,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05D05 (Extremal set theory). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A symmetric chain decomposition splits all subsets of n points into chains of nested sets, each with one set of every size from a to n − a for some a. So every chain is centred on the middle sizes near n/2.
+**Definition.** A symmetric chain is a chain of nested subsets of n points with exactly one set of every size from a to n − a, for some a. A symmetric chain decomposition splits all subsets of the n points into symmetric chains.
 
-**Problem.** For 1 ≤ k ≤ n + 1, the k consecutive middle layers form a largest family without k + 1 strictly nested sets. Either central choice works in a tie.
+**Problem.** For 1 ≤ k ≤ n + 1, the k middle layers of the subsets of n points form a largest family with no k + 1 strictly nested sets. A layer is all subsets of one size, and either central choice works in a tie.
 
-**How the definition helps.** A family with no k + 1 nested sets meets each chain in at most k sets, or the whole chain if it is shorter (our own). The k middle layers meet every centred chain in exactly that many sets and contain no k + 1 nested sets. The symmetric chain decomposition theorem supplies the partition (our own argument).
+**How the definition helps.** A family with no k + 1 nested sets meets each symmetric chain in at most k sets, or the whole chain if it is shorter (our own). The k middle layers meet every symmetric chain in exactly that many sets, because each chain is centred on the middle sizes. They also contain no k + 1 nested sets. The symmetric chain decomposition theorem supplies the partition (our own argument).
 
 **Wikipedia:** [Sperner's theorem](https://en.wikipedia.org/wiki/Sperner%27s_theorem). It says: “the largest size of an r-chain-free family is the sum of the r largest binomial coefficients”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weights from random maximal chains give Sperner’s bound
 
@@ -2918,15 +2918,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05D05 (Extremal set theory), 06A06. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** Order the n elements uniformly at random; the first k elements, for each k from 0 to n, form a random chain of nested subsets. The weight of a subset is the chance that it lies on this chain, which is 1/(n choose k) for a k-set by symmetry (our own).
+**Definition.** Order the n elements uniformly at random. The sets of the first k elements, for k from 0 to n, form a random chain of nested subsets. The weight of a subset is the probability that it lies on this chain.
 
 **Problem.** Among families of subsets of an n-element set with no member strictly containing another, the largest has as many members as the middle layer. That layer consists of all subsets of size ⌊n ∕ 2⌋.
 
-**How the definition helps.** A chain meets the family at most once, so the family's weights sum to at most one. Middle-layer sets have the smallest weight, so the family has at most as many members as the middle layer, which itself attains the bound.
+**How the definition helps.** A chain meets the family at most once, so the weights of its members sum to at most one. By symmetry a k-set has weight 1/(n choose k), which is smallest for the middle layer (our own). So the family has at most as many members as the middle layer, which itself attains the bound.
 
 **Wikipedia:** [Lubell–Yamamoto–Meshalkin inequality](https://en.wikipedia.org/wiki/Lubell%E2%80%93Yamamoto%E2%80%93Meshalkin_inequality). It says: “Each permutation may only be associated with a single set in A”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Color complements expose a parity improvement for Ramsey numbers
 
@@ -2934,15 +2934,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05D10 (Ramsey theory), 05C55. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** R(r, s) is the least n such that every red-blue colouring of the edges of the complete graph on n vertices has a red r-clique or a blue s-clique. So in a colouring with neither, each vertex has fewer than R(r − 1, s) red neighbours and fewer than R(r, s − 1) blue neighbours (our own).
+**Definition.** Colour each edge of the complete graph on n vertices red or blue. The Ramsey number R(r, s) is the least n for which every such colouring has a red r-clique or a blue s-clique. A red r-clique is a set of r vertices joined entirely by red edges.
 
 **Problem.** For r,s ≥ 2, put a = R(r − 1,s) and b = R(r,s − 1). If a and b are even, then R(r,s) ≤ a + b − 1.
 
-**How the definition helps.** On a + b − 1 vertices with neither clique, each vertex has red degree at most a − 1 and blue degree at most b − 1, and these sum to its degree a + b − 2, so both bounds are attained (our own argument). Then every red degree is the odd number a − 1 on an odd number of vertices, which contradicts the even degree sum.
+**How the definition helps.** In a colouring with neither clique, each vertex has at most a − 1 red neighbours and at most b − 1 blue neighbours (our own). On a + b − 1 vertices these two counts sum to a + b − 2, so every vertex has exactly a − 1 red neighbours (our own argument). Then the red degrees are an odd number of odd numbers, so their sum is odd. But the red degrees sum to twice the number of red edges, which is even.
 
 **Wikipedia:** [Ramsey's theorem](https://en.wikipedia.org/wiki/Ramsey%27s_theorem). It says: “are both even, the induction inequality can be strengthened to”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### One color per earlier vertex gives a monochromatic clique
 
@@ -2950,11 +2950,11 @@ $$x + y = z$”
 
 *True by definition.* MSC 05D10 (Ramsey theory), 05C55. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** An ordered list of vertices is end-homogeneous if, for each vertex, all edges to later vertices have one colour, which is assigned to that vertex; the last vertex gets any colour. Then vertices with the same assigned colour are joined entirely in that colour.
+**Definition.** An ordered list of vertices is end-homogeneous if, for each vertex, all its edges to later vertices in the list have one colour. That colour is assigned to the vertex, and the last vertex gets any colour.
 
 **Problem.** For positive integers q and k, every sufficiently large complete graph with edges in q colors has k vertices joined entirely in one color. A countably infinite complete graph with finitely many edge colors has an infinite such set.
 
-**How the definition helps.** Build the list by choosing a vertex and keeping the largest group of remaining vertices joined to it in one colour (our own proof). A list of q(k − 1) + 1 vertices has k with the same assigned colour, and these form the clique. From infinitely many vertices some group stays infinite each time, and some colour is assigned infinitely often.
+**How the definition helps.** Vertices of an end-homogeneous list with the same assigned colour are joined entirely in that colour. Build the list by repeatedly choosing a vertex and keeping the largest group of remaining vertices joined to it in one colour (our own proof). A list of q(k − 1) + 1 vertices has k with the same assigned colour. From infinitely many vertices some group stays infinite each time, and some colour is assigned infinitely often.
 
 **Paper or page:** [Ramsey's Theorem](https://proofwiki.org/wiki/Ramsey's_Theorem), [Infinite Ramsey's Theorem](https://proofwiki.org/wiki/Infinite_Ramsey's_Theorem). It says: “In any coloring of the edges of a sufficiently large complete graph, one will find monochromatic complete subgraphs.”
 
@@ -2970,7 +2970,7 @@ $$x + y = z$”
 
 **Definition.** A system of distinct representatives of a family (Aᵢ) picks a different element f(i) ∈ Aᵢ for each index i. The marriage condition says that the union of the sets over any finite set J of indices has at least \|J\| elements.
 
-**Problem.** A family of finite sets, of any size, has a system of distinct representatives exactly when it satisfies the marriage condition.
+**Problem.** A family of finite sets, with any number of members, has a system of distinct representatives exactly when it satisfies the marriage condition.
 
 **How the definition helps.** When every set is finite, compactness passes from finite subfamilies, which the finite Hall theorem solves, to the whole family (our own argument). Without finiteness, take the singletons {n} for all n ≥ 0 and the set of all nonnegative integers. Every finite subfamily meets the condition, but the singletons use up every representative (our own example).
 
@@ -2987,11 +2987,11 @@ $$x + y = z$”
 
 *True by definition.* MSC 05D40 (Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** For a real number x, keep each integer a whose multiple ax has fractional part strictly between 1/3 and 2/3. Two kept fractional parts add to a number strictly between 2/3 and 4/3, outside the middle third modulo one, so the kept integers are sum-free (our own).
+**Definition.** A set of integers is sum-free if a + b = c has no solution in it, even with a = b. For a real number t, the kept integers are those integers a for which ta has fractional part strictly between 1/3 and 2/3.
 
-**Problem.** Every finite set of N positive integers has a sum-free subset of size at least N/3. In a sum-free set, x + y = z has no solution even if x = y.
+**Problem.** Every finite set of N positive integers has a sum-free subset of size at least N/3.
 
-**How the definition helps.** Each kept set is sum-free because the middle third is not closed under addition modulo one (our own). For x uniform in \[0, 1), the fractional part of ax is uniform for each positive integer a, so on average N/3 integers are kept. Some choice of x therefore keeps at least N/3.
+**How the definition helps.** Two kept fractional parts add to a number strictly between 2/3 and 4/3, which is outside the middle third modulo one (our own). So the kept integers are sum-free (our own). For t uniform in \[0, 1), the fractional part of ta is uniform for each positive integer a, so on average N/3 members of the set are kept. Some choice of t therefore keeps at least N/3.
 
 **Paper or page:** [The largest (k, ℓ)-sum-free subsets](https://arxiv.org/abs/2001.05632v3). It says: “$A$ contains a $(k,\\ell )$-sum-free subsets of size at least $\\frac{1}{k+\\ell }N$.”
 
@@ -3005,15 +3005,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO, math.AC. Level 2: later undergraduate.
 
-**Definition.** Let E(t) be the product of the factors 1 + rt over the roots r, listed with repetition, and let e(k) be its coefficient of tᵏ. Then E′(t)/E(t) is the sum of r/(1 + rt), which expands as the sum of (−1)ⁱ⁻¹ p(i) tⁱ⁻¹, where p(i) is the sum of the i-th powers of the roots.
+**Definition.** For a finite list of roots r, the root product E(t) is the product of the factors 1 + rt. Its coefficient of tᵏ is e(k), the k-th elementary symmetric polynomial of the roots. The power sum p(i) is the sum of the i-th powers of the roots.
 
 **Problem.** For every k ≥ 1, k e(k) equals the sum of (−1)ⁱ⁻¹ p(i)e(k − i) over i from 1 to k.
 
-**How the definition helps.** Multiply this expansion of E′/E by E and compare the coefficients of tᵏ⁻¹: the left side gives k e(k) and the right side gives the stated sum (our own proof).
+**How the definition helps.** The quotient E′(t)/E(t) is the sum of r/(1 + rt) over the roots, which expands as the sum of (−1)ⁱ⁻¹ p(i) tⁱ⁻¹ over i ≥ 1. Multiply this expansion by E(t) and compare the coefficients of tᵏ⁻¹ with those of E′(t) (our own proof). The derivative gives k e(k) and the product gives the stated sum (our own).
 
 **Paper or page:** [Newton-Girard Identities](https://proofwiki.org/wiki/Newton-Girard_Identities). It says: “k eₖ(X) = ∑ᵢ₌₁ᵏ (−1)ⁱ⁻¹ eₖ₋ᵢ(X) pᵢ(X)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting each rearranged monomial once gives a basis in every characteristic
 
@@ -3021,15 +3021,15 @@ $$x + y = z$”
 
 *Rules out counterexamples.* MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO, math.AC. Level 2: later undergraduate.
 
-**Definition.** Define a monomial symmetric polynomial as the sum of the distinct terms obtained by permuting the variables in one monomial. Do not count all permutations with repeats.
+**Definition.** A monomial symmetric polynomial is the sum of the distinct monomials obtained by permuting the variables in one monomial. Each such monomial is counted once, even if several permutations give it.
 
-**Problem.** Over any field, taking one monomial symmetric polynomial per group of rearranged terms gives a basis of the symmetric polynomials.
+**Problem.** Over any field, the monomial symmetric polynomials form a basis of the vector space of symmetric polynomials.
 
-**How the definition helps.** Counting distinct terms gives each term of the group coefficient one, so no group sum vanishes, even in characteristic two. Symmetry forces equal coefficients within each group, and different groups share no terms, so every symmetric polynomial expands uniquely (our own proof). Counting both permutations of x₁x₂ would give 2x₁x₂, which is 0 over the field with two elements (our own example).
+**How the definition helps.** Each monomial in the sum has coefficient one, so no monomial symmetric polynomial vanishes, even in characteristic two. A symmetric polynomial gives equal coefficients to monomials that are rearrangements of each other (our own). Different monomial symmetric polynomials share no monomials, so every symmetric polynomial expands uniquely (our own proof). Counting both permutations of x₁x₂ would give 2x₁x₂, which is 0 over the field with two elements (our own example).
 
 **Wikipedia:** [Symmetric polynomial](https://en.wikipedia.org/wiki/Symmetric_polynomial). It says: “These monomial symmetric polynomials form a vector space basis”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Elementary symmetric polynomials work over every ring, power sums need characteristic zero
 
@@ -3041,7 +3041,7 @@ $$x + y = z$”
 
 **Problem.** Over any commutative ring, every symmetric polynomial is a polynomial in e₁, …, eₙ, in exactly one way.
 
-**How the definition helps.** Cancel the lexicographically largest monomial with a product of elementary polynomials whose powers are the differences of successive exponents; no division is needed because each leading coefficient is 1 (our own proof). Distinct products have distinct leading monomials, which gives uniqueness. Power sums fail over ℤ: in two variables, p₁² and p₂ have even coefficient on x₁x₂, so they cannot give e₂ (our own).
+**How the definition helps.** Cancel the lexicographically largest monomial with a product of elementary polynomials whose powers are the differences of successive exponents (our own proof). No division is needed, because each leading coefficient is 1 (our own). Distinct products have distinct leading monomials, which gives uniqueness. Power sums fail over ℤ: in two variables, p₁² and p₂ have even coefficient on x₁x₂, so they cannot give e₂ (our own).
 
 **Paper or page:** [On Newton's identities in positive characteristic](https://arxiv.org/abs/2305.19850), [On Newton's identities in positive characteristic](https://arxiv.org/abs/2305.19850). It says: “Let R be a commutative ring. Then R\[e₁,…,eₙ\] ⊂ R\[x₁,…,xₙ\] is equal to the ring of symmetric polynomials over R, and the set {e₁,…,eₙ} is algebraically independent.”
 
@@ -3055,7 +3055,7 @@ $$x + y = z$”
 
 *True by definition.* MSC 05E18 (Group actions on combinatorial structures), 20B05. arXiv math.CO, math.RT. Level 2: later undergraduate.
 
-**Definition.** For a finite set S with an action of G, the permutation representation ℂ\[S\] has basis S, and each g in G permutes that basis. So the trace of g counts the points of S that g fixes.
+**Definition.** For a finite set S with an action of a group G, the permutation representation ℂ\[S\] is the complex vector space with basis S. Each g in G acts on it by permuting that basis.
 
 **Problem.** For a finite group G, the number of orbits on S is the average number of points fixed by a group element.
 
@@ -3063,7 +3063,7 @@ $$x + y = z$”
 
 **nLab:** [permutation representation](https://ncatlab.org/nlab/show/permutation+representation). It says: “Here in the first step we spelled out the definition of trace in the canonical basis”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Core and quotient split partitions
 
@@ -3071,7 +3071,7 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05A17 (Combinatorial aspects of partitions of integers), 11P84. arXiv math.CO, math.NT. Level 3: graduate.
 
-**Definition.** Put a bead at λᵢ − i for each row i, padding with zero rows, and slide beads down in steps of t within each residue class until none has a gap below. The packed beads give the t-core, and each step removes a rim hook of t cells. Each class's step counts, in descending bead order, form its quotient partition.
+**Definition.** Put a bead at the integer λᵢ − i for every row i ≥ 1 of a partition λ, where rows past the last have λᵢ = 0. Slide beads down in steps of t onto empty positions until no bead can move, and the final beads are those of the t-core. For each residue class modulo t, the step counts of its beads, from the top bead down, form a quotient partition.
 
 **Problem.** The size of a partition is the size of its t-core plus t times the sum of the sizes of its t quotient partitions. The core and the t ordered quotient partitions determine the original partition.
 
@@ -3079,7 +3079,7 @@ $$x + y = z$”
 
 **Wikipedia:** [Core partition](https://en.wikipedia.org/wiki/Core_partition). It says: “We call λ⁽ᵗ⁾ the t-core of λ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Gapless log-concavity survives convolution
 
@@ -3087,11 +3087,11 @@ $$x + y = z$”
 
 *Rules out counterexamples.* MSC 05A20 (Combinatorial inequalities). arXiv math.CO. Level 3: graduate.
 
-**Definition.** A sequence of nonnegative numbers is log-concave without internal zeros if aⱼ² ≥ aⱼ₋₁aⱼ₊₁ for every j and no zero lies between two positive terms. Together these say that every two-by-two minor of the matrix with entries aⱼ₋ᵢ is nonnegative (our own).
+**Definition.** A sequence of nonnegative numbers is log-concave without internal zeros if aⱼ² ≥ aⱼ₋₁aⱼ₊₁ for every j and no zero lies between two positive terms.
 
-**Problem.** The product of two polynomials with such coefficients has such coefficients.
+**Problem.** If the coefficient sequences of two polynomials are log-concave without internal zeros, then so is the coefficient sequence of their product.
 
-**How the definition helps.** Multiplying polynomials multiplies these matrices, and Cauchy–Binet writes each minor of the product as a sum of products of nonnegative minors (our own proof). Without the gap condition, 1 + x³ passes every adjacent test, but its product with 1 + 2x + x² fails at degree two.
+**How the definition helps.** The two conditions together say that every two-by-two minor of the infinite matrix with entries aⱼ₋ᵢ is nonnegative (our own). Multiplying polynomials multiplies these matrices, and Cauchy–Binet writes each minor of the product as a sum of products of nonnegative minors (our own proof). Without the gap condition, 1 + x³ passes every adjacent test, but its product with 1 + 2x + x² fails at degree two.
 
 **Paper or page:** [Genus Polynomials of Cubic Graphs with Non-Real Roots](https://arxiv.org/abs/2212.09971v1). It says: “If A(x) and B(x) are log-concave polynomials with non-negative coefficients and no internal zero coefficients, then so is A(x)B(x).”
 
@@ -3105,11 +3105,11 @@ $$x + y = z$”
 
 *True by definition.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 3: graduate.
 
-**Definition.** Contracting a set T gives each set A disjoint from T the rank r(A ∪ T) − r(T). Deleting T keeps the same rank on subsets of the rest.
+**Definition.** Let M be a matroid on E with rank function r, and let T be a subset of E. The contraction of M by T is the matroid on E ∖ T in which a set A has rank r(A ∪ T) − r(T). The deletion of T is the matroid on E ∖ T in which each set A keeps its rank r(A).
 
 **Problem.** For disjoint subsets T and U, contracting both in either order equals contraction by T ∪ U. Deleting U and contracting T also commute.
 
-**How the definition helps.** Contracting T and then U subtracts r(T) twice in opposite signs, leaving r(A ∪ U ∪ T) − r(U ∪ T), which is symmetric in T and U (our own calculation). Deleting U leaves every rank in the contraction formula unchanged for A outside T ∪ U.
+**How the definition helps.** Contracting T and then U gives A the rank (r(A ∪ U ∪ T) − r(T)) − (r(U ∪ T) − r(T)) (our own calculation). The terms r(T) cancel, leaving r(A ∪ U ∪ T) − r(U ∪ T), which is symmetric in T and U (our own). Deleting U leaves every rank in the contraction formula unchanged for A outside T ∪ U.
 
 **Wikipedia:** [Matroid](https://en.wikipedia.org/wiki/Matroid). It says: “If T is a subset of E, the contraction of M by T, written M/T, is the matroid on the underlying set E − T whose rank function is r′(A) = r(A ∪ T) − r(T).”
 
@@ -3123,7 +3123,7 @@ $$x + y = z$”
 
 *True by definition.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 3: graduate.
 
-**Definition.** The dual of a finite matroid on E has as bases, its maximal independent sets, the complements in E of the original bases.
+**Definition.** A basis of a finite matroid on E is a maximal independent set. The dual matroid has the complements in E of these bases as its bases.
 
 **Problem.** The dual of the dual of a finite matroid is the original matroid.
 
@@ -3141,11 +3141,11 @@ $$x + y = z$”
 
 *True by definition.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 06A07. arXiv math.CO. Level 3: graduate.
 
-**Definition.** The characteristic polynomial of a matroid sums μ(0̂, F) t<sup>(r(E) − r(F))</sup> over its flats F, the closed sets, where μ is the Möbius function of the lattice of flats and 0̂ is the least flat. In a direct sum, the flats are pairs of flats and ranks add (our own).
+**Definition.** The characteristic polynomial of a matroid on E with rank r is the sum of μ(0̂, F) t<sup>(r(E) − r(F))</sup> over its flats F. A flat is a set whose rank grows when any outside element is added, and 0̂ is the least flat. The function μ is the Möbius function of the lattice of flats, ordered by inclusion.
 
 **Problem.** The characteristic polynomial of a direct sum of finite loopless matroids is the product of their characteristic polynomials.
 
-**How the definition helps.** The Möbius function of a product of posets is the product of their Möbius functions (our own). Since flats of a direct sum are pairs and ranks add, each term of the sum factors, and so does the sum (our own).
+**How the definition helps.** The flats of a direct sum are the unions of one flat from each part, and ranks add (our own). The Möbius function of a product of posets is the product of their Möbius functions (our own). So each term of the sum factors, and so does the sum (our own).
 
 **nLab:** [Möbius inversion](https://ncatlab.org/nlab/show/M%C3%B6bius+inversion). It says: “The Möbius function of the cartesian product P × Q of two posets P and Q is the product of their Möbius functions”
 
@@ -3159,15 +3159,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05D15. arXiv math.CO. Level 3: graduate.
 
-**Definition.** A set of elements of a transversal matroid is independent when its elements can be matched to distinct allowed slots. Represent it by a slot-by-element matrix with its own variable in each allowed position and zero elsewhere, so each matching gives its own monomial in the minors.
+**Definition.** A transversal matroid has a finite list of slots, and each element is allowed in some of them. A set is independent when its elements can be matched to distinct allowed slots. Its generic matrix has rows for slots and columns for elements, with its own variable in each allowed position and zero elsewhere.
 
-**Problem.** Over every sufficiently large field, one can choose column vectors whose linearly independent sets are exactly the matchable sets.
+**Problem.** Every transversal matroid is representable over every sufficiently large field. That is, there are column vectors, one per element, whose linearly independent sets are exactly the independent sets.
 
-**How the definition helps.** Each matching contributes a distinct monomial with coefficient ±1, so a set of columns is matchable exactly when some maximal square minor on them is a nonzero polynomial (our own). Over a field larger than the total degree of the product of all nonzero minors, some evaluation keeps them all nonzero.
+**How the definition helps.** Each matching of a set of columns to rows contributes its own monomial, with coefficient ±1, to a square minor of the generic matrix (our own). So a set is independent exactly when some square minor on its columns is a nonzero polynomial (our own). Over a field larger than the total degree of the product of all nonzero minors, some choice of values keeps them all nonzero.
 
 **Paper or page:** [A theory of q-transversals](https://arxiv.org/abs/2503.12201v1). It says: “Transversal matroids are representable over all sufficiently large fields. Thus they are representable over fields of every characteristic.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### In a pregeometry, the exchange condition makes dimension well defined
 
@@ -3175,7 +3175,7 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 03C45. arXiv math.LO, math.CO. Level 3: graduate.
 
-**Definition.** A pregeometry is a closure operator cl in which a ∈ cl(A) always follows from a finite part of A, and exchange holds: if a ∈ cl(A ∪ {b}) but a ∉ cl(A), then b ∈ cl(A ∪ {a}). A basis of Y is a subset of Y that spans Y and in which no element lies in the closure of the others.
+**Definition.** A pregeometry is a set with a closure operator cl of finite character: if a ∈ cl(A), then a ∈ cl(F) for some finite F ⊆ A. It also satisfies exchange: if a ∈ cl(A ∪ {b}) but a ∉ cl(A), then b ∈ cl(A ∪ {a}). A basis of a set Y is a subset B of Y with Y ⊆ cl(B) in which no element lies in the closure of the others.
 
 **Problem.** In any pregeometry, all bases of a set have the same cardinality. So vector spaces, algebraically closed fields and strongly minimal sets all get a well-defined dimension.
 
@@ -3193,11 +3193,11 @@ $$x + y = z$”
 
 *True by definition.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 3: graduate.
 
-**Definition.** A matroid's base polytope is the convex hull of the indicator vectors of its bases. Its edges are all parallel to differences eᵢ − eⱼ of coordinate vectors. This edge rule characterizes matroid base polytopes among 0/1 polytopes (our own).
+**Definition.** The base polytope of a matroid is the convex hull of the indicator vectors of its bases.
 
 **Problem.** The maximum-weight bases of any finite matroid form the bases of a matroid on the same ground set.
 
-**How the definition helps.** The face where a linear weight is maximized has the maximum-weight bases as vertices, and its edges are edges of the base polytope (our own). So its edges follow the eᵢ − eⱼ rule, and the edge criterion makes the face the base polytope of a matroid (our own).
+**How the definition helps.** The face where a linear weight is largest has the maximum-weight bases as vertices, and its edges are edges of the base polytope (our own). Every edge of a base polytope is parallel to a difference eᵢ − eⱼ of coordinate vectors, so the edges of the face are too. The Gelfand–Goresky–MacPherson–Serganova theorem says this edge rule characterizes matroid base polytopes among polytopes with 0/1 vertices (our own). So the face is the base polytope of a matroid, whose bases are the maximum-weight bases (our own).
 
 **Wikipedia:** [Matroid polytope](https://en.wikipedia.org/wiki/Matroid_polytope). It says: “Every edge of a matroid polytope Pₘ is a parallel translate of eᵢ−eⱼ for some i,j∈E”
 
@@ -3211,9 +3211,9 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 90C27. arXiv math.OC, math.CO. Level 3: graduate.
 
-**Definition.** A paramodular pair is a supermodular p and a submodular b on subsets of a finite set, both zero at ∅, with b(X) − p(Y) ≥ b(X∖Y) − p(Y∖X) for all X and Y. Its generalized polymatroid is the set of vectors whose coordinate sum over each subset Z lies between p(Z) and b(Z).
+**Definition.** A function b on subsets of a finite set is submodular if always b(X) + b(Y) ≥ b(X ∩ Y) + b(X ∪ Y), and supermodular if the reverse holds. A paramodular pair is a supermodular p and a submodular b, both zero at ∅, with b(X) − p(Y) ≥ b(X∖Y) − p(Y∖X) for all X and Y. Its generalized polymatroid is the set of vectors whose coordinate sum over each subset Z lies between p(Z) and b(Z).
 
-**Problem.** For paramodular pairs (pⁱ, bⁱ), the Minkowski sum of their generalized polymatroids is the generalized polymatroid of (Σpⁱ, Σbⁱ).
+**Problem.** For finitely many paramodular pairs (pⁱ, bⁱ) on one finite set, the Minkowski sum of their generalized polymatroids is the generalized polymatroid of (Σpⁱ, Σbⁱ). The Minkowski sum is the set of all sums of one vector from each.
 
 **How the definition helps.** Adding feasible vectors adds their subset sums, so the summed bounds give one inclusion (our own explanation). Frank’s generalized polymatroid sum theorem gives the reverse inclusion by decomposing each feasible vector for the summed bounds.
 
@@ -3230,9 +3230,9 @@ $$x + y = z$”
 
 *True by definition.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 3: graduate.
 
-**Definition.** A matroid rank on finite E assigns each A ⊆ E an integer satisfying 0 ≤ r(A) ≤ \|A\|. For all subsets A,B, inclusion A ⊆ B implies r(A) ≤ r(B), and r(A ∪ B) + r(A ∩ B) ≤ r(A) + r(B).
+**Definition.** A matroid rank on a finite set E assigns each A ⊆ E an integer r(A) with 0 ≤ r(A) ≤ \|A\|. For all subsets A and B, the inclusion A ⊆ B implies r(A) ≤ r(B), and r(A ∪ B) + r(A ∩ B) ≤ r(A) + r(B).
 
-**Problem.** Let r be a matroid rank on E and let T be a subset of E. Then r′(A) = r(A ∪ T) − r(T) is a matroid rank on E ∖ T. The new matroid is the contraction by T.
+**Problem.** Let r be a matroid rank on E and let T be a subset of E. Then r′(A) = r(A ∪ T) − r(T) is a matroid rank on E ∖ T, called the contraction by T.
 
 **How the definition helps.** Each rank axiom for r′ is the same axiom for r applied to sets enlarged by T (our own proof). Monotonicity gives 0 ≤ r′(A) ≤ r′(B) for A ⊆ B, and submodularity for A ∪ T and B ∪ T gives submodularity of r′. Submodularity for the disjoint sets A and T gives r′(A) ≤ r(A) ≤ \|A\|.
 
@@ -3256,7 +3256,7 @@ $$x + y = z$”
 
 **Wikipedia:** [Matroid](https://en.wikipedia.org/wiki/Matroid). It says: “A separator of M is a subset S of E such that r(S) + r(E−S) = r(M).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Rank sums make Tutte duality a swap of variables
 
@@ -3268,7 +3268,7 @@ $$x + y = z$”
 
 **Problem.** The Tutte polynomial of the dual matroid is the original polynomial with x and y swapped. The dual matroid has the complements of the original bases as its bases.
 
-**How the definition helps.** Matching each subset S in the dual with its complement E ∖ S swaps the two exponents (our own). This uses the dual rank r\*(S) = \|S\| − r(E) + r(E ∖ S), which gives r\*(E) − r\*(S) = \|E ∖ S\| − r(E ∖ S) and \|S\| − r\*(S) = r(E) − r(E ∖ S) (our own).
+**How the definition helps.** Matching each subset S in the dual with its complement E ∖ S swaps the two exponents (our own). The dual rank is r\*(S) = \|S\| − r(E) + r(E ∖ S). It gives r\*(E) − r\*(S) = \|E ∖ S\| − r(E ∖ S) and \|S\| − r\*(S) = r(E) − r(E ∖ S) (our own).
 
 **Wikipedia:** [Matroid](https://en.wikipedia.org/wiki/Matroid), [Tutte polynomial](https://en.wikipedia.org/wiki/Tutte_polynomial). It says: “The rank function of the dual is r\*(S) = \|S\| − r(M) + r(E∖S).”
 
@@ -3282,15 +3282,15 @@ $$x + y = z$”
 
 *True by definition. Confidence: medium.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05C40. arXiv math.CO. Level 3: graduate.
 
-**Definition.** In the dual of a matroid, a set is independent exactly when its complement spans, that is, contains a basis. For the cycle matroid of a connected graph, whose independent sets are forests, an edge set spans exactly when it keeps the graph connected.
+**Definition.** The cycle matroid of a connected graph has the edge sets with no cycle as its independent sets. The bond matroid has the minimal disconnecting edge sets as its circuits, which are its minimal dependent sets. In the dual of a matroid, a set is independent exactly when its complement contains a basis.
 
 **Problem.** The bond matroid of a finite connected graph is the dual of the cycle matroid.
 
-**How the definition helps.** So a set is independent in the dual exactly when removing it leaves the graph connected (our own). The minimal dependent sets of the dual are then the minimal disconnecting edge sets, which are the circuits of the bond matroid (our own).
+**How the definition helps.** An edge set contains a basis of the cycle matroid, which is a spanning tree, exactly when it connects the graph. So a set is independent in the dual exactly when removing it leaves the graph connected (our own). The minimal dependent sets of the dual are then the minimal disconnecting edge sets, which are the circuits of the bond matroid (our own).
 
 **Wikipedia:** [Matroid](https://en.wikipedia.org/wiki/Matroid). It says: “A set is independent in M\* if and only if its complement spans M.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Subset sums make the characteristic polynomial a Tutte evaluation
 
@@ -3298,7 +3298,7 @@ $$x + y = z$”
 
 *True by definition.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05C31. arXiv math.CO. Level 3: graduate.
 
-**Definition.** For a finite loopless matroid on E, the characteristic polynomial sums (−1)<sup>\|S\|</sup> λ<sup>(r(E) − r(S))</sup> over all subsets S of E. It uses the same subsets and the same ranks as the subset sum for the Tutte polynomial.
+**Definition.** Let r(S) be the rank of a subset S of a finite loopless matroid on E, the size of a largest independent subset of S. The characteristic polynomial sums (−1)<sup>\|S\|</sup> λ<sup>(r(E) − r(S))</sup> over all subsets S of E. The Tutte polynomial T(x, y) sums (x − 1)<sup>(r(E) − r(S))</sup> (y − 1)<sup>(\|S\| − r(S))</sup> over the same subsets.
 
 **Problem.** The characteristic polynomial is T(1 − λ, 0) multiplied by (−1) to the power r(E), where T is the Tutte polynomial.
 
@@ -3316,7 +3316,7 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C30, 05A15. arXiv math.CO. Level 3: graduate.
 
-**Definition.** A connected map is a set of darts (half-edges) with two permutations: one turns darts around vertices, and a fixed-point-free involution pairs them into edges. Together they reach every dart from any one. A rooted map marks one dart, the root, which every automorphism must fix.
+**Definition.** A connected map is a set of darts (half-edges) with two permutations that together reach every dart from any one. One permutation turns darts around vertices, and a fixed-point-free involution pairs darts into edges. A rooted map marks one dart, the root, and its automorphisms are the dart bijections that commute with both permutations and fix the root.
 
 **Problem.** A rooted map has no automorphism other than the identity. So rooted maps, such as rooted triangulations of the plane, can be counted with no correction for symmetry.
 
@@ -3391,7 +3391,7 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C31 (Graph polynomials). arXiv math.CO. Level 3: graduate.
 
-**Definition.** The Tutte polynomial of a finite graph (V,E) is the sum over all edge subsets A of (x − 1)<sup>(k(A) − k(E))</sup> (y − 1)<sup>(k(A) + \|A\| − \|V\|)</sup>, where k(A) counts the components of the graph (V,A).
+**Definition.** For an edge subset A of a finite graph (V,E), let k(A) count the components of the graph (V,A). The Tutte polynomial is the sum over all edge subsets A of (x − 1)<sup>(k(A) − k(E))</sup> (y − 1)<sup>(k(A) + \|A\| − \|V\|)</sup>.
 
 **Problem.** The Tutte polynomial is a polynomial in x and y that does not depend on any order of the edges.
 
@@ -3410,11 +3410,11 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C31 (Graph polynomials), 06A07. arXiv math.CO. Level 3: graduate.
 
-**Definition.** An acyclic orientation directs each edge with no directed cycle. A proper colouring by 1 to k orients each edge toward its higher colour. So χ(k) counts pairs of an acyclic orientation and a labeling by 1 to k that strictly increases along arrows.
+**Definition.** An acyclic orientation of a finite simple graph directs each edge so that no directed cycle arises. A proper colouring by 1 to k gives one: direct each edge toward its higher colour.
 
 **Problem.** Let χ be the chromatic polynomial of a finite simple graph on n vertices, and let k be a positive integer. Then (−1)ⁿχ(−k) counts pairs of an acyclic orientation and a labeling by 1 to k that weakly increases along every arrow.
 
-**How the definition helps.** For one orientation, χ(k) counts strictly order-preserving maps of a poset (our own). Order-polynomial reciprocity turns its value at −k into (−1)ⁿ times the count of weakly order-preserving maps (our own). Summing over orientations gives the result, and these weak labelings need not be proper colourings (our own).
+**How the definition helps.** Each proper colouring by 1 to k strictly increases along the arrows of exactly one acyclic orientation, so χ(k) counts such pairs. For one orientation, these labelings are the strictly order-preserving maps from a poset to 1, …, k (our own). Order-polynomial reciprocity turns the value at −k of their counting polynomial into (−1)ⁿ times the number of weakly order-preserving maps (our own). Summing over orientations gives the result, and these weak labelings need not be proper colourings (our own).
 
 **Paper or page:** [q-Chromatic polynomials](https://arxiv.org/abs/2403.19573v1). It says: “where the sum is over all pairs of an n-coloring c and a compatible acyclic orientation ρ.”
 
@@ -3428,7 +3428,7 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C35 (Extremal problems in graph theory), 05C75. arXiv math.CO. Level 3: graduate.
 
-**Definition.** Disjoint vertex sets A, B form an ε-regular pair if all X ⊆ A, Y ⊆ B with \|X\| ≥ ε\|A\|, \|Y\| ≥ ε\|B\| have edge density within ε of that of A, B. Here density is the edge count divided by the product of the set sizes. An ε-regular partition has part sizes differing by at most one and lets up to ε times the number of part pairs be irregular.
+**Definition.** The density of two disjoint vertex sets is the number of edges between them divided by the product of their sizes. The pair A, B is ε-regular if all X ⊆ A, Y ⊆ B with \|X\| ≥ ε\|A\|, \|Y\| ≥ ε\|B\| have density within ε of that of A, B. An ε-regular partition has part sizes differing by at most one and lets up to ε times the number of part pairs be irregular.
 
 **Problem.** For every ε &gt; 0 and every positive integer m there is a number M with this property. Every graph with at least M vertices has an ε-regular partition into k parts, for some k with m ≤ k ≤ M.
 
@@ -3446,7 +3446,7 @@ $$x + y = z$”
 
 *Rules out counterexamples.* MSC 05C35 (Extremal problems in graph theory), 05C80. arXiv math.CO. Level 3: graduate.
 
-**Definition.** A graphon is a symmetric measurable function from \[0,1\]² to \[0,1\], and the cut norm of U − W is the largest absolute integral of U − W over a measurable rectangle S × T. The density t(F,W) gives the vertices of F independent uniform labels in \[0,1\] and averages the product of W over the edges of F.
+**Definition.** A graphon is a symmetric measurable function from \[0,1\]² to \[0,1\]. The cut norm of U − W is the largest absolute value of its integral over a measurable rectangle S × T. The density t(F,W) gives the vertices of F independent uniform labels in \[0,1\] and averages the product of W over the edges of F.
 
 **Problem.** Let F be a finite simple graph with e edges, and let U and W be graphons. Then \|t(F,U) − t(F,W)\| is at most e times the cut norm of U − W.
 
@@ -3454,7 +3454,7 @@ $$x + y = z$”
 
 **Paper or page:** [Prominent examples of flip processes](https://arxiv.org/abs/2206.03884v1). It says: “Suppose that we have a graph F of order k and two graphons U and W. Then we have \|t(F,U) − t(F,W)\| ≤ (k choose 2)d□(U, W).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A matrix quotient makes the sandpile group order a determinant
 
@@ -3462,7 +3462,7 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C57. arXiv math.CO. Level 3: graduate.
 
-**Definition.** For a finite connected loopless graph with a sink vertex, the sandpile group is the integer vectors off the sink modulo the integer span of Δ′'s columns. Here Δ′ is the reduced Laplacian: the degree matrix minus the adjacency matrix, with the sink row and column removed.
+**Definition.** Fix a sink vertex in a finite connected loopless graph. The reduced Laplacian Δ′ is the degree matrix minus the adjacency matrix, with the sink row and column removed. The sandpile group is the group of integer vectors indexed by the other vertices, modulo the integer span of the columns of Δ′.
 
 **Problem.** The sandpile group has order det Δ′, which is the number of spanning trees of the graph.
 
@@ -3482,15 +3482,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C30. arXiv math.CO. Level 3: graduate.
 
-**Definition.** The edge matrix M is indexed by the directed edges of a finite simple graph. M(e,f) = 1 when f starts where e ends and is not the reverse of e, else 0. The Ihara zeta function multiplies 1/(1 − tˡ) over cyclic classes of primitive closed nonbacktracking walks of length ℓ, with no backtracking at the closing step either.
+**Definition.** The edge matrix M of a finite simple graph is indexed by its directed edges. Its entry M(e,f) is 1 when f starts where e ends and is not the reverse of e, else 0. A prime cycle is a closed walk that never reverses an edge, even on closing, and is not a shorter walk repeated, taken up to its starting point.
 
-**Problem.** The reciprocal of the Ihara zeta function equals det(I − tM).
+**Problem.** The Ihara zeta function is the product of 1/(1 − t<sup>ℓ</sup>) over all prime cycles, where ℓ is the length of the cycle. Its reciprocal equals det(I − tM).
 
-**How the definition helps.** Because M forbids reversal at each step, its closed walks are exactly the closed nonbacktracking walks, and tr Mᵐ counts them with a marked start (our own). Then log det(I − tM)⁻¹ is the sum of tr(Mᵐ)tᵐ/m over m ≥ 1 (our own). Grouping the walks by their primitive cycle turns this sum into the logarithm of the zeta product (our own).
+**How the definition helps.** Because M forbids reversal at each step, tr Mᵐ counts the closed walks of length m that never reverse an edge, each with a marked start (our own). Then log det(I − tM)⁻¹ is the sum of tr(Mᵐ)tᵐ/m over m ≥ 1 (our own). Grouping the walks by their prime cycle turns this sum into the logarithm of the zeta product (our own).
 
 **Paper or page:** [On the double covers of a line graph](https://arxiv.org/abs/2202.04756v2). It says: “Let M be the edge adjacency matrix of a graph X. Then ζₓ(u)⁻¹ = det(I−Mu).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Extension axioms give the zero-one law for random finite graphs
 
@@ -3498,7 +3498,7 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C63 (Infinite graphs), 03C13, 05C80. arXiv math.CO, math.LO. Level 3: graduate.
 
-**Definition.** The k-extension axiom says that for all disjoint vertex sets U, V with \|U\| + \|V\| ≤ k, some vertex outside both is adjacent to every vertex of U and to none of V.
+**Definition.** The k-extension axiom concerns disjoint vertex sets U and V with at most k vertices in total. It says that some vertex outside both is adjacent to every vertex of U and to none of V.
 
 **Problem.** For every first-order sentence, the probability that a uniformly random graph on n vertices satisfies it tends to 0 or to 1 as n grows. This is the zero-one law of Glebskii and coauthors and of Fagin.
 
@@ -3518,13 +3518,13 @@ $$x + y = z$”
 
 **Definition.** The Rado graph is the countably infinite simple graph, unique up to isomorphism, with the extension property. For all disjoint finite vertex sets U,V, some vertex outside both is adjacent to every member of U and none of V.
 
-**Problem.** Every countable simple graph is isomorphic to an induced subgraph of the countable random graph. An induced subgraph keeps exactly the edges between its chosen vertices.
+**Problem.** Every countable simple graph is isomorphic to an induced subgraph of the Rado graph. An induced subgraph keeps exactly the edges between its chosen vertices.
 
 **How the definition helps.** The extension property lets each new vertex find an image with exactly the right adjacencies to the earlier images (our own). Enumerate the graph to embed. For the next vertex, take U as the images of its earlier neighbours and V as the images of its earlier non-neighbours.
 
 **nLab:** [countable random graph](https://ncatlab.org/nlab/show/countable+random+graph). It says: “there exists a vertex not in either subset which is connected to all the points in one subset and disconnected from the other.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Decision diagrams turn coloring into flow
 
@@ -3550,11 +3550,11 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C76 (Graph operations (line graphs, products, etc.)), 05C15, 05C60. arXiv math.CO. Level 3: graduate.
 
-**Definition.** The exponential graph Kᴳ has the functions from V(G) to V(K) as vertices. Functions f, g are adjacent when f(u) and g(v) are adjacent in K for every edge uv of G, in both orders. So H maps to Kᴳ exactly when G × H, which joins pairs adjacent in both coordinates, maps to K.
+**Definition.** The exponential graph Kᴳ has the functions from V(G) to V(K) as vertices. Functions f, g are adjacent when f(u) and g(v) are adjacent in K for every edge uv of G, in both orders. The product G × H joins two pairs of vertices exactly when they are adjacent in both coordinates.
 
-**Problem.** G × H is k-colourable exactly when H maps homomorphically to Kₖᴳ. For fixed G,k, every k-colourable product G × H has a k-colourable factor exactly when G or Kₖᴳ is k-colourable.
+**Problem.** Suppose a finite graph G is not k-colourable, and let Kₖ be the complete graph on k vertices. Then every graph H with G × H k-colourable is itself k-colourable exactly when the exponential graph Kₖᴳ is k-colourable.
 
-**How the definition helps.** A colouring c of G × H becomes the map sending h to the function g ↦ c(g,h), and the adjacency rule says this map preserves edges (our own). If G is not k-colourable, every H with G × H k-colourable maps to Kₖᴳ. And H = Kₖᴳ is itself such a factor.
+**How the definition helps.** A k-colouring c of G × H is an edge-preserving map to Kₖ, and it becomes the map sending h to the function g ↦ c(g,h) (our own). The adjacency rule says exactly that this map from H to Kₖᴳ preserves edges, and the step reverses (our own). So a k-colouring of Kₖᴳ gives one of every such H. Conversely Kₖᴳ is itself such an H, because its identity map gives a k-colouring of G × Kₖᴳ.
 
 **Wikipedia:** [https://en.wikipedia.org/wiki/Hedetniemi%27s<sub>conjecture</sub>](https://en.wikipedia.org/wiki/https%3A//en.wikipedia.org/wiki/Hedetniemi%2527s_conjecture). It says: “In other words, Hedetniemi's conjecture can be seen as a statement on exponential graphs: for every integer k, the graph Kₖᴳ is either k-colorable, or it contains a loop (meaning G is k-colorable).”
 
@@ -3591,7 +3591,7 @@ $$x + y = z$”
 
 **Definition.** A bramble in a finite graph is a nonempty family of connected subgraphs that pairwise touch, meaning any two share a vertex or are joined by an edge. Its order is the fewest vertices in a set that meets every member.
 
-**Problem.** A finite graph has treewidth at least k exactly when it has a bramble of order k + 1, by the duality theorem of Seymour and Thomas.
+**Problem.** A finite graph has treewidth at least k exactly when it has a bramble of order k + 1. Treewidth is the least width of a tree decomposition, which arranges vertex sets called bags along a tree, and the width is the largest bag size minus one.
 
 **How the definition helps.** In every tree decomposition some bag meets every member of a bramble, so that bag has at least the bramble's order of vertices (our own). This gives the easy direction. The Seymour–Thomas theorem gives the converse, a bramble whose order is the treewidth plus one.
 
@@ -3609,11 +3609,11 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C83 (Graph minors). arXiv math.CO. Level 3: graduate.
 
-**Definition.** A finite graph H is a minor of G if deleting vertices, deleting edges and contracting edges, that is merging the two ends of an edge, turns G into H. Unlike a topological minor, a minor may contract edges at vertices of any degree.
+**Definition.** A finite graph H is a minor of G if deleting vertices, deleting edges and contracting edges turns G into H. Contracting an edge merges its two ends into one vertex. A topological minor allows contraction only of an edge with an end of degree two.
 
 **Problem.** In every infinite set of finite graphs, one graph is a minor of another; this is the Robertson–Seymour theorem. Equivalently, every family closed under taking minors is defined by finitely many forbidden minors.
 
-**How the definition helps.** The Robertson–Seymour theorem does the work, and the choice of minors matters, because topological minors are not a well-quasi-ordering. The equivalence holds because the minimal excluded graphs of a minor-closed family form an antichain (our own).
+**How the definition helps.** The Robertson–Seymour theorem does the work, and the choice of minors matters: for topological minors the first statement is false. The equivalence holds because the minimal excluded graphs of a minor-closed family form a set in which no graph is a minor of another, so this set is finite (our own).
 
 **Wikipedia:** [Robertson–Seymour theorem](https://en.wikipedia.org/wiki/Robertson%E2%80%93Seymour_theorem), [Graph minor](https://en.wikipedia.org/wiki/Graph_minor). It says: “The topological minor relation is not a well-quasi-ordering on the set of finite graphs and hence the result of Robertson and Seymour does not apply to topological minors.”
 
@@ -3628,15 +3628,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C85 (Graph algorithms (graph-theoretic aspects)), 05C83. arXiv cs.DS, cs.DM. Level 3: graduate.
 
-**Definition.** Eliminating a vertex joins all pairs of its remaining neighbours and then deletes it. An order costs one plus the most remaining neighbours of any deleted vertex. The least cost equals the smallest possible largest bag of a tree decomposition (our own).
+**Definition.** An elimination order of a finite graph deletes its vertices one at a time. Eliminating a vertex first joins all pairs of its remaining neighbours and then deletes it. The cost of the order is one plus the most remaining neighbours that any vertex has when it is eliminated.
 
-**Problem.** For any clique, a set of pairwise adjacent vertices, some minimum-cost order eliminates all other vertices first.
+**Problem.** For any clique, a set of pairwise adjacent vertices, some minimum-cost elimination order eliminates all other vertices first.
 
-**How the definition helps.** Take an optimal tree decomposition; the subtrees of the clique's vertices meet pairwise, so by the Helly property for subtrees one bag holds the whole clique (our own). Root the tree there and repeatedly eliminate the vertices that occur only in a leaf bag, then drop that leaf. Every fill edge stays inside a bag, so the cost stays optimal and the clique, in the root bag, comes last.
+**How the definition helps.** The least cost equals the smallest possible largest bag of a tree decomposition, in which each vertex's bags form a subtree and each edge lies in a bag (our own). In an optimal one, the subtrees of the clique's vertices meet pairwise, so by the Helly property for subtrees one bag holds the whole clique (our own). Root the tree there and repeatedly eliminate the vertices that occur only in a leaf bag, then drop that leaf. Every fill edge stays inside a bag, so the cost stays optimal and the clique, in the root bag, comes last.
 
 **Paper or page:** [On Sparsification for Computing Treewidth](https://arxiv.org/abs/1308.3665v1). It says: “There is a minimum-cost elimination order π∗ of G that eliminates all vertices of A before eliminating any vertex of B.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Colex order computes minimum shadows
 
@@ -3644,15 +3644,15 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05D05 (Extremal set theory). arXiv math.CO. Level 3: graduate.
 
-**Definition.** Colex order compares two k-element sets by the largest element in which they differ, and the set containing it comes later. So an initial colex segment uses only small elements for as long as possible. The lower shadow of a family is the set of (k − 1)-sets obtained by removing one element from a member.
+**Definition.** Colex order compares two k-element sets of positive integers by the largest element in which they differ: the set containing it comes later. An initial colex segment is the family of the first m sets in this order, for some m. The lower shadow of a family is the set of (k − 1)-sets obtained by removing one element from a member.
 
-**Problem.** Among families of fixed size, an initial colex segment has minimum lower shadow. Its shadow is also an initial colex segment.
+**Problem.** Among all families of m sets of k positive integers, the initial colex segment has the smallest lower shadow. Its lower shadow is an initial colex segment of (k − 1)-sets.
 
-**How the definition helps.** The Kruskal–Katona theorem says that initial colex segments have the least shadow among families of their size. Their shadow is again an initial segment, because grouping sets by their largest element leaves smaller initial segments once that element is removed (our own).
+**How the definition helps.** An initial colex segment uses only small elements for as long as possible, so its sets share many (k − 1)-subsets (our own). The Kruskal–Katona theorem does the real work: no family of the same size has a smaller lower shadow. The shadow is again an initial segment, because grouping sets by their largest element leaves smaller initial segments once that element is removed (our own).
 
 **Paper or page:** [Diversity](https://arxiv.org/abs/1811.01111v1). It says: “If ℱ ⊆ (\[n\] choose k), then \|∂ℱ\| ≥ ∂𝒞(\[n\],\|ℱ\|,k).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Grid weights isolate top-degree coefficients
 
@@ -3660,11 +3660,11 @@ $$x + y = z$”
 
 *True by definition.* MSC 05D40 (Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)). arXiv math.CO. Level 3: graduate.
 
-**Definition.** For a monomial x₁ᵏ¹⋯xₙᵏⁿ of maximum total degree in a polynomial P over a field, take a grid S₁ × ⋯ × Sₙ with \|Sᵢ\| = kᵢ + 1. Weight each grid point s by the product over i of 1/∏(sᵢ − s′), with s′ over the other elements of Sᵢ. These weights make the one-variable sum of tᵐ over Sᵢ equal 0 for m &lt; kᵢ and 1 for m = kᵢ (our own).
+**Definition.** Fix a grid S₁ × ⋯ × Sₙ of elements of a field, with \|Sᵢ\| = kᵢ + 1. The grid weight of a grid point s is the product over i of 1/∏(sᵢ − s′), where s′ runs over the other elements of Sᵢ. The weighted grid sum of a polynomial P is the sum over grid points s of P(s) times the grid weight of s.
 
-**Problem.** The weighted sum of P over the grid equals the coefficient of the chosen monomial. So if that coefficient is nonzero, P does not vanish on the whole grid.
+**Problem.** If a polynomial P over the field has total degree at most k₁ + ⋯ + kₙ, its weighted grid sum is the coefficient of x₁ᵏ¹⋯xₙᵏⁿ in P. So P is nonzero somewhere on the grid when that coefficient is nonzero.
 
-**How the definition helps.** The weighted sum splits over coordinates, so each monomial gives a product of one-variable sums (our own). Every other monomial of degree at most deg P has some exponent below kᵢ and gives zero, while the target gives one (our own). Without the maximum-degree condition this fails: x − x² vanishes on {0,1} although its x-coefficient is nonzero (our own).
+**How the definition helps.** The weighted grid sum splits over coordinates, so each monomial gives a product of one-variable sums (our own). In one variable, the weighted sum of tᵐ over Sᵢ is 0 for m &lt; kᵢ and 1 for m = kᵢ (our own). Every other monomial of total degree at most k₁ + ⋯ + kₙ has some exponent below kᵢ and gives zero, while the target gives one (our own). Without the degree condition this fails: x − x² vanishes on {0,1} although its x-coefficient is nonzero (our own).
 
 **Paper or page:** [Additive colorings of planar graphs](https://arxiv.org/abs/1202.0667v2). It says: “Suppose that there is a nonvanishing monomial x₁ᵏ¹⋯xₙᵏⁿ in P such that k₁+⋯+kₙ=deg(P).”
 
@@ -3686,7 +3686,7 @@ $$x + y = z$”
 
 **Paper or page:** [Stable multivariate Narayana polynomials and labeled plane trees](https://arxiv.org/abs/2403.15058v2). It says: “Given i,j ∈ \[n\], the following operations preserve real stability of f ∈ ℝ\[x\]:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A ratio of alternating determinants makes Schur polynomials symmetric
 
@@ -3704,7 +3704,7 @@ $$x + y = z$”
 
 **Wikipedia:** [Schur polynomial](https://en.wikipedia.org/wiki/Schur_polynomial). It says: “This is a symmetric function because the numerator and denominator are both alternating, and a polynomial since all alternating polynomials are divisible by the Vandermonde determinant.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Increasing indices merge quasisymmetric products
 
@@ -3712,9 +3712,9 @@ $$x + y = z$”
 
 *True by definition.* MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO. Level 3: graduate.
 
-**Definition.** For a list α = (α₁, …, αₖ) of positive integers, M\_α is the sum of all monomials x<sub>i</sub>₁<sup>α₁</sup> ⋯ x<sub>i</sub>ₖ<sup>αₖ</sup> with i₁ &lt; ⋯ &lt; iₖ. So a term of M\_α is fixed by an increasing list of indices that carry the entries of α in order.
+**Definition.** Let α = (α₁, …, αₖ) be a list of positive integers. The monomial quasisymmetric function M\_α is the sum of all monomials x<sub>i</sub>₁<sup>α₁</sup> ⋯ x<sub>i</sub>ₖ<sup>αₖ</sup> with i₁ &lt; ⋯ &lt; iₖ. A quasi-shuffle of two lists uses both up step by step, taking the next entry of either list or the sum of both next entries.
 
-**Problem.** M\_α M\_β sums M\_γ over all quasi-shuffles γ of α and β, counted with multiplicity. At each step take the next entry of either list, or take both next entries and record their sum, until both lists are exhausted.
+**Problem.** The product M\_α M\_β is the sum of M\_γ over all quasi-shuffles γ of α and β, counted with multiplicity.
 
 **How the definition helps.** In a product of a term of M\_α with a term of M\_β, only how the two increasing index lists interleave and coincide matters (our own). Each quasi-shuffle records one such pattern, with coinciding indices adding their exponents, and summing over the actual indices gives M\_γ (our own).
 
@@ -3722,7 +3722,7 @@ $$x + y = z$”
 
 **Paper or page:** [The Bernstein homomorphism via Aguiar-Bergeron-Sottile universality](https://arxiv.org/abs/1604.02969v2). It says: “Mα₁Mα₂⋯Mαₖ = ∑\[A ∈ ℕᵏ˒• Cred, (Aɡ,•)ʳᵉᵈ = αɡ for each g\] Mcolumn A.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ordered variables split quasisymmetric functions
 
@@ -3730,7 +3730,7 @@ $$x + y = z$”
 
 *True by definition.* MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO. Level 3: graduate.
 
-**Definition.** M\_α is the sum of all monomials that put the entries of α, in order, as exponents on variables with strictly increasing indices. Its coproduct substitutes two alphabets, all of the first before all of the second, and reads a product of monomials from the two alphabets as a tensor.
+**Definition.** Let α be a list of positive integers. The monomial quasisymmetric function M\_α sums all monomials that put the entries of α, in order, as exponents on variables with strictly increasing indices. Its coproduct substitutes two alphabets, all of the first before all of the second, and reads a product of monomials from the two alphabets as a tensor.
 
 **Problem.** The coproduct of M\_α sums M\_β ⊗ M\_γ over all cuts of α into consecutive pieces β and γ. Empty pieces are allowed, with M of the empty list equal to one.
 
@@ -3738,7 +3738,7 @@ $$x + y = z$”
 
 **Paper or page:** [The Bernstein homomorphism via Aguiar-Bergeron-Sottile universality](https://arxiv.org/abs/1604.02969v2). It says: “Let γ ∈ Comp and k ∈ ℕ. Then, Δ⁽ᵏ⁻¹⁾Mγ = ∑\[(γ₁, γ₂, …, γₖ) ∈ Compᵏ, γ₁γ₂⋯γₖ = γ\] Mγ₁ ⊗ Mγ₂ ⊗ ⋯ ⊗ Mγₖ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Power sums make the symmetric function involution immediate
 
@@ -3754,7 +3754,7 @@ $$x + y = z$”
 
 **Wikipedia:** [Ring of symmetric functions](https://en.wikipedia.org/wiki/Ring_of_symmetric_functions). It says: “The fact that ω is an involution of Λ<sub>R</sub> follows from the symmetry between elementary and complete homogeneous symmetric functions expressed by the first set of relations given above.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Schur characters make Littlewood–Richardson coefficients nonnegative
 
@@ -3762,15 +3762,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05E05 (Symmetric functions and generalizations), 05E10, 20G05. arXiv math.CO, math.RT. Level 3: graduate.
 
-**Definition.** For a partition λ with at most n parts, take the irreducible polynomial representation of GLₙ(ℂ) with highest weight λ. Its character at the diagonal matrix with entries x₁, …, xₙ is the Schur polynomial s\_λ.
+**Definition.** A polynomial representation of GLₙ(ℂ) is one whose matrix entries are polynomials in the entries of the group element. The irreducible ones correspond to the partitions λ with at most n parts. The Schur polynomial s\_λ is the character of the one for λ: the trace of the diagonal matrix with entries x₁, …, xₙ.
 
 **Problem.** The product of two Schur polynomials in n variables expands in the Schur basis with nonnegative integer coefficients. These are the Littlewood–Richardson coefficients for the partitions with at most n parts.
 
-**How the definition helps.** A product of two Schur polynomials is the character of a tensor product, which splits into irreducible polynomial representations by complete reducibility (our own). So each coefficient is the number of times an irreducible summand occurs, a nonnegative integer.
+**How the definition helps.** A product of two Schur polynomials is the character of a tensor product, because traces multiply on tensor products (our own). The tensor product splits into irreducible polynomial representations by complete reducibility (our own). So each coefficient is the number of times an irreducible summand occurs, a nonnegative integer.
 
 **Wikipedia:** [Schur polynomial](https://en.wikipedia.org/wiki/Schur_polynomial). It says: “In representation theory they are the characters of polynomial irreducible representations of general linear groups.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tableau weights explain the Cauchy identity
 
@@ -3788,7 +3788,7 @@ $$x + y = z$”
 
 **Paper or page:** [Growth diagram proofs for the Littlewood identities](https://arxiv.org/abs/2404.04014v1). It says: “\\sum<sub>\\lambda</sub> s\_\\lambda(\\mathbf{x})s\_\\lambda(\\mathbf{y}) &amp;= \\prod\_{\\substack{1 \\leq i \\leq n \\\\ 1 \\leq j \\leq m}} \\frac{1}{1-x<sub>iy</sub><sub>j</sub>},”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tableaux make Kostka numbers nonnegative
 
@@ -3804,7 +3804,7 @@ $$x + y = z$”
 
 **Wikipedia:** [Schur polynomial](https://en.wikipedia.org/wiki/Schur_polynomial). It says: “The Kostka numbers K\_λμ are given by the number of semi-standard Young tableaux of shape λ and weight μ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Thresholds triangulate the order polytope
 
@@ -3812,33 +3812,15 @@ $$x + y = z$”
 
 *True by definition.* MSC 05E45 (Combinatorial aspects of simplicial complexes), 06A07. arXiv math.CO. Level 3: graduate.
 
-**Definition.** The order polytope of a finite poset is the set of maps from the poset to \[0,1\] that weakly increase along the order. Each such map is a convex combination of the indicators of its threshold sets, the upper sets where its value is at least t. These sets form a nested chain.
+**Definition.** The order polytope of a finite poset is the set of maps from the poset to \[0,1\] that weakly increase along the order. An upper set contains every element above each of its elements. A threshold set of such a map is the upper set where its value is at least t, for some t in (0,1\].
 
-**Problem.** The canonical simplices of the order polytope are exactly the convex hulls of indicator vectors on chains of upper sets.
+**Problem.** The convex hulls of the indicators of chains of upper sets are simplices that triangulate the order polytope. A chain of upper sets is a family in which any two are nested.
 
-**How the definition helps.** The values of a point split \[0,1\] into gaps, and each gap's length weights one threshold set, so the point lies in one chain's simplex (our own). The sets with positive weight are fixed by the point, so two chain simplices meet in their common subchain's simplex, a common face (our own).
+**How the definition helps.** The values of a point split \[0,1\] into gaps, and each gap's length weights one threshold set (our own). So the point is a convex combination of the indicators of its threshold sets, which are nested, and it lies in one chain's simplex (our own). The sets with positive weight are fixed by the point, so two chain simplices meet in their common subchain's simplex, a common face (our own).
 
 **Paper or page:** [Equatorial Flow Triangulations of Gorenstein Flow Polytopes](https://arxiv.org/abs/2408.05320v2). It says: “chains of nested upper order ideals correspond to the simplicies of the canonical triangulation.”
 
-**Sources:** none listed. No primary source with a working link was found.
-
-### Setting 0⁰ = 1 lets one Eulerian series hold for every n
-
-**Remember:** With 0⁰ = 1, the case n = 1 needs no separate statement.
-
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 05A15 (Exact enumeration problems, generating functions), 05A05. arXiv math.CO. Level 4: research.
-
-**Definition.** A power xⁿ is a product of n copies of x, so x⁰ is the empty product and equals 1 for every x, including x = 0. This makes the m = 0 term of Σ mⁿ⁻¹ xᵐ equal to 1 when n = 1 and to 0 when n ≥ 2.
-
-**Problem.** For every positive integer n, ODP(Tourₙ, Cycleₙ)/(1 − x)ⁿ = n Σ<sub>m≥0</sub> mⁿ⁻¹ xᵐ.
-
-**How the definition helps.** With this convention, the right side for n = 1 is Σ xᵐ = 1/(1 − x), so one formula covers every n (our own check). The identity itself comes from the paper's generating-function argument.
-
-**Paper or page:** [Generalized Eulerian Numbers and Directed Friends-and-seats Graphs](https://arxiv.org/abs/2403.00966). It says: “For all positive integers n, we have that ODP(Tourₙ, Cycleₙ)/(1−x)ⁿ = n Σₘ≥₀ mⁿ⁻¹ xᵐ, where, by convention, 0⁰ = 1.”
-
-**Sources:**
-
-- [David Dong, Generalized Eulerian Numbers and Directed Friends-and-seats Graphs, arXiv:2403.00966 (2024)](https://arxiv.org/abs/2403.00966)
+**Sources:** none listed.
 
 ### Cobordisms of signed sets make the involution principle a composition
 
@@ -3864,15 +3846,15 @@ $$x + y = z$”
 
 *Rules out counterexamples.* MSC 05A20 (Combinatorial inequalities). arXiv math.CO. Level 4: research.
 
-**Definition.** A homogeneous polynomial f of degree d ≥ 2 with nonnegative coefficients is Lorentzian if two things hold. Its support satisfies the exchange rule: for α, β in it with αᵢ &gt; βᵢ, some j with αⱼ &lt; βⱼ has α − eᵢ + eⱼ in it. Every (d − 2)th partial derivative is a quadratic form with at most one positive eigenvalue.
+**Definition.** A homogeneous polynomial of degree d ≥ 2 with nonnegative coefficients is Lorentzian if two conditions hold. Every (d − 2)th partial derivative is a quadratic form with at most one positive eigenvalue. If exponent vectors α and β occur and αᵢ &gt; βᵢ, lowering αᵢ by one and raising by one some αⱼ with αⱼ &lt; βⱼ gives a vector that occurs.
 
-**Problem.** If f = Σ c\_α x<sup>α</sup>/α! is Lorentzian, then c\_α² ≥ c<sub>α+eᵢ−eⱼ</sub> c<sub>α−eᵢ+eⱼ</sub> for every exponent vector α and indices i, j.
+**Problem.** If f = Σ c\_α x<sup>α</sup>/α! is Lorentzian, then c\_α² ≥ c<sub>α+eᵢ−eⱼ</sub> c<sub>α−eᵢ+eⱼ</sub> for every exponent vector α and indices i, j. Here eᵢ is the ith unit vector and α! is the product of the factorials of the entries of α.
 
-**How the definition helps.** Differentiating f by α − eᵢ − eⱼ leaves a quadratic form whose i, j block has diagonal c<sub>α+eᵢ−eⱼ</sub>, c<sub>α−eᵢ+eⱼ</sub> and off-diagonal c\_α (our own). At most one positive eigenvalue makes that block's determinant nonpositive, which is the inequality; missing coefficients count as zero. The exchange rule alone fails: x² + xy + y² has normalized coefficients 2, 1, 2 and violates it (our own).
+**How the definition helps.** Differentiating f by α − eᵢ − eⱼ leaves a quadratic form whose i, j block has diagonal c<sub>α+eᵢ−eⱼ</sub>, c<sub>α−eᵢ+eⱼ</sub> and off-diagonal c\_α (our own). At most one positive eigenvalue makes that block's determinant nonpositive, which is the inequality; missing coefficients count as zero. The second condition alone is not enough: x² + xy + y² satisfies it, but its coefficients c are 2, 1, 2, and 1² &lt; 2 · 2 (our own).
 
 **Paper or page:** [Log-concavity in Combinatorics](https://arxiv.org/abs/2404.10284v1). It says: “If f = ∑α cαxα/α! is a Lorentzian polynomial, then cα² ≥ cα₊ₑᵢ₋ₑⱼ cα₋ₑᵢ₊ₑⱼ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fixing the distance from the middle coefficient makes Gaussian polynomial unimodality easy
 
@@ -3880,11 +3862,11 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05A30 (q-calculus and related topics), 05A17. arXiv math.NT, math.CO. Level 4: research.
 
-**Definition.** The coefficient of qⁿ in a Gaussian polynomial counts partitions of n that fit in an m by N box. A perpendicular series fixes m and a distance A from the middle degree mN/2. Its coefficient of zᴺ is the count at degree mN/2 − A, or zero if that degree is not allowed.
+**Definition.** The Gaussian polynomial of an m by N box has, as coefficient of qⁿ, the number of partitions of n that fit in the box. A perpendicular series fixes m and a distance A from the middle degree mN/2. Its coefficient of zᴺ is the count at degree mN/2 − A, or zero if that degree is not allowed.
 
-**Problem.** The coefficients of a Gaussian polynomial are unimodal, which means they rise to the middle and then fall. For small m, this follows easily from the perpendicular generating functions.
+**Problem.** The coefficients of every Gaussian polynomial are unimodal: they weakly rise up to the middle degree and then weakly fall.
 
-**How the definition helps.** Unimodality says that the count at distance A is at most the count at distance A − 1, for every N at once (our own explanation). So it is one coefficientwise inequality between two perpendicular series. For m = 4, Proposition 1.5 gives these series as rational functions, and their difference has nonnegative coefficients.
+**How the definition helps.** By symmetry about the middle, unimodality says that the count at distance A is at most the count at distance A − 1, for every N (our own explanation). So for fixed m it is one coefficientwise inequality between two perpendicular series. For small m the paper gives these series as rational functions, and for m = 4 their difference has nonnegative coefficients. This easy argument covers only small m, and the general theorem needs other proofs (our own).
 
 **Paper or page:** [An Orthogonal View of Gaußian Polynomials](https://arxiv.org/abs/2510.14124v1). It says: “For small values of m, unimodality of the coefficients of Gaussian polynomials is easily proved from these generating functions.”
 
@@ -3898,11 +3880,11 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05E45. arXiv math.CO. Level 4: research.
 
-**Definition.** A face of the augmented Bergman complex of a finite matroid is an independent set I with a chain of proper flats F₁ ⊊ ⋯ ⊊ Fₖ each containing I; either part may be empty. A flat is a set that keeps every element whose addition leaves its rank unchanged. No proper flat contains a basis, so each basis is a maximal face by itself (our own).
+**Definition.** A flat of a finite matroid is a set whose rank rises when any further element is added. A face of the augmented Bergman complex is an independent set I with a nested chain of proper flats that each contain I. A proper flat is not the whole ground set, and the independent set or the chain may be empty.
 
-**Problem.** Let the matroid have positive rank r. Its augmented Bergman complex has the homotopy type of spheres of dimension r − 1 joined at one point. There is one sphere for each basis, a maximal independent set.
+**Problem.** The augmented Bergman complex of a matroid of positive rank r has the homotopy type of spheres of dimension r − 1 joined at one point. There is one sphere for each basis, that is, each maximal independent set.
 
-**How the definition helps.** A shelling can list the basis faces last, and each attaches along its whole boundary, so each adds one (r − 1)-sphere to the wedge (our own). The work is to build this shelling and check that only the basis faces attach along their full boundary (our own).
+**How the definition helps.** No proper flat contains a basis, so each basis is a maximal face by itself (our own). A shelling, an order for gluing on the maximal faces one by one, can list the basis faces last (our own). Each basis face attaches along its whole boundary, so it adds one (r − 1)-sphere to the wedge (our own). The work is to build this shelling and check that only the basis faces attach along their full boundary (our own).
 
 **Paper or page:** [Topology of augmented Bergman complexes](https://arxiv.org/abs/2108.13394v2). It says: “For a matroid M, the augmented Bergman complex Δₘ is homotopy equivalent to a β-fold wedge of (r(M)−1)-spheres”
 
@@ -3916,9 +3898,9 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 18A30. arXiv math.CO, math.CT. Level 4: research.
 
-**Definition.** A linear weak map between q-matroids over the same finite field is a linear map f of the underlying spaces that never raises rank: r(f(U)) ≤ r(U) for every subspace U.
+**Definition.** A q-matroid is a finite-dimensional space over a finite field with a rank function r on subspaces, obeying the matroid rank axioms with dimension in place of size. A linear weak map between q-matroids over the same field is a linear map f with r(f(U)) ≤ r(U) for every subspace U.
 
-**Problem.** In the category of q-matroids with linear weak maps, the direct sum of two q-matroids is their coproduct. For each of the paper's five other kinds of maps, some pairs of representable q-matroids have no coproduct.
+**Problem.** With linear weak maps as the maps, the direct sum of two q-matroids is their coproduct: maps out of it correspond to pairs of maps out of the summands. For each of the paper's five other kinds of maps, some pairs of representable q-matroids have no coproduct.
 
 **How the definition helps.** Linearity makes a map out of the direct sum of the underlying spaces determined by its two restrictions, as for vector spaces (our own explanation). The paper's coproduct theorem shows that this map is again a weak map. For the five other kinds of maps, separate arguments give pairs with no coproduct.
 
@@ -3935,7 +3917,7 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 11T71. arXiv math.CO, cs.IT. Level 4: research.
 
-**Definition.** Let ρ be a rational-valued q-polymatroid rank and let μ be a positive integer such that μρ is integer-valued. A subspace V is μ-independent if μρ(W) ≥ dim W for every subspace W ⊆ V.
+**Definition.** A q-polymatroid rank ρ gives each subspace V of a finite-dimensional space over a finite field a rational number from 0 to dim V. It is increasing and submodular, and μ is a positive integer such that μρ is integer-valued. A subspace V is μ-independent if μρ(W) ≥ dim W for every subspace W ⊆ V.
 
 **Problem.** Let r(V) be the minimum of μρ(W) + dim V − dim W over subspaces W of V. Then r is the rank function of a q-matroid, a q-polymatroid with integer ranks, and its independent spaces, those with r(V) = dim V, are exactly the μ-independent spaces.
 
@@ -3954,7 +3936,7 @@ $$x + y = z$”
 
 *True by definition. Confidence: medium.* MSC 05C05 (Trees), 18F20, 18B25. arXiv math.CO, math.CT. Level 4: research.
 
-**Definition.** A rooted forest is a presheaf on the natural numbers, that is a functor from ℕᵒᵖ to sets: a set of vertices at each level n and a parent map from level n + 1 to level n. Forest maps are its natural transformations, and a rooted tree is a forest with one vertex at level zero.
+**Definition.** A rooted forest is a presheaf on the ordered set of natural numbers, that is, a functor from ℕᵒᵖ to sets. Concretely, it is a set of vertices at each level n with a parent map from level n + 1 to level n. A map of forests is a natural transformation, and a rooted tree is a forest with one vertex at level zero.
 
 **Problem.** The category of rooted forests is a Grothendieck topos, and so is the equivalent category of rooted trees. A Grothendieck topos is a category of sheaves on a site, and it behaves much like the category of sets.
 
@@ -3962,7 +3944,7 @@ $$x + y = z$”
 
 **nLab:** [tree](https://ncatlab.org/nlab/show/tree). It says: “The functor description makes it clear that the category of forests is a (presheaf) topos, indeed a Grothendieck topos; therefore the category of trees, which is equivalent, is also a topos.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Generalised colouring numbers give a short proof for exact distance graphs
 
@@ -3970,11 +3952,11 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05C15 (Coloring of graphs and hypergraphs), 05C12. arXiv math.CO. Level 4: research.
 
-**Definition.** Fix a linear order of the vertices of a finite graph G; a vertex v weakly r-reaches u if some path of length at most r from v to u has u as its earliest vertex. The weak r-colouring number is the least, over all orders, of the largest number of vertices that one vertex weakly r-reaches, counting itself.
+**Definition.** Fix a linear order of the vertices of a finite graph G. A vertex v weakly r-reaches u if some path of length at most r from v to u has u as its earliest vertex. The weak r-colouring number is the least, over all orders, of the largest number of vertices that one vertex weakly r-reaches, counting itself.
 
 **Problem.** For a positive odd integer p, join two vertices exactly when their distance in G is p. The chromatic number of this graph is at most the weak (2p − 1)-colouring number of G.
 
-**How the definition helps.** The theorem uses one vertex order in which every vertex weakly (2p − 1)-reaches few vertices (our own explanation). The paper's argument colours the exact distance-p graph from that order. This simplifies and improves a result of Nešetřil and Ossona de Mendez.
+**How the definition helps.** Along an optimal order, colour greedily so that each vertex differs from every other vertex it weakly (2p − 1)-reaches (our own). Then give each vertex v the colour of m(v), the earliest vertex within distance (p − 1)/2 of v (our own). For u and v at distance p, these two balls are disjoint, and a path of length at most 2p − 1 joins m(u) to m(v) inside them (our own). The earlier of m(u) and m(v) is the earliest vertex of that path, so the other weakly reaches it and u, v get different colours (our own).
 
 **Paper or page:** [Chromatic Numbers of Exact Distance Graphs](https://arxiv.org/abs/1612.02160). It says: “Using the notion of generalised colouring numbers, we give a much simpler proof for the result of Nešetřil and Ossona de Mendez, which at the same time gives significantly better bounds.”
 
@@ -4006,7 +3988,7 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C25 (Graphs and abstract algebra (groups, rings, fields, etc.)), 05C45, 05C10. arXiv math.CO. Level 4: research.
 
-**Definition.** In a connected Eulerian digraph, a ribbon structure fixes a cyclic order of the outgoing arcs at each vertex. A compatible tour is a cyclic traversal using every arc once whose successive departures at each vertex follow that cyclic order.
+**Definition.** An Eulerian digraph has as many incoming as outgoing arcs at each vertex. A ribbon structure on a connected one fixes a cyclic order of the outgoing arcs at each vertex. A compatible Eulerian tour is a cyclic traversal using every arc once whose successive departures at each vertex follow that cyclic order.
 
 **Problem.** For an Eulerian ribbon digraph, the sandpile group acts simply transitively on the compatible Eulerian tours, by an action that needs no choice of root. The sandpile group is the group of chip configurations up to firing moves.
 
@@ -4027,7 +4009,7 @@ $$x + y = z$”
 
 **Definition.** Fix a finite hypergraph with sink q and a chip count cᵢ ≥ 0 at each other vertex. For a set T of non-sink vertices and i in T, let dᵀ(i) count the edges at i that also meet the outside of T. An H-parking function requires every nonempty such T to contain a vertex i that is too poor to fire, with cᵢ &lt; dᵀ(i).
 
-**Problem.** In hypergraph chip-firing with a choice of destination within each incident edge, the superstable configurations are exactly the H-parking functions.
+**Problem.** Consider hypergraph chip-firing with a choice of destination within each incident edge. Its superstable configurations, those in which no nonempty set of non-sink vertices can fire, are exactly the H-parking functions.
 
 **How the definition helps.** By the paper's firing lemma, a nonempty set T can fire exactly when cᵢ ≥ dᵀ(i) for every i in T. A configuration is superstable when no such set can fire, which is the parking condition word for word (our own explanation).
 
@@ -4043,9 +4025,9 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05C31 (Graph polynomials), 05C10. arXiv math.CO. Level 4: research.
 
-**Definition.** For a graph embedded in a surface with v vertices, thicken each spanning subgraph with edge set A into a ribbon surface, let b(A) count its boundary components, and put ρ(A) = (v + \|A\| − b(A))/2. The surface Tutte polynomial sums (x − 1)<sup>(ρ(E) − ρ(A))</sup> (y − 1)<sup>(\|A\| − ρ(A))</sup> over all A ⊆ E.
+**Definition.** Let a graph with v vertices and edge set E be embedded in a surface. Thicken the spanning subgraph on A ⊆ E into a ribbon surface with b(A) boundary components, and put ρ(A) = (v + \|A\| − b(A))/2. The surface Tutte polynomial sums (x − 1)<sup>(ρ(E) − ρ(A))</sup> (y − 1)<sup>(\|A\| − ρ(A))</sup> over all A ⊆ E.
 
-**Problem.** For every cellularly embedded graph, passing to the dual exchanges the two variables of its surface Tutte polynomial.
+**Problem.** For every cellularly embedded graph, one whose faces are all discs, passing to the dual exchanges the two variables of its surface Tutte polynomial.
 
 **How the definition helps.** The ribbon subgraph on A and the dual ribbon subgraph on the complementary edges have the same boundary components (our own explanation). Putting this into the two rank formulas exchanges the two exponents term by term, which swaps x and y.
 
@@ -4061,11 +4043,11 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C35 (Extremal problems in graph theory). arXiv math.CO. Level 4: research.
 
-**Definition.** Fix a labeled graph, the type; a flag is a graph with some vertices labeled so that they induce the type. The product of two flags sums, over flags H with the shared labels, the probability that a uniform ordered split of H's unlabeled vertices induces the two factors.
+**Definition.** A flag is a graph with some vertices labeled so that they induce a fixed labeled graph, the type. The density of a flag F in a larger flag G is the chance that G's labels and uniformly random unlabeled vertices induce F. The product of two flags is the sum of the flags H of the combined size, each weighted by the chance that randomly splitting its unlabeled vertices induces both.
 
-**Problem.** Along a convergent sequence of increasingly large flagged graphs with fixed label type, each product density tends to the product of its factors’ limit densities. Thus the limit functional is a homomorphism of the flag algebra.
+**Problem.** Take a sequence of ever larger flags of one type in which the density of every flag converges. Then the limit density of a product of two flags is the product of their limit densities.
 
-**How the definition helps.** A product density counts what two independent samples around the same labels see, and differs from the product of densities only on overlaps (our own). In large graphs overlap has probability tending to zero (our own). One also checks that averaging a flag over larger samples gives the same limit (our own).
+**How the definition helps.** The density of a product in G is the chance that two disjoint random samples around the labels of G induce the two factors (our own). The product of the two densities is the same chance for two independent samples, so the two differ only when the samples overlap (our own). In large flags the overlap has probability tending to zero (our own).
 
 **Wikipedia:** [Flag algebra](https://en.wikipedia.org/wiki/Flag_algebra). It says: “One can show that the set of limit functionals Φ is exactly the set of positive homomorphisms”
 
@@ -4079,9 +4061,9 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C48 (Expander graphs), 05C50. arXiv math.CO. Level 4: research.
 
-**Definition.** Weight each vertex u by νᵤ², where ν is a nonnegative unit eigenvector for the largest adjacency eigenvalue λ₁, and let ν(S) be the total weight of S. Weight each ordered edge (u,v) by νᵤνᵥ, so e(S,T) sums Aᵤᵥνᵤνᵥ over u ∈ S, v ∈ T.
+**Definition.** Let A be the adjacency matrix of a finite graph, λ₁ its largest eigenvalue, and ν a nonnegative unit eigenvector for λ₁. The Perron weight of a vertex set S is ν(S), the sum of νᵤ² over u in S. The weighted edge count e(S,T) is the sum of Aᵤᵥνᵤνᵥ over u in S and v in T.
 
-**Problem.** For any vertex sets S and T, \|e(S, T) − λ₁ν(S)ν(T)\| ≤ λ √(ν(S)ν(Sᶜ)ν(T)ν(Tᶜ)), where λ is the largest absolute value of the other eigenvalues.
+**Problem.** For any vertex sets S and T, \|e(S, T) − λ₁ν(S)ν(T)\| ≤ λ √(ν(S)ν(Sᶜ)ν(T)ν(Tᶜ)). Here λ is the largest absolute value of the other eigenvalues, and Sᶜ is the complement of S.
 
 **How the definition helps.** With these weights, e(S,T) is the bilinear form of A on the restrictions of ν to S and T, and their parts along ν give the main term λ₁ν(S)ν(T) (our own). The other parts are orthogonal to ν, where A has norm λ, and their lengths are √(ν(S)ν(Sᶜ)) and √(ν(T)ν(Tᶜ)).
 
@@ -4097,11 +4079,11 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05C48 (Expander graphs), 05C50. arXiv cs.DS, math.CO. Level 4: research.
 
-**Definition.** The vertex expansion ψ of a finite graph on n vertices is the least ratio \|N(S) ∖ S\|/\|S\| over vertex sets S with 1 ≤ \|S\| ≤ n/2. The reweighted eigenvalue λ₂\* is the largest second-smallest Laplacian eigenvalue over nonnegative edge weights that give each vertex weighted degree at most one.
+**Definition.** The vertex expansion ψ of a graph on n vertices is the least ratio \|∂S\|/\|S\| over nonempty vertex sets S with at most n/2 vertices. Here ∂S is the set of vertices outside S with a neighbour in S. The reweighted eigenvalue λ₂\* is the largest second-smallest Laplacian eigenvalue over nonnegative edge weights that give each vertex weighted degree at most one.
 
 **Problem.** For a finite graph with maximum degree d ≥ 2, ψ²/log d ≲ λ₂\* ≲ ψ, with absolute implied constants.
 
-**How the definition helps.** Optimizing over edge weights gives one spectral number to compare with vertex expansion (our own explanation). The paper's Cheeger inequality improves the earlier bound of Olesker-Taylor and Zanetti, replacing the logarithm of the vertex count by log d.
+**How the definition helps.** The cap on weighted degree makes the edge weight leaving a set S at most \|∂S\| (our own). So the indicator of the best set S, as a test vector, gives λ₂\* ≤ 2ψ (our own). The lower bound ψ²/log d is the hard part of the paper's Cheeger inequality.
 
 **Paper or page:** [Cheeger Inequalities for Vertex Expansion and Reweighted Eigenvalues](https://arxiv.org/abs/2203.06168). It says: “Recently, Olesker-Taylor and Zanetti discovered a Cheeger-type inequality ψ²/log\|V\| ≲ λ₂\* ≲ ψ connecting the vertex expansion ψ of a graph G=(V,E) and the maximum reweighted second smallest eigenvalue λ₂\* of the Laplacian matrix.”
 
@@ -4115,11 +4097,11 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C80. arXiv math.CO, math.SP. Level 4: research.
 
-**Definition.** A graphon W, a symmetric measurable function from \[0,1\]² to \[0,1\], acts on L²\[0,1\] by sending f to x ↦ ∫ W(x,y)f(y) dy. Two graphons are cospectral if their operators have the same nonzero eigenvalues with multiplicity. The k-cycle density, the integral of W(x₁,x₂)W(x₂,x₃)⋯W(xₖ,x₁), is the trace of the kth power, the sum of λᵏ over these eigenvalues.
+**Definition.** A graphon W, a symmetric measurable function from \[0,1\]² to \[0,1\], acts on L²\[0,1\] by sending f to x ↦ ∫ W(x,y)f(y) dy. Two graphons are cospectral if their operators have the same nonzero eigenvalues with multiplicity. The k-cycle density of W is the integral of W(x₁,x₂)W(x₂,x₃)⋯W(xₖ,x₁) over \[0,1\]ᵏ.
 
 **Problem.** Two graphons are cospectral exactly when their k-cycle densities agree for every k &gt; 3. Equality for infinitely many odd and infinitely many even k already suffices.
 
-**How the definition helps.** Each cycle density is a power sum of the nonzero eigenvalues, so cospectral graphons have equal cycle densities (our own explanation). The converse is the work: one proves that these power sums determine the nonzero eigenvalues with multiplicity.
+**How the definition helps.** The k-cycle density is the trace of the kth power of the operator, which is the sum of λᵏ over its nonzero eigenvalues λ (our own explanation). So cospectral graphons have equal cycle densities. The converse is the work: one proves that these power sums determine the nonzero eigenvalues with multiplicity.
 
 **Paper or page:** [On cospectral graphons](https://arxiv.org/abs/2411.13229v1), [On cospectral graphons](https://arxiv.org/abs/2411.13229v1), [On cospectral graphons](https://arxiv.org/abs/2411.13229v1). It says: “As in the graph case, we give three equivalent definitions: by equality of spectra, by equality of cycle densities, and by a unitary transformation.”
 
@@ -4133,11 +4115,11 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 35P30. arXiv math.SP, math.CO. Level 4: research.
 
-**Definition.** The 1-Laplacian uses absolute values instead of squares: I(x) sums \|xᵤ − xᵥ\| over edges uv, and J(x) sums deg(v)\|xᵥ\| over vertices. A real λ is an eigenvalue if 0 ∈ ∂I(x) − λ∂J(x) for some nonzero x, with ∂ the convex subdifferential. For nonempty S with at most half the total degree, the Cheeger constant minimizes I/J on the indicator of S: cut size over degree sum.
+**Definition.** On a finite graph, let I(x) be the sum of \|xᵤ − xᵥ\| over edges uv, and J(x) the sum of deg(v)\|xᵥ\| over vertices v. A real λ is a 1-Laplacian eigenvalue if 0 ∈ ∂I(x) − λ∂J(x) for some nonzero x, with ∂ the subdifferential, which generalises the gradient. The Cheeger constant is the least ratio of cut size to degree sum over nonempty vertex sets S with at most half the total degree.
 
 **Problem.** For every finite connected graph with at least two vertices, the first positive 1-Laplacian eigenvalue equals its Cheeger constant.
 
-**How the definition helps.** The coarea formula writes I(x) as an integral of cut sizes of the threshold sets of x (our own explanation). So if x has degree-weighted median zero, then I(x)/J(x) is at least the Cheeger constant (our own). The graph 1-Laplacian Cheeger theorem then identifies the Cheeger constant with the first positive eigenvalue.
+**How the definition helps.** On the indicator of S, I is the cut size and J is the degree sum, so the Cheeger constant is a least value of I/J (our own). The coarea formula writes I(x) as an integral of cut sizes of the threshold sets of x (our own explanation). So I(x)/J(x) is at least the Cheeger constant whenever x has degree-weighted median zero (our own). The graph 1-Laplacian Cheeger theorem then shows that the first positive eigenvalue is this least value.
 
 **Paper or page:** [Spectrum of the 1-Laplacian and Cheeger's constant on graphs](https://arxiv.org/abs/1412.1150), [Spectrum of the 1-Laplacian and Cheeger's constant on graphs](https://arxiv.org/abs/1412.1150). It says: “Cheeger's constant, which has only some upper and lower bounds in linear spectral theory, equals to the first non-zero Δ₁ eigenvalue for connected graphs.”
 
@@ -4152,9 +4134,9 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C30, 05C05. arXiv math.CO. Level 4: research.
 
-**Definition.** The weighted Laplacian L is the diagonal matrix of weighted degrees minus the weighted adjacency matrix. It admits a triangular rank-one perturbation if L + uvᵀ is triangular for some vectors u, v and vertex order. Then det(L + uvᵀ) is the product of its diagonal entries.
+**Definition.** The weighted Laplacian L of a finite graph is the diagonal matrix of weighted degrees minus the weighted adjacency matrix. It admits a triangular rank-one perturbation if L + uvᵀ is triangular for some vectors u, v and some order of the vertices.
 
-**Problem.** If L + uvᵀ is triangular and ∑u and ∑v are nonzero, the weighted spanning-tree count is its diagonal product divided by (∑u)(∑v). Threshold and Ferrers graphs admit such perturbations, which gives short proofs of their spanning-tree formulas.
+**Problem.** If L + uvᵀ is triangular and the entry sums ∑u and ∑v are nonzero, the weighted spanning-tree count is its diagonal product divided by (∑u)(∑v). Threshold and Ferrers graphs admit such perturbations, which gives short proofs of their spanning-tree formulas.
 
 **How the definition helps.** The matrix-tree theorem gives det(L + uvᵀ) = τ(∑u)(∑v), with τ the weighted spanning-tree count (our own), and triangularity makes this determinant the diagonal product. The work is to find the vertex order and the two vectors. The paper finds them for threshold and Ferrers graphs, and shows they exist exactly for special 2-threshold graphs.
 
@@ -4189,11 +4171,11 @@ $$x + y = z$”
 
 *True by definition. Confidence: medium.* MSC 05C60 (Isomorphism problems in graph theory (reconstruction conjecture, etc.) and homomorphisms (subgraph embedding, etc.)), 05C20, 05C22. arXiv math.CO. Level 4: research.
 
-**Definition.** Turn an oriented bipartite graph with parts U and W into a signed graph: an arc from U to W gets sign +, and an arc from W to U gets sign −. Then pushing a vertex set X, which reverses every arc between X and the rest, is exactly switching X, which negates the signs of those edges.
+**Definition.** An oriented bipartite graph with parts U, W becomes a signed graph: arcs from U to W get +, the others get −. Pushing a vertex set X reverses every arc between X and the rest. Switching X in a signed graph negates the sign of every edge between X and the rest.
 
-**Problem.** A vertex map between two oriented bipartite graphs is a pushable homomorphism exactly when it is a homomorphism of their signed graphs. A signed homomorphism preserves edges and signs after some switching.
+**Problem.** A vertex map between two oriented bipartite graphs is a pushable homomorphism exactly when it is a homomorphism of their signed graphs. A pushable homomorphism preserves arcs after some pushing, and a signed homomorphism preserves edges and signs after some switching.
 
-**How the definition helps.** Each push of the source is the switch of the same vertex set, so the two existence tests match (our own argument). The map may exchange the target parts on a connected component, which reverses every sign there. Switching one whole bipartition class of that component corrects this.
+**How the definition helps.** Reversing an arc changes its sign, so each push of the source is the switch of the same vertex set, and the two existence tests match (our own argument). The map may exchange the target parts on a connected component, which reverses every sign there. Switching one whole bipartition class of that component corrects this.
 
 **Paper or page:** [On fundamental results for pushable homomorphisms of oriented graphs](https://arxiv.org/abs/2310.07227v2), [On fundamental results for pushable homomorphisms of oriented graphs](https://arxiv.org/abs/2310.07227v2). It says: “We build a one-to-one correspondence between the equivalence classes of oriented and signed bipartite graphs.”
 
@@ -4207,11 +4189,11 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05C60 (Isomorphism problems in graph theory (reconstruction conjecture, etc.) and homomorphisms (subgraph embedding, etc.)), 68R10. arXiv cs.DS, cs.DM. Level 4: research.
 
-**Definition.** Describe a graph G by its homomorphism counts Hom(F,G), the numbers of vertex maps from F to G that send edges to edges, one count for each graph F. Two graphs are homomorphism-indistinguishable over a class when these counts agree for every F in the class.
+**Definition.** The homomorphism count Hom(F,G) is the number of vertex maps from a graph F to a graph G that send edges to edges. Two graphs G and H are homomorphism-indistinguishable over a class of graphs when Hom(F,G) = Hom(F,H) for every F in the class.
 
 **Problem.** Colour refinement starts with one colour and repeatedly recolours each vertex by its old colour and the multiset of its neighbours' colours. It fails to distinguish two finite graphs exactly when they are homomorphism-indistinguishable over finite trees.
 
-**How the definition helps.** After k rounds, a vertex colour records the tree of walks of length k from it, and tree homomorphism counts carry the same information (our own summary). The proof of the equivalence uses Lovász's theory of homomorphism counts. The paper lifts this to treewidth k and the k-dimensional Weisfeiler–Leman algorithm.
+**How the definition helps.** After k rounds, a vertex colour records the tree of walks of length k from it, and tree homomorphism counts carry the same information (our own summary). The proof of the equivalence uses Lovász's theory of homomorphism counts.
 
 **Paper or page:** [Lovász Meets Weisfeiler and Leman](https://arxiv.org/abs/1802.08876). It says: “We prove that two graphs G and H are indistinguishable by the color refinement algorithm if and only if, for all trees T, the number Hom(T,G) of homomorphisms from T to G equals the corresponding number Hom(T,H) for H.”
 
@@ -4225,7 +4207,7 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05C63 (Infinite graphs), 05C20, 05C45. arXiv math.CO. Level 4: research.
 
-**Definition.** A cut is the set of edges with exactly one endpoint in a chosen vertex set. A cycle partition puts every edge in exactly one finite cycle, and each finite cycle crosses every cut an even number of times.
+**Definition.** A cut of a graph is the set of edges with exactly one endpoint in a chosen vertex set. A cycle partition of a graph is a partition of its edge set into finite cycles.
 
 **Problem.** An undirected graph admits a cycle partition exactly when each finite cut has even size.
 
@@ -4243,15 +4225,15 @@ $$x + y = z$”
 
 *Rules out counterexamples.* MSC 05C65 (Hypergraphs), 05C35. arXiv math.CO. Level 4: research.
 
-**Definition.** An r-uniform hypergraph F covers pairs when every two of its vertices lie in a common edge. So in a blow-up, where each vertex becomes a class of copies, a copy of F uses distinct classes, and blow-ups of F-free hypergraphs stay F-free. The Lagrangian density is the supremum, over F-free hypergraphs and vertex weights summing to one, of r! times the sum over edges of the weight products.
+**Definition.** An r-uniform hypergraph F covers pairs when every two of its vertices lie in a common edge. Give the vertices of an F-free r-uniform hypergraph nonnegative weights that sum to one, and add up the weight products of its edges. The Lagrangian density of F is the supremum of r! times this sum, over all such hypergraphs and weights.
 
 **Problem.** If an r-uniform hypergraph F covers pairs, its Turán density equals its Lagrangian density. The Turán density is the limiting largest edge fraction of F-free hypergraphs.
 
-**How the definition helps.** Blow up an F-free hypergraph with class sizes proportional to the weights: it stays F-free, and its edge density tends to r! times the weighted sum (our own). Uniform weights give the reverse bound (our own). Without pair coverage equality fails: graphs without a two-edge path are matchings of density zero, but one edge with equal weights gives one half (our own).
+**How the definition helps.** Pair coverage makes a copy of F in a blow-up use distinct classes, so blow-ups of F-free hypergraphs stay F-free (our own). Blow up an F-free hypergraph, replacing each vertex by a class of copies with sizes proportional to the weights: its edge density tends to r! times the weighted sum (our own). Uniform weights give the reverse bound (our own). Without pair coverage equality fails: graphs without a two-edge path are matchings of density zero, but one edge with equal weights gives one half (our own).
 
 **Paper or page:** [Lagrangian densities of some 3-uniform hypergraphs](https://arxiv.org/abs/2209.13250v1). It says: “In particular, if F covers pairs, then π(F) = πλ(F).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Vertex-extendability reduces hypergraph stability to checking one vertex
 
@@ -4261,7 +4243,7 @@ $$x + y = z$”
 
 **Definition.** Fix an r-uniform forbidden family with Turán density π and a target class C. The family is vertex-extendable if some ε &gt; 0 and N make every family-free H on n ≥ N vertices with minimum degree ≥ (π/(r−1)! − ε)n<sup>(r−1)</sup> pass a test. The test: if H − v lies in a member of C for some vertex v, then H does too.
 
-**Problem.** Suppose the forbidden family has positive Turán density, blowing up vertices keeps hypergraphs free of it, and the target class is closed under deleting vertices. Then symmetrized stability and vertex-extendability together give minimum-degree stability.
+**Problem.** Suppose the forbidden family has positive Turán density, blowing up vertices keeps hypergraphs free of it, and the target class is closed under deleting vertices. Then symmetrized stability and vertex-extendability together give minimum-degree stability: for some ε and N, every such H lies in a member of C.
 
 **How the definition helps.** Vertex-extendability means a failure of the target structure cannot hide behind one deleted vertex (our own explanation). The paper’s stability theorem combines this one-vertex test with stability for symmetrized hypergraphs to give minimum-degree stability.
 
@@ -4277,11 +4259,11 @@ $$x + y = z$”
 
 *True by definition.* MSC 05C69 (Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)), 05C70. arXiv math.CO. Level 4: research.
 
-**Definition.** On a finite graph, fix nonnegative integer caps u(v) and bounds k(v), and use integer labels 0 ≤ f(v) ≤ u(v). A packing needs f(N\[v\]) ≤ k(v) at every vertex v, where N\[v\] is v with its neighbours and f(N\[v\]) the sum of labels there, and a domination function needs f(N\[v\]) ≥ k(v). The complement u(v) − f(v) is again a label, and its sum over N\[v\] is u(N\[v\]) − f(N\[v\]).
+**Definition.** Fix integer caps u(v) ≥ 0 and bounds k(v) on a finite graph, and label each vertex by an integer f(v) from 0 to u(v). The labeling is a packing if the sum f(N\[v\]) of labels on v and its neighbours is at most k(v) for every v. It is a domination function if every f(N\[v\]) ≥ k(v), and its complement is the labeling u − f.
 
 **Problem.** Put k′(v) = u(N\[v\]) − k(v), and let u(V) be the sum of all caps. Then the largest total of a packing for bounds k equals u(V) minus the smallest total of a domination function for bounds k′.
 
-**How the definition helps.** Complementing labels turns each packing for k into a domination function for k′ and back, because u(N\[v\]) − f(N\[v\]) ≥ k′(v) exactly when f(N\[v\]) ≤ k(v) (our own). The totals of f and its complement add to u(V), so the largest of one is u(V) minus the smallest of the other.
+**How the definition helps.** The complement of f has sum u(N\[v\]) − f(N\[v\]) on v and its neighbours, which is at least k′(v) exactly when f(N\[v\]) ≤ k(v) (our own). So complementing turns each packing for k into a domination function for k′ and back. The totals of f and its complement add to u(V), so the largest of one is u(V) minus the smallest of the other.
 
 **Paper or page:** [A unified approach for domination and packing problems in graphs](https://arxiv.org/abs/2501.14789v1), [A unified approach for domination and packing problems in graphs](https://arxiv.org/abs/2501.14789v1). It says: “Interestingly, their associated optimization problems turn out to be equivalent, providing insight to explain the observed coincidences in computational complexity results for graph classes”
 
@@ -4297,7 +4279,7 @@ $$x + y = z$”
 
 **Definition.** A unimodular matching is a random set of edges with no common endpoints whose joint law with an edge-rooted tree makes the root edge typical. That is, for every nonnegative invariant transport, the root's expected mass sent equals its expected mass received. An optimal one maximizes the expected weight of the root edge counted when matched, among such laws with the given weighted tree.
 
-**Problem.** Take an edge-rooted unimodular Bienaymé–Galton–Watson tree whose offspring law has finite mean. Independently of the tree, give its edges independent identically distributed integrable weights with an atomless law. Then an optimal unimodular matching exists and its law is unique.
+**Problem.** On an edge-rooted unimodular Bienaymé–Galton–Watson tree whose offspring law has finite mean, put independent edge weights with one integrable atomless law, independent of the tree. Then an optimal unimodular matching exists and its law is unique.
 
 **How the definition helps.** On an infinite tree the total matched weight can be infinite or undefined, so the definition optimizes the expected matched weight at a typical edge instead (our own explanation). The mass transport condition makes this root quantity stand for the whole matching. The paper’s optimal matching theorem supplies existence and uniqueness in law.
 
@@ -4315,7 +4297,7 @@ $$x + y = z$”
 
 **Definition.** The bidimensionality of a vertex set X is the largest k such that the graph has a k by k grid minor rooted on X, or zero if there is none. Rooted means the grid vertices get disjoint connected branch sets that each meet X, with an edge between the sets of adjacent grid vertices.
 
-**Problem.** Every graph excluding Kₖ as a minor has a tree decomposition with the following property. In each part, deleting a vertex set of bounded bidimensionality leaves a graph embeddable in a surface of bounded Euler genus. Both bounds depend only on k.
+**Problem.** Every graph that excludes Kₖ as a minor has a tree decomposition with the following property. In each part, deleting a vertex set of bounded bidimensionality leaves a graph embeddable in a surface of bounded Euler genus, and both bounds depend only on k.
 
 **How the definition helps.** One set of bounded bidimensionality per part replaces the separate lists of apices and vortices (our own reading). The paper’s version of the Graph Minors Structure Theorem supplies the decomposition and both bounds.
 
@@ -4387,9 +4369,9 @@ $$x + y = z$”
 
 *Makes the theorem clean to state or prove.* MSC 05E05 (Symmetric functions and generalizations), 06A11, 16T05. arXiv math.CO. Level 4: research.
 
-**Definition.** A double poset is a finite set E with two strict partial orders. Its generating function sums the monomial ∏ x\_φ(e) over all maps φ from E to positive integers that weakly increase along the first order and strictly increase on pairs reversed by the second order.
+**Definition.** A double poset is a finite set E with two strict partial orders. An E-partition maps E to the positive integers, weakly increasing along the first order and strictly where the second order reverses it. The generating function of the double poset is the sum, over all E-partitions φ, of the product of the variables x\_φ(e) for e in E.
 
-**Problem.** If the second order is total, the antipode sends the generating function to (−1)<sup>\|E\|</sup> times the generating function with the first order reversed.
+**Problem.** If the second order is total, the antipode sends the generating function to (−1)<sup>\|E\|</sup> times the generating function with the first order reversed. The antipode is the map that plays the role of the inverse in the Hopf algebra of quasisymmetric functions.
 
 **How the definition helps.** Reversing the first order gives another double poset, so the answer is again a generating function of the same kind (our own explanation). The Malvenuto–Reutenauer antipode formula supplies the sign and this identification.
 
@@ -4407,13 +4389,13 @@ $$x + y = z$”
 
 **Definition.** Let a cyclic group of order m, generated by g, act on a finite set X, and let ω be a primitive m-th root of unity. A polynomial f exhibits cyclic sieving if f(ωʲ) is the number of points of X fixed by gʲ, for every integer j.
 
-**Problem.** For each divisor d of m, sum μ(d/j)f(ωʲ) over positive divisors j of d, using the Möbius function μ. Cyclic sieving requires every such sum to be nonnegative. Nonnegative integer evaluations at roots of unity alone do not suffice.
+**Problem.** If f exhibits cyclic sieving, then for each divisor d of m the sum of μ(d/j)f(ωʲ) over the divisors j of d is nonnegative, where μ is the Möbius function. So nonnegative integer values of f at the roots of unity do not suffice for cyclic sieving.
 
 **How the definition helps.** The points fixed by gʲ are those in orbits whose size divides j, so Möbius inversion makes the sum the number of points in orbits of size d (our own argument). For m = 4, the polynomial 4 + 2q + 2q³ takes the values 8, 4, 0, 4 at 1, i, −1, −i. This is impossible, since the 4 points fixed by g would also be fixed by g².
 
 **Paper or page:** [Skew Schur polynomials and cyclic sieving phenomenon](https://arxiv.org/abs/2112.12394v3). It says: “Then there exists an action of a cyclic group C of order m on X such that (X, C, f(q)) exhibits the cyclic sieving phenomenon if and only if for each d ∣ m, ∑\[j ∣ d\] μ(d/j)f(ωₘʲ) ≥ 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A useless edge makes both path complexes cones, hence contractible
 
@@ -4421,11 +4403,11 @@ $$x + y = z$”
 
 *True by definition.* MSC 05E45 (Combinatorial aspects of simplicial complexes), 05C38. arXiv math.CO, math.AT. Level 4: research.
 
-**Definition.** Fix vertices s ≠ t in a digraph. An edge is useless if no directed s-to-t path uses it, so adding it to or removing it from an edge set never changes whether that set contains such a path. The path-free complex has the edge sets containing no such path, and the path-missing complex has those whose complement contains one.
+**Definition.** Fix vertices s ≠ t in a finite digraph. An edge is useless if no directed path from s to t uses it. The path-free complex has the edge sets containing no such path, and the path-missing complex has those whose complement contains one.
 
 **Problem.** If the graph has a useless edge e and some directed path from s to t, then both complexes are cones with apex e. So both complexes are contractible.
 
-**How the definition helps.** Adding e to a face of either complex leaves a face, so every face joins with e, which is what a cone with apex e means (our own explanation). A cone is contractible.
+**How the definition helps.** Adding or removing a useless edge e never changes whether an edge set contains a directed path from s to t. So adding e to a face of either complex leaves a face, which is what a cone with apex e means (our own explanation). A cone is contractible.
 
 **Paper or page:** [The path-missing and path-free complexes of a directed graph](https://arxiv.org/abs/2102.07894v3). It says: “Assume that G has a useless edge e. Then, both 𝒫ℱ(G) and 𝒫ℳ(G) are cones with apex e.”
 
@@ -4439,9 +4421,9 @@ $$x + y = z$”
 
 *True by definition.* MSC 05E45 (Combinatorial aspects of simplicial complexes), 05C50, 55U10. arXiv math.CO, math.AT. Level 4: research.
 
-**Definition.** On the real p-chains of a positively weighted finite simplicial complex, let P be the orthogonal projection, in the weighted inner product, onto the complement of the kernel of the boundary map. The effective resistance of a p-simplex σ is r(σ) = P(σ,σ)/w(σ), so w(σ)r(σ) is a diagonal entry of P.
+**Definition.** Let a finite simplicial complex have a positive weight w(σ) on each p-simplex σ. Let P be the orthogonal projection of real p-chains, in the weighted inner product, onto the orthogonal complement of the kernel of the boundary map. The effective resistance of σ is r(σ) = P(σ,σ)/w(σ), where P(σ,σ) is the diagonal entry of P at σ.
 
-**Problem.** For a finite weighted simplicial complex and each degree p, the sum of w(σ)·r(σ) over all p-simplices σ equals the rank of the boundary map. Here w(σ) is the weight and r(σ) the effective resistance of σ. For a graph and p = 1 this is Foster's theorem: the sum equals the number of vertices minus the number of connected components.
+**Problem.** For a finite weighted simplicial complex and each degree p, the sum of w(σ)·r(σ) over all p-simplices σ equals the rank of the boundary map on p-chains. For a graph and p = 1 this is Foster's theorem: the sum equals the number of vertices minus the number of connected components.
 
 **How the definition helps.** The sum of w(σ)r(σ) is the trace of P, and the trace of a projection is its rank (our own explanation). That rank is the codimension of the boundary kernel, which is the rank of the boundary map. The paper’s resistance operator theorem supplies the projection formula.
 

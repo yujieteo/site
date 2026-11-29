@@ -4,7 +4,7 @@
 
 *True by definition.* MSC 86A10 (Meteorology and atmospheric physics), 86A05. arXiv physics.ao-ph. Level 2: later undergraduate.
 
-**Definition.** In a resting fluid with density ρ(z) at height z, N² = −gρ′(z)/ρ₀ is the buoyant restoring acceleration per unit height on a parcel that is lifted while keeping its density (our own). Here g is gravitational acceleration and ρ₀ is a constant positive reference density for inertia.
+**Definition.** In a resting fluid with density ρ(z) at height z, the squared buoyancy frequency is N² = −gρ′(z)/ρ₀. Here g is gravitational acceleration and ρ₀ is a constant positive reference density for inertia. The quantity N² is the buoyant restoring acceleration per unit height on a parcel that is lifted while keeping its density (our own).
 
 **Problem.** For small vertical parcel displacements in this model, N² &gt; 0 gives oscillations. If N² &lt; 0, the linear equation has an exponentially growing solution.
 
@@ -12,7 +12,7 @@
 
 **Wikipedia:** [Brunt–Väisälä frequency](https://en.wikipedia.org/wiki/Brunt%E2%80%93V%C3%A4is%C3%A4l%C3%A4_frequency). It says: “the displacement z′ has oscillating solutions (and N gives our angular frequency).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Geopotential height absorbs varying gravity
 
@@ -28,7 +28,7 @@
 
 **Wikipedia:** [Geopotential height](https://en.wikipedia.org/wiki/Geopotential_height). It says: “the simplification obtained by assuming a constant value of gravitational acceleration is the sole reason for defining the geopotential altitude.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Potential temperature survives adiabatic motion
 
@@ -44,7 +44,7 @@
 
 **Wikipedia:** [Potential temperature](https://en.wikipedia.org/wiki/Potential_temperature). It says: “Potential temperature is conserved for all dry adiabatic processes”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Authalic latitude preserves ellipsoid area
 
@@ -52,9 +52,9 @@
 
 *True by definition.* MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate.
 
-**Definition.** The authalic latitude of a point on an ellipsoid of revolution is the latitude, in the same hemisphere, on a sphere of equal total area whose band from the equator has the same area as the point's band on the ellipsoid. Longitude stays the same.
+**Definition.** Take an ellipsoid of revolution and a sphere of equal total area. On either surface, the band of a latitude is the part between the equator and that latitude. The authalic latitude of an ellipsoid point is the sphere latitude, in the same hemisphere, whose band has the same area as the point’s.
 
-**Problem.** The authalic latitude map preserves area, so composing it with a spherical equal-area projection gives an equal-area ellipsoid map.
+**Problem.** The map that sends each ellipsoid point to the sphere point with its authalic latitude and the same longitude preserves area. Composing it with a spherical equal-area projection gives an equal-area map of the ellipsoid.
 
 **How the definition helps.** Matching band areas from the equator matches every latitude band by subtraction, and rotational symmetry splits each band by longitude in proportion (our own). So all latitude-longitude rectangles keep their area, and those rectangles determine area (our own).
 
@@ -88,11 +88,11 @@
 
 *True by definition.* MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate.
 
-**Definition.** The spherical Mercator map uses longitude as its horizontal coordinate and the integral of the secant of latitude from the equator as its vertical coordinate. This stretches north–south distances by the same factor, the secant of latitude, as east–west distances, so the map preserves angles (our own).
+**Definition.** The spherical Mercator map uses longitude as its horizontal coordinate and the integral of the secant of latitude from the equator as its vertical coordinate.
 
 **Problem.** A course that keeps a constant angle to geographic north maps to a straight line when longitude runs continuously across the map edges.
 
-**How the definition helps.** Since the map preserves angles, a course at a fixed angle to north crosses the vertical meridian lines at that same fixed angle (our own). A curve that meets parallel straight lines at a fixed angle is itself straight (our own).
+**How the definition helps.** The map stretches north–south distances by the secant of latitude, the same factor as east–west distances, so it preserves angles (our own). A course at a fixed angle to north therefore crosses the vertical meridian lines at that same fixed angle (our own). A curve that meets parallel straight lines at a fixed angle is itself straight (our own).
 
 **Wikipedia:** [Mercator projection](https://en.wikipedia.org/wiki/Mercator_projection). It says: “representing rhumb lines as straight lines”
 
@@ -114,7 +114,7 @@
 
 **Wikipedia:** [Geoid](https://en.wikipedia.org/wiki/Geoid). It says: “the geoid is, by definition, a surface upon which the force of gravity is perpendicular everywhere, apart from temporary tidal fluctuations.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Depth integration removes Ekman viscosity
 
@@ -122,15 +122,15 @@
 
 *True by definition.* MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.ao-ph. Level 3: graduate.
 
-**Definition.** Ekman transport is the depth integral of the horizontal ocean current in excess of the interior current, which balances horizontal pressure forces against the effect of Earth's rotation. Integrating over depth replaces the unknown internal friction profile by the stresses at the top and bottom of the layer (our own).
+**Definition.** Ekman transport is the depth integral of the horizontal ocean current in excess of the interior current. The interior current is the one that balances horizontal pressure forces against the effect of Earth’s rotation.
 
 **Problem.** Consider steady, horizontally uniform flow of constant density away from the equator, with zero stress at the layer base. The transport points perpendicular to nonzero surface wind stress, to its right in the Northern Hemisphere and left in the Southern Hemisphere.
 
-**How the definition helps.** With zero stress at the base, the integrated balance says the rotation term, the transport turned by a right angle times the Coriolis parameter, equals surface stress over density (our own). So the transport is perpendicular to the stress, and the sign of the Coriolis parameter puts it to the right in the north and left in the south (our own).
+**How the definition helps.** Integrating the momentum balance over depth replaces the unknown internal friction by the stresses at the top and bottom of the layer (our own). With zero stress at the base, the Coriolis parameter times the transport turned by a right angle equals surface stress over density (our own). So the transport is perpendicular to the stress, on a side set by the sign of the Coriolis parameter, the local rotation strength (our own). That sign is positive in the north and negative in the south, which gives right and left (our own).
 
 **Wikipedia:** [Ekman transport](https://en.wikipedia.org/wiki/Ekman_transport). It says: “If all flow over the Ekman layer is integrated, the net transportation is at 90° to the right (left) of the surface wind”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Shallow-water potential vorticity follows parcels
 
@@ -156,15 +156,15 @@
 
 *Rules out counterexamples.* MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.geo-ph. Level 3: graduate.
 
-**Definition.** Use a flat local model whose Coriolis parameter, the local strength of planetary rotation, is the same nonzero constant everywhere. Then the geostrophic wind is a fixed multiple of the geopotential gradient turned through a right angle (our own).
+**Definition.** An f-plane is a flat local model whose Coriolis parameter, the local strength of planetary rotation, is the same nonzero constant everywhere. The geostrophic wind is the horizontal wind that balances rotation against the pressure force.
 
-**Problem.** Assume the geopotential, the effective gravitational potential per unit mass, has continuous second derivatives on a constant-pressure surface. The horizontal wind that balances rotation against the pressure force then has zero horizontal divergence.
+**Problem.** Assume the geopotential, the effective gravitational potential per unit mass, has continuous second derivatives on a constant-pressure surface. On an f-plane, the geostrophic wind then has zero horizontal divergence.
 
-**How the definition helps.** A gradient turned through a right angle has divergence zero by equality of mixed partial derivatives (our own). If rotation strength varied northward, an eastward geopotential gradient would give a northward wind whose speed varies northward, so the divergence would not vanish (our own).
+**How the definition helps.** On an f-plane the geostrophic wind is a fixed multiple of the geopotential gradient turned through a right angle (our own). A gradient turned through a right angle has divergence zero by equality of mixed partial derivatives (our own). If rotation strength varied northward, an eastward geopotential gradient would give a northward wind whose speed varies northward, so the divergence would not vanish (our own).
 
 **Wikipedia:** [F-plane](https://en.wikipedia.org/wiki/F-plane). It says: “the Coriolis parameter f, which measures the local effect of the planet's rotation, is a constant”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Layer thickness directs thermal wind
 
@@ -172,15 +172,15 @@
 
 *True by definition.* MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.ao-ph. Level 3: graduate.
 
-**Definition.** Geopotential thickness between two fixed pressure surfaces is the upper geopotential minus the lower one, where geopotential is the lifting work per unit mass against gravity.
+**Definition.** Geopotential is the work per unit mass needed to lift air against gravity. Geopotential thickness between two fixed pressure surfaces is the upper geopotential minus the lower one.
 
 **Problem.** Assume gravity balances the vertical pressure force and Earth’s rotation balances the horizontal pressure force. Away from the equator, the upper wind minus the lower wind follows thickness contours wherever their gradient is nonzero.
 
-**How the definition helps.** At each pressure level the balanced wind is the geopotential gradient turned through a right angle and divided by the Coriolis parameter, which is the same at both levels at one place (our own). Subtracting gives the turned thickness gradient over that parameter, which is tangent to the thickness contours (our own).
+**How the definition helps.** At each pressure level the balanced wind is the geopotential gradient turned through a right angle and divided by the Coriolis parameter (our own). The Coriolis parameter, the local strength of Earth’s rotation, is the same at both levels at one place. Subtracting gives the turned thickness gradient over that parameter, which is tangent to the thickness contours (our own).
 
 **Wikipedia:** [Thermal wind](https://en.wikipedia.org/wiki/Thermal_wind). It says: “the thermal wind flows along thickness or temperature contours”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fault-plane swaps preserve moment tensors
 
@@ -188,15 +188,15 @@
 
 *True by definition.* MSC 86A15 (Seismology (including tsunami modeling), earthquakes), 74J15. arXiv physics.geo-ph. Level 3: graduate.
 
-**Definition.** Represent slip on one flat fault in an isotropic elastic solid by the symmetric matrix M = a(nsᵀ + snᵀ), where n is the unit fault normal, s the unit slip direction in the fault, and a the slip strength. The formula treats n and s the same way (our own).
+**Definition.** The moment tensor of slip on a flat fault in an isotropic elastic solid is the symmetric matrix M = a(nsᵀ + snᵀ). Here n is the unit normal to the fault, s is the unit slip direction in the fault plane, and a is the slip strength.
 
-**Problem.** Swapping the fault normal and slip direction leaves the source matrix unchanged. Thus the matrix alone cannot identify which of the two planes slipped.
+**Problem.** Swapping the fault normal and the slip direction leaves the moment tensor unchanged. Thus the moment tensor alone cannot identify which of the two planes slipped.
 
-**How the definition helps.** Swapping n and s exchanges the two terms, so their sum is unchanged (our own). The physical work lies in deriving this matrix from slip across an elastic fault (our own).
+**How the definition helps.** Swapping n and s exchanges the two terms nsᵀ and snᵀ, so their sum is unchanged (our own). The physical work lies in deriving the moment tensor from slip across an elastic fault (our own).
 
 **Wikipedia:** [Focal mechanism](https://en.wikipedia.org/wiki/Focal_mechanism). It says: “It is impossible to determine solely from a focal mechanism which of the nodal planes is the fault plane.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### River order gaps survive pruning
 
@@ -204,11 +204,11 @@
 
 *True by definition.* MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.geo-ph. Level 4: research.
 
-**Definition.** In a binary river tree, headwaters have order one, and a junction takes the larger incoming order, adding one if the two orders match. For i &lt; j, T(i,j) is the expected number of order-i side branches entering order-j branches, per order-j branch.
+**Definition.** The Horton–Strahler order of a binary river tree gives headwaters order one. A junction takes the larger incoming order, adding one if the two orders match. For i &lt; j, the Tokunaga coefficient T(i,j) is the expected number of order-i side branches entering order-j branches, per order-j branch.
 
-**Problem.** Pruning removes headwaters and joins segments left with one input. If the ratios T(i,j) do not depend on the tree's maximum order whenever defined, pruning preserves them exactly when they depend only on j − i.
+**Problem.** Pruning removes headwaters and joins segments left with one input. If the Tokunaga coefficients do not depend on the tree's maximum order, pruning preserves them exactly when T(i,j) depends only on j − i.
 
-**How the definition helps.** Pruning lowers every surviving order by one, so the pruned ratio at (i,j) is the original ratio at (i+1, j+1) (our own). Since the ratios do not depend on maximum order, invariance means they are constant along each diagonal j − i (our own).
+**How the definition helps.** Pruning lowers every surviving order by one, so the pruned coefficient at (i,j) is the original coefficient at (i+1, j+1) (our own). Since the coefficients do not depend on maximum order, invariance means they are constant along each diagonal j − i (our own).
 
 **Paper or page:** [Critical Tokunaga model for river networks](https://arxiv.org/abs/2106.02991v1). It says: “the Toeplitz property Tᵢ,ᵢ₊ₖ = Tₖ and Horton prune-invariance”
 
@@ -223,11 +223,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 86A05 (Hydrology, hydrography, oceanography), 65M08. arXiv physics.ao-ph. Level 4: research.
 
-**Definition.** Describe the flow by its discharge q = hu, the water carried past a point per unit width, and its energy per unit mass E = u²/2 + g(h + b), where h is depth, u velocity, b bed height and g gravity. The scheme reconstructs the flow from q and E, so a steady flow whose depth varies still gives constant data.
+**Definition.** For shallow water of depth h and velocity u over a bed of height b, the equilibrium variables are q and E. The discharge q = hu is the water carried past a point per unit width. The energy per unit mass is E = u²/2 + g(h + b), where g is gravity.
 
 **Problem.** In the paper's frictionless schemes for one-dimensional flow of positive depth, suppose q and E are constant across all cell and point data. Then every stored value has zero time derivative.
 
-**How the definition helps.** Constant q and E give constant reconstructed data, so the discrete transport and bed-slope terms cancel in both update equations (our own). For smooth steady flow, q and E stay constant even where depth and velocity vary (our own).
+**How the definition helps.** The schemes reconstruct the flow from the equilibrium variables, so constant q and E give constant reconstructed data (our own). The discrete transport and bed-slope terms then cancel in both update equations (our own). For smooth steady flow, q and E stay constant even where depth and velocity vary (our own).
 
 **Paper or page:** [A New Approach for Designing Well-Balanced Schemes for the Shallow Water Equations: A Combination of Conservative and Primitive Formulations](https://arxiv.org/abs/2304.07809). It says: “qⱼ = qⱼ₊½ ≡ q̂ = Const, Eⱼ = Eⱼ₊½ ≡ Ê = Const, ∀j”
 
@@ -241,7 +241,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 86A22 (Inverse problems in geophysics). arXiv physics.geo-ph. Level 4: research.
 
-**Definition.** The unknown body D is convex, so it has no hollows, has piecewise smooth boundary, and lies in a known bounded region Ω whose closure has connected exterior. Its density contrast f, the body's density minus the background density, is known, integrable and positive on Ω.
+**Definition.** A body D is convex if it contains the whole segment between any two of its points, so it has no hollows. Here D is unknown, has piecewise smooth boundary, and lies in a known bounded region Ω whose closure has connected exterior. Its density contrast f, the body's density minus the background density, is known, integrable and positive on Ω.
 
 **Problem.** Enclose Ω in a convex domain with analytic boundary. Exact gravity measurements on any nonempty patch of that boundary determine D uniquely.
 

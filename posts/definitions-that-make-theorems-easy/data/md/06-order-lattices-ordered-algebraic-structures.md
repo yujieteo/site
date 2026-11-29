@@ -14,7 +14,7 @@
 
 **Paper or page:** [Lexicographic Order on Pair of Totally Ordered Sets is Total Ordering](https://proofwiki.org/wiki/Lexicographic_Order_on_Pair_of_Totally_Ordered_Sets_is_Total_Ordering). It says: “is a total ordering on S₁ × S₂”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Well-ordering gives strong induction
 
@@ -22,17 +22,17 @@
 
 *Rules out counterexamples.* MSC 06A05 (Total orders). arXiv math.LO. Level 1: early undergraduate.
 
-**Definition.** A well-order is a total order in which every nonempty subset has a least element, so any claim that fails somewhere has a first failure (our own).
+**Definition.** A well-order is a total order in which every nonempty subset has a least element.
 
-**Problem.** A claim about natural numbers holds everywhere if its truth at all smaller numbers implies its truth at each number.
+**Problem.** Let a set be well-ordered, as the natural numbers are. A claim holds at every element if, at each element, its truth at all smaller elements implies its truth there.
 
-**How the definition helps.** At the first failure, all smaller numbers satisfy the claim, so the hypothesis forces the claim there, a contradiction (our own). On the integers, the claim that every integer is nonnegative meets the hypothesis, because every negative integer has a smaller negative one where the claim fails, yet it is false (our own).
+**How the definition helps.** If the claim fails somewhere, the set of failures has a least element, a first failure (our own). At the first failure, all smaller elements satisfy the claim, so the hypothesis forces the claim there, a contradiction (our own). The integers are not well-ordered, and there the claim n ≥ 0 meets the hypothesis, because each negative integer has a smaller one where the claim fails (our own). Yet the claim fails at −1.
 
 **Wikipedia:** [Well-order](https://en.wikipedia.org/wiki/Well-order). It says: “the standard ordering ≤ of the integers is not a well ordering”
 
 **Paper or page:** [Well-Ordered Induction](https://proofwiki.org/wiki/Well-Ordered_Induction). It says: “That is, if a property passes from the initial segment of x to x, then this property is true for all x ∈ A.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### An order isomorphism carries least upper bounds to least upper bounds
 
@@ -40,15 +40,15 @@
 
 *Rules out counterexamples.* MSC 06A06 (Partial orders, general). arXiv math.LO. Level 1: early undergraduate.
 
-**Definition.** An order isomorphism is a bijection f with x ≤ y exactly when f(x) ≤ f(y), so it matches the upper bounds of any set with the upper bounds of its image.
+**Definition.** An order isomorphism between partially ordered sets is a bijection f with x ≤ y exactly when f(x) ≤ f(y).
 
 **Problem.** An order isomorphism preserves every least upper bound and greatest lower bound that exists.
 
-**How the definition helps.** Because f and its inverse both preserve comparisons, the least upper bound goes to the least upper bound, and likewise for lower bounds (our own proof). An order-preserving bijection is not enough. Send the subsets of {1, 2} under inclusion to the same subsets in the total order ∅ &lt; {1} &lt; {2} &lt; {1, 2}; the join of {1} and {2} becomes {2} (our own counterexample).
+**How the definition helps.** Because f and its inverse both preserve comparisons, f matches the upper bounds of any set with the upper bounds of its image (our own proof). So the least upper bound goes to the least upper bound, and likewise for lower bounds (our own proof). An order-preserving bijection is not enough: send the subsets of {1,2} under inclusion to themselves in the chain ∅ &lt; {1} &lt; {2} &lt; {1,2} (our own counterexample). There the join of {1} and {2} is {2}, not {1,2}.
 
 **Paper or page:** [Order Isomorphism Preserves Infima and Suprema](https://proofwiki.org/wiki/Order_Isomorphism_Preserves_Infima_and_Suprema). It says: “Then f preserves infima and suprema.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Antisymmetry makes least elements unique
 
@@ -66,7 +66,7 @@
 
 **Paper or page:** [Smallest Element is Unique](https://proofwiki.org/wiki/Smallest_Element_is_Unique). It says: “If S has a smallest element, then it can have only one.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Longest chains ending at each point give Mirsky’s partition
 
@@ -74,11 +74,11 @@
 
 *True by definition.* MSC 06A06 (Partial orders, general). arXiv math.CO. Level 1: early undergraduate.
 
-**Definition.** In a finite partially ordered set, the height of a point is the number of points in a longest chain, a set of pairwise comparable points, ending at it. Two points of equal height are incomparable, because the larger would extend the other's chain.
+**Definition.** In a finite partially ordered set, the height of a point is the number of points in a longest chain, a set of pairwise comparable points, ending at it.
 
 **Problem.** In a finite partially ordered set, the minimum number of antichains in a partition equals the largest chain size. An antichain is a set of pairwise incomparable points.
 
-**How the definition helps.** Grouping points by height partitions the set into as many antichains as a longest chain has points. Each point of a longest chain needs its own antichain, so no partition uses fewer.
+**How the definition helps.** Two points of equal height are incomparable, because the larger would extend the other's chain. So grouping points by height partitions the set into as many antichains as a longest chain has points. Each point of a longest chain needs its own antichain, so no partition uses fewer.
 
 **Wikipedia:** [Mirsky's theorem](https://en.wikipedia.org/wiki/Mirsky%27s_theorem). It says: “consisting of elements that have equal values of N, is an antichain”
 
@@ -100,7 +100,7 @@
 
 **nLab:** [lower set](https://ncatlab.org/nlab/show/lower+set). It says: “the down set of x is the lower set generated by x.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The order dual gives every order theorem a second theorem free
 
@@ -116,7 +116,7 @@
 
 **Wikipedia:** [Duality (order theory)](https://en.wikipedia.org/wiki/Duality_%28order_theory%29). It says: “The importance of this simple definition stems from the fact that every definition and theorem of order theory can readily be transferred to the dual order.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ties turn preorders into partial orders
 
@@ -132,7 +132,7 @@
 
 **nLab:** [preorder](https://ncatlab.org/nlab/show/preorder). It says: “Then the quotient set P / ∼ is a poset.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cover relations recover finite orders
 
@@ -150,7 +150,7 @@
 
 **Wikipedia:** [Hasse diagram](https://en.wikipedia.org/wiki/Hasse_diagram). It says: “a type of mathematical diagram used to represent a finite partially ordered set”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining transitive closure as the smallest transitive relation gives existence for free
 
@@ -158,11 +158,11 @@
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 03E20. arXiv math.CO, math.LO. Level 1: early undergraduate.
 
-**Definition.** The transitive closure R⁺ of a relation R on S is the smallest transitive relation on S that contains R. It exists because an intersection of transitive relations is transitive, and S × S is one of them.
+**Definition.** The transitive closure R⁺ of a relation R on S is the smallest transitive relation on S that contains R.
 
-**Problem.** Every relation has a transitive closure, and it is the chain relation.
+**Problem.** Every relation R on a set has a transitive closure. It relates x to y exactly when some chain x = a₀ R a₁ R ⋯ R aₙ = y with n ≥ 1 exists.
 
-**How the definition helps.** The intersection of all transitive relations containing R contains R, is transitive and lies in each of them. Positive-length R-chains form a transitive relation containing R, because chains join end to end (our own proof). Induction on length puts every chain in each transitive relation containing R, so R⁺ is the chain relation.
+**How the definition helps.** The intersection of all transitive relations on S containing R is transitive, contains R and lies in each of them, and S × S is one of them. Chains of length n ≥ 1 form a transitive relation containing R, because chains join end to end (our own proof). Induction on length puts every chain in each transitive relation containing R, so R⁺ relates x to y exactly when such a chain exists.
 
 **Paper or page:** [Equivalence of Definitions of Transitive Closure of Relation/Union of Compositions is Smallest](https://proofwiki.org/wiki/Equivalence_of_Definitions_of_Transitive_Closure_of_Relation/Union_of_Compositions_is_Smallest), [Equivalence of Definitions of Transitive Closure of Relation/Finite Chain is Smallest](https://proofwiki.org/wiki/Equivalence_of_Definitions_of_Transitive_Closure_of_Relation/Finite_Chain_is_Smallest). It says: “Then ℛ⁺ is the smallest transitive relation on S that contains ℛ.”
 
@@ -177,17 +177,17 @@
 
 *Rules out counterexamples.* MSC 06B05 (Structure theory of lattices). arXiv math.RA. Level 1: early undergraduate.
 
-**Definition.** A lattice, defined algebraically, has two commutative, associative operations ∧ and ∨ with x ∧ x = x ∨ x = x. The absorption laws x ∧ (x ∨ y) = x and x ∨ (x ∧ y) = x link them. Absorption makes the tests x ∧ y = x and x ∨ y = y equivalent, so they define one order.
+**Definition.** A lattice, defined algebraically, has two commutative, associative operations ∧ and ∨ with x ∧ x = x ∨ x = x. The absorption laws x ∧ (x ∨ y) = x and x ∨ (x ∧ y) = x link them.
 
-**Problem.** The two operations determine one order in which ∧ is greatest lower bound and ∨ is least upper bound.
+**Problem.** In a lattice defined algebraically, x ∧ y = x holds exactly when x ∨ y = y. This relation is a partial order in which ∧ is greatest lower bound and ∨ is least upper bound.
 
-**How the definition helps.** Absorption gives the equivalence of the two tests. Under this order, the operation laws make ∧ the greatest lower bound and ∨ the least upper bound. If both operations take the minimum on {0, 1}, absorption fails and the two tests give opposite orders (our own counterexample).
+**How the definition helps.** If x ∧ y = x, absorption gives x ∨ y = (x ∧ y) ∨ y = y, and the converse is symmetric (our own). Under this order, the operation laws make ∧ the greatest lower bound and ∨ the least upper bound. If both operations take the minimum on {0, 1}, absorption fails and the two tests give opposite orders (our own counterexample).
 
 **nLab:** [lattice](https://ncatlab.org/nlab/show/lattice). It says: “Notice that the absorption laws guarantee that these two descriptions of ≤ agree.”
 
 **Paper or page:** [Structure with Commutative Idempotent Associative Operations satisfying Absorption Laws is Lattice](https://proofwiki.org/wiki/Structure_with_Commutative_Idempotent_Associative_Operations_satisfying_Absorption_Laws_is_Lattice). It says: “Then there exists a unique lattice ordering ≼ on S such that”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Closure under the original operations makes sublattices inherit distributivity
 
@@ -203,7 +203,7 @@
 
 **Wikipedia:** [Lattice (order)](https://en.wikipedia.org/wiki/Lattice_%28order%29). It says: “a subset of L that is a lattice with the same meet and join operations as L.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Product order gives joins and meets coordinate by coordinate
 
@@ -211,9 +211,9 @@
 
 *True by definition.* MSC 06B05 (Structure theory of lattices). arXiv math.LO. Level 1: early undergraduate.
 
-**Definition.** The product of two lattices orders pairs coordinate by coordinate, so a pair bounds two pairs exactly when each coordinate bounds theirs. Its join and meet therefore act in each coordinate.
+**Definition.** The product of two lattices is the set of pairs, ordered coordinate by coordinate: (a, b) ≤ (c, d) when a ≤ c and b ≤ d.
 
-**Problem.** These operations make the product a lattice whose order compares pairs coordinate by coordinate.
+**Problem.** The product of two lattices is a lattice. Its join and meet are taken coordinate by coordinate: (a, b) ∨ (c, d) = (a ∨ c, b ∨ d), and likewise for meets.
 
 **How the definition helps.** The upper bounds of two pairs are the pairs whose coordinates are upper bounds, so the least one takes the join in each coordinate (our own proof). Reversing the comparisons gives the meet.
 
@@ -221,7 +221,7 @@
 
 **Paper or page:** [Simple Order Product of Pair of Ordered Sets is Lattice iff Factors are Lattices](https://proofwiki.org/wiki/Simple_Order_Product_of_Pair_of_Ordered_Sets_is_Lattice_iff_Factors_are_Lattices). It says: “denote the simple (order) product of S₁ and S₂.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The join test makes lattice homomorphisms preserve order
 
@@ -229,15 +229,15 @@
 
 *True by definition.* MSC 06B05 (Structure theory of lattices). arXiv math.LO. Level 1: early undergraduate.
 
-**Definition.** In a lattice, x ≤ y holds exactly when x ∨ y = y, because the least upper bound of x and y is y precisely when x lies below y. So the order is an equation in the join.
+**Definition.** A map f between lattices preserves joins if f(x ∨ y) = f(x) ∨ f(y) for all x and y. A lattice homomorphism preserves joins and meets.
 
-**Problem.** A map between lattices that sends each join to the join of the two images preserves order.
+**Problem.** Every map between lattices that preserves joins also preserves order: x ≤ y implies f(x) ≤ f(y). In particular, every lattice homomorphism preserves order.
 
-**How the definition helps.** A map that preserves joins sends the equation x ∨ y = y to f(x) ∨ f(y) = f(y), which says f(x) ≤ f(y) (our own argument).
+**How the definition helps.** In a lattice, x ≤ y holds exactly when x ∨ y = y, since x ∨ y is the least upper bound of x and y. A map that preserves joins sends the equation x ∨ y = y to f(x) ∨ f(y) = f(y), which says f(x) ≤ f(y) (our own argument).
 
 **Paper or page:** [Semilattice Homomorphism is Order-Preserving](https://proofwiki.org/wiki/Semilattice_Homomorphism_is_Order-Preserving). It says: “is order-preserving.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dedekind completeness is exactly what makes closed bounded sets compact
 
@@ -263,9 +263,9 @@
 
 *Rules out counterexamples.* MSC 06A05 (Total orders), 06B23. arXiv math.CO, math.LO. Level 2: later undergraduate.
 
-**Definition.** An ordered set is Dedekind complete when every nonempty subset that is bounded above has a supremum. The empty set is skipped on purpose: every element bounds it above, so its supremum would be a least element.
+**Definition.** An ordered set is Dedekind complete when every nonempty subset that is bounded above has a supremum. The definition leaves out the empty set on purpose.
 
-**Problem.** In an ordered set S, every element is an upper bound of the empty set, so sup ∅ exists exactly when S has a least element. Hence ℝ, which has no least element, is Dedekind complete only because the definition skips the empty set.
+**Problem.** In an ordered set S, the supremum of the empty set exists exactly when S has a least element. So ℝ, which has no least element, is Dedekind complete only because the definition leaves out the empty set.
 
 **How the definition helps.** Every element bounds ∅ above, so sup ∅ is the least element of the whole order, and a least element is such a supremum. ℝ has no least element, so a definition that included ∅ would exclude ℝ (our own example).
 
@@ -284,11 +284,11 @@
 
 *Rules out counterexamples.* MSC 06A05 (Total orders), 03C15, 03C35. arXiv math.LO. Level 2: later undergraduate.
 
-**Definition.** A linear order is dense when every x &lt; y has some z with x &lt; z &lt; y, and has no endpoints when it has no least and no greatest element. Together these give room above, below and between any finitely many points.
+**Definition.** A linear order is dense when every x &lt; y has some z with x &lt; z &lt; y. It has no endpoints when it has no least and no greatest element.
 
 **Problem.** Every nonempty countable dense linear order without endpoints is isomorphic to the rational numbers. In model theory, the theory of such orders has exactly one countable model.
 
-**How the definition helps.** Back and forth between two such countable orders can always place the next element, because there is always room on the other side. The rationals in \[0, 1\] and in \[0, 1) are countable and dense but have endpoints, so neither is isomorphic to ℚ (our own example). The word nonempty excludes the empty order, which is vacuously dense and without endpoints.
+**How the definition helps.** Density and the absence of endpoints give room above, below and between any finitely many points. So a back-and-forth construction, which matches the elements of two such countable orders one at a time, can always place the next element. The rationals in \[0, 1\] and in \[0, 1) are countable and dense but have endpoints, so neither is isomorphic to ℚ (our own example). The word nonempty excludes the empty order, which is vacuously dense and without endpoints.
 
 **Wikipedia:** [Cantor's isomorphism theorem](https://en.wikipedia.org/wiki/Cantor%27s_isomorphism_theorem). It says: “Cantor's isomorphism theorem states that every two nonempty countable dense unbounded linear orders are order-isomorphic.”
 
@@ -302,7 +302,7 @@
 
 *True by definition.* MSC 06A06 (Partial orders, general). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** Build a bipartite graph with a left and a right copy of each point, and join left x to right y exactly when x &lt; y. A matching, a set of edges with no shared ends, then links points into chains, each edge saying that y follows x.
+**Definition.** From a finite partially ordered set, build a bipartite graph with a left and a right copy of each point. Join left x to right y exactly when x &lt; y. A matching, a set of edges with no shared ends, then links points into chains, each edge saying that y follows x.
 
 **Problem.** In a finite partially ordered set, the largest number of pairwise incomparable points equals the fewest chains needed to partition the set. In a chain, every pair is comparable.
 
@@ -323,11 +323,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 06A07 (Combinatorics of partially ordered sets), 06A11. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** In a locally finite poset, multiply functions on intervals by (f ∗ g)(x, y) = ∑ f(x, z)g(z, y) over x ≤ z ≤ y. The Möbius function μ is the inverse of the zeta function ζ, which is 1 on every interval, so summing over x ≤ y and weighting by μ undo each other.
+**Definition.** A poset is locally finite if every interval, the set of z with x ≤ z ≤ y, is finite. Functions of intervals multiply by (f ∗ g)(x, y) = ∑ f(x, z)g(z, y), summed over x ≤ z ≤ y. The Möbius function μ is the inverse, under this product, of the zeta function ζ, which is 1 on every interval.
 
-**Problem.** Suppose each element has finitely many predecessors, including itself. Then g(y) = ∑ f(x) for every y exactly when f(y) = ∑ μ(x, y)g(x) for every y, summing over x ≤ y throughout. Inclusion–exclusion, classical Möbius inversion and finite difference calculus are special cases.
+**Problem.** Suppose each element of the poset has finitely many elements below it. Then g(y) = ∑ f(x) for every y exactly when f(y) = ∑ μ(x, y)g(x) for every y, where both sums run over x ≤ y.
 
-**How the definition helps.** Summing over x ≤ y is convolution with ζ, so inverting it is convolution with μ. For finite subsets under inclusion, μ(S, T) = (−1)ᵏ with k the size of T ∖ S, and inversion is inclusion–exclusion. For divisibility μ is the classical Möbius function, and for the natural numbers in their usual order inversion is the backward difference.
+**How the definition helps.** Summing f over x ≤ y is the product of f with ζ, so the product with the inverse μ undoes it. For finite subsets under inclusion, μ(S, T) = (−1)ᵏ with k the size of T ∖ S, and inversion is inclusion–exclusion. For divisibility μ is the classical Möbius function, and for the natural numbers in their usual order inversion is the backward difference.
 
 **Wikipedia:** [Incidence algebra](https://en.wikipedia.org/wiki/Incidence_algebra). It says: “whenever S and T are finite subsets of E with S ⊆ T, and Möbius inversion is called the principle of inclusion-exclusion.”
 
@@ -341,7 +341,7 @@
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)). arXiv math.CO, math.CT. Level 2: later undergraduate.
 
-**Definition.** The floor of a real number x is the integer ⌊x⌋ with the same integer lower bounds as x: m ≤ ⌊x⌋ exactly when m ≤ x, for every integer m. This makes floor the upper adjoint of the inclusion of integers into reals.
+**Definition.** The floor of a real number x is the integer ⌊x⌋ with the same integer lower bounds as x. That is, m ≤ ⌊x⌋ exactly when m ≤ x, for every integer m.
 
 **Problem.** For every real x and integer n, ⌊x + n⌋ = ⌊x⌋ + n.
 
@@ -359,11 +359,11 @@
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 18A40. arXiv math.CT, math.RA. Level 2: later undergraduate.
 
-**Definition.** A Galois connection between posets P and Q is a pair of order-reversing maps f : P → Q and g : Q → P with p ≤ g(q) exactly when q ≤ f(p). Its closed elements are those fixed by g∘f in P or by f∘g in Q, and f and g always take closed values, since f∘g∘f = f and g∘f∘g = g.
+**Definition.** Let f map a poset P to a poset Q, and let g map Q back to P, both reversing order. The pair is a Galois connection if p ≤ g(q) exactly when q ≤ f(p), for all p and q. An element of P is closed if g∘f fixes it, and an element of Q is closed if f∘g fixes it.
 
 **Problem.** For every Galois connection, f and g restrict to inverse order-reversing bijections between the closed elements of P and of Q. The fundamental theorem of Galois theory and the correspondence between radical ideals and Zariski-closed sets are instances.
 
-**How the definition helps.** Since every value of f or g is closed, on closed elements f and g undo each other, and both reverse order. For a finite Galois extension, the fundamental theorem of Galois theory says every subgroup and every intermediate field is closed (our own example). Over an algebraically closed field, the strong Nullstellensatz identifies the closed ideals as the radical ideals (our own example).
+**How the definition helps.** The condition gives f∘g∘f = f and g∘f∘g = g, so every value of f or g is closed, and on closed elements f and g undo each other. For a finite Galois extension, the fundamental theorem of Galois theory says every subgroup and every intermediate field is closed (our own example). Over an algebraically closed field, the strong Nullstellensatz identifies the closed ideals as the radical ideals (our own example).
 
 **nLab:** [Galois connection](https://ncatlab.org/nlab/show/Galois+connection), [Galois theory](https://ncatlab.org/nlab/show/Galois+theory), [Zariski topology](https://ncatlab.org/nlab/show/Zariski+topology). It says: “others reserve it for its restriction to its fixed points, where it becomes an adjoint equivalence.”
 
@@ -377,15 +377,15 @@
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 06A06. arXiv math.LO. Level 2: later undergraduate.
 
-**Definition.** Let f map a complete lattice, where every subset has a join, to a partially ordered set, and define g(y) as the join of all inputs x with f(x) ≤ y. When f preserves joins, g(y) is itself such an input, and so the greatest one.
+**Definition.** A right adjoint of a map f between partially ordered sets is a map g with f(x) ≤ y exactly when x ≤ g(y). When f is defined on a complete lattice, where every subset has a join, the candidate g(y) is the join of all x with f(x) ≤ y.
 
-**Problem.** If f preserves all joins, including the empty join, then g is right adjoint to f. This means f(x) ≤ y exactly when x ≤ g(y).
+**Problem.** If f preserves all joins, including the empty join, then the candidate g is a right adjoint of f.
 
 **How the definition helps.** If f preserves joins, f(g(y)) is the join of images that all lie below y, so f(g(y)) ≤ y (our own proof). Then x ≤ g(y) gives f(x) ≤ f(g(y)) ≤ y, since preserving joins implies preserving order. Conversely, every x with f(x) ≤ y lies below g(y) by construction.
 
 **Paper or page:** [All Suprema Preserving Mapping is Lower Adjoint of Galois Connection](https://proofwiki.org/wiki/All_Suprema_Preserving_Mapping_is_Lower_Adjoint_of_Galois_Connection). It says: “Let d: T → S be all suprema preserving mapping.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lower adjoints of Galois connections preserve all existing joins
 
@@ -411,7 +411,7 @@
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 06A06. arXiv math.LO. Level 2: later undergraduate.
 
-**Definition.** A right adjoint of an order-preserving map f is a map g with f(x) ≤ y exactly when x ≤ g(y). Then g(y) must be the greatest x with f(x) ≤ y, so f determines g.
+**Definition.** A right adjoint of an order-preserving map f between partially ordered sets is a map g with f(x) ≤ y exactly when x ≤ g(y).
 
 **Problem.** An order-preserving map between partially ordered sets has at most one right adjoint.
 
@@ -419,7 +419,7 @@
 
 **Paper or page:** [Galois Connection is Unique for Given Lower Adjoint](https://proofwiki.org/wiki/Galois_Connection_is_Unique_for_Given_Lower_Adjoint). It says: “is the unique Galois connection such that d is the lower adjoint”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Taking the diamond isomorphism as the definition of a modular lattice
 
@@ -445,15 +445,15 @@
 
 *True by definition.* MSC 06B23 (Complete lattices, completions). arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** A complete lattice is a partially ordered set in which every subset, ∅ included, has both a join and a meet. The meet of a set is always the join of its lower bounds, whenever that join exists.
+**Definition.** A complete lattice is a partially ordered set in which every subset, ∅ included, has both a join and a meet.
 
 **Problem.** A partially ordered set in which every subset has a join is a complete lattice. Every subset then also has a meet.
 
-**How the definition helps.** Each member of X bounds the lower bounds of X above, so their join lies below each member of X. So that join is itself a lower bound, the greatest one, even when X is empty.
+**How the definition helps.** The meet of a set X is the join of its lower bounds. Each member of X bounds the lower bounds of X above, so their join lies below each member of X. So that join is itself a lower bound, the greatest one, even when X is empty.
 
 **Wikipedia:** [Completeness (order theory)](https://en.wikipedia.org/wiki/Completeness_%28order_theory%29), [Complete lattice](https://en.wikipedia.org/wiki/Complete_lattice). It says: “The best-known example is the existence of all suprema, which is in fact equivalent to the existence of all infima.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### In a complete lattice every order-preserving map has a fixed point
 
@@ -461,11 +461,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 06B23 (Complete lattices, completions), 47H10. arXiv math.CO, math.LO. Level 2: later undergraduate.
 
-**Definition.** A complete lattice is a partially ordered set in which every subset, the empty set included, has a supremum and an infimum. So for any map f, the supremum of all x with x ≤ f(x) exists.
+**Definition.** A complete lattice is a partially ordered set in which every subset, the empty set included, has a supremum and an infimum.
 
 **Problem.** Every order-preserving map f from a complete lattice to itself, one where x ≤ y implies f(x) ≤ f(y), has a fixed point. It even has a least and a greatest fixed point.
 
-**How the definition helps.** Let u be the supremum of all x with x ≤ f(x); each such x gives x ≤ f(x) ≤ f(u), so u ≤ f(u). Then f(u) is also such an x, so f(u) ≤ u, and u is the greatest fixed point, as in Tarski’s fixed-point theorem. The dual construction gives the least fixed point (our own explanation).
+**How the definition helps.** Completeness gives the supremum u of all x with x ≤ f(x), and each such x has x ≤ f(x) ≤ f(u), so u ≤ f(u). Then f(u) is also such an x, so f(u) ≤ u, and u is the greatest fixed point, as in Tarski’s fixed-point theorem. The dual construction gives the least fixed point (our own explanation).
 
 **Wikipedia:** [Knaster–Tarski theorem](https://en.wikipedia.org/wiki/Knaster%E2%80%93Tarski_theorem). It says: “If every order-preserving function f : L → L on a lattice L has a fixed point, then L is a complete lattice.”
 
@@ -480,11 +480,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 06B23 (Complete lattices, completions), 06B05. arXiv math.LO. Level 2: later undergraduate.
 
-**Definition.** For an order-preserving f on a complete lattice and a set S of fixed points, the upper bounds of S form the interval from the join of S to the top. The map f sends this interval into itself, and the interval is again a complete lattice.
+**Definition.** A complete lattice is a partially ordered set in which every subset has a join and a meet. In it, the upper bounds of a set S form an interval: all elements from the join of S up to the top element.
 
-**Problem.** The fixed points of an order-preserving map from a complete lattice to itself form a complete lattice. The join of any set of fixed points is the least fixed point in its interval of upper bounds.
+**Problem.** The fixed points of an order-preserving map from a complete lattice to itself form a complete lattice. The join of a set S of fixed points, taken among the fixed points, is the least fixed point in the interval of upper bounds of S.
 
-**How the definition helps.** If x bounds S above, then f(x) ≥ f(s) = s for every s in S, so f keeps the interval (our own proof). The least-fixed-point theorem on this interval gives the least fixed point above S, which is the join of S among fixed points. Reversing the order gives meets.
+**How the definition helps.** If x bounds S above, then f(x) ≥ f(s) = s for every s in S, so f maps the interval of upper bounds into itself (our own proof). The interval is again a complete lattice, so the least-fixed-point theorem gives a least fixed point above S. This is the join of S among the fixed points, and reversing the order gives meets.
 
 **Paper or page:** [Knaster-Tarski Theorem](https://proofwiki.org/wiki/Knaster-Tarski_Theorem). It says: “Then ⟨F, ≼⟩ is a complete lattice.”
 
@@ -516,9 +516,9 @@
 
 *True by definition.* MSC 06C05 (Modular lattices, Desarguesian lattices), 06B05. arXiv math.LO. Level 2: later undergraduate.
 
-**Definition.** In the lattice of subspaces, the join of A and B is the sum A + B of all a + b with a ∈ A and b ∈ B. The meet is A ∩ B. Because the join consists of explicit sums, the part a can be subtracted from a + b.
+**Definition.** In the lattice of subspaces of a vector space, the join of A and B is the sum A + B. This sum is the set of all a + b with a ∈ A and b ∈ B. The meet is A ∩ B.
 
-**Problem.** The subspaces of any vector space form a modular lattice. If A ⊆ C, then (A + B) ∩ C = A + (B ∩ C).
+**Problem.** The subspaces of any vector space form a modular lattice. That is, if A ⊆ C, then (A + B) ∩ C = A + (B ∩ C).
 
 **How the definition helps.** If a + b lies in C and A ⊆ C, then b = (a + b) − a lies in C, so b ∈ B ∩ C (our own proof). Conversely, an element of A plus an element of B ∩ C lies in both A + B and C.
 
@@ -526,7 +526,7 @@
 
 **Wikipedia:** [Modular lattice](https://en.wikipedia.org/wiki/Modular_lattice). It says: “form a modular lattice.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Distributivity implies modularity by substitution
 
@@ -544,7 +544,7 @@
 
 **Paper or page:** [On complemented, uniquely complemented and uniquely complemented nondistributive lattices (a historical and epistemological note about a mathematical mystery)](https://arxiv.org/abs/2308.04506). It says: “Any distributive lattice is modular.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Distributivity turns a join inequality into the equation irreducibility needs
 
@@ -560,7 +560,7 @@
 
 **Paper or page:** [Join Prime Element iff Join Irreducible in Distributive Lattice](https://proofwiki.org/wiki/Join_Prime_Element_iff_Join_Irreducible_in_Distributive_Lattice). It says: “z is join-prime”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The bottom element is not join-irreducible, so Birkhoff's representation is exact
 
@@ -586,17 +586,17 @@
 
 *True by definition.* MSC 06D05 (Structure and representation theory of distributive lattices). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A lattice satisfies the median form of distributivity if (a∧b)∨(a∧c)∨(b∧c) = (a∨b)∧(a∨c)∧(b∨c) for all a, b, c. Exchanging ∧ and ∨ turns this identity into itself with its two sides swapped.
+**Definition.** A lattice is distributive, in the median form of the definition, if (a∧b)∨(a∧c)∨(b∧c) = (a∨b)∧(a∨c)∧(b∨c) for all a, b, c.
 
 **Problem.** The order dual of a distributive lattice is distributive. Its order is reversed, so meet and join exchange roles.
 
-**How the definition helps.** The dual lattice exchanges meet and join, so it satisfies the same identity. The work lies in the known equivalence of the median identity with the usual distributive law.
+**How the definition helps.** Exchanging ∧ and ∨ turns the median identity into itself with its two sides swapped. The dual lattice exchanges meet and join, so it satisfies the same identity. The work lies in the known equivalence of the median identity with the usual distributive law.
 
 **nLab:** [distributive lattice](https://ncatlab.org/nlab/show/distributive+lattice). It says: “A lattice is distributive if and only if the identity (a ∧ b) ∨ (a ∧ c) ∨ (b ∧ c) = (a ∨ b) ∧ (a ∨ c) ∧ (b ∨ c) is satisfied.”
 
 **Wikipedia:** [Distributive lattice](https://en.wikipedia.org/wiki/Distributive_lattice). It says: “It is a basic fact of lattice theory that the above condition is equivalent to its dual”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Atoms exclude zero, so finite Boolean algebras are power sets
 
@@ -622,15 +622,15 @@
 
 *Rules out counterexamples.* MSC 06E05 (Structure theory of Boolean algebras). arXiv math.LO. Level 2: later undergraduate.
 
-**Definition.** A proper filter is an upward-closed set, closed under pairwise meets, that contains 1 but not 0. It is prime if it contains x or y whenever it contains x ∨ y, so it contains x or ¬x for every x, since x ∨ ¬x = 1.
+**Definition.** A proper filter of a lattice is an upward-closed set, closed under pairwise meets, that contains 1 but not 0. It is prime if it contains x or y whenever it contains x ∨ y.
 
 **Problem.** Every proper prime filter in a Boolean algebra is an ultrafilter, a maximal proper filter.
 
-**How the definition helps.** A prime filter already holds x or ¬x for every x, so any larger filter holds both some x and ¬x, hence their meet 0 (our own proof). In the chain 0 &lt; a &lt; 1, where a has no complement, the prime filter {1} lies inside the proper filter {a, 1} (our own counterexample).
+**How the definition helps.** A prime filter contains x ∨ ¬x = 1, so it contains x or ¬x for every x. So any larger filter contains both x and ¬x for some x, hence their meet 0 (our own proof). In the chain 0 &lt; a &lt; 1, where a has no complement, the prime filter {1} lies inside the proper filter {a, 1} (our own counterexample).
 
 **Paper or page:** [Proper and Prime iff Ultrafilter in Boolean Lattice](https://proofwiki.org/wiki/Proper_and_Prime_iff_Ultrafilter_in_Boolean_Lattice). It says: “F is a proper subset of S and F is a prime filter in B”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Clipping the complement to an interval keeps the interval Boolean
 
@@ -646,7 +646,7 @@
 
 **Wikipedia:** [Inclusion (Boolean algebra)](https://en.wikipedia.org/wiki/Inclusion_%28Boolean_algebra%29). It says: “A Boolean algebra whose carrier set is restricted to the elements in an interval is itself a Boolean algebra.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Distributivity makes complements unique, so negation is an operation
 
@@ -654,7 +654,7 @@
 
 *Rules out counterexamples.* MSC 06E05 (Structure theory of Boolean algebras), 06B05. arXiv math.CO, math.LO. Level 2: later undergraduate.
 
-**Definition.** A complement of an element a in a lattice with least element 0 and greatest element 1 is an element b with a ∧ b = 0 and a ∨ b = 1. In a distributive lattice, meet distributes over join, so a complement b can be split along a ∨ c = 1.
+**Definition.** A bounded lattice has a least element 0 and a greatest element 1. A complement of a is an element b with a ∧ b = 0 and a ∨ b = 1. A lattice is distributive if x ∧ (y ∨ z) = (x ∧ y) ∨ (x ∧ z) for all x, y and z.
 
 **Problem.** In a bounded distributive lattice, each element has at most one complement. So in a Boolean algebra, complementation is a well-defined operation.
 
@@ -662,7 +662,7 @@
 
 **Wikipedia:** [Complemented lattice](https://en.wikipedia.org/wiki/Complemented_lattice). It says: “In bounded distributive lattices, complements are unique.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Maximal proper filters give the ultrafilter extension theorem
 
@@ -678,7 +678,7 @@
 
 **Paper or page:** [Proper Filter is Included in Ultrafilter in Boolean Lattice](https://proofwiki.org/wiki/Proper_Filter_is_Included_in_Ultrafilter_in_Boolean_Lattice). It says: “Then there exists ultrafilter G on L”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Order reversal makes De Morgan’s laws hold for every existing bound
 
@@ -686,15 +686,15 @@
 
 *True by definition. Confidence: medium.* MSC 06E05 (Structure theory of Boolean algebras). arXiv math.LO. Level 2: later undergraduate.
 
-**Definition.** An order-reversing involution is a map ¬ with x ≤ y exactly when ¬y ≤ ¬x, and with ¬¬x = x. It turns the order upside down, so it swaps the upper bounds of a family with the lower bounds of its image. Boolean complementation is such a map.
+**Definition.** An order-reversing involution is a map ¬ with x ≤ y exactly when ¬y ≤ ¬x, and with ¬¬x = x. Boolean complementation is such a map.
 
 **Problem.** Boolean complementation sends any existing join to the meet of the complements. It likewise sends any existing meet to the join of the complements.
 
-**How the definition helps.** Such a map sends the upper bounds of a family one-to-one onto the lower bounds of the complements, so the least upper bound goes to the greatest lower bound (our own proof). The same holds with meets and joins exchanged. The Boolean work is checking that complementation reverses order and that ¬¬x = x.
+**How the definition helps.** An order-reversing involution sends the upper bounds of a family one-to-one onto the lower bounds of the image family. So it sends the least upper bound to the greatest lower bound (our own proof). The same holds with meets and joins exchanged. The Boolean work is checking that complementation reverses order and that ¬¬x = x.
 
 **Paper or page:** [De Morgan's Laws (Boolean Algebras)](https://proofwiki.org/wiki/De_Morgan's_Laws_(Boolean_Algebras)). It says: “¬(a ∨ b) = ¬a ∧ ¬b”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Truth tables count the elements of finitely generated free Boolean algebras
 
@@ -702,7 +702,7 @@
 
 *True by definition. Confidence: medium.* MSC 06E05 (Structure theory of Boolean algebras), 03G05. arXiv math.LO, math.RA. Level 2: later undergraduate.
 
-**Definition.** For finite n, the free Boolean algebra on n generators is the algebra of all truth tables, the functions from {0,1}ⁿ to {0,1}, with pointwise operations and the n coordinate projections as generators.
+**Definition.** A truth table on n inputs is a function from {0,1}ⁿ to {0,1}. For finite n, the free Boolean algebra on n generators is the algebra of all truth tables on n inputs, with pointwise operations. Its generators are the n coordinate projections.
 
 **Problem.** For every nonnegative integer n, the free Boolean algebra on n generators has 2 raised to the power 2ⁿ elements.
 
@@ -710,7 +710,7 @@
 
 **Wikipedia:** [Free Boolean algebra](https://en.wikipedia.org/wiki/Free_Boolean_algebra). It says: “Another way to see why the free Boolean algebra on an n-element set has 2<sup>2<sup>n</sup></sup> elements is to note that each element is a function from n bits to one.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Complementary basic open sets separate ultrafilters
 
@@ -736,17 +736,17 @@
 
 *True by definition.* MSC 06E20 (Ring-theoretic properties of Boolean algebras), 06E05. arXiv math.LO. Level 2: later undergraduate.
 
-**Definition.** In a Boolean ring, where x² = x for every x, the join x ∨ y = x + y + xy lies in the ideal generated by x and y. It multiplies back to each of them: x(x ∨ y) = x and y(x ∨ y) = y.
+**Definition.** A Boolean ring is a ring with x² = x for every x. The join of two elements x and y of a Boolean ring is x ∨ y = x + y + xy.
 
 **Problem.** Every finitely generated ideal of a Boolean ring is principal, meaning that one element generates it.
 
-**How the definition helps.** The join lies in the ideal of x and y, and x and y are multiples of it, so it alone generates that ideal. Our own calculation uses x² = x and x + x = 0. Repeated joins handle any finite list.
+**How the definition helps.** The join lies in the ideal generated by x and y, and x(x ∨ y) = x and y(x ∨ y) = y, so the join alone generates that ideal. Our own calculation uses x² = x and x + x = 0. Repeated joins handle any finite list.
 
 **nLab:** [Boolean ring](https://ncatlab.org/nlab/show/Boolean+ring). It says: “Define x ∨ y to mean x + xy + y.”
 
 **Wikipedia:** [Boolean ring](https://en.wikipedia.org/wiki/Boolean_ring). It says: “Every finitely generated ideal of a Boolean ring is principal”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Boolean rings make lattice ideals into ring ideals
 
@@ -754,11 +754,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 06E20 (Ring-theoretic properties of Boolean algebras), 06E15. arXiv math.CO, math.RA. Level 2: later undergraduate.
 
-**Definition.** Make a Boolean algebra into a ring with meet as multiplication and symmetric difference x + y = (x ∧ ¬y) ∨ (¬x ∧ y) as addition. In this ring, x ∨ y = x + y + xy, and y ≤ x exactly when y = xy.
+**Definition.** The Boolean ring of a Boolean algebra has meet as multiplication and symmetric difference, x + y = (x ∧ ¬y) ∨ (¬x ∧ y), as addition. In this ring, x ∨ y = x + y + xy, and y ≤ x exactly when y = xy.
 
-**Problem.** A subset of a Boolean algebra is a lattice ideal exactly when it is an ideal of the associated Boolean ring. The same holds for prime ideals and for maximal ideals.
+**Problem.** A lattice ideal of a Boolean algebra is a downward-closed subset that contains 0 and is closed under joins. A subset is a lattice ideal exactly when it is an ideal of the Boolean ring, and likewise for prime ideals and maximal ideals.
 
-**How the definition helps.** These two identities translate each ideal condition between the lattice and the ring (our own proof). A lattice ideal (downward closed, containing 0, closed under joins) is a ring ideal since x + y ≤ x ∨ y and xy ≤ x; conversely y = xy gives downward closure. Primality uses the same product and maximality the same inclusion in both settings.
+**How the definition helps.** The two identities translate each ideal condition between the lattice and the ring (our own proof). A lattice ideal is a ring ideal since x + y ≤ x ∨ y and xy ≤ x. Conversely, y = xy gives downward closure, and x ∨ y = x + y + xy gives closure under joins. Primality uses the same product and maximality the same inclusion in both settings.
 
 **Wikipedia:** [Boolean ring](https://en.wikipedia.org/wiki/Boolean_ring), [Boolean algebra (structure)](https://en.wikipedia.org/wiki/Boolean_algebra_%28structure%29). It says: “Furthermore, a subset of a Boolean ring is a ring ideal (prime ring ideal, maximal ring ideal) if and only if it is an order ideal (prime order ideal, maximal order ideal) of the Boolean algebra.”
 
@@ -809,11 +809,11 @@
 
 *True by definition.* MSC 06A07 (Combinatorics of partially ordered sets), 11A25. arXiv math.CO, math.NT. Level 3: graduate.
 
-**Definition.** The Möbius function of a finite poset is the inverse of its zeta matrix, where ζ(x, y) = 1 when x ≤ y and 0 otherwise. So the Möbius function of a product of posets is the product of their Möbius functions.
+**Definition.** The Möbius function of a finite poset is the inverse of its zeta matrix, where ζ(x, y) = 1 when x ≤ y and 0 otherwise.
 
-**Problem.** The Möbius value from 1 to n in the divisibility order equals μ(n), which is 0 if a squared prime divides n and otherwise (−1) to the number of primes dividing n.
+**Problem.** In the divisibility order, the Möbius function from 1 to n equals the arithmetic Möbius function μ(n). This is 0 if the square of a prime divides n, and otherwise (−1) to the number of primes dividing n.
 
-**How the definition helps.** Unique factorization makes the divisors of n a product of chains of prime powers, and inverses of products are products of inverses (our own). In a chain the Möbius value is 1 on the diagonal, −1 one step up and 0 further up. Multiplying these values over the primes gives the arithmetic formula.
+**How the definition helps.** Unique factorization makes the divisors of n a product of chains of prime powers. The zeta matrix of a product is the tensor product of the zeta matrices, so the Möbius function of a product is the product of the Möbius functions (our own). In a chain the Möbius function is 1 on the diagonal, −1 one step up and 0 further up. Multiplying these values over the primes gives the arithmetic formula.
 
 **nLab:** [Möbius inversion](https://ncatlab.org/nlab/show/M%C3%B6bius+inversion). It says: “The Möbius function of the cartesian product P × Q of two posets P and Q is the product of their Möbius functions:”
 
@@ -831,9 +831,9 @@
 
 **Definition.** A finite graded poset with a bottom and a top is Eulerian if every nontrivial closed interval has equally many even-rank and odd-rank elements.
 
-**Problem.** For every finite Eulerian poset of rank d + 1, Stanley’s toric h-vector satisfies hₖ = h\_(d−k) for 0 ≤ k ≤ d. Polytope face lattices, augmented face posets of simplicial homology spheres and finite Bruhat intervals are Eulerian.
+**Problem.** For every Eulerian poset of rank d + 1, Stanley’s toric h-vector satisfies hₖ = h\_(d−k) for 0 ≤ k ≤ d. The toric h-vector is a list of integers h₀, …, h<sub>d</sub> computed recursively from the lower intervals of the poset.
 
-**How the definition helps.** Stanley’s generalized Dehn–Sommerville theorem proves this symmetry for every Eulerian poset, so the definition is exactly its hypothesis. Euler’s formula makes the intervals of a polytope face lattice balanced (our own explanation).
+**How the definition helps.** Stanley’s generalized Dehn–Sommerville theorem proves this symmetry for every Eulerian poset, so the definition is exactly its hypothesis. Polytope face lattices are Eulerian, because Euler’s formula balances each of their intervals (our own explanation). Augmented face posets of simplicial homology spheres and finite Bruhat intervals are also Eulerian (our own).
 
 **Wikipedia:** [Eulerian poset](https://en.wikipedia.org/wiki/Eulerian_poset). It says: “The face lattice of a convex polytope, consisting of its faces, together with the smallest element, the empty face, and the largest element, the polytope itself, is an Eulerian lattice.”
 
@@ -855,7 +855,7 @@
 
 **Wikipedia:** [Well-quasi-ordering](https://en.wikipedia.org/wiki/Well-quasi-ordering). It says: “One can show that this quasiordering on P(X) need not be well-founded, but if one takes the original quasi-ordering to be a well-quasi-ordering, then it is.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A geometric series for the Möbius function counts chains
 
@@ -863,11 +863,11 @@
 
 *True by definition.* MSC 06A11 (Algebraic aspects of posets), 06A07. arXiv math.CO. Level 3: graduate.
 
-**Definition.** In the incidence algebra of a finite poset, the Möbius function μ is the inverse of ζ = δ + η. Here δ is the identity, and η(x, y) = 1 exactly when x &lt; y, else 0. So μ = δ − η + η² − ⋯, a finite geometric series (our own).
+**Definition.** The Möbius function μ of a finite poset is the inverse of the matrix ζ = δ + η, whose rows and columns are indexed by the elements. Here δ is the identity matrix, and η(x, y) = 1 exactly when x &lt; y, else 0.
 
-**Problem.** For x &lt; y, μ(x, y) is the sum of the numbers of strict chains from x to y, with sign (−1) to their lengths. The length counts the steps in the chain.
+**Problem.** For x &lt; y, μ(x, y) is the sum of (−1)ᵏ over all chains x = z₀ &lt; z₁ &lt; ⋯ &lt; zₖ = y. Here k is the number of steps in the chain.
 
-**How the definition helps.** The power ηⁱ(x, y) counts the chains from x to y with i steps, so the series is the signed chain count (our own). The series stops at the longest chain, so it is finite and inverts δ + η (our own).
+**How the definition helps.** The inverse of δ + η is the geometric series μ = δ − η + η² − ⋯ (our own). The power ηⁱ(x, y) counts the chains from x to y with i steps, so the series is the signed chain count (our own). The series stops at the longest chain, so it is finite and inverts δ + η (our own).
 
 **nLab:** [Möbius inversion](https://ncatlab.org/nlab/show/M%C3%B6bius+inversion). It says: “A Möbius function of P is defined as an inverse to the zeta function with respect to the convolution product.”
 
@@ -902,17 +902,17 @@
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)). arXiv math.RA. Level 3: graduate.
 
-**Definition.** A closure operator on a poset sends each x to c(x), the least closed element above x, where y is closed when c(y) = y. Equivalently, c preserves order and satisfies x ≤ c(x) and c(c(x)) = c(x).
+**Definition.** A closure operator on a poset is a map c that preserves order and satisfies x ≤ c(x) and c(c(x)) = c(x). An element y is closed if c(y) = y.
 
 **Problem.** Two closure operators on the same partially ordered set are equal if they have the same closed elements.
 
-**How the definition helps.** Since c(x) is the least closed element above x, the closed elements determine c. The axioms give this form: c(x) is closed and above x, and any closed y ≥ x has c(x) ≤ c(y) = y (our own check).
+**How the definition helps.** The axioms make c(x) the least closed element above x, so the closed elements determine c. Indeed c(x) is closed and above x, and any closed y ≥ x has c(x) ≤ c(y) = y (our own check).
 
 **Wikipedia:** [Galois connection](https://en.wikipedia.org/wiki/Galois_connection). It says: “Conversely, any closure operator c on some poset A gives rise to the Galois connection”
 
 **Paper or page:** [Closed Elements Uniquely Determine Closure Operator](https://proofwiki.org/wiki/Closed_Elements_Uniquely_Determine_Closure_Operator). It says: “Suppose that f and g have the same closed elements. Then f = g.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Closed pairs make concept lattices complete
 
@@ -920,7 +920,7 @@
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 06B23. arXiv math.CO, math.RA. Level 3: graduate.
 
-**Definition.** In a formal context, a relation between objects and attributes, a concept is a pair (A, B) where B is the set of attributes shared by every object of A. Also, A is the set of all objects having every attribute in B, so A is cut out by an attribute requirement.
+**Definition.** A formal context is a relation between a set of objects and a set of attributes. A concept is a pair (A, B) of an object set A and an attribute set B that determine each other. B is the set of attributes shared by all objects of A, and A is the set of objects having all attributes of B.
 
 **Problem.** The concepts of any formal context form a complete lattice when ordered by inclusion of their object sets. This means every family has a greatest lower bound and a least upper bound.
 
@@ -938,11 +938,11 @@
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)). arXiv math.RA. Level 3: graduate.
 
-**Definition.** A monotone Galois connection between posets P and Q is a pair of maps f: P → Q and g: Q → P with f(x) ≤ y exactly when x ≤ g(y). Taking y = f(x) gives x ≤ g(f(x)), and taking x = g(y) gives f(g(y)) ≤ y.
+**Definition.** A monotone Galois connection between posets P and Q is a pair of maps f: P → Q and g: Q → P. The maps satisfy f(x) ≤ y exactly when x ≤ g(y).
 
 **Problem.** For any monotone Galois connection f, g, the round trip g∘f is a closure operator. It preserves order and satisfies x ≤ g(f(x)) = g(f(g(f(x)))).
 
-**How the definition helps.** The two inequalities give the closure laws (our own calculation). Applying g to f(g(y)) ≤ y with y = f(x) gives g(f(g(f(x)))) ≤ g(f(x)), and the reverse follows from x ≤ g(f(x)) and monotonicity. The adjunction rule itself makes f and g preserve order.
+**How the definition helps.** Taking y = f(x) in the rule gives x ≤ g(f(x)), and taking x = g(y) gives f(g(y)) ≤ y (our own calculation). The rule also makes f and g preserve order. Applying g to f(g(y)) ≤ y with y = f(x) gives g(f(g(f(x)))) ≤ g(f(x)). The reverse inequality is x ≤ g(f(x)) with g(f(x)) in place of x.
 
 **Wikipedia:** [Galois connection](https://en.wikipedia.org/wiki/Galois_connection). It says: “is in fact a closure operator on A.”
 
@@ -956,17 +956,17 @@
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 06B23, 08A30. arXiv math.RA. Level 3: graduate.
 
-**Definition.** A Moore family on a set X is a collection of subsets closed under all intersections, including the empty intersection X. So any collection of members has a meet, its intersection, and a join, the smallest member containing its union.
+**Definition.** A Moore family on a set X is a collection of subsets of X closed under all intersections, including the empty intersection X.
 
-**Problem.** Subgroups of a group and topologies on a nonempty set form complete lattices under inclusion. So do congruences, which are equivalence relations that respect an algebra's operations.
+**Problem.** Every Moore family is a complete lattice under inclusion. So the subgroups of a group, the topologies on a set and the congruences of an algebra each form a complete lattice.
 
-**How the definition helps.** Closure under intersections gives all meets, and the join is the intersection of the members containing the union, so no separate join construction is needed. Subgroups, topologies and congruences are each closed under arbitrary intersections, which is the only check.
+**How the definition helps.** The intersection of any collection of members is a member, and it is their meet. Their join is the intersection of all members that contain their union, so no separate join construction is needed. Subgroups, topologies and congruences, the equivalence relations that respect an algebra’s operations, are each closed under arbitrary intersections.
 
 **nLab:** [Moore closure](https://ncatlab.org/nlab/show/Moore+closure). It says: “Conversely, if 𝒞 is a Moore collection, then let Cl(A) be the intersection of all closed sets that contain A. Then Cl is a closure operator.”
 
 **Paper or page:** [Set of Subgroups forms Complete Lattice](https://proofwiki.org/wiki/Set_of_Subgroups_forms_Complete_Lattice), [Set of Congruence Relations on Algebraic Structure forms Complete Lattice](https://proofwiki.org/wiki/Set_of_Congruence_Relations_on_Algebraic_Structure_forms_Complete_Lattice), [Topologies on Set form Complete Lattice](https://proofwiki.org/wiki/Topologies_on_Set_form_Complete_Lattice). It says: “the infimum of ℍ necessarily admitted by ℍ is ⋂ℍ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### One adjunction rule makes Galois connections compose
 
@@ -976,7 +976,7 @@
 
 **Definition.** A monotone Galois connection between posets A and B is a pair of maps f: A → B and g: B → A with f(x) ≤ y exactly when x ≤ g(y). This single two-way rule replaces order preservation plus the inequalities x ≤ g(f(x)) and f(g(y)) ≤ y.
 
-**Problem.** If f, g connect A and B, and f′, g′ connect B and C, then f′∘f and g∘g′ connect A and C.
+**Problem.** Monotone Galois connections compose. If (f, g) is one between A and B and (f′, g′) is one between B and C, then (f′∘f, g∘g′) is one between A and C.
 
 **How the definition helps.** Composition chains the equivalences: f′(f(x)) ≤ z exactly when f(x) ≤ g′(z), exactly when x ≤ g(g′(z)) (our own write-out). The two-inequality definition needs order preservation and both inequalities checked separately (our own comparison).
 
@@ -994,11 +994,11 @@
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 03E20. arXiv math.RA, math.CO. Level 3: graduate.
 
-**Definition.** An order-reversing Galois connection between the power sets of X and Y is a pair of maps F and G with B ⊆ F(A) exactly when A ⊆ G(B). Then F turns unions into intersections, so F(A) is the intersection of the sets F({x}) over x in A.
+**Definition.** An order-reversing Galois connection between the power sets of X and Y is a pair of maps, F from subsets of X to subsets of Y and G back. The maps satisfy B ⊆ F(A) exactly when A ⊆ G(B).
 
-**Problem.** Every such connection between the power sets of X and Y comes from exactly one relation between X and Y.
+**Problem.** Every order-reversing Galois connection between the power sets of X and Y comes from exactly one relation between X and Y. Here F(A) is the set of y related to every x in A, and G(B) is the set of x related to every y in B.
 
-**How the definition helps.** F is a left adjoint into the reversed order, so it sends unions to intersections and is fixed by its values on singletons. Relating x to y exactly when y ∈ F({x}) gives the only possible relation (our own reconstruction). The rule then gives x ∈ G(B) exactly when B ⊆ F({x}).
+**How the definition helps.** The rule makes F turn unions into intersections, so F(A) is the intersection of the sets F({x}) over x in A. Relating x to y exactly when y ∈ F({x}) gives the only possible relation (our own reconstruction). The rule then gives x ∈ G(B) exactly when B ⊆ F({x}).
 
 **nLab:** [Galois connection](https://ncatlab.org/nlab/show/Galois+connection). It says: “Because f is a left adjoint, it takes colimits in P(X) (in this case, unions) to colimits in P(Y)ᵒᵖ, which are intersections in P(Y).”
 
@@ -1014,11 +1014,11 @@
 
 *True by definition.* MSC 06B23 (Complete lattices, completions). arXiv math.CT. Level 3: graduate.
 
-**Definition.** The MacNeille completion consists of the sets equal to the common lower bounds of their common upper bounds, ordered by inclusion, and sends each element x to the set of elements below x. An existing join has the same upper bounds as the elements it joins.
+**Definition.** A cut of a poset is a subset equal to the set of common lower bounds of its common upper bounds. The MacNeille completion is the set of all cuts, ordered by inclusion. It sends each element x to the cut of all elements at or below x.
 
-**Problem.** The MacNeille completion preserves all existing least upper bounds and greatest lower bounds.
+**Problem.** The map from a poset into its MacNeille completion preserves all existing least upper bounds and greatest lower bounds.
 
-**How the definition helps.** The union of the principal lower sets of a family has the same upper bounds as the family (our own proof). So its closure is the principal lower set of the join, when the join exists. Their intersection is the set of common lower bounds, the principal lower set of any existing meet.
+**How the definition helps.** A family and its join, when the join exists, have the same upper bounds. So the smallest cut that contains the cuts of the family is the cut of the join (our own proof). The intersection of the cuts of the family is the set of common lower bounds of the family. This is the cut of the meet, when the meet exists.
 
 **nLab:** [MacNeille completion](https://ncatlab.org/nlab/show/MacNeille+completion). It says: “preserves all least upper bounds (joins) and greatest lower bounds (meets) existing in L.”
 
@@ -1068,11 +1068,11 @@
 
 *True by definition.* MSC 06B35 (Continuous lattices and posets, applications). arXiv math.RA, cs.LO. Level 3: graduate.
 
-**Definition.** A complete lattice is continuous when the map sending each ideal, a nonempty directed lower set, to its join has a left adjoint. Then the join map is a right adjoint, so it preserves meets of ideals, which are intersections. Equivalently, each element is the join of the elements way below it.
+**Definition.** An ideal of a complete lattice is a nonempty directed lower set. The lattice is continuous if the map that sends each ideal to its join has a left adjoint t, meaning t(a) ⊆ I exactly when a ≤ ⋁I.
 
 **Problem.** In a continuous complete lattice, meeting with a fixed element preserves directed joins. Thus x ∧ ⋁D = ⋁{x ∧ d : d ∈ D} for each directed set D.
 
-**How the definition helps.** Right adjoints preserve meets, and the meet of two ideals is their intersection. The ideal below x meets the ideal generated by D in the elements below some x ∧ d (our own proof). The join of this intersection is therefore both x ∧ ⋁D and ⋁{x ∧ d : d ∈ D}.
+**How the definition helps.** A map with a left adjoint preserves meets, and the meet of two ideals is their intersection. So the join map sends the intersection of two ideals to the meet of their joins. The ideal below x meets the ideal generated by D in the elements below some x ∧ d (our own proof). The join of this intersection is therefore both x ∧ ⋁D and ⋁{x ∧ d : d ∈ D}.
 
 **nLab:** [continuous poset](https://ncatlab.org/nlab/show/continuous+poset). It says: “A poset P with directed joins is continuous if and only if ⋁: Idl(P) → P has its own left adjoint, which must be ⇓.”
 
@@ -1088,15 +1088,15 @@
 
 *True by definition. Confidence: medium.* MSC 06B35 (Continuous lattices and posets, applications), 68Q55. arXiv math.CT, cs.LO. Level 3: graduate.
 
-**Definition.** A poset with directed joins is continuous when the join map from ideals, nonempty directed lower sets, to elements has a left adjoint. The left adjoint sends a to the set of elements way below a, where b is way below a if every directed set with join above a has a member above b. As a left adjoint, it preserves directed joins.
+**Definition.** In a poset with directed joins, b is way below a if every directed set with join above a has a member above b. The poset is continuous if the join map on ideals, the nonempty directed lower sets, has a left adjoint t: t(a) ⊆ I exactly when a ≤ ⋁I. Then t(a) is the set of elements way below a.
 
 **Problem.** In a continuous poset, b is way below the join of a directed set D exactly when b is way below some member of D.
 
-**How the definition helps.** The left adjoint preserves joins, and a directed join of ideals is their union, so the way-below set of ⋁D is the union of the way-below sets of the members of D. Reading membership in that union gives the claim (our own). The usual proof instead uses the interpolation property, which itself needs proof.
+**How the definition helps.** A left adjoint preserves joins, and a directed join of ideals is their union. So the way-below set of ⋁D is the union of the way-below sets of the members of D. Reading membership in that union gives the claim (our own).
 
 **nLab:** [continuous poset](https://ncatlab.org/nlab/show/continuous+poset). It says: “A poset P with directed joins is continuous if and only if ⋁: Idl(P) → P has its own left adjoint, which must be ⇓.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Directed joins turn separate Scott continuity into joint continuity
 
@@ -1104,11 +1104,11 @@
 
 *True by definition.* MSC 06B35 (Continuous lattices and posets, applications), 68Q55. arXiv cs.LO, math.LO. Level 3: graduate.
 
-**Definition.** A map between directed-complete partial orders is Scott continuous if it preserves order and joins of directed sets, the nonempty sets containing an upper bound of any two members. In a product, any two coordinate values d and e of a directed set lie below one member (d′, e′) of that set.
+**Definition.** A directed set is a nonempty set that contains an upper bound of any two of its members. A partial order is directed-complete if every directed set has a join. A map between directed-complete partial orders is Scott continuous if it preserves order and joins of directed sets.
 
 **Problem.** A map from a product of two directed-complete partial orders to another is Scott continuous exactly when it is Scott continuous in each variable separately.
 
-**How the definition helps.** Separate continuity turns f at the join into a double join over the two coordinate projections (our own proof). Each pair (d, e) of coordinates lies below a member of the set, so this double join equals the join of f over the set. Conversely, fixing one coordinate preserves directed joins.
+**How the definition helps.** For a directed set S in the product, separate continuity turns f at the join of S into a double join over the two coordinate projections of S (our own proof). Any coordinates d and e of members of S lie below one member (d′, e′) of S, so this double join equals the join of f over S. Conversely, fixing one coordinate preserves directed joins.
 
 **Paper or page:** [Domain theory in univalent foundations I: Directed complete posets and Scott's D∞](https://arxiv.org/abs/2407.06952v3). It says: “A map f: D₁ × D₂ → E is Scott continuous if and only if the maps f(x,−): D₂ → E and f(−,y): D₁ → E are Scott continuous for every x: D₁ and y: D₂.”
 
@@ -1122,11 +1122,11 @@
 
 *True by definition.* MSC 06B35 (Continuous lattices and posets, applications), 06A06. arXiv cs.LO, math.LO. Level 3: graduate.
 
-**Definition.** An ideal of a poset is a nonempty lower set in which any two members have an upper bound inside the set, so it is the directed union of the principal ideals of its members. A Scott-continuous map preserves order and joins of directed sets.
+**Definition.** An ideal of a poset is a nonempty lower set in which any two members have an upper bound inside the set. The principal ideal of x is the set of elements at or below x. A Scott-continuous map between directed-complete orders, where every directed set has a join, preserves order and joins of directed sets.
 
-**Problem.** For a poset S, order its ideals by inclusion and embed each x as the principal ideal of elements below x. Every order-preserving map f from S into a directed-complete order D, where every directed set has a join, extends uniquely to a Scott-continuous map on these ideals.
+**Problem.** Order the ideals of a poset S by inclusion, and identify each x with its principal ideal. Every order-preserving map f from S into a directed-complete order extends uniquely to a Scott-continuous map on the ideals.
 
-**How the definition helps.** Each ideal is the directed union of its principal ideals, so a Scott-continuous extension must send it to the join of f over the ideal, which exists because f preserves order. This formula agrees with f on principal ideals and preserves directed unions (our own proof).
+**How the definition helps.** Each ideal is the directed union of the principal ideals of its members, so a Scott-continuous extension must send it to the join of f over the ideal. This join exists because f preserves order, so the image of an ideal is directed. The formula agrees with f on principal ideals and preserves directed unions (our own proof).
 
 **Paper or page:** [Predicative theories of continuous lattices](https://arxiv.org/abs/2006.05642v4). It says: “for any monotone function f: S → D to a dcpo D, there exists a unique Scott continuous function f̄: Idl(S) → D such that f̄ ∘ i<sub>S</sub> = f.”
 
@@ -1158,15 +1158,15 @@
 
 *True by definition.* MSC 06B35 (Continuous lattices and posets, applications), 47H10. arXiv cs.LO, math.LO. Level 3: graduate.
 
-**Definition.** In a directed-complete partial order, every directed set has a least upper bound; a directed set is nonempty and holds an upper bound of any two members. A map f is Scott-continuous if it preserves order and sends the least upper bound of each directed set D to that of f(D).
+**Definition.** A directed set is nonempty and holds an upper bound of any two members. In a directed-complete partial order, every directed set has a least upper bound. A map f is Scott-continuous if it preserves order and least upper bounds of directed sets.
 
 **Problem.** Every Scott-continuous self-map f of a directed-complete partial order with least element ⊥ has a least fixed point. It is the least upper bound of the iterates starting at ⊥.
 
-**How the definition helps.** The iterates ⊥ ≤ f(⊥) ≤ f(f(⊥)) ≤ ⋯ form a chain, and continuity sends their least upper bound m to the least upper bound of the later iterates, which is m. Any fixed point lies above ⊥ and so above every iterate, hence above m. A map that is only monotone can need transfinitely many steps (our own).
+**How the definition helps.** The iterates ⊥ ≤ f(⊥) ≤ f(f(⊥)) ≤ ⋯ form a chain with least upper bound m. Continuity sends m to the least upper bound of the later iterates, which is m. Any fixed point lies above ⊥ and so above every iterate, hence above m. A map that is only monotone can need transfinitely many steps (our own).
 
 **Wikipedia:** [Kleene fixed-point theorem](https://en.wikipedia.org/wiki/Kleene_fixed-point_theorem). It says: “Then f has a least fixed point, which is the supremum of the ascending Kleene chain of f.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Scott domains give a space isomorphic to its own function space
 
@@ -1174,11 +1174,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 06B35 (Continuous lattices and posets, applications), 03B40, 18C50. arXiv cs.LO, math.LO. Level 3: graduate.
 
-**Definition.** For a continuous lattice D, the space \[D → D\] consists of the Scott-continuous maps from D to itself, those preserving order and suprema of directed sets, ordered pointwise. Using only these maps removes Cantor’s obstruction, since all maps from a set of two or more points to itself form a strictly larger set (our own).
+**Definition.** A map between complete lattices is Scott-continuous if it preserves order and suprema of directed sets. The function space \[D → D\] of a complete lattice D is the set of Scott-continuous maps from D to itself, ordered pointwise.
 
-**Problem.** There is a domain D∞ with more than one point that is isomorphic to its own space \[D∞ → D∞\] of Scott-continuous functions. So D∞ is a model of the untyped lambda calculus in which not all terms are equal.
+**Problem.** There is a complete lattice D∞ with more than one point that is isomorphic to its function space \[D∞ → D∞\]. So D∞ is a model of the untyped lambda calculus in which not all terms are equal.
 
-**How the definition helps.** Scott’s inverse-limit construction gives a continuous lattice D∞ with more than one point and D∞ isomorphic to \[D∞ → D∞\]. The isomorphism interprets application and abstraction, so D∞ is a model of the untyped lambda calculus (our own explanation).
+**How the definition helps.** Counting only Scott-continuous maps removes Cantor’s obstruction: all maps from a set of two or more points to itself form a strictly larger set (our own). Scott’s inverse-limit construction then gives a complete lattice D∞ with more than one point that is isomorphic to \[D∞ → D∞\]. The isomorphism interprets application and abstraction, so D∞ is a model of the untyped lambda calculus (our own explanation).
 
 **nLab:** [domain theory](https://ncatlab.org/nlab/show/domain+theory). It says: “In 1969, Dana Scott solved this problem topologically: the terms were interpreted as continuous functions on a suitable space D isomorphic to its own function space. This D is called a domain.”
 
@@ -1192,11 +1192,11 @@
 
 *True by definition.* MSC 06B35 (Continuous lattices and posets, applications), 06B23. arXiv math.RA, cs.LO. Level 3: graduate.
 
-**Definition.** A complete lattice is continuous if the join map s from its ideals, nonempty directed lower sets, has a left adjoint t, so t(a) ⊆ I exactly when a ≤ s(I). Then t(a) is the ideal of approximations of a, and its join s(t(a)) is a again.
+**Definition.** An ideal of a complete lattice is a nonempty directed lower set, and s sends each ideal to its join. The lattice is continuous if s has a left adjoint t, meaning t(a) ⊆ I exactly when a ≤ s(I).
 
-**Problem.** Every continuous complete lattice L is a retract of its ideal lattice, which is algebraic. This means there are join-preserving maps t and s in opposite directions with s(t(a)) = a for every a in L.
+**Problem.** Every continuous complete lattice L is a retract of its lattice of ideals, which is an algebraic lattice. This means there are join-preserving maps t and s in opposite directions with s(t(a)) = a for every a in L.
 
-**How the definition helps.** Both maps preserve joins: t is a left adjoint, and s is left adjoint to the principal ideal map. The adjunction gives t(a) ⊆ ↓a and a ≤ s(t(a)), so s(t(a)) = a (our own check). The ideal lattice is algebraic because each ideal is the directed union of principal ideals, which are compact (our own argument).
+**How the definition helps.** Both maps preserve joins, because t is a left adjoint and s is left adjoint to the map a ↦ ↓a, the ideal of elements at or below a. The rule gives t(a) ⊆ ↓a and a ≤ s(t(a)), so s(t(a)) = a (our own check). The lattice of ideals is algebraic, because each ideal is the directed union of the principal ideals ↓a inside it. Each ↓a is compact: if it lies in a directed union of ideals, it lies in one of them (our own argument).
 
 **nLab:** [continuous poset](https://ncatlab.org/nlab/show/continuous+poset). It says: “A poset P with directed joins is continuous if and only if ⋁: Idl(P) → P has its own left adjoint, which must be ⇓.”
 
@@ -1223,7 +1223,7 @@
 
 **Paper or page:** [Ideals form Algebraic Lattice](https://proofwiki.org/wiki/Ideals_form_Algebraic_Lattice). It says: “Then I is an algebraic lattice.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Modularity excludes Dilworth’s counterexamples
 
@@ -1231,11 +1231,11 @@
 
 *True by definition.* MSC 06C05 (Modular lattices, Desarguesian lattices), 01A60. arXiv math.CO, math.HO. Level 3: graduate.
 
-**Definition.** In a lattice, ∧ gives the greatest lower bound and ∨ the least upper bound of two elements. A complement of x meets x at the bottom element and joins x at the top element. The modular law requires (a ∨ z) ∧ b = a ∨ (z ∧ b) whenever a ≤ b.
+**Definition.** A lattice is modular if (a ∨ z) ∧ b = a ∨ (z ∧ b) whenever a ≤ b. A complement of x is an element that meets x at the bottom element and joins x at the top element.
 
 **Problem.** Every bounded modular lattice with exactly one complement for each element is distributive.
 
-**How the definition helps.** In our own proof, the modular diamond criterion gives a diamond with bottom u and top v in any nondistributive modular lattice. A complement s of u gives a modular interval isomorphism from \[u,v\] onto \[0,v∧s\] by meeting with s. Write k = v∧s and choose a complement t of k. The two diamond complements extend to distinct global complements by joining with t, since meeting back with k recovers each by modularity.
+**How the definition helps.** A modular lattice that is not distributive contains a diamond, three elements that pairwise meet in one element u and pairwise join in one element v (our own proof). Let s be a complement of u and put k = v ∧ s. By modularity, meeting with s maps the diamond one-to-one into the interval \[0, k\], so some p has two complements q and r inside \[0, k\]. For a complement t of k, the elements q ∨ t and r ∨ t are distinct complements of p, since modularity gives (q ∨ t) ∧ k = q.
 
 **Paper or page:** [On complemented, uniquely complemented and uniquely complemented nondistributive lattices (a historical and epistemological note about a mathematical mystery)](https://arxiv.org/abs/2308.04506). It says: “Every uniquely complemented modular lattice is distributive.”
 
@@ -1285,15 +1285,15 @@
 
 *True by definition.* MSC 06D10 (Complete distributivity), 06D50. arXiv math.LO. Level 3: graduate.
 
-**Definition.** The canonical extension of a bounded distributive lattice is the lattice of all upward closed sets of its prime filters, the proper filters containing a or b whenever they contain a ∨ b. Its joins and meets are plain unions and intersections.
+**Definition.** A prime filter of a bounded distributive lattice is a proper filter that contains a or b whenever it contains a ∨ b. The canonical extension of the lattice is the lattice of all upward closed sets of prime filters, where prime filters are ordered by inclusion. Its joins and meets are plain unions and intersections.
 
-**Problem.** The canonical extension, formed from all upward closed sets of prime filters, is completely distributive. An intersection of unions equals the union of intersections obtained by choosing one set from each family.
+**Problem.** The canonical extension of a bounded distributive lattice is completely distributive. This means that an intersection of unions equals the union of the intersections obtained by choosing one set from each family.
 
 **How the definition helps.** Joins and meets are unions and intersections, so complete distributivity becomes a law about sets. A point in every union lies in one chosen set from each family, by the axiom of choice (our own argument). The representation theorem identifies this concrete lattice with the canonical extension.
 
 **nLab:** [canonical extension](https://ncatlab.org/nlab/show/canonical+extension). It says: “The canonical extension Lᵟ of a distributive lattice L is a complete and completely distributive lattice.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### An order-reversing adjunction gives one De Morgan law
 
@@ -1301,15 +1301,15 @@
 
 *True by definition.* MSC 06D20 (Heyting algebras (lattice-theoretic aspects)), 03G10. arXiv math.LO. Level 3: graduate.
 
-**Definition.** Heyting negation ¬x is the largest element disjoint from x, so b ≤ ¬x exactly when b ∧ x = 0. This rule is symmetric: b ≤ ¬x exactly when x ≤ ¬b.
+**Definition.** In a Heyting algebra, the negation ¬x is the largest element whose meet with x is 0, so b ≤ ¬x exactly when b ∧ x = 0. This rule is symmetric: b ≤ ¬x exactly when x ≤ ¬b.
 
 **Problem.** Heyting negation satisfies ¬(x ∨ y) = ¬x ∧ ¬y. The reverse pattern ¬(x ∧ y) = ¬x ∨ ¬y can fail.
 
-**How the definition helps.** The symmetric rule makes ¬ a left adjoint into the reversed order, where joins are the original meets, and left adjoints preserve joins. In the open sets of the real line, ¬U is the interior of the complement of U (our own counterexample). For the two open half-lines at 0, the negation of their intersection is ℝ, but the union of their negations misses 0.
+**How the definition helps.** By the symmetric rule, b ≤ ¬(x ∨ y) exactly when x ∨ y ≤ ¬b, so exactly when b ≤ ¬x and b ≤ ¬y (our own proof). In the open sets of the real line, ¬U is the interior of the complement of U (our own counterexample). For the two open half-lines at 0, the negation of their intersection is ℝ, but the union of their negations misses 0.
 
 **nLab:** [Heyting algebra](https://ncatlab.org/nlab/show/Heyting+algebra). It says: “−⇒a is self-adjoint: −⇒a: L → Lᵒᵖ is left adjoint to −⇒a: Lᵒᵖ → L.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Back conditions preserve Heyting implication
 
@@ -1317,7 +1317,7 @@
 
 *True by definition. Confidence: medium.* MSC 06D20 (Heyting algebras (lattice-theoretic aspects)). arXiv math.LO. Level 3: graduate.
 
-**Definition.** For upward closed sets U and V of a poset, x lies in U → V if every member of U above x lies in V. A monotone map f has the back condition if every point above f(x) is f(z) for some z ≥ x, so f maps the points above x onto the points above f(x).
+**Definition.** For upward closed sets U and V of a poset, a point x lies in the implication U → V if every member of U above x lies in V. A monotone map f has the back condition if every point above f(x) is f(z) for some z ≥ x.
 
 **Problem.** For order-preserving maps, inverse image preserves this implication exactly when the map satisfies the back condition.
 
@@ -1335,15 +1335,15 @@
 
 *True by definition.* MSC 06D20 (Heyting algebras (lattice-theoretic aspects)), 03G10. arXiv math.LO, math.RA. Level 3: graduate.
 
-**Definition.** A Heyting algebra is a bounded lattice with an implication ⇒ such that x ∧ y ≤ z exactly when y ≤ x ⇒ z. So meeting with x is left adjoint to the map z ↦ x ⇒ z.
+**Definition.** A Heyting algebra is a bounded lattice with an implication ⇒ such that x ∧ y ≤ z exactly when y ≤ x ⇒ z.
 
 **Problem.** Every Heyting algebra is distributive. In particular, x ∧ (y ∨ z) = (x ∧ y) ∨ (x ∧ z).
 
-**How the definition helps.** Left adjoints preserve all joins, so meeting with x preserves y ∨ z, which is the distributive law. A definition that starts with a distributive lattice and asks for the largest y with x ∧ y ≤ z needs distributivity as a separate axiom (our own comparison).
+**How the definition helps.** By the rule, x ∧ (y ∨ z) ≤ w exactly when y ≤ x ⇒ w and z ≤ x ⇒ w. By the rule again, this holds exactly when (x ∧ y) ∨ (x ∧ z) ≤ w (our own proof). The two sides have the same upper bounds, so they are equal. In adjoint language, meeting with x has the right adjoint x ⇒ −, so it preserves joins.
 
 **nLab:** [Heyting algebra](https://ncatlab.org/nlab/show/Heyting+algebra). It says: “the distributivity law x ∧ (y ∨ z) = (x ∧ y) ∨ (x ∧ z) says precisely that x ∧ − preserves binary joins, which it does because it has a right adjoint (namely x ⇒ −)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Completely prime filters make every frame spectrum sober
 
@@ -1361,7 +1361,7 @@
 
 **Paper or page:** [Spectrum of Locale as Completely Prime Filters is Sober Space](https://proofwiki.org/wiki/Spectrum_of_Locale_as_Completely_Prime_Filters_is_Sober_Space). It says: “Then: Sp(L) is a sober space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Double negation gives the smallest dense sublocale
 
@@ -1369,15 +1369,15 @@
 
 *True by definition.* MSC 06D22 (Frames, locales). arXiv math.CT. Level 3: graduate.
 
-**Definition.** A nucleus on the opens of a locale is an order-preserving map j with a ≤ j(a) = j(j(a)) that preserves binary meets. Its fixed opens form a sublocale, which is smaller for a larger j and dense when j(0) = 0. Here ¬a is the largest open disjoint from a.
+**Definition.** A locale is a generalized space given only by its lattice of opens. A nucleus is an order-preserving map j on the opens with a ≤ j(a) = j(j(a)) that preserves binary meets. Its fixed opens form a sublocale, which is dense when j(0) = 0, and a larger j gives a smaller sublocale.
 
-**Problem.** The double negation sublocale is contained in every dense sublocale. Its opens form a Boolean algebra.
+**Problem.** The double negation sublocale, given by the nucleus a ↦ ¬¬a, is contained in every dense sublocale, and its opens form a Boolean algebra. Here ¬a is the largest open disjoint from a.
 
 **How the definition helps.** A dense nucleus j has j(a) ∧ ¬a ≤ j(a) ∧ j(¬a) = j(0) = 0, so j(a) ≤ ¬¬a (our own proof). So ¬¬ is the largest dense nucleus, and its sublocale lies inside every dense sublocale. The Booleanization theorem shows that ¬¬ is a dense nucleus whose fixed opens form a Boolean algebra.
 
 **nLab:** [double negation](https://ncatlab.org/nlab/show/double+negation). It says: “it is the smallest dense sublocale of L, the intersection of all dense sublocales.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nuclei give quotient frames through fixed points
 
@@ -1385,15 +1385,15 @@
 
 *True by definition.* MSC 06D22 (Frames, locales), 18F70. arXiv math.GN, math.CT. Level 3: graduate.
 
-**Definition.** A nucleus on a frame, a complete lattice whose finite meets distribute over arbitrary joins, is a map j that preserves binary meets and satisfies a ≤ j(a) = j(j(a)). So j(a) is the least fixed point above a.
+**Definition.** A frame is a complete lattice whose finite meets distribute over arbitrary joins. A nucleus on a frame is a map j that preserves binary meets and satisfies a ≤ j(a) = j(j(a)).
 
 **Problem.** The fixed points of a nucleus form a frame in the inherited order. The map j onto these fixed points preserves finite meets and arbitrary joins.
 
-**How the definition helps.** Since j(a) is the least fixed point above a, j is left adjoint to the inclusion of fixed points and so preserves joins into them (our own argument). It preserves binary meets by definition and the top by a ≤ j(a). Since j is onto, the frame law passes to its image.
+**How the definition helps.** The axioms make j(a) the least fixed point above a, so the join of a family among the fixed points is j of its join in the frame (our own argument). So j preserves joins into the fixed points. It preserves binary meets by definition and the top by a ≤ j(a). Since j is onto, the frame law passes to its image.
 
 **nLab:** [nucleus](https://ncatlab.org/nlab/show/nucleus). It says: “Note that, by property (3) above, we may interpret j as a function j<sup>\*</sup>: L → L/j, which is a surjective frame homomorphism.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The frame law produces Heyting implication
 
@@ -1409,7 +1409,7 @@
 
 **nLab:** [frame](https://ncatlab.org/nlab/show/frame). It says: “A frame is automatically a Heyting algebra.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Two-valued frame maps make completely prime filters pull back
 
@@ -1417,15 +1417,15 @@
 
 *True by definition.* MSC 06D22 (Frames, locales), 18F70. arXiv math.GN. Level 3: graduate.
 
-**Definition.** A completely prime filter of a frame is the set of elements sent to 1 by a frame map to {0, 1}, a map preserving finite meets and arbitrary joins. Equivalently, it is an upper set containing 1, closed under binary meets, that contains some term of each join it contains.
+**Definition.** A frame map is a map between frames, complete lattices where meets distribute over all joins, that preserves finite meets and arbitrary joins. A completely prime filter of a frame is the set of elements sent to 1 by a frame map to {0, 1}. Equivalently, it is an upper set containing 1, closed under binary meets, that contains some term of each join it contains.
 
-**Problem.** The preimage of a completely prime filter under a map of frames that preserves finite meets and arbitrary joins is completely prime.
+**Problem.** The preimage φ⁻¹(F) of a completely prime filter F under a frame map φ is a completely prime filter.
 
-**How the definition helps.** If F is the set sent to 1 by h, then φ⁻¹(F) is the set sent to 1 by h∘φ, which is again a frame map. The work lies in proving that the two descriptions agree; the direct proof checks each filter condition separately (our own comparison).
+**How the definition helps.** If F is the set sent to 1 by the frame map h, then φ⁻¹(F) is the set sent to 1 by h∘φ, which is again a frame map. The work lies in proving that the two descriptions of a completely prime filter agree (our own comparison).
 
 **Paper or page:** [Inverse Image Mapping of Frame Homomorphism Preserves Completely Prime Filter](https://proofwiki.org/wiki/Inverse_Image_Mapping_of_Frame_Homomorphism_Preserves_Completely_Prime_Filter), [Canonical Bijection from Completely Prime Filters to Frame Homomorphisms](https://proofwiki.org/wiki/Canonical_Bijection_from_Completely_Prime_Filters_to_Frame_Homomorphisms). It says: “Then: φ←(F) is a completely prime filter of L₁”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Clopen inverse images detect surjectivity
 
@@ -1433,9 +1433,9 @@
 
 *Rules out counterexamples.* MSC 06D50 (Lattices and duality). arXiv math.LO. Level 3: graduate.
 
-**Definition.** A Priestley space is a compact space with a partial order in which, whenever x is not below y, some upward set that is both closed and open contains x and misses y.
+**Definition.** A Priestley space is a compact space with a partial order that satisfies a separation condition. Whenever x is not below y, some clopen up-set contains x and misses y. A clopen up-set is both closed and open and contains everything above each of its members.
 
-**Problem.** A continuous order-preserving map between Priestley spaces is onto exactly when inverse image is injective on the open and closed upward sets.
+**Problem.** A continuous order-preserving map between Priestley spaces is onto exactly when inverse image is injective on the clopen up-sets.
 
 **How the definition helps.** If p is not in the image, compactness gives a clopen up-set U and down-set D whose intersection contains p and misses the image (our own proof). Then U and U ∖ D differ at p but have equal inverse images, while an onto map never merges two sets. Without compactness, an infinite discrete space embeds densely in its one-point compactification, both ordered by equality (our own example).
 
@@ -1451,7 +1451,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 06D50 (Lattices and duality), 06D05, 06F30. arXiv math.CO, math.GN. Level 3: graduate.
 
-**Definition.** A Priestley space is a compact space with a partial order in which, whenever x is not below y, some up-set that is both closed and open contains x but not y. An up-set contains everything above each of its members.
+**Definition.** A Priestley space is a compact space with a partial order that satisfies a separation condition. Whenever x is not below y, some clopen up-set contains x but not y. A clopen up-set is both closed and open and contains everything above each of its members.
 
 **Problem.** The category of bounded distributive lattices is dually equivalent to the category of Priestley spaces with continuous order-preserving maps. This extends Stone duality between Boolean algebras and Stone spaces.
 
@@ -1469,15 +1469,15 @@
 
 *True by definition.* MSC 06E10 (Chain conditions, complete algebras), 06D22. arXiv math.LO, math.RA. Level 3: graduate.
 
-**Definition.** In a Boolean algebra, a distributive lattice where each x has a complement ¬x, put x ⇒ z = ¬x ∨ z. Then x ∧ y ≤ z exactly when y ≤ ¬x ∨ z, so meeting with x has a right adjoint.
+**Definition.** A Boolean algebra is a distributive lattice where each x has a complement ¬x. The Boolean implication is x ⇒ z = ¬x ∨ z.
 
 **Problem.** In a complete Boolean algebra, x ∧ ⋁S = ⋁{x ∧ s : s ∈ S} for every x and every subset S.
 
-**How the definition helps.** Meeting with x has the right adjoint z ↦ ¬x ∨ z, and left adjoints preserve all joins, which is the frame law. The adjunction holds because finite distributivity splits y into y ∧ x and y ∧ ¬x (our own proof).
+**How the definition helps.** Boolean implication satisfies x ∧ y ≤ z exactly when y ≤ x ⇒ z, because distributivity splits y into y ∧ x and y ∧ ¬x (our own proof). So x ∧ ⋁S ≤ z exactly when every s in S has s ≤ x ⇒ z, so exactly when every x ∧ s ≤ z. Both sides of the law therefore have the same upper bounds (our own). In adjoint language, meeting with x has a right adjoint, so it preserves all joins.
 
 **Paper or page:** [Boolean Lattice is Heyting Lattice](https://proofwiki.org/wiki/Boolean_Lattice_is_Heyting_Lattice), [Complete Boolean Lattice is a Frame](https://proofwiki.org/wiki/Complete_Boolean_Lattice_is_a_Frame). It says: “∀x, y ∈ B : x → y = ¬x ∨ y”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Regular opens complete clopen algebras
 
@@ -1485,15 +1485,15 @@
 
 *True by definition.* MSC 06E10 (Chain conditions, complete algebras). arXiv math.LO. Level 3: graduate.
 
-**Definition.** An open set is regular if it equals the interior of its closure. In a Stone space, a compact Hausdorff space with a basis of clopen sets, the clopens are regular and each regular open is the union of the clopens inside it. A Boolean completion embeds a Boolean algebra in a complete one where every element is a least upper bound of original elements.
+**Definition.** An open set is regular if it equals the interior of its closure. A Stone space is a compact Hausdorff space with a basis of clopen sets. A Boolean completion of a Boolean algebra is a complete Boolean algebra containing it, in which every element is a least upper bound of original elements.
 
 **Problem.** The regular open algebra of a Stone space is the Boolean completion of its clopen algebra.
 
-**How the definition helps.** The regular open sets form a complete Boolean algebra, where a join is the interior of the closure of the union. Each regular open is the union of the clopens inside it, so it is their join there (our own check).
+**How the definition helps.** The regular open sets form a complete Boolean algebra, where a join is the interior of the closure of the union. Clopen sets are regular open, so the clopen algebra lies inside it. Each regular open is the union of the clopens inside it, so it is their join there (our own check).
 
 **Wikipedia:** [Complete Boolean algebra](https://en.wikipedia.org/wiki/Complete_Boolean_algebra). It says: “a complete Boolean algebra containing A such that every element is the supremum of some subset of A.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Describing profinite limits by clopen algebras makes maps to finite sets factor
 
@@ -1501,15 +1501,15 @@
 
 *True by definition. Confidence: medium.* MSC 06E15 (Stone spaces (Boolean spaces) and related structures), 54B35. arXiv math.GN. Level 3: graduate.
 
-**Definition.** A profinite space is the limit of an inverse system of finite discrete spaces, the stages. Its clopen sets, those both open and closed, are exactly the sets pulled back from some single stage.
+**Definition.** A profinite space is the limit of an inverse system of finite discrete spaces, called its stages. A clopen set is a set that is both open and closed.
 
 **Problem.** Take an inverse system of finite discrete spaces over a directed set, with surjective maps. Every continuous map from its limit to a finite discrete space factors through the projection to one stage.
 
-**How the definition helps.** A map to a finite set is a finite list of clopen fibres, and each fibre comes from some stage. Directedness gives one stage for all fibres, and since its projection is onto, the fibres partition that stage and define the factored map (our own proof). Compactness proves that every clopen set comes from a stage.
+**How the definition helps.** Each clopen set of the limit is the preimage of a subset of some single stage, by compactness. A map to a finite set is a finite list of clopen fibres, so directedness gives one stage for all fibres. The projection to that stage is onto, so the fibres partition the stage and define the factored map (our own proof).
 
 **nLab:** [Stone space](https://ncatlab.org/nlab/show/Stone+space). It says: “Stone spaces are sometimes called profinite spaces, since they are precisely the spaces which are small cofiltered limits of finite discrete spaces”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ultrafilters as two-valued maps make Stone's map a homomorphism
 
@@ -1535,7 +1535,7 @@
 
 *True by definition.* MSC 06F05 (Ordered semigroups and monoids). arXiv math.LO. Level 3: graduate.
 
-**Definition.** A commutative residuated lattice is a lattice with an associative, commutative product with unit. Its implication x → z is the largest t with x · t ≤ z, so t ≤ x → z exactly when x · t ≤ z.
+**Definition.** A commutative residuated lattice is a lattice with an associative, commutative product with unit and an implication →. The implication satisfies t ≤ x → z exactly when x · t ≤ z, so x → z is the largest t with x · t ≤ z.
 
 **Problem.** In a commutative residuated lattice, x → (y → z) = (x · y) → z.
 
@@ -1553,11 +1553,11 @@
 
 *True by definition.* MSC 06F05 (Ordered semigroups and monoids), 06A15. arXiv math.RA. Level 3: graduate.
 
-**Definition.** A residuated lattice is a lattice with an associative multiplication and an identity, in which multiplying by a fixed element on either side has a right adjoint, the residual. So x • y ≤ z exactly when y lies below the left residual of z by x, and likewise on the right.
+**Definition.** A residuated lattice is a lattice with an associative multiplication • with identity and two residuals, written x∖z and z/y. They satisfy x • y ≤ z exactly when y ≤ x∖z, and exactly when x ≤ z/y.
 
 **Problem.** In a residuated lattice, multiplication on either side preserves every join that exists. In particular, it distributes over binary joins and preserves the least element if there is one.
 
-**How the definition helps.** Left adjoints preserve every join that exists, and multiplication on each side is a left adjoint. Binary joins give distributivity, and the empty join gives preservation of the least element (our own explanation).
+**How the definition helps.** By the rule, every x • s with s in S lies below z exactly when every s lies below x∖z, so exactly when x • ⋁S ≤ z. So x • ⋁S is the least upper bound of the products x • s, and the same holds on the other side. Binary joins give distributivity, and the empty join gives preservation of the least element (our own explanation).
 
 **Wikipedia:** [Residuated lattice](https://en.wikipedia.org/wiki/Residuated_lattice). It says: “Note that distributivity x • (y ∨ z) = (x • y) ∨ (x • z) and x•0 = 0 are consequences of these axioms and so do not need to be made part of the definition.”
 
@@ -1579,7 +1579,7 @@
 
 **nLab:** [quantale](https://ncatlab.org/nlab/show/quantale). It says: “If a monoid object in the cartesian category of posets is idempotent and affine, then the monoid multiplication is the meet operation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Subset products freely add joins
 
@@ -1587,15 +1587,15 @@
 
 *True by definition. Confidence: medium.* MSC 06F07 (Quantales). arXiv math.RA. Level 3: graduate.
 
-**Definition.** The subsets of a monoid form a unital quantale. Joins are unions, the product of two subsets collects all products of their members, and the unit is the singleton of the monoid unit. A unital quantale is a complete lattice with an associative product and unit that distributes over joins in each variable.
+**Definition.** A unital quantale is a complete lattice with an associative product with unit that distributes over all joins in each variable. The subset quantale of a monoid consists of its subsets, with unions as joins. The product of two subsets collects all products of their members, and the unit is the singleton of the monoid unit.
 
-**Problem.** Every map preserving multiplication and unit from a monoid into a unital quantale extends uniquely from singletons to all subsets. The extension preserves arbitrary least upper bounds, products and the unit.
+**Problem.** Every map preserving multiplication and unit from a monoid into a unital quantale extends uniquely from singletons to a join-preserving map on the subset quantale. The extension also preserves products and the unit.
 
 **How the definition helps.** Every subset is the union of its singletons, so a join-preserving extension must send it to the join of its members' images. This map preserves products because the quantale product distributes over joins in each variable, including empty joins (our own proof). The subset quantale thus has the property that defines the free unital quantale.
 
 **nLab:** [quantale](https://ncatlab.org/nlab/show/quantale). It says: “The order is the inclusion order on sets, and meet and join are just intersection and union, respectively.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Interpolation splits ordered sums
 
@@ -1603,15 +1603,15 @@
 
 *True by definition.* MSC 06F20 (Ordered abelian groups, Riesz groups, ordered linear spaces). arXiv math.GR. Level 3: graduate.
 
-**Definition.** An ordered abelian group, where addition preserves the order, has Riesz interpolation if any two elements that each lie below two others have a common element between them. That is, x<sub>i</sub> ≤ y<sub>j</sub> for all i, j ∈ {1, 2} gives some z with x<sub>i</sub> ≤ z ≤ y<sub>j</sub> for all i, j.
+**Definition.** An ordered abelian group is an abelian group with a partial order that addition preserves. It has Riesz interpolation if xᵢ ≤ yⱼ for all i, j in {1, 2} gives some z with xᵢ ≤ z ≤ yⱼ for all i, j.
 
-**Problem.** Let an ordered abelian group satisfy Riesz interpolation. Suppose y and z are nonnegative and 0 ≤ x ≤ y + z. Then x = u + v for some 0 ≤ u ≤ y and 0 ≤ v ≤ z.
+**Problem.** In an ordered abelian group with Riesz interpolation, let y and z be nonnegative and 0 ≤ x ≤ y + z. Then x = u + v for some 0 ≤ u ≤ y and 0 ≤ v ≤ z.
 
 **How the definition helps.** The wanted u is just an element between the floors 0 and x − z and the ceilings x and y. Each floor lies below each ceiling, so interpolation gives u (our own proof). Then v = x − u satisfies 0 ≤ v ≤ z and x = u + v.
 
 **Wikipedia:** [Partially ordered group](https://en.wikipedia.org/wiki/Partially_ordered_group). It says: “there exists z ∈ G such that xᵢ ≤ z ≤ yⱼ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Pseudo-orders let the real numbers be linearly ordered constructively
 
@@ -1627,7 +1627,7 @@
 
 **nLab:** [pseudo-order](https://ncatlab.org/nlab/show/pseudo-order). It says: “Since the corresponding partial order ≤ cannot be proved total (and in some classically invalid versions of constructive mathematics can even be proved not total), &lt; is more directly useful than ≤ in constructive analysis.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Asking maps to preserve semidirected joins makes strictness automatic
 
@@ -1635,11 +1635,11 @@
 
 *True by definition. Confidence: medium.* MSC 06B35 (Continuous lattices and posets, applications), 68Q55. arXiv cs.LO, math.CT. Level 4: research.
 
-**Definition.** A map between pointed directed-complete orders is inductive if it preserves suprema of all semidirected subsets, those where each pair of members has an upper bound inside. The empty subset is semidirected, and its supremum is the least element.
+**Definition.** A subset of a partial order is semidirected if each pair of its members has an upper bound inside it. A pointed directed-complete order has a least element and a supremum for each nonempty semidirected subset. A map between such orders is inductive if it preserves suprema of all semidirected subsets.
 
 **Problem.** Every inductive map between pointed directed-complete orders is strict, which means that it preserves the least element.
 
-**How the definition helps.** Preserving the supremum of the empty subset is exactly preserving the least element. Sterling’s Lemma 45 also identifies inductive maps with strict Scott-continuous maps.
+**How the definition helps.** The empty subset is semidirected, and its supremum is the least element. So preserving the supremum of the empty subset is exactly preserving the least element.
 
 **Paper or page:** [Tensorial structure of the lifting doctrine in constructive domain theory](https://arxiv.org/abs/2312.17023v5). It says: “A Scott–continuous morphism between pointed dcpos is strict if and only if it is inductive, i.e. preserves suprema of semidirected subsets.”
 
@@ -1655,7 +1655,7 @@
 
 **Definition.** Write a ≪ b, a is way below b, when every directed set with join at least b has a member above a. An element x is strongly maximal if, for every a ≪ b, either a ≪ x or b and x lie in disjoint Scott open sets. A Scott open set is upward closed and contains a member of every directed set whose join it contains.
 
-**Problem.** Let D be an algebraic dcpo, so every element is a directed join of the compact elements c ≪ c below it. Then x is strongly maximal exactly when, for each compact c, either c ≤ x or disjoint Scott opens contain c and x.
+**Problem.** Let D be an algebraic directed-complete partial order, so every element is a directed join of the compact elements c ≪ c below it. Then x is strongly maximal exactly when, for each compact c, either c ≤ x or disjoint Scott open sets contain c and x.
 
 **How the definition helps.** A compact c satisfies c ≪ c, so taking a = b = c in the definition gives the compact test. Conversely, for a ≪ b, algebraicity gives a compact c with a ≤ c ≤ b, and the compact test applies to c (our own proof). Either c ≤ x, so a ≪ x, or disjoint Scott open sets contain c and x, and the one around c also contains b.
 
@@ -1671,11 +1671,11 @@
 
 *True by definition.* MSC 06B35 (Continuous lattices and posets, applications), 54C55. arXiv math.GN, cs.LO. Level 4: research.
 
-**Definition.** View a continuous lattice with its Scott topology as an injective T₀ space: every continuous map into it from a subspace of a T₀ space extends to the whole space. Scott's theorem shows that these spaces are exactly the continuous lattices.
+**Definition.** A T₀ space is injective if every continuous map into it from a subspace of a T₀ space extends to the whole space. A continuous lattice is a complete lattice in which each element is the join of the elements way below it. We omit the definition of way below and of the Scott topology that the lattice carries.
 
-**Problem.** Let f be a continuous self-map of a continuous lattice with the Scott topology. Suppose f(f(x)) = f(x) for every x. Then its image is a continuous lattice in the inherited order.
+**Problem.** Let f be a continuous map from a continuous lattice with the Scott topology to itself, with f(f(x)) = f(x) for every x. Then the image of f is a continuous lattice in the inherited order.
 
-**How the definition helps.** Injectivity passes to retracts, so the image of f is injective and hence a continuous lattice. To extend a map into the image, extend it into the whole lattice and then apply f (our own proof). Scott's theorem does the work, and the order recovered from the image topology is the inherited order.
+**How the definition helps.** Scott’s theorem says that the injective T₀ spaces are exactly the continuous lattices with the Scott topology. Injectivity passes to the image of f: to extend a map into the image, extend it into the whole lattice and then apply f (our own proof). So the image is injective and hence a continuous lattice. The order recovered from the image topology is the inherited order.
 
 **nLab:** [Scott topology](https://ncatlab.org/nlab/show/Scott+topology), [injective object](https://ncatlab.org/nlab/show/injective+object). It says: “In the category of T₀ spaces, the injective objects with respect to homeomorphic embeddings are precisely those given by Scott topologies on continuous lattices”
 
@@ -1691,7 +1691,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 06D22 (Frames, locales), 18F70, 03E40. arXiv math.LO, math.GN. Level 4: research.
 
-**Definition.** Interpret a ground-model frame L as the space of outer-universe filters on L that are completely prime for ground-model families. So if such a filter contains a ground-model family's join, it contains a member. Each element of L gives the basic open set of filters that contain it.
+**Definition.** Let L be a frame, the lattice of opens of a locale, in a ground model of set theory. The interpretation of L in an outer model is the space of filters on L there that contain a member of each ground-model family whose join they contain. Each element of L gives the basic open set of filters that contain it.
 
 **Problem.** The interpretation of locales sends products of locales to products of spaces. Zapletal's interpretation of spaces does not commute with products.
 
@@ -1709,7 +1709,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 06D22 (Frames, locales), 03F65, 18F70. arXiv math.LO, math.GN. Level 4: research.
 
-**Definition.** An overlap algebra is a frame with a positivity predicate Pos, read as "is inhabited", such that Pos(⋁S) holds exactly when Pos(s) holds for some s in S. Two elements overlap when Pos(x ∧ y), and x ≤ y whenever every element overlapping x also overlaps y.
+**Definition.** An overlap algebra is a frame, a complete lattice where meets distribute over all joins, with a positivity predicate Pos, read as “is inhabited”. Pos(⋁S) holds exactly when Pos(s) holds for some s in S. Two elements overlap when Pos(x ∧ y), and x ≤ y whenever every element overlapping x also overlaps y.
 
 **Problem.** Every discrete locale, the powerset of a set, is an overlap algebra when two subsets overlap if they share an element. If excluded middle holds, overlap algebras are exactly the Boolean locales.
 
@@ -1727,9 +1727,9 @@
 
 *True by definition.* MSC 06D22 (Frames, locales). arXiv math.CT. Level 4: research.
 
-**Definition.** A frame map h is perfect if it preserves the way-below relation, so a ≪ b gives h(a) ≪ h(b). Here a ≪ b means every directed family with join at least b has a member at least a.
+**Definition.** A frame map h, which preserves finite meets and arbitrary joins, is perfect if it preserves the way-below relation: a ≪ b gives h(a) ≪ h(b). Here a ≪ b means every directed family with join at least b has a member at least a.
 
-**Problem.** Let h be a frame map whose source frame is continuous, so each element is a directed join of elements way below it. If h preserves ≪, then its right adjoint g preserves directed joins.
+**Problem.** Let h be a perfect frame map whose source frame is continuous, so each element is a directed join of elements way below it. Then its right adjoint g, defined by h(a) ≤ b exactly when a ≤ g(b), preserves directed joins.
 
 **How the definition helps.** Perfection lets one member d of a directed family D absorb each approximation h(a), and the adjunction moves this back to a ≤ g(d). In detail, a ≪ g(⋁D) gives h(a) ≪ h(g(⋁D)) ≤ ⋁D, so h(a) ≤ d for some d in D (our own proof). Continuity then gives g(⋁D) ≤ ⋁g(D) by joining all such a, and monotonicity gives the reverse.
 
@@ -1763,7 +1763,7 @@
 
 *True by definition.* MSC 06D35 (MV-algebras). arXiv math.RA. Level 4: research.
 
-**Definition.** In an MV-algebra, an element x is Boolean when x ⊕ x = x. The localization at x is the universal homomorphism sending x to one: every homomorphism that sends x to one factors through it uniquely.
+**Definition.** An MV-algebra is an algebra with a truncated sum ⊕ and a negation ¬, modelled on the interval \[0, 1\], with axioms that we omit. An element x is Boolean when x ⊕ x = x. The localization at x is the universal homomorphism sending x to one: every homomorphism that sends x to one factors through it uniquely.
 
 **Problem.** For a Boolean element x, localization is the quotient by the ideal generated by ¬x. This quotient imposes the single equation ¬x = 0.
 
@@ -1801,7 +1801,7 @@
 
 **Definition.** An overlap algebra is a complete lattice with a symmetric relation \#, read "overlaps", that obeys three laws. If x \# y then x \# (x ∧ y), and x \# ⋁S exactly when x \# s for some s in S. Also x ≤ y whenever every z overlapping x also overlaps y.
 
-**Problem.** Constructively, subsets overlap when their intersection contains an element. This makes every powerset an overlap algebra, although a powerset need not be Boolean. Classically, overlap algebras are exactly the complete Boolean algebras.
+**Problem.** Constructively, every powerset is an overlap algebra, where two subsets overlap when their intersection contains an element, although a powerset need not be Boolean. Classically, overlap algebras are exactly the complete Boolean algebras.
 
 **How the definition helps.** For subsets, an element of the intersection witnesses symmetry, the meet law and the join law (our own check). Testing overlap with each singleton recovers inclusion. Classically, the overlap representation theorem identifies overlap with having a nonzero meet in a complete Boolean algebra.
 
@@ -1817,11 +1817,11 @@
 
 *True by definition.* MSC 06F07 (Quantales). arXiv math.RA. Level 4: research.
 
-**Definition.** In a commutative quantale whose unit is greatest, a multiplicative filter is an upward closed subset containing the unit and closed under products. Order the filters by inclusion.
+**Definition.** A commutative quantale is a complete lattice with a commutative, associative product with unit that distributes over all joins. When the unit is the greatest element, a multiplicative filter is an upward closed subset that contains the unit and is closed under products. Multiplicative filters are ordered by inclusion.
 
-**Problem.** The filters form a frame, meaning that binary intersections distribute over arbitrary joins.
+**Problem.** The multiplicative filters of such a quantale form a frame, meaning that binary intersections distribute over arbitrary joins.
 
-**How the definition helps.** Distributivity reduces to F ∩ ⋁G<sub>i</sub> ⊆ ⋁(F ∩ G<sub>i</sub>), since the other inclusion follows from monotonicity. Take a in F above a product of factors from the G<sub>i</sub>, and replace each factor x by x ∨ a (our own proof). Expanding gives the old product plus terms at most a, since the unit is greatest, so a lies in ⋁(F ∩ G<sub>i</sub>).
+**How the definition helps.** Distributivity reduces to F ∩ ⋁Gᵢ ⊆ ⋁(F ∩ Gᵢ), since the other inclusion follows from monotonicity. Take a in F above a product of factors from the Gᵢ, and replace each factor x by x ∨ a (our own proof). Expanding gives the old product plus terms at most a, since the unit is greatest, so a lies in ⋁(F ∩ Gᵢ).
 
 **Paper or page:** [Commutative Quantale and Localization](https://arxiv.org/abs/2508.02991v1). It says: “ℱ · 𝒢 = ℱ ∩ 𝒢”
 

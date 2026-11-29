@@ -12,7 +12,7 @@
 
 **Paper or page:** [Tschirnhaus Transformation yields Depressed Polynomial](https://proofwiki.org/wiki/Tschirnhaus_Transformation_yields_Depressed_Polynomial). It says: “converts f into a depressed polynomial”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The quadratic discriminant measures the height at the vertex
 
@@ -20,15 +20,15 @@
 
 *True by definition.* MSC 12D05 (Polynomials in real and complex fields: factorization). arXiv math.AC. Level 1: early undergraduate.
 
-**Definition.** For a real quadratic f(x) = ax² + bx + c with a ≠ 0 and vertex h = −b/(2a), the discriminant is Δ = −4a·f(h). Since f(x) = a(x − h)² + f(h), the roots solve (x − h)² = Δ/(4a²) (our own).
+**Definition.** For a real quadratic f(x) = ax² + bx + c with a ≠ 0, the vertex is at h = −b/(2a). The discriminant is Δ = −4a·f(h), the height at the vertex scaled by −4a.
 
 **Problem.** The complex roots are h ± √Δ/(2a). Positive, zero, and negative Δ give two, one, and no distinct real roots, respectively.
 
-**How the definition helps.** Taking the square root gives h ± √Δ/(2a), and the sign of Δ decides whether that root is real and nonzero (our own proof). Expanding −4a·f(h) recovers b² − 4ac (our own comparison).
+**How the definition helps.** Since f(x) = a(x − h)² + f(h), the roots solve (x − h)² = Δ/(4a²) (our own). Taking the square root gives h ± √Δ/(2a), and the sign of Δ decides whether that root is real and nonzero (our own proof). Expanding −4a·f(h) recovers b² − 4ac (our own comparison).
 
 **Wikipedia:** [Discriminant](https://en.wikipedia.org/wiki/Discriminant). It says: “the roots are distinct and real if Δ &gt; 0, coincide at x = −b/(2a) if Δ = 0”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting roots with multiplicity makes every degree-n polynomial have n roots
 
@@ -36,7 +36,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 12D10 (Polynomials in real and complex fields: location of zeros (algebraic theorems)), 30C15. arXiv math.AC, math.CV. Level 1: early undergraduate.
 
-**Definition.** The multiplicity of a root a of a nonzero polynomial p is the number of times the factor x − a appears in p, that is, the largest k ≥ 1 with (x − a)ᵏ dividing p.
+**Definition.** The multiplicity of a root a of a nonzero polynomial p is the number of times the factor x − a appears in p. It is the largest k ≥ 1 such that (x − a)ᵏ divides p.
 
 **Problem.** Over the complex numbers, every polynomial of degree n ≥ 1 has exactly n roots, counted with multiplicity.
 
@@ -44,7 +44,7 @@
 
 **Wikipedia:** [Multiplicity (mathematics)](https://en.wikipedia.org/wiki/Multiplicity_%28mathematics%29). It says: “The notion of multiplicity is important to be able to count correctly without specifying exceptions (for example, double roots counted twice).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### One comparison polynomial bounds every complex root
 
@@ -100,7 +100,7 @@
 
 **Paper or page:** [Double Root of Polynomial is Root of Derivative](https://proofwiki.org/wiki/Double_Root_of_Polynomial_is_Root_of_Derivative). It says: “Then a is a root of f′.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lagrange basis polynomials isolate data points
 
@@ -108,17 +108,17 @@
 
 *True by definition.* MSC 12E05 (Polynomials in general fields (irreducibility, etc.)). arXiv math.AC. Level 1: early undergraduate.
 
-**Definition.** For n + 1 distinct inputs, the Lagrange basis polynomial of one input is the product of the factors x − xⱼ over the other inputs, divided by its value at that input. So it is 1 at its own input and 0 at every other input (our own).
+**Definition.** Take n + 1 distinct inputs x₀, …, xₙ in a field. The Lagrange basis polynomial of xᵢ is the product of the factors x − xⱼ over j ≠ i, divided by its value at xᵢ.
 
 **Problem.** Choose n + 1 distinct inputs in a field. Exactly one polynomial of degree at most n takes prescribed values from that field at those inputs.
 
-**How the definition helps.** Weight each basis polynomial by its prescribed value and add, to get a solution of degree at most n (our own). Distinct inputs keep every denominator nonzero (our own). The difference of two solutions has degree at most n but n + 1 roots, so it is zero (our own).
+**How the definition helps.** Each Lagrange basis polynomial is 1 at its own input and 0 at every other input (our own). Weight each by its prescribed value and add, to get a solution of degree at most n (our own). Distinct inputs keep every denominator nonzero (our own). The difference of two solutions has degree at most n but n + 1 roots, so it is zero (our own).
 
 **Wikipedia:** [Lagrange polynomial](https://en.wikipedia.org/wiki/Lagrange_polynomial). It says: “The interpolating polynomial is unique.”
 
 **Paper or page:** [Lagrange Interpolation Formula/Formulation 1](https://proofwiki.org/wiki/Lagrange_Interpolation_Formula/Formulation_1). It says: “Then there exists a unique polynomial P ∈ ℝ\[X\] of degree at most n such that”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Over an algebraically closed field every linear map has an eigenvector
 
@@ -134,7 +134,7 @@
 
 **Wikipedia:** [Algebraically closed field](https://en.wikipedia.org/wiki/Algebraically_closed_field). It says: “The field F is algebraically closed if and only if, for each natural number n, every linear map from Fⁿ into itself has some eigenvector.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Polynomial remainders modulo a linear factor are evaluations
 
@@ -142,15 +142,15 @@
 
 *True by definition.* MSC 12E05 (Polynomials in general fields (irreducibility, etc.)). arXiv math.AC. Level 1: early undergraduate.
 
-**Definition.** Two polynomials over a field F are congruent modulo x − a when x − a divides their difference; in particular, x is congruent to a. The remainder of f modulo x − a is the unique constant congruent to f.
+**Definition.** Two polynomials over a field F are congruent modulo x − a when x − a divides their difference. The remainder of f modulo x − a is the constant that is congruent to f.
 
 **Problem.** The remainder of a polynomial f on division by x − a is f(a). In particular, x − a divides f exactly when f(a) = 0.
 
-**How the definition helps.** Since x is congruent to a and congruence respects sums and products, f(x) is congruent to the constant f(a) (our own proof). Polynomial division gives exactly one constant in each class, and it is the usual remainder (our own).
+**How the definition helps.** The polynomial x is congruent to a, and congruence respects sums and products, so f(x) is congruent to the constant f(a) (our own proof). Polynomial division gives exactly one constant in each class, and it is the usual remainder (our own).
 
 **Paper or page:** [Little Bézout Theorem](https://proofwiki.org/wiki/Little_Bézout_Theorem). It says: “Then the remainder of Pₙ(x) when divided by x − a is equal to Pₙ(a).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Every field has a smallest subfield
 
@@ -166,7 +166,7 @@
 
 **Paper or page:** [Intersection of All Division Subrings is Prime Subfield](https://proofwiki.org/wiki/Intersection_of_All_Division_Subrings_is_Prime_Subfield). It says: “Let P be the intersection of the set of all division subrings of K. Then P is the prime subfield of K.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### As the terminal Archimedean ordered field, the reals are unique by definition
 
@@ -174,7 +174,7 @@
 
 *True by definition. Confidence: medium.* MSC 12J15 (Ordered fields), 26A03. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** The real numbers are the terminal Archimedean ordered field: every Archimedean ordered field, one with no element above all natural numbers, has exactly one order-preserving field homomorphism into them.
+**Definition.** An ordered field is Archimedean if no element is above all natural numbers. The real numbers are the terminal Archimedean ordered field: every Archimedean ordered field has exactly one order-preserving field homomorphism into them.
 
 **Problem.** All constructions of the real numbers give the same field, up to a unique isomorphism.
 
@@ -192,7 +192,7 @@
 
 *True by definition.* MSC 12D05 (Polynomials in real and complex fields: factorization), 13P15. arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** For a polynomial of degree n ≥ 1 with leading coefficient a and complex roots r₁, …, rₙ listed with multiplicity, let D = aⁿ⁻¹ times the product of rᵢ − rⱼ over i &lt; j. The discriminant is D².
+**Definition.** Let a polynomial of degree n ≥ 1 have leading coefficient a and complex roots r₁, …, rₙ, listed with multiplicity. Let D be aⁿ⁻¹ times the product of the differences rᵢ − rⱼ over i &lt; j. The discriminant is D².
 
 **Problem.** For a nonconstant real polynomial with distinct roots, the discriminant has sign (−1)ᵏ when k pairs of roots are nonreal.
 
@@ -200,7 +200,7 @@
 
 **Wikipedia:** [Discriminant](https://en.wikipedia.org/wiki/Discriminant). It says: “If the discriminant is positive, the number of non-real roots is a multiple of 4.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cosine coordinates solve the cubic with three distinct real roots
 
@@ -216,7 +216,7 @@
 
 **Paper or page:** [Cardano's Formula/Trigonometric Form](https://proofwiki.org/wiki/Cardano's_Formula/Trigonometric_Form). It says: “Then the solutions of P can be expressed as: x₁ = 2√(−Q) cos(θ/3) − b/(3a)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ferrari’s resolvent reduces a quartic to quadratics
 
@@ -232,7 +232,7 @@
 
 **Paper or page:** [Ferrari's Method](https://proofwiki.org/wiki/Ferrari's_Method). It says: “Ferrari's Method is a technique for solving this quartic.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Pairing cube roots makes Cardano’s formula valid
 
@@ -248,7 +248,7 @@
 
 **Wikipedia:** [Cubic equation](https://en.wikipedia.org/wiki/Cubic_equation). It says: “At this point Cardano imposed the condition 3uv + p = 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reciprocal symmetry reduces an even degree equation to half degree
 
@@ -256,15 +256,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 12D05 (Polynomials in real and complex fields: factorization). arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** A polynomial P of degree 2m is palindromic when its coefficient list reads the same in either order, that is, P(x) = x²ᵐP(1/x). So P(x)/xᵐ is the middle coefficient plus terms cₖ(xᵏ + x⁻ᵏ) (our own).
+**Definition.** A polynomial P of degree 2m is palindromic when its coefficient list reads the same in either order, that is, P(x) = x²ᵐP(1/x).
 
-**Problem.** A palindromic complex polynomial equation of degree 2m reduces to degree m in y = x + 1/x. Each y gives the solutions of x² − yx + 1 = 0.
+**Problem.** For a palindromic complex polynomial P of degree 2m, P(x)/xᵐ is a polynomial Q of degree m in y = x + 1/x. The roots of P are the solutions of x² − yx + 1 = 0 for the roots y of Q.
 
-**How the definition helps.** Each xᵏ + x⁻ᵏ is a polynomial of degree k in y = x + 1/x, since it equals y times the previous sum minus the one before, starting from 2 and y (our own proof). So P(x)/xᵐ is a polynomial of degree m in y. The constant coefficient equals the leading one, so it is nonzero and dividing by xᵐ loses no root.
+**How the definition helps.** Palindromic symmetry makes P(x)/xᵐ the middle coefficient plus terms cₖ(xᵏ + x⁻ᵏ) (our own). Each xᵏ + x⁻ᵏ is a polynomial of degree k in y, because it equals y times the previous sum minus the one before (our own proof). So P(x)/xᵐ is a polynomial of degree m in y. The constant coefficient equals the leading one, so it is nonzero and dividing by xᵐ loses no root.
 
 **Wikipedia:** [Reciprocal polynomial](https://en.wikipedia.org/wiki/Reciprocal_polynomial). It says: “A self-reciprocal polynomial is also called palindromic because its coefficients, when the polynomial is written in the order of ascending or descending powers, form a palindrome.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Hermite form counts distinct real roots by its signature
 
@@ -272,15 +272,15 @@
 
 *True by definition.* MSC 12D10 (Polynomials in real and complex fields: location of zeros (algebraic theorems)). arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** For a real polynomial f of degree n ≥ 1, the Hermite form sends each real polynomial g of degree below n to the sum of g(r)² over the complex roots r of f, counted with multiplicity. A real root contributes a square, while a conjugate pair with g(r) = u + iv contributes 2(u² − v²) (our own).
+**Definition.** Let f be a real polynomial of degree n ≥ 1. Its Hermite form sends each real polynomial g of degree below n to the sum of g(r)² over the complex roots r of f. Roots are counted with multiplicity.
 
 **Problem.** The signature of the Hermite form equals the number of distinct real roots of f. Signature counts positive squares minus negative squares in a diagonal expression for the form.
 
-**How the definition helps.** Real interpolation lets g take arbitrary real values, and conjugate pairs of values, at the distinct roots, so the form splits into independent pieces (our own proof). A real root of multiplicity m gives m·u², one positive square, and a conjugate pair gives 2m(u² − v²), one positive and one negative square. So the signature is the number of distinct real roots.
+**How the definition helps.** Real interpolation lets g take arbitrary real values, and conjugate pairs of values, at the distinct roots, so the form splits into independent pieces (our own proof). A real root of multiplicity m with g(r) = u gives m·u², one positive square. A conjugate pair of multiplicity m with g(r) = u + iv gives 2m(u² − v²), one positive and one negative square. So the signature is the number of distinct real roots.
 
 **Paper or page:** [Certified Hermite Matrices from Approximate Roots](https://arxiv.org/abs/2110.10313v1). It says: “σ(Hg(ℐ)) = \# {x ∈ Vℝ(ℐ) \| g(x) &gt; 0} − \# {x ∈ Vℝ(ℐ) \| g(x) &lt; 0}.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Asking that −1 is not a sum of squares characterizes orderable fields
 
@@ -306,11 +306,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 12E05 (Polynomials in general fields (irreducibility, etc.)), 13F07. arXiv math.RA, math.AC. Level 2: later undergraduate.
 
-**Definition.** The monic greatest common divisor of polynomials P and Q over a field, not both zero, is the common divisor with leading coefficient 1 that every common divisor divides. The Euclidean algorithm computes it from P and Q by division with remainder alone.
+**Definition.** Let P and Q be polynomials over a field, not both zero. Their monic greatest common divisor is the common divisor with leading coefficient 1 that every common divisor divides.
 
 **Problem.** If E extends F and P, Q ∈ F\[X\] are not both zero, their monic greatest common divisor over E equals the one over F.
 
-**How the definition helps.** Division of polynomials over F gives the same quotients and remainders in E, so the Euclidean algorithm runs the same in both fields (our own). Both give the same last nonzero remainder, and the monic condition picks the same scalar multiple of it (our own).
+**How the definition helps.** The Euclidean algorithm computes the monic greatest common divisor from P and Q by division with remainder alone. Division of polynomials over F gives the same quotients and remainders in E, so the algorithm runs the same in both fields (our own). Both give the same last nonzero remainder, and the monic condition picks the same scalar multiple of it (our own).
 
 **Paper or page:** [GCD of Polynomials does not depend on Base Field](https://proofwiki.org/wiki/GCD_of_Polynomials_does_not_depend_on_Base_Field). It says: “Let: gcd {P, Q} = R in F\[X\] gcd {P, Q} = S in E\[X\]. Then R = S. In particular, S ∈ F\[X\].”
 
@@ -332,7 +332,7 @@
 
 **Wikipedia:** [Discriminant](https://en.wikipedia.org/wiki/Discriminant). It says: “This expression for the discriminant is often taken as a definition. It makes clear that if the polynomial has a multiple root, then its discriminant is zero,”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Eisenstein's square condition rules out two nonconstant factors
 
@@ -340,11 +340,11 @@
 
 *Rules out counterexamples.* MSC 12E05 (Polynomials in general fields (irreducibility, etc.)), 13B25. arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** An integer polynomial aₙxⁿ + … + a₀ of positive degree is Eisenstein at a prime p when p does not divide aₙ, p divides every other coefficient, and p² does not divide a₀.
+**Definition.** Let f = aₙxⁿ + … + a₀ be an integer polynomial of positive degree, and p a prime. Then f is Eisenstein at p when p does not divide aₙ, p divides every other coefficient, and p² does not divide a₀.
 
 **Problem.** A polynomial that is Eisenstein at a prime is irreducible over the rational numbers.
 
-**How the definition helps.** Modulo p the polynomial is the single term aₙxⁿ, so both factors of a factorization reduce to single terms and both constant terms are divisible by p (our own). Their product would have constant term divisible by p², which the definition forbids; Gauss's lemma reduces rational factorizations to integer ones (our own). Without the square condition, x² + 4x + 4 = (x + 2)² passes the other tests at 2 (our own).
+**How the definition helps.** Modulo p an Eisenstein polynomial is the single term aₙxⁿ, so two nonconstant integer factors both reduce to single terms (our own). So both constant terms are divisible by p, and their product a₀ would be divisible by p², which the definition forbids (our own). Gauss's lemma reduces rational factorizations to integer ones (our own). Without the square condition, x² + 4x + 4 = (x + 2)² passes the other tests at 2 (our own).
 
 **Wikipedia:** [Eisenstein's criterion](https://en.wikipedia.org/wiki/Eisenstein%27s_criterion). It says: “Then Q cannot be written as a product of two non-constant polynomials in D\[x\].”
 
@@ -368,7 +368,7 @@
 
 **Wikipedia:** [Irreducible polynomial](https://en.wikipedia.org/wiki/Irreducible_polynomial). It says: “does not divide the leading coefficient of f”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Primitive roots make the degree of a cyclotomic polynomial visible
 
@@ -384,7 +384,7 @@
 
 **Wikipedia:** [Cyclotomic polynomial](https://en.wikipedia.org/wiki/Cyclotomic_polynomial). It says: “The degree of Φₙ, or in other words the number of nth primitive roots of unity, is φ(n)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The minimal polynomial definition makes cyclotomic polynomials irreducible
 
@@ -400,7 +400,7 @@
 
 **Wikipedia:** [Cyclotomic polynomial](https://en.wikipedia.org/wiki/Cyclotomic_polynomial). It says: “irreducible over the field of the rational numbers.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The recursive definition gives integer coefficients for cyclotomic polynomials
 
@@ -416,7 +416,7 @@
 
 **Paper or page:** [Cyclotomic Polynomial has Integer Coefficients](https://proofwiki.org/wiki/Cyclotomic_Polynomial_has_Integer_Coefficients). It says: “Then the nth cyclotomic polynomial Φₙ(x) has integer coefficients.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite fields as Frobenius fixed fields make intersections use greatest common divisors
 
@@ -432,7 +432,7 @@
 
 **nLab:** [finite field](https://ncatlab.org/nlab/show/finite+field). It says: “may be defined to be the fixed field of the automorphism σⁿ: K → K.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fixed points of Frobenius give fields of every prime power size
 
@@ -440,15 +440,15 @@
 
 *True by definition.* MSC 12E20 (Finite fields (field-theoretic aspects)). arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** Fix a prime p and put q = pⁿ. In an algebraic closure of 𝔽ₚ, take the elements fixed by the map x ↦ xᑫ, that is, the roots of xᑫ − x.
+**Definition.** Fix a prime p and put q = pⁿ. Define 𝔽q as the set of roots of xᑫ − x in an algebraic closure of 𝔽ₚ, the elements that the map x ↦ xᑫ fixes.
 
 **Problem.** For every prime p and positive integer n, a field of size pⁿ exists and is unique up to isomorphism.
 
-**How the definition helps.** Raising to the power q preserves sums and products, so its fixed elements form a field (our own). The polynomial xᑫ − x has derivative −1, so it has exactly q distinct roots. In any field of size q every element satisfies xᑫ = x by Lagrange's theorem, so that field is a splitting field of xᑫ − x over 𝔽ₚ, unique up to isomorphism.
+**How the definition helps.** Raising to the power q preserves sums and products, so its fixed elements form a field (our own). The polynomial xᑫ − x has derivative −1, so it has exactly q distinct roots. In any field of size q every element satisfies xᑫ = x, by Lagrange's theorem. So that field is a splitting field of xᑫ − x over 𝔽ₚ, which is unique up to isomorphism.
 
 **Paper or page:** [Theorem 4.2. (Complete classification of finite fields)](https://venhance.github.io/napkin/Napkin.pdf). It says: “A field $F$ is a finite field with $p<sup>n$</sup> elements if and only if it is a splitting field of $x<sup>p<sup>n</sup>-x$</sup> over $\\FF<sub>p</sub>$.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Surjective Frobenius makes every finite field perfect
 
@@ -464,7 +464,7 @@
 
 **Paper or page:** [Theorem 5.6. (Finite fields are perfect)](https://venhance.github.io/napkin/Napkin.pdf). It says: “Suppose F is a field with finitely many elements. Then it is perfect.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A commutative unital ring with exactly two ideals is a field
 
@@ -472,7 +472,7 @@
 
 *Rules out counterexamples.* MSC 12E99 (General field theory), 13A15. arXiv math.RA, math.AC. Level 2: later undergraduate.
 
-**Definition.** A field is a commutative ring with 1 ≠ 0 in which every nonzero element a has an inverse, that is, the ideal Ra of multiples of a contains 1.
+**Definition.** A field is a commutative ring R with 1 ≠ 0 in which every nonzero element a has an inverse. Equivalently, the ideal Ra of multiples of a contains 1.
 
 **Problem.** A commutative ring with unity is a field exactly when its only ideals are {0} and the whole ring, and these two are different.
 
@@ -492,9 +492,9 @@
 
 *Rules out counterexamples.* MSC 12E99 (General field theory), 13B10, 13A35. arXiv math.RA, math.AC. Level 2: later undergraduate.
 
-**Definition.** A unital field homomorphism f from K to L respects sums and products and sends 1 to 1, so it cannot send all of K to 0.
+**Definition.** A unital field homomorphism f from K to L is a map that respects sums and products and sends 1 to 1.
 
-**Problem.** Every homomorphism between fields that sends 1 to 1 is injective. So a surjective one is an isomorphism, and the Frobenius map x ↦ xᵖ is injective in characteristic p.
+**Problem.** Every unital field homomorphism is injective. So a surjective one is an isomorphism, and the Frobenius map x ↦ xᵖ is injective in characteristic p.
 
 **How the definition helps.** The kernel of f is an ideal of the field K, so it is {0} or K. Since f(1) = 1 ≠ 0, it is {0}, and f is injective. ProofWiki keeps the zero map as a second case, and in our own reading the condition 1 ↦ 1 removes it.
 
@@ -520,7 +520,7 @@
 
 **nLab:** [root of unity](https://ncatlab.org/nlab/show/root+of+unity). It says: “Let G be a finite subgroup of the multiplicative group k∗ of a field k. Then G is cyclic.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A normal closure is the field generated by all conjugates
 
@@ -536,7 +536,7 @@
 
 **Paper or page:** [Lemma 9.16.3.](https://stacks.math.columbia.edu/tag/09DT). It says: “There exists a unique smallest finite extension K/E such that K is normal over F.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Adjoining a root by a quotient makes its embeddings easy
 
@@ -544,7 +544,7 @@
 
 *True by definition.* MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** For a algebraic over F with minimal polynomial m, model F(a) as F\[x\]/(m): polynomials over F, two being equal when m divides their difference, with x standing for a.
+**Definition.** Let a be algebraic over F with minimal polynomial m. The quotient ring F\[x\]/(m) consists of the polynomials over F, two being equal when m divides their difference. It is a model of F(a), with x standing for a.
 
 **Problem.** For each extension L/F, evaluation at a bijects the F-embeddings F(a) → L with the roots of m in L.
 
@@ -552,7 +552,7 @@
 
 **Paper or page:** [Universal Property for Simple Field Extensions](https://proofwiki.org/wiki/Universal_Property_for_Simple_Field_Extensions). It says: “Then there exists a unique field homomorphism ψ : K(α) → L extending φ that sends α to β.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Algebraicity makes algebraic closures unique up to isomorphism
 
@@ -560,7 +560,7 @@
 
 *Rules out counterexamples.* MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** An algebraic closure of F is an algebraically closed field, one where every nonconstant polynomial has a root, in which every element is a root of a nonzero polynomial over F.
+**Definition.** An algebraic closure of a field F is an extension of F that is algebraic over F and algebraically closed. Algebraic means every element is a root of a nonzero polynomial over F, and algebraically closed means every nonconstant polynomial has a root.
 
 **Problem.** Any two algebraic closures of F are isomorphic by a map that fixes F.
 
@@ -568,7 +568,7 @@
 
 **Paper or page:** [Lemma 9.10.6.](https://stacks.math.columbia.edu/tag/09GV). It says: “Any two algebraic closures of a field are isomorphic.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Constructible numbers sit at the top of towers of degree-2 steps
 
@@ -576,7 +576,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 12F05 (Algebraic field extensions), 51M04. arXiv math.AC, math.MG. Level 2: later undergraduate.
 
-**Definition.** A real number is constructible from a unit segment when it lies at the top of a finite tower of real fields that starts at ℚ, each field of degree two over the one before.
+**Definition.** A quadratic tower is a finite chain of real fields that starts at ℚ, each field of degree two over the one before. A real number is constructible from a unit segment when it lies in the top field of a quadratic tower.
 
 **Problem.** Doubling the cube and trisecting a general angle are impossible with straightedge and compass (Wantzel, 1837).
 
@@ -602,7 +602,7 @@
 
 **Paper or page:** [Theorem 2.8. (Morally correct definition of norm and trace)](https://venhance.github.io/napkin/Napkin.pdf). It says: “the trace of α equals the trace”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining normal extensions as splitting fields makes composita normal
 
@@ -618,7 +618,7 @@
 
 **nLab:** [normal field extension](https://ncatlab.org/nlab/show/normal+field+extension). It says: “A field extension K ⊂ L is said to be normal if L is the splitting field of a family of polynomials in K\[x\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite coefficient fields make algebraic extensions transitive
 
@@ -628,13 +628,13 @@
 
 **Definition.** An element is algebraic over a field when it is a root of a nonzero polynomial over that field. Equivalently, adjoining it gives an extension of finite degree.
 
-**Problem.** An algebraic extension of an algebraic extension is algebraic over the original base field.
+**Problem.** Let E/F and F/K be algebraic field extensions. Then E is algebraic over K.
 
 **How the definition helps.** An element a of E satisfies a polynomial over F with finitely many coefficients, each algebraic over K, so they generate a finite extension F₀ of K (our own). Then F₀(a) is finite over F₀, so finite over K by the tower law, and a is algebraic over K (our own). The work is the equivalence between the polynomial test and finite degree (our own).
 
 **Paper or page:** [Transitivity of Algebraic Extensions](https://proofwiki.org/wiki/Transitivity_of_Algebraic_Extensions). It says: “Let E / F / K be a tower of field extensions. Let E be algebraic over F. Let F be algebraic over K. Then E is algebraic over K.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite degree forces every element to satisfy a polynomial
 
@@ -650,7 +650,7 @@
 
 **Paper or page:** [Lemma 9.8.5.](https://stacks.math.columbia.edu/tag/09GG). It says: “A finite extension is algebraic.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite extensions keep algebraic elements closed under field operations
 
@@ -666,7 +666,7 @@
 
 **Paper or page:** [Lemma 9.8.7.](https://stacks.math.columbia.edu/tag/09GI). It says: “Then the elements of E algebraic over k form a subextension of E/k.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Matrices of multiplication make trace transitive in towers
 
@@ -682,7 +682,7 @@
 
 **Paper or page:** [Lemma 9.20.5.](https://stacks.math.columbia.edu/tag/0BIJ). It says: “Let M/L/K be a tower of finite extensions of fields. Then Trace₍M/K₎ = Trace₍L/K₎ ∘ Trace₍M/L₎”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Norms as products over embeddings compose down towers of separable extensions
 
@@ -690,15 +690,15 @@
 
 *True by definition.* MSC 12F05 (Algebraic field extensions), 12F10. arXiv math.NT, math.AC. Level 2: later undergraduate.
 
-**Definition.** For a finite separable extension L/K and an algebraic closure Ω of K, the norm of an element a of L is the product of its images σ(a) under all K-embeddings σ from L into Ω.
+**Definition.** Let L/K be a finite separable extension and Ω an algebraic closure of K. The norm of an element a of L is the product of its images σ(a) under all K-embeddings σ of L into Ω.
 
 **Problem.** Take finite separable extensions K ⊂ L ⊂ M. The norm from M to K is the norm from M to L followed by the norm from L to K.
 
-**How the definition helps.** Group the K-embeddings of M by their restriction τ to L (our own). Extending τ to an automorphism of Ω and composing with the L-embeddings of M gives exactly the embeddings above τ, so their product is τ applied to the norm from M to L. Multiplying over all τ gives the norm from L to K of that norm (our own).
+**How the definition helps.** Group the K-embeddings of M by their restriction τ to L (our own). Extend τ to an automorphism of Ω, and compose it with the L-embeddings of M to get exactly the embeddings above τ. So their product at a is τ applied to the norm of a from M to L. Multiplying over all τ gives the norm from L to K of that norm (our own).
 
 **Paper or page:** [Lemma 9.20.5.](https://stacks.math.columbia.edu/tag/0BIJ). It says: “Let M/L/K be a tower of finite extensions of fields.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Polynomial remainders give the degree of a simple algebraic extension
 
@@ -714,7 +714,7 @@
 
 **Paper or page:** [Lemma 9.9.2.](https://stacks.math.columbia.edu/tag/09GN). It says: “The degree of the minimal polynomial is \[k(α) : k\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Quadratic towers rule out doubling the cube
 
@@ -722,7 +722,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 12F05 (Algebraic field extensions), 51M15. arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** A real length is constructible from a unit segment when it lies at the top of a finite tower of real fields that starts at ℚ, each field of degree two over the one before.
+**Definition.** A quadratic tower is a finite chain of real fields that starts at ℚ, each field of degree two over the one before. A real length is constructible from a unit segment when it lies in the top field of a quadratic tower.
 
 **Problem.** No straightedge and compass construction can double the volume of a given cube by constructing its new edge.
 
@@ -740,7 +740,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 12F05 (Algebraic field extensions), 51M15. arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** A real length is constructible from a unit segment when it lies at the top of a finite tower of real fields that starts at ℚ, each field of degree two over the one before.
+**Definition.** A quadratic tower is a finite chain of real fields that starts at ℚ, each field of degree two over the one before. A real length is constructible from a unit segment when it lies in the top field of a quadratic tower.
 
 **Problem.** A straightedge and compass cannot construct a square with the area of a given circle.
 
@@ -758,7 +758,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 12F05 (Algebraic field extensions), 51M15. arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** A real length is constructible from a unit segment when it lies at the top of a finite tower of real fields that starts at ℚ, each field of degree two over the one before.
+**Definition.** A quadratic tower is a finite chain of real fields that starts at ℚ, each field of degree two over the one before. A real length is constructible from a unit segment when it lies in the top field of a quadratic tower.
 
 **Problem.** A straightedge and compass cannot trisect every angle. In particular, they cannot trisect a 60° angle.
 
@@ -802,7 +802,7 @@
 
 **Paper or page:** [Lemma 9.16.1.](https://stacks.math.columbia.edu/tag/09HU). It says: “Moreover, the field extension E/F is normal and unique up to (nonunique) isomorphism.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Splitting over the base keeps the upper extension normal
 
@@ -818,7 +818,7 @@
 
 **Paper or page:** [Lemma 9.15.2.](https://stacks.math.columbia.edu/tag/09HN). It says: “If K is normal over F, then K is normal over E.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The field norm as a determinant multiplies because multiplication maps compose
 
@@ -834,7 +834,7 @@
 
 **Wikipedia:** [Field norm](https://en.wikipedia.org/wiki/Field_norm). It says: “is defined as the determinant of this linear transformation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The minimal polynomial generates all polynomial relations
 
@@ -842,7 +842,7 @@
 
 *True by definition.* MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** The minimal polynomial of an algebraic element a is the monic generator of the ideal of polynomials that vanish at a, so every such polynomial is a multiple of it.
+**Definition.** The minimal polynomial of an algebraic element a is the monic generator of the ideal of polynomials over the base field that vanish at a.
 
 **Problem.** Every polynomial over the base field that vanishes at a is divisible by the minimal polynomial of a.
 
@@ -850,7 +850,7 @@
 
 **Paper or page:** [Polynomial with Algebraic Number as Root is Multiple of Minimal Polynomial](https://proofwiki.org/wiki/Polynomial_with_Algebraic_Number_as_Root_is_Multiple_of_Minimal_Polynomial). It says: “Then P(x) is a multiple of the minimal polynomial m(x) in z over F.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The polynomial root definition keeps algebraically closed fields infinite
 
@@ -866,7 +866,7 @@
 
 **Paper or page:** [Algebraically Closed Field is Infinite](https://proofwiki.org/wiki/Algebraically_Closed_Field_is_Infinite). It says: “Then F is infinite.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The root test makes intersections of normal extensions normal
 
@@ -882,7 +882,7 @@
 
 **Wikipedia:** [Normal extension](https://en.wikipedia.org/wiki/Normal_extension). It says: “If E and F are normal extensions of K contained in L, then the compositum EF and E ∩ F are also normal extensions of K.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tower degrees multiply because bases multiply
 
@@ -898,7 +898,7 @@
 
 **Paper or page:** [Lemma 9.7.7.](https://stacks.math.columbia.edu/tag/09G9). It says: “Suppose given a tower of fields F/E/k. Then \[F:k\] = \[F:E\]\[E:k\]”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A primitive root turns cyclotomic automorphisms into multiplication modulo n
 
@@ -906,15 +906,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 12F10 (Separable extensions, Galois theory), 11R18. arXiv math.NT, math.AC. Level 2: later undergraduate.
 
-**Definition.** The nth cyclotomic field is ℚ(ζ), generated by one complex root of unity ζ of exact order n. So an automorphism is fixed by where it sends ζ, and it must send ζ to some ζᵏ with k coprime to n (our own).
+**Definition.** The nth cyclotomic field is ℚ(ζ), where ζ is a complex root of unity of exact order n.
 
 **Problem.** The Galois group of the nth cyclotomic field is isomorphic to the multiplicative group of invertible residues modulo n.
 
-**How the definition helps.** Sending an automorphism to its exponent k gives an injective map to (ℤ/nℤ)ˣ, and composition multiplies exponents (our own). The work is the irreducibility of the cyclotomic polynomial, which makes every such k occur (our own).
+**How the definition helps.** An automorphism of ℚ(ζ) is fixed by where it sends ζ, and it must send ζ to some ζᵏ with k coprime to n (our own). Sending an automorphism to its exponent k gives an injective map to (ℤ/nℤ)ˣ, and composition multiplies exponents (our own). The work is the irreducibility of the cyclotomic polynomial, which makes every such k occur (our own).
 
 **Wikipedia:** [Cyclotomic field](https://en.wikipedia.org/wiki/Cyclotomic_field). It says: “the multiplicative group (ℤ/nℤ)ˣ, which consists of the invertible residues modulo n”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Artin–Schreier polynomials replace roots in degree equal to the characteristic
 
@@ -922,11 +922,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 12F10 (Separable extensions, Galois theory), 12E10. arXiv math.NT. Level 2: later undergraduate.
 
-**Definition.** Over a field K of prime characteristic p, an Artin–Schreier polynomial is xᵖ − x − a with a ∈ K. If u is one root, the roots are u, u + 1, …, u + p − 1, because xᵖ − x is additive and vanishes on 𝔽ₚ (our own).
+**Definition.** Over a field K of prime characteristic p, an Artin–Schreier polynomial is xᵖ − x − a with a ∈ K.
 
 **Problem.** Every Galois extension of degree p of a field of characteristic p is the splitting field of an Artin–Schreier polynomial.
 
-**How the definition helps.** Take a generator σ of the Galois group of order p; since 1 has trace zero, additive Hilbert 90 gives u with σ(u) = u + 1. Then u generates the extension, and its conjugates u + i make it a root of xᵖ − x − a with a = uᵖ − u in K (our own).
+**How the definition helps.** A root u of an Artin–Schreier polynomial gives all the roots u + i with i in 𝔽ₚ, so u generates the splitting field (our own). For a generator σ of the Galois group, additive Hilbert 90 gives u with σ(u) = u + 1, since 1 has trace zero. Then u generates the extension, and σ fixes a = uᵖ − u, so a lies in K (our own).
 
 **Wikipedia:** [Artin–Schreier theory](https://en.wikipedia.org/wiki/Artin%E2%80%93Schreier_theory), [Kummer theory](https://en.wikipedia.org/wiki/Kummer_theory). It says: “Artin–Schreier theory is a branch of Galois theory, specifically a positive characteristic analogue of Kummer theory, for Galois extensions of degree equal to the characteristic p.”
 
@@ -941,7 +941,7 @@
 
 *Rules out counterexamples.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** An algebraic extension E/F is Galois when the minimal polynomial over F of every element of E splits into distinct linear factors in E. The word distinct is separability, and it makes the number of automorphisms equal the degree.
+**Definition.** An algebraic extension E/F is Galois when the minimal polynomial over F of every element of E splits into distinct linear factors in E. The condition that the factors are distinct is called separability.
 
 **Problem.** For a finite Galois extension E/F, the intermediate fields correspond bijectively to the subgroups of its Galois group. The group has order \[E : F\].
 
@@ -949,7 +949,7 @@
 
 **Wikipedia:** [Separable extension](https://en.wikipedia.org/wiki/Separable_extension). It says: “the fundamental theorem of Galois theory is a theorem about normal extensions, which remains true in non-zero characteristic only if the extensions are also assumed to be separable.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Characteristic zero prevents inseparable irreducible polynomials
 
@@ -957,15 +957,15 @@
 
 *Rules out counterexamples.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** An irreducible polynomial f is separable when it has no repeated roots in a splitting field, which holds exactly when f and its derivative f′ have no common factor. In characteristic zero, where no positive multiple of 1 is zero, a nonconstant f has nonzero f′ of lower degree (our own).
+**Definition.** An irreducible polynomial f is separable when it has no repeated roots in a splitting field. This holds exactly when f and its derivative f′ have no common nonconstant factor. Characteristic zero means that no positive multiple of 1 is zero.
 
 **Problem.** Over a field of characteristic zero, every irreducible polynomial is separable. Thus every algebraic extension of such a field is separable.
 
-**How the definition helps.** An irreducible f shares a factor with f′ only if f divides f′, which a nonzero f′ of lower degree prevents. In characteristic 2, x² − t over 𝔽₂(t) is irreducible, but its derivative is 0 and its two roots coincide.
+**How the definition helps.** In characteristic zero, a nonconstant f has a nonzero derivative f′ of lower degree (our own). An irreducible f shares a factor with f′ only if f divides f′, which a nonzero f′ of lower degree prevents. In characteristic 2, x² − t over 𝔽₂(t) is irreducible, but its derivative is 0 and its two roots coincide.
 
 **Paper or page:** [Lemma 9.12.1.](https://stacks.math.columbia.edu/tag/09H0). It says: “The second case can only happen if F has characteristic p &gt; 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Conjugating subgroups makes normal intermediate fields easy to recognize
 
@@ -973,15 +973,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** In a finite Galois extension L/K, each subgroup H of the Galois group G matches its fixed field, the elements every map in H fixes. Moving the field by σ ∈ G matches conjugating the subgroup: σ(Fix H) = Fix(σHσ⁻¹) (our own).
+**Definition.** Let L/K be a finite Galois extension with Galois group G. The fixed field Fix H of a subgroup H is the set of elements of L that every map in H fixes. By the Galois correspondence, each intermediate field is Fix H for exactly one subgroup H, its corresponding subgroup.
 
 **Problem.** For a finite Galois extension L/K, an intermediate field is Galois over K exactly when its corresponding subgroup is normal.
 
-**How the definition helps.** An intermediate field M is Galois over K exactly when σ(M) = M for every σ ∈ G (our own). By the matching, this says σHσ⁻¹ = H for every σ, which is normality of H (our own).
+**How the definition helps.** Moving a fixed field by σ ∈ G conjugates its subgroup: σ(Fix H) = Fix(σHσ⁻¹) (our own). An intermediate field M is Galois over K exactly when σ(M) = M for every σ ∈ G (our own). So M = Fix H is Galois over K exactly when σHσ⁻¹ = H for every σ, which is normality of H (our own).
 
 **Paper or page:** [Theorem 9.21.7.](https://stacks.math.columbia.edu/tag/09DW). It says: “The normal subgroups H of G correspond exactly to those subextensions M with M/K Galois.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting embeddings as separable degree makes separable degrees multiply in towers
 
@@ -993,11 +993,11 @@
 
 **Problem.** Take finite extensions F ⊂ M ⊂ K. The separable degree of K over F is the product of those of K over M and M over F.
 
-**How the definition helps.** Sort the embeddings of K by their restrictions to M (our own). Each embedding of M extends to K in exactly \[K : M\]ₛ ways (our own). The work is this extension count and Stacks Lemma 9.14.8, which matches the count with the other definitions.
+**How the definition helps.** Sort the embeddings of K by their restrictions to M (our own). Each embedding of M extends to K in the same number of ways, the separable degree of K over M (our own). The work is this extension count and Stacks Lemma 9.14.8, which matches the count with the other definitions.
 
 **Paper or page:** [Lemma 9.14.8.](https://stacks.math.columbia.edu/tag/09HJ). It says: “Then \[K : F\]ₛ = \|Morꜰ(K, F̄)\|.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting embeddings makes separability pass through finite towers
 
@@ -1013,7 +1013,7 @@
 
 **Paper or page:** [Lemma 9.12.12.](https://stacks.math.columbia.edu/tag/09HB). It says: “Let E/k and F/E be separable algebraic extensions of fields. Then F/k is a separable extension of fields.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cyclotomic fields make regular polygons a power of two test
 
@@ -1021,15 +1021,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 12F10 (Separable extensions, Galois theory), 51M15. arXiv math.AC, math.NT. Level 2: later undergraduate.
 
-**Definition.** For n ≥ 3, the nth cyclotomic field ℚ(ζ) is generated by ζ = e<sup>(2πi/n)</sup>, a vertex of the regular n-gon on the unit circle. It has degree φ(n) over ℚ and an abelian Galois group, and constructing the polygon means reaching ζ by a tower of quadratic extensions (our own).
+**Definition.** For n ≥ 3, the nth cyclotomic field ℚ(ζ) is generated by ζ = e<sup>(2πi/n)</sup>, a vertex of the regular n-gon on the unit circle.
 
 **Problem.** A regular polygon with n sides can be constructed with straightedge and compass exactly when φ(n) is a power of two. Here φ(n) counts the integers from 1 to n that are coprime to n.
 
-**How the definition helps.** The tower law makes φ(n) a power of two necessary. Conversely, a group whose order is a power of two has a chain of subgroups of successive index two. The Galois correspondence turns that chain into the quadratic tower.
+**How the definition helps.** The field ℚ(ζ) is Galois of degree φ(n) over ℚ, and constructing the polygon means reaching ζ by a tower of quadratic extensions (our own). The tower law then makes φ(n) a power of two necessary. Conversely, a group whose order is a power of two has a chain of subgroups of successive index two. The Galois correspondence turns that chain into the quadratic tower.
 
 **Wikipedia:** [Constructible polygon](https://en.wikipedia.org/wiki/Constructible_polygon). It says: “Wantzel's result comes down to a calculation showing that φ(n) is a power of 2 precisely in the cases specified.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining Galois extensions by fixed fields frees Galois theory from primitive elements
 
@@ -1037,7 +1037,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.NT. Level 2: later undergraduate.
 
-**Definition.** Given a finite group G of automorphisms of a field E, its fixed field F is the set of elements of E that every element of G fixes. Artin starts Galois theory from such a pair, not from a polynomial or a primitive element.
+**Definition.** Let G be a finite group of automorphisms of a field E. The fixed field of G is the set F of elements of E that every element of G fixes. Artin starts Galois theory from such a pair, not from a polynomial or a primitive element.
 
 **Problem.** If G is a finite group of automorphisms of E with fixed field F, then E over F is a Galois extension. Its degree equals the order of G, and its Galois group is G.
 
@@ -1045,7 +1045,7 @@
 
 **Wikipedia:** [Primitive element theorem](https://en.wikipedia.org/wiki/Primitive_element_theorem), [Galois extension](https://en.wikipedia.org/wiki/Galois_extension). It says: “Emil Artin reformulated Galois theory in the 1930s without relying on primitive elements.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Frobenius powers give every automorphism of a finite field
 
@@ -1053,15 +1053,15 @@
 
 *True by definition.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** For a finite field F of size q, the Frobenius map sends x to x to the power q. It is an automorphism of every finite extension that fixes F, and its kth power fixes exactly the roots of the polynomial x<sup>(qᵏ)</sup> − x.
+**Definition.** For a finite field F of size q, the Frobenius map of an extension field of F sends each element to its qth power.
 
 **Problem.** The Galois group of an extension of finite fields of degree n is cyclic of order n and is generated by the Frobenius map.
 
-**How the definition helps.** In a degree n extension, which has qⁿ elements, the nth power of Frobenius fixes everything. For 0 &lt; k &lt; n, the kth power fixes at most qᵏ elements, so it is not the identity. So Frobenius has order n, the largest possible size of the Galois group (our own).
+**How the definition helps.** Frobenius is an automorphism of every finite extension of F that fixes F, and its kth power fixes exactly the roots of x<sup>(qᵏ)</sup> − x. In a degree n extension, which has qⁿ elements, the nth power of Frobenius fixes everything. For 0 &lt; k &lt; n, the kth power fixes at most qᵏ elements, so it is not the identity. So Frobenius has order n, the largest possible size of the Galois group (our own).
 
 **Paper or page:** [Corollary 5.23.](https://math.uchicago.edu/~amathew/CRing.pdf). It says: “If K is a finite field, then Gal(K/F) is cyclic, generated by the Frobenius automorphism.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Kummer theory needs the n-th roots of unity in the base field
 
@@ -1069,11 +1069,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.NT. Level 2: later undergraduate.
 
-**Definition.** Let K contain n distinct nth roots of unity. A Kummer extension of exponent dividing n is generated over K by nth roots of elements of K, so each automorphism multiplies such a root by a root of unity in K.
+**Definition.** Let K be a field that contains n distinct nth roots of unity. A Kummer extension of K is a field generated over K by nth roots of elements of K.
 
-**Problem.** If K contains n distinct n-th roots of unity, every abelian extension of exponent dividing n comes from adjoining n-th roots. These extensions match subgroups of K× modulo n-th powers.
+**Problem.** For such a field K, the Kummer extensions are exactly the Galois extensions whose group is abelian with σⁿ = 1 for every element σ. They match the subgroups of the group K× modulo nth powers.
 
-**How the definition helps.** Sending σ to σ(α)/α makes the Galois group act through roots of unity, so it is abelian of exponent dividing n (our own). The extension depends only on the subgroup of K×/(K×)ⁿ that the radicands generate, and the Kummer correspondence matches these subgroups with such abelian extensions (our own).
+**How the definition helps.** Each automorphism σ multiplies an nth root α of an element of K by an nth root of unity, which lies in K (our own). So the automorphisms commute, and each has nth power the identity (our own). The extension depends only on the subgroup of K×/(K×)ⁿ generated by the elements whose roots are adjoined (our own). The Kummer correspondence matches these subgroups with the abelian extensions of this kind (our own).
 
 **Wikipedia:** [Kummer theory](https://en.wikipedia.org/wiki/Kummer_theory). It says: “Taking n = 3, there are no degree 3 Kummer extensions of the rational number field Q, since for three cube roots of 1 complex numbers are required.”
 
@@ -1087,7 +1087,7 @@
 
 *True by definition.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** A finite extension E/F is Galois when it is normal and separable. For embeddings of E into an algebraic closure that fix F, normality says each one has image E, and separability says there are \[E : F\] of them.
+**Definition.** A finite extension E/F is Galois when it is normal and separable. Normal means that each embedding of E into an algebraic closure that fixes F has image E. Separable means that there are \[E : F\] such embeddings.
 
 **Problem.** A finite extension is Galois exactly when the number of automorphisms fixing the base field equals its degree.
 
@@ -1095,7 +1095,7 @@
 
 **Paper or page:** [Lemma 9.21.2.](https://stacks.math.columbia.edu/tag/09I1). It says: “Then E is Galois over F if and only if \|Aut(E/F)\| = \[E : F\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normality makes field automorphisms restrict to intermediate fields
 
@@ -1111,7 +1111,7 @@
 
 **Paper or page:** [Lemma 9.15.7.](https://stacks.math.columbia.edu/tag/0BME). It says: “If $M/K$ is normal, then any automorphism $\\tau$ of $L/K$ induces an automorphism $\\tau\|<sub>M</sub> : M \\to M$.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normality makes the automorphisms fix exactly the base field
 
@@ -1119,15 +1119,15 @@
 
 *Rules out counterexamples.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.NT. Level 2: later undergraduate.
 
-**Definition.** An algebraic extension L/K is normal and separable when every irreducible polynomial over K with one root in L has all its roots in L, and they are distinct. So every element outside K has a different conjugate in L for an automorphism to send it to.
+**Definition.** An algebraic extension L/K is normal if every irreducible polynomial over K with one root in L has all its roots in L. It is separable if the roots of each such polynomial are distinct.
 
 **Problem.** An algebraic extension L of K is normal and separable exactly when the field fixed by all automorphisms of L over K is K itself.
 
-**How the definition helps.** The embedding extension theorem gives an automorphism carrying an element outside K to a different conjugate (our own). Conversely, an element's orbit polynomial has distinct roots in L and coefficients in the fixed field, so a fixed field of K forces both conditions (our own). In ℚ(∛2), the nonreal conjugates are missing, so every ℚ-automorphism fixes ∛2.
+**How the definition helps.** Normal and separable give each element outside K a different conjugate in L, and the embedding extension theorem gives an automorphism carrying it there (our own). Conversely, take the product of x − b over the distinct images b of an element under the automorphisms (our own). It has distinct roots in L and coefficients in the fixed field, so a fixed field equal to K forces both conditions (our own). In ℚ(∛2), the nonreal conjugates are missing, so every ℚ-automorphism fixes ∛2.
 
 **Wikipedia:** [Galois extension](https://en.wikipedia.org/wiki/Galois_extension), [Normal extension](https://en.wikipedia.org/wiki/Normal_extension). It says: “a Galois extension is an algebraic field extension E/F that is normal and separable; or equivalently, E/F is algebraic, and the field fixed by the automorphism group Aut(E/F) is precisely the base field F.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Orbit polynomials expose the irreducible factors
 
@@ -1135,15 +1135,15 @@
 
 *True by definition.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** For an element a of a finite Galois extension of F, its orbit is the set of its distinct images under the Galois group. Its orbit polynomial is the product of x − b over the orbit; the group permutes these factors, so it fixes the coefficients (our own).
+**Definition.** For an element a of a finite Galois extension of F, its orbit is the set of its distinct images under the Galois group. Its orbit polynomial is the product of x − b over all b in the orbit.
 
 **Problem.** Suppose a polynomial over F has distinct roots that all lie in a finite Galois extension of F. Its monic irreducible factors are the orbit polynomials of its roots.
 
-**How the definition helps.** The fixed field theorem puts the coefficients in F (our own). The minimal polynomial of a vanishes at every orbit element and divides the orbit polynomial, which has distinct roots, so the two monic polynomials agree.
+**How the definition helps.** The Galois group permutes the factors of an orbit polynomial, so it fixes the coefficients, and the fixed field theorem puts them in F (our own). The minimal polynomial of a vanishes at every orbit element and divides the orbit polynomial, which has distinct roots, so the two monic polynomials agree.
 
 **Paper or page:** [Minimal Polynomial of Element with Finite Orbit under Group of Automorphisms over Fixed Field in terms of Orbit](https://proofwiki.org/wiki/Minimal_Polynomial_of_Element_with_Finite_Orbit_under_Group_of_Automorphisms_over_Fixed_Field_in_terms_of_Orbit). It says: “Then α is algebraic over F and the product of polynomials p(x) = ∏β ∈ Λ (x − β) is the minimal polynomial of α over F.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Over a perfect field every algebraic extension is separable
 
@@ -1169,15 +1169,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** For a monic irreducible cubic over ℚ with roots r₁, r₂, r₃, let δ = (r₁ − r₂)(r₁ − r₃)(r₂ − r₃). Swapping two roots changes the sign of δ, and the discriminant is δ².
+**Definition.** The discriminant of a monic cubic with roots r₁, r₂, r₃ is δ², where δ = (r₁ − r₂)(r₁ − r₃)(r₂ − r₃).
 
-**Problem.** The discriminant is a rational square exactly when the Galois group of the cubic is cyclic of order three.
+**Problem.** The discriminant of an irreducible monic cubic over ℚ is a rational square exactly when its Galois group is cyclic of order three.
 
-**How the definition helps.** δ is rational exactly when every Galois automorphism fixes it, that is, when every Galois permutation is even (our own). Irreducibility makes the group transitive on the three roots. The only transitive group of even permutations of three roots is cyclic of order three.
+**How the definition helps.** Swapping two roots changes the sign of δ, so δ is rational exactly when every Galois permutation of the roots is even (our own). Irreducibility makes the group transitive on the three roots. The only transitive group of even permutations of three roots is cyclic of order three.
 
 **Wikipedia:** [Discriminant](https://en.wikipedia.org/wiki/Discriminant). It says: “if and only if the Galois group of the cubic equation is the cyclic group of order three.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Root generators make the Galois action faithful
 
@@ -1185,15 +1185,15 @@
 
 *True by definition.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** The splitting field of a polynomial is generated over its coefficient field by the roots, so an automorphism that fixes the coefficient field is decided by what it does to the roots.
+**Definition.** The splitting field of a polynomial is the field generated over its coefficient field by the roots. The Galois group of the polynomial is the group of automorphisms of the splitting field that fix the coefficient field.
 
 **Problem.** The Galois group of a polynomial with r distinct roots embeds in the group of permutations of those r roots.
 
-**How the definition helps.** Each such automorphism fixes the coefficients, so it permutes the roots. Two automorphisms that permute the roots in the same way agree on all generators, so they are equal (our own).
+**How the definition helps.** Each automorphism in the Galois group fixes the coefficients, so it permutes the roots. Two automorphisms that permute the roots in the same way agree on all generators, so they are equal (our own).
 
 **Paper or page:** [Automorphism Group Acts Faithfully on Generating Set](https://proofwiki.org/wiki/Automorphism_Group_Acts_Faithfully_on_Generating_Set). It says: “Then the induced group action on S is faithful.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Separability is what the primitive element theorem needs
 
@@ -1201,11 +1201,11 @@
 
 *Rules out counterexamples.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.NT. Level 2: later undergraduate.
 
-**Definition.** A finite extension E of F is separable if the minimal polynomial of each element of E has distinct roots. Then E lies in a finite Galois extension, so by the Galois correspondence it has only finitely many intermediate fields (our own).
+**Definition.** A finite extension E of F is separable if the minimal polynomial over F of each element of E has distinct roots.
 
 **Problem.** Every finite separable extension is generated by a single element. This holds for all number fields and all finite extensions of finite fields.
 
-**How the definition helps.** Steinitz's theorem says that finitely many intermediate fields give a primitive element, one α with E = F(α). Without separability this fails: 𝔽ₚ(T,U) has degree p² over 𝔽ₚ(Tᵖ,Uᵖ), but each element has its pth power in the base, so it generates degree at most p (our own example).
+**How the definition helps.** A finite separable extension lies in a finite Galois extension, so by the Galois correspondence it has only finitely many intermediate fields (our own). Steinitz's theorem says that finitely many intermediate fields give a primitive element, one α with E = F(α). Without separability this fails: 𝔽ₚ(T,U) has degree p² over 𝔽ₚ(Tᵖ,Uᵖ) (our own example). Each element has its pth power in the base, so it generates an extension of degree at most p (our own example).
 
 **Wikipedia:** [Primitive element theorem](https://en.wikipedia.org/wiki/Primitive_element_theorem). It says: “When \[E : F\] = p², there may not be a primitive element (in which case there are infinitely many intermediate fields by Steinitz's theorem).”
 
@@ -1219,15 +1219,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** Start with n algebraically independent variables r₁, …, rₙ over ℚ, which satisfy no nonzero polynomial relation, and treat them as roots. The base field is generated by the coefficients of (x − r₁)⋯(x − rₙ), which every permutation of the roots leaves unchanged.
+**Definition.** Let r₁, …, rₙ be variables with no nonzero polynomial relation over ℚ. The general monic polynomial of degree n is (x − r₁)⋯(x − rₙ). Its coefficient field is the field that its coefficients generate over ℚ.
 
-**Problem.** Over this coefficient field, the general monic polynomial of degree n has every root permutation as a Galois automorphism. For n ≥ 5, no formula in radicals solves the general polynomial.
+**Problem.** Over its coefficient field, the general monic polynomial of degree n has every permutation of its roots as a Galois automorphism. For n ≥ 5, no formula in radicals solves the general polynomial.
 
-**How the definition helps.** Every permutation of the roots fixes the coefficients and extends to an automorphism of ℚ(r₁, …, rₙ), so the Galois group is the full symmetric group (our own). The theorem on symmetric polynomials makes the coefficients independent, so this is the general polynomial (our own). For n ≥ 5 the symmetric group is not solvable, so Galois's criterion rules out a radical formula (our own).
+**How the definition helps.** Every permutation of the roots leaves the coefficients unchanged, and it extends to an automorphism of ℚ(r₁, …, rₙ) (our own). So the Galois group is the full symmetric group (our own). The theorem on symmetric polynomials makes the coefficients independent, so this is the general polynomial (our own). For n ≥ 5 the symmetric group is not solvable, so Galois's criterion rules out a radical formula (our own).
 
 **Wikipedia:** [Abel–Ruffini theorem](https://en.wikipedia.org/wiki/Abel%E2%80%93Ruffini_theorem). It says: “For proving that the Galois group is 𝒮ₙ, it is simpler to start from the roots.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The power test makes pure inseparability pass through towers
 
@@ -1235,7 +1235,7 @@
 
 *True by definition.* MSC 12F15 (Inseparable field extensions), 12F05. arXiv math.AC, math.NT. Level 2: later undergraduate.
 
-**Definition.** An algebraic extension E of a field F of prime characteristic p is purely inseparable if every element of E, raised to some power pⁿ with n ≥ 0, lands in F.
+**Definition.** Let F be a field of prime characteristic p. An algebraic extension E of F is purely inseparable if every element α of E has α<sup>(pⁿ)</sup> in F for some n ≥ 0.
 
 **Problem.** Let F ⊆ M ⊆ E be fields of characteristic p. If E is purely inseparable over M and M is purely inseparable over F, then E is purely inseparable over F.
 
@@ -1243,7 +1243,7 @@
 
 **Wikipedia:** [Purely inseparable extension](https://en.wikipedia.org/wiki/Purely_inseparable_extension). It says: “For each element α ∈ E, there exists n ≥ 0 such that \\(\\alpha<sup>p<sup>n</sup>\\in</sup> F\\).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Transcendence makes a simple extension a rational function field
 
@@ -1251,15 +1251,15 @@
 
 *True by definition.* MSC 12F20 (Transcendental field extensions). arXiv math.AC. Level 2: later undergraduate.
 
-**Definition.** An element a is transcendental over F when no nonzero polynomial over F vanishes at a. So every fraction p(x)/q(x) of polynomials over F with q ≠ 0 can be evaluated at a.
+**Definition.** An element a of an extension field of F is transcendental over F when no nonzero polynomial over F vanishes at a.
 
 **Problem.** The field generated by one transcendental element over F is isomorphic over F to the rational function field in one variable.
 
-**How the definition helps.** Evaluation at a is therefore a field map from F(x), and field maps are injective (our own). Its image contains F and a and consists of fractions of polynomials in a, so it is F(a).
+**How the definition helps.** No nonzero polynomial vanishes at a, so every fraction p(x)/q(x) of polynomials over F with q ≠ 0 can be evaluated at a. Evaluation at a is therefore a field map from F(x), and field maps are injective (our own). Its image contains F and a and consists of fractions of polynomials in a, so it is F(a).
 
 **Paper or page:** [Structure of Simple Transcendental Field Extension](https://proofwiki.org/wiki/Structure_of_Simple_Transcendental_Field_Extension). It says: “If α is transcendental over K then K(α) ≃ K(X).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Equivalence of absolute values gives Ostrowski's short list
 
@@ -1285,11 +1285,11 @@
 
 *True by definition. Confidence: low.* MSC 12J25 (Non-Archimedean valued fields), 26E30. arXiv math.NT, math.CA. Level 2: later undergraduate.
 
-**Definition.** For a prime p, the p-adic absolute value is \|x\|ₚ = p⁻ᵛ, where v is the exponent of p in the rational x, and \|0\|ₚ = 0. It satisfies \|x + y\|ₚ ≤ max(\|x\|ₚ, \|y\|ₚ), and ℚₚ is the completion of ℚ for it.
+**Definition.** The p-adic absolute value of a nonzero rational x is \|x\|ₚ = p⁻ᵛ, where v is the exponent of the prime p in x. Also \|0\|ₚ = 0, and ℚₚ is the completion of ℚ for this absolute value. It satisfies the ultrametric inequality \|x + y\|ₚ ≤ max(\|x\|ₚ, \|y\|ₚ).
 
 **Problem.** In ℚₚ, a series converges exactly when its terms tend to 0.
 
-**How the definition helps.** The strong inequality bounds each finite block of terms by its largest term, so terms tending to 0 make the partial sums Cauchy (our own). Completeness then gives convergence. Conversely, the terms of any convergent series tend to 0.
+**How the definition helps.** The ultrametric inequality bounds each finite block of terms by its largest term, so terms tending to 0 make the partial sums Cauchy (our own). Completeness then gives convergence. Conversely, the terms of any convergent series tend to 0.
 
 **Paper or page:** [An Infinitely Large Napkin: Calculus: P Adic](https://venhance.github.io/napkin/Napkin.pdf). It says: “A series ∑ xₖ (k = 1 to ∞) in ℚₚ converges to some limit if and only if lim (k → ∞) \|xₖ\|ₚ = 0.”
 
@@ -1311,7 +1311,7 @@
 
 **Wikipedia:** [P-adic valuation](https://en.wikipedia.org/wiki/P-adic_valuation). It says: “The choice of base p in the exponentiation p<sup>(−νₚ(r))</sup> makes no difference for most of the properties, but supports the product formula”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Frobenius groups irreducible factors
 
@@ -1319,7 +1319,7 @@
 
 *True by definition.* MSC 12E20 (Finite fields (field-theoretic aspects)). arXiv math.NT. Level 3: graduate.
 
-**Definition.** Factor a squarefree monic polynomial g over 𝔽<sub>q</sub> into monic irreducibles over a larger finite field. The Frobenius map, which raises each coefficient to the qth power, permutes these factors, and a Frobenius orbit is the set of factors it reaches from one factor.
+**Definition.** Let g be a squarefree monic polynomial over 𝔽<sub>q</sub>, factored into monic irreducibles over a larger finite field. The Frobenius map raises each coefficient to the qth power, and it permutes these factors. A Frobenius orbit is the set of factors that the Frobenius map reaches from one factor.
 
 **Problem.** The products of the Frobenius orbits, one product per orbit, are exactly the monic irreducible factors of g over 𝔽<sub>q</sub>.
 
@@ -1355,7 +1355,7 @@
 
 *True by definition. Confidence: medium.* MSC 12E30 (Field arithmetic). arXiv math.LO, math.NT. Level 3: graduate.
 
-**Definition.** A pseudo-finite field is an infinite field that satisfies every first-order sentence, one that quantifies only over field elements, which holds in all finite fields.
+**Definition.** A first-order sentence about fields is a statement that quantifies only over field elements. A pseudo-finite field is an infinite field that satisfies every first-order sentence that holds in all finite fields.
 
 **Problem.** The norm from every finite extension of a pseudo-finite field is onto the nonzero elements of the base field.
 
@@ -1373,15 +1373,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 12E30 (Field arithmetic). arXiv math.NT, math.AC. Level 3: graduate.
 
-**Definition.** A field K is pseudo-algebraically closed if every geometrically integral variety over K, one that stays irreducible and reduced over an algebraic closure, has a point with coordinates in K.
+**Definition.** A variety over a field K is geometrically integral if it stays irreducible and reduced over an algebraic closure of K. The field K is pseudo-algebraically closed if every geometrically integral variety over K has a point with coordinates in K.
 
-**Problem.** Over a pseudo-algebraically closed field, every finite-dimensional central simple algebra is a matrix algebra. Equivalently, the Brauer group of the field is trivial.
+**Problem.** Over a pseudo-algebraically closed field K, every finite-dimensional simple algebra with centre K is a matrix algebra over K. Equivalently, the Brauer group of K, which classifies these algebras, is trivial.
 
-**How the definition helps.** Each central simple algebra has a Severi–Brauer variety, which has a K-point exactly when the algebra is a matrix algebra. Over an algebraic closure this variety becomes projective space, so it is geometrically integral and the defining property gives a point.
+**How the definition helps.** Each such algebra has a Severi–Brauer variety, which has a point with coordinates in K exactly when the algebra is a matrix algebra. Over an algebraic closure this variety becomes projective space, so it is geometrically integral and the defining property gives a point.
 
 **Wikipedia:** [Pseudo algebraically closed field](https://en.wikipedia.org/wiki/Pseudo_algebraically_closed_field). It says: “The Brauer group of a PAC field is trivial, as any Severi–Brauer variety has a rational point.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining separable as geometrically reduced makes separability survive base change
 
@@ -1389,7 +1389,7 @@
 
 *True by definition.* MSC 12F10 (Separable extensions, Galois theory), 13B40. arXiv math.NT, math.AC. Level 3: graduate.
 
-**Definition.** Call a finite extension K of k separable when K ⊗ₖ k′ is reduced, with no nonzero nilpotent elements, for every field extension k′ of k.
+**Definition.** Call a finite extension K of k separable when the ring K ⊗ₖ k′ is reduced for every field extension k′ of k. Reduced means that the ring has no nonzero nilpotent elements.
 
 **Problem.** Let K be a finite separable extension of k, and let k′ be any extension field of k. Then K ⊗ₖ k′ is a finite product of finite separable extensions of k′.
 
@@ -1397,7 +1397,7 @@
 
 **Paper or page:** [Lemma 10.44.2.](https://stacks.math.columbia.edu/tag/030W). It says: “K is geometrically reduced over k.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Frobenius generates the Galois group of a finite field topologically
 
@@ -1405,9 +1405,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 12F10 (Separable extensions, Galois theory), 12E20. arXiv math.NT. Level 3: graduate.
 
-**Definition.** An element σ of the absolute Galois group, with its Krull topology, is a topological generator when the closure of its powers is the whole group. Equivalently, the powers of σ restrict to every automorphism of each finite Galois subextension (our own).
+**Definition.** The absolute Galois group of a field is the Galois group of its separable closure. An element σ of it is a topological generator when its powers are dense in the Krull topology. Equivalently, the powers of σ restrict to every automorphism of each finite Galois subextension (our own).
 
-**Problem.** For a finite field with q elements, the absolute Galois group, the Galois group of its separable closure, is the profinite integers, the limit of all ℤ/n. The Frobenius map, which raises each element to the power q, generates it topologically.
+**Problem.** The absolute Galois group of a finite field with q elements is the profinite integers, the inverse limit of the groups ℤ/n. The Frobenius map, which raises each element to the power q, is a topological generator of it.
 
 **How the definition helps.** Over a finite field, Frobenius generates the cyclic Galois group of each degree-n extension, so it is a topological generator. Restriction reduces exponents modulo divisors of n, so the inverse limit is the profinite integers, with Frobenius matching 1 (our own).
 
@@ -1442,15 +1442,15 @@
 
 *Rules out counterexamples.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 3: graduate.
 
-**Definition.** For a finite field extension L/K, the trace of z is the trace of the K-linear map multiply-by-z on L. The trace pairing sends x and y to the trace of xy, so once some z has nonzero trace, each x ≠ 0 pairs nontrivially with z/x.
+**Definition.** For a finite field extension L/K, the trace of an element z of L is the trace of the K-linear map multiply-by-z on L. The trace pairing sends x and y to the trace of xy.
 
 **Problem.** The trace pairing (x, y) ↦ trace of xy is nondegenerate exactly when L is separable over K. Nondegenerate means that each nonzero x has some y with trace of xy nonzero.
 
-**How the definition helps.** The trace criterion says the trace map is not identically zero exactly when L/K is separable (our own). If it is zero, every pairing is zero. Over 𝔽₂(t), multiplication by a + b√t has diagonal entries a, a in the basis 1, √t, so its trace 2a is 0 (our own).
+**How the definition helps.** If some z has nonzero trace, each nonzero x pairs nontrivially with y = z/x. If the trace map is zero, every pairing is zero. The trace criterion says the trace map is not identically zero exactly when L/K is separable (our own). Over 𝔽₂(t), multiplication by a + b√t has diagonal entries a, a in the basis 1, √t, so its trace 2a is 0 (our own).
 
 **Paper or page:** [Lemma 9.20.7.](https://stacks.math.columbia.edu/tag/0BIL). It says: “L/K is separable, Traceₗ⁄ₖ is not identically zero, and the trace pairing Qₗ⁄ₖ is nondegenerate.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A p-basis gives differential coordinates
 
@@ -1458,9 +1458,9 @@
 
 *Rules out counterexamples.* MSC 12F15 (Inseparable field extensions). arXiv math.AC. Level 3: graduate.
 
-**Definition.** For a field extension K/k of characteristic p &gt; 0, let E be the field generated by k and the pth powers of K. A set B in K is a p-basis when every element of K is uniquely an E-combination of monomials in B with each exponent below p.
+**Definition.** For a field extension K/k of characteristic p &gt; 0, let E be the field generated by k and the pth powers of K. A subset B of K is a p-basis when every element of K is uniquely an E-combination of monomials in B with exponents below p.
 
-**Problem.** The differentials of the elements of a p-basis form a basis of the differential space of K over k.
+**Problem.** The differentials db of the elements b of a p-basis form a basis of Ω(K/k), the K-vector space of differentials of K over k.
 
 **How the definition helps.** Unique expansions let us differentiate in each element of B independently, and every element of E has derivative zero. So the differentials of B are independent and span (our own). Without uniqueness this fails: adding tᵖ to t still generates 𝔽ₚ(t), but tᵖ has differential zero (our own).
 
@@ -1476,15 +1476,15 @@
 
 *True by definition.* MSC 12F15 (Inseparable field extensions). arXiv math.NT, math.AC. Level 3: graduate.
 
-**Definition.** The perfect closure of a field k of characteristic p &gt; 0 is the set of x in a fixed algebraic closure with x<sup>(pⁿ)</sup> ∈ k for some n ≥ 0. Each such x is the only pⁿth root of an element of k, because x ↦ xᵖ is injective (our own).
+**Definition.** Let k be a field of characteristic p &gt; 0, with a fixed algebraic closure. The perfect closure of k is the set of elements x of the algebraic closure with x<sup>(pⁿ)</sup> in k for some n ≥ 0.
 
 **Problem.** Every homomorphism between fields of characteristic p extends uniquely to a homomorphism between their perfect closures.
 
-**How the definition helps.** A map φ must send the pⁿth root of a to the pⁿth root of φ(a), so the extension is unique (our own). This rule respects sums and products because x ↦ xᵖ does (our own). The work is Stacks Lemma 10.45.4, which shows this is the unique perfect, purely inseparable extension.
+**How the definition helps.** Each x in the perfect closure is the only pⁿth root of an element a of k, because x ↦ xᵖ is injective (our own). So an extension of a map φ must send x to the pⁿth root of φ(a), which makes it unique (our own). This rule respects sums and products because x ↦ xᵖ does (our own). The work is Stacks Lemma 10.45.4, which shows this is the unique perfect, purely inseparable extension.
 
 **Paper or page:** [Lemma 10.45.4.](https://stacks.math.columbia.edu/tag/046W). It says: “The field extension k′/k is unique up to unique isomorphism.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Regular extensions stay integral
 
@@ -1492,17 +1492,17 @@
 
 *True by definition.* MSC 12F20 (Transcendental field extensions). arXiv math.AC. Level 3: graduate.
 
-**Definition.** A field extension L/k is regular if L ⊗ₖ k̄ is an integral domain, a ring with no zero divisors, for an algebraic closure k̄ of k.
+**Definition.** A field extension L/k is regular if L ⊗ₖ k̄ is an integral domain, where k̄ is an algebraic closure of k.
 
 **Problem.** For a regular extension L of k and any field extension E of k, E ⊗ₖ L is a domain.
 
-**How the definition helps.** The cited lemma shows that passing this single test makes E ⊗ₖ L a domain for every domain E over k, in particular every field extension. The usual definition, separable with k algebraically closed in L, needs a separate equivalence proof (our own).
+**How the definition helps.** The ring E ⊗ₖ L lies inside Ē ⊗ₖ L, where Ē is an algebraic closure of E (our own). That ring is the tensor product over k̄ of the two domains Ē and k̄ ⊗ₖ L (our own). A tensor product of two domains over an algebraically closed field is a domain (our own). The cited lemma proves the claim for every domain E over k, not only for fields.
 
 **Wikipedia:** [Regular extension](https://en.wikipedia.org/wiki/Regular_extension). It says: “or equivalently, L ⊗ₖ k̄ is an integral domain when k̄ is the algebraic closure of k”
 
 **Paper or page:** [Lemma 10.49.3.](https://stacks.math.columbia.edu/tag/0FWF), [Lemma 10.49.4.](https://stacks.math.columbia.edu/tag/09P9). It says: “Let k be a field. Let S be a geometrically integral k-algebra. Let R be a k-algebra and an integral domain. Then R ⊗ₖ S is an integral domain.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Separating bases leave one algebraic generator
 
@@ -1510,15 +1510,15 @@
 
 *Rules out counterexamples.* MSC 12F20 (Transcendental field extensions). arXiv math.AC. Level 3: graduate.
 
-**Definition.** A separating transcendence basis of a finitely generated extension K/k is an algebraically independent set S such that K is separable algebraic over the rational function field k(S).
+**Definition.** Let K/k be a finitely generated field extension. A separating transcendence basis is an algebraically independent subset S of K such that K is separable and algebraic over the rational function field k(S).
 
 **Problem.** If a finitely generated field extension admits a separating transcendence basis, one separable element suffices to generate the extension over the resulting rational function field.
 
-**How the definition helps.** Then K is finite and separable over k(S), so the primitive element theorem gives one separable generator. Without separability this fails: tᵖ alone is a transcendence basis of 𝔽ₚ(t), but t has a repeated root over 𝔽ₚ(tᵖ), and no separable element generates (our own).
+**How the definition helps.** Then K is finite and separable over k(S), so the primitive element theorem gives one separable generator. Without separability this fails: tᵖ alone is a transcendence basis of 𝔽ₚ(t) over 𝔽ₚ, but t is a repeated root of Xᵖ − tᵖ (our own). No element that is separable over 𝔽ₚ(tᵖ) generates 𝔽ₚ(t) (our own).
 
 **Paper or page:** [Lemma 10.42.3.](https://stacks.math.columbia.edu/tag/030Q). It says: “K = k(x₁, …, xᵣ₊₁), and xᵣ₊₁ is separable over k(x₁, …, xᵣ).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the Brauer group as Galois H² makes it torsion
 
@@ -1526,11 +1526,11 @@
 
 *True by definition.* MSC 12G05 (Galois cohomology), 16K50, 20J06. arXiv math.NT, math.RA. Level 3: graduate.
 
-**Definition.** Let G be the absolute Galois group of K, the profinite Galois group of a separable closure Kₛ. The cohomological Brauer group is the continuous cohomology H²(G, Kₛ×), so each class comes from a finite quotient Gal(L/K) (our own).
+**Definition.** Let G be the absolute Galois group of a field K, the Galois group of a separable closure Kₛ over K. The cohomological Brauer group of K is the continuous cohomology group H²(G, Kₛ×).
 
-**Problem.** For every field K, the Brauer group Br(K) is a torsion group.
+**Problem.** For every field K, the cohomological Brauer group of K is a torsion group: every element has finite order.
 
-**How the definition helps.** Positive-degree cohomology of a finite group of order n is killed by n, so each class, coming from some Gal(L/K), is torsion (our own). The comparison theorem identifies this group with classes of central simple algebras (our own).
+**How the definition helps.** Each class of continuous cohomology comes from a finite quotient Gal(L/K) of G, with coefficients L× (our own). Positive-degree cohomology of a finite group of order n is killed by n, so each class is torsion (our own). The comparison theorem identifies this group with classes of central simple algebras (our own).
 
 **Wikipedia:** [Brauer group](https://en.wikipedia.org/wiki/Brauer_group). It says: “For an arbitrary field K, the Brauer group can be expressed in terms of Galois cohomology as follows: Br K ≅ H²(K, Gₘ),”
 
@@ -1547,9 +1547,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 12G05 (Galois cohomology), 11R34, 20J06. arXiv math.NT. Level 3: graduate.
 
-**Definition.** For m ≥ 1 nonzero in K and a separable closure Kₛ, the Kummer sequence is the exact sequence 1 → μₘ → Kₛ× → Kₛ× → 1. The map Kₛ× → Kₛ× raises to the mth power, which is onto, with kernel the mth roots of unity μₘ.
+**Definition.** Let K be a field with separable closure Kₛ, and let m ≥ 1 be nonzero in K. Let μₘ be the group of mth roots of unity in Kₛ. The Kummer sequence is the exact sequence 1 → μₘ → Kₛ× → Kₛ× → 1, where the second map raises to the mth power.
 
-**Problem.** For every such K and m, K×/(K×)ᵐ is isomorphic to H¹(K, μₘ) without any root-of-unity hypothesis on K. When K contains all mth roots of unity, cyclic extensions of degree dividing m arise by adjoining mth roots.
+**Problem.** For every such K and m, K×/(K×)ᵐ is isomorphic to the Galois cohomology group H¹(K, μₘ), with no root-of-unity hypothesis on K. If μₘ lies in K, every cyclic extension of K of degree dividing m is generated by an mth root of an element of K.
 
 **How the definition helps.** The long exact sequence in Galois cohomology gives K×/(K×)ᵐ ≅ H¹(K, μₘ), because Hilbert 90 says H¹(K, Kₛ×) = 0. If μₘ ⊂ K, the action on μₘ is trivial, so classes are continuous characters into μₘ, and their kernels give the cyclic extensions (our own).
 
@@ -1566,11 +1566,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 12G05 (Galois cohomology), 20J06. arXiv math.NT. Level 3: graduate.
 
-**Definition.** For a group G acting on a field L, H¹(G, L×) is the group of cocycles f: G → L×, with f(στ) = f(σ)σ(f(τ)), modulo the cocycles σ ↦ σ(b)/b for b ∈ L×.
+**Definition.** Let a group G act on a field L by automorphisms. A cocycle is a map f: G → L× with f(στ) = f(σ)·σ(f(τ)) for all σ and τ in G. The first cohomology group H¹(G, L×) is the group of cocycles modulo those of the form σ ↦ σ(b)/b with b in L×.
 
 **Problem.** For a finite Galois extension L/K with group G, H¹(G,L×) is trivial. If σ generates G, every element of norm 1 equals σ(b)/b for some b ∈ L×.
 
-**How the definition helps.** For cyclic G with generator σ, a cocycle is fixed by its value f(σ), which has norm 1, so vanishing of H¹ is the classical statement. For every finite Galois group the proof is short: average a cocycle against independent characters to find b (our own).
+**How the definition helps.** By independence of characters, a cocycle f has some c in L with b = Σ f(τ)·τ(c) nonzero, summed over τ in G (our own). The cocycle rule gives σ(b) = b/f(σ), so f is the trivial cocycle σ ↦ σ(a)/a with a = 1/b (our own). For cyclic G with generator σ, the values f(σ) of cocycles are exactly the elements of norm 1 (our own). So the second claim is the first claim for cyclic G.
 
 **Wikipedia:** [Hilbert's Theorem 90](https://en.wikipedia.org/wiki/Hilbert%27s_Theorem_90). It says: “the first cohomology group of G, with coefficients in the multiplicative group of L, is trivial”
 
@@ -1587,9 +1587,9 @@
 
 **Definition.** A profinite group G has cohomological dimension at most n if Hᵏ(G, M) = 0 for every k &gt; n and every discrete torsion G-module M. A field has the cohomological dimension of its absolute Galois group.
 
-**Problem.** The Brauer group of a finite field is 0. Hence every finite division ring is commutative, which is Wedderburn's little theorem.
+**Problem.** A finite field has cohomological dimension 1, so its Brauer group, which classifies the finite-dimensional division algebras with that centre, is 0. Hence every finite division ring is commutative, which is Wedderburn's little theorem.
 
-**How the definition helps.** Each unit of an algebraic closure of a finite field has finite order, so dimension one kills their H², the Brauer group (our own). A finite division ring is a central division algebra over its centre, a finite field, so it equals its centre (our own). The work is showing that Ẑ has dimension one (our own).
+**How the definition helps.** Each unit of an algebraic closure of a finite field has finite order, so dimension one kills their H², the Brauer group (our own). A finite division ring is a central division algebra over its centre, a finite field, so it equals its centre (our own). The work is showing that the absolute Galois group of a finite field, the profinite integers Ẑ, has dimension one (our own).
 
 **Wikipedia:** [Cohomological dimension](https://en.wikipedia.org/wiki/Cohomological_dimension), [Brauer group](https://en.wikipedia.org/wiki/Brauer_group). It says: “Every finite field has absolute Galois group isomorphic to Ẑ and so has cohomological dimension 1.”
 
@@ -1604,7 +1604,7 @@
 
 *True by definition.* MSC 12H05 (Differential algebra). arXiv math.AC. Level 3: graduate.
 
-**Definition.** Consider any finite system of differential polynomial equations and inequations over a differential field K. The field K is differentially closed if every such system solvable in a differential extension has a solution in K.
+**Definition.** A differential field is a field K with a derivation, an additive map a ↦ a′ that obeys the product rule. A differential polynomial equation over K is a polynomial equation over K in unknowns and their derivatives. The field K is differentially closed if every finite system of such equations and inequations, solvable in a differential extension, is solvable in K.
 
 **Problem.** Every differentially closed field is separably closed: each nonconstant separable polynomial has a root in it. In characteristic p it is not perfect, so it is not algebraically closed.
 
@@ -1612,7 +1612,7 @@
 
 **Wikipedia:** [Differentially closed field](https://en.wikipedia.org/wiki/Differentially_closed_field). It says: “Taking g=1 and f any ordinary separable polynomial shows that any differentially closed field is separably closed.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fixed constants preserve solution dimension
 
@@ -1620,15 +1620,15 @@
 
 *Rules out counterexamples.* MSC 12H05 (Differential algebra). arXiv math.AC. Level 3: graduate.
 
-**Definition.** For an n × n matrix A over a differential field K, a Picard–Vessiot field is generated over K by the entries of an invertible matrix F with F′ = AF. It adds no new constants: its elements of derivative zero are exactly those of K.
+**Definition.** Let A be an n × n matrix over a differential field K, a field with a derivation. A Picard–Vessiot field for y′ = Ay is generated over K by the entries of an invertible matrix F with F′ = AF. It must add no new constants: its elements of derivative zero are exactly those of K.
 
-**Problem.** In a Picard–Vessiot field for an n-dimensional system, the solution space has dimension n over the original constants.
+**Problem.** In a Picard–Vessiot field for y′ = Ay, the solutions y form a vector space of dimension n over the constants of K.
 
-**How the definition helps.** For any solution y, F⁻¹y has derivative zero, so its entries are constants of K and y is a constant combination of the columns of F (our own). Without the condition this fails: adjoin a transcendental constant c to ℂ(x); for y′ = 0 the matrix (c) generates it, but 1 and c are independent solutions over ℂ (our own).
+**How the definition helps.** For any solution y, the vector F⁻¹y has derivative zero, so its entries are constants of K (our own). So y is a constant combination of the n independent columns of F (our own). Without the condition this fails: over ℂ(x), take y′ = 0 and adjoin a transcendental constant c, with F = (c) (our own). Then 1 and c are solutions independent over ℂ, so the dimension is more than 1 (our own).
 
 **Paper or page:** [Differential Central Simple Algebras](https://arxiv.org/abs/2303.12430). It says: “The field of constants C<sub>K</sub>=C<sub>k</sub>.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Henselian as unique extension makes conjugate elements have equal values
 
@@ -1636,15 +1636,15 @@
 
 *True by definition.* MSC 12J10 (Valued fields), 13J15. arXiv math.NT, math.AC. Level 3: graduate.
 
-**Definition.** A valued field K is henselian if its valuation extends uniquely, up to equivalence, to an algebraic closure. So composing the extended valuation with any K-automorphism gives an equivalent valuation.
+**Definition.** A valued field K is henselian if its valuation extends uniquely, up to equivalence, to an algebraic closure.
 
 **Problem.** Let K be a henselian field with a real-valued valuation v, extended to an algebraic closure. Conjugate elements, which are roots of the same irreducible polynomial over K, have equal values.
 
-**How the definition helps.** The embedding extension theorem gives σ carrying one conjugate to the other, and v∘σ is equivalent to v (our own). The equivalence fixes the base values, and each algebraic value has a positive multiple among them, so v∘σ = v (our own).
+**How the definition helps.** For a K-automorphism σ of the algebraic closure, v∘σ also extends the valuation of K, so uniqueness makes v∘σ equivalent to v. The embedding extension theorem gives a σ that carries one conjugate to the other (our own). The equivalence fixes the values on K, and each value has a positive multiple among them, so v∘σ = v (our own).
 
 **Wikipedia:** [Henselian ring](https://en.wikipedia.org/wiki/Henselian_ring). It says: “if and only if v extends uniquely to every finite extension of K”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Non-discreteness gives the classification of local fields
 
@@ -1652,7 +1652,7 @@
 
 *Rules out counterexamples.* MSC 12J10 (Valued fields), 11S85. arXiv math.NT. Level 3: graduate.
 
-**Definition.** A local field is a field with a locally compact Hausdorff topology that is not discrete, in which the field operations, including inversion on nonzero elements, are continuous.
+**Definition.** A local field is a field with a locally compact Hausdorff topology that is not discrete. The field operations, including inversion on nonzero elements, must be continuous for this topology.
 
 **Problem.** Every local field is topologically isomorphic to ℝ, ℂ, a finite extension of some ℚₚ, or a Laurent series field over a finite field.
 
@@ -1672,13 +1672,13 @@
 
 **Definition.** A discrete valuation ring is henselian when every factorization of a monic polynomial into coprime monic factors modulo the maximal ideal lifts to the ring. A finite extension of its fraction field is unramified when its degree equals its residue degree and its residue extension is separable.
 
-**Problem.** Let K be the fraction field of a henselian discrete valuation ring with residue field k. Taking residues matches finite unramified extensions of K with finite separable extensions of k up to isomorphism. It also matches their embeddings.
+**Problem.** Let K be the fraction field of a henselian discrete valuation ring with residue field k. Taking residue fields matches the finite unramified extensions of K and their embeddings with the finite separable extensions of k and their embeddings.
 
-**How the definition helps.** A separable residue extension comes from a separable polynomial, and henselian lifting gives a matching root and field upstairs; the cited theorem does this for finite étale algebras. Without lifting this fails: over the integers localized at 5, X² − 6 stays irreducible but splits modulo 5, since 6 ≡ 1 (our own).
+**How the definition helps.** A finite separable extension of k is generated by a root of a separable polynomial. Henselian lifting gives a matching root and field over K. The cited theorem does this for finite étale algebras. Without lifting this fails: over the integers localized at 5, X² − 6 stays irreducible but splits modulo 5, since 6 ≡ 1 (our own).
 
 **Paper or page:** [Lemma 10.153.7.](https://stacks.math.columbia.edu/tag/04GK). It says: “The category of finite étale ring extensions R → S is equivalent to the category of finite étale algebras κ → S̄ via the functor S ↦ S/𝔪S.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Divisible exponents yield real closedness
 
@@ -1686,15 +1686,15 @@
 
 *Rules out counterexamples.* MSC 12J15 (Ordered fields). arXiv math.AC. Level 3: graduate.
 
-**Definition.** A Hahn series over k with exponents in an ordered abelian group G is a formal sum of terms c·tᵍ whose exponents with nonzero coefficient form a well-ordered set. If G is divisible, each exponent g has an nth part h with nh = g, for every n ≥ 1.
+**Definition.** Let k be a field and G an ordered abelian group. A Hahn series is a formal sum of terms c·tᵍ, with nonzero c in k and g in G, whose exponents form a well-ordered set. The group G is divisible if each g in G has an h in G with nh = g, for every n ≥ 1.
 
-**Problem.** Suppose the ordered coefficient field is real closed, meaning it has no proper ordered algebraic extension. Its Hahn field is also real closed if the exponent group is divisible.
+**Problem.** Suppose the coefficient field k is real closed, meaning it is ordered and has no proper ordered algebraic extension. If G is divisible, the field of all Hahn series is also real closed.
 
-**How the definition helps.** Divisibility supplies the exponent g/n that an nth root of a series with leading exponent g needs. Without it, t has no square root in ℝ((t)), since every square has even leading exponent (our own). Adjoining √−1 makes the coefficients algebraically closed, and the Hahn algebraic closure theorem then shows the Hahn field is real closed (our own).
+**How the definition helps.** Divisibility supplies the exponent g/n that an nth root of a series with leading exponent g needs. Without it, t has no square root in ℝ((t)), since every square has even leading exponent (our own). Adjoining √−1 makes the coefficients algebraically closed, and the Hahn algebraic closure theorem then shows the field of Hahn series is real closed (our own).
 
 **nLab:** [Hahn series](https://ncatlab.org/nlab/show/Hahn+series). It says: “As a corollary, if G is divisible, k\[tᴳ\] is real closed if k is real closed.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Field embeddings preserve real closed orders
 
@@ -1702,15 +1702,15 @@
 
 *True by definition.* MSC 12J15 (Ordered fields). arXiv math.AC. Level 3: graduate.
 
-**Definition.** A real closed field is an ordered field in which every positive element has a square root and every odd-degree polynomial has a root. So its positive elements are exactly its nonzero squares, and the field alone fixes the order.
+**Definition.** A real closed field is an ordered field in which every positive element has a square root and every odd-degree polynomial has a root.
 
 **Problem.** Every field embedding between real closed fields preserves their unique orders.
 
-**How the definition helps.** Every field embedding sends nonzero squares to nonzero squares, so it preserves positivity and the order. Starting from the definition with no proper ordered algebraic extension, the Artin–Schreier theorem supplies the root properties (our own).
+**How the definition helps.** In a real closed field the positive elements are exactly the nonzero squares, so the field alone fixes the order. Every field embedding sends nonzero squares to nonzero squares, so it preserves positivity and the order. Starting from the definition with no proper ordered algebraic extension, the Artin–Schreier theorem supplies the root properties (our own).
 
 **nLab:** [real closed field](https://ncatlab.org/nlab/show/real+closed+field). It says: “In fact, the category of real closed fields and order-preserving field homomorphisms is a full subcategory of the category Field of fields and field homomorphisms.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fixed orders make real closures unique
 
@@ -1718,7 +1718,7 @@
 
 *Rules out counterexamples.* MSC 12J15 (Ordered fields). arXiv math.AC. Level 3: graduate.
 
-**Definition.** A real closure of an ordered field K is an algebraic extension of K that is real closed, with an order that extends the order of K. Real closed means every positive element is a square and every odd-degree polynomial has a root.
+**Definition.** A real closure of an ordered field K is a real closed algebraic extension of K whose order extends the order of K. Real closed means every positive element is a square and every odd-degree polynomial has a root.
 
 **Problem.** An ordered field has a real closure unique up to a unique order-preserving isomorphism over that field.
 
@@ -1726,7 +1726,7 @@
 
 **Paper or page:** [An Artin-Schreier-type theory for signatures of hermitian forms over involutions](https://arxiv.org/abs/2304.03598). It says: “unique up to a unique K-isomorphism.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Root axioms make value groups divisible
 
@@ -1734,7 +1734,7 @@
 
 *True by definition.* MSC 12J15 (Ordered fields). arXiv math.AC. Level 3: graduate.
 
-**Definition.** Two nonzero elements of an ordered field have the same natural value when their ratio, in absolute value, lies between two positive rationals. These values form a group, written additively, in which the value of xⁿ is n times the value of x. In a real closed field, every positive element has a positive nth root for each n ≥ 1.
+**Definition.** Two nonzero elements of an ordered field have the same natural value when their ratio, in absolute value, lies between two positive rationals. These values form a group, written additively, in which the value of xⁿ is n times the value of x. A real closed field is an ordered field in which every positive element has a square root and every odd-degree polynomial has a root.
 
 **Problem.** The natural value group of a real closed field is divisible. For every value v and positive integer n, some value w satisfies nw = v.
 
@@ -1742,7 +1742,7 @@
 
 **nLab:** [real closed field](https://ncatlab.org/nlab/show/real+closed+field). It says: “If R is real closed, then the value group is a linearly ordered divisible group (divisible because we can take nth roots of positive elements in R).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Discrete henselization changes no values or residues
 
@@ -1750,15 +1750,15 @@
 
 *True by definition.* MSC 12J20 (General valuation theory for fields). arXiv math.AC. Level 3: graduate.
 
-**Definition.** For a discretely valued field K, the henselization can be taken as the elements of the completion of K that are separably algebraic over K. So it lies between K and its completion, which has the same value group and residue field as K.
+**Definition.** The henselization of a discretely valued field K can be taken as the set of elements of its completion that are separably algebraic over K.
 
 **Problem.** The henselization of a discretely valued field has its original value group and residue field.
 
-**How the definition helps.** A field between K and its completion keeps the value group and residue field of K, because K is dense (our own). Each element has an approximation in K close enough to share its value and, if integral, its residue. The henselization theorem identifies this subfield with the smallest henselian extension inside a valued algebraic closure.
+**How the definition helps.** The henselization lies between K and its completion, and such a field keeps the value group and residue field of K, because K is dense (our own). Each element has an approximation in K close enough to share its value and, if integral, its residue. The henselization theorem identifies this subfield with the smallest henselian extension inside a valued algebraic closure.
 
 **nLab:** [Henselian ring](https://ncatlab.org/nlab/show/Henselian+ring). It says: “Then the Henselization of R is isomorphic to the subring of R̂ whose elements are roots of separable polynomials with coefficients in K.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Pure inseparability gives one valuation ring
 
@@ -1768,13 +1768,13 @@
 
 **Definition.** In characteristic p &gt; 0, L is purely inseparable over K when each x in L has a power x<sup>(pⁿ)</sup> in K. A valuation ring of K is a subring A that contains x or x⁻¹ for each nonzero x in K.
 
-**Problem.** If L is purely inseparable over K, exactly one valuation ring of L meets K in A. It is the integral closure of A in L.
+**Problem.** Let A be a valuation ring of K, and let L be purely inseparable over K. Exactly one valuation ring of L meets K in A, and it is the integral closure of A in L.
 
-**How the definition helps.** A valuation ring of L contains x exactly when it contains x<sup>(pⁿ)</sup>, so one meeting K in A must be the set B of x with some x<sup>(pⁿ)</sup> in A (our own). This B is a ring because common p-powers add and multiply, and it contains x or x⁻¹ by the test in K (our own). Each member of B satisfies X<sup>(pⁿ)</sup> − x<sup>(pⁿ)</sup> = 0 over A, and valuation rings are integrally closed, so B is the integral closure of A (our own).
+**How the definition helps.** A valuation ring of L contains x exactly when it contains x<sup>(pⁿ)</sup>, because valuation rings are integrally closed (our own). So a valuation ring of L that meets K in A must be the set B of x with some x<sup>(pⁿ)</sup> in A (our own). This B is a ring because pth powers respect sums and products, and it contains x or x⁻¹ by the test in K (our own). Each x in B is a root of X<sup>(pⁿ)</sup> − x<sup>(pⁿ)</sup> over A, and B is integrally closed, so B is that integral closure (our own).
 
 **Paper or page:** [Lemma 15.124.3.](https://stacks.math.columbia.edu/tag/0H37). It says: “Then the integral closure B of A in L is a valuation ring with fraction field L and A ⊂ B is an extension of valuation rings.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Valuation rings restrict by intersection
 
@@ -1782,7 +1782,7 @@
 
 *True by definition.* MSC 12J20 (General valuation theory for fields). arXiv math.AC. Level 3: graduate.
 
-**Definition.** A valuation ring of a field is a subring that contains x or x⁻¹ for each nonzero x, namely the elements of size at most one for a valuation. Equivalence classes of valuations correspond to these rings.
+**Definition.** A valuation ring of a field is a subring that contains x or x⁻¹ for each nonzero x in the field. The valuation ring of a valuation is the set of elements of size at most one. Equivalence classes of valuations correspond to valuation rings in this way.
 
 **Problem.** Restricting a valuation from a field L to a subfield K corresponds to intersecting its valuation ring with K. So restrictions compose in towers.
 
@@ -1790,7 +1790,7 @@
 
 **nLab:** [valuation ring](https://ncatlab.org/nlab/show/valuation+ring). It says: “There is a natural bijective correspondence between equivalence classes of valuations on K and valuation rings in K.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Haar scaling makes a local field’s module multiplicative
 
@@ -1798,7 +1798,7 @@
 
 *True by definition.* MSC 12J25 (Non-Archimedean valued fields), 28C10. arXiv math.NT. Level 3: graduate.
 
-**Definition.** Let F be a nondiscrete locally compact Hausdorff field with additive Haar measure μ. The module \|a\| of a nonzero a is the factor by which multiplying by a scales measure: μ(aS) = \|a\|μ(S) for Borel sets S. Set \|0\| = 0.
+**Definition.** Let F be a nondiscrete locally compact Hausdorff field with a Haar measure μ, a measure invariant under translation. The module \|a\| of a nonzero a is the factor by which multiplying by a scales measure: μ(aS) = \|a\|μ(S) for Borel sets S. Set \|0\| = 0.
 
 **Problem.** The module is multiplicative. On ℚₚ, the field of p-adic numbers, \|p\| = 1/p for the prime p.
 
@@ -1816,15 +1816,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 12J25 (Non-Archimedean valued fields). arXiv math.AC. Level 3: graduate.
 
-**Definition.** A Hahn series is a formal sum of powers t<sup>q</sup>, with q in an ordered group, whose exponents with nonzero coefficients form a well-ordered set: every nonempty subset has a least element. A Puiseux series is a Laurent series in t<sup>(1/n)</sup> for one n, so its exponents have bounded denominators.
+**Definition.** A Hahn series is a formal sum of terms c·t<sup>q</sup>, with c nonzero and q in an ordered group, whose exponents form a well-ordered set. Well-ordered means that every nonempty subset has a least element. A Puiseux series is a Laurent series in t<sup>(1/n)</sup> for one n, so its exponents have bounded denominators.
 
-**Problem.** Over a field of characteristic p, the Hahn field with rational exponents has a root of Xᵖ − X = t⁻¹. The Puiseux field does not.
+**Problem.** Over a field of characteristic p, the field of Hahn series with rational exponents has a root of Xᵖ − X = t⁻¹. The field of Puiseux series does not.
 
-**How the definition helps.** The series x = t<sup>(−1/p)</sup> + t<sup>(−1/p²)</sup> + … is a Hahn series because its exponents increase, and pth powers shift each term to the previous one, so xᵖ − x = t⁻¹ (our own). Its denominators are unbounded, so x is not a Puiseux series. Every other root is x plus an element of the prime field, so it keeps these exponents (our own).
+**How the definition helps.** The series x = t<sup>(−1/p)</sup> + t<sup>(−1/p²)</sup> + … is a Hahn series because its exponents increase (our own). Taking pth powers shifts each term to the previous one, so xᵖ − x = t⁻¹ (our own). Its denominators are unbounded, so x is not a Puiseux series. Every other root is x plus an element of the prime field, so it keeps these exponents (our own).
 
 **Wikipedia:** [Hahn series](https://en.wikipedia.org/wiki/Hahn_series). It says: “it is not a Puiseux series because the denominators in the exponents are unbounded.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### p-adic numbers make Hasse–Minkowski a test one prime at a time
 
@@ -1832,7 +1832,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 12J25 (Non-Archimedean valued fields), 11E12, 11E08. arXiv math.NT. Level 3: graduate.
 
-**Definition.** ℚₚ is the completion of ℚ for the p-adic distance, in which two rationals are close when their difference is divisible by a high power of p. Precisely, \|pᵏa/b\|ₚ = p⁻ᵏ for integers a and b prime to p, and \|0\|ₚ = 0.
+**Definition.** The field ℚₚ of p-adic numbers is the completion of ℚ for the p-adic distance. Two rationals are close in this distance when their difference is divisible by a high power of p. Precisely, \|pᵏa/b\|ₚ = p⁻ᵏ for integers a and b prime to p, and \|0\|ₚ = 0.
 
 **Problem.** A rational quadratic form has a nonzero rational zero exactly when it has a nonzero zero over ℝ and every ℚₚ. Two rational quadratic forms are equivalent exactly when they are equivalent over each of these fields.
 
@@ -1850,15 +1850,15 @@
 
 *True by definition. Confidence: medium.* MSC 12J25 (Non-Archimedean valued fields), 11S99. arXiv math.NT. Level 3: graduate.
 
-**Definition.** A p-adic integer is a sequence of residues xₙ modulo pⁿ, for n ≥ 1, in which each xₙ₊₁ reduces to xₙ. Sequences multiply coordinate by coordinate. Every xₙ reduces to x₁ modulo p, so all xₙ are prime to p exactly when x₁ ≠ 0.
+**Definition.** A p-adic integer is a sequence of residues xₙ modulo pⁿ, for n ≥ 1, in which each xₙ₊₁ reduces to xₙ. Sequences multiply coordinate by coordinate.
 
 **Problem.** A p-adic integer is a unit, meaning it has a multiplicative inverse, exactly when its first residue x₁ is not zero.
 
-**How the definition helps.** If x₁ ≠ 0, each xₙ is prime to p and so invertible modulo pⁿ (our own). Inverses modulo pⁿ are unique, so they agree under reduction and form an inverse sequence (our own). Conversely, the first coordinate of an inverse inverts x₁ (our own).
+**How the definition helps.** Every xₙ reduces to x₁ modulo p, so if x₁ ≠ 0, each xₙ is prime to p and so invertible modulo pⁿ (our own). Inverses modulo pⁿ are unique, so they agree under reduction and form an inverse sequence (our own). Conversely, the first coordinate of an inverse inverts x₁ (our own).
 
 **Paper or page:** [An Infinitely Large Napkin: Calculus: P Adic](https://venhance.github.io/napkin/Napkin.pdf). It says: “The number x ∈ ℤₚ is invertible if and only if x₁ ≠ 0. In symbols, x ∈ ℤₚˣ ⟺ x ≢ 0 (mod p).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Spherical completeness excludes immediate extensions
 
@@ -1902,7 +1902,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 12F15 (Inseparable field extensions), 12H05. arXiv math.NT, math.RA. Level 4: research.
 
-**Definition.** Let L/K have characteristic p and exponent 1, meaning xᵖ ∈ K for every x in L. A K-derivation is a K-linear map D: L → L with D(xy) = xD(y) + yD(x), so it vanishes on K. The sets that count are L-subspaces of derivations closed under commutators and pth powers Dᵖ, called restricted Lie subalgebras.
+**Definition.** Let L/K have characteristic p and exponent 1, meaning xᵖ ∈ K for every x in L. A K-derivation is a K-linear map D: L → L with D(xy) = xD(y) + yD(x), so it vanishes on K. A restricted Lie subalgebra is a K-subspace of K-derivations that is closed under commutators and pth powers Dᵖ.
 
 **Problem.** Let L over K be finite and purely inseparable of exponent 1. Its intermediate fields match the restricted Lie subalgebras of the K-derivations of L that are also L-subspaces.
 
@@ -1920,15 +1920,15 @@
 
 *True by definition.* MSC 12H05 (Differential algebra). arXiv math.AC. Level 4: research.
 
-**Definition.** A Picard–Vessiot closure of a differential field adjoins a full basis of solutions of every homogeneous linear differential equation over it, without new constants, meaning elements with derivative zero. The complete closure repeats this step countably often and takes the union, so any finite list of coefficients lies in some stage.
+**Definition.** A Picard–Vessiot closure of a differential field adjoins a full basis of solutions of every homogeneous linear differential equation over it, without new constants. A full basis for an equation of order n is n solutions linearly independent over the constants, the elements with derivative zero. The complete closure repeats this step countably often and takes the union of the stages.
 
-**Problem.** Suppose the starting differential field has characteristic zero and its constants form an algebraically closed field. The union has the same constants. Each homogeneous linear differential equation of positive order n over the union has n solutions linearly independent over those constants.
+**Problem.** Let a differential field have characteristic zero and algebraically closed constants. Its complete closure has the same constants, and every homogeneous linear differential equation over the complete closure has a full basis of solutions in it.
 
-**How the definition helps.** An equation over the union has finitely many coefficients, all in some stage, and the next stage solves it (our own). A constant of the union lies in some stage, so it is an original constant. The existence theorem for Picard–Vessiot closures with unchanged constants supplies each stage, using characteristic zero and algebraically closed constants.
+**How the definition helps.** An equation over the complete closure has finitely many coefficients, all in some stage, and the next stage solves it (our own). A constant of the complete closure lies in some stage, so it is an original constant. The existence theorem for Picard–Vessiot closures with unchanged constants supplies each stage, using characteristic zero and algebraically closed constants.
 
 **Paper or page:** [The Complete Picard Vessiot Closure](https://arxiv.org/abs/2203.00705). It says: “The constants of F∞ are those of F.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tame ramification kills logarithmic differentials
 
@@ -1936,7 +1936,7 @@
 
 *Rules out counterexamples.* MSC 12J20 (General valuation theory for fields). arXiv math.NT, math.AC. Level 4: research.
 
-**Definition.** For a finite extension of henselian discretely valued fields, let e be the ramification index and f the residue degree. The extension is tame if the residue extension is separable, e is invertible in the residue field, and the extension degree equals ef.
+**Definition.** For a finite extension of henselian discretely valued fields, let e be the ramification index and f the residue degree. The extension is tame if the residue extension is separable, e is invertible in the residue field, and the extension degree equals ef. Logarithmic differentials of a valuation ring are its differentials together with symbols dlog x for nonzero x, with x·dlog x = dx.
 
 **Problem.** For a finite tame extension of henselian discretely valued fields, the relative logarithmic differentials of the valuation rings vanish.
 

@@ -12,7 +12,7 @@
 
 **nLab:** [controllability and observability](https://ncatlab.org/nlab/show/controllability+and+observability). It says: “Now controllability of the original system corresponds to observability of the dual, and vice versa.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Gramians detect unobservable states
 
@@ -20,11 +20,11 @@
 
 *True by definition.* MSC 93B07 (Observability), 93C05. arXiv math.OC, eess.SY. Level 2: later undergraduate.
 
-**Definition.** On a fixed interval of positive length, the observability Gramian W is the matrix for which xᵀWx is the integral of the squared output norm from initial state x with zero input. So xᵀWx = 0 exactly when the state x leaves no trace in the output (our own).
+**Definition.** Fix a time interval of positive length. The observability Gramian W is the symmetric matrix for which xᵀWx is the integral of the squared output norm, when the system starts at x with zero input.
 
 **Problem.** For a real finite-dimensional linear system, the observed output determines the initial state exactly when W is nonsingular.
 
-**How the definition helps.** W is positive semidefinite, so it is singular exactly when some nonzero state has zero output energy (our own). By continuity, zero energy means zero output on the whole interval, and by linearity such a state looks like zero (our own). This replaces comparing whole output curves with checking one matrix (our own).
+**How the definition helps.** W is positive semidefinite, so it is singular exactly when some nonzero state x has zero output energy xᵀWx (our own). By continuity, zero energy means zero output on the whole interval, and by linearity such a state looks like zero (our own). This replaces comparing whole output curves with checking one matrix (our own).
 
 **Paper or page:** [Controllability and observability of tempered fractional differential systems](https://arxiv.org/abs/2412.05349v1). It says: “if, and only if, the observability Gramian matrix”
 
@@ -38,17 +38,17 @@
 
 *True by definition.* MSC 93B52 (Feedback control), 93B53. arXiv eess.SY, cs.SY. Level 2: later undergraduate.
 
-**Definition.** Describe the closed loop by the state x and the estimation error e = x − x̂, instead of x and the estimate x̂. In these coordinates the error obeys its own equation, free of x.
+**Definition.** The estimation error is e = x − x̂, the state x minus the observer's estimate x̂. Error coordinates describe the closed loop by x and e, instead of x and x̂.
 
 **Problem.** For x′ = Ax + Bu with output Cx, use feedback u = −Kx̂ from an observer that corrects its model by L(Cx − Cx̂). The closed loop’s eigenvalues are those of A − BK and A − LC, counted with multiplicity.
 
-**How the definition helps.** Subtraction gives e′ = (A − LC)e, and substitution gives x′ = (A − BK)x + BKe (our own). The resulting matrix is block triangular, so its eigenvalues are those of its two diagonal blocks. The change of coordinates is invertible, so it keeps the eigenvalues (our own).
+**How the definition helps.** In error coordinates the error obeys its own equation e′ = (A − LC)e, free of x, and substitution gives x′ = (A − BK)x + BKe (our own). The resulting matrix is block triangular, so its eigenvalues are those of its two diagonal blocks. The change of coordinates is invertible, so it keeps the eigenvalues (our own).
 
 **nLab:** [controllability and observability](https://ncatlab.org/nlab/show/controllability+and+observability). It says: “the design of a feedback controller and of a state observer are mutually independent.”
 
 **Wikipedia:** [Separation principle](https://en.wikipedia.org/wiki/Separation_principle). It says: “the eigenvalues are just those of A − BK together with those of A − LC.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Strict properness prevents algebraic loops
 
@@ -56,15 +56,15 @@
 
 *Rules out counterexamples.* MSC 93B52 (Feedback control), 93C05. arXiv eess.SY, cs.SY. Level 2: later undergraduate.
 
-**Definition.** A scalar rational transfer function is strictly proper if it is zero or its numerator has smaller degree than its denominator. Equivalently, it tends to zero at high frequency, so its realizations have no direct term and the output depends only on the current state (our own).
+**Definition.** A scalar rational transfer function is proper if its numerator has degree at most that of its denominator. It is strictly proper if it is zero or its numerator has smaller degree than its denominator. Equivalently, a strictly proper transfer function tends to zero at high frequency.
 
 **Problem.** Connect two proper finite-dimensional scalar linear time-invariant systems in feedback. If either transfer function is strictly proper, the current states and external inputs uniquely determine both current inputs.
 
-**How the definition helps.** The strictly proper system’s output comes from its state alone, so it can be computed first and then fed to the other system (our own). If both systems have direct terms, the loop equation can fail: a static gain of −1 in negative feedback gives y = −(r − y), impossible for nonzero r (our own).
+**How the definition helps.** A strictly proper system has no direct term from input to output, so its output comes from its state alone (our own). So that output can be computed first and then fed to the other system (our own). If both systems have direct terms, the loop equation can fail: a static gain of −1 in negative feedback gives y = −(r − y), impossible for nonzero r (our own).
 
 **Wikipedia:** [Proper transfer function](https://en.wikipedia.org/wiki/Proper_transfer_function). It says: “A strictly proper transfer function will approach zero as the frequency approaches infinity”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The bilinear transform preserves stability
 
@@ -72,15 +72,15 @@
 
 *Rules out counterexamples.* MSC 93C57 (Sampled-data control/observation systems), 93C80. arXiv eess.SY, cs.SY. Level 2: later undergraduate.
 
-**Definition.** For step size h &gt; 0, the bilinear transform sends a continuous rate s ≠ 2/h to the discrete multiplier z = (1 + hs/2)/(1 − hs/2). Its modulus \|z\| is the ratio of the distances from s to −2/h and to 2/h (our own).
+**Definition.** For step size h &gt; 0, the bilinear transform sends a continuous rate s ≠ 2/h to the discrete multiplier z = (1 + hs/2)/(1 − hs/2).
 
 **Problem.** If every eigenvalue of a state matrix has negative real part, every transformed eigenvalue has magnitude below one for every positive step size.
 
-**How the definition helps.** A rate with negative real part is closer to −2/h than to 2/h, so its multiplier has modulus below one (our own). A rational function of a matrix maps each eigenvalue to its value there (our own). Forward Euler instead sends the stable rate −3 to the unstable multiplier −2 at step size 1 (our own).
+**How the definition helps.** The modulus \|z\| is the distance from s to −2/h divided by the distance from s to 2/h (our own). A rate with negative real part is closer to −2/h than to 2/h, so its multiplier has modulus below one (our own). A rational function of a matrix maps each eigenvalue to its value there (our own). Forward Euler instead sends the stable rate −3 to the unstable multiplier −2 at step size 1 (our own).
 
 **Wikipedia:** [Bilinear transform](https://en.wikipedia.org/wiki/Bilinear_transform). It says: “The bilinear transform maps the left half of the complex s-plane to the interior of the unit circle in the z-plane.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Minimum-phase systems compose reversibly
 
@@ -96,7 +96,7 @@
 
 **Wikipedia:** [Minimum phase](https://en.wikipedia.org/wiki/Minimum_phase). It says: “a linear, time-invariant system is said to be minimum-phase if the system and its inverse are causal and stable.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Independent readings add information
 
@@ -112,7 +112,7 @@
 
 **Wikipedia:** [Kalman filter](https://en.wikipedia.org/wiki/Kalman_filter). It says: “measurements can be filtered at each time step simply by summing their information matrices and vectors.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Chain-reachable sets are closed
 
@@ -146,7 +146,7 @@
 
 **Wikipedia:** [Observability](https://en.wikipedia.org/wiki/Observability). It says: “A system is detectable if all the unobservable states are stable.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Flat outputs generate trajectories
 
@@ -190,7 +190,7 @@
 
 *Rules out counterexamples.* MSC 93B20 (Minimal systems representations), 93D25. arXiv eess.SY, cs.SY. Level 3: graduate.
 
-**Definition.** A realization of a transfer function is a state-space model with that input-output behavior. It is minimal if its input can reach every state and its output can distinguish all starting states, so no internal mode hides from the transfer function (our own).
+**Definition.** A realization of a transfer function is a state-space model with that input-output behavior. It is minimal if its input can reach every state and its output can distinguish all starting states.
 
 **Problem.** Consider a minimal finite-dimensional continuous-time linear realization with constant coefficients. Bounded inputs give bounded outputs from rest exactly when every zero-input state tends exponentially to zero.
 
@@ -198,7 +198,7 @@
 
 **Wikipedia:** [Minimal realization](https://en.wikipedia.org/wiki/Minimal_realization), [BIBO stability](https://en.wikipedia.org/wiki/BIBO_stability). It says: “model that is both controllable and observable and has the same input-output behaviour as the transfer function”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tangent cones reject false tangency
 
@@ -214,7 +214,7 @@
 
 **Paper or page:** [Safe Control Synthesis via Input Constrained Control Barrier Functions](https://arxiv.org/abs/2104.01704v1). It says: “a closed set S ⊆ X is forward invariant for the system, if and only if”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Rich input windows span trajectories
 
@@ -278,7 +278,7 @@
 
 *Rules out counterexamples.* MSC 93B52 (Feedback control), 93C05. arXiv math.OC, eess.SY. Level 3: graduate.
 
-**Definition.** Let Q and R be symmetric, with R positive definite, and set G = BR⁻¹Bᵀ. Consider the symmetric solutions P of AᵀP + PA − PGP + Q = 0. A solution stabilizes the system if every eigenvalue of A − GP has negative real part.
+**Definition.** The algebraic Riccati equation asks for a symmetric matrix P with AᵀP + PA − PGP + Q = 0. Here G = BR⁻¹Bᵀ, Q and R are symmetric, and R is positive definite. A solution P is stabilizing if every eigenvalue of A − GP has negative real part.
 
 **Problem.** At most one symmetric solution of this equation is stabilizing.
 
@@ -286,7 +286,7 @@
 
 **Wikipedia:** [Algebraic Riccati equation](https://en.wikipedia.org/wiki/Algebraic_Riccati_equation). It says: “Though generally this system can have many solutions, it is usually specified that we want to obtain the unique stabilizing solution, if such a solution exists.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weak equations give closed trajectory sets
 
@@ -294,11 +294,11 @@
 
 *True by definition.* MSC 93C05 (Linear systems in control theory). arXiv math.OC, eess.SY. Level 3: graduate.
 
-**Definition.** A square-integrable signal weakly solves a homogeneous linear constant-coefficient differential system on an interval if moving all derivatives onto smooth test functions supported inside the interval makes every resulting integral vanish. Each such integral is a continuous linear function of the signal in the square-integrable norm (our own).
+**Definition.** A weak solution of a homogeneous linear constant-coefficient differential system on an interval is a square-integrable signal that passes this test. Multiply the system by any smooth test function supported inside the interval, and move all derivatives onto the test function by integration by parts. Every resulting integral must vanish.
 
-**Problem.** The admissible signals for a linear constant-coefficient differential system form a closed subspace in the square-integrable norm.
+**Problem.** The weak solutions of a homogeneous linear constant-coefficient differential system on an interval form a closed subspace of the square-integrable signals.
 
-**How the definition helps.** Each test function gives a continuous linear condition with a closed zero set, and an intersection of closed subspaces is closed (our own). For smooth signals, integration by parts shows that weak and ordinary solutions agree (our own).
+**How the definition helps.** Each test function gives an integral that is a continuous linear function of the signal in the square-integrable norm (our own). So each test defines a closed subspace, and an intersection of closed subspaces is closed (our own). For smooth signals, integration by parts shows that weak and ordinary solutions agree (our own).
 
 **Paper or page:** [A continuous-time fundamental lemma and its application in data-driven optimal control](https://arxiv.org/abs/2407.12179v1). It says: “is closed in L²”
 
@@ -314,7 +314,7 @@
 
 **Definition.** A finite-step Lyapunov function V need not decrease every step, only over blocks of m steps (our own). Fix a, b, c &gt; 0, an integer m ≥ 1 and 0 &lt; q &lt; 1, with a‖x‖² ≤ V(x) ≤ b‖x‖² at every allowed x. Each allowed x admits a feasible m-step block that ends with V at most qV(x) and keeps every intermediate norm at most c‖x‖.
 
-**Problem.** Under these bounds, every allowed initial state has a trajectory that obeys the constraints and converges to zero.
+**Problem.** If such a finite-step Lyapunov function exists, every allowed initial state has a trajectory that obeys the constraints and converges to zero.
 
 **How the definition helps.** After k blocks V is at most qᵏ times its initial value, so the lower bound forces the block endpoints to zero (our own). The intermediate bound then forces the states inside each block to zero as well (our own).
 
@@ -330,7 +330,7 @@
 
 *True by definition.* MSC 93D23 (Exponential stability), 93C30. arXiv eess.SY, math.OC. Level 3: graduate.
 
-**Definition.** A common quadratic Lyapunov function for a switched linear system is one positive definite quadratic form whose derivative is negative away from zero along every mode, each of the linear equations the system can follow.
+**Definition.** A switched linear system follows, at each time, one of several linear equations called modes. A common quadratic Lyapunov function is one positive definite quadratic form whose derivative along every mode is negative away from zero.
 
 **Problem.** Consider finitely many continuous-time linear modes with continuous state and finitely many switches on each bounded interval. A common quadratic Lyapunov function guarantees constants C, a &gt; 0 with ‖x(t)‖ ≤ C exp(−at)‖x(0)‖ for every switching sequence.
 
@@ -338,7 +338,7 @@
 
 **Paper or page:** [Feedback rectifiable pairs and stabilization of switched linear systems](https://arxiv.org/abs/2308.10591v2). It says: “the origin of the switched system is asymptotically stable for arbitrary switching”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Joint spectral radius detects switching instability
 
@@ -354,7 +354,7 @@
 
 **Paper or page:** [Stability Analysis of Switched Linear Systems with Neural Lyapunov Functions](https://arxiv.org/abs/2312.08190v1), [Stability Analysis of Switched Linear Systems with Neural Lyapunov Functions](https://arxiv.org/abs/2312.08190v1). It says: “The corresponding switched linear system is stable if and only if ρ(Σ) &lt; 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Input-to-state stability makes cascades of stable systems stable
 
@@ -362,7 +362,7 @@
 
 *Rules out counterexamples.* MSC 93D25 (Input-output approaches in control theory), 93D20, 93A13. arXiv math.OC, eess.SY. Level 3: graduate.
 
-**Definition.** A system is input-to-state stable if its state is bounded by a decaying term in the initial state plus a gain of the input size: \|x(t)\| ≤ β(\|x₀\|,t) + γ(‖u‖∞) for every initial state, essentially bounded input and t ≥ 0. Here β and γ are continuous, γ and each β(·,t) increase strictly from zero, and each β(r,t) decreases to zero as t tends to infinity.
+**Definition.** A system is input-to-state stable if a decaying term in the initial state plus a gain of the input size bounds its state. In symbols, \|x(t)\| ≤ β(\|x₀\|,t) + γ(‖u‖∞) for every initial state x₀, essentially bounded input u and time t ≥ 0. Here β and γ are continuous, γ and each β(·,t) increase strictly from zero, and each β(r,t) decreases to zero as t grows.
 
 **Problem.** A cascade of input-to-state stable systems, where each one drives the next, is input-to-state stable. A cascade of systems that are only globally asymptotically stable with zero input need not be stable.
 
@@ -380,9 +380,9 @@
 
 *True by definition.* MSC 93D25 (Input-output approaches in control theory), 93B52. arXiv eess.SY, math.OC. Level 3: graduate.
 
-**Definition.** A discrete-time system is scattering passive if it has a nonnegative stored energy whose increase at each step is at most the squared input norm minus the squared output norm.
+**Definition.** A discrete-time system is scattering passive if it has a nonnegative stored energy that obeys one bound. At each step, the stored energy increases by at most the squared input norm minus the squared output norm.
 
-**Problem.** Connect two such systems by taking each internal output as the other system’s internal input. Assume the connection defines a system for the allowed external inputs. The resulting system is scattering passive.
+**Problem.** Connect two scattering passive systems so that each system’s internal output is the other system’s internal input, and assume the connection defines a system. Then the connected system is scattering passive.
 
 **How the definition helps.** Each internal signal is one system’s output and the other’s input, so it enters the two energy bounds with opposite signs (our own). Adding the two bounds cancels those terms and leaves the required bound for the sum of the stored energies (our own).
 
@@ -416,7 +416,7 @@
 
 *True by definition.* MSC 93D30 (Lyapunov and storage functions), 93D25. arXiv eess.SY, math.OC. Level 3: graduate.
 
-**Definition.** A storage function assigns nonnegative energy to each time and state, and its increase along any trajectory is at most the net energy supplied. Available storage is the most net energy one can extract from a given time and state, the supremum over all continuations, including zero for an immediate stop.
+**Definition.** A storage function assigns nonnegative energy to each time and state, and its increase along any trajectory is at most the net energy supplied. Available storage at a given time and state is the supremum of the net energy extracted, over all continuations. An immediate stop counts as a continuation that extracts zero.
 
 **Problem.** For the passive linear systems with time-dependent coefficients in the paper, available storage is the smallest storage function at every time and state.
 
@@ -454,7 +454,7 @@
 
 **Definition.** In a Markov decision process, where the next state is random given the current state and action, run a rule until it reaches a target. Its occupation measure counts the expected visits to each set of state and action pairs before stopping.
 
-**Problem.** Suppose every rule has finite expected stopping time from the initial distribution. For any set of nonterminal states, expected visits equal the probability of starting there plus expected later arrivals.
+**Problem.** Suppose every rule has finite expected stopping time from the initial distribution. Then the occupation measure of any set of nonterminal states, with all actions, equals the starting probability of the set plus the expected later arrivals.
 
 **How the definition helps.** Each visit is either the first one or an arrival from the previous visit, so the count splits into the starting probability plus later arrivals (our own). Later arrivals are the occupation measure weighted by the transition probabilities into the set (our own).
 
@@ -470,9 +470,9 @@
 
 *Rules out counterexamples.* MSC 93B11 (System structure simplification), 93C05. arXiv eess.SY, math.OC. Level 4: research.
 
-**Definition.** For x′ = Ax + Bu with exp(tA) tending exponentially to J, subtract the steady part before integrating. The modified controllability Gramian is P = ∫₀∞ F(t)F(t)ᵀ dt with F(t) = (exp(tA) − J)B, which decays exponentially (our own).
+**Definition.** Take a linear system x′ = Ax + Bu for which exp(tA) tends exponentially to a matrix J as t grows. Its modified controllability Gramian is P = ∫₀∞ F(t)F(t)ᵀ dt, where F(t) = (exp(tA) − J)B removes the steady part JB.
 
-**Problem.** The modified Gramian P is finite. It is the unique symmetric solution of AP + PAᵀ + (B − JB)(B − JB)ᵀ = 0 with JPJᵀ = 0.
+**Problem.** The modified controllability Gramian P is finite. It is the unique symmetric solution of AP + PAᵀ + (B − JB)(B − JB)ᵀ = 0 with JPJᵀ = 0.
 
 **How the definition helps.** Because F decays exponentially, P is finite, unlike the ordinary Gramian of x′ = u, whose integrand stays constant (our own). Integrating the derivative of FFᵀ, with F′ = AF, F(0) = B − JB and F → 0, gives the equation, and JF = 0 gives JPJᵀ = 0 (our own). Two solutions differ by some D with exp(tA)D exp(tAᵀ) = D for all t, and the limit gives D = JDJᵀ = 0 (our own).
 
@@ -488,7 +488,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 93B24 (Topological methods), 93C10. arXiv math.OC, math.DS. Level 4: research.
 
-**Definition.** A strong chain control set is a maximal set E in which every point lies on a full controlled trajectory inside E, and each point reaches each other point by chains of trajectories with small jumps. This must hold for every minimum duration T &gt; 0 and every positive continuous tolerance function ε: each piece lasts at least T and ends at a point z less than ε(z) from the start of the next piece.
+**Definition.** A strong chain control set is a maximal set E such that every point of E lies on a full controlled trajectory inside E. E must also have chains that join any two of its points, for every T &gt; 0 and every positive continuous function ε. A chain consists of trajectory pieces lasting at least T each, and a piece ending at z jumps less than ε(z) to the next piece.
 
 **Problem.** Suppose a homeomorphism H carries controlled trajectories of one system onto those of another while preserving time. Then E is a strong chain control set exactly when H(E) is one.
 
@@ -524,9 +524,9 @@
 
 *Rules out counterexamples.* MSC 93D15 (Stabilization of systems by feedback), 93C10. arXiv eess.SY, math.OC. Level 4: research.
 
-**Definition.** Start from a smooth safety test b₀, a depth N and increasing functions αᵢ vanishing at zero, and set bᵢ₊₁(x) = αᵢ(bᵢ(x)) plus the least rate of change of bᵢ at x over admissible inputs. The inner safe set is where b₀, …, b<sub>N</sub> are all nonnegative, so even the worst allowed input cannot make any earlier test fall too fast.
+**Definition.** The inner safe set is built from a smooth safety test b₀ and increasing functions αᵢ that vanish at zero. Define bᵢ₊₁(x) as αᵢ(bᵢ(x)) plus the least rate of change of bᵢ at x over all allowed inputs. The inner safe set is the set of states where b₀, …, b<sub>N</sub> are all nonnegative, for a fixed depth N.
 
-**Problem.** Under the paper’s barrier hypotheses, with smooth tests and well-defined closed-loop solutions, let a Lipschitz feedback use allowed inputs and enforce b′ ≥ −α(b) for the final test on the inner set. Then trajectories starting in the inner set stay there throughout their existence.
+**Problem.** Suppose a Lipschitz feedback uses allowed inputs and keeps the derivative of b<sub>N</sub> at least −α<sub>N</sub>(b<sub>N</sub>) on the inner safe set. Under the paper’s barrier hypotheses, every trajectory that starts in the inner safe set stays there while it exists.
 
 **How the definition helps.** If bᵢ₊₁ ≥ 0, every allowed input gives bᵢ′ ≥ −αᵢ(bᵢ), which keeps bᵢ nonnegative, and the feedback’s bound on the final test closes the chain (our own). A car at its position limit moving outward passes the position test but cannot stop instantly with bounded braking (our own).
 
@@ -560,9 +560,9 @@
 
 *True by definition.* MSC 93D30 (Lyapunov and storage functions), 93D25. arXiv math.OC, eess.SY. Level 4: research.
 
-**Definition.** Shifted energy is half the squared distance of the state from a fixed steady state. The damping operator M is monotone: the inner product of a state difference with the matching damping difference is nonnegative, so damping never feeds energy into a deviation.
+**Definition.** Shifted energy is half the squared distance of the state from a fixed steady state. A damping operator is monotone if the inner product of any state difference with the matching damping difference is nonnegative. It is maximally monotone if its graph has no proper monotone extension.
 
-**Problem.** Take the paper’s system with maximally monotone damping (its graph has no proper monotone extension), an absolutely continuous input with integrable derivative, and a steady state with its input and output. At almost every time, the shifted energy grows no faster than the inner product of the input and output deviations.
+**Problem.** Take the paper’s system with maximally monotone damping, an absolutely continuous input with integrable derivative, and a steady state with its input and output. At almost every time, the shifted energy grows no faster than the inner product of the input and output deviations.
 
 **How the definition helps.** Measured from the same steady state, the damping term becomes a difference with a known sign (our own). Subtracting the steady equation and pairing with the state difference leaves only the input and output deviations as the supply (our own). The work lies in proving solutions regular enough for this calculation (our own).
 
@@ -580,9 +580,9 @@
 
 **Definition.** An eigenvalue cycle is a group of nonzero eigenvalues whose ratios are roots of unity, so their powers coincide again and again. Its period is the least n ≥ 1 for which all its eigenvalues have the same nth power (our own).
 
-**Problem.** Assume the paper’s intermittent Kalman model with independent erasures of probability pₑ, (A,B) controllable and (A,C) observable, and no nontrivial cycles; then mean-square error stays bounded exactly when pₑ &lt; 1/\|λ\|² for an eigenvalue λ of largest modulus. With cycles, the threshold also depends on their periods and the fewest erased residue classes that destroy observability within each cycle.
+**Problem.** Take the paper’s intermittent Kalman model, controllable and observable, where each observation is erased independently with probability pₑ. If no two distinct eigenvalues form a cycle, the mean-square error stays bounded exactly when pₑ &lt; 1/\|λ\|² for an eigenvalue λ of largest modulus.
 
-**How the definition helps.** At the times where a cycle’s powers coincide, a sensor may not tell its modes apart, so losing the other times hides them (our own). For example, modes with eigenvalues a and −a are seen as aⁿ(x₁ + x₂) at every even time n, so losing the odd samples destroys observability (our own). Proving the sharp threshold for general cycles is the hard part of the paper.
+**How the definition helps.** At the times where a cycle’s powers coincide, a sensor may not tell its modes apart, so losing the other times hides them (our own). For example, modes with eigenvalues a and −a appear as aⁿ(x₁ + x₂) at every even time n (our own). Losing all odd samples then destroys observability (our own). With cycles, the threshold also depends on their periods, and proving the sharp value is the hard part of the paper.
 
 **Paper or page:** [Intermittent Kalman Filtering: Eigenvalue Cycles and Nonuniform Sampling](https://arxiv.org/abs/1308.6107v1), [Intermittent Kalman Filtering: Eigenvalue Cycles and Nonuniform Sampling](https://arxiv.org/abs/1308.6107v1), [Intermittent Kalman Filtering: Eigenvalue Cycles and Nonuniform Sampling](https://arxiv.org/abs/1308.6107v1). It says: “We introduce a new concept of eigenvalue cycles which captures periodicity of systems, and characterize the critical erasure probability based on this.”
 
@@ -596,9 +596,9 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 93E20 (Optimal stochastic control). arXiv math.OC, cs.SY. Level 4: research.
 
-**Definition.** In a finite decision process that stops on reaching a target, a nonterminal state is reachable if some rule visits it with positive probability before stopping, from the fixed initial distribution. A measure on state and action pairs has reachable support if it vanishes at every unreachable state.
+**Definition.** Take a decision process with finitely many states and actions that starts from a fixed initial distribution and stops on reaching a target. A nonterminal state is reachable if some rule visits it with positive probability before stopping. A measure on nonterminal state and action pairs has reachable support if it vanishes at every unreachable state.
 
-**Problem.** Assume finitely many actions and finite expected stopping time under every rule. A finite nonnegative measure on nonterminal state and action pairs is the occupation measure of some rule, counting expected visits before stopping, exactly when it satisfies flow balance and has reachable support (our own).
+**Problem.** Flow balance means that the mass at each nonterminal state equals its starting probability plus the mass that arrives from all pairs in one step. If every rule stops in finite expected time, a finite measure counts some rule’s expected visits exactly when it has flow balance and reachable support (our own).
 
 **How the definition helps.** Flow balance alone allows a phantom: steady flow around a self-loop at an unreachable state (our own). The decomposition theorem splits balanced flow into actual visits and a preserved flow, and positive preserved flow gives a closed nonterminal class under its rule (our own). That class is reachable, so entering it and following its rule would contradict finite expected stopping time (our own).
 

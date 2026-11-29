@@ -4,15 +4,15 @@
 
 *True by definition.* MSC 19A22 (Frobenius induction, Burnside and representation rings), 20C15. arXiv math.RT, math.GR. Level 3: graduate.
 
-**Definition.** For a finite group G and subgroup H, the H-mark of a finite G-set X is the number of points fixed by H, which is the number of G-maps G/H → X. The Burnside ring is the ring of formal differences of finite G-sets under disjoint union and Cartesian product.
+**Definition.** For a finite group G and a subgroup H, the H-mark of a finite G-set X is the number of G-maps G/H → X. This equals the number of points of X that H fixes. The Burnside ring is the ring of formal differences of finite G-sets under disjoint union and Cartesian product.
 
 **Problem.** For each subgroup H, the H-mark gives a ring homomorphism from the Burnside ring to ℤ.
 
-**How the definition helps.** Maps into a product are pairs of maps, and a map from the transitive set G/H into a disjoint union lands in one piece, so the count is multiplicative and additive. The one-point set has mark one, so the count extends to a unital ring map on formal differences (our own explanation).
+**How the definition helps.** Maps into a product are pairs of maps, so the count is multiplicative. A map from the transitive set G/H into a disjoint union lands in one piece, so the count is additive. The one-point set has mark one, so the count extends to a unital ring map on formal differences (our own explanation).
 
 **nLab:** [table of marks](https://ncatlab.org/nlab/show/table+of+marks). It says: “all other steps use that the mark homomorphism is a ring homomorphism, which we made manifest by expressing the marks via hom-sets”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Length classifies Artinian local G₀
 
@@ -20,15 +20,15 @@
 
 *Rules out counterexamples.* MSC 19A49 (K<sub>0</sub> of other rings), 13D15. arXiv math.KT. Level 3: graduate.
 
-**Definition.** G₀(R) has one generator \[M\] for each finitely generated module up to isomorphism, and a relation \[M\] = \[N\] + \[M/N\] for every finitely generated submodule N. These relations peel a module into the classes of its composition factors.
+**Definition.** For a ring R, G₀(R) is the abelian group with one generator \[M\] for each finitely generated R-module M up to isomorphism. Its relations are \[M\] = \[N\] + \[M/N\] for every finitely generated submodule N of M.
 
-**Problem.** Let R be a commutative Artinian local ring, one with a single maximal ideal in which descending chains of ideals stop. Length, the number of simple factors in a composition series, identifies G₀(R) with ℤ.
+**Problem.** Let R be a commutative Artinian local ring: it has one maximal ideal, and every descending chain of ideals stops. Length, the number of simple factors in a composition series, identifies G₀(R) with ℤ.
 
-**How the definition helps.** Every simple module is the residue field k, so peeling off composition factors gives \[M\] = length(M)·\[k\]. Length is additive on short exact sequences, so it inverts the map sending 1 to \[k\]. With direct-sum relations only, the group is larger: over ℤ/4ℤ the classes of ℤ/2ℤ and ℤ/4ℤ stay independent (our own).
+**How the definition helps.** The relations split \[M\] into the classes of its composition factors, and every simple module is the residue field k, so \[M\] = length(M)·\[k\]. Length is additive on short exact sequences, so it inverts the map sending 1 to \[k\]. With direct-sum relations only, the group is larger: over ℤ/4ℤ the classes of ℤ/2ℤ and ℤ/4ℤ stay independent (our own).
 
 **Paper or page:** [Algebra](https://stacks.math.columbia.edu/tag/00JI). It says: “The map lengthᵣ : K′₀(R) → ℤ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Perfect complexes multiply in K₀
 
@@ -36,15 +36,15 @@
 
 *Rules out counterexamples.* MSC 19A49 (K<sub>0</sub> of other rings), 18F25. arXiv math.KT. Level 3: graduate.
 
-**Definition.** A complex over a commutative ring is perfect if it is quasi-isomorphic to a bounded complex of finitely generated projective modules. The tensor product of two such bounded projective complexes is again one, so derived tensor product stays perfect.
+**Definition.** A complex over a commutative ring is perfect if it is quasi-isomorphic (joined by homology isomorphisms) to a bounded complex of finitely generated projective modules. K₀ of perfect complexes has a generator \[P\] for each perfect complex P. Each mapping cone C of a map Q → P gives the relation \[P\] = \[Q\] + \[C\].
 
 **Problem.** For every commutative ring, derived tensor product gives a ring structure on K₀ of perfect complexes.
 
-**How the definition helps.** The tensor of two bounded projective models is a bounded projective model, and tensoring with a fixed one preserves mapping cones, so it respects the triangle relations of K₀ in each variable (our own proof). The ring in degree zero gives the unit. Without perfection the tensor can leave the category: over k\[x\]/(x²), k ⊗ᴸ k has homology in every degree (our own).
+**How the definition helps.** The tensor product of two bounded complexes of finitely generated projectives is again one, so the derived tensor product stays perfect (our own proof). Tensoring with a fixed complex preserves mapping cones, so it respects the relations of K₀ in each variable (our own proof). The ring in degree zero gives the unit. Without perfection the tensor can leave the category: over k\[x\]/(x²), k ⊗ᴸ k has homology in every degree (our own).
 
 **Paper or page:** [Derived](https://stacks.math.columbia.edu/tag/0FCT). It says: “Then ⊗ induces a bilinear map K₀(𝒟) × K₀(𝒟′) → K₀(𝒟″) which sends (\[X\], \[X′\]) to \[X ⊗ X′\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Projectives separate product-ring K₀
 
@@ -52,15 +52,15 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 19A49 (K<sub>0</sub> of other rings). arXiv math.KT. Level 3: graduate.
 
-**Definition.** K₀ of a ring is the group of formal differences of isomorphism classes of finitely generated projective modules, the direct summands of finite free modules, with direct sum as addition. Over R × S, the central idempotents (1,0) and (0,1) split every module into an R-part and an S-part.
+**Definition.** K₀ of a ring is the group of formal differences of isomorphism classes of finitely generated projective modules, with direct sum as addition. A finitely generated projective module is a direct summand of a finite free module.
 
 **Problem.** For unital rings R and S, K₀(R × S) is the direct sum of K₀(R) and K₀(S).
 
-**How the definition helps.** A module over R × S is finitely generated projective exactly when both parts are, by the finite free summand test. This splitting preserves direct sums, so adjoining formal differences gives the isomorphism (our own proof).
+**How the definition helps.** Over R × S, the idempotents (1,0) and (0,1) split every module M into an R-module (1,0)M and an S-module (0,1)M (our own proof). M is finitely generated projective exactly when both parts are, by the finite free summand test. This splitting preserves direct sums, so adjoining formal differences gives the isomorphism (our own proof).
 
 **Wikipedia:** [Algebraic K-theory](https://en.wikipedia.org/wiki/Algebraic_K-theory). It says: “The functor K₀ takes a ring A to the Grothendieck group of the set of isomorphism classes of its finitely generated projective modules”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Quillen’s construction remembers nonsplit sequences
 
@@ -68,7 +68,7 @@
 
 *Rules out counterexamples.* MSC 19A49 (K<sub>0</sub> of other rings), 19D06. arXiv math.KT. Level 3: graduate.
 
-**Definition.** For an exact category, a category with a chosen class of short exact sequences, K₀ has a generator \[M\] for each object up to isomorphism and the relation \[M\] = \[L\] + \[N\] for each chosen sequence L ↪︎ M ↠ N. The split exact structure chooses only the split sequences, so it imposes fewer relations.
+**Definition.** For an exact category, a category with a chosen class of short exact sequences, K₀ has a generator \[M\] for each object up to isomorphism. Each chosen sequence L ↪︎ M ↠ N gives the relation \[M\] = \[L\] + \[N\]. The split exact structure chooses only the split sequences.
 
 **Problem.** For finite modules over ℤ/4ℤ, all short exact sequences give K₀ ≅ ℤ. Using only split sequences gives K₀ ≅ ℤ².
 
@@ -86,15 +86,15 @@
 
 *Rules out counterexamples.* MSC 19A49 (K<sub>0</sub> of other rings), 13C10. arXiv math.KT. Level 3: graduate.
 
-**Definition.** K₀ of a ring is the group of formal differences of finitely generated projective modules, the direct summands of finite free modules, with direct sum as addition.
+**Definition.** K₀ of a ring is the group of formal differences of finitely generated projective modules, with direct sum as addition. A finitely generated projective module is a direct summand of a finite free module.
 
 **Problem.** Rank identifies K₀ of a commutative local ring, a ring with one maximal ideal, with ℤ.
 
-**How the definition helps.** Over a commutative local ring every finitely generated projective module is free (our own explanation, using the local freeness theorem), so rank is its only invariant and adds under direct sum. Formal differences of nonnegative ranks give ℤ. Without the projective condition this fails: over ℤ/4ℤ, direct-sum classes of ℤ/2ℤ and ℤ/4ℤ stay independent (our own).
+**How the definition helps.** Over a commutative local ring every finitely generated projective module is free, by the local freeness theorem (our own explanation). So rank is its only invariant, and rank adds under direct sum. Formal differences of nonnegative ranks give ℤ. Without the projective condition this fails: over ℤ/4ℤ, direct-sum classes of ℤ/2ℤ and ℤ/4ℤ stay independent (our own).
 
 **Paper or page:** [Algebra](https://stacks.math.columbia.edu/tag/00JJ). It says: “Every finite projective R-module is finite free.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Exact sequences cancel Euler boundaries
 
@@ -102,15 +102,15 @@
 
 *True by definition.* MSC 19A99 (Grothendieck groups and K<sub>0</sub>), 18F30. arXiv math.KT. Level 3: graduate.
 
-**Definition.** The Grothendieck group of an abelian category has one generator \[B\] for each object up to isomorphism and the relation \[B\] = \[A\] + \[B/A\] for every subobject A of B. So along any filtration, a class splits into the classes of the layers.
+**Definition.** An abelian category is a category where kernels and quotients behave as they do for modules. Its Grothendieck group has one generator \[B\] for each object up to isomorphism. Its relations are \[B\] = \[A\] + \[B/A\] for every subobject A of B.
 
-**Problem.** In an abelian category, where kernels and quotients behave as they do for modules, a bounded complex has the same alternating sum of classes as its homology.
+**Problem.** In the Grothendieck group of an abelian category, a bounded complex has the same alternating sum of classes as its homology. In symbols, ∑ (−1)ⁱ\[Xᵢ\] = ∑ (−1)ⁱ\[Hᵢ(X)\].
 
-**How the definition helps.** The cycles in each term contain the incoming boundaries, with homology as quotient. The term modulo cycles gives the outgoing boundaries. Thus each term contributes its homology and two boundary classes, and each boundary cancels across adjacent degrees (our own proof).
+**How the definition helps.** Let Zᵢ be the cycles and Bᵢ the boundaries in degree i. The relations give \[Xᵢ\] = \[Zᵢ\] + \[Bᵢ₋₁\], since Xᵢ/Zᵢ ≅ Bᵢ₋₁, and \[Zᵢ\] = \[Bᵢ\] + \[Hᵢ\]. So each term contributes its homology and two boundary classes, and each boundary class cancels across adjacent degrees (our own proof).
 
 **Paper or page:** [Grothendieck's proof of Hirzebruch-Riemann-Roch theorem](https://arxiv.org/abs/2511.06880v2). It says: “Then we have the following equality in K₀(𝒞) ∑ (−1)ⁱ\[Xᵢ\] = ∑ (−1)ⁱ\[Hᵢ(X•)\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finitely generated projectives keep K₀ from collapsing under the Eilenberg swindle
 
@@ -118,15 +118,15 @@
 
 *Rules out counterexamples.* MSC 19A99 (Grothendieck groups and K<sub>0</sub>), 18F25. arXiv math.KT. Level 3: graduate.
 
-**Definition.** The split Grothendieck group of an additive category has a generator \[A\] for each object up to isomorphism and the relations \[A ⊕ B\] = \[A\] + \[B\]. Ring K₀ applies this to finitely generated projective modules, a category with no infinite direct sums.
+**Definition.** An additive category is one where maps can be added and finite direct sums exist. Its split Grothendieck group has a generator \[A\] for each object up to isomorphism and the relations \[A ⊕ B\] = \[A\] + \[B\]. The group K₀ of a ring applies this to finitely generated projective modules, a category with no infinite direct sums.
 
-**Problem.** If an additive category, one where maps can be added and finite direct sums exist, has countable direct sums, then its split Grothendieck group is zero.
+**Problem.** If an additive category has countable direct sums, then its split Grothendieck group is zero.
 
 **How the definition helps.** For any A, the countable sum S of copies of A satisfies A ⊕ S ≅ S. The relation gives \[A\] + \[S\] = \[S\], so every generator vanishes. Finitely generated projectives exclude S: a countable sum of copies of ℤ is not finitely generated, and K₀(ℤ) = ℤ survives (our own example).
 
 **nLab:** [Eilenberg swindle](https://ncatlab.org/nlab/show/Eilenberg+swindle). It says: “This is the reason that, for instance, one has to restrict oneself to categories of finitely generated (projective) modules (which lack infinite direct sums)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Residue fields compute torsion Euler characteristics
 
@@ -134,11 +134,11 @@
 
 *True by definition.* MSC 19A99 (Grothendieck groups and K<sub>0</sub>). arXiv math.KT. Level 3: graduate.
 
-**Definition.** Take bounded complexes of finite free abelian groups with finite cohomology, and their K₀ with additivity on exact triangles. By Hyslop’s lemma the classes \[ℤ/p\] form a basis of this K₀, so there is one homomorphism to the positive rationals under multiplication sending \[ℤ/p\] to p for every prime p: the multiplicative Euler characteristic.
+**Definition.** Let K₀ be the Grothendieck group of bounded complexes of finitely generated free abelian groups with finite cohomology, with one relation for each exact triangle. The multiplicative Euler characteristic is the homomorphism from this K₀ to the positive rationals under multiplication that sends \[ℤ/p\] to p for every prime p. Here \[ℤ/p\] is the class of the complex ℤ → ℤ given by multiplication by p.
 
-**Problem.** The multiplicative Euler characteristic of such a complex is the product of the orders of its even cohomology groups divided by that of its odd ones.
+**Problem.** The multiplicative Euler characteristic of such a complex is an alternating product. It is the product of the orders of the even cohomology groups divided by the product of the orders of the odd cohomology groups.
 
-**How the definition helps.** A composition series writes each finite cohomology group as a sum of classes \[ℤ/p\] whose primes multiply to its order. Truncation triangles write the complex as the alternating sum of its cohomology classes, which gives the ratio (our own explanation).
+**How the definition helps.** By Hyslop’s lemma the classes \[ℤ/p\] form a basis of this K₀, so the homomorphism exists and is unique. A composition series writes each finite cohomology group as a sum of classes \[ℤ/p\] whose primes multiply to its order. Truncation triangles write the complex as the alternating sum of its cohomology classes, which gives the ratio (our own explanation).
 
 **Paper or page:** [Special Values without Semi-Simplicity Via K-Theory](https://arxiv.org/abs/2404.18367). It says: “with 𝔽ₚ generating the p-indexed copy of ℤ”
 
@@ -152,15 +152,15 @@
 
 *True by definition.* MSC 19A99 (Grothendieck groups and K<sub>0</sub>), 18G40. arXiv math.KT. Level 3: graduate.
 
-**Definition.** Use the Grothendieck group in which \[B\] = \[A\] + \[B/A\] for every subobject A of B, so taking homology of a finite complex keeps its alternating sum. Each page of a spectral sequence is the homology of the previous page, and each entry is signed by the parity of its total degree p+q.
+**Definition.** In the Grothendieck group of an abelian category, every object B has a class \[B\], and \[B\] = \[A\] + \[B/A\] for every subobject A. A spectral sequence has pages Eᵣ with entries Eᵣ(p,q). Each page is the homology of the previous page under a differential that changes p+q by one.
 
-**Problem.** If one page has finitely many nonzero entries, every later page has the same alternating class sum. For a bounded complex with a finite filtration, this sum equals the alternating sum of its cohomology classes.
+**Problem.** If one page has finitely many nonzero entries, the sum ∑ (−1)ᵖ⁺ᑫ\[Eᵣ(p,q)\] is the same for every later page. For the spectral sequence of a bounded complex with a finite filtration, this sum equals the alternating sum of its cohomology classes.
 
-**How the definition helps.** Each differential changes total degree by one, so the Euler identity for complexes keeps the alternating sum from page to page (our own proof). Convergence makes the final entries the successive quotients of a filtration of cohomology, and the quotient relations add them back together. With direct-sum relations alone, each of these short exact sequences would have to split.
+**How the definition helps.** The relation \[B\] = \[A\] + \[B/A\] makes a finite complex and its homology have the same alternating sum of classes. Each page is such a complex, graded by p+q, with the next page as its homology, so the sum does not change (our own proof). Convergence makes the final entries the successive quotients of a filtration of cohomology, and the quotient relations add them back together. With direct-sum relations alone, each of these short exact sequences would have to split.
 
 **Paper or page:** [Homology](https://stacks.math.columbia.edu/tag/0BDW). It says: “Then only a finite number of Hⁿ(K•) are nonzero and we have ∑ (−1)ⁿ\[Hⁿ(K•)\] = ∑ (−1)ᵖ⁺ᑫ\[Eᵣ(p, q)\]”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Stable matrices remove an extra sign
 
@@ -168,15 +168,15 @@
 
 *Rules out counterexamples.* MSC 19B14 (Stability for linear groups). arXiv math.KT. Level 3: graduate.
 
-**Definition.** K₁ of a ring with identity is the abelianization of the stable group GL(R), the union of all invertible matrix groups with A identified with diag(A,1). Stabilizing gives every row addition eᵢⱼ(a) a spare index k, and then eᵢⱼ(a) is the commutator of eᵢₖ(a) and eₖⱼ(1) (our own).
+**Definition.** K₁ of a ring R with identity is the abelianization of the stable group GL(R). Here GL(R) is the union of the groups GLₙ(R) of invertible matrices, with A identified with diag(A,1).
 
-**Problem.** Every elementary row addition is trivial in K₁. Without stabilizing this can fail: over 𝔽₂ a row addition is nontrivial in the abelianization of the two-by-two group.
+**Problem.** Every elementary row addition eᵢⱼ(a), the identity matrix plus a in the off-diagonal position (i,j), is trivial in K₁(R). Without stabilizing this can fail: over 𝔽₂ a row addition is nontrivial in the abelianization of GL₂(𝔽₂).
 
-**How the definition helps.** A commutator dies in any abelianization, and stabilizing makes every row addition a commutator (our own). Over 𝔽₂ the two-by-two group permutes the three nonzero vectors, a row addition swaps two of them, and its sign survives abelianization (our own). The Whitehead lemma upgrades this to equality of the stable elementary and commutator subgroups (our own).
+**How the definition helps.** Stabilizing gives every row addition eᵢⱼ(a) a spare index k, and then eᵢⱼ(a) is the commutator of eᵢₖ(a) and eₖⱼ(1) (our own). A commutator dies in any abelianization, so eᵢⱼ(a) is trivial in K₁(R) (our own). Over 𝔽₂ the two-by-two group permutes the three nonzero vectors, a row addition swaps two of them, and its sign survives abelianization (our own). The Whitehead lemma upgrades this to equality of the stable elementary and commutator subgroups (our own).
 
 **nLab:** [Steinberg group](https://ncatlab.org/nlab/show/Steinberg+group). It says: “By the above Whitehead lemma this is also Gℓ(R)/E(R).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining K₁ as an abelianization makes every homomorphism to abelian groups factor
 
@@ -184,15 +184,15 @@
 
 *True by definition.* MSC 19B99 (Whitehead groups and K<sub>1</sub>). arXiv math.KT. Level 3: graduate.
 
-**Definition.** For a unital ring R, K₁(R) is the largest abelian quotient of GL(R), the union of the groups GLₙ(R) under A ↦ diag(A,1): GL(R) divided by its commutator subgroup.
+**Definition.** For a unital ring R, let GL(R) be the union of the groups GLₙ(R) under A ↦ diag(A,1). K₁(R) is the abelianization of GL(R), that is, GL(R) divided by its commutator subgroup.
 
 **Problem.** Every group homomorphism from GL(R) to an abelian group factors uniquely through K₁(R). The determinant over a commutative ring is one example.
 
-**How the definition helps.** A homomorphism to an abelian group kills every commutator, so it factors uniquely through the quotient by the commutator subgroup (our own). Whitehead's lemma, which Wikipedia states, says this subgroup is E(R), so the same holds for the quotient GL(R)/E(R).
+**How the definition helps.** A homomorphism to an abelian group kills every commutator, so it factors uniquely through the quotient by the commutator subgroup (our own). Whitehead's lemma says that this subgroup is E(R), the subgroup generated by elementary matrices, so K₁(R) is also GL(R)/E(R).
 
 **Wikipedia:** [Algebraic K-theory](https://en.wikipedia.org/wiki/Algebraic_K-theory). It says: “K₁(A) is the abelianization of the infinite general linear group”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Bloch complex exposes K₂
 
@@ -200,7 +200,7 @@
 
 *True by definition.* MSC 19C20 (Symbols, presentations and stability of K<sub>2</sub>), 19E15. arXiv math.KT. Level 3: graduate.
 
-**Definition.** For a field F, the rational Bloch–Suslin complex sends a symbol \[x\], for x in F outside {0,1}, to x ∧ (1−x) in the exterior square of F× ⊗ ℚ. The symbols sit in degree one and obey the five-term relation \[x\]−\[y\]+\[y/x\]−\[(1−1/x)/(1−1/y)\]+\[(1−x)/(1−y)\] = 0 for distinct x, y outside {0,1}.
+**Definition.** For a field F, the rational Bloch–Suslin complex has two terms. Degree one is the rational vector space on symbols \[x\], for x in F outside {0,1}, modulo the five-term relation, which we omit. The differential sends \[x\] to x ∧ (1−x) in degree two, the exterior square of F× ⊗ ℚ.
 
 **Problem.** For a field F, the second cohomology of this complex is K₂(F) ⊗ ℚ, where K₂ is Quillen’s second K-group.
 
@@ -222,7 +222,7 @@
 
 **Problem.** Suppose every finitely generated right module has a finite exact resolution by finitely generated projectives. Then inclusion induces an equivalence K(R) → G(R).
 
-**How the definition helps.** Inclusion of projectives gives the map, and Quillen’s resolution theorem makes it an equivalence under two conditions (our own explanation). Projectives are closed under extensions and under kernels of surjections between projectives. The assumed finite resolutions supply the second condition.
+**How the definition helps.** Quillen’s resolution theorem says that a subcategory has the same K-theory when every object has a finite resolution by objects of the subcategory (our own explanation). The theorem also needs the subcategory to be closed under extensions and under kernels of surjections, which holds for projectives. The assumed finite resolutions supply the main condition, so the inclusion of projectives induces an equivalence.
 
 **Wikipedia:** [Algebraic K-theory](https://en.wikipedia.org/wiki/Algebraic_K-theory). It says: “This new definition began with an exact category”
 
@@ -236,11 +236,11 @@
 
 *Rules out counterexamples.* MSC 19D06 (Q- and plus-constructions). arXiv math.KT, math.AT. Level 3: graduate.
 
-**Definition.** For a connected cell complex X and a perfect normal subgroup P of its fundamental group, one equal to its own commutator subgroup, a plus map X → X⁺ kills exactly P on fundamental groups and preserves homology with every local coefficient system on X⁺. Since P consists of products of commutators, killing it leaves the abelianized fundamental group, first homology, unchanged.
+**Definition.** A group is perfect if it equals its own commutator subgroup. Let P be a perfect normal subgroup of the fundamental group of a connected cell complex X. A plus map X → X⁺ kills exactly P on fundamental groups and preserves homology with every local coefficient system on X⁺.
 
-**Problem.** Every perfect normal subgroup of π₁X occurs as the kernel of a plus map. Quotienting the circle’s fundamental group by the whole group cannot preserve integral first homology.
+**Problem.** Every perfect normal subgroup of the fundamental group of X is the kernel of a plus map. No map from the circle kills its whole fundamental group ℤ, which is not perfect, and preserves integral first homology.
 
-**How the definition helps.** Every element of P is a product of commutators, so killing P does not change first homology (our own explanation). The circle shows the condition is needed: killing all of its fundamental group ℤ would change first homology from ℤ to zero. Quillen’s theorem builds such a map, preserving homology in every degree with the stated coefficients.
+**How the definition helps.** Every element of P is a product of commutators, so killing P does not change the abelianized fundamental group, which is first homology (our own explanation). The circle shows the condition is needed: killing all of its fundamental group ℤ would change first homology from ℤ to zero. Quillen’s theorem builds such a map, preserving homology in every degree with the stated coefficients.
 
 **nLab:** [Quillen plus construction](https://ncatlab.org/nlab/show/Quillen+plus+construction). It says: “The plus construction doesn't change the homology of the space but 'kills' a perfect normal subgroup of G within the classifying space BG.”
 
@@ -254,11 +254,11 @@
 
 *True by definition.* MSC 19D06 (Q- and plus-constructions). arXiv math.KT, math.AT. Level 3: graduate.
 
-**Definition.** For a small exact category E, an arrow X → Y in Q(E) is an isomorphism class of spans X ↞ U ↪︎ Y, an admissible epimorphism and an admissible monomorphism, which present X as a subquotient of Y. Spans compose by pullback, and connective K-theory is the loop space ΩBQ(E) at zero.
+**Definition.** An exact category E is an additive category with a chosen class of short exact sequences, which supply its subobjects and quotient maps. In the category Q(E), an arrow X → Y is a subobject U of Y with a quotient map U ↠ X, up to isomorphism. Arrows compose by pullback, and the K-theory space of E is the loop space ΩBQ(E) at zero.
 
-**Problem.** For every small exact category E, its opposite exact category has naturally equivalent connective K-theory spaces.
+**Problem.** For every small exact category E, the opposite exact category has a K-theory space naturally equivalent to that of E.
 
-**How the definition helps.** In the opposite category the same data present X as a subobject of a quotient of Y instead. From U ↠ X with U ↪︎ Y, embed X into Y/ker(U → X), and conversely pull X back along the quotient map of Y. These inverse correspondences respect composition, so they identify the Q-categories and their K-theory spaces (our own argument).
+**How the definition helps.** An arrow in Q of the opposite category presents X as a subobject of a quotient of Y, instead of a quotient of a subobject. From U ↠ X with U ↪︎ Y, embed X into Y/ker(U → X), and conversely pull X back along the quotient map of Y. These inverse correspondences respect composition, so they identify the Q-categories and their K-theory spaces (our own argument).
 
 **nLab:** [Quillen Q-construction](https://ncatlab.org/nlab/show/Quillen+Q-construction). It says: “is a tool for producing the algebraic K-theory of a Quillen exact category 𝒞.”
 
@@ -272,11 +272,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19D06 (Q- and plus-constructions). arXiv math.KT. Level 3: graduate.
 
-**Definition.** A module has finite length if it has a finite filtration whose layers are simple, that is nonzero with no proper nonzero submodule. The semisimple ones, finite direct sums of simple modules, include all these layers and are closed under submodules, quotients and finite sums.
+**Definition.** A module has finite length if it has a finite filtration whose layers are simple, that is, nonzero with no proper nonzero submodule. A finite-length module is semisimple if it is a finite direct sum of simple modules.
 
 **Problem.** Over any unital ring, the inclusion of the semisimple finite-length modules into all finite-length modules induces an equivalence of connective K-theory spaces.
 
-**How the definition helps.** Every finite-length module has a finite filtration with semisimple layers, and the semisimple modules have the closure properties above. These are the hypotheses of Quillen’s dévissage theorem, which gives the equivalence (our own explanation).
+**How the definition helps.** Every finite-length module has a finite filtration with semisimple layers, and the semisimple modules are closed under submodules, quotients and finite sums. These are the hypotheses of Quillen’s dévissage theorem, which gives the equivalence (our own explanation).
 
 **Paper or page:** [Dévissage Hermitian Theory](https://arxiv.org/abs/2408.09633). It says: “the induced map K(𝒝) → K(𝒜) is a homotopy equivalence of spaces.”
 
@@ -291,11 +291,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 19D06 (Q- and plus-constructions). arXiv math.KT, math.AT. Level 3: graduate.
 
-**Definition.** For a unital ring R, let GL(R) be the union of the groups GLₙ(R) under A ↦ diag(A,1). The plus construction kills the perfect subgroup E(R) of elementary matrices in π₁ of BGL(R) without changing homology, and Kₙ(R) = πₙ(BGL(R)⁺) for n ≥ 1.
+**Definition.** For a unital ring R, let GL(R) be the union of the groups GLₙ(R) under A ↦ diag(A,1). The plus construction BGL(R)⁺ kills the subgroup E(R) generated by elementary matrices in π₁ of the classifying space BGL(R), without changing homology. Define Kₙ(R) = πₙ(BGL(R)⁺) for n ≥ 1.
 
-**Problem.** The groups Kₙ(R) = πₙ(BGL(R)⁺), for n ≥ 1, are homotopy groups of one space. They agree with the classical K₁(R) = GL(R)/E(R) and with Milnor's K₂(R).
+**Problem.** The groups Kₙ(R) = πₙ(BGL(R)⁺) agree with the classical K₁(R) = GL(R)/E(R) for n = 1 and with Milnor's K₂(R) for n = 2.
 
-**How the definition helps.** The plus construction gives π₁ = GL(R)/E(R) by construction. The universal central extension of E(R) by the stable Steinberg group identifies π₂ with Milnor’s classical Steinberg kernel (our own explanation).
+**How the definition helps.** The plus construction gives π₁ = GL(R)/E(R) by construction. For π₂, the universal cover of BGL(R)⁺ has the homology of BE(R), so π₂ is H₂(E(R), ℤ) (our own explanation). This group is the kernel of the universal central extension of E(R) by the Steinberg group, which is Milnor’s K₂(R) (our own explanation).
 
 **nLab:** [Quillen plus construction](https://ncatlab.org/nlab/show/Quillen+plus+construction), [algebraic K-theory](https://ncatlab.org/nlab/show/algebraic+K-theory), [Steinberg group](https://ncatlab.org/nlab/show/Steinberg+group). It says: “The plus construction doesn't change the homology of the space but 'kills' a perfect normal subgroup of G within the classifying space BG.”
 
@@ -310,11 +310,11 @@
 
 *True by definition. Confidence: medium.* MSC 19D45 (Higher symbols, Milnor K-theory). arXiv math.KT. Level 3: graduate.
 
-**Definition.** On F(t), the leading coefficient of a fraction is the leading coefficient of its numerator divided by that of its denominator, a multiplicative map that fixes constants. Specialize a Milnor symbol by taking the leading coefficient in every slot.
+**Definition.** The leading coefficient of a nonzero fraction in F(t) is the leading coefficient of its numerator divided by that of its denominator. Leading-coefficient specialization replaces every entry of a Milnor symbol {f₁,…,fₙ} by its leading coefficient. Milnor symbols are multiplicative in each entry, and a symbol is zero when two of its entries add to one.
 
 **Problem.** In every degree, inclusion of F into F(t) gives a split injection on Milnor K-groups, with leading-coefficient specialization as a retraction.
 
-**How the definition helps.** Leading coefficients multiply and fix constants, so it suffices that each Steinberg pair (f, 1−f) goes to zero (our own proof). If f vanishes at infinity, 1−f has leading coefficient one; at a pole the coefficients are u and −u, and {u,−u} = 0. Otherwise the leading coefficient c of f gives the Steinberg pair (c, 1−c), or c = 1 and the first entry is one.
+**How the definition helps.** Leading coefficients multiply and fix constants, so it suffices that each pair (f, 1−f) goes to zero (our own proof). If f vanishes at infinity, 1−f has leading coefficient one; at a pole the coefficients are u and −u, and {u,−u} = 0. Otherwise the leading coefficient c of f gives the pair (c, 1−c), which is zero, or c = 1 and the first entry is one.
 
 **Wikipedia:** [Milnor K-theory](https://en.wikipedia.org/wiki/Milnor_K-theory). It says: “0 → Kᴹₙ(F) → Kᴹₙ(F(t))”
 
@@ -328,9 +328,9 @@
 
 *True by definition.* MSC 19D45 (Higher symbols, Milnor K-theory), 12G05. arXiv math.KT, math.NT. Level 3: graduate.
 
-**Definition.** For a field F, Kₙᴹ(F) is generated by symbols {a₁,…,aₙ} with entries in F×, multiplicative in each slot, with one further relation: a symbol with adjacent entries a and 1−a is zero.
+**Definition.** For a field F, the Milnor K-group Kₙᴹ(F) is generated by symbols {a₁,…,aₙ} with entries in F×, multiplicative in each slot. It has one further relation, the Steinberg relation: a symbol with adjacent entries a and 1−a is zero.
 
-**Problem.** Let m be invertible in F, and let μₘ be the group of m-th roots of unity. Cup products of Kummer classes, which record how Galois moves the m-th roots of an element, give a homomorphism from Kₙᴹ(F)/m to Galois cohomology with coefficients in the n-fold tensor power of μₘ.
+**Problem.** Let m be invertible in F, and let the Kummer class of each a ≠ 0 record how Galois moves its m-th roots. Cup products of Kummer classes give a homomorphism from Kₙᴹ(F)/m to the Galois cohomology of the n-fold tensor power of the m-th roots of unity.
 
 **How the definition helps.** Kummer classes turn products into sums and the target is killed by m, so only the Steinberg relation needs checking. For a ≠ 0,1, the algebra F\[t\]/(tᵐ−a) splits the Kummer class of a, and the norm of 1−t is 1−a. The projection formula then makes the cup product for a and 1−a vanish (our own argument).
 
@@ -346,11 +346,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 19D45 (Higher symbols, Milnor K-theory). arXiv math.KT. Level 3: graduate.
 
-**Definition.** For a complete discretely valued field F with residue field k and a chosen uniformizer π, specialization replaces each entry a by the residue of the unit aπ<sup>(−v(a))</sup>. Tame residue kills symbols of units and sends {π,u₂,…,uₙ} to {ū₂,…,ūₙ}. Every symbol splits into unit symbols plus symbols starting with one π, and these two maps read off the two parts.
+**Definition.** Let F be a complete discretely valued field with valuation v, residue field k and a chosen uniformizer π. Specialization replaces each entry a of a Milnor symbol by the residue of the unit aπ<sup>(−v(a))</sup>. Tame residue kills symbols of units and sends {π,u₂,…,uₙ} to {ū₂,…,ūₙ} for units uᵢ.
 
-**Problem.** For every positive integer m invertible in k and every n ≥ 1, specialization and tame residue give an isomorphism. They identify degree n Milnor K-theory of F modulo m with the sum of degrees n and n − 1 over k modulo m.
+**Problem.** Let m be a positive integer invertible in k, and let n ≥ 1. Specialization and tame residue together give an isomorphism Kₙᴹ(F)/m ≅ Kₙᴹ(k)/m ⊕ Kₙ₋₁ᴹ(k)/m of Milnor K-groups modulo m.
 
-**How the definition helps.** Multilinearity and {π,π} = {π,−1} give the splitting of every symbol into the two parts. Modulo m, Hensel’s lemma makes principal units m-th powers, so residue units lift uniquely, and lifting u and 1−u together keeps Steinberg relations. These lifts give the inverse map (our own proof).
+**How the definition helps.** Multilinearity and {π,π} = {π,−1} split every symbol into symbols of units plus symbols {π,u₂,…,uₙ}. Specialization and tame residue read off these two parts. Modulo m, Hensel’s lemma makes principal units m-th powers, so residue units lift uniquely, and lifting u and 1−u together keeps Steinberg relations. These lifts give the inverse map (our own proof).
 
 **Wikipedia:** [Milnor K-theory](https://en.wikipedia.org/wiki/Milnor_K-theory). It says: “∂(l(π)l(u₂)⋯l(uₙ)) = l(ū₂)⋯l(ūₙ)”
 
@@ -368,7 +368,7 @@
 
 **Problem.** Suppose a pairing on F× takes values in an abelian group and is additive under multiplication in each argument. If it sends every pair (a,1 − a) to zero, it induces a unique homomorphism from the second Milnor K-group.
 
-**How the definition helps.** The tensor product turns each pairing that is multiplicative in both arguments into a unique homomorphism, and the quotient imposes exactly the vanishing on pairs (a, 1 − a). Our own remark: Matsumoto’s theorem identifies this group with algebraic K₂ of F, defined through the Steinberg group.
+**How the definition helps.** The tensor product turns each pairing that is additive under multiplication in both arguments into a unique homomorphism from F× ⊗ F×. The quotient imposes exactly the vanishing on the pairs (a, 1 − a).
 
 **Wikipedia:** [Algebraic K-theory](https://en.wikipedia.org/wiki/Algebraic_K-theory). It says: “K₂(k) = k× ⊗ℤ k×/⟨a⊗(1−a) ∣ a≠0,1⟩”
 
@@ -382,7 +382,7 @@
 
 *Rules out counterexamples.* MSC 19D45 (Higher symbols, Milnor K-theory). arXiv math.KT. Level 3: graduate.
 
-**Definition.** The Milnor K-ring of a field F is the tensor algebra on F× with the Steinberg relation {a, 1 − a} = 0 for every a ≠ 0, 1, where {a,b} is the product of two generators.
+**Definition.** The Milnor K-ring of a field F is the tensor algebra of the abelian group F×, divided by the Steinberg relation. Write {a,b} for the product of the generators a and b in degree two. The Steinberg relation says {a, 1 − a} = 0 for every a ≠ 0, 1.
 
 **Problem.** In the second Milnor K-group, {a,a} = {a,−1} for all a ∈ F×. Over ℝ, {−1,−1} is nonzero.
 
@@ -400,11 +400,11 @@
 
 *True by definition.* MSC 19D50 (Computations of higher K-theory of rings). arXiv math.KT, math.AT. Level 3: graduate.
 
-**Definition.** For a finite field of order q, Quillen models the positive K-groups by the homotopy fiber of ψᵠ − 1 on BU, where the Adams operation ψᵠ sends each line bundle to its qth tensor power. On the copy of ℤ in degree 2i of BU, ψᵠ − 1 is multiplication by qⁱ − 1.
+**Definition.** The Adams operation ψᵠ on BU, the classifying space of stable complex bundles, sends each line bundle to its qth tensor power. The space Fψᵠ is the homotopy fiber of the map ψᵠ − 1 from BU to BU.
 
-**Problem.** For i ≥ 1, the K-group in degree 2i vanishes. In degree 2i − 1, the group is cyclic of order qⁱ − 1.
+**Problem.** For a finite field of order q and every i ≥ 1, the K-group in degree 2i vanishes. The K-group in degree 2i − 1 is cyclic of order qⁱ − 1.
 
-**How the definition helps.** Quillen’s comparison identifies the positive K-groups with the homotopy groups of the fiber (our own summary). By Bott periodicity, BU has ℤ in each positive even degree and zero in odd degrees. The fiber sequence turns multiplication by qⁱ − 1 into kernel zero in degree 2i and cokernel ℤ/(qⁱ − 1) in degree 2i − 1.
+**How the definition helps.** Quillen’s comparison identifies the positive K-groups of the field with the homotopy groups of Fψᵠ (our own summary). By Bott periodicity, BU has ℤ in each positive even degree and zero in odd degrees. On the copy of ℤ in degree 2i, ψᵠ − 1 is multiplication by qⁱ − 1. The fiber sequence turns this into kernel zero in degree 2i and cokernel ℤ/(qⁱ − 1) in degree 2i − 1.
 
 **Wikipedia:** [Algebraic K-theory](https://en.wikipedia.org/wiki/Algebraic_K-theory). It says: “to the homotopy fiber of ψᵠ − 1”
 
@@ -418,11 +418,11 @@
 
 *True by definition. Confidence: medium.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology). arXiv math.KT. Level 3: graduate.
 
-**Definition.** A mixed complex has a boundary b of degree −1 and an operator B of degree +1 with b² = B² = bB + Bb = 0. Its cyclic complex is polynomials in u⁻¹ with chain coefficients and differential b + uB, where u has degree −2 and kills the constant term. Multiplying by u maps onto the complex shifted by two, with kernel the constant column, which is (C, b) (our own).
+**Definition.** A mixed complex C has operators b of degree −1 and B of degree +1 that square to zero and anticommute. Its cyclic complex is the polynomials in u⁻¹ with coefficients in C and differential b + uB. Here u has degree −2, and u times a constant term is zero.
 
-**Problem.** For the mixed complex of a unital algebra, the constant column computes Hochschild homology, and the whole complex computes cyclic homology. Connes’s exact sequence relates these groups through a shift of two cyclic degrees.
+**Problem.** For every mixed complex, let HH be the homology of (C, b) and HC the homology of the cyclic complex. They fit into Connes’s long exact sequence ⋯ → HHₙ → HCₙ → HCₙ₋₂ → HHₙ₋₁ → ⋯.
 
-**How the definition helps.** Multiplication by u gives a short exact sequence from Hochschild chains through the cyclic complex to its shift by two, and its long exact homology sequence is Connes’s sequence (our own). Kassel’s comparison with the cyclic bicomplex justifies using the polynomial model (our own).
+**How the definition helps.** Multiplying by u maps the cyclic complex onto itself shifted by two, and its kernel is the constant terms, which form (C, b) (our own). The long exact homology sequence of this short exact sequence is Connes’s sequence (our own). For a unital algebra, Kassel’s comparison with the cyclic bicomplex shows that HH and HC are its Hochschild and cyclic homology (our own).
 
 **nLab:** [mixed complex](https://ncatlab.org/nlab/show/mixed+complex). It says: “A mixed complex is both a chain complex and a cochain complex in a compatible way.”
 
@@ -437,11 +437,11 @@
 
 *Rules out counterexamples.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology). arXiv math.KT. Level 3: graduate.
 
-**Definition.** For a unital algebra A over a field, the Connes complex in degree n is A⊗⁽ⁿ⁺¹⁾ with its Hochschild boundary, divided by all differences c − tₙc. Here tₙ moves the last tensor factor to the front and multiplies by (−1)ⁿ, so the quotient forgets how rotations act (our own).
+**Definition.** Cyclic homology of a unital algebra A over a field is the homology of the total complex of the cyclic bicomplex. Its even columns are the Hochschild complex of A, with A⊗⁽ⁿ⁺¹⁾ in degree n, and its odd columns are exact (our own). The Connes complex is the quotient of the Hochschild complex by all differences c − tₙc, where tₙ rotates the tensor factors with sign (−1)ⁿ.
 
-**Problem.** For the two-element field as an algebra over itself, cyclic homology equals the field in every nonnegative even degree and vanishes in odd degrees. The Connes quotient loses every positive even class.
+**Problem.** For the two-element field as an algebra over itself, cyclic homology equals the field in every nonnegative even degree and vanishes in odd degrees. The Connes complex has homology only in degree zero, so it loses every positive even class.
 
-**How the definition helps.** For 𝔽₂ every degree of the Connes complex is 𝔽₂, rotations act trivially, and the boundary is the identity out of positive even degrees and zero out of odd degrees (our own). So the Connes quotient has homology only in degree zero. The cyclic bicomplex instead keeps one degree-zero chain in each even column, which gives 𝔽₂ in every even degree (our own).
+**How the definition helps.** Each even column of the bicomplex contributes the Hochschild homology of 𝔽₂, which is 𝔽₂ in degree zero (our own). The odd columns contribute nothing, so cyclic homology is 𝔽₂ in every even degree (our own). In the Connes complex of 𝔽₂ every degree is 𝔽₂, and rotations act trivially (our own). Its boundary is the identity out of positive even degrees and zero out of odd degrees, so its homology is only in degree zero (our own).
 
 **Wikipedia:** [Cyclic homology](https://en.wikipedia.org/wiki/Cyclic_homology). It says: “If the field k contains the rational numbers, the definition in terms of the Connes complex calculates the same homology.”
 
@@ -456,9 +456,9 @@
 
 *True by definition.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology). arXiv math.KT. Level 3: graduate.
 
-**Definition.** Over an infinite field F, take the free abelian group on ordered quadruples of distinct points of the projective line, up to fractional linear transformations, labeling each by its fourth point after the first three move to 0, ∞, 1. For every ordered quintuple of distinct points, the alternating sum of its five faces, the quadruples left after deleting one point, is a relation.
+**Definition.** The pre-Bloch group of an infinite field F is generated by ordered quadruples of distinct points of the projective line, up to fractional linear transformations. Its relations say that for every ordered quintuple of distinct points, the alternating sum of its five faces is zero. A face is the quadruple left after deleting one point.
 
-**Problem.** Over an infinite field F this quotient is the pre-Bloch group. In the labels, its relations read \[x\] − \[y\] + \[y/x\] − \[(1−1/x)/(1−1/y)\] + \[(1−x)/(1−y)\] = 0 for distinct x, y outside {0,1}.
+**Problem.** Label a quadruple by \[x\], where x is its fourth point after the first three move to 0, ∞, 1. Then the relations of the pre-Bloch group read \[x\] − \[y\] + \[y/x\] − \[(1−1/x)/(1−1/y)\] + \[(1−x)/(1−y)\] = 0 for distinct x, y outside {0,1}.
 
 **How the definition helps.** A unique fractional linear transformation sends the first three points to 0, ∞, 1, so the label is well defined. Normalize a quintuple to (0,∞,1,x,y). Deleting its points from last to first and labeling each face gives the five displayed symbols in order, with alternating signs (our own calculation).
 
@@ -492,7 +492,7 @@
 
 *True by definition. Confidence: medium.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 55P35, 16E40. arXiv math.KT, math.AT. Level 3: graduate.
 
-**Definition.** For an E∞-algebra A over a field k, define derived Hochschild chains by the tensor S¹ ⊗ A. This tensor is the colimit of the constant diagram at A indexed by the circle in the ∞-category of E∞-algebras over k.
+**Definition.** An E∞-algebra over a field k is a chain complex with a product that is commutative up to coherent homotopy. For an E∞-algebra A, the derived Hochschild chains are the tensor S¹ ⊗ A. This tensor is the colimit of the constant diagram at A indexed by the circle, taken among E∞-algebras over k.
 
 **Problem.** Let X be a simply connected CW complex of finite type and take cochains over a field k. Jones’ theorem identifies the Hochschild homology of C•(X;k) with the cohomology of the free loop space Map(S¹,X) over k.
 
@@ -510,11 +510,11 @@
 
 *Rules out counterexamples.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 13D03, 16E40. arXiv math.KT, math.AG. Level 3: graduate.
 
-**Definition.** The cotangent complex L of a commutative k-algebra A is a derived version of the Kähler forms: resolve A by simplicial polynomial k-algebras P•, base change Ω¹(P•/k) to A in each degree, and normalize. For smooth A it is just Ω¹(A/k) in degree zero.
+**Definition.** The cotangent complex L of a commutative k-algebra A is a derived version of the module Ω¹(A/k) of Kähler forms. To build it, resolve A by a simplicial polynomial k-algebra P•, and base change Ω¹(P•/k) to A in each degree. For smooth A it is just Ω¹(A/k) in degree zero.
 
-**Problem.** Derived Hochschild homology HH(A/k) has a natural descending filtration for every commutative k-algebra A. Its ith graded piece is the ith derived exterior power of L shifted up by i. For smooth A this gives HHₙ(A/k) ≅ Ωⁿ(A/k).
+**Problem.** Derived Hochschild homology HH(A/k) has a natural descending filtration for every commutative k-algebra A. Its ith graded piece is the ith derived exterior power of L shifted up by i.
 
-**How the definition helps.** Replacing forms by derived exterior powers of L removes the singular counterexamples to the classical statement. For k\[x\]/(x²), HHₙ is nonzero in every degree while Ωⁿ vanishes for n ≥ 2, but L has a piece in degree 1 whose derived exterior powers fill those degrees (our own). Both sides commute with sifted colimits and agree on polynomial algebras, which proves the general case (our own).
+**How the definition helps.** Hochschild homology and the derived exterior powers of L both commute with sifted colimits, and they agree on polynomial algebras, which proves the general case (our own). For smooth A the graded pieces are the forms Ωⁱ(A/k) in degree i, which gives HHₙ(A/k) ≅ Ωⁿ(A/k). This classical form fails for k\[x\]/(x²): HHₙ is nonzero in every degree, while Ωⁿ vanishes for n ≥ 2 (our own). There L has a piece in degree 1, and its derived exterior powers fill those degrees (our own).
 
 **nLab:** [Hochschild-Kostant-Rosenberg theorem](https://ncatlab.org/nlab/show/Hochschild-Kostant-Rosenberg+theorem). It says: “If the k-algebra R is sufficiently well-behaved, then this morphism is an isomorphism that identifies the Hochschild homology of R in degree n with Ωⁿ(R/k) for all n”
 
@@ -530,7 +530,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 16E40. arXiv math.KT. Level 3: graduate.
 
-**Definition.** A nonnegative mixed complex is a chain complex C with operators b of degree −1 and B of degree +1 satisfying b² = B² = bB + Bb = 0. Hochschild homology HH uses b alone, and cyclic homology HC uses C\[u⁻¹\] with differential b + uB, where u has degree −2 and kills the constant column.
+**Definition.** A nonnegative mixed complex C has operators b of degree −1 and B of degree +1 that square to zero and anticommute. Hochschild homology HH is the homology of (C, b). Cyclic homology HC is the homology of C\[u⁻¹\] with differential b + uB, where u has degree −2 and kills constant terms.
 
 **Problem.** A map of mixed complexes that is an isomorphism on HH is also an isomorphism on HC. For example, the trace map gives HCₙ(Mₘ(A)) ≅ HCₙ(A).
 
@@ -558,7 +558,7 @@
 
 **Wikipedia:** [Algebraic K-theory](https://en.wikipedia.org/wiki/Algebraic_K-theory). It says: “the long exact sequence for relative K-groups arises as the long exact homotopy sequence of a fibration”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Moore coefficients retain adjacent torsion
 
@@ -566,15 +566,15 @@
 
 *True by definition. Confidence: medium.* MSC 19D99 (Higher algebraic K-theory), 55P42. arXiv math.KT, math.AT. Level 3: graduate.
 
-**Definition.** For a ring R and m ≥ 2, K(R; ℤ/m) is the cofiber of multiplication by m on the K-theory spectrum K(R), so it sits in a cofiber sequence K(R) → K(R) → K(R; ℤ/m). Its homotopy groups Kₙ(R; ℤ/m) are the K-groups of R modulo m.
+**Definition.** For a ring R and m ≥ 2, the spectrum K(R; ℤ/m) is the cofiber of multiplication by m on the K-theory spectrum K(R). So there is a cofiber sequence K(R) → K(R) → K(R; ℤ/m). The K-groups of R with coefficients modulo m are the homotopy groups Kₙ(R; ℤ/m) of this spectrum.
 
 **Problem.** For n ≥ 1 there is a short exact sequence 0 → Kₙ(R)/m → Kₙ(R; ℤ/m) → Kₙ₋₁(R)\[m\] → 0. Here Kₙ₋₁(R)\[m\] denotes the subgroup killed by m.
 
-**How the definition helps.** The long exact sequence of this cofiber sequence has multiplication by m on Kₙ(R) and on Kₙ₋₁(R), and their cokernel and kernel give the two ends. So the cofiber keeps the m-torsion of the previous degree, which plain reduction modulo m loses (our own). This cofiber is the smash product of K(R) with the Moore spectrum, the cofiber of m on the sphere spectrum.
+**How the definition helps.** The long exact sequence of this cofiber sequence has multiplication by m on Kₙ(R) and on Kₙ₋₁(R). The cokernel of the first and the kernel of the second give the two ends. So the cofiber keeps the m-torsion of the previous degree, which plain reduction modulo m loses (our own). This cofiber is the smash product of K(R) with the Moore spectrum, the cofiber of m on the sphere spectrum.
 
 **nLab:** [Moore spectrum](https://ncatlab.org/nlab/show/Moore+spectrum). It says: “the Moore spectrum SG (often MG) of G”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Polynomial simplices enforce homotopy invariance
 
@@ -582,11 +582,11 @@
 
 *True by definition.* MSC 19D99 (Higher algebraic K-theory), 19D25. arXiv math.KT. Level 3: graduate.
 
-**Definition.** KH(R) is the geometric realization of the simplicial spectrum whose d-simplices are the nonconnective K-theory of R\[t₀,…,t<sub>d</sub>\]/(t₀+⋯+t<sub>d</sub>−1), the polynomial functions on the algebraic d-simplex. Realization turns every polynomial homotopy into an actual homotopy (our own explanation).
+**Definition.** The homotopy K-theory KH(R) of a ring R is the geometric realization of a simplicial spectrum. Its d-simplices are the nonconnective K-theory of R\[t₀,…,t<sub>d</sub>\]/(t₀+⋯+t<sub>d</sub>−1), the ring of polynomial functions on the algebraic d-simplex.
 
 **Problem.** Adjoining a polynomial variable induces an equivalence KH(R) → KH(R\[t\]). For a regular commutative Noetherian ring R, ordinary K-theory already agrees with KH.
 
-**How the definition helps.** The substitution t ↦ st is a polynomial homotopy from the identity of R\[t\] to evaluation at zero followed by inclusion (our own explanation). So evaluation and inclusion are inverse equivalences on KH. For regular commutative Noetherian R, Quillen’s polynomial invariance and vanishing of negative K-groups identify K(R) with KH(R).
+**How the definition helps.** Realization over the polynomial simplices turns every polynomial homotopy into an actual homotopy (our own explanation). The substitution t ↦ st is a polynomial homotopy from evaluation at zero followed by inclusion to the identity of R\[t\] (our own explanation). So evaluation and inclusion are inverse equivalences on KH. For regular commutative Noetherian R, Quillen’s polynomial invariance and vanishing of negative K-groups identify K(R) with KH(R).
 
 **nLab:** [algebraic K-theory spectrum](https://ncatlab.org/nlab/show/algebraic+K-theory+spectrum). It says: “it represents Weibel's homotopy invariant version of algebraic K-theory”
 
@@ -600,15 +600,15 @@
 
 *True by definition. Confidence: medium.* MSC 19E08 (K-theory of schemes), 14F06. arXiv math.AG, math.KT. Level 3: graduate.
 
-**Definition.** Let G₀ of a Noetherian scheme be the Grothendieck group of coherent sheaves. For a proper map f, pushforward sends a sheaf F to the class of the single complex Rf∗F, which equals the alternating sum of the classes of the higher direct images Rⁱf∗F.
+**Definition.** Let G₀ of a Noetherian scheme be the Grothendieck group of coherent sheaves. For a proper map f, pushforward on G₀ sends the class of a sheaf F to the class of the derived direct image Rf∗F. That class is the alternating sum ∑ (−1)ⁱ\[Rⁱf∗F\] of the classes of the higher direct images.
 
 **Problem.** Let f : X → Y and g : Y → Z be proper maps of Noetherian schemes. On G₀, pushing forward along g ∘ f equals pushing forward along f and then along g.
 
-**How the definition helps.** Derived direct images compose up to natural isomorphism, so the classes agree. Proper direct image keeps cohomology bounded and coherent, and the class of a bounded complex is the alternating sum of its cohomology classes, which gives the sheaf formula (our own explanation).
+**How the definition helps.** Derived direct images compose up to natural isomorphism, so the classes agree. Proper direct image keeps cohomology bounded and coherent, so the class of Rf∗F is defined. The class of a bounded complex is the alternating sum of its cohomology classes, which gives the sheaf formula (our own explanation).
 
 **Paper or page:** [Cohomology](https://stacks.math.columbia.edu/tag/0D5T). It says: “Then Rg∗ ∘ Rf∗ = R(g ∘ f)∗ as functors”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Series extend virtual exterior powers
 
@@ -616,15 +616,15 @@
 
 *True by definition.* MSC 19E08 (K-theory of schemes), 19A99. arXiv math.KT. Level 3: graduate.
 
-**Definition.** For a vector bundle E on a scheme, put λₜ(E) = ∑ᵢ\[∧ⁱE\]tⁱ in K₀\[\[t\]\], which is multiplicative on short exact sequences and has constant term one. For a virtual class \[E\]−\[F\], put λₜ(\[E\]−\[F\]) = λₜ(E)/λₜ(F).
+**Definition.** For a vector bundle E on a scheme, the series λₜ(E) = ∑ᵢ \[∧ⁱE\]tⁱ in K₀\[\[t\]\] collects the exterior powers of E. For a formal difference \[E\]−\[F\], put λₜ(\[E\]−\[F\]) = λₜ(E)/λₜ(F).
 
-**Problem.** On a scheme, exterior powers extend to formal differences of vector bundles, and λₜ carries addition in K₀ to multiplication of series.
+**Problem.** On a scheme, λₜ is a well-defined homomorphism from K₀ under addition to the series with constant term one under multiplication. Its coefficients extend the exterior powers to formal differences of vector bundles.
 
 **How the definition helps.** For a short exact sequence with middle E and ends E′ and E″, the exterior power filtration gives λₜ(E) = λₜ(E′)λₜ(E″). A series with constant term one is invertible, so the quotient is defined and the relations of K₀ give a homomorphism (our own explanation).
 
 **Paper or page:** [Weil](https://stacks.math.columbia.edu/tag/0FIC). It says: “Let X be a scheme. There are maps λʳ : K₀(Vect(X)) → K₀(Vect(X))”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Gersten boundaries give rational equivalence
 
@@ -632,7 +632,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 19E15 (Algebraic cycles and motivic cohomology (K-theoretic aspects)), 19E20. arXiv math.KT. Level 3: graduate.
 
-**Definition.** For a smooth variety X over a field, the Gersten complex of the Zariski sheaf 𝒦<sub>q</sub> of K-groups has in degree c the sum of K\_(q−c)(k(x)) over points x of codimension c, with localization boundaries as differentials. It ends with the divisor map from the groups k(x)<sup>×</sup> at codimension-(q−1) points to one copy of ℤ per codimension-q point.
+**Definition.** Let X be a smooth variety over a field, and let 𝒦<sub>q</sub> be the Zariski sheaf of K-groups in degree q. Its Gersten complex has in degree c the sum of K\_(q−c)(k(x)) over the points x of codimension c, where k(x) is the residue field. It ends with the divisor map from the groups k(x)× at codimension-(q−1) points to one copy of ℤ per codimension-q point.
 
 **Problem.** For q ≥ 0, the cohomology group H<sup>q</sup>(X, 𝒦<sub>q</sub>) is the Chow group CH<sup>q</sup>(X) of codimension-q cycles modulo rational equivalence.
 
@@ -668,11 +668,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19F15 (Symbols and arithmetic (K-theoretic aspects)). arXiv math.NT, math.KT. Level 3: graduate.
 
-**Definition.** For a number field F, the tame kernel is the set of classes in K₂(F) that every finite place, one for each nonzero prime ideal of the ring of integers, sends to 1 under its tame symbol to the residue field’s multiplicative group.
+**Definition.** Let F be a number field. Each nonzero prime ideal of its ring of integers gives a tame symbol, a homomorphism from K₂(F) to the multiplicative group of the residue field. The tame kernel is the set of classes in K₂(F) that every tame symbol sends to 1.
 
 **Problem.** The map from K₂ of the ring of integers of F to K₂ of F identifies the former with the tame kernel.
 
-**How the definition helps.** In our own explanation, Quillen’s localization sequence runs from the K₂ of the residue fields through K₂ of the ring of integers and K₂(F) to the residue fields’ multiplicative groups, with the tame symbols as its last map. Finite fields have trivial K₂, so the integral map is injective. Exactness makes its image the common kernel.
+**How the definition helps.** Let O be the ring of integers and let k run over its residue fields. Quillen’s localization sequence ⊕ K₂(k) → K₂(O) → K₂(F) → ⊕ k× is exact, and its last map is the tame symbols (our own explanation). Each K₂(k) is zero because k is finite, so K₂(O) → K₂(F) is injective. Exactness makes its image the tame kernel.
 
 **Paper or page:** [A full-rank subgroup of Bloch Groups of CM Fields](https://arxiv.org/abs/2507.05792v2). It says: “$K<sub>2</sub>(O<sub>F</sub>)$ is finite abelian, and is the kernel of the map”
 
@@ -686,9 +686,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 19F15 (Symbols and arithmetic (K-theoretic aspects)), 19D50. arXiv math.KT. Level 3: graduate.
 
-**Definition.** Let A be the ring of integers of a number field F. At a nonzero prime with local uniformizer π, write a = πʳu and b = πˢw with local units u and w; the tame residue sends {a,b} to the reduction of (−1)ʳˢuˢ/wʳ.
+**Definition.** Let A be the ring of integers of a number field F. At a nonzero prime with local uniformizer π, write a = πʳu and b = πˢw with local units u and w. The tame residue at this prime sends the symbol {a,b} in K₂(F) to the reduction of (−1)ʳˢuˢ/wʳ.
 
-**Problem.** K₂(A) embeds into K₂(F). Its image consists exactly of classes with residue one at every nonzero prime.
+**Problem.** K₂(A) embeds into K₂(F). Its image consists exactly of the classes with tame residue one at every nonzero prime.
 
 **How the definition helps.** Symbols generate K₂(F), and their residues form the boundary of Quillen’s localization sequence, up to sign convention (our own explanation). Each finite residue field has zero K₂, which gives injectivity. Exactness then identifies the image with the common kernel.
 
@@ -710,13 +710,13 @@
 
 **Problem.** On a smooth projective integral curve over an algebraically closed field, the product of the tame symbols over all closed points is 1.
 
-**How the definition helps.** Because fⁿ/gᵐ has order zero, the symbol is defined even where f and g share a zero or a pole, so no disjointness condition is needed. In our own example, f = g = t on the projective line has a common zero and pole, and both new factors are −1 in characteristic other than two. Weil reciprocity still does the work of showing that all factors multiply to 1.
+**How the definition helps.** Because fⁿ/gᵐ has order zero, the tame symbol is defined even where f and g share a zero or a pole. So the theorem needs no condition that the zeros and poles of f and g are disjoint. For f = g = t on the projective line, the tame symbols at the common zero and pole are both −1 (our own example). Weil reciprocity does the work of showing that all factors multiply to 1.
 
 **nLab:** [Weil reciprocity law](https://ncatlab.org/nlab/show/Weil+reciprocity+law). It says: “a theorem of André Weil about the function field K(C) of an algebraic curve C over an algebraically closed field K.”
 
 **Wikipedia:** [Weil reciprocity law](https://en.wikipedia.org/wiki/Weil_reciprocity_law). It says: “there must be the side-condition, that the divisors of f and g have disjoint support”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tame symbols pick the finite K₂
 
@@ -726,13 +726,13 @@
 
 **Definition.** For a number field F, the tame kernel consists of classes in K₂(F) with tame symbol one at every finite prime. At a prime of valuation v, the symbol of {x,y} is the residue of (−1)ᵛ⁽ˣ⁾ᵛ⁽ʸ⁾xᵛ⁽ʸ⁾/yᵛ⁽ˣ⁾.
 
-**Problem.** The common kernel is the finite group K₂ of the ring of integers. The symbol {2,3} does not belong to this kernel over ℚ.
+**Problem.** The tame kernel of a number field F is the image of K₂ of its ring of integers, which is a finite group. Over ℚ, the symbol {2,3} does not belong to the tame kernel.
 
-**How the definition helps.** The local tests reject field symbols that cannot come from the integers: at 3, the symbol {2,3} gives 2 modulo 3, which is not 1 (our own explanation). The localization theorem identifies the common kernel with integral K₂. Finiteness of integral K₂ is a separate theorem.
+**How the definition helps.** The tame symbols reject classes that cannot come from the integers. At the prime 3, the symbol {2,3} gives 2 modulo 3, which is not 1 (our own explanation). The localization theorem identifies the tame kernel with K₂ of the ring of integers. Finiteness of that group is a separate theorem.
 
 **Paper or page:** [A full-rank subgroup of Bloch Groups of CM Fields](https://arxiv.org/abs/2507.05792). It says: “If i is even then Kᵢ(OＦ) is finite, but Kᵢ(F) is an infinite torsion group, satisfying the exact sequence”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The tame sign ensures cancellation
 
@@ -744,7 +744,7 @@
 
 **Problem.** For f ≠ 0, 1, the tame symbol of (f,1 − f) is 1. It therefore defines a map from K₂ of F to k×.
 
-**How the definition helps.** At a common pole the orders agree and (1−f)/f reduces to −1, so the sign exactly cancels it; without the sign, f = 1/t at t = 0 would give −1 in characteristic other than two (our own example). If either entry has positive order the other reduces to one, and two order-zero entries give one directly. Multiplicativity in both entries and Matsumoto’s presentation then give the map on K₂.
+**How the definition helps.** At a common pole of f and 1−f the orders agree and (1−f)/f reduces to −1, and the sign exactly cancels this. Without the sign, f = 1/t at t = 0 would give −1 in characteristic other than two (our own example). If either entry has positive order the other reduces to one, and two order-zero entries give one directly. Multiplicativity in both entries and Matsumoto’s presentation then give the map on K₂.
 
 **Paper or page:** [A full-rank subgroup of Bloch Groups of CM Fields](https://arxiv.org/abs/2507.05792v2). It says: “{a,b} ↦ (−1)<sup>(v(a)v(b))</sup> a<sup>(v(b))</sup> b<sup>(−v(a))</sup> mod v”
 
@@ -759,11 +759,11 @@
 
 *True by definition.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 11R70. arXiv math.NT, math.KT. Level 3: graduate.
 
-**Definition.** For a number field F and n ≥ 2, the regulator target has one coordinate in the real line ℂ/(2πi)ⁿℝ for each embedding of F into ℂ. Coordinates at conjugate embeddings must be complex conjugates, so at a real embedding the coordinate must be fixed by conjugation, which acts on that line by (−1)ⁿ⁻¹ (our own).
+**Definition.** Let F be a number field and n ≥ 2. The regulator target has one coordinate in the real line ℂ/(2πi)ⁿℝ for each embedding of F into ℂ. Coordinates at complex conjugate embeddings must be complex conjugates of each other.
 
-**Problem.** Let r₁ count real embeddings and r₂ count pairs of nonreal conjugate embeddings. The regulator target has real dimension r₂ for even n and r₁ + r₂ for odd n, the rank that Borel’s theorem gives for the K-group of the integers of F in degree 2n−1.
+**Problem.** Let r₁ be the number of real embeddings of F and r₂ the number of pairs of nonreal conjugate embeddings. The regulator target has real dimension r₂ for even n and r₁ + r₂ for odd n.
 
-**How the definition helps.** Each nonreal pair has one free real coordinate, and a real embedding has one exactly when (−1)ⁿ⁻¹ = 1, that is, for odd n (our own count). Borel’s regulator theorem identifies the real span of the K-group with this target.
+**How the definition helps.** Conjugation acts on the real line ℂ/(2πi)ⁿℝ by (−1)ⁿ⁻¹, and the coordinate at a real embedding must be fixed by conjugation (our own). So a real embedding has a free real coordinate exactly for odd n, and each nonreal pair always has one (our own count). Borel’s regulator theorem identifies the real span of K₂ₙ₋₁ of the integers of F with this target. So the dimension is also the rank of that K-group.
 
 **Paper or page:** [Borel's rank theorem for Artin L-functions](https://arxiv.org/abs/2209.10044v2). It says: “Denote by r₁ and r₂ the numbers of real and conjugate pairs of complex places of F, respectively.”
 
@@ -777,11 +777,11 @@
 
 *True by definition.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 14F43. arXiv math.KT, math.AG. Level 3: graduate.
 
-**Definition.** On a smooth complex curve X, degree-two, weight-two Deligne classes are holomorphic line bundles with holomorphic connection, up to connection-preserving isomorphism, and the regulator of nowhere-zero holomorphic functions f and g is their Deligne cup product. Every such connection is flat, since a curve has no holomorphic two-forms.
+**Definition.** Let X be a smooth complex curve. Its Deligne classes of degree two and weight two are the holomorphic line bundles with holomorphic connection, up to isomorphism. The regulator of two nowhere-zero holomorphic functions f and g is their Deligne cup product, which is such a class.
 
-**Problem.** The regulator of two units gives a character on loops. This means that each loop gives a nonzero complex number, and joining loops multiplies their values.
+**Problem.** The regulator of f and g gives a character of the fundamental group of X. That is, each loop gives a nonzero complex number, and joining loops multiplies their values.
 
-**How the definition helps.** Parallel transport of a flat connection depends only on the based homotopy class of a loop. Joining loops composes the transports, so their scalars form a character (our own explanation).
+**How the definition helps.** Every holomorphic connection on a curve is flat, since a curve has no holomorphic two-forms. Parallel transport of a flat connection depends only on the based homotopy class of a loop. Joining loops composes the transports, so their scalars form a character (our own explanation).
 
 **nLab:** [Higher regulators and values of L-functions](https://ncatlab.org/nlab/show/Higher+regulators+and+values+of+L-functions). It says: “Since dim(X) = 1, all connections are integrable”
 
@@ -795,7 +795,7 @@
 
 *Rules out counterexamples.* MSC 19G12 (Witt groups of rings). arXiv math.KT. Level 3: graduate.
 
-**Definition.** The Witt group uses nondegenerate symmetric bilinear forms on finite-dimensional spaces over a field of characteristic other than two, where only zero pairs to zero with every vector. Two forms give the same class when adding hyperbolic planes, each spanned by two self-orthogonal vectors that pair to one, makes them isometric.
+**Definition.** A symmetric bilinear form is nondegenerate if only zero pairs to zero with every vector. A hyperbolic plane is spanned by two self-orthogonal vectors that pair to one. Over a field of characteristic other than two, the Witt group consists of nondegenerate forms on finite-dimensional spaces, up to isometry and adding hyperbolic planes.
 
 **Problem.** Every form has an additive inverse for orthogonal sum in the Witt group. The inverse is the form with its signs reversed.
 
@@ -803,7 +803,7 @@
 
 **Wikipedia:** [Witt group](https://en.wikipedia.org/wiki/Witt_group). It says: “zero or more copies of a hyperbolic plane, the non-degenerate two-dimensional symmetric bilinear form with a norm 0 vector.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Real Witt classes equal signatures
 
@@ -819,7 +819,7 @@
 
 **Wikipedia:** [Witt group](https://en.wikipedia.org/wiki/Witt_group). It says: “Sylvester's law of inertia holds for quadratic forms over k and the signature defines a ring homomorphism”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dividing K₁ by group elements makes Whitehead torsion independent of cell lifts
 
@@ -827,7 +827,7 @@
 
 *True by definition. Confidence: medium.* MSC 19J10 (Whitehead (and related) torsion), 57Q10. arXiv math.GT, math.KT. Level 3: graduate.
 
-**Definition.** For a group G, Wh(G) is K₁(ℤ\[G\]) modulo the subgroup generated by the classes of the 1×1 units ±g for g ∈ G. These are the factors by which a change of cell lift or orientation rescales a basis vector.
+**Definition.** The Whitehead group Wh(G) of a group G is K₁(ℤ\[G\]) modulo the classes of the 1×1 matrices ±g for g ∈ G. The Whitehead torsion of a homotopy equivalence, with G the fundamental group, is a class in Wh(G) computed from cellular chains of universal covers. The basis of these chains has one vector for each cell, given by a chosen lift and orientation of the cell.
 
 **Problem.** Whitehead torsion of a homotopy equivalence of finite connected CW complexes does not depend on the choices of cell lifts and orientations.
 
@@ -845,15 +845,15 @@
 
 *Rules out counterexamples.* MSC 19K14 (K<sub>0</sub> as an ordered group, traces), 46L80. arXiv math.OA, math.KT. Level 3: graduate.
 
-**Definition.** For a complex matrix algebra A, K₀ is built from projections p = p² = p\* in matrices over A, counted up to unitary conjugacy after adding zero blocks, and for A = Mₙ(ℂ) this class is just the rank. The ordered group has the projection classes as positive cone and marks the class of the identity of A.
+**Definition.** A projection over a complex matrix algebra A is a matrix p over A with p = p² = p\*. K₀(A) is the group of formal differences of projections, taken up to unitary conjugacy after adding zero blocks. The ordered K₀ group with marked identity also records the cone of projection classes and the class of the identity of A.
 
 **Problem.** For complex square matrix algebras, the ordered K₀ group with its marked identity determines the matrix size. Forgetting the mark gives the same ordered group for every size.
 
-**How the definition helps.** Rank identifies the ordered K₀ with the integers and their nonnegative part in every size, and its only order automorphism is the identity. The identity of Mₙ(ℂ) has rank n, so the mark recovers n (our own calculation).
+**How the definition helps.** For A = Mₙ(ℂ), rank identifies the ordered K₀ group with the integers and their nonnegative part, for every n. The only order automorphism of the integers is the identity. The identity of Mₙ(ℂ) has rank n, so the mark recovers n (our own calculation).
 
 **Paper or page:** [A review of the Elliott program of classification of simple amenable C\*-algebras](https://arxiv.org/abs/2311.14238v1). It says: “Then A ≅ B if and only if (K₀(A), K₀(A)₊, \[1ₐ\], K₁(A)) ≅ (K₀(B), K₀(B)₊, \[1ᵦ\], K₁(B)).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### An imprimitivity bimodule is a Kasparov module, so Morita equivalence gives KK-equivalence
 
@@ -861,11 +861,11 @@
 
 *True by definition.* MSC 19K35 (Kasparov theory (KK-theory)), 46L08. arXiv math.OA, math.KT. Level 3: graduate.
 
-**Definition.** An A–B imprimitivity bimodule is a full Hilbert B-module E, one whose inner products span a dense subspace of B, on which A acts as exactly the compact operators. So every a ∈ A is compact on E, which is the Kasparov condition that (F²−1)a be compact when F = 0.
+**Definition.** An A–B imprimitivity bimodule is a full Hilbert B-module E on which A acts as exactly the compact operators. Full means that the inner products of E span a dense subspace of B. For a Kasparov module (E, F), the operators \[F,a\], (F²−1)a and (F−F\*)a on a Hilbert B-module E must be compact for all a in A.
 
-**Problem.** Let A and B be separable and strongly Morita equivalent through E. Then (E, 0) is a Kasparov module with invertible class in KK(A,B), so A and B are KK-equivalent and every functor that factors through KK is a Morita invariant.
+**Problem.** Let A and B be separable C\*-algebras, and let E be an A–B imprimitivity bimodule. Then (E, 0) is a Kasparov module, and its class in KK(A,B) is invertible, so A and B are KK-equivalent.
 
-**How the definition helps.** With E graded in even degree and F = 0, the commutator and adjoint conditions hold trivially, and (F²−1)a = −a is compact by imprimitivity. The conjugate bimodule gives the inverse, since the two interior tensor products are the identity bimodules of A and B (our own explanation).
+**How the definition helps.** A acts on E by compact operators, so with F = 0 the operator (F²−1)a = −a is compact. The other two conditions hold trivially. The conjugate bimodule gives the inverse, since the two interior tensor products are the identity bimodules of A and B (our own explanation).
 
 **Paper or page:** [Notes on C\*-algebras](https://arxiv.org/abs/2505.17456). It says: “There exists a full Hilbert B-module and a faithful representation φ : A → 𝓛B(E) such that φ(A) = 𝒦B(E).”
 
@@ -880,15 +880,15 @@
 
 *True by definition. Confidence: medium.* MSC 19K56 (Index theory), 47A53, 46L80. arXiv math.OA, math.FA. Level 3: graduate.
 
-**Definition.** A bounded Fredholm operator T on a complex Hilbert space becomes invertible in the Calkin algebra, the bounded operators modulo the compact ones. Define ind(T) as the image of this invertible class under the boundary map K₁(Calkin) → K₀(compacts) ≅ ℤ, which is a group homomorphism.
+**Definition.** The Calkin algebra is the bounded operators on a complex Hilbert space modulo the compact ones. A bounded operator T is Fredholm if its class in the Calkin algebra is invertible. Define ind(T) as the image of this class under the boundary map K₁(Calkin) → K₀(compacts) ≅ ℤ, which is a group homomorphism.
 
 **Problem.** For Fredholm operators S and T, the index of ST is the index of S plus the index of T.
 
-**How the definition helps.** The class of ST in K₁ is the sum of the classes of S and T, and the boundary map is a homomorphism, so ind(ST) = ind(S) + ind(T). The Calkin boundary agrees with kernel dimension minus cokernel dimension (our own summary).
+**How the definition helps.** The class of ST in K₁ of the Calkin algebra is the sum of the classes of S and T. The boundary map is a group homomorphism, so ind(ST) = ind(S) + ind(T). The Calkin boundary agrees with kernel dimension minus cokernel dimension (our own summary).
 
 **Wikipedia:** [Operator K-theory](https://en.wikipedia.org/wiki/Operator_K-theory). It says: “The Fredholm index map appears in the 6-term exact sequence given by the Calkin algebra.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fredholm modules pair with projections to give integer indices
 
@@ -896,11 +896,11 @@
 
 *True by definition. Confidence: medium.* MSC 19K56 (Index theory), 19K33. arXiv math.KT, math.OA. Level 3: graduate.
 
-**Definition.** An even Fredholm module over A is a graded Hilbert space with an even representation of A and an odd self-adjoint bounded operator F such that \[F,a\] and (F²−1)a are compact for every a ∈ A. So, up to compact operators, F commutes with each a and F²a equals a.
+**Definition.** An even Fredholm module over A is a Hilbert space H₊ ⊕ H₋ with an even action of A and an odd self-adjoint operator F. Here A preserves H₊ and H₋, F is bounded and exchanges them, and \[F,a\] and (F²−1)a are compact for every a in A. So, up to compact operators, F commutes with each a and F²a equals a.
 
 **Problem.** For a projection p in A, let G be the part of F from H₊ to H₋. Then pGp, from pH₊ to pH₋, is Fredholm, and its index depends only on the classes of p in K₀(A) and of F in K⁰(A).
 
-**How the definition helps.** Modulo compacts, pG\*p inverts pGp, because F commutes with p and F²p equals p up to compacts (our own argument). Atkinson’s theorem gives Fredholmness, and homotopy invariance and additivity of the index make it depend only on the two classes, as in the Kasparov index pairing.
+**How the definition helps.** Modulo compacts, pG\*p inverts pGp, because F commutes with p and F²p equals p up to compacts (our own argument). Atkinson’s theorem then gives that pGp is Fredholm. Homotopy invariance and additivity of the index make it depend only on the two classes, as in the Kasparov index pairing.
 
 **nLab:** [Fredholm module](https://ncatlab.org/nlab/show/Fredholm+module). It says: “A Fredholm module defines a class in K-homology, hence in KK-theory.”
 
@@ -934,15 +934,15 @@
 
 *True by definition.* MSC 19K99 (K-theory and operator algebras), 46L80. arXiv math.OA, math.KT. Level 3: graduate.
 
-**Definition.** For a C\*-algebra A, the cone CA is the algebra of continuous A-valued paths on \[0,1\] that vanish at 0, and shrinking the paths contracts it. The suspension SA is the kernel of evaluation at 1 from CA onto A.
+**Definition.** For a C\*-algebra A, the cone CA is the algebra of continuous A-valued paths on \[0,1\] that vanish at 0. The suspension SA is the kernel of evaluation at 1 from CA onto A, so it consists of the paths that vanish at both ends.
 
 **Problem.** The boundary maps identify K₀(A) with K₁ of its suspension and K₁(A) with K₀ of its suspension.
 
-**How the definition helps.** The exact sequence 0 → SA → CA → A → 0 (our own) gives a six-term exact sequence of K-groups. The K-groups of the contractible cone are zero, so exactness makes each boundary map an isomorphism.
+**How the definition helps.** The exact sequence 0 → SA → CA → A → 0 gives a six-term exact sequence of K-groups (our own). Shrinking the paths contracts the cone, so the K-groups of the cone are zero. Exactness then makes each boundary map an isomorphism.
 
 **Paper or page:** [Notes on C★-algebras](https://arxiv.org/abs/2505.17456v1), [Notes on C★-algebras](https://arxiv.org/abs/2505.17456v1). It says: “The cone CA is contractible. Hence K₀(CA) = 0 and K₁(CA) = 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Paths kill scalar operator K₁
 
@@ -950,15 +950,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 19K99 (K-theory and operator algebras), 19B99. arXiv math.OA, math.KT. Level 3: graduate.
 
-**Definition.** Operator K₁ of ℂ takes unitary matrices, enlarged by identity blocks, up to continuous paths, so a unitary joined to the identity by a path is zero. Algebraic K₁ of ℂ takes invertible matrices, enlarged the same way, modulo commutators, with no paths allowed.
+**Definition.** Operator K₁ of ℂ consists of unitary matrices, enlarged by identity blocks, up to continuous paths of unitary matrices. Algebraic K₁ of ℂ consists of invertible matrices, enlarged the same way, modulo commutators, with no paths allowed.
 
 **Problem.** Operator K₁ of ℂ is zero, while algebraic K₁ of ℂ is the nonzero multiplicative group of complex numbers.
 
-**How the definition helps.** Diagonalize a unitary and rotate each eigenvalue along the circle to 1, so every unitary is joined to the identity (our own calculation). For algebraic K₁ of a field, the determinant identifies the group with the nonzero scalars, so −1 survives.
+**How the definition helps.** Diagonalize a unitary and rotate each eigenvalue along the circle to 1, so a path joins every unitary to the identity (our own calculation). For algebraic K₁ of a field, the determinant identifies the group with the nonzero scalars, so −1 survives.
 
 **Wikipedia:** [Operator K-theory](https://en.wikipedia.org/wiki/Operator_K-theory), [Algebraic K-theory](https://en.wikipedia.org/wiki/Algebraic_K-theory). It says: “K₁(A) is the abelianization of the infinite general linear group”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The circle unitary represents operator K₁
 
@@ -974,7 +974,7 @@
 
 **Paper or page:** [Notes on C★-algebras](https://arxiv.org/abs/2505.17456v1). It says: “The algebra of continuous functions on the circle 𝕋 denoted C(𝕋) is the universal C★-algebra generated by u such that u\*u = uu\* = 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining Todd classes through K-theory Thom classes makes Thom Riemann–Roch immediate
 
@@ -986,7 +986,7 @@
 
 **Problem.** For every x ∈ K(X), ch(φ<sub>K</sub>(x)) = φ<sub>H</sub>(ch(x) ∪ Td(V)), where Td(V) is the class defined above. A computation on line bundles shows that Td(V) is a Todd-type power series in the Chern roots of V.
 
-**How the definition helps.** Both Thom isomorphisms multiply a pulled-back class by a Thom class, and ch is multiplicative and natural. So ch(φ<sub>K</sub>(x)) = π\*ch(x)·ch(th(V)) = φ<sub>H</sub>(ch(x)·Td(V)) in one line (our own). The work moves into the line bundle computation and the splitting principle, cited by the nLab as Karoubi, Chapter V, Theorem 4.4. Conventions matter: the Koszul Thom class from exterior powers of the dual bundle gives Td(V)⁻¹, the product of (1 − e<sup>(−xᵢ)</sup>)/xᵢ (our own).
+**How the definition helps.** Both Thom isomorphisms multiply a pulled-back class by a Thom class, and ch is multiplicative and natural. So ch(φ<sub>K</sub>(x)) = π\*ch(x)·ch(th(V)) = φ<sub>H</sub>(ch(x)·Td(V)) in one line (our own). The work moves into the line bundle computation and the splitting principle. Conventions matter: the Koszul Thom class from exterior powers of the dual bundle gives Td(V)⁻¹, the product of (1 − e<sup>(−xᵢ)</sup>)/xᵢ (our own).
 
 **nLab:** [rational Todd class is Chern character of Thom class](https://ncatlab.org/nlab/show/rational+Todd+class+is+Chern+character+of+Thom+class). It says: “the Todd class Td(V) ∈ Hᵉᵛ(X; ℚ) of V in rational cohomology equals the Chern character ch of the Thom class th(V) ∈ K(Th(V)) in the complex topological K-theory of the Thom space Th(V)”
 
@@ -1000,15 +1000,15 @@
 
 *True by definition. Confidence: medium.* MSC 19L10 (Riemann-Roch theorems, Chern characters), 55N15. arXiv math.AT, math.KT. Level 3: graduate.
 
-**Definition.** For an abelian group G, rationalization G → G ⊗ ℚ sends g to g ⊗ 1, and its kernel is exactly the elements killed by some nonzero integer (our own). The Chern character factors through rationalization, and for finite CW complexes it identifies K⁰(X) ⊗ ℚ with even rational cohomology.
+**Definition.** The Chern character ch is a ring homomorphism from K⁰(X) to the even rational cohomology of X. Rationalization of an abelian group G is the map G → G ⊗ ℚ that sends g to g ⊗ 1.
 
 **Problem.** On a finite cell complex, the kernel of the Chern character on K⁰ consists exactly of classes killed by some nonzero integer.
 
-**How the definition helps.** The rational Chern character is an isomorphism, so the kernel of the Chern character is the kernel of rationalization (our own proof). That kernel is the torsion of K⁰(X).
+**How the definition helps.** The target of ch is a rational vector space, so ch factors through the rationalization of K⁰(X). For a finite cell complex the induced map from K⁰(X) ⊗ ℚ to even rational cohomology is an isomorphism. So the kernel of ch is the kernel of rationalization (our own proof). The kernel of rationalization is exactly the elements killed by some nonzero integer (our own).
 
 **nLab:** [Chern character](https://ncatlab.org/nlab/show/Chern+character). It says: “there is a canonical localization map”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Characterizing Adams operations by line bundles makes them compose multiplicatively
 
@@ -1016,7 +1016,7 @@
 
 *True by definition.* MSC 19L20 (J-homomorphism, Adams operations), 55S25. arXiv math.AT. Level 3: graduate.
 
-**Definition.** For each positive integer k, define ψᵏ on complex K⁰ as the unique natural ring endomorphism sending every line bundle class \[L\] to \[L⊗ᵏ\].
+**Definition.** For k ≥ 1, the Adams operation ψᵏ on complex K⁰ is the unique natural ring endomorphism sending each line bundle class \[L\] to \[L⊗ᵏ\].
 
 **Problem.** On complex K-theory of finite CW complexes, ψᵐ ∘ ψⁿ = ψᵐⁿ.
 
@@ -1054,7 +1054,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 19L47 (Equivariant K-theory). arXiv math.KT. Level 3: graduate.
 
-**Definition.** The representation ring of the circle is ℤ\[x,x⁻¹\], where x is the standard character. Its ideal I of dimension-zero differences is generated by c = x − 1, and the I-adic completion is the inverse limit of the quotients modulo the powers of I.
+**Definition.** The representation ring of the circle is ℤ\[x,x⁻¹\], where x is the standard character. Its ideal I of dimension-zero differences is generated by c = x − 1. The I-adic completion is the inverse limit of the quotients modulo the powers of I.
 
 **Problem.** The degree-zero complex K-ring of the classifying space BS¹ = ℂP<sup>∞</sup> is the I-adic completion of the representation ring of the circle. This completion is the power series ring ℤ\[\[c\]\], where c is the universal line bundle minus the trivial line.
 
@@ -1072,11 +1072,11 @@
 
 *True by definition.* MSC 19L47 (Equivariant K-theory), 19A22. arXiv math.AT, math.KT. Level 3: graduate.
 
-**Definition.** For a compact Lie group G acting on X, K⁰<sub>G</sub>(X) takes formal differences of complex G-bundles, finite-rank vector bundles on which G acts by linear maps between fibers, covering its action on X. Over a point, such a bundle is one vector space with a linear G-action, that is, a representation.
+**Definition.** Let a compact Lie group G act on a space X. A G-bundle is a complex vector bundle of finite rank on which G acts by linear maps between fibers, covering its action on X. Equivariant K-theory K⁰<sub>G</sub>(X) is the ring of formal differences of G-bundles.
 
 **Problem.** For a compact Lie group G, equivariant K-theory of a point is the complex representation ring R(G). R(G) consists of formal differences of finite-dimensional complex representations.
 
-**How the definition helps.** Over a point, G-bundles with their direct sums and tensor products are exactly representations with theirs, so the two rings agree. The nLab says that this follows immediately from the elementary definition.
+**How the definition helps.** Over a point, a G-bundle is one vector space with a linear G-action, that is, a representation. Direct sums and tensor products of G-bundles are then those of representations, so the two rings agree.
 
 **nLab:** [equivariant K-theory](https://ncatlab.org/nlab/show/equivariant+K-theory). It says: “a G-equivariant vector bundle over the point is manifestly just a linear representation of G on a complex vector space”
 
@@ -1090,11 +1090,11 @@
 
 *Rules out counterexamples.* MSC 19L47 (Equivariant K-theory), 55N91. arXiv math.AT, math.KT. Level 3: graduate.
 
-**Definition.** An equivariant complex vector bundle has a group action by linear maps between fibers, covering the action on the base, and equivariant K⁰ takes formal differences of these bundles. An action is free when only the identity fixes any point, so no nonidentity element maps a fiber to itself.
+**Definition.** An equivariant complex vector bundle has a group action by linear maps between fibers, covering the action on the base. Equivariant K⁰ takes formal differences of these bundles. An action is free when only the identity fixes any point, so no nonidentity element maps a fiber to itself.
 
 **Problem.** For a finite group acting freely on a compact Hausdorff space, equivariant K⁰ equals ordinary K⁰ of the orbit space.
 
-**How the definition helps.** Freeness gives each point a trivializing neighborhood disjoint from its nonidentity translates, so the quotient bundle is locally trivial and pulls back to the original (our own explanation). Quotient and pullback respect direct sums, so they identify the two K⁰ groups (our own explanation). At a fixed point this fails, since the trivial and sign lines of the order-two group are different equivariant bundles over the same line.
+**How the definition helps.** Freeness gives each point a neighborhood disjoint from its nonidentity translates, on which the bundle is trivial (our own explanation). So the quotient bundle over the orbit space is locally trivial, and it pulls back to the original bundle. Quotient and pullback respect direct sums, so they identify the two K⁰ groups (our own explanation). At a fixed point this fails: the trivial and sign representations of the order-two group are different equivariant line bundles over the point.
 
 **nLab:** [equivariant K-theory](https://ncatlab.org/nlab/show/equivariant+K-theory). It says: “equivariant K-theory is given by equivalence classes of virtual equivariant bundles”
 
@@ -1108,11 +1108,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19L47 (Equivariant K-theory). arXiv math.KT. Level 3: graduate.
 
-**Definition.** For a compact Lie group G and closed subgroup H, a G-equivariant complex vector bundle on G∕H has G acting linearly between fibers. G carries the identity fiber to every other fiber, and H acts on the identity fiber itself.
+**Definition.** Let G be a compact Lie group and H a closed subgroup. A G-equivariant complex vector bundle on G∕H is a vector bundle on which G acts by linear maps between fibers, covering its action on G∕H. The G-equivariant K-ring of G∕H is the ring of formal differences of these bundles.
 
 **Problem.** For a closed subgroup H, the G-equivariant K-ring of G∕H is the complex representation ring of H.
 
-**How the definition helps.** So one fiber with its H-action determines the whole bundle (our own explanation). Conversely, an H-representation V gives the bundle G ×<sub>H</sub> V, the quotient of G × V by (gh, v) \~ (g, hv). These constructions are inverse and respect direct sums and tensor products.
+**How the definition helps.** G carries the fiber over the identity coset to every other fiber, and H maps that fiber to itself. So this one fiber with its H-action determines the whole bundle (our own explanation). Conversely, an H-representation V gives the bundle G ×<sub>H</sub> V, the quotient of G × V by (gh, v) \~ (g, hv). These constructions are inverse and respect direct sums and tensor products.
 
 **nLab:** [equivariant K-theory](https://ncatlab.org/nlab/show/equivariant+K-theory). It says: “The G-equivariant K-theory of a coset space G/H, for H ⊂ G a closed subgroup, is isomorphic to the H-equivariant K-theory of the point”
 
@@ -1186,7 +1186,7 @@
 
 *True by definition.* MSC 19L99 (Topological K-theory). arXiv math.KT. Level 3: graduate.
 
-**Definition.** For a connected pointed finite CW complex X, reduced complex K-theory is the set of based homotopy classes of based maps X → BU, the space that classifies stable complex bundles. A map f pulls a class back by composing with f (our own).
+**Definition.** For a connected pointed finite CW complex X, reduced complex K-theory is the set of based homotopy classes of based maps X → BU. Here BU is the space that classifies stable complex bundles. A map f pulls a class back by composing with f (our own).
 
 **Problem.** Based homotopic maps between connected pointed finite cell complexes induce the same pullback on reduced complex K-theory.
 
@@ -1194,7 +1194,7 @@
 
 **Paper or page:** [Topological K-Theory of Complex Projective Spaces](https://arxiv.org/abs/1303.3959). It says: “For any finite CW complex X, K̃(X) is equal to the set of homotopic maps from X to BU.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Clutching classifies sphere bundles stably
 
@@ -1202,17 +1202,17 @@
 
 *Makes the theorem clean to state or prove.* MSC 19L99 (Topological K-theory), 55R50. arXiv math.AT, math.KT. Level 3: graduate.
 
-**Definition.** A stable complex bundle on the two-sphere comes from gluing trivial bundles over the two hemispheres along a loop of unitary matrices on the equator, up to homotopy of the loop and adding identity blocks. The determinant of the loop has a winding number, and block sums add winding numbers.
+**Definition.** The clutching construction glues trivial complex bundles over the two hemispheres of the two-sphere along a loop of unitary matrices on the equator. The winding number of such a loop is the winding number of its determinant, a loop of nonzero complex numbers.
 
 **Problem.** The reduced group of virtual complex bundles of rank zero on the two-sphere is ℤ. A Hopf line, the bundle of lines over the complex projective line, minus a trivial line generates it.
 
-**How the definition helps.** Clutching identifies stable classes with stabilized equatorial loops, and the determinant identifies their homotopy classes with ℤ (our own calculation). A Hopf line has winding number ±1, depending on orientation, so its reduced class generates.
+**How the definition helps.** Clutching identifies stable classes with loops of unitary matrices up to homotopy and adding identity blocks. The winding number identifies these classes of loops with ℤ (our own calculation). Block sums add winding numbers, so this is a group isomorphism. A Hopf line has winding number ±1, depending on orientation, so its reduced class generates.
 
 **nLab:** [clutching construction](https://ncatlab.org/nlab/show/clutching+construction). It says: “and one single transition function on that equator Sⁿ⁻¹ → G.”
 
 **Paper or page:** [Topological K-Theory of Complex Projective Spaces](https://arxiv.org/abs/1303.3959v1). It says: “where γ = ζ − 1̃, ζ is the Hopf bundle”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Collapsing the subspace gives excision
 
@@ -1228,7 +1228,7 @@
 
 **nLab:** [topological K-theory](https://ncatlab.org/nlab/show/topological+K-theory). It says: “K(X,A) ≔ K̃(X/A).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Variable ranks capture projective modules
 
@@ -1254,15 +1254,15 @@
 
 *True by definition.* MSC 19A49 (K<sub>0</sub> of other rings), 13C10. arXiv math.KT. Level 4: research.
 
-**Definition.** A finite projective module over R is the image of an idempotent matrix, one with e² = e, and K₀ takes formal differences of these modules under direct sum. So lifting a module from R/I to R means lifting one idempotent matrix.
+**Definition.** A finite projective module over a ring R is the image of an idempotent matrix e over R, one with e² = e. K₀(R) is the group of formal differences of these modules under direct sum.
 
 **Problem.** Let I be an ideal in a commutative ring R such that some power of I is zero. Reduction gives K₀(R) ≅ K₀(R/I).
 
-**How the definition helps.** Idempotents lift across nilpotent ideals, so every module over R/I lifts (our own proof). Two lifts are isomorphic, since a lifted isomorphism composed with a lifted inverse is the identity plus a nilpotent map. So reduction is a bijection on module classes and hence on K₀.
+**How the definition helps.** Lifting a module from R/I to R means lifting one idempotent matrix, and idempotents lift across nilpotent ideals, so every module over R/I lifts (our own proof). Two lifts are isomorphic, since a lifted isomorphism composed with a lifted inverse is the identity plus a nilpotent map. So reduction is a bijection on module classes and hence on K₀.
 
 **Paper or page:** [Algebra](https://stacks.math.columbia.edu/tag/0D47). It says: “Then there exists a finite projective R-module P such that P/IP ≅ P̄.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Steinberg kernels give second homology
 
@@ -1270,7 +1270,7 @@
 
 *True by definition.* MSC 19C09 (Central extensions and Schur multipliers). arXiv math.KT. Level 4: research.
 
-**Definition.** For a unital ring, let E be the stable group generated by elementary matrices. The stable Steinberg group is the universal central extension of E, whose map onto E has central kernel and maps uniquely over E to every central extension.
+**Definition.** For a unital ring, let E be the stable group generated by elementary matrices. A central extension of E is a group mapping onto E with central kernel. The stable Steinberg group is the universal central extension: it maps uniquely over E to every central extension.
 
 **Problem.** The kernel of the stable Steinberg extension of a unital ring is the second integral homology of its stable elementary matrix group.
 
@@ -1280,7 +1280,7 @@
 
 **Wikipedia:** [Steinberg group (K-theory)](https://en.wikipedia.org/wiki/Steinberg_group_%28K-theory%29). It says: “Equivalently, it is the Schur multiplier of the group of elementary matrices, so it is also a homology group”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### An acyclic map to an E₁-group is a plus construction
 
@@ -1288,11 +1288,11 @@
 
 *True by definition. Confidence: medium.* MSC 19D06 (Q- and plus-constructions), 55P48. arXiv math.AT, math.KT. Level 4: research.
 
-**Definition.** A map is acyclic when its homotopy fibers have the integral homology of a point, and such a map is onto on π₁ with perfect kernel, one equal to its own commutator subgroup. The plus construction X → X⁺ is the acyclic map whose kernel on π₁ is the largest perfect subgroup of π₁(X).
+**Definition.** A map is acyclic when its homotopy fibers have the integral homology of a point. A group is perfect if it equals its own commutator subgroup. The plus construction X → X⁺ is the acyclic map whose kernel on π₁ is the largest perfect subgroup of π₁(X).
 
-**Problem.** If X → Y is an acyclic map and Y is an E₁-group, then Y is a model for the plus construction X⁺.
+**Problem.** Let X → Y be an acyclic map, where Y is an E₁-group, a space with a homotopy-associative multiplication and inverses. Then Y is a model for the plus construction X⁺.
 
-**How the definition helps.** An E₁-group, a space with homotopy-associative multiplication and inverses, has abelian fundamental group, so every perfect subgroup of π₁(X) maps to zero. So the perfect kernel contains the largest perfect subgroup and therefore equals it, which makes Y a model for X⁺ (our own argument).
+**How the definition helps.** An acyclic map is onto on π₁ with perfect kernel. An E₁-group has abelian fundamental group, so every perfect subgroup of π₁(X) maps to zero. So the perfect kernel contains the largest perfect subgroup and therefore equals it, which makes Y a model for X⁺ (our own argument).
 
 **Paper or page:** [Group completion via the action ∞-category](https://arxiv.org/abs/2405.12118). It says: “Let X → Y be an acyclic map with Y an E₁-group. Then Y is a model for the plus construction of X.”
 
@@ -1306,11 +1306,11 @@
 
 *True by definition.* MSC 19D06 (Q- and plus-constructions). arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** A map is acyclic if its homotopy fibers have the integral homology of a point, and a space is local if mapping into it turns acyclic maps into equivalences. The plus map X → X⁺ is the universal map to a local space, and any acyclic map to a local space is that map (our own).
+**Definition.** A map is acyclic if its homotopy fibers have the integral homology of a point. A space is local if mapping into it turns acyclic maps into equivalences. The plus map X → X⁺ is the universal map from X to a local space.
 
 **Problem.** For connected cell complexes X and Y, the canonical map (X × Y)⁺ → X⁺ × Y⁺ is a homotopy equivalence.
 
-**How the definition helps.** X⁺ × Y⁺ is local, since maps into a product are pairs of maps. The product map from X × Y has products of acyclic fibers as fibers, and these are acyclic by the Künneth theorem. So it is an acyclic map to a local space, hence it is (X × Y)⁺ (our own proof).
+**How the definition helps.** An acyclic map to a local space is the plus map (our own). The space X⁺ × Y⁺ is local, since maps into a product are pairs of maps. The product map from X × Y has products of acyclic fibers as fibers, and these are acyclic by the Künneth theorem. So it is an acyclic map to a local space, hence it is the plus map of X × Y (our own proof).
 
 **Paper or page:** [Group completion via the action ∞-category](https://arxiv.org/abs/2405.12118). It says: “It is the Bousfield localization with respect to the class of acyclic maps.”
 
@@ -1325,7 +1325,7 @@
 
 *True by definition.* MSC 19D06 (Q- and plus-constructions). arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** Call a map acyclic if its homotopy fibers have the integral homology of a point, and call a space local if mapping into it turns acyclic maps into equivalences. Define X⁺ by the universal map from X to a local space, so X⁺ is itself local.
+**Definition.** A map is acyclic if its homotopy fibers have the integral homology of a point. A space is local if mapping into it turns acyclic maps into equivalences. The plus map X → X⁺ is the universal map from X to a local space, so X⁺ is itself local.
 
 **Problem.** For a connected cell complex X, the plus map from X⁺ to (X⁺)⁺ is a homotopy equivalence.
 
@@ -1344,11 +1344,11 @@
 
 *True by definition.* MSC 19D06 (Q- and plus-constructions). arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** Let BG have fundamental group G and contractible universal cover, and let P be a perfect normal subgroup, one generated by its own commutators. The relative plus map BG → BG⁺ induces the quotient G → G/P on π₁ and preserves homology with every local coefficient module over ℤ\[G/P\], including ℤ\[G/P\] itself.
+**Definition.** Let BG have fundamental group G and contractible universal cover, and let P be a perfect normal subgroup, one generated by its own commutators. The plus map BG → BG⁺ for P induces G → G/P on π₁ and preserves homology with coefficients in every module over ℤ\[G/P\].
 
 **Problem.** The universal cover of BG⁺ has the integral homology of BP. In particular, π₂(BG⁺) ≅ H₂(P, ℤ).
 
-**How the definition helps.** With coefficients in ℤ\[G/P\], the homology of BG is that of its cover BP, and the homology of BG⁺ is that of its universal cover (our own calculation). The universal cover is simply connected with the same π₂, so Hurewicz gives π₂(BG⁺) ≅ H₂(P, ℤ).
+**How the definition helps.** With coefficients in ℤ\[G/P\], the homology of BG is that of its cover BP (our own calculation). With the same coefficients, the homology of BG⁺ is that of its universal cover. The universal cover is simply connected with the same π₂, so Hurewicz gives π₂(BG⁺) ≅ H₂(P, ℤ).
 
 **Paper or page:** [Quillen's Plus Construction and the D(2) problem](https://arxiv.org/abs/2308.12541). It says: “induces the quotient map E → E/K on fundamental groups and H∗(𝒦ε⁺, 𝒦ε; M) = 0 for all left modules M over ℤ\[E/K\].”
 
@@ -1363,11 +1363,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19D10 (Algebraic K-theory of spaces), 19J05. arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** Let X be connected and finitely dominated, meaning a homotopy retract of a finite cell complex. Then the constant sphere system, with the sphere spectrum at every point and identity transport, is a compact local system (our own) and so has a class in π₀A(X).
+**Definition.** A(X) is the algebraic K-theory of compact local systems of spectra on X. A space X is finitely dominated if it is a homotopy retract of a finite cell complex. The constant sphere system has the sphere spectrum at every point and identity transport.
 
-**Problem.** Under π₀A(X) ≅ K₀(ℤ\[π₁X\]), the constant sphere class lifts Wall’s finiteness obstruction. Its image modulo the rank-one free module vanishes exactly when X has the homotopy type of a finite cell complex.
+**Problem.** Let X be connected and finitely dominated, and identify π₀A(X) with K₀(ℤ\[π₁X\]). The class of the constant sphere system is zero modulo free modules exactly when X is homotopy equivalent to a finite cell complex.
 
-**How the definition helps.** Linearization sends this class to the class of the universal-cover chains, a finite projective complex over ℤ\[π₁X\] (our own explanation). The alternating sum of its projective modules modulo the free class is Wall’s obstruction, and Wall’s finiteness theorem gives the vanishing criterion.
+**How the definition helps.** Finite domination makes the constant sphere system compact, so it has a class in π₀A(X) (our own). Linearization sends this class to the class of the universal-cover chains, a finite projective complex over ℤ\[π₁X\] (our own explanation). The alternating sum of its projective modules modulo the free class is Wall’s obstruction, and Wall’s finiteness theorem gives the vanishing criterion.
 
 **nLab:** [Wall's finiteness obstruction](https://ncatlab.org/nlab/show/Wall%27s+finiteness+obstruction). It says: “the vanishing of Wall's finiteness obstruction is a necessary and sufficient condition for this to happen.”
 
@@ -1381,11 +1381,11 @@
 
 *True by definition.* MSC 19D10 (Algebraic K-theory of spaces). arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** A(X) is the algebraic K-theory of compact objects in Fun(X,Sp), the spectrum-valued local systems on X, where L is compact if Map(L,−) preserves filtered colimits. For f ∶ X → Y, pushforward is left Kan extension along f, the left adjoint of restriction, and restriction preserves filtered colimits.
+**Definition.** A(X) is the algebraic K-theory of compact objects in Fun(X,Sp), the spectrum-valued local systems on X, where L is compact if Map(L,−) preserves filtered colimits. For a map f ∶ X → Y, pushforward is left Kan extension along f, the left adjoint of restriction along f.
 
 **Problem.** Every map f induces a covariant map A(X) → A(Y). Composable maps induce the composite map up to the natural coherent homotopies.
 
-**How the definition helps.** A left adjoint whose right adjoint preserves filtered colimits sends compact objects to compact objects. Left Kan extensions compose coherently, so algebraic K-theory gives the asserted maps (our own proof).
+**How the definition helps.** Restriction preserves filtered colimits, and a left adjoint whose right adjoint preserves filtered colimits sends compact objects to compact objects. So pushforward sends compact local systems to compact local systems. Left Kan extensions compose coherently, so algebraic K-theory gives the asserted maps (our own proof).
 
 **nLab:** [A-theory](https://ncatlab.org/nlab/show/A-theory). It says: “hence is the K-theory of the parametrized spectra over X”
 
@@ -1400,11 +1400,11 @@
 
 *True by definition.* MSC 19D10 (Algebraic K-theory of spaces). arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** A local system of spectra on X is a functor from its fundamental ∞-groupoid to spectra, and L is compact if Map(L,−) preserves filtered colimits. A(X) is the algebraic K-theory of compact local systems, and on a disjoint union a local system is a tuple of systems on the parts.
+**Definition.** A local system of spectra on X is a functor from its fundamental ∞-groupoid to spectra, and L is compact if Map(L,−) preserves filtered colimits. A(X) is the algebraic K-theory of the compact local systems on X.
 
 **Problem.** For a finite disjoint union of spaces, A-theory is the product of the A-theory spectra of the parts.
 
-**How the definition helps.** Mapping spaces of tuples are products, and finite products commute with filtered colimits, so a finite tuple is compact exactly when each entry is (our own proof). Algebraic K-theory preserves finite products, which gives the splitting.
+**How the definition helps.** On a disjoint union, a local system is a tuple of local systems on the parts. Mapping spaces of tuples are products, and finite products commute with filtered colimits, so a finite tuple is compact exactly when each entry is (our own proof). Algebraic K-theory preserves finite products, which gives the splitting.
 
 **nLab:** [A-theory](https://ncatlab.org/nlab/show/A-theory). It says: “hence is the K-theory of the parametrized spectra over X”
 
@@ -1442,7 +1442,7 @@
 
 **Problem.** Let X be connected with fundamental group G. The first homotopy group of this cofiber is the classical Whitehead group, K₁(ℤ\[G\]) modulo the classes of the units ±g.
 
-**How the definition helps.** Assembly is split injective on π₀, split by augmentation, so π₁ of the cofiber is the cokernel of assembly on π₁. Under linearization, the image of assembly on π₁ is generated by \[−1\] from the sign and \[g\] from the loops in X, which gives the quotient (our own explanation).
+**How the definition helps.** Assembly is split injective on π₀, split by augmentation, so π₁ of the cofiber is the cokernel of assembly on π₁. Linearization identifies π₁A(X) with K₁(ℤ\[G\]) (our own). There the image of assembly is generated by \[−1\] from the sign and \[g\] from the loops in X, which gives the quotient (our own explanation).
 
 **Wikipedia:** [Algebraic K-theory](https://en.wikipedia.org/wiki/Algebraic_K-theory). It says: “The Whitehead group was later discovered to be a quotient of K₁(ℤπ)”
 
@@ -1457,11 +1457,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19D10 (Algebraic K-theory of spaces). arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** For a connected based space X, A(X) is the K-theory of compact spectrum-valued local systems on X. Push the sphere spectrum forward from the basepoint by left Kan extension, so maps out of the result evaluate a system at the basepoint, which preserves filtered colimits and detects equivalences.
+**Definition.** For a connected based space X, A(X) is the K-theory of compact spectrum-valued local systems on X. Let L be the local system obtained by pushing the sphere spectrum forward from the basepoint by left Kan extension.
 
 **Problem.** A(X) is the algebraic K-theory of the ring spectrum Σ∞₊ΩX. The subscript plus adjoins a disjoint basepoint before suspension, and loop concatenation supplies multiplication.
 
-**How the definition helps.** So this system is a compact generator, and its endomorphism ring is Σ∞₊ΩX with loop multiplication, up to the opposite convention. The compact generator theorem identifies compact systems with perfect modules over that ring, which gives the K-theory (our own explanation).
+**How the definition helps.** Maps out of L evaluate a local system at the basepoint, and evaluation preserves filtered colimits and detects equivalences. So L is a compact generator, and its endomorphism ring is Σ∞₊ΩX with loop multiplication, up to the opposite convention. The compact generator theorem identifies compact systems with perfect modules over that ring, which gives the K-theory (our own explanation).
 
 **nLab:** [A-theory](https://ncatlab.org/nlab/show/A-theory). It says: “is the algebraic K-theory of the suspension spectrum Σ∞₊(ΩX) of the loop space ΩX”
 
@@ -1477,11 +1477,11 @@
 
 *True by definition.* MSC 19D10 (Algebraic K-theory of spaces). arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** Excisive A-theory of X is the smash product of A(∗), Waldhausen’s algebraic K-theory spectrum of a point, with the suspension spectrum Σ∞₊X. Both steps, taking Σ∞₊ and smashing with a fixed spectrum, preserve homotopy pushouts.
+**Definition.** Excisive A-theory of X is the smash product of A(∗), Waldhausen’s algebraic K-theory spectrum of a point, with the suspension spectrum Σ∞₊X. Here Σ∞₊X is the suspension spectrum of X with a disjoint basepoint added.
 
 **Problem.** Gluing spaces by a homotopy pushout gives a homotopy pushout in excisive A-theory. The homotopy groups fit into the long exact sequence for the two pieces, their overlap and their union.
 
-**How the definition helps.** So a homotopy pushout of spaces goes to a homotopy pushout of spectra (our own proof). Passing to homotopy groups gives the Mayer–Vietoris exact sequence.
+**How the definition helps.** Both steps, taking Σ∞₊ and smashing with a fixed spectrum, preserve homotopy pushouts. So a homotopy pushout of spaces goes to a homotopy pushout of spectra (our own proof). Passing to homotopy groups gives the Mayer–Vietoris exact sequence.
 
 **Wikipedia:** [Algebraic K-theory](https://en.wikipedia.org/wiki/Algebraic_K-theory). It says: “Consideration of these questions led Waldhausen to introduce his algebraic K-theory of spaces.”
 
@@ -1497,11 +1497,11 @@
 
 *Rules out counterexamples.* MSC 19D10 (Algebraic K-theory of spaces). arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** A spectrum-valued local system L is compact if Map(L,−) preserves filtered colimits of local systems. Taking the colimit over the base then sends compact systems to compact spectra, since its right adjoint, the constant system, preserves filtered colimits (our own).
+**Definition.** A spectrum-valued local system L on a space is compact if Map(L,−) preserves filtered colimits of local systems.
 
 **Problem.** The constant sphere local system on the classifying space of the group C₂ of order two is not compact. Its value at every point is a finite spectrum.
 
-**How the definition helps.** The colimit of the constant sphere over BC₂ is Σ∞₊BC₂, and BC₂ is infinite real projective space, with nonzero mod-two homology in every degree. A compact spectrum has bounded homology, so the system is not compact (our own argument).
+**How the definition helps.** Taking the colimit over the base sends compact systems to compact spectra, since its right adjoint, the constant system, preserves filtered colimits (our own). The colimit of the constant sphere over BC₂ is Σ∞₊BC₂, and BC₂ is infinite real projective space, with nonzero mod-two homology in every degree. A compact spectrum has bounded homology, so the system is not compact (our own argument).
 
 **nLab:** [A-theory](https://ncatlab.org/nlab/show/A-theory). It says: “hence is the K-theory of the parametrized spectra over X”
 
@@ -1535,11 +1535,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19D35 (Negative K-theory, NK and Nil), 18F25. arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** For an additive category 𝒜 with automorphism Φ, use the nonconnective K-theory K∞ from Bass delooping. It does not change when one adjoins the images of all idempotents, since that inclusion is cofinal.
+**Definition.** The nonconnective K-theory K∞(𝒜) of an additive category 𝒜 is a spectrum whose homotopy groups are the K-groups of 𝒜 in all degrees, negative ones included. Bass's delooping construction builds it, and in degrees at least 1 it agrees with ordinary K-theory (our own).
 
-**Problem.** For every additive category 𝒜, the nonconnective K-theory K∞ of a twisted Laurent extension of 𝒜 splits as a mapping torus term plus two Nil-terms. No idempotent completeness is needed, unlike the connective version.
+**Problem.** Let Φ be an automorphism of an additive category 𝒜, and let 𝒜\_Φ\[t,t⁻¹\] be its twisted Laurent category. Then K∞(𝒜\_Φ\[t,t⁻¹\]) splits as a mapping torus term for the action of Φ on K∞(𝒜), plus two Nil-terms, with no idempotent completeness needed.
 
-**How the definition helps.** Since K∞ cannot see idempotent completion, idempotent completeness is not needed (our own interpretation). The nonconnective twisted Bass–Heller–Swan theorem supplies the mapping torus term and both Nil-terms.
+**How the definition helps.** The inclusion of 𝒜 into its idempotent completion is full and cofinal, and K∞ turns such an inclusion into an equivalence. So K∞ cannot see idempotent completion, and idempotent completeness is not needed (our own interpretation). The nonconnective twisted Bass–Heller–Swan theorem supplies the mapping torus term and both Nil-terms.
 
 **Paper or page:** [Vanishing of Nil-terms and negative K-theory for additive categories](https://arxiv.org/abs/2002.03412), [Vanishing of Nil-terms and negative K-theory for additive categories](https://arxiv.org/abs/2002.03412), [Vanishing of Nil-terms and negative K-theory for additive categories](https://arxiv.org/abs/2002.03412). It says: “Let I : 𝒜 → 𝒜′ be the inclusion of a full cofinal additive subcategory. … The induced map K∞(I) : K∞(𝒜) → K∞(𝒜′) is a weak homotopy equivalence.”
 
@@ -1590,11 +1590,11 @@
 
 *True by definition.* MSC 19D45 (Higher symbols, Milnor K-theory). arXiv math.KT. Level 4: research.
 
-**Definition.** In a field F of prime characteristic p, send a Milnor symbol {a₁,…,aₙ} modulo p to the wedge da₁/a₁ ∧ … ∧ daₙ/aₙ of logarithmic differentials. A wedge of n one-forms vanishes when n exceeds the dimension of the one-forms, which is d when \[F : Fᵖ\] = pᵈ.
+**Definition.** The differential dimension of a field F of prime characteristic p is the dimension d of its space of Kähler one-forms over F. Equivalently, F has degree pᵈ over its subfield Fᵖ of p-th powers.
 
-**Problem.** If F is of degree pᵈ over its subfield of p-th powers, its Milnor groups modulo p vanish in degrees greater than d. The group in degree d is nonzero.
+**Problem.** If a field F of prime characteristic p has differential dimension d, its Milnor K-groups modulo p vanish in degrees greater than d. The group in degree d is nonzero.
 
-**How the definition helps.** A p-basis b₁, …, b<sub>d</sub> of F gives a basis db₁, …, db<sub>d</sub> of the one-forms, so wedges of more than d forms vanish and the wedge of the db<sub>i</sub>/b<sub>i</sub> is nonzero (our own argument). The Bloch–Gabber–Kato theorem identifies Milnor K-theory modulo p with these logarithmic forms.
+**How the definition helps.** The Bloch–Gabber–Kato theorem embeds the Milnor K-group of degree n modulo p into the n-forms, by {a₁,…,aₙ} ↦ da₁/a₁ ∧ … ∧ daₙ/aₙ. The one-forms have dimension d, so every wedge of more than d of them vanishes (our own argument). A basis db₁, …, db<sub>d</sub> of the one-forms gives the nonzero wedge of the db<sub>i</sub>/b<sub>i</sub> in degree d (our own argument).
 
 **Paper or page:** [Brauer p-dimension of henselian discretely valued fields over characteristic p &gt; 0](https://arxiv.org/abs/2410.02938v1). It says: “\\phi ^n<sub>F</sub>:K<sup>M<sub>n</sub></sup>(F)/p\\rightarrow H<sup>n</sup>(F,\\mathbb {Z}/p(n))\\cong \\Omega ^n<sub>F,\\log </sub>”
 
@@ -1608,11 +1608,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19D45 (Higher symbols, Milnor K-theory). arXiv math.KT. Level 4: research.
 
-**Definition.** For a field F of characteristic different from two, invert η, the central element of degree −1, in the graded Milnor–Witt ring. Multiplication by η then identifies every degree with degree zero.
+**Definition.** The Milnor–Witt ring of a field F is generated by symbols \[a\] of degree 1, for a ∈ F×, and a central element η of degree −1. It is a graded ring, and its relations are omitted here. The η-inverted Milnor–Witt ring adjoins an inverse of η.
 
-**Problem.** The resulting graded ring is W(F)\[t,t⁻¹\], with t in degree one and η mapping to t⁻¹. The Witt ring W(F) identifies nonsingular symmetric forms up to adding hyperbolic planes.
+**Problem.** For a field F of characteristic different from two, the η-inverted Milnor–Witt ring is W(F)\[t,t⁻¹\], with t in degree one and η mapping to t⁻¹. Here W(F) is the Witt ring of nonsingular symmetric forms up to adding hyperbolic planes.
 
-**How the definition helps.** Morel computes every negative degree as W(F), with multiplication by η an isomorphism between them, so the localized degree-zero ring is W(F) (our own explanation). Then t = η⁻¹ generates the other degrees.
+**How the definition helps.** After η is inverted, multiplication by η identifies every degree with degree zero. Morel shows that every negative degree of the Milnor–Witt ring is W(F), and that η maps each isomorphically to the next. So the degree-zero part of the η-inverted ring is W(F) (our own explanation). Then t = η⁻¹ generates the other degrees.
 
 **Paper or page:** [Notes on Milnor-Witt K-theory](https://arxiv.org/abs/2305.18609v2). It says: “Let W(K)\[t,t⁻¹\] be the t-periodic ℤ-graded algebra with t a formal variable in degree 1.”
 
@@ -1646,9 +1646,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 19D45 (Higher symbols, Milnor K-theory). arXiv math.KT. Level 4: research.
 
-**Definition.** Let F have prime characteristic p, and call da/a, for nonzero a ∈ F, a logarithmic differential, where d is the Kähler differential over the prime field. In degree n ≥ 1, the logarithmic subgroup is the additive group of n-forms generated by wedges of n logarithmic differentials.
+**Definition.** Let F be a field of prime characteristic p. A logarithmic differential is a one-form da/a for nonzero a ∈ F, where d is the Kähler differential over the prime field. The logarithmic subgroup in degree n ≥ 1 is the additive group of n-forms generated by wedges of n logarithmic differentials.
 
-**Problem.** Sending a Milnor symbol to the wedge of the logarithmic differentials of its entries identifies degree n modulo p with this logarithmic subgroup.
+**Problem.** Send a Milnor symbol to the wedge of the logarithmic differentials of its entries. This map identifies the Milnor K-group of F in degree n modulo p with the logarithmic subgroup.
 
 **How the definition helps.** The map is onto by construction (our own). The product rule d(ab)/(ab) = da/a + db/b gives multilinearity, da ∧ d(1−a) = 0 gives the Steinberg relation, and characteristic p kills p. The Bloch–Gabber–Kato theorem gives injectivity modulo p.
 
@@ -1664,11 +1664,11 @@
 
 *Rules out counterexamples.* MSC 19D45 (Higher symbols, Milnor K-theory). arXiv math.KT. Level 4: research.
 
-**Definition.** For a discrete valuation with maximal ideal 𝔪 and residue field k, the twisted target uses the line L = (𝔪/𝔪²)∨. Its elements are x ⊗ ℓ for nonzero ℓ ∈ L, with x ⊗ uℓ = ⟨u⟩x ⊗ ℓ for each u ∈ k×, so rescaling ℓ costs the square class ⟨u⟩.
+**Definition.** Let a discrete valuation have maximal ideal 𝔪 and residue field k, and let L = (𝔪/𝔪²)∨ be the dual line over k. The Milnor–Witt K-group of k twisted by L consists of elements x ⊗ ℓ, for x in the untwisted group and nonzero ℓ ∈ L. They satisfy x ⊗ uℓ = ⟨u⟩x ⊗ ℓ for u ∈ k×, where ⟨u⟩ = 1 + η\[u\].
 
-**Problem.** The Milnor–Witt residue with this target is independent of the uniformizer. On a symbol starting with the uniformizer and followed by units, it gives the reduced unit symbol tensored with that dual basis.
+**Problem.** The Milnor–Witt residue with values in the group twisted by L does not depend on the uniformizer. For a uniformizer π and units uᵢ, it sends \[π\]\[u₁\]⋯\[uₙ\] to \[ū₁\]⋯\[ūₙ\] ⊗ ℓ, where ℓ ∈ L is dual to the class of π.
 
-**How the definition helps.** Replacing π by uπ multiplies the untwisted residue by ⟨ū⟩ and the dual basis by ū⁻¹, where ū is the reduction, and the twisting relation cancels the two (our own). Over ℝ((t)), untwisted residues of \[t\] for t and −t are ⟨1⟩ and ⟨−1⟩, so the twist is needed (our own example). The residue formula for a uniformizer followed by units gives the stated symbol.
+**How the definition helps.** Replacing π by uπ multiplies the untwisted residue by ⟨ū⟩ and the dual basis by ū⁻¹, where ū is the reduction of u (our own). The twisting relation turns ū⁻¹ into a second factor ⟨ū⟩, and ⟨ū⟩² = 1, so the two cancel (our own). Over ℝ((t)), untwisted residues of \[t\] for t and −t are ⟨1⟩ and ⟨−1⟩, so the twist is needed (our own example). The residue formula for a uniformizer followed by units gives the stated symbol.
 
 **Paper or page:** [Notes on Milnor-Witt K-theory](https://arxiv.org/abs/2305.18609v2). It says: “\\partial \_v:\\operatorname K<sup>MW</sup><sub>n</sub>(K) \\rightarrow \\operatorname K<sup>MW</sup><sub>n-1</sub>(\\kappa \_v,\\omega \_v)”
 
@@ -1683,11 +1683,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19D45 (Higher symbols, Milnor K-theory). arXiv math.KT. Level 4: research.
 
-**Definition.** In the Witt ring W of a field F of characteristic different from two, let I be the ideal of even-dimensional classes. The graded Witt ring has degree n part Iⁿ/Iⁿ⁺¹, with products taken in W and reduced modulo the next power of I.
+**Definition.** The Witt ring W of a field F of characteristic different from two consists of nonsingular symmetric forms up to adding hyperbolic planes. Let I be its ideal of even-dimensional classes. The graded Witt ring has degree n part Iⁿ/Iⁿ⁺¹, with products taken in W.
 
-**Problem.** Multiplying the binary classes gives a graded surjection from the Milnor K-ring modulo two onto the graded Witt ring. This map is an isomorphism.
+**Problem.** Send a Milnor symbol {a₁,…,aₙ} to the product of the classes 1 − ⟨aᵢ⟩, where ⟨a⟩ is the class of the one-dimensional form ax². This gives a ring isomorphism from the Milnor K-ring modulo two to the graded Witt ring.
 
-**How the definition helps.** With b(a) = 1 − ⟨a⟩, b(ac) = b(a) + b(c) − b(a)b(c), and the last term lies in I², so b is additive in I/I² (our own). Also b(a)b(1 − a) is hyperbolic and 2 lies in I, so the map is defined on Milnor K modulo two, and it is onto because binary classes generate I. The theorem of Orlov, Vishik and Voevodsky gives injectivity.
+**How the definition helps.** With b(a) = 1 − ⟨a⟩, b(ac) = b(a) + b(c) − b(a)b(c), and the last term lies in I², so b is additive in I/I² (our own). Also b(a)b(1 − a) is hyperbolic and 2 lies in I, so the map is defined on Milnor K modulo two. It is onto because the classes b(a) generate I. The theorem of Orlov, Vishik and Voevodsky gives injectivity.
 
 **Paper or page:** [Notes on Milnor-Witt K-theory](https://arxiv.org/abs/2305.18609v2). It says: “the map K× → I(K), u ↦ ⟨⟨u⟩⟩ induces a ring morphism”
 
@@ -1702,11 +1702,11 @@
 
 *Rules out counterexamples.* MSC 19D50 (Computations of higher K-theory of rings), 19E08. arXiv math.KT, math.AG. Level 4: research.
 
-**Definition.** For n ≥ 2, the mod-n K-groups of coherent sheaves on X are the homotopy groups of G(X)/n, the cofiber of multiplication by n on the K-theory spectrum G(X) of coherent sheaves. They see only classes modulo n and n-torsion, so divisible groups such as unit groups of algebraically closed fields contribute only roots of unity (our own).
+**Definition.** Let G(X) be the K-theory spectrum of coherent sheaves on a variety X, and let n ≥ 2. The mod-n K-groups of coherent sheaves on X are the homotopy groups of G(X)/n, the cofiber of multiplication by n on G(X).
 
 **Problem.** Let E/F be an extension of algebraically closed fields, X a variety over F, and n ≥ 2 invertible in F. Base change to E induces isomorphisms on all mod-n K-groups of coherent sheaves on X.
 
-**How the definition helps.** For ℚ̄ ⊂ ℂ, integral K₁ changes, since the unit groups have different cardinalities (our own). Modulo n it does not, since every unit has an nth root, both fields have the same nth roots of unity, and neither K₀ has n-torsion (our own). Suslin rigidity gives the comparison for varieties in every degree.
+**How the definition helps.** Mod-n K-groups see only classes modulo n and n-torsion, so the divisible unit group of an algebraically closed field contributes only its roots of unity (our own). For ℚ̄ ⊂ ℂ, integral K₁ changes, since the unit groups have different cardinalities (our own). Modulo n it does not, since every unit has an nth root and neither K₀ has n-torsion (our own). Suslin rigidity gives the comparison for varieties in every degree.
 
 **Wikipedia:** [Rigidity (K-theory)](https://en.wikipedia.org/wiki/Rigidity_%28K-theory%29). It says: “Suslin rigidity, named after Andrei Suslin, refers to the invariance of mod-n algebraic K-theory under the base change between two algebraically closed fields”
 
@@ -1720,11 +1720,11 @@
 
 *Rules out counterexamples.* MSC 19D50 (Computations of higher K-theory of rings). arXiv math.KT. Level 4: research.
 
-**Definition.** A local ring R is Henselian if, for every monic polynomial over R, every factorization of its reduction into coprime monic factors lifts to a monic factorization over R. Take K-theory with coefficients modulo an integer m ≥ 2 invertible in R, so that Hensel lifting gives an mth root of every unit congruent to one (our own).
+**Definition.** A local ring R is Henselian if every coprime monic factorization of a monic polynomial over the residue field lifts to a monic factorization over R. The K-groups Kₙ(R; ℤ/m) with coefficients modulo m are the homotopy groups of the cofiber of multiplication by m on the K-theory spectrum of R.
 
-**Problem.** Let R be Henselian local with residue field k, and let m ≥ 2 be invertible in R. Then reduction identifies Kₙ(R; ℤ/m) with Kₙ(k; ℤ/m) for every n ≥ 0, while for the p-adic integers with m = p odd, reduction in degree one is not injective.
+**Problem.** Let R be a Henselian local ring with residue field k, and let m ≥ 2 be invertible in R. Then reduction identifies Kₙ(R; ℤ/m) with Kₙ(k; ℤ/m) for every n ≥ 0.
 
-**How the definition helps.** Gabber’s rigidity theorem gives the result in all degrees, and invertibility of m is what lets Hensel lifting take mth roots of units congruent to one. For m = p in the p-adic integers, 1 + p has no pth root, since such a root is 1 modulo p and so its pth power is 1 modulo p² (our own example). So 1 + p is nonzero in ℤₚˣ/p ⊆ K₁(ℤₚ; ℤ/p) but reduces to 1 in 𝔽ₚˣ, so reduction is not injective (our own).
+**How the definition helps.** When m is invertible, Hensel lifting gives an mth root of every unit congruent to one, so these units vanish in K₁(R; ℤ/m) (our own). Gabber’s rigidity theorem gives the result in all degrees. In the p-adic integers, 1 + p has no pth root, since such a root is 1 modulo p and so has pth power 1 modulo p² (our own example). So for m = p, 1 + p is nonzero in K₁(ℤₚ; ℤ/p) but reduces to 1 in 𝔽ₚˣ, and reduction is not injective (our own).
 
 **nLab:** [Henselian pair](https://ncatlab.org/nlab/show/Henselian+pair). It says: “for any monic polynomial f ∈ R\[T\] and factorization”
 
@@ -1738,11 +1738,11 @@
 
 *Rules out counterexamples.* MSC 19D50 (Computations of higher K-theory of rings). arXiv math.KT. Level 4: research.
 
-**Definition.** In the pre-Bloch group of a number field F, defined by the five-term relation, the sum c = \[x\] + \[1−x\] is the same for every x ∈ F ∖ {0,1}. The reduced presentation divides by the subgroup generated by c, so \[x\] + \[1−x\] = 0 there.
+**Definition.** The pre-Bloch group of a field F is generated by symbols \[x\] for x ∈ F ∖ {0,1}, modulo a five-term relation that we omit. For a number field F, the sum c = \[x\] + \[1−x\] in it is the same for every x. The reduced pre-Bloch group is the quotient by the subgroup that c generates.
 
-**Problem.** In the reduced presentation, complementary pre-Bloch symbols satisfy \[1 − x\] = −\[x\]. This fails in the unreduced presentation over ℚ, where c is nonzero.
+**Problem.** In the reduced pre-Bloch group of a number field, \[1 − x\] = −\[x\] for every x other than 0 and 1. This fails in the pre-Bloch group of ℚ, where c is nonzero.
 
-**How the definition helps.** Setting c = 0 makes \[1 − x\] = −\[x\] hold by definition (our own). Suslin proves that c does not depend on x, and over ℚ it has order six, so the identity fails in the unreduced group (our own).
+**How the definition helps.** Setting c = 0 makes \[1 − x\] = −\[x\] hold by definition (our own). Suslin proves that c does not depend on x, and over ℚ it has order six, so the identity fails in the pre-Bloch group itself (our own).
 
 **Paper or page:** [A full-rank subgroup of Bloch Groups of CM Fields](https://arxiv.org/abs/2507.05792v2). It says: “B̄(F) is exactly B(F)/⟨cꜰ⟩.”
 
@@ -1757,11 +1757,11 @@
 
 *True by definition.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology). arXiv math.KT. Level 4: research.
 
-**Definition.** Over an infinite field F, the refined pre-Bloch group is generated by ordered quadruples of distinct points of ℙ¹, up to determinant-one projective maps. Each ordered quintuple of distinct points gives the relation that the alternating sum of its four-point faces is zero. A projective map rescales to determinant one exactly when its determinant is a square, so the refinement remembers only square classes (our own).
+**Definition.** Over an infinite field F, the refined pre-Bloch group is generated by ordered quadruples of distinct points of ℙ¹, up to determinant-one projective maps. Each ordered quintuple of distinct points gives the relation that the alternating sum of its four-point faces is zero. The ordinary pre-Bloch group uses all projective maps instead.
 
 **Problem.** Determinants modulo nonzero squares act on the refined pre-Bloch group through projective transformations. Its coinvariants, which identify each element with all its translates, form the ordinary pre-Bloch group.
 
-**How the definition helps.** Taking coinvariants makes quadruples related by any projective transformation equal, and these orbits are the ordinary pre-Bloch generators (our own). The five-point relations pass unchanged to these orbits.
+**How the definition helps.** A projective map rescales to determinant one exactly when its determinant is a square, so only square classes of determinants act on the refined group (our own). Taking coinvariants makes quadruples related by any projective transformation equal, and these orbits are the ordinary pre-Bloch generators (our own). The five-point relations pass unchanged to these orbits.
 
 **Paper or page:** [The third homology of SL₂ of real quadratically closed fields](https://arxiv.org/abs/2107.13915v1). It says: “denote the set of ordered n-tuples \[z₁, …, zₙ\] of distinct points of F× ∖ {1}.”
 
@@ -1793,11 +1793,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 14F40, 16E40. arXiv math.KT, math.AG. Level 4: research.
 
-**Definition.** A mixed complex has a boundary b of degree −1 and an operator B of degree +1, with b² = B² = bB + Bb = 0. For a commutative algebra in characteristic 0, a₀ ⊗ ⋯ ⊗ aₙ ↦ a₀da₁⋯daₙ/n! sends Connes' B on Hochschild chains to de Rham d (our own summary).
+**Definition.** A mixed complex has a boundary b of degree −1 and an operator B of degree +1, with b² = B² = bB + Bb = 0. Hochschild chains with Connes' operator B form one, and cyclic homology HC and periodic cyclic homology HP are computed from it. For a commutative algebra in characteristic 0, the forms map sends a chain a₀ ⊗ ⋯ ⊗ aₙ to the form a₀da₁⋯daₙ/n!.
 
 **Problem.** Let A be a smooth commutative algebra over a field of characteristic 0, with algebraic de Rham cohomology groups Hⁱ. Then HCₙ(A) ≅ Ωⁿ/dΩⁿ⁻¹ ⊕ Hⁿ⁻² ⊕ Hⁿ⁻⁴ ⊕ ⋯, and HPᵢ(A) is the product of the groups Hⁱ⁺²ᵐ.
 
-**How the definition helps.** The forms map sends the Hochschild mixed complex to forms with b = 0 and B = d (our own summary). For smooth A, the Hochschild–Kostant–Rosenberg theorem makes it an isomorphism on b-homology, hence on HC and HP. With b = 0, the cyclic bicomplex of forms has columns joined only by d, which gives the stated groups.
+**How the definition helps.** The forms map turns the Hochschild boundary b into 0 and Connes' B into the de Rham differential d (our own summary). For smooth A, the Hochschild–Kostant–Rosenberg theorem makes it an isomorphism on b-homology, hence on HC and HP. With b = 0, the cyclic bicomplex of forms has columns joined only by d, which gives the stated groups.
 
 **Wikipedia:** [Cyclic homology](https://en.wikipedia.org/wiki/Cyclic_homology). It says: “In particular, if the variety V=Spec A is smooth, cyclic cohomology of A are expressed in terms of the de Rham cohomology of V as follows”
 
@@ -1811,7 +1811,7 @@
 
 *True by definition. Confidence: medium.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 18G90. arXiv math.KT, math.CT. Level 4: research.
 
-**Definition.** For a unital k-algebra A, its cyclic module A♯ has degree-n term A⊗⁽ⁿ⁺¹⁾, with faces from multiplication, degeneracies from the unit, and cyclic rotation. Define HCⁿ(A) as Extⁿ(A♯, k♯) in cyclic k-modules, where k♯ is constant with value k. As an Ext group, HC\*(A) is a module over the Ext ring of k♯ by composing extensions (our own).
+**Definition.** For a unital k-algebra A, its cyclic module A♯ has degree-n term A⊗⁽ⁿ⁺¹⁾, with faces from multiplication, degeneracies from the unit, and cyclic rotation. Define HCⁿ(A) as Extⁿ(A♯, k♯) in cyclic k-modules, where k♯ is constant with value k.
 
 **Problem.** Over a field k, the Ext ring of k♯ with itself is the polynomial ring k\[u\] with u in degree 2. So every HC\*(A) is a graded k\[u\]-module, and Connes' periodicity operator S is multiplication by u.
 
@@ -1831,11 +1831,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 18G80, 14F40. arXiv math.KT, math.AG. Level 4: research.
 
-**Definition.** Keller defines the cyclic homology of a dg category, one whose morphisms form chain complexes, by a mixed complex built from chains of composable morphisms. This cyclic homology is invariant under equivalences of dg categories (our own summary). For a scheme X, Perf(X) is the dg category of perfect complexes, those locally equivalent to bounded complexes of vector bundles.
+**Definition.** A dg category is a category whose morphisms form chain complexes. Its cyclic homology is the homology of a mixed complex built from chains of composable morphisms (Keller). For a scheme X, Perf(X) is the dg category of perfect complexes, those locally equivalent to bounded complexes of vector bundles.
 
 **Problem.** Let X be a quasi-compact separated scheme over a field. Weibel's cyclic homology of X, glued from affine pieces, is canonically isomorphic to that of Perf(X) (Keller), so it depends only on Perf(X).
 
-**How the definition helps.** Invariance under dg equivalences holds by definition, so Keller's isomorphism transfers it to schemes at once (our own summary). The real input is Keller's localization theorem, which turns exact sequences of dg categories into long exact sequences in cyclic homology.
+**How the definition helps.** The cyclic homology of a dg category is built from the dg category alone, so it is invariant under equivalences of dg categories (our own summary). Keller's isomorphism transfers this invariance to schemes at once. The real input is Keller's localization theorem, which turns exact sequences of dg categories into long exact sequences in cyclic homology.
 
 **nLab:** [cyclic homology](https://ncatlab.org/nlab/show/cyclic+homology). It says: “he showed that the cyclic homology of the dg-category of perfect complexes on a (nice) scheme X coincides with the cyclic homology of X in the sense of Weibel.”
 
@@ -1869,7 +1869,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 46L80, 58B34. arXiv math.KT, math.OA. Level 4: research.
 
-**Definition.** A cyclic n-cocycle on an algebra A is an (n+1)-linear form φ with bφ = 0 for the Hochschild coboundary b. Rotating its arguments changes φ only by the sign (−1)ⁿ, so φ behaves like a trace, and in degree 0 it is one.
+**Definition.** A cyclic n-cocycle on an algebra A is an (n+1)-linear form φ that is cyclic and has bφ = 0, for the Hochschild coboundary b. Cyclic means that rotating the arguments multiplies φ by the sign (−1)ⁿ. So φ behaves like a trace, and in degree 0 it is one.
 
 **Problem.** Let A be a unital complex algebra and φ a cyclic 2m-cocycle on A, extended to matrices by the generalized trace. For every idempotent matrix e, φ(e, …, e) depends only on \[φ\] in HC²ᵐ(A) and \[e\] in K₀(A).
 
@@ -1891,9 +1891,9 @@
 
 **Definition.** A cyclotomic spectrum is a spectrum X with a circle action and, for each prime p, an equivariant Frobenius map X → X<sup>(tCₚ)</sup>. The target has the residual circle action transported along S¹ ≅ S¹/Cₚ. Topological cyclic homology TC(X) is the spectrum of cyclotomic maps from the sphere to X, a circle fixed point compatible with every Frobenius (our own).
 
-**Problem.** For bounded-below cyclotomic X, TC(X) is the homotopy equalizer of two maps from X<sup>(hS¹)</sup> to ∏ₚ (X<sup>(tCₚ)</sup>)<sup>(hS¹)</sup>. The maps come from the Frobenius maps and the canonical comparison, respectively.
+**Problem.** For every cyclotomic spectrum X, TC(X) is the homotopy equalizer of two maps from the homotopy fixed points X<sup>(hS¹)</sup> to ∏ₚ (X<sup>(tCₚ)</sup>)<sup>(hS¹)</sup>. The maps come from the Frobenius maps and the canonical comparison, respectively.
 
-**How the definition helps.** A map from the sphere is a point of X<sup>(hS¹)</sup> with, for each p, a homotopy between its two images in (X<sup>(tCₚ)</sup>)<sup>(hS¹)</sup> (our own). These data are exactly a point of the stated homotopy equalizer. For bounded-below X, Nikolaus and Scholze show that this mapping spectrum agrees with classical TC.
+**How the definition helps.** A map from the sphere is a point of X<sup>(hS¹)</sup> with, for each p, a homotopy between its two images in (X<sup>(tCₚ)</sup>)<sup>(hS¹)</sup> (our own). These data are exactly a point of the stated homotopy equalizer. For bounded-below X, Nikolaus and Scholze show that this TC(X) agrees with classical TC.
 
 **nLab:** [cyclotomic spectrum](https://ncatlab.org/nlab/show/cyclotomic+spectrum). It says: “where the circle action on the Tate spectrum comes from the canonical identification S¹/Cₚ ≃ S¹.”
 
@@ -1945,11 +1945,11 @@
 
 *True by definition.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology). arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** For a commutative monoid M with group completion Mᵍᵖ, the cyclic bar Bᶜʸ(M) has n-simplices Mⁿ⁺¹, augmented to M by multiplication. The replete bar is the homotopy pullback of Bᶜʸ(Mᵍᵖ) → Mᵍᵖ along M → Mᵍᵖ. So it changes Bᶜʸ(M) only where M differs from its group completion (our own).
+**Definition.** For a commutative monoid M with group completion Mᵍᵖ, the cyclic bar Bᶜʸ(M) has n-simplices Mⁿ⁺¹, augmented to M by multiplication. The replete bar is the homotopy pullback of Bᶜʸ(Mᵍᵖ) → Mᵍᵖ along M → Mᵍᵖ. For a commutative ring A with a map from M, logarithmic THH extends scalars of THH(A) from the spherical monoid ring of Bᶜʸ(M) to that of the replete bar.
 
 **Problem.** Suppose an abelian group M maps multiplicatively to a commutative ring A. The canonical map from topological Hochschild homology of A to logarithmic topological Hochschild homology of (A, M) is an equivalence.
 
-**How the definition helps.** If M is a group, M → Mᵍᵖ is an equivalence, so the replete bar is Bᶜʸ(M) itself (our own). The cited proposition makes log THH a change of scalars from the cyclic bar to the replete bar, which is then trivial (our own).
+**How the definition helps.** If M is a group, M → Mᵍᵖ is an equivalence, so the replete bar is Bᶜʸ(M) itself (our own). So the extension of scalars that gives logarithmic THH is trivial (our own).
 
 **Paper or page:** [Logarithmic Prismatic Cohomology via Logarithmic THH](https://arxiv.org/abs/2306.01368v2). It says: “There is a natural equivalence THH(A, M) ≃ THH(A) ⊗₍𝕊\[Bᶜʸᶜ(M)\]₎ 𝕊\[M ×₍Mᵍᵖ₎ Bᶜʸᶜ(Mᵍᵖ)\] of E∞-ring spectra.”
 
@@ -1965,9 +1965,9 @@
 
 **Definition.** An algebra I over a field is H-unital if its reduced bar complex is acyclic, with terms I⊗ⁿ and differential summing adjacent products with signs. A unital algebra is H-unital, so H-unitality is a homological substitute for a unit (our own).
 
-**Problem.** Over a field of characteristic 0, an algebra I has excision for Hochschild and cyclic homology exactly when I is H-unital (Wodzicki). For example, smooth compactly supported functions on a Lie groupoid form an H-unital convolution algebra, so excision holds for them.
+**Problem.** Over a field of characteristic 0, an algebra I has excision for Hochschild and cyclic homology exactly when I is H-unital (Wodzicki). Excision means that every extension of algebras with ideal I gives a long exact sequence in homology.
 
-**How the definition helps.** Excision compares the complex of I with a relative complex, and an acyclic bar complex is what makes the comparison work (our own summary). Wodzicki proved the comparison, so checking excision reduces to checking that one complex is acyclic, as in the groupoid example.
+**How the definition helps.** Excision compares the complex of I with a relative complex, and an acyclic bar complex is what makes the comparison work (our own summary). Wodzicki proved the comparison, so checking excision reduces to checking that one complex is acyclic. For example, smooth compactly supported functions on a Lie groupoid form an H-unital convolution algebra, so excision holds for them.
 
 **Paper or page:** [H-Unitality of Smooth Groupoid Algebras](https://arxiv.org/abs/2307.00232). It says: “Let A be an associative algebra over ℂ. Then, the following are equivalent: A has the excision property for Hochschild homology. A has the excision property for cyclic homology. A is H-unital.”
 
@@ -1981,7 +1981,7 @@
 
 *True by definition.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology). arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** For a commutative pre-log ring (A, M), the replete bar is the homotopy pullback of Bᶜʸ(Mᵍᵖ) → Mᵍᵖ along M → Mᵍᵖ. Derived log Hochschild homology tensors HH(A) with the group ring of the replete bar over the group ring of Bᶜʸ(M), in the derived sense. Log THH is the same pushout built from THH and spherical group rings (our own).
+**Definition.** A pre-log ring (A, M) is a commutative ring A with a monoid map from M to A. Its replete bar is the homotopy pullback of Bᶜʸ(Mᵍᵖ) → Mᵍᵖ along M → Mᵍᵖ, for the cyclic bar construction Bᶜʸ and group completion Mᵍᵖ. Log THH and derived log HH tensor THH(A) and HH(A) with the group ring of the replete bar over that of Bᶜʸ(M), spherical or integral respectively (our own).
 
 **Problem.** For an ordinary commutative pre-log ring (A, M), extending scalars along THH(ℤ) → ℤ turns log THH(A, M) into derived log Hochschild homology HH(A, M).
 
@@ -1999,11 +1999,11 @@
 
 *Rules out counterexamples. Confidence: low.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 16E40. arXiv math.KT. Level 4: research.
 
-**Definition.** Periodic cyclic homology HP is the homology of Hochschild chains in Laurent series C((u)), with u of degree −2 and differential b + uB. Since u is invertible here, Connes' periodicity operator S becomes invertible, so anything that S kills vanishes in HP (our own).
+**Definition.** Periodic cyclic homology HP of an algebra is the homology of its Hochschild chains with coefficients in Laurent series in u, where u has degree −2. The differential is b + uB, for the Hochschild boundary b and Connes' operator B.
 
 **Problem.** Let A = A₀ ⊕ A₁ ⊕ A₂ ⊕ ⋯ be a graded algebra over a field of characteristic 0. Then HP\*(A) ≅ HP\*(A₀), so HP\*(A\[t\]) ≅ HP\*(A), while HC₀(k\[t\]) = k\[t\] differs from HC₀(k) = k (Goodwillie).
 
-**How the definition helps.** Goodwillie shows that S kills the action of every derivation on HC, so derivations act as zero on HP (our own summary). The Euler derivation multiplies weight n by n, so in characteristic 0 every positive weight vanishes in HP (our own summary). HC keeps these weights, as HC₀(k\[t\]) = k\[t\] shows.
+**How the definition helps.** In HP the variable u is invertible, so Connes' periodicity operator S is invertible, and anything that S kills vanishes (our own). Goodwillie shows that S kills the action of every derivation on HC, so derivations act as zero on HP (our own summary). The Euler derivation multiplies weight n by n, so in characteristic 0 every positive weight vanishes in HP (our own summary). HC keeps these weights, as HC₀(k\[t\]) = k\[t\] shows.
 
 **Paper or page:** [Equivariant periodic cyclic homology for ample groupoids](https://arxiv.org/abs/2506.06503). It says: “In analogy to the group case, we show that the theory satisfies homotopy invariance, stability, and excision in both variables.”
 
@@ -2017,11 +2017,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 19D50. arXiv math.KT. Level 4: research.
 
-**Definition.** Periodic cyclic homology HP is the homology of Hochschild chains in Laurent series C((u)), with u of degree −2 and differential b + uB. Inverting u makes Connes' periodicity operator S invertible, so a relative group on which a power of S is zero disappears (our own).
+**Definition.** Periodic cyclic homology HP of an algebra is the homology of its Hochschild chains with coefficients in Laurent series in u, where u has degree −2. The differential is b + uB, for the Hochschild boundary b and Connes' operator B.
 
 **Problem.** Let I be a nilpotent ideal in an algebra A over a field k of characteristic zero. Then reduction gives HP\*(A) ≅ HP\*(A/I) (Goodwillie), though HC₀(k\[ε\]/(ε²)) has dimension two and HC₀(k) has dimension one.
 
-**How the definition helps.** Goodwillie's nilinvariance theorem shows that relative HP vanishes for a nilpotent ideal in characteristic 0, so the periodic theory removes the defect. In HC₀ of the dual numbers the class of ε survives, so ordinary HC is not nilinvariant (our own example).
+**How the definition helps.** In HP, u is invertible, so Connes' periodicity operator S is invertible, and a relative group killed by a power of S disappears (our own). Goodwillie's nilinvariance theorem shows that relative HP vanishes for a nilpotent ideal in characteristic 0. In HC₀ of the dual numbers the class of ε survives, so ordinary HC is not nilinvariant (our own example).
 
 **Paper or page:** [Nilpotent invariance of semi-topological K-theory of dg-algebras and the lattice conjecture](https://arxiv.org/abs/2102.01566). It says: “Let k be a field of characteristic 0 and v: B → A be a nilpotent extension of connective k-dg-algebras. Then the induced map HP(B/k) → HP(A/k) is an equivalence.”
 
@@ -2035,9 +2035,9 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 16E40. arXiv math.KT. Level 4: research.
 
-**Definition.** Periodic cyclic homology HP is the homology of Hochschild chains in Laurent series C((u)), with u of degree −2 and differential b + uB. For an ideal I of A, relative HP(A, I) is the fiber of A → A/I on these complexes. HP(I) is the fiber of the augmentation from the unitization of I to k on these complexes.
+**Definition.** Periodic cyclic homology HP is the homology of Hochschild chains in Laurent series C((u)), with u of degree −2 and differential b + uB. For an ideal I of A, relative HP(A, I) is the fiber of A → A/I on these complexes. HP(I) is the fiber of the augmentation from the unitization of I to the ground field k on these complexes.
 
-**Problem.** Over a characteristic-zero field k, periodic cyclic homology satisfies excision for every algebra extension, by the Cuntz–Quillen theorem. For upper triangular 2×2 matrices A and I = k·e₁₂, ordinary HC₀(I) = k but HC₀(A,I) = 0.
+**Problem.** Over a field k of characteristic zero, periodic cyclic homology satisfies excision: HP(I) ≅ HP(A, I) for every ideal I of every algebra A (Cuntz–Quillen). For upper triangular 2×2 matrices A and I = k·e₁₂, ordinary HC₀(I) = k but HC₀(A,I) = 0.
 
 **How the definition helps.** With HP(I) defined through the unitization, excision is the statement HP(I) ≅ HP(A, I), which Cuntz and Quillen prove through quasi-free algebras (our own summary). For upper triangular A and I = k·e₁₂, I² = 0 gives HC₀(I) = I/\[I, I\] = I (our own computation). But e₁₁e₁₂ − e₁₂e₁₁ = e₁₂, so I is a boundary in the relative complex and HC₀(A, I) = 0 (our own computation).
 
@@ -2053,11 +2053,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology). arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** For a monoid with an absorbing zero, the pointed cyclic bar has the lists of q+1 elements in degree q, with lists containing zero collapsed. Faces multiply cyclic neighbors, degeneracies insert the unit, and the cyclic operator rotates lists. The ring A\[x\]/(xⁿ) is the pointed monoid ring of {0, 1, x, …, xⁿ⁻¹} over A, so coefficients and monomials multiply separately (our own).
+**Definition.** For a monoid with an absorbing zero, the pointed cyclic bar has the lists of q+1 elements in degree q, with lists containing zero collapsed. Faces multiply cyclic neighbors, degeneracies insert the unit, and the cyclic operator rotates lists.
 
 **Problem.** Let A be a unital ring, n ≥ 1, and M the pointed monoid {0, 1, x, …, xⁿ⁻¹} with xⁿ = 0. Then THH(A\[x\]/(xⁿ)) is rotation-equivariantly equivalent to THH(A) smashed with the pointed cyclic bar of M.
 
-**How the definition helps.** Since A\[x\]/(xⁿ) is a pointed monoid ring over A, its cyclic bar splits into coefficient factors and monomial factors (our own). Multiplying neighbors and rotating lists respect this splitting (our own). Hesselholt and Madsen identify the result with THH(A) smashed with the pointed cyclic bar of M, compatibly with rotation (our own).
+**How the definition helps.** The ring A\[x\]/(xⁿ) is the pointed monoid ring of M over A, so coefficients and monomials multiply separately (our own). Its cyclic bar therefore splits into coefficient factors and monomial factors, and multiplying neighbors and rotating lists respect this splitting (our own). Hesselholt and Madsen identify the result with THH(A) smashed with the pointed cyclic bar of M, compatibly with rotation (our own).
 
 **Paper or page:** [From manifolds to invariants of Eₙ-algebras](https://arxiv.org/abs/1210.7909v1). It says: “Both maps in the zig-zag are weak equivalences if the unit map of A, S → A, is a cofibration in Sp.”
 
@@ -2128,7 +2128,7 @@
 
 **Definition.** Let σ be the sign representation of ℤ/2 on ℝ. The representation sphere S¹⁺σ is the one-point compactification of ℂ with complex conjugation, so its underlying sphere is S² (our own).
 
-**Problem.** For a perfectoid ring R, the p-completed spectrum THR(R;ℤp) is the free associative algebra over HR on the representation sphere S¹⁺σ. Forgetting the ℤ/2 action, this gives THH(R;ℤp) ≃ HR\[u\] with u in degree 2.
+**Problem.** For a perfectoid ring R, p-completed real topological Hochschild homology THR(R;ℤp) is the free associative algebra over HR on the representation sphere S¹⁺σ. Forgetting the ℤ/2 action, this gives THH(R;ℤp) ≃ HR\[u\] with u in degree 2.
 
 **How the definition helps.** Using S¹⁺σ in place of S² lets the equivariant answer take the shape of Bökstedt periodicity, a free algebra on one generator. Forgetting the action turns S¹⁺σ into S², which gives THH(R;ℤp) ≃ HR\[u\] (our own). The paper proves the result by real analogues of the Bhatt–Morrow–Scholze arguments.
 
@@ -2162,7 +2162,7 @@
 
 *Rules out counterexamples.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 19D50. arXiv math.KT, math.AG. Level 4: research.
 
-**Definition.** For a commutative ring A, Kⁱⁿᵛ(A) is the homotopy fiber of the cyclotomic trace K(A) → TC(A), the part of K-theory that TC does not see. With coefficients, Kⁱⁿᵛ(A; ℤ/n) is the cofiber of multiplication by n on it.
+**Definition.** For a commutative ring A, Kⁱⁿᵛ(A) is the homotopy fiber of the cyclotomic trace K(A) → TC(A), the part of K-theory that TC does not see. With coefficients, Kⁱⁿᵛ(A; ℤ/n) is the cofiber of multiplication by n on it. A henselian pair (A, I) is a ring A with an ideal I in its Jacobson radical along which simple roots of monic polynomials lift.
 
 **Problem.** For every henselian pair (A, I) and every n ≥ 1, the map Kⁱⁿᵛ(A; ℤ/n) → Kⁱⁿᵛ(A/I; ℤ/n) is an equivalence. No condition that n be invertible in A is needed.
 
@@ -2198,11 +2198,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 55P43. arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** For a connective commutative ring spectrum A, filter A by its connective covers, the Whitehead tower. Filter each tensor power in the cyclic bar by adding the indices of the factors, and realize to get the May filtration on THH(A). Its associated graded is THH of π\*A viewed as a graded ring (our own summary).
+**Definition.** For a connective commutative ring spectrum A, filter A by its connective covers, the Whitehead tower. Filter each tensor power in the cyclic bar by adding the indices of the factors, and realize to get the May filtration on THH(A).
 
-**Problem.** THH, its homotopy fixed points for the circle and for Cₚ, its homotopy orbits and Tate construction for Cₚ, and TC all satisfy fpqc descent. This holds as functors from connective commutative ring spectra to spectra.
+**Problem.** THH, its homotopy fixed points for the circle and for Cₚ, its homotopy orbits and Tate construction for Cₚ, and TC all satisfy fpqc descent. Here they are functors on connective commutative ring spectra, and fpqc descent means descent along faithfully flat maps.
 
-**How the definition helps.** The associated graded turns descent for A into descent for the graded ring π\*A, and faithful flatness passes to these rings (our own). There descent follows from flat descent of THH for ordinary rings, proved by Bhatt, Morrow and Scholze (our own summary). Completeness of the filtration passes descent back to THH, and then to the other functors (our own summary).
+**How the definition helps.** The associated graded of the May filtration is THH of π\*A viewed as a graded ring (our own summary). So descent for A becomes descent for the graded ring π\*A, and faithful flatness passes to these rings (our own). There descent follows from flat descent of THH for ordinary rings, proved by Bhatt, Morrow and Scholze (our own summary). Completeness of the filtration passes descent back to THH, and then to the other functors (our own summary).
 
 **Paper or page:** [The May filtration on THH and faithfully flat descent](https://arxiv.org/abs/2004.12600), [The May filtration on THH and faithfully flat descent](https://arxiv.org/abs/2004.12600). It says: “Then F satisfies descent for the fpqc topology on CAlg≥0.”
 
@@ -2216,7 +2216,7 @@
 
 *True by definition.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology). arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** An additive invariant ignores equivalences of module categories, preserves filtered colimits, and sends split exact sequences to direct sums. In the universal category of such invariants, connective K-theory is represented: it is the spectrum of maps out of the motive of finite spectra.
+**Definition.** An additive invariant is a functor on small stable ∞-categories that inverts Morita equivalences, preserves filtered colimits, and sends split exact sequences to direct sums. Noncommutative motives form the universal target of such invariants. There connective K-theory is represented: it is the spectrum of maps out of the motive of finite spectra.
 
 **Problem.** Natural transformations from connective K-theory to topological Hochschild homology have homotopy classes indexed by ℤ. The topological Dennis trace corresponds to 1.
 
@@ -2234,7 +2234,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 55P43. arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** For a commutative ring spectrum A, TAQ(A) is the A-module of differentials over the sphere. For every A-module M, maps TAQ(A) → M match sections of the square-zero extension A ⊕ M → A as commutative ring spectra.
+**Definition.** Topological André–Quillen homology TAQ(A) of a commutative ring spectrum A is the A-module of differentials over the sphere. For every A-module M, maps TAQ(A) → M match sections of the square-zero extension A ⊕ M → A as commutative ring spectra.
 
 **Problem.** For a connective E∞ ring A smooth over the sphere in the sense of McCarthy and Minasian, THH(A) is free commutative over A on ΣTAQ(A). This gives the spectral analogue of the Hochschild homology description by differential forms.
 
@@ -2288,11 +2288,11 @@
 
 *True by definition.* MSC 19D99 (Higher algebraic K-theory). arXiv math.KT. Level 4: research.
 
-**Definition.** The split square-zero extension of a complex algebra A by an A-bimodule I is A ⊕ I with product (a,i)(b,j) = (ab, aj+ib), so I² = 0. Scaling I by t, (a,i) ↦ (a,ti), is then an algebra map for every t, including t = 0 (our own).
+**Definition.** The split square-zero extension of a complex algebra A by an A-bimodule I is A ⊕ I with product (a,i)(b,j) = (ab, aj+ib), so I² = 0.
 
 **Problem.** For a complex algebra A and an A-bimodule I, the split square-zero extension A ⊕ I has the same semi-topological K-theory as A.
 
-**How the definition helps.** The scaling maps form a polynomial family joining the identity at t = 1 to projection then inclusion at t = 0 (our own argument). Semi-topological K-theory turns this algebraic family into a homotopy, so projection and inclusion are inverse equivalences.
+**How the definition helps.** Scaling I by t, (a,i) ↦ (a,ti), is an algebra map of A ⊕ I for every t, including t = 0, because I² = 0 (our own). These maps form a polynomial family joining the identity at t = 1 to projection then inclusion at t = 0 (our own argument). Semi-topological K-theory turns this algebraic family into a homotopy, so projection and inclusion are inverse equivalences.
 
 **Paper or page:** [Nilpotent invariance of semi-topological K-theory of dg-algebras and the lattice conjecture](https://arxiv.org/abs/2102.01566). It says: “Then the induced map Kˢᵗ(B) → Kˢᵗ(A) is an equivalence.”
 
@@ -2308,7 +2308,7 @@
 
 **Definition.** On a Noetherian scheme, G-theory is the algebraic K-theory of coherent sheaves, those locally given by modules with finitely many generators and relations. Unlike vector bundles, coherent sheaves include sheaves supported on a closed subset, such as sheaves pushed forward from a closed subscheme (our own).
 
-**Problem.** For a Noetherian scheme, a closed subscheme, the whole scheme, and the open complement fit into a long exact sequence in G-theory.
+**Problem.** Let Z be a closed subscheme of a Noetherian scheme X, with open complement U. Then there is a long exact sequence ⋯ → Gₙ(Z) → Gₙ(X) → Gₙ(U) → Gₙ₋₁(Z) → ⋯ in G-theory.
 
 **How the definition helps.** Restriction to the open set kills exactly the sheaves supported on the closed subset, so Quillen's localization theorem gives the sequence (our own explanation). A supported sheaf has a filtration with layers on the closed subscheme, so Quillen's dévissage theorem identifies the supported term with its G-theory.
 
@@ -2332,7 +2332,7 @@
 
 **Paper or page:** [Perfect](https://stacks.math.columbia.edu/tag/0FDM). It says: “Then we have f∗(α ⋅ f⁎β) = f∗α ⋅ β for α ∈ K′₀(X) and β ∈ K₀(Y).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Perfect complexes instead of vector bundles let K-theory glue along open covers
 
@@ -2358,11 +2358,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19E15 (Algebraic cycles and motivic cohomology (K-theoretic aspects)), 14F42. arXiv math.KT, math.AG. Level 4: research.
 
-**Definition.** The weight-i effective cover of a motivic spectrum E is the universal map to E from i-fold Tate suspensions of effective spectra. The ith slice is the cofiber of the map from cover i+1 to cover i. Tate suspension carries slice i of E to slice i+1 of the suspension of E (our own).
+**Definition.** The weight-i effective cover of a motivic spectrum E is the universal map to E from i-fold Tate suspensions of effective spectra. The ith slice is the cofiber of the map from cover i+1 to cover i.
 
 **Problem.** Over a perfect field admitting resolution of singularities, slice zero of logarithmic K-theory is the integral logarithmic motivic cohomology spectrum. Slice i is its i-fold Tate suspension, using inverse suspension for negative i.
 
-**How the definition helps.** Bott periodicity identifies logarithmic K-theory with its own Tate suspension, so every slice is a Tate suspension of slice zero (our own). Binda, Park and Østvær identify slice zero with integral logarithmic motivic cohomology.
+**How the definition helps.** Tate suspension carries slice i of E to slice i+1 of the suspension of E (our own). Bott periodicity identifies logarithmic K-theory with its own Tate suspension, so every slice is a Tate suspension of slice zero (our own). Binda, Park and Østvær identify slice zero with integral logarithmic motivic cohomology.
 
 **Paper or page:** [On the logarithmic slice filtration](https://arxiv.org/abs/2403.03056). It says: “\\mathrm{s}<sub>i</sub> \\mathbf{KGL}\\simeq \\widetilde{\\mathrm{s}}<sub>i</sub> \\mathbf{KGL}\\simeq \\mathbf{M}\\mathbb {Z}(i)\[2i\]”
 
@@ -2394,7 +2394,7 @@
 
 *True by definition.* MSC 19E15 (Algebraic cycles and motivic cohomology (K-theoretic aspects)), 14F43. arXiv math.KT, math.AG. Level 4: research.
 
-**Definition.** An algebraic unit f, a regular function with regular inverse, has a weight-one regulator class from local logarithms, which differ by integer multiples of 2πi. The real Deligne model reduces values modulo the imaginary line 2πiℝ, so it keeps only real parts (our own).
+**Definition.** An algebraic unit f is a regular function with regular inverse. Its weight-one regulator class is given by the local logarithms of f, which differ by integer multiples of 2πi. The real Beilinson regulator takes these values modulo the imaginary line 2πiℝ, so it keeps only real parts (our own).
 
 **Problem.** For a smooth complex quasi-projective variety, the real Beilinson regulator sends an algebraic unit f to the real function log\|f\|.
 
@@ -2412,11 +2412,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19E15 (Algebraic cycles and motivic cohomology (K-theoretic aspects)), 19E20. arXiv math.KT. Level 4: research.
 
-**Definition.** For an Azumaya algebra A on X, the reduced rank of a projective A-module is its rank as a vector bundle under local Morita equivalence. The rank sheaf is the Nisnevich sheafification of the images of reduced rank on K₀(A) over each open. It records which ranks A-modules actually have, such as multiples of d for a division algebra of dimension d² (our own).
+**Definition.** An Azumaya algebra A on X is a sheaf of algebras that is étale-locally a matrix algebra. The reduced rank of a projective A-module is its rank as a vector bundle under the local Morita equivalence. The rank sheaf is the Nisnevich sheafification of the images of reduced rank on K₀(A) over each open.
 
 **Problem.** For an Azumaya algebra A on a smooth variety X in characteristic zero, a spectral sequence converges to K-theory of A-modules in degree −p − q. Its E₂ term at (p,q) is motivic cohomology of the rank sheaf, in degree p − q and weight −q.
 
-**How the definition helps.** The rank sheaf records which ranks occur, so one coefficient formula also covers algebras that do not split (our own explanation). The theorem identifies the successive layers of A-twisted K-theory with motivic cohomology in this sheaf.
+**How the definition helps.** The rank sheaf records which ranks A-modules actually have, such as multiples of d for a division algebra of dimension d² (our own). So one coefficient formula also covers algebras that do not split (our own explanation). The theorem identifies the successive layers of A-twisted K-theory with motivic cohomology in this sheaf.
 
 **Paper or page:** [Twisted K-theory in motivic homotopy theory](https://arxiv.org/abs/2110.09203). It says: “Then there is a strongly convergent spectral sequence”
 
@@ -2430,7 +2430,7 @@
 
 *Rules out counterexamples.* MSC 19E15 (Algebraic cycles and motivic cohomology (K-theoretic aspects)), 14F42. arXiv math.KT, math.AG. Level 4: research.
 
-**Definition.** A procdh cover is a Nisnevich cover, or a proper modification, an isomorphism off a closed center, together with all thickenings of that center. Keeping the thickenings keeps nilpotent information, which K-theory sees (our own). The weight-n procdh motivic complex is the left Kan extension of the motivic complex from smooth schemes over a prime field, sheafified for this topology.
+**Definition.** A procdh cover is a Nisnevich cover, or a proper modification, an isomorphism off a closed center, together with all thickenings of that center. The weight-n procdh motivic complex is the left Kan extension of the motivic complex from smooth schemes over a prime field, sheafified for this topology.
 
 **Problem.** For every finite-dimensional Noetherian scheme X over a prime field, algebraic K-theory has a complete multiplicative filtration. Its quotient in weight n is the procdh motivic complex of weight n shifted by 2n degrees.
 
@@ -2504,7 +2504,7 @@
 
 *True by definition.* MSC 19E20 (Relations of K-theory with cohomology theories). arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** Give the suspension spectrum of ℙ<sup>∞</sup> with a disjoint basepoint its product from tensor product of line bundles. Its Bott class, of bidegree (2,1), is the reduced class of ℙ¹ ⊂ ℙ<sup>∞</sup>, and Bott localization makes multiplication by it invertible.
+**Definition.** Give the suspension spectrum of ℙ<sup>∞</sup> with a disjoint basepoint its product from tensor product of line bundles. Its Bott class, of bidegree (2,1), is the reduced class of ℙ¹ ⊂ ℙ<sup>∞</sup>. Motivic K-cohomology is the cohomology of the Bott localization of this spectrum, in which multiplication by the Bott class is invertible.
 
 **Problem.** For a smooth variety X over a field, motivic K-cohomology in degree p and weight q equals algebraic K-theory in degree 2q − p. Shifting the two indices by (2,1) preserves this group.
 
@@ -2522,11 +2522,11 @@
 
 *True by definition. Confidence: medium.* MSC 19E20 (Relations of K-theory with cohomology theories), 14F35. arXiv math.KT, math.AG. Level 4: research.
 
-**Definition.** Fix a prime ℓ invertible on X and v ≥ 1. Dwyer–Friedlander étale K-theory with ℤ/ℓᵛ coefficients applies topological K-theory mod ℓᵛ to the étale homotopy type of X. Topological K-theory mod ℓᵛ sees a space only through its ℓ-completion (our own).
+**Definition.** Fix a prime ℓ invertible on X and v ≥ 1. Dwyer–Friedlander étale K-theory with ℤ/ℓᵛ coefficients applies topological K-theory mod ℓᵛ to the étale homotopy type of X.
 
 **Problem.** For a complex variety X, étale K-theory of X with ℤ/ℓᵛ coefficients is isomorphic to topological K-theory with ℤ/ℓᵛ coefficients of the space X(ℂ).
 
-**How the definition helps.** For a complex variety, the Artin–Mazur comparison identifies the ℓ-completed étale homotopy type with the ℓ-completed homotopy type of X(ℂ) (our own explanation). Applying topological K-theory mod ℓᵛ to this equivalence gives the result.
+**How the definition helps.** Étale K-theory is topological K-theory mod ℓᵛ of the étale homotopy type, and this K-theory sees a space only through its ℓ-completion (our own). For a complex variety, the Artin–Mazur comparison identifies the ℓ-completed étale homotopy type with the ℓ-completed homotopy type of X(ℂ) (our own explanation).
 
 **Wikipedia:** [Algebraic K-theory](https://en.wikipedia.org/wiki/Algebraic_K-theory). It says: “For varieties defined over the complex numbers, étale K-theory is isomorphic to topological K-theory.”
 
@@ -2558,9 +2558,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 19F05 (Generalized class field theory (K-theoretic aspects)), 11S70. arXiv math.NT, math.KT. Level 4: research.
 
-**Definition.** An element of an abelian group is divisible if it is an m-th multiple for every m ≥ 1. The topological Milnor K-group of a higher local field F is Kₙ(F) modulo its divisible elements. Every map to a profinite group kills these elements (our own).
+**Definition.** An element of an abelian group is divisible if it is an m-th multiple for every m ≥ 1. The topological Milnor K-group of a higher local field F is Kₙ(F) modulo its divisible elements. A higher local field is a complete discretely valued field whose residue field is a higher local field or a finite field.
 
-**Problem.** By Fesenko's theorem, Kₙ(F) modulo its divisible elements is the largest separated topological quotient of Kₙ(F) for a suitable higher-dimensional topology. Higher local reciprocity is defined on this quotient.
+**Problem.** For a higher local field F, the topological Milnor K-group is the largest separated topological quotient of Kₙ(F) for a suitable higher-dimensional topology (Fesenko). Higher local reciprocity is defined on this quotient.
 
 **How the definition helps.** Every finite quotient kills divisible elements, so the profinite Galois target of reciprocity cannot see them (our own). Fesenko identifies the divisible subgroup with the closure of zero in the higher Milnor K-topology, and quotienting by that closure gives the largest separated quotient.
 
@@ -2578,9 +2578,9 @@
 
 **Definition.** An n-dimensional local field has a tower of n complete discrete valuations, each on the previous residue field, ending at a finite field. At each step the tame residue lowers Milnor degree by one. It kills symbols of units and sends {π, u₂, …, uₙ} to {ū₂, …, ūₙ} for a local parameter π.
 
-**Problem.** Send a local parameter to arithmetic Frobenius on the residue field. Then reciprocity, followed by projection to the final finite field, sends a degree-n class to Frobenius raised to its n-fold iterated residue.
+**Problem.** Normalize reciprocity of an n-dimensional local field so that a local parameter maps to arithmetic Frobenius on the residue field. Then reciprocity, projected to the Galois group of the final finite field, sends a class of Milnor degree n to Frobenius raised to its n-fold iterated residue.
 
-**How the definition helps.** Reciprocity is compatible with residue and projection, so iterating the cited square n times reduces degree n to degree zero (our own). Over the final finite field, reciprocity sends 1 to arithmetic Frobenius, which gives the stated exponent.
+**How the definition helps.** Reciprocity is compatible with residue and projection, so applying this compatibility n times reduces degree n to degree zero (our own). Over the final finite field, reciprocity sends 1 to arithmetic Frobenius, which gives the stated exponent.
 
 **Paper or page:** [Reciprocity for Kato-Saito idele class group with modulus](https://arxiv.org/abs/2008.05719v4). It says: “the left vertical arrow is the residue map and the right vertical arrow is the canonical surjection”
 
@@ -2688,11 +2688,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19F15 (Symbols and arithmetic (K-theoretic aspects)), 11S70. arXiv math.KT, math.NT. Level 4: research.
 
-**Definition.** For a local field F with m roots of unity, the Hilbert symbol of a, b ∈ F× is Art(a)(β)/β, where βᵐ = b. So it records how the reciprocity element of a moves an mth root of b. It is bilinear and equals one on every pair (a, 1−a) (our own).
+**Definition.** For a local field F with m roots of unity, the Hilbert symbol of a, b ∈ F× is Art(a)(β)/β, where βᵐ = b. Here Art(a) is the image of a under the local reciprocity map, so the symbol records how Art(a) moves an mth root of b.
 
 **Problem.** For a non-Archimedean local field F, and for F = ℝ, the Hilbert symbol K₂(F) → μ(F) is onto and its kernel is uniquely divisible. So K₂(F) is μ(F) plus a vector space over ℚ.
 
-**How the definition helps.** Bilinearity and triviality on pairs (a, 1−a) are Matsumoto’s relations, so the symbol defines a map on K₂(F) (our own). The local Hilbert-symbol theorem makes this map onto with uniquely divisible kernel. A divisible group is injective, so the kernel splits off as a vector space over ℚ (our own).
+**How the definition helps.** The Hilbert symbol is bilinear and equals one on every pair (a, 1−a), and these are Matsumoto’s relations, so it defines a map on K₂(F) (our own). The local Hilbert-symbol theorem makes this map onto with uniquely divisible kernel. A divisible group is injective, so the kernel splits off as a vector space over ℚ (our own).
 
 **Wikipedia:** [Algebraic K-theory](https://en.wikipedia.org/wiki/Algebraic_K-theory). It says: “For non-Archimedean local fields, the group K₂(F) is the direct sum of a finite cyclic group of order m, say, and a divisible group K₂(F)ᵐ.”
 
@@ -2710,11 +2710,11 @@
 
 *Rules out counterexamples.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 19D45. arXiv math.KT. Level 4: research.
 
-**Definition.** For two meromorphic functions on a smooth complex curve, the complex regulator gives each loop avoiding their zeros and poles a number χ ≠ 0. The real character is log\|χ\|, which keeps only the size of χ and forgets its phase.
+**Definition.** For two meromorphic functions on a smooth complex curve, the complex character of the regulator gives each loop avoiding their zeros and poles a number χ ≠ 0. The real character is log\|χ\|, which keeps only the size of χ and forgets its phase.
 
 **Problem.** The real character extends across a puncture exactly when the complex character has absolute value one around a small loop there. At zero, the pair (z,−1) gives a real character that extends and a complex character that fails to extend.
 
-**How the definition helps.** Filling a puncture kills its small loop, so a character extends exactly when it is trivial on that loop. The real character is trivial there exactly when \|χ\| = 1, while χ itself must equal 1. Our own example uses Deligne’s local formula, which gives the loop value −1 for (z,−1).
+**How the definition helps.** Filling a puncture kills its small loop, so a character extends exactly when it is trivial on that loop. The real character is trivial there exactly when \|χ\| = 1, while the complex character is trivial only when χ = 1. Our own example uses Deligne’s local formula, which gives the loop value −1 for (z,−1).
 
 **nLab:** [Higher regulators and values of L-functions](https://ncatlab.org/nlab/show/Higher+regulators+and+values+of+L-functions). It says: “from the second algebraic K-theory group to the first Betti cohomology group with coefficients in ℂ\*”
 
@@ -2749,13 +2749,13 @@
 
 **Definition.** The rational Bloch group of a number field F is the kernel of \[x\] ↦ x ∧ (1−x), from rational sums of symbols \[x\] to ∧²F× ⊗ ℚ. Here x runs over F ∖ {0,1}, and symbols are taken modulo the five-term cross-ratio relations.
 
-**Problem.** After extending coefficients to ℚ, the Bloch group identifies with K₃(F), the third algebraic K-group with the same coefficients. Each embedding σ of F into ℂ gives one real coordinate of Borel’s regulator.
+**Problem.** The rational Bloch group of a number field F is isomorphic to K₃(F) ⊗ ℚ. Each nonreal embedding σ: F → ℂ then gives a coordinate of Borel’s regulator, namely \[x\] ↦ D(σ(x)) times a fixed nonzero factor, for the Bloch–Wigner dilogarithm D.
 
 **How the definition helps.** The Bloch–Wigner dilogarithm D satisfies the five-term relation, so \[x\] ↦ D(σ(x)) is well defined on the Bloch group (our own description). Suslin’s comparison identifies the rational Bloch group with rational K₃(F). Under it, this evaluation gives Borel’s coordinate at σ up to a fixed nonzero factor.
 
 **Paper or page:** [A full-rank subgroup of Bloch Groups of CM Fields](https://arxiv.org/abs/2507.05792). It says: “is induced by mapping \[x\] in F♭ to iD(σ(x)).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Borel covolumes absorb basis choices
 
@@ -2765,7 +2765,7 @@
 
 **Definition.** For a number field F and i ≥ 2, the regulator covolume is the cell volume of the lattice that the Borel regulator makes from K₂ᵢ₋₁(F). The regulator has its usual normalization, with one coordinate per conjugate pair of nonreal embeddings, plus one per real embedding for odd i.
 
-**Problem.** Borel’s theorem expresses the first nonzero Taylor coefficient of the Dedekind zeta function at 1−i as a nonzero rational multiple of this volume.
+**Problem.** Let F be a number field and i ≥ 2. The first nonzero Taylor coefficient of the Dedekind zeta function of F at 1−i is a nonzero rational multiple of the regulator covolume (Borel).
 
 **How the definition helps.** A lattice has a volume without any choice of basis, so the formula needs no generators (our own explanation). The usual determinant of the regulator images of a basis of K₂ᵢ₋₁(F) modulo torsion measures the same volume. Borel proves that the image is a full lattice and relates its volume to the zeta coefficient.
 
@@ -2799,11 +2799,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 11R70, 11R34. arXiv math.KT, math.NT. Level 4: research.
 
-**Definition.** A scheme has étale ℓ-cohomological dimension at most two if every ℓ-primary torsion sheaf has zero étale cohomology above degree two. For ℓ odd, 𝒪F\[1/ℓ\] has this property (our own). So its cohomology with the Tate twists ℤℓ(i), limits of tensor powers of ℓ-power roots of unity, lives in degrees 0 to 2.
+**Definition.** A scheme has étale ℓ-cohomological dimension at most two if every ℓ-primary torsion sheaf has zero étale cohomology above degree two. The Tate twist ℤℓ(i) is the limit of the i-th tensor powers of the groups of ℓ-power roots of unity.
 
 **Problem.** Let F be a number field, ℓ an odd prime and i ≥ 2. Then K₂ᵢ₋₁(𝒪F) ⊗ ℤℓ ≅ H¹(𝒪F\[1/ℓ\], ℤℓ(i)) and K₂ᵢ₋₂(𝒪F) ⊗ ℤℓ ≅ H²(𝒪F\[1/ℓ\], ℤℓ(i)).
 
-**How the definition helps.** The descent spectral sequence then has only columns zero to two and only even rows, so every differential is zero (our own). Nontrivial twists have zero H⁰ here, which leaves one group in each stated degree. Quillen–Lichtenbaum comparison and localization identify the limit with the displayed K-groups.
+**How the definition helps.** For ℓ odd, 𝒪F\[1/ℓ\] has étale ℓ-cohomological dimension at most two (our own). So the descent spectral sequence has only columns zero to two and only even rows, and every differential is zero (our own). Nontrivial twists have zero H⁰ here, which leaves one group in each stated degree. Quillen–Lichtenbaum comparison and localization identify the limit with the displayed K-groups.
 
 **Wikipedia:** [Algebraic K-theory](https://en.wikipedia.org/wiki/Algebraic_K-theory), [Quillen–Lichtenbaum conjecture](https://en.wikipedia.org/wiki/Quillen%E2%80%93Lichtenbaum_conjecture). It says: “In the case studied by Lichtenbaum, the spectral sequence would degenerate, yielding Lichtenbaum's conjecture.”
 
@@ -2835,11 +2835,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)). arXiv math.KT, math.NT. Level 4: research.
 
-**Definition.** For a number field F and n ≥ 2, take one real coordinate per embedding of F into ℂ. Keep the vectors fixed by complex conjugation acting with sign (−1)ⁿ⁻¹. A conjugate pair then gives one dimension, and a real embedding gives one only for odd n.
+**Definition.** Let F be a number field and n ≥ 2, and take one real coordinate per embedding of F into ℂ. The Borel regulator target is the space of vectors fixed by complex conjugation. Conjugation swaps the coordinates of conjugate embeddings and multiplies by the sign (−1)ⁿ⁻¹.
 
 **Problem.** For n ≥ 2, let r₁ count real embeddings of F and r₂ count conjugate pairs of nonreal embeddings. The rank of K₂ₙ₋₁(𝒪F) is r₁ + r₂ for odd n and r₂ for even n.
 
-**How the definition helps.** Borel’s regulator identifies K₂ₙ₋₁(𝒪F) ⊗ ℝ with this space, so the rank is its dimension (our own explanation). A conjugate pair gives one free coordinate. A real embedding is fixed by conjugation, so its coordinate survives only when the sign is +1, that is for odd n.
+**How the definition helps.** Borel’s regulator identifies K₂ₙ₋₁(𝒪F) ⊗ ℝ with the Borel regulator target, so the rank is its dimension (our own explanation). A conjugate pair gives one free coordinate. A real embedding is fixed by conjugation, so its coordinate survives only when the sign is +1, that is for odd n.
 
 **nLab:** [higher regulator](https://ncatlab.org/nlab/show/higher+regulator). It says: “a higher regulator, or just regulator for short, is a homomorphism from algebraic K-theory to a suitable ordinary cohomology theory.”
 
@@ -2857,7 +2857,7 @@
 
 **Definition.** Let F be the function field of a smooth integral variety X over ℚ. Its Deligne cohomology is the direct limit of the real Deligne cohomology of U\_ℝ over nonempty open U ⊂ X. Two classes become equal when they agree on some smaller open subset, so any closed subset can be discarded.
 
-**Problem.** Regulator classes defined on open subsets land in one group that depends only on F. Another smooth integral variety with the same function field gives a canonically isomorphic group for the chosen field identification.
+**Problem.** The Deligne cohomology of the function field F depends only on F, so regulator classes defined on open subsets all land in one group. Another smooth integral variety with the same function field gives a canonically isomorphic group for the chosen field identification.
 
 **How the definition helps.** A field identification gives isomorphic dense open subsets of the two varieties, and the limit can be computed inside either one (our own argument). The construction of the regulator maps into this group is the separate result cited by Trieu.
 
@@ -2912,9 +2912,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 11R42. arXiv math.NT, math.KT. Level 4: research.
 
-**Definition.** Let F/K be a finite Galois extension of number fields with group G, and V a finite-dimensional complex G-representation. Form K₂ₙ₋₁(𝒪F) ⊗ℤ V, and take the complex dimension of the subspace fixed when G acts on both factors at once.
+**Definition.** Let F/K be a finite Galois extension of number fields with group G, and V a finite-dimensional complex G-representation. The fixed space (K₂ₙ₋₁(𝒪F) ⊗ℤ V)ᴳ is the subspace of K₂ₙ₋₁(𝒪F) ⊗ℤ V fixed when G acts on both factors at once.
 
-**Problem.** For n ≥ 2 this dimension equals the order of vanishing at 1−n of the Artin L-function attached to V.
+**Problem.** For n ≥ 2, the complex dimension of the fixed space (K₂ₙ₋₁(𝒪F) ⊗ℤ V)ᴳ equals the order of vanishing at 1−n of the Artin L-function attached to V.
 
 **How the definition helps.** The equivariant regulator identifies the complexified K-group with embedding coordinates on which conjugation acts with sign (−1)ⁿ⁻¹. Invariants then count one copy of V per complex place of K and the (−1)ⁿ⁻¹-eigenspace of conjugation per real place (our own). The Artin functional equation and nonvanishing at n turn this count into the vanishing order.
 
@@ -2950,7 +2950,7 @@
 
 **Definition.** For a field F and a prime ℓ invertible in F, the Kummer class of a ∈ F× is σ ↦ σ(α)/α, where α<sup>ℓ</sup> = a. Its values are ℓth roots of unity, so it lives in cohomology with coefficients μℓ carrying their Galois action. The norm-residue map sends {a₁,…,aₙ} to the cup product of their Kummer classes in Hⁿ(F, μℓ⊗ⁿ), and sends 1 to 1 when n = 0.
 
-**Problem.** For each n ≥ 0, this map identifies degree n Milnor K-theory modulo ℓ with degree n Galois cohomology with those coefficients.
+**Problem.** For each n ≥ 0, the norm-residue map identifies degree n Milnor K-theory of F modulo ℓ with the Galois cohomology group Hⁿ(F, μℓ⊗ⁿ).
 
 **How the definition helps.** Kummer classes take values in roots of unity, so only the twisted coefficients match Milnor K-theory. In our own example F = 𝔽₂ and ℓ = 3, Milnor K₁ modulo 3 is zero, but H¹(F, ℤ/3) = ℤ/3, so constant coefficients fail. Kummer theory proves degree one, and the norm-residue theorem proves the higher degrees.
 
@@ -2986,11 +2986,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)). arXiv math.KT, math.NT. Level 4: research.
 
-**Definition.** For a finite set S of finite primes of a number field F, the S-integers may have denominators only at primes in S. Their zeta function omits those Euler factors, and their localization sequence adds one residue-field K-group for each prime in S (our own).
+**Definition.** Let S be a finite set of finite primes of a number field F. The ring of S-integers consists of the elements of F with denominators only at primes in S. Its zeta function is the Dedekind zeta function of F without the Euler factors at S.
 
-**Problem.** Fix n ≥ 2. Passing to S-integers multiplies the order of their K-group K₂ₙ₋₂ by the product over S of qⁿ⁻¹−1, where q is each residue field’s size.
+**Problem.** For n ≥ 2, passing from the integers of F to the S-integers multiplies the order of K₂ₙ₋₂ by the product of qⁿ⁻¹−1 over S. Here q is the size of the residue field of each prime.
 
-**How the definition helps.** Finite fields have no even K-groups in positive degree, and localization maps onto the residue terms, so their orders multiply in (our own). Quillen’s finite-field calculation gives the order qⁿ⁻¹−1 of each residue group K₂ₙ₋₃(𝔽q).
+**How the definition helps.** The localization sequence for the S-integers adds one residue-field K-group K₂ₙ₋₃(𝔽q) for each prime in S (our own). Finite fields have no even K-groups in positive degree, and localization maps onto the residue terms, so their orders multiply in (our own). Quillen’s finite-field calculation gives the order qⁿ⁻¹−1 of each residue group K₂ₙ₋₃(𝔽q).
 
 **Paper or page:** [A full-rank subgroup of Bloch Groups of CM Fields](https://arxiv.org/abs/2507.05792). It says: “K₂ᵢ₋₁(𝔽q) ≃ ℤ/(qⁱ−1), K₂ᵢ(𝔽q)=0.”
 
@@ -3107,7 +3107,7 @@
 
 **Paper or page:** [On the p-divisibility of even K-groups of the ring of integers of a cyclotomic field](https://arxiv.org/abs/2308.04099). It says: “Let F be a totally real abelian number field of degree r.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Telescopic localization states Quillen–Lichtenbaum as a claim about connective covers
 
@@ -3117,7 +3117,7 @@
 
 **Definition.** At a prime p, T(1) is the telescope of a v₁-periodic self-map of a mod-p Moore spectrum. Localization at T(1) keeps only what T(1) detects: it universally inverts the maps that become equivalences after smashing with T(1).
 
-**Problem.** Let S = ℤ\[1/p\], or S = 𝔽ℓ with ℓ ≠ p. Then the p-completed K-theory spectrum of S is the connective cover of the telescopic localization of K(S).
+**Problem.** Let S = ℤ\[1/p\], or S = 𝔽ℓ with ℓ ≠ p. Then the p-completed K-theory spectrum of S is the connective cover of the localization of K(S) at T(1).
 
 **How the definition helps.** The localized spectrum holds the whole étale side in one object, so the comparison becomes one statement about a map of spectra. Its homotopy comes from étale cohomology of S with Tate-twisted coefficients (our own). The work is the norm-residue theorem of Voevodsky and Rost, with the 2-primary work of Rognes and Weibel.
 
@@ -3170,11 +3170,11 @@
 
 *Rules out counterexamples.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 14C15. arXiv math.AG, math.KT. Level 4: research.
 
-**Definition.** On a smooth projective complex surface, a higher Chow cycle of type (2,1) is a sum of curves carrying rational functions whose divisors cancel. Its transcendental regulator tests the Deligne regulator only against holomorphic two-forms, modulo periods over closed integral two-cycles. A holomorphic two-form restricts to zero on any complex curve (our own).
+**Definition.** On a smooth projective complex surface, a higher Chow cycle of type (2,1) is a sum of curves carrying rational functions whose divisors cancel. Its transcendental regulator tests the Deligne regulator only against holomorphic two-forms, modulo periods over closed integral two-cycles.
 
 **Problem.** Products of divisors with nonzero constants have zero transcendental regulator. A nonzero value therefore detects an indecomposable class, one outside the subgroup generated by these products.
 
-**How the definition helps.** For a divisor times a constant, the regulator is integration over the divisor’s curves, which holomorphic two-forms kill (our own explanation). Sato’s proposition gives the resulting indecomposability test.
+**How the definition helps.** For a divisor times a constant, the regulator is integration over the divisor’s curves, and a holomorphic two-form restricts to zero on any complex curve (our own explanation). Sato’s proposition gives the resulting indecomposability test.
 
 **Paper or page:** [Higher Chow cycles on a family of Kummer surfaces](https://arxiv.org/abs/2211.16109v4). It says: “In other words, the transcendental regulator map factors through CH²(X,1)ᵢₙᵈ.”
 
@@ -3207,9 +3207,9 @@
 
 *Rules out counterexamples.* MSC 19G38 (Hermitian K-theory, relations with K-theory of rings). arXiv math.KT. Level 4: research.
 
-**Definition.** R is a commutative local ring whose residue field, the quotient by its unique maximal ideal, has more than two elements.
+**Definition.** For a commutative local ring R, the degree-zero Milnor–Witt K-group K₀ᴹᵂ(R) is built from symbols of units, with relations that we omit. The Grothendieck–Witt ring GW(R) consists of formal differences of nondegenerate symmetric bilinear forms over R.
 
-**Problem.** For these rings the natural map K₀ᴹᵂ(R) → GW(R), from degree-zero Milnor–Witt K-theory to the Grothendieck–Witt ring, is an isomorphism. Here K₀ᴹᵂ(R) is built from symbols of units, and GW(R) from formal differences of nondegenerate symmetric bilinear forms.
+**Problem.** Let R be a commutative local ring whose residue field has more than two elements. Then the natural map K₀ᴹᵂ(R) → GW(R) is an isomorphism.
 
 **How the definition helps.** The hypothesis excludes rings where two different symbol classes give the same form class (our own). For 𝔽₂\[x\]/(x⁴), the map is onto with kernel of order two. The comparison theorem proves that the symbol relations suffice once the residue field is larger (our own).
 
@@ -3345,7 +3345,7 @@
 
 **nLab:** [KK-theory](https://ncatlab.org/nlab/show/KK-theory). It says: “KK(ℂ, A) ≃ K₀(A)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Mapping cone triangles give KK exact sequences for every homomorphism
 
@@ -3371,11 +3371,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19K35 (Kasparov theory (KK-theory)), 46L80. arXiv math.OA, math.KT. Level 4: research.
 
-**Definition.** K(A) is a module spectrum over KU = K(ℂ) through the external product. For two such modules M and N, their tensor product over KU is the realization of the bar construction M ⊗ KU⊗ⁿ ⊗ N. It keeps the torsion that tensoring homotopy groups loses.
+**Definition.** The K-theory spectrum K(A) of a C\*-algebra A is a module spectrum over KU = K(ℂ) through the external product. For two such modules M and N, their tensor product over KU is the realization of the bar construction M ⊗ KU⊗ⁿ ⊗ N.
 
 **Problem.** Let A lie in the UCT class, the smallest stable subcategory of KK that contains ℂ and is closed under colimits. Then for every B in KK, the canonical map K(A) ⊗<sub>KU</sub> K(B) → K(A ⊗ B) is an equivalence.
 
-**How the definition helps.** The module tensor product turns the whole product formula into one map of spectra (our own formulation). The cited theorem proves that this map is an equivalence, an isomorphism on homotopy groups in every degree, for A in the UCT class.
+**How the definition helps.** The module tensor product turns the whole product formula into one map of spectra (our own formulation). It keeps the torsion that tensoring homotopy groups loses. The source's theorem proves that this map is an equivalence, an isomorphism on homotopy groups in every degree, for A in the UCT class.
 
 **Paper or page:** [A survey on operator K-theory via homotopical algebra](https://arxiv.org/abs/2311.17191v1), [A survey on operator K-theory via homotopical algebra](https://arxiv.org/abs/2311.17191v1). It says: “For A in UCT and B in 𝐊𝐊, the canonical map K(A) ⊗<sub>KU</sub> K(B) → K(A ⊗ B) is an equivalence.”
 
@@ -3389,11 +3389,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19K35 (Kasparov theory (KK-theory)), 18G25, 18G80. arXiv math.KT, math.OA. Level 4: research.
 
-**Definition.** A homological ideal 𝔍 consists of all maps that a given stable homological functor sends to zero. An object P is 𝔍-projective if every map in 𝔍 with source P is zero, so the functor detects every map out of P.
+**Definition.** In a triangulated category, a homological ideal 𝔍 is the set of all maps that a given stable homological functor sends to zero. An object P is 𝔍-projective if every map in 𝔍 with source P is zero. A 𝔍-projective resolution of length one presents an object by two 𝔍-projective objects, with an exactness condition that we omit.
 
-**Problem.** If A has a length-one 𝔍-projective resolution and lies in the localizing subcategory generated by 𝔍-projectives, each cohomological F gives 0 → ℝ¹F(ΣA) → F(A) → ℝ⁰F(A) → 0. For the K-theory ideal and F = KK(–,B), this is 0 → Ext¹(K∗₊₁(A),K∗(B)) → KK∗(A,B) → Hom(K∗(A),K∗(B)) → 0 with graded groups.
+**Problem.** Let A have a 𝔍-projective resolution of length one and lie in the localizing subcategory generated by the 𝔍-projective objects. Then each cohomological functor F has an exact sequence 0 → ℝ¹F(ΣA) → F(A) → ℝ⁰F(A) → 0 of derived functors relative to 𝔍.
 
-**How the definition helps.** A length-one resolution leaves only two derived functors in the Meyer–Nest universal coefficient theorem. For the K-theory ideal, those functors give graded Hom and Ext on K-groups (our own).
+**How the definition helps.** A resolution of length one has only two terms, so F has only the two derived functors ℝ⁰F and ℝ¹F. The two terms and A form an exact triangle, and the long exact sequence of F on it breaks into this short sequence (our own). For the K-theory ideal in KK and F = KK(–,B), the derived functors are graded Hom and Ext of K-groups (our own). This gives the sequence 0 → Ext¹(K∗₊₁(A),K∗(B)) → KK∗(A,B) → Hom(K∗(A),K∗(B)) → 0 (our own).
 
 **Paper or page:** [Relative homological algebra for bivariant K-theory](https://arxiv.org/abs/2303.01281). It says: “Let 𝔍 be a homological ideal in a triangulated category 𝔗. Let A ∈ 𝔗 have an 𝔍-projective resolution of length one. Suppose also that A ∈ ⟨𝔓𝔍⟩.”
 
@@ -3431,7 +3431,7 @@
 
 **Problem.** For even spectral triples (𝒜,H₁,D₁) on A and (ℬ,H₂,D₂) on B, with γ₁ the grading of H₁, the closure of D₁⊗1+γ₁⊗D₂ is a spectral triple for 𝒜⊙ℬ on A ⊗min B. Its class is the external Kasparov product of the two classes.
 
-**How the definition helps.** The grading makes the two summands anticommute, so their squared sum separates into D₁² ⊗ 1 + 1 ⊗ D₂² (our own). The unbounded external product theorem identifies the resulting bounded-transform class with the Kasparov product (our own). The quote gives the odd-by-odd version.
+**How the definition helps.** The grading γ₁ makes the two summands anticommute, so the square of the sum is D₁² ⊗ 1 + 1 ⊗ D₂² (our own). So the sum has compact resolvent, because D₁ and D₂ do (our own). The unbounded external product theorem identifies the class of the sum with the Kasparov product (our own).
 
 **Paper or page:** [Real Spectral Triples on Crossed Products](https://arxiv.org/abs/2012.15698). It says: “The triple (𝒜 ⊙ ℬ, H ⊕ H, D) is an even spectral triple on A ⊗min B and represents the external Kasparov product of \[(𝒜, H<sub>A</sub>, D<sub>A</sub>)\] ∈ KK₁(A, ℂ) with \[(ℬ, H<sub>B</sub>, D<sub>B</sub>)\] ∈ KK₁(B, ℂ).”
 
@@ -3465,11 +3465,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 19K56 (Index theory), 51F30. arXiv math.OA, math.MG. Level 4: research.
 
-**Definition.** A coarse embedding f of X into Hilbert space keeps close points close and sends far points far apart, at controlled rates. Precisely, ρ₋(d(x,y)) ≤ ‖f(x)−f(y)‖ ≤ ρ₊(d(x,y)) for all x, y, with nondecreasing ρ₋, ρ₊: \[0,∞) → \[0,∞) and ρ₋ → ∞.
+**Definition.** A coarse embedding f of a metric space X into Hilbert space keeps close points close and sends far points far apart, at controlled rates. Precisely, ρ₋(d(x,y)) ≤ ‖f(x)−f(y)‖ ≤ ρ₊(d(x,y)) for all x, y, with nondecreasing ρ₋, ρ₊: \[0,∞) → \[0,∞) and ρ₋ → ∞.
 
-**Problem.** A uniformly discrete bounded-geometry space that coarsely embeds into Hilbert space has an isomorphic coarse assembly map (Yu). Coarse disjoint unions of bounded-degree expanders admit no such embedding, and some have nonsurjective coarse assembly maps (Higson, Lafforgue and Skandalis).
+**Problem.** For a uniformly discrete space of bounded geometry that coarsely embeds into Hilbert space, the coarse assembly map is an isomorphism (Yu). A coarse disjoint union of bounded-degree expanders has no such embedding, and for some of these the coarse assembly map is not surjective (Higson–Lafforgue–Skandalis).
 
-**How the definition helps.** Yu’s coarse Baum–Connes theorem uses exactly these two distance bounds (our own). The quoted obstruction rules out coarse disjoint unions of expanders, which include the known counterexamples to surjectivity (our own).
+**How the definition helps.** Yu’s theorem does the real work: the two distance bounds let it carry a Bott periodicity argument from Hilbert space back to X (our own). An expander satisfies a Poincaré inequality, which keeps the average distance between image points bounded, so ρ₋ cannot tend to infinity (our own). These unions include the known spaces whose coarse assembly map is not surjective (our own).
 
 **Wikipedia:** [Asymptotic dimension](https://en.wikipedia.org/wiki/Asymptotic_dimension). It says: “If X is a metric space with asdim(X)&lt;∞ then X admits a coarse (uniform) embedding into a Hilbert space.”
 
@@ -3488,7 +3488,7 @@
 
 **Definition.** The half-plane system is modelled by a Toeplitz extension 0 → A<sub>bdr</sub> → A<sub>full</sub> → A<sub>blk</sub> → 0 of C\*-algebras, with A<sub>blk</sub> the bulk algebra and A<sub>bdr</sub> the edge algebra. A bulk insulator gives a class in K₀(A<sub>blk</sub>) by its Fermi projection. Its edge class is the image under the connecting map ∂ into K₁(A<sub>bdr</sub>).
 
-**Problem.** For a two-dimensional insulator whose Fermi level lies in a spectral gap, the bulk Hall conductance, the Chern number of the Fermi projection, equals the edge conductance, a winding number of the edge unitary (with matching sign conventions).
+**Problem.** Take a two-dimensional insulator whose Fermi level lies in a spectral gap. Its bulk Hall conductance, the Chern number of the Fermi projection, equals its edge conductance, a winding number of the edge unitary, with matching sign conventions.
 
 **How the definition helps.** Since the edge class is defined as ∂ of the bulk class, the two classes correspond by definition, and only the numbers must be compared. The work moves into showing that the Chern cocycle on the bulk and the winding cocycle on the edge are dual under ∂, so that pairing with them commutes with the boundary map.
 
@@ -3504,11 +3504,11 @@
 
 *True by definition. Confidence: medium.* MSC 19K56 (Index theory), 19K33, 57R67. arXiv math.KT, math.OA. Level 4: research.
 
-**Definition.** For a free proper cocompact Γ-space X, D\* is the norm closure of equivariant finite-propagation operators on an ample equivariant X-module that are pseudolocal. Pseudolocal means commuting with every function in C₀(X) up to a compact operator. Its K-groups, with the conventional degree shift and a direct limit over Γ-compact subspaces for general EΓ, are the analytic structure groups.
+**Definition.** For a free proper cocompact Γ-space X, D\* is the norm closure of equivariant finite-propagation operators on an ample equivariant X-module that are pseudolocal. Pseudolocal means commuting with every function in C₀(X) up to a compact operator. The analytic structure groups are the K-groups of D\*, with the conventional degree shift and a direct limit over Γ-compact subspaces for general EΓ.
 
-**Problem.** The Roe extension gives the analytic surgery exact sequence, with quotient term Kᵢ₊₁(D\*/C\*) identified with Kᵢ(X/Γ) on Γ-compact pieces. For torsion-free Γ and X = EΓ, assembly is an isomorphism precisely when all analytic structure groups vanish.
+**Problem.** The analytic structure groups fit into the analytic surgery exact sequence, with the K-homology of X/Γ and the K-theory of the reduced group C\*-algebra. For torsion-free Γ and X = EΓ, the Baum–Connes assembly map is an isomorphism exactly when all analytic structure groups vanish.
 
-**How the definition helps.** The six-term K-theory sequence of the Roe ideal stays exact under direct limits (our own). Paschke duality identifies the quotient term, and the boundary map for EΓ identifies with assembly (our own). Exactness makes both boundary maps isomorphisms precisely when both structure groups vanish (our own).
+**How the definition helps.** The Roe algebra C\* is an ideal in D\*, so K-theory gives a six-term exact sequence for C\*, D\* and D\*/C\* (our own). Paschke duality identifies Kᵢ₊₁(D\*/C\*) with Kᵢ(X/Γ), and for EΓ the boundary map is assembly (our own). By exactness, the boundary maps are isomorphisms exactly when the K-groups of D\* vanish (our own). The sequence stays exact under the direct limit (our own).
 
 **Paper or page:** [Admissible Higson-Roe sequences for transformation groupoids](https://arxiv.org/abs/2411.00182v2). It says: “The group Γ satisfies the rectified Baum-Connes conjecture with coefficients in C(X) if and only if the structure groups 𝒮ᴮᴳᵂᵢ(X⋊Γ) are trivial.”
 
@@ -3577,17 +3577,17 @@
 
 *True by definition.* MSC 19K56 (Index theory), 46L80. arXiv math.OA, math.KT. Level 4: research.
 
-**Definition.** If a partial isometry v lifts a unitary u of the quotient, then ∂\[u\] = \[1−v\*v\] − \[1−vv\*\] in K₀ of the ideal. This is the kernel projection minus the projection onto the missing part of the range.
+**Definition.** For an ideal J of a C\*-algebra A, the index map ∂ sends each unitary u of A/J to a class in K₀(J). If a partial isometry v in A lifts u, then ∂\[u\] = \[1−v\*v\] − \[1−vv\*\]. This is the projection onto the kernel of v minus the projection onto the missing part of its range.
 
-**Problem.** For the algebra generated by the unilateral shift and its adjoint, quotienting by compact operators gives the continuous functions on the circle. The boundary sends the circle coordinate to minus the rank-one projection class.
+**Problem.** The Toeplitz algebra is generated by the unilateral shift, and its quotient by the compact operators is the algebra of continuous functions on the circle. The index map sends the circle coordinate to minus the class of a rank-one projection.
 
-**How the definition helps.** The Toeplitz extension identifies the shift modulo compact operators with the circle coordinate. The shift has zero kernel and misses exactly the first basis vector (our own). Its two defects therefore give minus the rank-one projection class (our own).
+**How the definition helps.** The shift is a partial isometry that lifts the circle coordinate, so the formula applies with v the shift. The shift has zero kernel and misses exactly the first basis vector (our own). Its two defects therefore give minus the rank-one projection class (our own).
 
 **Wikipedia:** [Toeplitz algebra](https://en.wikipedia.org/wiki/Toeplitz_algebra). It says: “So the Toeplitz algebra can be viewed as the C\*-algebra extension of continuous functions on the circle by the compact operators.”
 
 **Paper or page:** [Notes on C★-algebras](https://arxiv.org/abs/2505.17456v1). It says: “Then ∂(\[u\])=\[1ₙ−v\*v\]−\[1ₙ−vv\*\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The proper classifying space lets the assembly map work for finite groups
 
@@ -3595,7 +3595,7 @@
 
 *Rules out counterexamples.* MSC 19K56 (Index theory), 19K33. arXiv math.KT, math.OA. Level 4: research.
 
-**Definition.** A model of E̲Γ, for discrete Γ, is a Γ-CW complex whose fixed sets are contractible for finite subgroups and empty for infinite ones.
+**Definition.** The classifying space for proper actions of a discrete group Γ, written E̲Γ, is a Γ-CW complex with a condition on fixed sets. The fixed set of each finite subgroup is contractible, and the fixed set of each infinite subgroup is empty.
 
 **Problem.** For a finite group G, the space E̲G is a point, so the Baum–Connes assembly map of G is an isomorphism. Both sides are the representation ring R(G), the group of formal differences of representations of G.
 
@@ -3631,11 +3631,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 19K56 (Index theory), 22D55, 46L80. arXiv math.OA, math.KT. Level 4: research.
 
-**Definition.** For a discrete group Γ, the reduced C\*-algebra C\*ᵣ(Γ) is the operator-norm closure of the complex group ring acting by left translation on ℓ²(Γ), the square-summable functions on Γ. For infinite Γ this action has no nonzero invariant vector, so the Kazhdan projection onto invariant vectors becomes zero there (our own).
+**Definition.** For a discrete group Γ, the reduced C\*-algebra C\*ᵣ(Γ) is the operator-norm closure of the complex group ring acting on ℓ²(Γ) by left translation. Here ℓ²(Γ) is the space of square-summable functions on Γ. The maximal C\*-algebra instead completes the group ring in the largest C\*-norm.
 
 **Problem.** For every hyperbolic group, reduced assembly is an isomorphism. For infinite hyperbolic groups with property (T), including cocompact lattices in Sp(n,1) for n ≥ 2, maximal assembly is not surjective.
 
-**How the definition helps.** In the reduced algebra the Kazhdan projection p vanishes, while in maximal K-theory the trivial representation detects its class \[p\] (our own). If maximal assembly hit \[p\], its preimage would map to zero under reduced assembly, which contradicts injectivity (our own). Lafforgue proves that reduced assembly is an isomorphism for hyperbolic groups.
+**How the definition helps.** An infinite Γ has no nonzero invariant vector in ℓ²(Γ), so the Kazhdan projection p onto invariant vectors is zero in C\*ᵣ(Γ) (our own). In the maximal algebra of a group with property (T), p is nonzero, and the trivial representation detects its class \[p\] (our own). If maximal assembly hit \[p\], its preimage would map to zero under reduced assembly, which contradicts injectivity (our own). Lafforgue proves that reduced assembly is an isomorphism for hyperbolic groups.
 
 **Wikipedia:** [Baum–Connes conjecture](https://en.wikipedia.org/wiki/Baum%E2%80%93Connes_conjecture). It says: “It was a long-standing problem since the first days of the conjecture to expose a single infinite property T-group that satisfies it.”
 
@@ -3651,15 +3651,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 19K99 (K-theory and operator algebras), 47A53. arXiv math.KT. Level 4: research.
 
-**Definition.** A self-adjoint Fredholm operator, one with closed range and finite-dimensional kernel and cokernel, is essentially positive if its image modulo compact operators has nonnegative spectrum. Fredholm means invertible modulo compacts by Atkinson’s theorem, so this image is positive and invertible, while finitely many negative eigenvalues stay allowed (our own).
+**Definition.** A Fredholm operator is a bounded operator with closed range and finite-dimensional kernel and cokernel. A self-adjoint Fredholm operator is essentially positive if its image modulo the compact operators has nonnegative spectrum.
 
 **Problem.** On an infinite-dimensional separable complex Hilbert space, the essentially positive operators form one whole component of the self-adjoint Fredholm operators in the operator norm. This component contracts continuously to the identity.
 
-**How the definition helps.** The straight line from a positive invertible element to the identity stays positive and invertible, so straight lines contract the essentially positive operators (our own). Along a continuous path of self-adjoint Fredholm operators, the spectrum modulo compacts cannot become negative without crossing zero, so the set is a whole component (our own).
+**How the definition helps.** By Atkinson’s theorem a Fredholm operator is invertible modulo compact operators, so an essentially positive operator has positive invertible image there (our own). The straight line from a positive invertible element to the identity stays positive and invertible, so straight lines contract the essentially positive operators (our own). Along a path of self-adjoint Fredholm operators, the spectrum modulo compacts cannot become negative without crossing zero, so the set is a whole component (our own).
 
 **Paper or page:** [Chern character and Fermi point](https://arxiv.org/abs/2505.06704). It says: “consisting of self-adjoint Fredholm operators that are positive in the Calkin algebra, forms a path-connected component of Fredₛₐ and is contractible.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Spectral maps expose the kernel fiber
 
@@ -3667,11 +3667,11 @@
 
 *True by definition.* MSC 19K99 (K-theory and operator algebras). arXiv math.KT. Level 4: research.
 
-**Definition.** The K-theory space of a graded C\*-algebra A is the space of graded star homomorphisms from C₀(ℝ), graded by reflection, into A stabilized by the graded compact operators whose even and odd parts are both infinite-dimensional. It has the topology of norm convergence on each input. So a point maps to zero in a quotient’s K-theory space exactly when its values lie in the stabilized kernel (our own).
+**Definition.** The K-theory space of a graded C\*-algebra A is the space of graded star homomorphisms from C₀(ℝ), graded by reflection, into the stabilization of A. The stabilization is the graded tensor product of A with the compact operators on a graded Hilbert space with infinite-dimensional even and odd parts. The space has the topology of norm convergence on each input.
 
 **Problem.** A surjective grading-preserving star homomorphism induces a map of K-theory spaces. Its homotopy fiber over zero is equivalent to the kernel’s K-theory space.
 
-**How the definition helps.** The ordinary fiber over zero is, by the definition, the kernel’s K-theory space (our own). The cited result that the map is a Serre fibration then lets this ordinary fiber compute the homotopy fiber (our own).
+**How the definition helps.** A point of the K-theory space maps to zero for the quotient exactly when its values lie in the stabilized kernel (our own). So the ordinary fiber over zero is the kernel’s K-theory space (our own). The cited result that the map is a Serre fibration then lets this ordinary fiber compute the homotopy fiber (our own).
 
 **Paper or page:** [The spectral model of (Real) K-theory](https://arxiv.org/abs/2410.21606). It says: “Then, 𝕂(A,H) → 𝕂(B,H) is a Serre fibration, with fiber 𝕂(J).”
 
@@ -3685,11 +3685,11 @@
 
 *True by definition.* MSC 19K99 (K-theory and operator algebras). arXiv math.KT. Level 4: research.
 
-**Definition.** The external product of graded star homomorphisms f and g from S = C₀(ℝ), graded by reflection, into stabilized algebras is (f ⊗ g) ∘ Δ, with graded tensor products. Here Δ sends the coordinate x to x ⊗ 1 + 1 ⊗ x by functional calculus, a splitting that is coassociative and fixed by the graded swap (our own).
+**Definition.** Let S be C₀(ℝ), graded by reflection, and let f and g be graded star homomorphisms from S into stabilized graded C\*-algebras. Their external product is (f ⊗ g) ∘ Δ, with graded tensor products. Here Δ: S → S ⊗ S sends the coordinate x to x ⊗ 1 + 1 ⊗ x by functional calculus.
 
 **Problem.** At the level of maps, the external product is associative after the canonical identification of the two tensor products. Swapping the inputs gives the same result after the graded swap, which introduces a minus sign when both factors are odd.
 
-**How the definition helps.** Coassociativity says the two ways to split the input three ways give the same map, so both bracketings agree before taking classes (our own). The graded swap fixes x ⊗ 1 + 1 ⊗ x, so swapping f and g changes the product only by the graded swap of the targets (our own).
+**How the definition helps.** The map Δ is coassociative: splitting the input three ways gives the same map in either order (our own). So both bracketings of a triple product agree before taking classes (our own). The graded swap fixes x ⊗ 1 + 1 ⊗ x, so swapping f and g only applies the graded swap to the target (our own).
 
 **Paper or page:** [The spectral model of (Real) K-theory](https://arxiv.org/abs/2410.21606). It says: “Products are commutative and associative, in the sense that the following diagrams commute strictly”
 
@@ -3722,11 +3722,11 @@
 
 *True by definition.* MSC 19L10 (Riemann-Roch theorems, Chern characters), 58J20. arXiv math.DG, math-ph. Level 4: research.
 
-**Definition.** A superconnection A on a graded bundle is an odd operator on bundle-valued forms with the graded Leibniz rule A(αs) = dα·s + (−1)ᵏαA(s) for each k-form α. Its Chern form is the supertrace of exp(−A²), the even trace minus the odd trace. The Leibniz rule makes the derivative of a supertrace equal the supertrace of the graded commutator with A (our own).
+**Definition.** A superconnection A on a graded bundle is an odd operator on bundle-valued forms that satisfies the graded Leibniz rule. The rule is A(αs) = dα·s + (−1)ᵏαA(s) for each k-form α and section s. Its Chern form is the supertrace of exp(−A²), where the supertrace is the even trace minus the odd trace.
 
-**Problem.** The Chern character form of a finite-rank superconnection is closed.
+**Problem.** The Chern form of a superconnection on a graded bundle of finite rank is closed.
 
-**How the definition helps.** A commutes with its square, so it commutes with exp(−A²), and the derivative of the Chern form is the supertrace of a zero commutator (our own). The transgression formula shows this definition gives the same cohomology class as the ordinary connection formula, with matching normalization.
+**How the definition helps.** The Leibniz rule makes the derivative of a supertrace equal to the supertrace of the graded commutator with A (our own). A commutes with its square, so it commutes with exp(−A²), and the derivative of the Chern form is the supertrace of zero (our own).
 
 **Paper or page:** [The families analytic index for 1∣1-dimensional Euclidean field theories](https://arxiv.org/abs/2303.09207v1). It says: “When it exists, the Chern form of a Clₙ-linear superconnection 𝔸 is closed and has total degree n.”
 
@@ -3758,15 +3758,15 @@
 
 *Rules out counterexamples.* MSC 19L41 (Connective K-theory, cobordism), 55N20. arXiv math.AT, math.KT. Level 4: research.
 
-**Definition.** Connective K-theory ku is the connective cover of periodic K-theory KU, keeping its homotopy groups in degrees zero and up and removing the negative ones. So the homotopy ring of ku is ℤ\[β\], where the Bott element β in degree two is no longer invertible (our own).
+**Definition.** Connective K-theory ku is the connective cover of periodic K-theory KU, keeping its homotopy groups in degrees zero and up and removing the negative ones. The Bott element β generates its homotopy group in degree two (our own).
 
 **Problem.** The cofiber of multiplication by β on ku represents ordinary integral cohomology. Here the cofiber is the homotopy version of the quotient by a map.
 
-**How the definition helps.** Multiplication by β on ℤ\[β\] is injective with cokernel ℤ in degree zero, so the cofiber has only ℤ in degree zero (our own). A spectrum with only ℤ in degree zero represents ordinary integral cohomology. In KU, β is invertible, so the cofiber vanishes instead.
+**How the definition helps.** The homotopy ring of ku is ℤ\[β\], where β is not invertible (our own). Multiplication by β on ℤ\[β\] is injective with cokernel ℤ in degree zero, so the cofiber has only ℤ in degree zero (our own). A spectrum with only ℤ in degree zero represents ordinary integral cohomology. In KU, β is invertible, so the cofiber vanishes instead.
 
 **nLab:** [ku](https://ncatlab.org/nlab/show/ku), [Bott periodicity](https://ncatlab.org/nlab/show/Bott+periodicity). It says: “The ring spectrum commonly denoted ku is the connective cover of the spectrum KU, which represents complex topological K-theory.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dirac induction as a pushforward makes every representation come from one orbit
 
@@ -3792,9 +3792,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 19L47 (Equivariant K-theory), 22E67, 17B67. arXiv math.KT, math.RT. Level 4: research.
 
-**Definition.** Every G-equivariant twisted K-group is a module over K<sub>G</sub>(pt) = R(G), the representation ring, by tensor product with pulled-back representations. By the Freed–Hopkins–Teleman theorem, the Verlinde ring of a compact simply connected Lie group G at level k is a twisted K-group of G with the conjugation action.
+**Definition.** Every G-equivariant twisted K-group is a module over K<sub>G</sub>(pt) = R(G), the representation ring, by tensor product with pulled-back representations. By the Freed–Hopkins–Teleman theorem, the Verlinde ring of a compact simply connected Lie group G at level k is a twisted K-group of G with the conjugation action. Let F be the kernel of the map T → T<sup>∨</sup> from the maximal torus to its dual given by k plus the dual Coxeter number.
 
-**Problem.** For compact simply connected G and level k, the Verlinde ring is R(G)/I. Here I consists of the characters vanishing at the regular elements of the kernel F of the isogeny T → T<sup>∨</sup> given by k plus the dual Coxeter number.
+**Problem.** For compact simply connected G and level k, the Verlinde ring is R(G)/I, where I consists of the characters that vanish at the regular elements of F.
 
 **How the definition helps.** The module structure gives a ring map from R(G) to the Verlinde ring for free, by acting on the vacuum class (our own). The work moves into showing that this map is onto and finding its kernel. Freed, Hopkins and Teleman do this by localizing at conjugacy classes, where the twisted K-group is supported on the finite set of regular elements of F.
 
@@ -3810,11 +3810,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19L50 (Twisted K-theory; differential K-theory), 19L47, 57R18. arXiv math.KT. Level 4: research.
 
-**Definition.** For a finite group G, pair a virtual character χ with a class function f modulo virtual characters by averaging χ(g)f(g) over G and reducing modulo ℤ. By character orthogonality, an irreducible character paired with f gives the coefficient of its complex conjugate in f (our own).
+**Definition.** Let G be a finite group. A virtual character is an integer combination of irreducible characters, and a class function is a complex combination. The intersection pairing of a virtual character χ with a class function f is the average of χ(g)f(g) over G, reduced modulo ℤ.
 
-**Problem.** This intersection pairing takes values in ℂ/ℤ and detects every nonzero class on either side.
+**Problem.** The intersection pairing of virtual characters with class functions modulo virtual characters is well defined, with values in ℂ/ℤ. It is nondegenerate: each nonzero class on either side pairs to a nonzero value with some class on the other side.
 
-**How the definition helps.** The pairing reads off integer coefficients of χ times complex coefficients of f, modulo ℤ (our own). If f is not a virtual character, some coefficient is not an integer, and the matching irreducible character detects it (our own). If χ has a nonzero coefficient a, then 1/(2a) times the matching conjugate character pairs to ½ (our own).
+**How the definition helps.** By character orthogonality, an irreducible character paired with f gives the coefficient of its complex conjugate in f, modulo ℤ (our own). If f is not a virtual character, some coefficient is not an integer, and the matching irreducible character detects it (our own). If χ has a nonzero coefficient a, then 1/(2a) times the matching conjugate character pairs to ½ (our own).
 
 **nLab:** [delocalized equivariant cohomology](https://ncatlab.org/nlab/show/delocalized+equivariant+cohomology). It says: “the disjoint union of fixed loci”
 
@@ -3828,11 +3828,11 @@
 
 *True by definition.* MSC 19L50 (Twisted K-theory; differential K-theory), 58J28. arXiv math.KT, math.DG. Level 4: research.
 
-**Definition.** A differential K-cycle is a Hermitian bundle with unitary connection ∇ and an odd form φ modulo exact forms. Two cycles are equal if, after adding a common bundle with connection and choosing a unitary identification, φ₁ − φ₂ equals the Chern–Simons form CS(∇₁,∇₂), whose derivative is ch(∇₂) − ch(∇₁). So a change of connection is cancelled by the same change in the form (our own).
+**Definition.** A differential K-cycle is a Hermitian bundle with unitary connection ∇ and an odd form φ modulo exact forms. Two cycles are equivalent if, after adding a common bundle with connection and identifying the bundles, φ₁ − φ₂ equals the Chern–Simons form CS(∇₁,∇₂). The Chern–Simons form is an odd form with derivative ch(∇₂) − ch(∇₁).
 
 **Problem.** Consider a family of closed even-dimensional Spinᶜ fibers with metrics and compatible connections defining its Dirac operators. Any two finite bundle additions making the positive operators surjective give the same differential analytic index.
 
-**How the definition helps.** Ho proves that the two stabilized kernel bundles are isomorphic and that their eta forms differ by exactly the required Chern–Simons form, modulo exact forms. The relation in the definition then identifies the two corrected cycles (our own).
+**How the definition helps.** The definition lets a change of connection cancel against the same change in the form (our own). Ho proves that the two stabilized kernel bundles are isomorphic and that their eta forms differ by the required Chern–Simons form, modulo exact forms. So the two stabilizations give equivalent cycles (our own).
 
 **Paper or page:** [Local index theory and ℤ/kℤ K-theory](https://arxiv.org/abs/2410.16399). It says: “Then there exists a ℤ₂-graded morphism”
 
@@ -3846,11 +3846,11 @@
 
 *Rules out counterexamples.* MSC 19L50 (Twisted K-theory; differential K-theory), 55N20. arXiv math.AT. Level 4: research.
 
-**Definition.** Circle integration on a smooth K-theory extension is a natural additive map K̂ʲ(S¹×M) → K̂ʲ⁻¹(M) that commutes with the underlying class, curvature and form maps. It kills pullbacks from M and changes sign under circle reversal. Every odd class on M is the circle integral of an even class on S¹×M (our own).
+**Definition.** Circle integration on a smooth K-theory extension is a natural additive map K̂ʲ(S¹×M) → K̂ʲ⁻¹(M) that commutes with the underlying class, curvature and form maps. It kills pullbacks from M and changes sign under circle reversal.
 
-**Problem.** Any two such extensions on smooth manifolds admit a unique natural isomorphism preserving the structure maps and circle integration. Without circle integration, nonisomorphic extensions exist.
+**Problem.** Any two smooth K-theory extensions with circle integration admit a unique natural isomorphism that preserves the structure maps and circle integration. Without circle integration, nonisomorphic extensions exist.
 
-**How the definition helps.** Bunke and Schick prove uniqueness in even degrees using approximations by smooth manifolds (our own). Circle integration then forces the comparison in odd degrees, since each odd class comes from an even class on S¹×M (our own). Without integration, they construct a different addition on K̂¹ (our own).
+**How the definition helps.** Every odd class on M is the circle integral of an even class on S¹×M (our own). So circle integration determines the comparison in odd degrees from the comparison in even degrees (our own). Bunke and Schick prove uniqueness in even degrees using approximations by smooth manifolds (our own). Without circle integration, they construct a different addition on K̂¹ (our own).
 
 **nLab:** [differential cohomology](https://ncatlab.org/nlab/show/differential+cohomology). It says: “If we don't require compatibility with S¹-integration, then there are "exotic" abelian group structures on K̂¹.”
 
@@ -3864,11 +3864,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19L50 (Twisted K-theory; differential K-theory). arXiv math.KT, math.DG. Level 4: research.
 
-**Definition.** A structured bundle is a complex bundle with a connection, up to changes whose Chern–Simons form is exact, the odd form whose derivative is the difference of the Chern character forms. Differential K-classes are formal differences of structured bundles, so form corrections live in connections rather than in a separate form (our own).
+**Definition.** A structured bundle is a complex bundle with a connection, where two connections are equivalent when their Chern–Simons form is exact. The Chern–Simons form is an odd form whose derivative is the difference of the two Chern character forms. In this model, differential K-classes are formal differences of structured bundles.
 
-**Problem.** On a compact smooth manifold, every degree-zero differential K-class with complex connections and complex forms admits a representative with zero auxiliary form.
+**Problem.** On a compact smooth manifold, represent degree-zero differential K-classes by bundles with a connection and an odd form. Every class has a representative whose odd form is zero, for complex connections and complex forms.
 
-**How the definition helps.** The Simons–Sullivan realization theorem does the work. It realizes each odd form, modulo exact forms and odd Chern characters, by connections on a trivial bundle. Adding that trivial bundle moves the auxiliary form of a representative into its connection (our own).
+**How the definition helps.** A structured bundle stores a form correction in its connection, because a change of connection shifts the class by a Chern–Simons form (our own). The Simons–Sullivan realization theorem realizes each odd form, modulo exact forms and odd Chern characters, as such a shift on a trivial bundle. Adding that trivial bundle moves the odd form of a representative into its connection (our own).
 
 **nLab:** [Simons-Sullivan structured bundle](https://ncatlab.org/nlab/show/Simons-Sullivan+structured+bundle). It says: “such that the corresponding Grothendieck group is a model for differential K-theory.”
 
@@ -3882,9 +3882,9 @@
 
 *Rules out counterexamples.* MSC 19L50 (Twisted K-theory; differential K-theory), 19L47, 57R18. arXiv math.KT, hep-th. Level 4: research.
 
-**Definition.** For a finite group acting on a point, orbifold K-curvature records one number per conjugacy class. For a virtual representation, a formal difference of representations, that number is the difference of their traces, so the curvature is the full character (our own).
+**Definition.** For a finite group G acting on a point, the orbifold curvature of a differential K-class records one complex number for each conjugacy class. For a virtual representation, which is a formal difference of representations, that number is the difference of their traces (our own). So the orbifold curvature of a virtual representation is its character (our own).
 
-**Problem.** Orbifold curvature distinguishes all even differential K-classes of a point with finite symmetry.
+**Problem.** The orbifold curvature distinguishes all even differential K-classes of a point with a finite symmetry group.
 
 **How the definition helps.** A character determines a virtual representation, and the differential K-theory exact sequence identifies the even group with virtual representations (our own). Without the nonidentity classes, the sign and trivial representations of the group of order two would look alike (our own).
 
@@ -3901,11 +3901,11 @@
 
 *True by definition.* MSC 19L50 (Twisted K-theory; differential K-theory). arXiv math.KT, math.DG. Level 4: research.
 
-**Definition.** A degree-zero Freed–Lott representative is a Hermitian bundle with unitary connection and an odd form modulo exact forms. Its differential determinant is the top exterior power with the induced connection minus 2πi times the one-form part. This correction absorbs the change allowed in the representative, because the degree-one Chern–Simons form is a fixed multiple of the trace of the connection difference (our own).
+**Definition.** A degree-zero Freed–Lott representative is a Hermitian bundle with unitary connection and an odd form modulo exact forms. Its differential determinant is the top exterior power of the bundle, with the induced connection minus 2πi times the one-form part of the odd form.
 
 **Problem.** The differential determinant sends sums of differential K-classes to tensor products of lines with connection. Its value up to connection-preserving isomorphism depends only on the class.
 
-**How the definition helps.** When a representative changes its connection and form by a matching Chern–Simons term, the one-form correction cancels the change in the determinant connection (our own). Changing the correction by an exact form gives an isomorphic connection. Sums go to tensor products because the top exterior power of a sum is the tensor product of top powers (our own).
+**How the definition helps.** The degree-one Chern–Simons form is a fixed multiple of the trace of the connection difference (our own). So when a representative changes its connection and form by a matching Chern–Simons term, the correction cancels the change in the determinant connection (our own). Changing the correction by an exact form gives an isomorphic connection. Sums go to tensor products because the top exterior power of a sum is the tensor product of top powers (our own).
 
 **nLab:** [determinant line bundle](https://ncatlab.org/nlab/show/determinant+line+bundle). It says: “line bundle with connection that refines the first Chern-class to ordinary differential cohomology.”
 
@@ -3919,7 +3919,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 19L50 (Twisted K-theory; differential K-theory), 19L10. arXiv math.KT, math.DG. Level 4: research.
 
-**Definition.** For a smooth K-orientation with Spinᶜ connection ∇ and odd correction σ, the differential Todd class is T̂ = τ̂(∇) − a(σ), the differential Spinᶜ Todd class of ∇ minus σ viewed as a differential class. Todd-corrected integration sends y to the fiber integral of T̂ ∪ y, so one map carries all the orientation data.
+**Definition.** A smooth K-orientation of a submersion includes a Spinᶜ connection ∇ and an odd form σ. Its differential Todd class T̂ is the differential Spinᶜ Todd class of ∇ minus the differential class of σ. Todd-corrected integration sends a class y to the fiber integral of T̂ ∪ y.
 
 **Problem.** For a smoothly K-oriented proper submersion of compact manifolds, the differential Chern character into rational differential cohomology carries the K-theory pushforward to Todd-corrected integration.
 
@@ -3937,11 +3937,11 @@
 
 *True by definition.* MSC 19L50 (Twisted K-theory; differential K-theory), 58J28. arXiv math.KT, math.DG. Level 4: research.
 
-**Definition.** For a geometric family whose kernels form a smooth graded bundle, the differential analytic index is the virtual kernel bundle with its projected connection. Its form part is the Bismut–Cheeger eta form plus the fiber integral of Todd(∇) ∧ φ, for input form φ. The derivative of the eta form is exactly the gap between the kernel’s Chern form and the integrated Todd form of the input (our own).
+**Definition.** For a geometric family whose kernels form a smooth graded bundle, the differential analytic index is the virtual kernel bundle with its projected connection. Its form part is the Bismut–Cheeger eta form plus the fiber integral of Todd(∇) ∧ φ, for input form φ.
 
-**Problem.** Consider closed even-dimensional fibers with a metric and a Spinᶜ connection, the geometry defining the Dirac operators. If their kernels form bundles, index curvature equals input curvature integrated over each fiber with its Todd characteristic form.
+**Problem.** Consider closed even-dimensional fibers with a metric and a Spinᶜ connection, the geometry defining the Dirac operators. If their kernels form bundles, the curvature of the differential analytic index is the fiber integral of the Todd form times the input curvature.
 
-**How the definition helps.** Index curvature is the kernel’s Chern form plus the derivative of the form part (our own). The local families index theorem computes the derivative of the eta form, which fills the gap. The derivative of the integrated input form supplies the rest of the input curvature.
+**How the definition helps.** The curvature of the index is the Chern form of the kernel bundle plus the derivative of the form part (our own). By the local index theorem for families, the derivative of the eta form fills the gap to the integrated Todd form of the input bundle. The derivative of the integrated input form supplies the rest of the input curvature.
 
 **nLab:** [fiber integration in differential K-theory](https://ncatlab.org/nlab/show/fiber+integration+in+differential+K-theory). It says: “The special case of fiber integration in differential cohomology for the case of differential K-theory.”
 
@@ -3955,15 +3955,15 @@
 
 *True by definition.* MSC 19L50 (Twisted K-theory; differential K-theory). arXiv math.KT. Level 4: research.
 
-**Definition.** Two connections on a smooth complex bundle define the same structured connection exactly when their Chern–Simons form is exact. The derivative of that form is the difference of their Chern character forms (our own).
+**Definition.** A structured bundle is a smooth complex bundle with a connection, where two connections are equivalent when their Chern–Simons form is exact. The Chern–Simons form is an odd form whose derivative is the difference of the two Chern character forms (our own).
 
-**Problem.** Taking the difference of Chern character forms gives a well-defined curvature map on formal differences of these structured bundles.
+**Problem.** Sending a formal difference of structured bundles to the difference of their Chern character forms is a well-defined curvature map.
 
-**How the definition helps.** An exact form has zero derivative, so equivalent connections have equal Chern character forms (our own). The transgression formula supplies the identity between that derivative and the difference of Chern forms (our own). Additivity under direct sum extends the map to formal differences (our own).
+**How the definition helps.** An exact form has zero derivative, so equivalent connections have equal Chern character forms (our own). The transgression formula proves that the derivative of the Chern–Simons form is the difference of the Chern character forms (our own). Additivity under direct sum extends the map to formal differences (our own).
 
 **nLab:** [differential K-theory](https://ncatlab.org/nlab/show/differential+K-theory). It says: “the equivalence relation that identifies two connections ∇ and ∇′ if their Chern-Simons form CS(∇,∇′) is exact.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Exact transgression distinguishes flat connections
 
@@ -3971,11 +3971,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 19L50 (Twisted K-theory; differential K-theory), 53C05. arXiv math.DG, math.AT. Level 4: research.
 
-**Definition.** A structured bundle is a complex bundle with connection, where two connections are equivalent when their Chern–Simons form is exact. This odd form integrates the Chern character along a path of connections, and on a circle an exact one-form has integral zero (our own).
+**Definition.** A structured bundle is a complex bundle with connection, where two connections are equivalent when their Chern–Simons form is exact. This odd form integrates the Chern character along a path between the two connections (our own).
 
 **Problem.** On the trivial line over a circle, flat unitary connections with different holonomy give distinct structured bundles. Holonomy is the phase acquired by transporting a vector once around the circle.
 
-**How the definition helps.** For two flat connections on the trivial line, the normalized difference form integrates, modulo integers, to the angle between their holonomies (our own). Different holonomy makes this integral nonzero, so the form is not exact (our own). Simons and Sullivan show that other paths change the form only by exact forms, and other trivializations shift the integral only by integers (our own).
+**How the definition helps.** An exact one-form on a circle has integral zero (our own). For two flat connections on the trivial line, the normalized difference form integrates, modulo integers, to the angle between their holonomies (our own). Different holonomy makes this integral nonzero, so the form is not exact (our own). Simons and Sullivan show that other paths change the form only by exact forms, and other trivializations shift the integral only by integers (our own).
 
 **nLab:** [Simons-Sullivan structured bundle](https://ncatlab.org/nlab/show/Simons-Sullivan+structured+bundle). It says: “The equivalence relation divided out is relation by a concordance such that the corresponding Chern-Simons form is exact.”
 
@@ -3989,9 +3989,9 @@
 
 *Rules out counterexamples.* MSC 19L50 (Twisted K-theory; differential K-theory), 81T30. arXiv math.KT, hep-th. Level 4: research.
 
-**Definition.** A T-duality correspondence of dual principal torus bundles is an isomorphism of their pulled-back twists on the fiber product over the base. On each fiber, its mixed first Chern class must equal the evaluation pairing of the two fiber lattices, so the matching line pairs the two tori perfectly (our own).
+**Definition.** A T-duality correspondence of dual principal torus bundles is an isomorphism of their pulled-back twists on the fiber product over the base. On each fiber, the mixed first Chern class of this isomorphism must equal the evaluation pairing of the two fiber lattices (our own). So the matching line bundle pairs the two tori perfectly (our own).
 
-**Problem.** For a geometric T-duality correspondence, pulling back, matching twists, and integrating over the other projection gives an isomorphism of twisted K-groups.
+**Problem.** For a T-duality correspondence, pulling back, matching twists and integrating over the other projection gives an isomorphism of twisted K-groups.
 
 **How the definition helps.** The pairing condition makes the fiberwise matching the Poincaré line, and the topological T-duality theorem proves the transform invertible (our own). Without it, on two untwisted circles the identity matching integrates the unit to zero (our own).
 
@@ -4007,7 +4007,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 19L50 (Twisted K-theory; differential K-theory), 53C08. arXiv math.KT. Level 4: research.
 
-**Definition.** A connection-preserving automorphism of the trivial gerbe with zero curving is a line bundle with flat connection, up to connection-preserving isomorphism. It acts on twisted differential K-theory by tensor product (our own).
+**Definition.** The zero twist is the trivial gerbe with zero curving. A symmetry of the zero twist is a connection-preserving automorphism of this gerbe, which is a line bundle with flat connection. It acts on twisted differential K-theory by tensor product (our own).
 
 **Problem.** A symmetry of the zero twist can act nontrivially on differential K-theory of the circle.
 
@@ -4026,7 +4026,7 @@
 
 *Rules out counterexamples.* MSC 19L50 (Twisted K-theory; differential K-theory), 58J20, 57R18. arXiv math.KT. Level 4: research.
 
-**Definition.** A differential K-class is flat if its curvature form vanishes. Changing the differential refinement of a K-orientation changes the integral by a term that is a form times the curvature (our own).
+**Definition.** A differential K-class is flat if its curvature form vanishes. A differential refinement of a K-orientation adds geometric data, such as a connection and a form, to the topological K-orientation.
 
 **Problem.** On a closed manifold with a finite group action, the equivariant integral of a flat differential K-class depends only on the underlying equivariant K-orientation.
 
@@ -4044,11 +4044,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19L50 (Twisted K-theory; differential K-theory). arXiv math.KT. Level 4: research.
 
-**Definition.** For a finite cell complex X and twist h ∈ H³(X;ℤ), choose a bundle P of projective unitary groups PU(H) of class h, for an infinite-dimensional separable Hilbert space H. Then Kʰ⁰(X) is the homotopy classes of sections of the bundle of Fredholm operators associated to P by conjugation, in the norm topology. Conjugation ignores scalar phases, so this works for every h (our own).
+**Definition.** The twisted K-group Kʰ⁰(X) of a finite cell complex X and a class h in H³(X;ℤ) uses a principal PU(H)-bundle P of class h. Here PU(H) is the projective unitary group of an infinite-dimensional separable Hilbert space H. Kʰ⁰(X) is the set of homotopy classes of sections of the bundle of Fredholm operators associated to P by conjugation, in the norm topology.
 
 **Problem.** On a finite cell complex, the Fredholm model defines twisted K-theory for every degree-three integral class. Twisted bundles of finite positive rank exist only when the class has finite order.
 
-**How the definition helps.** For a twisted bundle of constant rank r, taking determinants raises each phase to the rth power, so r·h = 0. On the three-sphere, a generator of H³ has infinite order, so no positive rank works.
+**How the definition helps.** Conjugation ignores scalar phases, so the bundle of Fredholm operators exists for every h (our own). For a twisted bundle of constant rank r, taking determinants raises each phase to the rth power, so r·h = 0. On the three-sphere, a generator of H³ has infinite order, so no positive rank works.
 
 **nLab:** [twisted K-theory](https://ncatlab.org/nlab/show/twisted+K-theory). It says: “then the corresponding χ-twisted cohomology spectrum is that consisting of the spaces of sections”
 
@@ -4062,11 +4062,11 @@
 
 *True by definition.* MSC 19L50 (Twisted K-theory; differential K-theory). arXiv math.KT, math.DG. Level 4: research.
 
-**Definition.** A cycle over C∞(X;ℂ) is a finitely generated projective module with connection ∇ and an odd complex form φ modulo exact forms. Two cycles agree if, after adding a common module and identifying, φ₁ − φ₂ = CS(∇₁,∇₂) modulo exact forms, where dCS = ch(∇₂) − ch(∇₁). This is the bundle definition with each bundle replaced by its module of smooth sections (our own).
+**Definition.** A module cycle over the ring C∞(X;ℂ) is a finitely generated projective module with connection ∇ and an odd complex form φ modulo exact forms. Two cycles are equivalent if, after adding a common module and identifying the modules, φ₁ − φ₂ is the Chern–Simons form CS(∇₁,∇₂). The module group is the group that these cycles generate under direct sum.
 
-**Problem.** For a compact smooth manifold X, taking sections identifies degree-zero differential K-theory of complex bundles with the module group of smooth complex functions on X. Both models use complex connections and complex differential forms.
+**Problem.** For a compact smooth manifold X, taking sections identifies degree-zero differential K-theory of complex bundles with the module group of C∞(X;ℂ). Both models use complex connections and complex differential forms.
 
-**How the definition helps.** The smooth Serre–Swan theorem matches bundles with connection to projective modules with connection (our own). Taking sections preserves direct sums and Chern character forms, so it also matches the Chern–Simons relation (our own).
+**How the definition helps.** A module cycle is a bundle cycle with each bundle replaced by its module of smooth sections (our own). The smooth Serre–Swan theorem matches bundles with connection to projective modules with connection (our own). Taking sections preserves direct sums and Chern character forms, so it also matches the Chern–Simons relation (our own).
 
 **Paper or page:** [Noncommutative Differential K-theory](https://arxiv.org/abs/2106.12073). It says: “which is an isomorphism of abelian groups natural in X.”
 
@@ -4080,11 +4080,11 @@
 
 *Rules out counterexamples.* MSC 19L50 (Twisted K-theory; differential K-theory). arXiv math.KT, math.DG. Level 4: research.
 
-**Definition.** A twisted differential K-class on a torus bundle is geometrically invariant when translations along the fibers preserve its curvature form. T-duality pulls a class to the fiber product with the dual bundle, changes the twist and integrates over the original torus, which averages away non-invariant parts (our own).
+**Definition.** A twisted differential K-class on a torus bundle is geometrically invariant when translations along the fibers preserve its curvature form. T-duality pulls a class back to the fiber product with the dual bundle, changes the twist and integrates over the original torus.
 
 **Problem.** For a differential T-duality pair of principal torus bundles, T-duality identifies the geometrically invariant subgroups, shifting degree by the fiber dimension. On the full groups it can have a kernel.
 
-**How the definition helps.** On invariant classes, topological T-duality and the matching isomorphism on invariant forms give the isomorphism. On the standard dual circle pair, a nonconstant function of mean zero gives a class with nonzero curvature but zero transform (our own).
+**How the definition helps.** Integration over the original torus averages away the non-invariant parts of a class (our own). On invariant classes, topological T-duality and the matching isomorphism on invariant forms give the isomorphism. On the standard dual circle pair, a nonconstant function of mean zero gives a class with nonzero curvature but zero transform (our own).
 
 **nLab:** [T-Duality and Differential K-Theory](https://ncatlab.org/nlab/show/T-Duality+and+Differential+K-Theory). It says: “this setup naturally induces the T-duality operation as an isomorphism on twisted differential K-theory.”
 
@@ -4116,11 +4116,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 19L50 (Twisted K-theory; differential K-theory), 81T30. arXiv math.KT, hep-th. Level 4: research.
 
-**Definition.** The K-theory orientation twist of an oriented real vector bundle N is W₃(N), the integral Bockstein of its second Stiefel–Whitney class. It is the obstruction to a Spinᶜ structure, so N has a Thom class in K-theory twisted by W₃(N) (our own).
+**Definition.** The K-theory orientation twist of an oriented real vector bundle N is W₃(N), the integral Bockstein of its second Stiefel–Whitney class. It is the obstruction to a Spinᶜ structure on N.
 
-**Problem.** For a smooth embedding of closed manifolds with oriented normal bundle, the twisted K-theory pushforward accepts the restricted target twist plus W₃(N). Its degree shift is the codimension modulo two.
+**Problem.** Let Q be a closed submanifold of a closed manifold X with oriented normal bundle N, and let χ be a twist on X. Then a pushforward maps the K-theory of Q, twisted by the restriction of χ plus W₃(N), to the χ-twisted K-theory of X.
 
-**How the definition helps.** The twisted Thom isomorphism moves classes on the submanifold, twisted by the restricted target twist plus W₃(N), into compactly supported K-theory of the normal bundle (our own). Extending from the tubular neighborhood then gives the pushforward, shifting degree by the codimension modulo two (our own).
+**How the definition helps.** N has a Spinᶜ structure exactly when W₃(N) vanishes, so in general N has a Thom class in K-theory twisted by W₃(N) (our own). The twisted Thom isomorphism therefore moves classes on Q, with the stated twist, into compactly supported K-theory of N (our own). Extending from a tubular neighborhood to X gives the pushforward, shifting degree by the codimension modulo two (our own).
 
 **nLab:** [Freed-Witten anomaly](https://ncatlab.org/nlab/show/Freed-Witten+anomaly). It says: “Postcomposition with this map in KK-theory now yields a map from the i⁎χ ⊗ W₃(NQ)-twisted K-theory of Q to the χ-twisted K-theory of X”
 
@@ -4134,11 +4134,11 @@
 
 *True by definition.* MSC 19L50 (Twisted K-theory; differential K-theory). arXiv math.KT, math.DG. Level 4: research.
 
-**Definition.** The pullback of a smooth K-orientation along a map of bases pulls back the vertical Spinᶜ structure, metric, connection and correction form, and lifts tangent vectors by the original horizontal lift of their images. So over each new base point the geometry is the old geometry (our own).
+**Definition.** A smooth K-orientation of a submersion is a vertical Spinᶜ structure with a metric, a horizontal distribution, a connection and a correction form. Its pullback along a map of bases pulls back each of these pieces to the pulled-back submersion.
 
 **Problem.** For a smoothly K-oriented proper submersion with closed fibers between compact manifolds, forming the differential K-theory pushforward commutes with smooth pullback between compact bases.
 
-**How the definition helps.** Pulled-back geometry gives the same Dirac operators, eta forms and correction forms over each base point, and fiber integration commutes with pullback (our own). The work lies in defining the index on classes, where different families can represent the same class.
+**How the definition helps.** Over each new base point, the pulled-back geometry is the old geometry (our own). So it gives the same Dirac operators, eta forms and correction forms there, and fiber integration commutes with pullback (our own). The work lies in defining the index on classes, where different families can represent the same class.
 
 **nLab:** [differential K-theory](https://ncatlab.org/nlab/show/differential+K-theory). It says: “a differential-geometric cocycle model of differential K-theory where cocycles are given by smooth families of Dirac operators.”
 
@@ -4171,7 +4171,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 19L50 (Twisted K-theory; differential K-theory), 55N20. arXiv math.KT. Level 4: research.
 
-**Definition.** For the nontrivial degree-one twist of real K-theory on the circle, degree-zero curvature takes values in a flat real line whose parallel transport around the circle multiplies every value by −1.
+**Definition.** Take the nontrivial degree-one twist of real K-theory on the circle. Its coefficient line is the flat real line bundle whose parallel transport once around the circle multiplies every value by −1. The degree-zero curvature of a twisted class takes values in this line.
 
 **Problem.** The degree-zero curvature component of every degree-zero differential real K-class with this twist vanishes.
 
@@ -4189,9 +4189,9 @@
 
 *True by definition.* MSC 19L50 (Twisted K-theory; differential K-theory). arXiv math.KT, math.DG. Level 4: research.
 
-**Definition.** A smooth K-orientation refines a vertical Spinᶜ structure by a vertical metric, horizontal distribution, compatible Spinᶜ connection and odd form σ modulo exact forms. Equivalent refinements change σ by the Todd transgression between the two connections, so dσ changes exactly as the Todd form T does (our own).
+**Definition.** A smooth K-orientation refines a vertical Spinᶜ structure by a vertical metric, horizontal distribution, compatible Spinᶜ connection and odd form σ modulo exact forms. Two refinements give the same orientation when their forms σ differ by the Todd transgression between the two connections (our own). Write T for the Todd form of the connection.
 
-**Problem.** For a smoothly K-oriented proper family of closed fibers, T − dσ depends only on the orientation. Integrating input curvature against this weight gives the curvature of the differential K-theory pushforward, the index on the base.
+**Problem.** For a smoothly K-oriented proper family of closed fibers, the form T − dσ depends only on the orientation. Integrating the input curvature against T − dσ gives the curvature of the differential K-theory pushforward, the index on the base.
 
 **How the definition helps.** The transgression formula says T changes by the derivative of the Todd transgression. Since σ changes by the same transgression, T − dσ is unchanged (our own). The local families index formula then gives the asserted curvature.
 
@@ -4207,11 +4207,11 @@
 
 *True by definition. Confidence: medium.* MSC 19L50 (Twisted K-theory; differential K-theory), 55N20. arXiv math.KT. Level 4: research.
 
-**Definition.** Twisted differential K-theory is a sheaf of spectra, so for a cover U ∪ V its spectrum is the homotopy pullback of the spectra on U and V over U ∩ V. A point of this pullback is a pair of local points with a path between their restrictions.
+**Definition.** A sheaf of spectra assigns a spectrum to each open set of a manifold. Its spectrum on U ∪ V is the homotopy pullback of the spectra on U and V over U ∩ V. A point of this pullback is a pair of local points with a path between their restrictions.
 
 **Problem.** On a smooth manifold covered by two open sets, twisted differential K-classes agreeing on the intersection extend to a class on the union.
 
-**How the definition helps.** Equal restricted classes supply a path between the restricted representatives, so the two local points and this path give a point on the union (our own). The choice of path can affect the extension (our own). The work lies in proving that the spectrum satisfies this sheaf condition (our own).
+**How the definition helps.** Twisted differential K-theory is a sheaf of spectra, and equal restricted classes supply a path between the restricted representatives. So the two local points and this path give a point on the union (our own). The choice of path can affect the extension (our own). The work lies in proving that twisted differential K-theory satisfies this sheaf condition (our own).
 
 **nLab:** [twisted differential cohomology](https://ncatlab.org/nlab/show/twisted+differential+cohomology). It says: “may be understood as sheaves of parametrized spectra”
 
@@ -4225,11 +4225,11 @@
 
 *Rules out counterexamples.* MSC 19L50 (Twisted K-theory; differential K-theory). arXiv math.KT, math.DG. Level 4: research.
 
-**Definition.** A finite-dimensional reduction splits both graded spaces of sections into a smooth finite-rank subbundle and a complementary Hilbert bundle. The positive Dirac family preserves the splittings and is an isomorphism on the complements, so the finite parts carry the whole index even where kernel dimensions jump (our own).
+**Definition.** A finite-dimensional reduction splits both graded spaces of sections into a smooth finite-rank subbundle and a complementary Hilbert bundle. The positive Dirac family preserves the splittings and is an isomorphism on the complements.
 
 **Problem.** For a smooth family of closed even-dimensional Spinᶜ manifolds over a compact base, the differential analytic index exists even when kernel dimensions jump. The family carries metrics and compatible connections defining its Dirac operators.
 
-**How the definition helps.** Freed and Lott prove that such reductions exist and that the resulting class does not depend on the choice. When the kernels form bundles, their formula recovers the kernel index.
+**How the definition helps.** The Dirac family is an isomorphism on the complements, so the finite-rank parts carry the whole index even where kernel dimensions jump (our own). Freed and Lott prove that such reductions exist and that the resulting class does not depend on the choice. When the kernels form bundles, their formula recovers the kernel index.
 
 **Paper or page:** [An extended variational formula for the Bismut-Cheeger eta form and its applications](https://arxiv.org/abs/2209.00502). It says: “is a well defined group homomorphism.”
 
@@ -4244,11 +4244,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19L50 (Twisted K-theory; differential K-theory), 55N15. arXiv math.AT. Level 4: research.
 
-**Definition.** A structured bundle is a complex bundle with connection, up to changes whose Chern–Simons form is exact. That odd form integrates the Chern character along a path of connections, so tensoring with a fixed bundle multiplies it by a closed Chern character form (our own). The Simons–Sullivan group consists of formal differences of structured bundles under direct sum.
+**Definition.** A structured bundle is a complex bundle with connection, up to changes whose Chern–Simons form is exact. That odd form integrates the Chern character along a path between the two connections (our own). The Simons–Sullivan group consists of formal differences of structured bundles under direct sum.
 
 **Problem.** Tensor product induces a multiplication on the Simons–Sullivan group, making it a model of the differential K-theory ring in degree zero.
 
-**How the definition helps.** An exact form times a closed form is exact, so tensor product respects the equivalence relation (our own). Distributivity then extends the multiplication to formal differences (our own).
+**How the definition helps.** Tensoring with a fixed bundle multiplies the Chern–Simons form by a closed Chern character form (our own). An exact form times a closed form is exact, so tensor product respects the equivalence relation (our own). Distributivity then extends the multiplication to formal differences (our own).
 
 **nLab:** [differential K-theory](https://ncatlab.org/nlab/show/differential+K-theory). It says: “Under direct sum and tensor product of vector bundles, this becomes a commutatve rig.”
 
@@ -4262,7 +4262,7 @@
 
 *True by definition. Confidence: medium.* MSC 19L50 (Twisted K-theory; differential K-theory), 16K50. arXiv math-ph, math.KT. Level 4: research.
 
-**Definition.** Freed and Moore describe a symmetry class of free fermions by a group with two homomorphisms to ℤ/2. One marks the antiunitary elements and the other marks the elements that anticommute with the Hamiltonian. Such data give a central simple superalgebra over ℝ or ℂ, and so a class in the graded Brauer group of Wall.
+**Definition.** Freed and Moore describe a symmetry class of free fermions by a group with two homomorphisms to ℤ/2. One marks the antiunitary elements and the other marks the elements that anticommute with the Hamiltonian. Such data give a central simple superalgebra over ℝ or ℂ, and its graded Morita class is an element of Wall's graded Brauer group.
 
 **Problem.** The ten Altland–Zirnbauer symmetry classes match the graded Morita classes of complex Clifford algebras (two of them) and of real Clifford algebras (eight of them). So each class picks one degree of K-theory or KO-theory.
 
@@ -4281,7 +4281,7 @@
 
 *True by definition.* MSC 19L50 (Twisted K-theory; differential K-theory). arXiv math.KT, math.DG. Level 4: research.
 
-**Definition.** The odd index of an odd differential K-class x is defined by suspension: multiply x by the differential circle generator that integrates to one, apply the even index over the product with the circle, and integrate over the circle. The analytic and topological odd indices use these same circle operations.
+**Definition.** The odd analytic and topological indices of an odd differential K-class x are both defined by suspension. Multiply x by the differential circle generator that integrates to one, and apply the even index over the product with the circle. Then integrate over the circle.
 
 **Problem.** For a proper smooth family of closed even-dimensional fibers, the odd analytic and topological indices agree. The fibers carry metrics and Spinᶜ connections defining the family of Dirac operators.
 
@@ -4319,11 +4319,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 19L50 (Twisted K-theory; differential K-theory), 58J28. arXiv math.KT, math.DG. Level 4: research.
 
-**Definition.** The differential determinant of a differential K-class is the quotient of the two determinant lines of its virtual bundle. Its connection is the induced one shifted by −2πi times the degree-one part of the form correction, so it depends only on the differential K-class (our own).
+**Definition.** The differential determinant of a differential K-class is the quotient of the two determinant lines of its virtual bundle. Its connection is the induced one shifted by −2πi times the degree-one part of the form correction.
 
 **Problem.** For a compact geometric family of twisted Spinᶜ Dirac operators on closed even-dimensional fibers, the differential topological index determines the analytic determinant line. After periodicity shifts the index to degree zero, its differential determinant is the dual of the Bismut–Freed line with connection.
 
-**How the definition helps.** The families index theorem makes the analytic and topological differential indices equal, so their differential determinants agree (our own). Freed and Lott identify the analytic index determinant with the dual of the Bismut–Freed line with connection.
+**How the definition helps.** The differential determinant depends only on the differential K-class, so equal indices have isomorphic determinants (our own). The families index theorem makes the analytic and topological differential indices equal (our own). Freed and Lott identify the analytic index determinant with the dual of the Bismut–Freed line with connection.
 
 **nLab:** [determinant line bundle](https://ncatlab.org/nlab/show/determinant+line+bundle). It says: “line bundle with connection that refines the first Chern-class to ordinary differential cohomology.”
 
@@ -4337,11 +4337,11 @@
 
 *Rules out counterexamples.* MSC 19L50 (Twisted K-theory; differential K-theory). arXiv math.KT, math.DG. Level 4: research.
 
-**Definition.** With vertical metric, horizontal distribution and compatible Spinᶜ connection fixed, a smooth K-orientation still carries an odd form σ modulo exact forms. This form enters the pushforward directly, through its integral against the curvature of the input (our own).
+**Definition.** With vertical metric, horizontal distribution and compatible Spinᶜ connection fixed, a smooth K-orientation still carries an odd form σ modulo exact forms. This form σ is the orientation form.
 
 **Problem.** On an oriented circle over a point, keep the metric, Spinᶜ structure and connection fixed. Two orientation forms differing by a one-form of integral ½ give different pushforwards of the unit class.
 
-**How the definition helps.** The unit has curvature 1, so raising the integral of σ by ½ changes the index of the unit by −½ in ℝ/ℤ. This uses the pushforward formula and the odd differential K-group of a point, ℝ/ℤ.
+**How the definition helps.** The orientation form σ enters the pushforward directly, through its integral against the curvature of the input (our own). The unit has curvature 1, so raising the integral of σ by ½ changes the index of the unit by −½ in ℝ/ℤ. This uses the pushforward formula and the odd differential K-group of a point, ℝ/ℤ.
 
 **nLab:** [fiber integration in differential K-theory](https://ncatlab.org/nlab/show/fiber+integration+in+differential+K-theory). It says: “The special case of fiber integration in differential cohomology for the case of differential K-theory.”
 

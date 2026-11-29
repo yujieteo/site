@@ -4,15 +4,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 46B20 (Geometry and structure of normed linear spaces), 54E35. arXiv math.FA. Level 1: early undergraduate.
 
-**Definition.** For 0 &lt; p ≤ 1, ℓᵖ is the space of scalar sequences x with ∑ᵢ \|xᵢ\|ᵖ finite, and d(x,y) = ∑ᵢ \|xᵢ − yᵢ\|ᵖ, with no p-th root. For such p the map t ↦ tᵖ is concave on \[0,∞), so \|a + b\|ᵖ ≤ \|a\|ᵖ + \|b\|ᵖ.
+**Definition.** For 0 &lt; p ≤ 1, ℓᵖ is the space of scalar sequences x with ∑ᵢ \|xᵢ\|ᵖ finite. Its distance is d(x,y) = ∑ᵢ \|xᵢ − yᵢ\|ᵖ, with no p-th root.
 
 **Problem.** The function d is a metric on ℓᵖ. For 0 &lt; p &lt; 1, taking its p-th root breaks the triangle inequality.
 
-**How the definition helps.** Summing \|a + b\|ᵖ ≤ \|a\|ᵖ + \|b\|ᵖ over coordinates gives the triangle inequality for d, and symmetry and separation hold term by term (our own). For 0 &lt; p &lt; 1, the rooted distance between two distinct coordinate unit vectors is 2¹⁄ᵖ &gt; 2, while the route through zero has length 2 (our own).
+**How the definition helps.** For 0 &lt; p ≤ 1 the map t ↦ tᵖ is concave on \[0,∞), so \|a + b\|ᵖ ≤ \|a\|ᵖ + \|b\|ᵖ. Summing this over coordinates gives the triangle inequality for d, and symmetry and separation hold term by term (our own). For 0 &lt; p &lt; 1, the rooted distance between two distinct coordinate unit vectors is 2¹⁄ᵖ &gt; 2, while the route through zero has length 2 (our own).
 
 **nLab:** [p-norm](https://ncatlab.org/nlab/show/p-norm). It says: “A variant definition for 0 &lt; p ≤ 1 (which agrees with the usual definition for p = 1, preserving continuity in p) leaves out the pth root; then the result satisfies the triangle inequality (and indeed is a metric)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Pythagoras is trivial in an inner product space
 
@@ -28,7 +28,7 @@
 
 **nLab:** [Pythagorean theorem](https://ncatlab.org/nlab/show/Pythagorean+theorem). It says: “That the Pythagorean Theorem holds in an inner product space is trivial; all that matters is establishing that one is, in fact, working in an inner product space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Continuity makes the integral of \|x\| a norm, with no identification needed
 
@@ -36,11 +36,11 @@
 
 *Rules out counterexamples.* MSC 46E05 (Lattices of continuous, differentiable or analytic functions), 46B20, 26A42. arXiv math.FA, math.CA. Level 1: early undergraduate.
 
-**Definition.** For real a &lt; b, C\[a,b\] is the space of continuous real functions on \[a,b\], with ‖x‖₁ = ∫ₐᵇ \|x(t)\| dt. A continuous function that is nonzero at one point is nonzero on a whole interval around it.
+**Definition.** For real a &lt; b, C\[a,b\] is the space of continuous real functions on \[a,b\], with ‖x‖₁ = ∫ₐᵇ \|x(t)\| dt.
 
 **Problem.** On C\[a, b\], ‖x‖₁ = ∫ₐᵇ \|x(t)\| dt is a norm. On all integrable functions it is only a seminorm.
 
-**How the definition helps.** If x(t₀) ≠ 0, then \|x\| &gt; \|x(t₀)\|/2 on an interval, so ‖x‖₁ &gt; 0, and the other norm axioms come from the integral (our own). On all integrable functions, the indicator of one point is nonzero but has ‖x‖₁ = 0, so one must identify functions equal almost everywhere, as in L¹ (our own).
+**How the definition helps.** A continuous function that is nonzero at one point is nonzero on a whole interval around it. So if x(t₀) ≠ 0, then \|x\| &gt; \|x(t₀)\|/2 on an interval and ‖x‖₁ &gt; 0, and the other norm axioms come from the integral (our own). On all integrable functions, the indicator of one point is nonzero but has ‖x‖₁ = 0, so one must identify functions equal almost everywhere, as in L¹ (our own).
 
 **Paper or page:** [1-Seminorm on Continuous on Closed Interval Real-Valued Functions is Norm](https://proofwiki.org/wiki/1-Seminorm_on_Continuous_on_Closed_Interval_Real-Valued_Functions_is_Norm). It says: “Let ‖x‖₁ := ∫ₐᵇ \|x(t)\| dt be the 1-seminorm. Then ‖·‖₁ is a norm on C\[a, b\].”
 
@@ -54,15 +54,15 @@
 
 *True by definition.* MSC 46A30 (Open mapping and closed graph theorems; completeness (including B-, B<sub>r</sub>-completeness)), 47A05. arXiv math.FA. Level 2: later undergraduate.
 
-**Definition.** The graph norm of a linear map T from a normed space X to a normed space Y is ‖x‖ + ‖Tx‖ on X. It is the norm of the pair (x,Tx), so for Banach X and Y the space X is complete in this norm exactly when the graph is closed in X × Y (our own).
+**Definition.** The graph norm of a linear map T from a normed space X to a normed space Y is ‖x‖ + ‖Tx‖ on X. It is the norm of the pair (x,Tx) in X × Y.
 
 **Problem.** A linear map between Banach spaces is bounded if its graph, the set of pairs (x,Tx), is closed.
 
-**How the definition helps.** A closed graph makes X complete in the graph norm, and the identity from that space to X is a bounded bijection between Banach spaces (our own). The bounded inverse theorem gives ‖x‖ + ‖Tx‖ ≤ C‖x‖, so T is bounded.
+**How the definition helps.** The graph norm is the norm of the pair (x,Tx), so for Banach X and Y a closed graph makes X complete in the graph norm (our own). The identity from that space to X is then a bounded bijection between Banach spaces (our own). The bounded inverse theorem gives ‖x‖ + ‖Tx‖ ≤ C‖x‖, so T is bounded.
 
 **Paper or page:** [Closed Graph Theorem/Banach Space](https://proofwiki.org/wiki/Closed_Graph_Theorem/Banach_Space). It says: “is closed in the direct product X × Y equipped with the direct product norm”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The dual unit ball recovers the norm of every vector
 
@@ -78,7 +78,7 @@
 
 **Paper or page:** [Norm in terms of Normed Dual Space](https://proofwiki.org/wiki/Norm_in_terms_of_Normed_Dual_Space). It says: “$\\ds \\norm x = \\sup\_{f \\in B<sub>X<sup>\\ast</sub>^-}</sup> \\cmod {\\map f x}$”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The quotient norm identifies its dual with the annihilator
 
@@ -86,7 +86,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 46B10 (Duality and reflexivity in normed linear and Banach spaces). arXiv math.FA. Level 2: later undergraduate.
 
-**Definition.** The annihilator of a subspace M is the set of bounded functionals on X that vanish on M, so each one is constant on every coset x + M. The quotient norm of x + M is the infimum of ‖x + m‖ over m in M.
+**Definition.** The annihilator of a subspace M of a normed space X is the set of bounded functionals on X that vanish on M. The quotient norm of a coset x + M is the infimum of ‖x + m‖ over m in M.
 
 **Problem.** For a closed subspace M of a normed space X, the dual of X/M is isometrically isomorphic to the annihilator of M, by a linear bijection that preserves norms.
 
@@ -94,7 +94,7 @@
 
 **Paper or page:** [Normed Dual Space of Normed Quotient Vector Space is Isometrically Isomorphic to Annihilator](https://proofwiki.org/wiki/Normed_Dual_Space_of_Normed_Quotient_Vector_Space_is_Isometrically_Isomorphic_to_Annihilator). It says: “(X/Y)∗ is isometrically isomorphic to Y⊥”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The operator norm makes bounded maps a complete space
 
@@ -110,7 +110,7 @@
 
 **nLab:** [Banach space](https://ncatlab.org/nlab/show/Banach+space). It says: “This will be a Banach space if (and, except for degenerate cases of V, only if) W is a Banach space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Closed subspaces make distance a quotient norm
 
@@ -126,7 +126,7 @@
 
 **Paper or page:** [Quotient Norm is Norm](https://proofwiki.org/wiki/Quotient_Norm_is_Norm). It says: “Then $\\norm {\\, \\cdot \\,}<sub>X/N</sub>$ is indeed a norm.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Completeness lets pointwise bounds control operator norms
 
@@ -160,7 +160,7 @@
 
 **Paper or page:** [Quotient Mapping Maps Unit Open Ball in Normed Vector Space to Unit Open Ball in Normed Quotient Vector Space](https://proofwiki.org/wiki/Quotient_Mapping_Maps_Unit_Open_Ball_in_Normed_Vector_Space_to_Unit_Open_Ball_in_Normed_Quotient_Vector_Space). It says: “\\map \\pi {B<sub>X</sub>} = B<sub>X/N</sub>”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The quotient norm lets close cosets lift to close vectors
 
@@ -176,7 +176,7 @@
 
 **Wikipedia:** [Quotient space (linear algebra)](https://en.wikipedia.org/wiki/Quotient_space_%28linear_algebra%29). It says: “If X is a Banach space and M is a closed subspace of X, then the quotient X/M is again a Banach space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dense orthonormal spans turn Bessel’s bound into equality
 
@@ -192,7 +192,7 @@
 
 **Wikipedia:** [Orthonormal basis](https://en.wikipedia.org/wiki/Orthonormal_basis). It says: “An orthonormal basis is an orthonormal system with the additional property that the linear span of S is dense in H.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dense span lets every orthonormal set extend to a basis
 
@@ -200,7 +200,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)). arXiv math.FA. Level 2: later undergraduate.
 
-**Definition.** An orthonormal basis is a set of mutually perpendicular unit vectors whose finite linear combinations are dense. In a Hilbert space this holds exactly when no nonzero vector is perpendicular to all of them.
+**Definition.** An orthonormal basis is a set of mutually perpendicular unit vectors whose finite linear combinations are dense.
 
 **Problem.** Every orthonormal set in a Hilbert space extends to an orthonormal basis.
 
@@ -208,7 +208,7 @@
 
 **nLab:** [orthogonal basis](https://ncatlab.org/nlab/show/orthogonal+basis). It says: “any maximal orthogonal set (which must exist by an application of Zorn's lemma) is necessarily a basis in the topological sense.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Inner product tests give bounded sequences weakly convergent subsequences
 
@@ -224,7 +224,7 @@
 
 **Wikipedia:** [Weak convergence (Hilbert space)](https://en.wikipedia.org/wiki/Weak_convergence_%28Hilbert_space%29). It says: “every bounded sequence xₙ in a Hilbert space H contains a weakly convergent subsequence.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Orthogonal projection gives Bessel’s inequality
 
@@ -234,13 +234,13 @@
 
 **Definition.** The orthogonal projection of x onto a finite-dimensional subspace is the point p in it for which x − p is perpendicular to the subspace. For orthonormal vectors e₁, …, eₙ spanning it, p = ∑ ⟨x, eᵢ⟩eᵢ.
 
-**Problem.** For a countable orthonormal set in an inner product space, the sum of squared coordinate magnitudes never exceeds the squared norm of the vector.
+**Problem.** For a countable orthonormal set (eᵢ) in an inner product space and any vector x, the sum of the \|⟨x, eᵢ⟩\|² is at most ‖x‖².
 
 **How the definition helps.** Since x − p is perpendicular to p, Pythagoras gives ‖x‖² = ‖p‖² + ‖x − p‖² ≥ ∑ᵢ₌₁ⁿ \|⟨x, eᵢ⟩\|² (our own proof). So every partial sum is at most ‖x‖², and the series is too.
 
 **Paper or page:** [Bessel's Inequality](https://proofwiki.org/wiki/Bessel's_Inequality). It says: “∑ₙ₌₁∞ \|⟨h,eₙ⟩\|² ≤ ‖h‖²”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Vanishing at infinity means continuous at the added point
 
@@ -248,9 +248,9 @@
 
 *True by definition. Confidence: medium.* MSC 46E05 (Lattices of continuous, differentiable or analytic functions), 54D35. arXiv math.GN, math.FA. Level 2: later undergraduate.
 
-**Definition.** A continuous scalar function f on a locally compact Hausdorff space X vanishes at infinity if, for every ε &gt; 0, the set where \|f\| ≥ ε is compact. So \|f\| &lt; ε on the complement of a compact set, and that complement is a neighbourhood of the added point p of the one-point compactification.
+**Definition.** A continuous scalar function f on a locally compact Hausdorff space X vanishes at infinity if, for every ε &gt; 0, the set where \|f\| ≥ ε is compact. The one-point compactification X ∪ {p} adds a point p, and each open neighbourhood of p is p together with the complement in X of a compact set.
 
-**Problem.** Let X be locally compact and Hausdorff. A continuous function that vanishes at infinity extends continuously to X ∪ {p} with value 0 at p, and these functions form a Banach space under the supremum norm.
+**Problem.** On a locally compact Hausdorff space X, a continuous function that vanishes at infinity extends continuously to X ∪ {p} with value 0 at p. These functions form a Banach space under the supremum norm.
 
 **How the definition helps.** For each ε, the definition gives a neighbourhood of p on which the extended function has size below ε, which is continuity at p (our own proof). Extension keeps the supremum norm, so these functions form the continuous functions on the compact space X ∪ {p} that vanish at p (our own proof). Uniform limits keep the value 0 at p, so this subspace is closed and complete.
 
@@ -275,7 +275,7 @@
 
 **Paper or page:** [Space of Continuously Differentiable on Closed Interval Real-Valued Functions with C<sup>1</sup> Norm is Banach Space](https://proofwiki.org/wiki/Space_of_Continuously_Differentiable_on_Closed_Interval_Real-Valued_Functions_with_C^1_Norm_is_Banach_Space). It says: “is a Banach space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Separating points is all that Stone–Weierstrass needs
 
@@ -309,7 +309,7 @@
 
 **Wikipedia:** [Lp space](https://en.wikipedia.org/wiki/Lp_space). It says: “By construction of the integral, the vector space of integrable simple functions is dense in Lᵖ(S, Σ, μ).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Grading Lebesgue spaces by 1/p makes Hölder's inequality a graded multiplication
 
@@ -325,7 +325,7 @@
 
 **nLab:** [Lebesgue space](https://ncatlab.org/nlab/show/Lebesgue+space). It says: “If we take M<sup>p=L^</sup>(1/p), the spaces M<sup>p</sup> form a C-graded algebra, where C denotes complex numbers. This is a conceptual explanation for the appearance of formulas like 1/p+1/q=1/r in Hölder's inequality.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lᵖ treats functions that agree almost everywhere as equal
 
@@ -377,7 +377,7 @@
 
 **Wikipedia:** [Hilbert space](https://en.wikipedia.org/wiki/Hilbert_space). It says: “The Lebesgue integral is essential to ensure completeness: on domains of real numbers, for instance, not enough functions are Riemann integrable.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Differentiating a step gives delta
 
@@ -403,11 +403,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 46A03 (General theory of locally convex spaces), 46A22. arXiv math.FA. Level 3: graduate.
 
-**Definition.** A locally convex space is a topological vector space whose topology comes from a family of seminorms, or equivalently has a base of convex neighbourhoods of zero. So every continuous linear functional on a subspace is bounded by a constant times one continuous seminorm.
+**Definition.** A locally convex space is a topological vector space whose topology comes from a family of seminorms. Equivalently, it has a base of convex neighbourhoods of zero.
 
 **Problem.** In a Hausdorff locally convex space, every continuous linear functional on a subspace extends to a continuous linear functional on the whole space. So the continuous linear functionals separate points.
 
-**How the definition helps.** Hahn–Banach extends the functional with the same seminorm bound, so the extension is continuous. For separation, Hausdorffness gives a seminorm p with p(x) &gt; 0, so the functional tx ↦ t·p(x) on the line through x extends. In our own counterexample, Lᵖ\[0,1\] with 0 &lt; p &lt; 1 has zero continuous dual, so no nonzero functional on a line extends.
+**How the definition helps.** In a locally convex space, a continuous linear functional on a subspace is bounded by a constant times one continuous seminorm. Hahn–Banach extends the functional with the same seminorm bound, so the extension is continuous. For separation, Hausdorffness gives a seminorm p with p(x) &gt; 0, so the functional tx ↦ t·p(x) on the line through x extends. In our own counterexample, Lᵖ\[0,1\] with 0 &lt; p &lt; 1 has zero continuous dual, so no nonzero functional on a line extends.
 
 **Wikipedia:** [Locally convex topological vector space](https://en.wikipedia.org/wiki/Locally_convex_topological_vector_space). It says: “They are not locally convex, since the only convex neighborhood of zero is the whole space.”
 
@@ -421,11 +421,11 @@
 
 *True by definition.* MSC 46A08 (Barrelled spaces, bornological spaces). arXiv math.FA. Level 3: graduate.
 
-**Definition.** A barrel is a closed convex set B that is balanced (tB ⊆ B for \|t\| ≤ 1) and absorbing (every vector lies in some multiple of B). A locally convex space is barrelled when every barrel is a neighbourhood of zero. For a pointwise bounded family of continuous functionals, the set where all of them have size at most 1 is a barrel (our own sketch).
+**Definition.** A barrel is a closed convex set B that is balanced (tB ⊆ B for \|t\| ≤ 1) and absorbing (every vector lies in some multiple of B). A locally convex space is barrelled when every barrel is a neighbourhood of zero.
 
-**Problem.** In a barrelled locally convex space, every family of continuous linear functionals that is bounded at each point is equicontinuous.
+**Problem.** In a barrelled locally convex space, every family of continuous linear functionals that is bounded at each point is equicontinuous. That is, one neighbourhood of zero is sent into the unit disc by every member of the family.
 
-**How the definition helps.** That set is a neighbourhood of zero by the definition, and this is equicontinuity (our own sketch). So the definition builds in the step of the usual proof that needs completeness. The work moves to showing that Banach and Fréchet spaces are barrelled.
+**How the definition helps.** For a pointwise bounded family of continuous functionals, the set where all of them have size at most 1 is a barrel (our own sketch). The definition makes that set a neighbourhood of zero, and this is equicontinuity (our own sketch). So the definition builds in the step of the usual proof that needs completeness. The work moves to showing that Banach and Fréchet spaces are barrelled.
 
 **Wikipedia:** [Barrelled space](https://en.wikipedia.org/wiki/Barrelled_space). It says: “It follows from the above two characterizations that in the class of locally convex TVS, barrelled spaces are exactly those for which the uniform boundedness principle holds.”
 
@@ -447,7 +447,7 @@
 
 **Wikipedia:** [Bornological space](https://en.wikipedia.org/wiki/Bornological_space). It says: “Bornological spaces are distinguished by the property that a linear map from a bornological space into any locally convex spaces is continuous if and only if it is a bounded linear operator.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nuclear spaces make the Schwartz kernel theorem true
 
@@ -455,7 +455,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 46A11 (Spaces determined by compactness or summability properties (nuclear spaces, Schwartz spaces, Montel spaces, etc.)), 46A32, 46F05. arXiv math.FA. Level 3: graduate.
 
-**Definition.** A locally convex space X is nuclear if each continuous seminorm p has a larger continuous seminorm q for which the natural map X<sub>q</sub> → X<sub>p</sub> is nuclear, a sum of rank-one maps whose norms have finite sum. Here X<sub>p</sub> is the completion of X modulo the vectors where p vanishes.
+**Definition.** A locally convex space X is nuclear if each continuous seminorm p has a continuous seminorm q ≥ p with nuclear natural map X<sub>q</sub> → X<sub>p</sub>. Here X<sub>p</sub> is the completion of X modulo the vectors where p vanishes. A nuclear map is a sum of rank-one maps whose norms have finite sum.
 
 **Problem.** For open Euclidean sets Ω₁ and Ω₂, every continuous linear map from test functions on Ω₂ to distributions on Ω₁ comes from a unique distribution kernel in 𝒟′(Ω₁ × Ω₂). With strong dual topologies, this space is 𝒟′(Ω₁) ⊗̂ 𝒟′(Ω₂), the completed projective tensor product.
 
@@ -473,7 +473,7 @@
 
 *True by definition. Confidence: medium.* MSC 46A13 (Spaces defined by inductive or projective limits (LB, LF, etc.)), 33C45. arXiv math.CA, math.FA. Level 3: graduate.
 
-**Definition.** Give all polynomials 𝒫 the inductive limit topology, the finest topology in which each inclusion of 𝒫ₙ is continuous, where 𝒫ₙ is the polynomials of degree at most n with its usual topology. So a linear functional on 𝒫 is continuous exactly when it is continuous on every 𝒫ₙ.
+**Definition.** Let 𝒫ₙ be the space of polynomials of degree at most n, with its usual finite-dimensional topology. The inductive limit topology on the space 𝒫 of all polynomials is the finest topology in which each inclusion of 𝒫ₙ is continuous. So a linear functional on 𝒫 is continuous exactly when it is continuous on every 𝒫ₙ.
 
 **Problem.** Every linear functional on 𝒫, such as a moment functional of orthogonal polynomials, is continuous. For a basis Rₙ with deg Rₙ = n and dual basis aₙ, each functional u expands as u = ∑ ⟨u, Rₙ⟩ aₙ in the weak dual topology.
 
@@ -517,7 +517,7 @@
 
 **Paper or page:** [Minkowski Functional of Open Convex Set in Normed Vector Space recovers Set](https://proofwiki.org/wiki/Minkowski_Functional_of_Open_Convex_Set_in_Normed_Vector_Space_recovers_Set), [Minkowski Functional of Convex Absorbing Set is Sublinear](https://proofwiki.org/wiki/Minkowski_Functional_of_Convex_Absorbing_Set_is_Sublinear). It says: “Let C be an open convex subset of X with 0 ∈ C. Let p<sub>C</sub> be the Minkowski functional for C. Then: C = {x ∈ X : p<sub>C</sub>(x) &lt; 1}”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Completeness is what makes the open mapping theorem true
 
@@ -533,7 +533,7 @@
 
 **Wikipedia:** [Open mapping theorem (functional analysis)](https://en.wikipedia.org/wiki/Open_mapping_theorem_%28functional_analysis%29). It says: “The statement of the theorem is no longer true if either space is assumed to be only a normed vector space”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Local convexity gives compact convex sets their extreme points
 
@@ -541,11 +541,11 @@
 
 *Rules out counterexamples.* MSC 46A55 (Convex sets in topological linear spaces; Choquet theory), 46A03. arXiv math.FA. Level 3: graduate.
 
-**Definition.** A topological vector space is locally convex when every neighbourhood of zero contains a convex one, which in a Hausdorff space gives continuous linear functionals that separate points from closed convex sets. An extreme point of a convex set K is a point that is not strictly between two other points of K.
+**Definition.** A topological vector space is locally convex when every neighbourhood of zero contains a convex neighbourhood of zero. An extreme point of a convex set K is a point of K that is not strictly between two other points of K.
 
 **Problem.** The Krein–Milman theorem says that a compact convex set in a Hausdorff locally convex space is the closed convex hull of its extreme points. In particular, a nonempty compact convex set has an extreme point.
 
-**How the definition helps.** Local convexity supplies separating functionals, and in our own sketch the points of K where a functional is largest form a smaller closed face whose minimal members must be single points. Separating a point from the closed convex hull of these points would give a face that misses them. Roberts found a compact convex set with no extreme points in Lᵖ\[0,1\] with 0 &lt; p &lt; 1, which is not locally convex.
+**How the definition helps.** In a Hausdorff locally convex space, continuous linear functionals separate points from closed convex sets. In our own sketch, the points of K where a functional is largest form a smaller closed face, and the minimal faces must be single points. Separating a point from the closed convex hull of these points would give a face that misses them. Roberts found a compact convex set with no extreme points in Lᵖ\[0,1\] with 0 &lt; p &lt; 1, which is not locally convex.
 
 **Wikipedia:** [Krein–Milman theorem](https://en.wikipedia.org/wiki/Krein%E2%80%93Milman_theorem). It says: “The assumption of local convexity for the ambient space is necessary, because James Roberts (1977) constructed a counter-example for the non-locally convex space Lᵖ\[0, 1\] where 0 &lt; p &lt; 1.”
 
@@ -580,13 +580,13 @@
 
 **Definition.** In the category Ban, the morphisms between Banach spaces are the short linear maps, those with operator norm ‖f‖ ≤ 1, which never stretch a vector.
 
-**Problem.** In Ban, the isomorphisms are exactly the surjective linear isometries. Ban also has all small limits and colimits and is symmetric monoidal closed.
+**Problem.** In Ban, the isomorphisms are exactly the surjective linear isometries. Here an isomorphism is a morphism whose inverse is also a morphism.
 
-**How the definition helps.** If f and its inverse are both short, then ‖x‖ = ‖f⁻¹fx‖ ≤ ‖fx‖ ≤ ‖x‖, so f keeps norms, and a surjective linear isometry has a short inverse. In our own description, ℓ∞ products, completed ℓ¹ sums, kernels and quotients by closed ranges give all limits and colimits. The projective tensor product gives the closed structure.
+**How the definition helps.** If f and its inverse are both short, then ‖x‖ = ‖f⁻¹fx‖ ≤ ‖fx‖ ≤ ‖x‖, so f keeps norms. Conversely, a surjective linear isometry has a short inverse.
 
 **nLab:** [Banach space](https://ncatlab.org/nlab/show/Banach+space), [Jordan-Banach algebra](https://ncatlab.org/nlab/show/Jordan-Banach+algebra). It says: “Another natural notion of isomorphism is a surjective linear isometry. In this case, we take a morphism to be a short linear map, or linear contraction: a linear map f such that ‖f‖ ≤ 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reflexivity uses the canonical map, so James' space is excluded
 
@@ -612,7 +612,7 @@
 
 *Rules out counterexamples.* MSC 46B15 (Summability and bases; functional analytic aspects of frames in Banach and Hilbert spaces). arXiv math.FA. Level 3: graduate.
 
-**Definition.** A Schauder basis of a Banach space, a normed space where every Cauchy sequence converges, is a sequence (eₙ) such that every vector x has exactly one scalar sequence (aₙ) with x = ∑ aₙeₙ in norm.
+**Definition.** A Banach space is a normed space where every Cauchy sequence converges. A Schauder basis is a sequence (eₙ) in it such that each vector x equals ∑ aₙeₙ in norm for exactly one scalar sequence (aₙ).
 
 **Problem.** Each coordinate functional of a Schauder basis in a Banach space is bounded. It sends a vector to its coefficient at a fixed basis position.
 
@@ -620,7 +620,7 @@
 
 **Paper or page:** [Coordinate Functionals Associated with Schauder Basis of Banach Space are Bounded](https://proofwiki.org/wiki/Coordinate_Functionals_Associated_with_Schauder_Basis_of_Banach_Space_are_Bounded). It says: “Then each linear functional eₙ∗ is bounded.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Riesz bases give stable unique coefficients
 
@@ -636,7 +636,7 @@
 
 **Wikipedia:** [Riesz sequence](https://en.wikipedia.org/wiki/Riesz_sequence). It says: “is an orthonormal basis for H and U : H → H is a bounded bijective operator.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unconditional convergence makes a sum independent of order by definition
 
@@ -683,7 +683,7 @@
 
 **Definition.** A normed space is strictly convex when its unit sphere contains no line segment, that is, ‖x + y‖ &lt; 2 for any two different unit vectors x and y. A Hahn–Banach extension of a functional f on a subspace is a functional on the whole space that agrees with f and has the same norm.
 
-**Problem.** Let X be a Banach space with strictly convex dual X\*. Then every bounded linear functional on a subspace of X has exactly one Hahn–Banach extension. This applies, for example, to Lᵖ with 1 &lt; p &lt; ∞.
+**Problem.** Let X be a Banach space with strictly convex dual X\*, for example Lᵖ with 1 &lt; p &lt; ∞. Then every bounded linear functional on a subspace of X has exactly one Hahn–Banach extension.
 
 **How the definition helps.** The Hahn–Banach extensions of f form a convex set inside the sphere of radius ‖f‖ in X\*. A strictly convex sphere holds no segment, so this set is a single point (our own account of the proof). In our own example, ℝ² with norm \|a\| + \|b\| has the functional (t, 0) ↦ t extended by (a, b) ↦ a + cb for every c in \[−1, 1\].
 
@@ -699,15 +699,15 @@
 
 *True by definition.* MSC 46B20 (Geometry and structure of normed linear spaces). arXiv math.FA. Level 3: graduate.
 
-**Definition.** The ℓ¹ direct sum of Banach spaces Xᵢ consists of the families (xᵢ), with xᵢ in Xᵢ, whose norms have finite sum ∑ᵢ ‖xᵢ‖, and that sum is the norm.
+**Definition.** The ℓ¹ direct sum of Banach spaces Xᵢ consists of the families (xᵢ), with xᵢ in Xᵢ, whose norms have finite sum ∑ᵢ ‖xᵢ‖. That sum is the norm of the family.
 
-**Problem.** Let each Tᵢ be a linear map of norm at most one from a Banach space Xᵢ into one Banach space Z. Then exactly one bounded linear map on the ℓ¹ sum agrees with every Tᵢ. It has norm at most one.
+**Problem.** Let each Tᵢ be a linear map of norm at most one from a Banach space Xᵢ into one Banach space Z. Then exactly one bounded linear map on the ℓ¹ direct sum agrees with every Tᵢ, and it has norm at most one.
 
 **How the definition helps.** For a family (xᵢ), the triangle inequality gives ‖∑ Tᵢxᵢ‖ ≤ ∑ ‖xᵢ‖, so the summed map has norm at most one. In our own argument, completeness of Z gives the sum, and density of finite families gives uniqueness.
 
 **nLab:** [direct sum of Banach spaces](https://ncatlab.org/nlab/show/direct+sum+of+Banach+spaces). It says: “If short linear maps are taken as the morphisms in the category of Banach spaces, then the ℓ¹-direct sum is the coproduct, and the ℓ∞-direct sum is the product.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Uniform convexity gives unique nearest points in closed subspaces
 
@@ -754,9 +754,9 @@
 
 **Definition.** A Banach space is uniformly convex if, for each ε &gt; 0, some δ &gt; 0 makes the midpoint of any two unit vectors at least ε apart have norm at most 1 − δ. Equivalently, unit vectors whose midpoints have norms tending to 1 must get close to each other.
 
-**Problem.** In a uniformly convex Banach space, such as Lᵖ with 1 &lt; p &lt; ∞, weak convergence xₙ → x (f(xₙ) → f(x) for every continuous linear functional f) together with ‖xₙ‖ → ‖x‖ gives ‖xₙ − x‖ → 0. So every uniformly convex space is a Riesz–Radon space, one where weak convergence with converging norms gives norm convergence.
+**Problem.** Let xₙ → x weakly in a uniformly convex Banach space, meaning f(xₙ) → f(x) for every continuous linear functional f. If also ‖xₙ‖ → ‖x‖, then ‖xₙ − x‖ → 0, which is the Riesz–Radon property.
 
-**How the definition helps.** Weak convergence pushes the midpoints of the normalized vectors to the unit sphere, and uniform convexity then forces the vectors together (our own proof). For x ≠ 0, the unit vectors uₙ and u have midpoints converging weakly to u, so weak lower semicontinuity and the triangle inequality force their norms to 1. Then ‖uₙ − u‖ → 0, the converging norms give ‖xₙ − x‖ → 0, and the case x = 0 is immediate.
+**How the definition helps.** Weak convergence pushes the midpoints of the normalized vectors to the unit sphere, and uniform convexity then forces the vectors together (our own proof). For x ≠ 0, set uₙ = xₙ/‖xₙ‖ and u = x/‖x‖, so the midpoints (uₙ + u)/2 converge weakly to u. Weak lower semicontinuity of the norm and the triangle inequality force the norms of these midpoints to 1. Then ‖uₙ − u‖ → 0, the converging norms give ‖xₙ − x‖ → 0, and the case x = 0 is immediate.
 
 **Paper or page:** [Exploring Convexity in Normed Spaces](https://arxiv.org/abs/2405.13463v1), [Exploring Convexity in Normed Spaces](https://arxiv.org/abs/2405.13463v1). It says: “Every uniformly convex Banach space is a Riesz–Radon space.”
 
@@ -770,7 +770,7 @@
 
 *True by definition.* MSC 46B28 (Spaces of operators; tensor products; approximation properties), 47B07. arXiv math.FA. Level 3: graduate.
 
-**Definition.** A Banach space X has the approximation property if its identity can be approximated uniformly on compact sets by finite-rank maps: for every compact K ⊆ X and ε &gt; 0, some bounded finite-rank T on X moves each point of K by less than ε.
+**Definition.** A Banach space X has the approximation property if finite-rank maps approximate its identity uniformly on compact sets. That is, for every compact K ⊆ X and ε &gt; 0, some bounded finite-rank T has ‖Tx − x‖ &lt; ε on K.
 
 **Problem.** Suppose X is a Banach space with the approximation property. Every compact operator into X from a Banach space is an operator-norm limit of finite-rank operators.
 
@@ -789,15 +789,15 @@
 
 *True by definition. Confidence: medium.* MSC 46B28 (Spaces of operators; tensor products; approximation properties), 46A22. arXiv math.FA. Level 3: graduate.
 
-**Definition.** The injective norm of a tensor t is the supremum of \|(λ ⊗ μ)(t)\| over linear functionals λ and μ of norm at most one, and the injective tensor product is the completion in this norm. So the norm is found by testing with unit functionals alone, and Hahn–Banach extends such tests from subspaces.
+**Definition.** Let λ and μ range over linear functionals of norm at most one on Banach spaces V and W respectively. The injective norm of a tensor t in V ⊗ W is the supremum of \|(λ ⊗ μ)(t)\|. The injective tensor product is the completion of V ⊗ W in this norm.
 
-**Problem.** Let V ⊆ X and W ⊆ Y be closed subspaces of Banach spaces. Then the injective tensor product of V and W sits isometrically inside that of X and Y. The projective tensor product does not have this property in general.
+**Problem.** Let V ⊆ X and W ⊆ Y be closed subspaces of Banach spaces. Then the injective tensor product of V and W sits isometrically inside that of X and Y.
 
 **How the definition helps.** Hahn–Banach extends each unit test functional on V or W to X or Y, and restriction keeps tests in the unit ball, so the two suprema agree (our own proof). The isometry then extends to the completions. The projective norm is an infimum over decompositions, and the larger spaces can offer cheaper ones.
 
 **nLab:** [tensor product of Banach spaces](https://ncatlab.org/nlab/show/tensor+product+of+Banach+spaces). It says: “If λ and μ are linear functionals on V and W (respectively), then λ ⊗ μ is a linear functional on V ⊗ W.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The projective tensor norm makes Banach spaces a closed monoidal category
 
@@ -805,11 +805,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 46B28 (Spaces of operators; tensor products; approximation properties), 46M05, 18D15. arXiv math.FA, math.CT. Level 3: graduate.
 
-**Definition.** The projective norm of a tensor t is the infimum of ∑ᵢ ‖vᵢ‖‖wᵢ‖ over all ways to write t = ∑ᵢ vᵢ ⊗ wᵢ, and completing in it gives V ⊗̂ W. So every bilinear map of norm at most one becomes a linear map of norm at most one on V ⊗̂ W (our own).
+**Definition.** The projective norm of a tensor t is the infimum of ∑ᵢ ‖vᵢ‖‖wᵢ‖ over all ways to write t = ∑ᵢ vᵢ ⊗ wᵢ. The projective tensor product V ⊗̂ W of Banach spaces V and W is the completion of V ⊗ W in this norm.
 
-**Problem.** Let U,V,W be Banach spaces, with B(W,U) the bounded linear maps in operator norm. Linear contractions V ⊗̂ W → U correspond exactly to linear contractions V → B(W,U) for the projective tensor product. This makes Banach spaces with contractions a closed symmetric monoidal category.
+**Problem.** For Banach spaces U, V, W, linear contractions V ⊗̂ W → U correspond exactly to linear contractions V → B(W,U). Here a contraction has norm at most one, and B(W,U) is the bounded linear maps W → U in operator norm.
 
-**How the definition helps.** Short linear maps out of V ⊗̂ W are thus the same as short bilinear maps, which are the same as short linear maps V → B(W, U) (our own). This correspondence is the closed structure. The injective norm, the smallest cross norm, does not make the category closed (our own remark).
+**How the definition helps.** A bilinear map b of norm at most one satisfies ‖∑ᵢ b(vᵢ, wᵢ)‖ ≤ ∑ᵢ ‖vᵢ‖‖wᵢ‖ (our own). So b gives a linear contraction on V ⊗̂ W, and every linear contraction on V ⊗̂ W arises this way (our own). Such a b is also the same as a linear contraction v ↦ b(v, ·) from V to B(W,U) (our own). This correspondence is the closed structure of the category of Banach spaces and contractions, which the injective norm does not give (our own remark).
 
 **nLab:** [tensor product of Banach spaces](https://ncatlab.org/nlab/show/tensor+product+of+Banach+spaces). It says: “One of these, the projective tensor product, makes Ban (the category of Banach spaces and short linear maps) into a closed symmetric monoidal category”
 
@@ -867,7 +867,7 @@
 
 **Wikipedia:** [Hilbert space](https://en.wikipedia.org/wiki/Hilbert_space). It says: “The Riesz representation theorem relies fundamentally not just on the presence of an inner product, but also on the completeness of the space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Converging distances to C make cluster points in C force weak convergence
 
@@ -875,11 +875,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)), 46B10. arXiv math.OC, math.FA. Level 3: graduate.
 
-**Definition.** A sequence (xₙ) in a real Hilbert space is an Opial sequence for a nonempty set C if its distance to each point of C converges. Since ‖x − c‖² − ‖x − d‖² is affine in x, this makes ⟨xₙ, d − c⟩ converge for all c, d in C. A weak cluster point is the weak limit of a subsequence.
+**Definition.** A sequence (xₙ) in a real Hilbert space is an Opial sequence for a nonempty set C if ‖xₙ − c‖ converges for each point c of C. A weak cluster point is the weak limit of a subsequence.
 
 **Problem.** An Opial sequence for C converges weakly to a point of C exactly when all its weak cluster points lie in C.
 
-**How the definition helps.** If c and d in C are both weak cluster points, the convergent sequence ⟨xₙ, d − c⟩ has limits ⟨c, d − c⟩ and ⟨d, d − c⟩, so ‖d − c‖² = 0 (our own proof). Distance convergence bounds the sequence, so every subsequence has a weakly convergent subsequence. If all cluster points lie in C, they coincide and the whole sequence converges weakly, and the converse is immediate.
+**How the definition helps.** Since ‖x − c‖² − ‖x − d‖² is affine in x, distance convergence makes ⟨xₙ, d − c⟩ converge for all c, d in C. If c and d in C are both weak cluster points, this sequence has the limits ⟨c, d − c⟩ and ⟨d, d − c⟩ (our own proof). So ‖d − c‖² = 0, and at most one weak cluster point lies in C. The sequence is bounded, so if all its weak cluster points lie in C it has exactly one and converges weakly to it.
 
 **Paper or page:** [On Opial's Lemma](https://arxiv.org/abs/2503.22004v1). It says: “all weak cluster points of (xₙ)ₙ∈ℕ lie in C.”
 
@@ -894,11 +894,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 46E22 (Hilbert spaces with reproducing kernels (= (proper) functional Hilbert spaces, including de Branges-Rovnyak and other structured spaces)). arXiv math.FA. Level 3: graduate.
 
-**Definition.** A kernel K on a set A is positive definite if every matrix (K(xᵢ, xⱼ)) from finitely many points is positive semidefinite. Its reproducing kernel Hilbert space is a Hilbert space of functions on A with f(x) = ⟨f, Kₓ⟩ for Kₓ = K(·, x), so that ⟨Kₓ, Kᵧ⟩ = K(y, x).
+**Definition.** A kernel K on a set A is positive definite if every matrix (K(xᵢ, xⱼ)) from finitely many points is positive semidefinite. A Hilbert space H of functions on A has reproducing kernel K if each function Kₓ = K(·, x) lies in H and reproduces values. That is, f(x) = ⟨f, Kₓ⟩ for every f in H and x in A.
 
 **Problem.** Each positive definite kernel on a set A is the reproducing kernel of exactly one Hilbert space of functions on A (the Moore–Aronszajn theorem).
 
-**How the definition helps.** The reproducing property fixes the inner product on finite sums of the Kₓ, and these sums are dense, so the space is unique. Positive definiteness is exactly what makes this formula an inner product (our own remark). The remaining work is showing that the completion is still a space of functions, which holds because point evaluation is bounded (our own remark).
+**How the definition helps.** The reproducing property gives ⟨Kₓ, Kᵧ⟩ = K(y, x), which fixes the inner product on finite sums of the Kₓ. These sums are dense, so the space is unique. Positive definiteness is exactly what makes this formula an inner product (our own remark). The remaining work is showing that the completion is still a space of functions, which holds because point evaluation is bounded (our own remark).
 
 **Paper or page:** [Natural methods of unsupervised topological alignment](https://arxiv.org/abs/2510.26631v1). It says: “Suppose that K(x,y) is a Hermitian symmetric, positive definite kernel on the set 𝔄×𝔄. Then there exists a unique Hilbert space ℌ of functions defined on 𝔄, for which K is the reproducing kernel.”
 
@@ -931,15 +931,15 @@
 
 *True by definition.* MSC 46E22 (Hilbert spaces with reproducing kernels (= (proper) functional Hilbert spaces, including de Branges-Rovnyak and other structured spaces)), 45P05. arXiv math.FA. Level 3: graduate.
 
-**Definition.** For each point x choose a real square-integrable kernel row kₓ, and let L send an input g to the function x ↦ ⟨g, kₓ⟩. Give each output the norm of its shortest input, so the range becomes an isometric copy of the closed span of the rows.
+**Definition.** For each point x fix a real square-integrable function kₓ, called a kernel row. The operator L sends a square-integrable input g to the function x ↦ ⟨g, kₓ⟩. The range norm of an output is the smallest norm of an input that L sends to it.
 
-**Problem.** The range is a Hilbert space with continuous point evaluations. Its reproducing kernel, which represents evaluation by an inner product, is the inner product of two kernel rows.
+**Problem.** With the range norm, the range of L is a Hilbert space with continuous point evaluations. Its reproducing kernel, which represents evaluation by an inner product, is K(x,y) = ⟨kₓ, kᵧ⟩.
 
 **How the definition helps.** The null space of L is the set of inputs perpendicular to every row, so it is closed and its complement is the closed span of the rows (our own argument). Orthogonal projection onto that span picks the shortest input, so L maps the span isometrically onto the range. For g in the span, (Lg)(x) = ⟨g, kₓ⟩ = ⟨Lg, Lkₓ⟩, so the kernel at x, y is ⟨kₓ, kᵧ⟩.
 
 **Paper or page:** [Minimal-norm solution to the Fredholm integral equations of the first kind via the H-HK formulation](https://arxiv.org/abs/2406.07303v1). It says: “R(L) is a RKHS with reproducing kernel defined by K(x,x′) = Gᵀ(x)HG(x′), x,x′ ∈ D.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining Lorentz norms by decreasing rearrangement makes them rearrangement invariant
 
@@ -955,7 +955,7 @@
 
 **Wikipedia:** [Lorentz space](https://en.wikipedia.org/wiki/Lorentz_space). It says: “The quasinorm is invariant under rearranging the values of the function f, essentially by definition.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Doubling makes simple functions dense in Orlicz spaces
 
@@ -963,7 +963,7 @@
 
 *Rules out counterexamples.* MSC 46E30 (Spaces of measurable functions (L<sup>p-spaces</sup>, Orlicz spaces, Köthe function spaces, Lorentz spaces, rearrangement invariant spaces, ideal spaces, etc.)). arXiv math.FA. Level 3: graduate.
 
-**Definition.** Let Φ be finite, convex and increasing on \[0,∞), with Φ(0) = 0 and Φ(t) → ∞. The Orlicz space holds the measurable f with ∫Φ(\|f\|/λ) ≤ 1 for some λ &gt; 0, normed by the least such λ. Φ is doubling if Φ(2t) ≤ CΦ(t) for one C and all t ≥ 0, so every f in the space has ∫Φ(c\|f\|) finite for every c &gt; 0.
+**Definition.** Let Φ be finite, convex and increasing on \[0,∞), with Φ(0) = 0 and Φ(t) → ∞. The Orlicz space holds the measurable f with ∫Φ(\|f\|/λ) ≤ 1 for some λ &gt; 0, normed by the least such λ. Φ is doubling if Φ(2t) ≤ CΦ(t) for one constant C and all t ≥ 0.
 
 **Problem.** On a finite measure space, measurable functions taking finitely many values are dense in the Orlicz space when Φ satisfies the doubling condition.
 
@@ -971,7 +971,7 @@
 
 **Paper or page:** [Convolutions of Orlicz spaces and Orlicz Schatten classes, with applications to Toeplitz operators](https://arxiv.org/abs/2505.01707v2). It says: “if $\\Phi$ is a quasi-Young function which satisfies a $\\Delta<sub>2</sub>$-condition, then the simple functions are dense in $L<sup>\\Phi</sup>(d\\mu)$;”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A weak bound on time derivatives gives the compactness Galerkin limits need
 
@@ -979,11 +979,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 46E40, 35K55. arXiv math.AP, math.FA. Level 3: graduate.
 
-**Definition.** Let X₀ ⊂ X ⊂ X₁ be Banach spaces, with X₀ compactly embedded in X and X continuously embedded in X₁. W holds the u in Lᵖ(0, T; X₀) with time derivative in Lᵠ(0, T; X₁), where 1 ≤ q ≤ ∞. So the time derivative is controlled only in the large space X₁.
+**Definition.** Let X₀ ⊂ X ⊂ X₁ be Banach spaces, with X₀ compactly embedded in X and X continuously embedded in X₁. The space W holds the functions u in Lᵖ(0, T; X₀) whose time derivative lies in L<sup>q</sup>(0, T; X₁), where 1 ≤ q ≤ ∞. So W controls the time derivative only in the large space X₁.
 
 **Problem.** For 1 ≤ p &lt; ∞, bounded sets in W are relatively compact in Lᵖ(0, T; X). For example, functions bounded in L²(0, T; H₀¹(Ω)) with time derivatives bounded in L²(0, T; H⁻¹(Ω)) have a subsequence converging in L²(0, T; L²(Ω)).
 
-**How the definition helps.** The equation bounds the time derivatives of Galerkin approximations in a dual space such as H⁻¹, which is all that W asks (our own). The compact embedding gives compactness in space, and the derivative bound gives equicontinuity in time (our own). Strong convergence then lets nonlinear terms pass to the limit, which weak convergence does not allow (our own).
+**How the definition helps.** The compact embedding gives compactness in space, and the derivative bound gives equicontinuity in time (our own). The equation bounds the time derivatives of Galerkin approximations in a dual space such as H⁻¹, which is all that W asks (our own). Strong convergence then lets nonlinear terms pass to the limit, which weak convergence does not allow (our own).
 
 **Wikipedia:** [Aubin–Lions lemma](https://en.wikipedia.org/wiki/Aubin%E2%80%93Lions_lemma). It says: “Typically, to prove the existence of solutions one first constructs approximate solutions (for example, by a Galerkin method or by mollification of the equation), then uses the compactness lemma”
 
@@ -997,15 +997,15 @@
 
 *Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate.
 
-**Definition.** On a bounded Lipschitz domain Ω, the trace is the bounded linear map from W¹,ᵖ(Ω) to Lᵖ(∂Ω) that restricts smooth functions. Here W¹,ᵖ, with 1 ≤ p &lt; ∞, holds the Lᵖ functions with first weak derivatives in Lᵖ. The W¹,ᵖ norm controls a first derivative, and that derivative controls boundary values.
+**Definition.** For 1 ≤ p &lt; ∞, the Sobolev space W¹,ᵖ(Ω) on a bounded Lipschitz domain Ω holds the Lᵖ functions with first weak derivatives in Lᵖ. Its norm adds the Lᵖ norms of the function and of these derivatives. A trace is a bounded linear map into Lᵖ(∂Ω) that restricts each function smooth up to the boundary.
 
-**Problem.** Every W¹,ᵖ function on a bounded Lipschitz domain has a boundary trace in Lᵖ(∂Ω) that depends continuously on it. No bounded linear map on Lᵖ(Ω) extends restriction to the boundary of smooth functions.
+**Problem.** On a bounded Lipschitz domain, W¹,ᵖ(Ω) has a trace, so every W¹,ᵖ function has boundary values in Lᵖ(∂Ω) that depend continuously on it. No bounded linear map from Lᵖ(Ω) to Lᵖ(∂Ω) restricts every smooth function to the boundary.
 
 **How the definition helps.** The derivative term bounds boundary values, by the fundamental theorem of calculus along short segments entering Ω (our own). Without it, smooth compactly supported functions converge in Lᵖ to the constant 1, yet their boundary values are all 0 (our own). So no restriction map can be continuous for the Lᵖ norm alone.
 
 **Wikipedia:** [Trace operator](https://en.wikipedia.org/wiki/Trace_operator). It says: “There is no sensible extension of the concept of traces to Lᵖ(Ω) for 1 ≤ p &lt; ∞ since any bounded linear operator which extends the classical trace must be zero on the space of test functions”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Absolute continuity on lines gives the chain rule for positive parts
 
@@ -1013,7 +1013,7 @@
 
 *True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26B30. arXiv math.FA, math.AP. Level 3: graduate.
 
-**Definition.** By Nikodym's characterization, u is in W¹,ᵖ(Ω) exactly when a representative is absolutely continuous on almost every segment parallel to an axis. Also u and these classical partial derivatives must lie in Lᵖ. The weak and classical partial derivatives then agree almost everywhere.
+**Definition.** A function u in Lᵖ(Ω) is absolutely continuous on lines if a representative is absolutely continuous on almost every axis-parallel segment in Ω. By Nikodym's characterization, W¹,ᵖ(Ω) holds exactly these u whose classical partial derivatives lie in Lᵖ. The weak and classical partial derivatives then agree almost everywhere.
 
 **Problem.** If u ∈ W¹,ᵖ(Ω), then the positive part u⁺ = max(u, 0) lies in W¹,ᵖ(Ω). Its weak gradient equals ∇u almost everywhere on {u &gt; 0} and 0 almost everywhere on {u ≤ 0}.
 
@@ -1021,7 +1021,7 @@
 
 **Wikipedia:** [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space). It says: “If a function is in W¹,ᵖ(Ω), then, possibly after modifying the function on a set of measure zero, the restriction to almost every line parallel to the coordinate directions in ℝⁿ is absolutely continuous”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Campanato's description of Hölder continuity turns Poincaré's inequality into Morrey's embedding
 
@@ -1029,11 +1029,11 @@
 
 *True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26A16. arXiv math.FA, math.AP. Level 3: graduate.
 
-**Definition.** A function u is Campanato of order α ∈ (0, 1) if its mean oscillation on balls of radius r is at most K rᵅ. The mean oscillation on B is the mean over B of \|u − m(B)\|, where m(B) is the mean of u on B. Campanato's theorem says such u are Hölder continuous with exponent α.
+**Definition.** A function u is Campanato of order α ∈ (0, 1) if its mean oscillation on balls of radius r is at most K rᵅ. The mean oscillation on B is the mean over B of \|u − m(B)\|, where m(B) is the mean of u on B.
 
 **Problem.** If p &gt; n and u ∈ W¹,ᵖ(ℝⁿ), then u has a representative that is Hölder continuous with exponent 1 − n/p. Its Hölder constant is at most C(n, p)‖∇u‖ₚ.
 
-**How the definition helps.** Poincaré's and Hölder's inequalities bound the mean oscillation on a ball of radius r by C‖∇u‖ₚ r to the power 1 − n/p (our own). That is Campanato's condition of order 1 − n/p, so Hölder continuity follows at once (our own). Morrey's usual proof compares u(x) and u(y) through averages over a ball holding both; here that work sits in Campanato's theorem (our own).
+**How the definition helps.** Poincaré's and Hölder's inequalities bound the mean oscillation on a ball of radius r by C‖∇u‖ₚ r to the power 1 − n/p (our own). That is Campanato's condition of order 1 − n/p (our own). Campanato's theorem says that a Campanato function of order α is Hölder continuous with exponent α, so Hölder continuity follows at once. Morrey's usual proof compares u(x) and u(y) through averages over a ball holding both, and here that work sits in Campanato's theorem (our own).
 
 **Paper or page:** [A nonlinear elliptic PDE from atmospheric science: well-posedness and regularity at cloud edge](https://arxiv.org/abs/2301.07611). It says: “Let u ∈ L²(𝕋ᵈ) be Campanato of order α, for some α ∈ (0, 1), with Campanato constant K. Then u is Hölder continuous with exponent α”
 
@@ -1047,15 +1047,15 @@
 
 *Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26D10. arXiv math.FA, math.AP. Level 3: graduate.
 
-**Definition.** A domain is a connected open set. On a domain, a W¹,ᵖ function with zero weak gradient is constant, because it is constant near each point and connectedness spreads one constant everywhere.
+**Definition.** A domain is a connected open subset of ℝⁿ. Connected means that it is not the union of two disjoint nonempty open sets. Here W¹,ᵖ(Ω) holds the Lᵖ functions on Ω whose weak gradient ∇u is in Lᵖ.
 
-**Problem.** Let Ω be a bounded Lipschitz domain, 1 ≤ p ≤ ∞ and m the mean of u. Then ‖u − m‖ₚ ≤ C‖∇u‖ₚ for each u in W¹,ᵖ(Ω), but this fails on two disjoint balls.
+**Problem.** Let Ω be a bounded domain with Lipschitz boundary, 1 ≤ p ≤ ∞, and m the mean of u over Ω. One constant C gives ‖u − m‖ₚ ≤ C‖∇u‖ₚ for every u in W¹,ᵖ(Ω), and no constant does on two disjoint balls.
 
-**How the definition helps.** If it failed, some functions would have mean 0, norm 1 and gradients tending to 0 (our own). Rellich compactness gives a limit with mean 0, norm 1 and zero gradient, which connectedness makes constant and the mean makes 0 (our own). On two equal disjoint balls, the function equal to 1 on one and −1 on the other has mean 0 and zero gradient (our own).
+**How the definition helps.** On a domain, a function with zero weak gradient is constant, because it is constant near each point and connectedness spreads one constant everywhere (our own). If the inequality failed, some functions would have mean 0, norm 1 and gradients tending to 0 (our own). Rellich compactness gives a limit with mean 0, norm 1 and zero gradient, which is then a constant with mean 0, a contradiction (our own). On two equal disjoint balls, the function equal to 1 on one and −1 on the other has mean 0 and zero gradient (our own).
 
 **Wikipedia:** [Poincaré inequality](https://en.wikipedia.org/wiki/Poincar%C3%A9_inequality), [Rellich–Kondrachov theorem](https://en.wikipedia.org/wiki/Rellich%E2%80%93Kondrachov_theorem). It says: “Assume that 1 ≤ p ≤ ∞ and that Ω is a bounded connected open subset of the n-dimensional Euclidean space ℝⁿ with a Lipschitz boundary”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Every W¹,ⁿ function has bounded mean oscillation, though some are unbounded
 
@@ -1063,9 +1063,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 42B35. arXiv math.FA, math.CA. Level 3: graduate.
 
-**Definition.** A locally integrable u has bounded mean oscillation if, over all balls B, the mean of \|u − m(B)\| on B is bounded. Here m(B) is the mean of u on B. The test compares u only with its own local means, so slow logarithmic growth is allowed.
+**Definition.** A locally integrable u on ℝⁿ has bounded mean oscillation if the mean of \|u − m(B)\| over B is bounded over all balls B. Here m(B) is the mean of u over B, and the least bound is the BMO seminorm of u.
 
-**Problem.** Every u in W¹,ⁿ(ℝⁿ) has bounded mean oscillation, with seminorm at most C(n)‖∇u‖ₙ. For n ≥ 2 such functions need not be bounded.
+**Problem.** Every u in W¹,ⁿ(ℝⁿ), the Lⁿ functions with weak gradient in Lⁿ, has bounded mean oscillation, with BMO seminorm at most C(n)‖∇u‖ₙ. For n ≥ 2 such functions need not be bounded.
 
 **How the definition helps.** Poincaré's inequality on a ball of radius r bounds the mean oscillation by C r times the mean of \|∇u\| (our own). Hölder's inequality bounds this by C‖∇u‖ₙ, since the powers of r cancel exactly when p = n (our own). The function log log(1/\|x\|), cut off near \|x\| = 1/2, lies in W¹,ⁿ for n ≥ 2 but is unbounded (our own).
 
@@ -1081,9 +1081,9 @@
 
 *Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate.
 
-**Definition.** A domain Ω is a W¹,ᵖ extension domain if a bounded linear map E sends W¹,ᵖ(Ω) to W¹,ᵖ(ℝⁿ) with Eu = u on Ω. Bounded Lipschitz domains are extension domains, and so are the more general domains of Jones.
+**Definition.** Let W¹,ᵖ(Ω) hold the Lᵖ functions on Ω with weak gradient in Lᵖ. A domain Ω ⊂ ℝⁿ is a W¹,ᵖ extension domain if a bounded linear map E sends W¹,ᵖ(Ω) to W¹,ᵖ(ℝⁿ) with Eu = u on Ω.
 
-**Problem.** On a bounded W¹,ᵖ extension domain, Sobolev's embedding into Lⁿᵖᐟ⁽ⁿ⁻ᵖ⁾ holds for p &lt; n, and Morrey's embedding holds for p &gt; n. Both fail on a planar outward cusp \|y\| &lt; xᵃ, 0 &lt; x &lt; 1, with a &gt; 1.
+**Problem.** On a bounded W¹,ᵖ extension domain, Sobolev's embedding into Lⁿᵖᐟ⁽ⁿ⁻ᵖ⁾ holds for p &lt; n, and Morrey's embedding into bounded Hölder functions for p &gt; n. Both fail on the planar outward cusp \|y\| &lt; xᵃ, 0 &lt; x &lt; 1, when a is large enough.
 
 **How the definition helps.** Apply the whole-space inequality to Eu and restrict to Ω; the constant gains only the norm of E (our own). On the cusp, u = x⁻ᵇ has ∫\|u\|ᵠ finite exactly when bq &lt; a + 1 (our own). Its gradient is in Lᵖ exactly when (b + 1)p &lt; a + 1, and suitable b and a break both facts (our own).
 
@@ -1099,15 +1099,15 @@
 
 *True by definition. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 42A16. arXiv math.AP, math.FA. Level 3: graduate.
 
-**Definition.** For real s, the circle Sobolev space Hˢ holds the distributions f with ∑ₙ (1 + n²)ˢ\|f̂(n)\|² finite, normed by the square root of that sum. In these norms the inclusion Hˢ → Hᵗ multiplies frequency n by (1 + n²) to the power (t − s)/2, which tends to zero when s &gt; t.
+**Definition.** For real s, the circle Sobolev space Hˢ holds the distributions f on the circle with ∑ₙ (1 + n²)ˢ\|f̂(n)\|² finite. Here f̂(n) is the nth Fourier coefficient, and the norm is the square root of that sum.
 
 **Problem.** For real s &gt; t, the inclusion Hˢ → Hᵗ on the circle is compact. This means it maps bounded sets to sets with compact closure.
 
-**How the definition helps.** A diagonal operator whose entries tend to zero is compact (our own). Keeping the frequencies \|n\| ≤ N gives a finite-rank operator whose error in operator norm is at most (1 + N²) to the power (t − s)/2. The weights rest on Parseval's identity and the Fourier rule for derivatives, as Wikipedia notes.
+**How the definition helps.** Each space is ℓ² in its weighted coefficients, so the inclusion Hˢ → Hᵗ is a diagonal operator. Its nth entry is (1 + n²) to the power (t − s)/2, which tends to zero when s &gt; t. A diagonal operator whose entries tend to zero is compact (our own). Keeping the frequencies \|n\| ≤ N gives a finite-rank operator within (1 + N²) to the power (t − s)/2 of it in norm.
 
 **Wikipedia:** [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space). It says: “Both representations follow easily from Parseval's theorem and the fact that differentiation is equivalent to multiplying the Fourier coefficient by in.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fourier Sobolev weights admit the delta exactly below order −n/2
 
@@ -1123,7 +1123,7 @@
 
 **Wikipedia:** [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space). It says: “This motivates Sobolev spaces with non-integer order since in the above definition we can replace k by any real number s.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fourier Sobolev weights give continuity above order n/2
 
@@ -1131,15 +1131,15 @@
 
 *True by definition. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 42B10. arXiv math.AP. Level 3: graduate.
 
-**Definition.** For s &gt; 0, Hˢ(ℝⁿ) holds the f ∈ L² with (1 + \|ξ\|²) to the power s/2 times f̂ in L², and the norm is the L² norm of that product. So f̂ is an L² function times the reciprocal weight (1 + \|ξ\|²) to the power −s/2.
+**Definition.** For s &gt; 0, Hˢ(ℝⁿ) holds the f in L² for which w f̂ is in L², where f̂ is the Fourier transform. Here w(ξ) = (1 + \|ξ\|²) to the power s/2, and the Hˢ norm of f is the L² norm of w f̂.
 
 **Problem.** If s &gt; n/2, each f in Hˢ(ℝⁿ) agrees almost everywhere with a bounded continuous function. Its supremum norm is bounded by a constant times the Hˢ norm of f.
 
-**How the definition helps.** If 2s &gt; n, the reciprocal weight is square-integrable, so Cauchy–Schwarz bounds ‖f̂‖₁ by a constant times the Hˢ norm (our own). Fourier inversion then gives a bounded continuous representative whose supremum is at most ‖f̂‖₁.
+**How the definition helps.** The definition writes f̂ as the L² function w f̂ times 1/w, and 1/w is square-integrable when 2s &gt; n (our own). So Cauchy–Schwarz bounds ‖f̂‖₁ by a constant times the Hˢ norm of f (our own). Fourier inversion then gives a bounded continuous representative whose supremum is at most ‖f̂‖₁.
 
 **Wikipedia:** [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space). It says: “For k &gt; n/p, the space Wᵏ,ᵖ(Ω) will contain only continuous functions, but for which k this is already true depends both on p and on the dimension.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fourier Sobolev weights give global regularity for constant-coefficient elliptic operators
 
@@ -1147,15 +1147,15 @@
 
 *True by definition. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 35B65, 35J30. arXiv math.AP. Level 3: graduate.
 
-**Definition.** An order-m operator P with constant coefficients multiplies Fourier transforms by a polynomial P(ξ), and is elliptic if its degree-m part has no real zero ξ ≠ 0. Then \|P(ξ)\| ≥ c\|ξ\|ᵐ at high frequency, so dividing by P(ξ) there gains m orders of the weight (1 + \|ξ\|²) to the power 1/2. That weight defines Sobolev spaces: u ∈ Hʳ when (1 + \|ξ\|²) to the power r/2 times û is in L².
+**Definition.** The space Hʳ(ℝⁿ) holds the tempered distributions u for which (1 + \|ξ\|²) to the power r/2 times û is in L². A constant-coefficient operator P of order m multiplies Fourier transforms by a polynomial P(ξ). It is elliptic if the degree-m part of P(ξ) has no real zero ξ ≠ 0.
 
 **Problem.** Let P be elliptic of order m with constant coefficients on ℝⁿ. If u is in Hᵗ and Pu is in Hˢ for some real s and t, then u is in Hˢ⁺ᵐ.
 
-**How the definition helps.** At high frequency \|û\| ≤ \|P(ξ)û\|/(c\|ξ\|ᵐ), so the Hˢ bound on Pu controls the Hˢ⁺ᵐ weight of û there (our own). At bounded frequency all Sobolev weights are comparable, so u ∈ Hᵗ supplies the rest.
+**How the definition helps.** Ellipticity gives \|P(ξ)\| ≥ c\|ξ\|ᵐ at high frequency, so there \|û\| ≤ \|P(ξ)û\|/(c\|ξ\|ᵐ) (our own). Hence the Hˢ bound on Pu controls the Hˢ⁺ᵐ weight of û at high frequency (our own). At bounded frequency all Sobolev weights are comparable, so u ∈ Hᵗ supplies the rest.
 
 **Wikipedia:** [Elliptic operator](https://en.wikipedia.org/wiki/Elliptic_operator), [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space). It says: “The elliptic regularity theorem guarantees that, provided f is square-integrable, u will in fact have 2k square-integrable weak derivatives.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fourier Sobolev weights show why traces lose half a derivative
 
@@ -1163,15 +1163,15 @@
 
 *True by definition. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 42B10. arXiv math.AP. Level 3: graduate.
 
-**Definition.** For s &gt; 0, Hˢ(ℝⁿ) holds the L² functions f for which (1 + \|ξ\|²) to the power s/2 times f̂ is in L². The trace of a smooth f is its restriction to the hyperplane xₙ = 0. Its Fourier transform in the remaining variables ξ′ is, up to a constant, the integral of f̂(ξ′, ξₙ) over the normal frequency ξₙ.
+**Definition.** For s &gt; 0, Hˢ(ℝⁿ) holds the L² functions f for which (1 + \|ξ\|²) to the power s/2 times f̂ is in L². The trace of a smooth f is its restriction to the hyperplane xₙ = 0.
 
 **Problem.** Let n ≥ 2 and s &gt; 1/2. The trace extends from smooth, rapidly decreasing functions to a bounded linear map Hˢ(ℝⁿ) → Hˢ⁻¹⁄²(ℝⁿ⁻¹).
 
-**How the definition helps.** Cauchy–Schwarz in ξₙ bounds the squared transform of the trace by the Hˢ-weighted integral of \|f̂\|² times ∫(1 + \|ξ′\|² + ξₙ²)⁻ˢ dξₙ (our own). For s &gt; 1/2 that integral is a constant times (1 + \|ξ′\|²) to the power ½ − s, which is exactly the reciprocal Hˢ⁻¹⁄² weight. Integrating in ξ′ gives the bound for rapidly decreasing f, and density gives the extension.
+**How the definition helps.** The Fourier transform of the trace at ξ′ is, up to a constant, the integral of f̂(ξ′, ξₙ) over the normal frequency ξₙ. Cauchy–Schwarz in ξₙ bounds its square by the Hˢ-weighted integral of \|f̂\|² times ∫(1 + \|ξ′\|² + ξₙ²)⁻ˢ dξₙ (our own). For s &gt; 1/2 that integral is a constant times (1 + \|ξ′\|²) to the power ½ − s, the reciprocal Hˢ⁻¹⁄² weight. Integrating in ξ′ gives the bound for rapidly decreasing f, and density gives the extension.
 
 **Wikipedia:** [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space). It says: “Intuitively, taking the trace costs 1/p of a derivative.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fourier weights above half the dimension close Sobolev spaces under multiplication
 
@@ -1179,11 +1179,11 @@
 
 *Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 42B10. arXiv math.FA, math.AP. Level 3: graduate.
 
-**Definition.** Hˢ(ℝⁿ) holds the L² functions u with ⟨ξ⟩ˢ û(ξ) in L², where û is the Fourier transform and ⟨ξ⟩ = √(1 + \|ξ\|²). The weight satisfies ⟨ξ⟩ˢ ≤ 2ˢ(⟨ξ − η⟩ˢ + ⟨η⟩ˢ), which sends the frequency of a product to one of its two factors.
+**Definition.** Hˢ(ℝⁿ) holds the L² functions u with ⟨ξ⟩ˢ û(ξ) in L², where û is the Fourier transform and ⟨ξ⟩ = √(1 + \|ξ\|²). The Hˢ norm of u is the L² norm of ⟨ξ⟩ˢ û.
 
 **Problem.** For s &gt; n/2, Hˢ(ℝⁿ) is a Banach algebra: ‖uv‖ in Hˢ is at most C‖u‖ in Hˢ times ‖v‖ in Hˢ. For s = 0 the bound fails, since a cut-off \|x\| to the power −1/3 lies in L²(ℝ) but its square does not.
 
-**How the definition helps.** The transform of uv is û convolved with v̂, and the weight inequality bounds its Hˢ norm by ‖⟨·⟩ˢû‖₂‖v̂‖₁ plus the symmetric term (our own). Cauchy–Schwarz gives ‖v̂‖₁ ≤ C‖v‖ in Hˢ, because ⟨ξ⟩ to the power −2s is integrable exactly when s &gt; n/2 (our own). Young's inequality for a convolution of an L² and an L¹ function completes the bound (our own).
+**How the definition helps.** The weight satisfies ⟨ξ⟩ˢ ≤ 2ˢ(⟨ξ − η⟩ˢ + ⟨η⟩ˢ), so in a product it can pass to one of the two factors (our own). The transform of uv is û convolved with v̂, so Young's inequality bounds the Hˢ norm of uv by ‖⟨·⟩ˢû‖₂‖v̂‖₁ plus the symmetric term (our own). Cauchy–Schwarz gives ‖v̂‖₁ ≤ C‖v‖ in Hˢ, because ⟨ξ⟩ to the power −2s is integrable exactly when s &gt; n/2 (our own).
 
 **Wikipedia:** [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space). It says: “functions behaving like \|x\|⁻¹ᐟ³ at the origin are in L², but the product of two such functions is not in L²”
 
@@ -1207,7 +1207,7 @@
 
 **Wikipedia:** [Trace operator](https://en.wikipedia.org/wiki/Trace_operator). It says: “The space W¹⁻¹ᐟᵖ,ᵖ(∂Ω) can then be identified as the image of the trace operator”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Perimeter as total variation gives the sharp W¹,¹ Sobolev inequality
 
@@ -1215,11 +1215,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 49Q20, 26B30. arXiv math.FA, math.AP. Level 3: graduate.
 
-**Definition.** De Giorgi's perimeter of a set E is the total variation of its indicator. It is the supremum of ∫ div φ over E, for smooth compactly supported fields φ with \|φ\| ≤ 1. With it, the coarea formula ∫\|∇u\| = ∫Per({u &gt; t}) dt holds for every u in W¹,¹(ℝⁿ).
+**Definition.** De Giorgi's perimeter of a measurable set E ⊂ ℝⁿ is the total variation of its indicator. It is the supremum of ∫ div φ over E, for smooth compactly supported vector fields φ with \|φ\| ≤ 1.
 
 **Problem.** For n ≥ 2 and every u in W¹,¹(ℝⁿ), the Lⁿᐟ⁽ⁿ⁻¹⁾ norm of u is at most ‖∇u‖₁/(n ωₙ to the power 1/n). Here ωₙ is the volume of the unit ball, and this inequality is equivalent to the isoperimetric inequality.
 
-**How the definition helps.** The coarea formula splits ‖∇u‖₁ into the perimeters of the level sets, and the isoperimetric inequality bounds each perimeter from below (our own). Writing \|u\| as the integral over t &gt; 0 of the indicators of {\|u\| &gt; t}, Minkowski's inequality adds up these bounds (our own). Conversely, smoothed indicators of a set E have gradient norms tending to Per(E), which gives back the isoperimetric inequality (our own).
+**How the definition helps.** The coarea formula ∫\|∇u\| = ∫Per({u &gt; t}) dt splits ‖∇u‖₁ into the perimeters of the level sets (our own). The isoperimetric inequality bounds each perimeter from below (our own). Writing \|u\| as the integral over t &gt; 0 of the indicators of {\|u\| &gt; t}, Minkowski's inequality adds up these bounds (our own). Conversely, smoothed indicators of a set E have gradient norms tending to Per(E), which gives back the isoperimetric inequality (our own).
 
 **Wikipedia:** [Coarea formula](https://en.wikipedia.org/wiki/Coarea_formula). It says: “Combining the coarea formula with the isoperimetric inequality gives a proof of the Sobolev inequality for W¹,¹ with best constant”
 
@@ -1233,11 +1233,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 35J25, 49J05. arXiv math.FA, math.AP. Level 3: graduate.
 
-**Definition.** For open Ω, W¹,²(Ω) holds the u ∈ L² with weak derivatives gⱼ in L², so that ∫u∂ⱼφ = −∫gⱼφ for every test function φ. Here a test function is smooth with compact support, and W₀¹,²(Ω) is the closure of the test functions in W¹,². Both are Hilbert spaces, so their bounded sequences have weakly convergent subsequences.
+**Definition.** For open Ω, W¹,²(Ω) holds the u ∈ L² with weak derivatives gⱼ in L², so that ∫u∂ⱼφ = −∫gⱼφ for every test function φ. Here a test function is smooth with compact support, and W₀¹,²(Ω) is the closure of the test functions in W¹,².
 
 **Problem.** On a bounded domain Ω, fix boundary data represented by g ∈ W¹,²(Ω). The Dirichlet energy ∫\|∇u\|² attains its minimum in g + W₀¹,²(Ω), and the minimizer solves Laplace’s equation weakly.
 
-**How the definition helps.** A bounded minimizing sequence has a weak limit, and that limit stays in the closed set g + W₀¹,² (our own). Poincaré's inequality makes the sequence bounded, and weak lower semicontinuity of the energy makes the limit a minimizer. Varying the minimizer along each test function gives the weak Laplace equation.
+**How the definition helps.** W¹,²(Ω) is a Hilbert space, so a bounded minimizing sequence has a weakly convergent subsequence (our own). Its limit stays in g + W₀¹,²(Ω), which is closed and convex (our own). Poincaré's inequality makes the sequence bounded, and weak lower semicontinuity of the energy makes the limit a minimizer. Varying the minimizer along each test function gives the weak Laplace equation.
 
 **Wikipedia:** [Dirichlet's principle](https://en.wikipedia.org/wiki/Dirichlet%27s_principle), [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space), [Direct method in the calculus of variations](https://en.wikipedia.org/wiki/Direct_method_in_the_calculus_of_variations). It says: “Their importance comes from the fact that weak solutions of some important partial differential equations exist in appropriate Sobolev spaces, even when there are no strong solutions in spaces of continuous functions with the derivatives understood in the classical sense.”
 
@@ -1251,15 +1251,15 @@
 
 *True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate.
 
-**Definition.** The zero-boundary Sobolev space of an open Ω is the closure of the smooth functions with compact support in Ω, in the first-order norm. Each such function extends by zero to a smooth function on ℝⁿ with the same norm (our own).
+**Definition.** The zero-boundary Sobolev space W₀¹,ᵖ(Ω) of an open Ω ⊆ ℝⁿ is the closure of the smooth functions with compact support in Ω. The closure is taken in the W¹,ᵖ norm, the sum of the Lᵖ norms of a function and its first weak derivatives.
 
-**Problem.** Let 1 ≤ p &lt; ∞ and take a function in the zero-boundary space. Its extension by zero outside Ω lies in the Sobolev space of ℝⁿ and has the same norm.
+**Problem.** Let 1 ≤ p &lt; ∞ and take a function in the zero-boundary Sobolev space W₀¹,ᵖ(Ω). Its extension by zero outside Ω lies in W¹,ᵖ(ℝⁿ) and has the same norm.
 
-**How the definition helps.** The zero extensions of the approximating functions form a Cauchy sequence in the complete space W¹,ᵖ(ℝⁿ) (our own). Their limit is the zero extension, with the same norm (our own). The zero-trace definition first needs the theorem Wikipedia states: on a bounded Lipschitz domain, trace-zero functions are limits of smooth compactly supported ones.
+**How the definition helps.** Each smooth function with compact support in Ω extends by zero to a smooth function on ℝⁿ with the same norm (our own). So the zero extensions of an approximating sequence form a Cauchy sequence in the complete space W¹,ᵖ(ℝⁿ) (our own). Their limit is the zero extension of the given function, with the same norm (our own). The zero-trace definition would first need the theorem Wikipedia states: on a bounded Lipschitz domain, trace-zero functions are limits of smooth compactly supported functions.
 
 **Wikipedia:** [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space). It says: “In other words, for Ω bounded with Lipschitz boundary, trace-zero functions in W¹,ᵖ(Ω) can be approximated by smooth functions with compact support.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The completion definition of Sobolev spaces makes smooth density automatic
 
@@ -1267,7 +1267,7 @@
 
 *True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate.
 
-**Definition.** Fix an open Ω ⊆ ℝⁿ, an integer k ≥ 0 and 1 ≤ p &lt; ∞, with the norm summing the Lᵖ norms of all derivatives up to order k. H is the completion of the smooth functions on Ω of finite norm, so smooth functions are dense in H by construction. W holds the Lᵖ functions whose weak derivatives up to order k lie in Lᵖ.
+**Definition.** On an open Ω ⊆ ℝⁿ, the Sobolev norm sums the Lᵖ norms of all derivatives up to order k, for 1 ≤ p &lt; ∞. The space H is the completion of the smooth functions on Ω of finite norm. The space W holds the Lᵖ functions whose weak derivatives up to order k lie in Lᵖ.
 
 **Problem.** On every open subset of ℝⁿ and for 1 ≤ p &lt; ∞, smooth functions are dense in the space W.
 
@@ -1285,9 +1285,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 46E30. arXiv math.FA, math.AP. Level 3: graduate.
 
-**Definition.** Let φ(t) = exp(\|t\| to the power n/(n − 1)) − 1. Its Orlicz space holds the u with ∫φ(u/λ) ≤ 1 for some λ &gt; 0, normed by the least such λ. On a bounded domain it lies strictly between L∞ and every Lᵠ with q &lt; ∞.
+**Definition.** The Orlicz space of a convex function φ ≥ 0 with φ(0) = 0 holds the measurable u with ∫φ(\|u\|/λ) ≤ 1 for some λ &gt; 0. Its norm is the infimum of such λ. The exponential Orlicz space takes φ(t) = exp(\|t\| to the power n/(n − 1)) − 1.
 
-**Problem.** For a bounded Lipschitz domain Ω ⊂ ℝⁿ with n ≥ 2, the space W₀¹,ⁿ(Ω) embeds continuously into this Orlicz space. This is Trudinger's inequality: ∫exp((\|u\|/(C₁‖∇u‖ₙ)) to the power n/(n − 1)) ≤ C₂\|Ω\|.
+**Problem.** For a bounded Lipschitz domain Ω ⊂ ℝⁿ with n ≥ 2, the space W₀¹,ⁿ(Ω) embeds continuously into the exponential Orlicz space. This is Trudinger's inequality: ∫exp((\|u\|/(C₁‖∇u‖ₙ)) to the power n/(n − 1)) ≤ C₂\|Ω\|.
 
 **How the definition helps.** The embedding sums the bounds ‖u‖ in Lᵠ ≤ Cq¹⁻¹ᐟⁿ‖∇u‖ₙ over the exponential series (our own). Such bounds follow from writing u as a Riesz potential of ∇u (our own). Since a cut-off log log(1/\|x\|) lies in W₀¹,ⁿ, L∞ is too small a target (our own).
 
@@ -1329,7 +1329,7 @@
 
 **Wikipedia:** [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space). It says: “it maps continuously onto the Sobolev–Slobodeckij space”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The segment condition makes functions smooth up to the boundary dense
 
@@ -1355,15 +1355,15 @@
 
 *True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate.
 
-**Definition.** The weak derivative of u in direction j is the function gⱼ with ∫u∂ⱼφ = −∫gⱼφ for every smooth compactly supported φ. This identity survives Lᵖ limits of u and gⱼ. W¹,ᵖ(Ω) holds the Lᵖ functions with first weak derivatives in Lᵖ, normed by the sum of the Lᵖ norms of the function and these derivatives.
+**Definition.** The weak derivative of u in direction j is the function gⱼ with ∫u∂ⱼφ = −∫gⱼφ for every smooth compactly supported φ. W¹,ᵖ(Ω) holds the Lᵖ functions with first weak derivatives in Lᵖ, normed by the sum of the Lᵖ norms of the function and these derivatives.
 
 **Problem.** For any open Ω and 1 ≤ p ≤ ∞, W¹,ᵖ(Ω) is a Banach space, meaning a complete normed space.
 
-**How the definition helps.** In a Cauchy sequence for this norm, the functions and their first derivatives converge in Lᵖ to some u and gⱼ (our own). Hölder's inequality passes both sides of the defining identity to the limit, so gⱼ is the weak derivative of u. Continuously differentiable functions alone are not complete: for finite p on (−1, 1), √(x² + ε²) converges in this norm to \|x\|, which has no classical derivative at 0.
+**How the definition helps.** In a Cauchy sequence for this norm, the functions and their first derivatives converge in Lᵖ to some u and gⱼ (our own). Hölder's inequality passes both sides of the defining identity to the limit, so gⱼ is the weak derivative of u. Continuously differentiable functions alone are not complete. For finite p on (−1, 1), √(x² + ε²) converges in this norm to \|x\|, which has no classical derivative at 0.
 
 **Wikipedia:** [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space). It says: “The derivatives are understood in a suitable weak sense to make the space complete, i.e. a Banach space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weak derivatives make Rademacher's theorem a special case of Calderón's
 
@@ -1375,11 +1375,11 @@
 
 **Problem.** Every Lipschitz function on an open subset of ℝⁿ is differentiable almost everywhere.
 
-**How the definition helps.** Lipschitz functions lie locally in W¹,ᵖ for p &gt; n, and Calderón proved that such functions are differentiable almost everywhere. His proof applies Morrey's inequality to u minus its linear approximation at a Lebesgue point of ∇u (our own). So the work sits in Morrey's inequality and Lebesgue differentiation, not in the usual proof by directional derivatives (our own).
+**How the definition helps.** A Lipschitz function has weak first derivatives in L∞, since its difference quotients are bounded and have weak-star convergent subsequences. So it lies locally in W¹,ᵖ for some p &gt; n, and Calderón proved that such functions are differentiable almost everywhere. His proof applies Morrey's inequality to u minus its linear approximation at a Lebesgue point of ∇u (our own). So the work sits in Morrey's inequality and Lebesgue differentiation, not in the usual proof by directional derivatives (our own).
 
 **Wikipedia:** [Rademacher's theorem](https://en.wikipedia.org/wiki/Rademacher%27s_theorem). It says: “Calderón's theorem is a relatively direct corollary of the Lebesgue differentiation theorem and Sobolev embedding theorem. Rademacher's theorem is a special case, due to the fact that any Lipschitz function on Ω is an element of the space W¹,∞(Ω).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weak gradients ignore exceptional curves
 
@@ -1395,7 +1395,7 @@
 
 **Paper or page:** [Density of continuous functions in Sobolev spaces with applications to capacity](https://arxiv.org/abs/2303.00649v3). It says: “If g ∈ Lᵖ(X) is any p-weak upper gradient for f, then for any ε &gt; 0, there exists a lower semicontinuous”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Zero boundary values give Poincaré's inequality on domains bounded in one direction
 
@@ -1403,7 +1403,7 @@
 
 *Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26D10. arXiv math.FA, math.AP. Level 3: graduate.
 
-**Definition.** W₀¹,ᵖ(Ω) is the closure in W¹,ᵖ of the smooth functions with compact support in Ω. So an inequality between ‖u‖ₚ and ‖∇u‖ₚ needs checking only for such functions, which vanish at both ends of each line across a bounded direction.
+**Definition.** W₀¹,ᵖ(Ω) is the closure in W¹,ᵖ(Ω) of the smooth functions with compact support in Ω, here called test functions. W¹,ᵖ(Ω) holds the Lᵖ functions with weak gradient in Lᵖ, with the sum of the two Lᵖ norms as norm.
 
 **Problem.** If Ω lies in a slab 0 &lt; x₁ &lt; L and 1 ≤ p &lt; ∞, then ‖u‖ₚ ≤ L‖∂₁u‖ₚ on W₀¹,ᵖ(Ω). On all of ℝⁿ no such inequality holds.
 
@@ -1411,7 +1411,7 @@
 
 **Wikipedia:** [Poincaré inequality](https://en.wikipedia.org/wiki/Poincar%C3%A9_inequality). It says: “Let p, so that 1 ≤ p &lt; ∞ and Ω a subset bounded at least in one direction.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Zero boundary values make gradient norms complete
 
@@ -1419,15 +1419,15 @@
 
 *Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA. Level 3: graduate.
 
-**Definition.** H₀¹(Ω) is the closure of the smooth compactly supported functions on Ω, in the norm adding the L² norms of a function and its weak gradient. On a bounded Ω these functions have zero boundary values, so the Poincaré inequality ‖F‖₂ ≤ C‖∇F‖₂ holds on H₀¹.
+**Definition.** H₀¹(Ω) is the closure of the smooth functions with compact support in Ω. The closure is taken in the Sobolev norm, which adds the L² norms of a function and its weak gradient.
 
 **Problem.** On a bounded open subset of Euclidean space, the square-integral norm of the weak gradient is a complete norm on H₀¹.
 
-**How the definition helps.** The Poincaré inequality makes the gradient norm equivalent to the full Sobolev norm on H₀¹, which is complete (our own). Zero boundary values are needed: the constant one on a bounded interval lies in the full Sobolev space and has zero gradient (our own).
+**How the definition helps.** On a bounded Ω the Poincaré inequality ‖F‖₂ ≤ C‖∇F‖₂ holds on H₀¹(Ω). So the gradient norm is equivalent to the full Sobolev norm on H₀¹, and that norm is complete (our own). Zero boundary values are needed: the constant one on a bounded interval lies in the full Sobolev space and has zero gradient (our own).
 
 **Paper or page:** [The S-resolvent estimates for the Dirac operator on hyperbolic and spherical spaces](https://arxiv.org/abs/2504.12725v1). It says: “∥F∥₍L²₎ ≤ Cₚ(Ω)∥F∥ᴅ, F ∈ H₀¹(Ω).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Zero boundary values make Rellich compactness hold on every bounded open set
 
@@ -1435,15 +1435,15 @@
 
 *Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 35J25. arXiv math.FA, math.AP. Level 3: graduate.
 
-**Definition.** H₀¹(Ω) is the closure in H¹(Ω) of the smooth functions with compact support in Ω. Extension by zero maps it isometrically into H¹ of a large ball, whatever the shape of the boundary of Ω.
+**Definition.** H¹(Ω) holds the L² functions on Ω with weak gradient in L². H₀¹(Ω) is the closure in H¹(Ω) of the smooth functions with compact support in Ω.
 
 **Problem.** For every bounded open Ω ⊂ ℝⁿ, the inclusion of H₀¹(Ω) into L²(Ω) is compact. For the full space H¹(Ω), the same statement fails on some bounded open sets.
 
-**How the definition helps.** Extension by zero puts H₀¹(Ω) inside H¹ of a ball, where Rellich's theorem holds (our own). For H¹, let Ω be infinitely many disjoint balls Bₖ in one ball, and let fₖ be 1/√\|Bₖ\| on Bₖ and 0 elsewhere (our own). These have zero gradient, unit L² norm and are orthogonal, so no subsequence converges in L² (our own).
+**How the definition helps.** Extension by zero maps H₀¹(Ω) isometrically into H¹ of a large ball, whatever the boundary of Ω, and Rellich's theorem holds on the ball (our own). For H¹, let Ω be infinitely many disjoint balls Bₖ in one ball, and let fₖ be 1/√\|Bₖ\| on Bₖ and 0 elsewhere (our own). These have zero gradient, unit L² norm and are orthogonal, so no subsequence converges in L² (our own).
 
 **Wikipedia:** [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space). It says: “When Ω is bounded, the injection from H¹₀(Ω) to L²(Ω), is compact.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Zero traces allow zero extension
 
@@ -1451,15 +1451,15 @@
 
 *Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 35J25. arXiv math.AP. Level 3: graduate.
 
-**Definition.** H¹(Ω) holds the L² functions whose first weak derivatives, defined by integration by parts against smooth compactly supported test functions, are also in L². The zero boundary space H₀¹(Ω) is the closure in H¹ of the smooth functions with compact support inside Ω. Each of these extends by zero to a smooth function with the same norm.
+**Definition.** H¹(Ω) holds the L² functions whose first weak derivatives, defined by integration by parts against smooth compactly supported test functions, are also in L². The zero boundary space H₀¹(Ω) is the closure in H¹ of the smooth functions with compact support inside Ω.
 
 **Problem.** Suppose the bounded domain has a boundary locally given by graphs of Lipschitz functions. Every H¹ function with zero trace, its boundary value in the Sobolev sense, extends by zero to an H¹ function on the whole space.
 
-**How the definition helps.** Zero extensions of an approximating sequence form a Cauchy sequence in H¹(ℝⁿ), and its limit is the zero extension (our own). On a Lipschitz domain the trace theorem identifies H₀¹(Ω) with the functions of zero trace. Zero trace is needed: extending the constant one from an interval puts point masses at the endpoints into its derivative (our own).
+**How the definition helps.** Each smooth function with compact support in Ω extends by zero to a smooth function on ℝⁿ with the same norm (our own). So zero extensions of an approximating sequence form a Cauchy sequence in H¹(ℝⁿ), and its limit is the zero extension (our own). On a Lipschitz domain the trace theorem identifies H₀¹(Ω) with the functions of zero trace. Zero trace is needed: extending the constant one from an interval puts point masses at the endpoints into its derivative (our own).
 
 **Wikipedia:** [Trace operator](https://en.wikipedia.org/wiki/Trace_operator). It says: “is the subspace of functions in W¹˒ᵖ(Ω) with trace zero.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Rapid decay of all derivatives makes Schwartz space Fourier invariant
 
@@ -1467,15 +1467,15 @@
 
 *True by definition.* MSC 46F05 (Topological linear spaces of test functions, distributions and ultradistributions), 42B10. arXiv math.CA, math.FA. Level 3: graduate.
 
-**Definition.** The Schwartz space holds the smooth functions on ℝⁿ for which every polynomial times every derivative, including the function itself, is bounded. The condition treats derivatives and multiplication by coordinates alike, and the Fourier transform exchanges these two operations up to constants.
+**Definition.** The Schwartz space holds the smooth functions on ℝⁿ for which every polynomial times every derivative, including the function itself, is bounded.
 
 **Problem.** The Fourier transform maps the Schwartz space into itself.
 
-**How the definition helps.** Each polynomial times a derivative of f̂ is a finite sum of transforms of derivatives of polynomial multiples of f (our own). These inputs are again Schwartz functions, hence integrable, so their transforms are bounded.
+**How the definition helps.** The Fourier transform exchanges differentiation and multiplication by a coordinate, up to constants, and the Schwartz condition treats the two alike. So each polynomial times a derivative of f̂ is a finite sum of transforms of derivatives of polynomial multiples of f (our own). These inputs are again Schwartz functions, hence integrable, so their transforms are bounded.
 
 **Wikipedia:** [Schwartz space](https://en.wikipedia.org/wiki/Schwartz_space). It says: “This space has the important property that the Fourier transform is an automorphism on this space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weak convergence of distributions makes differentiation pass to limits by definition
 
@@ -1491,7 +1491,7 @@
 
 **Paper or page:** [Distributional Derivative on Distributions is Continuous Operator](https://proofwiki.org/wiki/Distributional_Derivative_on_Distributions_is_Continuous_Operator). It says: “The distributional derivative on Schwartz distributions is a continuous operator.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining convolution by tensor product and addition makes distribution convolution commutative
 
@@ -1499,15 +1499,15 @@
 
 *True by definition. Confidence: medium.* MSC 46F10 (Operations with distributions and generalized functions). arXiv math.FA. Level 3: graduate.
 
-**Definition.** Let u and v be distributions on ℝⁿ, at least one with compact support. Then (u ∗ v)(φ) is u ⊗ v applied to φ(x + y), which depends only on x + y, cut off by a smooth compactly supported χ. The cutoff χ equals one near the pairs in supp u × supp v whose sum lies in supp φ.
+**Definition.** Let u and v be distributions on ℝⁿ, at least one with compact support. Their tensor product u ⊗ v is the distribution on ℝⁿ × ℝⁿ that sends f(x)g(y) to u(f)v(g). Their convolution u ∗ v sends each test function φ to (u ⊗ v)(χ(x, y)φ(x + y)), with a suitable smooth cutoff χ.
 
 **Problem.** Let u and v be distributions on ℝⁿ, and let at least one of them have compact support. Then u ∗ v = v ∗ u.
 
-**How the definition helps.** Swapping x and y fixes φ(x + y) and turns u ⊗ v into v ⊗ u, by the Fubini theorem for distributions (our own). The cutoff does not change the value, because it equals one near the relevant support.
+**How the definition helps.** Swapping x and y fixes φ(x + y) and turns u ⊗ v into v ⊗ u, by the Fubini theorem for distributions (our own). The cutoff χ has compact support and equals one near the pairs in supp u × supp v whose sum lies in supp φ. So it does not change the value.
 
 **nLab:** [convolution product of distributions](https://ncatlab.org/nlab/show/convolution+product+of+distributions). It says: “is the unique distribution such that for f ∈ C<sup>∞</sup>(ℝⁿ) a smooth function, it satisfies (u₁ ⋆ u₂) ⋆ f = u₁ ⋆ (u₂ ⋆ f)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining distributional derivatives by duality makes mixed partial derivatives always commute
 
@@ -1523,7 +1523,7 @@
 
 **Paper or page:** [Distributional Partial Derivatives Commute](https://proofwiki.org/wiki/Distributional_Partial_Derivatives_Commute). It says: “Then in the distributional sense: ∂²T/∂xᵢ∂xⱼ = ∂²T/∂xⱼ∂xᵢ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Distributions can be differentiated by definition
 
@@ -1539,7 +1539,7 @@
 
 **Wikipedia:** [Distribution (mathematical analysis)](https://en.wikipedia.org/wiki/Distribution_%28mathematical_analysis%29). It says: “It turns out that this is the proper definition; it extends the ordinary definition of derivative, every distribution becomes infinitely differentiable and the usual properties of derivatives hold.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The principal value makes 1/x a distribution that solves x·F = 1
 
@@ -1547,15 +1547,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 46F10 (Operations with distributions and generalized functions), 26A42. arXiv math.FA, math.CA. Level 3: graduate.
 
-**Definition.** PV(1/x) sends a test function φ, smooth with compact support, to the limit as ε → 0 of the integral of φ(x)/x over \|x\| &gt; ε. Because the removed gap (−ε, ε) is symmetric, φ(0)/x integrates to zero near the origin, leaving only the bounded quotient (φ(x) − φ(0))/x there.
+**Definition.** The principal value PV(1/x) sends a test function φ to the limit of ∫ φ(x)/x over \|x\| &gt; ε as ε → 0. A test function is a smooth function on ℝ with compact support.
 
 **Problem.** The principal value PV(1/x) is a distribution with x·PV(1/x) = 1. The distributions F on ℝ with x·F = 1 are exactly PV(1/x) + cδ for constants c, where δ is the Dirac delta.
 
-**How the definition helps.** The bound \|φ(x) − φ(0)\| ≤ \|x\| sup\|φ′\| makes the limit exist and depend continuously on φ, and multiplying by x gives φ ↦ ∫φ, the distribution 1 (our own). Two solutions differ by an F with xF = 0, so F kills each test function vanishing at 0, as it is x times a test function. Hence F = cδ.
+**How the definition helps.** The removed gap (−ε, ε) is symmetric, so φ(0)/x integrates to zero over ε &lt; \|x\| &lt; 1, leaving the bounded quotient (φ(x) − φ(0))/x. The bound \|φ(x) − φ(0)\| ≤ \|x\| sup\|φ′\| makes the limit exist and depend continuously on φ, and x·PV(1/x) sends φ to ∫φ (our own). If xF = 0, then F kills each test function vanishing at 0, because such a function is x times a test function. So F = cδ, and two solutions of x·F = 1 differ by such an F.
 
 **nLab:** [Cauchy principal value](https://ncatlab.org/nlab/show/Cauchy+principal+value). It says: “When the Cauchy principal value exists but the full integral does not (hence when the full integral "diverges") one may think of the Cauchy principal value as "exracting a finite value from a diverging quantity".”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The test-function definition makes distribution convolution associative
 
@@ -1571,7 +1571,7 @@
 
 **nLab:** [convolution product of distributions](https://ncatlab.org/nlab/show/convolution+product+of+distributions). It says: “is the unique distribution such that for f ∈ C∞(ℝⁿ) a smooth function, it satisfies (u₁ ⋆ u₂) ⋆ f = u₁ ⋆ (u₂ ⋆ f)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Duality defines the Fourier transform of tempered distributions
 
@@ -1605,7 +1605,7 @@
 
 **Wikipedia:** [Homogeneous distribution](https://en.wikipedia.org/wiki/Homogeneous_distribution). It says: “The additional factor of t⁻ⁿ is needed to reproduce the usual notion of homogeneity for locally integrable functions, and comes about from the Jacobian change of variables.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fourier duality sends the constant one to the Dirac delta
 
@@ -1613,17 +1613,17 @@
 
 *True by definition.* MSC 46F12 (Integral transforms in distribution spaces), 42B10. arXiv math.FA, math.CA. Level 3: graduate.
 
-**Definition.** A tempered distribution T is a continuous linear functional on the Schwartz space of smooth, rapidly decreasing functions. Its Fourier transform is T̂(φ) = T(φ̂), with kernel exp(−2πix·ξ) on test functions, so 1̂(φ) = ∫φ̂ even though the Fourier integral of 1 diverges.
+**Definition.** A tempered distribution T is a continuous linear functional on the Schwartz space of smooth, rapidly decreasing functions. Its Fourier transform is T̂(φ) = T(φ̂), where φ̂(ξ) = ∫φ(x) exp(−2πix·ξ) dx.
 
 **Problem.** The Fourier transform of the constant function 1 is the Dirac delta δ, which acts by δ(φ) = φ(0).
 
-**How the definition helps.** Fourier inversion at zero says ∫φ̂ = φ(0), so the transform of 1 is δ (our own). The work is in proving inversion for Schwartz functions and that their transforms are again Schwartz functions. ProofWiki states the one-dimensional identity, and the same proof works in every dimension.
+**How the definition helps.** The constant 1 acts on test functions by integration, so its transform sends φ to ∫φ̂. Fourier inversion at zero says ∫φ̂ = φ(0), so the transform of 1 is δ (our own). The work is in proving inversion for Schwartz functions and that their transforms are again Schwartz functions.
 
 **nLab:** [Fourier transform](https://ncatlab.org/nlab/show/Fourier+transform). It says: “û(f) ≔ u(f̂)”
 
 **Paper or page:** [Fourier Transform of 1](https://proofwiki.org/wiki/Fourier_Transform_of_1). It says: “Let: f(x) = 1 Then: f̂(s) = δ(s) where f̂(s) is the Fourier transform of f(x).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fourier duality turns distribution derivatives into frequency multiplication
 
@@ -1639,7 +1639,7 @@
 
 **Wikipedia:** [Fourier transform](https://en.wikipedia.org/wiki/Fourier_transform). It says: “Distributions can be differentiated and the above-mentioned compatibility of the Fourier transform with differentiation and convolution remains true for tempered distributions.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Differentiability as linear approximation excludes discontinuous functions with all directional derivatives
 
@@ -1647,7 +1647,7 @@
 
 *Rules out counterexamples.* MSC 46G05 (Derivatives of functions in infinite-dimensional spaces), 26B05. arXiv math.FA, math.CA. Level 3: graduate.
 
-**Definition.** f is Fréchet differentiable at x if a bounded linear map A between normed spaces gives f(x + h) = f(x) + Ah + r(h) with ‖r(h)‖/‖h‖ → 0 as h → 0. So the linear approximation must hold uniformly in all directions at once, not just along each line.
+**Definition.** A map f between normed spaces is Fréchet differentiable at x if some bounded linear map A satisfies f(x + h) = f(x) + Ah + r(h). Here the remainder must satisfy ‖r(h)‖/‖h‖ → 0 as h → 0, uniformly over all directions of h.
 
 **Problem.** A map that is Fréchet differentiable at x is continuous at x. A composition of Fréchet differentiable maps is Fréchet differentiable, and its derivative is the composition of the derivatives.
 
@@ -1673,7 +1673,7 @@
 
 **Wikipedia:** [Bochner integral](https://en.wikipedia.org/wiki/Bochner_integral). It says: “a Bochner-measurable function f : X → B is Bochner integrable if and only if ∫₍X₎ ∥f∥ʙ dμ &lt; ∞.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The weak Pettis definition lets bounded operators commute with the integral
 
@@ -1689,7 +1689,7 @@
 
 **Wikipedia:** [Pettis integral](https://en.wikipedia.org/wiki/Pettis_integral). It says: “⟨φ, e<sub>A</sub>⟩ = ∫<sub>A</sub> ⟨φ, f(x)⟩ dμ(x) for all φ ∈ V′.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Complex scalars make ℂ the only Banach division algebra
 
@@ -1705,7 +1705,7 @@
 
 **Wikipedia:** [Gelfand–Mazur theorem](https://en.wikipedia.org/wiki/Gelfand%E2%80%93Mazur_theorem), [Gelfand representation](https://en.wikipedia.org/wiki/Gelfand_representation). It says: “the only complex Banach algebra that is a division algebra is the complex numbers ℂ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the spectrum by characters makes polynomial spectral mapping immediate
 
@@ -1721,7 +1721,7 @@
 
 **Paper or page:** [Spectrum of Element of Unital Commutative Banach Algebra](https://proofwiki.org/wiki/Spectrum_of_Element_of_Unital_Commutative_Banach_Algebra). It says: “σₐ(x) = {φ(x) : φ ∈ Φₐ}”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Adding a unit makes non-unital C\*-algebras behave like compactified spaces
 
@@ -1729,15 +1729,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 46L05 (General theory of C<sup>\*-algebras</sup>), 46L80. arXiv math.OA, math.KT. Level 3: graduate.
 
-**Definition.** Adjoin a unit to a C\*-algebra A, the analogue of adding a point at infinity, by forming A⁺ = A ⊕ ℂ. Its product is (a, z)(b, w) = (ab + wa + zb, zw). Define K₀(A) as the kernel of the map K₀(A⁺) → ℤ induced by the scalar projection (a, z) ↦ z.
+**Definition.** The unitization A⁺ of a C\*-algebra A is A ⊕ ℂ with product (a, z)(b, w) = (ab + wa + zb, zw). For unital B, K₀(B) is the group of formal differences of finitely generated projective B-modules. Define K₀(A) as the kernel of the map K₀(A⁺) → ℤ induced by the scalar projection (a, z) ↦ z.
 
-**Problem.** For locally compact Hausdorff X, K₀(C₀(X)) is the degree-zero complex K-theory of X with compact support.
+**Problem.** For a locally compact Hausdorff space X, let C₀(X) be the continuous complex functions vanishing at infinity. Then K₀(C₀(X)) is the degree-zero complex K-theory of X with compact support.
 
-**How the definition helps.** For A = C₀(X), the unitization is C(X⁺) and the scalar projection is evaluation at the added point (our own). Vector bundles over the compact X⁺ match projective modules over C(X⁺), so the kernel is the reduced K-theory of X⁺. That is the compactly supported K-theory of X by definition.
+**How the definition helps.** For A = C₀(X), the unitization is C(X⁺), with X⁺ the one-point compactification, and the scalar projection is evaluation at the added point (our own). By Swan's theorem, vector bundles over the compact X⁺ match finitely generated projective modules over C(X⁺), so the kernel is the reduced K-theory of X⁺ (our own). That is the compactly supported K-theory of X by definition.
 
 **nLab:** [unitization of a C-star-algebra](https://ncatlab.org/nlab/show/unitization+of+a+C-star-algebra). It says: “The generalization of the process of one-point compactification of possibly non-compact topological spaces from topology to non-commutative topology is the process of adding units to possibly non-unital C\*-algebras”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Characters must be nonzero, so the Gelfand spectrum is locally compact
 
@@ -1753,7 +1753,7 @@
 
 **Wikipedia:** [Gelfand representation](https://en.wikipedia.org/wiki/Gelfand_representation). It says: “In the unital case, i.e. where the C\*-algebra has a multiplicative unit element 1, all characters f must be unital, i.e. f(1) is the complex number one. This excludes the zero homomorphism.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining positive elements as b\*b makes adjoint-preserving homomorphisms preserve positivity
 
@@ -1769,7 +1769,7 @@
 
 **Wikipedia:** [C\*-algebra](https://en.wikipedia.org/wiki/C%2A-algebra). It says: “Elements of this cone are called non-negative (or sometimes positive”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### If the star is isometric, the B\* and C\* identities agree
 
@@ -1777,11 +1777,11 @@
 
 *True by definition. Confidence: medium.* MSC 46L05 (General theory of C<sup>\*-algebras</sup>). arXiv math.OA. Level 3: graduate.
 
-**Definition.** The involution of a Banach \*-algebra is isometric when ‖A\*‖ = ‖A‖ for every A. The two identities ask ‖A\*A‖ = ‖A\*‖‖A‖ and ‖A\*A‖ = ‖A‖² for every A, and with an isometric involution their right sides agree.
+**Definition.** The involution of a Banach \*-algebra is isometric when ‖A\*‖ = ‖A‖ for every A. The C\*-identity asks ‖A\*A‖ = ‖A\*‖‖A‖ for every A, and the B\*-identity asks ‖A\*A‖ = ‖A‖².
 
 **Problem.** In a Banach \*-algebra whose involution is an isometry, the C\*-identity holds exactly when the B\*-identity holds.
 
-**How the definition helps.** With ‖A\*‖ = ‖A‖ the right sides are equal, so the identities say the same thing. Without the clause, isometry follows easily from ‖A\*A‖ = ‖A‖², since then ‖A‖² ≤ ‖A\*‖‖A‖, but from the other identity only with difficulty (our own). So the clause, which the nLab calls key, moves the hard part out of the equivalence.
+**How the definition helps.** With ‖A\*‖ = ‖A‖ the right sides are equal, so the identities say the same thing. Without the isometry clause, isometry follows easily from the B\*-identity, since then ‖A‖² ≤ ‖A\*‖‖A‖, but from the C\*-identity only with difficulty (our own). So the clause, which the nLab calls key, moves the hard part out of the equivalence.
 
 **nLab:** [C-star-algebra](https://ncatlab.org/nlab/show/C-star-algebra). It says: “Often one sees the definition without the clause (which should be in the definition of Banach \*-algebra) that the involution is an isometry (so that ‖A\*‖ = ‖A‖, which is key for the equivalence of the B\* and C\* identities).”
 
@@ -1795,11 +1795,11 @@
 
 *Rules out counterexamples.* MSC 46L05 (General theory of C<sup>\*-algebras</sup>), 46J25. arXiv math.OA, math.FA. Level 3: graduate.
 
-**Definition.** A C\*-algebra is a Banach algebra with an involution such that ‖x\*x‖ = ‖x‖². In a commutative one this forces each norm to equal the spectral radius, the largest \|f(a)\| over characters f, the nonzero homomorphisms to ℂ. The Gelfand transform sends a to the function f ↦ f(a) on the character space.
+**Definition.** A C\*-algebra is a complex Banach algebra with an involution such that ‖x\*x‖ = ‖x‖². A character of a commutative one is a nonzero homomorphism to ℂ. The Gelfand transform sends a to the function f ↦ f(a) on the character space.
 
 **Problem.** Let X be the character space of a commutative C\*-algebra A, with its topology of pointwise convergence. The Gelfand transform identifies A isometrically as a C\*-algebra with C₀(X), the continuous functions vanishing at infinity.
 
-**How the definition helps.** Since the norm equals the supremum of the Gelfand transform, the transform is isometric and has closed image (our own). This rules out nonzero nilpotents, which every character kills; the quote notes that injectivity needs semisimplicity. The image is a closed subalgebra, closed under conjugation, that separates points and vanishes at no point, so Stone–Weierstrass gives all of C₀(X).
+**How the definition helps.** The C\*-identity forces ‖a‖ to equal the spectral radius of a, which is the largest \|f(a)\| over characters f (our own). So the Gelfand transform is isometric and has closed image (our own). This rules out nonzero nilpotents, which every character kills and which would make the transform fail to be injective. The image is a closed subalgebra, closed under conjugation, that separates points and vanishes at no point, so Stone–Weierstrass gives all of C₀(X).
 
 **Wikipedia:** [Gelfand representation](https://en.wikipedia.org/wiki/Gelfand_representation). It says: “Thus the Gelfand representation is injective if and only if A is (Jacobson) semisimple.”
 
@@ -1839,7 +1839,7 @@
 
 **Wikipedia:** [Multiplier algebra](https://en.wikipedia.org/wiki/Multiplier_algebra). It says: “It also follows from the definition that for any D containing A as an essential ideal, the multiplier algebra M(A) contains D as a C\*-subalgebra.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The tensor norm definition of nuclearity makes spatial tensor products nuclear
 
@@ -1865,11 +1865,11 @@
 
 *Rules out counterexamples.* MSC 46L07 (Operator spaces and completely bounded maps), 46L05, 47A20. arXiv math.OA, math.FA. Level 3: graduate.
 
-**Definition.** A linear map Φ between C\*-algebras is positive when it sends positive elements to positive elements. It is completely positive when Φ applied entrywise to n × n matrices is positive for every n. For Φ from A to the operators on H, this makes ⟨a ⊗ ξ, b ⊗ η⟩ = ⟨Φ(b\*a)ξ, η⟩ positive semidefinite on A ⊗ H (our own).
+**Definition.** A linear map Φ between C\*-algebras is positive when it sends positive elements to positive elements. It is completely positive when Φ applied entrywise to n × n matrices is positive for every n.
 
-**Problem.** If Φ is a completely positive map from a unital C\*-algebra A to the operators on H, then Φ(a) = V\*π(a)V for all a in A. Here π is a \*-representation of A on another Hilbert space and V is a bounded operator into it.
+**Problem.** Let Φ be a completely positive map from a unital C\*-algebra A to the bounded operators on a Hilbert space H. Then Φ(a) = V\*π(a)V for all a, for some \*-representation π of A on a Hilbert space K and some bounded operator V: H → K.
 
-**How the definition helps.** Quotienting A ⊗ H by the null space of the positive form and completing gives the dilation space, where A acts by left multiplication (our own). The operator V sends ξ to 1 ⊗ ξ. Positivity alone is not enough: transposition on M₂(ℂ) is positive but fails the size-two test, which every compression V\*π(·)V passes (our own).
+**How the definition helps.** Complete positivity makes the form ⟨a ⊗ ξ, b ⊗ η⟩ = ⟨Φ(b\*a)ξ, η⟩ positive semidefinite on A ⊗ H (our own). Quotienting A ⊗ H by the null space of this form and completing gives the dilation space, where A acts by left multiplication (our own). The operator V sends ξ to 1 ⊗ ξ. Positivity alone is not enough: transposition on M₂(ℂ) is positive but fails the size-two test, which every compression V\*π(·)V passes (our own).
 
 **Wikipedia:** [Stinespring dilation theorem](https://en.wikipedia.org/wiki/Stinespring_dilation_theorem), [Completely positive map](https://en.wikipedia.org/wiki/Completely_positive_map). It says: “This is one way to see that completely positive maps, rather than merely positive ones, are the true generalizations of positive functionals.”
 
@@ -1884,11 +1884,11 @@
 
 *Rules out counterexamples.* MSC 46L08 (C<sup>\*-modules</sup>), 19K35. arXiv math.OA. Level 3: graduate.
 
-**Definition.** A Hilbert B-module E is countably generated when some countable subset spans a dense submodule. The standard module ℓ²(B) consists of the sequences (bᵢ) in B for which the sum of the bᵢ\*bᵢ converges in B.
+**Definition.** A Hilbert B-module over a C\*-algebra B is a right B-module with a B-valued inner product, complete in the induced norm. It is countably generated when some countable subset generates a dense submodule. The standard module ℓ²(B) consists of the sequences (bᵢ) in B for which the sum of the bᵢ\*bᵢ converges in B.
 
-**Problem.** For every countably generated Hilbert B-module E, E ⊕ ℓ²(B) ≅ ℓ²(B) as Hilbert modules. So E is the range of a projection on ℓ²(B), and every Kasparov module on a countably generated module can be moved onto ℓ²(B).
+**Problem.** For every countably generated Hilbert B-module E, E ⊕ ℓ²(B) ≅ ℓ²(B) as Hilbert modules. So E is the range of a projection on ℓ²(B).
 
-**How the definition helps.** Countable generation removes modules too large for ℓ²(B): for B = ℂ, a nonseparable Hilbert space H fails, as H ⊕ ℓ² is nonseparable (our own). Wikipedia presents the theorem as the module version of the uniqueness of separable infinite-dimensional Hilbert space. The work is Kasparov's proof, and in return KK(A,B) can be defined with one fixed module (our own).
+**How the definition helps.** Countable generation removes modules too large for ℓ²(B): for B = ℂ, a nonseparable Hilbert space H fails, as H ⊕ ℓ² is nonseparable (our own). Wikipedia presents the theorem as the module version of the uniqueness of separable infinite-dimensional Hilbert space. The real work is Kasparov's proof of this stabilization theorem (our own).
 
 **Wikipedia:** [Hilbert C\*-module](https://en.wikipedia.org/wiki/Hilbert_C%2A-module). It says: “if E is a countably generated Hilbert A-module, there is an isometric isomorphism E ⊕ ℓ₂(A) ≅ ℓ₂(A).”
 
@@ -1902,9 +1902,9 @@
 
 *True by definition.* MSC 46L08 (C<sup>\*-modules</sup>), 46L85. arXiv math.OA. Level 3: graduate.
 
-**Definition.** A Hilbert B-module E is full if the linear span of all inner products ⟨x,y⟩ is dense in B. Two C\*-algebras A and B are strongly Morita equivalent if A ≅ 𝒦(E) for some full Hilbert B-module E.
+**Definition.** A Hilbert B-module E, a right B-module with a complete B-valued inner product, is full if the values ⟨x,y⟩ span a dense subset of B. Its compact operators 𝒦(E) are the closed span of the maps z ↦ x⟨y,z⟩. Two C\*-algebras A and B are strongly Morita equivalent if A ≅ 𝒦(E) for some full Hilbert B-module E.
 
-**Problem.** Every C\*-algebra B is Morita equivalent to the matrix algebra Mₙ(B), to its stabilization B ⊗ 𝒦, and to every full corner pBp. Here a projection p is full when BpB spans a dense subset of B.
+**Problem.** Every C\*-algebra B is strongly Morita equivalent to the matrix algebra Mₙ(B), to its stabilization B ⊗ 𝒦, and to every full corner pBp. Here 𝒦 is the compact operators on ℓ², and a projection p is full when BpB spans a dense subset of B.
 
 **How the definition helps.** Each algebra in the list is the compact operators on an evident full B-module: Mₙ(B) = 𝒦(Bⁿ), B ⊗ 𝒦 = 𝒦(ℓ²(B)) and pBp = 𝒦(pB) (our own). The usual definition asks for an imprimitivity bimodule, a bimodule with compatible full inner products on both sides. The work moves into the quoted theorem that the two definitions agree.
 
@@ -1922,9 +1922,9 @@
 
 **Definition.** A W\*-algebra is a C\*-algebra A for which some Banach space E admits an isometric linear isomorphism A ≅ E\*. Such an E is a predual of A.
 
-**Problem.** The predual of a W\*-algebra is unique up to canonical isomorphism, so its weak-\* topology depends only on the algebra. Every W\*-algebra acts faithfully on some Hilbert space as a von Neumann algebra (Sakai's theorem).
+**Problem.** The predual of a W\*-algebra is unique up to canonical isomorphism, so its weak-\* topology depends only on the algebra. Every W\*-algebra acts faithfully on some Hilbert space as a von Neumann algebra, a weakly closed unital \*-algebra of operators (Sakai's theorem).
 
-**How the definition helps.** With the predual definition, Sakai's theorem characterizes von Neumann algebras without choosing a representation. The predual is unique, being the span of the positive normal functionals, which the algebra determines and which fix the weak-\* topology (our own).
+**How the definition helps.** The predual is unique because it is the closed span of the normal positive functionals (our own). A positive functional is normal if it preserves suprema of bounded increasing nets, a condition that uses only the order of the algebra (our own). Sakai's theorem does the real work for the second claim, and the predual definition lets it be stated without choosing a Hilbert space.
 
 **Wikipedia:** [Von Neumann algebra](https://en.wikipedia.org/wiki/Von_Neumann_algebra). It says: “Sakai (1971) showed that von Neumann algebras can also be defined abstractly as C\*-algebras that have a predual”
 
@@ -1992,9 +1992,9 @@
 
 *True by definition.* MSC 46L55 (Noncommutative dynamical systems), 22D30, 46L08. arXiv math.OA, math.RT. Level 3: graduate.
 
-**Definition.** For a unitary representation U of G, a system of imprimitivity on G/H includes a nondegenerate \*-representation M of C₀(G/H) on the same space. For every g and f, U(g)M(f)U(g)\* = M(g·f), where (g·f)(xH) = f(g⁻¹xH).
+**Definition.** A system of imprimitivity based on G/H, for a unitary representation U of G, is a nondegenerate \*-representation M of C₀(G/H) on the same Hilbert space. It must satisfy U(g)M(f)U(g)\* = M(g·f) for every g and f, where (g·f)(xH) = f(g⁻¹xH).
 
-**Problem.** Let H be a closed subgroup of a second countable locally compact group G. A unitary representation of G is induced from H if and only if it has a system of imprimitivity based on G/H.
+**Problem.** Let H be a closed subgroup of a second countable locally compact group G. A unitary representation of G is induced from a unitary representation of H if and only if it has a system of imprimitivity based on G/H.
 
 **How the definition helps.** A system of imprimitivity is, by definition, a covariant representation, that is, a representation of C₀(G/H) ⋊ G. The quoted Morita equivalence with C\*(H) matches these with representations of H, and the matching is induction (our own). Mackey's own proof uses projection-valued measures and Borel cross sections, while here the work moves into building the bimodule (our own).
 
@@ -2072,7 +2072,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 16T05. arXiv math.QA, math.OA. Level 3: graduate.
 
-**Definition.** For a compact matrix quantum group (C,u), the coefficient algebra C₀ is the unital \*-subalgebra of polynomials in the matrix entries uᵢⱼ and their adjoints. On these entries the coproduct is the finite sum Δ(uᵢⱼ) = ∑ₖ uᵢₖ ⊗ uₖⱼ (our own).
+**Definition.** A compact matrix quantum group is a unital C\*-algebra C generated by the entries uᵢⱼ of a matrix u, with a coproduct Δ. The coproduct is a \*-homomorphism C → C ⊗ C with Δ(uᵢⱼ) = ∑ₖ uᵢₖ ⊗ uₖⱼ, and an invertibility condition on u that we omit (our own). The coefficient algebra C₀ is the \*-subalgebra of polynomials in the uᵢⱼ and their adjoints.
 
 **Problem.** The coefficient algebra C₀ is a dense Hopf \*-algebra inside C, with counit ε(uᵢⱼ) = δᵢⱼ and antipode κ. The full algebra C is not a Hopf algebra in general.
 
@@ -2092,7 +2092,7 @@
 
 *True by definition.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 58B32. arXiv math.OA, math.QA. Level 3: graduate.
 
-**Definition.** A Haar state on a compact quantum group with coproduct Δ is a state h that absorbs every state φ from both sides under convolution: h⋆φ = h = φ⋆h, where φ⋆ψ = (φ⊗ψ)∘Δ.
+**Definition.** The convolution of two states φ, ψ on a compact quantum group with coproduct Δ is φ⋆ψ = (φ⊗ψ)∘Δ. A Haar state is a state h that absorbs every state φ from both sides: h⋆φ = h = φ⋆h.
 
 **Problem.** Every compact quantum group has exactly one Haar state.
 
@@ -2110,15 +2110,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 22C05. arXiv math.OA, math.QA. Level 3: graduate.
 
-**Definition.** Woronowicz defines a compact quantum group as a unital C\*-algebra C with a coassociative unital \*-homomorphism Δ: C → C ⊗ C that also satisfies a cancellation law (our own). This law asks that the linear spans of (C⊗1)Δ(C) and (1⊗C)Δ(C) are dense in C ⊗ C; without it the object is only a compact quantum semigroup.
+**Definition.** A compact quantum group is a unital C\*-algebra C with a coassociative unital \*-homomorphism Δ: C → C ⊗ C that satisfies two density axioms (our own). These axioms ask that the linear spans of (C⊗1)Δ(C) and of (1⊗C)Δ(C) are dense in C ⊗ C. Without them the object is only a compact quantum semigroup.
 
-**Problem.** For a nonempty compact Hausdorff topological semigroup S, the density axioms for C(S) hold exactly when S is a group. The two-point semigroup with xy = x satisfies coassociativity but has no Haar state.
+**Problem.** For a nonempty compact Hausdorff topological semigroup S, the density axioms for C(S) hold exactly when S is a group. The two-point semigroup with xy = x satisfies coassociativity but has no Haar state, meaning a state invariant under left and right translation.
 
-**How the definition helps.** For C(S), Stone–Weierstrass turns the two density conditions into injectivity of (x,y) ↦ (x,xy) and (x,y) ↦ (xy,y), which are the left and right cancellation laws (our own). A nonempty compact Hausdorff cancellative semigroup is a group (our own). For xy = x on two points, left cancellation fails, and Haar invariance would require h(f) = f(x) for both points x (our own).
+**How the definition helps.** For C(S), Stone–Weierstrass turns the two density axioms into injectivity of (x,y) ↦ (x,xy) and (x,y) ↦ (xy,y), the two cancellation laws (our own). A nonempty compact Hausdorff cancellative semigroup is a group (our own). For xy = x on two points, left cancellation fails, and Haar invariance would require h(f) = f(x) for both points x (our own).
 
 **Wikipedia:** [Compact quantum group](https://en.wikipedia.org/wiki/Compact_quantum_group). It says: “the sets {(C ⊗ 1) Δ(C)} and {(1 ⊗ C) Δ(C)} are dense in C ⊗ C.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining K₀ of non-unital algebras by unitization matches compactly supported K-theory
 
@@ -2126,9 +2126,9 @@
 
 *True by definition.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 19K99, 55N15. arXiv math.OA, math.KT. Level 3: graduate.
 
-**Definition.** For a C\*-algebra A, K₀(A) is the kernel of the scalar map K₀(A⁺) → ℤ, where A⁺ is A with a new unit adjoined even if A already has one. This copies compactly supported K⁰(X), the kernel of restriction from K⁰(X⁺) to the added point at infinity.
+**Definition.** For a C\*-algebra A, let A⁺ be A with a new unit adjoined, even if A already has one. Then K₀(A) is the kernel of the map K₀(A⁺) → K₀(ℂ) = ℤ induced by the scalar part A⁺ → ℂ. Compactly supported K⁰(X) is likewise the kernel of restriction from K⁰(X⁺) to the added point of the one-point compactification X⁺.
 
-**Problem.** For a locally compact Hausdorff space X, operator K₀ of C₀(X), the continuous complex functions vanishing at infinity, agrees with compactly supported topological K-theory of X.
+**Problem.** For a locally compact Hausdorff space X, let C₀(X) be the continuous complex functions vanishing at infinity. Then operator K₀ of C₀(X) agrees with the compactly supported topological K-theory K⁰(X).
 
 **How the definition helps.** Adjoining a unit to C₀(X) gives C(X⁺), and the scalar map becomes evaluation at the added point, so both groups are kernels of the same map. This needs K₀(C(X⁺)) ≅ K⁰(X⁺), which Swan’s theorem gives by matching projective modules over C(X⁺) with vector bundles on X⁺ (our own).
 
@@ -2152,7 +2152,7 @@
 
 **Wikipedia:** [Operator K-theory](https://en.wikipedia.org/wiki/Operator_K-theory). It says: “The higher K-functors are defined via a C\*-version of the suspension”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Projection-based operator K₀ is unchanged by passing to matrix algebras
 
@@ -2160,7 +2160,7 @@
 
 *True by definition. Confidence: medium.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 19K99. arXiv math.OA, math.KT. Level 3: graduate.
 
-**Definition.** For a unital C\*-algebra A, K₀(A) is built from projections p = p² = p\* in matrices of every finite size over A. Two projections are equivalent when p = v\*v and q = vv\* for a rectangular matrix v over A, and K₀(A) is the group completion of the classes under block sum.
+**Definition.** For a unital C\*-algebra A, K₀(A) is built from projections p = p² = p\* in matrices of every finite size over A. Two projections p and q are equivalent when p = v\*v and q = vv\* for a rectangular matrix v over A. K₀(A) is the group completion of the equivalence classes under block sum.
 
 **Problem.** The corner map a ↦ diag(a, 0, …, 0) from A to the n × n matrix algebra Mₙ(A) induces an isomorphism on K₀.
 
@@ -2168,7 +2168,7 @@
 
 **Wikipedia:** [Operator K-theory](https://en.wikipedia.org/wiki/Operator_K-theory). It says: “the Murray-von Neumann equivalence classes of projections”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining multipliers by a universal property gives the Stone–Čech compactification
 
@@ -2194,15 +2194,15 @@
 
 *Rules out counterexamples.* MSC 46L85 (Noncommutative topology), 46L05, 54D45. arXiv math.OA, math.GN. Level 3: graduate.
 
-**Definition.** A \*-homomorphism φ: A → B is nondegenerate when the products φ(a)b span a dense subset of B. Then no nonzero character of B, such as a point evaluation, vanishes on all of φ(A).
+**Definition.** A \*-homomorphism φ: A → B of C\*-algebras is nondegenerate when the products φ(a)b span a dense subset of B.
 
-**Problem.** Let X and Y be locally compact Hausdorff spaces. The nondegenerate \*-homomorphisms from C₀(Y) to C₀(X) are exactly the maps g ↦ g∘f with f: X → Y continuous and proper, meaning preimages of compact sets are compact.
+**Problem.** For locally compact Hausdorff X and Y, the nondegenerate \*-homomorphisms C₀(Y) → C₀(X) are exactly the maps g ↦ g∘f for proper continuous f: X → Y. Proper means that preimages of compact sets are compact.
 
-**How the definition helps.** Nondegeneracy makes each evaluation at x ∈ X pull back to a nonzero character of C₀(Y), which is evaluation at a point f(x) (our own). That every g∘f vanishes at infinity then says exactly that f is proper (our own). The degenerate inclusion of C₀((0,1)) into C(\[0,1\]) comes from no map \[0,1\] → (0,1) (our own).
+**How the definition helps.** If a character of B vanished on φ(A), it would vanish on the dense span of the products φ(a)b, so it would be zero (our own). So each evaluation at x ∈ X pulls back to a nonzero character of C₀(Y), which is evaluation at a point f(x) (our own). That every g∘f vanishes at infinity then says exactly that f is proper (our own). The degenerate inclusion of C₀((0,1)) into C(\[0,1\]) comes from no map \[0,1\] → (0,1) (our own).
 
 **nLab:** [Gelfand duality](https://ncatlab.org/nlab/show/Gelfand+duality). It says: “between the category of locally compact Hausdorff spaces and proper maps and the category of commutative nonunital C\*-algebras with nondegenerate \*-homomorphisms as morphisms.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The universal definition gives the noncommutative torus a gauge action and trace
 
@@ -2210,11 +2210,11 @@
 
 *True by definition.* MSC 46L85 (Noncommutative topology), 46L55. arXiv math.OA. Level 3: graduate.
 
-**Definition.** For θ ∈ ℝ, A(θ) is the universal unital C\*-algebra generated by unitaries U, V with VU = λUV, where λ = exp(2πiθ). Universality means any unitaries with this relation receive a map from A(θ), so each rescaling (U,V) ↦ (zU,wV) with \|z\| = \|w\| = 1 gives an automorphism (our own).
+**Definition.** For θ ∈ ℝ, A(θ) is the universal unital C\*-algebra generated by unitaries U, V with VU = λUV, where λ = exp(2πiθ). Universal means that any two unitaries with this relation in a unital C\*-algebra are the images of U and V under one unital \*-homomorphism.
 
-**Problem.** For every θ, A(θ) has a faithful tracial state τ, one with τ(xy) = τ(yx) and τ(x\*x) &gt; 0 for x ≠ 0, such that τ(UᵐVⁿ) = 0 unless m = n = 0.
+**Problem.** For every θ, A(θ) has a faithful tracial state τ with τ(UᵐVⁿ) = 0 unless m = n = 0. A faithful tracial state is a state with τ(xy) = τ(yx) and τ(x\*x) &gt; 0 for x ≠ 0.
 
-**How the definition helps.** Universality turns rescaling into a continuous action of the torus 𝕋², and averaging over it gives a map onto the scalars, which is τ (our own). The average kills UᵐVⁿ unless m = n = 0, so τ(xy) = τ(yx) holds on monomials and hence everywhere (our own). The average of a nonzero positive element under a continuous action is nonzero, so τ is faithful (our own).
+**How the definition helps.** The unitaries zU and wV, with \|z\| = \|w\| = 1, satisfy the same relation, so universality gives an action of the torus 𝕋² by automorphisms (our own). Averaging over this continuous action gives a map onto the scalars, which is τ (our own). The average kills UᵐVⁿ unless m = n = 0, so τ(xy) = τ(yx) holds on monomials and hence everywhere (our own). The average of a nonzero positive element under a continuous action is nonzero, so τ is faithful (our own).
 
 **nLab:** [noncommutative torus](https://ncatlab.org/nlab/show/noncommutative+torus). It says: “we get the C\*-algebra generated by two unitary operators U and V subject to the relation UV=θVU.”
 
@@ -2230,15 +2230,15 @@
 
 *True by definition. Confidence: medium.* MSC 46N10 (Applications of functional analysis in optimization, convex analysis, mathematical programming, economics), 49J45. arXiv math.FA, math.OC. Level 3: graduate.
 
-**Definition.** Describe a norm lower semicontinuous convex function as the pointwise supremum of the continuous affine functions below it, each a continuous linear functional plus a constant. By Hahn–Banach separation, this fits exactly the convex functions whose sublevel sets {f ≤ c} are norm closed.
+**Definition.** Call a convex function on a real normed space closed if it is the pointwise supremum of the continuous affine functions below it. A continuous affine function is a continuous linear functional plus a constant.
 
 **Problem.** A convex real function on a real normed space is lower semicontinuous in the norm topology exactly when it is weakly lower semicontinuous.
 
-**How the definition helps.** Each continuous affine function is weakly continuous, so their supremum is weakly lower semicontinuous (our own). The other direction is free, because weakly closed sets are norm closed. Hahn–Banach separation does the real work, by showing that every norm lower semicontinuous convex function has this form (our own).
+**How the definition helps.** Each continuous affine function is weakly continuous, so a closed convex function, as their supremum, is weakly lower semicontinuous (our own). Hahn–Banach separation does the real work: it shows that every norm lower semicontinuous convex function is closed (our own). The other direction is free, because weakly closed sets are norm closed.
 
 **Paper or page:** [Convex Real Function on Normed Vector Space is Lower Semicontinuous iff Weakly Lower Semicontinuous](https://proofwiki.org/wiki/Convex_Real_Function_on_Normed_Vector_Space_is_Lower_Semicontinuous_iff_Weakly_Lower_Semicontinuous). It says: “Let f : X → ℝ be a convex function.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Mackey completeness gives smooth primitives
 
@@ -2264,15 +2264,15 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 46A30 (Open mapping and closed graph theorems; completeness (including B-, B<sub>r</sub>-completeness)). arXiv math.FA. Level 4: research.
 
-**Definition.** A webbed space carries a convex web of type C: absolutely convex sets C(s), indexed by nonempty finite lists s of positive integers, where the first level covers the space and the children of each set cover that set. Along every branch, some positive λₙ make ∑λₙxₙ converge for every choice of xₙ in the nth set.
+**Definition.** A web on a locally convex space is a family of absolutely convex sets C(s), indexed by the nonempty finite lists s of positive integers. The sets C(n) cover the space, and the sets C(s, n) cover C(s). A webbed space has a web in which, along every branch, some positive λₙ make ∑λₙxₙ converge for all xₙ in the nth set.
 
-**Problem.** A linear map with closed graph from an ultrabornological space into a webbed space is continuous (De Wilde's closed graph theorem).
+**Problem.** A linear map with closed graph from an ultrabornological space, an inductive limit of Banach spaces, into a webbed space is continuous (De Wilde's closed graph theorem).
 
 **How the definition helps.** The web gives the target a countable covering with built-in convergence, which is what Banach’s Baire-category argument needs (our own). De Wilde’s closed graph theorem then supplies continuity for ultrabornological source spaces.
 
 **Wikipedia:** [Webbed space](https://en.wikipedia.org/wiki/Webbed_space). It says: “a webbed space is a topological vector space designed with the goal of allowing the results of the open mapping theorem and the closed graph theorem to hold for a wider class of linear maps whose codomains are webbed spaces.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The UMD property is exactly what vector-valued Riesz projections need
 
@@ -2298,7 +2298,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 46B09 (Probabilistic methods in Banach space theory), 46C15. arXiv math.FA. Level 4: research.
 
-**Definition.** Type 2 and cotype 2 compare 𝔼‖∑εᵢxᵢ‖², for independent uniform signs εᵢ, with ∑‖xᵢ‖²; in a Hilbert space the two are equal. Type 2 asks 𝔼‖∑εᵢxᵢ‖² ≤ C∑‖xᵢ‖², and cotype 2 asks ∑‖xᵢ‖² ≤ D𝔼‖∑εᵢxᵢ‖², each with one constant for all finite lists.
+**Definition.** Let εᵢ be independent uniform random signs, and compare 𝔼‖∑εᵢxᵢ‖² with ∑‖xᵢ‖² for finite lists of vectors xᵢ. A Banach space has type 2 if 𝔼‖∑εᵢxᵢ‖² ≤ C∑‖xᵢ‖², with one constant C for all finite lists. It has cotype 2 if ∑‖xᵢ‖² ≤ D𝔼‖∑εᵢxᵢ‖², with one constant D.
 
 **Problem.** A Banach space is isomorphic to a Hilbert space exactly when it has type 2 and cotype 2 (Kwapień's theorem).
 
@@ -2319,7 +2319,7 @@
 
 **Definition.** A Smith space is a complete Hausdorff locally convex space whose topology is compactly generated and which contains a universal compact set K. Every compact subset must lie in tK for some t &gt; 0.
 
-**Problem.** For every Banach space V, the condensed dual of V is a Smith space, and V maps isomorphically to its double condensed dual. So Banach spaces and Smith spaces are anti-equivalent, and even c₀ is reflexive in this sense.
+**Problem.** The condensed dual of a Banach space V is its dual with the topology of uniform convergence on compact sets. It is a Smith space, and V maps isomorphically onto its double condensed dual, so even c₀ is reflexive in this sense.
 
 **How the definition helps.** Dualizing against compact sets, not the norm, makes the dual of a Banach space a Smith space whose universal compact set is the dual unit ball (our own). Banach–Smith duality then recovers the Banach space by dualizing again (our own). So c₀ returns to itself, although its usual Banach bidual is ℓ∞ (our own).
 
@@ -2336,7 +2336,7 @@
 
 *True by definition. Confidence: medium.* MSC 46B10 (Duality and reflexivity in normed linear and Banach spaces). arXiv math.FA. Level 4: research.
 
-**Definition.** A Banach space X is a Grothendieck space if every weak-\* convergent sequence in the dual X\* also converges weakly, that is, against every element of X\*\* and not only against elements of X.
+**Definition.** A Banach space X is a Grothendieck space if every weak-\* convergent sequence in the dual X\* also converges weakly. Weak-\* convergence tests against the elements of X, and weak convergence tests against all elements of X\*\*.
 
 **Problem.** Every separable Grothendieck space is reflexive. More generally, a non-reflexive Grothendieck space has density at least the uncountable cardinal 𝔭.
 
@@ -2355,9 +2355,9 @@
 
 *True by definition.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)), 47A15, 47A75. arXiv math.NA, math.FA. Level 4: research.
 
-**Definition.** The angles from a closed subspace M to a closed subspace N of a Hilbert space come from one operator, PQ restricted to M, where P and Q are the orthogonal projections onto M and N. This operator is self-adjoint on M, and the squared cosines of the angles are the points of its spectrum.
+**Definition.** Let P and Q be the orthogonal projections onto closed subspaces M and N of a Hilbert space. The operator PQ restricted to M is self-adjoint on M. The angles from M to N are the angles in \[0, π/2\] whose squared cosines are the points of its spectrum.
 
-**Problem.** In the Rayleigh–Ritz method for the orthogonal projection Q onto N with a finite-dimensional trial subspace M, the Ritz values are exactly the squared cosines of the angles from M to N.
+**Problem.** Apply the Rayleigh–Ritz method to the orthogonal projection Q onto N, with a finite-dimensional trial subspace M. The Ritz values, the eigenvalues of Q compressed to M, are exactly the squared cosines of the angles from M to N.
 
 **How the definition helps.** The Ritz values of Q on M are the eigenvalues of PQ restricted to M, the same operator that defines the angles (our own). Perturbation bounds for angles then bound how Ritz values move when the trial subspace changes.
 
@@ -2373,11 +2373,11 @@
 
 *True by definition. Confidence: medium.* MSC 46E22 (Hilbert spaces with reproducing kernels (= (proper) functional Hilbert spaces, including de Branges-Rovnyak and other structured spaces)), 11M41. arXiv math.NT, math.FA. Level 4: research.
 
-**Definition.** Take the Hilbert space of entire functions of exponential type at most πΔ with squared norm ∫ℝ \|f(x)\|² W<sub>G</sub>(x) dx, the weight from the density estimate. Its reproducing kernel K gives each point value as an inner product, f(w) = ⟨f, K(w,·)⟩, so the largest \|f(0)\|² for ‖f‖ = 1 is K(0,0) (our own).
+**Definition.** Let H be the Hilbert space of entire functions of exponential type at most πΔ, with squared norm ∫ \|f(x)\|² W<sub>G</sub>(x) dx over ℝ. Here W<sub>G</sub> is the weight from the one-level density estimate. Its reproducing kernel K gives each point value as an inner product: f(w) = ⟨f, K(w,·)⟩.
 
-**Problem.** Assume the generalized Riemann hypothesis for a family of L-functions with symmetry type G. Assume also a one-level density estimate for test functions whose Fourier transforms have support in (−Δ, Δ). Then the average order of vanishing at the central point is bounded by 1/K(0, 0).
+**Problem.** Assume the generalized Riemann hypothesis for a family of L-functions with symmetry type G, and a one-level density estimate for test functions with Fourier support in (−Δ, Δ). Then the average order of vanishing of the family at the central point is at most 1/K(0, 0).
 
-**How the definition helps.** The density estimate, applied to the test function \|f\|² with f(0) = 1, bounds the average order of vanishing by ‖f‖² (our own). Cauchy–Schwarz gives 1 ≤ ‖f‖²K(0,0), and f = K(0,·)/K(0,0) attains it, with endpoint support handled by approximation (our own).
+**How the definition helps.** The density estimate, applied to the test function \|f\|² with f(0) = 1, bounds the average order of vanishing by ‖f‖² (our own). The kernel gives f(0) = ⟨f, K(0,·)⟩, so Cauchy–Schwarz gives 1 ≤ ‖f‖²K(0,0) (our own). The function f = K(0,·)/K(0,0) attains equality, with endpoint support handled by approximation (our own).
 
 **Paper or page:** [Hilbert spaces and low-lying zeros of L-functions](https://arxiv.org/abs/2109.10844v3). It says: “To solve the Fourier optimization problems that arise, we provide a unified framework based on the theory of reproducing kernel Hilbert spaces of entire functions”
 
@@ -2391,7 +2391,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 46E22 (Hilbert spaces with reproducing kernels (= (proper) functional Hilbert spaces, including de Branges-Rovnyak and other structured spaces)), 32E30, 47B32. arXiv math.CV, math.FA. Level 4: research.
 
-**Definition.** A reproducing kernel space has the complete Pick property when interpolation by multipliers reduces to a test on the kernel. For all distinct points xᵢ and square matrices Wᵢ of one size, a multiplier of norm at most one with values Wᵢ at xᵢ exists exactly when \[k(xᵢ,xⱼ)(I − WᵢWⱼ\*)\] is positive semidefinite.
+**Definition.** A multiplier of a reproducing kernel space with kernel k is a function that multiplies the space into itself. Take finitely many distinct points xᵢ and square matrices Wᵢ of one size. The complete Pick property says that a matrix-valued multiplier of norm at most one with values Wᵢ at xᵢ exists exactly when \[k(xᵢ,xⱼ)(I − WᵢWⱼ\*)\] is positive semidefinite.
 
 **Problem.** Fix a sequence of points with nonzero kernel vectors in a complete Pick space. Normalized evaluation gives a bounded surjection onto ℓ² exactly when multiplier evaluation maps the multiplier algebra onto ℓ∞.
 
@@ -2409,7 +2409,7 @@
 
 *True by definition.* MSC 46E30 (Spaces of measurable functions (L<sup>p-spaces</sup>, Orlicz spaces, Köthe function spaces, Lorentz spaces, rearrangement invariant spaces, ideal spaces, etc.)), 90C26. arXiv math.OC, math.FA. Level 4: research.
 
-**Definition.** For u ∈ L¹(Ω), the largest-K norm \|u\|<sub>K</sub> is the most mass of \|u\| that one set of measure at most K can hold: the supremum of ∫<sub>A</sub> \|u\| over measurable A with μ(A) ≤ K.
+**Definition.** For u ∈ L¹(Ω) and K &gt; 0, the largest-K norm \|u\|<sub>K</sub> is the most mass of \|u\| that one set of measure at most K can hold. In symbols, it is the supremum of ∫<sub>A</sub> \|u\| over measurable sets A with μ(A) ≤ K.
 
 **Problem.** Take u ∈ L¹(Ω) and K strictly between zero and μ(Ω). The support of u, the set where u ≠ 0 up to null sets, has measure at most K exactly when \|u\|<sub>K</sub> equals ‖u‖₁.
 
@@ -2427,7 +2427,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 31B15. arXiv math.FA, math.AP. Level 4: research.
 
-**Definition.** The capacity of an open G ⊂ ℝⁿ is the infimum of ‖v‖² in H¹(ℝⁿ) over all v ≥ 1 almost everywhere on G. Any other set gets the least capacity of an open set containing it. Capacity-zero sets are smaller than null sets: in the plane a segment has measure zero but positive capacity (our own).
+**Definition.** The capacity of an open G ⊂ ℝⁿ is the infimum of ‖v‖² in H¹(ℝⁿ) over all v ≥ 1 almost everywhere on G. Any other set gets the infimum of the capacities of the open sets containing it.
 
 **Problem.** Every u in H¹(ℝⁿ) has a quasicontinuous representative: for each ε &gt; 0 it is continuous outside an open set of capacity less than ε. Two quasicontinuous representatives agree outside a set of capacity zero.
 
@@ -2445,9 +2445,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 53C23. arXiv math.MG, math.FA. Level 4: research.
 
-**Definition.** An ε-chain upper gradient of u bounds the change of u along every chain of short steps, so it needs no continuous curves. For every list x₀,…,xₙ with step lengths dᵢ = d(xᵢ₋₁,xᵢ) ≤ ε, the nonnegative Borel function g must satisfy \|u(xₙ) − u(x₀)\| ≤ ∑ᵢ dᵢ(g(xᵢ₋₁)+g(xᵢ))/2.
+**Definition.** An ε-chain upper gradient of u bounds the change of u along every chain of short steps, so it needs no continuous curves. For every list x₀,…,xₙ with step lengths dᵢ = d(xᵢ₋₁,xᵢ) ≤ ε, the nonnegative Borel function g must satisfy \|u(xₙ) − u(x₀)\| ≤ ∑ᵢ dᵢ(g(xᵢ₋₁)+g(xᵢ))/2. The chain Sobolev space is defined from these gradients by a limit as ε → 0, which we omit.
 
-**Problem.** Take a metric measure space that need not be complete. Its chain Sobolev space equals the space obtained by relaxing the local Lipschitz constants of Lipschitz functions. The space defined by upper gradients along continuous curves can be different.
+**Problem.** On a metric measure space, complete or not, the chain Sobolev space equals the space obtained by relaxing local Lipschitz constants of Lipschitz functions. The space defined by upper gradients along continuous curves can be different.
 
 **How the definition helps.** Chains jump across gaps that curves cannot pass, so they still measure how u varies (our own). In the plane restricted to points with both coordinates irrational, every continuous curve is constant (our own). The paper’s chain relaxation theorem identifies the limiting chain energy with the relaxed local Lipschitz energy.
 
@@ -2471,7 +2471,7 @@
 
 **Wikipedia:** [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space). It says: “Let s &gt; ½. The map u ↦ ũ is continuous into Hˢ(ℝⁿ) if and only if s is not of the form n + ½ for n an integer.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lipschitz-domain harmonic functions of Sobolev order one-half with zero trace vanish
 
@@ -2479,11 +2479,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 35J25, 35J67. arXiv math.AP. Level 4: research.
 
-**Definition.** Let E be the functions v ∈ H¹ᐟ²(Ω) whose first partial derivatives extend to continuous linear functionals on H¹ᐟ²(Ω), normed by the H¹ᐟ² norm plus the dual norms of these derivatives. On E, restriction of smooth functions to the boundary extends to a continuous trace into L²(Γ), so the condition u = 0 on Γ has a meaning.
+**Definition.** The space E holds the functions v in H¹ᐟ²(Ω) whose first partial derivatives extend to continuous linear functionals on H¹ᐟ²(Ω). Its norm is the H¹ᐟ² norm plus the dual norms of these derivatives. The trace on E is the continuous extension to E of the restriction of smooth functions to the boundary Γ, with values in L²(Γ).
 
-**Problem.** Let Ω be a bounded Lipschitz domain in ℝᴺ with N ≥ 2, so its boundary is locally the graph of a Lipschitz function. If u ∈ H¹ᐟ²(Ω) is harmonic and its trace on Γ is zero, then u = 0 in Ω.
+**Problem.** Let Ω be a bounded Lipschitz domain in ℝᴺ with N ≥ 2, so its boundary Γ is locally the graph of a Lipschitz function. If u ∈ H¹ᐟ²(Ω) is harmonic and its trace on Γ is zero, then u = 0 in Ω.
 
-**How the definition helps.** The trace on E gives meaning to the zero boundary condition at order one-half, where the usual trace from H¹ᐟ²(Ω) into L²(Γ) is not bounded (our own). The paper’s uniqueness theorem for harmonic functions then gives u = 0.
+**How the definition helps.** Restriction to Γ is continuous for the norm of E, so the trace on E exists and gives meaning to the zero boundary condition. The usual trace from H¹ᐟ²(Ω) into L²(Γ) is not bounded, so the smaller space E is needed (our own). The paper’s uniqueness theorem for harmonic functions then gives u = 0.
 
 **Paper or page:** [Maximal regularity of Dirichlet problem for the Laplacian in Lipschitz domains](https://arxiv.org/abs/2509.08543v2). It says: “If u ∈ H¹⁄²(Ω) is harmonic and u = 0 on Γ, then u = 0 in Ω.”
 
@@ -2497,7 +2497,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 4: research.
 
-**Definition.** For 0 &lt; s &lt; 1 and 1 &lt; p &lt; ∞, Gagliardo's seminorm is ∫∫\|u(x) − u(y)\|ᵖ/\|x − y\|ⁿ⁺ˢᵖ over Ω × Ω. Bourgain, Brezis and Mironescu multiply it by 1 − s. That factor is the rate at which the seminorm of a smooth function blows up as s → 1.
+**Definition.** For 0 &lt; s &lt; 1 and 1 &lt; p &lt; ∞, the Gagliardo integral of u is ∫∫\|u(x) − u(y)\|ᵖ/\|x − y\|ⁿ⁺ˢᵖ over Ω × Ω. The normalized Gagliardo integral of Bourgain, Brezis and Mironescu is 1 − s times this integral.
 
 **Problem.** Let Ω be bounded and smooth, 1 &lt; p &lt; ∞ and u in Lᵖ(Ω). As s → 1, (1 − s) times the Gagliardo integral tends to K(n, p)∫\|∇u\|ᵖ when u ∈ W¹,ᵖ(Ω), and to infinity otherwise.
 
@@ -2516,9 +2516,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 46E36 (Sobolev (and similar kinds of) spaces of functions on metric spaces; analysis on metric spaces), 30L99. arXiv math.FA, math.MG. Level 4: research.
 
-**Definition.** A Borel function g ≥ 0 is an upper gradient of u if \|u(x) − u(y)\| is at most the integral of g along every rectifiable curve from x to y, which uses only distances, curve lengths and a measure. The Newtonian space N¹,ᵖ consists of the u in Lᵖ that have an upper gradient in Lᵖ.
+**Definition.** A Borel function g ≥ 0 is an upper gradient of u if \|u(x) − u(y)\| ≤ ∫\_γ g for every rectifiable curve γ from x to y. This uses only distances, curve lengths and a measure. The Newtonian space N¹,ᵖ consists of the u in Lᵖ that have an upper gradient in Lᵖ.
 
-**Problem.** For 1 &lt; p &lt; ∞ on a Carnot group with its Carnot–Carathéodory distance and Haar measure, N¹,ᵖ agrees with the horizontal Sobolev space W¹,ᵖ.
+**Problem.** Take a Carnot group with its Carnot–Carathéodory distance and Haar measure, and 1 &lt; p &lt; ∞. Then N¹,ᵖ agrees with the horizontal Sobolev space W¹,ᵖ, defined by weak derivatives along the horizontal vector fields.
 
 **How the definition helps.** Upper gradients need no derivative, so N¹,ᵖ is defined on any metric measure space, including a Carnot group with its Carnot–Carathéodory distance. The agreement theorem then lets results proved for Newtonian spaces apply to the horizontal Sobolev spaces. Shanmugalingam proved the case of ℝⁿ (our own remark).
 
@@ -2536,11 +2536,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 46F10 (Operations with distributions and generalized functions), 81T15. arXiv math.AP, math-ph. Level 4: research.
 
-**Definition.** The scaling degree of u at zero measures how fast u blows up there: it is the infimum of the ω ∈ ℝ with λ<sup>ω</sup> u(λ·) → 0 distributionally off zero as λ ↓ 0. The degree of divergence is the scaling degree minus the dimension n.
+**Definition.** The scaling degree of a distribution u at zero measures how fast u blows up there. It is the infimum of the real ω with λ<sup>ω</sup> u(λ·) → 0 as λ ↓ 0, as distributions away from zero. The degree of divergence is the scaling degree minus the dimension n.
 
-**Problem.** Let u be a distribution on ℝⁿ ∖ {0} with finite scaling degree at 0. Its extensions to ℝⁿ with the same scaling degree form a finite-dimensional affine space, indexed by finitely many derivatives of the delta distribution. The extension is unique when the degree of divergence is negative.
+**Problem.** Let u be a distribution on ℝⁿ ∖ {0} with finite scaling degree at 0. Its extensions to ℝⁿ with the same scaling degree form a finite-dimensional affine space, a single point when the degree of divergence is negative.
 
-**How the definition helps.** Two extensions differ by a distribution supported at zero, which is a finite sum of derivatives of δ (our own). A derivative of δ of order k has scaling degree n + k, so keeping the scaling degree allows only orders up to the degree of divergence, and none when it is negative (our own). Existence uses the scaling-degree extension theorem (our own).
+**How the definition helps.** Two extensions differ by a distribution supported at zero, which is a finite sum of derivatives of δ (our own). A derivative of δ of order k has scaling degree n + k (our own). So keeping the scaling degree allows only orders k up to the degree of divergence, and none when it is negative (our own). Existence uses the scaling-degree extension theorem (our own).
 
 **nLab:** [extension of distributions](https://ncatlab.org/nlab/show/extension+of+distributions), [scaling degree of a distribution](https://ncatlab.org/nlab/show/scaling+degree+of+a+distribution). It says: “However, if one requires that the scaling degree of the extended distribution at the given point is compatible with that of the original distribution, then there is only a finite set of possible extensions”
 
@@ -2554,15 +2554,15 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 46F30 (Generalized functions for nonlinear analysis (Rosinger, Colombeau, nonstandard, etc.)). arXiv math.FA, math.AP. Level 4: research.
 
-**Definition.** On an open set Ω ⊆ ℝⁿ, the special Colombeau algebra consists of nets (u\_ε) of smooth functions that grow at most like a power of 1/ε, modulo nets that vanish faster than every power of ε. Precisely, on each compact set every derivative is O(ε⁻ᴺ) for some N, and for negligible nets O(εᵐ) for every m.
+**Definition.** On an open set Ω ⊆ ℝⁿ, the special Colombeau algebra is a quotient of nets (u\_ε) of smooth functions, indexed by 0 &lt; ε &lt; 1. A net is moderate if on each compact set every derivative is O(ε⁻ᴺ) for some N, and negligible if it is O(εᵐ) for every m. The algebra is the moderate nets modulo the negligible nets.
 
-**Problem.** No associative algebra with unit 1 that contains the distributions, with a Leibniz derivative extending theirs, has a product extending the pointwise product of continuous functions (Schwartz, 1954). Colombeau algebras show that such an algebra does exist if the product need only extend the pointwise product of smooth functions.
+**Problem.** No associative algebra containing the distributions has unit 1, a Leibniz derivative extending theirs, and a product extending the product of continuous functions. The special Colombeau algebra has all of these once the product need only extend the product of smooth functions.
 
 **How the definition helps.** Products and derivatives act on each smooth u\_ε, so the algebra has a Leibniz derivative, and constant nets keep smooth products (our own). Colombeau’s embedding theorem places the distributions inside it (our own). Schwartz’s impossibility theorem shows that continuous products cannot also be kept.
 
 **Wikipedia:** [Colombeau algebra](https://en.wikipedia.org/wiki/Colombeau_algebra), [Distribution (mathematical analysis)](https://en.wikipedia.org/wiki/Distribution_%28mathematical_analysis%29). It says: “However, if one only wants to preserve the product of smooth functions instead such a construction becomes possible, as demonstrated first by Colombeau.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Soft inductive limits make separable nuclear operator systems limits of matrices
 
@@ -2570,9 +2570,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L07 (Operator spaces and completely bounded maps), 18A30. arXiv math.OA, math.FA. Level 4: research.
 
-**Definition.** An operator system S is nuclear if its identity map factors approximately through matrix algebras (our own). For every finite F ⊆ S and ε &gt; 0, there are unital completely positive maps u: S → Mₙ and v: Mₙ → S with ‖v(u(x)) − x‖ &lt; ε for every x ∈ F.
+**Definition.** An operator system S, a unital self-adjoint space of bounded operators, is nuclear if its identity map factors approximately through matrix algebras (our own). That is, for every finite F ⊆ S and ε &gt; 0 there are unital completely positive maps u: S → Mₙ and v: Mₙ → S. They must satisfy ‖v(u(x)) − x‖ &lt; ε for every x ∈ F.
 
-**Problem.** Every nuclear operator system is a soft inductive limit of matrix algebras. A separable operator system is nuclear exactly when it is an inductive limit of matrix algebras, which generalizes the theorem of Lazar and Lindenstrauss for function systems.
+**Problem.** Every nuclear operator system is a soft inductive limit of matrix algebras. A separable operator system is nuclear exactly when it is an inductive limit of matrix algebras.
 
 **How the definition helps.** The approximate factorizations through matrices supply the maps of the soft inductive system (our own). The paper’s construction makes these maps compatible (our own), and in the separable case an argument of Ding and Peterson gives an ordinary inductive limit.
 
@@ -2588,9 +2588,9 @@
 
 *Rules out counterexamples.* MSC 46L08 (C<sup>\*-modules</sup>), 46L80. arXiv math.OA. Level 4: research.
 
-**Definition.** A C\*-algebra A is σ-unital if it has a countable approximate unit: a sequence of positive contractions eₙ with ‖eₙa − a‖ → 0 for every a ∈ A.
+**Definition.** A C\*-algebra A is σ-unital if it has a countable approximate unit. This is a sequence of positive contractions eₙ in A with ‖eₙa − a‖ → 0 for every a ∈ A.
 
-**Problem.** Two σ-unital C\*-algebras are strongly Morita equivalent exactly when they are stably isomorphic, A ⊗ 𝒦 ≅ B ⊗ 𝒦, with 𝒦 the compact operators on a separable infinite-dimensional Hilbert space. In particular, they then have isomorphic K-groups.
+**Problem.** Two σ-unital C\*-algebras A and B are strongly Morita equivalent exactly when A ⊗ 𝒦 ≅ B ⊗ 𝒦. Here 𝒦 is the algebra of compact operators on a separable infinite-dimensional Hilbert space.
 
 **How the definition helps.** A countable approximate unit makes the Morita bimodule countably generated, which is what the Brown–Green–Rieffel stabilization theorem needs (our own). Without it the result fails: for nonseparable H, 𝒦(H) and ℂ are strongly Morita equivalent through H, but only the stabilization of ℂ is separable (our own).
 
@@ -2606,9 +2606,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 46L09 (Free products of C<sup>\*-algebras</sup>), 46L35, 46L54. arXiv math.OA. Level 4: research.
 
-**Definition.** A C\*-probability space (A,ρ) is selfless if an ultrapower of it already contains a free partner for A. Precisely, with A ≠ ℂ and the GNS representation of ρ faithful, the reduced free product of (A,ρ) with (C\*ᵣ(F∞),τ) embeds state-preservingly into an ultrapower of (A,ρ), fixing the diagonal copy of A.
+**Definition.** A C\*-probability space (A,ρ), a unital C\*-algebra with a state, is selfless if an ultrapower of it already contains a free partner for A. Precisely, A ≠ ℂ, the GNS representation of ρ is faithful, and the reduced free product of (A,ρ) with (C\*ᵣ(F∞),τ) embeds into an ultrapower of (A,ρ). The embedding must preserve the states and restrict to the diagonal embedding on A.
 
-**Problem.** If (A, ρ) is selfless and ρ is a trace, then A is simple, ρ is its unique tracial state, and A has stable rank one and strict comparison.
+**Problem.** If (A, ρ) is selfless and ρ is a trace, then A is simple and ρ is its unique tracial state. Moreover A has stable rank one and strict comparison.
 
 **How the definition helps.** Selflessness supplies, inside an ultrapower, elements free from A, and such free elements drive the regularity arguments (our own). The paper’s structural theorem for tracial selfless algebras then gives simplicity, the unique trace, stable rank one and strict comparison (our own).
 
@@ -2662,7 +2662,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L30 (States of selfadjoint operator algebras), 47A10. arXiv math.OA, math.FA. Level 4: research.
 
-**Definition.** An eigenstate of x with eigenvalue λ is a state E, a positive linear functional with E(1) = 1, that sees x as the scalar λ: E(yx) = λE(y) for every y. Equivalently, E((x − λ)\*(x − λ)) = 0.
+**Definition.** A state on a unital C\*-algebra is a positive linear functional E with E(1) = 1. An eigenstate of x with eigenvalue λ is a state E that sees x as the scalar λ: E(yx) = λE(y) for every y. Equivalently, E((x − λ)\*(x − λ)) = 0.
 
 **Problem.** If x is a self-adjoint element of a unital C\*-algebra, then every point of its spectrum is the eigenvalue of some eigenstate of x.
 
@@ -2680,11 +2680,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 46L30 (States of selfadjoint operator algebras), 18N10. arXiv math.OA, math.CT. Level 4: research.
 
-**Definition.** A lax natural transformation between functors F, G into categories gives a functor Tₐ: F(A) → G(A) for each object A, which commutes with each arrow f: A → B only up to a chosen comparison G(f)Tₐ ⇒ TᵦF(f). The comparisons are identities on identity arrows and compatible with composites; the oplax convention reverses their direction.
+**Definition.** A lax natural transformation between two functors F and G into categories gives a functor T<sub>A</sub>: F(A) → G(A) for each object A. For each arrow f: A → B it also gives a comparison G(f)T<sub>A</sub> ⇒ T<sub>B</sub> F(f), which need not be an isomorphism. The comparisons are identities on identity arrows and compatible with composites.
 
-**Problem.** Restricting a representation to a unit vector gives a state. Viewed as a weak natural transformation in a suitable 2-category, GNS is left adjoint to this restriction.
+**Problem.** Restricting a representation of a C\*-algebra to a unit vector gives a state, and the GNS construction builds a representation from a state. Viewed as a lax natural transformation in a suitable 2-category, the GNS construction is left adjoint to this restriction.
 
-**How the definition helps.** Changing the algebra can change the Hilbert space that a vector generates, so GNS commutes with a change of algebra only up to comparison maps, which weak naturality allows (our own). The paper proves the universal property of GNS in this 2-category, with the comparison maps fitting together.
+**How the definition helps.** Changing the algebra can change the Hilbert space that a vector generates (our own). So the GNS construction commutes with a change of algebra only up to comparison maps, which a lax natural transformation allows (our own). The paper proves the universal property of the GNS construction in this 2-category, with the comparison maps fitting together.
 
 **Paper or page:** [From observables and states to Hilbert space and back: a 2-categorical adjunction](https://arxiv.org/abs/1609.08975v2). It says: “To properly formulate this adjoint, it must be viewed as a weak natural transformation, a 1-morphism in a suitable 2-category, rather than as a functor between categories.”
 
@@ -2699,9 +2699,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 46L53 (Noncommutative probability and statistics), 46L30, 81P45. arXiv math.OA, quant-ph. Level 4: research.
 
-**Definition.** A unital completely positive map F: B → A is ω-almost everywhere deterministic, for a state ω on A with support projection p, if F preserves products wherever ω can see: F(bc)p = F(b)F(c)p for all b, c ∈ B.
+**Definition.** Let F: B → A be a unital completely positive map and ω a state on A with support projection p. The map F is ω-almost everywhere deterministic if it preserves products wherever ω can see. In symbols, F(bc)p = F(b)F(c)p for all b, c ∈ B.
 
-**Problem.** For completely positive unital maps of finite-dimensional operator algebras, an existing Bayesian inverse is a disintegration exactly when the original map is almost everywhere deterministic.
+**Problem.** Let F be a completely positive unital map of finite-dimensional C\*-algebras with a Bayesian inverse G, a reverse map that satisfies a quantum Bayes rule. Then G is a disintegration, a reverse map that undoes F almost everywhere, exactly when F is ω-almost everywhere deterministic.
 
 **How the definition helps.** Deterministic maps are the quantum version of functions, and the support projection keeps only the part of the product law that ω can detect (our own). The paper’s equivalence theorem shows that this holds exactly when an existing Bayesian inverse is a disintegration.
 
@@ -2717,9 +2717,9 @@
 
 *Rules out counterexamples.* MSC 46L53 (Noncommutative probability and statistics), 46L30, 81P45. arXiv math.OA, quant-ph. Level 4: research.
 
-**Definition.** Two maps G, H into a finite-dimensional algebra B agree ξ-almost everywhere, for a state ξ on B with support projection p, if they agree wherever ξ can see: G(a)p = H(a)p for every input a.
+**Definition.** Let ξ be a state on a finite-dimensional C\*-algebra B, with support projection p, the smallest projection with ξ(p) = 1. Two maps G and H into B agree ξ-almost everywhere if they agree wherever ξ can see. In symbols, G(a)p = H(a)p for every input a.
 
-**Problem.** In finite dimensions, any two disintegrations of the same map and states agree almost everywhere.
+**Problem.** In finite dimensions, a disintegration is a reverse map that undoes a state-preserving map almost everywhere. Any two disintegrations of the same map and states agree ξ-almost everywhere.
 
 **How the definition helps.** Two classical conditional rules can differ at a zero-probability outcome, so literal uniqueness fails, and cutting down by the support projection ignores exactly those differences (our own). The quoted uniqueness theorem gives agreement on the support.
 
@@ -2735,11 +2735,11 @@
 
 *True by definition.* MSC 46L53 (Noncommutative probability and statistics), 46L10. arXiv math.OA. Level 4: research.
 
-**Definition.** Represent faithful normal states φ, ψ by unit vectors ξ, η in the standard positive cone of M, and let S be the closure of the antilinear map xξ ↦ x\*η. Araki relative entropy integrates −log λ against the spectral measure μ of S\*S in ξ, a probability measure with mean ‖Sξ‖² = ‖η‖² = 1.
+**Definition.** Represent faithful normal states φ and ψ of a von Neumann algebra M by unit vectors ξ and η in its standard positive cone. The relative modular operator is S\*S, where S is the closure of the antilinear map xξ ↦ x\*η. The Araki relative entropy is ∫ −log λ dμ(λ), where μ is the spectral measure of S\*S in the vector ξ.
 
 **Problem.** The Araki relative entropy of any faithful normal state relative to another is nonnegative, even when it is infinite.
 
-**How the definition helps.** Because μ has mean one, integrating −log λ ≥ 1 − λ gives a nonnegative value, possibly infinite (our own). This construction extends the density-matrix formula to algebras without a trace.
+**How the definition helps.** The measure μ is a probability measure with mean ‖Sξ‖² = ‖η‖² = 1 (our own). So integrating −log λ ≥ 1 − λ gives a nonnegative value, possibly infinite (our own).
 
 **nLab:** [relative entropy](https://ncatlab.org/nlab/show/relative+entropy). It says: “is the relative modular operator of any cyclic and separating vector representatives”
 
@@ -2753,7 +2753,7 @@
 
 *True by definition.* MSC 46L53 (Noncommutative probability and statistics). arXiv math.OA. Level 4: research.
 
-**Definition.** Let τ be a faithful normal tracial state on a von Neumann algebra M. The entropy of a normal state ω relative to τ is the best score over a set of tests: the supremum of ω(h) − log τ(exp h) over self-adjoint h ∈ M.
+**Definition.** Let τ be a faithful normal tracial state on a von Neumann algebra M. The entropy of a normal state ω relative to τ is the best score over a set of tests. It is the supremum of ω(h) − log τ(exp h) over self-adjoint h ∈ M.
 
 **Problem.** Let N be a unital von Neumann subalgebra of M. If ω has finite entropy, restricting both ω and τ to N cannot increase that entropy.
 
@@ -2761,7 +2761,7 @@
 
 **Paper or page:** [Variational formulae for entropy-like functionals for states in von Neumann algebras](https://arxiv.org/abs/2510.07605v1). It says: “ω(h) − log τ(eʰ)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Condition (L) is exactly what Cuntz–Krieger uniqueness needs
 
@@ -2769,7 +2769,7 @@
 
 *Rules out counterexamples.* MSC 46L55 (Noncommutative dynamical systems), 46L05, 05C20. arXiv math.OA. Level 4: research.
 
-**Definition.** A generalized Boolean dynamical system satisfies Condition (L) if no nonempty open set of vertices consists of base points of cycles without entrances. Equivalently, its associated topological graph is topologically free (Proposition 3.5).
+**Definition.** A generalized Boolean dynamical system is a Boolean algebra with a family of actions indexed by labels, and it generalizes a directed graph. It satisfies Condition (L) if, in its associated topological graph, no nonempty open set of vertices consists of base points of cycles without entrances.
 
 **Problem.** Under Condition (L), a \*-homomorphism from the system’s C\*-algebra is injective if it kills no generating projection pₐ for nonempty A. Conversely, if this test holds for every \*-homomorphism, Condition (L) holds.
 
@@ -2790,7 +2790,7 @@
 
 *Rules out counterexamples.* MSC 46L55 (Noncommutative dynamical systems), 22A22, 46L05. arXiv math.OA, math.DS. Level 4: research.
 
-**Definition.** An étale groupoid G, one whose source and range maps are local homeomorphisms, is effective if no open set of loops contains anything beyond units: the interior of {g ∈ G : s(g) = r(g)} is the unit space.
+**Definition.** An étale groupoid is a groupoid G whose source map s and range map r are local homeomorphisms. It is effective if the interior of {g ∈ G : s(g) = r(g)} is the unit space. So no open set of loops contains anything beyond units.
 
 **Problem.** Let G be an effective, locally compact Hausdorff étale groupoid. Then every nonzero ideal of the reduced C\*-algebra C\*ᵣ(G), the completion in its regular representation, contains a nonzero function on the unit space.
 
@@ -2808,11 +2808,11 @@
 
 *True by definition. Confidence: medium.* MSC 46L55 (Noncommutative dynamical systems), 46L85, 57R30. arXiv math.OA, math.DS. Level 4: research.
 
-**Definition.** The Kronecker flow of slope θ on 𝕋² = ℝ²/ℤ² moves each point along a straight line, sending (x,y) to (x+t, y+θt) at time t, and its C\*-algebra is the crossed product C(𝕋²) ⋊ ℝ. The circle x = 0 meets every orbit, and the first return map to it is y ↦ y + θ modulo one (our own).
+**Definition.** The Kronecker flow of slope θ on the torus 𝕋² = ℝ²/ℤ² sends (x,y) to (x+t, y+θt) at time t. Its C\*-algebra is the crossed product C(𝕋²) ⋊ ℝ. A complete transversal of the flow is a closed curve across the flow lines that meets every orbit.
 
 **Problem.** For irrational θ, the C\*-algebra C(𝕋²) ⋊ ℝ of the Kronecker flow is Morita equivalent to the noncommutative torus A(θ) = C(𝕋) ⋊ ℤ.
 
-**How the definition helps.** Reducing the flow groupoid to the complete transversal x = 0 gives an equivalent groupoid, the rotation by θ on the circle (our own). The groupoid equivalence theorem then makes the two C\*-algebras Morita equivalent, and the rotation’s crossed product is A(θ) (our own).
+**How the definition helps.** The circle x = 0 is a complete transversal, and the first return map to it is y ↦ y + θ modulo one (our own). Reducing the flow groupoid to this transversal gives an equivalent groupoid, the rotation by θ on the circle (our own). The groupoid equivalence theorem then makes the two C\*-algebras Morita equivalent, and the rotation’s crossed product is A(θ) (our own).
 
 **nLab:** [noncommutative torus](https://ncatlab.org/nlab/show/noncommutative+torus). It says: “The following Lie groupoid is Morita equivalent to the above Lie groupoid: take the groupoid quotient of U(1)² (i.e., a torus) by the action of the Lie group R of real numbers”
 
@@ -2826,7 +2826,7 @@
 
 *True by definition.* MSC 46L55 (Noncommutative dynamical systems), 22A22, 46L08. arXiv math.OA. Level 4: research.
 
-**Definition.** An equivalence between topological groupoids G and H is a space Z on which G acts on the left and H on the right, both freely and properly, with the two actions commuting. The anchor maps must induce homeomorphisms Z/H ≅ G⁽⁰⁾ and G∖Z ≅ H⁽⁰⁾.
+**Definition.** An equivalence between topological groupoids Γ and Λ is a space Z with a free and proper left action of Γ and a free and proper right action of Λ. The two actions commute. The anchor maps must induce homeomorphisms Z/Λ ≅ Γ⁽⁰⁾ and Γ∖Z ≅ Λ⁽⁰⁾, where ⁽⁰⁾ marks the unit space.
 
 **Problem.** For closed subgroups H and K of a locally compact group G, the crossed products C₀(G/K) ⋊ H and C₀(H∖G) ⋊ K are Morita equivalent.
 
@@ -2846,7 +2846,7 @@
 
 **Definition.** An étale groupoid is minimal if every orbit is dense in its unit space, so no nonempty proper open set of units is invariant. It is effective if the interior of the arrows with equal source and range consists exactly of the units.
 
-**Problem.** For a nonempty second countable locally compact Hausdorff étale groupoid G that is minimal and effective, C\*ᵣ(G) is simple. In particular the noncommutative torus A(θ) is simple for irrational θ.
+**Problem.** For a nonempty second countable locally compact Hausdorff étale groupoid G that is minimal and effective, the reduced C\*-algebra C\*ᵣ(G) is simple. In particular the noncommutative torus A(θ) is simple for irrational θ.
 
 **How the definition helps.** Effectiveness makes every nonzero ideal meet C₀(G⁽⁰⁾) in some C₀(U) with U open, invariant and nonempty, and minimality forces U to be the whole unit space (our own). The trivial action of ℤ on a point is minimal but not effective, and its algebra C(𝕋) is not simple (our own). For Hausdorff groupoids the support condition in the quote holds automatically (our own).
 
@@ -2862,9 +2862,9 @@
 
 *True by definition.* MSC 46L55 (Noncommutative dynamical systems), 46L10. arXiv math.OA. Level 4: research.
 
-**Definition.** The outer modular flow of a von Neumann algebra M forgets inner automorphisms. It sends each time t to the class of the modular automorphism σₜ of a faithful normal state, modulo conjugation by unitaries of M.
+**Definition.** Tomita–Takesaki theory attaches to each faithful normal state on a von Neumann algebra M an automorphism group σₜ, its modular flow. The outer modular flow of M sends each time t to the class of σₜ modulo inner automorphisms, which are conjugations by unitaries of M.
 
-**Problem.** The resulting homomorphism from real time to the outer automorphism group is independent of the faithful normal state.
+**Problem.** The outer modular flow of a von Neumann algebra, a homomorphism from ℝ to its outer automorphism group, does not depend on the faithful normal state.
 
 **How the definition helps.** Connes’s cocycle theorem shows that changing the state changes each σₜ by conjugation with a unitary of M. The quotient ignores exactly such conjugations, so the class does not change.
 
@@ -2880,9 +2880,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 46L55 (Noncommutative dynamical systems), 46L05. arXiv math.OA. Level 4: research.
 
-**Definition.** Let a locally compact abelian group G act strongly continuously on a C\*-algebra A. The dual action of a character γ ∈ Ĝ on A ⋊ G fixes the canonical copy of A and multiplies each implementing unitary uₛ by the number γ(s).
+**Definition.** Let a locally compact abelian group G act strongly continuously on a C\*-algebra A, with crossed product A ⋊ G. The dual action is an action of the character group Ĝ on A ⋊ G. A character γ fixes the canonical copy of A and multiplies each implementing unitary uₛ by the number γ(s).
 
-**Problem.** Let a locally compact abelian group G act on a C\*-algebra A. Then the double crossed product (A ⋊ G) ⋊ Ĝ is isomorphic to A ⊗ 𝒦(L²(G)), so it is Morita equivalent to A.
+**Problem.** Let a locally compact abelian group G act on a C\*-algebra A, and let 𝒦 denote the compact operators on L²(G). Then (A ⋊ G) ⋊ Ĝ, formed with the dual action, is isomorphic to A ⊗ 𝒦, so it is Morita equivalent to A.
 
 **How the definition helps.** The dual action provides the second crossed product, and Takai’s theorem identifies (A ⋊ G) ⋊ Ĝ with A ⊗ 𝒦(L²(G)) (our own). Tensoring with the compact operators gives a Morita equivalent algebra, so the result is Morita equivalent to A (our own).
 
@@ -2898,7 +2898,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L55 (Noncommutative dynamical systems), 46L10. arXiv math.OA. Level 4: research.
 
-**Definition.** Let σ be the modular flow of a faithful normal state on a von Neumann algebra M. The continuous core is the crossed product of M by σ, generated by M and unitaries λₜ with λₜxλₜ\* = σₜ(x). Its dual action fixes M and multiplies each λₜ by the character value exp(ist).
+**Definition.** Tomita–Takesaki theory attaches to each faithful normal state on a von Neumann algebra M an automorphism group σₜ, its modular flow. The continuous core is the crossed product of M by σ, generated by M and unitaries λₜ with λₜxλₜ\* = σₜ(x). For each real s, its dual action fixes M and multiplies each λₜ by exp(ist).
 
 **Problem.** The continuous cores built from two faithful normal states are isomorphic by a map that fixes the embedded algebra and respects the dual actions.
 
@@ -2918,7 +2918,7 @@
 
 **Definition.** Let α be a weakly continuous automorphism group on B(H), and let β &gt; 0. A state ω is β-KMS if each pair A, B has one bounded continuous function F on the strip 0 ≤ Im z ≤ β, holomorphic inside. Its edges carry the two orders of multiplication: F(t) = ω(Aαₜ(B)) and F(t+iβ) = ω(αₜ(B)A) for every real t.
 
-**Problem.** Let ω(A) = Tr(ρA) be a faithful normal KMS state at inverse temperature β. Put K = −(log ρ)/β. Then αₜ(A) = exp(itK)A exp(−itK), and exp(−βK) = ρ.
+**Problem.** Let ω(A) = Tr(ρA) be a faithful normal β-KMS state, and put K = −(log ρ)/β. Then αₜ(A) = exp(itK)A exp(−itK), and exp(−βK) = ρ.
 
 **How the definition helps.** Takesaki’s uniqueness theorem makes αₜ the modular automorphism of ω at time −t/β (our own). For ω = Tr(ρ·), the modular automorphism at time s is conjugation by exp(is log ρ), so αₜ is conjugation by exp(itK) with K = −(log ρ)/β (our own). Spectral calculus then gives exp(−βK) = ρ (our own).
 
@@ -2934,11 +2934,11 @@
 
 *True by definition.* MSC 46L65 (Quantizations, deformations for selfadjoint operator algebras), 46L80. arXiv math.OA, math.KT. Level 4: research.
 
-**Definition.** Kasprzak builds the deformation A(Θ) inside the crossed product B = A ⋊ ℝⁿ, so that B is also the crossed product of A(Θ) by ℝⁿ (our own). A(Θ) is the Landstad algebra of B for the dual action twisted by the cocycle of Θ. It consists of the fixed multipliers x with t ↦ uₜxuₜ\* norm continuous and fxg ∈ B for f, g in C\*(ℝⁿ).
+**Definition.** The Rieffel deformation A(Θ) of a C\*-algebra A with an action of ℝⁿ depends on a real skew matrix Θ. Kasprzak builds A(Θ) inside the multipliers of the crossed product B = A ⋊ ℝⁿ. It consists of the multipliers fixed by the dual action twisted by Θ, with continuity conditions that we omit.
 
-**Problem.** For every action of ℝⁿ, the deformed algebra has the same K-groups: K₀(A(Θ)) ≅ K₀(A) and K₁(A(Θ)) ≅ K₁(A). For example, each noncommutative torus, a Rieffel deformation of C(𝕋²), has K₀ ≅ K₁ ≅ ℤ².
+**Problem.** For every action of ℝⁿ on a C\*-algebra A, the Rieffel deformation has the same K-groups: K₀(A(Θ)) ≅ K₀(A) and K₁(A(Θ)) ≅ K₁(A). For example, each noncommutative torus, a Rieffel deformation of C(𝕋²), has K₀ ≅ K₁ ≅ ℤ².
 
-**How the definition helps.** A and A(Θ) share the crossed product B by ℝⁿ, and Connes’ Thom isomorphism says such a crossed product shifts K-theory by n degrees modulo 2. So Kᵢ(A) ≅ K<sub>i+n</sub>(B) ≅ Kᵢ(A(Θ)) (our own). The remaining work is the comparison of Kasprzak’s algebra with Rieffel’s.
+**How the definition helps.** Kasprzak’s construction makes B also the crossed product of A(Θ) by ℝⁿ (our own). Connes’ Thom isomorphism says that a crossed product by ℝⁿ shifts K-theory by n degrees modulo 2. So Kᵢ(A) ≅ K<sub>i+n</sub>(B) ≅ Kᵢ(A(Θ)) (our own). The remaining work is the comparison of Kasprzak’s algebra with Rieffel’s.
 
 **Paper or page:** [On q-tensor products of Cuntz algebras](https://arxiv.org/abs/2112.06690), [On q-tensor products of Cuntz algebras](https://arxiv.org/abs/2112.06690). It says: “For a C\*-algebra 𝒜 one has K₀(𝒜\_Θ) = K₀(𝒜) and K₁(𝒜\_Θ)=K₁(𝒜).”
 
@@ -2953,11 +2953,11 @@
 
 *True by definition. Confidence: medium.* MSC 46L65 (Quantizations, deformations for selfadjoint operator algebras), 46L05. arXiv math.OA. Level 4: research.
 
-**Definition.** A C\*-algebra C is nuclear if its algebraic tensor product with every C\*-algebra has a unique C\*-norm. For C with an action of ℝⁿ, this holds exactly when C ⋊ ℝⁿ is nuclear (our own).
+**Definition.** A C\*-algebra is nuclear if its algebraic tensor product with every C\*-algebra has a unique C\*-norm. The Rieffel deformation A(Θ) of a C\*-algebra A with an action of ℝⁿ twists the product of A by a real skew matrix Θ.
 
 **Problem.** The Rieffel deformation A(Θ) is nuclear if and only if A is nuclear.
 
-**How the definition helps.** Nuclearity passes from C to C ⋊ ℝⁿ because ℝⁿ is amenable, and back by Takai duality, since (C ⋊ ℝⁿ) ⋊ ℝⁿ ≅ C ⊗ 𝒦 (our own). Kasprzak’s construction gives A and A(Θ) the same crossed product by ℝⁿ, so each is nuclear exactly when that crossed product is (our own).
+**How the definition helps.** Kasprzak’s construction gives A and A(Θ) the same crossed product by ℝⁿ (our own). A C\*-algebra C with an action of ℝⁿ is nuclear exactly when C ⋊ ℝⁿ is nuclear (our own). Nuclearity passes from C to C ⋊ ℝⁿ because ℝⁿ is amenable (our own). It passes back by Takai duality, since (C ⋊ ℝⁿ) ⋊ ℝⁿ ≅ C ⊗ 𝒦 (our own).
 
 **Paper or page:** [On q-tensor products of Cuntz algebras](https://arxiv.org/abs/2112.06690). It says: “A C\*-algebra 𝒜\_Θ is nuclear if and only if 𝒜 is nuclear.”
 
@@ -2971,7 +2971,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 46L65 (Quantizations, deformations for selfadjoint operator algebras), 53D50. arXiv math.OA, math.SG. Level 4: research.
 
-**Definition.** A strict deformation quantization on the values ħ = 1/N gives, for each N, a linear adjoint-preserving map Qħ from a dense Poisson \*-algebra of functions into a C\*-algebra generated by its image. As N → ∞, norms, products and commutators must become classical: ‖Qħ(f)‖ → ‖f‖∞, ‖Qħ(f)Qħ(g) − Qħ(fg)‖ → 0 and ‖\[Qħ(f),Qħ(g)\]/(iħ) − Qħ({f,g})‖ → 0.
+**Definition.** A strict deformation quantization on the values ħ = 1/N gives, for each N, a C\*-algebra and a linear adjoint-preserving map Qħ into it. The map is defined on a dense Poisson \*-algebra of functions, and its image generates the C\*-algebra. As N → ∞, norms, products and commutators must become classical: ‖Qħ(f)‖ → ‖f‖∞, ‖Qħ(f)Qħ(g) − Qħ(fg)‖ → 0 and ‖\[Qħ(f),Qħ(g)\]/(iħ) − Qħ({f,g})‖ → 0.
 
 **Problem.** The 2-sphere has a strict deformation quantization with ħ = 1/N, by Bordemann, Meinrenken and Schlichenmaier. Each algebra is the algebra of (N + 1) × (N + 1) matrices, made of Berezin–Toeplitz operators on holomorphic sections of the N-th power of a line bundle.
 
@@ -2991,11 +2991,11 @@
 
 *True by definition. Confidence: medium.* MSC 46L65 (Quantizations, deformations for selfadjoint operator algebras), 46L85. arXiv math.OA. Level 4: research.
 
-**Definition.** Rieffel deformation by a real skew matrix Θ twists the product of an algebra A with a torus action by a phase. For a in the spectral subspace A(p) of elements transforming by the character p ∈ ℤⁿ, and b ∈ A(q), the new product is exp(2πi⟨Θp,q⟩)ab. The deformed algebra A(Θ) is the completion of the span of these subspaces in the Rieffel norm.
+**Definition.** Let the torus 𝕋ⁿ act on a C\*-algebra A, and let A(p) be the elements that transform by the character p ∈ ℤⁿ. Rieffel deformation by a real skew matrix Θ replaces the product ab of a ∈ A(p) and b ∈ A(q) by exp(2πi⟨Θp,q⟩)ab. The deformed algebra A(Θ) is the completion of the span of the subspaces A(p) in a suitable C\*-norm.
 
 **Problem.** The torus action passes to A(Θ), and deforming A(Θ) by −Θ gives back A. The identity map on spectral subspaces is an equivariant \*-isomorphism from A to the deformation of A(Θ) by −Θ.
 
-**How the definition helps.** The phases for Θ and −Θ cancel, so deforming twice gives back the product of A on each pair of spectral subspaces, which the torus action still labels. For the norms, a faithful representation π of A gives a faithful twisted representation πΘ, and twisting again by −Θ returns π (our own summary).
+**How the definition helps.** The phases for Θ and −Θ cancel, so deforming twice gives back the product of A on each pair of spectral subspaces A(p) and A(q). The torus action still labels these subspaces in A(Θ). For the norms, a faithful representation π of A gives a faithful twisted representation πΘ, and twisting again by −Θ returns π (our own summary).
 
 **Paper or page:** [On q-tensor products of Cuntz algebras](https://arxiv.org/abs/2112.06690), [On q-tensor products of Cuntz algebras](https://arxiv.org/abs/2112.06690). It says: “The mapping id : 𝒜 → (𝒜\_Θ)<sub>−Θ</sub> is an equivariant \*-isomorphism.”
 
@@ -3009,11 +3009,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L65 (Quantizations, deformations for selfadjoint operator algebras), 46L67. arXiv math.OA. Level 4: research.
 
-**Definition.** An adjoint-invariant convolution semigroup on 𝔾 is a weak-\* continuous family of states μₜ, t ≥ 0, with μ₀ the counit and μₛ⋆μₜ = μₛ₊ₜ. Each μₜ is unchanged by the adjoint action of Γ, so convolution by μₜ commutes with the Γ-action that builds the Rieffel deformation (our own).
+**Definition.** Let Γ be an abelian closed subgroup of a locally compact quantum group 𝔾. A convolution semigroup on 𝔾 is a weak-\* continuous family of states μₜ, t ≥ 0, with μ₀ the counit and μₛ⋆μₜ = μₛ₊ₜ. It is adjoint-invariant if the adjoint action of Γ leaves each μₜ unchanged.
 
-**Problem.** Weak-\* continuous convolution semigroups of states on 𝔾 that are invariant under the adjoint action of Γ correspond one to one with those on its Rieffel deformation (Skalski–Viselter).
+**Problem.** The adjoint-invariant convolution semigroups on 𝔾 correspond one to one with those on its Rieffel deformation by a cocycle on the dual of Γ.
 
-**How the definition helps.** Convolution by an invariant state commutes with the Γ-action, so it extends to the crossed product and restricts to the deformed algebra, as the quote says. Restriction respects composition, so semigroups go to semigroups, and deforming back with the conjugate cocycle gives the inverse (our own). The remaining work shows that the restricted maps are again convolutions by states (our own).
+**How the definition helps.** Convolution by an invariant state commutes with the Γ-action that builds the Rieffel deformation (our own). So it extends to the crossed product and restricts to the deformed algebra, as the quote says. Restriction respects composition, so semigroups go to semigroups, and deforming back with the conjugate cocycle gives the inverse (our own). The remaining work shows that the restricted maps are again convolutions by states (our own).
 
 **Paper or page:** [Convolution semigroups on Rieffel deformations of locally compact quantum groups](https://arxiv.org/abs/2311.04630), [Convolution semigroups on Rieffel deformations of locally compact quantum groups](https://arxiv.org/abs/2311.04630). It says: “Then the canonical completely positive ‘extension’ S̃ of S to the crossed product A ⋊\_ρ Γ is non-degenerate and preserves the algebra A<sup>Ψ</sup>, and the respective restriction S<sup>Ψ</sup>: A<sup>Ψ</sup> → A<sup>Ψ</sup> is a completely positive map of norm 1.”
 
@@ -3027,7 +3027,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 60B15. arXiv math.OA, math.QA. Level 4: research.
 
-**Definition.** An idempotent state φ on a compact quantum group is one with φ⋆φ = φ. It is a Haar idempotent when it is the Haar state of a quantum subgroup H, pulled back along C(G) → C(H). Its null space, the f with φ(f\*f) = 0, is always a left ideal, and dividing it out gives C(H) when it is two-sided.
+**Definition.** An idempotent state φ on a compact quantum group is one with φ⋆φ = φ. It is a Haar idempotent when it is the Haar state of a quantum subgroup H, pulled back along C(G) → C(H). Its null space is the set of f with φ(f\*f) = 0, which is always a left ideal.
 
 **Problem.** An idempotent state on a compact quantum group is the Haar state of a quantum subgroup exactly when its null space is a two-sided ideal. Not every idempotent state has this property, as Pal's example on the Kac–Paljutkin quantum group shows.
 
@@ -3047,9 +3047,9 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 58B32. arXiv math.OA, math.QA. Level 4: research.
 
-**Definition.** An action α of a compact quantum group on B preserves the state ψ if (ψ⊗id)α(b) = ψ(b)1 for all b ∈ B, so it acts unitarily on L²(B,ψ) (our own). A ψ-preserving action is universal if every other ψ-preserving action comes from it by a unique compact quantum group morphism.
+**Definition.** An action α of a compact quantum group on a C\*-algebra B preserves a state ψ if (ψ⊗id)α(b) = ψ(b)1 for all b ∈ B. A ψ-preserving action is universal if every other ψ-preserving action comes from it by a unique compact quantum group morphism. The acting quantum group is then the quantum automorphism group of (B, ψ).
 
-**Problem.** For every finite-dimensional C\*-algebra B with a faithful state ψ, a universal compact quantum group acting on B and preserving ψ exists. Without the condition on ψ, the matrix algebra Mₙ with n ≥ 2 has no universal compact quantum group acting on it.
+**Problem.** Every finite-dimensional C\*-algebra B with a faithful state ψ has a quantum automorphism group. Without the condition on ψ, the matrix algebra Mₙ with n ≥ 2 has no universal action of a compact quantum group.
 
 **How the definition helps.** Preserving ψ makes every action unitary on the fixed finite-dimensional space L²(B,ψ), so the universal object is a quotient of a universal unitary quantum group (our own). Without ψ, Wang showed that the actions on Mₙ have no final object (our own). For B = ℂⁿ no state is needed, since Sₙ⁺ is universal and preserves the uniform state (our own).
 
@@ -3065,7 +3065,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 18M05. arXiv math.OA, math.QA. Level 4: research.
 
-**Definition.** Two compact quantum groups are monoidally equivalent if their finite-dimensional unitary representation categories are equivalent as C\*-tensor categories. Then they have matching irreducible representations with the same tensor product multiplicities, even when one function algebra is commutative and the other is not (our own).
+**Definition.** Two compact quantum groups are monoidally equivalent if their finite-dimensional unitary representation categories are equivalent as C\*-tensor categories. The fusion rules of a compact quantum group are the multiplicities of irreducible representations in tensor products of irreducible representations.
 
 **Problem.** The quantum permutation group S₄⁺ is monoidally equivalent to SO(3), though C(S₄⁺) is not commutative. So S₄⁺ has the fusion rules of SO(3), and properties of discrete duals that depend only on the tensor category pass between them.
 
@@ -3109,7 +3109,7 @@
 
 **Paper or page:** [Convergence of Fourier truncations for compact quantum groups and finitely generated groups](https://arxiv.org/abs/2210.00387). It says: “Assume that (𝒜,Δ) is in reduced form, that is, its Haar state is faithful.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Closure under holomorphic functional calculus preserves operator K-theory
 
@@ -3117,7 +3117,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 58B34, 46H30. arXiv math.OA, math.KT. Level 4: research.
 
-**Definition.** A dense subalgebra 𝒜 of a C\*-algebra A is closed under holomorphic functional calculus if f(a) ∈ 𝒜 whenever a ∈ 𝒜 and f is holomorphic near the spectrum of a. So idempotents and inverses made from elements of 𝒜 by contour integrals stay in 𝒜 (our own), as for C∞(M) inside C(M).
+**Definition.** Let 𝒜 be a dense subalgebra of a C\*-algebra A. It is closed under holomorphic functional calculus if f(a) ∈ 𝒜 for every a ∈ 𝒜 and every f holomorphic near the spectrum of a. An example is C∞(M) inside C(M) for a compact manifold M (our own).
 
 **Problem.** Suppose 𝒜 and all its matrix algebras are closed under holomorphic functional calculus in the matrix algebras of A. Then the inclusion gives K₀(𝒜) ≅ K₀(A), and likewise for K₁, so cyclic cocycles on 𝒜 pair with all of the K-theory of A.
 
@@ -3127,7 +3127,7 @@
 
 **Paper or page:** [Finitely Summable K-homology, the Index Pairing, and Cantor Minimal Systems](https://arxiv.org/abs/2505.24135). It says: “for each n, Mₙ(𝒜) is closed under the holomorphic functional calculus in Mₙ(A) so that ι\*:K\*(𝒜) → K\*(A) is an isomorphism”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Stabilizing by the compact operators makes algebraic and topological K-theory agree
 
@@ -3135,11 +3135,11 @@
 
 *Rules out counterexamples.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 19D50. arXiv math.KT, math.OA. Level 4: research.
 
-**Definition.** The stabilization of a C\*-algebra A is A ⊗ 𝒦, its spatial tensor product with the compact operators 𝒦 on a separable infinite-dimensional Hilbert space. The room for infinitely many copies of A removes algebraic invariants, such as the determinant, that topological K-theory cannot see (our own).
+**Definition.** The stabilization of a C\*-algebra A is A ⊗ 𝒦, its spatial tensor product with the compact operators 𝒦 on a separable infinite-dimensional Hilbert space.
 
 **Problem.** For every C\*-algebra A and every n ≥ 0, the natural map Kₙᵃˡᵍ(A ⊗ 𝒦) → Kₙ(A ⊗ 𝒦) is an isomorphism.
 
-**How the definition helps.** On stable C\*-algebras algebraic K-theory is split exact, by the excision theorem of Suslin and Wodzicki (our own). Higson's theorem makes stable split-exact functors homotopy invariant, so the two theories agree (our own). Without stabilization the theorem fails: K₁ᵃˡᵍ(ℂ) = ℂˣ through the determinant, but K₁(ℂ) = 0 (our own).
+**How the definition helps.** The functor A ↦ Kₙᵃˡᵍ(A ⊗ 𝒦) is stable by construction, and it is split exact by the excision theorem of Suslin and Wodzicki (our own). Higson’s theorem makes stable split-exact functors homotopy invariant, so the two theories agree (our own). Without stabilization the theorem fails: K₁ᵃˡᵍ(ℂ) = ℂˣ through the determinant, but K₁(ℂ) = 0 (our own).
 
 **Wikipedia:** [Karoubi conjecture](https://en.wikipedia.org/wiki/Karoubi_conjecture). It says: “the Karoubi conjecture was a conjecture by Max Karoubi that the algebraic and topological K-theories coincide on C\* algebras spatially tensored with the algebra of compact operators.”
 
@@ -3154,11 +3154,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 46L55. arXiv math.OA, math.KT. Level 4: research.
 
-**Definition.** The Pimsner–Voiculescu Toeplitz algebra of an automorphism α of A is generated by a ⊗ 1 and au ⊗ S for a ∈ A. Here u implements α and S is the unilateral shift. It is an extension of A ⋊α ℤ by A ⊗ 𝒦, and it has the same K-theory as A (our own).
+**Definition.** The Pimsner–Voiculescu Toeplitz algebra of an automorphism α of a C\*-algebra A is generated by a ⊗ 1 and au ⊗ S for a ∈ A. Here u is the unitary in A ⋊α ℤ that implements α, and S is the unilateral shift.
 
-**Problem.** For every automorphism α of a C\*-algebra A there is a six-term exact sequence K₀(A) → K₀(A) → K₀(A ⋊α ℤ) → K₁(A) → K₁(A) → K₁(A ⋊α ℤ) → K₀(A). The maps from K∗(A) to K∗(A) are 1 − α∗.
+**Problem.** Let α be an automorphism of a C\*-algebra A, and put B = A ⋊α ℤ. Then K₀(A) → K₀(A) → K₀(B) → K₁(A) → K₁(A) → K₁(B) → K₀(A) is exact, with maps 1 − α∗ from K∗(A) to K∗(A).
 
-**How the definition helps.** The six-term sequence of this extension has K∗(A ⊗ 𝒦) = K∗(A) for the ideal and K∗(A) for the middle algebra (our own). Under these identifications, the map from the ideal to the middle algebra is 1 − α∗ (our own).
+**How the definition helps.** The Pimsner–Voiculescu Toeplitz algebra is an extension of A ⋊α ℤ by A ⊗ 𝒦, and it has the same K-theory as A (our own). So the six-term sequence of this extension has K∗(A ⊗ 𝒦) = K∗(A) for the ideal and K∗(A) for the middle algebra (our own). Under these identifications, the map from the ideal to the middle algebra is 1 − α∗ (our own).
 
 **Paper or page:** [Finitely Summable K-homology, the Index Pairing, and Cantor Minimal Systems](https://arxiv.org/abs/2505.24135). It says: “For a C\*-algebra A and an action α ∈ Aut(A) there is a Pimsner-Voiculescu exact sequence in K-homology for the crossed product A ⋊φ ℤ”
 
@@ -3172,9 +3172,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 19K35, 46L08. arXiv math.OA, math.KT. Level 4: research.
 
-**Definition.** An A-correspondence is a right Hilbert A-module E with a left action of A by adjointable operators. When A is separable, E is countably generated and A acts by compact operators, the pair (E, 0) is a Kasparov cycle, so E itself gives a class \[E\] in KK(A,A).
+**Definition.** An A-correspondence is a right Hilbert A-module E with a left action of A by adjointable operators. Suppose A is separable, E is countably generated and A acts by compact operators. Then (E, 0) is a Kasparov cycle, so E gives a class \[E\] in KK(A,A), which acts on K∗(A) by the Kasparov product.
 
-**Problem.** Let A be separable and act on a countably generated E injectively and by compact operators. Then there is a six-term exact sequence K₀(A) → K₀(A) → K₀(𝒪(E)) → K₁(A) → K₁(A) → K₁(𝒪(E)) → K₀(A). The maps from K∗(A) to K∗(A) are 1 − \[E\], the identity minus the Kasparov product with \[E\].
+**Problem.** Let a separable C\*-algebra A act injectively and by compact operators on a countably generated A-correspondence E, with Cuntz–Pimsner algebra 𝒪(E). Then K₀(A) → K₀(A) → K₀(𝒪(E)) → K₁(A) → K₁(A) → K₁(𝒪(E)) → K₀(A) is exact, with maps 1 − \[E\] from K∗(A) to K∗(A).
 
 **How the definition helps.** Pimsner's Toeplitz extension has quotient 𝒪(E), and its ideal and middle algebra are both KK-equivalent to A (our own). Under these identifications, the map from the ideal to the middle algebra is 1 − \[E\], which gives the sequence (our own).
 
@@ -3190,11 +3190,11 @@
 
 *True by definition.* MSC 46L85 (Noncommutative topology), 46L08. arXiv math.OA. Level 4: research.
 
-**Definition.** The primitive ideal space Prim(A) is the set of kernels of irreducible representations, with the hull–kernel topology: its closed sets are the primitive ideals that contain a given ideal. So the space and its topology are read off from the lattice of ideals alone (our own).
+**Definition.** The primitive ideal space Prim(A) of a C\*-algebra A is the set of kernels of its irreducible representations. It carries the hull–kernel topology: each closed set consists of the primitive ideals that contain a given ideal.
 
 **Problem.** Morita equivalent C\*-algebras have homeomorphic primitive ideal spaces. For locally compact Hausdorff X,Y, Morita equivalence of C₀(X) and C₀(Y) therefore implies X ≅ Y and C₀(X) ≅ C₀(Y).
 
-**How the definition helps.** Rieffel's correspondence gives a lattice isomorphism of ideals between Morita equivalent algebras, and induction matches the primitive ideals (our own). Since the topology is defined only through ideals, this is a homeomorphism (our own). For commutative algebras Prim(C₀(X)) is X, so Morita equivalence gives X ≅ Y (our own).
+**How the definition helps.** The hull–kernel topology is defined through containment of ideals alone (our own). Rieffel’s correspondence gives a lattice isomorphism of ideals between Morita equivalent algebras, and induction of representations matches the primitive ideals (our own). So this matching of primitive ideals is a homeomorphism (our own). For commutative algebras Prim(C₀(X)) is X, so Morita equivalence gives X ≅ Y (our own).
 
 **Paper or page:** [The Rieffel Correspondence for Equivalent Fell Bundles](https://arxiv.org/abs/2309.12116). It says: “In particular, J ↦ X·J is a lattice isomorphism of ℐ(B) onto 𝒞(X) with inverse Y ↦ ⟨Y,Y⟩<sub>B</sub>, and K ↦ K·X is a lattice isomorphism of ℐ(A) onto 𝒞(X)”
 
@@ -3208,7 +3208,7 @@
 
 *True by definition.* MSC 46L85 (Noncommutative topology), 46L55, 58B34. arXiv math.OA. Level 4: research.
 
-**Definition.** For θ ≠ 0, A(θ) is the crossed product C(ℝ/ℤ) ⋊ θℤ, in which θ acts on the circle by rotation through 2πθ. So A(θ) comes from the line ℝ and two lattices, ℤ dividing it out and θℤ acting on the quotient (our own).
+**Definition.** For real θ ≠ 0, the noncommutative torus A(θ) is the crossed product C(ℝ/ℤ) ⋊ θℤ, in which θ rotates the circle ℝ/ℤ through the angle 2πθ. So A(θ) comes from the line ℝ and two lattices: ℤ divides it out and θℤ acts on the quotient (our own).
 
 **Problem.** Let nonzero real θ,η be related by η = (aθ+b)/(cθ+d) with an integer matrix of determinant ±1 and cθ+d ≠ 0. Then A(θ) and A(η) are Morita equivalent, in particular for η = 1/θ.
 
@@ -3229,11 +3229,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 46M05 (Tensor products in functional analysis), 46A32, 32A38. arXiv math.FA, math.CV. Level 4: research.
 
-**Definition.** For condensed complex vector spaces V and W, the liquid tensor product of their liquidifications L(V) and L(W) is L(V ⊗ W). On the spaces O(D) of germs of holomorphic functions near a closed disc D, it behaves like the completed tensor product of function spaces (our own).
+**Definition.** Condensed complex vector spaces are a substitute for topological vector spaces, and liquidification L is the left adjoint to the inclusion of the liquid ones. For condensed complex vector spaces V and W, the liquid tensor product of L(V) and L(W) is L(V ⊗ W). Let O(D) be the space of germs of holomorphic functions near a closed disc D.
 
-**Problem.** The k-fold liquid tensor product of O(D) is the space O(Dᵏ) of holomorphic functions on the open polydisc. For disjoint closed discs D₁ and D₂ in ℂ, the derived liquid tensor product of O(D₁) and O(D₂) over ℂ\[z\] is 0.
+**Problem.** The k-fold liquid tensor product of O(D) is O(Dᵏ), the space of germs of holomorphic functions near the closed polydisc Dᵏ. For disjoint closed discs D₁ and D₂ in ℂ, the derived liquid tensor product of O(D₁) and O(D₂) over ℂ\[z\] is 0.
 
-**How the definition helps.** Liquid tensor products of holomorphic function spaces give holomorphic functions on the product, so the k-fold product of O(D) is O(Dᵏ) (our own). Over ℂ\[z\], the derived product is computed by multiplication by z₁ − z₂ on O(D₁ × D₂) (our own). Disjoint discs make z₁ − z₂ invertible, so the result is 0 (our own).
+**How the definition helps.** On spaces such as O(D), the liquid tensor product agrees with the completed tensor product of function spaces, which gives the germs on the product (our own). Over ℂ\[z\], the derived product is computed by multiplication by z₁ − z₂ on O(D₁ × D₂) (our own). Disjoint discs make z₁ − z₂ invertible, so the result is 0 (our own).
 
 **nLab:** [gaseous vector space](https://ncatlab.org/nlab/show/gaseous+vector+space). It says: “tensor products of spaces of holomorphic or real-analytic functions behave correctly under the gaseous tensor product, but tensor products of spaces of C<sup>∞</sup>-functions are only correct under the liquid tensor product”
 
@@ -3248,7 +3248,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 46S10 (Functional analysis over fields other than ℝ or ℂ or the quaternions; non-Archimedean functional analysis), 46H25, 13J10. arXiv math.NT, math.FA. Level 4: research.
 
-**Definition.** Let A be a Banach ring with a norm-multiplicative, topologically nilpotent unit ϖ, ‖ϖ‖ ≤ 1, with compatible pⁿ-th roots of norm ‖ϖ‖<sup>(1/pⁿ)</sup>. The almost unit ball of a Banach A-module is its closed unit ball, with modules killed by all roots of ϖ treated as zero. This makes any two lattices with the same gauge norm equal.
+**Definition.** Let A be a Banach ring with a norm-multiplicative, topologically nilpotent unit ϖ, ‖ϖ‖ ≤ 1, with compatible pⁿ-th roots of norm ‖ϖ‖<sup>(1/pⁿ)</sup>. The almost unit ball of a Banach A-module is its closed unit ball, with modules killed by all roots of ϖ treated as zero.
 
 **Problem.** Taking almost unit balls equates submetric Banach A-modules and ϖ-adically complete, ϖ-torsion-free almost modules over the closed unit ball of A. The Banach module maps are contractions, and the almost unit ball determines the norm exactly.
 
@@ -3266,9 +3266,9 @@
 
 *Rules out counterexamples.* MSC 46S10 (Functional analysis over fields other than ℝ or ℂ or the quaternions; non-Archimedean functional analysis), 13J10, 13D09. arXiv math.AG, math.AC. Level 4: research.
 
-**Definition.** The derived solid tensor product is the solidification of the derived condensed tensor product, so products of copies of ℤ tensor to products again (our own reading of the condensed notes). A solid A-module complex M is derived I-complete if M → Rlimₙ(M ⊗ᴸ<sub>A</sub> A/Iⁿ) is an equivalence, using solid tensors.
+**Definition.** Solid modules are a class of condensed modules, and solidification is the left adjoint to their inclusion. The derived solid tensor product ⊗ᴸ is the solidification of the derived condensed tensor product. A complex M of solid A-modules is derived I-complete, for an ideal I of A, if M → Rlimₙ(M ⊗ᴸ<sub>A</sub> A/Iⁿ) is an equivalence.
 
-**Problem.** Let A be a commutative ring of finite type over ℤ and I an ideal. The derived solid tensor product over A of two bounded-below I-complete solid A-module complexes is again bounded below and I-complete. For instance, the derived solid tensor square of ℤₚ over ℤ is ℤₚ.
+**Problem.** Over a commutative ring A of finite type over ℤ, the derived solid tensor product of two bounded-below derived I-complete complexes is again derived I-complete. For instance, the derived solid tensor square of ℤₚ over ℤ is ℤₚ.
 
 **How the definition helps.** Since solid tensor products of products of ℤ are again products, completion is built in (our own reading of the condensed notes, Proposition 6.3). This removes the ordinary ℤₚ ⊗ ℤₚ over ℤ, which contains a nonzero ℚ-vector space and is not p-adically complete (our own). For a general ideal I, the cited corollary shows that completion at I is symmetric monoidal.
 

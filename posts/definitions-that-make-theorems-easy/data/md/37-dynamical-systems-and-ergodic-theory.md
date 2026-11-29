@@ -12,7 +12,7 @@
 
 **Paper or page:** [Improved Bounds For Some Asymptotic Formulas for Counting Words in Shift Spaces](https://arxiv.org/abs/2207.13898v5). It says: “All the cylinders form a countable clopen basis.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Subtracting the identity finds a fixed point on a closed interval
 
@@ -20,15 +20,15 @@
 
 *Rules out counterexamples.* MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37E05. arXiv math.DS. Level 1: early undergraduate.
 
-**Definition.** A closed bounded interval \[a, b\] includes its endpoints, so a self-map f satisfies f(a) ≥ a and f(b) ≤ b (our own). A fixed point of f is a point x with f(x) = x, that is, a zero of f(x) − x.
+**Definition.** A fixed point of a map f is a point x with f(x) = x. The displacement of f is the function f(x) − x, so the fixed points of f are the zeros of its displacement.
 
 **Problem.** Every continuous map from a nonempty closed bounded interval to itself has a fixed point.
 
-**How the definition helps.** The displacement f(x) − x is at least 0 at a and at most 0 at b, so the intermediate value theorem gives a zero (our own). On the open interval (0, 1), the map x ↦ (x + 1)/2 has no fixed point (our own).
+**How the definition helps.** A self-map f of \[a, b\] satisfies f(a) ≥ a and f(b) ≤ b, because the closed interval includes its endpoints (our own). So the displacement f(x) − x is at least 0 at a and at most 0 at b, and the intermediate value theorem gives a zero (our own). On the open interval (0, 1), the map x ↦ (x + 1)/2 has no fixed point (our own).
 
 **Paper or page:** [Brouwer's Fixed Point Theorem/One-Dimensional Version](https://proofwiki.org/wiki/Brouwer's_Fixed_Point_Theorem/One-Dimensional_Version). It says: “a continuous real function from a closed real interval to itself fixes some point of that interval.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unfolding makes corner hits rational
 
@@ -54,15 +54,15 @@
 
 *True by definition.* MSC 37B10 (Symbolic dynamics), 37B05. arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** The one-sided full shift, over a finite alphabet with at least two symbols, deletes the first symbol of each infinite sequence. Distinct sequences have distance 2⁻ᵏ, where k is the position of their first difference, counted from zero. So each shift moves the first difference one place forward and doubles the distance, until it reaches one.
+**Definition.** The one-sided full shift, over a finite alphabet with at least two symbols, deletes the first symbol of each infinite sequence. Distinct sequences have distance 2⁻ᵏ, where k is the position of their first difference, counted from zero.
 
 **Problem.** For every pair of distinct sequences, some nonnegative number of shifts makes their distance one. Every sequence has arbitrarily close neighbors that eventually reach this distance from it.
 
-**How the definition helps.** After k shifts the first difference sits at position zero, so the distance is one (our own). Changing one symbol at a late position gives arbitrarily close neighbors, which works because the alphabet has a second symbol.
+**How the definition helps.** Each shift moves the first difference one place toward the front and doubles the distance, so after k shifts it sits at position zero and the distance is one (our own). Changing one symbol at a late position gives arbitrarily close neighbors, which works because the alphabet has a second symbol.
 
 **Wikipedia:** [Expansive homeomorphism](https://en.wikipedia.org/wiki/Expansive_homeomorphism). It says: “such that, for any x ≠ y in X, there is an n ∈ ℕ such that d(fⁿ(x), fⁿ(y)) ≥ ε₀.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### All long graph walks give exactly the mixing shifts
 
@@ -78,7 +78,7 @@
 
 **Wikipedia:** [Subshift of finite type](https://en.wikipedia.org/wiki/Subshift_of_finite_type). It says: “It consists of sequences whose transitions between consecutive letters are only those allowed by the graph.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Closed shift spaces stay closed under sliding block codes
 
@@ -86,15 +86,15 @@
 
 *True by definition.* MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** A shift space is a closed subset of the full shift, all two-sided sequences over a finite alphabet with the product topology, that the left shift maps onto itself. Equivalently, it is the set of sequences that avoid a given list of finite blocks.
+**Definition.** The full shift is the space of all two-sided sequences over a finite alphabet, with the product topology. A shift space is a closed subset of the full shift that the left shift maps onto itself. A sliding block code is a continuous map from a shift space to a full shift that commutes with the left shift.
 
-**Problem.** A continuous map that commutes with the left shift is a sliding block code. The image of a shift space under such a code is again a shift space.
+**Problem.** The image of a shift space under a sliding block code is again a shift space.
 
 **How the definition helps.** The full shift is compact, so a shift space is compact and its continuous image is compact, hence closed. The image is unchanged by the shift because the code commutes with it.
 
 **Wikipedia:** [Shift space](https://en.wikipedia.org/wiki/Shift_space). It says: “An equivalent way to define a shift space is to take a set of forbidden patterns”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite forbidden words make violations detectable in open sets
 
@@ -102,7 +102,7 @@
 
 *Rules out counterexamples.* MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** A two-sided shift space is the set of all sequences over a finite alphabet in which no word from a given list of forbidden finite words appears anywhere. A cylinder, the set of sequences showing a given block at a given position, is open, so one forbidden word excludes whole open sets (our own).
+**Definition.** A two-sided shift space is the set of all sequences over a finite alphabet in which no word from a given list of forbidden finite words appears anywhere. A cylinder is the set of sequences that show a given block at a given position, and the cylinders are the basic open sets (our own).
 
 **Problem.** A set of two-sided sequences is a shift space exactly when it is closed and invariant under shifts in both directions.
 
@@ -110,7 +110,7 @@
 
 **Wikipedia:** [Shift space](https://en.wikipedia.org/wiki/Shift_space). It says: “the set of all infinite patterns that do not contain any forbidden finite pattern of F.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fixed blocks make the full shift mix
 
@@ -126,7 +126,7 @@
 
 **Paper or page:** [Improved Bounds For Some Asymptotic Formulas for Counting Words in Shift Spaces](https://arxiv.org/abs/2207.13898v5). It says: “All the cylinders form a countable clopen basis.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Overlapping blocks turn finite rules into a directed graph
 
@@ -134,15 +134,15 @@
 
 *True by definition.* MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** Let a shift of finite type forbid a finite list of words, each of length at most m + 1, with m ≥ 1. The higher block code replaces each letter by the length-m block starting there, so each forbidden word fits inside two consecutive blocks.
+**Definition.** A shift of finite type is the set of sequences over a finite alphabet that avoid a finite list of forbidden words. Let each forbidden word have length at most m + 1, with m ≥ 1. The higher block code replaces each letter by the block of length m that starts there.
 
-**Problem.** The block code gives a reversible, continuous correspondence between the original shift and a shift whose rules test only adjacent pairs. The correspondence respects each shift step.
+**Problem.** The higher block code is a reversible, continuous correspondence between the original shift and a shift whose rules test only adjacent pairs. It respects each shift step.
 
 **How the definition helps.** Consecutive blocks must overlap in m − 1 letters and together contain no forbidden word, which is a test on adjacent pairs (our own). Every forbidden word fits in a window of m + 1 letters, so the pair tests catch them all (our own). Reading each block's first letter reverses the code, and both directions use finitely many letters per position (our own).
 
 **Wikipedia:** [Subshift of finite type](https://en.wikipedia.org/wiki/Subshift_of_finite_type). It says: “Up to a local recoding of letters, every subshift of finite type can be described by such a directed graph.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ternary addresses turn a Cantor map into the full shift
 
@@ -150,15 +150,15 @@
 
 *True by definition.* MSC 37B10 (Symbolic dynamics), 37E05. arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** Each point of the middle-thirds Cantor set has a unique base-three expansion with digits 0 and 2 only, its ternary address. Let T(x) = 3x on the left third and 3x − 2 on the right third, so T shifts the expansion one place and drops the first digit (our own).
+**Definition.** The ternary address of a point of the middle-thirds Cantor set is its unique base-three expansion with digits 0 and 2 only. The map T sends x to 3x on the left third and to 3x − 2 on the right third (our own).
 
 **Problem.** The ternary address matches T with the one-sided full shift, which deletes the first symbol of an infinite sequence. This correspondence is continuous and has a continuous inverse.
 
-**How the definition helps.** Multiplying by three moves the first digit before the point, and the branch formula subtracts it (our own). The work lies in showing that the nested Cantor intervals give a continuous bijection with continuous inverse between points and addresses (our own).
+**How the definition helps.** Multiplying by three moves the first digit before the point, and the branch formula subtracts it, so T drops the first digit of the address (our own). The work lies in showing that the nested Cantor intervals give a continuous bijection with continuous inverse between points and addresses (our own).
 
 **Paper or page:** [Cantor Space as Countably Infinite Product](https://proofwiki.org/wiki/Cantor_Space_as_Countably_Infinite_Product). It says: “Then A is homeomorphic to the Cantor space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Continuous maps give bijective cellular automata local inverses
 
@@ -166,11 +166,11 @@
 
 *True by definition.* MSC 37B15 (Dynamical aspects of cellular automata), 68Q80. arXiv math.DS, nlin.CG. Level 2: later undergraduate.
 
-**Definition.** A cellular automaton is a continuous map of the full shift, the two-sided sequences over a finite alphabet with the product topology, that commutes with the left shift. By the Curtis–Hedlund–Lyndon theorem, this is the same as applying one rule at each cell using a fixed finite window.
+**Definition.** A cellular automaton is a continuous map of the full shift to itself that commutes with the left shift. The full shift is the space of two-sided sequences over a finite alphabet, with the product topology.
 
-**Problem.** If a cellular automaton is a bijection, its inverse is also a cellular automaton.
+**Problem.** If a cellular automaton is a bijection, its inverse is also a cellular automaton. So the inverse applies one rule at each cell using a fixed finite window.
 
-**How the definition helps.** A continuous bijection of the compact Hausdorff full shift has a continuous inverse, and the inverse commutes with the shift because the forward map does. So the inverse is a cellular automaton, and Curtis–Hedlund–Lyndon gives its finite window. A forward window gives no direct inverse window.
+**How the definition helps.** A continuous bijection of the compact Hausdorff full shift has a continuous inverse, and the inverse commutes with the shift because the forward map does. So the inverse is a cellular automaton. The Curtis–Hedlund–Lyndon theorem says that every cellular automaton applies one rule at each cell using a fixed finite window. A forward window gives no direct inverse window.
 
 **Wikipedia:** [Curtis–Hedlund–Lyndon theorem](https://en.wikipedia.org/wiki/Curtis%E2%80%93Hedlund%E2%80%93Lyndon_theorem). It says: “It follows by a compactness argument that the function mapping each configuration to its predecessor is itself continuous in the shift space, and it is clearly also shift-invariant.”
 
@@ -184,7 +184,7 @@
 
 *True by definition. Confidence: medium.* MSC 37B20 (Notions of recurrence and recurrent behavior in topological dynamical systems). arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** A point x is recurrent if it lies in its own ω-limit set, the set of limits of its iterates at times tending to infinity. A minimal set is a nonempty closed set that f maps into itself and that contains no smaller such set.
+**Definition.** For a continuous map f, the ω-limit set ω(x) is the set of limits of the iterates of x at times tending to infinity. A point x is recurrent if x lies in ω(x). A minimal set is a nonempty closed set that f maps into itself and that contains no smaller such set.
 
 **Problem.** Every continuous map from a nonempty compact metric space to itself has a recurrent point. In fact, every point in a minimal set is recurrent.
 
@@ -192,7 +192,7 @@
 
 **Wikipedia:** [Recurrent point](https://en.wikipedia.org/wiki/Recurrent_point). It says: “A point x ∈ X is said to be recurrent (for f) if x ∈ ω(x), i.e. if x belongs to its ω-limit set.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nested tails give compact and nonempty ω-limit sets
 
@@ -208,7 +208,7 @@
 
 **Wikipedia:** [Limit set](https://en.wikipedia.org/wiki/Limit_set). It says: “Both sets are f-invariant, and if X is compact, they are compact and nonempty.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Shifting the sequence makes limit sets invariant
 
@@ -216,15 +216,15 @@
 
 *True by definition.* MSC 37B20 (Notions of recurrence and recurrent behavior in topological dynamical systems), 34C05. arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** For a flow Φ on a metric space, the ω-limit set of x is the set of limits of Φₜₙ(x) along times tₙ tending to infinity. Adding a fixed time s to every tₙ keeps the times tending to infinity.
+**Definition.** For a flow Φ on a metric space, the ω-limit set of x is the set of limits of Φₜₙ(x) along times tₙ tending to infinity.
 
 **Problem.** For a continuous flow defined for every real time, every time map takes the ω-limit set onto itself.
 
-**How the definition helps.** If Φₜₙ(x) tends to y, then Φₛ(Φₜₙ(x)), the position at time tₙ + s, tends to Φₛ(y) by continuity and the flow law (our own). So Φₛ maps the ω-limit set into itself. Applying this with −s gives the reverse inclusion (our own).
+**How the definition helps.** If Φₜₙ(x) tends to y, then the times tₙ + s still tend to infinity. The position at time tₙ + s is Φₛ(Φₜₙ(x)), which tends to Φₛ(y) by continuity and the flow law (our own). So Φₛ maps the ω-limit set into itself. Applying this with −s gives the reverse inclusion (our own).
 
 **Wikipedia:** [Limit set](https://en.wikipedia.org/wiki/Limit_set). It says: “Both sets are f-invariant”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Flow maps compose because time shifts preserve autonomous solutions
 
@@ -232,15 +232,15 @@
 
 *True by definition.* MSC 37C10 (Dynamics induced by flows and semiflows), 34A12. arXiv math.DS, math.CA. Level 2: later undergraduate.
 
-**Definition.** For an autonomous equation x′ = f(x), whose right side does not depend on time, the flow map Φₜ sends each state to the state reached after time t. Because time does not appear, a solution shifted in time is again a solution (our own).
+**Definition.** For an autonomous equation x′ = f(x), whose right side does not depend on time, the flow map Φₜ sends each state to the state reached after time t.
 
 **Problem.** If the equation has unique solutions for all real times, Φₜ ∘ Φₛ = Φₜ₊ₛ and Φ₋ₜ is the inverse of Φₜ.
 
-**How the definition helps.** As functions of t, both Φₜ(Φₛ(x)) and Φₜ₊ₛ(x) solve the equation and start at Φₛ(x), so uniqueness makes them equal (our own). Setting s = −t gives the inverse, since Φ₀ leaves every state unchanged.
+**How the definition helps.** Because time does not appear in the equation, a solution shifted in time is again a solution (our own). So, as functions of t, both Φₜ(Φₛ(x)) and Φₜ₊ₛ(x) solve the equation and start at Φₛ(x), and uniqueness makes them equal (our own). Setting s = −t gives the inverse, since Φ₀ leaves every state unchanged.
 
 **nLab:** [flow of a vector field](https://ncatlab.org/nlab/show/flow+of+a+vector+field). It says: “This yields an action of the additive group (ℝ,+) of real numbers”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A full return makes cycle stability a fixed point test
 
@@ -256,7 +256,7 @@
 
 **Wikipedia:** [Periodic point](https://en.wikipedia.org/wiki/Periodic_point). It says: “that it is attractive if \|fₙ′\| &lt; 1,”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A Lyapunov function that never rises keeps nearby points nearby
 
@@ -264,15 +264,15 @@
 
 *True by definition. Confidence: medium.* MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics). arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** On a compact interval, a Lyapunov function for a fixed point p is a continuous V that is zero at p and positive elsewhere. It does not increase along the map near p, that is, V(f(x)) ≤ V(x), and its low sublevel sets trap orbits near p (our own).
+**Definition.** On a compact interval, a Lyapunov function for a fixed point p of a map f is a continuous function V that is zero at p and positive elsewhere. It must not increase along the map near p, that is, V(f(x)) ≤ V(x) for x near p (our own).
 
-**Problem.** A continuous interval self-map with such a Lyapunov function has a stable fixed point at p. Every sufficiently close starting point stays as close to p as prescribed.
+**Problem.** A continuous interval self-map with a Lyapunov function for the fixed point p is stable at p. Every sufficiently close starting point stays as close to p as prescribed.
 
 **How the definition helps.** Outside each small neighborhood of p, compactness gives V a positive minimum (our own). So a low enough sublevel set lies in that neighborhood, where V does not increase (our own). An orbit starting there cannot raise V and stays there, and continuity puts every close enough point there (our own).
 
 **Wikipedia:** [Lyapunov function](https://en.wikipedia.org/wiki/Lyapunov_function). It says: “If V is a Lyapunov function, then the equilibrium is Lyapunov stable.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A slope away from unit magnitude decides fixed point stability
 
@@ -280,7 +280,7 @@
 
 *Rules out counterexamples.* MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37E05. arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** A fixed point p of a differentiable real map is hyperbolic if the slope at p has absolute value different from 1. For a continuously differentiable map, each step near p then shrinks or stretches the distance to p by a factor bounded away from 1 (our own).
+**Definition.** A fixed point p of a differentiable real map is hyperbolic if the slope at p has absolute value different from 1.
 
 **Problem.** For a continuously differentiable interval map, nearby points approach a hyperbolic fixed point if its slope has magnitude below 1. Above 1, every sufficiently close point other than the fixed point eventually leaves a fixed neighborhood of it.
 
@@ -288,7 +288,7 @@
 
 **Wikipedia:** [Periodic point](https://en.wikipedia.org/wiki/Periodic_point). It says: “a periodic point is hyperbolic if \|fₙ′\| ≠ 1,”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A transverse fixed point survives small parameter changes
 
@@ -296,15 +296,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37E05. arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** A fixed point is transverse if the graph of f crosses the diagonal there with a different slope, that is, the displacement f(x) − x has nonzero derivative. A crossing, unlike a touching, cannot disappear under a small push (our own).
+**Definition.** A fixed point of a differentiable map f is transverse if the graph of f crosses the diagonal there with a different slope. That is, the displacement f(x) − x has nonzero derivative at the fixed point.
 
-**Problem.** Suppose an interval map varies continuously differentiably with position and one real parameter. Near an interior transverse fixed point, exactly one nearby fixed point varies continuously differentiably with the parameter.
+**Problem.** Suppose an interval map depends continuously differentiably on position and on one real parameter. Near an interior transverse fixed point, each nearby parameter value has exactly one fixed point, and it varies continuously differentiably with the parameter.
 
-**How the definition helps.** The displacement has a simple zero, so the implicit function theorem supplies the branch (our own). The condition excludes the tangency in x ↦ x + λ + x², where two fixed points merge and disappear (our own).
+**How the definition helps.** The displacement f(x) − x is zero at the fixed point and has nonzero derivative there, so the implicit function theorem gives the branch of fixed points (our own). The condition excludes the tangency in x ↦ x + λ + x², where two fixed points merge and disappear (our own).
 
 **Wikipedia:** [Saddle-node bifurcation](https://en.wikipedia.org/wiki/Saddle-node_bifurcation). It says: “two fixed points (or equilibria) of a dynamical system collide and annihilate each other.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Conjugacy preserves least periods by matching each step
 
@@ -312,15 +312,15 @@
 
 *Rules out counterexamples.* MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37C15. arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** A topological conjugacy is a homeomorphism h with h ∘ f = g ∘ h, so h carries each step of f to a step of g. By induction it carries n steps of f to n steps of g.
+**Definition.** A topological conjugacy between maps f and g is a homeomorphism h with h ∘ f = g ∘ h. So h carries each step of f to a step of g.
 
-**Problem.** A topological conjugacy gives a bijection between the points of each least period for f and g.
+**Problem.** A topological conjugacy h between f and g maps the points of each least period for f bijectively onto those for g.
 
-**How the definition helps.** Since h ∘ fⁿ = gⁿ ∘ h and h is injective, fⁿ(x) = x exactly when gⁿ(h(x)) = h(x) (our own). So x and h(x) have the same least period (our own). A step-matching map that is onto but not injective can collapse a two-cycle to a fixed point (our own).
+**How the definition helps.** By induction h ∘ fⁿ = gⁿ ∘ h, and h is injective, so fⁿ(x) = x exactly when gⁿ(h(x)) = h(x) (our own). So x and h(x) have the same least period (our own). A step-matching map that is onto but not injective can collapse a two-cycle to a fixed point (our own).
 
 **Wikipedia:** [Topological conjugacy](https://en.wikipedia.org/wiki/Topological_conjugacy). It says: “orbits of g are mapped to homeomorphic orbits of f through the conjugation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting all returns separates points of each least period
 
@@ -328,15 +328,15 @@
 
 *True by definition.* MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics). arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** The time-n return count is the number of points x with fⁿ(x) = x. A point's least period, its first return time, divides every time at which it returns.
+**Definition.** For a map f, the time-n return count is the number of points x with fⁿ(x) = x. The least period of such a point is the first positive time at which it returns.
 
 **Problem.** If all return counts are finite, the time-n count sums the counts of points of each least period dividing n. Möbius inversion, the rule for reversing divisor sums, recovers each least-period count.
 
-**How the definition helps.** Grouping the points that return at time n by their least period gives the divisor sum, since each least period divides n (our own). The division algorithm proves the divisibility, and Möbius inversion undoes the sum (our own).
+**How the definition helps.** The least period of a point divides every time at which the point returns, by the division algorithm (our own). So grouping the points that return at time n by their least period gives the divisor sum (our own). Möbius inversion undoes the sum.
 
 **Wikipedia:** [Periodic point](https://en.wikipedia.org/wiki/Periodic_point). It says: “is called the prime period or least period of the point x.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Hyperbolic equilibria make the linearization a faithful picture of the flow
 
@@ -344,7 +344,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37D05, 34C41. arXiv math.DS, math.CA. Level 2: later undergraduate.
 
-**Definition.** An equilibrium u\* of du/dt = f(u) is hyperbolic if the Jacobian matrix of f at u\* has no eigenvalue with real part zero. Then the space splits into directions that contract and directions that expand at first order, so the linear part dominates the higher terms (our own).
+**Definition.** An equilibrium u\* of du/dt = f(u) is hyperbolic if the Jacobian matrix of f at u\* has no eigenvalue with real part zero.
 
 **Problem.** For a smooth vector field near a hyperbolic equilibrium, a local homeomorphism conjugates the flow to the flow of its Jacobian there. The homeomorphism preserves time while the trajectories stay in the conjugacy neighborhoods.
 
@@ -362,15 +362,15 @@
 
 *True by definition.* MSC 37E05 (Dynamical systems involving maps of the interval), 37B10. arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** Code each point of \[0, 1\] by the halves its orbit visits under the tent map T(x) = 2 min(x, 1 − x). Then applying T deletes the first symbol. The branches halve lengths, so each infinite code names a single point (our own).
+**Definition.** The branch code of a point x of \[0, 1\] under the tent map T(x) = 2 min(x, 1 − x) is the sequence of halves that its orbit visits. The n-th symbol records whether Tⁿ(x) lies in the left half \[0, ½\] or the right half \[½, 1\].
 
 **Problem.** Periodic points of the tent map are dense, and each nonempty open interval reaches any other at every sufficiently late time. Both statements also hold for the logistic map x ↦ 4x(1 − x).
 
-**How the definition helps.** Repeating a finite code block gives a periodic point with that prefix, and placing two blocks far apart gives visits at all late times (our own). Prefixes pick out arbitrarily small intervals, so both statements hold for every open interval (our own). The stated conjugacy carries both conclusions to the logistic map (our own).
+**How the definition helps.** Applying T deletes the first symbol, and each branch doubles lengths, so the points that share the first n symbols form an interval of length 2⁻ⁿ (our own). So each infinite code names one point, and a code that repeats a finite block names a periodic point in the interval of that block (our own). A code with two blocks placed far apart gives a point of one interval that visits the other at any late time (our own). The conjugacy between the tent map and the logistic map carries both conclusions over.
 
 **Wikipedia:** [Tent map](https://en.wikipedia.org/wiki/Tent_map). It says: “The tent map with parameter μ = 2 and the logistic map with parameter r = 4 are topologically conjugate”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Interval coverings turn a three-cycle into all least periods
 
@@ -378,11 +378,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 37E05 (Dynamical systems involving maps of the interval), 37C25. arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** A closed interval I covers J when f(I) contains J. Every covering loop I₁ → I₂ → … → Iₖ → I₁ contains a point x of I₁ with fᵏ(x) = x whose orbit follows the loop.
+**Definition.** For a continuous map f of an interval, a closed interval I covers a closed interval J when f(I) contains J. A covering loop is a chain I₁ → I₂ → … → Iₖ → I₁ in which each interval covers the next.
 
 **Problem.** A continuous interval map with a cycle of least period three has a cycle of every positive integer least period.
 
-**How the definition helps.** The period-three points bound adjacent intervals I and J, where I covers J and J covers both I and J (our own). The loop that visits I once and then stays in J for n − 1 steps gives a point x with fⁿ(x) = x (our own). Visiting I only once forces least period exactly n, apart from small n and endpoint cases that are checked directly (our own).
+**How the definition helps.** Every covering loop of length k has a point x of I₁ with fᵏ(x) = x whose orbit follows the loop, by the intermediate value theorem. The period-three points bound adjacent intervals I and J, where I covers J and J covers both I and J (our own). The loop that visits I once and then stays in J for n − 1 steps gives a point x with fⁿ(x) = x (our own). Visiting I only once forces least period exactly n, apart from small n and endpoint cases that are checked directly (our own).
 
 **Paper or page:** [Forcing Minimal Interval Patterns as Interval Exchange Transformations](https://arxiv.org/abs/2408.09569v1). It says: “Given any f-loop of intervals α: I₁ → I₂ → … Iₖ₋₁ → Iₖ → I₁ of length k, there exists a periodic point x ∈ I₁”
 
@@ -396,15 +396,15 @@
 
 *True by definition.* MSC 37E05 (Dynamical systems involving maps of the interval), 37C25. arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** The Lyapunov exponent of an orbit is its long-run average stretching per step: the limit, when it exists, of (1/n) ln \|(fⁿ)′(x₀)\|. By the chain rule, (fⁿ)′(x₀) is the product of the slopes f′(xᵢ) at the first n orbit points (our own).
+**Definition.** The Lyapunov exponent of the orbit of x₀ under a differentiable map f is its long-run average stretching per step. It is the limit, when it exists, of (1/n) ln \|(fⁿ)′(x₀)\|.
 
-**Problem.** For a differentiable interval map with nonzero slopes along an orbit, the exponent exists exactly when the average logarithmic slope magnitude converges. On an n-cycle it equals the logarithm of the absolute n-step derivative divided by n.
+**Problem.** For a differentiable interval map with nonzero slopes along an orbit, the Lyapunov exponent exists exactly when the average logarithmic slope magnitude converges. On an n-cycle it equals the logarithm of the absolute n-step derivative divided by n.
 
-**How the definition helps.** Taking logarithms turns this product into a sum, so the exponent is the limit of the averages of ln \|f′(xᵢ)\| (our own). On an n-cycle the same n slopes repeat, so the averages converge to (1/n) ln \|(fⁿ)′(x₀)\| (our own).
+**How the definition helps.** By the chain rule, (fⁿ)′(x₀) is the product of the slopes f′(xᵢ) at the first n orbit points (our own). Taking logarithms turns this product into a sum, so the Lyapunov exponent is the limit of the averages of ln \|f′(xᵢ)\| (our own). On an n-cycle the same n slopes repeat, so the averages converge to (1/n) ln \|(fⁿ)′(x₀)\| (our own).
 
 **Wikipedia:** [Lyapunov exponent](https://en.wikipedia.org/wiki/Lyapunov_exponent). It says: “λ(x₀) = limₙ→∞ (1/n) ∑ᵢ₌₀ⁿ⁻¹ ln \|f′(xᵢ)\|”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Separated branch itineraries identify the logistic Cantor set
 
@@ -420,7 +420,7 @@
 
 **Wikipedia:** [Logistic map](https://en.wikipedia.org/wiki/Logistic_map). It says: “The set of initial conditions which remain within \[0,1\] form a Cantor set”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Sharkovskii’s order classifies the possible sets of least periods
 
@@ -446,11 +446,11 @@
 
 *True by definition.* MSC 37E05 (Dynamical systems involving maps of the interval), 37C25. arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** For f(x) = rx(1 − x), the two-cycle points solve f(f(x)) = x but not f(x) = x. Dividing f(f(x)) − x by the fixed-point factor f(x) − x removes the fixed points and leaves the quadratic r²x² − r(r + 1)x + r + 1 (our own).
+**Definition.** A two-cycle of a map f is a pair of distinct points that f swaps. For the logistic map f(x) = rx(1 − x), the points of a two-cycle solve f(f(x)) = x but not f(x) = x.
 
 **Problem.** For 0 &lt; r ≤ 4, the logistic map has exactly one two-cycle when r &gt; 3 and none when r ≤ 3. The cycle attracts for 3 &lt; r &lt; 1 + √6 and repels for 1 + √6 &lt; r ≤ 4.
 
-**How the definition helps.** The discriminant r²(r + 1)(r − 3) gives two nonfixed roots in \[0, 1\] for r &gt; 3, and at r = 3 the double root is fixed (our own). The sum and product of the roots give the two-step slope 4 + 2r − r² (our own). Its magnitude is below 1 exactly for 3 &lt; r &lt; 1 + √6 (our own).
+**How the definition helps.** Dividing f(f(x)) − x by f(x) − x removes the fixed points and leaves the quadratic r²x² − r(r + 1)x + r + 1 (our own). Its discriminant r²(r + 1)(r − 3) gives two nonfixed roots in \[0, 1\] for r &gt; 3, and at r = 3 the double root is fixed (our own). The sum and product of the roots give the two-step slope 4 + 2r − r² (our own). Its magnitude is below 1 exactly for 3 &lt; r &lt; 1 + √6 (our own).
 
 **Wikipedia:** [Periodic point](https://en.wikipedia.org/wiki/Periodic_point). It says: “there are a pair of period-2 points which together form an attracting sequence”
 
@@ -464,15 +464,15 @@
 
 *True by definition.* MSC 37A05 (Dynamical aspects of measure-preserving transformations). arXiv math.DS. Level 3: graduate.
 
-**Definition.** For a continuous map F of a nonempty compact metric space, the n-th orbit average of x puts mass 1/n on each of the first n orbit points, counting repeats. Pushing it forward by F changes it only at its two ends, by mass 1/n each (our own). Orbit averages converge weakly when their integrals of every continuous function converge.
+**Definition.** For a continuous map F of a nonempty compact metric space, the n-th orbit average of x puts mass 1/n on each of the first n orbit points, counting repeats. A sequence of measures converges weakly when their integrals of every continuous function converge.
 
-**Problem.** At least one subsequence of orbit averages converges weakly to a probability measure. Every such limit is invariant, meaning that applying F preserves its probabilities.
+**Problem.** For every point x, at least one subsequence of the orbit averages of x converges weakly to a probability measure. Every such limit is invariant, meaning that applying F preserves its probabilities.
 
-**How the definition helps.** Pushing an orbit average forward by F changes its integral of a bounded continuous function φ by at most 2 max\|φ\|/n, which tends to zero (our own). Continuity of F carries this to any weak limit, so the limit is invariant. Weak compactness of probability measures on the compact space gives a convergent subsequence.
+**How the definition helps.** Pushing the n-th orbit average forward by F moves mass 1/n from the first orbit point to the next new orbit point (our own). So its integral of a continuous function φ changes by at most 2 max\|φ\|/n, which tends to zero. Continuity of F carries this to any weak limit, so the limit is invariant. Weak compactness of probability measures on the compact space gives a convergent subsequence.
 
 **Wikipedia:** [Krylov–Bogolyubov theorem](https://en.wikipedia.org/wiki/Krylov%E2%80%93Bogolyubov_theorem). It says: “Then F admits an invariant Borel probability measure.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cohomologous cocycles give conjugate extensions
 
@@ -480,7 +480,7 @@
 
 *True by definition.* MSC 37A20 (Algebraic ergodic theory, cocycles, orbit equivalence, ergodic equivalence relations). arXiv math.DS. Level 3: graduate.
 
-**Definition.** A cocycle over T adds a measurable increment a(x), in a compact abelian group, each time the base point x advances. Increments a and b are cohomologous if b(x) − a(x) = u(Tx) − u(x) almost everywhere for some measurable group-valued u, a change of origin in each group fiber.
+**Definition.** A cocycle over a measure-preserving map T adds a measurable increment a(x), in a compact abelian group, each time the base point x advances. Increments a and b are cohomologous if b(x) − a(x) = u(Tx) − u(x) almost everywhere for some measurable group-valued u.
 
 **Problem.** A skew product advances the base point and adds its increment to a group coordinate. Over an invertible probability-preserving map, cohomologous increments give isomorphic skew products with uniform probability on the group.
 
@@ -488,7 +488,7 @@
 
 **Paper or page:** [Khintchine-type double recurrence in abelian groups](https://arxiv.org/abs/2307.04698v2). It says: “Then $\\mathbf{X}\\times <sub>\\sigma </sub> H\\cong \\mathbf{X}\\times <sub>\\tau </sub> H$.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### An ergodic square rules out nonconstant eigenfunctions
 
@@ -496,15 +496,15 @@
 
 *True by definition.* MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A30. arXiv math.DS. Level 3: graduate.
 
-**Definition.** Call an invertible probability-preserving map T weakly mixing if its square T × T is ergodic, meaning every invariant set has measure 0 or 1. An eigenfunction is a nonzero square-integrable f with f∘T = λf for a complex number λ. Then f(x) times the conjugate of f(y) is unchanged by T × T, since \|λ\| = 1 (our own).
+**Definition.** An invertible probability-preserving map T is weakly mixing if its square T × T is ergodic, meaning every invariant set has measure 0 or 1. An eigenfunction of T is a nonzero square-integrable f with f∘T = λf for a complex number λ.
 
-**Problem.** If the square T × T is ergodic, then every eigenfunction of T is constant almost everywhere.
+**Problem.** If T is weakly mixing, then every eigenfunction of T is constant almost everywhere.
 
-**How the definition helps.** Ergodicity of the square makes f(x) times the conjugate of f(y) constant almost everywhere (our own). Fixing y with f(y) ≠ 0 shows that f is constant. The converse is harder and can use the spectral theorem.
+**How the definition helps.** For an eigenfunction f, the function f(x) times the conjugate of f(y) is unchanged by T × T, since \|λ\| = 1 (our own). Ergodicity of the square makes this function constant almost everywhere (our own). Fixing y with f(y) ≠ 0 shows that f is constant.
 
 **Wikipedia:** [Mixing (mathematics)](https://en.wikipedia.org/wiki/Mixing_%28mathematics%29). It says: “Proposition. A dynamical system (X, μ, T) is weakly mixing if and only if (X², μ ⊗ μ, T × T) is also ergodic.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ergodic measures are extreme points, so every compact system has one
 
@@ -550,13 +550,13 @@
 
 **Definition.** A Bernoulli shift moves each coordinate of a sequence one place, under the measure that makes all coordinates independent with the same distribution. So events that depend on disjoint sets of coordinates are exactly independent.
 
-**Problem.** A Bernoulli shift is mixing of every finite order. The probability of a joint occurrence tends to the product of the separate probabilities as the time gaps grow.
+**Problem.** A Bernoulli shift is mixing of every finite order (our own). That is, the probability of a joint occurrence tends to the product of the separate probabilities as the time gaps grow.
 
-**How the definition helps.** Approximate each event by one that depends on finitely many coordinates (our own). Shifted far apart, these use disjoint coordinates, so their joint probability factors, up to the approximation errors (our own). The source states ordinary mixing, and the extension to any fixed number of events is our own.
+**How the definition helps.** Events on disjoint sets of coordinates are independent, and far shifts make finite sets of coordinates disjoint. So approximate each event by one that depends on finitely many coordinates (our own). Shifted far apart, these events use disjoint coordinates, so their joint probability factors, up to the approximation errors (our own).
 
 **Wikipedia:** [Ergodicity](https://en.wikipedia.org/wiki/Ergodicity). It says: “Bernoulli shifts are mixing”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The ergodic-product definition makes weak mixing closed under products
 
@@ -564,7 +564,7 @@
 
 *True by definition.* MSC 37A25 (Ergodicity, mixing, rates of mixing). arXiv math.DS. Level 3: graduate.
 
-**Definition.** Call a probability-preserving map T weakly mixing if it keeps every ergodic system ergodic: T × R, with the product measure, is ergodic for every ergodic probability system R.
+**Definition.** A probability-preserving map T is weakly mixing if it keeps every ergodic system ergodic. That is, T × R, with the product measure, is ergodic for every ergodic probability-preserving map R.
 
 **Problem.** The product of two weakly mixing probability systems is weakly mixing.
 
@@ -572,7 +572,7 @@
 
 **Wikipedia:** [Mixing (mathematics)](https://en.wikipedia.org/wiki/Mixing_%28mathematics%29). It says: “Proposition. A dynamical system (X, μ, T) is weakly mixing if and only if, for any ergodic dynamical system (Y, ν, S), the system (X × Y, μ ⊗ ν, T × S) is also ergodic.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The function definition makes strong mixing an operator invariant
 
@@ -582,13 +582,13 @@
 
 **Definition.** A probability-preserving map T is strongly mixing if μ(A ∩ T⁻ⁿB) tends to μ(A)μ(B) for all measurable sets A and B. With the Koopman operator U, which sends f to f∘T, this says ⟨Uⁿf, g⟩ tends to zero for all square-integrable f and g of mean zero.
 
-**Problem.** If two Koopman operators are related by an inner-product-preserving linear bijection that intertwines them, their probability systems are either both strongly mixing or neither is.
+**Problem.** Suppose an inner-product-preserving linear bijection intertwines the Koopman operators of two probability-preserving maps. Then both maps are strongly mixing or neither is.
 
 **How the definition helps.** The criterion uses only inner products and the constant functions, so an intertwining unitary preserves it once it maps constants to constants (our own). Mixing makes the constants the only fixed functions, and intertwining maps fixed functions onto fixed functions. So the unitary maps constants to constants and mean-zero functions to mean-zero functions, and its inverse gives the converse.
 
 **Wikipedia:** [Mixing (mathematics)](https://en.wikipedia.org/wiki/Mixing_%28mathematics%29). It says: “is strongly mixing if, for any function f ∈ L²(X, μ), the sequence (f \\circ T<sup>n</sup>)<sub>n \\ge 0</sub> converges weakly to \\int<sub>X</sub> f \\, d \\mu”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The invariant-function definition makes ergodic eigenspaces one-dimensional
 
@@ -604,7 +604,7 @@
 
 **Paper or page:** [Characterization of Ergodicity in terms of Koopman Operator](https://proofwiki.org/wiki/Characterization_of_Ergodicity_in_terms_of_Koopman_Operator). It says: “(5): For all f ∈ L² μ: if U<sub>T</sub> f = f for μ-a.e., then f is constant μ-a.e.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Koopman averages converge to projections
 
@@ -612,11 +612,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 37A30 (Ergodic theorems, spectral theory, Markov operators). arXiv math.DS. Level 3: graduate.
 
-**Definition.** The Koopman operator U sends a function f to f ∘ T, so the orbit average of f is the average of f, Uf, …, Uⁿ⁻¹f. When T preserves the measure, U preserves the mean-square norm.
+**Definition.** The Koopman operator U of a map T sends a function f to f ∘ T. The n-th orbit average of f is the average of f, Uf, …, Uⁿ⁻¹f.
 
 **Problem.** Suppose T preserves a probability measure and f is square-integrable. The orbit averages of f converge in mean square to its orthogonal projection onto the fixed functions.
 
-**How the definition helps.** The orbit average is the average of the first n powers of a norm-preserving operator (our own). Von Neumann's mean ergodic theorem says such averages converge to the projection onto the fixed functions, those with f ∘ T = f.
+**How the definition helps.** When T preserves the measure, U preserves the mean-square norm, so the orbit average is the average of the first n powers of a norm-preserving operator (our own). Von Neumann's mean ergodic theorem says such averages converge to the projection onto the fixed functions, those with f ∘ T = f.
 
 **nLab:** [Koopman operator](https://ncatlab.org/nlab/show/Koopman+operator). It says: “The Koopman operator Cφ of a morphism φ is defined by pre-composing with φ.”
 
@@ -632,17 +632,17 @@
 
 *Rules out counterexamples.* MSC 37A30 (Ergodic theorems, spectral theory, Markov operators), 37A25. arXiv math.DS. Level 3: graduate.
 
-**Definition.** A continuous map of a compact metric space is uniquely ergodic if exactly one probability measure stays unchanged under the map. Then every weak limit of orbit-visit measures, being invariant, must be that one measure (our own).
+**Definition.** A continuous map of a compact metric space is uniquely ergodic if exactly one Borel probability measure stays unchanged under the map.
 
 **Problem.** For a uniquely ergodic continuous map of a compact metric space, orbit averages of continuous functions converge uniformly to their integrals against the invariant measure.
 
-**How the definition helps.** If convergence were not uniform, longer and longer orbit segments would have averages missing the integral by a fixed amount (our own). A weak limit of their visit measures is invariant but gives a different integral, a contradiction. The identity on two points has two orbits with different averages, so uniqueness is needed (our own).
+**How the definition helps.** Every weak limit of orbit-visit measures is invariant, so unique ergodicity makes it the one invariant measure (our own). If convergence were not uniform, longer and longer orbit segments would have averages missing the integral by a fixed amount (our own). A weak limit of their visit measures is invariant but gives a different integral, a contradiction. The identity on two points has two orbits with different averages, so uniqueness is needed (our own).
 
 **nLab:** [ergodicity](https://ncatlab.org/nlab/show/ergodicity). It says: “There is a unique invariant probability measure”
 
 **Paper or page:** [Equidistribution in 2-Nilpotent Polish Groups and triple restricted sumsets](https://arxiv.org/abs/2504.07865v2). It says: “is uniquely ergodic with unique invariant measure μₓ if and only if for every continuous function f ∈ C(X)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining generators by symbolic names makes the system a shift
 
@@ -650,15 +650,15 @@
 
 *True by definition. Confidence: medium.* MSC 37A35 (Entropy and other invariants, isomorphism, classification in ergodic theory), 37B10. arXiv math.DS. Level 3: graduate.
 
-**Definition.** A finite measurable partition Q is a forward generator when, on a set of full measure, distinct points have distinct symbolic names. The name of x lists which pieces contain x, Tx, T²x, and so on, so the name of Tx is the name of x with its first symbol dropped.
+**Definition.** A finite measurable partition Q is a forward generator for a map T when, on a set of full measure, distinct points have distinct symbolic names. The name of x lists which pieces contain x, Tx, T²x, and so on.
 
 **Problem.** Consider a probability-preserving map on a standard Borel space with a forward generator of k pieces. Up to null sets, it is isomorphic to the one-sided k-symbol shift carrying the law of the names.
 
-**How the definition helps.** The naming map is one-to-one on a set of full measure and turns T into the shift, so it is the isomorphism once it has a measurable inverse (our own). The Lusin–Souslin theorem gives that inverse on an invariant Borel set of full measure, because a one-to-one Borel map has a Borel image and a Borel inverse.
+**How the definition helps.** The naming map is one-to-one on a set of full measure, and the name of Tx is the name of x with its first symbol dropped. So the naming map is the isomorphism once it has a measurable inverse (our own). The Lusin–Souslin theorem gives that inverse on an invariant Borel set of full measure, because a one-to-one Borel map has a Borel image and a Borel inverse.
 
 **Wikipedia:** [Measure-preserving dynamical system](https://en.wikipedia.org/wiki/Measure-preserving_dynamical_system). It says: “A partition Q is called a generator or generating partition if μ-almost every point x has a unique symbolic name.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Kolmogorov–Sinai entropy is an isomorphism invariant by its definition
 
@@ -666,11 +666,11 @@
 
 *True by definition.* MSC 37A35 (Entropy and other invariants, isomorphism, classification in ergodic theory), 28D20. arXiv math.DS. Level 3: graduate.
 
-**Definition.** The Kolmogorov–Sinai entropy of a measure-preserving map T is the largest rate, over all finite measurable partitions Q, at which names of length n gain information. Exactly, it is the supremum over Q of limₙ H(Q ∨ T⁻¹Q ∨ … ∨ T⁻⁽ⁿ⁻¹⁾Q)/n, where H is Shannon entropy.
+**Definition.** The Kolmogorov–Sinai entropy of a measure-preserving map T is the supremum, over all finite measurable partitions Q, of the entropy rate of Q. The entropy rate of Q is limₙ Hₙ/n, where Hₙ is the Shannon entropy of the first n labels of Q along an orbit.
 
 **Problem.** The Bernoulli shifts on two and on three equally likely symbols are not isomorphic, because their Kolmogorov–Sinai entropies are log 2 and log 3.
 
-**How the definition helps.** An isomorphism carries each finite partition to one with the same name probabilities, so it preserves the supremum (our own). Sinai’s generator theorem lets us compute with the coordinate partition of each shift. There each length-n name has probability k⁻ⁿ, which gives entropy n log k and rate log k.
+**How the definition helps.** An isomorphism carries each finite partition to one whose label sequences have the same probabilities, so it preserves the supremum (our own). Sinai’s generator theorem lets us compute with the coordinate partition of each shift. There each sequence of n labels has probability k⁻ⁿ, which gives Hₙ = n log k and rate log k.
 
 **Wikipedia:** [Measure-preserving dynamical system](https://en.wikipedia.org/wiki/Measure-preserving_dynamical_system). It says: “where the supremum is taken over all finite measurable partitions. A theorem of Yakov Sinai in 1959 shows that the supremum is actually obtained on partitions that are generators.”
 
@@ -693,7 +693,7 @@
 
 **Wikipedia:** [Measure-preserving dynamical system](https://en.wikipedia.org/wiki/Measure-preserving_dynamical_system). It says: “where the supremum is taken over all finite measurable partitions. A theorem of Yakov Sinai in 1959 shows that the supremum is actually obtained on partitions that are generators.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Natural extensions make the maps h∘g and g∘h conjugate
 
@@ -719,11 +719,11 @@
 
 *True by definition. Confidence: medium.* MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)), 37B20. arXiv math.DS. Level 3: graduate.
 
-**Definition.** On an infinite metric space, a continuous map is Devaney chaotic when two conditions on open sets hold: it is transitive, and its periodic points are dense (sensitivity then follows). Transitive means that for any nonempty open sets U and V, some forward iterate of U meets V.
+**Definition.** A continuous map of an infinite metric space is Devaney chaotic when it is transitive and its periodic points are dense. Transitive means that for any nonempty open sets U and V, some forward iterate of U meets V.
 
-**Problem.** On infinite metric spaces, Devaney chaos is preserved by topological conjugacy, although sensitive dependence alone depends on the metric.
+**Problem.** On infinite metric spaces, topological conjugacy preserves Devaney chaos. It need not preserve sensitive dependence alone, which says that near every point some point later moves a fixed distance away.
 
-**How the definition helps.** Both conditions use only open sets and orbits, so a conjugacy preserves them (our own). Banks, Brooks, Cairns, Davis and Stacey showed in 1992 that they imply sensitivity on infinite metric spaces, so nothing metric is lost. On a non-compact space, a change of metric can destroy sensitivity alone (our own).
+**How the definition helps.** Both conditions use only open sets and orbits, so a conjugacy preserves them (our own). The theorem of Banks, Brooks, Cairns, Davis and Stacey says that they imply sensitive dependence on infinite metric spaces, so nothing metric is lost. On a non-compact space, a change of metric can destroy sensitive dependence alone (our own).
 
 **Wikipedia:** [Chaos theory](https://en.wikipedia.org/wiki/Chaos_theory). It says: “In some cases, the last two properties above have been shown to actually imply sensitivity to initial conditions.”
 
@@ -745,7 +745,7 @@
 
 **Wikipedia:** [Expansive homeomorphism](https://en.wikipedia.org/wiki/Expansive_homeomorphism). It says: “The space X is often assumed to be compact, since under that assumption expansivity is a topological property”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A graph presentation makes shift entropy a matrix growth rate
 
@@ -753,7 +753,7 @@
 
 *True by definition.* MSC 37B10 (Symbolic dynamics), 37B40. arXiv math.DS. Level 3: graduate.
 
-**Definition.** The vertex shift of a finite directed graph, with at most one edge from each vertex to each vertex, is the set of bi-infinite walks, moved one step left. Its entropy is limₙ log Bₙ/n, where Bₙ counts the distinct length-n blocks, which are finite walks of the graph.
+**Definition.** The vertex shift of a finite directed graph is the set of its bi-infinite walks, written as vertex sequences and moved one step left. The graph has at most one edge from each vertex to each vertex. The entropy of the shift is limₙ log Bₙ/n, where Bₙ counts the distinct length-n blocks, which are finite walks of the graph.
 
 **Problem.** Suppose the graph has an edge and each vertex can reach every other vertex. Then its shift has entropy log λ, where λ is the largest positive eigenvalue of its adjacency matrix.
 
@@ -761,7 +761,7 @@
 
 **Wikipedia:** [Topological entropy](https://en.wikipedia.org/wiki/Topological_entropy), [Subshift of finite type](https://en.wikipedia.org/wiki/Subshift_of_finite_type). It says: “Then h(σ)=log λ where λ is the largest positive eigenvalue of A.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Images of finite-type shifts make sofic shifts closed under coding
 
@@ -787,7 +787,7 @@
 
 *True by definition.* MSC 37B10 (Symbolic dynamics), 37C15. arXiv math.DS. Level 3: graduate.
 
-**Definition.** Two nonnegative integer matrices, read as graphs, are elementary strong shift equivalent if they are RS and SR for rectangular nonnegative integer matrices R and S. Read R and S as edges from one vertex set to another and back, so RS and SR count the two-step paths that start on either side. Strong shift equivalence is a chain of such steps.
+**Definition.** Two nonnegative integer matrices, read as graphs, are elementary strong shift equivalent if they are RS and SR for rectangular nonnegative integer matrices R and S. Read R as edges from one vertex set to a second and S as edges back, so RS and SR count two-step paths. Strong shift equivalence is a chain of such steps.
 
 **Problem.** An edge shift advances one edge along a two-sided infinite path. Strong shift equivalent matrices give conjugate edge shifts, meaning a homeomorphism between their path spaces commutes with the shifts.
 
@@ -813,7 +813,7 @@
 
 **Paper or page:** [Computational complexity of problems for deterministic presentations of sofic shifts](https://arxiv.org/abs/2112.03484v2). It says: “A shift space X is an SFT if and only if there exists an integer M ≥ 0 such that every word w ∈ ℬ(X) with \|w\| ≥ M is intrinsically synchronizing for X.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Chain recurrence splits every compact flow into recurrent and gradient-like parts
 
@@ -821,9 +821,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 37B20 (Notions of recurrence and recurrent behavior in topological dynamical systems), 37B35. arXiv math.DS. Level 3: graduate.
 
-**Definition.** A point x of a flow is chain recurrent if, for every ε &gt; 0, it returns to itself when jumps shorter than ε are allowed. That is, some points x = x₀, x₁, …, xₙ = x with n ≥ 1 have, for each i &lt; n, a time t ≥ 1 at which the orbit of xᵢ comes within ε of xᵢ₊₁.
+**Definition.** A point x of a flow is chain recurrent if, for every ε &gt; 0, it returns to itself when jumps shorter than ε are allowed. That is, there are points x = x₀, x₁, …, xₙ = x with n ≥ 1. For each i &lt; n, the orbit of xᵢ comes within ε of xᵢ₊₁ at some time t ≥ 1.
 
-**Problem.** Every continuous flow on a compact metric space admits a continuous complete Lyapunov function. It strictly decreases along orbits outside the chain-recurrent set and stays constant on each chain component (our own).
+**Problem.** Every continuous flow on a compact metric space has a continuous real function that strictly decreases along each orbit outside the set of chain recurrent points. The function is constant along each orbit of chain recurrent points (our own).
 
 **How the definition helps.** A point outside the chain-recurrent set cannot come back even with small jumps, so a function can decrease along its orbit (our own). The chain-recurrent set is closed and invariant, which the set of ordinary recurrent points need not be, so the split is clean (our own). Conley built the function from the attractor–repeller pairs of the flow (our own).
 
@@ -839,11 +839,11 @@
 
 *Rules out counterexamples.* MSC 37B25 (Stability of topological dynamical systems), 37B65. arXiv math.DS. Level 3: graduate.
 
-**Definition.** Shadowing means that every ε &gt; 0 has a δ &gt; 0 such that each bi-infinite sequence with d(f(xᵢ), xᵢ₊₁) &lt; δ has a true orbit y with d(fⁱ(y), xᵢ) &lt; ε for all integers i. Expansivity means that some c &gt; 0 lets an integer iterate move any two distinct points at least c apart. Together they make this shadow unique when 2ε &lt; c, since two shadows would stay within 2ε forever (our own).
+**Definition.** Shadowing for a homeomorphism f means that each ε &gt; 0 has a δ &gt; 0 with the following property. Every bi-infinite sequence with d(f(xᵢ), xᵢ₊₁) &lt; δ has a point y with d(fⁱ(y), xᵢ) &lt; ε for all integers i. Expansivity means that some c &gt; 0 lets an integer iterate of f move any two distinct points at least c apart.
 
 **Problem.** An expansive homeomorphism with shadowing on a compact metric space is topologically stable. Each sufficiently nearby homeomorphism admits a continuous map close to the identity that intertwines it with the original system.
 
-**How the definition helps.** For a nearby homeomorphism g, each g-orbit has step errors below δ for f, and we send its start to the start of its unique shadow (our own). Uniqueness makes this map commute with time, and compactness with uniqueness makes it continuous. For the identity on a Cantor set, nearby constant orbits can shadow the same point, so the shadow is not unique.
+**How the definition helps.** When 2ε &lt; c the shadowing orbit is unique, since two shadowing orbits would stay within 2ε forever, against expansivity (our own). For a nearby homeomorphism g, each g-orbit has step errors below δ for f, and we send its start to the start of its unique shadow (our own). Uniqueness makes this map commute with time, and compactness with uniqueness makes it continuous. For the identity on a Cantor set, nearby constant orbits can shadow the same point, so the shadow is not unique.
 
 **Wikipedia:** [Expansive homeomorphism](https://en.wikipedia.org/wiki/Expansive_homeomorphism). It says: “such that for every pair of points x ≠ y in X there is an integer n such that”
 
@@ -859,7 +859,7 @@
 
 *True by definition.* MSC 37B30 (Index theory for dynamical systems, Morse-Conley indices). arXiv math.DS. Level 3: graduate.
 
-**Definition.** An index pair for an isolated invariant set S is a pair of compact sets L ⊆ N such that S is the set of complete orbits in the closure of N ∖ L and lies in its interior. L is the exit set: orbits from L stay in L while in N, and every orbit leaving N first meets L. The Conley index is the pointed homotopy type of N/L, the space N with L collapsed to a basepoint (added separately if L is empty).
+**Definition.** An isolated invariant set S of a flow is the set of all complete orbits inside some compact neighborhood of S. An index pair for S is such a neighborhood N with a compact exit set L, through which every orbit leaving N passes, under conditions that we omit. The Conley index of S is the pointed homotopy type of N/L, the space N with L collapsed to a basepoint.
 
 **Problem.** If the Conley index of an isolated invariant set S is not the pointed homotopy type of a point, then S is nonempty.
 
@@ -877,7 +877,7 @@
 
 *True by definition.* MSC 37B40 (Topological entropy). arXiv math.DS. Level 3: graduate.
 
-**Definition.** For a finite open cover C, an n-step name picks one member of C for each of the first n points of an orbit. The entropy of C is limₙ log N(n)/n, where N(n) is the fewest names needed to cover every orbit, and topological entropy is the supremum over all finite open covers.
+**Definition.** For a finite open cover C, an n-step name picks one member of C for each of the first n points of an orbit. The entropy of C is limₙ log N(n)/n, where N(n) is the fewest n-step names needed to cover every orbit. Topological entropy is the supremum of this entropy over all finite open covers.
 
 **Problem.** For a continuous map of a compact metric space, the entropy of its k-th iterate is k times its entropy for each positive integer k.
 
@@ -885,7 +885,7 @@
 
 **Paper or page:** [Unifying topological entropy notions for piecewise continuous maps on the interval](https://arxiv.org/abs/2404.10867v1). It says: “hₜₒₚ(fᵏ) = k hₜₒₚ(f) for every integer k ≥ 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting separated orbits gives isometries zero topological entropy
 
@@ -912,7 +912,7 @@
 
 *True by definition.* MSC 37B40 (Topological entropy). arXiv math.DS. Level 3: graduate.
 
-**Definition.** The topological entropy of Adler, Konheim and McAndrew for a map f of a compact space X uses only open covers. For a finite open cover C, H(C) is the logarithm of the fewest members of C that cover X. The entropy of f is the supremum over all C of limₙ H(C ∨ f⁻¹C ∨ … ∨ f⁻⁽ⁿ⁻¹⁾C)/n.
+**Definition.** For a finite open cover C of a compact space X, H(C) is the logarithm of the fewest members of C that cover X. The topological entropy of a continuous map f of X is the supremum over all C of limₙ H(Cₙ)/n. Here Cₙ is the join of C, f⁻¹C, …, f⁻⁽ⁿ⁻¹⁾C, the cover by all intersections of one member from each.
 
 **Problem.** Topologically conjugate maps of compact spaces have the same topological entropy.
 
@@ -938,7 +938,7 @@
 
 **Paper or page:** [Participation Factors for Nonlinear Autonomous Dynamical Systems in the Koopman Operator Framework](https://arxiv.org/abs/2409.10105v1). It says: “Furthermore, there exist Koopman eigenvalues j₁λ₁ + ⋯ + jₙλₙ for all j₁,…,jₙ ∈ ℕ₀ such that j₁ + ⋯ + jₙ &gt; 1”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Topological equivalence lets systems with periodic orbits be structurally stable
 
@@ -946,7 +946,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 37C15 (Topological and differentiable equivalence, conjugacy, moduli, classification of dynamical systems), 37C20, 37E35. arXiv math.DS. Level 3: graduate.
 
-**Definition.** Two flows are topologically equivalent when a homeomorphism carries the oriented orbits of one onto those of the other, without matching times, so a cycle may change its period. A vector field is structurally stable if the flow of every C¹-small perturbation is topologically equivalent to its own flow.
+**Definition.** Two flows are topologically equivalent when a homeomorphism carries the oriented orbits of one onto those of the other, without matching times. A vector field is structurally stable if the flow of every C¹-small perturbation is topologically equivalent to its own flow.
 
 **Problem.** Consider C¹ vector fields on the sphere, or on the closed disk with the field transverse to its boundary. Structural stability holds exactly when equilibria and cycles are finite in number, all are hyperbolic, and no saddle connections occur.
 
@@ -964,15 +964,15 @@
 
 *True by definition.* MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37C30, 55M20. arXiv math.DS, math.AT. Level 3: graduate.
 
-**Definition.** The Lefschetz number L(f) of a continuous self-map f of a finite polyhedron is the alternating sum of the traces of the maps Mᵢ that f induces on the rational homology groups Hᵢ. The Lefschetz zeta function is exp(∑ₙ≥₁ L(fⁿ)tⁿ/n). Since fⁿ induces Mᵢⁿ, it depends only on the matrices Mᵢ.
+**Definition.** Let f be a continuous self-map of a finite polyhedron, and let Mᵢ be the map that f induces on the rational homology group Hᵢ. The Lefschetz number L(f) is the alternating sum of the traces of the maps Mᵢ. The Lefschetz zeta function is exp(∑ₙ≥₁ L(fⁿ)tⁿ/n).
 
 **Problem.** The Lefschetz zeta function is the product of the factors det(I − tMᵢ), with exponent −1 for even i and +1 for odd i. So it is rational and does not change when f is continuously deformed.
 
-**How the definition helps.** The identity −log det(I − tM) = ∑ₙ≥₁ tr(Mⁿ)tⁿ/n turns each trace series into a determinant (our own). Homotopic maps induce the same maps Mᵢ, so a deformation does not change the product.
+**How the definition helps.** Since fⁿ induces Mᵢⁿ, the number L(fⁿ) is the alternating sum of the traces tr(Mᵢⁿ). The identity −log det(I − tM) = ∑ₙ≥₁ tr(Mⁿ)tⁿ/n turns each trace series into a determinant (our own). Homotopic maps induce the same maps Mᵢ, so a deformation does not change the product.
 
 **Wikipedia:** [Lefschetz zeta function](https://en.wikipedia.org/wiki/Lefschetz_zeta_function). It says: “Thus it is a rational function. The polynomials occurring in the numerator and denominator are essentially the characteristic polynomials of the map induced by f on the various homology spaces.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining transfer by integration makes invariant densities fixed points
 
@@ -980,7 +980,7 @@
 
 *True by definition.* MSC 37C30 (Functional analytic techniques in dynamical systems; zeta functions, (Ruelle-Frobenius) transfer operators, etc.), 37C40. arXiv math.DS. Level 3: graduate.
 
-**Definition.** The transfer Lh of an integrable function h is the density of h·m after transport by T. It is defined by ∫ (Lh)g dm = ∫ h(g∘T) dm for every bounded measurable g, and is unique up to equality almost everywhere. Here T is a measurable map of a σ-finite measure space with measure m, and preimages under T of null sets are null.
+**Definition.** Let T be a measurable map of a σ-finite measure space with measure m, such that preimages of null sets are null. The transfer Lh of an integrable function h is the density of the measure h·m after transport by T. It is the function, unique up to equality almost everywhere, with ∫ (Lh)g dm = ∫ h(g∘T) dm for every bounded measurable g.
 
 **Problem.** A probability density h gives a T-invariant measure h·m exactly when Lh = h almost everywhere.
 
@@ -988,7 +988,7 @@
 
 **Wikipedia:** [Transfer operator](https://en.wikipedia.org/wiki/Transfer_operator). It says: “The left-adjoint of the Perron–Frobenius operator is the Koopman operator or composition operator.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Edge shifts turn periodic-point counts into a rational zeta function
 
@@ -996,11 +996,11 @@
 
 *True by definition.* MSC 37C30 (Functional analytic techniques in dynamical systems; zeta functions, (Ruelle-Frobenius) transfer operators, etc.), 37B10. arXiv math.DS. Level 3: graduate.
 
-**Definition.** The Artin–Mazur zeta function of T is exp(∑ₙ \|Fix(Tⁿ)\| zⁿ/n), where Fix(Tⁿ) is the finite set of points fixed by Tⁿ. For an edge shift, the left shift on two-sided walks in a finite directed graph, a point fixed by Tⁿ is a closed n-step walk repeated forever (our own).
+**Definition.** The Artin–Mazur zeta function of a map T is exp(∑ₙ≥₁ \|Fix(Tⁿ)\| zⁿ/n), where Fix(Tⁿ) is the finite set of points fixed by Tⁿ. An edge shift is the left shift on the two-sided walks in a finite directed graph.
 
 **Problem.** For an edge shift with adjacency matrix A, the zeta function is 1/det(I − zA). In particular, it is rational.
 
-**How the definition helps.** Closed walks of length n with a chosen start number tr(Aⁿ), because the entries of Aⁿ count walks between vertices. The formal identity ∑ₙ≥₁ tr(Aⁿ)zⁿ/n = −log det(I − zA) then gives the result by exponentiation. Every shift of finite type can be recoded as an edge shift, so its zeta function is rational too.
+**How the definition helps.** A point fixed by Tⁿ is a closed n-step walk repeated forever, and the number of these walks with a chosen start is tr(Aⁿ) (our own). The formal identity ∑ₙ≥₁ tr(Aⁿ)zⁿ/n = −log det(I − zA) then gives the result by exponentiation. Every shift of finite type can be recoded as an edge shift, so its zeta function is rational too.
 
 **Wikipedia:** [Subshift of finite type](https://en.wikipedia.org/wiki/Subshift_of_finite_type), [Artin–Mazur zeta function](https://en.wikipedia.org/wiki/Artin%E2%80%93Mazur_zeta_function). It says: “For subshifts of finite type, the zeta function is a rational function of z”
 
@@ -1032,11 +1032,11 @@
 
 *True by definition.* MSC 37C30 (Functional analytic techniques in dynamical systems; zeta functions, (Ruelle-Frobenius) transfer operators, etc.). arXiv math.DS. Level 3: graduate.
 
-**Definition.** For a map f of a set with finitely many points fixed by each iterate fⁿ, the Artin–Mazur zeta function is usually exp(∑ₙ \|Fix(fⁿ)\|zⁿ/n). Instead, write it as the product over periodic orbits of 1/(1 − zᵈ), where d is the orbit length. Each factor is 1 + zᵈ + z²ᵈ + …, a series with coefficients zero and one (our own).
+**Definition.** For a map f of a set with finitely many points fixed by each iterate fⁿ, the Artin–Mazur zeta function is exp(∑ₙ≥₁ \|Fix(fⁿ)\|zⁿ/n). Its orbit product form is the product, over the periodic orbits, of 1/(1 − zᵈ), where d is the orbit length.
 
 **Problem.** The Artin–Mazur zeta function is a power series with nonnegative integer coefficients.
 
-**How the definition helps.** A product of such series has nonnegative integer coefficients, and only finitely many orbits have length at most N, so each coefficient is a finite sum (our own). Taking formal logarithms recovers the exponential definition, because an orbit of length d contributes d fixed points of fⁿ exactly when d divides n.
+**How the definition helps.** Each factor 1/(1 − zᵈ) is 1 + zᵈ + z²ᵈ + …, a series with coefficients zero and one (our own). A product of such series has nonnegative integer coefficients, and only finitely many orbits have length at most N, so each coefficient is a finite sum (our own). Formal logarithms show that the product equals the exponential definition, because an orbit of length d contributes d fixed points of fⁿ exactly when d divides n.
 
 **Wikipedia:** [Artin–Mazur zeta function](https://en.wikipedia.org/wiki/Artin%E2%80%93Mazur_zeta_function). It says: “Note that the zeta function is defined only if the set of fixed points is finite for each n.”
 
@@ -1052,7 +1052,7 @@
 
 **Definition.** A two-sided ε-pseudo-orbit of a self-map f of a metric space is what a computer produces with an error below ε at each step. Formally, it is a sequence (xᵢ) over all integers i with d(f(xᵢ), xᵢ₊₁) &lt; ε.
 
-**Problem.** Let Λ be a compact hyperbolic invariant set of a diffeomorphism f. Some neighborhood U of Λ has the following shadowing property. For every δ &gt; 0, some ε &gt; 0 lets a true orbit δ-shadow each ε-pseudo-orbit in U at every time.
+**Problem.** Let Λ be a compact invariant set of a diffeomorphism f that is hyperbolic: the derivative uniformly contracts some directions and expands the rest. Then Λ has a neighborhood in which every pseudo-orbit with small enough step errors stays within any prescribed distance δ of a true orbit.
 
 **How the definition helps.** A computed trajectory with step errors below ε is an ε-pseudo-orbit, so the shadowing lemma for hyperbolic sets applies to it. The lemma gives a true orbit that stays within δ at every time, possibly from a different starting point (our own).
 
@@ -1068,7 +1068,7 @@
 
 *Rules out counterexamples.* MSC 37C70 (Attractors and repellers of smooth dynamical systems and their topological structure), 37J60. arXiv math.DS. Level 3: graduate.
 
-**Definition.** An invariant volume is a measure with a smooth positive density that gives a set and its image under the flow the same volume. So the flow can never squeeze a region into a smaller one (our own).
+**Definition.** An invariant volume of a flow is a measure with a smooth positive density that gives each set and its image under the flow the same volume.
 
 **Problem.** A smooth flow on a positive-dimensional manifold with a smooth positive invariant volume has no asymptotically stable equilibrium. Such an equilibrium keeps all close enough starting points close for all future time and attracts them.
 
@@ -1086,7 +1086,7 @@
 
 *Rules out counterexamples.* MSC 37D15 (Morse-Smale systems), 37C20, 37E35. arXiv math.DS. Level 3: graduate.
 
-**Definition.** A smooth flow on a closed manifold is Morse–Smale if its nonwandering set is finitely many hyperbolic equilibria and periodic orbits, and their stable and unstable manifolds meet transversely. Transversely means that at every intersection point the two tangent spaces together span the tangent space of the manifold, which on a surface rules out an orbit joining two saddles.
+**Definition.** A smooth flow on a closed manifold is Morse–Smale if two conditions hold. Its nonwandering set consists of finitely many hyperbolic equilibria and periodic orbits, and their stable and unstable manifolds meet transversely. Transversely means that at every intersection point the two tangent spaces together span the tangent space of the manifold.
 
 **Problem.** Morse–Smale flows on closed manifolds are structurally stable. On closed orientable surfaces, Peixoto’s theorem says that structural stability is equivalent to the Morse–Smale condition.
 
@@ -1104,9 +1104,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 37D20 (Uniformly hyperbolic systems (expanding, Anosov, Axiom A, etc.)), 37B10. arXiv math.DS. Level 3: graduate.
 
-**Definition.** A Markov partition covers a hyperbolic set by finitely many small closed rectangles of local product form, each the closure of its interior relative to the set, with disjoint relative interiors. Whenever x ∈ int(R) and f(x) ∈ int(S), f maps the stable slice of R through x into that of S, and maps the unstable slice of R through x over the whole unstable slice of S. So whether a step from R to S is possible never depends on earlier steps.
+**Definition.** A Markov partition of a hyperbolic set is a finite cover by closed rectangles with disjoint relative interiors, under conditions that we omit. Let the map f send an interior point x of a rectangle R into the interior of a rectangle S. Then f maps the stable slice of R through x into that of S, and the unstable slice over the whole unstable slice of S.
 
-**Problem.** Let a diffeomorphism have a compact hyperbolic set made of the orbits that stay in a given neighborhood for all time. A sufficiently fine Markov partition codes this set by the shift on two-sided sequences of rectangles with allowed consecutive pairs. The coding map is continuous and onto, and it turns the shift into one step of the diffeomorphism.
+**Problem.** Let a diffeomorphism have a compact hyperbolic set made of the orbits that stay in a given neighborhood for all time. For a fine enough Markov partition, a continuous onto map codes this set by the shift on two-sided sequences of rectangles with allowed consecutive pairs.
 
 **How the definition helps.** The slice conditions let any itinerary with allowed consecutive pairs extend one step at a time, so allowed pairs are enough (our own). Compactness gives a point for each infinite itinerary, and expansivity makes it unique for small rectangles, which also gives continuity. Boundary points may have several itineraries, and Bowen’s coding theorem gives surjectivity.
 
@@ -1132,7 +1132,7 @@
 
 **Wikipedia:** [Rotation number](https://en.wikipedia.org/wiki/Rotation_number). It says: “The rotation number is invariant under topological conjugacy, and even monotone topological semiconjugacy”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bounded variation excludes wandering intervals
 
@@ -1140,9 +1140,9 @@
 
 *Rules out counterexamples.* MSC 37E45 (Rotation numbers and vectors), 37E10. arXiv math.DS. Level 3: graduate.
 
-**Definition.** A circle diffeomorphism f has derivative of bounded variation when the total change of f′ is bounded. Over every finite ordered partition of the circle, the sum of \|f′(xᵢ₊₁) − f′(xᵢ)\| stays below one bound. This caps how much the iterates can distort an interval whose forward images are disjoint (our own).
+**Definition.** A circle diffeomorphism f has derivative of bounded variation when the total change of f′ is bounded. That is, over every finite ordered partition of the circle, the sum of \|f′(xᵢ₊₁) − f′(xᵢ)\| stays below one bound.
 
-**Problem.** Let an orientation-preserving circle diffeomorphism have irrational rotation number and a positive derivative of bounded variation. Then it has no wandering interval, an open interval with pairwise disjoint forward images, and a homeomorphism conjugates it to the rotation by its rotation number.
+**Problem.** Let an orientation-preserving circle diffeomorphism have irrational rotation number and derivative of bounded variation. Then it has no wandering interval, an open interval with pairwise disjoint forward images, and a homeomorphism conjugates it to a rotation.
 
 **How the definition helps.** Since f′ is positive and continuous, log f′ also has bounded variation, and this variation bounds the log distortion of every iterate on an interval with disjoint images (our own). Denjoy’s theorem uses this bound to exclude wandering intervals and give the conjugacy. His C¹ counterexample, which has wandering intervals, shows that the bound is needed.
 
@@ -1168,7 +1168,7 @@
 
 **Paper or page:** [Non-autonomous iteration of polynomials in the complex plane](https://arxiv.org/abs/2309.13447v3). It says: “In particular the function sequence \\\[ \\left(\\frac1{ \\deg p<sub>n</sub>\\cdot ...\\cdot \\deg p<sub>1</sub>}\\log ^+\\left\|p<sub>n</sub>\\circ ...\\circ p<sub>1</sub>\\right\|\\right)<sub>n=1</sub><sup>\\infty</sup> \\\]is uniformly convergent in $\\mathbb {C}$.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Shared randomness gives unique stationarity
 
@@ -1184,7 +1184,7 @@
 
 **Paper or page:** [The Hutchinson-Barnsley theory for generalized iterated function systems by means of infinite iterated function systems](https://arxiv.org/abs/2204.00373v2). It says: “is contractive in the Monge-Kantorovich metric with Lip(Mℛ) ≤ λ &lt; 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The symplectic definition makes Hamiltonian energy conservation immediate
 
@@ -1200,7 +1200,7 @@
 
 **Wikipedia:** [Hamiltonian vector field](https://en.wikipedia.org/wiki/Hamiltonian_vector_field). It says: “The Hamiltonian H is constant along the integral curves, because ⟨dH, γ̇⟩ = ω(X<sub>H</sub>(γ), X<sub>H</sub>(γ)) = 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Signed products make canonical graphs Lagrangian
 
@@ -1208,15 +1208,15 @@
 
 *True by definition.* MSC 37J11 (Symplectic and canonical mappings). arXiv math.SG. Level 3: graduate.
 
-**Definition.** On the product M₁ × M₂, the signed form is the target form minus the source form, each pulled back by its coordinate projection. On the graph of φ it restricts to φ\*ω₂ − ω₁, which is zero exactly when φ preserves the forms. A Lagrangian submanifold has half the ambient dimension, and the form vanishes on its tangent spaces.
+**Definition.** Let M₁ and M₂ be symplectic manifolds of the same dimension, with forms ω₁ and ω₂. The signed form on the product M₁ × M₂ is ω₂ minus ω₁, each pulled back by its coordinate projection. A submanifold is Lagrangian if it has half the ambient dimension and the form vanishes on its tangent spaces.
 
-**Problem.** A diffeomorphism preserves the symplectic forms exactly when its graph is Lagrangian in the signed product.
+**Problem.** A diffeomorphism φ from M₁ to M₂ preserves the symplectic forms exactly when its graph is Lagrangian in the product with the signed form.
 
-**How the definition helps.** The signed form vanishes on the graph exactly when φ\*ω₂ = ω₁, that is, when φ preserves the forms (our own). The graph of a diffeomorphism has the dimension of M₁, half that of the product (our own). The plain sum would restrict to 2ω₁ on the graph of a map that preserves the forms, so it would fail (our own).
+**How the definition helps.** On the graph of φ the signed form restricts to φ\*ω₂ − ω₁, which is zero exactly when φ preserves the forms (our own). The graph of a diffeomorphism has the dimension of M₁, half that of the product (our own). The plain sum would restrict to 2ω₁ on the graph of a map that preserves the forms, so it would fail (our own).
 
 **Paper or page:** [Lectures on Symplectic Geometry, Poisson Geometry, Deformation Quantization and Quantum Field Theory](https://arxiv.org/abs/2012.14662v1). It says: “A diffeomorphism φ is a symplectomorphism if and only if Γφ is a Lagrangian submanifold of (M₁ × M₂, ω̃).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Commuting flows make compact regular level sets tori
 
@@ -1224,11 +1224,11 @@
 
 *True by definition.* MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 70H06. arXiv math.DS, math.SG. Level 3: graduate.
 
-**Definition.** A Hamiltonian system on a 2n-dimensional symplectic manifold is Liouville integrable when it has n conserved functions with independent differentials whose pairwise Poisson brackets vanish. Vanishing brackets make their Hamiltonian flows commute. So the flows together give an action of the additive group ℝⁿ on each common level set.
+**Definition.** A Hamiltonian system on a 2n-dimensional symplectic manifold is Liouville integrable when it has n conserved functions with independent differentials whose pairwise Poisson brackets vanish. A regular level set is a common level set of these functions on which the differentials are independent.
 
 **Problem.** Every compact connected regular level set of a Liouville integrable system is an n-dimensional torus. On it the motion is a linear flow with constant velocity.
 
-**How the definition helps.** The commuting flows give an ℝⁿ action with open orbits, so a connected level set is ℝⁿ modulo the times that fix a point (our own). Compactness makes those times a lattice ℤⁿ, so the level set is an n-torus with straight-line flows (our own). Liouville solved the equations by quadratures, while the ℝⁿ action gives the shape, and the work moves into classifying discrete subgroups of ℝⁿ (our own).
+**How the definition helps.** Vanishing brackets make the n Hamiltonian flows commute, so together they give an action of the additive group ℝⁿ on each level set. This action has open orbits, so a connected level set is ℝⁿ modulo the times that fix a point (our own). Compactness makes those times a lattice ℤⁿ, so the level set is an n-torus with straight-line flows (our own).
 
 **Wikipedia:** [Liouville–Arnold theorem](https://en.wikipedia.org/wiki/Liouville%E2%80%93Arnold_theorem). It says: “is furthermore compact and connected, it is diffeomorphic to the N-torus 𝕋ⁿ.”
 
@@ -1244,15 +1244,15 @@
 
 *Rules out counterexamples.* MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 53D12. arXiv math.DS, math.SG. Level 3: graduate.
 
-**Definition.** On a symplectic manifold of dimension 2n, a completely integrable system is n smooth conserved functions with pairwise zero Poisson brackets whose differentials are independent on a dense open set. A zero bracket means that each function is constant along the Hamiltonian field of the other, and that the two fields pair to zero under the symplectic form (our own). A common level is regular if the differentials are independent at every point of it.
+**Definition.** On a symplectic manifold of dimension 2n, a completely integrable system is a set of n smooth functions with pairwise zero Poisson brackets. Their differentials must be independent on a dense open set. A common level of the functions is regular if the differentials are independent at every point of it.
 
 **Problem.** Every regular common level of these functions is Lagrangian, meaning it has dimension n and the symplectic form vanishes on its tangent spaces.
 
-**How the definition helps.** On a regular level, the n Hamiltonian fields are tangent and independent, so by the regular level theorem they span its n-dimensional tangent spaces (our own). Their pairings under the symplectic form are the brackets, which are zero, so the form vanishes on the level (our own). Without commuting this fails: with zero Hamiltonian in four-dimensional phase space, the first position and its momentum are conserved, yet the form does not vanish on their common levels (our own).
+**How the definition helps.** A zero bracket means that each function is constant along the Hamiltonian field of the other, and that the two fields pair to zero under the symplectic form (our own). So on a regular level the n Hamiltonian fields are tangent and independent, and they span its n-dimensional tangent spaces (our own). Their pairings are zero, so the form vanishes on the level (our own). Without zero brackets this fails: on ℝ⁴ the common levels of position q₁ and its momentum p₁ are planes on which the form is nonzero (our own).
 
 **Paper or page:** [Lectures on Symplectic Geometry, Poisson Geometry, Deformation Quantization and Quantum Field Theory](https://arxiv.org/abs/2012.14662v1). It says: “The corresponding level set f⁻¹(c) is a Lagrangian submanifold of M.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Extra noncommuting integrals shrink invariant tori, closing Kepler orbits
 
@@ -1262,7 +1262,7 @@
 
 **Definition.** A system with n degrees of freedom is superintegrable when it has k &gt; n independent conserved quantities whose Poisson brackets are functions of them. The matrix of these brackets must have a kernel of constant dimension m = 2n − k. This m is also the dimension of the common level sets.
 
-**Problem.** Each compact connected common level set of a superintegrable system is a torus of dimension m = 2n − k, smaller than n. In the Kepler problem, five independent conserved quantities on a six-dimensional phase space make these tori circles, so every bounded orbit without collision is periodic.
+**Problem.** Each compact connected common level set of a superintegrable system is a torus of dimension m = 2n − k, smaller than n. In the Kepler problem, five independent conserved quantities on six-dimensional phase space make these tori circles, so each bounded collision-free orbit is periodic.
 
 **How the definition helps.** The kernel of the bracket matrix gives m functions of the conserved quantities whose commuting flows sweep out each m-dimensional level set (our own). The Liouville–Arnold argument then makes each compact connected level set an m-torus, and k = n gives back the Liouville–Arnold theorem (our own). In the Kepler problem, energy, angular momentum and the Runge–Lenz vector, which points to the nearest approach, give m = 1 (our own).
 
@@ -1336,7 +1336,7 @@
 
 *True by definition.* MSC 37J55 (Contact systems), 53D10. arXiv math.SG, math.DS. Level 3: graduate.
 
-**Definition.** A contact form η on a (2n + 1)-manifold satisfies η ∧ (dη)ⁿ ≠ 0 everywhere. The contact Hamiltonian field X of H satisfies η(X) = −H, and its flow only rescales η (our own): the Lie derivative of η along X is aη for a smooth function a.
+**Definition.** A contact form η on a (2n + 1)-manifold satisfies η ∧ (dη)ⁿ ≠ 0 everywhere. The contact Hamiltonian field X of a function H satisfies η(X) = −H, and its flow only rescales η (our own). That is, the Lie derivative of η along X is aη for a smooth function a.
 
 **Problem.** Where H is nonzero, X is the Reeb field of −η/H. For a contact form α, its Reeb field R satisfies α(R) = 1 and dα(R,v) = 0 for every tangent vector v.
 
@@ -1344,7 +1344,7 @@
 
 **Paper or page:** [Geometry of Mechanics](https://arxiv.org/abs/2401.12650v2). It says: “L(Xₕ)η = −ℛ(h)η”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Allocations extend Kac's return-time lemma to actions of any countable group
 
@@ -1354,7 +1354,7 @@
 
 **Definition.** An allocation into a set A chooses, measurably for almost every point x, a group element that moves x into A. The fiber of a point of A is the set of points moved to it, and its size replaces the return time of Kac’s lemma.
 
-**Problem.** Let a countable group act on a probability space and preserve the measure. Suppose that almost every orbit meets a chosen set A. Then for any allocation into A, the fiber sizes integrate to one over A.
+**Problem.** Let a countable group act on a probability space and preserve the measure, and let almost every orbit meet a set A. Then for any allocation into A, the fiber sizes integrate to one over A.
 
 **How the definition helps.** Split the space by which group element the allocation uses; each piece moves into A without changing its measure (our own). Integrating the fiber size over A adds up the measures of all pieces, which is the measure of the whole space, one. No order on the group is needed, unlike for first return times.
 
@@ -1370,11 +1370,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 37A44 (Relations between ergodic theory and number theory), 37A15, 37A35. arXiv math.DS. Level 4: research.
 
-**Definition.** Fix a Følner sequence along which E has positive density and every finite intersection of translates of E has a density. A correspondence system is a probability-preserving action with a set A whose finite intersections of translates have exactly those measures. The translates of A must also generate all measurable sets modulo null sets (our own).
+**Definition.** Fix a subset E of a countable amenable group and a Følner sequence along which every finite intersection of translates of E has a density. A correspondence system is a probability-preserving action of the group with a set A whose finite intersections of translates have exactly those densities as measures. The translates of A must also generate all measurable sets modulo null sets (our own).
 
-**Problem.** For a countable amenable group, every such system on a standard probability space is isomorphic to the shift on the orbit closure of E’s indicator. The shift carries the measure determined by those frequencies, so the system is unique up to measurable isomorphism.
+**Problem.** Every correspondence system on a standard probability space is isomorphic to the shift on the orbit closure of the indicator of E. The shift carries the measure that those densities determine, so the correspondence system is unique up to measurable isomorphism.
 
-**How the definition helps.** The translates of A give each point a 0–1 name, and the intersection densities fix the law of these names (our own). Because the translates generate, this naming is an isomorphism onto the shift on the orbit closure of E’s indicator with that law, for standard probability spaces. Without generation, a product with an unrelated system has the same frequencies but is not isomorphic.
+**How the definition helps.** The translates of A give each point a 0–1 name, and the intersection densities fix the law of these names (our own). Because the translates generate, the naming map is an isomorphism onto the shift with that law, for standard probability spaces. Without generation, a product with an unrelated system has the same densities but is not isomorphic.
 
 **Paper or page:** [Uniqueness of a Furstenberg system](https://arxiv.org/abs/2005.07295v1). It says: “is unique up to a measurable isomorphism.”
 
@@ -1406,7 +1406,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)), 37A35. arXiv math.DS. Level 4: research.
 
-**Definition.** For a continuous equivariant surjection π between compact metric systems, the mean fiber diameter at y averages the diameters of the fibers π⁻¹(gy) along the orbit of y. Exactly, it is the supremum over left Følner sequences Fₙ of the limsup of the average of diam π⁻¹(gy) over g ∈ Fₙ, using normalized Haar measure.
+**Definition.** For a continuous equivariant surjection π between compact metric systems, the mean fiber diameter at y averages the diameters of the fibers π⁻¹(gy) along the orbit of y. Exactly, it is the supremum over left Følner sequences Fₙ of the limsup of the average of diam π⁻¹(gy) over g in Fₙ.
 
 **Problem.** A factor map is regular if almost every fiber is a singleton for each invariant probability on the target (our own). For compact metric actions of amenable locally compact σ-compact groups, regularity is equivalent to zero mean fiber diameter at every point y.
 
@@ -1424,15 +1424,15 @@
 
 *True by definition.* MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)), 37B02. arXiv math.DS. Level 4: research.
 
-**Definition.** For a set-valued self-map F of a metric space, a right-infinite orbit is a sequence with xᵢ₊₁ ∈ F(xᵢ) for every i ≥ 0, and the orbit shift drops x₀. F is orbit expansive if some c &gt; 0 lets any two distinct orbits differ by more than c in some coordinate.
+**Definition.** For a set-valued self-map F of a metric space, a right-infinite orbit is a sequence (x₀, x₁, …) with xᵢ₊₁ ∈ F(xᵢ) for every i ≥ 0. The orbit shift drops x₀. F is orbit expansive if some c &gt; 0 lets any two distinct right-infinite orbits differ by more than c in some coordinate.
 
-**Problem.** Suppose a set-valued map on a compact metric space has nonempty compact values and a closed graph. It is expansive on its right-infinite orbits exactly when their shift is positively expansive, which uses only forward iterates.
+**Problem.** Suppose a set-valued map on a compact metric space has nonempty compact values and a closed graph. It is orbit expansive exactly when the orbit shift is positively expansive, meaning that forward iterates alone move distinct points a fixed distance apart.
 
 **How the definition helps.** Use the metric ∑ᵢ 2⁻⁽ⁱ⁺¹⁾ min(1, d(xᵢ, yᵢ)) on orbits (our own). Shifting a separating coordinate to the front keeps half its distance, and a distance above c after shifting forces some coordinate distance above c. The closed graph makes the orbit space compact, so all compatible metrics give the same answer.
 
 **Paper or page:** [Shadowing property for set-valued map and its inverse limit](https://arxiv.org/abs/2412.11221v2). It says: “Then F is expansive if and only if (Orbᵣ(X), σᵣF) is expansive.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Stabilizers vary continuously on the universal irreducible extension of a flow
 
@@ -1440,9 +1440,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)), 22D05. arXiv math.GR, math.DS. Level 4: research.
 
-**Definition.** An extension of a G-flow X, a continuous action of G on a compact Hausdorff space, is irreducible if no proper closed subset of it maps onto X. The universal irreducible extension is the largest one: it maps onto every irreducible extension of X, compatibly with the maps to X.
+**Definition.** An extension of a G-flow X, a compact Hausdorff space with a continuous G-action, is another G-flow with an equivariant continuous map onto X. An extension is irreducible if no proper closed subset of it maps onto X. The universal irreducible extension maps onto every irreducible extension of X, compatibly with the maps to X.
 
-**Problem.** Let a locally compact group G act on a compact space X. The stabilizer map sends each point to the closed subgroup fixing it, with the Chabauty topology on closed subgroups. This map can fail to be continuous on X, but it is continuous on the universal irreducible extension of X.
+**Problem.** For a locally compact group G, the stabilizer map sends each point of a G-flow X to the closed subgroup of G that fixes it. For the Chabauty topology on subgroups, this map can be discontinuous on X, but it is continuous on the universal irreducible extension of X.
 
 **How the definition helps.** Universality picks one canonical extension over X on which the theorem can be stated (our own). For the reflection x ↦ −x on \[−1, 1\], the stabilizer jumps at zero, so continuity fails on X itself. The cited theorem proves continuity on the universal irreducible extension for every locally compact group.
 
@@ -1460,9 +1460,9 @@
 
 **Definition.** The Furstenberg boundary of a discrete group Γ is the universal Γ-boundary: a Γ-boundary that maps continuously and equivariantly onto every other. A Γ-boundary is a compact Hausdorff Γ-space with dense orbits in which the weak-\* orbit closure of every probability measure contains a point mass.
 
-**Problem.** A discrete group Γ is C\*-simple exactly when its action on the Furstenberg boundary is topologically free, so that no nonidentity element fixes a nonempty open set pointwise. C\*-simple means that the reduced group C\*-algebra has no closed two-sided ideals except zero and itself.
+**Problem.** A discrete group Γ is C\*-simple exactly when no nonidentity element fixes a nonempty open set of its Furstenberg boundary pointwise. C\*-simple means that the reduced group C\*-algebra has no closed two-sided ideals except zero and itself.
 
-**How the definition helps.** Universality picks one group action for the freeness test (our own). Kalantar and Kennedy’s boundary characterization identifies topological freeness of this action with C\*-simplicity.
+**How the definition helps.** Universality picks one action of Γ on which to test for fixed open sets (our own). The theorem of Kalantar and Kennedy says that C\*-simplicity is this condition, called topological freeness, on the Furstenberg boundary.
 
 **Paper or page:** [Simplicity of crossed products of the actions of totally disconnected locally compact groups on their boundaries](https://arxiv.org/abs/2312.15754). It says: “(i) The reduced group C\*-algebra C\*λ(Γ) of Γ is simple. (ii) The reduced crossed product C(∂FΓ) ⋊ᵣ Γ is simple. (iii) The action Γ ↷ ∂FΓ is free.”
 
@@ -1496,7 +1496,7 @@
 
 *True by definition.* MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 4: research.
 
-**Definition.** For a subgroup H of G and a nonempty subshift Y of Aᴴ over a finite alphabet A, the free extension puts a copy of Y on each left coset gH, independently. Exactly, it consists of the configurations x on G such that h ↦ x(gh) belongs to Y for every g ∈ G.
+**Definition.** Let H be a subgroup of a group G and Y a nonempty subshift on H over a finite alphabet. The free extension of Y puts a copy of Y on each left coset gH, independently. Exactly, it consists of the configurations x on G such that h ↦ x(gh) belongs to Y for every g ∈ G.
 
 **Problem.** In a free extension, the number of allowed patterns on a finite window is the product of the numbers of allowed patterns on its parts in each coset.
 
@@ -1514,9 +1514,9 @@
 
 *Rules out counterexamples.* MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 4: research.
 
-**Definition.** A periodic point w of an irreducible sofic shift is receptive if two fixed synchronizing words can bracket every long enough repetition of its least period block. A word synchronizes when any allowed left and right contexts of it can occur together.
+**Definition.** An irreducible sofic shift is the set of label sequences of two-sided paths in a finite strongly connected labeled graph. A word synchronizes when any allowed left and right contexts of it can occur together. A periodic point w is receptive if two fixed synchronizing words can bracket every long enough repetition of its least period block.
 
-**Problem.** Let w be a periodic point in an irreducible sofic shift Y, the label sequences of paths in a finite strongly connected graph. Then w is receptive exactly when some factor code, a continuous shift-commuting surjection, from an irreducible finite-type shift onto Y maps a point of the same least period to w.
+**Problem.** Let w be a periodic point of an irreducible sofic shift Y, and call a continuous shift-commuting surjection onto Y a factor code. Then w is receptive exactly when some factor code from an irreducible finite-type shift maps a point of the same least period to w.
 
 **How the definition helps.** Receptivity excludes a parity obstruction to lifting the least period (our own). In the even shift every synchronizing word contains a one, so between two fixed synchronizing words a block of zeros has a fixed parity, and the all-zero point is not receptive. The cited lifting theorem proves both directions.
 
@@ -1532,15 +1532,15 @@
 
 *True by definition.* MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 4: research.
 
-**Definition.** The extension graph of an allowed word w joins a left letter a, with aw allowed, to a right letter b, with wb allowed, whenever awb is allowed. A shift is dendric if the extension graph of every allowed word, including the empty word, is a tree, so it has one fewer edge than vertices (our own).
+**Definition.** The extension graph of an allowed word w joins a left letter a, with aw allowed, to a right letter b, with wb allowed, whenever awb is allowed. A shift is dendric if the extension graph of every allowed word, including the empty word, is a tree.
 
 **Problem.** In a dendric shift using d letters, there are exactly 1 + (d − 1)n words of length n.
 
-**How the definition helps.** Write p(n) for the number of words of length n. Summing the tree identity over these words gives p(n + 2) = 2p(n + 1) − p(n), since edges count two-sided extensions (our own). So every increment equals p(1) − p(0) = d − 1.
+**How the definition helps.** A tree has one fewer edge than vertices (our own). Write p(n) for the number of words of length n. Summing this identity over the words of length n gives p(n + 2) = 2p(n + 1) − p(n), since edges count two-sided extensions (our own). So every increment equals p(1) − p(0) = d − 1.
 
 **Paper or page:** [𝒮-adic characterization of minimal dendric shifts](https://arxiv.org/abs/2206.00333v4). It says: “then pₓ(n) = (pₓ(1) − 1)n + 1 for every n.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Maximum distance ensures set convergence
 
@@ -1548,15 +1548,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 37B35 (Gradient-like behavior; isolated (locally maximal) invariant sets; attractors, repellers for topological dynamical systems), 39A30. arXiv math.DS. Level 4: research.
 
-**Definition.** For a family of maps with m inputs, each update forms the union of their images of the latest m compact sets. Tuples of m sets are compared by the maximum of their m Hausdorff distances. The Hausdorff distance is the greatest distance from a point of either set to the other set.
+**Definition.** An update takes the latest m compact sets and forms the union of their images under finitely many maps with m inputs. The Hausdorff distance between two compact sets is the greatest distance from a point of either set to the other set. Tuples of m points, or of m sets, are compared by the maximum of their m distances.
 
-**Problem.** Take a nonempty finite family of maps from m copies of a nonempty complete metric space into that space, where m ≥ 1. Each map must shrink distances by a common factor 0 ≤ q &lt; 1 when inputs use the maximum distance. From any m nonempty compact starting sets, the updates converge in Hausdorff distance to the same compact set.
+**Problem.** Let finitely many maps from m copies of a complete metric space into it each shrink the maximum distance by a factor q &lt; 1. From any m nonempty compact starting sets, the updates converge in Hausdorff distance to the same compact set.
 
-**How the definition helps.** Each update is at most q times the tuple distance, so after m updates every coordinate has been replaced and the tuple distance has shrunk by q (our own). So the m-step map contracts the complete space of tuples of nonempty compact sets and has a unique fixed tuple. The one-step update preserves this fixed tuple, so its coordinates agree, and every start converges to that one set.
+**How the definition helps.** One update sends two tuples of sets to new sets whose Hausdorff distance is at most q times the tuple distance (our own). After m updates every coordinate has been replaced, so the m-step map contracts the complete space of tuples of nonempty compact sets. It has a unique fixed tuple, by Banach's fixed-point theorem. The one-step update preserves this fixed tuple, so its coordinates agree, and every start converges to that one set.
 
 **Paper or page:** [The Hutchinson-Barnsley theory for generalized iterated function systems by means of infinite iterated function systems](https://arxiv.org/abs/2204.00373v2). It says: “converges to A𝒮, the fractal attractor.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Axioms for abstract entropy make every entropy limit exist at once
 
@@ -1564,11 +1564,11 @@
 
 *True by definition. Confidence: medium.* MSC 37B40 (Topological entropy), 06F05. arXiv math.DS. Level 4: research.
 
-**Definition.** The abstract scheme takes descriptions with an associative product, an update λ and a size h, under axioms that make block sizes subadditive. That is, aₙ = h(α·λα·…·λⁿ⁻¹α) satisfies aₙ₊ₘ ≤ aₙ + aₘ for all positive integers n and m.
+**Definition.** An abstract entropy scheme consists of descriptions with an associative product, an update λ and a size h. Its axioms, which we omit, make block sizes subadditive. That is, aₙ = h(α·λα·…·λⁿ⁻¹α) satisfies aₙ₊ₘ ≤ aₙ + aₘ for all positive integers n and m.
 
-**Problem.** For a description α, let aₙ be the size of the product of α, λα, …, λⁿ⁻¹α. Then aₙ/n converges to its infimum.
+**Problem.** In an abstract entropy scheme, for every description α the ratio aₙ/n converges to its infimum.
 
-**How the definition helps.** Fekete’s lemma says that a subadditive sequence has aₙ/n converging to its infimum, and the paper derives subadditivity from the axioms in Lemma 2.3.7. Topological entropy and mean dimension fit the scheme, so each limit exists without a new proof. The work for a concrete entropy moves to checking the axioms (our own).
+**How the definition helps.** The axioms make aₙ subadditive, and Fekete’s lemma says that a subadditive sequence has aₙ/n converging to its infimum. The paper derives subadditivity from the axioms in Lemma 2.3.7. Topological entropy and mean dimension fit the scheme, so each limit exists without a new proof. The work for a concrete entropy moves to checking the axioms (our own).
 
 **Paper or page:** [Abstract entropy and expansiveness](https://arxiv.org/abs/2203.10394v2). It says: “is subadditive, that is, aₙ₊ₘ ≤ aₙ + aₘ for all n,m ≥ 1.”
 
@@ -1582,11 +1582,11 @@
 
 *Rules out counterexamples.* MSC 37B40 (Topological entropy). arXiv math.DS. Level 4: research.
 
-**Definition.** Bowen entropy is a dimension built from Bowen balls: the ball of length n and radius r about x contains the y with d(fⁱx, fⁱy) &lt; r for 0 ≤ i &lt; n, and costs exp(−sn). At radius r, take the infimum of the s for which, for every N and ε &gt; 0, some countable cover of the set by balls of length at least N costs less than ε in total. Bowen entropy is the limit of these infima as r decreases to zero.
+**Definition.** The Bowen ball of length n and radius r about x contains the points y with d(fⁱx, fⁱy) &lt; r for all i &lt; n. With cost exp(−sn) per ball, s(r) is the infimum of the s at which covers of the set by long balls can cost arbitrarily little. The Bowen entropy of the set is the limit of s(r) as r decreases to zero.
 
 **Problem.** For a homeomorphism of a compact metric space, the Bowen entropy of a countable union equals the supremum of its members’ Bowen entropies.
 
-**How the definition helps.** For s above all the members’ entropies and fixed r and N, cover the j-th member at total cost below ε/2ʲ, so the joined cover costs below ε (our own). Monotonicity under inclusion gives the reverse inequality. Counting with one fixed length fails this test, because the countably many periodic points of the full binary shift already show every word.
+**How the definition helps.** For s above all the members’ entropies and fixed r and minimum ball length N, cover the j-th member at total cost below ε/2ʲ. The joined cover is countable and costs below ε (our own). Monotonicity under inclusion gives the reverse inequality. Counting with one fixed length fails this test, because the countably many periodic points of the full binary shift already show every word.
 
 **Paper or page:** [Entropy properties of mostly expanding partially hyperbolic diffeomorphisms](https://arxiv.org/abs/2401.12465v1). It says: “hₜₒₚ(f,Y) = supₙ hₜₒₚ(f,Yₙ), where Y = ⋃ₙ∈ℕ Yₙ ⊂ X.”
 
@@ -1618,11 +1618,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 37B40 (Topological entropy), 11R06. arXiv math.DS, math.NT. Level 4: research.
 
-**Definition.** For a finitely generated torsion module M over the integer Laurent polynomial ring R in d variables, the characteristic element is the product of pˡᵖ over irreducibles p. Here ℓₚ is the length of M after inverting every element outside (p), and the product is taken up to a signed monomial. For M = Rⁿ/ARⁿ it equals det A (our own).
+**Definition.** Let R be the integer Laurent polynomial ring in d variables and M a finitely generated torsion R-module. The characteristic element of M is the product, over the irreducibles p, of p to the power ℓₚ, taken up to a signed monomial. Here ℓₚ is the length of M after inverting every element outside the ideal (p).
 
 **Problem.** Let A be a square matrix over R with nonzero determinant, and let the variables act on the character group of Rⁿ/ARⁿ. This action has entropy equal to the logarithmic Mahler measure of det A, the mean of log\|det A\| over the unit torus.
 
-**How the definition helps.** Entropy adds along exact sequences, and only principal prime pieces R/(p) contribute, each with the logarithmic Mahler measure of p. So the entropy is the logarithmic Mahler measure of the characteristic element, since ℓₚ counts the pieces R/(p). Smith normal form over the localization at (p) shows that ℓₚ is the exponent of p in det A (our own).
+**How the definition helps.** Entropy adds along exact sequences, and only principal prime pieces R/(p) contribute, each with the logarithmic Mahler measure of p. So the entropy is the logarithmic Mahler measure of the characteristic element, since ℓₚ counts the pieces R/(p). Smith normal form over the localization at (p) shows that ℓₚ is the exponent of p in det A, so the characteristic element of Rⁿ/ARⁿ is det A (our own).
 
 **Wikipedia:** [Mahler measure](https://en.wikipedia.org/wiki/Mahler_measure). It says: “the entropy of the action is expressed as a sum of logarithmic Mahler measures over the generators of the principal associated prime ideals of the module.”
 
@@ -1638,7 +1638,7 @@
 
 **Definition.** A safe symbol s of a subshift Y is a symbol that may overwrite any set of sites of a configuration in Y, and the result stays in Y. Here Y is a shift of finite type: forbidding finitely many patterns defines it, so one finite window checks membership.
 
-**Problem.** Over a countable group, a shift of finite type Y with a safe symbol is an absolute retract: every subshift containing Y maps onto Y by a continuous shift-commuting map that fixes Y. In particular Y has the map extension property.
+**Problem.** Over a countable group, a shift of finite type Y with a safe symbol is an absolute retract. That is, every subshift containing Y maps onto Y by a continuous shift-commuting map that fixes each point of Y.
 
 **How the definition helps.** Overwrite with s every site lying in a window whose pattern does not occur in Y (our own). A bad window becomes all s, and a good window becomes a good pattern with some sites set to s, so both occur in Y by safety. The rule is local, commutes with shifts and fixes Y, so it is the required retraction.
 
@@ -1672,7 +1672,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 37B65 (Approximate trajectories, pseudotrajectories, shadowing and related notions for topological dynamical systems), 37B20, 47A16. arXiv math.DS, math.FA. Level 4: research.
 
-**Definition.** A continuous linear operator T has finite shadowing if every finite chain with small step errors is followed closely by a true orbit. Precisely, each zero neighborhood U has a zero neighborhood V such that whenever xᵢ₊₁ − Txᵢ ∈ V for i &lt; n, some y has xᵢ − Tⁱy ∈ U for all i ≤ n.
+**Definition.** A continuous linear operator T has finite shadowing if every finite chain with small step errors is followed closely by a true orbit. Precisely, each zero neighborhood U has a zero neighborhood V with the following property. Whenever xᵢ₊₁ − Txᵢ ∈ V for all i &lt; n, some y has xᵢ − Tⁱy ∈ U for all i ≤ n.
 
 **Problem.** On a topological vector space, a continuous linear operator with finite shadowing is chain recurrent exactly when it is topologically mixing. Chain recurrent means every point lies on closed chains with arbitrarily small step errors.
 
@@ -1690,7 +1690,7 @@
 
 *True by definition.* MSC 37B65 (Approximate trajectories, pseudotrajectories, shadowing and related notions for topological dynamical systems), 37B20, 47A16. arXiv math.DS, math.FA. Level 4: research.
 
-**Definition.** T has periodic shadowing if every periodic chain with small step errors is followed closely by a periodic orbit. Precisely, each zero neighborhood U has a zero neighborhood V such that every periodic sequence with all xᵢ₊₁ − Txᵢ in V has a periodic point y with xᵢ − Tⁱy ∈ U for all i ≥ 0.
+**Definition.** A continuous linear operator T has periodic shadowing if every periodic chain with small step errors is followed closely by a periodic orbit. Precisely, each zero neighborhood U has a zero neighborhood V with the following property. Every periodic sequence with all xᵢ₊₁ − Txᵢ in V has a periodic point y with xᵢ − Tⁱy ∈ U for all i ≥ 0.
 
 **Problem.** Let T be a continuous linear operator on a topological vector space with periodic shadowing. Then periodic points are dense in CR(T), the points that return to themselves along chains with arbitrarily small step errors.
 
@@ -1744,7 +1744,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 37F25. arXiv math.DS, math.CV. Level 4: research.
 
-**Definition.** A complex box map sends finitely many domain disks properly and holomorphically onto finitely many disjoint range disks, each domain disk either equal to its range disk or compactly inside it. The no permutation condition forbids a cycle of whole disks, ones equal to their range disks.
+**Definition.** A complex box map sends finitely many domain disks properly and holomorphically onto finitely many disjoint range disks. Each domain disk lies in a range disk, and either equals it or is compactly inside it. The no permutation condition forbids a cycle of whole disks, the domain disks that equal their range disks.
 
 **Problem.** For a complex box map with the no permutation condition, every connected component of the filled set, the points whose forward iterates are all defined, is compact.
 
@@ -1764,7 +1764,7 @@
 
 **Definition.** On a 2n-dimensional symplectic manifold, the symplectic volume form is ωⁿ/n!, built from the symplectic form ω alone as its normalized n-fold wedge power.
 
-**Problem.** Smooth Hamiltonian flows driven by continuous semimartingale noise, taken in the Stratonovich sense, preserve phase-space volume with probability one wherever a smooth local flow exists.
+**Problem.** Consider a smooth Hamiltonian flow driven by continuous semimartingale noise, taken in the Stratonovich sense. With probability one it preserves the symplectic volume form wherever a smooth local flow exists.
 
 **How the definition helps.** The volume form is built from ω alone, so any flow preserving ω preserves ωⁿ/n! (our own). Stratonovich integrals obey the ordinary chain rule, so the stochastic flow preserves ω because each driving Hamiltonian field does (our own).
 
@@ -1784,7 +1784,7 @@
 
 **Problem.** For an algebraically completely integrable system, each coordinate of a generic solution extends to a meromorphic function of complex time. Some coordinate has a pole exactly at the times when the solution meets the removed divisor.
 
-**How the definition helps.** Each flow is a straight line z₀ + tv on the torus, where each coordinate is meromorphic, so each coordinate is meromorphic in t (our own). This meromorphic dependence on complex time is the Painlevé property, which Kowalevski demanded when she found her top (our own). The work moves into proving that a given system, such as the Kowalevski top, is algebraically completely integrable (our own).
+**How the definition helps.** On the torus each flow is a straight line z₀ + tv, and each coordinate is a meromorphic function of the torus point (our own). So each coordinate is meromorphic in t, with poles where the line meets the removed divisor (our own). The work moves into proving that a given system, such as the Kowalevski top, is algebraically completely integrable (our own).
 
 **Wikipedia:** [Integrable system](https://en.wikipedia.org/wiki/Integrable_system). It says: “is an affine part of an abelian variety (usually the jacobian of a spectral curve)”
 
@@ -1880,7 +1880,7 @@
 
 **Wikipedia:** [Kolmogorov–Arnold–Moser theorem](https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Arnold%E2%80%93Moser_theorem). It says: “Surviving tori meet the non-resonance condition, i.e., they have sufficiently irrational frequencies.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Quasi-convexity gives exponentially long stability of actions
 

@@ -4,7 +4,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 35A30 (Geometric theory, characteristics, transformations in context of PDEs). arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** The type of a real linear second-order equation at a point counts the lines through the origin on which its nonzero principal form aξ² + bξη + cη² vanishes. Here a, b, c are the coefficients of uₓₓ, uₓᵧ, uᵧᵧ, and zero, one and two lines mean elliptic, parabolic and hyperbolic. No invertible linear change of ξ and η can alter this count.
+**Definition.** The type of a real linear second-order equation at a point counts the lines through the origin on which its nonzero principal form aξ² + bξη + cη² vanishes. Here a, b, c are the coefficients of uₓₓ, uₓᵧ, uᵧᵧ, and zero, one and two lines mean elliptic, parabolic and hyperbolic.
 
 **Problem.** A smooth coordinate change with smooth inverse preserves the type of a linear second-order equation at every point with nonzero principal form.
 
@@ -12,7 +12,7 @@
 
 **Wikipedia:** [Partial differential equation](https://en.wikipedia.org/wiki/Partial_differential_equation). It says: “with the terms of the highest degree (a homogeneous polynomial, here a quadratic form) being most significant for the classification.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A nonpositive potential keeps the elliptic maximum principle valid
 
@@ -28,7 +28,7 @@
 
 **Wikipedia:** [Maximum principle](https://en.wikipedia.org/wiki/Maximum_principle). It says: “the ordinary differential equation y″ + 2y = 0 has sinusoidal solutions, which certainly have interior maxima”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weak solutions let kinked traveling waves satisfy the transport equation
 
@@ -44,7 +44,7 @@
 
 **Wikipedia:** [Weak solution](https://en.wikipedia.org/wiki/Weak_solution). It says: “The key to the concept of weak solution is that there exist functions u that satisfy equation (2) for any φ, but such u may not be differentiable and so cannot satisfy equation (1).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Transverse data determine transport locally
 
@@ -52,15 +52,15 @@
 
 *Rules out counterexamples.* MSC 35F05 (Linear first-order PDEs). arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** An initial curve is noncharacteristic for the velocity b if b is nowhere tangent to it. Then, near each point of the curve, every path of b crosses the curve exactly once.
+**Definition.** An initial curve is noncharacteristic for the velocity b if b is nowhere tangent to it.
 
 **Problem.** For a smooth planar velocity b, prescribe smooth data for b · ∇u = 0 on a smooth noncharacteristic curve. A unique smooth solution exists locally near each interior point of the curve.
 
-**How the definition helps.** The equation b · ∇u = 0 says that u is constant along paths of b, so copy each data value along the path that crosses there. The inverse function theorem makes start point and travel time into local coordinates, which gives smoothness and uniqueness (our own). For ∂u/∂y = 0 with zero data on the tangent line x = 0, both 0 and x are solutions (our own).
+**How the definition helps.** The equation b · ∇u = 0 says that u is constant along paths of b. Near a noncharacteristic curve each path of b crosses the curve exactly once, so copy each data value along the path that crosses there. The inverse function theorem makes start point and travel time into local coordinates, which gives smoothness and uniqueness (our own). For ∂u/∂y = 0 with zero data on the tangent line x = 0, both 0 and x are solutions (our own).
 
 **Wikipedia:** [Method of characteristics](https://en.wikipedia.org/wiki/Method_of_characteristics). It says: “Once the ODE is found, it can be solved along the characteristic curves and transformed into a solution for the original PDE.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A positive integrating factor preserves the sign of transported data
 
@@ -68,15 +68,15 @@
 
 *True by definition.* MSC 35F10 (Initial value problems for linear first-order PDEs). arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** Along each characteristic, the path that follows the velocity b, multiply the solution by the exponential of the integral of the reaction coefficient a from time zero. This positive factor turns the equation into: the derivative of factor times u equals factor times f.
+**Definition.** A characteristic of ∂ₜu + b·∇u + au = f is a path that follows the velocity b. The integrating factor along a characteristic is the exponential of the integral of the coefficient a along it from time zero. This factor is positive.
 
-**Problem.** Consider a smooth solution of ∂ₜu + b·∇u + au = f with nonnegative initial data and forcing f. It stays nonnegative wherever a path leads back to the initial surface from a later time.
+**Problem.** Consider a smooth solution of ∂ₜu + b·∇u + au = f with nonnegative initial data and forcing f. It stays nonnegative at every point that a characteristic joins back to the initial surface.
 
-**How the definition helps.** Along each path, factor times u equals its initial value plus the integral of factor times f, and both are nonnegative (our own). Dividing by the positive factor keeps the sign (our own).
+**How the definition helps.** Along each characteristic, the equation says that the derivative of factor times u equals factor times f. So factor times u equals its initial value plus the integral of factor times f, and both are nonnegative (our own). Dividing by the positive factor keeps the sign (our own).
 
 **Wikipedia:** [Integrating factor](https://en.wikipedia.org/wiki/Integrating_factor). It says: “to bring the left-hand side under a common derivative”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Exponentiation turns nonlinear evolution into heat
 
@@ -84,11 +84,11 @@
 
 *True by definition.* MSC 35F21 (Hamilton-Jacobi equations). arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** For diffusivity ν &gt; 0, evolve exp(−f/(2ν)) by the Gaussian heat flow with diffusivity ν to get v, and set u = −2ν log v. The second derivative of the logarithm produces a squared first derivative that cancels the equation’s nonlinear term.
+**Definition.** The Cole–Hopf transformation turns an initial potential f into a function u, for diffusivity ν &gt; 0. First evolve exp(−f/(2ν)) by the Gaussian heat flow with diffusivity ν, which solves ∂v/∂t = ν ∂²v/∂x², to get v. Then set u = −2ν log v.
 
-**Problem.** For smooth bounded initial potentials on the line, the evolved potential u solves ∂u/∂t + (∂u/∂x)²/2 = ν ∂²u/∂x².
+**Problem.** For a smooth bounded initial potential f on the line, the Cole–Hopf transformation u solves ∂u/∂t + (∂u/∂x)²/2 = ν ∂²u/∂x² with initial value f.
 
-**How the definition helps.** Substituting u = −2ν log v gives ∂u/∂t + (∂u/∂x)²/2 − ν ∂²u/∂x² = −(2ν/v)(∂v/∂t − ν ∂²v/∂x²), which is zero when v solves the heat equation (our own). The heat kernel averages positive values, so v &gt; 0 and the logarithm exists.
+**How the definition helps.** Substituting u = −2ν log v gives ∂u/∂t + (∂u/∂x)²/2 − ν ∂²u/∂x² = −(2ν/v)(∂v/∂t − ν ∂²v/∂x²), which is zero when v solves the heat equation (our own). The second derivative of the logarithm produces a squared first derivative that cancels the nonlinear term. The heat kernel averages positive values, so v &gt; 0 and the logarithm exists.
 
 **Wikipedia:** [Cole–Hopf transformation](https://en.wikipedia.org/wiki/Cole%E2%80%93Hopf_transformation). It says: “it provides an explicit formula for fairly general solutions of the PDE in terms of the initial datum and the heat kernel.”
 
@@ -102,15 +102,15 @@
 
 *Rules out counterexamples.* MSC 35F25 (Initial value problems for nonlinear first-order PDEs). arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** For ∂ₜu + u∂ₓu = 0, the characteristic from a is the line x = a + tf(a), along which u keeps its initial value f(a). Restrict f to bounded, nondecreasing, continuously differentiable functions, so faster paths start to the right and never overtake slower ones.
+**Definition.** For the inviscid Burgers equation ∂ₜu + u∂ₓu = 0 with initial data f, the characteristic from a is the line x = a + tf(a). Along it u keeps its initial value f(a).
 
-**Problem.** For this class of initial data on the line, the inviscid Burgers equation has a continuously differentiable solution for every forward time.
+**Problem.** For bounded, nondecreasing, continuously differentiable initial data f on the line, the inviscid Burgers equation has a continuously differentiable solution for all time t ≥ 0.
 
-**How the definition helps.** The map a ↦ a + tf(a) has derivative at least one, so it is a differentiable bijection of the line (our own). Then u is f composed with its inverse (our own). Decreasing data can fail: for f(a) = −sin(a), the slope at x = 0 blows up at time one (our own).
+**How the definition helps.** For nondecreasing f, faster characteristics start to the right, so they never cross: the map a ↦ a + tf(a) has derivative at least one (our own). So this map is a differentiable bijection of the line, and u is f composed with its inverse (our own). Decreasing data can fail: for f(a) = −sin(a), the slope at x = 0 blows up at time one (our own).
 
 **Wikipedia:** [Burgers' equation](https://en.wikipedia.org/wiki/Burgers%27_equation). It says: “This is an implicit relation that determines the solution of the inviscid Burgers' equation provided characteristics don't intersect.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Decay at infinity makes exterior harmonic boundary values unique
 
@@ -126,7 +126,7 @@
 
 **Wikipedia:** [Harmonic function](https://en.wikipedia.org/wiki/Harmonic_function). It says: “the solution approaches 0 as r approaches infinity”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Mean values make harmonic functions smooth
 
@@ -134,11 +134,11 @@
 
 *True by definition.* MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation). arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** Call a continuous function harmonic if its value at each point equals its average over every sphere centered there whose closed ball lies in the domain. Then it also equals every smooth radial weighted average of itself, since such an average mixes sphere averages (our own).
+**Definition.** A continuous function on a domain has the mean value property if its value at each point equals its average over each small sphere centered there. Here small means that the closed ball inside the sphere lies in the domain.
 
-**Problem.** A continuous function with the harmonic mean value property has derivatives of every order in the interior.
+**Problem.** A continuous function with the mean value property has derivatives of every order.
 
-**How the definition helps.** Convolving with a smooth radial weight of total mass one returns the function itself, so the function is as smooth as that convolution (our own). Every derivative falls on the smooth weight, not on the function (our own).
+**How the definition helps.** A smooth radial weighted average mixes sphere averages, so the mean value property makes it return the function itself (our own). So convolving with a smooth radial weight of total mass one returns the function, which is then as smooth as that convolution (our own). Every derivative falls on the smooth weight, not on the function (our own).
 
 **Wikipedia:** [Harmonic function](https://en.wikipedia.org/wiki/Harmonic_function). It says: “In other words, we can take the weighted average of u about a point and recover u(x).”
 
@@ -152,11 +152,11 @@
 
 *True by definition.* MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation). arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** In the unit ball of ℝⁿ, the Poisson kernel P(x,ζ) = (1 − \|x\|²)/\|x − ζ\|ⁿ weights each boundary point ζ, with surface area normalized to one. A harmonic function’s interior value is the integral of its boundary values against this weight, so all dependence on x sits in an explicit kernel.
+**Definition.** In the unit ball of ℝⁿ, the Poisson kernel is P(x,ζ) = (1 − \|x\|²)/\|x − ζ\|ⁿ, for x inside and ζ on the boundary sphere. The Poisson integral of a boundary function is its integral against P(x,ζ) over the sphere, with surface area normalized to one.
 
 **Problem.** Every harmonic function on a Euclidean domain is real analytic, meaning it equals a convergent power series near each interior point.
 
-**How the definition helps.** Near the center, the kernel expands as a power series in x that converges uniformly in ζ (our own). Integrating term by term against the boundary values gives a convergent power series (our own). Translating and scaling a small ball reaches every interior point of any domain (our own).
+**How the definition helps.** By the Poisson integral formula, a function harmonic on the closed unit ball is the Poisson integral of its boundary values. Near the center, the kernel expands as a power series in x that converges uniformly in ζ (our own). Integrating term by term against the boundary values gives a convergent power series (our own). Translating and scaling a small ball reaches every interior point of any domain (our own).
 
 **Wikipedia:** [Poisson kernel](https://en.wikipedia.org/wiki/Poisson_kernel). It says: “P\[u\](x) = ∫ₛ u(ζ)P(x, ζ) dσ(ζ).”
 
@@ -170,15 +170,15 @@
 
 *True by definition.* MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation), 35J25. arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** Dirichlet energy is half the integral of \|∇u\|², compared among smooth functions with the same boundary values. For a competitor u + h, with h zero on the boundary, the energy changes by ∫∇u·∇h plus half of ∫\|∇h\|² (our own).
+**Definition.** The Dirichlet energy of a function u on a domain is half the integral of \|∇u\|².
 
-**Problem.** On a smooth bounded domain, a smooth function with the specified boundary values minimizes Dirichlet energy exactly when it is harmonic.
+**Problem.** On a smooth bounded domain, a smooth function minimizes Dirichlet energy among smooth functions with the same boundary values exactly when it is harmonic.
 
-**How the definition helps.** Integration by parts turns ∫∇u·∇h into −∫hΔu, because h vanishes on the boundary (our own). So if Δu = 0 the change is ∫\|∇h\|²/2 ≥ 0 (our own). If u minimizes, the first-order term must vanish for every h, which forces Δu = 0 (our own).
+**How the definition helps.** For a competitor u + h, with h zero on the boundary, the energy changes by ∫∇u·∇h plus half of ∫\|∇h\|² (our own). Integration by parts turns ∫∇u·∇h into −∫hΔu, because h vanishes on the boundary (our own). So if Δu = 0 the change is ∫\|∇h\|²/2 ≥ 0 (our own). If u minimizes, the first-order term must vanish for every h, which forces Δu = 0 (our own).
 
 **Wikipedia:** [Dirichlet's principle](https://en.wikipedia.org/wiki/Dirichlet%27s_principle). It says: “then u can be obtained as the minimizer of the Dirichlet energy”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unit flux gives the planar Laplacian a point source
 
@@ -194,7 +194,7 @@
 
 **Paper or page:** [Fundamental Solution to 2D Laplace's Equation](https://proofwiki.org/wiki/Fundamental_Solution_to_2D_Laplace's_Equation). It says: “Then in the distributional sense: Δ(ln r/(2π)) = δ₍₀,₀₎”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Zero flux makes a harmonic sphere average constant
 
@@ -202,11 +202,11 @@
 
 *True by definition.* MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation). arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** Call a twice continuously differentiable function harmonic if its net outward flux is zero through the boundary of every closed ball in the domain. Flux is the surface integral of the outward derivative, and it equals the area times the radial derivative of the sphere average.
+**Definition.** Call a twice continuously differentiable function harmonic if its net outward flux is zero through the boundary of every closed ball in the domain. The flux is the surface integral of the outward derivative.
 
-**Problem.** Each harmonic function equals its average on every sphere centered at the point, with the closed ball inside the domain.
+**Problem.** The value of a harmonic function at a point equals its average over every sphere centered at that point whose closed ball lies in the domain.
 
-**How the definition helps.** Zero flux makes the sphere average independent of the radius (our own). As the radius shrinks, the average tends to the center value by continuity (our own). The divergence theorem matches this definition with the usual one, Δu = 0 (our own).
+**How the definition helps.** The flux through a sphere equals its area times the radial derivative of the sphere average (our own). So zero flux makes the sphere average independent of the radius (our own). As the radius shrinks, the average tends to the center value by continuity (our own). The divergence theorem matches this definition with the usual one, Δu = 0 (our own).
 
 **Wikipedia:** [Laplace operator](https://en.wikipedia.org/wiki/Laplace_operator). It says: “the net flux of u through the boundary ∂V (also called S) of any smooth region V is zero”
 
@@ -220,11 +220,11 @@
 
 *True by definition.* MSC 35J08 (Green's functions for elliptic equations), 35J05. arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** For a unit source at a nonzero point y in the unit ball of ℝ³, place an image of weight 1/\|y\| at the inverted point y\* = y/\|y\|², outside the ball. The potential for −Δ is 1/(4π\|x − y\|) minus 1/(4π\|y\|\|x − y\*\|). On the unit sphere \|x − y\*\| = \|x − y\|/\|y\|, so the two terms cancel.
+**Definition.** The method of images for the unit ball of ℝ³ pairs a unit source at a nonzero point y with an image source. The image has weight −1/\|y\| and sits at the inverted point y\* = y/\|y\|², outside the ball. The combined potential for −Δ is 1/(4π\|x − y\|) − 1/(4π\|y\|\|x − y\*\|).
 
-**Problem.** The source and its weighted image together give the ball’s Dirichlet Green function. Their potential vanishes on the sphere and has exactly one unit source inside.
+**Problem.** The combined potential of the method of images is the Dirichlet Green function of the unit ball. It vanishes on the unit sphere and has exactly one unit source inside.
 
-**How the definition helps.** The distance identity makes the two terms equal on the sphere, so the potential vanishes there (our own). The image lies outside the ball, so inside it adds a harmonic term and no new source (our own).
+**How the definition helps.** On the unit sphere \|x − y\*\| = \|x − y\|/\|y\|, so the two terms of the combined potential cancel there (our own). The image lies outside the ball, so inside it adds a harmonic term and no new source (our own).
 
 **Wikipedia:** [Kelvin transform](https://en.wikipedia.org/wiki/Kelvin_transform). It says: “the inversion of a point x in ℝⁿ is defined to be x\* = (R²/\|x\|²)x.”
 
@@ -238,11 +238,11 @@
 
 *True by definition.* MSC 35J08 (Green's functions for elliptic equations), 35J05. arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** For a unit point source above a plane, place an opposite unit source at its mirror point below the plane and add the two free-space potentials. Each point of the plane is equally far from both sources, so the two potentials cancel there.
+**Definition.** The method of images for a half-space pairs a unit point source above the boundary plane with an opposite unit source at its mirror point below. The combined potential is the sum of the two free-space potentials.
 
-**Problem.** In three dimensions, the combined potential gives the decaying Dirichlet Green function for the upper half-space. It vanishes on the plane and has just the original unit source inside.
+**Problem.** In three dimensions, the combined potential is the decaying Dirichlet Green function for the upper half-space. It vanishes on the plane and has just the original unit source inside.
 
-**How the definition helps.** Equal distances make the sum vanish on the plane, and the image lies below the plane, so it adds no source in the upper half-space (our own). Both potentials decay at infinity, and uniqueness under decay makes this the Green function (our own).
+**How the definition helps.** Each point of the plane is equally far from both sources, so the two potentials cancel there (our own). The mirror source lies below the plane, so it adds no source in the upper half-space (our own). Both potentials decay at infinity, and uniqueness under decay makes this the Green function (our own).
 
 **Wikipedia:** [Method of images](https://en.wikipedia.org/wiki/Method_of_images). It says: “boundary conditions are satisfied by combining a solution not restricted by the boundary conditions with its possibly weighted mirror image.”
 
@@ -256,15 +256,15 @@
 
 *True by definition.* MSC 35J08 (Green's functions for elliptic equations), 35J05. arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** On a smooth bounded connected domain, take G with ΔG a unit point source and constant outward derivative 1/A, where A is the boundary area. Zero outward derivative is impossible, because the divergence theorem forces total flux one.
+**Definition.** On a smooth bounded connected domain, a Neumann Green function G has ΔG equal to a unit point source and constant outward derivative 1/A on the boundary. Here A is the boundary area. The constant cannot be zero, because the divergence theorem forces total flux one.
 
-**Problem.** A smooth harmonic function’s value at the source equals its boundary average minus a boundary integral. The integrand is G times the function’s outward derivative.
+**Problem.** For a Neumann Green function G, the value at the source of a smooth harmonic function u equals its boundary average minus the boundary integral of G ∂u/∂n. Here ∂u/∂n is the outward derivative of u.
 
 **How the definition helps.** Green’s second identity gives u at the source as the boundary integral of u ∂G/∂n minus G ∂u/∂n. Constant ∂G/∂n turns the first term into the boundary average of u. The work goes into solving the compatible Neumann problem for the smooth correction to the point source (our own).
 
 **Wikipedia:** [Green's identities](https://en.wikipedia.org/wiki/Green%27s_identities). It says: “A convenient choice is ∂G(y,η)/∂n = 1/𝒜”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Zero boundary values leave only one Green boundary term
 
@@ -280,7 +280,7 @@
 
 **Wikipedia:** [Green's identities](https://en.wikipedia.org/wiki/Green%27s_identities). It says: “vanishes on the boundary of U”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Mean-zero normalization makes Neumann solutions unique
 
@@ -296,7 +296,7 @@
 
 **Wikipedia:** [Laplace's equation](https://en.wikipedia.org/wiki/Laplace%27s_equation). It says: “For the Neumann problem, uniqueness holds only up to an additive constant.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A positive Gaussian spreads nonzero heat everywhere at once
 
@@ -330,7 +330,7 @@
 
 **nLab:** [heat equation](https://ncatlab.org/nlab/show/heat+equation). It says: “Its fundamental solution is called the heat kernel.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Concentrating Gaussian weights give back the initial temperature
 
@@ -356,15 +356,15 @@
 
 *Rules out counterexamples.* MSC 35K05 (Heat equation), 35K20. arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** Initial and boundary values are compatible at a corner when they agree there; for zero endpoint temperature on the half-line this means f(0) = 0. Exactly then the odd reflection of f is continuous across zero (our own).
+**Definition.** Initial values f and boundary values are compatible at a corner of the space-time domain when they agree there. For zero endpoint temperature on the half-line, this means f(0) = 0.
 
-**Problem.** On the closed half-line, take bounded continuous initial data and zero endpoint temperature. A continuous heat solution smooth in the interior exists exactly when the corner data agree.
+**Problem.** On the closed half-line, take bounded continuous initial data f and zero endpoint temperature. A continuous heat solution that is smooth in the interior exists exactly when the data are compatible at the corner.
 
-**How the definition helps.** With f(0) = 0, full-line Gaussian evolution of the continuous odd reflection takes the initial values continuously and stays odd, so it vanishes at the endpoint (our own). If f(0) ≠ 0, the initial and endpoint values give different limits at the corner, so no solution is continuous there (our own).
+**How the definition helps.** Compatibility, f(0) = 0, is exactly what makes the odd reflection of f continuous across zero (our own). Full-line Gaussian evolution of this reflection takes the initial values continuously and stays odd, so it vanishes at the endpoint (our own). If f(0) ≠ 0, the initial and endpoint values give different limits at the corner, so no solution is continuous there (our own).
 
 **Wikipedia:** [Well-posed problem](https://en.wikipedia.org/wiki/Well-posed_problem). It says: “and suitable initial data f(x) (e.g. for which f(0) = f(1) = 0)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nonnegative Robin coefficients keep the heat norm from growing
 
@@ -380,7 +380,7 @@
 
 **Wikipedia:** [Robin boundary condition](https://en.wikipedia.org/wiki/Robin_boundary_condition). It says: “a weighted combination of Dirichlet boundary conditions and Neumann boundary conditions”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Projecting onto heat eigenfunctions separates even the forcing
 
@@ -388,15 +388,15 @@
 
 *True by definition.* MSC 35K05 (Heat equation). arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** On an interval with zero endpoint values, a mode coefficient is the integral against a normalized sine eigenfunction of −∂²/∂x². Each sine vanishes at the endpoints and satisfies −s″ = λs, so testing against it turns ∂²/∂x² into multiplication by −λ.
+**Definition.** On an interval with zero endpoint values, each sine eigenfunction s of −∂²/∂x² vanishes at the endpoints and satisfies −s″ = λs. A mode coefficient of a function is its integral against one normalized sine eigenfunction.
 
 **Problem.** For a smooth solution of uₜ = κuₓₓ + f with zero endpoint values, each sine coefficient a satisfies a′ = −κλa + b. Here κ is the diffusivity, λ is the sine’s eigenvalue, and b is the corresponding coefficient of f.
 
-**How the definition helps.** Two integrations by parts move ∂²/∂x² onto the sine with no boundary terms, since both sine and solution vanish at the endpoints (our own). So each coefficient of uₜ = κuₓₓ + f obeys a′ = −κλa + b (our own).
+**How the definition helps.** Two integrations by parts move ∂²/∂x² onto the sine with no boundary terms, since both sine and solution vanish at the endpoints (our own). The sine turns ∂²/∂x² into multiplication by −λ, so each coefficient of uₜ = κuₓₓ + f obeys a′ = −κλa + b (our own).
 
 **Wikipedia:** [Separation of variables](https://en.wikipedia.org/wiki/Separation_of_variables). It says: “which are a sequence of linear differential equations that can be readily solved with, for instance, Laplace transform, or integrating factor.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reflection builds both half-line heat boundary conditions
 
@@ -404,15 +404,15 @@
 
 *True by definition.* MSC 35K05 (Heat equation). arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** For bounded continuous f on the closed half-line, the even reflection is f(\|x\|) on the line. The odd reflection is f(x) for x &gt; 0, −f(−x) for x &lt; 0 and zero at the origin. Heat evolution on the line keeps either symmetry, because the Gaussian weight is even (our own).
+**Definition.** For bounded continuous f on the closed half-line, the even reflection is f(\|x\|) on the line. The odd reflection is f(x) for x &gt; 0, −f(−x) for x &lt; 0 and zero at the origin.
 
 **Problem.** For positive time, full-line heat evolution of the odd reflection has value zero at the endpoint. Evolution of the even reflection has outward derivative zero there.
 
-**How the definition helps.** An odd function vanishes at zero, and a differentiable even function has zero derivative there (our own). The work goes into the full-line heat formula and its smoothness for positive time (our own).
+**How the definition helps.** Heat evolution on the line keeps either symmetry, because the Gaussian weight is even (our own). An odd function vanishes at zero, and a differentiable even function has zero derivative there (our own). The work goes into the full-line heat formula and its smoothness for positive time (our own).
 
 **Wikipedia:** [Heat equation](https://en.wikipedia.org/wiki/Heat_equation). It says: “it satisfies the homogeneous Dirichlet boundary conditions u(0, t) = 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Gaussian integral smooths even bounded discontinuous heat data
 
@@ -438,7 +438,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 35K05 (Heat equation). arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** The parabolic boundary of a closed space-time cylinder is its initial slice plus its side, the spatial boundary at every time up to the final time. It leaves out the inside of the final slice, because a maximum there still has uₜ ≥ 0 and Δu ≤ 0 (our own).
+**Definition.** The parabolic boundary of a closed space-time cylinder is its initial slice plus its side, the spatial boundary at every time up to the final time. It leaves out the inside of the final slice.
 
 **Problem.** A classical heat solution continuous on a closed bounded cylinder attains its maximum somewhere on the parabolic boundary. Its initial and side values therefore determine at most one solution.
 
@@ -456,11 +456,11 @@
 
 *True by definition.* MSC 35L05 (Wave equation), 35L20. arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** Extend the initial displacement and velocity of a string of length L by odd reflection about both ends. The result is odd, 2L-periodic, and has zero average over each period.
+**Definition.** The odd periodic extension of a function on \[0, L\] is its extension to the whole line by odd reflection about both ends. It is odd, 2L-periodic, and has zero average over each period.
 
-**Problem.** A classical wave on a string of length L with both ends fixed has time period 2L/c. Here c is the wave speed.
+**Problem.** A classical wave on a string of length L with both ends fixed is periodic in time with period 2L/c. Here c is the wave speed.
 
-**How the definition helps.** In d’Alembert’s formula, after time 2L/c the displacement terms shift by a full period, and the velocity integral gains whole periods with zero average (our own). Odd reflection about each end keeps the ends fixed (our own).
+**How the definition helps.** Odd reflection about each end keeps the ends fixed, so d’Alembert’s formula for the odd periodic extensions of the initial data gives the string’s motion (our own). After time 2L/c the displacement terms shift by a full period 2L (our own). The velocity integral gains whole periods, each with zero integral (our own).
 
 **Paper or page:** [D'Alembert's Formula](https://proofwiki.org/wiki/D'Alembert's_Formula). It says: “The above solution formula is called d'Alembert's formula.”
 
@@ -474,7 +474,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 35L05 (Wave equation). arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** For a wave of speed c, local energy at time t is the integral of (uₜ² + c²\|∇u\|²)/2 over the ball of radius c(T − t) around the observation point. The ball shrinks at wave speed, so its moving edge loses at least as much energy as flux can carry in.
+**Definition.** For a wave of speed c, local energy at time t is the integral of (uₜ² + c²\|∇u\|²)/2 over the ball of radius c(T − t) around the observation point. This ball shrinks at wave speed.
 
 **Problem.** Suppose two classical waves solve the same free wave equation throughout the shrinking balls until time T. Matching initial displacement and velocity on the starting ball gives equal displacement at its center at time T.
 
@@ -510,15 +510,15 @@
 
 *True by definition.* MSC 35L05 (Wave equation). arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** For each earlier time s, start a free wave at time s with zero displacement and initial velocity equal to the force at time s. The forced solution is the integral of these waves over s from zero to t.
+**Definition.** Duhamel’s principle builds the response to a time-dependent force from free waves. For each earlier time s, start a free wave at time s with zero displacement and velocity equal to the force at time s. The Duhamel integral is the integral of these waves over s from zero to t.
 
-**Problem.** For smooth forcing on the line and zero initial displacement and velocity, the time integral of these responses solves the forced wave equation.
+**Problem.** For smooth forcing on the line and zero initial displacement and velocity, the Duhamel integral solves the forced wave equation.
 
 **How the definition helps.** The first time derivative has no endpoint term, because the newest wave has zero displacement (our own). The second time derivative picks up the newest wave’s initial velocity, which is the force (our own). Differentiating under the integral uses the free wave formula and smooth forcing (our own).
 
 **Wikipedia:** [Duhamel's principle](https://en.wikipedia.org/wiki/Duhamel%27s_principle). It says: “That contribution comes from changing the velocity of the string by f(x, T) dT.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Wave coordinates split right and left
 
@@ -526,15 +526,15 @@
 
 *True by definition.* MSC 35L05 (Wave equation). arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** For wave speed c &gt; 0, use ξ = x + ct and η = x − ct as coordinates, each constant along one family of wave lines. In them the wave equation becomes ∂²u/∂ξ∂η = 0.
+**Definition.** For wave speed c &gt; 0, the wave coordinates, also called characteristic coordinates, are ξ = x + ct and η = x − ct. Each is constant along one family of wave lines.
 
 **Problem.** Every twice continuously differentiable solution of ∂²u/∂t² = c² ∂²u/∂x² on the whole line has the form F(x + ct) + G(x − ct). This is a sum of two oppositely traveling profiles.
 
-**How the definition helps.** A zero mixed derivative means ∂u/∂ξ depends only on ξ, so u is a function of ξ plus a function of η. The chain rule converts the original second derivatives into this mixed derivative (our own).
+**How the definition helps.** The chain rule turns the wave equation into ∂²u/∂ξ∂η = 0 in wave coordinates (our own). A zero mixed derivative means ∂u/∂ξ depends only on ξ, so u is a function of ξ plus a function of η.
 
 **Wikipedia:** [D'Alembert's formula](https://en.wikipedia.org/wiki/D%27Alembert%27s_formula). It says: “The general solution of this PDE is u(μ,η) = F(μ) + G(η)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Wave energy gives uniqueness from fixed boundary and initial data
 
@@ -542,11 +542,11 @@
 
 *True by definition.* MSC 35L05 (Wave equation). arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** Wave energy is half the integral of uₜ² + c²\|∇u\|², with c the wave speed. Its time derivative is c² times the boundary integral of uₜ times the normal derivative, because the wave equation cancels the interior terms (our own).
+**Definition.** Wave energy is half the integral of uₜ² + c²\|∇u\|², with c the wave speed.
 
 **Problem.** On a smooth bounded region, classical waves with the same fixed boundary values, initial displacement and initial velocity are equal.
 
-**How the definition helps.** For the difference of two waves, uₜ is zero on the boundary, because the boundary values agree for all time (our own). So the energy keeps its initial value zero (our own). Zero energy forces zero derivatives, so the difference keeps its zero initial displacement (our own).
+**How the definition helps.** The wave equation makes the time derivative of wave energy equal c² times the boundary integral of uₜ times the normal derivative (our own). For the difference of two waves, uₜ is zero on the boundary, because the boundary values agree for all time (our own). So the energy keeps its initial value zero (our own). Zero energy forces zero derivatives, so the difference keeps its zero initial displacement (our own).
 
 **Wikipedia:** [Well-posed problem](https://en.wikipedia.org/wiki/Well-posed_problem). It says: “The energy method is useful for establishing both uniqueness”
 
@@ -568,7 +568,7 @@
 
 **Paper or page:** [Locally Integrable (f(x+ct) + f(x-ct))/2 is Weak Solution to Wave Equation](https://proofwiki.org/wiki/Locally_Integrable_(f(x+ct)_+_f(x-ct))/2_is_Weak_Solution_to_Wave_Equation). It says: “Then it has a weak solution of the form: u(x, t) ≔ (f(x + ct) + f(x − ct))/2”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### An a priori estimate for the adjoint gives weak solutions
 
@@ -576,7 +576,7 @@
 
 *True by definition. Confidence: medium.* MSC 35A01 (Existence problems for PDEs: global existence, local existence, non-existence), 46A22. arXiv math.AP. Level 3: graduate.
 
-**Definition.** Let P be a linear differential operator on an open set Ω with formal adjoint P\*. A function u ∈ L²(Ω) is a weak solution of Pu = f when ⟨u, P\*φ⟩ = ⟨f, φ⟩ for every smooth φ with compact support in Ω.
+**Definition.** Let P be a linear differential operator with smooth coefficients on an open set Ω. Its formal adjoint P\* satisfies ⟨Pψ, φ⟩ = ⟨ψ, P\*φ⟩ for all smooth ψ and φ with compact support in Ω. A function u ∈ L²(Ω) is a weak solution of Pu = f when ⟨u, P\*φ⟩ = ⟨f, φ⟩ for every such φ.
 
 **Problem.** Suppose ‖φ‖ ≤ C‖P\*φ‖ in L²(Ω) for every smooth φ with compact support in Ω. Then for every f ∈ L²(Ω) there is a weak solution u of Pu = f with ‖u‖ ≤ C‖f‖.
 
@@ -594,7 +594,7 @@
 
 *Rules out counterexamples.* MSC 35A02 (Uniqueness problems for PDEs: global uniqueness, local uniqueness, non-uniqueness), 35A10. arXiv math.AP. Level 3: graduate.
 
-**Definition.** Let P be a linear differential operator with real analytic coefficients on an open set Ω ⊆ ℝⁿ. A C¹ hypersurface Σ is noncharacteristic when the principal symbol of P is nonzero on every nonzero covector that vanishes on the tangent space of Σ. Near a point, Σ splits Ω into two sides Ω₊ and Ω₋.
+**Definition.** Let P be a linear differential operator with real analytic coefficients on an open set Ω ⊆ ℝⁿ. Its principal symbol is its top-order part, with each derivative ∂ⱼ replaced by a variable ξⱼ. A C¹ hypersurface Σ is noncharacteristic when the principal symbol is nonzero at every nonzero covector ξ that vanishes on the tangent space of Σ.
 
 **Problem.** If Pu = 0 for a distribution u, and u vanishes on one side of a noncharacteristic surface, then u vanishes near that surface. In particular, a noncharacteristic Cauchy problem has at most one solution, even among nonanalytic solutions (our own).
 
@@ -602,7 +602,7 @@
 
 **Wikipedia:** [Holmgren's uniqueness theorem](https://en.wikipedia.org/wiki/Holmgren%27s_uniqueness_theorem). It says: “Let u be a distribution in Ω such that Pu=0 in Ω. If u vanishes in Ω₋, then it vanishes in an open neighborhood of Σ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fundamental solutions solve forced equations by convolution
 
@@ -610,15 +610,15 @@
 
 *True by definition.* MSC 35A08 (Fundamental solutions to PDEs), 46F10. arXiv math.AP. Level 3: graduate.
 
-**Definition.** For a nonzero linear differential operator P with constant coefficients, a fundamental solution is a distribution E with PE = δ, the response to a unit point source. Derivatives of a convolution fall on one factor, so P(E ∗ f) = (PE) ∗ f.
+**Definition.** For a nonzero linear differential operator P with constant coefficients, a fundamental solution is a distribution E with PE = δ, the response to a unit point source.
 
 **Problem.** If f is a distribution with compact support, the convolution u = E ∗ f satisfies Pu = f as distributions.
 
-**How the definition helps.** P(E ∗ f) = (PE) ∗ f = δ ∗ f = f, because δ is the identity for convolution (our own). The Malgrange–Ehrenpreis theorem supplies E for every such P.
+**How the definition helps.** Derivatives of a convolution fall on one factor, so P(E ∗ f) = (PE) ∗ f = δ ∗ f = f, because δ is the identity for convolution (our own). The Malgrange–Ehrenpreis theorem supplies E for every such P.
 
 **Wikipedia:** [Fundamental solution](https://en.wikipedia.org/wiki/Fundamental_solution). It says: “Once the fundamental solution is found, it is straightforward to find a solution of the original equation, through convolution of the fundamental solution and the desired right hand side.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Subtracting wave responses removes sources
 
@@ -626,7 +626,7 @@
 
 *True by definition.* MSC 35A08 (Fundamental solutions to PDEs), 53C50. arXiv math-ph, gr-qc. Level 3: graduate.
 
-**Definition.** For a linear wave operator P, a Green operator G satisfies PGf = f and GPf = f for smooth compactly supported f. The retarded one puts Gf in the causal future of the source, and the advanced one in its past. The causal propagator is retarded minus advanced, so P applied to it gives f − f = 0.
+**Definition.** For a linear wave operator P, a Green operator G satisfies PGf = f and GPf = f for smooth compactly supported f. The retarded one puts Gf in the causal future of the source, and the advanced one in its past. The causal propagator is the retarded Green operator minus the advanced one.
 
 **Problem.** For a wave operator with both Green operators, the causal propagator sends every smooth compactly supported source to a solution with zero source.
 
@@ -634,7 +634,7 @@
 
 **nLab:** [causal propagator](https://ncatlab.org/nlab/show/causal+propagator). It says: “If the advanced/retarded Green functions Gₚ± exists, then the difference Gₚ ≔ Gₚ,₊ − Gₚ,₋ is called the causal Green function.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normal form guarantees analytic existence
 
@@ -650,7 +650,7 @@
 
 **Wikipedia:** [Cauchy–Kovalevskaya theorem](https://en.wikipedia.org/wiki/Cauchy%E2%80%93Kovalevskaya_theorem). It says: “However this formal power series does not converge for any non-zero values of t”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nehari minimizers solve the equation
 
@@ -668,7 +668,7 @@
 
 **Paper or page:** [Nehari-type ground state solutions for asymptotically periodic bi-harmonic Kirchhoff-type problems in ℝᴺ](https://arxiv.org/abs/2501.11693v3). It says: “then u₀ is a critical point of J.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Separating tests ensure weak solvability
 
@@ -676,11 +676,11 @@
 
 *Rules out counterexamples.* MSC 35A15 (Variational methods applied to PDEs). arXiv math.AP. Level 3: graduate.
 
-**Definition.** A continuous bilinear form B on real Hilbert spaces of trial vectors and tests is weakly coercive when it passes two tests. First, some c &gt; 0 gives sup{ \|B(u,v)\| : ‖v‖ = 1 } ≥ c‖u‖ for every trial vector u, so the tests see every trial vector. Second, every nonzero test v has B(u,v) ≠ 0 for some trial vector u, so the trial vectors see every test.
+**Definition.** A continuous bilinear form B on real Hilbert spaces of trial vectors u and test vectors v is weakly coercive when it meets two conditions. First, some c &gt; 0 gives sup{ \|B(u,v)\| : ‖v‖ = 1 } ≥ c‖u‖ for every trial vector u. Second, every nonzero test vector v has B(u,v) ≠ 0 for some trial vector u.
 
-**Problem.** For every continuous linear functional F on the test space, there is exactly one trial vector u satisfying B(u,v) = F(v) for every test v.
+**Problem.** Let B be weakly coercive. For every continuous linear functional F on the test space, exactly one trial vector u satisfies B(u,v) = F(v) for every test vector v.
 
-**How the definition helps.** The first test makes the map u ↦ B(u,·) injective with closed range, and the second makes that range dense, so the map is onto (our own). Without the second test it fails: B(u,v) = ⟨Su,v⟩ with S the right shift on square-summable sequences preserves norms, but its range misses the first coordinate vector (our own).
+**How the definition helps.** The first condition makes the map u ↦ B(u,·) injective with closed range, and the second makes that range dense, so the map is onto (our own). Without the second condition it fails: take B(u,v) = ⟨Su,v⟩ with S the right shift on square-summable sequences (our own). The shift preserves norms, so the first condition holds, but its range misses the first coordinate vector (our own).
 
 **Wikipedia:** [Babuška–Lax–Milgram theorem](https://en.wikipedia.org/wiki/Babu%C5%A1ka%E2%80%93Lax%E2%80%93Milgram_theorem). It says: “Suppose also that B is weakly coercive”
 
@@ -694,11 +694,11 @@
 
 *True by definition.* MSC 35A17 (Parametrices in context of PDEs). arXiv math.AP. Level 3: graduate.
 
-**Definition.** A local left parametrix for P is an operator Q that keeps smooth functions smooth and inverts P up to a smoothing error. That is, QP = I + R, where R turns every distribution (generalized function) into a smooth function.
+**Definition.** Let P be a linear differential operator with smooth coefficients. A local left parametrix for P is an operator Q that keeps smooth functions smooth and inverts P up to a smoothing error. That is, QP = I + R, where R turns every distribution (generalized function) into a smooth function.
 
-**Problem.** Let P be a linear differential operator with smooth coefficients whose highest-order polynomial in the derivative variables never vanishes in a nonzero real direction. If Pu is smooth in an open set, the distribution u is smooth there.
+**Problem.** If P has a local left parametrix and Pu is smooth in an open set, the distribution u is smooth there. Every elliptic P has one, where elliptic means that the top-order polynomial in the derivative variables never vanishes in a nonzero real direction.
 
-**How the definition helps.** Locally, u = Q(Pu) − Ru, and both terms are smooth: the first because Q keeps Pu smooth, the second because R smooths (our own). The real work is building Q from the nonvanishing highest-order polynomial, which the quote calls ellipticity.
+**How the definition helps.** Locally, u = Q(Pu) − Ru, and both terms are smooth: the first because Q keeps Pu smooth, the second because R smooths (our own). The real work is building Q for an elliptic P from the nonvanishing top-order polynomial.
 
 **Paper or page:** [Lecture notes for pseudodifferential operators and microlocal analysis](https://arxiv.org/abs/2107.12839v1). It says: “and a is elliptic, then Tₐ has a parametrix.”
 
@@ -712,7 +712,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35A27 (Microlocal methods and methods of sheaf theory and homological algebra applied to PDEs), 46F10. arXiv math.AP. Level 3: graduate.
 
-**Definition.** The wave front set of a distribution lists the pairs (x,k), a point and a nonzero covector, where the distribution fails to be smooth near x in direction k. Precisely, (x,k) is left out when some smooth compactly supported cutoff equal to one near x makes the Fourier transform decay faster than every power of frequency in an open cone around k.
+**Definition.** The wave front set of a distribution lists the pairs (x,k), a point and a nonzero covector, where the distribution fails to be smooth near x in direction k. To test a pair, multiply the distribution by a smooth compactly supported cutoff equal to one near x. The pair is left out when, for some cutoff, the Fourier transform of the product decays faster than every power in an open cone around k.
 
 **Problem.** By Hörmander’s criterion, two distributions have a well-defined product when no point carries a covector k in one wave front set and −k in the other.
 
@@ -730,11 +730,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35A27 (Microlocal methods and methods of sheaf theory and homological algebra applied to PDEs). arXiv math.AP. Level 3: graduate.
 
-**Definition.** A pair (x,k), a point and a nonzero direction, lies outside the wave front set when some smooth cutoff equal to one near x makes the localized Fourier transform decay faster than every power of frequency in a cone around k. The singular support is the set of points with no neighborhood on which the distribution is smooth.
+**Definition.** A pair (x,k) of a point and a nonzero direction lies outside the wave front set when a localized Fourier transform decays rapidly near k. Precisely, the distribution times some smooth cutoff equal to one near x has Fourier transform decaying faster than every power in a cone around k. The singular support is the set of points with no neighborhood on which the distribution is smooth.
 
 **Problem.** Forgetting the directions in the wave front set gives exactly the singular support.
 
-**How the definition helps.** A smooth localization decays rapidly in every direction, so a smooth point carries no wave front direction. Conversely, if every direction at x passes, finitely many cones cover the unit sphere, one smaller cutoff keeps rapid decay in all of them, and Fourier inversion gives smoothness (our own).
+**How the definition helps.** A smooth localization decays rapidly in every direction, so a smooth point carries no wave front direction. Conversely, suppose every pair (x,k) at a point x lies outside the wave front set. Finitely many of the cones cover the unit sphere, and one smaller cutoff keeps rapid decay in all of them (our own). Fourier inversion then gives smoothness near x (our own).
 
 **nLab:** [wavefront set](https://ncatlab.org/nlab/show/wavefront+set). It says: “The projection of the wave front set down to the base space is the singular support of the distribution.”
 
@@ -748,9 +748,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 35A27 (Microlocal methods and methods of sheaf theory and homological algebra applied to PDEs). arXiv math.AP, math.DG. Level 3: graduate.
 
-**Definition.** A pair (x,k), with k a nonzero covector, lies outside the wave front set when some smooth compactly supported cutoff equal to one near x makes the localized Fourier transform decay faster than every power of frequency on an open cone around k. Because k is a covector, a smooth change of coordinates ψ moves it by the transpose of the derivative ψ′.
+**Definition.** A pair (x,k) of a point and a nonzero covector lies outside the wave front set when a localized Fourier transform decays rapidly near k. Precisely, the distribution times some smooth cutoff equal to one near x has Fourier transform decaying faster than every power in a cone around k. Because k is a covector, a smooth change of coordinates ψ moves it by the transpose of the derivative ψ′.
 
-**Problem.** Under a smooth invertible change of coordinates with smooth inverse, the wave front set of a distribution pulls back exactly as its covectors do.
+**Problem.** Let ψ be a smooth change of coordinates with smooth inverse, and u a distribution. Then (x, ᵗψ′(x)η) lies in the wave front set of the pullback u∘ψ exactly when (ψ(x), η) lies in that of u.
 
 **How the definition helps.** Each singular direction is a covector, and the chain rule shows that the Fourier phase changes exactly as a covector does (our own). Integration by parts gives decay in the other directions. The same bound for the inverse change gives equality.
 
@@ -768,9 +768,9 @@
 
 **Definition.** A generalized solution of a first-order equation F(x, ∂z/∂x, z) = 0 is a Legendrian submanifold of the 1-jet space lying in {F = 0}. J¹ℝⁿ has coordinates (x, p, z) and contact form α = dz − Σ pᵢ dxᵢ, and Legendrian means n-dimensional with α vanishing on it. A classical solution u gives the Legendrian 1-jet graph {(x, du(x), u(x))}.
 
-**Problem.** The contact vector field X with α(X) = F, whose flow preserves the contact planes, is tangent to every Legendrian inside {F = 0}. So generalized solutions are swept out by integral curves of X, the characteristics of Cauchy's method.
+**Problem.** Let X be the contact vector field with α(X) = F, whose flow preserves the hyperplanes α = 0. Then X is tangent to every Legendrian inside {F = 0}, so generalized solutions are swept out by integral curves of X, the characteristics of Cauchy’s method.
 
-**How the definition helps.** A contact field is tangent to a Legendrian exactly when its contact Hamiltonian vanishes there, and F vanishes on Legendrians inside {F = 0} (our own). Classically one derives the characteristic equations by differentiating the equation along a solution, but here the lemma on contact Hamiltonians carries the work (our own). Legendrians that are not graphs also let a solution continue through caustics, where the classical solution stops being single-valued (our own).
+**How the definition helps.** A contact field is tangent to a Legendrian exactly when its contact Hamiltonian α(X) vanishes on it (our own). Here α(X) = F, and F vanishes on every Legendrian inside {F = 0}, so X is tangent to each of them (our own). A submanifold to which X is tangent is swept out by integral curves of X (our own).
 
 **Wikipedia:** [Contact geometry](https://en.wikipedia.org/wiki/Contact_geometry). It says: “Sophus Lie's idea was to lift the equation to 1-jet space J¹(ℝⁿ, ℝ), in which the equation F(x, y, z) = 0 specifies a 2n-dimensional hypersurface, and the problem reduces to finding Legendrian submanifolds within this hypersurface.”
 
@@ -784,7 +784,7 @@
 
 *True by definition. Confidence: medium.* MSC 35A30 (Geometric theory, characteristics, transformations in context of PDEs). arXiv math.AP. Level 3: graduate.
 
-**Definition.** The principal symbol of a linear differential operator of order m with smooth coefficients is the top-degree part of the polynomial obtained by writing the coefficients on the left and replacing each derivative ∂ⱼ by a variable ξⱼ. It keeps only the terms in which all m derivatives act on the input.
+**Definition.** The symbol of a linear differential operator with smooth coefficients is a polynomial in variables ξⱼ. To get it, write the coefficients on the left and replace each derivative ∂ⱼ by ξⱼ. The principal symbol of an operator of order m is the part of the symbol of degree m.
 
 **Problem.** For operators of orders m and n, the degree m + n part of the composition symbol equals the product of the principal symbols.
 
@@ -792,7 +792,7 @@
 
 **nLab:** [symbol of a differential operator](https://ncatlab.org/nlab/show/symbol+of+a+differential+operator). It says: “the principal symbol is the highest degree homogeneous component of the symbol.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Compact divergence and curl make the dot product weakly continuous
 
@@ -800,7 +800,7 @@
 
 *Rules out counterexamples.* MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 46E35. arXiv math.AP. Level 3: graduate.
 
-**Definition.** Compensated compactness replaces strong convergence of one factor by compactness of a first-order combination of its derivatives. Weakly converging vector fields uₙ and vₙ qualify when div uₙ and curl vₙ lie in a compact subset of W⁻¹,ˢ, the space of first derivatives of Lˢ functions. Then the oscillations of uₙ are nearly divergence-free and those of vₙ nearly curl-free, so they are orthogonal at each frequency (our own).
+**Definition.** Compensated compactness replaces strong convergence of one factor by compactness of a first-order combination of its derivatives. Weakly converging vector fields uₙ and vₙ qualify when div uₙ and curl vₙ lie in a compact subset of W⁻¹,ˢ, the space of first derivatives of Lˢ functions.
 
 **Problem.** Let uₙ ⇀ u weakly in Lᵖ and vₙ ⇀ v weakly in Lᵠ, with 1/p + 1/q = 1/r &lt; 1. If div uₙ and curl vₙ lie in compact subsets of W⁻¹,ˢ for some s &gt; 1, then uₙ·vₙ ⇀ u·v weakly in Lʳ.
 
@@ -818,9 +818,9 @@
 
 *Rules out counterexamples.* MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure). arXiv math.AP. Level 3: graduate.
 
-**Definition.** A two-scale limit u₀ of uε always satisfies ‖u₀‖ ≤ lim inf ‖uε‖ in L². The convergence is strong two-scale convergence when the norms converge, ‖uε‖ → ‖u₀‖, so no part of the norm escapes into oscillations that u₀ does not record.
+**Definition.** A sequence uε in L² two-scale converges to u₀(x, y) when ∫uε(x)φ(x, x/ε) dx → ∫∫u₀(x, y)φ(x, y) dy dx for every smooth φ that is periodic in y. The convergence is strong two-scale convergence when also ‖uε‖ → ‖u₀‖ in L², so that no part of the norm escapes into oscillations that u₀ does not record.
 
-**Problem.** Suppose uε two-scale converges to u₀ and ‖uε‖ → ‖u₀‖ in L². Then for every vε that two-scale converges to v₀, the products uεvε converge in distributions to the cell average of u₀v₀.
+**Problem.** Suppose uε converges strongly two-scale to u₀. Then for every vε that two-scale converges to v₀, the products uεvε converge in distributions to the cell average of u₀v₀.
 
 **How the definition helps.** Norm convergence makes ‖uε − ψ(x, x/ε)‖ tend to ‖u₀ − ψ‖ for every admissible ψ (our own). With ψ near u₀, the product uεvε is close to ψ(x, x/ε)vε, which is a two-scale test of vε (our own). With weak two-scale convergence alone the claim fails: uε = vε = sin(2πx₁/ε²) two-scale converge to 0, but uεvε tends to 1/2 (our own).
 
@@ -836,7 +836,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 74Q05. arXiv math.AP. Level 3: graduate.
 
-**Definition.** Coefficients Aₙ H-converge to A when, for every right side f, the solutions of −div(Aₙ∇uₙ) = f satisfy uₙ ⇀ u and Aₙ∇uₙ ⇀ A∇u. Here u solves −div(A∇u) = f. The limit A is defined by what happens to the fluxes Aₙ∇uₙ, not by any limit of the entries of Aₙ.
+**Definition.** Coefficients Aₙ H-converge to A when the solutions uₙ of −div(Aₙ∇uₙ) = f, with zero boundary values, behave as follows for every right side f. They converge weakly to the solution u of −div(A∇u) = f, and the fluxes Aₙ∇uₙ converge weakly to A∇u. So the limit A is defined by the fluxes, not by any limit of the entries of Aₙ.
 
 **Problem.** Let α be 1-periodic, bounded and bounded below by a positive constant, and let ⟨·⟩ be the average over a period. Then the layered coefficients α(nx₁) in ℝᵈ H-converge to a diagonal matrix, with ⟨1/α⟩⁻¹ across the layers and ⟨α⟩ along them.
 
@@ -874,7 +874,7 @@
 
 **Definition.** The two-scale homogenized problem asks for a pair (u, u₁), with u in H¹₀(Ω) and a corrector u₁(x, y) that is periodic in the fast variable y. Here ∇y is the gradient in y. The pair must satisfy ∫∫A(y)(∇u + ∇y u₁)·(∇φ + ∇y φ₁) dy dx = ∫fφ dx for all such test pairs (φ, φ₁). It is one coercive problem for the large-scale unknown u and the corrector u₁ together.
 
-**Problem.** Let A be periodic, bounded and uniformly elliptic. The solutions uε of −div(A(x/ε)∇uε) = f in H¹₀ converge weakly, as a whole family, to the solution of −div(A\*∇u) = f.
+**Problem.** Let A be periodic, bounded and uniformly elliptic, and let uε solve −div(A(x/ε)∇uε) = f in H¹₀(Ω). The whole family uε converges weakly to the u of the two-scale homogenized problem, and u solves −div(A\*∇u) = f for a constant matrix A\*.
 
 **How the definition helps.** Testing with φ(x) + εφ₁(x, x/ε) passes the two-scale limit ∇u + ∇y u₁ of ∇uε straight into the equation (our own). So every limit pair solves the two-scale homogenized problem, which has one solution by Lax–Milgram, and the whole family converges (our own). Solving for u₁ in terms of ∇u, through the cell problem on one period, gives −div(A\*∇u) = f with a constant matrix A\* (our own).
 
@@ -927,11 +927,11 @@
 
 *Rules out counterexamples.* MSC 35B40 (Asymptotic behavior of solutions to PDEs), 37L15, 37L05. arXiv math.AP, math.DS. Level 3: graduate.
 
-**Definition.** An orbit u(t), t ≥ 0, of a semigroup on a Banach space is precompact if its closure is compact, not merely bounded. Then its ω-limit set, the set of limits of u(tₙ) along times tₙ → ∞, is nonempty, compact, connected and invariant, and u(t) approaches it.
+**Definition.** An orbit u(t), t ≥ 0, of a semigroup on a Banach space is precompact if its closure is compact, not merely bounded. Its ω-limit set is the set of limits of u(tₙ) along times tₙ → ∞.
 
 **Problem.** Let V be continuous and nonincreasing along a precompact orbit. Then the orbit approaches the largest invariant set on whose orbits V stays constant.
 
-**How the definition helps.** V(u(t)) decreases to a limit, and continuity makes V equal that limit on the invariant ω-limit set (our own). Boundedness alone fails: take left translation on L²(ℝ) and V(u) = ∫ w\|u\|² dx, with a weight w between 1 and 2 that strictly increases (our own). V strictly decreases along every nonzero orbit, so only {0} qualifies, yet every orbit keeps its distance from 0 as its mass escapes to −∞ (our own).
+**How the definition helps.** Precompactness makes the ω-limit set nonempty, compact and invariant, and makes u(t) approach it. V(u(t)) decreases to a limit, and continuity makes V equal that limit on the ω-limit set (our own). Boundedness alone fails: take left translation on L²(ℝ) and V(u) = ∫ w\|u\|² dx, with a weight w between 1 and 2 that strictly increases (our own). V strictly decreases along every nonzero orbit, so only {0} qualifies, yet every orbit keeps its distance from 0 as its mass escapes to −∞ (our own).
 
 **Paper or page:** [Some dynamical properties of constrained Modified Swift-Hohenberg Equation](https://arxiv.org/abs/2505.04194). It says: “If there is t₀ ≥ 0 such that {u(t):t&gt; t₀} := ⋃t&gt;t₀ S(t) x is relatively compact in ℋ, then the Ω-limit set Ω(x) is a compact, connected invariant set.”
 
@@ -964,7 +964,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 35B41 (Attractors), 37L30, 35L05. arXiv math.AP, math.DS. Level 3: graduate.
 
-**Definition.** A semigroup S(t) is asymptotically compact if, for every bounded sequence xₖ and times tₖ → ∞, the points S(tₖ)xₖ have a convergent subsequence. It asks for compactness only in the limit of large times, not for any S(t) to be a compact map.
+**Definition.** A semigroup S(t) is asymptotically compact if, for every bounded sequence xₖ and times tₖ → ∞, the points S(tₖ)xₖ have a convergent subsequence. The ω-limit set of a set B holds all limits of S(tₖ)xₖ with xₖ in B and tₖ → ∞. A global attractor is a compact set A with S(t)A = A for all t ≥ 0 that attracts every bounded set.
 
 **Problem.** Let a continuous semigroup have a bounded absorbing set B, a set that every bounded set enters for good. If the semigroup is asymptotically compact, the ω-limit set of B is a global attractor, even for damped waves, whose solution maps are not compact.
 
@@ -1002,15 +1002,15 @@
 
 *Rules out counterexamples.* MSC 35B50 (Maximum principles in context of PDEs), 35J10. arXiv math.AP. Level 3: graduate.
 
-**Definition.** For real bounded V on Ω, the lowest Dirichlet eigenvalue is the infimum of the energy ∫Ω (\|∇v\|² + Vv²) divided by ∫Ω v², over nonzero v ∈ H¹₀(Ω). When it is positive, every nonzero v in H¹₀(Ω) has positive energy.
+**Definition.** On a bounded domain Ω with real bounded V, the energy of a function v in H¹₀(Ω) is ∫Ω (\|∇v\|² + Vv²). Here H¹₀(Ω) holds the functions with square-integrable gradient and zero boundary values. The lowest Dirichlet eigenvalue of −Δ + V is the infimum of the energy over all v in H¹₀(Ω) with ∫Ω v² = 1.
 
-**Problem.** On a smooth bounded connected domain, suppose V is bounded and the lowest eigenvalue is positive. Any weak solution of −Δu + Vu = f with nonnegative square-integrable f and nonnegative boundary values is nonnegative almost everywhere.
+**Problem.** On a smooth bounded connected domain, suppose V is bounded and the lowest Dirichlet eigenvalue of −Δ + V is positive. Any weak solution of −Δu + Vu = f with nonnegative square-integrable f and nonnegative boundary values is nonnegative almost everywhere.
 
-**How the definition helps.** Testing the equation with the negative part w = max(−u,0), which lies in H¹₀(Ω), shows that the energy of w is at most zero, so w = 0 (our own). At eigenvalue zero it fails: minus a positive first eigenfunction solves the equation with zero forcing and zero boundary values.
+**How the definition helps.** A positive lowest Dirichlet eigenvalue gives every nonzero v in H¹₀(Ω) positive energy. The negative part w = max(−u, 0) lies in H¹₀(Ω), and testing the equation with w shows that the energy of w is at most zero (our own). So w = 0. At eigenvalue zero the theorem fails: minus a positive first eigenfunction solves the equation with zero forcing and zero boundary values.
 
 **Paper or page:** [Positive solutions of quasilinear elliptic equations with Fuchsian potentials in Wolff class](https://arxiv.org/abs/2204.08061v1). It says: “The weak maximum principle for $Q<sub>p,A,V</sub>$ holds true in ω:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The upper contact set turns the maximum principle into a volume count
 
@@ -1022,7 +1022,7 @@
 
 **Problem.** Let aⁱʲDᵢⱼu ≥ f on a bounded domain Ω, with eigenvalues of (aⁱʲ) between λ and Λ and u in C²(Ω) ∩ C(Ω̄). Then sup u ≤ sup over ∂Ω of u⁺ + diam(Ω)‖f⁻‖/(nω¹ᐟⁿλ), with the Lⁿ norm of f⁻ taken only over Γ⁺ and ω the volume of the unit ball (Aleksandrov–Bakelman–Pucci).
 
-**How the definition helps.** On Γ⁺ the matrix −D²u is positive semidefinite, so the inequality of arithmetic and geometric means gives det(−D²u) ≤ (f⁻/(nλ))ⁿ there (our own). The ball of slopes of radius M/diam(Ω) lies in Du(Γ⁺), and the area formula bounds its volume by the integral of det(−D²u) over Γ⁺, which gives the estimate (our own). Only Γ⁺ enters, and no smoothness of the coefficients is used, which is why the estimate drives the Krylov–Safonov theory (our own).
+**How the definition helps.** On Γ⁺ the Hessian of u is negative semidefinite, so the inequality of arithmetic and geometric means gives det(−D²u) ≤ (f⁻/(nλ))ⁿ there (our own). With M = sup u − sup of u⁺ on the boundary, every slope smaller than M/diam(Ω) is a gradient of u on Γ⁺ (our own). The area formula bounds the volume of this ball of slopes by ∫ det(−D²u) over Γ⁺, which gives the estimate (our own). Only Γ⁺ enters, and no smoothness of the coefficients is used (our own).
 
 **Paper or page:** [Dirichlet problems for second order linear elliptic equations with L¹-data](https://arxiv.org/abs/2209.04414). It says: “If u ∈ W2,nloc(Ω) ∩ C(Ω̄) satisfies L′u ≤ f in Ω, then supΩ u ≤ sup∂Ω u⁺ + C‖f‖n;Ω”
 
@@ -1041,7 +1041,7 @@
 
 **Problem.** If u is the Newtonian potential of a bounded, compactly supported f, then each ∂ᵢ∂ⱼu lies in BMO with norm at most C sup\|f\|. Bounded f can give unbounded second derivatives, so BMO cannot be replaced by bounded functions.
 
-**How the definition helps.** Here ∂ᵢ∂ⱼu = −RᵢRⱼf, and Calderón–Zygmund theory maps bounded functions into BMO under such singular integrals (our own). In the plane, u = x₁x₂ log\|x\| has bounded Laplacian 4x₁x₂/\|x\|², but ∂₁∂₂u = log\|x\| + 1 − 2x₁²x₂²/\|x\|⁴ (our own). After a cutoff, u is the Newtonian potential of its bounded, compactly supported Laplacian, and the unbounded logarithm lies in BMO (our own).
+**How the definition helps.** Here ∂ᵢ∂ⱼu = −RᵢRⱼf, where the Rᵢ are the Riesz transforms, and Calderón–Zygmund theory maps bounded functions into BMO under such singular integrals (our own). In the plane, u = x₁x₂ log\|x\| has bounded Laplacian 4x₁x₂/\|x\|², but ∂₁∂₂u = log\|x\| + 1 − 2x₁²x₂²/\|x\|⁴ (our own). After a cutoff, u is the Newtonian potential of its bounded, compactly supported Laplacian, and the unbounded logarithm lies in BMO (our own).
 
 **Wikipedia:** [Riesz transform](https://en.wikipedia.org/wiki/Riesz_transform), [Bounded mean oscillation](https://en.wikipedia.org/wiki/Bounded_mean_oscillation). It says: “In particular, one has the operator identity ∂ᵢ∂ⱼ = −RᵢRⱼΔ, valid as Fourier multipliers on 𝒮(ℝᵈ)”
 
@@ -1056,11 +1056,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J15, 42B35. arXiv math.AP. Level 3: graduate.
 
-**Definition.** A function has bounded mean oscillation (BMO) when its average distance from its own mean, over every ball, is bounded by one constant. For a positive supersolution u, testing with η²/u, where η is a cut-off, gives ∫\|∇ log u\|² ≤ Crⁿ⁻² on balls of radius r. By the Poincaré inequality, log u then lies in BMO.
+**Definition.** A function has bounded mean oscillation (BMO) when its average distance from its own mean, over every ball, is bounded by one constant.
 
 **Problem.** Let u be a positive solution of div(A∇u) = 0, with A measurable and uniformly elliptic. Then sup u ≤ C inf u on each ball whose double lies in the domain, with C depending only on the dimension and the ellipticity.
 
-**How the definition helps.** Since log u lies in BMO, the John–Nirenberg inequality bounds the mean of uᵖ times the mean of u⁻ᵖ, for one small p &gt; 0 (our own). Moser iteration bounds sup u by a mean of uᵖ and 1/inf u by a mean of u⁻ᵖ (our own). Multiplying the three bounds gives sup u ≤ C inf u; in Moser's original work, an extension of the John–Nirenberg lemma played this key role.
+**How the definition helps.** Testing with η²/u, where η is a cut-off, gives ∫\|∇ log u\|² ≤ Crⁿ⁻² on balls of radius r, so the Poincaré inequality puts log u in BMO. The John–Nirenberg inequality then bounds the mean of uᵖ times the mean of u⁻ᵖ, for one small p &gt; 0 (our own). Moser iteration bounds sup u by a mean of uᵖ and 1/inf u by a mean of u⁻ᵖ (our own). Multiplying the three bounds gives sup u ≤ C inf u.
 
 **Wikipedia:** [Jürgen Moser](https://en.wikipedia.org/wiki/J%C3%BCrgen_Moser). It says: “In his original work, a key role was played by an extension of the John–Nirenberg lemma.”
 
@@ -1077,11 +1077,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J15, 46E35. arXiv math.AP. Level 3: graduate.
 
-**Definition.** A function u lies in the Campanato space with exponent λ if ∫\|u − mean of u\|² over each ball of radius r is at most C times r to the power λ. For n &lt; λ ≤ n + 2, this space equals the Hölder space with exponent (λ − n)/2. So integral decay alone proves Hölder continuity.
+**Definition.** A function u lies in the Campanato space with exponent λ if ∫\|u − m\|² ≤ C r<sup>λ</sup> on each ball of radius r. Here m is the mean of u on the ball, and the constant C is the same for all balls.
 
 **Problem.** Let A be a uniformly elliptic matrix field with α-Hölder entries, where 0 &lt; α &lt; 1. Every weak solution of div(A∇u) = 0 has an α-Hölder gradient on each compactly contained subdomain.
 
-**How the definition helps.** On each ball, compare u with the solution v for A frozen at the center, and the Hölder bound on A makes ∇u − ∇v small (our own). Iterating over shrinking balls gives the decay of ∇u with λ = n + 2α (our own). Campanato's theorem turns this decay into Hölder continuity, with no pointwise estimate (our own).
+**How the definition helps.** For n &lt; λ ≤ n + 2, Campanato's theorem says that the Campanato space equals the Hölder space with exponent (λ − n)/2. So integral decay of ∇u is enough, with no pointwise estimate (our own). On each ball, compare u with the solution v for A frozen at the center, and the Hölder bound on A makes ∇u − ∇v small (our own). Iterating over shrinking balls gives the decay of ∇u with λ = n + 2α (our own).
 
 **Wikipedia:** [Morrey–Campanato space](https://en.wikipedia.org/wiki/Morrey%E2%80%93Campanato_space). It says: “When n &lt; λ ≤ n+p, the Campanato space is the space of Hölder continuous functions Cᵅ(Ω) with α = (λ − n)/p.”
 
@@ -1108,7 +1108,7 @@
 
 **Paper or page:** [Elliptic equations with a singular drift from a weak Morrey space](https://arxiv.org/abs/2208.10909). It says: “Assume ±u ∈ DG(Ω). Then there exists μ ∈ (0,1) depending only on n, q, γ such that u ∈ C<sup>μ<sub>loc</sub></sup>(Ω)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Distance-weighted Hölder norms give interior Schauder estimates on every domain
 
@@ -1134,7 +1134,7 @@
 
 *Rules out counterexamples.* MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J05, 31B10. arXiv math.AP. Level 3: graduate.
 
-**Definition.** A function f is Hölder continuous with exponent α, where 0 &lt; α ≤ 1, when one constant C gives \|f(x) − f(y)\| ≤ C\|x − y\|ᵅ for all x and y. This rate of continuity is what makes the integrals for the second derivatives of the Newtonian potential of f converge.
+**Definition.** A function f is Hölder continuous with exponent α when one constant C gives \|f(x) − f(y)\| ≤ C\|x − y\|ᵅ for all x and y. Here 0 &lt; α ≤ 1. The Newtonian potential of f is the convolution of f with the fundamental solution of the Laplacian.
 
 **Problem.** If f is bounded and Hölder continuous on a bounded domain, its Newtonian potential w is twice continuously differentiable inside the domain and solves Δw = f classically. Continuity of f alone does not give this.
 
@@ -1160,7 +1160,7 @@
 
 **Wikipedia:** [Sobolev space](https://en.wikipedia.org/wiki/Sobolev_space). It says: “trace-zero functions in W¹˒ᵖ(Ω) can be approximated by smooth functions with compact support.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Coercivity without symmetry solves divergence-free convection–diffusion weakly
 
@@ -1176,7 +1176,7 @@
 
 **Wikipedia:** [Weak formulation](https://en.wikipedia.org/wiki/Weak_formulation). It says: “This is a formulation of the Lax–Milgram theorem which relies on properties of the symmetric part of the bilinear form.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Leray's weak solutions give global existence for the Navier–Stokes equations
 
@@ -1184,7 +1184,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 35D30 (Weak solutions to PDEs), 35Q30, 35A01. arXiv math.AP. Level 3: graduate.
 
-**Definition.** A Leray solution of unforced incompressible Navier–Stokes flow on ℝ³ with viscosity ν &gt; 0 asks only for what the energy controls: u ∈ L∞ₜL²ₓ and ∇u ∈ L²ₜL²ₓ. It is divergence-free, solves the equation against smooth compactly supported divergence-free test fields, and attains its initial velocity strongly in L². It obeys ‖u(t)‖₂² + 2ν∫ₛᵗ‖∇u(τ)‖₂²dτ ≤ ‖u(s)‖₂² for s = 0 and almost every s &gt; 0, at every t ≥ s (our own).
+**Definition.** A Leray solution of the unforced Navier–Stokes equations on ℝ³ with viscosity ν is a divergence-free field u that solves them against smooth divergence-free test fields. Its energy ‖u(t)‖₂² stays bounded, ∇u is square-integrable in space and time, and u attains its initial velocity strongly in L². It obeys the energy inequality ‖u(t)‖₂² + 2ν∫ₛᵗ‖∇u(τ)‖₂²dτ ≤ ‖u(s)‖₂² for s = 0, for almost every s &gt; 0, and for every t ≥ s (our own).
 
 **Problem.** Every divergence-free initial velocity in L²(ℝ³) admits a global Leray weak solution of the unforced three-dimensional Navier–Stokes equations.
 
@@ -1229,7 +1229,7 @@
 
 **Wikipedia:** [Calculus of variations](https://en.wikipedia.org/wiki/Calculus_of_variations). It says: “This boundary condition is a consequence of the minimizing property of u: it is not imposed beforehand. Such conditions are called natural boundary conditions.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The weak formulation lets Lax–Milgram solve Poisson's equation
 
@@ -1259,7 +1259,7 @@
 
 **Problem.** Weyl’s lemma: every weak solution of Laplace’s equation agrees almost everywhere with a smooth harmonic function.
 
-**How the definition helps.** Weak solutions need no derivatives, so Hilbert-space methods find them easily, and smoothness becomes a separate question (our own remark). Weyl’s lemma answers it for Laplace’s equation. It can fail elsewhere: the wave equation has weak solutions that are not smooth.
+**How the definition helps.** All derivatives sit on φ, so convolving u with a radial mollifier gives another weak solution, which is smooth and so harmonic (our own). A radial mollifier is a smooth radial bump of integral one, and by the mean value property it does not change a harmonic function (our own). So these convolutions all agree, and they converge to u locally in L¹, so u equals their common value almost everywhere (our own). The lemma can fail for other equations: the wave equation has weak solutions that are not smooth.
 
 **Wikipedia:** [Weyl's lemma (Laplace equation)](https://en.wikipedia.org/wiki/Weyl%27s_lemma_%28Laplace_equation%29), [Weak solution](https://en.wikipedia.org/wiki/Weak_solution), [Hypoelliptic operator](https://en.wikipedia.org/wiki/Hypoelliptic_operator). It says: “Weyl's lemma, named after Hermann Weyl, states that every weak solution of Laplace's equation is a smooth solution.”
 
@@ -1291,7 +1291,7 @@
 
 *True by definition.* MSC 35D40 (Viscosity solutions to PDEs), 35B30. arXiv math.AP. Level 3: graduate.
 
-**Definition.** For functions uε on Ω, the upper half-relaxed limit at x is limsup uε(y) as ε → 0 and y → x together, and the lower one uses liminf. Because the point y moves, a test touching the limit at x is matched by tests touching uε at nearby points.
+**Definition.** For functions uε on Ω, the upper half-relaxed limit at x is limsup uε(y) as ε → 0 and y → x together, and the lower one uses liminf. A viscosity subsolution of an equation F = 0 satisfies F ≤ 0 at each smooth test function that touches it from above. A viscosity supersolution satisfies F ≥ 0 at each smooth test function that touches it from below.
 
 **Problem.** Take locally uniformly bounded viscosity solutions on a common open domain, for continuous operators that are nonincreasing in the second-derivative matrix and converge locally uniformly. Then the upper half-relaxed limit is a viscosity subsolution of the limit equation, and the lower one is a supersolution.
 
@@ -1309,7 +1309,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 35D40 (Viscosity solutions to PDEs), 35F21, 35A02. arXiv math.AP. Level 3: graduate.
 
-**Definition.** Evans calls a Lipschitz u a weak solution of uₜ + H(Du) = 0 with u = g at t = 0 when it solves the equation almost everywhere and is semiconcave. Semiconcave means u(x + z, t) − 2u(x, t) + u(x − z, t) ≤ C(1 + 1/t)\|z\|² for all x, z and t &gt; 0. This allows corners that point up, like the top of 1 − \|x\|, but forbids corners that point down, like the bottom of \|x\|.
+**Definition.** A function u(x, t) is semiconcave if u(x + z, t) − 2u(x, t) + u(x − z, t) ≤ C(1 + 1/t)\|z\|² for all x, z and t &gt; 0. It may have corners that point up, like 1 − \|x\|, but none that point down, like \|x\|. A weak solution of uₜ + H(Du) = 0 with u = g at t = 0 is here a semiconcave Lipschitz u that solves the equation almost everywhere.
 
 **Problem.** Let H be smooth and convex with H(p)/\|p\| → ∞, and let g be Lipschitz; then uₜ + H(Du) = 0 has at most one weak solution. If also H is uniformly convex or g semiconcave, it is the Hopf–Lax function, the minimum over y of g(y) + tL((x − y)/t), with L the Legendre transform of H.
 
@@ -1353,7 +1353,7 @@
 
 **Wikipedia:** [Viscosity solution](https://en.wikipedia.org/wiki/Viscosity_solution). It says: “if for any point x₀ ∈ Ω and any C² function φ such that φ(x₀) = u(x₀) and φ ≥ u in a neighborhood of x₀”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Viscosity solutions make nonsmooth solutions unique
 
@@ -1381,7 +1381,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 35E05 (Fundamental solutions to PDEs and systems of PDEs with constant coefficients), 46F10. arXiv math.AP. Level 3: graduate.
 
-**Definition.** A fundamental solution of P(∂) on ℝⁿ is a distribution E with P(∂)E = δ₀, the point source that sends each smooth compactly supported test φ to φ(0). Convolving E with a compactly supported source f then solves P(∂)u = f.
+**Definition.** A fundamental solution of a constant-coefficient differential operator P(∂) on ℝⁿ is a distribution E with P(∂)E = δ₀. Here δ₀ is the point source, the distribution that sends each smooth compactly supported test function φ to φ(0).
 
 **Problem.** The Malgrange–Ehrenpreis theorem says that every nonzero linear differential operator with constant coefficients has a fundamental solution. So P(∂)u = f has a solution for every compactly supported distribution f.
 
@@ -1401,11 +1401,11 @@
 
 *True by definition.* MSC 35F05 (Linear first-order PDEs). arXiv math.AP. Level 3: graduate.
 
-**Definition.** Transport by an invertible volume-preserving flow Φₜ carries each value of the initial scalar u₀ along its path: uₜ(Φₜ(x)) = u₀(x) for almost every starting point x. Values and volumes are both kept, so the distribution of values never changes.
+**Definition.** Transport by an invertible volume-preserving flow Φₜ carries each value of the initial scalar u₀ along its path: uₜ(Φₜ(x)) = u₀(x) for almost every starting point x.
 
 **Problem.** On a periodic domain, the spatial integral of any measurable function of the transported scalar stays constant whenever its initial integral exists and is finite.
 
-**How the definition helps.** Changing variables to the starting positions, which keeps volume, gives ∫G(uₜ) = ∫G(u₀) for every measurable G with finite initial integral (our own). For a single shear on the two-dimensional torus, the paper shows that every space-time integrable weak solution has this path form.
+**How the definition helps.** Changing variables to the starting positions, which keeps volume, gives ∫G(uₜ) = ∫G(u₀) for every measurable G with finite initial integral (our own).
 
 **Paper or page:** [Non-Uniqueness and Inadmissibility of the Vanishing Viscosity Limit of the Passive Scalar Transport Equation](https://arxiv.org/abs/2307.00809v4). It says: “In particular, f is a renormalised weak solution”
 
@@ -1440,9 +1440,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 35H10 (Hypoelliptic equations), 35E20. arXiv math.AP. Level 3: graduate.
 
-**Definition.** Hörmander's condition on the polynomial symbol a(ξ) of a(D) says that if ζ tends to infinity in the complex zero set of a, so does \|Im ζ\|.
+**Definition.** Let a(D) be a constant-coefficient differential operator of order m with polynomial symbol a(ξ). Hörmander's condition says that \|Im ζ\| → ∞ whenever ζ → ∞ within the complex zero set of a. The operator a(D) is hypoelliptic if, on every open set, each distribution u with smooth a(D)u is smooth.
 
-**Problem.** Hörmander's theorem: a(D) is hypoelliptic if and only if this condition holds. Then every solution of a(D)u = f with f in the local Sobolev space Hˢ lies in Hˢ⁺ᵟᵐ, for a fixed δ &gt; 0.
+**Problem.** Hörmander's theorem: a(D) is hypoelliptic if and only if Hörmander's condition holds. Then every solution of a(D)u = f with f in the local Sobolev space Hˢ lies in Hˢ⁺ᵟᵐ, for a fixed δ &gt; 0.
 
 **How the definition helps.** The condition turns a regularity property of all distributions into an algebraic property of one polynomial (our own). The heat symbol iτ + η·η passes: on its zeros τ = iη·η, a bounded imaginary part forces a bounded zero (our own). The wave operator fails: −τ² + \|ξ\|² has real zeros τ = ±\|ξ\| going to infinity (our own).
 
@@ -1500,13 +1500,13 @@
 
 **Definition.** A solution u of the Helmholtz equation in three dimensions, with wave number k &gt; 0, satisfies the Sommerfeld radiation condition when r(∂u/∂r − iku) → 0 uniformly in direction as r → ∞. It admits outgoing waves like exp(ikr)/r and excludes standing waves like sin(kr)/r.
 
-**Problem.** Outside a bounded smooth obstacle with connected exterior, two radiating solutions of Δu + k²u = 0 with the same boundary values agree.
+**Problem.** Outside a bounded smooth obstacle with connected exterior, two solutions of Δu + k²u = 0 that satisfy the Sommerfeld radiation condition and have the same boundary values agree.
 
-**How the definition helps.** The radiation condition rules out standing waves with zero boundary values, such as sin(k(r − a))/r outside a ball of radius a (our own). For the difference of two solutions, Green’s identity and the radiation condition make the integral of its squared magnitude over distant spheres tend to zero (our own proof). Rellich’s lemma then forces the difference to vanish.
+**How the definition helps.** For the difference of two solutions, Green’s identity and the radiation condition make the integral of its squared magnitude over distant spheres tend to zero (our own proof). Rellich’s lemma then forces the difference to vanish. The radiation condition rules out standing waves with zero boundary values, such as sin(k(r − a))/r outside a ball of radius a (our own).
 
 **Wikipedia:** [Sommerfeld radiation condition](https://en.wikipedia.org/wiki/Sommerfeld_radiation_condition). It says: “The Sommerfeld radiation condition is used to solve uniquely the Helmholtz equation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Below the mass-critical exponent the constrained Schrödinger energy is bounded below
 
@@ -1514,11 +1514,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35J20 (Variational methods for second-order elliptic equations), 35Q55. arXiv math.AP. Level 3: graduate.
 
-**Definition.** Consider I(u) = ½∫\|∇u\|² − (1/p)∫\|u\|ᵖ on the mass sphere {u ∈ H¹(ℝᴺ): ∫u² = m}. There the Gagliardo–Nirenberg inequality bounds ∫\|u\|ᵖ by a constant times ∫\|∇u\|² raised to the power N(p − 2)/4. The mass-critical exponent p = 2 + 4/N is where this power equals 1.
+**Definition.** The mass sphere is the set of u in H¹(ℝᴺ) with ∫u² = m, for a fixed mass m &gt; 0. The mass-critical exponent is p = 2 + 4/N.
 
 **Problem.** If 2 &lt; p &lt; 2 + 4/N, then I is bounded below and coercive on every mass sphere, and its infimum there is negative. If p &gt; 2 + 4/N, and p &lt; 2N/(N − 2) when N ≥ 3, then I is unbounded below on every mass sphere.
 
-**How the definition helps.** Below the mass-critical exponent the nonlinear term is at most a power less than 1 of ∫\|∇u\|², so the kinetic term wins (our own). The mass-preserving dilation multiplies ∫\|∇u\|² by exp(2s) and ∫\|u\|ᵖ by exp(N(p − 2)s/2) (our own). Letting s → −∞ gives negative energy below the exponent, and s → +∞ sends the energy to −∞ above it (our own).
+**How the definition helps.** On a mass sphere, the Gagliardo–Nirenberg inequality bounds ∫\|u\|ᵖ by a constant times ∫\|∇u\|² raised to the power N(p − 2)/4. Below the mass-critical exponent this power is less than 1, so the kinetic term wins (our own). The mass-preserving dilation multiplies ∫\|∇u\|² by exp(2s) and ∫\|u\|ᵖ by exp(N(p − 2)s/2) (our own). Letting s → −∞ gives negative energy below the exponent, and s → +∞ sends the energy to −∞ above it (our own).
 
 **Wikipedia:** [Normalized solutions (nonlinear Schrödinger equation)](https://en.wikipedia.org/wiki/Normalized_solutions_%28nonlinear_Schr%C3%B6dinger_equation%29). It says: “From the Gagliardo-Nirenberg inequality, we can find that the nonlinearity satisfying L²-subcritical or critical or supercritical leads to a different geometry for functional.”
 
@@ -1532,11 +1532,11 @@
 
 *Rules out counterexamples.* MSC 35J20 (Variational methods for second-order elliptic equations), 46E35. arXiv math.AP, math.FA. Level 3: graduate.
 
-**Definition.** The radial functions in H¹(ℝᴺ), N ≥ 2, are those that depend only on \|x\|. They cannot carry their mass off along translations. Strauss's lemma gives them the uniform decay \|u(x)\| ≤ C‖u‖ times \|x\| raised to the power (1 − N)/2 for \|x\| ≥ 1.
+**Definition.** A function in H¹(ℝᴺ), N ≥ 2, is radial if it depends only on \|x\|. Here H¹(ℝᴺ) holds the square-integrable functions with square-integrable gradient.
 
 **Problem.** Let N ≥ 2, and let 2 &lt; p &lt; 2N/(N − 2), or p &gt; 2 when N = 2. Then the embedding of the radial functions in H¹(ℝᴺ) into Lᵖ(ℝᴺ) is compact.
 
-**How the definition helps.** The uniform decay makes the Lᵖ mass outside a large ball uniformly small, since p &gt; 2, and Rellich's theorem handles the ball (our own). The excluded counterexample is a translated bump u(x − n·e) (our own). It is bounded in H¹ and tends weakly to zero, but keeps its Lᵖ norm (our own).
+**How the definition helps.** Strauss's lemma gives radial functions the uniform decay \|u(x)\| ≤ C‖u‖ times \|x\| raised to the power (1 − N)/2 for \|x\| ≥ 1. This decay makes the Lᵖ mass outside a large ball uniformly small, since p &gt; 2, and Rellich's theorem handles the ball (our own). The excluded counterexample is a translated bump u(x − n·e), which is not radial (our own). It is bounded in H¹ and tends weakly to zero, but keeps its Lᵖ norm (our own).
 
 **Paper or page:** [Problems involving the fractional g-Laplacian with Lack of Compactness](https://arxiv.org/abs/2205.05919). It says: “Then, the embedding W<sup>(s,G)</sup><sub>rad</sub>(ℝᴺ) ↪︎ L<sup>Ψ</sup>(ℝᴺ) is compact.”
 
@@ -1550,11 +1550,11 @@
 
 *Rules out counterexamples.* MSC 35J20 (Variational methods for second-order elliptic equations), 35B33, 35J61. arXiv math.AP. Level 3: graduate.
 
-**Definition.** A bounded smooth domain Ω is star-shaped about the origin if each segment from the origin to a point of Ω stays in Ω. Then x·ν ≥ 0 on the boundary, where ν is the outward unit normal. This is the sign of the boundary term in Pohozaev's identity, which comes from testing the equation with x·∇u.
+**Definition.** A bounded smooth domain Ω is star-shaped about the origin if each segment from the origin to a point of Ω stays in Ω.
 
 **Problem.** Let Ω ⊂ ℝᴺ, N ≥ 3, be bounded, smooth and star-shaped, and let p = 2N/(N − 2) be the critical Sobolev exponent. For λ ≤ 0, the problem −Δu = λu + uᵖ⁻¹ in Ω, u = 0 on the boundary, has no positive solution.
 
-**How the definition helps.** Star-shapedness makes the boundary term nonnegative, and at the critical exponent Pohozaev's identity reads λ∫u² = ½∫(∂u/∂ν)²(x·ν) over the boundary (our own). So λ &lt; 0 is impossible, and for λ = 0 the Hopf lemma, ∂u/∂ν &lt; 0 on the boundary, makes the right side positive (our own). On an annulus, which is not star-shaped, Kazdan and Warner found positive radial solutions (our own).
+**How the definition helps.** Star-shapedness gives x·ν ≥ 0 on the boundary, where ν is the outward unit normal. Testing the equation with x·∇u gives Pohozaev's identity, which at the critical exponent reads λ∫u² = ½∫(∂u/∂ν)²(x·ν) over the boundary (our own). So λ &lt; 0 is impossible, and for λ = 0 the Hopf lemma, ∂u/∂ν &lt; 0 on the boundary, makes the right side positive (our own). On an annulus, which is not star-shaped, Kazdan and Warner found positive radial solutions (our own).
 
 **Wikipedia:** [Pokhozhaev's identity](https://en.wikipedia.org/wiki/Pokhozhaev%27s_identity). It says: “Pokhozhaev's identity is an integral relation satisfied by stationary localized solutions to a nonlinear Schrödinger equation or nonlinear Klein–Gordon equation.”
 
@@ -1571,11 +1571,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35J20 (Variational methods for second-order elliptic equations), 35A15, 35Q55. arXiv math.AP. Level 3: graduate.
 
-**Definition.** Let I(m) be the infimum of an energy E over u ∈ H¹(ℝᴺ) with ∫u² = m. I is strictly subadditive if I(m) &lt; I(a) + I(m − a) whenever 0 &lt; a &lt; m. Lions's lemma says that, after a subsequence, a sequence of probability measures on ℝᴺ vanishes, splits into two far-apart pieces, or stays tight after translations.
+**Definition.** Let I(m) be the infimum of an energy E over u ∈ H¹(ℝᴺ) with ∫u² = m. The function I is strictly subadditive if I(m) &lt; I(a) + I(m − a) whenever 0 &lt; a &lt; m.
 
 **Problem.** Let E(u) = ½∫\|∇u\|² − ∫F(u), where F(s)/s² → 0 as s → 0 and \|F(s)\| ≤ C(s² + \|s\|ʳ) with r &lt; 2 + 4/N. If I(m) &lt; 0 and I is strictly subadditive, then every minimizing sequence has a subsequence that converges in H¹ after translations, so a minimizer exists.
 
-**How the definition helps.** Strict subadditivity rules out a split of uₙ²/m, since pieces of masses a and m − a cost at least I(a) + I(m − a) (our own). Vanishing makes ∫F(uₙ) tend to zero, so the energy would be at least 0 &gt; I(m) (our own). Only compactness is left, and the work moves to proving strict subadditivity, usually by scaling (our own).
+**How the definition helps.** Lions's lemma says that, after a subsequence, a sequence of probability measures on ℝᴺ vanishes, splits into two far-apart pieces, or stays tight after translations. Strict subadditivity rules out a split of uₙ²/m, since pieces of masses a and m − a cost at least I(a) + I(m − a) (our own). Vanishing makes ∫F(uₙ) tend to zero, so the energy would be at least 0 &gt; I(m) (our own). Only compactness is left, and the work moves to proving strict subadditivity, usually by scaling (our own).
 
 **Wikipedia:** [Pierre-Louis Lions](https://en.wikipedia.org/wiki/Pierre-Louis_Lions). It says: “Lions introduced the "concentration-compactness principle", which characterizes when minimizing sequences of functionals may fail to subsequentially converge.”
 
@@ -1591,11 +1591,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35J20 (Variational methods for second-order elliptic equations), 58E05, 35J61. arXiv math.AP. Level 3: graduate.
 
-**Definition.** Let F(x,s) be the integral of f(x,t) over t from 0 to s. The nonlinearity f satisfies the Ambrosetti–Rabinowitz condition if 0 &lt; θF(x,s) ≤ s·f(x,s) for some θ &gt; 2 and all large \|s\|. So F grows at least like \|s\| raised to θ, faster than the quadratic part of the energy.
+**Definition.** Let F(x,s) be the integral of f(x,t) over t from 0 to s. The nonlinearity f satisfies the Ambrosetti–Rabinowitz condition if 0 &lt; θF(x,s) ≤ s·f(x,s) for some θ &gt; 2 and all large \|s\|. A Palais–Smale sequence of a functional J is a sequence uₙ with J(uₙ) bounded and J′(uₙ) → 0.
 
 **Problem.** Let Ω ⊂ ℝᴺ, N ≥ 3, be bounded, and let f satisfy \|f(x,s)\| ≤ C(1 + \|s\|ʳ) with r &lt; (N + 2)/(N − 2). If f also satisfies the Ambrosetti–Rabinowitz condition, every Palais–Smale sequence of J(u) = ½∫\|∇u\|² − ∫F(x,u) on H₀¹(Ω) is bounded and has a convergent subsequence.
 
-**How the definition helps.** For a Palais–Smale sequence, with J(uₙ) bounded and J′(uₙ) → 0, the condition gives C + o(‖uₙ‖) ≥ J(uₙ) − J′(uₙ)uₙ/θ ≥ (½ − 1/θ)‖uₙ‖² − C (our own). So ‖uₙ‖ is bounded, and Rellich's compact embedding then gives strong convergence (our own). If also f(x,s)/s → 0 as s → 0, the mountain pass theorem gives a nonzero solution (our own).
+**How the definition helps.** For a Palais–Smale sequence, the Ambrosetti–Rabinowitz condition gives C + o(‖uₙ‖) ≥ J(uₙ) − J′(uₙ)uₙ/θ ≥ (½ − 1/θ)‖uₙ‖² − C (our own). So ‖uₙ‖ is bounded, and Rellich's compact embedding then gives strong convergence (our own). If also f(x,s)/s → 0 as s → 0, the mountain pass theorem gives a nonzero solution (our own).
 
 **Wikipedia:** [Mountain pass theorem](https://en.wikipedia.org/wiki/Mountain_pass_theorem). It says: “The mountain pass theorem is an existence theorem from the calculus of variations, originally due to Antonio Ambrosetti and Paul Rabinowitz.”
 
@@ -1631,7 +1631,7 @@
 
 **Definition.** Energies Fε Γ-converge to F if F(u) ≤ liminf Fε(uε) whenever uε → u, and every u is the limit of some uε with Fε(uε) → F(u). Together these two inequalities make cluster points of minimizers of Fε minimize F.
 
-**Problem.** Let W ≥ 0 be continuous and vanish only at ±1, let c = ∫√(2W) over \[−1, 1\], and let Fε(u) = ∫(½ε\|∇u\|² + W(u)/ε). Then Fε Γ-converges in L¹ to c times the perimeter of E at u = 1 on E and −1 off E, and to +∞ elsewhere.
+**Problem.** Let W ≥ 0 be continuous and vanish only at ±1, let c = ∫√(2W) over \[−1, 1\], and let Fε(u) = ∫(½ε\|∇u\|² + W(u)/ε). Then Fε Γ-converges in L¹ to c times the perimeter of the set where u = 1, for u with values ±1, and to +∞ for every other u.
 
 **How the definition helps.** The lower bound follows from ½ε\|∇u\|² + W(u)/ε ≥ \|∇(Φ∘u)\| with Φ′ = √(2W), and lower semicontinuity of total variation (our own). The upper bound places the optimal one-dimensional profile across the boundary of E (our own). With a compactness bound in the space of functions of bounded variation, minimizers at fixed volume converge to sets of least perimeter (our own).
 
@@ -1647,11 +1647,11 @@
 
 *Rules out counterexamples.* MSC 35J25 (Boundary value problems for second-order elliptic equations), 35B65, 35J05. arXiv math.AP. Level 3: graduate.
 
-**Definition.** On a convex domain, every principal curvature of the boundary is nonnegative at smooth points. For smooth u vanishing on the boundary, ∫\|D²u\|² equals ∫(Δu)² minus a boundary integral of the curvature sum times (∂u/∂ν)². Convexity makes that subtracted term nonnegative.
+**Definition.** A domain is convex if it contains the segment between any two of its points. At each smooth boundary point of a convex domain, every principal curvature of the boundary is nonnegative.
 
 **Problem.** On a bounded convex domain, the weak solution u in H¹₀ of −Δu = f with f in L² lies in H² and satisfies ‖D²u‖ ≤ ‖f‖ in L². On a polygon with an angle above π, such as an L-shape, this fails.
 
-**How the definition helps.** The identity gives ‖D²u‖ ≤ ‖Δu‖ on smooth convex domains, and smooth convex approximation passes this to the limit (our own). At a corner of angle ω &gt; π, a cutoff times r to the power π/ω times sin(πθ/ω) vanishes on the edges (our own). Its Laplacian is smooth, but its second derivatives behave like r to the power π/ω − 2, which is not square integrable (our own).
+**How the definition helps.** For smooth u vanishing on the boundary of a smooth domain, ∫\|D²u\|² equals ∫(Δu)² minus a boundary integral of the curvature sum times (∂u/∂ν)². Convexity makes the subtracted term nonnegative, so ‖D²u‖ ≤ ‖Δu‖, and smooth convex approximation passes this to the limit (our own). At a corner of angle ω &gt; π, a cutoff times r to the power π/ω times sin(πθ/ω) vanishes on the edges (our own). Its Laplacian is smooth, but its second derivatives behave like r to the power π/ω − 2, which is not square integrable (our own).
 
 **Wikipedia:** [Elliptic boundary value problem](https://en.wikipedia.org/wiki/Elliptic_boundary_value_problem). It says: “The boundary of Ω is C², or Ω is convex. It may be tempting to infer that if ∂Ω is piecewise C² then u is indeed in H², but that is unfortunately false.”
 
@@ -1673,7 +1673,7 @@
 
 **Wikipedia:** [Trace operator](https://en.wikipedia.org/wiki/Trace_operator). It says: “The characterization of the range of T implies that for T u = g to hold the regularity g ∈ H½(∂Ω) is necessary. This regularity is also sufficient for the existence of a weak solution”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Gårding's inequality gives the Fredholm alternative for nonsymmetric Dirichlet problems
 
@@ -1681,11 +1681,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35J25 (Boundary value problems for second-order elliptic equations), 47A53, 35D30. arXiv math.AP, math.FA. Level 3: graduate.
 
-**Definition.** A bilinear form B on H¹₀ (functions with square-integrable gradient and zero boundary values) satisfies Gårding's inequality if B\[u, u\] ≥ β‖∇u‖² − γ‖u‖² with β &gt; 0. Then B\[u, v\] + γ(u, v) in L² is coercive, even when B is not. Every uniformly elliptic divergence-form operator with bounded coefficients has such an energy form.
+**Definition.** A bilinear form B on H¹₀ (functions with square-integrable gradient and zero boundary values) satisfies Gårding's inequality if B\[u, u\] ≥ β‖∇u‖² − γ‖u‖² with β &gt; 0. Then the shifted form B\[u, v\] + γ(u, v), with (u, v) the L² inner product, is coercive even when B is not.
 
-**Problem.** On a bounded domain, either Lu = f with zero boundary values has exactly one weak solution for each square-integrable f, or Lu = 0 has a nonzero one. In the second case the solutions form a finite-dimensional space, and Lu = f is solvable exactly when f is orthogonal to the adjoint's solutions.
+**Problem.** Let L be a uniformly elliptic divergence-form operator with bounded coefficients on a bounded domain. Either Lu = f with zero boundary values has exactly one weak solution for each square-integrable f, or Lu = 0 has a nonzero one.
 
-**How the definition helps.** The shifted form is coercive, so Lax–Milgram inverts L + γ, and Rellich's theorem makes the inverse K compact on L² (our own). Then Lu = f becomes (I − γK)u = Kf, and the Fredholm alternative for compact operators applies (our own). Coercivity is needed only after the shift, so drift terms of any size are allowed (our own).
+**How the definition helps.** The energy form of L satisfies Gårding's inequality, so the shifted form is coercive and Lax–Milgram inverts L + γ (our own). Rellich's theorem makes the inverse K compact on L², and the Fredholm alternative for compact operators applies to (I − γK)u = Kf (our own). In the second case it also makes the solutions of Lu = 0 a finite-dimensional space, and Lu = f solvable exactly when f is orthogonal to the adjoint's solutions. Coercivity is needed only after the shift, so drift terms of any size are allowed (our own).
 
 **Wikipedia:** [Fredholm alternative](https://en.wikipedia.org/wiki/Fredholm_alternative), [Gårding's inequality](https://en.wikipedia.org/wiki/G%C3%A5rding%27s_inequality). It says: “for μ₀ ≫ 0 the operator L + μ₀ is positive, and then employing elliptic estimates, one can prove that L + μ₀ : dom(L) → X is a bijection, and its inverse is a compact, everywhere-defined operator K”
 
@@ -1699,9 +1699,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 35J25 (Boundary value problems for second-order elliptic equations), 35B50. arXiv math.AP. Level 3: graduate.
 
-**Definition.** A boundary vector field β is oblique if β · ν &gt; 0 everywhere, where ν is the outward unit normal. At a boundary maximum, ∇u points along ν. So obliqueness gives β · ∇u the sign of the normal derivative.
+**Definition.** A boundary vector field β is oblique if β · ν &gt; 0 everywhere, where ν is the outward unit normal.
 
-**Problem.** Let Ω be bounded with C² boundary, let Lu = 0 with L uniformly elliptic and c ≤ 0, and let β be oblique. If u is C¹ up to the boundary with β · ∇u + γu = 0 there and γ &gt; 0, then u = 0.
+**Problem.** Let Ω be bounded with C² boundary, let Lu = 0 with L uniformly elliptic and zero-order coefficient c ≤ 0, and let β be oblique. If u is C¹ up to the boundary with β · ∇u + γu = 0 there and γ &gt; 0, then u = 0.
 
 **How the definition helps.** Obliqueness turns the positive normal slope that Hopf's lemma gives at a boundary maximum into β · ∇u &gt; 0 (our own). A nonconstant u with a positive maximum would then have β · ∇u + γu &gt; 0 at a boundary point (our own). A positive constant also fails, since then β · ∇u + γu = γu &gt; 0 (our own). The same argument for −u excludes a negative minimum, so u = 0 (our own).
 
@@ -1717,11 +1717,11 @@
 
 *Rules out counterexamples.* MSC 35J25 (Boundary value problems for second-order elliptic equations), 35B50. arXiv math.AP. Level 3: graduate.
 
-**Definition.** A domain satisfies the interior ball condition at a boundary point x₀ if some open ball inside the domain has x₀ on its boundary sphere. The ball carries an explicit barrier: a subsolution that vanishes on the sphere and rises strictly inward.
+**Definition.** A domain satisfies the interior ball condition at a boundary point x₀ if some open ball inside the domain has x₀ on its boundary sphere.
 
-**Problem.** Let Lu ≥ 0 on a connected domain, where L is uniformly elliptic with bounded coefficients and c ≤ 0, and u is continuous up to the boundary. If u has a nonnegative maximum at a boundary point x₀ with an interior ball, then u is constant or ∂u/∂ν(x₀) &gt; 0 whenever this derivative exists.
+**Problem.** Let Lu ≥ 0 on a connected domain, where L is uniformly elliptic with bounded coefficients and zero-order coefficient c ≤ 0, and u is continuous up to the boundary. If u has a nonnegative maximum at a boundary point x₀ with an interior ball, then u is constant or ∂u/∂ν(x₀) &gt; 0 whenever this derivative exists.
 
-**How the definition helps.** Comparison with the barrier on an annulus makes u fall off at least linearly inward from x₀ (our own). In the quarter plane x, y &gt; 0, the harmonic function −xy is negative inside and zero on the edges, with zero gradient at the corner (our own). No ball inside the quarter plane touches the corner, so the condition excludes this case (our own).
+**How the definition helps.** The interior ball carries an explicit barrier, a subsolution that vanishes on the sphere and rises strictly inward. Comparison with the barrier on an annulus makes u fall off at least linearly inward from x₀ (our own). In the quarter plane x, y &gt; 0, the harmonic function −xy is negative inside and zero on the edges, with zero gradient at the corner (our own). No ball inside the quarter plane touches the corner, so the condition excludes this case (our own).
 
 **Wikipedia:** [Hopf lemma](https://en.wikipedia.org/wiki/Hopf_lemma). It says: “The regularity assumption on Ω can be replaced with an interior ball condition: the lemma holds provided that there exists an open ball B ⊂ Ω with x₀ ∈ ∂B.”
 
@@ -1735,11 +1735,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35J60 (Nonlinear elliptic equations), 49N60, 35B65. arXiv math.AP, math.OC. Level 3: graduate.
 
-**Definition.** The equation div(A∇u) = 0 has bounded measurable coefficients when A(x) is only measurable and λ\|ξ\|² ≤ A(x)ξ·ξ ≤ Λ\|ξ\|² for all ξ. No continuity of A is assumed. If w minimizes ∫L(∇w) with λI ≤ D²L ≤ ΛI, each derivative ∂w/∂xₖ solves such an equation with A = D²L(∇w).
+**Definition.** The equation div(A∇u) = 0 has bounded measurable coefficients when A(x) is only measurable and λ\|ξ\|² ≤ A(x)ξ·ξ ≤ Λ\|ξ\|² for all ξ, with constants 0 &lt; λ ≤ Λ. No continuity of A is assumed.
 
 **Problem.** Let L be smooth with D²L between two positive multiples of the identity. Then every H¹ minimizer of ∫L(∇w) has Hölder continuous first derivatives, so it is smooth, and real analytic when L is analytic.
 
-**How the definition helps.** Nothing is known about ∇w beyond square integrability, so D²L(∇w) is only measurable, and only a theorem for measurable coefficients can apply (our own). Difference quotients show that w lies in H² locally, so differentiating the Euler–Lagrange equation div(∇L(∇w)) = 0 is legitimate (our own). De Giorgi's theorem then makes ∇w Hölder continuous, and Schauder estimates raise this to smoothness (our own).
+**How the definition helps.** Each derivative ∂w/∂xₖ of a minimizer solves div(A∇u) = 0 with A = D²L(∇w). Only square integrability of ∇w is known, so A is only measurable, and only a theorem for measurable coefficients can apply (our own). Difference quotients show that w lies in H² locally, so differentiating the Euler–Lagrange equation div(∇L(∇w)) = 0 is legitimate (our own). De Giorgi's theorem then makes ∇w Hölder continuous, and Schauder estimates raise this to smoothness (our own).
 
 **Wikipedia:** [Hilbert's nineteenth problem](https://en.wikipedia.org/wiki/Hilbert%27s_nineteenth_problem). It says: “This means that u=wₓₖ satisfies the linear equation Dᵢ(aⁱʲ(x)Dⱼu)=0 with aⁱʲ = Lₚᵢₚⱼ(Dw)”
 
@@ -1751,19 +1751,19 @@
 
 ### Weak flux needs only traces
 
-**Remember:** Two lifts differ by a zero-boundary test.
+**Remember:** Two extensions differ by a function with zero boundary values.
 
 *True by definition. Confidence: medium.* MSC 35J67 (Boundary values of solutions to elliptic equations and elliptic systems), 46E35. arXiv math.AP. Level 3: graduate.
 
-**Definition.** For a square-integrable field F with square-integrable weak divergence, the outward flux on a boundary trace is ∫(F·∇v + v div F), where v is any function with that trace whose value and weak first derivatives are square-integrable. By the definition of weak divergence, this integral vanishes when v is smooth with compact support inside.
+**Definition.** Let F be a square-integrable vector field with square-integrable weak divergence. Its outward flux against a boundary trace g is ∫(F·∇v + v div F), where v is any extension of g. An extension of g is a function with trace g whose value and weak first derivatives are square-integrable.
 
-**Problem.** On a bounded domain with locally Lipschitz boundary graphs, suppose the vector field F and its weak divergence are square-integrable. The integral defines a continuous functional on boundary traces, independent of the chosen extension v.
+**Problem.** On a bounded domain with locally Lipschitz boundary graphs, suppose the vector field F and its weak divergence are square-integrable. The outward flux is a continuous functional on boundary traces and does not depend on the chosen extension v.
 
-**How the definition helps.** Two extensions differ by a zero-trace function, which is a limit of smooth compactly supported ones, and the integral vanishes on each of them (our own). Cauchy–Schwarz passes this to the limit and bounds the functional by the smallest extension norm.
+**How the definition helps.** By the definition of weak divergence, the integral vanishes when v is smooth with compact support inside. Two extensions differ by a zero-trace function, which is a limit of such functions, so the integral is the same for both (our own). Cauchy–Schwarz passes this to the limit and bounds the functional by the smallest extension norm.
 
 **Wikipedia:** [Green's identities](https://en.wikipedia.org/wiki/Green%27s_identities). It says: “is essentially the higher dimensional equivalent of integration by parts”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### An obstacle minimizer is harmonic off contact
 
@@ -1779,7 +1779,7 @@
 
 **Wikipedia:** [Obstacle problem](https://en.wikipedia.org/wiki/Obstacle_problem). It says: “A variational argument shows that, away from the contact set, the solution to the obstacle problem is harmonic.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fichera's variational inequality gives the Signorini contact problem a unique solution
 
@@ -1787,15 +1787,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 35J86 (Unilateral problems for linear elliptic equations and variational inequalities with linear elliptic operators), 74M15. arXiv math.AP. Level 3: graduate.
 
-**Definition.** In the Signorini problem an elastic body rests on a rigid frictionless surface. At each boundary point the body either presses on the surface or lifts off with no normal stress, and nobody knows in advance which. Fichera replaced these two cases by one variational inequality: the energy has a nonnegative derivative toward every admissible displacement.
+**Definition.** In the Signorini problem an elastic body rests on a rigid frictionless surface, and a displacement is admissible if it does not enter the surface. At each boundary point the body presses on the surface or lifts off with no normal stress, and nobody knows in advance which. Fichera's variational inequality defines a weak solution as an admissible displacement at which the energy has a nonnegative derivative toward every admissible displacement.
 
 **Problem.** When the elastic energy is coercive on the admissible displacements, the Signorini problem has exactly one weak solution.
 
-**How the definition helps.** The admissible displacements form a closed convex set, and a strictly convex coercive energy has exactly one minimizer on it (our own). The two-case boundary condition is built into the inequality, so nobody needs to know the contact region in advance (our own). The work moved into Korn's inequality, which gives this coercivity when part of the body is held fixed (our own).
+**How the definition helps.** The admissible displacements form a closed convex set, and the variational inequality holds exactly at a minimizer of the convex energy on it (our own). A strictly convex coercive energy has exactly one minimizer there (our own). The two-case boundary condition is built into the inequality, so nobody needs to know the contact region in advance (our own). The work moved into Korn's inequality, which gives this coercivity when part of the body is held fixed (our own).
 
 **Wikipedia:** [Signorini problem](https://en.wikipedia.org/wiki/Signorini_problem). It says: “Finally, on the first days of January 1963, Fichera was able to give a complete proof of the existence of a unique solution for the problem with ambiguous boundary condition”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Obstacle solutions are energy projections, so they depend Lipschitz-continuously on the force
 
@@ -1803,7 +1803,7 @@
 
 *True by definition.* MSC 35J86 (Unilateral problems for linear elliptic equations and variational inequalities with linear elliptic operators), 49J40. arXiv math.AP. Level 3: graduate.
 
-**Definition.** Give H¹₀(Ω), the functions with square-integrable gradient and zero boundary values, the inner product ∫∇v·∇w. The obstacle problem with force f minimizes ½∫\|∇v\|² − ⟨f, v⟩ over the closed convex set K of such v with v ≥ ψ. The energy is then ½‖v − w‖² minus a constant, with −Δw = f, so the solution is the point of K nearest to w.
+**Definition.** Give H¹₀(Ω), the functions with square-integrable gradient and zero boundary values, the inner product ∫∇v·∇z of v and z. The obstacle problem with force f minimizes ½∫\|∇v\|² − ⟨f, v⟩ over the closed convex set K of such v with v ≥ ψ.
 
 **Problem.** Take forces f₁ and f₂ in H⁻¹(Ω), the dual of H¹₀(Ω) with the dual norm, and assume K is nonempty. Then the obstacle solutions satisfy ‖∇(u₁ − u₂)‖ ≤ ‖f₁ − f₂‖, with the L² norm on the left.
 
@@ -1823,15 +1823,15 @@
 
 *True by definition. Confidence: medium.* MSC 35J86 (Unilateral problems for linear elliptic equations and variational inequalities with linear elliptic operators), 35B51. arXiv math.AP. Level 3: graduate.
 
-**Definition.** The obstacle problem asks for the function above a given obstacle with given boundary values that minimizes ∫\|∇v\|² among competitors with square-integrable value and weak first derivatives. If u₁ clears ψ₁ ≤ ψ₂ and u₂ clears ψ₂, then min(u₁,u₂) clears ψ₁ and max(u₁,u₂) clears ψ₂.
+**Definition.** The obstacle problem asks for the competitor that minimizes ∫\|∇v\|². A competitor is a function with the given boundary values that lies above the given obstacle ψ, with square-integrable value and weak first derivatives.
 
 **Problem.** On a bounded domain with locally Lipschitz boundary graphs, take two ordered obstacles whose problems both admit a competitor with the same boundary values. Then the two minimizers are ordered in the same way almost everywhere.
 
-**How the definition helps.** The minimum and the maximum have the same total energy as u₁ and u₂, so each is a minimizer of its own problem (our own). Strict convexity with fixed boundary data makes minimizers unique, so min(u₁,u₂) = u₁, which is the ordering.
+**How the definition helps.** If u₁ lies above ψ₁ and u₂ lies above ψ₂ ≥ ψ₁, then min(u₁,u₂) lies above ψ₁ and max(u₁,u₂) lies above ψ₂. The minimum and the maximum have the same total energy as u₁ and u₂, so each is a minimizer of its own problem (our own). Strict convexity with fixed boundary data makes minimizers unique, so min(u₁,u₂) = u₁, which is the ordering.
 
 **Wikipedia:** [Obstacle problem](https://en.wikipedia.org/wiki/Obstacle_problem). It says: “A solution to the obstacle problem is a function u ∈ K which minimizes the energy integral”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The least superharmonic majorant makes obstacle solutions 1-Lipschitz in the obstacle
 
@@ -1903,7 +1903,7 @@
 
 **Wikipedia:** [P-Laplacian](https://en.wikipedia.org/wiki/P-Laplacian). It says: “Observe that for p&gt;2 the solution is not twice differentiable in classical sense.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Absolute minimization rejects hidden slopes
 
@@ -1948,11 +1948,11 @@
 
 *True by definition.* MSC 35J96 (Monge-Ampère equations), 35B50. arXiv math.AP. Level 3: graduate.
 
-**Definition.** The Aleksandrov Monge–Ampère measure of a convex function ψ gives a set S the volume \|∂ψ(S)\|. Here ∂ψ(S) is the set of slopes of the planes that touch the graph of ψ from below at points of S. If a convex function lies above ψ and agrees with it on the boundary of S, then ψ has all of its slopes.
+**Definition.** The Aleksandrov Monge–Ampère measure of a convex function ψ gives a set S the volume \|∂ψ(S)\|. Here ∂ψ(S) is the set of slopes of the planes that touch the graph of ψ from below at points of S.
 
 **Problem.** Let ψ be convex on a bounded open convex set S, continuous up to the boundary and equal to t there. Then (t − ψ(y))ⁿ ≤ cₙ · diam(S)ⁿ⁻¹ · dist(y, ∂S) · \|∂ψ(S)\| for every y in S, where cₙ depends only on the dimension.
 
-**How the definition helps.** The cone with apex (y, ψ(y)) and value t on the boundary lies above ψ, so ψ has every slope of the cone (our own). With h = t − ψ(y), the convex set of cone slopes holds a ball of radius h/diam(S) and a vector of length h/dist(y, ∂S), giving the bound (our own). For smooth ψ the classical proof also needs the change of variables ∫ det D²ψ = \|∂ψ(S)\|; here no second derivatives enter (our own).
+**How the definition helps.** If a convex function lies above ψ and agrees with it on the boundary of S, then ψ has all of its slopes. The cone with apex (y, ψ(y)) and value t on the boundary is such a function, so ψ has every slope of the cone (our own). With h = t − ψ(y), the convex set of cone slopes holds a ball of radius h/diam(S) and a vector of length h/dist(y, ∂S), giving the bound (our own). For smooth ψ the classical proof also needs the change of variables ∫ det D²ψ = \|∂ψ(S)\|; here no second derivatives enter (our own).
 
 **Paper or page:** [Hölder and Sobolev regularity of optimal transportation potentials with rough measures](https://arxiv.org/abs/2308.10804). It says: “assume that 0 ∈ Ω, 0 ∈ ∂ψ(0) and t ≥ 0 is such that S := S(0,0,t) ⊂ Ω. Then \|ψ(y) − t\|ⁿ ≤ cₙ L(S)ⁿ⁻¹ dist(y, ∂S) \|∂ψ(S)\|”
 
@@ -1966,15 +1966,15 @@
 
 *Rules out counterexamples.* MSC 35J96 (Monge-Ampère equations). arXiv math.AP. Level 3: graduate.
 
-**Definition.** Among solutions of the Monge–Ampère equation det D²u = f with given boundary values, keep only the convex ones, whose matrices of second derivatives are positive semidefinite. When f &gt; 0 these matrices are then positive definite, so the equation is elliptic on them.
+**Definition.** A convex solution of the Monge–Ampère equation det D²u = f is a solution whose matrix of second derivatives D²u is positive semidefinite at every point. When f &gt; 0 this matrix is positive definite, so the equation is elliptic at convex solutions.
 
 **Problem.** On a bounded convex domain, suppose two convex solutions are twice continuously differentiable inside and continuous up to the boundary. They agree if their determinants equal the same positive function and their boundary values agree.
 
-**How the definition helps.** Differentiating the determinant along the segment between the two matrices turns the difference of the equations into a linear elliptic equation for the difference, and its maximum principle gives uniqueness (our own). Without convexity it fails: on the unit disk, both signs of (\|x\|² − 1)/2 give determinant one and zero boundary values (our own).
+**How the definition helps.** For two convex solutions u and v, the derivative of the determinant along the segment from D²v to D²u gives a linear elliptic equation for u − v (our own). The maximum principle for that equation gives uniqueness (our own). Without convexity uniqueness fails: on the unit disk, both signs of (\|x\|² − 1)/2 give determinant one and zero boundary values (our own).
 
 **Wikipedia:** [Monge–Ampère equation](https://en.wikipedia.org/wiki/Monge%E2%80%93Amp%C3%A8re_equation). It says: “this equation is elliptic if f is a positive function and solutions satisfy the constraint of being uniformly convex.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Gradient images turn the Monge–Ampère comparison principle into a volume count
 
@@ -1982,11 +1982,11 @@
 
 *True by definition.* MSC 35J96 (Monge-Ampère equations), 35B51. arXiv math.AP. Level 3: graduate.
 
-**Definition.** The Aleksandrov Monge–Ampère measure of a convex function u gives a Borel set E the volume of ∂u(E). Here ∂u(E) is the set of slopes of the planes that touch the graph of u from below at points of E. If convex functions v ≤ u agree on the boundary of a bounded open set, then v has every slope of u there.
+**Definition.** The Aleksandrov Monge–Ampère measure of a convex function u gives a Borel set E the volume of ∂u(E). Here ∂u(E) is the set of slopes of the planes that touch the graph of u from below at points of E.
 
 **Problem.** On a bounded convex domain, let u and v be convex functions continuous up to the boundary, with u ≤ v on the boundary. If the Monge–Ampère measure of v is at most that of u, then u ≤ v everywhere.
 
-**How the definition helps.** On the open set where u &gt; v, the slope inclusion gives ∂u(E) ⊂ ∂v(E), so the measure of u there is at most that of v (our own). Replacing u by u + ε(\|x − x₀\|² − d²), with d the diameter, makes its measure strictly larger and gives a contradiction (our own). For twice differentiable functions the usual proof linearizes the determinant and uses the maximum principle; here the only work is the slope inclusion (our own).
+**How the definition helps.** If convex functions v ≤ u agree on the boundary of a bounded open set E, then every slope of u on E is a slope of v on E. On the open set E where u &gt; v, this gives ∂u(E) ⊂ ∂v(E), so the measure of u there is at most that of v (our own). Replacing u by u + ε(\|x − x₀\|² − d²), with d the diameter, makes its measure strictly larger and gives a contradiction (our own). For twice differentiable functions the usual proof linearizes the determinant and uses the maximum principle; here the only work is the slope inclusion (our own).
 
 **Paper or page:** [A Liouville theorem for the Neumann problem of the Monge-Ampere equation](https://arxiv.org/abs/2107.03599). It says: “If Ω is a bounded convex set in ℝⁿ and u, v ∈ C(Ω̄) are convex functions in Ω satisfying det D²v ≤ det D²u in Ω, u ≤ v on ∂Ω, then u ≤ v on Ω̄.”
 
@@ -2000,7 +2000,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 35J96 (Monge-Ampère equations), 35J25. arXiv math.AP. Level 3: graduate.
 
-**Definition.** A bounded convex domain is strictly convex if its boundary contains no line segment. Then each boundary point has a supporting plane that meets the closed domain only at that point.
+**Definition.** A bounded convex domain is strictly convex if its boundary contains no line segment. Then each boundary point has a supporting plane that meets the closed domain only at that point. The Aleksandrov Monge–Ampère measure of a convex u gives a set E the volume of the slopes of planes touching u from below on E.
 
 **Problem.** On a bounded strictly convex domain, take any finite Borel measure μ and any continuous function g on the boundary. Then exactly one convex function, continuous up to the boundary, has Aleksandrov Monge–Ampère measure μ and boundary values g.
 
@@ -2026,7 +2026,7 @@
 
 **Wikipedia:** [Heat kernel](https://en.wikipedia.org/wiki/Heat_kernel). It says: “The most well-known heat kernel is the heat kernel of d-dimensional Euclidean space ℝᵈ, which has the form of a time-varying Gaussian function,”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Growth bounds restore heat uniqueness
 
@@ -2036,13 +2036,13 @@
 
 **Definition.** A heat solution has Gaussian-bounded growth if for each finite time T some constants A, B &gt; 0 give \|u(x,t)\| ≤ A exp(B\|x\|²) for all x and 0 ≤ t ≤ T. Here u is continuous through time zero, with continuous first time and second space derivatives at positive times.
 
-**Problem.** Two such whole-space solutions of the heat equation agree if they have the same initial values.
+**Problem.** Two solutions of the heat equation on the whole space with Gaussian-bounded growth agree if they have the same initial values.
 
 **How the definition helps.** The growth bound lets an explicit positive comparison solution dominate the difference far out, so the maximum principle on large balls makes it zero on a short interval (our own). Repeating the step covers each finite interval. Without the bound, Tychonoff’s example is a nonzero solution with zero initial data (our own).
 
 **Wikipedia:** [Heat equation](https://en.wikipedia.org/wiki/Heat_equation). It says: “To determine uniqueness of solutions in the whole space it is necessary to assume additional conditions, for example an exponential bound on the growth of solutions”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nonnegativity alone makes heat solutions unique without a growth bound
 
@@ -2054,7 +2054,7 @@
 
 **Problem.** A nonnegative solution that is continuous up to t = 0 and vanishes there is identically zero. So nonnegative solutions are determined by their initial values, with no growth condition.
 
-**How the definition helps.** Nonnegativity excludes Tychonoff's example, a nonzero solution with zero initial values, which grows faster than every exp(c\|x\|²) and so must change sign (our own). The work went into Widder's theorem that each nonnegative solution is the Gaussian integral of a nonnegative measure, its initial value (our own). Widder proved it on the line, and Aronson extended it to general parabolic operators in all dimensions (our own).
+**How the definition helps.** Widder's theorem says that each nonnegative solution is the Gaussian integral of a nonnegative measure, its initial value (our own). So a nonnegative solution with zero initial values is zero (our own). Widder proved the theorem on the line, and Aronson extended it to general parabolic operators in all dimensions (our own). Nonnegativity excludes Tychonoff's example, a nonzero solution with zero initial values, which grows faster than every exp(c\|x\|²) and so must change sign (our own).
 
 **Wikipedia:** [Heat equation](https://en.wikipedia.org/wiki/Heat_equation). It says: “To determine uniqueness of solutions in the whole space it is necessary to assume additional conditions, for example an exponential bound on the growth of solutions or a sign condition (nonnegative solutions are unique by a result of David Widder).”
 
@@ -2086,15 +2086,15 @@
 
 *True by definition. Confidence: medium.* MSC 35K08 (Heat kernel), 35P05. arXiv math.AP. Level 3: graduate.
 
-**Definition.** The heat kernel of an operator P in L²(M,μ) is the function K(t,x,y) that represents the heat operator: (exp(−tP)f)(x) = ∫ K(t,x,y)f(y) dμ(y) for t &gt; 0. The adjoint of an integral operator with a real kernel has the same kernel with x and y swapped (our own).
+**Definition.** The heat kernel of an operator P in L²(M,μ) is the function K(t,x,y) that represents the heat operator: (exp(−tP)f)(x) = ∫ K(t,x,y)f(y) dμ(y) for t &gt; 0.
 
 **Problem.** Take a real, nonnegative, self-adjoint scalar elliptic operator of order two with smooth coefficients on a compact manifold without boundary. For t &gt; 0 its heat kernel satisfies K(t,x,y) = K(t,y,x).
 
-**How the definition helps.** A self-adjoint P gives a self-adjoint exp(−tP) by the spectral theorem, so K(t,x,y) = K(t,y,x) almost everywhere (our own). Elliptic heat theory makes K smooth for t &gt; 0, so the equality holds everywhere.
+**How the definition helps.** A self-adjoint P gives a self-adjoint exp(−tP) by the spectral theorem (our own). The adjoint of an integral operator with a real kernel has the same kernel with x and y swapped (our own). So K(t,x,y) = K(t,y,x) almost everywhere (our own). Elliptic heat theory makes K smooth for t &gt; 0, so the equality holds everywhere.
 
 **nLab:** [heat kernel](https://ncatlab.org/nlab/show/heat+kernel). It says: “The heat kernel K for P is then the kernel of an integral operator representing the heat operator:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A time derivative in the dual space makes weak parabolic solutions continuous
 
@@ -2102,9 +2102,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 35K10 (Second-order parabolic equations), 35D30. arXiv math.AP. Level 3: graduate.
 
-**Definition.** A weak solution of a parabolic problem on Ω is sought in L²(0,T;H¹₀(Ω)), with time derivative u′ in L²(0,T;H⁻¹(Ω)). Here H⁻¹ is the dual space of H¹₀, so u′(t) pairs with u(t) and ⟨u′,u⟩ is integrable in time.
+**Definition.** A weak solution of a parabolic problem on Ω is sought in L²(0,T;H¹₀(Ω)), with time derivative u′ in L²(0,T;H⁻¹(Ω)). Here L²(0,T;X) holds the maps from (0,T) to X whose norm is square-integrable in time, and H⁻¹ is the dual space of H¹₀. So u′(t) pairs with u(t), and ⟨u′,u⟩ is integrable in time.
 
-**Problem.** Every such u agrees almost everywhere with a continuous map from \[0,T\] into L²(Ω). Moreover ‖u(t)‖₂² is absolutely continuous in t, with derivative 2⟨u′(t),u(t)⟩.
+**Problem.** Every u in L²(0,T;H¹₀(Ω)) with u′ in L²(0,T;H⁻¹(Ω)) agrees almost everywhere with a continuous map from \[0,T\] into L²(Ω). Moreover ‖u(t)‖₂² is absolutely continuous in t, with derivative 2⟨u′(t),u(t)⟩.
 
 **How the definition helps.** The derivative lies in exactly the dual of the space that holds u, so the pairing in the energy identity is defined (our own). The proof smooths u in time and passes to the limit in this identity (our own). So the initial condition u(0) = g has a meaning, and the energy estimate gives uniqueness of weak solutions (our own).
 
@@ -2138,11 +2138,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35K10 (Second-order parabolic equations), 35D30. arXiv math.AP. Level 3: graduate.
 
-**Definition.** Lions's theorem concerns a bilinear form B on H × V, where H is a Hilbert space and V ⊂ H is a normed space with a stronger norm. For each fixed v, B(·,v) need only be continuous on H. If B(v,v) ≥ α‖v‖²ᵥ on V, then each continuous linear functional on V equals B(h,·) for some h in H.
+**Definition.** Let H be a Hilbert space and V ⊂ H a normed space with a stronger norm. A bilinear form B on H × V is coercive on V if B(v,v) ≥ α‖v‖²ᵥ for some α &gt; 0 and all v in V. For each fixed v, B(·,v) need only be continuous on H.
 
 **Problem.** Let Ω be bounded, let a be a bounded bilinear form on H¹₀(Ω) with a(v,v) ≥ α‖∇v‖₂², and let A be its operator. For each g in L²(Ω) and f in L²(0,T;H⁻¹(Ω)), the problem u′ + Au = f, u(0) = g has a weak solution in L²(0,T;H¹₀(Ω)).
 
-**How the definition helps.** Coercivity is needed only on smooth H¹₀-valued test functions φ with φ(T) = 0, where B(u,φ) = ∫(−(u,φ′)+a(u,φ))dt gives B(φ,φ) = ½‖φ(0)‖₂² + ∫a(φ,φ)dt (our own). This is coercive for the norm on V built from these two terms, so Lions's theorem gives u (our own). Lax–Milgram does not apply, because the φ′ term makes B discontinuous on V × V and B(u,u) is undefined for general u (our own).
+**How the definition helps.** Lions's theorem says that, when B is coercive on V, each continuous linear functional on V equals B(h,·) for some h in H. Take V to be the smooth H¹₀-valued test functions φ with φ(T) = 0, and B(u,φ) = ∫(−(u,φ′)+a(u,φ))dt (our own). Then B(φ,φ) = ½‖φ(0)‖₂² + ∫a(φ,φ)dt is coercive for the norm on V built from these two terms, so Lions's theorem gives u (our own). Lax–Milgram does not apply, because the φ′ term makes B discontinuous on V × V and B(u,u) is undefined for general u (our own).
 
 **Wikipedia:** [Lions–Lax–Milgram theorem](https://en.wikipedia.org/wiki/Lions%E2%80%93Lax%E2%80%93Milgram_theorem). It says: “Lions's generalization is an important one since it allows one to tackle boundary value problems beyond the Hilbert space setting of the original Lax–Milgram theory.”
 
@@ -2156,7 +2156,7 @@
 
 *True by definition.* MSC 35K10 (Second-order parabolic equations), 47D06, 35K90. arXiv math.AP, math.FA. Level 3: graduate.
 
-**Definition.** A sectorial operator A has a resolvent set containing a sector wider than a half-plane, with ‖(λ−A)⁻¹‖ ≤ C/\|λ−ω\| there. Its semigroup is defined by the contour integral exp(tA) = (1/2πi)∫exp(λt)(λ−A)⁻¹dλ along a curve in that sector.
+**Definition.** An operator A is sectorial if the resolvent (λ − A)⁻¹ exists for all λ in a sector with vertex ω that is wider than a half-plane. There it must satisfy ‖(λ−A)⁻¹‖ ≤ C/\|λ−ω\|. Its semigroup is defined by the contour integral exp(tA) = (1/2πi)∫exp(λt)(λ−A)⁻¹dλ along a curve in that sector.
 
 **Problem.** For t &gt; 0, exp(tA) maps the whole space into the domain of A, with ‖A exp(tA)‖ ≤ C′/t for t ≤ 1. So for 1 &lt; p &lt; ∞, Dirichlet solutions of ∂u/∂t = Lu in Lᵖ(Ω), with L elliptic and Ω smooth and bounded, lie in the domain of L for t &gt; 0.
 
@@ -2174,7 +2174,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 35K55 (Nonlinear parabolic equations), 35B44, 35B33. arXiv math.AP. Level 3: graduate.
 
-**Definition.** For a solution u of ∂u/∂t = Δu + uᵖ on ℝⁿ and a time τ &gt; 0, set w(t) = ∫u(x,t)G(x,τ−t)dx. Here G(x,s) is the Gaussian heat kernel at time s, which has total mass one. The weight solves the heat equation backward in time, so integration by parts cancels the Laplacian exactly.
+**Definition.** Let u solve ∂u/∂t = Δu + uᵖ on ℝⁿ, and fix a time τ &gt; 0. The backward heat kernel weight is G(x, τ − t), where G(x, s) is the Gaussian heat kernel at time s, of total mass one. The weighted average of u is w(t) = ∫u(x,t)G(x,τ−t)dx.
 
 **Problem.** Let 1 &lt; p &lt; 1 + 2/n. Then every solution of ∂u/∂t = Δu + uᵖ on ℝⁿ with nonnegative, nonzero, bounded continuous initial values blows up in finite time.
 
@@ -2192,11 +2192,11 @@
 
 *True by definition.* MSC 35K55 (Nonlinear parabolic equations). arXiv math.AP. Level 3: graduate.
 
-**Definition.** One minimizing-movement step from a density ρ with time step τ &gt; 0 picks a density σ of the same mass and finite second moment that minimizes E(σ) + W₂(ρ,σ)²/(2τ). Here W₂² is the least ∫\|x − y\|² dπ over transport plans π from ρ to σ. Staying at ρ is always a candidate, with zero movement cost.
+**Definition.** A minimizing-movement step for an energy E, with time step τ, goes from a density ρ to a density σ that minimizes E(σ) + W₂(ρ,σ)²/(2τ). Here σ ranges over the densities with the same mass as ρ and finite second moment. W₂(ρ,σ)² is the least ∫\|x − y\|² dπ over transport plans π from ρ to σ.
 
-**Problem.** In the paper’s aggregation and diffusion scheme, suppose the initial density has finite energy and each step attains its minimum. The sum of movement penalties cannot exceed the energy lost from the initial to the final density.
+**Problem.** Suppose the initial density has finite energy and each minimizing-movement step attains its minimum. Then the sum of the movement penalties W₂²/(2τ) is at most the energy lost from the initial to the final density.
 
-**How the definition helps.** Comparing each step with staying put bounds that step’s movement penalty by its energy loss. Summing over the steps cancels all intermediate energies (our own derivation).
+**How the definition helps.** Staying at ρ is always a candidate, with zero movement cost. Comparing each step with staying put bounds that step’s movement penalty by its energy loss. Summing over the steps cancels all intermediate energies (our own derivation).
 
 **Paper or page:** [Nonlinear aggregation-diffusion equations with Riesz potentials](https://arxiv.org/abs/2205.13520v1). It says: “\\mathcal F<sub>s</sub>\[\\rho \_\\tau ^k\]+\\frac1{2\\tau }\\sum <sub>h=1</sub><sup>k</sup> W<sub>2</sub><sup>2</sup>(\\rho \_\\tau ^h,\\rho \_\\tau <sup>h-1</sup>)\\le \\mathcal F<sub>s</sub>\[\\rho ^0\]”
 
@@ -2212,7 +2212,7 @@
 
 **Definition.** A weak solution of ∂u/∂t = Δ(uᵐ), m &gt; 1, is a nonnegative u with ∫∫(u∂φ/∂t + uᵐΔφ)dxdt = 0 for every test function φ. The test functions are smooth with compact support in ℝⁿ × (0,∞). The solution u itself need not be differentiable.
 
-**Problem.** The Barenblatt solution is a weak solution, positive inside a ball of radius proportional to t to the power 1/(n(m−1)+2) and zero outside. So mass spreads at finite speed.
+**Problem.** The Barenblatt solution, an explicit self-similar profile, is a weak solution. It is positive inside a ball of radius proportional to t to the power 1/(n(m−1)+2) and zero outside, so mass spreads at finite speed.
 
 **How the definition helps.** Inside the ball the profile solves the equation classically (our own). Near the edge, uᵐ grows like the distance to the power m/(m−1) &gt; 1, so uᵐ and its gradient vanish there (our own). Integration by parts then leaves no boundary term, although for m ≥ 2 the profile is not differentiable at the edge (our own).
 
@@ -2272,7 +2272,7 @@
 
 **Wikipedia:** [Stone's theorem on one-parameter unitary groups](https://en.wikipedia.org/wiki/Stone%27s_theorem_on_one-parameter_unitary_groups). It says: “In both parts of the theorem, the expression eⁱᵗᴬ is defined by means of the functional calculus, which uses the spectral theorem for unbounded self-adjoint operators.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Duhamel mild solutions are exactly the weak solutions of forced waves
 
@@ -2298,15 +2298,15 @@
 
 *True by definition.* MSC 35L05 (Wave equation), 42B10, 46F12. arXiv math.AP. Level 3: graduate.
 
-**Definition.** An entire function F on ℂⁿ has exponential type R when \|F(ζ)\| ≤ C(1 + \|ζ\|)ᴺ exp(R\|Im ζ\|) for some C and N. The wave multipliers cos(t\|ξ\|) and sin(t\|ξ\|)/\|ξ\|, which give the solution's Fourier transform from the data, are power series in ξ·ξ. So they extend to entire functions of exponential type \|t\|.
+**Definition.** An entire function F on ℂⁿ has exponential type R when \|F(ζ)\| ≤ C(1 + \|ζ\|)ᴺ exp(R\|Im ζ\|) for some C and N. The wave multipliers cos(t\|ξ\|) and sin(t\|ξ\|)/\|ξ\| give the Fourier transform of a wave at time t from that of its data.
 
 **Problem.** The kernels of cos(t√−Δ) and sin(t√−Δ)/√−Δ are supported in the closed ball of radius \|t\|. So in every dimension, a wave at time t depends only on the data within distance \|t\|.
 
-**How the definition helps.** By the Paley–Wiener–Schwartz theorem, exponential type R means support in the closed ball of radius R, so finite speed becomes a growth bound (our own). The bound follows from \|Im √(ζ·ζ)\| ≤ \|Im ζ\| and \|sin(tw)/w\| ≤ \|t\| exp(\|t\|\|Im w\|) (our own). The work moves into the Paley–Wiener–Schwartz theorem, and the usual energy argument over shrinking balls is not needed (our own).
+**How the definition helps.** By the Paley–Wiener–Schwartz theorem, exponential type R means support in the closed ball of radius R, so finite speed becomes a growth bound (our own). The wave multipliers are power series in ξ·ξ, so they extend to entire functions on ℂⁿ. They have exponential type \|t\|, because \|Im √(ζ·ζ)\| ≤ \|Im ζ\| and \|sin(tw)/w\| ≤ \|t\| exp(\|t\|\|Im w\|) (our own). The work moves into the Paley–Wiener–Schwartz theorem, and the usual energy argument over shrinking balls is not needed (our own).
 
 **Wikipedia:** [Paley–Wiener theorem](https://en.wikipedia.org/wiki/Paley%E2%80%93Wiener_theorem). It says: “Schwartz's Paley–Wiener theorem asserts that the Fourier transform of a distribution of compact support on ℝⁿ is an entire function on ℂⁿ and gives estimates on its growth at infinity.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Real wave speeds need independent modes
 
@@ -2322,7 +2322,7 @@
 
 **Wikipedia:** [Hyperbolic partial differential equation](https://en.wikipedia.org/wiki/Hyperbolic_partial_differential_equation). It says: “has only real eigenvalues and is diagonalizable.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Rewriting variable-coefficient waves as symmetric systems gives energy estimates
 
@@ -2356,7 +2356,7 @@
 
 **Wikipedia:** [Hyperbolic partial differential equation](https://en.wikipedia.org/wiki/Hyperbolic_partial_differential_equation). It says: “If the matrix A has s distinct real eigenvalues, it follows that it is diagonalizable. In this case the system (∗) is called strictly hyperbolic.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A strictly convex entropy symmetrizes the system and gives local smooth solutions
 
@@ -2364,7 +2364,7 @@
 
 *True by definition.* MSC 35L65 (Hyperbolic conservation laws), 35L45. arXiv math.AP. Level 3: graduate.
 
-**Definition.** A strictly convex entropy for uₜ + Σ ∂ⱼfʲ(u) = 0 is a function η with positive definite Hessian D²η and fluxes qʲ with ∇qʲ = ∇η Dfʲ. Differentiating this rule once more shows that each matrix D²η Dfʲ is symmetric.
+**Definition.** A strictly convex entropy for uₜ + Σ ∂ⱼfʲ(u) = 0 is a function η with positive definite Hessian D²η and fluxes qʲ with ∇qʲ = ∇η Dfʲ.
 
 **Problem.** A system of conservation laws with a strictly convex entropy is symmetric hyperbolic, which means that one positive definite matrix makes all its coefficient matrices symmetric. So data in the Sobolev space Hˢ with s &gt; d/2 + 1 give a unique smooth solution for a short time.
 
@@ -2401,11 +2401,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35L65 (Hyperbolic conservation laws), 35L67. arXiv math.AP. Level 3: graduate.
 
-**Definition.** The k-wave curve through a state uₗ is the set of states joined to uₗ by one k-rarefaction or one Lax-admissible k-shock. In a genuinely nonlinear field, ∇λₖ · rₖ ≠ 0, so the k-th speed changes monotonically along it. Each such curve is twice differentiable with tangent rₖ(uₗ), the k-th eigenvector.
+**Definition.** A system uₜ + f(u)ₓ = 0 is strictly hyperbolic if Df has n distinct real eigenvalues λₖ, with eigenvectors rₖ. The k-th field is genuinely nonlinear if ∇λₖ · rₖ ≠ 0 everywhere, and linearly degenerate if ∇λₖ · rₖ = 0 everywhere. The k-wave curve through a state uₗ is the set of states joined to uₗ by one admissible k-wave: a shock, a rarefaction or a contact discontinuity.
 
 **Problem.** Take a strictly hyperbolic system whose fields are each genuinely nonlinear or linearly degenerate. Every Riemann problem with nearby states uₗ and uᵣ then has a unique solution of n small admissible waves, each a shock, a rarefaction or a contact discontinuity.
 
-**How the definition helps.** Following the n wave curves in turn maps n wave strengths to the final state uᵣ, and the Jacobian at zero has the eigenvectors r₁, …, rₙ as columns (our own). Strict hyperbolicity makes these columns independent, so the inverse function theorem gives the unique strengths (our own). The work goes into Lax's proof that shock curves and rarefaction curves fit together with matching first and second derivatives (our own).
+**How the definition helps.** Following the n wave curves in turn maps n wave strengths to the final state uᵣ (our own). Each wave curve is twice differentiable with tangent rₖ, so the Jacobian of this map at zero has the eigenvectors r₁, …, rₙ as columns (our own). Strict hyperbolicity makes these columns independent, so the inverse function theorem gives the unique strengths (our own). The work goes into Lax's proof that shock curves and rarefaction curves fit together with matching first and second derivatives (our own).
 
 **Paper or page:** [Weak\* Solutions III: A Convergent Front Tracking Scheme](https://arxiv.org/abs/2411.09086). It says: “A sufficient condition for existence of a unique solution to the gRP is that the set of non-zero {r̄ₖ} be independent for all such states {uₖ}.”
 
@@ -2492,11 +2492,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35L65 (Hyperbolic conservation laws), 35L40. arXiv math.AP. Level 3: graduate.
 
-**Definition.** A k-Riemann invariant of uₜ + A(u)uₓ = 0 is a function wₖ whose gradient is a left eigenvector of A for the eigenvalue λₖ. For two unknowns it exists near each point, because a nonvanishing 1-form in the plane always has an integrating factor.
+**Definition.** A k-Riemann invariant of uₜ + A(u)uₓ = 0 is a function wₖ whose gradient is a left eigenvector of A for the eigenvalue λₖ.
 
 **Problem.** A strictly hyperbolic 2×2 system has, near each state, two Riemann invariants w₁ and w₂ that solve ∂ₜwₖ + λₖ ∂ₓwₖ = 0. So each wₖ is constant along the k-characteristics, as long as the solution stays smooth.
 
-**How the definition helps.** Since ∇wₖ A = λₖ∇wₖ, the chain rule gives ∂ₜwₖ + λₖ∂ₓwₖ = ∇wₖ(uₜ + Auₓ) = 0 (our own). The work moves to existence, which is automatic in two variables but needs a Frobenius integrability condition, usually false, for three or more unknowns (our own). This diagonal form drives Lax's blow-up proof and the Glimm-type estimates for 2×2 systems (our own).
+**How the definition helps.** Since ∇wₖ A = λₖ∇wₖ, the chain rule gives ∂ₜwₖ + λₖ∂ₓwₖ = ∇wₖ(uₜ + Auₓ) = 0 (our own). For two unknowns a Riemann invariant exists near each point, because a nonvanishing 1-form in the plane always has an integrating factor. For three or more unknowns, existence needs a Frobenius integrability condition, which usually fails (our own).
 
 **Wikipedia:** [Riemann invariant](https://en.wikipedia.org/wiki/Riemann_invariant). It says: “Riemann invariants are constant along the characteristic curves of the partial differential equations where they obtain the name invariant.”
 
@@ -2510,7 +2510,7 @@
 
 *Rules out counterexamples.* MSC 35L65 (Hyperbolic conservation laws), 35L40. arXiv math.AP. Level 3: graduate.
 
-**Definition.** A system uₜ + f(u)ₓ = 0 is strictly hyperbolic if the Jacobian Df(u) has n distinct real eigenvalues λ₁(u) &lt; … &lt; λₙ(u) at every state. Simple eigenvalues of a smooth matrix depend smoothly on it, and so do their eigenvectors.
+**Definition.** A system uₜ + f(u)ₓ = 0 is strictly hyperbolic if the Jacobian Df(u) has n distinct real eigenvalues λ₁(u) &lt; … &lt; λₙ(u) at every state.
 
 **Problem.** For a strictly hyperbolic system with smooth flux, the eigenvalues of Df(u) are smooth functions of u, and near each state so are its unit eigenvectors. So the wave curves and wave speeds depend smoothly on the states.
 
@@ -2518,7 +2518,7 @@
 
 **Wikipedia:** [Hyperbolic partial differential equation](https://en.wikipedia.org/wiki/Hyperbolic_partial_differential_equation). It says: “If the matrix A has s distinct real eigenvalues, it follows that it is diagonalizable. In this case the system (∗) is called strictly hyperbolic.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Testing the entropy inequality against constants gives the maximum principle
 
@@ -2546,9 +2546,9 @@
 
 **Definition.** For a uniformly convex flux f with Legendre transform f\*, let y(x, t) minimise U₀(y) + t f\*((x − y)/t), where U₀ is a primitive of the initial data. The Lax–Oleinik solution is u(x, t) = (f\*)′((x − y(x, t))/t).
 
-**Problem.** The Lax–Oleinik formula gives the unique entropy solution for bounded initial data. Because the minimiser y(x, t) is nondecreasing in x, the solution satisfies Oleinik's one-sided bound.
+**Problem.** The Lax–Oleinik formula gives the unique entropy solution for bounded initial data. Because the minimiser y(x, t) is nondecreasing in x, the solution satisfies Oleinik's one-sided bound u(x + z, t) − u(x, t) ≤ Cz/t for z &gt; 0.
 
-**How the definition helps.** The function (f\*)′ is increasing with Lipschitz constant C, and y(x, t) is nondecreasing in x, so u(x + z, t) − u(x, t) ≤ Cz/t, which is Oleinik's bound (our own). The minimiser is monotone because two optimal backward lines from different points cannot cross (our own). The work moves into proving that the formula gives the entropy solution, through the Hopf–Lax formula for the potential V, which solves a Hamilton–Jacobi equation (our own).
+**How the definition helps.** The function (f\*)′ is increasing with Lipschitz constant C, and y(x, t) is nondecreasing in x, so u(x + z, t) − u(x, t) ≤ Cz/t, which is Oleinik's bound (our own). The minimiser is monotone because two optimal backward lines from different points cannot cross (our own). The work moves into proving that the formula gives the entropy solution (our own). That proof uses the Hopf–Lax formula for a primitive of u, which solves a Hamilton–Jacobi equation (our own).
 
 **Paper or page:** [A Note on L¹−contractive property of the solutions of the scalar conservation laws through the method by Lax-Oleĭnik](https://arxiv.org/abs/2306.17064). It says: “The function u := ∂V/∂x is a weak solution to the PDE (SC1) and for t &gt; 0, the function y(x,t) = y₊(x,t), defined in (eq1011) satisfy, The mapping x ↦ y(x,t) is a non-decreasing function.”
 
@@ -2637,15 +2637,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 35P05 (General topics in linear spectral theory for PDEs), 35P15, 47B65. arXiv math.AP, math.SP. Level 3: graduate.
 
-**Definition.** Min–max needs symmetry, so a non-symmetric elliptic operator L needs another definition of its principal eigenvalue. Define λ₁ = 1/r(T) − M, where T = (L + M)⁻¹ with Dirichlet conditions, r(T) is its spectral radius and M is a large constant. Elliptic regularity makes T compact, and the strong maximum principle and Hopf lemma make it send nonzero nonnegative functions to positive ones.
+**Definition.** The principal eigenvalue of a non-symmetric elliptic operator L with Dirichlet conditions is defined as λ₁ = 1/r(T) − M. Here T = (L + M)⁻¹, r(T) is the spectral radius of T, and M is a large constant. This definition needs no symmetry, which the min–max definition does.
 
-**Problem.** A uniformly elliptic operator in non-divergence form, with smooth coefficients on a smooth bounded domain, has a simple real Dirichlet eigenvalue λ₁. Its eigenfunction is positive inside the domain.
+**Problem.** Let L be uniformly elliptic in non-divergence form, with smooth coefficients on a smooth bounded domain. Then its principal eigenvalue λ₁ is a simple real Dirichlet eigenvalue, and its eigenfunction is positive inside the domain.
 
-**How the definition helps.** With this definition, Krein–Rutman makes r(T) an eigenvalue of T with a positive eigenfunction, as quoted, and Tu = r(T)u turns into Lu = λ₁u (our own). The strong form of Krein–Rutman for such strongly positive operators also makes this eigenvalue simple (our own). So the real work sits in elliptic regularity, the strong maximum principle and the Hopf lemma (our own).
+**How the definition helps.** Elliptic regularity makes T compact, and the strong maximum principle and Hopf lemma make it send nonzero nonnegative functions to positive ones. So the Krein–Rutman theorem makes r(T) an eigenvalue of T with a positive eigenfunction, and Tu = r(T)u turns into Lu = λ₁u (our own). The strong form of Krein–Rutman for such strongly positive operators also makes this eigenvalue simple (our own).
 
 **Wikipedia:** [Krein–Rutman theorem](https://en.wikipedia.org/wiki/Krein%E2%80%93Rutman_theorem). It says: “Then r(T) is an eigenvalue of T with positive eigenvector, meaning that there exists u∈K∖{0} such that T(u)=r(T)u.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Min–max eigenvalues give Courant's bound on nodal domains
 
@@ -2661,7 +2661,7 @@
 
 **Paper or page:** [Higher Cheeger ratios of features in Laplace-Beltrami eigenfunctions](https://arxiv.org/abs/2308.04850). It says: “Let (M,g,μ) be a weighted manifold. Then the kth Neumann or Dirichlet eigenfunction u<sub>k</sub> of Δ\_μ on M has at most k nodal domains.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Zero boundary values make every bounded open set's Dirichlet spectrum discrete
 
@@ -2715,7 +2715,7 @@
 
 **Wikipedia:** [Dirichlet eigenvalue](https://en.wikipedia.org/wiki/Dirichlet_eigenvalue). It says: “the infimum is taken over all u of compact support that do not vanish identically in Ω. By a density argument, this infimum agrees with that taken over nonzero u∈H¹₀(Ω).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Min–max values show slowly decaying wells have infinitely many bound states
 
@@ -2731,7 +2731,7 @@
 
 **Wikipedia:** [Min-max theorem](https://en.wikipedia.org/wiki/Min-max_theorem). It says: “If we only have N eigenvalues and hence run out of eigenvalues, then we let E<sub>n</sub>:=inf σ<sub>ess</sub>(A) (the bottom of the essential spectrum) for n&gt;N, and the above statement holds after replacing min-max with inf-sup.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nodal domains of the second eigenfunction give the Krahn–Szegő inequality
 
@@ -2739,15 +2739,15 @@
 
 *True by definition.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 49R05. arXiv math.AP, math.SP. Level 3: graduate.
 
-**Definition.** For any open set D, λ₁(D) is the least Rayleigh quotient over nonzero functions in H¹₀(D), with no boundary regularity needed. A second Dirichlet eigenfunction of a connected domain is orthogonal to the positive first one, so it changes sign. It has at least two nodal domains D, components of the set where it is nonzero, and each satisfies λ₁(D) ≤ λ₂(Ω).
+**Definition.** A nodal domain of an eigenfunction is a connected component of the open set where the eigenfunction is not zero. For any open set D, λ₁(D) is the least Rayleigh quotient ∫\|∇u\|²/∫u² over nonzero u in H¹₀(D). Here H¹₀(D) holds the finite-energy functions with zero boundary values, and D needs no smooth boundary.
 
-**Problem.** For a bounded connected open set Ω ⊂ ℝⁿ, λ₂(Ω) is at least λ₁ of a ball of volume \|Ω\|/2. Two equal balls joined by thinner and thinner tubes show that the constant is sharp.
+**Problem.** For a bounded connected open set Ω ⊂ ℝⁿ, the second Dirichlet eigenvalue λ₂(Ω) is at least λ₁ of a ball of volume \|Ω\|/2. Two equal balls joined by thinner and thinner tubes show that the constant is sharp.
 
-**How the definition helps.** Since λ₁(D) ≤ λ₂(Ω) holds for every nodal domain D, as quoted, Faber–Krahn applies to a nodal domain of volume at most \|Ω\|/2 (our own). Faber–Krahn, and the fact that λ₁ of a ball falls as the ball grows, give λ₁(D) ≥ λ₁ of a ball of volume \|Ω\|/2 (our own). So the real work sits in Faber–Krahn, and the definition only supplies the rough nodal domain as a test set (our own).
+**How the definition helps.** A second eigenfunction is orthogonal to the positive first eigenfunction, so it changes sign and has at least two nodal domains (our own). On each nodal domain D it is a test function in H¹₀(D) with Rayleigh quotient λ₂(Ω), so λ₁(D) ≤ λ₂(Ω). The Faber–Krahn inequality says that a ball has the least λ₁ among open sets of equal volume, and smaller balls have larger λ₁ (our own). Some nodal domain D has volume at most \|Ω\|/2, so λ₁(D) is at least λ₁ of a ball of volume \|Ω\|/2 (our own).
 
 **Paper or page:** [Pleijel nodal domain theorem in non-smooth setting](https://arxiv.org/abs/2307.13983). It says: “If Ω ⊂ U is a nodal domain of (the continuous representative of) f, then Ω is open in X and it holds λ₁(Ω) ≤ λ = ∫\_Ω\|Df\|² dm / ∫\_Ω f² dm.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Packing copies into a cube proves Pólya's bound for tiling domains
 
@@ -2755,11 +2755,11 @@
 
 *True by definition. Confidence: medium.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 35P20. arXiv math.SP, math.AP. Level 3: graduate.
 
-**Definition.** N(Ω, λ) is the largest dimension of a space of Dirichlet test functions on Ω with all Rayleigh quotients below λ. Test functions on disjoint open subsets extend by zero and stay orthogonal in both integrals. So the counts of disjoint open subsets add up to at most the count of the larger set.
+**Definition.** The counting function N(Ω, λ) is the largest dimension of a subspace of H¹₀(Ω) on which the Rayleigh quotient ∫\|∇u\|²/∫u² stays below λ. Here Ω is an open set, and H¹₀(Ω) holds the finite-energy functions with zero boundary values. By the min–max theorem, N(Ω, λ) is the number of Dirichlet eigenvalues of Ω below λ.
 
-**Problem.** If congruent copies of a bounded domain Ω tile ℝⁿ, then N(Ω, λ) ≤ (2π)⁻ⁿωₙ\|Ω\|λ to the power n/2 for every λ, with ωₙ the unit ball's volume. So every Dirichlet eigenvalue of Ω is at least its Weyl prediction.
+**Problem.** Let congruent copies of a bounded domain Ω tile ℝⁿ, and let ωₙ be the volume of the unit ball. Then N(Ω, λ) ≤ (2π)⁻ⁿωₙ\|Ω\|λⁿᐟ² for every λ &gt; 0, so every Dirichlet eigenvalue of Ω is at least its Weyl prediction.
 
-**How the definition helps.** Superadditivity gives N(cube, λ) ≥ m·N(Ω, λ) for m disjoint copies of Ω inside a large cube (our own). The cube's count is a lattice-point count whose leading term is the Weyl term (our own). Letting the cube grow at fixed λ removes the errors, so the explicit cube spectrum, not any analysis of Ω, does the work (our own).
+**How the definition helps.** Test functions on disjoint copies of Ω extend by zero and stay orthogonal in both integrals (our own). So m disjoint copies of Ω inside a large cube Q give N(Q, λ) ≥ m·N(Ω, λ) (our own). The count of the cube is a lattice-point count with leading term (2π)⁻ⁿωₙ\|Q\|λⁿᐟ² (our own). As Q grows at fixed λ, the copies fill Q up to a boundary layer, so m\|Ω\|/\|Q\| tends to 1 and the bound follows (our own).
 
 **Paper or page:** [Improved Berezin-Li-Yau inequality and Kröger inequality and consequences](https://arxiv.org/abs/2507.20330). It says: “Let Ω be a bounded open set in ℝⁿ, n≥3. Then there exist infinitely many eigenvalues {λ<sub>k<sub>j</sub></sub>} satisfying Pólya’s conjecture, i.e., \|Ω\|\|ω(n)\|/(2π)ⁿ λ<sub>k<sub>j</sub></sub><sup>n/2</sup> ≥ k<sub>j</sub>.”
 
@@ -2773,15 +2773,15 @@
 
 *True by definition.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 35J25. arXiv math.AP, math.SP. Level 3: graduate.
 
-**Definition.** The Robin condition ∂ₙu + βu = 0 holds the boundary with springs of stiffness β. The first Robin eigenvalue λ₁(β) of a bounded smooth domain is the minimum over u in H¹(Ω) of (∫\|∇u\|² + β∫u² over ∂Ω)/∫u². For each fixed u, this quotient rises with β.
+**Definition.** The Robin boundary condition with parameter β &gt; 0 is ∂ₙu + βu = 0, where ∂ₙu is the outward normal derivative. The Robin quotient of a nonzero u in H¹(Ω) is (∫\|∇u\|² + β∫u² over ∂Ω)/∫u². The first Robin eigenvalue λ₁(β) of a bounded smooth domain Ω is the least value of this quotient.
 
 **Problem.** On a bounded smooth domain, the first Robin eigenvalue λ₁(β) increases in β &gt; 0 and tends to the first Dirichlet eigenvalue as β → ∞.
 
-**How the definition helps.** A minimum of quotients that each rise with β also rises with β (our own). Testing with the Dirichlet eigenfunction bounds λ₁(β) by the Dirichlet value, so a weak H¹ limit of eigenfunctions has zero boundary values (our own). Lower semicontinuity of the energy then gives the Dirichlet value as the limit (our own), and the quote states the result also with a drift term.
+**How the definition helps.** For each fixed u the Robin quotient rises with β, so its least value λ₁(β) also rises with β (our own). Testing with the Dirichlet eigenfunction bounds λ₁(β) by the Dirichlet value, so a weak H¹ limit of eigenfunctions has zero boundary values (our own). Lower semicontinuity of the energy then gives the Dirichlet value as the limit (our own).
 
 **Paper or page:** [A Faber-Krahn inequality for the Laplacian with drift under Robin boundary condition](https://arxiv.org/abs/2405.12148). It says: “Then the map β ↦ λ₁<sup>β</sup>(Ω,v) is increasing in (0,+∞). Furthermore, lim<sub>β→+∞</sub> λ₁<sup>β</sup>(Ω,v)=λ₁<sup>D</sup>(Ω,v).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Birman–Schwinger operator bounds the number of bound states
 
@@ -2789,11 +2789,11 @@
 
 *True by definition.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 81Q10, 35J10. arXiv math.SP, math.AP. Level 3: graduate.
 
-**Definition.** For V ≥ 0 and E &lt; 0, the Birman–Schwinger operator is K(E) = √V (−Δ − E)⁻¹ √V, where √V acts by multiplication. The Birman–Schwinger principle says that the number of eigenvalues of −Δ − V below E equals the number of eigenvalues of K(E) above 1.
+**Definition.** For a potential V ≥ 0 and a number E &lt; 0, the Birman–Schwinger operator is K(E) = √V (−Δ − E)⁻¹ √V. Here √V acts by multiplication.
 
-**Problem.** In ℝ³, the number of negative eigenvalues of −Δ − V, with V ≥ 0, is at most (1/16π²)∫∫V(x)V(y)/\|x − y\|² dx dy.
+**Problem.** In ℝ³, the number of negative eigenvalues of −Δ − V, with V ≥ 0, is at most 1/(16π²) times ∫∫V(x)V(y)/\|x − y\|² dx dy.
 
-**How the definition helps.** K(E) turns the count into the number of eigenvalues above 1 of a compact operator, at most its squared Hilbert–Schmidt norm (our own). In ℝ³, (−Δ − E)⁻¹ has a kernel below 1/(4π\|x − y\|), which bounds that norm by the stated integral for all E &lt; 0 (our own). Letting E rise to 0 counts every negative eigenvalue, and the Birman–Schwinger principle carries the real work (our own).
+**How the definition helps.** The Birman–Schwinger principle says that −Δ − V has as many eigenvalues below E as K(E) has above 1 (our own). K(E) is compact, and the number of its eigenvalues above 1 is at most its squared Hilbert–Schmidt norm (our own). In ℝ³, (−Δ − E)⁻¹ has a kernel below 1/(4π\|x − y\|), which bounds that norm by the stated integral for all E &lt; 0 (our own). Letting E rise to 0 counts every negative eigenvalue (our own).
 
 **Wikipedia:** [Birman–Schwinger principle](https://en.wikipedia.org/wiki/Birman%E2%80%93Schwinger_principle). It says: “Computing the Hilbert–Schmidt norm of K\_λ, Birman and Schwinger independently proved the bound”
 
@@ -2807,15 +2807,15 @@
 
 *True by definition. Confidence: medium.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 49R05. arXiv math.AP, math.SP. Level 3: graduate.
 
-**Definition.** On a bounded open set Ω, the k-th Dirichlet eigenvalue is the least, over k-dimensional subspaces S of H¹₀(Ω), of the largest value on S of the quotient ∫\|∇u\|²/∫\|u\|². H¹₀(Ω) is the H¹ closure of smooth compactly supported functions, so extension by zero puts it inside H¹₀(Ω′) for every larger Ω′.
+**Definition.** The k-th Dirichlet eigenvalue of a bounded open set Ω is a min–max of the Rayleigh quotient ∫\|∇u\|²/∫\|u\|². It is the least, over k-dimensional subspaces S of H¹₀(Ω), of the largest quotient on S. Here H¹₀(Ω) is the closure of the smooth compactly supported functions in the Sobolev space H¹.
 
 **Problem.** Let Ω ⊂ Ω′ be nonempty bounded open sets. For every k ≥ 1, the k-th Dirichlet eigenvalue on Ω′ is at most the k-th on Ω.
 
-**How the definition helps.** Extension by zero keeps both integrals, so every trial subspace for Ω is also one for Ω′, and the minimum can only drop (our own). The min-max theorem, with the compact inclusion of H¹₀ into the square-integrable functions, identifies these minima with the eigenvalues.
+**How the definition helps.** Extension by zero puts H¹₀(Ω) inside H¹₀(Ω′) and keeps both integrals (our own). So every k-dimensional subspace for Ω is also one for Ω′, and the minimum can only drop (our own). The min-max theorem, with the compact inclusion of H¹₀ into the square-integrable functions, identifies these minima with the eigenvalues.
 
 **Wikipedia:** [Dirichlet eigenvalue](https://en.wikipedia.org/wiki/Dirichlet_eigenvalue). It says: “the first eigenvalue λ₁ minimizes the Dirichlet energy.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Variational eigenvalues bound Neumann values by matching Dirichlet values
 
@@ -2823,7 +2823,7 @@
 
 *True by definition. Confidence: medium.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 49R05. arXiv math.AP, math.SP. Level 3: graduate.
 
-**Definition.** On a bounded Lipschitz domain Ω, the k-th Neumann eigenvalue is the least, over k-dimensional subspaces of H¹(Ω), of the largest value of ∫\|∇u\|²/∫\|u\|² on the subspace. The k-th Dirichlet eigenvalue uses the same quotient but only the subspaces of the smaller space H¹₀(Ω), the H¹ closure of smooth compactly supported functions.
+**Definition.** On a bounded Lipschitz domain Ω, the k-th Neumann eigenvalue is a min–max of the Rayleigh quotient ∫\|∇u\|²/∫\|u\|². It is the least, over k-dimensional subspaces of H¹(Ω), of the largest quotient on the subspace. The k-th Dirichlet eigenvalue uses only the subspaces of the smaller space H¹₀(Ω), the H¹ closure of smooth compactly supported functions.
 
 **Problem.** On a bounded Lipschitz domain, the k-th Neumann eigenvalue is at most the k-th Dirichlet eigenvalue for each k ≥ 1, counting multiplicities.
 
@@ -2831,7 +2831,7 @@
 
 **Wikipedia:** [Dirichlet eigenvalue](https://en.wikipedia.org/wiki/Dirichlet_eigenvalue). It says: “Dirichlet eigenvalues are contrasted with Neumann eigenvalues: eigenvalues for the corresponding Neumann problem.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Variational Schrödinger eigenvalues cannot fall when the potential rises
 
@@ -2839,15 +2839,15 @@
 
 *True by definition. Confidence: medium.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 35J10. arXiv math.AP, math.SP. Level 3: graduate.
 
-**Definition.** For bounded real V on a nonempty bounded open set Ω, the k-th Dirichlet eigenvalue is the least, over k-dimensional subspaces S of H¹₀(Ω), of the largest value on S of the energy quotient ∫(\|∇u\|² + V\|u\|²)/∫\|u\|². The potential enters each quotient with the positive weight \|u\|².
+**Definition.** Let V be a bounded real potential on a nonempty bounded open set Ω. The k-th Dirichlet eigenvalue for V is a min–max of the energy quotient ∫(\|∇u\|² + V\|u\|²)/∫\|u\|². It is the least, over k-dimensional subspaces S of the Sobolev space H¹₀(Ω), of the largest quotient on S.
 
 **Problem.** Let V and W be bounded real potentials with V ≤ W almost everywhere. Then each Dirichlet eigenvalue for V is at most the matching eigenvalue for W.
 
-**How the definition helps.** V ≤ W makes every quotient for V at most the one for W, and taking a maximum and then a minimum keeps that order (our own proof). The min-max theorem, with the compact inclusion of H¹₀ into the square-integrable functions, identifies these values with the eigenvalues.
+**How the definition helps.** V ≤ W makes every energy quotient for V at most the one for W, because the potential enters with the weight \|u\|² ≥ 0 (our own proof). Taking a maximum and then a minimum keeps that order (our own proof). The min-max theorem, with the compact inclusion of H¹₀ into the square-integrable functions, identifies these values with the eigenvalues.
 
 **Wikipedia:** [Min-max theorem](https://en.wikipedia.org/wiki/Min-max_theorem). It says: “The min-max theorem also applies to (possibly unbounded) self-adjoint operators.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dirichlet–Neumann bracketing on cubes proves Weyl's law
 
@@ -2855,11 +2855,11 @@
 
 *True by definition.* MSC 35P20 (Asymptotic distributions of eigenvalues in context of PDEs), 35P15. arXiv math.SP, math.AP. Level 3: graduate.
 
-**Definition.** Define the counting function N(λ) by min–max, as the largest dimension of a space of test functions with all Rayleigh quotients below λ. A larger test space can only raise the count, and the operator never has to be diagonalized. Dirichlet functions on inner cubes extend by zero into Ω, and Dirichlet functions on Ω restrict to Neumann test functions on outer cubes.
+**Definition.** The counting function N(λ) of a test space is the largest dimension of a subspace on which the Rayleigh quotient ∫\|∇u\|²/∫u² stays below λ. The Dirichlet count of an open set uses the test space H¹₀, and the Neumann count uses H¹. By the min–max theorem, each count is the number of eigenvalues below λ.
 
-**Problem.** Let Ω ⊂ ℝⁿ be a bounded open set whose boundary has volume zero. Then the Dirichlet count N(λ), divided by λ to the power n/2, tends to (2π)⁻ⁿωₙ\|Ω\|, where ωₙ is the volume of the unit ball.
+**Problem.** Let Ω ⊂ ℝⁿ be a bounded open set whose boundary has volume zero. Then the Dirichlet count N(λ), divided by λⁿᐟ², tends to (2π)⁻ⁿωₙ\|Ω\| as λ → ∞, where ωₙ is the volume of the unit ball.
 
-**How the definition helps.** Nested test spaces bound the count below by the Dirichlet counts of inner cubes and above by the Neumann counts of outer cubes (our own). On a cube both counts are lattice-point counts with the same leading term (our own). Finer cubes make the inner and outer volumes meet at \|Ω\|, which uses the zero-volume boundary, and the min–max theorem carries the real work (our own).
+**How the definition helps.** A larger test space can only raise the count, and the count of a union of disjoint cubes is the sum of their counts (our own). Dirichlet functions on inner cubes extend by zero into Ω, and functions in H¹₀(Ω) restrict to Neumann test functions on outer cubes (our own). So N(λ) lies between the summed Dirichlet counts of the inner cubes and the summed Neumann counts of the outer cubes (our own). Both cube counts are lattice-point counts with the same leading term, and the zero-volume boundary lets both total volumes tend to \|Ω\| (our own).
 
 **Wikipedia:** [Weyl law](https://en.wikipedia.org/wiki/Weyl_law). It says: “In 1912 he provided a new proof based on variational methods.”
 
@@ -2873,11 +2873,11 @@
 
 *True by definition.* MSC 35P20 (Asymptotic distributions of eigenvalues in context of PDEs), 35P15, 35B05. arXiv math.AP, math.SP. Level 3: graduate.
 
-**Definition.** For any open set D, λ₁(D) is the least Rayleigh quotient ∫\|∇u\|²/∫u² over nonzero u in H¹₀(D), the finite-energy functions with zero boundary values. No smoothness of the boundary of D is needed. Restricted to a nodal domain D, a component of the set where it is nonzero, an eigenfunction for λ is a test function, so λ₁(D) ≤ λ.
+**Definition.** A nodal domain of an eigenfunction is a connected component of the open set where the eigenfunction is not zero. For any open set D, λ₁(D) is the least Rayleigh quotient ∫\|∇u\|²/∫u² over nonzero u in H¹₀(D). Here H¹₀(D) holds the finite-energy functions with zero boundary values, and D needs no smooth boundary.
 
 **Problem.** On a bounded open set in the plane, an eigenfunction for λₖ has at most about 0.69k nodal domains for large k. Precisely, the limsup of that number divided by k is at most 4/j², where j ≈ 2.405 is the first zero of the Bessel function J₀.
 
-**How the definition helps.** Because λ₁(D) ≤ λₖ needs no regularity of D, the Faber–Krahn inequality applies to every nodal domain and gives \|D\| ≥ πj²/λₖ (our own). Adding over the nodal domains bounds their number by \|Ω\|λₖ/(πj²), and Weyl's law λₖ ∼ 4πk/\|Ω\| gives 4k/j² (our own). The real work sits in Faber–Krahn and Weyl's law, while the variational definition removes any need for smooth nodal lines (our own).
+**How the definition helps.** Restricted to a nodal domain D, an eigenfunction for λₖ is a test function in H¹₀(D), so λ₁(D) ≤ λₖ. The Faber–Krahn inequality λ₁(D) ≥ πj²/\|D\| then gives \|D\| ≥ πj²/λₖ for every nodal domain, however rough (our own). Adding over the nodal domains bounds their number by \|Ω\|λₖ/(πj²), and Weyl's law λₖ ∼ 4πk/\|Ω\| gives 4k/j² (our own). The real work sits in Faber–Krahn and Weyl's law, while the variational definition removes any need for smooth nodal lines (our own).
 
 **Paper or page:** [Pleijel nodal domain theorem in non-smooth setting](https://arxiv.org/abs/2307.13983). It says: “In particular, for every k ∈ ℕ large enough every Dirichlet (resp. Neumann) eigenfunction of eigenvalue λ<sub>k</sub><sup>D</sup>(Ω) (resp. λ<sub>k</sub><sup>N</sup>(Ω)) in any Ω bounded open set (resp. uniform domain) has less than k nodal domains.”
 
@@ -2899,7 +2899,7 @@
 
 **Paper or page:** [On the existence of distributional potentials](https://arxiv.org/abs/2102.09976). It says: “Let G=(G₁,…,Gₙ)∈𝒟′(Ω)ⁿ, and suppose that ⟨G,φ⟩=0 (φ∈𝒟(Ω)ⁿ, div φ=0). Then there exists a distribution F∈𝒟′(Ω) such that grad F=G.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Leray projection removes pressure
 
@@ -2915,7 +2915,7 @@
 
 **Wikipedia:** [Leray projection](https://en.wikipedia.org/wiki/Leray_projection). It says: “The pressure and the divergence free condition are "projected away".”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bounded vorticity gives unique global weak solutions of two-dimensional Euler
 
@@ -2923,11 +2923,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35Q31 (Euler equations), 76B03, 35A02. arXiv math.AP. Level 3: graduate.
 
-**Definition.** A Yudovich solution of two-dimensional Euler flow is a weak solution whose vorticity stays bounded. Bounded vorticity makes the velocity log-Lipschitz: \|u(x) − u(y)\| ≤ C\|x − y\| log(1/\|x − y\|) for nearby points x and y.
+**Definition.** A Yudovich solution of two-dimensional Euler flow is a weak solution whose vorticity, the curl of the velocity, stays bounded.
 
 **Problem.** For every initial velocity in H¹(ℝ²) with bounded vorticity, planar Euler flow has exactly one global weak solution that stays in H¹ with bounded vorticity. Each Lᵖ norm of its vorticity stays at most its initial value.
 
-**How the definition helps.** Bounded vorticity makes the velocity log-Lipschitz, and the modulus r log(1/r) satisfies Osgood's condition, so particle paths are unique (our own). An energy estimate for the difference of two solutions uses Lᵖ bounds on ∇u that grow like p, and closes after optimizing p (our own). Existence follows because smooth approximations keep their vorticity bounds (our own).
+**How the definition helps.** Bounded vorticity makes the velocity u log-Lipschitz: \|u(x) − u(y)\| ≤ C\|x − y\| log(1/\|x − y\|) for nearby points x and y (our own). The modulus r log(1/r) satisfies Osgood's condition, so particle paths are unique (our own). An energy estimate for the difference of two solutions uses Lᵖ bounds on ∇u that grow like p, and closes after optimizing p (our own). Existence follows because smooth approximations keep their vorticity bounds (our own).
 
 **Paper or page:** [Stability analysis of two-dimensional ideal flows with applications to viscous fluids and plasmas](https://arxiv.org/abs/2305.10148). It says: “there is a unique solution u<sup>ε</sup> to (Euler\*) on \[0,T\] enjoying the bounds u<sup>ε</sup> ∈ C(\[0,T\]; H¹(ℝ²)), curl u<sup>ε</sup> ∈ L∞(\[0,T\]; L∞(ℝ²)), uniformly in ε.”
 
@@ -2941,11 +2941,11 @@
 
 *True by definition.* MSC 35Q49 (Transport equations), 35D30. arXiv math.AP. Level 3: graduate.
 
-**Definition.** A bounded density ρ solves the transport equation with velocity b on the torus weakly when ∫₀ᵀ∫ρ(∂ₜφ + b·∇φ) dx dt + ∫ρ₀φ(·,0) dx = 0 for every smooth periodic φ supported in time in \[0,T). A test that is constant in space has b·∇φ = 0, so it reads only the total mass.
+**Definition.** Let b be a velocity field and ρ₀ an initial density on the torus. A bounded density ρ is a weak solution of the transport equation when ∫₀ᵀ∫ρ(∂ₜφ + b·∇φ) dx dt + ∫ρ₀φ(·,0) dx = 0 for every test function φ. A test function is smooth, periodic in space, and zero for times near T.
 
 **Problem.** On a torus, let an integrable, divergence-free velocity transport a bounded initial density. Every bounded weak solution preserves its initial mass for almost every time.
 
-**How the definition helps.** With φ(x,t) = χ(t), the identity says that the total mass has zero time derivative in the distributional sense and starts at the initial mass (our own proof). So the mass is constant for almost every time.
+**How the definition helps.** A test function φ(x,t) = χ(t) that is constant in space has b·∇φ = 0, so the identity involves only the total mass (our own proof). It says that the total mass has zero time derivative in the distributional sense and starts at the initial mass. So the mass is constant for almost every time.
 
 **Paper or page:** [Non-Uniqueness and Inadmissibility of the Vanishing Viscosity Limit of the Passive Scalar Transport Equation](https://arxiv.org/abs/2307.00809v4). It says: “(Conservation of Mass) \\quad \\int\_{\\mathbb{T}<sup>d}</sup> f(\\cdot,t)\\,dx = \\int\_{\\mathbb{T}<sup>d}</sup> f<sub>0</sub>\\,dx .”
 
@@ -2959,11 +2959,11 @@
 
 *True by definition.* MSC 35Q53 (KdV equations (Korteweg-de Vries equations)), 37K10. arXiv math.AP, nlin.SI. Level 3: graduate.
 
-**Definition.** KdV is equivalent to the Lax equation dL/dt = \[B, L\]. Here L = −∂ₓ² + u(t) is the Schrödinger operator whose potential is the solution, and B is a suitable third-order skew-adjoint operator.
+**Definition.** A Lax pair for an evolution equation is a pair of operators L and B, built from the solution u. The equation must be equivalent to the Lax equation dL/dt = \[B, L\], where \[B, L\] = BL − LB. For the Korteweg–de Vries equation (KdV), L = −∂ₓ² + u is the Schrödinger operator with potential u, and B is a third-order skew-adjoint operator.
 
 **Problem.** If u solves KdV, the eigenvalues of −∂ₓ² + u(t) do not depend on t. For ∂ₜu − 6u∂ₓu + ∂ₓ³u = 0, the soliton −2κ² sech²(κ(x − 4κ²t)) has the single eigenvalue −κ², which fixes its speed 4κ².
 
-**How the definition helps.** dL/dt = \[B, L\] gives L(t) = U(t)L(0)U(t)⁻¹ with dU/dt = BU, and U is unitary because B is skew-adjoint, so the spectrum stays fixed (our own). Without the Lax form, Gardner, Greene, Kruskal and Miura checked constant eigenvalues by a direct computation with eigenfunctions (our own). The work goes into choosing B so that \[B, L\] is multiplication by a function, which makes the Lax equation equal to KdV (our own).
+**How the definition helps.** The Lax equation gives L(t) = U(t)L(0)U(t)⁻¹, where dU/dt = BU, and U(t) is unitary because B is skew-adjoint (our own). Unitarily equivalent operators have the same eigenvalues, so the eigenvalues of L(t) stay fixed (our own). The work goes into choosing B so that \[B, L\] is multiplication by a function, which makes the Lax equation equal to KdV (our own).
 
 **Wikipedia:** [Korteweg–De Vries equation](https://en.wikipedia.org/wiki/Korteweg%E2%80%93De_Vries_equation). It says: “It can be shown that due to this Lax formulation that in fact the eigenvalues do not depend on t.”
 
@@ -2977,11 +2977,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35Q41, 42B37. arXiv math.AP, math.CA. Level 3: graduate.
 
-**Definition.** Take exponents q and r with 2 ≤ q, r ≤ ∞. The pair (q, r) is Schrödinger-admissible in dimension d when 2/q + d/r = d/2 and (q, r, d) ≠ (2, ∞, 2). Then the mixed norm of a free wave, Lq in time of Lr in space, scales like the L² norm of its data (our own).
+**Definition.** Take exponents q and r with 2 ≤ q, r ≤ ∞. The pair (q, r) is Schrödinger-admissible in dimension d when 2/q + d/r = d/2 and (q, r, d) ≠ (2, ∞, 2). The mixed norm for (q, r) of a function u(t, x) is the L<sup>q</sup> norm in time of its Lʳ norm in space.
 
-**Problem.** For every admissible pair (q, r), the mixed norm of the free Schrödinger wave with data u₀ is at most C‖u₀‖ in L². The Duhamel integral obeys the matching estimate for any two admissible pairs, with dual exponents on the forcing.
+**Problem.** For every admissible pair (q, r), the mixed norm of the free Schrödinger wave with data u₀ is at most C‖u₀‖ in L². The solution of the forced equation with zero data obeys the matching estimate for any two admissible pairs, with dual exponents on the forcing.
 
-**How the definition helps.** Scaling shows that no such estimate can hold off the line 2/q + d/r = d/2, so the definition names exactly the candidates (our own). On the line, one TT\* duality argument combines dispersive decay with L² conservation for every pair (our own). Only the endpoint q = 2 needs the separate Keel–Tao argument (our own).
+**How the definition helps.** Under the scaling of free waves, the mixed norm scales like the L² norm of the data exactly when 2/q + d/r = d/2 (our own). So no such estimate can hold off this line, and the definition names exactly the candidates (our own). On the line, one TT\* duality argument combines dispersive decay with L² conservation for every pair (our own). Only the endpoint q = 2 needs the separate Keel–Tao argument (our own).
 
 **Wikipedia:** [Strichartz estimate](https://en.wikipedia.org/wiki/Strichartz_estimate). It says: “Let q and r be real numbers satisfying 2 ≤ q, r ≤ ∞; 2/q + d/r = d/2; and (q,r,d) ≠ (2,∞,2).”
 
@@ -2996,7 +2996,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35P25, 35B44. arXiv math.AP. Level 3: graduate.
 
-**Definition.** Take the equation i∂ₜu + Δu = ±\|u\|ᵖ⁻¹u on ℝᵈ. The scattering size of a solution is its space-time norm in L to the power (p − 1)(d + 2)/2, the one Lebesgue norm that scaling leaves unchanged. A solution blows up forward in time when this norm is infinite on the forward part of its interval.
+**Definition.** Take the equation i∂ₜu + Δu = ±\|u\|ᵖ⁻¹u on ℝᵈ. The scattering size of a solution on a time interval is its norm in the space-time Lebesgue space Lʳ with r = (p − 1)(d + 2)/2. This is the one Lebesgue exponent whose space-time norm the scaling of the equation leaves unchanged.
 
 **Problem.** A solution with finite forward scattering size exists for all positive time and scatters, that is, approaches the free wave of some u₊. A finite end of the maximal interval occurs only when the scattering size there is infinite.
 
@@ -3014,11 +3014,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B44, 35A23. arXiv math.AP. Level 3: graduate.
 
-**Definition.** The ground state Q is the positive radial solution of ΔQ − Q + Q to the power 1 + 4/d = 0. Weinstein proved that Q optimizes the Gagliardo–Nirenberg inequality ‖u‖ in L(2 + 4/d), to the power 2 + 4/d, ≤ C‖∇u‖²₂‖u‖₂ to the power 4/d. So the sharp constant is C = (1 + 2/d) divided by ‖Q‖₂ to the power 4/d (our own).
+**Definition.** The ground state Q of the mass-critical Schrödinger equation is the positive radial solution in H¹(ℝᵈ) of ΔQ − Q + Q¹⁺⁴ᐟᵈ = 0. Its mass is its L² norm ‖Q‖₂.
 
-**Problem.** Take the focusing mass-critical equation i∂ₜu + Δu + \|u\| to the power 4/d times u = 0. Every H¹ solution with ‖u₀‖₂ &lt; ‖Q‖₂ is global, and this is sharp: the pseudo-conformal transform of the soliton has mass ‖Q‖₂ and blows up.
+**Problem.** Take the focusing mass-critical equation i∂ₜu + Δu + \|u\|⁴ᐟᵈu = 0. Every solution with data u₀ in H¹ and ‖u₀‖₂ &lt; ‖Q‖₂ exists for all time, and some solution with mass exactly ‖Q‖₂ blows up.
 
-**How the definition helps.** With the sharp constant written through Q, the energy satisfies E(u) ≥ ½‖∇u‖²₂ times (1 − (‖u‖₂/‖Q‖₂) to the power 4/d) (our own). So mass below ‖Q‖₂ makes the conserved energy bound the H¹ norm, and the local theory then gives global existence (our own). The work went into Weinstein's variational proof that Q attains the sharp constant (our own).
+**How the definition helps.** Weinstein proved that Q attains the sharp constant in the Gagliardo–Nirenberg inequality ∫\|u\|²⁺⁴ᐟᵈ ≤ C‖∇u‖₂²‖u‖₂⁴ᐟᵈ, so C = (1 + 2/d)/‖Q‖₂⁴ᐟᵈ (our own). So the energy E(u) = ½‖∇u‖₂² − (d/(2d + 4))∫\|u\|²⁺⁴ᐟᵈ is at least ½‖∇u‖₂²(1 − (‖u‖₂/‖Q‖₂)⁴ᐟᵈ) (our own). Mass below ‖Q‖₂ thus makes the conserved energy bound the H¹ norm, and the local theory then gives global existence (our own). The solution that blows up is the pseudo-conformal transform of the soliton exp(it)Q (our own).
 
 **Paper or page:** [Global well-posedness and scattering of the two dimensional cubic focusing nonlinear Schrödinger system](https://arxiv.org/abs/2202.10757v1). It says: “∀ u⃗ ∈ (H¹ₓ)ᴺ, we have N(u⃗) ≤ (2(2N−1)/N) ‖Q‖\_(L²)<sup>(−2)</sup> ‖∇ₓu⃗‖²\_(L²ₓl²) ‖u⃗‖²\_(L²ₓl²), the equality holds at the positive radial function”
 
@@ -3087,11 +3087,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B40, 35B06. arXiv math.AP. Level 3: graduate.
 
-**Definition.** The Galilean operator J(t) = x + 2it∇ commutes with i∂ₜ + Δ. It equals 2it M(t)∇M(t)⁻¹, where M(t) is multiplication by the phase exp(i\|x\|²/(4t)), so J(t)u is a derivative of u after a phase change.
+**Definition.** The Galilean operator at time t is J(t) = x + 2it∇. It sends a function u on ℝᵈ to the vector field xu + 2it∇u.
 
-**Problem.** Take the defocusing equation i∂ₜu + Δu = \|u\|ᵖ⁻¹u with p = 1 + 4/d and xu₀ in L². Then ‖J(t)u(t)‖²₂ + (8t²/(p + 1))∫\|u(t)\|ᵖ⁺¹ = ‖xu₀‖²₂ for all t, so ∫\|u(t)\|ᵖ⁺¹ decays at least like t⁻².
+**Problem.** Take the defocusing equation i∂ₜu + Δu = \|u\|ᵖ⁻¹u with p = 1 + 4/d, and data u₀ in H¹ with xu₀ in L². Then ‖J(t)u(t)‖₂² + (8t²/(p + 1))∫\|u(t)\|ᵖ⁺¹ = ‖xu₀‖₂² for all t, so ∫\|u(t)\|ᵖ⁺¹ decays at least like t⁻².
 
-**How the definition helps.** Because J(t) commutes with the free operator and is a derivative after a phase change, the energy computation for J(t)u closes on itself (our own). The resulting identity has an error term with the factor 4 − d(p − 1), which vanishes exactly at the mass-critical power (our own). Ginibre and Velo used the law, with this error term, to get decay and scattering (our own).
+**How the definition helps.** J(t) commutes with i∂ₜ + Δ, and J(t) = 2it M(t)∇M(t)⁻¹, where M(t) multiplies by the phase exp(i\|x\|²/(4t)) (our own). So J(t)u is a gradient of u after a phase change, and the energy computation for J(t)u closes on itself (our own). The resulting identity has an error term with the factor 4 − d(p − 1), which vanishes exactly at the mass-critical power p = 1 + 4/d (our own).
 
 **Paper or page:** [Long-time asymptotics of solutions and the modified pseudo-conformal conservation law for super-critical nonlinear Schrödinger equation](https://arxiv.org/abs/2207.07011v1). It says: “For ηN=2, we have the pseudo-conformal conservation law P\[ψ\](t)=P\[ψ\](0)=‖(·)ψ₀‖\_(L²(ℝᴺ)), t&gt;0,”
 
@@ -3142,15 +3142,15 @@
 
 *True by definition. Confidence: medium.* MSC 35Q61 (Maxwell equations), 58A10, 78A25. arXiv math-ph, math.DG. Level 3: graduate.
 
-**Definition.** On an oriented four-dimensional spacetime, the Hodge star sends each 2-form β to the 2-form ⋆β with α∧⋆β = ⟨α,β⟩g vol<sub>g</sub> for every 2-form α. The vacuum Maxwell equations for F are dF = 0 and d⋆F = 0, so the metric enters only through ⋆.
+**Definition.** Let g be the metric of an oriented four-dimensional spacetime. The Hodge star of g sends each 2-form β to the 2-form ⋆β with α∧⋆β = ⟨α,β⟩ vol for every 2-form α. Here ⟨α,β⟩ is the inner product of 2-forms and vol is the volume form, both taken from g.
 
-**Problem.** If F solves the vacuum equations for a four-dimensional spacetime metric g, it also solves them for λ²g. Here λ is any smooth positive function.
+**Problem.** Let a 2-form F solve the vacuum Maxwell equations dF = 0 and d⋆F = 0 for a four-dimensional spacetime metric g. Then F also solves them for λ²g, for every smooth positive function λ.
 
-**How the definition helps.** Rescaling g by λ² scales the inner product on 2-forms by 1/λ⁴ and the volume form by λ⁴, so ⋆ on 2-forms does not change (our own). The exterior derivative d uses no metric, so both equations are unchanged.
+**How the definition helps.** The metric enters the equations only through ⋆. Rescaling g by λ² scales the inner product on 2-forms by 1/λ⁴ and the volume form by λ⁴, so ⋆ on 2-forms does not change (our own). The exterior derivative d uses no metric, so both equations are unchanged.
 
 **Wikipedia:** [Mathematical descriptions of the electromagnetic field](https://en.wikipedia.org/wiki/Mathematical_descriptions_of_the_electromagnetic_field). It says: “the (dual) Hodge star operator ⋆ is a linear transformation from the space of 2-forms to the space of (4 − 2)-forms defined by the metric in Minkowski space (in four dimensions even by any metric conformal to this metric)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Symmetric kernels give second differences, removing the principal value
 
@@ -3160,9 +3160,9 @@
 
 **Definition.** Let k(y) = k(−y) ≥ 0 be the kernel of an integro-differential operator. The operator acts by the principal value ∫(u(x) − u(x + y))k(y) dy, the limit of integrals over \|y\| &gt; ε. By symmetry this equals ½∫(2u(x) − u(x + y) − u(x − y))k(y) dy, an integral of second differences.
 
-**Problem.** If k is symmetric and ∫ min(1, \|y\|²)k(y) dy &lt; ∞, then for every bounded C² function u the second-difference integral converges absolutely at every point. So the operator is defined without a principal value.
+**Problem.** If k is symmetric and ∫ min(1, \|y\|²)k(y) dy &lt; ∞, then for every bounded C² function u the second-difference form converges absolutely at every point. So the operator is defined without a principal value.
 
-**How the definition helps.** Symmetry cancels the first-order Taylor term, so the integrand is at most ‖D²u‖\|y\|²k(y) near 0 and 4‖u‖k(y) away from 0 (our own). With first differences the integrand is only of size \|y\|k(y) near 0 (our own). So for kernels like \|y\|⁻ⁿ⁻²ˢ with s ≥ 1/2 that form converges only as a principal value (our own).
+**How the definition helps.** Symmetry cancels the first-order Taylor term, so the second-difference integrand is at most ‖D²u‖\|y\|²k(y) near 0 and 4‖u‖k(y) away from 0 (our own). The substitution y ↦ −y shows that the two forms agree when k is symmetric (our own). With first differences the integrand is only of size \|y\|k(y) near 0 (our own). So for kernels like \|y\|⁻ⁿ⁻²ˢ with s ≥ 1/2 that form converges only as a principal value (our own).
 
 **Paper or page:** [Diffusion equations with general nonlocal time and space derivatives](https://arxiv.org/abs/2202.12461). It says: “⟨−ℒ\_(k) u,v⟩<sub>L²(B)</sub>=∫<sub>ℝ²ⁿ</sub>(u(x+y)+u(x−y)−2u(x))v(x)k(y)dxdy”
 
@@ -3252,11 +3252,11 @@
 
 *True by definition.* MSC 35R11 (Fractional partial differential equations). arXiv math.AP. Level 3: graduate.
 
-**Definition.** For 0 &lt; s &lt; 1, extend a boundary function f to the upper half-space by minimizing the weighted energy ∫\|∇U\|² y¹⁻²ˢ, where y is height. The fractional Laplacian of f is a positive constant times the limiting weighted outward derivative at y = 0. So pairing f with its fractional Laplacian gives that minimal energy, up to a positive constant.
+**Definition.** Let 0 &lt; s &lt; 1, and let y be the height in the upper half-space ℝⁿ × (0, ∞). The Caffarelli–Silvestre extension U of a function f on ℝⁿ minimizes the weighted energy ∫\|∇U\|² y¹⁻²ˢ among functions with boundary value f. The fractional Laplacian of f is a positive constant times the limit of −y¹⁻²ˢ ∂U/∂y as y → 0.
 
 **Problem.** For a real smooth compactly supported function on Euclidean space, the integral of its product with its fractional Laplacian is nonnegative. Only the zero function gives zero.
 
-**How the definition helps.** Integration by parts gives the boundary integral as a positive multiple of the weighted energy of U (our own proof). Zero energy forces U to be constant, and a compactly supported boundary value then vanishes. Caffarelli and Silvestre show that this matches the Fourier definition, which multiplies by \|ξ\|²ˢ.
+**How the definition helps.** Integration by parts turns the integral of f times its fractional Laplacian into a positive multiple of the weighted energy of U (our own proof). Zero energy forces U to be constant, and a compactly supported boundary value then vanishes. Caffarelli and Silvestre show that this matches the Fourier definition, which multiplies by \|ξ\|²ˢ.
 
 **Wikipedia:** [Fractional Laplacian](https://en.wikipedia.org/wiki/Fractional_Laplacian). It says: “The fractional Laplacian can also be defined through harmonic extensions.”
 
@@ -3306,11 +3306,11 @@
 
 *True by definition.* MSC 35R11 (Fractional partial differential equations), 42B20. arXiv math.AP, math.CA. Level 3: graduate.
 
-**Definition.** Define the half Laplacian and the Riesz transforms as Fourier multipliers, with kernel exp(−ix·ξ): the half Laplacian multiplies by \|ξ\|, and Rⱼ multiplies by −iξⱼ/\|ξ\| away from zero. Each operator is then a function of ξ, and composition is multiplication.
+**Definition.** A Fourier multiplier is an operator that multiplies the Fourier transform of f, taken with kernel exp(−ix·ξ), by a fixed function of ξ. The half Laplacian is the Fourier multiplier \|ξ\|. The Riesz transform Rⱼ is the Fourier multiplier −iξⱼ/\|ξ\|, defined for ξ ≠ 0.
 
 **Problem.** For every smooth, rapidly decreasing f on ℝⁿ, the half Laplacian of f equals the sum of Rⱼ(∂ⱼf) over j.
 
-**How the definition helps.** Rⱼ∂ⱼ has multiplier (−iξⱼ/\|ξ\|)(iξⱼ) = ξⱼ²/\|ξ\|, and summing over j gives \|ξ\| (our own). Kwaśnicki’s theorem shows that this Fourier definition agrees with the singular-integral one.
+**How the definition helps.** Composing two Fourier multipliers multiplies their functions, and the derivative ∂ⱼ is the multiplier iξⱼ. So Rⱼ∂ⱼ has multiplier (−iξⱼ/\|ξ\|)(iξⱼ) = ξⱼ²/\|ξ\|, and summing over j gives \|ξ\| (our own). Kwaśnicki’s theorem shows that this Fourier definition agrees with the singular-integral one.
 
 **Wikipedia:** [Fractional Laplacian](https://en.wikipedia.org/wiki/Fractional_Laplacian). It says: “Summing over j recovers \|ξ\| f̂(ξ), hence the identity holds in the sense of tempered distributions.”
 
@@ -3404,7 +3404,7 @@
 
 **Wikipedia:** [Stefan problem](https://en.wikipedia.org/wiki/Stefan_problem). It says: “The paper containing Olga Oleinik's proof of the existence and uniqueness of a generalized solution for the three-dimensional Stefan problem, based on previous researches of her pupil S.L. Kamenomostskaya.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A left and a right parametrix of an operator agree modulo smoothing
 
@@ -3430,11 +3430,11 @@
 
 *True by definition.* MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 47A60, 81Q20. arXiv math.AP, math.SP. Level 3: graduate.
 
-**Definition.** An almost analytic extension of f ∈ C₀∞(ℝ) is a compactly supported smooth f̃ on ℂ with f̃ = f on ℝ. Its ∂̄-derivative is O(\|Im z\|ᴺ) for every N. The Helffer–Sjöstrand formula is f(H) = −(1/π) ∫ ∂̄f̃(z)(z − H)⁻¹ dx dy, with z = x + iy, for self-adjoint H.
+**Definition.** An almost analytic extension of f ∈ C₀∞(ℝ) is a compactly supported smooth function f̃ on ℂ with f̃ = f on ℝ. Its derivative ∂̄f̃ = ½(∂f̃/∂x + i ∂f̃/∂y), with z = x + iy, is O(\|Im z\|ᴺ) for every N.
 
 **Problem.** Let P be a self-adjoint semiclassical pseudodifferential operator with real symbol p, such that p + i is elliptic in its symbol class. Then f(P) is pseudodifferential with principal symbol f(p), for every smooth compactly supported f.
 
-**How the definition helps.** The spectral theorem defines f(P) but says nothing about its symbol, while the formula writes f(P) through resolvents, whose symbols are known (our own). The resolvent (z − P)⁻¹ has symbol (z − p)⁻¹ to leading order, with bounds that grow like a power of 1/\|Im z\| (our own). Since ∂̄f̃ vanishes to infinite order on ℝ, it cancels these powers, and the integral gives a symbol with leading term f(p) (our own).
+**How the definition helps.** The Helffer–Sjöstrand formula f(P) = −(1/π) ∫ ∂̄f̃(z)(z − P)⁻¹ dx dy, for self-adjoint P, writes f(P) through resolvents. The spectral theorem alone defines f(P) but says nothing about its symbol (our own). The resolvent (z − P)⁻¹ has symbol (z − p)⁻¹ to leading order, with bounds that grow like a power of 1/\|Im z\| (our own). Since ∂̄f̃ vanishes to infinite order on ℝ, it cancels these powers, and the integral gives a symbol with leading term f(p) (our own).
 
 **Paper or page:** [Sharp semiclassical spectral asymptotics for Schrödinger operators with non-smooth potentials](https://arxiv.org/abs/2309.12015v2). It says: “Let H be a self-adjoint operator acting on a Hilbert space ℋ and f a function from C₀∞(ℝ). Then the bounded operator f(H) is given by the equation f(H) =−(1/π)∫\_ℂ∂̄f̃(z)(z−H)⁻¹ L(dz),”
 
@@ -3526,7 +3526,7 @@
 
 **Problem.** Every pseudodifferential operator T is pseudolocal: the singular support of Tu, the set where Tu is not smooth, lies inside the singular support of u.
 
-**How the definition helps.** Up to a constant, (x − y)ᵅK(x, y) is the kernel of the operator with symbol ∂ξᵅ a, of order m − \|α\| (our own). So K is smooth off the diagonal x = y, and splitting u near and far from each point gives the theorem (our own). Without the gain the theorem fails: exp(ix₀·ξ) has all derivatives bounded, yet its operator translates u by x₀ and moves singularities (our own).
+**How the definition helps.** Up to a constant, (x − y)ᵅ times the kernel K(x, y) of T is the kernel of the operator with symbol ∂ξᵅ a, of order m − \|α\| (our own). So K is smooth off the diagonal x = y, and splitting u near and far from each point gives the theorem (our own). Without the gain the theorem fails: exp(ix₀·ξ) has all derivatives bounded, yet its operator translates u by x₀ and moves singularities (our own).
 
 **Wikipedia:** [Pseudo-differential operator](https://en.wikipedia.org/wiki/Pseudo-differential_operator). It says: “Pseudo-differential operators are pseudo-local, which means informally that when applied to a distribution they do not create a singularity at points where the distribution was already smooth.”
 
@@ -3569,7 +3569,7 @@
 
 **Paper or page:** [Lecture notes for pseudodifferential operators and microlocal analysis](https://arxiv.org/abs/2107.12839v1). It says: “(aʷ(x, hD)u, v) = (u, āʷ(x, hD) v).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weyl quantization makes Egorov's theorem exact for quadratic Hamiltonians
 
@@ -3595,15 +3595,15 @@
 
 *True by definition.* MSC 35S15 (Boundary value problems for PDEs with pseudodifferential operators). arXiv math.AP. Level 3: graduate.
 
-**Definition.** For the Laplacian on a smooth bounded domain, the interior Calderón operator takes boundary data (g,h), builds the field Sh − Dg from the single- and double-layer potentials, and returns its interior boundary value and outward normal derivative. On the boundary data of an interior harmonic field it returns the data unchanged, so it is a projection.
+**Definition.** For the Laplacian on a smooth bounded domain, the interior Calderón operator acts on pairs (g, h) of functions on the boundary. It builds the harmonic field Sh − Dg from the single-layer potential S and the double-layer potential D. It returns the boundary value and the outward normal derivative of this field, both taken from inside.
 
 **Problem.** Let V denote the single-layer boundary operator and K the average of the two double-layer traces. With K′ the adjoint of K, these operators satisfy KV = VK′.
 
-**How the definition helps.** Green’s representation rebuilds each interior harmonic field from its boundary data, so applying the operator twice equals applying it once (our own). The jump relations give diagonal blocks I/2 − K and I/2 + K′, with V above the diagonal. Comparing the upper-right blocks of the square gives (I/2 − K)V + V(I/2 + K′) = V, hence KV = VK′.
+**How the definition helps.** Green’s representation rebuilds each interior harmonic field from its boundary value g and its outward normal derivative h as Sh − Dg (our own). So the operator returns such data unchanged, and applying it twice equals applying it once (our own). The jump relations give diagonal blocks I/2 − K and I/2 + K′, with V above the diagonal. Comparing the upper-right blocks of the square gives (I/2 − K)V + V(I/2 + K′) = V, hence KV = VK′.
 
 **Wikipedia:** [Calderón projector](https://en.wikipedia.org/wiki/Calder%C3%B3n_projector). It says: “As the Calderón operator is a projector”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Invertible mixed derivatives exclude unbounded traces
 
@@ -3611,11 +3611,11 @@
 
 *Rules out counterexamples.* MSC 35S30 (Fourier integral operators applied to PDEs). arXiv math.AP. Level 3: graduate.
 
-**Definition.** A Fourier integral operator acts by Tu(x) = ∫ exp(iΦ(x,ξ)) a(x,ξ) û(ξ) dξ, so the phase Φ says how input frequencies oscillate at each output position. The graph condition requires the matrix of mixed derivatives ∂²Φ/∂x∂ξ to be invertible, so no frequency direction is lost.
+**Definition.** A Fourier integral operator acts by Tu(x) = ∫ exp(iΦ(x,ξ)) a(x,ξ) û(ξ) dξ, so the phase Φ says how input frequencies oscillate at each output position. The phase Φ is real, smooth for ξ ≠ 0 and homogeneous of degree one in ξ. The graph condition requires the matrix of mixed derivatives ∂²Φ/∂x∂ξ to be invertible, so no frequency direction is lost.
 
-**Problem.** A real phase smooth away from zero and homogeneous of degree one defines a bounded operator on square-integrable functions under the graph condition. The amplitude must have standard order zero and compact position support, with the graph condition throughout its closed set of position and frequency directions.
+**Problem.** Let the amplitude a be a symbol of order zero with compact support in x, and let the graph condition hold on the closed support of a. Then the Fourier integral operator T is bounded on square-integrable functions.
 
-**How the definition helps.** The graph condition stops the phase from collapsing a frequency direction (our own). In two dimensions the phase x₁ξ₁ ignores ξ₂ and gives restriction to the line x₂ = 0, even after an output cutoff, and this restriction is unbounded in square mean (our own). The positive result uses oscillatory estimates for composition with the adjoint.
+**How the definition helps.** With the graph condition, oscillatory estimates for T composed with its adjoint give the bound. Without the condition the phase can collapse a frequency direction (our own). In two dimensions the phase x₁ξ₁ ignores ξ₂ and gives restriction to the line x₂ = 0, even after an output cutoff (our own). This restriction is not bounded on square-integrable functions (our own).
 
 **Wikipedia:** [Fourier integral operator](https://en.wikipedia.org/wiki/Fourier_integral_operator). It says: “if a is of order zero, it is possible to show that T defines a bounded operator from L² to L².”
 
@@ -3655,7 +3655,7 @@
 
 **Paper or page:** [Unique continuation for a gradient inequality with Lⁿ potential](https://arxiv.org/abs/2402.15503v2). It says: “Suppose u:Ω→ℝ is a locally Lipschitz function on Ω satisfying \|∇u\|≤V\|u\| a.e. on Ω. If u(x₀)=0 at some x₀∈Ω, then u≡0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The frequency function turns strong unique continuation into monotonicity
 
@@ -3684,9 +3684,9 @@
 
 **Definition.** A retarded Green operator G for P inverts P on smooth compactly supported test sections, PGf = GPf = f, and puts Gf in the causal future of the support of f. An advanced one uses the causal past. P is Green hyperbolic when P and its formal adjoint both have advanced and retarded Green operators.
 
-**Problem.** On a globally hyperbolic spacetime, which has no causal loops and has compact causal diamonds, a Green hyperbolic operator has unique advanced and retarded inverses.
+**Problem.** A globally hyperbolic spacetime has no causal loops and has compact causal diamonds. On it, the retarded Green operator and the advanced Green operator of a Green hyperbolic operator are unique.
 
-**How the definition helps.** The difference w of two retarded responses to one source solves Pw = 0 with support in a causal future (our own). Pairing w with the advanced adjoint response to any test φ meets a compact set, so integration by parts gives ⟨w,φ⟩ = 0. Reversing time gives advanced uniqueness.
+**How the definition helps.** Let G and G′ be two retarded Green operators, so w = Gf − G′f solves Pw = 0 and has support in a causal future (our own). Let ψ be the advanced Green operator of the formal adjoint P\* applied to a test section φ, so P\*ψ = φ. The supports of w and ψ meet in a compact set, so integration by parts gives ⟨w, φ⟩ = ⟨w, P\*ψ⟩ = ⟨Pw, ψ⟩ = 0. Reversing time gives uniqueness of the advanced Green operator.
 
 **nLab:** [Green hyperbolic partial differential equation](https://ncatlab.org/nlab/show/Green+hyperbolic+partial+differential+equation). It says: “advanced and retarded Green functions of Green hyperbolic differential operator are unique”
 
@@ -3740,11 +3740,11 @@
 
 **Problem.** If Y is noncharacteristic for a coherent D-module M, then the restriction of M to Y, the system induced on Y, is coherent. Holomorphic solutions of M near Y correspond to the holomorphic solutions of this restriction, and so do the higher Ext groups that measure obstructions.
 
-**How the definition helps.** For M = D/DP with P of order m and Y a noncharacteristic hypersurface, the restriction is free of rank m (our own). Its solutions are m holomorphic functions on Y, the Cauchy data, so degree zero is classical Cauchy–Kovalevskaya with uniqueness (our own). For overdetermined systems, the degree-one part gives the compatibility conditions that the quote mentions.
+**How the definition helps.** For one equation Pu = 0 of order m and a noncharacteristic hypersurface Y, the restriction of its D-module is free of rank m (our own). Its solutions are m holomorphic functions on Y, the Cauchy data, so degree zero is classical Cauchy–Kovalevskaya with uniqueness (our own). For overdetermined systems, the degree-one part gives the compatibility conditions that the quote mentions.
 
 **Wikipedia:** [Cauchy–Kovalevskaya theorem](https://en.wikipedia.org/wiki/Cauchy%E2%80%93Kovalevskaya_theorem). It says: “This theorem involves a cohomological formulation, presented in the language of D-modules. The existence condition involves a compatibility condition among the non homogeneous parts of each equation and the vanishing of a derived functor Ext¹.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Analytic wave front sets make analytic elliptic regularity a microlocal inclusion
 
@@ -3826,7 +3826,7 @@
 
 *Rules out counterexamples.* MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 74Q05. arXiv math.AP. Level 4: research.
 
-**Definition.** The Murat–Tartar class M(α, β) holds the measurable matrix fields A with A(x)ξ·ξ ≥ α\|ξ\|² and A(x)ξ·ξ ≥ \|A(x)ξ\|²/β for every vector ξ. The second bound controls the flux A(x)ξ by the energy A(x)ξ·ξ, instead of bounding \|A(x)ξ\| by β\|ξ\|.
+**Definition.** The Murat–Tartar class M(α, β) holds the measurable matrix fields A with A(x)ξ·ξ ≥ α\|ξ\|² and A(x)ξ·ξ ≥ \|A(x)ξ\|²/β for every vector ξ. Aₖ H-converges to A when, for each f, the solutions uₖ of −div(Aₖ∇uₖ) = f in H¹₀ converge weakly to the solution u for A. The fluxes Aₖ∇uₖ must also converge weakly in L² to A∇u.
 
 **Problem.** Every sequence in M(α, β) has an H-converging subsequence, and every H-limit lies again in M(α, β). So M(α, β) is compact for H-convergence.
 
@@ -3882,7 +3882,7 @@
 
 *True by definition.* MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure). arXiv math.AP. Level 4: research.
 
-**Definition.** The periodic unfolding operator sends a function u on Ω to Tε u(x, y) = u(ε\[x/ε\] + εy) on Ω × Y. Here ε\[x/ε\] is the corner of the cell that contains x, and y is the position inside the cell. The operator turns oscillation in x/ε into ordinary dependence on the second variable y.
+**Definition.** The periodic unfolding operator sends a function u on Ω to Tε u(x, y) = u(ε\[x/ε\] + εy) on Ω × Y. Here Y is the unit cell, ε\[x/ε\] is the corner of the cell of size ε containing x, and y is the position inside it. A sequence uε two-scale converges to u₀(x, y) when ∫uε(x)φ(x, x/ε) dx → ∫∫u₀(x, y)φ(x, y) dy dx for every smooth φ periodic in y.
 
 **Problem.** A bounded sequence in L²(Ω) two-scale converges to u₀(x, y) if and only if its unfolded sequence Tε uε converges weakly to u₀ in L²(Ω × Y). The same holds with strong convergence on both sides.
 
@@ -3936,9 +3936,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 35B35 (Stability in context of PDEs), 35C07, 35K57. arXiv math.AP. Level 4: research.
 
-**Definition.** In the moving coordinate z = x − ct, measure a perturbation v of a front by the L² norm of exp(cz/2)v. This admits only perturbations that decay faster than exp(−cz/2) ahead of the front, where the unstable state 0 lies.
+**Definition.** The exponentially weighted norm of a perturbation v of a front is the L² norm of exp(cz/2)v, in the moving coordinate z = x − ct. This norm admits only perturbations that decay faster than exp(−cz/2) ahead of the front, where the unstable state 0 lies.
 
-**Problem.** Take a front of uₜ = uₓₓ + f(u) with speed c &gt; 2√f′(0), where f(0) = f(1) = 0, f′(0) &gt; 0 and f′(u) ≤ f′(0) on \[0, 1\], as for u(1 − u). Its linearization has unstable spectrum in L², but in the weighted space all its spectrum has Re λ ≤ f′(0) − c²/4 &lt; 0.
+**Problem.** Take a front of uₜ = uₓₓ + f(u) with speed c &gt; 2√f′(0), where f(0) = f(1) = 0, f′(0) &gt; 0 and f′(u) ≤ f′(0) on \[0, 1\], as for u(1 − u). Its linearization has unstable spectrum in L², but in the exponentially weighted norm all its spectrum has Re λ ≤ f′(0) − c²/4 &lt; 0.
 
 **How the definition helps.** Writing v = exp(−cz/2)w removes the drift and gives the self-adjoint operator w ↦ w″ + (f′(U) − c²/4)w (our own). Since f′(U) ≤ f′(0), its quadratic form is at most f′(0) − c²/4 times ‖w‖², so the spectrum lies left of that negative number (our own). In plain L², the state 0 ahead of the front gives spectrum up to Re λ = f′(0) &gt; 0 (our own).
 
@@ -4008,11 +4008,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35B40 (Asymptotic behavior of solutions to PDEs), 35Q84. arXiv math.AP. Level 4: research.
 
-**Definition.** The hypocoercivity method measures a solution h of kinetic Fokker–Planck by ‖h‖² + a‖∇ᵥh‖² + 2b⟨∇ᵥh, ∇ₓh⟩ + c‖∇ₓh‖², with b² &lt; ac. Norms are taken with the equilibrium as weight. The mixed term couples velocity and position derivatives.
+**Definition.** The twisted H¹ norm of h(x, v) has square ‖h‖² + a‖∇ᵥh‖² + 2b⟨∇ᵥh, ∇ₓh⟩ + c‖∇ₓh‖². Here a, b, c are positive with b² &lt; ac, and the norms and inner product are those of L² weighted by the equilibrium. The mixed term couples velocity and position derivatives.
 
-**Problem.** Take ∂ₜh + v·∇ₓh − ∇V(x)·∇ᵥh = Δᵥh − v·∇ᵥh, where exp(−V) satisfies a Poincaré inequality and V has a bounded Hessian. Mean-zero solutions decay exponentially in this weighted H¹ norm, although the plain L² dissipation ‖∇ᵥh‖² vanishes on functions of x alone.
+**Problem.** Take ∂ₜh + v·∇ₓh − ∇V(x)·∇ᵥh = Δᵥh − v·∇ᵥh, where exp(−V) satisfies a Poincaré inequality and V has a bounded Hessian. Mean-zero solutions decay exponentially in the twisted H¹ norm, although the plain L² dissipation ‖∇ᵥh‖² vanishes on functions of x alone.
 
-**How the definition helps.** The commutator of ∇ᵥ with the transport term v·∇ₓ is ∇ₓ, so the mixed term's time derivative contains −‖∇ₓh‖² (our own). With suitable small a, b, c the modified norm is bounded by a constant times its own dissipation, and Gronwall gives exponential decay (our own). The plain L² norm has no such inequality, since its dissipation misses the position directions (our own).
+**How the definition helps.** The commutator of ∇ᵥ with the transport term v·∇ₓ is ∇ₓ, so the mixed term's time derivative contains −‖∇ₓh‖² (our own). With suitable small a, b, c the twisted H¹ norm is bounded by a constant times its own dissipation, and Gronwall gives exponential decay (our own). The plain L² norm has no such inequality, since its dissipation misses the position directions (our own).
 
 **Paper or page:** [Trend to equilibrium and hypoelliptic regularity for the relativistic Fokker-Planck equation](https://arxiv.org/abs/2406.15139). It says: “If ε &gt;0 in (Pmat) is small enough, then d/dt E\[h(t)\] ≤ −2Λ E\[h(t)\], ∀ t &gt; 0 holds for a positive constant Λ (independent of h₀).”
 
@@ -4027,11 +4027,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35B40 (Asymptotic behavior of solutions to PDEs), 35K58. arXiv math.AP, math.DS. Level 4: research.
 
-**Definition.** The zero number z(w) of a function w on an interval counts its sign changes. Take w to be the difference of two solutions of uₜ = uₓₓ + f(x, u) in one space dimension. Then z(w(t)) never increases, and it drops strictly at a multiple zero, where w and wₓ vanish together.
+**Definition.** The zero number z(w) of a continuous function w on an interval is the number of its sign changes. A multiple zero of w is a point where w and its derivative wₓ both vanish.
 
-**Problem.** Take uₜ = uₓₓ + f(x, u) on a bounded interval with Neumann boundary conditions and smooth f. Every bounded solution converges to a single equilibrium as t → ∞.
+**Problem.** Take uₜ = uₓₓ + f(x, u) on the interval \[0, 1\] with Neumann boundary conditions and smooth f. Every bounded solution converges to a single equilibrium as t → ∞.
 
-**How the definition helps.** An energy shows that the ω-limit set is a connected set of equilibria, and each equilibrium φ is fixed by φ(0), since φ′(0) = 0 (our own). With two equilibria in the ω-limit set, u(t, 0) would cross φ(0) infinitely often for an equilibrium φ between them (our own). Each crossing is a multiple zero of u − φ at x = 0, so the finite zero number would drop infinitely often (our own).
+**How the definition helps.** For the difference w of two solutions, z(w(t)) never increases, and it drops strictly whenever w has a multiple zero. The limit points of u(t) form a connected set of equilibria, and each equilibrium φ is fixed by φ(0), since φ′(0) = 0 (our own). With two equilibria among the limit points, u(t, 0) would cross φ(0) infinitely often for an equilibrium φ between them (our own). Each crossing is a multiple zero of u − φ at x = 0, so the finite zero number would drop infinitely often (our own).
 
 **Paper or page:** [Exact blow-up profiles for the parabolic-elliptic Keller-Segel system in dimensions N≥3](https://arxiv.org/abs/2406.07201). It says: “Let z = z\[0,R\] denote the zero number in (0, R). Then (i) z(U(·, t))&lt;∞ for all t ∈ (t₁, t₂), (ii) the function t → z(U(·, t)) is nonincreasing”
 
@@ -4138,11 +4138,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J60, 35D40. arXiv math.AP. Level 4: research.
 
-**Definition.** The Pucci operator M⁻(X) is the smallest value of trace(AX) over symmetric matrices A with eigenvalues between λ and Λ. The class S̄(λ, Λ, f) holds the continuous u with M⁻(D²u) ≤ f in the viscosity sense, tested by smooth functions touching u from below. Every uniformly elliptic F with F(0) = 0 satisfies F ≥ M⁻, so each supersolution of F(D²u) = f lies in S̄(λ, Λ, f).
+**Definition.** The Pucci operator M⁻(X) is the smallest value of trace(AX) over symmetric matrices A with eigenvalues between λ and Λ. The class S̄(λ, Λ, f) holds the continuous u with M⁻(D²u) ≤ f in the viscosity sense, tested by smooth functions touching u from below.
 
 **Problem.** Let u ≥ 0 lie in S̄(λ, Λ, f) in the unit ball. Then the Lᵋ norm of u on the half ball is at most C(inf u on the half ball + ‖f‖ in Lⁿ), with ε &gt; 0 and C depending only on the dimension, λ and Λ.
 
-**How the definition helps.** Every uniformly elliptic F, convex or not, lies above M⁻, so one estimate for the class S̄ covers all their supersolutions at once (our own). The class is invariant under adding constants and under scaling, so the estimate can be iterated across scales (our own). The work goes into the Krylov–Safonov measure estimate, proved with the Aleksandrov–Bakelman–Pucci maximum principle and a Calderón–Zygmund cube decomposition (our own).
+**How the definition helps.** Every uniformly elliptic F with F(0) = 0 satisfies F ≥ M⁻, so each supersolution of F(D²u) = f lies in S̄(λ, Λ, f). So one estimate for the class covers all these equations at once, convex or not (our own). The class is invariant under adding constants and under scaling, so the estimate can be iterated across scales (our own). The work goes into the Krylov–Safonov measure estimate, proved with the Aleksandrov–Bakelman–Pucci maximum principle and a Calderón–Zygmund cube decomposition (our own).
 
 **Paper or page:** [On W<sup>2,p</sup>-estimates for solutions of obstacle problems for fully nonlinear elliptic equations with oblique boundary conditions](https://arxiv.org/abs/2012.07442). It says: “Suppose that u ∈ S̄(λ,Λ,b,f) in the viscosity sense and u ≥ 0 in B₁. Then there exist p₀, C &gt; 0 depending only on n, λ, Λ and b such that ‖u‖<sub>L</sub><sup>p₀</sup>(B<sub>1</sub>/2) ≤ C(inf<sub>B</sub><sub>1</sub>/2 u + ‖f‖<sub>L</sub><sup>p</sup>(B₁)).”
 
@@ -4159,9 +4159,9 @@
 
 **Definition.** A function u in H¹ is a Q-minimum of the Dirichlet integral, for some Q ≥ 1, when ∫\|∇u\|² ≤ Q∫\|∇(u + φ)\|² for each test function φ. Both integrals run over the support of φ, so no local change lowers the energy by more than the factor Q. A Q-minimum need not solve any equation.
 
-**Problem.** Every Q-minimum of the Dirichlet integral lies in a De Giorgi class, so it is locally Hölder continuous. Nonnegative Q-minima also satisfy the Harnack inequality.
+**Problem.** Every Q-minimum of the Dirichlet integral lies in a De Giorgi class: its truncations (u − k)₊ and (k − u)₊ satisfy Caccioppoli inequalities. So it is locally Hölder continuous, and nonnegative Q-minima satisfy the Harnack inequality.
 
-**How the definition helps.** Testing with φ = −η(u − k)₊, where η is a cut-off, and a hole-filling step give the inequalities of a De Giorgi class, with γ depending on Q (our own). A Q-minimum has no Euler–Lagrange equation, so a class defined by energy inequalities is what lets De Giorgi's theorem reach it (our own). The work goes into the theorems for the class: De Giorgi's Hölder estimate and DiBenedetto and Trudinger's Harnack inequality (our own).
+**How the definition helps.** Testing with φ = −η(u − k)₊, where η is a cut-off, and a hole-filling step give the Caccioppoli inequalities, with a constant that depends on Q (our own). They bound the energy of each truncation on a ball by its square integral on a larger ball (our own). A Q-minimum has no Euler–Lagrange equation, so a class defined by energy inequalities is what lets De Giorgi's theorem reach it (our own). The work goes into the theorems for the class: De Giorgi's Hölder estimate and DiBenedetto and Trudinger's Harnack inequality (our own).
 
 **Paper or page:** [Local boundedness of minimizers under unbalanced Orlicz growth conditions](https://arxiv.org/abs/2309.16803). It says: “Then any local quasi-minimizer of the functional ℱ in … is locally bounded in Ω.”
 
@@ -4184,7 +4184,7 @@
 
 **Wikipedia:** [Hilbert's nineteenth problem](https://en.wikipedia.org/wiki/Hilbert%27s_nineteenth_problem). It says: “in the case when the solution is vector-valued rather than scalar-valued, it need not be analytic; the example of De Giorgi consists of an elliptic system with bounded coefficients, while the one of Giusti and Miranda has analytic coefficients.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Second order excludes Maz'ya's irregular solutions of higher-order elliptic equations
 
@@ -4246,7 +4246,7 @@
 
 *True by definition.* MSC 35D40 (Viscosity solutions to PDEs), 35F21, 37J51. arXiv math.AP, math.DS. Level 4: research.
 
-**Definition.** Let H(x, p) on a closed manifold M be continuous, convex and superlinear in p. Mañé's critical value c(H) is the smallest constant c for which H(x, du) = c has a continuous viscosity subsolution on all of M. Mañé first defined it through the actions of closed curves, and Mather's minimal average action gives the same number, but these agreements are theorems.
+**Definition.** Let H(x, p) on a closed manifold M be continuous, convex and superlinear in p. Mañé's critical value c(H) is the smallest constant c for which H(x, du) = c has a continuous viscosity subsolution on all of M. A viscosity subsolution u satisfies H(x, dφ(x)) ≤ c whenever a smooth φ touches u from above at x.
 
 **Problem.** The equation H(x, du) = c has a continuous viscosity solution on all of M exactly when c = c(H). At this level the solutions are Fathi's weak KAM solutions, the fixed points of the Lax–Oleinik semigroup up to adding c(H)t.
 
@@ -4264,7 +4264,7 @@
 
 *True by definition.* MSC 35D40 (Viscosity solutions to PDEs), 35F21, 37J51. arXiv math.AP, math.DS. Level 4: research.
 
-**Definition.** Let H on a closed Riemannian manifold M be convex and superlinear in p, with Lagrangian L. A function u is dominated by L + c when u(γ(b)) − u(γ(a)) ≤ ∫ from a to b of (L(γ, γ̇) + c) for every absolutely continuous curve γ on \[a, b\]. For such H, the dominated continuous functions are exactly the viscosity subsolutions of H(x, du) = c.
+**Definition.** Let H on a closed Riemannian manifold M be convex and superlinear in p, with Lagrangian L. A function u is dominated by L + c when a bound holds for every absolutely continuous curve γ on \[a, b\]. The bound is u(γ(b)) − u(γ(a)) ≤ ∫ from a to b of (L(γ, γ̇) + c).
 
 **Problem.** Every continuous viscosity subsolution of H(x, du) = c is Lipschitz, with a constant that depends only on H and c. So the subsolutions that vanish at a fixed point form a compact set in the uniform topology.
 
@@ -4282,7 +4282,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 35D40 (Viscosity solutions to PDEs), 35B40, 37J51. arXiv math.AP, math.DS. Level 4: research.
 
-**Definition.** Let H on a closed manifold be convex and superlinear in p, with Lagrangian L and critical value c(H). A Mather measure is a probability measure on the tangent bundle that is invariant under the Lagrangian flow and minimizes the average of L, and this minimum equals −c(H).
+**Definition.** Let H on a closed manifold be convex and superlinear in p, with Lagrangian L. Its critical value c(H) is the one constant c for which H(x, du) = c has a viscosity solution. A Mather measure is a probability measure on the tangent bundle that is invariant under the Lagrangian flow and minimizes the average of L.
 
 **Problem.** For λ &gt; 0 let uλ be the unique viscosity solution of λu + H(x, du) = c(H). As λ → 0, uλ converges uniformly to the largest subsolution w of H(x, du) = c(H) with ∫w dμ ≤ 0 for every Mather measure μ.
 
@@ -4359,7 +4359,7 @@
 
 **Definition.** Crandall, Ishii and Lions ask that F be uniformly increasing in u: F(x, r, p, X) − F(x, s, p, X) ≥ γ(r − s) for r ≥ s, with γ &gt; 0. They also ask for a modulus ω with F(y, r, α(x − y), Y) − F(x, r, α(x − y), X) ≤ ω(α\|x − y\|² + \|x − y\|). This must hold whenever X and Y satisfy the block inequality that the theorem on sums produces.
 
-**Problem.** On a bounded open set, let u be an upper semicontinuous subsolution and v a lower semicontinuous supersolution of an equation with this structure. If u ≤ v on the boundary, then u ≤ v everywhere, so the Dirichlet problem has at most one viscosity solution.
+**Problem.** On a bounded open set, let F satisfy the structure condition, and let u be an upper semicontinuous subsolution and v a lower semicontinuous supersolution of F(x, u, Du, D²u) = 0. If u ≤ v on the boundary, then u ≤ v everywhere, so the Dirichlet problem has at most one viscosity solution.
 
 **How the definition helps.** The condition asks for exactly the inequality that the theorem on sums supplies, so comparison takes a few lines (our own). If u − v had a positive maximum, the theorem on sums applied to u(x) − v(y) − α\|x − y\|²/2 gives matrices X and Y that meet the condition's hypothesis (our own). Subtracting the two viscosity inequalities gives γ(u(x̂) − v(ŷ)) ≤ ω(α\|x̂ − ŷ\|² + \|x̂ − ŷ\|), which tends to 0 as α → ∞, a contradiction (our own). The condition holds, for example, for −tr(σ(x)σ(x)ᵀX) with Lipschitz σ; checking it for each equation is the remaining work (our own).
 
@@ -4448,11 +4448,11 @@
 
 *True by definition.* MSC 35F21 (Hamilton-Jacobi equations). arXiv math.AP. Level 4: research.
 
-**Definition.** For continuous starting data on a network of joined edges, the solution at each point and time is a minimum over all paths arriving there. Each path contributes the starting value at its origin plus its cost, which includes time spent at junctions.
+**Definition.** On a network of joined edges, the least-action formula gives the solution at each point and time as a minimum over all paths arriving there. Each path contributes the starting value at its origin plus its cost, which includes time spent at junctions.
 
-**Problem.** For the paper’s network Hamilton–Jacobi evolution, the largest absolute difference between two solutions never exceeds that between their continuous starting values.
+**Problem.** Let two solutions of a Hamilton–Jacobi evolution on a network be given by the least-action formula, with continuous starting values. At every time, their largest absolute difference is at most that of their starting values.
 
-**How the definition helps.** Shifting all starting values by at most ε shifts every candidate cost by at most ε, so the minimum moves by at most ε (our own). The substantial theorem identifies this minimum formula with the equation on edges and its junction conditions.
+**How the definition helps.** Shifting all starting values by at most ε shifts every candidate cost by at most ε, so the minimum moves by at most ε (our own). The substantial theorem identifies the least-action formula with the equation on edges and its junction conditions.
 
 **Paper or page:** [Large Time Behavior of Solutions to Hamilton-Jacobi Equations on Networks](https://arxiv.org/abs/2303.03872v3). It says: “for any φ ∈ C(Γ), t ∈ ℝ⁺ and a ∈ ℝ, S(t)(φ + a) = S(t)φ + a.”
 
@@ -4466,11 +4466,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35H10 (Hypoelliptic equations), 43A80, 22E25. arXiv math.AP, math.FA. Level 4: research.
 
-**Definition.** A Rockland operator ℛ is a left-invariant, homogeneous differential operator on a graded nilpotent Lie group. It must have π(ℛ) injective on smooth vectors for every nontrivial irreducible unitary representation π. Helffer and Nourrigat proved that this holds exactly when ℛ is hypoelliptic.
+**Definition.** A Rockland operator ℛ is a left-invariant differential operator on a graded nilpotent Lie group that is homogeneous under the dilations of the group. It must also satisfy the Rockland condition: π(ℛ) is injective on smooth vectors for every nontrivial irreducible unitary representation π.
 
 **Problem.** Hulanicki's theorem: for a positive Rockland operator ℛ and a Schwartz function χ on ℝ, χ(ℛ) is convolution with a Schwartz function.
 
-**How the definition helps.** The representation test replaces the bracket condition and makes hypoellipticity checkable one representation at a time (our own). Hypoellipticity makes the heat kernel of ℛ smooth, and homogeneity turns its smoothness at one time into decay at all scales (our own). A spectral multiplier is then built from the heat kernel, so its kernel inherits the Schwartz bounds (our own).
+**How the definition helps.** Helffer and Nourrigat proved that the Rockland condition holds exactly when ℛ is hypoelliptic, that is, when ℛu smooth forces u smooth. Hypoellipticity makes the heat kernel of ℛ smooth, and homogeneity turns its smoothness at one time into decay at all scales (our own). A spectral multiplier is then built from the heat kernel, so its kernel inherits the Schwartz bounds (our own).
 
 **Paper or page:** [Quantum-classical correspondence and obstruction to dispersion on the Engel group](https://arxiv.org/abs/2408.16407v2). It says: “The convolution kernel of a spectral multiplier χ(ℛ) of a Rockland operator ℛ on nilpotent Lie group G for a Schwartz function χ∈𝒮(ℝ) is Schwart on G.”
 
@@ -4539,11 +4539,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35J20 (Variational methods for second-order elliptic equations), 35J61. arXiv math.AP. Level 4: research.
 
-**Definition.** Berestycki and Lions minimize the kinetic energy T(w) = ∫\|∇w\|² over {w ∈ H¹(ℝᴺ): ∫G(w) = 1}, N ≥ 3. They do not minimize the full energy ½T − ∫G, which is unbounded below. The dilation w(x/σ) multiplies T by σ raised to the power N − 2 and ∫G by σᴺ, so the two terms scale differently.
+**Definition.** The Berestycki–Lions constrained problem minimizes the kinetic energy T(w) = ∫\|∇w\|² over all w in H¹(ℝᴺ) with ∫G(w) = 1. Here N ≥ 3 and G is the antiderivative of the nonlinearity g with G(0) = 0. The dilation of w by σ &gt; 0 is the function w(x/σ).
 
 **Problem.** Let N ≥ 3, and let g be continuous and subcritical, with g(s)/s → −m &lt; 0 as s → 0 and G(ζ) &gt; 0 for some ζ. Then a radial minimizer w solves −Δw = θg(w) with θ &gt; 0, and u(x) = w(x/√θ) is a least-energy solution of −Δu = g(u).
 
-**How the definition helps.** Replacing w by w(x/σ) multiplies −Δ by 1/σ², so σ = √θ cancels the multiplier exactly (our own). The multiplier is positive by Pohozaev's identity, and the minimizer exists by Schwarz symmetrization and Strauss's radial compactness (our own). The full energy, unbounded below, never has to be minimized (our own).
+**How the definition helps.** Replacing w by w(x/σ) multiplies −Δw by 1/σ², so the dilation with σ = √θ cancels the multiplier θ exactly (our own). The multiplier is positive by Pohozaev's identity, and the minimizer exists by Schwarz symmetrization and Strauss's radial compactness (our own). The full energy ½T − ∫G is unbounded below, and it never has to be minimized (our own).
 
 **Wikipedia:** [Pokhozhaev's identity](https://en.wikipedia.org/wiki/Pokhozhaev%27s_identity). It says: “Then u satisfies the relation (n−2)/2 ∫ℝⁿ \|∇u(x)\|² dx = n ∫ℝⁿ G(u(x)) dx.”
 
@@ -4557,11 +4557,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35J20 (Variational methods for second-order elliptic equations), 35B33, 58E05. arXiv math.AP. Level 4: research.
 
-**Definition.** A bubble is a nonzero finite-energy solution v of −Δv = \|v\|ᵖ⁻²v on ℝᴺ, where N ≥ 3 and p = 2N/(N − 2). In a sequence it appears rescaled ever more sharply about moving points. Each bubble carries energy at least S raised to N/2, divided by N, where S is the Sobolev constant.
+**Definition.** A bubble is a nonzero finite-energy solution v of −Δv = \|v\|ᵖ⁻²v on ℝᴺ, where N ≥ 3 and p = 2N/(N − 2). A rescaled bubble is μ to the power (N − 2)/2 times v(μ(x − z)), for a scale μ &gt; 0 and a centre z. A Palais–Smale sequence for a functional E is a sequence uₙ with E(uₙ) bounded and E′(uₙ) → 0.
 
-**Problem.** Let uₙ be a Palais–Smale sequence for ½∫\|∇u\|² − ½λ∫u² − (1/p)∫\|u\|ᵖ on H₀¹(Ω), with Ω bounded. After a subsequence, uₙ is a solution plus finitely many bubbles plus a remainder tending to zero, and the energies add.
+**Problem.** Let uₙ be a Palais–Smale sequence for E(u) = ½∫\|∇u\|² − ½λ∫u² − (1/p)∫\|u\|ᵖ on H₀¹(Ω), with Ω bounded. After a subsequence, uₙ is a solution plus finitely many rescaled bubbles, with scales tending to infinity, plus a remainder tending to zero, and the energies add.
 
-**How the definition helps.** The weak limit is a solution, and the remainder is a Palais–Smale sequence for the scale-invariant problem on ℝᴺ (our own). Rescaling at a point of concentration extracts a bubble, and each bubble removes a fixed amount of energy, so the process stops (our own). Hence compactness holds at every level that is not a solution energy plus a sum of bubble energies (our own).
+**How the definition helps.** The weak limit is a solution, and the remainder is a Palais–Smale sequence for the scale-invariant problem on ℝᴺ (our own). Rescaling at a point of concentration extracts a bubble (our own). Each bubble carries energy at least S to the power N/2, divided by N, where S is the Sobolev constant, so the process stops (our own). Hence compactness holds at every level that is not a solution energy plus a sum of bubble energies (our own).
 
 **Paper or page:** [Stability of Hardy-Sobolev Inequality](https://arxiv.org/abs/2403.06594). It says: “Then there exists a sequence of ν- tuple of points (z₁ⁿ,⋯,z\_νⁿ) on ℝᴺᵛ and a sequence of ν-tuple (λ₁ⁿ,⋯,λ\_νⁿ) ∈ ℝ₊ᵛ of positive real numbers such that ‖∇(uₙ − ∑ᵢ₌₁ᵛ U\[zᵢⁿ,λᵢⁿ\])‖<sub>L</sub>²(ℝᴺ) → 0 as n → ∞”
 
@@ -4577,9 +4577,9 @@
 
 **Definition.** Take a second-order operator with complex coefficients. It is strongly elliptic if the real part of its principal symbol is at least c\|ξ\|², for a fixed c &gt; 0. Plain ellipticity asks only that the symbol is nonzero for ξ ≠ 0.
 
-**Problem.** For a strongly elliptic second-order operator with leading coefficients continuous up to the boundary, the zero-boundary Dirichlet problem is Fredholm. So on a bounded domain, Lu = 0 has only a finite-dimensional space of solutions with zero boundary values.
+**Problem.** Let L be a strongly elliptic second-order operator on a bounded domain, with leading coefficients continuous up to the boundary. Then the zero-boundary Dirichlet problem for L is Fredholm, so Lu = 0 has only a finite-dimensional space of solutions with zero boundary values.
 
-**How the definition helps.** Gårding's theorem turns strong ellipticity into Gårding's inequality, and Rellich compactness then makes the Dirichlet problem Fredholm (our own). Bitsadze's operator ∂²/∂z̄² has the symbol −(ξ₁ + iξ₂)²/4, which is nonzero but has no multiple with positive real part (our own). On the unit disk, every (1 − \|z\|²)g(z) with g holomorphic solves it with zero boundary values (our own).
+**How the definition helps.** Strong ellipticity gives Gårding's inequality, a lower bound for the bilinear form of the operator (our own). With Rellich compactness, this bound makes the Dirichlet problem Fredholm, so the solution space is finite-dimensional (our own). Bitsadze's operator ∂²/∂z̄² has the principal symbol (ξ₁ + iξ₂)²/4, which is nonzero but has no multiple with positive real part (our own). On the unit disk, every (1 − \|z\|²)g(z) with g holomorphic solves it with zero boundary values (our own).
 
 **Wikipedia:** [Gårding's inequality](https://en.wikipedia.org/wiki/G%C3%A5rding%27s_inequality). It says: “Gårding's inequality is a result that gives a lower bound for the bilinear form induced by a real linear elliptic partial differential operator.”
 
@@ -4597,7 +4597,7 @@
 
 **Problem.** Let F be concave and uniformly elliptic, and let u solve F(D²u) = 0 in the unit ball in the viscosity sense. Then u is C²,ᵅ, hence classical, on the half ball, with α fixed by the dimension and the ellipticity.
 
-**How the definition helps.** Concavity makes each ∂ₑₑu a subsolution, so the weak Harnack inequality applies to the nonnegative supersolution sup ∂ₑₑu − ∂ₑₑu (our own). Combining this over many directions e with the equation gives a decay of oscillation for D²u (our own). Without concavity the estimate fails: Nadirashvili and Vlăduţ built a uniformly elliptic F in dimension 12 with a solution that is not C² (our own).
+**How the definition helps.** Differentiating F(D²u) = 0 twice in a direction e gives aⁱʲ∂ᵢⱼ(∂ₑₑu) ≥ 0 by concavity, with aⁱʲ = ∂F/∂Xᵢⱼ(D²u) (our own). So each ∂ₑₑu is a subsolution of a linear elliptic equation, and the weak Harnack inequality applies to the nonnegative supersolution sup ∂ₑₑu − ∂ₑₑu (our own). Combining this over many directions e with the equation gives a decay of oscillation for D²u (our own). Without concavity the estimate fails: Nadirashvili and Vlăduţ built a uniformly elliptic F in dimension 12 with a solution that is not C² (our own).
 
 **Wikipedia:** [Lawrence C. Evans](https://en.wikipedia.org/wiki/Lawrence_C._Evans). It says: “for their proofs, found independently, that solutions of concave, fully nonlinear, uniformly elliptic equations are C²,ᵅ.”
 
@@ -4613,11 +4613,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35J67 (Boundary values of solutions to elliptic equations and elliptic systems). arXiv math.AP. Level 4: research.
 
-**Definition.** For the fractional p-Laplace equation on a bounded open set, with order between zero and one and p &gt; 1, the Dirichlet data are prescribed on the whole exterior. A boundary point is regular if, for every bounded continuous exterior datum with a limit at infinity, the solution tends to the datum's value there.
+**Definition.** For the fractional p-Laplace equation on a bounded open set, with order between zero and one and p &gt; 1, the Dirichlet data are prescribed on the whole exterior. A boundary point x₀ is regular if the solution tends to g(x₀) at x₀ for every bounded continuous datum g with a limit at infinity.
 
-**Problem.** Let the test datum be distance to the boundary point, capped at one. Regularity is equivalent to its energy solution tending to zero as one approaches the point from inside.
+**Problem.** A boundary point x₀ is regular exactly when the energy solution for the datum min{1, \|x − x₀\|}, the capped distance to x₀, tends to zero at x₀ from inside.
 
-**How the definition helps.** Every such datum lies between its value at the point plus or minus ε and plus or minus a large multiple of the capped distance (our own). Comparison passes these bounds to the solutions, so if the distance solution tends to zero, every solution tends to the right value. The cited regularity theorem identifies the energy and Perron solutions.
+**How the definition helps.** Every such datum g differs from g(x₀) by at most ε plus a large multiple of the capped distance (our own). Comparison passes these bounds to the solutions, so if the solution for the capped distance tends to zero, every solution tends to the right value. The cited regularity theorem identifies the energy and Perron solutions.
 
 **Paper or page:** [Perron solutions and boundary regularity for nonlocal nonlinear Dirichlet problems](https://arxiv.org/abs/2406.05994v3). It says: “where dₓ₀(x) := min {1, \|x − x₀\|}.”
 
@@ -4669,7 +4669,7 @@
 
 **Definition.** Fix α + β = 1 with α/β = (p − 2)/(n + 2), and let Bε be the ball of radius ε about x. The expansion says u(x) = (α/2)(max of u on Bε + min of u on Bε) + β(mean of u on Bε) + o(ε²). It holds in the viscosity sense if it holds for every smooth function that touches u from above or below at x.
 
-**Problem.** Let 1 &lt; p &lt; ∞. A continuous function on a domain is p-harmonic in the viscosity sense exactly when the expansion holds in the viscosity sense at every point.
+**Problem.** Let 1 &lt; p &lt; ∞. A continuous function u on a domain is a viscosity solution of div(\|∇u\|ᵖ⁻²∇u) = 0 exactly when its mean value expansion holds in the viscosity sense at every point.
 
 **How the definition helps.** Testing only on smooth touching functions puts every derivative on φ, so the proof is a Taylor expansion of φ (our own). For ∇φ(x) ≠ 0, the midrange adds ε²/2 times the second derivative of φ along ∇φ (our own). The mean adds ε²Δφ/(2(n + 2)), so the ε² term is a positive multiple of Δφ + (p − 2) times that derivative (our own). That sum is \|∇φ\|²⁻ᵖ times the p-Laplacian of φ (our own).
 
@@ -4703,7 +4703,7 @@
 
 *Rules out counterexamples.* MSC 35J96 (Monge-Ampère equations), 49Q22. arXiv math.AP. Level 4: research.
 
-**Definition.** Require the target Y of the Brenier map ∇u to be a convex set. Then u can be chosen with every slope in the closure of Y. So each slope set ∂u(E), the slopes of planes touching the graph of u from below over E, lies in that closure.
+**Definition.** The Brenier map from μ on X to ν on Y is the gradient ∇u of a convex function u, the Brenier potential, that pushes μ forward to ν. The slope set ∂u(E) is the set of slopes of planes that touch the graph of u from below over E. The potential solves λ ≤ det D²u ≤ Λ in Aleksandrov's sense if λ\|E\| ≤ \|∂u(E)\| ≤ Λ\|E\| for all Borel sets E in X.
 
 **Problem.** Let X and Y be bounded open sets with Y convex, and let both densities lie between positive constants. Then the Brenier potential solves λ ≤ det D²u ≤ Λ in Aleksandrov’s sense, and ∇u is a Hölder homeomorphism from X onto Y minus a null set.
 
@@ -4758,11 +4758,11 @@
 
 *True by definition.* MSC 35K08 (Heat kernel), 35K10, 31C25. arXiv math.AP. Level 4: research.
 
-**Definition.** An energy form ℰ on L²(ℝⁿ) satisfies the Nash inequality if ‖f‖₂ to the power 2+4/n is at most cℰ(f)‖f‖₁ to the power 4/n. The condition sees only the size of the energy, so any form at least a constant times the Dirichlet energy ∫\|∇f\|² inherits it.
+**Definition.** An energy form ℰ, a nonnegative quadratic form on L²(ℝⁿ), satisfies the Nash inequality if ‖f‖₂ to the power 2+4/n is at most cℰ(f)‖f‖₁ to the power 4/n.
 
 **Problem.** Let L = div(A∇) on ℝⁿ, with A measurable, symmetric and uniformly elliptic. Its heat kernel satisfies p(t,x,y) ≤ C times t to the power −n/2, where C depends only on n and the ellipticity constants.
 
-**How the definition helps.** The energy ∫A∇f·∇f is at least λ∫\|∇f\|², where λ is the lower ellipticity constant, so it inherits the Nash inequality of the Laplacian (our own). The work went into the theorem of Carlen, Kusuoka and Stroock that a Nash inequality is equivalent to heat kernel bounds of this kind. Nash's own proof turns the inequality into E′ ≤ −cE to the power 1+2/n for E = ‖u(t)‖₂², using ‖u(t)‖₁ ≤ ‖u₀‖₁ (our own).
+**How the definition helps.** The energy ∫A∇f·∇f is at least λ∫\|∇f\|², where λ is the lower ellipticity constant, so it inherits the Nash inequality of the Dirichlet energy ∫\|∇f\|² (our own). The work went into the theorem of Carlen, Kusuoka and Stroock that a Nash inequality is equivalent to heat kernel bounds of this kind. Nash's own proof turns the inequality into E′ ≤ −cE to the power 1+2/n for E = ‖u(t)‖₂², using ‖u(t)‖₁ ≤ ‖u₀‖₁ (our own).
 
 **Paper or page:** [Off-diagonal upper heat kernel bounds on graphs with unbounded geometry](https://arxiv.org/abs/2502.20239). It says: “The following properties are equivalent: (i) There is a constant c&gt;0 such that the Nash inequality ‖f‖₂<sup>(2+4/n)</sup> ≤ c ℰ(f)‖f‖₁<sup>(4/n)</sup> holds for all f∈𝒟(ℰ).”
 
@@ -4815,7 +4815,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 35K55 (Nonlinear parabolic equations), 35B44, 35K58. arXiv math.AP. Level 4: research.
 
-**Definition.** Near a blow-up time T and point a, set y = (x−a)/√(T−t), s = −log(T−t), and w = (T−t) to the power 1/(p−1) times u. Then w solves ∂w/∂s = Δw − ½y·∇w − w/(p−1) + \|w\|ᵖ⁻¹w, with no explicit time. Blow-up at time T becomes behaviour as s → ∞.
+**Definition.** Take the semilinear heat equation ∂u/∂t = Δu + \|u\|ᵖ⁻¹u with blow-up time T. The similarity variables at a point a are y = (x − a)/√(T − t) and s = −log(T − t). The rescaled solution w = (T − t) to the power 1/(p − 1) times u then solves ∂w/∂s = Δw − ½y·∇w − w/(p − 1) + \|w\|ᵖ⁻¹w.
 
 **Problem.** With the weight ρ = exp(−\|y\|²/4), the energy E(w) = ∫(½\|∇w\|² + w²/(2(p−1)) − \|w\|ᵖ⁺¹/(p+1))ρdy has dE/ds = −∫(∂w/∂s)²ρdy. So E never increases, and bounded solutions w approach the set of stationary solutions as s → ∞.
 
@@ -4837,7 +4837,7 @@
 
 **Problem.** In ℝ³, every solution of □u = f has 𝓔con(t)¹ᐟ² ≤ C(𝓔con(0)¹ᐟ² + ∫₀ᵗ ‖⟨s + r⟩f(s)‖ ds), where ⟨a⟩ = (1 + a²)¹ᐟ². For free waves the conformal energy is conserved.
 
-**How the definition helps.** Because K only rescales the metric, the divergence of its energy current is a multiple of the trace of the stress tensor (our own). The correction term cancels it, so with a source f the divergence is (Ku + 2tu)f, and integration in time gives the estimate (our own). Morawetz found the identity by direct computation; the conformal Killing property explains it in one line (our own).
+**How the definition helps.** Because K only rescales the metric, the divergence of its energy current is a multiple of the trace of the stress tensor (our own). The correction term cancels it, so with a source f the divergence is (Ku + 2tu)f, and integration in time gives the estimate (our own).
 
 **Paper or page:** [Uniform boundedness of conformal energy for the 3D nonlinear wave equation](https://arxiv.org/abs/2501.12103). It says: “𝓔con(t,u)¹ᐟ² ≲ 𝓔con(0,u)¹ᐟ² + ∫₀ᵗ‖⟨s+r⟩f(s,x)‖ds”
 
@@ -4851,7 +4851,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 35L05 (Wave equation), 93B05, 93B07. arXiv math.AP, math.OC. Level 4: research.
 
-**Definition.** Free adjoint waves φ are observable from ω in time T when ‖(φ₀, φ₁)‖ ≤ C‖φ‖ in L²(ω × (0, T)) for one constant C. The data norm on the left is the one in the dual of the state space. Exact controllability means that L² forces supported in ω steer every state to every other state in time T.
+**Definition.** A free adjoint wave φ is a solution of the adjoint wave equation without force, with initial data (φ₀, φ₁). Free adjoint waves are observable from ω in time T when ‖(φ₀, φ₁)‖, in the dual of the state space, is at most C‖φ‖ in L²(ω × (0, T)). Exact controllability means that L² forces supported in ω steer every state to every other state in time T.
 
 **Problem.** A wave equation is exactly controllable from ω in time T exactly when its free adjoint waves are observable from ω in time T. Then the control of least L² norm is one adjoint solution, restricted to ω.
 
@@ -4943,11 +4943,11 @@
 
 *Rules out counterexamples.* MSC 35L05 (Wave equation), 35B40, 35P25. arXiv math.AP. Level 4: research.
 
-**Definition.** An obstacle is star-shaped with respect to the origin when it contains the segment from the origin to each of its points. Then x·ν ≥ 0 on its boundary, where ν is the normal pointing out of the obstacle. This sign makes the boundary term in Morawetz's radial multiplier identity harmless.
+**Definition.** An obstacle is star-shaped with respect to the origin when it contains the segment from the origin to each of its points.
 
 **Problem.** Take a smooth star-shaped obstacle in ℝ³, the Dirichlet condition, and initial data supported in a fixed ball. Then the wave energy in any bounded region is at most C exp(−ct) times the initial energy.
 
-**How the definition helps.** Star-shapedness gives the boundary term in the Morawetz identity a sign, so energy cannot stay near the obstacle (our own). Without it, some obstacles trap rays that bounce between their parts forever (our own). Ralston built waves that keep their energy near such trapped rays for a long time, so no uniform decay rate holds (our own).
+**How the definition helps.** On a star-shaped obstacle x·ν ≥ 0, where ν is the normal pointing out of the obstacle (our own). This gives the boundary term in Morawetz's radial multiplier identity a sign, so energy cannot stay near the obstacle (our own). Without it, some obstacles trap rays that bounce between their parts forever (our own). Ralston built waves that keep their energy near such trapped rays for a long time, so no uniform decay rate holds (our own).
 
 **Wikipedia:** [Cathleen Synge Morawetz](https://en.wikipedia.org/wiki/Cathleen_Synge_Morawetz). It says: “publishing important joint papers with Peter Lax and Ralph Phillips on the decay of solutions to the wave equation around a star shaped obstacle.”
 
@@ -5007,7 +5007,7 @@
 
 **Paper or page:** [A question on the Cauchy problem in the Gevrey classes for weakly hyperbolic equations](https://arxiv.org/abs/2210.02605v1). It says: “Then for any 0≤t≤1 the Cauchy problem for opᵗ(P) is well-posed in γ⁽ˢ⁾ near the origin for 1&lt;s&lt;min{m/r, 2}.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A Lipschitz semigroup measures any approximate solution's error by local defects
 
@@ -5033,7 +5033,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35L65 (Hyperbolic conservation laws), 26B20. arXiv math.AP. Level 4: research.
 
-**Definition.** A bounded vector field F is a divergence-measure field if its distributional divergence is a Radon measure, finite on bounded sets. For an entropy solution, the space-time field (η(u), q(u)) is one, because its divergence is a nonpositive distribution and hence a measure.
+**Definition.** A bounded vector field F is a divergence-measure field if its distributional divergence is a Radon measure, finite on bounded sets.
 
 **Problem.** Every bounded divergence-measure field has a bounded normal trace on the boundary of each bounded Lipschitz domain, and the Gauss–Green formula holds with it. So entropy solutions with only L∞ regularity have well-defined fluxes through boundaries and initial traces.
 
@@ -5051,7 +5051,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 35L65 (Hyperbolic conservation laws), 35L67. arXiv math.AP. Level 4: research.
 
-**Definition.** For an approximate solution made of small waves, the interaction potential Q is the sum of products \|σ\|\|σ′\| over all pairs of approaching waves. Two waves approach if the left one belongs to a faster family, or if both belong to the same family and one is a shock.
+**Definition.** The interaction potential Q of an approximate solution made of small waves is the sum of \|σ\|\|σ′\| over all pairs of approaching waves with strengths σ and σ′. Two waves approach if the left one belongs to a faster family, or if both belong to the same family and one is a shock.
 
 **Problem.** For a strictly hyperbolic system whose fields are genuinely nonlinear or linearly degenerate, data of small total variation give a weak solution for all time. Its total variation stays bounded by a constant times that of the data, and with a convex entropy it can satisfy the entropy inequality.
 
@@ -5069,7 +5069,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 35L65 (Hyperbolic conservation laws), 28A33, 35R06. arXiv math.AP. Level 4: research.
 
-**Definition.** A measure-valued solution assigns to each point (x, t) a probability measure νₓ,ₜ on the states, called a Young measure. The conservation law and the entropy inequalities must hold for the averages ⟨ν, f⟩ and ⟨ν, η⟩. Weak limits of approximate solutions always give such measures, even when they do not converge strongly.
+**Definition.** Take a scalar conservation law ∂ₜu + div f(u) = 0 with entropies η. A measure-valued solution assigns to each point (x, t) a probability measure νₓ,ₜ on the states, called a Young measure. The conservation law and the entropy inequalities must hold for the averages ⟨ν, f⟩ and ⟨ν, η⟩ in place of f(u) and η(u).
 
 **Problem.** For a scalar conservation law, an entropy measure-valued solution with Dirac initial data at u₀(x) stays the Dirac mass at the Kružkov solution. So a scheme with uniform L∞ bounds, consistent initial data and entropy inequalities in the limit converges strongly.
 
@@ -5178,15 +5178,15 @@
 
 *Rules out counterexamples.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 49Q20, 49Q10. arXiv math.AP, math.SP. Level 4: research.
 
-**Definition.** Define h(Ω) as the infimum of P(E)/\|E\| over sets E ⊂ Ω of finite perimeter. The perimeter P(E) is the total variation of the indicator function of E, measured in all of ℝⁿ. Total variation is lower semicontinuous under L¹ convergence, so the perimeter of a limit set is at most the lim inf of the perimeters.
+**Definition.** The Cheeger constant h(Ω) is the infimum of P(E)/\|E\| over sets E ⊂ Ω of finite perimeter and positive volume. The perimeter P(E) is the total variation of the indicator function of E, measured in all of ℝⁿ. A Cheeger set is a set E that attains the infimum.
 
-**Problem.** Every bounded open set Ω ⊂ ℝⁿ has a Cheeger set, a set E ⊂ Ω of finite perimeter with P(E)/\|E\| = h(Ω). For a planar convex body, the Cheeger set is unique and convex and touches the boundary.
+**Problem.** Every bounded open set Ω ⊂ ℝⁿ has a Cheeger set. For a planar convex body, the Cheeger set is unique and convex and touches the boundary.
 
 **How the definition helps.** By the quoted lower semicontinuity, perimeter can only drop in an L¹ limit of a minimizing sequence, so the limit set is a minimizer. BV compactness gives the limit, and the isoperimetric inequality keeps its volume away from zero (our own). Cheeger sets touch the boundary; in a square, the Cheeger set is the square with rounded corners (our own). So sets with closure inside Ω never attain h (our own).
 
 **Paper or page:** [The Cheeger constant as limit of Sobolev-type constants](https://arxiv.org/abs/2307.15618), [Cheeger sets for rotationally symmetric planar convex bodies](https://arxiv.org/abs/2402.00800). It says: “Let (u<sub>n</sub>) ⊂ BV₀(Ω) be such that u<sub>n</sub> → u in L¹(ℝᴺ). Then \|Du\|(ℝᴺ) ≤ liminf<sub>n→∞</sub> \|Du<sub>n</sub>\|(ℝᴺ).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Operator lower bounds show the x²y² potential has discrete spectrum
 
@@ -5194,7 +5194,7 @@
 
 *True by definition.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 81Q10, 35J10. arXiv math.SP, math.AP. Level 4: research.
 
-**Definition.** Call the spectrum of a self-adjoint operator bounded below purely discrete when its min–max values tend to infinity. The min–max theorem shows that this matches the usual definition, a spectrum of isolated eigenvalues of finite multiplicity. In this form, H has discrete spectrum whenever H ≥ A as quadratic forms and A has discrete spectrum.
+**Definition.** Let H be a self-adjoint operator bounded below. Its min–max value λₙ(H) is the infimum over n-dimensional subspaces V of the maximum of ⟨Hu, u⟩ over unit vectors u in V. The spectrum of H is purely discrete when λₙ(H) → ∞, which by the min–max theorem means only isolated eigenvalues of finite multiplicity.
 
 **Problem.** The operator H = −Δ + x²y² on ℝ² has purely discrete spectrum. Yet the classically allowed region {x²y² ≤ E} has infinite area for every E &gt; 0.
 
@@ -5212,15 +5212,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 49Q10, 35J40. arXiv math.AP, math.SP. Level 4: research.
 
-**Definition.** Γ(Ω) is the first Dirichlet eigenvalue of (−Δ)ᵐ, the least value of ∫\|Dᵐu\|²/∫u² over nonzero u in Hᵐ₀(Ω). Minimize Γ over quasi-open sets of volume c, not only open sets. A set is quasi-open if adding a set of arbitrarily small capacity makes it open, as for {u ≠ 0} with u a Sobolev function.
+**Definition.** A set is quasi-open if adding a set of arbitrarily small capacity makes it open, as for {u ≠ 0} with u a Sobolev function. Capacity is a measure of size that is finer than volume. Γ(Ω) is the first Dirichlet eigenvalue of (−Δ)ᵐ on Ω, the least value of ∫\|Dᵐu\|²/∫u² over nonzero u in Hᵐ₀(Ω).
 
-**Problem.** For every m ≥ 1, every dimension d and every volume c, some quasi-open set of volume c minimizes the first Dirichlet eigenvalue of (−Δ)ᵐ. When 2 ≤ d ≤ 4m, the paper also finds an open minimizer.
+**Problem.** For every m ≥ 1, every dimension d and every volume c, some quasi-open set minimizes Γ among the quasi-open sets of volume c. When 2 ≤ d ≤ 4m, the paper also finds an open minimizer.
 
 **How the definition helps.** Quasi-open sets include {u ≠ 0} for every limit u of eigenfunctions, so a minimizing sequence keeps a competitor in the limit, as quoted. Proposition 13 of the paper gives such a limit set with no larger eigenvalue, once the eigenfunctions converge strongly in L². That convergence needs care on ℝᵈ. Showing that the minimizer is open needs regularity of its eigenfunctions, which Theorem 1 of the paper proves for 2 ≤ d ≤ 4m.
 
 **Paper or page:** [Existence of an optimal shape for the first eigenvalue of polyharmonic operators](https://arxiv.org/abs/2402.11713), [Existence of an optimal shape for the first eigenvalue of polyharmonic operators](https://arxiv.org/abs/2402.11713). It says: “Let d∈ℕ\*. The following problem admits a solution. min{Γ(Ω):Ω⊆ℝᵈ, Ω 1-quasi-open, \|Ω\|=c}”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The landscape function bounds every eigenfunction pointwise
 
@@ -5246,7 +5246,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 35P20 (Asymptotic distributions of eigenvalues in context of PDEs), 35P30, 58J50. arXiv math.SP, math.AP. Level 4: research.
 
-**Definition.** The p-Laplacian is nonlinear, so its eigenfunctions do not form linear spaces whose dimensions could be counted. Instead, λₖ is the least L such that the set of u with ∫\|∇u\|ᵖ ≤ L∫\|u\|ᵖ has ℤ/2 index at least k. The ℤ/2 index measures the topological size of a set that is symmetric under u ↦ −u.
+**Definition.** The ℤ/2 index is a whole number that measures the topological size of a set that is symmetric under u ↦ −u. For example, the unit sphere of ℝᵏ has index k (our own). The k-th variational eigenvalue λₖ of the p-Laplacian is the least L such that the set of nonzero u with ∫\|∇u\|ᵖ ≤ L∫\|u\|ᵖ has index at least k.
 
 **Problem.** On a closed Riemannian manifold X of dimension n, let N(λ) count these variational eigenvalues below λ. Then N(λ) is asymptotic to c·vol(X)·λ to the power n/p, where c depends only on n and p.
 
@@ -5254,7 +5254,7 @@
 
 **Paper or page:** [A Weyl law for the p-Laplacian](https://arxiv.org/abs/1910.11855), [A Weyl law for the p-Laplacian](https://arxiv.org/abs/1910.11855). It says: “Assume V,W are disjoint open sets with V,W ⊂ U. Then we have N<sub>U</sub><sup>0</sup>(λ) ≥ N<sup>0<sub>V</sub></sup>(λ) + N<sup>0<sub>W</sub></sup>(λ).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Renormalized solutions give the Boltzmann equation global solutions for large data
 
@@ -5280,7 +5280,7 @@
 
 *Rules out counterexamples.* MSC 35Q30 (Navier-Stokes equations), 35D30. arXiv math.AP. Level 4: research.
 
-**Definition.** A weak flow satisfies the momentum equation after integration against smooth test fields. It is energy-admissible if, with no force, its kinetic energy plus the viscous loss so far never exceeds its initial kinetic energy.
+**Definition.** A weak flow is a velocity field that satisfies the Navier–Stokes momentum equation after integration against smooth test fields. It is energy-admissible if, with no force, its kinetic energy plus the viscous loss so far never exceeds its initial kinetic energy.
 
 **Problem.** An unforced energy-admissible weak flow that starts from rest has zero velocity almost everywhere at almost every later time.
 
@@ -5317,11 +5317,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35Q30 (Navier-Stokes equations), 35B65, 76D05. arXiv math.AP. Level 4: research.
 
-**Definition.** The Navier–Stokes equations keep their form when u(x,t) is replaced by λu(λx, λ²t). The Serrin class takes the Lʳ norm in space, then the Lˢ norm in time, with 2/s + 3/r = 1 and r &gt; 3. These mixed norms are exactly the ones that this scaling leaves unchanged.
+**Definition.** A velocity is in a Serrin class if its Lʳ norm in space has finite Lˢ norm in time, with 2/s + 3/r = 1 and r &gt; 3. The Navier–Stokes equations keep their form when u(x,t) is replaced by λu(λx, λ²t). These mixed norms are exactly the ones that this scaling leaves unchanged.
 
-**Problem.** A Leray–Hopf weak solution of three-dimensional Navier–Stokes flow with smooth data is smooth on any time interval where it lies in a Serrin class. The energy bounds alone give only 2/s + 3/r = 3/2, which falls short of this class.
+**Problem.** Let u be a Leray–Hopf solution of three-dimensional Navier–Stokes flow with smooth data: a finite-energy weak solution that obeys the energy inequality. Then u is smooth on any time interval where it lies in a Serrin class.
 
-**How the definition helps.** A scale-invariant norm with s finite is small on short time intervals at every scale at once (our own). So the nonlinear term is a small perturbation of the heat equation, and the weak solution equals the smooth mild solution (our own). The gap between 1 and 3/2 is why the energy bounds alone are not known to give regularity (our own).
+**How the definition helps.** A scale-invariant norm with s finite is small on short time intervals at every scale at once (our own). So the nonlinear term is a small perturbation of the heat equation, and the weak solution equals the smooth mild solution (our own). The energy bounds alone give only 2/s + 3/r = 3/2, and this gap from 1 is why they are not known to give regularity (our own).
 
 **Paper or page:** [On the Regularity of Navier-Stokes Equations in Critical Space](https://arxiv.org/abs/2507.03881). It says: “If u(x,t) is a Leray-Hopf weak solution of Navier-Stokes equations, and in addition u(x,t) ∈ Lˢ(−T,t₀; Lˡ(ℝ³)) while 3/l+2/s=1, l≥3. Then u(x,t) is smooth in ℝ³ × \[−T,t₀\].”
 
@@ -5375,9 +5375,9 @@
 
 **Definition.** A Leray–Hopf solution of Navier–Stokes flow is a finite-energy weak solution that obeys the energy inequality. This inequality says that energy at time t, plus twice the viscosity times the dissipation so far, is at most the initial energy.
 
-**Problem.** If three-dimensional Navier–Stokes flow has a Serrin-class solution, every Leray–Hopf solution with the same data equals it. Without the energy inequality this fails, since on the three-torus some finite-energy weak solutions start from rest and then move.
+**Problem.** Suppose three-dimensional Navier–Stokes flow has a strong solution, here one with finite Lʳ-in-space, Lˢ-in-time norm, where 2/s + 3/r = 1 and r &gt; 3. Then every Leray–Hopf solution with the same data equals it.
 
-**How the definition helps.** The energy inequality, with the weak equation tested against the strong solution, bounds the energy of the difference of the two solutions (our own). The Serrin bound controls the remaining cubic term, and Gronwall's inequality makes the difference zero (our own). Buckmaster and Vicol built weak solutions on the three-torus with any smooth energy profile, so some start from rest and then move (our own).
+**How the definition helps.** The energy inequality, with the weak equation tested against the strong solution, bounds the energy of the difference of the two solutions (our own). The bound on the strong solution controls the remaining cubic term, and Gronwall's inequality makes the difference zero (our own). Without the energy inequality this fails: Buckmaster and Vicol built weak solutions on the three-torus with any smooth energy profile, so some start from rest and then move (our own).
 
 **Paper or page:** [A remark on weak-strong uniqueness for suitable weak solutions of the Navier-Stokes equations](https://arxiv.org/abs/2111.03769). It says: “If v is a weak Leray solution of the Navier–Stokes equations with the same initial value u₀, then u=v on (0,T).”
 
@@ -5433,7 +5433,7 @@
 
 **Definition.** Label particles on a line by cumulative mass, so that label length measures mass. The free velocity is the initial velocity plus the accumulated force per unit mass. The sticky-particle velocity is its mass-weighted orthogonal projection onto functions constant on each cluster of particles at one position.
 
-**Problem.** In the paper’s pressureless Euler flow, each cluster of positive mass moves at the mass average of its members’ velocities before the collision correction.
+**Problem.** In the paper’s pressureless Euler flow on a line, each cluster of positive mass moves at the mass average of the free velocities of its members.
 
 **How the definition helps.** Orthogonal projection onto functions constant on a set replaces the values there by their mass-weighted average. Orthogonality to the cluster's indicator says that the velocity correction has total zero over the cluster (our own). The work lies in deriving the projection formula from the particle dynamics.
 
@@ -5449,11 +5449,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35Q31 (Euler equations), 76B03, 35B06. arXiv math.AP. Level 4: research.
 
-**Definition.** An axisymmetric flow without swirl has no velocity component around its symmetry axis, so its vorticity points around the axis with a scalar size ω. The relative vorticity ω/r, with r the distance to the axis, is carried by the flow: its derivative along particle paths is zero.
+**Definition.** An axisymmetric flow without swirl has no velocity component around its symmetry axis, so its vorticity points around the axis with a scalar size ω. The relative vorticity is ω/r, with r the distance to the axis.
 
 **Problem.** Three-dimensional incompressible Euler flow that is axisymmetric without swirl, with smooth rapidly decaying initial data, has a smooth solution for all time.
 
-**How the definition helps.** In this symmetry the stretching term is the radial velocity over r times ω, so dividing by r cancels it exactly (our own). Then every Lᵖ norm of ω/r is constant, and Biot–Savart estimates keep ∫ max\|ω\| dt finite, so Beale–Kato–Majda gives global regularity (our own). With swirl, the stretching term no longer cancels (our own).
+**How the definition helps.** In this symmetry the stretching term is the radial velocity over r times ω, so dividing by r cancels it exactly, and ω/r is constant along particle paths (our own). Then every Lᵖ norm of ω/r is constant, and Biot–Savart estimates keep ∫ max\|ω\| dt finite, so Beale–Kato–Majda gives global regularity (our own). With swirl, the stretching term no longer cancels (our own).
 
 **Paper or page:** [On vortex stretching for anti-parallel axisymmetric flows](https://arxiv.org/abs/2110.09079). It says: “Then, the unique global solution ω(t,·) to (Euler-axisym-no-swirl) satisfies that”
 
@@ -5504,9 +5504,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35P25, 35B40. arXiv math.AP. Level 4: research.
 
-**Definition.** A solution is almost periodic modulo symmetries when its orbit stays in one compact set of the critical space after suitable time-dependent symmetries. These symmetries are rescalings and translations, and also Galilean boosts in the mass-critical case.
+**Definition.** A solution of a nonlinear Schrödinger equation is almost periodic modulo symmetries when its orbit stays in one compact set of the critical space after suitable time-dependent symmetries. The critical space is the Sobolev space whose norm the scaling of the equation leaves unchanged. The symmetries are rescalings and translations, and also Galilean boosts in the mass-critical case.
 
-**Problem.** Suppose scattering fails for some solutions below a mass or energy threshold, or with bounded critical norm. Then a solution at the smallest failing level blows up in both time directions and is almost periodic modulo symmetries.
+**Problem.** Suppose some solutions with mass or energy below a threshold, or with bounded critical norm, fail to scatter, that is, to approach free waves as t → ±∞. Then some solution at the smallest failing level is almost periodic modulo symmetries and blows up, with infinite spacetime norm, in both time directions.
 
 **How the definition helps.** The profile decomposition splits bad data into profiles that separate in scale, position or frequency (our own). Minimality forces exactly one profile, which gives the compactness (our own). So the global theorem reduces to ruling out one compact solution, which a Morawetz or virial identity does (our own).
 
@@ -5522,7 +5522,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35R60, 37K06. arXiv math.AP, math.PR. Level 4: research.
 
-**Definition.** The Gibbs measure of the defocusing cubic Schrödinger equation on the circle is a Gaussian random field weighted by exp(−¼∫\|u\|⁴). It is formally exp(−H(u)) du, with H the Hamiltonian, and it lives on functions rougher than H¹ᐟ². Its truncations to finitely many Fourier modes are invariant under the truncated flows, which are Hamiltonian and conserve the truncated H (our own).
+**Definition.** The Gibbs measure of the defocusing cubic Schrödinger equation on the circle is a Gaussian random field weighted by exp(−¼∫\|u\|⁴). It is formally exp(−H(u)) du, with H the Hamiltonian, and it lives on functions rougher than H¹ᐟ².
 
 **Problem.** The defocusing cubic Schrödinger equation on the circle is globally well-posed for almost every initial datum under its Gibbs measure (Bourgain). The flow keeps the Gibbs measure invariant.
 
@@ -5542,7 +5542,7 @@
 
 **Definition.** The Morawetz action centred at y is the integral over x of Im(ū∇u)(x) · (x − y)/\|x − y\|, the momentum pointing away from y. The interaction Morawetz action averages it over all centres y, with weight \|u(t, y)\|². Because of this averaging, the action does not change when the solution is translated.
 
-**Problem.** Let u be an H¹ solution of the defocusing cubic equation on ℝ³, and let M be the supremum over t of ‖u(t)‖ in Ḣ¹ᐟ². Then ‖u‖⁴ in L⁴(ℝ × ℝ³) ≤ C‖u₀‖²₂ M², so u scatters (our own).
+**Problem.** Let u be an H¹ solution of the defocusing cubic Schrödinger equation i∂ₜu + Δu = \|u\|²u on ℝ³, and let M be the supremum of ‖u(t)‖ in Ḣ¹ᐟ². Then ‖u‖⁴ in L⁴(ℝ × ℝ³) ≤ C‖u₀‖²₂ M², so u scatters (our own).
 
 **How the definition helps.** The time derivative of the averaged action is nonnegative and contains a multiple of ∫\|u\|⁴ dx, so integrating in time gives the bound (our own). This uses that, in dimension 3, the Laplacian of the Laplacian of \|x\| is a multiple of the delta function (our own). The classical action gives only a bound weighted by 1/\|x\| around one fixed centre (our own).
 
@@ -5560,7 +5560,7 @@
 
 **Definition.** The I-operator is a Fourier multiplier that is the identity below frequency N. Above N, it damps a frequency ξ by the factor (N/\|ξ\|) to the power 1 − s. So Iu has finite energy E(Iu) even when u is only in Hˢ with s &lt; 1.
 
-**Problem.** The defocusing cubic equation on ℝ³ is globally well-posed in Hˢ for every s &gt; 4/5 (our own).
+**Problem.** The defocusing cubic Schrödinger equation i∂ₜu + Δu = \|u\|²u on ℝ³ is globally well-posed in Hˢ for every s &gt; 4/5 (our own).
 
 **How the definition helps.** Because I is the identity at low frequencies, the time derivative of E(Iu) involves only interactions with a frequency above N (our own). So E(Iu) changes by a negative power of N on each local time step (our own). With N large, this growth is small enough to repeat the local theory up to any time (our own).
 
@@ -5580,7 +5580,7 @@
 
 **Problem.** Take i∂ₜu + ½∂ₓ²u = λ\|u\|²u with λ real, and small data u₀ with u₀, xu₀ and ∂ₓu₀ in L². Then the solution has modified scattering (Hayashi and Naumkin; Ozawa built solutions with a given profile).
 
-**How the definition helps.** Ordinary scattering fails: Barab showed that no nonzero solution of this equation approaches a free wave (our own). The reason is that \|u\|² decays only like 1/t, which is not integrable in time (our own). The logarithmic phase absorbs exactly this effect, so every small solution has an asymptotic profile (our own).
+**How the definition helps.** A solution of size t to the power −1/2 has \|u\|² of size 1/t, which is not integrable in time, so the nonlinearity keeps turning the phase (our own). The logarithmic phase absorbs exactly this effect, so every small solution has an asymptotic profile (our own). Without the extra phase scattering fails: Barab showed that no nonzero solution of this equation approaches a free wave (our own).
 
 **Paper or page:** [Dynamics near the origin of the long range scattering for the one-dimensional Schrodinger equation](https://arxiv.org/abs/2402.06400v2). It says: “In particular, u(t,x) = (1/(it)<sup>(1/2)</sup>) W(x/t) exp(i x²/(2t) − iλ\|W(x/t)\|² log t − iΦ(x/t)) + ρ(t,x),”
 
@@ -5596,7 +5596,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B44, 35P25. arXiv math.AP. Level 4: research.
 
-**Definition.** For the focusing cubic equation on ℝ³, the products M(u)E(u) and ‖u‖₂‖∇u‖₂ are unchanged by the scaling symmetry. Here M is the mass and E the energy. The threshold compares these products with the same products for the ground state Q.
+**Definition.** Take the focusing cubic Schrödinger equation i∂ₜu + Δu = −\|u\|²u on ℝ³, with mass M(u) = ∫\|u\|² and energy E(u) = ½∫\|∇u\|² − ¼∫\|u\|⁴. The scale-invariant products are M(u)E(u) and ‖u‖₂‖∇u‖₂, which the scaling u(x) ↦ λu(λx) leaves unchanged. The ground state Q is the positive solution of ΔQ − Q + Q³ = 0 that decays at infinity.
 
 **Problem.** If M(u₀)E(u₀) &lt; M(Q)E(Q) and ‖u₀‖₂‖∇u₀‖₂ &lt; ‖Q‖₂‖∇Q‖₂, the solution is global and scatters. If the first condition holds and the second is reversed, a radial or finite-variance solution blows up in finite time (our own).
 
@@ -5615,7 +5615,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B44, 35P25. arXiv math.AP. Level 4: research.
 
-**Definition.** W(x) = (1 + \|x\|²/(d(d − 2))) to the power −(d − 2)/2 is a static solution of the focusing energy-critical equation. It is an extremal function of the sharp Sobolev inequality ‖u‖ in L(2d/(d − 2)) ≤ C‖∇u‖₂, by Aubin and Talenti.
+**Definition.** The Sobolev extremal profile on ℝᵈ, d ≥ 3, is W(x) = (1 + \|x\|²/(d(d − 2))) to the power −(d − 2)/2. It is an extremal function of the sharp Sobolev inequality ‖u‖ in L(2d/(d − 2)) ≤ C‖∇u‖₂, by Aubin and Talenti. It is also a static solution of the focusing energy-critical Schrödinger equation i∂ₜu + Δu = −\|u\|ᵃu, with a = 4/(d − 2).
 
 **Problem.** If E(u₀) &lt; E(W) and ‖∇u₀‖₂ &lt; ‖∇W‖₂, the radial solution is global and scatters (Kenig and Merle, d = 3, 4, 5). If E(u₀) &lt; E(W) but ‖∇u₀‖₂ &gt; ‖∇W‖₂, radial or finite-variance solutions blow up in finite time (our own).
 
@@ -5633,7 +5633,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 35Q83 (Vlasov equations), 35F25, 35D30. arXiv math.AP. Level 4: research.
 
-**Definition.** A Lagrangian solution of the Vlasov–Poisson system is a phase-space density f carried by the regular Lagrangian flow of the field (v, E). Here E is the electric field that f itself creates. So f(t) is the initial density composed with the inverse flow, and the term E·∇ᵥf never needs a meaning as a distribution.
+**Definition.** A Lagrangian solution of the Vlasov–Poisson system is a phase-space density f that is carried by the flow of the vector field (v, E). Here E is the electric field that f itself creates, and the flow is a regular Lagrangian flow, defined for almost every starting point. So f(t) is the initial density composed with the inverse flow.
 
 **Problem.** Take the repulsive (plasma) case in dimension 1, 2 or 3. Then every nonnegative initial density in L¹ with finite kinetic plus electric energy has a Lagrangian solution for all time.
 
@@ -5777,11 +5777,11 @@
 
 *Rules out counterexamples.* MSC 35R11 (Fractional partial differential equations). arXiv math.AP. Level 4: research.
 
-**Definition.** Let L be the fractional Laplacian of order s in (0, 1), which compares u(x) with u at every other point. For u antisymmetric across a plane, with opposite values at mirror points, the condition is u ≥ 0 on the whole half-space on one side, not only in Ω. Then from any point of that half-space, each positive value is nearer than its negative mirror image (our own).
+**Definition.** A function u is antisymmetric across a plane if it takes opposite values at mirror points. Half-space positivity means that such a u is nonnegative on the whole half-space on one side of the plane, not only in a domain Ω there. Let L be the fractional Laplacian of order s in (0, 1), which compares u(x) with u at every other point.
 
-**Problem.** Let u be antisymmetric and nonnegative on the chosen half-space, and let Ω be open there. Suppose Lu exists pointwise and Lu + cu ≥ 0 in Ω for a real function c. Then u &gt; 0 throughout Ω or u vanishes almost everywhere.
+**Problem.** Let u have half-space positivity, and let Lu exist pointwise with Lu + cu ≥ 0 in an open subset Ω of that half-space, for a real function c. Then u &gt; 0 throughout Ω, or u vanishes almost everywhere.
 
-**How the definition helps.** At an interior zero, each positive value outweighs its farther negative mirror image, so Lu is negative there unless u vanishes almost everywhere (our own). This contradicts Lu + cu ≥ 0, since cu is zero at that point. Corollary 1.4 shows that nonnegativity only inside Ω permits an interior zero.
+**How the definition helps.** At an interior zero, L weighs each positive value more than its negative mirror image, which is farther away, so Lu is negative there unless u vanishes almost everywhere (our own). This contradicts Lu + cu ≥ 0, since cu is zero at that point. Corollary 1.4 shows that nonnegativity only inside Ω permits an interior zero.
 
 **Paper or page:** [The role of antisymmetric functions in nonlocal equations](https://arxiv.org/abs/2203.11468v2), [The role of antisymmetric functions in nonlocal equations](https://arxiv.org/abs/2203.11468v2). It says: “is equal to zero at a point in Ω, but is not identically zero in Ω.”
 
@@ -5849,7 +5849,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 35R30 (Inverse problems for PDEs), 58J32. arXiv math.AP, math.DG. Level 4: research.
 
-**Definition.** On a surface M with boundary, two metrics count as the same when an isometry between them fixes every boundary point. Each metric g has exactly one conformal multiple ρg with ρ = 1 on the boundary that is flat.
+**Definition.** A metric on a surface M with boundary is flat if its Gaussian curvature is zero. Two metrics count as the same when an isometry between them fixes every boundary point.
 
 **Problem.** Let g₁ and g₂ be flat metrics on a compact connected oriented surface with nonempty boundary, with the same boundary arc length. If their Dirichlet-to-Neumann maps, from boundary values of harmonic functions to normal derivatives, agree, then an isometry from g₁ to g₂ fixes the boundary pointwise.
 
@@ -5942,11 +5942,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35R35 (Free boundary problems for PDEs), 35J86. arXiv math.AP. Level 4: research.
 
-**Definition.** The thin obstacle problem minimizes ∫\|∇u\|² with the constraint u ≥ 0 only on the hyperplane xₙ = 0; take u even in xₙ. At a free boundary point 0, Almgren's frequency N(r) is r ∫ over B(r) of \|∇u\|², divided by ∫ over ∂B(r) of u². N is nondecreasing, it is constant exactly for homogeneous solutions, and its value is then the degree.
+**Definition.** The thin obstacle problem minimizes ∫\|∇u\|² with the constraint u ≥ 0 only on the hyperplane xₙ = 0; take u even in xₙ. Its free boundary is the edge, inside the hyperplane, of the contact set where u = 0. At a free boundary point 0, Almgren's frequency N(r) is r ∫ over B(r) of \|∇u\|², divided by ∫ over ∂B(r) of u².
 
-**Problem.** At every free boundary point of the thin obstacle problem, the limit N(0+) exists and is at least 3/2. Divide u(rx) by its root mean square on the unit sphere; every blow-up of these is homogeneous of degree N(0+).
+**Problem.** At every free boundary point of the thin obstacle problem, the limit N(0+) exists and is at least 3/2. A blow-up is a limit as r → 0 of u(rx) divided by its root mean square on the unit sphere, and every blow-up is homogeneous of degree N(0+).
 
-**How the definition helps.** Dividing by the root mean square instead of a fixed power of r gives blow-ups without knowing the growth rate in advance (our own). The normalized rescalings have frequency N(rs) at radius s, so every blow-up has constant frequency N(0+) and is homogeneous (our own). The bound 3/2 comes from a separate classification of homogeneous solutions by Athanasopoulos, Caffarelli and Salsa (our own).
+**How the definition helps.** N is nondecreasing, it is constant exactly for homogeneous solutions, and its value is then the degree (our own). So N(0+) exists, and dividing by the root mean square instead of a fixed power of r gives blow-ups without knowing the growth rate in advance (our own). The normalized rescalings have frequency N(rs) at radius s, so every blow-up has constant frequency N(0+) and is homogeneous (our own). The bound 3/2 comes from a separate classification of homogeneous solutions by Athanasopoulos, Caffarelli and Salsa (our own).
 
 **Paper or page:** [On the free boundary for thin obstacle problems with Sobolev variable coefficients](https://arxiv.org/abs/2407.16211v1). It says: “Moreover, if limsup<sub>r→0⁺</sub> I<sub>u</sub>(x₀,r) &lt; ∞ then the limsup is actually a limit and lim<sub>r→0⁺</sub> I<sub>u</sub>(x₀,r) = ϑ̲(x₀) = ϑ̄(x₀) ∈ \[3/2, ∞).”
 
@@ -5960,7 +5960,7 @@
 
 *True by definition.* MSC 35R35 (Free boundary problems for PDEs), 49Q10. arXiv math.AP. Level 4: research.
 
-**Definition.** The Alt–Caffarelli energy of a nonnegative function u is J(u) = ∫(\|∇u\|² + Q χ{u &gt; 0}). It is the Dirichlet energy plus Q times the volume where u &gt; 0, so the free boundary is part of the minimization. Moving the boundary outward lowers the Dirichlet energy at rate \|∇u\|² per unit area but costs volume at rate Q.
+**Definition.** The Alt–Caffarelli energy of a nonnegative function u is J(u) = ∫(\|∇u\|² + Q χ{u &gt; 0}). It is the Dirichlet energy plus Q times the volume where u &gt; 0. The free boundary of u is the boundary of the set where u &gt; 0.
 
 **Problem.** For a positive continuous Q, a minimizer of J with fixed boundary values is harmonic where it is positive. On the smooth part of its free boundary, \|∇u\|² = Q.
 
@@ -5980,9 +5980,9 @@
 
 **Definition.** A blow-up at a free boundary point x₀ is a limit of the rescalings u(x₀ + rx)/r² as r → 0. The point is regular when a blow-up is a half-space solution ½((x·e)⁺)² for a unit vector e. It is singular when a blow-up is a polynomial ½x·Ax, with A symmetric, nonnegative and of trace 1.
 
-**Problem.** Every free boundary point of the normalized obstacle problem is regular or singular. Near regular points the free boundary is analytic, and singular points lie locally on finitely many C¹ manifolds of dimension below n.
+**Problem.** Every free boundary point of the normalized obstacle problem Δu = χ{u &gt; 0}, u ≥ 0, is regular or singular. Near regular points the free boundary is analytic, and singular points lie locally on finitely many C¹ manifolds of dimension below n.
 
-**How the definition helps.** Sorting points by the shape of their blow-up states the regularity theorem without cases about the local shape of the contact set (our own). The work moved into Caffarelli's classification of global solutions with convex contact sets (our own). It also moved into the Weiss and Monneau monotonicity formulas, which make blow-ups homogeneous and unique (our own).
+**How the definition helps.** Every blow-up is a convex solution on all of ℝⁿ, and Caffarelli's classification says that it is a half-space solution or such a polynomial (our own). So each point is regular or singular, and the Weiss and Monneau monotonicity formulas show that the type does not depend on the sequence of radii (our own). Sorting points by the shape of their blow-up states the regularity theorem without cases about the local shape of the contact set (our own).
 
 **Paper or page:** [Quantitative homogenization for the obstacle problem and its free boundary](https://arxiv.org/abs/2112.10879v1). It says: “and x₀ is a called a regular free boundary point. In a neighborhood of each regular free boundary point Γ(u) is an analytic surface.”
 
@@ -5997,7 +5997,7 @@
 
 *True by definition. Confidence: medium.* MSC 35R35 (Free boundary problems for PDEs), 35B65. arXiv math.AP. Level 4: research.
 
-**Definition.** For a thin obstacle solution u, let H(r) be ∫ over ∂B(r) of u². Almgren's frequency N(r) is r ∫ over B(r) of \|∇u\|², divided by H(r). Since u Δu = 0, the derivative of log H(r) is exactly (n − 1 + 2N(r))/r.
+**Definition.** The thin obstacle problem minimizes ∫\|∇u\|² subject to u ≥ 0 on the hyperplane xₙ = 0. For a solution u and balls B(r) centred at a free boundary point, let H(r) be ∫ over ∂B(r) of u². Almgren's frequency N(r) is r ∫ over B(r) of \|∇u\|², divided by H(r).
 
 **Problem.** Solutions of the thin obstacle problem have first derivatives that are Hölder continuous with exponent 1/2 up to the hyperplane. The exponent 1/2 cannot be improved.
 
@@ -6015,11 +6015,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 35R35 (Free boundary problems for PDEs), 80A22, 35K85. arXiv math.AP. Level 4: research.
 
-**Definition.** In the one-phase Stefan problem with latent heat 1, Duvaut's transform is u(x, t) = ∫ from 0 to t of θ(x, τ) dτ. Where the material starts solid, u solves the parabolic obstacle problem (Δ − ∂/∂t)u = χ{u &gt; 0}, with u ≥ 0. The liquid region at time t is exactly {u(·, t) &gt; 0}.
+**Definition.** In the one-phase Stefan problem with latent heat 1, Duvaut's transform of the temperature θ ≥ 0 is u(x, t) = ∫ from 0 to t of θ(x, τ) dτ. A blow-up of u at a free boundary point (x₀, t₀) is a limit of u(x₀ + rx, t₀ + r²t)/r² as r → 0. The point is regular if a blow-up is ½((x·e)⁺)² for a unit vector e, and singular if a blow-up is a quadratic polynomial.
 
 **Problem.** Every free boundary point of the one-phase Stefan problem is regular or singular. Regular points form a relatively open part of the free boundary, and near them the free boundary is smooth.
 
-**How the definition helps.** The transform makes the moving liquid region the positivity set of one function, so obstacle problem methods apply (our own). Caffarelli used this transform to prove that Stefan fronts are smooth near regular points (our own). The work moved into parabolic versions of nondegeneracy and of the blow-up classification (our own).
+**How the definition helps.** Where the material starts solid, u solves the parabolic obstacle problem (Δ − ∂/∂t)u = χ{u &gt; 0} with u ≥ 0 (our own). The liquid region at time t is {u(·, t) &gt; 0}, so the moving front is the free boundary of one function and obstacle problem methods apply (our own). Caffarelli used this transform to prove that Stefan fronts are smooth near regular points (our own). The work moved into parabolic versions of nondegeneracy and of the blow-up classification (our own).
 
 **Paper or page:** [The singular set in the Stefan problem](https://arxiv.org/abs/2103.13379v1). It says: “Then, every free boundary point is either regular or singular. Moreover, the set of regular points is relatively open inside the free boundary, and it is a C∞ (n−1)-dimensional manifold inside B₁ × (−1,1).”
 
@@ -6034,7 +6034,7 @@
 
 *True by definition.* MSC 35R35 (Free boundary problems for PDEs), 35B44. arXiv math.AP. Level 4: research.
 
-**Definition.** Let 0 be a singular free boundary point, and let p be any polynomial ½x·Ax with A symmetric, nonnegative and of trace 1. Monneau's quantity M(r) is r⁻ⁿ⁻³ ∫ over ∂B(r) of (u − p)², the squared distance on the unit sphere between u(rx)/r² and p. At a singular point, M is nondecreasing in r for every such p.
+**Definition.** Let 0 be a singular free boundary point of the obstacle problem, where the rescalings u(rx)/r² have a polynomial limit along some radii r → 0. Let p be any polynomial ½x·Ax with A symmetric, nonnegative and of trace 1. Monneau's quantity M(r) is r⁻ⁿ⁻³ ∫ over ∂B(r) of (u − p)², the squared distance on the unit sphere between u(rx)/r² and p.
 
 **Problem.** At a singular free boundary point the blow-up is unique. The rescalings u(rx)/r² converge to one polynomial as r → 0, not only along subsequences.
 
@@ -6052,11 +6052,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35R35 (Free boundary problems for PDEs), 35B65. arXiv math.AP. Level 4: research.
 
-**Definition.** Take nonnegative continuous subharmonic functions u and v with disjoint positivity sets and u(0) = v(0) = 0. Their Alt–Caffarelli–Friedman functional J(r) is r⁻⁴ times the product of the integrals over B(r) of \|∇u\|²/\|x\|ⁿ⁻² and \|∇v\|²/\|x\|ⁿ⁻². The factor r⁻⁴ makes J constant for the pair a(x·ν)⁺ and b(x·ν)⁻, equal to n²ωₙ²a²b²/16 with ωₙ the unit ball's volume.
+**Definition.** Take nonnegative continuous subharmonic functions u and v with disjoint positivity sets and u(0) = v(0) = 0. Their Alt–Caffarelli–Friedman functional J(r) is r⁻⁴ times the product of the integrals over B(r) of \|∇u\|²/\|x\|ⁿ⁻² and \|∇v\|²/\|x\|ⁿ⁻².
 
 **Problem.** J is nondecreasing in r. So where two phases meet, the squared product of their slopes is at most a constant times J(1), which gives Lipschitz bounds for two-phase problems.
 
-**How the definition helps.** Because J is constant on pairs of linear functions, it measures the squared product of the two slopes at every scale (our own). Monotonicity then bounds that product at small scales by J(1), which the energy of u and v controls (our own). The hard step is the monotonicity itself, which rests on an eigenvalue inequality for complementary domains on the sphere (our own).
+**How the definition helps.** The factor r⁻⁴ makes J constant for the pair a(x·ν)⁺ and b(x·ν)⁻, equal to n²ωₙ²a²b²/16 with ωₙ the unit ball's volume (our own). So J measures the squared product of the two slopes at every scale (our own). Monotonicity then bounds that product at small scales by J(1), which the energy of u and v controls (our own). The hard step is the monotonicity itself, which rests on an eigenvalue inequality for complementary domains on the sphere (our own).
 
 **Paper or page:** [Rectifiability and uniqueness of blow-ups for points with positive Alt-Caffarelli-Friedman limit](https://arxiv.org/abs/2210.03552v1). It says: “Moreover, aˣbˣ = c∗Jₓ(0⁺), where c∗ &gt; 0 is an explicit dimensional constant.”
 
@@ -6070,11 +6070,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35R35 (Free boundary problems for PDEs), 35R11. arXiv math.AP. Level 4: research.
 
-**Definition.** Extend u to the upper half-space as the solution U of div(y¹⁻²ˢ∇U) = 0 with U = u on the boundary. For 0 &lt; s &lt; 1, the fractional Laplacian of u is then a constant times the limit of −y¹⁻²ˢ∂U/∂y as y → 0. So the fractional obstacle problem for u becomes a thin obstacle problem for U, with the constraint only on y = 0.
+**Definition.** Let 0 &lt; s &lt; 1 and let u be a function on ℝⁿ. Its Caffarelli–Silvestre extension is the solution U of div(y¹⁻²ˢ∇U) = 0 on the upper half-space y &gt; 0 with U = u at y = 0. The fractional Laplacian of u is then a positive constant times the limit of −y¹⁻²ˢ∂U/∂y as y → 0.
 
 **Problem.** Take the obstacle problem for the fractional Laplacian of order s, with an obstacle whose second derivatives are Lipschitz. The first derivatives of its solution are Hölder continuous with exponent s, and this exponent cannot be improved.
 
-**How the definition helps.** The extension makes the nonlocal problem local, so Almgren's frequency formula applies to U with the weight y¹⁻²ˢ (our own). The smallest frequency at free boundary points is 1 + s, which gives Hölder exponent s for the first derivatives (our own). The extension theorem, which writes the fractional Laplacian as a weighted Dirichlet-to-Neumann map, carries the work of the reduction (our own).
+**How the definition helps.** The extension turns the fractional obstacle problem for u into a thin obstacle problem for U, with the constraint only on y = 0 (our own). This problem is local, so Almgren's frequency formula applies to U with the weight y¹⁻²ˢ (our own). The smallest frequency at free boundary points is 1 + s, which gives Hölder exponent s for the first derivatives (our own). The extension theorem, which writes the fractional Laplacian as a weighted Dirichlet-to-Neumann map, carries the work of the reduction (our own).
 
 **Paper or page:** [Regularity theory for nonlocal obstacle problems with critical and subcritical scaling](https://arxiv.org/abs/2306.16008v1). It says: “Then u ∈ C¹⁺ˢ(ℝⁿ) and ‖∇u‖<sub>Cˢ(ℝⁿ)</sub> ≤ CC∘, with C depending only on n, s, λ, and Λ.”
 
@@ -6088,7 +6088,7 @@
 
 *True by definition. Confidence: medium.* MSC 35R35 (Free boundary problems for PDEs), 35B44. arXiv math.AP. Level 4: research.
 
-**Definition.** Let u solve the normalized obstacle problem, with 0 a free boundary point. Weiss's energy W(r) is r⁻ⁿ⁻² ∫ over B(r) of (\|∇u\|² + 2u), minus 2r⁻ⁿ⁻³ ∫ over ∂B(r) of u². Then W(r) for u is W(1) for u(rx)/r², and W′(r) is a nonnegative multiple of ∫ over ∂B(r) of (x·∇u − 2u)².
+**Definition.** Let u solve the normalized obstacle problem Δu = χ{u &gt; 0}, u ≥ 0, with 0 a free boundary point. A blow-up is a limit of the rescalings u(rx)/r² along radii r → 0. Weiss's energy W(r) is r⁻ⁿ⁻² ∫ over B(r) of (\|∇u\|² + 2u), minus 2r⁻ⁿ⁻³ ∫ over ∂B(r) of u².
 
 **Problem.** Every blow-up of the normalized obstacle problem at a free boundary point is homogeneous of degree two.
 
@@ -6106,7 +6106,7 @@
 
 *True by definition.* MSC 35R35 (Free boundary problems for PDEs), 35B44. arXiv math.AP. Level 4: research.
 
-**Definition.** Let u minimize the Alt–Caffarelli energy with constant Q, with 0 on the free boundary. Weiss's energy W(r) is r⁻ⁿ ∫ over B(r) of (\|∇u\|² + Q χ{u &gt; 0}), minus r⁻ⁿ⁻¹ ∫ over ∂B(r) of u². Then W(r) for u is W(1) for u(rx)/r, and W′(r) is a nonnegative multiple of ∫ over ∂B(r) of (x·∇u − u)².
+**Definition.** Let u ≥ 0 minimize the Alt–Caffarelli energy ∫(\|∇u\|² + Q χ{u &gt; 0}) with constant Q, with 0 on the free boundary ∂{u &gt; 0}. A blow-up is a limit of the rescalings u(rx)/r along radii r → 0. Weiss's energy W(r) is r⁻ⁿ ∫ over B(r) of (\|∇u\|² + Q χ{u &gt; 0}), minus r⁻ⁿ⁻¹ ∫ over ∂B(r) of u².
 
 **Problem.** Every blow-up of a minimizer of the Alt–Caffarelli energy at a free boundary point is homogeneous of degree one. So it is a minimizing cone.
 
@@ -6124,7 +6124,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 35B60, 81Q20. arXiv math.AP. Level 4: research.
 
-**Definition.** For a weight φ and h = 1/τ, the conjugated operator is Pφ = exp(φ/h) h²P exp(−φ/h), with semiclassical symbol pφ. The condition asks that {Re pφ, Im pφ} ≥ Cm², where m ≥ 1 is the order function, a weight that bounds pφ.
+**Definition.** Let P be a differential operator, φ a weight function and h = 1/τ. The conjugated operator is Pφ = exp(φ/h) h²P exp(−φ/h), with semiclassical symbol pφ. The bracket condition asks that the Poisson bracket {Re pφ, Im pφ} is at least Cm², where m ≥ 1 is the order function, a weight that bounds pφ.
 
 **Problem.** Under this bracket condition there are C and τ₀ with τ³‖exp(τφ)u‖² ≤ C‖exp(τφ)Pu‖² for every τ ≥ τ₀ and every Schwartz function u.
 

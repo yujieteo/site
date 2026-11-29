@@ -4,7 +4,7 @@
 
 *Rules out counterexamples.* MSC 94A45 (Prefix, length-variable, comma-free codes), 68P30. arXiv cs.IT, math.IT. Level 1: early undergraduate.
 
-**Definition.** A prefix code assigns distinct nonempty bit strings to symbols so that no codeword begins another codeword. So once the bits read so far form a codeword, no longer codeword can continue them.
+**Definition.** A prefix code assigns distinct nonempty bit strings to symbols so that no codeword begins another codeword.
 
 **Problem.** With a prefix code, a decoder can emit each symbol as soon as its last bit arrives.
 
@@ -12,7 +12,7 @@
 
 **Wikipedia:** [Prefix code](https://en.wikipedia.org/wiki/Prefix_code). It says: “Prefix codes are also known as prefix-free codes, prefix condition codes and instantaneous codes.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### An extra parity bit separates single and double errors
 
@@ -20,11 +20,11 @@
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)). arXiv cs.IT. Level 1: early undergraduate.
 
-**Definition.** The extended binary Hamming code appends one parity bit to each Hamming codeword so that the number of ones is even. Hamming codewords differ in at least three places, and even-weight words differ in an even number, so the extended codewords differ in at least four (our own argument).
+**Definition.** The extended binary Hamming code appends one parity bit to each Hamming codeword so that the number of ones is even.
 
-**Problem.** The extended code can correct every single flip and report every double flip as an error.
+**Problem.** The extended binary Hamming code can correct every single flip and report every double flip as an error.
 
-**How the definition helps.** With every distance at least four, a single flip leaves exactly one codeword within one flip, so the decoder corrects it. A double flip leaves no codeword within one flip, so the decoder reports an error.
+**How the definition helps.** Hamming codewords differ in at least three places and even-weight words in an even number, so extended codewords differ in at least four (our own argument). Then a single flip leaves exactly one codeword within one flip, so the decoder corrects it. A double flip leaves no codeword within one flip, so the decoder reports an error.
 
 **Wikipedia:** [Hamming code](https://en.wikipedia.org/wiki/Hamming_code). It says: “Thus the decoder can detect and correct a single error and at the same time detect (but not correct) a double error.”
 
@@ -38,7 +38,7 @@
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)). arXiv cs.IT. Level 1: early undergraduate.
 
-**Definition.** An even parity code appends one bit so that the total number of ones is even, and the check accepts a received word exactly when its bits sum to zero modulo two.
+**Definition.** An even parity code appends one bit to each word so that the total number of ones is even. The check accepts a received word exactly when its bits sum to zero modulo two.
 
 **Problem.** An even parity code detects a pattern of bit flips exactly when the number of flips is odd.
 
@@ -46,7 +46,7 @@
 
 **Wikipedia:** [Parity bit](https://en.wikipedia.org/wiki/Parity_bit). It says: “the parity bit is selected so the total number of set bits (including the parity bit) is even”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The lightest nonzero word gives a linear code’s distance
 
@@ -54,7 +54,7 @@
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)). arXiv cs.IT. Level 1: early undergraduate.
 
-**Definition.** In a linear code, a vector space of words over a finite field, the distance between two words is the weight of their difference, its number of nonzero entries. The difference of two codewords is again a codeword.
+**Definition.** A linear code is a vector space of words over a finite field, so the difference of two codewords is a codeword. The weight of a word is its number of nonzero entries. The distance between two words is the weight of their difference.
 
 **Problem.** In a linear code containing two or more words, the smallest distance between distinct words equals the smallest weight of a nonzero codeword.
 
@@ -64,7 +64,7 @@
 
 **Paper or page:** [Minimum Distance of Linear Code is Smallest Weight of Non-Zero Codeword](https://proofwiki.org/wiki/Minimum_Distance_of_Linear_Code_is_Smallest_Weight_of_Non-Zero_Codeword). It says: “where w u denotes the weight of u.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Single edits make Hamming distance a metric
 
@@ -100,7 +100,7 @@
 
 **Wikipedia:** [Repetition code](https://en.wikipedia.org/wiki/Repetition_code). It says: “If the length of a binary repetition code is odd, then it's a perfect code.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Averaged conditional entropy makes the chain rule an identity
 
@@ -108,7 +108,7 @@
 
 *True by definition.* MSC 94A17 (Measures of information, entropy). arXiv math.IT, cs.IT. Level 2: later undergraduate.
 
-**Definition.** For discrete X and Y, H(Y\|X) is the mean of H(Y\|X = x), with each positive-probability x weighted by its probability.
+**Definition.** For discrete X and Y, the conditional entropy H(Y\|X) is the mean of H(Y\|X = x), with each positive-probability x weighted by its probability. Here H(Y\|X = x) is the entropy of the conditional law of Y given X = x.
 
 **Problem.** The joint entropy splits as H(X,Y) = H(X) + H(Y\|X). For many variables, the joint entropy is the sum of each entropy conditioned on the ones before.
 
@@ -116,7 +116,7 @@
 
 **Wikipedia:** [Conditional entropy](https://en.wikipedia.org/wiki/Conditional_entropy). It says: “The chain rule follows from the above definition of conditional entropy”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Block surprisal turns typicality into a sample average
 
@@ -124,11 +124,11 @@
 
 *True by definition.* MSC 94A17 (Measures of information, entropy). arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** The surprisal of a block is −log₂ of its probability, and for independent symbols it is the sum of the symbols’ surprisals. Dividing by the block length gives the surprisal per symbol, a sample mean whose expectation is the entropy.
+**Definition.** The surprisal of a block of symbols is −log₂ of its probability. The surprisal per symbol is the surprisal of the block divided by the block length.
 
 **Problem.** For independent draws from the same finite source, the surprisal per symbol converges in probability to the entropy. For every positive tolerance, the chance of a larger deviation tends to zero.
 
-**How the definition helps.** The surprisal per symbol is an average of independent identically distributed bounded surprisals with mean equal to the entropy, so the weak law of large numbers gives the limit (our own argument).
+**How the definition helps.** For independent draws, the block probability is a product, so the block surprisal is the sum of the symbols’ surprisals. So the surprisal per symbol is an average of independent identically distributed bounded surprisals, with mean equal to the entropy (our own argument). The weak law of large numbers gives the limit.
 
 **Wikipedia:** [Asymptotic equipartition property](https://en.wikipedia.org/wiki/Asymptotic_equipartition_property). It says: “The weak law of large numbers gives the asymptotic equipartition property with convergence in probability,”
 
@@ -144,7 +144,7 @@
 
 *True by definition.* MSC 94A17 (Measures of information, entropy). arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** Conditional relative entropy compares two joint laws of X and Y by averaging, over X drawn from the first law, the relative entropy between their two conditional laws of Y. Relative entropy itself is the mean of log₂(p/q) under p, for positive laws on a finite set.
+**Definition.** The relative entropy of positive laws p and q on a finite set is the mean of log₂(p/q) under p. The conditional relative entropy of two joint laws of X and Y is an average over X, drawn from the first law. It averages the relative entropy between the two conditional laws of Y given X.
 
 **Problem.** The relative entropy of two joint laws equals that of their X marginals plus their conditional relative entropy for Y given X.
 
@@ -152,7 +152,7 @@
 
 **nLab:** [relative entropy](https://ncatlab.org/nlab/show/relative+entropy). It says: “S(p/q) := ∑ₖ₌₁ⁿ pₖ(log pₖ − log qₖ).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Conditional entropy turns mixing into an entropy increase
 
@@ -160,15 +160,15 @@
 
 *True by definition.* MSC 94A17 (Measures of information, entropy). arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** A mixture first picks a random label, then draws an outcome from the finite law with that label. Its entropy is the entropy of the outcome with the label hidden, and the weighted average of the component entropies is the conditional entropy given the label.
+**Definition.** A mixture of finite laws first picks a random label, then draws an outcome from the law with that label. The conditional entropy of the outcome given the label is the average of the component entropies, weighted by the label probabilities.
 
 **Problem.** The entropy of a mixture of finite probability laws is at least the weighted average of their entropies.
 
-**How the definition helps.** Conditioning cannot increase entropy on average, so the entropy with the label hidden is at least the entropy given the label (our own argument).
+**How the definition helps.** Conditioning cannot increase entropy on average, so the entropy of the outcome is at least its conditional entropy given the label (our own argument). The entropy of the outcome with the label hidden is the entropy of the mixture.
 
 **Wikipedia:** [Entropy (information theory)](https://en.wikipedia.org/wiki/Entropy_%28information_theory%29). It says: “is concave in the probability mass function p”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Conditional information makes the mutual information chain rule telescope
 
@@ -178,13 +178,13 @@
 
 **Definition.** For finite variables, mutual information is the drop in uncertainty about X from learning Y: I(X;Y) = H(X) − H(X\|Y). Conditional mutual information is the further drop from also learning Z: I(X;Z\|Y) = H(X\|Y) − H(X\|Y,Z).
 
-**Problem.** Information about X from the pair (Y, Z) equals information from Y plus information from Z given Y.
+**Problem.** The mutual information of X with the pair (Y, Z) is I(X;Y) plus the conditional mutual information I(X;Z\|Y).
 
 **How the definition helps.** Adding the two drops cancels H(X\|Y) and leaves H(X) − H(X\|Y,Z), which is the information from the pair (our own argument).
 
 **Wikipedia:** [Conditional mutual information](https://en.wikipedia.org/wiki/Conditional_mutual_information). It says: “The chain rule (as derived above) provides two ways to decompose I(X;Y,Z):”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cross entropy measures the cost of using the wrong probabilities
 
@@ -192,7 +192,7 @@
 
 *True by definition.* MSC 94A17 (Measures of information, entropy). arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** Cross entropy is the mean cost −log₂ q(x) when outcomes are drawn from p but coded as if they came from q, for finite laws p and q. A possible outcome with q(x) = 0 has infinite cost.
+**Definition.** For finite laws p and q, cross entropy is the mean of the cost −log₂ q(x) when x is drawn from p. This is the cost of coding outcomes of p as if they came from q. A possible outcome with q(x) = 0 has infinite cost.
 
 **Problem.** The cross entropy of finite laws p and q equals the entropy of p plus the relative entropy from p to q. It equals the entropy of p only when q = p.
 
@@ -200,7 +200,7 @@
 
 **Wikipedia:** [Cross-entropy](https://en.wikipedia.org/wiki/Cross-entropy). It says: “H(p, q) = H(p) + Dₖₗ(p ∥ q),”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining information as minus log probability makes independent information add
 
@@ -208,9 +208,9 @@
 
 *True by definition. Confidence: medium.* MSC 94A17 (Measures of information, entropy). arXiv math.IT, cs.IT. Level 2: later undergraduate.
 
-**Definition.** The surprisal of an event of probability p, with 0 &lt; p ≤ 1, is I(p) = −log p, so multiplying probabilities adds surprisals. Discrete entropy is the expected surprisal of the observed outcome.
+**Definition.** The surprisal of an event of probability p, with 0 &lt; p ≤ 1, is I(p) = −log p. Discrete entropy is the expected surprisal of the observed outcome.
 
-**Problem.** The information from two independent events is the sum of their information, and the entropy of independent random variables is additive. Conversely, every twice continuously differentiable decreasing I with I(1) = 0 and this additivity is a constant multiple of −log p.
+**Problem.** The surprisal of two independent events occurring together is the sum of their surprisals, and the entropy of independent random variables is additive. Conversely, every twice continuously differentiable decreasing function I with I(1) = 0 and this additivity is a constant multiple of −log p.
 
 **How the definition helps.** Independent events multiply their probabilities, so their surprisals add, and averaging makes entropy additive (our own). Conversely, differentiating I(uv) = I(u) + I(v) in v at v = 1 gives uI′(u) = I′(1), and I(1) = 0 then gives I(u) = I′(1) ln u (our own).
 
@@ -226,15 +226,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 94A17 (Measures of information, entropy), 94B70. arXiv math.IT. Level 2: later undergraduate.
 
-**Definition.** Let X̃ guess a message X from the same set of M ≥ 2 possibilities, and add the error flag E, which is one exactly when the guess is wrong. The flag splits the remaining uncertainty into whether an error happened and, if so, which of the M − 1 wrong values occurred.
+**Definition.** The error flag of a guess X̃ of a message X is the random bit E that equals one exactly when the guess is wrong. Here X and X̃ take values in the same set of M ≥ 2 possibilities.
 
-**Problem.** The uncertainty remaining about X given X̃ is at most h(p) + p log₂(M − 1) bits. Here p is the error probability, and h(p) is the entropy of a bit that equals one with probability p.
+**Problem.** The conditional entropy of X given X̃ is at most h(p) + p log₂(M − 1) bits. Here p is the probability of a wrong guess, and h(p) is the entropy of the error flag.
 
-**How the definition helps.** E is a function of X and X̃, so the chain rule gives H(X\|X̃) = H(E\|X̃) + H(X\|E,X̃), and the first term is at most h(p) (our own). A correct guess fixes X, while an error leaves at most M − 1 values, so the second term is at most p log₂(M − 1) (our own).
+**How the definition helps.** The error flag splits the uncertainty about X into two parts: whether an error happened and, if so, which wrong value occurred. Since X and X̃ determine E, the chain rule gives H(X\|X̃) = H(E\|X̃) + H(X\|E,X̃) (our own). The first term is at most H(E) = h(p) (our own). A correct guess fixes X and a wrong guess leaves M − 1 values, so the second term is at most p log₂(M − 1) (our own).
 
 **Wikipedia:** [Fano's inequality](https://en.wikipedia.org/wiki/Fano%27s_inequality). It says: “Consider H(E,X\|X̃). We can use the chain rule for entropies to expand this in two different ways”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Independent collision entropies add
 
@@ -250,7 +250,7 @@
 
 **nLab:** [collision entropy](https://ncatlab.org/nlab/show/collision+entropy). It says: “hence is the negative logarithm of the "collision probability", i.e., of the probability that two independent random variables, both described by p, will take the same value.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Mutual information as divergence vanishes exactly at independence
 
@@ -258,7 +258,7 @@
 
 *True by definition.* MSC 94A17 (Measures of information, entropy), 94A15. arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** Mutual information I(X; Y) is the relative entropy of the joint law from the product of the two separate laws, so it measures how far the pair is from independence. Relative entropy averages the log density ratio under the first law, or is infinite if that law has no density relative to the second.
+**Definition.** Mutual information I(X; Y) is the relative entropy of the joint law of X and Y from the product of their two separate laws. So it measures how far the pair is from independence. Relative entropy averages the log density ratio under the first law, or is infinite if that law has no density relative to the second.
 
 **Problem.** Mutual information is nonnegative and is zero exactly when X and Y are independent. It also stays the same if we swap X and Y.
 
@@ -266,7 +266,7 @@
 
 **Wikipedia:** [Mutual information](https://en.wikipedia.org/wiki/Mutual_information). It says: “Notice, as per property of the Kullback–Leibler divergence, that I(X;Y) is equal to zero precisely when the joint distribution coincides with the product of the marginals, i.e. when X and Y are independent”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Mutual information as relative entropy shows conditioning reduces entropy
 
@@ -292,9 +292,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 94A17 (Measures of information, entropy), 62B10. arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** Mutual information is the relative entropy of the joint law from the product of its marginals: the mean log density ratio under the joint law, or infinity if absolute continuity fails. It compares two laws with each other, so it needs no reference measure such as length (our own).
+**Definition.** Mutual information is the relative entropy of the joint law from the product of its marginals. This is the mean log density ratio under the joint law, or infinity if the joint law has no such density. It compares two laws with each other, so it needs no reference measure such as length (our own).
 
-**Problem.** For real random variables, discrete mutual information converges to mutual information along refining finite partitions that generate each Borel σ-algebra, and separate homeomorphisms preserve it. Differential entropy, when finite, shifts under rescaling and can be negative.
+**Problem.** For real random variables, mutual information is the limit of the mutual information of quantized versions, along refining finite partitions that generate the Borel sets. Separate homeomorphisms of the two variables preserve mutual information, but rescaling shifts a finite differential entropy, which can also be negative.
 
 **How the definition helps.** The relative entropy approximation theorem gives the partition limit, and homeomorphisms carry partitions to partitions, so mutual information is preserved (our own). Differential entropy uses length as its reference, so rescaling by a &gt; 0 adds log a, and a uniform law on an interval shorter than one has negative entropy (our own).
 
@@ -310,11 +310,11 @@
 
 *True by definition.* MSC 94A17 (Measures of information, entropy). arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** For finite laws p and strictly positive q, write relative entropy as the sum over outcomes of q f(p/q), with f(t) = t ln t − t + 1 and f(0) = 1. This f is t ln t minus its tangent line at one, so it is nonnegative and zero only at t = 1.
+**Definition.** For finite laws p and q with q strictly positive, define the relative entropy as the sum over outcomes of q·f(p/q). Here f(t) = t ln t − t + 1 and f(0) = 1. This f is t ln t minus its tangent line at t = 1.
 
 **Problem.** Relative entropy is nonnegative and is zero exactly when the two laws agree.
 
-**How the definition helps.** Each summand is nonnegative and is zero exactly where p = q, so the sum is too (our own argument). The extra terms −p + q sum to zero because both laws sum to one, so this equals the usual log-ratio sum.
+**How the definition helps.** Because t ln t is strictly convex, it lies above its tangent line, so f ≥ 0 with equality only at t = 1 (our own argument). So each summand is nonnegative, and the sum is zero exactly when p = q at every outcome (our own argument). The extra terms −p + q sum to zero because both laws sum to one, so this equals the usual log-ratio sum.
 
 **nLab:** [relative entropy](https://ncatlab.org/nlab/show/relative+entropy). It says: “S(p/q) := ∑ₖ₌₁ⁿ pₖ(log pₖ − log qₖ).”
 
@@ -338,7 +338,7 @@
 
 **Wikipedia:** [Entropy (information theory)](https://en.wikipedia.org/wiki/Entropy_%28information_theory%29). It says: “the value of the corresponding summand ... is taken to be 0, which is consistent with the limit”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The uniform law turns an entropy bound into nonnegative divergence
 
@@ -346,15 +346,15 @@
 
 *True by definition.* MSC 94A17 (Measures of information, entropy). arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** For a law p on n outcomes, relative entropy to the uniform law is the mean of log₂(np(x)) under p, which equals log₂ n minus the entropy of p (our own argument). Both means are taken over outcomes with positive probability.
+**Definition.** For a law p on n outcomes, the relative entropy from p to the uniform law is the mean of log₂(n·p(x)) under p. The mean is taken over outcomes with positive probability.
 
 **Problem.** Entropy on n outcomes is at most log₂ n bits. Equality holds exactly for the uniform law.
 
-**How the definition helps.** Gibbs’ inequality makes this relative entropy nonnegative, and zero exactly when p is uniform (our own argument).
+**How the definition helps.** The logarithm splits as log₂ n + log₂ p(x), so this relative entropy equals log₂ n minus the entropy of p (our own argument). Gibbs’ inequality makes this relative entropy nonnegative, and zero exactly when p is uniform (our own argument).
 
 **Wikipedia:** [Entropy (information theory)](https://en.wikipedia.org/wiki/Entropy_%28information_theory%29). It says: “Uniform probability yields maximum uncertainty and therefore maximum entropy.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Types separate counts from probabilities
 
@@ -362,15 +362,15 @@
 
 *True by definition.* MSC 94A17 (Measures of information, entropy), 94A29. arXiv math.IT. Level 2: later undergraduate.
 
-**Definition.** The type of a length-n word is its vector of symbol frequencies, and the type class T is the set of words with type Q. Under independent draws from a positive law P, all words in T have the same probability, since each contains exactly nQ(s) copies of each symbol s (our own).
+**Definition.** The type of a length-n word is its vector of symbol frequencies. The type class T of a type Q is the set of length-n words with type Q.
 
-**Problem.** The probability of T under P equals its probability under Q times 2 raised to −nD. Here D is the sum of Q(s) log₂(Q(s)/P(s)) over symbols s with positive frequency.
+**Problem.** Draw n symbols independently from a positive law P, and let D be the sum of Q(s) log₂(Q(s)/P(s)) over symbols s with Q(s) &gt; 0. Then the probability of the type class T equals 2<sup>(−nD)</sup> times its probability under independent draws from Q.
 
-**How the definition helps.** So every word of T has the same ratio P(word)/Q(word), equal to 2 raised to −nD (our own). Summing over T keeps that common factor (our own).
+**How the definition helps.** Each word of T has exactly nQ(s) copies of each symbol s, so all words of T are equally likely under P, and under Q (our own). So every word of T has the same ratio P(word)/Q(word), equal to 2<sup>(−nD)</sup> (our own). Summing over T keeps that common factor (our own).
 
 **Wikipedia:** [Method of types](https://en.wikipedia.org/wiki/Method_of_types). It says: “The sets of sequences having empirical distribution Q, are called the type classes”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defined by mutual information, channel capacity adds over independent channels
 
@@ -414,9 +414,9 @@
 
 *True by definition. Confidence: low.* MSC 94A29 (Source coding), 94A45. arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** Partition \[0,1) into half-open intervals, one for each block of positive probability, with length equal to its probability. Code each block by a shortest binary word whose dyadic interval, starting at the word’s binary value with width 2 to the minus its length, fits inside the block interval.
+**Definition.** An arithmetic code first partitions \[0,1) into half-open intervals, one for each block of positive probability, with length equal to the block’s probability. A binary word of length k has a dyadic interval: it starts at the word’s binary value and has width 2⁻ᵏ. The code gives each block a shortest word whose dyadic interval fits inside the block’s interval.
 
-**Problem.** For a finite source of fixed-length blocks, this code is a prefix code, in which no codeword begins another, with expected length less than the block entropy plus two bits.
+**Problem.** For a finite source of fixed-length blocks, the arithmetic code is a prefix code: no codeword begins another. Its expected length is less than the block entropy plus two bits.
 
 **How the definition helps.** Disjoint block intervals give disjoint dyadic intervals, so no codeword is a prefix of another (our own). For probability p and k = ⌈−log₂ p⌉ + 1, the width 2⁻ᵏ ≤ p/2, so some grid cell of that width fits inside the block interval (our own). Hence the length is at most k &lt; −log₂ p + 2, and averaging gives the bound (our own).
 
@@ -440,7 +440,7 @@
 
 **nLab:** [max-entropy](https://ncatlab.org/nlab/show/max-entropy). It says: “the logarithm of the number of outcomes with non-zero probability.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The typical set makes the source coding theorem short
 
@@ -466,15 +466,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 94A40 (Channel models (including quantum) in information and communication theory), 94A17. arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** A finite channel gives a row of output probabilities for each input. It is weakly symmetric if every row is a rearrangement of the same probabilities, so every input has the same noise entropy, and all column sums are equal, so uniform input gives uniform output.
+**Definition.** A finite channel gives a row of output probabilities for each input. It is weakly symmetric if every row is a rearrangement of the same probabilities and all column sums are equal.
 
 **Problem.** A weakly symmetric channel with m possible outputs has capacity log₂ m minus the entropy of one row.
 
-**How the definition helps.** With the noise entropy the same for every input, capacity is the largest output entropy minus one row’s entropy (our own argument). Uniform input gives uniform output, which reaches the maximum log₂ m. Two identical rows (¾, ¼) have unequal column sums and zero capacity, so the column condition matters.
+**How the definition helps.** Every row is a rearrangement of the same probabilities, so the noise entropy is the same for every input. Capacity is therefore the largest output entropy minus one row’s entropy (our own argument). Equal column sums make uniform input give uniform output, which reaches the maximum log₂ m. Two identical rows (¾, ¼) have unequal column sums and zero capacity, so the column condition matters.
 
 **Wikipedia:** [Binary symmetric channel](https://en.wikipedia.org/wiki/Binary_symmetric_channel). It says: “a uniform probability distribution of the input results in a uniform probability distribution of the output.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Erasure markers give capacity directly
 
@@ -482,7 +482,7 @@
 
 *True by definition.* MSC 94A40 (Channel models (including quantum) in information and communication theory), 94A24. arXiv cs.IT, math.IT. Level 2: later undergraduate.
 
-**Definition.** In a memoryless binary erasure channel, each use independently replaces the input bit by a visible erasure marker with probability p, and otherwise delivers it unchanged. Information capacity is the largest reduction in uncertainty about the input from one output, in bits.
+**Definition.** A memoryless binary erasure channel replaces each input bit, independently, by a visible erasure marker with probability p. Otherwise it delivers the bit unchanged. Information capacity is the largest reduction in uncertainty about the input from one output, in bits.
 
 **Problem.** The capacity of the binary erasure channel is 1 − p bits per use.
 
@@ -490,7 +490,7 @@
 
 **Wikipedia:** [Binary erasure channel](https://en.wikipedia.org/wiki/Binary_erasure_channel). It says: “The channel capacity of a BEC is 1−Pₑ, attained with a uniform distribution for X”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### McMillan's theorem lets prefix codes stand in for all decodable codes
 
@@ -500,7 +500,7 @@
 
 **Definition.** A code is uniquely decodable if every finite concatenation of codewords determines exactly one source sequence. A prefix code is the special case where distinct symbols get distinct words and no codeword is a proper prefix of another.
 
-**Problem.** Take code word lengths ℓ₁, …, ℓₙ over an alphabet of size r. They belong to a uniquely decodable code if and only if the sum of r to the power −ℓᵢ is at most 1. The same lengths then belong to a prefix code.
+**Problem.** Lengths ℓ₁, …, ℓₙ are the codeword lengths of a uniquely decodable code over an alphabet of size r exactly when ∑ r<sup>(−ℓᵢ)</sup> ≤ 1. The same lengths then belong to a prefix code.
 
 **How the definition helps.** McMillan’s inequality puts the lengths of every uniquely decodable code within Kraft’s bound, and Kraft’s converse builds a prefix tree with any lengths in that bound. So the two kinds of code allow the same lengths (our own).
 
@@ -516,15 +516,15 @@
 
 *True by definition.* MSC 94A45 (Prefix, length-variable, comma-free codes), 94A17. arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** Turn the lengths of a binary prefix code, where no codeword begins another, into probabilities: give a codeword of length ℓ weight 2<sup>(−ℓ)</sup>, and divide by the sum S of all weights to get q. Then each length is exactly −log₂ q − log₂ S (our own argument).
+**Definition.** In a binary prefix code, no codeword begins another. Give a codeword of length ℓ the weight 2<sup>(−ℓ)</sup>, and let S be the sum of all the weights. The implied probability q of a codeword is its weight divided by S.
 
 **Problem.** For a finite source, every binary prefix code has mean length at least the source entropy in bits.
 
-**How the definition helps.** So the mean length minus the entropy is the relative entropy from the source to q plus −log₂ S (our own argument). Gibbs’ inequality makes the first term nonnegative, and Kraft’s inequality gives S ≤ 1, so the second is nonnegative too.
+**How the definition helps.** Each length is exactly −log₂ q − log₂ S (our own argument). So the mean length minus the entropy is the relative entropy from the source to q plus −log₂ S (our own argument). Gibbs’ inequality makes the first term nonnegative, and Kraft’s inequality gives S ≤ 1, so the second is nonnegative too.
 
 **Wikipedia:** [Kraft–McMillan inequality](https://en.wikipedia.org/wiki/Kraft%E2%80%93McMillan_inequality). It says: “it must have total measure less than or equal to one.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Rounding each surprise up keeps code length within one bit
 
@@ -534,7 +534,7 @@
 
 **Definition.** A Shannon code gives each symbol of probability p a codeword of length ⌈−log₂ p⌉, its surprise rounded up to a whole number of bits. The source is finite, with at least two symbols, all of positive probability.
 
-**Problem.** A Shannon code exists with these lengths. Its mean length is at least the source entropy and less than the entropy plus one bit.
+**Problem.** A prefix code, in which no codeword begins another, exists with the lengths of a Shannon code. Its mean length is at least the source entropy and less than the entropy plus one bit.
 
 **How the definition helps.** Rounding up adds at least zero and less than one bit to each surprise, and entropy is the mean surprise (our own argument). Each length ℓ has 2<sup>(−ℓ)</sup> ≤ p, so Kraft’s theorem supplies a prefix code with these lengths.
 
@@ -550,11 +550,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 94A45 (Prefix, length-variable, comma-free codes), 94A29. arXiv cs.IT, math.IT. Level 2: later undergraduate.
 
-**Definition.** A binary prefix code is a binary tree whose leaves are the symbols, each coded by its root-to-leaf path. Merging two sibling leaves replaces them by their parent with their combined probability, and lowers the mean depth by exactly that probability.
+**Definition.** A binary prefix code is a binary tree whose leaves are the symbols, each coded by its root-to-leaf path. Merging two sibling leaves replaces them by their parent, which gets their combined probability.
 
 **Problem.** For finitely many positive symbol probabilities, Huffman’s repeated merging of the two smallest weights minimizes the mean binary prefix code length.
 
-**How the definition helps.** Merging lowers the mean depth by the same amount in every tree, so an optimal tree for the merged problem splits into an optimal tree for the original (our own). Some optimal tree has the two smallest weights as sibling deepest leaves, because optimal trees have no one-child nodes and exchanging labels does not hurt (our own). Induction on the number of symbols finishes the proof (our own).
+**How the definition helps.** Merging two sibling leaves lowers the mean depth by exactly their combined probability, the same amount in every tree (our own). So an optimal tree for the merged problem splits into an optimal tree for the original (our own). Some optimal tree has the two smallest weights as sibling deepest leaves, because optimal trees have no one-child nodes and exchanging labels does not hurt (our own). Induction on the number of symbols finishes the proof (our own).
 
 **Wikipedia:** [Huffman coding](https://en.wikipedia.org/wiki/Huffman_coding). It says: “equivalently, a tree with minimum weighted path length from the root”
 
@@ -586,11 +586,11 @@
 
 *True by definition.* MSC 94A60 (Cryptography). arXiv cs.CR, cs.IT. Level 2: later undergraduate.
 
-**Definition.** An additive pad encrypts a message m in a finite abelian group as m + k, with the key k independent of the message, so a fixed message only shifts the key distribution. A one-time pad chooses the key uniformly and uses it once.
+**Definition.** An additive pad encrypts a message m in a finite abelian group as m + k, where the key k is independent of the message. A one-time pad is an additive pad that chooses the key uniformly and uses it once.
 
 **Problem.** An additive pad has perfect secrecy for every message distribution exactly when its key is uniform. Perfect secrecy means that observing the ciphertext leaves the message probabilities unchanged.
 
-**How the definition helps.** Every shift of the uniform law is uniform, so a uniform key gives uniform ciphertext whatever the message (our own argument). Conversely, with every message of positive probability, secrecy makes all shifts of the key distribution identical, so all keys are equally likely.
+**How the definition helps.** For a fixed message, the ciphertext law is a shift of the key distribution. Every shift of the uniform law is uniform, so a uniform key gives uniform ciphertext whatever the message (our own argument). Conversely, with every message of positive probability, secrecy makes all shifts of the key distribution identical, so all keys are equally likely.
 
 **Wikipedia:** [One-time pad](https://en.wikipedia.org/wiki/One-time_pad). It says: “the ciphertext C gives absolutely no additional information about the plaintext.”
 
@@ -604,15 +604,15 @@
 
 *True by definition.* MSC 94A60 (Cryptography). arXiv cs.CR. Level 2: later undergraduate.
 
-**Definition.** Fix a generator g of a cyclic group of order n. The discrete logarithm of a is the set of integers k with gᵏ = a, which is one residue class modulo n because gᵏ = gʲ exactly when n divides k − j.
+**Definition.** Fix a generator g of a cyclic group of order n. The discrete logarithm of a group element a is the set of all integers k with gᵏ = a.
 
-**Problem.** Every element has exactly one discrete logarithm class. The logarithm of a product is the sum of the logarithms modulo n.
+**Problem.** The discrete logarithm of every element is exactly one residue class modulo n. The discrete logarithm of a product is the sum of the discrete logarithms modulo n.
 
 **How the definition helps.** Two exponents give the same power exactly when they differ by a multiple of n, so the logarithm is a single class (our own argument). The rule gᵏgʲ = gᵏ⁺ʲ then makes the logarithm of a product the sum of the logarithms modulo n.
 
 **Wikipedia:** [Discrete logarithm](https://en.wikipedia.org/wiki/Discrete_logarithm). It says: “logᵦ a is unique only up to congruence modulo n”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Perfect hiding rules out perfect binding
 
@@ -620,15 +620,15 @@
 
 *True by definition.* MSC 94A60 (Cryptography), 68P25. arXiv cs.CR. Level 2: later undergraduate.
 
-**Definition.** A bit commitment publishes a random value for a bit and later opens it with evidence for that bit. Perfect hiding means both bits give the same distribution of public values, so they share every value of positive probability. Perfect binding means no public value can be opened to both bits.
+**Definition.** A bit commitment publishes a random value for a bit and later opens it with evidence for that bit. Perfect hiding means both bits give the same distribution of public values. Perfect binding means no public value can be opened to both bits.
 
-**Problem.** Assume finitely many public values and perfect correctness, so every honest opening succeeds. Such a commitment cannot have both properties.
+**Problem.** Assume finitely many public values and perfect correctness, so every honest opening succeeds. Then no bit commitment has both perfect hiding and perfect binding.
 
 **How the definition helps.** Hiding makes the two bits share every public value of positive probability, while binding needs them to share none (our own). Pick such a value: correctness gives honest openings of it to both bits, which breaks binding (our own).
 
 **Wikipedia:** [Commitment scheme](https://en.wikipedia.org/wiki/Commitment_scheme). It says: “no commitment scheme can be at the same time perfectly binding and perfectly hiding”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Prime field coordinates make RSA decryption work for every message
 
@@ -674,9 +674,9 @@
 
 *Rules out counterexamples.* MSC 94A62 (Authentication, digital signatures and secret sharing). arXiv cs.CR, math.IT. Level 2: later undergraduate.
 
-**Definition.** Over a finite field, each participant gets the value at a distinct nonzero point of a random polynomial of degree at most k − 1. Its constant term is the secret, and its other coefficients are uniform and independent of the secret. By interpolation, fewer than k shares fit the same number of such polynomials for every candidate secret.
+**Definition.** Shamir secret sharing over a finite field gives each participant the value of a random polynomial at a distinct nonzero point. The polynomial has degree at most k − 1 and its constant term is the secret. Its other coefficients are uniform and independent of the secret.
 
-**Problem.** For k ≥ 2, fewer than k shares give no information about the secret.
+**Problem.** In Shamir secret sharing with k ≥ 2, fewer than k shares give no information about the secret.
 
 **How the definition helps.** Fewer than k shares plus the value at zero are at most k interpolation conditions, so the number of fitting polynomials does not depend on the secret (our own). Polynomials with a given constant term are equally likely, so the shares have the same probability under every secret and reveal nothing (our own). Over the integers this fails: with k = 2, a share at 2 is the secret plus twice a coefficient, so it reveals the secret’s parity (our own).
 
@@ -694,7 +694,7 @@
 
 **Definition.** Pick a secret tag function h uniformly from a finite family, and tag each message m with h(m). The family is pairwise independent if, for any two distinct messages, the pair of tags is uniform over all pairs of tags.
 
-**Problem.** An observer sees one message and its tag, then chooses a different message. Any guess for the new tag succeeds with probability one divided by the number of tags.
+**Problem.** Suppose the family is pairwise independent, and an observer sees one message and its tag, then chooses a different message. Any guess for the new tag succeeds with probability one divided by the number of tags.
 
 **How the definition helps.** Since the pair of tags is uniform, knowing the first tag leaves the second tag uniform. A bound on collisions alone is not enough: a single public injective function has no collisions, yet every tag is known (our own).
 
@@ -710,15 +710,15 @@
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)). arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** A systematic encoder sends a message row u over a finite field to the word (u, uP), so the extra symbols are uP. Its check matrix H = \[−Pᵀ \| I\] is built so that multiplying a word (u, v) by Hᵀ gives v − uP.
+**Definition.** A systematic encoder sends a message row u over a finite field to the word (u, uP), for a fixed matrix P. Its check matrix is H = \[−Pᵀ \| I\], where I is an identity matrix.
 
 **Problem.** A row word belongs to this code exactly when multiplying it by the transposed check matrix gives zero.
 
-**How the definition helps.** The product v − uP is zero exactly when v holds the extra symbols that the encoder sends for u (our own argument). Row reduction and a reordering of positions give any linear code a systematic encoder.
+**How the definition helps.** Multiplying a row word (u, v) by the transposed check matrix gives v − uP. This product is zero exactly when v holds the extra symbols uP that the encoder sends for u (our own argument). Row reduction and a reordering of positions give any linear code a systematic encoder.
 
 **Wikipedia:** [Linear code](https://en.wikipedia.org/wiki/Linear_code). It says: “H = \[−Pᵀ \| Iₙ₋ₖ\] is a check matrix for C.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### An identity block lets systematic codes reveal their messages
 
@@ -734,7 +734,7 @@
 
 **Paper or page:** [Standard Generator Matrix for Linear Code/Examples/(3, 2) code in Z2](https://proofwiki.org/wiki/Standard_Generator_Matrix_for_Linear_Code/Examples/(3,_2)_code_in_Z2). It says: “G generates the linear code C:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Codes as check-matrix kernels have distance equal to the fewest dependent columns
 
@@ -742,7 +742,7 @@
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)), 94B65. arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** Describe a linear code over a finite field as the kernel of a check matrix H. So a word is a codeword exactly when its entries are the coefficients of a combination of columns of H that sums to zero.
+**Definition.** A check matrix of a linear code over a finite field is a matrix H whose kernel is the code. So a word is a codeword exactly when the combination of the columns of H with its entries as coefficients is zero.
 
 **Problem.** Take a nonzero linear code with check matrix H. Its minimum distance equals the smallest number of linearly dependent columns of H.
 
@@ -750,7 +750,7 @@
 
 **Wikipedia:** [Linear code](https://en.wikipedia.org/wiki/Linear_code). It says: “The distance d of a linear code C also equals the minimum number of linearly dependent columns of the check matrix H.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Doubly even codes are self-orthogonal
 
@@ -758,17 +758,17 @@
 
 *Rules out counterexamples.* MSC 94B05 (Linear codes (general theory)). arXiv math.IT. Level 2: later undergraduate.
 
-**Definition.** A binary linear code is doubly even if every codeword has a multiple of four ones. The sum of two codewords is again a codeword, and its count of ones is the two counts minus twice their overlap (our own).
+**Definition.** A binary linear code is doubly even if the number of ones in every codeword is a multiple of four.
 
 **Problem.** Any two words in a doubly even binary linear code have dot product zero modulo two.
 
-**How the definition helps.** All three counts are multiples of four, so twice the overlap is too, and the overlap is even (our own proof). The even code spanned by 110 and 011 fails, since those words overlap in one position.
+**How the definition helps.** The sum of two codewords is a codeword, and its count of ones is the two counts minus twice their overlap (our own). All three counts are multiples of four, so the overlap is even, and the overlap modulo two is the dot product (our own proof). The even code spanned by 110 and 011 fails, since those words overlap in one position.
 
 **nLab:** [binary linear code](https://ncatlab.org/nlab/show/binary+linear+code). It says: “Notice that the quadratic form (hence the bilinear form) vanishes on a type II code C, so that we have C ⊂ C⊥ (i.e., C is isotropic).”
 
 **Paper or page:** [Construction for both self-dual codes and LCD codes](https://arxiv.org/abs/2108.12544v1). It says: “If C is doubly even, then C is a self-orthogonal code.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dual distance gives uniform projections
 
@@ -776,15 +776,15 @@
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)), 94B25. arXiv math.IT, cs.IT. Level 2: later undergraduate.
 
-**Definition.** The dual distance of a linear code C over a finite field is the least number of nonzero positions of a nonzero vector orthogonal to all of C, assuming one exists. Such a vector is a linear relation that every codeword obeys on its support. So on fewer positions than the dual distance, the codewords obey no linear relation (our own).
+**Definition.** The dual distance of a linear code C over a finite field is the least number of nonzero positions of a nonzero dual codeword. A dual codeword is a vector orthogonal to all of C, and we assume a nonzero one exists. It is a linear relation that every codeword obeys on the positions where the dual codeword is nonzero.
 
 **Problem.** Choose a codeword uniformly. On any set of fewer positions than the dual distance, all patterns of field elements occur equally often.
 
-**How the definition helps.** With no linear relation on a set of positions, the projection of C there has zero orthogonal complement, so it is the whole space (our own). The projection is linear, so every pattern has the same number of preimages (our own).
+**How the definition helps.** On fewer positions than the dual distance, the codewords obey no linear relation (our own). So the projection of C there has zero orthogonal complement, and it is the whole space (our own). The projection is linear, so every pattern has the same number of preimages (our own).
 
 **Wikipedia:** [Orthogonal array](https://en.wikipedia.org/wiki/Orthogonal_array). It says: “Then C⊥ (the orthogonal complement of the vector subspace C) is a (linear) OA(qⁿ⁻ᵐ, n, q, d − 1)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Gram matrices detect code hulls
 
@@ -792,15 +792,15 @@
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)). arXiv math.IT. Level 2: later undergraduate.
 
-**Definition.** The hull of a linear code is the set of its codewords orthogonal to the whole code under the ordinary dot product. Write each codeword as aG for a basis matrix G; the dot products of aG with the basis rows are the entries of aGGᵀ.
+**Definition.** The hull of a linear code is the set of its codewords orthogonal to the whole code under the ordinary dot product. A generator matrix G of the code is a matrix whose rows form a basis of the code.
 
-**Problem.** For a code of dimension k, the hull dimension equals k minus the rank of GGᵀ. The hull is zero exactly when GGᵀ is invertible.
+**Problem.** For a code of dimension k with generator matrix G, the hull dimension equals k minus the rank of GGᵀ. The hull is zero exactly when GGᵀ is invertible.
 
-**How the definition helps.** So aG is in the hull exactly when a lies in the left kernel of GGᵀ, and a ↦ aG is injective (our own proof). Rank–nullity gives that kernel the dimension k − rank(GGᵀ).
+**How the definition helps.** Each codeword is aG for a row vector a, and its dot products with the basis rows are the entries of aGGᵀ. So aG is in the hull exactly when a lies in the left kernel of GGᵀ, and a ↦ aG is injective (our own proof). Rank–nullity gives that kernel the dimension k − rank(GGᵀ).
 
 **Paper or page:** [Construction for both self-dual codes and LCD codes](https://arxiv.org/abs/2108.12544v1). It says: “Then rank(GGᵀ) = k − dim(Hull(C)).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Hamming check matrices with every nonzero column make Hamming codes perfect
 
@@ -808,11 +808,11 @@
 
 *True by definition. Confidence: medium.* MSC 94B05 (Linear codes (general theory)), 94B35. arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** For m ≥ 1, the binary Hamming code is the set of words x with Hx = 0, where the columns of H are all nonzero m-bit columns, each used once. Flipping bit j adds column j to Hx, so each nonzero result names exactly one bit (our own).
+**Definition.** For m ≥ 1, the binary Hamming code is the set of binary words x with Hx = 0. The columns of the check matrix H are all the nonzero m-bit columns, each used once.
 
-**Problem.** Every binary word of length 2ᵐ − 1 is within one bit change of exactly one codeword. Codes with this property are called perfect.
+**Problem.** Every binary word of length 2ᵐ − 1 is within one bit change of exactly one codeword of the binary Hamming code. Codes with this property are called perfect.
 
-**How the definition helps.** If Hx = 0, every single flip gives a nonzero result, so no other codeword is within one change (our own). If Hx ≠ 0, exactly one column equals Hx, so exactly one flip reaches a codeword (our own).
+**How the definition helps.** Flipping bit j adds column j to Hx, so each nonzero result names exactly one bit (our own). If Hx = 0, every single flip gives a nonzero result, so no other codeword is within one change (our own). If Hx ≠ 0, exactly one column equals Hx, so exactly one flip reaches a codeword (our own).
 
 **Wikipedia:** [Hamming code](https://en.wikipedia.org/wiki/Hamming_code). It says: “The parity-check matrix H of a Hamming code is constructed by listing all columns of length m that are pair-wise independent.”
 
@@ -834,7 +834,7 @@
 
 **Wikipedia:** [Singleton bound](https://en.wikipedia.org/wiki/Singleton_bound). It says: “C⊥ is an MDS code.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ordering Hamming checks by field powers makes shifts preserve the code
 
@@ -842,17 +842,17 @@
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)). arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** For r ≥ 2, label the positions by the nonzero elements of the field with 2ʳ elements, in the order 1, α, α², … for a generator α. The binary Hamming code is the set of words whose labels at their ones sum to zero. A cyclic shift then multiplies every label by α.
+**Definition.** For r ≥ 2, let α generate the nonzero elements of the field with 2ʳ elements. Label the 2ʳ − 1 positions of a binary word by 1, α, α², … in order. The binary Hamming code is the set of words whose labels at their ones sum to zero.
 
-**Problem.** Every binary Hamming code is cyclic after a suitable reordering of its coordinates.
+**Problem.** After a suitable reordering of its coordinates, every binary Hamming code is cyclic: each cyclic shift of a codeword is a codeword.
 
-**How the definition helps.** Multiplying by α keeps a zero sum zero, and the last label wraps to 1 because α<sup>(2ʳ − 1)</sup> = 1 (our own argument). Written as binary vectors, the labels are the usual Hamming check columns, each nonzero r-bit column once.
+**How the definition helps.** A cyclic shift multiplies every label by α, and the last label wraps to 1 because α<sup>(2ʳ − 1)</sup> = 1 (our own argument). Multiplying by α keeps a zero sum zero, so the shift of a codeword is a codeword (our own argument). Written as binary vectors, the labels are the usual Hamming check columns, each nonzero r-bit column once.
 
 **nLab:** [Hamming code](https://ncatlab.org/nlab/show/Hamming+code). It says: “A certain class of linear codes used for error correction in communication protocols.”
 
 **Wikipedia:** [Cyclic code](https://en.wikipedia.org/wiki/Cyclic_code). It says: “any binary Hamming code of the form Ham(r, 2) is equivalent to a cyclic code,”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reed–Solomon codes as polynomial evaluations have distance n − k + 1
 
@@ -860,11 +860,11 @@
 
 *True by definition. Confidence: medium.* MSC 94B05 (Linear codes (general theory)), 94B65. arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** A Reed–Solomon codeword lists the values of a polynomial of degree less than k at n distinct points of a finite field. Two distinct such polynomials differ by a nonzero polynomial of degree less than k, which has fewer than k roots (our own).
+**Definition.** A Reed–Solomon codeword lists the values of a polynomial of degree less than k at n distinct points of a finite field.
 
 **Problem.** A Reed–Solomon code of length n with 1 ≤ k ≤ n has minimum distance n − k + 1.
 
-**How the definition helps.** So two codewords agree in at most k − 1 places, which gives distance at least n − k + 1 (our own). The product of x − a over any k − 1 evaluation points a vanishes there, so its codeword has weight exactly n − k + 1; for k = 1 this product is 1 (our own).
+**How the definition helps.** Two distinct such polynomials differ by a nonzero polynomial of degree less than k, which has fewer than k roots (our own). So two codewords agree in at most k − 1 places, which gives distance at least n − k + 1 (our own). Equality holds: a polynomial of degree k − 1 with k − 1 of the points as roots gives weight n − k + 1 (our own).
 
 **Wikipedia:** [Reed–Solomon error correction](https://en.wikipedia.org/wiki/Reed%E2%80%93Solomon_error_correction). It says: “every codeword of the Reed–Solomon code is a sequence of function values of a polynomial of degree less than k.”
 
@@ -878,7 +878,7 @@
 
 *True by definition.* MSC 94B15 (Cyclic codes), 94B05. arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** A length-n cyclic code over a finite field consists of the multiples of g modulo xⁿ − 1, where g divides xⁿ − 1. Its check factor is the complementary factor h with gh = xⁿ − 1, so h turns every multiple of g into a multiple of xⁿ − 1.
+**Definition.** A length-n cyclic code over a finite field consists of the multiples of g modulo xⁿ − 1, where g divides xⁿ − 1. Its check factor is the complementary factor h, with gh = xⁿ − 1.
 
 **Problem.** A word polynomial c belongs to the cyclic code exactly when c times h has remainder zero modulo xⁿ − 1.
 
@@ -886,7 +886,7 @@
 
 **Wikipedia:** [Cyclic code](https://en.wikipedia.org/wiki/Cyclic_code). It says: “This must be a divisor of xⁿ − 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cyclic codes as polynomial ideals have unique monic generators
 
@@ -902,7 +902,7 @@
 
 **Wikipedia:** [Cyclic code](https://en.wikipedia.org/wiki/Cyclic_code). It says: “Cyclic codes can be linked to ideals in certain rings.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Polynomial generators make cyclic code dimensions a degree count
 
@@ -910,15 +910,15 @@
 
 *True by definition.* MSC 94B15 (Cyclic codes), 94B05. arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** Over a finite field, write length-n words as polynomials of degree below n. A cyclic code with generator g, a divisor of xⁿ − 1 of degree d, is the set of these polynomials that g divides. These are exactly the products ag with a of degree below n − d.
+**Definition.** Over a finite field, write length-n words as polynomials of degree below n. A cyclic code with generator g, a divisor of xⁿ − 1 of degree d, is the set of these polynomials that g divides.
 
-**Problem.** If g has degree d, a cyclic code of length n has dimension n − d.
+**Problem.** A cyclic code of length n whose generator g has degree d has dimension n − d.
 
-**How the definition helps.** The multiplier a has n − d free coefficients, and division by g recovers it uniquely (our own argument). Reducing a multiple of g modulo xⁿ − 1 keeps it divisible by g, so this matches the description by multiples modulo xⁿ − 1.
+**How the definition helps.** The codewords are exactly the products ag with a of degree below n − d. The multiplier a has n − d free coefficients, and division by g recovers it uniquely (our own argument). Reducing a multiple of g modulo xⁿ − 1 keeps it divisible by g, so this matches the description by multiples modulo xⁿ − 1.
 
 **Wikipedia:** [Cyclic code](https://en.wikipedia.org/wiki/Cyclic_code). It says: “If the generator polynomial g has degree d then the rank of the code C is n−d.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reversing the check factor generates the dual cyclic code
 
@@ -926,15 +926,15 @@
 
 *True by definition.* MSC 94B15 (Cyclic codes), 94B05. arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** A cyclic code of length n over a finite field has a generator g dividing xⁿ − 1 and check factor h = (xⁿ − 1)/g; the reciprocal of h lists its coefficients in reverse order. The dual is the set of words b with zero dot product with every codeword. Reversal makes this one product: the dot products of b with all shifts of c are the coefficients of c(x)b(x⁻¹) modulo xⁿ − 1 (our own).
+**Definition.** A cyclic code of length n over a finite field has a generator g, and its check factor is h = (xⁿ − 1)/g. The reciprocal of a polynomial lists its coefficients in reverse order. The dual of a code is the set of words b with zero dot product with every codeword.
 
-**Problem.** The dual is cyclic, and its generator is the reciprocal of h scaled to have leading coefficient one.
+**Problem.** The dual of a cyclic code is cyclic, and its generator is the reciprocal of the check factor h, scaled to have leading coefficient one.
 
-**How the definition helps.** So b is in the dual exactly when g(x)b(x⁻¹) ≡ 0 modulo xⁿ − 1, that is, when b(x⁻¹) is a multiple of h (our own argument). Substituting x⁻¹ back turns h into its reciprocal times a power of x, which is invertible modulo xⁿ − 1.
+**How the definition helps.** The dot products of b with all shifts of a word c are the coefficients of c(x)b(x⁻¹) modulo xⁿ − 1 (our own). So b is in the dual exactly when g(x)b(x⁻¹) ≡ 0 modulo xⁿ − 1, that is, when b(x⁻¹) is a multiple of h (our own argument). Substituting x⁻¹ back turns h into its reciprocal times a power of x, which is invertible modulo xⁿ − 1.
 
 **Wikipedia:** [Cyclic code](https://en.wikipedia.org/wiki/Cyclic_code). It says: “If C is a cyclic code, the dual code C⊥ is also a cyclic code.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A constant term detects bursts
 
@@ -942,11 +942,11 @@
 
 *Rules out counterexamples.* MSC 94B20 (Burst-correcting codes), 94B15. arXiv cs.IT, math.IT. Level 2: later undergraduate.
 
-**Definition.** A binary cyclic redundancy check accepts exactly the multiples of its generator g, of degree r ≥ 1, with constant term one so that x does not divide g. A burst of length at most r is a nonzero error xⁱe(x), a shift of a polynomial e of degree below r.
+**Definition.** A binary cyclic redundancy check accepts exactly the multiples of its generator polynomial g, which has degree r ≥ 1 and constant term one. A burst of length at most r is a nonzero error xⁱe(x), a shift of a polynomial e of degree below r.
 
-**Problem.** The check detects every nonzero burst confined to at most r consecutive positions.
+**Problem.** The cyclic redundancy check detects every burst of length at most r, that is, every nonzero error confined to r consecutive positions.
 
-**How the definition helps.** Since g has no factor x, if g divided xⁱe it would divide e, whose degree is below r, which is impossible for nonzero e (our own). Without the constant term the check fails: for g = x², the one-bit error x² passes (our own).
+**How the definition helps.** The constant term one means that x does not divide g. So if g divided xⁱe it would divide e, which is impossible for a nonzero e of degree below r (our own). Without the constant term the check fails: for g = x², the one-bit error x² passes (our own).
 
 **Wikipedia:** [Cyclic redundancy check](https://en.wikipedia.org/wiki/Cyclic_redundancy_check). It says: “if it includes the "+1" term, the code will be able to detect error patterns that are confined to a window of r contiguous bits.”
 
@@ -960,15 +960,15 @@
 
 *Rules out counterexamples.* MSC 94B20 (Burst-correcting codes), 94B05. arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** A cyclic redundancy check treats bits as the coefficients of a binary polynomial and accepts exactly the multiples of a generator g. If x + 1 divides g, every accepted polynomial vanishes at x = 1, which means it has an even number of ones.
+**Definition.** A cyclic redundancy check treats bits as the coefficients of a binary polynomial and accepts exactly the multiples of a generator polynomial g.
 
 **Problem.** A cyclic redundancy check with generator divisible by x + 1 detects every odd number of bit flips.
 
-**How the definition helps.** An odd number of flips changes the value at x = 1, so the received word is not a multiple of g (our own argument). Without the factor x + 1, g has an odd number of ones, so the error pattern g itself passes whenever it fits the block.
+**How the definition helps.** If x + 1 divides g, every accepted polynomial vanishes at x = 1, so it has an even number of ones. An odd number of flips changes the value at x = 1, so the received word is not a multiple of g (our own argument). Without the factor x + 1, g has an odd number of ones, so the error pattern g itself passes whenever it fits the block.
 
 **Wikipedia:** [Cyclic redundancy check](https://en.wikipedia.org/wiki/Cyclic_redundancy_check). It says: “which adds to the code the ability to detect all errors affecting an odd number of bits.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A lightest error in each coset gives nearest decoding
 
@@ -986,7 +986,7 @@
 
 **Paper or page:** [Element of Group is in Unique Coset of Subgroup/Left](https://proofwiki.org/wiki/Element_of_Group_is_in_Unique_Coset_of_Subgroup/Left). It says: “Let H be a subgroup of G.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Error locators linearize Reed–Solomon decoding
 
@@ -994,15 +994,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 94B35 (Decoding). arXiv cs.IT, math.IT. Level 2: later undergraduate.
 
-**Definition.** A Reed–Solomon message f of degree below k is sent as its values at distinct points aᵢ, and rᵢ is the value received at aᵢ. An error locator E is a nonzero polynomial of degree at most t that vanishes at every error position, so N = Ef satisfies N(aᵢ) = E(aᵢ)rᵢ for every i. These equations are linear in the coefficients of N and E.
+**Definition.** A Reed–Solomon message is a polynomial f of degree below k, sent as its values at n distinct points aᵢ and received as values rᵢ. An error locator is a nonzero polynomial E of degree at most t that vanishes at every point aᵢ where rᵢ is wrong. The locator equations N(aᵢ) = E(aᵢ)rᵢ, one for every i, are linear in the coefficients of the unknown polynomials N and E.
 
-**Problem.** Suppose at most t errors occur and n − k ≥ 2t. Every nonzero solution (N, E) of these equations with deg N &lt; k + t and deg E ≤ t gives f = N/E.
+**Problem.** Suppose at most t errors occur and n − k ≥ 2t. Every nonzero solution (N, E) of the locator equations with deg N &lt; k + t and deg E ≤ t gives f = N/E.
 
-**How the definition helps.** The locator gives a solution, and for any solution, N − Ef has degree below k + t but vanishes at the n − t ≥ k + t correct points (our own proof). So N = Ef, and E ≠ 0 because otherwise N = 0 too.
+**How the definition helps.** An error locator E gives the solution N = Ef, since E(aᵢ) = 0 wherever rᵢ ≠ f(aᵢ). For any solution, N − Ef has degree below k + t but vanishes at the n − t ≥ k + t correct points (our own proof). So N = Ef, and E ≠ 0 because otherwise N = 0 too.
 
 **Paper or page:** [Code-based Cryptography: Lecture Notes](https://arxiv.org/abs/2304.03541v1). It says: “Then, N₁/E₁ = N₂/E₂ = f.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Rare independent bit flips make nearest decoding most likely
 
@@ -1010,15 +1010,15 @@
 
 *Rules out counterexamples.* MSC 94B35 (Decoding), 94B05. arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** A binary symmetric channel flips each sent bit of a length-n word independently with probability p, where 0 &lt; p &lt; ½. A codeword at distance s from the received word produces it with probability pˢ(1 − p)ⁿ⁻ˢ, which falls as s grows.
+**Definition.** A binary symmetric channel flips each sent bit of a length-n word independently with probability p, where 0 &lt; p &lt; ½.
 
-**Problem.** Suppose the codewords are equally likely. Given the received word, the most probable sent codewords are exactly those that differ from it in the fewest positions.
+**Problem.** Suppose equally likely codewords are sent over a binary symmetric channel. Given the received word, the most probable sent codewords are exactly those that differ from it in the fewest positions.
 
-**How the definition helps.** Each extra mismatch multiplies this probability by p/(1 − p) &lt; 1 (our own argument). Equal priors make the posterior proportional to it, so the fewest mismatches win; at p = ½ all candidates tie.
+**How the definition helps.** A codeword at distance s from the received word produces it with probability pˢ(1 − p)ⁿ⁻ˢ. Each extra mismatch multiplies this probability by p/(1 − p) &lt; 1 (our own argument). Equal priors make the posterior proportional to it, so the fewest mismatches win. At p = ½ all candidates tie.
 
 **Wikipedia:** [Binary symmetric channel](https://en.wikipedia.org/wiki/Binary_symmetric_channel). It says: “D is called a maximum likelihood decoding function.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Syndromes label cosets
 
@@ -1026,15 +1026,15 @@
 
 *True by definition.* MSC 94B35 (Decoding), 94B05. arXiv cs.IT, math.IT. Level 2: later undergraduate.
 
-**Definition.** Let C be the kernel of a matrix H over a finite field. The syndrome of a column word x is Hx, and since H is linear, equal syndromes mean H(x − y) = 0.
+**Definition.** The syndrome of a column word x is Hx, where H is a matrix over a finite field whose kernel is the code C.
 
 **Problem.** Two words have the same syndrome exactly when they belong to the same translate of C.
 
-**How the definition helps.** H(x − y) = 0 says x − y lies in C, so x and y share the coset x + C; the converse reads the same steps backward.
+**How the definition helps.** Since H is linear, two words x and y have equal syndromes exactly when H(x − y) = 0. This says that x − y lies in C, that is, x and y share the translate x + C.
 
 **Paper or page:** [Code-based Cryptography: Lecture Notes](https://arxiv.org/abs/2304.03541v1). It says: “𝒞(a) = 𝒞(b) ⇔ Haᵀ = Hbᵀ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The decoding radius excludes ties
 
@@ -1050,7 +1050,7 @@
 
 **Paper or page:** [Code-based Cryptography: Lecture Notes](https://arxiv.org/abs/2304.03541v1). It says: “balls of radius (d−1)/2 centered at codewords are disjoint”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Gray labels preserve Lee distance
 
@@ -1058,15 +1058,15 @@
 
 *True by definition.* MSC 94B60 (Other types of codes). arXiv math.IT. Level 2: later undergraduate.
 
-**Definition.** Lee distance on the residues 0, 1, 2, 3 counts steps the short way around this four-point circle, summed over positions. The Gray labels 00, 01, 11, 10 go around a two-bit square, so neighboring residues differ in one bit and opposite residues in two.
+**Definition.** Lee distance on words over the residues 0, 1, 2, 3 counts steps the short way around this four-point circle, summed over positions. The Gray labels of 0, 1, 2, 3 are 00, 01, 11, 10, which go around a two-bit square.
 
 **Problem.** Applying the labels at each position converts Lee distance into Hamming distance, the number of differing bits.
 
-**How the definition helps.** So at each position the Lee distance of two residues equals the Hamming distance of their labels (our own proof). Both distances add over positions.
+**How the definition helps.** Neighboring residues get labels that differ in one bit, and opposite residues get labels that differ in two. So at each position the Lee distance of two residues equals the Hamming distance of their labels (our own proof). Both distances add over positions.
 
 **Wikipedia:** [Lee distance](https://en.wikipedia.org/wiki/Lee_distance). It says: “However, there exists a Gray isometry (weight-preserving bijection)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Erasure recovery by projection gives the Singleton bound on code size
 
@@ -1074,11 +1074,11 @@
 
 *True by definition. Confidence: medium.* MSC 94B65 (Bounds on codes), 94B05. arXiv cs.IT. Level 2: later undergraduate.
 
-**Definition.** A code corrects e erasures if deleting any e positions never makes two codewords equal. A code of minimum distance d corrects d − 1 erasures, since two codewords still differ somewhere outside any d − 1 positions (our own).
+**Definition.** A code corrects e erasures if deleting any e positions never makes two distinct codewords equal.
 
-**Problem.** A code of length n over q symbols with at least two words and minimum distance d has at most qⁿ⁻ᵈ⁺¹ words; this is the Singleton bound.
+**Problem.** A code of length n over q symbols, with at least two words and minimum distance d, has at most qⁿ⁻ᵈ⁺¹ words. This is the Singleton bound.
 
-**How the definition helps.** Deleting a fixed set of d − 1 positions maps the code injectively into the qⁿ⁻ᵈ⁺¹ strings on the remaining positions (our own).
+**How the definition helps.** A code of minimum distance d corrects d − 1 erasures, since two distinct codewords still differ outside any d − 1 positions (our own). So deleting a fixed set of d − 1 positions maps the code injectively into the qⁿ⁻ᵈ⁺¹ strings on the remaining positions (our own).
 
 **Wikipedia:** [Erasure code](https://en.wikipedia.org/wiki/Erasure_code). It says: “any k out of the n code word symbols are sufficient to recover the original message”
 
@@ -1094,13 +1094,13 @@
 
 **Definition.** A code is list decodable with list size L at radius t if every word has at most L codewords within t changes. Equivalently, no word lies in more than L of the radius-t balls around codewords.
 
-**Problem.** If words have length n over q symbols, the code size times the radius-t ball size is at most L times qⁿ.
+**Problem.** Take a code of length n over q symbols that is list decodable with list size L at radius t. Its size times the size of a radius-t ball is at most L times qⁿ.
 
 **How the definition helps.** Count the pairs of a codeword and a word within t changes of it (our own). By codeword this is the code size times the ball size; by word it is at most L times qⁿ.
 
 **Wikipedia:** [List decoding](https://en.wikipedia.org/wiki/List_decoding). It says: “the number of codewords c ∈ C within Hamming distance pn from y is at most L.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Maximal codes cover the space
 
@@ -1108,15 +1108,15 @@
 
 *True by definition.* MSC 94B65 (Bounds on codes). arXiv math.IT. Level 2: later undergraduate.
 
-**Definition.** Take a code of length-n words over q symbols whose distinct codewords differ in at least d positions, with 1 ≤ d ≤ n. The code is maximal if no word can be added, so every word is within d − 1 changes of some codeword (our own).
+**Definition.** Take a code of length-n words over q symbols whose distinct codewords differ in at least d positions, with 1 ≤ d ≤ n. The code is maximal if no word can be added without breaking this distance condition.
 
 **Problem.** A maximal code covers every word with balls of radius d − 1, where a ball contains words within that many changes of its center. Its size is at least the number of all words divided by the size of one such ball.
 
-**How the definition helps.** So the balls of radius d − 1 around codewords cover all qⁿ words (our own). Each ball has the same size, so the code size times that size is at least qⁿ, even with overlaps (our own).
+**How the definition helps.** No word can be added, so every word is within d − 1 changes of some codeword (our own). So the balls of radius d − 1 around codewords cover all qⁿ words (our own). Each ball has the same size, so the code size times that size is at least qⁿ, even with overlaps (our own).
 
 **Wikipedia:** [Gilbert–Varshamov bound](https://en.wikipedia.org/wiki/Gilbert%E2%80%93Varshamov_bound). It says: “since otherwise we could add x to the code whilst maintaining the code's minimum Hamming distance d”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Signed words yield Plotkin’s bound
 
@@ -1124,11 +1124,11 @@
 
 *True by definition.* MSC 94B65 (Bounds on codes). arXiv math.IT. Level 2: later undergraduate.
 
-**Definition.** Represent a binary word of length n by the vector with +1 for each zero and −1 for each one. Two words that differ at s positions then have dot product n − 2s, which is negative when s &gt; n/2.
+**Definition.** The signed word of a binary word of length n is the real vector with +1 for each zero and −1 for each one.
 
 **Problem.** For a binary code of length n with at least two words, let d be the smallest number of positions where two distinct words differ. If d &gt; n/2, the code size is at most 2d divided by 2d − n.
 
-**How the definition helps.** Distinct codewords have dot products at most n − 2d &lt; 0, yet the squared length of the sum of all M vectors is nonnegative (our own proof). Expanding gives 0 ≤ Mn + M(M − 1)(n − 2d), which rearranges to M ≤ 2d/(2d − n).
+**How the definition helps.** Two words that differ at s positions have signed words with dot product n − 2s. So distinct codewords have dot products at most n − 2d &lt; 0, yet the sum of all M signed words has nonnegative squared length (our own proof). Expanding gives 0 ≤ Mn + M(M − 1)(n − 2d), which rearranges to M ≤ 2d/(2d − n).
 
 **Wikipedia:** [Plotkin bound](https://en.wikipedia.org/wiki/Plotkin_bound). It says: “The bound is proved by bounding the quantity ∑\[(x,y) ∈ C², x ≠ y\] d(x,y) in two different ways.”
 
@@ -1150,7 +1150,7 @@
 
 **Wikipedia:** [Directed information](https://en.wikipedia.org/wiki/Directed_information). It says: “except one conditions on "past" and "present" symbols yⁱ rather than all symbols yⁿ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Collision bias bounds distance from uniform
 
@@ -1158,11 +1158,11 @@
 
 *True by definition.* MSC 94A17 (Measures of information, entropy), 94A60. arXiv cs.CR, cs.IT. Level 3: graduate.
 
-**Definition.** Choose h uniformly from a finite family of maps to m outputs, and, independently of h, draw X and X′ independently from one input law. The collision bias is ε = m·Pr\[h(X) = h(X′)\] − 1. For fixed h, with output probabilities pᵧ, m times the collision probability minus 1 is m·∑ (pᵧ − 1/m)².
+**Definition.** Choose h uniformly from a finite family of maps to m outputs, and, independently of h, draw X and X′ independently from one input law. The collision bias is ε = m·Pr\[h(X) = h(X′)\] − 1.
 
-**Problem.** The mean total variation distance from uniform, half the sum of the absolute differences of output probabilities, is at most ½ √ε.
+**Problem.** Averaged over h, the total variation distance of h(X) from uniform is at most ½√ε, where ε is the collision bias. Total variation distance is half the sum of the absolute differences of the output probabilities.
 
-**How the definition helps.** Cauchy–Schwarz bounds ∑ \|pᵧ − 1/m\| by the square root of m·∑ (pᵧ − 1/m)², which is the bias for that h (our own derivation). Averaging over h and using concavity of the square root gives the claim.
+**How the definition helps.** For fixed h with output probabilities pᵧ, m times the collision probability minus 1 equals m·∑ (pᵧ − 1/m)². Cauchy–Schwarz bounds ∑ \|pᵧ − 1/m\| by the square root of m·∑ (pᵧ − 1/m)², which is the bias for that h (our own derivation). Averaging over h and using concavity of the square root gives the claim.
 
 **nLab:** [collision entropy](https://ncatlab.org/nlab/show/collision+entropy). It says: “of the probability that two independent random variables, both described by p, will take the same value.”
 
@@ -1178,15 +1178,15 @@
 
 *True by definition.* MSC 94A17 (Measures of information, entropy), 60G10. arXiv cs.IT, math.PR. Level 3: graduate.
 
-**Definition.** For a finite-valued process X₁, X₂, …, define the entropy rate as the limit of hₙ = H(Xₙ ∣ X₁, …, Xₙ₋₁), the uncertainty of each new symbol given all earlier ones. For a stationary process, hₙ₊₁ is the uncertainty of the same kind of symbol given one more past symbol than hₙ.
+**Definition.** For a finite-valued process X₁, X₂, …, let hₙ = H(Xₙ ∣ X₁, …, Xₙ₋₁) be the entropy of Xₙ given all earlier symbols. The entropy rate of the process is the limit of hₙ, if the limit exists.
 
-**Problem.** For a stationary process on a finite set of symbols, the conditional entropies never increase and converge to a limit. The joint entropy per symbol tends to the same limit.
+**Problem.** For a stationary process on a finite set of symbols, the conditional entropies hₙ never increase, so the entropy rate exists. The joint entropy per symbol tends to the entropy rate.
 
 **How the definition helps.** Extra conditioning cannot raise entropy, so stationarity gives hₙ₊₁ ≤ H(Xₙ₊₁ ∣ X₂, …, Xₙ) = hₙ, and hₙ ≥ 0 makes the sequence converge (our own). By the chain rule, H(X₁, …, Xₙ)/n is the average of h₁, …, hₙ, so it has the same limit (our own).
 
 **Wikipedia:** [Entropy rate](https://en.wikipedia.org/wiki/Entropy_rate). It says: “For strongly stationary stochastic processes, the entropy rate equals the limit of that sequence”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Entropy power adds at fixed shape
 
@@ -1194,15 +1194,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 94A17 (Measures of information, entropy). arXiv math.IT. Level 3: graduate.
 
-**Definition.** The entropy power of a random vector X in ℝⁿ with finite differential entropy is the common variance of a Gaussian with independent equal-variance coordinates and the same entropy. For a Gaussian with covariance K, it equals the nth root of det K.
+**Definition.** Let X be a random vector in ℝⁿ with finite differential entropy. Its entropy power is the variance of each coordinate of the Gaussian with independent equal-variance coordinates and the same entropy.
 
 **Problem.** For independent Gaussian vectors with positive definite proportional covariances, the entropy power of their sum equals the sum of their entropy powers.
 
-**How the definition helps.** Covariances K and cK give entropy powers N and cN, because det(cK)<sup>(1/n)</sup> = c·det(K)<sup>(1/n)</sup> (our own calculation). Independence makes the sum Gaussian with covariance (1 + c)K, so its entropy power is (1 + c)N.
+**How the definition helps.** For a Gaussian with covariance K, the entropy power equals the nth root of det K. So covariances K and cK give entropy powers N and cN, because det(cK)<sup>(1/n)</sup> = c·det(K)<sup>(1/n)</sup> (our own calculation). Independence makes the sum Gaussian with covariance (1 + c)K, so its entropy power is (1 + c)N.
 
 **Wikipedia:** [Entropy power inequality](https://en.wikipedia.org/wiki/Entropy_power_inequality). It says: “In particular, N(X) = \|K\|¹⁄ⁿ when X is normally distributed with covariance matrix K.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Jensen–Shannon divergence as mutual information cannot exceed one bit
 
@@ -1264,15 +1264,15 @@
 
 *True by definition. Confidence: medium.* MSC 94A17 (Measures of information, entropy), 62B10. arXiv cs.IT, math.ST. Level 3: graduate.
 
-**Definition.** Given real functions f₁, …, fₙ and target means a₁, …, aₙ, let p\* have density proportional to exp(λ₁f₁ + ⋯ + λₙfₙ) with respect to a reference measure. Choose the coefficients so that p\* exists and each fⱼ has mean aⱼ. Its log density is a constant plus a combination of the fⱼ, so every density with the same means gives log p\* the same average (our own).
+**Definition.** Fix real functions f₁, …, fₙ, target means a₁, …, aₙ and a reference measure. The moment-matched exponential density p\*, taken with respect to the reference measure, is proportional to exp(λ₁f₁ + ⋯ + λₙfₙ). Its coefficients λⱼ are chosen so that p\* exists and each fⱼ has mean aⱼ under p\*.
 
-**Problem.** Among densities with those same finite means and finite entropy, p\* uniquely maximizes entropy, provided its entropy is finite. Here entropy means the average of minus the log density.
+**Problem.** Among densities with the target means and finite entropy, the moment-matched exponential density p\* uniquely maximizes entropy, provided its entropy is finite. Here entropy means the average of minus the log density.
 
-**How the definition helps.** Hence H(p\*) − H(q) = D(q‖p\*), the relative entropy of q from p\* (our own). Gibbs’ inequality makes this nonnegative, with equality only when q = p\* almost everywhere (our own).
+**How the definition helps.** Since log p\* is a constant plus a combination of the fⱼ, every density q with the same means gives log p\* the same average (our own). Hence H(p\*) − H(q) = D(q‖p\*), the relative entropy of q from p\* (our own). Gibbs’ inequality makes this nonnegative, with equality only when q = p\* almost everywhere (our own).
 
 **Wikipedia:** [Maximum entropy probability distribution](https://en.wikipedia.org/wiki/Maximum_entropy_probability_distribution). It says: “In the case of equality constraints, this theorem is proved with the calculus of variations and Lagrange multipliers.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Relative entropy by the Donsker–Varadhan formula cannot grow under maps
 
@@ -1280,11 +1280,11 @@
 
 *True by definition. Confidence: medium.* MSC 94A17 (Measures of information, entropy), 62B10. arXiv cs.IT, math.IT. Level 3: graduate.
 
-**Definition.** By the Donsker–Varadhan formula, the relative entropy of P from Q is the best score over real test functions f, where the score is the mean of f under P minus the log of the mean of eᶠ under Q. A test on the output of a map, composed with the map, is a test on the input with the same score.
+**Definition.** Let P and Q be laws on the same set. The score of a real test function f is the mean of f under P minus the log of the mean of eᶠ under Q. The Donsker–Varadhan formula defines the relative entropy of P from Q as the supremum of the score over all test functions.
 
 **Problem.** Applying the same map to two distributions on a finite set cannot increase their relative entropy.
 
-**How the definition helps.** So every score on the output is also a score on the input, and the output supremum is at most the input supremum (our own proof). The Donsker–Varadhan theorem says this supremum is the usual relative entropy.
+**How the definition helps.** A test function on the output of a map, composed with the map, is a test function on the input with the same score. So every score on the output is also a score on the input, and the output supremum is at most the input supremum (our own proof). The Donsker–Varadhan theorem says this supremum is the usual relative entropy.
 
 **Wikipedia:** [Kullback–Leibler divergence](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence). It says: “Donsker and Varadhan's variational formula”
 
@@ -1298,15 +1298,15 @@
 
 *True by definition. Confidence: medium.* MSC 94A17 (Measures of information, entropy). arXiv cs.IT. Level 3: graduate.
 
-**Definition.** For X drawn from a finite probability vector p, let F(t) = log 𝔼\[p(X)ᵗ\], a convex function with F(0) = 0. For t ≥ −1 and t ≠ 0, the Rényi entropy of order 1 + t is −F(t)/t, minus the slope of the chord of F from 0 to t. At order one it is −F′(0), the Shannon entropy.
+**Definition.** For X drawn from a finite probability vector p, let F(t) = log 𝔼\[p(X)ᵗ\], so that F(0) = 0. For t ≥ −1 and t ≠ 0, the Rényi entropy of order 1 + t is −F(t)/t. At order one it is −F′(0), the Shannon entropy.
 
 **Problem.** Rényi entropy does not increase as its order α ≥ 0 grows, with Shannon entropy at order one.
 
-**How the definition helps.** Hölder’s inequality makes F convex, so chord slopes from 0 increase with t and their negatives decrease (our own proof). The slope at zero gives Shannon entropy, which fits between them; the nLab states only the monotonicity.
+**How the definition helps.** Since F(0) = 0, the quotient F(t)/t is the slope of the chord of F from 0 to t. Hölder’s inequality makes F convex, so these slopes increase with t and their negatives decrease (our own proof). The slope F′(0) lies between the chord slopes for negative and positive t, so Shannon entropy fits at order one (our own).
 
 **nLab:** [Rényi entropy](https://ncatlab.org/nlab/show/R%C3%A9nyi+entropy). It says: “The Rényi entropy is an anti-monotone function in the order-parameter α”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Sufficiency preserves the information bottleneck
 
@@ -1314,7 +1314,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 94A17 (Measures of information, entropy), 68P30. arXiv cs.IT, math.IT. Level 3: graduate.
 
-**Definition.** A statistic S of X is sufficient for Y if Y depends on X only through S: the conditional law of Y given X is a function of S. For each target r, the bottleneck seeks the least I(U; X) among representations U drawn from X alone with I(U; Y) ≥ r.
+**Definition.** A statistic S of X is sufficient for Y if Y depends on X only through S. That is, the conditional law of Y given X is a function of S. For each target r, the information bottleneck is the least I(U; X) among representations U drawn from X alone with I(U; Y) ≥ r.
 
 **Problem.** For finite variables, replacing X by a sufficient statistic S leaves the information bottleneck trade-off with Y unchanged.
 
@@ -1332,11 +1332,11 @@
 
 *True by definition. Confidence: medium.* MSC 94A17 (Measures of information, entropy), 60F10. arXiv cs.IT, math.PR. Level 3: graduate.
 
-**Definition.** By the Donsker–Varadhan formula, relative entropy D(P‖Q) is the supremum of ∫g dP − log ∫eᵍ dQ over bounded measurable functions g. Each term is linear in P and convex in Q, and it is continuous under weak convergence when g is also continuous (our own).
+**Definition.** By the Donsker–Varadhan formula, relative entropy D(P‖Q) is the supremum of ∫g dP − log ∫eᵍ dQ over bounded measurable functions g.
 
 **Problem.** Relative entropy is jointly convex in P and Q. On a complete separable metric space it is also lower semicontinuous under weak convergence: the value at the limit is at most the lower limit of the values.
 
-**How the definition helps.** A supremum of jointly convex functions is jointly convex, and a supremum of continuous functions is lower semicontinuous (our own). On a complete separable metric space, bounded continuous g already give the full supremum (our own).
+**How the definition helps.** Each term in the supremum is linear in P and convex in Q, and continuous under weak convergence when g is continuous (our own). A supremum of jointly convex functions is jointly convex, and a supremum of continuous functions is lower semicontinuous (our own). On a complete separable metric space, bounded continuous g already give the full supremum (our own).
 
 **Wikipedia:** [F-divergence](https://en.wikipedia.org/wiki/F-divergence), [Kullback–Leibler divergence](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence). It says: “D<sub>KL</sub>(P; Q) = sup<sub>g</sub> E<sub>P</sub>\[g(X)\] − ln E<sub>Q</sub>\[e<sup>g(X)</sup>\].”
 
@@ -1352,15 +1352,15 @@
 
 *True by definition.* MSC 94A17 (Measures of information, entropy), 62B10. arXiv cs.IT, math.ST. Level 3: graduate.
 
-**Definition.** For a convex f on the positive reals with f(1) = 0, the f-divergence of densities p and q integrates q·f(p/q). Where exactly one density vanishes it uses the one-sided limit, and where both vanish it uses zero. The integrand (p, q) ↦ q·f(p/q) is jointly convex (our own).
+**Definition.** For a convex f on the positive reals with f(1) = 0, the f-divergence of densities p and q integrates q·f(p/q). Where exactly one density vanishes it uses the one-sided limit, and where both vanish it uses zero.
 
 **Problem.** Mix two pairs (P₁, Q₁) and (P₂, Q₂) using the same weight λ between 0 and 1 for the first pair. The divergence of the mixed pair is at most λD(P₁‖Q₁) + (1 − λ)D(P₂‖Q₂).
 
-**How the definition helps.** Mixing the two pairs mixes p and q at every point, so the pointwise convexity of the integrand survives integration. Where both densities are positive, the mixed ratio averages the two ratios with weights given by their shares of the mixed denominator, so convexity of f gives the inequality (our own).
+**How the definition helps.** Mixing the two pairs mixes p and q at every point, and the integrand (p, q) ↦ q·f(p/q) is jointly convex (our own). So the inequality holds at every point and survives integration. The integrand is jointly convex because, where both densities are positive, the mixed ratio is an average of the two ratios (our own). The weights are the shares of the mixed denominator, so convexity of f gives the inequality (our own).
 
 **Wikipedia:** [F-divergence](https://en.wikipedia.org/wiki/F-divergence). It says: “This follows from the convexity of the mapping (p,q) ↦ q f(p/q) on ℝ₊².”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The supremum over partitions gives coarser information no more entropy
 
@@ -1368,15 +1368,15 @@
 
 *True by definition.* MSC 94A17 (Measures of information, entropy), 28D20. arXiv cs.IT, math.PR. Level 3: graduate.
 
-**Definition.** The entropy of a σ-algebra on a probability space with law μ is the supremum of −∑ μ(A) log μ(A) over its finite partitions into events, with zero-probability parts counting zero. A smaller σ-algebra has fewer such partitions (our own).
+**Definition.** The entropy of a σ-algebra on a probability space with law μ is a supremum over its finite partitions into events. The quantity for a partition is −∑ μ(A) log μ(A) over its parts A, where parts of probability zero count zero.
 
 **Problem.** A smaller σ-algebra has at most the entropy of a larger one on the same probability space. Thus H(f(Y)) ≤ H(Y) for any measurable f, with each variable’s entropy taken for the events it determines.
 
-**How the definition helps.** A supremum over fewer partitions cannot be larger (our own). Every event determined by f(Y) is determined by Y, so H(f(Y)) ≤ H(Y) (our own).
+**How the definition helps.** Every finite partition into events of the smaller σ-algebra is also one for the larger, so the supremum over fewer partitions cannot be larger (our own). Every event determined by f(Y) is determined by Y, so H(f(Y)) ≤ H(Y) (our own).
 
 **nLab:** [entropy](https://ncatlab.org/nlab/show/entropy). It says: “the entropy is the supremum, over all ways of expressing X as an internal disjoint union of finitely many elements of the σ-algebra M”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tree factors simplify distribution matching
 
@@ -1384,7 +1384,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 94A17 (Measures of information, entropy). arXiv math.IT. Level 3: graduate.
 
-**Definition.** A tree model on a rooted spanning tree multiplies the root probability by one conditional probability per child, given its parent. Its log probability is therefore a sum with one term for the root and one term per edge.
+**Definition.** A tree model for a joint law of several variables uses a rooted tree whose vertices are the variables. It multiplies the root probability by one conditional probability per child, given its parent. Its log probability is therefore a sum with one term for the root and one term per edge.
 
 **Problem.** For a finite joint law, a tree of maximum total pairwise mutual information minimizes relative entropy from the original law to the model. The model uses the original root and conditional probabilities.
 
@@ -1420,11 +1420,11 @@
 
 *True by definition.* MSC 94A24 (Coding theorems (Shannon theory)), 05C50. arXiv cs.IT, math.CO. Level 3: graduate.
 
-**Definition.** An orthonormal representation of a finite graph gives each vertex i a real unit vector uᵢ, with nonadjacent vertices getting orthogonal vectors. The Lovász number θ is the least value of maxᵢ 1/(c·uᵢ)² over such representations and unit vectors c. So in an optimal representation every uᵢ has squared overlap at least 1/θ with c.
+**Definition.** An orthonormal representation of a finite graph gives each vertex i a real unit vector uᵢ, with nonadjacent vertices getting orthogonal vectors. The Lovász number θ is the least value of maxᵢ 1/(c·uᵢ)² over such representations and unit vectors c.
 
 **Problem.** Let G be the confusability graph of a channel, with edges between symbols the channel can confuse. Its Shannon capacity, the best number of distinguishable symbols per use, is at most the Lovász number.
 
-**How the definition helps.** Distinct codewords differ in a coordinate with nonadjacent symbols, so their tensor vectors are orthogonal (our own explanation of Lovász’s proof). Each has squared overlap at least θ⁻ⁿ with the tensor power of c, and Bessel’s inequality caps the total at one, giving at most θⁿ codewords.
+**How the definition helps.** In an optimal representation, every uᵢ has squared overlap at least 1/θ with c. Distinct codewords of length n differ in a coordinate with nonadjacent symbols, so the tensor products of their vectors are orthogonal (our own explanation of Lovász’s proof). Each has squared overlap at least θ⁻ⁿ with the tensor power of c, and Bessel’s inequality caps the total at one. So there are at most θⁿ codewords.
 
 **Wikipedia:** [Lovász number](https://en.wikipedia.org/wiki/Lov%C3%A1sz_number). It says: “the Lovász number provides an upper bound on the Shannon capacity of graph”
 
@@ -1438,11 +1438,11 @@
 
 *True by definition. Confidence: medium.* MSC 94A24 (Coding theorems (Shannon theory)), 05C69. arXiv cs.IT, math.CO. Level 3: graduate.
 
-**Definition.** Join two channel inputs when they can produce a common output. In the nth strong power, distinct words are joined when every position holds equal or joined symbols, and a zero-error code is an independent set, a set with no joined pair. Placing any word of one code before any word of another gives a code of the summed length.
+**Definition.** The confusability graph G of a channel joins two inputs when they can produce a common output. Its nth strong power Gⁿ joins two distinct words of length n when every position holds equal or joined symbols. A zero-error code of length n is an independent set of Gⁿ, a set with no joined pair.
 
-**Problem.** For a memoryless channel with finite input and output sets, the zero-error rate (1/n) log α(Gⁿ) converges as n grows. Here α(Gⁿ) is the largest size of a code of length n.
+**Problem.** For a memoryless channel with finite input and output sets, the zero-error rate (1/n) log α(Gⁿ) converges as n grows. Here α(Gⁿ) is the largest size of a zero-error code of length n.
 
-**How the definition helps.** So α(Gᵃ⁺ᵇ) ≥ α(Gᵃ)α(Gᵇ), and Fekete’s lemma makes (1/n) log α(Gⁿ) converge to its supremum (our own argument). The rates are bounded by the log of the number of inputs.
+**How the definition helps.** Putting any word of one zero-error code before any word of another gives a zero-error code of the summed length. So α(Gᵃ⁺ᵇ) ≥ α(Gᵃ)α(Gᵇ), and Fekete's lemma makes (1/n) log α(Gⁿ) converge to its supremum (our own argument). The rates are bounded by the log of the number of inputs.
 
 **Wikipedia:** [Shannon capacity of a graph](https://en.wikipedia.org/wiki/Shannon_capacity_of_a_graph). It says: “the graph representing the length-two codewords and their confusable pairs is G ⊠ G”
 
@@ -1456,11 +1456,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 94A29 (Source coding), 68P30. arXiv cs.IT, math.IT. Level 3: graduate.
 
-**Definition.** In a confusion graph, two source symbols are joined if the decoder must tell them apart. Two sequences are joined if their symbols are joined in at least one position, and an independent set is a class with no joined pair. So a set of sequences is independent exactly when, in each position, the symbols it uses form an independent set.
+**Definition.** In a confusion graph, two source symbols are joined if the decoder must tell them apart. Two sequences of equal length are joined if their symbols are joined in at least one position. An independent set is a set of symbols, or of sequences, with no joined pair.
 
 **Problem.** Every maximal independent set of the sequence confusion graph is a product of maximal independent sets of the symbol confusion graph.
 
-**How the definition helps.** A maximal independent set lies inside the product of its projections, which is independent, so maximality makes them equal (our own proof). If a projection could grow, the product would grow too, so each projection is maximal.
+**How the definition helps.** A set of sequences is independent exactly when, in each position, the symbols it uses form an independent set. So a maximal independent set lies inside the product of its projections, which is independent, and maximality makes them equal (our own proof). If a projection could grow, the product would grow too, so each projection is maximal.
 
 **Paper or page:** [Information Leakage in Zero-Error Source Coding: A Graph-Theoretic Perspective](https://arxiv.org/abs/2102.01908v1). It says: “Consider any maximal independent set T ∈ 𝓘ₘₐₓ(Γₜ). We have T = T₁ × T₂ × ⋯ × Tₜ”
 
@@ -1474,15 +1474,15 @@
 
 *True by definition. Confidence: low.* MSC 94A29 (Source coding), 94A45. arXiv cs.IT. Level 3: graduate.
 
-**Definition.** A complete dictionary is the set of root-to-leaf words of a finite tree in which every internal node has one child for each source symbol. Its mean phrase length is the sum of the probabilities of its internal nodes (our own), so splitting a leaf adds that leaf's probability.
+**Definition.** A complete dictionary is the set of root-to-leaf words of a finite tree in which every internal node has one child for each source symbol. Splitting a leaf gives it one child for each source symbol. The mean phrase length is the expected length of a dictionary word, where a word's probability is the product of its symbols' probabilities.
 
 **Problem.** Take a memoryless source with at least two symbols, all of positive probability. Among complete dictionaries of the same size, the one built by always splitting the most probable leaf has the largest mean phrase length.
 
-**How the definition helps.** Each split adds the same number of leaves, so the dictionary size fixes the number of splits. A node is never more probable than its ancestor, so the most probable unsplit node is always a leaf, and greedy splitting collects the largest possible sum (our own proof).
+**How the definition helps.** The mean phrase length is the sum of the probabilities of the internal nodes (our own), so splitting a leaf adds that leaf's probability. Each split adds the same number of leaves, so the dictionary size fixes the number of splits. A node is never more probable than its ancestor, so the most probable unsplit node is always a leaf. So greedy splitting collects the largest possible sum (our own proof).
 
 **Wikipedia:** [Tunstall coding](https://en.wikipedia.org/wiki/Tunstall_coding). It says: “The dictionary in question, D, is constructed as a tree of probabilities, in which each edge is associated to a letter from the input alphabet.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Test channels make rate distortion convex
 
@@ -1490,15 +1490,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 94A34 (Rate-distortion theory in information and communication theory). arXiv math.IT, cs.IT. Level 3: graduate.
 
-**Definition.** Fix a source distribution and a distortion cost for each pair of source symbol and reproduction. A test channel gives each source symbol a probability distribution on reproductions, so mixing two test channels mixes their mean distortions linearly. The rate–distortion function at D is the least mutual information between source and reproduction over test channels with mean distortion at most D.
+**Definition.** Fix a source distribution and a distortion cost for each pair of source symbol and reproduction. A test channel gives each source symbol a probability distribution on reproductions. The rate–distortion function at D is the least mutual information between source and reproduction over test channels with mean distortion at most D.
 
 **Problem.** For a finite source and a finite reproduction alphabet, the rate–distortion function is convex on its feasible distortion range.
 
-**How the definition helps.** Mix optimal test channels for D₁ and D₂ with weights t and 1 − t; the mix has mean distortion tD₁ + (1 − t)D₂. Mutual information is convex in the channel for a fixed input law, so the mix needs at most the mixed information (our own proof). The rate–distortion theorem makes this minimum the best rate for long blocks.
+**How the definition helps.** Mix optimal test channels for D₁ and D₂ with weights t and 1 − t. Mean distortion is linear in the test channel, so the mix has mean distortion at most tD₁ + (1 − t)D₂. Mutual information is convex in the channel for a fixed source distribution, so the mix has at most the mixed mutual information (our own proof).
 
 **Wikipedia:** [Rate–distortion theory](https://en.wikipedia.org/wiki/Rate%E2%80%93distortion_theory). It says: “monotonically decreasing convex (U) function and thus the shape for the function in the examples is typical”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unital channels cannot lower entropy
 
@@ -1506,7 +1506,7 @@
 
 *Rules out counterexamples.* MSC 94A40 (Channel models (including quantum) in information and communication theory), 94A17. arXiv cs.IT, quant-ph. Level 3: graduate.
 
-**Definition.** A quantum channel is a linear map on matrices that sends density matrices, positive semidefinite matrices of trace one, to density matrices, even when tensored with the identity on any auxiliary system. On a finite-dimensional space it is unital if it fixes the maximally mixed state, the one whose eigenvalues are all equal.
+**Definition.** A density matrix is a positive semidefinite n-by-n matrix of trace one. A quantum channel is a linear map that sends density matrices to density matrices, even when tensored with the identity on any auxiliary system. It is unital if it fixes the maximally mixed state, the density matrix whose eigenvalues are all equal.
 
 **Problem.** A finite-dimensional unital quantum channel cannot decrease the Shannon entropy of the eigenvalues of a density matrix.
 
@@ -1524,15 +1524,15 @@
 
 *True by definition. Confidence: medium.* MSC 94A60 (Cryptography), 68P25. arXiv cs.CR, cs.CC. Level 3: graduate.
 
-**Definition.** A length-doubling pseudorandom generator is an efficient map from n-bit seeds to 2n-bit strings that fools every probabilistic polynomial-time test: the test's acceptance probabilities on the output of a uniform seed and on a uniform 2n-bit string differ negligibly in n. Only 2ⁿ of the 2²ⁿ strings can have a seed.
+**Definition.** A length-doubling pseudorandom generator is an efficient map from n-bit seeds to 2n-bit strings that fools every probabilistic polynomial-time test. It fools a test if the test's acceptance probabilities on the output of a uniform seed and on a uniform 2n-bit string differ negligibly. Negligibly means by less than one over any polynomial in n, for all large n.
 
-**Problem.** Such a generator is a one-way function. That is, no efficient algorithm finds a seed for its output with non-negligible probability.
+**Problem.** Every length-doubling pseudorandom generator is a one-way function. That is, no efficient algorithm, given the output of a uniform seed, finds a seed for that output with non-negligible probability.
 
-**How the definition helps.** An inverter gives a test that accepts when the inverter's proposed seed really generates the string. On generated strings this test succeeds as often as inversion, but on uniform strings at most 2⁻ⁿ, since at most 2ⁿ strings have seeds. Pseudorandomness forces the gap, and so the inversion success, to be negligible (our own proof).
+**How the definition helps.** An inverter gives a test that accepts when the inverter's proposed seed really generates the string. On generated strings this test accepts as often as inversion succeeds. On uniform strings it accepts with probability at most 2⁻ⁿ, since at most 2ⁿ of the 2²ⁿ strings have seeds. Pseudorandomness forces the gap, and so the inversion success, to be negligible (our own proof).
 
 **Wikipedia:** [Pseudorandom generator](https://en.wikipedia.org/wiki/Pseudorandom_generator). It says: “The pseudorandom generator theorem shows that cryptographically secure pseudorandom generators exist if and only if one-way functions exist.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Hard-core bits defined by indistinguishability extend one-way permutations into generators
 
@@ -1540,15 +1540,15 @@
 
 *True by definition. Confidence: medium.* MSC 94A60 (Cryptography), 68P25. arXiv cs.CR, cs.CC. Level 3: graduate.
 
-**Definition.** An efficiently computable bit b is hard-core for f if, for uniform n-bit X, no probabilistic polynomial-time test can tell (f(X), b(X)) from (f(X), B), with B an independent fair bit, except with negligible advantage in n.
+**Definition.** Let f be a function on n-bit strings, X a uniform n-bit string and B an independent fair bit. An efficiently computable bit b(x) is hard-core for f if no probabilistic polynomial-time test tells (f(X), b(X)) from (f(X), B) with non-negligible advantage. A pseudorandom generator is an efficient map to longer strings whose output on a uniform seed no such test tells from a uniform string.
 
-**Problem.** Let f be a length-preserving one-way permutation with hard-core bit b. Then x ↦ (f(x), b(x)) is a pseudorandom generator that stretches by one bit.
+**Problem.** Let f be a one-way permutation of the n-bit strings, easy to compute and hard to invert, with hard-core bit b. Then x ↦ (f(x), b(x)) is a pseudorandom generator that stretches by one bit.
 
 **How the definition helps.** A permutation sends uniform X to uniform f(X), so (f(X), B) is a uniform string of n + 1 bits. The hard-core definition says exactly that the generator output (f(X), b(X)) cannot be told from it (our own proof).
 
 **Wikipedia:** [Hard-core predicate](https://en.wikipedia.org/wiki/Hard-core_predicate). It says: “Hard-core predicates give a way to construct a pseudorandom generator from any one-way permutation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Indistinguishability makes semantic security provable for real ciphers
 
@@ -1556,11 +1556,11 @@
 
 *True by definition.* MSC 94A60 (Cryptography), 68P25. arXiv cs.CR. Level 3: graduate.
 
-**Definition.** A public-key scheme is indistinguishable if no probabilistic polynomial-time adversary, given a fresh public key, can choose two equal-length messages and then guess which one a fresh encryption hides, chosen by an independent fair bit, with success probability more than negligibly different from one half.
+**Definition.** A public-key scheme is indistinguishable if no probabilistic polynomial-time adversary wins this game with probability more than negligibly different from one half. The adversary gets a fresh public key and chooses two equal-length messages. It then sees a fresh encryption of one of them, chosen by a fair coin, and guesses which one.
 
 **Problem.** Semantic security, which says that a ciphertext reveals no partial information about its message beyond what prior information gives, is equivalent to indistinguishability. So a proof that the guessing game is hard for a scheme shows that the scheme hides all partial information.
 
-**How the definition helps.** Goldwasser and Micali's equivalence theorem reduces semantic security, a statement about all partial information, to this one two-message game. One game is far easier to check against a real cipher than a condition over all functions of the message.
+**How the definition helps.** Which of two messages was encrypted is itself partial information, so semantic security gives indistinguishability (our own summary). Conversely, an adversary that learns more from a real ciphertext than from an encryption of a fixed message tells those two messages apart (our own summary). This is Goldwasser and Micali's equivalence theorem. One game is far easier to check against a real cipher than a condition over all functions of the message.
 
 **Wikipedia:** [Semantic security](https://en.wikipedia.org/wiki/Semantic_security). It says: “This latter definition is more common than the original definition of semantic security because it better facilitates proving the security of practical cryptosystems.”
 
@@ -1574,7 +1574,7 @@
 
 *True by definition.* MSC 94A60 (Cryptography), 68Q15. arXiv cs.CR, cs.CC. Level 3: graduate.
 
-**Definition.** A function μ on the natural numbers is negligible if it eventually falls below one over every positive polynomial: for each positive polynomial p, \|μ(n)\| &lt; 1/p(n) for all large n.
+**Definition.** A function μ on the natural numbers is negligible if it eventually falls below one over every positive polynomial. That is, for each positive polynomial p, \|μ(n)\| &lt; 1/p(n) for all large n.
 
 **Problem.** If μ is negligible and p is a positive polynomial, then p(n)μ(n) is negligible. So an attack repeated polynomially many times still succeeds only with negligible probability.
 
@@ -1592,11 +1592,11 @@
 
 *True by definition.* MSC 94A60 (Cryptography), 68Q15. arXiv cs.CR, cs.CC. Level 3: graduate.
 
-**Definition.** A family of distributions on bit strings of polynomial length in a security parameter n passes the next-bit test if no probabilistic polynomial-time predictor, given a uniform random prefix length i and the first i sampled bits, guesses bit i + 1 with probability more than negligibly above one half.
+**Definition.** Take a family of distributions on bit strings whose length is polynomial in a security parameter n. A predictor gets a uniformly random prefix length i and the first i bits of a sampled string, and guesses bit i + 1. The family passes the next-bit test if every probabilistic polynomial-time predictor is right with probability at most negligibly above one half.
 
-**Problem.** A family of bit strings that passes the next-bit test also passes Yao's test. So no efficient algorithm can tell it from truly random strings.
+**Problem.** A family that passes the next-bit test also passes Yao's test. That is, no probabilistic polynomial-time algorithm can tell its strings from uniform strings, except with negligible advantage.
 
-**How the definition helps.** Yao's hybrid argument interpolates between the family and uniform strings: hybrid i keeps the first i sampled bits and makes the rest uniform. A test that tells the two ends apart must tell some adjacent hybrids apart, and that test becomes a next-bit predictor at a random prefix length, losing at most a polynomial factor (our own summary).
+**How the definition helps.** Yao's hybrid argument interpolates between the family and uniform strings: hybrid i keeps the first i sampled bits and makes the rest uniform. A test that tells the two ends apart must tell some adjacent hybrids apart (our own summary). Adjacent hybrids differ in one bit, so the test becomes a next-bit predictor at a random prefix length, and loses at most a polynomial factor (our own summary).
 
 **Wikipedia:** [Next-bit test](https://en.wikipedia.org/wiki/Next-bit_test). It says: “The next-bit test is a particular case of Yao's test for random sequences, and passing it is therefore a necessary condition for passing Yao's test. However, it has also been shown a sufficient condition by Yao.”
 
@@ -1610,11 +1610,11 @@
 
 *True by definition. Confidence: medium.* MSC 94A60 (Cryptography), 68P25. arXiv cs.CR. Level 3: graduate.
 
-**Definition.** A public-key scheme has single-challenge security if no probabilistic polynomial-time adversary, given a fresh public key, can choose two equal-length messages and guess which one a single fresh encryption hides, chosen by an independent fair bit, with more than negligible advantage. Anyone who holds the public key can make further encryptions alone.
+**Definition.** A public-key scheme has single-challenge indistinguishability if no probabilistic polynomial-time adversary wins this game with more than negligible advantage. The adversary gets a fresh public key and chooses two equal-length messages. It then sees one fresh encryption of one of them, chosen by a fair coin, and guesses which one.
 
-**Problem.** Single-challenge indistinguishability implies indistinguishability for polynomially many challenges under the same public key. Each encryption uses fresh independent randomness.
+**Problem.** For a public-key scheme, single-challenge indistinguishability implies indistinguishability for polynomially many challenges under the same public key. Each encryption uses fresh independent randomness.
 
-**How the definition helps.** Switch the hidden message in one challenge at a time; a reduction plants the real challenge at a random switch and encrypts the other challenges itself with the public key and fresh randomness. A non-negligible total gap across polynomially many switches then gives a non-negligible single-challenge advantage (our own hybrid proof).
+**How the definition helps.** Anyone who holds the public key can make further encryptions alone. So switch the hidden message in one challenge at a time. A reduction plants the real challenge at a random switch and encrypts the other challenges itself. A non-negligible total gap across polynomially many switches then gives a non-negligible single-challenge advantage (our own hybrid proof).
 
 **Wikipedia:** [Ciphertext indistinguishability](https://en.wikipedia.org/wiki/Ciphertext_indistinguishability). It says: “an adversary will be unable to distinguish pairs of ciphertext based on the message that they encrypt.”
 
@@ -1628,11 +1628,11 @@
 
 *True by definition.* MSC 94A60 (Cryptography), 68Q10. arXiv cs.CR, cs.CC. Level 3: graduate.
 
-**Definition.** A proof is witness indistinguishable if, for every efficient verifier, every true instance, every two valid witnesses and every auxiliary input, the verifier's views are computationally indistinguishable whichever witness the prover uses.
+**Definition.** A witness for a true statement is a string that lets the prover prove it. A proof is witness indistinguishable if the verifier's view is computationally indistinguishable whichever of two valid witnesses the prover uses. This must hold for every efficient verifier, every true statement and every auxiliary input, a string the verifier holds beforehand.
 
-**Problem.** Witness indistinguishability survives polynomially many parallel repetitions with independent prover randomness. Zero knowledge does not always survive parallel repetition.
+**Problem.** Witness indistinguishability survives polynomially many parallel repetitions with independent prover randomness. Zero knowledge, which asks that the verifier's view can be simulated without the prover, does not always survive parallel repetition.
 
-**How the definition helps.** Change the witness in one parallel copy at a time; a verifier that holds both witnesses as auxiliary input can run the other copies itself, so a non-negligible overall gap would distinguish one copy (our own summary of Feige and Shamir). Zero knowledge has no such hybrid, and Goldreich and Krawczyk give a protocol whose parallel repetition is not zero knowledge (our own attribution).
+**How the definition helps.** Change the witness in one parallel copy at a time. A verifier that holds both witnesses as auxiliary input can run the other copies itself. So a non-negligible overall gap would distinguish one copy (our own summary of Feige and Shamir). Zero knowledge has no such hybrid, and Goldreich and Krawczyk give a protocol whose parallel repetition is not zero knowledge (our own attribution).
 
 **Wikipedia:** [Witness-indistinguishable proof](https://en.wikipedia.org/wiki/Witness-indistinguishable_proof). It says: “Unlike zero-knowledge proofs, they remain secure when multiple proofs are being performed in parallel.”
 
@@ -1646,7 +1646,7 @@
 
 *True by definition. Confidence: medium.* MSC 94A60 (Cryptography), 68Q10. arXiv cs.CR, cs.CC. Level 3: graduate.
 
-**Definition.** A proof is zero knowledge with auxiliary input if, for each probabilistic polynomial-time verifier, some efficient simulator, given the true statement and the verifier's auxiliary string (its prior knowledge), outputs something computationally indistinguishable from the verifier's real view, for every true statement and auxiliary string.
+**Definition.** A proof is zero knowledge with auxiliary input if each probabilistic polynomial-time verifier has an efficient simulator. The simulator gets the true statement and the verifier's auxiliary string, which is its prior knowledge. Its output must be computationally indistinguishable from the verifier's real view, for every true statement and auxiliary string.
 
 **Problem.** If a proof is zero knowledge with auxiliary input, then running it polynomially many times in sequence is still zero knowledge.
 
@@ -1664,7 +1664,7 @@
 
 *True by definition.* MSC 94A62 (Authentication, digital signatures and secret sharing), 94A60. arXiv cs.CR. Level 3: graduate.
 
-**Definition.** A key table gives each key-message pair a set of allowed outputs, all of one positive size, with disjoint sets for different messages under the same key. It is equitably ordered when every output is allowed by equally many keys for each message.
+**Definition.** A key table gives each pair of a key and a message a set of allowed outputs, all of one positive size. Under one key, different messages have disjoint sets. The table is equitably ordered when every output is allowed by equally many keys for each message.
 
 **Problem.** Choose the key uniformly and independently of the message, and the output uniformly from its set. If the table is equitably ordered, the output is independent of the message.
 
@@ -1682,15 +1682,15 @@
 
 *True by definition. Confidence: medium.* MSC 94A62 (Authentication, digital signatures and secret sharing), 94A17. arXiv cs.CR, cs.IT. Level 3: graduate.
 
-**Definition.** A perfect threshold scheme with threshold k, where 1 ≤ k ≤ n, splits a secret S into n shares so that any k shares determine S, H(S ∣ A) = 0, while any fewer than k shares reveal nothing, H(S ∣ A) = H(S).
+**Definition.** A perfect threshold scheme with threshold k splits a random secret S into n shares, where 1 ≤ k ≤ n. Any set A of k shares determines S, which means that the conditional entropy H(S ∣ A) is zero. Any set A of fewer than k shares reveals nothing, which means that H(S ∣ A) = H(S).
 
 **Problem.** In a perfect threshold scheme with finitely many values, every share has entropy at least the entropy of the secret.
 
-**How the definition helps.** Take any share X and a collection A of k − 1 other shares: adding X lowers the secret's conditional entropy from H(S) to zero, so X must carry all of it. Formally H(S) = I(S; X ∣ A) ≤ H(X ∣ A) ≤ H(X) (our own proof).
+**How the definition helps.** Take any share X and a set A of k − 1 other shares. Adding X to A lowers the conditional entropy of the secret from H(S) to zero, so X must carry all of it. Formally H(S) = I(S; X ∣ A) ≤ H(X ∣ A) ≤ H(X) (our own proof).
 
 **Wikipedia:** [Secret sharing](https://en.wikipedia.org/wiki/Secret_sharing). It says: “Each share of the secret must be at least as large as the secret itself.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Pseudorandom functions defined by oracle tests give secure message authentication codes
 
@@ -1698,9 +1698,9 @@
 
 *True by definition. Confidence: medium.* MSC 94A62 (Authentication, digital signatures and secret sharing), 94A60. arXiv cs.CR. Level 3: graduate.
 
-**Definition.** A pseudorandom function family is a family of efficiently computable keyed functions, with common finite input and output sets at each security parameter, that no probabilistic polynomial-time test with adaptively chosen oracle queries can tell from a uniformly random function, except with negligible advantage.
+**Definition.** A pseudorandom function family is a family of efficiently computable keyed functions, with common finite input and output sets at each security parameter. An oracle test is a probabilistic polynomial-time algorithm that queries a function at inputs of its choice. No oracle test can tell a function with a uniform key from a uniformly random function, except with negligible advantage.
 
-**Problem.** Tag each message with the function value, using tags long enough that guessing one is negligible. Then no efficient attacker who may request tags of chosen messages produces a valid tag for a new message, except with negligible probability.
+**Problem.** Tag each message with the value of a secretly keyed pseudorandom function, whose output set is so large that one over its size is negligible. Then no efficient attacker who may request tags of chosen messages produces a valid tag for a new message, except with negligible probability.
 
 **How the definition helps.** A forger becomes an oracle test: answer its tag requests with the oracle, then check its tag on the fresh message. Against a random function that fresh tag is uniform and independent, so the test passes with probability one over the number of tags. Pseudorandomness changes this by at most a negligible amount (our own reduction).
 
@@ -1717,11 +1717,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 94B05 (Linear codes (general theory)). arXiv math.IT. Level 3: graduate.
 
-**Definition.** The weight enumerator of a binary code sums, over its words, the monomial with a factor x for each zero and a factor y for each one. Each monomial is a product of one-bit factors, so a Fourier transform over binary words acts on each bit separately.
+**Definition.** The weight enumerator of a binary code is a polynomial in x and y, the sum of one monomial for each word of the code. The monomial of a word has a factor x for each zero bit and a factor y for each one bit.
 
-**Problem.** For a binary linear code C, substitute x + y and x − y for the respective variables in its weight enumerator. Dividing by \|C\| gives the enumerator of the dual, the words orthogonal to every word of C.
+**Problem.** For a binary linear code C, substitute x + y for x and x − y for y in its weight enumerator, then divide by \|C\|. The result is the weight enumerator of the dual code, the set of words orthogonal to every word of C.
 
-**How the definition helps.** Average the sign (−1)<sup>(u·v)</sup> over u in C: by character orthogonality it is one when v is in the dual and zero otherwise. Weight each v by its monomial and sum over v first; the sum factors bit by bit, giving x + y where u has a zero and x − y where u has a one (our own proof).
+**How the definition helps.** Each monomial is a product of one-bit factors, so a sum of monomials over all binary words factors bit by bit. Average the sign (−1)<sup>(u·v)</sup> over u in C: the average is one when v is in the dual and zero otherwise. Weight each v by its monomial and sum over v first, for fixed u. The sum factors into x + y where u has a zero and x − y where u has a one (our own proof).
 
 **Wikipedia:** [Enumerator polynomial](https://en.wikipedia.org/wiki/Enumerator_polynomial). It says: “W(C⊥;x,y) = (1/\|C\|) W(C;y−x,y+x).”
 
@@ -1737,15 +1737,15 @@
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)). arXiv cs.IT. Level 3: graduate.
 
-**Definition.** RM(r, m) is the binary code of value tables of polynomials of degree at most r over the two-element field, evaluated at all 2ᵐ points of the binary cube in a fixed order. A dot product of two such tables is the sum over the cube of the product polynomial, and a monomial that misses a variable sums to zero there.
+**Definition.** The Reed–Muller code RM(r, m) is a binary code of length 2ᵐ. Its words are the value tables of the polynomials in m variables of degree at most r over the two-element field. A value table lists the values at all 2ᵐ points of the binary cube in a fixed order.
 
 **Problem.** For 0 ≤ r &lt; m, the dual of RM(r, m) is RM(m − r − 1, m). The dual is the set of words orthogonal to every codeword.
 
-**How the definition helps.** Degrees at most r and m − r − 1 give a product of degree at most m − 1, so every monomial misses a variable and the codes are orthogonal (our own proof). Squarefree monomials give bases, and complementing variable sets shows that the two dimensions add to 2ᵐ. So orthogonality becomes equality with the dual.
+**How the definition helps.** The dot product of two value tables is the sum over the cube of the product polynomial. The product of polynomials from the two codes has degree below m, so each of its monomials misses a variable. Such a monomial sums to zero over the cube, because the two values of the missing variable cancel, so the codes are orthogonal (our own proof). Squarefree monomials give bases, and complementing variable sets shows that the two dimensions add to 2ᵐ, so each code is the dual of the other.
 
 **Wikipedia:** [Reed–Muller code](https://en.wikipedia.org/wiki/Reed%E2%80%93Muller_code). It says: “The dual code to RM(r,m) is RM(m-r-1,m).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Consecutive roots bound BCH distance
 
@@ -1753,15 +1753,15 @@
 
 *True by definition.* MSC 94B15 (Cyclic codes), 94B65. arXiv cs.IT, math.IT. Level 3: graduate.
 
-**Definition.** A narrow-sense BCH code of length n over a finite field is the set of words whose polynomials, with the symbols as coefficients, vanish at α, α², …, α<sup>(d−1)</sup>, where α has multiplicative order n in that field or a larger one.
+**Definition.** Let α be an element of multiplicative order n in a finite field F or in a larger field. Read a word of length n over F as a polynomial, with its symbols as coefficients. The narrow-sense BCH code of designed distance d is the set of words whose polynomials vanish at α, α², …, α<sup>(d−1)</sup>.
 
-**Problem.** For 2 ≤ d ≤ n, any two distinct words of this code differ in at least d positions.
+**Problem.** For 2 ≤ d ≤ n, any two distinct words of the narrow-sense BCH code of designed distance d differ in at least d positions.
 
-**How the definition helps.** A difference of codewords has the same roots, so it suffices that no nonzero word has weight s &lt; d (our own). At its s nonzero positions j, the first s root equations form a matrix with entries (αʲ)ⁱ, and dividing each column by αʲ gives a Vandermonde matrix on the distinct nodes αʲ. Its determinant is nonzero, so every coefficient vanishes.
+**How the definition helps.** A difference of codewords has the same roots, so it suffices that no nonzero codeword has s &lt; d nonzero coefficients (our own). For such a word, the first s root equations form a square matrix with entries (αʲ)ⁱ, where j runs over the nonzero positions. Dividing each column by αʲ gives a Vandermonde matrix on the nodes αʲ, which are distinct because α has order n. Its determinant is nonzero, so every coefficient vanishes, a contradiction.
 
 **Wikipedia:** [BCH code](https://en.wikipedia.org/wiki/BCH_code). It says: “A BCH code has minimal Hamming distance at least d.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Different twists give complementary duals
 
@@ -1769,11 +1769,11 @@
 
 *True by definition.* MSC 94B15 (Cyclic codes), 94B05. arXiv math.IT. Level 3: graduate.
 
-**Definition.** For nonzero λ, a linear code over a finite field is λ-constacyclic if it is closed under the twisted shift that moves each entry one place right and moves the last entry to the front multiplied by λ. Its dual under the ordinary dot product is then λ⁻¹-constacyclic, so when λ ≠ λ⁻¹ the code and its dual obey different twists (our own).
+**Definition.** Let λ be a nonzero element of a finite field. The λ-twisted shift moves each entry of a word one place right and moves the last entry to the front, multiplied by λ. A linear code over the field is λ-constacyclic if it is closed under the λ-twisted shift.
 
-**Problem.** If λ² ≠ 1, a λ-constacyclic code meets its dual only in the zero word.
+**Problem.** If λ² ≠ 1, a λ-constacyclic code meets its dual under the ordinary dot product only in the zero word.
 
-**How the definition helps.** In polynomial form, the code is the multiples of some g dividing xⁿ − λ, and its dual those of some h dividing xⁿ − λ⁻¹. These two polynomials differ by the constant λ⁻¹ − λ ≠ 0, so g and h are coprime, and deg g + deg h = n. A shared word of degree below n is then a multiple of gh, of degree n, so it is zero (our own proof).
+**How the definition helps.** The dual of a λ-constacyclic code is λ⁻¹-constacyclic, so when λ ≠ λ⁻¹ the code and its dual obey different twists (our own). As polynomials, the code is the multiples of some g dividing xⁿ − λ, and the dual those of some h dividing xⁿ − λ⁻¹. These two polynomials differ by a nonzero constant, so g and h are coprime, and deg g + deg h = n. A shared word of degree below n is then a multiple of gh, of degree n, so it is zero (our own proof).
 
 **Paper or page:** [The ℓ-intersection Pairs of Constacyclic and Conjucyclic Codes](https://arxiv.org/abs/2309.01985v1). It says: “such that λ² ≠ 1. Then C is an LCD code.”
 
@@ -1787,15 +1787,15 @@
 
 *True by definition.* MSC 94B27 (Geometric methods (including applications of algebraic geometry) applied to coding theory), 94B65. arXiv math.IT. Level 3: graduate.
 
-**Definition.** An algebraic-geometry code evaluates, at n distinct rational points of a smooth projective geometrically irreducible curve over a finite field, every rational function over that field whose only poles lie at other specified rational points, with prescribed maximum orders totaling m.
+**Definition.** Take a smooth projective geometrically irreducible curve over a finite field, with n distinct rational points. An algebraic-geometry code evaluates at these points every rational function over that field whose only poles lie at other specified rational points. Each pole has a prescribed maximum order, and these maximum orders total m.
 
-**Problem.** If m &lt; n, any two different codewords differ in at least n − m positions.
+**Problem.** If m &lt; n, any two different codewords of the algebraic-geometry code differ in at least n − m positions.
 
 **How the definition helps.** Two different codewords come from a nonzero difference function, which has a zero wherever they agree. A nonzero rational function has as many zeros as poles, counted with multiplicity over the algebraic closure, and this one has at most m poles. So the codewords agree at most at m of the n points (our own proof).
 
 **Paper or page:** [Attaining Sudan's decoding radius with no genus penalty for algebraic geometry codes](https://arxiv.org/abs/2103.11188v2). It says: “d(C) ≥ n − deg G”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tilting bounds code spheres
 
@@ -1803,11 +1803,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 94B65 (Bounds on codes). arXiv cs.IT, math.IT. Level 3: graduate.
 
-**Definition.** Give each symbol of a finite alphabet a nonnegative weight w, with minimum zero and some weight positive, and let F(y) be the sum of yʷ over the symbols. For y &gt; 0 the tilted distribution picks a symbol of weight w with probability yʷ/F(y), so n independent picks give every word of total weight W the same probability y<sup>W</sup>/F(y)ⁿ.
+**Definition.** Give each symbol of a finite alphabet a weight w ≥ 0, with least weight zero and some weight positive. Let F(y) be the sum of yʷ over the symbols. For y &gt; 0 the tilted distribution picks each symbol with probability yʷ/F(y).
 
-**Problem.** Let W/n lie strictly between zero and the mean symbol weight under uniform sampling. Then for every y &gt; 0 the number of length-n words of weight W is at most F(y)ⁿ/y<sup>W</sup>, and the bound is best when the tilted mean symbol weight equals W/n.
+**Problem.** For every y &gt; 0, at most F(y)ⁿ/y<sup>W</sup> words of length n have symbol weights that sum to W. If W/n lies strictly between zero and the uniform mean symbol weight, the bound is least where the tilted mean symbol weight equals W/n.
 
-**How the definition helps.** The words of weight W have total probability at most one and each has probability y<sup>W</sup>/F(y)ⁿ, which gives the bound. The logarithm of the bound has derivative in log y equal to n times the tilted mean minus W, and the tilted mean increases strictly with y, so the minimum is where they match (our own calculation).
+**How the definition helps.** Under n independent tilted picks, every word of total weight W has the same probability y<sup>W</sup>/F(y)ⁿ. These words have total probability at most one, which gives the bound. The derivative of the logarithm of the bound in log y is n times the tilted mean symbol weight, minus W. The tilted mean increases strictly with y, so the bound is least where the tilted mean equals W/n (our own calculation).
 
 **Paper or page:** [Bounds on Sphere Sizes in the Sum-Rank Metric and Coordinate-Additive Metrics](https://arxiv.org/abs/2404.10666v3). It says: “the minimum on the right-hand side is attained at y = q⁻ᵝ”
 
@@ -1821,11 +1821,11 @@
 
 *True by definition. Confidence: medium.* MSC 94A17 (Measures of information, entropy). arXiv cs.IT, math.IT. Level 4: research.
 
-**Definition.** Sibson information of order α &gt; 0 between finite random variables X and Y is the smallest Rényi divergence from their joint law to a product law Pₓ ⊗ Q, where Q ranges over laws on the alphabet of Y; at order one use relative entropy.
+**Definition.** Let X and Y be finite random variables with joint law P, let Pₓ be the law of X, and fix α &gt; 0. Sibson information of order α is the least Rényi divergence of order α from P to Pₓ ⊗ Q, over all laws Q for Y. Rényi divergence measures how far one law is from another, and at order one it is relative entropy.
 
 **Problem.** Let X, Y and Z have finitely many values, with Z depending on X only through Y. Then for every order α &gt; 0, Sibson information between X and Z is at most that between X and Y.
 
-**How the definition helps.** The channel that keeps X and sends Y to Z maps the joint law of X and Y to that of X and Z, and maps each product Pₓ ⊗ Q to another product Pₓ ⊗ Q′. Rényi divergence cannot grow under a channel, so the minimizing product for Y gives an admissible value for Z no larger than the minimum (our own proof).
+**How the definition helps.** The channel that keeps X and sends Y to Z maps the joint law of X and Y to that of X and Z. It maps each product Pₓ ⊗ Q to another product Pₓ ⊗ Q′. Rényi divergence cannot grow under a channel, so the minimizing product for Y gives an admissible value for Z no larger than the minimum (our own proof).
 
 **Paper or page:** [Sibson α-Mutual Information and Its Variational Representations](https://arxiv.org/abs/2405.08352v2). It says: “Data processing inequality: Let X,Y,Z be three random variables jointly distributed”
 
@@ -1839,7 +1839,7 @@
 
 *True by definition.* MSC 94A24 (Coding theorems (Shannon theory)). arXiv math.IT. Level 4: research.
 
-**Definition.** A spectrum function on finite graphs is nonnegative, equals one on the one-vertex graph, adds under disjoint union, multiplies under strong product, and does not decrease along a vertex map that keeps distinct nonadjacent vertices distinct and nonadjacent. The spectrum distance between two graphs is the largest absolute difference of their values over all spectrum functions.
+**Definition.** A spectrum function gives each finite graph a nonnegative number, and gives the one-vertex graph the number one. It adds under disjoint union, multiplies under strong product, and does not decrease along a vertex map that keeps distinct nonadjacent vertices distinct and nonadjacent. The spectrum distance between two graphs is the largest absolute difference of their values over all spectrum functions.
 
 **Problem.** The Shannon capacities of two finite graphs, the growth rates of their largest independent sets in strong powers, differ by at most their spectrum distance.
 
@@ -1857,9 +1857,9 @@
 
 *Rules out counterexamples.* MSC 94A60 (Cryptography), 68Q06. arXiv cs.CR, cs.CC. Level 4: research.
 
-**Definition.** An indistinguishability obfuscator turns a circuit into an equivalent circuit of polynomially bounded size, so that any two equivalent circuits of equal size give computationally indistinguishable obfuscations. It hides which implementation was given, not what the function does; the inefficient variant may take unbounded time.
+**Definition.** An indistinguishability obfuscator turns a circuit into an equivalent circuit of polynomially bounded size, where equivalent means that it computes the same function. Any two equivalent circuits of equal size must give computationally indistinguishable obfuscations. An inefficient indistinguishability obfuscator may take unbounded time.
 
-**Problem.** Barak et al. showed that black-box obfuscation is impossible for some programs. Their counterexample does not apply to indistinguishability obfuscation, and an inefficient indistinguishability obfuscator exists for all circuits.
+**Problem.** Barak et al. showed that black-box obfuscation, which reveals no more than input–output access to the program, is impossible for some programs. Their counterexample does not apply to indistinguishability obfuscation, and an inefficient indistinguishability obfuscator exists for all circuits.
 
 **How the definition helps.** Barak et al.'s counterexample leaks a property that every equivalent circuit shares, which breaks black-box security but not indistinguishability (our own explanation). An inefficient obfuscator outputs the first equivalent circuit in a fixed order by size, testing equivalence on all inputs. Equivalent circuits then have identical obfuscations.
 
@@ -1875,11 +1875,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 94A60 (Cryptography), 68M25. arXiv cs.CR. Level 4: research.
 
-**Definition.** A protocol securely emulates an ideal functionality in the universally composable sense if, for each efficient real attacker, some efficient ideal attacker makes the real and ideal outputs computationally indistinguishable to every efficient environment. The environment supplies inputs, reads outputs and talks freely with the attacker, so it can play any surrounding system.
+**Definition.** Universally composable security compares a protocol with an ideal functionality, a trusted party that performs the task. The protocol securely emulates the ideal functionality if each efficient attacker on the protocol has an efficient simulator that attacks the ideal functionality instead. No efficient environment, which supplies inputs, reads outputs and talks freely with the attacker, can tell the two cases apart.
 
-**Problem.** By Canetti's universal composition theorem, replacing ideal calls with a securely emulating protocol keeps security in any efficient surrounding protocol that meets the theorem's session conditions. Stand-alone security gives no such guarantee.
+**Problem.** Take any efficient surrounding protocol that calls an ideal functionality and meets session conditions that we omit. Replacing each call with a securely emulating protocol gives a protocol that securely emulates the original one.
 
-**How the definition helps.** The surrounding protocol can be folded into the environment, which the definition already quantifies over (our own summary of Canetti's proof). So a larger system that told real from ideal would be an environment that does so.
+**How the definition helps.** The surrounding protocol can be folded into the environment, which the definition already quantifies over (our own summary of Canetti's proof). So a larger system that told real from ideal would be an environment that does so. Stand-alone security gives no such guarantee.
 
 **Wikipedia:** [Universal composability](https://en.wikipedia.org/wiki/Universal_composability). It says: “Protocols remain secure even if arbitrarily composed with other instances of the same or other protocols.”
 
@@ -1893,15 +1893,15 @@
 
 *True by definition. Confidence: medium.* MSC 94B05 (Linear codes (general theory)), 94B65. arXiv cs.IT, math.IT. Level 4: research.
 
-**Definition.** Let K be a degree-m extension of the field with q elements, and choose n points of K independent over that small field, with 1 ≤ k ≤ n ≤ m. The Gabidulin code evaluates at these points all polynomials ∑ᵢ aᵢ x<sup>(qⁱ)</sup> with 0 ≤ i &lt; k and coefficients in K. Each such polynomial is a linear map over the small field, and a nonzero one has at most q<sup>(k−1)</sup> roots, so a kernel of dimension at most k − 1.
+**Definition.** Let K be a degree-m extension of the field with q elements, which we call the small field. Choose n points of K that are linearly independent over the small field, with 1 ≤ k ≤ n ≤ m. The Gabidulin code of dimension k evaluates at these points all polynomials ∑ᵢ aᵢ x<sup>(qⁱ)</sup> with 0 ≤ i &lt; k and coefficients in K.
 
-**Problem.** Every nonzero word of a Gabidulin code of dimension k has rank at least n − k + 1, where the rank of a word is the dimension of the span of its entries over the small field.
+**Problem.** Every nonzero word of the Gabidulin code of dimension k has rank at least n − k + 1. The rank of a word is the dimension of the span of its entries over the small field.
 
-**How the definition helps.** Rank and nullity on the n-dimensional span of the points give an image of dimension at least n − (k − 1) (our own proof). That image is the span of the codeword's entries.
+**How the definition helps.** Each polynomial of the code is a linear map of K over the small field. A nonzero one has at most q<sup>(k−1)</sup> roots, so its kernel has dimension at most k − 1. Rank and nullity on the n-dimensional span of the points give an image of dimension at least n − (k − 1) (our own proof). That image is the span of the codeword's entries.
 
 **Paper or page:** [On the list decodability of rank-metric codes containing Gabidulin codes](https://arxiv.org/abs/2103.07547v1). It says: “be a generalized Gabidulin code with minimum distance d = n − k + 1”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Noncatastrophic encoders admit parity checks
 
@@ -1909,11 +1909,11 @@
 
 *Rules out counterexamples.* MSC 94B10 (Convolutional codes). arXiv cs.IT, math.IT. Level 4: research.
 
-**Definition.** Over the polynomial ring with coefficients modulo a prime power, a code is the set of polynomial words uG for a k-row encoder G with independent rows. It is noncatastrophic if some such encoder has a polynomial right inverse R, so that every message is read back as u = (uG)R.
+**Definition.** Work over the ring of polynomials with coefficients modulo a prime power. A code is the set of words uG, where the encoder G is a k-by-n polynomial matrix with independent rows and u is any message. The code is noncatastrophic if some such encoder has a polynomial right inverse R, so that every message is read back as u = (uG)R.
 
 **Problem.** The code has an exact polynomial parity check precisely when it is noncatastrophic. Here an exact check is a matrix with n rows and n − k independent columns whose left kernel equals the code.
 
-**How the definition helps.** A polynomial right inverse lets the encoder rows extend to an invertible square polynomial matrix, by the paper's completion theorem. In the coordinates of that matrix the code is the set of words whose last n − k coordinates vanish, and reading those coordinates is an exact check. The converse is the paper's characterization of codes with exact polynomial parity checks.
+**How the definition helps.** A polynomial right inverse lets the encoder rows extend to an invertible square polynomial matrix, by the paper's completion theorem. In the coordinates of that matrix, the code is the set of words whose last n − k coordinates vanish. Reading those coordinates is an exact check. The converse is the paper's characterization of codes with exact polynomial parity checks.
 
 **Paper or page:** [Noncatastrophic convolutional codes over a finite ring](https://arxiv.org/abs/2104.06754v1). It says: “if and only if 𝒞 is noncatastrophic.”
 
@@ -1927,15 +1927,15 @@
 
 *True by definition.* MSC 94B60 (Other types of codes), 94B05. arXiv cs.IT, math.IT. Level 4: research.
 
-**Definition.** The graph of an m-by-n matrix A over a field is the m-dimensional space of pairs (x, xA), the row space of \[I A\]. Two graphs share exactly the pairs with xA = xB, that is, with x in the left kernel of A − B.
+**Definition.** The graph of an m-by-n matrix A over a field is the space of pairs (x, xA), where x runs over the row vectors of length m. It is the row space of the block matrix \[I A\], and it has dimension m.
 
-**Problem.** For two matrices of the same size, the subspace distance between their graphs, dim U + dim V − 2 dim(U ∩ V), is twice the rank of their difference.
+**Problem.** The subspace distance between subspaces U and V is dim U + dim V − 2 dim(U ∩ V). For two matrices of the same size, the subspace distance between their graphs is twice the rank of their difference.
 
-**How the definition helps.** By rank and nullity the intersection has dimension m − rank(A − B). So the subspace distance is 2m − 2(m − rank(A − B)) = 2 rank(A − B) (our own).
+**How the definition helps.** The graphs of A and B share exactly the pairs with xA = xB, that is, with x in the left kernel of A − B. By rank and nullity the intersection has dimension m − rank(A − B). So the subspace distance is 2m − 2(m − rank(A − B)) = 2 rank(A − B) (our own).
 
 **Paper or page:** [On the list decodability of rank-metric codes containing Gabidulin codes](https://arxiv.org/abs/2103.07547v1). It says: “is a constant dimension subspace code with parameters”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Shortest paths measure phase rotations
 
@@ -1943,9 +1943,9 @@
 
 *True by definition.* MSC 94B60 (Other types of codes), 94B65. arXiv math.IT. Level 4: research.
 
-**Definition.** Join two words of equal length over a finite field when one move turns one into the other: either change one coordinate, or add the same nonzero field element to every coordinate.
+**Definition.** Take as vertices the words of length n over a finite field. Join two words by an edge when one move turns one into the other. A move either changes one coordinate or is a common shift, which adds the same nonzero field element to every coordinate.
 
-**Problem.** The shortest path distance in this graph equals the phase-rotation distance, the least number of coordinate changes plus one if a common shift is also used.
+**Problem.** The shortest path distance in this graph equals the phase-rotation distance. The phase-rotation distance is the least number of coordinate changes needed, plus one if a common shift is also used.
 
 **How the definition helps.** Coordinate changes and common shifts commute, so all shifts on a path combine into one shift or none (our own proof). After that shift, every mismatched coordinate needs its own move, and changing each mismatch once is enough.
 

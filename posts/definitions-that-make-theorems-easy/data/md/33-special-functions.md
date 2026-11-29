@@ -30,7 +30,7 @@
 
 **Paper or page:** [Derivative of Hyperbolic Cosine](https://proofwiki.org/wiki/Derivative_of_Hyperbolic_Cosine). It says: “d(cosh x)/dx = sinh x”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nonnegative inputs pick the plus root for inverse hyperbolic cosine
 
@@ -46,7 +46,7 @@
 
 **Wikipedia:** [Inverse hyperbolic functions](https://en.wikipedia.org/wiki/Inverse_hyperbolic_functions). It says: “arcosh x = ln(x + √(x² − 1))”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Polar form gives the exact periods of the complex exponential
 
@@ -54,7 +54,7 @@
 
 *True by definition. Confidence: medium.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CV. Level 1: early undergraduate.
 
-**Definition.** For real x and y, define exp(x + iy) = eˣ(cos y + i sin y): the real part x sets the distance eˣ from zero, and the imaginary part y sets the angle.
+**Definition.** For real x and y, define exp(x + iy) = eˣ(cos y + i sin y). The real part x sets the distance eˣ from zero, and the imaginary part y sets the angle.
 
 **Problem.** The complex exponential maps onto the nonzero complex numbers. Two inputs give the same output exactly when they differ by an integer multiple of 2πi.
 
@@ -62,7 +62,7 @@
 
 **Paper or page:** [Period of Complex Exponential Function](https://proofwiki.org/wiki/Period_of_Complex_Exponential_Function). It says: “exp(z + 2kπi) = exp z”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The arctangent integral gives the Gregory series for π
 
@@ -70,7 +70,7 @@
 
 *True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** Define arctan x as the integral from 0 to x of 1/(1 + t²), which for \|t\| &lt; 1 is the sum of the geometric series 1 − t² + t⁴ − ⋯ (our own).
+**Definition.** Define arctan x as the integral from 0 to x of 1/(1 + t²).
 
 **Problem.** For \|x\| ≤ 1, arctan x = x − x³/3 + x⁵/5 − ⋯. At x = 1 this gives π/4 = 1 − 1/3 + 1/5 − ⋯.
 
@@ -78,7 +78,7 @@
 
 **Paper or page:** [Gregory Series](https://proofwiki.org/wiki/Gregory_Series). It says: “θ = tan θ − ⅓ tan³ θ + ⅕ tan⁵ θ − ⋯”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The chosen cosine branch fixes the sign of its inverse derivative
 
@@ -94,7 +94,7 @@
 
 **Wikipedia:** [Inverse trigonometric functions](https://en.wikipedia.org/wiki/Inverse_trigonometric_functions). It says: “This means that θ could be either π/2 or −π/2.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unit-circle coordinates give the Pythagorean identity
 
@@ -112,7 +112,7 @@
 
 **Paper or page:** [Sum of Squares of Sine and Cosine](https://proofwiki.org/wiki/Sum_of_Squares_of_Sine_and_Cosine). It says: “cos² x + sin² x = 1 where sin and cos are sine and cosine.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unit-circle coordinates make sine and cosine periodic
 
@@ -128,7 +128,7 @@
 
 **Wikipedia:** [Trigonometric functions](https://en.wikipedia.org/wiki/Trigonometric_functions). It says: “the points A, B, C, D, and E are the same for two angles whose difference is an integer multiple of 2π. Thus trigonometric functions are periodic functions with period 2π.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### One Lambert branch gives uniqueness
 
@@ -164,7 +164,7 @@
 
 **Wikipedia:** [Sinc function](https://en.wikipedia.org/wiki/Sinc_function). It says: “The normalized sinc function is the Fourier transform of the rectangular function with no scaling.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### An open strip makes the principal logarithm holomorphic
 
@@ -172,7 +172,7 @@
 
 *Rules out counterexamples.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CV. Level 2: later undergraduate.
 
-**Definition.** The principal logarithm is the inverse of the exponential restricted to the open strip −π &lt; Im z &lt; π, which the exponential maps one-to-one onto the plane minus the ray (−∞, 0\].
+**Definition.** The principal logarithm is the inverse of the exponential restricted to the open strip −π &lt; Im z &lt; π. The exponential maps this strip one-to-one onto the slit plane, which is the plane minus the ray (−∞, 0\].
 
 **Problem.** The principal logarithm is holomorphic on the slit plane and its derivative is 1/z.
 
@@ -182,7 +182,7 @@
 
 **Paper or page:** [Theorem 6.2. (Branch cut functions)](https://venhance.github.io/napkin/Napkin.pdf). It says: “There exist holomorphic functions”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining π through the exponential gives Euler’s identity
 
@@ -198,7 +198,7 @@
 
 **nLab:** [pi](https://ncatlab.org/nlab/show/pi). It says: “We may define π to be the least positive t such that φ(t) = −1”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Exponential definitions make the cosine product-to-sum rule algebra
 
@@ -216,7 +216,7 @@
 
 **Wikipedia:** [Euler's formula](https://en.wikipedia.org/wiki/Euler%27s_formula). It says: “Euler's formula, the definitions of the trigonometric functions and the standard identities for exponentials are sufficient to easily derive most trigonometric identities.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Hyperbola coordinates give the identity cosh²t − sinh²t = 1
 
@@ -224,7 +224,7 @@
 
 *True by definition.* MSC 33B10 (Exponential and trigonometric functions), 26A09. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Take the point (x, y) on the right branch of the hyperbola x² − y² = 1 that bounds a sector of signed area t/2 from (1, 0), negative below the axis. Define cosh t = x and sinh t = y.
+**Definition.** Let P be the point on the right branch of the hyperbola x² − y² = 1 whose hyperbolic sector has signed area t/2. The sector lies between the hyperbola and the segments from the origin to (1, 0) and to P, with area negative below the axis. Define cosh t and sinh t as the coordinates x and y of P.
 
 **Problem.** For every real t, cosh²t − sinh²t = 1.
 
@@ -232,7 +232,7 @@
 
 **Wikipedia:** [Hyperbolic functions](https://en.wikipedia.org/wiki/Hyperbolic_functions). It says: “Just as the points (cos t, sin t) form a circle with a unit radius, the points (cosh t, sinh t) form the right half of the unit hyperbola.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Logarithms modulo full turns turn every product into a sum
 
@@ -248,7 +248,7 @@
 
 **Wikipedia:** [Complex logarithm](https://en.wikipedia.org/wiki/Complex_logarithm). It says: “the two sides can differ by an integer multiple of 2πi”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### One complex product gives both trigonometric addition laws
 
@@ -264,7 +264,7 @@
 
 **Paper or page:** [Euler's Formula/Real Domain](https://proofwiki.org/wiki/Euler's_Formula/Real_Domain). It says: “eⁱᶿ = cos θ + i sin θ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The exponential definition makes de Moivre’s formula an exponent law
 
@@ -282,7 +282,7 @@
 
 **Wikipedia:** [De Moivre's formula](https://en.wikipedia.org/wiki/De_Moivre%27s_formula). It says: “One can derive de Moivre's formula using Euler's formula and the exponential law for integer powers”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The first cosine zero locates all the other zeros
 
@@ -298,7 +298,7 @@
 
 **Paper or page:** [Zeroes of Sine and Cosine/Cosine](https://proofwiki.org/wiki/Zeroes_of_Sine_and_Cosine/Cosine). It says: “x = (n + ½)π for some n ∈ ℤ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A centered beta integral gives gamma duplication
 
@@ -314,7 +314,7 @@
 
 **nLab:** [Euler beta function](https://ncatlab.org/nlab/show/Euler+beta+function). It says: “B(x,y) = ∫₀¹ tˣ⁻¹ (1 − t)ʸ⁻¹ dt = Γ(x)Γ(y)/Γ(x + y)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining beta as a gamma quotient makes beta products telescope
 
@@ -330,7 +330,7 @@
 
 **Paper or page:** [Beta Function expressed using Gamma Functions](https://proofwiki.org/wiki/Beta_Function_expressed_using_Gamma_Functions). It says: “Β(x, y) = Γ(x) Γ(y)/Γ(x + y)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining beta by gamma quotients gives its recurrence at once
 
@@ -346,7 +346,7 @@
 
 **Wikipedia:** [Beta function](https://en.wikipedia.org/wiki/Beta_function). It says: “Β(z₁,z₂) = Γ(z₁)Γ(z₂)/Γ(z₁ + z₂)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Euler’s limit definition gives Γ(x + 1) = xΓ(x) at every non-pole
 
@@ -362,7 +362,7 @@
 
 **nLab:** [Gamma function](https://ncatlab.org/nlab/show/Gamma+function). It says: “the Gamma function satisfies the following translation formula”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Log convexity gives Gauss's gamma multiplication law
 
@@ -378,7 +378,7 @@
 
 **nLab:** [Gamma function](https://ncatlab.org/nlab/show/Gamma+function). It says: “\\prod<sub>j=0</sub><sup>N-1</sup> \\Gamma\\left(z+\\tfrac{j}{N}\\right) = (2\\pi)<sup>{\\tfrac{1}{2}</sup>(N-1)} \\cdot N<sup>{\\tfrac{1}{2}-Nz}</sup> \\cdot \\Gamma(Nz).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Shifting the gamma integral exposes its poles and residues
 
@@ -386,15 +386,15 @@
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For Re z &gt; 0, Γ(z) = ∫₀<sup>∞</sup> tᶻ⁻¹ exp(−t) dt. Elsewhere, Γ(z) is Γ(z + m) divided by z(z + 1)⋯(z + m − 1), for any positive integer m with Re(z + m) &gt; 0, which fails only where a factor vanishes.
+**Definition.** For Re z &gt; 0, Γ(z) = ∫₀<sup>∞</sup> tᶻ⁻¹ exp(−t) dt. Elsewhere, Γ(z) is Γ(z + m) divided by z(z + 1)⋯(z + m − 1), for any positive integer m with Re(z + m) &gt; 0. This defines Γ(z) except where a factor vanishes.
 
 **Problem.** The only poles of Γ are at −n for integers n ≥ 0, and all are simple. The residue at −n is (−1)ⁿ/n!.
 
-**How the definition helps.** Near −n, take m = n + 1: only the factor z + n vanishes, the numerator tends to Γ(1) = 1, and the other factors tend to (−1)ⁿn! (our own). The work is to prove the integral is analytic and that different shifts agree, by the recurrence.
+**How the definition helps.** Near −n, take m = n + 1, so that only the factor z + n vanishes (our own). The numerator tends to Γ(1) = 1, and the other factors tend to (−1)ⁿn! (our own). The work is to prove the integral is analytic and that different shifts agree, by the recurrence.
 
 **Paper or page:** [Residue of Gamma Function](https://proofwiki.org/wiki/Residue_of_Gamma_Function). It says: “Res Γ(−n) = (−1)ⁿ/n!”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The beta integral evaluates powers of sine and cosine
 
@@ -410,7 +410,7 @@
 
 **nLab:** [Euler beta function](https://ncatlab.org/nlab/show/Euler+beta+function). It says: “B(x,y) = ∫₀¹ tˣ⁻¹ (1 − t)ʸ⁻¹ dt = Γ(x)Γ(y)/Γ(x + y)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The beta integral makes two shifted values add back
 
@@ -426,7 +426,7 @@
 
 **Paper or page:** [Beta Function of x+1 with y plus Beta Function of x with y+1](https://proofwiki.org/wiki/Beta_Function_of_x+1_with_y_plus_Beta_Function_of_x_with_y+1). It says: “Β(x + 1,y) + Β(x,y + 1) = Β(x,y)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The gamma integral gives its half value from the Gaussian
 
@@ -442,7 +442,7 @@
 
 **Paper or page:** [Gamma Function of One Half](https://proofwiki.org/wiki/Gamma_Function_of_One_Half). It says: “Γ(½) = √π”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The gamma integral makes its logarithm convex
 
@@ -476,7 +476,7 @@
 
 **Paper or page:** [Zeroes of Gamma Function](https://proofwiki.org/wiki/Zeroes_of_Gamma_Function). It says: “The Gamma function is never equal to 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The gamma quotient makes beta symmetric
 
@@ -492,7 +492,7 @@
 
 **Paper or page:** [Commutativity of Parameters of Beta Function](https://proofwiki.org/wiki/Commutativity_of_Parameters_of_Beta_Function). It says: “Β(x,y) = Β(y,x)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The logarithmic gamma derivative extends the harmonic recurrence
 
@@ -508,7 +508,7 @@
 
 **Paper or page:** [Extension of Harmonic Number to Non-Integer Argument](https://proofwiki.org/wiki/Extension_of_Harmonic_Number_to_Non-Integer_Argument). It says: “H(x) = γ + Γ′(x+1)/Γ(x+1)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The polygamma integral fixes signs
 
@@ -516,7 +516,7 @@
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For x &gt; 0 and an integer n ≥ 1, ψₙ(x) = −∫₀¹ uˣ⁻¹(log u)ⁿ/(1 − u) du. Each derivative in x multiplies this integrand by log u, which is negative on (0, 1) (our own).
+**Definition.** For x &gt; 0 and an integer n ≥ 1, the polygamma function is ψₙ(x) = −∫₀¹ uˣ⁻¹(log u)ⁿ/(1 − u) du.
 
 **Problem.** For each integer n ≥ 1, f(x) = (−1)ⁿ⁺¹ψₙ(x) is completely monotone on x &gt; 0. Its kth derivative has sign (−1)ᵏ for every integer k ≥ 0.
 
@@ -524,7 +524,7 @@
 
 **Paper or page:** [Integral Form of Polygamma Function/Corollary](https://proofwiki.org/wiki/Integral_Form_of_Polygamma_Function/Corollary). It says: “ψₙ(z) = −∫₀¹ uᶻ⁻¹ (ln u)ⁿ/(1 − u) du”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Working with 1/Γ gives a gamma product formula with no exceptions
 
@@ -540,7 +540,7 @@
 
 **Wikipedia:** [Reciprocal gamma function](https://en.wikipedia.org/wiki/Reciprocal_gamma_function). It says: “Since the gamma function is meromorphic and nonzero everywhere in the complex plane, its reciprocal is an entire function.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Poisson arrival times make the regularized incomplete gamma a Poisson probability
 
@@ -548,7 +548,7 @@
 
 *True by definition.* MSC 33B20 (Incomplete beta and gamma functions (error functions, probability integral, Fresnel integrals)), 60G55. arXiv math.CA, math.PR. Level 2: later undergraduate.
 
-**Definition.** For a positive integer n and x ≥ 0, Q(n, x) is the probability that the nth arrival of a rate-one Poisson process comes after time x.
+**Definition.** Let n be a positive integer and x ≥ 0. Define the regularized incomplete gamma function Q(n, x) as the probability that the nth arrival of a rate-one Poisson process comes after time x.
 
 **Problem.** For each positive integer n and x ≥ 0, Q(n, x) equals the probability that a Poisson variable with mean x is less than n.
 
@@ -556,7 +556,7 @@
 
 **Wikipedia:** [Incomplete gamma function](https://en.wikipedia.org/wiki/Incomplete_gamma_function). It says: “When s is an integer, Q(s + 1, λ) is the cumulative distribution function for Poisson random variables”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reversing the interval complements incomplete beta
 
@@ -564,7 +564,7 @@
 
 *True by definition.* MSC 33B20 (Incomplete beta and gamma functions (error functions, probability integral, Fresnel integrals)). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For a, b &gt; 0 and 0 ≤ x ≤ 1, Iₓ(a,b) is the fraction of the beta integral ∫₀¹ tᵃ⁻¹(1 − t)ᵇ⁻¹ dt that lies over \[0, x\].
+**Definition.** Fix a, b &gt; 0 and 0 ≤ x ≤ 1. The regularized incomplete beta function Iₓ(a,b) is the fraction of the beta integral ∫₀¹ tᵃ⁻¹(1 − t)ᵇ⁻¹ dt that lies over \[0, x\].
 
 **Problem.** For 0 ≤ x ≤ 1, the two fractions satisfy Iₓ(a,b) + I₁₋ₓ(b,a) = 1.
 
@@ -572,7 +572,7 @@
 
 **Wikipedia:** [Beta function](https://en.wikipedia.org/wiki/Beta_function). It says: “Iₓ(a,b) = 1 − I₁₋ₓ(b,a)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Even powers give dilogarithm duplication
 
@@ -590,7 +590,7 @@
 
 **Paper or page:** [Dilogarithm of Square](https://proofwiki.org/wiki/Dilogarithm_of_Square). It says: “Li₂(z) + Li₂(−z) = ½ Li₂(z²)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Differentiating Gauss’s series shifts parameters
 
@@ -606,7 +606,7 @@
 
 **Paper or page:** [Derivative of Gaussian Hypergeometric Function](https://proofwiki.org/wiki/Derivative_of_Gaussian_Hypergeometric_Function). It says: “dF(a,b;c;x)/dx = (ab/c) F(a+1,b+1;c+1;x)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Euler’s integral gives Gauss summation
 
@@ -614,7 +614,7 @@
 
 *True by definition.* MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For real a and c &gt; b &gt; 0, Euler’s integral defines ₂F₁(a,b;c;z) as the average of (1 − zt)⁻ᵃ for t drawn from the density proportional to tᵇ⁻¹(1 − t)ᶜ⁻ᵇ⁻¹ on (0,1), for real z ≤ 1 where it converges.
+**Definition.** For real a and c &gt; b &gt; 0, Euler’s integral defines ₂F₁(a,b;c;z) as an average of (1 − zt)⁻ᵃ over t in (0,1). The average uses the density proportional to tᵇ⁻¹(1 − t)ᶜ⁻ᵇ⁻¹, for real z ≤ 1 where the integral converges.
 
 **Problem.** Take real a, b and c with c &gt; b &gt; 0 and c − a − b &gt; 0. Then ₂F₁(a,b;c;1) = Γ(c)Γ(c − a − b)/(Γ(c − a)Γ(c − b)).
 
@@ -622,7 +622,7 @@
 
 **Paper or page:** [Gauss's Hypergeometric Theorem](https://proofwiki.org/wiki/Gauss's_Hypergeometric_Theorem), [Euler's Integral Representation of Hypergeometric Function](https://proofwiki.org/wiki/Euler's_Integral_Representation_of_Hypergeometric_Function). It says: “F(a,b;c;1) = Γ(c)Γ(c − a − b)/(Γ(c − a)Γ(c − b))”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bessel functions of the second kind restore independence at integers
 
@@ -630,15 +630,15 @@
 
 *Rules out counterexamples.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For noninteger ν, Y(ν,x) = \[cos(πν)J(ν,x) − J(−ν,x)\]/sin(πν), where J is the first-kind Bessel function, and at integer ν take the limit in ν. This choice makes the Wronskian JY′ − J′Y equal 2/(πx) for every ν (our own).
+**Definition.** For noninteger ν, the Bessel function of the second kind is Y(ν,x) = \[cos(πν)J(ν,x) − J(−ν,x)\]/sin(πν), where J is the first-kind Bessel function. At integer ν, take the limit in ν.
 
 **Problem.** For every real ν, J(ν,x) and Y(ν,x) are independent solutions of Bessel's equation on x &gt; 0. Neither is a constant multiple of the other.
 
-**How the definition helps.** The Wronskian 2/(πx) is never zero, so J and Y are independent for every ν, integers included (our own argument). At integer orders J(−n,x) = (−1)ⁿJ(n,x), so the pair J(ν,x), J(−ν,x) fails there. The work lies in the Wronskian formula and the limit in ν.
+**How the definition helps.** This choice makes the Wronskian JY′ − J′Y equal 2/(πx) for every ν (our own). The Wronskian is never zero, so J and Y are independent for every ν, integers included (our own argument). At integer orders J(−n,x) = (−1)ⁿJ(n,x), so the pair J(ν,x), J(−ν,x) fails there. The work lies in the Wronskian formula and the limit in ν.
 
 **Wikipedia:** [Bessel function](https://en.wikipedia.org/wiki/Bessel_function). It says: “This means that the two solutions are no longer linearly independent.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### One generating function gives the Bessel order recurrence
 
@@ -672,7 +672,7 @@
 
 **Wikipedia:** [Bessel function](https://en.wikipedia.org/wiki/Bessel_function). It says: “Another important relation for integer orders is the Jacobi–Anger expansion”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Bessel generating function gives J₋ₙ = (−1)ⁿJₙ by one substitution
 
@@ -688,7 +688,7 @@
 
 **Wikipedia:** [Bessel function](https://en.wikipedia.org/wiki/Bessel_function). It says: “is often defined via a Laurent series for a generating function:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Bessel integral gives a uniform bound of one
 
@@ -740,7 +740,7 @@
 
 **Paper or page:** [Derivative of x<sup>n</sup> by Bessel Function of the First Kind of Order n of x](https://proofwiki.org/wiki/Derivative_of_x^n_by_Bessel_Function_of_the_First_Kind_of_Order_n_of_x), [Series Expansion of Bessel Function of the First Kind](https://proofwiki.org/wiki/Series_Expansion_of_Bessel_Function_of_the_First_Kind). It says: “d(xⁿ Jₙ(x))/dx = xⁿ Jₙ₋₁(x)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Chebyshev angles give the derivative
 
@@ -748,7 +748,7 @@
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For an integer n ≥ 1 and 0 &lt; θ &lt; π, Tₙ is the polynomial with Tₙ(cos θ) = cos(nθ), and Uₙ₋₁ is the polynomial with Uₙ₋₁(cos θ) = sin(nθ)/sin θ.
+**Definition.** For an integer n ≥ 1 and 0 &lt; θ &lt; π, the Chebyshev polynomial Tₙ is the polynomial with Tₙ(cos θ) = cos(nθ). The Chebyshev polynomial of the second kind Uₙ₋₁ is the polynomial with Uₙ₋₁(cos θ) = sin(nθ)/sin θ.
 
 **Problem.** For n ≥ 1, the derivative of Tₙ is n Uₙ₋₁.
 
@@ -756,7 +756,7 @@
 
 **Wikipedia:** [Chebyshev polynomials](https://en.wikipedia.org/wiki/Chebyshev_polynomials). It says: “dTₙ/dx = n Uₙ₋₁”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Derivatives give preceding Hermite polynomials
 
@@ -772,7 +772,7 @@
 
 **Paper or page:** [Generating Function for Hermite Polynomials](https://proofwiki.org/wiki/Generating_Function_for_Hermite_Polynomials), [Recurrence Formula for Hermite Polynomials using Derivative](https://proofwiki.org/wiki/Recurrence_Formula_for_Hermite_Polynomials_using_Derivative). It says: “dHₙ(x)/dx = 2n Hₙ₋₁(x)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Rodrigues's derivatives make Legendre polynomials orthogonal
 
@@ -788,7 +788,7 @@
 
 **nLab:** [Legendre polynomial](https://ncatlab.org/nlab/show/Legendre+polynomial). It says: “The Legendre polynomials form a complete system of orthogonal polynomials on the interval \[−1,1\]”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Rodrigues's formula reduces the Legendre norm to one beta integral
 
@@ -804,7 +804,7 @@
 
 **Paper or page:** [Length of Legendre Polynomial](https://proofwiki.org/wiki/Length_of_Legendre_Polynomial). It says: “‖Pₙ(x)‖ := √(2/(2n + 1))”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Rodrigues’s formula makes Hermite polynomials orthogonal by integration by parts
 
@@ -820,7 +820,7 @@
 
 **nLab:** [Hermite polynomial](https://ncatlab.org/nlab/show/Hermite+polynomial). It says: “where exp(−) denotes the exponential function and d/dxⁿ denotes the nth derivative with respect to x”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The cosine definition gives Chebyshev roots and bounds
 
@@ -828,7 +828,7 @@
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)), 26C10. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For each integer n ≥ 0, Tₙ is the polynomial with Tₙ(cos θ) = cos(nθ) for every real θ, so on \[−1,1\] it is a cosine read through x = cos θ. As θ runs over \[0,π\], x = cos θ runs once over \[−1,1\], strictly decreasing.
+**Definition.** For each integer n ≥ 0, the Chebyshev polynomial Tₙ is the polynomial with Tₙ(cos θ) = cos(nθ) for every real θ. As θ runs over \[0,π\], x = cos θ runs once over \[−1,1\], strictly decreasing.
 
 **Problem.** For n ≥ 1, Tₙ has the n distinct roots cos((2k − 1)π/(2n)), for k = 1, …, n, all between −1 and 1. Also \|Tₙ(x)\| ≤ 1 for every x between −1 and 1.
 
@@ -836,7 +836,7 @@
 
 **Wikipedia:** [Chebyshev polynomials](https://en.wikipedia.org/wiki/Chebyshev_polynomials). It says: “Using the trigonometric definition and the fact that cos((2k+1)π/2) = 0, one can show that the roots of Tₙ are”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The cosine definition makes Chebyshev polynomials compose by multiplying indices
 
@@ -844,7 +844,7 @@
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For each integer n ≥ 0, Tₙ is the polynomial with Tₙ(cos θ) = cos(nθ) for every real θ, so in the coordinate x = cos θ it multiplies the angle by n.
+**Definition.** For each integer n ≥ 0, the Chebyshev polynomial Tₙ is the polynomial with Tₙ(cos θ) = cos(nθ) for every real θ. In the coordinate x = cos θ, it multiplies the angle by n.
 
 **Problem.** For nonnegative integers m and n, Tₘ(Tₙ(x)) = Tₘₙ(x) for every real x.
 
@@ -852,7 +852,7 @@
 
 **Wikipedia:** [Chebyshev polynomials](https://en.wikipedia.org/wiki/Chebyshev_polynomials). It says: “The trigonometric definitions of Tₙ and Uₙ imply the composition or nesting properties: Tₘₙ(x) = Tₘ(Tₙ(x)),”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The generating function makes the Legendre recurrence a coefficient comparison
 
@@ -860,7 +860,7 @@
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The Legendre polynomial Pₙ(x) is the coefficient of tⁿ in G = (1 − 2xt + t²)⁻¹ᐟ², a function that satisfies the first-order equation (1 − 2xt + t²)∂G/∂t = (x − t)G (our own).
+**Definition.** The Legendre polynomial Pₙ(x) is the coefficient of tⁿ in the generating function G = (1 − 2xt + t²)⁻¹ᐟ². This function satisfies the first-order equation (1 − 2xt + t²)∂G/∂t = (x − t)G (our own).
 
 **Problem.** For n ≥ 1, (n + 1)Pₙ₊₁(x) = (2n + 1)xPₙ(x) − nPₙ₋₁(x).
 
@@ -868,7 +868,7 @@
 
 **nLab:** [Legendre polynomial](https://ncatlab.org/nlab/show/Legendre+polynomial). It says: “Alternatively they can be defined via a generating function:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Legendre generating function expands the point mass potential
 
@@ -876,7 +876,7 @@
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Pₙ(u) is the coefficient of tⁿ in (1 − 2tu + t²)⁻¹ᐟ². Here 1 − 2tu + t² is the squared distance from a unit vector to a vector of length t whose angle with it has cosine u (our own).
+**Definition.** The Legendre polynomial Pₙ(u) is the coefficient of tⁿ in (1 − 2tu + t²)⁻¹ᐟ². Here 1 − 2tu + t² is the squared distance from a unit vector to a vector of length t whose angle with it has cosine u (our own).
 
 **Problem.** Let two points be at distances a and r from the origin with 0 &lt; a &lt; r. For their angle θ at the origin, their reciprocal distance equals the sum of Pₙ(cos θ)(a/r)ⁿ/r over n ≥ 0.
 
@@ -884,7 +884,7 @@
 
 **Wikipedia:** [Legendre polynomials](https://en.wikipedia.org/wiki/Legendre_polynomials). It says: “The left-hand side of the equation is the generating function for the Legendre polynomials.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Legendre generating function gives both endpoint values
 
@@ -900,7 +900,7 @@
 
 **Paper or page:** [Particular Values of Legendre Polynomials/-1](https://proofwiki.org/wiki/Particular_Values_of_Legendre_Polynomials/-1). It says: “Pₙ(−1) = (−1)ⁿ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Homogeneous harmonic polynomials give the spherical Laplacian eigenvalues
 
@@ -908,7 +908,7 @@
 
 *True by definition.* MSC 33C55 (Spherical harmonics), 35J05. arXiv math.AP. Level 2: later undergraduate.
 
-**Definition.** A spherical harmonic of degree ℓ is the restriction Y to the unit sphere of a homogeneous harmonic polynomial p in three variables. So p is the ℓth power of the radius r times Y, and Δp = 0.
+**Definition.** A spherical harmonic of degree ℓ is the restriction Y to the unit sphere of a suitable polynomial p in three variables. The polynomial p must be harmonic, Δp = 0, and homogeneous of degree ℓ. So p is the ℓth power of the radius r times Y.
 
 **Problem.** On the two-dimensional unit sphere, the spherical Laplacian sends each spherical harmonic of degree ℓ to itself times −ℓ(ℓ + 1).
 
@@ -916,7 +916,7 @@
 
 **Wikipedia:** [Spherical harmonics](https://en.wikipedia.org/wiki/Spherical_harmonics). It says: “spherical harmonics of degree ℓ are eigenfunctions of the Laplace–Beltrami operator with eigenvalue −ℓ(ℓ+1).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The q-gamma product telescopes under shifts
 
@@ -924,7 +924,7 @@
 
 *True by definition.* MSC 33D05 (q-gamma functions, q-beta functions and integrals), 39A10. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For 0 &lt; q &lt; 1 and x &gt; 0, the q-gamma function is (1 − q) to the power 1 − x times the infinite product of (1 − qⁿ⁺¹)/(1 − qⁿ⁺ˣ) over n ≥ 0. Replacing x by x + 1 shifts the denominator factors one place, so only the first factor 1 − qˣ is lost.
+**Definition.** Fix 0 &lt; q &lt; 1 and x &gt; 0. The q-gamma function is (1 − q)¹⁻ˣ times the infinite product of (1 − qⁿ⁺¹)/(1 − qⁿ⁺ˣ) over n ≥ 0.
 
 **Problem.** Increasing x by one multiplies the q-gamma function by (1−qˣ)/(1−q).
 
@@ -932,7 +932,7 @@
 
 **Wikipedia:** [q-gamma function](https://en.wikipedia.org/wiki/q-gamma_function). It says: “The q-gamma function satisfies the functional equation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The q-gamma shift telescopes
 
@@ -940,15 +940,15 @@
 
 *True by definition.* MSC 33D05 (q-gamma functions, q-beta functions and integrals). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Fix 0 &lt; q &lt; 1 and x &gt; 0. Γ₍q₎(x) is (1 − q)¹⁻ˣ times the product of (1 − qⁿ⁺¹)/(1 − qⁿ⁺ˣ) over integers n ≥ 0, so replacing x by x + 1 shifts the denominator factors one place and loses only 1 − qˣ (our own).
+**Definition.** Fix 0 &lt; q &lt; 1 and x &gt; 0. The q-gamma function Γ₍q₎(x) is (1 − q)¹⁻ˣ times the product of (1 − qⁿ⁺¹)/(1 − qⁿ⁺ˣ) over integers n ≥ 0.
 
 **Problem.** For x &gt; 0, the q-gamma value at x + 1 is the value at x multiplied by (1 − qˣ)/(1 − q).
 
-**How the definition helps.** Increasing x by one drops the denominator factor 1 − qˣ, and the prefactor contributes 1/(1 − q) (our own). Both products converge to nonzero limits, so the cancellation is valid (our own).
+**How the definition helps.** Replacing x by x + 1 shifts the denominator factors one place, so the product loses only the denominator factor 1 − qˣ (our own). The prefactor contributes 1/(1 − q) (our own). Both products converge to nonzero limits, so the cancellation is valid (our own).
 
 **Wikipedia:** [Q-gamma function](https://en.wikipedia.org/wiki/Q-gamma_function). It says: “Γ₍q₎(x+1) = (1−qˣ)/(1−q) Γ₍q₎(x) = \[x\]₍q₎ Γ₍q₎(x)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A symmetric lattice sum makes the Weierstrass function even
 
@@ -956,7 +956,7 @@
 
 *True by definition.* MSC 33E05 (Elliptic functions and integrals), 30D30. arXiv math.CV. Level 2: later undergraduate.
 
-**Definition.** For a lattice Λ, all integer combinations of two complex numbers with non-real ratio, ℘(z) = 1/z² + ∑(1/(z − λ)² − 1/λ²) over nonzero λ in Λ, for z outside Λ. The sum converges absolutely and runs over a set that λ ↦ −λ maps to itself.
+**Definition.** A lattice Λ is the set of all integer combinations of two complex numbers with non-real ratio. The Weierstrass function of Λ is ℘(z) = 1/z² + ∑(1/(z − λ)² − 1/λ²), summed over nonzero λ in Λ, for z outside Λ. The sum converges absolutely, and λ ↦ −λ maps the set of nonzero λ to itself.
 
 **Problem.** The Weierstrass function satisfies ℘(−z) = ℘(z) off the lattice.
 
@@ -964,7 +964,7 @@
 
 **Paper or page:** [Weierstrass's Elliptic Function is Even in z](https://proofwiki.org/wiki/Weierstrass's_Elliptic_Function_is_Even_in_z). It says: “That is, Weierstrass's elliptic function is even in z.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Carlson’s first integral is symmetric
 
@@ -998,7 +998,7 @@
 
 **Wikipedia:** [Elliptic function](https://en.wikipedia.org/wiki/Elliptic_function). It says: “takes on every value the same number of times”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Two independent periods force pole-free elliptic functions to be constant
 
@@ -1014,7 +1014,7 @@
 
 **Wikipedia:** [Elliptic function](https://en.wikipedia.org/wiki/Elliptic_function). It says: “A holomorphic elliptic function is bounded since it takes on all of its values on the fundamental domain which is compact.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Euler’s product gives the Gamma reflection formula by cancellation
 
@@ -1022,15 +1022,15 @@
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA, math.CV. Level 3: graduate.
 
-**Definition.** Euler’s product defines Γ(z), for z not zero or a negative integer, as 1/z times the product of (1 + 1/n)ᶻ/(1 + z/n) over n ≥ 1. In Γ(z)Γ(−z) the powers (1 + 1/n)ᶻ and (1 + 1/n)⁻ᶻ cancel, leaving the factors 1/(1 − z²/n²).
+**Definition.** Euler’s product defines Γ(z) as 1/z times the product of (1 + 1/n)ᶻ/(1 + z/n) over n ≥ 1. It is valid for every complex z other than 0, −1, −2, ….
 
 **Problem.** For every noninteger complex z, Γ(z)Γ(1 − z) = π/sin(πz).
 
-**How the definition helps.** With Γ(1 − z) = −zΓ(−z), the product gives 1/(Γ(z)Γ(1 − z)) = z times the product of 1 − z²/n² over n ≥ 1. Euler’s sine product identifies this with sin(πz)/π.
+**How the definition helps.** In Γ(z)Γ(−z) the powers (1 + 1/n)ᶻ and (1 + 1/n)⁻ᶻ cancel, leaving −1/z² times the product of 1/(1 − z²/n²). With Γ(1 − z) = −zΓ(−z), this gives 1/(Γ(z)Γ(1 − z)) = z times the product of 1 − z²/n² over n ≥ 1. Euler’s sine product identifies this with sin(πz)/π.
 
 **Wikipedia:** [Gamma function](https://en.wikipedia.org/wiki/Gamma_function). It says: “With Euler's infinite product Γ(z) = (1/z) ∏ₙ₌₁<sup>∞</sup> (1+1/n)ᶻ/(1 + z/n) compute”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Multivariate gamma half-steps telescope
 
@@ -1038,15 +1038,15 @@
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 3: graduate.
 
-**Definition.** For p ≥ 1 and a &gt; (p − 1)/2, Γₚ(a) is π to the power p(p − 1)/4 times the product of Γ(a − j/2) for j = 0, …, p − 1. Its arguments a, a − ½, …, a − (p − 1)/2 are spaced by halves, so a shift by ½ moves the list one place (our own).
+**Definition.** Fix an integer p ≥ 1 and a &gt; (p − 1)/2. The multivariate gamma function Γₚ(a) is π to the power p(p − 1)/4 times the product of Γ(a − j/2) for j = 0, …, p − 1. Its arguments a, a − ½, …, a − (p − 1)/2 are spaced by halves.
 
-**Problem.** The ratio of multivariate gamma at a + ½ to its value at a is Γ(a + ½)/Γ(a − (p − 1)/2).
+**Problem.** The ratio of the multivariate gamma function at a + ½ to its value at a is Γ(a + ½)/Γ(a − (p − 1)/2).
 
-**How the definition helps.** Replacing a by a + ½ adds the factor Γ(a + ½) at the top and drops Γ(a − (p − 1)/2) at the bottom (our own). All other factors and the power of π stay the same (our own).
+**How the definition helps.** Replacing a by a + ½ moves the list of arguments one place (our own). It adds the factor Γ(a + ½) at the top and drops Γ(a − (p − 1)/2) at the bottom (our own). All other factors and the power of π stay the same (our own).
 
 **Wikipedia:** [Multivariate gamma function](https://en.wikipedia.org/wiki/Multivariate_gamma_function). It says: “It has two equivalent definitions. One is given as the following integral over the p × p positive-definite real matrices”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A strip fixes polylogarithm inversion
 
@@ -1054,9 +1054,9 @@
 
 *Rules out counterexamples.* MSC 33B30 (Higher logarithm functions), 11M35. arXiv math.CA, math.NT. Level 3: graduate.
 
-**Definition.** Jonquière’s inversion needs one logarithm of z: write z = exp(2πix) with 0 &lt; Re x &lt; 1, which fixes x uniquely for each z off the nonnegative real axis. Both polylogarithms use their principal branches.
+**Definition.** The polylogarithm Liₙ(z) is the sum of zᵏ/kⁿ over k ≥ 1 for \|z\| &lt; 1, continued analytically to the plane cut along \[1, ∞). For z off the nonnegative real axis, let x be the unique number with z = exp(2πix) and 0 &lt; Re x &lt; 1. This x is the logarithm of z, divided by 2πi, chosen in a strip.
 
-**Problem.** Let n≥1 be an integer and Bₙ the nth Bernoulli polynomial. Then Liₙ(z)+(−1)ⁿLiₙ(1/z)=−(2πi)ⁿBₙ(x)/n!.
+**Problem.** Let n ≥ 1 be an integer and Bₙ the nth Bernoulli polynomial. For z off the nonnegative real axis and x chosen in the strip, Liₙ(z) + (−1)ⁿLiₙ(1/z) = −(2πi)ⁿBₙ(x)/n!.
 
 **How the definition helps.** The right side depends on x, while the left side depends only on z, so one logarithm must be fixed (our own). For example, x = 1/4 and x = 5/4 give the same z, but B₂ takes values there that differ by 1/2 (our own). With x fixed, the identity follows from the Hurwitz functional equation at 1 − n, where ζ(1 − n, x) = −Bₙ(x)/n (our own).
 
@@ -1072,11 +1072,11 @@
 
 *True by definition.* MSC 33B30 (Higher logarithm functions), 51M10. arXiv math.CA, math.GT. Level 3: graduate.
 
-**Definition.** The Lobachevsky function Λ(θ), for 0 &lt; θ &lt; π, is the integral of −log\|2 sin t\| from 0 to θ. For Im z &gt; 0, D(z) is the volume of the ideal tetrahedron with vertices ∞, 0, 1, z. Its dihedral angles are α, β and γ, the arguments of z, 1/(1 − z) and 1 − 1/z.
+**Definition.** The Lobachevsky function Λ(θ) is the integral of −log\|2 sin t\| from 0 to θ. The Bloch–Wigner dilogarithm D(z) is the signed volume of the ideal tetrahedron with vertices ∞, 0, 1, z in hyperbolic 3-space. The sign of D(z) is the sign of Im z.
 
 **Problem.** For Im z&gt;0, let α, β and γ be the arguments of z, 1/(1−z) and 1−1/z. The Bloch–Wigner dilogarithm satisfies 2D(z)=D(exp(2iα))+D(exp(2iβ))+D(exp(2iγ)).
 
-**How the definition helps.** The volume of an ideal tetrahedron is Λ(α) + Λ(β) + Λ(γ), so D(z) is that sum (our own argument). On the unit circle, the Fourier series of Λ gives D(exp(2iθ)) = 2Λ(θ). Substituting each angle gives the identity.
+**How the definition helps.** For Im z &gt; 0 the tetrahedron has dihedral angles α, β and γ, and Milnor’s formula gives its volume as Λ(α) + Λ(β) + Λ(γ) (our own argument). On the unit circle, D(exp(2iθ)) is the sum of sin(2nθ)/n² over n ≥ 1, which is the Fourier series of 2Λ(θ). Substituting each angle gives the identity.
 
 **Wikipedia:** [Clausen function](https://en.wikipedia.org/wiki/Clausen_function). It says: “The Lobachevsky function Λ or Л is essentially the same function with a change of variable”
 
@@ -1090,11 +1090,11 @@
 
 *True by definition.* MSC 33B30 (Higher logarithm functions), 33D05. arXiv math.CA. Level 3: graduate.
 
-**Definition.** For 0 &lt; a &lt; 1, the dilogarithm Li₂(a) is the integral of −log(1 − u)/u from 0 to a. The substitution u = a exp(−t) makes it the integral of −log(1 − a exp(−t)) over t ≥ 0. So −Li₂(a) is the limit, as h → 0, of h times the logarithm of the product.
+**Definition.** For 0 &lt; a &lt; 1, the dilogarithm Li₂(a) is the integral of −log(1 − u)/u from 0 to a. The substitution u = a exp(−t) writes it as the integral of −log(1 − a exp(−t)) over t ≥ 0.
 
-**Problem.** As h tends to zero through positive values, the product of 1−a exp(−kh) over integers k ≥ 0 is asymptotic to √(1−a) exp(−Li₂(a)/h).
+**Problem.** Let 0 &lt; a &lt; 1. As h tends to zero through positive values, the product of 1 − a exp(−kh) over integers k ≥ 0 is asymptotic to √(1 − a) exp(−Li₂(a)/h).
 
-**How the definition helps.** The Euler–Maclaurin formula refines this Riemann sum: the logarithm of the product is −Li₂(a)/h + ½log(1 − a) + O(h) (our own). The remainder is O(h) because the integrand has an integrable second derivative. Exponentiating gives the result.
+**How the definition helps.** The logarithm of the product is the sum of log(1 − a exp(−kh)) over k ≥ 0, and h times this sum is a Riemann sum for −Li₂(a). The Euler–Maclaurin formula refines this Riemann sum: the logarithm of the product is −Li₂(a)/h + ½log(1 − a) + O(h) (our own). The remainder is O(h) because the integrand has an integrable second derivative. Exponentiating gives the result.
 
 **Paper or page:** [Evaluation of beta integrals of Ramanujan type and integral representations for bilateral hypergeometric series](https://arxiv.org/abs/2411.03574v1). It says: “Let a ∈ ℂ ∖ \[1,∞). Then (a;q)∞ ∼ (1−a)¹⁄² exp(−u⁻¹ Li(a)), where Li denotes the dilogarithm function”
 
@@ -1108,11 +1108,11 @@
 
 *True by definition.* MSC 33B30 (Higher logarithm functions), 51M10. arXiv math.CA, math.GT. Level 3: graduate.
 
-**Definition.** An ideal tetrahedron with complex shape z in the upper half-plane has dihedral angles α, β, γ &gt; 0 at a vertex, with α + β + γ = π. Its volume D(z) is Λ(α) + Λ(β) + Λ(γ), where Λ(θ) is the integral of −log\|2 sin t\| from 0 to θ.
+**Definition.** The Lobachevsky function Λ(θ) is the integral of −log\|2 sin t\| from 0 to θ. For Im z &gt; 0, let α, β and γ be the angles of the triangle with vertices 0, 1 and z. The Bloch–Wigner dilogarithm D(z) is Λ(α) + Λ(β) + Λ(γ), which is the volume of the ideal hyperbolic tetrahedron with vertices ∞, 0, 1, z.
 
-**Problem.** The Bloch–Wigner dilogarithm D, which gives signed volume at complex shape z, has a unique maximum on the upper half-plane at z=(1+i√3)/2.
+**Problem.** The Bloch–Wigner dilogarithm D has a unique maximum on the upper half-plane, at z = (1 + i√3)/2.
 
-**How the definition helps.** The volume is zero on the boundary of the angle triangle, since Λ(π − θ) = −Λ(θ), and positive inside, so the maximum is at an interior critical point (our own proof). Since Λ′(θ) = −log\|2 sin θ\|, the critical point equates the three sines, and positive angles summing to π then all equal π/3. These angles give the unique shape z = (1 + i√3)/2.
+**How the definition helps.** As a function of the angles, D is zero when one angle is 0, since Λ(π − θ) = −Λ(θ), and D is positive inside (our own proof). So the maximum is at an interior critical point (our own proof). Since Λ′(θ) = −log\|2 sin θ\|, the critical point equates the three sines, and positive angles summing to π then all equal π/3. The triangle is then equilateral, so z = (1 + i√3)/2.
 
 **Paper or page:** [The Andersen-Kashaev volume conjecture for FAMED geometric triangulations](https://arxiv.org/abs/2410.10776v1). It says: “Let T be an ideal tetrahedron in ℍ³ with complex shape structure z. Then, its volume is given by Vol(T) = D(z)”
 
@@ -1126,15 +1126,15 @@
 
 *True by definition. Confidence: medium.* MSC 33B30 (Higher logarithm functions). arXiv math.CA. Level 3: graduate.
 
-**Definition.** For z outside \[1,∞) and Re s &gt; 0, Liₛ(z) is the integral of tˢ⁻¹z/(exp(t) − z) over t &gt; 0, divided by Γ(s). The integral continues with at most simple poles at s = 0, −1, −2, …, exactly where 1/Γ(s) has simple zeros (our own).
+**Definition.** For z outside \[1,∞) and Re s &gt; 0, the polylogarithm Liₛ(z) of order s is 1/Γ(s) times the integral of tˢ⁻¹z/(exp(t) − z) over t &gt; 0.
 
-**Problem.** For each z outside \[1,∞), Li of order s at z is an entire function of s.
+**Problem.** For each z outside \[1,∞), the polylogarithm Liₛ(z) extends to an entire function of the order s.
 
-**How the definition helps.** Dividing by Γ(s) cancels the only possible poles of the integral, so the quotient is entire in s (our own). To continue the integral, subtract more and more Taylor terms of z/(exp(t) − z) at t = 0 (our own). Each subtracted monomial gives one simple pole at a nonpositive integer (our own).
+**How the definition helps.** The integral continues to all complex s with at most simple poles at s = 0, −1, −2, …, and 1/Γ(s) is zero exactly there (our own). So the factor 1/Γ(s) cancels every possible pole, and Liₛ(z) is entire in s (our own). To continue the integral, subtract more and more Taylor terms of z/(exp(t) − z) at t = 0 (our own). Each subtracted monomial gives one simple pole at a nonpositive integer (our own).
 
 **Wikipedia:** [Polylogarithm](https://en.wikipedia.org/wiki/Polylogarithm). It says: “This converges for Re(s) &gt; 0 and all z except for z real and ≥ 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Matching parity recovers Dirichlet values
 
@@ -1142,11 +1142,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 33B30 (Higher logarithm functions), 11M06. arXiv math.NT, math.CA. Level 3: graduate.
 
-**Definition.** For n ≥ 2 and \|z\| = 1, Pₙ(z) is Re Liₙ(z) for odd n and Im Liₙ(z) for even n. On z = exp(iθ) these are the cosine and sine series, so Pₙ has the same parity in θ as a character with χ(−1) = (−1)ⁿ⁻¹. Set c = 1 for odd n and c = i for even n.
+**Definition.** The polylogarithm Liₙ(z) is the sum of zᵏ/kⁿ over k ≥ 1. For n ≥ 2 and \|z\| = 1, the Clausen function Pₙ(z) is Re Liₙ(z) for odd n and Im Liₙ(z) for even n. So Pₙ(exp(iθ)) is the cosine series Σcos(kθ)/kⁿ for odd n and the sine series Σsin(kθ)/kⁿ for even n.
 
-**Problem.** Let χ be a primitive Dirichlet character modulo N with χ(−1) = (−1)ⁿ⁻¹, and let n ≥ 2. Then cΣχ̄(a)Pₙ(exp(2πia/N)) = τL(n,χ), where τ = Σχ̄(a)exp(2πia/N) and both sums run over residues a modulo N.
+**Problem.** Let χ be a primitive Dirichlet character modulo N with χ(−1) = (−1)ⁿ⁻¹, and let τ be the Gauss sum Σχ̄(a)exp(2πia/N). Then the sum of χ̄(a)Pₙ(exp(2πia/N)) over residues a modulo N is τL(n,χ) for odd n and −iτL(n,χ) for even n.
 
-**How the definition helps.** Pairing residues a and −a cancels the discarded half of Liₙ, because it has the opposite parity to χ (our own argument). Expanding Liₙ then leaves the Gauss sum χ(k)τ at each index k, which gives τL(n,χ). Without matching, n = 3 and the odd character modulo 4 give zero on the left although L(3,χ) is positive.
+**How the definition helps.** Pₙ has the same parity in θ as χ, and the discarded half of Liₙ has the opposite parity. So pairing residues a and −a cancels the discarded half (our own argument). Expanding Liₙ then leaves the Gauss sum χ(k)τ at each index k, which gives τL(n,χ) up to the factor −i for even n. Without matching, n = 3 and the odd character modulo 4 give the sum zero although L(3,χ) is positive.
 
 **Paper or page:** [Clean Single-Valued Polylogarithms](https://arxiv.org/abs/2104.04344v2). It says: “where Clₙ(α) ≔ ℜₙ(Liₙ(eⁱᵅ)) denotes the Clausen function.”
 
@@ -1161,11 +1161,11 @@
 
 *True by definition.* MSC 33B30 (Higher logarithm functions). arXiv math.CA. Level 3: graduate.
 
-**Definition.** Li₁(z) = −log(1 − z) near zero, and for n &gt; 1, Liₙ(z) is the integral of Liₙ₋₁(t)dt/t from 0 to z. Continuing along a path chooses a branch, and a change of Liₙ₋₁ along a loop is integrated against dt/t to give the change of Liₙ (our own).
+**Definition.** The polylogarithms Liₙ are defined near zero by nested integrals. Li₁(z) is −log(1 − z), and for n &gt; 1, Liₙ(z) is the integral of Liₙ₋₁(t)dt/t from 0 to z. Each Liₙ continues analytically along every path that avoids 0 and 1 (our own).
 
-**Problem.** Start at 1/2 on the principal branch and follow the circle centered at 1 through 1/2 once counterclockwise. Near the starting point, Liₙ changes by −2πi(log z)ⁿ⁻¹/(n−1)! for every integer n≥1, with the principal logarithm.
+**Problem.** Start at 1/2 on the principal branch and follow the circle centered at 1 through 1/2 once counterclockwise. Near the starting point, the polylogarithm Liₙ changes by −2πi(log z)ⁿ⁻¹/(n − 1)! for every integer n ≥ 1, with the principal logarithm.
 
-**How the definition helps.** Around the loop, Li₁ = −log(1 − z) changes by −2πi (our own). Each integration against dt/t turns a change c(log z)ᵏ/k! into c(log z)ᵏ⁺¹/(k+1)! plus a constant (our own). Shrinking the loop toward z = 1 fixes each constant at zero (our own).
+**How the definition helps.** Because Liₙ′(z) = Liₙ₋₁(z)/z, the change of Liₙ around the loop is the integral of the change of Liₙ₋₁ against dt/t, plus a constant (our own). Around the loop, Li₁ = −log(1 − z) changes by −2πi (our own). Each integration against dt/t turns a change c(log z)ᵏ/k! into c(log z)ᵏ⁺¹/(k+1)! plus a constant (our own). Shrinking the loop toward z = 1 fixes each constant at zero (our own).
 
 **nLab:** [iterated integral](https://ncatlab.org/nlab/show/iterated+integral). It says: “expression involving nested integrals”
 
@@ -1179,11 +1179,11 @@
 
 *True by definition.* MSC 33B30 (Higher logarithm functions), 11M32. arXiv math.NT. Level 3: graduate.
 
-**Definition.** Along a piecewise smooth path γ on \[0,1\] that avoids a₁, …, aₙ, the iterated integral of the word a₁…aₙ integrates the product of γ′(tⱼ)/(γ(tⱼ) − aⱼ) over ordered times 0 &lt; t₁ &lt; ⋯ &lt; tₙ &lt; 1. A shuffle of two words interleaves them and keeps each word’s order, as sorting two ordered lists of times does (our own).
+**Definition.** Let γ be a piecewise smooth path on \[0,1\] that avoids the points a₁, …, aₙ. The iterated integral of the word a₁…aₙ along γ integrates the product of γ′(tⱼ)/(γ(tⱼ) − aⱼ) over times t₁ &lt; ⋯ &lt; tₙ in (0,1). A shuffle of two words interleaves their letters and keeps the order of each word (our own).
 
-**Problem.** For a piecewise smooth path avoiding the poles, the product of two such integrals equals the sum over their shuffles.
+**Problem.** The product of the iterated integrals of two words along γ equals the sum of the iterated integrals of all shuffles of the two words.
 
-**How the definition helps.** The product of two such integrals is one integral over a product of two ordered sets of times (our own). Sorting all the times splits this domain into one ordered region per shuffle, up to boundaries of measure zero (our own). Fubini’s theorem then turns the product into the sum over shuffles (our own).
+**How the definition helps.** The product of two iterated integrals is one integral over a product of two ordered sets of times (our own). Sorting all the times splits this domain into one ordered region per shuffle, up to boundaries of measure zero (our own). Fubini’s theorem then turns the product into the sum over shuffles (our own).
 
 **Paper or page:** [Duality on symmetric multiple polylogarithms](https://arxiv.org/abs/2411.08711). It says: “(Shuffle product formula) Iγ(w ⧢ w′) = Iγ(w)Iγ(w′).”
 
@@ -1197,11 +1197,11 @@
 
 *True by definition.* MSC 33B30 (Higher logarithm functions), 51M10. arXiv math.CA, math.GT. Level 3: graduate.
 
-**Definition.** For four distinct points on the sphere at infinity of hyperbolic space, the shape is the fourth point after a fractional linear map sends the first three to ∞, 0, 1. D of the shape is the signed volume of the ideal tetrahedron they span, and D = 0 for real shapes. The sign follows the vertex order, so reversing orientation negates the volume.
+**Definition.** Take four distinct points on the sphere at infinity of hyperbolic 3-space. Their shape is the fourth point after a fractional linear map sends the first three to ∞, 0, 1. The Bloch–Wigner dilogarithm D of the shape is the signed volume of their ideal tetrahedron, with sign given by the vertex order.
 
-**Problem.** For five distinct ordered points on the boundary at infinity, omit each point in turn and take D of the shape of the remaining tetrahedron. The alternating sum of these five values is zero.
+**Problem.** Take five distinct ordered points on the sphere at infinity, omit each point in turn, and take D of the shape of the remaining four points. The alternating sum of these five values is zero.
 
-**How the definition helps.** The five tetrahedra with one point omitted form the oriented boundary of a 4-simplex, so their signed volumes cancel (our own proof). Concretely, cone each oriented face to one interior point: every face occurs twice with opposite signs. The volume formula identifies this geometric D with the analytic Bloch–Wigner dilogarithm.
+**How the definition helps.** The five tetrahedra with one point omitted form the oriented boundary of a 4-simplex, so their signed volumes cancel (our own proof). Concretely, cone each oriented face to one interior point: every face occurs twice with opposite signs. A separate volume computation gives the analytic formula D(z) = Im Li₂(z) + arg(1 − z) log\|z\|.
 
 **Paper or page:** [The Andersen-Kashaev volume conjecture for FAMED geometric triangulations](https://arxiv.org/abs/2410.10776v1). It says: “Let T be an ideal tetrahedron in ℍ³ with complex shape structure z. Then, its volume is given by Vol(T) = D(z) = D((z−1)/z) = D(1/(1−z)).”
 
@@ -1215,11 +1215,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 33B30 (Higher logarithm functions). arXiv math.CV. Level 3: graduate.
 
-**Definition.** For z ≠ 0, D(z) = Im Li₂(z) + arg(1 − z) log\|z\|, with Li₂ the principal branch off \[1,∞) and arg between −π and π. Across the cut at x &gt; 1, Im Li₂ jumps by 2π log x, and the added term jumps by exactly the opposite amount.
+**Definition.** The Bloch–Wigner dilogarithm is D(z) = Im Li₂(z) + arg(1 − z) log\|z\|, for z outside 0 and \[1,∞). Here Li₂ is the dilogarithm Σzⁿ/n², continued analytically to the plane cut along \[1,∞), and arg lies between −π and π.
 
 **Problem.** The Bloch–Wigner dilogarithm extends to a single-valued continuous real function on the complex plane.
 
-**How the definition helps.** Above and below a point x &gt; 1, Im Li₂ tends to ±π log x and the added term tends to ∓π log x, so D extends continuously with D(x) = 0 there (our own). Near 0 and 1 the added term tends to zero and Li₂ has finite limits.
+**How the definition helps.** Above and below a point x &gt; 1, Im Li₂ tends to ±π log x and the added term arg(1 − z) log\|z\| tends to ∓π log x (our own). So the two jumps across the cut cancel, and D extends continuously with D(x) = 0 there (our own). Near 0 and 1 the added term tends to zero and Li₂ has finite limits.
 
 **nLab:** [dilogarithm](https://ncatlab.org/nlab/show/dilogarithm). It says: “The Bloch–Wigner dilogarithm is defined by D(z) ≔ Im(Li₂(z)) + arg(1−z) log\|z\|.”
 
@@ -1235,15 +1235,15 @@
 
 *True by definition.* MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CA. Level 3: graduate.
 
-**Definition.** For complex a, real z &lt; 1 and real 0 &lt; b &lt; c, Euler’s integral makes F(a,b;c;z) the average of (1 − zt)⁻ᵃ over 0 &lt; t &lt; 1, with the beta density proportional to tᵇ⁻¹(1 − t)ᶜ⁻ᵇ⁻¹. Reflecting t to 1 − t swaps the two exponents of the density, which turns b into c − b.
+**Definition.** Let a be complex, z &lt; 1 real and 0 &lt; b &lt; c real. Euler’s integral defines the Gauss hypergeometric function F(a,b;c;z) as the average of (1 − zt)⁻ᵃ over 0 &lt; t &lt; 1. The average uses the beta density, which is proportional to tᵇ⁻¹(1 − t)ᶜ⁻ᵇ⁻¹.
 
-**Problem.** For these parameters, F(a,b;c;z) = exp(−a log(1 − z)) F(a,c − b;c;z/(z − 1)).
+**Problem.** For these parameters, Pfaff’s transformation holds: F(a,b;c;z) = (1 − z)⁻ᵃ F(a,c − b;c;z/(z − 1)).
 
-**How the definition helps.** After reflection, 1 − z(1 − t) = (1 − z)(1 − tz/(z − 1)), with both factors positive (our own). So the integrand splits as (1 − z)⁻ᵃ times (1 − tz/(z − 1))⁻ᵃ, and the remaining average is F(a,c − b;c;z/(z − 1)). The remaining work identifies Euler’s integral with the Gauss series.
+**How the definition helps.** Reflecting t to 1 − t swaps the two exponents of the beta density, which turns b into c − b. After reflection, 1 − z(1 − t) = (1 − z)(1 − tz/(z − 1)), with both factors positive (our own). So the integrand splits as (1 − z)⁻ᵃ times (1 − tz/(z − 1))⁻ᵃ, and the remaining average is F(a,c − b;c;z/(z − 1)). The remaining work identifies Euler’s integral with the Gauss series.
 
 **Wikipedia:** [Hypergeometric function](https://en.wikipedia.org/wiki/Hypergeometric_function). It says: “₂F₁(a,b;c;z) = (1−z)⁻ᵃ ₂F₁(a,c−b;c;z/(z−1))”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Regularizing Gauss removes parameter poles
 
@@ -1251,15 +1251,15 @@
 
 *True by definition.* MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CV. Level 3: graduate.
 
-**Definition.** For \|z\| &lt; 1 and complex a, b, c, the regularized Gauss series has coefficient (a)ₙ(b)ₙ/(n!·Γ(c + n)) at zⁿ, where (a)ₙ = a(a + 1)⋯(a + n − 1) and (a)₀ = 1. It divides by the gamma function, whose reciprocal is entire, so no coefficient has a pole in c.
+**Definition.** For \|z\| &lt; 1 and complex a, b, c, the regularized Gauss series is the power series with coefficient (a)ₙ(b)ₙ/(n!·Γ(c + n)) at zⁿ. Here (a)ₙ = a(a + 1)⋯(a + n − 1) and (a)₀ = 1. The ordinary Gauss series ₂F₁ has (c)ₙ in place of Γ(c + n).
 
-**Problem.** For fixed a and b and \|z\| &lt; 1, the regularized Gauss function is analytic in c on the whole complex plane. The ordinary ₂F₁ need not exist at c = 0, −1, −2 and so on.
+**Problem.** For fixed a and b and \|z\| &lt; 1, the regularized Gauss series is an entire function of c. The ordinary Gauss series ₂F₁ need not exist at c = 0, −1, −2 and so on.
 
-**How the definition helps.** Each coefficient is an entire function of c (our own proof). On compact sets of c, the coefficient ratio (a + n)(b + n)/((n + 1)(c + n)) tends uniformly to one, so the series converges locally uniformly for \|z\| &lt; 1 and is entire in c. For a = b = 1 and 0 &lt; z &lt; 1, the ordinary series has a pole at c = 0 (our own example).
+**How the definition helps.** The reciprocal of the gamma function is entire, so each coefficient is an entire function of c (our own proof). On compact sets of c, the coefficient ratio (a + n)(b + n)/((n + 1)(c + n)) tends uniformly to one. So the series converges locally uniformly in c for \|z\| &lt; 1 and is entire in c. For a = b = 1 and 0 &lt; z &lt; 1, the ordinary series has a pole at c = 0 (our own example).
 
 **Wikipedia:** [Hypergeometric function](https://en.wikipedia.org/wiki/Hypergeometric_function). It says: “Dividing by the value Γ(c) of the gamma function, we have the limit”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Airy’s contour gives its equation
 
@@ -1267,7 +1267,7 @@
 
 *True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CV. Level 3: graduate.
 
-**Definition.** Ai(z) is 1/(2πi) times the integral of exp(t³/3 − zt) along a path that comes in from infinity at angle −π/3 and goes out at angle π/3. On both rays t³ is negative real, so the integrand decays fast at both ends.
+**Definition.** The Airy function Ai(z) is 1/(2πi) times the integral of exp(t³/3 − zt) along a path from infinity at angle −π/3 to infinity at angle π/3. On both rays t³ is negative real, so the integrand decays fast at both ends.
 
 **Problem.** The Airy function satisfies Ai″(z) = z Ai(z) for every complex z.
 
@@ -1277,7 +1277,7 @@
 
 **Wikipedia:** [Airy function](https://en.wikipedia.org/wiki/Airy_function). It says: “where the integral is over a path C starting at the point at infinity with argument −π/3 and ending at the point at infinity with argument π/3.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Bessel integral gives order log-convexity
 
@@ -1293,7 +1293,7 @@
 
 **Wikipedia:** [Bessel function](https://en.wikipedia.org/wiki/Bessel_function). It says: “K₍α₎(x) = ∫₀∞ exp(−x cosh t) cosh αt dt.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Beta reflection gives Kummer’s transformation
 
@@ -1301,15 +1301,15 @@
 
 *True by definition.* MSC 33C15 (Confluent hypergeometric functions, Whittaker functions, \_1F<sub>1</sub>). arXiv math.CA. Level 3: graduate.
 
-**Definition.** For real 0 &lt; a &lt; b, Kummer’s function M(a,b,z) is the mean of exp(zt) under the beta density on (0,1) proportional to tᵃ⁻¹(1 − t)ᵇ⁻ᵃ⁻¹. Reflecting t to 1 − t swaps the exponents a − 1 and b − a − 1 and turns exp(zt) into exp(z)exp(−zt).
+**Definition.** For real 0 &lt; a &lt; b, Kummer’s function M(a,b,z) is the mean of exp(zt) under the beta density on (0,1) proportional to tᵃ⁻¹(1 − t)ᵇ⁻ᵃ⁻¹.
 
-**Problem.** For b not a nonpositive integer, M(a,b,z) = exp(z) M(b − a,b,−z).
+**Problem.** For real 0 &lt; a &lt; b and complex z, Kummer’s transformation holds: M(a,b,z) = exp(z) M(b − a,b,−z). The identity extends to all complex a and b, except b = 0, −1, −2 and so on.
 
-**How the definition helps.** After reflection the density is the one for b − a, and the integrand is exp(z) times exp(−zt), which gives exp(z)M(b − a,b,−z) (our own proof). Expanding the exponential and integrating gives the power series definition. Analytic continuation extends the identity to complex parameters wherever both sides are defined.
+**How the definition helps.** Reflecting t to 1 − t swaps the exponents a − 1 and b − a − 1 of the density and turns exp(zt) into exp(z)exp(−zt). So after reflection the density is the one for b − a, and the mean is exp(z)M(b − a,b,−z) (our own proof). Expanding the exponential and integrating gives the power series definition. Analytic continuation extends the identity to complex parameters wherever both sides are defined.
 
 **Wikipedia:** [Confluent hypergeometric function](https://en.wikipedia.org/wiki/Confluent_hypergeometric_function). It says: “Kummer's functions are also related by Kummer's transformations”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Distributional differentiation gives moment recurrences
 
@@ -1317,11 +1317,11 @@
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 3: graduate.
 
-**Definition.** A polynomial functional u is a linear map from polynomials to numbers, and its derivative and products act on the test polynomial: u′(f) = −u(f′) and (φu)(f) = u(φf). So, with φ(x) = ax² + bx + c and ψ(x) = px + q, the Pearson equation (φu)′ = ψu says u(φf′ + ψf) = 0 for every polynomial f.
+**Definition.** A polynomial functional u is a linear map from polynomials to numbers. Its derivative u′ and its product φu with a polynomial φ act on the test polynomial f: u′(f) = −u(f′) and (φu)(f) = u(φf). The Pearson equation is (φu)′ = ψu, with φ(x) = ax² + bx + c and ψ(x) = px + q.
 
-**Problem.** Write mₙ=u(xⁿ). The Pearson equation holds exactly when (na+p)mₙ₊₁+(nb+q)mₙ+ncmₙ₋₁=0 for every integer n≥0. At n=0, omit the last term.
+**Problem.** Write mₙ = u(xⁿ), and read ncmₙ₋₁ as zero at n = 0. The Pearson equation holds exactly when (na + p)mₙ₊₁ + (nb + q)mₙ + ncmₙ₋₁ = 0 for every integer n ≥ 0.
 
-**How the definition helps.** Take f = xⁿ: then φf′ + ψf = (na + p)xⁿ⁺¹ + (nb + q)xⁿ + ncxⁿ⁻¹, and applying u gives the recurrence (our own). Powers of x span the polynomials, so by linearity the recurrence for all n gives the equation back.
+**How the definition helps.** By the two rules, the Pearson equation says u(φf′ + ψf) = 0 for every polynomial f. Take f = xⁿ: then φf′ + ψf = (na + p)xⁿ⁺¹ + (nb + q)xⁿ + ncxⁿ⁻¹, and applying u gives the recurrence (our own). Powers of x span the polynomials, so by linearity the recurrence for all n gives the equation back.
 
 **Paper or page:** [Classical orthogonal polynomials revisited](https://arxiv.org/abs/2110.00401v1). It says: “satisfies the distributional differential equation”
 
@@ -1335,15 +1335,15 @@
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 3: graduate.
 
-**Definition.** For n ≥ 0 and α, β &gt; −1, Rodrigues’s formula gives the Jacobi polynomial on −1 &lt; x &lt; 1 as (−1)ⁿ/(2ⁿn!w(x)) times the nth derivative of w(x)(1 − x²)ⁿ, where w(x) = (1 − x)ᵅ(1 + x)ᵝ. The formula treats the two endpoints alike, so swapping 1 − x and 1 + x swaps α and β (our own).
+**Definition.** Let w(x) = (1 − x)ᵅ(1 + x)ᵝ with α, β &gt; −1. Rodrigues’s formula defines the Jacobi polynomial P(n; α, β)(x) on (−1,1) as (−1)ⁿ/(2ⁿn!w(x)) times the nth derivative of w(x)(1 − x²)ⁿ.
 
 **Problem.** For α, β &gt; −1, P(n; α, β)(−x) = (−1)ⁿP(n; β, α)(x).
 
-**How the definition helps.** Replacing x by −x swaps α and β in w and leaves (1 − x²)ⁿ unchanged (our own). Each of the n derivatives picks up a factor −1, which gives the sign (−1)ⁿ (our own). The two polynomials agree on (−1,1), so they agree everywhere.
+**How the definition helps.** Replacing x by −x swaps 1 − x and 1 + x, so it swaps α and β in w and leaves (1 − x²)ⁿ unchanged (our own). Each of the n derivatives picks up a factor −1, which gives the sign (−1)ⁿ (our own). The two polynomials agree on (−1,1), so they agree everywhere.
 
 **Wikipedia:** [Jacobi polynomials](https://en.wikipedia.org/wiki/Jacobi_polynomials). It says: “An equivalent definition is given by Rodrigues' formula:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The generating function makes the Gegenbauer derivative rule one differentiation
 
@@ -1351,15 +1351,15 @@
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 3: graduate.
 
-**Definition.** For λ &gt; 0, the Gegenbauer polynomial C(n; λ)(x) is the coefficient of tⁿ in (1 − 2xt + t²) raised to the power −λ. Its x-derivative is 2λt times (1 − 2xt + t²) raised to −λ − 1, the generating function for λ + 1 (our own).
+**Definition.** For λ &gt; 0, the Gegenbauer polynomial C(n; λ)(x) is the coefficient of tⁿ in the expansion of (1 − 2xt + t²) raised to the power −λ. This power of 1 − 2xt + t² is the generating function for λ.
 
 **Problem.** For n ≥ 1 and λ &gt; 0, the derivative of C(n; λ) is 2λ·C(n − 1; λ + 1).
 
-**How the definition helps.** Comparing coefficients of tⁿ in this identity gives the derivative of C(n; λ) as 2λ·C(n − 1; λ + 1) (our own).
+**How the definition helps.** The x-derivative of the generating function for λ is 2λt times the generating function for λ + 1 (our own). Comparing coefficients of tⁿ gives the derivative of C(n; λ) as 2λ·C(n − 1; λ + 1) (our own).
 
 **Wikipedia:** [Gegenbauer polynomials](https://en.wikipedia.org/wiki/Gegenbauer_polynomials). It says: “The polynomials can be defined in terms of their generating function:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining spherical harmonics by harmonic polynomials makes each degree rotation invariant
 
@@ -1367,15 +1367,15 @@
 
 *True by definition.* MSC 33C55 (Spherical harmonics). arXiv math.CA. Level 3: graduate.
 
-**Definition.** A degree n spherical harmonic is the restriction to the unit sphere of a polynomial in x, y, z that is homogeneous of degree n and harmonic, meaning its Laplacian is zero. Both conditions survive rotation: a rotated homogeneous polynomial keeps its degree, and the Laplacian commutes with rotations (our own).
+**Definition.** A degree n spherical harmonic is the restriction to the unit sphere of a harmonic polynomial in x, y, z that is homogeneous of degree n. Harmonic means that the Laplacian of the polynomial is zero.
 
 **Problem.** For each n, every rotation of the sphere maps degree n spherical harmonics to degree n spherical harmonics.
 
-**How the definition helps.** So composing a degree n spherical harmonic with a rotation gives another one (our own). With the coordinate formulas in associated Legendre functions, the same fact needs the addition theorem or Wigner’s rotation matrices (our own).
+**How the definition helps.** Both conditions survive rotation: a rotated homogeneous polynomial keeps its degree, and the Laplacian commutes with rotations (our own). So composing a degree n spherical harmonic with a rotation gives another one (our own). With the coordinate formulas in associated Legendre functions, the same fact needs the addition theorem or Wigner’s rotation matrices (our own).
 
 **Wikipedia:** [Spherical harmonics](https://en.wikipedia.org/wiki/Spherical_harmonics). It says: “The spherical harmonics can be expressed as the restriction to the unit sphere of certain polynomial functions”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Mellin powers shift Meijer parameters
 
@@ -1383,15 +1383,15 @@
 
 *True by definition.* MSC 33C60 (Hypergeometric integrals and functions defined by them (E, G, H and I functions)). arXiv math.CA. Level 3: graduate.
 
-**Definition.** Meijer’s G-function is 1/(2πi) times an integral over s, along an admissible contour, of exp(s log z) times a gamma quotient. The numerator multiplies Γ(bⱼ − s) for j ≤ m and Γ(1 − aⱼ + s) for j ≤ n, and the denominator multiplies Γ(1 − bⱼ + s) for j &gt; m and Γ(aⱼ − s) for j &gt; n. So each parameter appears only through its difference with s.
+**Definition.** Meijer’s G-function is 1/(2πi) times an integral over s, along an admissible contour, of exp(s log z) times a quotient of gamma functions. The numerator is the product of Γ(bⱼ − s) for j ≤ m and Γ(1 − aⱼ + s) for j ≤ n. The denominator is the product of Γ(1 − bⱼ + s) for j &gt; m and Γ(aⱼ − s) for j &gt; n.
 
-**Problem.** Fix a branch of log z. Then exp(h log z) times Meijer’s G-function equals the G-function with h added to every upper and lower parameter, wherever the integrals converge.
+**Problem.** Fix a branch of log z. Then exp(h log z) times Meijer’s G-function equals the G-function with h added to every parameter aⱼ and bⱼ, wherever the integrals converge.
 
-**How the definition helps.** Multiplying by exp(h log z) turns exp(s log z) into exp((s + h) log z) (our own). Substituting s′ = s + h adds h to every aⱼ and bⱼ in the gamma factors, for example Γ(bⱼ − s) = Γ(bⱼ + h − s′), and moves the path by h. The work lies in establishing the contour representation and its convergence.
+**How the definition helps.** Each parameter aⱼ or bⱼ appears only through its difference with s, for example in Γ(bⱼ − s) = Γ((bⱼ + h) − (s + h)). Multiplying by exp(h log z) turns exp(s log z) into exp((s + h) log z) (our own). Substituting s′ = s + h therefore adds h to every aⱼ and bⱼ in the gamma factors, and moves the path by h. The work lies in establishing the contour representation and its convergence.
 
 **Wikipedia:** [Meijer G-function](https://en.wikipedia.org/wiki/Meijer_G-function). It says: “a functional equation that allows to liberate from a G-function”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Coincident Appell arguments give Gauss
 
@@ -1399,11 +1399,11 @@
 
 *True by definition.* MSC 33C65 (Appell, Horn and Lauricella functions). arXiv math.CA. Level 3: graduate.
 
-**Definition.** For c &gt; a &gt; 0, real b, b′ and \|x\|, \|y\| &lt; 1, F₁(a;b,b′;c;x,y) is the mean of (1 − xt) to the power −b times (1 − yt) to the power −b′ under the beta density on (0,1) proportional to tᵃ⁻¹(1 − t)ᶜ⁻ᵃ⁻¹. Use principal powers.
+**Definition.** Let c &gt; a &gt; 0 and b, b′ be real, and let \|x\|, \|y\| &lt; 1. Appell’s function F₁(a;b,b′;c;x,y) is the mean of (1 − xt) to the power −b times (1 − yt) to the power −b′ under the beta density. This density on (0,1) is proportional to tᵃ⁻¹(1 − t)ᶜ⁻ᵃ⁻¹, and the powers are principal powers.
 
-**Problem.** For real c &gt; a &gt; 0, b and b′ real, and \|x\| &lt; 1, F₁(a;b,b′;c;x,x) = ₂F₁(b + b′,a;c;x).
+**Problem.** Under these conditions, Appell’s function with two equal arguments is a Gauss hypergeometric function: F₁(a;b,b′;c;x,x) = ₂F₁(b + b′,a;c;x).
 
-**How the definition helps.** With y = x the integrand is (1 − xt) to the power −(b + b′), and the mean is Euler’s integral for ₂F₁(b + b′, a; c; x) (our own). The remaining work shows that Picard’s integral matches the double series (our own).
+**How the definition helps.** With y = x the integrand is (1 − xt) to the power −(b + b′) (our own). Euler’s integral says that the mean of this power under the same beta density is ₂F₁(b + b′,a;c;x) (our own). The remaining work shows that the mean in the definition, called Picard’s integral, matches the double series for F₁ (our own).
 
 **Wikipedia:** [Appell series](https://en.wikipedia.org/wiki/Appell_series). It says: “discovered that Appell's F₁ can also be written as a one-dimensional Euler-type integral”
 
@@ -1417,15 +1417,15 @@
 
 *True by definition.* MSC 33D05 (q-gamma functions, q-beta functions and integrals), 39A13. arXiv math.CA. Level 3: graduate.
 
-**Definition.** For 0 &lt; q &lt; 1 and x &gt; 0, Γ<sub>q</sub>(x) is (1 − q)⁽¹⁻ˣ⁾ times the infinite product of (1 − qᵏ⁺¹)/(1 − qᵏ⁺ˣ) over k ≥ 0. Splitting k by its residue modulo n turns powers of q into powers of r = qⁿ.
+**Definition.** Let 0 &lt; q &lt; 1 and x &gt; 0. The q-gamma function Γ<sub>q</sub>(x) is (1 − q)⁽¹⁻ˣ⁾ times the infinite product of (1 − qᵏ⁺¹)/(1 − qᵏ⁺ˣ) over k ≥ 0.
 
 **Problem.** Fix an integer n ≥ 2 and put r = qⁿ. Then Γ<sub>q</sub>(nx)·Γ<sub>r</sub>(1/n)⋯Γ<sub>r</sub>((n−1)/n) = \[(1−r)/(1−q)\]⁽ⁿˣ⁻¹⁾·Γ<sub>r</sub>(x)Γ<sub>r</sub>(x+1/n)⋯Γ<sub>r</sub>(x+(n−1)/n).
 
-**How the definition helps.** Writing k = nj + i with 0 ≤ i &lt; n turns the denominator factor 1 − qᵏ⁺ⁿˣ into 1 − rʲ⁺ˣ⁺ⁱᐟⁿ, the denominator of Γ<sub>r</sub>(x + i/n) (our own derivation). The powers of 1 − q and 1 − r give the factor that depends on x, and evaluation at x = 1/n fixes the remaining constant. Convergence justifies the regrouping.
+**How the definition helps.** Write the index k of the product for Γ<sub>q</sub>(nx) as k = nj + i with 0 ≤ i &lt; n. The denominator factor 1 − qᵏ⁺ⁿˣ becomes 1 − rʲ⁺ˣ⁺ⁱᐟⁿ, a denominator factor of Γ<sub>r</sub>(x + i/n) (our own derivation). The powers of 1 − q and 1 − r give the factor that depends on x, and evaluation at x = 1/n fixes the remaining constant. Convergence justifies the regrouping.
 
 **Wikipedia:** [q-gamma function](https://en.wikipedia.org/wiki/q-gamma_function). It says: “Γq(nx)Γr(1/n)Γr(2/n)⋯Γr((n−1)/n) = ((1−qⁿ)/(1−q))⁽ⁿˣ⁻¹⁾ Γr(x)Γr(x+1/n)⋯Γr(x+(n−1)/n), r = qⁿ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### One product shift proves the q-binomial theorem
 
@@ -1433,15 +1433,15 @@
 
 *True by definition.* MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>). arXiv math.CA. Level 3: graduate.
 
-**Definition.** For complex a and q with 0 &lt; \|q\| &lt; 1, F(z) on \|z\| &lt; 1 is the infinite product of (1 − aqʲz)/(1 − qʲz) over j ≥ 0. Replacing z by qz shifts every factor one place, so F(z) and F(qz) differ only by the first factor (1 − az)/(1 − z).
+**Definition.** Let a and q be complex with 0 &lt; \|q\| &lt; 1. For \|z\| &lt; 1, let F(z) be the infinite product of (1 − aqʲz)/(1 − qʲz) over j ≥ 0. The q-binomial series is the power series whose coefficient of zⁿ is the product of (1 − aqʲ)/(1 − qʲ⁺¹) over 0 ≤ j &lt; n.
 
-**Problem.** On \|z\| &lt; 1, this quotient of products equals the q-binomial series. Its coefficient of degree n is the product of the first n factors (1 − aqʲ)/(1 − qʲ⁺¹), starting at j = 0.
+**Problem.** On \|z\| &lt; 1, the infinite product F(z) equals the q-binomial series.
 
-**How the definition helps.** The shift gives (1 − z)F(z) = (1 − az)F(qz) (our own). Comparing coefficients of zⁿ gives cₙ(1 − qⁿ) = cₙ₋₁(1 − aqⁿ⁻¹), starting with F(0) = 1. The product converges uniformly on compact subsets of the disk, so F has a power series there.
+**How the definition helps.** Replacing z by qz shifts every factor one place, so F(z) and F(qz) differ only by the first factor (1 − az)/(1 − z). This gives (1 − z)F(z) = (1 − az)F(qz) (our own). Comparing coefficients of zⁿ gives cₙ(1 − qⁿ) = cₙ₋₁(1 − aqⁿ⁻¹), starting with F(0) = 1. The product converges uniformly on compact subsets of the disk, so F has a power series there.
 
 **Wikipedia:** [Basic hypergeometric series](https://en.wikipedia.org/wiki/Basic_hypergeometric_series). It says: “₁φ₀(a;q,z) = (az;q)∞/(z;q)∞”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A theta shift reindexes terms
 
@@ -1449,17 +1449,17 @@
 
 *True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CV. Level 3: graduate.
 
-**Definition.** For τ in the upper half-plane, θ(z,τ) is the sum of exp(πin²τ + 2πinz) over all integers n. Each term has period 1 in z, and shifting z by τ turns the nth term into exp(−πiτ − 2πiz) times the (n + 1)th term.
+**Definition.** For τ in the upper half-plane and complex z, the Jacobi theta function θ(z,τ) is the sum of exp(πin²τ + 2πinz) over all integers n.
 
 **Problem.** The Jacobi theta function obeys θ(z + 1,τ) = θ(z,τ) and θ(z + τ,τ) = exp(−πiτ − 2πiz) θ(z,τ).
 
-**How the definition helps.** The unit shift multiplies each term by exp(2πin) = 1 (our own). The τ shift gives the factor exp(−πiτ − 2πiz) times the sum reindexed from n to n + 1, which is allowed because the sum converges absolutely (our own). The cited formula uses πz as its argument and q = exp(2πiτ).
+**How the definition helps.** Shifting z by τ turns the nth term into exp(−πiτ − 2πiz) times the (n + 1)th term. So the τ shift gives the factor exp(−πiτ − 2πiz) times the sum reindexed from n to n + 1 (our own). Reindexing is allowed because the sum converges absolutely (our own). The unit shift multiplies each term by exp(2πin) = 1 (our own).
 
 **nLab:** [Jacobi theta function](https://ncatlab.org/nlab/show/Jacobi+theta+function). It says: “The fundamental example of theta functions is the Jacobi theta function given by”
 
 **Paper or page:** [Kronecker theta function and a decomposition theorem for theta functions I](https://arxiv.org/abs/2012.01670v1). It says: “θ₃(z\|τ) = θ₃(z+π\|τ) = q¹ᐟ² e²ⁱᶻ θ₃(z+πτ\|τ)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Arithmetic–geometric means evaluate elliptic integrals
 
@@ -1467,15 +1467,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate.
 
-**Definition.** The arithmetic–geometric mean of positive a and b is the common limit of repeatedly replacing them by (a + b)/2 and √(ab). By Landen’s transformation, this step does not change the integral of 1/√(a²cos²t + b²sin²t) over \[0,π/2\].
+**Definition.** The arithmetic–geometric mean of positive numbers a and b is the common limit of repeatedly replacing them by (a + b)/2 and √(ab).
 
 **Problem.** For 0 ≤ k &lt; 1, let K(k) be the complete elliptic integral of 1/√(1 − k² sin²t) over 0 ≤ t ≤ π/2. Then K(k) = π/(2M), where M is the arithmetic–geometric mean of 1 and √(1 − k²).
 
-**How the definition helps.** Starting from a = 1 and b = √(1 − k²), that integral is K(k), and it is the same at every step. Both means tend to M, and every integrand is bounded by 1/b for the initial b, so dominated convergence makes the limit (π/2)/M (our own limit argument).
+**How the definition helps.** By Landen’s transformation, one such step does not change the integral of 1/√(a²cos²t + b²sin²t) over \[0,π/2\]. Starting from a = 1 and b = √(1 − k²), that integral is K(k), and it is the same at every step. Both means tend to M, and every integrand is bounded by 1/b for the initial b, so dominated convergence makes the limit (π/2)/M (our own limit argument).
 
 **Wikipedia:** [Landen's transformation](https://en.wikipedia.org/wiki/Landen%27s_transformation). It says: “In the limit, the integrand becomes a constant, so that integration is trivial”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Elliptic gamma factors cancel under inversion
 
@@ -1483,11 +1483,11 @@
 
 *True by definition.* MSC 33E05 (Elliptic functions and integrals), 33D65. arXiv math.CV. Level 3: graduate.
 
-**Definition.** For nonzero p, q with \|p\|, \|q\| &lt; 1, Γ(z;p,q) is the product over m, n ≥ 0 of (1 − pᵐ⁺¹qⁿ⁺¹/z)/(1 − pᵐqⁿz), a meromorphic function of z ≠ 0. Replacing z by pq/z turns each numerator into the matching denominator and back.
+**Definition.** For nonzero p, q with \|p\|, \|q\| &lt; 1, the elliptic gamma function Γ(z;p,q) is the product over m, n ≥ 0 of (1 − pᵐ⁺¹qⁿ⁺¹/z)/(1 − pᵐqⁿz). It is a meromorphic function of z ≠ 0.
 
-**Problem.** As meromorphic functions of z ≠ 0, the elliptic gamma values at z and pq/z multiply to one.
+**Problem.** The elliptic gamma function satisfies Γ(z;p,q)·Γ(pq/z;p,q) = 1, as meromorphic functions of z ≠ 0.
 
-**How the definition helps.** So the product at pq/z is the reciprocal of the product at z, factor by factor (our own calculation). The work lies in proving that the double product converges away from its poles.
+**How the definition helps.** Replacing z by pq/z turns each numerator into the matching denominator and back. So the product at pq/z is the reciprocal of the product at z, factor by factor (our own calculation). The work lies in proving that the double product converges away from its poles.
 
 **Wikipedia:** [Elliptic gamma function](https://en.wikipedia.org/wiki/Elliptic_gamma_function). It says: “Γ(z;p,q) = 1/Γ(pq/z;p,q)”
 
@@ -1501,15 +1501,15 @@
 
 *True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate.
 
-**Definition.** For a lattice Λ, the integer combinations of two complex numbers independent over ℝ, ℘(z) is z⁻² plus the sum of (z − λ)⁻² − λ⁻² over nonzero λ in Λ, for z outside Λ. Every term is homogeneous of degree −2 in z and λ together.
+**Definition.** A lattice Λ is the set of integer combinations of two complex numbers that are independent over ℝ. For z outside Λ, the Weierstrass function ℘(z; Λ) is z⁻² plus the sum of (z − λ)⁻² − λ⁻² over nonzero λ in Λ.
 
-**Problem.** Multiplying z and every lattice point by the same nonzero complex number c multiplies ℘ by 1/c².
+**Problem.** For every nonzero complex number c, the Weierstrass function satisfies ℘(cz; cΛ) = ℘(z; Λ)/c².
 
-**How the definition helps.** Replacing z by cz and Λ by cΛ multiplies every term by 1/c² (our own). Absolute convergence away from the lattice allows the two sums to be compared term by term.
+**How the definition helps.** Every term of the sum is homogeneous of degree −2 in z and λ together. So replacing z by cz and Λ by cΛ multiplies every term by 1/c² (our own). Absolute convergence away from the lattice allows the two sums to be compared term by term.
 
 **Wikipedia:** [Weierstrass elliptic function](https://en.wikipedia.org/wiki/Weierstrass_elliptic_function). It says: “℘ is a homogeneous function in that”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### One mean step gives Landen’s identity
 
@@ -1517,15 +1517,15 @@
 
 *True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate.
 
-**Definition.** The arithmetic–geometric mean M(a,b) of positive a and b is the common limit of repeatedly replacing them by (a + b)/2 and √(ab), so one step does not change it, and scaling both inputs scales it (our own). For 0 &lt; k &lt; 1, K(k) = π/(2M(1,√(1 − k²))), which Gauss showed is the integral of 1/√(1 − k² sin² θ) over \[0,π/2\].
+**Definition.** The arithmetic–geometric mean M(a,b) of positive numbers a and b is the common limit of repeatedly replacing them by (a + b)/2 and √(ab). For 0 &lt; k &lt; 1, define K(k) = π/(2M(1,√(1 − k²))). Gauss showed that K(k) is the integral of 1/√(1 − k² sin²θ) over \[0,π/2\].
 
 **Problem.** Write h = √(1 − k²). Then K(k) = 2K((1 − h)/(1 + h))/(1 + h).
 
-**How the definition helps.** One step sends 1 and h to A = (1 + h)/2 and √h, so scaling gives M(1,h) = A·M(1, √h/A) (our own). With u = (1 − h)/(1 + h), one has √(1 − u²) = √h/A, so K(k) = K(u)/A, which is the identity.
+**How the definition helps.** One step does not change the arithmetic–geometric mean, and scaling both inputs scales it (our own). One step sends 1 and h to A = (1 + h)/2 and √h, so scaling gives M(1,h) = A·M(1, √h/A) (our own). With u = (1 − h)/(1 + h), one has √(1 − u²) = √h/A, so K(k) = K(u)/A, which is the identity.
 
 **Wikipedia:** [Arithmetic–geometric mean](https://en.wikipedia.org/wiki/Arithmetic%E2%80%93geometric_mean). It says: “K(k) = π/(2M(1,√(1−k²))).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Sigma factors give Weierstrass differences
 
@@ -1533,15 +1533,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate.
 
-**Definition.** For a lattice Λ, the integer span of two complex numbers independent over ℝ, σ(u) is u times the product over nonzero λ in Λ of (1 − u/λ)exp(u/λ + u²/(2λ²)). It is an entire odd function with simple zeros exactly at the lattice points, and σ′(0) = 1.
+**Definition.** Let Λ be a lattice, the set of integer combinations of two complex numbers independent over ℝ. The Weierstrass sigma function σ(u) is u times the product over nonzero λ in Λ of (1 − u/λ)exp(u/λ + u²/(2λ²)).
 
-**Problem.** For v outside the lattice, ℘(u) − ℘(v) equals −σ(u + v)σ(u − v) divided by σ(u)²σ(v)², as meromorphic functions of u.
+**Problem.** Let ℘ be the Weierstrass function of Λ, the even Λ-periodic meromorphic function with poles only at lattice points and ℘(u) − 1/u² → 0 at 0. For v outside Λ, ℘(u) − ℘(v) = −σ(u + v)σ(u − v)/(σ(u)²σ(v)²), as meromorphic functions of u.
 
-**How the definition helps.** The quotient −σ(u + v)σ(u − v)/(σ(u)²σ(v)²) has zeros at ±v and double poles at lattice points, counted with multiplicity like ℘(u) − ℘(v) (our own proof). The period formulas of σ make it elliptic, so its ratio to ℘(u) − ℘(v) is a pole-free elliptic function and hence constant. Both have leading term 1/u² at u = 0, so the constant is one.
+**How the definition helps.** The sigma function is entire and odd, with simple zeros exactly at the lattice points. So the quotient −σ(u + v)σ(u − v)/(σ(u)²σ(v)²) has zeros at ±v and double poles at lattice points, counted with multiplicity like ℘(u) − ℘(v) (our own proof). The period formulas of σ make it elliptic, so its ratio to ℘(u) − ℘(v) is a pole-free elliptic function and hence constant. Both have leading term 1/u² at u = 0, so the constant is one.
 
 **Wikipedia:** [Weierstrass elliptic function](https://en.wikipedia.org/wiki/Weierstrass_elliptic_function). It says: “℘(u)−℘(v)=−σ(u+v)σ(u−v)/(σ(u)²σ(v)²).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Subtracting 1/λ² makes the Weierstrass ℘ series converge without a constant
 
@@ -1549,15 +1549,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals), 30D30. arXiv math.CV. Level 3: graduate.
 
-**Definition.** For a lattice Λ, the integer combinations of two periods independent over ℝ, ℘(z) = 1/z² + ∑(1/(z − λ)² − 1/λ²) over nonzero λ in Λ. Subtracting 1/λ² makes each term of size about 1/\|λ\|³ for large λ, so the series converges absolutely and locally uniformly off Λ.
+**Definition.** Let Λ be a lattice, the set of integer combinations of two complex numbers independent over ℝ. The Weierstrass function is ℘(z) = 1/z² + ∑(1/(z − λ)² − 1/λ²), summed over nonzero λ in Λ.
 
-**Problem.** ℘ is an even elliptic function with periods in Λ and a double pole at each lattice point. It satisfies (℘′)² = 4℘³ − g₂℘ − g₃, where g₂ and g₃ are Eisenstein sums of the lattice.
+**Problem.** The Weierstrass function ℘ is even, has every λ in Λ as a period, and has a double pole at each lattice point. It satisfies (℘′)² = 4℘³ − g₂℘ − g₃, where g₂ = 60∑λ⁻⁴ and g₃ = 140∑λ⁻⁶ over nonzero λ in Λ.
 
-**How the definition helps.** Convergence makes evenness and the double poles visible term by term, and ℘′ = −2∑1/(z − λ)³ is periodic by reindexing (our own proof). So a lattice shift adds a constant to ℘, which is zero by evenness at the half-period. The Laurent expansion at 0 makes (℘′)² − 4℘³ + g₂℘ + g₃ entire, elliptic and zero at 0, so Liouville’s theorem makes it zero.
+**How the definition helps.** Subtracting 1/λ² makes each term of size about 1/\|λ\|³ for large λ, so the series converges absolutely and locally uniformly off Λ. Convergence makes evenness and the double poles visible term by term, and ℘′ = −2∑1/(z − λ)³ is periodic by reindexing (our own proof). So a lattice shift adds a constant to ℘, which is zero by evenness at the half-period. The Laurent expansion at 0 makes (℘′)² − 4℘³ + g₂℘ + g₃ entire, periodic and zero at 0, so Liouville’s theorem makes it zero.
 
 **Wikipedia:** [Weierstrass elliptic function](https://en.wikipedia.org/wiki/Weierstrass_elliptic_function), [Elliptic function](https://en.wikipedia.org/wiki/Elliptic_function). It says: “It is constructed in such a way that it has a pole of order two at every lattice point. The term −1/λ² is there to make the series convergent.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Theta quotients avoid amplitude branches
 
@@ -1565,15 +1565,15 @@
 
 *True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate.
 
-**Definition.** Define sn, cn and dn as constant multiples of θ₁/θ₄, θ₂/θ₄ and θ₃/θ₄, quotients of theta series that are entire in u. Each series is evaluated at πu/(2K) with nome exp(−πK′/K), where 0 &lt; m &lt; 1, K is the integral of 1/√(1 − m sin²t) from 0 to π/2, and K′ uses 1 − m. The constants make sn′(0) = 1 and cn(0) = dn(0) = 1.
+**Definition.** Jacobi’s elliptic functions sn, cn and dn of u are defined as constant multiples of θ₁/θ₄, θ₂/θ₄ and θ₃/θ₄, quotients of Jacobi theta series, which are entire functions. Each theta series is evaluated at πu/(2K) with nome exp(−πK′/K), and the constants make sn′(0) = 1 and cn(0) = dn(0) = 1. Here 0 &lt; m &lt; 1, K is the integral of 1/√(1 − m sin²t) from 0 to π/2, and K′ uses 1 − m.
 
-**Problem.** The three functions extend from the real line to single-valued meromorphic functions on the complex plane.
+**Problem.** Jacobi’s elliptic functions sn, cn and dn are single-valued meromorphic functions of u on the whole complex plane.
 
 **How the definition helps.** A quotient of two entire functions is single-valued and meromorphic, so the claim holds at once. The amplitude definition instead inverts an elliptic integral and must choose a branch (our own comparison). The real work is to show that the quotients agree with the amplitude functions on the real line.
 
 **Wikipedia:** [Jacobi elliptic functions](https://en.wikipedia.org/wiki/Jacobi_elliptic_functions). It says: “Equivalently, Jacobi's elliptic functions can be defined in terms of the theta functions.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Theta series solve heat equations
 
@@ -1591,7 +1591,7 @@
 
 **Wikipedia:** [Theta function](https://en.wikipedia.org/wiki/Theta_function). It says: “The Jacobi theta function is the fundamental solution of the one-dimensional heat equation with spatially periodic boundary conditions.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Two periods forbid lone simple poles
 
@@ -1599,15 +1599,15 @@
 
 *Rules out counterexamples.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CV. Level 3: graduate.
 
-**Definition.** An elliptic function is a meromorphic function on ℂ that repeats under two shifts that are linearly independent over the real numbers. So it takes the same values on opposite edges of every period parallelogram, unlike a singly periodic function such as cot z.
+**Definition.** An elliptic function is a meromorphic function on ℂ that repeats under two shifts ω₁ and ω₂ that are linearly independent over the real numbers. A period parallelogram has vertices p, p + ω₁, p + ω₁ + ω₂ and p + ω₂, for some point p.
 
 **Problem.** An elliptic function cannot have exactly one pole per period parallelogram if that pole is simple.
 
-**How the definition helps.** On a period parallelogram whose edges avoid poles, opposite edge integrals cancel, so the residue theorem makes the enclosed residues sum to zero (our own proof). A single simple pole has nonzero residue, so it cannot occur alone. The singly periodic cot z has one simple pole per period strip (our own counterexample).
+**How the definition helps.** An elliptic function takes the same values on opposite edges of a period parallelogram. So when the edges avoid poles, opposite edge integrals cancel, and the residue theorem makes the enclosed residues sum to zero (our own proof). A single simple pole has nonzero residue, so it cannot occur alone. The singly periodic cot z has one simple pole per period strip (our own counterexample).
 
 **Wikipedia:** [Elliptic function](https://en.wikipedia.org/wiki/Elliptic_function). It says: “Every elliptic function has finitely many poles in ℂ/Λ and the sum of its residues is zero.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weierstrass coordinates generate elliptic functions
 
@@ -1615,15 +1615,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals), 30F10. arXiv math.CA. Level 3: graduate.
 
-**Definition.** Fix a lattice Λ of all integer combinations of two complex numbers independent over the reals. Its Weierstrass function ℘ is the even Λ-periodic function with double poles exactly at Λ and ℘(z) − 1/z² → 0 at 0, and it takes each value only at the points ±z modulo Λ. Its derivative ℘′ is odd.
+**Definition.** Fix a lattice Λ, the set of all integer combinations of two complex numbers independent over the reals. Its Weierstrass function ℘ is the even Λ-periodic meromorphic function with double poles exactly at Λ and with ℘(z) − 1/z² → 0 as z → 0.
 
-**Problem.** Every function periodic under this lattice and analytic except at poles is a rational expression in ℘ and ℘′.
+**Problem.** Every elliptic function for Λ, that is every Λ-periodic meromorphic function on ℂ, is a rational expression in ℘ and ℘′.
 
-**How the definition helps.** Every elliptic function is an even one plus ℘′ times an even one, since the odd part divided by ℘′ is even (our own). Because ℘ identifies only z and −z, an even elliptic function is a meromorphic function of ℘ on the Riemann sphere. A meromorphic function on the sphere is rational.
+**How the definition helps.** The function ℘ takes each value only at the points ±z modulo Λ, and its derivative ℘′ is odd. Every elliptic function is an even one plus ℘′ times an even one, since the odd part divided by ℘′ is even (our own). Because ℘ identifies only z and −z, an even elliptic function is a meromorphic function of ℘ on the Riemann sphere. A meromorphic function on the sphere is rational.
 
 **Wikipedia:** [Elliptic function](https://en.wikipedia.org/wiki/Elliptic_function). It says: “Every elliptic function with respect to a given period lattice Λ can be expressed as a rational function in terms of ℘ and ℘′.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A Gaussian contour makes reciprocal gamma entire
 
@@ -1631,11 +1631,11 @@
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CV. Level 4: research.
 
-**Definition.** Fix σ &gt; 0 and put w = σ + it. Define 1/Γ(z) as 1/π times the integral over all real t of w¹⁻²ᶻexp(w²), using the principal logarithm of w, where \|exp(w²)\| = exp(σ² − t²) is a Gaussian in t.
+**Definition.** Fix σ &gt; 0 and put w = σ + it for real t. Define the reciprocal gamma function 1/Γ(z) as 1/π times the integral over all real t of w¹⁻²ᶻexp(w²). The power w¹⁻²ᶻ uses the principal logarithm of w.
 
 **Problem.** The reciprocal gamma function is entire, meaning that it is complex differentiable everywhere.
 
-**How the definition helps.** The integrand is entire in z, and the Gaussian beats the power growth of w¹⁻²ᶻ uniformly for z in a compact set, so the integral is entire (our own proof). The hard part is to show that this integral equals the reciprocal of the usual gamma function (our own account).
+**How the definition helps.** Since \|exp(w²)\| = exp(σ² − t²) is a Gaussian in t, it beats the power growth of w¹⁻²ᶻ uniformly for z in a compact set (our own proof). The integrand is entire in z, so the integral is entire (our own proof). The hard part is to show that this integral equals the reciprocal of the usual gamma function (our own account).
 
 **Paper or page:** [A Unifying Integral Representation of the Gamma Function and Its Reciprocal](https://arxiv.org/abs/2506.12112v1). It says: “1/Γ(z) = (1/π)G(z), ∀ z ∈ ℂ”
 
@@ -1649,11 +1649,11 @@
 
 *True by definition. Confidence: medium.* MSC 33B30 (Higher logarithm functions), 11G55. arXiv math.CA, math.NT. Level 4: research.
 
-**Definition.** For n ≥ 2 and 0 &lt; \|z\| &lt; 1, Zagier's Pₙ(z) is the real part for odd n, or imaginary part for even n, of the sum of Bₖ(2 log\|z\|)ᵏLiₙ₋ₖ(z)/k! over 0 ≤ k &lt; n, with B₁ = −1/2. Each factor log\|z\| stands in for one lost order of polylogarithm, so every term has total weight n (our own). Extend Pₙ by its single-valued real-analytic continuation away from 0 and 1 and by its continuous limits there.
+**Definition.** For 0 &lt; \|z\| &lt; 1, form the sum of Bₖ(2 log\|z\|)ᵏLiₙ₋ₖ(z)/k! over 0 ≤ k &lt; n, with Bernoulli numbers Bₖ and B₁ = −1/2. For n ≥ 2, Zagier’s single-valued polylogarithm Pₙ(z) is the real part of this sum for odd n and the imaginary part for even n. It extends to a single-valued real-analytic function away from 0 and 1, with continuous limits there.
 
 **Problem.** For integers n,m≥2 and nonzero complex z, Pₙ(zᵐ) equals mⁿ⁻¹ times the sum of Pₙ(ωz) over all mth roots of unity ω.
 
-**How the definition helps.** Under z ↦ zᵐ every term scales by mⁿ⁻¹, since log\|zᵐ\| = m log\|z\| gives mᵏ and the polylogarithm distribution law gives mⁿ⁻ᵏ⁻¹ (our own). Inside the unit disk this proves the identity term by term (our own). The single-valued continuation then carries it to all nonzero z (our own).
+**How the definition helps.** The polylogarithm distribution law says that Liₛ(zᵐ) is mˢ⁻¹ times the sum of Liₛ(ωz) over the mth roots of unity ω (our own). So in term k, log\|zᵐ\| = m log\|z\| gives mᵏ and the law gives mⁿ⁻ᵏ⁻¹, a total factor mⁿ⁻¹ (our own). Inside the unit disk this proves the identity term by term (our own). The single-valued continuation then carries it to all nonzero z (our own).
 
 **nLab:** [polylogarithm](https://ncatlab.org/nlab/show/polylogarithm). It says: “Polylogarithms Liₙ(x) generalize dilogarithms.”
 
@@ -1670,11 +1670,11 @@
 
 *True by definition.* MSC 33B30 (Higher logarithm functions), 11G55. arXiv math.NT, math.CA. Level 4: research.
 
-**Definition.** For integer n &gt; 1 and z ≠ 0,1, the clean value is 2(−1)ⁿ times Pₙ(z) plus the terms (n−2k−1)H²ᵏPₙ₋₂ₖ(z)/(n(2k+1)!) for integers 1 ≤ k &lt; (n−1)/2. Here Pⱼ is Zagier's single-valued polylogarithm and H = log\|z\|², so every added term vanishes on the unit circle.
+**Definition.** Zagier’s single-valued polylogarithm Pⱼ(z) is the real part of Liⱼ(z) for odd j, or the imaginary part for even j, plus terms with a factor log\|z\|. For integer n &gt; 1 and z ≠ 0, 1, the clean single-valued polylogarithm of z is 2(−1)ⁿ times the sum of Pₙ(z) and correction terms. The correction terms are (n − 2k − 1)H²ᵏPₙ₋₂ₖ(z)/(n(2k + 1)!) for integers 1 ≤ k &lt; (n − 1)/2, with H = log\|z\|².
 
-**Problem.** At a root of unity z=exp(iθ) other than 1, the clean value equals 2(−1)ⁿClₙ(θ). Here Clₙ(θ) takes the real part of Liₙ(z) for odd n and the imaginary part for even n.
+**Problem.** At a root of unity z = exp(iθ) other than 1, the clean single-valued polylogarithm of z equals 2(−1)ⁿClₙ(θ). Here the Clausen function Clₙ(θ) is the real part of Liₙ(z) for odd n and the imaginary part for even n.
 
-**How the definition helps.** On the unit circle H = 0, so the clean value is 2(−1)ⁿPₙ(z) (our own calculation). Zagier's Bernoulli formula builds Pₙ from the real or imaginary part of Liₙ plus terms with a factor log\|z\|, so on the circle Pₙ is that part alone. That part is Clₙ(θ).
+**How the definition helps.** On the unit circle H = 0, so every correction term vanishes and the clean single-valued polylogarithm is 2(−1)ⁿPₙ(z) (our own calculation). The terms of Pₙ with a factor log\|z\| vanish there too, so Pₙ(z) is the real or imaginary part of Liₙ(z) alone. That part is Clₙ(θ).
 
 **Paper or page:** [Clean Single-Valued Polylogarithms](https://arxiv.org/abs/2104.04344v2). It says: “Then Iₙᶜˢᵛ(ξ(N)ᵃ) = 2(−1)ⁿ Clₙ(2πa/N)”
 
@@ -1688,11 +1688,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 33B30 (Higher logarithm functions), 39B32. arXiv math.CA. Level 4: research.
 
-**Definition.** V(a,b,c,d) is the Bloch–Wigner dilogarithm of the cross ratio (a−c)(b−d)/((a−d)(b−c)) of four distinct points on the Riemann sphere, taking a limit when one point is ∞. It is one function of four points, so it can be summed over preimages of any four target points.
+**Definition.** The Bloch–Wigner dilogarithm is D(z) = Im Li₂(z) + arg(1 − z) log\|z\|, extended continuously to the Riemann sphere. For four distinct points a, b, c, d of the Riemann sphere, V(a,b,c,d) is D of their cross ratio (a − c)(b − d)/((a − d)(b − c)). When one point is ∞, the cross ratio is a limit.
 
 **Problem.** Let φ be a rational map of degree n ≥ 1, let A, B, C, D be distinct, and fix a with φ(a) = A. Then the sum of V(a,b,c,d) over all preimages b, c, d of B, C, D, counted with multiplicity, is nV(A,B,C,D).
 
-**How the definition helps.** Writing the identity through V gives one formula for every choice of targets, including ∞ (our own explanation). Gangl's Theorem 2.1 supplies the equality, from the generalized functional equation of the dilogarithm.
+**How the definition helps.** Gangl’s Theorem 2.1 supplies the equality, from the generalized functional equation of the dilogarithm. The definition of V adds one formula that holds for every choice of targets, including ∞ (our own explanation).
 
 **nLab:** [cross ratio](https://ncatlab.org/nlab/show/cross+ratio). It says: “The cross ratio (A,B;C,D) is then the image of D under this isomorphism.”
 
@@ -1707,9 +1707,9 @@
 
 *True by definition.* MSC 33B30 (Higher logarithm functions), 11R06. arXiv math.NT, math.CA. Level 4: research.
 
-**Definition.** On the unit circle define D(exp(iθ)) by integrating −log\|1−exp(it)\| from 0 to θ. This D agrees with the Bloch–Wigner dilogarithm on the circle.
+**Definition.** For a point exp(iθ) of the unit circle, the Bloch–Wigner dilogarithm D(exp(iθ)) is the integral of −log\|1 − exp(it)\| from 0 to θ.
 
-**Problem.** The logarithmic Mahler measure of 1+x+y, the mean of log\|1+x+y\| on the unit torus, is D(exp(iπ/3))/π.
+**Problem.** The logarithmic Mahler measure of 1 + x + y is the mean of log\|1 + x + y\| on the torus \|x\| = \|y\| = 1. It equals D(exp(iπ/3))/π.
 
 **How the definition helps.** Jensen's formula averages out y and leaves the mean over x of max(0, log\|1+x\|) (our own proof). After x ↦ −x this is an integral of log\|1−exp(it)\| over t in \[π/3, 5π/3\], so it equals D(exp(iπ/3)) − D(exp(5iπ/3)). The two endpoint values are opposite, and dividing by 2π gives D(exp(iπ/3))/π.
 
@@ -1726,11 +1726,11 @@
 
 *True by definition. Confidence: medium.* MSC 33B30 (Higher logarithm functions), 39B32, 11G55. arXiv math.CA, math.NT. Level 4: research.
 
-**Definition.** For a rational function f other than 0 and 1 on a smooth complex curve X, take the symbol (1−f) ∧ f in Λ²ℂ(X)×, the alternating product that is multiplicative in each slot. The map u ∧ v ↦ log\|u\| d arg v − log\|v\| d arg u sends this symbol to −dD(f), where D is the Bloch–Wigner dilogarithm (our own). Extend both to integer sums of symbols.
+**Definition.** Let ℂ(X)× be the group of nonzero rational functions on a smooth complex curve X. Its exterior square Λ²ℂ(X)× is generated by symbols u ∧ v that are multiplicative in each slot and alternating, so u ∧ u = 0. The symbol of a rational function f other than 0 and 1 is (1 − f) ∧ f.
 
-**Problem.** Write D for the Bloch–Wigner dilogarithm. If Σaⱼ(1−fⱼ) ∧ fⱼ=0, then ΣaⱼD(fⱼ) is constant on each connected open set avoiding zeros, poles and values of one.
+**Problem.** Let D(z) = Im Li₂(z) + arg(1 − z) log\|z\| be the Bloch–Wigner dilogarithm. If integers aⱼ satisfy Σaⱼ(1 − fⱼ) ∧ fⱼ = 0, then ΣaⱼD(fⱼ) is locally constant where no fⱼ is 0, 1 or ∞.
 
-**How the definition helps.** A sum of symbols that is zero maps to zero, so d(ΣaⱼD(fⱼ)) = 0 and the sum is locally constant (our own proof). The map is well defined because it is alternating and additive in each slot. Differentiating D(z) = Im Li₂(z) + arg(1−z) log\|z\| gives the image of (1−f) ∧ f.
+**How the definition helps.** The map u ∧ v ↦ log\|u\| d arg v − log\|v\| d arg u sends the symbol (1 − f) ∧ f to −dD(f) (our own). A sum of symbols that is zero maps to zero, so d(ΣaⱼD(fⱼ)) = 0 and the sum is locally constant (our own proof). The map is well defined because it is alternating and additive in each slot. Differentiating D(z) = Im Li₂(z) + arg(1 − z) log\|z\| gives the image of (1 − f) ∧ f.
 
 **nLab:** [dilogarithm](https://ncatlab.org/nlab/show/dilogarithm). It says: “The Bloch–Wigner dilogarithm is defined by D(z) ≔ Im(Li₂(z)) + arg(1−z) log\|z\|.”
 
@@ -1744,9 +1744,9 @@
 
 *True by definition.* MSC 33B30 (Higher logarithm functions), 11G55, 57K31. arXiv math.CA, math.GT. Level 4: research.
 
-**Definition.** Write Li₂ for the dilogarithm and log for the principal logarithm. On the cover of ℂ∖{0,1} that follows log z + pπi and −log(1−z) + qπi continuously, with integers p and q, set R = Li₂(z) + log(z)log(1−z)/2 + πi(p log(1−z) + q log z)/2 − π²/6. The integers p and q record the sheet of each logarithm, so they absorb its jump across a cut.
+**Definition.** The logarithm cover of ℂ∖{0,1} consists of triples (z, p, q) with integers p and q. It is glued so that log z + pπi and −log(1 − z) + qπi are continuous, where log and Li₂ below are principal branches. The extended Rogers dilogarithm is R(z,p,q) = Li₂(z) + log(z)log(1 − z)/2 + πi(p log(1 − z) + q log z)/2 − π²/6.
 
-**Problem.** The formula for R defines a single-valued function on this logarithm cover with values in ℂ/π²ℤ.
+**Problem.** The extended Rogers dilogarithm R is continuous across the cuts, as a function on the logarithm cover with values in ℂ/π²ℤ.
 
 **How the definition helps.** Crossing a cut changes a logarithm and its sheet index together, and the p and q terms cancel every jump that depends on z (our own account of Neumann's cut calculation). Across the negative axis only an integer multiple of qπ² is left. Across (1,∞) only an integer multiple of pπ² is left.
 
@@ -1762,11 +1762,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 33B30 (Higher logarithm functions), 13F60. arXiv math.CA. Level 4: research.
 
-**Definition.** Along a sequence of cluster mutations, each step gives u = y/(1+y), where y is the mutated coefficient at positive initial values. A step is negative when its tropical monomial, computed with minimum in place of addition, has nonpositive exponents, not all zero, and there we use 1 − u in place of u. The Rogers dilogarithm L(u) = Li₂(u) + log(u)log(1−u)/2 on (0,1) satisfies L(u) + L(1−u) = π²/6.
+**Definition.** The Rogers dilogarithm is L(u) = Li₂(u) + log(u)log(1 − u)/2 for 0 &lt; u &lt; 1. Along a sequence of cluster mutations, each step gives u = y/(1 + y), where y is the mutated coefficient at positive initial values. A step is negative when its tropical monomial, computed with minimum in place of addition, has nonpositive exponents, not all zero.
 
-**Problem.** Suppose the mutations return the initial matrix and coefficient variables up to the same permutation. Then the sum of L(u) over the other steps and of −L(1 − u) over the negative steps is zero.
+**Problem.** Suppose the mutations return the initial matrix and coefficient variables up to the same permutation. Then the sum of L(u) over the steps that are not negative, minus the sum of L(1 − u) over the negative steps, is zero.
 
-**How the definition helps.** The periodic mutation theorem says the sum of L(u) over all steps is π²/6 times the number of negative steps. On each negative step L(u) = π²/6 − L(1−u), so moving each π²/6 across leaves the signed sum zero (our own explanation).
+**How the definition helps.** The Rogers dilogarithm satisfies L(u) + L(1 − u) = π²/6. The periodic mutation theorem says the sum of L(u) over all steps is π²/6 times the number of negative steps. On each negative step L(u) = π²/6 − L(1 − u), so moving each π²/6 across leaves the signed sum zero (our own explanation).
 
 **nLab:** [dilogarithm](https://ncatlab.org/nlab/show/dilogarithm). It says: “the Bloch group, CFT, Liouville gravity, hyperbolic geometry and cluster transformations”
 
@@ -1782,11 +1782,11 @@
 
 *True by definition.* MSC 33B30 (Higher logarithm functions), 39B32. arXiv math.CA, math.NT. Level 4: research.
 
-**Definition.** The Rogers dilogarithm L(t) = Li₂(t) + log(t)log(1 − t)/2 on (0,1) satisfies L(x) + L(y) = L(xy) + L(x′) + L(y′), where x′ = x(1 − y)/(1 − xy) and y′ = y(1 − x)/(1 − xy). For 0 &lt; b &lt; a &lt; 1, start at (x₀,y₀) = (a,b) and iterate (x,y) ↦ (x′,y′).
+**Definition.** The Rogers dilogarithm is L(t) = Li₂(t) + log(t)log(1 − t)/2 for 0 &lt; t &lt; 1, with L(0) = 0. The five-term step sends a pair (x,y) to (x′,y′), where x′ = x(1 − y)/(1 − xy) and y′ = y(1 − x)/(1 − xy).
 
-**Problem.** The sum of L(xₙyₙ) over integers n≥0 is L(a)+L(b)−L((a−b)/(1−b)).
+**Problem.** For 0 &lt; b &lt; a &lt; 1, start at (x₀,y₀) = (a,b) and apply the five-term step repeatedly to get (xₙ,yₙ). The sum of L(xₙyₙ) over integers n ≥ 0 is L(a) + L(b) − L((a − b)/(1 − b)).
 
-**How the definition helps.** Each step turns L(xₙ) + L(yₙ) into L(xₙyₙ) + L(xₙ₊₁) + L(yₙ₊₁), so the sum telescopes to L(a) + L(b) minus the limit of L(xₙ) + L(yₙ) (our own). Both coordinates decrease, and (1 − xₙ)/(1 − yₙ) stays equal to (1 − a)/(1 − b). The limit pair is fixed by the update, so yₙ → 0 and xₙ → (a − b)/(1 − b), with L(0) = 0.
+**How the definition helps.** The five-term relation says L(x) + L(y) = L(xy) + L(x′) + L(y′). So the sum of L(xₙyₙ) over n &lt; N telescopes to L(a) + L(b) − L(x<sub>N</sub>) − L(y<sub>N</sub>) (our own). Both coordinates decrease, and (1 − xₙ)/(1 − yₙ) stays equal to (1 − a)/(1 − b). The limit pair is fixed by the step, so yₙ → 0 and xₙ → (a − b)/(1 − b), with L(0) = 0.
 
 **Wikipedia:** [Dilogarithm](https://en.wikipedia.org/wiki/Dilogarithm). It says: “L(x)+L(y)=L(xy)+L(x(1−y)/(1−xy))+L(y(1−x)/(1−xy)).”
 
@@ -1802,11 +1802,11 @@
 
 *True by definition. Confidence: medium.* MSC 33B30 (Higher logarithm functions), 11G55. arXiv math.CA, math.NT. Level 4: research.
 
-**Definition.** Let A = log\|z\| and B = log\|1−z\|. Zagier's P₃(z) = Re Li₃(z) − A Re Li₂(z) − A²B/3, extended real-analytically across the cut, has derivative −D(z) d arg z + (A/3)(B dA − A dB), with D the Bloch–Wigner dilogarithm (our own).
+**Definition.** Let A = log\|z\| and B = log\|1 − z\|. Zagier’s single-valued trilogarithm is P₃(z) = Re Li₃(z) − A Re Li₂(z) − A²B/3, extended real-analytically across the cut \[1,∞). Here Liₙ is the polylogarithm Σzᵏ/kⁿ, continued analytically.
 
-**Problem.** For z ∉ {0,1}, P₃(z)+P₃(1−z)+P₃(1−1/z)=ζ(3).
+**Problem.** Zagier’s single-valued trilogarithm satisfies P₃(z) + P₃(1 − z) + P₃(1 − 1/z) = ζ(3) for z ∉ {0,1}.
 
-**How the definition helps.** Under z ↦ 1−z and z ↦ 1−1/z, the symmetries of D cancel the angle terms and the log terms sum to zero, so the sum is constant (our own). Letting z → 0 and using P₃(1/z) = P₃(z) gives the constant ζ(3).
+**How the definition helps.** The derivative of P₃ is −D(z) d arg z + (A/3)(B dA − A dB), where D(z) = Im Li₂(z) + arg(1 − z) log\|z\| is the Bloch–Wigner dilogarithm (our own). Since D(1 − z) = −D(z) and D(1 − 1/z) = D(z), the angle terms of the three derivatives cancel, and the log terms sum to zero (our own). So the sum is constant, and letting z → 0 with P₃(1/z) = P₃(z) gives the constant ζ(3) (our own).
 
 **nLab:** [polylogarithm](https://ncatlab.org/nlab/show/polylogarithm). It says: “Polylogarithms Liₙ(x) generalize dilogarithms.”
 
@@ -1820,11 +1820,11 @@
 
 *True by definition.* MSC 33C20 (Generalized hypergeometric series, \_pF<sub>q</sub>). arXiv math.CA. Level 4: research.
 
-**Definition.** For polynomials of degree at most n with constant term one, their finite free multiplicative convolution multiplies the coefficients of xᵏ and divides by Bₖ = (−1)ᵏ binom(n,k), for 0 ≤ k ≤ n. The division removes one copy of the binomial factor when both coefficients contain it.
+**Definition.** Take two polynomials of degree at most n with constant term one. Their finite free multiplicative convolution, normalized to constant term one, has xᵏ coefficient equal to the product of their xᵏ coefficients divided by Bₖ = (−1)ᵏ binom(n,k). A hypergeometric polynomial with upper parameter −n has xᵏ coefficient (−n)ₖ/k! times a ratio of rising factorials (a)ₖ of its other upper and lower parameters (our own).
 
 **Problem.** Take two terminating hypergeometric polynomials, each with upper parameter −n, whose lower rising products are nonzero up to degree n. Their convolution is the hypergeometric polynomial with upper parameter −n and the two remaining parameter lists joined.
 
-**How the definition helps.** Each hypergeometric polynomial with upper parameter −n has xᵏ coefficient Bₖ = (−n)ₖ/k! times a ratio of rising products (our own). The product of coefficients contains Bₖ twice, and the convolution removes one copy. What remains is the hypergeometric polynomial with both parameter lists joined.
+**How the definition helps.** Each xᵏ coefficient of a hypergeometric polynomial with upper parameter −n contains Bₖ = (−n)ₖ/k! once (our own). The product of two such coefficients contains Bₖ twice, and the convolution removes one copy. What remains is the coefficient of the hypergeometric polynomial with both parameter lists joined.
 
 **Paper or page:** [Zeros of generalized hypergeometric polynomials via finite free convolution. Applications to multiple orthogonality](https://arxiv.org/abs/2404.11479v2). It says: “then their n-th free multiplicative convolution is given by”
 
@@ -1832,35 +1832,17 @@
 
 - [Andrei Martinez-Finkelshtein, Rafael Morales, Daniel Perales. Zeros of generalized hypergeometric polynomials via finite free convolution. Applications to multiple orthogonality](https://arxiv.org/abs/2404.11479v2)
 
-### Disjoint weights locate zeros
-
-**Remember:** Each interval contributes its own sign changes to the degree count.
-
-*Rules out counterexamples.* MSC 33C47 (Other special orthogonal polynomials and functions), 42C05. arXiv math.CA. Level 4: research.
-
-**Definition.** An Angelesco system has positive measures μ₁,…,μᵣ with finite moments and infinite supports, each in its own real interval, and the intervals have disjoint interiors. For nonnegative integers n₁,…,nᵣ, the polynomial P must be orthogonal in μⱼ to every polynomial of degree below nⱼ, for each j.
-
-**Problem.** The polynomial with leading coefficient one and degree n₁ + ⋯ + nᵣ satisfying these conditions has exactly nⱼ simple zeros inside interval j.
-
-**How the definition helps.** Fewer than nⱼ sign changes inside interval j would give a polynomial Q of degree below nⱼ with PQ of constant sign there, so ∫PQ dμⱼ ≠ 0 (our own proof). Disjoint interiors keep these sign changes distinct, and together they use up all n₁ + ⋯ + nᵣ zeros, so each zero is simple. Two identical measures at index (1,1) show that the intervals must be separate.
-
-**Paper or page:** [Zeros of Multiple Orthogonal Polynomials: Location and Interlacing](https://arxiv.org/abs/2503.15122v1). It says: “Then Pₙ has exactly nⱼ zeros on each Γ̊ⱼ, and each zero is simple.”
-
-**Sources:**
-
-- [Rostyslav Kozhan, Marcus Vaktnäs. Zeros of Multiple Orthogonal Polynomials: Location and Interlacing](https://arxiv.org/abs/2503.15122v1)
-
 ### Divided differences clear Uvarov denominators
 
 **Remember:** R(z) minus R(x) divides by z minus x, leaving a polynomial.
 
 *True by definition.* MSC 33C47 (Other special orthogonal polynomials and functions), 42C05. arXiv math.CA. Level 4: research.
 
-**Definition.** A Uvarov change replaces a matrix measure μ by ν with dν(x)R(x) = L(x)dμ(x), for polynomial matrices L and R. The Cauchy transform integrates each entry against 1/(z − x), and each divided difference (R(z) − R(x))/(z − x) is again a polynomial.
+**Definition.** A Uvarov change replaces a matrix measure μ on the real line by a matrix measure ν with dν(x)R(x) = L(x)dμ(x), for polynomial matrices L and R. The Cauchy transform of a matrix measure at z integrates each entry against 1/(z − x).
 
 **Problem.** For z outside both supports, the new Cauchy transform times R(z) equals L(z) times the old one plus a polynomial matrix. This needs finite moments up to the degrees of L and R, and the polynomial has degree below the larger of them.
 
-**How the definition helps.** Write R(z) = R(x) + (R(z) − R(x)) inside the integral and use the measure relation, so only divided differences of L and R are left, and they are polynomials (our own). Their degree is below the larger of the degrees of L and R. Constructing ν itself is a separate problem.
+**How the definition helps.** Each divided difference (R(z) − R(x))/(z − x) is a polynomial in z and x. Write R(z) = R(x) + (R(z) − R(x)) inside the integral and use the measure relation (our own). This gives L(z) times the old Cauchy transform plus integrals of divided differences of L and R, which are polynomials in z (our own). Their degree is below the larger of the degrees of L and R.
 
 **Paper or page:** [Uvarov Perturbations for Multiple Orthogonal Polynomials of the Mixed Type on the Step-Line](https://arxiv.org/abs/2510.13754v1). It says: “induces a matrix linear spectral transformation of the form”
 
@@ -1874,7 +1856,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 33C47 (Other special orthogonal polynomials and functions), 42C05. arXiv math.CA. Level 4: research.
 
-**Definition.** A list of counts n is normal for measures μ₁,…,μᵣ with finite moments when exactly one monic polynomial of degree N = n₁ + ⋯ + nᵣ is orthogonal to 1, x, …, x<sup>(nⱼ−1)</sup> in each μⱼ. Equivalently, no nonzero polynomial of degree below N meets these N conditions (our own).
+**Definition.** Let μ₁,…,μᵣ be measures with finite moments, and let n = (n₁,…,nᵣ) be a list of counts with sum N. The list n is normal when exactly one monic polynomial of degree N is orthogonal to 1, x, …, x<sup>(nⱼ−1)</sup> in each μⱼ. Equivalently, no nonzero polynomial of degree below N meets these N conditions (our own).
 
 **Problem.** Let n be a normal list, and let n + eⱼ, which adds one to count j, also be normal. The Wronskian of their two polynomials vanishes at z exactly when multiplying every measure by (x − z)² destroys normality of n.
 
@@ -1910,11 +1892,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 33C47 (Other special orthogonal polynomials and functions), 42C05. arXiv math.CA. Level 4: research.
 
-**Definition.** A list of counts n is normal for measures μ₁,…,μᵣ with finite moments when exactly one monic polynomial P of degree N = n₁ + ⋯ + nᵣ is orthogonal to 1, x, …, x<sup>(nⱼ−1)</sup> in each μⱼ. Equivalently, no nonzero polynomial of degree below N meets these conditions (our own).
+**Definition.** Let μ₁,…,μᵣ be measures with finite moments, and let n = (n₁,…,nᵣ) be a list of counts with sum N. The list n is normal when exactly one monic polynomial P of degree N is orthogonal to 1, x, …, x<sup>(nⱼ−1)</sup> in each μⱼ. Equivalently, no nonzero polynomial of degree below N meets these conditions (our own).
 
 **Problem.** For a normal list, z is a root of its polynomial exactly when multiplying each measure by x − z destroys normality.
 
-**How the definition helps.** If the measures (x − z)μⱼ are not normal, some nonzero Q of degree below N meets their conditions, so (x − z)Q meets the original ones and is a multiple of P by uniqueness (our own proof). Conversely, if P(z) = 0, then P/(x − z) meets the modified conditions and has degree below N.
+**How the definition helps.** If the list is not normal for the measures (x − z)μⱼ, some nonzero Q of degree below N meets their conditions (our own proof). Then (x − z)Q meets the original conditions, so it is a multiple of P by uniqueness, and P(z) = 0 (our own proof). Conversely, if P(z) = 0, then P/(x − z) meets the modified conditions and has degree below N.
 
 **Paper or page:** [Zeros of Multiple Orthogonal Polynomials: Location and Interlacing](https://arxiv.org/abs/2503.15122v1). It says: “Let n be normal with respect to μ.”
 
@@ -1928,15 +1910,15 @@
 
 *True by definition.* MSC 33D52 (Basic orthogonal polynomials and functions associated with root systems (Macdonald polynomials, etc.)). arXiv math.CA. Level 4: research.
 
-**Definition.** In N variables, the first Macdonald operator sums the q-shifts xᵢ ↦ qxᵢ, weighting shift i by the product of (txᵢ − xⱼ)/(xᵢ − xⱼ) over j ≠ i, and it is self-adjoint for the Macdonald inner product. For generic q, t and a partition λ with at most N parts, P\_λ is its symmetric eigenpolynomial with monomial coefficient of m\_λ equal to one and eigenvalue E\_λ = ∑ᵢ q<sup>(λᵢ)</sup>t<sup>(N−i)</sup>, with λ padded by zeros.
+**Definition.** The first Macdonald operator in N variables sums the q-shifts xᵢ ↦ qxᵢ, each weighted by the product of (txᵢ − xⱼ)/(xᵢ − xⱼ) over j ≠ i. For a partition λ with at most N parts, put E\_λ = ∑ᵢ q<sup>(λᵢ)</sup>t<sup>(N−i)</sup>, with λ padded by zeros. For generic q and t, the Macdonald polynomial P\_λ is the symmetric eigenpolynomial with eigenvalue E\_λ in which the monomial symmetric polynomial m\_λ has coefficient one.
 
-**Problem.** For generic parameters, distinct labels have different lists of eigenvalues. The corresponding polynomials are orthogonal for the Macdonald inner product.
+**Problem.** For generic q and t, distinct partitions λ and μ have different eigenvalues E\_λ and E\_μ. Then P\_λ and P\_μ are orthogonal for the Macdonald inner product, a certain inner product on symmetric polynomials that depends on q and t.
 
-**How the definition helps.** Distinct partitions give distinct E\_λ, because the coefficient of each power t<sup>(N−i)</sup> records the part λᵢ (our own argument). Self-adjointness gives (E\_λ − E\_μ)⟨P\_λ,P\_μ⟩ = 0, so ⟨P\_λ,P\_μ⟩ = 0 when λ ≠ μ.
+**How the definition helps.** Eigenvectors of a self-adjoint operator with different eigenvalues are orthogonal, because (E\_λ − E\_μ)⟨P\_λ,P\_μ⟩ = 0. The first Macdonald operator is self-adjoint for the Macdonald inner product, and that fact is the real work. Distinct partitions give distinct E\_λ for generic q and t, because the coefficient of each power t<sup>(N−i)</sup> records the part λᵢ (our own argument).
 
 **Wikipedia:** [Macdonald polynomials](https://en.wikipedia.org/wiki/Macdonald_polynomials). It says: “for an algebra of commuting self-adjoint operators with 1-dimensional eigenspaces”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Balanced parameters give elliptic ratios
 
@@ -1944,11 +1926,11 @@
 
 *Rules out counterexamples.* MSC 33E05 (Elliptic functions and integrals), 33D15. arXiv math.CA. Level 4: research.
 
-**Definition.** For 0 &lt; \|p\| &lt; 1, let θ(x;p) be the product of (1 − xpʲ)(1 − pʲ⁺¹/x) over j ≥ 0, so that θ(px;p) = −θ(x;p)/x. A ratio with equally many factors θ(ax;p) above and θ(bx;p) below, all a and b nonzero, is balanced when the product of the a's equals the product of the b's.
+**Definition.** For 0 &lt; \|p\| &lt; 1, the theta function θ(x;p) is the product of (1 − xpʲ)(1 − pʲ⁺¹/x) over j ≥ 0. A theta ratio has equally many factors θ(ax;p) above and θ(bx;p) below, with all a and b nonzero. The ratio is balanced when the product of the a’s equals the product of the b’s.
 
-**Problem.** A balanced ratio gives a meromorphic function on the complex torus formed by identifying each nonzero x with px.
+**Problem.** A balanced theta ratio is unchanged when x is replaced by px. So it is a meromorphic function on the complex torus formed by identifying each nonzero x with px.
 
-**How the definition helps.** Replacing x by px multiplies each factor by −1/(ax) or −1/(bx), so equal counts leave only the multiplier ∏b/∏a (our own). Balance makes this multiplier one. Without balance, θ(2x;p)/θ(3x;p) gains a factor of 3/2 (our own).
+**How the definition helps.** The theta function satisfies θ(px;p) = −θ(x;p)/x. So replacing x by px multiplies each factor by −1/(ax) or −1/(bx), and equal counts leave only the multiplier ∏b/∏a (our own). Balance makes this multiplier one. Without balance, θ(2x;p)/θ(3x;p) gains a factor of 3/2 (our own).
 
 **Wikipedia:** [Elliptic hypergeometric series](https://en.wikipedia.org/wiki/Elliptic_hypergeometric_series). It says: “the ratio cₙ/cₙ₋₁ is an elliptic function of n”
 
@@ -1962,11 +1944,11 @@
 
 *Rules out counterexamples.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CV. Level 4: research.
 
-**Definition.** Fix complex y and τ with Im τ &gt; 0, and put q = exp(2πiτ). Consider meromorphic f with f(z + π) = f(z) and f(z + πτ) = exp(−2iy)f(z), where exp(2iy) ≠ qⁿ for every integer n, so that no exponential exp(2inz) has this second multiplier.
+**Definition.** Fix τ with Im τ &gt; 0 and put q = exp(2πiτ). A meromorphic function f is quasi-periodic with multiplier exp(−2iy) if f(z + π) = f(z) and f(z + πτ) = exp(−2iy)f(z). We assume that exp(2iy) ≠ qⁿ for every integer n.
 
-**Problem.** A function in this class with only simple poles is determined by the locations and residues of its poles in one period parallelogram.
+**Problem.** A quasi-periodic function with such a multiplier and only simple poles is determined by the locations and residues of its poles in one period parallelogram.
 
-**How the definition helps.** Two functions with the same pole data differ by a pole-free function in the class, which π-periodicity makes a series of terms cₙexp(2inz) (our own). The shift by πτ multiplies term n by qⁿ, never by exp(−2iy), so every cₙ vanishes. At y = 0 the claim fails, because adding a constant keeps the pole data.
+**How the definition helps.** Two functions with the same pole data differ by a pole-free function with the same multiplier, which π-periodicity makes a series of terms cₙexp(2inz) (our own). The shift by πτ multiplies term n by qⁿ, never by exp(−2iy), so every cₙ vanishes. At y = 0 the claim fails, because adding a constant keeps the pole data.
 
 **Paper or page:** [Kronecker theta function and a decomposition theorem for theta functions I](https://arxiv.org/abs/2012.01670v1). It says: “where e²ⁱʸ ≠ qⁿ for n ∈ ℤ.”
 
@@ -1980,11 +1962,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: low.* MSC 33E05 (Elliptic functions and integrals), 39A10, 14K20. arXiv math.NT, math.CV. Level 4: research.
 
-**Definition.** Fix a shift s on a complex torus with ks ≠ 0 for every positive integer k, so each orbit of shifts is infinite. The orbital residues of an elliptic function are, for each orbit and each k ≥ 1, the sum of its coefficients of (z − a)⁻ᵏ over the poles a in that orbit. A summable function g(z+s) − g(z), with g elliptic, has all orbital residues zero, since the shift only slides poles along orbits (our own).
+**Definition.** Fix a shift s on a complex torus with ks ≠ 0 for every positive integer k, so each orbit of shifts is infinite. An orbital residue of an elliptic function is the sum of its coefficients of (z − a)⁻ᵏ over the poles a in one orbit, for one k ≥ 1. An elliptic function is summable if it equals g(z + s) − g(z) for an elliptic function g.
 
-**Problem.** Let s be non-torsion and fix the normalization the paper calls an analytic pinning. All orbital residues of an elliptic f vanish exactly when f is summable plus a + b(ζ(z + s) − ζ(z)) for constants a and b, where ζ is the Weierstrass zeta function with ζ′ = −℘.
+**Problem.** Let ζ be the Weierstrass zeta function, with ζ′ = −℘, and fix the normalization that the source calls an analytic pinning. All orbital residues of an elliptic f vanish exactly when f is summable plus a + b(ζ(z + s) − ζ(z)) for constants a and b.
 
-**How the definition helps.** Orbital residues are exactly the pole data that a shift difference cannot change (our own explanation). The cited corollary with analytic pinning proves the converse, with a constant and a multiple of ζ(z+s) − ζ(z) as the only extra terms.
+**How the definition helps.** A summable function g(z + s) − g(z) has all orbital residues zero, since the shift only slides poles along orbits (our own). The cited corollary with analytic pinning proves the converse, with a constant and a multiple of ζ(z + s) − ζ(z) as the only extra terms.
 
 **Paper or page:** [Summability of Elliptic Functions via Residues](https://arxiv.org/abs/2503.22770). It says: “Dreyfus, Hardouin, Roques, and Singer introduced a notion of elliptic orbital residues, which altogether serve as a partial obstruction to summability for elliptic functions with respect to the shift by a non-torsion point over an elliptic curve.”
 

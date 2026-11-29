@@ -12,7 +12,7 @@
 
 **Wikipedia:** [Differentiable manifold](https://en.wikipedia.org/wiki/Differentiable_manifold). It says: “A differentiable atlas determines a maximal differentiable atlas, consisting of all charts which are differentiably compatible with the given atlas.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Curve velocities give tangent spaces their dimension
 
@@ -20,7 +20,7 @@
 
 *True by definition.* MSC 58A05 (Differentiable manifolds, foundations). arXiv math.DG. Level 2: later undergraduate.
 
-**Definition.** A tangent vector at a point is a class of smooth curves through it, where two curves are equal when their velocities at time zero agree in a chart. So a chart sends each class to one velocity vector in ℝⁿ.
+**Definition.** A tangent vector at a point is a class of smooth curves through it. Two curves are in the same class when their velocities at time zero agree in a chart. So a chart sends each class to one velocity vector in ℝⁿ.
 
 **Problem.** At each point of a smooth n-dimensional manifold, any chart identifies its tangent space linearly with ℝⁿ.
 
@@ -30,7 +30,7 @@
 
 **Paper or page:** [Tangent Space is Vector Space](https://proofwiki.org/wiki/Tangent_Space_is_Vector_Space). It says: “Then Tₘ M is a real vector space of dimension n”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining cotangent vectors as I/I² makes the product rule automatic
 
@@ -40,13 +40,13 @@
 
 **Definition.** The cotangent space at x is Iₓ/Iₓ², the smooth functions vanishing at x modulo sums of products of two such functions. The differential df is the class of f − f(x), so it keeps the first-order part of f and drops all second-order terms.
 
-**Problem.** At x, the differential satisfies d(fg) = f(x) dg + g(x) df. In algebraic geometry, the analogous quotient of the maximal ideal of the local ring by its square gives the Zariski cotangent space.
+**Problem.** At each point x, the differential satisfies the product rule d(fg) = f(x) dg + g(x) df.
 
 **How the definition helps.** The product rule follows from fg − f(x)g(x) = f(x)(g − g(x)) + g(x)(f − f(x)) + (f − f(x))(g − g(x)) (our own). The last term lies in Iₓ², so it vanishes in the quotient (our own). The hard part is the isomorphism with the dual of the tangent space, which needs Hadamard's lemma (our own).
 
 **Wikipedia:** [Cotangent space](https://en.wikipedia.org/wiki/Cotangent_space). It says: “the cotangent space can be defined as the quotient space T\*ₓM = Iₓ/Iₓ² by showing that the two spaces are isomorphic to each other.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Half-space charts give the boundary its own smooth structure
 
@@ -54,7 +54,7 @@
 
 *True by definition.* MSC 58A05 (Differentiable manifolds, foundations), 57R40. arXiv math.DG. Level 2: later undergraduate.
 
-**Definition.** A smooth manifold with boundary has charts onto open subsets of the closed half-space {last coordinate ≥ 0}, with chart changes that extend smoothly to open sets of ℝⁿ. Its boundary is the set of points that charts send to the flat face, where the last coordinate is zero.
+**Definition.** A smooth manifold with boundary has charts onto open subsets of the closed half-space, where the last coordinate is at least zero. Chart changes must extend smoothly to open sets of ℝⁿ. Its boundary is the set of points that charts send to the flat face, where the last coordinate is zero.
 
 **Problem.** The nonempty boundary of a smooth n-dimensional manifold with boundary is a smooth manifold of dimension n − 1 without boundary.
 
@@ -116,19 +116,19 @@
 
 **nLab:** [product manifold](https://ncatlab.org/nlab/show/product+manifold). It says: “its underlying topological space is the product topological space and its charts are the Cartesian product of the given charts”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Second countability lets smooth functions determine maps of manifolds (Milnor's exercise)
 
-**Remember:** A countable base makes every real character a point evaluation.
+**Remember:** A countable base makes every algebra map to ℝ a point evaluation.
 
 *Rules out counterexamples.* MSC 58A05 (Differentiable manifolds, foundations), 54D70, 26E10. arXiv math.DG. Level 2: later undergraduate.
 
-**Definition.** Here a manifold is a finite-dimensional Hausdorff smooth manifold whose topology has a countable base. Then it has countably many components, and every unital algebra map C∞(M) → ℝ is evaluation at a point (our own).
+**Definition.** A smooth manifold is second countable if its topology has a countable base. Here every manifold is finite-dimensional, Hausdorff and second countable.
 
 **Problem.** For finite-dimensional Hausdorff second-countable smooth manifolds M and N, every unital ℝ-algebra map C∞(N) → C∞(M) is pullback along a unique smooth map M → N.
 
-**How the definition helps.** A countable base rules out a discrete manifold of measurable cardinality, where a nonprincipal countably complete ultrafilter gives a real character that is not a point evaluation. By Milnor’s character theorem, each point evaluation after the given algebra map is evaluation at a unique point of N, which defines the map (our own). Coordinate functions localized by bump functions show that this map is smooth (our own).
+**How the definition helps.** With a countable base, every unital algebra map C∞(N) → ℝ is evaluation at a unique point of N, by Milnor's exercise (our own). So each point evaluation on M, composed with the given algebra map, is evaluation at one point of N, which defines the map M → N (our own). Coordinate functions localized by bump functions show that this map is smooth (our own). The countable base excludes a discrete manifold of measurable cardinality, where a countably complete nonprincipal ultrafilter gives a unital algebra map to ℝ that is no point evaluation.
 
 **nLab:** [embedding of smooth manifolds into formal duals of R-algebras](https://ncatlab.org/nlab/show/embedding+of+smooth+manifolds+into+formal+duals+of+R-algebras), [topological manifold](https://ncatlab.org/nlab/show/topological+manifold). It says: “If one drops the second countability assumption on manifolds, allowing sets of connected components to have the cardinality of a measurable cardinal”
 
@@ -151,7 +151,7 @@
 
 **Wikipedia:** [Tangent space](https://en.wikipedia.org/wiki/Tangent_space). It says: “While the definition via the velocity of curves is intuitively the simplest, it is also the most cumbersome to work with.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Velocity coordinates make the tangent map smooth
 
@@ -167,7 +167,7 @@
 
 **nLab:** [tangent bundle](https://ncatlab.org/nlab/show/tangent+bundle). It says: “and then gluing these local constructions together via transition functions”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### With tangent vectors as classes of curves, the chain rule is associativity
 
@@ -175,7 +175,7 @@
 
 *True by definition.* MSC 58A05 (Differentiable manifolds, foundations). arXiv math.DG. Level 2: later undergraduate.
 
-**Definition.** A tangent vector at x is a class \[γ\] of smooth curves with γ(0) = x, where two curves are equal when their velocities at zero agree in a chart. The differential of a smooth map f pushes a curve forward: df\[γ\] = \[f ∘ γ\].
+**Definition.** A tangent vector at x is a class \[γ\] of smooth curves with γ(0) = x. Two curves are in the same class when their velocities at zero agree in a chart. The differential of a smooth map f pushes a curve forward: df\[γ\] = \[f ∘ γ\].
 
 **Problem.** For smooth maps f: X → Y and g: Y → Z, d(g ∘ f) = dg ∘ df. So differentiation is a functor on smooth manifolds.
 
@@ -183,7 +183,7 @@
 
 **nLab:** [chain rule](https://ncatlab.org/nlab/show/chain+rule). It says: “If one thinks of a tangent vector v ∈ T<sub>x</sub> X to be an equivalence class of a smooth path γ<sub>v</sub> : \[−ε,ε\] → X, for some ε &gt; 0, with γ(0) = x, then the chain rule is the associativity”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A radial integral gives the Poincaré lemma on star-shaped sets
 
@@ -191,15 +191,15 @@
 
 *True by definition.* MSC 58A10 (Differential forms in global analysis). arXiv math.DG. Level 2: later undergraduate.
 
-**Definition.** An open set is star-shaped about a if it contains the segment from a to each of its points. To get Kω, pull ω back along the shrinking map H(t,x) = a + t(x − a), insert the time direction first, and integrate over t from 0 to 1.
+**Definition.** An open set in ℝⁿ is star-shaped about a if it contains the segment from a to each of its points. The radial homotopy operator K acts on a form ω on such a set. It pulls ω back along H(t,x) = a + t(x − a), inserts the time direction first, and integrates over t from 0 to 1.
 
-**Problem.** If a smooth form ω of positive degree on this set is closed, meaning dω = 0, then d(Kω) = ω.
+**Problem.** Let ω be a smooth form of positive degree on an open set that is star-shaped about a. If ω is closed, meaning dω = 0, then d(Kω) = ω for the radial homotopy operator K.
 
 **How the definition helps.** The homotopy formula gives dK + Kd = (pullback at time 1) − (pullback at time 0), by the fundamental theorem of calculus (our own). At time 1 the map is the identity, and at time 0 it is constant, which kills every form of positive degree (our own). So for closed ω, d(Kω) = ω, and Kω is an explicit primitive (our own).
 
 **nLab:** [Poincaré lemma](https://ncatlab.org/nlab/show/Poincar%C3%A9+lemma). It says: “an explicit formula for a form λ with dλ = ω is given by”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Closed forms give the same line integral along deformed paths
 
@@ -215,7 +215,7 @@
 
 **nLab:** [closed differential form](https://ncatlab.org/nlab/show/closed+differential+form). It says: “is called closed if the de Rham differential d ∶ Ωᵖ(X) → Ωᵖ⁺¹(X) sends it to zero”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining cube boundaries as signed face sums makes ∂∂ = 0 automatic
 
@@ -243,13 +243,13 @@
 
 **Definition.** A smooth differential k-form assigns to each tangent space an alternating k-linear function, with smooth coefficients in every chart. So it is something that can be integrated over oriented k-dimensional pieces, and functions, line elements, flux elements and volume elements are all forms.
 
-**Problem.** Let Ω be an oriented n-manifold with boundary and ω a compactly supported (n−1)-form on Ω; then the integral of ω over ∂Ω equals the integral of dω over Ω. The fundamental theorem of calculus, Green's theorem, the Kelvin–Stokes theorem and the divergence theorem are its cases in dimensions 1, 2 and 3.
+**Problem.** Let ω be a smooth compactly supported (n−1)-form on an oriented n-manifold Ω with boundary ∂Ω. Then the integral of ω over ∂Ω equals the integral of its exterior derivative dω over Ω.
 
-**How the definition helps.** Because all the classical integrands are forms, one statement covers them all. The generalized Stokes theorem pairs a boundary integral with an integral of the exterior derivative, and forms of the right degrees recover each classical formula (our own).
+**How the definition helps.** Because all the classical integrands are forms, one statement covers them all. The generalized Stokes theorem pairs a boundary integral with an integral of the exterior derivative, and forms of the right degrees recover each classical formula (our own). The fundamental theorem of calculus, Green's theorem, the Kelvin–Stokes theorem and the divergence theorem are its cases in dimensions 1, 2 and 3.
 
 **Wikipedia:** [Generalized Stokes theorem](https://en.wikipedia.org/wiki/Generalized_Stokes_theorem). It says: “is a statement about the integration of differential forms on manifolds, which both simplifies and generalizes several theorems from vector calculus.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nonzero top forms give a global test for orientability
 
@@ -265,7 +265,7 @@
 
 **nLab:** [volume form](https://ncatlab.org/nlab/show/volume+form). It says: “A volume form defines an orientation on X, the one relative to which it is positive definite.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### One exterior derivative explains two zero identities
 
@@ -273,7 +273,7 @@
 
 *True by definition.* MSC 58A10 (Differential forms in global analysis). arXiv math.DG. Level 2: later undergraduate.
 
-**Definition.** In ℝ³, functions, dot-product forms v ↦ F · v, flux forms (u,v) ↦ det(F,u,v), and multiples f dx ∧ dy ∧ dz of the volume form are the forms of degrees 0 to 3. On them the exterior derivative d acts as gradient, then curl, then divergence.
+**Definition.** The exterior derivative d sends forms of degree k to forms of degree k + 1. In ℝ³ the forms of degrees 0 to 3 are functions, dot-product forms v ↦ F · v, flux forms (u,v) ↦ det(F,u,v), and multiples of the volume form. On them d acts as gradient, then curl, then divergence.
 
 **Problem.** In ℝ³, the curl of a smooth gradient is zero. The divergence of the curl of a smooth vector field is also zero.
 
@@ -299,7 +299,7 @@
 
 **Wikipedia:** [Curl (mathematics)](https://en.wikipedia.org/wiki/Curl_%28mathematics%29). It says: “Although expressed in terms of coordinates, the result is invariant under proper rotations of the coordinate axes but the result inverts under reflection.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Star-shaped domains give divergence-free fields vector potentials
 
@@ -307,15 +307,15 @@
 
 *Rules out counterexamples.* MSC 58A10 (Differential forms in global analysis). arXiv math.DG. Level 2: later undergraduate.
 
-**Definition.** A vector potential for F is a field A with curl A = F. In forms, this says dα = β, where α(u) = A · u and β(u,v) = det(F,u,v) is the flux form of F, and zero divergence says dβ = 0 (our own). A star-shaped set contains every segment from one fixed point to its other points.
+**Definition.** A vector potential for a field F is a field A with curl A = F. A star-shaped set contains every segment from one fixed point to its other points.
 
 **Problem.** Every smooth field with zero divergence on a star-shaped open set in ℝ³ has a smooth vector potential.
 
-**How the definition helps.** On a star-shaped set, the Poincaré lemma gives α with dα = β, and the field A of α has curl A = F (our own). The condition is needed: on ℝ³ minus the origin, x/\|x\|³ has zero divergence but outward flux 4π through the unit sphere (our own). Every curl has zero flux through that sphere by Stokes’s theorem (our own).
+**How the definition helps.** Zero divergence says dβ = 0 for the flux form β(u,v) = det(F,u,v) (our own). On a star-shaped set, the Poincaré lemma gives a one-form α(u) = A · u with dα = β, which says curl A = F (our own). The condition is needed: on ℝ³ minus the origin, x/\|x\|³ has zero divergence but outward flux 4π through the unit sphere (our own). Every curl has zero flux through that sphere by Stokes’s theorem (our own).
 
 **nLab:** [Poincaré lemma](https://ncatlab.org/nlab/show/Poincar%C3%A9+lemma). It says: “for ω any closed form on X in positive degree”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The product rule makes exterior differentiation commute with pullback
 
@@ -341,7 +341,7 @@
 
 *True by definition.* MSC 58A10 (Differential forms in global analysis). arXiv math.DG. Level 2: later undergraduate.
 
-**Definition.** Represent fields A and B by the forms α(u) = A · u and β(u) = B · u. Their wedge product, (α ∧ β)(u,v) = α(u)β(v) − α(v)β(u), is the flux form of A × B, that is, (u,v) ↦ det(A × B,u,v).
+**Definition.** The wedge product of two one-forms α and β is the two-form (α ∧ β)(u,v) = α(u)β(v) − α(v)β(u). For α(u) = A · u and β(u) = B · u in ℝ³, it is the flux form of A × B, that is, (u,v) ↦ det(A × B,u,v).
 
 **Problem.** For smooth fields A and B in ℝ³, div(A × B) = B · curl A − A · curl B.
 
@@ -349,7 +349,7 @@
 
 **Paper or page:** [Divergence of Vector Cross Product](https://proofwiki.org/wiki/Divergence_of_Vector_Cross_Product). It says: “div(A × B) = B · curl A − A · curl B”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A continuous unit normal makes signed surface flux well defined
 
@@ -365,7 +365,7 @@
 
 **Wikipedia:** [Orientability](https://en.wikipedia.org/wiki/Orientability). It says: “For surfaces embedded in Euclidean space, an orientation is specified by the choice of a continuously varying surface normal n at every point.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Compactly supported primitives rule out boundary terms at infinity
 
@@ -381,7 +381,7 @@
 
 **Paper or page:** [General Stokes' Theorem](https://proofwiki.org/wiki/General_Stokes'_Theorem). It says: “Let ω be a smooth (n − 1)-form with compact support on a smooth n-dimensional oriented manifold X.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Null sets on smooth manifolds are defined chart by chart
 
@@ -425,11 +425,11 @@
 
 *True by definition.* MSC 58C35 (Integration on manifolds; measures on manifolds). arXiv math.DG. Level 2: later undergraduate.
 
-**Definition.** The integral of a k-form α over a parametrization c is the ordinary integral of α evaluated on the ordered partial derivatives of c. Since α is alternating, a change of parameters multiplies this integrand by the signed Jacobian determinant (our own).
+**Definition.** The integral of a k-form α over a parametrization c is the ordinary integral of α evaluated on the ordered partial derivatives of c.
 
 **Problem.** For a convergent form integral, a smooth change of parameters with smooth inverse preserves the integral if it preserves orientation. It negates the integral if it reverses orientation.
 
-**How the definition helps.** Ordinary change of variables uses the absolute value of the Jacobian, so it cancels the magnitude and leaves only the sign (our own). A positive sign preserves the integral, and a negative sign negates it (our own).
+**How the definition helps.** Since α is alternating, a change of parameters multiplies the integrand by the signed Jacobian determinant (our own). Ordinary change of variables uses the absolute value of the Jacobian, so it cancels the magnitude and leaves only the sign (our own). A positive sign preserves the integral, and a negative sign negates it (our own).
 
 **Paper or page:** [Diffgeo: Stokes](https://venhance.github.io/napkin/Napkin.pdf). It says: “Let c be a k-cell, α a k-form, and φ a reparametrization.”
 
@@ -487,7 +487,7 @@
 
 **nLab:** [basic differential form](https://ncatlab.org/nlab/show/basic+differential+form). It says: “If the fibers of p are connected (otherwise the characterization given below is valid only locally in E)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining Lie derivatives by flows makes the wedge product rule immediate
 
@@ -521,7 +521,7 @@
 
 **Wikipedia:** [Divergence](https://en.wikipedia.org/wiki/Divergence). It says: “This means that the divergence measures the rate of expansion of a unit of volume (a volume element) as it flows with the vector field.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lie and exterior derivatives commute
 
@@ -537,7 +537,7 @@
 
 **nLab:** [Lie derivative](https://ncatlab.org/nlab/show/Lie+derivative). It says: “the linearization of the pullback of ω along the flow exp(X −)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Closed twists square to zero
 
@@ -545,7 +545,7 @@
 
 *Rules out counterexamples.* MSC 58A12 (de Rham theory in global analysis). arXiv math.DG. Level 3: graduate.
 
-**Definition.** For a real three-form H with dH = 0, the twisted derivative on smooth real forms, graded by parity, is Dα = dα + H ∧ α.
+**Definition.** For a real three-form H with dH = 0, the twisted exterior derivative on smooth real forms, graded by parity, is Dα = dα + H ∧ α.
 
 **Problem.** The twisted exterior derivative has square zero and hence defines cohomology.
 
@@ -553,7 +553,7 @@
 
 **nLab:** [twisted de Rham cohomology](https://ncatlab.org/nlab/show/twisted+de+Rham+cohomology). It says: “Notice that this is nilpotent, due to the odd degree of H, such that H ∧ H = 0, and the closure of H, d H = 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Invariance makes Cartan differentials square to zero
 
@@ -569,7 +569,7 @@
 
 **nLab:** [equivariant de Rham cohomology](https://ncatlab.org/nlab/show/equivariant+de+Rham+cohomology). It says: “Equip this graded vector space Ω•(G, 𝔥∗\[1\])ᴳ with a differential d by”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Boundary Hodge spectra pair up
 
@@ -577,15 +577,15 @@
 
 *True by definition. Confidence: medium.* MSC 58A14 (Hodge theory in global analysis). arXiv math.DG, math.AP. Level 3: graduate.
 
-**Definition.** Absolute boundary conditions require the normal parts of α and dα to vanish on the boundary. Relative conditions require the tangential parts of α and d⁎α to vanish, where d⁎ is the formal adjoint of d. The Hodge star swaps normal and tangential parts, and swaps d with d⁎ up to sign.
+**Definition.** Absolute boundary conditions require the normal parts of α and dα to vanish on the boundary. Relative boundary conditions require the tangential parts of α and d⁎α to vanish, where d⁎ is the formal adjoint of d.
 
-**Problem.** On a compact oriented Riemannian n-manifold with smooth boundary, absolute k-forms and relative (n − k)-forms have identical Laplacian spectra, including multiplicities.
+**Problem.** Let M be a compact oriented Riemannian n-manifold with smooth boundary. The Laplacian on k-forms with absolute boundary conditions and the Laplacian on (n − k)-forms with relative boundary conditions have the same spectrum, with multiplicities.
 
-**How the definition helps.** So the star maps the absolute eigenvalue problem in degree k onto the relative one in degree n − k and commutes with the Laplacian (our own). Boundary elliptic theory gives the operator domains on which this holds.
+**How the definition helps.** The Hodge star swaps normal and tangential parts, and swaps d with d⁎ up to sign. So it maps the absolute eigenvalue problem in degree k onto the relative one in degree n − k and commutes with the Laplacian (our own). Boundary elliptic theory gives the operator domains on which this holds.
 
 **Paper or page:** [Well-Posedness of the Hodge Wave Equation on a Compact Manifold](https://arxiv.org/abs/2502.01514v2). It says: “Moreover, we have the following relations between the spaces of weakly differentiable forms: ⋆(HΩᵏ(M)) = H⋆Ωⁿ⁻ᵏ(M)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining harmonic as closed and coclosed shows the Hodge star preserves it
 
@@ -593,7 +593,7 @@
 
 *True by definition. Confidence: medium.* MSC 58A14 (Hodge theory in global analysis), 58A10. arXiv math.DG. Level 3: graduate.
 
-**Definition.** On a closed oriented Riemannian manifold, a form ω is harmonic when dω = 0 and d\*ω = 0, where d\* is the formal adjoint of d. The nLab uses the kernel of the Hodge Laplacian instead, and the two definitions agree.
+**Definition.** On a closed oriented Riemannian manifold, a form ω is harmonic when dω = 0 and d\*ω = 0, where d\* is the formal adjoint of d.
 
 **Problem.** On a compact oriented Riemannian manifold without boundary, the Hodge star sends harmonic forms to harmonic forms of complementary degree.
 
@@ -601,7 +601,7 @@
 
 **nLab:** [harmonic differential form](https://ncatlab.org/nlab/show/harmonic+differential+form). It says: “if it is in the kernel of the Laplace operator”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Form degrees preserve Hodge filtration
 
@@ -609,15 +609,15 @@
 
 *True by definition.* MSC 58A14 (Hodge theory in global analysis), 32Q15. arXiv math.DG. Level 3: graduate.
 
-**Definition.** Stage p of the Hodge filtration is the image in complex cohomology of the hypercohomology of the holomorphic de Rham complex with degrees below p removed. So it is built only from holomorphic forms of degree at least p.
+**Definition.** Stage p of the Hodge filtration of a complex manifold is a subspace of its complex cohomology. Take the holomorphic de Rham complex with degrees below p removed, and its hypercohomology, the cohomology of a complex of sheaves. Stage p is the image of that hypercohomology in complex cohomology.
 
-**Problem.** Holomorphic pullback preserves every stage of the Hodge filtration.
+**Problem.** Pullback along a holomorphic map of complex manifolds sends each stage of the Hodge filtration into the same stage.
 
 **How the definition helps.** Pullback keeps form degrees and commutes with d, so it maps each truncated complex to the matching truncated complex (our own). Passing to cohomology, it maps each stage into the same stage (our own). On compact Kähler manifolds, Hodge theory matches these stages with harmonic forms having at least p holomorphic factors in every term.
 
 **nLab:** [holomorphic de Rham complex](https://ncatlab.org/nlab/show/holomorphic+de+Rham+complex). It says: “If X happens to be a Kähler manifold then the Frölicher spectral sequence shows that this coincides with the more traditional definition via harmonic differential forms”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Harmonic representatives minimize the norm
 
@@ -633,7 +633,7 @@
 
 **Wikipedia:** [Hodge theory](https://en.wikipedia.org/wiki/Hodge_theory). It says: “the harmonic representative is the unique closed form of minimum L² norm that represents a given cohomology class.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Harmonic stars give the signature
 
@@ -641,15 +641,15 @@
 
 *True by definition.* MSC 58A14 (Hodge theory in global analysis). arXiv math.DG, math.AP. Level 3: graduate.
 
-**Definition.** The Hodge star ⋆ is defined by α ∧ ⋆β = ⟨α,β⟩ vol, with vol the metric volume form. In middle degree on an oriented Riemannian 4m-manifold it squares to one, splitting forms into self-dual (⋆α = α) and anti-self-dual (⋆α = −α) ones. So the integral of α ∧ α is ‖α‖² on self-dual forms and −‖α‖² on anti-self-dual ones (our own).
+**Definition.** The Hodge star ⋆ on an oriented Riemannian manifold is defined by α ∧ ⋆β = ⟨α,β⟩ vol, with vol the metric volume form. In middle degree on a 4m-manifold it squares to one. A middle-degree form α is self-dual if ⋆α = α and anti-self-dual if ⋆α = −α.
 
 **Problem.** On a closed oriented Riemannian 4m-manifold, the intersection signature equals the dimension of self-dual harmonic forms minus the dimension of anti-self-dual harmonic forms.
 
-**How the definition helps.** So the intersection pairing is positive definite on self-dual harmonic forms and negative definite on anti-self-dual ones (our own). The two spaces are orthogonal for the pairing (our own), and the Hodge theorem identifies their sum with middle cohomology. So the signature is the difference of their dimensions, with no diagonalization needed.
+**How the definition helps.** The integral of α ∧ α is ‖α‖² on self-dual forms and −‖α‖² on anti-self-dual ones (our own). So the intersection pairing is positive definite on self-dual harmonic forms and negative definite on anti-self-dual ones (our own). The two spaces are orthogonal for the pairing (our own), and the Hodge theorem identifies their sum with middle cohomology. So the signature is the difference of their dimensions, with no diagonalization needed.
 
 **nLab:** [Hodge star operator](https://ncatlab.org/nlab/show/Hodge+star+operator). It says: “α ∧ ⋆β = (α ∣ β) vol₍g₎”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Integrating heat gives Green operators
 
@@ -665,7 +665,7 @@
 
 **Paper or page:** [On linking numbers and Biot-Savart kernels](https://arxiv.org/abs/2509.02802v1). It says: “G<sub>k</sub>(\\omega )=\\int \_0<sup>\\infty </sup>e<sup>-t\\Delta </sup>\\omega \~  dt”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Product Hodge Laplacians add
 
@@ -673,15 +673,15 @@
 
 *True by definition.* MSC 58A14 (Hodge theory in global analysis). arXiv math.DG, math.AP. Level 3: graduate.
 
-**Definition.** On a product M × N with the product metric, d + d⁎ splits as D<sub>M</sub> + εD<sub>N</sub>. Here D<sub>M</sub> = d<sub>M</sub> + d<sub>M</sub>⁎ and D<sub>N</sub> = d<sub>N</sub> + d<sub>N</sub>⁎ act on the two factors, and ε is (−1)ᵖ on forms of degree p in the M directions.
+**Definition.** The Hodge Laplacian is Δ = (d + d⁎)², where d⁎ is the adjoint of d. On a product M × N with the product metric, d + d⁎ = D<sub>M</sub> + εD<sub>N</sub>. Here D<sub>M</sub> = d<sub>M</sub> + d<sub>M</sub>⁎ and D<sub>N</sub> = d<sub>N</sub> + d<sub>N</sub>⁎ act on the two factors, and ε is (−1)ᵖ on forms of degree p in the M directions.
 
-**Problem.** For closed Riemannian manifolds with the product metric, the Laplacian on forms is the sum of the two factor Laplacians.
+**Problem.** Let M and N be closed Riemannian manifolds. The Hodge Laplacian on forms of M × N with the product metric is Δ<sub>M</sub> + Δ<sub>N</sub>, the sum of the two factor Laplacians.
 
 **How the definition helps.** Squaring gives Δ<sub>M</sub> + Δ<sub>N</sub> plus the mixed terms D<sub>M</sub> εD<sub>N</sub> + εD<sub>N</sub> D<sub>M</sub> (our own). D<sub>M</sub> changes the parity of the M degree, so D<sub>M</sub> ε = −εD<sub>M</sub>, and the mixed terms cancel (our own).
 
 **Paper or page:** [On linking numbers and Biot-Savart kernels](https://arxiv.org/abs/2509.02802v1). It says: “Δ = Δₓ + Δᵧ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reduced classes have harmonic representatives
 
@@ -689,15 +689,15 @@
 
 *Rules out counterexamples.* MSC 58A14 (Hodge theory in global analysis). arXiv math.DG, math.AP. Level 3: graduate.
 
-**Definition.** Reduced L² cohomology takes the closed square-integrable forms, a closed subspace because d is a closed operator, and divides by the closure of the derivatives. A harmonic form is a closed form orthogonal to every derivative, hence to that closure.
+**Definition.** Reduced L² cohomology of a Riemannian manifold starts from the square-integrable forms ω with dω = 0. It divides them by the closure, in the L² norm, of the space of derivatives dα. A harmonic form is such an ω that is orthogonal to every derivative.
 
 **Problem.** Every reduced L² cohomology class contains exactly one harmonic form.
 
-**How the definition helps.** Closed forms split orthogonally into harmonic forms plus the closed subspace of norm limits of derivatives, so each class has exactly one harmonic member. Without the closure the result fails (our own example): on the real line, the indicator of (0,1) times dx is a limit of derivatives but not a derivative, so its unreduced class is nonzero and contains no harmonic form.
+**How the definition helps.** The forms with dω = 0 split orthogonally into the harmonic forms and the closure of the derivatives, so each class has exactly one harmonic member. Without the closure the result fails. On the real line, the indicator of (0,1) times dx is a limit of derivatives but not a derivative (our own example). So its unreduced class is nonzero and contains no harmonic form (our own).
 
 **Paper or page:** [Geometric singularities and Hodge theory](https://arxiv.org/abs/2407.01170v3). It says: “We have that $\\ker (\\Gamma ) = \\ker (\\Pi ) \\oplus \\overline{\\mathrm{ran}(\\Gamma )}$”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Exterior closure detects integrable planes
 
@@ -705,15 +705,15 @@
 
 *Rules out counterexamples.* MSC 58A17 (Pfaffian systems). arXiv math.DG. Level 3: graduate.
 
-**Definition.** For a smooth distribution E of constant rank, its ideal consists of the differential forms generated locally by the one-forms vanishing on E. The ideal is closed under d when the derivative of each such one-form lies in the ideal again, that is, vanishes on pairs of vectors in E.
+**Definition.** A distribution E of constant rank is a smooth choice of a subspace, called a plane, in each tangent space. Its ideal consists of the differential forms generated locally by the one-forms that vanish on E. The ideal is closed under d when dα vanishes on pairs of vectors in E for each such one-form α.
 
-**Problem.** Through every point passes a local integral leaf, a submanifold whose tangent spaces are the planes of E, exactly when the ideal of E is closed under exterior differentiation.
+**Problem.** An integral leaf of E is a submanifold whose tangent spaces are the planes of E. A local integral leaf passes through every point exactly when the ideal of E is closed under d.
 
-**How the definition helps.** For vector fields X, Y in E and a one-form α vanishing on E, dα(X,Y) = −α(\[X,Y\]), so closure of the ideal is closure of E under brackets, and the Frobenius theorem gives the leaves. In our own counterexample, d(dz − x dy) = −dx∧dy is nonzero on the planes where dz − x dy vanishes.
+**How the definition helps.** For vector fields X, Y in E and a one-form α vanishing on E, dα(X,Y) = −α(\[X,Y\]). So the ideal is closed under d exactly when E is closed under brackets, and the Frobenius theorem then gives the leaves. In our own counterexample, d(dz − x dy) = −dx∧dy is nonzero on the planes where dz − x dy vanishes.
 
 **nLab:** [exterior differential system](https://ncatlab.org/nlab/show/exterior+differential+system). It says: “Frobenius systems are in bijection with involutive subbundles of the tangent bundle of X”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining current boundaries by duality makes pushforward commute with boundary
 
@@ -729,7 +729,7 @@
 
 **Wikipedia:** [Current (mathematics)](https://en.wikipedia.org/wiki/Current_%28mathematics%29). It says: “we can define a boundary operator on arbitrary currents”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the boundary of a current by duality makes its square zero
 
@@ -745,7 +745,7 @@
 
 **Wikipedia:** [Current (mathematics)](https://en.wikipedia.org/wiki/Current_%28mathematics%29). It says: “In view of this formula we can define a boundary operator on arbitrary currents”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Half-densities make pullbacks unitary
 
@@ -761,7 +761,7 @@
 
 **nLab:** [canonical Hilbert space of half-densities](https://ncatlab.org/nlab/show/canonical+Hilbert+space+of+half-densities). It says: “whose inner product is given by tensoring two half-densities to an actual density and then integrating that over X.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Diffeological spaces make spaces of smooth maps smooth again
 
@@ -769,7 +769,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 58A40 (Differential spaces), 18F15. arXiv math.DG, math.CT. Level 3: graduate.
 
-**Definition.** A smooth map between diffeological spaces sends plots, the declared smooth parametrized families, to plots. The space C∞(X,Y) carries the functional diffeology: a family p:U → C∞(X,Y) is a plot exactly when (u,x) ↦ p(u)(x) is smooth.
+**Definition.** A diffeological space is a set with chosen plots, which are maps from open subsets of Euclidean spaces that count as smooth. A map of such spaces is smooth if it sends plots to plots. In the functional diffeology on C∞(X,Y), a family p: U → C∞(X,Y) is a plot exactly when (u,x) ↦ p(u)(x) is smooth.
 
 **Problem.** Diffeological spaces form a cartesian closed category. The smooth maps X → Y form a diffeological space C∞(X, Y), and C∞(Z × X, Y) ≅ C∞(Z, C∞(X, Y)).
 
@@ -788,11 +788,11 @@
 
 *True by definition.* MSC 58A40 (Differential spaces). arXiv math.DG. Level 3: graduate.
 
-**Definition.** On the quotient Q of a diffeological space X by a surjection π, a plot is a map p:U → Q that lifts locally to plots of X. That is, each point of U has a neighborhood V on which p equals π ∘ q for some plot q of X.
+**Definition.** A diffeological space is a set with chosen plots, which are maps from open subsets of Euclidean spaces that count as smooth. A map of such spaces is smooth if it sends plots to plots. A plot of the quotient Q of X by a surjection π is a map p: U → Q that locally equals π ∘ q for a plot q of X.
 
 **Problem.** A map out of a diffeological quotient is smooth exactly when its composite with the quotient map is smooth.
 
-**How the definition helps.** If fπ is smooth, then on each V the map f ∘ p equals (fπ) ∘ q, which is a plot, and plots glue, so f is smooth (our own argument). Conversely, π is smooth, so a smooth f gives a smooth fπ.
+**How the definition helps.** If fπ is smooth, then near each point of U the map f ∘ p equals (fπ) ∘ q, which is a plot (our own argument). Plots glue, so f ∘ p is a plot and f is smooth (our own argument). Conversely, π is smooth, so a smooth f gives a smooth fπ.
 
 **Paper or page:** [Diffeological Principal Bundles and Principal Infinity Bundles](https://arxiv.org/abs/2202.11023v4). It says: “is smooth if and only if f π is”
 
@@ -806,11 +806,11 @@
 
 *Rules out counterexamples.* MSC 58B10 (Differentiability questions for infinite-dimensional manifolds). arXiv math.DG, math.FA. Level 3: graduate.
 
-**Definition.** A smooth Banach manifold is a Hausdorff space covered by charts onto open subsets of Banach spaces, complete normed spaces, with transition maps whose Fréchet derivatives of every order are continuous. So in a chart a vector field is a smooth map into one complete normed space.
+**Definition.** A Banach space is a complete normed vector space. A smooth Banach manifold is a Hausdorff space covered by charts onto open subsets of Banach spaces, with smooth transition maps. Here smooth means that Fréchet derivatives of every order exist and are continuous.
 
 **Problem.** Every smooth vector field on a Banach manifold has a unique smooth local flow.
 
-**How the definition helps.** In a chart a smooth vector field is locally Lipschitz in the norm, so completeness lets Picard's contraction argument give a unique local solution depending smoothly on the initial value. Without a norm the result fails (our own counterexample): the left shift on all real sequences, with the product topology, has the zero solution and also the solution whose entries are the successive derivatives of a smooth function that is flat at 0 and positive for positive times.
+**How the definition helps.** In a chart a smooth vector field is locally Lipschitz, so Picard's contraction argument gives a unique local solution, smooth in the initial value. The contraction argument needs the completeness of the norm. Without a norm the result fails: on all real sequences with the product topology, the left shift field has the zero solution (our own counterexample). It also has the solution whose entries are the successive derivatives of a smooth function that is flat at 0 and positive for positive times (our own).
 
 **nLab:** [Fréchet manifold](https://ncatlab.org/nlab/show/Fr%C3%A9chet+manifold). It says: “The existence and uniqueness theorems for ordinary differential equations fail in infinite dimensions”
 
@@ -842,11 +842,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58B34 (Noncommutative geometry (à la Connes)), 46L87. arXiv math.OA, math-ph. Level 3: graduate.
 
-**Definition.** On a closed Riemannian spin manifold, the spectral distance between points x and y is the supremum of \|f(x) − f(y)\| over smooth real functions f with ‖\[D,f\]‖ ≤ 1, where D is the Dirac operator. This bound says exactly that the gradient of f has length at most 1 everywhere (our own).
+**Definition.** On a closed Riemannian spin manifold, let D be the Dirac operator, a first-order differential operator on spinor fields. The spectral distance between points x and y is the supremum of \|f(x) − f(y)\| over smooth real functions f with ‖\[D,f\]‖ ≤ 1. Here \[D,f\] = Df − fD, and ‖·‖ is the operator norm.
 
 **Problem.** On a connected closed Riemannian spin manifold, spectral distance equals the infimum of the lengths of paths joining the points.
 
-**How the definition helps.** \[D,f\] is Clifford multiplication by the gradient of f, so the tests are the smooth functions with slope at most one (our own explanation). Integrating along paths bounds each test by path length, and smooth approximations of the distance from x reach that bound.
+**How the definition helps.** \[D,f\] is Clifford multiplication by the gradient of f, and its norm is the largest length of that gradient (our own explanation). So the tests are the smooth functions with slope at most one (our own). Integrating along paths bounds each test by path length, and smooth approximations of the distance from x reach that bound.
 
 **Wikipedia:** [Spectral triple](https://en.wikipedia.org/wiki/Spectral_triple). It says: “From the knowledge of these objects one is able to recover the original manifold as a metric space:”
 
@@ -878,11 +878,11 @@
 
 *True by definition.* MSC 58B34 (Noncommutative geometry (à la Connes)), 46L87. arXiv math.OA, math-ph. Level 3: graduate.
 
-**Definition.** For a unital algebra of bounded operators on a Hilbert space with a self-adjoint operator D, the spectral distance between two states is the supremum of \|φ(a) − ψ(a)\| over the tests, the self-adjoint a with ‖\[D,a\]‖ ≤ 1. A unitary u that commutes with D sends tests to tests by a ↦ uau\*, because \[D,uau\*\] = u\[D,a\]u\*.
+**Definition.** Take a unital algebra of bounded operators on a Hilbert space and a self-adjoint operator D. The tests are the self-adjoint algebra elements a with ‖\[D,a\]‖ ≤ 1. The spectral distance between two states, positive linear functionals φ and ψ of norm one, is the supremum of \|φ(a) − ψ(a)\| over the tests.
 
-**Problem.** Suppose a group acts on the algebra by unitary conjugations and each implementing unitary commutes with D. Its induced action on states preserves spectral distance, including infinite distances.
+**Problem.** Suppose a group acts on the algebra by conjugation with unitaries that commute with D. The induced action on states preserves spectral distance, including infinite distances.
 
-**How the definition helps.** Conjugation by each implementing unitary is a bijection of the set of tests, so moving both states does not change the supremum (our own deduction from Lemma 3.11).
+**How the definition helps.** A unitary u that commutes with D has \[D,uau\*\] = u\[D,a\]u\*, so conjugation by u sends tests to tests. It is a bijection of the set of tests, so moving both states does not change the supremum (our own deduction from Lemma 3.11).
 
 **Paper or page:** [Real Spectral Triples on Crossed Products](https://arxiv.org/abs/2012.15698). It says: “then the action is Lip-isometric in the sense that”
 
@@ -897,7 +897,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 58B34 (Noncommutative geometry (à la Connes)), 46L87. arXiv math.OA, math-ph. Level 3: graduate.
 
-**Definition.** A locally compact spectral triple is a ∗-algebra represented faithfully on a Hilbert space with a self-adjoint operator D, where each a preserves the domain of D, \[D,a\] extends to a bounded operator, and a(D + i)⁻¹ is compact. Compactness is asked only after multiplying by an algebra element, not of (D + i)⁻¹ itself.
+**Definition.** A locally compact spectral triple is a ∗-algebra represented faithfully on a Hilbert space, with a self-adjoint operator D. Each algebra element a must preserve the domain of D, and \[D,a\] must extend to a bounded operator. Also a(D + i)⁻¹ must be compact for each a, but (D + i)⁻¹ itself need not be.
 
 **Problem.** On positive-dimensional Euclidean space let smooth compactly supported functions multiply square-integrable differential forms, and let D equal exterior differentiation plus its adjoint. These data form a locally compact spectral triple although (D + i)⁻¹ is not compact.
 
@@ -915,11 +915,11 @@
 
 *Rules out counterexamples.* MSC 58B34 (Noncommutative geometry (à la Connes)), 46L87. arXiv math.OA, math-ph. Level 3: graduate.
 
-**Definition.** For a spectral triple, represent each universal form a₀ da₁ ⋯ daₖ as the operator a₀\[D,a₁\] ⋯ \[D,aₖ\], and let K be the forms represented by zero. The represented calculus divides the universal differential algebra by K + dK, so the derivative of every discarded form is discarded too.
+**Definition.** A spectral triple is an algebra of operators on a Hilbert space with a self-adjoint operator D. A universal form a₀ da₁ ⋯ daₖ is represented by the operator a₀\[D,a₁\] ⋯ \[D,aₖ\], and K is the set of universal forms represented by zero. The junk ideal is K + dK, and the represented calculus is the universal differential algebra divided by it.
 
-**Problem.** The quotient inherits multiplication and a differential satisfying the graded product rule and d² = 0.
+**Problem.** The quotient of the universal differential algebra by the junk ideal inherits a multiplication and a differential. The differential satisfies the graded product rule and d² = 0.
 
-**How the definition helps.** Because dK is discarded with K, the differential descends, and the graded product rule makes K + dK a two-sided ideal (our own explanation). Without dK it fails: for a smooth real function f on a closed spin manifold, f df − df f represents zero, but its derivative represents 2\[D,f\]², which is nonzero wherever df ≠ 0.
+**How the definition helps.** Because dK is discarded with K, the differential descends, and the graded product rule makes K + dK a two-sided ideal (our own explanation). Without dK it fails. For a smooth real function f on a closed spin manifold, f df − df f represents zero. But its derivative represents 2\[D,f\]², which is nonzero wherever df ≠ 0.
 
 **Paper or page:** [On two notions of torsion and metric compatibility of connections in noncommutative geometry](https://arxiv.org/abs/2509.11888). It says: “is a ∗-differential calculus.”
 
@@ -933,11 +933,11 @@
 
 *Rules out counterexamples.* MSC 58B34 (Noncommutative geometry (à la Connes)), 46L87. arXiv math.OA, math-ph. Level 3: graduate.
 
-**Definition.** For a unital spectral triple, spectral distance is the supremum of \|φ(a) − ψ(a)\| over the tests, the self-adjoint algebra elements a with ‖\[D,a\]‖ ≤ 1. The condition asks that for one fixed state μ the centered tests a − μ(a)1 form a totally bounded set: for every ε &gt; 0, finitely many norm balls of radius ε cover them.
+**Definition.** For a unital spectral triple, the tests are the self-adjoint algebra elements a with ‖\[D,a\]‖ ≤ 1. The spectral distance between states φ and ψ is the supremum of \|φ(a) − ψ(a)\| over the tests. The tests are totally bounded if, for one state μ and every ε &gt; 0, finitely many norm balls of radius ε cover the centered tests a − μ(a)1.
 
 **Problem.** If the tests are totally bounded in this sense, spectral distance is a finite metric on states. It induces the weak star topology, pointwise convergence on the completed algebra.
 
-**How the definition helps.** Centering does not change state differences and states have norm one, so a finite ε-net bounds the distance and turns pointwise convergence into uniform convergence over all tests (our own proof). Conversely, rescaled tests include every self-adjoint algebra element, which separates states and gives pointwise convergence on the dense algebra, hence on its completion. Without the condition, D = 0 on two points gives infinite distance between distinct states.
+**How the definition helps.** Centering does not change state differences, and states have norm one. So a finite ε-net bounds the distance and turns pointwise convergence into uniform convergence over all tests (our own proof). Conversely, rescaled tests include every self-adjoint algebra element, which separates states and gives pointwise convergence on the dense algebra, hence on its completion. Without the condition, D = 0 on two points gives infinite distance between distinct states.
 
 **Wikipedia:** [Spectral triple](https://en.wikipedia.org/wiki/Spectral_triple). It says: “topologizes the weak\* topology on the state space”
 
@@ -951,7 +951,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58C35 (Integration on manifolds; measures on manifolds), 58A10. arXiv math.DG. Level 3: graduate.
 
-**Definition.** An absolute p-form assigns a scalar to each ordered tangent p-frame, vanishes on dependent tuples, and changes by the factor \|det A\| when the frame changes by a matrix A. So it ignores orientation, and \|ω\|, the absolute value of an ordinary form ω taken on each frame, is an absolute form.
+**Definition.** An absolute p-form assigns a scalar to each ordered tangent p-frame and vanishes on dependent tuples. It changes by the factor \|det A\| when the frame changes by a matrix A. So it ignores orientation, and \|ω\|, the absolute value of an ordinary form ω taken on each frame, is an absolute form.
 
 **Problem.** For an integrable p-form ω on an oriented p-dimensional submanifold R, \|∫<sub>R</sub> ω\| ≤ ∫\_\|R\| \|ω\|. Here \|R\| denotes the same submanifold with its orientation forgotten.
 
@@ -969,11 +969,11 @@
 
 *True by definition. Confidence: medium.* MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds). arXiv math.DG. Level 3: graduate.
 
-**Definition.** The momentum class of a fluid velocity is its metric dual one-form, the one-form that takes the inner product with each tangent vector, taken modulo differentials of functions. Differentials integrate to zero on closed loops, so loop integrals depend only on the class.
+**Definition.** The metric dual of a velocity field is the one-form that takes the inner product with it. The momentum class of the velocity is this one-form modulo differentials of functions.
 
 **Problem.** For smooth incompressible Euler flow on a closed Riemannian manifold, pulling the momentum class back along the particle flow keeps it constant. Thus the integral of velocity around each moving closed loop stays constant.
 
-**How the definition helps.** Euler's equation says the time derivative of the pulled-back one-form is a differential, which the class ignores, so the class stays constant (our own derivation). Integrals around closed loops depend only on the class, so circulation is conserved.
+**How the definition helps.** Euler's equation says the time derivative of the pulled-back one-form is a differential, which the class ignores, so the class stays constant (our own derivation). Differentials integrate to zero on closed loops, so loop integrals depend only on the class, and circulation is conserved.
 
 **Paper or page:** [Two-Point Boundary Value Problems on Diffeomorphism Groups](https://arxiv.org/abs/2110.12278). It says: “then we have the following conservation law:”
 
@@ -1005,9 +1005,9 @@
 
 *True by definition.* MSC 58D15 (Manifolds of mappings), 58B10. arXiv math.DG, math.FA. Level 3: graduate.
 
-**Definition.** A local addition on N is a smooth map Σ from a neighborhood of the zero section of TN to N, with Σ(0ᵧ) = y, such that (π,Σ) maps that neighborhood diffeomorphically onto a neighborhood of the diagonal in N × N. It charts the mapping space near f by sending a small vector field ξ along f to the map Σ ∘ ξ.
+**Definition.** A local addition on N is a smooth map Σ from a neighborhood of the zero section of TN to N with Σ(0ᵧ) = y. With the bundle projection π, the pair (π,Σ) must map that neighborhood diffeomorphically onto a neighborhood of the diagonal in N × N. It charts the mapping space near f by sending a small vector field ξ along f to the map Σ ∘ ξ.
 
-**Problem.** For a closed manifold M and a finite-dimensional manifold N, the tangent bundle of the smooth mapping space C∞(M,N) is C∞(M,TN). Its fiber over f is the space of smooth vector fields along f.
+**Problem.** For a closed manifold M and a finite-dimensional manifold N, the tangent bundle of the smooth mapping space C∞(M,N) is C∞(M,TN). Its fiber over f is the space of smooth vector fields along f, the maps ξ: M → TN with ξ(x) in the tangent space at f(x).
 
 **How the definition helps.** The charts are modelled on vector fields along f, so velocities of curves through f are such vector fields. Differentiating a curve of maps in time at each point gives the identification, and chart compatibility makes it a smooth bundle isomorphism (our own proof).
 
@@ -1023,11 +1023,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces). arXiv math.DG. Level 3: graduate.
 
-**Definition.** The Lusternik–Schnirelmann category of a manifold is the least number of open sets covering it that can each contract to a point inside the manifold. Use infinity if no finite cover works.
+**Definition.** The Lusternik–Schnirelmann category of a manifold is the least number of open sets covering it that can each contract to a point inside the manifold. It is infinite if no finite cover works. A function satisfies the Palais–Smale condition if every sequence with bounded values and derivative norms tending to zero has a convergent subsequence.
 
-**Problem.** Suppose a bounded-below, twice continuously differentiable function on a complete Riemannian Hilbert manifold satisfies Palais–Smale compactness. It has at least as many critical points as the category of the manifold.
+**Problem.** Suppose a bounded-below, twice continuously differentiable function on a complete Riemannian Hilbert manifold satisfies the Palais–Smale condition. It has at least as many critical points as the Lusternik–Schnirelmann category of the manifold.
 
-**How the definition helps.** Palais–Smale compactness, a convergent subsequence whenever values stay bounded and derivative norms tend to zero, lets the gradient flow deform sublevel sets across intervals without critical values (our own). So the category of a sublevel set can grow only at critical values, and each critical point raises it by at most one, because a small ball around it contracts (our own).
+**How the definition helps.** The Palais–Smale condition lets the gradient flow deform sublevel sets across intervals without critical values (our own). So the category of a sublevel set can grow only at critical values (our own). Each critical point raises it by at most one, because a small ball around it contracts (our own).
 
 **nLab:** [Lusternik-Schnirelmann category](https://ncatlab.org/nlab/show/Lusternik-Schnirelmann+category). It says: “A topological space X has Lusternik–Schnirelmann category ≤ n if there is an open cover of X by at most n sets for which the inclusion maps U ↪︎ X are nullhomotopic.”
 
@@ -1061,11 +1061,11 @@
 
 *Rules out counterexamples.* MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces). arXiv math.AP. Level 3: graduate.
 
-**Definition.** A differentiable function f satisfies the Palais–Smale condition at height c if every sequence whose values tend to c and whose derivative norms tend to zero has a convergent subsequence.
+**Definition.** A differentiable function f satisfies the Palais–Smale condition at height c if every Palais–Smale sequence at c has a convergent subsequence. Such a sequence has values of f tending to c and derivative norms tending to zero.
 
-**Problem.** For a continuously differentiable Hilbert space function, let c be the infimum of maximum heights along continuous paths between two given points. If c exceeds both endpoint values, Palais–Smale compactness at c gives a point with value c and derivative zero.
+**Problem.** For a continuously differentiable function on a Hilbert space, let c be the infimum of maximum heights along continuous paths between two given points. If c exceeds both endpoint values and the Palais–Smale condition holds at height c, some point has value c and derivative zero.
 
-**How the definition helps.** The deformation argument gives such a sequence at the pass height c, since otherwise paths could be pushed below c, and compactness turns it into a critical point with value c (our own). Without the condition it fails: f(x,y) = (x² − 1)² + exp(−y) has pass value 1 between (−1,1) and (1,1), yet its y-derivative never vanishes (our own).
+**How the definition helps.** A deformation argument gives a Palais–Smale sequence at c, since otherwise paths could be pushed below c (our own). The condition gives a convergent subsequence, and its limit has value c and derivative zero (our own). Without the condition it fails: f(x,y) = (x² − 1)² + exp(−y) has pass value 1 between (−1,1) and (1,1), yet its y-derivative never vanishes (our own).
 
 **Wikipedia:** [Mountain pass theorem](https://en.wikipedia.org/wiki/Mountain_pass_theorem). It says: “then the conclusion of the theorem is that c is a critical value of I.”
 
@@ -1080,11 +1080,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces), 35J20. arXiv math.AP. Level 3: graduate.
 
-**Definition.** An even C¹ functional I has symmetric mountain pass geometry if I(0) = 0 and I ≥ μ &gt; 0 on some sphere about 0. Also, on each finite-dimensional subspace, I ≤ 0 outside a large ball. Evenness lets levels be indexed by the Krasnoselskii genus, the least k with a continuous odd map from the set into ℝᵏ minus 0.
+**Definition.** An even C¹ functional I has symmetric mountain pass geometry if I(0) = 0 and I ≥ μ &gt; 0 on some sphere about 0. It also requires that, on each finite-dimensional subspace, I ≤ 0 outside a large ball. A functional satisfies the Palais–Smale condition if every sequence with bounded values and derivative norms tending to zero has a convergent subsequence.
 
-**Problem.** An even C¹ functional on an infinite-dimensional Banach space with symmetric mountain pass geometry and the Palais–Smale condition has an unbounded sequence of critical values. For example, −Δu = \|u\|ᵖ⁻²u with 2 &lt; p &lt; 2N/(N − 2) on a bounded domain has infinitely many solutions.
+**Problem.** On an infinite-dimensional Banach space, every even C¹ functional with symmetric mountain pass geometry and the Palais–Smale condition has an unbounded sequence of critical values. For example, −Δu = \|u\|ᵖ⁻²u with zero boundary values on a bounded domain in ℝᴺ, N ≥ 3, has infinitely many solutions when 2 &lt; p &lt; 2N/(N − 2).
 
-**How the definition helps.** The k-th level minimizes max I over symmetric sets of genus at least k built from odd images of balls (our own). A Borsuk–Ulam argument makes each such set meet the sphere where I ≥ μ, so every level is at least μ (our own). Odd deformations make each level critical, and a genus count shows that the levels are unbounded (our own).
+**How the definition helps.** The k-th level minimizes max I over symmetric sets of genus at least k built from odd images of balls (our own). Here the Krasnoselskii genus of a symmetric set is the least k with a continuous odd map from the set into ℝᵏ minus 0. A Borsuk–Ulam argument makes each such set meet the sphere where I ≥ μ, so every level is at least μ (our own). Odd deformations make each level critical, and a genus count shows that the levels are unbounded (our own).
 
 **Paper or page:** [Fractional double phase Robin problem involving variable order-exponents without Ambrosetti-Rabinowitz condition](https://arxiv.org/abs/2102.00304). It says: “Then Φ poses an unbounded sequence of critical values characterized by a minimax argument.”
 
@@ -1100,11 +1100,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces). arXiv math.AP. Level 3: graduate.
 
-**Definition.** The fixed subspace of a group of linear symmetries consists of the vectors that every group element leaves unchanged. An invariant function takes the same value after any symmetry, so at a fixed point its derivative does not change when a symmetry moves the direction (our own).
+**Definition.** The fixed subspace of a group of linear symmetries consists of the vectors that every group element leaves unchanged. An invariant function takes the same value after any symmetry.
 
 **Problem.** Let a compact group act continuously and linearly on a Banach space and preserve a continuously differentiable function. A critical point of the function restricted to the fixed subspace is critical on the full space.
 
-**How the definition helps.** Averaging a direction over the group, with the invariant probability measure that compactness provides, gives a fixed direction with the same derivative (our own). At a restricted critical point the derivative vanishes on fixed directions, so it vanishes on every direction (our own).
+**How the definition helps.** At a fixed point, the derivative of an invariant function does not change when a symmetry moves the direction (our own). Averaging a direction over the group, with the invariant probability measure that compactness provides, gives a fixed direction with the same derivative (our own). At a restricted critical point the derivative vanishes on fixed directions, so it vanishes on every direction (our own).
 
 **Paper or page:** [Nonlocal problem with critical exponential nonlinearity of convolution type: A non-resonant case](https://arxiv.org/abs/2408.00654). It says: “If J : X → ℝ is an H-invariant, C¹ functional”
 
@@ -1119,9 +1119,9 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces). arXiv math.DG. Level 3: graduate.
 
-**Definition.** At a critical point the Hessian is the second derivative, a bounded bilinear form on the tangent space. On a Hilbert manifold it is strongly nondegenerate if it gives a bounded linear isomorphism from the tangent space onto its dual, so it has a bounded inverse and not only zero kernel.
+**Definition.** At a critical point the Hessian is the second derivative, a bounded bilinear form on the tangent space. On a Hilbert manifold the critical point is strongly nondegenerate if the Hessian gives a bounded linear isomorphism from the tangent space onto its dual. So the Hessian must have a bounded inverse, and not only zero kernel.
 
-**Problem.** Near a strongly nondegenerate critical point, a smooth function admits coordinates in which it equals its critical value plus ‖u‖² minus ‖v‖².
+**Problem.** Let a smooth function on a Hilbert manifold have a strongly nondegenerate critical point. Near it, coordinates u and v in two orthogonal subspaces of a Hilbert space make the function equal its critical value plus ‖u‖² − ‖v‖².
 
 **How the definition helps.** A bounded inverse keeps the Hessian spectrum away from zero, which the Hilbert space Morse lemma needs (our own). The function ∑ xₙ²/n on square-summable sequences has a Hessian with zero kernel but no bounded inverse (our own). A smooth coordinate change keeps the Hessian invertible at a critical point, so this function has no Morse coordinates (our own).
 
@@ -1137,11 +1137,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces), 35J20. arXiv math.AP. Level 3: graduate.
 
-**Definition.** Split X = Y ⊕ Z with Y finite-dimensional, and fix a unit vector z in Z. Let Q be the half-cylinder of points y + tz with y ∈ Y, t ≥ 0 and norm at most R. A small sphere in Z links the boundary of Q: every deformation of Q that fixes its boundary meets the sphere.
+**Definition.** Split a Banach space X = Y ⊕ Z with Y finite-dimensional, and fix a unit vector z in Z. Let Q be the half-cylinder of points y + tz with y ∈ Y, t ≥ 0 and norm at most R. A small sphere about 0 in Z links the boundary of Q: every deformation of Q that fixes its boundary meets the sphere.
 
 **Problem.** Let Ω ⊂ ℝᴺ, N ≥ 3, be bounded, let 2 &lt; p &lt; 2N/(N − 2), and let λ be real. Then −Δu = λu + \|u\|ᵖ⁻²u with zero boundary values has a nonzero solution, even when λ exceeds the first eigenvalue.
 
-**How the definition helps.** For λ in \[λₖ, λₖ₊₁), let Y be spanned by the first k Dirichlet eigenfunctions (our own). The energy is at most 0 on the boundary of Q and positive on a small sphere in Z (our own). The Ambrosetti–Rabinowitz bound gives the Palais–Smale condition, so the positive minimax level is critical (our own).
+**How the definition helps.** Solutions are the critical points of the energy I(u) = ∫(\|∇u\|² − λu²)/2 − ∫\|u\|ᵖ/p (our own). Take Y spanned by the Dirichlet eigenfunctions with eigenvalue at most λ, which makes I ≤ 0 on the boundary of Q for large R (our own). Then I &gt; 0 on a small sphere in Z, which links the boundary of Q, so the minimax of I over deformations of Q is positive (our own). The Ambrosetti–Rabinowitz bound gives the Palais–Smale condition, so this level is critical (our own).
 
 **Paper or page:** [Existence of solution for two classes of quasilinear systems defined on a non-reflexive Orlicz-Sobolev Spaces](https://arxiv.org/abs/2401.13955). It says: “(The linking theorem) Let X be a real Banach space with X = Y ⊕ Z, where Y is finite dimensional.”
 
@@ -1155,7 +1155,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces). arXiv math.AP. Level 3: graduate.
 
-**Definition.** The strong slope of f at a point x with finite value is its steepest local rate of descent: the limit superior of max(f(x) − f(y), 0)/d(x,y) as y tends to x with y ≠ x. It is zero at an isolated point.
+**Definition.** The strong slope of f at a point x with finite value is its steepest local rate of descent. It is the limit superior of max(f(x) − f(y), 0)/d(x,y) as y tends to x with y ≠ x. It is zero at an isolated point.
 
 **Problem.** Let f be lower semicontinuous, bounded below, and finite somewhere on a complete metric space, allowing the value +∞. There are points whose values approach its infimum and whose strong slopes approach zero.
 
@@ -1181,7 +1181,7 @@
 
 **Wikipedia:** [Palais–Smale compactness condition](https://en.wikipedia.org/wiki/Palais%E2%80%93Smale_compactness_condition). It says: “if every sequence {uₖ} ⊂ H such that: {I\[uₖ\]} is bounded, and I′\[uₖ\] → 0 in H has a convergent subsequence in H.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ray maxima give Nehari minimax
 
@@ -1189,11 +1189,11 @@
 
 *True by definition.* MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces). arXiv math.AP. Level 3: graduate.
 
-**Definition.** For f(u) = ‖u‖²/2 − B(u)/p on a nonzero real Banach space, with p &gt; 2 and B continuous, positive away from zero and with B(tu) = tᵖB(u) for t &gt; 0, the Nehari set is the set of nonzero u with ‖u‖² = B(u). Along each ray t ↦ tu the energy rises to one maximum and then falls without bound, and that maximum lies exactly on the Nehari set (our own).
+**Definition.** Let f(u) = ‖u‖²/2 − B(u)/p be an energy on a nonzero real Banach space, with p &gt; 2. Here B is continuous, positive away from zero, and satisfies B(tu) = tᵖB(u) for t &gt; 0. The Nehari set is the set of nonzero u with ‖u‖² = B(u).
 
-**Problem.** Among continuous paths from zero to a nonzero point of nonpositive energy, the infimum of path maxima equals the infimum on the Nehari set.
+**Problem.** Among continuous paths from zero to a nonzero point of nonpositive energy, the infimum of the path maxima of f equals the infimum of f on the Nehari set.
 
-**How the definition helps.** A ray continued past its peak to negative energy is an admissible path whose maximum is a Nehari value, which gives one inequality (our own). Conversely, homogeneity gives ‖u‖² &gt; B(u) for small nonzero u, while an endpoint of nonpositive energy has ‖u‖² &lt; B(u), so every admissible path crosses the Nehari set (our own).
+**How the definition helps.** Along each ray t ↦ tu the energy rises to one maximum and then falls without bound, and that maximum lies on the Nehari set (our own). So a ray continued past its peak to negative energy is an admissible path whose maximum is a Nehari value, which gives one inequality (our own). Conversely, homogeneity gives ‖u‖² &gt; B(u) for small nonzero u, while an endpoint of nonpositive energy has ‖u‖² &lt; B(u) (our own). So every admissible path crosses the Nehari set, where its energy is at least the Nehari infimum (our own).
 
 **Paper or page:** [Entire Nodal Solutions with Prescribed Symmetry to Caffarelli-Kohn-Nirenberg Equations](https://arxiv.org/abs/2511.11543). It says: “beginning at 0 with non-trivial endpoint of non-positive energy”
 
@@ -1207,11 +1207,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58E10 (Variational problems in applications to the theory of geodesics (problems in one independent variable)). arXiv math.DG. Level 3: graduate.
 
-**Definition.** For a fixed partition of time, a broken geodesic is a path that on each interval is the shortest geodesic, at constant speed, between its values at the two ends. Replacing each piece of a path by such a geodesic keeps the joints and does not raise energy (our own).
+**Definition.** Fix a partition of the time interval. A broken geodesic is a path that, on each interval of the partition, is the shortest geodesic at constant speed between its two end values.
 
 **Problem.** Fix endpoints and an energy bound E for H¹ paths on a compact Riemannian manifold without boundary, with energy the integral of squared speed. For a sufficiently fine partition, this sublevel deformation retracts onto its broken geodesics in the H¹ topology.
 
-**How the definition helps.** Replacing a growing initial part of each piece gives a continuous deformation onto broken geodesics in the H¹ topology, the norm on the path and its first derivative (our own). The energy bound makes each piece short for a fine partition, so the shortest replacement is unique and depends smoothly on its endpoints (our own).
+**How the definition helps.** Replacing each piece of a path by the shortest geodesic keeps the joints and does not raise energy (our own). Replacing a growing initial part of each piece gives a continuous deformation onto broken geodesics in the H¹ topology, the norm on the path and its first derivative (our own). The energy bound makes each piece short for a fine partition, so the shortest replacement is unique and depends smoothly on its endpoints (our own).
 
 **nLab:** [geodesic](https://ncatlab.org/nlab/show/geodesic). It says: “A geodesic may not globally minimize the distance between its end points.”
 
@@ -1226,7 +1226,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 58E10 (Variational problems in applications to the theory of geodesics (problems in one independent variable)). arXiv math.DG. Level 3: graduate.
 
-**Definition.** A metric is bumpy if on every nonconstant closed geodesic each periodic Jacobi field, a periodic solution of the linearized geodesic equation, is a constant multiple of the velocity.
+**Definition.** A Jacobi field along a geodesic is a solution of the linearized geodesic equation. A metric is bumpy if, on every nonconstant closed geodesic, each periodic Jacobi field is a constant multiple of the velocity.
 
 **Problem.** On a compact Riemannian manifold without boundary, a bumpy metric has finitely many closed unit-speed geodesics below each length bound, up to time shift.
 
@@ -1245,7 +1245,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58E10 (Variational problems in applications to the theory of geodesics (problems in one independent variable)). arXiv math.DG. Level 3: graduate.
 
-**Definition.** The exponential map sends an initial velocity v to the point at time one on the geodesic with that velocity. The conjugate multiplicity at v is the dimension of the kernel of its derivative at v, the changes of initial velocity that leave the endpoint fixed to first order (our own).
+**Definition.** The exponential map sends an initial velocity v to the point at time one on the geodesic with that velocity. The conjugate multiplicity at v is the dimension of the kernel of the derivative of this map at v. The kernel consists of the changes of initial velocity that leave the endpoint fixed to first order (our own).
 
 **Problem.** Along a Riemannian geodesic with fixed endpoints, the dimension of the kernel of the energy Hessian equals the conjugate multiplicity at the final endpoint.
 
@@ -1268,7 +1268,7 @@
 
 **Problem.** For loops of square integrable speed on a closed Riemannian manifold, the constant loops form a Morse–Bott submanifold of energy minima.
 
-**How the definition helps.** Moving the base point keeps a loop constant and its energy zero, so these directions form the kernel (our own). Across C the Hessian is a positive multiple of the integral of the squared derivative of the variation field, and the periodic Poincaré inequality bounds every mean-zero field by it, which gives invertibility (our own).
+**How the definition helps.** Moving the base point keeps a loop constant and its energy zero, so these directions form the kernel (our own). Across C the Hessian is a positive multiple of the integral of the squared derivative of the variation field (our own). The periodic Poincaré inequality bounds every mean-zero field by that integral, which gives invertibility (our own).
 
 **nLab:** [Morse theory](https://ncatlab.org/nlab/show/Morse+theory). It says: “Morse theory is the method of studying the topology of a smooth manifold M by the study of Morse functions M → ℝ and their associated gradient flows.”
 
@@ -1283,11 +1283,11 @@
 
 *Rules out counterexamples.* MSC 58E10 (Variational problems in applications to the theory of geodesics (problems in one independent variable)). arXiv math.DG. Level 3: graduate.
 
-**Definition.** Two loops are freely homotopic if one deforms continuously into the other while the base point may move. A class is nontrivial if it contains no constant loop, so its loops cannot shrink to zero energy (our own).
+**Definition.** Two loops are freely homotopic if one deforms continuously into the other while the base point may move. A free homotopy class is nontrivial if it contains no constant loop.
 
 **Problem.** Every nontrivial free homotopy class on a closed Riemannian manifold has an energy-minimizing closed geodesic.
 
-**How the definition helps.** A minimizing sequence of bounded energy has a uniformly convergent subsequence by the Cauchy–Schwarz inequality and compactness, and the limit stays in the class because nearby loops are homotopic (our own). Lower semicontinuity of energy makes the limit a minimizer, and because variations may move the base point, the first variation makes it a smooth closed geodesic (our own).
+**How the definition helps.** By the Cauchy–Schwarz inequality, loops of bounded energy are equicontinuous, so a minimizing sequence has a uniformly convergent subsequence (our own). The limit stays in the class because uniformly close loops are homotopic, and lower semicontinuity of energy makes it a minimizer (our own). Variations may move the base point, so the first variation makes the minimizer a smooth closed geodesic (our own). In the trivial class the minimizer is a constant loop, which is not a closed geodesic (our own).
 
 **Paper or page:** [On the space of metrics with non-positive curvature](https://arxiv.org/abs/2506.19983). It says: “in particular there is a smooth closed geodesic γ₁ ∈ β.”
 
@@ -1319,11 +1319,11 @@
 
 *True by definition.* MSC 58E10 (Variational problems in applications to the theory of geodesics (problems in one independent variable)). arXiv math.DG. Level 3: graduate.
 
-**Definition.** A broken Jacobi field along a geodesic is a continuous variation field that solves the linearized geodesic equation on each interval of a partition and vanishes at both endpoints. For a fine partition it is determined by its values at the joints, so these fields form a finite-dimensional space (our own).
+**Definition.** A broken Jacobi field along a geodesic is a continuous variation field that vanishes at both endpoints. On each interval of a chosen partition it solves the Jacobi equation, which is the linearized geodesic equation.
 
-**Problem.** For a sufficiently fine partition, the fixed-endpoint energy Hessian along a Riemannian geodesic has the same index on broken Jacobi fields as on all variations.
+**Problem.** For a sufficiently fine partition, the fixed-endpoint energy Hessian along a Riemannian geodesic has the same index on broken Jacobi fields as on all variations. The index is the largest dimension of a space on which the Hessian is negative definite.
 
-**How the definition helps.** Every variation is its broken Jacobi interpolant plus a field vanishing at every joint, and integration by parts makes the two parts orthogonal for the Hessian (our own). On short segments with fixed ends the Hessian is positive, so the second part adds no negative directions and the index, the largest dimension on which the Hessian is negative definite, is unchanged (our own).
+**How the definition helps.** Every variation is its broken Jacobi interpolant plus a field vanishing at every joint, and integration by parts makes the two parts orthogonal for the Hessian (our own). On short segments with fixed ends the Hessian is positive, so the second part adds no negative directions and the index is unchanged (our own). For a fine partition the values at the joints determine a broken Jacobi field, so the index is that of a finite matrix (our own).
 
 **Wikipedia:** [Jacobi field](https://en.wikipedia.org/wiki/Jacobi_field). It says: “values of J and D/dt J at one point of γ uniquely determine the Jacobi field.”
 
@@ -1340,9 +1340,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58E10 (Variational problems in applications to the theory of geodesics (problems in one independent variable)). arXiv math.DG. Level 3: graduate.
 
-**Definition.** A relative sweepout is a continuous map, in the H¹ topology, from a disk into loops with square-integrable velocity that sends the boundary circle to constant loops. Its class allows deformations that keep the boundary in constant loops and fix one marked boundary value, and the width of a class is the infimum over its sweepouts of the largest energy reached.
+**Definition.** A relative sweepout is a continuous map from a disk into H¹ loops, those with square-integrable velocity, that sends the boundary circle to constant loops. Its class consists of the sweepouts that deformations reach while they keep the boundary in constant loops and fix one marked boundary value. The width of a class is the infimum over its sweepouts of the largest energy reached.
 
-**Problem.** On a compact Riemannian manifold without boundary, every nonzero relative sweepout class has positive width equal to the energy of a nonconstant closed geodesic.
+**Problem.** On a compact Riemannian manifold without boundary, every nonzero relative sweepout class has positive width, equal to the energy of a nonconstant closed geodesic. A class is zero when it contains a sweepout made only of constant loops.
 
 **How the definition helps.** All loops of small enough energy retract continuously onto the constant loops, so a class whose sweepouts all stay low would deform into constants and be zero (our own). So every nonzero class has positive width, and Palais–Smale compactness with the deformation theorem gives a nonconstant closed geodesic at that height (our own).
 
@@ -1376,11 +1376,11 @@
 
 *True by definition.* MSC 58E12 (Variational problems concerning minimal surfaces (problems in two independent variables)). arXiv math.DG, math.AP. Level 3: graduate.
 
-**Definition.** A free boundary minimal surface in the unit ball has zero mean curvature and meets the boundary sphere at right angles, so along its boundary the outward unit conormal is the position vector. A Steklov eigenfunction with eigenvalue σ is a harmonic function whose outward normal derivative equals σ times its boundary value.
+**Definition.** A free boundary minimal surface in the unit ball has zero mean curvature and meets the boundary sphere at right angles. A Steklov eigenfunction with eigenvalue σ is a harmonic function whose outward normal derivative equals σ times its boundary value.
 
 **Problem.** Each nonzero coordinate function of a compact free boundary minimal surface in the Euclidean unit ball has Steklov eigenvalue one for the induced metric.
 
-**How the definition helps.** Along the boundary the outward derivative of each coordinate is that coordinate of the conormal, which is the coordinate itself, so σ = 1 (our own explanation). Each coordinate is harmonic on the surface because the Laplacian of the position vector is the mean curvature vector, which is zero.
+**How the definition helps.** The surface meets the sphere at right angles, so its outward unit conormal, tangent to the surface and normal to its boundary, is the position vector. The outward derivative of each coordinate is that coordinate of the conormal, which is the coordinate itself, so σ = 1 (our own explanation). Each coordinate is harmonic on the surface because the Laplacian of the position vector is the mean curvature vector, which is zero.
 
 **Paper or page:** [Non planar free boundary minimal disks into ellipsoids](https://arxiv.org/abs/2304.12111v2). It says: “free boundary minimal immersion such that”
 
@@ -1394,11 +1394,11 @@
 
 *True by definition.* MSC 58E12 (Variational problems concerning minimal surfaces (problems in two independent variables)). arXiv math.DG, math.AP. Level 3: graduate.
 
-**Definition.** A two-sided minimal surface, one with a continuous unit normal and zero first variation of area, is stable if every normal variation has nonnegative second derivative of area. On a closed surface the constant normal speed is allowed, and it removes the derivative term from that second derivative.
+**Definition.** A minimal surface, one with zero first variation of area, is two-sided if it has a continuous unit normal. A two-sided minimal surface is stable if every normal variation has nonnegative second derivative of area.
 
 **Problem.** In an oriented three-manifold of positive scalar curvature, each component of a closed two-sided stable minimal surface is a sphere.
 
-**How the definition helps.** With constant speed, stability and the Gauss equation give that twice the total Gauss curvature is at least the integral of the positive scalar curvature (our own explanation). Each component is orientable, so the Gauss–Bonnet theorem makes it a sphere.
+**How the definition helps.** On a closed surface the constant normal speed is allowed, and it removes the derivative term from the second derivative of area. Stability and the Gauss equation then give that twice the total Gauss curvature is at least the integral of the positive scalar curvature (our own explanation). Each component is orientable, so the Gauss–Bonnet theorem makes it a sphere.
 
 **Paper or page:** [Minimal surfaces and comparison geometry](https://arxiv.org/abs/2510.04481v1). It says: “then each component of a closed two-sided stable minimal surface”
 
@@ -1412,11 +1412,11 @@
 
 *True by definition.* MSC 58E12 (Variational problems concerning minimal surfaces (problems in two independent variables)). arXiv math.DG, math.AP. Level 3: graduate.
 
-**Definition.** A minimal graph is the graph of a function u that is stationary for the area ∫√(1 + \|∇u\|²): every smooth variation fixing the boundary values has zero first derivative of area. The area integrand is strictly convex in ∇u.
+**Definition.** A minimal graph is the graph of a function u that is stationary for the area ∫√(1 + \|∇u\|²). Stationary means that every smooth variation fixing the boundary values has zero first derivative of area. The area integrand is strictly convex in ∇u.
 
 **Problem.** On a bounded connected planar domain with smooth boundary, two scalar minimal graphs smooth up to the boundary coincide if their boundary values agree.
 
-**How the definition helps.** For two such graphs u, v with equal boundary values, area along u + t(v − u) is strictly convex in t unless ∇u = ∇v everywhere, so it cannot have zero derivative at both ends (our own explanation). Hence ∇u = ∇v, and equal boundary values on a connected domain force u = v.
+**How the definition helps.** Take two such graphs u and v with equal boundary values. The area of u + t(v − u) is strictly convex in t unless ∇u = ∇v everywhere (our own explanation). A strictly convex function cannot have zero derivative at both t = 0 and t = 1. Hence ∇u = ∇v, and equal boundary values on a connected domain force u = v.
 
 **Paper or page:** [The Dirichlet problem for the minimal surface system on smooth domains](https://arxiv.org/abs/2506.23245v1). It says: “Then there exists a unique solution”
 
@@ -1430,11 +1430,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 58E12 (Variational problems concerning minimal surfaces (problems in two independent variables)). arXiv math.DG, math.AP. Level 3: graduate.
 
-**Definition.** A normalized Plateau disk is the harmonic extension to the disk of a boundary map onto a simple closed curve Γ in Euclidean space, where the boundary map is a uniform limit of homeomorphisms that run around Γ in one direction. It sends three fixed points of the circle to three prescribed points of Γ in the same cyclic order, which stops conformal maps of the disk from sliding the boundary.
+**Definition.** A Plateau disk for a simple closed curve Γ in Euclidean space is the harmonic extension of a boundary map from the circle onto Γ. The boundary map must be a uniform limit of homeomorphisms that run around Γ in one direction. The disk is normalized if it sends three fixed points of the circle to three prescribed points of Γ in the same cyclic order.
 
 **Problem.** Every sequence of normalized Plateau disks spanning the same curve with uniformly bounded Dirichlet energy has a uniformly convergent subsequence on the closed disk.
 
-**How the definition helps.** Without the three points, conformal maps of the disk can squeeze almost the whole boundary towards one point without changing the energy (our own explanation). With them, the Courant–Lebesgue estimate on short arcs and the monotone boundary maps give uniform continuity across the family, so the Arzelà–Ascoli theorem gives a uniformly convergent subsequence on the boundary. The maximum principle carries this convergence into the disk.
+**How the definition helps.** Without the three points, conformal maps of the disk can squeeze almost the whole boundary towards one point without changing the energy (our own explanation). With them, the Courant–Lebesgue estimate on short arcs and the monotone boundary maps give uniform continuity across the family. The Arzelà–Ascoli theorem then gives a uniformly convergent subsequence on the boundary, and the maximum principle carries this convergence into the disk.
 
 **Wikipedia:** [Plateau's problem](https://en.wikipedia.org/wiki/Plateau%27s_problem). It says: “Douglas minimized the now-named Douglas integral, while Radó minimized the "energy".”
 
@@ -1448,11 +1448,11 @@
 
 *Rules out counterexamples.* MSC 58E20 (Harmonic maps, etc.). arXiv math.DG, math.AP. Level 3: graduate.
 
-**Definition.** A harmonic map on a punctured disk is a critical point of the Dirichlet energy, half the integral of the squared derivative, under changes supported inside the domain. Finite energy near the puncture means this integral is finite, so the energy on disks shrinking to the puncture tends to zero.
+**Definition.** The Dirichlet energy of a map is half the integral of its squared derivative. A harmonic map on a punctured disk is a critical point of this energy under changes supported inside the domain. It has finite energy if this integral over the punctured disk is finite.
 
 **Problem.** A smooth harmonic map from a punctured disk to a closed Riemannian manifold extends smoothly across the puncture if its energy is finite.
 
-**How the definition helps.** Small energy on small disks is what the small-energy regularity theorem needs, so the map extends with continuous first derivatives, and the harmonic map equation then gives smoothness (our own explanation). The circle map with angle log \|z\| winds endlessly near zero and has infinite energy (our own example).
+**How the definition helps.** Finite energy makes the energy on disks shrinking to the puncture tend to zero. Small energy on small disks is what the small-energy regularity theorem needs, so the map extends with continuous first derivatives (our own explanation). The harmonic map equation then gives smoothness (our own explanation). The circle map with angle log \|z\| winds endlessly near zero and has infinite energy (our own example).
 
 **Paper or page:** [Compactness of harmonic maps of surfaces with regular nodes](https://arxiv.org/abs/2012.14040v2). It says: “then f can be extended to D in C¹.”
 
@@ -1466,7 +1466,7 @@
 
 *True by definition.* MSC 58E20 (Harmonic maps, etc.). arXiv math.DG, math.AP. Level 3: graduate.
 
-**Definition.** Harmonic map heat flow moves a map along the negative gradient of the Dirichlet energy, half the integral of the squared derivative, for the inner product that integrates the pointwise inner products of two velocities.
+**Definition.** The Dirichlet energy of a map is half the integral of its squared derivative. Harmonic map heat flow moves a map along the negative gradient of this energy. The gradient uses the L² inner product, which integrates the pointwise inner product of two velocities.
 
 **Problem.** Along a smooth harmonic map heat flow on a compact domain without boundary, the energy derivative equals minus the integral of squared speed.
 
@@ -1484,15 +1484,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 58E20 (Harmonic maps, etc.). arXiv math.DG, math.AP. Level 3: graduate.
 
-**Definition.** For a circle map, local choices of angle differ by constants in 2πℤ, so their derivatives form one global closed one-form. The map is harmonic exactly when this one-form also has zero divergence, that is, when it is a harmonic form.
+**Definition.** A harmonic one-form on a Riemannian manifold is a closed one-form with zero divergence. For a map to the unit circle, local choices of angle differ by constants in 2πℤ, so their derivatives form one global closed one-form.
 
 **Problem.** Each homotopy class of maps from a connected closed Riemannian manifold to the unit circle contains exactly one harmonic map up to rotation.
 
-**How the definition helps.** So harmonic maps match harmonic one-forms whose loop integrals, the angle changes, lie in 2πℤ and fix the homotopy class (our own explanation). The Hodge theorem gives exactly one harmonic form with those integrals, and integrating it modulo 2π recovers the map up to its starting angle.
+**How the definition helps.** A circle map is harmonic exactly when the one-form of its angle derivatives is a harmonic form. So harmonic maps match harmonic one-forms whose loop integrals, the angle changes, lie in 2πℤ and fix the homotopy class (our own explanation). The Hodge theorem gives exactly one harmonic form with those integrals, and integrating it modulo 2π recovers the map up to its starting angle.
 
 **nLab:** [Hodge theorem](https://ncatlab.org/nlab/show/Hodge+theorem). It says: “has precisely one harmonic cocycle reprentative.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Hopf differentials make harmonic spheres conformal
 
@@ -1508,7 +1508,7 @@
 
 **Paper or page:** [New examples of harmonic maps to the hyperbolic plane via Bäcklund transformation](https://arxiv.org/abs/2112.06601v3). It says: “the Hopf differential of u is holomorphic”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Kähler splitting makes holomorphic maps minimize energy
 
@@ -1516,15 +1516,15 @@
 
 *True by definition. Confidence: medium.* MSC 58E20 (Harmonic maps, etc.). arXiv math.DG, math.AP. Level 3: graduate.
 
-**Definition.** Let u map a Riemann surface with a compatible metric to a Kähler manifold with Kähler form ω(v,w) = g(Jv,w). Let a and b be the derivatives of u along a positively oriented orthonormal frame. The antiholomorphic energy ∫ ½\|b − Ja\|² measures exactly how far the Dirichlet energy exceeds the integral of the pulled-back Kähler form u\*ω.
+**Definition.** Let u map a Riemann surface with a compatible metric to a Kähler manifold with Kähler form ω(v,w) = g(Jv,w). Let a and b be the derivatives of u along a positively oriented orthonormal frame. The antiholomorphic energy of u is ∫ ½\|b − Ja\|², and u is holomorphic exactly when b = Ja.
 
 **Problem.** A holomorphic map from a closed Riemann surface to a Kähler manifold minimizes Dirichlet energy among all smoothly homotopic maps.
 
-**How the definition helps.** Expanding the square shows that energy equals ∫ u\*ω plus the antiholomorphic energy (our own explanation). By Stokes' theorem ∫ u\*ω depends only on the homotopy class, and a holomorphic map has b = Ja, so its excess is zero and it minimizes.
+**How the definition helps.** Expanding the square shows that the Dirichlet energy equals ∫ u\*ω plus the antiholomorphic energy (our own explanation). By Stokes' theorem ∫ u\*ω depends only on the homotopy class. A holomorphic map has b = Ja, so its antiholomorphic energy is zero and it minimizes.
 
 **Wikipedia:** [Calibrated geometry](https://en.wikipedia.org/wiki/Calibrated_geometry). It says: “the calibrated submanifolds are the complex submanifolds.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nonpositive target curvature keeps the harmonic map heat flow from blowing up
 
@@ -1536,7 +1536,7 @@
 
 **Problem.** For closed M and N with N of nonpositive sectional curvature, the flow from every smooth map exists for all time and subconverges to a homotopic harmonic map (Eells–Sampson). Without the curvature condition the flow can blow up in finite time.
 
-**How the definition helps.** Together with the decreasing energy, the inequality bounds the gradient for all time by a mean-value argument, so the flow never blows up (our own). Chang, Ding and Ye found flows from the disk into the round 2-sphere, with fixed boundary values, that blow up in finite time (our own). There a harmonic sphere bubbles off, and a target of nonpositive curvature has no nonconstant harmonic spheres (our own).
+**How the definition helps.** When the target has nonpositive sectional curvature, e satisfies (∂/∂t − Δ)e ≤ Ce along the flow, where C bounds the negative part of the domain's Ricci curvature. Together with the decreasing energy, this inequality bounds the gradient for all time by a mean-value argument, so the flow never blows up (our own). Chang, Ding and Ye found flows from the disk into the round 2-sphere, with fixed boundary values, that blow up in finite time (our own). There a harmonic sphere bubbles off, and a target of nonpositive curvature has no nonconstant harmonic spheres (our own).
 
 **Wikipedia:** [Harmonic map](https://en.wikipedia.org/wiki/Harmonic_map). It says: “Then for any continuously differentiable map f from M to N, the maximal harmonic map heat flow { fₜ : 0 &lt; t &lt; T } with initial data f has T = ∞”
 
@@ -1571,9 +1571,9 @@
 
 **Definition.** On a fixed closed Riemannian surface, the Sacks–Uhlenbeck energy of a map u is ∫ (1 + \|du\|²)ᵅ with α &gt; 1. A bound on it bounds the derivative in L²ᵅ, with exponent 2α above the surface dimension 2.
 
-**Problem.** Fix α &gt; 1 and a closed Riemannian target. Consider Sobolev maps from the fixed surface with weak derivative in L²ᵅ, using continuous representatives. Every sequence with uniformly bounded Sacks–Uhlenbeck energy has a uniformly convergent subsequence, whose maps are eventually homotopic to its limit.
+**Problem.** Fix α &gt; 1 and a closed Riemannian target, and consider continuous maps from the surface with weak derivative in L²ᵅ. Every sequence of such maps with uniformly bounded Sacks–Uhlenbeck energy has a uniformly convergent subsequence, whose maps are eventually homotopic to its limit.
 
-**How the definition helps.** The Sobolev embedding then makes the maps uniformly Hölder continuous, so the Arzelà–Ascoli theorem gives a uniformly convergent subsequence (our own explanation). Maps uniformly close to the limit are homotopic to it by joining values with short geodesics. At α = 1 this fails, because conformal automorphisms of the round sphere can concentrate at a point.
+**How the definition helps.** An energy bound bounds the derivatives in L²ᵅ with 2α above the dimension 2, so the Sobolev embedding makes the maps uniformly Hölder continuous (our own explanation). The Arzelà–Ascoli theorem then gives a uniformly convergent subsequence. Maps uniformly close to the limit are homotopic to it by joining values with short geodesics. At α = 1 this fails, because conformal automorphisms of the round sphere can concentrate at a point.
 
 **Paper or page:** [Existence and Stability of α-harmonic Maps](https://arxiv.org/abs/2208.07995v1). It says: “it has a vanishing α-tension field.”
 
@@ -1587,7 +1587,7 @@
 
 *True by definition.* MSC 58E20 (Harmonic maps, etc.). arXiv math.DG, math.AP. Level 3: graduate.
 
-**Definition.** A harmonic morphism is a smooth map φ such that composing any local harmonic function on the target with φ gives a harmonic function on the source.
+**Definition.** A harmonic morphism is a smooth map φ between Riemannian manifolds that pulls harmonic functions back to harmonic functions. That is, f ∘ φ is harmonic whenever f is harmonic on an open set of the target.
 
 **Problem.** Multiplying the metric of a target surface by any smooth positive function preserves every harmonic morphism into that surface.
 
@@ -1614,7 +1614,7 @@
 
 **nLab:** [Dirac operator](https://ncatlab.org/nlab/show/Dirac+operator). It says: “In Euclidean space the Dirac operator is elliptic, but not in Minkowski space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the Laplacian as d\*d makes it symmetric and nonnegative
 
@@ -1630,7 +1630,7 @@
 
 **Wikipedia:** [Laplace–Beltrami operator](https://en.wikipedia.org/wiki/Laplace%E2%80%93Beltrami_operator). It says: “are formal adjoints, in the sense that for a compactly supported function”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The commutator definition makes first-order symbols independent of coordinates
 
@@ -1646,7 +1646,7 @@
 
 **nLab:** [symbol of a differential operator](https://ncatlab.org/nlab/show/symbol+of+a+differential+operator). It says: “where in the commutator on the right we regard multiplication by f as an endomorphism of Γ(E).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Compact graph domains give finiteness
 
@@ -1654,11 +1654,11 @@
 
 *Rules out counterexamples.* MSC 58J10 (Differential complexes). arXiv math.AP, math.DG. Level 3: graduate.
 
-**Definition.** A Hilbert complex is a chain of Hilbert spaces linked by closed, densely defined maps d with d² = 0. It is compact when every sequence bounded together with its d and its adjoint d⁎ has a subsequence that converges in the ambient spaces.
+**Definition.** A Hilbert complex is a chain of Hilbert spaces linked by closed, densely defined maps d with d² = 0. It is compact when every sequence x with x, dx and d⁎x all bounded has a convergent subsequence, where d⁎ is the adjoint of d.
 
 **Problem.** A compact Hilbert complex with finitely many spaces has closed ranges of d and finite-dimensional cohomology.
 
-**How the definition helps.** Compactness makes the unit ball of the harmonic space, the joint kernel of d and d⁎, compact, so that space is finite-dimensional. In our own argument, perpendicular unit vectors with ‖dx‖ + ‖d⁎x‖ → 0 would converge to a harmonic unit vector perpendicular to it. So ‖dx‖ + ‖d⁎x‖ ≥ c‖x‖ there, which closes the ranges and identifies cohomology with the harmonic space.
+**How the definition helps.** Compactness makes the unit ball of the harmonic space, the joint kernel of d and d⁎, compact, so that space is finite-dimensional. In our own argument, suppose unit vectors x perpendicular to the harmonic space have ‖dx‖ + ‖d⁎x‖ → 0. A subsequence would converge to a harmonic unit vector perpendicular to the harmonic space, which is impossible. So ‖dx‖ + ‖d⁎x‖ ≥ c‖x‖ on the perpendicular vectors, which closes the ranges and identifies cohomology with the harmonic space.
 
 **Paper or page:** [Families of Annihilating Skew-Selfadjoint Operators and their Connection to Hilbert Complexes](https://arxiv.org/abs/2307.00946v2). It says: “compact if and only if the embedding dom(S) ↪︎ H is compact.”
 
@@ -1672,11 +1672,11 @@
 
 *Rules out counterexamples.* MSC 58J10 (Differential complexes). arXiv math.AP, math.DG. Level 3: graduate.
 
-**Definition.** The maximal exterior derivative acts on every L² form whose weak derivative is also L². The minimal one acts only on L² limits of compactly supported smooth forms whose derivatives also converge in L². So the two agree when every form of the maximal domain can be cut off to compact support with little change in its derivative.
+**Definition.** The maximal exterior derivative acts on every L² form whose weak derivative is also L². The minimal one acts only on L² limits of compactly supported smooth forms whose derivatives also converge in L².
 
 **Problem.** On a complete Riemannian manifold without boundary, the minimal and maximal exterior derivatives on L² forms coincide.
 
-**How the definition helps.** On a complete manifold, distance cutoffs χ have \|∇χ\| ≤ 1/R, so χα → α and d(χα) = χdα + dχ∧α → dα in L². Our own proof then smooths the compactly supported forms. On the incomplete interval (0,1), the constant 1 lies in the maximal domain, but minimal-domain functions vanish at the ends.
+**How the definition helps.** The two derivatives agree if every form of the maximal domain can be cut off to compact support with little change in its derivative. On a complete manifold, distance cutoffs χ have \|∇χ\| ≤ 1/R, so χα → α and d(χα) = χdα + dχ∧α → dα in L². Our own proof then smooths the compactly supported forms. On the incomplete interval (0,1), the constant 1 lies in the maximal domain, but minimal-domain functions vanish at the ends.
 
 **Paper or page:** [Lipschitz-homotopy invariants:L²-cohomology, Roe index and ρ-class](https://arxiv.org/abs/2109.07400v1). It says: “Then the maximal and the minimal domain of the exterior derivative coincide”
 
@@ -1690,7 +1690,7 @@
 
 *True by definition.* MSC 58J10 (Differential complexes). arXiv math.AP, math.DG. Level 3: graduate.
 
-**Definition.** A differential complex is elliptic when, at every nonzero covector ξ, its sequence of principal symbols, the top-order parts with each derivative replaced by ξ, is exact. That is, each symbol image equals the next symbol kernel.
+**Definition.** The principal symbol of a differential operator at a covector ξ is its top-order part with each derivative replaced by ξ. A differential complex is elliptic when its sequence of principal symbols is exact at every nonzero covector. That is, each symbol image equals the next symbol kernel.
 
 **Problem.** In a first-order elliptic complex with bundle metrics, the Laplacian DD⁎ + D⁎D has invertible symbol at every nonzero covector. Here D is the differential and D⁎ its adjoint.
 
@@ -1698,7 +1698,7 @@
 
 **Wikipedia:** [Elliptic complex](https://en.wikipedia.org/wiki/Elliptic_complex). It says: “Elliptic complexes isolate those features common to the de Rham complex and the Dolbeault complex which are essential for performing Hodge theory.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Antipodal symmetry of symbols makes indices vanish in odd dimensions
 
@@ -1714,7 +1714,7 @@
 
 **Wikipedia:** [Atiyah–Singer index theorem](https://en.wikipedia.org/wiki/Atiyah%E2%80%93Singer_index_theorem). It says: “It also vanishes if the manifold X has odd dimension, though there are pseudodifferential elliptic operators whose index does not vanish in odd dimensions.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Eta phases forget the filling
 
@@ -1722,7 +1722,7 @@
 
 *True by definition.* MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 58J28. arXiv math.DG, math-ph. Level 3: graduate.
 
-**Definition.** The reduced eta invariant of the boundary Dirac operator D is (η(0) + dim ker D)/2 modulo integers. Here η(s) = ∑ sign(λ)\|λ\|⁻ˢ over nonzero eigenvalues, continued analytically to s = 0, measures the spectral asymmetry of D. It depends only on boundary data and is the boundary correction in the Atiyah–Patodi–Singer index formula.
+**Definition.** The reduced eta invariant of the boundary Dirac operator D is (η(0) + dim ker D)/2 modulo integers. Here η(s) = ∑ sign(λ)\|λ\|⁻ˢ over nonzero eigenvalues, continued analytically to s = 0, measures the spectral asymmetry of D. It depends only on data on the boundary.
 
 **Problem.** Take two compact spin fillings with the same oriented boundary metric, spin structure and Hermitian bundle with unitary connection, all of product form near the boundary. Their integrals of the index density, the top part of Â times the Chern character, agree modulo integers.
 
@@ -1748,7 +1748,7 @@
 
 **Wikipedia:** [Atiyah–Singer index theorem](https://en.wikipedia.org/wiki/Atiyah%E2%80%93Singer_index_theorem). It says: “Then one checks that these two functions are in fact both ring homomorphisms.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Hodge–Dirac index counts Euler characteristic
 
@@ -1764,7 +1764,7 @@
 
 **nLab:** [Hodge theorem](https://ncatlab.org/nlab/show/Hodge+theorem). It says: “Harmonic forms are precisely those in the kernel of d + d\*, which are precisely those in the joint kernel of d and d\*.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Index characters vanish without fixed points
 
@@ -1772,11 +1772,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58J20 (Index theory and related fixed-point theorems on manifolds). arXiv math.DG. Level 3: graduate.
 
-**Definition.** Let a compact Lie group act on a closed manifold and on an elliptic operator that commutes with the action. The index character at g is the trace of g on the kernel minus its trace on the cokernel. The equivariant index theorem writes it as a sum of contributions from the fixed-point components of g.
+**Definition.** Let a compact Lie group act on a closed manifold, and let an elliptic operator commute with the action. The index character at a group element g is the trace of g on the kernel minus its trace on the cokernel.
 
 **Problem.** If g fixes no point of the manifold, the index character at g vanishes.
 
-**How the definition helps.** With no fixed points the sum of contributions is empty, so it is zero. Our own example is the Euler operator on two points exchanged by an involution. Its index is two, but the exchange has trace zero.
+**How the definition helps.** The equivariant index theorem writes the index character at g as a sum of contributions from the fixed-point components of g. With no fixed points the sum is empty, so the character is zero. Our own example is the Euler operator on two points exchanged by an involution. Its index is two, but the exchange has trace zero.
 
 **Wikipedia:** [Atiyah–Singer index theorem](https://en.wikipedia.org/wiki/Atiyah%E2%80%93Singer_index_theorem). It says: “Moreover, one gets generalizations of the Lefschetz fixed-point theorem, with terms coming from fixed-point submanifolds of the group G.”
 
@@ -1790,11 +1790,11 @@
 
 *True by definition.* MSC 58J20 (Index theory and related fixed-point theorems on manifolds). arXiv math.DG. Level 3: graduate.
 
-**Definition.** On a closed even-dimensional spin manifold, the chiral Dirac operator D⁺ is the Dirac operator on positive spinors, and by the index theorem its index is the Â genus (our own argument). The Lichnerowicz formula D² = ∇⁎∇ + R/4 ties the square of the Dirac operator to the scalar curvature R.
+**Definition.** On a closed even-dimensional spin manifold, the Dirac operator D is a first-order operator on spinors that exchanges positive and negative spinors. The chiral Dirac operator D⁺ is D restricted to positive spinors.
 
-**Problem.** A closed even-dimensional spin manifold that admits a metric of positive scalar curvature has zero Â genus.
+**Problem.** A closed even-dimensional spin manifold that admits a metric of positive scalar curvature has zero Â genus. The Â genus is a rational number computed from the Pontryagin classes.
 
-**How the definition helps.** If R &gt; 0, then ‖Dψ‖² = ‖∇ψ‖² + ∫R\|ψ\|²/4 &gt; 0 for every nonzero spinor ψ. So D has no kernel, both chiral kernels vanish, and the Â genus is zero.
+**How the definition helps.** The Lichnerowicz formula D² = ∇⁎∇ + R/4, with R the scalar curvature, gives ‖Dψ‖² = ‖∇ψ‖² + ∫R\|ψ\|²/4. If R &gt; 0, this is positive for every nonzero spinor ψ, so D has no kernel and both chiral kernels vanish. By the index theorem the Â genus is the index of D⁺, which is then zero (our own argument).
 
 **nLab:** [Lichnerowicz formula](https://ncatlab.org/nlab/show/Lichnerowicz+formula). It says: “The crucial point of the formula is that it shows a scalar summand (i.e. 0th order derivative) proportional to the scalar curvature.”
 
@@ -1808,11 +1808,11 @@
 
 *True by definition.* MSC 58J20 (Index theory and related fixed-point theorems on manifolds). arXiv math.DG. Level 3: graduate.
 
-**Definition.** On a closed spin four-manifold, the spinor bundles carry quaternionic structures that the chiral Dirac operator respects. So its kernel and cokernel are quaternionic vector spaces, and its complex index is twice its quaternionic index.
+**Definition.** On a closed spin four-manifold, the spinor bundles carry quaternionic structures: the quaternions act on each fiber. The chiral Dirac operator, which maps positive spinors to negative spinors, commutes with this action.
 
 **Problem.** On a closed smooth spin four-manifold, the signature of the intersection form on second cohomology is divisible by 16.
 
-**How the definition helps.** The index and signature theorems give complex index = −σ/8, where σ is the signature. This index is even (our own explanation), so 16 divides σ.
+**How the definition helps.** The kernel and cokernel of the chiral Dirac operator are then quaternionic vector spaces, so its complex index is even (our own explanation). The index and signature theorems give complex index = −σ/8, where σ is the signature. So 16 divides σ.
 
 **Wikipedia:** [Atiyah–Singer index theorem](https://en.wikipedia.org/wiki/Atiyah%E2%80%93Singer_index_theorem). It says: “In dimension 4 this result implies Rochlin's theorem that the signature of a 4-dimensional spin manifold is divisible by 16”
 
@@ -1880,11 +1880,11 @@
 
 *True by definition.* MSC 58J28 (Eta-invariants, Chern-Simons invariants), 53C27. arXiv math.DG. Level 3: graduate.
 
-**Definition.** On a closed odd-dimensional spin Riemannian manifold M, reversing the orientation replaces the Dirac operator D by an operator equivalent to −D. The eta invariant η counts positive minus negative eigenvalues, and ξ = (η + dim ker D)/2.
+**Definition.** The eta invariant η of the Dirac operator D on a closed odd-dimensional spin Riemannian manifold M is a regularized count of positive minus negative eigenvalues. The reduced invariant is ξ = (η + dim ker D)/2. Write M̄ for M with the opposite orientation.
 
-**Problem.** Then ξ(M̄) ≡ −ξ(M) modulo ℤ, so exp(2πiξ(M̄)) is the complex conjugate of exp(2πiξ(M)). If M has an orientation-reversing isometry compatible with its spin structure, then 2ξ(M) is an integer.
+**Problem.** The reduced invariant satisfies ξ(M̄) ≡ −ξ(M) modulo ℤ, so exp(2πiξ(M̄)) is the complex conjugate of exp(2πiξ(M)). If M has an orientation-reversing isometry compatible with its spin structure, then 2ξ(M) is an integer.
 
-**How the definition helps.** Negating D negates every eigenvalue, so η(−D) = −η(D), while dim ker D is unchanged; hence ξ(M̄) = −ξ(M) + dim ker D (our own). Such an isometry gives ξ(M) = ξ(M̄), so 2ξ(M) ≡ 0 modulo ℤ (our own). The work moves into the spinor fact that the two Clifford modules in odd dimensions give the Dirac operators D and −D (our own).
+**How the definition helps.** Reversing the orientation replaces the Dirac operator D by an operator equivalent to −D. Negating D negates every eigenvalue, so η(−D) = −η(D), while dim ker D is unchanged; hence ξ(M̄) = −ξ(M) + dim ker D (our own). Such an isometry gives ξ(M) = ξ(M̄), so 2ξ(M) ≡ 0 modulo ℤ (our own). The work moves into the spinor fact that the two Clifford modules in odd dimensions give the Dirac operators D and −D (our own).
 
 **Wikipedia:** [Eta invariant](https://en.wikipedia.org/wiki/Eta_invariant). It says: “is formally the number of positive eigenvalues minus the number of negative eigenvalues”
 
@@ -1906,7 +1906,7 @@
 
 **nLab:** [eta invariant](https://ncatlab.org/nlab/show/eta+invariant). It says: “The eta function is a kind of odd version of the Mellin transform of an odd version of the theta function”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A ground state removes heat killing
 
@@ -1914,15 +1914,15 @@
 
 *True by definition. Confidence: medium.* MSC 58J35 (Heat and other parabolic equation methods for PDEs on manifolds). arXiv math.SP, math.DG. Level 3: graduate.
 
-**Definition.** On a closed connected Riemannian manifold, take H = Δ + V with Δ the nonnegative Laplacian and V smooth and real. With a positive lowest eigenfunction h, Hh = λh, the ground state transform sends f to h⁻¹(H − λ)(hf), with volume weighted by h². It kills the constant 1, because h⁻¹(H − λ)h = 0.
+**Definition.** On a closed connected Riemannian manifold, take H = Δ + V with Δ the nonnegative Laplacian and V smooth and real. Let h be a positive eigenfunction for the lowest eigenvalue λ of H. The ground state transform of H is the operator f ↦ h⁻¹(H − λ)(hf), with volume weighted by h².
 
-**Problem.** The transformed operator is a weighted Laplacian, and its heat flow preserves the constant function one.
+**Problem.** The ground state transform of H is the weighted Laplacian f ↦ −h⁻²div(h²∇f), and its heat flow preserves the constant function one.
 
-**How the definition helps.** Our own product calculation gives h⁻¹(H − λ)(hf) = −h⁻²div(h²∇f), a weighted Laplacian. It kills constants, so its heat flow fixes the function one. The ground state theorem gives h &gt; 0 everywhere, so division by h is valid.
+**How the definition helps.** Our own product calculation gives h⁻¹(H − λ)(hf) = −h⁻²div(h²∇f), because (H − λ)h = 0. This operator kills constants, so its heat flow fixes the function one. The ground state theorem gives h &gt; 0 everywhere, so division by h is valid.
 
 **Wikipedia:** [Doob's h-transform](https://en.wikipedia.org/wiki/Doob%27s_h-transform). It says: “The key advantage of Doob's h-transform is that the transition probabilities of the transformed process are explicitly given as functions of h.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Conformal surfaces share heat recurrence
 
@@ -1930,9 +1930,9 @@
 
 *True by definition.* MSC 58J35 (Heat and other parabolic equation methods for PDEs on manifolds). arXiv math.DG, math.SP. Level 3: graduate.
 
-**Definition.** A surface is parabolic when every compact set K has zero capacity: smooth compactly supported functions that are at least 1 near K can have ∫\|∇u\|² arbitrarily small. In two dimensions this gradient energy does not change under a conformal change of metric.
+**Definition.** The capacity of a compact set K in a Riemannian surface is the infimum of the gradient energy ∫\|∇f\|². Here f runs over the smooth compactly supported functions that are at least 1 near K. The surface is parabolic when every compact set has zero capacity.
 
-**Problem.** On complete connected surfaces without boundary, conformally related metrics have the same Brownian recurrence behavior. Recurrence means Brownian motion returns to every open neighborhood of its starting point arbitrarily late with probability one.
+**Problem.** On complete connected surfaces without boundary, two conformally related metrics are either both parabolic or both not. Equivalently, Brownian motion is recurrent for both or for neither: it almost surely returns to each neighborhood of its start at arbitrarily late times.
 
 **How the definition helps.** Under g′ = e²ᵘg on a surface, \|∇f\|² gains the factor e⁻²ᵘ and area gains e²ᵘ, so ∫\|∇f\|² dA is unchanged (our own calculation). Hence both metrics give the same capacities. The capacity criterion equates zero capacity of every compact set with Brownian recurrence.
 
@@ -1948,7 +1948,7 @@
 
 *True by definition. Confidence: medium.* MSC 58J35 (Heat and other parabolic equation methods for PDEs on manifolds). arXiv math.SP, math.DG. Level 3: graduate.
 
-**Definition.** The heat profile Kₜ(x,·) is the temperature at time t from a unit point source at x. The diffusion distance between x and y is the L² distance between their profiles, and the inner product of two profiles is one more heat step, K₂ₜ(x,y).
+**Definition.** The heat profile Kₜ(x,·) is the temperature at time t from a unit point source at x. The diffusion distance between x and y at time t is the L² distance between their heat profiles.
 
 **Problem.** On a closed Riemannian manifold, squared diffusion distance equals K₂ₜ(x,x)+K₂ₜ(y,y)−2K₂ₜ(x,y) for every t &gt; 0.
 
@@ -1966,15 +1966,15 @@
 
 *True by definition. Confidence: medium.* MSC 58J35 (Heat and other parabolic equation methods for PDEs on manifolds). arXiv math.SP, math.DG. Level 3: graduate.
 
-**Definition.** The heat operator at time t multiplies each Laplace eigenfunction of eigenvalue λ by exp(−tλ). Its heat kernel is ∑ exp(−tλ)φ(x)φ(y) over an orthonormal eigenbasis φ.
+**Definition.** The heat operator at time t multiplies each Laplace eigenfunction of eigenvalue λ by exp(−tλ). Its heat kernel is ∑ exp(−tλ)φ(x)φ(y) over an orthonormal eigenbasis φ. The heat trace is ∑ exp(−tλ), the integral of the heat kernel over the diagonal x = y.
 
 **Problem.** On a product of closed Riemannian manifolds with the product metric, the scalar heat kernel equals the product of the two heat kernels. Their heat traces multiply as well.
 
-**How the definition helps.** Products of eigenfunctions of the two factors form an eigenbasis of the product with eigenvalue λ + μ, since the product Laplacian is the sum of the factor Laplacians (our own calculation). Then exp(−t(λ+μ)) = exp(−tλ)exp(−tμ), so the series factors. Setting x = y and integrating gives the product of the traces.
+**How the definition helps.** The product Laplacian is the sum of the factor Laplacians. So products of eigenfunctions of the two factors form an eigenbasis of the product, with eigenvalues λ + μ (our own calculation). Then exp(−t(λ+μ)) = exp(−tλ)exp(−tμ), so the series factors. Setting x = y and integrating gives the product of the traces.
 
 **nLab:** [heat kernel](https://ncatlab.org/nlab/show/heat+kernel). It says: “The heat kernel K for P is then the kernel of an integral operator representing the heat operator”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Iterated energy controls heat gradients
 
@@ -1982,15 +1982,15 @@
 
 *True by definition.* MSC 58J35 (Heat and other parabolic equation methods for PDEs on manifolds). arXiv math.SP, math.DG. Level 3: graduate.
 
-**Definition.** Let Lf = div(∇f) − ⟨∇V,∇f⟩ generate the heat flow Pₜ on a closed Riemannian manifold with smooth weight V. The gradient energy is Γ(f) = \|∇f\|², and its iteration is Γ₂(f) = ½(LΓ(f) − 2⟨∇f,∇Lf⟩). It measures how heat flow changes gradient energy: d/ds PₛΓ(Pₜ₋ₛf) = 2PₛΓ₂(Pₜ₋ₛf) for 0 ≤ s ≤ t.
+**Definition.** Let Lf = div(∇f) − ⟨∇V,∇f⟩ generate the heat flow Pₜ on a closed Riemannian manifold with smooth weight V. The gradient energy is Γ(f) = \|∇f\|², and its iteration is Γ₂(f) = ½(LΓ(f) − 2⟨∇f,∇Lf⟩). The iteration measures how the heat flow changes the gradient energy.
 
 **Problem.** If Γ₂(f) ≥ KΓ(f) for all smooth f, then Γ(Pₜf) ≤ exp(−2Kt)PₜΓ(f) at every point and every time t ≥ 0.
 
-**How the definition helps.** Put F(s) = PₛΓ(Pₜ₋ₛf). The hypothesis and positivity of heat flow give F′(s) ≥ 2KF(s), so F(0) ≤ exp(−2Kt)F(t) (our own calculation). This is the inequality Γ(Pₜf) ≤ exp(−2Kt)PₜΓ(f).
+**How the definition helps.** The definition of Γ₂ makes F(s) = PₛΓ(Pₜ₋ₛf) satisfy F′(s) = 2PₛΓ₂(Pₜ₋ₛf) for 0 ≤ s ≤ t. The hypothesis and positivity of heat flow then give F′(s) ≥ 2KF(s), so F(0) ≤ exp(−2Kt)F(t) (our own calculation). This is the inequality Γ(Pₜf) ≤ exp(−2Kt)PₜΓ(f).
 
 **Paper or page:** [A Bakry-Émery approach to Lipschitz transportation on manifolds](https://arxiv.org/abs/2310.02478). It says: “Γ(Pₜf) ≤ exp(−2ρt) Pₜ(Γ(f)).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Spectral gaps set heat decay
 
@@ -2006,7 +2006,7 @@
 
 **Paper or page:** [Asymptotics and zeta functions on compact nilmanifolds](https://arxiv.org/abs/2112.01246). It says: “\|θ(t) − 1\| ≤ Cγ exp(−γt), for any t ≥ 1”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Wave propagation localizes heat
 
@@ -2014,7 +2014,7 @@
 
 *True by definition. Confidence: medium.* MSC 58J35 (Heat and other parabolic equation methods for PDEs on manifolds). arXiv math.SP, math.DG. Level 3: graduate.
 
-**Definition.** The wave formula writes heat flow as an average of waves: exp(−tΔ) is the average of cos(s√Δ) over s, weighted by a centered Gaussian of variance 2t. Here Δ is the nonnegative scalar Laplacian, and its waves travel at speed at most one.
+**Definition.** The wave formula writes heat flow as an average of waves. It says exp(−tΔ) is the average over s of the wave operators cos(s√Δ), weighted by a centered Gaussian of variance 2t. Here Δ is the nonnegative scalar Laplacian, and its waves cos(s√Δ)f travel at speed at most one.
 
 **Problem.** Suppose square-integrable functions f and g on a closed Riemannian manifold have supports at distance r. At t &gt; 0, their heat pairing \|⟨exp(−tΔ)f,g⟩\| is at most exp(−r²/(4t)) times their L² norms multiplied together.
 
@@ -2022,7 +2022,7 @@
 
 **Paper or page:** [The Gromov-Lawson index and the Baum-Connes assembly map](https://arxiv.org/abs/2103.03495). It says: “Moreover, it has finite propagation ≤ t \|x\|.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Canonical relations track singular directions
 
@@ -2030,9 +2030,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds). arXiv math.AP. Level 3: graduate.
 
-**Definition.** A Fourier integral operator with nondegenerate homogeneous phase φ(x,y,θ) has its stationary points where ∂θφ = 0 with θ ≠ 0. Its canonical relation C pairs the output covector (x,∂ₓφ) with the input covector (y,−∂ᵧφ) at those points. So C lists which input singularities can produce which output singularities.
+**Definition.** A Fourier integral operator A has kernel ∫ exp(iφ(x,y,θ)) a(x,y,θ) dθ, an oscillatory integral with a nondegenerate phase φ that is homogeneous in θ. Its stationary points are the points where ∂θφ = 0 and θ ≠ 0. Its canonical relation C pairs the output covector (x,∂ₓφ) with the input covector (y,−∂ᵧφ) at those points.
 
-**Problem.** Suppose both directions in every pair are nonzero. For compactly supported distributions, every output wave front direction pairs with an input wave front direction.
+**Problem.** Suppose both covectors in every pair of C are nonzero, and let f be a compactly supported distribution. Then C pairs each wave front covector of Af, a position and direction where Af is not smooth, with a wave front covector of f.
 
 **How the definition helps.** The wave front set of the kernel lies in the twisted canonical relation, so the wave front calculus for kernels gives WF(Af) ⊂ C ∘ WF(f). The condition that neither covector is zero removes the extra terms where the kernel alone creates singularities (our own explanation).
 
@@ -2048,11 +2048,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds). arXiv math.AP. Level 3: graduate.
 
-**Definition.** The characteristic set of A is the set of nonzero covectors where its leading symbol, the top-order term in frequency, vanishes. Off this set one can divide by the symbol, so A has a local inverse up to a smoothing error.
+**Definition.** The characteristic set of a pseudodifferential operator A is the set of nonzero covectors where its leading symbol vanishes. The leading symbol is the top-order term of A in the frequency variable.
 
-**Problem.** For a properly supported scalar classical pseudodifferential operator A, a distribution u and its image Au have the same wave front set, the directions of singularity, outside the characteristic set.
+**Problem.** Let A be a properly supported scalar classical pseudodifferential operator. Outside the characteristic set of A, a distribution u and its image Au have the same wave front set, their singular positions and directions.
 
-**How the definition helps.** Off the characteristic set, a local inverse B gives BAu = u up to an error smooth in those directions, so A cannot hide a singularity there. Pseudolocality, WF(Au) ⊂ WF(u), gives the other inclusion. Proper support makes these compositions defined (our own explanation).
+**How the definition helps.** Off the characteristic set one can divide by the leading symbol, which builds a local inverse B of A up to a smoothing error. Then BAu = u up to an error smooth in those directions, so A cannot hide a singularity there. Pseudolocality, WF(Au) ⊂ WF(u), gives the other inclusion. Proper support makes these compositions defined (our own explanation).
 
 **Paper or page:** [Lecture notes for pseudodifferential operators and microlocal analysis](https://arxiv.org/abs/2107.12839v1). It says: “WF(Au) ⊂ WF u ⊂ WF(Au) ∪ Char A.”
 
@@ -2085,11 +2085,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds). arXiv math.AP. Level 3: graduate.
 
-**Definition.** A classical pseudodifferential operator is elliptic when its leading symbol, the top-order term in frequency, is invertible at every nonzero covector. Then dividing by the symbol builds an inverse up to a smoothing error.
+**Definition.** A classical pseudodifferential operator is elliptic when its leading symbol is invertible at every nonzero covector. The leading symbol is the top-order term of the operator in the frequency variable.
 
-**Problem.** On a compact manifold without boundary, a classical operator of order m is Fredholm from Hˢ to Hˢ⁻ᵐ, with closed range and finite-dimensional kernel and cokernel, exactly when it is elliptic.
+**Problem.** On a compact manifold without boundary, a classical pseudodifferential operator of order m is Fredholm from Hˢ to Hˢ⁻ᵐ exactly when it is elliptic. Here Hˢ is a Sobolev space, and Fredholm means closed range and finite-dimensional kernel and cokernel.
 
-**How the definition helps.** On a compact manifold smoothing errors are compact, so the approximate inverse makes the operator Fredholm. Conversely, if the symbol is singular at some covector, high-frequency wave packets in that direction violate the Fredholm estimate (our own explanation).
+**How the definition helps.** Dividing by the invertible symbol builds an inverse up to a smoothing error. On a compact manifold smoothing errors are compact, so this approximate inverse makes the operator Fredholm. Conversely, if the symbol is singular at some covector, high-frequency wave packets in that direction violate the Fredholm estimate (our own explanation).
 
 **Paper or page:** [Analysis on noncompact manifolds and Index Theory: Fredholm conditions and Pseudodifferential operators](https://arxiv.org/abs/2308.06225v1). It says: “Then P : Hˢ(M; E) → Hˢ⁻ᵐ(M; F) is Fredholm if, and only if, it is elliptic.”
 
@@ -2123,13 +2123,13 @@
 
 **Definition.** A scalar classical operator of order 2m is strongly elliptic when the real part of its leading symbol is positive on every unit covector. Since unit covectors form a compact set, this real part is then at least some c &gt; 0 there.
 
-**Problem.** On a compact manifold without boundary, strong ellipticity of order 2m &gt; 0 gives Re ⟨Au,u⟩ ≥ c‖u‖²ₘ − C‖u‖²₀ for every smooth u. Here c &gt; 0 and C ≥ 0 are fixed, and the norms measure square-integrable regularity of the indicated orders.
+**Problem.** On a compact manifold without boundary, a strongly elliptic operator A of order 2m &gt; 0 satisfies Re ⟨Au,u⟩ ≥ c‖u‖²ₘ − C‖u‖²₀ for every smooth u. Here c &gt; 0 and C ≥ 0 are fixed, and the norms measure square-integrable regularity of the indicated orders.
 
 **How the definition helps.** The uniform bound on the leading symbol gives the main term of the energy estimate, and lower-order terms cost only C‖u‖²₀ (our own explanation). On the circle, d²/dθ² is elliptic but sends eⁱⁿᶿ to −n²eⁱⁿᶿ, so its energy is negative and violates the bound.
 
 **Paper or page:** [Lecture notes for pseudodifferential operators and microlocal analysis](https://arxiv.org/abs/2107.12839v1). It says: “and the symbol a ∈ S²ᵐ is strongly elliptic.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Causal subtraction gives skew adjoints
 
@@ -2137,11 +2137,11 @@
 
 *True by definition.* MSC 58J45 (Hyperbolic equations on manifolds). arXiv math.DG. Level 3: graduate.
 
-**Definition.** A retarded Green operator G⁺ satisfies PG⁺f = G⁺Pf = f for compactly supported smooth f, and G⁺f is supported in the causal future of supp f. The advanced operator G⁻ does the same with the causal past. The causal propagator is G⁺ − G⁻.
+**Definition.** A retarded Green operator G⁺ of a differential operator P satisfies PG⁺f = G⁺Pf = f for compactly supported smooth f. Also G⁺f is supported in the causal future of the support of f. The advanced operator G⁻ uses the causal past instead, and the causal propagator is G⁺ − G⁻.
 
-**Problem.** For a formally self-adjoint Green-hyperbolic operator on a globally hyperbolic spacetime, its causal propagator is formally skew adjoint. The adjoint identity is tested by integrating against compactly supported smooth sections.
+**Problem.** Let P be formally self-adjoint and Green-hyperbolic, meaning it has both Green operators, on a globally hyperbolic spacetime. Then its causal propagator G is formally skew adjoint: ⟨Gf,g⟩ = −⟨f,Gg⟩ for compactly supported smooth f and g.
 
-**How the definition helps.** For formally self-adjoint P, the formal adjoint of G⁺ is G⁻, so taking adjoints swaps the two terms and flips the sign. In our own explanation, ⟨G⁺f,g⟩ = ⟨f,G⁻g⟩ follows by integrating by parts in ⟨G⁺f,PG⁻g⟩. Global hyperbolicity makes J⁺(supp f) ∩ J⁻(supp g) compact, so no boundary terms appear.
+**How the definition helps.** For formally self-adjoint P, the formal adjoint of G⁺ is G⁻, so taking adjoints swaps the two terms and flips the sign. In our own explanation, ⟨G⁺f,g⟩ = ⟨f,G⁻g⟩ follows by integrating by parts in ⟨G⁺f,PG⁻g⟩. Global hyperbolicity makes the causal future of supp f meet the causal past of supp g in a compact set, so no boundary terms appear.
 
 **nLab:** [Green hyperbolic partial differential equation](https://ncatlab.org/nlab/show/Green+hyperbolic+partial+differential+equation). It says: “are formally adjoint differential operators, up to a sign”
 
@@ -2181,7 +2181,7 @@
 
 **Wikipedia:** [Poincaré–Steklov operator](https://en.wikipedia.org/wiki/Poincar%C3%A9%E2%80%93Steklov_operator). It says: “to the normal derivative ∂u/∂n on the boundary of Ω.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Energy domains bracket eigenvalues
 
@@ -2197,7 +2197,7 @@
 
 **Wikipedia:** [Min-max theorem](https://en.wikipedia.org/wiki/Min-max_theorem). It says: “The min-max theorem also applies to (possibly unbounded) self-adjoint operators.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Gauge equivalence preserves magnetic spectra
 
@@ -2205,7 +2205,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds). arXiv math.SP, math.DG. Level 3: graduate.
 
-**Definition.** A unitary connection on a complex line bundle differentiates sections while preserving inner products. Two connections are gauge equivalent when a smooth unitary change of fiber, multiplication by some u with \|u\| = 1, carries one to the other: ∇′ = u∇u⁻¹.
+**Definition.** A unitary connection on a complex line bundle differentiates sections while preserving inner products. Two connections ∇ and ∇′ are gauge equivalent when ∇′ = u∇u⁻¹ for some smooth function u with \|u\| = 1. Multiplication by u is a unitary change of each fiber.
 
 **Problem.** On a closed Riemannian manifold, gauge-equivalent connections have the same connection Laplacian spectrum, including multiplicities. Connections with equal curvature can have different spectra.
 
@@ -2213,7 +2213,7 @@
 
 **nLab:** [holonomy](https://ncatlab.org/nlab/show/holonomy). It says: “its parallel transport around some loop γ : \[0,1\] → X”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Heat coefficients identify zeta poles
 
@@ -2221,15 +2221,15 @@
 
 *True by definition. Confidence: medium.* MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds). arXiv math.SP, math.DG. Level 3: graduate.
 
-**Definition.** For a strictly positive operator of Laplace type, the heat trace H(t) = ∑ exp(−tλ) and the zeta function ζ(s) = ∑ λ⁻ˢ sum over eigenvalues with multiplicity. They are linked by Γ(s)ζ(s) = ∫₀<sup>∞</sup> H(t)tˢ⁻¹ dt for large real part of s. This transform turns each small-time power of t into a pole in s.
+**Definition.** For a strictly positive operator of Laplace type, let λ run over the eigenvalues with multiplicity. The heat trace is H(t) = ∑ exp(−tλ), and the zeta function is ζ(s) = ∑ λ⁻ˢ. They are linked by Γ(s)ζ(s) = ∫₀<sup>∞</sup> H(t)tˢ⁻¹ dt for large real part of s.
 
-**Problem.** On a closed manifold, a term c times t to the power −a in the small-time expansion of H gives Γ(s)ζ(s) residue c at a. The nonzero coefficients give precisely the poles, all simple.
+**Problem.** On a closed manifold, a term c times t to the power −a in the small-time expansion of H gives Γ(s)ζ(s) a pole with residue c at s = a. The nonzero coefficients give precisely the poles, all simple.
 
-**How the definition helps.** On (0,1) a heat term ct⁻ᵃ integrates to c/(s−a) (our own calculation). After subtracting enough terms, the remainder of the expansion gives an integral analytic near a. The integral over (1,∞) is entire, because H decays exponentially.
+**How the definition helps.** On (0,1) a heat term ct⁻ᵃ integrates against tˢ⁻¹ to c/(s−a) (our own calculation). After subtracting enough terms, the remainder of the expansion gives an integral analytic near a. The integral over (1,∞) is entire, because H decays exponentially.
 
 **nLab:** [zeta function of an elliptic differential operator](https://ncatlab.org/nlab/show/zeta+function+of+an+elliptic+differential+operator). It says: “The zeta function of H is the holomorphic function defined by the series”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Heat content hears eigenfunctions
 
@@ -2237,7 +2237,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds). arXiv math.SP, math.DG. Level 3: graduate.
 
-**Definition.** Dirichlet heat content Q(t) is the total heat in a region at time t, when it starts at temperature one and its boundary stays at zero. In an orthonormal Dirichlet eigenbasis φ, Q(t) = ∑ exp(−tλ)(∫φ)², so each mode is weighted by its overlap with the constant.
+**Definition.** The Dirichlet heat content Q(t) of a region is its total heat at time t. The region starts at temperature one, and its boundary stays at temperature zero. In an orthonormal Dirichlet eigenbasis φ, Q(t) = ∑ exp(−tλ)(∫φ)².
 
 **Problem.** Two bounded planar sets can have the same Dirichlet eigenvalues, including multiplicities, and different heat contents.
 
@@ -2255,11 +2255,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds), 11F72. arXiv math.SP. Level 3: graduate.
 
-**Definition.** On a closed oriented surface X of curvature −1, the heat trace is H(t) = ∑ exp(−tλ) over the eigenvalues λ of the nonnegative Laplacian, with multiplicity. The Selberg trace formula splits it into an identity term given by area and one Gaussian-damped term for each closed geodesic.
+**Definition.** On a closed oriented surface X of curvature −1, the heat trace is H(t) = ∑ exp(−tλ). The sum runs over the eigenvalues λ of the nonnegative Laplacian, with multiplicity.
 
 **Problem.** As t decreases to zero, tH(t) tends to area(X)/(4π).
 
-**How the definition helps.** The identity term is asymptotic to area(X)/(4πt) as t decreases to zero. Each geodesic of length ℓ carries a factor exp(−ℓ²/(4t)) (our own derivation). A positive shortest length and at most exponential growth in geodesic counts make these terms negligible.
+**How the definition helps.** The Selberg trace formula splits H(t) into an identity term given by area and one term for each closed geodesic. The identity term is asymptotic to area(X)/(4πt) as t decreases to zero. Each geodesic of length ℓ carries a factor exp(−ℓ²/(4t)) (our own derivation). A positive shortest length and at most exponential growth in geodesic counts make these terms negligible.
 
 **Wikipedia:** [Selberg trace formula](https://en.wikipedia.org/wiki/Selberg_trace_formula). It says: “By suitable choices of the test function, the trace formula yields asymptotic information about eigenvalues of the Laplacian”
 
@@ -2273,7 +2273,7 @@
 
 *True by definition. Confidence: medium.* MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds). arXiv math.SP, math.DG. Level 3: graduate.
 
-**Definition.** The heat trace is the function ∑ m exp(−tλ) of t &gt; 0, summing over the distinct eigenvalues λ of the nonnegative Laplacian, each with its multiplicity m.
+**Definition.** The heat trace of a closed Riemannian manifold is the function ∑ m exp(−tλ) of t &gt; 0. The sum runs over the distinct eigenvalues λ of the nonnegative Laplacian, each with its multiplicity m.
 
 **Problem.** Two closed Riemannian manifolds have identical Laplace eigenvalues with multiplicity exactly when their heat traces agree at every positive time.
 
@@ -2281,7 +2281,7 @@
 
 **Paper or page:** [Asymptotics and zeta functions on compact nilmanifolds](https://arxiv.org/abs/2112.01246). It says: “The function θ = θℛₘ defined by the heat trace: θ(t) := Tr(exp(−tℛₘ)), t &gt; 0, is positive valued, decreasing and smooth on (0,∞).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Heat constants control determinant scaling
 
@@ -2289,15 +2289,15 @@
 
 *True by definition. Confidence: medium.* MSC 58J52 (Determinants and determinant bundles, analytic torsion), 58J35. arXiv math.SP, math.DG. Level 3: graduate.
 
-**Definition.** The spectral zeta function ζ(s) continues ∑ λ⁻ˢ over the positive eigenvalues λ, counted with multiplicity, from the region where it converges. The zeta determinant is exp(−ζ′(0)). Scaling A by c multiplies ζ(s) by c⁻ˢ.
+**Definition.** The spectral zeta function ζ(s) of a nonnegative operator A continues ∑ λ⁻ˢ analytically from the region where the sum converges. The sum runs over the positive eigenvalues λ of A, counted with multiplicity. The zeta determinant of A is exp(−ζ′(0)).
 
 **Problem.** For a nonnegative operator A of Laplace type on a closed manifold, scaling A by c &gt; 0 multiplies its zeta determinant by cᵃ⁻ᵏ. Here a is the constant term of the heat trace expansion, and k counts zero eigenvalues with multiplicity.
 
-**How the definition helps.** Differentiating c⁻ˢζ(s) at zero multiplies the determinant by c<sup>ζ</sup>(0) (our own calculation). The integral relating the heat trace to ζ gives ζ(0) = a − k, since zero eigenvalues appear in the heat trace but not in ζ.
+**How the definition helps.** Scaling A by c multiplies ζ(s) by c⁻ˢ. Differentiating c⁻ˢζ(s) at zero then multiplies the determinant by c to the power ζ(0) (our own calculation). The integral relating the heat trace to ζ gives ζ(0) = a − k, since zero eigenvalues appear in the heat trace but not in ζ.
 
 **nLab:** [zeta function of an elliptic differential operator](https://ncatlab.org/nlab/show/zeta+function+of+an+elliptic+differential+operator). It says: “detᵣₑg H ≔ exp(−ζ′ₕ(0)).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Almost conjugate subgroups preserve spectra
 
@@ -2305,11 +2305,11 @@
 
 *True by definition.* MSC 58J53 (Isospectrality). arXiv math.SP. Level 3: graduate.
 
-**Definition.** Let a finite group G act freely by isometries on a closed hyperbolic surface X. Subgroups H and J are almost conjugate if they contain the same number of elements of each conjugacy class of G. Then H and J have fixed spaces of equal dimension in every representation of G.
+**Definition.** Let a finite group G act freely by isometries on a closed hyperbolic surface X. Subgroups H and J are almost conjugate if they contain the same number of elements of each conjugacy class of G.
 
 **Problem.** If H and J are almost conjugate, the quotient surfaces X/H and X/J have the same Laplace eigenvalues, including multiplicities.
 
-**How the definition helps.** The eigenfunctions on X/H are the H-fixed eigenfunctions on X, and the dimension of a fixed space is the average over H of the character (our own argument). That average depends only on class counts, so each eigenspace of X has H-fixed and J-fixed parts of equal dimension.
+**How the definition helps.** The eigenfunctions on X/H are the H-fixed eigenfunctions on X. The dimension of the H-fixed part of an eigenspace is the average over H of its character (our own argument). That average depends only on class counts, so each eigenspace of X has H-fixed and J-fixed parts of equal dimension.
 
 **Wikipedia:** [Isospectral](https://en.wikipedia.org/wiki/Isospectral). It says: “are subgroups of G meeting each conjugacy class of G in the same number of elements”
 
@@ -2323,9 +2323,9 @@
 
 *Rules out counterexamples.* MSC 58K05 (Critical points of functions and mappings on manifolds). arXiv math.DG. Level 3: graduate.
 
-**Definition.** A fiberwise nondegenerate critical point of a smooth real function F(u,x) is a critical point of x ↦ F(u,x) for fixed u whose Hessian in x alone is invertible.
+**Definition.** Let F(u,x) be a smooth real function of a parameter u and a variable x. A fiber critical point is a critical point of x ↦ F(u,x) for fixed u. It is fiberwise nondegenerate if the Hessian of F in x alone is invertible there.
 
-**Problem.** Nearby fiber critical points form a smooth graph x = c(u). Coordinates fixing u express F as its value on the graph plus a fixed sum of signed squares.
+**Problem.** Near a fiberwise nondegenerate critical point, the fiber critical points form a smooth graph x = c(u). Coordinates that fix u express F as its value on the graph plus a fixed sum of signed squares.
 
 **How the definition helps.** The invertible fiber Hessian lets the implicit function theorem solve ∂ₓF(u,x) = 0 as x = c(u) (our own argument). The Morse lemma with parameters, after centering on the graph and subtracting F(u,c(u)), gives the signed squares. For F(u,x) = ux the full Hessian is invertible, but ∂ₓF = u vanishes only on u = 0, not on a graph over u.
 
@@ -2333,7 +2333,7 @@
 
 **Paper or page:** [Local intersections of Lagrangian manifolds correspond to catastrophe theory](https://arxiv.org/abs/1811.10165v5). It says: “There exists a change of coordinates K on a neighbourhood of 0”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normal nondegeneracy excludes quartics
 
@@ -2341,7 +2341,7 @@
 
 *Rules out counterexamples.* MSC 58K05 (Critical points of functions and mappings on manifolds). arXiv math.DG. Level 3: graduate.
 
-**Definition.** A smooth real function is Morse–Bott along a submanifold of critical points if its Hessian, the form of second derivatives, has kernel exactly the tangent space there. So the Hessian is nondegenerate in the normal directions.
+**Definition.** A smooth real function is Morse–Bott along a submanifold of critical points if the kernel of its Hessian there is exactly the tangent space. The Hessian is the quadratic form of second derivatives, so it is then nondegenerate in the normal directions.
 
 **Problem.** Near each point of that submanifold, smooth coordinates express the function as its critical value plus signed squares of the normal coordinates.
 
@@ -2413,9 +2413,9 @@
 
 *True by definition.* MSC 58A03 (Topos-theoretic approach to differentiable manifolds), 58A10. arXiv math.DG, math.CT. Level 4: research.
 
-**Definition.** The sheaf Ωⁿ assigns to each Cartesian space U its smooth n-forms, with pullback along smooth maps. An n-form on a smooth set X is defined to be a morphism of sheaves X → Ωⁿ. So the identity of Ωⁿ is itself an n-form, the universal one.
+**Definition.** A smooth set is a sheaf on the Cartesian spaces ℝᵏ and the smooth maps between them. The sheaf Ωⁿ assigns to each Cartesian space its smooth n-forms, with pullback along smooth maps. An n-form on a smooth set X is a morphism of sheaves X → Ωⁿ, and the identity of Ωⁿ is the universal n-form.
 
-**Problem.** For every smooth set X, each differential n-form on X is the pullback of one universal n-form along a map X → Ωⁿ. For n ≥ 1, Ωⁿ is a smooth set but not a diffeological space.
+**Problem.** For every smooth set X, each differential n-form on X is the pullback of one universal n-form along a map X → Ωⁿ. For n ≥ 1, Ωⁿ is a smooth set but not a diffeological space, a smooth set whose plots are determined by their maps of points.
 
 **How the definition helps.** Any form α: X → Ωⁿ is the pullback of the universal form along α, since id ∘ α = α (our own explanation). For n ≥ 1, Ωⁿ has one point but many plots, such as the zero and volume forms on ℝⁿ. A diffeological plot is determined by its point map, so Ωⁿ is not diffeological.
 
@@ -2431,11 +2431,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58A05 (Differentiable manifolds, foundations), 18N40, 18F20. arXiv math.DG, math.AT. Level 4: research.
 
-**Definition.** A differentiably good open cover of a smooth manifold is one in which every nonempty finite intersection is diffeomorphic to ℝⁿ. So every piece of its Čech nerve is a representable presheaf, a Cartesian space.
+**Definition.** A differentiably good open cover of a smooth manifold is one in which every nonempty finite intersection is diffeomorphic to ℝⁿ. Its Čech nerve is the simplicial presheaf whose k-simplices are the disjoint union of the (k+1)-fold intersections.
 
 **Problem.** The Čech nerve of a differentiably good open cover is cofibrant in the projective local model structure on simplicial presheaves on Cartesian spaces. So it is a cofibrant resolution of the manifold.
 
-**How the definition helps.** The Čech nerve is then built by attaching representable simplices along their boundaries, one for each nondegenerate index tuple. Such cell attachments are cofibrant in the projective structure, and localizing keeps cofibrations (our own explanation). The cover condition makes the map to the manifold a local weak equivalence.
+**How the definition helps.** Each nonempty intersection is a copy of ℝⁿ, so it is a representable presheaf on Cartesian spaces. The Čech nerve is then built by attaching representable simplices along their boundaries, one for each nondegenerate index tuple. Such cell attachments are cofibrant in the projective structure, and localizing keeps cofibrations (our own explanation). The cover condition makes the map to the manifold a local weak equivalence.
 
 **nLab:** [good open cover](https://ncatlab.org/nlab/show/good+open+cover), [function algebras on infinity-stacks](https://ncatlab.org/nlab/show/function+algebras+on+infinity-stacks). It says: “The point is that with this definition, the Cech nerve C(U) ∈ \[ThCartSpᵒᵖ, sSet\]<sub>proj</sub> is cofibrant, by the characterization of cofibrant objects in the projective model structure.”
 
@@ -2449,9 +2449,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58A05 (Differentiable manifolds, foundations), 57M60. arXiv math.DG. Level 4: research.
 
-**Definition.** A plot of M/G is a map from an open subset of a Euclidean space that lifts locally to a smooth map into M. The internal tangent space at an orbit q is the direct sum of the tangent spaces at the basepoints of all plots through q. In it, v in the summand of r ∘ φ is identified with dφ(v) in the summand of r, for each smooth pointed reparametrization φ.
+**Definition.** A plot of an orbit space M/G is a map from an open set of ℝᵏ that lifts locally to a smooth map into M. The internal tangent space at an orbit q is the direct sum of the tangent spaces at the basepoints of all plots through q. In it, v in the summand of r ∘ φ is identified with dφ(v) in the summand of r, for each smooth pointed reparametrization φ.
 
-**Problem.** Let a Lie group act properly on M and give M/G the quotient diffeology. At each orbit, the internal tangent space is isomorphic to the tangent space of its orbit-type stratum.
+**Problem.** Let a Lie group G act properly on a manifold M, and give M/G the quotient diffeology. At each orbit, the internal tangent space is isomorphic to the tangent space of its orbit-type stratum, the manifold of nearby orbits with conjugate stabilizers.
 
 **How the definition helps.** This quotient defines a tangent space at every orbit, even a singular one, using only plots (our own explanation). The cited comparison theorem for proper actions identifies it with the tangent space of the orbit-type stratum.
 
@@ -2521,15 +2521,15 @@
 
 *True by definition.* MSC 58A14 (Hodge theory in global analysis). arXiv math.DG, math.AP. Level 4: research.
 
-**Definition.** Reduced L² cohomology is the square-integrable closed forms modulo the L² closure of the exact forms. Two metrics are uniformly equivalent when each is at most a constant times the other at every point, so they give the same L² forms with equivalent norms.
+**Definition.** Reduced L² cohomology is the square-integrable closed forms modulo the L² closure of the exact forms. Two metrics are uniformly equivalent when each is at most a constant times the other at every point.
 
 **Problem.** For a fixed closed exterior derivative, uniformly equivalent metrics give the same reduced L² cohomology. Their harmonic spaces are canonically isomorphic.
 
-**How the definition helps.** Equivalent norms have the same convergent sequences, so they give the same closure of the derivatives and the same quotient. For each metric, orthogonal projection picks the representative perpendicular to that closure, the harmonic form (our own argument). So the harmonic spaces are canonically isomorphic through the quotient.
+**How the definition helps.** Uniformly equivalent metrics give the same L² forms with equivalent norms. Equivalent norms have the same convergent sequences, so they give the same closure of the derivatives and the same quotient. For each metric, orthogonal projection picks the representative perpendicular to that closure, the harmonic form (our own argument). So the harmonic spaces are canonically isomorphic through the quotient.
 
 **Paper or page:** [Geometric singularities and Hodge theory](https://arxiv.org/abs/2407.01170v3). It says: “also mutually bounded and yield equivalent L²-spaces which are equal as sets.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Green operators give current primitives
 
@@ -2537,7 +2537,7 @@
 
 *True by definition.* MSC 58A14 (Hodge theory in global analysis). arXiv math.DG, math.AP. Level 4: research.
 
-**Definition.** Currents are differential forms with distribution coefficients. The Green operator G inverts the Hodge Laplacian Δ on the forms perpendicular to the harmonic forms and is zero on harmonic forms, so ΔG is the identity minus harmonic projection.
+**Definition.** Currents are differential forms with distribution coefficients. The Green operator G inverts the Hodge Laplacian Δ on the forms perpendicular to the harmonic forms. It is zero on harmonic forms, so ΔG is the identity minus harmonic projection.
 
 **Problem.** On a closed oriented Riemannian manifold, each exact current S satisfies S = d(d⁎GS), where d⁎ is the adjoint of d.
 
@@ -2545,7 +2545,7 @@
 
 **Paper or page:** [On linking numbers and Biot-Savart kernels](https://arxiv.org/abs/2509.02802v1). It says: “Let S = dT be an exact current with S ∈ 𝒟′ₖ(M). Then in fact S = d(d\*G(S)).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Harmonic duality reverses twists
 
@@ -2561,7 +2561,7 @@
 
 **Paper or page:** [Morse-Novikov cohomology on foliated manifolds](https://arxiv.org/abs/2202.04508v1). It says: “the Hodge star operator ⋆𝓕 satisfies ⋆𝓕 Δ𝓕,ω = Δ𝓕,−ω ⋆𝓕.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lefschetz harmonic forms preserve symmetry
 
@@ -2569,15 +2569,15 @@
 
 *True by definition.* MSC 58A14 (Hodge theory in global analysis). arXiv math.DG, math.AP. Level 4: research.
 
-**Definition.** In a Lefschetz complex, raising and lowering operators L and Λ change degree by +2 and −2 and make the space a representation of sl₂, the traceless two-by-two matrices. A vector is Lefschetz harmonic when d and the commutator dΛ − Λd both kill it. When d commutes with L, this common kernel is itself an sl₂ representation.
+**Definition.** A Lefschetz complex is a graded complex with differential d and operators L and Λ that change degree by +2 and −2. The operators make the space a representation of sl₂, the Lie algebra of traceless two-by-two matrices. A vector is Lefschetz harmonic when d and the commutator dΛ − Λd both kill it.
 
-**Problem.** Suppose d commutes with L in a Lefschetz complex centered at degree n. Then Lⁿ⁻ᵏ bijects harmonic vectors in degrees k and 2n − k for 0 ≤ k ≤ n.
+**Problem.** Suppose d commutes with L in a Lefschetz complex centered at degree n. Then Lⁿ⁻ᵏ maps the Lefschetz harmonic vectors of degree k bijectively onto those of degree 2n − k, for 0 ≤ k ≤ n.
 
-**How the definition helps.** In our own argument, the commutator identities show that L and Λ preserve the common kernel. In a graded sl₂ representation centered at degree n, Lⁿ⁻ᵏ is a bijection from degree k to degree 2n − k. So no choice of cohomology representatives is needed.
+**How the definition helps.** In our own argument, the commutator identities show that L and Λ preserve the Lefschetz harmonic vectors, so these form an sl₂ representation. In a graded sl₂ representation centered at degree n, Lⁿ⁻ᵏ is a bijection from degree k to degree 2n − k. So no choice of cohomology representatives is needed.
 
 **Paper or page:** [HKT manifolds: Hodge theory, formality and balanced metrics](https://arxiv.org/abs/2207.09168v2). It says: “the space of Lefschetz harmonic p-forms”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nonlinear classes have unique minimizers
 
@@ -2585,15 +2585,15 @@
 
 *True by definition.* MSC 58A14 (Hodge theory in global analysis). arXiv math.DG, math.AP. Level 4: research.
 
-**Definition.** Reduced Lᵖ cohomology takes Lᵖ forms, whose length to the pth power is integrable, that are weakly closed against smooth test forms. It divides them by the Lᵖ closure of the derivatives dβ of Lᵖ forms β with Lᵖ derivative, so each class is a closed affine subspace.
+**Definition.** An Lᵖ form is a form whose length to the pth power is integrable. Reduced Lᵖ cohomology is the weakly closed Lᵖ forms modulo the Lᵖ closure of the exact ones. The exact ones are the derivatives dβ of Lᵖ forms β with Lᵖ derivative.
 
 **Problem.** On a complete Riemannian manifold, each reduced Lᵖ class has a unique form of least norm when 1 &lt; p &lt; ∞.
 
-**How the definition helps.** For 1 &lt; p &lt; ∞, Lᵖ is uniformly convex, so each closed affine subspace has a unique point nearest zero (our own argument). Differentiating the pth power of the norm along exact forms gives the equation d⁎(\|h\|ᵖ⁻²h) = 0.
+**How the definition helps.** Each reduced class is a closed affine subspace of Lᵖ, because the exact forms are replaced by their closure. For 1 &lt; p &lt; ∞, Lᵖ is uniformly convex, so each closed affine subspace has a unique point nearest zero (our own argument). Differentiating the pth power of the norm along exact forms gives the equation d⁎(\|h\|ᵖ⁻²h) = 0.
 
 **Paper or page:** [Lp -cohomology and the geometry of p-harmonic forms](https://arxiv.org/abs/2403.19481v2). It says: “such that \[h\]ᵣₑ𝒹 = φ, and d\*(\|h\|ᵖ⁻²h) = 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nonlinear stars swap conjugate exponents
 
@@ -2601,7 +2601,7 @@
 
 *True by definition.* MSC 58A14 (Hodge theory in global analysis). arXiv math.DG, math.AP. Level 4: research.
 
-**Definition.** For 1 &lt; p &lt; ∞, the nonlinear Hodge star sends a k-form h to ⋆(\|h\|ᵖ⁻²h), the ordinary Hodge star of h rescaled by \|h\|ᵖ⁻². A p-harmonic form h is weakly closed, dh = 0, and weakly coclosed after rescaling, d⁎(\|h\|ᵖ⁻²h) = 0. The nonlinear star swaps these two conditions.
+**Definition.** For 1 &lt; p &lt; ∞, the nonlinear Hodge star sends a k-form h to ⋆(\|h\|ᵖ⁻²h), the ordinary Hodge star of h rescaled by \|h\|ᵖ⁻². A p-harmonic form h is weakly closed, dh = 0, and weakly coclosed after rescaling, d⁎(\|h\|ᵖ⁻²h) = 0.
 
 **Problem.** On a complete oriented Riemannian n-manifold, the nonlinear star bijects Lᵖ p-harmonic k-forms with Lᑫ q-harmonic (n − k)-forms. Here q = p/(p − 1).
 
@@ -2609,7 +2609,7 @@
 
 **Paper or page:** [Lp -cohomology and the geometry of p-harmonic forms](https://arxiv.org/abs/2403.19481v2). It says: “Then ⋆ₚ defines a bijective”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Jet pullbacks classify formal solutions
 
@@ -2617,11 +2617,11 @@
 
 *True by definition.* MSC 58A20 (Jets in global analysis). arXiv math.DG. Level 4: research.
 
-**Definition.** The infinite prolongation of an equation E ⊆ J∞Y is the pullback of J∞E → J∞J∞Y along the jet comultiplication J∞Y → J∞J∞Y. Its points are the infinite jets whose own jet lies in J∞E, so the equation and all its derivatives hold at once.
+**Definition.** Let J∞Y be the bundle of infinite jets, the formal Taylor series of sections of a bundle Y. The infinite prolongation of an equation E ⊆ J∞Y is the pullback of J∞E → J∞J∞Y along the jet comultiplication J∞Y → J∞J∞Y. Its points are the infinite jets whose own jet lies in J∞E, so the equation and all its derivatives hold.
 
 **Problem.** Every parametrized family of formal solutions factors uniquely through the universal family over the infinite prolongation.
 
-**How the definition helps.** A family of formal solutions is a family of jets whose own jets satisfy E, which is exactly a compatible pair of maps into the two factors (our own explanation). The universal property of the pullback then gives the unique factorization.
+**How the definition helps.** A family of formal solutions is a family of jets whose own jets satisfy E. This is exactly a compatible pair of maps into the two factors of the pullback (our own explanation). The universal property of the pullback then gives the unique factorization.
 
 **Paper or page:** [Synthetic geometry of differential equations: I. Jets and comonad structure](https://arxiv.org/abs/1701.06238v1). It says: “Every parametrized family of formal solutions of this PDE factors uniquely through a universal one”
 
@@ -2635,11 +2635,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 58A30 (Vector distributions (subbundles of the tangent bundles)), 53C12. arXiv math.DG. Level 4: research.
 
-**Definition.** A smooth singular distribution D, a tangent subspace at each point spanned locally by smooth vector fields, has constant rank along flows if dim D stays constant along each integral curve of each local section. Leaves of an integral foliation have this property, since D is their tangent space all along them.
+**Definition.** A smooth singular distribution D assigns to each point a tangent subspace, spanned locally by smooth vector fields that lie in D. It has constant rank along flows if dim D stays constant along each integral curve of each such vector field.
 
-**Problem.** Stefan–Sussmann theorem. A singular distribution D is integrable, with each point on an immersed submanifold whose tangent spaces equal D, exactly when D is involutive and has constant rank along the integral curves of its local sections.
+**Problem.** A smooth singular distribution D is integrable exactly when it is involutive, that is closed under Lie brackets, and has constant rank along flows. Integrable means that each point lies on an immersed submanifold whose tangent spaces equal D.
 
-**How the definition helps.** A section's integral curve stays in one leaf, and a leaf has constant dimension, so rank constancy is necessary; the Stefan–Sussmann theorem shows it suffices together with involutivity. Involutivity alone is not enough: on ℝ², take horizontal directions at x ≤ 0 and the whole plane at x &gt; 0 (our own example). Brackets close, but a horizontal flow crosses the rank jump.
+**How the definition helps.** An integral curve of a vector field in D stays in one leaf, and a leaf has one dimension, so constant rank along flows is necessary. The Stefan–Sussmann theorem shows that constant rank along flows and involutivity together suffice. Involutivity alone is not enough: on ℝ², take horizontal directions at x ≤ 0 and the whole plane at x &gt; 0 (our own example). Brackets close, but a horizontal flow crosses the rank jump.
 
 **Paper or page:** [A Stefan-Sussmann theorem for normal distributions on manifolds with boundary](https://arxiv.org/abs/2109.04845). It says: “The following are equivalent. D is integrable. D is involutive and has constant rank along the integral curves of local D-sections.”
 
@@ -2653,11 +2653,11 @@
 
 *True by definition.* MSC 58A40 (Differential spaces). arXiv math.DG. Level 4: research.
 
-**Definition.** A diffeological principal G-bundle is a smooth surjection P → B with a fiber-preserving right action of a diffeological group G that is trivial over every plot. That is, for each smooth map U → B from an open subset of a Euclidean space, the pullback of P is G-equivariantly diffeomorphic to U × G over U. Also, the unique g with pg = q depends smoothly on each pair (p,q) in one fiber.
+**Definition.** A diffeological principal G-bundle is a smooth surjection P → B with a fiber-preserving right action of a diffeological group G. Over every plot, a smooth map U → B from an open set of some ℝᵏ, the pullback of P must be equivariantly diffeomorphic to U × G. Also, the unique g with pg = q must depend smoothly on each pair (p,q) in one fiber.
 
 **Problem.** Pulling a diffeological principal bundle back along a smooth map gives another principal bundle. Pullback assigns to each new base point the fiber over its image.
 
-**How the definition helps.** A plot of the new base composed with the base map is a plot of the old base, and pulling back twice equals pulling back along the composite, so the new bundle is trivial over every plot (our own proof). The smooth map giving the unique g restricts to the new fibers, which are copies of the old ones (our own).
+**How the definition helps.** A plot of the new base composed with the base map is a plot of the old base. Pulling back twice equals pulling back along the composite, so the new bundle is trivial over every plot (our own proof). The smooth map giving the unique g restricts to the new fibers, which are copies of the old ones (our own).
 
 **Paper or page:** [Diffeological Principal Bundles and Principal Infinity Bundles](https://arxiv.org/abs/2202.11023v4). It says: “the pullback p₀∗P is trivial”
 
@@ -2689,11 +2689,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58A50 (Supermanifolds and graded manifolds), 18A22. arXiv math.DG, math.CT. Level 4: research.
 
-**Definition.** The restricted functor of points of a ℤ₂ⁿ-manifold M probes it only with graded points, which have a single ordinary point and finitely many formal coordinates of nonzero degree. It assigns to each graded point S the set of morphisms S → M, and acts on morphisms of probes by precomposition.
+**Definition.** A ℤ₂ⁿ-manifold is a manifold with extra formal coordinates whose degrees lie in ℤ₂ⁿ. A graded point is a ℤ₂ⁿ-manifold with a single ordinary point and finitely many formal coordinates of nonzero degree. The restricted functor of points of a ℤ₂ⁿ-manifold M assigns to each graded point S the set of morphisms S → M.
 
-**Problem.** Restrict to natural transformations whose components are smooth over each probe's degree-zero scalar algebra. Then the restricted functor of points of ℤ₂ⁿ-manifolds is fully faithful, so each such transformation comes from a unique morphism of graded manifolds.
+**Problem.** Restrict to natural transformations whose components are smooth over each probe's degree-zero scalar algebra. Then the restricted functor of points of ℤ₂ⁿ-manifolds is fully faithful, so each such transformation comes from a unique morphism of ℤ₂ⁿ-manifolds.
 
-**How the definition helps.** A morphism of graded manifolds is fixed by what it does to formal coordinates at each point, and graded points record exactly that data (our own explanation). The restricted functor-of-points theorem rebuilds the morphism from these values, using smoothness over the degree-zero scalars.
+**How the definition helps.** A morphism of ℤ₂ⁿ-manifolds is fixed by what it does to formal coordinates at each point, and graded points record exactly that data (our own explanation). The restricted functor-of-points theorem rebuilds the morphism from these values, using smoothness over the degree-zero scalars.
 
 **Paper or page:** [The Schwarz-Voronov Embedding of ℤ₂ⁿ-Manifolds](https://arxiv.org/abs/1906.09834v2). It says: “We show that it is sufficient to consider ℤ₂ⁿ-points, i.e., trivial ℤ₂ⁿ-manifolds for which the reduced manifold is just a single point, as 'probes' when employing the functor of points.”
 
@@ -2707,7 +2707,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58A50 (Supermanifolds and graded manifolds), 58C35. arXiv math.DG, math-ph. Level 4: research.
 
-**Definition.** On a smooth supermanifold, a top integral form is a section of the Berezinian bundle: locally one coefficient, which changes by the Berezinian (the super-determinant) of each coordinate change. Berezin integration, which integrates the coefficient of the product of all odd coordinates over the even ones, changes by exactly this factor.
+**Definition.** On a smooth supermanifold, a top integral form is a section of the Berezinian bundle. Locally it is one coefficient function, which changes by the Berezinian, the super-determinant, of each coordinate change. Berezin integration integrates the coefficient of the product of all odd coordinates over the even ones.
 
 **Problem.** On an oriented smooth supermanifold of positive odd dimension, every compactly supported top integral form has a well-defined integral. Ordinary differential forms have no top degree.
 
@@ -2725,7 +2725,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58A50 (Supermanifolds and graded manifolds), 58A32. arXiv math.DG. Level 4: research.
 
-**Definition.** A degree-k graded bundle has fiber coordinates of weights 1 to k, which change by weight-preserving polynomials. Its full linearization is the k-fold vector bundle that splits each weight-j coordinate into components, one for each j-element subset of k separate linear directions, together with the action of permutations of those directions.
+**Definition.** A degree-k graded bundle has fiber coordinates of weights 1 to k, which change by weight-preserving polynomials. Its full linearization is a k-fold vector bundle, which has k separate linear directions. It splits each weight-j coordinate into components, one for each j-element subset of the directions, and it keeps the action of permutations of the directions.
 
 **Problem.** Full linearization and diagonalization give an equivalence of categories between graded bundles of degree k and symmetric k-fold vector bundles. The symmetry maps, indexed by the symmetric group, are part of the data.
 
@@ -2743,11 +2743,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58B10 (Differentiability questions for infinite-dimensional manifolds), 46T05. arXiv math.DG, math.FA. Level 4: research.
 
-**Definition.** A local addition on M is a smooth rule η that moves each point p along a short tangent vector v at p to a nearby point η(v), with η(0ₚ) = p. It is defined on an open neighborhood U of the zero section in TM, and v ↦ (base point of v, η(v)) maps U diffeomorphically onto an open neighborhood of the diagonal in M × M.
+**Definition.** A local addition on a manifold M is a smooth map η from an open neighborhood U of the zero section in TM to M. It sends the zero vector at each point p to p. Also v ↦ (base point of v, η(v)) maps U diffeomorphically onto an open neighborhood of the diagonal in M × M.
 
 **Problem.** Take a compact manifold N and a manifold M, possibly infinite-dimensional, that has a local addition. Then the space C∞(N, M) of smooth maps from N to M is a smooth manifold.
 
-**How the definition helps.** A map near g: N → M is then the same as a small section s of g\*TM, through s ↦ η ∘ s, so spaces of sections give charts (our own explanation). Kriegl and Michor's mapping-space theorem shows, in convenient calculus, that the chart changes are smooth when N is compact.
+**How the definition helps.** A map near g: N → M is the same as a small section s of the pulled-back tangent bundle g\*TM, through s ↦ η ∘ s. So spaces of sections give charts (our own explanation). Kriegl and Michor's mapping-space theorem shows, in convenient calculus, that the chart changes are smooth when N is compact.
 
 **nLab:** [local addition](https://ncatlab.org/nlab/show/local+addition). It says: “if M is a manifold (possibly infinite dimensional) admitting a local addition, and if N is a compact manifold (possibly with boundary) then C<sup>∞</sup>(N,M) can be given the structure of a smooth manifold”
 
@@ -2761,11 +2761,11 @@
 
 *Rules out counterexamples.* MSC 58B10 (Differentiability questions for infinite-dimensional manifolds). arXiv math.DG, math.FA. Level 4: research.
 
-**Definition.** A kinematic tangent vector at a point is the velocity of a smooth curve through it. An operational tangent vector is a derivation there: a bounded linear functional on germs of smooth functions at the point that obeys the product rule, and such a functional may see second derivatives, which no velocity can.
+**Definition.** A kinematic tangent vector at a point is the velocity of a smooth curve through it. An operational tangent vector is a derivation there. A derivation is a bounded linear functional on germs of smooth functions at the point that obeys the product rule.
 
-**Problem.** In an infinite-dimensional real Hilbert space, every velocity gives a distinct operational tangent vector, but some operational tangent vectors come from no velocity.
+**Problem.** In an infinite-dimensional real Hilbert space, every kinematic tangent vector gives a distinct operational tangent vector. Some operational tangent vectors come from no kinematic tangent vector.
 
-**How the definition helps.** A velocity acts by a first derivative, so linear functions tell velocities apart (our own). At the origin, apply to f''(0) a Hahn–Banach functional that is one on the identity and zero on compact operators; this is a derivation, since the product rule's extra terms have finite rank. It gives 2 on the squared norm, which every velocity sends to 0.
+**How the definition helps.** A kinematic tangent vector acts by a first derivative, so linear functions tell these vectors apart (our own). At the origin, apply to f''(0) a Hahn–Banach functional that is one on the identity and zero on compact operators. This is a derivation, since the extra terms of the product rule have finite rank. It gives 2 on the squared norm, which every kinematic tangent vector sends to 0.
 
 **nLab:** [operational tangent space](https://ncatlab.org/nlab/show/operational+tangent+space). It says: “For more general smooth spaces, these are no longer equivalent.”
 
@@ -2779,11 +2779,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58B10 (Differentiability questions for infinite-dimensional manifolds), 46A20. arXiv math.FA. Level 4: research.
 
-**Definition.** A map is conveniently smooth if it sends smooth curves to smooth curves. Give the dual of a Fréchet space, a complete space whose topology comes from countably many seminorms, the topology of uniform convergence on bounded sets, so that evaluation is bounded on each product of bounded sets.
+**Definition.** A map is conveniently smooth if it sends smooth curves to smooth curves. A Fréchet space is a complete vector space whose topology comes from countably many seminorms. Give its dual the topology of uniform convergence on bounded sets.
 
 **Problem.** Evaluation, which sends a vector and a continuous linear functional to the functional’s value there, is conveniently smooth for every Fréchet space. For real sequences with the product topology, evaluation fails to be jointly continuous.
 
-**How the definition helps.** Bounded bilinear maps are conveniently smooth, and this dual topology makes evaluation bounded on products of bounded sets. Joint continuity still fails for real sequences with the product topology (our own example): each basic neighborhood of zero leaves some coordinate free, and every dual neighborhood contains a nonzero multiple of evaluation at that coordinate. So the pairing is unbounded on every product of two neighborhoods.
+**How the definition helps.** Bounded bilinear maps are conveniently smooth, and this dual topology makes evaluation bounded on products of bounded sets. For real sequences with the product topology, each basic neighborhood of zero leaves some coordinate free (our own example). Every dual neighborhood contains a nonzero multiple of evaluation at that coordinate. So the pairing is unbounded on every product of two neighborhoods.
 
 **Wikipedia:** [Convenient vector space](https://en.wikipedia.org/wiki/Convenient_vector_space). It says: “Multilinear mappings are smooth if and only if they are bounded”
 
@@ -2797,7 +2797,7 @@
 
 *Rules out counterexamples.* MSC 58B20 (Riemannian, Finsler and other geometric structures on infinite-dimensional manifolds), 53D05. arXiv math.DG, math.FA. Level 4: research.
 
-**Definition.** A closed two-form ω on a Banach manifold is strongly symplectic if v ↦ ω(v, ·) is an isomorphism, with bounded inverse, from each tangent space onto its continuous dual. So every one-form α equals ω(X, ·) for exactly one vector field X.
+**Definition.** A closed two-form ω on a Banach manifold is strongly symplectic if the pairing map v ↦ ω(v, ·) is an isomorphism at each point. It must map the tangent space onto its continuous dual, with bounded inverse. So every one-form α equals ω(X, ·) for exactly one vector field X.
 
 **Problem.** Every strong symplectic form on a Banach manifold is constant in suitable local coordinates.
 
@@ -2815,11 +2815,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58B32 (Geometry of quantum groups), 46L67, 46L55. arXiv math.QA, math.OA. Level 4: research.
 
-**Definition.** The Peter–Weyl algebra P of a compact quantum group coaction δ on a unital C\*-algebra A is its algebraic part: the elements a with δ(a) in A ⊗ O(G), the algebraic tensor product with the Hopf algebra of matrix coefficients. The coaction is Peter–Weyl–Galois if the map P ⊗<sub>B</sub> P → P ⊗ O(G), p ⊗ q ↦ (p ⊗ 1)δ(q), is bijective, where B is the fixed algebra.
+**Definition.** Let δ be a coaction of a compact quantum group on a unital C\*-algebra A, and let O(G) be its Hopf algebra of matrix coefficients. The Peter–Weyl algebra P is the set of elements a of A with δ(a) in the algebraic tensor product A ⊗ O(G). The coaction is Peter–Weyl–Galois if the map p ⊗ q ↦ (p ⊗ 1)δ(q) from P ⊗<sub>B</sub> P to P ⊗ O(G) is bijective, where B is the fixed algebra.
 
-**Problem.** A coaction of a compact quantum group on a unital C\*-algebra satisfies the Ellwood condition exactly when it is Peter–Weyl–Galois. So free actions on C\*-algebras are the same as principal comodule algebras at the algebraic level.
+**Problem.** A coaction δ of a compact quantum group on a unital C\*-algebra A is Peter–Weyl–Galois exactly when it satisfies the Ellwood condition. That condition asks that the elements (a ⊗ 1)δ(b) span a dense subspace of A ⊗ C(G).
 
-**How the definition helps.** The Ellwood condition asks that the elements (a ⊗ 1)δ(b) span a dense subspace, and on the algebraic part this density becomes exact surjectivity of the Galois map (our own explanation). The Baum–De Commer–Hajac theorem proves that the two conditions are equivalent.
+**How the definition helps.** The Galois map on P is the algebraic form of the products (a ⊗ 1)δ(b), so on the Peter–Weyl algebra density becomes exact surjectivity (our own explanation). The Baum–De Commer–Hajac theorem proves that the two conditions are equivalent.
 
 **Paper or page:** [Part III, Free Actions of Compact Quantum Groups on C\*-Algebras](https://arxiv.org/abs/1701.05895). It says: “has dense range or, equivalently, is surjective. (c) The C\*-dynamical system (𝒜,G,α) satisfies the Ellwood condition.”
 
@@ -2834,9 +2834,9 @@
 
 *True by definition. Confidence: medium.* MSC 58B32 (Geometry of quantum groups), 16T05, 16D40. arXiv math.QA. Level 4: research.
 
-**Definition.** Let A be a right H-comodule algebra with coinvariants B, where the Hopf algebra H has bijective antipode. A strong connection is a unital map ℓ: H → A ⊗ A, colinear on both sides, that splits the translation map: (m ⊗ id)(id ⊗ δ)ℓ(h) = 1 ⊗ h for every h, where m is multiplication. Its components build a finite idempotent matrix over B for each finite-dimensional comodule (our own).
+**Definition.** Let A be a right H-comodule algebra with coaction δ and coinvariants B, where the Hopf algebra H has bijective antipode. A strong connection is a unital linear map ℓ: H → A ⊗ A that is colinear on both sides. It must satisfy (m ⊗ id)(id ⊗ δ)ℓ(h) = 1 ⊗ h for every h, where m is multiplication.
 
-**Problem.** Let A be a principal right H-comodule algebra over B, where H has bijective antipode. For each finite-dimensional left H-comodule V, the associated left B-module A □ V is finitely generated projective.
+**Problem.** Let A be a principal right H-comodule algebra over B, that is, one that admits a strong connection, where H has bijective antipode. For each finite-dimensional left H-comodule V, the associated left B-module A □ V, the cotensor product, is finitely generated projective.
 
 **How the definition helps.** For a finite-dimensional comodule V, the strong connection gives an idempotent matrix over B whose image is A □ V (our own explanation). An idempotent image is a direct summand of a finite free module, so A □ V is finitely generated projective. Principality guarantees that a strong connection exists.
 
@@ -2852,11 +2852,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58B32 (Geometry of quantum groups), 46L55, 46L85. arXiv math.OA, math.QA. Level 4: research.
 
-**Definition.** A coaction δ: A → A ⊗ C(G) of a compact quantum group on a unital C\*-algebra is free, or satisfies the Ellwood condition, when the products (a ⊗ 1)δ(b) span a dense subspace of A ⊗ C(G). For a group acting on a space X, these products are the functions (x,g) ↦ f(x)h(xg).
+**Definition.** Let δ: A → A ⊗ C(G) be a coaction of a compact quantum group on a unital C\*-algebra A. It satisfies the Ellwood condition when the products (a ⊗ 1)δ(b) span a dense subspace of A ⊗ C(G). For a group G acting on a space X, these products are the functions (x,g) ↦ f(x)h(xg) on X × G.
 
 **Problem.** Let a compact group G act continuously on a compact Hausdorff space X. The action is free exactly when the induced coaction on C(X) satisfies the Ellwood condition.
 
-**How the definition helps.** These functions form a unital self-adjoint subalgebra of C(X × G) that separates points exactly when (x,g) ↦ (x,xg) is injective, that is, when the action is free (our own argument). Stone–Weierstrass then turns point separation into density.
+**How the definition helps.** The functions f(x)h(xg) span a unital self-adjoint subalgebra of C(X × G). It separates points exactly when (x,g) ↦ (x,xg) is injective, that is, when the action is free (our own argument). The Stone–Weierstrass theorem then turns point separation into density.
 
 **Paper or page:** [Noncommutative numerable principal bundles from group actions on C\*-algebras](https://arxiv.org/abs/2203.14677). It says: “The G-action on X is free if and only if span{ f₁α₍·₎(f₂) : f₁,f₂∈C<sub>c</sub>(X) } is κ-dense in C(G,C(X)),”
 
@@ -2870,9 +2870,9 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 58B34 (Noncommutative geometry (à la Connes)), 46L51. arXiv math.OA. Level 4: research.
 
-**Definition.** A (p,∞)-summable spectral triple (A,H,D) has a clean heat-trace expansion if, for every T in A, tᵖ Tr(T exp(−t²D²)) = c(T) + O(tᵋ) as t decreases to zero, for some constant c(T) and some ε &gt; 0. Heat traces of a product triple are products of heat traces, so these leading coefficients multiply (our own).
+**Definition.** Let (A,H,D) be a (p,∞)-summable spectral triple, with algebra A and Dirac operator D. It has a clean heat-trace expansion if, for every T in A, tᵖ Tr(T exp(−t²D²)) = c(T) + O(tᵋ) as t decreases to zero. Here c(T) is a constant and ε &gt; 0.
 
-**Problem.** If two spectral triples meet the heat-trace condition, the integral of T₁ ⊗ T₂ on the product triple is the product of the integrals. This holds, with fixed Gamma-function constants, for every normalised trace on L¹'∞.
+**Problem.** If two spectral triples have clean heat-trace expansions, the noncommutative integral of T₁ ⊗ T₂ on the product triple is the product of the two integrals. This holds, with fixed Gamma-function constants, for every normalised trace on L¹'∞.
 
 **How the definition helps.** On the product triple the heat traces multiply, so the leading coefficients c multiply (our own explanation). The heat-trace Fubini theorem turns each coefficient into the noncommutative integral times a fixed gamma-function factor, for every normalised trace. The cited unitary example breaks multiplicativity, so its factors cannot both have clean heat-trace expansions.
 
@@ -2888,11 +2888,11 @@
 
 *True by definition. Confidence: medium.* MSC 58B34 (Noncommutative geometry (à la Connes)), 46L51, 47B10. arXiv math.OA, math.FA. Level 4: research.
 
-**Definition.** For T in the weak trace class ℒ₁,∞, list its eigenvalues by decreasing modulus with multiplicity, padding with zeros. τ(T) is the sequence of sums of the first N eigenvalues divided by log N, for N ≥ 2, taken modulo sequences tending to zero, so it lies in ℓ∞/ℓ₀ and no limit has been chosen yet.
+**Definition.** Let T be in the weak trace class ℒ₁,∞, the compact operators with nth singular value O(1/n). List the eigenvalues of T by decreasing modulus with multiplicity, padding with zeros, and divide the sum of the first N by log N. The trace τ(T) is this sequence in N ≥ 2 modulo sequences tending to zero, so it lies in ℓ∞/ℓ₀.
 
-**Problem.** τ is a positive continuous linear trace on L¹'∞ that vanishes on the operators whose singular values are o(1/n). Every Dixmier trace is a generalised limit applied to τ, so every Dixmier trace has the same properties.
+**Problem.** The map τ is a positive continuous linear trace on ℒ₁,∞ that vanishes on the operators whose singular values are o(1/n). Every Dixmier trace is a generalised limit applied to τ, so every Dixmier trace has the same properties.
 
-**How the definition helps.** τ is linear, positive and a trace before any limit is chosen. A Dixmier trace applies a generalised limit to τ, and such a limit vanishes on null sequences, so it is well defined on the class and inherits these properties (our own). The main step is that eigenvalue sums are additive up to a bounded error, which division by log N removes (our own).
+**How the definition helps.** The main step is that eigenvalue sums are additive up to a bounded error, which division by log N removes (our own). So τ is linear, positive and a trace before any limit is chosen. A generalised limit vanishes on null sequences, so it is well defined on the class τ(T) (our own). Hence every Dixmier trace inherits these properties.
 
 **Paper or page:** [Connes' integration and Weyl's laws](https://arxiv.org/abs/2107.01242). It says: “The map τ : ℒ₁,∞ → ℓ∞/ℓ₀ is a positive continuous linear trace. It is annihilated by operators in (ℒ₁,∞)₀, including infinitesimal operators of order &gt;1.”
 
@@ -2906,7 +2906,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58B34 (Noncommutative geometry (à la Connes)), 46L87, 19D55. arXiv math.OA, math.KT. Level 4: research.
 
-**Definition.** On the smooth noncommutative torus, let τ take the constant Fourier coefficient and let δ₁, δ₂ multiply UᵐVⁿ by 2πim and 2πin. The Chern cocycle is φ(a,b,c) = τ(a(δ₁b δ₂c − δ₂b δ₁c))/(2πi), applied entrywise with the matrix trace on matrices. It is a curvature integral, and Connes showed that its pairing with K-theory is a Fredholm index (our own).
+**Definition.** The smooth noncommutative torus A(θ) consists of the rapidly decaying series in unitaries U and V with VU = exp(2πiθ)UV. Let τ take the constant Fourier coefficient, and let δ₁ and δ₂ multiply UᵐVⁿ by 2πim and 2πin. The Chern cocycle is φ(a,b,c) = τ(a(δ₁b δ₂c − δ₂b δ₁c))/(2πi), applied to matrices entrywise with the matrix trace.
 
 **Problem.** For every projection e in matrices over A(θ), the Chern number φ(e, e, e) is an integer. By contrast, the trace τ(e) can be irrational, since τ takes the values ℤ + θℤ on K₀.
 
@@ -2916,7 +2916,7 @@
 
 **Paper or page:** [A combinatorial integration on the Cantor dust](https://arxiv.org/abs/2209.03537). It says: “the Connes’ pairing of the cyclic 2-cocycle \[φ\] with \[p\] is expressed as follows”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Connes' trace theorem turns the Dixmier trace into a local integral
 
@@ -2924,11 +2924,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58B34 (Noncommutative geometry (à la Connes)), 58J42, 46L51. arXiv math.OA, math.DG. Level 4: research.
 
-**Definition.** The residue of a scalar classical pseudodifferential operator of order −n on a closed n-manifold integrates its degree −n homogeneous symbol term over the unit cosphere bundle, with the canonical density and no factor (2π)⁻ⁿ. It sees only that one symbol term, so it is a local integral.
+**Definition.** Take a scalar classical pseudodifferential operator of order −n on a closed n-manifold. Its residue is the integral of its symbol term of homogeneous degree −n over the unit cosphere bundle. The integral uses the canonical density and no factor (2π)⁻ⁿ, and it sees only that one symbol term.
 
-**Problem.** On a closed n-manifold with n &gt; 0, each Dixmier trace of a classical scalar operator of order −n equals its unnormalized residue divided by n(2π)ⁿ. Thus the Dixmier trace of f(1 + Δ)⁻ⁿᐟ² is a constant times the integral of smooth f against Riemannian volume.
+**Problem.** On a closed n-manifold with n &gt; 0, every Dixmier trace of a scalar classical operator of order −n equals its residue divided by n(2π)ⁿ. Thus the Dixmier trace of f(1 + Δ)⁻ⁿᐟ² is a constant times the integral of smooth f against Riemannian volume.
 
-**How the definition helps.** Connes' trace theorem states that every Dixmier trace of such an operator equals this residue divided by n(2π)ⁿ, so the Dixmier trace becomes a local integral (our own explanation). For f(1 + Δ)⁻ⁿᐟ² the degree −n symbol on the unit cosphere is f, and integrating over each fiber gives a constant times the integral of f against Riemannian volume.
+**How the definition helps.** Connes' trace theorem does the real work: it equates every Dixmier trace with the residue divided by n(2π)ⁿ. The residue reads one symbol term, so the Dixmier trace becomes a local integral (our own explanation). For f(1 + Δ)⁻ⁿᐟ² the degree −n symbol on the unit cosphere is f. Integrating over each cosphere fiber gives a constant times the integral of f against Riemannian volume.
 
 **Wikipedia:** [Singular trace](https://en.wikipedia.org/wiki/Singular_trace). It says: “Connes (1988) showed that Wodzicki's noncommutative residue (Wodzicki 1984) of a pseudodifferential operator on a manifold M of order -dim(M) is equal to its Dixmier trace.”
 
@@ -2943,11 +2943,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58B34 (Noncommutative geometry (à la Connes)), 19K56, 58J20. arXiv math.OA, math.KT. Level 4: research.
 
-**Definition.** The dimension spectrum of a spectral triple (A,H,D) is the set of poles of the zeta functions z ↦ Tr(b\|D\|⁻ᶻ), with \|D\|⁻ᶻ taken off the kernel of D. Here b runs over the algebra generated by A, \[D,A\] and their iterated commutators with \|D\|. When it is simple and discrete, every residue of these zeta functions is defined and ignores trace-class errors, so it is local (our own).
+**Definition.** The dimension spectrum of a spectral triple (A,H,D) is the set of poles of the zeta functions z ↦ Tr(b\|D\|⁻ᶻ). Here b runs over the algebra generated by A, \[D,A\] and their iterated commutators with \|D\|, and \|D\|⁻ᶻ is taken off the kernel of D. The dimension spectrum is simple and discrete if these poles are simple and form a discrete set.
 
 **Problem.** For a regular finitely summable spectral triple with simple discrete dimension spectrum, the Connes–Moscovici local cocycle represents the periodic Chern character. Its components are residues of products of algebra elements, iterated commutators and powers of \|D\|, plus a finite-part term in degree zero.
 
-**How the definition helps.** The Connes–Moscovici cocycle is built from residues of these zeta functions, and the dimension spectrum says where they can have poles (our own explanation). The Connes–Moscovici local index theorem proves that this residue cocycle represents the Chern character.
+**How the definition helps.** The Connes–Moscovici cocycle is built from residues of these zeta functions, and the dimension spectrum says where they can have poles (our own explanation). A residue ignores trace-class errors, so it is local (our own). The Connes–Moscovici local index theorem proves that this residue cocycle represents the Chern character.
 
 **Wikipedia:** [Spectral triple](https://en.wikipedia.org/wiki/Spectral_triple), [Noncommutative geometry](https://en.wikipedia.org/wiki/Noncommutative_geometry). It says: “The local index formula of Connes and Moscovici gives a way to compute index pairings for suitable spectral triples using local expressions in cyclic cohomology.”
 
@@ -2961,11 +2961,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58B34 (Noncommutative geometry (à la Connes)), 46L89, 81R60. arXiv math.OA, math.MP. Level 4: research.
 
-**Definition.** The Dirac Lip-norm of an algebra with a Dirac operator D measures how much an element a varies by the norm of its commutator, Lᴰ(a) = ‖\[D,a\]‖. Rieffel builds such Dirac operators on the coadjoint orbit algebra and on the matrix algebras for highest weights mλ, which makes each of them a compact quantum metric space.
+**Definition.** The Dirac Lip-norm of an element a of an algebra with a Dirac operator D is Lᴰ(a) = ‖\[D,a\]‖, the norm of its commutator. It measures how much a varies, as a Lipschitz constant does for a function. An algebra with such a seminorm is a compact quantum metric space, under conditions that we omit.
 
-**Problem.** For an integral dominant weight λ of a compact connected semisimple Lie group, give the matrix algebras for highest weights mλ and the continuous functions on the coadjoint orbit Rieffel's Dirac Lip-norms. Then the matrix algebras converge to the orbit algebra in Latrémolière's propinquity, as fuzzy spheres converge to the two-sphere.
+**Problem.** Let λ be an integral dominant weight of a compact connected semisimple Lie group, and use Rieffel's Dirac Lip-norms. As m grows, the matrix algebras of highest weight mλ converge in Latrémolière's propinquity to the continuous functions on the coadjoint orbit of λ.
 
-**How the definition helps.** The commutator seminorms make the matrices and the orbit algebra into quantum metric spaces, so a distance between them is defined (our own explanation). Rieffel proves convergence by building bridges between them whose lengths tend to zero.
+**How the definition helps.** The Dirac Lip-norms make the matrix algebras and the orbit algebra compact quantum metric spaces, so the propinquity, a distance between such spaces, is defined (our own explanation). Rieffel proves convergence by building bridges between them whose lengths tend to zero.
 
 **Paper or page:** [Dirac operators for matrix algebras converging to coadjoint orbits](https://arxiv.org/abs/2108.01136). It says: “Thus the sequence {(ℬᵐ, Lᴰᵐ)} of compact C\*-metric spaces converges to the compact C\*-metric space {(𝒜, Lᴰᴬ)} for Latrémolière's propinquity.”
 
@@ -2980,9 +2980,9 @@
 
 *True by definition.* MSC 58B34 (Noncommutative geometry (à la Connes)), 46L87. arXiv math.OA, math-ph. Level 4: research.
 
-**Definition.** On a discrete group G, let D multiply square-summable functions by a real weight ℓ with finite sets {\|ℓ\| ≤ R} and bounded change under each fixed left translation. D is diagonal with eigenvalues ℓ(g), so finite summability means that the sum of (1 + ℓ(g)²)⁻ˢ over all g converges for some s &gt; 0.
+**Definition.** On a discrete group G, let ℓ be a real weight with finite sets {\|ℓ\| ≤ R} and bounded change under each fixed left translation. The Dirac operator D multiplies square-summable functions on G by ℓ, so its eigenvalues are the values ℓ(g). It is finitely summable if the sum of (1 + ℓ(g)²)⁻ˢ over all g converges for some s &gt; 0.
 
-**Problem.** Finite summability holds exactly when the number of group elements with \|ℓ(g)\| ≤ R grows at most polynomially in R.
+**Problem.** The operator D is finitely summable exactly when the number of group elements with \|ℓ(g)\| ≤ R grows at most polynomially in R.
 
 **How the definition helps.** The sum counts group elements by weight, so it converges exactly when the number N(R) of elements with \|ℓ(g)\| ≤ R grows polynomially (our own explanation). If the sum converges, it bounds N(R)(1 + R²)⁻ˢ. Conversely, group the weights between consecutive powers of two; when 2s exceeds the growth exponent, a geometric series dominates the sum.
 
@@ -2998,11 +2998,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58B34 (Noncommutative geometry (à la Connes)), 19D55, 46L87. arXiv math.OA, math.KT. Level 4: research.
 
-**Definition.** An even spectral triple is θ-summable if its heat trace Tr(exp(−tD²)) is finite for every t &gt; 0. This bounds the heat operators in the JLO cochain, but not well enough to stop it at a finite degree, so the cochain lives in entire cyclic cohomology (our own).
+**Definition.** An even spectral triple is θ-summable if its heat trace Tr(exp(−tD²)) is finite for every t &gt; 0. An entire cyclic cocycle is an infinite sequence of cochains, one in each even degree, whose norms obey a growth bound.
 
 **Problem.** For a θ-summable even spectral triple, the JLO cocycle Φₜ, built from heat operators exp(−stD²) and commutators \[D, a\], is an entire cyclic cocycle. Its class does not depend on t, and its pairing with an idempotent e is the index of D twisted by e.
 
-**How the definition helps.** Finite heat traces make each simplex integral in the JLO cochain converge, and the JLO estimates give the entire growth bound and the cocycle identity (our own explanation). Homotopy invariance gives independence of t &gt; 0, and the JLO index pairing gives the twisted index.
+**How the definition helps.** Finite heat traces make each simplex integral in the JLO cochain converge, and the JLO estimates give the entire growth bound and the cocycle identity (our own explanation). The heat operators do not stop the cochain at a finite degree, so it lives in entire cyclic cohomology (our own). Homotopy invariance gives independence of t &gt; 0, and the JLO index pairing gives the twisted index.
 
 **Wikipedia:** [JLO cocycle](https://en.wikipedia.org/wiki/JLO_cocycle), [Spectral triple](https://en.wikipedia.org/wiki/Spectral_triple). It says: “The cohomology class defined by Φt(D) is independent of the value of t”
 
@@ -3017,11 +3017,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58B34 (Noncommutative geometry (à la Connes)), 19K56, 19D55. arXiv math.OA, math.KT. Level 4: research.
 
-**Definition.** A normalized even Fredholm module, with F an odd self-adjoint involution on a graded Hilbert space, is p-summable if each commutator \[F,a\] lies in the Schatten class Lᵖ, meaning its singular values have finite p-th power sum. Then, by Hölder's inequality, a product of p or more such commutators is trace class.
+**Definition.** A normalized even Fredholm module over an algebra A is a representation of A on a graded Hilbert space with an odd self-adjoint involution F. It is p-summable if each commutator \[F,a\] lies in the Schatten class Lᵖ. That class holds the operators whose singular values have finite p-th power sum.
 
 **Problem.** For even n ≥ p − 1, put τₙ(a₀,…,aₙ) = cₙ Tr(γF\[F,a₀\]⋯\[F,aₙ\]), using the grading γ and Connes’ normalization cₙ. Then τₙ is a cyclic cocycle whose pairing with an idempotent e equals the index of eFe from eH₊ to eH₋.
 
-**How the definition helps.** Summability makes the product of n + 1 commutators trace class, so τₙ is a finite trace (our own). The index of eFe equals a trace of a power of its defect, and that trace is ⟨τₙ, e⟩ (our own summary of Connes). Without summability, F still gives a K-homology class but no such trace formula.
+**How the definition helps.** By Hölder's inequality, summability makes the product of n + 1 commutators trace class, so τₙ is a finite trace (our own). The index of eFe equals a trace of a power of its defect, and that trace is ⟨τₙ, e⟩ (our own summary of Connes). Without summability, F still gives a K-homology class but no such trace formula.
 
 **nLab:** [Fredholm module](https://ncatlab.org/nlab/show/Fredholm+module). It says: “an odd Fredholm module over A is a representation π : A → B(H) of A on a Hilbert space H together with a Fredholm operator F on H such that \[F,π(a)\] ∈ K(H) for all a ∈ A.”
 
@@ -3037,11 +3037,11 @@
 
 *Rules out counterexamples.* MSC 58B34 (Noncommutative geometry (à la Connes)), 46L87. arXiv math.OA, math-ph. Level 4: research.
 
-**Definition.** Let D multiply square-summable functions on a discrete group by a real weight ℓ, with finite sets {\|ℓ\| ≤ R} and bounded change under each fixed left translation. D meets the first-order condition when each commutator of D with a left translation commutes with every right translation. That commutator is the translation followed by multiplication by ℓ(x) − ℓ(g⁻¹x), so the condition asks that difference to be constant in x.
+**Definition.** On a discrete group, let ℓ be a real weight with finite sets {\|ℓ\| ≤ R} and bounded change under each fixed left translation. The Dirac operator D multiplies square-summable functions on the group by ℓ. It meets the first-order condition when each commutator of D with a left translation commutes with every right translation.
 
 **Problem.** Assume complex conjugation followed by group inversion gives a real structure, so ℓ under inversion equals either ℓ everywhere or −ℓ everywhere. The first-order condition holds exactly when ℓ is constant or an additive homomorphism.
 
-**How the definition helps.** A multiplication operator commutes with all right translations only if its function is constant, so each difference ℓ(x) − ℓ(g⁻¹x) is constant in x (our own calculation). Putting x = e shows that ℓ − ℓ(e) is additive, so evenness or oddness leaves only a constant or a homomorphism, and both pass. The even weight ℓ(n) = \|n\| on ℤ fails, since \|n\| − \|n − 1\| is not constant.
+**How the definition helps.** The commutator of D with translation by g is that translation followed by multiplication by ℓ(x) − ℓ(g⁻¹x). A multiplication operator commutes with all right translations only if its function is constant, so each difference is constant in x (our own calculation). Putting x = e shows that ℓ − ℓ(e) is additive, so evenness or oddness leaves only a constant or a homomorphism, and both pass. The even weight ℓ(n) = \|n\| on ℤ fails, since \|n\| − \|n − 1\| is not constant.
 
 **Paper or page:** [Real Spectral Triples on Crossed Products](https://arxiv.org/abs/2012.15698). It says: “satisfies the first order condition if and only if ℓ is either a constant or a homomorphism.”
 
@@ -3055,7 +3055,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 58B34 (Noncommutative geometry (à la Connes)), 19K33, 46L87. arXiv math.OA, math.KT. Level 4: research.
 
-**Definition.** The KO-dimension of a real spectral triple is the number n mod 8 read from three signs of its real structure J, in Connes' Euclidean convention: J² = ε, JD = ε′DJ, and, in even degree, Jγ = ε″γJ. The sign rows for n = 0 to 7 are (+++), (+−), (−+−), (−+), (−++), (−−), (++−), (++).
+**Definition.** A real spectral triple has an antiunitary real structure J with J² = ε, JD = ε′DJ and, in even degree, Jγ = ε″γJ. Its KO-dimension is the number n mod 8 that the signs ε, ε′, ε″ select, in Connes' Euclidean convention. The sign rows for n = 0 to 7 are (+++), (+−), (−+−), (−+), (−++), (−−), (++−), (++).
 
 **Problem.** For a closed spin manifold of dimension n with its charge conjugation J, the KO-dimension is n mod 8. The definition also applies where classical dimension fails: the finite space of the Standard Model has KO-dimension 6 but classical dimension 0.
 
@@ -3073,7 +3073,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58B34 (Noncommutative geometry (à la Connes)), 46L89, 46L67. arXiv math.OA, math.QA. Level 4: research.
 
-**Definition.** An operator system is a self-adjoint space of operators that contains 1 but need not be closed under products. Compressing C(𝔾), for a compact quantum group 𝔾, by the projection P onto a finite set Λ of irreducible representations gives one: the Peter–Weyl truncation {PaP : a ∈ C(𝔾)}, which keeps adjoints and the unit but not products.
+**Definition.** An operator system is a self-adjoint space of operators that contains 1 but need not be closed under products. For a compact quantum group 𝔾, let P be the projection onto a finite set Λ of irreducible representations. The Peter–Weyl truncation is the operator system {PaP : a ∈ C(𝔾)}, which keeps adjoints and the unit but not products.
 
 **Problem.** Take a coamenable compact quantum group with a bi-invariant regular Lip-norm. Its Peter–Weyl truncations converge to it in Kerr's complete Gromov–Hausdorff distance as Λ grows to include every representation.
 
@@ -3091,11 +3091,11 @@
 
 *True by definition.* MSC 58B34 (Noncommutative geometry (à la Connes)), 46L87. arXiv math.OA, math-ph. Level 4: research.
 
-**Definition.** The product of self-adjoint operators D and E with compact resolvent is the closure of D ⊗ 1 ⊗ σ + 1 ⊗ E ⊗ τ, where σ and τ are self-adjoint 2 × 2 matrices that square to 1 and anticommute. Anticommutation cancels the mixed terms, so its square is D² ⊗ 1 + 1 ⊗ E², tensored with the identity matrix.
+**Definition.** Let D and E be self-adjoint operators with compact resolvent. Let σ and τ be self-adjoint 2 × 2 matrices that square to 1 and anticommute. The product operator of D and E is the closure of D ⊗ 1 ⊗ σ + 1 ⊗ E ⊗ τ.
 
 **Problem.** Call an operator p-summable when the eigenvalues of (1 + D²)⁻¹ raised to the power p/2 have finite sum. If D is p-summable and E is q-summable for positive p and q, their product operator is (p + q)-summable.
 
-**How the definition helps.** The square shows that the product has eigenvalues ±√(x² + y²) for eigenvalues x of D and y of E (our own explanation). Since 1 + x² + y² is at least 1 + x² and at least 1 + y², its −(p+q)/2 power is at most (1 + x²)⁻ᵖᐟ²(1 + y²)⁻ᑫᐟ². So the double sum is at most twice the product of the two finite sums.
+**How the definition helps.** Anticommutation of σ and τ cancels the mixed terms, so the square of the product operator is D² ⊗ 1 + 1 ⊗ E², tensored with the identity matrix. So the product operator has eigenvalues ±√(x² + y²) for eigenvalues x of D and y of E (our own explanation). Since 1 + x² + y² is at least 1 + x² and at least 1 + y², its −(p+q)/2 power is at most (1 + x²)⁻ᵖᐟ²(1 + y²)⁻ᑫᐟ². So the double sum is at most twice the product of the two finite sums.
 
 **Paper or page:** [Real Spectral Triples on Crossed Products](https://arxiv.org/abs/2012.15698). It says: “is (p+q)-summable.”
 
@@ -3109,7 +3109,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 58B34 (Noncommutative geometry (à la Connes)), 46L89. arXiv math.OA. Level 4: research.
 
-**Definition.** Latrémolière's propinquity measures the distance between quantum metric spaces A and B by tunnels: a third quantum metric algebra with surjective \*-homomorphisms onto A and B whose Lip-norms are the quotient seminorms. The C-strongly Leibniz version uses only tunnels in that Leibniz class. Since tunnel maps are \*-homomorphisms, the distance sees products.
+**Definition.** A quantum metric space is a C\*-algebra with a Lip-norm, a seminorm that acts as a Lipschitz constant. A tunnel from A to B is a third such space with surjective \*-homomorphisms onto A and B that make their Lip-norms quotient seminorms. Latrémolière's C-strongly Leibniz propinquity measures the distance between A and B by tunnels whose Lip-norms obey Leibniz product rules with constant C.
 
 **Problem.** For each C ≥ 1, the C-strongly Leibniz propinquity is a metric on C-strongly Leibniz compact quantum metric spaces, up to full quantum isometry. So distance zero gives a \*-isomorphism that preserves the Lip-norms.
 
@@ -3129,11 +3129,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58B34 (Noncommutative geometry (à la Connes)), 81T13, 81R60. arXiv math.MP, math.OA. Level 4: research.
 
-**Definition.** An almost commutative geometry is the product of a spin manifold with a finite spectral triple. Its fluctuated spectral action is Tr f((D + A + JAJ⁻¹)/Λ), where gauge and Higgs fields enter as a self-adjoint one-form A, a finite sum of terms a\[D,b\], added to the Dirac operator. Here J is charge conjugation and Λ &gt; 0.
+**Definition.** An almost commutative geometry is a spin manifold times a finite spectral triple, a matrix algebra with a matrix Dirac operator. Its one-forms are the finite sums A of terms a\[D,b\], with a and b in the algebra and D the Dirac operator. The fluctuated spectral action is Tr f((D + A + JAJ⁻¹)/Λ), for a self-adjoint one-form A, charge conjugation J, Λ &gt; 0 and an even Schwartz function f.
 
-**Problem.** Take the Standard Model finite triple, with algebra ℂ ⊕ ℍ ⊕ M₃(ℂ), times a closed Riemannian spin four-manifold, and a smooth rapidly decreasing even cutoff f with nonzero relevant moments. As Λ grows, the fluctuated spectral action expands into the Einstein–Hilbert action, a cosmological term and the bosonic Standard Model Lagrangian with the Higgs potential.
+**Problem.** Take a closed Riemannian spin four-manifold times the Standard Model finite triple, with algebra ℂ ⊕ ℍ ⊕ M₃(ℂ), and f with nonzero relevant moments. As Λ grows, the fluctuated spectral action expands into the Einstein–Hilbert action, a cosmological term and the bosonic Standard Model Lagrangian with the Higgs potential.
 
-**How the definition helps.** Gauge and Higgs fields are parts of the Dirac operator, so the one gravity functional Tr f(D/Λ) already contains their actions. The heat-kernel expansion of the trace extracts the terms, and the choice of the finite space fixes the particle content (our own).
+**How the definition helps.** The one-form A carries the gauge and Higgs fields, so these fields are parts of the fluctuated Dirac operator. The one gravity functional Tr f(D/Λ) therefore already contains their actions. The heat-kernel expansion of the trace extracts the terms, and the choice of the finite space fixes the particle content (our own).
 
 **Wikipedia:** [Noncommutative standard model](https://en.wikipedia.org/wiki/Noncommutative_standard_model). It says: “The full Lagrangian (in Euclidean signature) of the Standard Model minimally coupled to gravity is obtained as pure gravity over that product space.”
 
@@ -3147,15 +3147,15 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58B34 (Noncommutative geometry (à la Connes)), 46L80, 22D25. arXiv math.OA, math.KT. Level 4: research.
 
-**Definition.** The tree Fredholm module of a free group Fₙ comes from its action on its Cayley tree, and its commutators \[F,a\] have finite rank for a in the group algebra ℂFₙ. So it is 1-summable, meaning these commutators are trace class, and its index pairing is a trace formula, here the canonical trace τ (our own).
+**Definition.** A Fredholm module over an algebra is a Hilbert space representation with a self-adjoint operator F, F² = 1, whose commutators \[F,a\] are compact. It is 1-summable if every commutator \[F,a\] is trace class. The tree Fredholm module of a free group Fₙ comes from its Cayley tree, and its commutators have finite rank on the group algebra ℂFₙ.
 
-**Problem.** The reduced group C\*-algebra C\*ᵣ(Fₙ) of a free group has no projections other than 0 and 1 (Pimsner–Voiculescu). This follows because its canonical trace takes only integer values on K₀.
+**Problem.** The reduced group C\*-algebra C\*ᵣ(Fₙ) of a free group has no projections other than 0 and 1 (Pimsner–Voiculescu). This holds because its canonical trace τ takes only integer values on K₀, the group of classes of matrix projections.
 
-**How the definition helps.** 1-summability turns the index pairing into a trace formula, which for the tree module is τ, so τ(e) is a Fredholm index and an integer (our own summary of Connes). This passes from ℂFₙ to C\*ᵣ(Fₙ) through a smooth subalgebra with the same K-theory (our own). A projection has 0 ≤ τ(e) ≤ 1 and τ is faithful, so e = 0 or e = 1.
+**How the definition helps.** 1-summability turns the index pairing of a projection e with the Fredholm module into a trace formula (our own summary of Connes). For the tree module this trace is τ(e), so τ(e) is a Fredholm index and an integer (our own summary of Connes). This passes from ℂFₙ to C\*ᵣ(Fₙ) through a smooth subalgebra with the same K-theory (our own). A projection has 0 ≤ τ(e) ≤ 1 and τ is faithful, so e = 0 or e = 1.
 
 **Wikipedia:** [Kaplansky's conjectures](https://en.wikipedia.org/wiki/Kaplansky%27s_conjectures). It says: “The idempotent conjecture has a generalisation, the Kadison idempotent conjecture, also known as the Kadison–Kaplansky conjecture, for elements in the reduced group C\*-algebra.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The entropy of a free fermion state is a spectral action
 
@@ -3163,11 +3163,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58B34 (Noncommutative geometry (à la Connes)), 81T75, 82B10. arXiv math.MP, math.OA. Level 4: research.
 
-**Definition.** A spectral action is a sum, over the eigenvalues of D with multiplicity, of one function evaluated at each eigenvalue, whenever the sum converges. Free fermion modes are independent, with occupation probability p(λ) = 1/(1 + exp(βλ)) at energy λ and inverse temperature β &gt; 0, so their entropy is such a sum of binary entropies.
+**Definition.** A spectral action of a self-adjoint operator D is Tr h(D) for a real function h. It is the sum of h over the eigenvalues of D, counted with multiplicity, whenever the sum converges.
 
-**Problem.** A free fermion Gibbs state with finite entropy and zero chemical potential has entropy Tr h(βD), where h(x) = log(1 + e⁻ˣ) + x/(1 + eˣ). Under the heat-trace expansion and remainder bounds that allow termwise integration against the entropy kernel, this entropy has an expansion as β decreases to zero.
+**Problem.** Let free fermions have one-particle energy operator D, inverse temperature β &gt; 0 and zero chemical potential. If their Gibbs state has finite entropy, this entropy is the spectral action Tr h(βD), with h(x) = log(1 + e⁻ˣ) + x/(1 + eˣ).
 
-**How the definition helps.** Entropy adds over independent modes, so it is a sum of binary entropies, one per eigenvalue (our own zero-chemical-potential calculation). Substituting p(λ) into −p log p − (1−p) log(1−p) gives h(βλ). Writing h through the heat kernel then carries the heat expansion over to the entropy under the stated bounds.
+**How the definition helps.** Free fermion modes, one for each eigenvalue λ of D, are independent, and the mode at λ is occupied with probability p(λ) = 1/(1 + exp(βλ)). Entropy adds over independent modes, so it is a sum of binary entropies, one per eigenvalue (our own zero-chemical-potential calculation). Substituting p(λ) into −p log p − (1−p) log(1−p) gives h(βλ). Writing h through the heat kernel carries a heat-trace expansion over to the entropy as β decreases to zero, when remainder bounds allow termwise integration.
 
 **Paper or page:** [Second Quantization and the Spectral Action](https://arxiv.org/abs/1903.09624). It says: “For μ&lt;0 we then have the following expansion for the entropy: 𝒮(ρf) = Tr(hβμ(βD))”
 
@@ -3218,11 +3218,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds). arXiv math.DG. Level 4: research.
 
-**Definition.** A Lie group is regular if each smooth curve X(t) in its Lie algebra, the tangent space at the identity, integrates: some curve g(t) from the identity has velocity X(t) after right translation back to the identity, and g(1) depends smoothly on X. For diffeomorphisms, X is a time-dependent vector field and g(t) is its flow.
+**Definition.** A Lie group is regular if each smooth curve X(t) in its Lie algebra, the tangent space at the identity, integrates to a curve g(t). This means g(0) is the identity and the velocity of g at time t, right translated to the identity, is X(t). Also g(1) must depend smoothly on X.
 
-**Problem.** The smooth diffeomorphism group of a closed finite-dimensional manifold is regular.
+**Problem.** The smooth diffeomorphism group of a closed finite-dimensional manifold M is regular.
 
-**How the definition helps.** For Diff(M), regularity asks for flows of time-dependent vector fields, which an ordinary differential equation gives one point at a time. Compactness of M makes the flow exist for all t in \[0,1\] (our own account). Smooth dependence of solutions on parameters gives smooth dependence of g(1) on X, which is the curve test for smoothness.
+**How the definition helps.** For the diffeomorphism group of M, X(t) is a time-dependent vector field and g(t) is its flow. An ordinary differential equation gives this flow one point at a time. Compactness of M makes the flow exist for all t in \[0,1\] (our own account). Smooth dependence of solutions on parameters gives smooth dependence of g(1) on X, which is the curve test for smoothness.
 
 **Wikipedia:** [Convenient vector space](https://en.wikipedia.org/wiki/Convenient_vector_space). It says: “For each compact manifold M, the diffeomorphism group Diff(M) is a regular Lie group.”
 
@@ -3236,11 +3236,11 @@
 
 *Rules out counterexamples.* MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds). arXiv math.DG. Level 4: research.
 
-**Definition.** On a closed n-manifold, the group 𝒟ˢ consists of the diffeomorphisms that, with their inverses, have square-integrable weak derivatives through order s, for an integer s &gt; n/2 + 1. Differentiating φ⁻¹ in φ produces a factor D(φ⁻¹), so each derivative of inversion uses up one spatial derivative (our own).
+**Definition.** On a closed n-manifold, fix an integer s &gt; n/2 + 1. The Sobolev diffeomorphism group 𝒟ˢ consists of the diffeomorphisms that, with their inverses, have square-integrable weak derivatives through order s.
 
-**Problem.** For each nonnegative integer k, inversion from order s + k to order s is k times continuously differentiable.
+**Problem.** For each nonnegative integer k, the inversion map φ ↦ φ⁻¹ from 𝒟ˢ⁺ᵏ to 𝒟ˢ is k times continuously differentiable.
 
-**How the definition helps.** Each derivative of inversion contains a spatial derivative of the inverse, so the k extra input derivatives pay for k derivatives of inversion (our own). The loss is real: on the circle, rotating the output of φ translates the argument of φ⁻¹, and differentiating a translation in the order-s norm needs one more derivative. Sobolev estimates for composition prove the positive result.
+**How the definition helps.** Differentiating φ⁻¹ with respect to φ produces a factor D(φ⁻¹), so each derivative of inversion uses up one spatial derivative (our own). The k extra input derivatives therefore pay for k derivatives of inversion (our own). On the circle, rotating the output of φ translates the argument of φ⁻¹, and differentiating a translation in the order-s norm needs one more derivative. Sobolev estimates for composition prove the positive result.
 
 **Paper or page:** [Two-Point Boundary Value Problems on Diffeomorphism Groups](https://arxiv.org/abs/2110.12278). It says: “𝒟ˢ⁺ᵏ(M) → 𝒟ˢ(M) ; ϕ ↦ ϕ⁻¹ is Cᵏ-smooth.”
 
@@ -3254,11 +3254,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds). arXiv math.DG. Level 4: research.
 
-**Definition.** Send each orientation-preserving diffeomorphism φ to the pullback φ∗μ of a fixed positive volume form μ. The image is the convex set of positive forms with the same total volume as μ (by Moser's theorem, our own), and the μ-preserving subgroup is the part sent to μ.
+**Definition.** The μ-preserving subgroup, for a fixed positive volume form μ, consists of the diffeomorphisms φ whose pullback φ∗μ equals μ. For an orientation-preserving φ, the form φ∗μ is positive and has the same total volume as μ (our own).
 
 **Problem.** On a closed connected oriented manifold, the orientation-preserving diffeomorphism group deforms continuously onto the μ-preserving subgroup while fixing that subgroup throughout.
 
-**How the definition helps.** The positive forms of fixed total volume form a convex set, which contracts to μ along straight lines. Moser's construction picks, continuously in the form ν, a diffeomorphism ψ(ν) with ψ(ν)∗μ = ν and ψ(μ) the identity (our own proof). Then φ = (φ ∘ ψ⁻¹) ∘ ψ with ψ = ψ(φ∗μ) and φ ∘ ψ⁻¹ preserving μ, and moving the form to μ deforms ψ to the identity while the first factor stays fixed.
+**How the definition helps.** The positive forms of fixed total volume form a convex set, which contracts to μ along straight lines. Moser's construction picks, continuously in the form ν, a diffeomorphism ψ(ν) with ψ(ν)∗μ = ν and ψ(μ) the identity (our own proof). Write φ = (φ ∘ ψ⁻¹) ∘ ψ with ψ = ψ(φ∗μ), so that φ ∘ ψ⁻¹ preserves μ. Moving the form φ∗μ to μ along the line deforms ψ to the identity while the first factor stays fixed.
 
 **nLab:** [volume preserving diffeomorphism](https://ncatlab.org/nlab/show/volume+preserving+diffeomorphism). It says: “This inclusion is a weak homotopy equivalence, in fact a deformation retract.”
 
@@ -3272,11 +3272,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds). arXiv math.DG. Level 4: research.
 
-**Definition.** A principal bundle automorphism is a diffeomorphism Φ of the total space that commutes with the group action: Φ(pg) = Φ(p)g for all points p and group elements g. In exponential charts of a G-invariant metric, Φ near the identity comes from a vector field, and Φ commutes with G exactly when that field is G-invariant (our own).
+**Definition.** A principal bundle automorphism is a diffeomorphism Φ of the total space that commutes with the action of the structure group G. That is, Φ(pg) = Φ(p)g for all points p and all g in G.
 
 **Problem.** For a compact structure group and closed base, bundle automorphisms form a closed smooth subgroup of all diffeomorphisms of the total space. Its tangent vectors at the identity are exactly the smooth vector fields preserved by the structure group.
 
-**How the definition helps.** A G-invariant metric, which averaging over the compact group supplies, makes G map geodesics to geodesics, so commuting with G becomes invariance of the vector field (our own proof). Averaging also projects onto invariant fields, which form a closed linear subspace, so the automorphisms form a closed smooth subgroup.
+**How the definition helps.** In exponential charts of a G-invariant metric, each diffeomorphism Φ near the identity comes from a vector field (our own). Then Φ commutes with G exactly when that field is G-invariant, because G maps geodesics to geodesics (our own proof). Averaging over the compact group supplies the metric. Averaging also projects onto invariant fields, which form a closed linear subspace, so the automorphisms form a closed smooth subgroup.
 
 **Paper or page:** [The local moduli space of the Einstein-Yang-Mills system](https://arxiv.org/abs/2311.07572). It says: “is a closed tame Fréchet Lie subgroup of Diff(P)”
 
@@ -3308,11 +3308,11 @@
 
 *True by definition.* MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds). arXiv math.DG. Level 4: research.
 
-**Definition.** A slice at a configuration is a local submanifold through it, preserved by its stabilizer (the transformations fixing it), whose translates fill a neighborhood, such that only stabilizer elements move the slice to meet itself. So every symmetry of a configuration on the slice already fixes the original configuration.
+**Definition.** A slice at a configuration x, for a group action, is a local submanifold through x that the stabilizer of x preserves. The stabilizer consists of the group elements that fix x. The translates of the slice fill a neighborhood of x, and only stabilizer elements move the slice to meet itself.
 
-**Problem.** Consider a Riemannian metric and a principal bundle connection over a closed manifold, with compact structure group. Pairs fixed only by the identity bundle automorphism form an open set.
+**Problem.** A configuration is a pair of a Riemannian metric and a principal bundle connection over a closed manifold, with compact structure group. The configurations fixed only by the identity bundle automorphism form an open set.
 
-**How the definition helps.** If the original pair has trivial stabilizer, so does every pair on the slice, and so does every translate, whose stabilizer is a conjugate (our own proof). The slice theorem for metrics and connections supplies such a slice, and its translates form an open neighborhood.
+**How the definition helps.** A group element fixing a configuration on the slice moves the slice to meet itself, so it lies in the stabilizer of the original configuration. So if the original configuration has trivial stabilizer, so does every configuration on the slice and every translate, whose stabilizer is a conjugate (our own proof). The slice theorem for metrics and connections supplies such a slice, and its translates form an open neighborhood.
 
 **Paper or page:** [The local moduli space of the Einstein-Yang-Mills system](https://arxiv.org/abs/2311.07572). It says: “The subset of elements of Conf(P) with a trivial symmetry group is open in Conf(P).”
 
@@ -3326,11 +3326,11 @@
 
 *True by definition.* MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds), 46A13. arXiv math.DG. Level 4: research.
 
-**Definition.** A compactly supported diffeomorphism equals the identity outside some compact set. Its group is modeled on compactly supported vector fields with the inductive limit topology, the finest locally convex topology in which each space of fields supported in a fixed compact set includes continuously. In this topology every bounded set lies in one fixed-support space.
+**Definition.** A compactly supported diffeomorphism equals the identity outside some compact set. The group of these maps has charts in the space of compactly supported vector fields with the inductive limit topology. This is the finest locally convex topology that makes continuous each inclusion of the fields supported in a fixed compact set.
 
 **Problem.** For a smooth curve of compactly supported diffeomorphisms on a second-countable finite-dimensional manifold, one compact set contains every support on a compact time interval.
 
-**How the definition helps.** A smooth curve on a compact time interval has bounded image in each chart, so its chart vectors share one compact support (our own proof). Finitely many charts cover the interval, and the union of their supports with those of the chart centers is compact.
+**How the definition helps.** In the inductive limit topology, every bounded set lies in one fixed-support space. A smooth curve on a compact time interval has bounded image in each chart, so its chart vectors share one compact support (our own proof). Finitely many charts cover the interval, and the union of their supports with those of the chart centers is compact.
 
 **nLab:** [compactly supported mapping space](https://ncatlab.org/nlab/show/compactly+supported+mapping+space). It says: “on those maps that have compact support.”
 
@@ -3344,11 +3344,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58D05 (Groups of diffeomorphisms and homeomorphisms as manifolds). arXiv math.DG. Level 4: research.
 
-**Definition.** For each integer s &gt; 2, let Gˢ be the group of Hˢ volume-preserving diffeomorphisms of the flat two-torus. The smooth group is the intersection of all Gˢ, with the topology induced by all the inclusions, so inverses that agree on every Gˢ restrict to an inverse on it (our own).
+**Definition.** For each integer s &gt; 2, let Gˢ be the group of volume-preserving diffeomorphisms of the flat two-torus with square-integrable derivatives through order s. The smooth volume-preserving group is the intersection of all Gˢ, with the topology induced by all the inclusions.
 
-**Problem.** For the kinetic-energy metric, the map taking a small initial velocity to its geodesic endpoint at time one has a local inverse. Both maps are continuously differentiable in the Fréchet sense on smooth data.
+**Problem.** With the kinetic-energy metric on the smooth volume-preserving group, the map from a small initial velocity to its time-one geodesic endpoint has a local inverse. Both maps are continuously differentiable in the Fréchet sense.
 
-**How the definition helps.** The regularity theorem for the Euler exponential on the torus gives a local inverse on each Gˢ on one common neighborhood, and shows that it preserves higher regularity in both directions (our own explanation). These inverses agree, so they restrict to the intersection. The derivative estimates on every level give continuous differentiability in the smooth topology.
+**How the definition helps.** The smooth group is the intersection of all Gˢ, so inverses that agree on every Gˢ restrict to an inverse on it (our own). The regularity theorem for the Euler exponential on the torus gives a local inverse on each Gˢ, on one common neighborhood (our own explanation). It also shows that the map and its inverse preserve higher regularity, so these inverses agree. The derivative estimates on every level give continuous differentiability in the smooth topology.
 
 **Paper or page:** [Two-Point Boundary Value Problems on Diffeomorphism Groups](https://arxiv.org/abs/2110.12278). It says: “admits a well-defined exponential map which is a local C¹ꜰ-diffeomorphism at the identity.”
 
@@ -3362,11 +3362,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58D10 (Spaces of embeddings and immersions), 58D05. arXiv math.DG. Level 4: research.
 
-**Definition.** Near a fixed compact embedded submanifold, a normal graph moves each point by a short normal vector, using a tubular neighborhood. Each nearby image, an unparametrized submanifold, is the graph of exactly one small normal field, and that field picks one parametrization of it.
+**Definition.** A normal graph over a compact embedded submanifold is the set reached by moving each point along a short normal vector, inside a tubular neighborhood. The normal vectors form a small normal field, which also gives a parametrization of the graph.
 
 **Problem.** Smooth embeddings of a closed manifold into a finite-dimensional manifold form a principal bundle over their images. Locally each embedding corresponds smoothly to an image and a diffeomorphism of the source.
 
-**How the definition helps.** Each nearby image gets one chosen parametrization from its normal field, so any embedding with that image differs from it by a unique diffeomorphism of the source. Tubular coordinates and smooth inversion of diffeomorphisms make both factors depend smoothly on the embedding (our own account).
+**How the definition helps.** Each nearby image, an unparametrized submanifold, is the normal graph of exactly one small normal field, and that field picks one parametrization of it. Any embedding with that image differs from this parametrization by a unique diffeomorphism of the source. Tubular coordinates and smooth inversion of diffeomorphisms make both factors depend smoothly on the embedding (our own account).
 
 **Wikipedia:** [Convenient vector space](https://en.wikipedia.org/wiki/Convenient_vector_space). It says: “is a principal fiber bundle”
 
@@ -3380,27 +3380,27 @@
 
 *True by definition. Confidence: medium.* MSC 58D15 (Manifolds of mappings), 46T10. arXiv math.DG, math.FA. Level 4: research.
 
-**Definition.** A local addition on a smooth space X is a smooth map η: TX → X that moves each point x along each tangent vector v at x to η(v), with ηₓ(0) = x and identity derivative there. The map v ↦ (π(v), η(v)), with π the tangent projection, must identify TX diffeomorphically with an open neighborhood of the diagonal in X × X.
+**Definition.** A local addition on a smooth space X is a smooth map η from the tangent bundle TX to X. It sends the zero vector at each point x to x, with identity derivative there. The map v ↦ (π(v), η(v)), with π the tangent projection, must be a diffeomorphism from TX onto an open neighborhood of the diagonal.
 
-**Problem.** If X admits a local addition and S is smoothly compact, C∞(S,X) admits a local addition. Its tangent bundle identifies with C∞(S,TX).
+**Problem.** Let S be smoothly compact: C∞(S,U) is open in C∞(S,Y) for every smooth space Y and open U ⊆ Y. If X admits a local addition, then the space C∞(S,X) of smooth maps admits a local addition, and its tangent bundle is C∞(S,TX).
 
-**How the definition helps.** The local addition identifies the tangent bundle of C∞(S,X) with C∞(S,TX) (our own explanation). Applying C∞(S, −) to η and to the map v ↦ (π(v), η(v)) then gives a local addition on the mapping space. Smooth compactness of S, meaning C∞(S,U) is open in C∞(S,Y) for every smooth space Y and open U ⊆ Y, keeps the diagonal neighborhood open.
+**How the definition helps.** The local addition identifies the tangent bundle of C∞(S,X) with C∞(S,TX) (our own explanation). Applying C∞(S, −) to η and to the map v ↦ (π(v), η(v)) then gives a local addition on the mapping space. Smooth compactness of S keeps the diagonal neighborhood open.
 
 **nLab:** [locally additive space](https://ncatlab.org/nlab/show/locally+additive+space). It says: “Let X be a locally kinematic space and S a smoothly compact space. Then C∞(S,X) is again a locally kinematic space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Postcomposition is smooth
 
-**Remember:** Charts are vector fields along maps; composition acts pointwise.
+**Remember:** Charts are vector fields along maps, and composition acts pointwise.
 
 *Makes the theorem clean to state or prove.* MSC 58D15 (Manifolds of mappings), 58B10. arXiv math.DG, math.FA. Level 4: research.
 
-**Definition.** A local addition on M is a smooth map η from a neighborhood of the zero section in TM to M, sending each small tangent vector v at x to a nearby point η(v), with η(0ₓ) = x. The map v ↦ (base point of v, η(v)) must be a diffeomorphism onto a neighborhood of the diagonal. It gives charts on C∞(X,M) in which a map near g is a small vector field along g.
+**Definition.** A local addition on M is a smooth map η from a neighborhood of the zero section in the tangent bundle TM to M. It sends the zero vector at each point x to x. The map v ↦ (base point of v, η(v)) must be a diffeomorphism onto a neighborhood of the diagonal.
 
 **Problem.** Let X be a closed manifold and let M and N be smooth manifolds with local additions. Each smooth map f from M to N induces a smooth map g ↦ f ∘ g on smooth maps from X.
 
-**How the definition helps.** In these charts, g ↦ f ∘ g acts on a vector field along g one point at a time, by a smooth fiber map (our own explanation). A smooth fiber-preserving map acts smoothly on spaces of smooth sections over a closed manifold, so postcomposition is smooth.
+**How the definition helps.** A local addition gives charts on C∞(X,M) in which a map near g is a small vector field along g. In these charts, g ↦ f ∘ g acts on a vector field along g one point at a time, by a smooth fiber map (our own explanation). A smooth fiber-preserving map acts smoothly on spaces of smooth sections over a closed manifold, so postcomposition is smooth.
 
 **Paper or page:** [The Stacey-Roberts Lemma for Banach Manifolds](https://arxiv.org/abs/2411.00587). It says: “If f : M → N is smooth, then the pushforward f∗ : C∞(X,M) → C∞(X,N), f∗(g) = f ∘ g, is smooth.”
 
@@ -3414,11 +3414,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58D15 (Manifolds of mappings), 58B10. arXiv math.DG, math.FA. Level 4: research.
 
-**Definition.** Local additions η on M and θ on N are compatible with p: M → N if p(η(v)) = θ(Tp(v)) near the zero section, so p carries η-charts to θ-charts. Each local addition sends a zero vector to its base point and, paired with the tangent projection, is a diffeomorphism onto a diagonal neighborhood.
+**Definition.** A local addition η on M maps small tangent vectors of M smoothly to M and sends each zero vector to its base point. Paired with the tangent projection, it must be a diffeomorphism onto a neighborhood of the diagonal in M × M. Local additions η on M and θ on N are compatible with a map p from M to N if p(η(v)) = θ(Tp(v)) for small v.
 
 **Problem.** Let p be a smooth surjective submersion between Banach manifolds admitting smooth partitions of unity. For every closed manifold X, composition g ↦ p ∘ g is a submersion on smooth maps from X.
 
-**How the definition helps.** In compatible charts, g ↦ p ∘ g becomes the linear map that applies Tp to a vector field along g, and Tp is surjective at each point. The work is to build compatible additions and a smooth linear right inverse of this map (our own account).
+**How the definition helps.** Compatibility makes composition with p carry the charts that η gives on maps into M to the charts that θ gives on maps into N. In these charts, g ↦ p ∘ g becomes the linear map that applies the derivative Tp to a vector field along g. This map is surjective at each point because p is a submersion. The work is to build compatible additions and a smooth linear right inverse of this map (our own account).
 
 **Paper or page:** [The Stacey-Roberts Lemma for Banach Manifolds](https://arxiv.org/abs/2411.00587). It says: “If p : M → N is a smooth surjective submersion, then the pushforward p∗ : C∞(X,M) → C∞(X,N), p∗(f) = p ∘ f is a submersion.”
 
@@ -3450,11 +3450,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces). arXiv math.AP. Level 4: research.
 
-**Definition.** The genus of a symmetric set A not containing 0 is the least k such that a continuous odd map, h(−x) = −h(x), sends A into ℝᵏ minus 0; it is 0 for the empty set and infinite if no k works. Removing a set of genus r lowers the genus by at most r (our own). The kth genus level is the infimum, over compact symmetric sets avoiding 0 with genus at least k, of the maximum of f on the set.
+**Definition.** The genus of a symmetric set A without 0 is the least k with a continuous odd map h from A into ℝᵏ minus 0. Odd means h(−x) = −h(x), and the genus is 0 for the empty set and infinite if no k works. The kth genus level of f is the infimum of max f over compact symmetric sets of genus at least k that avoid 0.
 
 **Problem.** For an even continuously differentiable Hilbert space function f, suppose genus levels k through k+r coincide at finite c &lt; f(0). If every sequence with values approaching c and derivatives approaching zero has a convergent subsequence, the critical set there has genus at least r+1.
 
-**How the definition helps.** If levels k to k+r agree at c, take a test set of genus at least k+r whose maximum is near c (our own). If the critical set at c had genus at most r, removing a symmetric neighborhood of the same genus would leave genus at least k (our own). An odd deformation, available by the compactness condition, would then push the rest below c, contradicting the kth level (our own).
+**How the definition helps.** Removing a set of genus r lowers the genus by at most r (our own). If levels k to k+r agree at c, take a test set of genus at least k+r whose maximum is near c (our own). If the critical set at c had genus at most r, removing a symmetric neighborhood of the same genus would leave genus at least k (our own). An odd deformation, available by the compactness condition, would then push the rest below c, contradicting the kth level (our own).
 
 **Paper or page:** [Existence of Eigenvalues for Anisotropic and Fractional Anisotropic Problems via Ljusternik-Schnirelmann Theory](https://arxiv.org/abs/2309.14301). It says: “such that φ(u) = c has genus ≥ k + 1.”
 
@@ -3469,11 +3469,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces). arXiv math.AP. Level 4: research.
 
-**Definition.** A homotopy-stable family with boundary B is a collection of nonempty compact test sets containing a closed set B, preserved by every continuous deformation that starts at the identity and fixes B. For a continuously differentiable f on a complete connected Riemannian Hilbert manifold, its minimax value c is the finite infimum over tests of the maximum of f.
+**Definition.** A homotopy-stable family with boundary B is a collection of compact sets, called tests, that each contain the closed set B. Every continuous deformation that starts at the identity and fixes B must send tests to tests. For a continuously differentiable f on a complete connected Riemannian Hilbert manifold, the minimax value c is the infimum over tests of max f.
 
-**Problem.** Suppose a closed set F meets every test outside B and sup f(B) ≤ c ≤ inf f(F). For tests Aₙ with maxima approaching c, there are xₙ approaching F and Aₙ in distance, with f(xₙ) → c and ‖df(xₙ)‖ → 0.
+**Problem.** Suppose c is finite, a closed set F meets every test outside B, and sup f(B) ≤ c ≤ inf f(F). For tests Aₙ with maxima approaching c, there are xₙ approaching F and Aₙ in distance, with f(xₙ) → c and ‖df(xₙ)‖ → 0.
 
-**How the definition helps.** Deformations fixing B keep tests in the family, so every deformed test still meets F outside B (our own). If no points near F and a nearly optimal test had f near c and small derivative, the localized deformation lemma would push the test below c near F (our own). The deformed test still meets F, where f ≥ c, which is a contradiction (our own).
+**How the definition helps.** Deformations fixing B keep tests in the family, so every deformed test still meets F outside B (our own). Suppose no point near F and near a nearly optimal test had f near c and small derivative. Then the localized deformation lemma would push that test below c near F (our own). The deformed test still meets F, where f ≥ c, which is a contradiction (our own).
 
 **Paper or page:** [Normalized solutions to a class of Kirchhoff equations with Sobolev critical exponent](https://arxiv.org/abs/2103.08106). It says: “Let φ be a C¹-functional on a complete connected C¹-Finsler manifold X and consider a homotopy-stable family ℱ with an extended closed boundary B.”
 
@@ -3487,11 +3487,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58E05 (Abstract critical point theory (Morse theory, Lyusternik-Shnirel'man theory, etc.) in infinite-dimensional spaces), 35J20. arXiv math.AP. Level 4: research.
 
-**Definition.** Embed the energy in a family Iλ(u) = A(u) − λB(u), with B ≥ 0 and λ in an interval. Each Iλ has mountain pass geometry with the same two endpoints, and c(λ) is its mountain pass level. Since Iλ decreases in λ, the function c(λ) is monotone, so it is differentiable at almost every λ.
+**Definition.** A monotone family of energies is Iλ(u) = A(u) − λB(u), with B ≥ 0 and λ in an interval, so Iλ decreases as λ grows. Its mountain pass level c(λ) is the infimum, over paths joining two fixed points, of the maximum of Iλ on the path. Each Iλ must have mountain pass geometry: c(λ) is greater than the values of Iλ at those two points.
 
-**Problem.** Suppose A(u) → +∞ or B(u) → +∞ as ‖u‖ → ∞. Then for almost every λ in the interval, Iλ has a bounded Palais–Smale sequence at the level c(λ).
+**Problem.** Suppose A(u) → +∞ or B(u) → +∞ as ‖u‖ → ∞. Then for almost every λ, there is a bounded sequence uₙ with Iλ(uₙ) → c(λ) and derivative Iλ′(uₙ) → 0, a bounded Palais–Smale sequence.
 
-**How the definition helps.** At a λ where c is differentiable, the difference quotient of c controls B along nearly optimal paths for nearby parameters (our own). Near the top of such a path, B is at most about −c′(λ), so A is bounded too (our own). The growth assumption then bounds the norm, and the work moves to reaching the wanted λ, often through Pohozaev's identity (our own).
+**How the definition helps.** Since Iλ decreases in λ, the function c(λ) is monotone, so it is differentiable at almost every λ. At such a λ, the difference quotient of c controls B along nearly optimal paths for nearby parameters (our own). Near the top of such a path, B is at most about −c′(λ), so A is bounded too (our own). The growth assumption then bounds the norm, and the work moves to reaching the wanted λ, often through Pohozaev's identity (our own).
 
 **Paper or page:** [Dual variational methods for a nonlinear Helmholtz equation with sign-changing nonlinearity](https://arxiv.org/abs/2011.07808). It says: “Then for almost all ν ∈ M there is a bounded Palais-Smale sequence (BPS) for I\_ν at the level c\_ν.”
 
@@ -3509,7 +3509,7 @@
 
 **Problem.** Near a compact Morse–Bott critical submanifold of finite index in Hilbert space, add a small positive multiple of a smooth function of nearest-point projection. At each nondegenerate critical point of the added function on the submanifold, the new index equals the normal index plus its tangent index.
 
-**How the definition helps.** Nearest-point projection makes the added function's Hessian act only on tangent directions at its critical points, while the original Hessian acts only on normal directions, so the negative dimensions add (our own). The perturbation theorem gives a neighborhood where these are all the critical points, when the added function has nondegenerate critical points on the submanifold (our own).
+**How the definition helps.** The original Hessian acts only on normal directions, by the Morse–Bott condition. Nearest-point projection makes the Hessian of the added function act only on tangent directions at its critical points, so the negative dimensions add (our own). The perturbation theorem gives a neighborhood where these are all the critical points, when the added function has nondegenerate critical points on the submanifold (our own).
 
 **Paper or page:** [Morse theory for the Allen-Cahn functional](https://arxiv.org/abs/2310.17096). It says: “the Morse index of fδ at any x₀ ∈ C is ind(f,x₀) + ind(gᵢ,x₀)”
 
@@ -3523,11 +3523,11 @@
 
 *True by definition.* MSC 58E10 (Variational problems in applications to the theory of geodesics (problems in one independent variable)). arXiv math.DG. Level 4: research.
 
-**Definition.** For a unit complex number z, the z-twisted index of a closed geodesic counts the negative directions of the energy's second derivative on complex variation fields over one period with V(1) = zV(0). When zᵐ = 1, these fields are the variations of the m-fold iterate on which the shift by one period acts as multiplication by z (our own).
+**Definition.** For a unit complex number z, a z-twisted field along a closed geodesic is a complex variation field V over one period with V(1) = zV(0). The z-twisted index is the number of negative directions of the second derivative of the energy on these fields.
 
 **Problem.** The index of a closed geodesic traversed m times equals the sum of its twisted indices over all mth roots of unity.
 
-**How the definition helps.** The shift by one period has order m on the variations of the m-fold iterate, so they split into its eigenspaces, one for each mth root of unity z (our own). The energy Hessian commutes with the shift, and on the z-eigenspace it is a positive multiple of the z-twisted one-period form (our own). So the negative dimensions add over the roots of unity (our own).
+**How the definition helps.** The shift by one period has order m on the variations of the m-fold iterate (our own). So these variations split into eigenspaces of the shift, one for each mth root of unity z, and the z-eigenspace consists of the z-twisted fields (our own). The second derivative of the energy commutes with the shift, and on the z-eigenspace it is a positive multiple of the z-twisted one-period form (our own). So the negative dimensions add over the roots of unity (our own).
 
 **Wikipedia:** [Closed geodesic](https://en.wikipedia.org/wiki/Closed_geodesic). It says: “If γ is a critical point of E, so are the reparametrized curves γᵐ, for each m ∈ ℕ, defined by γᵐ(t) := γ(mt).”
 
@@ -3541,9 +3541,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58E10 (Variational problems in applications to the theory of geodesics (problems in one independent variable)). arXiv math.DG. Level 4: research.
 
-**Definition.** A Morse–Bott family of critical loops has energy Hessian whose kernel is exactly tangent to the family and which is invertible on normal directions. Its negative bundle assigns to each loop the normal directions where the Hessian is negative, a vector bundle of rank λ whose disks are attached when energy crosses the level (our own).
+**Definition.** A Morse–Bott family of critical loops has energy Hessian whose kernel is exactly tangent to the family and which is invertible on normal directions. Its negative bundle assigns to each loop the span of the eigenvectors of the Hessian with negative eigenvalues (our own). This is a vector bundle over the family, and λ denotes its rank.
 
-**Problem.** Suppose a single compact Morse–Bott component accounts for all critical loops at an isolated energy level on a closed Riemannian manifold. With coefficients modulo two, relative homology across that level in degree j equals the component’s homology in degree j−λ, where λ is the negative rank.
+**Problem.** Suppose a single compact connected Morse–Bott family accounts for all critical loops at an isolated energy level on a closed Riemannian manifold. With coefficients modulo two, relative homology across that level in degree j equals the homology of the family in degree j−λ.
 
 **How the definition helps.** Crossing the level attaches the disk bundle of the negative bundle along its sphere bundle, by the Morse–Bott attachment theorem (our own). So relative homology across the level is the homology of the disk bundle modulo its boundary (our own). The Thom isomorphism shifts this by λ, with no orientation needed for coefficients modulo two (our own).
 
@@ -3560,7 +3560,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 58E20 (Harmonic maps, etc.). arXiv math.DG, math.AP. Level 4: research.
 
-**Definition.** A harmonic bubble tree is a harmonic map on the original surface, a critical point of Dirichlet energy, together with finitely many harmonic spheres attached at points. The maps agree at each attachment point, and the energy of the tree is the sum of their energies.
+**Definition.** A harmonic map is a critical point of Dirichlet energy. A harmonic bubble tree is a harmonic map on the original surface together with finitely many harmonic maps from spheres, attached at points. The maps agree at each attachment point, and the energy of the tree is the sum of their energies.
 
 **Problem.** Take a sequence of harmonic maps from a fixed closed Riemannian surface to a closed Riemannian manifold with uniformly bounded energies. After rescaling, a subsequence converges to a harmonic bubble tree whose energy equals the limit of its energies.
 
@@ -3578,11 +3578,11 @@
 
 *Rules out counterexamples.* MSC 58E20 (Harmonic maps, etc.). arXiv math.DG, math.AP. Level 4: research.
 
-**Definition.** A CAT(0) space is a complete space with shortest paths whose triangles are no fatter than flat ones. Any two points on the sides of a triangle are at most as far apart as the matching points on the Euclidean triangle with the same side lengths.
+**Definition.** A CAT(0) space is a complete space with shortest paths whose triangles are no fatter than flat ones. Precisely, points on the sides of a triangle are no farther apart than the matching points of the Euclidean triangle with the same side lengths.
 
 **Problem.** Fix boundary values on a bounded connected Riemannian domain with nonempty boundary locally given by Lipschitz graphs. Any two finite-energy maps minimizing Dirichlet energy into a CAT(0) space with these boundary values agree almost everywhere.
 
-**How the definition helps.** Thin triangles make the midpoint of two maps cost less energy than their average, by a term in the gradient of their distance (our own explanation; the Korevaar–Schoen inequality quantifies it). Two minimizers cannot save energy, so their distance has zero gradient and vanishes at the boundary. For a spherical target, even smooth boundary data can admit distinct minimizers.
+**How the definition helps.** Thin triangles make the midpoint of two maps cost less energy than the average of their energies (our own explanation). The Korevaar–Schoen inequality gives the saving as a term in the gradient of the distance between the maps. Two minimizers cannot save energy, so their distance has zero gradient and vanishes at the boundary. For a spherical target, even smooth boundary data can admit distinct minimizers.
 
 **Paper or page:** [Harmonic maps in singular geometry and rigidity](https://arxiv.org/abs/2510.13708v1). It says: “Then there exists a unique”
 
@@ -3599,7 +3599,7 @@
 
 **Definition.** The Korevaar–Schoen energy of a map u from a Riemannian domain into a metric space is a limit as ε → 0. One averages d(u(x), u(y))²/ε² over y on the sphere of radius ε around x, then integrates over x. It uses only distances, so it makes sense for targets such as trees and buildings.
 
-**Problem.** Let the target be a complete metric space of nonpositive curvature in Alexandrov's sense, where triangles are no fatter than flat ones. Then the Dirichlet problem for this energy has a minimizer, and every minimizer is locally Lipschitz in the interior (Korevaar–Schoen).
+**Problem.** Let the target be a complete metric space of nonpositive curvature in Alexandrov's sense, where triangles are no fatter than flat ones. Then the Dirichlet problem for the Korevaar–Schoen energy has a minimizer, and every minimizer is locally Lipschitz in the interior (Korevaar–Schoen).
 
 **How the definition helps.** Only distances enter the energy, so the variational problem makes sense for singular targets, and lower semicontinuity gives a minimizer (our own). In such a space the squared distance to a point is convex (our own). Composed with a minimizer it gives a subharmonic function, which drives the Lipschitz bound (our own). Gromov and Schoen had built this theory for maps into buildings, where it gave p-adic superrigidity for lattices (our own).
 
@@ -3616,7 +3616,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58E20 (Harmonic maps, etc.). arXiv math.AP, math.DG. Level 4: research.
 
-**Definition.** The half-energy of a circle-valued map u on ℝ is the Dirichlet energy ½∫\|∇U\|² of its Poisson extension U, the harmonic function on the upper half-plane with boundary values u. A finite-half-energy map is half-harmonic when every smooth compactly supported variation through circle-valued maps has zero first variation of half-energy.
+**Definition.** The Poisson extension U of a circle-valued map u on ℝ is the bounded harmonic function on the upper half-plane with boundary values u. The half-energy of u is the Dirichlet energy ½∫\|∇U\|² of U. A map of finite half-energy is half-harmonic when every smooth compactly supported variation through circle-valued maps has zero first variation of half-energy.
 
 **Problem.** A smooth map with finite half-energy is half-harmonic exactly when its extension’s outward normal derivative is perpendicular to the circle at each boundary value.
 
@@ -3624,7 +3624,7 @@
 
 **Paper or page:** [Non-degeneracy and quantitative stability of half-harmonic maps from ℝ to 𝕊](https://arxiv.org/abs/2107.08521v1). It says: “Let U be the harmonic extension of u”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Monotone normalized energy makes tangent maps homogeneous and bounds singular sets
 
@@ -3632,11 +3632,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58E20 (Harmonic maps, etc.), 35B65, 49Q20. arXiv math.AP, math.DG. Level 4: research.
 
-**Definition.** An energy-minimizing map minimizes the Dirichlet energy among maps with the same boundary values. Its normalized energy, r²⁻ⁿ times the energy in the ball B(x, r), is nondecreasing in r. A tangent map at x is a limit of the rescaled maps y ↦ u(x + ry) as r → 0.
+**Definition.** An energy-minimizing map u on an n-dimensional domain minimizes the Dirichlet energy among maps with the same boundary values. Its normalized energy at x and radius r is r²⁻ⁿ times the energy in the ball B(x, r). A tangent map at x is a limit of the rescaled maps y ↦ u(x + ry) as r → 0.
 
-**Problem.** Every tangent map of an energy-minimizing harmonic map is homogeneous of degree zero. The singular set of the map has Hausdorff dimension at most n − 3 (Schoen–Uhlenbeck).
+**Problem.** Every tangent map of an energy-minimizing map into a compact Riemannian manifold is homogeneous of degree zero. The singular set of the map has Hausdorff dimension at most n − 3 (Schoen–Uhlenbeck).
 
-**How the definition helps.** The normalized energy of u at radius r equals that of the rescaled map at radius 1, so tangent maps have constant normalized energy (our own). In the monotonicity formula the radial derivative then vanishes, so the tangent map is homogeneous of degree zero (our own). Federer's dimension reduction, an induction on dimension through tangent maps, then gives the bound n − 3, because minimizers in dimension two are smooth (our own).
+**How the definition helps.** The normalized energy is nondecreasing in r, and for u at radius r it equals that of the rescaled map at radius 1 (our own). So tangent maps have constant normalized energy (our own). In the monotonicity formula the radial derivative then vanishes, so the tangent map is homogeneous of degree zero (our own). Federer's dimension reduction, an induction on dimension through tangent maps, then gives the bound n − 3, because minimizers in dimension two are smooth (our own).
 
 **Paper or page:** [Geometric Analysis of Energy Minimizing Maps: Tangent Maps and Singularities](https://arxiv.org/abs/2405.09661). It says: “dim sing(u) ≤ n−3, and if N is a 2-dimensional surface of genus ≥ 1, then dim sing(u) ≤ n−4.”
 
@@ -3670,11 +3670,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 58E20 (Harmonic maps, etc.), 35B65, 35J47. arXiv math.AP, math.DG. Level 4: research.
 
-**Definition.** A weakly harmonic map has finite Dirichlet energy and solves the harmonic map equation in the sense of distributions. It is stationary if the energy is also critical under reparametrizations of the domain. Stationarity gives the monotonicity formula: r²⁻ⁿ times the energy in the ball B(x, r) increases with r (our own).
+**Definition.** A weakly harmonic map has finite Dirichlet energy and solves the harmonic map equation in the sense of distributions. It is stationary if the energy is also critical under reparametrizations of the domain.
 
-**Problem.** A stationary harmonic map from an n-dimensional domain into a closed manifold is smooth outside a closed set of zero (n − 2)-dimensional measure (Evans; Bethuel). Weakly harmonic maps need not be: Rivière built weakly harmonic maps from the 3-ball into the 2-sphere that are discontinuous everywhere.
+**Problem.** A stationary weakly harmonic map from an n-dimensional domain into a closed manifold is smooth outside a closed set of zero (n − 2)-dimensional measure. Weakly harmonic maps need not be: Rivière built weakly harmonic maps from the 3-ball into the 2-sphere that are discontinuous everywhere.
 
-**How the definition helps.** By monotonicity, small normalized energy on one ball stays small on all smaller balls, and an ε-regularity theorem then gives smoothness there (our own). The points where the normalized energy stays above ε form a set of zero (n − 2)-dimensional measure by a covering argument (our own). Rivière's maps solve the equation weakly but are not stationary, so they fail monotonicity and are the counterexample removed (our own).
+**How the definition helps.** Stationarity gives the monotonicity formula: the normalized energy, r²⁻ⁿ times the energy in the ball B(x, r), does not decrease as r grows (our own). So small normalized energy on one ball stays small on all smaller balls, and the ε-regularity theorem of Evans and Bethuel then gives smoothness there (our own). The points where the normalized energy stays above ε form a set of zero (n − 2)-dimensional measure by a covering argument (our own). Rivière's maps solve the equation weakly but are not stationary, so they fail monotonicity and are the counterexample removed (our own).
 
 **Wikipedia:** [Tristan Rivière](https://en.wikipedia.org/wiki/Tristan_Rivi%C3%A8re). It says: “Everywhere discontinuous Harmonic Maps into Spheres.”
 
@@ -3690,7 +3690,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58E20 (Harmonic maps, etc.), 53C55, 32Q15. arXiv math.DG, math.CV. Level 4: research.
 
-**Definition.** A Kähler manifold is a complex manifold with a compatible Riemannian metric whose 2-form is closed. It has strongly negative curvature, in Siu's sense, if its curvature tensor is negative on every nonzero vector of the form A ⊗ B̄ − C ⊗ D̄. The condition is chosen so that Siu's ∂∂̄-Bochner formula for a harmonic map has a sign (our own).
+**Definition.** A Kähler manifold is a complex manifold with a compatible Riemannian metric whose 2-form is closed. It has strongly negative curvature, in Siu's sense, if its curvature tensor is negative on every nonzero vector of the form A ⊗ B̄ − C ⊗ D̄. Here A, B, C and D are complex tangent vectors of type (1,0).
 
 **Problem.** Let f be a harmonic map between compact Kähler manifolds whose target has strongly negative curvature, with df of real rank at least four somewhere. Then f is holomorphic or antiholomorphic, so homotopy equivalent such manifolds of complex dimension at least two are biholomorphic or antibiholomorphic (Siu).
 
@@ -3708,11 +3708,11 @@
 
 *Rules out counterexamples.* MSC 58E20 (Harmonic maps, etc.). arXiv math.DG, math.AP. Level 4: research.
 
-**Definition.** The sphere energy gap of a closed Riemannian target is the infimum of the energies of nonconstant harmonic spheres, maps from the round sphere that are critical points of Dirichlet energy, or infinity if there are none. Every bubble that forms in a limit of harmonic maps is such a sphere, so it costs at least the gap (our own).
+**Definition.** A harmonic sphere in a closed Riemannian target is a map from the round sphere that is a critical point of Dirichlet energy. The sphere energy gap of the target is the infimum of the energies of its nonconstant harmonic spheres. The gap is infinite if there are none.
 
-**Problem.** Consider harmonic maps from a fixed closed Riemannian surface into that target. If their energies share a finite upper bound strictly below the sphere energy gap, a subsequence converges smoothly.
+**Problem.** Consider harmonic maps from a fixed closed Riemannian surface into a closed Riemannian target. If their energies share a finite upper bound strictly below the sphere energy gap, a subsequence converges smoothly.
 
-**How the definition helps.** An energy bound strictly below the gap leaves no room for even one bubble (our own explanation). The bubble compactness theorem therefore gives smooth convergence everywhere along a subsequence. At energy equal to the gap, conformal automorphisms of the round sphere can concentrate at one point.
+**How the definition helps.** Every bubble that forms in a limit of harmonic maps is a nonconstant harmonic sphere, so it costs at least the gap (our own). An energy bound strictly below the gap leaves no room for even one bubble (our own explanation). The bubble compactness theorem therefore gives smooth convergence everywhere along a subsequence. At energy equal to the gap, conformal automorphisms of the round sphere can concentrate at one point.
 
 **Paper or page:** [Compactness of harmonic maps of surfaces with regular nodes](https://arxiv.org/abs/2012.14040v2). It says: “There is a constant ε′₀ &gt; 0 depending only on (X,h)”
 
@@ -3726,11 +3726,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58H05 (Pseudogroups and differentiable groupoids), 57R70. arXiv math.DG. Level 4: research.
 
-**Definition.** A Lie groupoid morphism to ℝ is a smooth function on the base that is constant on each orbit, so its Hessian always vanishes along the orbit. It is Morse when, at each critical point, the Hessian is nondegenerate across the orbit, that is, its kernel is exactly the tangent space to the orbit.
+**Definition.** A Lie groupoid morphism to ℝ is a smooth function on the base that is constant on each orbit. Its Hessian at a critical point therefore vanishes along the orbit. The morphism is Morse when, at each critical point, the kernel of the Hessian is exactly the tangent space to the orbit.
 
-**Problem.** Being a Morse Lie groupoid morphism is invariant under Morita equivalence. So Morse functions on differentiable stacks are well defined.
+**Problem.** Being a Morse Lie groupoid morphism is invariant under Morita equivalence, the relation between Lie groupoids that present the same differentiable stack. So Morse functions on differentiable stacks are well defined.
 
-**How the definition helps.** The Morse condition only sees the normal space to the orbit, and Morita equivalence identifies these normal spaces and their Hessian forms at corresponding critical points (our own explanation). So nondegeneracy passes between all presentations of the stack.
+**How the definition helps.** The Morse condition only sees the Hessian on the normal space to the orbit. Morita equivalence identifies these normal spaces and their Hessian forms at corresponding critical points (our own explanation). So nondegeneracy passes between all presentations of the stack.
 
 **Paper or page:** [Morse theory on Lie groupoids](https://arxiv.org/abs/2207.07594), [Morse theory on Lie groupoids](https://arxiv.org/abs/2207.07594). It says: “In this paper we introduce Morse Lie groupoid morphisms and study their main properties. We show that this notion is Morita invariant which gives rise to a well defined notion of Morse function on differentiable stacks.”
 
@@ -3744,11 +3744,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58H05 (Pseudogroups and differentiable groupoids), 18F20. arXiv math.DG, math.CT. Level 4: research.
 
-**Definition.** A Lie groupoid G presents the stack that sends each manifold S to the groupoid of principal G-bundles over S and their isomorphisms, with pullback along smooth maps. A differentiable stack is a stack equivalent to one of this form, so it sees G only through its principal bundles.
+**Definition.** The stack presented by a Lie groupoid G sends each manifold S to the groupoid of principal G-bundles over S, with pullback along smooth maps. A differentiable stack is a stack equivalent to one of this form. A bibundle between two Lie groupoids is a manifold with commuting actions of both, called right-principal if it is a principal bundle for the second.
 
-**Problem.** Lie groupoids with isomorphism classes of right-principal bibundles form a category equivalent to differentiable stacks with morphisms up to natural isomorphism. Two Lie groupoids are therefore Morita equivalent exactly when they present equivalent stacks.
+**Problem.** Lie groupoids with isomorphism classes of right-principal bibundles form a category equivalent to differentiable stacks with morphisms up to natural isomorphism. Two Lie groupoids are therefore Morita equivalent, meaning isomorphic in this category, exactly when they present equivalent stacks.
 
-**How the definition helps.** A bibundle, a space with compatible actions of both groupoids, turns principal bundles of one groupoid into principal bundles of the other, so it is a map of stacks (our own explanation). The equivalence of categories is cited to Blohmann and Carchedi. In our reading, a statement made about the stack, such as an orbifold invariant, therefore needs no separate check of Morita invariance.
+**How the definition helps.** A right-principal bibundle turns principal bundles of one groupoid into principal bundles of the other, so it is a map of stacks (our own explanation). The equivalence of categories is cited to Blohmann and Carchedi. In our reading, a statement made about the stack, such as an orbifold invariant, therefore needs no separate check of Morita invariance.
 
 **nLab:** [differentiable stack](https://ncatlab.org/nlab/show/differentiable+stack), [Lie groupoid](https://ncatlab.org/nlab/show/Lie+groupoid). It says: “This means that looking at a Lie groupoid in terms of the stack it presents provides a direct way to recognizing the right notion of equivalence of these objects.”
 
@@ -3762,11 +3762,11 @@
 
 *True by definition.* MSC 58H05 (Pseudogroups and differentiable groupoids), 18N10. arXiv math.DG, math.CT. Level 4: research.
 
-**Definition.** A crossed module is a Lie group homomorphism ∂: H → G with a smooth action of G on H by automorphisms, such that ∂(g·h) = g∂(h)g⁻¹ and ∂(h)·k = hkh⁻¹. Its strict Lie 2-group has objects g ∈ G and an arrow labelled h from g to ∂(h)g, so two objects are isomorphic exactly when they lie in the same coset of ∂(H).
+**Definition.** A crossed module is a Lie group homomorphism ∂ from H to G with a smooth action of G on H by automorphisms. The action satisfies ∂(g·h) = g∂(h)g⁻¹ and ∂(h)·k = hkh⁻¹. Its strict Lie 2-group has the elements g of G as objects and, for each h in H, an arrow from g to ∂(h)g.
 
 **Problem.** For a quasi-principal 2-bundle with strict connection over a Lie groupoid, choosing a fiber object identifies thin loop transport values with elements of G/∂(H).
 
-**How the definition helps.** Two labels in G describe isomorphic transports exactly when an arrow joins them, so only their coset modulo ∂(H) matters. The transport theorem constructs these transports for paths in the groupoid, modulo deformations that sweep out no area.
+**How the definition helps.** An arrow joins g to ∂(h)g, so two objects are isomorphic exactly when they lie in the same coset of ∂(H). Two labels in G describe isomorphic transports exactly when an arrow joins them, so only their coset modulo ∂(H) matters. The transport theorem constructs these transports for paths in the groupoid, modulo deformations that sweep out no area.
 
 **Paper or page:** [Parallel transport on a Lie 2-group bundle over a Lie groupoid along Haefliger paths](https://arxiv.org/abs/2309.05355v1). It says: “the group Aut̅(𝔼) is isomorphic to the quotient group G/τ(H).”
 
@@ -3780,15 +3780,15 @@
 
 *Rules out counterexamples.* MSC 58J05 (Elliptic equations on manifolds, general theory), 58J40. arXiv math.AP. Level 4: research.
 
-**Definition.** An operator on a cone is cone elliptic at weight γ when its leading frequency symbol is invertible in the interior and after radial rescaling at the tip, and its tip model has no root on the weight line. The tip model freezes coefficients at the tip and replaces the radial derivative −t∂ₜ by a complex number z; it must be invertible for every z with Re z = d/2 − γ, where d is the cone dimension.
+**Definition.** The tip model of an operator on a cone freezes coefficients at the tip and replaces the radial derivative −t∂ₜ by a complex number z. The operator is cone elliptic at weight γ when its leading frequency symbol is invertible, in the interior and after radial rescaling at the tip. Also the tip model must be invertible for every z on the weight line Re z = d/2 − γ, where d is the cone dimension.
 
 **Problem.** On a compact manifold with isolated cone tips, cone ellipticity makes an order-m cone differential operator Fredholm between the weighted Sobolev spaces. Its target has regularity s − m and weight γ − m when its domain has regularity s and weight γ.
 
-**How the definition helps.** Roots of the tip model are powers of t that live at the tip and escape interior estimates (our own explanation). Keeping them off the weight line lets the tip model be inverted there. The cone inverse construction then leaves compact errors, giving closed range and finite-dimensional kernel and cokernel.
+**How the definition helps.** Roots of the tip model, where it fails to be invertible, give powers of t that live at the tip and escape interior estimates (our own explanation). Keeping them off the weight line lets the tip model be inverted there. The cone inverse construction then leaves compact errors, giving closed range and finite-dimensional kernel and cokernel.
 
 **Paper or page:** [A Short Introduction to the Analysis on Manifolds with Conical Singularities](https://arxiv.org/abs/2311.07746v2). It says: “In particular, A then is a Fredholm operator.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Support control closes the range
 
@@ -3804,7 +3804,7 @@
 
 **Paper or page:** [Elliptic operators on non-compact manifolds have closed range](https://arxiv.org/abs/2203.07534v1). It says: “we see that M is P\*-convex. By Petersen’s functional analytic argument, it follows that P has closed range.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Averaged pullback preserves square integrability
 
@@ -3812,7 +3812,7 @@
 
 *Rules out counterexamples.* MSC 58J10 (Differential complexes). arXiv math.AP, math.DG. Level 4: research.
 
-**Definition.** For a smooth map f between closed oriented Riemannian manifolds, the Hilsum–Skandalis pullback averages a form over a small tangent disk centred at each image point f(x), instead of evaluating it at f(x). It pulls the form back through the exponential map on these disks, multiplies by a smooth closed form supported in the disk bundle with integral one on each disk, and integrates over each disk.
+**Definition.** For a smooth map f between closed oriented Riemannian manifolds, the Hilsum–Skandalis pullback averages a form over a small tangent disk at each point f(x). It first pulls the form back through the exponential map on these disks. It then multiplies by a smooth closed form of integral one on each disk, supported in the disk bundle, and integrates over each disk.
 
 **Problem.** The Hilsum–Skandalis pullback gives a bounded operator on square-integrable forms and commutes with the exterior derivative on smooth forms.
 
@@ -3820,7 +3820,7 @@
 
 **Paper or page:** [Stability of L²-invariants on stratified spaces](https://arxiv.org/abs/2310.05721v3). It says: “are well-defined and extend to bounded maps on the corresponding L² completions”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Symbol exactness makes de Rham elliptic
 
@@ -3828,7 +3828,7 @@
 
 *True by definition.* MSC 58J10 (Differential complexes). arXiv math.DG, math.AP. Level 4: research.
 
-**Definition.** A differential complex is elliptic when its leading symbols form an exact sequence at every nonzero covector: each symbol image equals the next symbol kernel, including the zero spaces at the ends. The leading symbol keeps the highest-order derivatives and replaces differentiation in each coordinate by the corresponding covector component.
+**Definition.** The leading symbol of a differential operator keeps the highest-order derivatives and replaces differentiation in each coordinate by the corresponding component of a covector. A differential complex is elliptic when its leading symbols form an exact sequence at every nonzero covector. Exact means that each symbol image equals the next symbol kernel, including the zero spaces at the ends.
 
 **Problem.** The de Rham complex, the sequence of exterior derivatives, is elliptic on any smooth manifold without boundary.
 
@@ -3836,7 +3836,7 @@
 
 **nLab:** [elliptic chain complex](https://ncatlab.org/nlab/show/elliptic+chain+complex). It says: “Let X be a compact smooth manifold. Then the de Rham complex is an elliptic complex.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Witt links remove boundary modes
 
@@ -3844,11 +3844,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 58J10 (Differential complexes). arXiv math.AP, math.DG. Level 4: research.
 
-**Definition.** A cone tip satisfies the Witt condition when its link, the closed manifold forming the cross-section of the cone, has zero real cohomology in middle degree whenever the link is even-dimensional. Then the link has no middle-degree harmonic forms, the only ones that no shrinking of the link can free from needing boundary data at the tip (our own).
+**Definition.** The link of a cone tip is the closed manifold that forms the cross-section of the cone. A cone tip satisfies the Witt condition when its link is odd-dimensional, or has zero real cohomology in the middle degree.
 
-**Problem.** Consider a compact space with isolated exact cone tips and Witt links, with no other boundary. After sufficiently shrinking the link metrics, d + d⁎ on smooth forms supported away from the tips has a unique self-adjoint extension.
+**Problem.** Consider a compact space with isolated exact cone tips that satisfy the Witt condition, and no other boundary. After sufficiently shrinking the link metrics, d + d⁎ on smooth forms supported away from the tips has a unique self-adjoint extension.
 
-**How the definition helps.** Separation of variables on the cone shows that only middle-degree link harmonic forms and small link eigenvalues need boundary data at the tip (our own explanation). The Witt condition removes the first kind, and shrinking the links moves the nonzero eigenvalues out of that range. A torus link keeps its harmonic one-forms under every rescaling.
+**How the definition helps.** Separation of variables on the cone shows that only middle-degree link harmonic forms and small link eigenvalues need boundary data at the tip (our own explanation). The Witt condition removes the first kind, because harmonic forms represent cohomology, and shrinking the links moves the nonzero eigenvalues out of that range (our own). A torus link keeps its harmonic one-forms under every rescaling.
 
 **Paper or page:** [Smooth atlas stratified spaces, K-Homology Orientations, and Gysin maps](https://arxiv.org/abs/2505.14952v1). It says: “satisfies the analytic Witt condition and therefore admits a closed self-adjoint extension”
 
@@ -3880,11 +3880,11 @@
 
 *True by definition. Confidence: medium.* MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 22E46, 14M15. arXiv math.RT, math.DG. Level 4: research.
 
-**Definition.** Borel–Weil–Bott realizes the irreducible representation V\_λ of a compact connected Lie group G as H⁰(G/B, L\_λ), the holomorphic sections of a line bundle on the flag variety G/B. The higher Dolbeault cohomology of L\_λ vanishes. So the holomorphic Lefschetz number of a torus element t is the character of V\_λ at t.
+**Definition.** The Borel–Weil model of the irreducible representation V\_λ of a compact connected Lie group G is H⁰(G/B, L\_λ), the holomorphic sections of a line bundle on the flag variety G/B. The holomorphic Lefschetz number of a torus element t is Σ<sub>q</sub> (−1)<sup>q</sup> tr(t on H<sup>q</sup>(G/B, L\_λ)).
 
 **Problem.** For a regular element t of the maximal torus, the character of V\_λ at t is Σ over the Weyl group W of e<sup>wλ</sup>(t) / ∏<sub>α&gt;0</sub> (1 − e<sup>−wα</sup>(t)). This is the Weyl character formula.
 
-**How the definition helps.** A regular t has the \|W\| isolated fixed points wB on G/B, and each is transverse (our own). At wB the Atiyah–Bott formula gives the weight of t on the fibre of L\_λ, divided by a product of factors 1 − e<sup>−wα</sup>(t) from the tangent weights (our own). Weyl's own proof used his integration formula on the group; here the work moves into the Borel–Weil–Bott vanishing theorem and the holomorphic Lefschetz formula.
+**How the definition helps.** The higher cohomology of L\_λ vanishes by the Borel–Weil–Bott theorem, so the holomorphic Lefschetz number of t is the character of V\_λ at t. A regular t has the \|W\| isolated fixed points wB on G/B, and each is transverse (our own). At wB the Atiyah–Bott formula gives the weight of t on the fibre of L\_λ, divided by a product of factors 1 − e<sup>−wα</sup>(t) from the tangent weights (our own). Weyl's own proof used his integration formula on the group; here the work moves into the Borel–Weil–Bott vanishing theorem and the holomorphic Lefschetz formula.
 
 **Wikipedia:** [Atiyah–Bott fixed-point theorem](https://en.wikipedia.org/wiki/Atiyah%E2%80%93Bott_fixed-point_theorem). It says: “A famous application of the Atiyah–Bott theorem is a simple proof of the Weyl character formula in the theory of Lie groups.”
 
@@ -3917,11 +3917,11 @@
 
 *Rules out counterexamples.* MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 58J05. arXiv math.DG, math-ph. Level 4: research.
 
-**Definition.** Let D be a Dirac operator on a Hermitian bundle over a complete Riemannian manifold, and Φ a self-adjoint potential whose commutator \[D, Φ\] is a bundle map. The Callias operator is the self-adjoint doubled operator with off-diagonal entries D + iΦ and D − iΦ, so its square is D² + Φ² ± i\[D, Φ\] on the diagonal (our own). Φ dominates at infinity if Φ² ≥ (‖\[D, Φ\]‖ + c)I outside a compact set, for some c &gt; 0.
+**Definition.** Let D be a Dirac operator on a complete Riemannian manifold, and Φ a self-adjoint potential whose commutator \[D, Φ\] is a bundle map. The Callias operator is the self-adjoint operator on pairs of sections with off-diagonal entries D + iΦ and D − iΦ. The potential Φ dominates at infinity if Φ² ≥ (‖\[D, Φ\]‖ + c)I outside a compact set, for some c &gt; 0.
 
 **Problem.** If Φ dominates at infinity, the Callias operator is Fredholm. Domination everywhere makes it invertible, so in the odd symmetric case the parity index of its off-diagonal operator vanishes.
 
-**How the definition helps.** Domination makes the square of the Callias operator at least c outside a compact set, so it is Fredholm (our own explanation; local compactness handles the compact set). Domination everywhere gives the bound globally and rules out a kernel for the operator and its adjoint (our own calculation). Our own counterexample is −i d/dx on ℝ, which is elliptic but has zero in its essential spectrum.
+**How the definition helps.** The square of the Callias operator is D² + Φ² ± i\[D, Φ\] on the diagonal (our own). Domination makes this square at least c outside a compact set, so the operator is Fredholm (our own explanation). Domination everywhere gives the bound globally and rules out a kernel for the operator and its adjoint (our own calculation). Our own counterexample is −i d/dx on ℝ, which is elliptic but has zero in its essential spectrum.
 
 **Paper or page:** [On the Z<sub>2</sub>-valued index of elliptic odd symmetric operators on non-compact manifolds](https://arxiv.org/abs/2403.13999v3). It says: “If the essential support of F is empty, then indτ ℬ = 0.”
 
@@ -3935,11 +3935,11 @@
 
 *Rules out counterexamples.* MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 58J32. arXiv math.SP. Level 4: research.
 
-**Definition.** Let A(t) be a continuously differentiable family of self-adjoint operators with compact resolvent and a common domain, on a compact interval. It is uniformly bounded below if A(t) ≥ cI for one real c and all t, so each A(t) has only finitely many negative eigenvalues (our own). The boundary operator D = d/dt − iA(t) takes initial values in the negative spectral space and final values in the nonnegative one.
+**Definition.** Let A(t) be a continuously differentiable family of self-adjoint operators with compact resolvent and a common domain, on a compact interval. It is uniformly bounded below if A(t) ≥ cI for one real c and all t. The boundary operator D = d/dt − iA(t) takes initial values in the negative spectral space and final values in the nonnegative one.
 
 **Problem.** If A is uniformly bounded below, the boundary operator D is Fredholm. Its index equals the spectral flow of A, the net number of eigenvalues crossing zero toward positive values.
 
-**How the definition helps.** The lower bound makes each negative spectral space finite-dimensional (our own explanation). Ronge identifies the boundary index with the index of a map between these finite negative endpoint spaces and proves that it equals spectral flow. He also gives a compact-resolvent family without the lower bound whose boundary operator is not Fredholm.
+**How the definition helps.** The lower bound and compact resolvent leave each A(t) only finitely many negative eigenvalues, so each negative spectral space is finite-dimensional (our own explanation). Ronge identifies the boundary index with the index of a map between these finite negative endpoint spaces and proves that it equals spectral flow. He also gives a compact-resolvent family without the lower bound whose boundary operator is not Fredholm.
 
 **Paper or page:** [Index Theory for Globally Hyperbolic Spacetimes](https://arxiv.org/abs/1910.10452v1). It says: “If A is uniformly bounded from below and sp(A) is discrete with only finite multiplicities, Dₐₚₛ is Fredholm”
 
@@ -3954,11 +3954,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 19L10. arXiv math.DG, math-ph. Level 4: research.
 
-**Definition.** For an even graded geometric Dirac family with a compact Lie group G acting and preserving its data, the equivariant Chern character at scale t &gt; 0 is the even trace minus the odd trace of exp(−Bₜ²), where Bₜ is the equivariant Bismut superconnection. Being equivariant, it depends on a Lie algebra variable, for which the curvature of any connection can later be substituted (our own).
+**Definition.** Let a compact Lie group G act on an even graded geometric Dirac family and preserve its data. The equivariant Chern character at scale t &gt; 0 is the even trace minus the odd trace of exp(−Bₜ²), for the equivariant Bismut superconnection Bₜ. It depends on a variable in the Lie algebra of G, for which the curvature of a connection can later be substituted (our own).
 
 **Problem.** Every principal G-bundle with connection produces an associated family by twisting the original family by that bundle. The Chern–Weil map sends the equivariant Chern character at scale t to the associated family’s Bismut Chern character at the same scale.
 
-**How the definition helps.** The Chern–Weil map substitutes a chosen connection and its curvature for the Lie algebra variable, so one equivariant form gives the index form of every associated family. Wedeen proves that this substitution gives the geometric superconnection of the associated family. Our own comparison uses that the construction respects the heat operator and graded trace.
+**How the definition helps.** The Chern–Weil map substitutes a connection and its curvature for the Lie algebra variable. So one equivariant form gives the index form of every associated family. Wedeen proves that this substitution gives the geometric superconnection of the associated family. Our own comparison uses that the construction respects the heat operator and graded trace.
 
 **Paper or page:** [Equivariant Chern Weil Forms and The Families Index Theorem](https://arxiv.org/abs/2208.05521v1). It says: “f<sub>S</sub><sup>\\ast</sup> \\operatorname{ch}(\\mathbb B<sup>t<sub>G</sub></sup>) = \\operatorname{ch}(\\mathbb B<sup>t<sub>Q</sub></sup>)”
 
@@ -3972,11 +3972,11 @@
 
 *True by definition.* MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 58J28. arXiv math.DG, math-ph. Level 4: research.
 
-**Definition.** For two equal-rank flat Hermitian bundles on a closed odd-dimensional Riemannian spin manifold, the reduced eta difference is ξ(D₁) − ξ(D₂) in ℝ/ℤ, where D₁ and D₂ are the twisted spin Dirac operators and ξ(D) = (η(D) + dim ker D)/2. Equal rank and flatness give the two operators the same local index density, so the difference carries no curvature term (our own).
+**Definition.** The reduced eta invariant is ξ(D) = (η(D) + dim ker D)/2, where η(D) is the regularized count of positive minus negative eigenvalues of D. Take two flat Hermitian bundles of equal rank on a closed odd-dimensional Riemannian spin manifold, with twisted spin Dirac operators D₁ and D₂. Their reduced eta difference is ξ(D₁) − ξ(D₂) in ℝ/ℤ.
 
-**Problem.** This difference defines a homomorphism from spin bordism with the two specified flat bundles to ℝ/ℤ. Here a bordism must extend the spin structure and both flat connections, and addition means disjoint union.
+**Problem.** The reduced eta difference defines a homomorphism from spin bordism with the two specified flat bundles to ℝ/ℤ. Here a bordism must extend the spin structure and both flat connections, and addition means disjoint union.
 
-**How the definition helps.** On a spin bordism the two local index integrals cancel, so the Atiyah–Patodi–Singer theorem makes the total reduced eta difference on its oriented boundary an integer (our own argument). Bordant manifolds therefore have the same difference in ℝ/ℤ. Disjoint union adds spectra and hence adds the differences.
+**How the definition helps.** Equal rank and flatness give the two twisted operators the same local index density (our own). On a spin bordism the two index integrals therefore cancel, and the Atiyah–Patodi–Singer theorem makes the reduced eta difference of the boundary an integer (our own argument). Bordant manifolds therefore have the same difference in ℝ/ℤ. Disjoint union adds spectra and hence adds the differences.
 
 **nLab:** [eta invariant](https://ncatlab.org/nlab/show/eta+invariant). It says: “as the boundary correction term for the index formula on a manifold with boundary”
 
@@ -4008,11 +4008,11 @@
 
 *True by definition. Confidence: medium.* MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 58J10. arXiv math.AP, math.DG. Level 4: research.
 
-**Definition.** The Lefschetz number of a map commuting with the differential of a complex is its alternating trace on cohomology. Its heat supertrace is the alternating trace on forms of heat evolution followed by the map, which weights each Laplacian eigenspace by exp(−tλ).
+**Definition.** The Lefschetz number of a map commuting with the differential of a complex is its alternating trace on cohomology. Its heat supertrace at time t is the alternating trace, over the spaces of the complex, of heat evolution followed by the map. Heat evolution multiplies each eigenspace of the Laplacian dd⁎ + d⁎d, with eigenvalue λ, by exp(−tλ).
 
-**Problem.** For a geometric lift commuting with a first-order elliptic complex on a closed manifold, the heat supertrace equals the Lefschetz number at every positive time.
+**Problem.** On a closed manifold, let a geometric lift of a smooth map commute with a first-order elliptic complex. Its heat supertrace equals its Lefschetz number at every positive time.
 
-**How the definition helps.** On each Laplacian eigenspace with λ &gt; 0, the identity dd⁎ + d⁎d = λ makes the complex exact, so the alternating trace of the lift, projected back onto that eigenspace, vanishes (our own proof). Only the harmonic forms remain, and they represent cohomology. Elliptic heat theory justifies summing these traces.
+**How the definition helps.** On each Laplacian eigenspace with λ &gt; 0, the identity dd⁎ + d⁎d = λ makes the complex exact (our own proof). So the alternating trace of the lift, projected back onto that eigenspace, vanishes there (our own proof). Only the harmonic forms remain, and they represent cohomology. Elliptic heat theory justifies summing these traces.
 
 **Wikipedia:** [Atiyah–Bott fixed-point theorem](https://en.wikipedia.org/wiki/Atiyah%E2%80%93Bott_fixed-point_theorem). It says: “the alternating sum of its traces on each graded part of the homology of the elliptic complex.”
 
@@ -4026,9 +4026,9 @@
 
 *Rules out counterexamples.* MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 58J10. arXiv math.AP, math.DG. Level 4: research.
 
-**Definition.** A fixed point x of a smooth map f is nondegenerate when I − Df is invertible on the tangent space at x, so det(I − Df) is nonzero there.
+**Definition.** A fixed point x of a smooth map f is nondegenerate when I − Df is invertible on the tangent space at x. Equivalently, det(I − Df) is nonzero at x.
 
-**Problem.** Let a geometric lift of f, one that pulls sections back along f and applies a bundle map in each degree, commute with an elliptic complex on a closed manifold. If all fixed points are nondegenerate, its alternating cohomology trace equals the sum of alternating fiber traces divided by \|det(I − Df)\| at those points.
+**Problem.** Suppose a geometric lift of f, which pulls sections back along f and applies bundle maps, commutes with an elliptic complex on a closed manifold. If all fixed points are nondegenerate, its alternating cohomology trace equals the sum of alternating fiber traces divided by \|det(I − Df)\| at those points.
 
 **How the definition helps.** Nondegeneracy makes each denominator nonzero and each fixed point isolated, so compactness makes the sum finite. Our own counterexample is the identity map on a circle, where every point is fixed and every denominator vanishes. The Atiyah–Bott theorem identifies the local sum with the trace on cohomology.
 
@@ -4044,11 +4044,11 @@
 
 *Rules out counterexamples.* MSC 58J20 (Index theory and related fixed-point theorems on manifolds), 58J35. arXiv math-ph, math.AT. Level 4: research.
 
-**Definition.** For a degree-zero 1\|1-dimensional Euclidean field theory with smooth index bundles in the sense of Berwick-Evans, and λ &gt; 0, the cutoff bundle collects the eigenspaces of the squared generator below λ wherever λ avoids the spectrum. It has locally constant rank even where eigenvalues cross zero, since it only asks λ to avoid the spectrum. The cutoff partition form is the partition form of the theory restricted to this bundle.
+**Definition.** Take a degree-zero 1\|1-dimensional Euclidean field theory with smooth index bundles in the sense of Berwick-Evans, and a cutoff λ &gt; 0. Its cutoff bundle collects the eigenspaces of the squared generator below λ, over the open set where λ avoids the spectrum. The cutoff partition form is the partition form of the theory restricted to this bundle.
 
-**Problem.** On this open set, Z minus the cutoff partition form equals the exterior derivative of a differential form. The two closed forms therefore represent the same de Rham cohomology class.
+**Problem.** On the open set where λ avoids the spectrum, the partition form minus the cutoff partition form equals the exterior derivative of a differential form. The two closed forms therefore represent the same de Rham cohomology class.
 
-**How the definition helps.** Constant rank lets the cutoff bundle carry the low modes smoothly where the kernel jumps. Our own example is a two-state odd supercharge with off-diagonal entries t: its kernel jumps at t = 0, but near t = 0 its cutoff bundle is the whole two-state space. The cutoff theorem gives the discarded contribution as the exterior derivative of an eta form.
+**How the definition helps.** The cutoff bundle only asks λ to avoid the spectrum, so it has locally constant rank, even where the kernel jumps. Our own example is a two-state odd supercharge with off-diagonal entries t. Its kernel jumps at t = 0, but near t = 0 its cutoff bundle is the whole two-state space. The cutoff theorem gives the discarded contribution as the exterior derivative of an eta form.
 
 **Paper or page:** [The families analytic index for 1∣1-dimensional Euclidean field theories](https://arxiv.org/abs/2303.09207v1). It says: “The partition function of E and the partition function of the λ-cutoff theory are related by”
 
@@ -4080,11 +4080,11 @@
 
 *True by definition.* MSC 58J20 (Index theory and related fixed-point theorems on manifolds). arXiv math.SP. Level 4: research.
 
-**Definition.** Split the space of sections into even and odd parts. For an operator that preserves both parts and has a trace on each, the supertrace is the even trace minus the odd trace, so any contribution shared equally by the two parts cancels (our own).
+**Definition.** Split a space of sections into an even part and an odd part. The supertrace of an operator that preserves both parts, and has a trace on each, is the even trace minus the odd trace.
 
-**Problem.** Let D be a self-adjoint Dirac operator exchanging even and odd sections on a closed Riemannian manifold. For every t &gt; 0, the supertrace of exp(−tD²) equals the index of the even-to-odd part of D, the number of even minus odd zero modes (vectors killed by D).
+**Problem.** Let D be a self-adjoint Dirac operator exchanging even and odd sections on a closed Riemannian manifold. For every t &gt; 0, the supertrace of exp(−tD²) equals the index of D: the dimension of its even kernel minus that of its odd kernel.
 
-**How the definition helps.** D maps the even and odd sides of each positive eigenvalue of D² bijectively onto each other, because its square is a nonzero scalar there, so their heat contributions cancel (our own). The unmatched zero eigenspaces give the difference of kernel dimensions (our own).
+**How the definition helps.** On each eigenspace of D² with positive eigenvalue, D² is a nonzero scalar, so D maps the even and odd parts bijectively onto each other (our own). Their heat contributions therefore cancel in the supertrace (our own). The unmatched zero eigenspaces give the difference of kernel dimensions (our own).
 
 **Paper or page:** [Some Modifications of Getzler's Grading technique](https://arxiv.org/abs/2201.00379v1). It says: “In particular, the supertrace of the heat kernel is constant in t.”
 
@@ -4099,9 +4099,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58J22 (Exotic index theories on manifolds), 19K56, 53C21. arXiv math.DG, math.KT. Level 4: research.
 
-**Definition.** For a complete odd-dimensional Dirac manifold M split by a compact separating hypersurface N, the partitioned index sends the coarse index of D through the coarse Mayer–Vietoris boundary map. Because N is compact, the result is an integer.
+**Definition.** Let a compact hypersurface N split a complete odd-dimensional Riemannian manifold M with Dirac operator D into two parts. The coarse index of D is a class in the K-theory of the Roe algebra of M, an algebra that records M at large scale. The partitioned index is the image of the coarse index under the coarse Mayer–Vietoris boundary map of the splitting, an integer because N is compact.
 
-**Problem.** With the induced Dirac operator and boundary orientation, the index of N equals the partitioned index of D. If N is closed, even-dimensional and spin, a complete metric on N × ℝ with uniformly positive scalar curvature forces the spin Dirac index of N to vanish.
+**Problem.** With the induced Dirac operator and boundary orientation, the index of N equals the partitioned index of D. For closed spin N, a complete metric of uniformly positive scalar curvature on N × ℝ forces the spin Dirac index of N to vanish.
 
 **How the definition helps.** The partition only extracts a number from the coarse index of the whole manifold, so the hard analysis is done once. Uniformly positive scalar curvature makes D invertible, so its coarse index and hence the partitioned index vanish (our own). Cutting N × ℝ along N gives the stated obstruction (our own).
 
@@ -4154,7 +4154,7 @@
 
 *True by definition.* MSC 58J26 (Elliptic genera), 11F11, 57R20. arXiv math.AT, math.NT. Level 4: research.
 
-**Definition.** The Witten genus is the genus with characteristic series (z/2)/sinh(z/2) times the product over n ≥ 1 of (1 − qⁿ)²/((1 − qⁿeᶻ)(1 − qⁿe⁻ᶻ)). Its logarithm is the sum over k ≥ 1 of 2G₂ₖ(q)z²ᵏ/(2k)!, where G₂ₖ is the Eisenstein series of weight 2k. Here a genus is a ring map from a cobordism ring, computed from a power series by the splitting principle.
+**Definition.** The Witten genus is the genus with characteristic series (z/2)/sinh(z/2) times the product over n ≥ 1 of (1 − qⁿ)²/((1 − qⁿeᶻ)(1 − qⁿe⁻ᶻ)). The logarithm of this series is the sum over k ≥ 1 of 2G₂ₖ(q)z²ᵏ/(2k)!, where G₂ₖ is the Eisenstein series of weight 2k. Here a genus is a ring map from a cobordism ring, computed from a power series by the splitting principle.
 
 **Problem.** Let M be a closed spin manifold of dimension 4m whose first Pontryagin class p₁(M) is zero in rational cohomology. Then the Witten genus of M is a modular form of weight 2m for SL₂(ℤ).
 
@@ -4172,11 +4172,11 @@
 
 *True by definition. Confidence: medium.* MSC 58J26 (Elliptic genera), 57R20. arXiv math.AT, math.DG. Level 4: research.
 
-**Definition.** Call a genus elliptic when its logarithm is ∫₀ᵘ (1 − 2δt² + εt⁴)<sup>−1/2</sup> dt for constants δ and ε. Let ℂP(ξ) be the bundle of complex lines in a complex vector bundle ξ. Ochanine's theorem says the elliptic genera are exactly the genera that vanish on every ℂP(ξ), for ξ of even rank over a closed oriented manifold.
+**Definition.** The logarithm of a genus φ of oriented manifolds is the power series Σₙ φ(ℂP²ⁿ) u²ⁿ⁺¹/(2n+1). Call a genus elliptic when its logarithm is ∫₀ᵘ (1 − 2δt² + εt⁴)<sup>−1/2</sup> dt for constants δ and ε. Let ℂP(ξ) be the bundle of complex lines in a complex vector bundle ξ.
 
 **Problem.** The signature and the Â-genus both vanish on ℂP(ξ) for every complex vector bundle ξ of even rank over a closed oriented manifold.
 
-**How the definition helps.** With δ = ε = 1 the integral is ∫ dt/(1 − t²) = artanh u, the logarithm of the L-genus, which gives the signature. With δ = −1/8 and ε = 0 it is ∫ dt/√(1 + t²/4) = 2 arsinh(u/2), the logarithm of the Â-genus (our own). So both are elliptic by one integral each. The work moves into Ochanine's theorem, which turns an elliptic logarithm into vanishing on all such projective bundles.
+**How the definition helps.** With δ = ε = 1 the integral is ∫ dt/(1 − t²) = artanh u, the logarithm of the L-genus, which gives the signature. With δ = −1/8 and ε = 0 it is ∫ dt/√(1 + t²/4) = 2 arsinh(u/2), the logarithm of the Â-genus (our own). So both are elliptic by one integral each. The work moves into Ochanine's theorem: the elliptic genera are exactly the genera that vanish on every ℂP(ξ), for ξ of even rank over a closed oriented manifold.
 
 **nLab:** [elliptic genus](https://ncatlab.org/nlab/show/elliptic+genus). It says: “an genus of oriented manifolds is called an elliptic genus if it vanishes on manifolds which are projective spaces of the form ℂP(ξ) for ξ an even-dimensional complex vector bundle over an oriented closed manifold.”
 
@@ -4192,11 +4192,11 @@
 
 *True by definition.* MSC 58J26 (Elliptic genera), 11F11, 57R20. arXiv math.AT, math.NT. Level 4: research.
 
-**Definition.** An elliptic genus, in Ochanine's sense, is a genus of oriented manifolds with logarithm ∫₀ᵘ (1 − 2δt² + εt⁴)<sup>−1/2</sup> dt for parameters δ, ε. Give δ weight 2 and ε weight 4. Then the universal elliptic genus sends a 4n-manifold to a polynomial in δ and ε of weight 2n.
+**Definition.** An elliptic genus, in Ochanine's sense, is a genus of oriented manifolds with logarithm ∫₀ᵘ (1 − 2δt² + εt⁴)<sup>−1/2</sup> dt for parameters δ, ε. The universal elliptic genus keeps δ and ε as indeterminates, with δ of weight 2 and ε of weight 4.
 
 **Problem.** Let δ and ε be the standard Γ₀(2) modular forms of weights 2 and 4, from the Jacobi quartic Y² = 1 − 2δX² + εX⁴. Then the elliptic genus of every closed oriented 4n-manifold is a modular form of weight 2n for Γ₀(2).
 
-**How the definition helps.** The genus is a homogeneous polynomial in δ and ε of the right weight. So substituting modular forms gives a modular form at once (our own); for example, ℍP² has genus ε. The work moves into showing that the upper half plane parametrizes the Jacobi quartic, with δ and ε as Γ₀(2) forms. It also moves into matching this with the q-series of twisted signature operators of Witten and Landweber–Stong (Zagier).
+**How the definition helps.** The universal elliptic genus of a 4n-manifold is a homogeneous polynomial in δ and ε of weight 2n. So substituting modular forms gives a modular form at once (our own); for example, ℍP² has genus ε. The work moves into showing that the upper half plane parametrizes the Jacobi quartic, with δ and ε as Γ₀(2) forms. It also moves into matching this with the q-series of twisted signature operators of Witten and Landweber–Stong (Zagier).
 
 **nLab:** [elliptic genus](https://ncatlab.org/nlab/show/elliptic+genus). It says: “Viewed this way the collection of all elliptic genera provides a single genus with coefficients in this ring MF•(Γ₀(2)) of modular forms”
 
@@ -4214,7 +4214,7 @@
 
 **Definition.** For a system of fermions in n dimensions, the anomaly theory assigns to a closed (n+1)-manifold Y the phase exp(−2πiξ(Y)). Here ξ = (η + dim ker)/2 for the Dirac operator on Y, and η is its eta invariant. The anomaly polynomial I is the index density of degree n + 2, Â times the Chern character, summed over the fermions.
 
-**Problem.** Suppose I vanishes identically as a polynomial in the curvatures. Then exp(−2πiξ(Y)) does not depend on the metric or the connection, and it depends only on the bordism class of Y. It defines a homomorphism Ωᴴₙ₊₁ → U(1), where H includes the background gauge fields.
+**Problem.** If the anomaly polynomial I vanishes identically, then exp(−2πiξ(Y)) does not depend on the metric or the connection, and it depends only on the bordism class of Y. It defines a homomorphism Ωᴴₙ₊₁ → U(1), where the structure H includes the background gauge fields.
 
 **How the definition helps.** The Atiyah–Patodi–Singer theorem gives ind = ∫<sub>X</sub> I − ξ(Y) for X with boundary Y and product metric near Y. With I = 0, ξ(Y) is an integer whenever Y bounds, so the phase is 1 on boundaries (our own). The variation of ξ modulo integers is the integral of a form built from I, so it vanishes too (our own). The work sits in the APS theorem and its variation formula.
 
@@ -4231,7 +4231,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 58J28 (Eta-invariants, Chern-Simons invariants). arXiv math-ph. Level 4: research.
 
-**Definition.** For a compact odd-dimensional spin manifold with product metric near its boundary, each spectral boundary condition gives a phase exp(2πiξ), where ξ is half the sum of eta and the kernel dimension. Changing the condition rescales this phase like a change of frame, so the intrinsic phase τ is an element of the inverse determinant line of the boundary.
+**Definition.** On a compact odd-dimensional spin manifold with product metric near its boundary, each spectral boundary condition gives a phase exp(2πiξ). Here ξ is half the sum of the kernel dimension and the eta invariant, a regularized count of positive minus negative eigenvalues. A change of condition rescales it like a change of frame, so the intrinsic phase τ lies in the inverse determinant line of the boundary.
 
 **Problem.** In a smooth geometric family, the covariant derivative of τ equals 2πiωτ. The one-form ω is the degree-one part of the fiber integral of Â, the curvature polynomial of the vertical tangent bundle.
 
@@ -4249,7 +4249,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 58J28 (Eta-invariants, Chern-Simons invariants). arXiv math.DG. Level 4: research.
 
-**Definition.** The reduced eta invariant of the self-adjoint boundary Dirac operator D is ξ = (η + dim ker D)/2. Here η is the regularized count of positive minus negative eigenvalues, the value at zero of the analytic continuation of ∑ sign(λ)\|λ\|⁻ˢ over nonzero eigenvalues with multiplicities, so the kernel term counts the zero modes that η leaves out.
+**Definition.** The reduced eta invariant of the self-adjoint boundary Dirac operator D is ξ = (η + dim ker D)/2. Here η is the regularized count of positive minus negative eigenvalues of D. Precisely, η is the value at s = 0 of the analytic continuation of ∑ sign(λ)\|λ\|⁻ˢ over nonzero eigenvalues λ, with multiplicities.
 
 **Problem.** On a compact even-dimensional spin manifold with product metric near the boundary, impose the boundary condition that excludes all nonnegative modes. The chiral Dirac index equals the integral of the Â curvature form minus ξ.
 
@@ -4267,7 +4267,7 @@
 
 *True by definition.* MSC 58J28 (Eta-invariants, Chern-Simons invariants). arXiv math.DG. Level 4: research.
 
-**Definition.** The corrected eta class of a composite odd-dimensional spin family is its eta form minus the integral of the transgression form between the Â forms of its vertical connection and of the split connection. It is taken modulo exact forms and modulo forms representing the Chern character of a K⁰ class.
+**Definition.** A composite odd-dimensional spin family has an eta form and two connections on its vertical tangent bundle, the vertical connection and the split connection. Its corrected eta class is the eta form minus the integral of the transgression form between the Â forms of the two connections. The class is taken modulo exact forms and modulo forms representing the Chern character of a K⁰ class.
 
 **Problem.** For closed odd inner and even outer spin fibers, assume the inner Dirac operators are invertible and the composite kernels form a bundle. The corrected untwisted composite eta class equals the outer fiber integral of the inner eta form times the outer Â form.
 
@@ -4285,9 +4285,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 58J28 (Eta-invariants, Chern-Simons invariants), 57R20. arXiv math.DG, math.AT. Level 4: research.
 
-**Definition.** The rank-corrected eta invariant of a flat unitary bundle is the reduced eta invariant of the spin Dirac operator twisted by it, minus its rank times the untwisted reduced eta invariant, so trivial bundles give zero. The reduced eta invariant is half the regularized imbalance of positive and negative eigenvalues plus half the kernel dimension.
+**Definition.** The reduced eta invariant of a Dirac operator is half the regularized count of positive minus negative eigenvalues, plus half the kernel dimension. For a flat unitary bundle, twist the spin Dirac operator by the bundle. The rank-corrected eta invariant of the bundle is the reduced eta invariant of the twisted operator, minus the rank times that of the untwisted operator.
 
-**Problem.** Let the base be a closed oriented spin three-manifold with the rational homology of a sphere. Modulo integers, the second secondary Chern number equals the bundle’s rank-corrected invariant minus that of its determinant line.
+**Problem.** Let the base be a closed oriented spin three-manifold with the rational homology of a sphere. Modulo integers, the second secondary Chern number of the bundle equals its rank-corrected eta invariant minus that of its determinant line.
 
 **How the definition helps.** Rank correction cancels trivial summands, and subtracting the determinant line’s invariant cancels the first Chern class. Our own explanation applies the index comparison for this formal difference of bundles. The cited theorem identifies the remaining spectral difference with the second secondary Chern number in its sign convention.
 
@@ -4321,9 +4321,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 58J28 (Eta-invariants, Chern-Simons invariants), 58J52. arXiv math.DG, math-ph. Level 4: research.
 
-**Definition.** On a compact odd-dimensional spin manifold with product collar, the Dai–Freed phase is not a number but an element of the dual determinant line of the boundary chiral Dirac operator. In the frame given by an admissible unitary spectral boundary choice T, its coordinate is exp(πi(η(Dₜ) + dim ker Dₜ)), where Dₜ is the self-adjoint realization for T and η its eta invariant.
+**Definition.** The Dai–Freed phase of a compact odd-dimensional spin manifold with product collar lies in the dual determinant line of its boundary chiral Dirac operator. An admissible unitary spectral boundary condition T gives a frame of this line and a self-adjoint Dirac operator Dₜ. In this frame the phase is exp(πi(η(Dₜ) + dim ker Dₜ)), where η is the eta invariant, a regularized count of positive minus negative eigenvalues.
 
-**Problem.** Cut a closed odd-dimensional Riemannian spin manifold along a separating hypersurface with product metric near the cut. Pairing the two boundary line elements, using opposite orientations, gives the original phase.
+**Problem.** Cut a closed odd-dimensional Riemannian spin manifold along a separating hypersurface with product metric near the cut. The Dai–Freed phases of the two pieces lie in dual lines, and their pairing is the phase of the closed manifold.
 
 **How the definition helps.** The two pieces give elements of dual lines, so they pair to a number without a choice of basis. Two scalar eta computations would instead need compatible boundary choices (our own comparison). Dai and Freed prove that the line element is independent of those choices and that the pairing gives the uncut phase.
 
@@ -4339,11 +4339,11 @@
 
 *True by definition. Confidence: medium.* MSC 58J28 (Eta-invariants, Chern-Simons invariants). arXiv math.DG. Level 4: research.
 
-**Definition.** The eta phase of a self-adjoint Dirac operator is exp(2πiξ), where ξ is half the regularized signed eigenvalue count plus half the kernel dimension. An eigenvalue crossing zero changes ξ by an integer, so the phase stays continuous.
+**Definition.** The eta phase of a self-adjoint Dirac operator is exp(2πiξ), where ξ is half the regularized signed eigenvalue count plus half the kernel dimension.
 
 **Problem.** For a smooth loop of such operators on a closed odd-dimensional manifold with only simple transverse crossings, the phase winding equals minus the spectral flow. Spectral flow counts upward zero crossings positively and downward crossings negatively.
 
-**How the definition helps.** Passing to the circle turns integer jumps into a winding count (our own explanation). Each upward crossing raises ξ by one, so a continuous real lift subtracts one there. The endpoint spectra agree, leaving minus the total signed crossing count as the change in the lift.
+**How the definition helps.** An eigenvalue crossing zero changes ξ by an integer, so the phase stays continuous and its winding counts the jumps (our own explanation). Each upward crossing raises ξ by one, so a continuous real lift subtracts one there. The endpoint spectra agree, leaving minus the total signed crossing count as the change in the lift.
 
 **nLab:** [spectral flow](https://ncatlab.org/nlab/show/spectral+flow). It says: “the change of spectrum of an operator as that operator continuously varies with a parameter.”
 
@@ -4377,11 +4377,11 @@
 
 *True by definition.* MSC 58J28 (Eta-invariants, Chern-Simons invariants), 19L50. arXiv math.DG, math.KT. Level 4: research.
 
-**Definition.** A graded twisting bundle E = E⁺ ⊕ E⁻ has a connection preserving both parts, and its eta form uses the signed trace, the trace on E⁺ minus the trace on E⁻. Reversing the grading swaps the parts and so changes the sign of every signed trace.
+**Definition.** A graded twisting bundle E = E⁺ ⊕ E⁻ has a connection that preserves both parts. Its graded eta form is the eta form computed with the signed trace, the trace on E⁺ minus the trace on E⁻.
 
 **Problem.** For closed even-dimensional Spinᶜ fibers with compatible metrics and connections, the graded eta form equals η(E⁺) − η(E⁻), modulo exact forms. The finite bundles representing the two indices combine with the second grading reversed.
 
-**How the definition helps.** The graded eta form splits into the E⁺ term plus the E⁻ term with grading reversed, and reversal changes its sign (our own). Ho constructs compatible finite-dimensional representatives so the two terms split before integration.
+**How the definition helps.** Reversing the grading swaps the two parts, so it changes the sign of every signed trace. The graded eta form splits into the E⁺ term plus the E⁻ term with grading reversed, and reversal changes its sign (our own). Ho constructs compatible finite-dimensional representatives so the two terms split before integration.
 
 **Paper or page:** [An extended variational formula for the Bismut-Cheeger eta form and its applications](https://arxiv.org/abs/2209.00502). It says: “denotes the ℤ₂-graded complex vector bundle with the opposite grading of”
 
@@ -4397,7 +4397,7 @@
 
 **Definition.** The reduced eta class of a self-adjoint Spinᶜ Dirac operator D on a closed odd-dimensional manifold is (η(D) + dim ker D)/2 modulo integers. Here η(D) is its eta invariant, the regularized number of positive minus negative eigenvalues.
 
-**Problem.** For a closed odd-dimensional Riemannian Spinᶜ manifold, the index of a Hermitian bundle with unitary connection equals the reduced eta invariant modulo integers. The Dirac operator uses the chosen Spinᶜ connection, and the input has zero auxiliary form.
+**Problem.** On a closed odd-dimensional Riemannian Spinᶜ manifold, the differential index of a Hermitian bundle with unitary connection is its reduced eta class. Here the Dirac operator is twisted by the bundle and uses the chosen Spinᶜ connection, and the input has zero auxiliary form.
 
 **How the definition helps.** The differential index has a target that keeps the fractional part of a spectral invariant, which is what the reduced eta class records (our own). Freed and Lott identify it by computing parallel transport around an extra circle and taking a limit that stretches the base metric.
 
@@ -4415,11 +4415,11 @@
 
 *True by definition.* MSC 58J28 (Eta-invariants, Chern-Simons invariants). arXiv math.DG. Level 4: research.
 
-**Definition.** An invertible smoothing perturbation adds an operator family with smooth kernel that removes the zero eigenvalues of a Dirac family, and it gives an eta form. The eta class identifies two such forms when their difference is closed and represents the odd Chern character of a K¹ class, such as a family of unitary matrices.
+**Definition.** An invertible smoothing perturbation of a Dirac family adds a family of operators with smooth kernels that makes every operator invertible. Each such perturbation gives an eta form. The eta class identifies two such forms when their difference is closed and represents the odd Chern character of a K¹ class.
 
-**Problem.** For a closed even-dimensional geometric Dirac family with fixed geometry and zero family index, every admissible invertible perturbation gives the same quotient class.
+**Problem.** For a closed even-dimensional geometric Dirac family with fixed geometry and zero family index, every admissible invertible smoothing perturbation gives the same eta class.
 
-**How the definition helps.** Two perturbations differ by higher spectral flow, a K¹ class comparing them, and Liu’s variation formula gives the change of eta form modulo exact forms as its Chern character. The quotient discards exactly this change (our own explanation).
+**How the definition helps.** Two perturbations differ by their higher spectral flow, a K¹ class that compares them. Liu’s variation formula gives the change of eta form, modulo exact forms, as the Chern character of this class. The quotient discards exactly this change (our own explanation).
 
 **Paper or page:** [Bismut-Cheeger eta form and higher spectral flow](https://arxiv.org/abs/2105.01926v2). It says: “For any g ∈ G, modulo exact forms on B, we have”
 
@@ -4433,11 +4433,11 @@
 
 *Rules out counterexamples.* MSC 58J28 (Eta-invariants, Chern-Simons invariants), 58J20. arXiv math.DG, math-ph. Level 4: research.
 
-**Definition.** The reduced eta invariant of the spin Dirac operator D on a closed odd-dimensional Riemannian spin manifold is ξ = (η + dim ker D)/2 in ℝ/ℤ, where η counts positive minus negative eigenvalues by analytic continuation. The kernel term makes a zero eigenvalue count as ½, like a positive one, so a crossing changes ξ only by an integer (our own).
+**Definition.** The reduced eta invariant of the spin Dirac operator D on a closed odd-dimensional Riemannian spin manifold is ξ = (η + dim ker D)/2 in ℝ/ℤ. Here η counts positive minus negative eigenvalues of D, by analytic continuation.
 
 **Problem.** For a smooth family of such Dirac operators, exp(2πiξ) is smooth even where the kernel changes dimension.
 
-**How the definition helps.** Each small eigenmode contributes the factor −1 to the phase whether its eigenvalue is negative, zero or positive (our own calculation). Without the kernel term a zero mode would contribute 1 instead, as for the twisted circle operators −i d/dx + a. A local spectral cutoff separates these finitely many modes, and the cutoff eta smoothness theorem handles the rest.
+**How the definition helps.** The kernel term makes a zero eigenvalue count as ½, like a positive one, so a crossing changes ξ only by an integer (our own). So each small eigenmode contributes the factor −1 to the phase whether its eigenvalue is negative, zero or positive (our own calculation). Without the kernel term a zero mode would contribute 1 instead, as for the twisted circle operators −i d/dx + a. A local spectral cutoff separates these finitely many modes, and the cutoff eta smoothness theorem handles the rest.
 
 **nLab:** [eta invariant](https://ncatlab.org/nlab/show/eta+invariant). It says: “In fact, this is a smooth section of the determinant line bundle as X varies.”
 
@@ -4451,11 +4451,11 @@
 
 *True by definition.* MSC 58J28 (Eta-invariants, Chern-Simons invariants). arXiv math.DG. Level 4: research.
 
-**Definition.** The reduced eta invariant of a self-adjoint Dirac operator D is ξ = (η + dim ker D)/2 modulo integers, where η is the regularized count of positive minus negative eigenvalues. Working modulo integers forgets the integer jumps of ξ when eigenvalues cross zero (our own).
+**Definition.** The reduced eta invariant of a self-adjoint Dirac operator D is ξ = (η + dim ker D)/2 modulo integers. Here η is the regularized count of positive minus negative eigenvalues of D.
 
 **Problem.** Along a smooth path of metrics and unitary connections on a closed odd-dimensional spin manifold, the change in ξ equals the cylinder integral modulo integers. The integrand is the product of the Â and Chern character forms computed from curvature, using product data near both ends.
 
-**How the definition helps.** Reduction modulo integers discards spectral flow, the signed count of eigenvalues crossing zero (our own explanation). The Atiyah–Patodi–Singer variation formula identifies the remaining change with the curvature integral.
+**How the definition helps.** As a real number, ξ jumps by an integer each time an eigenvalue crosses zero (our own). Reduction modulo integers discards these jumps, whose signed count is the spectral flow (our own explanation). The Atiyah–Patodi–Singer variation formula identifies the remaining change with the curvature integral.
 
 **Paper or page:** [Bismut-Cheeger eta form and higher spectral flow](https://arxiv.org/abs/2105.01926v2). It says: “The difference of two reduced eta invariants”
 
@@ -4487,11 +4487,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58J30 (Spectral flows), 58J20. arXiv math.DG, math-ph. Level 4: research.
 
-**Definition.** Half spectral flow is the signed spectral flow of A(t) over half the loop, from t = 0 to t = π, reduced modulo two. Here A(t) is a 2π-periodic family of self-adjoint operators with compact resolvent, smooth from a common graph-norm domain to the Hilbert space, with A(0) and A(π) invertible. A domain-preserving antiunitary τ with τ² = −I satisfies τA(t)τ⁻¹ = A(−t), so the second half of the loop mirrors the first (our own).
+**Definition.** Let A(t) be a 2π-periodic smooth family of self-adjoint operators with compact resolvent and common domain, with A(0) and A(π) invertible. Assume an antiunitary τ with τ² = −I preserves the domain and satisfies τA(t)τ⁻¹ = A(−t). Half spectral flow is the signed count of eigenvalues crossing zero from t = 0 to t = π, reduced modulo two.
 
 **Problem.** The complex dimension of the kernel of d/dt + A(t) on periodic sections equals the half spectral flow modulo two.
 
-**How the definition helps.** Each upward crossing on one half has a downward partner on the other half, so the full signed count vanishes but the first half keeps a parity (our own explanation). The index theorem identifies this parity with that of the periodic kernel.
+**How the definition helps.** The symmetry τA(t)τ⁻¹ = A(−t) makes the second half of the loop mirror the first (our own). So each upward crossing on one half has a downward partner on the other half, and the full signed count vanishes (our own explanation). The first half still keeps a parity. The index theorem identifies this parity with that of the periodic kernel.
 
 **Paper or page:** [The Z<sub>2</sub>-valued spectral flow of a symmetric family of Toeplitz operators](https://arxiv.org/abs/2409.15534v3). It says: “is equal to the half-spectral flow”
 
@@ -4505,7 +4505,7 @@
 
 *True by definition.* MSC 58J30 (Spectral flows), 58J20. arXiv math.DG, math-ph. Level 4: research.
 
-**Definition.** Along a path of self-adjoint elliptic families over a compact base, higher spectral flow compares endpoint spectral sections Q₀, Q₁ with a continuous reference spectral section P. It is \[Q₁ − P₁\] − \[Q₀ − P₀\], using relative projection classes. A spectral section keeps every eigenvector above a common cutoff R &gt; 0 and kills every eigenvector below −R, so each bracket compares only finitely many low modes.
+**Definition.** A spectral section of a self-adjoint family is a family of projections that keeps all eigenvectors above some R &gt; 0 and kills all below −R. Along a path of self-adjoint elliptic families over a compact base, fix endpoint spectral sections Q₀, Q₁ and a continuous reference spectral section P. The higher spectral flow is \[Q₁ − P₁\] − \[Q₀ − P₀\], where each bracket is a class that compares two projections on finitely many low modes.
 
 **Problem.** Suppose two paths share their middle endpoint section and a reference section along their concatenation. Then the higher spectral flow of the concatenation is the sum of their higher spectral flows.
 
@@ -4523,11 +4523,11 @@
 
 *Rules out counterexamples.* MSC 58J30 (Spectral flows), 19L50. arXiv math.DG, math.KT. Level 4: research.
 
-**Definition.** A taming of a smooth self-adjoint Dirac family A is a smooth self-adjoint smoothing family Q such that every operator Aₓ + Qₓ is invertible, so the tamed family never has zero as an eigenvalue.
+**Definition.** A taming of a smooth self-adjoint Dirac family A is a smooth self-adjoint smoothing family Q such that every operator Aₓ + Qₓ is invertible. The spectral flow of a loop of self-adjoint operators is the signed number of eigenvalues that cross zero around the loop.
 
 **Problem.** A smooth loop of Dirac operators on closed odd-dimensional fibers with nonzero spectral flow admits no taming.
 
-**How the definition helps.** A tamed loop has no zero crossings, so its spectral flow is zero, and adding the perturbations continuously preserves spectral flow (our own). For example, the circle Dirac operators with eigenvalues n + t, for integers n, form a loop as t goes from 0 to 1 by shifting eigenvectors, with spectral flow one.
+**How the definition helps.** A tamed loop has no zero crossings, so its spectral flow is zero, and adding the perturbations continuously preserves spectral flow (our own). For example, take the circle Dirac operators with eigenvalues n + t, for integers n. As t goes from 0 to 1 they form a loop, by shifting eigenvectors, with spectral flow one.
 
 **nLab:** [differential K-theory](https://ncatlab.org/nlab/show/differential+K-theory). It says: “a differential-geometric cocycle model of differential K-theory where cocycles are given by smooth families of Dirac operators.”
 
@@ -4541,7 +4541,7 @@
 
 *True by definition.* MSC 58J30 (Spectral flows). arXiv math.SP, math.FA. Level 4: research.
 
-**Definition.** Spectral flow is the signed count of eigenvalues crossing zero along a norm-continuous path of bounded self-adjoint Fredholm operators, computed as a sum over the pieces of a subdivision. Each piece has a cutoff a &gt; 0 with ±a outside the spectrum and finite-rank spectral projection onto \[−a,a\] throughout. The piece contributes its final rank minus its initial rank of the projection onto \[0,a).
+**Definition.** Spectral flow is the signed count of eigenvalues crossing zero along a norm-continuous path of bounded self-adjoint Fredholm operators. Subdivide the path so that each piece has a cutoff a &gt; 0 with ±a outside the spectrum and finite-rank spectral projection onto \[−a,a\] throughout. Spectral flow is the sum, over pieces, of the final rank minus the initial rank of the projection onto \[0,a).
 
 **Problem.** Spectral flow along two joined paths is the sum of their spectral flows.
 
@@ -4559,11 +4559,11 @@
 
 *True by definition.* MSC 58J35 (Heat and other parabolic equation methods for PDEs on manifolds). arXiv math.SP, math.DG. Level 4: research.
 
-**Definition.** On a compact quotient of the group by a lattice, a discrete group of translations, heat flow downstairs lifts a function to the group, applies the heat operator there, and reads off the result. Because the lift is periodic, the downstairs kernel collects the group kernel from every lattice translate (our own).
+**Definition.** A lattice in a Lie group is a discrete subgroup, here one with compact quotient. The periodization of a kernel on the group is the kernel on the quotient that sums it over all lattice translates of the source point. A Rockland operator on a graded nilpotent Lie group is a left-invariant homogeneous differential operator that is injective in every nontrivial irreducible unitary representation.
 
-**Problem.** On a graded nilpotent Lie group, a positive Rockland operator of positive degree, a left-invariant homogeneous operator injective in every nontrivial irreducible unitary representation, has a smooth heat kernel. On a compact lattice quotient, its heat kernel sums the covering kernel over all lifts of the source point.
+**Problem.** On a graded nilpotent Lie group, a positive Rockland operator of positive degree has a smooth heat kernel. On a compact lattice quotient, the heat kernel of the operator is the periodization of this kernel.
 
-**How the definition helps.** Heat-kernel theory for positive Rockland operators gives a smooth, rapidly decreasing kernel at each positive time. Our own derivation splits its convolution with the periodic lift into integrals over lattice translates of one fundamental domain. Rapid decay permits summation, and uniqueness identifies the resulting kernel downstairs.
+**How the definition helps.** Heat flow on the quotient lifts a function to a periodic function on the group, applies the heat operator there, and reads off the result. Because the lift is periodic, the convolution with the group kernel splits into integrals over lattice translates of one fundamental domain (our own derivation). Heat-kernel theory for positive Rockland operators gives a smooth, rapidly decreasing kernel at each positive time. Rapid decay permits summation, and uniqueness identifies the resulting kernel downstairs.
 
 **Paper or page:** [Asymptotics and zeta functions on compact nilmanifolds](https://arxiv.org/abs/2112.01246). It says: “Kₜ(ẋ,ẏ) = ∑<sub>γ ∈ Γ</sub> pₜ(y⁻¹γx),”
 
@@ -4631,11 +4631,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds). arXiv math.AP, math.DG. Level 4: research.
 
-**Definition.** For a Hermitian leading symbol, a matrix of highest-order frequency terms equal to its conjugate transpose, with an everywhere simple eigenvalue, the eigenline bundle collects the one-dimensional complex eigenspaces over all nonzero covectors. A smooth global unit eigenvector is then a nowhere-zero section of this bundle (our own).
+**Definition.** A Hermitian leading symbol is a matrix of highest-order frequency terms, depending on a nonzero covector, that equals its conjugate transpose. Suppose one of its eigenvalues is simple at every nonzero covector. The eigenline bundle of that eigenvalue collects its one-dimensional complex eigenspaces over all nonzero covectors.
 
 **Problem.** A smooth global unit eigenvector exists exactly when the eigenline bundle has zero first Chern class, the integer cohomology class classifying complex line bundles.
 
-**How the definition helps.** A nowhere-zero section makes a line bundle trivial, so a global unit eigenvector exists exactly when the eigenline bundle is trivial (our own explanation). The classification theorem for complex line bundles turns triviality into vanishing of the first Chern class.
+**How the definition helps.** A smooth global unit eigenvector is a nowhere-zero section of the eigenline bundle (our own). A nowhere-zero section makes a line bundle trivial, so a global unit eigenvector exists exactly when the eigenline bundle is trivial (our own explanation). The classification theorem for complex line bundles turns triviality into vanishing of the first Chern class.
 
 **Paper or page:** [Topological obstructions to the diagonalisation of pseudodifferential systems](https://arxiv.org/abs/2203.16957v3). It says: “the Euler class e ∈ H²(ℂPᵐ⁻¹) of the circle bundle”
 
@@ -4649,7 +4649,7 @@
 
 *Rules out counterexamples.* MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds). arXiv math.AP. Level 4: research.
 
-**Definition.** An operator on a manifold with straight cylindrical ends is fully elliptic when two tests pass: its leading frequency symbol is invertible in every nonzero direction, and its limit operator is invertible between the corresponding regularity spaces. The limit operator is the model obtained by translating the operator back from far along each end.
+**Definition.** On a manifold with straight cylindrical ends, the limit operator of an operator is its model far along each end, obtained by translation. The operator is fully elliptic when two tests pass. Its leading frequency symbol is invertible in every nonzero direction, and its limit operator is invertible between the corresponding Sobolev spaces.
 
 **Problem.** Consider a classical operator invariant under translations far down each straight cylindrical end, up to a rapidly decaying smoothing remainder. With compact core and cross sections, it is Fredholm between the corresponding Sobolev spaces exactly when fully elliptic.
 
@@ -4667,11 +4667,11 @@
 
 *Rules out counterexamples.* MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds). arXiv math.AP. Level 4: research.
 
-**Definition.** The canonical trace density integrates the classical scalar symbol over a coordinate frequency ball, with the Fourier normalization, keeps the constant term as the radius grows, and multiplies by the coordinate volume density. Only a symbol term of degree minus the dimension disturbs this, because it adds a logarithm of the radius (our own).
+**Definition.** The canonical trace density of a classical scalar pseudodifferential operator is defined in a coordinate chart from its symbol. Integrate the symbol over a frequency ball, with the Fourier normalization, and keep the constant term as the radius grows. Then multiply by the coordinate volume density.
 
-**Problem.** For noninteger real order on a closed manifold, these local densities agree across coordinate charts. Below order minus the dimension, their integral equals the ordinary operator trace.
+**Problem.** For an operator of noninteger real order on a closed manifold, the canonical trace densities of different coordinate charts agree. Below order minus the dimension, their integral equals the ordinary operator trace.
 
-**How the definition helps.** Noninteger order excludes a homogeneous symbol term of degree minus the dimension, the only degree producing a logarithm. Such a logarithm would change the constant term under rescaling (our own explanation), and the coordinate-change theorem handles general chart changes. At sufficiently low order the frequency integral converges.
+**How the definition helps.** Noninteger order excludes a homogeneous symbol term of degree minus the dimension, the only degree that adds a logarithm of the radius (our own). Such a logarithm would change the constant term under rescaling (our own explanation), and the coordinate-change theorem handles general chart changes. At sufficiently low order the frequency integral converges.
 
 **Paper or page:** [A groupoid approach to the Wodzicki residue and the Kontsevich-Vishik trace](https://arxiv.org/abs/2312.10415v2). It says: “the Kontsevich-Vishik density of u₁ at x ∈ M is equal to Ψᵤ(x,1).”
 
@@ -4685,7 +4685,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58J40 (Pseudodifferential and Fourier integral operators on manifolds), 35H20, 35R03. arXiv math.AP, math.DG. Level 4: research.
 
-**Definition.** For vector fields satisfying Hörmander's bracket condition, the principal symbol σ̃(D, x, π) of D at x is an operator, not a number. There is one such operator for each π in a set of representations attached to x. These π are irreducible unitary representations of nilpotent Lie groups that model the fields near x.
+**Definition.** Take vector fields whose iterated brackets span every tangent space, and a differential operator D built from them. The principal symbol σ̃(D, x, π) of D at x is an operator, one for each π in a set of representations attached to x. These π are irreducible unitary representations of nilpotent Lie groups that model the fields near x.
 
 **Problem.** D is maximally hypoelliptic if and only if σ̃(D, x, π) is injective on smooth vectors for every x and every nontrivial π. Maximal hypoellipticity means that Du ∈ H̃ˢ forces u ∈ H̃ˢ⁺ᵏ, in Sobolev spaces adapted to the fields, where k is the order of D.
 
@@ -4705,7 +4705,7 @@
 
 **Definition.** A Riemannian manifold M is stochastically complete if its minimal heat kernel conserves heat: ∫<sub>M</sub> pₜ(x,y) dvol(y) = 1 for every x ∈ M and t &gt; 0. The mass loss at x and time t is the heat that has escaped, one minus this integral.
 
-**Problem.** On a complete Riemannian manifold, the mass loss governs the difference between the spectral and heat-kernel formulas for the fractional and logarithmic Laplacians, wherever both converge. On a stochastically complete manifold the formulas agree.
+**Problem.** On a complete Riemannian manifold, take the spectral and heat-kernel formulas for a fractional or logarithmic Laplacian of f, where both converge. They differ at x by f(x) times a weighted time integral of the mass loss, so they agree on a stochastically complete manifold.
 
 **How the definition helps.** At each time t, f(x) − exp(tΔ)f(x) equals ∫<sub>M</sub> pₜ(x,y)(f(x) − f(y)) dvol(y) plus f(x) times the mass loss (our own calculation). Both formulas integrate these quantities against the same weight in t, so they differ by f(x) times the weighted integral of the mass loss. This is zero when heat is conserved.
 
@@ -4739,11 +4739,11 @@
 
 *Rules out counterexamples.* MSC 58J45 (Hyperbolic equations on manifolds), 47B25, 35L05. arXiv math.AP, math.SP. Level 4: research.
 
-**Definition.** A Riemannian manifold is complete when its closed bounded sets are compact. On such a manifold, finite speed of propagation keeps waves with smooth compactly supported data smooth and compactly supported for all time.
+**Definition.** A Riemannian manifold is complete when its closed bounded sets are compact.
 
 **Problem.** On a complete Riemannian manifold M, the Laplacian on smooth compactly supported functions has exactly one self-adjoint extension in L²(M). On the incomplete half-line (0, ∞), −d²/dx² has many, one for each boundary condition at 0.
 
-**How the definition helps.** Completeness makes the smooth compactly supported functions invariant under the wave group (our own). Chernoff showed that such an invariant dense set determines the closure of the generator. On the half-line, waves reach the missing end point, where Dirichlet and each Robin condition u′(0) = βu(0) give different self-adjoint extensions (our own).
+**How the definition helps.** Waves travel at finite speed, and on a complete manifold closed bounded sets are compact, so waves with smooth compactly supported data stay compactly supported. So the smooth compactly supported functions are invariant under the wave group (our own). Chernoff showed that such an invariant dense set determines the closure of the generator. On the half-line, waves reach the missing end point, where Dirichlet and each Robin condition u′(0) = βu(0) give different self-adjoint extensions (our own).
 
 **Paper or page:** [Logarithmic Laplacian on General Riemannian Manifolds](https://arxiv.org/abs/2506.19311). It says: “If (M,g) is complete, the operator −Δ defined on C∞c(M) is essentially self-adjoint”
 
@@ -4775,9 +4775,9 @@
 
 *True by definition.* MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds). arXiv math.SP, math.DG. Level 4: research.
 
-**Definition.** On an infinite cone, the Friedrichs Laplacian is the nonnegative self-adjoint operator of the gradient energy. Its form domain is the completion of smooth functions supported away from the tip in the norm √(‖u‖² + ‖∇u‖²), with L² norms. A dilation that keeps ‖u‖ multiplies ‖∇u‖² by a constant, so it maps this completion onto itself (our own).
+**Definition.** On an infinite cone, the Friedrichs Laplacian is the nonnegative self-adjoint operator associated with the gradient energy ‖∇u‖². Its form domain is the completion of smooth functions supported away from the tip in the norm √(‖u‖² + ‖∇u‖²), with L² norms.
 
-**Problem.** On an exact infinite cone, every radial dilation, normalized to preserve the L² norm, preserves the Friedrichs operator domain. For dilation U that evaluates functions at radius ρr, the Laplacian satisfies ΔU = ρ²UΔ.
+**Problem.** On an exact infinite cone, every radial dilation, normalized to preserve the L² norm, preserves the domain of the Friedrichs Laplacian. For dilation U that evaluates functions at radius ρr, the Laplacian satisfies ΔU = ρ²UΔ.
 
 **How the definition helps.** Dilation by ρ keeps the L² norm and multiplies the energy by ρ² (our own calculation). So it preserves the form domain and scales the form by ρ². The theorem that associates an operator with a closed form turns this into invariance of the operator domain and ΔU = ρ²UΔ.
 
@@ -4801,7 +4801,7 @@
 
 **Paper or page:** [Compact polyhedral surfaces of an arbitrary genus and determinants of Laplacians](https://arxiv.org/abs/0906.0717). It says: “Let Δ be the Friedrichs extension of the Laplacian defined on functions from C∞₀(𝒳 ∖ {P₁,…,Pₙ}).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Wave traces are singular only at lengths of closed geodesics
 
@@ -4809,11 +4809,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58J50 (Spectral problems; spectral geometry; scattering theory on manifolds), 58J40, 35P20. arXiv math.AP, math.SP. Level 4: research.
 
-**Definition.** The wave trace S(t) = ∑ⱼ exp(−itλⱼ) is the trace of the wave group exp(−it√Δ), where λⱼ² are the Laplace eigenvalues of a compact manifold. That group is a Fourier integral operator, an operator given by an oscillatory integral. Its canonical relation, the map it induces on covectors, is the graph of the geodesic flow at time t.
+**Definition.** The wave trace S(t) = ∑ⱼ exp(−itλⱼ) is the trace of the wave group exp(−it√Δ), where λⱼ² are the Laplace eigenvalues of a compact manifold.
 
-**Problem.** Duistermaat–Guillemin: S(t) is smooth away from 0 and from plus or minus the lengths of closed geodesics. For nondegenerate closed geodesics of length T, the singularity at T has a leading term computed from their Poincaré maps and Maslov indices.
+**Problem.** The wave trace S(t) is smooth away from 0 and from plus or minus the lengths of closed geodesics (Duistermaat–Guillemin). For nondegenerate closed geodesics of length T, the singularity at T has a leading term computed from their Poincaré maps and Maslov indices.
 
-**How the definition helps.** The trace restricts the Schwartz kernel to the diagonal and integrates, so singularities appear only at times when the flow has fixed points (our own). Those times are the lengths of closed geodesics (our own). Nondegeneracy makes the fixed-point set clean, so stationary phase gives the leading term (our own).
+**How the definition helps.** The wave group is a Fourier integral operator, and the map it induces on covectors is the geodesic flow at time t. The trace restricts the Schwartz kernel to the diagonal and integrates, so singularities appear only at times when the flow has fixed points (our own). Those times are the lengths of closed geodesics (our own). Nondegeneracy makes the fixed-point set clean, so stationary phase gives the leading term (our own).
 
 **Paper or page:** [Steklov isospectrality of conformal metrics](https://arxiv.org/abs/2501.15535v2). It says: “S(t):=Tr(U(t)) is a tempered distribution on ℝ admitting an isolated singularity in t=T given by a Lagrangian distribution e<sub>T</sub> with Suppsing(e<sub>T</sub>)={T}”
 
@@ -4827,7 +4827,7 @@
 
 *Rules out counterexamples.* MSC 58J51 (Relations between spectral theory and ergodic theory, e.g., quantum unique ergodicity), 81Q50, 58J40. arXiv math.AP, math.SP. Level 4: research.
 
-**Definition.** A subsequence of eigenvalues has density one when the proportion of the first N eigenvalues that it contains tends to 1. Eigenfunctions φⱼ equidistribute when (Op(a)φⱼ, φⱼ) tends to the average of a's principal symbol over unit covectors, for every Op(a) of order zero.
+**Definition.** A subsequence of eigenvalues has density one when the proportion of the first N eigenvalues that it contains tends to 1. Eigenfunctions φⱼ equidistribute when (Op(a)φⱼ, φⱼ) tends to the average of a's principal symbol over unit covectors, for every order-zero pseudodifferential operator Op(a).
 
 **Problem.** Quantum ergodicity theorem: if the geodesic flow of a compact Riemannian manifold is ergodic, then a density-one subsequence of any orthonormal Laplace eigenbasis equidistributes. Shnirelman, Zelditch and Colin de Verdière proved it.
 
@@ -4849,9 +4849,9 @@
 
 *Rules out counterexamples.* MSC 58J52 (Determinants and determinant bundles, analytic torsion). arXiv math-ph. Level 4: research.
 
-**Definition.** The bounding spin structure on a circle is the one that extends across a disk, so spinor fields change sign after one turn. Use it on the base circle when you pull a family of spin Dirac operators back around a loop.
+**Definition.** The bounding spin structure on a circle is the one that extends across a disk. Its spinor fields are antiperiodic: they change sign after one turn. The reduced eta invariant ξ of a Dirac operator is half its regularized signed eigenvalue count plus half its kernel dimension.
 
-**Problem.** For closed even-dimensional spin fibers, transport around the loop in the inverse determinant line equals the limiting phase exp(2πiξ) as the circle stretches. Here ξ is half the regularized signed eigenvalue count plus half the kernel dimension on the total space.
+**Problem.** Pull a family of spin Dirac operators with closed even-dimensional fibers back around a loop, and give the base circle the bounding spin structure. Transport around the loop in the inverse determinant line is the limit of exp(2πiξ) on the total space as the circle stretches.
 
 **How the definition helps.** The bounding spin structure supplies the sign that the parity of the fiber index would otherwise contribute (our own explanation). For a constant family whose fiber is one positive point, periodic spinors give phase −1 and antiperiodic spinors give the correct value 1. Dai and Freed identify the antiperiodic phase with holonomy.
 
@@ -4868,7 +4868,7 @@
 
 *Rules out counterexamples.* MSC 58J52 (Determinants and determinant bundles, analytic torsion). arXiv math.DG. Level 4: research.
 
-**Definition.** Finski’s torsion first regularizes the heat trace: remove zero modes and subtract, for each cusp, one third of the contribution of the thrice-punctured sphere, a model with three cusps. Let ζ be the gamma-normalized continued Mellin transform of this trace. The torsion is exp(−ζ′(0)/2) times one cube root of the model’s Takhtajan–Zograf torsion per cusp.
+**Definition.** Finski’s torsion regularizes the heat trace: remove zero modes and subtract, for each cusp, one third of the contribution of the thrice-punctured sphere. Let ζ be the gamma-normalized continued Mellin transform of this trace. The torsion is exp(−ζ′(0)/2) times, for each cusp, one cube root of the Takhtajan–Zograf torsion of that sphere.
 
 **Problem.** For the trivial line on a complete finite-area hyperbolic surface with cusps and scalar curvature −1, Finski’s torsion equals the Takhtajan–Zograf torsion from closed geodesics.
 
@@ -4887,7 +4887,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 58J52 (Determinants and determinant bundles, analytic torsion). arXiv math-ph. Level 4: research.
 
-**Definition.** Pull a spin family back along a path and form its cylinder. Reduced eta is half the regularized signed eigenvalue count plus half the kernel dimension. Its exponential, for this cylinder, is a linear map between the inverse determinant lines at the two ends.
+**Definition.** Pull a family of closed spin manifolds back along a path to get a cylinder, a manifold with two boundary ends. The reduced eta invariant is half the regularized signed eigenvalue count plus half the kernel dimension. The cylinder map is the exponentiated reduced eta invariant of this cylinder, a linear map between the inverse determinant lines at the two ends.
 
 **Problem.** For a smooth geometric family of closed even-dimensional spin manifolds, the cylinder map tends to Bismut–Freed parallel transport as the path metric stretches. The path is constant near its ends.
 
@@ -4924,7 +4924,7 @@
 
 *True by definition.* MSC 58J52 (Determinants and determinant bundles, analytic torsion), 58J20. arXiv math.DG, math-ph. Level 4: research.
 
-**Definition.** For an index-zero Cauchy–Riemann operator D on a closed Riemann surface, the determinant line is (det ker D)\* ⊗ det coker D, where det is the top exterior power. Locally a smooth family reduces to square matrices that are invertible exactly where D is (our own). The determinant section is the determinant of that matrix.
+**Definition.** Let D be an index-zero Cauchy–Riemann operator on a closed Riemann surface. Its determinant line is (det ker D)\* ⊗ det coker D, where det is the top exterior power. In a smooth family, the determinant section is locally the determinant of a square matrix to which the family reduces.
 
 **Problem.** The determinant section vanishes precisely where an operator in the family is not invertible.
 
@@ -4942,11 +4942,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 58J52 (Determinants and determinant bundles, analytic torsion), 58J50. arXiv math.SP, math.DG. Level 4: research.
 
-**Definition.** Analytic torsion is the product over form degrees p of Dₚ<sup>(−(−1)ᵖp/2)</sup>. Here Dₚ = exp(−ζₚ′(0)) is the zeta-regularized determinant of the degree-p Laplacian on its positive eigenvalues. The Hodge star gives degrees p and n − p the same spectrum, so Dₚ = Dₙ₋ₚ (our own).
+**Definition.** Analytic torsion is the product over form degrees p of Dₚ<sup>(−(−1)ᵖp/2)</sup>. Here Dₚ = exp(−ζₚ′(0)) is the zeta-regularized determinant of the degree-p Laplacian, and ζₚ(s) is the sum of λ⁻ˢ over its positive eigenvalues λ, analytically continued.
 
 **Problem.** On a closed oriented Riemannian manifold of even dimension, the analytic torsion of the ordinary differential forms equals one.
 
-**How the definition helps.** In even dimension n, pairing p with n − p replaces each weight (−1)ᵖp by its average (−1)ᵖn/2 (our own calculation). So log torsion is a multiple of ∑(−1)ᵖ log Dₚ. On each positive eigenvalue the eigenspaces form an exact sequence under exterior differentiation, so this alternating sum is zero.
+**How the definition helps.** The Hodge star gives degrees p and n − p the same spectrum, so Dₚ = Dₙ₋ₚ (our own). In even dimension n, pairing p with n − p replaces each weight (−1)ᵖp by its average (−1)ᵖn/2 (our own calculation). So log torsion is a multiple of ∑(−1)ᵖ log Dₚ. On each positive eigenvalue the eigenspaces form an exact sequence under exterior differentiation, so this alternating sum is zero.
 
 **nLab:** [analytic torsion](https://ncatlab.org/nlab/show/analytic+torsion). It says: “given by a product of powers of the functional determinants”
 
@@ -4960,7 +4960,7 @@
 
 *True by definition.* MSC 58J52 (Determinants and determinant bundles, analytic torsion), 47A53. arXiv math.DG, math.FA. Level 4: research.
 
-**Definition.** Let D: H₀ → H₁ be a Fredholm operator, and let F ⊂ H₁ be a finite-dimensional subspace with im D + F = H₁. The exact sequence 0 → ker D → D⁻¹(F) → F → coker D → 0 gives a canonical isomorphism det D ≅ Λᵗᵒᵖ D⁻¹(F) ⊗ (Λᵗᵒᵖ F)\*. So the determinant line can be defined from the finite-dimensional map D⁻¹(F) → F.
+**Definition.** The determinant line of a Fredholm operator D: H₀ → H₁ is det D = Λᵗᵒᵖ ker D ⊗ (Λᵗᵒᵖ coker D)\*. Let F ⊂ H₁ be a finite-dimensional subspace with im D + F = H₁. The exact sequence 0 → ker D → D⁻¹(F) → F → coker D → 0 gives a canonical isomorphism det D ≅ Λᵗᵒᵖ D⁻¹(F) ⊗ (Λᵗᵒᵖ F)\*.
 
 **Problem.** For a continuous family of Fredholm operators Dₜ over X, the determinant lines det Dₜ form a locally trivial line bundle. This holds even where the dimension of ker Dₜ jumps.
 
@@ -4996,7 +4996,7 @@
 
 *True by definition.* MSC 58J52 (Determinants and determinant bundles, analytic torsion). arXiv math-ph. Level 4: research.
 
-**Definition.** Below a positive gap in the squared Dirac spectrum, take the dual top exterior power of the positive-chirality spinor space. Join these local lines by the Pfaffian of each intervening skew block. The Pfaffian of a skew matrix squares to its determinant, so the joined line is a square root of the determinant line (our own).
+**Definition.** The Pfaffian of a skew matrix is a polynomial in its entries whose square is the determinant. Locally, the Pfaffian line is the dual top exterior power of the positive-chirality spinor space below a positive gap in the squared Dirac spectrum. The local lines for two gaps are joined by the Pfaffian of the skew block between them.
 
 **Problem.** For spin fibers of dimension 8k + 2 with real twisting bundle, the resulting Pfaffian line squares canonically to the determinant line. In index zero, its canonical section squares to the determinant section.
 
@@ -5014,11 +5014,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58J52 (Determinants and determinant bundles, analytic torsion). arXiv math-ph. Level 4: research.
 
-**Definition.** A self-adjoint Dirac operator D has quaternionic symmetry if an antiunitary J commutes with D and J² = −I. Then every eigenspace has even complex dimension (our own). Its reduced eta modulo two is ξ = (η(D) + dimℂ ker D)/2 in ℝ/2ℤ.
+**Definition.** A self-adjoint Dirac operator D has quaternionic symmetry if an antiunitary J commutes with D and J² = −I. Its reduced eta modulo two is ξ = (η(D) + dimℂ ker D)/2 in ℝ/2ℤ, where η(D) is the regularized count of positive minus negative eigenvalues.
 
-**Problem.** For closed spin fibers of dimension 8k + 2 with real twisting bundle, transport around a loop in the Pfaffian line equals the limiting exp(−πiξ). Compute ξ on the total space as the base circle stretches, using the spin structure that extends across a disk.
+**Problem.** For closed spin fibers of dimension 8k + 2 with real twisting bundle, transport around a loop in the Pfaffian line equals the limiting exp(−πiξ). Here ξ is computed on the total space as the base circle stretches, with the spin structure on the circle that extends across a disk.
 
-**How the definition helps.** Eigenvalues cross zero in pairs, so ξ changes by even integers and exp(−πiξ) is well defined (our own explanation). Freed’s holonomy theorem identifies this phase with transport in the canonical square root of the determinant line.
+**How the definition helps.** The symmetry J makes every eigenspace of D have even complex dimension (our own). So eigenvalues cross zero in pairs, ξ changes by even integers, and exp(−πiξ) is well defined (our own explanation). Freed’s holonomy theorem identifies this phase with transport in the canonical square root of the determinant line.
 
 **nLab:** [Pfaffian line bundle](https://ncatlab.org/nlab/show/Pfaffian+line+bundle). It says: “this has a canonical square root line bundle, the Pfaffian line bundle.”
 
@@ -5068,7 +5068,7 @@
 
 *True by definition.* MSC 58J52 (Determinants and determinant bundles, analytic torsion), 14C40, 14H10. arXiv math.AG, math.DG. Level 4: research.
 
-**Definition.** For a holomorphic bundle E on a compact Riemann surface, the Dolbeault operator ∂̄<sub>E</sub> has kernel H⁰(E) and cokernel H¹(E). So its determinant line is det H⁰(E) ⊗ (det H¹(E))\*, the determinant of cohomology.
+**Definition.** Let E be a holomorphic bundle on a compact Riemann surface. The Quillen determinant line of E is the determinant line of the Dolbeault operator ∂̄<sub>E</sub>: the top exterior power of its kernel, tensor the dual of that of its cokernel. The determinant of cohomology of E is det H⁰(E) ⊗ (det H¹(E))\*, where det is the top exterior power.
 
 **Problem.** For a holomorphic family of curves π: 𝒞 → S with a bundle E on 𝒞, the Quillen determinant line bundle is det Rπ\_\*E. By Grothendieck–Riemann–Roch, its first Chern class is the codimension-one part of π\_\*(ch(E) td(T\_π)), with T\_π the relative tangent bundle.
 
@@ -5176,7 +5176,7 @@
 
 *True by definition.* MSC 58K05 (Critical points of functions and mappings on manifolds). arXiv math.DG. Level 4: research.
 
-**Definition.** A stratification divides a closed set into locally finitely many smooth strata, whose boundaries consist of lower strata. Whitney condition A requires that, at points of a higher stratum approaching a lower one, every limit of tangent planes contains the lower tangent space. So transversality to a lower stratum passes to nearby points of higher strata (our own).
+**Definition.** A stratification divides a closed set into locally finitely many smooth strata, whose boundaries consist of lower strata. Whitney condition A requires that, at points of a higher stratum approaching a lower one, every limit of tangent planes contains the lower tangent space.
 
 **Problem.** For a compact source, smooth maps whose order-k jets meet every stratum transversely form an open set in the smooth topology. Here the stratified set lies in the space of jets, which record values and derivatives through order k, and satisfies Whitney condition A.
 
@@ -5212,15 +5212,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 58K40 (Classification; finite determinacy of map germs). arXiv math.CV. Level 4: research.
 
-**Definition.** The local algebra of a holomorphic map germ is the ring of holomorphic function germs at the source origin modulo the ideal generated by the map’s components. Contact equivalence changes source coordinates and multiplies the components by an invertible matrix of holomorphic functions. The matrix only changes the generators of the ideal.
+**Definition.** The local algebra of a holomorphic map germ is the ring of holomorphic function germs at the source origin modulo the ideal of its components. Contact equivalence changes source coordinates and multiplies the components by an invertible matrix of holomorphic functions.
 
 **Problem.** For finitely determined germs with fixed source and target dimensions, contact equivalence is equivalent to isomorphism of their local complex algebras. Finite determinacy means derivatives through some finite order determine the contact class.
 
-**How the definition helps.** A contact change keeps the ideal up to the coordinate change, so it induces an isomorphism of local algebras (our own explanation). Mather’s theorem supplies the converse, recovering the contact class from the algebra.
+**How the definition helps.** An invertible matrix only changes the generators of the ideal, so a contact change keeps the ideal up to the coordinate change (our own explanation). It therefore induces an isomorphism of local algebras (our own explanation). Mather’s theorem supplies the converse, recovering the contact class from the algebra.
 
 **Paper or page:** [Multiple-point residue formulas for holomorphic maps](https://arxiv.org/abs/2112.15502v1). It says: “Hence two finitely determined map germs are K-equivalent if and only if their local algebras (or equivalently, their quotient algebras) are isomorphic.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite determinacy makes equivalence smooth
 
@@ -5236,7 +5236,7 @@
 
 **nLab:** [jet bundle](https://ncatlab.org/nlab/show/jet+bundle). It says: “where two germs are considered equivalent if their first k partial derivatives at x coincide.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Immersed lifts distinguish cuspidal edges
 
@@ -5252,7 +5252,7 @@
 
 **Paper or page:** [Null surfaces of pseudo-spherical spacelike framed curves in the anti-de Sitter 3-space](https://arxiv.org/abs/2305.04230v1). It says: “The germ of f at p is locally diffeomorphic to the cuspidal edge if and only if ξ(s₀) is transversal to c′(s₀)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Stable germs need only contact equivalence
 
@@ -5268,7 +5268,7 @@
 
 **Paper or page:** [Unfoldings of maps, the first results on stable maps, and results of Mather-Yau/Gaffney-Hauser type in arbitrary characteristic](https://arxiv.org/abs/2209.05071v1). It says: “Two stable maps are 𝒜-equivalent iff they are 𝒦-equivalent.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Contact directions count stable parameters
 
@@ -5276,7 +5276,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 58K60 (Deformation of singularities), 58K25, 58K40. arXiv math.DG. Level 4: research.
 
-**Definition.** For a smooth map germ f, take vector-valued germs along f and remove three kinds of variation: source derivatives df(X), vectors with entries in the ideal of the components of f, and constant target vectors. Call the resulting real vector space N. It lists the changes that neither coordinate changes nor target translations can absorb (our own).
+**Definition.** For a smooth map germ f, the space N is a quotient of the vector-valued germs along f. It removes three kinds of variation: derivatives df(X) along source vector fields X, vectors with entries in the ideal of f’s components, and constant vectors. So N holds the changes that neither coordinate changes nor target translations can absorb (our own).
 
 **Problem.** If the quotient by the first two kinds of variations is finite-dimensional, dim N is the least parameter count for a stable unfolding. Such an unfolding includes its parameters among its outputs and absorbs small perturbations by source and target coordinate changes locally.
 
@@ -5294,11 +5294,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 58K60 (Deformation of singularities), 58K40. arXiv math.AG. Level 4: research.
 
-**Definition.** For a formal map germ f at zero over ℂ, quotient the vector-valued series along f by all df(X) + Y ∘ f. Here X and Y are formal source and target vector fields, constants included. An unfolding is infinitesimally versal if its parameter derivatives at f span this quotient, the directions that coordinate changes cannot absorb.
+**Definition.** For a formal map germ f at zero over ℂ, quotient the vector-valued series along f by all df(X) + Y ∘ f. Here X and Y are formal source and target vector fields, constants included. An unfolding, a family of maps through f, is infinitesimally versal if its parameter derivatives at f span this quotient.
 
 **Problem.** If the quotient has finite dimension, its dimension is the minimum number of parameters for formal versality. Formal versality means every formal family of the map comes from parameter substitution and parameter-dependent source and target coordinate changes.
 
-**How the definition helps.** Spanning a space of dimension d needs at least d parameter derivatives (our own explanation). Adding d independent parameters times basis representatives attains that count, by the formal versality theorem.
+**How the definition helps.** The quotient holds the directions that coordinate changes cannot absorb, and spanning a space of dimension d needs at least d parameter derivatives (our own explanation). Adding d independent parameters times basis representatives attains that count, by the formal versality theorem.
 
 **Paper or page:** [Unfoldings of maps, the first results on stable maps, and results of Mather-Yau/Gaffney-Hauser type in arbitrary characteristic](https://arxiv.org/abs/2209.05071v1). It says: “is the minimal number of parameters in a 𝒢-versal unfolding.”
 
@@ -5320,7 +5320,7 @@
 
 **Paper or page:** [Multiple-point residue formulas for holomorphic maps](https://arxiv.org/abs/2112.15502v1). It says: “If Ψ̂ is an unfolding of Ψ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Universal jet classes pull back
 
@@ -5336,4 +5336,4 @@
 
 **Paper or page:** [Thom polynomials for singularities of maps](https://arxiv.org/abs/2502.16727v2). It says: “where W(s):=s⁻¹(W(E)) and ρ: M → BG is the classifying map”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.

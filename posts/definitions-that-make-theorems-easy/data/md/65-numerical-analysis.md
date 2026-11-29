@@ -6,13 +6,13 @@
 
 **Definition.** A cubic Hermite spline uses a polynomial of degree at most three between each pair of neighboring nodes. At each node, both adjoining pieces take the same prescribed value and the same prescribed slope.
 
-**Problem.** The pieces form a continuously differentiable interpolant of the given values and slopes.
+**Problem.** Every cubic Hermite spline is continuously differentiable and interpolates the given values and slopes.
 
 **How the definition helps.** Equal values at each node join the pieces, and equal slopes join their derivatives, so no corner can form (our own argument). Each piece exists by the two-node Hermite interpolation theorem.
 
 **Wikipedia:** [Cubic Hermite spline](https://en.wikipedia.org/wiki/Cubic_Hermite_spline). It says: “The resulting spline will be continuous and will have continuous first derivative.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Centering Simpson’s interpolant makes the cubic term cancel
 
@@ -28,7 +28,7 @@
 
 **Wikipedia:** [Simpson's rule](https://en.wikipedia.org/wiki/Simpson%27s_rule). It says: “The approximate equality in the rule becomes exact if f is a polynomial up to and including 3rd degree.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Integrating the interpolant gives exactness on low degree polynomials
 
@@ -44,7 +44,7 @@
 
 **Wikipedia:** [Newton–Cotes formulas](https://en.wikipedia.org/wiki/Newton%E2%80%93Cotes_formulas). It says: “The weights can be computed as the integral of Lagrange basis polynomials.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Treating a residual as a data change gives exact backward error
 
@@ -52,7 +52,7 @@
 
 *True by definition. Confidence: medium.* MSC 65F35 (Numerical computation of matrix norms, conditioning, scaling). arXiv math.NA. Level 1: early undergraduate.
 
-**Definition.** For a proposed solution v of Ax = b, the absolute right-side backward error is the smallest norm, in a chosen vector norm, of a change to b alone that makes v an exact solution.
+**Definition.** Let v be a proposed solution of Ax = b, and fix a vector norm. The absolute right-side backward error of v is the smallest norm of a change to b alone that makes v an exact solution.
 
 **Problem.** For a computed vector v and any vector norm, the absolute right-side backward error equals ‖b − Av‖.
 
@@ -60,7 +60,7 @@
 
 **Wikipedia:** [Residual (numerical analysis)](https://en.wikipedia.org/wiki/Residual_%28numerical_analysis%29). It says: “If the exact value of x is not known, the residual can be computed, whereas the error cannot.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Sign brackets certify bisection error
 
@@ -76,7 +76,7 @@
 
 **Wikipedia:** [Bisection method](https://en.wikipedia.org/wiki/Bisection_method). It says: “Once the process starts, the signs at the left and right ends of the interval remain the same for all iterations.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Romberg estimates as extrapolation to zero cancel the leading error terms
 
@@ -84,9 +84,9 @@
 
 *True by definition. Confidence: medium.* MSC 65B05 (Extrapolation to the limit, deferred corrections), 65D32. arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** Fit a polynomial p of degree at most k through the trapezoidal estimates as a function of the squared spacing, p(hᵢ²) = T(hᵢ), for k + 1 distinct positive spacings hᵢ. The Romberg estimate is p(0), the value at zero spacing.
+**Definition.** Let T(h) be the trapezoidal estimate of an integral with spacing h. For k + 1 distinct positive spacings hᵢ, let p be the polynomial of degree at most k with p(hᵢ²) = T(hᵢ). The Romberg estimate is p(0), the value at zero spacing.
 
-**Problem.** Suppose T(h) = I + c₁h² + … + cₖh²ᵏ + O(h²ᵏ⁺²), where I is the integral. Take spacings h₀, …, hₖ that are fixed distinct multiples of h. Then the Romberg estimate differs from I by O(h²ᵏ⁺²).
+**Problem.** Suppose T(h) = I + c₁h² + … + cₖh²ᵏ + O(h²ᵏ⁺²) for the integral I, and the spacings are fixed distinct multiples of h. Then the Romberg estimate differs from I by O(h²ᵏ⁺²).
 
 **How the definition helps.** Interpolation reproduces the polynomial part I + c₁h² + … + cₖh²ᵏ exactly, and its value at zero is I (our own). Fixed spacing ratios give fixed interpolation weights, so the weighted remainders stay O(h²ᵏ⁺²) (our own). Neville's algorithm computes this same value recursively.
 
@@ -102,7 +102,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 65B15 (Euler-Maclaurin formula in numerical analysis), 41A60. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Start from the sawtooth P₁(x), the fractional part of x minus ½. For j ≥ 2, Pⱼ is the continuous period-one function with mean zero and derivative jPⱼ₋₁ between consecutive integers, a periodic antiderivative of the previous one.
+**Definition.** The periodized Bernoulli polynomials Pⱼ start from the sawtooth P₁(x), the fractional part of x minus ½. For j ≥ 2, Pⱼ is the continuous period-one function with mean zero and derivative jPⱼ₋₁ between consecutive integers.
 
 **Problem.** Suppose m&lt;n are integers and f has 2p continuous derivatives on \[m,n\], with p≥1. Writing \[g\]=g(n)−g(m), Euler–Maclaurin gives f(m+1)+⋯+f(n) = ∫ₘⁿ f(x)dx+\[f\]/2+∑ⱼ₌₁ᵖ P₂ⱼ(0)\[f⁽²ʲ⁻¹⁾\]/(2j)!−∫ₘⁿ P₂ₚ(x)f⁽²ᵖ⁾(x)dx/(2p)!.
 
@@ -112,7 +112,7 @@
 
 **Paper or page:** [The Leray transform: distinguished measures, symmetries and polygamma inequalities](https://arxiv.org/abs/2401.17490v3). It says: “P₁(x) = B₁(x−⌊x⌋), B₁(x) = x−½ is the first Bernoulli polynomial”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Adding the evaluation point makes interpolation error one Newton term
 
@@ -120,15 +120,15 @@
 
 *True by definition.* MSC 65D05 (Numerical interpolation). arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** For k distinct nodes, the divided difference is the coefficient of degree k − 1 in their interpolating polynomial, including when it is zero. Adding a node to the Newton form adds just one term: this new coefficient times the product of x minus each old node.
+**Definition.** The divided difference of f at k distinct nodes is the coefficient of xᵏ⁻¹ in the polynomial of degree below k that interpolates f there.
 
-**Problem.** Let p interpolate f at n distinct nodes with degree less than n. Suppose x differs from the nodes and f has n continuous derivatives on an interval containing them and x. Then f(x) − p(x) equals f⁽ⁿ⁾(ξ) ∕ n! times the product of x minus each node, for some interior ξ.
+**Problem.** Let p of degree below n interpolate f at n distinct nodes in an interval where f has n continuous derivatives. For each other point x of the interval, f(x) − p(x) equals f⁽ⁿ⁾(ξ)/n! times the product of x minus each node, for some ξ there.
 
-**How the definition helps.** Treat x as an extra node: the new interpolant is p plus one Newton term and equals f at x, so f(x) − p(x) is that term (our own). The mean value theorem for divided differences turns its coefficient into f⁽ⁿ⁾(ξ)/n! for some ξ between the outermost points.
+**How the definition helps.** Let q interpolate f at the nodes and at x, so q − p has degree at most n and vanishes at the n nodes (our own). So q(t) − p(t) is the divided difference at all n + 1 points times the product of t minus each node (our own). At t = x this is f(x) − p(x), because q(x) = f(x). The mean value theorem for divided differences turns the coefficient into f⁽ⁿ⁾(ξ)/n! for some ξ between the outermost points.
 
 **Wikipedia:** [Divided differences](https://en.wikipedia.org/wiki/Divided_differences). It says: “f\[x₀, …, xₙ\] = f⁽ⁿ⁾(ξ) ∕ n!”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting derivative data as repeated zeros makes Hermite interpolation unique
 
@@ -136,15 +136,15 @@
 
 *True by definition.* MSC 65D05 (Numerical interpolation). arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** Hermite interpolation counts a node of multiplicity m as m conditions, the value and the first m − 1 derivatives, so two interpolants differ by a polynomial with a zero of multiplicity m there. With N conditions in total, the interpolating polynomial must have degree less than N.
+**Definition.** Hermite interpolation prescribes, at a node of multiplicity m, the value and the first m − 1 derivatives of a polynomial, which is m conditions. With N conditions in total, the Hermite interpolating polynomial must have degree less than N.
 
 **Problem.** Any such derivative data at distinct real nodes determine exactly one Hermite interpolating polynomial.
 
-**How the definition helps.** The difference of two interpolants has degree below N but N zeros counted with multiplicity, so it is zero (our own). The linear map from coefficients to data is therefore injective, and since both spaces have dimension N it is also onto.
+**How the definition helps.** Two interpolants agree in value and in the first m − 1 derivatives at each node, so their difference has a zero of multiplicity m there. The difference has degree below N but N zeros counted with multiplicity, so it is zero (our own). The linear map from coefficients to data is therefore injective, and since both spaces have dimension N it is also onto.
 
 **Wikipedia:** [Hermite interpolation](https://en.wikipedia.org/wiki/Hermite_interpolation). It says: “A theorem, commonly known as the Hermite interpolation theorem, asserts the existence and uniqueness of the resulting polynomial.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Divided differences as leading coefficients are symmetric in the nodes
 
@@ -160,7 +160,7 @@
 
 **Wikipedia:** [Divided differences](https://en.wikipedia.org/wiki/Divided_differences). It says: “Divided differences are symmetric”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Falling factorials make Newton’s forward interpolation triangular
 
@@ -168,15 +168,15 @@
 
 *True by definition.* MSC 65D05 (Numerical interpolation), 39A70. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The normalized falling factorials F₀(x) = 1 and Fₖ(x) = x(x−1)⋯(x−k+1)/k! play the role of powers for the forward difference Δf(x) = f(x+1) − f(x). One difference shifts the index down, ΔFₖ = Fₖ₋₁, and Fₖ(0) = 0 for k ≥ 1 (our own).
+**Definition.** The normalized falling factorials are F₀(x) = 1 and Fₖ(x) = x(x−1)⋯(x−k+1)/k! for k ≥ 1. The forward difference is Δf(x) = f(x+1) − f(x).
 
 **Problem.** For data f(0), …, f(m), the unique interpolating polynomial of degree at most m has coefficient Δᵏf(0) on Fₖ for each k ≤ m.
 
-**How the definition helps.** Applying Δ k times and evaluating at zero keeps only the coefficient of Fₖ, since every other basis term then vanishes at zero (our own). Interpolation at the distinct points 0, …, m supplies existence and uniqueness.
+**How the definition helps.** One difference shifts the index down, ΔFₖ = Fₖ₋₁, and Fₖ(0) = 0 for k ≥ 1 (our own). So applying Δ k times and evaluating at zero keeps only the coefficient of Fₖ, since every other basis term then vanishes at zero (our own). Interpolation at the distinct points 0, …, m supplies existence and uniqueness.
 
 **nLab:** [falling factorial](https://ncatlab.org/nlab/show/falling+factorial). It says: “it is the falling factorial xᵏ̲ that plays a role analogous to the ordinary power xᵏ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normalizing barycentric weights removes apparent poles from interpolation
 
@@ -184,11 +184,11 @@
 
 *True by definition.* MSC 65D05 (Numerical interpolation). arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** For distinct nodes, let ω(x) be the product of x − t over all nodes t, and give node t the weight w(t) = 1/ω′(t). The barycentric interpolant divides the sum of f(t)w(t)/(x − t) by the sum of w(t)/(x − t). Each term ω(x)w(t)/(x − t) is the Lagrange basis polynomial of t, equal to one at t and zero at the other nodes (our own).
+**Definition.** For distinct nodes, let ω(x) be the product of x − t over all nodes t, and give node t the weight w(t) = 1/ω′(t). The barycentric interpolant divides the sum of f(t)w(t)/(x − t) by the sum of w(t)/(x − t).
 
-**Problem.** Away from the nodes, the barycentric quotient equals the Lagrange interpolating polynomial. At a node its limit equals the prescribed value there.
+**Problem.** Away from the nodes, the barycentric interpolant equals the Lagrange interpolating polynomial. At a node its limit equals the prescribed value there.
 
-**How the definition helps.** Multiplying both sums by ω therefore gives the Lagrange polynomial on top and the sum of the basis polynomials, which is one by uniqueness of interpolation, below. So the quotient is the Lagrange polynomial away from the nodes, and continuity gives the stated limits.
+**How the definition helps.** Each term ω(x)w(t)/(x − t) is the Lagrange basis polynomial of t, equal to one at t and zero at the other nodes (our own). Multiplying both sums by ω therefore gives the Lagrange polynomial on top and the sum of the basis polynomials below. That sum is one, by uniqueness of interpolation. So the barycentric interpolant is the Lagrange polynomial away from the nodes, and continuity gives the stated limits.
 
 **Wikipedia:** [Lagrange polynomial](https://en.wikipedia.org/wiki/Lagrange_polynomial). It says: “This is called the second form or true form of the barycentric interpolation formula.”
 
@@ -210,7 +210,7 @@
 
 **Wikipedia:** [Newton polynomial](https://en.wikipedia.org/wiki/Newton_polynomial). It says: “The unique interpolating polynomial can alternatively be constructed using Lagrange polynomials as an alternative basis”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### De Casteljau's definition keeps Bézier curves inside the control points' convex hull
 
@@ -226,7 +226,7 @@
 
 **Wikipedia:** [Bézier curve](https://en.wikipedia.org/wiki/B%C3%A9zier_curve). It says: “The convex hull of the Bézier polygon contains the Bézier curve.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### De Casteljau’s triangle gives exact subdivisions
 
@@ -234,15 +234,15 @@
 
 *True by definition.* MSC 65D17 (Computer-aided design (modeling of curves and surfaces)). arXiv math.NA, cs.NA. Level 2: later undergraduate.
 
-**Definition.** Run de Casteljau's algorithm at parameter s, replacing each adjacent pair P, Q by (1−s)P + sQ, and stack the rows into a triangle with the control points on top. Subdivision uses the left edge, read downward, and the right edge, read upward, as two new control lists.
+**Definition.** De Casteljau's algorithm at parameter s replaces each adjacent pair P, Q of control points by (1−s)P + sQ, row after row. The de Casteljau triangle stacks these rows, with the control points on top. Subdivision uses its left edge, read downward, and its right edge, read upward, as two new control lists.
 
 **Problem.** The new Bézier curves reproduce the original on \[0,s\] and \[s,1\], with each parameter rescaled to \[0,1\].
 
-**How the definition helps.** Each left edge point is a value of the Bézier blossom, the symmetric function affine in each slot whose diagonal is the curve, with slots filled by 0 and s; the right edge uses s and 1 (our own). Symmetry and affinity then make the left curve at t equal B(st) and the right curve equal B((1−t)s + t) (our own).
+**How the definition helps.** The left edge points are values of the Bézier blossom at slots 0 and s, and the right edge points at slots s and 1 (our own). The blossom is the symmetric function, affine in each slot, whose diagonal is the curve (our own). Symmetry and affinity then make the left curve at t equal B(st) and the right curve equal B((1−t)s + t) (our own).
 
 **Wikipedia:** [De Casteljau's algorithm](https://en.wikipedia.org/wiki/De_Casteljau%27s_algorithm). It says: “Note that the intermediate points that were constructed are in fact the control points for two new Bézier curves, both exactly coincident with the old one.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weighted coordinates preserve Bézier projections
 
@@ -250,7 +250,7 @@
 
 *True by definition.* MSC 65D17 (Computer-aided design (modeling of curves and surfaces)), 41A20. arXiv math.NA, cs.NA. Level 2: later undergraduate.
 
-**Definition.** Lift each control point Pᵢ with weight wᵢ &gt; 0 to the vector (wᵢPᵢ, wᵢ) and evaluate the ordinary Bézier curve of these vectors by repeated linear interpolation. The rational Bézier curve divides the first coordinates by the last, wherever that coordinate is nonzero.
+**Definition.** A rational Bézier curve has control points Pᵢ with weights wᵢ &gt; 0. Lift each to the weighted vector (wᵢPᵢ, wᵢ), and take the ordinary Bézier curve of these vectors, built by repeated linear interpolation. The rational curve divides the first coordinates by the last, wherever the last is nonzero.
 
 **Problem.** Applying a projective change of coordinates to a rational Bézier curve is equivalent to applying its linear matrix to the weighted control vectors. The statement holds wherever the resulting last coordinate is nonzero.
 
@@ -258,7 +258,7 @@
 
 **Wikipedia:** [De Casteljau's algorithm](https://en.wikipedia.org/wiki/De_Casteljau%27s_algorithm), [Bézier curve](https://en.wikipedia.org/wiki/B%C3%A9zier_curve). It says: “The numerator is a weighted Bernstein-form Bézier curve and the denominator is a weighted sum of Bernstein polynomials.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Symmetric sampling makes the centered derivative second order
 
@@ -266,15 +266,15 @@
 
 *True by definition.* MSC 65D25 (Numerical differentiation). arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** The centered difference quotient at x is \[f(x + h) − f(x − h)\]/(2h). It samples equally far on both sides of x, so the quadratic Taylor terms of the two samples are equal and cancel on subtraction.
+**Definition.** The centered difference quotient at x is \[f(x + h) − f(x − h)\]/(2h). It samples f equally far on both sides of x.
 
 **Problem.** If f has three continuous derivatives near x, the centered difference quotient differs from f′(x) by at most a constant times h² for small h.
 
-**How the definition helps.** After the quadratic terms cancel, Taylor's theorem bounds the remaining error of each sample by a constant times \|h\|³ (our own). Dividing by 2h leaves an error bounded by a constant times h². A one-sided quotient generally keeps an error proportional to h.
+**How the definition helps.** The two samples lie equally far on both sides of x, so their quadratic Taylor terms are equal and cancel on subtraction. Taylor's theorem bounds the remaining error of each sample by a constant times \|h\|³ (our own). Dividing by 2h leaves an error bounded by a constant times h². A one-sided quotient generally keeps an error proportional to h.
 
 **Wikipedia:** [Finite difference](https://en.wikipedia.org/wiki/Finite_difference). It says: “However, the central (also called centered) difference yields a more accurate approximation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Matching endpoint derivatives cancels trapezoid corrections at every order
 
@@ -282,15 +282,15 @@
 
 *Rules out counterexamples.* MSC 65D32 (Numerical quadrature and cubature formulas), 65B15, 41A60. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A smooth period-one function has continuous derivatives of every order and satisfies f(x + 1) = f(x) for every x, so every derivative takes the same value at 0 and at 1.
+**Definition.** A smooth period-one function f has continuous derivatives of every order and satisfies f(x + 1) = f(x) for every x.
 
 **Problem.** On \[0,1\], the trapezoidal rule with N equal panels has error O(N⁻²ᵖ) for every positive integer p when f is smooth and period-one.
 
-**How the definition helps.** Every boundary correction in the Euler–Maclaurin formula is a difference of a derivative's values at 1 and at 0, so all of them vanish (our own). The remainder is at most a constant times N⁻²ᵖ because the derivative of order 2p is bounded (our own). For contrast, the nonperiodic f(x) = x² gives error 1/(6N²).
+**How the definition helps.** Periodicity gives every derivative of f the same value at 0 and at 1. Every boundary correction in the Euler–Maclaurin formula is a difference of a derivative's values at 1 and at 0, so all of them vanish (our own). The remainder is at most a constant times N⁻²ᵖ because the derivative of order 2p is bounded (our own). For contrast, the nonperiodic f(x) = x² gives error 1/(6N²).
 
 **Wikipedia:** [Euler–Maclaurin formula](https://en.wikipedia.org/wiki/Euler%E2%80%93Maclaurin_formula). It says: “the superior performance of the trapezoidal rule on smooth periodic functions”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Orthogonal-polynomial nodes make Gaussian quadrature exact through degree 2n − 1
 
@@ -316,15 +316,15 @@
 
 *True by definition.* MSC 65D32 (Numerical quadrature and cubature formulas), 41A55. arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** In an n-node Gaussian rule for a positive interval weight w, the weight of node i is the integral of wℓᵢ². Here ℓᵢ is the polynomial of degree below n that is one at node i and zero at the other nodes.
+**Definition.** In an n-node Gaussian rule for a positive weight function w on an interval, the weight of node i equals the integral of wℓᵢ². Here ℓᵢ is the polynomial of degree below n that is one at node i and zero at the other nodes.
 
 **Problem.** Every Gaussian weight is positive for a positive weight function on an interval with the required finite moments.
 
-**How the definition helps.** A positive weight function times a nonzero square has positive integral. The square ℓᵢ² agrees with ℓᵢ at every node and has degree 2n − 2, so exactness through degree 2n − 1 makes the two integrals equal (our own). Proving that exactness carries the work.
+**How the definition helps.** A positive weight function times a nonzero square has positive integral. Applied to ℓᵢ², the rule returns the weight of node i, since ℓᵢ² is one there and zero at the other nodes (our own). The rule is exact through degree 2n − 1 and ℓᵢ² has degree 2n − 2, so this value is the integral of wℓᵢ² (our own). Proving that exactness carries the work.
 
 **Wikipedia:** [Gaussian quadrature](https://en.wikipedia.org/wiki/Gaussian_quadrature). It says: “Since both ω(x) and f(x) are non-negative functions, it follows that wᵢ &gt; 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The node polynomial forces Gaussian quadrature nodes to be unique
 
@@ -340,7 +340,7 @@
 
 **Wikipedia:** [Gauss–Legendre quadrature](https://en.wikipedia.org/wiki/Gauss%E2%80%93Legendre_quadrature). It says: “is the unique choice that allows the quadrature rule to integrate degree 2n − 1 polynomials exactly.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The squared node polynomial sets the Gaussian exactness limit
 
@@ -356,7 +356,7 @@
 
 **Wikipedia:** [Gaussian quadrature](https://en.wikipedia.org/wiki/Gaussian_quadrature). It says: “constructed to yield an exact result for polynomials of degree 2n − 1 or less”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Leading corner determinants detect zero pivots before LU factorization
 
@@ -364,15 +364,15 @@
 
 *Rules out counterexamples.* MSC 65F05 (Direct numerical methods for linear systems and matrix inversion). arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** A leading principal minor is the determinant of a top-left square block of a matrix, and the test uses every block size, not just the whole matrix. In elimination without row exchanges, the k-th leading minor is the product of the first k pivots (our own).
+**Definition.** A leading principal minor of a square matrix is the determinant of a top-left square block. There is one for each block size, up to the whole matrix.
 
 **Problem.** An invertible matrix admits triangular factorization A = LU without row exchanges exactly when every leading principal minor is nonzero.
 
-**How the definition helps.** So while the earlier minors are nonzero, each new pivot is the ratio of two successive minors, and it is nonzero exactly when the new minor is (our own). Hence nonzero minors let elimination finish, and an invertible factorization forces every minor to be nonzero. The swapped identity, with rows (0,1) and (1,0), is invertible but has first pivot zero.
+**How the definition helps.** In elimination without row exchanges, the k-th leading principal minor is the product of the first k pivots (our own). So while the earlier minors are nonzero, each new pivot is the ratio of two successive minors, nonzero exactly when the new minor is (our own). Hence nonzero minors let elimination finish, and an invertible factorization forces every minor to be nonzero. The swapped identity, with rows (0,1) and (1,0), is invertible but has first pivot zero.
 
 **Wikipedia:** [LU decomposition](https://en.wikipedia.org/wiki/LU_decomposition). It says: “it admits an LU (or LDU) factorization if and only if all its leading principal minors are nonzero”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Measuring lengths with A gives the Cholesky factor by Gram–Schmidt
 
@@ -388,7 +388,7 @@
 
 **Paper or page:** [Characterisation of Real Symmetric Positive Definite Matrix/Necessary Condition](https://proofwiki.org/wiki/Characterisation_of_Real_Symmetric_Positive_Definite_Matrix/Necessary_Condition). It says: “there exists a nonsingular matrix C such that A = CᵀC.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Positive Cholesky diagonals remove the square root sign ambiguity
 
@@ -440,7 +440,7 @@
 
 **Wikipedia:** [LU decomposition](https://en.wikipedia.org/wiki/LU_decomposition). It says: “the LU factorization is also unique”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Coordinate minima make Gauss–Seidel decrease the energy
 
@@ -456,7 +456,7 @@
 
 **Wikipedia:** [Gauss–Seidel method](https://en.wikipedia.org/wiki/Gauss%E2%80%93Seidel_method). It says: “the algorithm converges to the solution”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining stationary steps by a splitting isolates the error multiplier
 
@@ -464,15 +464,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** A stationary iteration uses the same splitting A = M − N at every step, with A and M invertible: from a guess x, the next guess y solves My = Nx + b. Subtracting the equation for the exact solution shows that each step multiplies the error by M⁻¹N (our own).
+**Definition.** A stationary iteration for Ax = b uses the same splitting A = M − N at every step, with A and M invertible. From a guess x, the next guess y solves My = Nx + b.
 
-**Problem.** This iteration for Ax = b converges from every starting vector exactly when every eigenvalue of M⁻¹N has magnitude less than one.
+**Problem.** The stationary iteration with splitting A = M − N converges from every starting vector exactly when every eigenvalue of M⁻¹N has magnitude below one.
 
-**How the definition helps.** So convergence from every starting vector means the powers of M⁻¹N tend to zero. The matrix-power theorem says this happens exactly when every eigenvalue of M⁻¹N has magnitude below one.
+**How the definition helps.** Subtracting the equation for the exact solution shows that each step multiplies the error by M⁻¹N (our own). So convergence from every starting vector means the powers of M⁻¹N tend to zero. The matrix-power theorem says this happens exactly when every eigenvalue of M⁻¹N has magnitude below one.
 
 **Wikipedia:** [Iterative method](https://en.wikipedia.org/wiki/Iterative_method). It says: “Basic examples of stationary iterative methods use a splitting of the matrix A”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Energy minimization makes conjugate gradient residuals mutually perpendicular
 
@@ -480,11 +480,11 @@
 
 *True by definition.* MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** For real symmetric positive definite A, step k of conjugate gradient minimizes the energy F(x) = ½xᵀAx − bᵀx over x₀ plus the span of r₀, Ar₀, …, Aᵏ⁻¹r₀, where r₀ = b − Ax₀. At this minimum, the residual b − Ax, the negative gradient, is perpendicular to that whole span.
+**Definition.** Let A be real symmetric positive definite, with energy F(x) = ½xᵀAx − bᵀx and starting residual r₀ = b − Ax₀. Step k of conjugate gradient minimizes F over x₀ plus the span of r₀, Ar₀, …, Aᵏ⁻¹r₀.
 
 **Problem.** In exact arithmetic, the residuals b − Ax from distinct conjugate gradient steps are mutually perpendicular.
 
-**How the definition helps.** Each earlier residual is r₀ minus A times an earlier correction, so it lies in the current span (our own). The current residual is perpendicular to that span, hence to every earlier residual. Matching these minimizers with the usual conjugate gradient recurrence takes a separate proof.
+**How the definition helps.** At the minimum, the residual b − Ax is the negative gradient of F, so it is perpendicular to that whole span. Each earlier residual is r₀ minus A times an earlier correction, so it lies in the current span (our own). So the current residual is perpendicular to every earlier residual. Matching these minimizers with the usual conjugate gradient recurrence takes a separate proof.
 
 **Wikipedia:** [Conjugate gradient method](https://en.wikipedia.org/wiki/Conjugate_gradient_method). It says: “proving the orthogonality of the residuals and conjugacy of the search directions”
 
@@ -498,15 +498,15 @@
 
 *Rules out counterexamples.* MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** Jacobi iteration solves each row i for its diagonal variable, using the previous iterate for the others, so each new error entry is a combination of old ones with coefficients −aᵢⱼ/aᵢᵢ. Strict row diagonal dominance, \|aᵢᵢ\| &gt; ∑ⱼ≠ᵢ \|aᵢⱼ\| for every row i, makes the absolute coefficients in each row sum to less than one.
+**Definition.** Jacobi iteration solves each row i of Ax = b for its diagonal variable, using the previous iterate for the other variables. A matrix is strictly row diagonally dominant if \|aᵢᵢ\| &gt; ∑ⱼ≠ᵢ \|aᵢⱼ\| for every row i.
 
 **Problem.** For a strictly row diagonally dominant matrix, Jacobi iteration converges to the solution from every starting vector.
 
-**How the definition helps.** So every new absolute error is at most q times the largest old one, where q &lt; 1 is the largest of these row sums (our own). Iterating drives the error to zero. With rows (1,1,0), (0,1,1), (1,0,1), equality holds and an all-ones error alternates in sign.
+**How the definition helps.** Each new error entry combines old ones with coefficients −aᵢⱼ/aᵢᵢ, whose absolute values sum to less than one in each row by dominance (our own). So every new absolute error is at most q times the largest old one, with q &lt; 1 the largest row sum (our own). Iterating drives the error to zero. With rows (1,1,0), (0,1,1), (1,0,1), equality holds and an all-ones error alternates in sign.
 
 **Wikipedia:** [Jacobi method](https://en.wikipedia.org/wiki/Jacobi_method). It says: “A sufficient (but not necessary) condition for the method to converge is that the matrix A is strictly or irreducibly diagonally dominant.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Relaxing toward coordinate minima explains the safe interval for SOR
 
@@ -514,15 +514,15 @@
 
 *Rules out counterexamples.* MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** Let A be symmetric positive definite and set F(x) = ½xᵀAx − bᵀx. Successive over-relaxation moves each coordinate in turn by ω times its displacement to the minimum of F along that coordinate, landing \|1 − ω\| times the old distance from that minimum.
+**Definition.** Let A be symmetric positive definite and set F(x) = ½xᵀAx − bᵀx. Successive over-relaxation moves each coordinate in turn by ω times its displacement to the minimum of F along that coordinate.
 
 **Problem.** For every symmetric positive definite A, successive over-relaxation converges from all starting vectors if 0 &lt; ω &lt; 2.
 
-**How the definition helps.** For 0 &lt; ω &lt; 2, \|1 − ω\| &lt; 1, so each changed coordinate strictly lowers F, and every sweep away from the solution changes some coordinate (our own). The sweep is linear in the error, so compactness of the sphere eᵀAe = 1 makes the decrease a uniform contraction. At ω = 2, the scalar equation x = 0 gives iterates that alternate in sign.
+**How the definition helps.** Each move lands \|1 − ω\| times the old distance from the coordinate minimum, which is closer when 0 &lt; ω &lt; 2. So each changed coordinate strictly lowers F, and every sweep away from the solution changes some coordinate (our own). The sweep is linear in the error, so compactness of the sphere eᵀAe = 1 makes the decrease a uniform contraction. At ω = 2, the scalar equation x = 0 gives iterates that alternate in sign.
 
 **Wikipedia:** [Successive over-relaxation](https://en.wikipedia.org/wiki/Successive_over-relaxation). It says: “proved that if A is symmetric and positive-definite then ρ(Lω) &lt; 1 for 0 &lt; ω &lt; 2.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Power iteration converges in direction
 
@@ -532,13 +532,13 @@
 
 **Definition.** Power iteration repeatedly multiplies a starting vector by a matrix and normalizes the result. Its progress is measured between lines, not vectors: the angle between the line of the iterate and the line of the eigenvector, which ignores sign.
 
-**Problem.** Let a real symmetric matrix have a simple nonzero eigenvalue strictly larger in magnitude than every other eigenvalue. Start with a vector having a nonzero component along its eigenvector. The angle between the iterate’s line and that eigenvector’s line tends to zero.
+**Problem.** Let a real symmetric matrix have a simple nonzero eigenvalue larger in magnitude than every other, and start with a nonzero component along its eigenvector. Then the angle between the iterate’s line and that eigenvector’s line tends to zero.
 
 **How the definition helps.** A negative dominant eigenvalue flips the iterate's sign at every step, and the line ignores this (our own). Expanding in eigenvectors leaves ratios of smaller eigenvalues to the dominant one, whose powers tend to zero (our own). For diag(−2, 1) starting at (1, 0), the normalized iterates alternate between (1, 0) and (−1, 0) (our own).
 
 **Wikipedia:** [Power iteration](https://en.wikipedia.org/wiki/Power_iteration). It says: “the starting vector b₀ has a nonzero component in the direction of an eigenvector associated with the dominant eigenvalue”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Strict diagonal dominance prevents singularity
 
@@ -546,15 +546,15 @@
 
 *Rules out counterexamples.* MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices), 65F05. arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** A square matrix is strictly row diagonally dominant if each diagonal entry has magnitude larger than the sum of the other magnitudes in its row. So each Gershgorin disc, centered at a diagonal entry with radius equal to the rest of its row, misses zero.
+**Definition.** A square matrix is strictly row diagonally dominant if each diagonal entry has magnitude larger than the sum of the other magnitudes in its row.
 
 **Problem.** Every strictly row diagonally dominant matrix is invertible.
 
-**How the definition helps.** The Gershgorin theorem puts every eigenvalue in one of these discs, so zero is not an eigenvalue. Weak dominance, which allows equality, is not enough: the two-by-two matrix with every entry one has eigenvalue zero (our own).
+**How the definition helps.** A Gershgorin disc is centered at a diagonal entry, with radius the sum of the other magnitudes in its row. Dominance makes every disc miss zero. The Gershgorin theorem puts every eigenvalue in one of these discs, so zero is not an eigenvalue. Weak dominance, which allows equality, is not enough: the two-by-two matrix with every entry one has eigenvalue zero (our own).
 
 **nLab:** [Gershgorin circle theorem](https://ncatlab.org/nlab/show/Gershgorin+circle+theorem). It says: “each of its eigenvalues is contained in at least one Gershgorin disc”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### QR separates the fitted part from the least squares residual
 
@@ -562,15 +562,15 @@
 
 *True by definition.* MSC 65F20 (Numerical solutions to overdetermined systems, pseudoinverses). arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** The reduced QR factorization of a real matrix A with independent columns writes A = QR, where the columns of Q are perpendicular unit vectors spanning the column space of A and R is square, upper triangular and invertible. Then Qᵀb gives the coordinates of the part of b that A can fit.
+**Definition.** The reduced QR factorization of a real matrix A with independent columns writes A = QR. The columns of Q are perpendicular unit vectors that span the column space of A. The factor R is square, upper triangular and invertible.
 
 **Problem.** The unique least squares solution minimizing ‖Ax − b‖₂ satisfies the triangular system Rx = Qᵀb.
 
-**How the definition helps.** The Pythagorean theorem splits ‖Ax − b‖₂² into ‖Rx − Qᵀb‖₂² plus the squared part of b perpendicular to the column space, which x cannot change (our own). Since R is invertible, the first term reaches zero exactly when Rx = Qᵀb.
+**How the definition helps.** The vector Qᵀb holds the coordinates of the part of b that lies in the column space of A. The Pythagorean theorem splits ‖Ax − b‖₂² into ‖Rx − Qᵀb‖₂² plus the squared part of b perpendicular to the column space (our own). The second term does not depend on x. Since R is invertible, the first term reaches zero exactly when Rx = Qᵀb.
 
 **Wikipedia:** [Numerical linear algebra](https://en.wikipedia.org/wiki/Numerical_linear_algebra). It says: “This upper triangular system can then be solved for x.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Scaled adjoints solve least squares
 
@@ -578,15 +578,15 @@
 
 *True by definition.* MSC 65F20 (Numerical solutions to overdetermined systems, pseudoinverses). arXiv math.NA, cs.NA. Level 2: later undergraduate.
 
-**Definition.** A matrix whose nonzero singular values all equal σ &gt; 0 is σ times a partial isometry U, a map that preserves lengths on the orthogonal complement of its kernel and is zero on the kernel.
+**Definition.** A partial isometry is a matrix U that preserves lengths on the orthogonal complement of its kernel. Equivalently, every nonzero singular value of U equals one.
 
-**Problem.** The minimum-length least-squares solution to Ax = b is A\*b divided by σ², where A\* denotes the adjoint.
+**Problem.** Let A = σU with U a partial isometry and σ &gt; 0. The minimum-length least-squares solution to Ax = b is A\*b/σ², where A\* is the adjoint.
 
 **How the definition helps.** UU\* is the orthogonal projection onto the range, so the nearest attainable vector to b is UU\*b (our own). Its preimage perpendicular to the kernel is U\*b/σ = A\*b/σ², and every other preimage adds a nonzero kernel vector and is longer.
 
 **Paper or page:** [An Optimal Least-Square Solver For Scaled Partial-Isometric Linear Systems](https://arxiv.org/abs/2507.01434v1). It says: “A matrix A ∈ ℂᵐˣⁿ is a partial isometry iff all its non-zero singular values (if any) are 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Keeping each column span gives an upper triangular QR factor
 
@@ -594,15 +594,15 @@
 
 *True by definition.* MSC 65F25 (Orthogonalization in numerical linear algebra), 65F05. arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** Gram–Schmidt takes linearly independent columns in order, subtracts from each its orthogonal projection onto the span of the earlier columns, and divides the remainder by its length. So each original column is a combination of only the new unit vectors built so far.
+**Definition.** Gram–Schmidt takes linearly independent columns in order. From each it subtracts the orthogonal projection onto the span of the earlier columns, then divides the remainder by its length.
 
 **Problem.** Every real matrix A with independent columns has a reduced factorization A = QR. The columns of Q are mutually perpendicular unit vectors, and R is upper triangular.
 
-**How the definition helps.** The coefficients of these combinations form R, with zeros below the diagonal (our own). Independence makes every remainder nonzero, so each division is possible.
+**How the definition helps.** Each original column is a combination of only the new unit vectors built so far. The coefficients of these combinations form R, with zeros below the diagonal (our own). Independence makes every remainder nonzero, so each division is possible.
 
 **nLab:** [Gram-Schmidt process](https://ncatlab.org/nlab/show/Gram-Schmidt+process). It says: “The orthonormal basis u₀, u₁, … produced as output is defined recursively by a) subtracting the orthogonal projection to the closed subspace generated by all previous vectors and b) normalizing.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Opposite signs prevent Householder cancellation
 
@@ -610,15 +610,15 @@
 
 *Rules out counterexamples.* MSC 65F25 (Orthogonalization in numerical linear algebra), 65G50. arXiv math.NA, cs.NA. Level 2: later undergraduate.
 
-**Definition.** For a nonzero real vector x, the Householder normal is x minus a target ±‖x‖e₁ on the first axis whose sign is opposite to that of x₁, with either sign allowed when x₁ = 0. So its first coordinate adds two numbers of the same sign instead of subtracting them.
+**Definition.** For a nonzero real vector x, the Householder normal is x minus a target on the first axis, either ‖x‖e₁ or −‖x‖e₁. The opposite-sign choice takes the target whose sign is opposite to that of x₁, and either target when x₁ = 0.
 
-**Problem.** The first coordinate of the normal has absolute value \|x₁\| + ‖x‖, so forming it cannot subtract nearly equal positive magnitudes.
+**Problem.** With the opposite-sign choice, the first coordinate of the Householder normal has absolute value \|x₁\| + ‖x‖, so forming it never subtracts nearly equal numbers.
 
-**How the definition helps.** Subtracting a number of opposite sign adds absolute values, so no cancellation occurs. The same-sign target gives a zero normal for x = (1, 0), and rounds the first coordinate badly when the other coordinates are tiny (our own). Either sign gives a valid reflection because both targets have length ‖x‖.
+**How the definition helps.** Subtracting a number of opposite sign adds absolute values, so no cancellation occurs. The same-sign target gives a zero normal for x = (1, 0), and rounds the first coordinate badly when the other coordinates are tiny (our own). When the normal is nonzero, either target gives a valid reflection, because both targets have length ‖x‖.
 
 **Wikipedia:** [Householder transformation](https://en.wikipedia.org/wiki/Householder_transformation). It says: “in practice we want to avoid catastrophic cancellation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Derivative-based relative condition numbers are submultiplicative under composition
 
@@ -634,7 +634,7 @@
 
 **Wikipedia:** [Condition number](https://en.wikipedia.org/wiki/Condition_number). It says: “the maximum ratio of the fractional change in f(x) to any fractional change in x”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The singular-value ratio shows that normal equations square conditioning
 
@@ -642,7 +642,7 @@
 
 *True by definition.* MSC 65F35 (Numerical computation of matrix norms, conditioning, scaling), 65F20. arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** The Euclidean condition number of a matrix with independent columns is its largest singular value divided by its smallest, the ratio of its largest and smallest stretches along perpendicular principal directions.
+**Definition.** The Euclidean condition number κ(A) of a matrix A with independent columns is its largest singular value divided by its smallest. It is the ratio of the largest and smallest stretches that A gives to unit vectors.
 
 **Problem.** For a real matrix A with independent columns, the normal-equation matrix AᵀA has condition number κ(A)².
 
@@ -650,7 +650,7 @@
 
 **Wikipedia:** [Condition number](https://en.wikipedia.org/wiki/Condition_number). It says: “κ(A) = σₘₐₓ(A) ∕ σₘᵢₙ(A),”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Max-min singular values make the best rank-k error equal σₖ₊₁
 
@@ -658,11 +658,11 @@
 
 *True by definition. Confidence: medium.* MSC 65F55 (Numerical methods for low-rank matrix approximation; matrix compression), 15A18. arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** Fix an n × n matrix M and 1 ≤ k ≤ n. The kth singular value σₖ is the largest s such that ‖Mx‖ ≥ s, in Euclidean norm, for every unit vector x of some k-dimensional subspace. This max-min form agrees with the square roots of the eigenvalues of M\*M (our own).
+**Definition.** Fix an n × n matrix M and 1 ≤ k ≤ n, and use the Euclidean norm. The kth singular value σₖ is the largest s such that some k-dimensional subspace has ‖Mx‖ ≥ s for all its unit vectors x.
 
 **Problem.** For 0 ≤ k &lt; n, the smallest Euclidean operator-norm distance from M to a matrix of rank at most k is σₖ₊₁.
 
-**How the definition helps.** A matrix B of rank at most k kills a unit vector in every (k + 1)-dimensional subspace, by a dimension count. Take S attaining σₖ₊₁ and such a unit vector x in S; then ‖(M − B)x‖ = ‖Mx‖ ≥ σₖ₊₁. The truncated singular value decomposition attains the bound (our own argument).
+**How the definition helps.** A matrix B of rank at most k kills a unit vector in every (k + 1)-dimensional subspace, by a dimension count. Take S attaining σₖ₊₁ and such a unit vector x in S; then ‖(M − B)x‖ = ‖Mx‖ ≥ σₖ₊₁. The truncated singular value decomposition attains the bound (our own argument). This max-min form agrees with the square roots of the eigenvalues of M\*M (our own).
 
 **Wikipedia:** [Min-max theorem](https://en.wikipedia.org/wiki/Min-max_theorem). It says: “The singular values {σₖ} of a square matrix M are the square roots of the eigenvalues of M\*M (equivalently MM\*).”
 
@@ -703,7 +703,7 @@
 
 **Wikipedia:** [Numerical stability](https://en.wikipedia.org/wiki/Numerical_stability), [Condition number](https://en.wikipedia.org/wiki/Condition_number). It says: “An algorithm is forward stable if its forward error divided by the condition number of the problem is small.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Rounding to nearest halves the spacing bound
 
@@ -711,7 +711,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 65G50 (Roundoff error). arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** Round each real number to a nearest representable number, so the error is at most half the gap between its two neighbours. Unit roundoff u is half the gap between 1 and the next larger representable number.
+**Definition.** Rounding to nearest sends each real number to a nearest representable number. Unit roundoff u is half the gap between 1 and the next larger representable number.
 
 **Problem.** Take a fixed-precision floating-point system of any base. Rounding a nonzero x in its normal finite range gives x(1 + δ) with \|δ\| ≤ u.
 
@@ -719,7 +719,7 @@
 
 **Paper or page:** [Mechanizing Olver's Error Arithmetic](https://arxiv.org/abs/2510.13414v1). It says: “ρ(x) = x(1 + δ)    \|δ\| ≤ u,”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Negative remainders make Sturm counts work
 
@@ -729,13 +729,13 @@
 
 **Definition.** The Sturm sequence of a nonconstant real polynomial p starts with p and p′. Each later term is the negative of the remainder from dividing the term two back by the term just before, stopping at remainder zero. At a point, count the sign changes of the sequence, ignoring zeros.
 
-**Problem.** For a polynomial without repeated roots and endpoints that are not roots, the drop in sign changes across the interval counts its real roots.
+**Problem.** Take a real polynomial without repeated roots and an interval whose endpoints are not roots. The drop in sign changes of its Sturm sequence from the left endpoint to the right equals the number of roots in the interval.
 
 **How the definition helps.** The minus sign gives pᵢ₋₁ = qpᵢ − pᵢ₊₁, so where a middle term vanishes its neighbours have opposite signs and the count does not change. The pair p, p′ loses exactly one sign change at each simple root. Without the minus sign, x² − 1 and 2x give the term −1, and the counts at −2 and 2 agree (our own example).
 
 **Wikipedia:** [Sturm's theorem](https://en.wikipedia.org/wiki/Sturm%27s_theorem). It says: “the number of sign changes (ignoring zeros) in the sequence of real numbers”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dividing by slope restores quadratic convergence
 
@@ -743,15 +743,15 @@
 
 *Rules out counterexamples.* MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** Near a root r of finite multiplicity m, where f is (x − r)ᵐ times a smooth nonzero factor, apply Newton’s method to f/f′ instead of f. This quotient, set to zero at r, has a simple root there.
+**Definition.** A root r of f has finite multiplicity m if f is (x − r)ᵐ times a smooth factor that is nonzero at r. The extended quotient of f is f/f′ near r, with the value zero at r.
 
-**Problem.** Suppose the nonzero factor has three continuous derivatives near the root. From close enough starting points, Newton’s method on the extended quotient converges at least quadratically, with each error at most a constant times the previous error squared.
+**Problem.** Suppose the nonzero factor has three continuous derivatives near the root. From close enough starting points, Newton’s method on the extended quotient converges quadratically: each error is at most a constant times the previous error squared.
 
 **How the definition helps.** Dividing by f′ lowers the multiplicity to one: the extended quotient is twice continuously differentiable with derivative 1/m at r (our own argument). The local Newton theorem for smooth simple roots then applies. For f(x) = x², plain Newton only halves the error.
 
 **Wikipedia:** [Newton's method](https://en.wikipedia.org/wiki/Newton%27s_method). It says: “Applying Newton's method to find the root of g(x) recovers quadratic convergence in many cases”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Measuring root conditioning against vertical shifts exposes the inverse slope
 
@@ -767,7 +767,7 @@
 
 **Wikipedia:** [Wilkinson's polynomial](https://en.wikipedia.org/wiki/Wilkinson%27s_polynomial). It says: “The problem is ill-conditioned when the polynomial has a multiple root.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Successive differences bound the remaining fixed point error
 
@@ -783,7 +783,7 @@
 
 **Paper or page:** [Banach Fixed-Point Theorem](https://proofwiki.org/wiki/Banach_Fixed-Point_Theorem). It says: “Then there exists a unique fixed point of f.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Taking the implicit midpoint preserves quadratic invariants exactly
 
@@ -817,7 +817,7 @@
 
 **Wikipedia:** [Backward Euler method](https://en.wikipedia.org/wiki/Backward_Euler_method). It says: “This includes the whole left half of the complex plane”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A scalar stability function advances each eigenmode independently
 
@@ -843,7 +843,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations). arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** On y′ = λy, one step multiplies the current value by R(z), where z = hλ. The method is A-stable if \|R(z)\| &lt; 1 for every z with negative real part.
+**Definition.** On y′ = λy, one step of size h of a Runge–Kutta method multiplies the current value by R(z), where z = hλ. The method is A-stable if \|R(z)\| &lt; 1 for every z with negative real part.
 
 **Problem.** No consistent explicit Runge–Kutta method is A-stable.
 
@@ -851,7 +851,7 @@
 
 **Wikipedia:** [Runge–Kutta methods](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods). It says: “The stability function of an explicit Runge–Kutta method is a polynomial, so explicit Runge–Kutta methods can never be A-stable.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Zero-stability makes consistent multistep methods converge
 
@@ -859,7 +859,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65L06. arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** A constant-step linear multistep method is zero-stable when ρ(z) = ∑ⱼ αⱼzʲ, built from the coefficients αⱼ of yₙ₊ⱼ, has every root in the closed unit disk. Roots on the unit circle must also be simple. This root condition is exactly what keeps every solution of the recurrence with zero right-hand side bounded.
+**Definition.** For a constant-step linear multistep method, let ρ(z) = ∑ⱼ αⱼzʲ, built from the coefficients αⱼ of yₙ₊ⱼ. The method is zero-stable when every root of ρ lies in the closed unit disk and every root on the unit circle is simple. This is called the root condition.
 
 **Problem.** Consider a consistent linear multistep method with convergent starting values on a fixed finite interval and a Lipschitz right-hand side. Convergence for every such initial-value problem as the step size tends to zero is equivalent to zero-stability.
 
@@ -879,7 +879,7 @@
 
 **Definition.** The numerical domain of dependence of a computed value is the set of initial grid points that can affect it. With a stencil of each point and its two neighbours, it grows by at most one grid interval per time step.
 
-**Problem.** Consider constant-speed transport on the line with an explicit update using only each point and its two immediate neighbors. Keep the ratio of time step to grid spacing fixed during refinement. If the wave crosses more than one grid interval per step, the method cannot converge for all smooth initial data.
+**Problem.** For constant-speed transport on the line, take an explicit update on each point and its two neighbours, with time step over grid spacing fixed. If the wave crosses more than one grid interval per step, the method cannot converge for all smooth initial data.
 
 **How the definition helps.** If the wave moves more than one interval per step, the exact domain of dependence falls outside the numerical one (our own argument). Smooth initial data equal to one at the missing point and zero on the numerical domain give the same computed value as zero data. The exact values differ by one, so the method cannot converge.
 
@@ -895,11 +895,11 @@
 
 *True by definition.* MSC 65M12 (Stability and convergence of numerical methods for initial value and initial-boundary value problems involving PDEs), 65M08. arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** The total variation of grid values is the sum of absolute jumps between neighbours. It is never less than the gap between the two end values, with equality exactly for monotone data. A variation-diminishing update never increases this sum.
+**Definition.** The total variation of grid values is the sum of the absolute jumps between neighbours. A variation-diminishing update never increases this sum.
 
 **Problem.** If a variation-diminishing update keeps the two end values fixed, it preserves monotonicity on a finite grid.
 
-**How the definition helps.** With fixed end values, the new variation is at most the old one, which is the end gap, and at least the end gap. So equality holds, and every nonzero jump has the sign of the end gap (our own argument).
+**How the definition helps.** The total variation is never less than the gap between the two end values, with equality exactly for monotone data. With fixed end values, the new variation is at most the old one, which is the end gap, and at least the end gap. So equality holds, and every nonzero jump has the sign of the end gap (our own argument).
 
 **Wikipedia:** [Total variation diminishing](https://en.wikipedia.org/wiki/Total_variation_diminishing). It says: “If uⁿ is monotonically increasing (or decreasing) in space, then so is uⁿ⁺¹.”
 
@@ -921,7 +921,7 @@
 
 **Wikipedia:** [DFT matrix](https://en.wikipedia.org/wiki/DFT_matrix). It says: “choice here makes the resulting DFT matrix unitary”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lebesgue constants as operator norms bound interpolation error by best approximation
 
@@ -955,7 +955,7 @@
 
 **Wikipedia:** [Radial basis function interpolation](https://en.wikipedia.org/wiki/Radial_basis_function_interpolation). It says: “Such functions, including the Gaussian, inverse quadratic, and inverse multiquadric are often used as radial basis functions for this reason.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lobatto endpoints limit exactness
 
@@ -963,15 +963,15 @@
 
 *True by definition.* MSC 65D32 (Numerical quadrature and cubature formulas). arXiv math.NA. Level 3: graduate.
 
-**Definition.** The n-node Gauss–Lobatto rule on \[a,b\] uses both endpoints and integrates the interpolating polynomial of degree below n through its nodes. Its n − 2 interior nodes are the roots of the degree-(n − 2) orthogonal polynomial for the weight (x − a)(b − x). So the full node polynomial integrates to zero against every polynomial of degree below n − 2.
+**Definition.** The n-node Gauss–Lobatto rule on \[a,b\] uses both endpoints and integrates the interpolating polynomial of degree below n through its nodes. Its n − 2 interior nodes are the roots of the degree-(n − 2) orthogonal polynomial for the weight (x − a)(b − x).
 
-**Problem.** Any such weighted sum with n ≥ 2 distinct nodes including both endpoints misses some polynomial of degree 2n − 2. The Gauss–Lobatto rule integrates every polynomial through degree 2n − 3 exactly.
+**Problem.** Every quadrature rule with n ≥ 2 distinct nodes that include both endpoints fails to integrate some polynomial of degree 2n − 2 exactly. The Gauss–Lobatto rule integrates every polynomial through degree 2n − 3 exactly.
 
-**How the definition helps.** A polynomial of degree at most 2n − 3 minus its interpolant is the node polynomial times a quotient of degree below n − 2, so its integral is zero. For the upper bound, (x − a)(b − x) times the squared interior node polynomial has degree 2n − 2, vanishes at every node, and has positive integral (our own argument).
+**How the definition helps.** By orthogonality, the full node polynomial integrates to zero against every polynomial of degree below n − 2. A polynomial of degree at most 2n − 3 minus its interpolant is the node polynomial times a quotient of degree below n − 2. So its integral is zero, and the rule is exact. For the upper bound, (x − a)(b − x) times the squared interior node polynomial has degree 2n − 2, vanishes at every node, and has positive integral (our own argument).
 
 **Wikipedia:** [Gaussian quadrature](https://en.wikipedia.org/wiki/Gaussian_quadrature). It says: “an n point Gauss-Lobatto rule is only accurate for polynomials up to degree 2n − 3.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Paired nodes cancel odd powers
 
@@ -979,7 +979,7 @@
 
 *True by definition.* MSC 65D32 (Numerical quadrature and cubature formulas), 41A55. arXiv math.NA. Level 3: graduate.
 
-**Definition.** Integrate over both branches of y² = φ(x) against a positive measure in x, where the cubic φ is nonnegative on the interval. Start from that measure’s N-point Gaussian rule, exact through degree 2N − 1. Give both points (x, ±√φ(x)) above each node the node’s weight, so odd powers of y cancel.
+**Definition.** Let φ be a cubic that is nonnegative on an interval, and integrate over both branches y = ±√φ(x) against a positive measure in x. Take that measure’s N-point Gaussian rule, which is exact through degree 2N − 1. The paired sum gives both points (x, ±√φ(x)) above each node the weight of that node.
 
 **Problem.** The paired sum integrates a polynomial exactly whenever its even part in y reduces to degree at most 2N − 1 in x.
 
@@ -999,13 +999,13 @@
 
 **Definition.** In each coordinate of \[0,1\]ᵈ, use a quadrature rule whose weights are nonnegative and sum to one, so it averages its samples. The product rule takes every tuple of coordinate nodes, weighted by the product of their weights.
 
-**Problem.** Apply each coordinate rule to the function left after earlier exact integrations. If each such rule has uniform error at most ε, the full rule has error at most dε in d dimensions.
+**Problem.** Suppose each coordinate rule has error at most ε on the function left after exact integration over the earlier coordinates, uniformly in the remaining coordinates. Then the product rule has error at most dε.
 
 **How the definition helps.** An average of errors at most ε is at most ε, so no coordinate rule amplifies an error. Replacing exact integrals by coordinate rules one at a time, from the last coordinate, adds at most ε per step, giving dε (our own proof). Weights 2 and −1 integrate constants exactly but turn sample errors 1 and −1 into 3 (our own example).
 
 **Paper or page:** [Tensor-Train Numerical Integration of Multivariate Functions with Singularities](https://arxiv.org/abs/2103.12129v1). It says: “has nonnegative weights and is exact for constant functions”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Projected weights make quadrature exact
 
@@ -1013,11 +1013,11 @@
 
 *True by definition.* MSC 65D32 (Numerical quadrature and cubature formulas), 41A55. arXiv math.NA, cs.NA. Level 3: graduate.
 
-**Definition.** Take a compact region with a finite positive measure μ that has a density. Project a square-integrable weight h onto polynomials of total degree at most n, orthogonally in the inner product of μ. Multiply each quadrature weight by the projection’s value at its node.
+**Definition.** Take a quadrature rule for a finite positive measure μ with a density on a compact region, and a square-integrable function h. Let Ph be the orthogonal projection of h onto polynomials of total degree at most n, in the inner product of μ. The projected rule multiplies each quadrature weight by the value of Ph at its node.
 
-**Problem.** Suppose the original weighted sum integrates all polynomials of degree at most 2n exactly against μ. The modified sum then integrates every polynomial of degree at most n exactly against h dμ.
+**Problem.** Suppose the quadrature rule integrates all polynomials of total degree at most 2n exactly against μ. Then the projected rule integrates every polynomial of total degree at most n exactly against h dμ.
 
-**How the definition helps.** The part of h that the projection removes is orthogonal to each test polynomial of degree at most n, so no target integral changes (our own). The remaining product has degree at most 2n, so the original rule computes it exactly, and that sum is the modified rule (our own).
+**How the definition helps.** The part of h that the projection removes is orthogonal to each polynomial p of degree at most n (our own). So p has the same integral against h dμ and against Ph dμ. The product of p and Ph has degree at most 2n, so the quadrature rule integrates it exactly (our own). That sum is the projected rule applied to p.
 
 **Paper or page:** [Cheap and stable quadrature on polyhedral elements](https://arxiv.org/abs/2502.03446v1). It says: “the nodes and positive weights of a quadrature formula for integration in dμ, exact on ℙ₂ₙᵈ (the polynomials with total degree not exceeding 2n)”
 
@@ -1031,7 +1031,7 @@
 
 *Rules out counterexamples.* MSC 65D32 (Numerical quadrature and cubature formulas). arXiv math.NA. Level 3: graduate.
 
-**Definition.** Take every box in the unit cube from the origin to a chosen corner, closed below and open above. A sample has nonnegative local discrepancy if each such box holds at least its volume’s share of the points.
+**Definition.** An anchored box in the unit cube runs from the origin to a chosen corner, closed below and open above. A sample has nonnegative local discrepancy if each anchored box holds at least its volume’s share of the points.
 
 **Problem.** Suppose the sample has nonnegative local discrepancy, and reflect both its points and its anchored boxes through the cube’s center. For any nonnegative weighted sum of reflected box indicators, the reflected sample mean bounds the integral from above.
 
@@ -1049,11 +1049,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 65D32 (Numerical quadrature and cubature formulas), 65F15. arXiv math.NA, cs.NA. Level 3: graduate.
 
-**Definition.** Take a positive integrable weight on a bounded interval of positive length. The Jacobi matrix is multiplication by x on polynomials of degree below n, projected back onto that space, in the degree-ordered orthonormal basis. The projection discards only a multiple of the degree-n orthogonal polynomial.
+**Definition.** Take a positive integrable weight on a bounded interval of positive length. The Jacobi matrix is multiplication by x on polynomials of degree below n, projected back onto that space, in the degree-ordered orthonormal basis.
 
 **Problem.** The n nodes of the Gaussian integration rule are the eigenvalues of the Jacobi matrix.
 
-**How the definition helps.** At a root of the degree-n orthogonal polynomial the discarded term vanishes, so the basis values there form an eigenvector for that root. The vector is nonzero because the basis includes the constant polynomial. The n distinct roots are the Gaussian nodes, so they are all the eigenvalues (our own).
+**How the definition helps.** The projection discards only a multiple of the degree-n orthogonal polynomial. At a root of that polynomial the discarded term vanishes, so the basis values there form an eigenvector for that root. The vector is nonzero because the basis includes the constant polynomial. The n distinct roots are the Gaussian nodes, so they are all the eigenvalues (our own).
 
 **Wikipedia:** [Gauss–Legendre quadrature](https://en.wikipedia.org/wiki/Gauss%E2%80%93Legendre_quadrature). It says: “They reduce the problem of computing the nodes of a Gaussian quadrature rule to the problem of finding the eigenvalues”
 
@@ -1165,7 +1165,7 @@
 
 **Wikipedia:** [Min-max theorem](https://en.wikipedia.org/wiki/Min-max_theorem). It says: “a variational characterization of eigenvalues of compact Hermitian operators on Hilbert spaces”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Min-max generalized eigenvalues fall when the mass matrix grows
 
@@ -1209,11 +1209,11 @@
 
 *True by definition.* MSC 65F20 (Numerical solutions to overdetermined systems, pseudoinverses). arXiv math.NA. Level 3: graduate.
 
-**Definition.** For a real matrix A and data b, fit by first minimizing (Ax − b)ᵀP(Ax − b) and then xᵀQx among those minimizers, with P and Q symmetric positive semidefinite. Set G = AᵀPA + Q. Its null space holds exactly the directions z with PAz = 0 and Qz = 0, which neither objective can see.
+**Definition.** Let A be a real matrix, b a data vector, and P and Q symmetric positive semidefinite matrices. A solution of the weighted fit minimizes (Ax − b)ᵀP(Ax − b) and, among those minimizers, minimizes xᵀQx. The combined matrix is G = AᵀPA + Q.
 
-**Problem.** Orthogonal projection onto the range of G preserves solutions. Adding any vector from the null space of G also preserves solutions.
+**Problem.** Orthogonal projection onto the range of G sends each solution of the weighted fit to a solution. Adding any vector from the null space of G to a solution also gives a solution.
 
-**How the definition helps.** Adding a null vector z of G changes neither objective, since PAz = 0 and Qz = 0 (our own proof). Projecting onto the range of the symmetric matrix G subtracts just such a null vector.
+**How the definition helps.** The null space of G holds exactly the directions z with PAz = 0 and Qz = 0, because zᵀGz is a sum of two nonnegative terms (our own). Adding such a z changes neither objective (our own proof). Projecting onto the range of the symmetric matrix G subtracts just such a null vector.
 
 **Paper or page:** [A new interpretation of the weighted pseudoinverse and its applications](https://arxiv.org/abs/2408.09412v1). It says: “conversally, if x ∈ ℛ(G) is a solution, then x + z is a solution for any z ∈ 𝒩(G)”
 
@@ -1227,11 +1227,11 @@
 
 *True by definition.* MSC 65F35 (Numerical computation of matrix norms, conditioning, scaling), 65F15. arXiv math.NA. Level 3: graduate.
 
-**Definition.** The numerical radius of a complex square matrix C is the largest \|x\*Cx\| over unit vectors x, where x\* is the conjugate transpose. Equivalently, it is the largest real part of e<sup>(−iθ)</sup>x\*Cx over unit vectors x and angles θ, since a rotation turns any complex number onto the nonnegative real axis (our own).
+**Definition.** The numerical radius of a complex square matrix C is the largest \|x\*Cx\| over unit vectors x, where x\* is the conjugate transpose.
 
 **Problem.** Write C = A + iB with A and B Hermitian, meaning equal to their conjugate transposes. The numerical radius is the largest, over θ, of the top eigenvalue of cos θ A + sin θ B.
 
-**How the definition helps.** For each θ, the real part of e<sup>(−iθ)</sup>x\*Cx is x\*(cos θ A + sin θ B)x, a Hermitian quadratic form (our own). Its maximum over unit vectors is the top eigenvalue, by the Rayleigh principle (our own).
+**How the definition helps.** A rotation turns any complex number onto the nonnegative real axis, so \|x\*Cx\| is the largest real part of e<sup>(−iθ)</sup>x\*Cx over angles θ (our own). For each θ, that real part is x\*(cos θ A + sin θ B)x, a Hermitian quadratic form (our own). Its maximum over unit vectors is the top eigenvalue, by the Rayleigh principle (our own).
 
 **Paper or page:** [On semidefinite programming characterizations of the numerical radius and its dual norm](https://arxiv.org/abs/2308.07287v3). It says: “r(C) = max₍θ ∈ \[0, 2π)₎ λₘₐₓ(cos θ A + sin θ B).”
 
@@ -1245,9 +1245,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 65F50 (Computational methods for sparse matrices), 65N22. arXiv math.NA, cs.NA. Level 3: graduate.
 
-**Definition.** Pair distinct oriented cells with distinct faces of one lower dimension, each pair having nonzero incidence. Draw an arrow i → j between distinct pairs when the face of pair i has nonzero incidence in the cell of pair j. The matching is acyclic if these arrows form no directed cycle.
+**Definition.** A matching pairs distinct oriented cells with distinct faces of one lower dimension, each pair having nonzero incidence. Draw an arrow i → j between distinct pairs when the face of pair i has nonzero incidence in the cell of pair j. The matching is acyclic if these arrows form no directed cycle.
 
-**Problem.** Use matched faces as rows and matched cells as columns of the signed boundary matrix. For an acyclic matching, ordering both by the same pair order makes the submatrix triangular with nonzero diagonal, permitting back substitution.
+**Problem.** Take the submatrix of the signed boundary matrix with matched faces as rows and matched cells as columns. For an acyclic matching, some ordering of the pairs makes this submatrix triangular with nonzero diagonal, so back substitution applies.
 
 **How the definition helps.** Acyclicity lets us order the pairs so every arrow points forward. Then every off-diagonal nonzero entry lies above the diagonal, and the matched entries make the diagonal nonzero (our own argument).
 
@@ -1271,7 +1271,7 @@
 
 **Wikipedia:** [Interval arithmetic](https://en.wikipedia.org/wiki/Interval_arithmetic). It says: “A binary operation ∗ on two intervals, such as addition or multiplication is defined by”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Generalized colleague matrices have a polynomial’s roots as eigenvalues
 
@@ -1298,7 +1298,7 @@
 
 *True by definition.* MSC 65J10 (Numerical solutions to equations with linear operators), 47A50, 46B04. arXiv math.NA, math.FA. Level 3: graduate.
 
-**Definition.** Let B be an injective linear operator from a trial space into the dual V′ of a test space, and give each trial function u the norm ‖Bu‖ in V′. This makes B an isometry by construction. Complete the trial space in this norm and extend B continuously.
+**Definition.** Let B be an injective linear operator from a trial space into the dual V′ of a test space V. Give each trial function u the norm ‖Bu‖ in V′, which makes B an isometry by construction. Then complete the trial space in this norm and extend B continuously.
 
 **Problem.** If the range of B is dense in V′, the extended operator is an isometric isomorphism from the completion onto V′. So the extended equation has exactly one solution for each right-hand side, with norm equal to that of the data.
 
@@ -1316,15 +1316,15 @@
 
 *True by definition.* MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations). arXiv math.NA. Level 3: graduate.
 
-**Definition.** Write a conserved quantity as a ratio Q(x)/R(x) of affine functions, with R nonzero on the domain. Each level where the ratio equals c is then the flat set Q(x) − cR(x) = 0.
+**Definition.** An affine ratio is a quotient Q(x)/R(x) of two affine functions, with R nonzero on the domain. It is conserved if it is constant along every solution of the differential equation.
 
 **Problem.** An explicit Runge–Kutta step preserves any conserved affine ratio as long as its stages and output remain in the domain.
 
-**How the definition helps.** Conservation makes the affine function Q − cR have zero derivative along the slope at each point of its level (our own proof). An explicit Runge–Kutta stage adds a combination of earlier slopes to the starting state, so it stays on the flat level. Induction keeps every stage and the output there.
+**How the definition helps.** Each level where the ratio equals c is the flat set Q(x) − cR(x) = 0. Conservation makes the affine function Q − cR have zero derivative along the slope at each point of its level (our own proof). An explicit Runge–Kutta stage adds a combination of earlier slopes to the starting state, so it stays on the flat level. Induction keeps every stage and the output there.
 
 **Paper or page:** [On the preservation of second integrals by Runge-Kutta methods](https://arxiv.org/abs/2105.10929v1). It says: “All Runge-Kutta methods preserve all rational first integrals of the form H(x) = Q(x)/R(x) for Q(x) and R(x) affine.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A-stability turns stiff solvers into a sharp order barrier
 
@@ -1358,7 +1358,7 @@
 
 **Paper or page:** [Embedded error estimation and adaptive step-size control for optimal explicit strong stability preserving Runge--Kutta methods](https://arxiv.org/abs/1806.08693v1). It says: “then the solution obtained by ERK method satisfies the strong stability bound ‖uⁿ⁺¹‖ ≤ ‖uⁿ‖”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Last-stage updates damp stiff modes
 
@@ -1366,15 +1366,15 @@
 
 *True by definition. Confidence: medium.* MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65L04. arXiv math.NA. Level 3: graduate.
 
-**Definition.** A Runge–Kutta method with stage matrix A is stiffly accurate when its output weights equal the last row of A. On y′ = λy, with z = hλ, the output is then the last stage: the last entry of (I − zA)⁻¹ times the starting value in every entry.
+**Definition.** A Runge–Kutta method with stage matrix A is stiffly accurate when its output weights equal the last row of A. On y′ = λy with step size h, one step multiplies the value by an amplification factor that depends on z = hλ.
 
 **Problem.** Suppose a stiffly accurate method is A-stable, with amplification of magnitude at most one for Re z ≤ 0, and A is invertible. Then it is L-stable: its amplification also tends to zero as \|z\| tends to infinity.
 
-**How the definition helps.** The output is the last stage, so it suffices that (I − zA)⁻¹ tends to zero (our own argument). For invertible A, (I − zA)⁻¹ = −z⁻¹(A − z⁻¹I)⁻¹, which tends to zero as \|z\| grows.
+**How the definition helps.** Equal weights make the output equal the last stage. On y′ = λy, the stages are (I − zA)⁻¹ applied to the vector with the starting value in every entry. So it suffices that (I − zA)⁻¹ tends to zero (our own argument). For invertible A, (I − zA)⁻¹ = −z⁻¹(A − z⁻¹I)⁻¹, which tends to zero as \|z\| grows.
 
 **Wikipedia:** [L-stability](https://en.wikipedia.org/wiki/L-stability). It says: “A method is L-stable if it is A-stable and φ(z) → 0 as z → ∞,”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The inner-product logarithmic norm bounds solution growth by exp(μt)
 
@@ -1382,15 +1382,15 @@
 
 *True by definition.* MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 15A60. arXiv math.NA. Level 3: graduate.
 
-**Definition.** For a complex square matrix A with the Euclidean norm, the logarithmic norm μ(A) is the largest value of Re⟨x, Ax⟩ over unit vectors x. It equals the largest eigenvalue of the Hermitian part (A + A\*)/2.
+**Definition.** For a complex square matrix A with the Euclidean norm, the logarithmic norm μ(A) is the largest value of Re⟨x, Ax⟩ over unit vectors x.
 
 **Problem.** Every solution of x′ = Ax satisfies ‖x(t)‖ ≤ exp(μ(A)t) ‖x(0)‖ for t ≥ 0.
 
-**How the definition helps.** The derivative of ‖x‖² is 2 Re⟨x, Ax⟩, which the definition bounds by 2μ(A)‖x‖². Grönwall’s inequality then gives the bound (our own proof). Wikipedia states that this inner-product definition agrees with the original one.
+**How the definition helps.** The derivative of ‖x‖² is 2 Re⟨x, Ax⟩, which the definition bounds by 2μ(A)‖x‖². Grönwall’s inequality then gives the bound (our own proof). The value μ(A) is the largest eigenvalue of the Hermitian part (A + A\*)/2 (our own). This inner-product definition agrees with the original definition of the logarithmic norm.
 
 **Wikipedia:** [Logarithmic norm](https://en.wikipedia.org/wiki/Logarithmic_norm). It says: “the inner product definition is equivalent to the original definition”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Conservative schemes converge only to weak solutions with the right shock speeds
 
@@ -1416,15 +1416,15 @@
 
 *True by definition.* MSC 65M08 (Finite volume methods for initial value and initial-boundary value problems involving PDEs). arXiv math.NA. Level 3: graduate.
 
-**Definition.** Divide the domain into cells and represent each cell’s content by its volume times its average. Update contents by the net numerical flux across their faces over the step. Use the same integrated flux with opposite signs for the two cells sharing each interior face.
+**Definition.** A flux-form finite volume scheme divides the domain into cells and stores each cell’s content, its volume times its average. It updates each content by the net numerical flux across the cell’s faces over the step. It uses the same integrated flux, with opposite signs, for the two cells sharing each interior face.
 
-**Problem.** With no source terms, the total of the cell contents changes only by the fluxes through the outer boundary.
+**Problem.** In a flux-form finite volume scheme with no source terms, the total of the cell contents changes only by the fluxes through the outer boundary.
 
 **How the definition helps.** Summing over cells, each interior face appears twice with opposite signs, so it cancels. Only the fluxes through boundary faces remain.
 
 **Wikipedia:** [Finite volume method](https://en.wikipedia.org/wiki/Finite_volume_method). It says: “Because the flux entering a given volume is identical to that leaving the adjacent volume, these methods are conservative.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lax's equivalence theorem trades convergence for stability
 
@@ -1470,7 +1470,7 @@
 
 **Definition.** Let a be a bilinear form on a real Hilbert space that is coercive, a(v,v) ≥ α‖v‖², and bounded, \|a(v,w)\| ≤ γ‖v‖‖w‖, with α, γ &gt; 0. The Galerkin approximation uₕ in a finite-dimensional subspace Vₕ satisfies a(uₕ,v) = a(u,v) for every v in Vₕ, so a(u − uₕ, v) = 0 there.
 
-**Problem.** The error of the Galerkin solution is at most γ/α times the error of the best approximation of u from Vₕ. This is Céa's lemma, the basic error bound of the finite element method.
+**Problem.** The error of the Galerkin approximation is at most γ/α times the error of the best approximation of u from Vₕ. This is Céa's lemma, the basic error bound of the finite element method.
 
 **How the definition helps.** Galerkin orthogonality lets us replace the error e = u − uₕ by u − w in the second slot, for any w in Vₕ. So α‖e‖² ≤ a(e,e) = a(e,u − w) ≤ γ‖e‖‖u − w‖; divide by α‖e‖ when e ≠ 0 and minimize over w (our own argument).
 
@@ -1486,15 +1486,15 @@
 
 *True by definition. Confidence: medium.* MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 65D05. arXiv math.NA. Level 3: graduate.
 
-**Definition.** On a conforming simplicial mesh, give each vertex a real value and, on each simplex, take the unique affine function with those vertex values. Its restriction to a face is the affine function fixed by that face’s vertex values alone.
+**Definition.** A conforming simplicial mesh is one where two simplices meet, if at all, in a whole face of each. The piecewise linear function of given vertex values is, on each simplex, the unique affine function with those values at its vertices.
 
 **Problem.** On a conforming simplicial mesh, the piecewise linear function defined by vertex values is continuous.
 
-**How the definition helps.** Two simplices sharing a face therefore give the same restriction there, so the pieces join continuously (our own argument).
+**How the definition helps.** The restriction of an affine function to a face is the affine function fixed by that face’s vertex values alone. Two simplices sharing a face therefore give the same restriction there, so the pieces join continuously (our own argument).
 
 **Wikipedia:** [Barycentric coordinate system](https://en.wikipedia.org/wiki/Barycentric_coordinate_system). It says: “With above notation, the homogeneous barycentric coordinates of Aᵢ are all zero, except the one of index i.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Galerkin solutions as energy projections make nested errors obey Pythagoras
 
@@ -1504,13 +1504,13 @@
 
 **Definition.** Let a be a symmetric coercive bilinear form on a real trial space, with energy norm ‖v‖ₐ = √a(v,v). For a finite-dimensional subspace V, the Galerkin projection of u is the element uᵥ in V satisfying a(u−uᵥ,v) = 0 for every v in V.
 
-**Problem.** Let V₁ ⊆ V₂ be trial spaces with Galerkin solutions u₁ and u₂. Then ‖u − u₁‖² = ‖u − u₂‖² + ‖u₂ − u₁‖² in the energy norm.
+**Problem.** Let V₁ ⊆ V₂ be finite-dimensional subspaces, with Galerkin projections u₁ and u₂ of u. Then ‖u − u₁‖² = ‖u − u₂‖² + ‖u₂ − u₁‖² in the energy norm.
 
-**How the definition helps.** The error u − u₂ is energy-orthogonal to V₂, which contains u₂ − u₁, so Pythagoras applies to u − u₁ = (u − u₂) + (u₂ − u₁). The nested-space argument is our own.
+**How the definition helps.** The error u − u₂ is energy-orthogonal to V₂, which contains u₂ − u₁. So Pythagoras applies to u − u₁ = (u − u₂) + (u₂ − u₁). The nested-space argument is our own.
 
 **Wikipedia:** [Galerkin method](https://en.wikipedia.org/wiki/Galerkin_method). It says: “The key property of the Galerkin approach is that the error is orthogonal to the chosen subspaces.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Optimal test functions make Petrov–Galerkin methods inherit continuous inf-sup stability
 
@@ -1537,7 +1537,7 @@
 
 *True by definition.* MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs). arXiv math.NA. Level 3: graduate.
 
-**Definition.** The mixed method seeks a scalar uₕ in a conforming trial space Vₕ with zero boundary values and a flux σₕ in a vector space Wₕ that contains every trial gradient. It requires σₕ to be the L² projection of ∇uₕ onto Wₕ, ⟨σₕ−∇uₕ,τ⟩ = 0 for every τ in Wₕ, and ⟨σₕ,∇v⟩ = ⟨f,v⟩ for every v in Vₕ.
+**Definition.** The mixed method seeks a scalar uₕ in a trial space Vₕ and a flux σₕ in a vector space Wₕ. Here Vₕ consists of functions with square-integrable gradients and zero boundary values, and Wₕ contains the gradient of every function in Vₕ. The method requires σₕ to be the L² projection of ∇uₕ onto Wₕ, and ⟨σₕ,∇v⟩ = ⟨f,v⟩ for every v in Vₕ.
 
 **Problem.** The computed flux equals ∇uₕ. The computed function uₕ satisfies the standard Galerkin equations ⟨∇uₕ,∇v⟩ = ⟨f,v⟩ for every v in Vₕ.
 
@@ -1555,9 +1555,9 @@
 
 *Rules out counterexamples.* MSC 65C05 (Monte Carlo methods), 65C40, 65P10. arXiv math.NA, stat.CO. Level 4: research.
 
-**Definition.** The checked step builds the proposal F = R∘Φ from a deterministic numerical Hamiltonian step Φ and the momentum flip R. It rejects the proposal when the solver fails or when F(F(x)) ≠ x, that is, when applying F again does not return to the start; otherwise it applies the Metropolis rule.
+**Definition.** In Hamiltonian Monte Carlo, the proposal is F = R∘Φ, where Φ is a deterministic numerical Hamiltonian step and R flips the momentum. The reversibility check rejects the proposal when the solver fails or when F(F(x)) ≠ x for the current state x. Otherwise the step applies the Metropolis rule, which accepts F(x) with a probability set by the ratio of target densities.
 
-**Problem.** Suppose Φ preserves volume on its reversible branches and the momentum flip preserves volume and the Hamiltonian. The checked Metropolis update leaves the Hamiltonian target measure invariant.
+**Problem.** Suppose Φ preserves volume on its reversible branches and the momentum flip preserves volume and the Hamiltonian. Then the update with the reversibility check leaves the Hamiltonian target measure invariant.
 
 **How the definition helps.** On accepted points F is its own inverse, so it pairs each move with its reverse (our own). With volume preserved, the Metropolis rule then gives each pair equal probability flux under the target density (our own). Without the check, an implicit solver can choose a different solution branch on the way back.
 
@@ -1573,11 +1573,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 65G50 (Roundoff error). arXiv math.NA. Level 4: research.
 
-**Definition.** A summation tree records the order of a floating-point sum, with one input at each leaf and one rounded addition at each internal node. Its height h is the largest number of additions on any path from a leaf to the root, so no input passes through more than h roundings.
+**Definition.** A summation tree records the order of a floating-point sum, with one input at each leaf and one rounded addition at each internal node. Its height h is the largest number of additions on a path from a leaf to the root.
 
 **Problem.** Assume each addition has relative rounding error at most u. Then the computed sum differs from the exact sum by at most ((1 + u)ʰ − 1) Σ\|xⱼ\|.
 
-**How the definition helps.** Each input is multiplied by one factor 1+δ, with \|δ\| ≤ u, for each addition on its path, and there are at most h of them. A product of at most h such factors differs from 1 by at most (1+u)ʰ−1. Multiplying by each \|xⱼ\| and summing gives the bound (our own).
+**How the definition helps.** Each input is multiplied by one factor 1+δ, with \|δ\| ≤ u, for each of the at most h additions on its path. A product of at most h such factors differs from 1 by at most (1+u)ʰ−1. Multiplying by each \|xⱼ\| and summing gives the bound (our own).
 
 **Paper or page:** [Precision-aware Deterministic and Probabilistic Error Bounds for Floating Point Summation](https://arxiv.org/abs/2203.15928v1). It says: “If h is the height of the computational tree”
 
@@ -1591,7 +1591,7 @@
 
 *True by definition. Confidence: medium.* MSC 65G50 (Roundoff error). arXiv math.NA. Level 4: research.
 
-**Definition.** Olver’s relative precision measures the error of x̃ as the logarithm of its ratio to x: rp(x̃,x) = \|ln(x̃/x)\| for nonzero real numbers x and x̃ of the same sign.
+**Definition.** Olver’s relative precision measures the error of an approximation x̃ to x by the logarithm of their ratio. It is rp(x̃,x) = \|ln(x̃/x)\|, for nonzero real numbers x and x̃ of the same sign.
 
 **Problem.** If x̃₁ has the sign of x₁ and x̃₂ has the sign of x₂, then rp(x̃₁x̃₂, x₁x₂) ≤ rp(x̃₁, x₁) + rp(x̃₂, x₂).
 
@@ -1609,11 +1609,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations), 65L05, 16T30. arXiv math.NA. Level 4: research.
 
-**Definition.** A rooted-tree multi-index β records, for each k ≥ 0, how many vertices of a rooted tree have k children; formally it is a finitely supported sequence of nonnegative integers with ∑ₖ(1−k)β(k) = 1. A multi-index B-series for y′ = f(y) indexes its terms by β, using the derivative product ∏ₖ f⁽ᵏ⁾(y)<sup>β</sup>(k) in place of a tree’s elementary differential.
+**Definition.** A rooted-tree multi-index β records, for each k ≥ 0, the number β(k) of vertices of a rooted tree with k children. Formally, it is a finitely supported sequence of nonnegative integers with ∑ₖ(1−k)β(k) = 1. A multi-index B-series for y′ = f(y) has one term for each β, built from the derivative product ∏ₖ f⁽ᵏ⁾(y)<sup>β</sup>(k).
 
 **Problem.** In one dimension, multi-index B-series uniquely describe the Taylor expansions of local maps that commute with affine changes of variables. Substituting one such series into another gives a third, with coefficients determined by a product on multi-indices.
 
-**How the definition helps.** In one dimension a tree’s elementary differential depends only on how many vertices have each number of children, so such trees give the same term (our own explanation). Distinct multi-indices give distinct monomials in the derivatives, so their coefficients are unique. The local affine-equivariant characterization supplies existence, and the multi-index substitution theorem gives the coefficient product.
+**How the definition helps.** In one dimension, a tree’s derivative product depends only on its multi-index, so trees with equal multi-indices give one term (our own explanation). Distinct multi-indices give distinct monomials in the derivatives, so their coefficients are unique. The local affine-equivariant characterization supplies existence, and the multi-index substitution theorem gives the coefficient product.
 
 **Paper or page:** [Multi-indice B-series](https://arxiv.org/abs/2402.13971v3). It says: “The combinatorial shift away from rooted trees allows for a compressed description of numerical schemes.”
 
@@ -1627,11 +1627,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations). arXiv math.NA. Level 4: research.
 
-**Definition.** A B-series step adds to y the formal sum of a(t)hⁿF(t)(y)/σ(t) over nonempty unlabelled rooted trees t, where n counts vertices, σ(t) counts root-preserving automorphisms and a(t) is a scalar coefficient. The elementary differential nests derivatives of f along the tree: F(•) = f and F(\[t₁,…,tₖ\]) = f⁽ᵏ⁾(F(t₁),…,F(tₖ)). Each vertex is one factor of f or a derivative of f, so cutting the tree splits these factors between two steps (our own).
+**Definition.** A B-series step for y′ = f(y) with step size h adds to y the formal sum of a(t)hⁿF(t)(y)/σ(t) over nonempty unlabelled rooted trees t. Here n counts the vertices of t, σ(t) counts its root-preserving automorphisms, and a(t) is a scalar coefficient. The elementary differential F(t) nests derivatives of f along the tree: F(•) = f and F(\[t₁,…,tₖ\]) = f⁽ᵏ⁾(F(t₁),…,F(tₖ)).
 
 **Problem.** The composition of two such steps is another B-series. Its coefficients come from cuts that split each tree into a connected part containing the root and the branches above it.
 
-**How the definition helps.** A cut records which derivative factors come from the outer step and which from the inner one (our own explanation). The coefficient is the outer coefficient of the root part times the inner coefficients of the detached branches, summed over all cuts, including the one with empty root part. The composition theorem shows that Taylor substitution gives exactly these multiplicities.
+**How the definition helps.** Each tree vertex is f or a derivative of f, so a cut splits these factors between the two steps (our own explanation). The coefficient of a tree is a sum over all its cuts, including the cut with empty root part. Each cut gives the outer coefficient of the root part times the inner coefficients of the detached branches. The composition theorem shows that Taylor substitution gives exactly these multiplicities.
 
 **nLab:** [Butcher group](https://ncatlab.org/nlab/show/Butcher+group). It says: “The elements of the group are (generalised) numerical schemes which contain the Runge-Kutta schemes and the group product encodes composition of numerical schemes.”
 
@@ -1648,11 +1648,11 @@
 
 *True by definition.* MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65L12. arXiv math.NA. Level 4: research.
 
-**Definition.** A real summation-by-parts matrix D has a symmetric positive definite weight H with HD + DᵀH = qqᵀ − ppᵀ + S, where p and q evaluate grid vectors at the left and right ends and S is symmetric positive semidefinite. The left boundary penalty adds H⁻¹ppᵀ to D, which turns the term −ppᵀ into +ppᵀ.
+**Definition.** A real matrix D is a summation-by-parts matrix if HD + DᵀH = qqᵀ − ppᵀ + S for some symmetric positive definite matrix H. Here pᵀ and qᵀ evaluate a grid vector at the left and right ends, and S is some symmetric positive semidefinite matrix. The left boundary penalty adds H⁻¹ppᵀ to D.
 
-**Problem.** Every eigenvalue of the modified matrix has nonnegative real part. Equality holds precisely when its eigenvector w satisfies pᵀw = qᵀw = 0 and Sw = 0.
+**Problem.** Every eigenvalue of the modified matrix D + H⁻¹ppᵀ has nonnegative real part. The real part is zero exactly when the eigenvector w satisfies pᵀw = qᵀw = 0 and Sw = 0.
 
-**How the definition helps.** For an eigenpair (λ,w) of the modified matrix, 2Re(λ)·w\*Hw = \|pᵀw\|² + \|qᵀw\|² + w\*Sw (our own argument). Since w\*Hw &gt; 0 and all three terms are nonnegative, Re(λ) ≥ 0. Equality needs each term to vanish, and w\*Sw = 0 exactly when Sw = 0.
+**How the definition helps.** The penalty turns the term −ppᵀ into +ppᵀ, so the modified matrix M has HM + MᵀH = qqᵀ + ppᵀ + S. For an eigenpair (λ,w) of M, this gives 2Re(λ)·w\*Hw = \|pᵀw\|² + \|qᵀw\|² + w\*Sw (our own argument). Since w\*Hw &gt; 0 and all three terms are nonnegative, Re(λ) ≥ 0. Equality needs each term to vanish, and w\*Sw = 0 exactly when Sw = 0.
 
 **Paper or page:** [On an eigenvalue property of Summation-By-Parts operators](https://arxiv.org/abs/2201.01193v1). It says: “Then Re(λ) ≥ 0 with equality if and only if p₀ᵀw = pₙᵀw = 0 and Sw = 0.”
 
@@ -1666,7 +1666,7 @@
 
 *True by definition. Confidence: medium.* MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65M12. arXiv math.NA. Level 4: research.
 
-**Definition.** A discrete gradient of E is a map g(x,y) that reproduces the exact energy change: g(x,y)·(y−x) = E(y)−E(x) for all x,y in ℝⁿ, with g(x,x) = ∇E(x). A discrete gradient step solves y − x = τS g(x,y) for the next state y.
+**Definition.** A discrete gradient of an energy function E on ℝⁿ is a map g with g(x,y)·(y−x) = E(y)−E(x) for all x and y. It also satisfies g(x,x) = ∇E(x). A discrete gradient step solves y − x = τS g(x,y) for the next state y, with step size τ and fixed matrix S.
 
 **Problem.** If S is negative semidefinite and τ &gt; 0, every step of the discrete gradient scheme satisfies E(yₙ₊₁) ≤ E(yₙ).
 
@@ -1684,11 +1684,11 @@
 
 *True by definition. Confidence: medium.* MSC 65M06 (Finite difference methods for initial value and initial-boundary value problems involving PDEs), 65M12. arXiv math.NA. Level 4: research.
 
-**Definition.** Dual-pairing derivative matrices D₊ and D₋ on a periodic grid are adjoint up to sign in the H-weighted inner product: HD₊ = −D₋ᵀH for a positive diagonal matrix H. An upwind pair also has a dissipative difference: uᵀH(D₊−D₋)u ≤ 0 for every real grid vector u.
+**Definition.** Derivative matrices D₊ and D₋ on a periodic grid are dual-pairing if HD₊ = −D₋ᵀH for some positive diagonal matrix H. Then D₊ and −D₋ are adjoint in the H-weighted inner product ⟨u,v⟩<sub>H</sub> = uᵀHv. The pair is upwind if also uᵀH(D₊−D₋)u ≤ 0 for every real grid vector u.
 
-**Problem.** Take the paper’s periodic scheme for a constant symmetric flux matrix A, applying D₋ to (Au+γu)/2 and D₊ to (Au−γu)/2, where γ is the largest absolute eigenvalue of A. Its H-weighted sum of squares does not increase in time.
+**Problem.** For a constant symmetric matrix A, let γ be the largest absolute value of an eigenvalue of A. The periodic scheme ∂ₜu + D₋(Au+γu)/2 + D₊(Au−γu)/2 = 0 with an upwind dual-pairing pair never increases the H-weighted sum of squares of u.
 
-**How the definition helps.** The pairing identity cancels the part with A because A is symmetric (our own argument). The energy derivative is then the sum of γuᵢᵀH(D₊−D₋)uᵢ over the solution components, and each term is nonpositive.
+**How the definition helps.** The pairing identity cancels the part with A because A is symmetric (our own argument). The time derivative of the sum of squares is then the sum of γuᵢᵀH(D₊−D₋)uᵢ over the solution components, and each term is nonpositive.
 
 **Paper or page:** [A dual-pairing summation-by-parts finite difference framework for nonlinear conservation laws](https://arxiv.org/abs/2411.06629v2). It says: “∂ₜ ‖u‖<sub>H</sub>² = ∑ᵢ γᵢ⟨uᵢ, (D₊ − D₋)uᵢ⟩<sub>H</sub> ≤ 0”
 
@@ -1702,9 +1702,9 @@
 
 *True by definition.* MSC 65M06 (Finite difference methods for initial value and initial-boundary value problems involving PDEs), 65M12. arXiv math.NA. Level 4: research.
 
-**Definition.** A periodic summation-by-parts derivative D gives zero on constants, D1 = 0, and is skew-adjoint for a positive diagonal weight H: HD = −DᵀH, so ⟨u,Dv⟩<sub>H</sub> = −⟨Du,v⟩<sub>H</sub> with ⟨u,v⟩<sub>H</sub> = uᵀHv.
+**Definition.** A periodic summation-by-parts derivative is a matrix D with HD = −DᵀH for some positive diagonal matrix H. It also gives zero on the constant grid vector 1, that is, D1 = 0. The first condition says ⟨u,Dv⟩<sub>H</sub> = −⟨Du,v⟩<sub>H</sub>, where ⟨u,v⟩<sub>H</sub> = uᵀHv.
 
-**Problem.** In the paper's periodic split-form scheme, the H-weighted total of each solution component stays constant in time.
+**Problem.** Let ∂ₜu + F = 0 be a periodic split-form scheme, where F approximates the flux derivative using D and the product rule. The H-weighted total ⟨1,u⟩<sub>H</sub> of each solution component stays constant in time.
 
 **How the definition helps.** The weighted total of a component is ⟨1,u⟩<sub>H</sub>, and skew-adjointness moves the derivative onto the constant vector. The paper’s split-form identity gives ⟨1,F⟩<sub>H</sub> = −⟨D1,f⟩<sub>H</sub> for flux f and discrete flux derivative F, and this is zero since D1 = 0.
 
@@ -1722,7 +1722,7 @@
 
 **Definition.** The inflated mesh removes cell adjacencies across chosen fracture faces, so each side of a crack gets its own copy of the boundary. At each fracture point, each group of incident cells still linked by faces through that point gets its own copy of the point (our own). A trace restricts a discrete differential form to this boundary.
 
-**Problem.** For edge and face elements (degrees 1 and 2), every boundary form on the fractured mesh extends to the volume. For nodal elements (degree 0), this holds exactly when the fracture has no point contacts.
+**Problem.** For edge and face elements (degrees 1 and 2), every discrete form on the boundary of the inflated mesh is a trace from the volume. For nodal elements (degree 0), this holds exactly when the fracture has no point contacts.
 
 **How the definition helps.** Separate copies let boundary data differ on the two sides of a crack (our own). The paper’s trace theorem uses a local extension criterion for boundary degrees of freedom. At a point contact, boundary nodal values can disagree where a volume extension needs them to agree (our own).
 
@@ -1738,11 +1738,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 35J15. arXiv math.NA. Level 4: research.
 
-**Definition.** A quasi-Trefftz polynomial solves the linear equation Lu = f of order m, with smooth data, only to Taylor order at a point c. It has degree at most p ≥ m, and every derivative ∂ᵅ(Lv − f) with \|α\| ≤ p − m vanishes at c.
+**Definition.** A quasi-Trefftz polynomial solves the linear equation Lu = f of order m, with smooth data, only to Taylor order at a point c. It is a polynomial v of degree at most p ≥ m such that every derivative ∂ᵅ(Lv−f) with \|α\| ≤ p−m vanishes at c.
 
-**Problem.** Assume the coefficient of ∂₁ᵐ in L is nonzero at c. On the hyperplane x₁=c₁, prescribe each derivative ∂₁ʲv as a polynomial of degree at most p−j for 0≤j&lt;m. Exactly one quasi-Trefftz polynomial has these data.
+**Problem.** On the hyperplane x₁ = c₁, let each derivative ∂₁ʲv with 0 ≤ j &lt; m be a given polynomial of degree at most p−j. If the coefficient of ∂₁ᵐ in L is nonzero at c, exactly one quasi-Trefftz polynomial v has these data.
 
-**How the definition helps.** The Taylor conditions are finitely many linear equations for the polynomial’s coefficients (our own). Because the coefficient of ∂₁ᵐ is nonzero at c, they can be solved for the higher x₁-derivatives one order at a time, as in the Cauchy–Kovalevskaya theorem (our own). The hyperplane data fix the lower x₁-derivatives, so exactly one solution exists (our own).
+**How the definition helps.** The Taylor conditions are finitely many linear equations for the polynomial’s coefficients (our own). Since the coefficient of ∂₁ᵐ is nonzero at c, they give the higher x₁-derivatives order by order, as in the Cauchy–Kovalevskaya theorem (our own). The hyperplane data fix the lower x₁-derivatives, so exactly one solution exists (our own).
 
 **Paper or page:** [Polynomial quasi-Trefftz DG for PDEs with smooth coefficients: elliptic problems](https://arxiv.org/abs/2408.00392v2). It says: “Quasi-Trefftz methods overcome this limitation relying on elementwise "approximate solutions" of the PDE, in the sense of Taylor polynomials.”
 
@@ -1756,9 +1756,9 @@
 
 *True by definition. Confidence: medium.* MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 76D07. arXiv math.NA. Level 4: research.
 
-**Definition.** A compatible pair has a divergence-conforming velocity space Vₕ, with square-integrable divergence and matching normal components across shared faces, and a pressure space Qₕ that contains div v for every v in Vₕ.
+**Definition.** A compatible pair is a velocity space Vₕ and a pressure space Qₕ such that Qₕ contains div v for every v in Vₕ. Here Vₕ is divergence-conforming, which means that each v in Vₕ has a square-integrable divergence.
 
-**Problem.** Assume div Vₕ ⊆ Qₕ. Let a discrete velocity v satisfy ∫ q div v = 0 for all q in Qₕ. Then div v = 0.
+**Problem.** In a compatible pair, let a velocity v in Vₕ satisfy ∫ q div v = 0 for all q in Qₕ. Then div v = 0 almost everywhere.
 
 **How the definition helps.** Because div v lies in Qₕ, the constraint can be tested with q = div v itself (our own argument). This gives ∫(div v)² = 0, so div v = 0 almost everywhere.
 
@@ -1774,9 +1774,9 @@
 
 *True by definition.* MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 65N15. arXiv math.NA. Level 4: research.
 
-**Definition.** The nodal clipping map pushes each nodal value t into that node’s allowed interval \[a,b\], replacing it by min(b, max(a,t)). The method seeks its finite element solution in the range of this map, so every candidate already meets the bounds.
+**Definition.** The nodal clipping map pushes each nodal value t into that node’s allowed interval \[a,b\], replacing it by min(b, max(a,t)). The method seeks its finite element solution in the range of this map.
 
-**Problem.** The numerical solution satisfies the known bounds at every node, by construction. For linear reaction-diffusion problems, it is also the best approximation in the energy norm among all nodally bound-preserving finite element functions.
+**Problem.** The numerical solution satisfies the known bounds at every node, by construction. For linear reaction-diffusion problems, it is also the best approximation of the exact solution in the energy norm among all nodally bound-preserving finite element functions.
 
 **How the definition helps.** Every function in the range of the clipping map meets its nodal bounds. For the paper’s linear reaction-diffusion scheme, the clipped solution satisfies the discrete obstacle variational inequality. That inequality characterizes the energy-norm best approximation of the exact solution among bound-preserving functions (our own explanation).
 

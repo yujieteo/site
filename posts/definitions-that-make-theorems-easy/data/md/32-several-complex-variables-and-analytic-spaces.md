@@ -30,7 +30,7 @@
 
 **Wikipedia:** [Meromorphic function](https://en.wikipedia.org/wiki/Meromorphic_function). It says: “In several complex variables, a meromorphic function is defined to be locally a quotient of two holomorphic functions.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bergman coordinates linearize biholomorphisms
 
@@ -38,11 +38,11 @@
 
 *True by definition.* MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 3: graduate.
 
-**Definition.** Bergman representative coordinates at a point a of a bounded domain take the w̄-gradient at w = a of log(K(z,w)/K(a,w)), where K is the Bergman kernel, and apply the inverse Bergman metric at a. Dividing by K(a,w) and differentiating in w̄ removes the Jacobian factors that a biholomorphism puts into K (our own).
+**Definition.** Let K(z,w) be the Bergman kernel of a bounded domain, which reproduces square-integrable holomorphic functions, and fix a point a. The Bergman representative coordinates of z are the w̄-gradient at w = a of log(K(z,w)/K(a,w)), times the inverse Bergman metric at a. The Bergman metric is the matrix of mixed second derivatives of log K(z,z) in z and z̄.
 
 **Problem.** In representative coordinates centered at a and F(a), a holomorphic isomorphism F between bounded domains is locally its derivative dF(a).
 
-**How the definition helps.** Under F the kernel gains a factor J(z)·conj J(w), the ratio cancels the w part, and the w̄-gradient kills the constant J(z)/J(a) (our own calculation). The chain rule leaves a factor from dF(a), which the transformation law of the Bergman metric turns into dF(a) itself. The mixed derivative formula for the metric makes the coordinate map's derivative at a the identity.
+**How the definition helps.** Under F the kernel gains a factor J(z)·conj J(w), where J is the Jacobian determinant of F (our own). The ratio cancels the factor in w, and the w̄-gradient kills J(z)/J(a), which is constant in w (our own calculation). The chain rule leaves a factor from dF(a), which the transformation law of the Bergman metric turns into dF(a) itself. The mixed derivative formula for the metric makes the coordinate map's derivative at a the identity.
 
 **Paper or page:** [Local Rigidity of the Bergman Metric and of the Kähler Carathéodory Metric](https://arxiv.org/abs/2408.09572v2). It says: “the Bergman representative coordinate”
 
@@ -56,7 +56,7 @@
 
 *True by definition. Confidence: medium.* MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 3: graduate.
 
-**Definition.** The Bergman diagonal K(z,z) is the largest value of \|f(z)\|² among holomorphic functions on the domain with L² norm at most one.
+**Definition.** The Bergman diagonal K(z,z) of a bounded domain is the largest \|f(z)\|² among test functions, the holomorphic f with L² norm at most one. The Bergman kernel K(z,w) is the function, holomorphic in z and in w̄, with these values at w = z.
 
 **Problem.** If bounded domains increase to a bounded union, their Bergman kernels converge uniformly on compact subsets of the product of the union with itself.
 
@@ -64,7 +64,7 @@
 
 **nLab:** [Bergman kernel](https://ncatlab.org/nlab/show/Bergman+kernel). It says: “The Bergman kernel is the reproducing kernel for the Hilbert space of square integrable holomorphic functions in a domain in ℂⁿ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bergman kernels follow the Jacobian
 
@@ -80,7 +80,7 @@
 
 **nLab:** [Bergman kernel](https://ncatlab.org/nlab/show/Bergman+kernel). It says: “The Bergman kernel is the reproducing kernel for the Hilbert space of square integrable holomorphic functions”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Circle averaging fixes the origin kernel
 
@@ -106,15 +106,15 @@
 
 *True by definition.* MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)), 32A36. arXiv math.CV. Level 3: graduate.
 
-**Definition.** The Bergman space of a domain in ℂⁿ holds the holomorphic functions with finite squared integral. Its kernel vector k at w is the element with ⟨f, k⟩ = f(w) for every f, and K(w,w) = k(w) = ‖k‖² (our own).
+**Definition.** The Bergman space of a domain in ℂⁿ holds the holomorphic functions with finite squared integral. Its kernel vector k at w is the element with ⟨f, k⟩ = f(w) for every f, and the kernel value K(w,w) is k(w).
 
 **Problem.** Among functions of norm at most one, the largest squared modulus at w equals the kernel value K(w,w).
 
-**How the definition helps.** By Cauchy–Schwarz, \|f(w)\|² = \|⟨f, k⟩\|² ≤ ‖k‖² = K(w,w) whenever ‖f‖ ≤ 1 (our own). The unit vector k/‖k‖ attains the bound, and if k = 0 every value at w vanishes (our own).
+**How the definition helps.** The kernel vector turns evaluation into an inner product, so Cauchy–Schwarz gives \|f(w)\|² = \|⟨f, k⟩\|² ≤ ‖k‖² whenever ‖f‖ ≤ 1 (our own). Taking f = k gives ‖k‖² = k(w) = K(w,w), and the unit vector k/‖k‖ attains the bound (our own). If k = 0, every value at w vanishes (our own).
 
 **nLab:** [Bergman kernel](https://ncatlab.org/nlab/show/Bergman+kernel). It says: “The Bergman kernel is the reproducing kernel for the Hilbert space of square integrable holomorphic functions in a domain in ℂⁿ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Evaluation kernels multiply on products
 
@@ -130,7 +130,7 @@
 
 **nLab:** [Bergman kernel](https://ncatlab.org/nlab/show/Bergman+kernel). It says: “The Bergman kernel is the reproducing kernel for the Hilbert space of square integrable holomorphic functions in a domain in ℂⁿ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normalized forms share Cauchy reproduction
 
@@ -158,13 +158,13 @@
 
 **Definition.** A peak function at a boundary point p is holomorphic on the domain, continuous on its closure, equal to 1 at p and of modulus less than 1 elsewhere. The Bergman diagonal K(z,z) is the largest \|f(z)\|² among holomorphic f with L² norm at most one.
 
-**Problem.** At a boundary point p with a peak function, K(z,z) tends to infinity as z approaches p from inside.
+**Problem.** On a bounded domain, at a boundary point p with a peak function, the Bergman diagonal K(z,z) tends to infinity as z approaches p from inside.
 
-**How the definition helps.** The powers Fᵏ of a peak function have L² norms tending to zero by dominated convergence, while Fᵏ(z) → 1 as z → p for each fixed k (our own proof). So Fᵏ divided by its norm is a test function whose squared value near p is close to 1/‖Fᵏ‖², which is as large as we like.
+**How the definition helps.** The powers Fᵏ of a peak function F have L² norms tending to zero by dominated convergence, and Fᵏ(z) → 1 as z → p (our own proof). So Fᵏ divided by its norm has norm one, and its squared value near p is close to 1/‖Fᵏ‖², which is arbitrarily large.
 
 **Paper or page:** [Around L¹ (un)boundedness of Bergman and Szegö projections](https://arxiv.org/abs/2104.04009v1). It says: “there exists F ∈ A(D) such that F(z₀)=1 and \|F(z)\|&lt;1 for every z ∈ D̄ ∖ {z₀}.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Smaller domains enlarge Bergman diagonals
 
@@ -176,11 +176,11 @@
 
 **Problem.** If U ⊂ V are bounded domains and z lies in U, the Bergman diagonal on U is at least as large as on V.
 
-**How the definition helps.** Restricting a function from V to U keeps it holomorphic and does not raise its norm, so every test function on V gives one on U with the same value at z (our own proof). The supremum over the larger family on U is therefore at least as large.
+**How the definition helps.** Restricting a function from V to U keeps it holomorphic and does not raise its norm. So every function of norm at most one on V gives one on U with the same value at z (our own proof). The supremum over the larger family on U is therefore at least as large.
 
 **nLab:** [Bergman kernel](https://ncatlab.org/nlab/show/Bergman+kernel). It says: “The Bergman kernel is the reproducing kernel for the Hilbert space of square integrable holomorphic functions in a domain in ℂⁿ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unit flux gives Bochner–Martinelli reproduction
 
@@ -207,7 +207,7 @@
 
 *True by definition. Confidence: medium.* MSC 32A36 (Bergman spaces of functions in several complex variables). arXiv math.CV, math.FA. Level 3: graduate.
 
-**Definition.** The Berezin transform at z averages a bounded function over the domain with the weight \|K(w,z)\|²/K(z,z), where K(·,z) is the Bergman kernel vector that gives evaluation at z by inner product.
+**Definition.** Let K(·,z) be the Bergman kernel vector of a bounded domain, the square-integrable holomorphic function whose inner product with f gives f(z). The Berezin transform of a bounded function at z is its average over the domain with the weight \|K(w,z)\|²/K(z,z).
 
 **Problem.** On a bounded domain the Berezin transform is a contraction in supremum norm and fixes every bounded holomorphic function.
 
@@ -215,7 +215,7 @@
 
 **nLab:** [Bergman kernel](https://ncatlab.org/nlab/show/Bergman+kernel). It says: “The Bergman kernel is the reproducing kernel for the Hilbert space of square integrable holomorphic functions in a domain in ℂⁿ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bergman projection integrates square integrable inputs
 
@@ -223,7 +223,7 @@
 
 *True by definition. Confidence: medium.* MSC 32A36 (Bergman spaces of functions in several complex variables). arXiv math.CV, math.FA. Level 3: graduate.
 
-**Definition.** The Bergman projection P is the orthogonal projection of L² onto its closed subspace of square-integrable holomorphic functions, where the kernel vector K(·,z) gives evaluation at z by inner product.
+**Definition.** The Bergman projection P is the orthogonal projection of L² onto its closed subspace of square-integrable holomorphic functions. The kernel vector K(·,z) is the element of that subspace whose inner product with each holomorphic f in it gives f(z).
 
 **Problem.** On a bounded domain, Pf(z) equals the inner product of f with K(·,z) for every f in L².
 
@@ -231,7 +231,7 @@
 
 **nLab:** [Bergman kernel](https://ncatlab.org/nlab/show/Bergman+kernel). It says: “The Bergman kernel is the reproducing kernel for the Hilbert space of square integrable holomorphic functions in a domain in ℂⁿ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Square integrability removes hyperplane poles
 
@@ -239,15 +239,15 @@
 
 *Rules out counterexamples.* MSC 32A36 (Bergman spaces of functions in several complex variables). arXiv math.CV. Level 3: graduate.
 
-**Definition.** The Bergman space consists of holomorphic functions whose squared absolute value has finite volume integral. A negative power of a coordinate fails this near the hyperplane where that coordinate vanishes, since ∫\|w\|⁻²ᵏ over a disk about 0 diverges for k ≥ 1 (our own).
+**Definition.** The Bergman space of a domain consists of the holomorphic functions whose squared absolute value has finite volume integral. The norm of such a function is the square root of that integral.
 
-**Problem.** On a polydisc with a coordinate hyperplane removed, every Bergman function extends across the hyperplane with the same norm.
+**Problem.** On a polydisc with a coordinate hyperplane removed, every function in the Bergman space extends holomorphically across the hyperplane with the same norm.
 
-**How the definition helps.** Expand f as a Laurent series in the missing coordinate w; circle orthogonality makes each negative power give an infinite radial integral unless its coefficient vanishes (our own proof). The coefficients are holomorphic in the other coordinates, so a nonzero one is nonzero on a set of positive volume. The hyperplane has zero volume, so the extension keeps the norm.
+**How the definition helps.** A negative power w⁻ᵏ of the missing coordinate w is not square-integrable near 0, since ∫\|w\|⁻²ᵏ over a disk diverges (our own). Expand f as a Laurent series in w; its powers are orthogonal on circles, so a negative power with nonzero coefficient makes the integral infinite (our own proof). Here the coefficients are holomorphic in the other coordinates, so a nonzero one is nonzero on a set of positive volume. The hyperplane has zero volume, so the extension keeps the norm.
 
 **nLab:** [Bergman kernel](https://ncatlab.org/nlab/show/Bergman+kernel). It says: “The Bergman kernel is the reproducing kernel for the Hilbert space of square integrable holomorphic functions in a domain in ℂⁿ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Torus characters separate Laurent monomials
 
@@ -255,15 +255,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 32A36 (Bergman spaces of functions in several complex variables). arXiv math.CV, math.FA. Level 3: graduate.
 
-**Definition.** A Reinhardt domain is unchanged when each coordinate is rotated separately. Its admissible monomials are the products z<sup>α</sup> of integer powers that are holomorphic and square-integrable on it, and a rotation by θ multiplies z<sup>α</sup> by exp(iα·θ).
+**Definition.** A Reinhardt domain is unchanged when each coordinate is rotated separately. Its admissible monomials are the products z<sup>α</sup> of integer powers of the coordinates that are holomorphic and square-integrable on it.
 
-**Problem.** On a bounded Reinhardt domain the admissible Laurent monomials form an orthogonal basis of its square-integrable holomorphic functions.
+**Problem.** On a bounded Reinhardt domain the admissible monomials form an orthogonal basis of its square-integrable holomorphic functions.
 
-**How the definition helps.** Rotations preserve the inner product and multiply distinct monomials by distinct characters, so distinct monomials are orthogonal (our own explanation). Averaging f against each character extracts its Laurent coefficient, and uniqueness of Laurent expansions shows the monomials span. Square integrability keeps exactly the admissible powers.
+**How the definition helps.** A rotation by angles θ multiplies z<sup>α</sup> by exp(iα·θ) and preserves the inner product, so monomials with distinct α are orthogonal (our own explanation). Averaging f against each character exp(iα·θ) extracts its Laurent coefficient, and uniqueness of Laurent expansions shows the monomials span. Square integrability keeps exactly the admissible powers.
 
 **Paper or page:** [Projections onto Lᵖ-Bergman spaces of Reinhardt Domains](https://arxiv.org/abs/2303.10005v3). It says: “forms a Banach-space basis of Aᵖ(Ω,λ).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The polydisk maximum needs only its torus
 
@@ -279,7 +279,7 @@
 
 **Wikipedia:** [Shilov boundary](https://en.wikipedia.org/wiki/Shilov_boundary). It says: “the Shilov boundary of a polydisc 𝔻₁×𝔻₂×⋯×𝔻ₖ is the product of the boundaries ∂𝔻₁×∂𝔻₂×⋯×∂𝔻ₖ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Discriminants mark branch loci
 
@@ -287,15 +287,15 @@
 
 *True by definition. Confidence: medium.* MSC 32B05 (Analytic algebras and generalizations, preparation theorems), 32H35. arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** The discriminant of a monic polynomial is the product of the squared differences of its roots, so it vanishes exactly when two roots collide. For a Weierstrass polynomial, monic in w with holomorphic lower coefficients vanishing at the base origin, it is a holomorphic function on the base.
+**Definition.** The discriminant of a monic polynomial is the product of the squared differences of its roots, so it vanishes exactly when two roots collide. A Weierstrass polynomial is monic in w, and its lower coefficients are holomorphic in the other variables, the base, and vanish at the base origin.
 
 **Problem.** Near the origin, a square-free Weierstrass polynomial defines separate holomorphic sheets above exactly those base points where its discriminant is nonzero. Each sheet projects isomorphically onto a neighborhood of the base point.
 
-**How the definition helps.** Where the discriminant is nonzero the roots are simple, and the implicit function theorem gives a holomorphic sheet through each (our own comparison). Where it vanishes, a repeated root gives a fiber point of multiplicity above one, so the sheets do not separate. Symmetry makes the root product a polynomial in the coefficients, matching the determinant formula by the resultant identity.
+**How the definition helps.** Where the discriminant is nonzero the roots are simple, and the implicit function theorem gives a holomorphic sheet through each (our own comparison). Where it vanishes, a repeated root gives a fiber point of multiplicity above one, so the sheets do not separate. Symmetry makes the root product a polynomial in the coefficients, so the discriminant is a holomorphic function on the base.
 
 **Wikipedia:** [Discriminant](https://en.wikipedia.org/wiki/Discriminant). It says: “The discriminant of a polynomial over a field is zero if and only if the polynomial has a multiple root in some field extension.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Local algebras determine germ maps
 
@@ -311,7 +311,7 @@
 
 **Wikipedia:** [Complex analytic variety](https://en.wikipedia.org/wiki/Complex_analytic_variety). It says: “Morphisms of complex analytic varieties are defined to be morphisms of the underlying locally ringed spaces”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Thick intersections govern gluing
 
@@ -327,7 +327,7 @@
 
 **Wikipedia:** [Complex analytic variety](https://en.wikipedia.org/wiki/Complex_analytic_variety). It says: “Define a sheaf of rings on X by letting 𝒪ₓ be the restriction to X of 𝒪ᵤ/(f₁, …, fₖ)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weierstrass norms eliminate coordinates
 
@@ -343,7 +343,7 @@
 
 **nLab:** [Weierstrass preparation theorem](https://ncatlab.org/nlab/show/Weierstrass+preparation+theorem). It says: “where r = r(z,w) is a polynomial of degree &lt; k.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weierstrass polynomials give free quotients
 
@@ -351,15 +351,15 @@
 
 *True by definition.* MSC 32B05 (Analytic algebras and generalizations, preparation theorems), 32B10. arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** A Weierstrass polynomial of degree d in w is monic in w, with lower coefficients that are holomorphic germs in the other variables vanishing at the origin. Because it is monic, one can divide by it as by a monic polynomial, leaving a remainder of degree below d.
+**Definition.** A Weierstrass polynomial of degree d in w is monic in w. Its lower coefficients are holomorphic germs in the other variables that vanish at the origin.
 
 **Problem.** Let f be a holomorphic germ whose restriction to the w-axis vanishes to finite order d &gt; 0 at the origin. Modulo multiples of f, the powers of w of degrees zero through d − 1 form a basis over germs in the other variables.
 
-**How the definition helps.** Weierstrass preparation writes f as a Weierstrass polynomial of degree d times a unit, so both generate the same ideal (our own proof). Weierstrass division gives each germ a unique remainder of degree below d. The remainder's coefficients are the unique coordinates in the basis 1, w, …, w<sup>(d−1)</sup>.
+**How the definition helps.** Weierstrass preparation writes f as a Weierstrass polynomial of degree d times a unit, so both generate the same ideal (our own proof). Weierstrass division by this monic polynomial gives each germ a unique remainder, a polynomial in w of degree below d. The remainder's coefficients are the unique coordinates in the basis 1, w, …, w<sup>(d−1)</sup>.
 
 **nLab:** [Weierstrass preparation theorem](https://ncatlab.org/nlab/show/Weierstrass+preparation+theorem). It says: “where r = r(z,w) is a polynomial of degree &lt; k.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weierstrass preparation makes projections finite
 
@@ -367,15 +367,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 32B05 (Analytic algebras and generalizations, preparation theorems). arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** A germ f is regular of order d in w when f(0,…,0,w) has a zero of order d at w = 0. A Weierstrass polynomial of degree d is monic in w, with holomorphic lower coefficients vanishing at the base origin, so each nearby fiber has exactly d roots counted with multiplicity.
+**Definition.** A germ f is regular of order d in w when f(0,…,0,w) has a zero of order d at w = 0. A Weierstrass polynomial of degree d is monic in w, with holomorphic lower coefficients that vanish at the base origin.
 
 **Problem.** Near the origin, the zeros of a germ regular of positive order d in w project finitely onto the other coordinates. Each fiber contains d roots counted with multiplicity.
 
-**How the definition helps.** Weierstrass preparation writes f as a Weierstrass polynomial times a function without zeros, so both have the same zeros (our own explanation). After shrinking the base, all d roots stay in a small disk, so the projection has compact preimages of compact sets.
+**How the definition helps.** Weierstrass preparation writes f as a Weierstrass polynomial of degree d times a function without zeros, so both have the same zeros (our own explanation). A monic polynomial of degree d has exactly d roots in each fiber, counted with multiplicity. After shrinking the base, all d roots stay in a small disk, so the projection has compact preimages of compact sets.
 
 **nLab:** [Weierstrass preparation theorem](https://ncatlab.org/nlab/show/Weierstrass+preparation+theorem). It says: “Then there is a neighborhood of origin such that f is uniquely representable in the form f = P · h where P is a Weierstrass polynomial of degree d of w and h(0) ≠ 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bounded semianalytic sets project subanalytically
 
@@ -409,7 +409,7 @@
 
 **Paper or page:** [On subanalytic geometry](https://arxiv.org/abs/2507.23622v1). It says: “Globally subanalytic sets have only finitely many connected components.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reduced spaces cannot detect nilpotents
 
@@ -425,7 +425,7 @@
 
 **Wikipedia:** [Analytic space](https://en.wikipedia.org/wiki/Analytic_space). It says: “An analytic space is reduced if every local model for the space is defined by a radical sheaf of ideals.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Universal analytification preserves fiber products
 
@@ -441,7 +441,7 @@
 
 **nLab:** [analytification](https://ncatlab.org/nlab/show/analytification). It says: “For any complex analytic space Z, the morphism of locally ringed spaces Xᵃⁿ → X induces a bijection”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normality lets bounded functions extend
 
@@ -459,7 +459,7 @@
 
 **Paper or page:** [Grauert-Riemenschneider multiplier ideal sheaves and the (optimal) Briançon-Skoda number](https://arxiv.org/abs/2104.14047v1). It says: “the sheaf of weakly holomorphic functions on X.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bott–Chern classes map to both theories
 
@@ -475,7 +475,7 @@
 
 **Wikipedia:** [Bott–Chern cohomology](https://en.wikipedia.org/wiki/Bott%E2%80%93Chern_cohomology). It says: “The theory admits canonical morphisms to de Rham and Dolbeault cohomology and to the related Aeppli cohomology.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cartan generators globalize local equations
 
@@ -483,15 +483,15 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 32C35 (Analytic sheaves and cohomology groups), 32E10. arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** The ideal sheaf of a closed analytic subset A consists of the local holomorphic functions that vanish on A. At each point outside A it contains the constant 1 (our own). It is coherent, meaning it has finite local lists of generators and relations.
+**Definition.** The ideal sheaf of a closed analytic subset A of a complex manifold consists of the local holomorphic functions that vanish on A.
 
 **Problem.** On a Stein manifold, one that embeds properly in some ℂᴺ, every closed analytic subset is the common zero set of a family of global holomorphic functions.
 
-**How the definition helps.** Cartan’s theorem A gives global functions that generate the ideal sheaf at every point, and all of them vanish on A. At a point outside A they generate 1, so at least one of them is nonzero there (our own argument).
+**How the definition helps.** The ideal sheaf is coherent, meaning it has finite local lists of generators and relations. So Cartan’s theorem A gives global functions that generate it at every point, and all of them vanish on A. At a point outside A the ideal sheaf contains the constant 1 (our own). So the global functions generate 1 there, and at least one of them is nonzero there (our own argument).
 
 **Paper or page:** [Deformation of nef adjoint canonical line bundles](https://arxiv.org/abs/2510.23967v1). It says: “Then ℱ is globally generated by its sections”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Coherent ideals algebraize thickened subspaces
 
@@ -517,7 +517,7 @@
 
 *True by definition.* MSC 32C35 (Analytic sheaves and cohomology groups). arXiv math.CV. Level 3: graduate.
 
-**Definition.** Bott–Chern cohomology of type (p, q), with p holomorphic and q antiholomorphic differentials, takes forms killed by both ∂ and ∂̄, modulo forms ∂∂̄β. Both the condition and the relation treat ∂ and ∂̄ alike, up to sign (our own).
+**Definition.** Bott–Chern cohomology of type (p, q), with p holomorphic and q antiholomorphic differentials, takes forms killed by both ∂ and ∂̄, modulo forms ∂∂̄β.
 
 **Problem.** Complex conjugation gives an antilinear isomorphism between Bott–Chern groups of types (p, q) and (q, p).
 
@@ -525,7 +525,7 @@
 
 **Wikipedia:** [Bott–Chern cohomology](https://en.wikipedia.org/wiki/Bott%E2%80%93Chern_cohomology). It says: “Complex conjugation exchanges forms of bidegree (p,q) with forms of bidegree (q,p).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dolbeault products are wedge products
 
@@ -533,15 +533,15 @@
 
 *True by definition. Confidence: medium.* MSC 32C35 (Analytic sheaves and cohomology groups), 32W05. arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** Dolbeault cohomology of a complex manifold takes smooth forms of type (p, q) killed by ∂̄, modulo forms ∂̄γ. Because ∂̄ obeys the graded product rule, a wedge of two ∂̄-closed forms is ∂̄-closed, and it is ∂̄-exact if one factor is (our own).
+**Definition.** Dolbeault cohomology of a complex manifold takes smooth forms of type (p,q), with p differentials dzⱼ and q differentials dz̄ₖ, that are killed by ∂̄. Two such forms give the same class when they differ by a form ∂̄γ.
 
 **Problem.** On a complex manifold, Dolbeault classes compute the sheaf cohomology of holomorphic forms. Under this identification the cup product is the wedge product of forms, with the usual graded signs.
 
-**How the definition helps.** The graded product rule makes the wedge product well defined on classes (our own). The Dolbeault lemma and partitions of unity resolve holomorphic forms by smooth forms, and the wedge product on this resolution computes the cup product (our own).
+**How the definition helps.** Because ∂̄ obeys the graded product rule, a wedge of two ∂̄-closed forms is ∂̄-closed, and it is ∂̄-exact if one factor is (our own). So the wedge product is well defined on classes (our own). The Dolbeault lemma and partitions of unity resolve holomorphic forms by smooth forms, and the wedge product on this resolution computes the cup product (our own).
 
 **nLab:** [Dolbeault theorem](https://ncatlab.org/nlab/show/Dolbeault+theorem). It says: “its Dolbeault cohomology in bi-degree (p,q) is naturally isomorphic to the abelian sheaf cohomology in degree q”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Holomorphic cohomology receives a Hodge projection
 
@@ -549,15 +549,15 @@
 
 *True by definition.* MSC 32C35 (Analytic sheaves and cohomology groups), 14F25. arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** Hᵏ(X, ℂ) is computed by smooth forms with d, and Hᵏ(X, 𝒪) by (0, k)-forms, those with no holomorphic differential dzⱼ, with ∂̄. Keeping only the (0, k) part of a form turns d into ∂̄, because d of a term with some dzⱼ still contains a dzⱼ (our own).
+**Definition.** On a complex manifold X, the (0, k) part of a smooth k-form keeps only its terms with no holomorphic differential dzⱼ. The cohomology Hᵏ(X, ℂ) is computed by smooth forms with d. The cohomology Hᵏ(X, 𝒪) of the sheaf 𝒪 of holomorphic functions is computed by (0, k)-forms with ∂̄.
 
-**Problem.** For a compact Kähler manifold X, including the constant sheaf ℂ into 𝒪 induces the Hodge projection Hᵏ(X,ℂ) → H⁰˒ᵏ(X) ≅ Hᵏ(X,𝒪).
+**Problem.** For a compact Kähler manifold X, the inclusion of the constant sheaf ℂ into 𝒪 induces a map Hᵏ(X,ℂ) → Hᵏ(X,𝒪). This map is the projection of the Hodge decomposition, which splits Hᵏ(X,ℂ) by type, onto the summand H⁰˒ᵏ(X) ≅ Hᵏ(X,𝒪).
 
-**How the definition helps.** Under the de Rham and Dolbeault theorems, the inclusion of ℂ into 𝒪 becomes the map that keeps only the (0, k) part of a form (our own). This map respects derivatives, as the definition shows (our own). On a compact Kähler manifold, the Hodge decomposition makes it the projection onto the summand H⁰˒ᵏ(X).
+**How the definition helps.** Taking the (0, k) part turns d into ∂̄, because d of a term with some dzⱼ still contains a dzⱼ (our own). So under the de Rham and Dolbeault theorems, the inclusion of ℂ into 𝒪 becomes the map that takes the (0, k) part of a form (our own). On a compact Kähler manifold, the Hodge decomposition makes it the projection onto the summand H⁰˒ᵏ(X).
 
 **Paper or page:** [Generic vanishing theorem for Fujiki class C](https://arxiv.org/abs/2309.09738v1). It says: “coincides with the projection Hᵏ(X, ℂ) → H⁰˒ᵏ(X) given by the Hodge decomposition”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Local presentations preserve pullback coherence
 
@@ -565,15 +565,15 @@
 
 *True by definition.* MSC 32C35 (Analytic sheaves and cohomology groups). arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** A sheaf on a complex analytic space is finitely presented if near each point it is the cokernel of a finite matrix 𝒪ᵖ → 𝒪ⁿ of holomorphic functions. By Oka’s theorem, the coherent sheaves are exactly the finitely presented ones (our own).
+**Definition.** A sheaf on a complex analytic space is finitely presented if near each point it is the cokernel of a finite matrix 𝒪ᵖ → 𝒪ⁿ of holomorphic functions.
 
-**Problem.** Pulling back a coherent analytic sheaf along any holomorphic map of complex analytic spaces gives a coherent sheaf.
+**Problem.** The pullback of a finitely presented sheaf along a holomorphic map of complex analytic spaces is finitely presented. By Oka’s theorem, the coherent sheaves are exactly the finitely presented ones, so pullback preserves coherent analytic sheaves (our own).
 
-**How the definition helps.** Pullback is a tensor product, which preserves cokernels, so the pulled-back sheaf is the cokernel of the matrix with its entries composed with the map (our own argument). That matrix is still finite, so the pullback is finitely presented and hence coherent.
+**How the definition helps.** Pullback is a tensor product, which preserves cokernels (our own argument). So the pulled-back sheaf is the cokernel of the same matrix with its entries composed with the map. That matrix is still finite, so the pullback is finitely presented.
 
 **nLab:** [coherent sheaf](https://ncatlab.org/nlab/show/coherent+sheaf). It says: “finitely presented if there is an exact sequence of the form 𝒪ᵖ → 𝒪ⁿ → ℰ → 0 with p and n finite.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Properness preserves algebraic global sections
 
@@ -581,7 +581,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 32C35 (Analytic sheaves and cohomology groups), 14F06. arXiv math.AG, math.CV. Level 3: graduate.
 
-**Definition.** A complex algebraic variety, separated and of finite type over ℂ, is proper if its complex points form a compact space in the usual topology. Equivalently, its structural map stays closed after every algebraic change of base.
+**Definition.** A complex algebraic variety, separated and of finite type over ℂ, is proper if its complex points form a compact space in the usual topology.
 
 **Problem.** On a proper complex variety, take a coherent algebraic sheaf, one with finitely many local generators and relations. Every global analytic section of its analytification comes from exactly one global algebraic section.
 
@@ -618,15 +618,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 32C35 (Analytic sheaves and cohomology groups), 32Q28. arXiv math.CV. Level 3: graduate.
 
-**Definition.** Take an open cover of a complex manifold in which every nonempty finite intersection is Stein, that is, embeds as a closed complex submanifold of some ℂᴺ. By Cartan’s theorem B, a coherent sheaf has no higher cohomology on each such intersection.
+**Definition.** A complex manifold is Stein if it embeds as a closed complex submanifold of some ℂᴺ. A Stein cover of a complex manifold is an open cover in which every nonempty finite intersection is Stein.
 
-**Problem.** For a coherent analytic sheaf, the Čech cohomology of such a cover equals its sheaf cohomology.
+**Problem.** For a coherent analytic sheaf on a complex manifold, the Čech cohomology of a Stein cover equals the sheaf cohomology.
 
-**How the definition helps.** Leray’s theorem says that Čech cohomology of a cover computes sheaf cohomology when the sheaf has no higher cohomology on any finite intersection. Cartan’s theorem B gives exactly this vanishing on Stein intersections.
+**How the definition helps.** By Cartan’s theorem B, a coherent analytic sheaf has no higher cohomology on a Stein manifold, hence on each finite intersection of the cover. Leray’s theorem says that Čech cohomology of a cover computes sheaf cohomology when the sheaf has no higher cohomology on any finite intersection.
 
 **nLab:** [Stein manifold](https://ncatlab.org/nlab/show/Stein+manifold). It says: “the positive-degree abelian sheaf cohomology with values in any analytic coherent sheaf on any Stein manifold vanishes”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Stein vanishing lifts sections
 
@@ -634,15 +634,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 32C35 (Analytic sheaves and cohomology groups), 32E10. arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** For a closed analytic subspace Y with ideal sheaf I, the restriction of an analytic module F to Y is the quotient F/IF. It fits in the exact sequence 0 → IF → F → F/IF → 0 (our own).
+**Definition.** For a closed analytic subspace Y with ideal sheaf I, the restriction of an analytic module F to Y is the quotient F/IF.
 
 **Problem.** On a Stein manifold, every global section of the restriction of a coherent analytic sheaf to a closed analytic subspace extends to the manifold.
 
-**How the definition helps.** By the long exact cohomology sequence, a global section of F/IF lifts to F when H¹(X, IF) vanishes (our own argument). IF is coherent, so Cartan’s theorem B makes this group vanish on a Stein manifold.
+**How the definition helps.** The sequence 0 → IF → F → F/IF → 0 is exact (our own). By its long exact cohomology sequence, a global section of F/IF lifts to F when H¹(X, IF) vanishes (our own argument). IF is coherent, so Cartan’s theorem B makes this group vanish on a Stein manifold.
 
 **nLab:** [Cartan theorem B](https://ncatlab.org/nlab/show/Cartan+theorem+B). It says: “On a Stein manifold Σ and for A an analytic coherent sheaf on Σ then all the positive-degree abelian sheaf cohomology groups of Σ with coefficients in A vanish”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Analytic polyhedra supply boundary poles
 
@@ -650,15 +650,15 @@
 
 *True by definition.* MSC 32D05 (Domains of holomorphy). arXiv math.CV. Level 3: graduate.
 
-**Definition.** An analytic polyhedron in an open set D is the set where \|f₁\| &lt; 1, …, \|f<sub>k</sub>\| &lt; 1, for holomorphic f<sub>j</sub> on D, with compact closure inside D. At each boundary point p some \|f<sub>j</sub>(p)\| = 1, so 1/(f<sub>j</sub> − f<sub>j</sub>(p)) is holomorphic inside and blows up at p (our own).
+**Definition.** Let f₁, …, fₖ be holomorphic functions on an open set D of ℂⁿ. The set where every \|fⱼ\| &lt; 1 is an analytic polyhedron if its closure is a compact subset of D.
 
-**Problem.** Each connected component of an analytic polyhedron is a domain of holomorphy.
+**Problem.** Each connected component of an analytic polyhedron is a domain of holomorphy. That is, its holomorphic functions have no common holomorphic extension across any part of its boundary.
 
-**How the definition helps.** Each boundary point p of a component carries a holomorphic function on the component that is unbounded near p. Our own proof uses these functions to block a common extension across any piece of the boundary.
+**How the definition helps.** At each boundary point p some \|fⱼ(p)\| = 1, so 1/(fⱼ − fⱼ(p)) is holomorphic inside and blows up at p (our own). So each boundary point p of a component carries a holomorphic function on the component that is unbounded near p. Our own proof uses these functions to block a common extension across any piece of the boundary.
 
 **Wikipedia:** [Analytic polyhedron](https://en.wikipedia.org/wiki/Analytic_polyhedron). It says: “Every analytic polyhedron is a domain of holomorphy and it is thus pseudo-convex.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Boundary distance handles increasing unions
 
@@ -666,11 +666,11 @@
 
 *True by definition.* MSC 32D05 (Domains of holomorphy), 32E40. arXiv math.CV. Level 3: graduate.
 
-**Definition.** A domain D other than ℂⁿ passes the distance test if −log of the distance to its complement is plurisubharmonic, that is, subharmonic on every complex line. When the domain grows, its distances grow, so −log of the distance falls (our own).
+**Definition.** A domain D other than ℂⁿ passes the distance test if −log of the distance to its complement is plurisubharmonic. Plurisubharmonic means subharmonic on every complex line.
 
-**Problem.** An increasing union of domains of holomorphy in ℂⁿ is a domain of holomorphy.
+**Problem.** An increasing union of domains of holomorphy in ℂⁿ is a domain of holomorphy. A domain of holomorphy is one whose holomorphic functions have no common holomorphic extension across its boundary.
 
-**How the definition helps.** Domains of holomorphy are exactly the domains that pass the test, and ℂⁿ is one, so it suffices to test a union other than ℂⁿ (our own). Distances increase to the distance for the union, because each closed ball in the union eventually lies in one domain. So −log of the distance decreases to a finite limit, and such limits keep plurisubharmonicity (our own).
+**How the definition helps.** Domains of holomorphy are exactly ℂⁿ and the domains that pass the distance test, so test a union other than ℂⁿ (our own). When the domain grows, its distances grow, so −log of the distance falls (our own). The distances increase to the distance for the union, because each closed ball in the union eventually lies in one domain. So −log of the distance decreases to a finite limit, and such limits keep plurisubharmonicity (our own).
 
 **Wikipedia:** [Domain of holomorphy](https://en.wikipedia.org/wiki/Domain_of_holomorphy). It says: “is an ascending sequence of domains of holomorphy, then their union”
 
@@ -692,7 +692,7 @@
 
 **Wikipedia:** [Domain of holomorphy](https://en.wikipedia.org/wiki/Domain_of_holomorphy). It says: “any function holomorphic on U ∖ K can be analytically continued to U”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Holomorphic convexity preserves products
 
@@ -700,11 +700,11 @@
 
 *True by definition.* MSC 32D05 (Domains of holomorphy). arXiv math.CV. Level 3: graduate.
 
-**Definition.** The holomorphic hull of a compact set K in a domain D is the set of x ∈ D with \|f(x)\| ≤ max<sub>K</sub> \|f\| for every holomorphic f on D. By the Cartan–Thullen theorem, D is a domain of holomorphy exactly when every compact set has a compact hull (our own).
+**Definition.** Let K be a compact set in a domain D of ℂⁿ. Its holomorphic hull is the set of x in D with \|f(x)\| ≤ max<sub>K</sub> \|f\| for every holomorphic f on D.
 
-**Problem.** The product of two domains of holomorphy is a domain of holomorphy.
+**Problem.** The product of two domains of holomorphy is a domain of holomorphy. A domain of holomorphy is one whose holomorphic functions have no common holomorphic extension across its boundary.
 
-**How the definition helps.** Functions of one factor alone are holomorphic on the product, so the hull of K lies in the product of the hulls of its two projections. That product is compact and the hull is closed in the product domain, so the hull is compact (our own).
+**How the definition helps.** A function of one factor is holomorphic on the product, so the hull of K lies in the product of the hulls of its projections. By the Cartan–Thullen theorem, a domain is a domain of holomorphy exactly when every compact set has a compact holomorphic hull (our own). So the hulls of the projections are compact, and the hull of K is a closed subset of their product, hence compact (our own).
 
 **Wikipedia:** [Domain of holomorphy](https://en.wikipedia.org/wiki/Domain_of_holomorphy). It says: “Ω₁ × Ω₂ is a domain of holomorphy.”
 
@@ -718,11 +718,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 32D05 (Domains of holomorphy). arXiv math.CV. Level 3: graduate.
 
-**Definition.** The holomorphic hull of a compact set K in a domain D is the set of x in D with \|f(x)\| ≤ max<sub>K</sub> \|f\| for every holomorphic f on D. Derivatives of holomorphic functions are holomorphic, so hull points obey the same bound for every derivative (our own).
+**Definition.** Let K be a compact set in a domain D of ℂⁿ. Its holomorphic hull is the set of x in D with \|f(x)\| ≤ max<sub>K</sub> \|f\| for every holomorphic f on D.
 
 **Problem.** In a proper domain of holomorphy, a nonempty compact set and its holomorphic hull have equal distances to the boundary in the maximum norm.
 
-**How the definition helps.** Cauchy estimates on K bound every derivative, and the hull inherits these bounds. So at each hull point every Taylor series converges on the polydisk of radius r, for any r below the distance from K to the boundary. If that polydisk left the domain, every function would extend across the boundary, which a domain of holomorphy forbids (our own).
+**How the definition helps.** Derivatives of holomorphic functions are holomorphic, so hull points obey the same bound for every derivative (our own). Cauchy estimates on K bound every derivative, and the hull inherits these bounds. So at each hull point every Taylor series converges on the polydisk of radius r, for any r below the distance from K to the boundary. If that polydisk left the domain, every function would extend across the boundary, which a domain of holomorphy forbids (our own).
 
 **Wikipedia:** [Domain of holomorphy](https://en.wikipedia.org/wiki/Domain_of_holomorphy). It says: “The equivalence of 1, 2, 3 is the Cartan–Thullen theorem.”
 
@@ -736,7 +736,7 @@
 
 *Rules out counterexamples.* MSC 32D05 (Domains of holomorphy), 32A05. arXiv math.CV. Level 3: graduate.
 
-**Definition.** A complete Reinhardt domain D contains, with each point z, every point w with \|w<sub>j</sub>\| ≤ \|z<sub>j</sub>\| for all j. Its logarithmic image is the set of vectors (log\|z<sub>1</sub>\|, …, log\|z<sub>n</sub>\|) for points of D with no zero coordinate. A power series about 0 converges absolutely on a set whose logarithmic image is convex (our own).
+**Definition.** A complete Reinhardt domain D contains, with each point z, every point w with \|wⱼ\| ≤ \|zⱼ\| for all j. Its logarithmic image is the set of vectors (log\|z₁\|, …, log\|zₙ\|) for points of D with no zero coordinate.
 
 **Problem.** A complete Reinhardt domain with a nonconvex logarithmic image cannot be a domain of holomorphy.
 
@@ -744,7 +744,7 @@
 
 **Wikipedia:** [Function of several complex variables](https://en.wikipedia.org/wiki/Function_of_several_complex_variables). It says: “is a logarithmically convex Reinhardt domain with centre a = 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nonextendable functions are generic
 
@@ -844,11 +844,11 @@
 
 *True by definition. Confidence: medium.* MSC 32E10 (Stein spaces). arXiv math.CV. Level 3: graduate.
 
-**Definition.** By Cartan’s criterion, a complex space is Stein exactly when every coherent analytic sheaf on it, one with finite local presentations, has zero cohomology in all positive degrees (our own).
+**Definition.** Here a complex space is Stein if every coherent analytic sheaf on it has zero cohomology in all positive degrees. A coherent analytic sheaf is one with finite local presentations.
 
 **Problem.** The source of a finite holomorphic map to a Stein space is Stein. Here finite means proper with finite fibers.
 
-**How the definition helps.** A finite map has a coherent direct image, by the finite mapping theorem, and no higher direct images, so cohomology upstairs equals cohomology downstairs (our own). Downstairs it vanishes because the target is Stein, so the source passes the test (our own).
+**How the definition helps.** A finite map has a coherent direct image, by the finite mapping theorem, and no higher direct images, so cohomology upstairs equals cohomology downstairs (our own). Downstairs it vanishes because the target is Stein, so the source passes the test (our own). By Cartan’s criterion, this vanishing test agrees with the usual definition of a Stein space (our own).
 
 **nLab:** [Cartan theorem B](https://ncatlab.org/nlab/show/Cartan+theorem+B). It says: “all the positive-degree abelian sheaf cohomology groups of Σ with coefficients in A vanish”
 
@@ -888,7 +888,7 @@
 
 **Wikipedia:** [Oka–Weil theorem](https://en.wikipedia.org/wiki/Oka%E2%80%93Weil_theorem). It says: “every holomorphic function in an open neighborhood of K can be approximated uniformly on K”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Retractions preserve extension norms
 
@@ -951,11 +951,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 32E40 (The Levi problem), 32U05, 32U10. arXiv math.CV. Level 3: graduate.
 
-**Definition.** A domain G in ℂⁿ is pseudoconvex if it has a continuous exhaustion function, one with relatively compact sublevel sets, that is subharmonic on every complex line. This can be checked near each boundary point (our own).
+**Definition.** A domain G in ℂⁿ is pseudoconvex if it has a continuous exhaustion function, one with relatively compact sublevel sets, that is subharmonic on every complex line.
 
 **Problem.** A domain in ℂⁿ is a domain of holomorphy, one carrying a holomorphic function that cannot be continued beyond it, exactly when it is pseudoconvex.
 
-**How the definition helps.** Being a domain of holomorphy is global, while pseudoconvexity is a local test at the boundary. On a domain of holomorphy, −log of the distance to the boundary is plurisubharmonic, which gives the easy direction. The converse is the Levi problem, solved by Oka and later by Hörmander’s L² methods (our own).
+**How the definition helps.** Being a domain of holomorphy is a global property, while pseudoconvexity can be checked near each boundary point (our own). On a domain of holomorphy, −log of the distance to the boundary is subharmonic on every complex line, which gives the easy direction. The converse is the Levi problem, solved by Oka and later by Hörmander’s L² methods (our own).
 
 **Wikipedia:** [Pseudoconvexity](https://en.wikipedia.org/wiki/Pseudoconvexity), [Domain of holomorphy](https://en.wikipedia.org/wiki/Domain_of_holomorphy), [Plurisubharmonic function](https://en.wikipedia.org/wiki/Plurisubharmonic_function). It says: “Pseudoconvex sets are important, as they allow for classification of domains of holomorphy.”
 
@@ -970,11 +970,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 32F45 (Invariant metrics and pseudodistances in several complex variables). arXiv math.CV. Level 3: graduate.
 
-**Definition.** The Lempert function at (x, y) is the least hyperbolic distance from a to b over holomorphic discs f in the domain with f(a) = x and f(b) = y. On a bounded convex domain it equals the Kobayashi distance. Discs into a convex domain can be averaged point by point (our own).
+**Definition.** The Lempert function of a domain at (x, y) is the infimum of the hyperbolic distance from a to b in the unit disc. The infimum runs over holomorphic discs f, maps from the unit disc into the domain, with f(a) = x and f(b) = y. The Kobayashi distance is the largest pseudodistance that is at most the Lempert function.
 
 **Problem.** Every Kobayashi ball in a bounded convex domain is Euclidean convex.
 
-**How the definition helps.** Join the center c to two points of the ball by discs f and g that reach them within the radius (our own). Reparametrize so that f(0) = g(0) = c and both reach their endpoints at the same parameter. Then any convex combination of f and g is a disc of the same cost, and Lempert’s theorem turns this into a Kobayashi bound (our own).
+**How the definition helps.** Discs into a convex domain can be averaged point by point, and there Lempert’s theorem makes the Kobayashi distance equal the Lempert function (our own). Join the center c to two points of the ball by discs f and g that reach them within the radius (our own). Reparametrize so that f(0) = g(0) = c and both reach their endpoints at the same parameter. Then any convex combination of f and g is a disc of the same cost, which bounds the Lempert function at the combined point (our own).
 
 **Wikipedia:** [Kobayashi metric](https://en.wikipedia.org/wiki/Kobayashi_metric). It says: “the Kobayashi pseudometric dₓ is defined as the largest pseudometric on X”
 
@@ -989,7 +989,7 @@
 
 *True by definition.* MSC 32F45 (Invariant metrics and pseudodistances in several complex variables), 32A25. arXiv math.CV. Level 3: graduate.
 
-**Definition.** On a bounded domain with Bergman kernel K, the Bergman length of a tangent vector v at z is the supremum of \|df(z)v\|/√K(z,z). The supremum runs over holomorphic f of L² norm 1 with f(z) = 0, such as a bounded function vanishing at z times K(·, z), rescaled (our own).
+**Definition.** On a bounded domain, the Bergman kernel K(·,z) is the square-integrable holomorphic function whose inner product with each such f gives f(z). The Bergman length of a tangent vector v at z is the supremum of \|df(z)v\|/√K(z,z). The supremum runs over holomorphic f of L² norm 1 with f(z) = 0.
 
 **Problem.** On a bounded domain, Bergman length dominates Carathéodory length, the supremum of \|dh(z)v\| over holomorphic maps h into the unit disc with h(z) = 0.
 
@@ -997,7 +997,7 @@
 
 **Paper or page:** [Local Rigidity of the Bergman Metric and of the Kähler Carathéodory Metric](https://arxiv.org/abs/2408.09572v2). It says: “BΩ(z, v) ≥ CΩ(z, v)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Carathéodory distance ignores analytic holes
 
@@ -1005,15 +1005,15 @@
 
 *Rules out counterexamples.* MSC 32F45 (Invariant metrics and pseudodistances in several complex variables). arXiv math.CV. Level 3: graduate.
 
-**Definition.** The Carathéodory pseudodistance between two points is the supremum of their hyperbolic distances after mapping by holomorphic maps into the unit disc. These test maps are bounded, so by Riemann’s extension theorem they extend across any proper closed analytic subset (our own).
+**Definition.** The Carathéodory pseudodistance between two points of a complex manifold is a supremum over test maps, the holomorphic maps from the manifold into the unit disc. It is the supremum of the hyperbolic distances between the images of the two points.
 
 **Problem.** Removing a proper closed analytic subset from a connected complex manifold leaves the Carathéodory pseudodistance unchanged on the remaining points.
 
-**How the definition helps.** Every test map on the complement extends to the whole manifold, and the maximum principle keeps its values in the open disc (our own). So both spaces have the same tests and the same supremum. A hole that is not analytic can change it: removing \|z₁\| ≤ 1 from ℂ² gives the bounded test 1/z₁.
+**How the definition helps.** Every test map on the complement is bounded, so Riemann’s extension theorem extends it across the proper closed analytic subset (our own). The maximum principle keeps the values of the extension in the open disc (our own). So both spaces have the same tests and the same supremum. A hole that is not analytic can change it: removing \|z₁\| ≤ 1 from ℂ² gives the bounded test 1/z₁.
 
 **Wikipedia:** [Carathéodory metric](https://en.wikipedia.org/wiki/Carath%C3%A9odory_metric). It says: “d(x, y) = sup { ρ(f(x), f(y)) \| f : B → Δ is holomorphic }.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Carathéodory distance solves two-point interpolation
 
@@ -1039,15 +1039,15 @@
 
 *True by definition.* MSC 32F45 (Invariant metrics and pseudodistances in several complex variables). arXiv math.CV. Level 3: graduate.
 
-**Definition.** The Carathéodory pseudodistance between two points is the supremum of their hyperbolic distances after mapping by holomorphic maps into the unit disc. So it sees only bounded holomorphic functions (our own).
+**Definition.** The Carathéodory pseudodistance between two points of a complex manifold is the supremum of their hyperbolic distances after mapping by holomorphic maps into the unit disc.
 
-**Problem.** On every connected compact complex manifold the Carathéodory pseudodistance vanishes identically, even if the manifold is Kobayashi hyperbolic.
+**Problem.** On every connected compact complex manifold the Carathéodory pseudodistance vanishes identically. This holds even on a Kobayashi hyperbolic manifold, one whose Kobayashi pseudodistance, built from chains of holomorphic discs, separates points.
 
 **How the definition helps.** On a connected compact manifold every holomorphic map into the disc is constant, by the maximum modulus principle, so every distance in the supremum is zero. A compact Riemann surface of genus at least two is still Kobayashi hyperbolic, since its universal cover is the disc (our own).
 
 **Wikipedia:** [Carathéodory metric](https://en.wikipedia.org/wiki/Carath%C3%A9odory_metric). It says: “d(x, y) = sup { ρ(f(x), f(y)) \| f : B → Δ is holomorphic }.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Disk chains lift through coverings
 
@@ -1063,7 +1063,7 @@
 
 **Wikipedia:** [Kobayashi metric](https://en.wikipedia.org/wiki/Kobayashi_metric). It says: “A complex space is Kobayashi hyperbolic if and only if its universal covering space is Kobayashi hyperbolic.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Disk chains restore triangle inequalities
 
@@ -1071,7 +1071,7 @@
 
 *True by definition.* MSC 32F45 (Invariant metrics and pseudodistances in several complex variables). arXiv math.CV. Level 3: graduate.
 
-**Definition.** A link is a holomorphic map from the unit disk through two points, costing the hyperbolic distance between their chosen preimages. The Lempert function is the least cost of one link, and the Kobayashi pseudodistance is the least total cost of a finite chain of links.
+**Definition.** A link is a holomorphic map from the unit disk through two points, costing the hyperbolic distance between their chosen preimages. The Lempert function is the infimum of the costs of single links. The Kobayashi pseudodistance is the infimum of the total costs of finite chains of links.
 
 **Problem.** The Kobayashi pseudodistance always satisfies the triangle inequality. The single disk Lempert function can fail it.
 
@@ -1090,15 +1090,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 32F45 (Invariant metrics and pseudodistances in several complex variables). arXiv math.CV. Level 3: graduate.
 
-**Definition.** A holomorphic map φ from the unit disc into a domain is a Carathéodory geodesic if it keeps every distance. That is, for all w and z, the Carathéodory distance between φ(w) and φ(z) equals the Poincaré distance between w and z. The Carathéodory distance is the supremum of hyperbolic distances seen through holomorphic maps into the disc, so it is never larger (our own).
+**Definition.** A holomorphic map φ from the unit disc into a domain is a Carathéodory geodesic if it keeps every distance. That is, for all w and z, the Carathéodory distance between φ(w) and φ(z) equals the Poincaré distance between w and z. The Carathéodory distance between two points is the supremum of the Poincaré distances between their images under holomorphic maps into the disc (our own).
 
-**Problem.** A holomorphic disc in a finite-dimensional complex domain is a Carathéodory complex geodesic if it preserves the distance of one distinct pair.
+**Problem.** A holomorphic map from the unit disc into a domain in ℂⁿ is a Carathéodory geodesic if it keeps the distance of one pair of distinct points.
 
-**How the definition helps.** Montel’s theorem gives a disc map f attaining the Carathéodory distance at the given pair (our own). Then f ∘ φ maps the disc to itself and preserves one distance, so Schwarz–Pick makes it an automorphism. So for all w and z, the distance between φ(w) and φ(z) is at least the Poincaré distance between f(φ(w)) and f(φ(z)), which is that between w and z.
+**How the definition helps.** Montel’s theorem gives a holomorphic map f into the disc that attains the Carathéodory distance at the given pair (our own). Then f ∘ φ maps the disc to itself and preserves one distance, so Schwarz–Pick makes it an automorphism. An automorphism keeps Poincaré distances, so f shows that the Carathéodory distance between φ(w) and φ(z) is at least the Poincaré distance between w and z. Schwarz–Pick gives the reverse inequality, so φ keeps every distance (our own).
 
 **Wikipedia:** [Complex geodesic](https://en.wikipedia.org/wiki/Complex_geodesic). It says: “d(f(w), f(z)) = ρ(w, z) for all points w and z in Δ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Projective evaluation makes Bergman metrics Kähler
 
@@ -1106,11 +1106,11 @@
 
 *True by definition.* MSC 32F45 (Invariant metrics and pseudodistances in several complex variables), 32A25. arXiv math.CV. Level 3: graduate.
 
-**Definition.** The Bergman space consists of the square-integrable holomorphic functions on the domain. The Bergman metric pulls back the Fubini–Study metric along the holomorphic map sending z to the line spanned by evaluation at z, in the projective dual space.
+**Definition.** The Bergman space of a bounded domain in ℂⁿ consists of its square-integrable holomorphic functions. Sending a point z to the line spanned by evaluation at z is a holomorphic map into the projective space of the dual space. The Bergman metric is the pullback along this map of the Fubini–Study metric, the standard Kähler metric of projective space.
 
-**Problem.** On a bounded domain in ℂⁿ this construction gives a Kähler metric, whose associated two-form is closed.
+**Problem.** On a bounded domain in ℂⁿ the Bergman metric is a Kähler metric, a Hermitian metric whose associated two-form is closed.
 
-**How the definition helps.** Pulling back a closed positive form along a holomorphic map keeps it closed, and keeps it positive when the derivative is injective. On a bounded domain, the constant and coordinate functions lie in the Bergman space, so evaluation detects every tangent direction (our own). The norm of evaluation is √K(z,z), so the form has the usual potential log K(z,z) (our own).
+**How the definition helps.** Pulling back a closed positive form along a holomorphic map keeps it closed, and keeps it positive when the derivative is injective. On a bounded domain, the constant and coordinate functions lie in the Bergman space, so evaluation detects every tangent direction (our own). The norm of evaluation at z is √K(z,z) for the Bergman kernel K, so the form has the usual potential log K(z,z) (our own).
 
 **Wikipedia:** [Bergman metric](https://en.wikipedia.org/wiki/Bergman_metric). It says: “The Bergman metric is in fact a positive definite matrix at each point if G is a bounded domain.”
 
@@ -1144,7 +1144,7 @@
 
 **Definition.** The Kobayashi pseudometric on a complex space X is the largest pseudometric for which every holomorphic map from the unit disc, with its Poincaré metric, into X is distance-decreasing. X is Kobayashi hyperbolic if this pseudometric is a true metric.
 
-**Problem.** Every holomorphic map between complex spaces is distance-decreasing for their Kobayashi pseudometrics. So every holomorphic map from ℂ to a hyperbolic space is constant.
+**Problem.** Every holomorphic map between complex spaces is distance-decreasing for their Kobayashi pseudometrics. So every holomorphic map from ℂ to a Kobayashi hyperbolic space is constant.
 
 **How the definition helps.** A disc in X followed by a holomorphic map f to Y is a disc in Y. So the pullback of d<sub>Y</sub> along f is a pseudometric on X that discs contract, and maximality gives d<sub>Y</sub>(f(x), f(y)) ≤ d<sub>X</sub>(x, y). The pseudometric of ℂ is zero, because ℂ contains arbitrarily large discs, which gives the second claim.
 
@@ -1162,9 +1162,9 @@
 
 **Definition.** On a bounded domain, the Bergman kernel vector k<sub>z</sub> represents evaluation at z on the square-integrable holomorphic functions. The unit vectors k<sub>z</sub>/‖k<sub>z</sub>‖ vanish weakly at the boundary if their inner product with each fixed function tends to zero as z approaches the boundary.
 
-**Problem.** On a bounded domain this weak vanishing makes the Bergman metric complete, so every Cauchy sequence for its distance converges inside.
+**Problem.** If the unit vectors k<sub>z</sub>/‖k<sub>z</sub>‖ of a bounded domain vanish weakly at the boundary, the Bergman metric is complete. This metric pulls back the Fubini–Study metric, the standard metric on the projective space of lines, along z ↦ ℂk<sub>z</sub>.
 
-**How the definition helps.** The Bergman metric pulls back the Fubini–Study metric along z ↦ \[k<sub>z</sub>\], so a Cauchy sequence gives Cauchy lines, which converge in projective Hilbert space (our own). After phase changes the unit vectors converge in norm, which weak vanishing forbids near the boundary (our own). So the sequence stays in a compact set and converges, since the metric induces the usual topology.
+**How the definition helps.** A pullback metric gives distances at least as large as those between the image lines, so a Cauchy sequence gives Cauchy lines (our own). These lines converge in projective Hilbert space, so after phase changes the unit vectors converge in norm, which weak vanishing forbids near the boundary (our own). So the sequence stays in a compact set and converges, since the metric induces the usual topology.
 
 **nLab:** [Bergman kernel](https://ncatlab.org/nlab/show/Bergman+kernel). It says: “The Bergman kernel is the reproducing kernel for the Hilbert space of square integrable holomorphic functions in a domain in ℂⁿ.”
 
@@ -1178,11 +1178,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 32G05 (Deformations of complex structures). arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** A smooth Beltrami differential μ maps antiholomorphic tangent vectors linearly to holomorphic ones. Its graph E, the vectors v + μ(v), proposes new antiholomorphic directions when E and its conjugate are complementary. Then E comes from complex coordinates exactly when brackets of vector fields in E stay in E, by the Newlander–Nirenberg theorem (our own).
+**Definition.** A Beltrami differential μ on a complex manifold is a smooth linear map from antiholomorphic tangent vectors to holomorphic ones. Its graph E is the set of vectors v + μ(v). When E and its conjugate are complementary, E proposes new antiholomorphic directions.
 
-**Problem.** When the graph and its conjugate are complementary, the graph comes from local complex coordinates exactly when ∂̄μ + ½\[μ,μ\] = 0.
+**Problem.** When the graph E and its conjugate are complementary, E comes from local complex coordinates exactly when ∂̄μ + ½\[μ,μ\] = 0. Here the bracket \[μ,μ\] extends the bracket of vector fields.
 
-**How the definition helps.** Writing out the bracket condition for fields v + μ(v) gives one equation for μ: its linear part is ∂̄μ and its quadratic part is ½\[μ,μ\] (our own). The Newlander–Nirenberg theorem supplies coordinates once brackets stay in the graph (our own).
+**How the definition helps.** By the Newlander–Nirenberg theorem, E comes from complex coordinates exactly when brackets of vector fields in E stay in E (our own). Writing out this bracket condition for fields v + μ(v) gives one equation for μ, with linear part ∂̄μ and quadratic part ½\[μ,μ\] (our own).
 
 **nLab:** [Maurer-Cartan equation](https://ncatlab.org/nlab/show/Maurer-Cartan+equation). It says: “the solutions in some contexts parametrize infinitesimal deformations”
 
@@ -1204,7 +1204,7 @@
 
 **nLab:** [Deligne groupoid](https://ncatlab.org/nlab/show/Deligne+groupoid). It says: “MC(𝔤) = {x ∈ 𝔤¹ \| dx + ½\[x,x\] = 0}”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dual numbers linearize complex deformations
 
@@ -1212,15 +1212,15 @@
 
 *True by definition.* MSC 32G05 (Deformations of complex structures). arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** A first-order deformation of a complex manifold X glues its charts, extended by the dual numbers ℂ\[ε\]/(ε²), so that setting ε = 0 recovers X. Because ε² = 0, each change of chart is the identity plus ε times a holomorphic vector field (our own).
+**Definition.** A first-order deformation of a complex manifold X glues its charts, extended by the dual numbers ℂ\[ε\]/(ε²), so that setting ε = 0 recovers X.
 
 **Problem.** First-order deformations of a compact complex manifold X, up to isomorphisms respecting that identification, correspond to first cohomology classes of its holomorphic vector fields.
 
-**How the definition helps.** Composing two such chart changes adds their vector fields, because ε² = 0 (our own). Compatibility on triple overlaps makes the vector fields a 1-cocycle, and changing charts adds a coboundary (our own). So isomorphism classes match first cohomology classes of holomorphic vector fields (our own).
+**How the definition helps.** Because ε² = 0, each change of chart is the identity plus ε times a holomorphic vector field (our own). Composing two such chart changes adds their vector fields (our own). Compatibility on triple overlaps makes the vector fields a 1-cocycle, and changing charts adds a coboundary (our own). So isomorphism classes match first cohomology classes of holomorphic vector fields (our own).
 
 **Wikipedia:** [Kodaira–Spencer map](https://en.wikipedia.org/wiki/Kodaira%E2%80%93Spencer_map). It says: “gives this 1-cochain as a 1-cocycle, hence a class”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fixed loci give Enriques deformations
 
@@ -1228,7 +1228,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 32G05 (Deformations of complex structures). arXiv math.AG, math.CV. Level 3: graduate.
 
-**Definition.** A complex Enriques surface Y is the quotient of a K3 surface X by a fixed-point-free involution, a symmetry of order two. The involution acts on the local deformation space of X. Its fixed germ consists of the nearby parameters it preserves, over which the involution survives (our own).
+**Definition.** An Enriques surface Y is the quotient of a K3 surface X, a certain simply connected compact complex surface, by an involution without fixed points. The involution acts on the local deformation space of X, which parametrizes the nearby complex structures on X. The fixed germ is the set of parameters that this action fixes.
 
 **Problem.** The local deformation space of Y is isomorphic to this fixed germ, and it is smooth.
 
@@ -1236,7 +1236,7 @@
 
 **Paper or page:** [Deformations of primitive Enriques varieties](https://arxiv.org/abs/2509.14014v1). It says: “The space Defˡᵗ(Y) ≃ B of locally trivial deformations of Y is smooth”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Kodaira–Spencer maps commute with pullback
 
@@ -1244,7 +1244,7 @@
 
 *True by definition.* MSC 32G05 (Deformations of complex structures). arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** For a smooth proper holomorphic family over a base S, the Kodaira–Spencer map sends a tangent vector of S to a first cohomology class on the fiber. Lift the vector locally to the total space; the differences of lifts on overlaps are holomorphic vector fields forming the cocycle.
+**Definition.** Take a smooth proper holomorphic family over a base S. The Kodaira–Spencer map sends a tangent vector of S to a first cohomology class of holomorphic vector fields on the fiber. Local lifts of the vector to the total space differ on overlaps by holomorphic vector fields along the fiber, and these form the cocycle.
 
 **Problem.** After pullback along a holomorphic base map, the Kodaira–Spencer map is the original map composed with the derivative of that base map.
 
@@ -1270,7 +1270,7 @@
 
 **Paper or page:** [Unobstructedness of deformations for a d-semistable central corank one boundary point](https://arxiv.org/abs/2410.10583v2). It says: “X has a non-locally trivial first order deformation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normal sequences remove coordinate motion
 
@@ -1278,15 +1278,15 @@
 
 *True by definition. Confidence: medium.* MSC 32G05 (Deformations of complex structures), 14B12. arXiv math.AG, math.CV. Level 3: graduate.
 
-**Definition.** For a smooth hypersurface X in a complex manifold M, the normal bundle N is T<sub>M</sub> restricted to X modulo T<sub>X</sub>, so it lists the directions in which X can move inside M. The normal sequence is 0 → T<sub>X</sub> → T<sub>M</sub>\|<sub>X</sub> → N → 0. Its connecting map sends each motion of X to the deformation of X it causes, and motions by ambient vector fields cause none.
+**Definition.** For a smooth hypersurface X in a complex manifold M, the normal bundle N is T<sub>M</sub> restricted to X modulo T<sub>X</sub>. Its sections are the first-order motions of X inside M. The normal sequence is 0 → T<sub>X</sub> → T<sub>M</sub>\|<sub>X</sub> → N → 0, and its connecting map sends each motion to the deformation of X that it causes.
 
 **Problem.** For a smooth quintic threefold in complex projective four-space, first-order deformations are degree-five polynomials modulo the defining polynomial and its infinitesimal projective coordinate changes.
 
-**How the definition helps.** The definition makes deformations of X equal to motions of X modulo ambient motions, once the connecting map is onto (our own). Here motions are sections of N = 𝒪(5)\|<sub>X</sub>, which are degree-five polynomials modulo f, and ambient motions are infinitesimal coordinate changes (our own). The map is onto because H¹(X, T\_ℙ⁴\|<sub>X</sub>) vanishes, by the Euler sequence (our own).
+**How the definition helps.** The long exact sequence makes the kernel of the connecting map the motions that ambient vector fields cause (our own). So deformations of X are motions modulo ambient motions, once the connecting map is onto (our own). Here motions are sections of N = 𝒪(5)\|<sub>X</sub>, which are degree-five polynomials modulo f, and ambient motions are infinitesimal coordinate changes (our own). The map is onto because H¹(X, T\_ℙ⁴\|<sub>X</sub>) vanishes, by the Euler sequence (our own).
 
 **Paper or page:** [The Kodaira-Spencer map for minimal toric hypersurfaces](https://arxiv.org/abs/2203.01092v4). It says: “ker(κℙ,𝑓) ≅ Lie Aut(ℙ)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Semiuniversality gives unique base germs
 
@@ -1312,7 +1312,7 @@
 
 *True by definition.* MSC 32G05 (Deformations of complex structures), 14B12. arXiv math.AG, math.CV. Level 3: graduate.
 
-**Definition.** For a smooth hypersurface D in a complex manifold X, logarithmic vector fields are the holomorphic vector fields tangent to D, sending each local function vanishing on D to another such function. They are exactly the infinitesimal coordinate changes that keep D in place.
+**Definition.** Let D be a smooth hypersurface in a complex manifold X. A logarithmic vector field is a holomorphic vector field tangent to D, which means it sends each local function vanishing on D to another such function. Logarithmic vector fields are exactly the infinitesimal coordinate changes that keep D in place.
 
 **Problem.** For a compact pair (X,D), first-order deformations of the pair, up to isomorphisms respecting the identification with (X,D), correspond to first cohomology classes of logarithmic vector fields.
 
@@ -1320,7 +1320,7 @@
 
 **Paper or page:** [Smoothing Gorenstein toric Fano 3-folds](https://arxiv.org/abs/2412.06500v1). It says: “Ext¹(Ωₓ(log D), 𝒪ₓ) is the tangent space of Def(X, D)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Two-forms identify K3 period derivatives
 
@@ -1328,7 +1328,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 32G05 (Deformations of complex structures), 32G20. arXiv math.AG, math.CV. Level 3: graduate.
 
-**Definition.** A marking of a K3 surface identifies its second integral cohomology isometrically with one fixed K3 lattice, so periods of all surfaces live in one space. The period is the line in the complexified lattice spanned by the class of the holomorphic two-form ω.
+**Definition.** A K3 surface is a simply connected compact complex surface with a nowhere vanishing holomorphic two-form ω. A marking identifies its second integral cohomology isometrically with one fixed lattice, so periods of all surfaces live in one space. The period is the line spanned by the class of ω in the complexified lattice.
 
 **Problem.** Near each marked K3 surface, the period map identifies its deformation space with an open subset of the period domain. This domain consists of lines ℂω satisfying ω·ω = 0 and ω·ω̄ &gt; 0 for the intersection pairing.
 
@@ -1346,7 +1346,7 @@
 
 *True by definition.* MSC 32G05 (Deformations of complex structures). arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** For a compact complex manifold X, the Kuranishi base is the zero set, near the origin, of a holomorphic obstruction map from a neighborhood of 0 in H¹(X, T<sub>X</sub>) to H²(X, T<sub>X</sub>). It parametrizes all small deformations of X with no redundant first-order parameters.
+**Definition.** For a compact complex manifold X, the Kuranishi base is the zero set, near the origin, of a holomorphic map called the obstruction map. This map goes from a neighborhood of 0 in H¹(X, T<sub>X</sub>) to H²(X, T<sub>X</sub>), where T<sub>X</sub> is the sheaf of holomorphic vector fields. The Kuranishi base parametrizes all small deformations of X with no redundant first-order parameters.
 
 **Problem.** If H²(X, T<sub>X</sub>) vanishes, the Kuranishi base is smooth of dimension dim H¹(X, T<sub>X</sub>).
 
@@ -1365,15 +1365,15 @@
 
 *Rules out counterexamples.* MSC 32G13 (Complex-analytic moduli problems). arXiv math.AG, math.CV. Level 3: graduate.
 
-**Definition.** A full level n marking of a principally polarized abelian variety is a basis of its points killed by n, standard for the alternating pairing given by the polarization. An automorphism preserving it acts as the identity on the lattice modulo n.
+**Definition.** A principally polarized abelian variety is a complex torus ℂᵍ/Λ with a principal polarization, which gives a unimodular alternating pairing on the lattice Λ. Its points killed by n form a copy of the group Λ/nΛ. A full level n marking is a basis of this group that is standard for the pairing.
 
 **Problem.** For n ≥ 3, the identity is the only group automorphism preserving both the polarization and the full level n marking.
 
-**How the definition helps.** An automorphism preserving the polarization has finite order, and preserving the marking makes it congruent to the identity modulo n (our own). By Minkowski’s lemma, a finite-order integer matrix congruent to the identity modulo n ≥ 3 is the identity (our own). At level two, inversion still preserves the marking, since −1 ≡ 1 modulo 2 (our own).
+**How the definition helps.** An automorphism preserving the polarization has finite order, and preserving the marking makes its matrix on Λ congruent to the identity modulo n (our own). By Minkowski’s lemma, a finite-order integer matrix congruent to the identity modulo n ≥ 3 is the identity (our own). At level two, inversion still preserves the marking, since −1 ≡ 1 modulo 2 (our own).
 
 **Wikipedia:** [Level structure (algebraic geometry)](https://en.wikipedia.org/wiki/Level_structure_%28algebraic_geometry%29). It says: “by demanding automorphisms to preserve the level structure”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Polarization cuts K3 moduli
 
@@ -1381,11 +1381,11 @@
 
 *True by definition.* MSC 32G13 (Complex-analytic moduli problems), 32G20. arXiv math.AG, math.CV. Level 3: graduate.
 
-**Definition.** A polarized K3 surface is a K3 surface, a simply connected compact complex surface with a nowhere vanishing holomorphic two-form ω, together with an ample line bundle L. A deformation of the pair carries L along, which is possible exactly when the class of L stays orthogonal to ω (our own).
+**Definition.** A polarized K3 surface is a K3 surface with an ample line bundle L. Here a K3 surface is a simply connected compact complex surface with a nowhere vanishing holomorphic two-form ω. A deformation of the pair deforms the surface and carries L along.
 
-**Problem.** Near the original pair, the period lines of its deformations fill an open subset of the hyperplane section orthogonal to the bundle’s first Chern class. This local deformation space is smooth of dimension 19.
+**Problem.** The period of a K3 surface is the line spanned by the class of ω in its second cohomology. Near a polarized K3 surface, deformations of the pair have exactly the nearby periods orthogonal to the class of L, a smooth space of dimension 19.
 
-**How the definition helps.** Orthogonality to the class of L is one linear condition, so it cuts the 20-dimensional local period domain from local Torelli to dimension 19 (our own). The exponential sequence shows the class stays of type (1,1), so L extends, exactly when it is orthogonal to ω (our own). The cut is transverse because the class of L has positive square, and ampleness persists nearby (our own).
+**How the definition helps.** The exponential sequence shows that L extends to a nearby surface exactly when its class stays orthogonal to ω (our own). Orthogonality to the class of L is one linear condition, so it cuts the 20-dimensional local period domain from local Torelli to dimension 19 (our own). The cut is transverse because the class of L has positive square, and ampleness persists nearby (our own).
 
 **Wikipedia:** [K3 surface](https://en.wikipedia.org/wiki/K3_surface). It says: “The different 19-dimensional moduli spaces”
 
@@ -1399,15 +1399,15 @@
 
 *True by definition.* MSC 32G13 (Complex-analytic moduli problems), 32G20. arXiv math.AG, math.CV. Level 3: graduate.
 
-**Definition.** A positive Lagrangian of a symplectic lattice is a half-dimensional complex subspace of its complexification on which the alternating form Q, extended complex-bilinearly, vanishes and iQ(v,v̄) &gt; 0 for every nonzero v.
+**Definition.** Let Q be the alternating form of a symplectic lattice, extended complex-bilinearly to the complexification of the lattice. A positive Lagrangian is a complex subspace of half the dimension on which Q vanishes and iQ(v,v̄) &gt; 0 for every nonzero v.
 
-**Problem.** Marked principally polarized complex tori with this lattice have period space equal to the Siegel upper half-space of symmetric matrices with positive definite imaginary part.
+**Problem.** The positive Lagrangians of the standard symplectic lattice ℤ²ᵍ correspond to the points of the Siegel upper half-space, the symmetric g × g complex matrices with positive definite imaginary part. So this space is the period space of marked principally polarized complex tori.
 
 **How the definition helps.** Positivity forces the subspace to be a graph {(v, Zv)} over the first coordinate block, since vectors in the second block have iQ(v,v̄) = 0 (our own). On this graph, Q vanishing means Z is symmetric, and positivity means the imaginary part of Z is positive definite (our own). The Riemann bilinear relations identify these subspaces with marked polarized tori (our own).
 
 **Wikipedia:** [Siegel upper half-space](https://en.wikipedia.org/wiki/Siegel_upper_half-space). It says: “symmetric matrices over the complex numbers whose imaginary part is positive definite”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weight one periods recover tori
 
@@ -1423,7 +1423,7 @@
 
 **Paper or page:** [Teichmuller spaces, ergodic theory and global Torelli theorem](https://arxiv.org/abs/1404.3847v1). It says: “the space of all complex operators on H¹(M,ℝ) compatible with the orientation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Hodge flags make periods holomorphic
 
@@ -1431,11 +1431,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 32G20 (Period matrices, variation of Hodge structure; degenerations). arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** The Hodge filtration in degree k is the nested sequence of subspaces Fᵖ of cohomology, where Fᵖ sums the types (a, k−a) with a ≥ p. Unlike the single types, which need complex conjugation to recover (our own), these nested subspaces can vary holomorphically. The local period map records this flag after identifying nearby cohomology groups by parallel transport.
+**Definition.** On a smooth projective variety, a cohomology class of degree r + s has type (r, s) if a closed form with r holomorphic and s antiholomorphic differentials represents it. The Hodge filtration in degree k is the nested sequence of subspaces Fᵖ, where Fᵖ is the sum of the types (r, s) with r ≥ p. The local period map of a family records this flag, after parallel transport identifies nearby cohomology groups.
 
 **Problem.** For a smooth projective family over a complex manifold, the local period map varies holomorphically in the space of flags of fixed dimensions.
 
-**How the definition helps.** The flag lies in a complex manifold of flags, so holomorphic dependence has a precise meaning there; the single types vary only smoothly (our own). Griffiths proved that each Fᵖ does vary holomorphically.
+**How the definition helps.** The flag is a point of a complex manifold of flags, so holomorphic dependence has a precise meaning there (our own). The single types cannot serve, because they vary only smoothly: recovering them from the flag needs complex conjugation (our own). Griffiths proved that each Fᵖ varies holomorphically.
 
 **Wikipedia:** [Period mapping](https://en.wikipedia.org/wiki/Period_mapping). It says: “Griffiths proved that the period map is holomorphic.”
 
@@ -1449,11 +1449,11 @@
 
 *True by definition. Confidence: medium.* MSC 32G20 (Period matrices, variation of Hodge structure; degenerations). arXiv math.AG, math.CV. Level 3: graduate.
 
-**Definition.** In cohomology of degree 2p, the filtration step Fᵖ sums the types (a, 2p−a) with a ≥ p, and the quotient by Fᵖ records the other components of a class. A real class lies in Fᵖ exactly when it has only type (p,p), because conjugation swaps the two type indices (our own).
+**Definition.** In cohomology of degree 2p of a smooth projective variety, the Hodge filtration step Fᵖ is the sum of the Hodge types (a, 2p−a) with a ≥ p. The quotient of cohomology by Fᵖ records the other components of a class.
 
 **Problem.** In a smooth projective family, fix a rational cohomology class locally by parallel transport. The points where it has only type (p,p) form a closed complex analytic set in that neighborhood.
 
-**How the definition helps.** Griffiths’ theorem makes Fᵖ vary holomorphically, so the transported class gives a holomorphic section of the quotient bundle (our own). Its zero set is analytic, and by the definition it is exactly where the class has type (p,p) (our own).
+**How the definition helps.** A real class lies in Fᵖ exactly when it has only type (p,p), because conjugation swaps the two type indices (our own). Griffiths’ theorem makes Fᵖ vary holomorphically, so the transported class gives a holomorphic section of the quotient bundle (our own). Its zero set is analytic, and it is exactly the set where the class has type (p,p) (our own).
 
 **nLab:** [Hodge structure](https://ncatlab.org/nlab/show/Hodge+structure). It says: “Fᵖ H²ᵖ = Hᵖ˒ᵖ(X) ⊕ Hᵖ⁺¹˒ᵖ⁻¹(X) ⊕ ⋯ ⊕ H²ᵖ˒⁰(X).”
 
@@ -1467,7 +1467,7 @@
 
 *True by definition. Confidence: medium.* MSC 32G20 (Period matrices, variation of Hodge structure; degenerations). arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** In a variation of Hodge structure, differentiating a section by the flat connection lowers its Hodge filtration step by at most one. So the connection induces a map θ from each quotient Fᵖ/Fᵖ⁺¹ to the next quotient, with values in one-forms.
+**Definition.** A variation of Hodge structure includes a flat vector bundle with holomorphic subbundles Fᵖ, the Hodge filtration, that satisfy Griffiths transversality. Transversality says that the flat connection sends sections of Fᵖ to one-forms with values in Fᵖ⁻¹. The Higgs field θ is the map that the connection induces from each quotient Fᵖ/Fᵖ⁺¹ to one-forms with values in Fᵖ⁻¹/Fᵖ.
 
 **Problem.** The successive quotients of the Hodge filtration form a holomorphic Higgs bundle. This means θ is a holomorphic one-form with values in linear operators, and its operators in any two directions commute.
 
@@ -1521,7 +1521,7 @@
 
 *Rules out counterexamples.* MSC 32J25 (Transcendental methods of algebraic geometry (complex-analytic aspects)), 14A10. arXiv math.AG, math.CV. Level 3: graduate.
 
-**Definition.** A closed analytic subset of complex projective space is a subset that is closed in the whole space, including at infinity, and near each point is the common zero set of holomorphic functions.
+**Definition.** A closed analytic subset of complex projective space is a subset that is closed in the whole space, including at infinity. Near each of its points, it is the common zero set of finitely many holomorphic functions.
 
 **Problem.** A closed complex analytic subset of complex projective space is cut out by homogeneous polynomials.
 
@@ -1539,7 +1539,7 @@
 
 *Rules out counterexamples.* MSC 32J25 (Transcendental methods of algebraic geometry (complex-analytic aspects)). arXiv math.AG, math.CV. Level 3: graduate.
 
-**Definition.** A connected compact complex manifold of dimension n is Moishezon if it has n algebraically independent meromorphic functions, local quotients of holomorphic functions. A Kähler metric, a Hermitian metric with closed associated two-form, is the one condition still missing for projectivity.
+**Definition.** A connected compact complex manifold of dimension n is Moishezon if it has n algebraically independent meromorphic functions, local quotients of holomorphic functions. A Kähler metric is a Hermitian metric whose associated two-form is closed.
 
 **Problem.** A Moishezon manifold embeds as a closed complex submanifold of projective space exactly when it admits a Kähler metric.
 
@@ -1547,7 +1547,7 @@
 
 **Wikipedia:** [Moishezon manifold](https://en.wikipedia.org/wiki/Moishezon_manifold). It says: “a Moishezon manifold is a projective algebraic variety if and only if it admits a Kähler metric.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bundle connections in conjugate directions integrate on curves
 
@@ -1555,15 +1555,15 @@
 
 *True by definition.* MSC 32L05 (Holomorphic bundles and generalizations), 32W05. arXiv math.DG. Level 3: graduate.
 
-**Definition.** A connection in conjugate directions on a smooth complex bundle E is a complex-linear operator D from sections to E-valued (0,1)-forms with D(fs) = (∂̄f)s + fD(s). It gives a holomorphic structure, whose holomorphic sections satisfy Ds = 0, once D² = 0. On a curve D² vanishes automatically, because there are no nonzero (0,2)-forms.
+**Definition.** A connection in conjugate directions on a smooth complex vector bundle E is a complex-linear operator D from sections to E-valued (0,1)-forms with D(fs) = (∂̄f)s + fD(s). A holomorphic structure on E is compatible with D if its holomorphic sections are the sections s with Ds = 0.
 
 **Problem.** Every smooth complex vector bundle on a complex curve has a unique holomorphic structure compatible with any given connection in conjugate directions.
 
-**How the definition helps.** On a curve the only condition, D² = 0, holds for dimension reasons (our own). The Koszul–Malgrange theorem then supplies local frames with Ds = 0, and their changes of basis are holomorphic (our own).
+**How the definition helps.** By the Koszul–Malgrange theorem, D has local frames with Ds = 0, and so a compatible holomorphic structure, once D² = 0 (our own). On a curve D² vanishes automatically, because there are no nonzero (0,2)-forms (our own). Changes of basis between such frames are holomorphic, and the frames determine the structure, so it is unique (our own).
 
 **nLab:** [Koszul-Malgrange theorem](https://ncatlab.org/nlab/show/Koszul-Malgrange+theorem). It says: “such that ∂̄ₑ ∘ ∂̄ₑ = 0, hence with a compatible Dolbeault operator”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Curvature makes tensor products positive
 
@@ -1579,7 +1579,7 @@
 
 **nLab:** [positive line bundle](https://ncatlab.org/nlab/show/positive+line+bundle). It says: “A holomorphic line bundle on a complex manifold is called positive if its curvature differential 2-form is, after multiplication with i=√−1, a positive definite (1,1)-form.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The exponential sequence makes first Chern classes add under tensor products
 
@@ -1595,7 +1595,7 @@
 
 **Wikipedia:** [Exponential sheaf sequence](https://en.wikipedia.org/wiki/Exponential_sheaf_sequence). It says: “Here H¹(O<sub>M</sub>\*) can be identified with the Picard group of holomorphic line bundles on M. The connecting homomorphism sends a line bundle to its first Chern class.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Multiplier ideals allow singular vanishing
 
@@ -1629,7 +1629,7 @@
 
 **Paper or page:** [Positivity and L² Extension](https://arxiv.org/abs/2508.01753v1). It says: “Griffiths-positive but not 2-positive for k=1”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Vanishing extends multiplier subscheme sections
 
@@ -1655,7 +1655,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 32Q02 (Special domains (Reinhardt, Hartogs, circular, tube, etc.) in ℂ<sup>n</sup> and complex manifolds), 32D10. arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** The amoeba of a Laurent polynomial p, one that allows negative powers, is the image of its zeros with all coordinates nonzero under the map taking each coordinate z to log\|z\|. This map turns the absolute value of each monomial into the exponential of a linear function.
+**Definition.** A Laurent polynomial p is a polynomial that also allows negative powers of the variables. Its amoeba is the image of its zeros with all coordinates nonzero under the map taking each coordinate z to log\|z\|. This map turns the absolute value of each monomial into the exponential of a linear function.
 
 **Problem.** Every connected component of the complement of a polynomial amoeba is convex.
 
@@ -1663,7 +1663,7 @@
 
 **Wikipedia:** [Amoeba (mathematics)](https://en.wikipedia.org/wiki/Amoeba_%28mathematics%29). It says: “Any connected component of the complement ℝⁿ ∖ 𝒜ₚ is convex.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Kähler closedness excludes Hopf obstruction
 
@@ -1671,15 +1671,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 32Q15 (Kähler manifolds). arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** A Hermitian metric is Kähler when its associated real two-form is closed. This makes the Laplacians of d, ∂ and ∂̄ agree up to a factor 2, so one set of harmonic forms serves all three.
+**Definition.** A Hermitian metric on a complex manifold is Kähler when its associated real two-form is closed.
 
 **Problem.** On a compact Kähler manifold, every exact differential form of pure type equals ∂∂̄u for some form u. Here ∂ and ∂̄ are the two parts of exterior differentiation in complex coordinates.
 
-**How the definition helps.** With one harmonic theory, Hodge theory writes every exact pure-type form as ∂∂̄u. On the Hopf surface, ℂ² ∖ {0} modulo z \~ 2z, the nonzero form i∂∂̄log\|z\|² is exact because ∂̄log\|z\|² descends (our own counterexample). A global potential would be plurisubharmonic on a compact manifold, hence constant by the maximum principle (our own).
+**How the definition helps.** The Kähler condition makes the Laplacians of d, ∂ and ∂̄ agree up to a factor 2, so one set of harmonic forms serves all three (our own). With one harmonic theory, Hodge theory writes every exact pure-type form as ∂∂̄u. On the Hopf surface, ℂ² ∖ {0} modulo z \~ 2z, the nonzero form i∂∂̄log\|z\|² is exact because ∂̄log\|z\|² descends (our own counterexample). A global potential would be plurisubharmonic on a compact manifold, hence constant by the maximum principle (our own).
 
 **Wikipedia:** [Bott–Chern cohomology](https://en.wikipedia.org/wiki/Bott%E2%80%93Chern_cohomology). It says: “are closely connected with the ∂∂̄-lemma.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Odd-degree Betti numbers of compact Kähler manifolds are even
 
@@ -1687,15 +1687,15 @@
 
 *Rules out counterexamples.* MSC 32Q15 (Kähler manifolds). arXiv math.CV. Level 3: graduate.
 
-**Definition.** A Hermitian metric is Kähler when its imaginary part, a two-form, is closed. This gives the Hodge decomposition of cohomology into types (p,q), with complex conjugation swapping types (p,q) and (q,p).
+**Definition.** A Hermitian metric on a complex manifold is Kähler when its imaginary part, a real two-form, is closed.
 
 **Problem.** A Betti number is the dimension of a cohomology group with complex coefficients. On a compact Kähler manifold, each odd-degree Betti number is even.
 
-**How the definition helps.** In odd degree p + q the types (p,q) and (q,p) are distinct, so conjugation pairs the summands in pairs of equal dimension. A compact Hopf surface has first Betti number one, so it has no Kähler metric (our own example).
+**How the definition helps.** On a compact Kähler manifold, Hodge theory splits cohomology into types (p,q), and complex conjugation swaps the types (p,q) and (q,p). In odd degree p + q the types (p,q) and (q,p) are distinct, so conjugation pairs the summands in pairs of equal dimension. A compact Hopf surface has first Betti number one, so it has no Kähler metric (our own example).
 
 **Wikipedia:** [Kähler manifold](https://en.wikipedia.org/wiki/K%C3%A4hler_manifold). It says: “A simple consequence of Hodge theory is that every odd Betti number b₂ₐ₊₁ of a compact Kähler manifold is even, by Hodge symmetry.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Primitive classes split Kähler cohomology
 
@@ -1703,15 +1703,15 @@
 
 *True by definition.* MSC 32Q15 (Kähler manifolds). arXiv math.CV, math.DG. Level 3: graduate.
 
-**Definition.** On a compact Kähler manifold, a harmonic form is primitive when the adjoint of wedging with the Kähler form kills it, that is, when it is orthogonal to every wedge multiple of the Kähler form. A cohomology class is primitive when its harmonic representative is.
+**Definition.** On a compact Kähler manifold, let L be the operator that wedges a form with the Kähler form. A harmonic form is primitive when the adjoint of L kills it, that is, when it is orthogonal to the image of L. A cohomology class is primitive when its harmonic representative is.
 
-**Problem.** Each class of type (p,q) splits uniquely into a primitive class and L applied to a class of type (p−1,q−1), where L wedges with the Kähler form. The two summands are orthogonal for the inner product on harmonic forms.
+**Problem.** Each class of type (p,q) splits uniquely into a primitive class and L applied to a class of type (p−1,q−1). The two summands are orthogonal for the inner product on harmonic forms.
 
 **How the definition helps.** The adjoint kills exactly the orthogonal complement of the image of L, so harmonic forms split orthogonally into primitive forms and the image of L (our own). The Kähler identities make L and its adjoint preserve harmonic forms, and Hodge theory identifies harmonic forms with classes.
 
 **Paper or page:** [Hodge-Riemann property of Griffiths positive matrices with (1,1)-form entries](https://arxiv.org/abs/2211.11578v3). It says: “H<sup>p,q</sup>(X,\\mathbb{C} )=\\Big (\\{\\omega \\}\\smile H<sup>p-1,q-1</sup>(X,\\mathbb{C} )\\Big )\\oplus P<sup>p,q</sup>(X,\\mathbb{C} )”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Kähler condition makes the Laplacians agree and gives the Hodge decomposition
 
@@ -1719,11 +1719,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 32Q15 (Kähler manifolds), 53C55, 58A14. arXiv math.DG, math.CV. Level 3: graduate.
 
-**Definition.** A Kähler manifold is a complex manifold with a Hermitian metric whose associated 2-form ω is closed. Equivalently, the complex structure is parallel, and then the de Rham Laplacian preserves the splitting of forms into types (p,q).
+**Definition.** A Kähler manifold is a complex manifold with a Hermitian metric whose associated 2-form ω is closed. Equivalently, the complex structure is parallel for the Levi-Civita connection of the metric.
 
-**Problem.** On a compact Kähler manifold, the r-th cohomology group with complex coefficients splits. It is the direct sum of the Dolbeault groups of type (p, q) with p + q = r.
+**Problem.** On a compact Kähler manifold, the r-th cohomology group with complex coefficients is the direct sum of the Dolbeault groups of type (p, q) with p + q = r. The Dolbeault group of type (p, q) is the ∂̄-closed (p,q)-forms modulo the ∂̄-exact ones.
 
-**How the definition helps.** The Kähler identities make the de Rham Laplacian twice each Dolbeault Laplacian, so a form is harmonic exactly when each (p,q) part is. Hodge theory gives each class one harmonic representative, so the splitting passes to cohomology. The Hopf surface S¹ × S³ has first Betti number one, so the splitting fails there (our own example).
+**How the definition helps.** The Kähler identities make the de Rham Laplacian twice each Dolbeault Laplacian, so a form is harmonic exactly when each (p,q) part is. Hodge theory gives each class one harmonic representative, so the splitting passes to cohomology. The Hopf surface S¹ × S³ has first Betti number one, but every closed 1-form of pure type on it is zero (our own example). So its harmonic 1-forms do not split by type (our own).
 
 **Wikipedia:** [Kähler manifold](https://en.wikipedia.org/wiki/K%C3%A4hler_manifold). It says: “If X is Kähler, the Kähler identities imply these Laplacians are all the same up to a constant”
 
@@ -1737,9 +1737,9 @@
 
 *True by definition.* MSC 32Q28 (Stein manifolds), 32U05. arXiv math.CV. Level 3: graduate.
 
-**Definition.** For compact K in a complex manifold X, the plurisubharmonic hull of K is the set of points x with u(x) ≤ sup<sub>K</sub> u for every plurisubharmonic function u on X. So a point is outside the hull as soon as one such function is larger there than everywhere on K.
+**Definition.** A function on a complex manifold X is plurisubharmonic if it is upper semicontinuous and subharmonic along every holomorphic disc. The plurisubharmonic hull of a compact set K is the set of points x with u(x) ≤ sup<sub>K</sub> u for every plurisubharmonic function u on X.
 
-**Problem.** Let ρ be a smooth strictly plurisubharmonic function on a Stein manifold with compact sets {ρ ≤ c} for every real c. Each such set equals its holomorphic hull.
+**Problem.** Let ρ be a smooth strictly plurisubharmonic function on a Stein manifold with compact sets {ρ ≤ c} for every real c. Each such set equals its holomorphic hull, defined like the plurisubharmonic hull with \|f\| for holomorphic functions f in place of u.
 
 **How the definition helps.** For K = {ρ ≤ c}, the function ρ itself exceeds c at every outside point, so the hull adds nothing (our own). On a Stein manifold this hull equals the holomorphic hull, which gives the result (our own).
 
@@ -1781,7 +1781,7 @@
 
 **nLab:** [Stein manifold](https://ncatlab.org/nlab/show/Stein+manifold). It says: “Every closed sub-complex manifold of a Stein manifold is itself Stein.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Holomorphic forms compute Stein cohomology
 
@@ -1789,11 +1789,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 32Q28 (Stein manifolds), 32E10. arXiv math.CV. Level 3: graduate.
 
-**Definition.** Holomorphic de Rham cohomology takes the complex of global holomorphic forms with the exterior derivative: closed forms modulo derivatives of global forms. The sheaves of holomorphic forms resolve the constant sheaf ℂ, so this global complex computes ordinary cohomology whenever these sheaves have no higher cohomology (our own).
+**Definition.** The holomorphic de Rham cohomology of a complex manifold is the cohomology of the complex of global holomorphic forms with the exterior derivative. In each degree it is the closed holomorphic forms modulo the derivatives of global holomorphic forms.
 
-**Problem.** On a Stein manifold, the cohomology of the complex of global holomorphic forms equals singular cohomology with complex coefficients.
+**Problem.** On a Stein manifold, holomorphic de Rham cohomology equals singular cohomology with complex coefficients.
 
-**How the definition helps.** Cartan’s Theorem B gives exactly this vanishing of higher cohomology on a Stein manifold (our own). The resolution is the holomorphic Poincaré lemma: closed holomorphic forms of positive degree have local holomorphic primitives (our own).
+**How the definition helps.** By the holomorphic Poincaré lemma, closed holomorphic forms of positive degree have local holomorphic primitives, so the sheaves of holomorphic forms resolve the constant sheaf ℂ (our own). So the global complex computes singular cohomology whenever these sheaves have no higher cohomology (our own). Cartan’s Theorem B gives exactly this vanishing on a Stein manifold (our own).
 
 **nLab:** [Stein manifold](https://ncatlab.org/nlab/show/Stein+manifold). It says: “The holomorphic de Rham cohomology of Stein manifolds coincides with ordinary de Rham cohomology (with complex coefficients).”
 
@@ -1807,7 +1807,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 32Q28 (Stein manifolds), 32E10. arXiv math.CV. Level 3: graduate.
 
-**Definition.** First Cousin data are meromorphic functions fᵢ on an open cover whose differences fᵢ − fⱼ are holomorphic on overlaps. These differences form a cocycle whose class in H¹(M, 𝒪), for the sheaf 𝒪 of holomorphic functions, is zero exactly when the data have a global solution.
+**Definition.** First Cousin data on a complex manifold M are meromorphic functions fᵢ on the sets Uᵢ of an open cover whose differences fᵢ − fⱼ are holomorphic on overlaps. These differences form a cocycle, which has a class in H¹(M, 𝒪) for the sheaf 𝒪 of holomorphic functions.
 
 **Problem.** Let meromorphic functions fᵢ on an open cover Uᵢ of a Stein manifold have holomorphic differences on every overlap. There is a global meromorphic function f such that f − fᵢ is holomorphic on every Uᵢ.
 
@@ -1825,11 +1825,11 @@
 
 *True by definition.* MSC 32Q28 (Stein manifolds), 32Q55. arXiv math.DG. Level 3: graduate.
 
-**Definition.** A complex manifold of dimension n is Stein if it has a smooth exhaustion function (one with compact sublevel sets) with nondegenerate critical points and positive definite complex Hessian. Then the real Hessian is never negative on both v and iv, so it is negative definite only on real subspaces of dimension at most n (our own).
+**Definition.** A complex manifold of dimension n is Stein if it has a smooth exhaustion function, one with compact sublevel sets, with nondegenerate critical points and positive definite complex Hessian.
 
 **Problem.** A Stein manifold of complex dimension n has the homotopy type of a space built by attaching balls of real dimension at most n.
 
-**How the definition helps.** Morse theory builds the manifold up to homotopy by attaching, at each critical point, a ball whose dimension is its index (our own). The Hessian condition makes every index at most n, since a real subspace of dimension above n contains some v together with iv (our own).
+**How the definition helps.** A positive complex Hessian means that the real Hessian is never negative on both v and iv (our own). A real subspace of dimension above n contains some nonzero v together with iv, so the real Hessian is negative definite only on subspaces of dimension at most n (our own). Morse theory builds the manifold up to homotopy by attaching one ball at each critical point (our own). The dimension of the ball is the largest dimension of a subspace on which the real Hessian is negative definite, so it is at most n (our own).
 
 **Wikipedia:** [Stein manifold](https://en.wikipedia.org/wiki/Stein_manifold). It says: “Being a Stein manifold is equivalent to being a (complex) strongly pseudoconvex manifold.”
 
@@ -1854,7 +1854,7 @@
 
 **Wikipedia:** [Cartan's theorems A and B](https://en.wikipedia.org/wiki/Cartan%27s_theorems_A_and_B). It says: “then X is Stein (resp. affine)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Strict Stein exhaustions exclude compact curves
 
@@ -1862,15 +1862,15 @@
 
 *Rules out counterexamples.* MSC 32Q28 (Stein manifolds), 32U10. arXiv math.CV. Level 3: graduate.
 
-**Definition.** A complex manifold is Stein if it admits a smooth exhaustion function, one with compact sublevel sets, that is strictly plurisubharmonic: its complex Hessian is positive definite everywhere. Its restriction to any complex submanifold is again strictly plurisubharmonic (our own).
+**Definition.** A complex manifold is Stein if it admits a smooth exhaustion function, one with compact sublevel sets, that is strictly plurisubharmonic: its complex Hessian is positive definite everywhere.
 
 **Problem.** A Stein manifold contains no compact complex submanifold of positive dimension.
 
-**How the definition helps.** On a compact submanifold of positive dimension the restricted function would attain a maximum, which a strictly plurisubharmonic function cannot do (our own). Strictness matters: on ℙ¹ × ℂ, the squared modulus of the second coordinate is an exhaustion whose complex Hessian vanishes along every ℙ¹ fiber (our own). Grauert’s theorem matches this definition with the usual one.
+**How the definition helps.** The restriction of a strictly plurisubharmonic function to a complex submanifold is again strictly plurisubharmonic (our own). On a compact submanifold of positive dimension the restricted function would attain a maximum, which a strictly plurisubharmonic function cannot do (our own). Strictness matters: on ℙ¹ × ℂ, the squared modulus of the second coordinate is an exhaustion whose complex Hessian vanishes along every ℙ¹ fiber (our own). Grauert’s theorem matches this definition with the usual one.
 
 **Wikipedia:** [Stein manifold](https://en.wikipedia.org/wiki/Stein_manifold). It says: “Being a Stein manifold is equivalent to being a (complex) strongly pseudoconvex manifold.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Integral Kähler classes exclude nonprojective tori
 
@@ -1878,11 +1878,11 @@
 
 *Rules out counterexamples.* MSC 32Q40 (Embedding theorems for complex manifolds), 32J27. arXiv math.DG. Level 3: graduate.
 
-**Definition.** A Hodge metric is a Kähler metric whose Kähler form, the closed positive two-form of the metric, has integer integrals over every integral two-cycle. Integrality lets this form represent the first Chern class of a holomorphic line bundle, which is then positive (our own).
+**Definition.** A Hodge metric is a Kähler metric whose Kähler form, the closed positive two-form of the metric, has integer integrals over every integral two-cycle.
 
 **Problem.** A compact complex manifold embeds holomorphically into projective space exactly when it admits a Hodge metric.
 
-**How the definition helps.** Kodaira’s embedding theorem shows that sections of a high power of this positive bundle embed the manifold in projective space. Conversely, pulling back the normalized Kähler form of projective space gives a Hodge metric (our own). A generic complex torus of dimension at least two is Kähler but has no positive integral class, so it is not projective (our own).
+**How the definition helps.** Integrality lets the Kähler form represent the first Chern class of a holomorphic line bundle, which is then positive (our own). Kodaira’s embedding theorem shows that sections of a high power of this positive bundle embed the manifold in projective space. Conversely, pulling back the normalized Kähler form of projective space gives a Hodge metric (our own). A generic complex torus of dimension at least two is Kähler but has no positive integral class, so it is not projective (our own).
 
 **nLab:** [Hodge manifold](https://ncatlab.org/nlab/show/Hodge+manifold). It says: “A Hodge manifold is a Kähler manifold whose canonical differential 2-form is integral.”
 
@@ -1900,9 +1900,9 @@
 
 **Definition.** A complex manifold is Brody hyperbolic if every holomorphic map from the complex plane into it is constant.
 
-**Problem.** A product of two nonempty compact complex manifolds is Kobayashi hyperbolic exactly when both factors are. Kobayashi hyperbolic means the pseudodistance built from chains of holomorphic discs separates points.
+**Problem.** A product of two nonempty complex manifolds is Brody hyperbolic exactly when both factors are. For compact manifolds the same holds for Kobayashi hyperbolicity, where the pseudodistance built from chains of holomorphic discs separates points.
 
-**How the definition helps.** By Brody’s theorem, a compact manifold is Kobayashi hyperbolic exactly when it is Brody hyperbolic (our own). A map from ℂ into a product is constant exactly when both projections are, so the product has a nonconstant entire curve exactly when a factor does (our own).
+**How the definition helps.** A map from ℂ into a product is constant exactly when both projections are, so the product has a nonconstant entire curve exactly when a factor does (our own). By Brody’s theorem, a compact manifold is Kobayashi hyperbolic exactly when it is Brody hyperbolic, which gives the second claim (our own).
 
 **Wikipedia:** [Kobayashi metric](https://en.wikipedia.org/wiki/Kobayashi_metric). It says: “Brody's theorem says that a compact complex space X is Kobayashi hyperbolic if and only if every holomorphic map ℂ → X is constant.”
 
@@ -1918,9 +1918,9 @@
 
 **Definition.** A complex manifold is taut if every sequence of holomorphic maps from the unit disc into it has a subsequence that either converges uniformly on compact sets or diverges compactly. Diverging compactly means each compact set of the disc is eventually mapped outside each compact set of the manifold.
 
-**Problem.** Every complex manifold whose Kobayashi distance is a complete metric is taut.
+**Problem.** Every complex manifold whose Kobayashi distance is a complete metric is taut. The Kobayashi distance is the largest pseudodistance that no holomorphic map from the unit disc, with its Poincaré distance, increases.
 
-**How the definition helps.** Completeness makes closed Kobayashi balls compact, by the Hopf–Rinow theorem for length spaces. If the discs do not diverge, some image points stay in a compact set, and since holomorphic maps shrink Kobayashi distance, each smaller closed disc lands in one compact ball (our own). The Arzelà–Ascoli theorem then gives a subsequence converging uniformly on compact sets.
+**How the definition helps.** Completeness makes closed Kobayashi balls compact, by the Hopf–Rinow theorem for length spaces. If the discs do not diverge compactly, then after passing to a subsequence some points of one compact set of the disc have images in one compact set (our own). Holomorphic maps do not increase Kobayashi distance, so each smaller closed disc lands in one compact ball (our own). The Arzelà–Ascoli theorem then gives a subsequence converging uniformly on compact sets.
 
 **Wikipedia:** [Kobayashi metric](https://en.wikipedia.org/wiki/Kobayashi_metric). It says: “the Kobayashi pseudometric dₓ is defined as the largest pseudometric on X”
 
@@ -1952,7 +1952,7 @@
 
 *Rules out counterexamples.* MSC 32Q45 (Hyperbolic and Kobayashi hyperbolic manifolds). arXiv math.CV. Level 3: graduate.
 
-**Definition.** Let U be open in a compact complex manifold X. U is hyperbolically embedded if any two distinct points of its closure have neighborhoods whose parts in U are a positive Kobayashi distance apart, the distance built from chains of holomorphic discs in U.
+**Definition.** Let U be open in a compact complex manifold X, and let d be the Kobayashi distance of U, built from chains of holomorphic discs in U. U is hyperbolically embedded in X if any two distinct points of its closure have neighborhoods whose parts in U are a positive d-distance apart.
 
 **Problem.** Every holomorphic map from a punctured disc into a hyperbolically embedded U extends across the puncture as a holomorphic map to X.
 
@@ -1979,7 +1979,7 @@
 
 **nLab:** [hyperbolic curves](https://ncatlab.org/nlab/show/hyperbolic+curves). It says: “We say that X is hyperbolic if 2g−2+r &gt; 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Uniform negative curvature gives hyperbolicity
 
@@ -1987,15 +1987,15 @@
 
 *Rules out counterexamples.* MSC 32Q45 (Hyperbolic and Kobayashi hyperbolic manifolds). arXiv math.CV, math.DG. Level 3: graduate.
 
-**Definition.** The infinitesimal Kobayashi length of a tangent vector v at x is the infimum of 1/r over holomorphic maps f from the unit disc with f(0) = x and f′(0) = rv. A vector is short exactly when some disc moves fast in its direction.
+**Definition.** Let v be a tangent vector at a point x of a complex manifold. Its infinitesimal Kobayashi length is the infimum of 1/r over r &gt; 0 and holomorphic maps f from the unit disc with f(0) = x and f′(0) = rv. A vector is short exactly when some disc moves fast in its direction.
 
-**Problem.** If a Kähler metric has holomorphic sectional curvature bounded above by a negative constant, the Kobayashi distance separates points. If the original metric is complete, so is the Kobayashi distance.
+**Problem.** Suppose a Kähler metric has holomorphic sectional curvature, its curvature along complex tangent lines, bounded above by a negative constant. Then the Kobayashi distance, the infimum of lengths of chains of holomorphic discs, separates points, and it is complete if the metric is.
 
 **How the definition helps.** A negative upper bound on curvature gives, by the Ahlfors–Schwarz lemma, a uniform bound on disc derivatives, so Kobayashi length is at least a constant times the metric length. Royden’s theorem turns this length bound into a distance bound, which gives both claims (our own). The plane with metric exp(2\|z\|²)\|dz\|² has negative curvature tending to zero, and its Kobayashi distance vanishes.
 
 **Wikipedia:** [Kobayashi metric](https://en.wikipedia.org/wiki/Kobayashi_metric). It says: “holomorphic sectional curvature bounded above by a negative constant, then X is Kobayashi hyperbolic.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Group actions supply Oka sprays
 
@@ -2005,7 +2005,7 @@
 
 **Definition.** A dominating spray on Y is a holomorphic map s from a holomorphic vector bundle over Y to Y, sending each zero vector over y to y. Its derivative along each fiber at zero must reach every tangent direction at y.
 
-**Problem.** Every complex manifold with a transitive holomorphic action of a complex Lie group has a dominating spray and hence is Oka.
+**Problem.** Every complex manifold with a transitive holomorphic action of a complex Lie group has a dominating spray. Hence it is Oka: each holomorphic map into it from a neighborhood of a compact convex set in ℂⁿ is a uniform limit there of entire maps.
 
 **How the definition helps.** For a transitive action of a complex Lie group G, the map s(y, v) = exp(v)·y on the trivial bundle with fiber the Lie algebra is a spray (our own). Its fiber derivative at zero is the derivative of the orbit map, which is onto because the orbit is all of Y (our own). Gromov’s theorem says a dominating spray makes Y Oka (our own).
 
@@ -2021,11 +2021,11 @@
 
 *True by definition.* MSC 32Q56 (Oka principle and Oka manifolds). arXiv math.CV. Level 3: graduate.
 
-**Definition.** A complex manifold Y is Oka if it passes the convex approximation test in every dimension n. Each holomorphic map into Y defined near a compact convex set in ℂⁿ must be a uniform limit there of holomorphic maps ℂⁿ → Y. Convex sets are simply connected, so these test maps lift through any covering (our own).
+**Definition.** A complex manifold Y is Oka if it passes the convex approximation test in every dimension n. A test map is a holomorphic map into Y defined near a compact convex set in ℂⁿ. Each test map must be a uniform limit, on the convex set, of holomorphic maps ℂⁿ → Y.
 
 **Problem.** For a holomorphic covering between connected complex manifolds, the total space is Oka exactly when the base is Oka.
 
-**How the definition helps.** A test map into the base lifts to the cover; approximate the lift upstairs and project down (our own). Conversely, close approximations downstairs lift on ℂⁿ, starting near the original lift, and converge upstairs on the compact set (our own). Forstnerič’s theorem says the convex test is equivalent to the full Oka property (our own).
+**How the definition helps.** Convex sets are simply connected, so a test map into the base lifts to the cover on a convex neighborhood (our own). Approximating the lift upstairs and projecting down approximates the test map (our own). Conversely, for a test map upstairs, entire approximations of its projection lift to the cover, and the lifts that start near the test map converge to it (our own). Forstnerič’s theorem says the convex test is equivalent to the full Oka property (our own).
 
 **Paper or page:** [From Stein manifolds to Oka manifolds: the h-principle in complex analysis](https://arxiv.org/abs/2509.21197v1). It says: “If Y → Z is an Oka map of connected complex manifolds, then Y is an Oka manifold if and only if Z is an Oka manifold.”
 
@@ -2040,11 +2040,11 @@
 
 *True by definition.* MSC 32Q56 (Oka principle and Oka manifolds). arXiv math.CV. Level 3: graduate.
 
-**Definition.** A complex manifold Y is Oka if it passes the convex approximation test in every dimension n. Each holomorphic map into Y defined near a compact convex set in ℂⁿ must be a uniform limit there of holomorphic maps ℂⁿ → Y. Composing with a holomorphic map keeps such approximations close on the compact set.
+**Definition.** A complex manifold Y is Oka if it passes the convex approximation test in every dimension n. A test map is a holomorphic map into Y defined near a compact convex set in ℂⁿ. Each test map must be a uniform limit, on the convex set, of holomorphic maps ℂⁿ → Y.
 
 **Problem.** A holomorphic retract of an Oka manifold X is Oka. A retract Y has holomorphic maps i from Y to X and r back to Y with r ∘ i equal to the identity.
 
-**How the definition helps.** Approximate i ∘ f by entire maps into X, then apply r, which gives entire maps into Y close to r ∘ i ∘ f = f (our own). The main theorem of Oka theory says the convex test is equivalent to the full Oka principle (our own).
+**How the definition helps.** For a test map f into Y, approximate i ∘ f by entire maps into X and then apply r (our own). Composing with r keeps the approximations close on the compact set, so this gives entire maps into Y close to r ∘ i ∘ f = f (our own). The main theorem of Oka theory says the convex test is equivalent to the full Oka principle (our own).
 
 **Paper or page:** [From Stein manifolds to Oka manifolds: the h-principle in complex analysis](https://arxiv.org/abs/2509.21197v1). It says: “Furthermore, all these Oka properties are pairwise equivalent.”
 
@@ -2079,7 +2079,7 @@
 
 **Definition.** A complex manifold Y has the Oka interpolation property if the following holds for every Stein space X and closed complex subvariety A. Every continuous map X → Y holomorphic on A admits a homotopy to a holomorphic map, fixed on A throughout.
 
-**Problem.** A holomorphic map from a closed complex subvariety of a Stein space to an Oka manifold extends holomorphically if it extends continuously.
+**Problem.** A holomorphic map from a closed complex subvariety of a Stein space to a manifold with the Oka interpolation property extends holomorphically if it extends continuously.
 
 **How the definition helps.** Interpolation keeps the prescribed values fixed while deforming a continuous extension to a holomorphic one (our own). On the curve zw = 1 in ℂ², projection to z maps the loop \|z\| = 1 once around zero (our own). The loop contracts in ℂ², so this projection cannot extend continuously to ℂ² with values in the punctured plane (our own).
 
@@ -2095,7 +2095,7 @@
 
 *True by definition.* MSC 32Q56 (Oka principle and Oka manifolds). arXiv math.CV. Level 3: graduate.
 
-**Definition.** A complex manifold Y is Oka if it passes the convex approximation test in every dimension n. Each holomorphic map into Y defined near a compact convex set in ℂⁿ must be a uniform limit there of holomorphic maps ℂⁿ → Y. A map into a product is just a pair of maps into the factors.
+**Definition.** A complex manifold Y is Oka if it passes the convex approximation test in every dimension n. A test map is a holomorphic map into Y defined near a compact convex set in ℂⁿ. Each test map must be a uniform limit, on the convex set, of holomorphic maps ℂⁿ → Y.
 
 **Problem.** A finite product of Oka manifolds is Oka.
 
@@ -2131,11 +2131,11 @@
 
 *Rules out counterexamples.* MSC 32Q65 (Pseudoholomorphic curves), 53D35. arXiv math.SG. Level 3: graduate.
 
-**Definition.** A symplectic manifold (M,ω) is symplectically aspherical when ω integrates to zero over every map of a 2-sphere into M. For tame J, a nonconstant J-holomorphic sphere has positive symplectic area. So such a manifold contains no nonconstant J-holomorphic sphere.
+**Definition.** A symplectic manifold (M,ω) is symplectically aspherical when ω integrates to zero over every map of a 2-sphere into M. An almost complex structure J is ω-tame when ω(v,Jv) &gt; 0 for every nonzero tangent vector v.
 
 **Problem.** Let M be closed and symplectically aspherical, with ω-tame J. Then every sequence of J-holomorphic maps from one fixed closed Riemann surface, in one homology class, has a smoothly convergent subsequence.
 
-**How the definition helps.** With a fixed domain, Gromov's theorem allows only bubbles as a failure of convergence. Each bubble is a nonconstant J-holomorphic sphere, so asphericity gives it zero area, which taming forbids (our own). Removed counterexample: in CP², the conics xy = εz² split into two lines as ε → 0, one a bubble (our own).
+**How the definition helps.** With a fixed domain, Gromov's theorem allows only bubbles as a failure of convergence. Each bubble is a nonconstant J-holomorphic sphere, which has positive area because J is ω-tame, but asphericity gives it zero area (our own). Removed counterexample: in CP², the conics xy = εz² split into two lines as ε → 0, one a bubble (our own).
 
 **Wikipedia:** [Gromov's compactness theorem (topology)](https://en.wikipedia.org/wiki/Gromov%27s_compactness_theorem_%28topology%29). It says: “If the complex structures on the curves in the sequence do not vary, only bubbles can occur; nodes can occur only if the complex structures on the domain are allowed to vary.”
 
@@ -2170,9 +2170,9 @@
 
 *Rules out counterexamples.* MSC 32Q65 (Pseudoholomorphic curves), 57K43. arXiv math.SG, math.GT. Level 3: graduate.
 
-**Definition.** In an almost complex 4-manifold, each tangent plane of a J-holomorphic curve is a J-complex line, with the orientation given by J. Two different complex lines in ℂ² always meet with sign +1 for the complex orientations.
+**Definition.** On an almost complex 4-manifold, J gives a complex orientation to each tangent space and to each J-complex line in it: (v, Jv) is a positive basis of a line. Each tangent plane of a J-holomorphic curve is a J-complex line, so the curve carries this orientation.
 
-**Problem.** Two closed J-holomorphic curves in a 4-manifold with no common component meet in finitely many points. Each point adds a positive integer to A·B, so A·B ≥ 0, and A·B = 0 exactly when the curves are disjoint.
+**Problem.** Two closed J-holomorphic curves with no common component, in homology classes A and B of a 4-manifold, meet in finitely many points. Each point adds a positive integer to the intersection number A·B, so A·B ≥ 0, and A·B = 0 exactly when the curves are disjoint.
 
 **How the definition helps.** At a transverse point, the two J-complex tangent planes span the tangent space with its complex orientation, so the sign is +1 (our own). At tangencies, McDuff and Micallef–White show that J-curves are holomorphic after a C¹ change of coordinates (our own). Removed case: the symplectic planes ℂ×{0} and {(2w, w̄)} in ℂ² meet with sign −1, and no ω-tame J makes both complex (our own).
 
@@ -2225,11 +2225,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 32Q65 (Pseudoholomorphic curves), 46E35. arXiv math.SG, math.AP. Level 3: graduate.
 
-**Definition.** The analysis uses maps of class W¹ᵖ from a closed surface into M, with p &gt; 2. Such a map and its first weak derivatives lie in Lᵖ. Since p exceeds the surface dimension 2, Morrey's inequality makes every such map continuous.
+**Definition.** Embed M in some ℝᴺ. A map from a closed surface into M is of class W¹ᵖ if the map and its first weak derivatives lie in Lᵖ. The analysis of J-holomorphic curves uses this class with p &gt; 2, above the dimension of the surface.
 
 **Problem.** For p &gt; 2, the W¹ᵖ maps from a closed Riemann surface to M in a fixed homology class form a smooth Banach manifold. With j the complex structure of the surface, u ↦ ½(du + J du j) is a smooth Fredholm section of a Banach bundle.
 
-**How the definition helps.** Continuity lets one build charts from the exponential map, and it gives each map a homology class (our own). The excluded case is p = 2: log log(1/\|z\|) on a small disk has square-integrable derivative but is unbounded near 0 (our own). The Fredholm property then comes from Lᵖ estimates for the Cauchy–Riemann operator (our own).
+**How the definition helps.** Since p exceeds the surface dimension 2, Morrey's inequality makes every W¹ᵖ map continuous. Continuity lets one build charts from the exponential map, and it gives each map a homology class (our own). The excluded case is p = 2: log log(1/\|z\|) on a small disk has square-integrable derivative but is unbounded near 0 (our own). The Fredholm property then comes from Lᵖ estimates for the Cauchy–Riemann operator (our own).
 
 **Wikipedia:** [Sobolev inequality](https://en.wikipedia.org/wiki/Sobolev_inequality). It says: “if f has k derivatives in Lᵖ and pk&gt;n, then f will be continuous (and actually Hölder continuous with some positive exponent α)”
 
@@ -2243,9 +2243,9 @@
 
 *True by definition.* MSC 32Q65 (Pseudoholomorphic curves), 58D27. arXiv math.SG, math.DG. Level 3: graduate.
 
-**Definition.** The universal moduli space is the set of pairs (u, J), where J is ω-tame and u is a simple J-holomorphic sphere in class A. J is regular for A when it is a regular value of the projection (u, J) ↦ J.
+**Definition.** The universal moduli space is the set of pairs (u, J), where J is ω-tame and u is a simple J-holomorphic sphere in class A. Simple means that u is not a multiple cover of another sphere. J is regular for A when it is a regular value of the projection (u, J) ↦ J.
 
-**Problem.** Regular J form a residual set, one that contains a countable intersection of open dense sets. For each regular J, the simple J-spheres in class A form a smooth manifold of the expected dimension.
+**Problem.** Regular J form a residual set, one that contains a countable intersection of open dense sets. For each regular J, the simple J-spheres in class A form a smooth manifold of dimension 2n + 2c₁(A), where 2n is the dimension of the symplectic manifold.
 
 **How the definition helps.** The fibre over a regular value of a smooth Fredholm map is a manifold, and the Sard–Smale theorem makes regular values residual (our own). The usual definition asks the linearized operator to be onto at every simple J-sphere, and a lemma shows the two agree (our own). The work went into showing that the universal moduli space is a Banach manifold, using an injective point of each curve (our own).
 
@@ -2338,7 +2338,7 @@
 
 **Problem.** For holomorphic germs f and g with isolated critical points in disjoint variables, μ(f + g) = μ(f)μ(g).
 
-**How the definition helps.** In separate variables, the ideal for f + g is generated by the derivatives of f and the derivatives of g, so the Jacobian algebra of the sum is the tensor product of the two algebras (our own). Dimensions of a tensor product multiply (our own). Milnor’s theorem identifies this dimension with the number of spheres in a nearby smooth fiber (our own).
+**How the definition helps.** In separate variables, the first derivatives of f + g are the derivatives of f together with the derivatives of g (our own). So the Jacobian algebra of the sum is the tensor product of the two Jacobian algebras, and dimensions of a tensor product multiply (our own). Milnor’s theorem identifies this dimension with the number of spheres in a nearby smooth fiber (our own).
 
 **Wikipedia:** [Milnor number](https://en.wikipedia.org/wiki/Milnor_number). It says: “introduced μ(f) in geometric terms”
 
@@ -2352,7 +2352,7 @@
 
 *True by definition.* MSC 32S05 (Local complex singularities). arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** The complex singularity exponent of a holomorphic germ f at zero is the supremum of real c ≥ 0 for which \|f\|⁻²ᶜ is integrable near zero. A log resolution π is a proper modification from a smooth space, an isomorphism away from the zero set, after which f ∘ π and the Jacobian determinant of π are locally monomials times units in one set of coordinates.
+**Definition.** The complex singularity exponent of a holomorphic germ f at zero is the supremum of real c ≥ 0 for which \|f\|⁻²ᶜ is integrable near zero. A log resolution π is a proper holomorphic map from a complex manifold that is an isomorphism away from the zero set of f. Near each point upstairs, f ∘ π and the Jacobian determinant of π are monomials times nonvanishing functions in one set of coordinates.
 
 **Problem.** For a nonzero germ vanishing at zero, the exponent is the minimum of (k + 1)/m over the components of the pulled-back zero set whose images contain zero. Here m and k are the vanishing orders along the component of the pulled-back germ and of the Jacobian determinant.
 
@@ -2371,7 +2371,7 @@
 
 *Rules out counterexamples.* MSC 32S05 (Local complex singularities). arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** A germ f is right determined to degree k if every germ with the same Taylor coefficients through degree k becomes f after a local coordinate change. The Milnor number μ is the dimension of the germs modulo the ideal of first derivatives of f; when μ is finite, that ideal contains every monomial of degree μ.
+**Definition.** A germ f is right determined to degree k if every germ with the same Taylor coefficients through degree k becomes f after a local coordinate change. The Milnor number μ of f is the dimension of the space of germs modulo the ideal of first derivatives of f.
 
 **Problem.** A holomorphic function with an isolated critical point at zero and Milnor number μ is right determined to degree μ + 1.
 
@@ -2379,7 +2379,7 @@
 
 **Paper or page:** [On Normal Forms of Singular Levi-Flat Real Analytic Hypersurfaces](https://arxiv.org/abs/1003.4999v4). It says: “with Milnor number μ. Then f is right equivalent to”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normalization quotients count branch intersections
 
@@ -2387,7 +2387,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 32S05 (Local complex singularities). arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** The delta invariant of a reduced complex curve germ counts the functions its normalization adds: it is the complex dimension of B/O, where O is the local ring and B is its integral closure in its total ring of fractions.
+**Definition.** Let O be the local ring of a reduced complex curve germ, and B its integral closure in its total ring of fractions. B is the ring of the normalization of the curve. The delta invariant δ is the complex dimension of B/O, so it counts the functions that the normalization adds.
 
 **Problem.** For reduced plane curve germs C and D at the same point with no common branch, δ(C ∪ D) = δ(C) + δ(D) + I(C,D). The intersection multiplicity I(C,D) is the dimension of the ambient local ring modulo the ideal generated by both defining equations.
 
@@ -2395,7 +2395,7 @@
 
 **Paper or page:** [Lotuses as computational architectures](https://arxiv.org/abs/2502.17102v1). It says: “δ(A) = ∑<sub>l = 1</sub><sup>r</sup> δ(A<sub>l</sub>) + ∑<sub>l &lt; m</sub> (A<sub>l</sub> · A<sub>m</sub>)<sub>O</sub>.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weighted scaling equates Milnor and Tjurina numbers
 
@@ -2403,11 +2403,11 @@
 
 *True by definition.* MSC 32S05 (Local complex singularities). arXiv math.CV. Level 3: graduate.
 
-**Definition.** The Tjurina number is the dimension of the germs modulo f and its first derivatives; the Milnor number drops f from that ideal. A polynomial f is weighted homogeneous if positive integer weights wᵢ give all its monomials one degree d, and then d·f = ∑ wᵢ xᵢ ∂f/∂xᵢ (our own).
+**Definition.** A polynomial f in x₁, …, xₙ is weighted homogeneous of degree d if there are positive integer weights wᵢ with f(tʷ¹x₁, …, tʷⁿxₙ) = tᵈ f(x) for every t. Equivalently, every monomial of f has the same weighted degree d.
 
-**Problem.** For a weighted homogeneous holomorphic germ with isolated critical point, the Milnor and Tjurina numbers are equal.
+**Problem.** For a weighted homogeneous holomorphic germ with isolated critical point, the Milnor and Tjurina numbers are equal. The Milnor number is the dimension of the germs modulo the first derivatives of f, and the Tjurina number is the dimension modulo these derivatives and f.
 
-**How the definition helps.** Euler’s identity puts f in the ideal of first derivatives, so adding f to that ideal changes nothing and the two quotients agree (our own). The identity comes from differentiating f(tʷ¹x₁, …, tʷⁿxₙ) = tᵈ f(x) at t = 1 (our own).
+**How the definition helps.** Differentiating f(tʷ¹x₁, …, tʷⁿxₙ) = tᵈ f(x) at t = 1 gives Euler’s identity d·f = ∑ wᵢ xᵢ ∂f/∂xᵢ (our own). The identity puts f in the ideal of first derivatives, so adding f to that ideal changes nothing and the two quotients agree (our own).
 
 **Paper or page:** [On the k-th Milnor and k-th Tjurina Numbers of a Foliation](https://arxiv.org/abs/2510.24868v2). It says: “be an isolated singularity defined by a quasi-homogeneous polynomial f”
 
@@ -2429,7 +2429,7 @@
 
 **Paper or page:** [Computing Regular Meromorphic Differential Forms via Saito's Logarithmic Residues](https://arxiv.org/abs/2007.09950v4). It says: “where (f, ∂f/∂x₁, ∂f/∂x₂, …, ∂f/∂xₙ) is the ideal in 𝒪ₓ,ₒ generated by f”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normal surface links detect smoothness
 
@@ -2455,7 +2455,7 @@
 
 *Rules out counterexamples.* MSC 32S45 (Modifications; resolution of singularities (complex-analytic aspects)), 32S05. arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** An embedded resolution of a reduced plane curve germ is a sequence of point blowups after which the strict transform and the exceptional curves together are locally a union of coordinate axes in holomorphic coordinates. In particular, the strict transform is smooth and crosses each exceptional curve transversely.
+**Definition.** An embedded resolution of a reduced plane curve germ is a sequence of point blowups with the following property. The strict transform of the curve, the closure of its preimage away from the blown-up points, and the exceptional curves together form locally a union of coordinate axes. In particular, the strict transform is smooth and crosses each exceptional curve transversely.
 
 **Problem.** After an embedded resolution of a reduced plane curve, the pullback of a defining equation is a unit times a coordinate monomial at every point.
 
@@ -2513,11 +2513,11 @@
 
 *True by definition.* MSC 32S55 (Milnor fibration; relations with knot theory). arXiv math.CV. Level 3: graduate.
 
-**Definition.** A Milnor tube restricts a holomorphic function near an isolated critical point to a small closed ball over a disk around its critical value. The disk is chosen so that every other level is smooth and meets the boundary sphere transversely. So away from the critical level, the function is a submersion on the ball and on its boundary sphere (our own).
+**Definition.** A Milnor tube restricts a holomorphic function near an isolated critical point to a small closed ball over a disk around its critical value. The disk is chosen so that every other level is smooth and meets the boundary sphere transversely.
 
 **Problem.** Over the punctured disk, a Milnor tube is a smooth fiber bundle with boundary. Near each nonzero value it is smoothly a product, including along the fiber boundary.
 
-**How the definition helps.** By Ehresmann’s theorem, a proper map that is a submersion on the interior and on the boundary is locally a product, boundary included (our own). The closed ball makes the restriction proper (our own). Milnor’s transversality theorem supplies radii that work together, which an arbitrary ball and disk need not do (our own).
+**How the definition helps.** Smooth levels that meet the sphere transversely make the function a submersion on the ball and on its boundary sphere, away from the critical level (our own). By Ehresmann’s theorem, a proper map that is a submersion on the interior and on the boundary is locally a product, boundary included (our own). The closed ball makes the restriction proper (our own). Milnor’s transversality theorem supplies radii that work together, which an arbitrary ball and disk need not do (our own).
 
 **Paper or page:** [On isolated hypersurface singularities: algebra-geometric and symplectic aspects](https://arxiv.org/abs/2405.03475v1). It says: “is a locally trivial fiber bundle with fibers diffeomorphic to the Milnor fiber.”
 
@@ -2539,7 +2539,7 @@
 
 **Paper or page:** [A note on the support and cosupport conditions for a perverse sheaf](https://arxiv.org/abs/2207.02566v1). It says: “(new support) for all m ≥ 0, for all k &gt; −m, Hᵏ(uₘ\* A•) = 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Complex tangents make Levi signs intrinsic
 
@@ -2547,15 +2547,15 @@
 
 *True by definition. Confidence: medium.* MSC 32T05 (Domains of holomorphy). arXiv math.CV. Level 3: graduate.
 
-**Definition.** The Levi form of a defining function ρ, one that vanishes on the boundary with nonzero gradient and is negative inside, is its complex Hessian ∑ (∂²ρ/∂zⱼ∂z̄ₖ) wⱼ w̄ₖ restricted to complex tangent vectors w, those with ∑ (∂ρ/∂zⱼ) wⱼ = 0.
+**Definition.** A defining function ρ of a smooth boundary vanishes on the boundary with nonzero gradient and is negative inside. A complex tangent vector w at a boundary point is one with ∑ (∂ρ/∂zⱼ) wⱼ = 0. The Levi form of ρ is its complex Hessian ∑ (∂²ρ/∂zⱼ∂z̄ₖ) wⱼ w̄ₖ restricted to complex tangent vectors.
 
 **Problem.** Whether a smooth boundary has nonnegative Levi form is independent of its defining function.
 
-**How the definition helps.** If two defining functions differ by a smooth positive factor h, the product rule writes the new Hessian as h times the old one plus terms with a factor ρ or ∑ (∂ρ/∂zⱼ) wⱼ (our own). Both factors vanish on the boundary for complex tangent w, so the Levi form is only multiplied by h &gt; 0 (our own). Two defining functions always differ locally by such a factor.
+**How the definition helps.** Two defining functions always differ locally by a smooth positive factor h. The product rule writes the Hessian of hρ as h times the Hessian of ρ plus terms with a factor ρ, ∑ (∂ρ/∂zⱼ) wⱼ or its conjugate (our own). These factors vanish on the boundary for complex tangent w, so the Levi form is only multiplied by h &gt; 0 (our own).
 
 **Wikipedia:** [Pseudoconvexity](https://en.wikipedia.org/wiki/Pseudoconvexity). It says: “for every p ∈ ∂G and w in the complex tangent space at p”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Exhaustions survive holomorphic inverse images
 
@@ -2563,7 +2563,7 @@
 
 *True by definition.* MSC 32T05 (Domains of holomorphy). arXiv math.CV. Level 3: graduate.
 
-**Definition.** A domain is pseudoconvex if it has a plurisubharmonic exhaustion, a continuous real function whose sublevel sets {φ ≤ c} are compact and which satisfies the subharmonic mean inequality on holomorphic disks.
+**Definition.** A domain is pseudoconvex if it has a plurisubharmonic exhaustion φ. This is a continuous real function with compact sublevel sets {φ ≤ c} that satisfies the subharmonic mean inequality on every holomorphic disk.
 
 **Problem.** For a holomorphic map from a pseudoconvex domain, each component of the inverse image of a pseudoconvex open domain is pseudoconvex.
 
@@ -2571,7 +2571,7 @@
 
 **Wikipedia:** [Pseudoconvexity](https://en.wikipedia.org/wiki/Pseudoconvexity). It says: “a domain is pseudoconvex if G has a continuous plurisubharmonic exhaustion function.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Exhaustions trap disks away from boundaries
 
@@ -2601,13 +2601,13 @@
 
 **Definition.** A domain in ℂⁿ is pseudoconvex if it has a plurisubharmonic exhaustion, a continuous function with compact sublevel sets that is subharmonic on every complex line. A smooth function is strictly plurisubharmonic if its complex Hessian is positive definite everywhere, so its smooth level sets have positive Levi form.
 
-**Problem.** Every pseudoconvex domain in ℂⁿ is an increasing union of relatively compact domains with smooth strongly pseudoconvex boundaries, on which the complex Hessian of a defining function is positive on nonzero complex tangent vectors.
+**Problem.** Every pseudoconvex domain in ℂⁿ is an increasing union of relatively compact domains with smooth strongly pseudoconvex boundaries. On such a boundary, the complex Hessian of a defining function is positive on nonzero complex tangent vectors.
 
 **How the definition helps.** Cutting a smooth strictly plurisubharmonic exhaustion at a regular value gives a smooth boundary with positive Levi form. The main work is smoothing the continuous exhaustion and adding \|z\|² for strictness, and Sard’s theorem gives arbitrarily large regular values. Taking the components containing a fixed point gives an increasing union that eventually contains every path from that point (our own).
 
 **Wikipedia:** [Pseudoconvexity](https://en.wikipedia.org/wiki/Pseudoconvexity). It says: “This is because once we have a φ as in the definition we can actually find a C∞ exhaustion function.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Log radius tests Hartogs pseudoconvexity
 
@@ -2615,11 +2615,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 32T05 (Domains of holomorphy), 32T35. arXiv math.CV. Level 3: graduate.
 
-**Definition.** A complete Hartogs domain over a base domain consists of the pairs (z,w) with z in the base and \|w\| &lt; exp(−u(z)), for a continuous real function u, so u is the negative logarithm of the fiber radius.
+**Definition.** A complete Hartogs domain over a base domain consists of the pairs (z,w) with z in the base and \|w\| &lt; exp(−u(z)). Here u is a continuous real function on the base, the negative logarithm of the fiber radius.
 
-**Problem.** Over a pseudoconvex base in ℂⁿ, this domain is pseudoconvex exactly when its negative logarithmic radius u is plurisubharmonic.
+**Problem.** Over a pseudoconvex base in ℂⁿ, a complete Hartogs domain is pseudoconvex exactly when u is plurisubharmonic, that is, subharmonic on every complex line. A domain is pseudoconvex if it has a continuous plurisubharmonic function with compact sublevel sets.
 
-**How the definition helps.** At each center (z,0), the fiber radius exp(−u(z)) is the boundary distance in the w direction, so u is minus its logarithm there. Oka’s directional distance theorem makes minus the logarithm of this distance plurisubharmonic on a pseudoconvex domain, so u is plurisubharmonic. Conversely, adding −log(1 − \|w\| exp(u(z))) to a plurisubharmonic exhaustion of the base gives one for the domain, since an increasing convex function of a plurisubharmonic function is plurisubharmonic (our own).
+**How the definition helps.** At each center (z,0), the fiber radius exp(−u(z)) is the boundary distance in the w direction, so u is minus its logarithm there. Oka’s directional distance theorem makes minus the logarithm of this distance plurisubharmonic on a pseudoconvex domain, so u is plurisubharmonic. Conversely, \|w\| exp(u(z)) is plurisubharmonic, and so is −log(1 − \|w\| exp(u(z))), an increasing convex function of it (our own). Adding this function to a plurisubharmonic exhaustion of the base gives one for the domain (our own).
 
 **Wikipedia:** [Pseudoconvexity](https://en.wikipedia.org/wiki/Pseudoconvexity). It says: “a domain is pseudoconvex if G has a continuous plurisubharmonic exhaustion function.”
 
@@ -2635,15 +2635,15 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 32T05 (Domains of holomorphy), 32E40. arXiv math.CV. Level 3: graduate.
 
-**Definition.** A tube consists of all complex points whose real parts lie in a connected open set, its base. When the base is not all of ℝⁿ, the boundary distance at z is the real distance from Re z to the boundary of the base, so it depends only on Re z.
+**Definition.** A tube is the set of all points of ℂⁿ whose real parts lie in a connected open subset of ℝⁿ, its base.
 
-**Problem.** A tube is a domain of holomorphy exactly when its base is convex.
+**Problem.** A tube is a domain of holomorphy, a domain on which some holomorphic function extends to no larger domain, exactly when its base is convex.
 
-**How the definition helps.** Oka’s boundary distance theorem makes minus the logarithm of the distance plurisubharmonic on a tube of holomorphy, and a plurisubharmonic function of Re z alone is locally convex (our own). Adding \|Re z\|² gives compact sublevels whose components are convex by the local convexity theorem, and the base is their increasing union, so it is convex (our own). Conversely, every tube over a convex base is a domain of holomorphy, including ℂⁿ (our own).
+**How the definition helps.** In a tube, the distance from z to the boundary is the distance from Re z to the boundary of the base (our own). Oka’s boundary distance theorem makes minus its logarithm plurisubharmonic on a tube of holomorphy, and a plurisubharmonic function of Re z alone is locally convex (our own). Adding \|Re z\|² gives compact sublevels whose components are convex by the local convexity theorem, and the base is their increasing union, so it is convex (our own). Conversely, a tube over a convex base is convex, and every convex domain is a domain of holomorphy (our own).
 
 **Wikipedia:** [Tube domain](https://en.wikipedia.org/wiki/Tube_domain). It says: “Tubes over convex sets are domains of holomorphy.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Strict pseudoconvexity excludes boundary disks
 
@@ -2651,15 +2651,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 32T15 (Strongly pseudoconvex domains), 32T05. arXiv math.CV. Level 3: graduate.
 
-**Definition.** A smooth boundary ρ = 0, with ρ negative inside and nonzero gradient, is strongly pseudoconvex if the complex Hessian of ρ is positive on every nonzero complex tangent vector, one that stays tangent after multiplication by i.
+**Definition.** Let a smooth boundary be ρ = 0, with ρ negative inside and with nonzero gradient. A complex tangent vector is a tangent vector to the boundary that stays tangent after multiplication by i. The boundary is strongly pseudoconvex if the complex Hessian of ρ is positive on every nonzero complex tangent vector.
 
 **Problem.** The boundary of a strongly pseudoconvex domain contains no nonconstant holomorphic disk, meaning a holomorphic image of the unit disk.
 
-**How the definition helps.** A holomorphic disk h in the boundary makes ρ ∘ h identically zero (our own). At a point where h′ ≠ 0, the vector h′ is complex tangent, and the Laplacian of ρ ∘ h is 4 times the complex Hessian on h′, which is positive (our own). This contradicts the zero Laplacian of the zero function (our own).
+**How the definition helps.** A holomorphic disk h in the boundary makes ρ ∘ h identically zero (our own). At a point where h′ ≠ 0, the vector h′ is complex tangent, because h′ and ih′ are both tangent to the boundary (our own). The Laplacian of ρ ∘ h is 4 times the complex Hessian of ρ on h′, which is positive there (our own). This contradicts the zero Laplacian of the zero function (our own).
 
 **Wikipedia:** [Pseudoconvexity](https://en.wikipedia.org/wiki/Pseudoconvexity). It says: “for every p ∈ ∂G and w in the complex tangent space at p”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Strong pseudoconvexity bounds boundary values by Neumann energy
 
@@ -2669,9 +2669,9 @@
 
 **Definition.** A boundary is strongly pseudoconvex if its defining function ρ, zero on the boundary and negative inside with nonzero gradient, has complex Hessian positive on every nonzero complex tangent vector.
 
-**Problem.** On a smooth bounded strongly pseudoconvex domain, the squared boundary L² norm of a smooth (0,1)-form is bounded by a constant times its ∂̄-Neumann energy. The form must satisfy the adjoint boundary condition, which sets its complex normal coefficient to zero.
+**Problem.** On a smooth bounded strongly pseudoconvex domain, the squared boundary L² norm of a smooth (0,1)-form u is at most a constant times its ∂̄-Neumann energy ‖∂̄u‖² + ‖∂̄\*u‖². The form must satisfy the adjoint boundary condition, which sets its complex normal coefficient to zero.
 
-**How the definition helps.** The adjoint condition makes the boundary values of the form complex tangent, so strong pseudoconvexity bounds their squared length by a constant times the Levi form, uniformly by compactness of the boundary (our own). The unweighted integration-by-parts identity for the energy bounds the boundary integral of the Levi form by a constant times the energy (our own).
+**How the definition helps.** The adjoint condition makes the boundary values of the form complex tangent (our own). So strong pseudoconvexity bounds their squared length by a constant times the complex Hessian of ρ on them, uniformly because the boundary is compact (our own). The unweighted integration-by-parts identity for the energy bounds the boundary integral of this Hessian by a constant times the energy (our own).
 
 **Paper or page:** [∂̄ Sobolev-type inequality and an improved L²-estimate of ∂̄ on bounded strictly pseudoconvex domains](https://arxiv.org/abs/2401.15597v3). It says: “‖Tϕ\*α‖₁² + ‖Sϕα‖₃²”
 
@@ -2685,7 +2685,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 32T15 (Strongly pseudoconvex domains), 32T40. arXiv math.CV. Level 3: graduate.
 
-**Definition.** At a boundary point p, take a real boundary equation ρ that is negative inside with nonzero gradient. Its Levi polynomial P is the holomorphic part of its second-order Taylor expansion, so ρ(z) = 2 Re P(z) + H(z − p) + o(\|z − p\|²), where H is the complex Hessian of ρ at p.
+**Definition.** At a boundary point p, take a real boundary equation ρ that is negative inside with nonzero gradient. Its Levi polynomial P is the holomorphic part of its second-order Taylor expansion at p. Then ρ(z) = 2 Re P(z) + H(z − p) + o(\|z − p\|²), where H is the complex Hessian of ρ at p.
 
 **Problem.** Each point of a C² strongly pseudoconvex boundary has a local holomorphic peak function. It equals one at that point and has modulus below one everywhere else on the nearby closure.
 
@@ -2693,7 +2693,7 @@
 
 **Paper or page:** [A Solution Operator for the ∂̄ Equation in Sobolev Spaces of Negative Index](https://arxiv.org/abs/2111.09245v2). It says: “is strictly plurisubharmonic in a neighborhood ω of bΩ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Disk tests make pullback plurisubharmonic
 
@@ -2701,7 +2701,7 @@
 
 *True by definition.* MSC 32U05 (Plurisubharmonic functions and generalizations). arXiv math.CV. Level 3: graduate.
 
-**Definition.** A function u from a complex domain to ℝ ∪ {−∞} is plurisubharmonic if it is upper semicontinuous and, for every holomorphic disk φ in the domain, u ∘ φ at the center of each closed subdisk is at most its average on the subdisk’s boundary.
+**Definition.** A function u from a complex domain to ℝ ∪ {−∞} is plurisubharmonic if it is upper semicontinuous and passes every disk test. A test disk is a holomorphic map φ from the unit disk into the domain. The test asks that u ∘ φ at the center of each closed subdisk is at most its average on the boundary of the subdisk.
 
 **Problem.** Pullback along a holomorphic map preserves plurisubharmonicity when functions identically equal to −∞ are allowed.
 
@@ -2709,7 +2709,7 @@
 
 **Wikipedia:** [Plurisubharmonic function](https://en.wikipedia.org/wiki/Plurisubharmonic_function). It says: “the function f ∘ φ : Δ → ℝ ∪ {−∞} is subharmonic, where Δ ⊂ ℂ denotes the unit disk.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Hyperconvexity rules out invisible boundaries
 
@@ -2717,11 +2717,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 32U10 (Plurisubharmonic exhaustion functions), 32U35, 32W20. arXiv math.CV. Level 3: graduate.
 
-**Definition.** A bounded domain is hyperconvex if it has a negative continuous plurisubharmonic exhaustion, a function whose sublevel sets below each negative value have compact closure inside, so it tends to zero at every boundary point (our own). The Green function with pole a is the largest nonpositive plurisubharmonic function bounded above by log\|z − a\| plus a constant near a.
+**Definition.** A bounded domain is hyperconvex if it has a negative continuous plurisubharmonic exhaustion. This is a function whose sublevel sets below each negative value have compact closure inside, so it tends to zero at every boundary point (our own). The Green function with pole a is the largest nonpositive plurisubharmonic function bounded above by log\|z − a\| plus a constant near a.
 
 **Problem.** On a bounded hyperconvex domain, the Green function with an interior pole tends to zero at every boundary point.
 
-**How the definition helps.** A scaled exhaustion near the boundary, pasted by a maximum to a logarithmic function near the pole, is a Green test, so the Green function lies above a function that tends to zero at the boundary (our own). Every Green test is nonpositive, so the limit is zero (our own). In a punctured ball, which is not hyperconvex, tests extend through the puncture, where the Green function stays negative (our own).
+**How the definition helps.** Paste a large multiple of the exhaustion, used near the boundary, to log\|z − a\| minus a constant, used near the pole, by taking their maximum in between (our own). The result is one of the functions in the definition of the Green function, so the Green function lies above a function that tends to zero at the boundary (our own). The Green function is nonpositive, so its limit at the boundary is zero (our own). In a punctured ball, which is not hyperconvex, such functions extend through the puncture, where the Green function stays negative (our own).
 
 **Paper or page:** [Pluricomplex Green Functions on Stein Manifolds and Certain Linear Topological Invariants](https://arxiv.org/abs/2112.13212). It says: “There exists a negative plurisubharmonic function on M that has a relatively compact sublevel set containing ζ₀.”
 
@@ -2735,7 +2735,7 @@
 
 *True by definition.* MSC 32U10 (Plurisubharmonic exhaustion functions), 32T05. arXiv math.CV. Level 3: graduate.
 
-**Definition.** A domain in ℂⁿ is pseudoconvex if it has a plurisubharmonic exhaustion, a continuous function with compact sublevel sets that satisfies the mean value inequality on every disk in every complex line.
+**Definition.** A domain in ℂⁿ is pseudoconvex if it has a plurisubharmonic exhaustion. This is a continuous function with compact sublevel sets that satisfies the mean value inequality on every disk in every complex line.
 
 **Problem.** Each connected component of a finite intersection of pseudoconvex domains is pseudoconvex.
 
@@ -2743,7 +2743,7 @@
 
 **Wikipedia:** [Pseudoconvexity](https://en.wikipedia.org/wiki/Pseudoconvexity). It says: “In other words, a domain is pseudoconvex if G has a continuous plurisubharmonic exhaustion function.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Current densities make Lelong numbers add
 
@@ -2751,7 +2751,7 @@
 
 *True by definition.* MSC 32U25 (Lelong numbers), 32U05. arXiv math.CV. Level 3: graduate.
 
-**Definition.** For a plurisubharmonic function u, finite somewhere on a domain in ℂⁿ, the Lelong number at a is the limiting density of its Laplacian measure μ: a constant times μ(B(a,r))/r²ⁿ⁻² as r decreases to zero. The constant makes log\|z − a\| have Lelong number one.
+**Definition.** Let u be a plurisubharmonic function, finite somewhere on a domain in ℂⁿ, and let μ be its Laplacian measure. The Lelong number of u at a is the limit of a constant times μ(B(a,r))/r²ⁿ⁻² as r decreases to zero. The constant makes log\|z − a\| have Lelong number one.
 
 **Problem.** For two plurisubharmonic functions, each finite somewhere on the domain, the Lelong number of their sum equals the sum of their Lelong numbers.
 
@@ -2777,7 +2777,7 @@
 
 **Wikipedia:** [Lelong number](https://en.wikipedia.org/wiki/Lelong_number). It says: “The Lelong number of a plurisubharmonic function φ at a point x of ℂⁿ is liminf<sub>z→x</sub> φ(z)/log \|z−x\|.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Logarithmic growth handles Lelong minima
 
@@ -2785,7 +2785,7 @@
 
 *True by definition.* MSC 32U25 (Lelong numbers), 32U05. arXiv math.CV. Level 3: graduate.
 
-**Definition.** The Lelong number of a plurisubharmonic function u at a is the lower limit of u(z)/log\|z − a\| as z approaches a. Since log\|z − a\| is negative near a, a larger u gives a smaller ratio.
+**Definition.** The Lelong number of a plurisubharmonic function u at a is the lower limit of u(z)/log\|z − a\| as z approaches a.
 
 **Problem.** For plurisubharmonic functions u and v on the same domain, the Lelong number of max(u,v) at each point equals the smaller individual Lelong number.
 
@@ -2803,7 +2803,7 @@
 
 *True by definition.* MSC 32U35 (Plurisubharmonic extremal functions, pluricomplex Green functions), 32U05. arXiv math.CV. Level 3: graduate.
 
-**Definition.** The extremal function V(E) of a compact set E is the supremum of plurisubharmonic functions u that are nonpositive on E and satisfy u(z) ≤ log\|z\| + C for large \|z\|, with C depending on u.
+**Definition.** The extremal function V(E) of a compact set E in ℂⁿ is the supremum of all tests for E. A test is a plurisubharmonic function u that is nonpositive on E and satisfies u(z) ≤ log\|z\| + C for large \|z\|. The constant C depends on u.
 
 **Problem.** For a polynomial map h of degree d ≥ 1, V(h(E))(h(w)) ≤ d V(E)(w) at every point w.
 
@@ -2822,7 +2822,7 @@
 
 *True by definition.* MSC 32U35 (Plurisubharmonic extremal functions, pluricomplex Green functions), 32W20. arXiv math.CV. Level 3: graduate.
 
-**Definition.** On a bounded hyperconvex domain, one with a negative continuous plurisubharmonic exhaustion, the Green function with pole a is the largest nonpositive plurisubharmonic function bounded above by log\|z − a\| plus a constant near a. Being largest, it cannot be raised on any small ball away from a.
+**Definition.** A bounded domain is hyperconvex if it has a negative continuous plurisubharmonic exhaustion function. Its Green function with pole a is the largest nonpositive plurisubharmonic function that is at most log\|z − a\| plus a constant near a.
 
 **Problem.** On a bounded hyperconvex domain, the Green function has zero Monge–Ampère measure, the top power of its complex Hessian, away from its pole.
 
@@ -2841,9 +2841,9 @@
 
 *True by definition. Confidence: medium.* MSC 32U35 (Plurisubharmonic extremal functions, pluricomplex Green functions), 32U05. arXiv math.CV. Level 3: graduate.
 
-**Definition.** On a bounded complex domain D, the pluricomplex Green function G(z,a) is the supremum of nonpositive plurisubharmonic functions u with u(z) ≤ log\|z − a\| + C near a.
+**Definition.** On a bounded domain D in ℂⁿ, a test with pole a is a nonpositive plurisubharmonic function u. It must satisfy u(z) ≤ log\|z − a\| + C near a, for some constant C. The pluricomplex Green function G(z,a) of D is the supremum of all such tests.
 
-**Problem.** For a holomorphic map F between bounded complex domains D and E, the Green function of E at (F(z),F(a)) never exceeds D’s at (z,a).
+**Problem.** Let F be a holomorphic map from a bounded domain D to a bounded domain E. Then the Green function of E at (F(z),F(a)) is at most the Green function of D at (z,a).
 
 **How the definition helps.** Composing a test for E at F(a) with F gives a test for D at a, because F is locally Lipschitz, so log\|F(z) − F(a)\| ≤ log\|z − a\| + C near a (our own). Taking the supremum gives the inequality (our own).
 
@@ -2859,15 +2859,15 @@
 
 *True by definition. Confidence: medium.* MSC 32U40 (Currents), 32A60. arXiv math.CV, math.AG. Level 3: graduate.
 
-**Definition.** The zero current of a nonzero holomorphic function f integrates test forms over its zero hypersurfaces, each counted with its vanishing order. Locally it equals (i/π)∂∂̄ log\|f\| in the sense of distributions.
+**Definition.** The zero current of a nonzero holomorphic function f is (i/π)∂∂̄ log\|f\|, taken in the sense of distributions. It sends a test form ψ to (i/π)∫ ∂∂̄ log\|f\| ∧ ψ.
 
 **Problem.** On a connected complex manifold, the zero current of a product of two nonzero holomorphic functions equals the sum of their zero currents.
 
-**How the definition helps.** The logarithm turns the product into a sum, log\|fg\| = log\|f\| + log\|g\|, and ∂∂̄ is linear (our own). The local Poincaré–Lelong formula identifies each derivative with the geometric zero current.
+**How the definition helps.** The logarithm turns the product into a sum, log\|fg\| = log\|f\| + log\|g\|, and ∂∂̄ is linear (our own). The Poincaré–Lelong formula says that this current is integration over the zero hypersurfaces of f, each counted with its vanishing order.
 
 **Paper or page:** [Induced Fubini-Study metrics on strictly pseudoconvex CR manifolds and zeros of random CR functions](https://arxiv.org/abs/2401.09143v1). It says: “(\[Div(f)\], ψ) = (i/π) ∫₍G₎ ∂∂̄ log(\|f\|) ∧ ψ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Analytic data avoid Lewy’s obstruction
 
@@ -2875,11 +2875,11 @@
 
 *Rules out counterexamples.* MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.CV, math.AP. Level 3: graduate.
 
-**Definition.** On the hypersurface Im w = \|z\|² in ℂ², with z = x + iy and t = Re w, the tangential Cauchy–Riemann operator is L = ∂/∂z̄ − iz ∂/∂t. A forcing term f is real analytic if it has a convergent power series in x, y and t near each point.
+**Definition.** Take the hypersurface Im w = \|z\|² in ℂ², with coordinates z = x + iy and t = Re w. Its tangential Cauchy–Riemann operator is L = ∂/∂z̄ − iz ∂/∂t. A function f is real analytic if it has a convergent power series in x, y and t near each point.
 
 **Problem.** The equation Lu = f has a local analytic solution for every real analytic f. This fails for general smooth f.
 
-**How the definition helps.** Convergent data let the Cauchy–Kovalevskaya theorem give an analytic solution, since L has coefficient 1/2 on ∂/∂x and so determines that derivative from data on x = 0 (our own). Lewy’s example gives smooth forcing for which no local solution exists.
+**How the definition helps.** A real analytic f has a convergent power series, so the Cauchy–Kovalevskaya theorem applies to Lu = f. It applies because L has coefficient ½ on ∂/∂x, so the equation gives ∂u/∂x from the other derivatives (our own). Lewy’s example gives a smooth f for which no local solution exists.
 
 **Wikipedia:** [Lewy's example](https://en.wikipedia.org/wiki/Lewy%27s_example). It says: “Note that if F is analytic, then the Cauchy–Kovalevskaya theorem implies that there exists a solution.”
 
@@ -2893,11 +2893,11 @@
 
 *True by definition.* MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.CV, math.DG. Level 3: graduate.
 
-**Definition.** A Cauchy–Riemann structure is a smooth complex subbundle L of the complexified tangent bundle, closed under brackets and meeting its conjugate only at zero; a local solution is a smooth function killed by every local section of L. A smooth map is compatible if its differential carries each source fiber of L into the corresponding target fiber.
+**Definition.** A Cauchy–Riemann structure on a manifold is a bundle L of complex tangent directions, closed under brackets and meeting its conjugate only at zero. A solution is a smooth function killed by every local section of L. A smooth map between such manifolds is compatible if its differential sends each fiber of L into the fiber of L at the image point.
 
-**Problem.** Suppose differentials of local target solutions have precisely the antiholomorphic directions as their common kernel. A smooth map is compatible exactly when it pulls all local target solutions back to solutions.
+**Problem.** Suppose that, on the target, the common kernel of the differentials of the local solutions is exactly L. Then a smooth map is compatible exactly when it pulls every local solution on the target back to a solution.
 
-**How the definition helps.** By the chain rule, a pulled-back function f ∘ h is a solution exactly when df kills the image under dh of the source fibers of L. So compatibility makes pullbacks solutions, and the hypothesis on the common kernel of target solutions gives the converse. Finding enough independent local solutions is a separate existence problem.
+**How the definition helps.** By the chain rule, f ∘ h is a solution exactly when df kills dh(v) for every v in the source bundle L. Compatibility puts dh(v) in the target bundle L, which df kills for each target solution f. Conversely, the hypothesis says that a vector killed by all such df lies in the target bundle L.
 
 **Paper or page:** [Regularity of infinitesimal automorphisms of involutive structures](https://arxiv.org/abs/2506.24105). It says: “the function h⁎f = f ∘ h is a solution of 𝒱.”
 
@@ -2911,11 +2911,11 @@
 
 *True by definition.* MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.DG, math.CV. Level 3: graduate.
 
-**Definition.** Let θ be a positive contact form on a strictly pseudoconvex Cauchy–Riemann manifold, J the complex structure on H = ker θ, and T the field with θ(T) = 1 and dθ(T,·) = 0. The Tanaka–Webster connection is the unique connection preserving H, J, dθ and T whose torsion satisfies τ(X,Y) = dθ(X,Y)T and τ(T,JX) = −Jτ(T,X) for X, Y in H.
+**Definition.** On a strictly pseudoconvex Cauchy–Riemann manifold with contact form θ, let J be the complex structure on H = ker θ. Let T be the vector field with θ(T) = 1 and dθ(T,·) = 0. The Tanaka–Webster connection is the unique connection that preserves H, J, dθ and T and meets two torsion conditions stated with θ, J and T.
 
 **Problem.** A diffeomorphism preserving the positive contact form and the complex structure on its kernel preserves the Tanaka–Webster connection and its curvature.
 
-**How the definition helps.** The connection is fixed by θ and J alone, so a diffeomorphism preserving them carries it to a connection meeting the same conditions, which is the connection itself. Curvature, computed from the connection, is then preserved too. The Tanaka–Webster theorem proves existence and uniqueness.
+**How the definition helps.** All the defining conditions use only θ and J, because θ fixes T. So a diffeomorphism that preserves θ and J carries the connection to a connection that meets the same conditions. By uniqueness, that is the connection itself, and the curvature is computed from the connection. The Tanaka–Webster theorem proves existence and uniqueness.
 
 **Paper or page:** [On the second coefficient of the asymptotic expansion of Boutet de Monvel--Sjöstrand](https://arxiv.org/abs/2012.15456). It says: “there exists an unique affine connection, called Tanaka–Webster connection”
 
@@ -2929,11 +2929,11 @@
 
 *True by definition. Confidence: medium.* MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.CV, math.DG. Level 3: graduate.
 
-**Definition.** A smooth real analytic hypersurface has a real-valued analytic defining function ρ(z,z̄) with nonzero gradient. Its Segre variety Q(w) is the set of nearby z with ρ(z,w̄) = 0, where w̄ replaces z̄ in the power series as an independent variable.
+**Definition.** A smooth real analytic hypersurface has a real-valued analytic defining function ρ(z,z̄) with nonzero gradient. Its Segre variety Q(w) is the set of nearby z with ρ(z,w̄) = 0. Here w̄ replaces z̄ in the power series of ρ as an independent variable.
 
 **Problem.** A holomorphic map sending one such hypersurface into another sends each nearby Segre variety into the Segre variety of the image point, locally.
 
-**How the definition helps.** If F maps the source into the target, the target function ρ′(F(z), F̄(z̄)) vanishes where ρ does, so it equals a(z,z̄)ρ(z,z̄) for a real analytic a, since ρ can serve as a coordinate (our own). Replacing z̄ by w̄ in this identity of power series gives ρ′(F(z), F̄(w̄)) = a(z,w̄)ρ(z,w̄) (our own). So ρ(z,w̄) = 0 puts F(z) in the Segre variety of F(w) (our own).
+**How the definition helps.** If F maps the source into the target, then ρ′(F(z), F̄(z̄)) vanishes where ρ vanishes, for the target defining function ρ′ (our own). So it equals a(z,z̄)ρ(z,z̄) for a real analytic a, because ρ can serve as a coordinate (our own). Replacing z̄ by w̄ in this identity of power series gives ρ′(F(z), F̄(w̄)) = a(z,w̄)ρ(z,w̄) (our own). So ρ(z,w̄) = 0 puts F(z) in the Segre variety of F(w) (our own).
 
 **Paper or page:** [Orthogonal pair and a rigidity problem for Segre maps between hyperquadrics](https://arxiv.org/abs/2109.09340). It says: “A local holomorphic Segre map from ℋⁿ into ℋᴺ is a local orthogonal pair from ℙ¹,ⁿ to ℙ¹,ᴺ.”
 
@@ -2947,15 +2947,15 @@
 
 *True by definition.* MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.CV, math.DG. Level 3: graduate.
 
-**Definition.** A Cauchy–Riemann structure is a bundle L of complex tangent directions that meets its conjugate only at zero and is involutive, meaning brackets of fields in L stay in L. Tangential forms are complex forms restricted to L, that is, ordinary forms modulo those that vanish on L.
+**Definition.** A Cauchy–Riemann structure is a bundle L of complex tangent directions that meets its conjugate only at zero and is involutive. Involutive means that brackets of fields in L stay in L. Tangential forms are complex forms restricted to L, that is, ordinary forms modulo those that vanish on L.
 
-**Problem.** On an involutive Cauchy–Riemann manifold, exterior differentiation defines a differential on tangential forms, and its square vanishes.
+**Problem.** On a manifold with a Cauchy–Riemann structure, exterior differentiation defines a differential on tangential forms, and its square vanishes.
 
 **How the definition helps.** Involutivity makes d send forms that vanish on L to forms that vanish on L, by the formula dω(X,Y) = Xω(Y) − Yω(X) − ω(\[X,Y\]) (our own argument). So d descends to tangential forms, and d² = 0 descends with it.
 
 **nLab:** [CR manifold](https://ncatlab.org/nlab/show/CR+manifold). It says: “such that \[L, L\] ⊂ L and L ∩ L̄ = {0}.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Levi flatness gives complex leaves
 
@@ -2963,15 +2963,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.CV, math.DG. Level 3: graduate.
 
-**Definition.** On a smooth real hypersurface, H is the bundle of tangent vectors whose multiples by i remain tangent. The hypersurface is Levi-flat if the bracket \[X,Ȳ\] of any two smooth tangent fields X, Y of type (1,0) takes values in the complexification of H.
+**Definition.** On a smooth real hypersurface in ℂⁿ, J is multiplication by i, and H is the bundle of tangent vectors V with JV tangent. A field of type (1,0) is a complex field V − iJV with V in H. The hypersurface is Levi-flat if \[X,Ȳ\] takes values in the complexification of H for all fields X, Y of type (1,0).
 
 **Problem.** Every smooth Levi-flat hypersurface locally splits into complex hypersurfaces tangent to H.
 
-**How the definition helps.** Levi flatness supplies exactly the mixed brackets that the Frobenius integrability test needs, because brackets within one type already stay tangent (our own). Frobenius gives real leaves tangent to H, and projection onto complex tangent coordinates makes each leaf a graph satisfying the Cauchy–Riemann equations (our own).
+**How the definition helps.** Levi flatness supplies exactly the mixed brackets that the Frobenius theorem needs, because brackets within one type already stay in the complexification of H (our own). Frobenius gives real leaves tangent to H (our own). Each leaf has tangent spaces closed under J, so it is a complex hypersurface (our own).
 
 **Wikipedia:** [CR manifold](https://en.wikipedia.org/wiki/CR_manifold). It says: “h(v,w) = (1/2i)\[v,w̄\] mod L ⊕ L̄, v,w ∈ L.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Levi nondegeneracy makes contact planes
 
@@ -2979,7 +2979,7 @@
 
 *True by definition.* MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.DG, math.CV. Level 3: graduate.
 
-**Definition.** On a smooth real hypersurface in complex space, let H be the complex tangent planes and θ a local real one-form with kernel H. The hypersurface is Levi nondegenerate if dθ on H pairs the (1,0) directions with their conjugates nonsingularly.
+**Definition.** On a smooth real hypersurface in ℂⁿ, let H be the bundle of complex tangent planes and θ a local real one-form with kernel H. The (1,0) directions are the complex vectors V − iJV with V in H, where J is multiplication by i. The hypersurface is Levi nondegenerate if dθ pairs the (1,0) directions with their conjugates nonsingularly.
 
 **Problem.** Levi nondegeneracy makes H a contact structure, meaning that dθ has zero kernel on H.
 
@@ -2987,7 +2987,7 @@
 
 **Wikipedia:** [CR manifold](https://en.wikipedia.org/wiki/CR_manifold). It says: “In the strictly pseudoconvex case this bundle defines a contact structure on M, with α a contact form.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Levi rank survives CR equivalence
 
@@ -2995,15 +2995,15 @@
 
 *True by definition.* MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.DG, math.CV. Level 3: graduate.
 
-**Definition.** Let L be the bundle of type (1,0) tangent vectors on a smooth real hypersurface. The Levi form pairs v, w in L at p by extending them to sections X, Y of L and taking (1/2i)\[X,Ȳ\] at p modulo L + L̄, so it uses only L and brackets.
+**Definition.** Let L be the bundle of type (1,0) tangent vectors on a smooth real hypersurface in ℂⁿ. To pair v, w in L at a point p, extend them to sections X, Y of L. The Levi form of v and w is (1/2i)\[X,Ȳ\] at p modulo L + L̄.
 
-**Problem.** A diffeomorphism carrying one hypersurface’s Cauchy–Riemann structure onto another’s preserves the rank of the Levi form.
+**Problem.** A diffeomorphism of hypersurfaces that carries the bundle L of one onto that of the other preserves the rank of the Levi form.
 
-**How the definition helps.** A diffeomorphism carrying one Cauchy–Riemann structure onto the other carries L, brackets and the quotient by L + L̄, so it carries one Levi form onto the other and keeps its rank (our own argument). The usual complex Hessian test agrees up to a nonzero factor, by the exterior derivative formula for a one-form vanishing on L + L̄.
+**How the definition helps.** The Levi form uses only L and brackets. A diffeomorphism that carries L onto L also carries brackets and the quotient by L + L̄ (our own argument). So it carries one Levi form onto the other and keeps the rank (our own argument). The usual complex Hessian test agrees with this Levi form up to a nonzero factor.
 
 **Wikipedia:** [CR manifold](https://en.wikipedia.org/wiki/CR_manifold). It says: “h(v,w) = (1/2i)\[v,w̄\] mod L ⊕ L̄, v,w ∈ L.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Polarization makes Segre incidence symmetric
 
@@ -3011,11 +3011,11 @@
 
 *True by definition. Confidence: medium.* MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.CV, math.DG. Level 3: graduate.
 
-**Definition.** Take a real-valued analytic defining function ρ(z,z̄) for a real hypersurface and replace z̄ in its series by an independent variable w̄. The Segre variety Q(w) is the set of nearby z with ρ(z,w̄) = 0.
+**Definition.** A real analytic hypersurface has a real-valued analytic defining function ρ(z,z̄). Its Segre variety Q(w) is the set of nearby z with ρ(z,w̄) = 0. Here w̄ replaces z̄ in the power series of ρ as an independent variable.
 
 **Problem.** Near the base point, z lies in Q(w) if and only if w lies in Q(z). A point z lies in Q(z) exactly when it lies on the real hypersurface.
 
-**How the definition helps.** Because ρ is real, its series coefficients are conjugate when the two exponent lists are exchanged, so ρ(w,z̄) is the complex conjugate of ρ(z,w̄) (our own). Thus the two incidence equations vanish together. Setting w = z gives ρ(z,z̄) = 0, the hypersurface itself.
+**How the definition helps.** Because ρ is real, exchanging the two exponent lists conjugates its series coefficients (our own). So ρ(w,z̄) is the complex conjugate of ρ(z,w̄), and the two incidence equations vanish together (our own). Setting w = z gives ρ(z,z̄) = 0, the hypersurface itself.
 
 **Paper or page:** [Orthogonal pair and a rigidity problem for Segre maps between hyperquadrics](https://arxiv.org/abs/2109.09340). It says: “A local holomorphic Segre map from ℋⁿ into ℋᴺ is a local orthogonal pair from ℙ¹,ⁿ to ℙ¹,ᴺ.”
 
@@ -3029,15 +3029,15 @@
 
 *True by definition.* MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.CV, math.DG. Level 3: graduate.
 
-**Definition.** Let D be the closed tangential Cauchy–Riemann operator on square-integrable forms and D⁎ its Hilbert space adjoint. The Kohn Laplacian □ is the operator of the closed energy form ‖Du‖² + ‖D⁎u‖² on their common domain, so ⟨□u,u⟩ = ‖Du‖² + ‖D⁎u‖².
+**Definition.** Let D be the closed tangential Cauchy–Riemann operator on square-integrable forms and D⁎ its Hilbert space adjoint. On their common domain, put Q(u,v) = ⟨Du,Dv⟩ + ⟨D⁎u,D⁎v⟩. The Kohn Laplacian □ sends u to g when Q(u,v) = ⟨g,v⟩ for every v in that domain.
 
-**Problem.** The Kohn Laplacian has kernel exactly where both D and D⁎ vanish. In degree zero this gives the square-integrable Cauchy–Riemann functions in the domain of D.
+**Problem.** The kernel of the Kohn Laplacian is the set of forms u with Du = 0 and D⁎u = 0. In degree zero these are the square-integrable Cauchy–Riemann functions.
 
-**How the definition helps.** For u in the kernel, ⟨□u,u⟩ = 0 makes both squares vanish (our own argument). Conversely, if Du and D⁎u vanish, the energy pairing of u with every other form is zero, and the closed form theorem puts u in the kernel.
+**How the definition helps.** For u in the kernel, Q(u,u) = ⟨□u,u⟩ = 0, so ‖Du‖² and ‖D⁎u‖² both vanish (our own argument). Conversely, if Du = 0 and D⁎u = 0, then Q(u,v) = 0 = ⟨0,v⟩ for every v, so □u = 0.
 
 **Wikipedia:** [CR manifold](https://en.wikipedia.org/wiki/CR_manifold). It says: “Functions that are annihilated by the Kohn Laplacian are called CR functions.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Zero Webster torsion preserves complex tangents
 
@@ -3045,7 +3045,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.DG, math.CV. Level 3: graduate.
 
-**Definition.** On a strictly pseudoconvex Cauchy–Riemann manifold with positive contact form θ, let J be the complex structure on ker θ and T the Reeb field, with θ(T) = 1 and dθ(T,·) = 0. Webster torsion is A(X) = τ(T,X), where τ(X,Y) = ∇<sub>X</sub> Y − ∇<sub>Y</sub> X − \[X,Y\] for the Tanaka–Webster connection ∇.
+**Definition.** On a strictly pseudoconvex Cauchy–Riemann manifold with contact form θ, let J be the complex structure on ker θ. Let T be the Reeb field, with θ(T) = 1 and dθ(T,·) = 0. Webster torsion is A(X) = τ(T,X), where τ is the torsion of the Tanaka–Webster connection, the canonical connection that preserves θ, J and T.
 
 **Problem.** The local flow of T preserves the complex tangent planes and their complex structure exactly when Webster torsion vanishes.
 
@@ -3063,11 +3063,11 @@
 
 *Rules out counterexamples.* MSC 32V30 (Embeddings of CR manifolds), 32V05. arXiv math.CV, math.DG. Level 3: graduate.
 
-**Definition.** A real analytic Cauchy–Riemann structure is an involutive bundle L of complex tangent directions, meeting its conjugate only at zero, with local bases given by convergent power series, so they extend holomorphically off the manifold.
+**Definition.** A Cauchy–Riemann structure is an involutive bundle L of complex tangent directions that meets its conjugate only at zero. It is real analytic if L has local bases whose coefficients are convergent power series.
 
-**Problem.** Every real analytic Cauchy–Riemann manifold embeds locally into complex Euclidean space with its prescribed antiholomorphic directions. Its real tangent spaces span the ambient tangent spaces over ℂ.
+**Problem.** Every manifold with a real analytic Cauchy–Riemann structure embeds locally into some ℂᴺ so that L becomes the antiholomorphic tangent directions of the image. The real tangent spaces of the image span the ambient tangent spaces over ℂ.
 
-**How the definition helps.** Convergence lets a local basis and its bracket identities extend holomorphically to a complexification, where the holomorphic Frobenius theorem gives coordinates killed by the extended directions (our own argument). On the real manifold these coordinates have independent differentials and no nonzero real vector in their common kernel, so they give the embedding. Nirenberg’s smooth counterexample lacks enough local solutions for an embedding.
+**How the definition helps.** Convergent power series extend holomorphically, so a local basis of L and its bracket identities extend to a complexification of the manifold (our own argument). There the holomorphic Frobenius theorem gives functions killed by the extended directions (our own argument). On the real manifold these functions have independent differentials and no nonzero real vector in their common kernel, so they give the embedding. Nirenberg’s smooth counterexample lacks enough local solutions for an embedding.
 
 **Wikipedia:** [CR manifold](https://en.wikipedia.org/wiki/CR_manifold). It says: “Nirenberg constructs a single, non-vanishing complex vector field P”
 
@@ -3081,11 +3081,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 32V35 (Finite-type conditions on CR manifolds). arXiv math.CV, math.DG. Level 3: graduate.
 
-**Definition.** The D’Angelo one-type of a hypersurface ρ = 0 at a point is the supremum, over nonconstant holomorphic curves γ through it, of the order of ρ ∘ γ divided by the order of γ − γ(0). Order means the first nonzero Taylor degree over all components, infinite for a flat function.
+**Definition.** Let γ be a nonconstant holomorphic curve through a point p of the hypersurface ρ = 0. Its contact is the order of ρ ∘ γ divided by the order of γ − γ(0), where order means the first nonzero Taylor degree. The D’Angelo one-type at p is the supremum of the contact over all such curves.
 
 **Problem.** A smooth real hypersurface in ℂⁿ, n ≥ 2, has one-type two wherever its Levi form is definite. This form is the complex Hessian of ρ restricted to complex tangent vectors.
 
-**How the definition helps.** For a complex tangent curve of order k, the tᵏt̄ᵏ coefficient of ρ ∘ γ is the Levi form on the leading vector, and definiteness keeps it nonzero, so contact is at most two (our own argument). Nontangent curves have contact one, and a complex tangent line attains two. The indefinite hypersurface Im w = \|z₁\|² − \|z₂\|² contains the line (t,t,0).
+**How the definition helps.** For a curve of order k whose leading vector v is complex tangent, the tᵏt̄ᵏ coefficient of ρ ∘ γ is the Levi form on v (our own argument). Definiteness keeps this coefficient nonzero, so the contact is at most two (our own argument). Nontangent curves have contact one, and a complex tangent line attains two. The indefinite hypersurface Im w = \|z₁\|² − \|z₂\|² contains the line (t,t,0), so its one-type is infinite.
 
 **Paper or page:** [The asymptotic behavior of the Bergman kernel on pseudoconvex model domains](https://arxiv.org/abs/2308.08249). It says: “Δ₁(∂Ωꜰ, 0) = ρꜰ.”
 
@@ -3107,7 +3107,7 @@
 
 **Paper or page:** [On holomorphic curves tangent to real hypersurfaces of infinite type](https://arxiv.org/abs/2011.05044). It says: “it is of Bloom-Graham finite type at p”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Levi brackets supply the missing direction
 
@@ -3123,7 +3123,7 @@
 
 **Wikipedia:** [CR manifold](https://en.wikipedia.org/wiki/CR_manifold). It says: “The Levi form gives the length of the projection of \[v,w̄\] in the T-direction.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normalized contact ignores curve speed
 
@@ -3149,15 +3149,15 @@
 
 *Rules out counterexamples.* MSC 32V35 (Finite-type conditions on CR manifolds). arXiv math.CV, math.DG. Level 3: graduate.
 
-**Definition.** Consider the hypersurface Re w + ∑ \|m(z)\|² = 0, summed over finitely many nonconstant monomials m in z; a pure power is one in a single coordinate. Its D’Angelo one-type at zero is the supremum, over holomorphic curves through zero, of the vanishing order of the defining function along the curve divided by the curve’s first nonconstant Taylor degree.
+**Definition.** Let M be the hypersurface Re w + ∑ \|m(z)\|² = 0, summed over finitely many nonconstant monomials m in z. The contact of a holomorphic curve γ through zero is the order of the defining function along γ divided by the order of γ. The D’Angelo one-type of M at zero is the supremum of the contact over all such curves.
 
-**Problem.** The hypersurface has finite one-type at zero exactly when every z coordinate has a pure power. Its type then equals twice the largest of the least pure exponents for the individual coordinates.
+**Problem.** M has finite one-type at zero exactly when, for every coordinate zⱼ, some monomial is a pure power of zⱼ. The type is then twice the largest of the least pure exponents of the coordinates.
 
-**How the definition helps.** Squares cannot cancel, so a curve’s contact is one if w has least order, and otherwise at most twice the least pure exponent of a least-order z coordinate (our own proof). The coordinate axes attain the stated maximum. A missing pure power puts a whole coordinate axis in the hypersurface, so the type is infinite.
+**How the definition helps.** The terms \|m\|² cannot cancel, so the pure power of a z coordinate of least order bounds the contact by twice its exponent (our own proof). A curve on which w has least order has contact one (our own proof). The coordinate axes attain the stated maximum. A missing pure power puts a whole coordinate axis in the hypersurface, so the type is infinite.
 
 **Paper or page:** [The asymptotic behavior of the Bergman kernel on pseudoconvex model domains](https://arxiv.org/abs/2308.08249). It says: “F is convenient (i.e., 𝒩₊(F) intersects all axes).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Real analyticity permits holomorphic flattening
 
@@ -3165,7 +3165,7 @@
 
 *Rules out counterexamples.* MSC 32V40 (Real submanifolds in complex manifolds), 32V05. arXiv math.DG. Level 3: graduate.
 
-**Definition.** A real hypersurface is Levi-flat if it is locally foliated by complex hypersurfaces, and real analytic if its local defining equations can be convergent real power series.
+**Definition.** A real hypersurface in ℂⁿ is Levi-flat if it is locally foliated by complex hypersurfaces. It is real analytic if its local defining equations can be chosen as convergent real power series.
 
 **Problem.** A real analytic Levi-flat hypersurface is locally a real hyperplane in holomorphic coordinates.
 
@@ -3173,7 +3173,7 @@
 
 **Paper or page:** [Levi-flats in ℂℙⁿ: a survey for nonexperts](https://arxiv.org/abs/2501.15710v2). It says: “If p∈M⊂ℂⁿ is a real analytic Levi flat hypersurface, then there exists a neighbourhood U of p in ℂⁿ and a biholomorphic map”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A weaker norm detects Neumann compactness
 
@@ -3181,7 +3181,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 3: graduate.
 
-**Definition.** A compactness estimate gives, for each ε &gt; 0, a constant Cε with ‖u‖² ≤ εQ(u) + Cε‖u‖₋₁² for all u in the common L² domain of ∂̄ and its adjoint, where Q(u) = ‖∂̄u‖² + ‖∂̄\*u‖² is the energy. The weaker norm is the dual norm of the Sobolev space H₀¹, applied to each coefficient.
+**Definition.** Let Q(u) = ‖∂̄u‖² + ‖∂̄\*u‖² be the energy of a form u in the L² domains of ∂̄ and its adjoint ∂̄\*. A compactness estimate gives, for each ε &gt; 0, a constant Cε with ‖u‖² ≤ εQ(u) + Cε‖u‖₋₁² for all such u. Here ‖u‖₋₁ is the weaker norm, the dual norm of the Sobolev space H₀¹ applied to each coefficient.
 
 **Problem.** On a smooth bounded pseudoconvex domain, this estimate in positive form degree implies compactness of the corresponding ∂̄-Neumann inverse. Here pseudoconvexity means nonnegative boundary curvature in complex tangent directions.
 
@@ -3189,7 +3189,7 @@
 
 **Paper or page:** [On compactness and Lᵖ-regularity in the ∂̄-Neumann problem](https://arxiv.org/abs/2009.13391v2). It says: “Assume that for all ε &gt; 0 there exist a Banach space Zε and a compact linear map Kε”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A weighted adjoint brings curvature into the energy
 
@@ -3197,11 +3197,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 3: graduate.
 
-**Definition.** For a smooth real weight ϕ on a domain in ℂⁿ, the weighted adjoint is the Hilbert adjoint of ∂̄ for the L² inner product with density exp(−ϕ). On smooth compactly supported forms it is the ordinary formal adjoint plus the term ∑ vⱼ ∂ϕ/∂zⱼ, which carries the first derivatives of ϕ (our own).
+**Definition.** For a smooth real weight ϕ on a domain in ℂⁿ, the weighted adjoint is the Hilbert adjoint of ∂̄ for the L² inner product with density exp(−ϕ).
 
 **Problem.** For smooth compactly supported (0,1)-forms u, the weighted energy is at least the weighted integral of the complex Hessian of ϕ evaluated on u. The energy is the sum of the squared weighted norms of ∂̄u and of the weighted adjoint applied to u.
 
-**How the definition helps.** Commuting the derivatives ∂/∂z̄ₖ past the extra ∂ϕ/∂zⱼ term of the weighted adjoint produces the complex Hessian of ϕ (our own). Integration by parts turns the rest into a sum of squares of weighted derivatives, and compact support removes the boundary terms (our own).
+**How the definition helps.** On a compactly supported form u = ∑ uⱼ dz̄ⱼ, the weighted adjoint is the ordinary formal adjoint plus the term ∑ uⱼ ∂ϕ/∂zⱼ (our own). Commuting the derivatives ∂/∂z̄ₖ past this term produces the complex Hessian of ϕ (our own). Integration by parts turns the rest into a sum of squares of weighted derivatives, and compact support removes the boundary terms (our own).
 
 **Paper or page:** [∂̄ Sobolev-type inequality and an improved L²-estimate of ∂̄ on bounded strictly pseudoconvex domains](https://arxiv.org/abs/2401.15597v3). It says: “‖Tϕ\*α‖₁² + ‖Sϕα‖₃²”
 
@@ -3233,11 +3233,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 3: graduate.
 
-**Definition.** For a bounded symbol φ, the Bergman Hankel operator sends a square-integrable holomorphic function g to φg minus its orthogonal projection onto the holomorphic functions. When φ is C¹, the output solves ∂̄u = g∂̄φ and is orthogonal to holomorphic functions, so it is the least-norm solution (our own).
+**Definition.** For a bounded symbol φ, the Bergman Hankel operator sends a square-integrable holomorphic function g to φg minus its orthogonal projection onto the holomorphic functions.
 
-**Problem.** On a smooth bounded pseudoconvex domain, compactness of the ∂̄-Neumann inverse on (0,1)-forms makes this Hankel operator compact for every C¹ symbol on the closure.
+**Problem.** On a smooth bounded pseudoconvex domain, suppose the ∂̄-Neumann inverse N on (0,1)-forms is compact. Then the Hankel operator is compact for every symbol that is C¹ on the closure.
 
-**How the definition helps.** The Hankel operator is the canonical solution operator ∂̄\*N applied to g∂̄φ, and g ↦ g∂̄φ is bounded (our own). Compactness of N makes ∂̄\*N compact, because ‖∂̄\*Nf‖² ≤ ⟨Nf,f⟩ (our own). A compact operator composed with a bounded one is compact (our own).
+**How the definition helps.** For a C¹ symbol φ, the output u solves ∂̄u = g∂̄φ and is orthogonal to holomorphic functions, so u is the least-norm solution ∂̄\*N(g∂̄φ) (our own). The map g ↦ g∂̄φ is bounded (our own). Compactness of N makes ∂̄\*N compact, because ‖∂̄\*Nf‖² ≤ ⟨Nf,f⟩ (our own). A compact operator composed with a bounded one is compact (our own).
 
 **Paper or page:** [Big Hankel operators on Hardy spaces of strongly pseudoconvex domains](https://arxiv.org/abs/2102.03999v1). It says: “Then the Hankel operator H<sub>f</sub>=(I-P<sub>B</sub>)M<sub>f</sub> is bounded”
 
@@ -3251,11 +3251,11 @@
 
 *True by definition. Confidence: medium.* MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 3: graduate.
 
-**Definition.** The canonical solution of ∂̄u = f is the square-integrable solution orthogonal to every square-integrable holomorphic function. It is unique, so any solution with this orthogonality is the canonical one (our own).
+**Definition.** The canonical solution of ∂̄u = f is the square-integrable solution orthogonal to every square-integrable holomorphic function.
 
 **Problem.** On a product of smoothly bounded planar domains, take an L² datum in one variable times a square-integrable holomorphic function of the other variables. Its canonical solution is the one-variable canonical solution times that same function.
 
-**How the definition helps.** The candidate solves the equation because the other factor is holomorphic, so only orthogonality needs checking (our own). By Fubini’s theorem, its inner product with a holomorphic test function integrates one-variable inner products over slices, and each of these is zero (our own).
+**How the definition helps.** A solution orthogonal to the holomorphic functions is the canonical solution, because two such solutions differ by a holomorphic function orthogonal to itself (our own). The candidate solves the equation because the other factor is holomorphic (our own). By Fubini’s theorem, its inner product with a holomorphic test function integrates one-variable inner products over slices, and each of these is zero (our own).
 
 **Paper or page:** [Uniform estimates for the canonical solution to the ∂̄-equation on product domains](https://arxiv.org/abs/2006.14484v2). It says: “where Tⱼ is the canonical solution operator over Dⱼ.”
 
@@ -3287,7 +3287,7 @@
 
 *Rules out counterexamples.* MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 3: graduate.
 
-**Definition.** The maximal ∂̄ acts on every L² function u whose distributional ∂̄u is in L², with no boundary condition. A (0,1)-form v in L² is in the adjoint domain when ⟨∂̄u,v⟩ = ⟨u,g⟩ for one L² function g and all such u. So the test functions may have any boundary values (our own).
+**Definition.** The maximal ∂̄ acts on every L² function u whose distributional ∂̄u is in L², with no boundary condition. A (0,1)-form v in L² is in the adjoint domain when ⟨∂̄u,v⟩ = ⟨u,g⟩ for one L² function g and all such u.
 
 **Problem.** Let ρ be a defining function of a smooth bounded domain, and let v be a (0,1)-form smooth up to the boundary. Then v is in the adjoint domain exactly when its complex normal coefficient ∑ vⱼ ∂ρ/∂zⱼ vanishes on the boundary.
 
@@ -3323,11 +3323,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 3: graduate.
 
-**Definition.** Let ϕ be a smooth real weight whose complex Hessian H = (∂²ϕ/∂zⱼ∂z̄ₖ) is positive definite. The squared dual norm of a (0,1)-form f measures it by the inverse Hessian: it is ∫ ⟨H⁻¹f,f⟩ exp(−ϕ) dV. By Cauchy–Schwarz, \|⟨f,α⟩ϕ\|² is at most this times ∫ ⟨Hα,α⟩ exp(−ϕ) dV for every form α (our own).
+**Definition.** Let ϕ be a smooth real weight whose complex Hessian H = (∂²ϕ/∂zⱼ∂z̄ₖ) is positive definite. The dual norm of a (0,1)-form f measures f by the inverse Hessian: its square is ∫ ⟨H⁻¹f,f⟩ exp(−ϕ) dV.
 
-**Problem.** On a pseudoconvex domain in ℂⁿ, suppose a (0,1)-form f has zero weak antiholomorphic derivative and finite dual norm. Then ∂̄u = f has a solution whose L² norm with weight exp(−ϕ) is at most that dual norm.
+**Problem.** On a pseudoconvex domain in ℂⁿ, let f be a (0,1)-form with ∂̄f = 0 in the weak sense and finite dual norm. Then ∂̄u = f has a solution whose L² norm with weight exp(−ϕ) is at most that dual norm.
 
-**How the definition helps.** Hörmander’s weighted estimate bounds ∫ ⟨Hα,α⟩ exp(−ϕ) by the ∂̄ energy of α, so the Cauchy–Schwarz bound controls ⟨f,α⟩ by ‖∂̄\*α‖ on test forms (our own). Hilbert space duality then gives a solution u with the stated norm (our own).
+**How the definition helps.** By Cauchy–Schwarz, \|⟨f,α⟩\|² is at most the squared dual norm of f times ∫ ⟨Hα,α⟩ exp(−ϕ) dV, for every form α (our own). Hörmander’s weighted estimate bounds ∫ ⟨Hα,α⟩ exp(−ϕ) dV by the ∂̄ energy of α, so ‖∂̄\*α‖ controls ⟨f,α⟩ on test forms (our own). Hilbert space duality then gives a solution u with the stated norm (our own).
 
 **Paper or page:** [A bridge connecting convex analysis and complex analysis and L²-estimate of d and ∂̄](https://arxiv.org/abs/2405.08559v2). It says: “we can solve ∂̄u=f with the estimate”
 
@@ -3341,11 +3341,11 @@
 
 *True by definition. Confidence: medium.* MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 3: graduate.
 
-**Definition.** In top degree a (0,n)-form is one function times dz̄₁∧…∧dz̄ₙ, and its ∂̄ is zero. The ∂̄-Neumann condition asks its complex normal contraction to vanish on the boundary, and since the normal is nonzero, the function itself must vanish there (our own).
+**Definition.** The ∂̄-Neumann condition asks that the complex normal contraction of a form vanish on the boundary. A top-degree form, a (0,n)-form, is one function f times dz̄₁∧…∧dz̄ₙ, and its ∂̄ is zero.
 
 **Problem.** On a smooth bounded domain in ℂⁿ, with the forms dz̄ⱼ orthonormal, the top-degree ∂̄-Neumann Laplacian acts on the coefficient as one quarter of the positive Laplacian. Its domain imposes zero boundary values, as for the Dirichlet problem.
 
-**How the definition helps.** With ∂̄u = 0, the energy is ‖∂̄\*u‖² = ∑ ‖∂f/∂zⱼ‖², and for f vanishing on the boundary integration by parts makes this one quarter of ∫\|∇f\|² (our own). So the energy is the Dirichlet energy on the first Sobolev space with zero boundary values, whose operator is the positive Laplacian divided by four (our own).
+**How the definition helps.** The complex normal is nonzero, so the ∂̄-Neumann condition on a top-degree form makes f vanish on the boundary (our own). With ∂̄u = 0, the energy is ‖∂̄\*u‖² = ∑ ‖∂f/∂zⱼ‖², and for such f integration by parts makes this one quarter of ∫\|∇f\|² (our own). So the energy is the Dirichlet energy on the first Sobolev space with zero boundary values, whose operator is the positive Laplacian divided by four (our own).
 
 **Paper or page:** [On compactness and Lᵖ-regularity in the ∂̄-Neumann problem](https://arxiv.org/abs/2009.13391v2). It says: “then f<sub>norm</sub> ∈ W<sup>1,p</sup><sub>0,(0,q−1)</sub>(Ω)”
 
@@ -3359,9 +3359,9 @@
 
 *Rules out counterexamples.* MSC 32W20 (Complex Monge-Ampère operators). arXiv math.CV. Level 3: graduate.
 
-**Definition.** Let u be a locally bounded plurisubharmonic function on a domain in ℂⁿ, that is, upper semicontinuous and subharmonic on every complex line. Its Bedford–Taylor Monge–Ampère measure repeats T ↦ ddᶜ(uT) n times, starting from T = 1. Each step is defined because T is a positive current with measure coefficients, and a bounded Borel function times a measure is a measure (our own).
+**Definition.** Let u be a locally bounded plurisubharmonic function on a domain in ℂⁿ, that is, upper semicontinuous and subharmonic on every complex line. Its Bedford–Taylor Monge–Ampère measure is the result of applying T ↦ ddᶜ(uT) n times, starting from T = 1.
 
-**Problem.** The resulting measure has finite mass on compact sets and equals the top power of the ordinary complex Hessian wherever u is smooth.
+**Problem.** The Bedford–Taylor Monge–Ampère measure of a locally bounded plurisubharmonic function has finite mass on compact sets. Where the function is smooth, the measure equals the top power of its complex Hessian.
 
 **How the definition helps.** Local boundedness makes each product uT a current with locally finite measure coefficients, and Bedford and Taylor show each step gives a closed positive current (our own). So the final measure has locally finite mass, and wherever u is smooth the product rule gives the ordinary Hessian power (our own). Kiselman’s unbounded example in dimension at least two has infinite smooth Hessian mass in every small ball about zero (our own).
 
@@ -3378,9 +3378,9 @@
 
 *True by definition.* MSC 32W20 (Complex Monge-Ampère operators). arXiv math.CV. Level 3: graduate.
 
-**Definition.** For a locally bounded plurisubharmonic u and a closed positive current T, a differential form with distribution coefficients, Bedford and Taylor define ddᶜu ∧ T as ddᶜ(uT). So a mixed product is ddᶜ of the first potential times the remaining product.
+**Definition.** Let u be a locally bounded plurisubharmonic function and T a closed positive current, a kind of differential form with distribution coefficients. The Bedford–Taylor product ddᶜu ∧ T is defined as ddᶜ(uT). A mixed product ddᶜu₁ ∧ … ∧ ddᶜuₖ is built by repeating this step.
 
-**Problem.** Every mixed product of k such Hessians on a domain in ℂⁿ, with 1 ≤ k ≤ n, equals ddᶜS for some current S.
+**Problem.** Let u₁, …, uₖ be locally bounded plurisubharmonic functions on a domain in ℂⁿ, with 1 ≤ k ≤ n. Their mixed product equals ddᶜS for some current S.
 
 **How the definition helps.** Take S = u₁ ddᶜu₂ ∧ … ∧ ddᶜuₖ; the recursive definition says the product is ddᶜS (our own). Bedford and Taylor show that each step gives a closed positive current, so S is defined at every stage.
 
@@ -3396,15 +3396,15 @@
 
 *True by definition. Confidence: medium.* MSC 32W20 (Complex Monge-Ampère operators). arXiv math.CV. Level 3: graduate.
 
-**Definition.** A Kähler form ω is a closed real (1,1)-form with ω(v,Jv) &gt; 0 for every nonzero real tangent vector v. On a compact n-dimensional manifold its Monge–Ampère mass is ∫ ωⁿ, the integral of a closed top form. So the mass depends only on the cohomology class of ωⁿ (our own).
+**Definition.** A Kähler form ω is a closed real (1,1)-form with ω(v,Jv) &gt; 0 for every nonzero real tangent vector v. On a compact n-dimensional manifold its Monge–Ampère mass is ∫ ωⁿ, the integral of a closed top form.
 
 **Problem.** Two Kähler forms in the same cohomology class on a compact complex manifold have equal total Monge–Ampère mass.
 
-**How the definition helps.** If ω′ = ω + dη, then ω′ⁿ − ωⁿ is exact (our own). An exact top form on a compact manifold without boundary integrates to zero by Stokes’ theorem (our own).
+**How the definition helps.** If ω′ = ω + dη, then ω′ⁿ − ωⁿ is exact, because ω and ω′ are closed (our own). An exact top form on a compact manifold without boundary integrates to zero by Stokes’ theorem (our own).
 
 **Wikipedia:** [Kähler manifold](https://en.wikipedia.org/wiki/K%C3%A4hler_manifold). It says: “Since the 2-form ω is closed, it determines an element in de Rham cohomology”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bergman spans test quadrature maps
 
@@ -3412,11 +3412,11 @@
 
 *True by definition.* MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 4: research.
 
-**Definition.** The Bergman span is the set of finite linear combinations of Bergman kernel functions and their derivatives, the vectors representing point values and derivatives of square-integrable holomorphic functions. A volume quadrature domain computes every such function’s integral by one fixed finite combination of values and derivatives. Since the integral of f is ⟨f,1⟩, this says the constant 1 lies in the span (our own).
+**Definition.** In the Bergman space of square-integrable holomorphic functions on a domain, kernel vectors represent point values and derivatives at points. The Bergman span is the set of finite linear combinations of kernel vectors. A volume quadrature domain is a domain where one fixed finite combination of values and derivatives computes the integral of every such function.
 
-**Problem.** A holomorphic isomorphism between bounded domains has a volume quadrature domain as its image exactly when its complex Jacobian determinant belongs to the source span.
+**Problem.** Let φ be a holomorphic isomorphism between bounded domains. The image of φ is a volume quadrature domain exactly when the complex Jacobian determinant of φ lies in the Bergman span of the source.
 
-**How the definition helps.** The map f ↦ (f∘φ)·det φ′ is unitary from the target Bergman space to the source one and sends 1 to the Jacobian (our own). By the chain rule it carries the target span onto the source span (our own). So 1 lies in the target span exactly when the Jacobian lies in the source span.
+**How the definition helps.** The integral of f is ⟨f,1⟩, so a domain is a volume quadrature domain exactly when the constant 1 lies in its Bergman span (our own). The map f ↦ (f∘φ)·det φ′ is unitary from the target Bergman space to the source one and sends 1 to det φ′ (our own). By the chain rule it carries the target span onto the source span (our own). So 1 lies in the target span exactly when det φ′ lies in the source span.
 
 **nLab:** [Bergman kernel](https://ncatlab.org/nlab/show/Bergman+kernel). It says: “The Bergman kernel is the reproducing kernel for the Hilbert space of square integrable holomorphic functions in a domain in ℂⁿ.”
 
@@ -3430,11 +3430,11 @@
 
 *True by definition.* MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 4: research.
 
-**Definition.** On a bounded domain with Bergman kernel K, the Bergman metric g is the matrix of mixed complex second derivatives of log K(z,z). The Bergman invariant B = det(g)/K(z,z) compares the metric’s volume density with the kernel, so log det(g) = log B + log K(z,z) (our own).
+**Definition.** On a bounded domain with Bergman kernel K, the Bergman metric g is the matrix of mixed complex second derivatives of log K(z,z). The Bergman invariant is B = det(g)/K(z,z), the ratio of the volume density of the metric to the kernel.
 
 **Problem.** If B is constant, the Ricci curvature tensor of the Bergman metric equals −g.
 
-**How the definition helps.** The Ricci tensor of g is minus the mixed second derivatives of log det(g) (our own). If B is constant, those of log B vanish, so the Ricci tensor is minus those of log K(z,z), which is −g (our own).
+**How the definition helps.** The Ricci tensor of g is minus the mixed second derivatives of log det(g), and log det(g) = log B + log K(z,z) (our own). If B is constant, the Ricci tensor is minus the mixed second derivatives of log K(z,z), which is −g (our own).
 
 **Paper or page:** [Kähler-Einstein Bergman metrics on pseudoconvex domains of dimension two](https://arxiv.org/abs/2309.10595v2). It says: “if and only if the Bergman invariant function is constant”
 
@@ -3484,11 +3484,11 @@
 
 *Rules out counterexamples.* MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 4: research.
 
-**Definition.** A smooth bounded domain is strictly complex linearly convex if each affine complex tangent hyperplane meets the closure only at its point of tangency. The Leray kernel at interior z and boundary point w divides ∂ρ(w) by its pairing with w − z, for a defining function ρ. Tangent separation makes this pairing nonzero (our own).
+**Definition.** A smooth bounded domain is strictly complex linearly convex if each affine complex tangent hyperplane meets the closure only at its point of tangency. The Leray kernel at an interior point z and a boundary point w divides ∂ρ(w) by its pairing with w − z, for a defining function ρ.
 
-**Problem.** On such a bounded domain the Leray kernel depends holomorphically on the interior point z and reproduces holomorphic functions continuous on the closure.
+**Problem.** On a strictly complex linearly convex domain, the Leray kernel depends holomorphically on the interior point z and reproduces holomorphic functions continuous on the closure.
 
-**How the definition helps.** Tangent separation keeps the denominator nonzero, and z enters it linearly, so the kernel is holomorphic in z; the Cauchy–Fantappiè formula then reproduces holomorphic functions. Without it, the image of the unit ball under (u,v) ↦ (u, v+u²) is strictly pseudoconvex (our own). But its complex tangent at (0,1) contains interior points (t,1) for small nonzero real t (our own).
+**How the definition helps.** The pairing of ∂ρ(w) with w − z vanishes exactly when z lies on the complex tangent hyperplane at w, so strict complex linear convexity keeps the denominator nonzero (our own). Since z enters the denominator linearly, the kernel is holomorphic in z, and the Cauchy–Fantappiè formula reproduces holomorphic functions. Without the condition, the image of the unit ball under (u,v) ↦ (u, v+u²) is strictly pseudoconvex (our own). But its complex tangent at (0,1) contains interior points (t,1) for small nonzero real t (our own).
 
 **Wikipedia:** [Bochner–Martinelli formula](https://en.wikipedia.org/wiki/Bochner%E2%80%93Martinelli_formula). It says: “generalization of the Cauchy integral formula to functions of several complex variables”
 
@@ -3502,9 +3502,9 @@
 
 *Rules out counterexamples.* MSC 32A25 (Integral representations; canonical kernels (Szeg?, Bergman, etc.)). arXiv math.CV. Level 4: research.
 
-**Definition.** A bounded domain is Lu Qi-Keng if its Bergman kernel K(z,w) has no zeros. The diastasis log(K(z,z)K(w,w)/\|K(z,w)\|²) is the two-point potential of the Bergman metric, and it is finite exactly where K(z,w) ≠ 0 (our own).
+**Definition.** A bounded domain is Lu Qi-Keng if its Bergman kernel K(z,w) has no zeros. The diastasis of the Bergman metric is the two-point function log(K(z,z)K(w,w)/\|K(z,w)\|²).
 
-**Problem.** On a Lu Qi-Keng domain the diastasis extends to a finite real analytic function on every pair of points.
+**Problem.** On a Lu Qi-Keng domain the diastasis is a finite real analytic function on all pairs of points.
 
 **How the definition helps.** The diagonal values are positive and K is real analytic in (z,w), so the diastasis is finite and real analytic wherever K(z,w) ≠ 0 (our own). Nikolov and Zwonek found zeros of K on the symmetrized tridisc, the image of the unit tridisc under the elementary symmetric polynomials.
 
@@ -3520,11 +3520,11 @@
 
 *True by definition.* MSC 32A36 (Bergman spaces of functions in several complex variables), 32A25. arXiv math.CV. Level 4: research.
 
-**Definition.** Over a bounded domain D with a positive, continuous, bounded weight w, the Forelli–Rudin domain puts above each z a disc centered at zero with area w(z). The weighted Bergman space of D measures holomorphic functions by ∫ \|f\|² w dV. For functions that do not depend on the disc variable, the ordinary L² norm on the new domain equals this weighted norm (our own).
+**Definition.** Let w be a positive, continuous, bounded weight on a bounded domain D. The Forelli–Rudin domain puts above each point z of D a disc centered at zero with area w(z). The weighted Bergman space of D measures holomorphic functions by ∫ \|f\|² w dV.
 
-**Problem.** The ordinary Bergman kernel of the enlarged domain at (z,0) and (u,0) equals the weighted Bergman kernel at z and u.
+**Problem.** The ordinary Bergman kernel of the Forelli–Rudin domain at (z,0) and (u,0) equals the weighted Bergman kernel of D at z and u.
 
-**How the definition helps.** So the functions constant along the discs form a subspace isometric to the weighted Bergman space (our own). Averaging over disc rotations projects orthogonally onto that subspace and keeps values at the disc centers (our own). Thus both spaces represent evaluation at (z,0) by the same kernel.
+**How the definition helps.** For a function that does not depend on the disc variable, the ordinary L² norm on the Forelli–Rudin domain equals the weighted norm on D (our own). So these functions form a subspace isometric to the weighted Bergman space (our own). Averaging over disc rotations projects orthogonally onto that subspace and keeps values at the disc centers (our own). Thus both spaces represent evaluation at (z,0) by the same kernel.
 
 **nLab:** [Bergman kernel](https://ncatlab.org/nlab/show/Bergman+kernel). It says: “The Bergman kernel is the reproducing kernel for the Hilbert space of square integrable holomorphic functions in a domain in ℂⁿ.”
 
@@ -3538,7 +3538,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 32A36 (Bergman spaces of functions in several complex variables). arXiv math.CV, math.FA. Level 4: research.
 
-**Definition.** On a bounded domain invariant under coordinate rotations, with 1 &lt; p &lt; ∞, use only the holomorphic Laurent monomials e of finite Lᵖ norm. The monomial basis projection sends f to ∑ cₑ e with cₑ = ∫ f ē \|e\|ᵖ⁻² / ∫ \|e\|ᵖ, so each coefficient uses the Lᵖ pairing instead of the L² one.
+**Definition.** Take a bounded domain invariant under coordinate rotations and an exponent 1 &lt; p &lt; ∞. The monomial basis projection sends f to ∑ cₑ e, summed over the holomorphic Laurent monomials e of finite Lᵖ norm. The coefficients are cₑ = ∫ f ē \|e\|ᵖ⁻² / ∫ \|e\|ᵖ.
 
 **Problem.** On bounded monomial polyhedra, domains given by independent monomial inequalities, this projection maps Lᵖ boundedly onto its holomorphic subspace for 1 &lt; p &lt; ∞.
 
@@ -3556,7 +3556,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 32A45 (Hyperfunctions). arXiv math.CV. Level 4: research.
 
-**Definition.** A hyperfunction on an open set U ⊂ ℝ is the jump across U of a function holomorphic beside U. Precisely, take a complex neighborhood V with V ∩ ℝ = U; a hyperfunction is a holomorphic function on V ∖ U modulo functions holomorphic on V. This quotient does not depend on V (our own).
+**Definition.** Let U ⊂ ℝ be open, and let V be an open subset of ℂ with V ∩ ℝ = U. A hyperfunction on U is a holomorphic function on V ∖ U modulo the functions holomorphic on V. Different choices of V give the same quotient (our own).
 
 **Problem.** Hyperfunctions on the open subsets of ℝ form a flabby sheaf. So every hyperfunction on an open set U extends to a hyperfunction on all of ℝ.
 
@@ -3574,11 +3574,11 @@
 
 *Rules out counterexamples.* MSC 32A60 (Zero sets of holomorphic functions of several complex variables), 11R06. arXiv math.AG. Level 4: research.
 
-**Definition.** The Ronkin function of a nonzero polynomial P averages log\|P\| over the torus of points with fixed log-moduli r = (log\|z₁\|,…,log\|zₙ\|). The amoeba is the set of r whose torus contains a zero of P. Off the amoeba, the derivative in rⱼ is an average of winding numbers of P around the jth circle (our own).
+**Definition.** The Ronkin function of a nonzero polynomial P averages log\|P\| over the torus of points with fixed log-moduli r = (log\|z₁\|,…,log\|zₙ\|). The amoeba is the set of r whose torus contains a zero of P.
 
 **Problem.** On each connected component of the complement of the amoeba of a nonzero polynomial, its Ronkin function is affine with integral gradient.
 
-**How the definition helps.** By the argument principle, these winding numbers are integers that stay constant as angles and radii move without meeting zeros (our own). So the gradient is a constant integer vector on each component (our own). For 1 + x the Ronkin function is max(0, r), whose slope jumps at the amoeba point 0 (our own).
+**How the definition helps.** Off the amoeba, the derivative of the Ronkin function in rⱼ is an average of winding numbers of P around the jth circle (our own). By the argument principle, these winding numbers are integers that stay constant as angles and radii move without meeting zeros (our own). So the gradient is a constant integer vector on each component (our own). For 1 + x the Ronkin function is max(0, r), whose slope jumps at the amoeba point 0 (our own).
 
 **Wikipedia:** [Amoeba (mathematics)](https://en.wikipedia.org/wiki/Amoeba_%28mathematics%29). It says: “The Ronkin function is convex and affine on each connected component of the complement of the amoeba of p(z).”
 
@@ -3595,15 +3595,15 @@
 
 *True by definition.* MSC 32B05 (Analytic algebras and generalizations, preparation theorems), 32C20. arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** A function h is integral over an ideal I if hᵐ + a₁hᵐ⁻¹ + … + aₘ = 0 for some m with each aⱼ in Iʲ. On the normalized blowup, I is locally generated by one function g, so dividing by gᵐ gives a monic equation for h/g (our own).
+**Definition.** A function h is integral over an ideal I if hᵐ + a₁hᵐ⁻¹ + … + aₘ = 0 for some m with each aⱼ in Iʲ. The normalized blowup of I is a normal space over the original one on which the pullback of I is locally generated by one function g.
 
 **Problem.** On a reduced irreducible complex space, let I be a nonzero ideal locally given by finitely many holomorphic generators and relations. Every function integral over I pulls back into the ideal generated by I on its normalized blowup.
 
-**How the definition helps.** After division the coefficients aⱼ/gʲ are holomorphic on the blowup (our own argument). Normality, meaning every fraction satisfying a monic equation over the local ring is holomorphic, makes h/g holomorphic. So h lies in the ideal generated by g.
+**How the definition helps.** Dividing the pulled-back equation by gᵐ gives a monic equation for h/g with coefficients aⱼ/gʲ, which are holomorphic because aⱼ lies in Iʲ (our own argument). Normality means that every fraction satisfying a monic equation over the local ring is holomorphic, so h/g is holomorphic. So h lies in the ideal generated by g.
 
 **Paper or page:** [On Skoda's theorem for Nadel-Lebesgue multiplier ideal sheaves on singular complex spaces and regularity of weak Kähler-Einstein metrics](https://arxiv.org/abs/2301.00094v1). It says: “For every morphism π : X̃ → X satisfying: (i) π is a proper and surjective, (ii) X̃ is a normal complex space”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Coherent means nuclear and pseudocompact, so Grauert's theorem becomes two checks
 
@@ -3611,11 +3611,11 @@
 
 *True by definition. Confidence: medium.* MSC 32C35 (Analytic sheaves and cohomology groups), 32L10. arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** A complex M of liquid modules is pseudocompact if it has a bounded-above model built from compact projective modules. It is nuclear if every map P → M from a compact P comes from an element of P∨ ⊗ M, where P∨ is the internal dual. Over a compact Stein set, coherent complexes are exactly those that are both (our own).
+**Definition.** Let M be a complex of liquid modules, which are the condensed-mathematics version of complete topological vector spaces. M is pseudocompact if it has a bounded-above model built from compact projective modules. M is nuclear if every map P → M from a compact P comes from an element of P∨ ⊗ M, where P∨ is the internal dual.
 
 **Problem.** For a proper map f between complex analytic spaces, the derived pushforward sends complexes with coherent cohomology to complexes with coherent cohomology. In particular, coherent sheaves on a compact complex space have finite-dimensional cohomology.
 
-**How the definition helps.** Since coherence splits into two properties, the theorem reduces to showing that proper pushforward preserves each one (our own). Restriction of scalars over nuclear algebras preserves nuclearity, and proper pushforward equals exceptional pushforward, whose right adjoint preserves bounded sums. Proposition 9.19 and Theorems 12.17–12.18 of the complex notes supply these results.
+**How the definition helps.** Over a compact Stein set, a complex is coherent exactly when it is both nuclear and pseudocompact (our own). So the theorem reduces to showing that proper pushforward preserves each property (our own). Restriction of scalars over nuclear algebras preserves nuclearity, and proper pushforward equals exceptional pushforward, whose right adjoint preserves bounded sums. Proposition 9.19 and Theorems 12.17–12.18 of the complex notes supply these results.
 
 **nLab:** [condensed mathematics](https://ncatlab.org/nlab/show/condensed+mathematics). It says: “to provide new "analysis-free" proofs of the finiteness of coherent cohomology, Serre duality, GAGA, and the Hirzebruch-Riemann-Roch theorem in complex analysis.”
 
@@ -3629,11 +3629,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 32C35 (Analytic sheaves and cohomology groups), 32H35. arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** Near each base point, Grauert’s theorem gives a Grauert complex for a flat coherent sheaf: a finite sequence of holomorphic matrices whose consecutive products vanish. Evaluating the matrices at a point gives a complex of vector spaces whose cohomology is the sheaf cohomology of that fiber.
+**Definition.** Let a sheaf live on the source of a proper holomorphic map. A Grauert complex on an open set of the base is a finite sequence of holomorphic matrices there, with consecutive products zero. At each base point, the evaluated matrices must form a complex whose cohomology is the sheaf cohomology of that fiber.
 
 **Problem.** Let a coherent analytic sheaf be flat over the base of a proper holomorphic map. In each degree, the points where fiber cohomology has dimension at least k form a closed analytic set.
 
-**How the definition helps.** Fiber cohomology dimension is the middle dimension minus the ranks of the incoming and outgoing matrices at that point (our own calculation). So dimension at least k means a block diagonal matrix of the two maps has rank at most a fixed number, and its minors give the equations. Grauert’s theorem supplies such a complex on a neighborhood of each point.
+**How the definition helps.** Fiber cohomology dimension is the middle dimension minus the ranks of the incoming and outgoing matrices at that point (our own calculation). So dimension at least k means that the two ranks add up to at most a fixed number. Minors of the block diagonal matrix of the two maps give the equations. Grauert’s theorem supplies a Grauert complex near each base point when the sheaf is coherent and flat over the base.
 
 **Wikipedia:** [Base change theorems](https://en.wikipedia.org/wiki/Base_change_theorems). It says: “Proper base change also holds in the context of complex manifolds and complex analytic spaces.”
 
@@ -3647,7 +3647,7 @@
 
 *True by definition.* MSC 32C35 (Analytic sheaves and cohomology groups), 32H35. arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** The fiber Euler characteristic is the alternating sum of the cohomology dimensions of the sheaf on a fiber. Near each base point, a Grauert complex of holomorphic vector bundles computes those groups on every nearby fiber. So the alternating sum can be computed from that complex (our own).
+**Definition.** The fiber Euler characteristic is the alternating sum of the cohomology dimensions of the sheaf on a fiber. A Grauert complex near a base point is a finite complex of holomorphic vector bundles there that computes those cohomology groups on every nearby fiber.
 
 **Problem.** For a proper holomorphic map, the fiber Euler characteristic of a coherent sheaf flat over the base is locally constant.
 
@@ -3665,11 +3665,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 32C35 (Analytic sheaves and cohomology groups), 14F06. arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** The hypercohomology of a bounded complex of sheaves F is the cohomology of the global sections of an injective resolution of F, a quasi-isomorphic bounded-below complex of injective sheaves. A spectral sequence computes it from the cohomology of the individual sheaves, with finitely many terms in each degree (our own).
+**Definition.** The hypercohomology of a bounded complex of sheaves F is the cohomology of the global sections of an injective resolution of F. An injective resolution is a bounded-below complex of injective sheaves with a map from F that induces isomorphisms on cohomology sheaves.
 
-**Problem.** On a complex projective variety, a bounded complex of coherent algebraic sheaves has the same hypercohomology after extension to holomorphic coefficients.
+**Problem.** On a complex projective variety, a bounded complex of coherent algebraic sheaves has the same hypercohomology as its analytification, the complex of holomorphic sheaves that it defines.
 
-**How the definition helps.** Serre’s theorem identifies each sheaf’s algebraic and analytic cohomology, and analytification gives a map of hypercohomology spectral sequences (our own explanation). Because the complex is bounded, an isomorphism on the first page gives an isomorphism on the limit (our own).
+**How the definition helps.** A spectral sequence computes hypercohomology from the cohomology of the individual sheaves, with finitely many terms in each degree because the complex is bounded (our own). Serre’s theorem identifies each sheaf’s algebraic and analytic cohomology, and analytification gives a map of these spectral sequences (our own explanation). An isomorphism on the first page gives an isomorphism on the limit (our own).
 
 **Paper or page:** [Relative-Hyper GAGA Theorem](https://arxiv.org/abs/2409.01481v3). It says: “Then the hypercohomology of ℱ• on X is isomorphic to the hypercohomology of its analytification”
 
@@ -3684,7 +3684,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 32C35 (Analytic sheaves and cohomology groups), 32H35. arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** The direct image of a sheaf under a holomorphic map assigns to each open set of the target the sections over its inverse image. The map is proper when inverse images of compact sets are compact. Over a point this means a compact source, where coherent cohomology is finite-dimensional (our own).
+**Definition.** The direct image of a sheaf under a holomorphic map assigns to each open set of the target the sections over its inverse image. The map is proper when inverse images of compact sets are compact.
 
 **Problem.** Under a proper holomorphic map, the direct image of a coherent analytic sheaf, one with finitely many local generators and relations, is coherent.
 
@@ -3702,15 +3702,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 32D05 (Domains of holomorphy), 32D20, 32E10. arXiv math.CV. Level 4: research.
 
-**Definition.** A domain of holomorphy has no boundary patch across which all its holomorphic functions extend from one common open subset. A closed analytic hypersurface is locally the zero set of one holomorphic function h ≢ 0. So 1/h is holomorphic off the hypersurface and has a pole along it (our own).
+**Definition.** A domain in ℂⁿ is a domain of holomorphy if its holomorphic functions do not all extend across any part of its boundary. A closed analytic hypersurface is locally the zero set of one holomorphic function h that is not identically zero.
 
-**Problem.** Removing a closed analytic hypersurface from a domain of holomorphy in ℂⁿ leaves a domain of holomorphy. Removing a point from a ball in dimension at least two can destroy this property.
+**Problem.** Removing a closed analytic hypersurface from a domain of holomorphy in ℂⁿ leaves a domain of holomorphy. Removing a point from a ball in dimension at least two destroys this property.
 
-**How the definition helps.** Near the hypersurface 1/h blocks extension, and the original boundary blocks it elsewhere, so the complement is locally a domain of holomorphy (our own). The solution of the local Levi problem over a Stein domain turns this local property into a global one (our own). A point has no such defining equation, and Hartogs’s theorem extends every function across a puncture in a ball of dimension at least two.
+**How the definition helps.** The function 1/h is holomorphic off the hypersurface and has a pole along it, so it blocks extension there (our own). The original boundary blocks extension elsewhere, so the complement is locally a domain of holomorphy (our own). The solution of the Levi problem turns this local property into a global one (our own). A point has no such defining equation, and Hartogs’s theorem extends every function across a puncture in a ball of dimension at least two.
 
 **Wikipedia:** [Domain of holomorphy](https://en.wikipedia.org/wiki/Domain_of_holomorphy). It says: “any function holomorphic on U ∖ K can be analytically continued to U”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bott–Chern vanishing fills pluriharmonic holes
 
@@ -3718,11 +3718,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 32D15 (Continuation of analytic objects in several complex variables), 32C35. arXiv math.CV. Level 4: research.
 
-**Definition.** Compactly supported Bott–Chern cohomology in degree (1,1) is the space of compactly supported (1,1)-forms killed by both ∂ and ∂̄, modulo ∂∂̄ of compactly supported functions. Its vanishing means each such form is ∂∂̄ψ for a compactly supported function ψ (our own).
+**Definition.** Compactly supported Bott–Chern cohomology in degree (1,1) is the space of closed compactly supported (1,1)-forms modulo ∂∂̄ of compactly supported functions. Its vanishing means each such form is ∂∂̄ψ for a compactly supported function ψ (our own).
 
 **Problem.** Let Ω be a domain in a Stein manifold of complex dimension at least two, and let K ⊂ Ω be compact with Ω ∖ K connected. Every pluriharmonic function on Ω ∖ K extends uniquely to a pluriharmonic function on Ω.
 
-**How the definition helps.** Cut the function u off to zero near K; the ∂∂̄ of the result is a compactly supported closed (1,1)-form, extended by zero to the Stein manifold (our own). The vanishing theorem there writes this form as ∂∂̄ψ with ψ compactly supported (our own). Subtracting ψ gives a pluriharmonic function on Ω that agrees with u on an open part of Ω ∖ K, hence on all of it by connectedness (our own).
+**How the definition helps.** Cut u off to zero near K, and the ∂∂̄ of the result is a closed compactly supported (1,1)-form on the Stein manifold (our own). This cohomology vanishes on a Stein manifold of dimension at least two, so the form is ∂∂̄ψ with ψ compactly supported (our own). Subtracting ψ gives a pluriharmonic function on Ω that agrees with u on an open part of Ω ∖ K, hence everywhere by connectedness (our own).
 
 **Paper or page:** [Bott-Chern cohomology and the Hartogs extension theorem for pluriharmonic functions](https://arxiv.org/abs/2205.02494v2). It says: “Then every pluriharmonic function on Ω ∖ K has a unique pluriharmonic extension to Ω.”
 
@@ -3736,11 +3736,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 32E10 (Stein spaces). arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** An algebra with entire functional calculus lets each entire function of n variables act on n-tuples of its elements; coordinate functions act as projections, and substitution acts by composition. 𝒪(ℂⁿ) is the free such algebra on n generators. So the algebra presented by n generators and equations f₁ = … = fₖ = 0 is 𝒪(ℂⁿ) modulo the ideal they generate (our own).
+**Definition.** An algebra with entire functional calculus is a complex algebra in which each entire function of n variables acts on n-tuples of elements. The action must send coordinate functions to projections and respect substitution of entire functions.
 
-**Problem.** Let finitely many entire functions on ℂⁿ generate the local defining ideal of a closed complex subspace. Its global holomorphic functions form the quotient of the entire functions by the ideal generated by those equations.
+**Problem.** Let entire functions f₁, …, fₖ on ℂⁿ generate the ideal sheaf of a closed complex subspace X. Then the algebra 𝒪(X) of global holomorphic functions is the algebra with entire functional calculus presented by n generators and the equations fⱼ = 0.
 
-**How the definition helps.** The theorem says the algebra of global functions on the subspace has exactly this presentation (our own). Cartan’s theorem B for the ideal sheaf makes restriction from ℂⁿ onto the subspace surjective, with kernel the global sections of that sheaf (our own). Theorem B for the sheaf of relations among the equations writes each such section as an entire combination of them (our own).
+**How the definition helps.** 𝒪(ℂⁿ) is the free algebra with entire functional calculus on n generators, so the presented algebra is 𝒪(ℂⁿ) modulo the ideal of the fⱼ (our own). Cartan’s theorem B for the ideal sheaf makes restriction from ℂⁿ to X surjective, with kernel the global sections of that sheaf (our own). Theorem B for the sheaf of relations among the fⱼ writes each such section as an entire combination of them (our own).
 
 **nLab:** [Stein duality](https://ncatlab.org/nlab/show/Stein+duality). It says: “The equivalence functor sends a Stein space to its EFC-algebra of global sections.”
 
@@ -3759,7 +3759,7 @@
 
 **Problem.** For an n-dimensional Stein space and a holomorphically convex compact set K, relative cohomology with constant integer coefficients vanishes in degrees above n.
 
-**How the definition helps.** The condition excludes sets like the unit sphere in ℂ², whose hull is the closed ball (our own). Since ℂ² is contractible and the sphere has H³ = ℤ, the exact sequence of the pair gives relative H⁴ = ℤ, above n = 2 (our own). Benoist proves vanishing above the complex dimension when the compact set equals its hull.
+**How the definition helps.** Holomorphic convexity is the hypothesis of Benoist’s vanishing theorem, and the theorem fails without it. The unit sphere in ℂ² is not holomorphically convex, because its hull is the closed ball (our own). Since ℂ² is contractible and the sphere has H³ = ℤ, the exact sequence of the pair gives relative H⁴ = ℤ, above n = 2 (our own).
 
 **Paper or page:** [On the Artin vanishing theorem for Stein spaces](https://arxiv.org/abs/2410.04291v2). It says: “Then Hᵏ(S, K, 𝔽) = 0 for k &gt; n.”
 
@@ -3809,11 +3809,11 @@
 
 *True by definition.* MSC 32F45 (Invariant metrics and pseudodistances in several complex variables), 32A25. arXiv math.CV. Level 4: research.
 
-**Definition.** Fefferman measure is a boundary measure on a smooth strictly pseudoconvex domain, built so that holomorphic maps φ change it only by a power of \|det φ′\| (our own). In complex dimension n, it is surface area times a constant times the (n+1)st root of J(ρ), divided by \|∇ρ\|. Here J(ρ) is the absolute determinant of the complex Hessian of a defining function ρ, bordered by its complex gradient, the conjugate gradient and a zero corner.
+**Definition.** Let ρ be a defining function of a smooth strictly pseudoconvex domain in ℂⁿ. Let J(ρ) be the absolute determinant of the complex Hessian of ρ, bordered by its complex gradient, the conjugate gradient and a zero corner. Fefferman measure on the boundary is surface area times a constant times the (n+1)st root of J(ρ), divided by \|∇ρ\|.
 
 **Problem.** Let S be the Szegő kernel for Fefferman measure, and give the domain the metric of mixed complex second derivatives of log S(z,z). Holomorphic isomorphisms between smoothly bounded, simply connected, strictly pseudoconvex domains preserve this metric.
 
-**How the definition helps.** Because the measure changes by a power of \|det φ′\|, composition weighted by a holomorphic power of det φ′ is unitary between Hardy spaces (our own). Simple connectivity supplies that holomorphic power (our own). So S(z,z) changes by that holomorphic factor times its conjugate, and the logarithm of this product has zero mixed second derivatives (our own).
+**How the definition helps.** Fefferman measure is built so that a holomorphic isomorphism φ changes it only by a power of \|det φ′\| (our own). So composition weighted by a holomorphic power of det φ′ is unitary between Hardy spaces, and simple connectivity supplies that power (our own). So S(z,z) changes by that holomorphic factor times its conjugate, and the logarithm of this product has zero mixed second derivatives (our own).
 
 **Wikipedia:** [Szegő kernel](https://en.wikipedia.org/wiki/Szeg%C5%91_kernel). It says: “a reproducing kernel on a natural Hilbert space”
 
@@ -3827,7 +3827,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 32F45 (Invariant metrics and pseudodistances in several complex variables). arXiv math.CV. Level 4: research.
 
-**Definition.** The squeezing function at a point p of a bounded domain measures how much of the unit ball an embedding can fill. It is the supremum of radii r such that some injective holomorphic map into the unit ball sends p to 0 with image containing the ball of radius r, the balls having the domain's dimension.
+**Definition.** Let p be a point of a bounded domain in ℂⁿ. Take the injective holomorphic maps from the domain into the unit ball of ℂⁿ that send p to 0. The squeezing function at p is the supremum of the radii r such that some image contains the ball of radius r about 0.
 
 **Problem.** If the squeezing function equals one anywhere, the domain admits a holomorphic bijection onto the unit ball with holomorphic inverse.
 
@@ -3845,11 +3845,11 @@
 
 *True by definition.* MSC 32F45 (Invariant metrics and pseudodistances in several complex variables). arXiv math.CV. Level 4: research.
 
-**Definition.** A Carathéodory complex geodesic is a holomorphic map φ from the unit disc into a domain that preserves Carathéodory distance between every pair of points. Equivalently, it has a holomorphic left inverse, a holomorphic map F from the domain to the disc with F∘φ the identity.
+**Definition.** A Carathéodory complex geodesic of a domain is a holomorphic map φ from the unit disc into the domain that has a holomorphic left inverse. A left inverse is a holomorphic map F from the domain to the disc with F∘φ the identity.
 
-**Problem.** Take finite interpolation data at points of a complex geodesic. They admit a disc-valued holomorphic interpolant on the domain exactly when the same data at the disc parameters admit one on the disc.
+**Problem.** Let φ be a Carathéodory complex geodesic, and prescribe values in the disc at finitely many points φ(λ₁), …, φ(λₖ). A holomorphic map from the domain to the disc takes these values exactly when a holomorphic self-map of the disc takes them at λ₁, …, λₖ.
 
-**How the definition helps.** A disc interpolant g gives the domain interpolant g∘F, and a domain interpolant G gives the disc interpolant G∘φ. The work lies in obtaining F from distance preservation, using an extremal map and the equality case of Schwarz–Pick (our own).
+**How the definition helps.** A disc interpolant g gives the domain interpolant g∘F, and a domain interpolant G gives the disc interpolant G∘φ. The usual definition asks φ to preserve Carathéodory distance, and an extremal map with the equality case of Schwarz–Pick then gives F (our own).
 
 **Paper or page:** [Pick interpolation and invariant functions](https://arxiv.org/abs/2309.04796). It says: “if and only if φ is a Carathéodory geodesic.”
 
@@ -3863,11 +3863,11 @@
 
 *True by definition.* MSC 32G05 (Deformations of complex structures), 32Q25. arXiv math.AG, math.CV. Level 4: research.
 
-**Definition.** The Kodaira–Spencer algebra is the differential graded Lie algebra of tangent-valued (0,q)-forms that governs deformations of complex structure. It is homotopy abelian if a chain of maps, each pointing either way, preserving differential and bracket and inducing cohomology isomorphisms, connects it to an algebra with zero bracket.
+**Definition.** The Kodaira–Spencer algebra is the differential graded Lie algebra of tangent-valued (0,q)-forms that governs deformations of complex structure. A quasi-isomorphism is a map that preserves differential and bracket and induces isomorphisms on cohomology. The algebra is homotopy abelian if a chain of quasi-isomorphisms, each pointing either way, connects it to an algebra with zero bracket.
 
 **Problem.** For a smooth complex projective variety with a nowhere vanishing holomorphic volume form, the Kodaira–Spencer algebra is homotopy abelian. Every formal deformation therefore lifts across each small extension of parameter algebras, a surjection with kernel annihilated by the maximal ideal.
 
-**How the definition helps.** With zero bracket, the deformation equation dx + ½\[x,x\] = 0 becomes the linear equation dx = 0, so every solution lifts across a small extension (our own). Iacono and Manetti prove the algebra is homotopy abelian, and deformation functors are invariant under these maps, so the lifting transfers (our own).
+**How the definition helps.** With zero bracket, the deformation equation dx + ½\[x,x\] = 0 becomes the linear equation dx = 0, so every solution lifts across a small extension (our own). Iacono and Manetti prove the algebra is homotopy abelian, and deformation functors are invariant under quasi-isomorphisms, so the lifting transfers (our own).
 
 **Wikipedia:** [Bogomolov–Tian–Todorov theorem](https://en.wikipedia.org/wiki/Bogomolov%E2%80%93Tian%E2%80%93Todorov_theorem). It says: “Consequently the deformations of X are unobstructed.”
 
@@ -3907,7 +3907,7 @@
 
 **Paper or page:** [Unobstructedness of deformations for a d-semistable central corank one boundary point](https://arxiv.org/abs/2410.10583v2). It says: “We have τ¹ₓ = 𝒪ᴅ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ample classes exclude period reflections
 
@@ -3915,11 +3915,11 @@
 
 *Rules out counterexamples.* MSC 32G13 (Complex-analytic moduli problems), 32G20. arXiv math.AG, math.CV. Level 4: research.
 
-**Definition.** A polarized K3 surface carries a chosen ample class h in second integral cohomology, the first Chern class of a line bundle whose powers embed it in projective space. An ample class has positive intersection with every curve, so no reflection in a smooth rational curve class fixes it (our own).
+**Definition.** A polarized K3 surface carries a chosen ample class h in second integral cohomology, the first Chern class of a line bundle whose powers embed it in projective space.
 
-**Problem.** An integral isometry preserving the period lines and matching the two polarization classes comes from a unique polarized isomorphism between the K3 surfaces.
+**Problem.** Take an isometry between the second integral cohomology lattices of two polarized K3 surfaces. If it matches the lines of holomorphic two-forms and the chosen ample classes, it comes from a unique isomorphism of the surfaces.
 
-**How the definition helps.** A Hodge isometry comes from an isomorphism once it maps the ample cone onto the ample cone; otherwise reflections in rational curves get in the way (our own). Matching the ample classes matches the cones, so the strong Torelli theorem gives the unique isomorphism (our own).
+**How the definition helps.** An ample class has positive intersection with every curve, so no reflection in the class of a smooth rational curve fixes it (our own). The ample cones are chambers cut out by these reflections, so matching the ample classes matches the ample cones (our own). The strong Torelli theorem then gives a unique isomorphism that induces the isometry (our own).
 
 **Wikipedia:** [K3 surface](https://en.wikipedia.org/wiki/K3_surface). It says: “generated by reflections in the set of roots Δ”
 
@@ -3933,9 +3933,9 @@
 
 *Rules out counterexamples.* MSC 32G13 (Complex-analytic moduli problems), 32G20. arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** Fix a compact simply connected Kähler manifold whose holomorphic two-forms are spanned by one nondegenerate form. Its birational Teichmüller space is the space of such complex structures up to diffeomorphisms isotopic to the identity, with points that have no disjoint open neighborhoods identified.
+**Definition.** Fix a compact simply connected Kähler manifold whose holomorphic two-forms are spanned by one nondegenerate form. Its Teichmüller space is the space of such complex structures up to diffeomorphisms isotopic to the identity. The birational Teichmüller space identifies points of it that have no disjoint open neighborhoods.
 
-**Problem.** On each connected component of the birational Teichmüller space, the period map is a diffeomorphism onto the period domain of holomorphic two-form lines.
+**Problem.** On each connected component of the birational Teichmüller space, the period map is a diffeomorphism onto the period domain. The period map sends a complex structure to the line of its holomorphic two-forms in second cohomology.
 
 **How the definition helps.** The period domain has disjoint neighborhoods for distinct lines, so the period map must identify inseparable points (our own). Verbitsky’s global Torelli theorem proves that making these identifications suffices and that the resulting map has a smooth inverse (our own).
 
@@ -3959,7 +3959,7 @@
 
 **Paper or page:** [Space of nilpotent orbits and extension of period maps (I): The weight 3 Calabi-Yau types](https://arxiv.org/abs/2306.11254v2). It says: “for any N in the relative interior of σ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nilpotent orbits forget disk coordinates
 
@@ -3967,7 +3967,7 @@
 
 *True by definition. Confidence: medium.* MSC 32G20 (Period matrices, variation of Hodge structure; degenerations). arXiv math.AG, math.CV. Level 4: research.
 
-**Definition.** For a polarized variation of Hodge structure with unipotent monodromy T on a punctured disc, put N = log T and t = exp(2πiz). Schmid’s limiting flag is F = lim exp(−zN)Φ(z) as t → 0, for the lifted period flag Φ, and its orbit is all flags exp(cN)F with c complex. A change of coordinate shifts z by a constant in the limit, so it moves F along this orbit (our own).
+**Definition.** For a polarized variation of Hodge structure with unipotent monodromy T on a punctured disc, put N = log T and t = exp(2πiz). Schmid’s limiting flag is F = lim exp(−zN)Φ(z) as t → 0, where Φ is the lifted period flag. The orbit of F is the set of flags exp(cN)F with c complex.
 
 **Problem.** For a polarized integral variation of Hodge structure on a punctured disc with unipotent monodromy, the orbit of the limiting flag does not depend on the local coordinate.
 
@@ -3987,7 +3987,7 @@
 
 **Definition.** The polylogarithms satisfy Li₁(z) = −log(1 − z) and, for k ≥ 2, Liₖ(0) = 0 and dLiₖ = Liₖ₋₁ dz/z. The tangential value at 1 expands each function in the coordinate 1 − z and its logarithm and keeps only the term constant in both.
 
-**Problem.** Transport along the real interval from 0 to 1, with inward tangents at both ends. Then for each k from 2 through n, the tangential value of Liₖ at 1 equals ζ(k) = ∑ j⁻ᵏ.
+**Problem.** Continue the polylogarithms along the real interval from 0 to 1. Then for each k ≥ 2, the tangential value of Liₖ at 1 equals ζ(k) = ∑ j⁻ᵏ.
 
 **How the definition helps.** For k ≥ 2, Liₖ(z) = ∑ zʲ/jᵏ converges at z = 1, so its tangential value is ζ(k) (our own). Only Li₁ diverges at 1, and the regularization drops its logarithm without changing the others (our own). Hain identifies these entries as periods of the limiting mixed Hodge structure.
 
@@ -4003,11 +4003,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 32G20 (Period matrices, variation of Hodge structure; degenerations), 14D07. arXiv math.AG. Level 4: research.
 
-**Definition.** Deligne’s canonical extension of a regular singular flat bundle across a puncture is the unique logarithmic extension whose residue has eigenvalues with real parts in \[0,1). When the monodromy T is unipotent, meaning T − I is nilpotent, the residue is nilpotent, so all its eigenvalues are zero (our own).
+**Definition.** A logarithmic extension of a flat bundle across a puncture is a bundle over the full disc in which the connection has at most a simple pole. Deligne’s canonical extension is the unique logarithmic extension whose residue has eigenvalues with real parts in \[0,1). Monodromy T is unipotent if T − I is nilpotent.
 
 **Problem.** If both bundles have unipotent monodromy, their canonical extensions tensor to the canonical extension of their tensor product.
 
-**How the definition helps.** On the tensor product the residue is R₁ ⊗ 1 + 1 ⊗ R₂, a sum of commuting nilpotents, so it is nilpotent and in the range \[0,1) (our own). Deligne’s uniqueness then identifies the tensor of the extensions as the canonical extension (our own). Without unipotence it fails: residues one half each give tensor residue one, while the canonical extension of the product has residue zero (our own).
+**How the definition helps.** When the monodromy is unipotent, the residue of the canonical extension is nilpotent (our own). On the tensor product the residue is R₁ ⊗ 1 + 1 ⊗ R₂, a sum of commuting nilpotents, so it is nilpotent and its eigenvalues lie in \[0,1) (our own). Deligne’s uniqueness then identifies the tensor of the extensions as the canonical extension (our own). Without unipotence it fails: residues one half each give tensor residue one, while the canonical extension of the product has residue zero (our own).
 
 **Paper or page:** [Variation of mixed Hodge structure and its applications](https://arxiv.org/abs/2304.00672). It says: “where ˡ(·) stands for the lower canonical extension as before.”
 
@@ -4021,9 +4021,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 32G20 (Period matrices, variation of Hodge structure; degenerations). arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** A period flag Φ(z), lifted to z with t = exp(2πiz), changes to TΦ(z) when z goes to z + 1, where T is the monodromy. When T − I is nilpotent, the untwisted flag Ψ(t) = exp(−z log T)Φ(z) is unchanged by z ↦ z + 1, so it is single-valued in t (our own).
+**Definition.** A period flag Φ(z), lifted to z with t = exp(2πiz), changes to TΦ(z) when z goes to z + 1, where T is the monodromy. When T − I is nilpotent, the untwisted flag is Ψ(t) = exp(−z log T)Φ(z).
 
-**Problem.** For a polarized integral variation of Hodge structure with this monodromy, Ψ extends holomorphically across the puncture. Its limit lies in the flag space cut out by the polarization’s orthogonality equations.
+**Problem.** For a polarized integral variation of Hodge structure on a punctured disc with T − I nilpotent, the untwisted flag Ψ extends holomorphically across the puncture. Its limit lies in the flag space cut out by the polarization’s orthogonality equations.
 
 **How the definition helps.** The exponential cancels the monodromy after one turn, so Ψ is a single-valued holomorphic map on the punctured disc (our own). Schmid’s nilpotent orbit theorem proves that it extends across zero, using the integral lattice and the polarization (our own). The limit satisfies the closed orthogonality equations but may fail positivity (our own).
 
@@ -4047,7 +4047,7 @@
 
 **nLab:** [Drinfeld associator](https://ncatlab.org/nlab/show/Drinfeld+associator). It says: “An explicit associator over ℂ was constructed by Drinfeld from the monodromy of a universal version of the Knizhnik-Zamolodchikov equation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Condition R transfers boundary smoothness
 
@@ -4074,7 +4074,7 @@
 
 *True by definition.* MSC 32H35 (Proper holomorphic mappings, finiteness theorems), 32C35. arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** The Stein factorization of a proper holomorphic map f: X → Y is X → Y′ → Y. Here Y′ is the analytic spectrum of the direct image of the holomorphic functions on X. So functions holomorphic on an open set of Y′ are exactly those holomorphic on its inverse image in X (our own).
+**Definition.** The Stein factorization of a proper holomorphic map X → Y writes it as X → Y′ → Y, with Y′ finite over Y. Its defining property is that the holomorphic functions on an open set of Y′ are exactly those on its inverse image in X (our own).
 
 **Problem.** The first map in Stein factorization has connected fibers.
 
@@ -4092,7 +4092,7 @@
 
 *Rules out counterexamples.* MSC 32L05 (Holomorphic bundles and generalizations), 14H60. arXiv math.CV. Level 4: research.
 
-**Definition.** The extension of a line bundle at weight a keeps the holomorphic sections s near the puncture with \|s\| at most C times \|z\| to the power −(a + ε). This must hold for every ε &gt; 0, with C allowed to depend on ε. Pole orders are integers, so two weights give the same extension when they allow the same largest pole order (our own).
+**Definition.** The extension of a line bundle at weight a keeps the holomorphic sections s near the puncture with \|s\| at most C times \|z\| to the power −(a + ε). This must hold for every ε &gt; 0, with C allowed to depend on ε.
 
 **Problem.** Consider a holomorphic line bundle on the punctured disk with an acceptable metric, meaning its curvature is bounded near zero in the hyperbolic metric. Dualizing the extension at weight a gives the extension of the dual at weight 1 − a − ε for all sufficiently small positive ε.
 
@@ -4100,7 +4100,7 @@
 
 **Paper or page:** [Notes on acceptable bundles](https://arxiv.org/abs/2511.00760v1). It says: “\\left({}\_\\alpha L\\right)<sup>\\vee</sup> ={}<sub>-\\alpha +1-\\varepsilon </sub>\\left(L<sup>\\vee</sup> \\right)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Numerically flat bundles tensor together
 
@@ -4108,15 +4108,15 @@
 
 *True by definition.* MSC 32L05 (Holomorphic bundles and generalizations), 32Q15. arXiv math.CV. Level 4: research.
 
-**Definition.** A holomorphic bundle is numerically flat if it and its dual are nef, meaning the tautological quotient line bundle on its projectivization has a class that is a limit of Kähler classes. Equivalently, it is built from flat unitary layers: a chain of holomorphic subbundles whose successive quotients carry flat connections preserving a Hermitian metric.
+**Definition.** A holomorphic bundle on a compact Kähler manifold is numerically flat if it has a chain of holomorphic subbundles whose successive quotients are flat unitary. Flat unitary means carrying a flat connection that preserves a Hermitian metric.
 
 **Problem.** The tensor product of two numerically flat bundles on a compact Kähler manifold is numerically flat.
 
-**How the definition helps.** Numerical flatness is the existence of a filtration with flat unitary quotients, so it suffices to filter the tensor product. Filter it by the sum of the two filtration indices (our own). Each quotient is a direct sum of tensor products of flat unitary bundles, hence flat unitary (our own).
+**How the definition helps.** The definition asks for a filtration with flat unitary quotients, so it suffices to filter the tensor product. Filter it by the sum of the two filtration indices (our own). Each quotient is a direct sum of tensor products of flat unitary bundles, hence flat unitary (our own). The usual definition asks that the bundle and its dual be nef, and Demailly, Peternell and Schneider prove that the two definitions agree (our own).
 
 **Paper or page:** [Numerical flatness and principal bundles on Fujiki manifolds](https://arxiv.org/abs/2111.15243v1). It says: “the connection on Eᵢ/Eᵢ₋₁ induced by ∇ is unitary for all 1 ≤ i ≤ ℓ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Uniform curvature opens spectral gaps
 
@@ -4124,15 +4124,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 32L20 (Vanishing theorems), 32Q15. arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** A Hermitian holomorphic bundle E over a Kähler manifold has a uniform Nakano lower bound ε &gt; 0 when, at every point, its curvature form satisfies iΘ(v,v) ≥ ε‖v‖² for every tensor v in (tangent space) ⊗ E. The same ε serves at every point of the manifold.
+**Definition.** Let E be a Hermitian holomorphic bundle over a Kähler manifold, with curvature form Θ. E has a uniform Nakano lower bound ε &gt; 0 if iΘ(v,v) ≥ ε‖v‖² for every tensor v in (tangent space) ⊗ E. The same ε must serve at every point of the manifold.
 
-**Problem.** On a complete Kähler n-fold, this bound puts the spectrum of the bundle-valued ∂̄ Laplacian on square-integrable (n,q)-forms in \[qε,∞) for q &gt; 0.
+**Problem.** On a complete Kähler n-fold, a uniform Nakano lower bound ε puts the spectrum of the bundle-valued ∂̄ Laplacian on square-integrable (n,q)-forms in \[qε,∞) for q &gt; 0.
 
 **How the definition helps.** A floor ε valid at every point gives one global lower bound qε for the energy of every (n,q)-form, which is the spectral bound. In our own argument, the Bochner–Kodaira–Nakano identity counts the curvature once per conjugate index, and completeness passes from compactly supported forms to the operator. Without a positive floor the bound fails: on flat ℂⁿ with the trivial bundle, dilated unit forms have energy tending to zero.
 
 **Paper or page:** [A bridge connecting convex analysis and complex analysis and L²-estimate of d and ∂̄](https://arxiv.org/abs/2405.08559v2). It says: “a holomorphic vector bundle over X with a Nakano positive Hermitian metric”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bounded primitives confine harmonic forms
 
@@ -4140,11 +4140,11 @@
 
 *True by definition.* MSC 32Q15 (Kähler manifolds). arXiv math.DG, math.CV. Level 4: research.
 
-**Definition.** A Kähler form ω has a bounded primitive if ω = dβ for a one-form β of bounded pointwise length. Then for a closed square-integrable form α, β∧α is square-integrable, so ω∧α = d(β∧α) is exact in the square-integrable sense (our own).
+**Definition.** A Kähler form ω has a bounded primitive if ω = dβ for a one-form β of bounded pointwise length.
 
 **Problem.** Suppose a complete Kähler manifold of complex dimension n has a Kähler form with a bounded primitive. Every square-integrable harmonic form vanishes outside degree n.
 
-**How the definition helps.** For a square-integrable harmonic α, the form ω∧α is harmonic by the Kähler identities and exact with square-integrable primitive (our own). On a complete manifold such a form is zero, so ω∧α = 0. Wedging with ω is injective below degree n, and Hodge star duality handles degrees above n.
+**How the definition helps.** For a closed square-integrable form α, β∧α is square-integrable, so ω∧α = d(β∧α) is exact with a square-integrable primitive (our own). For harmonic α, the form ω∧α is also harmonic by the Kähler identities (our own). On a complete manifold a square-integrable harmonic form that is exact in this sense is zero, so ω∧α = 0. Wedging with ω is injective below degree n, and Hodge star duality handles degrees above n.
 
 **nLab:** [hard Lefschetz theorem](https://ncatlab.org/nlab/show/hard+Lefschetz+theorem). It says: “the operation of forming the wedge product with the symplectic form”
 
@@ -4158,7 +4158,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 32Q15 (Kähler manifolds). arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** A compact Kähler manifold is weakly Kähler hyperbolic if it has a nef real (1,1) class, a limit of Kähler classes, with positive top self-intersection. Some smooth representative of the class lifts to the universal cover as dβ for a bounded one-form β.
+**Definition.** A compact Kähler manifold is weakly Kähler hyperbolic if it has a nef real (1,1) class, a limit of Kähler classes, with positive top self-intersection. In addition, some smooth representative of the class must lift to the universal cover as dβ for a bounded one-form β.
 
 **Problem.** Let X map holomorphically onto a weakly Kähler hyperbolic manifold Y, with finite fibers over a dense open set. If X is compact Kähler, it too is weakly Kähler hyperbolic.
 
@@ -4176,11 +4176,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 32Q26 (Notions of stability for complex manifolds), 53C55, 14M25. arXiv math.DG, math.AG. Level 4: research.
 
-**Definition.** Uniform relative K-polystability asks for one δ &gt; 0 with L(f) ≥ δ∫∂P f dσ, where L(f) = ∫∂P f dσ − ∫P A f dx is Donaldson's functional on the moment polytope P with lattice measures. Here A is the affine function that makes L vanish on affine functions, and f runs over rational convex piecewise-linear functions normalized to be nonnegative and zero at a fixed interior point (our own).
+**Definition.** Let P be the moment polytope of a polarized toric manifold and σ the lattice measure on its boundary. Donaldson's functional is L(f) = ∫∂P f dσ − ∫P A f dx, where the affine function A makes L vanish on affine functions. Uniform relative K-polystability asks for one δ &gt; 0 with L(f) ≥ δ∫∂P f dσ for all rational convex piecewise-linear f, with a normalization stated below.
 
 **Problem.** A polarized toric manifold admits an extremal Kähler metric in its polarization class invariant under its compact torus exactly when it is uniformly relatively K-polystable.
 
-**How the definition helps.** The inequality is a uniform coercivity: L controls the boundary size of every test once affine symmetries are removed (our own). The quoted toric theorem identifies this condition with T-coercivity of the relative K-energy and with an invariant extremal metric.
+**How the definition helps.** The normalization makes each f nonnegative and zero at a fixed interior point, which removes the affine functions (our own). The inequality is then a uniform coercivity: L controls the boundary size of every test f (our own). The quoted toric theorem identifies this condition with T-coercivity of the relative K-energy and with an invariant extremal metric.
 
 **Paper or page:** [A uniform version of the Yau-Tian-Donaldson correspondence for extremal Kähler metrics on polarized toric manifolds](https://arxiv.org/abs/2110.10386), [A uniform version of the Yau-Tian-Donaldson correspondence for extremal Kähler metrics on polarized toric manifolds](https://arxiv.org/abs/2110.10386). It says: “Then the followings are equivalent. (1) (X, L) admits an S-invariant extremal Kähler metric. (2) (X, L) is uniformly relatively K-polystable. (3) The relative K-energy of (X, L) is T-coercive.”
 
@@ -4194,7 +4194,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 32Q26 (Notions of stability for complex manifolds), 53C55, 14L24. arXiv math.AG, math.DG. Level 4: research.
 
-**Definition.** A test configuration for a polarized cyclic orbifold is a ℂ\*-equivariant flat degeneration with a relatively ample orbifold line bundle, equal away from zero to the product family with a power of the polarization. The orbifold is K-semistable if every test configuration has orbifold Donaldson–Futaki invariant ≥ 0, an invariant that also records the stabilizer actions (our own).
+**Definition.** A test configuration for a polarized cyclic orbifold is a flat family over ℂ with a ℂ\*-action and a relatively ample orbifold line bundle. Away from zero the family must equal the product family, with a power of the polarization. The orbifold is K-semistable if every test configuration has nonnegative orbifold Donaldson–Futaki invariant, a number computed from the ℂ\*-action on the central fiber (our own).
 
 **Problem.** A cyclic orbifold polarized by an orbi-ample line bundle is K-semistable if its polarization class contains an orbifold Kähler metric of constant scalar curvature.
 
@@ -4212,11 +4212,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 32Q45 (Hyperbolic and Kobayashi hyperbolic manifolds). arXiv math.CV, math.DG. Level 4: research.
 
-**Definition.** A normalized Brody curve is a holomorphic map from ℂ whose derivative has norm at most one everywhere and exactly one at zero, in a fixed smooth Hermitian metric. For images in one compact set, the uniform bound makes such curves a compact family, and the value at zero keeps limits nonconstant (our own).
+**Definition.** A normalized Brody curve is a holomorphic map from ℂ whose derivative has norm at most one everywhere and exactly one at zero, in a fixed smooth Hermitian metric.
 
 **Problem.** In a holomorphic family given by a proper submersion, the parameters with Kobayashi hyperbolic fibers form an open set. Here preimages of compact sets are compact, the differential is surjective, and hyperbolicity means the intrinsic disc distance separates points.
 
-**How the definition helps.** Brody's theorem says a compact fiber fails to be hyperbolic exactly when it carries a normalized Brody curve, and limits of such curves stay normalized. In our own argument, if nonhyperbolic fibers approach a hyperbolic fiber, properness keeps their Brody curves in a compact set, so a subsequence converges on compact sets. The limit lies in the hyperbolic fiber with derivative norm one at zero, a contradiction.
+**How the definition helps.** Brody's theorem says a compact fiber fails to be hyperbolic exactly when it carries a normalized Brody curve. If nonhyperbolic fibers approached a hyperbolic fiber, properness would keep their normalized Brody curves in one compact set (our own). The uniform derivative bound then gives a subsequence that converges on compact sets (our own). The limit lies in the hyperbolic fiber and has derivative norm one at zero, a contradiction.
 
 **Wikipedia:** [Kobayashi metric](https://en.wikipedia.org/wiki/Kobayashi_metric). It says: “hyperbolicity is an open condition (in the Euclidean topology) for families of compact complex spaces.”
 
@@ -4231,7 +4231,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 32Q45 (Hyperbolic and Kobayashi hyperbolic manifolds). arXiv math.CV, math.DG. Level 4: research.
 
-**Definition.** A bounded domain is a Gromov model domain if its Kobayashi distance, the intrinsic distance built from holomorphic discs, is complete and Gromov hyperbolic, with uniformly thin geodesic triangles. Its Gromov boundary must match the Euclidean one: the identity extends to a homeomorphism from the Gromov compactification, made by adding endpoints of geodesic rays, to the Euclidean closure.
+**Definition.** A bounded domain is a Gromov model domain if its Kobayashi distance, built from holomorphic discs, is complete and Gromov hyperbolic. Gromov hyperbolic means that geodesic triangles are uniformly thin. Also, the identity must extend to a homeomorphism from the Gromov compactification, made by adding endpoints of geodesic rays, to the Euclidean closure.
 
 **Problem.** Every holomorphic bijection with holomorphic inverse between bounded Gromov model domains extends to a homeomorphism of their Euclidean closures.
 
@@ -4249,7 +4249,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 32Q45 (Hyperbolic and Kobayashi hyperbolic manifolds). arXiv math.CV, math.DG. Level 4: research.
 
-**Definition.** A compact complex manifold with a fixed Hermitian metric is infinitesimally hyperbolic if one constant c &gt; 0 gives ‖f′(0)‖ ≤ 1/c for every holomorphic map f from the unit disc. Equivalently, the Kobayashi infinitesimal length of every tangent vector v is at least c‖v‖.
+**Definition.** Fix a Hermitian metric on a compact complex manifold. The manifold is infinitesimally hyperbolic if one constant c &gt; 0 gives ‖f′(0)‖ ≤ 1/c for every holomorphic map f from the unit disc. Equivalently, the Kobayashi infinitesimal length of every tangent vector v is at least c‖v‖.
 
 **Problem.** On a compact infinitesimally hyperbolic manifold, every nonconstant holomorphic map from a compact connected surface of genus g has area at most A(2g−2). Here the surface is a Riemann surface, area counts multiplicity, and A depends only on the target metric.
 
@@ -4267,7 +4267,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 32Q45 (Hyperbolic and Kobayashi hyperbolic manifolds). arXiv math.CV, math.DG. Level 4: research.
 
-**Definition.** The Kobayashi–Eisenman density at a point is the smallest Euclidean volume density carried there by holomorphic maps from the unit ball that send 0 to the point with invertible derivative. Composing a test map with a holomorphic map gives a test map, so holomorphic maps can only decrease this density, and integrating it gives the Kobayashi volume.
+**Definition.** A test map at a point is a holomorphic map from the unit ball that sends 0 to the point with invertible derivative. The Kobayashi–Eisenman density at the point is the smallest Euclidean volume density that test maps carry there. The Kobayashi volume is the integral of this density.
 
 **Problem.** Consider a surjective holomorphic map between connected compact Kobayashi hyperbolic manifolds of equal dimension. Its degree times the target Kobayashi volume is at most the source Kobayashi volume.
 
@@ -4285,7 +4285,7 @@
 
 *Rules out counterexamples.* MSC 32Q45 (Hyperbolic and Kobayashi hyperbolic manifolds). arXiv math.CV. Level 4: research.
 
-**Definition.** A smooth complex algebraic variety is Picard hyperbolic if, inside a smooth projective compactification, every holomorphic map from the punctured disc into the variety extends holomorphically across the puncture.
+**Definition.** Embed a smooth complex algebraic variety in a smooth projective compactification. The variety is Picard hyperbolic if every holomorphic map from the punctured disc into it extends holomorphically over the puncture into the compactification.
 
 **Problem.** Every holomorphic map from a smooth algebraic curve of finite type into a Picard hyperbolic variety is algebraic.
 
@@ -4303,9 +4303,9 @@
 
 *Rules out counterexamples.* MSC 32Q45 (Hyperbolic and Kobayashi hyperbolic manifolds). arXiv math.CV, math.DG. Level 4: research.
 
-**Definition.** On a bounded domain with complete Kobayashi distance, the intrinsic distance built from holomorphic discs, visibility means the following. Each pair of distinct boundary points has neighbourhoods and one compact set K such that every shortest path between points of the two neighbourhoods meets K.
+**Definition.** Take a bounded domain with complete Kobayashi distance, the intrinsic distance built from holomorphic discs. The domain is visible if any two distinct boundary points have neighbourhoods and a compact set K with the following property. Every shortest path between points of the two neighbourhoods meets K.
 
-**Problem.** In such a visible domain, the Kobayashi distance between sequences approaching distinct Euclidean boundary points tends to infinity.
+**Problem.** In a visible domain, the Kobayashi distance between sequences approaching distinct Euclidean boundary points tends to infinity.
 
 **How the definition helps.** Each shortest path from z to w passes through the fixed compact set K, so its length is at least the distance from z to K plus the distance from K to w. In our own proof, completeness makes both distances tend to infinity as the points approach the boundary. Without visibility this fails: in the bidisc, (r,0) and (r,½) stay a fixed distance apart as r approaches one.
 
@@ -4321,9 +4321,9 @@
 
 *Rules out counterexamples.* MSC 32Q56 (Oka principle and Oka manifolds). arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** A manifold Y is algebraically Oka-1 if, for every smooth affine curve C, every continuous map C → Y that is holomorphic near a holomorphically convex compact set K and a finite set A is homotopic to regular maps. These regular maps approximate it on K as closely as wanted and match its jets of any prescribed finite order at A.
+**Definition.** A manifold Y is algebraically Oka-1 if the following holds for every smooth affine curve C. Take a continuous map C → Y that is holomorphic near a holomorphically convex compact set K and a finite set A. It must be homotopic to regular maps that approximate it on K and match its jets of any given finite order at A.
 
-**Problem.** Every connected projective algebraic Oka-1 manifold is rationally connected. In particular, two distinct points lie on the image of a nonconstant morphism from the projective line.
+**Problem.** Every connected projective manifold that is algebraically Oka-1 is rationally connected. In particular, any two distinct points lie on the image of a morphism from the projective line.
 
 **How the definition helps.** Algebraic interpolation gives a regular map from the affine line through two prescribed points, starting from a continuous map constant near the two arguments (our own). A regular map to a projective manifold extends across infinity, giving a rational curve through both points (our own). Holomorphic interpolation alone allows maps ℂ → ℙ¹ such as the exponential, with an essential singularity at infinity (our own).
 
@@ -4339,11 +4339,11 @@
 
 *Rules out counterexamples.* MSC 32Q56 (Oka principle and Oka manifolds). arXiv math.CV. Level 4: research.
 
-**Definition.** A complex manifold Y is Oka-1 if every continuous map from an open Riemann surface to Y, holomorphic near a compact set K without holes and a closed discrete set A, deforms to holomorphic maps that approximate it on K and match prescribed finite-order jets at A. In particular, any two points of a connected Y lie on one entire curve ℂ → Y (our own).
+**Definition.** A complex manifold Y is Oka-1 if the following holds for every open Riemann surface. Take a continuous map from the surface to Y that is holomorphic near a compact set K without holes and a closed discrete set A. It must deform to holomorphic maps that approximate it on K and match prescribed finite-order jets at A.
 
 **Problem.** Every plurisubharmonic function bounded above on a connected Oka-1 manifold is constant.
 
-**How the definition helps.** A bounded-above plurisubharmonic function pulls back along an entire curve to a bounded-above subharmonic function on ℂ, or to −∞, and both are constant (our own). Since an entire curve passes through any two points, the function takes equal values at them (our own). On the unit ball the bounded function ‖z‖² is not constant, so the ball is not Oka-1 (our own).
+**How the definition helps.** Interpolation at two points of ℂ gives an entire curve ℂ → Y through any two points of a connected Y (our own). A bounded-above plurisubharmonic function pulls back along it to a bounded-above subharmonic function on ℂ, or to −∞, and both are constant (our own). So the function takes equal values at the two points (our own). On the unit ball the bounded function ‖z‖² is not constant, so the ball is not Oka-1 (our own).
 
 **Paper or page:** [Oka-1 manifolds](https://arxiv.org/abs/2303.15855v5). It says: “Every Oka-1 manifold is strongly Liouville.”
 
@@ -4357,7 +4357,7 @@
 
 *True by definition.* MSC 32Q56 (Oka principle and Oka manifolds). arXiv math.CV. Level 4: research.
 
-**Definition.** A Stein manifold X and a target Y satisfy the parametric Oka property if every continuous family of maps X → Y, parametrized by a finite polyhedron P and holomorphic on a subpolyhedron Q, deforms with Q fixed into a family of holomorphic maps.
+**Definition.** Let X be a Stein manifold and Y a complex manifold. The parametric Oka property concerns a continuous family of maps X → Y over a finite polyhedron P that is holomorphic over a subpolyhedron Q. It says that the family deforms, with the maps over Q fixed, into a family of holomorphic maps.
 
 **Problem.** Let X be Stein and Y Oka, and give the maps X → Y the topology of uniform convergence on compact sets. Then inclusion of holomorphic into continuous maps is a bijection on path components and an isomorphism on all homotopy groups at each holomorphic base map.
 
@@ -4365,7 +4365,7 @@
 
 **Paper or page:** [From Stein manifolds to Oka manifolds: the h-principle in complex analysis](https://arxiv.org/abs/2509.21197v1). It says: “the inclusion of the space of holomorphic maps X → Y in the space of continuous maps”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Oka maps compose and pull back
 
@@ -4373,7 +4373,7 @@
 
 *True by definition.* MSC 32Q56 (Oka principle and Oka manifolds). arXiv math.CV. Level 4: research.
 
-**Definition.** In Lárusson’s intermediate model structure, an Oka map is a holomorphic map with the right lifting property against every acyclic cofibration. Every commutative square with that cofibration on the left and the map on the right must admit a diagonal filling both triangles.
+**Definition.** In Lárusson’s intermediate model structure, an Oka map is a holomorphic map with the right lifting property against every acyclic cofibration. The acyclic cofibrations are a fixed class of maps that we do not describe here. The property means that every commutative square with such a cofibration on the left and the map on the right has a diagonal lift.
 
 **Problem.** Composites of Oka maps are Oka. A pullback of an Oka map is Oka whenever the fiber product exists as a complex manifold.
 
@@ -4392,9 +4392,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 32Q56 (Oka principle and Oka manifolds), 32Q28. arXiv math.CV. Level 4: research.
 
-**Definition.** A complex manifold Y has the convex approximation property (CAP) if, for every n ≥ 1 and every compact convex K ⊂ ℂⁿ, every holomorphic map from a neighbourhood of K to Y is a uniform limit on K of holomorphic maps ℂⁿ → Y.
+**Definition.** A complex manifold Y has the convex approximation property (CAP) if the following holds for every compact convex set K in every ℂⁿ. Every holomorphic map from a neighbourhood of K to Y is a uniform limit on K of holomorphic maps ℂⁿ → Y.
 
-**Problem.** Let X be a Stein space and Y a manifold with CAP. Then every continuous map X → Y is homotopic to a holomorphic map, and the versions with approximation, interpolation and parameters also hold and are all equivalent.
+**Problem.** For a Stein space X and a manifold Y with CAP, every continuous map X → Y is homotopic to a holomorphic map. The versions of this statement with approximation, interpolation and parameters also hold, and they are all equivalent.
 
 **How the definition helps.** Forstnerič's theorem, quoted above, derives all the global Oka properties from this one local test on convex sets. So, in our own words, a new Oka manifold needs only the convex test. The unit disc lacks CAP, because by Liouville's theorem every holomorphic map from ℂⁿ into it is constant (our own example).
 
@@ -4429,7 +4429,7 @@
 
 *True by definition.* MSC 32Q65 (Pseudoholomorphic curves), 32Q60. arXiv math.SG, math.DG. Level 4: research.
 
-**Definition.** A codimension-two submanifold D of an almost complex manifold is J-complex when J maps its tangent spaces to themselves. Then its normal direction is a complex line, oriented by J. So a J-curve can only cross D in the positive direction.
+**Definition.** A codimension-two submanifold D of an almost complex manifold is J-complex when J maps its tangent spaces to themselves. Then its normal direction is a complex line, oriented by J.
 
 **Problem.** A closed J-holomorphic curve u in class A, not contained in a J-complex hypersurface D, meets D in finitely many points. Each point has positive local intersection number, so A·D ≥ 0, with equality only when u misses D.
 
@@ -4447,11 +4447,11 @@
 
 *True by definition. Confidence: medium.* MSC 32Q65 (Pseudoholomorphic curves), 57K43. arXiv math.SG, math.GT. Level 4: research.
 
-**Definition.** Taming, ω(v,Jv) &gt; 0 for v ≠ 0, is a convex condition on the form. If ω tames J and a closed 2-form ρ has ρ(v,Jv) ≥ 0, then ω + tρ tames J for all t ≥ 0. A taming form is nondegenerate, so ω + tρ is symplectic.
+**Definition.** A 2-form ω tames an almost complex structure J if ω(v,Jv) &gt; 0 for every nonzero tangent vector v.
 
 **Problem.** Let S be an embedded J-holomorphic sphere with S·S ≥ 0 in a symplectic 4-manifold with compatible J. Then for all t ≥ 0 there are symplectic forms taming J in the class \[ω\] + t·PD(S), where PD means Poincaré dual.
 
-**How the definition helps.** Taming is a convex condition, so adding a closed form that is nonnegative on J-complex lines keeps J tamed (our own). Compatibility is not kept, since (ω + tρ)(·,J·) need not be symmetric (our own). The work went into building such a form ρ, Poincaré dual to S and supported near S (our own).
+**How the definition helps.** Taming is a convex condition: if ω tames J and a closed 2-form ρ has ρ(v,Jv) ≥ 0, then ω + tρ tames J for all t ≥ 0 (our own). A closed taming form is nondegenerate, so ω + tρ is symplectic. Compatibility is not kept, since (ω + tρ)(·,J·) need not be symmetric (our own). The work went into building such a form ρ, Poincaré dual to S and supported near S (our own).
 
 **Paper or page:** [Packing Integral Tori in Del Pezzo Surfaces](https://arxiv.org/abs/2308.09334v3). It says: “Then there is a family {ωₜ} of symplectic forms on M, with t &lt; ω(S) when S·S = −1, which all tame J and satisfy \[ωₜ\] = \[ω\] +tPD(S)”
 
@@ -4465,11 +4465,11 @@
 
 *Rules out counterexamples.* MSC 32Q65 (Pseudoholomorphic curves), 57K43. arXiv math.SG, math.GT. Level 4: research.
 
-**Definition.** An embedded J-holomorphic sphere S is regular when its linearized Cauchy–Riemann operator is onto. In a 4-manifold, this depends only on a real Cauchy–Riemann operator on the normal line bundle of S. That bundle has degree S·S.
+**Definition.** An embedded J-holomorphic sphere S is regular when its linearized Cauchy–Riemann operator is onto.
 
 **Problem.** In a symplectic 4-manifold, every embedded J-holomorphic sphere S with S·S ≥ −1 is regular, for every tame J. So such spheres survive every small change of J.
 
-**How the definition helps.** On a line bundle of degree at least −1 over the sphere, a real Cauchy–Riemann operator is onto (our own). A cokernel element would solve an adjoint equation on a bundle of negative degree, and such solutions vanish (our own). The removed case is S·S = −2: the exceptional curve of the resolved A₁ singularity has 2-dimensional cokernel and disappears for generic J (our own).
+**How the definition helps.** In a 4-manifold, regularity of S depends only on a real Cauchy–Riemann operator on the normal line bundle of S, which has degree S·S. On a line bundle of degree at least −1 over the sphere, such an operator is onto (our own). A cokernel element would solve an adjoint equation on a bundle of negative degree, and such solutions vanish (our own). The removed case is S·S = −2: the exceptional curve of the resolved A₁ singularity has 2-dimensional cokernel and disappears for generic J (our own).
 
 **Paper or page:** [Centralizers of Hamiltonian circle actions on rational ruled surfaces](https://arxiv.org/abs/2202.08255v4). It says: “If J ∈ J\_ω is integrable and S is an embedded J-holomorphic sphere with self-intersection number \[S\]·\[S\] ≥ −1, then J is regular for the class \[S\]. In dimension 4, the same conclusion holds without the integrability assumption.”
 
@@ -4491,7 +4491,7 @@
 
 **Wikipedia:** [Frobenius algebra](https://en.wikipedia.org/wiki/Frobenius_algebra). It says: “Commutative, local Frobenius algebras are precisely the zero-dimensional local Gorenstein rings containing their residue field and finite-dimensional over it.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Integral closure preserves Łojasiewicz exponents
 
@@ -4499,11 +4499,11 @@
 
 *True by definition.* MSC 32S05 (Local complex singularities). arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** The Łojasiewicz exponent of a holomorphic ideal with an isolated zero is the supremum, over nonconstant analytic arcs through zero, of the ideal's order on the arc divided by the arc's order. The ideal's order on an arc is the least vanishing order of its elements along it, and the arc's order is the least order of its coordinates.
+**Definition.** The order of a holomorphic ideal on an analytic arc through zero is the least vanishing order of its elements along the arc. The order of the arc is the least vanishing order of its coordinates. The Łojasiewicz exponent of an ideal with an isolated zero is the supremum, over nonconstant arcs, of the first order divided by the second.
 
 **Problem.** The Łojasiewicz exponent of an ideal I with an isolated zero equals that of its integral closure. The closure consists of all h with hᵏ + a₁hᵏ⁻¹ + … + aₖ = 0 for some aⱼ ∈ Iʲ.
 
-**How the definition helps.** By the arc criterion, h lies in the integral closure exactly when its order on every arc is at least the ideal's order, so each arc's order and each ratio stay fixed (our own). Curve selection identifies the supremum with the least α for which the generator norm is at least a positive constant times \|z\|ᵅ (our own).
+**How the definition helps.** By the arc criterion, h lies in the integral closure exactly when its order on every arc is at least the ideal's order (our own). So adding such h changes no order on any arc, and each ratio stays fixed (our own). Curve selection identifies the supremum with the least α for which the generator norm is at least a positive constant times \|z\|ᵅ (our own).
 
 **Paper or page:** [Effective Bertini theorem and formulas for multiplicity and the local Łojasiewicz exponent](https://arxiv.org/abs/2106.10924v1). It says: “the Łojasiewicz exponent ℒ₀(f) is given by”
 
@@ -4517,7 +4517,7 @@
 
 *Rules out counterexamples.* MSC 32S05 (Local complex singularities). arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** A plane germ is convenient if its Newton polygon, the lower boundary of the convex hull of its exponents plus the positive quadrant, meets both axes. It is Newton nondegenerate if, on each compact face, the sum of its terms has no critical point with both coordinates nonzero.
+**Definition.** The Newton polygon of a plane germ is the lower boundary of the convex hull of its exponents plus the positive quadrant. The germ is convenient if the polygon meets both axes. It is Newton nondegenerate if, on each compact face, the sum of its terms has no critical point with both coordinates nonzero.
 
 **Problem.** For a convenient Newton nondegenerate plane germ vanishing at zero, the Milnor number equals twice the area under the polygon minus both intercepts plus one. This number is the dimension of local functions modulo the first derivatives.
 
@@ -4535,11 +4535,11 @@
 
 *True by definition.* MSC 32S05 (Local complex singularities). arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** Take a resolution on which the ideal pulls back to a monomial ideal, and let m and k be the vanishing orders of the ideal and of the Jacobian along each divisor. The multiplier ideal at c &gt; 0 is the set of functions whose pullbacks vanish to order at least ⌊cm⌋ − k along every divisor, so it depends on c only through the rounded values ⌊cm⌋.
+**Definition.** Take a resolution on which the ideal pulls back to a monomial ideal. Along each divisor there, let m be the vanishing order of the ideal and k that of the Jacobian. The multiplier ideal at c &gt; 0 is the set of functions whose pullbacks vanish to order at least ⌊cm⌋ − k along every divisor.
 
 **Problem.** At a point of a complex manifold, the positive numbers where a nonzero holomorphic ideal’s multiplier ideal changes are rational and locally finite.
 
-**How the definition helps.** Each rounded value ⌊cm⌋ stays fixed until cm reaches an integer, which happens only at rational c (our own). Only finitely many divisors lie over a neighbourhood of the point, so only finitely many such values lie in any bounded interval (our own). Change of variables identifies this order test with the usual weighted square-integrability definition (our own).
+**How the definition helps.** The multiplier ideal depends on c only through the values ⌊cm⌋, which change only when cm is an integer, so only at rational c (our own). Only finitely many divisors lie over a neighbourhood of the point, so only finitely many such values lie in any bounded interval (our own). Change of variables identifies this order test with the usual weighted square-integrability definition (our own).
 
 **Wikipedia:** [Multiplier ideal](https://en.wikipedia.org/wiki/Multiplier_ideal). It says: “where the fᵢ are a finite set of local generators of the ideal.”
 
@@ -4553,15 +4553,15 @@
 
 *Rules out counterexamples.* MSC 32S05 (Local complex singularities). arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** A normal complex germ is ℚ-factorial if some positive multiple of each Weil divisor is cut out by one local meromorphic function. A small resolution is a resolution whose exceptional set contains no divisor, so divisors upstairs and downstairs correspond (our own).
+**Definition.** A normal complex germ is ℚ-factorial if some positive multiple of each Weil divisor is cut out by one local meromorphic function. A small resolution is a resolution whose exceptional set contains no divisor.
 
 **Problem.** A singular locally ℚ-factorial normal complex germ has no projective small resolution.
 
-**How the definition helps.** Push a relatively ample divisor down, take a multiple with a local equation, and pull back: the result is that multiple of the ample divisor yet has degree zero on every collapsed curve (our own). Projectivity requires positive degree there, a contradiction (our own). The node xy = zw has a projective small resolution and is not ℚ-factorial (our own).
+**How the definition helps.** Push a relatively ample divisor down and take a multiple with a local equation (our own). Since the resolution is small, its pullback is that multiple of the ample divisor, yet it has degree zero on every collapsed curve (our own). Projectivity requires positive degree there, a contradiction (our own). The node xy = zw has a projective small resolution and is not ℚ-factorial (our own).
 
 **Paper or page:** [On isolated hypersurface singularities: algebra-geometric and symplectic aspects](https://arxiv.org/abs/2405.03475v1). It says: “is locally analytically ℚ-factorial, then X does not admit a small resolution.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normalization quotients control delta jumps
 
@@ -4569,11 +4569,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 32S10 (Invariants of analytic local rings), 32S30. arXiv math.AG, math.CV. Level 4: research.
 
-**Definition.** The delta invariant of a reduced curve germ is the dimension of the holomorphic functions on its normalization, one smooth disc per branch, modulo the functions pulled back from the curve. It counts the independent functions that the branch parametrizations miss.
+**Definition.** The delta invariant of a reduced curve germ is the dimension of a quotient of function spaces. The quotient is the holomorphic functions on the normalization, one smooth disc per branch, modulo the functions pulled back from the curve. It counts the independent functions that the branch parametrizations miss.
 
-**Problem.** Vary the maps from finitely many pointed disks holomorphically in one parameter, keeping their origins at the marked point, with central maps parametrizing distinct branches once each. Then the delta invariant of the nearby image curves is at most its central value.
+**Problem.** Let maps from finitely many pointed disks vary holomorphically in one parameter, with every origin sent to the marked point. If the central maps parametrize distinct branches once each, the delta invariant of nearby image curves at that point is at most its central value.
 
-**How the definition helps.** The quotient definition makes delta the number of functions on fixed disks missing from the image of the parametrization, and such a count can only drop under small changes (our own). Finiteness and control of the nearby branch parametrizations make this precise, and Proposition 25 of the source supplies the bound.
+**How the definition helps.** The definition makes delta the number of independent functions on fixed disks that the parametrization misses. Such a count can only drop under small changes of the maps (our own). Proposition 25 of the source makes this precise by controlling the nearby branch parametrizations.
 
 **Paper or page:** [On Delta for parameterized Curve Singularities](https://arxiv.org/abs/2101.01784v1). It says: “and δℂ(𝒪(Cₛ,0)) ≤ δℂ(𝒪(C₀,0)).”
 
@@ -4605,11 +4605,11 @@
 
 *True by definition.* MSC 32S30 (Deformations of complex singularities; vanishing cycles), 53D45. arXiv math.AG, math.DG. Level 4: research.
 
-**Definition.** Let F(x, t) be a miniversal unfolding of an isolated singularity f, with base M ⊂ ℂ<sup>μ</sup>. Let C be the critical locus where all ∂F/∂xᵢ vanish. The Kodaira–Spencer map sends a tangent vector ∂/∂tⱼ to the function ∂F/∂tⱼ restricted to C.
+**Definition.** A miniversal unfolding of an isolated singularity f is a smallest family F(x, t) with F(x, 0) = f that induces every deformation of f. Its base M is the space of the parameters t, and its critical locus C is where all ∂F/∂xᵢ vanish. The Kodaira–Spencer map sends a tangent vector ∂/∂tⱼ of M to the function ∂F/∂tⱼ restricted to C.
 
-**Problem.** The tangent bundle of the base M carries a commutative, associative product with a unit field. It makes M an F-manifold, and Saito's primitive form makes it a Frobenius manifold.
+**Problem.** The tangent bundle of the base M carries a commutative, associative product with a unit field. With a compatible flat metric, which Saito's primitive form gives, M is a Frobenius manifold.
 
-**How the definition helps.** Miniversality makes the Kodaira–Spencer map an isomorphism from the tangent sheaf to the functions on C (our own). So the product is copied from a commutative ring with unit, and commutativity, associativity and the unit need no further proof (our own). The work moves into the integrability condition of an F-manifold, proved by Hertling and Manin. It also moves into Saito's existence of a primitive form, which gives the flat metric.
+**How the definition helps.** Miniversality makes the Kodaira–Spencer map an isomorphism from the tangent sheaf to the functions on C (our own). So the product is copied from a commutative ring with unit, and commutativity, associativity and the unit need no further proof (our own). The work moves into an integrability condition on the product, proved by Hertling and Manin. It also moves into Saito's existence of a primitive form, which gives the flat metric.
 
 **Wikipedia:** [Frobenius manifold](https://en.wikipedia.org/wiki/Frobenius_manifold). It says: “Namely, the space of miniversal deformations of an isolated singularity has a Frobenius manifold structure.”
 
@@ -4624,15 +4624,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 32S30 (Deformations of complex singularities; vanishing cycles), 32B05. arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** The Tjurina algebra of a hypersurface equation f is the convergent power series modulo f and its first partial derivatives. It is the space of first-order changes f + εg modulo those made by coordinate changes and multiplication by units, and it is finite-dimensional at an isolated singularity (our own).
+**Definition.** The Tjurina algebra of a hypersurface equation f is the convergent power series modulo f and its first partial derivatives. It is the space of first-order changes f + εg modulo those made by coordinate changes and by multiplication by units (our own).
 
 **Problem.** At an isolated complex hypersurface singularity, basis representatives gⱼ of its Tjurina algebra give a semiuniversal deformation f + ∑ tⱼgⱼ = 0. Every local deformation comes from this family by changing parameters, and the family uses the fewest possible parameters.
 
-**How the definition helps.** Each basis vector is one first-order direction that coordinate changes and units cannot remove, so no family with fewer parameters can be versal (our own explanation). The analytic versality theorem shows that these directions suffice for actual families.
+**How the definition helps.** Each basis vector is one first-order direction that coordinate changes and units cannot remove, so a versal family needs one parameter for each (our own explanation). The algebra is finite-dimensional at an isolated singularity, so the basis is finite (our own). The analytic versality theorem shows that these directions suffice for actual families.
 
 **Paper or page:** [Grauert's Approximation Theorem in any Characteristic and Applications](https://arxiv.org/abs/2510.21001v2). It says: “is a semiuniversal (respectively versal) deformation of R.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Vanishing cycles yield reduced cohomology
 
@@ -4640,9 +4640,9 @@
 
 *True by definition.* MSC 32S30 (Deformations of complex singularities; vanishing cycles), 32S55. arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** The unshifted vanishing cycles of a holomorphic function f, with complex coefficients, are the mapping cone of the specialization map from the constant sheaf on the zero fiber to the nearby cycles ψ<sub>f</sub>ℂ. At a point x this map is the inclusion of constants into the cohomology of the Milnor fiber F<sub>x</sub> (our own).
+**Definition.** The nearby cycles ψ<sub>f</sub>ℂ of a holomorphic function f are a complex of sheaves on the zero fiber of f. Its stalk at x computes the cohomology of the Milnor fiber F<sub>x</sub>, the nearby level set of f in a small ball at x (our own). The unshifted vanishing cycles of f are the mapping cone of the specialization map from the constant sheaf ℂ to ψ<sub>f</sub>ℂ.
 
-**Problem.** At each point of the zero fiber of a nonconstant holomorphic function on a connected complex manifold, vanishing cycles give the reduced Milnor fiber cohomology. Both sides use complex coefficients and the same degree.
+**Problem.** Let f be a nonconstant holomorphic function on a connected complex manifold. At each point x of its zero fiber, the stalk cohomology of the unshifted vanishing cycles is the reduced cohomology of F<sub>x</sub>, degree by degree.
 
 **How the definition helps.** The cone of the inclusion of constants into the cochains of F<sub>x</sub> computes the reduced cohomology of F<sub>x</sub> (our own). The nearby-cycle comparison identifies stalks of ψ<sub>f</sub>ℂ with cochains of the Milnor fiber, and specialization sends a scalar to the constant cochain (our own).
 
@@ -4660,11 +4660,11 @@
 
 *True by definition.* MSC 32S40 (Monodromy; relations with differential equations and D-modules (complex-analytic aspects)), 32S05. arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** The Bernstein–Sato polynomial of a nonzero holomorphic germ f is the monic polynomial b(s) of least degree with P(s)fˢ⁺¹ = b(s)fˢ for some holomorphic differential operator P(s) polynomial in s. The equation trades the power fˢ for the more regular power fˢ⁺¹ (our own).
+**Definition.** The Bernstein–Sato polynomial of a nonzero holomorphic germ f is the monic polynomial b(s) of least degree that satisfies P(s)fˢ⁺¹ = b(s)fˢ. Here P(s) is some holomorphic differential operator that is polynomial in s. The equation trades the power fˢ for the more regular power fˢ⁺¹ (our own).
 
-**Problem.** For a nonzero holomorphic germ f, the integral of \|f\|²ˢ against any smooth test density supported compactly near zero extends meromorphically from Re(s) &gt; 0.
+**Problem.** Let f be a nonzero holomorphic germ and take a smooth test density with compact support near zero. The integral of \|f\|²ˢ against it, defined for Re(s) &gt; 0, extends to a meromorphic function of all complex s.
 
-**How the definition helps.** The equation and its complex conjugate write b(s)²\|f\|²ˢ as derivatives of the more convergent \|f\|²⁽ˢ⁺¹⁾ (our own). Integrating by parts onto the test density extends the integral one strip to the left, with poles only at shifted roots of b, and iteration continues it everywhere (our own). Existence of the functional equation is the substantive theorem (our own).
+**How the definition helps.** The equation and its complex conjugate write b(s)²\|f\|²ˢ as derivatives of the more convergent \|f\|²⁽ˢ⁺¹⁾ (our own). Integrating by parts onto the test density extends the integral one strip to the left, with poles only at roots of b (our own). Iteration continues it everywhere, with poles at shifted roots of b (our own). Existence of the functional equation is the substantive theorem (our own).
 
 **Wikipedia:** [Bernstein–Sato polynomial](https://en.wikipedia.org/wiki/Bernstein%E2%80%93Sato_polynomial). It says: “can be analytically continued to a meromorphic distribution-valued function of s by repeatedly using the functional equation”
 
@@ -4678,11 +4678,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 32S55 (Milnor fibration; relations with knot theory). arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** The monodromy zeta function multiplies det(1 − tT) over even fiber cohomology and divides by it over odd cohomology, where T is the return map after one turn around zero. It depends only on the Lefschetz numbers of the powers of T (our own). A log resolution makes the pulled-back function locally a coordinate monomial times a nonvanishing factor.
+**Definition.** The monodromy zeta function of a holomorphic germ uses T, the action on nearby fiber cohomology of the return map after one turn around zero. It multiplies det(1 − tT) over even cohomology degrees and divides by it over odd degrees. A log resolution makes the pulled-back function locally a coordinate monomial times a nonvanishing factor.
 
-**Problem.** In A’Campo’s formula each component of multiplicity m contributes (1 − tᵐ) raised to the Euler characteristic of its part above zero outside other components. Intersections of components contribute no factor.
+**Problem.** In A’Campo’s formula for the zeta function, each component of multiplicity m of the pulled-back zero set contributes a power of (1 − tᵐ). The exponent is the Euler characteristic of the component’s part above the point and outside other components, so intersections contribute no factor.
 
-**How the definition helps.** Where two or more components meet, the monomial model's local fiber is homotopic to a union of positive-dimensional tori that the return map translates or permutes, so every Lefschetz number vanishes (our own). On a single component of multiplicity m, the return map cycles m sheets (our own). A'Campo's theorem assembles these local factors using Euler characteristics (our own).
+**How the definition helps.** The zeta function depends only on the Lefschetz numbers of the powers of T, and these vanish where components meet (our own). There the local fiber of the monomial model is homotopic to a union of positive-dimensional tori, which the return map translates or permutes (our own). On a single component of multiplicity m, the return map cycles m sheets (our own). A’Campo’s theorem assembles these local factors using Euler characteristics (our own).
 
 **Paper or page:** [Geometric monodromies, mixed Hodge numbers of motivic Milnor fibers and Newton polyhedra](https://arxiv.org/abs/2308.09418v3). It says: “Then we have ζₕ,₀(j!ℒ)(t)=1.”
 
@@ -4696,7 +4696,7 @@
 
 *True by definition.* MSC 32S55 (Milnor fibration; relations with knot theory). arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** For a reduced homogeneous polynomial Q of degree d &gt; 0, the global Milnor fiber Q = 1 maps onto the projective complement of Q = 0 by sending each point to its line. This map is a d-sheeted covering whose deck group, the d-th roots of unity acting by multiplication, gives the monodromy.
+**Definition.** The global Milnor fiber of a reduced homogeneous polynomial Q of degree d &gt; 0 is the affine hypersurface Q = 1. Sending each point to its line maps it onto the projective complement of Q = 0, as a d-sheeted covering. The d-th roots of unity act on it by multiplication, and they form the deck group and give the monodromy.
 
 **Problem.** For each character of the roots of unity, its eigenspace in complex fiber cohomology equals the complement cohomology with the corresponding local coefficients. These coefficients are functions on the sheets that transform by that character under pullback.
 
@@ -4716,7 +4716,7 @@
 
 **Definition.** A geometric vanishing cycle is an embedded circle in a smooth complex curve fiber that shrinks to a point in a nearby singular fiber. Curves related by a deformation through embedded circles represent the same cycle.
 
-**Problem.** Around one ordinary node, locally given by xy = t, counterclockwise transport acts by a positive Dehn twist about the geometric vanishing cycle.
+**Problem.** Around one ordinary node, locally given by xy = t, counterclockwise transport acts by a positive Dehn twist about the geometric vanishing cycle. A Dehn twist cuts the surface along the circle and glues it back after one full turn.
 
 **How the definition helps.** The embedded circle specifies the annulus on which to perform the twist (our own). The local model gives one full turn of one boundary relative to the other (our own). For isolated plane curve singularities of fiber genus at least two, the cited lemma gives circles with the same homology class that cannot collapse.
 
@@ -4732,15 +4732,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 32T27 (Geometric and analytic invariants on weakly pseudoconvex boundaries), 32W05. arXiv math.CV, math.AP. Level 4: research.
 
-**Definition.** A boundary has property P in degree one if, for each M &gt; 0, some smooth function with values in \[0,1\] near the boundary has complex Hessian at least M times the identity there.
+**Definition.** The boundary of a domain in ℂⁿ has property P in degree one if the following holds for each M &gt; 0. Some smooth function near the boundary, valued in \[0,1\], has complex Hessian at least M times the identity on the boundary.
 
 **Problem.** A smooth bounded pseudoconvex domain with property P in degree one admits no nonconstant holomorphic map from the unit disc into its boundary.
 
-**How the definition helps.** Along a holomorphic disc in the boundary, the pulled-back weight stays in \[0,1\] but has Laplacian at least a fixed multiple of M on a small disc where the map's derivative is bounded below (our own). For large M the circle mean inequality forces the weight to rise by more than one across that disc, a contradiction (our own).
+**How the definition helps.** Pull the function back along a nonconstant holomorphic disc in the boundary. The pullback stays in \[0,1\], but its Laplacian is at least a fixed multiple of M on a small disc where the derivative of the map is nonzero (our own). For large M the circle mean inequality forces the pullback to rise by more than one across that disc, a contradiction (our own).
 
 **Paper or page:** [The Levi q-core and Property (P in degree q)](https://arxiv.org/abs/2505.17693v1). It says: “Then M satisfies Property (P<sub>q</sub>)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Levi core retains complex boundary manifolds
 
@@ -4748,7 +4748,7 @@
 
 *True by definition.* MSC 32T27 (Geometric and analytic invariants on weakly pseudoconvex boundaries), 32W05. arXiv math.CV. Level 4: research.
 
-**Definition.** The Levi core is what remains of the Levi kernel, the complex tangent directions where the Levi form vanishes, after repeatedly keeping only directions tangent to the closed support of the current distribution. A direction is tangent to a closed set if it kills every smooth function vanishing on the set, and limit stages take intersections.
+**Definition.** The Levi kernel of a boundary is the set of complex tangent directions on which the Levi form vanishes. The Levi core is what remains of this kernel after repeatedly keeping only the directions tangent to the support of what is left. A direction is tangent to this closed set of points if it kills every smooth function vanishing on it, and limit stages take intersections.
 
 **Problem.** On a smooth pseudoconvex boundary, the Levi core contains the holomorphic tangent directions of every positive-dimensional embedded complex submanifold of the boundary.
 
@@ -4766,11 +4766,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 32U05 (Plurisubharmonic functions and generalizations), 14F18. arXiv math.CV, math.AG. Level 4: research.
 
-**Definition.** The complex singularity exponent of a plurisubharmonic function φ (upper semicontinuous and subharmonic on complex lines) at x is the supremum of c ≥ 0 for which exp(−2cφ) is integrable near x.
+**Definition.** A plurisubharmonic function φ is upper semicontinuous and subharmonic on complex lines. Its complex singularity exponent at x is the supremum of c ≥ 0 for which exp(−2cφ) is integrable near x.
 
 **Problem.** For each c &gt; 0, the points with exponent at most c form an analytic set. This means holomorphic equations cut out the set locally.
 
-**How the definition helps.** By strong openness, the exponent at x is at most c exactly when exp(−2cφ) is not integrable at x, that is, when the constant 1 is not in the multiplier ideal of cφ (our own). Coherence gives finitely many local holomorphic generators of that ideal, and their common zeros cut out the set.
+**How the definition helps.** By the strong openness theorem, the exponent at x is at most c exactly when exp(−2cφ) is not integrable near x (our own). That means the constant 1 is not in the multiplier ideal of cφ, the holomorphic germs g with \|g\|² exp(−2cφ) integrable. Nadel’s coherence theorem gives finitely many local holomorphic generators of that ideal, and their common zeros cut out the set.
 
 **Paper or page:** [Analyticity theorems for parameter-dependent plurisubharmonic functions](https://arxiv.org/abs/2405.07786v1). It says: “\\{  z \\in \\Omega ; c<sub>z</sub> (\\varphi ) \\leq c \\}  = \\{  z \\in \\Omega ; e<sup>- 2 c \\varphi </sup> \\notin L<sup>1\_{\\emph{loc}</sup>, z} \\}  = \\bigcap \_{f \\in \\bigcup <sub>c' &gt; c</sub> \\mathcal{H}<sub>\\Omega </sub> (c' \\varphi )} f<sup>- 1</sup> (0)”
 
@@ -4785,11 +4785,11 @@
 
 *True by definition.* MSC 32U05 (Plurisubharmonic functions and generalizations). arXiv math.CV. Level 4: research.
 
-**Definition.** For φ plurisubharmonic near 0 in ℂⁿ (upper semicontinuous, with the disk mean inequality on complex lines) and t &gt; −n, the weighted exponent c(t) is the supremum of c ≥ 0 for which \|z\|²ᵗ exp(−2cφ) is integrable near 0.
+**Definition.** Let φ be plurisubharmonic near 0 in ℂⁿ, that is, upper semicontinuous with the disk mean inequality on complex lines. For t &gt; −n, the weighted singularity exponent c(t) is the supremum of c ≥ 0 for which \|z\|²ᵗ exp(−2cφ) is integrable near 0.
 
 **Problem.** The weighted singularity exponent c(t) is nondecreasing and concave on t &gt; −n, allowing the value +∞.
 
-**How the definition helps.** Hölder's inequality makes the geometric mean of two integrable integrands integrable, so the pairs (t, c) with \|z\|²ᵗ exp(−2cφ) integrable form a convex set whose upper boundary is c(t) (our own). Increasing t decreases \|z\|²ᵗ inside the unit ball, so c(t) is nondecreasing.
+**How the definition helps.** Hölder’s inequality makes a weighted geometric mean of two integrable functions integrable (our own). So the pairs (t, c) with \|z\|²ᵗ exp(−2cφ) integrable form a convex set, and its upper boundary c(t) is concave (our own). Increasing t decreases \|z\|²ᵗ inside the unit ball, so c(t) is nondecreasing.
 
 **Paper or page:** [Singularity invariants of plurisubharmonic functions and complex spaces](https://arxiv.org/abs/2304.02238). It says: “is concave and increasing.”
 
@@ -4803,15 +4803,15 @@
 
 *True by definition.* MSC 32U05 (Plurisubharmonic functions and generalizations). arXiv math.CV. Level 4: research.
 
-**Definition.** An upper semicontinuous function on a domain in ℂⁿ is q-plurisubharmonic, for an integer 0 ≤ q &lt; n, if it obeys affine comparison on every complex affine (q + 1)-plane. That is, on each closed ball in such a plane inside the domain, any real affine function above it on the boundary sphere stays above it on the whole ball.
+**Definition.** A q-plurisubharmonic function, for 0 ≤ q &lt; n, is an upper semicontinuous function u on a domain in ℂⁿ with this comparison property. On each closed ball of a complex affine (q+1)-plane in the domain, a pluriharmonic function above u on the boundary sphere stays above u inside. A pluriharmonic function is locally the real part of a holomorphic function.
 
 **Problem.** Take a nonempty bounded open set in ℂⁿ and an integer q between zero and n − 1 inclusive. A q-plurisubharmonic function there, upper semicontinuous on the closure, attains its maximum on the boundary.
 
-**How the definition helps.** Affine comparison rules out a strict interior peak even without derivatives. In our own proof, if an interior value beat every boundary value, adding a small multiple of \|z\|² keeps the gap and gives a strict interior maximum. A slightly lowered tangent affine function then lies above the function on a small sphere in a test plane but below it at the center, contradicting comparison.
+**How the definition helps.** Affine functions are pluriharmonic, so the comparison property rules out a strict interior peak (our own). If an interior value beat every boundary value, adding a small multiple of \|z\|² would keep the gap and give an interior maximum point p (our own). A slightly lowered affine function would then lie above u on a small sphere around p in a test plane, but below u at p (our own). This contradicts the comparison property.
 
 **Paper or page:** [On rigid q-plurisubharmonic functions and q-pseudoconvex tube domains in ℂⁿ](https://arxiv.org/abs/2510.05009v2). It says: “Then any function $u$ which is upper semi-continuous on $\\overline{\\Omega }$ and $q$-plurisubharmonic on $\\Omega $ fulfills\\\[ \\max \\{ \\psi (z) : z \\in \\overline{\\Omega }\\} = \\max \\{ \\psi (z) : z \\in \\partial \\Omega \\} . \\\]”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Complete poles make holes removable
 
@@ -4819,7 +4819,7 @@
 
 *Rules out counterexamples.* MSC 32U30 (Removable sets in pluripotential theory), 32U05. arXiv math.CV. Level 4: research.
 
-**Definition.** A compact set is complete pluripolar if it is exactly the set where one plurisubharmonic function, upper semicontinuous with the disk mean inequality on complex lines, equals −∞, with the function finite somewhere.
+**Definition.** A plurisubharmonic function is upper semicontinuous and satisfies the disk mean inequality on complex lines. A compact set is complete pluripolar if it is exactly the set where one plurisubharmonic function, finite somewhere, equals −∞.
 
 **Problem.** In a domain in ℂⁿ with n ≥ 2, every plurisubharmonic function outside a compact complete pluripolar set extends uniquely across it.
 
@@ -4837,11 +4837,11 @@
 
 *Rules out counterexamples.* MSC 32U35 (Plurisubharmonic extremal functions, pluricomplex Green functions), 32U05. arXiv math.CV. Level 4: research.
 
-**Definition.** On a compact connected Kähler manifold with form ω, the extremal envelope of a set E is the supremum of ω-potentials, functions that become plurisubharmonic after adding a local potential for ω, that are at most zero on E. E is nonpluripolar if it does not lie locally in the −∞ set of plurisubharmonic functions finite somewhere, and then the constraint on E bounds the family above (our own).
+**Definition.** On a compact connected Kähler manifold with form ω, an ω-potential is a function that becomes plurisubharmonic after adding a local potential for ω. The extremal envelope of a set E is the supremum of the ω-potentials that are at most zero on E. E is nonpluripolar if it does not lie locally in the −∞ set of a plurisubharmonic function finite somewhere.
 
 **Problem.** For a nonpluripolar Borel set E, the upper limit of nearby envelope values defines an ω-potential everywhere.
 
-**How the definition helps.** Nonpluripolarity bounds the family above, so the upper-envelope theorem makes its regularized supremum an ω-potential. In our own counterexample on the projective line, a potential with a logarithmic pole at the point E still satisfies the constraint after adding any constant, so the supremum is infinite elsewhere.
+**How the definition helps.** Nonpluripolarity of E bounds the family above (our own). So the upper-envelope theorem makes its regularized supremum an ω-potential. Our own counterexample is on the projective line, with E a point. A potential with a logarithmic pole at E satisfies the constraint after adding any constant, so the supremum is infinite elsewhere (our own).
 
 **Wikipedia:** [Pluripolar set](https://en.wikipedia.org/wiki/Pluripolar_set). It says: “A pluripolar set is any subset of a complete pluripolar set.”
 
@@ -4857,11 +4857,11 @@
 
 *True by definition.* MSC 32U35 (Plurisubharmonic extremal functions, pluricomplex Green functions), 32U05. arXiv math.CV. Level 4: research.
 
-**Definition.** On a compact connected Kähler manifold with Kähler form ω, the extremal function V of E is the supremum of all ω-potentials, functions that become plurisubharmonic after adding a local potential for ω, that are at most zero on E.
+**Definition.** On a compact connected Kähler manifold with Kähler form ω, an ω-potential is a function that becomes plurisubharmonic after adding a local potential for ω. The extremal function V of a set E is the supremum of all ω-potentials that are at most zero on E.
 
 **Problem.** For nonempty open E, V equals its upper semicontinuous regularization, the upper limit of nearby values.
 
-**How the definition helps.** Openness keeps the upper limit at most zero throughout E. In our own proof, the envelope theorem makes the regularized supremum admissible, since the open constraint bounds the family above. It therefore belongs to the original family and cannot exceed its supremum.
+**How the definition helps.** Openness keeps the upper limit of V at most zero throughout E. In our own proof, the open constraint bounds the family above, so the envelope theorem makes the regularized supremum an ω-potential. It therefore belongs to the original family and cannot exceed its supremum.
 
 **Paper or page:** [Regularity of the Siciak-Zaharjuta extremal function on compact Kähler manifolds](https://arxiv.org/abs/2305.04171). It says: “If E is an open subset, then V(E) = V\*(E).”
 
@@ -4875,11 +4875,11 @@
 
 *True by definition.* MSC 32U35 (Plurisubharmonic extremal functions, pluricomplex Green functions), 31C15. arXiv math.CV. Level 4: research.
 
-**Definition.** On a compact Kähler manifold with Kähler form ω, call u admissible if u + h is plurisubharmonic for each smooth local potential h of ω. A polar set lies in the −∞ set of an admissible function that is not identically −∞.
+**Definition.** On a compact Kähler manifold with Kähler form ω, a function is admissible if adding any smooth local potential of ω makes it plurisubharmonic. A polar set lies in the −∞ set of an admissible function that is not identically −∞.
 
 **Problem.** Take the supremum of admissible functions nonpositive on E, then replace each value by the limit of the suprema on shrinking neighborhoods. Adding a polar set to E leaves this corrected supremum unchanged.
 
-**How the definition helps.** A tiny multiple of a polar witness enforces the extra constraint on the polar set while barely changing a competitor (our own). In our own proof, each mixture (1 − ε)u + εw, with w a nonpositive admissible function equal to −∞ on the polar set, satisfies both constraints and tends to u almost everywhere as ε → 0. Submean inequalities recover u from its essential local upper limits, so the corrected envelope for both constraints dominates u, and inclusion gives the reverse.
+**How the definition helps.** A tiny multiple of a polar witness enforces the extra constraint on the polar set while barely changing a competitor (our own). Let w be a nonpositive admissible function equal to −∞ on the polar set, and let u be admissible and nonpositive on E. In our own proof, each mixture (1 − ε)u + εw satisfies both constraints and tends to u almost everywhere as ε → 0. Submean inequalities recover u from its essential local upper limits, so the corrected supremum for both constraints dominates u, and inclusion gives the reverse.
 
 **Paper or page:** [Polar sets for m-subharmonic functions on compact Hermitian manifolds](https://arxiv.org/abs/2511.01159). It says: “Let E ⊂ X and P be a m-polar set. Then, V₍E ∪ P₎⋆ = V₍E₎⋆.”
 
@@ -4893,15 +4893,15 @@
 
 *True by definition.* MSC 32U40 (Currents). arXiv math.CV. Level 4: research.
 
-**Definition.** A closed positive (1,1)-current has analytic singularities if its local potentials are c log(∑ \|fⱼ\|²) + h with c &gt; 0, holomorphic fⱼ and smooth h, so it is smooth off the common zero set of the fⱼ. Its nonpluripolar restriction keeps the current off that set and gives the set zero mass.
+**Definition.** A closed positive (1,1)-current has analytic singularities if its local potentials are c log(∑\|fⱼ\|²) + h, with c &gt; 0, holomorphic fⱼ and smooth h. The current is then smooth off the common zero set of the fⱼ. Its nonpluripolar restriction keeps the current off that set and gives the set zero mass.
 
-**Problem.** For a closed positive current of type (1, 1) with analytic singularities, this restriction is its absolutely continuous part. It is again closed and positive.
+**Problem.** For a closed positive (1,1)-current with analytic singularities, the nonpluripolar restriction is its absolutely continuous part. It is again closed and positive.
 
-**How the definition helps.** Off the common zero set the current is smooth, and the set has volume zero, so extension by zero gives exactly the part absolutely continuous with respect to volume (our own). The extension theorem for positive closed currents shows that this part stays closed.
+**How the definition helps.** The current is smooth off the common zero set, and that set has volume zero (our own). So extension by zero gives exactly the part that is absolutely continuous with respect to volume (our own). The extension theorem for positive closed currents shows that this part stays closed.
 
 **Paper or page:** [Definitions of the volume of a big cohomology class](https://arxiv.org/abs/2506.09486v1). It says: “If $T$ is a closed positive $(1,1)$-current with analytic singularities along $A\\subset X$, then $T<sub>ac</sub> =1<sub>X\\setminus A</sub>T$.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Pluripolar cutoffs preserve closedness
 
@@ -4909,11 +4909,11 @@
 
 *Rules out counterexamples.* MSC 32U40 (Currents), 32U05. arXiv math.CV. Level 4: research.
 
-**Definition.** A closed set is locally complete pluripolar if near every point it is exactly the −∞ set of a plurisubharmonic function finite somewhere there. That function yields cutoffs that approach the set with controlled derivatives (our own).
+**Definition.** A plurisubharmonic function is upper semicontinuous and subharmonic on complex lines. A closed set is locally complete pluripolar if near every point it is exactly the −∞ set of a plurisubharmonic function finite somewhere there.
 
-**Problem.** Consider a closed positive current outside a closed complete pluripolar set, with locally finite mass near that set. Extending its coefficients by zero preserves closedness.
+**Problem.** Let a closed positive current be defined outside a closed locally complete pluripolar set, with locally finite mass near that set. Then its extension by zero is closed.
 
-**How the definition helps.** The defining function supplies cutoffs that approach the hole while controlling their derivatives. In our own account, El Mir uses positivity and finite mass to show that no boundary term survives. In ℂ² the standard Kähler form on one side of a real hyperplane acquires a boundary term when extended by zero.
+**How the definition helps.** The defining function supplies cutoffs that approach the set while controlling their derivatives (our own). In our own account, El Mir uses positivity and finite mass to show that no boundary term survives. In ℂ² the standard Kähler form on one side of a real hyperplane acquires a boundary term when extended by zero.
 
 **Wikipedia:** [Skoda–El Mir theorem](https://en.wikipedia.org/wiki/Skoda%E2%80%93El_Mir_theorem). It says: “Then the trivial extension of Θ to X is closed on X.”
 
@@ -4929,13 +4929,13 @@
 
 **Definition.** For a positive closed (1,1)-current T and an irreducible analytic hypersurface H, restrict each coefficient measure of T to H. The divisorial coefficient of T along H is the unique number a such that this restriction equals a times integration over H.
 
-**Problem.** For two such currents on a complex manifold, their coefficients on any fixed irreducible hypersurface add.
+**Problem.** For two positive closed (1,1)-currents on a complex manifold, the divisorial coefficient of their sum along H is the sum of their divisorial coefficients.
 
 **How the definition helps.** Restriction to H is linear in the current, so the multiples of integration over H add (our own proof). The comparison theorem identifies each multiple with the generic Lelong number, so no density needs to be computed directly.
 
 **Paper or page:** [On the Canonical Bundle Formula and Adjunction for Generalized Kaehler Pairs](https://arxiv.org/abs/2404.12007v1). It says: “χ₍A₎T = ν(T, A)\[A\], where ν(T, A) is the generic Lelong number of T along A.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Green operator separates harmonic forms
 
@@ -4943,7 +4943,7 @@
 
 *True by definition.* MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.CV, math.DG. Level 4: research.
 
-**Definition.** When the Kohn Laplacian □<sub>b</sub>, the self-adjoint Laplacian of the tangential Cauchy–Riemann complex, has closed range, the complex Green operator inverts it on the orthogonal complement of its kernel and is zero on the kernel. The kernel consists of the harmonic forms.
+**Definition.** The Kohn Laplacian □<sub>b</sub> is the self-adjoint Laplacian of the tangential Cauchy–Riemann complex, and its kernel consists of the harmonic forms. When □<sub>b</sub> has closed range, the complex Green operator inverts it on the orthogonal complement of the kernel and is zero on the kernel.
 
 **Problem.** Applying the Green operator then the Laplacian subtracts the orthogonal projection onto harmonic forms from any square-integrable form. The reverse order gives the same result on the Laplacian’s domain.
 
@@ -4961,11 +4961,11 @@
 
 *Rules out counterexamples.* MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.CV, math.DG. Level 4: research.
 
-**Definition.** The Levi form of a smooth real hypersurface at a point is the complex Hessian of a defining function on complex tangent directions, the tangent vectors v with iv also tangent. It has mixed signature when it has both a positive and a negative eigenvalue, so each sign of the conormal direction sees a negative eigenvalue (our own).
+**Definition.** The complex tangent directions of a smooth real hypersurface are the tangent vectors v with iv also tangent. The Levi form at a point is the complex Hessian of a defining function, restricted to these directions. It has mixed signature when it has both a positive and a negative eigenvalue.
 
 **Problem.** Where the Levi form has mixed signature, every distribution satisfying the tangential Cauchy–Riemann equations is locally a smooth function.
 
-**How the definition helps.** The tangential equations confine the possible singular directions of a solution to the conormal line, the covectors vanishing on complex tangents (our own deduction). Mixed signature gives a negative eigenvalue for each sign of the conormal, and the cited regularity theorem excludes every such direction. On the sphere, where the Levi form is definite, the boundary value of 1/(1 − z₁) is a singular solution.
+**How the definition helps.** The tangential equations confine the possible singular directions of a solution to the conormal line, the covectors vanishing on complex tangents (our own deduction). Changing the sign of the conormal changes the sign of the Levi form, so mixed signature gives each sign a negative eigenvalue (our own). The cited regularity theorem excludes every conormal direction that sees a negative eigenvalue. On the sphere, where the Levi form is definite, the boundary value of 1/(1 − z₁) is a singular solution.
 
 **Paper or page:** [Regularity of infinitesimal automorphisms of involutive structures](https://arxiv.org/abs/2506.24105). It says: “the Levi form in σ has one negative eigenvalue”
 
@@ -4979,11 +4979,11 @@
 
 *Rules out counterexamples.* MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.CV, math.DG. Level 4: research.
 
-**Definition.** A Cauchy–Riemann map between real hypersurfaces carries complex tangents to complex tangents complex-linearly. It is transverse at a point when its derivative sends the real direction outside the complex tangents outside the target's complex tangents, and then it pulls the target Levi form back to a nonzero multiple of the source Levi form (our own).
+**Definition.** A Cauchy–Riemann map between real hypersurfaces has a derivative that carries complex tangents to complex tangents complex-linearly. The map is transverse at a point if its derivative sends some tangent vector there outside the complex tangents of the target.
 
 **Problem.** Suppose the source Levi form is positive definite and the target Levi form is positive semidefinite for suitable defining functions. A twice continuously differentiable Cauchy–Riemann map has injective derivative wherever it is transverse.
 
-**How the definition helps.** Transversality makes the pulled-back target Levi form a nonzero multiple of the definite source form, so no complex tangent vector lies in the kernel of the derivative (our own argument). Transversality also excludes kernel vectors outside the complex tangents. A constant map illustrates failure without transversality.
+**How the definition helps.** Transversality makes the pulled-back target Levi form a nonzero multiple of the source Levi form (our own). The source form is definite, so no nonzero complex tangent vector lies in the kernel of the derivative (our own argument). Transversality also excludes kernel vectors outside the complex tangents. A constant map illustrates failure without transversality.
 
 **Paper or page:** [Regularity of CR maps into uniformly pseudoconvex hypersurfaces and applications to proper holomorphic maps](https://arxiv.org/abs/2302.14016). It says: “Then h is an immersion”
 
@@ -4997,11 +4997,11 @@
 
 *Rules out counterexamples.* MSC 32V05 (CR structures, CR operators, and generalizations). arXiv math.CV, math.DG. Level 4: research.
 
-**Definition.** A real hypersurface is Levi-nondegenerate when the complex Hessian of a defining function, restricted to complex tangent vectors, has zero kernel. This rules out flat directions such as those of Im w = 0, where symmetries can vary freely in higher order (our own).
+**Definition.** A real hypersurface is Levi-nondegenerate when the complex Hessian of a defining function, restricted to complex tangent vectors, has zero kernel.
 
-**Problem.** Two local biholomorphic symmetries of a Levi-nondegenerate real analytic hypersurface in ℂⁿ, n ≥ 2, agree near a fixed point if their two-jets, the values and first and second derivatives, agree there.
+**Problem.** Let two local biholomorphic symmetries of a Levi-nondegenerate real analytic hypersurface in ℂⁿ, n ≥ 2, be defined near a point. They agree near the point if their two-jets there, the values and first and second derivatives, agree.
 
-**How the definition helps.** The two-jet records all freedom left by the Chern–Moser normal coordinates, and their normalization theorem fixes the higher coefficients once it agrees (our own explanation). On the Levi-flat hypersurface Im w = 0 in ℂ², the symmetry (z,w) ↦ (z + z³, w) shares the identity's two-jet.
+**How the definition helps.** The two-jet records all freedom left by the Chern–Moser normal coordinates, and their normalization theorem fixes the higher coefficients once it agrees (our own explanation). On the Levi-flat hypersurface Im w = 0 in ℂ², the symmetry (z,w) ↦ (z + z³, w) shares the two-jet of the identity (our own).
 
 **Paper or page:** [New examples of CR submanifolds for the 2-jet determination problem](https://arxiv.org/abs/2506.21221). It says: “is uniquely determined by its 2-jet.”
 
@@ -5033,11 +5033,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 32V35 (Finite-type conditions on CR manifolds), 32W05. arXiv math.CV, math.AP. Level 4: research.
 
-**Definition.** The D'Angelo one-type at a boundary point p is the supremum, over nonconstant holomorphic curves γ through p, of the vanishing order of ρ ∘ γ divided by the vanishing order of γ − p, for a defining function ρ. A curve with ρ ∘ γ ≡ 0 contributes infinity. Finite type means this supremum is finite, so normalized contact is bounded over all curves at once.
+**Definition.** The D'Angelo one-type at a boundary point p, for a defining function ρ, is a supremum over nonconstant holomorphic curves γ through p. Each curve contributes its normalized contact, the vanishing order of ρ∘γ divided by that of γ − p, which is infinite when ρ∘γ ≡ 0. Finite type means this supremum is finite.
 
 **Problem.** Suppose the boundary is pseudoconvex near p, meaning its complex Hessian is nonnegative on complex tangents for a defining function negative inside. Finite one-type at p gives a local subelliptic estimate for the ∂̄-Neumann problem on (0,1)-forms.
 
-**How the definition helps.** Finite one-type caps normalized contact, excluding the arbitrarily flat curves that obstruct any derivative gain (our own comparison). Catlin's theorem then bounds a squared Sobolev norm of positive order by the energies of ∂̄ and its adjoint plus the squared L² norm, for forms supported near p that satisfy the adjoint boundary condition.
+**How the definition helps.** Finite one-type caps normalized contact, excluding the arbitrarily flat curves that obstruct any derivative gain (our own comparison). Catlin's theorem then gives the estimate for forms supported near p that satisfy the adjoint boundary condition. It bounds a squared Sobolev norm of positive order by the energies of ∂̄ and its adjoint plus the squared L² norm.
 
 **Paper or page:** [The asymptotic behavior of the Bergman kernel on pseudoconvex model domains](https://arxiv.org/abs/2308.08249). It says: “∂Ωꜰ is of finite type at 0 (i.e., Δ₁(∂Ωꜰ,0) &lt; ∞)”
 
@@ -5051,9 +5051,9 @@
 
 *Rules out counterexamples.* MSC 32V35 (Finite-type conditions on CR manifolds), 32V05. arXiv math.CV, math.DG. Level 4: research.
 
-**Definition.** A real analytic hypersurface ρ = 0 in ℂⁿ is finitely nondegenerate at a point if the vector of complex derivatives ∂ρ/∂zⱼ and its repeated derivatives along antiholomorphic tangent fields span ℂⁿ there after finitely many orders. Then finitely many derivatives of a mapping identity give enough equations to solve for every component of the map (our own).
+**Definition.** A real analytic hypersurface ρ = 0 in ℂⁿ is finitely nondegenerate at a point if finitely many of the following vectors span ℂⁿ there. They are the vector of complex derivatives ∂ρ/∂zⱼ and its repeated derivatives along antiholomorphic tangent fields.
 
-**Problem.** Let an invertible formal map fixing zero carry one real analytic hypersurface germ in ℂⁿ, n ≥ 2, to another, sending one defining equation to the other up to an invertible factor. If the source is finitely nondegenerate at zero, the map converges.
+**Problem.** Let an invertible formal power series map fixing zero carry one real analytic hypersurface germ in ℂⁿ to another, as an identity of formal series. If n ≥ 2 and the source is finitely nondegenerate at zero, the map converges.
 
 **How the definition helps.** Finite nondegeneracy supplies independent equations for every target coordinate after differentiation of the mapping identity (our own explanation). The convergence theorem of Baouendi, Ebenfelt, and Rothschild turns this rank condition into an actual holomorphic map. On Im w=0 in ℂ², any invertible divergent series in z alone can replace z while w stays fixed.
 
@@ -5069,7 +5069,7 @@
 
 *Rules out counterexamples.* MSC 32V35 (Finite-type conditions on CR manifolds), 32T25. arXiv math.CV. Level 4: research.
 
-**Definition.** The D'Angelo type at p is the supremum, over nonconstant holomorphic curve germs through p, of their contact order with a local boundary equation divided by their multiplicity, the least vanishing order of their coordinates minus p. Regular type takes the same supremum over curves with nonzero derivative only.
+**Definition.** The D'Angelo type at a boundary point p is a supremum over nonconstant holomorphic curve germs through p. Each curve contributes its contact order with a local boundary equation divided by its multiplicity, the vanishing order of the curve minus p. Regular type takes the same supremum over curves with nonzero derivative only.
 
 **Problem.** On a smooth bounded pseudoconvex domain, the ∂̄-Neumann problem on (0,1)-forms gains a positive fraction of a derivative locally exactly at finite D’Angelo type points.
 
@@ -5089,7 +5089,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 32W05 (∂̄ and ∂̄-Neumann operators). arXiv math.CV, math.AP. Level 4: research.
 
-**Definition.** A boundary has property P in degree q if, for each M &gt; 0, some smooth function with values in \[0,1\] on a boundary neighbourhood has complex Hessian whose every sum of q eigenvalues is at least M there.
+**Definition.** The boundary of a domain in ℂⁿ has property P in degree q if the following holds for each M &gt; 0. Some smooth function near the boundary, valued in \[0,1\], has complex Hessian whose every sum of q eigenvalues is at least M on the boundary.
 
 **Problem.** On a smooth bounded pseudoconvex domain in ℂⁿ, property P makes the ∂̄-Neumann inverse compact in degree q, for 1 ≤ q ≤ n. Pseudoconvexity means the boundary has nonnegative curvature along its complex tangents.
 
@@ -5107,7 +5107,7 @@
 
 *True by definition.* MSC 32W20 (Complex Monge-Ampère operators). arXiv math.CV. Level 4: research.
 
-**Definition.** On a compact Kähler n-manifold, the Monge–Ampère energy E is the function on smooth ω-potentials u (those with ω + ddᶜu &gt; 0) with E(0) = 0 whose derivative in each direction h is ∫ h(ω + ddᶜu)ⁿ.
+**Definition.** On a compact Kähler n-manifold with form ω, a smooth ω-potential is a smooth function u with ω + ddᶜu &gt; 0. The Monge–Ampère energy E is the function on these potentials with E(0) = 0 and derivative ∫ h(ω + ddᶜu)ⁿ at u in direction h.
 
 **Problem.** For a smooth ω-potential τ, take ω + ddᶜτ as the new background form. Then the new energy at each admissible φ equals E(φ + τ) − E(τ).
 
@@ -5125,11 +5125,11 @@
 
 *Rules out counterexamples.* MSC 32W20 (Complex Monge-Ampère operators). arXiv math.CV. Level 4: research.
 
-**Definition.** An ω-plurisubharmonic potential u on a compact Kähler n-fold has full mass when its nonpluripolar Monge–Ampère measure, the increasing limit of (ω + ddᶜ max(u,−j))ⁿ on {u &gt; −j}, has the largest possible total mass ∫ ωⁿ.
+**Definition.** On a compact Kähler n-fold with form ω, an ω-plurisubharmonic potential is an upper semicontinuous function u with ω + ddᶜu ≥ 0. Its nonpluripolar Monge–Ampère measure is the increasing limit of (ω + ddᶜ max(u,−j))ⁿ restricted to {u &gt; −j}. The potential has full mass when this measure has the largest possible total mass, ∫ ωⁿ.
 
 **Problem.** For full mass potentials u and v, if u ≤ v almost everywhere for the measure of v, then u ≤ v everywhere.
 
-**How the definition helps.** Full mass stops the measure of v from losing mass to pole sets, so the test is not empty, and the comparison theorem applies. For our own counterexample, on projective space take v as the logarithm of the Fubini–Study norm of a hyperplane section, normalized so that ω + ddᶜv is integration over the hyperplane. Its nonpluripolar measure is zero, so u = 0 passes the empty test although u ≤ v fails.
+**How the definition helps.** Full mass stops the measure of v from losing mass to pole sets, so the test is not empty, and the comparison theorem applies. Our own counterexample is on projective space. Take v as the logarithm of the Fubini–Study norm of a hyperplane section, normalized so that ω + ddᶜv is integration over the hyperplane. Its nonpluripolar measure is zero, so u = 0 passes the empty test although u ≤ v fails.
 
 **Paper or page:** [Generalized Monge-Ampère capacities](https://arxiv.org/abs/1402.2497). It says: “If u, v ∈ ℰ(X,ω) such that u ≤ v MA(v)-almost everywhere then u ≤ v on X.”
 
@@ -5143,11 +5143,11 @@
 
 *True by definition.* MSC 32W20 (Complex Monge-Ampère operators). arXiv math.CV. Level 4: research.
 
-**Definition.** A weak geodesic on a compact Kähler manifold X with form ω is a rotation-invariant potential U on X times an annulus whose corrected Hessian ω + ddᶜU is nonnegative with zero top power. The Monge–Ampère energy has derivative ∫ h(ω + ddᶜu)ⁿ in direction h, so its complex Hessian along the annulus is the integral over X of (ω + ddᶜU)ⁿ⁺¹ (our own).
+**Definition.** A weak geodesic on a compact Kähler n-manifold X with form ω is a rotation-invariant function U on X times an annulus. Its corrected Hessian ω + ddᶜU is nonnegative, and the top power (ω + ddᶜU)ⁿ⁺¹ is zero. The Monge–Ampère energy is the function of potentials u on X whose derivative in each direction h is ∫ h(ω + ddᶜu)ⁿ.
 
 **Problem.** Along a continuous weak geodesic between bounded potentials, the Monge–Ampère energy is affine in the logarithm of the annulus radius.
 
-**How the definition helps.** The geodesic sets to zero the measure that gives the complex Hessian of the energy along the annulus, so the energy is harmonic there (our own). Rotation invariance then makes it affine in log radius (our own). The work lies in this Hessian formula for bounded continuous potentials.
+**How the definition helps.** The complex Hessian of the energy along the annulus is the integral over X of (ω + ddᶜU)ⁿ⁺¹ (our own). A geodesic makes this measure zero, so the energy is harmonic on the annulus (our own). Rotation invariance then makes it affine in log radius (our own). The work lies in this Hessian formula for bounded continuous potentials.
 
 **nLab:** [Kähler potential](https://ncatlab.org/nlab/show/K%C3%A4hler+potential). It says: “On a Kähler manifold the Kähler form ω can locally be written as ω = √−1 ∂∂̄K”
 
@@ -5163,9 +5163,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 32W20 (Complex Monge-Ampère operators). arXiv math.CV. Level 4: research.
 
-**Definition.** On a bounded hyperconvex domain, one with a negative continuous plurisubharmonic exhaustion, Cegrell’s class consists of the nonpositive plurisubharmonic functions that are, near each point, decreasing limits of bounded plurisubharmonic functions with zero boundary values and uniformly bounded total Monge–Ampère mass.
+**Definition.** A bounded hyperconvex domain is one with a negative continuous plurisubharmonic exhaustion. On it, a test function is a bounded plurisubharmonic function with zero boundary values and finite total Monge–Ampère mass. Cegrell’s class consists of the nonpositive plurisubharmonic functions that are, near each point, decreasing limits of test functions with uniformly bounded mass.
 
-**Problem.** For a function in Cegrell’s class, these approximations define a unique local Monge–Ampère measure. Their measures converge to it when integrated against continuous functions supported on compact subsets of the neighborhood.
+**Problem.** For a function in Cegrell’s class, the approximating test functions define a unique local Monge–Ampère measure. Their measures converge to it when integrated against continuous functions supported on compact subsets of the neighborhood.
 
 **How the definition helps.** The mass bound lets the measures of the approximations have a limit even where the function is −∞. In our own account, bounded mass gives weak limits along subsequences. Cegrell’s comparison estimates show that every allowed approximation gives the same limit.
 
@@ -5181,7 +5181,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 32W20 (Complex Monge-Ampère operators). arXiv math.CV. Level 4: research.
 
-**Definition.** The envelope of a continuous function h on a compact Kähler manifold with form θ is the upper semicontinuous regularization of the supremum of all θ-potentials lying below h. A θ-potential is a function that becomes plurisubharmonic after adding a local potential of θ.
+**Definition.** A θ-potential on a compact Kähler manifold with form θ is a function that becomes plurisubharmonic after adding a local potential of θ. The envelope of a continuous function h is the upper semicontinuous regularization of the supremum of all θ-potentials lying below h.
 
 **Problem.** The envelope’s Monge–Ampère measure, the top power of its corrected complex Hessian, assigns zero mass to the open set where the envelope lies below h.
 
@@ -5199,7 +5199,7 @@
 
 *True by definition.* MSC 32W20 (Complex Monge-Ampère operators), 32U05. arXiv math.CV. Level 4: research.
 
-**Definition.** The plurifine topology is the coarsest topology that makes every plurisubharmonic function continuous, allowing the value −∞. For θ-potentials u and v, functions that become plurisubharmonic after adding a local potential of θ, the set {u &gt; v} is plurifine open.
+**Definition.** The plurifine topology is the coarsest topology that makes every plurisubharmonic function continuous, allowing the value −∞. A θ-potential is a function that becomes plurisubharmonic after adding a local potential of θ.
 
 **Problem.** For θ-potentials u and v, the nonpluripolar Monge–Ampère measures of u and of max(u,v) agree on the set where u &gt; v.
 

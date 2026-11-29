@@ -4,15 +4,15 @@
 
 *True by definition.* MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate.
 
-**Definition.** An object-space telecentric lens makes chief rays, the rays through the center of the aperture stop, parallel to the optical axis on the object side. So object points at the same lateral height share one incoming chief ray, whatever their depth.
+**Definition.** An object-space telecentric lens makes chief rays, the rays through the center of the aperture stop, parallel to the optical axis on the object side.
 
 **Problem.** In the small-angle ray model, hold the lens and detector fixed. Moving an object along the axis preserves the magnification measured by chief-ray positions on the detector.
 
-**How the definition helps.** Points at the same height but different depths lie on one chief ray, which the lens sends to one detector point (our own). So depth changes focus but not chief-ray image position.
+**How the definition helps.** Incoming chief rays are parallel to the axis, so points at the same height but different depths lie on one chief ray (our own). The lens sends that ray to one detector point. So depth changes focus but not chief-ray image position.
 
 **Wikipedia:** [Telecentric lens](https://en.wikipedia.org/wiki/Telecentric_lens). It says: “The entrance pupil is located at infinity, and chief rays before the objective are parallel to the optical axis.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reduced radiance stays constant
 
@@ -28,7 +28,7 @@
 
 **Wikipedia:** [Radiance](https://en.wikipedia.org/wiki/Radiance), [Etendue](https://en.wikipedia.org/wiki/Etendue). It says: “The radiance divided by the index of refraction squared is invariant in geometric optics.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reduced ray angles give unit determinants
 
@@ -36,15 +36,15 @@
 
 *True by definition.* MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate.
 
-**Definition.** In paraxial optics, describe a ray by its height and its reduced angle nθ, the small angle θ to the axis times the refractive index n. Then the small-angle refraction law n₁θ₁ = n₂θ₂ leaves the reduced angle unchanged at a flat boundary (our own).
+**Definition.** The reduced angle of a paraxial ray is nθ, the small angle θ to the axis times the refractive index n. Paraxial optics then describes the ray by its height and its reduced angle.
 
-**Problem.** In centered paraxial optics, propagation and refraction in one meridian give a ray transfer matrix of determinant one in these coordinates.
+**Problem.** In centered paraxial optics, propagation and refraction in one meridian give a ray transfer matrix of determinant one in the coordinates height and reduced angle.
 
-**How the definition helps.** Propagation and refraction each give a determinant-one matrix in these coordinates, and determinants multiply along the system (our own). With the plain angle, refraction at a flat boundary gives determinant n₁/n₂ instead.
+**How the definition helps.** The small-angle refraction law n₁θ₁ = n₂θ₂ leaves the reduced angle unchanged at a flat boundary (our own). Propagation and refraction each give a determinant-one matrix in these coordinates, and determinants multiply along the system (our own). With the plain angle, refraction at a flat boundary gives determinant n₁/n₂ instead.
 
 **Wikipedia:** [Ray transfer matrix analysis](https://en.wikipedia.org/wiki/Ray_transfer_matrix_analysis). It says: “the second element of the ray vector is n sin θ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Stationary travel time includes nonminimal rays
 
@@ -60,7 +60,7 @@
 
 **Wikipedia:** [Fermat's principle](https://en.wikipedia.org/wiki/Fermat%27s_principle). It says: “In order to be true in all cases, this statement must be weakened by replacing the "least" time with a time that is "stationary”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Complex beam parameters add distance
 
@@ -68,7 +68,7 @@
 
 *True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate.
 
-**Definition.** The complex beam parameter q of a Gaussian beam packs its radius w (where intensity falls to exp(−2) of the peak) and wavefront curvature radius R into 1/q = 1/R − iλ/(πw²), with λ the wavelength in the medium. Equivalently q = z + i z<sub>R</sub>, where z is the distance from the beam waist and z<sub>R</sub> is the fixed Rayleigh range.
+**Definition.** The complex beam parameter q of a Gaussian beam is defined by 1/q = 1/R − iλ/(πw²). Here w is the beam radius (intensity exp(−2) of the peak), R the wavefront curvature radius and λ the wavelength in the medium. Equivalently q = z + i z<sub>R</sub>, where z is the distance from the beam waist and z<sub>R</sub> is the fixed Rayleigh range.
 
 **Problem.** In a uniform medium, the small-angle wave model sends q to q + d after propagation through distance d.
 
@@ -104,11 +104,11 @@
 
 *True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate.
 
-**Definition.** Describe polarization by the coherency matrix C, the average of EE† for the field E, which pairs each field component with a conjugated one. A Jones matrix J changes it by C ↦ JCJ† (our own), and the Mueller matrix is this map written on the four real coordinates of C.
+**Definition.** The coherency matrix C of a field E is the average of EE†, which pairs each field component with a conjugated one. A Jones matrix J acts on the field amplitudes, and it changes C by C ↦ JCJ† (our own). The Mueller matrix of J is this map written in the four real coordinates of C.
 
-**Problem.** Multiplying a Jones matrix, which acts on field amplitudes, by a common phase leaves its induced Mueller matrix unchanged.
+**Problem.** Multiplying a Jones matrix by a common phase leaves its Mueller matrix unchanged.
 
-**How the definition helps.** Replacing J by e<sup>iα</sup>J multiplies JCJ† by e<sup>iα</sup>e<sup>−iα</sup> = 1, so the induced Mueller matrix is unchanged (our own). The work is deriving the update C ↦ JCJ† and converting it to the four real coordinates (our own).
+**How the definition helps.** Replacing J by exp(iα)J multiplies JCJ† by exp(iα)exp(−iα) = 1, so the Mueller matrix is unchanged (our own). The work is deriving the update C ↦ JCJ† and converting it to the four real coordinates (our own).
 
 **Wikipedia:** [Mueller calculus](https://en.wikipedia.org/wiki/Mueller_calculus). It says: “the absolute phase information is lost”
 
@@ -122,15 +122,15 @@
 
 *True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate.
 
-**Definition.** Reflectance and transmittance are the fractions of incident power that cross the interface, measured by the normal component of each wave’s averaged energy flow per unit area. Counting crossing power, not field amplitude, includes the impedance and angle factors.
+**Definition.** Reflectance and transmittance are the fractions of incident power that the interface reflects and transmits. Power here is normal power, the normal component of a wave’s time-averaged energy flow per unit area. Counting normal power, not field amplitude, includes the impedance and angle factors.
 
 **Problem.** Consider one plane wave striking a flat boundary between lossless homogeneous dielectrics, with nonzero incident power across it. With no surface sources, reflectance plus transmittance equals one.
 
-**How the definition helps.** At a source-free lossless interface, energy conservation says incident crossing power equals reflected plus transmitted crossing power, and dividing by the incident power gives the sum (our own). Squared field ratios alone omit the impedance and angle factors.
+**How the definition helps.** At a source-free lossless interface, energy conservation makes the incident normal power equal the reflected plus the transmitted normal power (our own). Dividing by the incident power gives the sum. Squared field ratios alone omit the impedance and angle factors.
 
 **Wikipedia:** [Fresnel equations](https://en.wikipedia.org/wiki/Fresnel_equations). It says: “the ratio of transmitted power to incident power in the direction normal to the interface”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normalized coherence gives fringe visibility
 
@@ -138,15 +138,15 @@
 
 *True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate.
 
-**Definition.** The degree of coherence γ of two complex fields is their averaged correlation ⟨E₁E₂\*⟩ divided by √(I₁I₂), the geometric mean of their average intensities. Then the interference term in the detected intensity swings between ±2√(I₁I₂)\|γ\| as the relative phase varies, and visibility is (I<sub>max</sub> − I<sub>min</sub>)/(I<sub>max</sub> + I<sub>min</sub>).
+**Definition.** The degree of coherence γ of two complex fields is their averaged correlation ⟨E₁E₂\*⟩ divided by √(I₁I₂), for average intensities I₁ and I₂. Fringe visibility is (Iₘₐₓ − Iₘᵢₙ)/(Iₘₐₓ + Iₘᵢₙ), for the largest and smallest detected intensities as the relative phase varies.
 
 **Problem.** For two scalar beams of equal nonzero average intensity at the detector, fringe visibility equals the magnitude of their degree of coherence.
 
-**How the definition helps.** With I₁ = I₂ = I, the extremes are 2I(1 ± \|γ\|), so visibility is \|γ\| (our own).
+**How the definition helps.** The detected intensity is I₁ + I₂ plus an interference term that swings between ±2√(I₁I₂)\|γ\| as the relative phase varies (our own). With I₁ = I₂ = I, the extremes are 2I(1 ± \|γ\|), so visibility is \|γ\| (our own).
 
 **Wikipedia:** [Coherence (physics)](https://en.wikipedia.org/wiki/Coherence_%28physics%29). It says: “The resulting visibility of the interference pattern (e.g. see Figure 4) gives the temporal coherence at delay τ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The polarization matrix bounds the Stokes parameters
 
@@ -154,7 +154,7 @@
 
 *Rules out counterexamples.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate.
 
-**Definition.** The polarization matrix C is the average of EE† over the complex transverse field E, so it is positive semidefinite with trace equal to intensity. Its Stokes coordinates are tr C, C₁₁ − C₂₂, 2 Re C₁₂ and 2 Im C₁₂, in one sign convention.
+**Definition.** The polarization matrix C is the average of EE† over the complex transverse field E, so it is positive semidefinite with trace equal to intensity. Its Stokes parameters are tr C, C₁₁ − C₂₂, 2 Re C₁₂ and 2 Im C₁₂, in one sign convention.
 
 **Problem.** The length of the last three Stokes parameters cannot exceed total intensity. Every four-tuple with nonnegative intensity that meets this bound is realizable as a mixture of polarized beams.
 
@@ -162,7 +162,7 @@
 
 **Wikipedia:** [Stokes parameters](https://en.wikipedia.org/wiki/Stokes_parameters). It says: “whereas for the whole (non-coherent) beam radiation, the Stokes parameters are defined as averaged quantities, and the previous equation becomes an inequality”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Electromagnetic potentials satisfy the homogeneous Maxwell equations
 
@@ -170,17 +170,17 @@
 
 *True by definition.* MSC 78A25 (Electromagnetic theory (general)), 35Q61, 58A10. arXiv math-ph, physics.class-ph. Level 2: later undergraduate.
 
-**Definition.** The field strength of a smooth electromagnetic potential one-form A on spacetime is its exterior derivative F = dA. Because applying d twice gives zero, every such F is automatically closed.
+**Definition.** The field strength of a smooth electromagnetic potential one-form A on spacetime is its exterior derivative F = dA.
 
 **Problem.** Every field strength F = dA satisfies the homogeneous Maxwell equations dF = 0. In vector form, magnetic fields have zero divergence, and a changing magnetic field induces electric circulation.
 
-**How the definition helps.** The potential makes both equations automatic because dF = d(dA) = 0. The converse uses the Poincaré lemma, which gives a potential for a closed form on a contractible region (our own). A global potential can fail to exist when magnetic flux through a closed surface is nonzero (our own).
+**How the definition helps.** Applying d twice gives zero, so dF = d(dA) = 0 and both equations hold automatically. The converse uses the Poincaré lemma, which gives a potential for a closed form on a contractible region (our own). A global potential can fail to exist when magnetic flux through a closed surface is nonzero (our own).
 
 **nLab:** [electromagnetic field](https://ncatlab.org/nlab/show/electromagnetic+field). It says: “Maxwell's equations say that (using the experimentally observed absence of net magnetic charge) the field strength of electromagnetism is a closed differential 2-form on spacetime;”
 
 **Wikipedia:** [Mathematical descriptions of the electromagnetic field](https://en.wikipedia.org/wiki/Mathematical_descriptions_of_the_electromagnetic_field). It says: “Faraday's law and Gauss's law for magnetism (the homogeneous equations) turn out to be identically true for any potentials.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The electromagnetic tensor makes Maxwell’s equations Lorentz covariant
 
@@ -188,15 +188,15 @@
 
 *True by definition.* MSC 78A25 (Electromagnetic theory (general)), 83A05. arXiv math-ph, physics.class-ph. Level 2: later undergraduate.
 
-**Definition.** Pack the electric and magnetic fields into one antisymmetric tensor F, with F⁰ⁱ = E<sub>i</sub>/c and (F²³, F³¹, F¹²) = B in inertial coordinates with x⁰ = ct, and the sources into the four-current (cρ, j). Maxwell’s equations become tensor equations in F and the four-current, and a Lorentz transformation changes both sides of a tensor equation by the same rule.
+**Definition.** The electromagnetic tensor F is the antisymmetric tensor that holds the electric field E and the magnetic field B. In inertial coordinates with x⁰ = ct, F⁰ⁱ = Eᵢ/c and (F²³, F³¹, F¹²) = B. The four-current (cρ, j) holds the charge density ρ and the current density j.
 
 **Problem.** If the fields and sources satisfy Maxwell’s equations in one inertial frame, the transformed ones satisfy them in every inertial frame. Lorentz transformations relate these frames and preserve the spacetime interval.
 
-**How the definition helps.** A tensor equation that holds in one frame holds in all, because both sides transform alike. With separate electric and magnetic vectors one must check by hand how they mix. The work is checking that the tensor equations reproduce the four vector equations (our own).
+**How the definition helps.** In F and the four-current, Maxwell’s equations are tensor equations, and a Lorentz transformation changes both sides by the same rule. So a tensor equation that holds in one frame holds in all. With separate electric and magnetic vectors one must check by hand how they mix. The work is checking that the tensor equations reproduce the four vector equations (our own).
 
 **Wikipedia:** [Mathematical descriptions of the electromagnetic field](https://en.wikipedia.org/wiki/Mathematical_descriptions_of_the_electromagnetic_field), [Covariant formulation of classical electromagnetism](https://en.wikipedia.org/wiki/Covariant_formulation_of_classical_electromagnetism). It says: “Maxwell's equations are exactly consistent with special relativity—i.e., if they are valid in one inertial reference frame, then they are automatically valid in every other inertial reference frame.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Lorenz gauge turns Maxwell's equations into wave equations
 
@@ -204,11 +204,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 78A25 (Electromagnetic theory (general)), 78A40. arXiv physics.class-ph, math-ph. Level 2: later undergraduate.
 
-**Definition.** The Lorenz gauge requires the four-potential to have zero four-divergence, ∇·A + (1/c²)∂φ/∂t = 0, for scalar potential φ and vector potential A. This is exactly the combination whose gradient and time derivative couple φ and A in Maxwell’s equations for the potentials (our own).
+**Definition.** The Lorenz gauge requires the four-potential to have zero four-divergence, ∇·A + (1/c²)∂φ/∂t = 0, for scalar potential φ and vector potential A.
 
 **Problem.** In the Lorenz gauge, Maxwell's equations for the potentials become separate inhomogeneous wave equations, one for φ and one for each component of A. Their sources are the charge density and the components of the current density, and the form is visibly Lorentz invariant.
 
-**How the definition helps.** Setting the coupling combination to zero leaves one wave equation for φ with source ρ/ε₀ and one for each component of A with source μ₀ times the current density (our own). The gauge condition and the wave operator are Lorentz invariant, so the form is visibly invariant.
+**How the definition helps.** The combination ∇·A + (1/c²)∂φ/∂t is exactly the one whose gradient and time derivative couple φ and A in Maxwell’s equations for the potentials (our own). Setting it to zero leaves one wave equation for φ, with source ρ/ε₀ (our own). It leaves one for each component of A, with source μ₀ times the current density (our own). The gauge condition and the wave operator are Lorentz invariant, so the form is visibly invariant.
 
 **Wikipedia:** [Gauge fixing](https://en.wikipedia.org/wiki/Gauge_fixing). It says: “It is unique among the constraint gauges in retaining manifest Lorentz invariance.”
 
@@ -222,15 +222,15 @@
 
 *Rules out counterexamples.* MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv physics.class-ph. Level 2: later undergraduate.
 
-**Definition.** A transverse electromagnetic (TEM) mode has both fields perpendicular to the guide axis. Then the transverse electric field is the gradient of a potential that is harmonic on the cross-section and constant on each perfectly conducting wall.
+**Definition.** A transverse electromagnetic (TEM) mode of a waveguide is a wave whose electric and magnetic fields are both perpendicular to the guide axis.
 
 **Problem.** Consider a straight uniform hollow guide with a bounded simply connected cross-section, one perfectly conducting wall and a homogeneous isotropic dielectric filling. At positive frequency it supports no nonzero TEM mode.
 
-**How the definition helps.** A harmonic function that is constant on the single boundary is constant inside, by uniqueness for Laplace’s equation, so the electric field vanishes and then the magnetic field does too (our own). A coaxial guide has two walls at different potentials and does support TEM.
+**How the definition helps.** In a TEM mode the electric field is the gradient of a potential, harmonic on the cross-section and constant on each conducting wall. A harmonic function that is constant on the single boundary is constant inside, by uniqueness for Laplace’s equation. So the electric field vanishes, and then the magnetic field does too (our own). A coaxial guide has two walls at different potentials and does support TEM.
 
 **Wikipedia:** [Waveguide (radio frequency)](https://en.wikipedia.org/wiki/Waveguide_%28radio_frequency%29), [Transverse mode](https://en.wikipedia.org/wiki/Transverse_mode). It says: “In hollow, single conductor waveguides, TEM waves are not possible.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Power amplitudes make scattering unitary
 
@@ -238,11 +238,11 @@
 
 *True by definition.* MSC 78A55 (Technical applications of optics and electromagnetic theory). arXiv physics.class-ph. Level 2: later undergraduate.
 
-**Definition.** Scale the incoming and outgoing wave amplitudes at each port so that the squared magnitude of each is its power. The scattering matrix maps the incoming amplitude vector to the outgoing one, so total power in or out is the squared length of a vector.
+**Definition.** Power amplitudes are the incoming and outgoing wave amplitudes at each port, scaled so that the squared magnitude of each is its power. The scattering matrix maps the vector of incoming power amplitudes to the vector of outgoing ones.
 
-**Problem.** A linear lossless network has a unitary scattering matrix when these amplitudes describe all power channels in independent, power-additive bases of equal finite dimension.
+**Problem.** Suppose a linear lossless network has finitely many incoming channels and equally many outgoing channels, all independent, with powers that add. Then its scattering matrix in power amplitudes is unitary.
 
-**How the definition helps.** Losslessness says outgoing power equals incoming power for every input, so the square scattering matrix preserves vector length and is unitary (our own). This assumes independent channels whose powers add, with equal finite numbers of incoming and outgoing channels.
+**How the definition helps.** In power amplitudes, total power in or out is the squared length of a vector. Losslessness says outgoing power equals incoming power for every input, so the square scattering matrix preserves vector length and is unitary (our own). This uses independent channels whose powers add.
 
 **Wikipedia:** [Scattering parameters](https://en.wikipedia.org/wiki/Scattering_parameters). It says: “This implies that the S-parameter matrix is unitary”
 
@@ -256,7 +256,7 @@
 
 *True by definition.* MSC 78A05 (Geometric optics). arXiv physics.optics. Level 3: graduate.
 
-**Definition.** The étendue of a ray bundle crossing a surface is ∫n²\|cos θ\| dA dΩ over its rays, for refractive index n, area dA, solid angle dΩ and angle θ to the normal. It equals the bundle’s volume in the phase space of ray positions and optical direction vectors (our own).
+**Definition.** The étendue of a ray bundle crossing a surface is ∫n²\|cos θ\| dA dΩ over its rays. Here n is the refractive index, dA area, dΩ solid angle and θ the angle to the normal. It equals the bundle’s volume in the phase space of ray positions and optical direction vectors (our own).
 
 **Problem.** At fixed frequency, lossless reversible propagation in isotropic geometric optics preserves the étendue of a ray bundle between transverse sections without clipping or splitting.
 
@@ -264,7 +264,7 @@
 
 **Wikipedia:** [Etendue](https://en.wikipedia.org/wiki/Etendue). It says: “Conservation of etendue can be derived in different contexts, such as from optical first principles, from Hamiltonian optics”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Pupil overlaps give image contrast
 
@@ -280,7 +280,7 @@
 
 **Wikipedia:** [Optical transfer function](https://en.wikipedia.org/wiki/Optical_transfer_function). It says: “From the convolution theorem it can be seen that the optical transfer function is in fact the autocorrelation of the pupil function.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Duality preserves vacuum Maxwell fields
 
@@ -288,15 +288,15 @@
 
 *True by definition.* MSC 78A25 (Electromagnetic theory (general)). arXiv physics.class-ph. Level 3: graduate.
 
-**Definition.** On oriented four-dimensional Lorentzian spacetime, the Hodge star sends each two-form F to the two-form ⋆F with α ∧ ⋆F = ⟨α,F⟩ vol for every two-form α. The source-free Maxwell equations are dF = 0 and d⋆F = 0, and since ⋆⋆F = −F, the star swaps them (our own).
+**Definition.** On oriented four-dimensional Lorentzian spacetime, the Hodge star sends each two-form F to another two-form ⋆F. It is fixed by α ∧ ⋆F = ⟨α,F⟩ vol for every two-form α, with vol the volume form. The source-free Maxwell equations are dF = 0 and d⋆F = 0.
 
 **Problem.** If F solves the source-free Maxwell equations, so does ⋆F.
 
-**How the definition helps.** If dF = 0 and d⋆F = 0, then d(⋆F) = 0 and d⋆(⋆F) = −dF = 0 (our own). The work lies in identifying these two equations with Maxwell’s component equations.
+**How the definition helps.** On two-forms in Lorentzian signature ⋆⋆F = −F, so the star swaps the two equations (our own). If dF = 0 and d⋆F = 0, then d(⋆F) = 0 and d⋆(⋆F) = −dF = 0 (our own). The work lies in identifying these two equations with Maxwell’s component equations.
 
 **nLab:** [electric-magnetic duality](https://ncatlab.org/nlab/show/electric-magnetic+duality). It says: “under the Hodge star operator is itself closed”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fixed fluxes remove harmonic ambiguity
 
@@ -304,15 +304,15 @@
 
 *Rules out counterexamples.* MSC 78A25 (Electromagnetic theory (general)). arXiv math-ph. Level 3: graduate.
 
-**Definition.** On a compact oriented Riemannian manifold without boundary, the fluxes of a closed form F (one with dF = 0) are its integrals over all closed cycles of its degree. They fix its cohomology class, and a harmonic form with all fluxes zero is zero.
+**Definition.** A closed form F is one with dF = 0. On a compact oriented Riemannian manifold without boundary, its fluxes are its integrals over all closed cycles of its degree.
 
-**Problem.** Let F have degree k in dimension n, and let j be an exact (n − k + 1)-form. Each cohomology class contains one closed F with d⋆F = j, where ⋆ is the Hodge star.
+**Problem.** Let j be an exact (n − k + 1)-form in dimension n, and let ⋆ be the Hodge star. Among the closed k-forms with the same fluxes as a given one, exactly one F satisfies d⋆F = j.
 
-**How the definition helps.** Two solutions in one class differ by a harmonic form with zero fluxes, which vanishes. The Hodge decomposition gives existence. Without fixed fluxes, a constant area form on a flat torus with zero current shows the ambiguity (our own).
+**How the definition helps.** Two solutions with the same fluxes differ by a harmonic form with zero fluxes. Such a form is exact by de Rham’s theorem, and a harmonic exact form is zero. The Hodge decomposition gives existence. Without fixed fluxes, a constant area form on a flat torus with zero current shows the ambiguity (our own).
 
 **nLab:** [Hodge-Maxwell theorem](https://ncatlab.org/nlab/show/Hodge-Maxwell+theorem). It says: “there is in each de Rham cohomology class of degree k a unique representative closed k-form F”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Maxwell’s current 3-form makes charge conservation automatic
 
@@ -320,15 +320,15 @@
 
 *True by definition.* MSC 78A25 (Electromagnetic theory (general)), 35Q61. arXiv math-ph, physics.class-ph. Level 3: graduate.
 
-**Definition.** The current three-form J = ρ dx∧dy∧dz − dt∧(jₓ dy∧dz + jᵧ dz∧dx + j<sub>z</sub> dx∧dy) packs charge density ρ and current density j into one form. Maxwell’s source equation says J = d⋆F in suitable units, so J is itself an exterior derivative.
+**Definition.** The current three-form is J = ρ dx∧dy∧dz − dt∧(jₓ dy∧dz + jᵧ dz∧dx + j<sub>z</sub> dx∧dy). It packs the charge density ρ and the current density j into one form.
 
-**Problem.** The Maxwell source equation implies local charge conservation, which is dJ = 0.
+**Problem.** Maxwell’s source equation is J = d⋆F in suitable units, where ⋆F is the Hodge dual of the field two-form F. It implies local charge conservation, which is dJ = 0.
 
-**How the definition helps.** dJ = d(d⋆F) = 0 because d² = 0, and dJ = 0 is the continuity equation. In vector form one takes the divergence of the Ampère–Maxwell law and uses Gauss’s law instead (our own).
+**How the definition helps.** The source equation makes J an exterior derivative, so dJ = d(d⋆F) = 0 because d² = 0. Here dJ = 0 is the continuity equation ∂ρ/∂t + ∇·j = 0. In vector form one takes the divergence of the Ampère–Maxwell law and uses Gauss’s law instead (our own).
 
 **Wikipedia:** [Mathematical descriptions of the electromagnetic field](https://en.wikipedia.org/wiki/Mathematical_descriptions_of_the_electromagnetic_field). It says: “Since d² = 0, the 3-form J satisfies the conservation of current (continuity equation):”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Causal susceptibility links dispersion and absorption
 
@@ -336,11 +336,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate.
 
-**Definition.** The susceptibility χ(ω) is the transform with exp(iωt) of a causal response kernel, one that gives the linear polarization response to an electric field and vanishes at negative times. Its real and imaginary parts describe dispersion and absorption, and causality is what lets χ extend to the upper half-plane.
+**Definition.** A causal response kernel gives the linear polarization response to an electric field and vanishes at negative times. The susceptibility χ(ω) is its Fourier transform, the integral of the kernel times exp(iωt). The real and imaginary parts of χ describe dispersion and absorption.
 
-**Problem.** Assume the transform is analytic in the upper half-plane, extends smoothly to its boundary, and decays uniformly at infinity there. On the real axis, either component determines the other by a signed Hilbert transform, an integral taken in the symmetric principal value sense.
+**Problem.** Assume χ is analytic in the upper half-plane, extends smoothly to the real axis, and decays uniformly at infinity there. On the real axis, each of its real and imaginary parts then determines the other by a signed Hilbert transform, a principal value integral.
 
-**How the definition helps.** For a function analytic in the upper half-plane and decaying there, Cauchy’s integral formula recovers each boundary component from the other (our own). Causality alone does not give the decay, so the theorem assumes it.
+**How the definition helps.** Causality lets χ extend to the upper half-plane, because exp(iωt) decays there for positive times (our own). For a function analytic in the upper half-plane and decaying there, Cauchy’s integral formula recovers each boundary part from the other (our own). Causality alone does not give the decay, so the theorem assumes it.
 
 **Wikipedia:** [Kramers–Kronig relations](https://en.wikipedia.org/wiki/Kramers%E2%80%93Kronig_relations). It says: “The real and imaginary parts of such a function are not independent, allowing the full function to be reconstructed given just one of its parts.”
 
@@ -354,7 +354,7 @@
 
 *True by definition.* MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics, math-ph. Level 3: graduate.
 
-**Definition.** A perfectly matched layer continues the coordinate normal to a plane interface into the complex plane: it equals the real coordinate at the interface and gains an increasing imaginary part inside the layer. Maxwell’s equations are transformed by this coordinate change, so the outgoing wave is the same analytic function evaluated at complex points.
+**Definition.** A perfectly matched layer continues the coordinate normal to a plane interface into the complex plane. The new coordinate equals the real coordinate at the interface and gains an increasing imaginary part inside the layer. Maxwell’s equations are transformed by this coordinate change, so the outgoing wave is the same analytic function evaluated at complex points.
 
 **Problem.** With time dependence exp(−iωt), a plane wave with positive normal wave number decays inside this ideal layer. It produces no reflection at the interface.
 
@@ -373,15 +373,15 @@
 
 *True by definition.* MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate.
 
-**Definition.** At a nonzero lightlike wave vector k in four-dimensional spacetime, a physical polarization is a complex amplitude a with k·a = 0, counted up to adding complex multiples of k. Since k·k = 0, k itself meets the constraint, so the identification removes one direction.
+**Definition.** Let k be a nonzero lightlike wave vector in four-dimensional spacetime, so k·k = 0. A physical polarization at k is a complex four-vector amplitude a with k·a = 0. Two amplitudes that differ by a complex multiple of k count as the same polarization.
 
 **Problem.** At each nonzero lightlike wave vector, the complex space of physical polarizations has dimension two.
 
-**How the definition helps.** The constraint k·a = 0 cuts four dimensions to three, and identifying multiples of k removes one more (our own). Maxwell’s equations justify the constraint, and the freedom to change the potential justifies the identification.
+**How the definition helps.** The constraint k·a = 0 cuts four dimensions to three. Since k·k = 0, k itself meets the constraint, so identifying multiples of k removes one more dimension (our own). Maxwell’s equations justify the constraint, and the freedom to change the potential justifies the identification.
 
 **nLab:** [wave polarization](https://ncatlab.org/nlab/show/wave+polarization). It says: “Therefore in this case the space of physically distinguishable polarizations for given wave vector k is the quotient space”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Zero far field means exterior silence
 
@@ -389,7 +389,7 @@
 
 *Rules out counterexamples.* MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate.
 
-**Definition.** An outgoing field is one that radiates away from its source: outside the source, E(rŝ) = exp(ikr)E∞(ŝ)/r + O(r⁻²) uniformly over unit directions ŝ, with time factor exp(−iωt) and wave number k &gt; 0. Its far-field pattern E∞(ŝ) is the amplitude it carries to infinity in direction ŝ.
+**Definition.** A field is outgoing if it radiates away from its source in the following sense. Outside the source, E(rŝ) = exp(ikr)E∞(ŝ)/r + O(r⁻²) uniformly over unit directions ŝ, with time factor exp(−iωt) and wave number k &gt; 0. Its far-field pattern E∞(ŝ) is the amplitude it carries to infinity in direction ŝ.
 
 **Problem.** For a smooth current supported inside a ball, the outgoing field has zero far-field pattern exactly when the field vanishes outside the ball.
 
@@ -407,15 +407,15 @@
 
 *True by definition.* MSC 78A45 (Diffraction, scattering). arXiv physics.optics. Level 3: graduate.
 
-**Definition.** The angular spectrum of a scalar field on a plane is its two-dimensional Fourier transform, which writes the field as a sum of plane waves, one for each transverse spatial frequency. Each plane wave solves the wave equation on its own, so it travels without mixing with the others.
+**Definition.** The angular spectrum of a scalar field on a plane is its two-dimensional Fourier transform. It writes the field as a sum of plane waves, one for each transverse spatial frequency.
 
-**Problem.** In a uniform half-space, propagation through distance z multiplies each forward coefficient by exp(iκz). Here κ is the forward normal wave number, with positive imaginary part for components that decay.
+**Problem.** In a uniform half-space, propagating a forward-travelling field through distance z multiplies each coefficient of its angular spectrum by exp(iκz). Here κ is the normal wave number of that plane wave, with positive imaginary part for components that decay.
 
-**How the definition helps.** Fourier coordinates split the Helmholtz equation into one ordinary differential equation in z for each coefficient, with no coupling between frequencies. Choosing the forward or decaying solution of each one gives the factor exp(iκz) (our own explanation).
+**How the definition helps.** Each plane wave solves the Helmholtz equation on its own, so it travels without mixing with the others. In Fourier coordinates the equation becomes one ordinary differential equation in z for each coefficient. Choosing the forward or decaying solution of each one gives the factor exp(iκz) (our own explanation).
 
 **Wikipedia:** [Angular spectrum method](https://en.wikipedia.org/wiki/Angular_spectrum_method). It says: “Multiplying each point in the 2D-FFT by a propagation term which accounts for the phase change that each plane wave will undergo”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fibonacci layer traces obey a recurrence
 
@@ -441,7 +441,7 @@
 
 *True by definition.* MSC 78A48 (Composite media; random media in optics and electromagnetic theory). arXiv math-ph. Level 3: graduate.
 
-**Definition.** The transfer matrix T of a layer maps the pair (value, derivative) of a scalar wave at the left end to the pair at the right end. Mirror reflection of the layer swaps the two ends and changes the sign of the derivative, which is the matrix S = diag(1, −1).
+**Definition.** The transfer matrix T of a layer maps the value and derivative of a scalar wave at the left end to those at the right end. Mirror reflection of the layer swaps the two ends and changes the sign of the derivative, which is the matrix S = diag(1, −1).
 
 **Problem.** Consider the scalar Helmholtz equation u″ + (ω/c)²u = 0 in a layer with positive speed c symmetric about its midpoint. Then T⁻¹ = STS, where S changes the sign of the derivative.
 
@@ -459,7 +459,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 78A48 (Composite media; random media in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate.
 
-**Definition.** For a periodic scalar wave equation, the transfer matrix T maps the field and its slope at the start of one period to those at its end. When T is real with determinant one, its two eigenvalues are the growth factors per period, and their product is one.
+**Definition.** The transfer matrix T of a periodic scalar wave equation maps the field and its slope across one period. Its eigenvalues are the growth factors per period. We assume T is real with determinant one.
 
 **Problem.** At a real frequency, the repeated medium has an exponentially growing and an exponentially decaying mode exactly when \|tr T\| &gt; 2.
 
@@ -477,11 +477,11 @@
 
 *True by definition.* MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv math.NA. Level 3: graduate.
 
-**Definition.** The envelope of a field u removes a fixed oscillation along the axis: Mu = exp(ikz)u for axial coordinate z and real wave number k. The envelope operator is MAM⁻¹, with domain M applied to the domain of A, and M preserves the paper’s norms because \|exp(ikz)\| = 1.
+**Definition.** The envelope of a field u removes a fixed oscillation along the axis: Mu = exp(ikz)u, for axial coordinate z and real wave number k. For an operator A on fields, the envelope operator is MAM⁻¹, with domain M applied to the domain of A.
 
-**Problem.** If the original operator satisfies ‖Au‖ ≥ α‖u‖ in the paper’s integral square norms, the envelope operator satisfies the same bound, and conversely.
+**Problem.** If A satisfies ‖Au‖ ≥ α‖u‖ on its domain in the paper’s integral square norms, the envelope operator satisfies the same bound with the same α, and conversely.
 
-**How the definition helps.** M and M⁻¹ preserve both norms, so the bound passes through unchanged (our own explanation). For v in the new domain, ‖MAM⁻¹v‖ = ‖AM⁻¹v‖ ≥ α‖M⁻¹v‖ = α‖v‖. The converse is the same argument with M⁻¹ in place of M.
+**How the definition helps.** Multiplying by exp(ikz) changes no absolute value, so M and M⁻¹ preserve both norms and the bound passes through unchanged (our own explanation). For v in the new domain, ‖MAM⁻¹v‖ = ‖AM⁻¹v‖ ≥ α‖M⁻¹v‖ = α‖v‖. The converse is the same argument with M⁻¹ in place of M.
 
 **Paper or page:** [Stability Analysis for Electromagnetic Waveguides. Part 1: Acoustic and Homogeneous Electromagnetic Waveguides](https://arxiv.org/abs/2307.04521v2). It says: “bounded below if and only if operator A is bounded below, and the corresponding boundedness below constants are identical”
 
@@ -495,11 +495,11 @@
 
 *True by definition.* MSC 78A45 (Diffraction, scattering), 78M10. arXiv math.NA. Level 4: research.
 
-**Definition.** The transparent boundary map takes a tangential electric trace on the sphere to the tangential magnetic trace of the outgoing Maxwell field outside the sphere with that trace, at the given frequency and with the same normal for both traces. So a field inside meets this condition exactly when it extends to an outgoing field outside.
+**Definition.** The transparent boundary map acts on tangential electric fields on a sphere. Given such a field, take the outgoing Maxwell field outside the sphere with that tangential electric trace, at the given frequency. The map returns the tangential magnetic trace of this outgoing field.
 
-**Problem.** For time-harmonic Maxwell scattering, impose this map on the scattered field at the sphere. The resulting bounded problem has as its solution the restriction of the full solution.
+**Problem.** Consider time-harmonic Maxwell scattering with the transparent boundary map imposed as a boundary condition on the scattered field at the sphere. The resulting problem inside the sphere has the restriction of the full solution as its solution.
 
-**How the definition helps.** The map holds exactly the boundary data of outgoing exterior fields, so the restricted full solution satisfies the bounded problem and no solution is lost (our own explanation). The hard part is solving the exterior problem uniquely and writing the map as an infinite series.
+**How the definition helps.** A field inside meets the condition exactly when it extends to an outgoing field outside. So the restricted full solution satisfies the bounded problem and no solution is lost (our own explanation). The hard part is solving the exterior problem uniquely and writing the map as an infinite series.
 
 **Paper or page:** [An Adaptive Finite Element DtN Method for Maxwell's Equations](https://arxiv.org/abs/2202.09203v1). It says: “an exact transparent boundary condition is introduced and the scattering problem is reduced equivalently into a bounded domain.”
 
@@ -513,9 +513,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 78A46 (Inverse problems (including inverse scattering) in optics and electromagnetic theory). arXiv physics.optics. Level 4: research.
 
-**Definition.** The Born approximation replaces the unknown total field inside the object by the known incoming plane wave. The scattered field then depends linearly on the contrast, the object’s departure from the background, through its product with that plane wave.
+**Definition.** The Born approximation replaces the unknown total field inside the object by the known incoming plane wave. The resulting scattered field, the Born field, depends linearly on the contrast, the object’s departure from the background.
 
-**Problem.** Light a bounded, compactly supported contrast in two dimensions with a scalar plane wave. Measure its Born field along a line beyond the object, perpendicular to the beam. Its propagating Fourier components give the Fourier transform of the contrast on a shifted circular arc, up to a known factor.
+**Problem.** In two dimensions, take the Born field of a bounded, compactly supported contrast on a line beyond the object, perpendicular to the beam. Its propagating Fourier components along the line give the Fourier transform of the contrast on a shifted circular arc, up to a known factor.
 
 **How the definition helps.** Multiplying the contrast by a plane wave shifts its Fourier transform, and the outgoing point-source response picks out the arc of propagating frequencies (our own explanation). The theorem concerns the approximate field itself, not the exact one.
 
@@ -531,11 +531,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv physics.optics. Level 4: research.
 
-**Definition.** A helical mode is a field that, in coordinates following the helix’s bending and twisting, is a fixed cross-sectional shape times a phase advancing at a constant rate β, the propagation constant. When the cross section and index profile are fixed in these coordinates, the wave equation’s coefficients do not depend on distance along the guide (our own explanation).
+**Definition.** A helical mode is described in coordinates that follow the bending and twisting of the helix. In them it is a fixed cross-sectional shape times a phase that advances at a constant rate β along the guide. The rate β is the propagation constant.
 
 **Problem.** For the paper’s scalar wave equation with zero boundary values, finding helical modes with real β reduces to an equation on the cross section. In that equation β enters at most quadratically.
 
-**How the definition helps.** Since the coefficients do not change along the guide, each derivative along it just multiplies the mode by a factor proportional to β (our own explanation). A second-order equation has at most two such derivatives, so β appears at most squared. The paper derives the transformed equation and proves the two problems equivalent.
+**How the definition helps.** When the cross section and index profile are fixed in these coordinates, the wave equation’s coefficients do not depend on distance along the guide (our own explanation). So each derivative along the guide just multiplies the mode by a factor proportional to β (our own explanation). A second-order equation has at most two such derivatives, so β appears at most squared. The paper derives the transformed equation and proves the two problems equivalent.
 
 **Paper or page:** [Guided modes of helical waveguides](https://arxiv.org/abs/2506.03276v1). It says: “Next, exploiting the constant torsion and curvature of the Frenet frame of a circular helix, the 3D eigenproblem is further reduced to a two-dimensional (2D) eigenproblem on the waveguide cross section.”
 
@@ -549,11 +549,11 @@
 
 *True by definition.* MSC 78M10 (Finite element, Galerkin and related methods applied to problems in optics and electromagnetic theory). arXiv math.NA. Level 4: research.
 
-**Definition.** On the closed surface, choose a mesh gradient G and mesh curl C with CG = 0, just as curl grad = 0. Define the mesh divergence D = −G\*, minus the adjoint of G in the mesh inner products, so the divergence of every adjoint curl is zero. Define the charge by ρ(t) = DE(0) − ∫₀ᵗ DJ(s) ds, with E the mesh electric field and J the projected current.
+**Definition.** Mesh derivatives are compatible when the mesh gradient G and mesh curl C satisfy CG = 0, just as curl grad = 0. The mesh divergence is D = −G\*, minus the adjoint of G in the mesh inner products. The mesh charge is ρ(t) = DE(0) − ∫₀ᵗ DJ(s) ds, with E the mesh electric field and J the projected current.
 
-**Problem.** As time varies continuously, the mesh electric field satisfies Gauss’s law: its discrete divergence equals the charge ρ(t) at each time.
+**Problem.** For the paper’s scheme on a closed surface, continuous in time, with compatible mesh derivatives, the mesh electric field satisfies Gauss’s law. That is, its mesh divergence DE(t) equals the mesh charge ρ(t) at each time.
 
-**How the definition helps.** Applying D to the field update removes the curl term, since DC\* = −(CG)\* = 0, and leaves the rate of change −DJ (our own explanation, with the same projected current in both updates). Integrating in time gives DE(t) = ρ(t). Lemma 13 supplies CG = 0 for the paper’s mesh spaces.
+**How the definition helps.** Applying D to the update of E removes the curl term, since DC\* = −(CG)\* = 0 (our own explanation). It leaves the rate of change −DJ, with the same projected current in both updates (our own explanation). Integrating in time gives DE(t) = ρ(t). The paper’s Lemma 13 supplies CG = 0 for its mesh spaces.
 
 **Paper or page:** [A polytopal discrete de Rham complex on manifolds, with application to the Maxwell equations](https://arxiv.org/abs/2401.16130v3), [A polytopal discrete de Rham complex on manifolds, with application to the Maxwell equations](https://arxiv.org/abs/2401.16130v3). It says: “\\langle \\underline{E}<sub>h</sub>(t),\\underline{{\\mathrm{d}}}<sup>0<sub>r</sup>,h</sub>\\underline{{v}}<sub>h</sub><sup>0\\rangle</sup> = -\\langle \\rho \_h(t),\\underline{{v}}<sub>h</sub><sup>0\\rangle</sup>”
 
@@ -567,11 +567,11 @@
 
 *True by definition.* MSC 78M10 (Finite element, Galerkin and related methods applied to problems in optics and electromagnetic theory). arXiv math.NA. Level 4: research.
 
-**Definition.** Compute each mass-matrix entry, the integral of a product of two basis fields, by a weighted sum of values at the mesh vertices only. With the paper’s basis fields, each nonzero at just one sampled vertex, fields attached to different vertices have zero product at every sample point.
+**Definition.** Vertex quadrature computes each mass-matrix entry, the integral of a product of two basis fields, by a weighted sum of values at mesh vertices. Each of the paper’s basis fields is nonzero at just one of these vertices.
 
-**Problem.** The mass matrix in the Maxwell time step has one diagonal block for each vertex.
+**Problem.** With vertex quadrature, the mass matrix in the paper’s Maxwell time step is block diagonal, with one block for each vertex.
 
-**How the definition helps.** Entries for fields at different vertices are sums of zeros, so only fields that share a vertex couple, which gives one block per vertex (our own explanation). The remaining work is to show that the sampled product gives a norm comparable to the exact one.
+**How the definition helps.** Fields attached to different vertices have zero product at every sample point, so their entries are sums of zeros. Only fields that share a vertex couple, which gives one block per vertex (our own explanation). The remaining work is to show that the sampled product gives a norm comparable to the exact one.
 
 **Paper or page:** [A Yee-like finite-element scheme for Maxwell's equations on unstructured grids](https://arxiv.org/abs/2306.01182v1). It says: “with one block per vertex of the mesh coupling all degrees of freedom not vanishing at this vertex”
 
@@ -585,11 +585,11 @@
 
 *True by definition.* MSC 78M20 (Finite difference methods applied to problems in optics and electromagnetic theory). arXiv physics.class-ph. Level 4: research.
 
-**Definition.** The discrete cup product on an oriented cubical grid multiplies cochains so that the grid derivative obeys a product rule (our own). On each interval, two vertex cochains multiply pointwise, and a vertex factor is read at the initial endpoint before an edge factor and at the final endpoint after it. On cubes, take tensor products of these interval rules with the graded permutation signs.
+**Definition.** A cochain assigns a number to each vertex, edge, face or cell of an oriented cubical grid. The discrete cup product ∪ multiplies cochains so that the grid derivative d obeys a product rule, d(a ∪ b) = da ∪ b ± a ∪ db (our own). Its exact formula, built from endpoint values on each edge and tensor products on cubes, is omitted here.
 
-**Problem.** For the paper’s spatially discrete Maxwell system in a vacuum with a current, energy loss equals outgoing flux plus work on the current.
+**Problem.** Consider the paper’s spatially discrete Maxwell system in a vacuum with electric field E, magnetic field H and current J. The rate of energy loss equals the outgoing flux d(E ∪ H) plus the work E ∪ J on the current.
 
-**How the definition helps.** The product rule expands the flux derivative of E ∪ H into terms with dE and dH, and the discrete Maxwell equations turn these into time derivatives and a current term (our own explanation). The model’s relations between fields then make the result the rate of energy loss minus E ∪ J.
+**How the definition helps.** The product rule expands d(E ∪ H) into terms with dE and dH (our own explanation). The discrete Maxwell equations turn these into time derivatives and a current term (our own explanation). The model’s relations between fields then make the result the rate of energy loss minus E ∪ J.
 
 **Paper or page:** [On a semi-discrete model of Maxwell's equations in three and two dimensions](https://arxiv.org/abs/2510.26427v1). It says: “dᶜ(E∪H) = −½ d/dt(E∪D+B∪H) − E∪J.”
 
@@ -603,9 +603,9 @@
 
 *True by definition.* MSC 78M20 (Finite difference methods applied to problems in optics and electromagnetic theory). arXiv math.NA. Level 4: research.
 
-**Definition.** On a grid, choose the difference formulas for curl C and divergence D together, so that DC = 0 holds exactly, as div curl = 0 does in the continuum.
+**Definition.** The discrete curl C and the discrete divergence D on a grid are compatible when DC = 0 holds exactly, as div curl = 0 does in the continuum.
 
-**Problem.** Let L = CMCᵀ be the paper’s matrix for applying curl twice with a weight matrix M. Every eigenvector of L with nonzero eigenvalue has zero discrete divergence.
+**Problem.** Let C and D be compatible, and let L = CMCᵀ be the paper’s matrix for applying curl twice with a weight matrix M. Every eigenvector of L with nonzero eigenvalue has zero discrete divergence.
 
 **How the definition helps.** Since DC = 0, also DL = DCMCᵀ = 0 (our own proof). Applying D to Lv = λv gives λDv = 0, so Dv = 0 whenever λ ≠ 0.
 

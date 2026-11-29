@@ -12,7 +12,7 @@
 
 **Wikipedia:** [Riemann integral](https://en.wikipedia.org/wiki/Riemann_integral). It says: “A bounded function on a compact interval \[a, b\] is Riemann integrable if and only if it is continuous almost everywhere (the set of its points of discontinuity has measure zero, in the sense of Lebesgue measure).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dynkin systems make two measures that agree on intervals agree everywhere
 
@@ -20,7 +20,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 28A05 (Classes of sets (Borel fields, σ-rings, etc.), measurable sets, Suslin sets, analytic sets), 28A12. arXiv math.CA, math.PR. Level 2: later undergraduate.
 
-**Definition.** A Dynkin system on Ω contains Ω and is closed under differences of nested members and under increasing countable unions, exactly the rules that agreement of two probability measures obeys. A π-system is a nonempty family closed under pairwise intersections.
+**Definition.** A Dynkin system on Ω is a family of subsets containing Ω, closed under differences of nested members and under increasing countable unions. A π-system is a nonempty family of subsets closed under pairwise intersections.
 
 **Problem.** Two probability measures that agree on a π-system agree on the σ-algebra it generates. Hence a law on the real line is fixed by its distribution function, and Lebesgue measure is the only Borel measure giving each interval its length.
 
@@ -46,7 +46,7 @@
 
 **Paper or page:** [Mapping Measurable iff Measurable on Generator](https://proofwiki.org/wiki/Mapping_Measurable_iff_Measurable_on_Generator). It says: “That is, the preimage of every generator under f is a measurable set.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Keeping signed measures finite makes them a vector space
 
@@ -56,13 +56,13 @@
 
 **Definition.** A finite signed measure is a countably additive set function on a σ-algebra with real values, possibly negative. An extended signed measure may also take +∞ or −∞ (not both), so the sum of two of them can meet ∞ − ∞.
 
-**Problem.** Finite signed measures on a fixed measurable space form a real Banach space under the total variation norm. On a locally compact Hausdorff space, the real dual of C₀ identifies with the finite regular signed Borel measures.
+**Problem.** Finite signed measures on a fixed measurable space form a real vector space. It is a Banach space under the total variation norm, the supremum of ∑ \|μ(Eᵢ)\| over finite partitions of the space into measurable sets.
 
-**How the definition helps.** Finite values allow pointwise linear combinations without the undefined difference ∞ − ∞; counting measure on ℕ plus its negative fails on ℕ (our own). An absolutely norm-summable series of signed measures sums setwise to a signed measure, with variation tails bounded by norm tails, which proves completeness (our own). The Riesz representation theorem identifies the dual (our own).
+**How the definition helps.** Finite values allow linear combinations set by set, with no undefined difference ∞ − ∞ (our own). For extended signed measures, counting measure on ℕ plus its negative has no value on ℕ (our own). An absolutely norm-summable series of signed measures sums setwise to a signed measure, with variation tails bounded by norm tails, which proves completeness (our own).
 
 **Wikipedia:** [Signed measure](https://en.wikipedia.org/wiki/Signed_measure). It says: “Finite signed measures form a real vector space, while extended signed measures do not because they are not closed under addition.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Singularity makes Jordan decomposition unique
 
@@ -80,7 +80,7 @@
 
 **Paper or page:** [Positive and Negative Parts of Signed Measure are Mutually Singular](https://proofwiki.org/wiki/Positive_and_Negative_Parts_of_Signed_Measure_are_Mutually_Singular). It says: “Then μ⁺ and μ⁻ are mutually singular.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Atomless measures take every intermediate value
 
@@ -106,15 +106,15 @@
 
 *Rules out counterexamples.* MSC 28A12 (Contents, measures, outer measures, capacities). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A set E is Carathéodory measurable for an outer measure μ\* when it splits every test set T additively: μ\*(T ∩ E) + μ\*(T ∖ E) = μ\*(T). If μ\*(E) = 0, the first term is zero and removing E cannot change μ\*(T) (our own).
+**Definition.** A set E is Carathéodory measurable for an outer measure μ\* when it splits every test set T additively: μ\*(T ∩ E) + μ\*(T ∖ E) = μ\*(T).
 
 **Problem.** The measure obtained by restricting an outer measure to its Carathéodory measurable sets is complete. That is, every subset of a measurable set of measure zero is measurable.
 
-**How the definition helps.** Every subset of a measurable null set has outer measure zero by monotonicity, so it passes the splitting test (our own). Carathéodory’s theorem shows that the sets passing the test carry a measure (our own). A Borel-only definition misses some subsets of the measure-zero Cantor set (our own).
+**How the definition helps.** Every subset E of a measurable null set has outer measure zero by monotonicity (our own). Then μ\*(T ∩ E) = 0 and μ\*(T ∖ E) ≤ μ\*(T), and subadditivity gives the reverse inequality, so E passes the splitting test (our own). Carathéodory’s theorem shows that the sets passing the test carry a measure (our own). A Borel-only definition misses some subsets of the measure-zero Cantor set (our own).
 
 **Paper or page:** [Measure Space arising from Outer Measure is Complete](https://proofwiki.org/wiki/Measure_Space_arising_from_Outer_Measure_is_Complete). It says: “is a complete measure space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Carathéodory's measurability condition builds additivity into the definition
 
@@ -166,7 +166,7 @@
 
 **Paper or page:** [Measure of Limit of Increasing Sequence of Measurable Sets](https://proofwiki.org/wiki/Measure_of_Limit_of_Increasing_Sequence_of_Measurable_Sets). It says: “Then: μ(E) = limₙ→∞ μ(Eₙ)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Countable additivity keeps the cover construction from lowering a premeasure
 
@@ -182,7 +182,7 @@
 
 **Paper or page:** [Induced Outer Measure Restricted to Semiring is Pre-Measure](https://proofwiki.org/wiki/Induced_Outer_Measure_Restricted_to_Semiring_is_Pre-Measure). It says: “Then: μ∗∣𝒮 = μ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Countable covers give the rationals measure zero, unlike Jordan content
 
@@ -227,7 +227,7 @@
 
 *Rules out counterexamples.* MSC 28A12 (Contents, measures, outer measures, capacities), 28A05. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A measure assigns values in \[0, ∞\] only to the sets of a σ-algebra, a family closed under complements and countable unions, and adds the values of every countable disjoint family. Translation invariance means each translate of a measurable set is measurable with the same measure (our own).
+**Definition.** A measure assigns values in \[0, ∞\] only to the sets of a σ-algebra, a family closed under complements and countable unions. It adds the values of every countable disjoint family. Translation invariance means each translate of a measurable set is measurable with the same measure (our own).
 
 **Problem.** No nonnegative function on all subsets of ℝ gives each interval its length, is translation invariant and is countably additive.
 
@@ -247,7 +247,7 @@
 
 **Definition.** An outer measure μ on a metric space is a metric outer measure when it adds exactly on sets at positive distance: μ(A ∪ B) = μ(A) + μ(B) whenever dist(A, B) &gt; 0.
 
-**Problem.** For a metric outer measure, every closed set, and hence every Borel set, satisfies Carathéodory's measurability condition. So each Hausdorff measure restricts to a true measure on the Borel sets.
+**Problem.** For a metric outer measure μ, every Borel set E satisfies Carathéodory’s measurability condition: μ(T) = μ(T ∩ E) + μ(T ∖ E) for every set T. So each Hausdorff measure restricts to a true measure on the Borel sets.
 
 **How the definition helps.** The metric outer measure theorem turns additivity on far-apart sets into Carathéodory measurability of every closed set (our own). The measurable sets form a σ-algebra, so they include every Borel set. Hausdorff outer measures qualify, because covering sets smaller than the distance cannot meet both sets (our own).
 
@@ -263,15 +263,15 @@
 
 *True by definition.* MSC 28A12 (Contents, measures, outer measures, capacities). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The Lebesgue outer measure of a set in ℝⁿ is the infimum of total volumes of its countable covers by open boxes, and Lebesgue measure equals it on measurable sets. The union of each such cover is an open superset whose measure is at most the cover’s cost (our own).
+**Definition.** The Lebesgue outer measure of a set in ℝⁿ is the infimum of total volumes of its countable covers by open boxes. Lebesgue measure equals it on measurable sets.
 
 **Problem.** For each Lebesgue measurable set in ℝⁿ, its measure equals the infimum of the measures of its open supersets. It also equals the supremum of the measures of its compact subsets.
 
-**How the definition helps.** Taking the infimum over open box covers therefore gives outer regularity directly (our own). For inner regularity inside a closed bounded box, cover the complement by an open set of nearly the same measure; what remains is compact (our own). Growing the boxes then recovers the full measure (our own).
+**How the definition helps.** The union of each open box cover is an open superset whose measure is at most the total volume of the cover (our own). So the infimum over open box covers gives outer regularity directly (our own). For inner regularity inside a closed bounded box, cover the complement by an open set of nearly the same measure; what remains is compact (our own). Growing the boxes then recovers the full measure (our own).
 
 **Wikipedia:** [Lebesgue measure](https://en.wikipedia.org/wiki/Lebesgue_measure). It says: “If A is a Lebesgue-measurable set, then it is "approximately open" and "approximately closed" in the sense of Lebesgue measure.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Right continuity gives Stieltjes measures
 
@@ -287,7 +287,7 @@
 
 **Wikipedia:** [Lebesgue–Stieltjes integration](https://en.wikipedia.org/wiki/Lebesgue%E2%80%93Stieltjes_integration). It says: “Define w((s, t\]) = g(t) − g(s) and w({a}) = 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The cover definition of Lebesgue measure makes translation invariance immediate
 
@@ -303,7 +303,7 @@
 
 **nLab:** [Lebesgue measure](https://ncatlab.org/nlab/show/Lebesgue+measure). It says: “\|B\| = inf {∑ⱼ₌₁∞ \|Iⱼ\| : B ⊆ ⋃ⱼ₌₁∞ Iⱼ}.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The cover formula gives the greatest outer measure below given costs
 
@@ -319,7 +319,7 @@
 
 **Paper or page:** [Construction of Outer Measure](https://proofwiki.org/wiki/Construction_of_Outer_Measure). It says: “where the infimum of the empty set is +∞. Then μ∗ is an outer measure on X.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The cover formula gives the scaling law for Lebesgue measure
 
@@ -337,7 +337,7 @@
 
 **Paper or page:** [Lebesgue Measure of Scalar Multiple](https://proofwiki.org/wiki/Lebesgue_Measure_of_Scalar_Multiple). It says: “Then: λⁿ(t · B) = tⁿ λⁿ(B)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Translation invariance and normalization make Lebesgue measure rotation invariant
 
@@ -345,15 +345,15 @@
 
 *True by definition.* MSC 28A12 (Contents, measures, outer measures, capacities). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Lebesgue measure on the Borel sets of ℝⁿ is the translation-invariant Borel measure that gives the unit cube volume one. Every translation-invariant Borel measure that is finite on bounded sets is a constant multiple of it (our own).
+**Definition.** Lebesgue measure on the Borel sets of ℝⁿ is the translation-invariant Borel measure that gives the unit cube volume one.
 
 **Problem.** Every rotation or reflection about the origin preserves the Lebesgue measure of every Borel set in ℝⁿ.
 
-**How the definition helps.** A rotation or reflection carries Lebesgue measure to another translation-invariant measure, finite on bounded sets, so the image is a constant multiple of the original (our own). The map sends the unit ball to itself, and the ball has finite positive measure, so the constant is one (our own).
+**How the definition helps.** Every translation-invariant Borel measure that is finite on bounded sets is a constant multiple of Lebesgue measure (our own). A rotation or reflection carries Lebesgue measure to another such measure, so the image is a constant multiple of the original (our own). The map sends the unit ball to itself, and the ball has finite positive measure, so the constant is one (our own).
 
 **Paper or page:** [Lebesgue Measure Invariant under Orthogonal Group](https://proofwiki.org/wiki/Lebesgue_Measure_Invariant_under_Orthogonal_Group). It says: “Then the pushforward measure M∗ λⁿ equals λⁿ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Almost uniform convergence gives Egorov’s theorem one exceptional set
 
@@ -369,7 +369,7 @@
 
 **Paper or page:** [Egorov's Theorem](https://proofwiki.org/wiki/Egorov's_Theorem). It says: “Then fₙ converges a.u. to f.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Borel sets on the target make measurable functions compose
 
@@ -385,7 +385,7 @@
 
 **Wikipedia:** [Measurable function](https://en.wikipedia.org/wiki/Measurable_function). It says: “Indeed, two Lebesgue-measurable functions may be constructed in such a way as to make their composition non-Lebesgue-measurable.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Completeness preserves measurability after changes on a null set
 
@@ -403,7 +403,7 @@
 
 **Paper or page:** [Function A.E. Equal to Measurable Function in Complete Measure Space is Measurable](https://proofwiki.org/wiki/Function_A.E._Equal_to_Measurable_Function_in_Complete_Measure_Space_is_Measurable). It says: “Then g is Σ-measurable.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite test sets give local convergence in measure
 
@@ -419,7 +419,7 @@
 
 **Wikipedia:** [Convergence in measure](https://en.wikipedia.org/wiki/Convergence_in_measure). It says: “if (fₙ) converges to f almost everywhere, then (fₙ) converges to f locally in measure.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Measurable level sets stay measurable under pointwise limits
 
@@ -427,7 +427,7 @@
 
 *True by definition.* MSC 28A20 (Measurable and nonmeasurable functions, sequences of measurable functions, modes of convergence). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A real function is measurable when, for every rational q, the set where it exceeds q is measurable; this test is equivalent to testing all Borel preimages.
+**Definition.** A real function on a measurable space is measurable if, for every rational q, the set where it exceeds q is measurable.
 
 **Problem.** If real-valued measurable functions converge pointwise to a real-valued function, then their limit is measurable.
 
@@ -435,7 +435,7 @@
 
 **Paper or page:** [Pointwise Limit of Measurable Functions is Measurable](https://proofwiki.org/wiki/Pointwise_Limit_of_Measurable_Functions_is_Measurable). It says: “Then the pointwise limit limₙ→∞ fₙ: X → ℝ̄ is also Σ-measurable.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The subsequence test makes continuous functions preserve convergence in measure
 
@@ -451,7 +451,7 @@
 
 **Wikipedia:** [Convergence in measure](https://en.wikipedia.org/wiki/Convergence_in_measure). It says: “converges to f locally in measure if and only if every subsequence has in turn a subsequence that converges to f almost everywhere.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting measure turns nonnegative series into integrals
 
@@ -467,7 +467,7 @@
 
 **Paper or page:** [Integral of Positive Function with respect to Counting Measure on Natural Numbers](https://proofwiki.org/wiki/Integral_of_Positive_Function_with_respect_to_Counting_Measure_on_Natural_Numbers). It says: “Then: ∫ f dμ = ∑ₙ₌₁<sup>∞</sup> f(n)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Differences of positive integrals make the signed integral linear
 
@@ -483,7 +483,7 @@
 
 **Paper or page:** [Integral of Integrable Function is Homogeneous](https://proofwiki.org/wiki/Integral_of_Integrable_Function_is_Homogeneous), [Integral of Integrable Function is Additive](https://proofwiki.org/wiki/Integral_of_Integrable_Function_is_Additive). It says: “Then λf is μ-integrable, and: ∫ λf dμ = λ ∫ f dμ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Large-power norms find essential suprema
 
@@ -491,7 +491,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 28A25 (Integration with respect to measures and other set functions), 28A20. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The essential supremum of \|f\| is the least M in \[0, ∞\] with \|f\| ≤ M almost everywhere, so it ignores peaks on sets of measure zero (our own). For finite p ≥ 1, the p-norm of f is (∫\|f\|ᵖ)<sup>(1/p)</sup>.
+**Definition.** The essential supremum of \|f\| is the least M in \[0, ∞\] with \|f\| ≤ M almost everywhere, so it ignores sets of measure zero (our own). For finite p ≥ 1, the p-norm of f is (∫\|f\|ᵖ)<sup>(1/p)</sup>.
 
 **Problem.** On a probability space, the p-norms of a measurable function tend to the essential supremum of its absolute value as p tends to infinity. Both norms and limit may equal infinity.
 
@@ -499,7 +499,7 @@
 
 **nLab:** [essential supremum](https://ncatlab.org/nlab/show/essential+supremum). It says: “But we ignore things that happen only on a null set.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tail infima prove Fatou
 
@@ -507,7 +507,7 @@
 
 *True by definition.* MSC 28A25 (Integration with respect to measures and other set functions). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The limit inferior of a sequence is the supremum over n of the infimum of its tail from n onward, so it is the limit of increasing tail infima.
+**Definition.** The limit inferior of a sequence is the supremum over n of the infimum of its tail from n onward. So it is the limit of the increasing tail infima.
 
 **Problem.** For nonnegative measurable functions, the integral of their pointwise limit inferior is at most the limit inferior of their integrals.
 
@@ -515,7 +515,7 @@
 
 **Paper or page:** [Fatou's Lemma for Integrals/Positive Measurable Functions](https://proofwiki.org/wiki/Fatou's_Lemma_for_Integrals/Positive_Measurable_Functions). It says: “∫ lim inf fₙ dμ ≤ lim inf ∫ fₙ dμ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Testing a density on every measurable set makes it unique
 
@@ -531,7 +531,7 @@
 
 **Paper or page:** [Radon-Nikodym Theorem](https://proofwiki.org/wiki/Radon-Nikodym_Theorem). It says: “then: g₁ = g₂ μ-almost everywhere.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Lebesgue integral lets limits pass inside the integral
 
@@ -539,11 +539,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 28A25 (Integration with respect to measures and other set functions), 28A20. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The Lebesgue integral of a nonnegative measurable f is the supremum of the integrals of nonnegative simple functions s ≤ f, where each value of s counts times the measure of its level set. For an integrable real function, subtract the integral of its negative part from that of its positive part (our own).
+**Definition.** A simple function takes finitely many values, and its integral is the sum of each value times the measure of its level set. The Lebesgue integral of a nonnegative measurable f is the supremum of the integrals of simple functions s with 0 ≤ s ≤ f. For an integrable real function, subtract the integral of its negative part from that of its positive part (our own).
 
 **Problem.** If nonnegative measurable functions increase pointwise to f, their integrals tend to ∫f. If measurable real functions converge pointwise to f under a common integrable absolute bound, their integrals tend to ∫f.
 
-**How the definition helps.** Measurability passes to pointwise limits, and the hypotheses ensure that each limit has a defined integral (our own). The monotone convergence theorem handles increasing nonnegative functions, and the dominated convergence theorem handles the common integrable bound (our own).
+**How the definition helps.** For a nonnegative simple s ≤ f and c &lt; 1, the sets where fₙ ≥ c·s increase to the whole space (our own). Countable additivity then gives lim ∫fₙ ≥ c∫s, and the supremum over s and c gives the first statement (our own). For the second statement, with bound g, apply the first to the increasing tail infima of g + fₙ and of g − fₙ (our own).
 
 **Wikipedia:** [Lebesgue integral](https://en.wikipedia.org/wiki/Lebesgue_integral), [Dominated convergence theorem](https://en.wikipedia.org/wiki/Dominated_convergence_theorem). It says: “The main purpose of the Lebesgue integral is to provide an integral notion where limits of integrals hold under mild assumptions.”
 
@@ -566,7 +566,7 @@
 
 **Paper or page:** [Integral of Positive Measurable Function is Monotone](https://proofwiki.org/wiki/Integral_of_Positive_Measurable_Function_is_Monotone). It says: “This can be summarized by saying that ∫ · dμ is monotone.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The lower-test integral makes Markov’s bound a single comparison
 
@@ -582,7 +582,7 @@
 
 **Paper or page:** [Markov's Inequality](https://proofwiki.org/wiki/Markov's_Inequality). It says: “μ({x ∈ A : \|f(x)\| ≥ t}) ≤ (1/t) ∫ₐ \|f\| dμ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Absolute integrability rules out conflicting orders in Fubini’s theorem
 
@@ -598,7 +598,7 @@
 
 **Wikipedia:** [Fubini's theorem](https://en.wikipedia.org/wiki/Fubini%27s_theorem). It says: “Use the condition that the functions are integrable to write them as the difference of two positive integrable functions and apply Tonelli's theorem to each of these.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Measurable rectangles make every section of a product set measurable
 
@@ -614,7 +614,7 @@
 
 **Paper or page:** [Vertical Section of Measurable Set is Measurable](https://proofwiki.org/wiki/Vertical_Section_of_Measurable_Set_is_Measurable). It says: “where Eₓ is the x-vertical section of E.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Requiring σ-finite measures makes Tonelli's theorem true
 
@@ -630,7 +630,7 @@
 
 **Wikipedia:** [Fubini's theorem](https://en.wikipedia.org/wiki/Fubini%27s_theorem). It says: “This shows that Tonelli's theorem can fail for spaces that are not σ-finite no matter which product measure is chosen.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Testing box volumes identifies the product as Lebesgue measure
 
@@ -648,7 +648,7 @@
 
 **Paper or page:** [Existence and Uniqueness of Lebesgue Measure](https://proofwiki.org/wiki/Existence_and_Uniqueness_of_Lebesgue_Measure). It says: “Then Lebesgue measure, the extension of λⁿ to the Borel σ-algebra ℬ(ℝⁿ), exists and is unique.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Standard Borel spaces always have conditional distributions
 
@@ -656,11 +656,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 28A05 (Classes of sets (Borel fields, σ-rings, etc.), measurable sets, Suslin sets, analytic sets), 60A10, 60B05. arXiv math.PR. Level 3: graduate.
 
-**Definition.** A measurable space is standard Borel if its σ-algebra is the Borel σ-algebra of a Polish topology, one given by a complete separable metric. Up to isomorphism these are the countable discrete spaces and ℝ, where a law is fixed by countably many numbers (our own).
+**Definition.** A measurable space is standard Borel if its σ-algebra is the Borel σ-algebra of a Polish topology, one given by a complete separable metric. Given a sub-σ-algebra 𝒢, a regular conditional distribution chooses the conditional probabilities P(A \| 𝒢)(x) to be a probability measure in A for every x. A Markov kernel from X to Y is a measurable family of probabilities on Y, one for each point of X.
 
-**Problem.** On a standard Borel probability space, every sub-σ-algebra admits a regular conditional distribution of the identity. Given an input probability, every Markov kernel between standard Borel spaces has a Bayesian inverse, unique almost surely under the output law.
+**Problem.** On a standard Borel probability space, every sub-σ-algebra admits a regular conditional distribution. Every Markov kernel between such spaces, with an input law, has an almost surely unique Bayesian inverse, a reverse kernel with the same joint law.
 
-**How the definition helps.** Because the space is countable or a copy of ℝ, conditional probabilities of countably many generating sets fit together into a regular conditional distribution (our own). Disintegrating the joint law of input and output over the output gives the Bayesian inverse (our own). A countable generating class makes it unique outside one null set of the output law (our own).
+**How the definition helps.** Up to isomorphism, a standard Borel space is a countable discrete space or ℝ (our own). There, conditional probabilities of countably many generating sets fit together into a regular conditional distribution (our own). Disintegrating the joint law of input and output over the output gives the Bayesian inverse (our own). A countable generating class makes it unique outside one null set of the output law (our own).
 
 **nLab:** [standard Borel space](https://ncatlab.org/nlab/show/standard+Borel+space), [Markov kernel](https://ncatlab.org/nlab/show/Markov+kernel), [Markov category](https://ncatlab.org/nlab/show/Markov+category). It says: “They provide a setting for many constructions in probability theory, including conditional probability, disintegration, and countable products.”
 
@@ -674,7 +674,7 @@
 
 *True by definition. Confidence: medium.* MSC 28A10 (Real- or complex-valued set functions), 28A25. arXiv math.CA. Level 3: graduate.
 
-**Definition.** The total variation \|μ\|(A) is the largest total absolute mass that a finite measurable partition of A can show. It is the supremum, over such partitions, of the sum of \|μ(piece)\| for signed or complex μ (our own).
+**Definition.** The total variation \|μ\|(A) of a signed or complex measure μ is the supremum of ∑\|μ(Aᵢ)\| over finite measurable partitions A₁, …, Aₙ of A (our own).
 
 **Problem.** Always \|μ(A)\| ≤ \|μ\|(A). Every positive measure ν with \|μ(A)\| ≤ ν(A) for all measurable A satisfies \|μ\|(A) ≤ ν(A).
 
@@ -682,7 +682,7 @@
 
 **Paper or page:** [Total Variation is Smallest Measure exceeding Modulus of Measure](https://proofwiki.org/wiki/Total_Variation_is_Smallest_Measure_exceeding_Modulus_of_Measure). It says: “\|μ(A)\| ≤ ν(A) for each A ∈ Σ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Total variation adds both signs
 
@@ -690,15 +690,15 @@
 
 *True by definition.* MSC 28A10 (Real- or complex-valued set functions). arXiv math.CA. Level 3: graduate.
 
-**Definition.** For a finite signed measure μ, split the space into measurable sets P and N. Every measurable subset of P has mass ≥ 0, and every measurable subset of N has mass ≤ 0. Then \|μ\|(A) = μ(A ∩ P) − μ(A ∩ N), a sum of two nonnegative measures (our own).
+**Definition.** A Hahn decomposition of a finite signed measure μ splits the space into measurable sets P and N. Every measurable subset of P has mass ≥ 0, and every measurable subset of N has mass ≤ 0. The total variation of μ is \|μ\|(A) = μ(A ∩ P) − μ(A ∩ N) (our own).
 
 **Problem.** The total variation of a finite signed measure is a nonnegative measure.
 
-**How the definition helps.** A sum of two nonnegative measures is a nonnegative measure, so the theorem holds at once (our own). The Hahn decomposition theorem supplies P and N (our own). The value equals the supremum of absolute partition sums, so it does not depend on the choice of P and N (our own).
+**How the definition helps.** Both μ(A ∩ P) and −μ(A ∩ N) are nonnegative measures in A, so their sum \|μ\| is a nonnegative measure (our own). The Hahn decomposition theorem supplies P and N (our own). The value equals the supremum of absolute partition sums, so it does not depend on the choice of P and N (our own).
 
 **Paper or page:** [Variation of Signed Measure is Measure](https://proofwiki.org/wiki/Variation_of_Signed_Measure_is_Measure). It says: “Then \|μ\| is a measure.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite mass controls small sets
 
@@ -706,15 +706,15 @@
 
 *Rules out counterexamples.* MSC 28A12 (Contents, measures, outer measures, capacities). arXiv math.CA. Level 3: graduate.
 
-**Definition.** A finite measure ν is absolutely continuous with respect to μ if it vanishes on every measurable set of μ-mass zero. Finiteness makes ν of a decreasing sequence of sets tend to ν of their intersection (our own).
+**Definition.** A finite measure ν is absolutely continuous with respect to μ if it vanishes on every measurable set of μ-mass zero.
 
 **Problem.** Suppose ν is finite and absolutely continuous with respect to μ. For every ε &gt; 0, some δ &gt; 0 ensures ν(A) &lt; ε for every measurable A with μ(A) &lt; δ.
 
-**How the definition helps.** If the bound fails for some ε, choose sets Aₙ with μ(Aₙ) ≤ 2⁻ⁿ and ν(Aₙ) ≥ ε (our own). The unions of their tails decrease to a μ-null set that keeps ν-mass at least ε, a contradiction (our own). Without finiteness it fails: take ν counting measure on the positive integers and μ({n}) = 2⁻ⁿ (our own).
+**How the definition helps.** If the bound fails for some ε, choose sets Aₙ with μ(Aₙ) ≤ 2⁻ⁿ and ν(Aₙ) ≥ ε (our own). The unions of their tails decrease to a μ-null set, and each union has ν-mass at least ε (our own). Because ν is finite, the ν-mass of the limit set is also at least ε, a contradiction (our own). Without finiteness it fails: take ν counting measure on the positive integers and μ({n}) = 2⁻ⁿ (our own).
 
 **Paper or page:** [Characterization of Absolutely Continuous Measures](https://proofwiki.org/wiki/Characterization_of_Absolutely_Continuous_Measures). It says: “for each ε &gt; 0 there exists δ &gt; 0 such that for each A ∈ Σ with μ(A) &lt; δ, we have ν(A) &lt; ε.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Truly continuous measures give Radon–Nikodym without σ-finiteness
 
@@ -722,11 +722,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 28A12 (Contents, measures, outer measures, capacities), 28A25. arXiv math.FA. Level 3: graduate.
 
-**Definition.** A real finitely additive set function ν is truly continuous with respect to μ if, for each ε &gt; 0, it is small away from one set of finite measure. Precisely, some measurable E with μ(E) &lt; ∞ and some δ &gt; 0 give \|ν(F)\| &lt; ε whenever μ(E ∩ F) &lt; δ.
+**Definition.** Let ν be a real finitely additive function on the measurable sets of a measure μ. It is truly continuous with respect to μ if, for each ε &gt; 0, it is small away from one set of finite measure. Precisely, some measurable E with μ(E) &lt; ∞ and some δ &gt; 0 give \|ν(F)\| &lt; ε whenever μ(E ∩ F) &lt; δ.
 
 **Problem.** A real finitely additive ν has an integrable density with respect to μ exactly when ν is truly continuous with respect to μ. A density f satisfies ν(E) = ∫<sub>E</sub> f dμ for every measurable E.
 
-**How the definition helps.** True continuity is the finite-measure control that the Radon–Nikodym theorem needs when μ is not σ-finite (our own). On an uncountable set with the countable–cocountable σ-algebra, let μ be counting measure and let ν give cocountable sets mass one. Then ν is absolutely continuous, but for each finite E its complement F has μ(E ∩ F) = 0 and ν(F) = 1 (our own).
+**How the definition helps.** True continuity puts ν on a countable union of sets of finite measure: take the set E for each ε = 1/n (our own). There ν is countably additive and vanishes on μ-null sets, so the Radon–Nikodym theorem for σ-finite measures gives the density (our own). On an uncountable set with the countable–cocountable σ-algebra, let μ be counting measure and let ν give cocountable sets mass one. Then ν is absolutely continuous, but for each finite E its complement F has μ(E ∩ F) = 0 and ν(F) = 1 (our own).
 
 **nLab:** [Radon–Nikodym derivative](https://ncatlab.org/nlab/show/Radon%E2%80%93Nikodym+derivative). It says: “The following example shows that the condition of being truly continuous is necessary in the non-σ-finite case.”
 
@@ -748,7 +748,7 @@
 
 **nLab:** [absolutely continuous measure](https://ncatlab.org/nlab/show/absolutely+continuous+measure). It says: “This measure f ν is absolutely continuous with respect to ν.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Continuous sections keep substitution measurable
 
@@ -756,15 +756,15 @@
 
 *Rules out counterexamples.* MSC 28A20 (Measurable and nonmeasurable functions, sequences of measurable functions, modes of convergence), 26B40. arXiv math.CA. Level 3: graduate.
 
-**Definition.** A Carathéodory function W(x, y), with x in an open set Ω of Euclidean space and y in a Euclidean space, is Lebesgue measurable in x for each fixed y. Outside one null set of x, it is continuous in y, so limits in y pass through W (our own).
+**Definition.** Let Ω be an open set in Euclidean space. A Carathéodory function W(x, y), for x in Ω and y in ℝᵐ, is Lebesgue measurable in x for each fixed y. For almost every x, it is also continuous in y.
 
-**Problem.** For each Lebesgue measurable map u from Ω into the space of y values, x ↦ W(x, u(x)) is Lebesgue measurable.
+**Problem.** Let W be a Carathéodory function. For each Lebesgue measurable map u from Ω into ℝᵐ, the function x ↦ W(x, u(x)) is Lebesgue measurable.
 
 **How the definition helps.** Approximate u by measurable maps uₖ with countably many values; each x ↦ W(x, uₖ(x)) is measurable by measurability in x (our own). Continuity in y makes W(x, uₖ(x)) tend to W(x, u(x)) outside the fixed null set (our own). Without continuity, the indicator of {(a, a) ∣ a ∈ A} for nonmeasurable A ⊂ ℝ has measurable sections, but u(x) = x gives the indicator of A (our own).
 
 **Wikipedia:** [Carathéodory function](https://en.wikipedia.org/wiki/Carath%C3%A9odory_function). It says: “the mapping ξ ↦ W(x, ξ) is continuous for almost every x ∈ Ω.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining convergence in measure by truncated distances makes it metrizable
 
@@ -772,15 +772,15 @@
 
 *True by definition.* MSC 28A20 (Measurable and nonmeasurable functions, sequences of measurable functions, modes of convergence), 46E30. arXiv math.CA, math.FA. Level 3: graduate.
 
-**Definition.** For real measurable f and g and each measurable set E of finite measure, put ρ<sub>E</sub>(f, g) = ∫<sub>E</sub> min{\|f − g\|, 1} dμ, the error capped at one. Local convergence in measure is convergence in all these pseudometrics, and ρ<sub>E</sub> grows with E (our own).
+**Definition.** For a measurable set E of finite measure, the capped distance between real measurable f and g is ρ<sub>E</sub>(f, g) = ∫<sub>E</sub> min{\|f − g\|, 1} dμ. Functions fₙ converge in measure to f, in the local sense, if ρ<sub>E</sub>(fₙ, f) → 0 for every such E (our own).
 
 **Problem.** On a finite measure space, convergence in measure comes from one metric on measurable functions, once functions equal almost everywhere are identified.
 
-**How the definition helps.** On a finite measure space, ρ<sub>X</sub> dominates every ρ<sub>E</sub>, so the single pseudometric ρ<sub>X</sub> gives the topology. It is zero exactly when the functions agree almost everywhere, so it is a metric on the classes (our own). Splitting the integral at a positive error threshold gives the usual test for convergence in measure (our own).
+**How the definition helps.** On a finite measure space X, each ρ<sub>E</sub> is at most ρ<sub>X</sub>, so the single pseudometric ρ<sub>X</sub> gives the topology. It is zero exactly when the functions agree almost everywhere, so it is a metric on the classes (our own). Splitting the integral at a positive error threshold gives the usual test for convergence in measure (our own).
 
 **Wikipedia:** [Convergence in measure](https://en.wikipedia.org/wiki/Convergence_in_measure). It says: “When μ(X) &lt; ∞, we may consider only one metric ρ<sub>X</sub>, so the topology of convergence in finite measure is metrizable.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the Lebesgue integral by horizontal slices gives the layer cake formula
 
@@ -788,15 +788,15 @@
 
 *True by definition.* MSC 28A25 (Integration with respect to measures and other set functions), 26A42. arXiv math.CA. Level 3: graduate.
 
-**Definition.** For nonnegative measurable f, slice the region under its graph horizontally; the slice at height t has measure F(t) = μ{x ∣ f(x) &gt; t}. Define ∫f dμ as the improper Riemann integral of F over (0, ∞). To allow infinite values, take the supremum of ∫ₐᵇ min{F(t), M} dt over 0 &lt; a &lt; b &lt; ∞ and M &gt; 0 (our own).
+**Definition.** For a nonnegative measurable f, let F(t) = μ{x ∣ f(x) &gt; t}, the measure of the horizontal slice at height t. The Lebesgue integral ∫f dμ is defined as the improper Riemann integral of F over (0, ∞). To allow infinite values, take the supremum of ∫ₐᵇ min{F(t), M} dt over 0 &lt; a &lt; b &lt; ∞ and M &gt; 0 (our own).
 
 **Problem.** Let f be nonnegative and measurable. Its integral equals the integral over t from 0 to ∞ of μ{f &gt; t}, also when both are infinite.
 
-**How the definition helps.** With this definition the formula is the definition itself, as Wikipedia notes. The real content is that the slice integral agrees with the simple-function integral (our own). Check it for simple functions, then pass to increasing limits by monotone convergence (our own).
+**How the definition helps.** With this definition the formula is the definition itself. The real content is that the slice integral agrees with the simple-function integral (our own). Check it for simple functions, then pass to increasing limits by monotone convergence (our own).
 
 **Wikipedia:** [Lebesgue integral](https://en.wikipedia.org/wiki/Lebesgue_integral). It says: “The Lebesgue integral may then be defined as the improper Riemann integral of f∗:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A Young measure is a point mass exactly under convergence in measure
 
@@ -804,7 +804,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 28A33 (Spaces of measures, convergence of measures), 49J45. arXiv math.AP, math.FA. Level 3: graduate.
 
-**Definition.** A sequence zⱼ generates the Young measure ν when F(zⱼ) converges weakly-\* in L∞ to x ↦ ∫F dνₓ for every bounded continuous F. Here each νₓ is a probability measure on the possible values, the limiting distribution of the values of zⱼ near x.
+**Definition.** Measurable maps zⱼ generate the Young measure ν if F(zⱼ) converges weakly-\* in L∞ to x ↦ ∫F dνₓ for every bounded continuous F. Weak-\* convergence in L∞ means that the integrals against each integrable function converge. Each νₓ is a probability measure on the space of values, the limiting distribution of the values of zⱼ near x.
 
 **Problem.** On a set E of finite measure, let zⱼ generate the Young measure ν. Then zⱼ converges in measure to z if and only if νₓ is the point mass at z(x) for almost every x.
 
@@ -822,7 +822,7 @@
 
 *Rules out counterexamples.* MSC 28A33 (Spaces of measures, convergence of measures). arXiv math.CA. Level 3: graduate.
 
-**Definition.** Measures μₙ converge vaguely to μ if ∫f dμₙ → ∫f dμ for every continuous f that is zero outside a compact set. A uniform bound on total masses keeps the far-out part of a test tending to zero at infinity small in every integral (our own).
+**Definition.** Measures μₙ converge vaguely to μ if ∫f dμₙ → ∫f dμ for every continuous f that is zero outside a compact set. Their masses are uniformly bounded if some M has μₙ(ℝ) ≤ M for every n.
 
 **Problem.** Suppose finite positive Borel measures on the line converge vaguely to a finite measure and have uniformly bounded masses. Their integrals converge against every continuous function vanishing at infinity.
 
@@ -830,7 +830,7 @@
 
 **Paper or page:** [Vague Convergence of Uniformly Bounded Sequence of Finite Borel Measures implies Convergence of Integrals of Bounded Continuous Functions Vanishing at Infinity](https://proofwiki.org/wiki/Vague_Convergence_of_Uniformly_Bounded_Sequence_of_Finite_Borel_Measures_implies_Convergence_of_Integrals_of_Bounded_Continuous_Functions_Vanishing_at_Infinity). It says: “∫ f dμₙ → ∫ f dμ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lipschitz tests bound closed-set masses
 
@@ -838,15 +838,15 @@
 
 *True by definition.* MSC 28A33 (Spaces of measures, convergence of measures). arXiv math.PR, math.CA. Level 3: graduate.
 
-**Definition.** A bounded Lipschitz test is a bounded real function f on a metric space with \|f(x) − f(y)\| ≤ L·d(x, y) for some finite L. Such tests can fade the indicator of a closed set C to zero within distance 1/n, as fₙ(x) = max(0, 1 − n·dist(x, C)) (our own).
+**Definition.** A bounded Lipschitz test is a bounded real function f on a metric space with \|f(x) − f(y)\| ≤ L·d(x, y) for some finite L.
 
 **Problem.** Suppose Borel probabilities on a metric space converge against every bounded Lipschitz test to a Borel probability P. For every closed C, their masses on C have limit superior at most P(C).
 
-**How the definition helps.** Each probability Pₖ satisfies Pₖ(C) ≤ ∫fₙ dPₖ, which tends to ∫fₙ dP, so lim sup Pₖ(C) ≤ ∫fₙ dP (our own). As n grows, fₙ decreases to the indicator of the closed set C, so ∫fₙ dP tends to P(C) by bounded convergence (our own).
+**How the definition helps.** The test fₙ(x) = max(0, 1 − n·dist(x, C)) is bounded Lipschitz, equals 1 on C and is 0 beyond distance 1/n from C (our own). Each probability Pₖ satisfies Pₖ(C) ≤ ∫fₙ dPₖ, which tends to ∫fₙ dP, so lim sup Pₖ(C) ≤ ∫fₙ dP (our own). As n grows, fₙ decreases to the indicator of the closed set C, so ∫fₙ dP tends to P(C) by bounded convergence (our own).
 
 **Wikipedia:** [Convergence of measures](https://en.wikipedia.org/wiki/Convergence_of_measures). It says: “lim sup Pₙ(C) ≤ P(C) for all closed sets C of space S”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Strongly converging factors enter Young measures as point masses
 
@@ -858,7 +858,7 @@
 
 **Problem.** On a set of finite measure, let uⱼ → u almost everywhere and let vⱼ generate the Young measure ν. Then for every bounded continuous G, the functions G(uⱼ, vⱼ) converge weakly-\* to x ↦ ∫G(u(x), λ) dνₓ(λ).
 
-**How the definition helps.** A factor that converges almost everywhere has a point mass as its Young measure, so the pair generates the product of that point mass with νₓ (our own). The proof compares (uⱼ, vⱼ) with (u, vⱼ); they differ by a sequence that tends to 0 in measure, which does not change the Young measure (our own). This is how a nonlinear term f(u, ∇u) passes to the limit when u converges strongly and only ∇u oscillates (our own).
+**How the definition helps.** A factor that converges almost everywhere has a point mass as Young measure, so the pair generates the product of this mass with νₓ (our own). The proof compares (uⱼ, vⱼ) with (u, vⱼ), which differ by a sequence that tends to 0 in measure (our own). Such a difference does not change the Young measure (our own). Integrating G against the product measure gives ∫G(u(x), λ) dνₓ(λ).
 
 **Paper or page:** [A Norton-Hoff model with an elastic and inelastic constitutive relationships dependent on temperature](https://arxiv.org/abs/2109.13998). It says: “suppose that uⱼ → u a.e. while vⱼ generates the Young measure ν. Then the sequence of pairs (uⱼ, vⱼ) : E → ℝⁿ⁺ᵐ generates the Young measure x → δ<sub>u</sub>(x) ⊗ νₓ.”
 
@@ -872,15 +872,15 @@
 
 *Rules out counterexamples.* MSC 28A35 (Measures and integrals in product spaces). arXiv math.CA. Level 3: graduate.
 
-**Definition.** A measure is σ-finite if countably many measurable sets of finite mass cover the space. For two σ-finite measures, the product is a countable union of finite-mass rectangles, and on each of them rectangle masses fix the measure (our own).
+**Definition.** A measure is σ-finite if countably many measurable sets of finite mass cover the space. The product σ-algebra of two measurable spaces is generated by the measurable rectangles A × B.
 
-**Problem.** For two σ-finite measures, exactly one measure on the product σ-algebra, the one generated by measurable rectangles, gives each rectangle the product of its side masses, with 0·∞ = 0.
+**Problem.** For two σ-finite measures, exactly one measure on the product σ-algebra gives each measurable rectangle the product of its side masses, with 0·∞ = 0.
 
-**How the definition helps.** Rectangles are closed under intersection, so the uniqueness theorem for finite measures applies on each finite-mass rectangle, and the extension theorem gives existence (our own). Without σ-finiteness, take length and counting measure on \[0, 1\]. Summing lengths of horizontal sections gives the diagonal mass zero, while adding length along the diagonal gives it mass one, and every rectangle keeps its mass (our own).
+**How the definition helps.** σ-finiteness covers the product by countably many rectangles of finite mass (our own). Rectangles are closed under intersection, so the uniqueness theorem for finite measures applies on each such rectangle, and the extension theorem gives existence (our own). Without σ-finiteness, take length and counting measure on \[0, 1\]. Summing lengths of horizontal sections gives the diagonal mass zero, and adding length along the diagonal gives it mass one, with the same rectangle masses (our own).
 
 **Wikipedia:** [Product measure](https://en.wikipedia.org/wiki/Product_measure). It says: “In fact, when the spaces are σ-finite, the product measure is uniquely defined, and for every measurable set E,”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining product measure by integrating sections makes Tonelli's equality hold by construction
 
@@ -888,7 +888,7 @@
 
 *True by definition.* MSC 28A35 (Measures and integrals in product spaces). arXiv math.CA. Level 3: graduate.
 
-**Definition.** For σ-finite measure spaces, measure each vertical slice and integrate: the product measure of a measurable set E is ∫ ν(Eₓ) dμ(x). Here Eₓ = {y ∣ (x, y) ∈ E} is the section of E at x.
+**Definition.** For σ-finite measure spaces (X, μ) and (Y, ν), the product measure of a measurable set E ⊂ X × Y is ∫ ν(Eₓ) dμ(x). Here Eₓ = {y ∣ (x, y) ∈ E} is the section of E at x.
 
 **Problem.** For σ-finite measures, the integral of a nonnegative measurable function on the product equals the iterated integral, first over y and then over x.
 
@@ -896,7 +896,7 @@
 
 **Paper or page:** [Existence of Product Measures](https://proofwiki.org/wiki/Existence_of_Product_Measures). It says: “ρ₁(E) = ∫<sub>X</sub> ν(E<sub>x</sub>) dμ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fiber averages contract integral norms
 
@@ -904,7 +904,7 @@
 
 *True by definition.* MSC 28A50 (Integration and disintegration of measures). arXiv math.PR. Level 3: graduate.
 
-**Definition.** Let ν be the image law of m under φ, and disintegrate m into a probability kernel of fiber laws mᵧ. For ν-almost every y, mᵧ lives on φ⁻¹({y}), and ∫mᵧ(A) dν(y) = m(A) for every Borel A. The fiber average of f at y is its mean ∫f dmᵧ on that fiber (our own).
+**Definition.** A disintegration of a probability m along a Borel map φ, with image law ν, is a measurable family of fiber laws mᵧ. For ν-almost every y, mᵧ is a probability on φ⁻¹({y}), and ∫mᵧ(A) dν(y) = m(A) for every Borel A. The fiber average of f at y is the mean ∫f dmᵧ of f on that fiber (our own).
 
 **Problem.** Let a Borel map carry a probability on one complete separable metric space to its image law on another. For 1 ≤ p &lt; ∞, the Lᵖ norm of the fiber average is at most the original Lᵖ norm.
 
@@ -912,7 +912,7 @@
 
 **Paper or page:** [A note about charts built by Eriksson-Bique and Soultanis on metric measure spaces](https://arxiv.org/abs/2210.07010v1). It says: “{\\rm Pr}\_\\varphi (f)(y) = \\int \_\\mathsf{X}f(x)\\, \\mathrm d\\mathfrak m<sub>y</sub>(x)\\quad \\mathfrak m\_\\mathsf{Y}-\\text{a.e.},\\quad \\forall f\\in {\\rm L}<sup>p</sup>(\\mathfrak m\_\\mathsf{X}),”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### New densities reweight fiber laws
 
@@ -920,15 +920,15 @@
 
 *True by definition. Confidence: medium.* MSC 28A50 (Integration and disintegration of measures). arXiv math.PR. Level 3: graduate.
 
-**Definition.** Disintegrate m along φ into a probability kernel of fiber laws mᵧ, where mᵧ lives on φ⁻¹({y}) for almost every y under the image law ν. These fiber laws average back to m: ∫mᵧ(A) dν(y) = m(A) for every Borel A.
+**Definition.** A disintegration of a probability m along a Borel map φ, with image law ν, is a measurable family of fiber laws mᵧ. For ν-almost every y, mᵧ is a probability on φ⁻¹({y}), and ∫mᵧ(A) dν(y) = m(A) for every Borel A.
 
-**Problem.** Let m be a probability on a complete separable metric space, φ a Borel map into another, and ρ a probability density for m. The image of ρm has density h(y) = ∫ρ dmᵧ against the image of m, and where 0 &lt; h(y) &lt; ∞ the new fiber law is ρmᵧ/h(y).
+**Problem.** Let m be a probability on a complete separable metric space, φ a Borel map into another, and ρ a probability density for m. Then the image of ρm has density h(y) = ∫ρ dmᵧ against ν, and ρm has fiber laws ρmᵧ/h(y) where 0 &lt; h(y) &lt; ∞.
 
 **How the definition helps.** Reweighting by ρ acts fiber by fiber, so the weight on each fiber, h(y), is the new image density (our own). Integrating h over an image event gives its reweighted probability, and ρmᵧ/h(y) stays on the same fiber (our own). Integrating these laws against hν cancels h and recovers ρm, and fibers with h(y) equal to 0 or ∞ have zero hν-mass (our own).
 
 **Wikipedia:** [Disintegration theorem](https://en.wikipedia.org/wiki/Disintegration_theorem). It says: “for every Borel-measurable function f : Y → \[0,∞\]”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Shared fibers glue couplings
 
@@ -936,15 +936,15 @@
 
 *True by definition.* MSC 28A50 (Integration and disintegration of measures). arXiv math.PR. Level 3: graduate.
 
-**Definition.** Glue two couplings, joint laws with prescribed coordinate laws, along their shared middle law μ′. Disintegrate both over the middle coordinate. At almost every middle value, multiply the two conditional laws and keep the middle value as a coordinate, then average over μ′ (our own).
+**Definition.** A coupling is a joint law of two coordinates with prescribed laws of each coordinate. Let π couple (x, x′) and π′ couple (x′, x″), with the same law μ′ of the middle coordinate x′. Their gluing is the joint law under which x′ has law μ′ and, given x′, x and x″ are independent with their conditional laws (our own).
 
-**Problem.** Two couplings on complete separable metric spaces with a common middle law have a joint law on three coordinates whose adjacent two-coordinate marginals are the original couplings.
+**Problem.** Let two couplings on complete separable metric spaces have a common middle law. Their gluing is a law on three coordinates whose two adjacent pairs of coordinates have the original couplings as laws.
 
 **How the definition helps.** Each conditional law has mass one, so integrating out one outer coordinate leaves the other conditional law (our own). Averaging over the middle law then recovers that original coupling (our own). The disintegration theorem supplies the measurable conditional laws (our own).
 
 **Paper or page:** [Hypergraph Co-Optimal Transport: Metric and Categorical Properties](https://arxiv.org/abs/2112.03904v3). It says: “π′ ⊠ π (dx × dx′ × dx″) = π′ₓ′(dx″) πₓ′(dx) μ′(dx′).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Standard probability spaces make every measure-algebra map come from a point map
 
@@ -952,11 +952,11 @@
 
 *Rules out counterexamples.* MSC 28A60 (Measures on Boolean rings, measure algebras), 60A10. arXiv math.PR, math.DS. Level 3: graduate.
 
-**Definition.** A probability space is standard if, after removing null sets, it is isomorphic to an interval with Lebesgue measure, a countable set of atoms, or a disjoint union of both. Its measure algebra is the Boolean algebra of measurable sets, with sets that differ by a null set treated as equal.
+**Definition.** A probability space is standard if, up to null sets, it is isomorphic to an interval with Lebesgue measure, countably many atoms, or both together. Its measure algebra is the Boolean algebra of measurable sets, with sets that differ by a null set treated as equal.
 
 **Problem.** Between standard probability spaces, every probability-preserving Boolean homomorphism of measure algebras comes from inverse images under a measure-preserving point map. The point map is determined up to null sets.
 
-**How the definition helps.** On a standard space, countably many events separate points, so an event map pins down each image point; this is the spatial realization theorem (our own). The perforated interval, a set of inner measure zero and outer measure one, has the same measure algebra as the interval. A point map realizing this identity would equal the identity almost everywhere, so the perforated set would contain a set of full length, which it does not (our own).
+**How the definition helps.** On a standard space, countably many events separate points, so an event map pins down each image point; this is the spatial realization theorem (our own). The perforated interval, a set of inner measure zero and outer measure one, has the same measure algebra as the interval. A point map realizing this identity would equal the identity almost everywhere, so the perforated set would contain a set of full length, a contradiction (our own).
 
 **Wikipedia:** [Standard probability space](https://en.wikipedia.org/wiki/Standard_probability_space). It says: “It may seem that every homomorphism of measure algebras has to correspond to some measure preserving map, but it is not so. However, for standard probability spaces each F corresponds to some f.”
 
@@ -970,9 +970,9 @@
 
 *True by definition.* MSC 28A75 (Length, area, volume, other geometric measure theory). arXiv math.MG. Level 3: graduate.
 
-**Definition.** The flat norm of a Euclidean k-current T is the cheapest way to write T as a piece plus a boundary. It is the infimum of mass(R) + mass(S) over all T = R + ∂S with finite-mass currents R of dimension k and S of dimension k + 1, or ∞ if none exists (our own).
+**Definition.** A k-current T in ℝⁿ generalizes an oriented k-dimensional surface: it has a mass, which generalizes area, and a boundary ∂T with ∂∂T = 0. The flat norm of a k-current T is the infimum of mass(R) + mass(S) over all ways to write T = R + ∂S (our own). Here R is a k-current and S a (k+1)-current, both of finite mass, and the infimum is ∞ if no such pair exists.
 
-**Problem.** The boundary operator is a contraction for the flat norm on Euclidean currents of finite flat norm.
+**Problem.** The boundary operator does not increase the flat norm of a current in ℝⁿ: flat(∂T) ≤ flat(T) for every current T.
 
 **How the definition helps.** Each decomposition T = R + ∂S gives ∂T = ∂R, because ∂∂S = 0 (our own). So ∂T = 0 + ∂R is a decomposition of cost mass(R) ≤ mass(R) + mass(S) (our own). Taking the infimum gives flat(∂T) ≤ flat(T) (our own).
 
@@ -996,7 +996,7 @@
 
 **Wikipedia:** [Rectifiable set](https://en.wikipedia.org/wiki/Rectifiable_set). It says: “Equivalently, the fᵢ may be taken to be Lipschitz continuous without altering the definition.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normal components count boundary crossings
 
@@ -1004,15 +1004,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 28A75 (Length, area, volume, other geometric measure theory). arXiv math.CA. Level 3: graduate.
 
-**Definition.** A set E has finite perimeter when the distributional gradient of its indicator is a finite vector measure. Its reduced boundary is the set of points where this gradient, divided by its total variation on shrinking centered balls, tends to a unit vector, the normal.
+**Definition.** A set E in ℝⁿ has finite perimeter if the distributional gradient of its indicator is a finite vector measure. The reduced boundary is where this gradient, divided by its total variation on shrinking centered balls, tends to a unit vector. That unit vector is the normal at the point.
 
-**Problem.** Let E be a bounded set of finite perimeter in ℝⁿ, and integrate the absolute last component of its normal over the reduced boundary against (n−1)-dimensional Hausdorff measure. The result equals the integral over horizontal coordinates x′ of the number of reduced boundary points on the vertical line through x′.
+**Problem.** For a bounded set E of finite perimeter in ℝⁿ, let N(x′) count the reduced boundary points on the vertical line over x′ in ℝⁿ⁻¹. Then the integral of \|νₙ\| over the reduced boundary, against (n−1)-dimensional Hausdorff measure, equals ∫N(x′) dx′, where νₙ is the last component of the normal.
 
 **How the definition helps.** The reduced boundary carries a normal and, by De Giorgi's theorem, a tangent plane at almost every point, so the projection formula can be stated (our own). Projecting that plane onto the horizontal coordinates scales area by the absolute last component of the normal (our own). The area formula integrates this factor and counts the points in each fiber (our own).
 
 **Paper or page:** [The Petty projection inequality for sets of finite perimeter](https://arxiv.org/abs/2102.07103v1). It says: “\\int\_{\\partial<sup>\\ast</sup>E}g(x)\|\\nu<sup>E<sub>y</sub></sup>(x)\|d\\mathcal{H}<sup>n-1</sup>(x)=\\int\_{\\mathbb{R}<sup>n-1</sup>}dx<sup>\\prime</sup>\\int\_{(\\partial<sup>\\ast</sup>E)\_{x<sup>\\prime</sup>}}g(x<sup>\\prime</sup>,y)d\\mathcal{H}<sup>0</sup>(y).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reduced boundaries ignore null holes
 
@@ -1020,15 +1020,15 @@
 
 *Rules out counterexamples.* MSC 28A75 (Length, area, volume, other geometric measure theory). arXiv math.CA, math.MG. Level 3: graduate.
 
-**Definition.** A set has finite perimeter if the distributional gradient of its indicator is a finite vector measure; this gradient sees the set only through integrals, so it ignores null sets. The reduced boundary is where the gradient, divided by its total variation on shrinking centered balls, tends to a unit vector.
+**Definition.** A set has finite perimeter if the distributional gradient of its indicator is a finite vector measure. The reduced boundary is where this gradient, divided by its total variation on shrinking centered balls, tends to a unit vector.
 
-**Problem.** Changing a set of finite perimeter on a Lebesgue null set preserves its reduced boundary. Its perimeter measure equals normalized (n−1)-dimensional Hausdorff measure restricted to that boundary in ℝⁿ.
+**Problem.** Changing a set of finite perimeter on a Lebesgue null set preserves its reduced boundary. Its perimeter measure, the total variation of the gradient, equals normalized (n−1)-dimensional Hausdorff measure restricted to the reduced boundary in ℝⁿ.
 
-**How the definition helps.** The reduced boundary is built from the gradient measure alone, and that measure does not change when the set changes on a null set. Removing a countable dense set from an open ball makes every point of the ball a topological boundary point, but the reduced boundary stays the sphere (our own). De Giorgi's structure theorem identifies the perimeter measure with normalized (n−1)-dimensional Hausdorff measure on the reduced boundary.
+**How the definition helps.** The gradient sees the set only through integrals of its indicator, so it does not change when the set changes on a null set. The reduced boundary is built from the gradient alone, so it does not change either. Removing a countable dense set from an open ball makes the whole closed ball the topological boundary, but the reduced boundary stays the sphere (our own). De Giorgi's structure theorem identifies the perimeter measure with normalized (n−1)-dimensional Hausdorff measure on the reduced boundary.
 
 **Paper or page:** [Rectifiability; a survey](https://arxiv.org/abs/2112.00540v3). It says: “Let E ⊂ ℝⁿ be a set of finite perimeter. Then ∂∗E is (n−1)-rectifiable”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Covering fixes packing premeasure
 
@@ -1036,11 +1036,11 @@
 
 *Rules out counterexamples.* MSC 28A78 (Hausdorff and packing measures). arXiv math.MG. Level 3: graduate.
 
-**Definition.** For s &gt; 0, the packing premeasure of E packs disjoint balls centered in E with diameters at most δ and takes the supremum of the sums of diameterˢ, in the limit δ → 0. Packing measure then takes the cheapest countable cover: the infimum over countable covers of E of the sums of the pieces' premeasures.
+**Definition.** For s &gt; 0, a δ-packing of E is a family of disjoint balls centered in E with diameters at most δ. The packing premeasure of E is the limit, as δ → 0, of the supremum of the sums of diameterˢ over δ-packings. The packing measure of E is the infimum, over countable covers of E, of the sum of the premeasures of the pieces.
 
 **Problem.** Packing measure is countably subadditive and gives countable sets zero measure in every positive dimension. Packing premeasure need not do either.
 
-**How the definition helps.** Covering by countably many pieces builds in countable subadditivity, by joining nearly optimal covers with summable errors (our own). A singleton holds at most one packing ball, so its premeasure is 0 for s &gt; 0, and every countable set has packing measure zero (our own). The rationals in \[0, 1\] have positive one-dimensional premeasure, since equally spaced rational centers carry arbitrarily fine disjoint balls of total diameter at least one-half (our own).
+**How the definition helps.** Covering by countably many pieces builds in countable subadditivity, by joining nearly optimal covers with summable errors (our own). A singleton holds at most one packing ball, so its premeasure is 0 for s &gt; 0, and every countable set has packing measure zero (our own). The rationals in \[0, 1\] have positive premeasure for s = 1, since evenly spaced rational centers carry fine disjoint balls of total diameter at least one-half (our own).
 
 **Wikipedia:** [Packing dimension](https://en.wikipedia.org/wiki/Packing_dimension). It says: “the packing measure of S is the infimum of the packing pre-measures of countable covers of S.”
 
@@ -1054,7 +1054,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 28A78 (Hausdorff and packing measures), 28A80. arXiv math.CA. Level 3: graduate.
 
-**Definition.** For s ≥ 0, cover the set by countably many nonempty sets of diameter at most δ, each set of diameter d costing dˢ, which falls as s grows once d &lt; 1 (cost one per set when s = 0). The unnormalized Hausdorff measure at s is the limit, as δ → 0, of the cheapest total cost. The Hausdorff dimension is the infimum of exponents where this measure is zero.
+**Definition.** At exponent s ≥ 0, a countable cover by nonempty sets costs the sum of the s-th powers of their diameters, with 0⁰ = 1. The unnormalized Hausdorff measure at s is the limit, as δ → 0, of the infimum of costs over covers with diameters at most δ. The Hausdorff dimension is the infimum of the exponents s where this measure is zero.
 
 **Problem.** For a subset of Euclidean space, Hausdorff measure is infinite below its dimension and zero above it. At the dimension itself, it can be zero, finite positive, or infinite.
 
@@ -1062,7 +1062,7 @@
 
 **Paper or page:** [Strictly Positive Hausdorff Measure implies Infinite Lower Dimensional Measure](https://proofwiki.org/wiki/Strictly_Positive_Hausdorff_Measure_implies_Infinite_Lower_Dimensional_Measure). It says: “ℋˢ(F) &gt; 0 ⇒ ∀ t ∈ \[0, s) : ℋᵗ(F) = +∞”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Frostman bounds force positive measure
 
@@ -1078,7 +1078,7 @@
 
 **Paper or page:** [A Study Guide to "Kaufman and Falconer estimates for radial projections"](https://arxiv.org/abs/2402.11847v1). It says: “If a Borel set X supports an s-Frostman probability measure μ, then ℋˢ(X) &gt; 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Hausdorff dimension respects countable unions
 
@@ -1086,15 +1086,15 @@
 
 *True by definition.* MSC 28A78 (Hausdorff and packing measures). arXiv math.CA. Level 3: graduate.
 
-**Definition.** Hausdorff measure is built from countable covers: at each scale δ, take the infimum of the sums of s-th powers of diameters over countable covers by sets of diameter at most δ, then let δ → 0. Because the covers are countable, this measure is countably subadditive (our own). Hausdorff dimension is the infimum of exponents giving zero measure.
+**Definition.** At exponent s, a countable cover costs the sum of the s-th powers of the diameters of its sets. The s-dimensional Hausdorff measure of a set is the limit, as δ → 0, of the infimum of costs over covers with diameters at most δ. The Hausdorff dimension is the infimum of the exponents s that give measure zero.
 
 **Problem.** The Hausdorff dimension of a countable union is the supremum of the dimensions of its members.
 
-**How the definition helps.** Above the supremum, every member has measure zero, so countable subadditivity makes the union null too; monotonicity gives the reverse inequality (our own). Box dimension, which counts boxes of one size at a time, fails this: each point has box dimension zero, but the rationals in \[0, 1\] have box dimension one (our own).
+**How the definition helps.** The covers are countable, so Hausdorff measure is countably subadditive (our own). Above the supremum, every member has measure zero, so the union has measure zero too, and monotonicity gives the reverse inequality (our own). Box dimension, which counts boxes of one size at a time, fails this (our own). Each point has box dimension zero, but the rationals in \[0, 1\] have box dimension one (our own).
 
 **Wikipedia:** [Hausdorff dimension](https://en.wikipedia.org/wiki/Hausdorff_dimension). It says: “If X=\\bigcup<sub>i\\in I</sub>X<sub>i</sub> is a finite or countable union, then \\dim\_{\\operatorname{Haus}}(X) =\\sup<sub>i\\in I</sub> \\dim\_{\\operatorname{Haus}}(X<sub>i</sub>).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Mass bounds give dimension bounds
 
@@ -1102,15 +1102,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 28A78 (Hausdorff and packing measures). arXiv math.CA. Level 3: graduate.
 
-**Definition.** Hausdorff measure at exponent s is the limit, as δ → 0, of the cheapest sum of s-th powers of diameters over countable covers by sets of diameter at most δ. Hausdorff dimension is the infimum of exponents giving zero measure, so positive s-dimensional measure gives dimension at least s.
+**Definition.** At exponent s, a countable cover costs the sum of the s-th powers of the diameters of its sets. The s-dimensional Hausdorff measure of a set is the limit, as δ → 0, of the infimum of costs over covers with diameters at most δ. The Hausdorff dimension is the infimum of the exponents s that give measure zero.
 
-**Problem.** Let a finite measure μ give a Borel set F ⊂ ℝ positive mass, with μ(I) ≤ C·diam(I)ˢ for some C, some s &gt; 0 and every sufficiently small closed interval I. Then F has Hausdorff dimension at least s.
+**Problem.** Let a finite measure μ give a Borel set F ⊂ ℝ positive mass. If μ(I) ≤ C·diam(I)ˢ for constants C and s &gt; 0 and all short enough closed intervals I, then F has Hausdorff dimension at least s.
 
-**How the definition helps.** Each set of a fine cover lies in a closed interval of the same diameter, so it carries mass at most C times its diameter to the power s (our own). The cover carries all of μ(F), so its cost is at least μ(F)/C (our own). So the s-dimensional measure of F is positive and its dimension is at least s (our own).
+**How the definition helps.** Each set of a fine cover lies in a closed interval of the same diameter d, so it carries mass at most Cdˢ (our own). The cover carries all of μ(F), so its cost is at least μ(F)/C (our own). So the s-dimensional measure of F is positive, and positive measure at s gives dimension at least s (our own).
 
 **Paper or page:** [Constructing self-similar subsets within the fractal support of Lacunary Wavelet Series for their multifractal analysis](https://arxiv.org/abs/2501.17712). It says: “μ(U) ≤ c \|U\|ᵗ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Packing dimension respects countable unions
 
@@ -1118,11 +1118,11 @@
 
 *True by definition.* MSC 28A78 (Hausdorff and packing measures), 28A80. arXiv math.CA. Level 3: graduate.
 
-**Definition.** The upper box dimension of a bounded set is the limit superior of log N(r)/log(1/r) as r → 0, where N(r) is the fewest radius-r balls that cover it. Modified upper box dimension first cuts the set into countably many bounded pieces: it is the infimum, over countable covers, of the supremum of the pieces' upper box dimensions. In Euclidean space this equals packing dimension.
+**Definition.** The upper box dimension of a bounded set is the limit superior, as r → 0, of log N(r)/log(1/r). Here N(r) is the least number of balls of radius r that cover the set. The modified upper box dimension is the infimum, over countable covers by bounded pieces, of the supremum of the pieces' upper box dimensions.
 
-**Problem.** The packing dimension of a countable union of subsets of Euclidean space equals the supremum of their packing dimensions.
+**Problem.** The modified upper box dimension of a countable union of subsets of Euclidean space is the supremum of their modified upper box dimensions. This dimension equals the packing dimension, so the same holds for packing dimension.
 
-**How the definition helps.** Above the supremum, each piece has a countable cover whose upper box dimensions stay below the bound (our own). All these covers together form one countable cover of the union, and monotonicity gives the reverse inequality (our own). The theorem identifying modified upper box dimension with packing dimension justifies the cover formula.
+**How the definition helps.** For any bound above the supremum, each set of the union has a countable cover by pieces of upper box dimension below the bound (our own). All these covers together form one countable cover of the union, and monotonicity gives the reverse inequality (our own). A separate theorem identifies modified upper box dimension with packing dimension in Euclidean space.
 
 **Wikipedia:** [Packing dimension](https://en.wikipedia.org/wiki/Packing_dimension). It says: “the packing dimension of S is equal to the upper modified box dimension of S”
 
@@ -1136,7 +1136,7 @@
 
 *Rules out counterexamples.* MSC 28A80 (Fractals), 37B10. arXiv math.DS. Level 3: graduate.
 
-**Definition.** Finitely many injective contractions on a compact metric space have a unique nonempty compact attractor A, equal to the union of its images. Strong separation means these images are pairwise disjoint. A point's address is the infinite list of maps whose nested images of A, first map outermost, all contain the point.
+**Definition.** Let finitely many injective contractions act on a compact metric space. Their attractor is the unique nonempty compact set A equal to the union of its images, and strong separation means these images are pairwise disjoint. A point's address is the infinite list of maps whose nested images of A, first map outermost, all contain the point.
 
 **Problem.** If the space and the family are nonempty and strong separation holds, each point of A has exactly one address.
 
@@ -1154,15 +1154,15 @@
 
 *True by definition.* MSC 28B05 (Vector-valued set functions, measures and integrals). arXiv math.FA. Level 3: graduate.
 
-**Definition.** A closed operator T has a graph {(x, Tx)} that is closed in the product of the two Banach spaces. With the graph norm ‖x‖ + ‖Tx‖, its domain becomes a Banach space on which T is bounded (our own).
+**Definition.** Let T be a linear operator from a subspace of a Banach space, its domain, to another Banach space. It is a closed operator if its graph {(x, Tx)} is closed in the product space. Equivalently, the domain is complete in the graph norm ‖x‖ + ‖Tx‖ (our own).
 
-**Problem.** If f takes values in the domain of T and both f and Tf are Bochner integrable, T commutes with integration. In particular, the integral of f belongs to the domain.
+**Problem.** Let T be a closed operator and let f take values in its domain, with f and Tf both Bochner integrable (integrable as Banach-valued functions). Then ∫f is in the domain and T(∫f) = ∫Tf.
 
 **How the definition helps.** Integrate the pair (f, Tf) in the product space; its Bochner integral is (∫f, ∫Tf) (our own). Simple approximations can take values in the closed graph, so this integral lies in the graph (our own). Hence ∫f is in the domain and T(∫f) = ∫Tf (our own).
 
 **Paper or page:** [A Representation of Matrix-Valued Harmonic Functions by the Poisson Integral of Non-commutative BMO Functions](https://arxiv.org/abs/2309.11752v2). It says: “T\\left(\\int \_E f(x)\\, d\\mu (x) \\right)=\\int \_E T(f(x))\\, d\\mu (x),”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Separable range rules out invisible vectors
 
@@ -1170,11 +1170,11 @@
 
 *Rules out counterexamples.* MSC 28B05 (Vector-valued set functions, measures and integrals). arXiv math.FA. Level 3: graduate.
 
-**Definition.** A Banach-valued function is weakly measurable if every continuous linear functional turns it into a measurable scalar function, and strongly measurable if it is an almost everywhere norm limit of simple functions. It is essentially separably valued if, outside a null set, its values lie in a separable subspace, where countably many functionals compute norms (our own).
+**Definition.** A Banach-valued function is strongly measurable if it is an almost everywhere limit, in norm, of simple functions. It is weakly measurable if every continuous linear functional turns it into a measurable scalar function. It is essentially separably valued if, outside a null set, its values lie in a separable subspace.
 
-**Problem.** Pettis's theorem says that weak measurability gives strong measurability when the range is essentially separable.
+**Problem.** Pettis's theorem: a weakly measurable Banach-valued function that is essentially separably valued is strongly measurable.
 
-**How the definition helps.** In a separable subspace, countably many functionals compute the norm, so weak measurability makes distances to a countable dense set measurable, and this yields simple approximations (our own). Without separability, t ↦ eₜ from \[0, 1\] into ℓ²(\[0, 1\]) is weakly measurable, since each functional is nonzero at only countably many t (our own). It is not strongly measurable, because distinct eₜ lie √2 apart and a separable subspace holds only countably many of them (our own).
+**How the definition helps.** In a separable subspace, countably many functionals compute the norm (our own). So weak measurability makes the distances to a countable dense set measurable, and this yields simple approximations (our own). Without separability, t ↦ eₜ from \[0, 1\] into ℓ²(\[0, 1\]) is weakly measurable, since each functional is nonzero at only countably many t (our own). It is not strongly measurable, because distinct eₜ lie √2 apart and a separable subspace holds only countably many of them (our own).
 
 **Paper or page:** [Kernel-Summability Methods and the Silverman-Toeplitz Theorem](https://arxiv.org/abs/2302.06770v3). It says: “A function v : E → X is strongly measurable if, and only if, the two following conditions are satisfied: v is weakly measurable; v is essentially separably valued.”
 
@@ -1188,11 +1188,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 28C05 (Integration theory via linear functionals (Radon measures, Daniell integrals, etc.), representing set functions and measures), 28A12. arXiv math.FA, math.CA. Level 3: graduate.
 
-**Definition.** Daniell's setting is a vector lattice T₀ of real functions on X with a positive linear functional I that respects monotone limits: if φₙ decreases to 0, then I(φₙ) → 0. Stone's condition asks that min(φ, 1) is in T₀ whenever φ is. Then, for nonnegative φ, min(nφ, 1) increases to the indicator of {φ &gt; 0} (our own).
+**Definition.** Let T₀ be a vector lattice of real functions on X: a vector space closed under pointwise maximum and minimum. A Daniell integral on T₀ is a positive linear functional I with I(φₙ) → 0 whenever φₙ decreases pointwise to 0. Stone's condition says that min(φ, 1) is in T₀ whenever φ is.
 
-**Problem.** Under Stone’s condition, some measure μ on a σ-algebra of subsets of X represents I. Every φ in T₀ is μ-measurable and satisfies I(φ) = ∫φ dμ.
+**Problem.** Under Stone's condition, every Daniell integral I on T₀ comes from a measure μ on a σ-algebra of subsets of X. Every φ in T₀ is μ-measurable and satisfies I(φ) = ∫φ dμ.
 
-**How the definition helps.** The truncations supply the indicators that a measure needs, so the sets {φ &gt; 0} become measurable (our own). The Daniell–Stone theorem extends I to these indicators and supplies the representing measure.
+**How the definition helps.** For nonnegative φ in T₀, Stone's condition puts min(nφ, 1) in T₀, and these functions increase to the indicator of {φ &gt; 0} (our own). So the extension of I by monotone limits can integrate this indicator, which defines the measure of {φ &gt; 0} (our own). The Daniell–Stone theorem carries out this extension and supplies the representing measure.
 
 **Paper or page:** [The Daniell Integral: Integration without measure](https://arxiv.org/abs/2211.14964v1), [The Daniell Integral: Integration without measure](https://arxiv.org/abs/2211.14964v1). It says: “with the property that χX ∧ φ ∈ T₀ whenever φ ∈ T₀. Let I be an I-integral on T₀. Then there is a σ-algebra 𝒜 on X and a measure μ on 𝒜”
 
@@ -1206,15 +1206,15 @@
 
 *True by definition. Confidence: medium.* MSC 28C10 (Set functions and measures on topological groups or semigroups, Haar measures, invariant measures), 20E18. arXiv math.FA, math.GR. Level 3: graduate.
 
-**Definition.** A profinite group G is an inverse limit of finite groups, so each continuous function is uniformly close to one that factors through a finite quotient G/N by an open normal subgroup (our own). Integrate such a function by averaging its values over G/N with equal weight (our own).
+**Definition.** A profinite group G is an inverse limit of finite groups, and its finite quotients are the groups G/N for open normal subgroups N (our own). The finite average of a function that factors through some G/N is the mean of its values over the points of G/N (our own).
 
-**Problem.** These finite averages determine Haar probability measure on any profinite group, without using Haar’s general existence theorem.
+**Problem.** Every profinite group has a Haar probability measure, a regular Borel probability invariant under translations. It is determined by the finite averages: it integrates each function that factors through a finite quotient to its finite average.
 
-**How the definition helps.** Translations permute each finite quotient, so the averages are translation invariant (our own). Passing to a finer quotient keeps the average, because every fibre has the same number of points (our own). Density extends the averages to a positive linear functional, and the Riesz representation theorem makes it a regular Borel probability measure (our own).
+**How the definition helps.** Translations permute the points of each finite quotient, so the finite averages are translation invariant (our own). Passing to a finer quotient keeps the average, because every fibre has the same number of points (our own). Every continuous function is a uniform limit of functions that factor through finite quotients, so the averages extend to a positive linear functional (our own). The Riesz representation theorem turns this functional into a regular Borel probability measure (our own).
 
 **Wikipedia:** [Compact group](https://en.wikipedia.org/wiki/Compact_group). It says: “In the profinite case there are many subgroups of finite index, and Haar measure of a coset will be the reciprocal of the index.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining Haar measure on Baire sets makes the regularity conditions unnecessary
 
@@ -1222,11 +1222,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 28C10 (Set functions and measures on topological groups or semigroups, Haar measures, invariant measures), 43A05. arXiv math.FA, math.GR. Level 3: graduate.
 
-**Definition.** On a locally compact Hausdorff group, the Baire σ-algebra is generated by the compact sets that are countable intersections of open sets. A left Haar measure on it is a nonzero left-invariant Baire measure, finite on compact Baire sets; such measures are automatically regular.
+**Definition.** On a locally compact Hausdorff group, the Baire σ-algebra is generated by the compact sets that are countable intersections of open sets. A left Haar measure on it is a nonzero left-invariant Baire measure that is finite on compact Baire sets.
 
-**Problem.** Every locally compact Hausdorff group has a left Haar measure, unique up to a positive constant. On the Baire sets this can be stated without any regularity condition.
+**Problem.** Every locally compact Hausdorff group has a left Haar measure on its Baire σ-algebra, unique up to a positive constant. The statement needs no regularity condition.
 
-**How the definition helps.** Baire measures finite on compact Baire sets are automatically regular, so no separate regularity hypothesis is needed. Haar's theorem supplies existence and uniqueness up to a positive factor (our own).
+**How the definition helps.** Every Baire measure that is finite on compact Baire sets is automatically regular, so no separate regularity hypothesis is needed. Here regular means that compact sets from inside and open sets from outside approximate the measure of each set. Haar's theorem supplies existence and uniqueness up to a positive factor (our own).
 
 **Wikipedia:** [Haar measure](https://en.wikipedia.org/wiki/Haar_measure). It says: “Some authors define a Haar measure on Baire sets rather than Borel sets. This makes the regularity conditions unnecessary as Baire measures are automatically regular.”
 
@@ -1240,7 +1240,7 @@
 
 *True by definition.* MSC 28C10 (Set functions and measures on topological groups or semigroups, Haar measures, invariant measures), 22E15. arXiv math.DG, math.GR. Level 3: graduate.
 
-**Definition.** On an n-dimensional Lie group, take a nonzero alternating n-form at the identity and spread it by left translation to a smooth volume form ω. Since ω is left-invariant by construction, integrating \|ω\| gives a left-invariant measure.
+**Definition.** A left-invariant volume form ω on an n-dimensional Lie group is a nonzero alternating n-form at the identity, moved to every point by left translation. Its measure gives each Borel set the integral of \|ω\| over the set.
 
 **Problem.** Every Lie group has a left Haar measure, a nonzero regular Borel measure unchanged by left translations, given by its left invariant volume form.
 
@@ -1258,15 +1258,15 @@
 
 *True by definition.* MSC 28C10 (Set functions and measures on topological groups or semigroups, Haar measures, invariant measures), 22C05. arXiv math.FA, math.GR. Level 3: graduate.
 
-**Definition.** Fix a right Haar measure ν on a locally compact Hausdorff group. Left translation by g rescales ν by one positive number, the modular factor Δ(g): ν(g⁻¹S) = Δ(g)ν(S) for every Borel S. The group is unimodular if every factor equals one.
+**Definition.** Let ν be a right Haar measure on a locally compact Hausdorff group: a nonzero regular Borel measure, finite on compact sets, with ν(Sg) = ν(S). The modular function Δ gives the positive factor by which left translation rescales ν: ν(g⁻¹S) = Δ(g)ν(S) for every Borel S. The group is unimodular if Δ(g) = 1 for every g.
 
-**Problem.** The modular function is multiplicative. Every compact Hausdorff group is unimodular.
+**Problem.** The modular function is multiplicative: Δ(gh) = Δ(g)Δ(h). Every compact Hausdorff group is unimodular.
 
-**How the definition helps.** Two translations rescale by the product of their factors, so Δ is multiplicative (our own). On a compact group, the whole group has finite positive measure and translation does not change it, so Δ(g) = 1.
+**How the definition helps.** The translate S ↦ ν(g⁻¹S) is again a right Haar measure, so uniqueness of Haar measure up to scaling gives the factor Δ(g). Two translations rescale by the product of their factors, so Δ is multiplicative (our own). On a compact group, the whole group has finite positive measure and translation does not change it, so Δ(g) = 1.
 
 **Wikipedia:** [Haar measure](https://en.wikipedia.org/wiki/Haar_measure). It says: “Thus, by uniqueness up to a constant scaling factor of the Haar measure, there exists a function Δ from the group to the positive reals, called the Haar modulus, modular function or modular character”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Inner regularity is what Kolmogorov's extension theorem needs beyond Euclidean spaces
 
@@ -1274,7 +1274,7 @@
 
 *Rules out counterexamples.* MSC 28C15 (Set functions and measures on topological spaces (regularity of measures, etc.)), 60G05, 28A35. arXiv math.PR, math.CA. Level 3: graduate.
 
-**Definition.** A measure on a topological space is inner regular if every measurable set is approximated from inside by compact sets: its measure is the supremum of the measures of its compact subsets. A consistent family gives a probability on each finite product, and these agree under the projections between products.
+**Definition.** A measure is inner regular if the measure of each measurable set is the supremum of the measures of its compact subsets. A consistent family gives a probability on each finite product, and these agree under the projections between products.
 
 **Problem.** Consistent inner regular probability laws on the finite products of Hausdorff spaces extend uniquely to a probability on the product σ-algebra of the infinite product. Borel probabilities on Polish spaces are inner regular, so Euclidean spaces need no extra assumption.
 
@@ -1292,11 +1292,11 @@
 
 *True by definition.* MSC 28C15 (Set functions and measures on topological spaces (regularity of measures, etc.)), 28A12. arXiv math.FA, math.GN. Level 3: graduate.
 
-**Definition.** A Borel measure is τ-additive if, for every directed family of open sets (any two members lie in a third), the union has measure equal to the supremum of the members' measures. The null open sets form such a family, since the union of two is again one, so their union is null (our own).
+**Definition.** A family of open sets is directed if any two members lie in a third member. A Borel measure is τ-additive if the union of every directed family of open sets has measure equal to the supremum of the members' measures.
 
 **Problem.** Every τ-additive Borel measure has a support, a smallest closed set of full measure.
 
-**How the definition helps.** The complement of the union of all null open sets is closed and has full measure, and it is the smallest such set. For a general Borel measure that union can fail to be null. Every Radon measure on a Hausdorff space is τ-additive, so the definition covers the usual examples.
+**How the definition helps.** The null open sets form a directed family, since the union of two of them is again one, so by τ-additivity their union is null (our own). The complement of the union of all null open sets is closed and has full measure, and it is the smallest such set. For a general Borel measure that union can fail to be null. Every Radon measure on a Hausdorff space is τ-additive, so the definition covers the usual examples.
 
 **nLab:** [tau-additive measure](https://ncatlab.org/nlab/show/tau-additive+measure), [valuation (measure theory)](https://ncatlab.org/nlab/show/valuation+%28measure+theory%29), [correspondence between measure and valuation theory](https://ncatlab.org/nlab/show/correspondence+between+measure+and+valuation+theory). It says: “the union of all null open sets is null”
 
@@ -1310,15 +1310,15 @@
 
 *Rules out counterexamples.* MSC 28C15 (Set functions and measures on topological spaces (regularity of measures, etc.)). arXiv math.GN. Level 3: graduate.
 
-**Definition.** A Radon measure is locally finite and approximates each Borel set from inside by compact sets. A continuous map is proper if inverse images of compact sets are compact, so its pushforward, which gives each Borel set the measure of its inverse image, stays finite on compact sets.
+**Definition.** A Radon measure is a locally finite Borel measure that approximates each Borel set from inside by compact sets. A continuous map is proper if inverse images of compact sets are compact. The pushforward of a measure under a map gives each Borel set the measure of its inverse image.
 
-**Problem.** A proper continuous map between locally compact Hausdorff spaces sends a Radon measure to a Radon measure in the inner-regular convention.
+**Problem.** The pushforward of a Radon measure under a proper continuous map between locally compact Hausdorff spaces is a Radon measure.
 
-**How the definition helps.** Properness makes the inverse image of a compact neighbourhood compact, so the pushforward is locally finite. Compact sets inside the inverse image of a Borel set map to compact sets inside that set with at least as much mass, which gives inner regularity (our own). Without properness, the map from ℝ to one point gives that point infinite Lebesgue mass (our own).
+**How the definition helps.** Properness makes the inverse image of a compact neighbourhood compact, so the pushforward is locally finite. Compact subsets of the inverse image of a Borel set map to compact subsets of that set with no less mass, so inner regularity holds (our own). Without properness, the map from ℝ to one point gives that point infinite Lebesgue mass (our own).
 
 **nLab:** [Radon measure](https://ncatlab.org/nlab/show/Radon+measure). It says: “is a Borel measure m on X such that m is locally finite and inner regular on all Borel subsets.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Proper maps preserve Radon measures
 
@@ -1326,15 +1326,15 @@
 
 *Rules out counterexamples.* MSC 28C15 (Set functions and measures on topological spaces (regularity of measures, etc.)). arXiv math.CA. Level 3: graduate.
 
-**Definition.** A continuous map is proper if inverse images of compact sets are compact, so its pushforward measure stays finite on compact sets (our own). On locally compact metric spaces, a Radon measure is finite on compact sets and approximates each Borel set from inside by compact sets.
+**Definition.** A continuous map is proper if inverse images of compact sets are compact. On a locally compact metric space, a Radon measure is finite on compact sets and approximates each Borel set from inside by compact sets. The pushforward of a measure under a map gives each Borel set the measure of its inverse image.
 
-**Problem.** A continuous proper map between locally compact metric spaces sends a Radon measure to a Radon measure.
+**Problem.** The pushforward of a Radon measure under a continuous proper map between locally compact metric spaces is a Radon measure.
 
 **How the definition helps.** A compact target set has compact inverse image and therefore finite pushforward mass (our own). Compact sets inside the inverse image of a Borel set map to compact subsets of that set with at least the same mass (our own). Without properness, a constant map sends the entire length of the real line to one point (our own).
 
 **nLab:** [Radon measure](https://ncatlab.org/nlab/show/Radon+measure). It says: “The pushforward measure H∗μ is a Radon measure on Y defined as follows.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Regularity makes the measure in the Riesz representation theorem unique
 
@@ -1342,9 +1342,9 @@
 
 *Rules out counterexamples.* MSC 28C15 (Set functions and measures on topological spaces (regularity of measures, etc.)), 28C05. arXiv math.CA, math.FA. Level 3: graduate.
 
-**Definition.** A regular Borel measure is finite on compact sets and is fixed by its values on open and compact sets. It is outer regular: each Borel set has the infimum over open sets containing it as its measure. It is inner regular: each open set, and each Borel set of finite measure, has the supremum over its compact subsets as its measure.
+**Definition.** A regular Borel measure is finite on compact sets and satisfies two conditions. The measure of each Borel set is the infimum of the measures of the open sets that contain it. The measure of each open set, and of each Borel set of finite measure, is the supremum of the measures of its compact subsets.
 
-**Problem.** For a locally compact Hausdorff space X, each positive linear functional on compactly supported continuous functions is integration against a unique regular Borel measure. The dual of C₀(X) consists of the finite regular complex Borel measures.
+**Problem.** For a locally compact Hausdorff space X, each positive linear functional on compactly supported continuous functions is integration against a unique regular Borel measure. The dual of C₀(X), the continuous functions vanishing at infinity, consists of the finite regular complex Borel measures.
 
 **How the definition helps.** Test integrals fix the masses of compact sets, and regularity then fixes the masses of open and Borel sets (our own). The Riesz–Markov–Kakutani theorem supplies existence. On \[0, Ω\], with Ω the first uncountable ordinal, evaluation at Ω is also represented by the nonregular Dieudonné measure, which gives {Ω} mass zero instead of one.
 
@@ -1364,7 +1364,7 @@
 
 **Problem.** Brownian path measure and its translate have the same null sets for shifts in the Cameron–Martin space. All other continuous shifts starting at zero give mutually singular measures.
 
-**How the definition helps.** The Cameron–Martin theorem says that shifting Brownian motion by h keeps its null sets exactly when h has finite energy, and gives singularity for all other shifts. For example, t ↦ √t has h′(t)² = 1/(4t), whose integral diverges at zero, so this shift gives a singular law (our own).
+**How the definition helps.** For h of finite energy, the stochastic integral ∫h′ dB is defined, and exp(∫h′ dB − ½∫h′² ds) is a positive density of the shifted law (our own). A positive density gives the two laws the same null sets (our own). The Cameron–Martin theorem proves this formula, and it proves singularity for all other shifts. For example, t ↦ √t has h′(t)² = 1/(4t), whose integral diverges at zero, so this shift gives a singular law (our own).
 
 **Paper or page:** [Notions of null sets in infinite-dimensional Carnot groups](https://arxiv.org/abs/2304.14524v1). It says: “A Gaussian measure γ is quasi-invariant under translation by elements of its Cameron–Martin space H.”
 
@@ -1378,17 +1378,17 @@
 
 *True by definition.* MSC 28C20 (Set functions and measures and integrals in infinite-dimensional spaces (Wiener measure, Gaussian measure, etc.)), 60G15. arXiv math.PR, stat.ML. Level 3: graduate.
 
-**Definition.** A probability law on a separable Banach space is Gaussian if every continuous linear functional sends it to a normal law on ℝ, counting constants as normal with variance zero.
+**Definition.** A probability law on a separable Banach space is Gaussian if every continuous linear functional sends it to a normal law on ℝ. A point mass counts as a normal law with variance zero.
 
 **Problem.** A continuous linear map B between separable Banach spaces sends each Gaussian law to a Gaussian law. The output means and covariances of linear tests come from composing those tests with B.
 
-**How the definition helps.** Gaussianity is a test by functionals, so it passes through B: for a functional L on the output, L∘B is a functional on the input and sends the law to a normal law (our own). The same composition gives the output means and covariances (our own). This avoids densities, which fail in infinite dimensions because there is no Lebesgue measure there.
+**How the definition helps.** Gaussianity is a test by functionals, so it passes through B (our own). For a functional L on the output, L∘B is a functional on the input, so it sends the law to a normal law (our own). The same composition gives the output means and covariances (our own). This avoids densities, which fail in infinite dimensions because there is no Lebesgue measure there.
 
 **Wikipedia:** [Gaussian measure](https://en.wikipedia.org/wiki/Gaussian_measure). It says: “Even so, it is possible to define Gaussian measures on infinite-dimensional spaces, the main example being the abstract Wiener space construction.”
 
 **Paper or page:** [Gaussian Process Priors for Systems of Linear Partial Differential Equations with Constant Coefficients](https://arxiv.org/abs/2212.14319v4). It says: “be a linear continuous map. Then B∗γ is a Gaussian measure”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weighted spaces carry Gaussian sequences
 
@@ -1396,15 +1396,15 @@
 
 *Rules out counterexamples.* MSC 28C20 (Set functions and measures and integrals in infinite-dimensional spaces (Wiener measure, Gaussian measure, etc.)). arXiv math.FA. Level 3: graduate.
 
-**Definition.** Choose positive weights wₖ with finite sum. The weighted ℓ² space holds the sequences x with ∑wₖxₖ² &lt; ∞, normed by the square root of this sum. For independent standard Gaussians ξₖ, the sum ∑wₖξₖ² then has finite expectation ∑wₖ (our own).
+**Definition.** Let wₖ be positive weights with finite sum. The weighted ℓ² space is the space of real sequences x with ∑wₖxₖ² &lt; ∞, normed by the square root of this sum.
 
 **Problem.** Independent standard Gaussian coordinates define a Borel probability on the weighted space, but not on ordinary ℓ².
 
-**How the definition helps.** Finite expectation makes the weighted norm finite almost surely, and truncations converge in that norm to a measurable random element (our own). In ordinary ℓ², the strong law makes the average of the first n squares tend to one, so the sum of squares diverges almost surely (our own).
+**How the definition helps.** For independent standard Gaussians ξₖ, the sum ∑wₖξₖ² has finite expectation ∑wₖ, so the weighted norm is finite almost surely (our own). The truncations converge in that norm to a measurable random element (our own). In ordinary ℓ², the strong law makes the average of the first n squares tend to one, so the sum of squares diverges almost surely (our own).
 
 **Wikipedia:** [Abstract Wiener space](https://en.wikipedia.org/wiki/Abstract_Wiener_space). It says: “the cylinder set measure on B, unlike the cylinder set measure on H, will extend to a countably additive measure”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Sober measurable spaces make measurable Gelfand duality hold by definition
 
@@ -1412,11 +1412,11 @@
 
 *True by definition. Confidence: medium.* MSC 28A05 (Classes of sets (Borel fields, σ-rings, etc.), measurable sets, Suslin sets, analytic sets), 46L05. arXiv math.FA, math.OA. Level 4: research.
 
-**Definition.** A measurable space is sober if its zero-one probabilities recover its points: every countably additive probability taking only the values 0 and 1 is the Dirac measure at exactly one point. Equivalently, evaluation identifies the space with the measurable spectrum of its algebra of bounded measurable functions (our own).
+**Definition.** A measurable space is sober if every probability measure on it with values only 0 and 1 is the Dirac measure at exactly one point. The measurable spectrum Sp(A) of an algebra A is the set of its characters, homomorphisms to ℂ, that preserve suprema of bounded increasing sequences. Equivalently, X is sober if evaluation at points identifies X with Sp(L∞(X)), where L∞(X) is the algebra of bounded measurable functions (our own).
 
-**Problem.** The functors L∞ and Sp give a duality between sober measurable spaces and spatial σ-C\*-algebras, the commutative σ-C\*-algebras of the form L∞(X). A σ-C\*-algebra is a C\*-algebra closed under countable bounded monotone suprema.
+**Problem.** The functors L∞ and Sp give a duality, a contravariant equivalence of categories, between sober measurable spaces and spatial σ-C\*-algebras. A σ-C\*-algebra is a C\*-algebra closed under suprema of bounded increasing sequences, and a spatial one is commutative of the form L∞(X).
 
-**How the definition helps.** Sobriety says exactly that evaluation from the space to its measurable spectrum, the characters preserving bounded increasing sequential suprema, is an isomorphism (our own). The idempotent adjunction between bounded measurable functions and measurable spectra then restricts to a duality on sober spaces and spatial algebras.
+**How the definition helps.** A character of L∞(X) that preserves these suprema is integration against a probability with values 0 and 1 (our own). So sobriety says exactly that evaluation from X to Sp(L∞(X)) is an isomorphism (our own). The idempotent adjunction between L∞ and Sp then restricts to a duality on sober spaces and spatial algebras.
 
 **nLab:** [sober measurable space](https://ncatlab.org/nlab/show/sober+measurable+space), [measurable Gelfand duality](https://ncatlab.org/nlab/show/measurable+Gelfand+duality). It says: “As usual with idempotent adjunctions, we have that the center is equivalently given by”
 
@@ -1430,9 +1430,9 @@
 
 *True by definition. Confidence: medium.* MSC 28A10 (Real- or complex-valued set functions), 03F60. arXiv math.CA, math.LO. Level 4: research.
 
-**Definition.** A valuation on a lattice of sets is a nonnegative function μ with μ(∅) = 0 that satisfies inclusion–exclusion for two sets: μ(A ∪ B) + μ(A ∩ B) = μ(A) + μ(B).
+**Definition.** A valuation on a lattice of sets is a nonnegative function μ on the lattice with μ(∅) = 0 that satisfies the two-set law. The two-set law is μ(A ∪ B) + μ(A ∩ B) = μ(A) + μ(B).
 
-**Problem.** In constructive mathematics, a measure with the two-set law as an axiom satisfies the inclusion-exclusion formula for every finite family of sets.
+**Problem.** In constructive mathematics, the definition of a measure takes the two-set law as an axiom, so a measure is a valuation. Every valuation satisfies the inclusion–exclusion formula for every finite family of sets in the lattice.
 
 **How the definition helps.** Induct on the number of sets, applying the two-set law to the union of the first n sets and the next one (our own). Distributing intersection over that union produces the smaller intersections that the induction handles (our own). With infinite values, put the union and the even intersections on one side and the odd intersections on the other, so nothing is subtracted (our own).
 
@@ -1451,9 +1451,9 @@
 
 **Definition.** A premeasure on a Boolean algebra of sets takes values in \[0, ∞\] and gives ∅ zero. It adds the values of every countable disjoint family whose union lies in the algebra (our own).
 
-**Problem.** A premeasure on a Boolean algebra of sets extends to a measure on the σ-algebra it generates. In the paper's language, this extension is a Kan extension of strict transformations.
+**Problem.** Every premeasure on a Boolean algebra of sets extends to a measure on the σ-algebra that the algebra generates. This extension is a Kan extension, the universal extension of category theory, of the strict transformations that represent premeasures.
 
-**How the definition helps.** Countable additivity for unions already in the algebra gives the compatibility condition needed to extend the assignment (our own). The paper represents premeasures as strict transformations and identifies Carathéodory extension with their Kan extension. Its extension theorem supplies the proof.
+**How the definition helps.** The premeasure defines an outer measure by the cheapest countable covers from the algebra, and countable additivity makes the two agree on the algebra (our own). Carathéodory's theorem restricts the outer measure to a measure on the generated σ-algebra (our own). The paper represents premeasures and outer measures as transformations between functors, and identifies this extension with a Kan extension of strict transformations.
 
 **Paper or page:** [A categorical proof of the Carathéodory extension theorem](https://arxiv.org/abs/2210.01720). It says: “To prove this result categorically, we represent (pre)measures and outer measures by certain (co)lax and strict transformations. The Carathéodory extension then corresponds to a Kan extension of strict transformations.”
 
@@ -1467,15 +1467,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 28A33 (Spaces of measures, convergence of measures), 28B05. arXiv math.FA. Level 4: research.
 
-**Definition.** Lift a finite vector measure v on the closed domain to V = (ℒ, v), adjoining Lebesgue measure ℒ on the domain as an extra coordinate. Area-strict convergence means the lifts converge against every continuous vector test and their total variation masses converge to the limit lift's mass (our own).
+**Definition.** The lift of a finite vector measure v on the closure of a bounded domain is the pair (ℒ, v), where ℒ is Lebesgue measure. Measures vₖ converge area-strictly to v if their lifts converge to the lift of v against every continuous test function. The total variation masses of the lifts must also converge to that of the lift of v (our own).
 
-**Problem.** Let finite vector measures on the closure of a bounded Euclidean domain converge area-strictly. Then integrals of continuous functions of position and unit direction against the lifted total variation converge, where the unit direction is the density of the lifted measure relative to its variation.
+**Problem.** Let finite vector measures vₖ on the closure of a bounded Euclidean domain converge area-strictly to v, with lifts Vₖ and V. Then ∫f(x, Vₖ/\|Vₖ\|) d\|Vₖ\| → ∫f(x, V/\|V\|) d\|V\| for every continuous f, where V/\|V\| is the density of V relative to its total variation \|V\|.
 
-**How the definition helps.** Area-strict convergence is exactly the strict convergence of the lifts that Reshetnyak's continuity theorem needs (our own). On \[0, 1\], put density n on the first 1/n fraction of each of n equal cells and zero elsewhere; these converge weakly to length with mass one (our own). Their lifted masses tend to two, but the lift of length has mass √2, so area-strict convergence fails (our own).
+**How the definition helps.** Area-strict convergence is exactly the strict convergence of the lifts that Reshetnyak's continuity theorem needs (our own). On \[0, 1\], put density n on the first 1/n fraction of each of n equal cells and zero elsewhere (our own). These measures converge weakly to length, with mass one, but their lifted masses tend to two (our own). The lift of length has mass √2, so area-strict convergence fails (our own).
 
 **Paper or page:** [Relaxation of functionals with linear growth: interactions of emerging measures and free discontinuities](https://arxiv.org/abs/2107.12687v1). It says: “vε → σ weakly∗ and strictly in ℳ(Ω̄; ℝᵈ).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Comparing distribution functions up to constants characterizes vague convergence of signed measures
 
@@ -1483,11 +1483,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 28A33 (Spaces of measures, convergence of measures), 28A20. arXiv math.PR, math.CA. Level 4: research.
 
-**Definition.** With Fₙ(x) = μₙ((−∞, x\]) and F(x) = μ((−∞, x\]), compare distribution functions only after shifting each Fₙ by a real constant cₙ. Fₙ + cₙ converges to F locally in measure if, for each bounded interval I and ε &gt; 0, the length of {x ∈ I ∣ \|Fₙ(x) + cₙ − F(x)\| &gt; ε} tends to zero.
+**Definition.** The distribution function of a finite signed measure μ on ℝ is F(x) = μ((−∞, x\]). Functions Fₙ converge to F in Lebesgue measure up to constants if, for some real constants cₙ, the following holds. For each bounded interval I and ε &gt; 0, the length of {x ∈ I ∣ \|Fₙ(x) + cₙ − F(x)\| &gt; ε} tends to zero.
 
-**Problem.** Finite signed measures μₙ on ℝ converge vaguely to μ exactly when two things hold. Their total variations are uniformly bounded on each bounded interval, and some real constants cₙ make Fₙ + cₙ converge to F in Lebesgue measure on every bounded interval.
+**Problem.** Finite signed measures μₙ on ℝ converge vaguely to μ, that is, against continuous functions of compact support, exactly when two things hold. Their total variations are uniformly bounded on each bounded interval, and their distribution functions converge in Lebesgue measure up to constants.
 
-**How the definition helps.** The constants absorb distribution-function offsets from mass escaping to the left (our own). A unit mass at −n tends vaguely to zero, and subtracting one makes its distribution function eventually zero on each bounded interval (our own). The paper’s characterization theorem gives the equivalence under locally uniform bounds on total variation.
+**How the definition helps.** Against a smooth test φ of compact support, ∫φ dμₙ = −∫φ′Fₙ dx, and adding a constant to Fₙ changes nothing, since ∫φ′ dx = 0 (our own). So the constants absorb offsets from mass that escapes to the left (our own). A unit mass at −n tends vaguely to zero, and subtracting one makes its distribution function eventually zero on each bounded interval (our own). The paper’s characterization theorem gives the equivalence under locally uniform bounds on total variation.
 
 **Paper or page:** [Vague and basic convergence of signed measures](https://arxiv.org/abs/2406.11377v1). It says: “it is locally uniformly bounded in variation and the corresponding sequence of distribution functions either converges in Lebesgue measure up to constants, converges basically, or converges almost basically.”
 
@@ -1501,11 +1501,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 28A75 (Length, area, volume, other geometric measure theory), 28A78, 53C23. arXiv math.MG. Level 4: research.
 
-**Definition.** A set E is countably n-rectifiable if countably many Lipschitz images of subsets of ℝⁿ cover E outside an n-dimensional Hausdorff null set. At x, positive lower n-density means ℋⁿ(E ∩ B(x,r)) ≥ crⁿ for some c &gt; 0 and all sufficiently small r &gt; 0 (our own).
+**Definition.** A set E is countably n-rectifiable if countably many Lipschitz images of subsets of ℝⁿ cover ℋⁿ-almost all of E. Here ℋⁿ is n-dimensional Hausdorff measure, and positive lower n-density at x means ℋⁿ(E ∩ B(x,r)) ≥ crⁿ for some c &gt; 0 and all small r (our own). A tangent of E at x is a limit, in a sense that we omit, of the rescalings (E, d/r, ℋⁿ/rⁿ) as r → 0.
 
-**Problem.** For a measurable set E of finite n-dimensional Hausdorff measure in a complete metric space, rectifiability is equivalent to positive lower density and a unique measured tangent at almost every point. That tangent is a normed ℝⁿ with normalized Hausdorff measure.
+**Problem.** Let E be a measurable set with ℋⁿ(E) &lt; ∞ in a complete metric space. Then E is countably n-rectifiable exactly when almost every point has positive lower n-density and a unique tangent, a normed ℝⁿ with normalized Hausdorff measure.
 
-**How the definition helps.** Rectifiability uses distances and Hausdorff measure, so both charts and measured tangents make sense without an ambient Euclidean space (our own). The paper’s Theorem 1.1 proves the equivalence by relating the tangent condition to small-scale bi-Lipschitz approximations.
+**How the definition helps.** Rectifiability, density and tangents use only distances and Hausdorff measure, so the statement makes sense without an ambient Euclidean space (our own). The paper’s Theorem 1.1 proves the equivalence by relating the tangent condition to small-scale bi-Lipschitz approximations.
 
 **Paper or page:** [Characterising rectifiable metric spaces using tangent spaces](https://arxiv.org/abs/2109.12371v3). It says: “We also introduce a generalisation of Preiss's tangent measures that is suitable for the setting of arbitrary metric spaces and formulate our characterisation in terms of tangent measures.”
 
@@ -1519,15 +1519,15 @@
 
 *Rules out counterexamples.* MSC 28B05 (Vector-valued set functions, measures and integrals). arXiv math.FA. Level 4: research.
 
-**Definition.** A weak-star density of a measure m with values in the dual X\* is a function ζ to X\* that is tested one vector at a time. For each v in X, t ↦ ζ(t)(v) is integrable and ∫<sub>A</sub> ζ(t)(v) dμ(t) = m(A)(v) for every measurable A (our own).
+**Definition.** Let m be a measure on an interval with values in the dual X\* of a Banach space X. A weak-star density of m is a function ζ from the interval to X\* that is tested one vector at a time. For each v in X, t ↦ ζ(t)(v) is integrable and ∫<sub>A</sub> ζ(t)(v) dt = m(A)(v) for every measurable A (our own).
 
-**Problem.** On a finite Lebesgue interval, two weak-star densities of the same vector measure agree almost everywhere if the original Banach space is separable.
+**Problem.** On a bounded interval with Lebesgue measure, two weak-star densities of the same X\*-valued measure agree almost everywhere if X is separable.
 
 **How the definition helps.** For each v, two densities give scalar functions that agree outside a null set that depends on v (our own). For separable X, the union of these null sets over a countable dense set of v is null, and continuity gives ζ₁ = ζ₂ off it (our own). Without separability, on ℓ¹(\[0,1\]) the density ζ(t) = evaluation at coordinate t represents zero yet has norm one everywhere (our own).
 
 **Paper or page:** [Global entropy solutions to a degenerate parabolic-parabolic chemotaxis system for flux-limited dispersal](https://arxiv.org/abs/2401.03887v3). It says: “If X is separable, then any ζ₁ and ζ₂ that satisfy the conditions on ζ coincide a.e. in {g &gt; 0}.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Prevalence gives infinite-dimensional spaces a measure meaning of almost every
 
@@ -1535,11 +1535,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 28C20 (Set functions and measures and integrals in infinite-dimensional spaces (Wiener measure, Gaussian measure, etc.)), 37C20. arXiv math.CA, math.DS. Level 4: research.
 
-**Definition.** In a complete metric vector space, a Borel set B is shy if one compactly supported Borel probability μ gives zero mass to every translate v + B. Subsets of such sets are also shy, and the complement of a shy set is prevalent (our own).
+**Definition.** A Borel set B in a complete metric vector space is shy if some compactly supported probability gives mass zero to every translate of B. A subset of a shy Borel set is also shy, and a set is prevalent if its complement is shy (our own). A periodic point of period p of a map f is hyperbolic if the derivative of fᵖ there has no eigenvalue of modulus one.
 
-**Problem.** Subsets, translates and countable unions of shy sets are shy, and prevalent sets are dense. In this sense, almost every Cᵏ map of ℝⁿ into itself has only hyperbolic periodic points, for integers k ≥ 1.
+**Problem.** Subsets, translates and countable unions of shy sets are shy, and prevalent sets are dense. For each integer k ≥ 1, the Cᵏ maps of ℝⁿ into itself whose periodic points are all hyperbolic form a prevalent set.
 
-**How the definition helps.** One probe measure works for every translate at once, so shyness plays the role of Lebesgue measure zero without a Lebesgue measure on the space (our own). The prevalence theorem of Hunt, Sauer and Yorke gives the closure and density properties (our own). Their hyperbolicity theorem uses a probe supported on a finite-dimensional family of perturbations (our own).
+**How the definition helps.** The probability in the definition, called a probe, works for every translate at once, so shyness can replace Lebesgue measure zero (our own). Translates and subsets of shy sets are shy directly from the definition (our own). The prevalence theorem of Hunt, Sauer and Yorke gives countable unions and density (our own). Their hyperbolicity theorem uses a probe supported on a finite-dimensional family of perturbations (our own).
 
 **Wikipedia:** [Prevalent and shy sets](https://en.wikipedia.org/wiki/Prevalent_and_shy_sets), [Generic property](https://en.wikipedia.org/wiki/Generic_property). It says: “the notions of prevalence and shyness are notions of almost everywhere and measure zero that are well-suited to the study of infinite-dimensional spaces”
 

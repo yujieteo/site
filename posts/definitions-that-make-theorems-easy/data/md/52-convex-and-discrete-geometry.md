@@ -14,7 +14,7 @@
 
 **Paper or page:** [Convex Hull is Smallest Convex Set containing Set](https://proofwiki.org/wiki/Convex_Hull_is_Smallest_Convex_Set_containing_Set). It says: “conv U is convex and if K ⊆ X is a convex subset with U ⊆ K, we have that conv U ⊆ K.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A nondecreasing outer function keeps convex compositions convex
 
@@ -32,7 +32,7 @@
 
 **Paper or page:** [Convex Real Function Composed with Increasing Convex Real Function is Convex](https://proofwiki.org/wiki/Convex_Real_Function_Composed_with_Increasing_Convex_Real_Function_is_Convex). It says: “Then g ∘ f : I → ℝ is a convex function.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Epigraphs turn Jensen’s inequality into closure under averages
 
@@ -50,7 +50,7 @@
 
 **Paper or page:** [Jensen's Inequality (Real Analysis)](https://proofwiki.org/wiki/Jensen's_Inequality_(Real_Analysis)). It says: “Let λ₁, λ₂, …, λₙ ≥ 0 be real numbers, at least one of which is non-zero.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Triangular faces make Euler’s edge bound an equality
 
@@ -66,7 +66,7 @@
 
 **Wikipedia:** [Simplicial polytope](https://en.wikipedia.org/wiki/Simplicial_polytope). It says: “the polytope contains only triangular faces of any type.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Inclusive trapezoids simplify prismatoid faces
 
@@ -87,7 +87,7 @@ a triangle
 a trapezium
 a parallelogram.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A regular tetrahedron realizes every permutation of four vertices
 
@@ -95,7 +95,7 @@ a parallelogram.”
 
 *True by definition.* MSC 52B15 (Symmetry properties of polytopes), 20H15. arXiv math.GR, math.MG. Level 1: early undergraduate.
 
-**Definition.** Model the regular tetrahedron by the four coordinate unit vectors of ℝ⁴, which lie in the three-dimensional space where the coordinates sum to one. Every two of them are at distance √2 (our own), and permuting the coordinates permutes them.
+**Definition.** The coordinate model of the regular tetrahedron takes as its vertices the four coordinate unit vectors of ℝ⁴. These lie in the three-dimensional space where the coordinates sum to one, and every two of them are at distance √2 (our own).
 
 **Problem.** The full symmetry group of a regular tetrahedron is the group of all permutations of four vertices.
 
@@ -103,7 +103,7 @@ a parallelogram.”
 
 **nLab:** [Coxeter group](https://ncatlab.org/nlab/show/Coxeter+group). It says: “Aₙ is the isometry group of a regular n-simplex, and is identified with the symmetric group Sₙ₊₁”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Signed coordinate permutations give all cube symmetries
 
@@ -119,7 +119,7 @@ a parallelogram.”
 
 **nLab:** [Coxeter group](https://ncatlab.org/nlab/show/Coxeter+group). It says: “Bₙ = Cₙ is the isometry group of a regular n-cube {−1, 1}ⁿ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Pick's formula needs simple polygons, since each hole adds one
 
@@ -131,7 +131,7 @@ a parallelogram.”
 
 **Problem.** Pick's theorem: a simple lattice polygon with i lattice points inside and b on its boundary has area i + b/2 − 1.
 
-**How the definition helps.** With one boundary and no holes, the area depends only on the interior and boundary counts. With h holes, each bounded by a disjoint simple lattice loop, the area becomes i + b/2 + h − 1. In the proof by lattice triangles, Euler's formula produces this correction for holes (our own reading).
+**How the definition helps.** Cut the polygon into lattice triangles with no other lattice points; each has area 1/2 (our own reading). With one boundary and no holes, Euler's formula counts 2i + b − 2 such triangles, which gives the area i + b/2 − 1 (our own reading). With h holes, each bounded by a disjoint simple lattice loop, the same count gives the area i + b/2 + h − 1.
 
 **Wikipedia:** [Pick's theorem](https://en.wikipedia.org/wiki/Pick%27s_theorem). It says: “Generalizations to Pick's theorem to non-simple polygons are more complicated and require more information than just the number of interior and boundary vertices.”
 
@@ -171,7 +171,7 @@ a parallelogram.”
 
 **Wikipedia:** [Barbier's theorem](https://en.wikipedia.org/wiki/Barbier%27s_theorem). It says: “the Minkowski sum of K and its 180° rotation is a disk with radius w and perimeter 2πw.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A nearest point supplies a strict separating hyperplane
 
@@ -187,7 +187,7 @@ a parallelogram.”
 
 **Paper or page:** [Strong Separation Theorem](https://proofwiki.org/wiki/Strong_Separation_Theorem). It says: “Then C and D can be strongly separated.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Allowing zero weights makes compact convex hulls compact
 
@@ -205,7 +205,7 @@ a parallelogram.”
 
 **Paper or page:** [Carathéodory's Theorem (Convex Analysis)](https://proofwiki.org/wiki/Carathéodory's_Theorem_(Convex_Analysis)). It says: “In particular, x is a convex combination of at most l + 1 points of E.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Compactness keeps disjoint convex sets strictly apart
 
@@ -215,13 +215,13 @@ a parallelogram.”
 
 **Definition.** A linear function separates two sets with a gap if its values on one set exceed its values on the other by at least a fixed positive amount. The gap must be uniform, so two sets that come arbitrarily close cannot be separated this way.
 
-**Problem.** Two nonempty disjoint closed convex sets in Euclidean space admit strict separation with a gap if one is compact.
+**Problem.** If one of two nonempty disjoint closed convex sets in Euclidean space is compact, some linear function separates the two sets with a gap.
 
 **How the definition helps.** Compactness makes the distance from the compact set to the disjoint closed set a positive minimum, attained at a pair of closest points. In our own proof, the direction between these closest points separates the sets with a gap, by the nearest-point inequality. Without compactness, the disjoint closed convex sets y ≥ eˣ and y ≤ 0 come arbitrarily close as x → −∞.
 
 **Paper or page:** [Hahn-Banach Separation Theorem/Normed Vector Space/Real Case/Compact Convex Set and Closed Convex Set](https://proofwiki.org/wiki/Hahn-Banach_Separation_Theorem/Normed_Vector_Space/Real_Case/Compact_Convex_Set_and_Closed_Convex_Set). It says: “Let A be a compact convex set. Let B be a closed convex set disjoint from A.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Directions at infinity detect exactly when convex sets are unbounded
 
@@ -237,7 +237,7 @@ a parallelogram.”
 
 **Paper or page:** [Conic optimization techniques yield sufficient conditions for set-completely positive matrix completion under arrowhead specification pattern](https://arxiv.org/abs/2509.19348v1). It says: “A nonempty closed convex set 𝒞 ⊆ ℝⁿ is bounded if and only if 𝒞∞ = {o}.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Keeping the origin makes taking polars twice recover a set
 
@@ -249,11 +249,11 @@ a parallelogram.”
 
 **Problem.** Taking the one-sided polar twice gives the smallest closed convex set containing both A and zero. Thus it recovers any closed convex set containing zero.
 
-**How the definition helps.** The double polar contains A and is an intersection of closed half-spaces containing the origin, so it contains the closed convex hull of A and zero (our own). Conversely, strict separation from that hull gives a linear bound that, scaled to 1 after a small increase if it is zero, excludes any outside point (our own). So the double polar of {1} on the real line is \[0, 1\], not {1} (our own).
+**How the definition helps.** The double polar contains A and is an intersection of closed half-spaces containing the origin, so it contains the closed convex hull of A and zero (our own). Conversely, a point z outside that hull is strictly separated from it (our own). Some u and some c &gt; 0 have u·x ≤ c on the hull and u·z &gt; c, so u/c lies in the polar and excludes z (our own). Without zero the set is not recovered: the double polar of {1} on the real line is \[0, 1\] (our own).
 
 **Paper or page:** [Bipolar Theorem/One-Sided Polar](https://proofwiki.org/wiki/Bipolar_Theorem/One-Sided_Polar). It says: “\\paren {A<sup>\\odot}\_\\odot</sup> = \\map {\\cl\_\\sigma} {\\map {\\operatorname {conv} } {A \\cup \\set { {\\mathbf 0}<sub>X</sub>} } }”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Polarity ignores convex combinations
 
@@ -269,7 +269,7 @@ a parallelogram.”
 
 **Paper or page:** [One-Sided Polar of Convex Hull is One-Sided Polar of Original Set](https://proofwiki.org/wiki/One-Sided_Polar_of_Convex_Hull_is_One-Sided_Polar_of_Original_Set). It says: “(conv A)⊙ = A⊙”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Polarity swaps closed convex hulls of unions with intersections
 
@@ -277,15 +277,15 @@ a parallelogram.”
 
 *Makes the theorem clean to state or prove.* MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)). arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** The one-sided polar of A is the set of vectors y with x·y ≤ 1 for all x in A. Each point of A adds one inequality, so the polar of a union is the intersection of the polars (our own).
+**Definition.** The one-sided polar of a set A in Euclidean space, called the polar here, is the set of vectors y with x·y ≤ 1 for all x in A.
 
-**Problem.** The polar of the intersection of any nonempty family of closed convex sets containing zero equals the closed convex hull of their polars’ union.
+**Problem.** Take any nonempty family of closed convex sets containing zero in Euclidean space. The polar of their intersection equals the closed convex hull of the union of their polars.
 
-**How the definition helps.** Applied to the polars of the given sets, the union rule says that the polar of their union is the intersection of their double polars, which are the original sets by the bipolar theorem (our own). Taking polars once more, the bipolar theorem turns the left side into the closed convex hull of the union of the polars, since that union contains zero (our own).
+**How the definition helps.** Each point of a set adds one inequality to its polar, so the polar of a union is the intersection of the polars (our own). Apply this to the polars of the given sets: the polar of their union is the intersection of their double polars. Each double polar is the original set by the bipolar theorem, because that set is closed, convex and contains zero (our own). Taking polars once more, the bipolar theorem gives the closed convex hull of the union of the polars, since that union contains zero (our own).
 
 **Paper or page:** [Intersection of One-Sided Polars is One-Sided Polar of Union](https://proofwiki.org/wiki/Intersection_of_One-Sided_Polars_is_One-Sided_Polar_of_Union). It says: “⋂₍A ∈ ℱ₎ A⊙ = (⋃₍A ∈ ℱ₎ A)⊙”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Radial projection identifies convex boundaries with spheres
 
@@ -301,7 +301,7 @@ a parallelogram.”
 
 **Paper or page:** [Boundary of Compact Convex Set with Nonempty Interior is Homeomorphic to Sphere](https://proofwiki.org/wiki/Boundary_of_Compact_Convex_Set_with_Nonempty_Interior_is_Homeomorphic_to_Sphere). It says: “Then, the boundary ∂C is homeomorphic to Sⁿ⁻¹, the unit n − 1-sphere.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Relative interior gives every nonempty convex set an inside
 
@@ -317,7 +317,7 @@ a parallelogram.”
 
 **Wikipedia:** [Relative interior](https://en.wikipedia.org/wiki/Relative_interior). It says: “The interior of a line segment in an at least two-dimensional ambient space is empty”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Support values determine a closed convex set
 
@@ -333,7 +333,7 @@ a parallelogram.”
 
 **Paper or page:** [Closed Convex Set in terms of Bounded Linear Functionals](https://proofwiki.org/wiki/Closed_Convex_Set_in_terms_of_Bounded_Linear_Functionals). It says: “C = ⋂₍f ∈ X⋆₎ {x ∈ X : f(x) ≤ sup₍c ∈ C₎ f(c)}”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The intersection definition makes the convex hull smallest
 
@@ -381,13 +381,13 @@ a parallelogram.”
 
 **Definition.** For a compact convex set K with 0 in its interior, the gauge of x is the smallest t ≥ 0 with x ∈ tK, where 0K = {0}. It measures how far K must be enlarged to reach x.
 
-**Problem.** The gauge of every origin-symmetric convex body is a norm with K as its closed unit ball.
+**Problem.** For an origin-symmetric compact convex set K with 0 in its interior, the gauge is a norm whose closed unit ball is K.
 
 **How the definition helps.** Scaling gives homogeneity, symmetry gives opposite vectors the same gauge, and closedness makes K exactly the points of gauge at most one (our own). Convexity puts a sum of points of aK and bK in (a + b)K, which gives the triangle inequality, and boundedness makes the gauge of a nonzero vector positive (our own). Without symmetry, K = \[−1, 2\] gives −1 and 1 the different gauges 1 and 1/2 (our own).
 
 **Paper or page:** [Minkowski Functional of Symmetric Convex Absorbing Set in Real Vector Space is Seminorm](https://proofwiki.org/wiki/Minkowski_Functional_of_Symmetric_Convex_Absorbing_Set_in_Real_Vector_Space_is_Seminorm). It says: “Then μA is a seminorm.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ball bodies survive double polarity
 
@@ -413,11 +413,11 @@ a parallelogram.”
 
 *True by definition.* MSC 52A30 (Variants of convex sets (star-shaped, (m, n)-convex, etc.)). arXiv cs.CG. Level 2: later undergraduate.
 
-**Definition.** The kernel of a simple polygon is the set of points that see the whole polygon, where two points see each other if the segment between them stays in the closed polygon. Equivalently, it is the intersection of the closed half-planes to the left of the edges, traversed counterclockwise.
+**Definition.** The kernel of a simple polygon is the intersection of the closed half-planes to the left of its edges, with the boundary traversed counterclockwise. A point sees another point if the segment between them stays in the closed polygon.
 
-**Problem.** For a simple polygon, the set of points that can each see the whole polygon is convex, possibly empty.
+**Problem.** The kernel of a simple polygon is convex, possibly empty. It is exactly the set of points that see every point of the polygon.
 
-**How the definition helps.** An intersection of half-planes is convex, so the kernel is convex. The work is in the kernel theorem, which replaces visibility tests along whole segments (our own comparison) with one half-plane per edge.
+**How the definition helps.** The kernel is an intersection of half-planes, so it is convex. By the kernel theorem, the kernel is exactly the set of points that see every point of the polygon. That theorem does the real work: it replaces visibility tests along whole segments (our own comparison) with one half-plane per edge.
 
 **Wikipedia:** [Star-shaped polygon](https://en.wikipedia.org/wiki/Star-shaped_polygon). It says: “The kernel of a polygon is the intersection of all its interior half-planes.”
 
@@ -431,15 +431,15 @@ a parallelogram.”
 
 *Rules out counterexamples.* MSC 52A35 (Helly-type theorems and geometric transversal theory), 52A20. arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** Infinite Helly asks that a family of closed convex sets in ℝᵈ have a compact member K, one that is closed and bounded. Then the intersections of the other sets with K are closed subsets of one fixed compact set.
+**Definition.** A compact member of a family of sets in ℝᵈ is a set K of the family that is compact, which means closed and bounded.
 
-**Problem.** A family of closed convex sets in ℝᵈ has a common point under two conditions. One member is compact and every subfamily of at most d + 1 sets meets.
+**Problem.** Let a family of closed convex sets in ℝᵈ have a compact member. If every d + 1 or fewer of the sets have a common point, then all the sets have a common point.
 
 **How the definition helps.** By finite Helly, every finite subfamily together with K has a common point (our own). So the intersections with K are closed subsets of K with the finite intersection property, and compactness gives a point common to all (our own). Without a compact member, the rays \[n, ∞) on the line meet in every finite selection but have no common point (our own).
 
 **Wikipedia:** [Helly's theorem](https://en.wikipedia.org/wiki/Helly%27s_theorem). It says: “the intersection of all others with it are closed subsets of a fixed compact space”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Minimal empty families turn Helly’s theorem into one Radon step
 
@@ -473,7 +473,7 @@ a parallelogram.”
 
 **nLab:** [simplex](https://ncatlab.org/nlab/show/simplex). It says: “which omits the kth coordinate”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fewest nonzero weights give Carathéodory’s bound
 
@@ -489,7 +489,7 @@ a parallelogram.”
 
 **Paper or page:** [Carathéodory's Theorem (Convex Analysis)](https://proofwiki.org/wiki/Carathéodory's_Theorem_(Convex_Analysis)). It says: “In particular, x is a convex combination of at most l + 1 points of E.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### General position makes Radon partitions unique
 
@@ -497,11 +497,11 @@ a parallelogram.”
 
 *Rules out counterexamples.* MSC 52A37 (Other problems of combinatorial convexity), 52C35. arXiv cs.CG. Level 2: later undergraduate.
 
-**Definition.** Points in ℝᵈ are in general position here when no d+1 of them have an affine dependence. Such a dependence is a list of weights, not all zero, with zero sum and zero weighted sum. So every nonzero dependence of d+2 such points uses all of them, and these dependences form one line (our own).
+**Definition.** Points in ℝᵈ are in general position here when no d+1 of them have an affine dependence. An affine dependence is a list of weights, not all zero, with zero sum and zero weighted sum of the points.
 
 **Problem.** A set of d+2 points in general position in ℝᵈ has exactly one Radon partition up to swapping its parts. A Radon partition splits the points into two parts whose convex hulls meet.
 
-**How the definition helps.** The dependences form one line, so their sign pattern is fixed up to a global flip (our own proof). The positive and negative weights give the two parts, and every Radon partition gives such a dependence. For four collinear plane points A, B, C, D in order, both AC against BD and AD against BC work (our own counterexample).
+**How the definition helps.** Every affine dependence of d+2 such points uses all of them, so these dependences, with the zero list, form one line (our own). So their sign pattern is fixed up to a global flip (our own proof). The positive and negative weights give the two parts, and every Radon partition gives such a dependence. For four collinear plane points A, B, C, D in order, both AC against BD and AD against BC work (our own counterexample).
 
 **Wikipedia:** [Radon's theorem](https://en.wikipedia.org/wiki/Radon%27s_theorem). It says: “Then I and J form the required partition of the points into two subsets with intersecting convex hulls.”
 
@@ -523,11 +523,11 @@ a parallelogram.”
 
 *True by definition.* MSC 52A37 (Other problems of combinatorial convexity), 05C69. arXiv math.CO, math.MG. Level 2: later undergraduate.
 
-**Definition.** A two-distance set is a finite set of points with exactly two distances between distinct points. Its graph joins points at the shorter distance, so a subset has smaller diameter exactly when it is a clique (our own).
+**Definition.** A two-distance set is a finite set of points with exactly two distances between distinct points. Its graph joins two points when they are at the shorter distance. Its Borsuk number is the fewest parts of smaller diameter that it splits into.
 
-**Problem.** The Borsuk number of a two-distance set is the fewest parts of smaller diameter that it splits into. It equals the fewest cliques that cover the vertices of its graph.
+**Problem.** The Borsuk number of a two-distance set equals the fewest cliques that cover the vertices of its graph. A clique is a set of vertices that are pairwise joined.
 
-**How the definition helps.** A part has smaller diameter exactly when it has no pair at the longer distance, the diameter of the whole set (our own explanation). A cover by cliques becomes a partition by keeping each vertex in one clique, because subsets of cliques are cliques. The paper uses this to restate Borsuk's question for two-distance sets in terms of graphs.
+**How the definition helps.** A part has smaller diameter exactly when it has no pair at the longer distance, the diameter of the whole set (our own explanation). So the parts of smaller diameter are exactly the cliques of the graph (our own). A cover by cliques becomes a partition by keeping each vertex in one clique, because subsets of cliques are cliques.
 
 **Paper or page:** [Borsuk's conjecture for two-distance sets and its equivalent formulation for graphs](https://arxiv.org/abs/2511.03668v2), [Borsuk's conjecture for two-distance sets and its equivalent formulation for graphs](https://arxiv.org/abs/2511.03668v2). It says: “Every graph G can be embedded in a Euclidean space as a two-distance set. This allows us to reformulate the analogue of Borsuk's conjecture for two-distance sets in terms of graphs.”
 
@@ -567,7 +567,7 @@ a parallelogram.”
 
 **Paper or page:** [Total Vector Area of Polyhedron is Zero](https://proofwiki.org/wiki/Total_Vector_Area_of_Polyhedron_is_Zero). It says: “the total vector area of all the faces of P”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Strong convexity is ordinary convexity after subtracting a quadratic
 
@@ -620,7 +620,7 @@ a parallelogram.”
 
 **nLab:** [abstract polytope](https://ncatlab.org/nlab/show/abstract+polytope). It says: “every line segment and polyhedron share two polygons”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Extreme points give a polytope its unique minimal generating set
 
@@ -638,7 +638,7 @@ a parallelogram.”
 
 **Paper or page:** [Extreme Point of Convex Set not contained in Convex Hull of Subset not containing Point](https://proofwiki.org/wiki/Extreme_Point_of_Convex_Set_not_contained_in_Convex_Hull_of_Subset_not_containing_Point). It says: “Then x ∉ conv C.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reversing face inclusion swaps simple and simplicial polytopes
 
@@ -648,13 +648,13 @@ a parallelogram.”
 
 **Definition.** A d-dimensional polytope is simple if exactly d facets, faces of dimension d − 1, pass through each vertex. It is simplicial if each facet has exactly d vertices, the same count with vertices and facets swapped.
 
-**Problem.** The polar of a full-dimensional polytope with the origin inside is simplicial exactly when the original polytope is simple.
+**Problem.** Let P be a full-dimensional polytope with the origin in its interior. Its polar, the set of y with x·y ≤ 1 for all x in P, is simplicial exactly when P is simple.
 
 **How the definition helps.** Polarity reverses face inclusion, so each vertex becomes a facet of the polar whose vertices match the facets through that vertex (our own). Thus d facets at every vertex become d vertices on every facet (our own). This uses the face-duality theorem for polars (our own).
 
 **Wikipedia:** [Simplicial polytope](https://en.wikipedia.org/wiki/Simplicial_polytope). It says: “It is topologically dual to simple polytopes.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The moment curve exposes small vertex sets as faces
 
@@ -662,15 +662,15 @@ a parallelogram.”
 
 *Makes the theorem clean to state or prove.* MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 52B11. arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** For d ≥ 2, a cyclic d-polytope is the convex hull of at least d+1 distinct points (t, t², …, tᵈ) of the moment curve. On these points, every polynomial in t of degree at most d is an affine function of the coordinates (our own).
+**Definition.** For d ≥ 2, a cyclic d-polytope is the convex hull of at least d+1 distinct points (t, t², …, tᵈ) of the moment curve.
 
 **Problem.** Any nonempty subset of at most d/2 vertices of a cyclic d-polytope spans a face.
 
-**How the definition helps.** Take the product of (t − s)² over the chosen vertex parameters s, a polynomial of degree at most d (our own). It vanishes at the chosen vertices and is positive at all others (our own). So its affine function reaches its minimum on the polytope exactly on the hull of the chosen vertices, which is therefore a face (our own).
+**How the definition helps.** On the moment curve, every polynomial in t of degree at most d is an affine function of the coordinates (our own). Take the product of (t − s)² over the chosen vertex parameters s, a polynomial of degree at most d (our own). It vanishes at the chosen vertices and is positive at all others (our own). So its affine function reaches its minimum on the polytope exactly on the hull of the chosen vertices, which is therefore a face (our own).
 
 **Wikipedia:** [Cyclic polytope](https://en.wikipedia.org/wiki/Cyclic_polytope). It says: “every set of at most d/2 vertices forms a face.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cauchy's rigidity theorem needs the polyhedra to be convex
 
@@ -682,7 +682,7 @@ a parallelogram.”
 
 **Problem.** Two combinatorially equivalent bounded convex polyhedra in three dimensions with congruent corresponding faces are congruent. Thus a convex polyhedron made of rigid plates joined by hinges cannot flex.
 
-**How the definition helps.** Convexity excludes dents: reflecting one vertex cap of a regular icosahedron through its base plane keeps face shapes and incidences but changes the solid. Bricard’s octahedra and Connelly’s flexible sphere are also nonconvex. For convex polyhedra, Cauchy’s rigidity theorem supplies the proof.
+**How the definition helps.** Mark each edge by whether the angle between its two faces is larger or smaller in the second polyhedron (our own). Convexity forces at least four sign switches around each vertex with a marked edge, and Euler's formula forbids that many at every such vertex (our own). So no angle differs, and the polyhedra are congruent (our own). Without convexity the theorem fails: reflecting one vertex cap of a regular icosahedron through its base plane keeps face shapes and incidences but changes the solid.
 
 **Wikipedia:** [Cauchy's theorem (geometry)](https://en.wikipedia.org/wiki/Cauchy%27s_theorem_%28geometry%29). It says: “To see that convexity is necessary, consider a regular icosahedron. One can "push in" a vertex to create a nonconvex polyhedron that is still combinatorially equivalent to the regular icosahedron”
 
@@ -696,15 +696,15 @@ a parallelogram.”
 
 *Makes the theorem clean to state or prove.* MSC 52B10 (Three-dimensional polytopes), 52B35, 52B05. arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** A Schlegel diagram projects a convex polytope's boundary onto one facet from a point just beyond it, strictly inside the half-spaces of all other facets. Each ray from there through the facet's interior then meets the rest of the boundary exactly once (our own).
+**Definition.** A Schlegel diagram projects the boundary of a convex polytope onto one facet from a point just beyond that facet. The point lies outside the half-space of that facet and strictly inside the half-spaces of all other facets.
 
 **Problem.** Every three-dimensional convex polytope has a Schlegel diagram that draws its vertices and edges in the plane without crossings.
 
-**How the definition helps.** So the projection is one-to-one away from the chosen facet and draws each edge as a straight segment, and distinct edges cannot cross (our own). The single meeting holds because convexity makes each ray meet the polytope in one interval (our own).
+**How the definition helps.** Convexity makes each ray from the projection point through the chosen facet meet the polytope in one interval that starts in the facet (our own). So each ray through the facet's interior meets the rest of the boundary exactly once, and the projection is one-to-one away from the chosen facet (our own). It draws each edge as a straight segment, and because it is one-to-one, distinct edges do not cross (our own).
 
 **Wikipedia:** [Schlegel diagram](https://en.wikipedia.org/wiki/Schlegel_diagram). It says: “through a point just outside one of its facets.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Boundedness makes finite half-space intersections finite convex hulls
 
@@ -720,7 +720,7 @@ a parallelogram.”
 
 **Wikipedia:** [Convex polytope](https://en.wikipedia.org/wiki/Convex_polytope). It says: “By requiring that the intersection of half-spaces results in a bounded set, the definition becomes equivalent to the vertex-representation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite convex hulls make affine images of polytopes polytopes
 
@@ -736,7 +736,7 @@ a parallelogram.”
 
 **Wikipedia:** [Convex polytope](https://en.wikipedia.org/wiki/Convex_polytope). It says: “This is equivalent to defining a bounded convex polytope as the convex hull of a finite set of points”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Half-space intersections make polytope intersections and slices polytopes
 
@@ -752,7 +752,7 @@ a parallelogram.”
 
 **Wikipedia:** [Convex polytope](https://en.wikipedia.org/wiki/Convex_polytope). It says: “A convex polytope may be defined as an intersection of a finite number of half-spaces.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Vertex and inequality descriptions give short checks for polytope membership
 
@@ -760,15 +760,15 @@ a parallelogram.”
 
 *True by definition.* MSC 52B11 (n-dimensional polytopes), 90C05. arXiv math.OC, math.CO. Level 2: later undergraduate.
 
-**Definition.** By Minkowski–Weyl, a convex polytope is both the hull of finitely many vertices and the bounded solution set of finitely many weak linear inequalities. So a point lies in it exactly when it is a weighted average of vertices, and outside it exactly when it breaks a listed inequality.
+**Definition.** The vertex description of a convex polytope writes it as the convex hull of its finitely many vertices, the set of their weighted averages. The inequality description writes it as the bounded solution set of finitely many weak linear inequalities.
 
-**Problem.** For a point in a d-dimensional polytope, at most d + 1 vertices with weights prove membership. For a point outside it, one inequality from the given list proves nonmembership.
+**Problem.** A point of a d-dimensional convex polytope is a weighted average of at most d + 1 vertices, and this proves membership. A point outside it breaks at least one inequality of the given list, and this proves nonmembership.
 
-**How the definition helps.** A weighted average of vertices certifies membership, and a violated listed inequality certifies nonmembership, and each check is direct arithmetic. Carathéodory’s theorem bounds the needed vertices by d + 1 (our own count).
+**How the definition helps.** By the vertex description, a point of the polytope is a weighted average of vertices, and checking this average is direct arithmetic. By the inequality description, a point outside breaks a listed inequality, which is also direct arithmetic to check. Carathéodory's theorem bounds the needed vertices by d + 1 (our own count). The Minkowski–Weyl theorem gives every convex polytope both descriptions.
 
 **Wikipedia:** [Convex polytope](https://en.wikipedia.org/wiki/Convex_polytope). It says: “to show that it is not in the polytope, it is sufficient to present a single defining inequality that it violates”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Zonohedra defined as segment sums are closed under addition
 
@@ -784,7 +784,7 @@ a parallelogram.”
 
 **Wikipedia:** [Zonohedron](https://en.wikipedia.org/wiki/Zonohedron). It says: “The Minkowski sum of any two zonohedra is another zonohedron, generated by the union of the generators of the two given zonohedra.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Flags count the symmetries of every Platonic solid
 
@@ -796,13 +796,13 @@ a parallelogram.”
 
 **Problem.** A Platonic solid with E edges has 4E symmetries, including orientation-reversing ones.
 
-**How the definition helps.** So the symmetries match the flags one to one, giving 4E of them (our own). A symmetry fixing a flag fixes its vertex, edge midpoint, face centre and solid centre, four noncoplanar points, so it is the identity (our own). The geometric input is that each Platonic solid is flag-transitive (our own).
+**How the definition helps.** Each Platonic solid is flag-transitive, and only the identity fixes a flag, so the symmetries match the flags one to one (our own). Each edge lies in four flags, so there are 4E flags and 4E symmetries (our own). A symmetry fixing a flag fixes its vertex, edge midpoint, face centre and solid centre, four noncoplanar points, so it is the identity (our own).
 
 **Wikipedia:** [Regular polytope](https://en.wikipedia.org/wiki/Regular_polytope). It says: “whose symmetry group acts transitively on its flags”
 
 **Paper or page:** [Tessellations of surfaces](https://arxiv.org/abs/2303.17263). It says: “Each Platonic solid admits a triangulation into right-angle triangles determined by barycentric subdivisions of its faces.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Regularity by flag symmetry makes dual polytopes regular
 
@@ -810,15 +810,15 @@ a parallelogram.”
 
 *True by definition.* MSC 52B15 (Symmetry properties of polytopes), 51M20. arXiv math.MG, math.CO. Level 2: later undergraduate.
 
-**Definition.** A flag is a chain of nested faces with one face of each dimension. A full-dimensional convex polytope is regular if its symmetries carry any flag to any other. The polar dual reverses face inclusion, so it turns each flag into a flag in reverse order.
+**Definition.** A flag is a chain of nested faces with one face of each dimension. A full-dimensional convex polytope is regular if its symmetries carry any flag to any other. Its polar dual is the set of y with x·y ≤ 1 for all points x of the polytope.
 
-**Problem.** The polar dual of a regular convex polytope centered at its vertex average is regular.
+**Problem.** Let a regular convex polytope have its vertex average at the origin. Then its polar dual is regular.
 
-**How the definition helps.** Duality turns flags into flags, so flag transitivity passes to the dual (our own proof). Centred at its vertex average, every symmetry is orthogonal, so it also acts on the polar and respects the face correspondence. The work is this face correspondence, not a check of the dual's faces one by one.
+**How the definition helps.** The polar dual reverses face inclusion, so it turns each flag into a flag in reverse order. So a symmetry that carries one flag to another does the same for the reversed flags of the dual, and the dual is regular (our own proof). With the vertex average at the origin, every symmetry is orthogonal, so it also acts on the polar dual and respects the face correspondence. The work is this face correspondence, not a check of the dual's faces one by one.
 
 **Wikipedia:** [Regular polytope](https://en.wikipedia.org/wiki/Regular_polytope). It says: “The dual of a regular polytope is also a regular polytope.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Taking the polar leaves a centered polyhedron’s symmetry group unchanged
 
@@ -834,7 +834,7 @@ a parallelogram.”
 
 **Wikipedia:** [Dual polyhedron](https://en.wikipedia.org/wiki/Dual_polyhedron). It says: “Duality preserves the symmetries of a polyhedron.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Empty lattice triangles give the smallest possible area
 
@@ -842,15 +842,15 @@ a parallelogram.”
 
 *True by definition.* MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)), 52A10. arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** An empty lattice triangle has three noncollinear vertices in ℤ² and no other points of ℤ², even on its edges. It is unimodular if its two edge vectors at one vertex form a basis of ℤ². Equivalently, their half-open parallelogram contains no lattice point except that vertex (our own).
+**Definition.** An empty lattice triangle has three noncollinear vertices in ℤ² and no other points of ℤ², even on its edges. It is unimodular if its two edge vectors at one vertex form a basis of ℤ².
 
 **Problem.** An empty lattice triangle is unimodular and has area one half.
 
-**How the definition helps.** The edge parallelogram is the triangle plus its point reflection through the third edge's midpoint, so it has no extra lattice points (our own). So the half-open parallelogram contains only the corner, and the edge vectors form a basis (our own). That parallelogram then has area one, and the triangle has half of it (our own).
+**How the definition helps.** The edge parallelogram is the triangle plus its point reflection through the third edge's midpoint, so it has no extra lattice points (our own). So the half-open parallelogram contains only the corner (our own). Subtracting integer multiples of the edge vectors moves every lattice point into it, so the edge vectors form a basis of ℤ² (our own). That parallelogram then has area one, and the triangle has half of it (our own).
 
 **Wikipedia:** [Pick's theorem](https://en.wikipedia.org/wiki/Pick%27s_theorem). It says: “a triangle with three integer vertices and no other integer points has area exactly ½”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lattice edge lengths make the planar lattice count quadratic
 
@@ -866,7 +866,7 @@ a parallelogram.”
 
 **Wikipedia:** [Pick's theorem](https://en.wikipedia.org/wiki/Pick%27s_theorem). It says: “the number of integer points on its boundary”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Order volumes count linear extensions
 
@@ -929,11 +929,11 @@ a parallelogram.”
 
 *Rules out counterexamples.* MSC 52B70 (Polyhedral manifolds), 52B05. arXiv math.MG, math.GT. Level 2: later undergraduate.
 
-**Definition.** Here a polyhedron has a finite polygonal surface homeomorphic to a sphere, and its vertices, edges and disk faces form a cell decomposition.
+**Definition.** Here a polyhedron is a solid whose surface is homeomorphic to a sphere. The surface is divided into finitely many vertices, edges and polygon faces, and each face is homeomorphic to a disk.
 
 **Problem.** Every such polyhedron satisfies V − E + F = 2. Here V, E and F count its vertices, edges and faces.
 
-**How the definition helps.** Cauchy’s proof applies to this decomposition of a sphere (our own). A toroidal polyhedron has Euler characteristic zero, and the sphere condition excludes it (our own).
+**How the definition helps.** The sphere condition lets one remove a face, which lowers V − E + F by one, and flatten the rest into the plane (our own). Cauchy's proof then removes edges and vertices step by step without changing V − E + F, until one triangle remains, with value 1 (our own). A polyhedron shaped like a picture frame has a torus surface and V − E + F = 0, and the sphere condition excludes it (our own). A cube with a smaller cube on top has a ring-shaped face and V − E + F = 3, and the disk condition excludes it (our own).
 
 **Wikipedia:** [Proofs and Refutations](https://en.wikipedia.org/wiki/Proofs_and_Refutations), [Imre Lakatos](https://en.wikipedia.org/wiki/Imre_Lakatos), [Euler characteristic](https://en.wikipedia.org/wiki/Euler_characteristic). It says: “Lakatos termed the polyhedral counterexamples to Euler's formula monsters and distinguished three ways of handling these objects: Firstly, monster-barring, by which means the theorem in question could not be applied to such objects.”
 
@@ -955,7 +955,7 @@ a parallelogram.”
 
 **Paper or page:** [Theorem 5.1. (Minkowski)](https://venhance.github.io/napkin/Napkin.pdf). It says: “The volume of S equals 2ⁿ d and S is compact”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Half-open parallelepipeds make lattice translates tile space without overlaps
 
@@ -971,7 +971,7 @@ a parallelogram.”
 
 **Wikipedia:** [Lattice (group)](https://en.wikipedia.org/wiki/Lattice_%28group%29). It says: “A lattice fills the whole of ℝⁿ with equal tiles, copies of the n-dimensional parallelepiped spanned by the basis vectors”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Origin symmetry turns lattice differences into points of the body
 
@@ -979,15 +979,15 @@ a parallelogram.”
 
 *Rules out counterexamples.* MSC 52C07 (Lattices and convex bodies in n dimensions (aspects of discrete geometry)), 52A20. arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** An origin-symmetric convex body is a compact convex set with nonempty interior that contains −x whenever it contains x. Symmetry and convexity put u − v in the body whenever u and v lie in the half-size body (our own).
+**Definition.** An origin-symmetric convex body is a compact convex set with nonempty interior that contains −x whenever it contains x.
 
 **Problem.** An origin-symmetric convex body in ℝᵈ contains a nonzero lattice point if its volume exceeds 2ᵈ times that of a basis parallelepiped of the lattice. Here the lattice is all integer combinations of a basis of ℝᵈ.
 
-**How the definition helps.** The half-size body has volume above one lattice cell, so Blichfeldt’s theorem gives two points in it differing by a nonzero lattice vector (our own). That difference lies in the body (our own). Without symmetry, the rectangle \[0.1, 0.9\] × \[−3, 3\] has area above four but misses every integer point (our own).
+**How the definition helps.** The half-size body has volume above one lattice cell, so Blichfeldt’s theorem gives two points u and v in it differing by a nonzero lattice vector (our own). The body contains 2u and, by symmetry, −2v, so by convexity it contains their midpoint u − v (our own). Without symmetry, the rectangle \[0.1, 0.9\] × \[−3, 3\] has area above four but misses every integer point (our own).
 
 **Paper or page:** [Theorem 5.1. (Minkowski)](https://venhance.github.io/napkin/Napkin.pdf). It says: “Let S ⊆ ℝⁿ be a convex set containing 0 which is centrally symmetric (meaning that x ∈ S ⇔ −x ∈ S).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Hole-free triangulations have tree duals
 
@@ -995,15 +995,15 @@ a parallelogram.”
 
 *Rules out counterexamples.* MSC 52C20 (Tilings in 2 dimensions (aspects of discrete geometry)). arXiv cs.CG. Level 2: later undergraduate.
 
-**Definition.** Triangulate a simple polygon, one bounded by a single closed chain with no crossings, without adding vertices. Every interior edge is then a diagonal that cuts the polygon into two pieces (our own). The dual graph joins two triangles when they share an interior edge.
+**Definition.** A triangulation of a simple polygon cuts it into triangles whose vertices are all vertices of the polygon. A simple polygon is bounded by a single closed chain with no crossings. The dual graph of the triangulation has one vertex per triangle and joins two triangles when they share an edge.
 
-**Problem.** The adjacency graph of triangles in any such triangulation is a tree.
+**Problem.** The dual graph of every triangulation of a simple polygon is a tree.
 
-**How the definition helps.** The graph is connected, and removing any edge splits it along a diagonal, so it is a tree (our own proof). Between two concentric aligned squares, triangulating the four trapezoids gives a cycle. Joining an interior point of a triangle to its corners also gives a cycle.
+**How the definition helps.** Every interior edge of the triangulation is a diagonal, which cuts the polygon into two pieces (our own). The dual graph is connected, and removing any of its edges splits it along that diagonal, so it is a tree (our own proof). Between two concentric aligned squares, triangulating the four trapezoids gives a cycle. Joining an interior point of a triangle to its corners also gives a cycle.
 
 **Wikipedia:** [Art gallery problem](https://en.wikipedia.org/wiki/Art_gallery_problem). It says: “the weak dual graph to the triangulation (the undirected graph having one vertex per triangle and one edge per pair of adjacent triangles) is a tree”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Power diagrams are Voronoi slices
 
@@ -1011,11 +1011,11 @@ a parallelogram.”
 
 *True by definition.* MSC 52C22 (Tilings in n dimensions (aspects of discrete geometry)). arXiv cs.CG. Level 2: later undergraduate.
 
-**Definition.** The power diagram of weighted sites gives each point x the sites p that minimize ‖x−p‖² − wₚ, a squared distance minus a weight. Lifting each p to height √(K − wₚ), with K at least every weight, turns this into an ordinary squared distance minus K (our own).
+**Definition.** The power diagram of finitely many weighted sites assigns to each point x the sites p that minimize ‖x−p‖² − wₚ. Here wₚ is the real weight of the site p, and an ordinary Voronoi diagram is the case of equal weights.
 
 **Problem.** Every power diagram of finitely many Euclidean sites is a flat slice of an ordinary Voronoi diagram in one higher dimension.
 
-**How the definition helps.** At height zero, the squared distance to the lifted site is ‖x−p‖² + K − wₚ (our own). The common constant K keeps every minimizer, including ties, so the power diagram is the height-zero slice of the lifted Voronoi diagram.
+**How the definition helps.** Lift each site p to height √(K − wₚ) in one more dimension, where K is at least every weight (our own). For a point x at height zero, the squared distance to the lifted site is ‖x−p‖² + K − wₚ (our own). The common constant K keeps every minimizer, including ties, so the power diagram is the height-zero slice of the lifted Voronoi diagram.
 
 **Wikipedia:** [Power diagram](https://en.wikipedia.org/wiki/Power_diagram). It says: “interpreted as a planar cross-section of an unweighted three-dimensional Voronoi diagram”
 
@@ -1055,7 +1055,7 @@ a parallelogram.”
 
 **Wikipedia:** [Voronoi diagram](https://en.wikipedia.org/wiki/Voronoi_diagram). It says: “For one other site pⱼ, the points that are closer to pₖ than to pⱼ, or equally distant, form a closed half-space”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Closed disks prevent Gabriel crossings
 
@@ -1063,11 +1063,11 @@ a parallelogram.”
 
 *Rules out counterexamples.* MSC 52C45 (Combinatorial complexity of geometric structures). arXiv cs.CG. Level 2: later undergraduate.
 
-**Definition.** The closed-disk Gabriel graph joins two sites if the closed disk with their segment as diameter contains no other site, even on its rim. By Thales, a site lies in that closed disk exactly when it sees the segment at an angle of at least 90° (our own).
+**Definition.** The closed-disk Gabriel graph joins two sites if the closed disk with their segment as diameter contains no other site, even on its rim.
 
 **Problem.** For any finite set of distinct plane sites, the closed-disk Gabriel graph has no crossing edges.
 
-**How the definition helps.** Crossing edges span a convex quadrilateral with some angle ≥ 90°, whose vertex lies in the closed disk on the opposite diagonal (our own). That blocks the diagonal. The open-disk rule would admit both diagonals of a square, whose angles are exactly 90°.
+**How the definition helps.** Two crossing edges are the diagonals of a convex quadrilateral, which has some angle of at least 90° (our own). By Thales, the vertex at that angle lies in the closed disk on the opposite diagonal (our own). That blocks the diagonal. The open-disk rule would admit both diagonals of a square, whose angles are exactly 90°.
 
 **Wikipedia:** [Gabriel graph](https://en.wikipedia.org/wiki/Gabriel_graph). It says: “The Gabriel graph is a subgraph of the Delaunay triangulation.”
 
@@ -1143,7 +1143,7 @@ a parallelogram.”
 
 **Wikipedia:** [Recession cone](https://en.wikipedia.org/wiki/Recession_cone). It says: “Let nonempty closed convex sets A,B ⊂ ℝᵈ such that for any y ∈ recc(A) ∖ {0} then −y ∉ recc(B), then A + B is closed.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Support functions turn set addition into ordinary addition
 
@@ -1151,15 +1151,15 @@ a parallelogram.”
 
 *True by definition.* MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)), 52A41. arXiv math.MG. Level 3: graduate.
 
-**Definition.** For nonempty A ⊆ ℝⁿ, the support function h(A,x) is the supremum of ⟨x,a⟩ over a in A, its farthest reach in direction x. A supremum over sums a + b splits into two suprema, so support functions add over Minkowski sums A + B.
+**Definition.** For nonempty A ⊆ ℝⁿ, the support function h(A,x) is the supremum of ⟨x,a⟩ over a in A, its farthest reach in direction x. The Minkowski sum A + B is the set of all sums a + b with a in A and b in B.
 
 **Problem.** For nonempty A and B, h(A + B, x) equals h(A, x) + h(B, x). If A and B are also closed and convex, then A + C = B + C implies A = B for nonempty bounded C.
 
-**How the definition helps.** Bounded C has finite support values, which cancel direction by direction, so A and B get equal support functions (our own proof). The separation theorem then recovers each closed convex set from its support function.
+**How the definition helps.** A supremum of ⟨x, a + b⟩ over all pairs splits into the supremum over a plus the supremum over b, so support functions add. Bounded C has finite support values, which cancel direction by direction, so A and B get equal support functions (our own proof). The separation theorem then recovers each closed convex set from its support function.
 
 **Wikipedia:** [Support function](https://en.wikipedia.org/wiki/Support_function). It says: “Furthermore, the support function, as a function of the set A, is compatible with many natural geometric operations, like scaling, translation, rotation and Minkowski addition.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Support functions give Blaschke selection
 
@@ -1167,15 +1167,15 @@ a parallelogram.”
 
 *Makes the theorem clean to state or prove.* MSC 52A27 (Approximation by convex sets). arXiv math.MG. Level 3: graduate.
 
-**Definition.** The support function of a nonempty compact convex set gives its largest dot product with each unit direction. Hausdorff distance, the least radius for which each set lies within that distance of the other, equals the largest gap between the two support functions.
+**Definition.** The support function of a nonempty compact convex set gives its largest dot product with each unit direction. The Hausdorff distance between two such sets is the least r for which each set lies within distance r of the other.
 
 **Problem.** Within a fixed Euclidean ball, every sequence of nonempty compact convex sets has a subsequence converging in Hausdorff distance. Its limit is again nonempty, compact and convex.
 
-**How the definition helps.** Inside an origin-centred ball of radius R, support functions are bounded by R and R-Lipschitz on the unit sphere, so Arzelà–Ascoli applies (our own). A subsequence converges uniformly, and its sublinear limit is the support function of a nonempty compact convex set. The distance identity turns uniform convergence into Hausdorff convergence.
+**How the definition helps.** For these sets, the Hausdorff distance equals the largest gap between the two support functions. Inside an origin-centred ball of radius R, support functions are bounded by R and R-Lipschitz on the unit sphere, so Arzelà–Ascoli applies (our own). A subsequence converges uniformly, and its sublinear limit is the support function of a nonempty compact convex set. The distance identity turns uniform convergence into Hausdorff convergence.
 
 **Wikipedia:** [Support function](https://en.wikipedia.org/wiki/Support_function). It says: “The mapping τ is an isometry between this cone, endowed with the Hausdorff metric, and a subcone of the family of continuous functions on Sⁿ⁻¹ with the uniform norm.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Separation rules out flat transversals
 
@@ -1183,11 +1183,11 @@ a parallelogram.”
 
 *Makes the theorem clean to state or prove.* MSC 52A35 (Helly-type theorems and geometric transversal theory). arXiv cs.CG, math.MG. Level 3: graduate.
 
-**Definition.** Call k nonempty compact sets in ℝᵈ well-separated if, for every split into two nonempty groups, a hyperplane puts the groups on opposite open sides. For compact sets this means the convex hulls of the two groups never meet (our own).
+**Definition.** A family of k nonempty compact sets in ℝᵈ is well-separated if, for every split into two nonempty groups, a hyperplane puts the groups on opposite open sides.
 
 **Problem.** For 2≤k≤d+1, k nonempty compact sets in ℝᵈ are well-separated exactly when no affine subspace of dimension k−2 meets all their convex hulls.
 
-**How the definition helps.** A (k−2)-dimensional subspace through one point per hull makes them affinely dependent, so splitting by sign makes two group hulls meet (our own). Conversely, meeting group hulls give an affine dependence among one point per hull, choosing any point for an unused set. These k dependent points lie in an affine subspace of dimension k−2.
+**How the definition helps.** For compact sets, such a hyperplane exists exactly when the convex hulls of the unions of the two groups do not meet (our own). A (k−2)-dimensional subspace through one point per hull makes these k points affinely dependent, so splitting them by sign makes two group hulls meet (our own). Conversely, meeting group hulls give an affine dependence among one point per hull, choosing any point for an unused set. These k dependent points lie in an affine subspace of dimension k−2.
 
 **Paper or page:** [Well-Separation and Hyperplane Transversals in High Dimensions](https://arxiv.org/abs/2209.02319v1). It says: “are well-separated if and only if their convex hulls have no (k − 2)-transversal.”
 
@@ -1209,7 +1209,7 @@ a parallelogram.”
 
 **Wikipedia:** [Mixed volume](https://en.wikipedia.org/wiki/Mixed_volume). It says: “One can show that f is a homogeneous polynomial of degree n, so can be written as”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Polytope projection bodies are zonotopes
 
@@ -1217,11 +1217,11 @@ a parallelogram.”
 
 *True by definition.* MSC 52A39 (Mixed volumes and related topics in convex geometry). arXiv math.MG. Level 3: graduate.
 
-**Definition.** The projection body of a convex body in ℝᵈ is determined by its support values, its largest dot products with unit vectors. In each unit direction u, its support value is the (d−1)-volume of the body's shadow on the hyperplane perpendicular to u. For a polytope, Cauchy’s formula makes that volume half the sum over facets of area times \|u·v\|, with v the facet's unit normal (our own).
+**Definition.** The projection body of a convex body in ℝᵈ is the convex body with the following support values, its largest dot products with unit vectors. In each unit direction u, its support value is the (d−1)-volume of the body's shadow on the hyperplane perpendicular to u.
 
 **Problem.** For a full-dimensional convex polytope, the projection body is a zonotope, a Minkowski sum of finitely many segments.
 
-**How the definition helps.** Each term a\|u · v\|/2 is the support function of the segment from −av/2 to av/2 (our own). Support functions add under Minkowski sums and determine compact convex sets, so the projection body is the sum of these segments.
+**How the definition helps.** For a polytope, Cauchy’s formula gives the shadow's volume as half the sum over facets of a\|u · v\|, with a the facet's area and v its unit normal (our own). Each term a\|u · v\|/2 is the support function of the segment from −av/2 to av/2 (our own). Support functions add under Minkowski sums and determine compact convex sets, so the projection body is the sum of these segments.
 
 **Wikipedia:** [Projection body](https://en.wikipedia.org/wiki/Projection_body). It says: “the support function of ΠK in the direction u is the (n – 1)-dimensional volume of the projection of K”
 
@@ -1243,7 +1243,7 @@ a parallelogram.”
 
 **Wikipedia:** [Hadwiger's theorem](https://en.wikipedia.org/wiki/Hadwiger%27s_theorem). It says: “The quermassintegrals Wⱼ : 𝕂ⁿ → ℝ are defined via Steiner's formula”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Surface area measures give the Minkowski problem an exact answer
 
@@ -1251,7 +1251,7 @@ a parallelogram.”
 
 *Makes the theorem clean to state or prove.* MSC 52A39 (Mixed volumes and related topics in convex geometry), 35J96. arXiv math.MG, math.AP. Level 3: graduate.
 
-**Definition.** The surface area measure of a convex body K gives each set of unit vectors the area of the boundary part with outer normals in it. It needs no smoothness. For a smooth body with positive curvature it is 1/(Gauss curvature) times area on the sphere, so prescribing it is a Monge–Ampère equation.
+**Definition.** The surface area measure of a convex body K gives each set of unit vectors the area of the boundary part with outer normals in it. It needs no smoothness.
 
 **Problem.** A Borel measure μ on the unit sphere is a surface area measure exactly when μ has centroid 0 and does not live on a great subsphere. The convex body, which has interior, is then unique up to translation.
 
@@ -1269,11 +1269,11 @@ a parallelogram.”
 
 *True by definition.* MSC 52A40 (Inequalities and extremum problems involving convexity in convex geometry). arXiv math.MG. Level 3: graduate.
 
-**Definition.** A convex body symmetric about zero is in John’s position if its largest inscribed ellipsoid is the unit ball. Equivalently, it contains the unit ball, and some unit contact vectors uᵢ on both boundaries with positive weights cᵢ satisfy ∑ cᵢ uᵢuᵢᵀ = I. Thus ‖x‖² = ∑ cᵢ (x · uᵢ)² for every x.
+**Definition.** A convex body symmetric about zero is in John’s position if the ellipsoid of largest volume inside it is the unit ball. A contact vector is a unit vector that lies on the boundary of the body.
 
 **Problem.** In dimension n, a convex body symmetric about zero and in John’s position lies inside the concentric ball of radius √n.
 
-**How the definition helps.** For x in the body, the supporting hyperplanes at ±uᵢ give \|x · uᵢ\| ≤ 1, so ‖x‖² ≤ ∑ cᵢ (our own proof). The trace of the identity gives ∑ cᵢ = n. The work is John’s theorem, which turns maximal volume into this decomposition.
+**How the definition helps.** John’s theorem gives contact vectors uᵢ and positive weights cᵢ with ∑ cᵢ uᵢuᵢᵀ = I, so ‖x‖² = ∑ cᵢ (x · uᵢ)² for every x. For x in the body, the supporting hyperplanes at ±uᵢ give \|x · uᵢ\| ≤ 1, so ‖x‖² ≤ ∑ cᵢ (our own proof). The trace of the identity gives ∑ cᵢ = n. The work is John’s theorem, which turns maximal volume into this decomposition.
 
 **Wikipedia:** [John ellipsoid](https://en.wikipedia.org/wiki/John_ellipsoid). It says: “x = ∑ᵐᵢ₌₁ cᵢ (x · uᵢ) uᵢ.”
 
@@ -1305,11 +1305,11 @@ a parallelogram.”
 
 *True by definition. Confidence: medium.* MSC 52A41 (Convex functions and convex programs in convex geometry), 90C25, 90C46. arXiv math.OC. Level 3: graduate.
 
-**Definition.** For μ &gt; 0, a function f on Euclidean space is μ-strongly convex if f(x) − μ‖x‖²/2 is convex. Then its subgradients are strongly monotone: ⟨g−h, x−y⟩ ≥ μ‖x−y‖² for g at x and h at y (our own). Its Fenchel conjugate is f⋆(s) = supₓ(⟨s, x⟩ − f(x)).
+**Definition.** For μ &gt; 0, a function f on Euclidean space is μ-strongly convex if f(x) − μ‖x‖²/2 is convex. Its Fenchel conjugate is f⋆(s) = supₓ(⟨s, x⟩ − f(x)).
 
-**Problem.** Let f be proper, closed and convex on Euclidean space. Then f is μ-strongly convex exactly when f⋆ is differentiable with a 1/μ-Lipschitz gradient.
+**Problem.** Let f be a convex function on Euclidean space that is lower semicontinuous, finite somewhere and never −∞. Then f is μ-strongly convex exactly when f⋆ is differentiable with a 1/μ-Lipschitz gradient.
 
-**How the definition helps.** The subgradient map of f⋆ inverts that of f, so strong monotonicity makes it single-valued and 1/μ-Lipschitz (our own). Strong convexity and closedness give a unique maximizer for every slope, so f⋆ is differentiable everywhere. Conversely, the Baillon–Haddad theorem for f⋆ gives strong monotonicity of the inverse map, hence strong convexity of f by biconjugacy (our own).
+**How the definition helps.** Strong convexity makes the subgradients of f strongly monotone: ⟨g−h, x−y⟩ ≥ μ‖x−y‖² when g and h are slopes of supporting affine functions at x and y (our own). The subgradient map of f⋆ inverts that of f, so strong monotonicity makes it single-valued and 1/μ-Lipschitz (our own). Strong convexity and lower semicontinuity give a unique maximizer for every slope, so f⋆ is differentiable everywhere. Conversely, the Baillon–Haddad theorem for f⋆ gives strong monotonicity of the inverse map, hence strong convexity of f by biconjugacy (our own).
 
 **Paper or page:** [On the Fenchel Duality between Strong Convexity and Lipschitz Continuous Gradient](https://arxiv.org/abs/1803.06573v1). It says: “If f is closed and strong convex with parameter μ, then f⋆ has a Lipschitz continuous gradient with parameter 1/μ.”
 
@@ -1323,11 +1323,11 @@ a parallelogram.”
 
 *True by definition. Confidence: medium.* MSC 52A41 (Convex functions and convex programs in convex geometry), 49N15. arXiv math.OC. Level 3: graduate.
 
-**Definition.** For functions f and g on ℝⁿ, never −∞ and each finite somewhere, the infimal convolution is h(x) = infᵧ(f(x − y) + g(y)). Assume h is never −∞. Its strict epigraph, the pairs (x, t) with t &gt; h(x), is the Minkowski sum of the strict epigraphs of f and g.
+**Definition.** For functions f and g on ℝⁿ, never −∞ and each finite somewhere, the infimal convolution is h(x) = infᵧ(f(x − y) + g(y)). The conjugate of a function F is F⋆(p) = supₓ(⟨p, x⟩ − F(x)). The strict epigraph of F is the set of pairs (x, t) with t &gt; F(x).
 
-**Problem.** The conjugate of the infimal convolution is the sum of the two conjugates. Convexity is not required.
+**Problem.** Assume the infimal convolution h of f and g is never −∞. Then the conjugate of h is the sum of the conjugates of f and g, and convexity is not required.
 
-**How the definition helps.** The conjugate at p is the supremum of ⟨p, x⟩ − t over the strict epigraph, a support value (our own). Support values add over Minkowski sums, so the conjugate of h is the sum of the two conjugates.
+**How the definition helps.** The strict epigraph of h is the Minkowski sum of the strict epigraphs of f and g. The conjugate at p is the supremum of ⟨p, x⟩ − t over the strict epigraph, a support value (our own). Support values add over Minkowski sums, so the conjugate of h is the sum of the two conjugates.
 
 **Wikipedia:** [Convex conjugate](https://en.wikipedia.org/wiki/Convex_conjugate). It says: “The (strict) epigraph of the infimal convolution of two functions is the Minkowski sum of the (strict) epigraphs of those functions.”
 
@@ -1349,7 +1349,7 @@ a parallelogram.”
 
 **Wikipedia:** [Convex conjugate](https://en.wikipedia.org/wiki/Convex_conjugate). It says: “The convex conjugate of a function is always lower semi-continuous.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Connected sections exclude pinches
 
@@ -1365,7 +1365,7 @@ a parallelogram.”
 
 **nLab:** [abstract polytope](https://ncatlab.org/nlab/show/abstract+polytope). It says: “The next definition disallows constructions such as two pyramids kissing on a single vertex:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Setting f₋₁ = 1 for the empty face makes Dehn–Sommerville a symmetry
 
@@ -1373,7 +1373,7 @@ a parallelogram.”
 
 *Makes the theorem clean to state or prove.* MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 52B11. arXiv math.CO, math.MG. Level 3: graduate.
 
-**Definition.** The h-vector of a d-dimensional simplicial polytope repackages its face numbers fⱼ, counting the empty face as f₋₁ = 1: ∑ᵢ₌₀ᵈ hᵢ t<sup>(d−i)</sup> = ∑ᵢ₌₀ᵈ f\_(i−1)(t−1)<sup>(d−i)</sup>. Counting the empty face lets Euler's relation join the other linear face relations as one family.
+**Definition.** A simplicial polytope is one whose proper faces are all simplices. Write fⱼ for its number of j-dimensional faces, with f₋₁ = 1 for the empty face. The h-vector (h₀, …, h<sub>d</sub>) of a d-dimensional simplicial polytope is defined by ∑ᵢ₌₀ᵈ hᵢ t<sup>(d−i)</sup> = ∑ᵢ₌₀ᵈ f\_(i−1)(t−1)<sup>(d−i)</sup>.
 
 **Problem.** The h-vector of a d-dimensional simplicial polytope satisfies hₖ = h\_(d−k) for every integer k from 0 to d.
 
@@ -1399,7 +1399,7 @@ a parallelogram.”
 
 **Wikipedia:** [Dual polyhedron](https://en.wikipedia.org/wiki/Dual_polyhedron). It says: “The vertices of one polytope correspond to the (n−1)-dimensional elements, or facets, of the other”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Polytope sums refine normal fans
 
@@ -1407,15 +1407,15 @@ a parallelogram.”
 
 *Makes the theorem clean to state or prove.* MSC 52B11 (n-dimensional polytopes). arXiv cs.CG, math.MG. Level 3: graduate.
 
-**Definition.** The normal cone of a face F of a polytope is the set of directions whose dot product is maximized on all of F, and these cones form the normal fan. In each direction, the top face of a Minkowski sum P + Q is the sum of the top faces of P and Q (our own).
+**Definition.** The normal cone of a face F of a polytope is the set of directions whose dot product is maximized on all of F. The normal cones of all faces form the normal fan. The Minkowski sum P + Q is the set of sums of one point from each polytope.
 
 **Problem.** The normal fan of a Minkowski sum is the common refinement of the two normal fans. Its cones are intersections of cones from the two fans.
 
-**How the definition helps.** A direction is maximized on a face F + G of the sum exactly when it is maximized on F and on G (our own). So the cones of the sum are intersections of cones from the two fans. The face correspondence for polytopes matches all these intersections with cones of the normal fan of the sum.
+**How the definition helps.** In each direction, the face of P + Q where the dot product is largest is the sum of the corresponding faces of P and Q (our own). So a direction is maximized on a face F + G of the sum exactly when it is maximized on F and on G (our own). So the cones of the sum are intersections of cones from the two fans. The face correspondence for polytopes matches all these intersections with cones of the normal fan of the sum.
 
 **Wikipedia:** [Normal fan](https://en.wikipedia.org/wiki/Normal_fan). It says: “the set of linear functionals w such that the set of points x in P that maximize w(x) contains F”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Zonotopes as cube images make every face a zonotope
 
@@ -1423,7 +1423,7 @@ a parallelogram.”
 
 *True by definition.* MSC 52B12 (Special polytopes (linear programming, centrally symmetric, etc.)). arXiv math.MG, math.CO. Level 3: graduate.
 
-**Definition.** A zonotope is the image of a cube \[0, 1\]ⁿ under an affine map A. Each face of the zonotope, where a linear function ℓ is largest, is the image of the cube face where ℓ ∘ A is largest. Faces of a cube are cubes.
+**Definition.** A zonotope is the image of a cube \[0, 1\]ⁿ under an affine map A. A face of a polytope is the set where some linear function ℓ is largest on the polytope.
 
 **Problem.** Every nonempty face of a zonotope is a zonotope. In particular, each facet, a face of one lower dimension, is a zonotope.
 
@@ -1431,7 +1431,7 @@ a parallelogram.”
 
 **Wikipedia:** [Zonotope](https://en.wikipedia.org/wiki/Zonotope). It says: “The facets of any zonotope are themselves zonotopes of one lower dimension.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting lattice points at dilation zero makes the Ehrhart constant 1
 
@@ -1439,15 +1439,15 @@ a parallelogram.”
 
 *True by definition. Confidence: medium.* MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)), 05A15. arXiv math.CO, math.MG. Level 3: graduate.
 
-**Definition.** For a lattice polytope P, one whose vertices have integer coordinates, L(P, t) counts the integer points in the dilation tP for each integer t ≥ 0. At t = 0 the dilation of a nonempty P is the single point 0, so L(P, 0) = 1.
+**Definition.** For a lattice polytope P, one whose vertices have integer coordinates, L(P, t) counts the integer points in the dilation tP for each integer t ≥ 0. The Ehrhart polynomial of P is the polynomial that agrees with L(P, t) at every integer t ≥ 0, which exists by Ehrhart's theorem.
 
 **Problem.** The Ehrhart polynomial of a nonempty lattice polytope has constant term 1.
 
-**How the definition helps.** Ehrhart's theorem says that L(P, t) agrees with a polynomial for every integer t ≥ 0, including t = 0 (our own). Evaluating that polynomial at 0 gives its constant term, so the constant term is L(P, 0) = 1.
+**How the definition helps.** At t = 0 the dilation of a nonempty P is the single point 0, so L(P, 0) = 1. Ehrhart's theorem covers t = 0 as well as the positive integers (our own). So the constant term of the Ehrhart polynomial, its value at 0, is L(P, 0) = 1.
 
 **Wikipedia:** [Ehrhart polynomial](https://en.wikipedia.org/wiki/Ehrhart_polynomial). It says: “When P is a closed convex polytope, L₀(P)=1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Half-open pieces count Ehrhart coefficients
 
@@ -1455,11 +1455,11 @@ a parallelogram.”
 
 *True by definition.* MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)). arXiv math.CO. Level 3: graduate.
 
-**Definition.** Cut a d-dimensional lattice polytope into unimodular simplices, whose edge vectors from one vertex form a lattice basis. Fix an interior point q off every facet plane, and remove from each simplex the facets whose planes separate it from q. These half-open pieces partition the polytope, and a piece missing i facets has lattice-count series zⁱ/(1 − z)<sup>(d+1)</sup> (our own).
+**Definition.** A half-open decomposition starts from a triangulation of a d-dimensional lattice polytope into unimodular simplices, whose edge vectors from one vertex form a lattice basis. It fixes an interior point q off every facet plane, and removes from each simplex the facets whose planes separate it from q. The h\*-polynomial ∑ h\*ᵢ zⁱ is (1 − z)<sup>(d+1)</sup> times the series ∑ₜ L(t) zᵗ, where L(t) counts the lattice points in the t-th dilation.
 
-**Problem.** The coefficient h\*ᵢ of the Ehrhart h\*-polynomial of the polytope equals the number of half-open pieces with i removed facets.
+**Problem.** The coefficient h\*ᵢ of the h\*-polynomial of the polytope equals the number of half-open pieces with i removed facets.
 
-**How the definition helps.** Adding the series of the pieces gives the Ehrhart series, so its numerator ∑ h\*ᵢ zⁱ counts pieces by removed facets. In a unimodular simplex, the points of the t-th dilation are nonnegative integer vertex weights summing to t (our own). Removing a facet forces the weight of its opposite vertex to be at least one, which multiplies the series by z.
+**How the definition helps.** The half-open pieces partition the polytope, so adding their lattice-count series gives the series of the polytope (our own). In a unimodular simplex, the points of the t-th dilation are nonnegative integer vertex weights summing to t, which gives the series 1/(1 − z)<sup>(d+1)</sup> (our own). Removing a facet forces the weight of its opposite vertex to be at least one, which multiplies the series by z. So a piece with i removed facets has series zⁱ/(1 − z)<sup>(d+1)</sup>, and the numerator ∑ h\*ᵢ zⁱ counts pieces by removed facets.
 
 **Paper or page:** [Ehrhart theory of cosmological polytopes](https://arxiv.org/abs/2412.01602v2). It says: “h⁎ᵢ(P) = \|{j ∈ \[m\] : \|vis<sub>q</sub>(Δⱼ)\| = i}\|”
 
@@ -1473,11 +1473,11 @@ a parallelogram.”
 
 *Rules out counterexamples.* MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)). arXiv math.CO. Level 3: graduate.
 
-**Definition.** A full-dimensional rational polytope P in ℝᵈ with 0 inside is rational reflexive if its facet inequalities a · x ≤ 1 have integer vectors a, the vertices of its polar. Then a lattice point lies strictly inside mP exactly when it lies in (m − 1)P (our own). The Ehrhart numerator is the lattice-count series times (1 − z<sup>q</sup>)<sup>(d+1)</sup>, with q the least positive integer making qP integral.
+**Definition.** A full-dimensional polytope P in ℝᵈ with rational vertices and 0 in its interior is rational reflexive if its facet inequalities a · x ≤ 1 have integer vectors a. Let L(m) count the lattice points of mP, and let q be the least positive integer for which qP has integer vertices. The Ehrhart numerator of P is (1 − z<sup>q</sup>)<sup>(d+1)</sup> times the series ∑ₘ L(m) zᵐ.
 
 **Problem.** The Ehrhart numerator of a rational reflexive polytope is palindromic. Its coefficients read the same in either direction.
 
-**How the definition helps.** Ehrhart reciprocity relates the series of interior counts to the original series with z replaced by 1/z. The shift from mP to (m − 1)P then makes the numerator's coefficients read the same both ways (our own proof). The interval \[−1, 2\] has the non-integral polar vertex 1/2 and numerator 1 + 2z (our own counterexample).
+**How the definition helps.** Because the vectors a are integer, a lattice point lies strictly inside mP exactly when it lies in (m − 1)P (our own). Ehrhart reciprocity relates the series of interior counts to the original series with z replaced by 1/z. The shift from mP to (m − 1)P then makes the numerator's coefficients read the same both ways (our own proof). The interval \[−1, 2\] has the non-integral polar vertex 1/2 and numerator 1 + 2z (our own counterexample).
 
 **Paper or page:** [Boundary h\*-polynomials of rational polytopes](https://arxiv.org/abs/2206.04175v3). It says: “If P is a rational reflexive polytope, then h\*ₚ(z) is palindromic.”
 
@@ -1499,7 +1499,7 @@ a parallelogram.”
 
 **Wikipedia:** [Newton polytope](https://en.wikipedia.org/wiki/Newton_polytope). It says: “Newt(fg) = Newt(f) + Newt(g)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unimodular triangulations reveal Ehrhart coefficients
 
@@ -1515,7 +1515,7 @@ a parallelogram.”
 
 **Paper or page:** [Equatorial Flow Triangulations of Gorenstein Flow Polytopes](https://arxiv.org/abs/2408.05320v2). It says: “Given a unimodular triangulation T of a lattice polytope P, the h-vector of T is equal to the h\*-vector of P.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unimodularity prevents Reeve’s missing sums
 
@@ -1523,11 +1523,11 @@ a parallelogram.”
 
 *Rules out counterexamples.* MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)). arXiv math.CO, math.MG. Level 3: graduate.
 
-**Definition.** A unimodular triangulation divides a lattice polytope into simplices whose edge vectors from one vertex form a basis of the lattice. In such a simplex, a lattice point of the m-th dilation has nonnegative integer vertex weights summing to m (our own).
+**Definition.** A unimodular triangulation divides a lattice polytope into simplices whose edge vectors from one vertex form a basis of the lattice.
 
 **Problem.** Suppose a lattice polytope has a unimodular triangulation. Then every lattice point in its dilation by a positive integer m is a sum of m original lattice points.
 
-**How the definition helps.** Put x/m in a simplex of the triangulation; its integer weights write x as a sum of m vertices, with repetition (our own). An empty simplex, with no lattice points besides its vertices, is not enough. Reeve’s tetrahedron with vertices 0, (1,0,0), (0,1,0), (1,1,2) is empty, yet (1,1,1) in its double is no sum of two vertices (our own).
+**How the definition helps.** In a simplex of a unimodular triangulation, a lattice point of the m-th dilation has nonnegative integer vertex weights summing to m (our own). Put x/m in such a simplex, and these weights write x as a sum of m vertices, with repetition (our own). An empty simplex, with no lattice points besides its vertices, is not enough. Reeve’s tetrahedron with vertices 0, (1,0,0), (0,1,0), (1,1,2) is empty, yet (1,1,1) in its double is no sum of two vertices (our own).
 
 **Wikipedia:** [Reeve tetrahedra](https://en.wikipedia.org/wiki/Reeve_tetrahedra). It says: “No other lattice points lie on the surface or in the interior of the tetrahedron.”
 
@@ -1541,11 +1541,11 @@ a parallelogram.”
 
 *True by definition.* MSC 52B35 (Gale and other diagrams). arXiv math.CO, math.MG. Level 3: graduate.
 
-**Definition.** The Gale vectors g₁,…,gₙ of the vertices are the rows of a matrix whose columns form a basis of the affine dependencies among the vertices. Then weights λᵢ satisfy ∑ λᵢgᵢ = 0 exactly when they are the values of one affine function at the vertices (our own).
+**Definition.** Let a polytope have vertices v₁, …, vₙ. An affine dependency is a list of weights with zero sum and zero weighted sum of the vertices. The Gale vectors g₁, …, gₙ are the rows of a matrix whose columns form a basis of the affine dependencies.
 
 **Problem.** A proper nonempty vertex subset spans a face exactly when its complementary Gale vectors have a weighted sum of zero with every weight positive.
 
-**How the definition helps.** A vertex set spans a face exactly when some affine function is zero on it and positive on the other vertices. By the definition, such values are weights with ∑ λᵢgᵢ = 0 that vanish on the face and are positive on its complement. So the face condition is a positive dependence among the complementary Gale vectors (our own).
+**How the definition helps.** Weights λᵢ satisfy ∑ λᵢgᵢ = 0 exactly when they are the values of one affine function at the vertices (our own). A vertex set spans a face exactly when some affine function is zero on it and positive on the other vertices. Such values are weights with ∑ λᵢgᵢ = 0 that vanish on the face and are positive on its complement. So the face condition is a positive dependence among the complementary Gale vectors (our own).
 
 **Paper or page:** [Eigenpolytope Universality and Graphical Designs](https://arxiv.org/abs/2209.06349v2). It says: “if and only if I is the support of a positive dependence (circuit) of 𝒱.”
 
@@ -1559,11 +1559,11 @@ a parallelogram.”
 
 *True by definition.* MSC 52B45 (Dissections and valuations (Hilbert's third problem, etc.)), 51M10. arXiv math.GT. Level 3: graduate.
 
-**Definition.** Cut off each vertex of a hyperbolic ideal tetrahedron with a small horosphere, a surface perpendicular to all geodesics ending at that vertex. Sum each remaining edge length tensored with its dihedral angle, the angle between its two faces, in ℝ ⊗ (ℝ/πℚ). Moving one horosphere changes the three lengths at its vertex by the same amount, and those three angles sum to π (our own).
+**Definition.** For a hyperbolic ideal tetrahedron, whose edges have infinite length, the Dehn invariant is defined by truncation. Cut off each vertex with a small horosphere, a surface perpendicular to all geodesics ending at that vertex. The invariant sums, over the six edges, the remaining edge length tensored with the angle between the two faces at the edge, in ℝ ⊗ (ℝ/πℚ).
 
-**Problem.** With disjoint truncations, each cutting off just one vertex, the resulting tensor in ℝ ⊗ (ℝ/πℚ) is independent of the horospheres.
+**Problem.** If the horospheres are disjoint and each cuts off just one vertex, the Dehn invariant does not depend on the choice of horospheres.
 
-**How the definition helps.** Moving one horosphere adds the same amount c to the three incident lengths, so the sum changes by c ⊗ π, which is zero modulo πℚ. The three angles sum to π because they are the angles of the Euclidean triangle cut by the horosphere (our own).
+**How the definition helps.** Moving one horosphere adds the same amount c to the three incident lengths, so the sum changes by c ⊗ π, which is zero modulo πℚ (our own). The three angles at a vertex sum to π because they are the angles of the Euclidean triangle cut by the horosphere (our own).
 
 **Wikipedia:** [Dehn invariant](https://en.wikipedia.org/wiki/Dehn_invariant). It says: “The result does not depend on the choice of horospheres for the truncation, as long as each one cuts off only a single vertex of the given polyhedron.”
 
@@ -1578,11 +1578,11 @@ a parallelogram.”
 
 *True by definition.* MSC 52B55 (Computational aspects related to convexity). arXiv cs.CG. Level 3: graduate.
 
-**Definition.** Lift each site p to height ‖p‖² on the paraboloid, and extend the heights linearly over each simplex of a triangulation of the sites. Its energy is the integral, over the convex hull, of this surface's height above the paraboloid. Every such surface lies on or above the lower convex hull of the lifted sites (our own).
+**Definition.** The lifted surface of a triangulation of finitely many sites gives each site p the height ‖p‖² and extends the heights linearly over each simplex. The energy of the triangulation is the integral, over the convex hull of the sites, of this surface's height above the paraboloid of height ‖x‖². The Delaunay triangulation is the one in which no site lies inside the sphere through the vertices of any simplex.
 
 **Problem.** Take finitely many sites spanning ℝᵈ, with every d + 1 affinely independent and no d + 2 on one sphere. Among triangulations using precisely those sites, the Delaunay triangulation uniquely minimizes the energy.
 
-**How the definition helps.** Energy is least when the surface equals the lower hull everywhere, and the lifting theorem projects the lower hull's faces to the Delaunay cells. General position makes these cells simplices, so the Delaunay triangulation attains the lower hull. Any other triangulation lies strictly higher on an open set, so its energy is larger.
+**How the definition helps.** Every lifted surface lies on or above the lower convex hull of the lifted sites (our own). So energy is least when the surface equals the lower hull everywhere, and the lifting theorem projects the lower hull's faces to the Delaunay cells. General position makes these cells simplices, so the Delaunay triangulation attains the lower hull. Any other triangulation lies strictly higher on an open set, so its energy is larger.
 
 **Paper or page:** [Delaunay-like Triangulation of Smooth Orientable Submanifolds by L1-Norm Minimization](https://arxiv.org/abs/2203.06008v3). It says: “the triangulation of P that minimizes the Delaunay energy is unique and is the Delaunay complex of P.”
 
@@ -1596,11 +1596,11 @@ a parallelogram.”
 
 *Makes the theorem clean to state or prove.* MSC 52C22 (Tilings in n dimensions (aspects of discrete geometry)). arXiv cs.CG. Level 3: graduate.
 
-**Definition.** Take finitely many sites in Euclidean space and a radius r ≥ 0. Clip each closed ball of radius r to its site's Voronoi cell, the points at least as close to that site as to any other, and the clipped balls still cover the union (our own). The alpha complex has a simplex for each group of clipped balls with a common point.
+**Definition.** For finitely many sites in Euclidean space, the Voronoi cell of a site holds the points at least as close to it as to any other site. The clipped ball of a site is its closed ball of radius r ≥ 0 cut down to its Voronoi cell. The alpha complex has a simplex for each group of clipped balls with a common point.
 
 **Problem.** The alpha complex and the union of the original balls have the same homotopy type.
 
-**How the definition helps.** The nerve theorem says that the nerve of finitely many closed convex sets has the homotopy type of their union. The clipped balls are closed and convex with the same union as the balls, and their nerve is the alpha complex.
+**How the definition helps.** The clipped balls are closed and convex, and their nerve, the complex of groups with a common point, is the alpha complex. A point of some ball also lies in the ball of its nearest site, so the clipped balls have the same union as the balls (our own). The nerve theorem says that the nerve of finitely many closed convex sets has the homotopy type of their union.
 
 **Wikipedia:** [Alpha shape](https://en.wikipedia.org/wiki/Alpha_shape). It says: “the radius of the smallest empty circle containing the edge or triangle”
 
@@ -1645,7 +1645,7 @@ a parallelogram.”
 
 **Wikipedia:** [Zonotope](https://en.wikipedia.org/wiki/Zonotope). It says: “The Minkowski sum of a finite set of line segments in ℝᵈ forms a type of convex polytope called a zonotope.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Affine images preserve algebraic interiors
 
@@ -1653,7 +1653,7 @@ a parallelogram.”
 
 *True by definition.* MSC 52A05 (Convex sets without dimension restrictions (aspects of convex geometry)). arXiv math.MG. Level 4: research.
 
-**Definition.** A point x of a convex set K is in its relative algebraic interior if every segment from another point of K to x extends a little beyond x inside K. Affine maps send segments and their extensions to segments and their extensions.
+**Definition.** The relative algebraic interior of a convex set K consists of the points x of K with the following property. Every segment from another point of K to x extends a little beyond x inside K.
 
 **Problem.** If the relative algebraic interior of a convex set is nonempty, an affine map sends it onto the relative algebraic interior of the image.
 
@@ -1679,7 +1679,7 @@ a parallelogram.”
 
 **Paper or page:** [A note on faces of convex sets](https://arxiv.org/abs/2404.00832v3). It says: “Let K,L ⊆ V be convex sets and let x ∈ K ∩ L.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Vertex multiplicities give an optimal colored Tverberg theorem for prime powers
 
@@ -1741,9 +1741,9 @@ a parallelogram.”
 
 *True by definition. Confidence: medium.* MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 06A11. arXiv math.MG, math.CO. Level 4: research.
 
-**Definition.** An abstract polyhedron is a ranked poset with a least and a greatest element, whose maximal chains, the flags, have five elements. Between two elements two ranks apart lie exactly two elements, and in every interval any two flags are joined by changing one element at a time. Each condition stays true when the order is reversed (our own).
+**Definition.** An abstract polyhedron is a ranked partially ordered set with a least and a greatest element, whose maximal chains, the flags, have five elements. Between two elements two ranks apart lie exactly two elements, and in every interval any two flags are joined by changing one element at a time.
 
-**Problem.** Reversing the order of any abstract polyhedron gives its dual and preserves orientability. For finite abstract polyhedra it also preserves the Euler characteristic V − E + F.
+**Problem.** Reversing the order of an abstract polyhedron gives an abstract polyhedron, its dual, with the same orientability. For finite abstract polyhedra the dual also has the same Euler characteristic V − E + F.
 
 **How the definition helps.** Reversing the order keeps all three conditions and the flags, so it gives an abstract polyhedron, the dual (our own). It swaps vertices with faces and keeps edges, so V − E + F is unchanged. It also keeps which flags differ in one element, and orientability means that this flag graph is bipartite (our own).
 
@@ -1761,7 +1761,7 @@ a parallelogram.”
 
 **Definition.** The reduced Dehn map Δ splits a simplex into a sum of tensors, each a proper face tensored with its spherical link. On a tensor of one hyperbolic factor followed by spherical factors, the cobar differential applies Δ to each factor in turn, with sign (−1)<sup>(i−1)</sup> at position i.
 
-**Problem.** In Goncharov’s hyperbolic Dehn complex, applying two successive differentials gives zero.
+**Problem.** In Goncharov’s hyperbolic Dehn complex, the differential is the cobar differential. Applying it twice gives zero.
 
 **How the definition helps.** Two differentials split either one factor twice or two different factors once each. Coassociativity pairs the first kind by their common nested face, splits of different factors commute, and each pair has opposite signs, so all terms cancel (our own). Goncharov identifies the Dehn complex with this cobar construction (our own).
 
@@ -1796,11 +1796,11 @@ a parallelogram.”
 
 *True by definition.* MSC 52B45 (Dissections and valuations (Hilbert's third problem, etc.)), 51M10. arXiv math.GT. Level 4: research.
 
-**Definition.** Goncharov’s generalized Dehn invariant of a hyperbolic n-simplex sums, over its faces of dimension 1 to n − 2, each face tensored with its link. The link is the spherical polyhedron of inward unit directions perpendicular to the face, taken up to cutting and reassembly, with a whole sphere counted as zero.
+**Definition.** Goncharov’s generalized Dehn invariant of a hyperbolic n-simplex sums, over its faces of dimension 1 to n − 2, each face tensored with its link. The link of a face is the spherical polyhedron of inward unit directions perpendicular to the face. Links are taken up to cutting and reassembly, with a whole sphere counted as zero.
 
 **Problem.** For a closed oriented hyperbolic manifold of odd dimension, the sum of the simplex classes in a geodesic triangulation has zero generalized Dehn invariant.
 
-**How the definition helps.** Group the terms by faces of the triangulation (our own). The manifold has no boundary, so the links around each face fill the whole sphere of normal directions, which counts as zero. Goncharov’s construction makes this sum compatible with cutting and reassembly (our own).
+**How the definition helps.** The manifold has no boundary, so the links around each face of the triangulation fill the whole sphere of normal directions, which counts as zero. So grouping the terms of the sum by faces of the triangulation gives zero (our own). Goncharov’s construction makes this sum compatible with cutting and reassembly (our own).
 
 **Wikipedia:** [Dehn invariant](https://en.wikipedia.org/wiki/Dehn_invariant). It says: “This algebraic view of the Dehn invariant can be extended to higher dimensions”
 
@@ -1814,11 +1814,11 @@ a parallelogram.”
 
 *Makes the theorem clean to state or prove.* MSC 52C07 (Lattices and convex bodies in n dimensions (aspects of discrete geometry)). arXiv math.MG. Level 4: research.
 
-**Definition.** The lattice width of a convex body is its least span, the range of y · x over the body, over nonzero y in the dual lattice. The lattice diameter is its greatest chord length, counted in primitive lattice steps along the chord. In the polar of an origin-symmetric body, a span of 2h in direction y becomes a central chord of 2/h steps of y (our own).
+**Definition.** The lattice width of a convex body is its least span over nonzero vectors y of the dual lattice. The span in direction y is the range of y · x over the body. The lattice diameter is the greatest chord length, counted in primitive lattice steps along the chord.
 
-**Problem.** For a full-dimensional origin-symmetric polytope, the lattice width directions are the polar polytope’s lattice diameter directions in the dual lattice.
+**Problem.** For a full-dimensional origin-symmetric polytope, the lattice width directions are the lattice diameter directions of the polar polytope in the dual lattice. The polar is the set of y with y · x ≤ 1 for every x in the polytope.
 
-**How the definition helps.** So the polar's chords along dual lattice directions are longest exactly where the body's spans are smallest (our own proof). A shortest dual vector on its line is a primitive step, and symmetry makes the span twice the largest value of y · x. Any chord is no longer than the parallel central chord, found by averaging the chord with its reflection.
+**How the definition helps.** In the polar of an origin-symmetric body, a span of 2h in direction y becomes a central chord of 2/h steps of y (our own). So the polar's chords along dual lattice directions are longest exactly where the body's spans are smallest (our own proof). A shortest dual vector on its line is a primitive step, and symmetry makes the span twice the largest value of y · x. Any chord is no longer than the parallel central chord, found by averaging the chord with its reflection.
 
 **Paper or page:** [Lattice Reduced and Complete Convex Bodies](https://arxiv.org/abs/2307.09429v2). It says: “The width directions of C with respect to Λ are the diameter directions of C⋆ with respect to Λ⋆.”
 
@@ -1832,11 +1832,11 @@ a parallelogram.”
 
 *True by definition.* MSC 52C17 (Packing and covering in n dimensions (aspects of discrete geometry)). arXiv math.MG. Level 4: research.
 
-**Definition.** A stationary packing by equal open balls of radius r in a homogeneous space is random, with a law unchanged by every isometry. Its density is the chance that a fixed point is covered, and its center intensity is the expected number of centers per unit of invariant volume. A point x is covered exactly when the ball of radius r around x contains a center, and then exactly one (our own).
+**Definition.** A stationary packing by equal open balls of radius r in a homogeneous space is a random packing whose law every isometry preserves. Its density is the chance that a fixed point is covered. Its center intensity is the expected number of centers per unit of invariant volume.
 
 **Problem.** For a stationary packing by equal open balls in a homogeneous space with invariant volume, density equals center intensity times one ball’s volume.
 
-**How the definition helps.** So density is the expected number of centers in a ball of radius r around a fixed point. Stationarity makes this expected count an invariant measure, and invariant volume is unique up to scale, so it is the intensity times the volume (our own).
+**How the definition helps.** A point x is covered exactly when the ball of radius r around x contains a center, and then it contains exactly one (our own). So density is the expected number of centers in a ball of radius r around a fixed point. Stationarity makes the expected number of centers in a set an invariant measure of that set (our own). Invariant volume is unique up to scale, so this measure is the intensity times the volume (our own).
 
 **Paper or page:** [Linear programming bounds in homogeneous spaces, I: Optimal packing density](https://arxiv.org/abs/2505.23572v1). It says: “D(Λ) = 𝔼\[Λ(B(x,r))\] = i(Λ)m<sub>X</sub>(B(x₀,r)).”
 
@@ -1850,11 +1850,11 @@ a parallelogram.”
 
 *Rules out counterexamples.* MSC 52C22 (Tilings in n dimensions (aspects of discrete geometry)). arXiv math.MG. Level 4: research.
 
-**Definition.** In a normed plane, each site p has a weight wₚ and claims the points x where ‖x − p‖ − wₚ is least, and it is nondegenerate if it wins strictly at p. A norm is strictly convex if its unit circle contains no segment. Then ‖a + b‖ &lt; ‖a‖ + ‖b‖ unless a and b point the same way.
+**Definition.** A norm on the plane is strictly convex if its unit circle contains no segment. Each site p has a weight wₚ, and its cell is the set of points x where ‖x − p‖ − wₚ is least. A site is nondegenerate if it wins strictly at its own position.
 
 **Problem.** In a plane with a strictly convex norm, the interior of either cell of two distinct nondegenerate sites misses the other cell.
 
-**How the definition helps.** At a tie off the line through the two sites, a small move toward either site favors that site, by the strict triangle inequality (our own). On the line, nondegeneracy puts any tie between the sites, where a move changes the two distances in opposite directions. In the maximum norm, sites (−1,0) and (1,0) with zero weights tie on the whole open region y &gt; \|x\| + 1 (our own).
+**How the definition helps.** A strictly convex norm has ‖a + b‖ &lt; ‖a‖ + ‖b‖ unless a and b point the same way. So at a tie off the line through the two sites, a small move toward either site favors that site (our own). On the line, nondegeneracy puts any tie between the sites, where a move changes the two distances in opposite directions. In the maximum norm, sites (−1,0) and (1,0) with zero weights tie on the whole open region y &gt; \|x\| + 1 (our own).
 
 **Paper or page:** [Non-Euclidean Erdős-Anning Theorems](https://arxiv.org/abs/2401.06328v3). It says: “the interior of Vᵢ is disjoint from Vⱼ, and vice versa.”
 

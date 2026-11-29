@@ -4,9 +4,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 18A23 (Natural morphisms, dinatural morphisms), 15A03. arXiv math.CT. Level 2: later undergraduate.
 
-**Definition.** A natural transformation between functors F, G from C to D picks a map αₓ from F(x) to G(x) for each object x that commutes with every arrow: G(f)αₓ = αᵧF(f) for each f from x to y. It is a natural isomorphism when every αₓ is invertible.
+**Definition.** A natural transformation between functors F and G from C to D picks a map αₓ from F(x) to G(x) for each object x of C. These maps commute with every arrow: G(f)αₓ = αᵧF(f) for each f from x to y. It is a natural isomorphism when every αₓ is invertible.
 
-**Problem.** On finite-dimensional vector spaces, the maps V → V\*\*, v ↦ (ω ↦ ω(v)), form a natural isomorphism. Over ℝ or ℂ, no family of isomorphisms V ≅ V\* is natural with respect to linear isomorphisms once dim V ≥ 2.
+**Problem.** On finite-dimensional vector spaces, the maps V → V\*\*, v ↦ (ω ↦ ω(v)), form a natural isomorphism. Over ℝ or ℂ, no family of isomorphisms V ≅ V\* is natural with respect to linear isomorphisms once dim V ≥ 1.
 
 **How the definition helps.** Evaluation commutes with f\*\* for every linear f and is invertible in finite dimension, so V → V\*\* is a natural isomorphism (our own). On isomorphisms the dual acts by inverse transpose, so a natural V ≅ V\* would be a nondegenerate bilinear form kept by every linear isomorphism (our own). Scaling by two multiplies such a form by four, a contradiction (our own).
 
@@ -22,7 +22,7 @@
 
 *True by definition.* MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)). arXiv math.CT. Level 2: later undergraduate.
 
-**Definition.** A product of X and Y is an object P with maps to X and to Y through which every such pair of maps factors uniquely. That is, for any object Q with maps to X and Y, exactly one map from Q to P composes with the maps of P to give the maps of Q.
+**Definition.** A product of objects X and Y is an object P with maps to X and to Y, called projections, that is universal. Universal means this: take any object Q with maps to X and to Y. Then exactly one map from Q to P, composed with the projections, gives the maps of Q.
 
 **Problem.** Any two products of the same pair of objects are isomorphic.
 
@@ -40,15 +40,15 @@
 
 *True by definition. Confidence: medium.* MSC 18B40 (Groupoids, semigroupoids, semigroups, groups (viewed as categories)), 20L05. arXiv math.CT, math.CO. Level 2: later undergraduate.
 
-**Definition.** The cardinality of a finite groupoid counts each isomorphism class with weight 1/\|Aut(x)\|, for a representative x. In the action groupoid of G on X, the objects are the points of X and each g gives an arrow x → gx, so the automorphisms of x form its stabilizer.
+**Definition.** The cardinality of a finite groupoid is the sum of 1/\|Aut(x)\| over one representative x of each isomorphism class. The action groupoid X//G of a group G on a set X has the points of X as objects. Each g in G gives an arrow x → gx.
 
 **Problem.** For a finite group G acting on a finite set X, the action groupoid has cardinality \|X//G\| = \|X\|/\|G\|, even if the action is not free.
 
-**How the definition helps.** Each orbit contributes one over its stabilizer order, which is the orbit size divided by \|G\| by orbit–stabilizer (our own). Summing over orbits counts every point of X once, which gives \|X\|/\|G\| (our own).
+**How the definition helps.** In the action groupoid the isomorphism classes are the orbits, and the automorphisms of x form its stabilizer. So each orbit contributes one over its stabilizer order, which is the orbit size divided by \|G\| by orbit–stabilizer (our own). Summing over orbits counts every point of X once, which gives \|X\|/\|G\| (our own).
 
 **nLab:** [groupoid cardinality](https://ncatlab.org/nlab/show/groupoid+cardinality). It says: “More generally, for an action of G on a set X, then the cardinality of the action groupoid X//G is \|X\|/\|G\|. This is traditionally sometimes called the class formula.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining split sequences as direct sums makes additive functors preserve them
 
@@ -64,7 +64,7 @@
 
 **Wikipedia:** [Splitting lemma](https://en.wikipedia.org/wiki/Splitting_lemma). It says: “we assume 3. and take as t the natural projection of the direct sum onto A”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining Ext¹ by extensions makes its vanishing detect projective modules
 
@@ -80,7 +80,7 @@
 
 **Wikipedia:** [Ext functor](https://en.wikipedia.org/wiki/Ext_functor). It says: “An extension of A by B is called split if it is equivalent to the trivial extension”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining split exactness by direct sums makes exact vector-space complexes contractible
 
@@ -96,7 +96,7 @@
 
 **nLab:** [split exact sequence](https://ncatlab.org/nlab/show/split+exact+sequence). It says: “in that the identity on C• has a null homotopy.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### In univalent categories, equivalent categories are equal
 
@@ -133,7 +133,7 @@
 
 **nLab:** [reflexive graph](https://ncatlab.org/nlab/show/reflexive+graph). It says: “One advantage of RefGph is that the set of vertices of a reflexive quiver G is representable: it is naturally isomorphic to hom(1,G).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Separable functors turn Maschke's theorem into a property of a forgetful functor
 
@@ -141,7 +141,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18A22 (Special properties of functors (faithful, full, etc.)), 18A40, 20C07. arXiv math.CT, math.RT. Level 3: graduate.
 
-**Definition.** A functor F is separable if every map from Fx to Fy can be pulled back to a map from x to y, naturally in x and y, fixing maps of the form Ff. Precisely, the map Hom(x,y) → Hom(Fx,Fy) induced by F has a retraction natural in both objects.
+**Definition.** A functor F is separable if the map Hom(x,y) → Hom(Fx,Fy) induced by F has a retraction that is natural in x and y. So every map from Fx to Fy pulls back to a map from x to y, and Ff pulls back to f.
 
 **Problem.** For a finite group G with \|G\| invertible in k, the forgetful functor from k\[G\]-modules to k-modules is separable. An exact sequence of k\[G\]-modules therefore splits exactly when its underlying sequence of k-modules splits.
 
@@ -179,15 +179,15 @@
 
 *True by definition. Confidence: medium.* MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)), 18A23. arXiv math.CT. Level 3: graduate.
 
-**Definition.** The end of T: Cᵒᵖ×C → D is the universal wedge: maps from X to the end correspond naturally to wedges from X. A wedge from X is a family of maps π<sub>c</sub>: X → T(c,c) with T(c,f)π<sub>c</sub> = T(f,d)π<sub>d</sub> for every f: c → d.
+**Definition.** A wedge from an object X to a functor T: Cᵒᵖ×C → D is a family of maps π<sub>c</sub>: X → T(c,c), one for each object c. The family must satisfy T(c,f)π<sub>c</sub> = T(f,d)π<sub>d</sub> for every f: c → d. The end of T is the universal wedge: maps from X to the end correspond naturally to wedges from X.
 
-**Problem.** For a functor of pairs from Aᵒᵖ × A and Bᵒᵖ × B, assume the indicated ends exist. Either iterated end is canonically isomorphic to the end over A × B.
+**Problem.** Let T be a functor on Aᵒᵖ × A × Bᵒᵖ × B, and assume that the ends below exist. Either iterated end of T is canonically isomorphic to the end of T over A × B.
 
 **How the definition helps.** Both iterated ends and the end over A × B represent the same families of maps, so they are canonically isomorphic (our own). A map into an iterated end is a family compatible with arrows in each variable separately. Every arrow of A × B is a composite of one arrow in each variable, so these are the families compatible with all arrows.
 
 **nLab:** [end](https://ncatlab.org/nlab/show/end). It says: “This immediately implies a Fubini theorem for ends and coends.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining final functors by preserved colimits makes their composites final
 
@@ -203,7 +203,7 @@
 
 **nLab:** [final functor](https://ncatlab.org/nlab/show/final+functor). It says: “If F₁ and F₂ are final, then so is their composite F₁ ∘ F₂.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining split coequalizers by equations makes every functor preserve them
 
@@ -211,7 +211,7 @@
 
 *True by definition.* MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)). arXiv math.CT. Level 3: graduate.
 
-**Definition.** A split coequalizer of f, g: A → B is an arrow e: B → C with ef = eg, together with arrows s: C → B and t: B → A satisfying es = id<sub>C</sub>, ft = id<sub>B</sub> and gt = se. It is defined by equations alone, and every functor preserves equations.
+**Definition.** A split coequalizer of f, g: A → B is an arrow e: B → C with ef = eg and two further arrows. These are s: C → B and t: B → A, and they satisfy es = id<sub>C</sub>, ft = id<sub>B</sub> and gt = se.
 
 **Problem.** Every functor sends a split coequalizer to a coequalizer. So split coequalizers are absolute coequalizers.
 
@@ -219,7 +219,7 @@
 
 **nLab:** [split coequalizer](https://ncatlab.org/nlab/show/split+coequalizer). It says: “In fact, a split coequalizer is not just a coequalizer but an absolute coequalizer: one preserved by all functors.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reflexive coequalizers make categories of algebras cocomplete, by Linton's theorem
 
@@ -263,7 +263,7 @@
 
 *True by definition.* MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)), 18A35. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A small category D is sifted if colimits of D-shaped diagrams of sets commute with finite products, including the empty product.
+**Definition.** A small category D is sifted if colimits of D-shaped diagrams of sets commute with finite products, including the empty product. A functor is final if restriction along it does not change the colimit of any diagram.
 
 **Problem.** A nonempty small category D is sifted exactly when its diagonal functor D → D × D is final. Every small category with finite coproducts is sifted, as is the shape of a reflexive coequalizer.
 
@@ -282,11 +282,11 @@
 
 *True by definition.* MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)), 18A35. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A split pushout is a commuting square mp = nq, with p from A to B, q from A to C, and m, n from B, C to P, held together by equations. The maps p, q, m have sections s, t, u, and pt = un.
+**Definition.** A split pushout is a commuting square mp = nq, where p: A → B, q: A → C, m: B → P and n: C → P. The maps p, q and m have sections s, t and u, meaning that ps, qt and mu are identities. The sections also satisfy pt = un.
 
 **Problem.** A split pushout is an absolute pushout: every functor out of the category sends it to a pushout.
 
-**How the definition helps.** Every functor preserves the sections and their equations, and the equations alone make the square a pushout. For a cocone bp = cq, the factor bu satisfies bun = bpt = cqt = c, and bum = b because bump = bunq = cq = bp and p is split epic (our own). The factor is unique because mu is the identity.
+**How the definition helps.** Every functor preserves the sections and their equations, and the equations alone make the square a pushout. For a cocone bp = cq, the factor bu satisfies bun = bpt = cqt = c (our own). It also satisfies bum = b, because bump = bunq = cq = bp and p is split epic (our own). The factor is unique because mu is the identity.
 
 **nLab:** [absolute pushout](https://ncatlab.org/nlab/show/absolute+pushout). It says: “arbitrary functors do not preserve epimorphisms. They do however preserve split epimorphisms, and thus the section guarantees that the image of p will define an epimorphism in any category.”
 
@@ -320,11 +320,11 @@
 
 *True by definition.* MSC 18A30 (Limits and colimits (products, sums, directed limits, pushouts, fiber products, equalizers, kernels, ends and coends, etc.)), 18B05. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A map from S to T is a set of pairs that gives each element of S exactly one value in T. For S = ∅ the empty set of pairs qualifies vacuously, and it is the only set of pairs. An initial object has exactly one map to every object.
+**Definition.** A map from a set S to a set T is a set of pairs (s,t) that gives each element of S exactly one value in T. An initial object of a category has exactly one map to every object.
 
 **Problem.** The empty set is initial in the category of sets, so there is exactly one map from ∅ to ∅. No nonempty set has a map to ∅.
 
-**How the definition helps.** The empty set of pairs is a map from ∅ to every set, and the only one, so ∅ is initial. In particular there is exactly one map from ∅ to ∅, so 0⁰ = 1 for sets. A nonempty set has an element that needs a value in ∅, so it has no map to ∅ (our own).
+**How the definition helps.** For S = ∅ the only set of pairs is the empty one, and it meets the condition vacuously. So ∅ has exactly one map to every set. In particular there is exactly one map from ∅ to ∅, so 0⁰ = 1 for sets. A nonempty set has an element that needs a value in ∅, so it has no map to ∅ (our own).
 
 **Paper or page:** [Empty Set is Initial Object](https://proofwiki.org/wiki/Empty_Set_is_Initial_Object), [Empty Mapping is Unique](https://proofwiki.org/wiki/Empty_Mapping_is_Unique), [Cardinality of Set of All Mappings to Empty Set](https://proofwiki.org/wiki/Cardinality_of_Set_of_All_Mappings_to_Empty_Set). It says: “For each set T there exists exactly one empty mapping e: ∅ → T whose domain is the empty set.”
 
@@ -344,11 +344,11 @@
 
 **Problem.** In the Karoubi envelope, every idempotent splits. That is, it equals j ∘ p for some maps p and j with p ∘ j equal to the identity.
 
-**How the definition helps.** An idempotent φ on (X,e) gives the object (X,φ). The equations eφ = φe = φ and φ² = φ make φ an arrow in both directions between these objects. Both composites equal φ, the identity on (X,φ).
+**How the definition helps.** An idempotent φ on (X,e) gives the object (X,φ). The equations eφ = φe = φ and φ² = φ make φ an arrow p from (X,e) to (X,φ) and an arrow j back. Then j ∘ p is φ on (X,e), and p ∘ j is φ on (X,φ), which is the identity of (X,φ).
 
 **nLab:** [Karoubi envelope](https://ncatlab.org/nlab/show/Karoubi+envelope). It says: “It is clear that p ∘ j is the identity e : (c, e) → (c, e)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the limit functor as a right adjoint makes limits commute
 
@@ -364,7 +364,7 @@
 
 **nLab:** [limits commute with limits](https://ncatlab.org/nlab/show/limits+commute+with+limits). It says: “Since the limit-construction is the right adjoint functor to the constant diagram-functor, this is a special case of right adjoints preserve limits.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Flat functors make Diaconescu's theorem hold for every small category
 
@@ -374,7 +374,7 @@
 
 **Definition.** A functor F from a small category C to a Grothendieck topos E is flat if its colimit-preserving extension to presheaves on C preserves finite limits. The extension is taken along the Yoneda embedding of C into PSh(C).
 
-**Problem.** For every small category C and Grothendieck topos E, geometric morphisms E → PSh(C) correspond to internally flat functors C → E.
+**Problem.** For every small category C and Grothendieck topos E, geometric morphisms E → PSh(C) correspond to flat functors C → E. A geometric morphism is an adjoint pair whose left adjoint, the inverse image PSh(C) → E, preserves finite limits.
 
 **How the definition helps.** An inverse-image functor is one that preserves colimits and finite limits, so flatness makes the extension the inverse image of a geometric morphism (our own). Diaconescu’s theorem gives the correspondence even when C lacks finite limits.
 
@@ -392,7 +392,7 @@
 
 **Definition.** A functor U strictly creates colimits of J if every colimit cocone of U∘J lifts to exactly one cocone over J, and that lift is a colimit cocone.
 
-**Problem.** Suppose U has a left adjoint and strictly creates coequalizers of U-split pairs, pairs whose images have split coequalizers. These conditions are necessary and sufficient for U to be isomorphic over C to the forgetful functor of a monad on C.
+**Problem.** A functor U from D to C is isomorphic over C to the forgetful functor of a monad on C exactly when two conditions hold. It has a left adjoint, and it strictly creates coequalizers of U-split pairs, which are pairs whose images under U have split coequalizers.
 
 **How the definition helps.** Strict creation fixes the lifted object and cocone exactly, not just up to isomorphism. Beck’s strict monadicity theorem uses these lifts to identify the category with the algebras up to isomorphism.
 
@@ -408,11 +408,11 @@
 
 *True by definition. Confidence: medium.* MSC 18A40 (Adjoint functors (universal constructions, reflective subcategories, Kan extensions, etc.)). arXiv math.CT. Level 3: graduate.
 
-**Definition.** F is left adjoint to G if there are bijections Hom(Fc,d) ≅ Hom(c,Gd) for every c and d, natural in both.
+**Definition.** A functor F: C → D is left adjoint to G: D → C if there are bijections Hom(Fc,d) ≅ Hom(c,Gd), natural in the objects c and d.
 
 **Problem.** Let C and D be locally small categories. If a functor G from D to C has a left adjoint, then any two left adjoints of G are naturally isomorphic.
 
-**How the definition helps.** For each C, both proposed left adjoints represent the functor D ↦ Hom(C,G(D)). The Yoneda lemma identifies their values up to a canonical isomorphism (our own). Naturality in C makes these isomorphisms natural in C.
+**How the definition helps.** For each object c, the values at c of both left adjoints represent the functor d ↦ Hom(c,Gd). The Yoneda lemma identifies these values up to a canonical isomorphism (our own). Naturality in c makes these isomorphisms natural in c.
 
 **Paper or page:** [Left Adjoint Functor is Unique up to Natural Isomorphism](https://proofwiki.org/wiki/Left_Adjoint_Functor_is_Unique_up_to_Natural_Isomorphism). It says: “Then: the left adjoint functor F of G is unique up to isomorphism in the functor category Funct(C, D).”
 
@@ -452,7 +452,7 @@
 
 **nLab:** [idempotent monad](https://ncatlab.org/nlab/show/idempotent+monad). It says: “Conversely, the monad induced by any reflective subcategory is idempotent”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining adjoints by matching sets of maps makes right adjoints preserve limits
 
@@ -480,13 +480,13 @@
 
 **Definition.** For an arrow f from A to B, dependent sum along f sends each slice object x over A to the composite f ∘ x. It leaves the underlying arrow of each slice morphism unchanged.
 
-**Problem.** In a category with pullbacks, take the pullback A′ of f from A to B along g from B′ to B. Write f′ and g′ for its projections to B′ and A. For any X over A, summing along f then pulling back along g agrees canonically with pulling back along g′ then summing along f′.
+**Problem.** In a category with pullbacks, let A′ be the pullback of f: A → B along g: B′ → B, with projections f′ to B′ and g′ to A. For any X over A, summing along f then pulling back along g agrees canonically with pulling back along g′ then summing along f′.
 
 **How the definition helps.** Both routes form a pullback of the composite X → B along g (our own). For the route through A′, the pullback pasting lemma gives this property. Uniqueness of pullbacks gives the canonical isomorphism.
 
 **nLab:** [Beck-Chevalley condition](https://ncatlab.org/nlab/show/Beck-Chevalley+condition). It says: “The codomain fibration of any category with pullbacks is a bifibration, and satisfies the Beck–Chevalley condition at every pullback square.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining group completion as a left adjoint makes it preserve pushouts
 
@@ -496,13 +496,13 @@
 
 **Definition.** A group completion of a commutative monoid M is an abelian group G with a monoid map i from M to G. Every monoid map from M to an abelian group factors uniquely through i by a group homomorphism.
 
-**Problem.** Take two maps of commutative monoids from a common source M to N and P. Their pushout glues N and P along the images of M. Completing the pushout gives the pushout of the completed groups.
+**Problem.** Take maps of commutative monoids from M to N and from M to P, and form their pushout, which glues N and P along M. The group completion of this pushout is the pushout of the group completions of N and P over the group completion of M.
 
 **How the definition helps.** The universal property makes completion left adjoint to the forgetful functor. Left adjoints preserve pushouts (our own).
 
 **nLab:** [Grothendieck group](https://ncatlab.org/nlab/show/Grothendieck+group). It says: “has a left adjoint F (the corresponding free functor), the group completion functor”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining Kan extensions as adjoints makes them send representables to representables
 
@@ -518,7 +518,7 @@
 
 **nLab:** [Kan extension](https://ncatlab.org/nlab/show/Kan+extension). It says: “the left Kan extension along F takes representable presheaves C(c, −) : C → 𝒱 to their image under F:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining reflections by a universal property gives colimits by reflecting ambient ones
 
@@ -528,13 +528,13 @@
 
 **Definition.** A full subcategory D of C is reflective if every object X of C admits a map X → RX with RX in D. Every map from X to an object of D must factor uniquely through this map.
 
-**Problem.** Let a diagram in a reflective subcategory D have a colimit in C. Then the reflection of that colimit is a colimit of the diagram in D. For example, a coproduct of abelian groups is the abelianization of their free product.
+**Problem.** If a diagram in a reflective subcategory D of C has a colimit in C, the reflection of that colimit is its colimit in D. For example, a coproduct of abelian groups is the abelianization of their free product.
 
 **How the definition helps.** The reflector is left adjoint to the inclusion, so it preserves colimits (our own). Its restriction to D is naturally isomorphic to the identity. Thus reflecting the ambient colimit gives a colimit of the original diagram in D.
 
 **nLab:** [reflective subcategory](https://ncatlab.org/nlab/show/reflective+subcategory). It says: “inherits colimits from the larger category by application of the reflector”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### In univalent categories, being a left adjoint is a property, not structure
 
@@ -561,7 +561,7 @@
 
 *True by definition.* MSC 18A40 (Adjoint functors (universal constructions, reflective subcategories, Kan extensions, etc.)), 16D40, 16S34. arXiv math.RT, math.CT. Level 3: graduate.
 
-**Definition.** Induction sends a k\[H\]-module P to the k\[G\]-module Ind(P) whose maps to each k\[G\]-module V match the k\[H\]-maps from P to V. That is, Hom<sub>G</sub>(Ind(P),V) ≅ Hom<sub>H</sub>(P,V\|H), naturally in V.
+**Definition.** For a subgroup H of a group G, induction sends a k\[H\]-module P to a k\[G\]-module Ind(P). Maps from Ind(P) to each k\[G\]-module V match the k\[H\]-maps from P to V. That is, Hom<sub>G</sub>(Ind(P),V) ≅ Hom<sub>H</sub>(P,V\|H), naturally in V.
 
 **Problem.** Let H be a subgroup of G and k a commutative ring with identity. If P is a projective k\[H\]-module, so that maps from P lift along every surjection, then the induced k\[G\]-module is projective.
 
@@ -569,7 +569,7 @@
 
 **nLab:** [induced representation](https://ncatlab.org/nlab/show/induced+representation). It says: “of restricting linear representations of G to H-representations has both a left adjoint”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Initial arrows assemble left adjoints
 
@@ -577,9 +577,9 @@
 
 *True by definition.* MSC 18A40 (Adjoint functors (universal constructions, reflective subcategories, Kan extensions, etc.)), 01A60. arXiv math.CT, math.HO. Level 3: graduate.
 
-**Definition.** For a functor R from C to D and an object d of D, an arrow u from d to R(c) is universal if every arrow from d to R(b) factors uniquely as u followed by R(h), for an arrow h from c to b.
+**Definition.** Let R be a functor from C to D and d an object of D. An arrow u from d to R(c) is universal if every arrow from d to R(b) equals R(h) ∘ u for exactly one arrow h from c to b.
 
-**Problem.** If we choose such a universal arrow for every d, then R has a left adjoint. This means arrows from its value at d to b correspond bijectively to arrows from d to R(b), compatibly with composition.
+**Problem.** If every object d of D has a universal arrow to R, then R has a left adjoint L. This means that arrows from L(d) to b correspond bijectively to arrows from d to R(b), naturally in d and b.
 
 **How the definition helps.** The universal arrow gives the adjunction bijection by taking each arrow to its unique factor. Applying the same factorization to arrows between inputs defines the left adjoint on arrows (our own). Uniqueness gives functoriality and naturality.
 
@@ -587,7 +587,7 @@
 
 **Paper or page:** [The history of the General Adjoint Functor Theorem](https://arxiv.org/abs/2310.19528). It says: “for each S-object (S, σ) there exists an E-universal arrow”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Isbell adjunction between spaces and algebras holds by unwinding definitions
 
@@ -613,7 +613,7 @@
 
 *True by definition.* MSC 18A40 (Adjoint functors (universal constructions, reflective subcategories, Kan extensions, etc.)), 18A22. arXiv math.CT. Level 3: graduate.
 
-**Definition.** For small categories C, D and functors F: C → D and G: C → Set, the pointwise left Kan extension at Y is the colimit of G(X) over all arrows FX → Y. These arrows form the comma category (F ↓ Y), whose arrows are the commuting triangles induced by arrows of C.
+**Definition.** Let F: C → D and G: C → Set be functors between small categories. The pointwise left Kan extension of G along F has value at Y the colimit of G(X) over all arrows FX → Y. These arrows form the comma category (F ↓ Y), whose arrows are the commuting triangles induced by arrows of C.
 
 **Problem.** Let F be fully faithful, which means it gives bijections on sets of maps. Then left Kan extension along F, from functors C → Set to functors D → Set, is fully faithful.
 
@@ -621,7 +621,7 @@
 
 **nLab:** [Kan extension](https://ncatlab.org/nlab/show/Kan+extension). It says: “is itself a full and faithful functor.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The universal property of shifts makes itinerary maps commute automatically
 
@@ -629,7 +629,7 @@
 
 *True by definition.* MSC 18A40 (Adjoint functors (universal constructions, reflective subcategories, Kan extensions, etc.)), 37B10. arXiv math.CT, math.DS. Level 3: graduate.
 
-**Definition.** The one-sided shift S on sequences in X deletes the first term. A system map h from (Y,T) to (Xᴺ,S), one with h∘T = S∘h, is determined by its coordinate zero, and every function from Y to X arises this way.
+**Definition.** The one-sided shift S on the set Xᴺ of sequences in X deletes the first term. A system map from (Y,T) to (Xᴺ,S) is a function h from Y to Xᴺ with h∘T = S∘h, where T maps Y to itself.
 
 **Problem.** For any function f from Y to X, the itinerary y ↦ (f(y), f(Ty), f(T²y), …) is the unique system map with first coordinate f.
 
@@ -637,7 +637,7 @@
 
 **nLab:** [shift](https://ncatlab.org/nlab/show/shift). It says: “From the point of view of category theory, they are a universal (right adjoint) way of forming dynamical systems from the objects of a category.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### With adjoints as matching sets of maps, composite adjoints reverse order
 
@@ -671,7 +671,7 @@
 
 **nLab:** [atomic topos](https://ncatlab.org/nlab/show/atomic+topos). It says: “Every object of E can be written as a disjoint union of atoms.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Classifying toposes make classical proofs of geometric statements constructive
 
@@ -681,9 +681,9 @@
 
 **Definition.** A classifying topos for a geometric theory T carries a model U. Pullback of U gives an equivalence between geometric morphisms into this topos and T-models in each Grothendieck topos, naturally in that topos.
 
-**Problem.** Suppose classical logic with choice derives a geometric sequent from a geometric theory. Then geometric logic alone derives that sequent from the theory.
+**Problem.** A geometric sequent is an implication between formulas built from equations with finite ∧, arbitrary ∨ and ∃. If classical logic with choice derives a geometric sequent from a geometric theory, then geometric logic alone derives that sequent from the theory.
 
-**How the definition helps.** Barr’s Boolean localization theorem supplies a surjective geometric morphism from a topos satisfying choice onto the classifying topos. The classical deduction holds in the pulled-back model. Conservativity reflects the geometric sequent back to U, and completeness for U gives geometric deducibility.
+**How the definition helps.** The universal model U satisfies exactly the geometric sequents that the theory proves, so it is enough to show the sequent in U (our own). Barr’s Boolean localization theorem supplies a surjective geometric morphism from a topos satisfying choice onto the classifying topos. The classical deduction holds in the pulled-back model, and surjectivity reflects the geometric sequent back to U.
 
 **nLab:** [Barr's theorem](https://ncatlab.org/nlab/show/Barr%27s+theorem). It says: “In other words, if a statement in geometric logic is deducible from a geometric theory using classical logic and the axiom of choice, then it is also deducible from it in constructive mathematics.”
 
@@ -723,7 +723,7 @@
 
 **nLab:** [geometric embedding](https://ncatlab.org/nlab/show/geometric+embedding). It says: “Another perspective is that a geometric embedding F ↪︎ E is the localization of E at the class W of morphisms that the left adjoint E → F sends to isomorphisms in F.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The functor definition makes monoid actions a presheaf topos
 
@@ -739,7 +739,7 @@
 
 **nLab:** [shift](https://ncatlab.org/nlab/show/shift), [category of presheaves](https://ncatlab.org/nlab/show/category+of+presheaves). It says: “Since any category of the form PSh(C) is a topos, such a category is often called a presheaf topos.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Étale topoi defined as slices make lifts correspond to global elements
 
@@ -765,7 +765,7 @@
 
 *True by definition.* MSC 18B35 (Preorders, orders, domains and lattices (viewed as categories)), 03E20. arXiv math.CT, math.CO. Level 3: graduate.
 
-**Definition.** The power set of X is the free complete join lattice on X. Each assignment of elements of a lattice with all joins to the points of X extends uniquely to a map preserving all joins, sending each subset to the join of the values at its points.
+**Definition.** The power set of X is the free complete join lattice on X. This means that every function from X to a lattice L with all joins extends uniquely to a join-preserving map on the power set. The extension sends each subset to the join of the values at its points.
 
 **Problem.** Union-preserving maps between the power sets of X and Y correspond exactly to relations from X to Y. Composition of these maps corresponds to composition of relations.
 
@@ -773,7 +773,7 @@
 
 **nLab:** [suplattice](https://ncatlab.org/nlab/show/suplattice). It says: “The Kleisli category of this monad is equivalent to Rel, the category of sets and relations. Thus the objects of Rel may be thought of as the free suplattices.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Right adjoints make complete lattices self-dual
 
@@ -781,11 +781,11 @@
 
 *True by definition.* MSC 18B35 (Preorders, orders, domains and lattices (viewed as categories)), 06B23. arXiv math.CT, math.RA. Level 3: graduate.
 
-**Definition.** A join-preserving map f between complete lattices is exactly a map with a right adjoint g, so f(x) ≤ y holds exactly when x ≤ g(y). The right adjoint g preserves all meets, which are the joins of the reversed orders.
+**Definition.** Let f be a monotone map between ordered sets. A right adjoint of f is a monotone map g in the other direction such that f(x) ≤ y exactly when x ≤ g(y).
 
 **Problem.** The category of complete lattices and join-preserving maps is isomorphic to its opposite.
 
-**How the definition helps.** Send each lattice to its reversed order and each map to its right adjoint; this is a functor to the opposite category, because right adjoints compose in reverse order. Doing it twice gives back each lattice and each map (our own).
+**How the definition helps.** A map of complete lattices preserves all joins exactly when it has a right adjoint, which then preserves all meets, the joins of the reversed order. So send each lattice to its reversed order and each map to its right adjoint. This is a functor to the opposite category, because right adjoints compose in reverse order. Doing it twice gives back each lattice and each map (our own).
 
 **nLab:** [suplattice](https://ncatlab.org/nlab/show/suplattice). It says: “(which takes a morphism f: P → Q to gᵒᵖ: Qᵒᵖ → Pᵒᵖ, where g is right adjoint to f) also means that colimits may be formed as appropriate limits”
 
@@ -801,11 +801,11 @@
 
 *True by definition. Confidence: medium.* MSC 18B40 (Groupoids, semigroupoids, semigroups, groups (viewed as categories)), 18A30, 20A05. arXiv math.CT, math.GR. Level 3: graduate.
 
-**Definition.** A zero object has exactly one arrow to every object and exactly one arrow from every object. Every group contains an identity e, and every homomorphism sends e to e.
+**Definition.** A zero object of a category is an object with exactly one arrow to every object and exactly one arrow from every object.
 
 **Problem.** The trivial group is a zero object of the category of groups: it is both initial and terminal.
 
-**How the definition helps.** Into any group, the one element of the trivial group must go to e, and this map is a homomorphism. Out of any group, the constant map to e is the only map, and it is a homomorphism (our own).
+**How the definition helps.** Every group contains an identity e, and every homomorphism sends e to e. So the one element of the trivial group must go to e, and this map into any group is a homomorphism. Out of any group, the constant map to e is the only map, and it is a homomorphism (our own).
 
 **Paper or page:** [Trivial Group is Initial Object](https://proofwiki.org/wiki/Trivial_Group_is_Initial_Object), [Trivial Group is Terminal Object of Category of Groups](https://proofwiki.org/wiki/Trivial_Group_is_Terminal_Object_of_Category_of_Groups), [Monoid is not Empty](https://proofwiki.org/wiki/Monoid_is_not_Empty). It says: “Let 1 = {e} be the trivial group. Then 1 is an initial object of Grp.”
 
@@ -860,9 +860,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18C10 (Theories (e.g., algebraic theories), structure, and semantics), 18C40. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A Lawvere theory is a category T with finite products whose objects are the finite powers xⁿ of one object x; its maps xⁿ → x are the n-ary operations, and equal maps are the equations. A model of T in a category C with finite products is a product-preserving functor T → C.
+**Definition.** A Lawvere theory is a category T with finite products whose objects are the finite powers xⁿ of one object x. Its maps xⁿ → x are the n-ary operations, and its equalities of maps are the equations. A model of T in a category C with finite products is a product-preserving functor T → C.
 
-**Problem.** A group object in a category C with finite products is a product-preserving functor from the Lawvere theory of groups to C; in Set, Top and smooth manifolds these are groups, topological groups and Lie groups. This definition does not depend on a chosen presentation of groups.
+**Problem.** The models of the Lawvere theory of groups in a category C with finite products are the group objects of C. In Set, Top and smooth manifolds these are groups, topological groups and Lie groups.
 
 **How the definition helps.** A product-preserving functor sends each operation to an arrow of C and each equation to an equation in C (our own). Different presentations of groups give the same theory, so they give the same models.
 
@@ -886,7 +886,7 @@
 
 **nLab:** [Lawvere theory](https://ncatlab.org/nlab/show/Lawvere+theory). It says: “For S = (n) ∈ FinSet a finite set with n elements , the free T-algebra on S is just the representable”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lawvere theory models restrict by composing functors
 
@@ -902,7 +902,7 @@
 
 **nLab:** [Lawvere theory](https://ncatlab.org/nlab/show/Lawvere+theory). It says: “Let T₁ and T₂ be Lawvere theories and f: T₁ → T₂ a morphism. Write f\*: T₂ Alg → T₁ Alg for the functor on categories of algebras induced by precomposition with f.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A comonad's standard simplicial resolution is contractible after forgetting structure
 
@@ -910,17 +910,17 @@
 
 *True by definition.* MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18G31. arXiv math.CT. Level 3: graduate.
 
-**Definition.** For an adjunction F ⊣ U, the standard resolution of G has (FU)ⁿ⁺¹G in degree n, augmented to G by the counit ε. Its faces apply ε at each of the n+1 positions, and its degeneracies insert the unit η between an F and a U.
+**Definition.** For an adjunction F ⊣ U, the standard resolution of an object G has (FU)ⁿ⁺¹G in degree n, augmented to G by the counit ε. Its faces apply ε at each of the n+1 positions, and its degeneracies insert the unit η between an F and a U.
 
 **Problem.** For every group G, the standard simplicial resolution is free in every degree, has π₀ = G, and has all higher homotopy groups zero. For any adjoint pair, the resolution becomes homotopy equivalent to its augmentation after applying the right adjoint.
 
-**How the definition helps.** After applying U, the unit η at U(FU)ⁿG gives an extra degeneracy, and an augmented simplicial object with an extra degeneracy is homotopy equivalent to its augmentation. For groups, each (FU)ⁿ⁺¹G is a free group, and the contraction gives π₀ = G and zero higher homotopy groups (our own).
+**How the definition helps.** After applying U, the unit η at U(FU)ⁿG gives an extra degeneracy. An augmented simplicial object with an extra degeneracy is homotopy equivalent to its augmentation. For groups, each (FU)ⁿ⁺¹G is a free group, and the contraction gives π₀ = G and zero higher homotopy groups (our own).
 
 **nLab:** [simplicial resolution](https://ncatlab.org/nlab/show/simplicial+resolution). It says: “The resulting object is an augmented simplicial group that is free in all non-negative dimensions and is acyclic. It has zeroth homotopy equal to G and all homotopy groups are trivial.”
 
 **Paper or page:** [Simplicial, tag 08ND](https://stacks.math.columbia.edu/tag/08ND). It says: “the maps 1<sub>V</sub> ⋆ ε : V ∘ X → V, and ε ⋆ 1<sub>U</sub> : X ∘ U → U are homotopy equivalences.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining idempotent monads by equal unit insertions makes algebras fixed points
 
@@ -936,7 +936,7 @@
 
 **nLab:** [idempotent monad](https://ncatlab.org/nlab/show/idempotent+monad). It says: “every algebra is a fixed point”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining monoids as list algebras makes general associativity hold by definition
 
@@ -944,7 +944,7 @@
 
 *True by definition. Confidence: medium.* MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18C20. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A list algebra on a set M sends every finite list in M to a value in M, and a one-element list to its entry. For every list of lists, the value of their concatenation equals the value of the list of their values.
+**Definition.** A list algebra on a set M is a map, written a, from finite lists in M to M that sends each one-element list to its entry. For every list of lists, the value of their concatenation equals the value of the list of their values.
 
 **Problem.** In a list algebra, the product xy = a\[x, y\] is associative, with identity a\[ \]. More generally, every bracketing of a product of n elements gives the same result.
 
@@ -952,7 +952,7 @@
 
 **nLab:** [list monad](https://ncatlab.org/nlab/show/list+monad). It says: “The Eilenberg-Moore category of modules over the list monad is the category of monoids Mon:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the state monad by currying makes its sequencing laws automatic
 
@@ -978,7 +978,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18C20. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A distributive law is a natural transformation λ: ST → TS, a way to swap S past T, that commutes with both units and both multiplications. Explicitly, λ∘ηˢT = Tηˢ, λ∘Sηᵀ = ηᵀS, λ∘μˢT = Tμˢ∘λS∘Sλ and λ∘Sμᵀ = μᵀS∘Tλ∘λT.
+**Definition.** A distributive law between monads S and T on one category is a natural transformation λ: ST → TS. It commutes with both units and both multiplications. Explicitly, λ∘ηˢT = Tηˢ, λ∘Sηᵀ = ηᵀS, λ∘μˢT = Tμˢ∘λS∘Sλ and λ∘Sμᵀ = μᵀS∘Tλ∘λT.
 
 **Problem.** Beck's theorem: distributive laws ST → TS correspond to liftings of T to a monad on S-algebras that becomes T after forgetting the S-action. For example, the abelian group monad lifts to monoids, and the algebras of the lifted monad are rings.
 
@@ -996,9 +996,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18D25, 18C50. arXiv cs.LO, math.CT. Level 3: graduate.
 
-**Definition.** A strong monad has natural maps s: X ⊗ TY → T(X ⊗ Y) that carry a context X into a computation. They satisfy the unit and associativity laws of a tensorial strength, and η and μ are strong natural transformations.
+**Definition.** A strong monad on a category with a tensor product ⊗ is a monad T with natural maps s: X ⊗ TY → T(X ⊗ Y). These maps carry a context X into a computation. They satisfy the unit and associativity laws of a tensorial strength, and they are compatible with η and μ.
 
-**Problem.** In Moggi’s cartesian setting, giving a monad with contextual binding operations satisfying the strong Kleisli triple laws is equivalent to giving a strong monad.
+**Problem.** On a category with finite products, a strong monad is the same structure as a monad with a binding operation that works in a context. Such an operation turns a map X × Y → TZ into a map X × TY → TZ, and it satisfies the strong Kleisli triple laws (Moggi).
 
 **How the definition helps.** Strength pairs the context with a computed value, so the continuation can use both. Conversely, binding with a continuation that returns the pair recovers the strength (our own). The contextual binding laws give precisely the coherence laws for this construction.
 
@@ -1017,7 +1017,7 @@
 
 **Definition.** For a monad (T,η,μ), a Kleisli arrow from X to Y is an algebra map between the free algebras (TX,μ<sub>X</sub>) and (TY,μ<sub>Y</sub>). Composition is algebra-map composition.
 
-**Problem.** Composition of effectful functions X → T(Y) is associative and has the unit of T as its identity.
+**Problem.** Kleisli composition of f: X → TY and g: Y → TZ, defined as μ<sub>Z</sub>∘T(g)∘f, is associative, and the units η<sub>X</sub> are its identities.
 
 **How the definition helps.** Algebra maps compose associatively and have identity maps. Freeness identifies each such map h with h∘η<sub>X</sub> (our own). Under this correspondence the identity becomes η<sub>X</sub> and composition becomes Kleisli composition.
 
@@ -1059,7 +1059,7 @@
 
 **nLab:** [Kleisli category](https://ncatlab.org/nlab/show/Kleisli+category). It says: “initial in the category of adjunctions for T”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Kleisli maps into T Y show every monad comes from an adjunction
 
@@ -1085,11 +1085,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18C35 (Accessible and locally presentable categories), 18A40. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A locally presentable category is a locally small, cocomplete category generated by a small set of small objects: for some regular cardinal λ, every object is a λ-filtered colimit of objects from a small set of λ-presentable objects. An object A is λ-presentable if Hom(A,−) preserves λ-filtered colimits.
+**Definition.** A locally presentable category is a locally small, cocomplete category generated by a small set of small objects. Precisely, for some regular cardinal λ, every object is a λ-filtered colimit of objects from a small set of λ-presentable objects. An object A is λ-presentable if Hom(A,−) preserves λ-filtered colimits.
 
-**Problem.** Let F be a functor between locally presentable categories. Then F has a right adjoint if and only if it preserves small colimits. It has a left adjoint if and only if it is accessible and preserves small limits.
+**Problem.** A functor between locally presentable categories has a right adjoint if and only if it preserves small colimits. It has a left adjoint if and only if it preserves small limits and is accessible, meaning that it preserves λ-filtered colimits for some λ.
 
-**How the definition helps.** The adjoint functor theorems for locally presentable categories use the small generating set to meet their size conditions (our own). For a left adjoint, accessibility, meaning that the functor preserves λ-filtered colimits for some λ, gives the solution set.
+**How the definition helps.** The adjoint functor theorems for locally presentable categories use the small generating set to meet their size conditions (our own). For a left adjoint, accessibility gives the solution set.
 
 **nLab:** [adjoint functor theorem](https://ncatlab.org/nlab/show/adjoint+functor+theorem), [locally presentable category](https://ncatlab.org/nlab/show/locally+presentable+category). It says: “indicating the need for something more than just continuity to force a functor between locally presentable categories to be a right adjoint”
 
@@ -1121,7 +1121,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18C40 (Structured objects in a category (group objects, etc.)), 03G30. arXiv math.CT, math.LO. Level 3: graduate.
 
-**Definition.** A parametrized natural numbers object is an object N with zero z: 1 → N and successor s: N → N such that recursion with a parameter has exactly one solution. For each f: A → X and g: X → X there is exactly one φ: A × N → X with φ(a, 0) = f(a) and φ(a, s(n)) = g(φ(a, n)).
+**Definition.** A parametrized natural numbers object is an object N with a zero z: 1 → N and a successor s: N → N. For each f: A → X and g: X → X, exactly one map φ: A × N → X solves the recursion equations. The equations are φ(a, 0) = f(a) and φ(a, s(n)) = g(φ(a, n)).
 
 **Problem.** A parametrized natural numbers object defines addition and multiplication by recursion. In the free category with finite products and such an object, the maps Nᵐ→N give exactly the m-argument primitive recursive functions (Román 1989).
 
@@ -1139,11 +1139,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18C50 (Categorical semantics of formal languages), 18D30. arXiv math.LO, math.CT. Level 3: graduate.
 
-**Definition.** In a hyperdoctrine, each map f: A → B gives reindexing P(f), which substitutes along f in predicates on B. The quantifiers are its adjoints, ∃<sub>f</sub> ⊣ P(f) ⊣ ∀<sub>f</sub>, and the Beck–Chevalley condition says that quantifying commutes with reindexing around each pullback square.
+**Definition.** A hyperdoctrine gives each object A a category P(A) of predicates, and each map f: A → B a reindexing functor P(f) from P(B) to P(A). Each P(f) has a left adjoint ∃<sub>f</sub> and a right adjoint ∀<sub>f</sub>, the quantifiers. The Beck–Chevalley condition says that quantifying commutes with reindexing around each pullback square.
 
-**Problem.** In a hyperdoctrine, the rules for ∃ and ∀ are sound, because they are the adjunctions ∃<sub>f</sub> ⊣ P(f) ⊣ ∀<sub>f</sub>. The Beck–Chevalley condition makes quantification commute with substitution of variables.
+**Problem.** In a hyperdoctrine, the inference rules for ∃ and ∀ are sound. Quantification also commutes with substitution of variables.
 
-**How the definition helps.** The adjunctions express exactly the inference rules relating a quantified predicate to one in the extended context (our own). Beck–Chevalley gives the substitution rule by identifying the two routes around a pullback.
+**How the definition helps.** The adjunctions ∃<sub>f</sub> ⊣ P(f) ⊣ ∀<sub>f</sub> express exactly the inference rules relating a quantified predicate to one in the extended context (our own). Beck–Chevalley gives the substitution rule by identifying the two routes around a pullback.
 
 **nLab:** [hyperdoctrine](https://ncatlab.org/nlab/show/hyperdoctrine), [Beck-Chevalley condition](https://ncatlab.org/nlab/show/Beck-Chevalley+condition). It says: “The Beck-Chevalley condition ensures that quantification interacts with substitution of variables as expected”
 
@@ -1166,7 +1166,7 @@
 
 **nLab:** [lambda-calculus](https://ncatlab.org/nlab/show/lambda-calculus). It says: “such that a ∘ ℓ = 1 (to validate the β equation).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining exponentials by currying makes exponentiable objects closed under products
 
@@ -1182,7 +1182,7 @@
 
 **nLab:** [exponential object](https://ncatlab.org/nlab/show/exponential+object). It says: “showing that exponentiable objects are closed under products.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weighted limits are the right notion of limit for enriched categories
 
@@ -1190,11 +1190,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18D20 (Enriched categories (over closed or monoidal categories)), 18A30. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A weighted limit of a small enriched diagram F: K → C, with weight W: K → V, is an object L whose maps from c are the cones weighted by W. That is, C(c,L) ≅ \[K,V\](W, C(c,F−)) naturally in c.
+**Definition.** Let C be a category enriched over V, with a small enriched diagram F: K → C and a weight W: K → V. The weighted limit of F by W is an object L whose maps from c are the cones weighted by W. That is, C(c,L) ≅ \[K,V\](W, C(c,F−)) naturally in c.
 
 **Problem.** Over a complete and cocomplete symmetric monoidal closed base, an enriched category has all small weighted limits exactly when it has conical limits and powers. Powers need not follow from conical limits alone, and the Bousfield–Kan homotopy limit is a weighted limit.
 
-**How the definition helps.** A power is a limit weighted at one object, and Kelly's end formula builds every weighted limit from powers and conical limits. Weighting by k ↦ N(K/k) gives the Bousfield–Kan homotopy limit of a diagram of fibrant simplicial sets.
+**How the definition helps.** A conical limit is a limit weighted by the constant weight at the unit object, and a power is a limit weighted at one object. Kelly’s end formula builds every weighted limit from powers and conical limits. Weighting by k ↦ N(K/k) gives the Bousfield–Kan homotopy limit of a diagram of fibrant simplicial sets.
 
 **nLab:** [weighted limit](https://ncatlab.org/nlab/show/weighted+limit), [conical limit](https://ncatlab.org/nlab/show/conical+limit). It says: “However, it is not true that completeness under a class of weights can always be expressed as completeness under a class of diagrams.”
 
@@ -1246,7 +1246,7 @@
 
 *True by definition.* MSC 18E05 (Preadditive, additive categories), 18A30. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A semiadditive category has a zero object and finite products and coproducts that agree: each canonical map A⊔B → A×B, with identities on the diagonal and zero maps off it, is invertible. So A⊕B is both, with a diagonal A → A⊕A and a codiagonal A⊕A → A.
+**Definition.** A semiadditive category has a zero object, finite products and finite coproducts, and the two agree. That is, each canonical map A⊔B → A×B, with identities on the diagonal and zero maps off it, is invertible. So A⊕B is both, with a diagonal A → A⊕A and a codiagonal A⊕A → A.
 
 **Problem.** A semiadditive category is enriched in commutative monoids: each hom-set has an addition that composition respects. So an additive category is a semiadditive category with a property (negatives exist), not with extra structure.
 
@@ -1300,11 +1300,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18E10 (Abelian categories, Grothendieck categories), 16D90, 18E20. arXiv math.CT, math.RA. Level 3: graduate.
 
-**Definition.** In a cocomplete abelian category, a compact projective generator is an object P for which Hom(P,−) is faithful (P sees every object), exact (P is projective) and preserves direct sums (P is compact).
+**Definition.** In a cocomplete abelian category, a compact projective generator is an object P with three properties of the functor Hom(P,−). The functor is faithful (P is a generator), exact (P is projective) and preserves direct sums (P is compact).
 
-**Problem.** An abelian category with small coproducts is equivalent to left modules over some ring exactly when it has a compact projective generator P, and one may take the ring End(P)ᵒᵖ. So Mod-R and Mod-S are equivalent exactly when S is isomorphic to the endomorphism ring of such a generator of Mod-R.
+**Problem.** An abelian category with small coproducts is equivalent to left modules over a ring exactly when it has a compact projective generator P, with ring End(P)ᵒᵖ. So Mod-R and Mod-S are equivalent exactly when S is isomorphic to the endomorphism ring of such a generator of Mod-R.
 
-**How the definition helps.** Hom(P,−) turns each object into a module over End(P)ᵒᵖ, and sums of copies of P give presentations that it sends to free presentations, so it is an equivalence (our own). The free module of rank one has all three properties, and applying the result inside Mod-R gives Morita's criterion.
+**How the definition helps.** Hom(P,−) turns each object into a module over End(P)ᵒᵖ (our own). Sums of copies of P give presentations that Hom(P,−) sends to free presentations, so it is an equivalence (our own). The free module of rank one has all three properties, and applying the result inside Mod-R gives Morita’s criterion.
 
 **nLab:** [Freyd-Mitchell embedding theorem](https://ncatlab.org/nlab/show/Freyd-Mitchell+embedding+theorem). It says: “If C has all small coproducts and has a compact projective generator, then C ≃ R Mod for some ring R.”
 
@@ -1322,7 +1322,7 @@
 
 **Definition.** A Grothendieck category is a cocomplete abelian category with exact filtered colimits and a generator U, an object for which Hom(U,−) is faithful.
 
-**Problem.** A functor from a Grothendieck category to a category with small Hom-sets has a right adjoint exactly when it preserves all small colimits. Similarly, a functor 𝒜ᵒᵖ → Sets is representable exactly when it turns colimits into limits.
+**Problem.** A functor from a Grothendieck category 𝒜 to a category with small Hom-sets has a right adjoint exactly when it preserves all small colimits. Similarly, a functor 𝒜ᵒᵖ → Sets is representable exactly when it turns colimits into limits.
 
 **How the definition helps.** The generator gives a small generating family. Quotients correspond to subobjects by their kernels, and subobjects of each object form a set, so Freyd's special adjoint functor theorem applies. The representability form of the same theorem handles functors 𝒜ᵒᵖ → Sets (our own).
 
@@ -1340,11 +1340,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18E10 (Abelian categories, Grothendieck categories), 18E20, 18A40. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A full subcategory is reflective if its inclusion has a left adjoint, so each object has a best approximation inside it. A reflective subcategory contains, up to isomorphism, every limit that the larger category has of its objects.
+**Definition.** A full subcategory is reflective if its inclusion has a left adjoint, so each object has a best approximation inside it. A Grothendieck category is a cocomplete abelian category with exact filtered colimits and a generator.
 
 **Problem.** Every Grothendieck category has all small limits, in particular all products. Products need not be exact, as sheaves on a space show.
 
-**How the definition helps.** Gabriel–Popescu makes every Grothendieck category a full reflective subcategory of a module category, and module categories have all small limits (our own). Sheaves on a space show that these products can fail to be exact.
+**How the definition helps.** A reflective subcategory contains, up to isomorphism, every limit that the larger category has of its objects. Gabriel–Popescu makes every Grothendieck category a full reflective subcategory of a module category, and module categories have all small limits (our own). Sheaves on a space show that these products can fail to be exact.
 
 **Wikipedia:** [Grothendieck category](https://en.wikipedia.org/wiki/Grothendieck_category). It says: “Furthermore, Gabriel-Popescu can be used to see that every Grothendieck category is complete, being a reflective subcategory of the complete category Mod(R) for some R.”
 
@@ -1363,13 +1363,13 @@
 
 **Definition.** In an abelian category, a simple object is a nonzero object having only the zero subobject and the whole object as subobjects.
 
-**Problem.** Schur's lemma has two parts. In an abelian category, each morphism between simple objects is zero or an isomorphism. And the endomorphism ring of a simple object is a division ring.
+**Problem.** In an abelian category, each morphism between simple objects is zero or an isomorphism. So the endomorphism ring of a simple object is a division ring (Schur’s lemma).
 
-**How the definition helps.** A nonzero map between simple objects has zero kernel and full image, hence is invertible (our own). This makes every nonzero endomorphism invertible. Excluding the zero object ensures its zero endomorphism ring never counts as a division ring.
+**How the definition helps.** A nonzero map between simple objects has zero kernel and full image, hence is invertible (our own). This makes every nonzero endomorphism invertible. If the zero object counted as simple, its endomorphism ring would be the zero ring, which is not a division ring.
 
 **nLab:** [simple object](https://ncatlab.org/nlab/show/simple+object), [too simple to be simple](https://ncatlab.org/nlab/show/too+simple+to+be+simple). It says: “The terminal object itself is \*not\* simple, as it has only \*one\* quotient object. It is too simple to be simple.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Abelian categories and the embedding theorem justify element chases
 
@@ -1377,7 +1377,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18E10 (Abelian categories, Grothendieck categories), 18E20. arXiv math.CT. Level 3: graduate.
 
-**Definition.** An abelian category is an additive category with all kernels and cokernels in which every monomorphism is the kernel of its cokernel and every epimorphism is the cokernel of its kernel.
+**Definition.** An abelian category is an additive category in which every map has a kernel and a cokernel. Also, every monomorphism is the kernel of its cokernel, and every epimorphism is the cokernel of its kernel.
 
 **Problem.** Freyd–Mitchell theorem: every small abelian category has a full, faithful and exact embedding into the modules over some ring. So diagram lemmas such as the five lemma and the snake lemma, proved by chasing elements in modules, hold in every abelian category.
 
@@ -1419,7 +1419,7 @@
 
 **Definition.** Regard a ring R as a one-object preadditive category whose arrows are its elements, composed by multiplication. Its free abelian category Ab(R) is the one whose exact functors to any abelian category are the same as additive functors from R, with natural transformations.
 
-**Problem.** The new definition agrees with the usual one. Restricting an exact functor to the one object of R gives an equivalence of categories from exact functors on Ab(R) to ordinary left R-modules.
+**Problem.** Exact functors from Ab(R) to abelian groups are the same as ordinary left R-modules. More precisely, restricting an exact functor to the one object of R gives an equivalence of categories.
 
 **How the definition helps.** Freyd’s universal property identifies exact functors from Ab(R) to abelian groups with additive functors from R to abelian groups. Such an additive functor specifies precisely an abelian group and a unital left R-action (our own). Natural transformations are exactly module homomorphisms.
 
@@ -1439,7 +1439,7 @@
 
 **Problem.** Every Grothendieck category has enough injectives: each object embeds in an injective object. So derived functors such as sheaf cohomology are defined in the same way for modules and for sheaves of abelian groups on any site.
 
-**How the definition helps.** Grothendieck chose AB5 and a generator because these axioms give an injective cogenerator, and both modules and sheaves satisfy them. That theorem still needs a real proof. Sheaf cohomology is then a derived functor of global sections on every site.
+**How the definition helps.** Exact filtered colimits and a generator are the two conditions under which Grothendieck’s theorem gives an injective cogenerator, hence enough injectives. That theorem still needs a real proof. Modules and sheaves of abelian groups on any site satisfy both conditions, so sheaf cohomology is a derived functor of global sections.
 
 **nLab:** [Grothendieck category](https://ncatlab.org/nlab/show/Grothendieck+category), [Tôhoku](https://ncatlab.org/nlab/show/T%C3%B4hoku), [additive and abelian categories](https://ncatlab.org/nlab/show/additive+and+abelian+categories). It says: “as well as some additional axioms (including AB5) to abelian categories ensuring existence of sufficiently many injective objects, what is now called a Grothendieck category.”
 
@@ -1473,9 +1473,9 @@
 
 *Rules out counterexamples.* MSC 18E10 (Abelian categories, Grothendieck categories), 18E35, 18E40. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A Serre subcategory 𝒞 of 𝒜 is localizing when the quotient functor T: 𝒜 → 𝒜/𝒞 has a right adjoint S, the section functor. An object X is 𝒞-closed when the unit X → ST(X) is an isomorphism.
+**Definition.** A Serre subcategory 𝒞 of an abelian category 𝒜 is a full subcategory closed under subobjects, quotients and extensions (our own). It is localizing when the quotient functor T : 𝒜 → 𝒜/𝒞 has a right adjoint S, the section functor. An object X is 𝒞-closed when the unit X → ST(X) is an isomorphism.
 
-**Problem.** For a localizing subcategory 𝒞, the section functor is fully faithful and identifies 𝒜/𝒞 with the full subcategory of 𝒞-closed objects. Finite-dimensional spaces in Mod(k) are a Serre subcategory with no such description.
+**Problem.** For a localizing subcategory 𝒞, the section functor is fully faithful and identifies 𝒜/𝒞 with the full subcategory of 𝒞-closed objects. The finite-dimensional spaces in Mod(k) form a Serre subcategory that is not localizing, so it has no such description.
 
 **How the definition helps.** The section theorem makes the right adjoint S fully faithful, so the adjunction identifies 𝒜/𝒞 with the objects whose unit is invertible. The quotient functor is a left adjoint, so it preserves coproducts and its kernel 𝒞 is closed under them (our own). A countable sum of copies of k is not finite-dimensional, so finite-dimensional spaces are not localizing.
 
@@ -1511,7 +1511,7 @@
 
 *True by definition.* MSC 18E10 (Abelian categories, Grothendieck categories), 18F30. arXiv math.CT, math.KT. Level 3: graduate.
 
-**Definition.** The Serre quotient 𝒜/𝒞 has the objects of 𝒜 and inverts every arrow whose kernel and cokernel lie in 𝒞. K₀ of an essentially small abelian category is generated by classes \[X\], with \[B\] = \[A\] + \[C\] for every short exact sequence A ↪︎ B ↠ C.
+**Definition.** A Serre subcategory 𝒞 of an abelian category 𝒜 is a full subcategory closed under subobjects, quotients and extensions (our own). The Serre quotient 𝒜/𝒞 has the objects of 𝒜 and inverts every arrow whose kernel and cokernel lie in 𝒞. K₀ of an abelian category has a generator \[X\] per object and a relation \[B\] = \[A\] + \[C\] per short exact sequence A ↪︎ B ↠ C.
 
 **Problem.** For a Serre subcategory 𝒞 of an essentially small abelian category 𝒜, the sequence K₀(𝒞) → K₀(𝒜) → K₀(𝒜/𝒞) → 0 is exact. Quillen extends it to a long exact sequence of higher K-groups.
 
@@ -1534,7 +1534,7 @@
 
 **Definition.** An abelian category is an additive category with kernels and cokernels in which each map from coimage to image is an isomorphism. This definition is self-dual, so the opposite of an abelian category is abelian.
 
-**Problem.** In an abelian category with enough injectives, each object has an injective resolution unique up to homotopy equivalence. Right derived functors of left exact additive functors to abelian categories are well defined. These conclusions follow from their projective versions in the opposite category.
+**Problem.** In an abelian category with enough injectives, each object has an injective resolution that is unique up to homotopy equivalence. So the right derived functors of a left exact additive functor to an abelian category are well defined.
 
 **How the definition helps.** Injectives in 𝒜 are the projectives in 𝒜ᵒᵖ, and injective resolutions are projective resolutions read backwards (our own). Since 𝒜ᵒᵖ is abelian, the projective results apply there and give the injective ones with no new proof (our own).
 
@@ -1550,9 +1550,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 18E10 (Abelian categories, Grothendieck categories), 18E35, 13B30. arXiv math.CT, math.AC. Level 3: graduate.
 
-**Definition.** The Serre quotient by a Serre subcategory 𝒯 is universal among exact functors that send every object of 𝒯 to zero. Factorization through the quotient is unique up to unique compatible isomorphism.
+**Definition.** A Serre subcategory 𝒯 of an abelian category is a full subcategory closed under subobjects, quotients and extensions (our own). The Serre quotient by 𝒯 is the universal exact functor that sends every object of 𝒯 to zero. Every exact functor that sends 𝒯 to zero factors through the quotient functor, uniquely up to a unique isomorphism.
 
-**Problem.** For a multiplicative subset S of a commutative ring A, let 𝒯 be the modules in which each element is killed by some member of S; then Mod(A)/𝒯 is equivalent to Mod(S⁻¹A). In particular, Ab modulo torsion groups is equivalent to ℚ-vector spaces.
+**Problem.** For a multiplicative subset S of a commutative ring A, let 𝒯 be the modules whose elements are each killed by some member of S. Then the Serre quotient Mod(A)/𝒯 is equivalent to Mod(S⁻¹A), and in particular Ab modulo torsion groups is equivalent to ℚ-vector spaces.
 
 **How the definition helps.** Localization is exact and kills the S-torsion modules, so it factors through the quotient (our own). Restriction of scalars supplies an inverse there. The localization unit has S-torsion kernel and cokernel, and the counit is invertible for every localized module (our own).
 
@@ -1579,7 +1579,7 @@
 
 **Paper or page:** [Derived, Lemma 13.17.1](https://stacks.math.columbia.edu/tag/06UQ), [Homology, Lemma 12.10.3](https://stacks.math.columbia.edu/tag/0754). It says: “Let ℬ ⊂ 𝒜 be a weak Serre subcategory. The category D\_ℬ(𝒜) is a strictly full saturated triangulated subcategory of D(𝒜).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Semi-abelian categories give the homological lemmas for groups and Lie algebras
 
@@ -1587,9 +1587,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18E13 (Protomodular categories, semi-abelian categories, Mal'tsev categories), 18G50. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A semi-abelian category is pointed, has finite coproducts, and is Barr-exact (regular, with every internal equivalence relation a kernel pair) and protomodular (the split short five lemma holds).
+**Definition.** A semi-abelian category has a zero object and finite coproducts, and is Barr-exact and protomodular. Barr-exact means regular, with every internal equivalence relation a kernel pair. Protomodular means that the split short five lemma holds.
 
-**Problem.** The isomorphism theorems, nine lemma and snake lemma hold in their semi-abelian forms, with the proper morphisms required for the snake lemma. They apply to groups, nonunital rings and Lie algebras.
+**Problem.** In every semi-abelian category the isomorphism theorems and the nine lemma hold, and the snake lemma holds for proper morphisms, whose images are kernels. Groups, nonunital rings and Lie algebras form semi-abelian categories.
 
 **How the definition helps.** Exactness and protomodularity allow the homological lemmas to use kernels and quotients in nonadditive categories. The semi-abelian versions of the nine lemma and snake lemma supply the proofs, including the properness hypotheses for the snake lemma (our own).
 
@@ -1606,9 +1606,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 18E35 (Localization of categories, calculus of fractions). arXiv math.CT. Level 3: graduate.
 
-**Definition.** A right multiplicative system W contains identities, is closed under composition, and lets a fraction be swapped: for f and w ∈ W with a common target, some v ∈ W and g satisfy fv = wg. It also allows cancelling: if wf = wg with w ∈ W, then fv = gv for some v ∈ W.
+**Definition.** A class W of arrows admits a calculus of right fractions if it contains identities, is closed under composition, and satisfies two conditions. Swap: for f and w ∈ W with a common target, some v ∈ W and g satisfy fv = wg. Cancel: if wf = wg with w ∈ W, then fv = gv for some v ∈ W.
 
-**Problem.** Suppose W admits a calculus of right fractions. Every arrow x→z in C\[W⁻¹\] is represented by one span x←y→z whose left leg belongs to W. Two such spans compose into one span.
+**Problem.** Suppose W admits a calculus of right fractions in C, and let C\[W⁻¹\] be C with the arrows of W inverted. Then every arrow x → z of C\[W⁻¹\] is represented by one span x ← y → z whose left leg is in W.
 
 **How the definition helps.** The swap condition turns two spans in a row into one span (our own). Every arrow of C and every inverse of a W-arrow is a span, so every zigzag reduces to one span, and cancellation says when two spans are equal.
 
@@ -1624,7 +1624,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18E35 (Localization of categories, calculus of fractions), 18A35. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A left multiplicative system S contains identities, is closed under composition, and lets a fraction be swapped: for f and s ∈ S with a common source, some t ∈ S and g satisfy tf = gs. It also allows cancelling: if fs = gs with s ∈ S, then tf = tg for some t ∈ S.
+**Definition.** A left multiplicative system S is a class of arrows that contains identities, is closed under composition, and satisfies two conditions. Swap: for f and s ∈ S with a common source, some t ∈ S and g satisfy tf = gs. Cancel: if fs = gs with s ∈ S, then tf = tg for some t ∈ S.
 
 **Problem.** For a left multiplicative system S, the localization functor from C to S⁻¹C preserves every finite colimit that exists in C.
 
@@ -1644,15 +1644,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 18E35 (Localization of categories, calculus of fractions), 18G80. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A multiplicative system S in a pre-triangulated category is compatible if shifts and inverse shifts preserve S and the following extension condition holds. Every commuting square between first arrows of distinguished triangles whose vertical arrows belong to S extends to a triangle morphism with third component in S.
+**Definition.** A multiplicative system S is a class of arrows with a calculus of fractions on both sides (our own). In a pre-triangulated category, S is compatible if shifts and inverse shifts preserve S and one extension condition holds. A commuting square between first arrows of two distinguished triangles, with vertical arrows in S, extends to a triangle morphism with third component in S.
 
-**Problem.** For a compatible multiplicative system in a pre-triangulated category D, S⁻¹D has a unique pre-triangulated structure making Q exact and strictly compatible with shifts. If D is triangulated, so is S⁻¹D.
+**Problem.** Let S be a compatible multiplicative system in a pre-triangulated category D, with localization functor Q : D → S⁻¹D. Then S⁻¹D has a unique pre-triangulated structure making Q exact and strictly compatible with shifts, and it is triangulated if D is.
 
 **How the definition helps.** Compatibility lets the triangles of D pass through fractions, and the distinguished triangles of S⁻¹D are those isomorphic to images of distinguished triangles (our own). When D satisfies the octahedral axiom, the same localization theorem carries it over.
 
 **Paper or page:** [Derived, Proposition 13.5.6](https://stacks.math.columbia.edu/tag/05R6). It says: “Then there exists a unique structure of a pre-triangulated category on S⁻¹D such that \[1\] ∘ Q = Q ∘ \[1\] and the localization functor Q : D → S⁻¹D is exact.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Multiplicative systems give a concrete test for the maps that localization inverts
 
@@ -1660,7 +1660,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18E35 (Localization of categories, calculus of fractions). arXiv math.CT. Level 3: graduate.
 
-**Definition.** A multiplicative system S in a category C is a class of maps with a calculus of fractions on both sides. It is saturated if it contains every map that becomes invertible in S⁻¹C.
+**Definition.** A multiplicative system S in a category C is a class of maps that allows fractions on both sides, by conditions that we omit. The localization S⁻¹C is C with the maps of S made invertible, and Q : C → S⁻¹C is the canonical functor (our own). The system S is saturated if it contains every map that becomes invertible in S⁻¹C.
 
 **Problem.** A map f becomes invertible in S⁻¹C exactly when there are maps g and h with gf and fh in S. These maps form the smallest saturated multiplicative system that contains S.
 
@@ -1670,7 +1670,7 @@
 
 **Paper or page:** [Categories, Lemma 4.27.21](https://stacks.math.columbia.edu/tag/05Q9). It says: “The set Ŝ = {f ∈ Arrows(C) \| Q(f) is an isomorphism} is equal to S′ = {f ∈ Arrows(C) \| there exist g, h such that gf, fh ∈ S} and is the smallest saturated multiplicative system containing S.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Saturation makes compatible multiplicative systems and thick subcategories the same data
 
@@ -1678,15 +1678,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 18E35 (Localization of categories, calculus of fractions), 18G80. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A thick triangulated subcategory contains every direct summand of its objects, and a saturated multiplicative system contains every map that its localization inverts. The two match through cones: a map is inverted exactly when its cone, the third object of its distinguished triangle, is killed (our own).
+**Definition.** A triangulated subcategory is thick if it contains every direct summand of its objects. A multiplicative system is saturated if it contains every map that its localization inverts. The cone of a map is the third object of its distinguished triangle (our own).
 
-**Problem.** Send B to the maps whose cone lies in B, and send S to the objects that become zero in S⁻¹D. These two rules are inverse bijections between saturated compatible multiplicative systems and strictly full thick triangulated subcategories of D.
+**Problem.** In a triangulated category D, send B to the maps with cone in B, and send S to the objects that become zero in S⁻¹D. These two rules are inverse bijections between saturated compatible multiplicative systems S and strictly full thick triangulated subcategories B of D.
 
-**How the definition helps.** A map becomes invertible in a Verdier quotient exactly when its cone becomes zero (our own). The localization theorem says that the objects that become zero form the thick closure of the defining subcategory, so thickness recovers the objects and saturation recovers the maps.
+**How the definition helps.** A map becomes invertible in S⁻¹D exactly when its cone becomes zero there (our own). The localization theorem says that the objects that become zero form the thick closure of the defining subcategory, so thickness recovers the objects and saturation recovers the maps.
 
 **Paper or page:** [Derived, Lemma 13.6.10](https://stacks.math.columbia.edu/tag/05RL). It says: “In particular, the constructions define mutually inverse maps between the (partially ordered) set of saturated multiplicative systems in D compatible with the triangulated structure on D and the (partially ordered) set of strictly full saturated triangulated subcategories of D.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining torsion pairs by vanishing Hom makes the torsion sequence unique
 
@@ -1694,7 +1694,7 @@
 
 *True by definition.* MSC 18E40 (Torsion theories, radicals), 18E10. arXiv math.CT, math.RT. Level 3: graduate.
 
-**Definition.** A torsion pair is two full subcategories 𝒯 (torsion) and ℱ (torsion-free) of an abelian category, with no nonzero map from an object of 𝒯 to an object of ℱ. Every object X must have a subobject Y in 𝒯 with X/Y in ℱ.
+**Definition.** A torsion pair in an abelian category is two full subcategories, 𝒯 of torsion objects and ℱ of torsion-free objects. No nonzero map goes from an object of 𝒯 to an object of ℱ. Every object X has a subobject Y in 𝒯 with X/Y in ℱ.
 
 **Problem.** In a torsion pair, the exact sequence 0→Y→X→X/Y→0 with Y in 𝒯 and X/Y in ℱ is unique up to isomorphism. The assignment X ↦ Y is right adjoint to the inclusion of 𝒯.
 
@@ -1712,9 +1712,9 @@
 
 *Rules out counterexamples.* MSC 18E40 (Torsion theories, radicals), 18E10, 16S90. arXiv math.CT, math.RA. Level 3: graduate.
 
-**Definition.** In a Grothendieck category, a torsion class is a strictly full subcategory closed under quotients, arbitrary coproducts and extensions. It is hereditary if it is also closed under subobjects, so it is closed under subobjects, quotients, extensions and coproducts.
+**Definition.** In a Grothendieck category, a torsion class is a full subcategory closed under isomorphisms, quotients, arbitrary coproducts and extensions. It is hereditary if it is also closed under subobjects.
 
-**Problem.** In a Grothendieck category, the hereditary torsion classes are exactly the localizing subcategories. The divisible abelian groups form a torsion class that is not hereditary and is not localizing.
+**Problem.** In a Grothendieck category, the hereditary torsion classes are exactly the localizing subcategories, the Serre subcategories whose quotient functor has a right adjoint. The divisible abelian groups form a torsion class that is not hereditary and is not localizing.
 
 **How the definition helps.** Closure under subobjects, quotients and extensions makes a hereditary torsion class exactly a Serre subcategory closed under coproducts. Gabriel’s theorem identifies these with the localizing subcategories of a Grothendieck category. Divisible groups form a torsion class, but ℤ ⊂ ℚ shows they are not closed under subobjects (our own).
 
@@ -1729,13 +1729,13 @@
 
 ### Grothendieck's Galois theory matches étale algebras with all finite G-sets
 
-**Remember:** The fibre functor gives finite sets; its automorphisms give the group.
+**Remember:** The fibre functor gives finite sets, and its automorphisms give the group.
 
 *Makes the theorem clean to state or prove.* MSC 18E50 (Categorical Galois theory), 14F35, 20E18. arXiv math.AG, math.CT. Level 3: graduate.
 
 **Definition.** A Galois category has finite limits and finite colimits, and a fibre functor F to finite sets that preserves both and reflects isomorphisms. Every arrow factors as a strict epimorphism followed by the inclusion of a coproduct summand.
 
-**Problem.** Every Galois category is equivalent to the category of finite sets with a continuous action of some profinite group G. For a field K with absolute Galois group G, this gives an anti-equivalence between finite étale K-algebras and finite G-sets, with fields matching transitive G-sets.
+**Problem.** Every Galois category is equivalent to the category of finite sets with a continuous action of some profinite group G. For a field K with absolute Galois group G, finite products of finite separable extensions of K, called finite étale K-algebras, are anti-equivalent to finite G-sets.
 
 **How the definition helps.** The profinite group Aut(F) acts on every fibre F(X), and Grothendieck’s Galois theorem makes X ↦ F(X) an equivalence onto finite continuous Aut(F)-sets. For finite étale K-algebras, the connected objects on the opposite side are the fields, and they match transitive G-sets (our own).
 
@@ -1748,11 +1748,11 @@
 
 ### Coverages let good open covers form a site without pullback stability
 
-**Remember:** A pulled-back cover need not be a cover; it only needs to contain one.
+**Remember:** A pulled-back cover need not be a cover, only refined by one.
 
 *Makes the theorem clean to state or prove.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18F20. arXiv math.CT, math.DG. Level 3: graduate.
 
-**Definition.** A coverage assigns to each object U some families of arrows into U, called covers. For every cover of U and every arrow f : V → U, some cover of V refines the pullback: each of its members, composed with f, factors through a member of the original cover.
+**Definition.** A coverage assigns to each object U some families of arrows into U, called covers. For every cover of U and every arrow f : V → U, there must be a cover of V of the following kind. Each of its members, composed with f, factors through a member of the cover of U.
 
 **Problem.** Differentiably good open covers, whose nonempty finite intersections are all diffeomorphic to the ambient ℝⁿ, form a coverage on CartSp, the category of spaces ℝⁿ and smooth maps. Smooth sets are the sheaves for this coverage.
 
@@ -1770,11 +1770,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18F20, 14A15. arXiv math.AG, math.CT. Level 3: graduate.
 
-**Definition.** A ringed site satisfies the covering condition if every section f ∈ 𝒪(U) has a cover of U on each member of which f or 1 − f is a unit.
+**Definition.** A ringed site, a site with a sheaf of rings 𝒪, is locally ringed if every section f ∈ 𝒪(U) satisfies a covering condition. The condition asks for a cover of U such that, on each member, f or 1 − f restricts to a unit.
 
-**Problem.** If the covering condition holds, every stalk of 𝒪 at a point is a local ring or the zero ring. When the site has enough points, the covering condition is equivalent to this stalk condition.
+**Problem.** On a locally ringed site, every stalk of 𝒪 at a point is a local ring or the zero ring. When the site has enough points, this stalk condition is equivalent to being locally ringed.
 
-**How the definition helps.** A germ at a point p comes from a section f, and the cover makes the germ of f or of 1 − f a unit, so the stalk is local or zero (our own). Conversely, if every stalk passes this test, the subsheaf of sections that satisfy the condition locally has full stalks. Enough points then makes it the whole sheaf (our own).
+**How the definition helps.** A germ at a point p comes from a section f, and the cover makes the germ of f or of 1 − f a unit (our own). A ring in which x or 1 − x is always a unit is local or zero (our own). Conversely, if every stalk passes this test, the subsheaf of sections that satisfy the condition locally has full stalks. Enough points then makes it the whole sheaf (our own).
 
 **Paper or page:** [Stacks Project, Sites Modules, Lemma 18.40.2](https://stacks.math.columbia.edu/tag/04ET), [Stacks Project, Sites Modules, Lemma 18.40.3](https://stacks.math.columbia.edu/tag/05D8). It says: “For every point p of 𝒞 the stalk 𝒪ₚ is either the zero ring or a local ring. We always have (1) ⇒ (2). If 𝒞 has enough points then (1) and (2) are equivalent.”
 
@@ -1789,9 +1789,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18B25. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A morphism of sites here is a functor F that takes covering families to covering families and is covering-flat, meaning it preserves finite limits up to covers. Precisely, for every finite diagram D, each cone over F∘D factors, after restriction to some cover of its vertex, through F-images of cones over D.
+**Definition.** A functor F between sites is covering-flat if it preserves finite limits up to covers. Precisely, for every finite diagram G, each cone over F∘G factors, on some cover of its vertex, through F-images of cones over G. A morphism of sites is a covering-flat functor that takes covering families to covering families.
 
-**Problem.** A morphism of sites C → D induces a geometric morphism Sh(D) → Sh(C). For subcanonical sites, every geometric morphism in this direction whose inverse image preserves representables comes from such a morphism of sites.
+**Problem.** A morphism of sites C → D induces a geometric morphism Sh(D) → Sh(C), an adjoint pair whose left adjoint, the inverse image, preserves finite limits. For subcanonical sites, where representable presheaves are sheaves, every geometric morphism Sh(D) → Sh(C) whose inverse image preserves representables comes from a morphism of sites.
 
 **How the definition helps.** Preserving covers makes restriction along F send sheaves to sheaves, and covering-flatness makes its left adjoint preserve finite limits after sheafification (our own). Shulman’s comparison for site morphisms gives the converse for subcanonical sites when the inverse image preserves representables.
 
@@ -1807,11 +1807,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18G40, 14F20. arXiv math.AG, math.CT. Level 3: graduate.
 
-**Definition.** A hypercovering of U is a simplicial presheaf over U, each level a coproduct of representables, in which each level covers the overlaps of the one below. Precisely, for every n ≥ 0 the map from n-simplices to compatible families of boundary faces is locally surjective; for n = 0 the 0-simplices cover U.
+**Definition.** A hypercovering of U is a simplicial presheaf over U whose levels are coproducts of representables, with one covering condition. The 0-simplices cover U. For every n ≥ 1, the map from n-simplices to compatible families of boundary faces is locally surjective.
 
 **Problem.** Let a site have fibre products and binary products, and fix an object U and an abelian sheaf. The sheaf cohomology of U is the colimit of Čech cohomology over its hypercoverings.
 
-**How the definition helps.** Ordinary Čech covers refine only U, so they can miss classes in degree two and higher; a hypercovering also refines every overlap (our own). Verdier’s hypercovering theorem identifies the colimit of Čech cohomology over hypercoverings, up to simplicial homotopy, with sheaf cohomology.
+**How the definition helps.** Ordinary Čech covers refine only U, so they can miss classes in degree two and higher (our own). A hypercovering also refines every overlap (our own). Verdier’s hypercovering theorem identifies the colimit of Čech cohomology over hypercoverings, up to simplicial homotopy, with sheaf cohomology.
 
 **Wikipedia:** [Hypercovering](https://en.wikipedia.org/wiki/Hypercovering). It says: “The original definition given for étale cohomology by Jean-Louis Verdier in SGA4, Expose V, Sec. 7, Thm. 7.4.1, to compute sheaf cohomology in arbitrary Grothendieck topologies.”
 
@@ -1827,15 +1827,15 @@
 
 *True by definition.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18B25. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A Grothendieck topos is local if its global sections functor Γ = Hom(1,−) to Set has a right adjoint. Γ already preserves all limits as a hom functor, so this right adjoint makes Γ the inverse image of a point (our own).
+**Definition.** A Grothendieck topos is local if its global sections functor Γ = Hom(1,−) to Set has a right adjoint. A point p of a topos is a functor p\* to Set, called its inverse image, that preserves finite limits and has a right adjoint (our own).
 
 **Problem.** In a local Grothendieck topos, Γ is the inverse image of a point, and this point is initial among all points.
 
-**How the definition helps.** By Yoneda, natural maps Γ → p\* correspond to elements of p\*(1), because Γ = Hom(1,−) (our own). Every inverse image p\* preserves the terminal object, so p\*(1) is a single element and the map Γ → p\* is unique (our own).
+**How the definition helps.** Γ preserves all limits as a hom functor, so the right adjoint makes Γ the inverse image of a point (our own). By Yoneda, natural maps Γ → p\* correspond to elements of p\*(1), because Γ = Hom(1,−) (our own). Every inverse image p\* preserves the terminal object, so p\*(1) is a single element and the map Γ → p\* is unique (our own).
 
 **nLab:** [local geometric morphism](https://ncatlab.org/nlab/show/local+geometric+morphism), [point of a topos](https://ncatlab.org/nlab/show/point+of+a+topos). It says: “this point is an initial object in the category of all points of E”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Points as geometric morphisms make stalks preserve finite limits and colimits
 
@@ -1861,15 +1861,15 @@
 
 *True by definition.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18B25. arXiv math.CT. Level 3: graduate.
 
-**Definition.** Sheaves of sets on the Sierpiński space, which has two points and one proper nonempty open set U, are the same as maps of sets A → B. Here A is the global sections, B is the sections over U, the map is restriction, and sheaf maps are commuting squares.
+**Definition.** The Sierpinski space has two points and one proper nonempty open set U. A sheaf of sets on it is the same as a map of sets A → B. Here A is the global sections, B is the sections over U, the map is restriction, and sheaf maps are commuting squares.
 
 **Problem.** Global sections, from sheaves of sets on the Sierpinski space to sets, preserve all small limits and colimits.
 
-**How the definition helps.** In this arrow picture, global sections evaluate at the source A, and evaluation preserves limits and colimits because both are computed objectwise for functors (our own). The work moves to the equivalence of sheaves with arrows, which the nLab states; gluing adds only the single section over the empty set (our own).
+**How the definition helps.** In this arrow picture, global sections send a map A → B to its source A (our own). Limits and colimits of arrows are computed separately at the source and at the target, so this functor preserves them (our own). The work moves to the equivalence of sheaves with arrows, where gluing adds only the single section over the empty set (our own).
 
 **nLab:** [Sierpinski topos](https://ncatlab.org/nlab/show/Sierpinski+topos). It says: “The Sierpinski topos is the arrow category of Set.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Slices inherit subobject classifiers
 
@@ -1877,15 +1877,15 @@
 
 *True by definition.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi). arXiv math.CT. Level 3: graduate.
 
-**Definition.** A subobject classifier is an object Ω with an arrow true : 1 → Ω such that every subobject of every object A is the pullback of true along exactly one arrow A → Ω. In the slice over X, subobjects of A → X are subobjects of A, and maps over X into Ω × X → X are just maps A → Ω (our own).
+**Definition.** A subobject classifier is an object Ω with an arrow true : 1 → Ω from the terminal object. Every subobject of every object A is the pullback of true along exactly one arrow A → Ω, its classifying map.
 
-**Problem.** The subobject classifier of the slice over X is the projection Ω × X → X.
+**Problem.** Let Ω be the subobject classifier of a topos. The slice over an object X, whose objects are the arrows into X, has the projection Ω × X → X as its subobject classifier.
 
-**How the definition helps.** So the classifying maps over X are the old classifying maps, paired with the structure map to X (our own). Pulling back the slice’s true, ⟨true∘!, id<sub>X</sub>⟩ : X → Ω × X, along this pair gives the original subobject, and uniqueness comes from uniqueness in the topos.
+**How the definition helps.** A subobject of A → X in the slice is a subobject of A (our own). A map over X from A into Ω × X is a map A → Ω (our own). So the classifying maps over X are the old classifying maps, paired with the structure map to X (our own). Pulling back the slice’s true, ⟨true∘!, id<sub>X</sub>⟩ : X → Ω × X, along this pair gives the original subobject, and uniqueness comes from uniqueness in the topos.
 
 **nLab:** [over-topos](https://ncatlab.org/nlab/show/over-topos). It says: “regarded as an object in the slice over X is the subobject classifier of T/X.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Surjective submersions are the good covers among smooth manifolds
 
@@ -1893,11 +1893,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18A20, 58A05. arXiv math.DG, math.CT. Level 3: graduate.
 
-**Definition.** A smooth map p : M → N is a surjective submersion if it is onto and its differential at every x ∈ M is onto the tangent space at p(x). By the submersion theorem, p then looks locally like a coordinate projection.
+**Definition.** A smooth map p : M → N is a submersion if its differential at every point x is onto the tangent space at p(x). A surjective submersion is a submersion that is onto.
 
-**Problem.** In Diff, the pullback of a surjective submersion along any smooth map exists and is again a surjective submersion. So surjective submersions form a pullback-stable class of covers for Lie groupoids and differentiable stacks.
+**Problem.** In the category of smooth manifolds, the pullback of a surjective submersion along any smooth map exists and is again a surjective submersion. So surjective submersions form a pullback-stable class of covers for Lie groupoids and differentiable stacks.
 
-**How the definition helps.** The pullback of a coordinate projection along a smooth map is again a coordinate projection, so the pullback exists and is a submersion (our own). Surjectivity passes to the pullback point by point. Even a split epimorphism can lack a pullback in smooth manifolds, so regular epimorphisms alone do not suffice.
+**How the definition helps.** By the submersion theorem, a submersion looks locally like a coordinate projection. The pullback of a coordinate projection along a smooth map is again a coordinate projection, so the pullback exists and is a submersion (our own). Surjectivity passes to the pullback point by point. Even a split epimorphism can lack a pullback in smooth manifolds, so regular epimorphisms alone do not suffice.
 
 **nLab:** [regular epimorphism](https://ncatlab.org/nlab/show/regular+epimorphism). It says: “the usual procedure is to consider the largest class of arrows inside regular epis of which all pullbacks exist, namely the surjective submersions.”
 
@@ -1911,7 +1911,7 @@
 
 *True by definition.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18B25. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A Grothendieck topos is a category equivalent to a full reflective subcategory of Set-valued presheaves on a small category whose reflector preserves finite limits.
+**Definition.** A Grothendieck topos is a category equivalent to a full subcategory of the Set-valued presheaves on a small category, with one condition. The inclusion has a left adjoint, called the reflector, that preserves finite limits.
 
 **Problem.** In a Grothendieck topos, every equivalence relation R on X is effective. That means R is exactly the pairs with the same image in the quotient of X by R.
 
@@ -1919,7 +1919,7 @@
 
 **nLab:** [Grothendieck topos](https://ncatlab.org/nlab/show/Grothendieck+topos), [sheaf toposes are equivalently the left exact reflective subcategories of presheaf toposes](https://ncatlab.org/nlab/show/sheaf+toposes+are+equivalently+the+left+exact+reflective+subcategories+of+presheaf+toposes). It says: “such that the reflector L : PSh(C) → Sh(C) preserves finite limits”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Topologies given by covering sieves make intersections of topologies topologies
 
@@ -1927,7 +1927,7 @@
 
 *True by definition.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi). arXiv math.CT. Level 3: graduate.
 
-**Definition.** A Grothendieck topology says which sieves cover each object, a sieve being a set of arrows into the object closed under precomposition. Each axiom says some sieve covers whenever certain others do: maximal sieves cover, pullbacks of covers cover, and R covers if some cover S has f\*R covering for every f in S (our own).
+**Definition.** A sieve on an object is a set of arrows into it that is closed under precomposition. A Grothendieck topology says which sieves cover each object, subject to three axioms. Maximal sieves cover, pullbacks of covers cover, and R covers if some cover S has f\*R covering for every f in S (our own).
 
 **Problem.** For any set of Grothendieck topologies Jᵢ on a category, the sieves that cover in every Jᵢ form a topology.
 
@@ -1953,7 +1953,7 @@
 
 **nLab:** [canonical topology](https://ncatlab.org/nlab/show/canonical+topology). It says: “a sieve R is a covering for the canonical topology iff every representable functor is a sheaf for every pullback of R.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Abelian gerbes are classified by H² by definition
 
@@ -1961,11 +1961,11 @@
 
 *True by definition.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 55N30, 53C08. arXiv math.AG, math.AT. Level 3: graduate.
 
-**Definition.** For an abelian sheaf G, a G-banded gerbe over X is a torsor for the group stack 𝐁G, so it is classified by a map X → 𝐁𝐁G (our own). Locally it looks like 𝐁G acting on itself by translation (our own).
+**Definition.** For a sheaf G of abelian groups, 𝐁G denotes the stack of G-torsors, which is a group stack because G is abelian (our own). A G-banded gerbe over X is a torsor for 𝐁G, so locally it looks like 𝐁G acting on itself by translation (our own). The group H²(X,G) is defined as the homotopy classes of maps X → 𝐁𝐁G.
 
-**Problem.** G-banded gerbes over X are classified by H²(X,G). For smooth U(1)-valued functions on a paracompact smooth manifold X, this group is H³(X,ℤ).
+**Problem.** G-banded gerbes over X are classified by H²(X,G). When G is the sheaf of smooth U(1)-valued functions on a paracompact smooth manifold X, this group is H³(X,ℤ).
 
-**How the definition helps.** Homotopy classes of maps X → 𝐁𝐁G are by definition H²(X,G), so the classification is a tautology. On a paracompact smooth manifold, the sheaf of smooth real functions is acyclic, so the exponential sequence gives H²(X,U(1)) ≅ H³(X,ℤ) (our own).
+**How the definition helps.** A torsor for the group stack 𝐁G over X is classified by a map X → 𝐁𝐁G (our own). Homotopy classes of maps X → 𝐁𝐁G are by definition H²(X,G), so the classification is a tautology. On a paracompact smooth manifold, the sheaf of smooth real functions is acyclic, so the exponential sequence gives H²(X,U(1)) ≅ H³(X,ℤ) (our own).
 
 **nLab:** [gerbe (general idea)](https://ncatlab.org/nlab/show/gerbe+%28general+idea%29). It says: “Moreover, since cohomology on X with values in 𝐁𝐁G is nothing but the hom-set H²(X,G) = Ho(X, 𝐁𝐁G) in the homotopy category of our generalized spaces, it is a tautology that these G-gerbes are classified by H²(X,G).”
 
@@ -1988,7 +1988,7 @@
 
 **nLab:** [sheaf](https://ncatlab.org/nlab/show/sheaf). It says: “A presheaf on a site is a sheaf if its value on any object of the site is given by its compatible values on any covering of that object.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Constant sheaves defined as inverse images from sets are preserved by pullback
 
@@ -1996,7 +1996,7 @@
 
 *True by definition.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 18B25. arXiv math.CT. Level 3: graduate.
 
-**Definition.** Every Grothendieck topos has an essentially unique geometric morphism to the topos of sets. Define the constant sheaf on a set S as the inverse image of S along this morphism.
+**Definition.** A geometric morphism f between topoi is an adjoint pair whose left adjoint f\*, the inverse image, preserves finite limits (our own). Every Grothendieck topos has an essentially unique geometric morphism to the topos of sets. The constant sheaf on a set S is the inverse image of S along this morphism.
 
 **Problem.** For every geometric morphism f between Grothendieck topoi, f\* carries each constant sheaf to the corresponding constant sheaf up to canonical isomorphism.
 
@@ -2068,11 +2068,11 @@
 
 *True by definition.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 18F10. arXiv math.CT. Level 3: graduate.
 
-**Definition.** Call a map of sheaves F → G on a site locally surjective when every section of G lifts to F after restriction to the members of some covering family. These maps are exactly the epimorphisms of sheaves (Stacks Lemma 7.11.2).
+**Definition.** Let F → G be a map of sheaves of sets on a site. The map is locally surjective if every section of G lifts to F on each member of some covering family.
 
 **Problem.** On any site, the pullback of an epimorphism of sheaves of sets along any map is an epimorphism.
 
-**How the definition helps.** Local surjectivity is a condition on sections, so it passes to pullbacks (our own). For a section of the other factor, its image in G lifts locally to F (our own). Together they give a local section of the pullback, since pullbacks of sheaves are computed on sections (our own).
+**How the definition helps.** The epimorphisms of sheaves are exactly the locally surjective maps. Local surjectivity is a condition on sections, so it passes to pullbacks (our own). For a section of the other factor, its image in G lifts locally to F (our own). Together they give a local section of the pullback, since pullbacks of sheaves are computed on sections (our own).
 
 **Paper or page:** [Sites, Lemma 7.11.2.](https://stacks.math.columbia.edu/tag/00WN). It says: “The injective (resp. surjective) maps defined above are exactly the monomorphisms (resp. epimorphisms) of the category Sh(C).”
 
@@ -2104,11 +2104,11 @@
 
 *True by definition.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 53C08. arXiv math.CT, math.DG. Level 3: graduate.
 
-**Definition.** A stable isomorphism between a bundle gerbe P over a cover Y and a bundle gerbe Q over a cover Z of X is a line bundle L on Y ×ₓ Z that intertwines them. For lifts (y,z), (y′,z′) of one point it gives P(y,y′) ⊗ L(y′,z′) ≅ L(y,z) ⊗ Q(z,z′), compatibly with gerbe multiplication (our own).
+**Definition.** A bundle gerbe over a cover Y → X is a line bundle P on Y ×ₓ Y with an associative multiplication P(y,y′) ⊗ P(y′,y″) ≅ P(y,y″) (our own). A stable isomorphism from P over Y to a bundle gerbe Q over Z is a line bundle L on Y ×ₓ Z with one more structure. The structure is an isomorphism P(y,y′) ⊗ L(y′,z′) ≅ L(y,z) ⊗ Q(z,z′), compatible with gerbe multiplication (our own).
 
-**Problem.** Refining the cover of a bundle gerbe gives a stably isomorphic presentation.
+**Problem.** If r : Z → Y refines the cover of a bundle gerbe P, then the pulled-back bundle gerbe Q(z,z′) = P(r(z),r(z′)) is stably isomorphic to P.
 
-**How the definition helps.** For a refinement map r : Z → Y, the refined gerbe is Q(z,z′) = P(r(z),r(z′)), and L(y,z) = P(y,r(z)) works (our own). Gerbe multiplication turns both sides into P(y,r(z′)), and associativity gives the compatibility (our own).
+**How the definition helps.** Take L(y,z) = P(y,r(z)): gerbe multiplication turns both sides of the required isomorphism into P(y,r(z′)) (our own). Associativity of the multiplication gives the compatibility (our own).
 
 **nLab:** [bundle gerbe](https://ncatlab.org/nlab/show/bundle+gerbe). It says: “by refining, if necessary, the surjective submersion Y by a good open cover”
 
@@ -2122,11 +2122,11 @@
 
 *True by definition. Confidence: medium.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 14F06. arXiv math.AG, math.CT. Level 3: graduate.
 
-**Definition.** Over a sheaf of commutative rings, the tensor product of F and G represents bilinear maps from F × G into arbitrary module sheaves.
+**Definition.** Over a sheaf of commutative rings O, the tensor product F ⊗ G of two module sheaves is defined by the maps out of it. For every module sheaf H, module maps F ⊗ G → H are the same as O-bilinear maps F × G → H.
 
-**Problem.** For module presheaves F and G over a commutative ring presheaf O, sheafifying their sectionwise tensor product gives F♯ ⊗ G♯ over O♯.
+**Problem.** Let F and G be module presheaves over a presheaf of commutative rings O, and write ♯ for sheafification. Then the sheafification of their sectionwise tensor product is F♯ ⊗ G♯ over O♯.
 
-**How the definition helps.** Both sides represent presheaf bilinear maps F × G → H for each module sheaf H (our own). Sheafification preserves products, so each such map extends uniquely and retains the bilinearity identities (our own).
+**How the definition helps.** For each module sheaf H, maps out of either side are the presheaf bilinear maps F × G → H (our own). Sheafification preserves products, so each such map extends uniquely and retains the bilinearity identities (our own).
 
 **Paper or page:** [Sites Modules, Lemma 18.26.1.](https://stacks.math.columbia.edu/tag/0GMW). It says: “Then F♯ ⊗₍O♯₎ G♯ is equal to (F ⊗ₚ,ₒ G)♯.”
 
@@ -2148,7 +2148,7 @@
 
 **nLab:** [Grothendieck group](https://ncatlab.org/nlab/show/Grothendieck+group). It says: “\[A\] + \[Σ A\] = 0”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Waldhausen's S• construction makes short exact sequences add in K-theory
 
@@ -2156,7 +2156,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18F25 (Algebraic K-theory and L-theory (category-theoretic aspects)), 18N45. arXiv math.KT. Level 3: graduate.
 
-**Definition.** For a Waldhausen category C, the n-simplices of S•C are chains of n cofibrations starting at 0, with chosen quotients, and K(C) is the loop space of the realization of wS•C (our own). The 2-simplices of S•C are cofiber sequences A₁ ↣ A₂ ↠ A₂/A₁, whose three faces are A₂/A₁, A₂ and A₁ (our own).
+**Definition.** In a Waldhausen category C, with cofibrations ↣ and weak equivalences, an n-simplex of S•C is a chain 0 ↣ A₁ ↣ ⋯ ↣ Aₙ with chosen quotients (our own). So a 2-simplex is a cofiber sequence A₁ ↣ A₂ ↠ A₂/A₁, and its three faces are A₂/A₁, A₂ and A₁ (our own). K(C) is the loop space of the realization of wS•C, the weak equivalences of S•C (our own).
 
 **Problem.** Waldhausen K-theory gives a spectrum whose K₀ is the Grothendieck group. For a natural cofiber sequence of exact functors, the middle map on each K-group equals the sum of the outer maps.
 
@@ -2175,11 +2175,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18F30 (Grothendieck groups (category-theoretic aspects)), 14C40. arXiv math.AG, math.KT. Level 3: graduate.
 
-**Definition.** The Grothendieck group K₀(X) is the abelian group generated by classes of coherent sheaves on X, with one relation \[B\] = \[A\] + \[C\] for each short exact sequence 0 → A → B → C → 0. So any quantity that adds over short exact sequences is a homomorphism on K₀(X).
+**Definition.** The Grothendieck group K₀(X) is the abelian group generated by the classes \[A\] of coherent sheaves A on X. It has one relation \[B\] = \[A\] + \[C\] for each short exact sequence 0 → A → B → C → 0.
 
 **Problem.** For a vector bundle E on a smooth projective variety X, Hirzebruch–Riemann–Roch says χ(E) = deg(ch(E)·td(X)), where ch is the Chern character and td is the Todd class.
 
-**How the definition helps.** Euler characteristic and Chern character add over short exact sequences, and multiplying by td(X) and taking degree are additive, so both sides are homomorphisms on K₀(X) (our own). Hirzebruch–Riemann–Roch says these two homomorphisms agree (our own).
+**How the definition helps.** By the definition, any quantity that adds over short exact sequences is a homomorphism on K₀(X). Euler characteristic and Chern character add over short exact sequences, and multiplying by td(X) and taking degree are additive, so both sides are homomorphisms on K₀(X) (our own). Hirzebruch–Riemann–Roch says these two homomorphisms agree (our own).
 
 **Wikipedia:** [Grothendieck–Riemann–Roch theorem](https://en.wikipedia.org/wiki/Grothendieck%E2%80%93Riemann%E2%80%93Roch_theorem). It says: “the Grothendieck group K0(X) of bounded complexes of coherent sheaves is canonically isomorphic to the Grothendieck group of bounded complexes of finite-rank vector bundles.”
 
@@ -2216,9 +2216,9 @@
 
 **Definition.** The Kock–Lawvere axiom says every map from the infinitesimals D = {ε ∈ R ∣ ε² = 0} to the line R is uniquely affine. That is, (a,b) ↦ (ε ↦ a + εb) is an isomorphism R × R → Rᴰ. The tangent bundle of X is the space Xᴰ of infinitesimal paths, mapped to X by evaluation at zero.
 
-**Problem.** Under the Kock–Lawvere axiom, every g : D → R is uniquely g(ε) = g(0) + εd, and for f : R → R the slope on D is f′(0). The tangent bundle of X is Xᴰ with evaluation at zero.
+**Problem.** Under the Kock–Lawvere axiom, every g : D → R has the form g(ε) = g(0) + εd for exactly one d in R. So the tangent bundle Rᴰ of the line is R × R, and evaluation at zero is the first projection.
 
-**How the definition helps.** The axiom gives each g a unique constant a and slope b, and evaluation at zero picks out a = g(0) (our own). Applied to the restriction of f to D, the slope is f′(0) (our own). Evaluation sends every infinitesimal path to its base point.
+**How the definition helps.** The axiom gives each g a unique constant a and slope b, and evaluation at zero picks out a = g(0) (our own). Applied to the restriction of a function f : R → R to D, the slope b defines f′(0) (our own). The same isomorphism R × R → Rᴰ turns evaluation at zero into the first projection (our own).
 
 **nLab:** [Kock-Lawvere axiom](https://ncatlab.org/nlab/show/Kock-Lawvere+axiom), [synthetic differential geometry](https://ncatlab.org/nlab/show/synthetic+differential+geometry). It says: “This linearity condition is what in synthetic differential geometry allows to identify the tangent bundle T X → X of a space X with its fiberwise linearity by simply the internal hom object X<sup>D</sup> → X.”
 
@@ -2250,11 +2250,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 06D22. arXiv math.GN. Level 3: graduate.
 
-**Definition.** A sublocale is dense when its nucleus j fixes the bottom open, j(0) = 0. Every dense sublocale contains the double-negation sublocale, the smallest dense sublocale (our own).
+**Definition.** A sublocale of a locale is given by a nucleus j, a closure operator on the frame of opens that preserves finite meets (our own). The sublocale is dense when j fixes the bottom open, j(0) = 0.
 
 **Problem.** Any intersection of dense sublocales of a locale is dense.
 
-**How the definition helps.** An intersection of sublocales that all contain the double-negation sublocale still contains it, so it is dense (our own).
+**How the definition helps.** Every dense sublocale contains the double-negation sublocale, with nucleus u ↦ ¬¬u, and every sublocale that contains it is dense (our own). So an intersection of dense sublocales still contains it and is dense (our own).
 
 **nLab:** [locale](https://ncatlab.org/nlab/show/locale), [dense subspace](https://ncatlab.org/nlab/show/dense+subspace). It says: “in the pointfree setting arbitrary intersections of dense sublocales are always dense.”
 
@@ -2268,7 +2268,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 06D22. arXiv math.CT, math.GN. Level 3: graduate.
 
-**Definition.** Present a frame by generators U(n,a), read as ‘n goes to a’, for n ∈ ℕ and a ∈ ℝ (our own). The relations say each n goes to exactly one a: for fixed n, the U(n,a) are pairwise disjoint with join one. They also say each a is hit: ⋁ₙ U(n,a) = 1 for each a (our own).
+**Definition.** The locale of surjections ℕ → ℝ has the frame presented by generators U(n,a), read as ‘n goes to a’, for natural n and real a (our own). The relations say each n goes to exactly one a: for fixed n, the U(n,a) are pairwise disjoint with join one. They also say each a is hit: ⋁ₙ U(n,a) = 1 for each a (our own).
 
 **Problem.** The locale of surjections ℕ → ℝ is nontrivial, meaning its top and bottom opens differ, yet it has no points.
 
@@ -2276,7 +2276,7 @@
 
 **Wikipedia:** [Pointless topology](https://en.wikipedia.org/wiki/Pointless_topology). It says: “Of course, there are no such surjective functions ℕ → ℝ, and this is not a spatial locale.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Heine–Borel holds constructively for the locale of real numbers
 
@@ -2302,11 +2302,11 @@
 
 *True by definition.* MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 06D22. arXiv math.GN, math.CT. Level 3: graduate.
 
-**Definition.** A space X is sober if every frame homomorphism from its opens to the two truth values comes from exactly one point x, as ‘the opens containing x’. Equivalently, every completely prime filter of opens, one that contains a member of each union it contains, is the set of opens around exactly one point.
+**Definition.** A frame homomorphism is a map between lattices of open sets that preserves arbitrary joins and finite meets (our own). A space X is sober if every frame homomorphism from its opens to the two truth values comes from exactly one point x. The point x gives the homomorphism that sends an open to true exactly when it contains x.
 
-**Problem.** If Y is sober, every frame homomorphism O(Y) → O(X) is the inverse-image map of exactly one continuous map X → Y.
+**Problem.** Write O(X) for the frame of opens of a space X. If Y is sober, every frame homomorphism h : O(Y) → O(X) is the inverse-image map of exactly one continuous map X → Y.
 
-**How the definition helps.** For each x, the opens V with x ∈ h(V) form a completely prime filter since h preserves joins and finite meets (our own). Sobriety supplies its unique point f(x), giving f⁻¹(V) = h(V) for every open V (our own). This proves continuity and uniqueness (our own).
+**How the definition helps.** For each x in X, the rule that sends V to the truth of x ∈ h(V) is a frame homomorphism from O(Y) to the truth values (our own). Sobriety supplies its unique point f(x), giving f⁻¹(V) = h(V) for every open V (our own). This proves continuity and uniqueness (our own).
 
 **nLab:** [sober topological space](https://ncatlab.org/nlab/show/sober+topological+space). It says: “It means that continuous functions between sober topological spaces are entirely determined by their inverse image functions on the frames of opens, disregarding the underlying sets of points.”
 
@@ -2321,9 +2321,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 06D22, 06E15. arXiv math.GN, math.LO. Level 3: graduate.
 
-**Definition.** A coherent locale has a frame generated under joins by its compact opens, with compact opens closed under finite meets, including the top. Its frame is then the lattice of ideals of its compact opens, so no points are needed (our own). A Stone locale is coherent with a Boolean lattice of compact opens (our own).
+**Definition.** A coherent locale has a frame generated under joins by its compact opens, with compact opens closed under finite meets, including the top. A Stone locale is a coherent locale whose compact opens form a Boolean lattice (our own).
 
-**Problem.** Constructively, coherent locales with coherent maps are dual to bounded distributive lattices with bounded lattice homomorphisms. Stone locales are dual to Boolean algebras.
+**Problem.** Constructively, coherent locales and the maps whose inverse images preserve compact opens are dual to bounded distributive lattices and their homomorphisms. Stone locales are dual to Boolean algebras.
 
 **How the definition helps.** Ideal completion rebuilds the frame from the lattice of compact opens, and the compact elements of an ideal completion are exactly the principal ideals (our own). Neither step chooses points, so no ultrafilter theorem is needed, and restricting to Boolean lattices gives the Stone case (our own).
 
@@ -2339,15 +2339,15 @@
 
 *True by definition. Confidence: medium.* MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 06D22. arXiv math.CT, math.GN. Level 3: graduate.
 
-**Definition.** For each open u of a locale Y, its open sublocale represents the maps g into Y satisfying g\*(u) = 1 (our own).
+**Definition.** For each open u of a locale Y, the open sublocale of u is defined by the maps into it (our own). A locale map g into Y factors through this sublocale, in exactly one way, exactly when its inverse image g\* satisfies g\*(u) = 1 (our own).
 
-**Problem.** For every locale map f and every open u of its target, the pullback of the open sublocale for u corresponds to f\*(u).
+**Problem.** Let f : X → Y be a locale map and u an open of Y. The pullback along f of the open sublocale of u is the open sublocale of f\*(u).
 
-**How the definition helps.** A map g into X factors through the pullback exactly when (f ∘ g)\*(u) = 1 (our own). Since (f ∘ g)\*(u) = g\*(f\*(u)), the pullback represents the open f\*(u) (our own).
+**How the definition helps.** A map g into X factors through the pullback exactly when (f ∘ g)\*(u) = 1 (our own). Since (f ∘ g)\*(u) = g\*(f\*(u)), the pullback has the defining property of the open sublocale of f\*(u) (our own).
 
 **nLab:** [sublocale](https://ncatlab.org/nlab/show/sublocale), [locale](https://ncatlab.org/nlab/show/locale). It says: “is the largest open which agrees with V on U.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Points as maps from the one-point locale make points preserve limits
 
@@ -2363,7 +2363,7 @@
 
 **nLab:** [point of a locale](https://ncatlab.org/nlab/show/point+of+a+locale), [locale](https://ncatlab.org/nlab/show/locale). It says: “A point of X is a continuous map f: 1 → X”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Sublocales given by nuclei make joins of sublocales pointwise meets
 
@@ -2397,7 +2397,7 @@
 
 **nLab:** [Sierpinski space](https://ncatlab.org/nlab/show/Sierpinski+space), [locale](https://ncatlab.org/nlab/show/locale). It says: “The Sierpinski space S is a classifier for open subspaces of a topological space X”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tychonoff's theorem holds for locales without the axiom of choice
 
@@ -2431,7 +2431,7 @@
 
 **Paper or page:** [Stacks Project, Homology, Lemma 12.29.1](https://stacks.math.columbia.edu/tag/015Z). It says: “u transforms injectives into injectives.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Posets that are injective for order embeddings are the complete lattices
 
@@ -2441,7 +2441,7 @@
 
 **Definition.** A poset I is injective for order embeddings if every monotone map A → I extends along every order embedding A → B. An order embedding preserves and reflects order.
 
-**Problem.** A poset is injective relative to order embeddings exactly when it is a complete lattice. Against all monomorphisms, only the one-point poset is injective.
+**Problem.** A poset is injective for order embeddings exactly when it is a complete lattice. If the extension property is asked for all monomorphisms, only the one-point poset is injective.
 
 **How the definition helps.** In a complete lattice, extend a map to b by taking the join of the values at embedded elements below b (our own). Conversely, extending the identity along the embedding into down-sets gives a retraction from a complete lattice, which supplies all joins (our own). Against all monomorphisms, the bijection from two unordered points onto a two-element chain makes any two values equal, and the empty poset forces one value (our own).
 
@@ -2457,17 +2457,17 @@
 
 *True by definition.* MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)), 18A30. arXiv math.CT. Level 3: graduate.
 
-**Definition.** For a tower of abelian groups with maps fₙ : Aₙ₊₁ → Aₙ, R lim is computed by a complex with only two terms: ∏ₙ Aₙ in degrees zero and one. Its differential is ∂(a)ₙ = aₙ − fₙ(aₙ₊₁).
+**Definition.** A tower of abelian groups is a sequence of maps fₙ : Aₙ₊₁ → Aₙ. Define its derived limit R lim as the complex ∏ₙ Aₙ → ∏ₙ Aₙ, placed in degrees zero and one. Its differential is ∂(a)ₙ = aₙ − fₙ(aₙ₊₁).
 
-**Problem.** For every tower of abelian groups, Rᵖlim Aₙ = 0 for all p ≥ 2. So a short exact sequence of towers gives a six-term exact sequence from lim to lim¹ that ends in 0.
+**Problem.** For every tower of abelian groups, the derived functors Rᵖlim Aₙ of the limit vanish for all p ≥ 2. So a short exact sequence of towers gives a six-term exact sequence from lim to lim¹ that ends in 0.
 
-**How the definition helps.** A complex with only two terms has cohomology in only two degrees, so all higher derived limits vanish at once. The six-term sequence is then the long exact sequence, cut off after lim¹ (our own). The work moves into showing that the product complex computes R lim, using that ∂ is onto for injective towers (our own).
+**How the definition helps.** A complex with only two terms has cohomology in only two degrees, so all higher derived limits vanish at once. The six-term sequence is then the long exact sequence, cut off after lim¹ (our own). The work moves into showing that the product complex computes the derived functors of lim, using that ∂ is onto for injective towers (our own).
 
 **nLab:** [lim<sup>1</sup> and Milnor sequences](https://ncatlab.org/nlab/show/lim%5E1+and+Milnor+sequences). It says: “The notation "lim¹" is common notation for the first derived functor R¹lim of the limit functor.”
 
 **Paper or page:** [More Algebra, Lemma 15.87.1.](https://stacks.math.columbia.edu/tag/07KW). It says: “for any (Aₙ) in Ab(N) we have Rᵖlim Aₙ = 0 for p &gt; 1, the object Rlim Aₙ of D(Ab) is represented by the complex ∏ Aₙ → ∏ Aₙ, (xₙ) ↦ (xₙ − fₙ₊₁(xₙ₊₁))”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Acyclic objects compute derived functors as well as injective objects do
 
@@ -2485,7 +2485,7 @@
 
 **Paper or page:** [Derived, Lemma 13.16.7.](https://stacks.math.columbia.edu/tag/015E). It says: “Let A• be a bounded below complex of right F-acyclic objects such that RF is defined at A•. The canonical map F(A•) ⟶ RF(A•) is an isomorphism in D⁺(B), i.e., A• computes RF.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining derived functors as universal δ-functors makes natural maps extend uniquely
 
@@ -2519,7 +2519,7 @@
 
 **Paper or page:** [Stacks Project, Derived, Lemma 13.14.16](https://stacks.math.columbia.edu/tag/05T2). It says: “there is a canonical transformation of functors”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining derived functors universally makes each exact functor its own derived functor
 
@@ -2535,7 +2535,7 @@
 
 **Paper or page:** [Stacks Project, Derived, Lemma 13.16.9](https://stacks.math.columbia.edu/tag/015F). It says: “every complex computes RF, in other words, the canonical map F(K•) → RF(K•) is an isomorphism for all complexes”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining derived limits by a product cone makes the Milnor sequence immediate
 
@@ -2543,15 +2543,15 @@
 
 *True by definition.* MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)), 18G80. arXiv math.KT. Level 3: graduate.
 
-**Definition.** For a countable tower of complexes Kₙ with transition maps fₙ, define its derived limit as Cone(∂)\[−1\], the shifted cone of the difference map ∂(x)ₙ = xₙ − fₙ(xₙ₊₁) on ∏ₙ Kₙ (our own).
+**Definition.** Let Kₙ be a countable tower of complexes with transition maps fₙ : Kₙ₊₁ → Kₙ. The difference map ∂ on ∏ₙ Kₙ is ∂(x)ₙ = xₙ − fₙ(xₙ₊₁) (our own). The derived limit of the tower is Cone(∂)\[−1\], the shifted cone of ∂ (our own).
 
-**Problem.** For a countable tower of complexes of abelian groups, each cohomology group Hᵏ of the derived limit sits in a short exact sequence 0 → lim¹ Hᵏ⁻¹ → Hᵏ → lim Hᵏ → 0. Here lim¹ is the first derived functor of the inverse limit.
+**Problem.** Let K be the derived limit of a countable tower of complexes Kₙ of abelian groups. Then each Hᵏ(K) sits in a short exact sequence 0 → lim¹ Hᵏ⁻¹(Kₙ) → Hᵏ(K) → lim Hᵏ(Kₙ) → 0, where lim¹ is the first derived functor of lim.
 
 **How the definition helps.** The defining triangle gives a long exact sequence, and since products are exact, its other terms are products of cohomology with the difference map between them (our own). That map has kernel lim and cokernel lim¹, which splits the long sequence into these short ones (our own). The work goes into proving that this triangle computes the derived limit from injective resolutions (our own).
 
 **Paper or page:** [Stacks Project, More Algebra, Lemma 15.87.9](https://stacks.math.columbia.edu/tag/07KX). It says: “is a derived limit of the inverse system”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Degreewise split horseshoe resolutions give derived functors long exact sequences
 
@@ -2559,7 +2559,7 @@
 
 *True by definition.* MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)). arXiv math.CT. Level 3: graduate.
 
-**Definition.** A horseshoe resolution of a short exact sequence 0 → A′ → A → A″ → 0 is a short exact sequence of projective resolutions over it that splits in each degree. Its middle term is P′ₙ ⊕ P″ₙ, with the inclusion and the projection as maps.
+**Definition.** Let 0 → A′ → A → A″ → 0 be a short exact sequence. A horseshoe resolution of it is a short exact sequence of projective resolutions of the three terms that splits in each degree. Its middle term in degree n is P′ₙ ⊕ P″ₙ, with the inclusion and the projection as maps.
 
 **Problem.** Let F be additive between abelian categories, with enough projectives in the source. Every short exact sequence induces the long exact sequence of left derived functors ending in L₀F(A″) → 0.
 
@@ -2579,7 +2579,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)), 18A40. arXiv math.CT. Level 3: graduate.
 
-**Definition.** The right derived functor RF is the best approximation of F on derived categories from one side: it comes with a natural map from F to RF, and every other such map from F factors through it uniquely (our own). The left derived functor LG is the best approximation of G from the other side (our own).
+**Definition.** The right derived functor RF is the best approximation of F on derived categories from one side (our own). It comes with a natural map from F to RF, and every other such map from F factors through it uniquely (our own). The left derived functor LG is the best approximation of G from the other side, with a map from LG to G (our own).
 
 **Problem.** Let F and G be additive functors between abelian categories, with G left adjoint to F. If RF : D(A) → D(B) and LG : D(B) → D(A) both exist, then LG is left adjoint to RF.
 
@@ -2587,7 +2587,7 @@
 
 **Paper or page:** [Derived, Lemma 13.30.3.](https://stacks.math.columbia.edu/tag/09T5). It says: “If the derived functors RF : D(A) → D(B) and LG : D(B) → D(A) exist, then RF is a right adjoint to LG.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite cohomological dimension extends derived functors to unbounded complexes
 
@@ -2595,7 +2595,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)), 18G80. arXiv math.CT. Level 3: graduate.
 
-**Definition.** Assume F is left exact and every object embeds in a right F-acyclic object. Then F has finite cohomological dimension when one integer d ≥ 0 bounds all its derived functors: RⁿF(A) = 0 for every object A and every n &gt; d.
+**Definition.** Let F be a left exact functor between abelian categories such that every object embeds in an F-acyclic object, one with no higher derived functors. Then F has finite cohomological dimension if one integer d bounds all its derived functors. That is, RⁿF(A) = 0 for every object A and every n &gt; d.
 
 **Problem.** If F has finite cohomological dimension, then RF exists on the whole unbounded derived category D(A), and every complex of F-acyclic objects computes it. Without the bound, an unbounded complex of acyclic objects can give the wrong answer.
 
@@ -2603,7 +2603,7 @@
 
 **Paper or page:** [Derived, Lemma 13.32.2.](https://stacks.math.columbia.edu/tag/07K7). It says: “there exists an integer n ≥ 0 such that RⁿF = 0, Then RF : D(A) → D(B) exists, any complex consisting of right acyclic objects for F computes RF”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### K-injective complexes give derived functors on unbounded complexes
 
@@ -2611,11 +2611,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)), 18G80, 18G35. arXiv math.CT, math.AC. Level 3: graduate.
 
-**Definition.** A complex I is K-injective if every chain map from an acyclic complex into I is homotopic to zero. So, up to homotopy, maps into I cannot see acyclic complexes, and they already are maps in the derived category (our own).
+**Definition.** A complex I is K-injective if every chain map from an acyclic complex into I is homotopic to zero. An acyclic complex is one with zero cohomology (our own).
 
 **Problem.** In a Grothendieck abelian category, every complex, bounded or not, has a K-injective resolution. So right derived functors such as RHom and derived pushforward exist on the whole unbounded derived category.
 
-**How the definition helps.** Because maps into a K-injective complex already compute derived-category maps, applying a functor to a K-injective replacement gives its right derived functor (our own). The K-injective resolution theorem for Grothendieck abelian categories supplies such a replacement for every complex (our own).
+**How the definition helps.** Maps into a K-injective complex cannot see acyclic complexes, so up to homotopy they already are the maps in the derived category (our own). Hence applying a functor to a K-injective replacement gives its right derived functor (our own). The K-injective resolution theorem for Grothendieck abelian categories supplies such a replacement for every complex (our own).
 
 **Paper or page:** [Stacks Project, Derived, Lemma 13.31.7](https://stacks.math.columbia.edu/tag/070K), [Stacks Project, Injectives, Theorem 19.12.6](https://stacks.math.columbia.edu/tag/079P). It says: “Assume every complex has a quasi-isomorphism towards a K-injective complex. Then any exact functor F : K(𝒜) → 𝒟′ of triangulated categories has a right derived functor RF : D(𝒜) ⟶ 𝒟′”
 
@@ -2630,7 +2630,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)), 18G35, 18G05. arXiv math.KT, math.CT. Level 3: graduate.
 
-**Definition.** A chain complex in degrees n ≥ 0 is degreewise projective when each term is projective: every map from it into the target of an epimorphism lifts through that epimorphism. So a map from a term into the cycles of an exact complex can always be lifted back one degree along the differential (our own).
+**Definition.** An object P is projective if every map from P to the target of an epimorphism lifts through that epimorphism. A chain complex in degrees n ≥ 0 is degreewise projective when each of its terms is projective.
 
 **Problem.** Every chain map, in non-negative degrees, from a degreewise projective complex into an exact complex is null-homotopic. So projective resolutions are unique up to chain homotopy.
 
@@ -2648,11 +2648,11 @@
 
 *Rules out counterexamples.* MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)). arXiv math.CT. Level 3: graduate.
 
-**Definition.** An injective resolution of X is an exact sequence 0 → X → I⁰ → I¹ → ⋯ whose terms are injective, meaning Hom(−, Iⁿ) keeps short exact sequences exact. Any two injective resolutions of X are then linked by homotopy equivalences over X that are unique up to homotopy (our own).
+**Definition.** An object I is injective if Hom(−, I) keeps short exact sequences exact. An injective resolution of X is an exact sequence 0 → X → I⁰ → I¹ → ⋯ whose terms Iⁿ are injective.
 
 **Problem.** For a left exact additive functor F, any two injective resolutions I• of X give canonically isomorphic groups Hⁱ(F(I•)), the right derived functors RⁱF(X). Arbitrary resolutions can give different groups.
 
-**How the definition helps.** The additive functor F keeps homotopies, so it turns the homotopy equivalences between two injective resolutions into canonical isomorphisms on cohomology (our own). The resolution of ℤ/2 by itself gives H¹ = 0 for Hom(ℤ/2,−) (our own). The injective resolution ℚ/ℤ → ℚ/ℤ by multiplication by 2 gives H¹ = ℤ/2 instead (our own).
+**How the definition helps.** Injective terms let any two resolutions of X be compared: they are linked by homotopy equivalences over X, unique up to homotopy (our own). The additive functor F keeps homotopies, so it turns these homotopy equivalences into canonical isomorphisms on cohomology (our own). The resolution of ℤ/2 by itself gives H¹ = 0 for Hom(ℤ/2,−) (our own). The injective resolution ℚ/ℤ → ℚ/ℤ by multiplication by 2 gives H¹ = ℤ/2 instead (our own).
 
 **Wikipedia:** [Derived functor](https://en.wikipedia.org/wiki/Derived_functor). It says: “various things have to be checked: the result does not depend on the given injective resolution of X, and any morphism X → Y naturally yields a morphism RⁱF(X) → RⁱF(Y), so that we indeed obtain a functor.”
 
@@ -2674,7 +2674,7 @@
 
 **Wikipedia:** [Ext functor](https://en.wikipedia.org/wiki/Ext_functor). It says: “which is simply the composition of morphisms in the derived category.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining flatness by vanishing Tor makes flat modules closed under extensions
 
@@ -2684,13 +2684,13 @@
 
 **Definition.** A left R-module M is flat exactly when Tor₁ᴿ(X,M) vanishes for every right R-module X (our own).
 
-**Problem.** Let 0 → A → B → C → 0 be a short exact sequence of modules with C flat. Then A is flat if and only if B is flat. If A and B are flat, C need not be flat.
+**Problem.** Let 0 → A → B → C → 0 be a short exact sequence of modules. If C is flat, then A is flat exactly when B is flat, but flat A and B do not force C to be flat.
 
 **How the definition helps.** Flatness of C kills Tor₂(X,C) and Tor₁(X,C), so the long exact sequence makes Tor₁(X,A) → Tor₁(X,B) an isomorphism for every X (our own). So A is flat exactly when B is flat (our own). For the last claim, multiplication by 2 embeds ℤ in ℤ with the nonflat quotient ℤ/2 (our own).
 
 **Wikipedia:** [Flat module](https://en.wikipedia.org/wiki/Flat_module). It says: “If A and C are flat, then so is B. Also, if B and C are flat, then so is A. If A and B are flat, C need not be flat in general.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining Tor with both inputs resolved makes Tor symmetric
 
@@ -2698,15 +2698,15 @@
 
 *True by definition. Confidence: medium.* MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 13D07. arXiv math.KT. Level 3: graduate.
 
-**Definition.** Over a commutative ring, define Torₙ(M,N) by resolving both inputs: take projective resolutions P → M and Q → N in degrees ≥ 0, and take Hₙ of the total complex of P ⊗ Q (our own).
+**Definition.** Over a commutative ring, take projective resolutions P → M and Q → N in degrees ≥ 0. Define Torₙ(M,N) as the n-th homology of the total complex of the double complex P ⊗ Q (our own).
 
 **Problem.** Over a commutative ring, Torₙ(M, N) and Torₙ(N, M) are naturally isomorphic for every n.
 
-**How the definition helps.** Swapping the tensor factors, with the sign (−1)ᵖᑫ on Pₚ ⊗ Q<sub>q</sub>, is an isomorphism of total complexes from P ⊗ Q to Q ⊗ P, so the two-sided definition is symmetric (our own). The remaining work is to show that this Tor agrees with Tor from resolving one input alone (our own).
+**How the definition helps.** Swapping the tensor factors, with the sign (−1)ᵖᑫ on Pₚ ⊗ Q<sub>q</sub>, is an isomorphism from the total complex of P ⊗ Q to that of Q ⊗ P (our own). So the two-sided definition is symmetric (our own). The remaining work is to show that this Tor agrees with Tor from resolving one input alone (our own).
 
 **nLab:** [Tor](https://ncatlab.org/nlab/show/Tor). It says: “the total complex of the degreewise tensor product of modules double complex”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Derived tensor products give a Künneth spectral sequence over any ring
 
@@ -2714,7 +2714,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 18G40, 55U25. arXiv math.AC, math.CT. Level 3: graduate.
 
-**Definition.** The derived tensor product K ⊗ᴸ L is the tensor product taken after replacing K by a flat resolution: choose a quasi-isomorphism P → K from a bounded-above complex of flat modules and use P ⊗ L (our own). So it needs no freeness of K or L.
+**Definition.** The derived tensor product K ⊗ᴸ L is the tensor product taken after replacing K by a flat resolution (our own). That is, choose a quasi-isomorphism P → K from a bounded-above complex P of flat modules, and set K ⊗ᴸ L = P ⊗ L (our own). A quasi-isomorphism is a chain map that induces isomorphisms on cohomology (our own).
 
 **Problem.** For bounded complexes K and L of right and left modules over any ring, the Künneth spectral sequence with E₂ᵖᑫ = ⊕ᵢ₊ⱼ₌q Tor₋ₚ(HⁱK, HʲL) converges to Hᵖ⁺ᑫ(K ⊗ᴸ L). Over a principal ideal domain, only two columns can be nonzero, and they give the Künneth short exact sequence.
 
@@ -2724,7 +2724,7 @@
 
 **Paper or page:** [More Algebra, Lemma 15.64.4.](https://stacks.math.columbia.edu/tag/0H7Z). It says: “Let R be a ring. Let K and L be objects of Dᵇ(R). There exists a bigraded bounded spectral sequence”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Hereditary rings make the Künneth theorem a short exact sequence
 
@@ -2732,17 +2732,17 @@
 
 *Rules out counterexamples.* MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 55U25. arXiv math.AC, math.AT. Level 3: graduate.
 
-**Definition.** A ring is hereditary, as ℤ and every Dedekind domain are, when every submodule of a projective module is projective. So every module has a projective resolution of length at most 1, Torₙ vanishes for n ≥ 2, and the boundaries and cycles of a complex of projectives are projective.
+**Definition.** A ring is hereditary when every submodule of a projective module is projective. Examples are ℤ and every Dedekind domain.
 
 **Problem.** Over a commutative hereditary ring, for a complex C of projectives and any complex D, the sequence 0 → ⊕ᵢ₊ⱼ₌ₙ Hᵢ(C)⊗Hⱼ(D) → Hₙ(C⊗D) → ⊕ᵢ₊ₖ₌ₙ₋₁ Tor₁(Hᵢ(C),Hₖ(D)) → 0 is exact. Over ℤ/4, which is not hereditary, it can fail.
 
-**How the definition helps.** Projective boundaries split each map Cᵢ → Bᵢ₋₁, so C breaks into shifted length-one projective resolutions of its homology, and tensoring each piece with D gives the two outer terms (our own). Over ℤ/4, the resolution ⋯ →² ℤ/4 →² ℤ/4 of ℤ/2, tensored with ℤ/2, has H₂ = ℤ/2 (our own). Both outer terms vanish in degree 2 (our own).
+**How the definition helps.** Over a hereditary ring, the boundaries Bᵢ and cycles Zᵢ of a complex C of projectives are submodules of projectives, so they are projective. Projective boundaries split each map Cᵢ → Bᵢ₋₁, so C breaks into shifted length-one projective resolutions Bᵢ → Zᵢ of its homology (our own). Tensoring each piece with D gives the two outer terms (our own). Over ℤ/4, the resolution ⋯ →² ℤ/4 →² ℤ/4 of ℤ/2, tensored with ℤ/2, has H₂ = ℤ/2, though both outer terms vanish in degree 2 (our own).
 
 **nLab:** [Künneth theorem](https://ncatlab.org/nlab/show/K%C3%BCnneth+theorem). It says: “For R a principal ideal domain, given a chain complex C• ∈ Ch•(R Mod) of free modules over R and given any other chain complex C′• ∈ Ch•(R Mod), then for each n ∈ ℕ”
 
 **Wikipedia:** [Hereditary ring](https://en.wikipedia.org/wiki/Hereditary_ring). It says: “The ring R is left hereditary if and only if all left modules have projective resolutions of length at most 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Identifying extensions with Ext¹ makes the Baer sum a group law
 
@@ -2750,7 +2750,7 @@
 
 *True by definition.* MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)). arXiv math.CT. Level 3: graduate.
 
-**Definition.** The Baer sum of two extensions 0 → B → Eᵢ → A → 0 adds them termwise: take E₁ ⊕ E₂, pull back along the diagonal A → A ⊕ A, then push out along addition B ⊕ B → B (our own). Two extensions count as equal when an isomorphism of middle terms fixes A and B (our own).
+**Definition.** Extensions of A by B, short exact sequences 0 → B → E → A → 0, are taken up to isomorphisms of E fixing A and B (our own). The Baer sum of E₁ and E₂ starts from E₁ ⊕ E₂, which is an extension of A ⊕ A by B ⊕ B (our own). Pull it back along the diagonal A → A ⊕ A, then push it out along addition B ⊕ B → B (our own).
 
 **Problem.** Equivalence classes of extensions of A by B form an abelian group under Baer sum. The split extension is the zero, and negating the map B → E gives the inverse.
 
@@ -2771,17 +2771,17 @@
 
 *Rules out counterexamples.* MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 55U20. arXiv math.CT, math.AT. Level 3: graduate.
 
-**Definition.** A chain complex of abelian groups is free when each chain group is free abelian. Then its boundaries and cycles are free too, so 0 → Bₙ₋₁ → Zₙ₋₁ → Hₙ₋₁(C) → 0 is a free resolution of the homology (our own).
+**Definition.** A chain complex of abelian groups is free when each chain group is a free abelian group.
 
-**Problem.** For a free chain complex C and an abelian group A, the sequence 0 → Hₙ(C) ⊗ A → Hₙ(C ⊗ A) → Tor₁(Hₙ₋₁(C),A) → 0 is exact and natural, and it splits, though not naturally. For complexes that are not free it can fail.
+**Problem.** For a free chain complex C and an abelian group A, there is a natural short exact sequence 0 → Hₙ(C)⊗A → Hₙ(C⊗A) → Tor₁(Hₙ₋₁(C),A) → 0. It splits, though not naturally, and it can fail for complexes that are not free.
 
-**How the definition helps.** Free boundaries split Cₙ → Bₙ₋₁, so tensoring with A keeps 0 → Zₙ → Cₙ → Bₙ₋₁ → 0 exact, and its long exact sequence yields the tensor term and the Tor₁ term of the free resolution (our own). For C equal to ℤ/2 in degree 0 and A = ℤ/2, H₁(C ⊗ A) = 0 but Tor₁(ℤ/2, ℤ/2) = ℤ/2 (our own).
+**How the definition helps.** Subgroups of free abelian groups are free, so 0 → Bₙ₋₁ → Zₙ₋₁ → Hₙ₋₁(C) → 0 is a free resolution of the homology by boundaries and cycles (our own). Free boundaries split Cₙ → Bₙ₋₁, so tensoring with A keeps 0 → Zₙ → Cₙ → Bₙ₋₁ → 0 exact (our own). Its long exact sequence yields the tensor term and the Tor₁ term of the free resolution (our own). For C equal to ℤ/2 in degree 0 and A = ℤ/2, H₁(C⊗A) = 0 but Tor₁(ℤ/2, ℤ/2) = ℤ/2 (our own).
 
 **nLab:** [universal coefficient theorem](https://ncatlab.org/nlab/show/universal+coefficient+theorem). It says: “as a projective resolution of Hₙ(C•). Therefore by definition of Tor the group Tor₁(Hₙ(C•), A) is the chain homology in degree 1 of”
 
 **Wikipedia:** [Universal coefficient theorem](https://en.wikipedia.org/wiki/Universal_coefficient_theorem). It says: “The usual proof of this result is a pure piece of homological algebra about chain complexes of free abelian groups.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Splicing Yoneda extensions makes vanishing of one Ext propagate upward
 
@@ -2789,15 +2789,15 @@
 
 *True by definition.* MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)). arXiv math.CT. Level 3: graduate.
 
-**Definition.** For i ≥ 1, a Yoneda i-extension is an exact sequence 0 → A → E₁ → ⋯ → Eᵢ → B → 0, taken up to zigzags of chain maps fixing A and B. Their product splices one sequence onto another, so cutting a long sequence at a middle image writes it as a product of shorter ones (our own).
+**Definition.** For i ≥ 1, a Yoneda i-extension is an exact sequence 0 → A → E₁ → ⋯ → Eᵢ → B → 0. Two of them give the same class in Extⁱ(B,A) when a zigzag of chain maps fixing A and B joins them. The Yoneda product splices one sequence onto another at their common end (our own).
 
 **Problem.** In an abelian category, suppose Extᵖ(B,A) vanishes for every pair of objects A,B at some fixed degree p ≥ 0. Then Extⁱ(B,A) vanishes for every such pair and every i ≥ p.
 
-**How the definition helps.** For i &gt; p ≥ 1, cut a representative at an intermediate image to write its class as a product with a factor in Extᵖ, which is zero, so the class is zero (our own). For p = 0 the hypothesis kills every identity morphism, so every object is zero (our own).
+**How the definition helps.** Cutting a long sequence at a middle image writes it as a product of two shorter ones (our own). For i &gt; p ≥ 1, this writes each class in Extⁱ as a product with a factor in Extᵖ, which is zero (our own). For p = 0 the hypothesis kills every identity morphism, so every object is zero (our own).
 
 **Paper or page:** [Derived, Lemma 13.27.8.](https://stacks.math.columbia.edu/tag/0EWW). It says: “If Extᵖ<sub>A</sub>(B, A) = 0 for any pair of objects A, B of A, then Extⁱ<sub>A</sub>(B, A) = 0 for i ≥ p and any pair of objects A, B of A.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Ext group lets cohomology be computed from homology
 
@@ -2805,11 +2805,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 55U20, 55N10. arXiv math.CT, math.AT. Level 3: graduate.
 
-**Definition.** For abelian groups H and A, Ext¹(H, A) counts maps on relations that do not extend to generators: choose a free resolution 0 → F₁ → F₀ → H → 0 and take the cokernel of Hom(F₀, A) → Hom(F₁, A). It is zero for free H and Ext¹(ℤ/m, ℤ) = ℤ/m, so for finitely generated H, Ext¹(H, ℤ) is the torsion of H (our own).
+**Definition.** For abelian groups H and A, choose a free resolution 0 → F₁ → F₀ → H → 0. Then Ext¹(H, A) is the cokernel of the restriction map Hom(F₀, A) → Hom(F₁, A). It measures the maps on the relations F₁ that do not extend to the generators F₀.
 
-**Problem.** For every space X and abelian group A, Hⁿ(X;A) ≅ Hom(Hₙ(X),A) ⊕ Ext¹(Hₙ₋₁(X),A) nonnaturally. For a finite CW complex, integral Hⁿ is isomorphic to ℤ of rank βₙ plus the torsion subgroup of Hₙ₋₁.
+**Problem.** For every space X and abelian group A, Hⁿ(X;A) ≅ Hom(Hₙ(X),A) ⊕ Ext¹(Hₙ₋₁(X),A) nonnaturally. For a finite CW complex, Hⁿ(X;ℤ) is the sum of a free abelian group of rank βₙ, the rank of Hₙ(X), and the torsion subgroup of Hₙ₋₁(X).
 
-**How the definition helps.** Evaluating cochains on cycles gives the Hom term, and the free resolution Bₙ₋₁ → Zₙ₋₁ of Hₙ₋₁ gives the Ext¹ term as the kernel (our own). Free boundaries split the chain groups, so the sequence splits, though not naturally (our own). For finitely generated homology, Hom(−, ℤ) keeps the free part and Ext¹(−, ℤ) the torsion, which gives the integral formula (our own).
+**How the definition helps.** Evaluating cochains on cycles gives the Hom term, and the free resolution Bₙ₋₁ → Zₙ₋₁ of Hₙ₋₁ gives the Ext¹ term as the kernel (our own). Free boundaries split the chain groups, so the sequence splits, though not naturally (our own). For finitely generated homology, Hom(−, ℤ) keeps the free part, and Ext¹(−, ℤ) keeps the torsion because Ext¹(ℤ, ℤ) = 0 and Ext¹(ℤ/m, ℤ) = ℤ/m (our own).
 
 **nLab:** [universal coefficient theorem](https://ncatlab.org/nlab/show/universal+coefficient+theorem). It says: “If the coefficients are not a field but an arbitrary abelian group, then this relationship receives a correction by an Ext-group.”
 
@@ -2825,15 +2825,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 18G80. arXiv math.CT. Level 3: graduate.
 
-**Definition.** An abelian category is hereditary when Ext²(B, A) = 0 for all objects A and B, as for modules over a principal ideal domain or coherent sheaves on a smooth projective curve. Then all higher Ext groups vanish too, so no class of degree 2 or more can glue cohomology objects of different degrees together (our own).
+**Definition.** An abelian category is hereditary when Ext²(B, A) = 0 for all objects A and B. Examples are the modules over a principal ideal domain and the coherent sheaves on a smooth projective curve.
 
 **Problem.** In a hereditary abelian category, each bounded complex K is isomorphic in the derived category to ⊕ᵢ Hⁱ(K)\[−i\].
 
-**How the definition helps.** In the truncation triangle that splits off the top cohomology, the joining map has components in Ext groups of degree at least 2, so it is zero and the triangle splits (our own). Splicing Yoneda extensions passes the Ext² vanishing to every higher degree, and induction on the length of K handles the lower part (our own).
+**How the definition helps.** Splicing Yoneda extensions passes the vanishing of Ext² to every higher degree (our own). In the truncation triangle that splits off the top cohomology of K, the joining map has components in Ext groups of degree at least 2 (our own). So the joining map is zero and the triangle splits (our own). Induction on the length of K handles the lower part (our own).
 
 **Paper or page:** [Derived, Lemma 13.27.10.](https://stacks.math.columbia.edu/tag/0EWX). It says: “Assume Ext²<sub>A</sub>(B, A) = 0 for any pair of objects A, B of A. Then any object K of Dᵇ(A) is isomorphic to the direct sum of its cohomologies: K ≅ ⊕ Hⁱ(K)\[−i\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Vanishing on injectives makes Ext the same whichever variable is resolved
 
@@ -2841,11 +2841,11 @@
 
 *True by definition.* MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 18G10. arXiv math.CT. Level 3: graduate.
 
-**Definition.** In an abelian category with enough injectives, a cohomological δ-functor Tⁿ extending F, a family with long exact sequences and T⁰ = F, is the right derived functor of F whenever Tⁿ(I) = 0 for every injective I and n &gt; 0. The identification is unique once fixed in degree zero.
+**Definition.** A cohomological δ-functor is a family of functors Tⁿ, n ≥ 0, that turns each short exact sequence into a long exact sequence. It vanishes on injectives if Tⁿ(I) = 0 for every injective object I and every n &gt; 0.
 
 **Problem.** For modules A and B, let P → A be a projective resolution and B → I an injective resolution. Then Hⁿ(Hom(P, B)) ≅ Hⁿ(Hom(A, I)) for all n, so both give Extⁿ(A, B).
 
-**How the definition helps.** Both computations are δ-functors in B that start with Hom(A, B) and vanish on injective B in positive degrees, so the criterion identifies both with Ext (our own). For Hⁿ(Hom(P, −)) this uses that each Hom(Pᵢ, −) is exact, and that Hom(−, I) is exact for injective I (our own).
+**How the definition helps.** Both computations are cohomological δ-functors in B that start with Hom(A, B) and vanish on injectives (our own). With enough injectives, such a δ-functor is the right derived functor of its degree-zero part, so both are Ext. For Hⁿ(Hom(P, −)) this uses that each Hom(Pᵢ, −) is exact, and that Hom(−, I) is exact for injective I (our own).
 
 **nLab:** [Ext](https://ncatlab.org/nlab/show/Ext). It says: “If they exist, the classical right derived functors of either functor agree”
 
@@ -2857,11 +2857,11 @@
 
 ### Yoneda's definition lets every exact functor act on Ext
 
-**Remember:** Apply the functor to the whole exact sequence; that is the map.
+**Remember:** Apply the functor to the whole exact sequence, and that is the map.
 
 *True by definition.* MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)). arXiv math.CT. Level 3: graduate.
 
-**Definition.** For i ≥ 1, Yoneda Extⁱ(B,A) consists of exact sequences 0 → A → E₁ → ⋯ → Eᵢ → B → 0, identified along zigzags of chain maps fixing A and B (our own). Classes are added by Baer sum, which uses only direct sums, pullbacks and pushouts (our own).
+**Definition.** For i ≥ 1, an element of Yoneda Extⁱ(B,A) is an exact sequence 0 → A → E₁ → ⋯ → Eᵢ → B → 0 (our own). Two sequences are identified when a zigzag of chain maps fixing A and B joins them (our own). Classes are added by Baer sum, which uses only direct sums, pullbacks and pushouts (our own).
 
 **Problem.** Every exact functor F between abelian categories induces a homomorphism Ext¹(B, A) → Ext¹(F(B), F(A)) that sends an extension E to F(E). The same rule works for Yoneda's higher Ext groups.
 
@@ -2869,7 +2869,7 @@
 
 **Paper or page:** [Homology, Lemma 12.7.3.](https://stacks.math.columbia.edu/tag/010O). It says: “Let F : A → B be an exact functor. For every pair of objects A, B of A the functor F induces an abelian group homomorphism Ext<sub>A</sub>(B, A) ⟶ Ext<sub>B</sub>(F(B), F(A)) which maps the extension E to F(E).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Yoneda's extension classes define Ext in abelian categories without projectives
 
@@ -2877,7 +2877,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)). arXiv math.CT, math.RA. Level 3: graduate.
 
-**Definition.** For n ≥ 1, Yoneda Extⁿ(A,B) is the set of exact sequences 0 → B → E₁ → ⋯ → Eₙ → A → 0, identified along zigzags of chain maps fixing A and B, with Baer sum as addition (our own). It uses only exact sequences, never projectives or injectives.
+**Definition.** For n ≥ 1, an element of Yoneda Extⁿ(A,B) is an exact sequence 0 → B → E₁ → ⋯ → Eₙ → A → 0 (our own). Two sequences are identified when a zigzag of chain maps fixing A and B joins them, and Baer sum is the addition (our own). The definition uses only exact sequences, never projectives or injectives.
 
 **Problem.** In any essentially small abelian category, Yoneda Ext groups exist, and Ext¹(A,B) classifies extensions of A by B with split extensions representing zero. With enough projectives or injectives, these groups agree with Ext computed by resolutions.
 
@@ -2895,15 +2895,15 @@
 
 *True by definition.* MSC 18G20 (Homological dimension (category-theoretic aspects)), 16E10. arXiv math.RA, math.CT. Level 3: graduate.
 
-**Definition.** The global dimension of an abelian category is the largest degree i ≥ 0 in which some Ext group is nonzero: the supremum of i with Extⁱ(M,N) ≠ 0 for some objects M and N, possibly infinity. This definition does not prefer either variable of Ext.
+**Definition.** The global dimension of an abelian category is the largest degree in which some Ext group is nonzero. Precisely, it is the supremum of the i ≥ 0 with Extⁱ(M,N) ≠ 0 for some objects M and N, possibly infinity. This definition does not prefer either variable of Ext.
 
-**Problem.** In an abelian category with enough projectives and enough injectives, the supremum of the projective dimensions equals the supremum of the injective dimensions. Both equal the global dimension, and C and its opposite category have the same global dimension.
+**Problem.** In an abelian category with enough projectives and enough injectives, the supremum of the projective dimensions equals the supremum of the injective dimensions. Both equal the global dimension, and the category and its opposite category have the same global dimension.
 
-**How the definition helps.** Each one-sided supremum equals the Ext supremum, because M has projective dimension at most n exactly when Extⁿ⁺¹(M,−) = 0, and dually for injective dimension (our own summary). The Ext definition treats both variables alike, so it is unchanged when arrows are reversed. The work is the dimension-shifting lemma behind the first sentence.
+**How the definition helps.** Each one-sided supremum equals the Ext supremum (our own). The reason is that M has projective dimension at most n exactly when Extⁿ⁺¹(M,−) = 0, and dually for injective dimension (our own). The Ext definition treats both variables alike, so it is unchanged when arrows are reversed. The work is the dimension-shifting lemma behind the second sentence.
 
 **nLab:** [projective dimension](https://ncatlab.org/nlab/show/projective+dimension). It says: “More generally, a global dimension of an abelian category C may be defined as gl.dim(C) := sup{ i ≥ 0 \| ∃ M,N ∈ C, Extⁱ(M,N) ≠ 0}”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining projective dimension by Ext makes it drop on direct summands
 
@@ -2911,7 +2911,7 @@
 
 *True by definition. Confidence: medium.* MSC 18G20 (Homological dimension (category-theoretic aspects)), 16E10. arXiv math.KT. Level 3: graduate.
 
-**Definition.** The projective dimension of M is the least n ≥ 0 such that Extᵏ(M, N) = 0 for all modules N and all k &gt; n, or infinity if there is none. It equals the length of a shortest projective resolution of M.
+**Definition.** The projective dimension of a module M is the least n ≥ 0 with Extᵏ(M,N) = 0 for all modules N and all k &gt; n. It is infinity if no such n exists. It equals the length of a shortest projective resolution of M.
 
 **Problem.** A direct summand of a module has projective dimension at most that of the module.
 
@@ -2919,7 +2919,7 @@
 
 **nLab:** [projective dimension](https://ncatlab.org/nlab/show/projective+dimension). It says: “its projective dimension pd(M) is the minimal integer n (if it exists) such that there is a resolution of M”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining cotorsion pairs by Ext¹ makes both classes closed under extensions
 
@@ -2945,7 +2945,7 @@
 
 *True by definition.* MSC 18G25 (Relative homological algebra, projective classes (category-theoretic aspects)), 16D40. arXiv math.RA, math.CT. Level 3: graduate.
 
-**Definition.** A 𝒞-cover of M is a map φ : C → M from a module C in 𝒞 through which every map from a module in 𝒞 to M factors. It must also be minimal: every endomorphism f of C with φf = φ is an automorphism.
+**Definition.** A 𝒞-cover of a module M is a map φ : C → M with C in the class 𝒞 of modules and two properties. First, every map from a module in 𝒞 to M factors through φ. Second, φ is minimal: every endomorphism f of C with φf = φ is an automorphism.
 
 **Problem.** If a module M has a 𝒞-cover, it is unique up to an isomorphism over M. In particular, the flat cover of a module is unique up to isomorphism.
 
@@ -2963,9 +2963,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G31 (Simplicial modules and Dold-Kan correspondence), 18N50. arXiv math.CT, math.AT. Level 3: graduate.
 
-**Definition.** A simplicial homotopy between maps a, b : U → V is one map from the cylinder U ⊗ Δ\[1\] to V that restricts to a and b at the two ends. In degree n the cylinder is a direct sum of copies of Uₙ, one for each n-simplex of Δ\[1\] (our own).
+**Definition.** The cylinder U ⊗ Δ\[1\] on a simplicial object U has in degree n one copy of Uₙ for each n-simplex of Δ\[1\] (our own). Let a, b : U → V be maps of simplicial objects. A simplicial homotopy between them is a map from the cylinder to V that restricts to a and b at the two ends.
 
-**Problem.** In an abelian category, two maps a, b of simplicial objects are homotopic exactly when N(a) and N(b) are chain homotopic. So Dold–Kan identifies simplicial homotopy classes of maps with chain homotopy classes.
+**Problem.** In an abelian category, two maps a, b of simplicial objects are homotopic exactly when the maps N(a), N(b) of normalized chain complexes are chain homotopic. So Dold–Kan identifies simplicial homotopy classes of maps with chain homotopy classes.
 
 **How the definition helps.** The simplicial cylinder encodes both endpoint maps in one morphism (our own). The Dold–Kan homotopy comparison theorem identifies existence of such a morphism with chain homotopy after normalization (our own).
 
@@ -2981,11 +2981,11 @@
 
 *True by definition.* MSC 18G31 (Simplicial modules and Dold-Kan correspondence), 55U15. arXiv math.KT, math.AT. Level 3: graduate.
 
-**Definition.** Normalization sends a simplicial abelian group A to the chain complex with NₙA = ⋂₁≤ᵢ≤ₙ ker(dᵢ) and differential d₀. By Dold–Kan it is an equivalence of categories onto chain complexes in degrees ≥ 0 (our own).
+**Definition.** Normalization sends a simplicial abelian group A to the chain complex N A with NₙA = ⋂₁≤ᵢ≤ₙ ker(dᵢ) and differential d₀. Here the dᵢ are the face maps of A.
 
 **Problem.** Normalization sends short exact sequences of simplicial abelian groups to short exact sequences of chain complexes.
 
-**How the definition helps.** An equivalence of abelian categories preserves kernels and cokernels, so it sends short exact sequences to short exact sequences (our own). From the kernel formula alone, preservation of cokernels is not obvious (our own). The work is the Dold–Kan theorem itself (our own).
+**How the definition helps.** By the Dold–Kan theorem, normalization is an equivalence of categories onto chain complexes in degrees ≥ 0 (our own). An equivalence of abelian categories preserves kernels and cokernels, so it sends short exact sequences to short exact sequences (our own). From the kernel formula alone, preservation of cokernels is not obvious (our own). The work is the Dold–Kan theorem itself (our own).
 
 **nLab:** [Dold-Kan correspondence](https://ncatlab.org/nlab/show/Dold-Kan+correspondence). It says: “The Dold–Kan correspondence asserts there is an equivalence of categories between abelian simplicial groups and connective chain complexes of abelian groups.”
 
@@ -2999,7 +2999,7 @@
 
 *True by definition.* MSC 18G31 (Simplicial modules and Dold-Kan correspondence), 55P20. arXiv math.AT, math.CT. Level 3: graduate.
 
-**Definition.** For an abelian group A and n ≥ 1, apply Γ, the inverse of the Dold–Kan normalization functor, to the complex with A in degree n and zero elsewhere. The homotopy groups of the resulting simplicial abelian group are the homology groups of that complex (our own).
+**Definition.** Let Γ be the inverse of the Dold–Kan normalization functor, from chain complexes in degrees ≥ 0 to simplicial abelian groups. For an abelian group A and n ≥ 1, write A\[n\] for the complex with A in degree n and zero elsewhere. The Eilenberg–MacLane object of A in degree n is defined as the simplicial abelian group Γ(A\[n\]).
 
 **Problem.** For every abelian group A and n ≥ 1, Γ(A\[n\]) is connected and Kan, with πₙ ≅ A and all other positive homotopy groups trivial. Its realization is a K(A,n).
 
@@ -3020,7 +3020,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G31 (Simplicial modules and Dold-Kan correspondence), 18M05. arXiv math.CT, math.AT. Level 3: graduate.
 
-**Definition.** Normalized chains are lax symmetric monoidal: a unit map and natural shuffle chain maps N(A) ⊗ N(B) → N(A ⊗ B) compare tensor products of chain complexes with tensor products of simplicial abelian groups. These maps respect associativity, units and symmetry (our own).
+**Definition.** A functor N is lax symmetric monoidal if it comes with a unit map and natural maps N(A) ⊗ N(B) → N(A ⊗ B). These maps must respect associativity, units and symmetry (our own). The normalized chains functor N on simplicial abelian groups is lax symmetric monoidal, with the shuffle maps as natural maps (our own).
 
 **Problem.** For a simplicial ring R, the normalized complex N(R) is a differential graded ring, and the homotopy groups π∗(R) form a graded ring. If R is commutative, N(R) and π∗(R) are graded-commutative.
 
@@ -3028,7 +3028,7 @@
 
 **nLab:** [monoidal Dold-Kan correspondence](https://ncatlab.org/nlab/show/monoidal+Dold-Kan+correspondence). It says: “The two functors in the Dold-Kan correspondence individually respect these monoidal structures, in the sense that they are lax monoidal functors (but not strong monoidal functors”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Splitting off degenerate simplices lets homology use only nondegenerate simplices
 
@@ -3040,7 +3040,7 @@
 
 **Problem.** For every simplicial abelian group A, the quotient map C A → C A / D A is a chain homotopy equivalence. So the homology of a simplicial set can be computed from the free complex on its nondegenerate simplices.
 
-**How the definition helps.** Since C A = N A ⊕ D A, the quotient map is a homotopy equivalence exactly when D A is contractible, which is the Eilenberg–Mac Lane theorem. For a simplicial set X, the quotient of ℤ\[X\] by its degenerate part is free on the nondegenerate simplices (our own). So the standard n-simplex, which has infinitely many degenerate simplices, gets a finite chain complex.
+**How the definition helps.** The complex C A splits as a direct sum of D A and a complement, so the quotient map is a homotopy equivalence exactly when D A is contractible. That D A is contractible is the Eilenberg–Mac Lane theorem. For a simplicial set X, the quotient of ℤ\[X\] by its degenerate part is free on the nondegenerate simplices (our own). So the standard n-simplex, which has infinitely many degenerate simplices, gets a finite chain complex.
 
 **nLab:** [Moore complex](https://ncatlab.org/nlab/show/Moore+complex). It says: “i.e. the complex D•(X) is null-homotopic (a contractible chain complex).”
 
@@ -3056,7 +3056,7 @@
 
 *True by definition.* MSC 18G31 (Simplicial modules and Dold-Kan correspondence), 55U10. arXiv math.AT, math.CT. Level 3: graduate.
 
-**Definition.** The Moore complex of a simplicial abelian group A keeps, in degree n &gt; 0, the simplices whose faces d₁, …, dₙ all vanish, NₙA = ⋂₁≤ᵢ≤ₙ ker(dᵢ), with N₀A = A₀ and differential d₀. So a cycle is a simplex with every face zero, a sphere based at 0 (our own).
+**Definition.** The Moore complex N A of a simplicial abelian group A keeps, in degree n, the simplices whose faces d₁, …, dₙ all vanish. So NₙA = ⋂₁≤ᵢ≤ₙ ker(dᵢ) and N₀A = A₀, and the differential is the remaining face d₀.
 
 **Problem.** Let A be a simplicial abelian group and let n ≥ 0. Then the simplicial homotopy group πₙ(A, 0) is naturally isomorphic to the homology group Hₙ(N A).
 
@@ -3096,19 +3096,19 @@
 
 *True by definition.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80. arXiv math.KT. Level 3: graduate.
 
-**Definition.** The cone of a chain map f : X → Y is defined by the maps out of it: a chain map Cone(f) → W is the same as a chain map g : Y → W together with a chosen null-homotopy of g ∘ f, naturally in W.
+**Definition.** The cone of a chain map f : X → Y is defined by the chain maps out of it. A chain map Cone(f) → W is the same as a chain map g : Y → W together with a chosen null-homotopy of g ∘ f. This correspondence is natural in W.
 
 **Problem.** Every chain map g : Y → W with g∘f homotopic to zero extends to a chain map from the cone on f.
 
-**How the definition helps.** A null-homotopy of g ∘ f is exactly the extra data that the definition needs, so it gives the extension at once; different homotopies can give different extensions (our own). The remaining work is to check that the usual formula for the cone has this property (our own).
+**How the definition helps.** A null-homotopy of g ∘ f is exactly the extra data that the definition needs, so it gives the extension at once (our own). Different homotopies can give different extensions (our own). The remaining work is to check that the usual formula for the cone has this property (our own).
 
 **nLab:** [mapping cone](https://ncatlab.org/nlab/show/mapping+cone). It says: “universal object with a morphism i from Y and a left homotopy from i ∘ f to the zero morphism.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Donors and receptors make diagram chases short in the salamander lemma
 
-**Remember:** Receptor: outgoing kernels meet; donor: incoming images add.
+**Remember:** The receptor intersects outgoing kernels, and the donor adds incoming images.
 
 *Makes the theorem clean to state or prove.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories). arXiv math.CT, math.KT. Level 3: graduate.
 
@@ -3130,9 +3130,9 @@
 
 *Rules out counterexamples.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80. arXiv math.CT. Level 3: graduate.
 
-**Definition.** The homotopy category K(A) has chain complexes as objects and chain maps up to chain homotopy as morphisms, so a contractible complex, one whose identity is null-homotopic, becomes zero. Its distinguished triangles are those isomorphic to a cone triangle X → Y → C(f) → X\[1\].
+**Definition.** The homotopy category K(A) has chain complexes as objects and chain maps up to chain homotopy as morphisms. So a contractible complex, one whose identity is null-homotopic, becomes zero in K(A). The distinguished triangles of K(A) are those isomorphic to a cone triangle X → Y → C(f) → X\[1\] of a chain map f.
 
-**Problem.** For every additive category A, the homotopy category K(A) with cone triangles is a triangulated category, meaning these triangles satisfy Verdier's axioms. The category of complexes is not: for a nonzero complex X, the triangle X → X → 0 → X\[1\] fails there.
+**Problem.** For every additive category A, the homotopy category K(A) with cone triangles is a triangulated category, meaning these triangles satisfy Verdier's axioms. In the category of complexes this fails: for a nonzero complex X, the required triangle X → X → 0 → X\[1\] is not a cone triangle.
 
 **How the definition helps.** The cone of an identity map is contractible, so in K(A) it is isomorphic to 0 and the required triangle X → X → 0 → X\[1\] becomes distinguished. Among plain complexes that cone stays nonzero, so this triangle is not a cone triangle. The rest of the proof checks rotation and the octahedral axiom.
 
@@ -3140,7 +3140,7 @@
 
 **Paper or page:** [Derived](https://stacks.math.columbia.edu/tag/014S). It says: “Let 𝒜 be an additive category. The category K(𝒜) of complexes up to homotopy with its natural translation functors and distinguished triangles as defined above is a triangulated category.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Inverting quasi-isomorphisms makes every short exact sequence of complexes a triangle
 
@@ -3148,17 +3148,17 @@
 
 *Rules out counterexamples.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80. arXiv math.CT, math.KT. Level 3: graduate.
 
-**Definition.** The derived category D(A) of an abelian category A is made from complexes by inverting quasi-isomorphisms, the chain maps inducing isomorphisms on cohomology. For a short exact sequence 0 → X → Y → Z → 0 of complexes, compare the cone of X → Y with Z by the map sending (x, y) to the image of y.
+**Definition.** The derived category D(A) of an abelian category A is made from complexes by inverting quasi-isomorphisms. A quasi-isomorphism is a chain map that induces isomorphisms on cohomology.
 
-**Problem.** For every short exact sequence of complexes, the map from the cone of the injection to the cokernel is a quasi-isomorphism. So in D(A) every short exact sequence gives a distinguished triangle, but in K(A), complexes up to homotopy, some do not.
+**Problem.** For a short exact sequence 0 → X → Y → Z → 0 of complexes, the natural map Cone(X → Y) → Z is a quasi-isomorphism. So in D(A) every short exact sequence gives a distinguished triangle, but in K(A), complexes up to homotopy, some do not.
 
-**How the definition helps.** The comparison map is onto, and its kernel is the cone of the identity of X, which is acyclic, so the map is a quasi-isomorphism and an isomorphism in D(A) (our own). In K(A) this fails for 0 → ℤ →² ℤ → ℤ/2 → 0 (our own). Every chain map from ℤ/2 to the cone of multiplication by 2 is zero, so the two are not homotopy equivalent (our own).
+**How the definition helps.** The natural map sends (x, y) in the cone to the image of y in Z. It is onto, and its kernel is the cone of the identity of X, which is acyclic, so it is a quasi-isomorphism (our own). In K(A) this fails for 0 → ℤ →² ℤ → ℤ/2 → 0 (our own). Every chain map from ℤ/2 to the cone of multiplication by 2 is zero, so the two are not homotopy equivalent (our own).
 
 **nLab:** [mapping cone](https://ncatlab.org/nlab/show/mapping+cone). It says: “The following discussion revolves around the fact that now cone(f)• as well as Z• are both models for the homotopy cofiber of f.”
 
 **Paper or page:** [Derived](https://stacks.math.columbia.edu/tag/0152). It says: “Let 𝒜 be an abelian category. The functor Comp(𝒜) → D(𝒜) defined has the natural structure of a δ-functor, with δ<sub>A•→B•→C•</sub> = − p ∘ q⁻¹ with p and q as explained above.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Mapping cones turn a quasi-isomorphism test into one acyclicity check
 
@@ -3166,11 +3166,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80. arXiv math.CT, math.KT. Level 3: graduate.
 
-**Definition.** The mapping cone of a cochain map f : A → B glues a shifted copy of A onto B: Cⁿ = Aⁿ⁺¹ ⊕ Bⁿ, with differential (a, b) ↦ (−da, f(a) + db) (our own). It fits in a short exact sequence 0 → B → C(f) → A\[1\] → 0 whose connecting map is H(f) up to sign (our own).
+**Definition.** The mapping cone C(f) of a chain map f : A → B between cochain complexes glues a shifted copy of A onto B (our own). In degree n it is Aⁿ⁺¹ ⊕ Bⁿ, with differential (a, b) ↦ (−da, f(a) + db) (our own).
 
-**Problem.** A chain map f between complexes over an abelian category is a quasi-isomorphism exactly when its mapping cone is acyclic, with all cohomology zero.
+**Problem.** A quasi-isomorphism is a chain map that induces isomorphisms on all cohomology. A chain map f between complexes over an abelian category is a quasi-isomorphism exactly when its mapping cone has all cohomology zero.
 
-**How the definition helps.** In the long exact sequence of the cone, Hⁿ(C(f)) sits between the cokernel of Hⁿ(f) and the kernel of Hⁿ⁺¹(f). So every Hⁿ(C(f)) is zero exactly when every Hⁿ(f) is an isomorphism. The only real work is the sign check that the connecting map is H(f).
+**How the definition helps.** The cone fits in a short exact sequence 0 → B → C(f) → A\[1\] → 0 whose connecting map is H(f) up to sign (our own). In its long exact sequence, Hⁿ(C(f)) sits between the cokernel of Hⁿ(f) and the kernel of Hⁿ⁺¹(f). So every Hⁿ(C(f)) is zero exactly when every Hⁿ(f) is an isomorphism. The only real work is the sign check that the connecting map is H(f).
 
 **nLab:** [quasi-isomorphism](https://ncatlab.org/nlab/show/quasi-isomorphism). It says: “A chain map f• : C• → D• is a quasi-isomorphism precisely if its mapping cone cone(f)• ∈ Ch•(𝒜) has all trivial chain homology groups.”
 
@@ -3186,11 +3186,11 @@
 
 *True by definition.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80. arXiv math.CT, math.KT. Level 3: graduate.
 
-**Definition.** A dg category A is pretriangulated when its image under the dg Yoneda embedding contains zero and is closed, up to homotopy equivalence, under shifts and cones of dg modules (our own). So ho(A) sits inside the triangulated homotopy category of dg modules, closed under its triangle operations (our own).
+**Definition.** A dg category A is a category whose morphism sets are chain complexes, and its homotopy category ho(A) takes H⁰ of each morphism complex (our own). The dg Yoneda embedding sends each object X of A to the dg module Hom(−, X) (our own). The dg category A is pretriangulated when the image of this embedding contains zero and is closed, up to homotopy equivalence, under shifts and cones (our own).
 
 **Problem.** If A is pretriangulated, then ho(A) has a canonical triangulated structure. A dg functor between pretriangulated dg categories then induces an exact functor between their homotopy categories.
 
-**How the definition helps.** A full subcategory closed under zero, shifts and cones inherits the triangulated structure, which gives ho(A) its triangles (our own). A dg functor induces extension of scalars on dg modules, which preserves representables, shifts and cone triangles, so it gives an exact functor (our own).
+**How the definition helps.** By the definition, ho(A) sits inside the triangulated homotopy category of dg modules and is closed under its shifts and cones (our own). A full subcategory closed under zero, shifts and cones inherits the triangulated structure, which gives ho(A) its triangles (our own). A dg functor induces extension of scalars on dg modules, which preserves representables, shifts and cone triangles, so it gives an exact functor (our own).
 
 **nLab:** [pretriangulated dg-category](https://ncatlab.org/nlab/show/pretriangulated+dg-category). It says: “As an immediate corollary, note that for a pretriangulated dg-category A, its homotopy category ho(A) inherits a canonical triangulated structure.”
 
@@ -3202,11 +3202,11 @@
 
 ### Product totalization turns any exact left resolution of complexes into a quasi-isomorphism
 
-**Remember:** Products hold infinitely many corrections; sums do not.
+**Remember:** Products hold infinitely many corrections, and sums do not.
 
 *Rules out counterexamples.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G40. arXiv math.CT, math.KT. Level 3: graduate.
 
-**Definition.** The product total complex of a double complex puts in degree n the product of all terms on the diagonal p + q = n, so an element may have infinitely many nonzero components. Its differential is the sum of the two anticommuting differentials (our own).
+**Definition.** The product total complex of a double complex has in degree n the product of all terms on the diagonal p + q = n. So an element may have infinitely many nonzero components. Its differential is the sum of the two anticommuting differentials (our own).
 
 **Problem.** Let … → A₁ → A₀ → M → 0 be an exact sequence of complexes of abelian groups. Then the product total complex of the double complex of the A's maps to M by a quasi-isomorphism.
 
@@ -3226,7 +3226,7 @@
 
 *Rules out counterexamples.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 16E45, 18G80. arXiv math.KT, math.CT. Level 3: graduate.
 
-**Definition.** A dg module P has property (P) when it is built from free pieces: it has an exhaustive filtration 0 = F₋₁P ⊂ F₀P ⊂ ⋯ by dg submodules, each inclusion split as graded modules. Each quotient FᵢP/Fᵢ₋₁P is a dg direct summand of a direct sum of shifts of the algebra (our own).
+**Definition.** A dg module P over a dg algebra has property (P) when it is built from free pieces. It has an exhaustive filtration 0 = F₋₁P ⊂ F₀P ⊂ ⋯ by dg submodules, each inclusion split as graded modules. Each quotient FᵢP/Fᵢ₋₁P is a dg direct summand of a direct sum of shifts of the algebra (our own).
 
 **Problem.** If P has property (P), then every map of dg modules from P to an acyclic dg module is null-homotopic. Every dg module receives a quasi-isomorphism from such a P, so maps in the derived category are homotopy classes of maps out of P.
 
@@ -3244,7 +3244,7 @@
 
 *True by definition.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80. arXiv math.CT. Level 3: graduate.
 
-**Definition.** A dg category is strongly pretriangulated when it contains zero, shifts and cones that represent the corresponding dg modules exactly. So the chosen cone of a closed degree-zero f : X → Y represents Z ↦ Cone(Hom(Z,X) → Hom(Z,Y)), a module that is natural in f.
+**Definition.** A dg category is strongly pretriangulated when it contains zero, shifts and cones that represent the corresponding dg modules exactly. Here an object C represents a dg module M when Hom(Z, C) ≅ M(Z) as complexes, naturally in Z (our own). So the chosen cone of a closed degree-zero f : X → Y represents Z ↦ Cone(Hom(Z,X) → Hom(Z,Y)), a module that is natural in f.
 
 **Problem.** In a strongly pretriangulated dg category, a strictly commuting square of closed degree-zero maps induces a canonical map between the two cones. In a triangulated category, the third map of a morphism of triangles exists but need not be unique.
 
@@ -3264,7 +3264,7 @@
 
 *True by definition.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80. arXiv math.KT. Level 3: graduate.
 
-**Definition.** Truncation cuts a complex at degree n without changing cohomology on the kept side. Upper truncation keeps degrees below n, puts ker dⁿ in degree n and zero above; lower truncation keeps degrees above n, puts coker dⁿ⁻¹ in degree n and zero below (our own).
+**Definition.** The upper truncation of a complex at degree n keeps the terms below degree n, puts the kernel of the differential dⁿ in degree n, and puts zero above (our own). The lower truncation keeps the terms above degree n, puts the cokernel of dⁿ⁻¹ in degree n, and puts zero below (our own).
 
 **Problem.** A complex whose cohomology vanishes outside finitely many degrees is linked to a bounded complex by quasi-isomorphisms, chain maps inducing isomorphisms on cohomology.
 
@@ -3272,7 +3272,7 @@
 
 **Paper or page:** [Stacks Project, Derived, Lemma 13.11.5](https://stacks.math.columbia.edu/tag/05RV). It says: “where all the arrows are quasi-isomorphisms, L• bounded below, M• bounded above, and N• a bounded complex.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Twisted complexes give every dg category a universal pretriangulated envelope
 
@@ -3280,11 +3280,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories). arXiv math.CT. Level 3: graduate.
 
-**Definition.** A finite one-sided twisted complex over C is a finite formal sum of shifted objects of C with a strictly triangular degree-one matrix q of maps such that dq + q² = 0 (our own). It is an iterated cone written as one object, with q recording the gluing maps (our own).
+**Definition.** Let C be a dg category, which is a category whose Hom sets are chain complexes. A finite one-sided twisted complex over C is a finite formal sum of shifted objects with a strictly triangular matrix q of degree-one maps (our own). The matrix satisfies dq + q² = 0, so the twisted complex is an iterated cone with gluing maps q (our own).
 
-**Problem.** Finite one-sided twisted complexes over C form a pretriangulated envelope, along which every dg functor to a strongly pretriangulated dg category extends. Its homotopy category is the triangulated subcategory generated by representables in the homotopy category of dg modules.
+**Problem.** The finite one-sided twisted complexes over C form a strongly pretriangulated dg category containing C: it has shifts and cones of closed maps. Every dg functor from C to a strongly pretriangulated dg category extends to it.
 
-**How the definition helps.** Since a twisted complex is an iterated cone, the cone of a closed map of twisted complexes is again one, so the envelope is pretriangulated (our own). A dg functor to a strongly pretriangulated target extends by sending each twisted complex to the iterated cone of its image (our own). The nLab builds the envelope instead from dg modules generated by representables, and Bondal and Kapranov show the two agree.
+**How the definition helps.** Since a twisted complex is an iterated cone, the cone of a closed map of twisted complexes is again a twisted complex (our own). A dg functor to a strongly pretriangulated dg category extends by sending each twisted complex to the iterated cone of its image (our own). Bondal and Kapranov show that the homotopy category of twisted complexes is the triangulated subcategory generated by representables in the homotopy category of dg modules.
 
 **nLab:** [pretriangulated dg-category](https://ncatlab.org/nlab/show/pretriangulated+dg-category), [twisted complex](https://ncatlab.org/nlab/show/twisted+complex). It says: “such that any functor u: A → B to a strongly pretriangulated dg-category B factors uniquely through a functor tri(A) → B.”
 
@@ -3298,11 +3298,11 @@
 
 *Rules out counterexamples.* MSC 18G40 (Spectral sequences, hypercohomology), 14F40. arXiv math.AG. Level 3: graduate.
 
-**Definition.** Algebraic de Rham cohomology of a smooth complex variety is the hypercohomology of its Zariski complex of algebraic forms: resolve the complex by injectives, take global sections, then cohomology (our own). So it sees the sheaf cohomology of each sheaf of forms, such as H¹(𝒪), not only global forms (our own).
+**Definition.** The algebraic de Rham cohomology of a smooth complex variety is the hypercohomology of its complex of sheaves of algebraic forms (our own). To take hypercohomology, resolve the complex by injective sheaves, take global sections, then take cohomology (our own).
 
 **Problem.** For a smooth connected projective complex curve of genus g, first algebraic de Rham cohomology has dimension 2g. First cohomology of its global algebraic forms has dimension g.
 
-**How the definition helps.** Grothendieck's comparison theorem identifies hypercohomology with singular cohomology, giving dimension 2g (our own). The complex of global forms has only constant functions in degree 0, so its H¹ is the g-dimensional space of global one-forms (our own). The missing g dimensions come from H¹(𝒪) (our own).
+**How the definition helps.** Hypercohomology sees the sheaf cohomology of each sheaf of forms, such as H¹(𝒪) for the sheaf 𝒪 of functions, not only the global forms (our own). Grothendieck's comparison theorem identifies hypercohomology with singular cohomology, giving dimension 2g (our own). The complex of global forms has only constant functions in degree 0, so its H¹ is the g-dimensional space of global one-forms (our own). The missing g dimensions come from H¹(𝒪) (our own).
 
 **nLab:** [hypercohomology](https://ncatlab.org/nlab/show/hypercohomology). It says: “In the context of algebraic geometry, "de Rham cohomology" refers to the hypercohomology of the de Rham complex Ω•.”
 
@@ -3338,11 +3338,11 @@
 
 *True by definition.* MSC 18G40 (Spectral sequences, hypercohomology), 55N30. arXiv math.AT, math.AG. Level 3: graduate.
 
-**Definition.** For a continuous map f : X → Y, the direct image f∗F has as sections over V the sections of F over the preimage f⁻¹V, so Γ(Y, f∗F) = Γ(X, F). The higher direct images Rʲf∗F are its right derived functors.
+**Definition.** Let f : X → Y be a continuous map and F a sheaf on X. The direct image f∗F is the sheaf on Y whose sections over an open set V are the sections of F over the preimage f⁻¹V. The higher direct images Rʲf∗F are the right derived functors of f∗ applied to F.
 
 **Problem.** For every abelian sheaf F on X there is a spectral sequence with second page Hⁱ(Y, Rʲf∗F) that converges to Hⁱ⁺ʲ(X, F).
 
-**How the definition helps.** Since Γ(Y, f∗F) = Γ(X, F), global sections on X are global sections on Y after f∗. The functor f∗ has the exact left adjoint f⁻¹, so it sends injective sheaves to injective sheaves (our own summary). The Grothendieck spectral sequence for a composite of functors then gives the Leray spectral sequence.
+**How the definition helps.** Taking V = Y in the definition gives Γ(Y, f∗F) = Γ(X, F), so global sections on X are f∗ followed by global sections on Y. The functor f∗ has the exact left adjoint f⁻¹, so it sends injective sheaves to injective sheaves (our own summary). The Grothendieck spectral sequence for a composite of functors then gives the Leray spectral sequence.
 
 **Wikipedia:** [Leray spectral sequence](https://en.wikipedia.org/wiki/Leray_spectral_sequence). It says: “Composing this with the functor Γ of taking sections on ShAb(Y) is the same as taking sections on ShAb(X), by the definition of the direct image functor f∗”
 
@@ -3378,11 +3378,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G40 (Spectral sequences, hypercohomology), 14F40, 32Q15. arXiv math.AG, math.CV. Level 3: graduate.
 
-**Definition.** On a complex manifold X, the Hodge filtration Fᵖ of the holomorphic de Rham complex keeps the sheaves Ωⁱ in degrees i ≥ p and puts zero in lower degrees. So each graded piece Fᵖ/Fᵖ⁺¹ is the single sheaf Ωᵖ in degree p (our own).
+**Definition.** On a complex manifold X, the holomorphic de Rham complex consists of the sheaves Ωⁱ of holomorphic i-forms, with Ωⁱ in degree i. Its Hodge filtration Fᵖ keeps the sheaves Ωⁱ in degrees i ≥ p and puts zero in lower degrees.
 
 **Problem.** There is a spectral sequence whose first page is Hʲ(X, Ωⁱ) and which converges to Hⁱ⁺ʲ(X, ℂ). On a compact Kähler manifold it degenerates at the first page.
 
-**How the definition helps.** Each graded piece is Ωⁱ placed in degree i, giving E₁ⁱʲ = Hʲ(X,Ωⁱ) (our own). The holomorphic Poincaré lemma identifies the abutment with complex cohomology. Compact Kähler degeneration follows from the Hodge decomposition theorem (our own).
+**How the definition helps.** Each graded piece Fᵖ/Fᵖ⁺¹ is the single sheaf Ωᵖ in degree p, so the spectral sequence of the filtered complex has E₁ⁱʲ = Hʲ(X, Ωⁱ) (our own). The holomorphic Poincaré lemma identifies the abutment with complex cohomology. Compact Kähler degeneration follows from the Hodge decomposition theorem (our own).
 
 **Wikipedia:** [Hodge–de Rham spectral sequence](https://en.wikipedia.org/wiki/Hodge%E2%80%93de_Rham_spectral_sequence). It says: “The existence of the spectral sequence as stated above follows from the Poincaré lemma, which gives a quasi-isomorphism of complexes of sheaves”
 
@@ -3399,11 +3399,11 @@
 
 *Rules out counterexamples.* MSC 18G40 (Spectral sequences, hypercohomology). arXiv math.CT, math.AT. Level 3: graduate.
 
-**Definition.** A filtration F on a complex K is finite when in each degree it starts at the whole term and ends at zero: there are integers a ≤ b with FᵃKⁿ = Kⁿ and Fᵇ⁺¹Kⁿ = 0.
+**Definition.** A filtration F on a complex K is finite if in each degree n it starts at the whole term Kⁿ and ends at zero. That is, there are integers a ≤ b, which may depend on n, with FᵃKⁿ = Kⁿ and Fᵇ⁺¹Kⁿ = 0.
 
-**Problem.** Let f be a map of complexes with finite filtrations that preserves the filtrations. If f is an isomorphism on some page Eᵣ of the associated spectral sequences, then f is a quasi-isomorphism.
+**Problem.** Let f be a map of complexes with finite filtrations that preserves the filtrations. If f is an isomorphism on some page Eᵣ of the associated spectral sequences, then f is a quasi-isomorphism, that is, an isomorphism on cohomology.
 
-**How the definition helps.** A finite filtration makes the spectral sequence converge, so an isomorphism on Eᵣ gives one on E∞, the associated graded of cohomology, and a five lemma induction up the filtration finishes (our own). Finiteness removes a counterexample: filter ℤ in degree 0 by Fᵖ = 0 for all p, or by Fᵖ = ℤ for all p (our own). Then every page vanishes, so the map from the zero complex is an isomorphism on all pages but not a quasi-isomorphism (our own).
+**How the definition helps.** A finite filtration makes the spectral sequence converge, so an isomorphism on Eᵣ gives one on E∞, the associated graded of cohomology (our own). A five lemma induction up the finite filtration then gives an isomorphism on cohomology (our own). Finiteness removes a counterexample: filter ℤ in degree 0 by Fᵖ = 0 for all p, or by Fᵖ = ℤ for all p (our own). Then every page vanishes, so the map from the zero complex is an isomorphism on all pages but not a quasi-isomorphism (our own).
 
 **Paper or page:** [Homology](https://stacks.math.columbia.edu/tag/012W). It says: “Assume that the filtration on each Kⁿ is finite (see Definition). Then the spectral sequence associated to (K•, F) is bounded, the filtration on each Hⁿ(K•) is finite, the spectral sequence associated to (K•, F) converges to H\*(K•)”
 
@@ -3417,11 +3417,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G40 (Spectral sequences, hypercohomology), 18G10. arXiv math.CT, math.AG. Level 3: graduate.
 
-**Definition.** For left exact functors F : A → B and G : B → C, the key hypothesis is that F sends injective objects to G-acyclic ones, objects B with RⁱG(B) = 0 for all i &gt; 0. Then F of an injective resolution is already a valid input for computing RG (our own).
+**Definition.** For a left exact functor G, an object M is G-acyclic if the derived functors RⁱG(M) vanish for all i &gt; 0. The key hypothesis on left exact functors F : A → B and G : B → C is that F sends injective objects to G-acyclic objects.
 
-**Problem.** If A and B have enough injectives and F sends injectives to G-acyclic objects, then for each bounded-below complex X a spectral sequence with E₂ᵖᑫ = RᵖG(Hᑫ(RF(X))) converges to Hᵖ⁺ᑫ(R(G∘F)(X)). Its diagonals have finite support.
+**Problem.** Let A and B have enough injectives, and let F send injective objects to G-acyclic objects. Then for each bounded-below complex X in A, a spectral sequence with E₂ᵖᑫ = RᵖG(Hᑫ(RF(X))) converges to Hᵖ⁺ᑫ(R(G∘F)(X)).
 
-**How the definition helps.** Applying F to a bounded-below injective resolution of X gives a complex of G-acyclic objects (our own). Hence RG(RF(X)) computes R(G∘F)(X), and the hypercohomology spectral sequence for G gives the stated page (our own).
+**How the definition helps.** Applying F to a bounded-below injective resolution of X gives a complex of G-acyclic objects, and such a complex is a valid input for computing RG (our own). Hence RG(RF(X)) computes R(G∘F)(X), and the hypercohomology spectral sequence for G gives the stated page (our own).
 
 **Wikipedia:** [Grothendieck spectral sequence](https://en.wikipedia.org/wiki/Grothendieck_spectral_sequence). It says: “such that both 𝒜 and ℬ have enough injectives and F takes injective objects to G-acyclic objects, then for each object A of 𝒜 there is a spectral sequence”
 
@@ -3439,13 +3439,13 @@
 
 **Definition.** An exact couple is a triangle of maps i : A → A, j : A → E and k : E → A, exact at each corner: each image is the kernel of the next map. Its differential on E is d = j ∘ k.
 
-**Problem.** Each differential in the spectral sequence of a filtered complex squares to zero.
+**Problem.** The differential d = j ∘ k of an exact couple squares to zero. Hence each differential in the spectral sequence of a filtered complex, which comes from an exact couple, squares to zero.
 
 **How the definition helps.** The square d ∘ d = j ∘ (k ∘ j) ∘ k contains k ∘ j, which is zero because the image of j is the kernel of k (our own). The derived couple is again exact, so the same argument works on every page (our own).
 
 **Paper or page:** [Stacks Project, Homology, Lemma 12.21.2](https://stacks.math.columbia.edu/tag/011R). It says: “d = g ∘ f : E → E so that d ∘ d = 0”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weak Serre subcategories let finiteness pass from a page to cohomology
 
@@ -3461,7 +3461,7 @@
 
 **Paper or page:** [Homology](https://stacks.math.columbia.edu/tag/012W). It says: “if 𝒞 ⊂ 𝒜 is a weak Serre subcategory and for some r we have Eᵣ<sup>p, q</sup> ∈ 𝒞 for all p, q ∈ 𝐙, then Hⁿ(K•) is in 𝒞.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Factoring out projectives makes self-injective module categories triangulated
 
@@ -3469,11 +3469,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G65 (Stable module categories), 16D50, 18G80. arXiv math.RT. Level 3: graduate.
 
-**Definition.** For a finite-dimensional self-injective algebra, whose projective modules are exactly its injective modules, the stable module category keeps the modules and takes maps modulo those that factor through a projective module (our own).
+**Definition.** A finite-dimensional algebra is self-injective if its projective modules are exactly its injective modules (our own). Its stable module category has the same modules, with maps taken modulo those that factor through a projective module (our own). The cosyzygy Ω⁻¹X is the cokernel of an embedding of X into an injective module (our own).
 
 **Problem.** For a finite-dimensional self-injective algebra A, the stable module category is triangulated with shift functor Ω⁻¹. Each short exact sequence 0 → X → E → Y → 0 gives a triangle X → E → Y → Ω⁻¹X.
 
-**How the definition helps.** Modules form a Frobenius category because projectives and injectives coincide (our own). Happel’s theorem makes its stable category triangulated, with suspension given by the cokernel of an embedding into an injective. Pushing out such an embedding along X → E supplies the connecting map Y → Ω⁻¹X (our own).
+**How the definition helps.** Because projective and injective modules coincide, the modules form a Frobenius category: it has enough projectives and injectives, and they agree (our own). Happel’s theorem makes the stable category of a Frobenius category triangulated, with shift functor Ω⁻¹. Pushing out the embedding of X into an injective module along X → E supplies the connecting map Y → Ω⁻¹X (our own).
 
 **nLab:** [Frobenius category](https://ncatlab.org/nlab/show/Frobenius+category). It says: “The stable category of a Frobenius category is canonically a triangulated category.”
 
@@ -3489,15 +3489,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G65 (Stable module categories), 16D40. arXiv math.RT, math.RA. Level 3: graduate.
 
-**Definition.** The stable module category of a ring R keeps all R-modules but treats two module maps as equal when their difference factors through a projective module. The syzygy Ω(M) is the kernel of a surjection P → M with P projective, and in this category any two choices are isomorphic by Schanuel's lemma (our own).
+**Definition.** The stable module category of a ring R has all R-modules as objects. Two module maps are equal in it when their difference factors through a projective module. The syzygy Ω(M) is the kernel of a surjection P → M with P projective.
 
 **Problem.** For every ring R, sending M to Ω(M) gives a well-defined additive functor from the stable module category of R to itself.
 
-**How the definition helps.** Any map M → N lifts to a map between the chosen projectives and restricts to a map Ω(M) → Ω(N) (our own). Two lifts differ by a map through the source projective, so the stable class of the restriction is well defined (our own). The same argument shows that maps through projectives go to zero and that sums and composites are kept (our own).
+**How the definition helps.** By Schanuel's lemma, two choices of P give kernels that become isomorphic in the stable module category, so Ω(M) is well defined there (our own). Any map M → N lifts to a map between the chosen projectives and restricts to a map Ω(M) → Ω(N) (our own). Two lifts differ by a map through the source projective, so the stable class of the restriction is well defined (our own). The same argument shows that maps through projectives go to zero and that sums and composites are kept (our own).
 
 **Wikipedia:** [Stable module category](https://en.wikipedia.org/wiki/Stable_module_category). It says: “One important property of the stable module category is it allows defining the Ω functor for general rings.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Quotienting by perfect complexes makes singularity categories vanish exactly for regular rings
 
@@ -3505,11 +3505,11 @@
 
 *True by definition.* MSC 18G65 (Stable module categories), 13D09, 13H05. arXiv math.AC, math.RT. Level 3: graduate.
 
-**Definition.** For a commutative Noetherian ring R, the singularity category Dsg(R) is the bounded derived category of finitely generated modules with the perfect complexes made zero (a Verdier quotient). A perfect complex is one isomorphic to a bounded complex of finitely generated projective modules. So Dsg(R) = 0 exactly when every finitely generated module has a finite resolution by finitely generated projectives (our own).
+**Definition.** The singularity category Dsg(R) of a commutative Noetherian ring R is the bounded derived category of finitely generated modules with all perfect complexes made zero. A perfect complex is one isomorphic to a bounded complex of finitely generated projective modules.
 
 **Problem.** A commutative Noetherian ring R has Dsg(R) = 0 if and only if R is regular, meaning that every localization of R at a prime is a regular local ring.
 
-**How the definition helps.** If Dsg(R) = 0, localizing a finite projective resolution of R/𝔭 resolves the residue field of R\_𝔭, so Auslander–Buchsbaum–Serre makes R\_𝔭 regular (our own). Conversely, over a regular Noetherian ring every bounded complex with finitely generated cohomology is perfect, so the quotient is zero.
+**How the definition helps.** By the definition, Dsg(R) = 0 exactly when every finitely generated module has a finite resolution by finitely generated projective modules (our own). If Dsg(R) = 0, localizing such a resolution of R/𝔭 resolves the residue field of R\_𝔭, so Auslander–Buchsbaum–Serre makes R\_𝔭 regular (our own). Conversely, over a regular Noetherian ring every bounded complex with finitely generated cohomology is perfect, so the quotient is zero.
 
 **Paper or page:** [More Algebra, tag 066Z](https://stacks.math.columbia.edu/tag/066Z). It says: “a complex of R-modules K• is perfect if and only if K• ∈ Dᵇ(R) and each Hⁱ(K•) is a finite R-module.”
 
@@ -3523,15 +3523,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G65 (Stable module categories), 20J06. arXiv math.RT, math.GR. Level 3: graduate.
 
-**Definition.** Over the group algebra kG of a finite group, the stable Hom from M to N is the group of module maps modulo those that factor through a projective module. The syzygy Ω(M) is the kernel of a surjection P → M with P projective. Because projective kG-modules are injective, a map out of Ω(M) extends over P exactly when it factors through a projective (our own).
+**Definition.** Let kG be the group algebra of a finite group G over a field k. The stable Hom from M to N is the group of kG-module maps M → N modulo those that factor through a projective module. The syzygy Ω(M) is the kernel of a surjection P → M with P projective.
 
 **Problem.** Let G be a finite group, k a field and M, N two kG-modules. Then for every n ≥ 1, Extⁿ(M, N) is isomorphic to the stable Hom from Ωⁿ(M) to N.
 
-**How the definition helps.** The sequence 0 → Ω(M) → P → M → 0 makes Ext¹(M, N) the group Hom(Ω(M), N) modulo the maps that extend over P. By the definition these are exactly the maps through a projective, so Ext¹ is stable Hom. Dimension shifting, Extⁿ(M, N) ≅ Ext¹(Ωⁿ⁻¹(M), N), gives every n ≥ 1.
+**How the definition helps.** The sequence 0 → Ω(M) → P → M → 0 makes Ext¹(M, N) the group Hom(Ω(M), N) modulo the maps that extend over P. Projective kG-modules are injective, so a map out of Ω(M) extends over P exactly when it factors through a projective module (our own). So Ext¹(M, N) is the stable Hom from Ω(M) to N. Dimension shifting, Extⁿ(M, N) ≅ Ext¹(Ωⁿ⁻¹(M), N), gives every n ≥ 1.
 
 **Wikipedia:** [Stable module category](https://en.wikipedia.org/wiki/Stable_module_category). It says: “One can show that there exist isomorphisms H̲o̲m̲(Ωⁿ(M), N) ≅ Extⁿ<sub>kG</sub>(M,N) ≅ H̲o̲m̲(M, Ω⁻ⁿ(N)) for every positive integer n.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A right adjoint to the inclusion makes a triangulated subcategory thick
 
@@ -3539,15 +3539,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G80 (Derived categories, triangulated categories). arXiv math.CT. Level 3: graduate.
 
-**Definition.** A full triangulated subcategory A of D is right admissible if its inclusion has a right adjoint, which gives each object X a best approximation Aₓ → X from A. The right orthogonal A⊥ is the class of objects that receive only zero maps from objects of A.
+**Definition.** A triangulated subcategory A of D is strictly full if it is full and closed under isomorphic objects. It is right admissible if its inclusion has a right adjoint, which gives each object X a best approximation Aₓ → X from A. The right orthogonal A⊥ is the class of objects that receive only zero maps from objects of A.
 
-**Problem.** A strictly full triangulated subcategory A, one closed under isomorphic objects, is right admissible exactly when every X sits in a triangle Aₓ → X → Bₓ → Aₓ\[1\] with Aₓ in A and Bₓ in A⊥. Then A is thick and equals the left orthogonal of A⊥.
+**Problem.** A strictly full triangulated subcategory A is right admissible exactly when every X sits in a triangle Aₓ → X → Bₓ → Aₓ\[1\] with Aₓ in A and Bₓ in A⊥. Then A is thick, meaning closed under direct summands, and equals the left orthogonal of A⊥.
 
 **How the definition helps.** The counit Aₓ → X is a bijection on maps from A, so its cone Bₓ lies in A⊥ (our own). Conversely, applying Hom(A, −) to such a triangle shows that Aₓ → X is universal, which gives the right adjoint (our own). An object with no maps to A⊥ has Bₓ = 0 and so lies in A, and left orthogonals are closed under summands (our own).
 
 **Paper or page:** [Derived, Lemma 13.40.7](https://stacks.math.columbia.edu/tag/0CQS). It says: “for every X in D there exists a distinguished triangle A → X → B → A\[1\] in D with A ∈ Ob(A) and B ∈ Ob(A⊥).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A shift Serre functor makes the Euler form symmetric or antisymmetric
 
@@ -3573,7 +3573,7 @@
 
 *True by definition. Confidence: medium.* MSC 18G80 (Derived categories, triangulated categories), 18A40. arXiv math.KT. Level 3: graduate.
 
-**Definition.** A t-structure splits each object X by a triangle Lₓ → X → Hₓ → Lₓ\[1\] into a low part Lₓ in L and a high part Hₓ in H. Here L and H are full isomorphism-closed subcategories with L\[1\] ⊆ L, H\[−1\] ⊆ H, and no nonzero maps from L to H (our own formulation).
+**Definition.** A t-structure on a triangulated category is a pair of full isomorphism-closed subcategories L and H with L\[1\] ⊆ L and H\[−1\] ⊆ H (our own formulation). No nonzero map goes from an object of L to an object of H (our own formulation). Each object X sits in a triangle Lₓ → X → Hₓ → Lₓ\[1\] with a low part Lₓ in L and a high part Hₓ in H (our own formulation).
 
 **Problem.** In a t-structure, taking the low part is right adjoint to the inclusion of low objects.
 
@@ -3581,7 +3581,7 @@
 
 **nLab:** [t-structure](https://ncatlab.org/nlab/show/t-structure). It says: “For all objects X ∈ C there is a fiber sequence”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Countable direct sums make every idempotent split in a triangulated category
 
@@ -3589,15 +3589,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G80 (Derived categories, triangulated categories). arXiv math.CT. Level 3: graduate.
 
-**Definition.** The telescope of a sequence of maps X₀ → X₁ → X₂ → … is the cone of 1 − s on ⊕ₙ Xₙ, where s maps summand n into summand n+1 by the given map (our own). For an idempotent e on X, the telescope of X → X → … with every map equal to e is a summand of X on which e acts as the identity (our own).
+**Definition.** The telescope of a sequence of maps X₀ → X₁ → X₂ → … is the cone of 1 − s on ⊕ₙ Xₙ (our own). Here s maps summand n into summand n+1 by the given map (our own). For an idempotent e on X, write Tel(e) for the telescope of X → X → … with every map equal to e (our own).
 
-**Problem.** If a pre-triangulated category has countable direct sums, then every idempotent in it splits, so the category is Karoubian. The same holds if it has countable products.
+**Problem.** If a pre-triangulated category has countable direct sums, then it is Karoubian: every idempotent in it splits as the projection onto a direct summand. The same holds if it has countable products.
 
 **How the definition helps.** The telescope needs only countable sums, and the telescope splitting theorem gives X ≅ Tel(e) ⊕ Tel(1 − e), with e projecting onto Tel(e) (our own). So every idempotent splits. The opposite category turns products into sums and gives the product case (our own).
 
 **Paper or page:** [Derived, Lemma 13.4.14](https://stacks.math.columbia.edu/tag/05QW). It says: “If D has countable coproducts, then D is Karoubian.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the derived category by localization makes homology factor through it
 
@@ -3623,11 +3623,11 @@
 
 *True by definition.* MSC 18G80 (Derived categories, triangulated categories), 14F08. arXiv math.CT, math.AG. Level 3: graduate.
 
-**Definition.** In a k-linear triangulated category with finite-dimensional Hom spaces, a Serre functor is an autoequivalence S with isomorphisms Hom(Y, SX) ≅ Hom(X, Y)\*, natural in X and Y. So SX is the object that represents Y ↦ Hom(X, Y)\*, which fixes it up to unique isomorphism (our own).
+**Definition.** In a k-linear triangulated category with finite-dimensional Hom spaces, a Serre functor is an autoequivalence S with isomorphisms Hom(Y, SX) ≅ Hom(X, Y)\*, natural in X and Y. Here \* is the dual vector space.
 
 **Problem.** A Serre functor is unique up to unique natural isomorphism respecting its duality isomorphisms. It is exact and therefore preserves distinguished triangles.
 
-**How the definition helps.** Yoneda's lemma joins any two representing objects by a unique isomorphism that respects the duality, and naturality in X makes these isomorphisms natural (our own). The exactness theorem for Serre functors gives compatibility with shifts and distinguished triangles.
+**How the definition helps.** By the definition, SX is the object that represents the functor Y ↦ Hom(X, Y)\* (our own). Yoneda's lemma joins any two representing objects by a unique isomorphism that respects the duality, and naturality in X makes these isomorphisms natural (our own). The exactness theorem for Serre functors gives compatibility with shifts and distinguished triangles.
 
 **nLab:** [Serre functor](https://ncatlab.org/nlab/show/Serre+functor). It says: “A Serre functor does not always exist, but when it does then it is unique up to graded natural isomorphism.”
 
@@ -3643,11 +3643,11 @@
 
 *True by definition.* MSC 18G80 (Derived categories, triangulated categories), 18E35. arXiv math.KT. Level 3: graduate.
 
-**Definition.** For a triangulated subcategory A of B, the Verdier quotient B/A makes invertible every map whose cone lies in A (our own). This makes every object of A zero, since the map 0 → A has cone A (our own).
+**Definition.** For a triangulated subcategory A of a triangulated category B, the Verdier quotient B/A is the localization of B that makes invertible every map whose cone lies in A (our own). A localization is universal: every functor that makes these maps invertible factors uniquely through it.
 
 **Problem.** Every exact functor out of B that sends A to zero factors uniquely through the Verdier quotient B/A.
 
-**How the definition helps.** An exact functor that kills A sends each such cone to zero, and a map with zero cone is an isomorphism (our own). The universal property of localization gives a unique factorization, which is exact because triangles of B/A come from triangles of B (our own).
+**How the definition helps.** An exact functor that kills A sends each such cone to zero, and a map with zero cone is an isomorphism (our own). The universal property of localization gives a unique factorization, which is exact because triangles of B/A come from triangles of B (our own). The quotient functor itself sends every object of A to zero, since the map 0 → A has cone A (our own).
 
 **nLab:** [Bousfield localization of triangulated categories](https://ncatlab.org/nlab/show/Bousfield+localization+of+triangulated+categories). It says: “universal among all triangulated functors B → D which send objects of A to objects isomorphic to 0.”
 
@@ -3661,11 +3661,11 @@
 
 *True by definition.* MSC 18G80 (Derived categories, triangulated categories), 14F08. arXiv math.AG, math.CT. Level 3: graduate.
 
-**Definition.** In a k-linear triangulated category, an object E is exceptional if it behaves like a point: Hom(E, E) = k and Hom(E, E\[t\]) = 0 for every t ≠ 0. Then every X receives an evaluation map from the sum ⊕ₜ Hom(E, X\[t\]) ⊗ E\[−t\], which sees every map from a shift of E exactly once (our own).
+**Definition.** In a k-linear triangulated category, an object E is exceptional if it behaves like a point: Hom(E, E) = k and Hom(E, E\[t\]) = 0 for every t ≠ 0. Write ⟨E⟩ for the finite sums of shifts of E, and E⊥ for the objects that receive only zero maps from every shift of E.
 
-**Problem.** Let T be a k-linear triangulated category whose spaces ⊕ₜ Hom(X, Y\[t\]) are finite-dimensional, and let E be exceptional. Then ⟨E⟩, the finite sums of shifts of E, is right admissible, so T = ⟨E⊥, ⟨E⟩⟩.
+**Problem.** Let T be a k-linear triangulated category whose spaces ⊕ₜ Hom(X, Y\[t\]) are finite-dimensional, and let E be exceptional. Then the inclusion of ⟨E⟩ has a right adjoint, so every object X sits in a triangle R → X → B → R\[1\] with R in ⟨E⟩ and B in E⊥.
 
-**How the definition helps.** The sum R(X) = ⊕ₜ Hom(E, X\[t\]) ⊗ E\[−t\] is finite by hypothesis, and exceptionality makes evaluation R(X) → X a bijection on maps from every shift of E (our own). So evaluation gives the right adjoint to the inclusion of ⟨E⟩, and its cone lies in E⊥, giving the decomposition (our own).
+**How the definition helps.** The sum R(X) = ⊕ₜ Hom(E, X\[t\]) ⊗ E\[−t\] is finite by hypothesis, and exceptionality makes evaluation R(X) → X a bijection on maps from every shift of E (our own). So evaluation gives the right adjoint to the inclusion of ⟨E⟩, and its cone lies in E⊥, which gives the triangle (our own).
 
 **Wikipedia:** [Semiorthogonal decomposition](https://en.wikipedia.org/wiki/Semiorthogonal_decomposition). It says: “In a proper triangulated category 𝒯 over k, such as the bounded derived category of coherent sheaves on a smooth projective variety, every exceptional collection generates an admissible subcategory, and so it determines a semiorthogonal decomposition”
 
@@ -3688,7 +3688,7 @@
 
 **Paper or page:** [Injectives, Lemma 19.13.4](https://stacks.math.columbia.edu/tag/07D9). It says: “Let A be a Grothendieck abelian category. Then (1) D(A) has both direct sums and products, (2) direct sums are obtained by taking termwise direct sums of any complexes, (3) products are obtained by taking termwise products of K-injective complexes.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Non-degeneracy makes the cohomology functors of a t-structure detect isomorphisms
 
@@ -3696,15 +3696,15 @@
 
 *Rules out counterexamples.* MSC 18G80 (Derived categories, triangulated categories). arXiv math.CT. Level 3: graduate.
 
-**Definition.** A t-structure on D has cohomology functors Hⁿ from D to its heart. It is non-degenerate if the only object lying in every D≤n is zero, and likewise for every D≥n. Such objects have all Hⁿ zero, so non-degeneracy removes nonzero objects that cohomology cannot see (our own).
+**Definition.** A t-structure on a triangulated category D has subcategories D≤n and D≥n and cohomology functors Hⁿ from D to its heart. It is non-degenerate if the only object that lies in every D≤n is zero, and the same holds for every D≥n.
 
 **Problem.** For a non-degenerate t-structure, a map f is an isomorphism exactly when Hⁿ(f) is an isomorphism for every n. Also, D≤n then consists exactly of the objects whose Hⁱ vanish for all i &gt; n.
 
-**How the definition helps.** Non-degeneracy gives the truncation criterion: X lies in D≤n exactly when Hⁱ(X) = 0 for all i &gt; n, and dually for D≥n (our own). So an object with zero cohomology lies in every D≤n and is zero, and applied to the cone of f this detects isomorphisms (our own). The degenerate pair (D, 0) on a nonzero D has zero heart, so its cohomology misses every object (our own).
+**How the definition helps.** If every Hⁿ(X) is zero, the lower truncation of X lies in every D≤n and the upper truncation lies in every D≥n, so non-degeneracy makes X zero (our own). Applied to the cone of f, this shows that f is an isomorphism when every Hⁿ(f) is one (our own). Applied to the truncation of X above degree n, it shows that X lies in D≤n when Hⁱ(X) = 0 for all i &gt; n (our own). The degenerate pair (D, 0) on a nonzero D has zero heart, so its cohomology misses every object (our own).
 
 **Wikipedia:** [T-structure](https://en.wikipedia.org/wiki/T-structure). It says: “A t-structure is non-degenerate if the intersection of all D≤n, as well as the intersection of all D≥n, consists only of zero objects. For a non-degenerate t-structure, the collection of functors {Hⁿ}ₙ∈ℤ is conservative.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Requiring thickness makes a subcategory exactly the kernel of its Verdier quotient
 
@@ -3712,17 +3712,17 @@
 
 *Rules out counterexamples.* MSC 18G80 (Derived categories, triangulated categories), 18E35. arXiv math.CT. Level 3: graduate.
 
-**Definition.** The Verdier quotient D/B inverts every map of D whose cone lies in the triangulated subcategory B. It therefore sends each object of B to zero, and hence every direct summand of one. B is thick if it contains every direct summand of each of its objects.
+**Definition.** A triangulated subcategory B of D is thick if it contains every direct summand of each of its objects. The Verdier quotient D/B is the localization of D that inverts every map whose cone lies in B.
 
 **Problem.** The objects that become zero in D/B are exactly the direct summands of objects of B. So B is the kernel of the quotient functor exactly when B is thick.
 
-**How the definition helps.** The Verdier kernel theorem says the objects sent to zero are exactly the summands of objects of B, so the kernel is B exactly when B is thick. In bounded complexes of finite-dimensional vector spaces, those with even Euler characteristic form a triangulated subcategory (our own). It contains k ⊕ k but not k, yet the quotient kills k (our own).
+**How the definition helps.** The quotient functor sends each object of B to zero, and hence every direct summand of one. The Verdier kernel theorem says that no other object goes to zero, so the kernel is B exactly when B is thick. In bounded complexes of finite-dimensional vector spaces, those with even Euler characteristic form a triangulated subcategory (our own). It contains k ⊕ k but not k, yet the quotient kills k (our own).
 
 **nLab:** [Bousfield localization of triangulated categories](https://ncatlab.org/nlab/show/Bousfield+localization+of+triangulated+categories). It says: “The Verdier quotient B/A has the property that the only objects whose images in B/A are isomorphic to the zero object are the objects from the thickening of A (the smallest thick subcategory containing A).”
 
 **Paper or page:** [Derived, Lemma 13.6.9](https://stacks.math.columbia.edu/tag/05RK). It says: “In other words it is the smallest strictly full saturated triangulated subcategory of D containing B.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Semiorthogonal decompositions split the Grothendieck group into a direct sum
 
@@ -3730,11 +3730,11 @@
 
 *True by definition.* MSC 18G80 (Derived categories, triangulated categories), 18F30, 14F08. arXiv math.CT, math.KT. Level 3: graduate.
 
-**Definition.** A semiorthogonal decomposition D = ⟨A₁, …, Aₙ⟩ is a list of full triangulated subcategories with no nonzero maps from Aⱼ to Aᵢ when j &gt; i. Every object has a tower of triangles from 0 up to it whose successive cones lie in Aₙ, …, A₁. The orthogonality makes this tower unique up to unique isomorphism, so each piece is an exact functor of the object (our own).
+**Definition.** A semiorthogonal decomposition D = ⟨A₁, …, Aₙ⟩ is a list of full triangulated subcategories with no nonzero maps from Aⱼ to Aᵢ when j &gt; i. Every object has a tower of triangles from 0 up to it whose successive cones, called its pieces, lie in Aₙ, …, A₁.
 
 **Problem.** A semiorthogonal decomposition D = ⟨A₁, …, Aₙ⟩ gives K₀(D) ≅ K₀(A₁) ⊕ … ⊕ K₀(Aₙ). Here K₀ is the Grothendieck group, generated by classes of objects with \[Y\] = \[X\] + \[Z\] for each distinguished triangle X → Y → Z.
 
-**How the definition helps.** Each piece is an exact functor to Aᵢ, so taking classes of pieces gives a map from K₀(D) to K₀(A₁) ⊕ … ⊕ K₀(Aₙ) (our own). It inverts the map that adds classes, because \[X\] is the sum of the classes of its pieces and an object of Aᵢ is its only piece (our own).
+**How the definition helps.** The orthogonality makes the tower unique up to unique isomorphism, so each piece is an exact functor of the object to Aᵢ (our own). Taking classes of pieces gives a map from K₀(D) to K₀(A₁) ⊕ … ⊕ K₀(Aₙ) (our own). It inverts the map that adds classes, because \[X\] is the sum of the classes of its pieces and an object of Aᵢ is its only piece (our own).
 
 **Wikipedia:** [Semiorthogonal decomposition](https://en.wikipedia.org/wiki/Semiorthogonal_decomposition). It says: “Using that observation, a semiorthogonal decomposition 𝒯=⟨𝒜₁,…,𝒜ₙ⟩ implies a direct sum splitting of Grothendieck groups”
 
@@ -3748,17 +3748,17 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G80 (Derived categories, triangulated categories), 18E35. arXiv math.CT. Level 3: graduate.
 
-**Definition.** Fix a full triangulated subcategory D′ of D, and let S be the class of maps whose cone is isomorphic to an object of D′. The octahedral axiom places the cone of a composite vu in a triangle with the cones of u and v (our own).
+**Definition.** The octahedral axiom of a triangulated category says that, for composable maps u and v, the cones of u, vu and v sit in a distinguished triangle (our own). For a full triangulated subcategory D′ of D, let S be the class of maps whose cone is isomorphic to an object of D′.
 
-**Problem.** For every full triangulated subcategory D′ of a triangulated category D, the class S is a multiplicative system compatible with the triangulated structure. So the Verdier quotient D/D′, defined as S⁻¹D, exists as a triangulated category.
+**Problem.** For every full triangulated subcategory D′ of a triangulated category D, the class S is a multiplicative system compatible with the triangulated structure. That is, S is closed under composition and allows fractions, so the Verdier quotient D/D′ = S⁻¹D exists as a triangulated category.
 
-**How the definition helps.** Since D′ is closed under extensions, the cone of vu lies in D′ when the cones of u and v do, so S is closed under composition (our own). Stacks Lemma 13.6.6 checks the remaining conditions of a compatible multiplicative system.
+**How the definition helps.** The octahedral axiom puts the cone of vu in a triangle between the cones of u and v. Since D′ is closed under extensions, the cone of vu lies in D′ when the cones of u and v do, so S is closed under composition (our own). Stacks Lemma 13.6.6 checks the remaining conditions of a compatible multiplicative system.
 
 **Wikipedia:** [Triangulated category](https://en.wikipedia.org/wiki/Triangulated_category). It says: “Putting these together, the octahedral axiom asserts the "third isomorphism theorem":”
 
 **Paper or page:** [Derived, Lemma 13.6.6](https://stacks.math.columbia.edu/tag/05RG). It says: “Then S is a multiplicative system compatible with the triangulated structure on D.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cartesian products force a unique comonoid structure on every object
 
@@ -3784,15 +3784,15 @@
 
 *True by definition.* MSC 18M05 (Monoidal categories, symmetric monoidal categories), 16T05. arXiv math.CT, math.QA. Level 3: graduate.
 
-**Definition.** A Hopf monoid is a monoid (μ, η) with a comonoid structure (δ, ε) of monoid maps, and an antipode S with μ(1 ⊗ S)δ = ηε = μ(S ⊗ 1)δ. With cartesian products as tensor, δ is forced to be the diagonal x ↦ (x, x), so these equations say x·S(x) = e = S(x)·x (our own).
+**Definition.** A Hopf monoid in a symmetric monoidal category is a monoid (μ, η) with a comonoid structure (δ, ε) of monoid maps and an antipode S. The antipode is a map from the object to itself with μ(1 ⊗ S)δ = ηε = μ(S ⊗ 1)δ.
 
 **Problem.** With categorical products as tensor, Hopf monoids are exactly group objects. In sets, they are ordinary groups.
 
-**How the definition helps.** Under cartesian products the comonoid is forced to be the diagonal and the terminal map, and every map preserves these (our own). So a bimonoid is just a monoid object, and the antipode equations say that S is a two-sided inverse.
+**How the definition helps.** Under cartesian products the comonoid is forced to be the diagonal x ↦ (x, x) and the terminal map, and every map preserves these (our own). So a bimonoid is just a monoid object, and the antipode equations say x·S(x) = e = S(x)·x (our own). Thus S is a two-sided inverse, and the Hopf monoid is a group object.
 
 **nLab:** [Hopf algebra](https://ncatlab.org/nlab/show/Hopf+algebra). It says: “A Hopf monoid in a cartesian monoidal category V is the same as a group object in V.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining Day convolution by colimit extension makes Yoneda preserve the tensor
 
@@ -3802,13 +3802,13 @@
 
 **Definition.** Day convolution is the tensor product of set-valued presheaves on a small monoidal category C that preserves colimits in each variable. It sends the representables Hom(−, X) and Hom(−, Y) to Hom(−, X ⊗ Y), and its unit is Hom(−, I) for the unit I of C.
 
-**Problem.** The Yoneda embedding sends X to Hom(−, X). It sends the tensor of C to the Day tensor, and the unit of C to the unit of the Day tensor.
+**Problem.** The Yoneda embedding sends X to Hom(−, X). It sends the tensor of C to Day convolution, and the unit of C to the unit of Day convolution, up to isomorphism.
 
-**How the definition helps.** On representables the Day tensor gives Hom(−, X ⊗ Y) and the unit Hom(−, I), and these are the structure isomorphisms of a strong monoidal Yoneda embedding. The density theorem writes every presheaf as a colimit of representables, which gives the extension formula (our own).
+**How the definition helps.** On representables Day convolution gives Hom(−, X ⊗ Y) and the unit Hom(−, I), and these are the structure isomorphisms of a strong monoidal Yoneda embedding. The density theorem writes every presheaf as a colimit of representables, which gives the extension formula (our own).
 
 **nLab:** [Day convolution](https://ncatlab.org/nlab/show/Day+convolution). It says: “The Yoneda embedding constitutes a strong monoidal functor”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Mac Lane's coherence theorem is true for formal diagrams only
 
@@ -3820,7 +3820,7 @@
 
 **Problem.** Mac Lane's coherence theorem: in any monoidal category, every formal diagram of associators, unitors and identities commutes.
 
-**How the definition helps.** Mac Lane's theorem proves that every formal diagram commutes, and the restriction to formal diagrams keeps it true. In Isbell's skeletal category of sets, the associator on three countably infinite factors is a nonidentity map from an object to itself. Its two ends are different formal bracketings, so no formal diagram compares it with an identity.
+**How the definition helps.** The vertices of a formal diagram are words, so the theorem compares two arrows only when they join the same two bracketed words. Mac Lane's proof shows that two such arrows are always equal. In Isbell's skeletal category of sets, the associator on three countably infinite factors is a nonidentity map from an object to itself. Its two ends are different bracketed words, so no formal diagram compares it with an identity.
 
 **nLab:** [Mac Lane's proof of the coherence theorem for monoidal categories](https://ncatlab.org/nlab/show/Mac+Lane%27s+proof+of+the+coherence+theorem+for+monoidal+categories), [coherence theorem](https://ncatlab.org/nlab/show/coherence+theorem), [coherence and strictification for monoidal categories](https://ncatlab.org/nlab/show/coherence+and+strictification+for+monoidal+categories). It says: “So, in order for coherence to work, we must change it to the statement that every "formal" diagram commutes.”
 
@@ -3852,11 +3852,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18M05 (Monoidal categories, symmetric monoidal categories), 18M10, 55N10. arXiv math.CT, math.AT. Level 3: graduate.
 
-**Definition.** For a dualizable object X in a symmetric monoidal category, the Euler characteristic is the trace of the identity: coevaluation I → X ⊗ X\*, then the swap, then evaluation X\* ⊗ X → I. It uses only the symmetric monoidal structure, so strong symmetric monoidal functors preserve it.
+**Definition.** An object X of a symmetric monoidal category with unit I is dualizable if it has a dual X\*. The dual comes with a coevaluation I → X ⊗ X\* and an evaluation X\* ⊗ X → I that cancel each other. The Euler characteristic of X is the trace of the identity: coevaluation, then the swap, then evaluation.
 
-**Problem.** For a bounded complex of finitely generated free modules over a commutative ring, the Euler characteristic is the alternating sum of ranks. For a compact Euclidean neighbourhood retract X, Σ∞₊X is dualizable and its Euler characteristic is the alternating sum of Betti numbers.
+**Problem.** For a bounded complex of finitely generated free modules over a commutative ring, the Euler characteristic is the alternating sum of ranks. For a compact Euclidean neighbourhood retract X, the suspension spectrum Σ∞₊X is dualizable and its Euler characteristic is the alternating sum of Betti numbers.
 
-**How the definition helps.** A strong symmetric monoidal functor preserves the composite, so the Euler characteristic can be computed after any such functor. For free complexes the trace is a sum over degrees, and the graded swap gives the sign (−1)ⁿ in degree n (our own). Dold–Puppe duality makes compact Euclidean neighbourhood retracts dualizable, and rational homology turns the trace into the alternating sum of Betti numbers (our own).
+**How the definition helps.** The Euler characteristic uses only the symmetric monoidal structure, so a strong symmetric monoidal functor preserves it. For free complexes the trace is a sum over degrees, and the graded swap gives the sign (−1)ⁿ in degree n (our own). Dold–Puppe duality makes compact Euclidean neighbourhood retracts dualizable, and rational homology turns the trace into the alternating sum of Betti numbers (our own).
 
 **nLab:** [Euler characteristic](https://ncatlab.org/nlab/show/Euler+characteristic). It says: “Since the categorical definition is purely in terms of the symmetric monoidal structure, Euler characteristics are preserved by any symmetric monoidal functor (as long as enough of its structure maps are isomorphisms).”
 
@@ -3870,15 +3870,15 @@
 
 *True by definition.* MSC 18M05 (Monoidal categories, symmetric monoidal categories), 16D40. arXiv math.CT, math.RA. Level 3: graduate.
 
-**Definition.** A Frobenius monoid is an object with a monoid structure (μ, η) and a comonoid structure (δ, ε) satisfying the Frobenius law (1 ⊗ μ)(δ ⊗ 1) = δμ = (μ ⊗ 1)(1 ⊗ δ). The law makes the pairing εμ and the copairing δη cancel, as an evaluation and a coevaluation must (our own).
+**Definition.** A Frobenius monoid is an object with a monoid structure (μ, η) and a comonoid structure (δ, ε) satisfying the Frobenius law (1 ⊗ μ)(δ ⊗ 1) = δμ = (μ ⊗ 1)(1 ⊗ δ). Its pairing is εμ and its copairing is δη.
 
-**Problem.** Every Frobenius monoid is its own dual. Over a commutative ring k, its underlying module is a direct summand of a finite free k-module.
+**Problem.** Every Frobenius monoid is its own dual, with the pairing εμ as evaluation and the copairing δη as coevaluation. Over a commutative ring k, its underlying module is a direct summand of a finite free k-module.
 
 **How the definition helps.** The Frobenius law, then the unit and counit laws, give both triangle identities for εμ and δη, so the object is its own dual. Over k, write δη(1) = ∑ xᵢ ⊗ yᵢ, and one triangle identity gives x = ∑ xᵢ ε(yᵢ x) (our own). So x ↦ (ε(yᵢ x))ᵢ splits the module off a finite free module (our own).
 
 **nLab:** [Frobenius algebra](https://ncatlab.org/nlab/show/Frobenius+algebra). It says: “A Frobenius algebra A in a monoidal category is an object dual to itself.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Koszul sign makes the odd super line's self-braiding equal −1
 
@@ -3894,7 +3894,7 @@
 
 **Wikipedia:** [Super vector space](https://en.wikipedia.org/wiki/Super_vector_space). It says: “It effectively says that a minus sign is picked up whenever two odd elements are interchanged.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Equivariant bundles on G make the center of Rep(G) explicit
 
@@ -3904,9 +3904,9 @@
 
 **Definition.** The Drinfeld center of a monoidal category has objects V with a half-braiding, a natural isomorphism V ⊗ W → W ⊗ V for every W. For a finite group G acting on itself by conjugation, a G-equivariant vector bundle on G is a graded space ⊕V<sub>g</sub> with h·V<sub>g</sub> = V\_(hgh⁻¹).
 
-**Problem.** For a finite group G over ℂ, the Drinfeld center of Rep(G) is equivalent to conjugation-equivariant vector bundles on G. So its simple objects are pairs of a conjugacy class \[a\] and an irreducible representation of the centralizer C(a), and its K₀ is the equivariant K-group K<sub>G</sub>(G).
+**Problem.** For a finite group G over ℂ, the Drinfeld center of Rep(G) is equivalent to conjugation-equivariant vector bundles on G. So its simple objects are pairs of a conjugacy class \[a\] and an irreducible representation of the centralizer C(a).
 
-**How the definition helps.** An equivariant bundle on G splits over conjugacy classes. On the class of a, it is fixed by its fiber at a, a C(a)-representation (our own). So the classification of simple objects is immediate on the bundle side. The work moves into Hinich's equivalence between half-braidings and G-gradings. Freed, Hopkins and Teleman's theorem is the compact Lie group analogue, where twisted K<sub>G</sub>(G) gives the Verlinde ring (our own).
+**How the definition helps.** An equivariant bundle on G splits over conjugacy classes. On the class of a, it is fixed by its fiber at a, a C(a)-representation (our own). So the classification of simple objects is immediate on the bundle side. The work moves into Hinich's equivalence between half-braidings and G-gradings.
 
 **Wikipedia:** [Center (category theory)](https://en.wikipedia.org/wiki/Center_%28category_theory%29). It says: “the center of the category of G-representations (with respect to some ground field k) is equivalent to the category consisting of G-graded k-vector spaces”
 
@@ -3920,11 +3920,11 @@
 
 *True by definition.* MSC 18M15 (Braided monoidal categories and ribbon categories), 20F36. arXiv math.QA, math.CT. Level 3: graduate.
 
-**Definition.** The braid category is the free braided strict monoidal category on one object. So each object X of a braided strict monoidal category gives a unique strict braided monoidal functor sending the generator to X. The automorphisms of the n-th tensor power of the generator are the n-strand braids (Joyal–Street).
+**Definition.** A braided monoidal category has natural exchange isomorphisms X ⊗ Y → Y ⊗ X that satisfy the hexagon identities. The braid category is the free braided strict monoidal category on one object, the generator. That is, each object X of a braided strict monoidal category gives a unique strict braided monoidal functor sending the generator to X.
 
 **Problem.** In a braided monoidal category, the n-strand braid group acts on the nth tensor power of any object. For a category that is not strict, first fix a bracketing of that power.
 
-**How the definition helps.** The functor sends each n-strand braid to an automorphism of the n-th tensor power of X, and functoriality makes this an action (our own explanation). Joyal and Street's coherence theorem identifies the free category with geometric braids, so its automorphism groups are Artin's braid groups. A non-strict braided category is braided equivalent to a strict one, which carries the action to the power with a fixed bracketing (our own).
+**How the definition helps.** The functor sends the n-th tensor power of the generator to the n-th tensor power of X, so it sends automorphisms to automorphisms, and functoriality makes this an action (our own explanation). Joyal and Street's coherence theorem identifies the braid category with geometric braids, so the automorphisms of the n-th power of the generator are Artin's n-strand braid group. A non-strict braided category is braided equivalent to a strict one, which carries the action to the power with a fixed bracketing (our own).
 
 **nLab:** [braided monoidal category](https://ncatlab.org/nlab/show/braided+monoidal+category). It says: “The braid category is the free braided strict monoidal category on an object.”
 
@@ -3938,7 +3938,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 16T05. arXiv math.QA. Level 3: graduate.
 
-**Definition.** For an object X of a fusion category, tensoring with X acts on the Grothendieck ring by a matrix with nonnegative integer entries in the basis of simple objects. FPdim(X) is the spectral radius of this matrix, which measures how fast the tensor powers of X grow.
+**Definition.** A fusion category is a semisimple tensor category with duals and finitely many simple objects, such as the complex representations of a finite group. Tensoring with an object X acts on its Grothendieck ring by a matrix with nonnegative integer entries in the basis of simple objects. The Frobenius–Perron dimension FPdim(X) is the spectral radius of this matrix, which measures how fast the tensor powers of X grow.
 
 **Problem.** In every fusion category, FPdim is defined for every object and is multiplicative, FPdim(X ⊗ Y) = FPdim(X)·FPdim(Y). It is at least 1 for every nonzero object.
 
@@ -3957,11 +3957,11 @@
 
 *True by definition.* MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 81T40. arXiv math.QA, math-ph. Level 3: graduate.
 
-**Definition.** In a complex ribbon fusion category, each label U acts on every object by encircling its strand with a U-loop, a natural endomorphism of the identity functor. On a simple object this loop acts by a scalar, since simple objects have only scalar endomorphisms. Modularity means that this map from the fusion algebra to natural endomorphisms of the identity is an algebra isomorphism (our own formulation).
+**Definition.** In a complex ribbon fusion category, the loop action of an object U encircles the strand of each object with a loop labelled U. It is a natural endomorphism of the identity functor. The category is modular when the loop action is an isomorphism from the fusion algebra, spanned by the simple objects, to these endomorphisms (our own formulation).
 
-**Problem.** In a modular complex ribbon fusion category, write S(i,j) for the trace of the double exchange and 1 for the unit label. The functions i ↦ S(i,j)/S(1,j) identify the fusion algebra with a product of copies of ℂ, one per j.
+**Problem.** In a modular complex ribbon fusion category, let S(i, j) be the trace of the double exchange of simple objects i and j. With 1 the unit object, the functions i ↦ S(i, j)/S(1, j) identify the fusion algebra with a product of copies of ℂ, one per j.
 
-**How the definition helps.** Encircling by U and then by V equals encircling by U ⊗ V, so the scalars multiply. Closing the strand j multiplies its scalar by the dimension S(1, j) and gives S(i, j), so the scalar is S(i, j)/S(1, j) (our own). Modularity, which is equivalent to invertibility of S, makes this an isomorphism onto one copy of ℂ per simple j.
+**How the definition helps.** On a simple object the loop acts by a scalar, since simple objects have only scalar endomorphisms. Encircling by U and then by V equals encircling by U ⊗ V, so the scalars multiply. Closing the strand j multiplies its scalar by the dimension S(1, j) and gives S(i, j), so the scalar is S(i, j)/S(1, j) (our own). Modularity, which is equivalent to invertibility of S, makes this an isomorphism onto one copy of ℂ per simple j.
 
 **nLab:** [modular tensor category](https://ncatlab.org/nlab/show/modular+tensor+category). It says: “straight V-line encircled by U-loop”
 
@@ -3975,11 +3975,11 @@
 
 *Rules out counterexamples.* MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 81T40. arXiv math.QA, math-ph. Level 3: graduate.
 
-**Definition.** In a complex ribbon fusion category, one with finitely many simple objects, duals, a braiding and twists, a simple object is transparent if exchanging it twice with any object gives the identity. The category is modular when the tensor unit is its only transparent simple object up to isomorphism.
+**Definition.** A complex ribbon fusion category has finitely many simple objects, duals, a braiding and twists. A simple object in it is transparent if exchanging it twice with any object gives the identity. The category is modular when the tensor unit is its only transparent simple object up to isomorphism.
 
-**Problem.** Let S(i, j) be the categorical trace of the double exchange of the simple labels i and j, which closes both lines into linked loops. The matrix S is invertible exactly when the category is modular.
+**Problem.** Let S(i, j) be the categorical trace of the double exchange of the simple objects i and j, which closes both lines into linked loops. The matrix S is invertible exactly when the category is modular.
 
-**How the definition helps.** If t is transparent, its double exchange is the identity, so S(t, j) = dim(t)·dim(j) and the row of t is a multiple of the unit row (our own). So S is singular, as the odd line in complex super vector spaces shows. Müger's modularity criterion gives the converse: if only the unit is transparent, S is invertible (our own).
+**How the definition helps.** If t is transparent, its double exchange is the identity, so S(t, j) = dim(t)·dim(j) and the row of t is a multiple of the unit row (our own). So a transparent t other than the unit makes S singular, as the odd line in complex super vector spaces shows. Müger's modularity criterion gives the converse: if only the unit is transparent, S is invertible (our own).
 
 **nLab:** [modular tensor category](https://ncatlab.org/nlab/show/modular+tensor+category). It says: “the matrix (sⁱʲ) = (Uᵢ-circle threading through the Uⱼ -circle) is non-degenerate.”
 
@@ -3996,7 +3996,7 @@
 
 **Definition.** A modular functor assigns finite-dimensional spaces to surfaces whose boundary circles carry labels from a finite set. Cutting along a circle splits the space into a direct sum over labels, with dual labels on the two new circles. The sphere with two holes has a one-dimensional space for a pair of dual labels and zero otherwise.
 
-**Problem.** The space assigned to the closed torus has dimension equal to the number of labels.
+**Problem.** A modular functor assigns to the closed torus a space whose dimension is the number of labels.
 
 **How the definition helps.** Cutting the torus along one circle gives a sphere with two holes, with one summand per label (our own). Each summand carries a label and its dual, so it has dimension one, and the dimensions add up to the number of labels.
 
@@ -4049,11 +4049,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18M40 (Dagger categories, categorical quantum mechanics), 81P45. arXiv quant-ph, math.CT. Level 3: graduate.
 
-**Definition.** A uniform cloning family is a linear map d(V): V → V ⊗ V for each complex vector space V, with (f ⊗ f)d(V) = d(W)f for every linear f: V → W. For f equal to c times the identity this says c²d(V) = c·d(V), since f ⊗ f scales by c². The maps must also be coassociative and cocommutative, with d(ℂ)(1) = 1 ⊗ 1 (our own).
+**Definition.** A uniform cloning family is a linear map d(V): V → V ⊗ V for each complex vector space V, with (f ⊗ f)d(V) = d(W)f for every linear f: V → W. The maps must also be coassociative and cocommutative, with d(ℂ)(1) = 1 ⊗ 1 (our own).
 
 **Problem.** Complex vector spaces with their tensor product admit no uniform cloning family.
 
-**How the definition helps.** Taking c = 2 gives 4d(V) = 2d(V), so every d(V) is zero (our own). This contradicts d(ℂ)(1) = 1 ⊗ 1.
+**How the definition helps.** For f equal to c times the identity, the definition says c²d(V) = c·d(V), since f ⊗ f scales by c². Taking c = 2 gives 4d(V) = 2d(V), so every d(V) is zero (our own). This contradicts d(ℂ)(1) = 1 ⊗ 1.
 
 **nLab:** [no-cloning theorem](https://ncatlab.org/nlab/show/no-cloning+theorem). It says: “Quantum theoretically, this effect is ultimately due to the non-cartesian nature of the tensor product of vector/Hilbert spaces of quantum states (category theoretically it refers to this tensor product lacking natural diagonal morphisms)”
 
@@ -4123,11 +4123,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 18M80 (Species, Hopf monoids, operads in combinatorics), 05A15. arXiv math.CO, math.CT. Level 3: graduate.
 
-**Definition.** A species G assigns to each finite set its set of G-structures, functorially along bijections. Its positive part G₊ keeps the structures on nonempty sets and drops those on the empty set, so exactly one empty structure means G = 1 + G₊. Virtual species allow formal differences of species.
+**Definition.** A species G assigns to each finite set its set of G-structures, functorially along bijections. Its positive part G₊ keeps the structures on nonempty sets and drops those on the empty set. Virtual species allow formal differences of species.
 
-**Problem.** A species G with exactly one structure on the empty set has a multiplicative inverse, given by an alternating geometric series in G₊.
+**Problem.** A species G with exactly one structure on the empty set has a multiplicative inverse among virtual species, given by an alternating geometric series in G₊. Here a product of species splits the set into ordered blocks and puts one structure on each block.
 
-**How the definition helps.** As for a power series 1 + x, the alternating geometric series 1 − G₊ + G₊² − … inverts G = 1 + G₊. The sum is finite on each set, because G₊ᵏ needs k nonempty blocks and vanishes on sets with fewer than k elements (our own). The species of nonempty sets has no empty structure, so no product with it has exactly one (our own).
+**How the definition helps.** Exactly one empty structure means G = 1 + G₊. As for a power series 1 + x, the alternating geometric series 1 − G₊ + G₊² − … inverts G = 1 + G₊. The sum is finite on each set, because G₊ᵏ needs k nonempty blocks and vanishes on sets with fewer than k elements (our own). The species of nonempty sets has no empty structure, so no product with it has exactly one (our own).
 
 **Paper or page:** [On combinatorial differential operators on species of structures](https://arxiv.org/abs/2305.05059). It says: “Let G be a species of structures such that G(0) = 1. Then the multiplicative inverse of G is given by G⁻¹ = 1/G = Σₖ≥₀ (−1)ᵏ(G₊)ᵏ”
 
@@ -4141,9 +4141,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18M80 (Species, Hopf monoids, operads in combinatorics), 05A15. arXiv math.CO, math.CT. Level 3: graduate.
 
-**Definition.** A species F assigns to each finite set the finite set of structures of some kind on it, and to each bijection the relabelling of structures. Its exponential generating function is ∑ₙ \|F(n)\| xⁿ/n!, which counts the labelled structures on n-element sets.
+**Definition.** A species F assigns to each finite set the finite set of structures of some kind on it, and to each bijection the relabelling of structures. Its exponential generating function is ∑ₙ \|F(n)\| xⁿ/n!, which counts the labelled structures on n-element sets. The composition F∘G, for G with no empty structure, puts a G-structure on each block of a partition and an F-structure on the set of blocks.
 
-**Problem.** Exponential generating functions take species sums and Cauchy products to sums and products of power series. They take composition to power-series composition when the inner species has no empty structure. Thus an isomorphism of species gives an identity of generating functions.
+**Problem.** Exponential generating functions take sums, Cauchy products and compositions of species to sums, products and compositions of power series. So an isomorphism of species gives an identity of generating functions.
 
 **How the definition helps.** The generating function only counts structures, so isomorphic species have equal coefficients. A sum chooses a summand, a product splits the labels into an ordered pair of sets, and composition puts inner structures on the blocks of a partition (our own). The labelled counting formulas then give the sum, product and composition of power series.
 
@@ -4159,11 +4159,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18N10 (2-categories, bicategories, double categories), 18A40. arXiv math.CT. Level 3: graduate.
 
-**Definition.** An adjoint equivalence on a 1-cell f is a 1-cell g with invertible 2-cells η: 1 ≅ g f and ε: f g ≅ 1 that satisfy the triangle identities of an adjunction. The triangle identities make g, η and ε unique up to a unique compatible isomorphism (our own).
+**Definition.** An adjoint equivalence on a 1-cell f of a 2-category is a 1-cell g with invertible 2-cells η: 1 ≅ g f and ε: f g ≅ 1. These must satisfy the triangle identities of an adjunction.
 
 **Problem.** For a fixed 1-cell f in a 2-category, the category of adjoint-equivalence data (g, η, ε) on f is either empty or equivalent to the terminal category. So these data carry no more information than the property that f is an equivalence.
 
-**How the definition helps.** Right adjoints are unique up to a unique isomorphism compatible with unit and counit, so any two choices are joined by exactly one map (our own). Every equivalence can be made an adjoint equivalence by changing ε. So the category of choices is empty or has exactly one arrow between any two objects.
+**How the definition helps.** The triangle identities make g a right adjoint of f, and right adjoints are unique up to a unique isomorphism compatible with unit and counit (our own). So any two choices are joined by exactly one map (our own). Every equivalence can be made an adjoint equivalence by changing ε. So the category of choices is empty or has exactly one arrow between any two objects.
 
 **nLab:** [adjoint equivalence](https://ncatlab.org/nlab/show/adjoint+equivalence), [stuff, structure, property](https://ncatlab.org/nlab/show/stuff%2C+structure%2C+property). It says: “In other words, adjoint equivalences are the way to make the property of "being an equivalence" completely into "algebraic" structure.”
 
@@ -4177,11 +4177,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18N10 (2-categories, bicategories, double categories), 18B10, 18A40. arXiv math.CT. Level 3: graduate.
 
-**Definition.** In a bicategory K, a 2-category whose composition is associative only up to coherent isomorphism, a morphism f: a → b is a map if it has a right adjoint f\*: b → a. Map K keeps only the maps. In Rel, the unit of the adjunction says each input has a related output, and the counit says that output is unique (our own).
+**Definition.** A bicategory is a 2-category whose composition is associative only up to coherent isomorphism. A morphism f: a → b in a bicategory K is a map if it has a right adjoint f\*: b → a. Map K keeps only the maps.
 
-**Problem.** In the bicategory Rel, the maps are exactly the graphs of functions, so Map Rel ≃ Set. For C with finite limits, Map Span(C) ≃ C, where a span from x to y is a pair x ← s → y.
+**Problem.** In the bicategory Rel of sets and relations, the maps are exactly the graphs of functions, so Map Rel ≃ Set. For C with finite limits, Map Span(C) ≃ C, where a span from x to y is a pair x ← s → y.
 
-**How the definition helps.** In Rel the right adjoint of a relation is its converse, so the definition says that the relation is total and single-valued, a function (our own). A span x ← s → y has a right adjoint exactly when its left leg is invertible (our own). Such a span is the graph of a map x → y, so Map Span(C) ≃ C.
+**How the definition helps.** In Rel the right adjoint of a relation is its converse (our own). The unit of the adjunction says each input has a related output, and the counit says that output is unique, so the relation is a function (our own). A span x ← s → y has a right adjoint exactly when its left leg is invertible (our own). Such a span is the graph of a map x → y, so Map Span(C) ≃ C.
 
 **nLab:** [bicategory of maps](https://ncatlab.org/nlab/show/bicategory+of+maps). It says: “In the bicategory Rel of sets and relations, a relation is a map if and only if it is the graph of a function. Consequently, Map Rel is equivalent to Set.”
 
@@ -4195,11 +4195,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18C35, 18N55. arXiv math.AT, math.CT. Level 3: graduate.
 
-**Definition.** A combinatorial model category is a model category on a locally presentable category whose cofibrations and acyclic cofibrations are generated by sets of maps. Locally presentable means it has all small colimits and, for some regular cardinal κ, every object is a κ-filtered colimit of objects from a set of κ-presentable ones.
+**Definition.** A combinatorial model category is a model category on a locally presentable category whose cofibrations and acyclic cofibrations are generated by sets of maps. A category is locally presentable if it has all small colimits and a set of κ-presentable objects, for some regular cardinal κ. Every object must be a κ-filtered colimit of objects from this set.
 
-**Problem.** In a locally presentable category, let W be an accessible, accessibly embedded class of maps with two-out-of-three and closed under retracts, and I a set of maps with I-injectives in W and cof(I) ∩ W closed under pushouts and transfinite composition. Then W and cof(I) form a combinatorial model structure (Smith), which yields left Bousfield localizations at sets of maps in left proper combinatorial model categories.
+**Problem.** Let W be a class of maps and I a set of maps in a locally presentable category, subject to closure and accessibility conditions that we omit. Then there is a combinatorial model structure with weak equivalences W and cofibrations generated by I (Smith).
 
-**How the definition helps.** Local presentability runs the small object argument, so the set I generates cof(I) by pushouts, transfinite composites and retracts (our own). Smith's recognition theorem then builds the model structure from W and I alone, without generating acyclic cofibrations. Its localization theorem applies this to the larger class of weak equivalences (our own).
+**How the definition helps.** Local presentability runs the small object argument, so the set I generates the cofibrations by pushouts, transfinite composites and retracts (our own). Smith's recognition theorem then builds the model structure from W and I alone, without a given set of generating acyclic cofibrations. Applied to a larger class W, it yields left Bousfield localizations at sets of maps in left proper combinatorial model categories (our own).
 
 **nLab:** [combinatorial model category](https://ncatlab.org/nlab/show/combinatorial+model+category). It says: “Jeff Smith's theorem characterizes combinatorial model categories just in terms of weak equivalences and generating cofibrations, hence using only two third of the input data explicitly required.”
 
@@ -4250,7 +4250,7 @@
 
 *True by definition.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 55U35. arXiv math.AT, math.CT. Level 3: graduate.
 
-**Definition.** A cofibration has the left lifting property against every acyclic fibration, a map that is both a fibration and a weak equivalence. That is, every commutative square with the cofibration on the left and an acyclic fibration on the right has a diagonal filler.
+**Definition.** An acyclic fibration in a model category is a map that is both a fibration and a weak equivalence. The cofibrations are exactly the maps with the left lifting property against every acyclic fibration. This property says that every commutative square with the map on the left and an acyclic fibration on the right has a diagonal filler.
 
 **Problem.** In a model category, a pushout of a cofibration along any map is again a cofibration. Cofibrations are also closed under composition and retracts.
 
@@ -4270,7 +4270,7 @@
 
 *True by definition.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 55U35. arXiv math.AT. Level 3: graduate.
 
-**Definition.** For a class S of maps, its left lifting class is the maps with a diagonal filler in every commutative square whose right edge lies in S, and its right lifting class uses S on the left. In a model category, cofibrations are the left lifting class of acyclic fibrations, and fibrations the right lifting class of acyclic cofibrations.
+**Definition.** The left lifting class of a class S of maps is the maps with a diagonal filler in every commutative square whose right edge lies in S. The right lifting class of S uses S on the left edge. In a model category, cofibrations are the left lifting class of acyclic fibrations, and fibrations are the right lifting class of acyclic cofibrations.
 
 **Problem.** On a fixed category, any two of the three classes of a model structure determine the third.
 
@@ -4288,11 +4288,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18N55. arXiv math.AT, math.CT. Level 3: graduate.
 
-**Definition.** In a model category, an object X is fibrant-cofibrant if X → 1 is a fibration and 0 → X is a cofibration, for 1 terminal and 0 initial. Between such objects, homotopy through cylinder objects is an equivalence relation on the ordinary set of maps (our own).
+**Definition.** In a model category, an object X is fibrant-cofibrant if X → 1 is a fibration and 0 → X is a cofibration, for 1 terminal and 0 initial. Two maps X → Y are homotopic if one map from a cylinder object, a stand-in for X × \[0, 1\], restricts to both.
 
-**Problem.** If C has a model structure, every morphism of the homotopy category C\[W⁻¹\] is a homotopy class of maps between fibrant-cofibrant replacements. So C\[W⁻¹\] has a set of morphisms between any two objects when C does.
+**Problem.** If C has a model structure with weak equivalences W, every morphism of the homotopy category C\[W⁻¹\] is a homotopy class of maps between fibrant-cofibrant replacements. So C\[W⁻¹\] has a set of morphisms between any two objects when C does.
 
-**How the definition helps.** Quillen's theorem identifies the maps of C\[W⁻¹\] with homotopy classes of maps between fibrant-cofibrant replacements (our own). A quotient of a set is a set, so each hom of the localization is a set. Without a model structure, the zigzags of a localization need not form a set.
+**How the definition helps.** Between fibrant-cofibrant objects, homotopy is an equivalence relation on the ordinary set of maps (our own). Quillen's theorem identifies the maps of C\[W⁻¹\] with the homotopy classes of maps between fibrant-cofibrant replacements (our own). A quotient of a set is a set, so each hom of the localization is a set. Without a model structure, the zigzags of a localization need not form a set.
 
 **nLab:** [homotopy category of a model category](https://ncatlab.org/nlab/show/homotopy+category+of+a+model+category), [homotopy category](https://ncatlab.org/nlab/show/homotopy+category), [model category](https://ncatlab.org/nlab/show/model+category). It says: “A model category structure (𝒞(W,Fib,Cof)) on some category 𝒞 is a means to guarantee the local smallness and to improve the tractability of the homotopy category”
 
@@ -4326,11 +4326,11 @@
 
 *True by definition.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 55U35. arXiv math.AT, math.CT. Level 3: graduate.
 
-**Definition.** A Quillen adjunction is an adjunction L ⊣ R between model categories whose left adjoint L preserves cofibrations and acyclic cofibrations, those that are also weak equivalences. Adjunction turns a lifting square for L(f) against g into a lifting square for f against R(g) (our own).
+**Definition.** A Quillen adjunction is an adjunction L ⊣ R between model categories whose left adjoint L preserves cofibrations and acyclic cofibrations, those that are also weak equivalences.
 
 **Problem.** An adjunction between model categories is Quillen exactly when its right adjoint preserves fibrations and acyclic fibrations.
 
-**How the definition helps.** A lifting problem for L(f) against g has a solution exactly when the matching one for f against R(g) does. Cofibrations are detected by lifting against acyclic fibrations, and acyclic cofibrations by lifting against fibrations. So L preserves the first pair exactly when R preserves the second (our own).
+**How the definition helps.** Adjunction turns a lifting square for L(f) against g into a lifting square for f against R(g), and one has a filler exactly when the other does (our own). Cofibrations are detected by lifting against acyclic fibrations, and acyclic cofibrations by lifting against fibrations. So L preserves the first pair exactly when R preserves the second (our own).
 
 **nLab:** [Quillen adjunction](https://ncatlab.org/nlab/show/Quillen+adjunction). It says: “A left adjoint L between model categories preserves acyclic cofibrations precisely if its right adjoint R preserves fibrations.”
 
@@ -4382,7 +4382,7 @@
 
 *True by definition.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 55U35, 18A30. arXiv math.AT, math.CT. Level 3: graduate.
 
-**Definition.** For diagrams of small shape D in a model category, the projective model structure, when it exists, has as fibrations and weak equivalences the maps that are fibrations and weak equivalences at every object of D. So a constant diagram on a fibration is a projective fibration (our own).
+**Definition.** Consider diagrams of small shape D in a model category. In the projective model structure, when it exists, a map of diagrams is a fibration or a weak equivalence when it is one at every object of D.
 
 **Problem.** The colimit functor for the projective model structure is left Quillen, meaning it preserves cofibrations and cofibrations that are weak equivalences.
 
@@ -4404,7 +4404,7 @@
 
 **Definition.** A class W satisfies two-out-of-six if, for every composable triple u,v,w, membership of vu and wv in W implies membership of u,v,w and wvu.
 
-**Problem.** If W contains the identities and satisfies 2-out-of-6, then W contains all isomorphisms and satisfies 2-out-of-3. If W also admits a calculus of fractions, 2-out-of-6 is equivalent to saturation: every map that becomes invertible in C\[W⁻¹\] is in W (Kashiwara–Schapira).
+**Problem.** If W contains the identities and satisfies two-out-of-six, then W contains all isomorphisms and satisfies two-out-of-three. If W also admits a calculus of fractions, two-out-of-six is equivalent to saturation: every map that becomes invertible in the localization C\[W⁻¹\] is in W (Kashiwara–Schapira).
 
 **How the definition helps.** For an isomorphism f, apply two-out-of-six to f, f⁻¹, f: both composites are identities, so f is in W (our own). Inserting an identity before, between or after two composable maps gives the three cases of two-out-of-three. Kashiwara and Schapira's criterion gives the equivalence with saturation under a calculus of fractions.
 
@@ -4421,11 +4421,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 55P10. arXiv math.AT, math.CT. Level 3: graduate.
 
-**Definition.** In a model category, X is fibrant-cofibrant if its map to the terminal object is a fibration and the map from the initial object is a cofibration. Between such objects, every weak equivalence has an inverse up to homotopy (Quillen).
+**Definition.** An object X of a model category is fibrant-cofibrant if its map to the terminal object is a fibration and its map from the initial object is a cofibration.
 
 **Problem.** Every weak homotopy equivalence between CW complexes is a homotopy equivalence (Whitehead).
 
-**How the definition helps.** In the classical model structure on spaces, every space is fibrant and every CW complex is cofibrant (our own). So Quillen's theorem gives a homotopy inverse, and the cylinder X × \[0, 1\] makes it an ordinary homotopy inverse (our own).
+**How the definition helps.** Quillen's theorem says that every weak equivalence between fibrant-cofibrant objects has an inverse up to homotopy. In the classical model structure on spaces, every space is fibrant and every CW complex is cofibrant (our own). So a weak homotopy equivalence between CW complexes has such an inverse, and the cylinder X × \[0, 1\] makes it an ordinary homotopy inverse (our own).
 
 **nLab:** [Introduction to Homotopy Theory](https://ncatlab.org/nlab/show/Introduction+to+Homotopy+Theory), [Whitehead theorem](https://ncatlab.org/nlab/show/Whitehead+theorem), [model category](https://ncatlab.org/nlab/show/model+category). It says: “Let 𝒞 be a model category. A weak equivalence between two objects which are both fibrant and cofibrant is a homotopy equivalence.”
 
@@ -4458,7 +4458,7 @@
 
 *Rules out counterexamples.* MSC 18N45 (Categories of fibrations, relations to K-theory, relations to type theory), 18N40, 18A30. arXiv math.CT, math.AT. Level 3: graduate.
 
-**Definition.** A functor p: E → B is an isofibration if every isomorphism in B that starts at an image p(e) lifts to an isomorphism in E that starts at e. So every object of B isomorphic to p(e) is hit exactly, by an object isomorphic to e.
+**Definition.** A functor p: E → B is an isofibration if every isomorphism in B that starts at an image p(e) lifts to an isomorphism in E that starts at e. The pseudopullback of p and a functor q: C → B has as objects the triples of e, c and an isomorphism p(e) ≅ q(c). The strict pullback keeps only the pairs with p(e) = q(c).
 
 **Problem.** If either leg is an isofibration, the strict pullback of two functors into B is equivalent to their pseudopullback. So such strict pullbacks are invariant under equivalences of diagrams that keep this hypothesis.
 
@@ -4476,7 +4476,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N50 (Simplicial sets, simplicial objects), 55U10, 18N60. arXiv math.AT, math.CT. Level 3: graduate.
 
-**Definition.** An augmented simplicial set is a simplicial set with an extra set of (−1)-simplices, that is, a presheaf on the finite ordinals including the empty one. Its join is the Day convolution of ordinal sum, a tensor product of presheaves that preserves colimits in each variable.
+**Definition.** An augmented simplicial set is a simplicial set with an extra set of (−1)-simplices, that is, a presheaf on the finite ordinals including the empty one. The join S ⋆ T is the Day convolution of ordinal sum. Its value at an ordinal n is a colimit of the sets S(a) × T(b) over the maps n → a + b.
 
 **Problem.** The join of augmented simplicial sets preserves colimits in each variable separately. So the join of a horn with a simplex is the union of the joins of the faces of the horn with that simplex.
 
@@ -4494,11 +4494,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18N50 (Simplicial sets, simplicial objects), 55U10. arXiv math.AT. Level 3: graduate.
 
-**Definition.** The fat geometric realization ‖X•‖ of a simplicial space X• glues the pieces Xₙ × Δⁿ along the face maps only and never collapses degenerate simplices (it is the coend over injective order maps). So each stage attaches Xₙ × Δⁿ along Xₙ × ∂Δⁿ, which is always a cofibration.
+**Definition.** The fat geometric realization ‖X•‖ of a simplicial space X• glues the pieces Xₙ × Δⁿ along the face maps only. Unlike the ordinary realization, it never collapses degenerate simplices.
 
-**Problem.** Fat realization takes degreewise homotopy equivalences to homotopy equivalences. If every level has CW homotopy type, so does the fat realization. Both conclusions can fail for ordinary realization.
+**Problem.** Fat realization takes degreewise homotopy equivalences to homotopy equivalences, and it has CW homotopy type if every level does. Both conclusions can fail for ordinary realization.
 
-**How the definition helps.** Each stage glues along Xₙ × ∂Δⁿ → Xₙ × Δⁿ, a cofibration whatever Xₙ is (our own). Segal’s gluing results then give homotopy invariance and keep CW homotopy type. Ordinary realization also collapses degeneracies, and those inclusions need not be cofibrations.
+**How the definition helps.** Each stage attaches Xₙ × Δⁿ along Xₙ × ∂Δⁿ, which is a cofibration whatever Xₙ is (our own). Segal’s gluing results then give homotopy invariance and keep CW homotopy type. Ordinary realization also collapses degeneracies, and those inclusions need not be cofibrations.
 
 **nLab:** [geometric realization of simplicial topological spaces](https://ncatlab.org/nlab/show/geometric+realization+of+simplicial+topological+spaces). It says: “If f : X• → Y• is degreewise a homotopy equivalence, then also ‖f‖ is a homotopy equivalence.”
 
@@ -4531,7 +4531,7 @@
 
 *True by definition.* MSC 18N50 (Simplicial sets, simplicial objects), 55U10. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A simplicial space X is proper if, in every degree n, the degenerate n-simplices form a subspace whose inclusion into Xₙ is a closed cofibration, an inclusion with the homotopy extension property. So each new level of the realization is glued on along a cofibration.
+**Definition.** A simplicial space X is proper if, in every degree n, the inclusion of the subspace of degenerate n-simplices into Xₙ is a closed cofibration. A closed cofibration is a closed inclusion with the homotopy extension property.
 
 **Problem.** An objectwise weak homotopy equivalence X• → Y• between proper simplicial spaces gives a weak homotopy equivalence \|X•\| → \|Y•\| of geometric realizations.
 
@@ -4552,13 +4552,13 @@
 
 **Definition.** The horn Λₖ\[n\] is the n-simplex Δ\[n\] with its interior and its k-th face removed. It exists only for n ≥ 1, so every horn contains a vertex and the 0-simplex has no horn.
 
-**Problem.** The empty simplicial set, the nerve of the empty groupoid, is a Kan complex. Every map out of the empty simplicial set is a Kan fibration.
+**Problem.** The empty simplicial set, the nerve of the empty groupoid, is a Kan complex: each horn in it extends to a simplex. Every map out of the empty simplicial set is a Kan fibration.
 
 **How the definition helps.** Every horn contains a vertex, so no horn maps into the empty simplicial set. So every horn-filling condition holds vacuously for the empty simplicial set and for every map out of it (our own). An empty horn of the 0-simplex would need a filler, a vertex, in the empty simplicial set.
 
 **nLab:** [horn](https://ncatlab.org/nlab/show/horn). It says: “In particular one must not declare a would-be horn of the 0-simplex to be itself the empty simplicial set, as that would make the nerve of the empty groupoid fail to be a Kan complex”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Transferring the model structure makes Sing preserve weak equivalences by definition
 
@@ -4602,7 +4602,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18D30. arXiv math.CT, math.AT. Level 3: graduate.
 
-**Definition.** A Cartesian fibration of ∞-categories is an inner fibration p in which every base arrow f : d₁ → d₂ has, at each object over d₂, a Cartesian lift, a universal arrow over f ending at that object. Universal means that maps into its source are, up to equivalence, maps into its target whose image factors through f.
+**Definition.** A Cartesian lift of a base arrow f : d₁ → d₂ at an object x over d₂ is a universal arrow over f ending at x. Universal means that maps into its source are, up to equivalence, maps into its target whose image factors through f. A Cartesian fibration of ∞-categories is an inner fibration in which every base arrow has a Cartesian lift at each object over its target.
 
 **Problem.** In a Cartesian fibration over D, each morphism f : d₁ → d₂ gives a functor from the fiber over d₂ to the fiber over d₁, unique up to contractible choice. By the straightening theorem, Cartesian fibrations over D are equivalent to functors Dᵒᵖ → (∞,1)Cat.
 
@@ -4620,7 +4620,7 @@
 
 *Rules out counterexamples.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18A30. arXiv math.CT, math.AT. Level 3: graduate.
 
-**Definition.** An idempotent in an ∞-category C is a functor Idem → C from the walking idempotent, the nerve of the free category on one idempotent map, so it carries e ∘ e ≃ e and all higher coherences. It is effective, or splits, if it extends to the walking retraction Idem⁺.
+**Definition.** The walking idempotent Idem is the nerve of the free category on one idempotent map. An idempotent in an ∞-category C is a functor Idem → C, so it carries e ∘ e ≃ e and all higher coherences. It is effective, or splits, if it extends to the walking retraction Idem⁺.
 
 **Problem.** A coherent idempotent Idem → C in an ∞-category is effective (splits) exactly when it has a limit, or equivalently a colimit (Lurie).
 
@@ -4639,9 +4639,9 @@
 
 *Rules out counterexamples.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18N50. arXiv math.CT, math.AT. Level 3: graduate.
 
-**Definition.** A Segal space is a Reedy-fibrant simplicial space X whose Segal maps identify each Xₙ, up to weak equivalence, with strings of n composable arrows. It is complete if the degeneracy from the space of objects X₀ to the space of equivalences in X₁ is a weak equivalence, so equivalent objects are joined by a path in X₀.
+**Definition.** A Segal space is a Reedy-fibrant simplicial space X whose Segal maps identify each Xₙ, up to weak equivalence, with strings of n composable arrows. It is complete if the degeneracy from the space of objects X₀ to the space of equivalences in X₁ is a weak equivalence.
 
-**Problem.** A functor of ordinary categories is an equivalence exactly when the induced map of Rezk's classifying diagrams, which are complete Segal spaces, is a levelwise weak equivalence. For plain nerves, which are complete only for gaunt categories, such a map detects only isomorphism of categories.
+**Problem.** A functor of ordinary categories is an equivalence exactly when the induced map of Rezk's classifying diagrams, which are complete Segal spaces, is a levelwise weak equivalence. For plain nerves, which are complete only when every isomorphism is an identity, such a map detects only isomorphism of categories.
 
 **How the definition helps.** Completeness puts equivalent objects in one path component of X₀, so a levelwise weak equivalence of complete Segal spaces sees exactly an equivalence of categories. Rezk’s diagram in degree n is the nerve of the groupoid of n-arrow strings and their isomorphisms, and degrees 0 and 1 detect essential surjectivity and full faithfulness (our own). The walking isomorphism is equivalent to the terminal category, but their discrete nerves differ already in degree 0 (our own).
 
@@ -4712,7 +4712,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18G80. arXiv math.CT, math.AT. Level 3: graduate.
 
-**Definition.** A stable ∞-category has a zero object and all finite limits and colimits, and its pullback squares are exactly its pushout squares. So the cone of a map, its pushout along the map to 0, is functorial, and its defining square is also a pullback (our own).
+**Definition.** A stable ∞-category has a zero object and all finite limits and colimits, and its pullback squares are exactly its pushout squares. The cone of a map X → Y is its pushout along the map X → 0 (our own).
 
 **Problem.** The homotopy category of a stable ∞-category is triangulated, and the octahedral axiom holds (Lurie). In the stable ∞-category itself, the cone of a morphism is a pushout, so it is functorial.
 
@@ -4735,7 +4735,7 @@
 
 **Problem.** If an ∞-functor induces a functor of Ho-enriched homotopy categories that has a right adjoint, then the ∞-functor has a right adjoint (Lurie, HTT Prop. 5.2.2.12). The same claim with ordinary homotopy categories is false.
 
-**How the definition helps.** The enriched homotopy category keeps the homotopy type of mapping spaces, which is enough to build an ∞-adjunction (Lurie). In the ordinary Ho, π₀ is both left and right adjoint to Set ⊆ Ho, but π₀ : ∞Gpd → Set has no left adjoint. In our own reading the enriched version excludes this, since maps from a discrete set S into X form Xˢ, which is not discrete.
+**How the definition helps.** The enriched homotopy category keeps the homotopy type of mapping spaces, which is enough to build an ∞-adjunction (Lurie). In the ordinary Ho, π₀ is both left and right adjoint to Set ⊆ Ho, but π₀ : ∞Gpd → Set has no left adjoint. The enriched version excludes this, since maps from a discrete set S into X form Xˢ, which is not discrete (our own).
 
 **nLab:** [adjoint (infinity,1)-functor](https://ncatlab.org/nlab/show/adjoint+%28infinity%2C1%29-functor). It says: “For a counterexample, when Ho is considered as an ordinary category, π₀ : Ho → Set is both left and right adjoint to the inclusion Set ⊆ Ho. However, π₀ : ∞Gpd → Set does not have a left adjoint.”
 
@@ -4749,7 +4749,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18D20, 18N50. arXiv math.CT, math.AT. Level 3: graduate.
 
-**Definition.** An n-simplex of the homotopy coherent nerve N(C) of a simplicial category C is an n-simplex diagram in C that commutes up to homotopies, which commute up to higher homotopies, and so on. Formally it is a simplicial functor S\[Δⁿ\] → C, where the maps from i to j in S\[Δⁿ\] form the nerve of the poset of subsets of \[i,j\] containing i and j.
+**Definition.** The homotopy coherent nerve N(C) of a simplicial category C has as n-simplices the n-simplex diagrams in C that commute up to homotopies, higher homotopies between these, and so on. Formally an n-simplex is a simplicial functor S\[Δⁿ\] → C. The maps from i to j in S\[Δⁿ\] form the nerve of the poset of subsets of \[i, j\] that contain i and j.
 
 **Problem.** Cordier–Porter theorem: if every hom-object of C is a Kan complex, then the homotopy coherent nerve N(C) is a quasi-category. Here a homotopy coherent diagram of shape A in C is a simplicial map from the nerve of A to N(C).
 
@@ -4767,9 +4767,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18A05 (Definitions and generalizations in theory of categories), 18A15. arXiv math.CT, math.LO. Level 4: research.
 
-**Definition.** In the FOLDS signature for categories, no formula can say that two objects are equal, because the object sort has no equality predicate. Arrows form sorts that depend on a source and a target, and only parallel arrows can be equal.
+**Definition.** First-order logic with dependent sorts (FOLDS) is a logic in which a sort may depend on variables and only some sorts have equality. In the FOLDS signature for categories, arrows form sorts that depend on a source and a target, and only parallel arrows can be equal. The object sort has no equality predicate, so no formula can say that two objects are equal.
 
-**Problem.** In Makkai's first-order logic with dependent sorts (FOLDS), which has no equality of objects, every sentence is invariant under the matching notion of equivalence. So no statable property of objects can tell isomorphic objects apart.
+**Problem.** Every sentence of FOLDS in the signature for categories is invariant under equivalence of categories (Makkai). So no statable property of objects can tell isomorphic objects apart.
 
 **How the definition helps.** Without object equality, a formula can speak about objects only through arrows, and arrows transport along isomorphisms (our own). Makkai’s invariance theorem makes this precise by induction on formulas, including quantifiers over dependent sorts. So equivalent models satisfy the same sentences.
 
@@ -4785,15 +4785,15 @@
 
 *True by definition. Confidence: medium.* MSC 18A05 (Definitions and generalizations in theory of categories), 03B38. arXiv math.CT, math.LO. Level 4: research.
 
-**Definition.** A precategory in homotopy type theory, one whose hom-types are sets, is skeletal if for all objects a and b the map (a = b) → ‖a ≅ b‖ is an equivalence, where ‖–‖ keeps only whether a type has an element. So two objects are equal exactly when they are merely isomorphic, and a = b is a proposition.
+**Definition.** A precategory in homotopy type theory has a type of objects and hom-types that are sets. Write ‖A‖ for the truncation of a type A, which keeps only whether A has an element. A precategory is skeletal if for all objects a and b the map (a = b) → ‖a ≅ b‖ is an equivalence.
 
-**Problem.** In homotopy type theory, a skeletal precategory is a strict category, so being skeletal is a property. If it is also univalent, it is gaunt: its only isomorphisms are identities.
+**Problem.** In homotopy type theory, a skeletal precategory is a strict category, one whose objects form a set, so being skeletal is a property. If it is also univalent, meaning (a = b) ≃ (a ≅ b) for all objects, it is gaunt: its only isomorphisms are identities.
 
 **How the definition helps.** Since ‖a ≅ b‖ is a proposition, so is a = b, and the objects form a set: the precategory is strict. Univalence says (a = b) ≃ (a ≅ b), so a ≅ b is equivalent to its own truncation and is a proposition. Thus every isomorphism is unique and is an identity, which is gauntness.
 
 **nLab:** [skeletal category](https://ncatlab.org/nlab/show/skeletal+category). It says: “It follows that if a precategory is both skeletal and univalent, then a≅b is always a proposition (since it is equivalent to its propositional truncation), and thus the category is gaunt.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining graphs by reflexive relations makes them a quasitopos
 
@@ -4855,7 +4855,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18A32 (Factorization systems, substructures, quotient structures, congruences, amalgams), 18F60. arXiv math.CT. Level 4: research.
 
-**Definition.** A ternary factorization system is two orthogonal factorization systems (L₁,R₁) and (L₂,R₂) with L₁ ⊆ L₂, each factoring every arrow uniquely up to unique isomorphism as a left map followed by a right map. Its three classes are E = L₁, F = R₁ ∩ L₂ and M = R₂.
+**Definition.** An orthogonal factorization system (L, R) factors every arrow as a map in L followed by a map in R, uniquely up to unique isomorphism. A ternary factorization system is two orthogonal factorization systems (L₁, R₁) and (L₂, R₂) with L₁ ⊆ L₂. Its three classes are E = L₁, F = R₁ ∩ L₂ and M = R₂.
 
 **Problem.** In a ternary factorization system, every morphism factors as an E-map, then an F-map, then an M-map, uniquely up to unique isomorphism. In Top, this is a quotient map, then a continuous bijection, then a subspace embedding.
 
@@ -4892,11 +4892,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18B10 (Categories of spans/cospans, relations, or partial maps), 18A35, 68Q85. arXiv cs.LO, math.CT. Level 4: research.
 
-**Definition.** For an endofunctor F of sets, the Barr lift of a relation R ⊆ X × Y relates u in FX and v in FY exactly when some element of F(R) projects to u and to v. So a lifted relation is witnessed by F applied to R itself.
+**Definition.** Let F be an endofunctor of sets and R ⊆ X × Y a relation. The Barr lift of R relates u in FX and v in FY exactly when some element of F(R) projects to u and to v. A weak pullback is a square with the existence part of the pullback property but not the uniqueness part.
 
-**Problem.** If a set functor F preserves weak pullbacks, its Barr extension preserves composition of relations and identity relations. So the generic bisimulation, in which related states have successors related by the lifted relation, behaves well.
+**Problem.** If a set functor F preserves weak pullbacks, its Barr lift preserves composition of relations and identity relations. So bisimulations, the relations whose related states have successors related by the Barr lift, are closed under composition.
 
-**How the definition helps.** Composing lifted relations means merging witnesses in F(R) and F(S) that agree in the middle into one witness for the composite (our own), and preserving weak pullbacks gives exactly this. The reverse inclusion holds because F, with choice, keeps image factorizations. The identity relation is the diagonal, and it lifts to the diagonal (our own).
+**How the definition helps.** Composing lifted relations means merging witnesses in F(R) and F(S) that agree in the middle into one witness for the composite (our own). Preserving weak pullbacks gives exactly this merge. The reverse inclusion holds because F, with choice, keeps image factorizations. The identity relation is the diagonal, and it lifts to the diagonal (our own).
 
 **Paper or page:** [Identity-Preserving Lax Extensions and Where to Find Them](https://arxiv.org/abs/2410.14440v2). It says: “It is known that preservation of weak pullbacks is a sufficient condition for a functor to admit a normal lax extension (the Barr extension, which in fact is then even strict)”
 
@@ -4912,7 +4912,7 @@
 
 **Definition.** The Freyd cover of a locally small category T with terminal object 1 glues T to sets along its global sections Γ = Hom(1,−). Its objects are triples (X, U, u) with X a set, U an object of T, and u a function from X to Γ(U).
 
-**Problem.** In the free topos, the global sections functor Γ preserves finite colimits, so the terminal object is connected and projective. Hence its logic has the disjunction property and the existence property.
+**Problem.** In the free topos, the global sections functor Γ preserves finite colimits, so the terminal object is connected and projective. Hence its logic has the disjunction and existence properties: a provable P ∨ Q has P or Q provable, and a provable ∃x P(x) has a provable instance.
 
 **How the definition helps.** In the cover, the global elements of (X, U, u) are the elements of X, and taking X preserves finite colimits (our own). The cover of the free topos is a topos, so freeness gives a logical section back, which transports this property to Γ. Preserving finite colimits makes 1 connected and projective, which gives the disjunction and existence properties (our own).
 
@@ -4930,7 +4930,7 @@
 
 **Definition.** An adhesive category has pullbacks and pushouts along monomorphisms, and these pushouts behave like unions of sets by being van Kampen. That is, in every cube over such a pushout whose back and left faces are pullbacks, the top is a pushout exactly when the front and right faces are pullbacks.
 
-**Problem.** In an adhesive category, a pushout complement of a monomorphism followed by any map, when it exists, is unique up to unique isomorphism. So double-pushout rewriting with rules whose left leg is a monomorphism is well defined.
+**Problem.** In an adhesive category, let m: C → A be a monomorphism and g: A → D any map. A pushout complement, a pair of maps C → B → D that completes m and g to a pushout square, is unique up to unique isomorphism if it exists.
 
 **How the definition helps.** The van Kampen cube compares two candidate pushout complements of the same maps (our own). Lack and Sobociński’s theorem gives a unique isomorphism between them that commutes with their maps. So a double-pushout step with monic left leg does not depend on the complement chosen, whenever one exists.
 
@@ -4947,7 +4947,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18C10 (Theories (e.g., algebraic theories), structure, and semantics), 46A99. arXiv math.FA, math.CT. Level 4: research.
 
-**Definition.** Fix a topological field k as the scalar sort of the two-sorted theory of vector spaces. A model in Top is then a space X with continuous addition, zero and negation, and a scalar multiplication k × X → X continuous on the product space, satisfying the vector-space identities.
+**Definition.** The two-sorted theory of vector spaces has one sort for scalars and one sort for vectors. A model in Top with scalar sort a topological field k is a space X with continuous addition, zero and negation that satisfy the vector-space identities. Its scalar multiplication k × X → X must be continuous on the product space.
 
 **Problem.** Topological vector spaces over a fixed topological field k are exactly the models in Top with scalar sort k of the two-sorted vector-space theory.
 
@@ -4955,7 +4955,7 @@
 
 **nLab:** [topological vector space](https://ncatlab.org/nlab/show/topological+vector+space). It says: “Much as a topological group is a group object in Top, so a TVS is the same as a vector space internal to Top ... provided that we use the two-sorted notion of vector space (k, X)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A universal property defines closed intervals without first defining the real numbers
 
@@ -4999,15 +4999,15 @@
 
 *True by definition.* MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads). arXiv math.CT. Level 4: research.
 
-**Definition.** A natural transformation F → T from an endofunctor to a monad is algebraically free if restricting along it identifies T-algebras with F-algebras, objects X with a map FX → X, over the base category.
+**Definition.** An F-algebra for an endofunctor F is an object X with a map FX → X. A natural transformation F → T to a monad T is algebraically free if restricting along it identifies T-algebras with F-algebras, over the base category.
 
-**Problem.** An algebraically free monad on F is free on F in the ordinary sense. Every natural map F → S factors uniquely through a map T → S that preserves the monad unit and multiplication.
+**Problem.** An algebraically free monad T on F is free on F in the ordinary sense. That is, every natural map from F to a monad S factors uniquely through a map T → S that preserves the monad unit and multiplication.
 
 **How the definition helps.** Monad maps T → S correspond to functors from S-algebras to T-algebras over the base (Eilenberg–Moore). Algebraic freeness turns these into functors from S-algebras to F-algebras over the base, which correspond to transformations F → S (our own). So each F → S factors uniquely through a monad map T → S.
 
 **nLab:** [free monad](https://ncatlab.org/nlab/show/free+monad). It says: “We say that a monad T is algebraically-free on an endofunctor F if the category T Alg<sub>mnd</sub> of T-algebras (in the sense of algebras for a monad) is equivalent to the category F Alg<sub>endo</sub> of F-algebras (in the sense of algebras for an endofunctor).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cartesian monads make T-spans a bicategory, so generalized multicategories exist
 
@@ -5015,7 +5015,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18M65, 18N10. arXiv math.CT. Level 4: research.
 
-**Definition.** A monad T on a category with pullbacks is cartesian if T preserves pullbacks and every naturality square of its unit and multiplication is a pullback. So composing T-spans by pullback and multiplication is associative and unital up to invertible 2-cells.
+**Definition.** A monad T on a category with pullbacks is cartesian if T preserves pullbacks and every naturality square of its unit and multiplication is a pullback. A T-span from E to E′ is a pair of maps TE ← M → E′.
 
 **Problem.** If T is a cartesian monad, the T-spans T E ← M → E′ form a bicategory, with composition by pullback and the multiplication of T. A T-multicategory is then a monad in this bicategory, as a category is a monad in spans of sets.
 
@@ -5035,7 +5035,7 @@
 
 **Definition.** The codensity monad of G : D → C is the right Kan extension T of G along itself, when it exists, with counit ε : TG → G. Its universal property says that transformations H → T are the same as transformations HG → G, matched by whiskering with G and composing with ε.
 
-**Problem.** Let the right Kan extension T of G along itself exist. The unit comes from factoring the identity of G through ε, and the multiplication from factoring ε ∘ T ε. With these, T is a monad.
+**Problem.** Let T be the right Kan extension of G along itself, with counit ε. With the unit that factors the identity of G through ε and the multiplication that factors ε ∘ Tε, T is a monad.
 
 **How the definition helps.** Two transformations into T are equal when they agree after whiskering by G and composing with ε. After this step both unit laws reduce to ε (our own). Both associativity composites reduce to ε ∘ Tε ∘ T²ε by naturality (our own).
 
@@ -5043,7 +5043,7 @@
 
 **Paper or page:** [Probability monads as codensity monads, Proposition 2.1](https://arxiv.org/abs/2111.01250). It says: “The triple (Tᴳ, η, μ) is a monad.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Frobenius monads as two-sided adjunctions make free algebras also cofree
 
@@ -5069,7 +5069,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18C15 (Monads (= standard construction, triple or triad), algebras for monads, homology and derived functors for monads), 18C10. arXiv math.CT. Level 4: research.
 
-**Definition.** Fix a small dense full subcategory 𝒜 of ℰ, the arities. A monad T is 𝒜-nervous if T-algebras are exactly the models of its theory: the nerve from T-algebras to presheaves on the free T-algebras on 𝒜 is fully faithful, with image the presheaves that restrict to nerves of objects of ℰ.
+**Definition.** Fix a small dense full subcategory 𝒜 of ℰ, the arities. Each algebra of a monad T on ℰ gives a presheaf, its nerve, on the category of free T-algebras on objects of 𝒜. T is 𝒜-nervous if the nerve functor is fully faithful, with image the presheaves that restrict to nerves of objects of ℰ.
 
 **Problem.** The constructions between monads and theories form an adjunction whose fixed points are exactly the nervous monads and the theories. So nervous monads correspond to theories, and every monad with arities is nervous (Theorem 43).
 
@@ -5163,9 +5163,9 @@
 
 **Definition.** A lens from a state type S to a view type V is a pair of maps, get : S → V and put : V × S → S. The lens is lawful (very well-behaved) when three laws hold. Get after put returns the value that put wrote, putting back what get read changes nothing, and a second put overwrites the first.
 
-**Problem.** For an inhabited view set V, lawful lenses on S correspond to splittings S ≅ D × V, up to isomorphism of D, with get the projection and put replacing the V-coordinate. They also correspond to coalgebras for the costate comonad S ↦ V × (V → S).
+**Problem.** For a nonempty set V, lawful lenses from S to V correspond to splittings S ≅ D × V, up to isomorphism of D. In such a splitting, get is the projection and put replaces the V-coordinate.
 
-**How the definition helps.** The three laws say that put replaces one coordinate and leaves the rest alone, so S splits. Fix v₀ in V, let D be the fibre of get over v₀, and send s to (put(v₀,s), get(s)), with inverse (d,v) ↦ put(v,d) (our own). Currying put and pairing it with get gives the coalgebra, whose equations are the lens laws (our own).
+**How the definition helps.** The three laws say that put replaces one coordinate and leaves the rest alone, so S splits. Fix v₀ in V, let D be the fibre of get over v₀, and send s to (put(v₀,s), get(s)), with inverse (d,v) ↦ put(v,d) (our own). Lawful lenses also correspond to coalgebras for the costate comonad S ↦ V × (V → S). Currying put and pairing it with get gives the coalgebra, whose equations are the lens laws (our own).
 
 **nLab:** [lens (in computer science)](https://ncatlab.org/nlab/show/lens+%28in+computer+science%29). It says: “those for which updates of the "view" V completely overwrite any previous such changes -- turn out to equivalently be data base types of product form S = D × V with "view" given by projecting onto the V-factor.”
 
@@ -5180,7 +5180,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18C50 (Categorical semantics of formal languages), 18B35, 03B40. arXiv cs.LO, math.CT. Level 4: research.
 
-**Definition.** A category is algebraically compact if every endofunctor F has an initial algebra (a map FX → X) and a final coalgebra (a map X → FX), and the canonical map between them is an isomorphism. So one object is both the least and the greatest fixed point of F.
+**Definition.** A category is algebraically compact if every endofunctor F has an initial algebra and a final coalgebra that are canonically isomorphic. An algebra is a map FX → X, and a coalgebra is a map X → FX. So one object is both the least and the greatest fixed point of F.
 
 **Problem.** If C is algebraically compact, every mixed-variance equation X ≅ T(X, X), for a functor T : Cᵒᵖ × C → C, has a solution. An example is X ≅ (X → X) for the untyped lambda calculus.
 
@@ -5198,11 +5198,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18C50 (Categorical semantics of formal languages), 65D25, 18D30. arXiv cs.PL, math.CT. Level 4: research.
 
-**Definition.** Take the source language to be Syn, the initial category with structure S, such as products, function types and primitive operations. Forward and reverse CHAD are the unique S-preserving functors from Syn into two Grothendieck-construction categories, Σ(C, L) and Σ(C, Lᵒᵖ), so they are fixed by the derivatives chosen for the primitives.
+**Definition.** Let Syn be the source language, taken as the initial category with a structure S, such as products, function types and primitive operations. Forward and reverse CHAD (combinatory homomorphic automatic differentiation) are the S-preserving functors from Syn into two categories built by the Grothendieck construction. Each is the unique such functor that sends every primitive operation to its chosen derivative, or transposed derivative.
 
 **Problem.** For programs between first-order types, which may be higher-order inside, forward CHAD computes the correct derivative and reverse CHAD the transposed derivative. This assumes that the derivatives of the primitive operations are correct.
 
-**How the definition helps.** Because Syn is initial, automatic differentiation is compositional by definition: its values on the primitive operations fix it everywhere. The nLab says that the proof is a standard logical relations argument. Viewed abstractly, it follows because the Artin gluing of an S-category is again an S-category.
+**How the definition helps.** Because Syn is initial, CHAD is compositional by definition: its values on the primitive operations fix it everywhere. Correctness then follows by a standard logical relations argument. Viewed abstractly, it follows because the Artin gluing of an S-category along a representable functor is again an S-category.
 
 **nLab:** [automatic differentiation](https://ncatlab.org/nlab/show/automatic+differentiation). It says: “Viewed more abstractly, the proof follows automatically because the Artin gluing along a representable functor (like the hom out of the real numbers) of an S-category is itself again an S-category, for common most choices of S.”
 
@@ -5221,7 +5221,7 @@
 
 **Problem.** A split comprehension category with strictly stable interpretations of the required type formers models dependent type theory, with substitution given by reindexing. Hofmann’s construction supplies such a split interpretation from a locally cartesian closed category.
 
-**How the definition helps.** Syntax has strictly associative substitution, and a split cleavage gives exactly that, while chosen pullbacks in a locally cartesian closed category agree with iterated ones only up to isomorphism (our own). Hofmann’s coherence construction turns such a category into a split model with strictly stable type formers.
+**How the definition helps.** Syntax has strictly associative substitution, and a split comprehension category gives exactly that. Chosen pullbacks in a locally cartesian closed category agree with iterated ones only up to isomorphism, so they give no split model directly (our own). Hofmann’s coherence construction turns such a category into a split model with strictly stable type formers.
 
 **nLab:** [categorical semantics of dependent type theory](https://ncatlab.org/nlab/show/categorical+semantics+of+dependent+type+theory). It says: “The way this is generally dealt with is to introduce a category-theoretic structure which does have a "substitution" operation which is strictly associative, hence does correspond directly to type theory”
 
@@ -5241,7 +5241,7 @@
 
 **Problem.** Every small C\*-category has a faithful \*-functor into the category Hilb of Hilbert spaces, an analogue of the GNS representation of a C\*-algebra.
 
-**How the definition helps.** A representation on Hilbert spaces makes every a\*a a positive operator, and the C\*-identity alone does not give this. On two objects with all hom-spaces ℂ, put a\* = conj(a) on endomorphisms but a\* = −conj(a) between the objects; then a\*a is negative, so no faithful representation exists. That the axiom is what the theorem needs is our reading of the page.
+**How the definition helps.** Positivity makes each a\*a positive in the C\*-algebra End(x), so each state φ gives the positive form φ(a\*b) of the GNS construction (our own). The C\*-identity alone does not give this. On two objects with all hom-spaces ℂ, put a\* = conj(a) on endomorphisms and a\* = −conj(a) between the objects. Then a\*a is negative, but a representation makes every a\*a a positive operator, so no faithful one exists.
 
 **nLab:** [C-star-category](https://ncatlab.org/nlab/show/C-star-category). It says: “Unlike C\*-algebras, this does not follow automatically, as can be seen by considering the category with two objects x,y with all morphism sets a copy of ℂ”
 
@@ -5255,11 +5255,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18D20 (Enriched categories (over closed or monoidal categories)), 51F30. arXiv math.CT, math.MG. Level 4: research.
 
-**Definition.** A Lawvere metric space has distances in \[0,∞\] with d(x,x) = 0 and the triangle inequality, but need not be symmetric. It is Isbell convex if every family of points xᵢ with radii rᵢ, sᵢ in \[0,∞\] and d(xᵢ,xⱼ) ≤ rᵢ + sⱼ for all i, j has a common point z with d(xᵢ,z) ≤ rᵢ and d(z,xᵢ) ≤ sᵢ.
+**Definition.** A Lawvere metric space has distances d(x,y) in \[0,∞\] with d(x,x) = 0 and the triangle inequality, but not necessarily symmetry. Take points xᵢ and radii rᵢ, sᵢ in \[0,∞\] with d(xᵢ,xⱼ) ≤ rᵢ + sⱼ for all i and j. The space is Isbell convex if every such family has a point z with d(xᵢ,z) ≤ rᵢ and d(z,xᵢ) ≤ sᵢ for all i.
 
-**Problem.** Among skeletal categories enriched over a quantale, completeness is equivalent to injectivity for fully faithful enriched functors. For skeletal Lawvere metric spaces, this gives the injectivity characterization by Isbell convexity.
+**Problem.** A skeletal Lawvere metric space is Isbell convex exactly when it is complete as an enriched category, meaning that it has all weighted limits. Skeletal means that d(x,y) = d(y,x) = 0 forces x = y.
 
-**How the definition helps.** Completeness is a categorical notion, so one injectivity theorem for enriched categories covers metric spaces, using the quantale \[0,∞\] under addition. Skeletal means that distance zero in both directions forces equality. The proof uses the MacNeille completion as injective envelope, and the result is a case of theorems of Hofmann and Stubbe.
+**How the definition helps.** A Lawvere metric space is a category enriched over the quantale \[0,∞\] under addition, so theorems about enriched categories apply to it. For skeletal categories enriched over a quantale, completeness is equivalent to injectivity for fully faithful enriched functors (Hofmann, Stubbe). For Lawvere metric spaces, that injectivity is equivalent to Isbell convexity. The proof uses the MacNeille completion as injective envelope.
 
 **Paper or page:** [Completeness and injectivity](https://arxiv.org/abs/2005.05311), [Completeness and injectivity](https://arxiv.org/abs/2005.05311). It says: “A Lawvere metric space is Isbell convex if and only if it is complete”
 
@@ -5275,7 +5275,7 @@
 
 **Definition.** A Lawvere metric space is a category enriched in (\[0,∞\], ≥, +, 0): the distance d(x,y) in \[0,∞\] is the hom-object. Then d(x,x) = 0 is the identity axiom, and d(x,z) ≤ d(x,y) + d(y,z) is composition.
 
-**Problem.** A metric space is complete in the usual sense exactly when it is Cauchy complete as an enriched category: every adjoint pair of bimodules comes from a functor (Lawvere). For ordinary categories, the same notion is idempotent completeness.
+**Problem.** A metric space is complete in the usual sense exactly when every adjoint pair of bimodules over it comes from an enriched functor (Lawvere). This condition is called Cauchy completeness, and for ordinary categories it is idempotent completeness.
 
 **How the definition helps.** Because a metric space is an enriched category, the general enriched Cauchy-completeness test applies to it unchanged. Lawvere showed that for ordinary metric spaces, representability of left adjoint bimodules is convergence of Cauchy sequences. For Set-enrichment the same test asks that every idempotent split (our own).
 
@@ -5310,7 +5310,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18D30 (Fibered categories), 18D60, 18N10. arXiv math.CT. Level 4: research.
 
-**Definition.** A displayed category over C gives a collection of objects over each object of C and, for each arrow f and objects over its ends, a set of arrows over f. Identities and composition lie over those of C and satisfy the category laws, and no lifting condition is asked.
+**Definition.** A displayed category over C gives a collection of objects over each object of C. For each arrow f of C and objects over its two ends, it gives a set of arrows over f. Identities and composition lie over those of C and satisfy the category laws, and no lifting condition is asked.
 
 **Problem.** Displayed categories over C are equivalent to the slice Cat/C, that is, to all functors into C (Bénabou). The ordinary Grothendieck construction covers only the fibrations, which come from pseudofunctors Cᵒᵖ → Cat.
 
@@ -5328,7 +5328,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18D30 (Fibered categories), 18N10. arXiv math.CT. Level 4: research.
 
-**Definition.** A Street fibration is a functor p : E → B in which each arrow f into p(e) lifts to a Cartesian arrow u into e only up to an isomorphism at the source: p(u) = fh for some isomorphism h. Cartesian means that every arrow v into e with p(v) = p(u)g factors uniquely as v = uw with p(w) = g.
+**Definition.** A Street fibration is a functor p : E → B in which each arrow f into p(e) lifts up to isomorphism. That is, some Cartesian arrow u into e has p(u) = fh for an isomorphism h. Cartesian means that every arrow v into e with p(v) = p(u)g factors uniquely as v = uw with p(w) = g.
 
 **Problem.** A functor equivalent to a Street fibration is again a Street fibration, so the notion makes sense in any bicategory. Over B, the 2-category of Street fibrations is equivalent to the 2-category of pseudofunctors Bᵒᵖ → Cat.
 
@@ -5347,11 +5347,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18D65 (Proarrow equipments, Yoneda structures, KZ doctrines (lax idempotent monads)), 18A40, 18D20. arXiv math.CT. Level 4: research.
 
-**Definition.** For an arrow k : D → A in a proarrow equipment, A(1,k) is the identity proarrow of A restricted along k at its target. In enriched categories it is the weight (a,d) ↦ A(a,kd), which records all arrows from points a of A to the objects kd.
+**Definition.** A proarrow equipment has arrows, such as functors, and proarrows, such as profunctors. Each arrow k : D → A gives a proarrow A(1,k), which for enriched categories is the weight (a,d) ↦ A(a,kd). A pointwise right Kan extension along k is a limit weighted by A(1,k).
 
-**Problem.** In an equipment, a pointwise right Kan extension along k : D → A is a limit weighted by the proarrow A(1,k). In the equipment of V-categories this gives the correct enriched pointwise Kan extension.
+**Problem.** In the equipment of V-categories and V-profunctors, the pointwise right Kan extensions are exactly the classical enriched pointwise Kan extensions.
 
-**How the definition helps.** A limit weighted by A(1,k) must be universal against cones from each point a through the arrows a → kd, which is exactly the pointwise condition (our own). In V-categories this is the classical enriched formula with weights A(a,k−) (our own).
+**How the definition helps.** A limit weighted by A(1,k) is universal for cones from each point a through the arrows a → kd, which is the pointwise condition (our own). In V-categories this is the classical enriched formula with weights A(a,k−) (our own).
 
 **nLab:** [2-category equipped with proarrows](https://ncatlab.org/nlab/show/2-category+equipped+with+proarrows). It says: “That is, the extra data of a proarrow equipment lets us define the good notion of Kan extension (even in the enriched case) as a special case of a general notion of limit.”
 
@@ -5366,7 +5366,7 @@
 
 *True by definition.* MSC 18D65 (Proarrow equipments, Yoneda structures, KZ doctrines (lax idempotent monads)), 18D20, 18A22. arXiv math.CT. Level 4: research.
 
-**Definition.** An equipment is a 2-category K of arrows with a 2-category M of proarrows (such as profunctors). A 2-functor K → M, bijective on objects and locally fully faithful, sends each arrow f : A → B to a proarrow B(1,f) with a right adjoint B(f,1). The arrow f is fully faithful when the canonical map from A's identity proarrow to B(f,f), B's homs pulled back along f, is invertible.
+**Definition.** An equipment is a 2-category K of arrows, a 2-category M of proarrows (such as profunctors), and a 2-functor K → M. This 2-functor is bijective on objects and locally fully faithful, and sends f: A → B to a proarrow B(1,f) with right adjoint B(f,1). The arrow f is fully faithful when the canonical map from A's identity proarrow to B(f,f), B's homs pulled back along f, is invertible.
 
 **Problem.** In the equipment of V-categories and V-profunctors, an arrow is fully faithful exactly when it is a V-fully-faithful V-functor.
 
@@ -5389,7 +5389,7 @@
 
 **Problem.** For a lax-idempotent 2-monad T, every algebra structure TA → A is left adjoint to the unit A → TA. So an object carries at most one pseudo-algebra structure, up to unique isomorphism.
 
-**How the definition helps.** The Kock–Zöberlein characterization says that a pseudo-algebra structure is exactly a left adjoint to the unit with invertible counit (our own). Left adjoints are unique up to unique isomorphism, so the algebra structure is unique.
+**How the definition helps.** The unit η: A → TA is a morphism between T-algebras, so it carries one lax 2-cell, of the form 1 ⇒ ηa (our own). With the equation aη = 1 as counit, it makes the algebra structure a: TA → A left adjoint to η (our own). A pseudo-algebra structure is exactly a left adjoint to the unit with invertible counit (our own). Left adjoints are unique up to unique isomorphism, so the structure is unique.
 
 **nLab:** [lax-idempotent 2-monad](https://ncatlab.org/nlab/show/lax-idempotent+2-monad), [lax morphism](https://ncatlab.org/nlab/show/lax+morphism). It says: “If T is a lax-idempotent 2-monad, then (by definition) every morphism in the underlying 2-category K between (the objects underlying) T-algebras has a unique structure of lax T-morphism.”
 
@@ -5424,9 +5424,9 @@
 
 **Definition.** A pseudo-equivalence relation on X is a pair of arrows s, t : R → X, read as witnesses that x \~ y, with possibly several per pair. It has maps giving each x a witness x \~ x, reversing witnesses, and composing witnesses. The composing map is defined on a weak pullback of t and s, so only weak finite limits are needed (our own).
 
-**Problem.** An exact category D is regular, and every equivalence relation in it is a kernel pair. Such D is Cex/lex for some C with weak finite limits exactly when D has enough projectives, and then C can be its projectives.
+**Problem.** Call a category exact if it is regular and every equivalence relation in it is a kernel pair. An exact category D is the exact completion Cex/lex of some C with weak finite limits exactly when D has enough projectives.
 
-**How the definition helps.** Cex/lex adds formal quotients of pseudo-equivalence relations, which need only weak finite limits, and its objects from C are projective (our own). Conversely, projective covers of finite limits give weak finite limits among the projectives of D. Carboni and Vitale identify D with the completion of its projectives.
+**How the definition helps.** The objects of Cex/lex are the pseudo-equivalence relations in C, treated as formal quotients, and these need only weak finite limits (our own). The objects that come from C are projective in Cex/lex (our own). Conversely, projective covers of finite limits give weak finite limits among the projectives of D. Carboni and Vitale identify D with the completion of its projectives.
 
 **nLab:** [regular and exact completions](https://ncatlab.org/nlab/show/regular+and+exact+completions). It says: “Moreover, an exact category D is of the form Cex/lex for some C (with weak finite limits) if and only if it has enough projectives”
 
@@ -5440,7 +5440,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18E08 (Regular categories, Barr-exact categories), 18N10, 18D40. arXiv math.CT. Level 4: research.
 
-**Definition.** A 2-congruence is an internal category that behaves like an honest 1-category: it is homwise-discrete, and its span of arrows is a two-sided discrete fibration over its object of objects. So its arrows form sets between each pair of objects, with compatible pre- and postcomposition.
+**Definition.** A 2-congruence in a 2-category is an internal category that behaves like an ordinary category. Precisely, it is homwise-discrete, and its span of arrows is a two-sided discrete fibration over its object of objects. So its arrows form sets between each pair of objects, with compatible pre- and postcomposition.
 
 **Problem.** In a finitely complete 2-category, the comma object f/f of any morphism f is a 2-congruence, its kernel. In Cat every 2-congruence is a kernel, so Cat is 2-exact.
 
@@ -5477,11 +5477,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18E10 (Abelian categories, Grothendieck categories), 14A15, 14A22. arXiv math.CT, math.AG. Level 4: research.
 
-**Definition.** The Gabriel spectrum of a Grothendieck category is the set of isomorphism classes of indecomposable injective objects, defined from the abelian category alone. For a noetherian scheme these are the injective hulls of the residue fields, one for each point (our own).
+**Definition.** The Gabriel spectrum of an abelian category is the set of isomorphism classes of its indecomposable injective objects. It is defined from the category alone.
 
-**Problem.** Two noetherian schemes with equivalent categories of quasi-coherent sheaves are isomorphic. Rosenberg later extended this to all schemes, using a different spectrum.
+**Problem.** A noetherian scheme can be recovered from its category of quasi-coherent sheaves, with the Gabriel spectrum as its set of points. So two noetherian schemes with equivalent categories of quasi-coherent sheaves are isomorphic.
 
-**How the definition helps.** An equivalence of categories preserves indecomposable injectives, so it gives a bijection of points. Gabriel then recovers the topology and the structure sheaf from localizing subcategories, which an equivalence also preserves.
+**How the definition helps.** The Gabriel spectrum is defined from the category alone, so an equivalence of categories gives a bijection of spectra. For a noetherian scheme, the indecomposable injectives are the injective hulls of the residue fields, one for each point (our own). Gabriel then recovers the topology and the structure sheaf from localizing subcategories, which an equivalence also preserves.
 
 **nLab:** [Des Catégories Abéliennes](https://ncatlab.org/nlab/show/Des+Cat%C3%A9gories+Ab%C3%A9liennes), [Gabriel-Rosenberg theorem](https://ncatlab.org/nlab/show/Gabriel-Rosenberg+theorem). It says: “for any abelian category Gabriel introduces a spectrum whose points are (isomorphism classes of) indecomposable injectives”
 
@@ -5497,9 +5497,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18E10 (Abelian categories, Grothendieck categories), 18C35, 18E20. arXiv math.CT. Level 4: research.
 
-**Definition.** A category is locally presentable when it has all small colimits and a set of κ-presentable objects, for some infinite regular cardinal κ. Every object is a κ-filtered colimit of these objects, and κ-presentable means that maps out of them commute with κ-filtered colimits.
+**Definition.** A category is locally presentable when it has all small colimits and, for some regular cardinal κ, a set of κ-presentable objects that generates it. Generating means that every object is a κ-filtered colimit of objects from the set. An object is κ-presentable when maps out of it commute with κ-filtered colimits.
 
-**Problem.** Every Grothendieck category is locally presentable. So the small object argument and the theory of accessible categories apply to it.
+**Problem.** Every Grothendieck category, a cocomplete abelian category with a generator and exact filtered colimits, is locally presentable. So the small object argument and the theory of accessible categories apply to it.
 
 **How the definition helps.** Gabriel–Popescu makes the category a reflective subcategory of Mod(R), and module categories are locally presentable. A reflective subcategory closed under κ-filtered colimits for some κ is again locally presentable (our own).
 
@@ -5518,11 +5518,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18E10 (Abelian categories, Grothendieck categories), 18E40, 16D90. arXiv math.CT, math.RA. Level 4: research.
 
-**Definition.** A Grothendieck category is locally noetherian when it has a set of noetherian generators, objects whose subobjects satisfy the ascending chain condition. Then every object is the directed union of its noetherian subobjects (our own).
+**Definition.** A Grothendieck category is locally noetherian when it has a set of noetherian generators, objects whose subobjects satisfy the ascending chain condition. A Serre subcategory is a full subcategory closed under subobjects, quotients and extensions. A localizing subcategory is a Serre subcategory that is also closed under coproducts.
 
 **Problem.** In a locally noetherian Grothendieck category 𝒜, sending a localizing subcategory to its noetherian objects is a bijection onto the Serre subcategories of noetherian objects. For a noetherian ring R this matches localizing subcategories of Mod(R) with Serre subcategories of finitely generated modules.
 
-**How the definition helps.** A localizing subcategory is closed under subobjects and directed unions, so it is determined by its noetherian members (our own). Gabriel shows that directed unions of objects from a Serre subcategory of noetherian objects give the inverse map.
+**How the definition helps.** In a locally noetherian category, every object is the directed union of its noetherian subobjects (our own). A localizing subcategory is closed under subobjects and directed unions, so it is determined by its noetherian members (our own). Gabriel shows that directed unions of objects from a Serre subcategory of noetherian objects give the inverse map.
 
 **nLab:** [localizing subcategory](https://ncatlab.org/nlab/show/localizing+subcategory). It says: “the assignment which to any localizing subcategory T⊂A assigns the full subcategory T<sub>Noether</sub>⊂T of noetherian objects in T is the bijection between the localizing subcategories in A and (strongly) thick subcategories in A<sub>Noether</sub>”
 
@@ -5538,7 +5538,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18E10 (Abelian categories, Grothendieck categories), 16G10. arXiv math.RT, math.CT. Level 4: research.
 
-**Definition.** A right abelian envelope of an exact category E is an abelian category R with a right exact functor E → R. Right exact functors out of E extend through it: for every abelian category A, restriction identifies right exact functors R → A with those E → A, up to equivalence. The left envelope uses left exact functors throughout.
+**Definition.** A right abelian envelope of an exact category E is an abelian category R with a universal right exact functor E → R. Universal means that restriction is an equivalence from right exact functors R → A to those E → A, for every abelian category A. The left abelian envelope uses left exact functors throughout.
 
 **Problem.** Highest weight categories are exactly the right or left abelian envelopes of thin exact categories. The two envelopes of each thin exact category are Ringel dual.
 
@@ -5557,11 +5557,11 @@
 
 *True by definition. Confidence: medium.* MSC 18E10 (Abelian categories, Grothendieck categories), 18E35. arXiv math.CT. Level 4: research.
 
-**Definition.** The free abelian category on C is an abelian category with a functor from C through which every functor from C to an abelian category extends exactly. Precisely, for every abelian category A, restriction identifies exact functors into A with functors C → A, up to equivalence.
+**Definition.** The free abelian category Ab(C) on a category C is an abelian category with a universal functor C → Ab(C). Universal means that every functor from C to an abelian category A extends to an exact functor Ab(C) → A, uniquely up to isomorphism.
 
-**Problem.** Let Σ be a set of arrows in a small category C. Then the free abelian category on C\[Σ⁻¹\] is equivalent to the quotient of the one on C by the Serre subcategory generated by kernels and cokernels of Σ.
+**Problem.** Let Σ be a set of arrows in a small category C, with localization C\[Σ⁻¹\]. Then Ab(C\[Σ⁻¹\]) is equivalent to the quotient of Ab(C) by the Serre subcategory generated by the kernels and cokernels of Σ.
 
-**How the definition helps.** Both sides classify functors out of C that invert Σ, so the universal properties give the equivalence (our own). An exact functor inverts an image arrow exactly when it kills its kernel and cokernel (our own). Its kernel is a Serre subcategory, so this means it kills the whole Serre subcategory they generate (our own).
+**How the definition helps.** Both sides classify functors out of C that invert Σ, so the universal properties give the equivalence (our own). An exact functor inverts an arrow exactly when it kills the kernel and cokernel of that arrow (our own). The objects that an exact functor kills form a Serre subcategory, so it then kills the whole Serre subcategory they generate (our own).
 
 **Paper or page:** [Abelian versus triangulated quotients, Proposition 6](https://arxiv.org/abs/2503.07194), [Abelian versus triangulated quotients, Lemma 5](https://arxiv.org/abs/2503.07194). It says: “Then the localisation 𝒞 → 𝒞\[Σ⁻¹\] induces an equivalence Ab(add(𝒞))/𝒮 ⥲ Ab(add(𝒞\[Σ⁻¹\])), where 𝒮 denotes the Serre subcategory generated by the kernels and cokernels of the morphisms in Σ”
 
@@ -5596,7 +5596,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18E20 (Categorical embedding theorems), 18E08. arXiv math.CT, math.LO. Level 4: research.
 
-**Definition.** A regular category has finite limits and images: every arrow factors as a regular epimorphism followed by a monomorphism, and pullback preserves regular epimorphisms. A regular functor preserves finite limits and regular epimorphisms, so it preserves images.
+**Definition.** A regular category has finite limits, and every arrow factors as a regular epimorphism followed by a monomorphism. A regular epimorphism is a coequalizer of some pair of arrows, and pullbacks must preserve regular epimorphisms. A regular functor preserves finite limits and regular epimorphisms, so it preserves these image factorizations.
 
 **Problem.** Every small regular category embeds fully, faithfully and regularly into a presheaf category. So regular sequents valid in sets, such as the fact that regular epimorphisms compose, hold in every small regular category.
 
@@ -5614,11 +5614,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18E20 (Categorical embedding theorems), 18E10, 18E35. arXiv math.CT, math.RA. Level 4: research.
 
-**Definition.** A Grothendieck category is an abelian category with all coproducts, exact filtered colimits and a generator U, an object such that Hom(U, −) is faithful. A localizing subcategory ℬ of Mod(R) is a Serre subcategory whose quotient functor Mod(R) → Mod(R)/ℬ has a right adjoint.
+**Definition.** A Grothendieck category is an abelian category with all coproducts, exact filtered colimits and a generator U, an object such that Hom(U, −) is faithful. A Serre subcategory is closed under subobjects, quotients and extensions. A localizing subcategory ℬ of Mod(R) is a Serre subcategory whose quotient functor Mod(R) → Mod(R)/ℬ has a right adjoint.
 
 **Problem.** An abelian category is a Grothendieck category exactly when it is equivalent to Mod(R)/ℬ for a ring R and a localizing subcategory ℬ. One can take R = End(U), with the equivalence induced by Hom(U, −).
 
-**How the definition helps.** Gabriel–Popescu gives a fully faithful functor Hom(U, −) to right End(U)-modules with an exact left adjoint. The left adjoint identifies the target of the localization with the quotient by its kernel (our own). Conversely, a localizing quotient of a Grothendieck category is Grothendieck (our own).
+**How the definition helps.** Gabriel–Popescu gives a fully faithful functor Hom(U, −) to right End(U)-modules with an exact left adjoint. An exact functor with a fully faithful right adjoint identifies its target with the quotient of its source by its kernel, a localizing subcategory (our own). Conversely, a localizing quotient of a Grothendieck category is Grothendieck (our own).
 
 **Wikipedia:** [Quotient of an abelian category](https://en.wikipedia.org/wiki/Quotient_of_an_abelian_category), [Grothendieck category](https://en.wikipedia.org/wiki/Grothendieck_category). It says: “The Gabriel–Popescu theorem states that any Grothendieck category 𝒜 is equivalent to a Serre quotient of the form Mod(R)/ℬ, where Mod(R) denotes the abelian category of right modules over some unital ring R”
 
@@ -5671,7 +5671,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18E40 (Torsion theories, radicals), 16G10. arXiv math.RT. Level 4: research.
 
-**Definition.** A torsion pair (T, F) of module classes is brick-splitting if every brick, a module whose endomorphism ring is a division ring, lies in T or in F.
+**Definition.** A torsion pair (T, F) is two classes of modules with no nonzero maps from T to F, each maximal for this property. It is brick-splitting if every brick lies in T or in F. A brick is a module whose endomorphism ring is a division ring.
 
 **Problem.** For a finite-dimensional algebra, a torsion class T is left modular exactly when its torsion pair is brick-splitting. Left modular means that (U ∨ T) ∧ V = U ∨ (T ∧ V) in the lattice of torsion classes whenever U ⊆ V.
 
@@ -5689,11 +5689,11 @@
 
 *True by definition. Confidence: medium.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18N60, 55P55. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** A geometric morphism, an adjoint pair whose left adjoint preserves finite limits, is a weak homotopy equivalence when its induced map on shapes (fundamental ∞-groupoids) is an equivalence. Shape turns the 2-cells between geometric morphisms into homotopies (our own).
+**Definition.** A geometric morphism between toposes is an adjoint pair of functors whose left adjoint preserves finite limits. It is a homotopy equivalence when the map that it induces on shapes is an equivalence. The shape of a topos is its fundamental ∞-groupoid.
 
-**Problem.** Every local geometric morphism and every totally connected geometric morphism is a homotopy equivalence of toposes.
+**Problem.** A geometric morphism that has an adjoint in the 2-category of toposes is a homotopy equivalence. In particular, every local geometric morphism and every totally connected geometric morphism is a homotopy equivalence.
 
-**How the definition helps.** A local or totally connected geometric morphism is one half of an adjunction of toposes (our own). Shape carries the unit and counit to homotopies, so the two maps are inverse up to homotopy (our own).
+**How the definition helps.** Shape turns the 2-cells between geometric morphisms into homotopies (our own). So it carries the unit and counit of an adjunction of toposes to homotopies, and the two maps become inverse up to homotopy (our own). A local or totally connected geometric morphism is one half of such an adjunction (our own).
 
 **nLab:** [homotopy equivalence of toposes](https://ncatlab.org/nlab/show/homotopy+equivalence+of+toposes). It says: “One important thing to note is that any adjunction in the 2-category Topos induces a homotopy equivalence in any of the above senses.”
 
@@ -5707,7 +5707,7 @@
 
 *True by definition. Confidence: medium.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 54D50. arXiv math.CT, math.GN. Level 4: research.
 
-**Definition.** A subobject Z of a condensed set A is closed if its pullback to S is closed for every map to A from a profinite set S. Profinite sets are the compact, Hausdorff, totally disconnected spaces, and this is the test that defines closedness in a compactly generated space.
+**Definition.** A subobject Z of a condensed set A is closed if its pullback to S is closed for every map to A from a profinite set S. Here a condensed set is a sheaf on profinite sets, which are the compact, Hausdorff, totally disconnected spaces.
 
 **Problem.** For a compactly generated space T, closed subspaces Z ⊂ T correspond bijectively to closed condensed subsets of T̲, by Z ↦ Z̲. Here T̲ is the condensed set S ↦ C(S, T).
 
@@ -5725,11 +5725,11 @@
 
 *Rules out counterexamples.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18E10, 18F20. arXiv math.AG, math.CT. Level 4: research.
 
-**Definition.** A condensed abelian group is a sheaf of abelian groups on profinite sets, where a cover is a finite family of maps that is jointly surjective. Being sheaves, they have kernels and cokernels computed as for sheaves (our own).
+**Definition.** A condensed abelian group is a sheaf of abelian groups on profinite sets, where a cover is a finite family of maps that is jointly surjective. Profinite sets are the compact, Hausdorff, totally disconnected spaces.
 
 **Problem.** Condensed abelian groups form an abelian category, with all limits and colimits and enough compact projective objects. Topological abelian groups do not form an abelian category.
 
-**How the definition helps.** Sheaves of abelian groups form an abelian category with small limits and colimits (our own). Free condensed abelian groups on extremally disconnected profinite sets give compact projective generators (our own). Topological groups fail: the identity from discrete ℝ to usual ℝ has zero kernel and cokernel but is not invertible, while condensed groups see a nonzero cokernel (our own).
+**How the definition helps.** Sheaves of abelian groups form an abelian category with small limits and colimits (our own). Free condensed abelian groups on extremally disconnected profinite sets give compact projective generators (our own). Topological groups fail: the identity from discrete ℝ to usual ℝ has zero kernel and cokernel but is not invertible (our own). Condensed abelian groups see a nonzero cokernel there (our own).
 
 **nLab:** [condensed mathematics](https://ncatlab.org/nlab/show/condensed+mathematics), [condensed abelian group](https://ncatlab.org/nlab/show/condensed+abelian+group), [condensed set](https://ncatlab.org/nlab/show/condensed+set), [pyknotic set](https://ncatlab.org/nlab/show/pyknotic+set). It says: “For instance, the category of topological abelian groups is not abelian, which means for instance that it lacks a good theory of exact sequences. But the category of condensed abelian groups is abelian”
 
@@ -5762,7 +5762,7 @@
 
 *True by definition. Confidence: medium.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18B25. arXiv math.CT. Level 4: research.
 
-**Definition.** A category C is cosifted if colimits indexed by Cᵒᵖ commute with finite products in sets. A site is locally connected if every covering sieve is connected, which makes Π₀ of a sheaf its colimit over Cᵒᵖ.
+**Definition.** A category C is cosifted if colimits indexed by Cᵒᵖ commute with finite products in sets. A site is locally connected if every covering sieve is connected. Here Π₀ : Sh(C) → Set denotes the left adjoint of the constant sheaf functor.
 
 **Problem.** On a locally connected site C, the functor Π₀ : Sh(C) → Set preserves finite products exactly when C is cosifted. In particular, this holds when C has finite products.
 
@@ -5780,11 +5780,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18F60, 55U10. arXiv math.CT, math.GN. Level 4: research.
 
-**Definition.** Johnstone’s topological topos is the topos of sheaves, for the canonical topology, on the full subcategory of spaces with two objects: a point 1 and the convergent sequence ℕ⁺, the one-point compactification of discrete ℕ. Its objects are spaces seen through convergent sequences.
+**Definition.** Johnstone’s topological topos is the topos of sheaves, for the canonical topology, on a category of two spaces with all continuous maps between them. The two spaces are a point and the convergent sequence ℕ⁺, the one-point compactification of discrete ℕ. Its objects are spaces seen through convergent sequences.
 
 **Problem.** In the topological topos ℰ, geometric realization sSet → ℰ is the inverse image of a geometric morphism. So it preserves finite limits.
 
-**How the definition helps.** In the topological topos, realization is an inverse image, and inverse images preserve finite limits. Johnstone points out that this fails for the big topos on Top and for Lawvere’s topos for continuum mechanics. The price is that the objects are generalized sequential spaces, not all topological spaces.
+**How the definition helps.** Simplicial sets classify total orders with distinct endpoints, and in the topological topos the interval \[0,1\] is such an order (our own). So \[0,1\] defines a geometric morphism from ℰ to simplicial sets, whose inverse image is geometric realization (our own). Inverse images preserve finite limits. Johnstone points out that this fails for the big topos on Top and for Lawvere’s topos for continuum mechanics.
 
 **nLab:** [Johnstone's topological topos](https://ncatlab.org/nlab/show/Johnstone%27s+topological+topos), [nice category of spaces](https://ncatlab.org/nlab/show/nice+category+of+spaces). It says: “following an idea by Joyal, the topological topos ℰ ≔ Sh<sub>J</sub>(Σ) allows one to represent the geometric realization functor sSet → ℰ as the inverse image of a geometric morphism”
 
@@ -5798,7 +5798,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18A40. arXiv math.CT. Level 4: research.
 
-**Definition.** A locally small category 𝒞 is lex total if its Yoneda embedding into presheaves \[𝒞ᵒᵖ, Set\] has a left adjoint that preserves finite limits (is left exact). So 𝒞 is a left exact reflection of its own large presheaf category.
+**Definition.** A locally small category 𝒞 is lex total if its Yoneda embedding into \[𝒞ᵒᵖ, Set\] has a left adjoint that preserves finite limits. Such an adjoint is called left exact, so 𝒞 is a left exact reflection of its own large presheaf category.
 
 **Problem.** A lex total category is a Grothendieck topos exactly when it has a small set of generators (Street and Walters).
 
@@ -5816,7 +5816,7 @@
 
 *True by definition.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 54D50, 18F60. arXiv math.CT, math.GN. Level 4: research.
 
-**Definition.** A space X is compactly generated if a subset is closed whenever its preimage under every continuous map from a compact Hausdorff space is closed. So its topology is fixed by maps from compact spaces, and its condensed set X̲ records such maps: X̲(S) is the set of continuous maps S → X for profinite S.
+**Definition.** A space X is compactly generated if a subset is closed whenever its preimage under every continuous map from a compact Hausdorff space is closed. The condensed set X̲ of a space X sends each profinite set S to the set of continuous maps S → X. Profinite sets are the compact, Hausdorff, totally disconnected spaces.
 
 **Problem.** For compactly generated spaces X and arbitrary Y, maps of condensed sets X̲ → Y̲ are the same as continuous maps X → Y.
 
@@ -5836,11 +5836,11 @@
 
 *True by definition.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18F20, 54D30. arXiv math.CT, math.AG. Level 4: research.
 
-**Definition.** A condensed set is a sheaf on profinite sets (compact, Hausdorff and totally disconnected), where a cover is a finite jointly surjective family. The same covers make all compact Hausdorff spaces a site. Profinite sets are dense in it: every compact Hausdorff space is the image of a profinite set, and the overlap of such a cover is again profinite.
+**Definition.** A condensed set is a sheaf on profinite sets (compact, Hausdorff and totally disconnected), where a cover is a finite jointly surjective family. The same covers make all compact Hausdorff spaces a site.
 
 **Problem.** Restriction from compact Hausdorff spaces to profinite sets is an equivalence of their categories of sheaves. So a condensed set has a well-defined value on every compact Hausdorff space, such as the interval \[0, 1\].
 
-**How the definition helps.** By the comparison lemma, a dense subcategory of a site has the same sheaves, and profinite sets are dense. For S compact Hausdorff, the Stone–Čech compactification S′ of S taken as a discrete set maps onto S. The overlap S′ ×ₛ S′ is closed in S′ × S′, hence profinite, so the sheaf condition fixes the value on S.
+**How the definition helps.** Every compact Hausdorff space S is the image of a profinite set S′, the Stone–Čech compactification of S taken as a discrete set. The overlap S′ ×ₛ S′ is closed in S′ × S′, hence profinite. So the sheaf condition fixes the value on S from values on profinite sets, and the comparison lemma gives the equivalence.
 
 **nLab:** [condensed set](https://ncatlab.org/nlab/show/condensed+set). It says: “In all three cases, morphisms are given by continuous maps and covering families are given by finite families of jointly surjective continuous maps.”
 
@@ -5854,7 +5854,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 54D30, 54B15. arXiv math.CT, math.GN. Level 4: research.
 
-**Definition.** A condensed set T is quasicompact if some profinite set maps onto it. It is quasiseparated if the fibre product S₁ ×ₜ S₂ of any two profinite sets over T is quasicompact. For a profinite cover S → T, this makes the relation S ×ₜ S compact, hence closed in S × S (our own).
+**Definition.** A condensed set T, a sheaf on profinite sets, is quasicompact if some profinite set maps onto it. It is quasiseparated if the fibre product S₁ ×ₜ S₂ of any two profinite sets over T is quasicompact.
 
 **Problem.** The functor sending a space X to the condensed set X̲ : S ↦ C(S, X) is an equivalence from compact Hausdorff spaces to quasicompact quasiseparated condensed sets.
 
@@ -5873,9 +5873,9 @@
 
 *True by definition.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 54G05, 18F20. arXiv math.CT, math.AG. Level 4: research.
 
-**Definition.** A compact Hausdorff space is extremally disconnected if every continuous surjection onto it from a compact Hausdorff space has a continuous section. By Gleason, equivalently, the closure of every open set is open. On such spaces every cover splits, so the sheaf condition only asks finite disjoint unions to go to products (our own).
+**Definition.** A compact Hausdorff space is extremally disconnected if every continuous surjection onto it from a compact Hausdorff space has a continuous section. By Gleason, equivalently, the closure of every open set is open. A κ-condensed set is a sheaf on κ-small profinite sets for finite jointly surjective covers.
 
-**Problem.** Fix an uncountable strong limit cardinal κ. Then κ-condensed sets are the contravariant set-valued functors on κ-small extremally disconnected compact Hausdorff spaces that send finite disjoint unions, including the empty one, to products.
+**Problem.** Fix an uncountable strong limit cardinal κ. Then κ-condensed sets are the contravariant set-valued functors on κ-small extremally disconnected spaces that send finite disjoint unions, including the empty one, to products.
 
 **How the definition helps.** A finite cover of an extremally disconnected space splits, and split covers satisfy descent for every presheaf, so only the finite-union condition remains (our own). Every κ-small profinite set has a κ-small extremally disconnected cover, so the comparison lemma identifies the sheaves (our own).
 
@@ -5894,9 +5894,9 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 18B50, 18F20. arXiv math.CT. Level 4: research.
 
-**Definition.** A finitary superextensive topology lives on a category with disjoint, pullback-stable finite coproducts. It contains every finite coproduct cover, and every covering sieve contains a finite covering family. So a finite covering family can be replaced by the single map from its coproduct (our own).
+**Definition.** A finitary superextensive topology lives on a category with disjoint, pullback-stable finite coproducts. In it the inclusions into every finite coproduct form a cover, and every covering sieve contains a finite covering family. An extensive sheaf is a presheaf that sends finite coproducts to products, and a single cover is a covering family of one map.
 
-**Problem.** Let T be a superextensive topology whose covers are stable under finite coproducts. Then sheafifying an extensive sheaf for the single covers of T gives an extensive sheaf, and hence a T-sheaf.
+**Problem.** Let T be a finitary superextensive topology whose covers are stable under finite coproducts. Then sheafifying an extensive sheaf for the single covers of T gives an extensive sheaf, and hence a T-sheaf.
 
 **How the definition helps.** A finite covering family becomes a single cover by its coproduct, so descent splits into a coproduct condition and a single-cover condition (our own). Extensivity splits a single cover of a coproduct into covers of the summands, and closure under coproducts recombines them (our own). So sheafifying for single covers keeps the extensive condition, and the result is a T-sheaf (our own).
 
@@ -5914,9 +5914,9 @@
 
 **Definition.** On a small category C, the generated atomic topology is the least Grothendieck topology in which every single arrow into an object covers it. So every nonempty sieve, a family of arrows into an object closed under precomposition, covers.
 
-**Problem.** For every small category C with the generated atomic topology, its sheaf topos is an atomic Grothendieck topos.
+**Problem.** For every small category C with the generated atomic topology, the sheaf topos is atomic. A Grothendieck topos is atomic when every object is a coproduct of atoms, objects with exactly two subobjects.
 
-**How the definition helps.** Objects covered by the empty sieve carry only trivial sheaf values, and the remaining objects satisfy the right Ore condition (our own). The comparison lemma then reduces the claim to the classical theorem that atomic sites give atomic toposes (our own).
+**How the definition helps.** Objects covered by the empty sieve carry only trivial sheaf values (our own). The remaining objects satisfy the right Ore condition: two arrows with a common target complete to a commuting square (our own). The comparison lemma then reduces the claim to the classical theorem that atomic sites give atomic toposes (our own).
 
 **nLab:** [atomic site](https://ncatlab.org/nlab/show/atomic+site). It says: “it was observed by O. Caramello (2012) that the atomic topology can in fact be defined on arbitrary categories not only on those satisfying the Ore condition.”
 
@@ -5930,9 +5930,9 @@
 
 *True by definition.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 54C35, 18F60. arXiv math.CT, math.GN. Level 4: research.
 
-**Definition.** For condensed sets A and B, the internal Hom is the condensed set whose value on a profinite set S is Hom(A × S̲, B). The Yoneda lemma forces this value if Hom is to be right adjoint to A × −.
+**Definition.** For condensed sets A and B, the internal Hom is the condensed set whose value on a profinite set S is Hom(A × S̲, B). Here X̲ denotes the condensed set S ↦ C(S, X) of a space X. The Yoneda lemma forces this value if the internal Hom is to be right adjoint to A × −.
 
-**Problem.** Condensed sets form a cartesian closed category, where X̲ denotes the condensed set S ↦ C(S, X). For Hausdorff X and Y with X compactly generated, Hom(X̲, Y̲) is the condensed set of C(X, Y) with the compact-open topology.
+**Problem.** Condensed sets form a cartesian closed category. For Hausdorff X and Y with X compactly generated, the internal Hom(X̲, Y̲) is the condensed set of C(X, Y) with the compact-open topology.
 
 **How the definition helps.** The adjunction Hom(T, Hom(A, B)) = Hom(T × A, B) holds for T = S̲ by definition. It then holds for every T, since every condensed set is a colimit of profinite ones and products commute with colimits. The comparison with C(X, Y) uses the classical exponential law for compact Hausdorff S and full faithfulness on compactly generated spaces.
 
@@ -5949,11 +5949,11 @@
 
 *True by definition. Confidence: medium.* MSC 18F15 (Abstract manifolds and fiber bundles (category-theoretic aspects)), 18N60, 18F20. arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** For a group object G in a (2,1)-topos, a principal G-bundle over X is a G-object P whose homotopy quotient P//G is equivalent to X over X. So P → X is a cover and P ×ₓ P ≃ P × G, as for a quotient of sets (our own).
+**Definition.** A (2,1)-topos is a category of stacks of groupoids on a site. For a group object G in it, a principal G-bundle over X is an object P with a G-action and a map P → X. The map must identify the homotopy quotient P//G with X.
 
-**Problem.** In a (2,1)-topos, every G-principal bundle is locally trivial. In topological spaces, a free action with a quotient, a Cartan principal bundle, need not be locally trivial.
+**Problem.** In a (2,1)-topos, every principal G-bundle is locally trivial. In topological spaces, a Cartan principal bundle, where only P × G ≅ P ×ₓ P is required, need not be locally trivial.
 
-**How the definition helps.** Pulling the bundle back along the cover P → X makes it trivial, since P ×ₓ P ≃ P × G (our own). Karube’s free topological quotient of an infinite product of circles by coordinatewise signs has no local sections, so Cartan bundles need not be locally trivial (our own).
+**How the definition helps.** The quotient map P → P//G ≃ X is a cover with P ×ₓ P ≃ P × G, as for a quotient of sets (our own). So pulling the bundle back along the cover P → X makes it trivial (our own). Karube’s free topological quotient of an infinite product of circles by coordinatewise signs has no local sections, so Cartan bundles need not be locally trivial (our own).
 
 **nLab:** [principal bundle](https://ncatlab.org/nlab/show/principal+bundle), [principal infinity-bundle](https://ncatlab.org/nlab/show/principal+infinity-bundle). It says: “every G-principal bundle is locally trivial in a (2,1)-topos H; accordingly there is no mismatch between the various definitions anymore as in the context of topological spaces”
 
@@ -5968,11 +5968,11 @@
 
 *True by definition.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 18N10. arXiv math.CT, math.DG. Level 4: research.
 
-**Definition.** Fix a smooth 2-group G with universal principal 2-bundle EG → BG. A map f : X → BG classifies P when the homotopy pullback of EG along f is equivalent to P over X.
+**Definition.** Let G be a smooth 2-group, a smooth groupoid with a group structure that holds up to coherent isomorphism. Its universal principal 2-bundle is a map EG → BG. A map f: X → BG classifies a principal 2-bundle P over X when P is equivalent to the homotopy pullback of EG along f.
 
 **Problem.** If X → BG classifies a principal 2-bundle, the composite Y → X → BG classifies its pullback to Y.
 
-**How the definition helps.** Pulling back along f and then along g is pulling back along the composite, because homotopy pullbacks paste. A description by transition maps would also need to pull back their compatibility isomorphisms (our own). The classification theorem identifies those local data with maps to BG.
+**How the definition helps.** Pulling back along f and then along g: Y → X is pulling back along the composite fg, because homotopy pullbacks paste. A description by transition maps would also need to pull back their compatibility isomorphisms (our own). The classification theorem identifies those local data with maps to BG.
 
 **nLab:** [principal 2-bundle](https://ncatlab.org/nlab/show/principal+2-bundle). It says: “This says that principal 2-bundles are classified by Cech cohomology with coefficients in deloopings of (sheaves of) 2-groups.”
 
@@ -5988,11 +5988,11 @@
 
 *Rules out counterexamples.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 53C08. arXiv math.CT, math.DG. Level 4: research.
 
-**Definition.** A weak G-action on a bundle gerbe over M is an equivalence between its pullbacks along the action map and the projection G × M → M. It comes with unit data and a comparison between acting twice and acting by the product, satisfying the unit laws and the pentagon over triples.
+**Definition.** A bundle gerbe over M is a higher analogue of a line bundle, classified by a class in H³(M; ℤ) (our own). A weak G-action on it is an equivalence between its pullbacks along the action map and the projection G × M → M. It comes with unit data and a comparison between acting twice and acting by the product, satisfying the unit laws and the pentagon over triples.
 
-**Problem.** On a principal group bundle, a gerbe with a weak action comes from a gerbe on the quotient, up to equivalence.
+**Problem.** Let M → N be a principal G-bundle. A bundle gerbe on M with a weak G-action is equivalent to the pullback of a bundle gerbe on N.
 
-**How the definition helps.** Over a principal bundle, two points in one fibre differ by a unique group element, so the action gives gluing data and the comparisons make it coherent. The descent theorem builds a gerbe on the quotient from these data. In our own example, each translation of SU(2) preserves the gerbe of a generator of H³(SU(2); ℤ), but that class cannot come from the quotient point.
+**How the definition helps.** Over a principal bundle, two points in one fibre differ by a unique group element, so the weak action gives gluing data. The comparison for products makes these data coherent, and the descent theorem builds a gerbe on the quotient from them. In our own example, each translation of SU(2) preserves the gerbe of a generator of H³(SU(2); ℤ). That class cannot come from the quotient point, so invariance under each element is not a weak action (our own).
 
 **Paper or page:** [Equivariant bundle gerbes](https://arxiv.org/abs/1506.07931). It says: “Let M → N be a principal G-bundle. If 𝒢 is a bundle gerbe on M acted on weakly by G then 𝒢 descends to a bundle gerbe on N”
 
@@ -6008,9 +6008,9 @@
 
 **Definition.** For a topological group extension with quotient Q, condensed surjectivity of G → Q means that compact families in Q lift locally. Precisely, each continuous map S → Q from a profinite set lifts to G after composing with some profinite surjection S′ → S.
 
-**Problem.** Consider a topological group extension with kernel H carrying the subspace topology and quotient Q carrying the quotient topology. If G̲ → Q̲ is epic, every topological G-module A has the condensed Hochschild–Serre spectral sequence ℍᵖ(Q, ℍᵐ(H, A)) ⇒ ℍᵖ⁺ᵐ(G, A).
+**Problem.** Consider a topological group extension with kernel H carrying the subspace topology and quotient Q carrying the quotient topology. If G → Q is condensed surjective, every topological G-module A has the condensed Hochschild–Serre spectral sequence ℍᵖ(Q, ℍᵐ(H, A)) ⇒ ℍᵖ⁺ᵐ(G, A).
 
-**How the definition helps.** With condensed surjectivity, Q̲ is the condensed quotient of G̲ by H̲ (our own summary). So the classifying topos of H is the slice of that of G over Q̲, giving the Grothendieck spectral sequence of H- then Q-invariants. For continuous cochains the classical theorem needs more, such as a continuous local section of G → Q.
+**How the definition helps.** With condensed surjectivity, the condensed group of Q is the quotient of the condensed group of G by that of H (our own summary). So the classifying topos of H is the slice of that of G over this quotient, giving the Grothendieck spectral sequence of H- then Q-invariants. For continuous cochains the classical theorem needs more, such as a continuous local section of G → Q.
 
 **Paper or page:** [Duality for condensed cohomology of the Weil group of a p-adic field](https://arxiv.org/abs/2402.05565). It says: “Suppose that G → Q is an epimorphism in 𝒞. Let A be a topological G-module. Then the condensed abelian group ℍ<sup>q</sup>(B<sub>H</sub>, i<sup>\*A</sup>) carries a Q-action for all q, and there is an Hochschild-Serre spectral sequence”
 
@@ -6024,11 +6024,11 @@
 
 *True by definition. Confidence: medium.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 20J06, 18G10. arXiv math.AG, math.CT. Level 4: research.
 
-**Definition.** For a condensed group G, condensed group cohomology ℍⁿ(G, A) is the n-th derived functor of invariants on condensed G-modules. For a fixed size bound κ, these modules form a Grothendieck abelian category, so the derived functors exist.
+**Definition.** A condensed group G is a group object in sheaves of sets on profinite sets. A condensed G-module is an abelian group object there with an action of G. Condensed group cohomology ℍⁿ(G, A) is the n-th right derived functor of invariants on condensed G-modules A.
 
-**Problem.** Every short exact sequence of condensed G-modules gives a long exact cohomology sequence. For topological G and A, if every Gⁿ is compactly generated and A has no higher sheaf cohomology on Gⁿ, continuous cochains compute the underlying cohomology groups.
+**Problem.** Every short exact sequence of condensed G-modules gives a long exact sequence in condensed group cohomology. If G and A are topological, each Gⁿ is compactly generated and A has no higher sheaf cohomology on Gⁿ, continuous cochains compute ℍⁿ(G, A)(∗).
 
-**How the definition helps.** Right derived invariants give the long exact sequence (our own). Under the acyclicity hypothesis the bar spectral sequence reduces to its continuous cochain row after evaluation at a point (our own).
+**How the definition helps.** For a fixed size bound κ, condensed G-modules form a Grothendieck abelian category, so the derived functors exist. Right derived functors give the long exact sequence (our own). Under the acyclicity hypothesis the bar spectral sequence reduces to its continuous cochain row after evaluation at a point (our own).
 
 **Paper or page:** [Duality for condensed cohomology of the Weil group of a p-adic field](https://arxiv.org/abs/2402.05565). It says: “In particular, the underlying abelian group H<sup>q</sup>(B<sub>G</sub>, A) = ℍ<sup>q</sup>(B<sub>G</sub>, A)(∗) coincides with continuous group cohomology.”
 
@@ -6042,7 +6042,7 @@
 
 *Rules out counterexamples.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 53C08. arXiv math.CT, math.DG. Level 4: research.
 
-**Definition.** The band of an abelian gerbe is the sheaf of automorphism groups of its local objects, identified canonically because they are abelian. The band is locally trivial with connected Lie fibres if it is locally a product of the base with a connected abelian Lie group.
+**Definition.** A gerbe is a stack of groupoids in which objects exist locally and any two objects are locally isomorphic. The band of an abelian gerbe is the sheaf of automorphism groups of its local objects, identified canonically because they are abelian. The band is locally trivial with connected Lie fibres if it is locally a product of the base with a connected abelian Lie group.
 
 **Problem.** For a finite-dimensional abelian gerbe on a finite-dimensional manifold, a locally trivial band of connected Lie groups ensures the loop stack is a gerbe. Its base is the free loop space, and its band consists of smooth sections of the original band along each loop.
 
@@ -6060,9 +6060,9 @@
 
 *True by definition.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 53C08. arXiv math.CT, math.DG. Level 4: research.
 
-**Definition.** The symmetry 2-group Sym<sub>G</sub>(𝒢) consists of the symmetries of the gerbe that cover the G-action on the base. A splitting is a morphism of smooth 2-groups G → Sym<sub>G</sub>(𝒢) whose composite with the projection to G is isomorphic to the identity as a monoidal morphism. It picks a symmetry over each group element, compatibly with products.
+**Definition.** The symmetry 2-group Sym<sub>G</sub>(𝒢) consists of the symmetries of the gerbe 𝒢 that cover the action of the Lie group G on the base. A splitting is a morphism of smooth 2-groups G → Sym<sub>G</sub>(𝒢) whose composite with the projection to G is isomorphic to the identity. It picks a symmetry over each group element, compatibly with products.
 
-**Problem.** For a connected Lie group acting smoothly on the base, the gerbe admits a compatible action exactly when its symmetry 2-group splits over the group.
+**Problem.** Let a connected Lie group G act smoothly on the base of a gerbe 𝒢. Then 𝒢 admits a G-equivariant structure exactly when the symmetry 2-group Sym<sub>G</sub>(𝒢) has a splitting.
 
 **How the definition helps.** A splitting picks a symmetry over each group element with compatible isomorphisms for products, which is exactly an equivariant structure. In our own comparison, one map of smooth 2-groups replaces separate multiplication diagrams. The theorem constructs the smooth extension in which this map takes values.
 
@@ -6080,9 +6080,9 @@
 
 **Definition.** A continuous linear map V → W is a condensed epimorphism if every continuous map S → W from a profinite set lifts locally. This means there exist a profinite surjection S′ → S and a continuous map S′ → V inducing the composite S′ → W.
 
-**Problem.** A complex of Fréchet spaces is exact as condensed ℝ-modules if and only if it is exact as a complex of vector spaces.
+**Problem.** A complex of Fréchet spaces is exact as a complex of condensed ℝ-modules if and only if it is exact as a complex of vector spaces. Condensed exactness means that each differential is a condensed epimorphism onto the kernel of the next.
 
-**How the definition helps.** Kernels of Fréchet complexes are closed, so algebraic exactness gives continuous surjections of Fréchet spaces onto the kernels (our own). Every compact subset of the target of such a surjection is the image of a compact subset, so each profinite family lifts after a profinite cover (our own). Conversely, evaluation at a point gives the algebraic lifts (our own).
+**How the definition helps.** Kernels of Fréchet complexes are closed, so algebraic exactness gives continuous surjections of Fréchet spaces onto the kernels (our own). Every compact subset of the target of such a surjection is the image of a compact subset, so the surjection is a condensed epimorphism (our own). Conversely, evaluation at a point gives the algebraic lifts (our own).
 
 **Paper or page:** [Duality for condensed cohomology of the Weil group of a p-adic field](https://arxiv.org/abs/2402.05565). It says: “A complex of Frechet (resp. Banach) spaces is exact as a complex of condensed ℝ-modules if and only if it is exact on the underlying vector spaces.”
 
@@ -6114,9 +6114,9 @@
 
 *True by definition.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 18G10, 54G05. arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** An extremally disconnected hypercover of a compact Hausdorff space S is an augmented simplicial space S• → S whose terms are extremally disconnected compact Hausdorff spaces. In each degree n ≥ 0, Sₙ maps onto the space of compatible boundary data, which is S in degree 0, so every stage is a cover.
+**Definition.** A hypercover of a compact Hausdorff space S is an augmented simplicial compact Hausdorff space S• → S in which every stage is a cover. That is, in each degree n ≥ 0, Sₙ maps onto the space of compatible boundary data, which is S in degree 0. It is extremally disconnected when every continuous surjection onto each Sₙ from a compact Hausdorff space has a continuous section.
 
-**Problem.** For an extremally disconnected hypercover S• → S, the alternating chain complex ℤ\[S•\] → ℤ\[S\] is a projective resolution. Hence Extⁱ(ℤ\[S\], M) is the degree-i cohomology of the cochain complex M(S•).
+**Problem.** For an extremally disconnected hypercover S• → S, the alternating complex ℤ\[S•\] is a projective resolution of the free condensed abelian group ℤ\[S\]. Hence Extⁱ(ℤ\[S\], M) is the degree-i cohomology of the cochain complex M(S•), for every condensed abelian group M.
 
 **How the definition helps.** The terms are projective by Gleason’s theorem, since each Sₙ is extremally disconnected. The complex is exact because a hypercover is a cover in every degree. The work is the existence of such hypercovers, which uses that every compact Hausdorff space is covered by a Stone–Čech compactification.
 
@@ -6152,11 +6152,11 @@
 
 *True by definition.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 18F10. arXiv math.CT, math.GN. Level 4: research.
 
-**Definition.** A condensed set is discrete if it is the sheaf of locally constant maps S → X for some set X, the constant sheaf. Locally constant maps out of a profinite limit S = lim Sᵢ factor through a finite stage Sᵢ (our own).
+**Definition.** A condensed set is discrete if it is the constant sheaf of some set E. The constant sheaf of E sends each profinite set S to the set of locally constant maps S → E.
 
 **Problem.** For every cofiltered presentation S = lim Sᵢ by finite discrete sets, consider the canonical map colim X(Sᵢ) → X(S). A condensed set X is discrete exactly when every such map is bijective.
 
-**How the definition helps.** So the constant sheaf has value colim X(Sᵢ) on S, and the condition says that X agrees with it (our own). For finite F the sheaf condition gives X(F) = maps F → X(∗), so this matches X with the sheaf of locally constant maps into X(∗) (our own).
+**How the definition helps.** A locally constant map out of a profinite limit S = lim Sᵢ factors through a finite stage Sᵢ (our own). So the constant sheaf of E has value colim Maps(Sᵢ, E) on S, which is the stated condition (our own). Conversely, for finite F the sheaf condition gives X(F) = Maps(F, X(∗)) (our own). So the condition matches X with the constant sheaf of X(∗) (our own).
 
 **Paper or page:** [A formal characterization of discrete condensed objects](https://arxiv.org/abs/2410.17847). It says: “A condensed set X is discrete if and only if for every profinite set S = lim Sᵢ, the canonical map X(S) → colim X(Sᵢ) is an isomorphism.”
 
@@ -6170,15 +6170,15 @@
 
 *True by definition. Confidence: medium.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 18N60, 55R35. arXiv math.CT, math.DG. Level 4: research.
 
-**Definition.** For a Lie group G, the presheaf BG sends each Cartesian space U = ℝⁿ to the one-object groupoid with automorphism group C∞(U, G), restricted by precomposition. This is the groupoid of trivial principal G-bundles on U and their automorphisms (our own).
+**Definition.** For a Lie group G, the presheaf BG sends each Cartesian space U = ℝⁿ to the one-object groupoid with automorphism group C∞(U, G). This is the groupoid of trivial principal G-bundles on U and their automorphisms (our own).
 
-**Problem.** On Cartesian spaces with good open covers, BG satisfies descent. On all manifolds descent can fail when G has a nontrivial principal bundle, and the stackification there is the stack of principal G-bundles.
+**Problem.** On Cartesian spaces with good open covers, BG satisfies descent: compatible local objects and isomorphisms glue to global ones. On all manifolds descent can fail when G has a nontrivial principal bundle, and the stackification there is the stack of principal G-bundles.
 
 **How the definition helps.** Descent glues local data to principal G-bundles on U (our own). Every principal G-bundle on ℝⁿ is trivial, with automorphisms the smooth G-valued functions, so the glued bundle is already in BG(U) (our own).
 
 **nLab:** [smooth infinity-stack](https://ncatlab.org/nlab/show/smooth+infinity-stack). It says: “But restricted to the site CartSp the simplicial sheaf BG does satisfy descent: there is up to isomorphism only a single G-bundle on ℝⁿ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Principal 2-bundles let quotient families glue
 
@@ -6222,11 +6222,11 @@
 
 *Rules out counterexamples.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 18E10, 18G05. arXiv math.CT, math.AG. Level 4: research.
 
-**Definition.** An extremally disconnected test space is a compact Hausdorff space S such that every continuous surjection onto S from a compact Hausdorff space splits. Condensed abelian groups are contravariant abelian-group-valued functors on these probes sending finite disjoint unions to products, with the usual size bound (our own). On each probe, products and surjections of condensed groups are those of abelian groups (our own).
+**Definition.** An extremally disconnected space is a compact Hausdorff space S such that every continuous surjection onto S from a compact Hausdorff space splits. Condensed abelian groups are contravariant abelian-group-valued functors on these spaces sending finite disjoint unions to products, with the usual size bound (our own).
 
 **Problem.** In condensed abelian groups a product of surjections is a surjection, so infinite products are exact (Grothendieck's axiom AB4\*). Sheaves of abelian groups on a topological space usually fail this.
 
-**How the definition helps.** Products and surjections are computed on each probe as for abelian groups, so AB4\* holds. On ℝ, our own example maps ℤ extended by zero from (−1/n, 1/n) onto the skyscraper ℤ at 0. The product of these surjections is not surjective, since the section (1, 1, …) lifts on no neighbourhood of 0.
+**How the definition helps.** On each extremally disconnected space, products and surjections of condensed abelian groups are those of abelian groups, so AB4\* holds (our own). On ℝ, our own example maps ℤ extended by zero from (−1/n, 1/n) onto the skyscraper ℤ at 0. The product of these surjections is not surjective, since the section (1, 1, …) lifts on no neighbourhood of 0.
 
 **nLab:** [condensed abelian group](https://ncatlab.org/nlab/show/condensed+abelian+group). It says: “In this category, filtered colimits and infinite products are exact. The latter property is rather rare.”
 
@@ -6242,11 +6242,11 @@
 
 *True by definition. Confidence: medium.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 18G10, 18B25. arXiv math.CT, math.AG. Level 4: research.
 
-**Definition.** A topos is replete if, for every tower ⋯ → F₂ → F₁ → F₀ of surjections of sheaves, the limit maps onto each Fₙ. Condensed sets are replete, because surjectivity can be tested on extremally disconnected sets, where every surjection from a compact Hausdorff space splits.
+**Definition.** A topos is replete if, for every tower ⋯ → F₂ → F₁ → F₀ of surjections of sheaves, the limit maps onto each Fₙ.
 
 **Problem.** Let ⋯ → M₂ → M₁ → M₀ be a tower of surjections of condensed abelian groups. Then lim¹ Mₙ, the first derived functor of the limit, is zero, so the derived limit is the ordinary limit.
 
-**How the definition helps.** On an extremally disconnected S each map Mₙ₊₁(S) → Mₙ(S) is surjective, since S is projective, so lim¹ of these groups vanishes by Mittag-Leffler. Limits, infinite products and cokernels of condensed abelian groups are computed on such S, so the condensed lim¹ vanishes too (our own summary). On a general site this fails, since surjections of sheaves need not be surjective on sections.
+**How the definition helps.** Condensed sets are replete, because surjectivity is tested on extremally disconnected sets S, where every surjection from a compact Hausdorff space splits. On such S each map Mₙ₊₁(S) → Mₙ(S) is surjective, so lim¹ of these groups vanishes by Mittag-Leffler. Limits, infinite products and cokernels of condensed abelian groups are computed on such S, so the condensed lim¹ vanishes too (our own summary). On a general site this fails, since surjections of sheaves need not be surjective on sections.
 
 **Paper or page:** [Duality for condensed cohomology of the Weil group of a p-adic field](https://arxiv.org/abs/2402.05565). It says: “Let G be a condensed group. Then its classifying topos B<sub>G</sub> is replete.”
 
@@ -6280,9 +6280,9 @@
 
 *True by definition.* MSC 18F25 (Algebraic K-theory and L-theory (category-theoretic aspects)). arXiv math.KT. Level 4: research.
 
-**Definition.** An n-step flag in a Waldhausen category is a chain of n cofibrations starting at zero. Its quotient data are chosen pushouts Aⱼ ⊔₍Aᵢ₎ 0 for all 0 ≤ i ≤ j ≤ n, each unique up to unique isomorphism (our own).
+**Definition.** A Waldhausen category has a zero object and a class of maps called cofibrations, along which pushouts exist, with further structure that we omit. An n-step flag is a chain of n cofibrations 0 ↣ A₁ ↣ ⋯ ↣ Aₙ. Its quotient data are chosen quotients Aⱼ/Aᵢ for i ≤ j, each a pushout of 0 ← Aᵢ → Aⱼ, with the induced maps.
 
-**Problem.** The functor from the groupoid of n-step Waldhausen diagrams to the groupoid of n-step cofibration flags is an equivalence. In both groupoids use only isomorphisms as maps.
+**Problem.** Forgetting the quotient data is an equivalence from the groupoid of n-step flags with quotient data to the groupoid of n-step flags. Both groupoids have only isomorphisms as maps.
 
 **How the definition helps.** Since pushouts are unique up to unique isomorphism, every flag has quotient data and every flag isomorphism extends uniquely to them (our own). This gives essential surjectivity and full faithfulness (our own).
 
@@ -6340,7 +6340,7 @@
 
 **Problem.** Connective Waldhausen K-theory of A is the mapping spectrum from U(finite spectra) to U(A). For a spectrum-valued additive invariant E, the spectrum of natural transformations from K-theory to E is equivalent to E(finite spectra).
 
-**How the definition helps.** K-theory is corepresented by the motive of finite spectra, so mapping out of U(finite spectra) computes it (our own). This is the corepresentability theorem of Blumberg, Gepner and Tabuada. Enriched Yoneda then evaluates natural transformations at the representing object (our own).
+**How the definition helps.** By the universal property of U, an additive invariant is the same as a colimit-preserving functor on motives. The theorem of Blumberg, Gepner and Tabuada says that connective K-theory is the functor of maps out of U(finite spectra). Enriched Yoneda then evaluates natural transformations at the representing object, giving E(finite spectra) (our own).
 
 **nLab:** [K-theory of a stable (∞,1)-category](https://ncatlab.org/nlab/show/K-theory+of+a+stable+%28%E2%88%9E%2C1%29-category), [algebraic K-theory](https://ncatlab.org/nlab/show/algebraic+K-theory), [Waldhausen S-construction](https://ncatlab.org/nlab/show/Waldhausen+S-construction). It says: “universal with the property that it respects filtered colimits and exact sequences in a suitable way.”
 
@@ -6354,7 +6354,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18F40 (Synthetic differential geometry, tangent categories, differential categories), 18G35, 58A10. arXiv math.DG, math.CT. Level 4: research.
 
-**Definition.** A differential graded C∞-ring is a commutative differential graded real algebra in nonnegative degrees whose degree-zero part is a C∞-ring and whose differential obeys the chain rule. That is, d(f(a)) = ∑ᵢ (∂ᵢf)(a) d(aᵢ) for every smooth f: ℝⁿ → ℝ and every tuple a of degree-zero elements.
+**Definition.** A C∞-ring is a real algebra in which every smooth function f: ℝⁿ → ℝ acts on n-tuples of elements, compatibly with composition. A differential graded C∞-ring is a commutative differential graded real algebra in nonnegative degrees whose degree-zero part is a C∞-ring. Its differential must obey the chain rule d(f(a)) = ∑ᵢ (∂ᵢf)(a) d(aᵢ) for every smooth f and every tuple a of degree-zero elements.
 
 **Problem.** The free differential graded C∞-ring on C∞(M) is the de Rham complex Ω(M). As a consequence, Ω(ℝⁿ) is quasi-isomorphic to ℝ in degree 0 (the Poincaré lemma).
 
@@ -6377,7 +6377,7 @@
 
 **Problem.** For manifolds X and Y, the coproduct of C∞-rings C∞(X) ⊗∞ C∞(Y) is C∞(X × Y). More generally, C∞(−) sends transversal pullbacks of manifolds to pushouts of C∞-rings.
 
-**How the definition helps.** The coproduct of C∞-rings must accept every smooth function of its generators, so it already holds all smooth functions on X × Y, not only finite sums of f ⊗ g. For Cartesian spaces this holds by definition, since C∞(ℝⁿ) is the free C∞-ring on n generators. The general case is a theorem of Moerdijk and Reyes and needs analysis.
+**How the definition helps.** The coproduct of C∞-rings must accept every smooth function of its generators. So it already holds all smooth functions on X × Y, not only finite sums of f ⊗ g. For Cartesian spaces this holds by definition, since C∞(ℝⁿ) is the free C∞-ring on n generators. The general case is a theorem of Moerdijk and Reyes and needs analysis.
 
 **nLab:** [C<sup>∞</sup>-ring](https://ncatlab.org/nlab/show/C%5E%E2%88%9E-ring). It says: “The smooth tensor product is automatically the completed tensor product.”
 
@@ -6428,7 +6428,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18F60 (Categories of topological spaces and continuous mappings), 18D15. arXiv math.GN, math.CT. Level 4: research.
 
-**Definition.** A class 𝒞 of spaces is productive if each member is exponentiable in Top and the product of any two members is glued from members, that is, it is a colimit in Top of members. A space is 𝒞-generated if it is a colimit in Top of members of 𝒞.
+**Definition.** A space is 𝒞-generated if it is a colimit in Top of members of the class 𝒞. The class 𝒞 is productive if each member is exponentiable in Top and the product of any two members is 𝒞-generated. Exponentiable means that the product functor with the member has a right adjoint.
 
 **Problem.** For a productive class 𝒞, the 𝒞-generated spaces form a coreflective, cartesian closed subcategory of Top. Its internal hom is the coreflection of the compact-open topology.
 
@@ -6447,11 +6447,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18F60 (Categories of topological spaces and continuous mappings), 18F20, 54B30. arXiv math.GN, math.CT. Level 4: research.
 
-**Definition.** A quasi-topology on X chooses, for each compact Hausdorff space C, which functions C → X count as plots. Constants are plots, plots stay plots under continuous precomposition, and a function is a plot if its composites with some finite jointly surjective family of maps from compact Hausdorff spaces are plots. These rules make it a concrete sheaf on compact Hausdorff spaces.
+**Definition.** A quasi-topology on a set X chooses, for each compact Hausdorff space C, which functions C → X count as plots. Constant functions are plots, and plots stay plots under continuous precomposition. A function is a plot if its composites with some finite jointly surjective family of maps from compact Hausdorff spaces are plots.
 
 **Problem.** Quasi-topological spaces form a complete, cocomplete and cartesian closed category.
 
-**How the definition helps.** Quasi-topological spaces are concrete sheaves, and such categories of sheaves are complete, cocomplete and cartesian closed (our own). Limits take the plots detected by the projections, and colimits take the quasi-topology generated by the structure maps (our own). Function spaces take the plots whose evaluations on products with probes are plots (our own).
+**How the definition helps.** The three rules make a quasi-topological space a concrete sheaf on compact Hausdorff spaces. Categories of concrete sheaves are complete, cocomplete and cartesian closed (our own). Limits take the plots detected by the projections, and colimits take the quasi-topology generated by the structure maps (our own). Function spaces take the plots whose evaluations on products with probes are plots (our own).
 
 **nLab:** [quasi-topological space](https://ncatlab.org/nlab/show/quasi-topological+space). It says: “In particular, quasi-topological spaces form a complete and cocomplete cartesian closed category.”
 
@@ -6465,7 +6465,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 18F60 (Categories of topological spaces and continuous mappings), 18A22. arXiv math.CT, math.GN. Level 4: research.
 
-**Definition.** A functor U is topological if every family of maps fᵢ: X → U(Sᵢ), even a large one, has an initial lift: maps gᵢ: T → Sᵢ over fᵢ with U(T) = X. Initial means that for every h: U(B) → X and compatible lifts of all fᵢh, exactly one lift of h composes with the gᵢ to those lifts.
+**Definition.** A functor U is topological if every family of maps fᵢ: X → U(Sᵢ), even a large one, has an initial lift. A lift of the family is an object T with U(T) = X and maps gᵢ: T → Sᵢ with U(gᵢ) = fᵢ. It is initial if, given h: U(B) → X and lifts kᵢ of all fᵢh, exactly one lift k of h has gᵢk = kᵢ.
 
 **Problem.** Every topological functor is faithful. The notion is self-dual: U is topological exactly when every large family of maps U(Sᵢ) → X has a final lift.
 
@@ -6483,11 +6483,11 @@
 
 *True by definition.* MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 18G80, 06D22. arXiv math.CT. Level 4: research.
 
-**Definition.** A radical localizing tensor ideal is a thick subcategory closed under arbitrary coproducts, under tensoring with any object, and under tensor roots: it contains X whenever it contains X⊗ⁿ for some n ≥ 1. The ideal rad(X) is the smallest one that contains X.
+**Definition.** In a tensor triangulated category K with coproducts, a localizing tensor ideal is a thick subcategory closed under coproducts and under tensoring with any object. It is radical if it contains X whenever it contains a tensor power X⊗ⁿ with n ≥ 1. The ideal rad(X) is the smallest radical localizing tensor ideal that contains X.
 
-**Problem.** Suppose K has a property called the tensor property, and its radical localizing tensor ideals form a set. Then they form a frame, and sending X to the radical ideal it generates is the initial support on K.
+**Problem.** Suppose K has a property called the tensor property, and its radical localizing tensor ideals form a set. Then they form a frame, a complete lattice where finite meets distribute over arbitrary joins, and X ↦ rad(X) is the initial support on K.
 
-**How the definition helps.** Krause and Letz prove that these ideals form a frame and that rad is a support under the tensor property. Any frame map through which a support factors must send rad(X) to the support of X, and their initiality theorem gives exactly one such map (our own).
+**How the definition helps.** A support sends each object to an element of a frame, turning coproducts into joins and tensor products into meets, among other rules (our own). Krause and Letz prove that these ideals form a frame and that rad is a support under the tensor property. Any frame map through which a support σ factors must send rad(X) to σ(X), and their initiality theorem gives exactly one such map (our own).
 
 **Paper or page:** [The spectrum of a well-generated tensor triangulated category](https://arxiv.org/abs/2203.03249), [The spectrum of a well-generated tensor triangulated category](https://arxiv.org/abs/2203.03249). It says: “Then the radical localizing tensor ideals of 𝒦 form a frame and the map Obj(𝒦) ⟶ Rad(𝒦), X ↦ rad(X) is a support; it is initial among all supports on 𝒦.”
 
@@ -6501,7 +6501,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 03F60. arXiv math.GN, math.LO. Level 4: research.
 
-**Definition.** A locale map X → Y is a frame homomorphism in the other direction, from the opens of Y to the opens of X, preserving arbitrary joins and finite meets. So it is a continuous map given only by its inverse image on open sets, with no points needed.
+**Definition.** A locale is a space described only by its lattice of opens, with no points needed. A locale map X → Y is a function from the opens of Y to those of X that preserves arbitrary joins and finite meets. So it is a continuous map given only by its inverse image on open sets.
 
 **Problem.** Locale maps compose constructively and include the reciprocal on the open sublocale where x is apart from zero. Endomaps of the real locale correspond exactly to Bishop’s locally uniformly continuous real functions.
 
@@ -6519,9 +6519,9 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 46S30, 46L05. arXiv math.FA, math.GN. Level 4: research.
 
-**Definition.** A locale is a space described only by its lattice of open sets, a frame: a complete lattice in which binary meets distribute over arbitrary joins. Maps of locales go opposite to frame homomorphisms, which preserve arbitrary joins and finite meets.
+**Definition.** A locale is a space described only by its lattice of open sets, called a frame. A frame is a complete lattice in which binary meets distribute over arbitrary joins. Maps of locales go opposite to frame homomorphisms, which preserve arbitrary joins and finite meets.
 
-**Problem.** The localic Hahn–Banach and Banach–Alaoglu theorems hold constructively. Constructive localic Gelfand duality relates unital commutative C\*-algebras to compact regular locales. These formulations apply internally in a topos with a natural numbers object.
+**Problem.** The localic Hahn–Banach and Banach–Alaoglu theorems hold constructively, and so does Gelfand duality between unital commutative C\*-algebras and compact regular locales. These formulations apply internally in a topos with a natural numbers object.
 
 **How the definition helps.** Locales state existence through locale maps and compactness through covers, so no choice of individual functionals or characters is needed (our own). Pelletier constructs the localic dual ball, and Coquand and Spitters prove constructive Gelfand duality (our own).
 
@@ -6538,7 +6538,7 @@
 
 *True by definition. Confidence: medium.* MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 26A42, 03F60. arXiv math.GN, math.CA. Level 4: research.
 
-**Definition.** In this point-free calculus on \[a,b\], a continuously differentiable map is represented by its derivative, a continuous locale map g on \[a,b\], and its initial value c. The map it represents is x ↦ c + ∫ₐˣ g(t) dt.
+**Definition.** In Vickers’s point-free calculus on \[a,b\], a continuously differentiable map is a pair of a locale map g: \[a,b\] → ℝ and a real number c. The pair stands for the map x ↦ c + ∫ₐˣ g(t) dt, so g is its derivative and c its initial value.
 
 **Problem.** In point-free calculus, the fundamental theorem of calculus holds: indefinite integrals are antiderivatives, and antiderivatives are indefinite integrals.
 
@@ -6556,7 +6556,7 @@
 
 *Rules out counterexamples.* MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 18C40. arXiv math.GN, math.CT. Level 4: research.
 
-**Definition.** A prodiscrete localic group is a localic group isomorphic to a limit, taken in locales, of a surjective progroup: a small cofiltered diagram of discrete groups with surjective transition maps.
+**Definition.** A surjective progroup is a small cofiltered diagram of discrete groups with surjective transition maps. A prodiscrete localic group is a group object in locales that is isomorphic to the limit, taken in locales, of a surjective progroup.
 
 **Problem.** The category of prodiscrete localic groups is equivalent to the category of surjective progroups (Moerdijk). Taken in groups or topological groups instead, the limit of a nontrivial surjective progroup can be trivial.
 
@@ -6574,7 +6574,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 06D22, 54D20. arXiv math.GN. Level 4: research.
 
-**Definition.** A regular locale is paracompact if every open cover has a locally finite open refinement, meaning that some open cover has each of its members meeting only finitely many members of the refinement.
+**Definition.** A regular locale is paracompact if every open cover has a locally finite open refinement. Locally finite means that some open cover has each of its members meeting only finitely many members of the refinement.
 
 **Problem.** A product of paracompact locales is paracompact.
 
@@ -6592,11 +6592,11 @@
 
 *True by definition.* MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 18G80, 06D22. arXiv math.CT. Level 4: research.
 
-**Definition.** A coherent frame is a frame generated under joins by its compact elements, where the compact elements include the top and are closed under binary meets. An element is compact if, whenever it lies below a join, it lies below the join of finitely many of the terms.
+**Definition.** A frame is a complete lattice in which finite meets distribute over arbitrary joins. An element is compact if, whenever it lies below a join, it lies below the join of finitely many of the terms. A coherent frame is a frame generated under joins by its compact elements, where the compact elements include the top and are closed under binary meets.
 
-**Problem.** For an essentially small tensor triangulated category K, Spc(K) is spectral. The frame of radical thick tensor ideals of K is the frame of opens of its Hochster dual, whose opens are the Thomason subsets.
+**Problem.** For an essentially small tensor triangulated category K, the radical thick tensor ideals form a coherent frame. So the Balmer spectrum Spc(K), the space of prime tensor ideals, is spectral: it is homeomorphic to the prime spectrum of a commutative ring.
 
-**How the definition helps.** By Stone duality, coherent frames are exactly the frames of opens of spectral spaces, so the coherent frame of radical ideals gives a spectral space (our own). Its points are the prime tensor ideals and its opens are the Thomason subsets (our own). Hochster duality then gives spectrality of Spc(K) (our own).
+**How the definition helps.** By Stone duality, coherent frames are exactly the frames of opens of spectral spaces, so the frame of radical ideals gives a spectral space (our own). Its points are the prime tensor ideals and its opens are the Thomason subsets (our own). This space is the Hochster dual of Spc(K), and the Hochster dual of a spectral space is spectral (our own).
 
 **nLab:** [coherent locale](https://ncatlab.org/nlab/show/coherent+locale). It says: “Coherent locales are spatial.”
 
@@ -6613,7 +6613,7 @@
 
 *Rules out counterexamples.* MSC 18F70 (Frames and locales, pointfree topology, Stone duality), 06D22, 28C15. arXiv math.GN. Level 4: research.
 
-**Definition.** A sublocale of X is a part of X described by a nucleus on its frame of opens, a map that is inflationary, idempotent and preserves finite meets. Its fixed elements are the opens of the sublocale, and two sublocales can meet in a nonempty sublocale that has no points.
+**Definition.** A sublocale of a locale X is a part of X described by a nucleus on the frame of opens of X. A nucleus is a map j that is inflationary, idempotent and preserves finite meets. Its fixed elements are the opens of the sublocale.
 
 **Problem.** With sublocales as parts, the pieces of the Vitali and Banach–Tarski partitions are not disjoint. So additivity does not apply to them, and the paradox does not arise.
 
@@ -6651,9 +6651,9 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)), 18G80, 18E10. arXiv math.RA, math.CT. Level 4: research.
 
-**Definition.** An abelian category with enough injectives and all small products satisfies Roos’s axiom with bound k ≥ 0 if products are exact up to degree k: every small product functor has zero right derived functors above degree k.
+**Definition.** Roos’s axiom with bound k ≥ 0 concerns an abelian category with enough injectives and all small products. It says that products are exact up to degree k: every small product functor has zero right derived functors above degree k.
 
-**Problem.** Assume Roos’s product axiom with a finite bound. For an unbounded complex, taking the limit of the truncation construction’s compatible partial resolutions gives an injective resolution. Without the axiom, the usual constructions can fail on an explicit complex.
+**Problem.** Under Roos’s axiom with a finite bound, every unbounded complex has an injective resolution given by the limit of compatible injective resolutions of its truncations. Without the axiom, this construction can fail on an explicit complex.
 
 **How the definition helps.** Because derived products vanish above degree k, the bound controls the derived products in the inverse limit of the tower of partial resolutions (our own). The cited resolution theorem then gives the required quasi-isomorphism. Without the axiom, the methods fail on a quotient of modules over Nagata’s noetherian ring of infinite dimension (our own).
 
@@ -6674,7 +6674,7 @@
 
 **Problem.** A tower of abelian groups is Mittag-Leffler exactly when lim¹ vanishes both on the tower and on the termwise countable direct sum of its copies.
 
-**How the definition helps.** The theorem replaces a condition on images with a homological test, and the hard direction is Emmanouil’s theorem. The test on sums is needed. Take every Aₙ = Zₚ with maps multiplication by p: the images keep shrinking, yet lim¹ = Ext¹(Z\[1/p\], Zₚ) = 0, since Zₚ is cotorsion (our own).
+**How the definition helps.** A Mittag-Leffler tower has lim¹ = 0, and its countable direct sum is again Mittag-Leffler, so one direction is classical (our own). The converse is Emmanouil’s theorem. The test on sums is needed: take every Aₙ = ℤₚ, the p-adic integers, with maps multiplication by p. The images keep shrinking, yet lim¹ = Ext¹(ℤ\[1/p\], ℤₚ) = 0, since ℤₚ is cotorsion (our own).
 
 **Paper or page:** [More Algebra, Lemma 15.87.14.](https://stacks.math.columbia.edu/tag/0CQA). It says: “Let (Aₙ) be an inverse system of abelian groups. The following are equivalent (Aₙ) is Mittag-Leffler, R¹lim Aₙ = 0 and the same holds for ⊕<sub>i ∈ N</sub> (Aₙ).”
 
@@ -6688,7 +6688,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 55N35. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** The Yoneda algebra of a graded module M over a graded algebra R is the bigraded self-Ext of M, with all internal shifts, in which classes multiply by splicing extensions end to end.
+**Definition.** The Yoneda algebra of a graded module M over a graded algebra R is the bigraded group Ext(M, M), with all internal shifts. Its product splices extensions end to end.
 
 **Problem.** For a finite quasimetric space, magnitude cohomology is an Ext group over the distance algebra, and the magnitude cohomology algebra is a Yoneda algebra.
 
@@ -6706,9 +6706,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G25 (Relative homological algebra, projective classes (category-theoretic aspects)), 18N40. arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** A projective class on an abelian category chooses objects 𝒫 that count as projective and maps ℰ that count as epimorphisms: the f with Hom(P, f) onto for every P in 𝒫. 𝒫 must be exactly the objects projective against ℰ, and every object must receive a map in ℰ from some object of 𝒫.
+**Definition.** A projective class on an abelian category chooses objects 𝒫 that count as projective and maps ℰ that count as epimorphisms. The class ℰ must be exactly the maps f with Hom(P, f) onto for every P in 𝒫, and 𝒫 exactly the objects projective against ℰ. Every object must receive a map in ℰ from some object of 𝒫.
 
-**Problem.** Fix a projective class in a complete and cocomplete abelian category. Call a chain map a weak equivalence or fibration when every Hom(P, −) with P in the class makes it a quasi-isomorphism or degreewise surjection; if cofibrant resolutions exist, these define a model structure on unbounded complexes.
+**Problem.** Fix a projective class in a complete and cocomplete abelian category, and apply Hom(P, −) to chain maps for every P in 𝒫. If cofibrant resolutions exist, unbounded complexes have a model structure: weak equivalences are the maps sent to quasi-isomorphisms, and fibrations those sent to degreewise surjections.
 
 **How the definition helps.** Testing by Hom(P, −) gives the fibrations and weak equivalences directly from the class (our own). The Christensen–Hovey existence theorem supplies the remaining model axioms when cofibrant resolutions exist (our own).
 
@@ -6724,15 +6724,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G25 (Relative homological algebra, projective classes (category-theoretic aspects)), 18G15. arXiv math.RA, math.CT. Level 4: research.
 
-**Definition.** A cotorsion pair (𝒳, 𝒴) is two classes, each exactly the Ext¹-orthogonal of the other, with 𝒳 generating by epimorphisms and 𝒴 cogenerating by monomorphisms. The left class is resolving when it contains the kernel of every epimorphism between its members, so dimension shifting carries Ext¹ = 0 to every higher Ext.
+**Definition.** A cotorsion pair (𝒳, 𝒴) is two classes, each maximal such that Ext¹(X, Y) = 0 for all X in 𝒳 and Y in 𝒴. Here every object must be a quotient of a member of 𝒳 and a subobject of a member of 𝒴. The left class 𝒳 is resolving when it contains the kernel of every epimorphism between its members.
 
-**Problem.** For such a pair, Extⁱ(X, Y) = 0 for all i ≥ 1, all X in 𝒳 and all Y in 𝒴. Moreover, the pair is left-complete exactly when it is right-complete.
+**Problem.** For a cotorsion pair with 𝒳 resolving, Extⁱ(X, Y) = 0 for all i ≥ 1, all X in 𝒳 and all Y in 𝒴. Moreover, every object is a quotient of some X with kernel in 𝒴 exactly when every object embeds in some Y with cokernel in 𝒳.
 
-**How the definition helps.** Since 𝒳 generates, each class in Extⁱ⁺¹(X, Y) dies on some epimorphism X′ → X with X′ in 𝒳. The kernel K is in 𝒳, so the class comes from Extⁱ(K, Y), and induction kills every higher Ext (our own). The completeness criterion of the hereditary cotorsion-pair lemma makes left and right completeness equivalent (our own).
+**How the definition helps.** Every object is a quotient of a member of 𝒳. So each class in Extⁱ⁺¹(X, Y) pulls back to zero along some epimorphism X′ → X with X′ in 𝒳. The kernel K is in 𝒳, so the class comes from Extⁱ(K, Y), and induction kills every higher Ext (our own). A lemma on such cotorsion pairs makes the two conditions of the last claim equivalent (our own).
 
 **Paper or page:** [A poisonous example to explicit resolutions of unbounded complexes](https://arxiv.org/abs/2407.09741v3). It says: “(𝒳, 𝒴) is a cotorsion pair and 𝒳 is closed under kernels of epimorphisms”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Abelian model structures are exactly two compatible complete cotorsion pairs
 
@@ -6740,7 +6740,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G25 (Relative homological algebra, projective classes (category-theoretic aspects)), 18N40. arXiv math.CT, math.RA. Level 4: research.
 
-**Definition.** On a complete and cocomplete abelian category, a model structure is abelian when cofibrations are exactly the monomorphisms with cofibrant cokernel and fibrations are exactly the epimorphisms with fibrant kernel. So the classes of maps are fixed by classes of objects: the cofibrant objects 𝒞, the fibrant objects ℱ and the trivial objects 𝒲.
+**Definition.** A model structure on a complete and cocomplete abelian category is abelian when two conditions hold. Cofibrations are exactly the monomorphisms with cofibrant cokernel, and fibrations are exactly the epimorphisms with fibrant kernel. So classes of objects fix the classes of maps: the cofibrant objects 𝒞, the fibrant objects ℱ and the trivial objects 𝒲.
 
 **Problem.** Abelian model structures correspond one to one to triples (𝒞, 𝒲, ℱ) in which 𝒲 is thick, and (𝒞 ∩ 𝒲, ℱ) and (𝒞, ℱ ∩ 𝒲) are complete cotorsion pairs (Hovey, 2002). Thick means closed under summands, with two-out-of-three in short exact sequences.
 
@@ -6758,7 +6758,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G25 (Relative homological algebra, projective classes (category-theoretic aspects)), 16D40. arXiv math.RA, math.CT. Level 4: research.
 
-**Definition.** The pair cogenerated by a set S has as right class 𝒴 all Y with Ext¹(s, Y) = 0 for every s in S, and as left class 𝒳 all X with Ext¹(X, Y) = 0 for every Y in 𝒴. It is complete when every M has sequences 0 → Y → X → M → 0 and 0 → M → Y′ → X′ → 0 with X, X′ in 𝒳 and Y, Y′ in 𝒴.
+**Definition.** The cotorsion pair cogenerated by a set S has right class 𝒴, all Y with Ext¹(s, Y) = 0 for every s in S. Its left class 𝒳 is all X with Ext¹(X, Y) = 0 for every Y in 𝒴. It is complete when every object M has short exact sequences 0→Y→X→M→0 and 0→M→Y′→X′→0, with X, X′ in 𝒳 and Y, Y′ in 𝒴.
 
 **Problem.** In a Grothendieck category with enough projectives, such as a module category, every cotorsion pair cogenerated by a set is complete. Eklof and Trlifaj proved this for modules.
 
@@ -6776,7 +6776,7 @@
 
 *True by definition.* MSC 18G25 (Relative homological algebra, projective classes (category-theoretic aspects)), 18G10. arXiv math.RA, math.CT. Level 4: research.
 
-**Definition.** For a class ℐ of objects, the ℐ-monomorphisms are the maps along which every map into a member of ℐ extends, that is, the f with every Hom(f, I) onto. ℐ is an injective class when it is exactly the objects injective against all ℐ-monomorphisms, and every object has an ℐ-monomorphism into a member of ℐ.
+**Definition.** For a class ℐ of objects, the ℐ-monomorphisms are the maps f along which every map into a member of ℐ extends. The class ℐ is an injective class when it is exactly the objects injective against all ℐ-monomorphisms. Also, every object must have an ℐ-monomorphism into a member of ℐ.
 
 **Problem.** For any injective class ℐ, any two relative ℐ-injective resolutions of an object are homotopy equivalent. The homotopy equivalence is compatible with the maps from the object and is unique up to homotopy.
 
@@ -6812,7 +6812,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G25 (Relative homological algebra, projective classes (category-theoretic aspects)), 16E65, 16D40. arXiv math.RA, math.RT. Level 4: research.
 
-**Definition.** A module is projectively coresolved Gorenstein flat (PGF) when it is a kernel in an exact complex of projective modules that stays exact after tensoring with every injective right module. Gorenstein projective modules use instead the test Hom(−, Q) for every projective Q.
+**Definition.** A module is projectively coresolved Gorenstein flat (PGF) when it is a kernel in a certain exact complex of projective modules. The complex must stay exact after tensoring with every injective right module. Gorenstein projective modules use instead the test Hom(−, Q) for every projective Q.
 
 **Problem.** For every ring, (PGF, PGF⊥) is a complete hereditary cotorsion pair, cogenerated by a set, whose common objects are the projectives (Šaroch and Šťovíček). Over left virtually Gorenstein rings, PGF modules are exactly the Gorenstein projective ones.
 
@@ -6849,11 +6849,11 @@
 
 *Rules out counterexamples.* MSC 18G25 (Relative homological algebra, projective classes (category-theoretic aspects)), 16D40. arXiv math.RA, math.CT. Level 4: research.
 
-**Definition.** A flat cover of M is a map F → M from a flat module through which every map from a flat module to M factors, such that every endomorphism of F over M is an automorphism. A projective cover is a surjection P → M from a projective module whose kernel K is superfluous: N + K = P forces N = P.
+**Definition.** A flat cover of M is a map F → M, with F flat, through which every map from a flat module to M factors. Also, every endomorphism of F over M must be an automorphism. A projective cover of M is a surjection from a projective module P with superfluous kernel K: N + K = P forces N = P.
 
 **Problem.** Every module over every ring has a flat cover (Bican, El Bashir and Enochs, 2001). Projective covers do not always exist: the ℤ-module ℤ/2ℤ has none.
 
-**How the definition helps.** Flat modules are closed under direct limits, and Enochs showed that such a precovering class is covering; Bican and El Bashir showed that flat precovers exist (our own summary). The kernel of a projective cover lies in J(R)P, where J(R) is the Jacobson radical (our own). Since J(ℤ) = 0, a projective cover of ℤ/2ℤ would be an isomorphism from a projective, which is impossible (our own).
+**How the definition helps.** Flat modules are closed under direct limits, and Enochs showed that such a precovering class is covering (our own summary). Bican and El Bashir showed that flat precovers exist (our own summary). The kernel of a projective cover lies in J(R)P, where J(R) is the Jacobson radical (our own). Since J(ℤ) = 0, a projective cover of ℤ/2ℤ would be an isomorphism from a projective, which is impossible (our own).
 
 **Wikipedia:** [Projective cover](https://en.wikipedia.org/wiki/Projective_cover), [Flat cover](https://en.wikipedia.org/wiki/Flat_cover). It says: “the natural map from Z onto Z/2Z is not a projective cover of the Z-module Z/2Z (which in fact has no projective cover).”
 
@@ -6869,13 +6869,13 @@
 
 **Definition.** The n-skeleton of a simplicial object X is the part built from its degrees at most n, the left Kan extension of its restriction to those degrees. The skeletal filtration is the sequence of realizations of these skeleta, joined by the maps their inclusions induce.
 
-**Problem.** In a stable ∞-category, simplicial objects correspond to sequences indexed by the nonnegative integers, so a homological functor turns the skeletal filtration of an existing realization into a spectral sequence. For a t-structure, the homotopy-object spectral sequence has normalized Moore complexes as its first-page rows.
+**Problem.** In a stable ∞-category, sending a simplicial object to its skeletal filtration is an equivalence from simplicial objects to sequences X₀ → X₁ → ⋯. So homological functors give simplicial objects spectral sequences, and for the homotopy objects of a t-structure the first-page rows are normalized Moore complexes.
 
 **How the definition helps.** The equivalence makes the skeletal filtration a filtered object, so the general spectral sequence of a filtered object applies at once. Its chain complex agrees with the Dold–Kan complex in the homotopy category. The equivalence itself is Lurie’s Higher Algebra, Theorem 1.2.4.1.
 
 **nLab:** [infinity-Dold-Kan correspondence](https://ncatlab.org/nlab/show/infinity-Dold-Kan+correspondence). It says: “Under this equivalence, a simplicial object X• is sent to the sequence of geometric realizations ((∞,1)-colimits) of its simplicial skeleta”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Adding contracting homotopies to killed objects makes dg quotients enhance Verdier quotients
 
@@ -6883,7 +6883,7 @@
 
 *True by definition.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18E35, 18G80. arXiv math.CT, math.KT. Level 4: research.
 
-**Definition.** Drinfeld’s dg quotient A/B kills each object U of B by freely adding a contracting homotopy, a degree −1 map ε: U → U with dε = id. Here A is a pretriangulated dg category over a field and B a full pretriangulated dg subcategory.
+**Definition.** Drinfeld’s dg quotient A/B kills each object U of B by freely adding a contracting homotopy of U. This is a degree −1 map ε: U → U with dε = id. Here A is a pretriangulated dg category over a field and B a full pretriangulated dg subcategory.
 
 **Problem.** The homotopy category of the dg quotient A/B is equivalent to the Verdier quotient H⁰(A)/H⁰(B). The dg quotient of this pair is unique up to isomorphism in the homotopy category of dg categories.
 
@@ -6903,11 +6903,11 @@
 
 *Rules out counterexamples.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80, 55P42. arXiv math.CT, math.KT. Level 4: research.
 
-**Definition.** A triangulated category is algebraic if it is the stable category of a Frobenius exact category, one with enough projectives and injectives where the two classes coincide. It is compactly generated if it has small coproducts and a set of compact objects, those G with Hom(G, −) preserving coproducts, whose shifts detect every nonzero object.
+**Definition.** A triangulated category is algebraic if it is the stable category of a Frobenius exact category, one with enough projectives and injectives, which coincide. It is compactly generated if it has coproducts and a set of compact objects whose shifts detect every nonzero object. An object G is compact if Hom(G, −) preserves coproducts.
 
 **Problem.** Every algebraic compactly generated triangulated category is equivalent to the derived category of a small dg category (Keller). The algebraic condition is needed: the stable homotopy category is compactly generated but has no dg model.
 
-**How the definition helps.** Being algebraic gives dg morphism complexes between the compact generators, so they form a small dg category A, and the derived tensor functor D(A) → T is an equivalence (our own). The condition removes the stable homotopy category (our own). There, twice the identity of the cone of 2 on the sphere is nonzero, while in an algebraic category n times the identity of a cone of n is zero (our own).
+**How the definition helps.** Being algebraic gives dg morphism complexes between the compact generators, so the generators form a small dg category A (our own). The derived tensor functor D(A) → T is then an equivalence (our own). The condition removes the stable homotopy category, where twice the identity of the cone of 2 on the sphere is nonzero (our own). In an algebraic category, n times the identity of a cone of n is zero (our own).
 
 **nLab:** [algebraic triangulated category](https://ncatlab.org/nlab/show/algebraic+triangulated+category). It says: “A triangulated category is called algebraic (in the sense of B. Keller) if it is equivalent to the stable category of a Quillen exact category of a Frobenius category”
 
@@ -6926,7 +6926,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18N60, 18E10. arXiv math.RT, math.CT. Level 4: research.
 
-**Definition.** A three-term homotopy complex in a dg category is a pair of closed degree-zero maps f: A → B and g: B → C with a chosen null homotopy of their composite, a degree −1 map h: A → C with dh = gf.
+**Definition.** A three-term homotopy complex in a dg category has closed degree-zero maps f: X → Y and g: Y → Z. It also has a chosen null homotopy of gf, a degree −1 map h: X → Z with dh = gf. An exact structure on the dg category chooses a class of such complexes as its short exact sequences, with axioms that we omit.
 
 **Problem.** Let A be a dg category whose homotopy category is additive. Then exact structures on A correspond one to one with exact structures, in Barwick’s sense, on the dg nerve of A, the ∞-category built from A.
 
@@ -6944,11 +6944,11 @@
 
 *Rules out counterexamples.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 14F08. arXiv math.AG, math.CT. Level 4: research.
 
-**Definition.** A Fourier–Mukai transform with kernel K on X × Y pulls E back from X, tensors with K, and pushes forward to Y: E ↦ R(pᵧ)∗(L(pₓ)∗E ⊗ᴸ K). A dg quasi-functor is a morphism between the dg enhancements in the homotopy category of dg categories over the base field, so it keeps the higher homotopies that an exact functor forgets.
+**Definition.** A Fourier–Mukai transform with kernel K, a complex on X × Y, pulls E back from X, tensors with K, and pushes forward to Y. In symbols it is E ↦ R(pᵧ)∗(L(pₓ)∗E ⊗ᴸ K). A dg quasi-functor is a morphism between the dg enhancements in the homotopy category of dg categories over the base field.
 
 **Problem.** For smooth projective varieties over a field k, every k-linear dg quasi-functor between their categories of perfect complexes has a Fourier–Mukai kernel. Some exact functors between bounded derived categories of smooth projective varieties have no such kernel.
 
-**How the definition helps.** Dg functors keep their higher homotopies, so Toën’s derived Morita theory describes them as bimodules on X × Y, and the bimodule is the kernel (our own). Rizzardo, Van den Bergh and Neeman found an exact functor with no kernel. It has no dg lift, since a lift would have a kernel by Toën’s theorem (our own).
+**How the definition helps.** Dg quasi-functors keep their higher homotopies, so Toën’s derived Morita theory describes them as bimodules on X × Y, which are the kernels (our own). Rizzardo, Van den Bergh and Neeman found an exact functor with no kernel. It has no dg lift, since a lift would have a kernel by Toën’s theorem (our own).
 
 **Wikipedia:** [Triangulated category](https://en.wikipedia.org/wiki/Triangulated_category). It says: “For varieties X and Y, every functor from the dg-category of X to that of Y comes from a complex of sheaves on X×Y by the Fourier–Mukai transform.”
 
@@ -6965,9 +6965,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 19D55, 16E40. arXiv math.KT, math.CT. Level 4: research.
 
-**Definition.** A sequence A → B → C of small dg categories is exact when, on perfect derived categories, the first functor is fully faithful and the second identifies the idempotent-completed quotient with the last category.
+**Definition.** A sequence A → B → C of small dg categories is exact when two conditions hold on perfect derived categories. The first functor is fully faithful, and the second identifies the idempotent-completed quotient with the last category.
 
-**Problem.** For an exact sequence A → B → C of small dg categories, the mixed complexes form a triangle M(A) → M(B) → M(C) (Keller). So Hochschild and cyclic homology have long exact sequences along it.
+**Problem.** For an exact sequence A → B → C of small dg categories, the mixed complexes form a triangle M(A) → M(B) → M(C) (Keller). So Hochschild and cyclic homology, which the mixed complex computes, have long exact sequences along it.
 
 **How the definition helps.** Exact sequences are localizations, and Keller’s localization theorem sends them to triangles of mixed complexes (our own). Hochschild and cyclic homology then read off long exact sequences from the triangle (our own).
 
@@ -6984,9 +6984,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18N40. arXiv math.CT, math.KT. Level 4: research.
 
-**Definition.** A quasi-functor from A to B is a derived A–B bimodule M that is right quasi-representable: for each object a of A, the B-module M(a, −) is isomorphic in D(B) to a representable module.
+**Definition.** A quasi-functor from A to B is an A–B bimodule M that is right quasi-representable. That is, for each object a of A, the B-module M(a, −) is isomorphic in D(B) to a representable module.
 
-**Problem.** Let A and B be small dg categories over a commutative ring k. In the homotopy category of dg categories, the sum-preserving quasi-functors between their derived dg categories form the derived dg category of the derived tensor product Aᵒᵖ ⊗ B (Toën).
+**Problem.** Let A and B be small dg categories over a commutative ring k, with derived dg categories D<sub>dg</sub>(A) and D<sub>dg</sub>(B). In the homotopy category of dg categories, the sum-preserving quasi-functors from D<sub>dg</sub>(A) to D<sub>dg</sub>(B) form the dg category D<sub>dg</sub>(Aᵒᵖ ⊗ᴸ B) (Toën).
 
 **How the definition helps.** A sum-preserving functor is fixed by its values on representable modules, and up to quasi-isomorphism these values form a bimodule (our own). Strict dg functors would not do, because a quasi-equivalence need not have a dg inverse (our own). The work is Toën’s computation of mapping spaces of dg categories through right quasi-representable bimodules (our own).
 
@@ -7002,11 +7002,11 @@
 
 *True by definition.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80. arXiv math.CT, math.KT. Level 4: research.
 
-**Definition.** A dg functor F: C → D is a Morita equivalence if restricting dg modules along F gives an equivalence of derived categories. So it sees only what the representables build under cones, shifts and direct summands.
+**Definition.** A dg functor F: A → B is a Morita equivalence if restriction of dg modules along F is an equivalence of derived categories D(B) → D(A). A dg category X is pretriangulated if it has shifts and cones, so that its homotopy category H⁰(X) is triangulated (our own).
 
-**Problem.** Let X be a pretriangulated dg category whose homotopy category H⁰(X) has split idempotents (X is Karoubian). If a full dg subcategory A has H⁰(A) generating H⁰(X) under cones, shifts and direct summands, then the inclusion A ⊆ X is a Morita equivalence (Keller).
+**Problem.** Let X be a pretriangulated dg category whose homotopy category H⁰(X) has split idempotents, and let A be a full dg subcategory. If H⁰(A) generates H⁰(X) under cones, shifts and direct summands, then the inclusion A ⊆ X is a Morita equivalence (Keller).
 
-**How the definition helps.** A Morita equivalence only needs the representables of X to lie in the thick closure of those of A, and this is the hypothesis (our own). The full inclusion identifies these thick closures in perfect modules, and Keller’s Morita criterion gives the equivalence (our own).
+**How the definition helps.** The derived category D(X) is generated by the representable modules, one for each object of X (our own). By hypothesis each of them is built from the representables of A by cones, shifts and direct summands (our own). So the representables of A already generate D(X), and Keller’s Morita criterion gives the equivalence (our own).
 
 **nLab:** [model structure on dg-categories](https://ncatlab.org/nlab/show/model+structure+on+dg-categories). It says: “functors F: C → D whose induced restriction of scalars functor L f\* : D(D) → D(C) is an equivalence of categories.”
 
@@ -7041,11 +7041,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G40 (Spectral sequences, hypercohomology), 37B30. arXiv math.AT, math.DS. Level 4: research.
 
-**Definition.** For a finite poset P, a filtered differential vector space has a subcomplex D(I) for each down-set I, with D(∅) = 0, D(P) = D, unions going to sums and intersections to intersections. Its Cartan–Eilenberg system records the homology of every quotient D(J)/D(I) for I ⊆ J, with the induced maps and the connecting maps of all nested triples.
+**Definition.** A P-filtered differential vector space D has a subcomplex D(I) for each down-set I of a finite poset P. Here D(∅) = 0, D(P) = D, unions go to sums and intersections go to intersections. Its Cartan–Eilenberg system records the homology of every quotient D(J)/D(I) for I ⊆ J, with the induced maps and the connecting maps of nested triples.
 
-**Problem.** For a finite poset P, two down-set-filtered differential vector spaces over a field are filtered chain equivalent exactly when their Cartan–Eilenberg systems are isomorphic.
+**Problem.** For a finite poset P, two P-filtered differential vector spaces over a field are filtered chain equivalent exactly when their Cartan–Eilenberg systems are isomorphic.
 
-**How the definition helps.** Over a field, the system keeps all relative homology and connecting maps, which is exactly what a filtered chain equivalence must preserve. The work is to build a filtered chain equivalence from an isomorphism of systems. The authors apply this to two conjectures of Robbin and Salamon on connection matrices in Conley index theory.
+**How the definition helps.** Over a field, the system keeps all relative homology and connecting maps, which is exactly what a filtered chain equivalence must preserve. The work is to build a filtered chain equivalence from an isomorphism of systems.
 
 **nLab:** [Cartan-Eilenberg spectral sequence](https://ncatlab.org/nlab/show/Cartan-Eilenberg+spectral+sequence). It says: “axioms for certain systems of bigraded modules H(p,q) ("Cartan-Eilenberg systems") are given which imply the existence of a spectral sequence converging to H(-∞,∞).”
 
@@ -7061,11 +7061,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G40 (Spectral sequences, hypercohomology), 55T05. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** A decreasing tower Dˢ with target D converges conditionally when it is exhaustive and complete: colimₛ→₋∞ Dˢ → D is an isomorphism, and both lim Dˢ and lim¹ Dˢ vanish as s → +∞, in each degree.
+**Definition.** Take a tower … → Dˢ⁺¹ → Dˢ → … of graded groups and a map from its colimit to a target D. The tower converges conditionally to D if this map is an isomorphism and the limit and lim¹ of the tower are both zero. Here lim¹ is the first derived functor of the inverse limit (our own).
 
-**Problem.** Take a map of exact couples whose spectral sequences converge conditionally and lie in the left half-plane, with homological indexing. If the map is an isomorphism on some page Eʳ, then it is an isomorphism on the filtered targets (Boardman).
+**Problem.** Take a map of exact couples whose towers converge conditionally and whose spectral sequences lie in the left half-plane, with homological indexing. If the map is an isomorphism on some page Eʳ, then it is an isomorphism on the filtered targets (Boardman).
 
-**How the definition helps.** Conditional convergence depends only on the tower, so it holds for both couples without knowing any differentials. The mapping lemma gives isomorphisms on all later pages and on E∞ (our own summary). Boardman’s argument with lim and lim¹ then carries this to the filtered targets (our own summary).
+**How the definition helps.** The vanishing of the limit and of lim¹ makes each target complete, so it is the limit of its filtration quotients (our own summary). An isomorphism on Eʳ gives isomorphisms on all later pages and on E∞ (our own summary). Boardman’s argument with lim and lim¹ then carries this from E∞ to the filtered targets (our own summary).
 
 **nLab:** [conditional convergence of spectral sequences](https://ncatlab.org/nlab/show/conditional+convergence+of+spectral+sequences). It says: “then it is said to converge conditionally to 𝒟<sup>0,•</sup> if, when regarding {𝒟<sup>s,•</sup>} as a filtering for 𝒟<sup>0,•</sup> it is exhaustive and complete”
 
@@ -7081,15 +7081,15 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G40 (Spectral sequences, hypercohomology), 18N60, 55T05. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** A filtered object in a stable ∞-category is any sequence of maps … → Xₙ₋₁ → Xₙ → …, not necessarily inclusions, where every map has a cofibre that plays the role of a cone. A homological functor π to an abelian category turns cofibre sequences into long exact sequences.
+**Definition.** A filtered object in a stable ∞-category is a sequence of maps … → Xₙ₋₁ → Xₙ → …, which need not be inclusions. In a stable ∞-category every map has a cofibre, which plays the role of a mapping cone. A homological functor π to an abelian category turns cofibre sequences into long exact sequences.
 
 **Problem.** Every homological functor π gives a functor from filtered objects to spectral sequences, with E₁ given by π of the cofibres of Xₙ₋₁ → Xₙ. The spectral sequence of a filtered complex and the Atiyah–Hirzebruch and Adams spectral sequences are all instances.
 
-**How the definition helps.** Every map has a cofibre with a long exact sequence, so each tower gives an exact couple with nothing to check. One construction therefore covers filtered complexes, double complexes and towers of spaces. Convergence needs only conditions on the tower and on π.
+**How the definition helps.** Every map has a cofibre with a long exact sequence, so each filtered object gives an exact couple with nothing to check. One construction therefore covers filtered complexes, double complexes and towers of spectra. Convergence needs only conditions on the filtered object and on π.
 
 **nLab:** [spectral sequence of a filtered stable homotopy type](https://ncatlab.org/nlab/show/spectral+sequence+of+a+filtered+stable+homotopy+type). It says: “Any homological functor 𝒞 → 𝒜 from a stable (∞,1)-category to an abelian category induces a functor Filt(𝒞) → SpSeq(𝒜) from the stable (∞,1)-category of filtered objects in 𝒞 to the abelian category of bigraded spectral sequences in 𝒜.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Filtered quasi-isomorphisms make spectral sequence pages from E₁ on choice-free
 
@@ -7097,17 +7097,17 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G40 (Spectral sequences, hypercohomology), 18G80. arXiv math.CT, math.AG. Level 4: research.
 
-**Definition.** A filtered quasi-isomorphism is a map of filtered complexes that is a quasi-isomorphism on every graded piece grᵖ = Fᵖ/Fᵖ⁺¹, and the filtered derived category inverts these maps. A plain quasi-isomorphism is not enough, because it can change the graded pieces.
+**Definition.** A filtered quasi-isomorphism is a map of filtered complexes that induces an isomorphism on the cohomology of every graded piece grᵖ = Fᵖ/Fᵖ⁺¹. The filtered derived category makes these maps invertible.
 
 **Problem.** Let T be left exact on an abelian category with enough injectives, and K a bounded below complex with finite filtrations. A spectral sequence runs from the derived functors of T at each grᵖK to those at K, with pages from E₁ on free of choices.
 
-**How the definition helps.** Any two filtered injective resolutions of K are filtered homotopy equivalent, so T applied to them gives graded complexes with isomorphic cohomology (our own). This fixes E₁ without choices, and the mapping lemma fixes all later pages (our own).
+**How the definition helps.** The spectral sequence comes from a filtered injective resolution of K, which is a filtered quasi-isomorphism from K to a filtered complex of injectives (our own). Any two such resolutions are filtered homotopy equivalent, so T applied to them gives graded pieces with isomorphic cohomology (our own). This fixes E₁ without choices, and the mapping lemma fixes all later pages (our own).
 
 **nLab:** [filtered derived category](https://ncatlab.org/nlab/show/filtered+derived+category). It says: “One defines a morphism in Comp(Fil(A)) to be a quasi-isomorphism if it induces quasi-isomorphisms on each degree of the associated graded objects.”
 
 **Paper or page:** [Derived](https://stacks.math.columbia.edu/tag/015W). It says: “The construction of this spectral sequence is functorial in the object K• of Comp⁺(Filᶠ(𝒜)) and the terms (Eᵣ, dᵣ) for r ≥ 1 do not depend on any choices.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Shifted cones detect isomorphisms on a chosen spectral sequence page
 
@@ -7115,11 +7115,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G40 (Spectral sequences, hypercohomology), 18N40, 18G35. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** For an increasing filtration and an integer r ≥ 0, the r-cone of a filtered map f: A → B is its mapping cone with the filtration of A shifted by r: FₚCᵣ(f) = FₚB ⊕ (Fₚ₋ᵣA)\[1\]. The map f is an r-quasi-isomorphism when it is an isomorphism on page Eᵣ₊₁, and a complex is r-acyclic when its Eᵣ₊₁ is zero.
+**Definition.** Let f: A → B be a map of chain complexes with increasing filtrations, and r ≥ 0 an integer. The r-cone Cᵣ(f) is the mapping cone of f with the filtration of A shifted by r, so FₚCᵣ(f) = FₚB ⊕ (Fₚ₋ᵣA)\[1\]. The map f is an r-quasi-isomorphism if it is an isomorphism on page Eᵣ₊₁, and a complex is r-acyclic if its page Eᵣ₊₁ is zero.
 
 **Problem.** A map f of filtered chain complexes is an r-quasi-isomorphism exactly when its r-cone is r-acyclic (Cirici, Egas Santander, Livernet and Whitehouse).
 
-**How the definition helps.** The shift places the term f of the cone differential at filtration drop r, so page r + 1 of the cone sees exactly the map that f induces on page r + 1 (our own). The cone comparison theorem of Cirici, Egas Santander, Livernet and Whitehouse makes this precise.
+**How the definition helps.** The shift makes the term f of the cone differential drop the filtration by r, so f enters the differential of page Eᵣ (our own). Page Eᵣ of the r-cone is then the mapping cone of the map that f induces on page Eᵣ (our own). Its homology, page Eᵣ₊₁ of the r-cone, is zero exactly when f is an isomorphism on page Eᵣ₊₁ (our own). The paper of Cirici, Egas Santander, Livernet and Whitehouse proves this.
 
 **Paper or page:** [A distributive lattice of model structures relating to spectral sequences](https://arxiv.org/abs/2402.09893). It says: “Let f: A → B be a morphism of filtered chain complexes. Then f ∈ ℰᵣ if and only if Cᵣ(f) is r-acyclic.”
 
@@ -7138,7 +7138,7 @@
 
 **Problem.** Let K be a complex with a finite filtration. Its spectral sequence degenerates at E₁, meaning dᵣ = 0 for all r ≥ 1, exactly when every differential of K is strict (Deligne).
 
-**How the definition helps.** For strict differentials, taking the graded commutes with kernels, images and cohomology, so E₁ = H(gr K) equals gr H(K) = E∞. Deligne also proved the converse (our own). Without strictness the graded loses information: the identity of a field k, from filtration degree −1 to degree 0, is bijective but zero on graded pieces (our own).
+**How the definition helps.** For strict differentials, taking graded pieces commutes with kernels, images and cohomology, so E₁ = H(gr K) equals gr H(K) = E∞. Deligne also proved the converse (our own). Without strictness the graded pieces lose information (our own). The identity of a field k, from filtration degree −1 to degree 0, is bijective but zero on graded pieces (our own).
 
 **Paper or page:** [Homology](https://stacks.math.columbia.edu/tag/0128). It says: “Let A → B → C be a complex of filtered objects of 𝒜. Assume α : A → B and β : B → C are strict morphisms of filtered objects. Then gr(Ker(β)/Im(α)) = Ker(gr(β))/Im(gr(α))).”
 
@@ -7152,11 +7152,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G45 (2-groups, crossed modules, crossed complexes), 18N10, 20E22. arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** A butterfly between crossed modules ∂ₓ: X₁ → X₀ and ∂ᵧ: Y₁ → Y₀ is a group P with maps i: Y₁ → P, j: X₁ → P, p: P → X₀ and q: P → Y₀, where Y₁ → P → X₀ is short exact, qj is trivial, pj = ∂ₓ and qi = ∂ᵧ. Conjugation in P must realize the given actions: conjugating j and i by u matches the actions of p(u) and q(u).
+**Definition.** A crossed module X is a group map X₁ → X₀ with a compatible action of X₀ on X₁ (our own). A butterfly from X to Y is a group P through which both factor: X₁ → P → X₀ and Y₁ → P → Y₀. Also Y₁ → P → X₀ is short exact, X₁ → P → Y₀ is trivial, and conjugation in P induces both actions.
 
-**Problem.** Weak 2-functors between strict 2-groups correspond to butterflies between their crossed modules (Noohi, Aldrovandi–Noohi). Strict maps of crossed modules give only the strict 2-functors.
+**Problem.** Under the correspondence of strict 2-groups with crossed modules, weak 2-functors between 2-groups correspond to butterflies between their crossed modules (Noohi, Aldrovandi–Noohi). Strict maps of crossed modules give only the strict 2-functors.
 
-**How the definition helps.** A butterfly is an anafunctor internal to groups, a functor defined through a cover, so it captures exactly the weak 2-functors while staying a diagram of ordinary groups. Under the correspondence between crossed modules and categories internal to groups, butterflies are the saturated anafunctors for surjective homomorphisms as covers.
+**How the definition helps.** A weak 2-functor need not be strict on X₀, but it becomes strict after passing to a cover of X₀ (our own). In a butterfly, the surjection P → X₀ is that cover, and P → Y₀ carries it to Y₀ (our own). Under the correspondence between crossed modules and categories internal to groups, butterflies are the saturated anafunctors, which are functors defined through a surjective cover.
 
 **nLab:** [butterfly](https://ncatlab.org/nlab/show/butterfly). It says: “Under the correspondence between crossed modules and categories internal to Grp, butterflies are precisely the saturated anafunctors internal to Grp, using the Grothendieck pretopology of surjective homomorphisms.”
 
@@ -7171,11 +7171,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G45 (2-groups, crossed modules, crossed complexes), 55U35. arXiv math.AT. Level 4: research.
 
-**Definition.** A filtered space is a space X with an increasing sequence X₀ ⊆ X₁ ⊆ ⋯ of subspaces, and each open U inherits the filtration Uₙ = U ∩ Xₙ. The fundamental crossed complex uses the filtration, taking paths in degree one and relative homotopy groups of (Xₙ, Xₙ₋₁) in higher degrees (our own).
+**Definition.** A filtered space is a space X with an increasing sequence X₀ ⊆ X₁ ⊆ ⋯ of subspaces. Its fundamental crossed complex has the fundamental groupoid of X₁ on the points of X₀ in degree one (our own). In each degree n ≥ 2 it has the relative homotopy groups πₙ(Xₙ, Xₙ₋₁), with their boundary maps (our own).
 
-**Problem.** Suppose a filtered space has an open cover whose nonempty finite intersections satisfy the Brown–Higgins connectivity conditions for their induced filtrations. Its fundamental crossed complex is the coequalizer of the diagram from pairwise overlaps to cover members.
+**Problem.** Suppose a filtered space X has an open cover whose finite intersections U, filtered by Uₙ = U ∩ Xₙ, satisfy the Brown–Higgins connectivity conditions. Then the fundamental crossed complex of X is the coequalizer of the diagram from the pairwise intersections to the members of the cover.
 
-**How the definition helps.** The invariant is built from the filtered pieces, so under the connectivity conditions its value on the space is determined by its values on the cover (our own). Brown and Higgins prove the coequalizer statement by subdivision and composition in cubical ω-groupoids with connections (our own).
+**How the definition helps.** A map of a cube into X can be subdivided into small cubes that each lie in one member of the cover (our own). The connectivity conditions let each small cube be deformed to respect the filtration, so the pieces can be composed again (our own). Brown and Higgins carry this out in cubical ω-groupoids with connections, where such compositions are defined (our own).
 
 **nLab:** [Nonabelian Algebraic Topology](https://ncatlab.org/nlab/show/Nonabelian+Algebraic+Topology), [higher homotopy van Kampen theorem](https://ncatlab.org/nlab/show/higher+homotopy+van+Kampen+theorem). It says: “the Seifert-van Kampen theorem is most naturally understood as being not about homotopy groups, but about the cubical fundamental omega-groupoid of a filtered space and may be generalized to a higher homotopy van Kampen theorem this way.”
 
@@ -7190,9 +7190,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G45 (2-groups, crossed modules, crossed complexes), 55Q05, 18N10. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** For C ⊆ A ⊆ X, a relative square is a map I² → X sending edges into A and vertices into C. ρ(X, A, C) consists of their classes under homotopies through relative squares that fix the four vertices.
+**Definition.** For spaces C ⊆ A ⊆ X, a relative square is a map I² → X sending edges into A and vertices into C. The set ρ(X, A, C) consists of the classes of relative squares under homotopies through relative squares that fix the four vertices.
 
-**Problem.** The homotopy squares ρ(X, A, C) form a strict double groupoid with connections. It satisfies a van Kampen theorem in dimension 2, which computes nonabelian second relative homotopy groups.
+**Problem.** The classes in ρ(X, A, C) form a strict double groupoid: they compose horizontally and vertically, with strict associativity, inverses and the interchange law. Under connectivity conditions on a cover, ρ satisfies a van Kampen theorem in dimension 2, which computes nonabelian second relative homotopy groups.
 
 **How the definition helps.** Homotopies need only fix vertices, so the edges of adjacent squares can be matched, representatives paste, and classes compose independently of choices (our own). Brown and Higgins prove the double groupoid laws and the van Kampen theorem under connectivity hypotheses on the cover (our own).
 
@@ -7208,9 +7208,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G65 (Stable module categories), 18G35, 18G80. arXiv math.RT, math.CT. Level 4: research.
 
-**Definition.** An N-complex is a sequence of maps in which any N consecutive maps compose to zero, so N = 2 gives ordinary complexes. The N-stable category has as objects chains of N − 2 monomorphisms, with maps of chains taken modulo those that factor through projective-injective chains.
+**Definition.** An N-complex is a sequence of maps in which any N consecutive maps compose to zero, so N = 2 gives ordinary complexes. The N-stable category has as objects chains of N − 2 monomorphisms, with maps of chains taken modulo those that factor through projective-injective chains. The N-singularity category is the bounded derived category of N-complexes modulo bounded complexes of projectives.
 
-**Problem.** Over a Frobenius exact abelian category, where projectives and injectives coincide and there are enough of them, three categories are equivalent: the N-stable category, the homotopy category of acyclic N-complexes of projectives, and the N-singularity category. The last is the bounded derived category of N-complexes modulo bounded complexes of projectives.
+**Problem.** Let 𝒜 be a Frobenius abelian category, one with enough projectives and injectives in which the two classes coincide. Then the N-stable category of 𝒜, the homotopy category of acyclic N-complexes of projectives, and the N-singularity category are equivalent.
 
 **How the definition helps.** Buchweitz’s theorem needs a stable category, and chains of monomorphisms supply it for N-complexes. At N = 2 a chain is a single object, so the definition gives the ordinary stable category (our own). Building the functors and proving them equivalences is the paper’s work.
 
@@ -7226,11 +7226,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G65 (Stable module categories), 20J05. arXiv math.RT, math.GR. Level 4: research.
 
-**Definition.** Let B(G, R) be the finite-image functions G → R, with G acting by left translation (our own). An RG-module M is cofibrant if M ⊗<sub>R</sub> B(G, R), with the diagonal action, is projective over RG; these modules form a Frobenius category whose projective-injectives are the projective RG-modules.
+**Definition.** Let B(G, R) be the RG-module of functions G → R with finite image, where G acts by left translation (our own). An RG-module M is cofibrant if M ⊗<sub>R</sub> B(G, R), with the diagonal action of G, is a projective RG-module.
 
-**Problem.** For every group G and commutative ring R, the stable category of cofibrant RG-modules is triangulated. It is triangle equivalent to the homotopy category of fibrant RG-modules.
+**Problem.** For every group G and commutative ring R, the stable category of cofibrant RG-modules is triangulated. In the stable category, maps that factor through a projective module are set to zero (our own).
 
-**How the definition helps.** Cofibrant modules form a Frobenius category, and Happel’s theorem makes the stable category of any Frobenius category triangulated (our own). The equivalence with the homotopy category of fibrant modules uses the cofibrant–fibrant comparison theorem (our own).
+**How the definition helps.** Cofibrant modules form a Frobenius category, an exact category with enough projectives and injectives in which the two classes coincide. Here both classes are the projective RG-modules. Happel’s theorem makes the stable category of every Frobenius category triangulated (our own).
 
 **Paper or page:** [Gorenstein cohomological dimension and stable categories for groups](https://arxiv.org/abs/2206.09589), [Gorenstein cohomological dimension and stable categories for groups](https://arxiv.org/abs/2206.09589). It says: “Then the subcategory of cofibrant RG-modules 𝒞of(RG) is a Frobenius category, whose projective and injective objects coincide and are precisely the projective RG-modules.”
 
@@ -7244,11 +7244,11 @@
 
 *True by definition. Confidence: medium.* MSC 18G65 (Stable module categories), 16E40. arXiv math.RT, math.RA. Level 4: research.
 
-**Definition.** For a finite-dimensional algebra A over a field, Tate–Hochschild cohomology is HHⁿsg(A) = Hom(A, A\[n\]) in the singularity category of A-bimodules, the bounded derived category with perfect complexes made zero. A is homologically smooth if A is a perfect complex of bimodules, that is, exactly when A becomes zero there.
+**Definition.** Let A be a finite-dimensional algebra over a field. The singularity category of A-bimodules is their bounded derived category with the perfect complexes, the bounded complexes of finitely generated projectives, made zero. The Tate–Hochschild cohomology HHⁿsg(A) is the space of maps from A to its shift A\[n\] in this singularity category.
 
-**Problem.** For a finite-dimensional algebra A over a field, the Tate–Hochschild cohomology HH∗sg(A) is zero if and only if A is homologically smooth.
+**Problem.** For a finite-dimensional algebra A over a field, the Tate–Hochschild cohomology HHⁿsg(A) is zero for all n if and only if A is homologically smooth. Here homologically smooth means that A is a perfect complex of A-bimodules.
 
-**How the definition helps.** A is smooth exactly when it becomes zero in the singularity category, because that quotient kills precisely the perfect complexes (our own). A zero object has no nonzero self-maps, and conversely HH⁰sg(A) = 0 kills the identity of A, so A is zero (our own).
+**How the definition helps.** A is homologically smooth exactly when it becomes zero in the singularity category, because that quotient kills precisely the perfect complexes (our own). A zero object has no nonzero self-maps, and conversely HH⁰sg(A) = 0 kills the identity of A, so A is zero (our own).
 
 **Paper or page:** [DG singular equivalence and singular locus](https://arxiv.org/abs/2403.13637). It says: “There is a canonical isomorphism of graded algebras between the Tate-Hochschild cohomologies HH∗<sub>sg</sub>(A) of A and the Hochschild cohomologies of S<sub>dg</sub>(A).”
 
@@ -7263,11 +7263,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G65 (Stable module categories), 20C20. arXiv math.RT, math.GR. Level 4: research.
 
-**Definition.** Let G be finite and k a field whose characteristic divides \|G\|. A finite-dimensional kG-module M is endotrivial if it is invertible up to projectives: Endₖ(M) ≅ M\*⊗M, with conjugation action, is k ⊕ P for some projective kG-module P.
+**Definition.** Let G be a finite group and k a field whose characteristic divides \|G\|. A finite-dimensional kG-module M is endotrivial if M\* ⊗ M, with the diagonal action, is k ⊕ P for some projective kG-module P. Here M\* is the dual module and k is the trivial module.
 
-**Problem.** For a finite group G, the endotrivial modules modulo stable isomorphism form an abelian group T(G) under tensor product, which contains every syzygy Ωⁿ(k). For an elementary abelian p-group of rank at least 2, over a field of characteristic p, T(G) ≅ ℤ, generated by Ω(k) (Dade).
+**Problem.** The endotrivial modules, taken up to projective summands, form an abelian group T(G) under tensor product. If G is elementary abelian of rank at least 2, then T(G) ≅ ℤ, generated by the kernel Ω(k) of a projective cover of k.
 
-**How the definition helps.** M\*⊗M ≅ k ⊕ P says that M\* is a tensor inverse of M up to projectives, so stable classes form a group, abelian by symmetry of ⊗ (our own). Ω(k)⊗Ω⁻¹(k) is k plus a projective, so every syzygy Ωⁿ(k) belongs (our own). Dade’s theorem gives T(G) ≅ ℤ, generated by Ω(k), for elementary abelian groups of rank at least 2 (our own).
+**How the definition helps.** The definition says that M\* is a tensor inverse of M up to projective summands, so the classes form a group (our own). The group is abelian because the tensor product is symmetric (our own). The module Ω(k) is endotrivial, because Ω(k) ⊗ Ω(k)\* is k plus a projective (our own). Dade’s theorem, the deep step, shows that for these groups every class is a power of the class of Ω(k) (our own).
 
 **Paper or page:** [Endotrivial modules for cyclic p-groups and generalized quaternion groups via Galois descent](https://arxiv.org/abs/2107.06308). It says: “π₀ pic StMod(kC<sub>p</sub>ⁿ) ≅ 0 if p = 2 and n = 1; C₂ if p is odd and n = 1; ℤ if n ≥ 2.”
 
@@ -7281,11 +7281,11 @@
 
 *Rules out counterexamples.* MSC 18G65 (Stable module categories), 18G80, 16E65. arXiv math.RT, math.CT. Level 4: research.
 
-**Definition.** A Gorenstein projective object is a syzygy in a two-sided exact complex of projectives that stays exact after applying Hom(−,P) for every projective P. An object has finite Gorenstein projective dimension if it has a finite resolution by Gorenstein projectives, so some syzygy of it is Gorenstein projective (our own).
+**Definition.** A Gorenstein projective object is the kernel of a differential in a totally acyclic complex of projectives. Such a complex is exact, unbounded in both directions, and stays exact after applying Hom(−,P) for every projective P. An object has finite Gorenstein projective dimension if it has a finite resolution by Gorenstein projectives (our own).
 
-**Problem.** Let 𝒜 be an abelian category with enough projectives. The stable category of Gorenstein projectives embeds in the singularity category, and it fills it exactly when every object has finite Gorenstein projective dimension.
+**Problem.** Let 𝒜 be an abelian category with enough projectives, with singularity category the bounded derived category modulo bounded complexes of projectives. The stable category of Gorenstein projectives embeds in it, and fills it exactly when every object has finite Gorenstein projective dimension.
 
-**How the definition helps.** In the singularity category each object is a shift of its syzygy, so finite dimension makes every object a shifted Gorenstein projective (our own). The quoted theorem proves full faithfulness and the converse. For finite modules over k\[x,y\]/(x,y)², all Gorenstein projectives are free, yet the residue field is nonzero in the singularity category (our own).
+**How the definition helps.** In the singularity category each object is a shift of its syzygy, the kernel of a surjection from a projective (our own). Finite Gorenstein projective dimension makes some iterated syzygy Gorenstein projective, so every object is a shifted Gorenstein projective (our own). The quoted theorem proves full faithfulness and the converse. For finite modules over k\[x,y\]/(x,y)², all Gorenstein projectives are free, yet the residue field is nonzero in the singularity category (our own).
 
 **Paper or page:** [Lambda-pure global dimension of Grothendieck categories and some applications](https://arxiv.org/abs/2411.05356). It says: “Then the canonical functor F: 𝒢(𝒜) → 𝐃ᵇ<sub>sg</sub>(𝒜) is a fully faithful triangle functor. Moreover, F is a triangulated equivalent if and only if the Gorenstein projective dimension of each object in 𝒜 is finite”
 
@@ -7299,11 +7299,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G65 (Stable module categories), 16E35. arXiv math.RT. Level 4: research.
 
-**Definition.** Stabilization makes the syzygy functor Ω invertible on the stable module category of an Artin algebra Λ. Its objects are pairs (X,n) of a finitely generated Λ-module and an integer, read as Ω⁻ⁿX. Maps from (X,n) to (Y,m) form the colimit over large p of stable maps Ωᵖ⁻ⁿX → Ωᵖ⁻ᵐY, with Ω as transition map.
+**Definition.** In the stable module category of an Artin algebra Λ, maps that factor through projectives are zero (our own). Its stabilization makes the syzygy functor Ω invertible: objects are pairs (X,n) of a finitely generated module and an integer, read as Ω⁻ⁿX. Maps from (X,n) to (Y,m) form the colimit over large p of stable maps Ωᵖ⁻ⁿX → Ωᵖ⁻ᵐY, with Ω as transition map.
 
-**Problem.** For an Artin algebra Λ, the stabilization of its stable module category with respect to Ω is triangle equivalent to the singularity category Dsg(Λ). No Gorenstein or self-injective hypothesis is needed.
+**Problem.** For an Artin algebra Λ, this stabilization is triangle equivalent to the singularity category Dsg(Λ), the bounded derived category of Λ-modules modulo perfect complexes. No Gorenstein or self-injective hypothesis is needed.
 
-**How the definition helps.** In the singularity category projectives are zero, so Ω is already invertible there, and the universal property of stabilization gives a comparison functor (our own). Keller and Vossieck, and Buchweitz, proved that this functor is fully faithful and dense.
+**How the definition helps.** In the singularity category projectives are zero, so the syzygy Ω, the kernel of a projective cover, is a shift and is already invertible (our own). The universal property of stabilization then gives a comparison functor from the stabilization (our own). Keller and Vossieck, and Buchweitz, proved that this functor is fully faithful and dense.
 
 **Paper or page:** [The singularity category as a stable module category](https://arxiv.org/abs/2509.01056). It says: “(Buchweitz, Keller-Vossieck) The functor above F induces a triangle equivalence 𝒮(Λ-m̲o̲d̲, Ω<sub>nc</sub> ⊗\_Λ −) ⟶ 𝐃<sub>sg</sub>(Λ)”
 
@@ -7317,11 +7317,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G70 (A<sub>∞</sub>-categories, relations with homological mirror symmetry), 18G35. arXiv math.CT. Level 4: research.
 
-**Definition.** An A∞-functor from A to B sends objects to objects and strings of n composable morphisms to morphisms by maps fₙ of degree 1−n, for n ≥ 1. Together these maps form a coalgebra map between bar constructions that commutes with their differentials. It is strictly unital if f₁ preserves identities and every fₙ with n &gt; 1 vanishes on strings containing an identity.
+**Definition.** An A∞-functor between dg categories A and B sends objects to objects and has maps fₙ of degree 1 − n for n ≥ 1. Each fₙ sends strings of n composable morphisms to morphisms, and f₁ respects composition up to the homotopy f₂, and so on in higher degrees. The A∞-functor is strictly unital if f₁ preserves identities and every fₙ with n &gt; 1 vanishes on strings containing an identity.
 
-**Problem.** Work over a field and in the homotopy category of dg categories. There, the internal Hom from A to B is isomorphic to the dg category of strictly unital A∞-functors (Faonte; Canonaco, Ornaghi and Stellari). So no free resolution of A is needed first.
+**Problem.** Work over a field, in the homotopy category of dg categories, where quasi-equivalences are invertible. There the internal Hom from A to B is isomorphic to the dg category of strictly unital A∞-functors (Faonte, and Canonaco, Ornaghi and Stellari).
 
-**How the definition helps.** An A∞-functor out of A is the same as a dg functor out of the bar–cobar resolution of A, a free dg category equivalent to A (our own). So A∞-functors build in the free resolution that Toën’s construction must take first (our own). The work is the comparison with Toën’s internal Hom (our own).
+**How the definition helps.** An A∞-functor out of A is the same as a dg functor out of the bar–cobar resolution of A (our own). This resolution is a free dg category that is quasi-equivalent to A, which is what Toën’s construction of the internal Hom needs first (our own). The work is the comparison with Toën’s internal Hom (our own).
 
 **nLab:** [model structure on dg-categories](https://ncatlab.org/nlab/show/model+structure+on+dg-categories). It says: “The derived internal Hom in the homotopy category of DG-categories is equivalent to the dg-category of A∞-functors.”
 
@@ -7354,7 +7354,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G70 (A<sub>∞</sub>-categories, relations with homological mirror symmetry), 18G35. arXiv math.CT. Level 4: research.
 
-**Definition.** A twisted complex over an uncurved A∞-category A is a finite sum of shifted objects of A with a strictly triangular degree-one map δ that solves the Maurer–Cartan equation ∑ₙ≥₁ mₙ(δ,…,δ) = 0. Triangularity glues each summand onto the earlier ones by a cone (our own).
+**Definition.** A twisted complex over an A∞-category A is a finite sum of shifted objects of A with a strictly triangular matrix δ of degree-one morphisms. Here A has compositions mₙ for n ≥ 1 only, and δ must solve the Maurer–Cartan equation ∑ₙ≥₁ mₙ(δ,…,δ) = 0. Twisted complexes form an A∞-category Tw A (our own).
 
 **Problem.** The A∞ Yoneda embedding of A into A∞-modules over A factors through Tw A. It induces an equivalence from H⁰(Tw A) to the triangulated subcategory of the derived category of A generated by its objects (Lefèvre-Hasegawa).
 
@@ -7372,11 +7372,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G80 (Derived categories, triangulated categories). arXiv math.CT, math.AG. Level 4: research.
 
-**Definition.** Let S₀ be a set of compact objects in a triangulated category D with direct sums. Define D≥1 as the objects that receive no nonzero maps from any shift S\[n\] with S in S₀ and n ≥ 0. Define D≤0 as the objects with no nonzero maps into D≥1.
+**Definition.** A set S₀ of compact objects in a triangulated category D with direct sums generates two halves of D. The upper half D≥1 holds the objects that receive no nonzero map from S\[n\] for any S in S₀ and n ≥ 0. The lower half D≤0 holds the objects with no nonzero map into D≥1.
 
-**Problem.** The pair of D≤0 and D≥0 = D≥1\[1\] is a t-structure (Alonso, Jeremías and Souto). Here D≤0 is the smallest class that contains S₀ and is closed under positive shifts, extensions and sums.
+**Problem.** The two halves form a t-structure, so each object X has a triangle A → X → B with A in D≤0 and B in D≥1. Here D≤0 is the smallest class that contains S₀ and is closed under positive shifts, extensions and sums.
 
-**How the definition helps.** Defining D≥1 by orthogonality makes the vanishing axiom and the shift conditions automatic, so only the truncation triangle needs work (our own). That triangle comes from a homotopy colimit that attaches sums of shifted objects of S₀ step by step. Compactness of S₀ makes this colimit land in D≤0 with cone in D≥1 (our own summary).
+**How the definition helps.** Defining D≥1 by orthogonality makes the vanishing axiom and the shift conditions automatic, so only the truncation triangle needs work (our own). Alonso, Jeremías and Souto build that triangle from a homotopy colimit that attaches sums of shifted objects of S₀ step by step. The colimit lies in D≤0 by construction, and compactness of S₀ puts its cone in D≥1 (our own summary).
 
 **Wikipedia:** [T-structure](https://en.wikipedia.org/wiki/T-structure). It says: “Many t-structures arise by means of the following fact: in a triangulated category with arbitrary direct sums, and a set S₀ of compact objects in D, the subcategories”
 
@@ -7390,11 +7390,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G80 (Derived categories, triangulated categories), 14F08. arXiv math.RT, math.CT. Level 4: research.
 
-**Definition.** A lax stability condition is a stability condition in which nonzero semistable objects may have mass zero: Z(E) = m·exp(iπφ) with m ≥ 0 for every nonzero E in the slice P(φ). It keeps a locally finite slicing, an additive charge Z on a chosen lattice, and, for some C &gt; 0, the bound \|Z(E)\| ≥ C‖\[E\]‖ for stable E of positive mass (our own).
+**Definition.** A stability condition gives each nonzero semistable object E of phase φ a charge Z(E) = m·exp(iπφ) with mass m &gt; 0. A lax stability condition also allows mass m = 0, and keeps the remaining axioms in a weakened form that we omit (our own). An object is massless if every semistable factor of its Harder–Narasimhan filtration has mass zero (our own).
 
 **Problem.** In a lax stability condition, the massless objects form a thick subcategory, one closed under shifts, cones of maps and direct summands. The Verdier quotient by this subcategory, which makes the massless objects zero, carries an induced ordinary stability condition.
 
-**How the definition helps.** Massless objects look like zero to the charge, so dividing them out leaves a charge with positive mass on every remaining semistable object (our own). The paper proves that the massless objects form a thick subcategory and that the slicing descends to the Verdier quotient. This places lax conditions at the edge of the stability space, as ordinary conditions on quotients (our own).
+**How the definition helps.** Massless objects look like zero to the charge, so dividing them out leaves a charge with positive mass on every remaining semistable object (our own). The paper proves that the massless objects form a thick subcategory and that the slicing descends to the Verdier quotient.
 
 **Paper or page:** [Partial compactification of stability manifolds by massless semistable objects](https://arxiv.org/abs/2208.03173v1). It says: “The subcategory of massless objects is thick and there is an induced classical stability on the quotient category.”
 
@@ -7408,11 +7408,11 @@
 
 *True by definition.* MSC 18G80 (Derived categories, triangulated categories), 13D09. arXiv math.CT, math.RT. Level 4: research.
 
-**Definition.** A compactly generated tensor triangulated category K with an action of a graded noetherian ring R is stratified if it is built from its pieces ΓₚK at homogeneous primes p, and each nonzero piece is indivisible. That is, each X lies in the localizing tensor ideal generated by all ΓₚX, and each nonzero ΓₚK is minimal among nonzero localizing tensor ideals.
+**Definition.** Let a graded noetherian ring R act on a compactly generated tensor triangulated category K, with ΓₚX the piece of X at a prime p. A localizing tensor ideal, here called an ideal, is a triangulated subcategory closed under direct sums and tensoring with any object. K is stratified by R if each X lies in the ideal generated by all ΓₚX, and each nonzero ΓₚK is a minimal nonzero ideal.
 
-**Problem.** If K is stratified by R, support is a bijection from the localizing tensor ideals of K onto the subsets of the support of K.
+**Problem.** If K is stratified by R, then support is a bijection from the localizing tensor ideals of K to the subsets of the support of K. Here the support of an ideal is the set of primes p with ΓₚX ≠ 0 for some X in the ideal.
 
-**How the definition helps.** An ideal is generated by the pieces ΓₚX of its objects, and minimality makes each nonzero piece generate all of ΓₚK, so the ideal is fixed by the primes it meets (our own). Conversely, the pieces at any subset of the support generate an ideal supported exactly there, since distinct pieces are orthogonal (our own).
+**How the definition helps.** The first condition says that an ideal is generated by the pieces ΓₚX of its objects (our own). Minimality makes each nonzero piece generate all of ΓₚK, so the ideal is fixed by the primes in its support (our own). Conversely, the pieces at any subset of the support generate an ideal supported exactly there, since distinct pieces are orthogonal (our own).
 
 **Paper or page:** [On localizing subcategories of Lie superalgebra representations](https://arxiv.org/abs/2503.13639). It says: “If 𝒦 is stratified in the sense of BIK, then the maps σ and τ provide mutually inverse bijections between the set of ⊗-ideal localizing subcategories of 𝒦 and subsets of Proj R”
 
@@ -7426,15 +7426,15 @@
 
 *Rules out counterexamples.* MSC 18G80 (Derived categories, triangulated categories), 18F30. arXiv math.CT, math.AG. Level 4: research.
 
-**Definition.** A t-structure on D is bounded if every object X lies in D≥a ∩ D≤b for some integers a ≤ b, so X has only finitely many nonzero cohomology objects.
+**Definition.** A t-structure on a triangulated category D cuts each object into a part in D≤0 and a part in D≥1. Its heart is D≤0 ∩ D≥0, and it is bounded if every object lies in D≥a ∩ D≤b for some integers a ≤ b. The cohomology objects Hⁱ(X) are the pieces of X in the heart, and a bounded X has finitely many nonzero ones.
 
 **Problem.** For a bounded t-structure with heart A, the inclusion of A gives an isomorphism from K₀(A) to K₀(D). Its inverse sends \[X\] to the alternating sum of the classes \[Hⁱ(X)\].
 
-**How the definition helps.** A bounded object is a finite tower of shifted heart objects, so \[X\] = ∑ᵢ(−1)ⁱ\[Hⁱ(X)\], and long exact sequences make this additive on triangles (our own). Without boundedness this fails: in the bounded-above derived category of finite-dimensional vector spaces, T = ⨁ₙ≥₀ k\[2n\] satisfies T ≅ k ⊕ T\[2\], which forces \[k\] = 0 (our own).
+**How the definition helps.** A bounded object is a finite tower of shifted heart objects, so \[X\] = ∑ᵢ(−1)ⁱ\[Hⁱ(X)\] (our own). Long exact sequences make this sum additive on triangles (our own). Boundedness rules out the bounded-above derived category of finite-dimensional vector spaces (our own). There T = ⨁ₙ≥₀ k\[2n\] satisfies T ≅ k ⊕ T\[2\], which forces \[k\] = 0 (our own).
 
 **Wikipedia:** [Bridgeland stability condition](https://en.wikipedia.org/wiki/Bridgeland_stability_condition). It says: “There is a natural isomorphism of Grothendieck groups K₀(A) ≅ K₀(D) that turns the stability function into a central charge”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bridgeland stability conditions are bounded hearts with a stability function
 
@@ -7442,11 +7442,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G80 (Derived categories, triangulated categories), 14F08. arXiv math.AG, math.CT. Level 4: research.
 
-**Definition.** A stability function on an abelian category A is a homomorphism Z from K₀(A) to ℂ sending every nonzero object into the upper half-plane with the negative real axis added. It has the Harder–Narasimhan property if every nonzero object has a finite filtration whose factors are semistable of strictly decreasing phase.
+**Definition.** A stability function on an abelian category A is a homomorphism Z: K₀(A) → ℂ that gives each nonzero object a phase in (0, 1\]. That is, Z(E) = r·exp(iπφ) with r &gt; 0 and phase φ, and E is semistable if no nonzero subobject has larger phase. Z has the Harder–Narasimhan property if every nonzero object has a finite filtration whose factors are semistable of strictly decreasing phase.
 
-**Problem.** (Bridgeland) A pre-stability condition on D is the same as a bounded heart A with a stability function that has the Harder–Narasimhan property.
+**Problem.** A pre-stability condition on a triangulated category D is the same as a bounded heart A with a stability function that has the Harder–Narasimhan property. Here a pre-stability condition has a charge on K₀(D) and semistable objects of every real phase, and a bounded heart comes from a bounded t-structure.
 
-**How the definition helps.** The objects of phase in (0, 1\] form a bounded heart on which Z is a stability function (our own), and Harder–Narasimhan filtrations in the heart rebuild every other slice by shifting (Bridgeland, Proposition 5.3). So building a stability condition reduces to one abelian category, where one checks a sign condition and the filtrations (our own).
+**How the definition helps.** In a pre-stability condition, the objects built from phases in (0, 1\] form a bounded heart on which Z is a stability function (our own). Conversely, a semistable object of the heart with phase φ, shifted n times, is semistable of phase φ + n (Bridgeland, Proposition 5.3). So building a stability condition reduces to one abelian category, where one checks a sign condition and the filtrations (our own).
 
 **Wikipedia:** [Bridgeland stability condition](https://en.wikipedia.org/wiki/Bridgeland_stability_condition). It says: “Conversely if (Z,P) is a stability condition, then the subcategory P(0,1\] is the heart of a bounded t-structure on which Z gives a stability function with Harder—Narasimhan property.”
 
@@ -7462,11 +7462,11 @@
 
 *Rules out counterexamples.* MSC 18G80 (Derived categories, triangulated categories), 13D09, 14A30. arXiv math.CT, math.AC. Level 4: research.
 
-**Definition.** A perfect complex over a commutative ring R is a complex isomorphic, in the derived category, to a bounded complex of finitely generated projective modules. Perfect complexes are closed under cones, so they include cone(f: R → R) for every f ∈ R, whose support is exactly V(f) (our own).
+**Definition.** A perfect complex over a commutative ring R is a complex isomorphic, in the derived category, to a bounded complex of finitely generated projective modules. Perfect complexes are closed under cones of maps (our own).
 
-**Problem.** For a commutative ring R, Spc of the perfect complexes over R is homeomorphic to Spec R.
+**Problem.** For a commutative ring R, the Balmer spectrum of the category of perfect complexes over R is homeomorphic to Spec R. The Balmer spectrum is the space of prime thick tensor ideals of the category.
 
-**How the definition helps.** The cones cone(f) supply the supports V(f), so the spectrum can separate all primes of R (our own). Thomason’s classification identifies the prime thick tensor ideals with the primes of R (our own). Projective modules alone, without cones, see only the connected components of Spec R, as the quote shows for hereditary noetherian rings.
+**How the definition helps.** For each f in R, the cone of multiplication by f on R is a perfect complex with support exactly V(f) (our own). These supports let the spectrum separate all primes of R (our own). Thomason’s classification identifies the prime thick tensor ideals with the primes of R (our own). Projective modules alone, without cones, see only the connected components of Spec R, as the quote shows for hereditary noetherian rings.
 
 **Paper or page:** [Tensor extriangulated categories](https://arxiv.org/abs/2502.18257). It says: “If R is a commutative hereditary noetherian ring, then the Balmer spectrum BSpc(proj(R)) is the finite set of connected components of the Zariski spectrum ZSpec(R) equipped with the discrete topology”
 
@@ -7482,11 +7482,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G80 (Derived categories, triangulated categories), 55U35. arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** A triangulated category D with direct sums is compactly generated if it has a set of compact objects, ones whose maps out commute with direct sums, that detects zero. That is, X = 0 whenever every map from every shift of a generator to X is zero.
+**Definition.** An object C of a triangulated category D with direct sums is compact if every map from C into a direct sum factors through a finite subsum. D is compactly generated if a set of compact objects detects zero. That is, X = 0 whenever every map from every shift of an object in the set to X is zero.
 
 **Problem.** (Neeman) In a compactly generated triangulated category D, each cohomological functor H from D to abelian groups that sends sums to products is representable. Here cohomological means contravariant and sending triangles to long exact sequences.
 
-**How the definition helps.** Compactness lets one build a representing object as a countable homotopy colimit, each step checked by maps out of the generators (our own summary of Neeman). Detection of zero then shows the resulting map is an isomorphism of functors (our own). This mirrors Brown’s theorem for spectra, with generators in place of spheres.
+**How the definition helps.** Compactness lets one build a representing object as a countable homotopy colimit, each step checked by maps out of the generators (our own summary of Neeman). Detection of zero then shows the resulting map is an isomorphism of functors (our own).
 
 **Wikipedia:** [Triangulated category](https://en.wikipedia.org/wiki/Triangulated_category). It says: “Let D be a compactly generated triangulated category, H: Dᵒᵖ → Ab a cohomological functor which takes coproducts to products. Then H is representable.”
 
@@ -7502,11 +7502,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G80 (Derived categories, triangulated categories), 13D09. arXiv math.CT, math.AG. Level 4: research.
 
-**Definition.** A compact object E generates D if maps out of its shifts detect zero: X = 0 whenever every map from every E\[n\] to X is zero. E classically generates the compact objects if each compact object is built from E by finitely many shifts, cones and direct summands.
+**Definition.** An object is compact if maps out of it commute with direct sums. A compact object E generates a triangulated category D if X = 0 whenever every map from every shift E\[n\] to X is zero. The object E classically generates the compact objects if each compact object is built from E by finitely many shifts, cones and direct summands.
 
 **Problem.** If D has direct sums, a compact object E generates D exactly when D is compactly generated and E classically generates the compact objects. So every perfect complex over a ring R is built from R by finitely many shifts, cones and direct summands.
 
-**How the definition helps.** Neeman shows that every object is a homotopy colimit of objects built from sums of shifts of E. A compact object maps into such a colimit through a finite stage, so it is a summand of an object built in finitely many steps (our own).
+**How the definition helps.** If E generates D, Neeman shows that every object is a homotopy colimit of objects built from sums of shifts of E. The identity of a compact object factors through a finite stage of such a colimit (our own). So the compact object is a summand of an object built from E in finitely many steps (our own).
 
 **Paper or page:** [Derived, Proposition 13.37.6](https://stacks.math.columbia.edu/tag/09SR). It says: “Let E be a compact object of D. The following are equivalent (1) E is a classical generator for D<sub>c</sub> and D is compactly generated, and (2) E is a generator for D.”
 
@@ -7520,15 +7520,15 @@
 
 *True by definition. Confidence: medium.* MSC 18G80 (Derived categories, triangulated categories), 18E35. arXiv math.KT. Level 4: research.
 
-**Definition.** A Bousfield localization is a Verdier quotient Q of a triangulated category that admits a fully faithful right adjoint R. An object is local if it is isomorphic to R(Y) for some object Y of the quotient.
+**Definition.** A Bousfield localization is a Verdier quotient functor Q of a triangulated category that has a fully faithful right adjoint R. Here a Verdier quotient makes a chosen class of objects zero. An object is local if it is isomorphic to R(Y) for some object Y of the quotient.
 
-**Problem.** An object X is isomorphic to R of some object exactly when every map into X from an object killed by Q is zero.
+**Problem.** An object X is local exactly when every map into X from an object killed by Q is zero.
 
-**How the definition helps.** Adjunction gives Hom(A, R(Y)) = Hom(Q(A), Y) = 0 whenever Q(A) = 0 (our own). Conversely, if X is orthogonal to the kernel, complete the unit X → RQ(X) to a triangle with cone C, which lies in the kernel because Q inverts the unit. Orthogonality of C to X\[1\] and to RQ(X) gives Hom(C,C) = 0, so C = 0 and the unit is invertible (our own).
+**How the definition helps.** Adjunction gives Hom(A, R(Y)) = Hom(Q(A), Y) = 0 whenever Q(A) = 0 (our own). Conversely, let every such map into X be zero, and complete the unit X → RQ(X) to a triangle with cone C. Then Q(C) = 0, because Q inverts the unit. So C has no nonzero maps to X\[1\] or to RQ(X), which gives Hom(C,C) = 0 and makes the unit invertible (our own).
 
 **nLab:** [Bousfield localization of triangulated categories](https://ncatlab.org/nlab/show/Bousfield+localization+of+triangulated+categories). It says: “which is then (automatically) triangulated and fully faithful.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining perverse sheaves as a heart makes them an abelian category
 
@@ -7546,7 +7546,7 @@
 
 **Paper or page:** [The left heart and exact hull of an additive regular category](https://arxiv.org/abs/2105.11483v2). It says: “Moreover, a sequence 0 → X →f Y →g Z → 0 is a short exact sequence in T♥ if and only if there is a triangle X →f Y →g Z → Σ(X) in T.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the comparison map through cones makes it a spectral map
 
@@ -7554,9 +7554,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G80 (Derived categories, triangulated categories), 14A30. arXiv math.CT, math.AG. Level 4: research.
 
-**Definition.** For an essentially small tensor triangulated category K, let R be the graded endomorphism ring of its unit. For each prime P, ρ(P) is the ideal generated by the homogeneous r in R whose cone lies outside P, that is, the r that stay non-invertible modulo P.
+**Definition.** For an essentially small tensor triangulated category K, let R be the graded endomorphism ring of its unit. The comparison map ρ sends a prime P of K to the ideal generated by the homogeneous r in R whose cone lies outside P. These are the r that are not invertible modulo P.
 
-**Problem.** ρ is a spectral continuous map from Spc K to Specʰ(R), natural in K. For perfect complexes over a commutative ring A it is a homeomorphism onto Spec A.
+**Problem.** The comparison map ρ is a continuous spectral map from Spc K, the space of primes of K, to Specʰ(R), the homogeneous primes of R. It is natural in K, and for perfect complexes over a commutative ring A it is a homeomorphism onto Spec A.
 
 **How the definition helps.** By the formula, the inverse image of V(r) is supp(cone(r)), which is closed with quasi-compact complement, so ρ is spectral (our own). Tensor triangulated functors preserve these cones, which gives naturality (our own). Balmer’s comparison theorem shows that ρ(P) is prime and identifies the map for perfect complexes (our own).
 
@@ -7572,11 +7572,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G80 (Derived categories, triangulated categories), 18M05. arXiv math.CT, math.AG. Level 4: research.
 
-**Definition.** Fix an essentially small tensor triangulated category K. A proper thick tensor ideal P is prime if a⊗b ∈ P implies a ∈ P or b ∈ P. The Balmer spectrum consists of these primes, with closed basis supp(a) = {P ∣ a ∉ P} as a ranges over K.
+**Definition.** A thick tensor ideal of a tensor triangulated category K is a triangulated subcategory closed under direct summands and under tensoring with any object (our own). A proper thick tensor ideal P is prime if a⊗b ∈ P implies a ∈ P or b ∈ P. The Balmer spectrum Spc K is the set of primes, with the sets supp(a) = {P ∣ a ∉ P} as a basis of closed sets.
 
-**Problem.** (Balmer) Support gives an order-preserving bijection from radical thick tensor ideals of K to Thomason subsets of Spc K. For perfect complexes on a quasi-compact quasi-separated scheme X, the spectrum is X itself.
+**Problem.** (Balmer) For essentially small K, support gives an order-preserving bijection from the radical thick tensor ideals of K to the Thomason subsets of Spc K. Here an ideal is radical if it contains a whenever it contains some tensor power of a.
 
-**How the definition helps.** Supports supp(a) behave like supports of ring elements, so prime ideal arguments give the bijection (our own). Thomason subsets are unions of closed sets with quasi-compact complements. The work moves to computing Spc K, for example by Thomason’s theorem for schemes (our own).
+**How the definition helps.** Supports supp(a) behave like supports of ring elements, so prime ideal arguments give the bijection (our own). Thomason subsets are unions of closed sets with quasi-compact complements. The work moves to computing Spc K: for perfect complexes on a quasi-compact quasi-separated scheme X it is X itself, by Thomason’s theorem (our own).
 
 **nLab:** [spectrum of a tensor triangulated category](https://ncatlab.org/nlab/show/spectrum+of+a+tensor+triangulated+category). It says: “Accordingly, one may consider the prime spectrum of a tensor triangulated category in direct analogy: the prime ideals are taken to be the thick subcategories which behave as prime ideals under the tensor product, in the obvious way.”
 
@@ -7592,9 +7592,9 @@
 
 *True by definition.* MSC 18G80 (Derived categories, triangulated categories), 14F08. arXiv math.AG, math.CT. Level 4: research.
 
-**Definition.** For a proper map f between quasi-compact quasi-separated schemes, a twisted inverse image f! is a right adjoint to Rf∗ on derived categories with quasi-coherent cohomology. Thus Hom(Rf∗A,B) ≅ Hom(A,f!B) naturally in every A and B.
+**Definition.** Let f be a proper map between quasi-compact quasi-separated schemes. The twisted inverse image f! is the right adjoint of the derived direct image Rf∗ on derived categories of complexes with quasi-coherent cohomology. Thus Hom(Rf∗A,B) ≅ Hom(A,f!B) naturally in every A and B.
 
-**Problem.** For every such f, the functor Rf∗ on complexes with quasi-coherent cohomology has a right adjoint. For proper f this adjoint is the twisted inverse image, so the duality isomorphism holds by definition.
+**Problem.** For every map f between quasi-compact quasi-separated schemes, the functor Rf∗ on complexes with quasi-coherent cohomology has a right adjoint. So the twisted inverse image of a proper map exists, and the duality isomorphism holds by definition.
 
 **How the definition helps.** The duality formula is the defining adjunction (our own). Brown representability supplies the adjoint because the source is compactly generated and Rf∗ preserves arbitrary sums (our own summary of Neeman).
 
@@ -7612,11 +7612,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G80 (Derived categories, triangulated categories), 18F70. arXiv math.CT. Level 4: research.
 
-**Definition.** Functors Fᵢ jointly detect ⊗-nilpotence if every map that all Fᵢ send to zero has some tensor power equal to zero. A subset of a spectral space is patch-dense if it meets every nonempty open set of the patch topology, the topology generated by quasi-compact opens and their complements.
+**Definition.** Tensor triangulated functors Fᵢ jointly detect ⊗-nilpotence if every map that all Fᵢ send to zero has some tensor power equal to zero. A subset of a spectral space is patch-dense if it meets every nonempty open set of the patch topology. The patch topology is generated by the quasi-compact open sets and their complements.
 
-**Problem.** Let K be rigid, and let tensor triangulated functors Fᵢ out of K jointly detect ⊗-nilpotence. Then the union of the images of the maps Spc(Fᵢ) is patch-dense, so it determines Spc K.
+**Problem.** Let K be a rigid tensor triangulated category, where every object has a dual, and let functors Fᵢ out of K jointly detect ⊗-nilpotence. Then the union of the images of the maps Spc(Fᵢ) is patch-dense in the spectrum Spc K.
 
-**How the definition helps.** If every Fᵢ kills an object a, its identity map is ⊗-nilpotent, so a = 0 by rigidity, and the images meet every nonempty supp(a) (our own sketch). The paper extends this from supports to all patch-open sets. Ordinary density would be too weak, since one generic point is dense in an irreducible space.
+**How the definition helps.** If every Fᵢ kills an object a, then the identity map of a is ⊗-nilpotent, so a = 0 by rigidity (our own sketch). So when supp(a) is nonempty, some Fᵢ(a) is nonzero, and the image of Spc(Fᵢ) meets supp(a) (our own sketch). The paper extends this from supports to all patch-open sets. Ordinary density would be too weak, since one generic point is dense in an irreducible space.
 
 **Paper or page:** [Patch-density in tensor-triangular geometry](https://arxiv.org/abs/2503.15274), [Patch-density in tensor-triangular geometry](https://arxiv.org/abs/2503.15274). It says: “If 𝒦 is rigid and a family of tt-functors {Fᵢ: 𝒦 → ℒᵢ} jointly detects ⊗-nilpotence then the subset ∪ᵢ Im(Spc(Fᵢ)) ⊆ Spc(𝒦) is patch-dense.”
 
@@ -7630,11 +7630,11 @@
 
 *Rules out counterexamples.* MSC 18G80 (Derived categories, triangulated categories), 16E10, 16G70. arXiv math.RT. Level 4: research.
 
-**Definition.** A finite-dimensional algebra A has finite global dimension if one integer d bounds the projective dimension of every A-module, so every bounded complex has a bounded projective resolution (our own).
+**Definition.** A finite-dimensional algebra A has finite global dimension if one integer d bounds the length of a shortest projective resolution of every A-module. A Serre functor on a k-linear triangulated category is an autoequivalence S with natural isomorphisms Hom(X,Y) ≅ Hom(Y,SX)\*, where \* is the dual vector space (our own).
 
-**Problem.** Let A be a finite-dimensional algebra of finite global dimension. Then the derived Nakayama functor is a Serre functor on the bounded derived category of finitely generated A-modules. So this category has Auslander–Reiten triangles (Happel).
+**Problem.** Let A be a finite-dimensional algebra of finite global dimension. Then the derived Nakayama functor is a Serre functor on the bounded derived category of finitely generated A-modules, which therefore has Auslander–Reiten triangles (Happel).
 
-**How the definition helps.** Bounded projective resolutions let the derived Nakayama functor, which turns projectives into injectives, give Serre duality on the bounded derived category (our own). Happel’s theorem then gives Auslander–Reiten triangles (our own). Over k\[x\]/(x²), Extⁿ(k,k) never vanishes, which a Serre functor on bounded complexes would forbid (our own).
+**How the definition helps.** Finite global dimension gives every bounded complex a bounded projective resolution (our own). The Nakayama functor ν turns projectives into injectives and gives Hom(P,Y)\* ≅ Hom(Y,νP) for projective P, which extends to bounded complexes of projectives (our own). Happel’s theorem then gives Auslander–Reiten triangles (our own). Over k\[x\]/(x²), Extⁿ(k,k) never vanishes, which a Serre functor on bounded complexes would forbid (our own).
 
 **nLab:** [Serre functor](https://ncatlab.org/nlab/show/Serre+functor). It says: “A Serre functor does not always exist, but when it does then it is unique up to graded natural isomorphism.”
 
@@ -7649,11 +7649,11 @@
 
 *True by definition.* MSC 18G80 (Derived categories, triangulated categories), 14A30. arXiv math.CT, math.AG. Level 4: research.
 
-**Definition.** For a tensor triangulated functor F: K → L and a prime Q of L, define F⁻¹(Q) = {a ∈ K ∣ F(a) ∈ Q}.
+**Definition.** The inverse image of a prime Q of L under a tensor triangulated functor F: K → L is F⁻¹(Q) = {a ∈ K ∣ F(a) ∈ Q}. A prime is a proper thick tensor ideal that contains a or b whenever it contains a⊗b. The primes of K form the space Spc K, with closed basis supp(a) = {P ∣ a ∉ P}.
 
 **Problem.** Every tensor triangulated functor F from K to L gives a continuous map Spc(F) from Spc L to Spc K, sending Q to F⁻¹(Q). The inverse image of supp(a) under this map is supp(F(a)).
 
-**How the definition helps.** F⁻¹(Q) is prime because F(a⊗b) ≅ F(a)⊗F(b), and proper because F keeps the unit (our own remark). The support formula, and so continuity, follow directly from the definitions (our own remark). Maximal ideals do not pull back: along ℤ → ℚ, the maximal ideal 0 of ℚ pulls back to 0 in ℤ, which is not maximal (our own example).
+**How the definition helps.** F⁻¹(Q) is prime because F(a⊗b) ≅ F(a)⊗F(b), and proper because F keeps the unit (our own remark). The support formula, and so continuity, follow directly from the definitions (our own remark). Maximal ideals of rings do not pull back like this (our own example). Along ℤ → ℚ, the maximal ideal 0 of ℚ pulls back to 0 in ℤ, which is not maximal (our own example).
 
 **Paper or page:** [Tensor extriangulated categories](https://arxiv.org/abs/2502.18257). It says: “Then the induced map BSpc(ℬ) → BSpc(𝒜) is injective.”
 
@@ -7667,9 +7667,9 @@
 
 *True by definition.* MSC 18G80 (Derived categories, triangulated categories), 14F08. arXiv math.AG, math.CT. Level 4: research.
 
-**Definition.** Let X be a Noetherian separated scheme of finite Krull dimension in which every coherent sheaf is a quotient of a vector bundle. The singularity category Dsg(X) is the bounded derived category of coherent sheaves divided by perfect complexes. In this quotient, perfect complexes become zero.
+**Definition.** The singularity category Dsg(X) of a scheme X is the bounded derived category of coherent sheaves divided by the perfect complexes. A perfect complex is one that is locally a bounded complex of vector bundles. In the quotient, perfect complexes become zero.
 
-**Problem.** Every object of the singularity category Dsg(X) is isomorphic to F\[k\] for some coherent sheaf F and some integer k (Orlov).
+**Problem.** Let X be a Noetherian separated scheme of finite Krull dimension on which every coherent sheaf is a quotient of a vector bundle. Then every object of Dsg(X) is isomorphic to F\[k\] for some coherent sheaf F and some integer k (Orlov).
 
 **How the definition helps.** Resolve a bounded complex C by a bounded-above complex P of vector bundles (our own). Then cut P at a degree N far below the cohomology of C. The part in degrees N and above is perfect, so it becomes zero, and C is isomorphic to the part below N (our own). That part has only one cohomology sheaf, so it is a shifted coherent sheaf (our own).
 
@@ -7687,7 +7687,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G80 (Derived categories, triangulated categories), 18E35, 14A30. arXiv math.CT, math.AG. Level 4: research.
 
-**Definition.** Let V be a Thomason subset of Spc K with complement U. Let J be the thick tensor ideal of objects whose support lies in V. The restriction K\|U is the Verdier quotient K/J, the category in which objects of J become zero, made idempotent complete.
+**Definition.** Let V be a Thomason subset of Spc K, a union of closed sets with quasi-compact complements, and U its complement. Let J be the thick tensor ideal of objects whose support lies in V. The restriction K\|U is the Verdier quotient K/J, the category in which objects of J become zero, made idempotent complete.
 
 **Problem.** The quotient functor K → K\|U induces a homeomorphism from Spc(K\|U) onto the subspace U of Spc K.
 
@@ -7714,7 +7714,7 @@
 
 **Wikipedia:** [T-structure](https://en.wikipedia.org/wiki/T-structure). It says: “are exact functors with T\* left adjoint to T∗, then T\* is right t-exact if and only if T∗ is left t-exact”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Prime ideals pass to filtered colimits, so spectra become inverse limits
 
@@ -7722,11 +7722,11 @@
 
 *True by definition.* MSC 18G80 (Derived categories, triangulated categories), 14A30. arXiv math.CT, math.AG. Level 4: research.
 
-**Definition.** In a filtered colimit of tensor triangulated categories, every object and morphism comes from some stage. Two representatives are equal when their images agree at some later stage.
+**Definition.** A filtered colimit of tensor triangulated categories 𝒯ᵢ is the category 𝒯 in which every object and morphism comes from some stage 𝒯ᵢ. Two morphisms from a stage are equal in 𝒯 when their images agree at some later stage.
 
-**Problem.** For a filtered colimit 𝒯 of tensor triangulated categories 𝒯ᵢ, Spc(𝒯) is the inverse limit of the spaces Spc(𝒯ᵢ). The comparison map to the homogeneous spectrum of End\*(1) is the limit of the comparison maps.
+**Problem.** For a filtered colimit 𝒯 of tensor triangulated categories 𝒯ᵢ, the spectrum Spc(𝒯) of prime ideals is the inverse limit of the spaces Spc(𝒯ᵢ). Its comparison map to the homogeneous spectrum of the graded endomorphism ring of the unit is the limit of the comparison maps.
 
-**How the definition helps.** So a compatible family of primes decides whether an object belongs by testing it at any stage where it lives, and filteredness makes this well defined (our own). The ideal axioms and the supports are checked at common stages, which gives the limit topology (our own). Cones and homogeneous endomorphisms of the unit also come from stages, so the comparison maps agree (our own).
+**How the definition helps.** Every object comes from a stage, so a compatible family of primes decides membership of an object at any stage where it lives (our own). Filteredness makes this test well defined (our own). The ideal axioms and the supports are checked at common stages, which gives the limit topology (our own). Cones and homogeneous endomorphisms of the unit also come from stages, so the comparison maps agree (our own).
 
 **Paper or page:** [The Balmer spectrum of certain Deligne-Mumford stacks](https://arxiv.org/abs/2101.01446). It says: “Then we have Spc(𝒯)=lim←ᵢ Spc(𝒯ᵢ) and Specʰ(R)=lim←ᵢ Specʰ(Rᵢ) as topological spaces”
 
@@ -7740,7 +7740,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G80 (Derived categories, triangulated categories), 32S60. arXiv math.AG, math.CT. Level 4: research.
 
-**Definition.** In a recollement of D by a closed part F and an open part U, put K in the glued D≤0 when j\*K ∈ U≤0 and i\*K ∈ F≤0. Put K in the glued D≥0 when j\*K ∈ U≥0 and i!K ∈ F≥0.
+**Definition.** A recollement glues a triangulated category D from a closed part F and an open part U. The glued D≤0 holds the objects K whose restriction j\*K to U lies in U≤0 and whose restriction i\*K to F lies in F≤0. The glued D≥0 holds the objects K with j\*K in U≥0 and with i!K, the other restriction to F, in F≥0.
 
 **Problem.** Given t-structures on U and on F, the glued halves form a t-structure on D.
 
@@ -7750,7 +7750,7 @@
 
 **Wikipedia:** [T-structure](https://en.wikipedia.org/wiki/T-structure). It says: “This t-structure is said to be the gluing of the t-structures on U and F.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Rigidity makes every thick tensor ideal radical
 
@@ -7758,11 +7758,11 @@
 
 *True by definition.* MSC 18G80 (Derived categories, triangulated categories), 18M05. arXiv math.CT. Level 4: research.
 
-**Definition.** A rigid object a has a dual a∨ with coevaluation 1 → a∨⊗a and evaluation a⊗a∨ → 1 satisfying both triangle identities, so a is a direct summand of a⊗a∨⊗a (our own). A tensor triangulated category is rigid if every object has such a dual.
+**Definition.** An object a of a tensor triangulated category is rigid if it has a dual a∨. This means maps 1 → a∨⊗a and a⊗a∨ → 1 that satisfy the two triangle identities (our own). The category is rigid if every object is rigid.
 
-**Problem.** In a rigid tensor triangulated category every thick tensor ideal is radical. So Thomason subsets of Spc K classify all thick tensor ideals.
+**Problem.** In a rigid tensor triangulated category K every thick tensor ideal is radical: it contains a whenever it contains a tensor power a⊗ⁿ. So the Thomason subsets of Spc K classify all thick tensor ideals.
 
-**How the definition helps.** If a⊗a lies in a thick tensor ideal, so does a⊗a∨⊗a, and hence its summand a (our own sketch). The same step lowers any tensor power a⊗ⁿ to a, so every thick tensor ideal is radical (our own sketch). The classification then follows from the general theorem on radical ideals.
+**How the definition helps.** The triangle identities make a a direct summand of a⊗a∨⊗a (our own). If a⊗a lies in a thick tensor ideal, so does a⊗a∨⊗a, and hence its summand a (our own sketch). The same step lowers any tensor power a⊗ⁿ to a, so every thick tensor ideal is radical (our own sketch). The classification then follows from the general theorem on radical ideals.
 
 **Paper or page:** [The Spectrum of Stable Infinity Categories with Actions](https://arxiv.org/abs/2505.02724). It says: “Assume every tensor ideal I is radical—that is, for any a ∈ D ∖ I and any n ≥ 1, a⊗ⁿ ∉ I (e.g., when D is rigid, see \[Ba, Remark 4.3\]).”
 
@@ -7776,7 +7776,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G80 (Derived categories, triangulated categories), 55P60. arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** A localizing subcategory S, a triangulated subcategory closed under all direct sums, is the kernel of a Bousfield localization L if each X sits in a triangle Y → X → LX → Y\[1\]. Here Y lies in S, and LX receives no nonzero maps from S.
+**Definition.** A localizing subcategory S of a triangulated category is a triangulated subcategory closed under all direct sums. A Bousfield localization with kernel S is a functor L that puts each object X in a triangle Y → X → LX → Y\[1\]. Here Y lies in S, and LX receives no nonzero maps from S.
 
 **Problem.** In a compactly generated triangulated category, every localizing subcategory generated by a set of objects is the kernel of a Bousfield localization functor. Examples include localizing a spectrum at a prime and restricting complexes of sheaves to an open subset.
 
@@ -7794,11 +7794,11 @@
 
 *True by definition.* MSC 18G80 (Derived categories, triangulated categories), 14F08. arXiv math.AG, math.CT. Level 4: research.
 
-**Definition.** In a Bridgeland stability condition (Z, P), the slicing must satisfy P(φ + 1) = P(φ)\[1\]. A nonzero object of P(φ) has central charge m·exp(iπφ) with mass m &gt; 0. A real number x rotates stability conditions: (Z, P) goes to (exp(−iπx)·Z, P′) with P′(φ) = P(φ + x).
+**Definition.** A Bridgeland stability condition (Z, P) has a central charge Z: K₀ → ℂ and a subcategory P(φ) of semistable objects for each real phase φ. The axioms include P(φ + 1) = P(φ)\[1\], and Z(E) = m·exp(iπφ) with m &gt; 0 for nonzero E in P(φ). Rotation by a real number x sends (Z, P) to (exp(−iπx)·Z, P′) with P′(φ) = P(φ + x).
 
 **Problem.** The shift functor \[1\] acts on stability conditions as rotation by 1: it negates Z and moves every phase by one. So no stability condition on a nonzero category is fixed by \[2\].
 
-**How the definition helps.** The class of E\[−1\] in K₀ is −\[E\], so Z ∘ \[1\]⁻¹ = −Z (our own). The axiom P(φ)\[1\] = P(φ + 1) relabels the slices, which is rotation by 1 (our own). If \[2\] fixed a stability condition, a nonzero E in P(φ) would also lie in P(φ + 2) (our own). Then Hom-vanishing kills the identity of E, a contradiction (our own).
+**How the definition helps.** The class of E\[−1\] in K₀ is −\[E\], so Z ∘ \[1\]⁻¹ = −Z (our own). The axiom P(φ)\[1\] = P(φ + 1) relabels the slices, which is rotation by 1 (our own). If \[2\] fixed a stability condition, a nonzero E in P(φ) would also lie in P(φ + 2) (our own). Then the axiom that Hom vanishes from larger phase to smaller phase kills the identity of E, a contradiction (our own).
 
 **Wikipedia:** [Bridgeland stability condition](https://en.wikipedia.org/wiki/Bridgeland_stability_condition). It says: “Shift-periodicity: An object A lies in 𝒫(φ) if and only if A\[1\] ∈ 𝒫(φ+1).”
 
@@ -7812,11 +7812,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G80 (Derived categories, triangulated categories), 19A99. arXiv math.RT, math.KT. Level 4: research.
 
-**Definition.** A silting subcategory S of a triangulated category D is full, additive, closed under direct summands, and has no positive self-extensions: Hom(X,Y\[n\]) = 0 for all X,Y ∈ S and n &gt; 0. It also generates D as a thick subcategory.
+**Definition.** A silting subcategory S of a triangulated category D is a full additive subcategory, closed under direct summands, with two properties. It has no positive self-extensions, so Hom(X,Y\[n\]) = 0 for all X, Y in S and n &gt; 0. It generates D under shifts, cones and direct summands.
 
-**Problem.** The inclusion of a silting subcategory identifies its split Grothendieck group with the Grothendieck group of the whole triangulated category.
+**Problem.** The inclusion of a silting subcategory S identifies its split Grothendieck group with the Grothendieck group of the whole triangulated category. The split Grothendieck group has a generator \[X\] for each object of S and the relations \[X ⊕ Y\] = \[X\] + \[Y\] (our own).
 
-**How the definition helps.** The silting conditions give a bounded weight structure with heart S, so each object is a finite extension of shifted objects of S (our own). Sending \[X\] to the alternating sum of its weight pieces inverts the inclusion map on Grothendieck groups (our own).
+**How the definition helps.** The silting conditions make each object of D a finite extension of shifted objects of S, in the manner of a bounded weight structure (our own). Sending \[X\] to the alternating sum of these pieces inverts the inclusion map on Grothendieck groups (our own).
 
 **Paper or page:** [The Grothendieck group of a triangulated category](https://arxiv.org/abs/2404.15800v3). It says: “the Grothendieck group of a triangulated category with a silting subcategory is isomorphic to the split Grothendieck group of the silting subcategory.”
 
@@ -7830,11 +7830,11 @@
 
 *Rules out counterexamples.* MSC 18G80 (Derived categories, triangulated categories), 55U35, 13D09. arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** A localizing tensor ideal S is smashing if the localization that kills S commutes with direct sums, and finite if compact objects generate it. K is stratified by a noetherian ring R when support in Spec R classifies its localizing tensor ideals.
+**Definition.** A localizing tensor ideal of K is a triangulated subcategory closed under direct sums and under tensoring with any object. It is smashing if the localization that kills it commutes with direct sums, and finite if compact objects generate it. K is stratified by a noetherian ring R when support in Spec R classifies its localizing tensor ideals.
 
-**Problem.** Let K be stratified by a noetherian ring R, with the graded maps between compact objects finitely generated over R. Then every smashing localizing tensor ideal of K is generated by compact objects.
+**Problem.** Let K be stratified by a noetherian ring R, with the graded maps between compact objects finitely generated over R. Then every smashing localizing tensor ideal of K is finite.
 
-**How the definition helps.** Stratification turns the question into one about supports (our own). Under the finiteness hypotheses, the telescope theorem of Benson, Iyengar and Krause makes a smashing support specialization closed, and Koszul objects then generate the ideal (our own). Keller’s valuation-ring example lacks such a support theory and has a smashing ideal that compact objects cannot generate (our own).
+**How the definition helps.** Stratification turns the question into one about supports (our own). Under the finiteness hypothesis, the telescope theorem of Benson, Iyengar and Krause shows that the support of a smashing ideal is specialization closed (our own). Compact Koszul objects supported there then generate the ideal (our own). Keller’s valuation-ring example lacks such a support theory and has a smashing ideal that compact objects cannot generate (our own).
 
 **Paper or page:** [Stratification of Derived Categories of Tate Motives](https://arxiv.org/abs/2406.13088), [Stratification of Derived Categories of Tate Motives](https://arxiv.org/abs/2406.13088). It says: “Every smashing ideal of DTM(ℚ̄, ℤ) is compactly generated. That is, every smashing localization is a finite localization.”
 
@@ -7850,7 +7850,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G80 (Derived categories, triangulated categories), 14F08. arXiv math.CT, math.AG. Level 4: research.
 
-**Definition.** An object G strongly generates D if one number n works for all objects: each object is a summand of one built from finite sums of shifts of G using at most n cones. D is Ext-finite over a field k if the maps from X to all shifts of Y have finite total dimension, for all X and Y.
+**Definition.** An object G strongly generates a triangulated category D if some number n works for every object. Each object must be a summand of an object built from finite sums of shifts of G using at most n cones. D is Ext-finite over a field k if the maps from X to all shifts of Y always have finite total dimension.
 
 **Problem.** Let D be an Ext-finite, strongly generated, idempotent-complete k-linear triangulated category over a field k. Every k-linear contravariant cohomological functor H to k-vector spaces is representable if ∑ᵢ dimₖ H(X\[i\]) is finite for every X.
 
@@ -7872,7 +7872,7 @@
 
 **Problem.** In the homotopy category of matrix factorizations of W, applying the shift functor twice gives the identity functor. So this triangulated category is 2-periodic, and by Orlov's theorem so is the singularity category of the hypersurface W = 0.
 
-**How the definition helps.** Shifting twice swaps the modules back and multiplies each map by (−1)² = 1 (our own). So the shift squared is the identity on the nose. In the singularity category itself, the same fact is Eisenbud's theorem that resolutions become 2-periodic (existing entry r12-04-13). The work moves into Orlov's equivalence between matrix factorizations and the singularity category of the zero fibre.
+**How the definition helps.** Shifting twice swaps the modules back and multiplies each map by (−1)² = 1 (our own). So the shift squared is the identity on the nose. In the singularity category itself, the same fact is Eisenbud's theorem that resolutions become 2-periodic. The work moves into Orlov's equivalence between matrix factorizations and the singularity category of the zero fibre.
 
 **nLab:** [periodic triangulated category](https://ncatlab.org/nlab/show/periodic+triangulated+category). It says: “Triangulated categories of matrix factorizations are 2-periodic.”
 
@@ -7889,9 +7889,9 @@
 
 *True by definition.* MSC 18G80 (Derived categories, triangulated categories), 14A30. arXiv math.CT, math.AG. Level 4: research.
 
-**Definition.** A support datum on an essentially small tensor triangulated category K is a space X with a closed subset σ(a) for each object a, behaving like the support of a module. So σ(0) = ∅, σ(1) = X, σ(a⊕b) = σ(a) ∪ σ(b), σ(a⊗b) = σ(a) ∩ σ(b) and σ(a\[1\]) = σ(a). Each triangle a → b → c → a\[1\] gives σ(b) ⊆ σ(a) ∪ σ(c).
+**Definition.** A support datum on a tensor triangulated category K is a space X with a closed subset σ(a) for each object a of K. It requires σ(0) = ∅, σ(1) = X, σ(a⊕b) = σ(a) ∪ σ(b), σ(a⊗b) = σ(a) ∩ σ(b) and σ(a\[1\]) = σ(a). Each triangle a → b → c → a\[1\] gives σ(b) ⊆ σ(a) ∪ σ(c).
 
-**Problem.** (Spc K, supp) is a support datum. Every support datum (X, σ) on K comes from it by a unique continuous map f with σ(a) = f⁻¹(supp a).
+**Problem.** For essentially small K, the prime thick tensor ideals form a support datum Spc K, with supp(a) the set of primes not containing a. Every support datum (X, σ) on K comes from it by a unique continuous map f: X → Spc K with σ(a) = f⁻¹(supp a).
 
 **How the definition helps.** For each x, the support axioms make {a ∣ x ∉ σ(a)} a proper prime thick tensor ideal (our own). Taking this ideal as f(x) gives the required inverse images, hence continuity and uniqueness (our own). Balmer support itself satisfies the axioms by the thick tensor ideal and primality conditions (our own).
 
@@ -7927,11 +7927,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18G80 (Derived categories, triangulated categories), 18E40. arXiv math.AG, math.RT. Level 4: research.
 
-**Definition.** A torsion pair (T, F) in an abelian category A is a pair of full subcategories with no nonzero maps from T to F. Each object E has a short exact sequence 0 → T → E → F → 0 with T in T and F in F. The tilt of a bounded heart A at the pair is the extension closure of F\[1\] and T.
+**Definition.** A torsion pair (𝒯, ℱ) in an abelian category A is a pair of full subcategories with no nonzero maps from 𝒯 to ℱ. Each object E has an exact sequence 0 → T → E → F → 0 with T in 𝒯 and F in ℱ. The tilt of a bounded heart A, the heart of a bounded t-structure, at the pair is the extension closure of ℱ\[1\] and 𝒯.
 
 **Problem.** (Happel, Reiten and Smalø) The tilt of a bounded heart at a torsion pair is again a bounded heart. (Polishchuk) Conversely, every bounded heart inside the extension closure of A and A\[1\] is the tilt of A at a torsion pair.
 
-**How the definition helps.** The torsion decomposition tells which cohomology objects to shift (our own). The Happel–Reiten–Smalø tilting theorem constructs the new t-structure from that decomposition (our own). Polishchuk recovers T by intersecting the hearts. The objects of A whose shifts belong to the new heart form F (our own).
+**How the definition helps.** An object lies in the tilt when its H⁰ is in 𝒯, its H⁻¹ is in ℱ and its other cohomology objects vanish (our own). The Happel–Reiten–Smalø tilting theorem constructs the new t-structure from this description (our own). Polishchuk recovers 𝒯 by intersecting the hearts. The objects of A whose shifts belong to the new heart form ℱ (our own).
 
 **Paper or page:** [Filtrations and torsion pairs in Abramovich Polishchuk's heart](https://arxiv.org/abs/2206.06839v2), [Stability conditions on the canonical line bundle of ℙ³](https://arxiv.org/abs/2501.15251v1). It says: “Suppose A is the heart of a bounded t-structure on a triangulated category D, (T,F) is a torsion pair in A. Then A\# = ⟨F\[1\], T⟩ is a heart of a bounded t-structure on D.”
 
@@ -7963,7 +7963,7 @@
 
 *True by definition.* MSC 18M05 (Monoidal categories, symmetric monoidal categories), 18C15. arXiv math.CT, math.QA. Level 4: research.
 
-**Definition.** Fix a monad B on a monoidal category C. In the algebra formulation, a bimonad structure on B is a monoidal structure on its Eilenberg–Moore category making the forgetful functor to C strict monoidal.
+**Definition.** Fix a monad B on a monoidal category C. In the algebra formulation, a bimonad structure on B is a monoidal structure on the B-algebras that makes the forgetful functor to C strict monoidal.
 
 **Problem.** The algebras for a bimonad have a tensor product. Forgetting the actions turns it into the original tensor product.
 
@@ -7981,9 +7981,9 @@
 
 *True by definition.* MSC 18M05 (Monoidal categories, symmetric monoidal categories), 16L60. arXiv math.CT, math.QA. Level 4: research.
 
-**Definition.** A Frobenius monoidal functor F has joining maps μ: F(X)⊗F(Y) → F(X⊗Y), making it lax monoidal, and splitting maps δ in the reverse direction, making it colax monoidal. Up to associators, they satisfy the two Frobenius laws δ₍X⊗Y,Z₎ μ₍X,Y⊗Z₎ = (μ₍X,Y₎⊗1)(1⊗δ₍Y,Z₎) and δ₍X,Y⊗Z₎ μ₍X⊗Y,Z₎ = (1⊗μ₍Y,Z₎)(δ₍X,Y₎⊗1).
+**Definition.** A Frobenius monoidal functor F has joining maps μ: F(X)⊗F(Y) → F(X⊗Y) that make it lax monoidal. It also has splitting maps δ in the reverse direction that make it colax monoidal. Up to associators, they satisfy the two Frobenius laws δ₍X⊗Y,Z₎ μ₍X,Y⊗Z₎ = (μ₍X,Y₎⊗1)(1⊗δ₍Y,Z₎) and δ₍X,Y⊗Z₎ μ₍X⊗Y,Z₎ = (1⊗μ₍Y,Z₎)(δ₍X,Y₎⊗1).
 
-**Problem.** A Frobenius monoidal functor sends every Frobenius algebra to a Frobenius algebra.
+**Problem.** A Frobenius monoidal functor sends every Frobenius algebra to a Frobenius algebra. A Frobenius algebra is an object with a monoid structure and a comonoid structure that satisfy the same two laws (our own).
 
 **How the definition helps.** The functor’s two laws carry the algebra’s Frobenius laws across, so the proof is a short diagram chase (our own explanation). F(A) multiplies by joining and then multiplying, and comultiplies by comultiplying and then splitting (our own explanation).
 
@@ -7999,9 +7999,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 18M05 (Monoidal categories, symmetric monoidal categories), 18M30. arXiv math.CT. Level 4: research.
 
-**Definition.** A hypergraph category is a symmetric monoidal category with a special commutative Frobenius algebra on every object. The structure on each tensor product must equal the tensor product structure, and the unit must carry its canonical structure.
+**Definition.** A special commutative Frobenius algebra on an object X is a commutative monoid structure and a cocommutative comonoid structure on X (our own). The two satisfy the Frobenius law, and comultiplication followed by multiplication is the identity (our own). A hypergraph category is a symmetric monoidal category with such an algebra on every object, compatible with tensor products and the unit.
 
-**Problem.** The spider theorem: any connected composite of Frobenius structure maps from X⊗ᵐ to X⊗ⁿ is one and the same morphism, called a spider. So string diagrams can be drawn as hypergraphs.
+**Problem.** (Spider theorem) Any two connected composites of the Frobenius structure maps from X⊗ᵐ to X⊗ⁿ are equal, and this one morphism is called a spider. So string diagrams in a hypergraph category can be drawn as hypergraphs.
 
 **How the definition helps.** The Frobenius laws fuse connected multiplication and comultiplication trees, and specialness removes the extra loops (our own). Commutativity and cocommutativity remove the ordering of the legs (our own). The spider theorem therefore identifies every connected component by its inputs and outputs, as in a hypergraph.
 
@@ -8021,7 +8021,7 @@
 
 **Problem.** A monoidal category has a monoidal natural family of maps A → I exactly when I is terminal, that is, when it is semicartesian. So semicartesian categories are the models in which weakening behaves well.
 
-**How the definition helps.** Naturality for any f: A → I gives ε<sub>A</sub> = ε<sub>I</sub> ∘ f, and monoidality forces ε<sub>I</sub> = id<sub>I</sub>, so f = ε<sub>A</sub> and I is terminal (our own). Conversely, terminality makes the naturality and tensor diagrams commute by uniqueness (our own). In Rel the empty relations form a natural family that fails the unit condition (our own).
+**How the definition helps.** Let ε be such a family and f: A → I any map (our own). Naturality gives ε<sub>A</sub> = ε<sub>I</sub> ∘ f, and monoidality forces ε<sub>I</sub> = id<sub>I</sub>, so f = ε<sub>A</sub> and I is terminal (our own). Conversely, terminality makes the naturality and tensor diagrams commute by uniqueness (our own). In Rel the empty relations form a natural family that fails the unit condition (our own).
 
 **nLab:** [affine logic](https://ncatlab.org/nlab/show/affine+logic), [semicartesian monoidal category](https://ncatlab.org/nlab/show/semicartesian+monoidal+category). It says: “unless one additionally requires these natural transformations to be monoidal, but it can be shown that this additional requirement already forces the tensor unit to be terminal (specifically, this follows from the component at I being the identity).”
 
@@ -8037,9 +8037,9 @@
 
 **Definition.** For functors F,G from a small monoidal category C to sets, their Day convolution is the left Kan extension of F×G along C’s tensor functor. Equivalently, maps F ⊗Day G → H correspond naturally to families F(a)×G(b) → H(a⊗b) natural in both a and b.
 
-**Problem.** Monoids for Day convolution are exactly the lax monoidal functors C → Set. Such a functor has compatible product maps F(a) × F(b) → F(a ⊗ b). It also has a chosen element of F(I), where I is the unit of C.
+**Problem.** Monoids for Day convolution are exactly the lax monoidal functors C → Set. Such a functor F has compatible product maps F(a)×F(b) → F(a⊗b) and a chosen element of F(I) for the unit I of C.
 
-**How the definition helps.** The universal property makes a multiplication F ⊗Day F → F the same as a natural family of maps F(a) × F(b) → F(a ⊗ b). The unit of convolution is C(I, −), so by Yoneda a unit map is an element of F(I). The monoid laws then match the coherence conditions of a lax monoidal functor.
+**How the definition helps.** By the universal property, a multiplication F ⊗Day F → F is the same as a natural family of maps F(a)×F(b) → F(a⊗b). The unit of convolution is C(I, −), so by Yoneda a unit map is an element of F(I). The monoid laws then match the coherence conditions of a lax monoidal functor.
 
 **nLab:** [Day convolution](https://ncatlab.org/nlab/show/Day+convolution). It says: “(commutative) monoid objects in the Day convolution monoidal category (\[𝒞,V\], ⊗Day, y(I)) of prop. are equivalent to (symmetric) lax monoidal functors 𝒞 → V”
 
@@ -8053,11 +8053,11 @@
 
 *True by definition.* MSC 18M10 (Traced monoidal categories, compact closed categories, star-autonomous categories), 18M20. arXiv math.QA, math.CT. Level 4: research.
 
-**Definition.** In a k-linear spherical category, f: X → Y is negligible if tr(g ∘ f) = 0 for every g: Y → X. The negligible quotient divides each morphism space by its subspace of negligible maps.
+**Definition.** A k-linear spherical category is a tensor category with duals in which the left and right traces of every endomorphism agree. A map f: X → Y in it is negligible if tr(g ∘ f) = 0 for every g: Y → X. The negligible quotient divides each morphism space by its subspace of negligible maps.
 
 **Problem.** Take a spherical category whose maps from the tensor unit to itself are the base-field scalars. On its negligible quotient, the trace pairing (f, g) ↦ tr(g ∘ f) is nondegenerate.
 
-**How the definition helps.** Negligible maps are exactly the kernel of the trace pairing, so dividing them out makes the pairing nondegenerate by construction (our own argument). The work moves into proving that negligible maps form a tensor ideal, using equal left and right traces, so composition and tensor products pass to the quotient (our own explanation). The quoted proposition identifies this ideal with the unique maximal ideal.
+**How the definition helps.** Negligible maps are exactly the kernel of the trace pairing, so dividing them out makes the pairing nondegenerate by construction (our own argument). The work is to prove that negligible maps form a tensor ideal, so that composition and tensor products pass to the quotient (our own explanation). That proof uses the equality of left and right traces (our own explanation). The quoted proposition identifies this ideal with the unique maximal ideal.
 
 **Paper or page:** [Categories generated by a trivalent vertex](https://arxiv.org/abs/1501.06869v3). It says: “An evaluable pivotal category has a unique maximal ideal, the negligible ideal.”
 
@@ -8079,7 +8079,7 @@
 
 **nLab:** [Drinfeld associator](https://ncatlab.org/nlab/show/Drinfeld+associator). It says: “These equations are modelled on the defining axioms of braided monoidal categories.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the Drinfeld center by transformations makes its braiding an interchange
 
@@ -8087,11 +8087,11 @@
 
 *True by definition. Confidence: medium.* MSC 18M15 (Braided monoidal categories and ribbon categories), 18N10. arXiv math.CT, math.QA. Level 4: research.
 
-**Definition.** Regard a monoidal category C as a bicategory BC with one object, whose composition is the tensor product. Its transformation center has the pseudonatural transformations of the identity of BC as objects and modifications as morphisms, with composition of transformations as tensor product.
+**Definition.** Regard a monoidal category C as a bicategory BC with one object, whose composition is the tensor product. The Drinfeld center of C, in this form, has the pseudonatural transformations of the identity of BC as objects and modifications as morphisms. Such a transformation is an object X of C with coherent isomorphisms X⊗A ≅ A⊗X for all A, and transformations compose by tensor product (our own).
 
 **Problem.** The Drinfeld center of a monoidal category is braided.
 
-**How the definition helps.** Evaluating one transformation’s naturality isomorphism at the component of another swaps their order, and this swap is the braiding (our own). Pseudonaturality gives the braiding axioms (our own). The quoted monoidal equivalence transports this braiding to the Drinfeld center.
+**How the definition helps.** Evaluating one transformation’s naturality isomorphism at the component of another swaps their order, and this swap is the braiding (our own). Pseudonaturality gives the braiding axioms (our own). The quoted monoidal equivalence transports this braiding to the usual Drinfeld center, whose objects are pairs of an object X and such isomorphisms.
 
 **Paper or page:** [Categorical centers and Yetter--Drinfel\`d-modules as 2-categorical (bi)lax structures](https://arxiv.org/abs/2306.05337v1). It says: “There exists a monoidal equivalence of categories between the Drinfel\`d center of C and the category of pseudonatural transformations and their modifications”
 
@@ -8105,11 +8105,11 @@
 
 *True by definition. Confidence: medium.* MSC 18M15 (Braided monoidal categories and ribbon categories). arXiv math.QA, math.CT. Level 4: research.
 
-**Definition.** A spherical category is a pivotal category in which the left and right pivotal traces agree for every endomorphism of every object.
+**Definition.** A pivotal category is a monoidal category with duals and a monoidal isomorphism from each object to its double dual (our own). There an endomorphism has a left trace and a right trace, which close its strand by a loop on the left or on the right (our own). A spherical category is a pivotal category in which the two traces agree for every endomorphism.
 
 **Problem.** In a spherical category, the value of a closed diagram does not change when the diagram moves on the sphere.
 
-**How the definition helps.** Equal traces are exactly the one move that plane isotopy lacks: on the sphere, a strand passing behind the point at infinity turns a left closure into a right closure (our own explanation). Plane isotopy invariance already holds in every pivotal category, by a coherence theorem (our own summary). Every isotopy of the sphere splits into plane moves and such passes (our own).
+**How the definition helps.** Equal traces supply the one move that plane isotopy lacks (our own explanation). On the sphere, a strand that passes behind the point at infinity turns a left closure into a right closure (our own explanation). Plane isotopy invariance already holds in every pivotal category, by a coherence theorem (our own summary). Every isotopy of the sphere splits into plane moves and such passes (our own).
 
 **nLab:** [spherical category](https://ncatlab.org/nlab/show/spherical+category). It says: “A spherical category is a pivotal category C where the left and right trace operations coincide on all objects.”
 
@@ -8123,11 +8123,11 @@
 
 *True by definition.* MSC 18M15 (Braided monoidal categories and ribbon categories), 57K16. arXiv math.QA, math.GT. Level 4: research.
 
-**Definition.** Framed oriented tangles form a strict ribbon category, with isotopy classes of tangles with fixed boundary as morphisms, stacking as composition and juxtaposition as tensor product. It is the free ribbon category on one object, the positively oriented point.
+**Definition.** The category of framed oriented tangles has finite sequences of oriented points as objects and isotopy classes of framed tangles between them as morphisms. Composition stacks tangles, and the tensor product places them side by side. A ribbon category is a braided monoidal category with duals and a compatible twist (our own).
 
-**Problem.** Each object V of a strict ribbon category determines a unique strict ribbon functor from framed oriented tangles sending the generating point to V.
+**Problem.** The category of framed oriented tangles is the free strict ribbon category on one object, the positively oriented point (Shum). So each object V of a strict ribbon category determines a unique strict ribbon functor from framed oriented tangles that sends the point to V.
 
-**How the definition helps.** Freeness means that a ribbon functor out of tangles is fixed by where it sends the generating point. So each object V extends to a unique strict ribbon functor (our own). The freeness itself is Shum’s coherence theorem (our own).
+**How the definition helps.** A functor out of a free ribbon category is fixed by where it sends the generating point, so each object V gives one such functor (our own). The functor sends crossings, cups, caps and twists of tangles to the braiding, duality maps and twist of the target (our own). The freeness itself is Shum’s coherence theorem (our own).
 
 **nLab:** [Shum's theorem](https://ncatlab.org/nlab/show/Shum%27s+theorem). It says: “The category of framed oriented tangles FrOrTang is equivalently the free ribbon category generated by a single object.”
 
@@ -8141,7 +8141,7 @@
 
 *True by definition.* MSC 18M15 (Braided monoidal categories and ribbon categories). arXiv math.QA, math.CT. Level 4: research.
 
-**Definition.** A pivotal structure on a rigid monoidal category is a monoidal natural isomorphism from the identity functor to the double-dual functor.
+**Definition.** A monoidal category is rigid if every object has a dual. A pivotal structure on a rigid monoidal category is a monoidal natural isomorphism from the identity functor to the double-dual functor.
 
 **Problem.** Fix one pivotal structure a on a rigid monoidal category. Then the pivotal structures are exactly the a ∘ u, for a unique tensor-preserving natural automorphism u of the identity functor.
 
@@ -8149,7 +8149,7 @@
 
 **nLab:** [pivotal category](https://ncatlab.org/nlab/show/pivotal+category). It says: “if a pivotal structure exists then it will be unique up to precomposing with an element of the group Aut⊗(id𝒞) of monoidal natural automorphisms of the identity”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cohomologous twists rescale tensor constraints
 
@@ -8175,11 +8175,11 @@
 
 *True by definition.* MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 81T45. arXiv math.QA. Level 4: research.
 
-**Definition.** Let C be a complex modular fusion category, one with finitely many simple labels and nondegenerate crossings. Its double is C ⊠ C̄, where C̄ is C with opposite crossings and inverse twists. So C̄ swaps the two Gauss sums p₊ = ∑ᵢ θᵢdᵢ² and p₋ = ∑ᵢ θᵢ⁻¹dᵢ² of C.
+**Definition.** Let C be a complex modular fusion category, one with finitely many simple labels and nondegenerate crossings. Its double is C ⊠ C̄, where C̄ is C with opposite crossings and inverse twists. The Gauss sums of C are p₊ = ∑ᵢ θᵢdᵢ² and p₋ = ∑ᵢ θᵢ⁻¹dᵢ², with twists θᵢ and quantum dimensions dᵢ.
 
-**Problem.** Both Gauss sums of the double equal the global dimension of C, the sum of the squared quantum dimensions. With this dimension as normalization, the double has trivial surgery anomaly.
+**Problem.** Both Gauss sums of the double equal the global dimension of C, the sum of the squared quantum dimensions. So the surgery anomaly of the double, the ratio of its two Gauss sums, is 1.
 
-**How the definition helps.** Gauss sums of a product are products, so both Gauss sums of the double equal p₊p₋ (our own calculation). The modular Gauss-sum identity gives p₊p₋ = dim C. Identifying the double with the braided center uses the center factorization theorem.
+**How the definition helps.** The category C̄ has inverse twists, so its Gauss sums are those of C swapped (our own calculation). Gauss sums of a product are products, so both Gauss sums of the double equal p₊p₋ (our own calculation). The modular Gauss-sum identity gives p₊p₋ = dim C. Identifying the double with the braided center uses the center factorization theorem.
 
 **Paper or page:** [Turaev-Viro TQFT and the Rank versus Genus Conjecture](https://arxiv.org/abs/2206.02650v1). It says: “Then Z(C) is an anomaly free modular category”
 
@@ -8193,11 +8193,11 @@
 
 *True by definition.* MSC 18M20 (Fusion categories, modular tensor categories, modular functors). arXiv math.QA. Level 4: research.
 
-**Definition.** In a complex ribbon fusion category, encircling a strand with a loop labeled i gives a natural operator on every strand. The category is modular, in the loop sense, if this identifies the fusion algebra, spanned by simple labels and multiplied by tensor product, with the natural endomorphisms of the identity functor. Those act by one scalar on each simple object.
+**Definition.** In a complex ribbon fusion category, encircling a strand with a loop labeled i gives a natural operator on every strand. The fusion algebra is spanned by the simple labels, with tensor product as multiplication. The category is modular, in the loop sense, if the loop operators identify the fusion algebra with the natural endomorphisms of the identity functor.
 
 **Problem.** Let Sᵢⱼ denote the evaluation of two linked circles with labels i and j, and let 0 denote the tensor unit. In a modular category, fusion by each simple label i acts diagonally in one common basis, with entries Sᵢⱼ/S₀ⱼ indexed by j.
 
-**How the definition helps.** So fusion becomes multiplication of scalar functions on simple labels, which is diagonal in the basis of functions supported at one label (our own). The loop i acts on a simple strand j by a scalar, and closing the strand multiplies it by S₀ⱼ to give Sᵢⱼ, so the scalar is Sᵢⱼ/S₀ⱼ (our own calculation).
+**How the definition helps.** A natural endomorphism of the identity functor acts by one scalar on each simple object (our own). So modularity turns fusion into multiplication of scalar functions on simple labels, which is diagonal in the basis of functions supported at one label (our own). The loop i acts on a simple strand j by a scalar (our own calculation). Closing the strand multiplies this scalar by S₀ⱼ and gives Sᵢⱼ, so the scalar is Sᵢⱼ/S₀ⱼ (our own calculation).
 
 **nLab:** [modular tensor category](https://ncatlab.org/nlab/show/modular+tensor+category). It says: “modularity a non-degeneracy condition on the braiding given by an isomorphism of algebras”
 
@@ -8229,7 +8229,7 @@
 
 *True by definition.* MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 18M05. arXiv math.QA, math.CT. Level 4: research.
 
-**Definition.** In a multiplicity-free fusion category, fix a nonzero basis vector of each nonzero space Hom(A ⊗ B, C) for simple A, B, C. The 6j symbols are the entries of the associator in these bases. A change of the chosen vectors is called a gauge transformation.
+**Definition.** A fusion category is multiplicity-free if Hom(A ⊗ B, C) has dimension at most one for all simple objects A, B, C. Fix a nonzero vector in each nonzero such space. The 6j symbols are the entries of the associator in these bases, and a change of the chosen vectors is a gauge transformation.
 
 **Problem.** Two multiplicity-free fusion categories with the same fusion rules and gauge-equivalent 6j symbols are monoidally equivalent. So the 6j symbols hold exactly the information that the Grothendieck ring forgets.
 
@@ -8249,11 +8249,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18M20 (Fusion categories, modular tensor categories, modular functors). arXiv math.QA. Level 4: research.
 
-**Definition.** A right module M over a commutative algebra A in a braided category is local if the action does not notice A passing around M: ρ ∘ c₍A,M₎ ∘ c₍M,A₎ = ρ. Here ρ is the action and c is the braiding.
+**Definition.** Let A be a commutative algebra in a braided category with braiding c, and M a right A-module with action ρ: M⊗A → M. The module M is local if ρ ∘ c₍A,M₎ ∘ c₍M,A₎ = ρ. That is, the action does not change when A passes once around M.
 
 **Problem.** Let A be a connected, separable, commutative algebra with trivial twist in a unitary modular fusion category over ℂ. Then local A-modules form a modular category under tensor product over A.
 
-**How the definition helps.** Locality makes the braiding compatible with the relations of the tensor product over A, which identify the action on one factor with the action on the other, so the braiding descends. Nondegeneracy of the descended braiding is the modularity theorem for local modules.
+**How the definition helps.** The tensor product over A identifies the action of A on one factor with the action on the other. Locality makes the braiding respect this identification, so the braiding descends to local modules. Nondegeneracy of the descended braiding is the modularity theorem for local modules.
 
 **Paper or page:** [Frobenius Monoidal Functors of Dijkgraaf-Witten Categories and Rigid Frobenius Algebras](https://arxiv.org/abs/2303.04493v2). It says: “of local modules over A in C is also modular.”
 
@@ -8271,7 +8271,7 @@
 
 **Problem.** The Hopf-link matrix evaluates two linked circles for each pair of simple labels. This matrix is invertible exactly when the category is modular.
 
-**How the definition helps.** A transparent simple label t has Hopf-link row Sₜⱼ = dₜdⱼ, proportional to the unit row dⱼ, so a nontrivial one makes the matrix singular (our own). For example, the two one-dimensional representations of the order-two group, with symmetric crossing, give a matrix of ones (our own). The converse, that a singular matrix forces a nontrivial transparent label, is the modularity criterion.
+**How the definition helps.** A transparent simple label t has Hopf-link row Sₜⱼ = dₜdⱼ, which is proportional to the row dⱼ of the unit (our own). So a transparent label other than the unit makes the matrix singular (our own). For example, the two one-dimensional representations of the order-two group, with symmetric crossing, give a matrix of ones (our own). The converse, that a singular matrix forces a nontrivial transparent label, is the modularity criterion.
 
 **Wikipedia:** [Modular tensor category](https://en.wikipedia.org/wiki/Modular_tensor_category). It says: “a modular tensor category is a braided spherical fusion category with non-degenerate braiding.”
 
@@ -8288,9 +8288,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 18M25 (Tannakian categories), 18M05. arXiv math.QA, math.CT. Level 4: research.
 
-**Definition.** Moderate growth means that each object’s tensor powers grow at most exponentially in length: for every X some real N ≥ 1 has length(X⊗ⁿ) ≤ Nⁿ for all n ≥ 1. The setting is a rigid symmetric k-linear abelian tensor category with finite-length objects, finite-dimensional morphism spaces and End(𝟙) = k.
+**Definition.** A tensor category has moderate growth if the lengths of the tensor powers of each object grow at most exponentially. That is, for every object X some real N ≥ 1 has length(X⊗ⁿ) ≤ Nⁿ for all n ≥ 1. Here a tensor category is a rigid symmetric k-linear abelian tensor category with finite-length objects, finite-dimensional morphism spaces and End(𝟙) = k.
 
-**Problem.** Over an algebraically closed field k of characteristic zero, every such category of moderate growth is equivalent as a symmetric tensor category to Rep(G,ε). Here G is an affine supergroup and ε² = 1 acts by parity.
+**Problem.** Over an algebraically closed field k of characteristic zero, every tensor category of moderate growth is equivalent as a symmetric tensor category to some Rep(G,ε). Here Rep(G,ε) is the category of representations of an affine supergroup G on which an element ε with ε² = 1 acts by parity.
 
 **How the definition helps.** A representation X of a supergroup has length(X⊗ⁿ) ≤ (dim X)ⁿ, so moderate growth is a necessary condition visible inside C (our own). Deligne’s super-Tannakian theorem shows that it is also sufficient, and produces G and ε from C (our own).
 
@@ -8307,9 +8307,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 18M25 (Tannakian categories), 18D20, 46L05. arXiv math.QA, math.OA. Level 4: research.
 
-**Definition.** A symmetric tensor C\*-category is an essentially small tensor C\*-category with conjugates, finite direct sums, subobjects and simple unit, together with a unitary braiding c that is its own inverse: c₍Y,X₎ ∘ c₍X,Y₎ = id. This symmetry is part of the structure, and equivalences must preserve it.
+**Definition.** A symmetry on a tensor category is a braiding c that is its own inverse: c₍Y,X₎ ∘ c₍X,Y₎ = id. A symmetric tensor C\*-category is a tensor C\*-category with a unitary symmetry, and here also with conjugates, finite direct sums, subobjects and a simple unit. The symmetry is part of the structure, and equivalences must preserve it.
 
-**Problem.** Every such symmetric tensor C\*-category is equivalent to the representations of a compact supergroup, unique up to isomorphism (Doplicher–Roberts, Müger). No fiber functor needs to be given.
+**Problem.** Every essentially small symmetric tensor C\*-category is equivalent to the category of representations of a compact supergroup, unique up to isomorphism (Doplicher–Roberts, Müger). No functor to vector spaces needs to be given.
 
 **How the definition helps.** The reconstruction reads the group off from the symmetric structure, so keeping the symmetry keeps the group (our own). Tensor structure alone loses information: some non-isomorphic finite groups have tensor-equivalent representation categories. Doplicher–Roberts reconstruction recovers the compact group and its central parity element from the symmetric category (our own).
 
@@ -8326,11 +8326,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18M25 (Tannakian categories), 18M05. arXiv math.QA, math.CT. Level 4: research.
 
-**Definition.** A tensor category has moderate growth if the lengths of the tensor powers of each object grow at most exponentially: length(X⊗ⁿ) ≤ Nⁿ for some N ≥ 1 and all n ≥ 1. Here the category is rigid, symmetric, k-linear and abelian over an algebraically closed field k of characteristic zero, with End(𝟙) = k, finite-length objects and finite-dimensional Hom spaces.
+**Definition.** A tensor category has moderate growth if the lengths of the tensor powers of each object grow at most exponentially. That is, for each object X some N ≥ 1 has length(X⊗ⁿ) ≤ Nⁿ for all n ≥ 1. Here a tensor category is rigid, symmetric, k-linear and abelian, with End(𝟙) = k, finite-length objects and finite-dimensional Hom spaces.
 
-**Problem.** Every such category of moderate growth is symmetrically tensor equivalent to Rep(G,ε) for an affine supergroup G with a specified element ε acting by parity.
+**Problem.** Let k be an algebraically closed field of characteristic zero. Every tensor category of moderate growth over k is symmetric tensor equivalent to Rep(G,ε), for an affine supergroup G with an element ε acting by parity.
 
-**How the definition helps.** The growth bound is an intrinsic test that needs no functor to vector spaces, and Deligne's theorem turns it into a super fiber functor (our own). Tannakian reconstruction then identifies the category with representations of a supergroup that respect parity (our own).
+**How the definition helps.** The growth bound is a test inside the category that needs no functor to vector spaces (our own). Deligne's theorem turns it into a tensor functor to super vector spaces, called a super fiber functor (our own). Tannakian reconstruction then identifies the category with the representations of the supergroup of automorphisms of this functor (our own).
 
 **nLab:** [Deligne's theorem on tensor categories](https://ncatlab.org/nlab/show/Deligne%27s+theorem+on+tensor+categories). It says: “Deligne's theorem then gives that supersymmetry is the most general context in which this works out.”
 
@@ -8344,11 +8344,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18M40 (Dagger categories, categorical quantum mechanics), 18M30, 81P45. arXiv quant-ph, math.CT. Level 4: research.
 
-**Definition.** In the ZX-calculus, one qubit basis B gives a special commutative Frobenius algebra: copying b ↦ b⊗b and deleting b ↦ 1 for each b ∈ B, extended linearly, together with their adjoints. The Frobenius laws let wires slide freely between these maps, so a connected diagram keeps only its numbers of inputs and outputs.
+**Definition.** In the ZX-calculus, an orthonormal basis B of the qubit space gives a special commutative Frobenius algebra. Its comultiplication copies each basis vector, b ↦ b⊗b, and its counit deletes it, b ↦ 1. Its multiplication and unit are the adjoints of these two linear maps.
 
-**Problem.** Two connected diagrams of one colour are equal exactly when they have the same numbers of inputs and outputs (Coecke and Duncan, Theorem 1). So each such diagram is a single spider.
+**Problem.** Two connected diagrams built from these four maps are equal exactly when they have the same numbers of inputs and outputs (Coecke and Duncan). Each such diagram is called a spider.
 
-**How the definition helps.** The Frobenius, special and commutative laws rewrite any connected one-colour diagram into one normal form fixed by its inputs and outputs. That normal form is the spider, and spider fusion then replaces long algebraic checks. In the full ZX-calculus, spiders also carry phases, which add when spiders fuse.
+**How the definition helps.** The Frobenius, special and commutative laws rewrite any connected diagram of these maps into one normal form fixed by its inputs and outputs. That normal form is the spider, and spider fusion then replaces long algebraic checks.
 
 **nLab:** [ZX-calculus](https://ncatlab.org/nlab/show/ZX-calculus). It says: “since the Frobenius algebra-property ensures --- recalled as Coecke &amp; Duncan (2011), Theorem 1 --- that any connected diagrams are equal iff they have the same number of in/outputs”
 
@@ -8362,9 +8362,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18M50 (Bimonoidal, skew-monoidal, duoidal categories), 18N10. arXiv math.CT. Level 4: research.
 
-**Definition.** An object I of a 2-category is bi-initial if, for every object A, there is a 1-morphism I → A and any two such 1-morphisms are joined by exactly one 2-cell, which is invertible. Equivalently, each hom-category Hom(I,A) is equivalent to the terminal category.
+**Definition.** An object I of a 2-category is bi-initial if each hom-category Hom(I,A) is equivalent to the terminal category. That is, every object A receives a 1-morphism from I, and exactly one 2-cell joins any two such 1-morphisms. This 2-cell is invertible.
 
-**Problem.** The groupoid of finite sets and bijections is the bi-initial symmetric rig category, just as ℕ is the initial commutative rig. Baez conjectured this, and Elgueta proved it in 2021.
+**Problem.** The groupoid of finite sets and bijections is bi-initial in the 2-category of symmetric rig categories, just as ℕ is the initial commutative rig (Elgueta). A symmetric rig category has two symmetric monoidal structures ⊕ and ⊗, with ⊗ distributing over ⊕ up to coherent isomorphism.
 
 **How the definition helps.** Rig functors out of finite sets are unique only up to a unique coherent isomorphism, and bi-initiality is exactly that kind of uniqueness (our own). Elgueta’s coherence theorem proves that finite sets and bijections have this property in the 2-category of symmetric rig categories (our own).
 
@@ -8380,9 +8380,9 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 18M60 (Operads (general)), 18N20, 18D15. arXiv math.CT. Level 4: research.
 
-**Definition.** In Kelly’s graph category for mixed variance, a graph pairs up the signed variables of a canonical map, and composing graphs joins the pairings end to end. If a closed loop appears, the composite is a distinguished basepoint with no meaning. A club for mixed variance assigns graphs compatibly with composition and never reaches that basepoint.
+**Definition.** In Kelly’s graph category for mixed variance, the graph of a canonical map pairs up its signed variables. Composing two graphs joins their pairings end to end, and if a closed loop appears, the composite is a basepoint with no meaning. A club for mixed variance assigns graphs compatibly with composition and never reaches that basepoint.
 
-**Problem.** Coherence, the question of which diagrams of canonical maps commute, can be described by a club for symmetric monoidal closed categories and similar structures with right adjoints. For compact closed categories it cannot.
+**Problem.** A club for mixed variance can describe coherence, the question of which diagrams of canonical maps commute, for symmetric monoidal closed categories. It cannot do this for compact closed categories.
 
 **How the definition helps.** In a compact closed category, a cup followed by a cap closes a loop, so the graph composite is the forbidden basepoint (our own). The loop is a genuine scalar, such as the dimension of a vector space, so it cannot be dropped (our own). For symmetric monoidal closed categories, Kelly’s cut-elimination theorem shows that loops never form (our own).
 
@@ -8398,11 +8398,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18M60 (Operads (general)), 18M05. arXiv math.CT. Level 4: research.
 
-**Definition.** A Feynman category is hereditary if every morphism, up to isomorphism, splits uniquely as a tensor product of morphisms that each have a single generating object as target. Formally, the functor Iso(M↓C)⊗ → Iso(M↓M) is an equivalence, where C is the generating groupoid and ⊗ is free symmetric monoidal completion.
+**Definition.** A Feynman category consists of a symmetric monoidal category M and a groupoid C of generating objects, subject to axioms. The hereditary axiom says that every morphism splits, uniquely up to isomorphism, as a tensor product of morphisms that each have one generating object as target. Formally, the functor Iso(M↓C)⊗ → Iso(M↓M) is an equivalence, where ⊗ is the free symmetric monoidal completion.
 
-**Problem.** Let E be a cocomplete symmetric monoidal category whose tensor preserves colimits in each variable. Restricting strong symmetric monoidal functors M → E to the generating groupoid has a left adjoint, and the algebras of the resulting monad are these functors, up to equivalence.
+**Problem.** Let E be a cocomplete symmetric monoidal category whose tensor preserves colimits in each variable. Restricting strong symmetric monoidal functors M → E to C has a left adjoint, and the algebras of the resulting monad correspond to these functors.
 
-**How the definition helps.** Because each morphism splits into one-output pieces, the left Kan extension of data on the generators is again strong monoidal, which gives the free functor (our own). The free-algebra and monadicity theorems for Feynman categories identify its algebras with the original monoidal functors (our own).
+**How the definition helps.** Each morphism splits into pieces with one output, so the left Kan extension of data on C is again strong monoidal (our own). This Kan extension is the left adjoint (our own). The free-algebra and monadicity theorems for Feynman categories identify its algebras with the original monoidal functors (our own).
 
 **nLab:** [Feynman category](https://ncatlab.org/nlab/show/Feynman+category). It says: “The condition of a pattern or that of being hereditary guarantees that there is a left adjoint free functor for the forgetful functor of restricting a monoidal functor from M to C.”
 
@@ -8416,17 +8416,17 @@
 
 *True by definition.* MSC 18M60 (Operads (general)), 18C15. arXiv math.CT, math.QA. Level 4: research.
 
-**Definition.** A set operad is a monoid for substitution of symmetric sequences of sets, where substitution plugs one inner operation into each input of an outer operation, up to relabelling. Substitution also acts on plain sets, by labelling inputs with elements, and this action respects substitution: (P∘Q)(X) ≅ P(Q(X)).
+**Definition.** A set operad is a symmetric sequence P of sets, with P(n) the operations with n inputs, that is a monoid for substitution. Substitution P∘Q plugs one operation of Q into each input of an operation of P, up to relabelling. For a set X, P(X) is the set of operations of P with inputs labelled by elements of X, up to relabelling.
 
-**Problem.** Every operad P in sets gives a monad X ↦ P(X) on sets, sending X to the operations of P with inputs labelled by elements of X, up to relabelling. Its algebras are exactly the sets on which the operad acts.
+**Problem.** Every set operad P gives a monad X ↦ P(X) on sets. Its algebras are exactly the sets on which the operad acts.
 
-**How the definition helps.** Because substitution acts on sets, the operad's unit and multiplication give maps X → P(X) and P(P(X)) → P(X), and the monoid laws become the monad laws. In our own unpacking, a monad algebra evaluates labelled operations, and its laws are the operad action laws.
+**How the definition helps.** Substitution acts on sets compatibly: (P∘Q)(X) ≅ P(Q(X)). So the unit and multiplication of the operad give maps X → P(X) and P(P(X)) → P(X), and the monoid laws become the monad laws. In our own unpacking, a monad algebra evaluates labelled operations, and its laws are the operad action laws.
 
 **nLab:** [operad](https://ncatlab.org/nlab/show/operad). It says: “the monoidal category (Psh(ℙ), ∘, I) acts on Set in such a way as to give an actegory structure, and therefore an operad or ∘-monoid gives rise to a monad on Set.”
 
 **Paper or page:** [A unified framework for notions of algebraic theory](https://arxiv.org/abs/1904.08541v2). It says: “The key observation is that each notion of algebraic theory can be identified with a monoidal category, in such a way that algebraic theories correspond to monoid objects therein.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Generalized multicategories are monoids in a double category
 
@@ -8434,11 +8434,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18M65 (Non-symmetric operads, multicategories, generalized multicategories), 18C15, 18N10. arXiv math.CT. Level 4: research.
 
-**Definition.** For a cartesian monad T on a category V with pullbacks, a T-multicategory is a monoid for composition of spans X ← R → TX, where R holds the operations, each with a source in TX and a target in X. In the double category of such spans, the vertical arrows are maps of V, so a monoid map includes an honest map of objects.
+**Definition.** Let T be a cartesian monad on a category V with pullbacks. A T-multicategory is a monoid for composition of spans X ← R → TX, where R holds operations with sources in TX and targets in X. The double category Span(V,T) has these spans as horizontal arrows and the maps of V as vertical arrows.
 
-**Problem.** In the double category of T-spans and maps of V, monoid homomorphisms between T-multicategories are exactly the correct functors in all examples, such as categories, multicategories and globular operads.
+**Problem.** Monoid homomorphisms in the double category Span(V,T) are exactly the usual functors between T-multicategories. This holds in the examples, such as categories, multicategories and globular operads.
 
-**How the definition helps.** A functor needs a map of objects, and the vertical arrows of the double category supply exactly that. In the bicategory of T-spans, the nearest monad morphisms, the colax ones, let the object part be an arbitrary span instead of a map of V. Virtual double categories (Cruttwell and Shulman) also cover symmetric multicategories.
+**How the definition helps.** A functor needs a map of objects, and the vertical arrows of the double category supply exactly that. In the bicategory of T-spans, a colax monad morphism has an arbitrary span as its object part, not a map of V.
 
 **nLab:** [generalized multicategory](https://ncatlab.org/nlab/show/generalized+multicategory). It says: “Thus, a better definition of T-multicategory is "a monoid in the double category Span(V,T)," since this definition recovers the correct morphisms immediately.”
 
@@ -8471,11 +8471,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18M80 (Species, Hopf monoids, operads in combinatorics), 20C30, 18M05. arXiv math.RT, math.CT. Level 4: research.
 
-**Definition.** An abstract Schur functor is an endofunctor given on every Cauchy-complete symmetric monoidal linear category C, which commutes up to coherent isomorphism with every strong symmetric monoidal linear functor G: C → D. Formally, it is a pseudonatural endotransformation of the forgetful 2-functor U from such categories to categories.
+**Definition.** An abstract Schur functor gives an endofunctor of every Cauchy complete symmetric monoidal linear category C, one with direct sums and split idempotents. These endofunctors commute, up to coherent isomorphism, with every symmetric monoidal linear functor G: C → D. Formally, it is a pseudonatural transformation from U to U, where U is the forgetful 2-functor from such categories to categories.
 
-**Problem.** Abstract Schur functors are equivalent to polynomial species. Composition of Schur functors, called plethysm, makes polynomial species an associative, unital monoidal category.
+**Problem.** Abstract Schur functors are equivalent to polynomial species, which are finite sums of finite-dimensional representations of the symmetric groups Sₙ. Composition of Schur functors, called plethysm, makes polynomial species a monoidal category.
 
-**How the definition helps.** Pseudonatural endotransformations of U compose like functors, so plethysm is composition and its associator, unitors and pentagon come for free, not from Young symmetrizers. U is represented by the Cauchy completion of the linearized permutation groupoid, so these transformations are polynomial species. This representability theorem is the real content, and the page only sketches it.
+**How the definition helps.** Pseudonatural transformations from U to U compose like functors, so plethysm is composition and its associator, unitors and pentagon come for free, not from Young symmetrizers. U is represented by the Cauchy completion of the linearized permutation groupoid, so these transformations are polynomial species. This representability theorem is the real content.
 
 **nLab:** [Schur functor](https://ncatlab.org/nlab/show/Schur+functor). It says: “the Schur functors S<sub>R</sub> are precisely those functors that are defined on all symmetric monoidal Cauchy complete linear C and that are pseudonatural with respect to change of base G: C → D!”
 
@@ -8489,9 +8489,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N10 (2-categories, bicategories, double categories), 18M10, 16E40. arXiv math.CT, math.KT. Level 4: research.
 
-**Definition.** A universal shadow of a bicategory B is a shadow, a trace-like functor on endomorphism 1-cells, through which every other shadow of B factors essentially uniquely. Precisely, it takes values in a category U such that, for every category D, composing with functors U → D gives an equivalence to D-valued shadows of B.
+**Definition.** A shadow on a bicategory B is a trace-like functor from the endomorphism 1-cells of B to a category. A universal shadow of B is a shadow through which every other shadow of B factors essentially uniquely. Precisely, if it has values in U, then composing with functors U → D gives an equivalence to the D-valued shadows of B.
 
-**Problem.** Morita invariance holds for the universal shadow on the free adjunction bicategory. Every known Morita invariance result for Hochschild homology and its variants is an immediate corollary.
+**Problem.** Morita invariance holds for the universal shadow on the free adjunction bicategory, the bicategory freely generated by one adjoint pair of 1-cells. Every known Morita invariance result for Hochschild homology and its variants is an immediate corollary.
 
 **How the definition helps.** Every shadow factors through the universal one, so a Morita invariance fact proved for the universal shadow passes to all shadows. The free adjunction bicategory suffices, because in our own explanation any adjunction in another bicategory is its image under a functor. The hard part is to compute the Hochschild homology of the free adjunction bicategory.
 
@@ -8507,11 +8507,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18N10 (2-categories, bicategories, double categories). arXiv math.CT, math.DG. Level 4: research.
 
-**Definition.** A coherent Lie 2-group is a smooth monoidal groupoid whose group laws hold only up to specified isomorphisms (associator, unitors and chosen weak inverses) that satisfy the pentagon, triangle and adjunction identities. Such laws can be transported across any smooth equivalence of groupoids, which strict laws cannot (our own).
+**Definition.** A coherent Lie 2-group is a smooth groupoid with a multiplication whose group laws hold only up to specified isomorphisms. These isomorphisms are an associator, unitors and chosen weak inverses, and they satisfy the pentagon, triangle and adjunction identities. In a strict Lie 2-group the group laws hold exactly (our own).
 
-**Problem.** For compact, simple, simply connected G, the string group String(G), its 3-connected cover, has a coherent Lie 2-group model whose arrows starting at the unit form the basic circle extension of the free loop group. No strict Lie 2-group model has this source fibre.
+**Problem.** Let G be a compact, simple, simply connected Lie group, with 3-connected cover String(G) and L̂G the basic circle extension of its free loop group. Some coherent Lie 2-group model of String(G), but no strict one, has L̂G as the arrows that start at the unit.
 
-**How the definition helps.** Coherent laws survive transport across a smooth equivalence, so a known model can be moved onto a groupoid with this source fibre (our own). The cited obstruction shows that no strict model has the same source fibre.
+**How the definition helps.** Coherent laws survive transport across a smooth equivalence of groupoids, and strict laws do not (our own). So a known model can be moved onto a groupoid with this source fibre (our own). The cited obstruction shows that no strict model has the same source fibre.
 
 **Paper or page:** [Quasi-periodic paths and a string 2-group model from the free loop group](https://arxiv.org/abs/1702.01514v2). It says: “there does not exist a strict Lie 2-group model for the string group of G that has L̂G as source-fibre.”
 
@@ -8526,11 +8526,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N10 (2-categories, bicategories, double categories), 18N15, 18A40. arXiv math.CT. Level 4: research.
 
-**Definition.** For a 2-monad T and strict algebras a: TA → A and b: TB → B, a lax morphism f: A → B carries a 2-cell b·Tf ⇒ f·a, and a colax morphism carries one in the opposite direction, each satisfying the unit and multiplication axioms. The double category T-Alg has lax morphisms as horizontal arrows, colax morphisms as vertical arrows, and squares compatible with both comparisons.
+**Definition.** Let T be a 2-monad, with strict algebras a: TA → A and b: TB → B. A lax morphism is a map f: A → B with a coherent 2-cell b·Tf ⇒ f·a, and a colax morphism has the 2-cell reversed. The double category T-Alg has lax morphisms as horizontal arrows, colax morphisms as vertical arrows, and squares compatible with both 2-cells.
 
-**Problem.** Kelly's doctrinal adjunction says that, for an adjunction f ⊣ u of T-algebras, lax structures on u correspond by mates to colax structures on f. In T-Alg, this says that the forgetful double functor creates conjunctions.
+**Problem.** (Kelly) For an adjunction f ⊣ u between the underlying objects of T-algebras, lax structures on u correspond by mates to colax structures on f. In T-Alg, this says that the forgetful double functor creates conjunctions, which are the adjunctions between a horizontal and a vertical arrow.
 
-**How the definition helps.** A conjunction pairs a horizontal arrow with a vertical one, so it can hold a lax u and a colax f at once. In 2-category terms, the statement mixes morphisms from two different 2-categories. The mate calculus still does the work; the double category gives it a clean statement.
+**How the definition helps.** A conjunction pairs a horizontal arrow with a vertical one, so it can hold a lax u and a colax f at once. In 2-category terms, the statement mixes morphisms from two different 2-categories. The mate calculus still does the work, and the double category gives it a clean statement.
 
 **nLab:** [doctrinal adjunction](https://ncatlab.org/nlab/show/doctrinal+adjunction), [monoidal adjunction](https://ncatlab.org/nlab/show/monoidal+adjunction). It says: “Doctrinal adjunction can be stated cleanly in terms of double categories.”
 
@@ -8545,9 +8545,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 18N10 (2-categories, bicategories, double categories), 18N15, 18D20. arXiv math.CT. Level 4: research.
 
-**Definition.** An enhanced 2-category, or 𝓕-category, is a 2-category whose 1-morphisms (the loose ones) include a chosen class of tight ones, with the same 2-cells between both kinds. Formally, it is a category enriched in the category 𝓕 of full embeddings of categories.
+**Definition.** An enhanced 2-category, or 𝓕-category, is a 2-category with a chosen class of 1-morphisms called tight, closed under composition and containing the identities. All 1-morphisms are called loose, and the 2-cells are the same between both kinds. Formally, it is a category enriched in the category 𝓕 of full embeddings of categories.
 
-**Problem.** For a 2-monad, the forgetful functors from the 𝓕-categories of algebras with strict, pseudo, lax or colax morphisms create a class of 𝓕-weighted limits, the rigged limits (Lack and Shulman).
+**Problem.** For a 2-monad T, take an 𝓕-category of T-algebras whose tight morphisms are strict and whose loose morphisms are pseudo, lax or colax. Its forgetful functor creates a class of 𝓕-weighted limits, called the rigged limits (Lack and Shulman).
 
 **How the definition helps.** Tight morphisms let a limit record which of its projections are strict and that they jointly detect strictness. A plain 2-category of algebras and lax morphisms cannot express this. The 2-monad theory that proves creation is still needed.
 
@@ -8563,11 +8563,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N10 (2-categories, bicategories, double categories), 18A30, 18D20. arXiv math.CT. Level 4: research.
 
-**Definition.** A weight Φ is flexible if it is a strict retract of QΦ, the weight whose strict maps out of it are the pseudonatural maps out of Φ; that is, the canonical map q: QΦ → Φ has a strict section. A flexible limit is a strict 2-limit with a flexible weight.
+**Definition.** For a weight Φ, let QΦ be the weight whose strict maps out are the pseudonatural maps out of Φ. The weight Φ is flexible if the canonical map QΦ → Φ has a strict section, so that Φ is a strict retract of QΦ. A flexible limit is a strict 2-limit with a flexible weight.
 
-**Problem.** A strict 2-category with all flexible limits has all bilimits. An example is the 2-category of algebras for a 2-monad with pseudo morphisms, which lacks many strict 2-limits.
+**Problem.** A strict 2-category with all flexible limits has all bilimits, the limits whose universal property holds only up to equivalence. An example is the 2-category of algebras for a 2-monad with pseudo morphisms, which lacks many strict 2-limits.
 
-**How the definition helps.** A flexible weight is a retract of QΦ, so its strict limit is equivalent to the pseudo-limit and is a bilimit (our own). Strict pseudo-limits are flexible, and every bilimit can be computed as one (Bird, Kelly, Power, Street). The class includes PIE-limits (products, inserters, equifiers), and 2-monad algebras with pseudo morphisms have every flexible limit the base has (our own).
+**How the definition helps.** The limit weighted by QΦ is the pseudo-limit weighted by Φ, and QΦ is flexible, so all pseudo-limits are flexible limits. Every pseudo-limit is a bilimit, so a 2-category with flexible limits has all bilimits (Bird, Kelly, Power, Street). The class of flexible limits includes PIE-limits (products, inserters, equifiers), and 2-monad algebras with pseudo morphisms have every flexible limit the base has (our own).
 
 **nLab:** [flexible limit](https://ncatlab.org/nlab/show/flexible+limit). It says: “Furthermore, all PIE-limits and therefore all strict pseudo-limits are flexible; thus any strict 2-category which admits all flexible limits also admits all 2-limits.”
 
@@ -8581,11 +8581,11 @@
 
 *True by definition. Confidence: medium.* MSC 18N10 (2-categories, bicategories, double categories), 18A40, 18D20. arXiv math.CT. Level 4: research.
 
-**Definition.** A lax 𝓕-adjunction is a lax adjunction between 𝓕-functors whose unit and counit have tight components and whose naturality 2-cells are invertible on tight arrows, lax only on loose ones. Its triangle comparisons are invertible.
+**Definition.** A lax 𝓕-adjunction is a lax adjunction between functors of 𝓕-categories, which are 2-categories with a chosen class of tight 1-morphisms. Its unit and counit have tight components, and their naturality 2-cells are invertible on tight arrows and only lax on the others. Its triangle comparisons are invertible.
 
 **Problem.** Two lax 𝓕-right adjoints of the same functor are equivalent.
 
-**How the definition helps.** The comparisons between two right adjoints compose one unit with the other counit (our own). Their composites reduce to identities by the triangle comparisons, because the naturality cells needed sit at the tight unit and counit components, where they are invertible (our own).
+**How the definition helps.** The comparisons between two right adjoints compose one unit with the other counit (our own). The naturality 2-cells that this needs sit at the tight components of the unit and counit, where they are invertible (our own). So the invertible triangle comparisons reduce both composites to identities up to isomorphism (our own).
 
 **nLab:** [lax F-adjunction](https://ncatlab.org/nlab/show/lax+F-adjunction). It says: “The following theorem seems to fail for 2-adjunctions involving lax transformations; the fact that it holds for lax 𝓕-adjunctions thus means that they are significantly better-behaved and more interesting.”
 
@@ -8617,9 +8617,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 18N20 (Tricategories, weak n-categories, coherence, semi-strictification). arXiv math.CT. Level 4: research.
 
-**Definition.** A Gray-category is a 3-category that is strict except for interchange: two 2-cells side by side slide past each other only up to a coherent isomorphism. Formally, it is a category enriched in strict 2-categories with the Gray tensor product.
+**Definition.** A Gray-category is a 3-category that is strict except for the interchange law. Two 2-cells side by side slide past each other only up to a coherent isomorphism. Formally, it is a category enriched in strict 2-categories with the Gray tensor product.
 
-**Problem.** Every tricategory is equivalent to a Gray-category (Gordon, Power and Street). Not every tricategory is equivalent to a strict 3-category.
+**Problem.** Every tricategory, the fully weak kind of 3-category, is equivalent to a Gray-category (Gordon, Power and Street). Not every tricategory is equivalent to a strict 3-category.
 
 **How the definition helps.** The interchange isomorphism keeps exactly the data that a braiding needs, so Gray-categories can hold tricategories that strict 3-categories cannot (our own). A nonsymmetric braided monoidal category gives a doubly degenerate tricategory that is not equivalent to a strict 3-category. The coherence theorem of Gordon, Power and Street proves that Gray-categories suffice (our own).
 
@@ -8635,9 +8635,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 18N30 (Strict omega-categories, computads, polygraphs), 18N50. arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** A stratified simplicial set marks some positive-dimensional simplices as thin, including every degenerate one, so that thin simplices stand for composites and identities. It is strict complicial if every complicial horn has exactly one thin filler and the complicial thinness extension conditions hold.
+**Definition.** A stratified simplicial set marks some positive-dimensional simplices as thin, including every degenerate one, so that thin simplices stand for composites and identities. A strict complicial set is a stratified simplicial set in which every horn of a certain admissible kind has exactly one thin filler. It also satisfies thinness extension conditions that we omit.
 
-**Problem.** The nerves of strict ω-categories are exactly the complicial sets. This is the Street–Roberts conjecture, proved by Verity.
+**Problem.** The nerves of strict ω-categories are exactly the strict complicial sets. This is the Street–Roberts conjecture, proved by Verity.
 
 **How the definition helps.** Thin simplices record which simplices are composites, and unique fillers make composition single-valued, as in a strict ω-category (our own). A plain simplicial set cannot tell composites from other simplices. The real work is in Verity's long proof.
 
@@ -8653,7 +8653,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18A32. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** A cylindrical premodel category has a functorial cylinder, with a right adjoint, that respects the cofibrations C and anodyne cofibrations AC. Its pushout product with the boundary inclusion preserves C and AC, and its pushout product with either end inclusion sends every map in C into AC.
+**Definition.** A premodel category has two weak factorization systems (C, AF) and (AC, F) with AC ⊆ C, the cofibrations and anodyne cofibrations. It is cylindrical if it has a functorial cylinder with a right adjoint whose pushout products with the boundary inclusion preserve C and AC. Also, its pushout product with either end inclusion sends every map in C into AC.
 
 **Problem.** A premodel category is a model category exactly when W = AF ∘ AC satisfies 2-out-of-3. This needs three conditions in general, but two in a cylindrical premodel category (Cavallo and Sattler).
 
@@ -8672,9 +8672,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18N50, 18C15. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** An algebraic fibrant object is an object X with chosen fillers: for every generating acyclic cofibration j: A → B and every map A → X, a chosen extension B → X. Its morphisms preserve the chosen extensions.
+**Definition.** An algebraic fibrant object of a model category is an object X with chosen fillers. For every generating acyclic cofibration j: A → B and every map A → X, it has a chosen extension B → X along j. Morphisms of algebraic fibrant objects preserve the chosen extensions.
 
-**Problem.** Let C be cofibrantly generated, with monomorphic acyclic cofibrations and generating acyclic cofibrations having finitely presentable domains. Algebraic fibrant objects form a complete and cocomplete model category Quillen equivalent to C, and every object is fibrant.
+**Problem.** Let C be a cofibrantly generated model category whose acyclic cofibrations are monomorphisms and whose generating acyclic cofibrations have finitely presentable domains. Its algebraic fibrant objects form a model category that is Quillen equivalent to C and in which every object is fibrant (Nikolaus).
 
 **How the definition helps.** Chosen extensions make algebraic fibrant objects the algebras of a monad, so free algebraic fibrant replacements exist (our own). Nikolaus’s transfer theorem gives the model structure and the Quillen equivalence. Every object is fibrant because its chosen extensions solve the lifting problems against the generators (our own).
 
@@ -8690,11 +8690,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 55U35. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** A basic localizer is a class W of functors between small categories given only by closure rules: it contains identities, satisfies two-out-of-three, and contains every i with a retraction r (ri = id) such that ir ∈ W. It contains A → 1 when A has a terminal object, and it contains a functor A → B over C whenever every induced A/c → B/c is in W.
+**Definition.** A basic localizer is a class W of functors between small categories that satisfies closure rules. It contains identities, satisfies two-out-of-three, and contains every i that has a retraction r, with ri = id, such that ir ∈ W. It contains A → 1 if A has a terminal object, and A → B over C if every A/c → B/c is in W.
 
 **Problem.** The smallest basic localizer is the class of functors whose nerve is a weak homotopy equivalence. Grothendieck conjectured this, and Cisinski proved it.
 
-**How the definition helps.** The definition lists only closure rules, so any intersection of basic localizers is one, and a smallest one exists. The last rule is a form of Quillen's Theorem A, so facts such as 'every functor with an adjoint is in W' follow in a few lines. Identifying the smallest one with nerve weak equivalences is a real theorem.
+**How the definition helps.** The definition lists only closure rules, so any intersection of basic localizers is one, and a smallest one exists. Functors whose nerve is a weak homotopy equivalence satisfy every rule, the last one by Quillen's Theorem A, so they contain the smallest basic localizer (our own). Cisinski proved the reverse inclusion, which is a real theorem.
 
 **nLab:** [basic localizer](https://ncatlab.org/nlab/show/basic+localizer). It says: “Since the definition consists merely of closure conditions, the intersection of any family of basic localizers is again a basic localizer. It follows that there is a unique smallest basic localizer.”
 
@@ -8728,11 +8728,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18A40. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** A lax square of small categories, with a natural transformation vf ⇒ gu, is homotopy exact if its Beck–Chevalley comparison between the two ways to restrict and Kan extend is invertible in every derivator.
+**Definition.** A lax square of small categories has functors f: A → B, u: A → C, v: B → D, g: C → D and a transformation vf ⇒ gu. It induces a comparison map between the two ways to restrict and then Kan extend, called the Beck–Chevalley map. The square is homotopy exact if this map is invertible in every derivator, an axiomatic setting for homotopy Kan extensions.
 
-**Problem.** A lax square f: A → B, u: A → C, v: B → D, g: C → D is homotopy exact exactly when, for all b ∈ B and c ∈ C, each comparison (b/A/c) → Hom<sub>D</sub>(vb,gc) to the discrete target induces a weak equivalence of nerves.
+**Problem.** A lax square is homotopy exact exactly when each functor (b/A/c) → Hom<sub>D</sub>(vb,gc), for b in B and c in C, is a weak equivalence of nerves. Here (b/A/c) is the category of objects a with maps b → fa and ua → c, and the target is a discrete category.
 
-**How the definition helps.** Derivators compute Kan extensions pointwise, so the comparison reduces to homotopy colimits over categories of factorizations (our own). Cisinski’s theorem says it is invertible exactly when each factorization category over an arrow vb → gc has weakly contractible nerve, and these are the fibres over the discrete target (our own).
+**How the definition helps.** Derivators compute Kan extensions pointwise, so the Beck–Chevalley map reduces to homotopy colimits over the categories (b/A/c) (our own). Cisinski’s theorem says that the map is invertible exactly when each fibre of (b/A/c) over an arrow vb → gc has weakly contractible nerve (our own). A functor to a discrete category is a weak equivalence of nerves exactly when all its fibres are weakly contractible (our own).
 
 **nLab:** [exact square](https://ncatlab.org/nlab/show/exact+square), [derivator](https://ncatlab.org/nlab/show/derivator), [homotopy exact square](https://ncatlab.org/nlab/show/homotopy+exact+square). It says: “The notion of derivator is essentially designed exactly so that this argument works, up until the last step”
 
@@ -8746,7 +8746,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18N60, 55U35. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** A derivator is a homotopy category that remembers diagram categories: a strict 2-functor Catᵒᵖ → CAT whose restriction functors all have both adjoints, the homotopy Kan extensions, computed pointwise by comma categories. It also sends disjoint unions to products up to equivalence, and evaluations at objects jointly detect isomorphisms.
+**Definition.** A derivator is a strict 2-functor Catᵒᵖ → CAT that sends each small category to a homotopy category of diagrams of that shape. Its restriction functors all have both adjoints, the homotopy Kan extensions, which are computed pointwise by comma categories. It also sends disjoint unions to products up to equivalence, and evaluations at objects jointly detect isomorphisms.
 
 **Problem.** The free derivator under homotopy colimits on the terminal category is the derivator of simplicial sets (Cisinski). So homotopy types act on every derivator.
 
@@ -8765,9 +8765,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 17B70. arXiv math.AT, math.RA. Level 4: research.
 
-**Definition.** A predifferential on a complete filtered module M, one with M ≅ limₚ M/FᵖM, is a filtration-preserving degree −1 map d with d²(FᵖM) ⊆ Fᵖ⁺¹M for every p, so that d squares to zero on the associated graded. A filtered map commuting with d is a graded weak equivalence if it is a quasi-isomorphism on every associated graded piece.
+**Definition.** A filtered module M is complete if M ≅ limₚ M/FᵖM. A predifferential on M is a map d of degree −1 that preserves the filtration and has d²(FᵖM) ⊆ Fᵖ⁺¹M for every p. A filtered map commuting with d is a graded weak equivalence if it is a quasi-isomorphism on every associated graded piece.
 
-**Problem.** Filtered complete modules, with weak equivalences detected on the associated graded, give curved algebras a homotopy theory with resolutions. In it, André-Quillen cohomology of curved algebras can be defined and computed.
+**Problem.** Complete filtered modules with a predifferential, with the graded weak equivalences, give curved algebras a homotopy theory with resolutions. In it, André–Quillen cohomology of curved algebras can be defined and computed.
 
 **How the definition helps.** Curved algebras have d² ≠ 0, so homology and quasi-isomorphism make no sense, but on the associated graded d² = 0 and homology exists. The hard part is the theory of curved operads that are not augmented, with bar and cobar constructions and Koszul duality.
 
@@ -8783,11 +8783,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 55U35. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** A generalized Reedy category has degrees in ℕ and two wide subcategories R₊ and R₋ whose common arrows are exactly the isomorphisms, which keep degree. Noninvertible arrows of R₊ raise degree, those of R₋ lower it, and every arrow factors as an R₋ arrow then an R₊ arrow, uniquely up to isomorphism. Isomorphisms act freely on lowering maps: if θ is invertible, f ∈ R₋ and θf = f, then θ = id.
+**Definition.** A generalized Reedy category has degrees in ℕ and two wide subcategories R₊ and R₋ whose common arrows are exactly the isomorphisms, which keep degree. Their other arrows raise and lower degree respectively, and each arrow factors as an R₋ arrow then an R₊ arrow, uniquely up to isomorphism. Isomorphisms act freely on lowering maps: if θ is invertible, f ∈ R₋ and θf = f, then θ = id.
 
 **Problem.** For a small generalized Reedy category R and an R-projective model category M, diagrams R → M carry the generalized Reedy model structure. Examples of indexing categories include Segal’s Γ, Connes’ Λ and the tree category Ω.
 
-**How the definition helps.** Allowing isomorphisms admits Γ, Λ and Ω, while the factorizations still build diagrams degree by degree from latching and matching objects with group actions (Berger and Moerdijk). The free-action condition is used in exactly one lemma, about matching objects. An ordinary Reedy category has no isomorphisms other than identities, so Γ, Λ and Ω do not fit it.
+**How the definition helps.** The factorizations still build diagrams degree by degree from latching and matching objects, which now carry actions of the automorphism groups (Berger and Moerdijk). The free-action condition is used in exactly one lemma, about matching objects. An ordinary Reedy category has no isomorphisms other than identities, so Γ, Λ and Ω do not fit it.
 
 **nLab:** [generalized Reedy category](https://ncatlab.org/nlab/show/generalized+Reedy+category), [generalized Reedy model structure](https://ncatlab.org/nlab/show/generalized+Reedy+model+structure). It says: “The notion of generalized Reedy category lifts this restriction, while maintaining the truth of the main theorem about Reedy categories: the existence of the Reedy model structure.”
 
@@ -8801,7 +8801,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18N60, 55U35. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** The ∞-category S of spaces is the free cocompletion of a point: for every cocomplete ∞-category D, evaluating at the point gives an equivalence Funᴸ(S,D) ≃ D, where Funᴸ means colimit-preserving functors.
+**Definition.** The ∞-category S of spaces is the free cocompletion of a point. This means that for every cocomplete ∞-category D, evaluation at the point is an equivalence Funᴸ(S,D) ≃ D. Here Funᴸ(S,D) is the ∞-category of colimit-preserving functors.
 
 **Problem.** Every self-equivalence of the ∞-category of spaces is naturally equivalent to the identity, whose space of natural automorphisms is contractible.
 
@@ -8820,7 +8820,7 @@
 
 *True by definition.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18A25. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** A Reedy category R is elegant if, in every presheaf of sets on R, each element is a degeneracy of a nondegenerate element in exactly one way: one degree-lowering arrow and one nondegenerate element.
+**Definition.** A Reedy category R is elegant if, in every presheaf of sets on R, each element is a degeneracy of a nondegenerate element in exactly one way. That is, each element is the image of a unique nondegenerate element under a unique degree-lowering arrow.
 
 **Problem.** For an elegant Reedy category R, the Reedy and injective model structures on presheaves over R coincide. This holds for values in simplicial sets, or in any Cisinski model category.
 
@@ -8874,7 +8874,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18G80, 55U35. arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** A derivator is stable if it is pointed, with a zero object, and every coherent square is a homotopy pullback exactly when it is a homotopy pushout.
+**Definition.** A derivator is a system of homotopy categories D(X) of diagrams of every shape X, with homotopy Kan extensions between them (our own). It is stable if it has a zero object and a coherent square is a homotopy pullback exactly when it is a homotopy pushout.
 
 **Problem.** For a strong stable derivator D, each diagram category D(X) is canonically triangulated. Suspension is an equivalence, and coherent arrows have cones given by homotopy pushouts.
 
@@ -8892,9 +8892,9 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18C40, 18M05. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** The commutative monoid axiom says that symmetric powers of trivial cofibrations are trivial cofibrations: h□ⁿ/Σₙ is one for every trivial cofibration h and n ≥ 1 (our own). Here h□ⁿ is the n-fold pushout product of h, and Σₙ permutes its factors.
+**Definition.** The commutative monoid axiom on a symmetric monoidal model category says that symmetric powers of trivial cofibrations are trivial cofibrations. That is, h□ⁿ/Σₙ is a trivial cofibration for every trivial cofibration h and every n ≥ 1 (our own). Here h□ⁿ is the n-fold pushout product of h, and Σₙ permutes its factors.
 
-**Problem.** Let C be a cofibrantly generated symmetric monoidal model category with the monoid and commutative monoid axioms and the smallness needed for transfer along the free commutative monoid functor. Then commutative monoids in C carry the transferred model structure.
+**Problem.** Let C be a cofibrantly generated symmetric monoidal model category that satisfies the monoid axiom, the commutative monoid axiom and a smallness condition. Then commutative monoids in C carry a model structure whose weak equivalences and fibrations are those of C.
 
 **How the definition helps.** White’s filtration of free commutative monoid cell attachments has the symmetric powers h□ⁿ/Σₙ as its pieces, and the axiom makes them trivial cofibrations (our own). The monoid axiom then makes the attachments weak equivalences (our own). In unbounded chain complexes over a positive-characteristic field, a free commutative algebra on a contractible disk can have extra homology (our own).
 
@@ -8910,11 +8910,11 @@
 
 *True by definition.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18N50. arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** A weak factorization system (L,R) has the Frobenius property if L is stable under pullback along R: pulling back any map in L along any map in R gives a map in L. In a model category, it is applied to trivial cofibrations and fibrations.
+**Definition.** A weak factorization system (L,R) has the Frobenius property if pulling back any map in L along any map in R gives a map in L. In a model category, it is applied with L the trivial cofibrations and R the fibrations.
 
-**Problem.** The Quillen model structure for Kan complexes is right proper. Through the Frobenius condition, this follows without topological realization or minimal fibrations (Gambino and Sattler).
+**Problem.** The Quillen model structure on simplicial sets is right proper: the pullback of a weak equivalence along a fibration is a weak equivalence. Through the Frobenius property, this follows without topological realization or minimal fibrations (Gambino and Sattler).
 
-**How the definition helps.** Both halves of a weak equivalence, factored as a trivial cofibration then a trivial fibration, survive pullback along a fibration, so right properness follows (our own). Trivial fibrations are always stable under pullback, and the Frobenius property keeps the trivial cofibration. Gambino and Sattler obtain the Frobenius property from uniform fibrations.
+**How the definition helps.** Factor a weak equivalence as a trivial cofibration followed by a trivial fibration, and pull both back along a fibration (our own). Trivial fibrations are always stable under pullback, and the Frobenius property keeps the trivial cofibration. So the pullback is again a weak equivalence (our own). Gambino and Sattler obtain the Frobenius property from uniform fibrations.
 
 **Paper or page:** [The Frobenius Condition, Right Properness, and Uniform Fibrations](https://arxiv.org/abs/1510.00669), [A short proof of the Frobenius property for generic fibrations](https://arxiv.org/abs/2402.04227). It says: “we obtain a new proof that the Quillen model structure for Kan complexes is right proper, avoiding entirely the use of topological realization and minimal fibrations”
 
@@ -8929,9 +8929,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18M05, 55P43. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** The monoid axiom says that trivial cofibrations stay weak equivalences after tensoring with any object and gluing: every transfinite composite of pushouts of maps h⊗X, with h a trivial cofibration and X any object, is a weak equivalence.
+**Definition.** The monoid axiom on a monoidal model category says that trivial cofibrations stay weak equivalences after tensoring with any object and gluing. Precisely, take maps h⊗X with h a trivial cofibration and X any object. Every transfinite composite of pushouts of such maps must be a weak equivalence.
 
-**Problem.** Let a monoidal model category be cofibrantly generated, have all objects small, and satisfy the monoid axiom. Then monoids in it carry the transferred model structure (Schwede and Shipley).
+**Problem.** Let a monoidal model category be cofibrantly generated, have all objects small, and satisfy the monoid axiom. Then monoids in it carry a model structure whose weak equivalences and fibrations are those of the underlying maps (Schwede and Shipley).
 
 **How the definition helps.** Free monoid cell attachments are filtered with stages built from maps h⊗X, so the monoid axiom makes them weak equivalences (our own). The transfer theorem of Schwede and Shipley uses this to give the model structure (our own).
 
@@ -8947,11 +8947,11 @@
 
 *True by definition.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 55U10. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** The mapping-space axiom of a simplicial model category says that for every cofibration X → Y and fibration A → B, the map Map(Y,A) → Map(X,A) ×<sub>Map(X,B)</sub> Map(Y,B) is a Kan fibration, trivial if either input is trivial.
+**Definition.** A simplicial model category has a simplicial set Map(X,A) of maps between any two objects and satisfies the mapping-space axiom. For a cofibration X → Y and a fibration A → B, consider the map Map(Y,A) → Map(X,A) ×<sub>Map(X,B)</sub> Map(Y,B). The axiom says that this map is a Kan fibration, and a trivial one if the cofibration or the fibration is trivial.
 
-**Problem.** From a cofibrant object X, one with ∅ → X a cofibration, to a fibrant object A, one with A → 1 a fibration, the simplicial set of maps is a Kan complex.
+**Problem.** Let X be cofibrant, meaning ∅ → X is a cofibration, and A fibrant, meaning A → 1 is a fibration. Then the simplicial set Map(X,A) is a Kan complex.
 
-**How the definition helps.** Take the cofibration ∅ → X and the fibration A → 1 (our own). Their comparison is Map(X,A) → ∗, since maps out of the initial object or into the terminal object form a point (our own). This is precisely the Kan condition.
+**How the definition helps.** Apply the axiom to the cofibration ∅ → X and the fibration A → 1 (our own). The map of the axiom is then Map(X,A) → ∗, since maps out of the initial object or into the terminal object form a point (our own). The axiom makes it a Kan fibration, which says that Map(X,A) is a Kan complex.
 
 **nLab:** [simplicial model category](https://ncatlab.org/nlab/show/simplicial+model+category). It says: “If X ∈ 𝒞 is cofibrant and A ∈ 𝒞 is fibrant, then 𝒞(X,A) is fibrant in sSet, hence is a Kan complex.”
 
@@ -8983,9 +8983,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N50 (Simplicial sets, simplicial objects), 55U10. arXiv math.AT. Level 4: research.
 
-**Definition.** A bisimplicial set X satisfies the π∗-Kan condition if, for each n ≥ 1, the homotopy groups πₙ(\|Xₘ,•\|,b) at all basepoints b ∈ Xₘ,₀ form a simplicial set in m that is a Kan fibration over the simplicial set of basepoints.
+**Definition.** Let X be a bisimplicial set, and fix n ≥ 1. As m varies, the homotopy groups πₙ(\|Xₘ,•\|,b) at all basepoints b ∈ Xₘ,₀ form a simplicial set over the simplicial set of basepoints. The bisimplicial set X satisfies the π∗-Kan condition if this map is a Kan fibration for every n ≥ 1.
 
-**Problem.** Let f: X → Y be a map of bisimplicial sets satisfying the π∗-Kan condition, with π₀(f) a Kan fibration of simplicial sets. Derived realization preserves levelwise homotopy pullback squares along f.
+**Problem.** Let f: X → Y be a map of bisimplicial sets that both satisfy the π∗-Kan condition, with π₀(f) a Kan fibration of simplicial sets. Then realization turns every levelwise homotopy pullback square along f into a homotopy pullback square.
 
 **How the definition helps.** The condition packages homotopy groups at varying basepoints into fibrations in the remaining simplicial direction (our own). With the component fibration, the Bousfield–Friedlander homotopy pullback theorem gives the realization result (our own).
 
@@ -9001,7 +9001,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N50 (Simplicial sets, simplicial objects), 18G45, 18G50. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** A simplicial T-complex is a simplicial set with some positive-dimensional simplices marked thin, including every degenerate one, in which every horn has exactly one thin filler. Also, if a thin simplex of dimension at least two has all faces but one thin, the last face is thin.
+**Definition.** A simplicial T-complex is a simplicial set with some simplices of positive dimension marked thin, including every degenerate one. Every horn has exactly one thin filler. Also, if a thin simplex of dimension at least two has all faces but one thin, the last face is thin.
 
 **Problem.** Ashley's theorem, which Dakin conjectured, says that simplicial T-complexes are equivalent to crossed complexes. A crossed complex is an algebraic object: a sequence of groups and groupoids with boundary maps and actions, a nonabelian kind of chain complex.
 
@@ -9019,9 +9019,9 @@
 
 *Rules out counterexamples.* MSC 18N55 (Localizations (e.g., simplicial localization, Bousfield localization)), 18N60, 18F10. arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** A topological localization of a presheaf ∞-category is a reflective localization generated by a set of monomorphisms whose reflector preserves finite limits.
+**Definition.** A reflective localization inverts a class of maps by a functor, the reflector, that has a fully faithful right adjoint. A topological localization of a presheaf ∞-category is a reflective localization generated by a set of monomorphisms whose reflector preserves finite limits.
 
-**Problem.** Topological localizations of ∞-presheaves on C correspond exactly to Grothendieck topologies on C. The class of maps that they invert is stable under pullback.
+**Problem.** The class of maps that a topological localization inverts is stable under pullback. Topological localizations of ∞-presheaves on C correspond exactly to Grothendieck topologies on C.
 
 **How the definition helps.** The reflector preserves pullbacks, so pulling back an inverted map gives another inverted map (our own). Without left exactness this fails: localizing spaces at ∗ → ∗ ⊔ ∗ gives propositional truncation, which does not preserve the empty pullback of the two point inclusions (our own). Lurie’s classification identifies topological localizations with Grothendieck topologies (our own).
 
@@ -9037,11 +9037,11 @@
 
 *True by definition. Confidence: medium.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 55P55. arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** An (∞,1)-topos H is ∞-connected if its constant-sheaf functor LConst: ∞Grpd → H is fully faithful, so constant sheaves have the same mapping spaces as the ∞-groupoids they come from.
+**Definition.** An (∞,1)-topos H is ∞-connected if its constant-sheaf functor LConst from ∞-groupoids to H is fully faithful. So constant sheaves have the same mapping spaces as the ∞-groupoids they come from.
 
-**Problem.** An ∞-connected (∞,1)-topos has the shape of the point.
+**Problem.** An ∞-connected (∞,1)-topos H has the shape of the point. That is, the functor K ↦ Γ(LConst K) on ∞-groupoids is equivalent to the identity, where Γ is the right adjoint of LConst (our own).
 
-**How the definition helps.** Full faithfulness makes the adjunction unit K → Γ(LConst K) an equivalence for every space K (our own). The shape pro-space represents the functor K ↦ Γ(LConst K), which is therefore equivalent to K ↦ Map(∗,K) (our own). Hence the point represents the shape (our own).
+**How the definition helps.** Full faithfulness makes the adjunction unit K → Γ(LConst K) an equivalence for every ∞-groupoid K (our own). The shape of H is the pro-space that represents the functor K ↦ Γ(LConst K) (our own). This functor is therefore equivalent to K ↦ Map(∗,K), which the point represents (our own).
 
 **nLab:** [infinity-connected (infinity,1)-topos](https://ncatlab.org/nlab/show/infinity-connected+%28infinity%2C1%29-topos). It says: “An ∞-connected (∞,1)-topos has the shape of the point, in the sense of shape of an (∞,1)-topos.”
 
@@ -9055,11 +9055,11 @@
 
 *True by definition. Confidence: medium.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 55U35. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** In an ∞-topos, call a map n-connected if every square from it to an n-truncated map, one whose fibers have no homotopy above degree n, has a contractible space of diagonal fillers.
+**Definition.** In an ∞-topos, a map is n-truncated if its fibers have no homotopy above degree n. A map is n-connected if every commutative square from it to an n-truncated map has a contractible space of diagonal fillers.
 
 **Problem.** For n ≥ 0, a pushout of an n-connected map in an ∞-topos is n-connected.
 
-**How the definition helps.** A square from a pushout of f to a map g gives a square from f to g, and the pushout property identifies their spaces of fillers, so the filler test passes to the pushout (our own explanation). In spaces, the other definition asks for nonempty, path-connected homotopy fibers with vanishing homotopy groups through degree n. Proving that this agrees with orthogonality is the real work.
+**How the definition helps.** A square from a pushout of f to a map g restricts to a square from f to g (our own explanation). The pushout property identifies the spaces of fillers of the two squares, so the filler test passes to the pushout (our own explanation). In spaces, the other definition asks for nonempty, path-connected homotopy fibers with vanishing homotopy groups through degree n. Proving that this agrees with orthogonality is the real work.
 
 **nLab:** [n-truncated object of an (infinity,1)-category](https://ncatlab.org/nlab/show/n-truncated+object+of+an+%28infinity%2C1%29-category). It says: “the class of n-truncated morphisms in 𝐇 forms the right class in a orthogonal factorization system in an (∞,1)-category. The left class is that of n-connected morphisms in 𝐇.”
 
@@ -9073,7 +9073,7 @@
 
 *True by definition.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories). arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** Truncation is defined by diagonals: a map is (−2)-truncated if it is an equivalence, and for k ≥ −1 a map X → Y is k-truncated if its diagonal X → X ×<sub>Y</sub> X is (k−1)-truncated. An object is k-truncated if its map to the terminal object is.
+**Definition.** A map is (−2)-truncated if it is an equivalence. For k ≥ −1, a map X → Y is k-truncated if its diagonal X → X ×<sub>Y</sub> X is (k−1)-truncated. An object is k-truncated if its map to the terminal object is k-truncated.
 
 **Problem.** A functor between ∞-categories with finite limits that preserves those limits also preserves k-truncated maps and objects.
 
@@ -9091,7 +9091,7 @@
 
 *True by definition. Confidence: medium.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 55R35, 55P35. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** A groupoid object U• in an ∞-topos is effective if it is the Čech nerve of its own quotient map U₀ → \|U•\|. A group object G gives a one-object groupoid with U₀ = ∗, U₁ = G and quotient BG.
+**Definition.** A groupoid object U• in an ∞-topos is effective if it is the Čech nerve of its own quotient map U₀ → \|U•\|. The Čech nerve of a map V → W has V in degree zero, V ×<sub>W</sub> V in degree one, and iterated fiber products above. A group object G gives a one-object groupoid with U₀ = ∗, U₁ = G and quotient BG.
 
 **Problem.** For a group object G in an ∞-topos, let BG be the quotient of its one-object groupoid. Then G is equivalent to the loop object of BG, the pullback of the base point along itself.
 
@@ -9109,11 +9109,11 @@
 
 *True by definition.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 55P91. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** A G-∞-category is a presheaf of ∞-categories on the orbit category of G: one ∞-category for each orbit G/H, with restriction functors along the G-maps between orbits.
+**Definition.** The orbit category of a group G has the orbits G/H as objects and the G-maps between them as maps. A G-∞-category is a presheaf of ∞-categories on the orbit category: one ∞-category for each orbit G/H, with restriction functors along the G-maps.
 
-**Problem.** G-∞-categories satisfy Elmendorf's theorem. G-spaces form a G-∞-category whose value at G/H is the ∞-category of H-spaces, with restriction as transition maps.
+**Problem.** A G-∞-category whose values are all ∞-groupoids is the same as a G-space, taken up to maps that are equivalences on all fixed-point spaces (our own). For example, G-spaces form a G-∞-category whose value at G/H is the ∞-category of H-spaces, with restriction as transition maps.
 
-**How the definition helps.** The definition takes the conclusion of Elmendorf's theorem as its starting point, so the theorem follows by unwinding definitions (Barwick, Dotto, Glasman, Nardin and Shah). The real content is the classical Elmendorf theorem, which matches this with genuine G-spaces.
+**How the definition helps.** Elmendorf's theorem says that a G-space, up to fixed-point equivalence, is the presheaf of its fixed-point spaces on the orbit category (our own). The definition takes this presheaf form as its starting point, so the statement for G-∞-categories follows by unwinding definitions. The real content is the classical Elmendorf theorem, which matches these presheaves with genuine G-spaces.
 
 **nLab:** [G-∞-category](https://ncatlab.org/nlab/show/G-%E2%88%9E-category). It says: “The starting point of Parametrized Higher Category Theory and Higher Algebra is to define G-∞-categories so that they satisfy Elmendorf's theorem.”
 
@@ -9127,11 +9127,11 @@
 
 *True by definition. Confidence: medium.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18N10, 18A40. arXiv math.CT. Level 4: research.
 
-**Definition.** For functors F: A → B and U: B → A between quasi-categories, an adjunction consists of transformations id<sub>A</sub> ⇒ UF and FU ⇒ id<sub>B</sub>. Their two triangle composites must equal the respective identities in the homotopy categories of the functor quasi-categories.
+**Definition.** Let F: A → B and U: B → A be functors between quasi-categories, a model of ∞-categories. An adjunction consists of natural transformations id ⇒ UF and FU ⇒ id. The composites F ⇒ FUF ⇒ F and U ⇒ UFU ⇒ U must equal the identities up to homotopy.
 
 **Problem.** Adjunctions of quasi-categories compose. Any two right adjoints to the same functor are naturally equivalent.
 
-**How the definition helps.** The definition lives in the homotopy 2-category, so composition and uniqueness are the ordinary 2-category arguments (our own explanation). Composites paste units and counits, and two right adjoints get inverse comparisons from each other's units and counits. The work lies in proving that this agrees with the mapping-space definition and extends to a coherent adjunction.
+**How the definition helps.** The definition asks for equations only up to homotopy, so it lives in the 2-category whose 2-morphisms are homotopy classes of natural transformations (our own explanation). There, composition and uniqueness are the ordinary 2-category arguments. Composites paste units and counits, and two right adjoints get inverse comparisons from each other's units and counits. The work lies in proving that this agrees with the mapping-space definition and extends to a coherent adjunction.
 
 **nLab:** [formal (infinity,1)-category theory](https://ncatlab.org/nlab/show/formal+%28infinity%2C1%29-category+theory). It says: “For instance, this includes the theory of adjoint (∞,1)-functors (which are automatically homotopy coherent)”
 
@@ -9147,7 +9147,7 @@
 
 **Definition.** For a pullback-stable class S, an S-classifier is one map p: Û → U in S such that pulling back p turns maps X → U into S-maps over X. Precisely, for every X it identifies Map(X,U) with the maximal ∞-groupoid of S-maps over X.
 
-**Problem.** An ∞-topos has a classifier for relatively κ-compact morphisms for every sufficiently large regular cardinal κ. Conversely, a presentable ∞-category with universal colimits and such classifiers is an ∞-topos (Rezk; Lurie, HTT 6.1.6.8).
+**Problem.** For every sufficiently large regular cardinal κ, an ∞-topos has a classifier for the relatively κ-compact maps, whose fibers are κ-small in a suitable sense. Conversely, a presentable ∞-category with universal colimits and such classifiers is an ∞-topos.
 
 **How the definition helps.** The mapping space records both families and their equivalences, so one object can classify all small maps up to homotopy (our own). The size bound makes the statement possible (our own). The characterization theorem of Rezk and Lurie supplies existence and the converse (our own).
 
@@ -9165,9 +9165,9 @@
 
 **Definition.** For a group object G in an ∞-topos, a principal G-bundle over X is an object P with a G-action whose homotopy quotient P//G, the colimit of the action groupoid, is equivalent to X. The bundle map is the resulting map P → X.
 
-**Problem.** In an ∞-topos, G-principal ∞-bundles over X are equivalent to cocycles X → 𝐁G. So the nonabelian cohomology H(X, 𝐁G) classifies them.
+**Problem.** Let BG be the homotopy quotient of the point by G. In an ∞-topos, principal G-bundles over X are equivalent to maps X → BG, called cocycles, so homotopy classes of such maps classify the bundles.
 
-**How the definition helps.** Pullback of ∗ → BG along a cocycle X → BG gives its principal bundle because colimits are universal (our own). Conversely, the action groupoid maps to the one-object groupoid of G, inducing X ≃ P//G → BG (our own). Effectiveness identifies P with the pullback of the base point, making the constructions inverse on the corresponding ∞-groupoids (our own).
+**How the definition helps.** Pullback of ∗ → BG along a cocycle X → BG gives its principal bundle because colimits are universal (our own). Conversely, the action groupoid maps to the one-object groupoid of G, inducing X ≃ P//G → BG (our own). In an ∞-topos every groupoid object is the Čech nerve of its quotient map, which identifies P with the pullback of the base point (our own). So the two constructions are inverse on the corresponding ∞-groupoids (our own).
 
 **nLab:** [principal infinity-bundle](https://ncatlab.org/nlab/show/principal+infinity-bundle). It says: “In words this says that the cohomology on X with coefficients in G classified G-principal ∞-bundles, and in fact does so on the level of cocycles.”
 
@@ -9181,15 +9181,15 @@
 
 *True by definition. Confidence: medium.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 55P42. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** A pointed ∞-category with finite limits and colimits is stable if suspension, Y ↦ the pushout of 0 ← Y → 0, is an equivalence. Its inverse is then the loop functor.
+**Definition.** Let C be an ∞-category with finite limits, finite colimits and a zero object 0. The suspension ΣY is the pushout of 0 ← Y → 0, and the loop object ΩY is the pullback of 0 → Y ← 0. C is stable if suspension is an equivalence from C to C.
 
 **Problem.** In the homotopy category of a stable ∞-category, maps between any two objects form an abelian group. Composition is additive in both arguments.
 
-**How the definition helps.** Since looping is right adjoint to suspension, Y is naturally equivalent to Ω²Σ²Y. Mapping out of X preserves pullbacks, so Map(X,Y) is naturally a double loop space. Interchange makes its group of components abelian, and naturality gives additivity under composition in each variable (our own argument).
+**How the definition helps.** Looping is right adjoint to suspension, so when suspension is an equivalence, looping is its inverse and Y is naturally equivalent to Ω²Σ²Y. Mapping out of X preserves pullbacks, so Map(X,Y) is naturally a double loop space. Interchange makes its group of components abelian, and naturality gives additivity under composition in each variable (our own argument).
 
 **nLab:** [stable (infinity,1)-category](https://ncatlab.org/nlab/show/stable+%28infinity%2C1%29-category). It says: “which are autoequivalences of C that are inverses of each other.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Mapping-space truncation makes truncated objects closed under limits
 
@@ -9223,7 +9223,7 @@
 
 **nLab:** [regular action](https://ncatlab.org/nlab/show/regular+action). It says: “Transitivity ensures that all the points in the homotopy quotient are connected by equivalences, while freeness means that the space of equivalences between two points is itself contractible.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Represented cohomology turns coefficient fibers into long exact sequences
 
@@ -9231,9 +9231,9 @@
 
 *True by definition.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 55U35, 18F20. arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** In an ∞-category with finite limits, the cohomology of X with coefficients in a pointed object A is the set of path components of the mapping space Map(X, A). In degree −n, for n ≥ 0, replace A by its n-fold loop object, and Map(X, −) turns these loops and all fibers of coefficients into loops and fibers of mapping spaces.
+**Definition.** In an ∞-category with finite limits, the cohomology of X with coefficients in a pointed object A is the set of path components of the mapping space Map(X, A). The cohomology in degree −n, for n ≥ 0, replaces A by its n-fold loop object.
 
-**Problem.** A fiber sequence of pointed coefficient objects, with the fiber taken as the pullback of the target’s base point, gives a long exact sequence of cohomology in nonpositive degrees. The degree-zero terms are pointed sets, not necessarily groups.
+**Problem.** A fiber sequence F → A → B of pointed coefficient objects gives a long exact sequence of cohomology in nonpositive degrees. Here F is the pullback of the base point of B, and the degree-zero terms are pointed sets, not necessarily groups.
 
 **How the definition helps.** Map(X, −) preserves limits, so it turns the coefficient fiber sequence into a fiber sequence of mapping spaces and loop objects into loop spaces. Taking path components of the long exact homotopy sequence of that fiber sequence gives the claimed terms (our own explanation).
 
@@ -9249,15 +9249,15 @@
 
 *True by definition. Confidence: medium.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18G80. arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** An ∞-category, a category with spaces of maps, is stable if it has finite limits and colimits, a zero object that is both initial and terminal, and its pullback squares are exactly its pushout squares.
+**Definition.** An ∞-category is a category with spaces of maps. It is stable if it has finite limits, finite colimits and a zero object, and its pullback squares are exactly its pushout squares. A zero object is an object that is both initial and terminal.
 
 **Problem.** A functor between stable ∞-categories preserves finite limits exactly when it preserves finite colimits.
 
-**How the definition helps.** A functor preserves finite limits exactly when it preserves the terminal object and pullbacks, and finite colimits exactly when it preserves the initial object and pushouts. Stability makes these the same object and the same squares, so the two tests agree (our own argument).
+**How the definition helps.** Stability makes the terminal object the initial object, and the pullback squares the pushout squares. A functor preserves finite limits exactly when it preserves the terminal object and pullbacks. It preserves finite colimits exactly when it preserves the initial object and pushouts, so the two tests agree (our own argument).
 
 **nLab:** [stable (infinity,1)-category](https://ncatlab.org/nlab/show/stable+%28infinity%2C1%29-category). It says: “every exact triangle is coexact and vice versa, i.e. every morphism is the cokernel of its kernel and the kernel of its cokernel.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Terminal-cone limits in ∞-categories are unique up to contractible choice
 
@@ -9265,9 +9265,9 @@
 
 *True by definition. Confidence: medium.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18A30. arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** In an ∞-category, a limit of a diagram is a terminal cone: an object with compatible maps to every entry of the diagram, such that the space of cone maps from any other cone into it is contractible, that is, equivalent to a point.
+**Definition.** In an ∞-category, a cone over a diagram is an object with compatible maps to every entry of the diagram. A limit of the diagram is a terminal cone: every cone has a contractible space of cone maps into it. Contractible means equivalent to a point.
 
-**Problem.** If a limit exists, the full subcategory of limit cones is contractible, that is, equivalent to a point.
+**Problem.** If a limit of a diagram exists, the full subcategory of its limit cones is contractible.
 
 **How the definition helps.** Between two limit cones every mapping space is contractible, so maps exist both ways and their composites are homotopic to the identities. Hence the subcategory is a groupoid whose mapping spaces are all contractible, which is equivalent to a point (our own argument).
 
@@ -9283,11 +9283,11 @@
 
 *True by definition.* MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 18N70. arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** A k-tuply monoidal n-category is a pointed (n+k)-category that is trivial below level k: every object is equivalent to the base point, and any two parallel j-morphisms are equivalent for j &lt; k. This triviality below level k is what (k−1)-connected means.
+**Definition.** Call a pointed (n+k)-category (k−1)-connected if all its objects are equivalent and all parallel j-morphisms are equivalent for 0 &lt; j &lt; k. A k-tuply monoidal n-category is defined to be a pointed (k−1)-connected (n+k)-category.
 
-**Problem.** With this definition, k-tuply monoidal n-categories are the same as pointed (k−1)-connected (n+k)-categories, as the delooping hypothesis says.
+**Problem.** The delooping hypothesis holds: k-tuply monoidal n-categories are the same as pointed (k−1)-connected (n+k)-categories.
 
-**How the definition helps.** The equivalences below level k are exactly (k−1)-connectedness, so the delooping statement holds by definition. Comparing this with independently defined monoidal structures needs a separate comparison theorem (our own explanation).
+**How the definition helps.** The definition is the statement of the delooping hypothesis, so the hypothesis holds by definition. Comparing this with independently defined monoidal structures needs a separate comparison theorem (our own explanation).
 
 **nLab:** [delooping hypothesis](https://ncatlab.org/nlab/show/delooping+hypothesis), [k-tuply monoidal n-category](https://ncatlab.org/nlab/show/k-tuply+monoidal+n-category). It says: “Not infrequently the delooping hypothesis is used to supply a definition of”
 
@@ -9304,9 +9304,9 @@
 
 **Definition.** A k-tuply monoidal n-category is an n-category with an action of the little k-cubes operad. Each way to place r disjoint, axis-aligned little cubes in the unit k-cube gives an r-fold product, and nesting configurations composes these products.
 
-**Problem.** The Baez–Dolan stabilization hypothesis says that for k ≥ n+2 a k-tuply monoidal n-category is already symmetric monoidal. Further monoidal structures then add nothing new.
+**Problem.** Let C be an n-category whose j-morphisms are invertible for j &gt; 1. For k ≥ n+2, a k-tuply monoidal structure on C is the same as a symmetric monoidal structure, as the Baez–Dolan stabilization hypothesis predicts.
 
-**How the definition helps.** The cube definition turns the claim into a precise statement: restricting symmetric monoidal structures to little k-cube structures is an equivalence for k ≥ n+2. The stabilization theorem proves this equivalence, at least for (n,1)-categories as the quote says (our own explanation).
+**How the definition helps.** The cube definition makes the claim precise, since a symmetric monoidal structure is an action of little cubes of unbounded dimension (our own explanation). The claim is that restricting such an action to little k-cubes is an equivalence for k ≥ n+2. The proof uses that the space of r little k-cubes has no homotopy below degree k−1, which C cannot detect when k ≥ n+2 (our own explanation).
 
 **nLab:** [stabilization hypothesis](https://ncatlab.org/nlab/show/stabilization+hypothesis), [k-tuply monoidal n-category](https://ncatlab.org/nlab/show/k-tuply+monoidal+n-category). It says: “makes good sense, as discussed further below. With this definition the stabilization hypothesis is a theorem at least for (n,1)-categories”
 
@@ -9322,11 +9322,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 57R56, 18M10. arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** In a symmetric monoidal (∞,n)-category, an object is fully dualizable if it has a dual whose evaluation and coevaluation maps have left and right adjoints, whose units and counits again have adjoints, and so on through dimension n. These are exactly the duals and adjoints that the framed point has among framed bordisms.
+**Definition.** In a symmetric monoidal (∞,n)-category, an object is fully dualizable if it has a dual and all the structure maps that arise have adjoints. That is, the evaluation and coevaluation maps have left and right adjoints, their units and counits have adjoints, and so on below dimension n.
 
-**Problem.** For a symmetric monoidal (∞,n)-category C, evaluation at the framed point identifies the space of symmetric monoidal functors Bordₙᶠʳ → C with the space of fully dualizable objects of C. So a fully extended framed field theory is determined by its value on the point.
+**Problem.** Let C be a symmetric monoidal (∞,n)-category, and let Bordₙᶠʳ be the (∞,n)-category of framed bordisms. Evaluation at the framed point identifies the space of symmetric monoidal functors Bordₙᶠʳ → C with the space of fully dualizable objects of C.
 
-**How the definition helps.** Every functor preserves duals and adjoints, so it sends the framed point to a fully dualizable object (our own explanation). The framed cobordism hypothesis gives the converse: each such object extends to a field theory with a contractible space of choices.
+**How the definition helps.** The framed point is fully dualizable among framed bordisms (our own explanation). Every symmetric monoidal functor preserves duals and adjoints, so it sends the framed point to a fully dualizable object (our own explanation). The framed cobordism hypothesis gives the converse: each such object extends to a field theory with a contractible space of choices.
 
 **nLab:** [cobordism hypothesis](https://ncatlab.org/nlab/show/cobordism+hypothesis), [fully dualizable object](https://ncatlab.org/nlab/show/fully+dualizable+object), [functorial field theory](https://ncatlab.org/nlab/show/functorial+field+theory). It says: “before definitions of these higher category theoretical notions were available.”
 
@@ -9341,7 +9341,7 @@
 
 *True by definition.* MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 18M75, 55P15. arXiv math.CT, math.AT. Level 4: research.
 
-**Definition.** Trimble n-categories are defined by induction: a 0-category is a set, and an (n+1)-category has objects and an n-category of arrows between each ordered pair, composed by the operad ΠₙT. Here T(r) is the space of endpoint-preserving maps \[0,1\] → \[0,r\], the ways to run one path through r consecutive paths.
+**Definition.** A Trimble 0-category is a set. A Trimble (n+1)-category has objects and a Trimble n-category of arrows between each ordered pair, with r-fold composition parametrized by ΠₙT(r). Here T(r) is the space of endpoint-preserving maps \[0,1\] → \[0,r\], and Πₙ is the fundamental n-groupoid, built in the same induction.
 
 **Problem.** Every space X has a fundamental n-groupoid ΠₙX that is a Trimble n-category and is functorial in X.
 

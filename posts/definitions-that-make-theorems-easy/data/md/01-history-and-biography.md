@@ -4,11 +4,11 @@
 
 *True by definition.* MSC 01A20 (History of Greek and Roman mathematics), 51M04. arXiv math.HO, math.MG. Level 2: later undergraduate.
 
-**Definition.** The bisector of the horn angle between a circle and a tangent line is the set of points equally far from the circle and the line, taken in the circle's closed half-plane and outside its open disk. For such a point, the distance to the circle is the distance to the center minus the radius.
+**Definition.** A horn angle is formed by a circle and one of its tangent lines. Its metric bisector is the set of points equally far from the circle and the tangent. Only points outside the open disk, on the circle's side of the tangent or on the tangent, are taken.
 
 **Problem.** The metric bisector is a parabola. Its focus is the circle’s center and its directrix is the tangent shifted one radius away from the circle.
 
-**How the definition helps.** Adding the radius to both distances makes the point equally far from the center and from the tangent shifted one radius away (our own derivation). Conversely, with origin at the contact point, y the signed height toward the center and r the radius, the parabola is x² = 4ry. So y ≥ 0, and the center distance y + r puts the point outside the open disk.
+**How the definition helps.** Outside the open disk, the distance to the circle is the distance to the center minus the radius. So adding the radius to both distances makes the point equally far from the center and from the shifted tangent (our own derivation). Conversely, with origin at the contact point, y the signed height toward the center and r the radius, the parabola is x² = 4ry. So y ≥ 0, and the center distance y + r puts the point outside the open disk.
 
 **Paper or page:** [Bisecting horn angles](https://arxiv.org/abs/2206.09499v1). It says: “The metric bisector of a horn angle formed by a circle and a tangent is the parabola with focus at the center of the circle, focal distance equal to the circle’s radius, and directrix parallel to the tangent.”
 

@@ -4,15 +4,15 @@
 
 *Rules out counterexamples.* MSC 68P05 (Data structures). arXiv cs.DS. Level 1: early undergraduate.
 
-**Definition.** Union by size stores each set as a rooted tree and unites two sets by hanging the root of the smaller tree below the root of the larger one, with either choice on a tie. So a vertex sinks one level only when its tree joins one at least as large.
+**Definition.** Union by size stores each set as a rooted tree. It unites two sets by hanging the root of the smaller tree below the root of the larger tree. On a tie, either root may go below the other.
 
 **Problem.** Starting with n singletons, union by size keeps every depth at most ⌊log₂ n⌋. Depth counts the edges from a vertex to its root.
 
-**How the definition helps.** Each time a vertex gains depth, its set at least doubles (our own explanation). After d such steps its set has at least 2ᵈ ≤ n elements, so d ≤ ⌊log₂ n⌋. Hanging the larger tree below a singleton at each merger can instead build a chain (our own example).
+**How the definition helps.** A vertex gains depth only when its tree hangs below a tree at least as large, so its set at least doubles (our own explanation). After d such steps its set has at least 2ᵈ ≤ n elements, so d ≤ ⌊log₂ n⌋. Hanging the larger tree below a singleton at each merger can instead build a chain (our own example).
 
 **Wikipedia:** [Disjoint-set data structure](https://en.wikipedia.org/wiki/Disjoint-set_data_structure). It says: “Both strategies ensure that trees do not become too deep.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Empty transitions make regular languages closed under concatenation
 
@@ -20,15 +20,15 @@
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 1: early undergraduate.
 
-**Definition.** A nondeterministic finite automaton with empty transitions may change state without reading a letter, and it accepts a word if some run from its start reads the whole word and ends in an accepting state.
+**Definition.** A nondeterministic finite automaton with empty transitions may change state without reading a letter. It accepts a word if some run from its start state reads the whole word and ends in an accepting state.
 
 **Problem.** The language formed by joining any word from one regular language to any word from another is regular.
 
-**How the definition helps.** Take separate copies and start in the first, so an empty transition can hand over exactly where the first word ends (our own). Link each accepting state of the first to the second's start by an empty transition, and accept only in the second's accepting states (our own). Removing empty transitions preserves the accepted words, which gives an ordinary automaton (our own).
+**How the definition helps.** Take an automaton for each language and start in the first, so an empty transition can hand over where the first word ends (our own). Link each accepting state of the first to the second's start by an empty transition, and accept only in the second's accepting states (our own). Removing empty transitions preserves the accepted words, which gives an ordinary automaton (our own).
 
 **Wikipedia:** [Nondeterministic finite automaton](https://en.wikipedia.org/wiki/Nondeterministic_finite_automaton). It says: “A transition without consuming an input symbol is called an ε-transition”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite state runs expose the loops in regular languages
 
@@ -36,11 +36,11 @@
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 1: early undergraduate.
 
-**Definition.** A deterministic finite automaton with n states follows exactly one arrow per letter from its start state, so reading n letters visits n + 1 states and must repeat one (our own). It accepts a word if its last state is accepting.
+**Definition.** A deterministic finite automaton reads a word letter by letter from its start state and follows exactly one arrow for each letter. It accepts the word if the last state is accepting.
 
-**Problem.** Every word of length at least n accepted by a deterministic finite automaton with n states splits as uvw. The prefix uv has length at most n, v is nonempty, and all repetitions of v preserve acceptance.
+**Problem.** Every word of length at least n accepted by a deterministic finite automaton with n states splits as uvw. Here uv has length at most n, v is nonempty, and the automaton accepts uvⁱw for every i ≥ 0.
 
-**How the definition helps.** The letters between two visits to the same state form a loop, which the run can repeat or skip without changing the rest of its path (our own). Taking the repeat within the first n letters makes uv at most n long and v nonempty.
+**How the definition helps.** Reading n letters visits n + 1 states, so the run repeats a state within the first n letters (our own). The letters between the two visits form a loop v, and repeating or skipping v leaves the final state unchanged (our own). The repeat lies within the first n letters, so uv has length at most n, and v is nonempty.
 
 **Paper or page:** [Pumping Lemma for Regular Languages](https://proofwiki.org/wiki/Pumping_Lemma_for_Regular_Languages). It says: “∀ i ∈ ℕ₀: u · vⁱ · w ∈ L”
 
@@ -54,7 +54,7 @@
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 1: early undergraduate.
 
-**Definition.** The product of two deterministic finite automata over one alphabet runs both at once: its states are pairs of states, it starts at the pair of start states, and each letter moves both parts. A pair accepts when either part accepts, for union, or when both accept, for intersection (our own).
+**Definition.** The product of two deterministic finite automata over one alphabet runs both at once. Its states are pairs of states, it starts at the pair of start states, and each letter moves both parts. A pair is accepting when either part is accepting, for union, or when both are, for intersection (our own).
 
 **Problem.** The union and intersection of two regular languages over the same alphabet are regular.
 
@@ -72,11 +72,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 1: early undergraduate.
 
-**Definition.** In a finite automaton, a state is useful if some path from the start to an accepting state passes through it, and the useful subgraph keeps these states and the arrows between them.
+**Definition.** In a finite automaton, a state is useful if some path from the start state to an accepting state passes through it. The useful subgraph keeps the useful states and the arrows between them.
 
 **Problem.** A deterministic finite automaton over a finite alphabet accepts infinitely many words exactly when its useful subgraph contains a directed cycle.
 
-**How the definition helps.** A cycle of useful states lies on an accepting path, so going round it again gives ever longer accepted words (our own). Without such a cycle, an accepting path visits each useful state at most once, so the accepted words have bounded length and are finitely many (our own). Keeping only useful states removes loops that never lead to acceptance (our own).
+**How the definition helps.** A cycle of useful states lies on an accepting path, so going round it again gives ever longer accepted words (our own). Without such a cycle, an accepting path visits each state at most once, so accepted words have bounded length and are finitely many (our own). Keeping only useful states removes loops that never lead to acceptance (our own).
 
 **nLab:** [deterministic automaton](https://ncatlab.org/nlab/show/deterministic+automaton). It says: “In the usual interpretation if the automaton is in state q, and is 'given' the input σ, then it changes to being in state δ(q,σ).”
 
@@ -90,7 +90,7 @@
 
 *True by definition.* MSC 68R10 (Graph theory (including graph drawing) in computer science). arXiv cs.DM, cs.DS. Level 1: early undergraduate.
 
-**Definition.** The condensation of a directed graph merges each strongly connected component, a maximal set of vertices with paths both ways between any two, into one vertex. It keeps an edge between two different components when some original edge joins them.
+**Definition.** A strongly connected component of a directed graph is a maximal set of vertices with paths both ways between any two. The condensation merges each strongly connected component into one vertex. It keeps an edge from one component to a different one when some original edge goes that way.
 
 **Problem.** The condensation of any directed graph has no directed cycles.
 
@@ -98,7 +98,7 @@
 
 **Wikipedia:** [Strongly connected component](https://en.wikipedia.org/wiki/Strongly_connected_component). It says: “If each strongly connected component is contracted to a single vertex, the resulting graph is a directed acyclic graph”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nonnegative edges settle distances
 
@@ -106,11 +106,11 @@
 
 *Rules out counterexamples.* MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C85. arXiv cs.DS. Level 1: early undergraduate.
 
-**Definition.** Give every edge of a finite directed graph a nonnegative length, possibly zero, so that extending a path never makes it shorter.
+**Definition.** Edge lengths in a finite directed graph are nonnegative if every length is zero or more. Dijkstra’s algorithm keeps a tentative distance for each vertex, the length of the shortest path from the source found so far. It repeatedly finishes the unfinished vertex with the smallest tentative distance.
 
-**Problem.** With nonnegative edge lengths, Dijkstra’s algorithm can permanently accept the unfinished vertex with the smallest tentative distance from the source. That distance is the true shortest distance.
+**Problem.** With nonnegative edge lengths, the unfinished vertex with the smallest tentative distance already has its true shortest distance from the source. So Dijkstra’s algorithm can finish it permanently.
 
-**How the definition helps.** Every prefix of a path costs at most the whole path. A shorter path to the chosen vertex would pass through an unfinished vertex with an even smaller tentative distance, contradicting the choice of minimum (our own). With lengths s→a = 2, s→b = 3 and b→a = −2, accepting a first misses the shorter path through b (our own).
+**How the definition helps.** With nonnegative lengths, every prefix of a path is at most as long as the whole path. A shorter path to the chosen vertex would leave the finished vertices at a vertex with a smaller tentative distance, against the choice (our own). With lengths s→a = 2, s→b = 3 and b→a = −2, finishing a first misses the shorter path through b (our own).
 
 **Wikipedia:** [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm). It says: “Dijkstra's algorithm is commonly used on graphs where the edge weights are non-negative integers or real numbers.”
 
@@ -124,7 +124,7 @@
 
 *Rules out counterexamples.* MSC 68M14 (Distributed systems), 68M12. arXiv cs.DC. Level 2: later undergraduate.
 
-**Definition.** Each replica of a data item has a fixed positive vote weight, and a read or write quorum is a group whose total weight reaches that operation’s threshold. The read and write thresholds together must exceed the total weight, so no read quorum can be disjoint from a write quorum.
+**Definition.** Each replica of a data item has a fixed positive vote weight. A read quorum or a write quorum is a group of replicas whose total weight reaches the threshold of that operation. The read threshold plus the write threshold must exceed the total weight of all replicas.
 
 **Problem.** Every read quorum intersects every write quorum. If stored versions never decrease, a read after a completed quorum write sees its version or a newer one.
 
@@ -142,11 +142,11 @@
 
 *True by definition.* MSC 68P05 (Data structures). arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** The Cartesian tree of an array of distinct entries is a binary tree whose in-order traversal gives the array and in which each parent is smaller than its children.
+**Definition.** The Cartesian tree of an array of distinct entries is a binary tree with one node for each entry. Its in-order traversal gives the array, and each parent is smaller than its children.
 
-**Problem.** The minimum on an inclusive array interval is the value at the deepest node ancestral to both endpoints. A node counts as its own ancestor.
+**Problem.** The minimum on an inclusive array interval is the value at the lowest common ancestor of its two endpoints. This is the deepest node that is an ancestor of both, where a node counts as its own ancestor.
 
-**How the definition helps.** Array order puts the lowest common ancestor of the two endpoints between them, and its subtree is a consecutive block that contains the whole interval (our own proof). Parent order makes that ancestor the smallest entry of its subtree, hence of the interval. The work moves to building the tree and finding lowest common ancestors.
+**How the definition helps.** In-order traversal puts the lowest common ancestor of the two endpoints between them in the array (our own proof). Its subtree is a consecutive block of the array, so it contains the whole interval (our own proof). Each parent is smaller than its children, so that ancestor is the smallest entry of its subtree, hence of the interval. The work moves to building the tree and finding lowest common ancestors.
 
 **Wikipedia:** [Cartesian tree](https://en.wikipedia.org/wiki/Cartesian_tree). It says: “In a Cartesian tree, this minimum value can be found at the lowest common ancestor of the leftmost and rightmost values in the subsequence.”
 
@@ -160,7 +160,7 @@
 
 *True by definition.* MSC 68P05 (Data structures). arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** In a rooted tree, each non-leaf node marks as heavy the edge to one child with the largest subtree, and all other child edges are light. So a light child always has a sibling whose subtree is at least as large.
+**Definition.** In a rooted tree, each non-leaf node marks one child edge as heavy: the edge to a child with the largest subtree. All its other child edges are light.
 
 **Problem.** A root-to-leaf path in an n-node tree crosses at most log₂ n light edges.
 
@@ -178,7 +178,7 @@
 
 *True by definition.* MSC 68P05 (Data structures). arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** Path copying keeps one root per version and never changes a node. An update copies only the nodes on the path from the root to the changed node and points the copies at the old branches off the path, which the versions share.
+**Definition.** Path copying keeps one root per version and never changes a node. An update copies only the nodes on the path from the root to the changed node. The copies point at the old branches off the path, which the versions share.
 
 **Problem.** Changing one value at depth h creates h + 1 new nodes and preserves every older version. Depth counts edges from the root.
 
@@ -196,11 +196,11 @@
 
 *True by definition.* MSC 68P05 (Data structures). arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** A treap is a binary search tree on the keys that is also a heap on independent random priorities from one continuous distribution, each parent having higher priority than its children. So the highest-priority key is the root, exactly as if it had been inserted first.
+**Definition.** A treap gives each key an independent random priority from one continuous distribution. It is a binary search tree on the keys in which each parent has a higher priority than its children.
 
 **Problem.** For n distinct keys, the treap has the same distribution as a binary search tree built in uniformly random insertion order. Searching for a fixed key takes O(log(n + 1)) expected comparisons.
 
-**How the definition helps.** The same rule applies on each side, so the treap is the search tree built by inserting keys in decreasing priority. Independent continuous priorities make every insertion order equally likely (our own argument). The search bound then comes from the standard analysis of a binary search tree built in random order.
+**How the definition helps.** The key with the highest priority is the root, exactly as if it had been inserted first, and the same rule applies on each side. So the treap is the search tree built by inserting keys in decreasing priority. Independent continuous priorities make every insertion order equally likely (our own argument). The search bound then comes from the standard analysis of a binary search tree built in random order.
 
 **Wikipedia:** [Treap](https://en.wikipedia.org/wiki/Treap). It says: “inserting the nodes highest priority-first into a binary search tree without doing any rebalancing.”
 
@@ -232,11 +232,11 @@
 
 *Rules out counterexamples.* MSC 68P10 (Searching and sorting), 68W10. arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** A comparator network is a fixed sequence of comparators, each sending the smaller of two wires’ values to one wire and the larger to the other. Because it uses only minimum and maximum, applying a 0-1 threshold before or after the network gives the same result (our own).
+**Definition.** A comparator network is a fixed sequence of comparators on a set of wires. Each comparator sends the smaller of two wires’ values to one wire and the larger to the other.
 
 **Problem.** A fixed comparator network sorts every input from a total order if it sorts every binary input.
 
-**How the definition helps.** If some input is not sorted, the output has a larger value before a smaller one (our own proof). Thresholding at the smaller value, sending larger values to one and the rest to zero, gives a binary input whose output has a one before a zero.
+**How the definition helps.** The network uses only minimum and maximum, so applying a 0-1 threshold before or after it gives the same result (our own). If some input is not sorted, the output has a larger value before a smaller one (our own proof). Send the values above the smaller one to one and the rest to zero. This binary input has an output with a one before a zero.
 
 **Wikipedia:** [Sorting network](https://en.wikipedia.org/wiki/Sorting_network). It says: “if a sorting network can correctly sort all 2ⁿ sequences of zeros and ones, then it is also valid for arbitrary ordered inputs.”
 
@@ -250,7 +250,7 @@
 
 *True by definition.* MSC 68P15 (Database theory). arXiv cs.DB. Level 2: later undergraduate.
 
-**Definition.** The canonical database of a Boolean conjunctive query Q, a query asking whether some values make all its listed facts true, stores Q’s facts with each distinct variable replaced by its own fresh value.
+**Definition.** A Boolean conjunctive query Q asks whether some values of its variables make all its listed facts true in a database. The canonical database of Q stores the facts of Q, with each distinct variable replaced by its own fresh value.
 
 **Problem.** For Boolean conjunctive queries without constants or built-in comparisons, Q implies P on every database exactly when P holds on Q’s canonical database.
 
@@ -270,9 +270,9 @@
 
 **Definition.** A join tree places one table at each vertex so that, for every column, the tables containing it form a connected subtree. Two rows match across an edge when they agree on every shared column.
 
-**Problem.** On a join tree, if each row matches across every incident edge, every row extends to a full join result, a combined row that restricts to a row of every table.
+**Problem.** On a join tree, suppose each row matches some row across every incident edge. Then every row extends to a full join result, a combined row that restricts to a row of every table.
 
-**How the definition helps.** Connectedness puts a column shared by two tables on every table along the path between them, so agreement across edges gives agreement everywhere (our own proof). Start from the row and choose matching rows outward along the tree. On a cycle, the bit constraints X≠Y, Y≠Z and Z≠X match pairwise but have no common solution (our own example).
+**How the definition helps.** A column shared by two tables lies in every table on the path between them, so agreement across edges gives agreement everywhere (our own proof). Start from the row and choose matching rows outward along the tree. On a cycle, the bit constraints X≠Y, Y≠Z and Z≠X match pairwise but have no common solution (our own example).
 
 **Wikipedia:** [Yannakakis algorithm](https://en.wikipedia.org/wiki/Yannakakis_algorithm). It says: “After both sweeps, every remaining tuple participates in at least one full join result.”
 
@@ -286,7 +286,7 @@
 
 *Rules out counterexamples.* MSC 68P15 (Database theory). arXiv cs.DB, cs.AI. Level 2: later undergraduate.
 
-**Definition.** A positive Datalog program has rules whose premises only require facts to be present, never absent. Its answers come from the smallest set of facts that contains the input and is closed under the rules, reached by repeatedly adding every conclusion whose premises hold.
+**Definition.** A positive Datalog program has rules whose premises only require facts to be present, never absent. Its answers come from the smallest set of facts that contains the input and is closed under the rules. This set is reached by repeatedly adding every conclusion whose premises hold.
 
 **Problem.** Adding input rows cannot remove any answer produced by a positive Datalog query.
 
@@ -294,7 +294,7 @@
 
 **Wikipedia:** [Datalog](https://en.wikipedia.org/wiki/Datalog). It says: “adds all of the new ground atoms that can be derived from the rules of the program in a single step.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Row swaps make joins lossless
 
@@ -302,11 +302,11 @@
 
 *Rules out counterexamples.* MSC 68P15 (Database theory). arXiv cs.DB. Level 2: later undergraduate.
 
-**Definition.** Split a table’s columns into X, Y and Z, treating rows as a set. The multivalued dependency X ↠ Y says that rows agreeing on X can swap their Z values: whenever (x,y,z) and (x,y′,z′) are rows, so is (x,y,z′).
+**Definition.** Split the columns of a table into groups X, Y and Z, and treat its rows as a set. The multivalued dependency X ↠ Y holds if, whenever (x,y,z) and (x,y′,z′) are rows, so is (x,y,z′). So rows that agree on X can swap their Z values.
 
 **Problem.** Joining the projections onto XY and XZ recovers the original table exactly when this multivalued dependency holds.
 
-**How the definition helps.** Each row (x,y,z′) of the join comes from rows (x,y,·) and (x,·,z′) of the table, which is exactly a swap the dependency allows (our own proof). The table’s own rows are always in the join, so the join adds nothing exactly when every swap stays in the table. The table with rows (a,b,c) and (a,d,e) lacks the join row (a,b,e) (our own counterexample).
+**How the definition helps.** Each row (x,y,z′) of the join comes from table rows (x,y,·) and (x,·,z′), which is exactly a swap the dependency allows (our own proof). The table’s own rows are always in the join, so the join adds nothing exactly when every swap stays in the table. The table with rows (a,b,c) and (a,d,e) lacks the join row (a,b,e) (our own counterexample).
 
 **Wikipedia:** [Multivalued dependency](https://en.wikipedia.org/wiki/Multivalued_dependency). It says: “A multivalued dependency is a special case of a join dependency, with only two sets of values involved”
 
@@ -320,11 +320,11 @@
 
 *True by definition.* MSC 68P25 (Data encryption (aspects in computer science)), 94A60. arXiv cs.CR. Level 2: later undergraduate.
 
-**Definition.** Deterministic public-key encryption gives each public key and message one fixed ciphertext, which anyone with the public key can recompute. Chosen-message secrecy requires that no efficient observer, shown the encryption of one of two equal-length messages it chose, can guess which one with more than negligible advantage.
+**Definition.** Deterministic public-key encryption gives each public key and message one fixed ciphertext, which anyone with the public key can recompute. In the chosen-message test, an observer chooses two equal-length messages and sees the encryption of one of them. Chosen-message secrecy requires that no efficient observer guesses which one with probability more than negligibly above one half.
 
-**Problem.** No deterministic public-key cipher with correct decryption can hide which of two distinct equal-length messages it encrypted.
+**Problem.** No deterministic public-key encryption with correct decryption has chosen-message secrecy.
 
-**How the definition helps.** The observer encrypts both of its messages with the public key and compares the challenge with the results (our own argument). Correct decryption forces the two ciphertexts to differ, so the comparison identifies the message with certainty.
+**How the definition helps.** The observer encrypts both of its messages with the public key and compares the results with the ciphertext it was shown (our own argument). Correct decryption forces the two ciphertexts to differ, so the comparison identifies the message with certainty.
 
 **Wikipedia:** [Deterministic encryption](https://en.wikipedia.org/wiki/Deterministic_encryption). It says: “While deterministic encryption schemes can never be semantically secure, they have some advantages over probabilistic schemes.”
 
@@ -338,15 +338,15 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 68Q04. arXiv cs.CC. Level 2: later undergraduate.
 
-**Definition.** A language is in L if a deterministic Turing machine decides it using O(log(n+2)) work-tape cells on inputs of length n, while it reads the input from a separate read-only tape that is not counted.
+**Definition.** A language is in the class L if a deterministic Turing machine decides it using O(log(n+2)) work-tape cells on inputs of length n. The machine reads the input from a separate read-only tape, and the cells of that tape are not counted.
 
-**Problem.** With a read-only input tape, space classes below linear space, such as L and NL, are meaningful, and L ⊆ P. If the input sat on the work tape, every machine would use at least linear space.
+**Problem.** Every language in L is in P, the class of languages decided in polynomial time. Without the separate read-only input tape, every machine would use at least n cells, so no bound below n could be stated.
 
-**How the definition helps.** Counting only the writable tape allows bounds below n, which the input alone would otherwise exceed. A log-space decider has polynomially many configurations, counting its state, head positions and work-tape contents, and a halting run never repeats one, so it runs in polynomial time (our own argument).
+**How the definition helps.** A machine for a language in L has polynomially many configurations, where a configuration is its state, head positions and work-tape contents (our own argument). A halting run never repeats a configuration, so the machine runs in polynomial time. Counting only the work tape is what allows a bound below n, which the input alone would exceed.
 
 **Wikipedia:** [L (complexity)](https://en.wikipedia.org/wiki/L_%28complexity%29). It says: “Formally, the Turing machine has two tapes, one of which encodes the input and can only be read, whereas the other tape has logarithmic size but can be written as well as read.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Short certificates prove closure of NP under Kleene star
 
@@ -354,7 +354,7 @@
 
 *True by definition.* MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)). arXiv cs.CC. Level 2: later undergraduate.
 
-**Definition.** A language is in NP if membership has short, quickly checked proofs: for some polynomial p and polynomial-time verifier, w is in the language exactly when the verifier accepts w with some certificate of length at most p(\|w\|).
+**Definition.** A language is in NP if membership has short certificates that a polynomial-time verifier can check. For some polynomial p, a word w lies in the language exactly when the verifier accepts w with a certificate of length at most p(\|w\|).
 
 **Problem.** If L is in NP, then L\* is in NP. Here L\* contains all finite concatenations of words from L, including the empty concatenation.
 
@@ -362,7 +362,7 @@
 
 **Wikipedia:** [NP (complexity)](https://en.wikipedia.org/wiki/NP_%28complexity%29). It says: “NP is closed under union, intersection, concatenation, Kleene star and reversal.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### One NP-complete problem decides whether P equals NP
 
@@ -370,11 +370,11 @@
 
 *True by definition.* MSC 68Q17 (Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)), 68Q15. arXiv cs.CC. Level 2: later undergraduate.
 
-**Definition.** A problem C is NP-complete if it is in NP and every problem in NP reduces to it, by a polynomial-time map that sends each instance to an instance of C with the same answer.
+**Definition.** A problem C is NP-complete if it is in NP and every problem in NP reduces to it. A reduction is a polynomial-time map that sends each instance of the problem to an instance of C with the same answer.
 
 **Problem.** If one NP-complete problem has a polynomial-time algorithm, then every problem in NP has one. So P = NP exactly when a single NP-complete problem is in P.
 
-**How the definition helps.** Composing a problem’s reduction with a polynomial-time algorithm for C decides it in polynomial time, so NP ⊆ P and hence P = NP (our own argument). Conversely, if P = NP, every NP-complete problem is in P, and one exists, Boolean satisfiability, by the Cook–Levin theorem.
+**How the definition helps.** A problem’s reduction followed by a polynomial-time algorithm for C decides that problem in polynomial time, so NP ⊆ P (our own argument). Since P ⊆ NP always holds, this gives P = NP. Conversely, if P = NP, every NP-complete problem is in P, and one exists, Boolean satisfiability, by the Cook–Levin theorem.
 
 **Wikipedia:** [NP-completeness](https://en.wikipedia.org/wiki/NP-completeness). It says: “Hence, if we could find valid solutions of some NP-complete problem quickly (when they exist), we could quickly find valid solutions for every other problem in which a given solution can be easily verified.”
 
@@ -406,11 +406,11 @@
 
 *True by definition. Confidence: medium.* MSC 68Q42 (Grammars and rewriting systems), 68Q45. arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** In Chomsky normal form each rule replaces a placeholder by two placeholders or by one letter, apart from an optional empty rule for a start symbol that occurs on no right-hand side. So the derivation tree of a nonempty word is binary, with one letter at each leaf.
+**Definition.** A grammar is in Chomsky normal form if each rule replaces a placeholder by two placeholders or by one letter. One exception is allowed: the start placeholder may produce the empty word if it occurs on no right-hand side.
 
-**Problem.** If the grammar has m placeholders, take a word of length greater than 2ᵐ⁻¹. Some placeholder must occur twice along one path in its derivation tree.
+**Problem.** Let a grammar in Chomsky normal form have m placeholders. In the derivation tree of any word longer than 2ᵐ⁻¹, some placeholder occurs twice along one path.
 
-**How the definition helps.** A path with no repeated placeholder has at most m placeholders, hence at most m − 1 branching steps (our own). A binary tree with that bound has at most 2ᵐ⁻¹ leaves, one per letter, so a longer word forces a repeat.
+**How the definition helps.** The derivation tree of a nonempty word is binary, with one letter below each lowest placeholder. A path with no repeated placeholder has at most m placeholders, hence at most m − 1 branching steps (our own). A binary tree with that bound has at most 2ᵐ⁻¹ leaves, one per letter, so a longer word forces a repeat.
 
 **Wikipedia:** [Pumping lemma for context-free languages](https://en.wikipedia.org/wiki/Pumping_lemma_for_context-free_languages), [Chomsky normal form](https://en.wikipedia.org/wiki/Chomsky_normal_form). It says: “If s is sufficiently long, its derivation tree w.r.t. a Chomsky normal form grammar must contain some nonterminal N twice on some tree path”
 
@@ -424,15 +424,15 @@
 
 *True by definition.* MSC 68Q42 (Grammars and rewriting systems), 68Q45. arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** A context-free grammar rewrites one variable at a time by a string of letters and variables, using finitely many rules and starting from one start variable. Its language is the set of letter strings it can reach, and since each rule depends only on its variable, grammars with disjoint variables can share a new start without interfering (our own).
+**Definition.** A context-free grammar has finitely many rules, each replacing one variable by a string of letters and variables. A derivation starts from the start variable and applies one rule at a time. The language of the grammar is the set of letter strings that it can reach.
 
 **Problem.** Context-free languages are closed under union, concatenation and Kleene star. The star operation takes all finite concatenations, including the empty word.
 
-**How the definition helps.** Rename variables so the grammars share none, and add a fresh start variable S (our own constructions). For union use S → S₁ and S → S₂, for concatenation S → S₁S₂, and for star S → S₁S and S → ε, where ε is the empty word.
+**How the definition helps.** Each rule depends only on its variable, so grammars with disjoint variables can share a new start variable without interfering (our own). Rename variables so the grammars share none, and add a fresh start variable S (our own constructions). For union use S → S₁ and S → S₂, and for concatenation use S → S₁S₂. For star use S → S₁S and S → ε, where ε is the empty word.
 
 **Wikipedia:** [Context-free language](https://en.wikipedia.org/wiki/Context-free_language). It says: “the union of two context-free languages is always context-free.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Leftmost expansion keeps grammar ambiguity from counting rule orders
 
@@ -448,7 +448,7 @@
 
 **Wikipedia:** [Ambiguous grammar](https://en.wikipedia.org/wiki/Ambiguous_grammar). It says: “only multiple leftmost derivations (or, equivalently, multiple parse trees) indicate ambiguity.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Productive variables make grammar emptiness decidable
 
@@ -456,15 +456,15 @@
 
 *True by definition.* MSC 68Q42 (Grammars and rewriting systems), 68Q45. arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** A variable is productive if it can derive a string of letters only, possibly empty. The productive variables are found by marking: mark a variable once one of its rules has a right side made only of letters and marked variables.
+**Definition.** A variable is productive if it can derive a string of letters only, possibly empty. Marking is a procedure that marks a variable once one of its rules has a right side made only of letters and marked variables. It repeats until no new variable can be marked.
 
 **Problem.** A context-free grammar generates a nonempty language exactly when marking reaches its start variable. This gives a decision procedure for grammar emptiness.
 
-**How the definition helps.** Marking finds productivity without searching derivations of unbounded length, and it stops after at most one round per variable (our own). Each mark gives a word built from earlier marks, and every derivation tree gives marks from its leaves upward, so the marks are exactly the productive variables (our own).
+**How the definition helps.** Each marked variable derives a word built from the words of earlier marks, so it is productive (our own). Conversely, a derivation tree of a productive variable gives marks from its leaves upward (our own). So the start variable is marked exactly when the language is nonempty. Marking stops after at most one round per variable, so it is a decision procedure (our own).
 
 **Wikipedia:** [Context-free language](https://en.wikipedia.org/wiki/Context-free_language). It says: “Emptiness: Given a context-free grammar A, is L(A) = ∅ ?”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reversing grammar rules reverses context-free languages
 
@@ -480,7 +480,7 @@
 
 **nLab:** [context-free grammar](https://ncatlab.org/nlab/show/context-free+grammar). It says: “R ⊆ X × (X + V)⋆ is a finite set of production rules”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A finite length bound makes regular language equivalence decidable
 
@@ -488,7 +488,7 @@
 
 *True by definition. Confidence: medium.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** The product of two deterministic finite automata over one alphabet tracks a pair of current states, one per machine, so it has mn pairs. A word lies in the symmetric difference, accepted by exactly one machine, when it ends at a pair with exactly one accepting state.
+**Definition.** The product of two deterministic finite automata over one alphabet tracks a pair of current states, one for each machine. If the machines have m and n states, the product has mn pairs. A word is a disagreement, accepted by exactly one machine, when it ends at a pair with exactly one accepting state.
 
 **Problem.** Two deterministic automata with m and n states over one alphabet agree everywhere if they agree on all words shorter than mn.
 
@@ -506,11 +506,11 @@
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** A finite probabilistic automaton picks its start state from a distribution and its next state for each letter from a stochastic matrix, and a path’s probability is the product of these probabilities. At threshold zero it accepts a word when its accepting paths have positive total probability, which happens exactly when one accepting path has positive probability.
+**Definition.** A finite probabilistic automaton picks its start state from a distribution, and its next state for each letter from a stochastic matrix. The probability of a path is the product of these probabilities. At threshold zero the automaton accepts a word when the accepting paths for that word have positive total probability.
 
 **Problem.** Every language accepted at threshold zero by a finite probabilistic automaton is regular.
 
-**How the definition helps.** Only which probabilities are positive matters (our own proof). Keeping the start states and transitions with positive probability gives a nondeterministic finite automaton for the same language, and its equivalence with deterministic automata gives regularity.
+**How the definition helps.** A sum of finitely many path probabilities is positive exactly when one of them is, so only which probabilities are positive matters (our own proof). Keep the start states and transitions with positive probability. This gives a nondeterministic finite automaton for the same language, and its equivalence with deterministic automata gives regularity.
 
 **Paper or page:** [On the Theory of Stochastic Automata](https://arxiv.org/abs/2103.14423v1). It says: “Each 0-stochastic language is regular.”
 
@@ -524,11 +524,11 @@
 
 *True by definition.* MSC 68Q45 (Formal languages and automata), 68Q42. arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** In Chomsky normal form a variable produces either two variables or one letter, so it derives a word of length at least 2 only by splitting it into two shorter nonempty pieces (our own). The start variable may also produce the empty word, and then it never appears on a right side.
+**Definition.** A grammar is in Chomsky normal form if every rule turns one variable into two variables or into one letter. The start variable may also produce the empty word, and then it never appears on a right side.
 
-**Problem.** Membership in a context-free language is decidable. For a grammar in Chomsky normal form, a table of substrings suffices.
+**Problem.** Whether a given word belongs to a given context-free language is decidable. For a grammar in Chomsky normal form, a finite table of the word’s substrings decides it.
 
-**How the definition helps.** Record which variables produce each substring, starting with single letters and then trying every split of each longer substring (our own). For empty input, check the start variable’s empty rule (our own). The general theorem uses the conversion of any context-free grammar to this form (our own).
+**How the definition helps.** A variable derives a word of length at least 2 only by splitting it into two shorter nonempty pieces (our own). So record which variables produce each substring, starting with single letters and then trying every split of each longer substring (our own). For empty input, check the start variable’s empty rule (our own). The general theorem uses the conversion of any context-free grammar to this form (our own).
 
 **Wikipedia:** [CYK algorithm](https://en.wikipedia.org/wiki/CYK_algorithm). It says: “The standard version of CYK operates only on context-free grammars given in Chomsky normal form (CNF).”
 
@@ -542,9 +542,9 @@
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** A complete deterministic finite automaton has exactly one next state for each state and letter, so each word has exactly one run from the start state. It accepts the word when that run ends in an accepting state.
+**Definition.** A complete deterministic finite automaton has exactly one next state for each state and letter. So each word has exactly one run from the start state. The automaton accepts the word when that run ends in an accepting state.
 
-**Problem.** The complement of a language accepted by a complete deterministic automaton has such an automaton with the same number of states.
+**Problem.** If a complete deterministic finite automaton accepts a language, another one with the same number of states accepts the complement of that language.
 
 **How the definition helps.** With one run per word, the final state decides both acceptance and rejection, so swapping accepting and rejecting states reverses every verdict. A nondeterministic machine first needs determinization by sets of states, which can increase the number of states exponentially (our own).
 
@@ -568,7 +568,7 @@
 
 **Wikipedia:** [Regular language](https://en.wikipedia.org/wiki/Regular_language). It says: “Even more, regular languages are closed under quotients with arbitrary languages: If L is regular then L / K is regular for any K.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Deterministic paths make regular word counts rational
 
@@ -576,15 +576,15 @@
 
 *True by definition.* MSC 68Q45 (Formal languages and automata), 05A15. arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** The transition count matrix M of a deterministic finite automaton has entry Mᵢⱼ equal to the number of letters sending state i to state j. Since each word has exactly one path (our own), (Mⁿ)ᵢⱼ counts the words of length n that lead from i to j.
+**Definition.** The transition count matrix M of a deterministic finite automaton has entry Mᵢⱼ equal to the number of letters sending state i to state j.
 
 **Problem.** For every regular language, the generating function ∑ₙ≥₀ cₙzⁿ, where cₙ counts accepted words of length n, is rational.
 
-**How the definition helps.** Summing zⁿMⁿ over n ≥ 0 gives (I − zM)⁻¹, whose entries are rational functions. The generating function sums the start-row entries of this matrix over the accepting columns.
+**How the definition helps.** Each word has exactly one path, so (Mⁿ)ᵢⱼ counts the words of length n that lead from state i to state j (our own). Summing zⁿMⁿ over n ≥ 0 gives (I − zM)⁻¹, whose entries are rational functions. The generating function sums the start-row entries of this matrix over the accepting columns.
 
 **Wikipedia:** [Regular language](https://en.wikipedia.org/wiki/Regular_language). It says: “The generating function of a language L is a rational function if L is regular.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Deterministic stack machines make complementation possible
 
@@ -592,15 +592,15 @@
 
 *Rules out counterexamples.* MSC 68Q45 (Formal languages and automata), 68Q42. arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** A deterministic pushdown automaton reads letters while using a stack, a store where only the top symbol is accessible, and has at most one possible move in each situation. The languages such machines accept are the deterministic context-free languages.
+**Definition.** A pushdown automaton reads letters while it uses a stack, a store where only the top symbol is accessible. It is deterministic if it has at most one possible move in each situation. A language is deterministic context-free if a deterministic pushdown automaton accepts it.
 
 **Problem.** The complement of every deterministic context-free language is deterministic context-free.
 
-**How the definition helps.** Determinism gives each input one run, hence one verdict to flip (our own). A normal-form theorem gives an equivalent machine that reads the whole input and always decides, so swapping its verdicts recognizes the complement. Without determinism this fails (our own): the words over a, b and c not of the form aⁿbⁿcⁿ form a context-free language whose complement is not context-free.
+**How the definition helps.** Determinism gives each input one run, hence one verdict to flip (our own). A normal-form theorem gives an equivalent machine that reads the whole input and always decides, so swapping its verdicts recognizes the complement. Without determinism this fails (our own). The words over a, b and c not of the form aⁿbⁿcⁿ form a context-free language, but its complement is not context-free.
 
 **Wikipedia:** [Deterministic context-free language](https://en.wikipedia.org/wiki/Deterministic_context-free_language). It says: “The set of deterministic context-free languages is closed under the following operations: complement”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Epsilon closure removes empty moves without adding states
 
@@ -616,7 +616,7 @@
 
 **Wikipedia:** [Nondeterministic finite automaton](https://en.wikipedia.org/wiki/Nondeterministic_finite_automaton). It says: “E(q) is known as the epsilon closure”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Keeping grammar variables on one side preserves regularity
 
@@ -624,15 +624,15 @@
 
 *Rules out counterexamples.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** A strictly right-linear grammar has only rules A → aB, A → a and A → ε. Until the last step of a derivation, the only variable sits at the right end, like the current state of a finite automaton (our own). A strictly left-linear grammar uses A → Ba in place of A → aB.
+**Definition.** A strictly right-linear grammar has only rules of the forms A → aB, A → a and A → ε. Here A and B are variables, a is a letter and ε is the empty word. A strictly left-linear grammar uses A → Ba in place of A → aB.
 
 **Problem.** Strictly right-linear grammars generate exactly the regular languages. The same holds if all rules are strictly left-linear, but not if both forms may be mixed.
 
-**How the definition helps.** The single variable at the right end acts as the current state of a finite automaton, and reading transitions back as rules gives the converse (our own). A letter-only rule leads to a final state, an empty rule marks the state accepting, and reversing words gives the left-linear case (our own). Mixing S → aT, T → Sb and S → ε generates the words aⁿbⁿ, which form a nonregular language (our own).
+**How the definition helps.** In a derivation, the only variable sits at the right end and acts as the current state of a finite automaton (our own). Reading transitions back as rules gives the converse (our own). A letter-only rule leads to a final state, an empty rule marks the state accepting, and reversing words gives the left-linear case (our own). Mixing S → aT, T → Sb and S → ε generates the words aⁿbⁿ, which form a nonregular language (our own).
 
 **Wikipedia:** [Regular grammar](https://en.wikipedia.org/wiki/Regular_grammar). It says: “Hence, the right-regular grammars generate exactly all regular languages.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Leftmost derivations turn grammars into stack machines
 
@@ -640,11 +640,11 @@
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** A leftmost derivation always expands the first remaining variable. So the unmatched rest of the sentential form is only used at its left end, like a stack seen from the top (our own).
+**Definition.** A leftmost derivation of a context-free grammar always expands the first remaining variable. A pushdown automaton is a finite-state machine with a stack, a store where only the top symbol is accessible.
 
 **Problem.** Every context-free grammar has a nondeterministic pushdown automaton that accepts exactly the words the grammar generates.
 
-**How the definition helps.** A pushdown automaton, a finite-state machine with a stack, can keep the unmatched rest of a leftmost derivation on its stack and guess each rule (our own). It starts with the start variable, replaces a top variable by a rule’s right side with the leftmost symbol on top, and removes a top letter that matches the next input letter (our own). It accepts when input and stack are both empty, and every generated word has a leftmost derivation (our own).
+**How the definition helps.** A leftmost derivation changes the unmatched rest of its current string only at the left end, so a stack can hold that rest (our own). The automaton starts with the start variable on its stack and guesses each rule (our own). It replaces a top variable by a rule’s right side, leftmost symbol on top, and removes a top letter that matches the input (our own). It accepts when input and stack are both empty, and every generated word has a leftmost derivation (our own).
 
 **Wikipedia:** [Pushdown automaton](https://en.wikipedia.org/wiki/Pushdown_automaton). It says: “The derivation process of the grammar is simulated in a leftmost way.”
 
@@ -658,11 +658,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** For a pushdown automaton, a finite-state machine with a stack, the variable \[p,A,q\] generates exactly the inputs read by runs that go from state p to state q and remove one stack symbol A without touching the stack below it.
+**Definition.** For a pushdown automaton, a finite-state machine with a stack, take one grammar variable \[p,A,q\] for all states p, q and stack symbols A. This variable generates exactly the inputs read by runs from p to q that remove A without touching the stack below it.
 
 **Problem.** Every language accepted by a nondeterministic pushdown automaton has a context-free grammar.
 
-**How the definition helps.** Such a run splits at the moments when the symbols that replaced A are removed one by one, so its rules write \[p,A,q\] as any letter read followed by one variable per pushed symbol (our own). Adjacent variables share the state where one removal ends and the next begins (our own). A machine that accepts by final state is first converted to acceptance by empty stack (our own).
+**How the definition helps.** Such a run splits at the moments when the symbols that replaced A are removed one by one (our own). So each rule writes \[p,A,q\] as the letter read, if any, followed by one variable for each pushed symbol (our own). Adjacent variables share the state where one removal ends and the next begins (our own). A machine that accepts by final state is first converted to acceptance by empty stack (our own).
 
 **Wikipedia:** [Pushdown automaton](https://en.wikipedia.org/wiki/Pushdown_automaton). It says: “one may construct a context-free grammar G such that N(M)=L(G).”
 
@@ -676,7 +676,7 @@
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** A nondeterministic finite automaton accepts a word when some path of letter-labelled arrows from a start state to an accepting state reads it. It may have several start states and several arrows with the same letter from one state, so reversing all its arrows gives another such automaton.
+**Definition.** A nondeterministic finite automaton accepts a word when some path of letter-labelled arrows from a start state to an accepting state reads it. It may have several start states, and several arrows with the same letter from one state.
 
 **Problem.** If L is regular, the language of its words written backwards is also regular.
 
@@ -684,7 +684,7 @@
 
 **Wikipedia:** [Regular language](https://en.wikipedia.org/wiki/Regular_language). It says: “Given a nondeterministic finite automaton to recognize L, an automaton for Lᴿ can be obtained by reversing all transitions and interchanging starting and finishing states.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Path languages turn finite automata into regular expressions
 
@@ -692,11 +692,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** Number the states 1 to n. For states p and q and 0 ≤ k ≤ n, R(p,q,k) is the set of words read along paths from p to q whose intermediate visits all go to states among 1 to k, even when a path passes through p or q on the way.
+**Definition.** Number the states of a finite automaton 1 to n. The path language R(p,q,k) is the set of words read along paths from p to q whose intermediate states are all among 1 to k. Here 0 ≤ k ≤ n, and the restriction does not apply to the two ends of the path.
 
 **Problem.** Every language recognized by a finite automaton can be written as a regular expression.
 
-**How the definition helps.** Allowing state k splits each path through it into an approach, any number of loops back to k, and a departure, so R(p,q,k) = R(p,q,k−1) ∪ R(p,k,k−1)R(k,k,k−1)\*R(k,q,k−1) (our own). With no intermediate states, paths have at most one edge, so each R(p,q,0) is a finite set of letters, plus the empty word when p = q (our own). After allowing every state, take the union of R(s,f,n) over the start state s and all accepting states f (our own).
+**How the definition helps.** A path through state k splits into an approach, any number of loops back to k, and a departure (our own). So R(p,q,k) = R(p,q,k−1) ∪ R(p,k,k−1)R(k,k,k−1)\*R(k,q,k−1), which builds each expression from earlier ones (our own). With no intermediate states, R(p,q,0) is a finite set of letters, plus the empty word when p = q (our own). The language is the union of R(s,f,n) over the start state s and all accepting states f (our own).
 
 **Wikipedia:** [Kleene's algorithm](https://en.wikipedia.org/wiki/Kleene%27s_algorithm). It says: “going through a state" means entering and leaving it”
 
@@ -710,15 +710,15 @@
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** A nondeterministic pushdown automaton has finitely many control states and one stack. A move reads one letter or none and depends on the state and top symbol; acceptance means some run reads the word and ends accepting. Only the stack is unbounded, so the finite control can also carry the state of a finite automaton (our own).
+**Definition.** A nondeterministic pushdown automaton has finitely many control states and one stack. A move reads one letter or none, and depends on the state and the top stack symbol. The automaton accepts a word when some run reads the whole word and ends in an accepting state.
 
 **Problem.** The intersection of a context-free language and a regular language is context-free.
 
-**How the definition helps.** Pair each pushdown state with a state of a deterministic finite automaton for the regular language, and accept when both accept (our own). The finite automaton moves on each letter read and stays still on moves that read no letter (our own). The remaining work is the theorem that pushdown automata and context-free grammars define the same languages (our own).
+**How the definition helps.** Only the stack is unbounded, so the finite control can also carry the state of a finite automaton (our own). Pair each pushdown state with a state of a deterministic finite automaton for the regular language, and accept when both accept (our own). The finite automaton moves on each letter read and stays still on moves that read no letter (our own). The remaining work is the theorem that pushdown automata and context-free grammars define the same languages (our own).
 
 **Wikipedia:** [Context-free language](https://en.wikipedia.org/wiki/Context-free_language). It says: “However, if L is a context-free language and D is a regular language then both their intersection L∩D and their difference L∖D are context-free languages.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Regular expressions make letter substitution preserve regularity
 
@@ -734,7 +734,7 @@
 
 **Wikipedia:** [Regular language](https://en.wikipedia.org/wiki/Regular_language). It says: “the trio operations: string homomorphism, inverse string homomorphism, and intersection with regular languages.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Regular expressions make regular languages closed under Kleene star
 
@@ -742,7 +742,7 @@
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** A language is regular when a regular expression denotes it, and expressions are built from the empty language and single letters by exactly three rules: union, concatenation and Kleene star. Star takes all finite concatenations of words from its operand, including the empty one.
+**Definition.** A language is regular when a regular expression denotes it. Regular expressions are built from the empty language and single letters by exactly three rules: union, concatenation and Kleene star. Star takes all finite concatenations of words from its operand, including the empty one.
 
 **Problem.** Regular languages are closed under union, concatenation and Kleene star.
 
@@ -750,7 +750,7 @@
 
 **Wikipedia:** [Regular language](https://en.wikipedia.org/wiki/Regular_language). It says: “If A is a regular language, A\* (Kleene star) is a regular language. Due to this, the empty string language {ε} is also regular.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Sets of reachable states make nondeterministic automata deterministic
 
@@ -766,7 +766,7 @@
 
 **Wikipedia:** [Powerset construction](https://en.wikipedia.org/wiki/Powerset_construction). It says: “In contrast, to simulate an NFA, one needs to keep track of a set of states: all of the states that the automaton could reach after seeing the same prefix of the input”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Nerode relation makes regularity a finite-index condition
 
@@ -774,11 +774,11 @@
 
 *True by definition.* MSC 68Q45 (Formal languages and automata), 68Q70. arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** Two strings x and y are Nerode equivalent for a language L when no ending tells them apart: for every string z, xz is in L exactly when yz is in L. Any deterministic automaton for L must therefore send inequivalent strings to different states (our own).
+**Definition.** Two strings x and y are Nerode equivalent for a language L when no ending tells them apart. That is, for every string z, xz is in L exactly when yz is in L.
 
 **Problem.** A language L is regular exactly when the Nerode relation has finitely many classes. The number of classes is then the number of states of the minimal deterministic automaton, which is unique up to isomorphism.
 
-**How the definition helps.** Equivalence survives adding a letter, so the classes form an automaton: reading a sends \[x\] to \[xa\], and the classes inside L accept (our own argument). Any deterministic automaton for L maps each reachable state onto the class of the strings that reach it, so it has at least as many states as there are classes. For a minimal automaton this onto map is one-to-one and preserves transitions and acceptance, which gives uniqueness.
+**How the definition helps.** Equivalence survives adding a letter, so the classes form an automaton (our own argument). In it, reading a letter c sends the class \[x\] to \[xc\], and the classes inside L accept. Any deterministic automaton for L sends inequivalent strings to different states, so it has at least as many states as classes (our own). In a minimal automaton, sending each state to the class of strings reaching it is an isomorphism onto the class automaton, which gives uniqueness.
 
 **Wikipedia:** [Myhill–Nerode theorem](https://en.wikipedia.org/wiki/Myhill%E2%80%93Nerode_theorem). It says: “The Myhill–Nerode theorem shows that finiteness is necessary and sufficient for language regularity.”
 
@@ -792,7 +792,7 @@
 
 *True by definition.* MSC 68Q45 (Formal languages and automata), 68Q70. arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** For a language L and a word u, the derivative of L after u is the set of words w that complete u to a word of L, that is, with uw in L.
+**Definition.** The derivative of a language L after a word u is the set of words w such that uw is in L.
 
 **Problem.** The derivative of L after uv equals the derivative after v of the derivative after u.
 
@@ -810,15 +810,15 @@
 
 *Rules out counterexamples.* MSC 68Q45 (Formal languages and automata), 68Q42. arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** Put the grammar in binary form: each rule gives two variables or one letter, only the start variable may give the empty word, and it never appears on a right side. Keep only useful variables, those that occur in some derivation of a finished word from the start, and draw an arrow from each variable to each variable on the right side of its rules.
+**Definition.** In binary form, each rule gives two variables or one letter, and a start variable on no right side may also give the empty word. A variable is useful if it occurs in some derivation of a word of letters from the start variable. The useful graph has an arrow A → B when a rule A → BC or A → CB has only useful variables.
 
-**Problem.** A context-free grammar in this form generates infinitely many words exactly when its graph contains a directed cycle.
+**Problem.** A context-free grammar in binary form generates infinitely many words exactly when its useful graph contains a directed cycle.
 
-**How the definition helps.** Each trip around a cycle of useful variables adds a side branch that produces a nonempty word, so the cycle gives longer and longer words (our own). Without a cycle, successful derivation trees have bounded depth, so only finitely many words occur (our own). Without the restrictions, S → S and S → a give a cycle but only one word (our own).
+**How the definition helps.** Each trip around a cycle adds a side branch that produces a nonempty word, so the cycle gives longer and longer words (our own). Without a cycle, successful derivation trees have bounded depth, so only finitely many words occur (our own). Without the restrictions, S → S and S → a give a cycle but only one word (our own).
 
 **Wikipedia:** [Context-free language](https://en.wikipedia.org/wiki/Context-free_language). It says: “It is decidable whether such a language is finite”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The least submonoid definition gives induction for word repetition
 
@@ -826,15 +826,15 @@
 
 *True by definition.* MSC 68Q70 (Algebraic theory of languages and automata), 68Q45. arXiv cs.FL. Level 2: later undergraduate.
 
-**Definition.** The star of a language L is the smallest set containing L and the empty word that is closed under joining words end to end. Equivalently, it consists of all finite concatenations of words from L.
+**Definition.** The star of a language L is the smallest set containing L and the empty word that is closed under joining words end to end.
 
 **Problem.** If a property holds for the empty word and every word in L and survives concatenation, it holds throughout the star of L.
 
-**How the definition helps.** The words with the property form a set that contains L and the empty word and is closed under joining, so the smallest such set, the star of L, lies inside it (our own). The remaining work is proving that finite concatenations form exactly that smallest set (our own).
+**How the definition helps.** The words with the property form a set that contains L and the empty word and is closed under joining (our own). The star of L is the smallest such set, so it lies inside this set. The remaining work is to prove that this smallest set consists of all finite concatenations of words from L (our own).
 
 **nLab:** [regular language](https://ncatlab.org/nlab/show/regular+language). It says: “is the smallest submonoid of V∗ that contains L(R).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Disjoint blocks reverse independently
 
@@ -842,11 +842,11 @@
 
 *True by definition.* MSC 68Q80 (Cellular automata (computational aspects)). arXiv nlin.CG. Level 2: later undergraduate.
 
-**Definition.** A block cellular automaton cuts the grid at each step into disjoint finite blocks of one shape and updates every block by the same map on its states, independently of all other blocks. Every assignment of states from a finite alphabet to the cells is an allowed configuration.
+**Definition.** A block cellular automaton cuts the grid at each step into disjoint finite blocks of one shape. It updates every block by the same map on block states, the block rule, independently of all other blocks. Every assignment of states from a finite alphabet to the cells is an allowed configuration.
 
 **Problem.** Each step is invertible exactly when the block rule is a permutation. The inverse of a schedule of steps uses the inverse rules in reverse order.
 
-**How the definition helps.** Each cell lies in exactly one block at each step, so a step can be undone block by block exactly when the block map is a permutation. If two block states had the same image, changing just that block would give two configurations with the same successor (our own). Undoing a schedule of steps applies the inverse maps in reverse order (our own).
+**How the definition helps.** Each cell lies in exactly one block at each step, so a block rule that is a permutation can be undone block by block. If two block states had the same image, changing just that block would give two configurations with the same successor (our own). Undoing a schedule of steps applies the inverse rules in reverse order (our own).
 
 **Wikipedia:** [Block cellular automaton](https://en.wikipedia.org/wiki/Block_cellular_automaton). It says: “As long as the rule for evolving each block is reversible, the entire automaton will also be.”
 
@@ -860,11 +860,11 @@
 
 *True by definition.* MSC 68Q80 (Cellular automata (computational aspects)). arXiv nlin.CG. Level 2: later undergraduate.
 
-**Definition.** Rule 90 replaces each bit on the integer line by the sum modulo two of its two neighbors. Encode a configuration with finitely many live cells as the polynomial ∑ᵢ bᵢxⁱ over the two-element field, with negative powers allowed; one step is then multiplication by x + x⁻¹.
+**Definition.** Rule 90 replaces each bit on the integer line by the sum modulo two of its two neighbors. The shift polynomial of a configuration with finitely many live cells is ∑ᵢ bᵢxⁱ, where bᵢ is the bit at cell i. Its coefficients lie in the two-element field, and negative powers of x are allowed.
 
 **Problem.** Start with only the origin live. At time t, every second cell from −t to t gives the parity of the corresponding entry in row t of Pascal’s triangle.
 
-**How the definition helps.** So t steps from the origin give (x + x⁻¹)ᵗ, whose coefficients the binomial theorem gives as row t of Pascal’s triangle modulo two (our own proof). Multiplying by x or by x⁻¹ shifts every bit one place, so adding the two shifts is exactly the cell update. The exponents of (x + x⁻¹)ᵗ run from −t to t in steps of two, so the cells between them are zero.
+**How the definition helps.** Multiplying by x or by x⁻¹ shifts every bit one place, so one step of Rule 90 is multiplication by x + x⁻¹. So t steps from the origin give (x + x⁻¹)ᵗ (our own proof). By the binomial theorem, its coefficients are row t of Pascal’s triangle modulo two (our own proof). Its exponents run from −t to t in steps of two, so the cells between them are zero.
 
 **Wikipedia:** [Rule 90](https://en.wikipedia.org/wiki/Rule_90). It says: “The diagram has a 1 wherever Pascal's triangle has an odd number, and a 0 wherever Pascal's triangle has an even number.”
 
@@ -878,7 +878,7 @@
 
 *Rules out counterexamples.* MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)). arXiv cs.DC. Level 2: later undergraduate.
 
-**Definition.** A history of completed register operations is linearizable when the operations fit in one sequential order that keeps real time and gives every observed result. Keeping real time means that an operation finishing before another starts comes first; each read returns the latest earlier write, or the initial value.
+**Definition.** A history of completed register operations is linearizable when the operations fit in one sequential order that keeps real time and gives every observed result. Keeping real time means that an operation that finishes before another starts comes first. Giving every observed result means that each read returns the latest earlier write, or the initial value.
 
 **Problem.** In a linearizable register, a read that starts after a write completes cannot return the older value if there is no other write.
 
@@ -896,9 +896,9 @@
 
 *True by definition.* MSC 68R05 (Combinatorics in computer science), 05B45. arXiv cs.DM. Level 2: later undergraduate.
 
-**Definition.** For fixed-orientation square tiles with colored edges, where touching edges must match, the row relation holds between a bottom color sequence a and a top sequence b when some valid doubly infinite row has exactly these boundaries. Composing two such relations joins two rows when the top of the first equals the bottom of the second, which is exactly the condition for stacking them.
+**Definition.** Take square tiles with colored edges that may not be rotated, where touching edges must match. The row relation relates color sequences a and b when some valid doubly infinite row of tiles has bottom boundary a and top boundary b. The composition of two relations R and S relates a to c when R relates a to some b and S relates b to c.
 
-**Problem.** The nth power of the one-row relation describes exactly the possible boundaries of strips of height n.
+**Problem.** The nth power of the row relation describes the strips of height n. It relates a to b exactly when some valid strip of height n has bottom boundary a and top boundary b.
 
 **How the definition helps.** Two strips stack exactly when the top of one equals the bottom of the other, so composition records stacking without the interior tiles (our own argument). Conversely, cutting a strip of height n after its first row supplies the middle sequence. Induction on n then gives the claim.
 
@@ -914,15 +914,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 68R10 (Graph theory (including graph drawing) in computer science). arXiv cs.DM, cs.DS. Level 2: later undergraduate.
 
-**Definition.** Given a matching in a finite undirected graph, a set of edges with no shared endpoints, an augmenting path is a path with distinct vertices and at least one edge that joins two unmatched vertices and alternates between edges outside and inside the matching. Swapping the edges along it gives a matching with one more edge.
+**Definition.** A matching in a finite undirected graph is a set of edges with no shared endpoints. An augmenting path for a matching is a path with distinct vertices that joins two unmatched vertices. Its edges alternate between edges outside the matching and edges inside it.
 
 **Problem.** A matching has maximum size exactly when it has no augmenting path.
 
-**How the definition helps.** Swapping along an augmenting path gives a larger matching, so a maximum matching has none (our own argument). Conversely, if a larger matching M′ exists, the edges in exactly one of M and M′ form alternating paths and even cycles. Some path has more edges of M′ than of M, and it is an augmenting path for M.
+**How the definition helps.** Swapping matching and non-matching edges along an augmenting path gives one more edge, so a maximum matching has no such path (our own argument). Conversely, if a larger matching M′ exists, the edges in exactly one of M and M′ form alternating paths and even cycles. Some path has more edges of M′ than of M, and it is an augmenting path for M.
 
 **Wikipedia:** [Berge's theorem](https://en.wikipedia.org/wiki/Berge%27s_theorem). It says: “D consists of paths and even cycles”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Layered walks test divisibility
 
@@ -948,11 +948,11 @@
 
 *True by definition.* MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C85. arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** Give each vertex v of a finite directed graph a number h(v), its potential, and change each edge weight w(u,v) to w(u,v) + h(u) − h(v). Along any path the inner potentials cancel, so its new weight is its old weight plus h(start) − h(end).
+**Definition.** A potential on a finite directed graph with edge weights gives each vertex v a number h(v). Reweighting by h changes each edge weight w(u,v) to w(u,v) + h(u) − h(v).
 
 **Problem.** Reweighting preserves the shortest paths between any fixed pair of vertices. If no cycle has negative weight, some potential makes every edge weight nonnegative.
 
-**How the definition helps.** So every path between two fixed vertices changes by the same amount, and the shortest ones stay shortest (our own). For the second claim, add a source with zero-weight edges to all vertices, and let h be the distances from it, which Bellman–Ford computes when no cycle is negative. Then h(v) ≤ h(u) + w for each edge u→v of weight w, so its new weight is nonnegative.
+**How the definition helps.** Along any path the inner potentials cancel, so every path between two fixed vertices changes by the same amount h(start) − h(end) (our own). So the shortest paths stay shortest. For the second claim, add a source with zero-weight edges to all vertices, and let h be the distances from it. These distances exist because no cycle is negative, and h(v) ≤ h(u) + w(u,v) makes every new weight nonnegative.
 
 **Wikipedia:** [Johnson's algorithm](https://en.wikipedia.org/wiki/Johnson%27s_algorithm). It says: “It works by using the Bellman–Ford algorithm to compute a transformation of the input graph that removes all negative weights”
 
@@ -966,11 +966,11 @@
 
 *True by definition. Confidence: medium.* MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C85. arXiv cs.DM, cs.DS. Level 2: later undergraduate.
 
-**Definition.** In a finite simple undirected graph, twins are vertices with the same neighbors outside the pair, so swapping two twins preserves every edge. For an indexed list of vertex sets, give each vertex its pattern, the indices of the sets containing it, and count the vertices of each pattern in each twin class.
+**Definition.** In a finite simple undirected graph, two vertices are twins if they have the same neighbors outside the pair. For an indexed list of vertex sets, the pattern of a vertex is the set of indices of the sets that contain it. The counts of the list record how many vertices of each pattern lie in each twin class, a maximal set of pairwise twins.
 
 **Problem.** Two lists of vertex sets with the same counts differ only by a relabeling that preserves adjacency. Any property of the sets that ignores vertex names therefore agrees for both lists.
 
-**How the definition helps.** Equal counts let us pair the vertices of each pattern inside each twin class (our own proof). Permuting vertices within twin classes preserves adjacency, so this pairing is a relabeling that preserves edges and carries each set to its partner. Any property that ignores vertex names therefore agrees for both lists.
+**How the definition helps.** Equal counts let us pair the vertices of each pattern inside each twin class (our own proof). Swapping two twins preserves every edge, so this pairing is a relabeling that preserves adjacency and carries each set to its partner. Any property that ignores vertex names therefore agrees for both lists.
 
 **Paper or page:** [Simplified Algorithmic Metatheorems Beyond MSO: Treewidth and Neighborhood Diversity](https://arxiv.org/abs/1703.00544v5). It says: “Then either each realization μ of σ satisfies φ or no realization of σ satisfies φ.”
 
@@ -984,11 +984,11 @@
 
 *True by definition. Confidence: medium.* MSC 68R15 (Combinatorics on words), 37B10. arXiv math.CO, math.DS. Level 2: later undergraduate.
 
-**Definition.** Sturmian words, the binary sequences with exactly n + 1 blocks of each length n ≥ 1, are exactly the sequences of successive differences of ⌊nθ + x⌋, or of ⌈nθ + x⌉, with θ irrational in (0, 1) and x real. So the number of ones in a block telescopes to a difference of two floors, or of two ceilings.
+**Definition.** A Sturmian word is the binary sequence with nth letter ⌊(n+1)θ+x⌋ − ⌊nθ+x⌋, or the same with ceilings. Here θ is irrational in (0, 1) and x is real.
 
 **Problem.** Every Sturmian word is balanced, meaning that any two blocks of equal length differ in their counts of ones by at most one. The frequency of ones is θ.
 
-**How the definition helps.** The block of length n starting at m has ⌊(m+n)θ+x⌋ − ⌊mθ+x⌋ ones, and this number is ⌊nθ⌋ or ⌈nθ⌉, and likewise for ceilings (our own argument). So any two blocks of length n differ by at most one in their counts. Dividing the count in the first n letters by n gives θ in the limit.
+**How the definition helps.** The number of ones in a block telescopes: the block of length n starting at m has ⌊(m+n)θ+x⌋ − ⌊mθ+x⌋ ones (our own argument). This number is ⌊nθ⌋ or ⌈nθ⌉, and likewise for ceilings, so any two blocks of length n differ by at most one in their counts. Dividing the count in the first n letters by n gives θ in the limit.
 
 **Wikipedia:** [Sturmian word](https://en.wikipedia.org/wiki/Sturmian_word). It says: “The sequence w is Sturmian if it is the difference of non-homogeneous Beatty sequences, that is, for some x∈\[0,1) and some irrational θ∈(0,1)”
 
@@ -1002,11 +1002,11 @@
 
 *Rules out counterexamples.* MSC 68T20 (Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)). arXiv cs.AI. Level 2: later undergraduate.
 
-**Definition.** A heuristic h is consistent when h(goal) = 0 and h(u) ≤ c(u,v) + h(v) for every edge u→v, so every reweighted edge cost c(u,v) + h(v) − h(u) is nonnegative. A\* always expands a vertex that minimizes its known path cost plus h.
+**Definition.** A heuristic h estimates the remaining cost from each vertex to the goal. It is consistent when h(goal) = 0 and h(u) ≤ c(u,v) + h(v) for every edge u→v of cost c(u,v). A\* always expands a vertex that minimizes its known path cost plus h.
 
 **Problem.** On a finite graph with nonnegative edge costs, A\* with a consistent heuristic finds a cheapest path to each vertex by its first expansion.
 
-**How the definition helps.** With the reweighted costs, path costs change by a telescoping constant, so A\* expands vertices in the same order as Dijkstra’s algorithm and inherits its correctness. Without consistency it fails on S→A, S→B, B→A and A→G with costs 3, 1, 1 and 3 (our own). With h(B) = 4 and all other estimates zero, A\* expands A at cost 3 before it finds cost 2.
+**How the definition helps.** Consistency makes every reweighted edge cost c(u,v) + h(v) − h(u) nonnegative. Path costs then change by a telescoping constant, so A\* expands vertices in the order of Dijkstra’s algorithm and inherits its correctness. Without consistency it fails on S→A, S→B, B→A and A→G with costs 3, 1, 1 and 3 (our own). With h(B) = 4 and all other estimates zero, A\* expands A at cost 3 before it finds cost 2.
 
 **Wikipedia:** [Consistent heuristic](https://en.wikipedia.org/wiki/Consistent_heuristic). It says: “then A\* is equivalent to best-first search on that graph using Dijkstra's algorithm.”
 
@@ -1020,15 +1020,15 @@
 
 *Rules out counterexamples.* MSC 68T27 (Logic in artificial intelligence), 68T30. arXiv cs.AI. Level 2: later undergraduate.
 
-**Definition.** For a finite ground program with one atom per rule head and a guessed set I of true atoms, the reduct deletes every rule with a negated atom in I and erases the remaining negative premises. I is a stable model when it equals the least set closed under the reduct’s rules, the facts that forward chaining reaches from rules without premises.
+**Definition.** Take a finite logic program without variables, with one atom in each rule head, and a guessed set I of true atoms. The reduct deletes every rule that has a negated premise “not a” with a in I, and erases the remaining negated premises. I is a stable model when it equals the least set of atoms closed under the rules of the reduct.
 
-**Problem.** Each fact in a stable model has a finite derivation using the reduct. A cycle of rules cannot establish its own facts without an outside derivation.
+**Problem.** Each atom in a stable model has a finite derivation by rules of the reduct. A cycle of rules cannot establish its own atoms without an outside derivation.
 
-**How the definition helps.** The least closed set is built by adding only facts whose premises already hold, so every fact gets a finite derivation (our own explanation). A cycle with no outside seed never fires. The program “p if p” has {p} as an ordinary model, but its only stable model is empty (our own example).
+**How the definition helps.** The least closed set is built by adding only atoms whose premises already hold, so every atom gets a finite derivation (our own explanation). A cycle with no outside seed never fires. The program “p if p” has {p} as an ordinary model, but its only stable model is empty (our own example).
 
 **Wikipedia:** [Stable model semantics](https://en.wikipedia.org/wiki/Stable_model_semantics). It says: “We say that I is a stable model of P if I is the stable model of the reduct of P relative to I.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Moral graphs make blankets symmetric
 
@@ -1036,11 +1036,11 @@
 
 *True by definition.* MSC 68T37 (Reasoning under uncertainty in the context of artificial intelligence). arXiv cs.AI. Level 2: later undergraduate.
 
-**Definition.** In a Bayesian network, the graphical Markov blanket of a vertex is its parents, its children and its children’s other parents. These are exactly its neighbors in the moral graph, which joins each pair of parents of a common child and forgets edge directions.
+**Definition.** In a Bayesian network, the graphical Markov blanket of a vertex is its parents, its children and its children’s other parents. The moral graph joins each pair of parents of a common child and then forgets all edge directions.
 
 **Problem.** In a Bayesian network, one node belongs to another node’s graphical Markov blanket exactly when the reverse holds.
 
-**How the definition helps.** Being neighbors in an undirected graph is symmetric, so blanket membership is symmetric (our own proof). Original arrows give the parents and children, and the added edges give the other parents of each child.
+**How the definition helps.** The blanket of a vertex is exactly its set of neighbors in the moral graph. Original arrows give the parents and children, and the added edges give the other parents of each child. Being neighbors in an undirected graph is symmetric, so blanket membership is symmetric (our own proof).
 
 **Paper or page:** [Markov Blanket Discovery using Minimum Message Length](https://arxiv.org/abs/2107.08140). It says: “For any two distinct variables Xᵢ, Xⱼ ∈ X: Xⱼ ∈ MBᵢ ⇔ Xᵢ ∈ MBⱼ.”
 
@@ -1054,11 +1054,11 @@
 
 *True by definition. Confidence: medium.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 52C35. arXiv cs.CG. Level 2: later undergraduate.
 
-**Definition.** For k ≥ 1 and k+1 planar points with distinct horizontal coordinates, the points are positive if some k-times differentiable function through them has a nonnegative kth derivative on the interval they span. Their interpolating polynomial, of degree at most k, is one candidate, and its kth derivative is the constant k! times its xᵏ coefficient.
+**Definition.** Take k+1 points in the plane with distinct horizontal coordinates, where k ≥ 1. The points are positive if some k-times differentiable function through them has a nonnegative kth derivative on the interval they span. Their interpolating polynomial is the unique polynomial of degree at most k through them.
 
 **Problem.** The points are positive exactly when the coefficient of xᵏ in their interpolating polynomial is nonnegative. Likewise, some function through them has a nonpositive kth derivative everywhere exactly when that coefficient is nonpositive.
 
-**How the definition helps.** So a nonnegative coefficient makes the interpolating polynomial P a witness (our own proof). For any witness f, f − P vanishes at k+1 points, so repeated Rolle’s theorem gives a point where f⁽ᵏ⁾ = P⁽ᵏ⁾, and the coefficient is nonnegative. Reversing all signs gives the nonpositive case.
+**How the definition helps.** The kth derivative of the interpolating polynomial P is the constant k! times its xᵏ coefficient. So a nonnegative coefficient makes P a witness (our own proof). For any witness f, f − P vanishes at k+1 points, so repeated Rolle’s theorem gives a point where P⁽ᵏ⁾ = f⁽ᵏ⁾ ≥ 0. Reversing all signs gives the nonpositive case.
 
 **Paper or page:** [Higher-order Erdos--Szekeres theorems](https://arxiv.org/abs/1111.3824v3). It says: “and it equals f⁽ᵏ⁾(x)/k! (which is a constant function).”
 
@@ -1090,15 +1090,15 @@
 
 *True by definition. Confidence: medium.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 68P05. arXiv cs.GR, cs.CG. Level 2: later undergraduate.
 
-**Definition.** Take a consistently oriented polygon mesh where every edge borders two faces and every vertex has a single ring of faces around it. Each edge splits into two opposite half edges, one per face, and each stores its twin, the reverse half edge, and its next, the following half edge around its face.
+**Definition.** Take a consistently oriented polygon mesh where every edge borders two faces and every vertex has a single ring of faces around it. A half-edge structure splits each edge into two opposite half edges, one for each face. Each half edge stores its twin, the reverse half edge, and its next, the following half edge around its face.
 
-**Problem.** Starting from any outgoing half edge at a vertex, repeatedly taking the twin and then the successor visits every outgoing half edge before returning.
+**Problem.** From any outgoing half edge at a vertex, repeatedly taking the twin and then its next visits every outgoing half edge there before returning.
 
-**How the definition helps.** A half edge leaving a vertex has a twin that ends there, and the twin’s next leaves the vertex along the neighboring face in the ring (our own proof). So each twin-then-next step moves once around the ring. A single ring gives one cycle through every outgoing half edge.
+**How the definition helps.** The twin of a half edge leaving a vertex ends there, and the twin’s next leaves the vertex along the neighboring face (our own proof). So each twin-then-next step moves one face around the ring. A single ring gives one cycle through every outgoing half edge.
 
 **Wikipedia:** [Doubly connected edge list](https://en.wikipedia.org/wiki/Doubly_connected_edge_list). It says: “A half-edge has a pointer to the next half-edge and previous half-edge of the same face.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lower envelopes give power diagrams
 
@@ -1106,9 +1106,9 @@
 
 *True by definition.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)). arXiv cs.CG. Level 2: later undergraduate.
 
-**Definition.** Give each center c in Euclidean space a weight w, and define its power at x as \|x − c\|² − w = x·x − 2c·x + c·c − w. The power cell of a center is the set of points where its power is the smallest, ties included.
+**Definition.** Give each of finitely many centers c in Euclidean space a real weight w. The power of a center at a point x is \|x − c\|² − w, which equals x·x − 2c·x + c·c − w. The power cell of a center is the set of points where its power is the smallest, ties included.
 
-**Problem.** Each power cell is the set where one affine function attains the pointwise minimum of all the functions. An affine function is a linear function plus a constant.
+**Problem.** There is one affine function for each center, and each power cell is the set where its center’s function is the smallest. An affine function is a linear function plus a constant.
 
 **How the definition helps.** Every center’s power contains the same term x·x, so dropping it changes no comparison and no tie (our own). What remains for center c is the affine function c·c − 2c·x − w, so its minimizing region is exactly the power cell.
 
@@ -1124,11 +1124,11 @@
 
 *Rules out counterexamples.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)). arXiv cs.CG. Level 2: later undergraduate.
 
-**Definition.** The Gabriel graph of a finite planar point set joins p and q exactly when the closed disk with diameter pq contains no third point. A third point r in that disk is strictly closer to both p and q than they are to each other.
+**Definition.** The Gabriel graph of a finite planar point set joins p and q exactly when the closed disk with diameter pq contains no third point.
 
 **Problem.** A Euclidean minimum spanning tree connects all the points with minimum total edge length. Every edge of every such tree belongs to the Gabriel graph.
 
-**How the definition helps.** If a minimum tree had an edge pq with a point r in its disk, delete pq and join r to whichever of p and q lies in the other component (our own proof). The new edge is shorter than pq, so the tree gets shorter, which contradicts minimality.
+**How the definition helps.** A third point r in the closed disk with diameter pq is strictly closer to both p and q than they are to each other. If a minimum tree had such an edge, delete it and join r to the end of pq in the other component (our own proof). The new edge is shorter than pq, so the tree gets shorter, which contradicts minimality.
 
 **Wikipedia:** [Gabriel graph](https://en.wikipedia.org/wiki/Gabriel_graph), [Euclidean minimum spanning tree](https://en.wikipedia.org/wiki/Euclidean_minimum_spanning_tree). It says: “The Gabriel graph contains, as subgraphs, the Euclidean minimum spanning tree, the relative neighborhood graph, and the nearest neighbor graph.”
 
@@ -1160,15 +1160,15 @@
 
 *True by definition.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)). arXiv cs.GR. Level 2: later undergraduate.
 
-**Definition.** A normal covector to a plane is a nonzero linear functional that is zero on every tangent vector; its coefficient column n gives the equation nᵀv = 0. After an invertible map A, the new equation must hold at Av exactly when the old one holds at v.
+**Definition.** A normal covector to a plane is a nonzero linear functional that is zero on every tangent vector of the plane. Its coefficient column n gives the plane equation nᵀv = 0. An invertible linear map A transports the plane, and the new equation must hold at Av exactly when the old one holds at v.
 
-**Problem.** Transport a plane equation by an invertible linear transformation. The new coefficient column equals the inverse transpose times the old column.
+**Problem.** When an invertible linear map A transports a plane, the coefficient column of the new plane equation is (A⁻¹)ᵀn. So normals transform by the inverse transpose of A.
 
 **How the definition helps.** A transformed tangent vector w comes from A⁻¹w, so the new equation is nᵀA⁻¹w = 0 (our own derivation). Its coefficient column is (A⁻¹)ᵀn.
 
 **Wikipedia:** [Normal (geometry)](https://en.wikipedia.org/wiki/Normal_%28geometry%29). It says: “Therefore, one should use the inverse transpose of the linear transformation when transforming surface normals.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Turn signs order rays
 
@@ -1176,11 +1176,11 @@
 
 *Rules out counterexamples.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 52C35. arXiv cs.CG. Level 2: later undergraduate.
 
-**Definition.** For labelled planar points with no three on a line, the order type records whether each ordered triple turns clockwise or counterclockwise. Seen from a vertex a of the convex hull, the smallest convex set containing the points, all other points lie within an angle less than a half turn (our own).
+**Definition.** For labelled planar points with no three on a line, the order type records whether each ordered triple turns clockwise or counterclockwise. A hull vertex is a corner of the convex hull, the smallest convex set containing the points.
 
 **Problem.** At a hull vertex a, put p before q when the turn from a through p to q is counterclockwise. This rule totally orders all other points.
 
-**How the definition helps.** Inside such an angle, the turn from a through p to q is counterclockwise exactly when q lies counterclockwise of p, which is an ordinary angular order (our own argument). At the center of an equilateral triangle the same comparison cycles through the three corners, so a hull vertex is needed.
+**How the definition helps.** Seen from a hull vertex a, all other points lie within an angle less than a half turn (our own). Inside such an angle, the triple a, p, q turns counterclockwise exactly when q follows p in angular order (our own argument). Angular order within less than a half turn is a total order. At the center of an equilateral triangle the same comparison cycles through the three corners, so a hull vertex is needed.
 
 **Paper or page:** [A canonical tree decomposition for order types, and some applications](https://arxiv.org/abs/2403.10311v2). It says: “defines a strict total order on X ∖ {a}.”
 
@@ -1196,7 +1196,7 @@
 
 **Definition.** For nondecreasing knots tᵢ, the degree-zero B-spline Nᵢ,₀ is 1 on \[tᵢ,tᵢ₊₁) and 0 elsewhere. Each degree-p function blends two neighbors: Nᵢ,ₚ(x) = (x−tᵢ)Nᵢ,ₚ₋₁(x)/(tᵢ₊ₚ−tᵢ) + (tᵢ₊ₚ₊₁−x)Nᵢ₊₁,ₚ₋₁(x)/(tᵢ₊ₚ₊₁−tᵢ₊₁), with zero-denominator terms read as zero. The spline curve ∑ᵢ Nᵢ,ₚ(x)Pᵢ uses the control point Pᵢ only through Nᵢ,ₚ.
 
-**Problem.** Changing one control point of a degree-p B-spline can affect the curve only within the closed interval covering its p+1 knot spans.
+**Problem.** Changing the control point Pᵢ of a degree-p B-spline curve changes the curve only on the interval \[tᵢ,tᵢ₊ₚ₊₁\], which covers p+1 knot spans.
 
 **How the definition helps.** So moving Pᵢ changes the curve only where Nᵢ,ₚ is nonzero (our own proof). Nᵢ,₀ vanishes outside one span, and each recursion step joins two neighbors whose supports lie in \[tᵢ,tᵢ₊ₚ₊₁\]. By induction, Nᵢ,ₚ vanishes outside these p+1 spans.
 
@@ -1217,11 +1217,11 @@
 
 **Problem.** Eroding by B and then by C equals one erosion by the set of all sums b+c from B and C.
 
-**How the definition helps.** Eroding by B and then by C keeps x exactly when x + c + B fits in A for every c in C, that is, when every x + c + b lies in A (our own proof). These points form the translated sum probe, so the two erosions agree.
+**How the definition helps.** Eroding by B and then by C keeps x exactly when x+c+B fits in A for every c in C (our own proof). This holds exactly when every point x+c+b lies in A. These points form the sum probe translated by x, so the two erosions agree.
 
 **Wikipedia:** [Erosion (morphology)](https://en.wikipedia.org/wiki/Erosion_%28morphology%29). It says: “The erosion satisfies (A⊖B)⊖C = A⊖(B⊕C), where ⊕ denotes the morphological dilation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Arithmetic maps commute with dynamic programming
 
@@ -1247,11 +1247,11 @@
 
 *True by definition. Confidence: medium.* MSC 68W05 (Nonnumerical algorithms), 68W40. arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** Order the calculations so that every input comes before its use. At each point in the order, the live values are earlier results that some later calculation still needs, and the frontier width is the largest number of live values at any point.
+**Definition.** Order the calculations so that every input comes before its use. At each point in the order, the live values are the earlier results that some later calculation still needs. The frontier width is the largest number of live values at any point.
 
-**Problem.** Assume the order and last uses are available, values and labels occupy constant space, and each update needs bounded input and constant temporary space. Excluding input and streamed output, the calculation needs at most a constant times one plus the frontier width in working words.
+**Problem.** Assume the order and last uses are available, values and labels occupy constant space, and each update needs bounded input and constant temporary space. Excluding input and streamed output, the calculation needs at most a constant times (1 + frontier width) words of working space.
 
-**How the definition helps.** Only live values can be needed again, so one pass that keeps each live value with its label and discards it after its last use suffices (our own argument). Each kept value takes constant space, and each update adds only constant temporary space.
+**How the definition helps.** Only live values can be needed again (our own argument). So one pass suffices that keeps each live value with its label and discards it after its last use. Each kept value takes constant space, and each update adds only constant temporary space.
 
 **Paper or page:** [Universal Hirschberg for Width Bounded Dynamic Programs](https://arxiv.org/abs/2512.10132v1). It says: “can be recomputed using additional workspace O(ω) (in words).”
 
@@ -1265,11 +1265,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 68W05 (Nonnumerical algorithms), 05C85. arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** In cuckoo hashing, draw a bipartite graph that joins each key to every slot where it may be stored, counting each place in a shared location as its own slot. If overflow storage is allowed, also join every key to each overflow slot. A placement is then a matching that gives every key its own slot.
+**Definition.** In cuckoo hashing, consider the bipartite graph that joins each key to every slot where it may be stored. A location that holds several keys counts as several slots, and each overflow slot, if overflow storage is allowed, is joined to every key. A placement is a matching in this graph that gives every key its own slot.
 
 **Problem.** A placement exists exactly when every set of keys has at least as many neighboring slots as keys.
 
-**How the definition helps.** Hall’s theorem says that a matching covering every key exists exactly when every set of keys has at least as many neighboring slots as keys. This tests whether a placement exists, regardless of how the keys are inserted (our own explanation).
+**How the definition helps.** A placement is a matching that covers every key, and Hall’s theorem says exactly when such a matching exists. Its condition is that every set of keys has at least as many neighboring slots as keys. This tests whether a placement exists, regardless of how the keys are inserted (our own explanation).
 
 **Paper or page:** [Cuckoo Hashing in Cryptography: Optimal Parameters, Robustness and Applications](https://arxiv.org/abs/2306.11220v1). It says: “the construction failure probability is equal to the probability that there exists a subset of left vertices X such that \|N(X)\| &lt; \|X\|”
 
@@ -1283,7 +1283,7 @@
 
 *True by definition.* MSC 68W05 (Nonnumerical algorithms). arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** For a feasible flow in a finite network with distinct source and sink, the residual graph has an edge wherever flow can still change: forward with capacity c − f when c − f &gt; 0, and backward with capacity f when f &gt; 0. Feasible means 0 ≤ f ≤ c on each edge and conservation at all other vertices.
+**Definition.** A feasible flow f in a finite network obeys 0 ≤ f ≤ c on each edge, where c is the capacity. It also conserves flow at every vertex other than the source and the sink. Its residual graph has a forward edge of capacity c−f where f &lt; c, and a backward edge of capacity f where f &gt; 0.
 
 **Problem.** A flow is maximum exactly when its residual graph has no path from source to sink.
 
@@ -1301,7 +1301,7 @@
 
 *True by definition.* MSC 68W15 (Distributed algorithms), 68M14. arXiv cs.DC. Level 2: later undergraduate.
 
-**Definition.** One event happens before another if a chain of local steps and message deliveries leads from the first to the second. Lamport timestamps increase strictly along each process, and a receipt gets a number larger than both its previous timestamp and the message’s, so timestamps increase along every chain.
+**Definition.** One event happens before another if a chain of local steps and message deliveries leads from the first to the second. Lamport timestamps are numbers that increase strictly along each process. A receipt gets a number larger than both the previous timestamp of its process and the timestamp of the message.
 
 **Problem.** Ordering events by timestamp and then by process identifier gives a total order that respects happened-before.
 
@@ -1319,7 +1319,7 @@
 
 *True by definition.* MSC 68W15 (Distributed algorithms). arXiv cs.DC. Level 2: later undergraduate.
 
-**Definition.** An event’s vector clock records, for each process, how many of that process’s events lie in the event’s causal history, the event and everything that causally precedes it. Causal precedence is the transitive closure of local event order and the links from each send to its receipt.
+**Definition.** The causal history of an event is the event and everything that causally precedes it. Causal precedence is the transitive closure of local event order and the links from each send to its receipt. The vector clock of an event records, for each process, how many events of that process lie in its causal history.
 
 **Problem.** One event causally precedes another exactly when its vector is at most the other's in every coordinate and smaller in some coordinate.
 
@@ -1355,7 +1355,7 @@
 
 *True by definition.* MSC 68W20 (Randomized algorithms). arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** A universal family maps keys to m bins, and a function chosen from it at random puts any fixed pair of distinct keys in the same bin with probability at most 1/m.
+**Definition.** A universal family is a set of functions from keys to m bins. A function chosen uniformly at random from it puts any two fixed distinct keys in the same bin with probability at most 1/m.
 
 **Problem.** Fix n distinct keys before choosing the function. The expected number of unordered pairs sharing a bin is at most n(n − 1)/(2m).
 
@@ -1399,7 +1399,7 @@
 
 **Wikipedia:** [Burrows–Wheeler transform](https://en.wikipedia.org/wiki/Burrows%E2%80%93Wheeler_transform). It says: “all circular permutations of a string have the same Burrows–Wheeler transform.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Neighboring suffixes reveal shared prefixes
 
@@ -1407,11 +1407,11 @@
 
 *True by definition.* MSC 68W32 (Algorithms on strings), 68R15. arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** Sort all suffixes of a string in dictionary order and record, for each adjacent pair, the length of their longest common prefix. In sorted order, a prefix shared by two suffixes is shared by every suffix between them.
+**Definition.** Sort all suffixes of a string in dictionary order. The longest-common-prefix array records, for each adjacent pair in this order, the length of their longest common prefix.
 
 **Problem.** For two distinct suffixes, the length of their longest common prefix equals the smallest recorded length between their positions in sorted order.
 
-**How the definition helps.** A prefix shared by the endpoints is shared by each adjacent pair between them, so it is at most the smallest recorded length. Conversely, each adjacent pair agrees on that many characters, so the endpoints agree on them too (our own proof). Fast repeated queries then need only a range-minimum structure on the array.
+**How the definition helps.** In sorted order, a prefix shared by two suffixes is shared by every suffix between them. So it is shared by each adjacent pair between them, and its length is at most the smallest recorded length. Conversely, each adjacent pair agrees on that many characters, so the endpoints agree on them too (our own proof). Fast repeated queries then need only a range-minimum structure on the array.
 
 **Wikipedia:** [LCP array](https://en.wikipedia.org/wiki/LCP_array). It says: “the length of the longest prefix that is shared by all of these suffixes is the minimum value in the interval”
 
@@ -1425,11 +1425,11 @@
 
 *True by definition.* MSC 68W32 (Algorithms on strings), 68R15. arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** A suffix array lists the starting positions of a string’s suffixes in dictionary order of the suffixes. Dictionary order keeps all suffixes that begin with a given pattern together in one block.
+**Definition.** A suffix array lists the starting positions of a string’s suffixes in dictionary order of the suffixes.
 
 **Problem.** For a nonempty pattern, all matching starting positions form one possibly empty interval in the suffix array. Two binary searches find its ends.
 
-**How the definition helps.** A pattern occurs at a position exactly when the suffix there begins with the pattern. Those suffixes form one interval, because a suffix between two matches cannot differ from the pattern without leaving that order (our own). Binary search finds each end of the interval.
+**How the definition helps.** A pattern occurs at a position exactly when the suffix there begins with the pattern. In dictionary order, a suffix between two suffixes that begin with the pattern also begins with it, so the matches form one interval (our own). Binary search finds each end of the interval.
 
 **Wikipedia:** [Suffix array](https://en.wikipedia.org/wiki/Suffix_array). It says: “these suffixes will be grouped together in the suffix array and can be found efficiently with two binary searches.”
 
@@ -1443,11 +1443,11 @@
 
 *True by definition.* MSC 68W32 (Algorithms on strings), 68R15. arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** Build the tree of all prefixes of the dictionary’s nonempty words, with the empty prefix at the root and the nodes for whole words marked. Each nonroot node has a suffix link to the node of its longest proper suffix in the tree, so following links lists its endings in the tree from longest to shortest.
+**Definition.** Build the tree of all prefixes of the dictionary’s nonempty words, with the empty prefix at the root and the nodes for whole words marked. Each nonroot node has a suffix link to the node of its longest proper suffix that is in the tree.
 
-**Problem.** After a text position, start at the longest matching prefix node that ends there. The marked nodes on its suffix-link chain, including the starting node, are exactly the dictionary words ending there.
+**Problem.** At a text position, let v be the node of the longest prefix in the tree that ends there. The marked nodes on the suffix-link chain from v, including v, are exactly the dictionary words that end at that position.
 
-**How the definition helps.** Every dictionary word that ends at the text position is a suffix of the longest matching prefix, so its node lies on the chain (our own proof). Each shorter ending in the tree is a suffix of the next longer one, so the chain reaches all of them, and the marks pick out the words. The remaining work is building the links and tracking the longest match as characters arrive.
+**How the definition helps.** Following suffix links from a node lists its suffixes that are in the tree, from longest to shortest. Each dictionary word ending at the position is such a suffix of the longest match, so its node is on the chain (our own proof). The marks pick out the words among the nodes of the chain. The remaining work is building the links and tracking the longest match as characters arrive.
 
 **Wikipedia:** [Aho–Corasick algorithm](https://en.wikipedia.org/wiki/Aho%E2%80%93Corasick_algorithm). It says: “There is a blue directed "suffix" arc from each node to the node that is the longest possible strict suffix of it in the graph.”
 
@@ -1461,15 +1461,15 @@
 
 *True by definition.* MSC 68W40 (Analysis of algorithms). arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** Assign each state of a data structure a number called its potential, and define the amortized cost of an operation as its actual cost plus the change in potential. Over a sequence of operations these changes telescope to the final potential minus the initial one (our own).
+**Definition.** A potential assigns a number to each state of a data structure. The amortized cost of an operation is its actual cost plus the change in potential that it causes.
 
 **Problem.** If the potential starts at zero and stays nonnegative, total amortized cost bounds total actual cost from above.
 
-**How the definition helps.** So total amortized cost equals total actual cost plus the final potential minus the initial zero, and that remainder is nonnegative (our own). The remaining work is finding a useful potential.
+**How the definition helps.** Over a sequence of operations the changes in potential telescope to the final potential minus the initial one (our own). So total amortized cost equals total actual cost plus the final potential minus the initial zero, and that remainder is nonnegative (our own). The remaining work is finding a useful potential.
 
 **Wikipedia:** [Amortized analysis](https://en.wikipedia.org/wiki/Amortized_analysis). It says: “The amortized cost is the immediate cost plus the change in potential.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Linearizability can be checked separately
 
@@ -1477,11 +1477,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 68M14 (Distributed systems), 68W15. arXiv cs.DC. Level 3: graduate.
 
-**Definition.** A history of completed operations is linearizable when all operations fit in one serial order that gives each object its specified results and respects real time: an operation that finishes before another starts comes first.
+**Definition.** A history of completed operations is linearizable when they fit in one serial order that gives each object its specified results and respects real time. Respecting real time means that an operation that finishes before another starts comes first.
 
 **Problem.** Consider a finite history of completed operations, each on one object, with one outstanding call per process at most. The history is linearizable exactly when each object’s history is linearizable.
 
-**How the definition helps.** Real time only constrains operations whose intervals do not overlap, so each object’s serial order can be placed inside actual time and merged. In our own proof, give each operation the latest call time among itself and its predecessors in its object’s order, and merge all lists by these times, keeping each object’s order at ties. Restricting a global order to one object keeps both conditions, which gives the converse.
+**How the definition helps.** Real time only constrains operations whose intervals do not overlap, so each object’s serial order can be placed inside actual time and merged. Give each operation the latest call time among itself and its predecessors in its object’s order (our own proof). Merge all the orders by these times, and keep each object’s order at ties. Restricting a global order to one object keeps both conditions, which gives the converse.
 
 **Wikipedia:** [Linearizability](https://en.wikipedia.org/wiki/Linearizability). It says: “If an operation op₁ completes (gets a response) before op₂ begins (invokes), then op₁ precedes op₂ in σ.”
 
@@ -1549,7 +1549,7 @@
 
 *Rules out counterexamples.* MSC 68N15 (Theory of programming languages), 03B38. arXiv cs.PL, cs.LO. Level 3: graduate.
 
-**Definition.** Hindley–Milner makes a name polymorphic only when a let binds it: the inferred type is generalized over its type variables not free in the environment, and each use instantiates them with monotypes. A lambda parameter keeps one monotype throughout its scope.
+**Definition.** The Hindley–Milner type system makes a name polymorphic, that is, usable at several types, only when a let binds it. The let generalizes the inferred type over the type variables that are not free in the environment. Each use replaces those variables with monotypes, which are types without quantifiers, and a lambda parameter keeps one monotype throughout its scope.
 
 **Problem.** In Hindley–Milner, every typable program without annotations has a principal type, a most general type of which all its other types are instances. Algorithm W finds it.
 
@@ -1586,11 +1586,11 @@
 
 *Rules out counterexamples.* MSC 68N15 (Theory of programming languages), 03B38. arXiv cs.PL, cs.LO. Level 3: graduate.
 
-**Definition.** The ML value restriction gives a let-bound name a polymorphic type, over type variables absent from the environment, only when the bound expression is a syntactic value. Values are variables, constants, functions and immutable constructors applied to values; allocating a reference is an application, so a new cell gets one monomorphic type.
+**Definition.** The ML value restriction gives a let-bound name a polymorphic type, one usable at several types, only when the bound expression is a syntactic value. A syntactic value is a variable, a constant, a function, or an immutable constructor applied to values. Allocating a reference cell is an application, so it is not a syntactic value.
 
 **Problem.** ML with mutable references and the value restriction is type safe. With unrestricted let-polymorphism over references, a well-typed program can apply an operation to the wrong type.
 
-**How the definition helps.** Each reference cell gets one fixed type, so it cannot hold values of two types. In let c = ref (fn x ⇒ x), storing an integer function fixes the argument type, so applying the stored function to true is rejected (our own example). Unrestricted generalization would accept both uses of the same cell and break type safety.
+**How the definition helps.** Allocating a reference is not a syntactic value, so each reference cell gets one fixed type and cannot hold values of two types. In let c = ref (fn x ⇒ x), storing an integer function fixes the argument type (our own example). Applying the stored function to true is then rejected. Unrestricted generalization would accept both uses of the same cell and break type safety.
 
 **Wikipedia:** [Value restriction](https://en.wikipedia.org/wiki/Value_restriction). It says: “The value restriction prevents reference cells from holding values of different types and preserves type safety.”
 
@@ -1604,9 +1604,9 @@
 
 *True by definition.* MSC 68N17 (Logic programming), 03B70, 03C05. arXiv cs.LO, math.LO. Level 3: graduate.
 
-**Definition.** Over a signature with a constant and no built-in equality, a Herbrand model has the ground terms as elements, with functions acting by term formation. The least Herbrand model of a set of definite Horn clauses is the set of ground atoms true in every Herbrand model of the clauses.
+**Definition.** A definite Horn clause says that a conjunction of atoms implies one atom. Over a signature with a constant and no built-in equality, a Herbrand model has the ground (variable-free) terms as elements, with functions forming terms. The least Herbrand model of a set of definite Horn clauses is the set of ground atoms true in every Herbrand model of the clauses.
 
-**Problem.** A variable-free atomic formula follows from a set of definite Horn clauses exactly when it holds in their least Herbrand model.
+**Problem.** A ground atom follows from a set of definite Horn clauses exactly when it holds in their least Herbrand model.
 
 **How the definition helps.** An atom lies in the least Herbrand model exactly when it holds in every Herbrand model, so the theorem reduces to two lemmas (our own). The intersection is itself a model, because each clause has one conclusion. Any model yields a Herbrand model with the same true ground atoms, because the clauses are universal sentences.
 
@@ -1622,9 +1622,9 @@
 
 *True by definition.* MSC 68N18 (Functional programming and lambda calculus), 68Q55. arXiv cs.PL, cs.LO. Level 3: graduate.
 
-**Definition.** A term is in this restricted continuation-passing form when every application has a variable or a lambda abstraction as its argument, never a compound expression. Each function passes its result to a continuation instead of returning it.
+**Definition.** A term is in restricted continuation-passing form when every application has a variable or a lambda abstraction as its argument, never a compound expression. Each function passes its result to a continuation instead of returning it.
 
-**Problem.** On closed lambda terms in this continuation-passing form, call-by-name and call-by-value take the same evaluation steps. Thus they return the same result or both run forever.
+**Problem.** On closed lambda terms in restricted continuation-passing form, call-by-name and call-by-value evaluation take the same steps. Call-by-value evaluates each argument before the call, and call-by-name passes the argument unevaluated.
 
 **How the definition helps.** At each evaluation step, the argument is a lambda abstraction because the term is closed and neither strategy reduces under abstractions (our own). Both strategies therefore perform the same substitution. Substituting that closed value preserves the argument restriction, so the reasoning repeats.
 
@@ -1660,7 +1660,7 @@
 
 *True by definition.* MSC 68P10 (Searching and sorting). arXiv cs.DS. Level 3: graduate.
 
-**Definition.** Fractional cascading augments each sorted list, from the last list backward, with every second entry of the next augmented list. Each entry links to the first value at least as large as its own in its original list and in the next augmented list, or to an end position if there is none.
+**Definition.** Fractional cascading augments each sorted list, from the last list backward, with every second entry of the next augmented list. Each entry links to the first value at least as large as its own, both in its original list and in the next augmented list. A link points to an end position if no such value exists.
 
 **Problem.** With n entries across k nonempty sorted lists, this structure uses O(n) space. It finds the first entry at least as large as a query in every list in O(log n + k) time.
 
@@ -1678,11 +1678,11 @@
 
 *True by definition.* MSC 68P15 (Database theory), 68T30. arXiv cs.DB, cs.AI. Level 3: graduate.
 
-**Definition.** A universal model of a database and its rules is a model that maps into every other model by a map that keeps every fact and fixes the named values.
+**Definition.** A model of a database and its rules is a set of facts that contains the database and satisfies the rules. A universal model is a model that maps into every model by a map that keeps every fact and fixes the named values.
 
-**Problem.** For database facts and existential rules with a universal model, a Boolean conjunctive query, which asks whether some values make a conjunction of facts true, follows exactly when it holds in that model.
+**Problem.** A Boolean conjunctive query asks whether some values make a conjunction of facts true. For a database and existential rules with a universal model, such a query holds in every model exactly when it holds in the universal model.
 
-**How the definition helps.** A map from the universal model carries the query’s witnesses into any model and keeps every fact they satisfy, so a query true there is true in every model (our own proof). Conversely, a query true in every model is true in the universal model, which is one of them.
+**How the definition helps.** A map from the universal model carries the query’s witnesses into any model and keeps every fact they satisfy (our own proof). So a query true in the universal model is true in every model. Conversely, a query true in every model is true in the universal model, which is one of them.
 
 **Paper or page:** [Connecting Proof Theory and Knowledge Representation: Sequent Calculi and the Chase with Existential Rules](https://arxiv.org/abs/2306.02521). It says: “then a universal model can be constructed witnessing that (D, R) ⊭ ∃x q(x).”
 
@@ -1696,9 +1696,9 @@
 
 *Rules out counterexamples.* MSC 68P25 (Data encryption (aspects in computer science)), 94A60. arXiv cs.CR. Level 3: graduate.
 
-**Definition.** Ciphertext integrity means that an efficient attacker who may request encryptions produces a new ciphertext that decrypts successfully only with negligible probability, below every inverse polynomial in the security parameter for large parameters. New means that encryption never returned that exact ciphertext, even if it returned another one carrying the same message.
+**Definition.** A cipher has ciphertext integrity if an efficient attacker who may request encryptions can produce a new valid ciphertext only with negligible probability. Valid means that decryption accepts it, and new means that encryption never returned that exact ciphertext. Negligible means below every inverse polynomial in the security parameter, for large parameters.
 
-**Problem.** Suppose a secret-key cipher has ciphertext integrity and hides which of two chosen equal-length messages it encrypts, even with access to encryption. It still hides that choice with access to decryption before and after the challenge, provided the observer cannot submit the challenge for decryption afterward.
+**Problem.** Suppose a secret-key cipher has ciphertext integrity and hides which of two chosen equal-length messages a challenge ciphertext encrypts, even with access to encryption. Then it still hides that choice from an attacker who may also request decryptions of any ciphertext except the challenge.
 
 **How the definition helps.** With integrity, a decryption query almost surely returns a rejection or a message the attacker itself had encrypted, so decryption adds nothing (our own proof). A simulator answers from its record of encryptions and rejects everything else, and it errs only on a successful forgery. Guessing which of polynomially many queries is the first forgery turns any noticeable error into a forgery, so privacy carries over.
 
@@ -1714,9 +1714,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68P27 (Privacy of data). arXiv cs.CR, stat.ME. Level 3: graduate.
 
-**Definition.** ε-differential privacy bounds how much one person’s record can change the chance of any output. For every ordered pair of databases D,D′ differing in one person’s record and every measurable output event S, it requires Pr\[M(D) ∈ S\] ≤ exp(ε) Pr\[M(D′) ∈ S\].
+**Definition.** A randomized mechanism M is ε-differentially private if one person’s record changes the chance of any output event by at most a factor exp(ε). Precisely, Pr\[M(D) ∈ S\] ≤ exp(ε) Pr\[M(D′) ∈ S\] for every measurable event S and all databases D, D′ that differ in one person’s record.
 
-**Problem.** Differential privacy composes. t queries that are each ε-private and use independent randomness are together tε-private, and any processing of an ε-private output stays ε-private.
+**Problem.** Any t queries that are each ε-differentially private and use independent randomness are together tε-differentially private. Any processing of an ε-differentially private output stays ε-differentially private.
 
 **How the definition helps.** Independent releases multiply the probability bounds, giving exp(ε)ᵗ = exp(tε) for their joint distribution (our own proof). Processing the output tests an event through its preimage. For randomized processing, averaging over independent processing randomness preserves the same bound.
 
@@ -1750,7 +1750,7 @@
 
 *True by definition.* MSC 68P27 (Privacy of data). arXiv cs.CR, stat.TH. Level 3: graduate.
 
-**Definition.** A mechanism M is ε-differentially private if one person’s data changes the probability of each output event by at most a factor exp(ε): Pr\[M(D) ∈ S\] ≤ exp(ε) Pr\[M(D′) ∈ S\] for every ordered pair D,D′ differing in one person and every measurable event S. The condition looks only at the distribution of the output.
+**Definition.** A mechanism M is ε-differentially private if one person’s data changes the probability of each output event by at most a factor exp(ε). Precisely, Pr\[M(D) ∈ S\] ≤ exp(ε) Pr\[M(D′) ∈ S\] for every measurable event S and all databases D, D′ that differ in one person. The condition looks only at the distribution of the output.
 
 **Problem.** If M is ε-differentially private and g is any function, possibly randomized, that does not look at the data again, then g(M(·)) is ε-differentially private.
 
@@ -1768,9 +1768,9 @@
 
 *True by definition.* MSC 68Q12 (Quantum algorithms and complexity in the theory of computing), 68Q15. arXiv cs.CC, quant-ph. Level 3: graduate.
 
-**Definition.** PostBQP is bounded-error quantum polynomial time with the power to condition on an event. A language is in PostBQP if a uniform polynomial-time quantum algorithm names an event of positive probability on every input and, conditional on that event, answers correctly with probability at least 2/3.
+**Definition.** PostBQP is bounded-error quantum polynomial time with the power to condition on an event. A language is in PostBQP if a uniform polynomial-time quantum algorithm names an event that has positive probability on every input. Conditional on that event, the algorithm must answer correctly with probability at least 2/3.
 
-**Problem.** PP is closed under intersection. Beigel, Reingold and Spielman first proved this using rational approximation (our own historical note).
+**Problem.** The class PP is closed under intersection. PP consists of the languages whose members are exactly the inputs that a polynomial-time randomized machine accepts with probability above 1/2.
 
 **How the definition helps.** Two independent PostBQP tests can condition on both events at once, and the joint event still has positive probability (our own proof). Amplify each conditional success above 5/6 by majority vote, and accept only if both accept, so the conditional error stays below 1/3. Aaronson’s theorem PostBQP = PP carries this closure to PP.
 
@@ -1787,7 +1787,7 @@
 
 *True by definition.* MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 68Q10. arXiv cs.CC. Level 3: graduate.
 
-**Definition.** Level k ≥ 1 of the polynomial hierarchy is decided by alternating polynomial-time machines that switch between existential and universal branching at most k − 1 times per path. An existential state accepts if some successor accepts, a universal state if every successor accepts, and the first branching type picks the Σ or Π class.
+**Definition.** An alternating machine has existential states, which accept if some successor accepts, and universal states, which accept if every successor accepts. Level k of the polynomial hierarchy contains the problems such machines decide in polynomial time with at most k − 1 switches per path. Here k ≥ 1, a switch is a change between existential and universal states, and the first state type picks the Σ or Π class.
 
 **Problem.** Every level of the polynomial hierarchy lies in PSPACE, the class of decision problems solvable with polynomial memory.
 
@@ -1807,13 +1807,13 @@
 
 **Definition.** A language lies in Σₖ if membership has a polynomial-time predicate preceded by k alternating blocks of quantifiers over polynomially bounded strings, starting existentially. For Πₖ the first block is universal.
 
-**Problem.** If Σₖ = Πₖ for some k ≥ 1, then every higher level of the polynomial hierarchy has the same classes.
+**Problem.** If Σₖ = Πₖ for some k ≥ 1, then Σⱼ = Πⱼ = Σₖ for every level j ≥ k of the polynomial hierarchy.
 
-**How the definition helps.** Two adjacent existential blocks merge into one by pairing their witnesses (our own proof). A Σₖ₊₁ test is an existential block before a Πₖ test; by hypothesis that test is a Σₖ test, whose first block merges with the outer one. So Σₖ₊₁ = Σₖ, complements give Πₖ₊₁ = Πₖ, and induction covers every higher level.
+**How the definition helps.** Two adjacent existential blocks merge into one by pairing their witnesses (our own proof). A Σₖ₊₁ test is an existential block before a Πₖ test. By hypothesis that Πₖ test is a Σₖ test, whose first block merges with the outer block. So Σₖ₊₁ = Σₖ, complements give Πₖ₊₁ = Πₖ, and induction covers every higher level.
 
 **Wikipedia:** [Polynomial hierarchy](https://en.wikipedia.org/wiki/Polynomial_hierarchy). It says: “If any Σₖᴾ = Σₖ₊₁ᴾ, or if any Σₖᴾ = Πₖᴾ, then the hierarchy collapses to level k: for all i &gt; k, Σᵢᴾ = Σₖᴾ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The class BPP does not depend on its error bound
 
@@ -1839,7 +1839,7 @@
 
 *Rules out counterexamples.* MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 68Q04. arXiv cs.CC. Level 3: graduate.
 
-**Definition.** A function f is time-constructible if a machine can compute it within the time it names: some deterministic Turing machine computes f(n) in binary from n in unary in O(f(n)) steps.
+**Definition.** A function f is time-constructible if a machine can compute it within the time it names. Precisely, some deterministic Turing machine computes f(n) in binary from n in unary in O(f(n)) steps.
 
 **Problem.** For time-constructible f with f(n) ≥ n, DTIME(o(f(n)/log f(n))) is strictly contained in DTIME(f(n)). DTIME(t(n)) consists of problems decidable in deterministic time O(t(n)).
 
@@ -1858,11 +1858,11 @@
 
 *Rules out counterexamples.* MSC 68Q17 (Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)), 68Q15. arXiv cs.CC. Level 3: graduate.
 
-**Definition.** A problem B in P is P-complete under log-space reductions if every problem A in P translates into B by a function f computable in logarithmic space, with x ∈ A exactly when f(x) ∈ B.
+**Definition.** A log-space reduction from a problem A to a problem B is a function f computable in logarithmic space. It satisfies x ∈ A exactly when f(x) ∈ B. A problem B in P is P-complete under log-space reductions if every problem in P has a log-space reduction to B.
 
 **Problem.** Under log-space reductions, the circuit value problem is P-complete, so a fast parallel algorithm for it would give NC = P. Under polynomial-time reductions, every problem in P other than the empty language and the language of all strings would be P-complete.
 
-**How the definition helps.** A polynomial-time reduction could solve the source problem itself and output a fixed yes-instance or no-instance, so every nontrivial problem would be complete; log space does not give this power for free (our own comparison). Ladner showed that the circuit value problem is complete under log-space reductions. These reductions run in uniform NC, so an NC algorithm for circuit value would put all of P in NC.
+**How the definition helps.** A polynomial-time reduction could solve the source problem itself and output a fixed yes-instance or no-instance (our own comparison). Every nontrivial problem would then be complete, and log space does not give this power for free. Ladner showed that the circuit value problem is complete under log-space reductions. These reductions run in uniform NC, so an NC algorithm for circuit value would put all of P in NC.
 
 **Wikipedia:** [P-complete](https://en.wikipedia.org/wiki/P-complete), [Polynomial-time reduction](https://en.wikipedia.org/wiki/Polynomial-time_reduction). It says: “polynomial-time reductions cannot be used to define complete languages: if they were used in this way, every nontrivial problem in P would be complete.”
 
@@ -1876,9 +1876,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 68Q17 (Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)), 68W25. arXiv cs.CC, cs.DS. Level 3: graduate.
 
-**Definition.** A numerical optimization problem is strongly NP-hard if its decision version stays NP-hard even when every input number is at most a fixed polynomial in the input length.
+**Definition.** A numerical optimization problem is strongly NP-hard if it stays NP-hard when every input number is at most a fixed polynomial in the input length.
 
-**Problem.** A strongly NP-hard optimization problem with nonnegative integer objective bounded by a polynomial has no fully polynomial-time approximation scheme unless P = NP. Ordinary 0–1 knapsack admits a pseudo-polynomial algorithm and a fully polynomial-time approximation scheme.
+**Problem.** A strongly NP-hard optimization problem with nonnegative integer objective bounded by a polynomial has no fully polynomial-time approximation scheme unless P = NP. Such a scheme finds a solution within factor 1 + ε in time polynomial in the input length and 1/ε.
 
 **How the definition helps.** Integer objective values let sufficiently fine approximation recover an exact optimum (our own proof). For objective bound B ≥ 1, take ε = 1/(2B), making the additive error less than one. A fully polynomial scheme would then solve the NP-hard bounded instances in polynomial time.
 
@@ -1894,11 +1894,11 @@
 
 *Rules out counterexamples.* MSC 68Q19 (Descriptive complexity and finite models), 03C13. arXiv cs.CC, cs.LO. Level 3: graduate.
 
-**Definition.** FO\[LFP\] is first-order logic plus least fixed points of relation operators given by formulas positive in the relation variable, so it can define relations by recursion. An ordered finite structure carries a built-in relation that linearly orders its elements.
+**Definition.** FO\[LFP\] is first-order logic with a least fixed point operator, which lets a formula define a relation by recursion. The formula must use the relation that it defines only positively. An ordered finite structure carries a built-in relation that linearly orders its elements.
 
 **Problem.** On ordered finite structures, the properties definable in FO\[LFP\] are exactly those decidable in polynomial time (the Immerman–Vardi theorem).
 
-**How the definition helps.** The order lets fixed-point formulas name tape positions and time steps, so they can simulate a polynomial-time machine on an encoding of the structure, as in the Immerman–Vardi theorem. Without an order, the parity of the size of a plain set is decidable in polynomial time but not definable in FO\[LFP\] (our own example).
+**How the definition helps.** The order lets fixed-point formulas name tape positions and time steps. So the formulas can simulate a polynomial-time machine on an encoding of the structure. Without an order, the parity of the size of a plain set is decidable in polynomial time but not definable in FO\[LFP\] (our own example).
 
 **Wikipedia:** [Descriptive complexity theory](https://en.wikipedia.org/wiki/Descriptive_complexity_theory). It says: “First-order logic with a least fixed point operator gives P, the problems solvable in deterministic polynomial time, but uniquely on ordered structures.”
 
@@ -1913,9 +1913,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68Q19 (Descriptive complexity and finite models), 05C83. arXiv cs.DS, cs.LO. Level 3: graduate.
 
-**Definition.** An MSO₂ graph sentence is a first-order sentence that may also quantify over sets of vertices and sets of edges, using incidence, equality and set membership. A property is MSO₂-definable if one such sentence holds exactly on the graphs with that property.
+**Definition.** An MSO₂ graph sentence is a first-order sentence that may also quantify over sets of vertices and sets of edges. It uses incidence, equality and set membership. A property is MSO₂-definable if one such sentence holds exactly on the graphs with that property.
 
-**Problem.** For each fixed k, every MSO-definable graph property can be decided in linear time on graphs of treewidth at most k (Courcelle's theorem).
+**Problem.** For each fixed k, every MSO₂-definable graph property can be decided in linear time on graphs of treewidth at most k (Courcelle's theorem). Treewidth measures how close a graph is to a tree.
 
 **How the definition helps.** Courcelle’s theorem turns one fixed sentence into a finite tree automaton that runs over a tree decomposition of width at most k. For a fixed sentence and k the automaton is fixed, so running it takes linear time. Bodlaender’s algorithm finds such a decomposition in linear time (our own).
 
@@ -1932,7 +1932,7 @@
 
 *Rules out counterexamples.* MSC 68Q25 (Analysis of algorithms and problem complexity), 68Q15. arXiv cs.CC. Level 3: graduate.
 
-**Definition.** Levin’s definition asks that long running times be polynomially rare. With all length-n binary inputs equally likely and T the running time, it requires constants C,c,ε &gt; 0 with Pr\[T &gt; t\] ≤ Cnᶜ/t<sup>ε</sup> for every n,t ≥ 1.
+**Definition.** An algorithm runs in average polynomial time, in Levin’s sense, if long running times are polynomially rare. Let T be the running time on a uniformly random binary input of length n. The definition requires constants C, c, ε &gt; 0 with Pr\[T &gt; t\] ≤ Cnᶜ/t<sup>ε</sup> for every n, t ≥ 1.
 
 **Problem.** Under Levin's definition, if A runs in average polynomial time, so does an algorithm B that takes the square of A's time. The naive definition by expected running time lacks this property.
 
@@ -1950,7 +1950,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 68Q25 (Analysis of algorithms and problem complexity), 90C60, 90C05. arXiv cs.CC, math.OC. Level 3: graduate.
 
-**Definition.** Smoothed running time takes each admissible input, adds random noise from a fixed distribution, averages the running time over that noise, and then takes the worst input. The inputs have a fixed size and lie in a normalized set.
+**Definition.** The smoothed complexity of an algorithm is its worst expected running time over slightly perturbed inputs. For each normalized input of a given size, add random noise from a fixed distribution and average the running time over the noise. Then take the worst input.
 
 **Problem.** Under Spielman and Teng’s normalized Gaussian perturbation model, their shadow vertex simplex algorithm has polynomial smoothed complexity. Many common pivot rules take exponentially many steps in the worst case.
 
@@ -1968,7 +1968,7 @@
 
 *Rules out counterexamples.* MSC 68Q30 (Algorithmic information theory (Kolmogorov complexity, etc.)). arXiv cs.IT, cs.CC. Level 3: graduate.
 
-**Definition.** A program set is prefix-free if no program is a proper prefix of another, so each program marks its own end. K(x) is the length of a shortest program for x on a fixed optimal prefix-free machine, one that simulates every prefix-free machine with constant overhead in program length.
+**Definition.** A program set is prefix-free if no program is a proper prefix of another, so each program marks its own end. The prefix-free complexity K(x) is the length of a shortest program for x on a fixed optimal prefix-free machine. Optimal means that the machine simulates every prefix-free machine with constant overhead in program length.
 
 **Problem.** Prefix-free complexity is subadditive, K(x, y) ≤ K(x) + K(y) + O(1). Describing x and y together costs at most the two separate costs plus a constant.
 
@@ -1986,9 +1986,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 68Q30 (Algorithmic information theory (Kolmogorov complexity, etc.)). arXiv cs.IT, cs.CC. Level 3: graduate.
 
-**Definition.** For a description machine L, Cₗ(x) is the minimum length of an input on which L outputs x, or infinity if none exists. A universal interpreter U accepts each machine’s fixed self-delimiting code followed by its input and simulates that machine.
+**Definition.** The complexity Cₗ(x) of a string x on a description machine L is the least length of an input on which L outputs x. It is infinite if no such input exists. A universal interpreter U accepts each machine’s fixed self-delimiting code followed by its input and simulates that machine.
 
-**Problem.** For every description language L, a universal interpreter U admits a constant c with Cᵤ(x) ≤ Cₗ(x) + c for every string x. Thus complexities for two universal interpreters differ by at most a constant.
+**Problem.** For every description machine L, a universal interpreter U admits a constant c with Cᵤ(x) ≤ Cₗ(x) + c for every string x. Thus the complexities for two universal interpreters differ by at most a constant.
 
 **How the definition helps.** Prefix a shortest L-description of x with the fixed interpreter code for L (our own proof). The resulting U-description is longer by only the length of that code. Applying this argument in both directions compares any two such universal interpreters.
 
@@ -2004,7 +2004,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 68Q32 (Computational learning theory), 68T05. arXiv cs.LG, cs.CC. Level 3: graduate.
 
-**Definition.** A concept class is PAC learnable if one learner, for every distribution and target, reaches error ≤ ε with probability ≥ 1 − δ from a number of independent labeled examples polynomial in 1/ε and 1/δ. Its VC dimension is the size of the largest finite set on which the class realizes every labeling, or infinity if there is no largest.
+**Definition.** A concept class is PAC learnable if one learner reaches error at most ε, except with probability δ, for every distribution and target. The learner must use a number of independent labeled examples that is polynomial in 1/ε and 1/δ. The VC dimension is the supremum of the sizes of the finite sets that the class shatters, that is, labels in every possible way.
 
 **Problem.** Under mild measurability conditions, a concept class C is PAC learnable exactly when its VC dimension is finite (Blumer, Ehrenfeucht, Haussler and Warmuth).
 
@@ -2022,7 +2022,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 68Q32 (Computational learning theory), 62G20. arXiv cs.LG, stat.TH. Level 3: graduate.
 
-**Definition.** The VC dimension of a class 𝒞 of sets is the size of the largest finite set S that 𝒞 shatters, meaning that every subset of S is A ∩ S for some A ∈ 𝒞. 𝒞 is uniform Glivenko–Cantelli if, for every ε &gt; 0, the chance that some A ∈ 𝒞 has frequency in n independent samples more than ε from its probability tends to zero, uniformly over all laws.
+**Definition.** A class 𝒞 of sets shatters a finite set S if every subset of S is A ∩ S for some A in 𝒞. The VC dimension of 𝒞 is the supremum of the sizes of the finite sets that 𝒞 shatters. The class is uniform Glivenko–Cantelli if the largest gap over 𝒞 between sample frequency and probability tends to zero in probability, uniformly over all laws.
 
 **Problem.** A class of sets, with suitable measurability, is a uniform Glivenko–Cantelli class if and only if its VC dimension is finite. The classical case is the class of half-lines, which gives the Glivenko–Cantelli theorem for distribution functions.
 
@@ -2058,11 +2058,11 @@
 
 *True by definition.* MSC 68Q45 (Formal languages and automata), 68Q70. arXiv cs.FL. Level 3: graduate.
 
-**Definition.** A test is an equal-length pair of input and output words, and its column lists the output word’s probability for that input from each starting state. A starting distribution gives each test the dot product of the distribution with its column, and basis tests are tests whose columns form a basis of the span of all columns.
+**Definition.** A test for a stochastic automaton is a pair of an input word and an output word of equal length. The column of a test lists, for each starting state, the probability of that output word on that input word. Basis tests are tests whose columns form a basis of the span of all columns.
 
 **Problem.** Two starting distributions in a stochastic automaton give identical output probabilities on all input words exactly when they agree on the basis tests.
 
-**How the definition helps.** Every column is a linear combination of basis columns, so agreement on the basis gives agreement on every test (our own proof). Finding the basis needs a bound on when tests on longer words stop enlarging the span.
+**How the definition helps.** A starting distribution gives each test a probability equal to the dot product of the distribution with the column of the test. Every column is a linear combination of basis columns, so agreement on the basis tests gives agreement on every test (our own proof). Finding the basis needs a bound on when tests on longer words stop enlarging the span.
 
 **Paper or page:** [On the Theory of Stochastic Automata](https://arxiv.org/abs/2103.14423v1). It says: “Two state distributions π and π′ of A are equivalent if and only if π Hₐ = π′ Hₐ.”
 
@@ -2193,7 +2193,7 @@
 
 **Wikipedia:** [Ω-automaton](https://en.wikipedia.org/wiki/%CE%A9-automaton). It says: “accepts ρ if and only if the smallest number in Inf(ρ) is even.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Visibly pushdown automata preserve intersection by synchronizing stack moves
 
@@ -2201,11 +2201,11 @@
 
 *Rules out counterexamples.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 3: graduate.
 
-**Definition.** A visibly pushdown alphabet splits letters into calls, returns and internal letters. Every call pushes one symbol, every return pops one unless the stack is empty, and every internal letter leaves the stack unchanged, so the input alone decides each stack move.
+**Definition.** A visibly pushdown alphabet splits letters into calls, returns and internal letters. A visibly pushdown automaton pushes one symbol on every call and pops one on every return, unless the stack is empty. It leaves the stack unchanged on every internal letter, so the input alone decides each stack move.
 
 **Problem.** Two visibly pushdown languages over the same split alphabet have a visibly pushdown intersection. General context-free languages need not have a context-free intersection.
 
-**How the definition helps.** Over a shared split alphabet both machines push and pop at the same letters, so one stack of symbol pairs and one pair of control states run them together. Without this, the context-free languages of words aⁱbʲcᵏ with i = j and with j = k intersect in the words with i = j = k (our own counterexample). That intersection is not context-free.
+**How the definition helps.** Over a shared split alphabet, both machines push and pop at the same letters. So one stack of symbol pairs and one pair of control states run them together. Without this, the context-free languages of words aⁱbʲcᵏ with i = j and with j = k intersect in the words with i = j = k (our own counterexample). That intersection is not context-free.
 
 **Wikipedia:** [Nested word](https://en.wikipedia.org/wiki/Nested_word). It says: “For the intersection operation, one can construct a VPA M simulating two given VPAs M₁ and M₂ by a simple product construction”
 
@@ -2238,9 +2238,9 @@
 
 *True by definition.* MSC 68Q55 (Semantics in the theory of computing), 68N18. arXiv cs.PL, cs.LO. Level 3: graduate.
 
-**Definition.** Two same-type PCF phrases are observationally equivalent if every closing numeric context gives both the same numeral or makes both diverge. A semantics is adequate if each closed numeric program evaluates to a numeral n exactly when its meaning is n, and compositional if a phrase’s meaning in a context depends only on the phrase’s meaning.
+**Definition.** Two same-type PCF phrases are observationally equivalent if every closing numeric context gives both the same numeral or makes both diverge. A semantics is adequate if each closed numeric program evaluates to a numeral n exactly when its meaning is n. It is compositional if the meaning of a context filled with a phrase depends only on the meaning of the phrase.
 
-**Problem.** In PCF, a typed functional language with recursion, phrases of the same type with equal meanings in the adequate model are observationally equivalent. This includes agreement about whether a numeric observation terminates.
+**Problem.** Under an adequate and compositional semantics of PCF, a typed functional language with recursion, phrases of the same type with equal meanings are observationally equivalent. This includes agreement about whether a numeric observation terminates.
 
 **How the definition helps.** Compositionality keeps equal meanings equal inside any context, and adequacy turns equal meanings of closed programs into equal observations (our own). The work moves into proving adequacy for the model (our own). Equal observations need not imply equal meanings (our own).
 
@@ -2256,7 +2256,7 @@
 
 *True by definition.* MSC 68Q55 (Semantics in the theory of computing), 68N15. arXiv cs.PL, cs.LO. Level 3: graduate.
 
-**Definition.** A denotational semantics gives each well-typed program a mathematical object, its meaning. It is compositional when each way of building a program from parts has a fixed operation that computes the whole meaning from the meanings of the parts.
+**Definition.** A denotational semantics gives each well-typed program a mathematical object, its meaning. It is compositional when each way of building a program from parts has a fixed operation on meanings. That operation computes the meaning of the whole program from the meanings of the parts.
 
 **Problem.** In a compositional semantics, replacing a subprogram by one with the same meaning keeps the meaning of the whole program.
 
@@ -2274,7 +2274,7 @@
 
 *True by definition.* MSC 68Q55 (Semantics in the theory of computing), 18C50. arXiv cs.LO, cs.PL. Level 3: graduate.
 
-**Definition.** An exponential Yˣ is an object of maps from X to Y with an evaluation map ev: Yˣ × X → Y. Each f: Z × X → Y equals ev ∘ (g × idₓ) for exactly one g: Z → Yˣ, the curried form of f, and lambda abstraction denotes this g.
+**Definition.** An exponential Yˣ is an object of maps from X to Y with an evaluation map ev: Yˣ × X → Y. Each f: Z × X → Y equals ev ∘ (g × idₓ) for exactly one g: Z → Yˣ. This g is the curried form of f, and lambda abstraction denotes it.
 
 **Problem.** In this semantics, applying a lambda abstraction to an argument has the same meaning as substituting the argument into its body.
 
@@ -2282,7 +2282,7 @@
 
 **nLab:** [cartesian closed category](https://ncatlab.org/nlab/show/cartesian+closed+category). It says: “the universal property of Yˣ may be phrased thus: given any ψ: Z × X → Y, there exists a unique map”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Testing in all contexts makes contextual equivalence a congruence by definition
 
@@ -2290,7 +2290,7 @@
 
 *True by definition.* MSC 68Q55 (Semantics in the theory of computing), 68N15. arXiv cs.PL, cs.LO. Level 3: graduate.
 
-**Definition.** Two same-type terms are contextually equivalent if every well-typed context, a program with one hole, that closes both at an observable type gives identical observations for both.
+**Definition.** A context is a program with one hole. Two terms of the same type are contextually equivalent if every well-typed context that closes both at an observable type gives identical observations for both.
 
 **Problem.** If two terms are contextually equivalent, then so are their results in any well-typed context.
 
@@ -2298,11 +2298,11 @@
 
 **Wikipedia:** [Observational equivalence](https://en.wikipedia.org/wiki/Observational_equivalence). It says: “in all contexts C\[...\] where C\[M\] is a valid term, it is the case that C\[N\] is also a valid term with the same value.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Every property is a safety property intersected with a liveness property
 
-**Remember:** Safety: bad things show in a prefix. Liveness: no prefix is hopeless.
+**Remember:** Safety shows a violation in a finite prefix, and liveness leaves no prefix hopeless.
 
 *Makes the theorem clean to state or prove.* MSC 68Q60 (Specification and verification (program logics, model checking, etc.)), 68Q85. arXiv cs.LO, cs.DC. Level 3: graduate.
 
@@ -2310,7 +2310,7 @@
 
 **Problem.** Every property is the intersection of a safety property and a liveness property (Alpern and Schneider).
 
-**How the definition helps.** Let S be the executions whose every finite prefix extends into P; a violation of S has a prefix that cannot extend into P, so S is safety (our own proof). Let L be P together with all executions outside S. Each prefix extends into P or only out of S, so L is liveness, and S ∩ L = P.
+**How the definition helps.** Given a property P, let S be the set of executions whose every finite prefix extends into P. An execution outside S has a prefix that cannot extend into P, so S is a safety property (our own proof). Let L be P together with all executions outside S. Each prefix extends into P or only into executions outside S, so L is a liveness property, and S ∩ L = P.
 
 **Wikipedia:** [Safety and liveness properties](https://en.wikipedia.org/wiki/Safety_and_liveness_properties). It says: “Alpern and Schneider gives the formal definition for liveness, accompanied by a proof that all properties can be constructed using safety properties and liveness properties.”
 
@@ -2324,7 +2324,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 68Q60 (Specification and verification (program logics, model checking, etc.)), 03B47. arXiv cs.LO, cs.PL. Level 3: graduate.
 
-**Definition.** A heap satisfies P ∗ R if it splits into disjoint heaps satisfying P and R respectively. A valid partial-correctness triple {P} C {Q} requires safe execution from every P-state and a Q-state after every terminating execution.
+**Definition.** A heap satisfies the separating conjunction P ∗ R if it splits into two disjoint heaps, one satisfying P and the other satisfying R. A valid partial-correctness triple {P} C {Q} requires safe execution from every P-state and a Q-state after every terminating execution.
 
 **Problem.** For local commands, if {P} C {Q} holds and C modifies no free variable of R, then {P ∗ R} C {Q ∗ R} holds. This frame rule reuses a proof in a larger heap.
 
@@ -2342,7 +2342,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68Q60 (Specification and verification (program logics, model checking, etc.)), 03B70. arXiv cs.LO, cs.PL. Level 3: graduate.
 
-**Definition.** A partial-correctness Hoare triple {P} S {R} says that from a state satisfying P, if S stops, it stops in a state satisfying R. The weakest liberal precondition of S and R holds exactly in the states from which S either runs forever or stops in a state satisfying R.
+**Definition.** A partial-correctness Hoare triple {P} S {R} says that from a state satisfying P, if S stops, it stops in a state satisfying R. The weakest liberal precondition of S and R holds exactly in the states from which S runs forever or stops in a state satisfying R.
 
 **Problem.** For a standard while language, assume the assertion language can express every weakest liberal precondition. Then Hoare logic proves all true partial-correctness triples if it may use all true assertions in the underlying arithmetic.
 
@@ -2378,15 +2378,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 68Q70 (Algebraic theory of languages and automata), 68Q45. arXiv cs.FL. Level 3: graduate.
 
-**Definition.** A weighted automaton gives a word a real score by multiplying one matrix per letter between a start row and an end column. The Hankel matrix of a score function has one row per prefix and one column per suffix, with the score of their concatenation as entry, so each row records a prefix’s future scores.
+**Definition.** A weighted automaton gives a word a real score by multiplying one matrix per letter between a start row and an end column. The Hankel matrix of a score function has one row per prefix and one column per suffix. Its entry is the score of the prefix followed by the suffix, so each row records a prefix’s future scores.
 
 **Problem.** A real word score comes from a finite weighted automaton exactly when its Hankel matrix has finite rank. That rank is the smallest possible state dimension.
 
-**How the definition helps.** Appending a letter acts linearly on Hankel rows, so a basis of the row space gives transition matrices, with the empty prefix as start row and the empty suffix as end column (our own proof). Conversely, an automaton writes each Hankel entry as a prefix row vector times a suffix column vector. So its dimension bounds the rank, which proves minimality.
+**How the definition helps.** Appending a letter acts linearly on Hankel rows, so a basis of the row space gives transition matrices (our own proof). The empty prefix gives the start row and the empty suffix gives the end column. Conversely, an automaton writes each Hankel entry as a prefix row vector times a suffix column vector. So its dimension bounds the rank, which proves minimality.
 
 **Paper or page:** [Neural Network Based Nonlinear Weighted Finite Automata](https://arxiv.org/abs/1709.04380v2). It says: “For any f : Σ∗ → ℝ, rank(f) = rank(H𝒇).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Aperiodic syntactic monoids let us decide whether automata recognize star-free languages
 
@@ -2412,7 +2412,7 @@
 
 *True by definition.* MSC 68Q70 (Algebraic theory of languages and automata), 68Q45. arXiv cs.FL. Level 3: graduate.
 
-**Definition.** A subset of a monoid is recognizable if a map to a finite monoid preserving products and the identity decides membership: the subset is the preimage of a subset there. It is rational if it consists of the label products along paths from a start vertex to chosen end vertices of a finite edge-labelled graph.
+**Definition.** A subset of a monoid is recognizable if it is the preimage of some subset under a homomorphism to a finite monoid. It is rational if it consists of the label products along paths from a start vertex to chosen end vertices of a finite edge-labelled graph.
 
 **Problem.** Intersecting a rational subset of a monoid with a recognizable subset gives a rational subset.
 
@@ -2420,7 +2420,7 @@
 
 **Wikipedia:** [Rational set](https://en.wikipedia.org/wiki/Rational_set). It says: “The intersection of a rational subset and a recognizable subset is rational.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite-monoid recognition preserves recognizability under inverse homomorphisms
 
@@ -2436,7 +2436,7 @@
 
 **Wikipedia:** [Recognizable set](https://en.wikipedia.org/wiki/Recognizable_set), [Regular language](https://en.wikipedia.org/wiki/Regular_language). It says: “Recognizable sets are closed under inverse of homomorphisms. I.e. if N and M are monoids and φ:N→M is a homomorphism then if S∈REC(M) then φ⁻¹(S)={x∣φ(x)∈S}∈REC(N).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Implications for the star give regular expressions a finite complete axiom system
 
@@ -2444,7 +2444,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 68Q70 (Algebraic theory of languages and automata), 68Q45. arXiv cs.FL, cs.LO. Level 3: graduate.
 
-**Definition.** A Kleene algebra is an idempotent semiring with star, ordered by a ≤ b when a + b = b, in which 1 + aa\* ≤ a\* and 1 + a\*a ≤ a\*. Two induction rules, implications rather than equations, make a\* the least such element: ax ≤ x implies a\*x ≤ x, and xa ≤ x implies xa\* ≤ x.
+**Definition.** A Kleene algebra is an idempotent semiring with a star operation, ordered by a ≤ b when a + b = b. It satisfies 1 + aa\* ≤ a\* and 1 + a\*a ≤ a\*. It also satisfies two induction rules, which are implications: ax ≤ x implies a\*x ≤ x, and xa ≤ x implies xa\* ≤ x.
 
 **Problem.** The Kleene algebra axioms are complete, so every true equation between regular expressions can be derived from them (Kozen, 1994).
 
@@ -2462,9 +2462,9 @@
 
 *True by definition. Confidence: medium.* MSC 68Q80 (Cellular automata (computational aspects)). arXiv nlin.CG. Level 3: graduate.
 
-**Definition.** An update is balanced if, on every finite window of output cells, each output pattern has equally many preimages among the assignments to the window’s input neighborhood, the cells the update reads.
+**Definition.** The input neighborhood of a finite window of cells is the set of cells that the update reads to compute the window. An update is balanced if, on every finite window, each output pattern has equally many preimages among the assignments to the input neighborhood.
 
-**Problem.** A finite-range update on a finite alphabet preserves the uniform independent distribution exactly when its local window counts are balanced.
+**Problem.** A finite-range update on a finite alphabet preserves the uniform independent distribution exactly when it is balanced.
 
 **How the definition helps.** Under the uniform independent law every assignment on a finite input neighborhood is equally likely, so each output pattern’s probability is proportional to its preimage count (our own proof). The output law is uniform on a window exactly when these counts agree. Finite-window probabilities determine the whole distribution.
 
@@ -2480,9 +2480,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 68Q80 (Cellular automata (computational aspects)). arXiv nlin.CG. Level 3: graduate.
 
-**Definition.** An update passes the box test on a finite box B if every pattern on B is the output of some assignment on B’s input neighborhood, the cells read when updating B.
+**Definition.** The input neighborhood of a finite box B is the set of cells that the update reads when it updates B. An update passes the box test on B if every pattern on B is the output of some assignment on that input neighborhood.
 
-**Problem.** A finite-range update on the full grid ℤᵈ over a finite alphabet is onto exactly when it can produce every pattern on every finite box.
+**Problem.** A finite-range update on the full grid ℤᵈ over a finite alphabet is onto exactly when it passes the box test on every finite box.
 
 **How the definition helps.** Compactness turns success on every box into one global preimage (our own proof). For a target configuration, the inputs matching it on growing boxes form nested nonempty closed sets, so their intersection holds a preimage. Conversely, a global preimage of any extension of a box pattern restricts to a preimage of that pattern.
 
@@ -2516,7 +2516,7 @@
 
 *True by definition.* MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 03B45. arXiv cs.LO. Level 3: graduate.
 
-**Definition.** A bisimulation is a relation R on labelled states in which each step of either state in a related pair is matched by a same-label step of the other, landing again in a pair of R in the same order. Two states are bisimilar if some bisimulation relates them.
+**Definition.** A relation R on labelled states is a bisimulation if states p and q related by R always match each other’s steps. That is, each step of p or q has a same-label step of the other, and R relates p’s target to q’s target. Two states are bisimilar if some bisimulation relates them.
 
 **Problem.** Bisimilarity is the largest bisimulation, and it is an equivalence relation. So to prove two states bisimilar, it is enough to give one bisimulation that relates them.
 
@@ -2534,7 +2534,7 @@
 
 *Rules out counterexamples.* MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 68M14. arXiv cs.DC. Level 3: graduate.
 
-**Definition.** A configuration is a set of events that contains every cause of each of its events and no conflicting pair, and an extension of it is any configuration containing it. Conflict is binary: a set is consistent exactly when no two of its events conflict.
+**Definition.** A configuration is a set of events that contains every cause of each of its events and no conflicting pair. An extension of a configuration is any configuration that contains it. Conflict is binary, so a set of events is consistent exactly when no two of its events conflict.
 
 **Problem.** Two configurations in a binary conflict model have a common extension exactly when no event in one conflicts with an event in the other. Their union is then the least common extension.
 
@@ -2542,7 +2542,7 @@
 
 **nLab:** [event structure](https://ncatlab.org/nlab/show/event+structure). It says: “pairwise consistency implies mutual consistency.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining behavior by a terminal coalgebra makes bisimilar states behave equally
 
@@ -2550,7 +2550,7 @@
 
 *True by definition. Confidence: medium.* MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 68Q55. arXiv cs.LO, math.CT. Level 3: graduate.
 
-**Definition.** For a set functor F, a coalgebra is a state set X with a map c: X → F(X), and a coalgebra map h: (X,c) → (Y,d) satisfies d ∘ h = F(h) ∘ c. A terminal coalgebra receives exactly one coalgebra map from each coalgebra, and the image of a state is its behavior.
+**Definition.** For a set functor F, a coalgebra is a state set X with a map c: X → F(X). A coalgebra map h from (X,c) to (Y,d) is a function with d ∘ h = F(h) ∘ c. A terminal coalgebra receives exactly one coalgebra map from each coalgebra, and the image of a state is its behavior.
 
 **Problem.** A bisimulation between two coalgebras is a relation on their states with a coalgebra structure that makes both projections coalgebra maps. Each related pair then has states with equal behavior.
 
@@ -2568,11 +2568,11 @@
 
 *True by definition. Confidence: medium.* MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 68Q55. arXiv cs.LO, cs.FL. Level 3: graduate.
 
-**Definition.** Give each state a finite set of labelled successors, a coalgebra for the finite labelled powerset functor. A state’s behavior is its image under the unique coalgebra map into the final such system, and behavioral equivalence means equal behaviors.
+**Definition.** A finitely branching labelled transition system gives each state a finite set of labelled successors. The final such system receives exactly one structure-preserving map from every such system, and the image of a state is its behavior. Two states are behaviorally equivalent if they have equal behaviors.
 
 **Problem.** Strong bisimilarity on a finitely branching labelled transition system is an equivalence relation.
 
-**How the definition helps.** Equality of images under one map is reflexive, symmetric and transitive. For the finite labeled powerset functor, the final coalgebra exists and behavioral equivalence coincides with strong bisimilarity (our own application of Rutten’s coalgebraic characterization).
+**How the definition helps.** Equality of images under one map is reflexive, symmetric and transitive. For finitely branching systems, the final system exists and behavioral equivalence coincides with strong bisimilarity (our own application of Rutten’s coalgebraic characterization).
 
 **Wikipedia:** [Bisimulation](https://en.wikipedia.org/wiki/Bisimulation). It says: “the relation of bisimilarity—the join of all bisimulations—is an equivalence relation”
 
@@ -2594,7 +2594,7 @@
 
 **Wikipedia:** [Bisimulation](https://en.wikipedia.org/wiki/Bisimulation). It says: “Bisimulation can be defined in terms of composition of relations as follows.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite branching makes modal logic separate every pair of non-bisimilar states
 
@@ -2604,7 +2604,7 @@
 
 **Definition.** A labelled transition system is finitely branching if each state has only finitely many successors for each label. A bisimulation relates states that can match each other’s labelled steps and stay related.
 
-**Problem.** In a finitely branching labelled transition system, two states are bisimilar exactly when they satisfy the same modal formulas.
+**Problem.** In a finitely branching labelled transition system, two states are bisimilar exactly when they satisfy the same modal formulas. A modal formula combines, by negation and conjunction, statements that some step with a given label reaches a state satisfying a formula.
 
 **How the definition helps.** If a successor of one state had no modally equivalent match, finite branching would let one conjunction separate it from all candidate successors of the other state (our own proof). Under the action diamond, that conjunction would separate the two states, and induction on formulas gives the converse. Without finite branching, a root with paths of every finite length, with and without an extra infinite path, gives modally equivalent states that are not bisimilar.
 
@@ -2623,13 +2623,13 @@
 
 **Definition.** A trace alphabet marks some pairs of distinct action types as independent, symmetrically. The trace order of a finite execution orders each pair of occurrences with dependent types by when they occur, then closes reflexively and transitively.
 
-**Problem.** Two finite action sequences give the same partial order up to a label-preserving isomorphism exactly when swaps of adjacent independent actions connect them.
+**Problem.** Two finite action sequences give the same trace order up to a label-preserving isomorphism exactly when swaps of adjacent independent actions connect them.
 
 **How the definition helps.** Swapping adjacent independent occurrences keeps every dependent pair in order, so it keeps the trace order (our own proof). Conversely, given an isomorphism, move the occurrence matched with the other sequence’s first one to the front. It is minimal, so it passes only incomparable occurrences, whose types must be independent; repeat on the rest.
 
 **nLab:** [trace alphabet](https://ncatlab.org/nlab/show/trace+alphabet), [Mazurkiewicz trace](https://ncatlab.org/nlab/show/Mazurkiewicz+trace). It says: “Its models are based on labelled posets, the labelling being by a trace alphabet.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bag subtrees bound covers
 
@@ -2637,11 +2637,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C85. arXiv cs.DS, cs.DM. Level 3: graduate.
 
-**Definition.** A tree decomposition of a finite graph puts its vertices into bags at the nodes of a finite tree, so that each edge lies inside some bag. The bags containing any one vertex form a nonempty connected subtree, so vertices with disjoint subtrees are nonadjacent.
+**Definition.** A tree decomposition of a finite graph assigns a set of vertices, called a bag, to each node of a finite tree. Each edge of the graph must lie inside some bag. The bags that contain any one vertex must form a nonempty connected subtree.
 
-**Problem.** Any nonempty set of vertices can be covered by at most α bags. Here α is the largest number of pairwise nonadjacent vertices in that set.
+**Problem.** In any tree decomposition, a nonempty set of vertices can be covered by at most α bags. Here α is the largest number of pairwise nonadjacent vertices in that set.
 
-**How the definition helps.** Root the tree; repeatedly pick a vertex of the set whose subtree has the deepest top node, then drop every vertex whose subtree contains that top (our own proof). A remaining subtree that met a chosen one would contain its top, so the chosen vertices are pairwise nonadjacent. Hence at most α tops are chosen, and their bags cover the set, strengthening the quoted bound 2α − 1.
+**How the definition helps.** Root the tree and repeatedly pick a vertex of the set whose subtree has the deepest top node (our own proof). After each pick, drop every vertex whose subtree contains that top. A remaining subtree that met a chosen one would contain its top, so the chosen subtrees are disjoint and their vertices share no bag. Hence the chosen vertices are pairwise nonadjacent, so at most α bags cover the set, which strengthens the quoted bound 2α − 1.
 
 **Paper or page:** [Computing Tree Decompositions with Small Independence Number](https://arxiv.org/abs/2207.09993v4). It says: “Then W is covered by a set of at most 2α(W)−1 bags of 𝒯.”
 
@@ -2655,11 +2655,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C60. arXiv cs.DM, cs.DS. Level 3: graduate.
 
-**Definition.** A restricted graph map sends adjacent vertices to adjacent vertices and gives different images to the source pairs joined in a separate graph of restrictions. Merging the vertices connected by a set of restriction edges gives a quotient graph whose maps are exactly the maps equal on those pairs.
+**Definition.** A restricted graph map sends adjacent vertices to adjacent vertices and gives different images to the source pairs joined in a separate graph of restrictions. The quotient graph of a set of restriction edges merges the vertices that those edges connect.
 
-**Problem.** The number of graph maps that obey the restrictions is an alternating sum of ordinary graph map counts from quotient graphs.
+**Problem.** The number of restricted graph maps is an alternating sum of ordinary graph map counts from quotient graphs.
 
-**How the definition helps.** Inclusion–exclusion over the forbidden equalities counts restricted maps, and each term counts maps from a quotient graph (our own derivation). A set of m restriction edges contributes sign (−1)ᵐ. Grouping edge sets that merge the same partition gives the quoted coefficients.
+**How the definition helps.** The graph maps equal on a set of restriction edges are exactly the graph maps from its quotient graph. So inclusion–exclusion over the forbidden equalities counts restricted maps by ordinary counts from quotient graphs (our own derivation). A set of m restriction edges contributes sign (−1)ᵐ. Grouping edge sets that merge the same partition gives the quoted coefficients.
 
 **Paper or page:** [Counting Restricted Homomorphisms via Möbius Inversion over Matroid Lattices](https://arxiv.org/abs/1706.08414v1). It says: “\\\# \\mathsf{Hom}\_\\tau (H,G)=\\sum <sub>\\rho \\geq \\emptyset </sub> \\mu (\\emptyset ,\\rho )\\cdot \\\# \\mathsf{Hom}(H/\\rho ,G)”
 
@@ -2673,7 +2673,7 @@
 
 *True by definition.* MSC 68T05 (Learning and adaptive systems in artificial intelligence), 46E22. arXiv cs.LG, stat.ML. Level 3: graduate.
 
-**Definition.** A real kernel on X is a symmetric function k whose matrix on every finite list of points is positive semidefinite. Exactly these functions are inner products of feature vectors: some feature map Φ gives ⟨Φ(x), Φ(y)⟩ = k(x,y) for all x, y ∈ X.
+**Definition.** A real kernel on X is a symmetric function k whose matrix on every finite list of points is positive semidefinite. A feature map for k is a map Φ from X into an inner product space with ⟨Φ(x), Φ(y)⟩ = k(x,y) for all x, y.
 
 **Problem.** Any algorithm whose only access to the feature vectors is through their pairwise inner products gives the same result from the kernel matrix.
 
@@ -2681,7 +2681,7 @@
 
 **nLab:** [kernel method](https://ncatlab.org/nlab/show/kernel+method). It says: “Many linear algebra techniques in H just involve the inner product, and so can be conducted as a form of nonlinear algebra back in X, using the 'kernel trick'.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Littlestone trees let an adversary force mistakes
 
@@ -2689,15 +2689,15 @@
 
 *True by definition.* MSC 68T05 (Learning and adaptive systems in artificial intelligence), 68Q32. arXiv cs.LG. Level 3: graduate.
 
-**Definition.** A Littlestone tree is an infinite full binary tree whose nodes carry inputs and whose two outgoing edges at each node carry distinct labels. Along every finite path from the root, some function in the class gives each node’s input the label of the edge taken.
+**Definition.** A Littlestone tree for a class of functions is an infinite full binary tree whose nodes carry inputs. The two outgoing edges at each node carry distinct labels. Along every finite path from the root, some function in the class gives each node’s input the label of the edge taken.
 
-**Problem.** If the class has an infinite full tree of this kind, an adaptive adversary can force a mistake on every round. Every finite sequence it reveals remains consistent with the class.
+**Problem.** If a class of functions has a Littlestone tree, an adaptive adversary can force a learner to make a mistake in every round. Every finite sequence that the adversary reveals stays consistent with some function in the class.
 
 **How the definition helps.** At each node the adversary can take an edge whose label differs from the learner’s prediction (our own proof). Revealing that label forces a mistake. The path condition guarantees a consistent function after every finite number of rounds.
 
 **Paper or page:** [Multiclass Learnability Beyond the PAC Framework: Universal Rates and Partial Concept Classes](https://arxiv.org/abs/2210.02297v3). It says: “If ℋ has an infinite multiclass Littlestone tree, then there is a strategy for the adversary that forces any learner to make a mistake in every round.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Potential differences preserve the best policies
 
@@ -2705,11 +2705,11 @@
 
 *Rules out counterexamples.* MSC 68T05 (Learning and adaptive systems in artificial intelligence), 90C40. arXiv cs.LG. Level 3: graduate.
 
-**Definition.** Give each state a real potential, zero at every terminal state, and add the next state’s potential minus the current state’s potential to each reward. Along any run to a terminal state these additions telescope to minus the starting potential.
+**Definition.** Potential-based reward shaping gives each state a real number, its potential, which is zero at every terminal state. It adds to each reward the potential of the next state minus the potential of the current state.
 
-**Problem.** Start each policy, a rule for choosing actions, in the same state, and assume it reaches a terminal state almost surely. If total rewards have finite expectations, this change preserves the ordering of policies by expected total reward.
+**Problem.** Suppose every policy, a rule for choosing actions, starts in the same state, reaches a terminal state almost surely and has finite expected total reward. Then potential-based reward shaping preserves the ordering of policies by expected total reward.
 
-**How the definition helps.** Every policy gets the same total adjustment, minus the start state’s potential, so the ordering is unchanged (our own proof). For our own counterexample of another kind of change, two actions end the task with rewards zero and one, and adding two to the first action only reverses their ranking.
+**How the definition helps.** Along any run to a terminal state, the added terms telescope to minus the starting potential (our own proof). So every policy gets the same total adjustment, and the ordering is unchanged. A change of another kind can reverse the ordering (our own counterexample). If two actions end the task with rewards zero and one, adding two to the first reward reverses their ranking.
 
 **Paper or page:** [Hierarchical Potential-based Reward Shaping from Task Specifications](https://arxiv.org/abs/2110.02792v3). It says: “R′(s, a, s′) = R(s, a, s′) + Ψ(s′) − Ψ(s)”
 
@@ -2723,9 +2723,9 @@
 
 *True by definition.* MSC 68T05 (Learning and adaptive systems in artificial intelligence), 68Q32. arXiv cs.LG, stat.ML. Level 3: graduate.
 
-**Definition.** A learning algorithm has uniform stability ε if replacing any one training example changes its expected loss on any fixed example by at most ε, with the expectation over the algorithm’s randomness.
+**Definition.** A learning algorithm has uniform stability ε if replacing any one training example changes its expected loss on any fixed example by at most ε. The expectation is over the algorithm’s own randomness.
 
-**Problem.** Draw the training examples independently from one distribution and assume finite expected losses. The expected average training loss differs by at most ε from the expected loss on an independent example from that distribution.
+**Problem.** Suppose a learning algorithm has uniform stability ε, the training examples are independent draws from one distribution, and expected losses are finite. Then the expected average training loss differs by at most ε from the expected loss on an independent example from that distribution.
 
 **How the definition helps.** Swapping one training example for a fresh copy turns training loss into test loss, and stability says the swap costs at most ε (our own proof). The new learner’s loss on the removed example gives the expected test loss, since that example is independent of the new sample. It differs by at most ε from the original learner’s loss on that example, and averaging over positions gives the claim.
 
@@ -2741,11 +2741,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 68T07 (Artificial neural networks and deep learning), 68T50. arXiv cs.LG. Level 3: graduate.
 
-**Definition.** Connectionist temporal classification reads an alignment, one label or blank per time step, by merging repeated labels and then deleting blanks; a target’s probability sums the step-probability products of its alignments. Because blanks separate repeats, each alignment is a path through the target padded with a blank before, between and after its labels.
+**Definition.** In connectionist temporal classification, an alignment gives one label or blank to each time step. Merging repeated labels and then deleting blanks turns an alignment into its target. The probability of a target is the sum, over its alignments, of the products of the step probabilities.
 
 **Problem.** The probability of a target of length U on T time steps can be computed with O(TU) operations for nonempty targets.
 
-**How the definition helps.** On the padded target, a path at each step stays, advances one position, or skips a blank between different labels, and each valid alignment is exactly one path (our own explanation). So each of the O(U) positions sums at most three predecessor values per step, which gives O(TU) operations.
+**How the definition helps.** Blanks separate repeated labels, so each alignment is exactly one path through the target padded with a blank before, between and after its labels (our own explanation). At each time step the path stays, advances one position, or skips a blank between different labels. So each of the O(U) positions sums at most three predecessor values per step, which gives O(TU) operations.
 
 **Wikipedia:** [Connectionist temporal classification](https://en.wikipedia.org/wiki/Connectionist_temporal_classification). It says: “Equivalent label sequences can occur in many ways – which makes scoring a non-trivial task, but there is an efficient forward–backward algorithm for that.”
 
@@ -2759,11 +2759,11 @@
 
 *True by definition.* MSC 68T37 (Reasoning under uncertainty in the context of artificial intelligence). arXiv cs.AI. Level 3: graduate.
 
-**Definition.** A Bayesian network on a directed acyclic graph allows any joint law that is a product of conditional laws of each vertex given its parents. An edge X → Y is covered if the parents of Y are exactly X and the parents of X, so X and Y share all other parents.
+**Definition.** A Bayesian network on a directed acyclic graph allows any joint law that is a product of conditional laws of each vertex given its parents. An edge X → Y is covered if the parents of Y are exactly X together with the parents of X.
 
-**Problem.** For finite variables with unrestricted conditional distributions, reversing a covered arrow preserves the family of joint distributions.
+**Problem.** For finite variables with unrestricted conditional laws, reversing a covered edge of a Bayesian network preserves the family of joint laws that the network allows.
 
-**How the definition helps.** The factors for X and Y together give any joint law of the pair given their common parents, which can be refactored in reverse order, choosing anything on null events (our own proof). Reversal creates no cycle, since another directed path from X to Y would enter Y through a parent of X. The reversed edge is again covered, so the argument runs back and the two families coincide.
+**How the definition helps.** The factors for X and Y together give any joint law of the pair given their common parents (our own proof). That law also factors in the reverse order, with any choice on null events. Reversal creates no cycle, since another directed path from X to Y would enter Y through a parent of X. The reversed edge is again covered, so the argument runs back and the two families coincide.
 
 **Paper or page:** [Likelihoods and Parameter Priors for Bayesian Networks](https://arxiv.org/abs/2105.06241). It says: “there exists a set of covered arc reversals that transform one structure into the other.”
 
@@ -2785,7 +2785,7 @@
 
 **Wikipedia:** [Belief propagation](https://en.wikipedia.org/wiki/Belief_propagation). It says: “the belief propagation algorithm will compute the exact marginals.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bounded overlap shrinks separators
 
@@ -2811,15 +2811,15 @@
 
 *True by definition. Confidence: medium.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 52B55. arXiv cs.CG, math.MG. Level 3: graduate.
 
-**Definition.** Lift each planar point x to the paraboloid point (x, ‖x‖²). The Delaunay subdivision is the projection of the lower faces of the lifted convex hull, and a lower supporting plane corresponds to an empty circle through the sites it touches.
+**Definition.** The lift of a planar point x is the point (x, ‖x‖²) on a paraboloid. The Delaunay subdivision of a finite point set is the projection to the plane of the lower faces of the convex hull of the lifts.
 
-**Problem.** Take a finite set of points in the plane, not all on one line. The lifted lower hull gives exactly one Delaunay subdivision. A circle with no points inside and exactly four on it gives one quadrilateral cell.
+**Problem.** A finite set of points in the plane, not all on one line, has exactly one Delaunay subdivision. A circle with no points of the set inside and exactly four on it gives one quadrilateral cell.
 
-**How the definition helps.** The convex hull and its lower faces are unique, so the subdivision is unique (our own argument). A circle ‖x‖² = a·x + b with no site inside gives a plane with every lift on or above it, touching exactly the lifts of the sites on the circle. Four sites on an empty circle therefore form one lower face, which projects to a quadrilateral with no diagonal chosen.
+**How the definition helps.** The convex hull and its lower faces are unique, so the subdivision is unique (our own argument). If the circle ‖x‖² = a·x + b has no point inside, every lift lies on or above the plane z = a·x + b. The plane touches exactly the lifts of the points on the circle. Four points on an empty circle therefore form one lower face, which projects to a quadrilateral with no diagonal chosen.
 
 **Wikipedia:** [Delaunay triangulation](https://en.wikipedia.org/wiki/Delaunay_triangulation). It says: “As the convex hull is unique, so is the triangulation, assuming all facets of the convex hull are simplices.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Slack ratios make Hilbert balls polyhedral
 
@@ -2827,7 +2827,7 @@
 
 *True by definition.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 52B55. arXiv cs.CG. Level 3: graduate.
 
-**Definition.** For a point x inside a polytope, take the slack ratios uᵢ(x) = sᵢ(x)/sᵢ(c), where the sᵢ are the affine facet slacks, positive inside, and c is an interior center. The Hilbert distance d(c,x) is log maxᵢⱼ(uᵢ(x)/uⱼ(x)), so a ball is cut out by bounds on ratios of affine functions.
+**Definition.** For a polytope, the facet slack sᵢ is an affine function that is zero on facet i and positive inside. Fix an interior center c, and call uᵢ(x) = sᵢ(x)/sᵢ(c) the slack ratios of an interior point x. The Hilbert distance d(c,x) is the logarithm of the largest quotient uᵢ(x)/uⱼ(x) over all pairs i, j.
 
 **Problem.** A closed Hilbert ball of positive finite radius inside a bounded full-dimensional polytope with m facets has at most m(m−1) facets.
 
@@ -2845,11 +2845,11 @@
 
 *Rules out counterexamples.* MSC 68W15 (Distributed algorithms), 68M14. arXiv cs.DC. Level 3: graduate.
 
-**Definition.** Processes keep running, and each directed channel delivers every message once, in sending order. A process records its state when it starts the snapshot or first receives a marker, then sends a marker on each outgoing channel before any further message. So each marker separates messages sent before its sender recorded from those sent after.
+**Definition.** A channel is ordered if it delivers every message exactly once, in the order sent. In the Chandy–Lamport snapshot algorithm, a process records its state when it starts the snapshot or first receives a marker. It then sends a marker on each outgoing channel before any further message.
 
-**Problem.** Each channel record contains exactly the messages sent before the sender recorded its state and received after the receiver recorded its state.
+**Problem.** With ordered channels, each channel record contains exactly the messages sent before the sender recorded its state and received after the receiver recorded its state.
 
-**How the definition helps.** Each process records arrivals on an incoming channel from its own recording until that channel’s marker arrives (our own explanation). By ordered delivery, these are exactly the messages sent before the sender recorded and received after the receiver recorded, and the channel whose marker triggered recording gets an empty record. Without ordered delivery, a marker could overtake an earlier message and end recording too soon.
+**How the definition helps.** On an ordered channel, the marker arrives after exactly the messages that its sender sent before recording its state. Each process records arrivals on an incoming channel from its own recording until that channel’s marker arrives (our own explanation). So the channel record holds exactly the messages sent before the sender recorded and received after the receiver recorded. Without ordered delivery, a marker could overtake an earlier message and end recording too soon.
 
 **Wikipedia:** [Chandy–Lamport algorithm](https://en.wikipedia.org/wiki/Chandy%E2%80%93Lamport_algorithm). It says: “The communication channels are unidirectional and FIFO ordered”
 
@@ -2863,11 +2863,11 @@
 
 *Rules out counterexamples.* MSC 68W15 (Distributed algorithms), 68M14. arXiv cs.DC. Level 3: graduate.
 
-**Definition.** A Paxos ballot is a numbered proposal for a single value. A value is chosen when a majority accepts the same ballot, not when its votes add up to a majority across ballots.
+**Definition.** A Paxos ballot is a numbered proposal for a single value. A value is chosen when a majority of acceptors accepts the same ballot, not when its votes add up to a majority across ballots.
 
-**Problem.** In single-decision Paxos, once a proposal has a majority, every later chosen proposal has the same value.
+**Problem.** In single-decision Paxos, once a majority of acceptors accepts a ballot, every later ballot that a majority accepts carries the same value.
 
-**How the definition helps.** Two majorities always share an acceptor, so a later ballot’s promise majority includes someone who accepted the chosen ballot (our own proof). That acceptor reports the chosen ballot or a higher one, and inductively every higher ballot carries the chosen value, which the proposer adopts. Votes split across ballots give no single ballot whose majority must meet the later one.
+**How the definition helps.** Two majorities always share an acceptor (our own proof). A later ballot first collects promises from a majority, so one promise comes from an acceptor of the chosen ballot. That acceptor reports the chosen ballot or a higher one, and by induction every higher ballot carries the chosen value, which the proposer adopts. Votes split across ballots give no single ballot whose majority must meet the later one.
 
 **Wikipedia:** [Paxos (computer science)](https://en.wikipedia.org/wiki/Paxos_%28computer_science%29). It says: “consensus is achieved when a majority of Acceptors accept the same identifier number (rather than the same value).”
 
@@ -2900,7 +2900,7 @@
 
 *True by definition.* MSC 68N18 (Functional programming and lambda calculus), 03B40. arXiv cs.LO, cs.PL. Level 4: research.
 
-**Definition.** Higher-order abstract syntax represents a binder by a host-language function: the body of λx. M becomes a host function of x. Substitution is then host function application, and renaming the bound variable is host alpha-equivalence.
+**Definition.** Higher-order abstract syntax represents each binder of an object language, such as λx, by a function of the host language. The body of λx. M becomes a host function of x.
 
 **Problem.** In a suitable encoding, applying the host function implements capture-free substitution for the encoded binder. Renaming a bound variable also leaves the encoding unchanged.
 
@@ -2920,13 +2920,13 @@
 
 **Definition.** Let D(α,R,S) be the largest value of R(A) − αS(A) over measurable events A. A pair (P,Q) dominates a mechanism if D(α,R,S) ≤ D(α,P,Q) for every α ≥ 0 and every output pair from adding one record, smaller dataset first. Poisson subsampling keeps each record independently with probability γ.
 
-**Problem.** A dominating pair (P, Q) for adding one record becomes (P, (1 − γ)P + γQ) after Poisson subsampling. This uses the unmodified law as the first argument.
+**Problem.** If a pair (P, Q) dominates a mechanism, then the pair (P, (1 − γ)P + γQ) dominates the same mechanism run on a Poisson subsample with rate γ.
 
 **How the definition helps.** Given the shared subsample, the added record appears with probability γ, so the output pair is R and (1 − γ)R + γS (our own proof). With c = 1 − α(1 − γ), that pair’s value is zero when c ≤ 0 and cD(αγ/c,R,S) otherwise. Domination bounds each term, and averaging gives the same expression computed from P and (1 − γ)P + γQ.
 
 **Paper or page:** [Avoiding Pitfalls for Privacy Accounting of Subsampled Mechanisms under Composition](https://arxiv.org/abs/2405.20769v2). It says: “If (P, Q) dominates ℳ for add neighbours then (P, (1−γ)P + γQ) dominates ℳₚₒᵢₛₛₒₙ for add neighbours”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dominating pairs turn privacy composition into products, so characteristic functions multiply
 
@@ -2952,7 +2952,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 68P27 (Privacy of data), 94A13. arXiv stat.TH, cs.CR. Level 4: research.
 
-**Definition.** A mechanism is μ-Gaussian differentially private if telling apart any ordered pair of neighboring output laws is at least as hard as telling N(0,1) from N(μ,1). Precisely, at every type-I error level α, every test has type-II error at least the optimal one for those two normals.
+**Definition.** A mechanism is μ-GDP (μ-Gaussian differentially private) if any two neighboring output laws are at least as hard to tell apart as N(0,1) and N(μ,1). Precisely, at every type-I error level α, every test has type-II error at least the optimal one for those two normals.
 
 **Problem.** Composing mechanisms with conditional guarantees μ₁-GDP and μ₂-GDP gives a √(μ₁² + μ₂²)-GDP guarantee. With a bounded number of steps, adaptively chosen conditional guarantees give B-GDP if their squared parameters sum to at most B² almost surely.
 
@@ -2989,9 +2989,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 68P27 (Privacy of data), 94A17. arXiv cs.CR, cs.LG. Level 4: research.
 
-**Definition.** Fix α &gt; 1. A mechanism is (α, ε)-Rényi differentially private if, for every ordered pair of output laws from neighboring databases, the α-moment of the likelihood ratio gives Dα(P,Q) = log E<sub>Q</sub>\[(dP/dQ)ᵅ\]/(α − 1) ≤ ε. Dα is infinite unless P is absolutely continuous with respect to Q.
+**Definition.** For α &gt; 1, the Rényi divergence of laws P and Q is Dα(P,Q) = log E<sub>Q</sub>\[(dP/dQ)ᵅ\]/(α − 1). It is infinite unless P is absolutely continuous with respect to Q. A mechanism is (α, ε)-Rényi differentially private, or (α, ε)-RDP, if Dα(P,Q) ≤ ε for every ordered pair of output laws from neighboring databases.
 
-**Problem.** Fix α &gt; 1. Suppose the first step is (α, ε₁)-RDP and the second is (α, ε₂)-RDP conditional on each possible first output. Together they are (α, ε₁ + ε₂)-RDP.
+**Problem.** For fixed α &gt; 1, suppose the first step is (α, ε₁)-RDP and the second is (α, ε₂)-RDP conditional on each possible first output. Then the two steps together are (α, ε₁ + ε₂)-RDP.
 
 **How the definition helps.** Joint likelihood ratios multiply even when the second step depends on the first output, so α-moments can be bounded one step at a time (our own proof). Given any first output, the second ratio’s α-moment is at most exp((α − 1)ε₂), and averaging against the first ratio’s α-power multiplies this by at most exp((α − 1)ε₁). Taking the logarithm and dividing by α − 1 gives ε₁ + ε₂.
 
@@ -3008,9 +3008,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 68Q12 (Quantum algorithms and complexity in the theory of computing), 81P68, 46L07. arXiv quant-ph, cs.CC. Level 4: research.
 
-**Definition.** The completely bounded norm of a degree-d form measures its coefficients when evaluated on matrices instead of numbers. Split the symmetric coefficient tensor into index permutations of order-d tensors, each costing the supremum operator norm of its ordered multilinear evaluation on square contractions of any common dimension. The norm is the infimum of the total cost over all such splittings.
+**Definition.** The completely bounded norm of a degree-d form is defined through splittings of its symmetric coefficient tensor into index permutations of order-d tensors. Each tensor costs the supremum operator norm of its ordered multilinear evaluation on square contractions of any common dimension. The norm is the infimum of the total cost over all such splittings.
 
-**Problem.** A function on the Boolean cube is the expected output sign of a t-query quantum algorithm exactly when a degree-2t form with completely bounded norm at most one gives it. The form is evaluated on the input padded with ones. So the refined approximate degree equals the quantum query complexity.
+**Problem.** The expected output signs of t-query quantum algorithms are exactly the functions given by degree-2t forms of completely bounded norm at most one. Each form is evaluated on the input, a point of the Boolean cube, padded with ones.
 
 **How the definition helps.** Quantum queries interleave with unitary matrices, so a t-query algorithm’s output is controlled by matrix evaluations of the kind the norm bounds (our own explanation). The paper’s characterization uses a multilinear representation theorem to construct an algorithm from each admissible form. Its converse turns the algorithm into a bounded form, so approximation transfers in both directions.
 
@@ -3026,9 +3026,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 03F20. arXiv cs.CC, cs.LO. Level 4: research.
 
-**Definition.** For an unsatisfiable CNF formula F, the false-clause search problem S(F) takes a Boolean assignment and asks for a clause of F that the assignment falsifies. Since F is unsatisfiable, every assignment has an answer, so S(F) is a total search problem.
+**Definition.** For an unsatisfiable CNF formula F, the false-clause search problem S(F) takes an assignment and asks for a clause of F that the assignment falsifies. Since F is unsatisfiable, every assignment has an answer, so S(F) is a total search problem.
 
-**Problem.** Consider families of unsatisfiable n-variable formulas of polylogarithmic clause width. Unary Nullstellensatz refutations of polylogarithmic degree and quasipolynomial size correspond exactly to membership of the clause search problem in PPADᵈᵗ. The analogous unary Sherali–Adams characterization gives PPADSᵈᵗ.
+**Problem.** For unsatisfiable n-variable CNF formulas of polylogarithmic clause width, the false-clause search problem lies in PPADᵈᵗ exactly when the formulas have small unary Nullstellensatz refutations. Small means polylogarithmic degree and quasipolynomial size, and unary Sherali–Adams refutations give PPADSᵈᵗ in the same way.
 
 **How the definition helps.** Because S(F) is total, it can sit in the decision-tree classes of total search problems (our own explanation). The paper’s correspondence theorems relate refutation resources to these classes: unary Nullstellensatz to PPADᵈᵗ and unary Sherali–Adams to PPADSᵈᵗ.
 
@@ -3063,7 +3063,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68Q25 (Analysis of algorithms and problem complexity), 05C83. arXiv cs.CC, cs.DS. Level 4: research.
 
-**Definition.** A class of structures is treewidth-pliable if each structure is close to one of bounded treewidth: for every ε &gt; 0 some width k lets each A in the class have a B of treewidth at most k over its signature. For every target, the optimum values of A and B must agree within a factor exp(ε).
+**Definition.** A class of structures is treewidth-pliable if each structure is close to one of bounded treewidth. For every ε &gt; 0, some k gives each A in the class a structure B of treewidth at most k over the same signature. For every target, the optimum values of A and B must agree within a factor exp(ε).
 
 **Problem.** On every bounded-arity treewidth-pliable class, Max-CSP admits a polynomial-time approximation scheme for the optimum value. For each fixed ε &gt; 0 it approximates the value within factor 1 + ε.
 
@@ -3081,9 +3081,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 68Q32 (Computational learning theory), 62C05. arXiv cs.LG. Level 4: research.
 
-**Definition.** A forecast p of a binary outcome is an ε-omnipredictor for rules C and losses ℒ if, for each loss ℓ in ℒ, some postprocessing kℓ of the forecast nearly matches the best rule in C. Precisely, the expected loss of kℓ(p(X)) is at most ε above the infimum expected loss over C.
+**Definition.** A forecast p of a binary outcome is an ε-omnipredictor for rules C and losses ℒ if it serves every loss in ℒ after postprocessing. That is, each loss ℓ in ℒ has a postprocessing function kℓ of the forecast. The expected loss of kℓ(p(X)) must be at most ε above the infimum expected loss over C.
 
-**Problem.** An approximately multicalibrated predictor for C is an omnipredictor for C, for the loss families covered by the paper.
+**Problem.** A forecast that is approximately multicalibrated for C is an omnipredictor for C, for the loss families covered by the paper. Multicalibrated means that, at each forecast value, the forecast error is nearly uncorrelated with every rule in C.
 
 **How the definition helps.** The definition permits a different decision rule for each loss while requiring one forecast for the whole family (our own explanation). The paper’s multicalibration-to-omniprediction theorem supplies the error bound for its admissible loss families.
 
@@ -3099,9 +3099,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68Q32 (Computational learning theory), 03D20. arXiv cs.LG, cs.LO. Level 4: research.
 
-**Definition.** A strong proper computable agnostic learner is a terminating algorithm that returns a computable hypothesis in its binary class and has a computable sample bound m(ε,δ). For rational ε, δ ∈ (0,1), every labelled distribution and at least m(ε,δ) independent examples, its error is at most ε above the class infimum with probability at least 1 − δ.
+**Definition.** A strong proper computable agnostic learner for a binary class is an algorithm that always halts and returns a computable hypothesis in the class. It has a computable sample bound m(ε,δ) for rational ε, δ in (0,1). Given at least m(ε,δ) independent examples from any labelled distribution, its error is at most ε above the class infimum, except with probability δ.
 
-**Problem.** For a class of finite Vapnik–Chervonenkis dimension, strong proper computable learning holds exactly when some algorithm performs empirical risk minimization, returning a hypothesis in the class with least error on the given sample.
+**Problem.** A class of finite Vapnik–Chervonenkis dimension has a strong proper computable agnostic learner exactly when some algorithm performs empirical risk minimization. Such an algorithm returns a hypothesis in the class with least error on the given sample.
 
 **How the definition helps.** The computable sample bound lets one run the learner on every training sequence drawn from the sample’s n labelled points, a finite search (our own proof). With ε &lt; 1/n and δ = 1/2 some run succeeds, and since empirical errors are multiples of 1/n, the best run minimizes error exactly. Conversely, finite VC dimension gives uniform convergence, so a computable minimizer has computable sample bounds.
 
@@ -3117,9 +3117,9 @@
 
 *True by definition.* MSC 68Q32 (Computational learning theory), 62M20. arXiv cs.LG, stat.ML. Level 4: research.
 
-**Definition.** Under label shift, label frequencies may change while the input distribution given each label stays the same. Assume every label has positive training probability. For a fixed reference classifier, Cᵢⱼ is the training probability of predicting j given true label i.
+**Definition.** Under label shift, label frequencies may change while the input distribution given each label stays the same. The confusion matrix C of a fixed reference classifier has entries Cᵢⱼ, the training probability of predicting j given true label i. Here every label has positive training probability, and e is the indicator vector of the label that the classifier predicts for one test input.
 
-**Problem.** Assume label shift and an invertible population confusion matrix C. For one test input with predicted-label indicator vector e, (Cᵀ)⁻¹e estimates the test label frequencies without bias. Its dot product with any fixed classifier’s finite class-conditional mean losses estimates that classifier’s expected test loss without bias.
+**Problem.** Under label shift with an invertible confusion matrix C, the vector (Cᵀ)⁻¹e is an unbiased estimate of the test label frequencies. Its dot product with any fixed classifier’s finite class-conditional mean losses is an unbiased estimate of that classifier’s expected test loss.
 
 **How the definition helps.** If q lists test label probabilities, conditioning on the label gives E\[e\] = Cᵀq (our own derivation). Inversion recovers q in expectation. Label shift also preserves each class-conditional mean loss, so weighting those losses by the estimate gives the correct risk in expectation.
 
@@ -3135,9 +3135,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 68Q45 (Formal languages and automata), 68T50. arXiv cs.FL, cs.LG. Level 4: research.
 
-**Definition.** A language model gives a next-symbol distribution after each prefix; fix an equivalence relation on these distributions. Two prefixes are grouped together if, after appending any common suffix, their distributions are equivalent.
+**Definition.** A language model gives a next-symbol distribution after each prefix, and an equivalence relation on these distributions is fixed. Two prefixes are grouped together if, after appending any common suffix, their distributions are equivalent. The groups are the prefix classes.
 
-**Problem.** A language model has finitely many such prefix classes exactly when a finite deterministic automaton can reproduce its output classes.
+**Problem.** A language model has finitely many prefix classes exactly when a finite deterministic automaton can reproduce its output classes.
 
 **How the definition helps.** Grouped prefixes stay grouped after appending a letter, since the test already covers every continuation through that letter (our own proof). So the prefix classes form the states of a deterministic automaton, and the empty suffix gives each state’s output class. Conversely, prefixes that reach the same state of such an automaton agree after every continuation.
 
@@ -3153,7 +3153,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 68Q45 (Formal languages and automata), 68Q85. arXiv cs.FL. Level 4: research.
 
-**Definition.** In the tensor product of two higher-dimensional automata, a cell is a pair of cells, one from each machine, whose active events are the two lists of active events placed side by side. Face maps act separately on each component’s selected events, and initial and accepting cells are pairs of initial and accepting cells.
+**Definition.** A higher-dimensional automaton consists of cells, each with a list of events that are active at the same time. The tensor product of two such automata has as cells the pairs of one cell from each, with the two lists placed side by side. Face maps act separately on each component’s selected events, and initial and accepting cells are pairs of initial and accepting cells.
 
 **Problem.** The tensor product accepts exactly the parallel combinations of the two machines’ event languages.
 
@@ -3207,11 +3207,11 @@
 
 *Rules out counterexamples.* MSC 68Q55 (Semantics in the theory of computing), 03B38, 03D65. arXiv cs.LO, math.LO. Level 4: research.
 
-**Definition.** In the topos-of-trees model, a type A is a sequence of sets A(0), A(1), … with restriction maps from each stage to the one before. The delayed type ▷A is A shifted up one stage, with a singleton at stage zero, and next: A → ▷A restricts each stage to the previous one.
+**Definition.** In the topos-of-trees model, a type A is a sequence of sets A(0), A(1), … with restriction maps from each stage to the one before. The delayed type ▷A is A shifted up one stage, with a singleton at stage zero. The map next: A → ▷A restricts each stage to the previous one.
 
 **Problem.** At every type A, each map f from ▷A to A has a guarded fixed point satisfying fix(f) = f(next(fix(f))). Synthetic guarded domain theory with this operator has a consistent model.
 
-**How the definition helps.** A map f from ▷A to A computes stage n + 1 from stage n, so the fixed point is built stage by stage from the singleton, and naturality makes the stages compatible (our own model argument). Unguarded Boolean negation has no fixed point, but its type Bool → Bool is not of the form ▷A → A. This model of the theory proves consistency.
+**How the definition helps.** A map f from ▷A to A computes stage n + 1 of A from stage n (our own model argument). So the fixed point is built stage by stage from the singleton, and naturality makes the stages compatible. Unguarded Boolean negation has no fixed point, but its type Bool → Bool is not of the form ▷A → A. This model of the theory proves consistency.
 
 **nLab:** [synthetic guarded domain theory](https://ncatlab.org/nlab/show/synthetic+guarded+domain+theory). It says: “yields a restricted fixed-point operator fix : (▷A → A) → A at all types A, which is consistent when viewing this theory as a logical framework.”
 
@@ -3225,7 +3225,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 68Q55. arXiv cs.DC, cs.LO. Level 4: research.
 
-**Definition.** A Kahn network connects deterministic processes by unbounded first-in-first-out channels, each with one writer and one reader. Reads block until data arrive and no process can test whether a channel is empty, so each process is a monotone function on streams ordered by extension. The network denotes the least solution of its channel equations.
+**Definition.** A Kahn network connects deterministic processes by unbounded first-in-first-out channels, each with one writer and one reader. Reads block until data arrive and a process cannot test for an empty channel, so it is a monotone function on streams ordered by extension. The network denotes the least solution of its channel equations.
 
 **Problem.** For fixed inputs and initial channel data, every fair run of a Kahn network produces the same streams. A fair run does not postpone a process forever when it can keep taking steps.
 
@@ -3233,7 +3233,7 @@
 
 **Wikipedia:** [Kahn process networks](https://en.wikipedia.org/wiki/Kahn_process_networks). It says: “Due to these key restrictions, the resulting process network exhibits deterministic behavior that does not depend on the timing of computation nor on communication delays.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Doubling metrics allow fast closest pair
 
@@ -3241,11 +3241,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68R12 (Metric embeddings as related to computational problems and algorithms), 68U05. arXiv cs.DS, cs.CG. Level 4: research.
 
-**Definition.** The doubling dimension of a metric space is the least d such that, for every r &gt; 0, every ball of radius 2r is covered by at most 2ᵈ balls of radius r. Halving repeatedly bounds how many points fit in one ball when their distances exceed a fixed fraction of its radius. The bound depends only on d and that fraction (our own).
+**Definition.** A metric space has doubling dimension at most d if every ball is covered by at most 2ᵈ balls of half its radius. The doubling dimension is the least such d.
 
 **Problem.** Assume N ≥ 2 points, fixed doubling dimension and constant-time distance queries. A randomized algorithm finds the closest-pair distance in expected O(N log N) time.
 
-**How the definition helps.** The paper’s closest-pair theorem uses this packing bound to control its recursive work (our own explanation of the role). With d fixed, the expected number of distance queries and the total running time are O(N log N).
+**How the definition helps.** Halving repeatedly bounds how many points fit in one ball when their distances exceed a fixed fraction of its radius. The bound depends only on d and that fraction (our own). The paper’s closest-pair theorem uses this packing bound to control its recursive work (our own explanation of the role). With d fixed, the expected number of distance queries and the total running time are O(N log N).
 
 **Paper or page:** [A Simple Randomized O(n log n)--Time Closest-Pair Algorithm in Doubling Metrics](https://arxiv.org/abs/2004.05883), [A Simple Randomized O(n log n)--Time Closest-Pair Algorithm in Doubling Metrics](https://arxiv.org/abs/2004.05883). It says: “Let (P,dist) be a metric space of size N ≥ 2, and let d be its doubling dimension. Assume that d does not depend on N. The closest-pair distance in P can be computed in O(N log N) expected time.”
 
@@ -3278,7 +3278,7 @@
 
 *True by definition.* MSC 68T05 (Learning and adaptive systems in artificial intelligence), 68T07, 46E22. arXiv cs.LG, stat.ML. Level 4: research.
 
-**Definition.** A layer’s training evaluation span is the set of linear combinations of the vectors that evaluate each output coordinate at each training input reaching that layer. These vectors exist because each coordinate evaluation on the layer’s Hilbert space is continuous and linear.
+**Definition.** Each layer is a function in a Hilbert space on which every coordinate evaluation is continuous and linear. So each output coordinate of the layer at each training input reaching it is the layer’s inner product with a fixed vector. The layer’s training evaluation span is the set of linear combinations of these vectors.
 
 **Problem.** Let the objective be a loss on final training predictions plus a positively weighted sum of squared layer norms. Then at any minimizer, each layer lies in its training evaluation span.
 
@@ -3286,4 +3286,4 @@
 
 **Paper or page:** [A resource-efficient model for deep kernel learning](https://arxiv.org/abs/2410.09926v1). It says: “fulfills $f<sub>i</sub>\\in V<sub>i</sub>\\subset H<sub>i</sub>$”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.

@@ -4,15 +4,15 @@
 
 *True by definition.* MSC 85A04 (General questions in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.GA. Level 1: early undergraduate.
 
-**Definition.** Luminosity distance D is the distance at which inverse-square dilution turns bolometric luminosity L into the observed flux F, so F = L/(4πD²). The distance modulus 5 log₁₀(D/(10 parsecs)) is the magnitude change from moving the source from 10 parsecs, where absolute magnitude is defined, out to D.
+**Definition.** Magnitude is −2.5 log₁₀ of flux plus a constant: apparent magnitude uses the observed flux, absolute magnitude the flux at 10 parsecs. Luminosity distance D is the distance for which inverse-square dilution of the luminosity L gives the observed flux F = L/(4πD²). The distance modulus is 5 log₁₀(D/(10 parsecs)).
 
 **Problem.** Sum the light over all wavelengths and assume transparent propagation. Apparent magnitude equals absolute magnitude plus the distance modulus.
 
-**How the definition helps.** Magnitude is −2.5 log₁₀ of flux, and the flux falls by (D/(10 parsecs))² from 10 parsecs to D (our own). So the logarithm turns this dilution into the added term 5 log₁₀(D/(10 parsecs)) (our own).
+**How the definition helps.** The flux falls by the factor (D/(10 parsecs))² from 10 parsecs to D (our own). The logarithm in the magnitude turns this factor into the added term 5 log₁₀(D/(10 parsecs)) (our own).
 
 **Wikipedia:** [Distance modulus](https://en.wikipedia.org/wiki/Distance_modulus). It says: “the observed brightness of a light source is related to its distance by the inverse square law”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Redshift factors multiply
 
@@ -28,7 +28,7 @@
 
 **Wikipedia:** [Redshift](https://en.wikipedia.org/wiki/Redshift). It says: “corresponding to the fractional change in wavelength (positive for redshifts, negative for blueshifts), and by the wavelength ratio 1 + z”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Flat spectra have zero AB color
 
@@ -36,7 +36,7 @@
 
 *True by definition.* MSC 85A04 (General questions in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.GA. Level 2: later undergraduate.
 
-**Definition.** The AB magnitude in a filter is −2.5 log₁₀(F/F₀), where F &gt; 0 is the average flux density per unit frequency weighted by the normalized filter response. The reference F₀, about 3631 janskys, is the same for every filter (our own), and an AB color is the difference of two AB magnitudes.
+**Definition.** The AB magnitude in a filter is −2.5 log₁₀(F/F₀). Here F &gt; 0 is the flux density per unit frequency, averaged with the normalized filter response as weight. The reference F₀, about 3631 janskys, is the same for every filter (our own), and an AB color is the difference of two AB magnitudes.
 
 **Problem.** A source with positive constant flux density per unit frequency has zero AB color between any two properly calibrated filters.
 
@@ -54,15 +54,15 @@
 
 *True by definition.* MSC 85A05 (Galactic and stellar dynamics). arXiv astro-ph.GA. Level 2: later undergraduate.
 
-**Definition.** Write the distribution of stars in position and velocity as a function of orbit constants such as energy, quantities that keep the same value all along each star's orbit.
+**Definition.** An orbit constant, such as energy, is a function of position and velocity that keeps the same value all along each star’s orbit. The distribution of stars is their density in position and velocity.
 
-**Problem.** In a time-independent gravitational field, every smooth function of time-independent orbit constants solves the steady collisionless Boltzmann equation. This equation says the distribution stays constant along each star's orbit when encounters are negligible.
+**Problem.** In a time-independent gravitational field, every distribution that is a smooth function of orbit constants solves the steady collisionless Boltzmann equation. This equation says the distribution stays constant along each star's orbit when encounters are negligible.
 
 **How the definition helps.** Each orbit constant is unchanged along an orbit, so by the chain rule any function of them is too (our own). The work lies in finding the orbit constants, and if the stars make the field, their density must also reproduce it.
 
 **Wikipedia:** [Jeans's theorem](https://en.wikipedia.org/wiki/Jeans%27s_theorem). It says: “any function of the integrals is a steady-state solution”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Squared buoyancy frequency flags instability
 
@@ -70,7 +70,7 @@
 
 *True by definition.* MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR. Level 2: later undergraduate.
 
-**Definition.** Move a small parcel of stellar gas vertically without heat exchange. The squared buoyancy frequency N² is the restoring acceleration per unit displacement at equilibrium, minus the derivative of buoyancy acceleration with respect to displacement. It keeps its sign, so N² &lt; 0 means buoyancy pushes the parcel further away.
+**Definition.** Move a small parcel of stellar gas vertically by x without heat exchange, and let a(x) be its buoyancy acceleration. The squared buoyancy frequency is N² = −a′(0), the restoring acceleration per unit displacement at equilibrium. Despite its name, N² can be negative, and then buoyancy pushes the parcel further away.
 
 **Problem.** With constant local coefficients, the linearized displacement oscillates if N² is positive. It has an exponentially growing mode if N² is negative.
 
@@ -78,7 +78,7 @@
 
 **Wikipedia:** [Brunt–Väisälä frequency](https://en.wikipedia.org/wiki/Brunt%E2%80%93V%C3%A4is%C3%A4l%C3%A4_frequency). It says: “If a gas parcel is pushed up and N² &gt; 0, the air parcel will move up and down”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Eddington ratios compare accelerations
 
@@ -94,7 +94,7 @@
 
 **Wikipedia:** [Eddington luminosity](https://en.wikipedia.org/wiki/Eddington_luminosity). It says: “The limit is obtained by setting the outward radiation pressure equal to the inward gravitational force.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Optical depths add along rays
 
@@ -110,7 +110,7 @@
 
 **Wikipedia:** [Optical depth](https://en.wikipedia.org/wiki/Optical_depth). It says: “the transmitted flux decays exponentially with optical depth”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Comoving distances stay fixed
 
@@ -126,7 +126,7 @@
 
 **Wikipedia:** [Comoving and proper distances](https://en.wikipedia.org/wiki/Comoving_and_proper_distances). It says: “Comoving distance factors out the expansion of the universe, giving a distance that does not change in time except due to local factors”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lens Jacobians give signed magnification
 
@@ -134,15 +134,15 @@
 
 *True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 2: later undergraduate.
 
-**Definition.** A thin lens treats deflection as happening in one plane, and its lens map sends each observed image direction to the source direction without deflection. Signed magnification is the local ratio of image to source angular area, negative when orientation reverses, so it is the area factor of the inverse lens map.
+**Definition.** A thin lens treats deflection as happening in one plane. Its lens map sends each observed image direction to the direction the source would have without deflection. Signed magnification is the local ratio of image to source angular area, taken negative when the lens map reverses orientation.
 
 **Problem.** Where the derivative of the lens map is invertible, signed magnification equals the reciprocal of its determinant in local angular area coordinates.
 
-**How the definition helps.** The determinant of a derivative is its signed area factor, and the inverse derivative has reciprocal determinant (our own). Relating the absolute value to a flux ratio also needs conservation of surface brightness, the flux per unit solid angle.
+**How the definition helps.** Signed magnification is the signed area factor of the inverse lens map. The determinant of a derivative is its signed area factor, and the inverse derivative has reciprocal determinant (our own). Relating the absolute value to a flux ratio also needs conservation of surface brightness, the flux per unit solid angle.
 
 **Wikipedia:** [Gravitational lensing formalism](https://en.wikipedia.org/wiki/Gravitational_lensing_formalism). It says: “The amplification is the inverse of the Jacobian”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Toomre’s ratio detects disk instability
 
@@ -158,7 +158,7 @@
 
 **Wikipedia:** [Toomre's stability criterion](https://en.wikipedia.org/wiki/Toomre%27s_stability_criterion). It says: “The stability criterion can then simply be stated as, Q ≥ 1 for a disk to be stable against collapse.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Interior mass matches exterior mass
 
@@ -166,7 +166,7 @@
 
 *True by definition.* MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR, gr-qc. Level 3: graduate.
 
-**Definition.** For a static spherical star with areal radius r, so that spheres have area 4πr², and G = c = 1, define the enclosed mass m(r) by writing the radial metric term as (dr)²/(1 − 2m(r)/r). This is the same form as the exterior Schwarzschild term (dr)²/(1 − 2M/r).
+**Definition.** Take a static spherical star with G = c = 1 and areal radius r, so that spheres have area 4πr². Its enclosed mass m(r) is defined by writing the radial metric term as (dr)²/(1 − 2m(r)/r). This is the same form as the exterior Schwarzschild term (dr)²/(1 − 2M/r), where M is the mass felt outside.
 
 **Problem.** Match the stellar surface at radius R smoothly to the spherical vacuum solution without a surface layer. The mass inferred from the exterior gravitational field equals m(R).
 
@@ -184,9 +184,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR. Level 3: graduate.
 
-**Definition.** For a Newtonian polytrope P = Kρ⁽¹⁺¹⁄ⁿ⁾ with K, n &gt; 0 and central density d &gt; 0, measure density by θ = (ρ/d)¹⁄ⁿ and radius by ξ = r/a, where a &gt; 0 and a² = (n + 1)K d⁽¹⁄ⁿ⁻¹⁾/(4πG). This length unit removes K and d from the star's equation, leaving only n (our own).
+**Definition.** A Newtonian polytrope is a star whose pressure P and density ρ obey P = Kρ⁽¹⁺¹⁄ⁿ⁾ with K, n &gt; 0. With central density d &gt; 0, its scaled density is θ = (ρ/d)¹⁄ⁿ and its scaled radius is ξ = r/a. The length unit a &gt; 0 is given by a² = (n + 1)K d⁽¹⁄ⁿ⁻¹⁾/(4πG).
 
-**Problem.** In Newtonian gravity, these stars share one scaled density profile for each index n. For 0 &lt; n &lt; 5, the first zero of θ gives the radius in the chosen units.
+**Problem.** All Newtonian polytropes of one index n share one scaled density profile θ(ξ). For 0 &lt; n &lt; 5, the first zero of θ gives the star’s radius in units of a.
 
 **How the definition helps.** In these units, pressure balance and Newtonian gravity give the Lane–Emden equation for θ(ξ), which involves only n (our own). Regularity at the center gives θ(0) = 1 and θ′(0) = 0, so all stars of one index share one solution. The remaining work proves this solution is unique and, for n below five, has a first zero (our own).
 
@@ -202,7 +202,7 @@
 
 *True by definition.* MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 3: graduate.
 
-**Definition.** At temperature T &gt; 0, the Rosseland mean opacity is the reciprocal of the weighted average of 1/κν, weighting each frequency ν by w = ∂Bν(T)/∂T, where Bν is the Planck spectrum. For positive κν and finite integrals, it is ∫w dν divided by ∫(w/κν) dν over positive frequencies.
+**Definition.** At temperature T &gt; 0, let κν &gt; 0 be the opacity at frequency ν and w = ∂Bν(T)/∂T, with Bν the Planck spectrum. The Rosseland mean opacity is the reciprocal of the average of 1/κν over frequencies with weight w. For finite integrals, it is ∫w dν divided by ∫(w/κν) dν over positive frequencies.
 
 **Problem.** Suppose photons travel only short distances between interactions and radiation is nearly in thermal equilibrium with nearby matter. In the diffusion approximation, the Rosseland mean gives the same total energy flux as the frequency-dependent law.
 
@@ -210,7 +210,7 @@
 
 **Wikipedia:** [Opacity](https://en.wikipedia.org/wiki/Opacity). It says: “The Rosseland opacity is derived in the diffusion approximation to the radiative transport equation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Sky power depends on degree
 
@@ -218,15 +218,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 85A35 (Statistical astronomy), 85A40. arXiv astro-ph.CO. Level 3: graduate.
 
-**Definition.** Expand a square-integrable random sky in orthonormal spherical harmonics, with coefficient aℓₘ for degree ℓ and order m. The angular power spectrum Cℓ = ∑ₘ 𝔼\[\|aℓₘ\|²\]/(2ℓ + 1), summing m from −ℓ through ℓ, is the average power of the 2ℓ + 1 modes of degree ℓ (our own).
+**Definition.** Expand a square-integrable random sky in orthonormal spherical harmonics, with coefficient aℓₘ for degree ℓ and order m. The angular power spectrum Cℓ is the average of 𝔼\[\|aℓₘ\|²\] over the 2ℓ + 1 orders m from −ℓ through ℓ (our own).
 
-**Problem.** For a rotationally invariant random sky with zero mean and finite variance, harmonic coefficients are uncorrelated across distinct modes. Their variance depends only on degree.
+**Problem.** For a rotationally invariant random sky with zero mean and finite variance, harmonic coefficients are uncorrelated across distinct modes. Their variance depends only on the degree ℓ and equals Cℓ.
 
 **How the definition helps.** Rotations mix modes only within each degree, and by Schur's lemma a rotation-invariant covariance is a scalar on each degree with no terms between degrees (our own). That scalar is Cℓ.
 
 **Paper or page:** [Geometric Methods for Spherical Data, with Applications to Cosmology](https://arxiv.org/abs/2303.15278v1). It says: “there exists a family of orthogonal random coefficients”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Conformal time gives constant grid speed
 
@@ -234,15 +234,15 @@
 
 *True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate.
 
-**Definition.** Conformal time divides each tick of cosmic time by the current scale factor, and comoving coordinates divide expansion out of the spatial grid. Clocks and rulers then carry the same factor, so light's grid speed is constant (our own).
+**Definition.** Conformal time η divides each tick of cosmic time t by the current scale factor a, so dη = dt/a. Comoving coordinates x divide the expansion out of the spatial grid.
 
 **Problem.** In a flat expanding universe that looks the same everywhere and in every direction, radial light crosses the comoving grid at constant speed c in conformal time. So the comoving particle horizon, the greatest distance light could have covered since the Big Bang, is c times the elapsed conformal time when finite.
 
-**How the definition helps.** Light has ds = 0, and the metric a²(−c²dη² + dx²) then gives \|dx/dη\| = c (our own). Integrating gives the horizon distance (our own). The work lies in integrating the expansion history to find the elapsed conformal time (our own).
+**How the definition helps.** In these coordinates the flat metric is a²(−c²dη² + dx²), so clocks and rulers carry the same factor (our own). Light has ds = 0, which gives \|dx/dη\| = c (our own). Integrating gives the horizon distance (our own). The work lies in integrating the expansion history to find the elapsed conformal time (our own).
 
 **Wikipedia:** [Particle horizon](https://en.wikipedia.org/wiki/Particle_horizon). It says: “the particle horizon is equal to the conformal time η that has passed since the Big Bang, times the speed of light c.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Critical density normalizes flatness
 
@@ -250,7 +250,7 @@
 
 *True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate.
 
-**Definition.** With Hubble rate H and light speed one, the critical density 3H²/(8πG) is the density at which the first Friedmann equation leaves no room for spatial curvature (our own). The density parameter Ω is total energy density, vacuum energy included, divided by critical density.
+**Definition.** With light speed one, the critical density is 3H²/(8πG), where the Hubble rate H is the relative growth rate of the scale factor. The density parameter Ω is total energy density, vacuum energy included, divided by critical density.
 
 **Problem.** In a universe with uniform, direction-independent expansion governed by the Friedmann equations, assume H is nonzero. Spatial curvature vanishes exactly when Ω equals one.
 
@@ -286,7 +286,7 @@
 
 *True by definition.* MSC 85A40 (Astrophysical cosmology), 85A25. arXiv astro-ph.CO. Level 3: graduate.
 
-**Definition.** Describe thermal radiation by the mean number of photons in a state of frequency ν, 1/(exp(hν/(kT)) − 1) at temperature T, with h and k Planck's and Boltzmann's constants. This number depends on ν and T only through ν/T.
+**Definition.** The occupation number of thermal radiation is the mean number of photons in a state of frequency ν. At temperature T it is 1/(exp(hν/(kT)) − 1), with h and k Planck’s and Boltzmann’s constants. It depends on ν and T only through ν/T.
 
 **Problem.** Suppose thermal radiation travels freely through a uniformly expanding universe. If expansion divides every photon frequency by 1 + z, the radiation remains thermal with temperature divided by 1 + z.
 
@@ -294,7 +294,7 @@
 
 **Wikipedia:** [Cosmic microwave background](https://en.wikipedia.org/wiki/Cosmic_microwave_background). It says: “expansion of the universe would cool blackbody radiation while maintaining a thermal spectrum.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reduced shear hides a mass sheet
 

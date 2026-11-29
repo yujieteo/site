@@ -4,17 +4,17 @@
 
 *True by definition.* MSC 90C25 (Convex programming), 52A41. arXiv math.OC. Level 1: early undergraduate.
 
-**Definition.** A function on a convex domain is convex if, on every segment in the domain, its graph lies on or below the chord joining its end values. So moving from a point toward any point of lower value lowers the value at once.
+**Definition.** A function on a convex domain is convex if, on every segment in the domain, its graph lies on or below the chord joining its end values.
 
 **Problem.** If a convex function has its lowest nearby value at a point, it has its lowest value there on the entire convex domain.
 
-**How the definition helps.** If some point had a lower value, the chord bound would make points near x on the segment toward it lower too (our own). This contradicts the local minimum. No smoothness or second derivative test is needed.
+**How the definition helps.** If a point y had a lower value than the local minimum x, the chord from x to y would slope down (our own). The graph lies on or below the chord, so points near x on the segment would have lower values than x. This contradicts the local minimum, and no smoothness or second derivative test is needed.
 
 **nLab:** [convex function](https://ncatlab.org/nlab/show/convex+function). It says: “f(t x + (1−t) y) ≤ t f(x) + (1−t) f(y)”
 
 **Wikipedia:** [Convex optimization](https://en.wikipedia.org/wiki/Convex_optimization). It says: “every point that is local minimum is also a global minimum”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Generalized quantiles handle demand ties
 
@@ -58,11 +58,11 @@
 
 *True by definition. Confidence: medium.* MSC 90B22 (Queues and service in operations research). arXiv math.PR. Level 2: later undergraduate.
 
-**Definition.** Start with an empty single-server queue served in arrival order. Form the walk that adds each customer's service time and subtracts the time to the next arrival, then subtract its lowest value so far, including the starting zero. This reflected walk is the work still waiting, which never goes below zero.
+**Definition.** Take a single-server queue that starts empty and serves in arrival order. Its walk adds each customer's service time and subtracts the time to the next arrival. The reflected walk is the walk minus its lowest value so far, including the starting zero.
 
-**Problem.** Just before each arrival, the reflected sum equals that customer’s waiting time. The next wait equals the current wait plus the increment, or zero if that sum is negative.
+**Problem.** Just before each arrival, the reflected walk equals that customer's waiting time. The next wait equals the current wait plus the walk's next step, or zero if that sum is negative.
 
-**How the definition helps.** Subtracting the running minimum gives exactly the waiting-time update: add the increment, or reset to zero when the walk reaches a new low (our own). A new low means the server has cleared all waiting work. Starting at zero, induction gives the waiting time at each arrival (our own).
+**How the definition helps.** Subtracting the running minimum gives exactly the waiting-time update: add the next step, or reset to zero when the walk reaches a new low (our own). A new low means the server has cleared all waiting work. Starting at zero, induction gives the waiting time at each arrival (our own).
 
 **Paper or page:** [On fluctuation-theoretic decompositions via Lindley-type recursions](https://arxiv.org/abs/2212.01811v1). It says: “where Wₙ ∼ Sₙ − minₖ∈{0,…,n} Sₖ”
 
@@ -76,9 +76,9 @@
 
 *True by definition.* MSC 90B35 (Deterministic scheduling theory in operations research). arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** Draw tasks as edges of a finite acyclic directed graph, weighted by duration, with every edge on a path from the single start to the single finish. Each event happens as soon as all its incoming tasks are done, and every ready task starts at once.
+**Definition.** A project network draws tasks as edges of a finite acyclic directed graph, weighted by duration, and events as vertices. Every edge lies on a path from the single start event to the single finish event. Each event happens as soon as all its incoming tasks are done, and every ready task starts at once.
 
-**Problem.** The earliest project finish equals the longest weighted path from the start to the finish event.
+**Problem.** In a project network, the earliest finish time equals the length of the longest weighted path from the start event to the finish event.
 
 **How the definition helps.** Earliest event times obey the longest-path rule: each event takes the largest predecessor time plus task duration over its incoming tasks (our own). Applying this rule in dependency order from zero at the start gives both quantities (our own). The modelling work is encoding every precedence constraint.
 
@@ -112,15 +112,15 @@
 
 *True by definition.* MSC 90B80 (Discrete location and assignment). arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** A fractional assignment is a random whole assignment, which pairs each worker with a different job, recorded by the probability of each worker–job pair. Equivalently, it is a nonnegative square matrix whose rows and columns each sum to one.
+**Definition.** A whole assignment pairs each worker with a different job. A fractional assignment is a nonnegative square matrix whose rows and columns each sum to one, with one row per worker and one column per job.
 
 **Problem.** The minimum linear cost over all fractional assignments equals the cheapest whole assignment’s cost.
 
-**How the definition helps.** Its cost is an average of whole-assignment costs, which cannot beat the cheapest one, and probability one on that assignment attains it (our own). The work is showing that every matrix with unit row and column sums is such a mixture. This is the Birkhoff–von Neumann theorem.
+**How the definition helps.** The Birkhoff–von Neumann theorem says that every fractional assignment is a weighted average of whole assignments. So its cost is an average of whole-assignment costs, which cannot beat the cheapest one (our own). The cheapest whole assignment is itself a fractional assignment, so the two minima are equal (our own).
 
 **Wikipedia:** [Doubly stochastic matrix](https://en.wikipedia.org/wiki/Doubly_stochastic_matrix). It says: “the vertices of Bₙ are precisely the permutation matrices.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Basic feasible solutions are vertices, so linear programs need finite search
 
@@ -128,15 +128,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 90C05 (Linear programming), 90C49. arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** For a linear program in standard form, minimize cᵀx subject to Ax = b and x ≥ 0, a feasible point is basic if the columns of A at its positive entries are linearly independent. Those entries are then fixed uniquely, so the point is not the average of two distinct feasible points (our own).
+**Definition.** A linear program in standard form minimizes cᵀx subject to Ax = b and x ≥ 0. A feasible point is basic if the columns of A at its positive entries are linearly independent.
 
 **Problem.** If a linear program in standard form has an optimal solution, then it has an optimal basic feasible solution. Each basic feasible solution is a vertex of the feasible polyhedron.
 
-**How the definition helps.** Independent support columns fix the point uniquely, so it is a vertex (our own). At an optimum with dependent support columns, a dependence gives feasible moves both ways with zero change in cost, so move until a positive entry vanishes (our own). Repeating this gives an optimal basic solution (our own).
+**How the definition helps.** Independent columns at the positive entries fix those entries uniquely, so a basic point is a vertex, not the average of two other feasible points (our own). At an optimum with dependent columns, a dependence gives feasible moves both ways with zero change in cost (our own). Move until a positive entry vanishes, and repeat until the columns are independent (our own).
 
 **Wikipedia:** [Basic feasible solution](https://en.wikipedia.org/wiki/Basic_feasible_solution), [Linear programming](https://en.wikipedia.org/wiki/Linear_programming). It says: “Geometrically, each BFS corresponds to a vertex of the polyhedron of feasible solutions. If there exists an optimal solution, then there exists an optimal BFS.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Basis prices turn simplex optimality into strong duality
 
@@ -144,15 +144,15 @@
 
 *True by definition.* MSC 90C05 (Linear programming), 90C46. arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** For maximizing c·x under Ax = b and x ≥ 0, with redundant rows removed, a basis is a set of independent columns whose variables are solved for while the others are zero. Basis prices y match c exactly on the basic columns, so the reduced costs c − Aᵀy are all nonpositive exactly when y is dual feasible.
+**Definition.** For maximizing c·x under Ax = b and x ≥ 0, with m independent rows, a basis is a set of m independent columns. Its basic solution sets the other variables to zero, and the basis is feasible if this solution is nonnegative. The basis prices y make Aᵀy equal to c on the basic columns, and the reduced costs are c − Aᵀy.
 
 **Problem.** A feasible basis with no positive reduced costs supplies a primal optimum and a dual optimum of equal value. In particular, a feasible linear program with finite optimum has a dual optimum of the same value.
 
-**How the definition helps.** No positive reduced cost means Aᵀy ≥ c, so y is dual feasible (our own). Only basic variables are nonzero and prices match c on them, so c·x = y·Ax = y·b, and weak duality makes both optimal. For a feasible program with finite optimum, the finite simplex theorem supplies such a basis.
+**How the definition helps.** No positive reduced cost means Aᵀy ≥ c, so y is feasible for the dual program of minimizing y·b (our own). Only basic variables are nonzero and prices match c on them, so c·x = y·Ax = y·b, and weak duality makes both optimal. For a feasible program with finite optimum, the finite simplex theorem supplies such a basis.
 
 **Paper or page:** [Zero-Sum Games and Linear Programming Duality](https://arxiv.org/abs/2205.11196v6). It says: “then there exist feasible x and y with cᵀx = yᵀb, which are therefore optimal solutions.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dual prices give supporting bounds on the optimal value
 
@@ -160,15 +160,15 @@
 
 *True by definition.* MSC 90C05 (Linear programming), 90C46. arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** For maximizing c·x under Ax ≤ b and x ≥ 0, a shadow price vector is an optimal dual solution: it minimizes b·y over y ≥ 0 with Aᵀy ≥ c. The dual constraints do not involve b, so the same prices stay feasible when the limits change.
+**Definition.** For maximizing c·x under Ax ≤ b and x ≥ 0, the dual program minimizes b·y over y ≥ 0 with Aᵀy ≥ c. A shadow price vector is an optimal solution y of the dual program.
 
-**Problem.** Suppose the original linear program has finite optimum v(b) and an optimal dual vector y. If changed limits b′ give a feasible program, its optimum v(b′) is at most v(b) + y·(b′ − b).
+**Problem.** Suppose the linear program has finite optimum v(b) and shadow price vector y. If changed limits b′ give a feasible program, its optimum v(b′) is at most v(b) + y·(b′ − b).
 
-**How the definition helps.** Changing b only changes the dual objective, so y stays dual feasible (our own). Weak duality gives v(b′) ≤ y·b′, and strong duality gives y·b = v(b). The bound holds even where v has no derivative.
+**How the definition helps.** The dual constraints do not involve b, so y stays dual feasible when the limits change (our own). Weak duality gives v(b′) ≤ y·b′, and strong duality gives y·b = v(b). The bound holds even where v has no derivative.
 
 **Wikipedia:** [Shadow price](https://en.wikipedia.org/wiki/Shadow_price). It says: “the shadow price is the value of the Lagrange multiplier at the optimal solution”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nonnegative artificial variables turn feasibility into a zero minimum
 
@@ -176,15 +176,15 @@
 
 *True by definition.* MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** First make b ≥ 0 by multiplying each row with a negative right side by −1. Then add one artificial variable to each equation, Ax + a = b with a ≥ 0, and minimize the sum of the artificial variables, which is zero only when every one is zero.
+**Definition.** To test whether Ax = b has a solution x ≥ 0, first multiply rows by −1 where needed so that b ≥ 0. The auxiliary linear program adds one artificial variable per equation, giving Ax + a = b with x ≥ 0 and a ≥ 0. It minimizes the sum of the artificial variables.
 
-**Problem.** The original system has a solution exactly when this auxiliary linear program has minimum zero.
+**Problem.** The system Ax = b, x ≥ 0 has a solution exactly when the auxiliary linear program has minimum zero.
 
-**How the definition helps.** The sum is zero exactly when a = 0, that is, when x solves the original system. Conversely, any original solution extends by setting a = 0 (our own). The point x = 0, a = b gives a known feasible start.
+**How the definition helps.** A sum of nonnegative numbers is zero exactly when each is zero, so minimum zero means a = 0 and x solves the system. Conversely, any solution of the system extends by setting a = 0 (our own). The point x = 0, a = b gives a known feasible start.
 
 **Wikipedia:** [Simplex algorithm](https://en.wikipedia.org/wiki/Simplex_algorithm). It says: “where the artificial variables are all zero.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nonnegative constraint weights make weak linear duality immediate
 
@@ -192,15 +192,15 @@
 
 *True by definition.* MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** The dual of maximizing c·x under Ax ≤ b and x ≥ 0 puts nonnegative weights y on the constraint rows, so y·Ax ≤ y·b is again a valid bound. It keeps only weights with Aᵀy ≥ c, so the combined row dominates the objective, and minimizes b·y.
+**Definition.** The dual of maximizing c·x under Ax ≤ b and x ≥ 0 puts a nonnegative weight on each constraint row, giving a vector y. The weights are feasible if Aᵀy ≥ c, so that the combined row dominates the objective. The dual minimizes b·y over feasible weights.
 
-**Problem.** Every feasible choice of dual weights gives an upper bound on the original maximization problem.
+**Problem.** For every feasible choice of dual weights y, the number b·y is an upper bound on c·x for every feasible x.
 
 **How the definition helps.** For feasible x and y, c·x ≤ (Aᵀy)·x = y·Ax ≤ y·b, using x ≥ 0 and y ≥ 0 (our own). That chain is the whole proof. Attaining the best primal value needs strong duality.
 
 **Wikipedia:** [Dual linear program](https://en.wikipedia.org/wiki/Dual_linear_program). It says: “upper bound on the objective.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normalizing a nonnegative dependence gives Gordan’s alternative
 
@@ -208,15 +208,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 90C05 (Linear programming), 52A20. arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** The convex hull of finitely many vectors is the set of their weighted averages with nonnegative weights summing to one. Nonnegative weights, not all zero, with weighted sum zero become such an average after division by their sum, so they exist exactly when zero lies in the hull.
+**Definition.** The convex hull of finitely many vectors is the set of their weighted averages with nonnegative weights summing to one.
 
 **Problem.** For a nonempty finite list of real vectors of equal length, exactly one of two alternatives holds. Either nonnegative weights, not all zero, give weighted sum zero, or some vector has positive dot product with every listed vector.
 
-**How the definition helps.** So the first alternative says zero is in the hull. If it is not, the hull is compact and convex, and strict separation gives a vector with positive dot product with every listed vector (our own). If zero is in the hull, no such vector exists, because zero is not an average of positive numbers (our own).
+**How the definition helps.** Dividing the weights of the first alternative by their sum shows that it holds exactly when zero lies in the convex hull (our own). If zero is not in the hull, strict separation from this compact convex set gives a vector with positive dot product with every listed vector (our own). If zero is in the hull, no such vector exists, because zero is not an average of positive numbers (our own).
 
 **Paper or page:** [Polytopes, polyhedra, and the Farkas lemma](https://arxiv.org/abs/2212.00221v2). It says: “There is a nonzero nonnegative vector x ∈ ℝⁿ such that A x = 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Paired columns make free variables yield dual equalities
 
@@ -224,7 +224,7 @@
 
 *True by definition.* MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** A free variable takes any real value, so write it as u − v with u, v ≥ 0; its column a and coefficient c then appear twice, once with each sign. In the dual of a maximization with upper-bound constraints, each nonnegative variable requires its column price to cover its coefficient.
+**Definition.** A free variable of a linear program may take any real value. Write it as u − v with u, v ≥ 0, so its column a and objective coefficient c appear twice, once with each sign. In the dual of a maximization with constraints Ax ≤ b, each nonnegative variable gives the constraint a·y ≥ c on the prices y.
 
 **Problem.** A free variable in a maximization linear program gives an equality in its minimization dual. Variables restricted to be nonnegative still give inequalities.
 
@@ -232,7 +232,7 @@
 
 **Wikipedia:** [Dual linear program](https://en.wikipedia.org/wiki/Dual_linear_program). It says: “becomes a constraint in the dual LP”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Positive basic variables rule out simplex cycling
 
@@ -240,11 +240,11 @@
 
 *Rules out counterexamples.* MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** For Ax = b with m linearly independent rows, a basis is a set of m independent columns; setting the other variables to zero fixes the basic ones. A feasible basis is nondegenerate when every basic variable is strictly positive, so every improving pivot can take a positive step.
+**Definition.** For Ax = b with m linearly independent rows, a basis is a set of m independent columns. Setting the other variables to zero fixes the basic variables, and the basis is feasible if they are nonnegative. A feasible basis is nondegenerate if every basic variable is strictly positive.
 
-**Problem.** If every feasible basis is nondegenerate, primal simplex with improving entering variables cannot cycle.
+**Problem.** If every feasible basis is nondegenerate, the simplex method with improving entering variables never returns to an earlier basis.
 
-**How the definition helps.** Each improving pivot then moves a positive distance and strictly raises the objective (our own). A basis cannot recur, because its objective value would repeat. With zero basic variables, the cited cycling examples show the argument fails.
+**How the definition helps.** With every basic variable positive, each improving pivot takes a positive step and strictly improves the objective (our own). A basis cannot recur, because its objective value would repeat. With zero basic variables, the cited cycling examples show the argument fails.
 
 **Wikipedia:** [Bland's rule](https://en.wikipedia.org/wiki/Bland%27s_rule). It says: “there are examples of degenerate linear programs, on which the original simplex algorithm cycles forever.”
 
@@ -266,7 +266,7 @@
 
 **Wikipedia:** [Simplex algorithm](https://en.wikipedia.org/wiki/Simplex_algorithm). It says: “minimum ratio test”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Transposing the constraint matrix twice recovers the primal
 
@@ -274,7 +274,7 @@
 
 *True by definition.* MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** Use the symmetric dual rules for nonnegative variables: maximize c·x subject to Ax ≤ b becomes minimize b·y subject to Aᵀy ≥ c, and the reverse. Each rule transposes the matrix, swaps the objective vector with the bound vector, and flips max with min and ≤ with ≥.
+**Definition.** For nonnegative variables, the symmetric dual of maximizing c·x subject to Ax ≤ b is minimizing b·y subject to Aᵀy ≥ c. The dual of such a minimization is defined by the same rule in reverse. Each rule transposes the matrix, swaps the objective vector with the bound vector, and flips max with min and ≤ with ≥.
 
 **Problem.** The dual of the dual of a linear program in this form is the original program.
 
@@ -282,7 +282,7 @@
 
 **Wikipedia:** [Dual linear program](https://en.wikipedia.org/wiki/Dual_linear_program). It says: “the dual of the dual is the primal.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Two nonnegative slack terms explain complementary slackness
 
@@ -290,15 +290,15 @@
 
 *True by definition.* MSC 90C05 (Linear programming), 90C46. arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** For maximizing c·x with Ax ≤ b, x ≥ 0 and its dual, minimizing b·y with Aᵀy ≥ c, y ≥ 0, the slacks b − Ax and Aᵀy − c are the unused margins. For feasible x and y, the gap b·y − c·x equals y·(b − Ax) + x·(Aᵀy − c), a sum of nonnegative products (our own).
+**Definition.** For maximizing c·x with Ax ≤ b, x ≥ 0, the dual minimizes b·y with Aᵀy ≥ c, y ≥ 0. The slacks are the unused margins b − Ax and Aᵀy − c. Each entry of b − Ax corresponds to an entry of y, and each entry of Aᵀy − c to an entry of x.
 
 **Problem.** When both programs have optima, a feasible pair is optimal exactly when every slack times its corresponding variable in the other program is zero.
 
-**How the definition helps.** A sum of nonnegative products is zero exactly when every product is zero (our own). Strong duality says a feasible pair is optimal exactly when the gap is zero.
+**How the definition helps.** For feasible x and y, the gap b·y − c·x equals y·(b − Ax) + x·(Aᵀy − c), a sum of nonnegative products (our own). Such a sum is zero exactly when every product is zero (our own). Strong duality says a feasible pair is optimal exactly when the gap is zero.
 
 **Wikipedia:** [Dual linear program](https://en.wikipedia.org/wiki/Dual_linear_program). It says: “each primal variable corresponds to a dual slack variable, and each dual variable corresponds to a primal slack variable.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Total unimodularity makes every vertex of a linear program integral
 
@@ -306,7 +306,7 @@
 
 *True by definition.* MSC 90C10 (Integer programming), 90C57, 05B20. arXiv math.OC, math.CO. Level 2: later undergraduate.
 
-**Definition.** A matrix is totally unimodular if every square submatrix has determinant 0, 1 or −1. So every invertible square submatrix has determinant ±1, and Cramer’s rule solves its systems with integer right sides in integers (our own).
+**Definition.** A matrix is totally unimodular if every square submatrix has determinant 0, 1 or −1.
 
 **Problem.** If A is totally unimodular and b is an integer vector, every vertex of {x : Ax ≤ b} has integer entries. So the linear program 'maximize cᵀx subject to Ax ≤ b' has an integer optimum whenever it has an optimum, for every c.
 
@@ -324,7 +324,7 @@
 
 *Rules out counterexamples.* MSC 90C25 (Convex programming), 52A41. arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** A convex program minimizes a convex function on a convex domain subject to constraints g(x) ≤ 0 with each g convex, and equalities a·x = b that are affine. Both kinds of constraint keep holding along the segment between two points that satisfy them.
+**Definition.** A convex program minimizes a convex function on a convex domain under two kinds of constraint. The inequalities are g(x) ≤ 0 with each g convex, and the equalities a·x = b are affine.
 
 **Problem.** The feasible set of a convex program is convex.
 
@@ -332,7 +332,7 @@
 
 **Wikipedia:** [Convex optimization](https://en.wikipedia.org/wiki/Convex_optimization). It says: “the equality constraints are all linear”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### An epigraph variable makes a convex objective linear
 
@@ -340,15 +340,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 90C25 (Convex programming), 52A41. arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** Add a height variable t with the constraint t ≥ f(x), which says (x, t) lies in the epigraph of f, and minimize t over the old constraints and this one. The smallest allowed t above any feasible x is exactly f(x).
+**Definition.** The epigraph of a function f is the set of pairs (x, t) with t ≥ f(x). The epigraph form of minimizing f adds the variable t and minimizes t subject to the old constraints and t ≥ f(x).
 
 **Problem.** Every convex minimization problem has an equivalent convex formulation with a linear objective and one extra variable.
 
-**How the definition helps.** Minimizing t therefore gives the same infimum and the same minimizing x (our own). Convexity of f makes its epigraph convex, so the new constraint is convex.
+**How the definition helps.** For each feasible x the smallest allowed t is f(x), so minimizing t gives the same infimum and the same minimizing x (our own). Convexity of f makes its epigraph convex, so the new constraint is convex.
 
 **Wikipedia:** [Convex optimization](https://en.wikipedia.org/wiki/Convex_optimization). It says: “adding a single variable t”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normal directions make nearest point projection nonexpansive
 
@@ -356,15 +356,15 @@
 
 *True by definition.* MSC 90C25 (Convex programming), 52A20. arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** Projection onto a nonempty closed convex set C sends x to its nearest point p in C. Equivalently, x − p points away from C at p: (x − p)·(z − p) ≤ 0 for every z in C.
+**Definition.** The projection of a point x onto a nonempty closed convex set C is the point p of C that satisfies the normal inequality. The normal inequality is (x − p)·(z − p) ≤ 0 for every z in C. It says that x − p makes no acute angle with any direction from p into C.
 
-**Problem.** Nearest point projection onto a nonempty closed convex set in Euclidean space never increases distances.
+**Problem.** Projection onto a nonempty closed convex set in Euclidean space never increases distances. That is, the projections p and q of points x and y satisfy ‖p − q‖ ≤ ‖x − y‖.
 
-**How the definition helps.** Use q as z in the inequality for p, and p as z in the inequality for q (our own). Adding them gives ‖p − q‖² ≤ (x − y)·(p − q), and Cauchy–Schwarz gives ‖p − q‖ ≤ ‖x − y‖. The projection theorem gives the equivalence with the nearest point.
+**How the definition helps.** Use q as z in the inequality for p, and p as z in the inequality for q (our own). Adding them gives ‖p − q‖² ≤ (x − y)·(p − q), and Cauchy–Schwarz gives ‖p − q‖ ≤ ‖x − y‖. The projection theorem shows that p exists and is the nearest point of C to x.
 
 **Paper or page:** [Metric Projection onto Closed Convex Set is 1-Lipschitz](https://proofwiki.org/wiki/Metric_Projection_onto_Closed_Convex_Set_is_1-Lipschitz). It says: “is 1-Lipschitz.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Karush–Kuhn–Tucker conditions certify a convex minimum
 
@@ -372,15 +372,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 90C25 (Convex programming), 90C46. arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** For minimizing f subject to g(x) ≤ 0 and h(x) = 0, the Karush–Kuhn–Tucker conditions ask for a feasible x and weights, nonnegative on inequalities and zero on those holding strictly, such that the Lagrangian f + ∑λg + ∑μh has zero gradient at x. At feasible points this Lagrangian is at most f, and at x it equals f(x).
+**Definition.** To minimize f subject to gᵢ(x) ≤ 0 and hⱼ(x) = 0, form the Lagrangian f + ∑λᵢgᵢ + ∑μⱼhⱼ with weights λᵢ and μⱼ. The Karush–Kuhn–Tucker conditions ask for a feasible x and weights at which the Lagrangian has zero gradient in x. Each λᵢ must be nonnegative, and zero when gᵢ(x) &lt; 0.
 
-**Problem.** Assume a convex minimization on Euclidean space has differentiable objective and inequality functions, and affine equalities. Any point and multipliers satisfying the Karush–Kuhn–Tucker conditions then give a global minimizer.
+**Problem.** Assume a convex minimization on Euclidean space has differentiable objective and inequality functions, and affine equalities. Any point and weights satisfying the Karush–Kuhn–Tucker conditions then give a global minimizer.
 
-**How the definition helps.** With convex f and g and affine h, nonnegative weights keep the Lagrangian convex, so zero gradient makes x its global minimizer (our own). Hence f(x) equals the Lagrangian at x, which is at most the Lagrangian at any feasible z, which is at most f(z) (our own).
+**How the definition helps.** With convex f and gᵢ and affine hⱼ, nonnegative weights λᵢ keep the Lagrangian convex, so zero gradient makes x its global minimizer (our own). At x every term λᵢgᵢ and μⱼhⱼ is zero, so the Lagrangian equals f(x) (our own). At a feasible z these terms are at most zero, so f(x) is at most the Lagrangian at z, which is at most f(z) (our own).
 
 **Wikipedia:** [Karush–Kuhn–Tucker conditions](https://en.wikipedia.org/wiki/Karush%E2%80%93Kuhn%E2%80%93Tucker_conditions). It says: “the necessary conditions are also sufficient for optimality.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Strong quasiconvexity forbids tied minima
 
@@ -408,9 +408,9 @@
 
 **Definition.** A nondecreasing set function has diminishing returns if adding an item outside B gains at least as much on A as on B whenever A ⊆ B. The greedy rule starts from the empty set and adds an item with the largest gain at each step.
 
-**Problem.** Choose a budget k from one to the number of items. After k steps, the gain above the empty-set score is at least 1 − 1/e times the best gain with that budget.
+**Problem.** Let a nondecreasing set function have diminishing returns, and let k be between one and the number of items. After k greedy steps, the gain above the empty-set score is at least 1 − 1/e times the best gain of any k items.
 
-**How the definition helps.** By diminishing returns, adding the k missing optimal items one at a time gains at most k times the best current single gain, so each greedy step closes at least 1/k of the gap (our own). After k steps at most (1 − 1/k)ᵏ ≤ 1/e of the gap remains (our own). Without diminishing returns, two items useful only together can lose to a small immediate gain (our own).
+**How the definition helps.** By diminishing returns, adding the k optimal items one at a time gains at most k times the best current single gain (our own). So each greedy step closes at least 1/k of the gap to the best gain (our own). After k steps at most (1 − 1/k)ᵏ ≤ 1/e of the gap remains (our own). Without diminishing returns, two items useful only together can lose to a small immediate gain (our own).
 
 **Paper or page:** [Incremental space-filling design based on coverings and spacings: improving upon low discrepancy sequences](https://arxiv.org/abs/2106.05833v1). It says: “Let f be a non-decreasing submodular set function, then, for any given k, 1 ≤ k ≤ C, Algorithm 1 returns a set Xₖ with bounded optimality gap”
 
@@ -443,11 +443,11 @@
 
 *True by definition.* MSC 90C32 (Fractional programming). arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** For a ratio A(x)/B(x) with B(x) &gt; 0, let F(q) be the minimum over x of A(x) − qB(x). Since B &gt; 0, each difference A(x) − qB(x) has the same sign as A(x)/B(x) − q.
+**Definition.** For a ratio A(x)/B(x) with B(x) &gt; 0, the parametric function F(q) of Dinkelbach's method is the minimum over x of A(x) − qB(x).
 
-**Problem.** If the ratio attains its minimum, and each defining minimum exists, F has exactly one zero. Its zero is the minimum ratio.
+**Problem.** If the ratio attains its minimum, and each defining minimum exists, the parametric function F has exactly one zero. Its zero is the minimum ratio.
 
-**How the definition helps.** Below the minimum ratio every difference is positive, so F(q) &gt; 0, and above it the ratio minimizer gives F(q) &lt; 0 (our own). At the minimum ratio all differences are nonnegative and the minimizer gives zero. The work moves to solving the difference minimizations.
+**How the definition helps.** Since B &gt; 0, each difference A(x) − qB(x) has the same sign as A(x)/B(x) − q (our own). Below the minimum ratio every difference is positive, so F(q) &gt; 0, and above it the ratio minimizer gives F(q) &lt; 0 (our own). At the minimum ratio all differences are nonnegative and the minimizer gives zero. The work moves to solving the difference minimizations.
 
 **Paper or page:** [Fast Algorithms for Stackelberg Prediction Game with Least Squares Loss](https://arxiv.org/abs/2105.05531v1). It says: “Then, the equation F(q) = 0 has a unique solution.”
 
@@ -461,11 +461,11 @@
 
 *True by definition.* MSC 90C32 (Fractional programming). arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** To optimize a ratio of affine expressions (c·x + α)/(d·x + β) with positive denominator, set t = 1/(d·x + β) and y = tx. Then the scaled denominator d·y + βt equals one, and the scaled numerator c·y + αt is linear in y and t.
+**Definition.** The Charnes–Cooper transformation of an affine ratio (c·x + α)/(d·x + β) with positive denominator sets t = 1/(d·x + β) and y = tx. The ratio becomes c·y + αt, which is linear in y and t, and the denominator becomes the condition d·y + βt = 1.
 
 **Problem.** On a nonempty bounded polyhedron where its denominator is positive, an affine ratio can be optimized by linear programming.
 
-**How the definition helps.** Multiplying each constraint Gx ≤ h by t gives Gy ≤ ht, so optimizing c·y + αt subject to Gy ≤ ht, d·y + βt = 1 and t ≥ 0 is a linear program (our own). In reverse, t = 0 would give a nonzero direction along which the feasible region is unbounded, which boundedness excludes, so x = y/t recovers a solution (our own).
+**How the definition helps.** Multiplying each constraint Gx ≤ h by t gives Gy ≤ ht (our own). So optimizing c·y + αt subject to Gy ≤ ht, d·y + βt = 1 and t ≥ 0 is a linear program (our own). A solution with t = 0 would give a nonzero direction y along which the polyhedron is unbounded, which boundedness excludes (our own). So t &gt; 0, and x = y/t recovers a solution of the ratio problem (our own).
 
 **Wikipedia:** [Linear-fractional programming](https://en.wikipedia.org/wiki/Linear-fractional_programming). It says: “Any linear-fractional program can be transformed into a linear program, assuming that the feasible region is non-empty and bounded”
 
@@ -479,15 +479,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 90C35 (Programming involving graphs or networks), 90C05. arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** A circulation keeps each edge flow within its bounds and balances inflow and outflow at every vertex. A required flow d from s to t becomes a circulation once a zero-cost edge from t to s, with both bounds equal to d, sends that amount back.
+**Definition.** A circulation keeps each edge flow within its bounds and balances inflow and outflow at every vertex. The return edge for a required flow of value d from s to t is a zero-cost edge from t to s with both bounds equal to d.
 
-**Problem.** A minimum-cost flow of fixed value has the same optimal cost as the resulting minimum-cost circulation. Feasible solutions correspond by adding or deleting the return edge.
+**Problem.** A minimum-cost flow of value d from s to t costs the same as a minimum-cost circulation in the network with the return edge. Feasible solutions correspond by adding or deleting the flow d on the return edge.
 
 **How the definition helps.** The return edge carries exactly d, balancing the net flow d out of s and into t (our own). Adding it turns a feasible flow into a circulation, and deleting it reverses this. Its zero cost leaves the objective unchanged.
 
 **Wikipedia:** [Minimum-cost flow problem](https://en.wikipedia.org/wiki/Minimum-cost_flow_problem). It says: “forcing the total flow from s to t to also be d.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Consistent estimates settle vertices once
 
@@ -513,15 +513,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 90C35 (Programming involving graphs or networks), 90C05. arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** A path packing puts nonnegative weights on directed paths from source to sink, so that on each edge the weights of the paths through it sum to at most its capacity. Each path enters and leaves every intermediate vertex equally often, so a packing is automatically a balanced flow.
+**Definition.** A path packing puts nonnegative weights on directed paths from source to sink. On each edge, the weights of the paths through it sum to at most its capacity.
 
 **Problem.** In a finite directed network, the greatest total weight of a path packing equals the maximum flow value.
 
-**How the definition helps.** Summing the weighted paths gives a feasible flow whose value is the total weight (our own). Conversely, the flow decomposition theorem splits a maximum flow into weighted paths and cycles. Dropping the cycles keeps the value and only frees capacity.
+**How the definition helps.** Each path enters and leaves every intermediate vertex equally often, so the weighted paths sum to a feasible flow (our own). The value of this flow is the total weight (our own). Conversely, the flow decomposition theorem splits a maximum flow into weighted paths and cycles. Dropping the cycles keeps the value and only frees capacity.
 
 **Paper or page:** [The Maxflow problem and a generalization to simplicial complexes](https://arxiv.org/abs/1212.1406v1). It says: “Let f be a flow on (G,c), then f can be decomposed as the sum of at most m s-t path-flows and cycle-flows.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Residual cycles certify cheapest flows
 
@@ -529,7 +529,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 90C35 (Programming involving graphs or networks). arXiv cs.DS. Level 2: later undergraduate.
 
-**Definition.** For each edge with capacity u, flow f and unit cost c, the residual graph has a forward edge of capacity u − f and cost c if f &lt; u, and a reverse edge of capacity f and cost −c if f &gt; 0. The reverse edge refunds cost by cancelling flow, and a directed residual cycle is a change that keeps every supply.
+**Definition.** The residual graph of a flow has up to two edges for each edge with capacity u, flow f and unit cost c. If f &lt; u, it has a forward edge of capacity u − f and cost c. If f &gt; 0, it has a reverse edge of capacity f and cost −c, which refunds cost by cancelling flow.
 
 **Problem.** A feasible flow with prescribed net supply at each vertex is cheapest exactly when its residual graph has no negative-cost directed cycle.
 
@@ -550,7 +550,7 @@
 
 *True by definition.* MSC 90C35 (Programming involving graphs or networks). arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** The residual network has a forward edge wherever an edge has spare capacity and a backward edge wherever its flow could be cancelled, each with that amount as capacity. Backward edges let a path reroute flow sent earlier, which spare capacity alone would miss.
+**Definition.** The residual network of a flow has a forward edge wherever an edge has spare capacity, with the spare amount as its capacity. It has a backward edge wherever an edge carries flow, with that flow as its capacity. Backward edges let a path reroute flow sent earlier, which spare capacity alone would miss.
 
 **Problem.** In a finite directed network, a feasible flow is maximum exactly when its residual network has no positive-capacity path from source to sink.
 
@@ -568,15 +568,15 @@
 
 *True by definition.* MSC 90C46 (Optimality conditions and duality in mathematical programming), 90C25. arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** For constraints gᵢ(x) ≤ 0, the Lagrangian is L(x, λ) = f(x) + ∑λᵢgᵢ(x) with all λᵢ ≥ 0. A saddle point (x, λ) has x minimizing L for those weights and λ maximizing L for that x, so it gives a lower bound and an upper bound at the same value.
+**Definition.** For minimizing f(x) under constraints gᵢ(x) ≤ 0, the Lagrangian is L(x, λ) = f(x) + ∑λᵢgᵢ(x) with all weights λᵢ ≥ 0. A saddle point is a pair (x, λ) where x minimizes L for those weights and λ maximizes L for that x.
 
-**Problem.** A saddle point gives both a constrained minimum and dual weights that maximize the infimum of the Lagrangian. These two optimal values agree even without convexity.
+**Problem.** A saddle point (x, λ) gives a constrained minimizer x and weights λ that maximize the infimum over x of the Lagrangian. These two optimal values agree, even without convexity.
 
-**How the definition helps.** Maximizing over the weights forces x to be feasible, since a violated constraint makes L unbounded in its weight, and gives L(x, λ) = f(x) (our own). Minimizing over x makes L(x, λ) the dual value at λ, so a primal value equals a dual value. Weak duality then makes both optimal, and existence of a saddle point is the separate issue.
+**How the definition helps.** Maximizing over the weights forces x to be feasible, since a violated constraint makes L unbounded in its weight, and gives L(x, λ) = f(x) (our own). Minimizing over x makes L(x, λ) the infimum of the Lagrangian for the weights λ, which is the dual value at λ. So a primal value equals a dual value, and weak duality makes both optimal. Existence of a saddle point is the separate issue.
 
 **Wikipedia:** [Karush–Kuhn–Tucker conditions](https://en.wikipedia.org/wiki/Karush%E2%80%93Kuhn%E2%80%93Tucker_conditions). It says: “is a saddle point”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Multipliers turn constraints into stationarity
 
@@ -584,15 +584,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 90C46 (Optimality conditions and duality in mathematical programming). arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** For a smooth equality constraint G(x) = 0, the Lagrangian is the objective minus a weighted sum of the constraint functions, with the Lagrange multipliers as weights. The Lagrangian is critical at a point and multiplier exactly when the point is feasible and the objective gradient is a combination of the constraint gradients.
+**Definition.** For smooth equality constraints G(x) = 0, the Lagrangian is the objective minus a weighted sum of the constraint functions. The weights are called Lagrange multipliers.
 
 **Problem.** Let the objective and constraints be smooth on an open subset of finite-dimensional space. At a constrained local extremum with independent constraint gradients, some multiplier makes every first derivative of the Lagrangian zero.
 
-**How the definition helps.** At a constrained extremum the objective's derivative vanishes on the tangent space of the constraint set (our own). With independent constraint gradients, the implicit function theorem identifies that tangent space with the kernel of the constraint derivative, so the objective gradient lies in the span of the constraint gradients. Minimizing x subject to x² = 0 has a zero constraint gradient at 0 and no multiplier (our own).
+**How the definition helps.** The Lagrangian has zero first derivatives in x exactly when the objective gradient is a combination of the constraint gradients, with the multipliers as weights. At a constrained extremum the objective's derivative vanishes on the tangent space of the constraint set (our own). With independent constraint gradients, the implicit function theorem makes this tangent space the kernel of the constraint derivative, which gives such a combination. Minimizing x subject to x² = 0 has a zero constraint gradient at 0 and no multiplier (our own).
 
 **nLab:** [Lagrange multiplier](https://ncatlab.org/nlab/show/Lagrange+multiplier). It says: “Then there is a function(al) l in Y\* such that x is a critical point of the function F − l∘G.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Taking an infimum makes the Lagrange dual function concave
 
@@ -600,15 +600,15 @@
 
 *True by definition.* MSC 90C46 (Optimality conditions and duality in mathematical programming), 90C25. arXiv math.OC. Level 2: later undergraduate.
 
-**Definition.** With nonnegative weights λᵢ on constraints gᵢ(x) ≤ 0, the dual function takes, at each λ, the infimum over x of the Lagrangian f(x) + ∑λᵢgᵢ(x). For fixed x this is affine in λ, so the dual function is a lower envelope of affine functions.
+**Definition.** For minimizing f(x) under constraints gᵢ(x) ≤ 0, the Lagrangian is f(x) + ∑λᵢgᵢ(x) with nonnegative weights λᵢ. The dual function gives, at each λ, the infimum over x of the Lagrangian.
 
 **Problem.** On a nonempty domain with finite objective and constraint values, the dual function is concave, even if the original problem lacks convexity. Its values can include −∞.
 
-**How the definition helps.** A pointwise infimum of affine functions is concave, since the region below its graph is an intersection of half-spaces (our own). No convexity of f or g is used. Computing the infimum may still need a nonconvex minimization.
+**How the definition helps.** For fixed x the Lagrangian is affine in λ, so the dual function is a pointwise infimum of affine functions. Such an infimum is concave, since the region below its graph is an intersection of half-spaces (our own). No convexity of f or g is used. Computing the infimum may still need a nonconvex minimization.
 
 **Wikipedia:** [Duality (optimization)](https://en.wikipedia.org/wiki/Duality_%28optimization%29). It says: “it is a point-wise infimum of affine functions.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Jackson queues factor at equilibrium
 
@@ -618,7 +618,7 @@
 
 **Definition.** In an open Jackson network, independent Poisson streams feed finitely many single-server stations with independent exponential service at fixed station rates. After service, each job independently moves or exits with fixed routing probabilities and eventually exits almost surely. Each station's traffic rate, counting return visits, is below its service rate.
 
-**Problem.** At equilibrium the station counts are independent. Each has a geometric distribution on the nonnegative integers, with successive probabilities in the ratio of arrival rate to service rate.
+**Problem.** In an open Jackson network at equilibrium, the station counts are independent. Each has a geometric distribution on the nonnegative integers, with successive probabilities in the ratio of traffic rate to service rate.
 
 **How the definition helps.** Jackson’s theorem checks that a product of geometric probabilities, built from the traffic rates, solves the equilibrium balance equations (our own). Without Poisson arrivals the product fails: let arrivals come every three time units with uniform random phase, and each job spend one unit at each of two stations in turn (our own). Each station is busy a third of the time, yet they are never busy together (our own).
 
@@ -634,9 +634,9 @@
 
 *Rules out counterexamples.* MSC 90B22 (Queues and service in operations research). arXiv math.PR. Level 3: graduate.
 
-**Definition.** Arrivals are Poisson, with an instantaneous rate that stays constant whatever the past queue history. Each arrival records the state just before it arrives.
+**Definition.** Arrivals to a queue are Poisson, in the sense used here, if their instantaneous rate stays constant whatever the past history of the queue. Each arrival records the state of the queue just before it arrives.
 
-**Problem.** In a stationary queue with this property, an arrival sees the same state probabilities as a random time.
+**Problem.** In a stationary queue with Poisson arrivals, an arrival sees the same state probabilities as an observer at a random time.
 
 **How the definition helps.** Since the rate ignores the past, the expected number of arrivals seeing a state equals the rate times the expected time spent in that state (our own). In our own counterexample, arrivals come exactly two time units apart with uniform random phase, and each service lasts one unit. Every arrival finds the server idle, although it is busy half the time.
 
@@ -652,11 +652,11 @@
 
 *True by definition.* MSC 90B22 (Queues and service in operations research). arXiv math.PR. Level 3: graduate.
 
-**Definition.** A single server works whenever jobs wait, with Poisson arrivals and independent exponential service times at a higher rate than arrivals. The equilibrium customer count is reversible: run backward in time it has the same law, so its departures look like arrivals (our own).
+**Definition.** A stationary process is reversible if, run backward in time, it has the same law. The queue here has one server, Poisson arrivals, and independent exponential service times at a higher rate than arrivals.
 
-**Problem.** In equilibrium, departures form a Poisson process with the same rate as arrivals.
+**Problem.** In equilibrium, the departures of this queue form a Poisson process with the same rate as arrivals.
 
-**How the definition helps.** This birth–death chain satisfies detailed balance between adjacent counts, so reversal preserves its law (our own). Forward departures are the reversed chain’s arrivals, so they form a Poisson process at the arrival rate (our own).
+**How the definition helps.** The customer count is a birth–death chain, which satisfies detailed balance between adjacent counts, so it is reversible (our own). Forward departures are the reversed chain's arrivals, so they form a Poisson process at the arrival rate (our own).
 
 **Wikipedia:** [Burke's theorem](https://en.wikipedia.org/wiki/Burke%27s_theorem). It says: “the arrival instants in the forward Markov chain are the departure instants of the reversed Markov chain.”
 
@@ -670,11 +670,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 90C10 (Integer programming), 90C46. arXiv math.OC. Level 3: graduate.
 
-**Definition.** A rational system Ax ≤ b is totally dual integral if, for every integer objective c with a finite maximum, the dual problem of minimizing b·y over y ≥ 0 with Aᵀy = c has an integer optimal solution. With integer b, every such maximum b·y is then an integer.
+**Definition.** A rational system Ax ≤ b is totally dual integral if the following holds for every integer vector c with finite maximum of c·x. The dual problem, minimizing b·y over y ≥ 0 with Aᵀy = c, has an integer optimal solution.
 
 **Problem.** If a totally dual integral system has integer bounds b, its feasible region is the convex hull of its integer points.
 
-**How the definition helps.** Integer b and integer y make every finite maximum of an integer objective an integer (our own). A separate characterization then does the work: a rational polyhedron whose finite maxima for integer objectives are all integers is the convex hull of its integer points (our own).
+**How the definition helps.** By linear programming duality each finite maximum equals b·y, which is an integer when b and y are integer (our own). A theorem of Edmonds and Giles then does the work (our own). It says that a rational polyhedron whose finite maxima of integer objectives are all integers is the convex hull of its integer points (our own).
 
 **Wikipedia:** [Total dual integrality](https://en.wikipedia.org/wiki/Total_dual_integrality). It says: “there is an integer optimal dual solution.”
 
@@ -688,7 +688,7 @@
 
 *True by definition. Confidence: medium.* MSC 90C11 (Mixed integer programming), 90C20. arXiv math.OC. Level 3: graduate.
 
-**Definition.** An on–off unit is off with z = x = 0 and t ≥ 0, or on with z = 1 and t ≥ x². The closed perspective x²/z is the least cost of being on a fraction z of the time with average output x; at z = 0 it is 0 for x = 0 and infinity otherwise.
+**Definition.** An on–off unit with switch z, output x and cost t is either off or on. Off means z = x = 0 and t ≥ 0, and on means z = 1 and t ≥ x². The closed perspective is x²/z for z &gt; 0, and at z = 0 it is 0 for x = 0 and infinity otherwise.
 
 **Problem.** The convex hull of the on–off set consists exactly of the points with 0 ≤ z ≤ 1 and t at least the closed perspective.
 
@@ -714,7 +714,7 @@
 
 **Paper or page:** [Weak sharp minima at infinity and solution stability in mathematical programming via asymptotic analysis](https://arxiv.org/abs/2410.04695). It says: “is nonempty and compact.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Negative entropy turns mirror descent into multiplicative exponential weights
 
@@ -722,11 +722,11 @@
 
 *True by definition.* MSC 90C25 (Convex programming), 65K05. arXiv cs.LG, math.OC. Level 3: graduate.
 
-**Definition.** For a positive probability vector p on a finite set, the entropy mirror step with step size η &gt; 0 and gradient estimate g minimizes η∑ₓq(x)g(x) + ∑ₓq(x)log(q(x)/p(x)) over probability vectors q, with a zero coordinate contributing zero (our own). The penalty's derivative in q(x) is the logarithm log(q(x)/p(x)) + 1, so a stationary point is exponential in −ηg (our own).
+**Definition.** For a positive probability vector p on a finite set, the entropy mirror step has a step size η &gt; 0 and a gradient estimate g. It gives the probability vector q that minimizes η∑ₓq(x)g(x) + ∑ₓq(x)log(q(x)/p(x)), where a zero coordinate contributes zero (our own).
 
-**Problem.** For a positive current vector p and step size η &gt; 0, the new probabilities are proportional to p(x) exp(−ηg(x)). Division by the sum over x normalizes them.
+**Problem.** The entropy mirror step from p gives new probabilities proportional to p(x)exp(−ηg(x)). Division by the sum over x normalizes them.
 
-**How the definition helps.** Stationarity with one multiplier for the sum gives log(q(x)/p(x)) + 1 + ηg(x) = constant, so q(x) is proportional to p(x)exp(−ηg(x)) (our own). Strict convexity makes this positive normalized candidate the unique minimizer (our own).
+**How the definition helps.** The penalty's derivative in q(x) is log(q(x)/p(x)) + 1, so stationarity with one multiplier for the sum gives log(q(x)/p(x)) + 1 + ηg(x) = constant (our own). So q(x) is proportional to p(x)exp(−ηg(x)) (our own). Strict convexity makes this positive normalized candidate the unique minimizer (our own).
 
 **Paper or page:** [Distances for Markov chains from sample streams](https://arxiv.org/abs/2505.18005v1). It says: “When 𝒵 = Δ\_𝒳 is the probability simplex on a finite set 𝒳 and Ψ is the negative entropy defined as Ψ(p) = ∑ₓ p(x) log p(x), p ∈ Δ\_𝒳, the OSMD update reduces to”
 
@@ -748,7 +748,7 @@
 
 **Paper or page:** [Optimization with First Order Algorithms](https://arxiv.org/abs/2410.19506v1). It says: “\\operatorname {zeros}(\\partial \\mathcal{J})=\\operatorname {Fix}(\\operatorname {prox}<sub>\\gamma g</sub>(\\operatorname {Id}-\\gamma \\nabla f)).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Relative smoothness ensures descent
 
@@ -756,11 +756,11 @@
 
 *True by definition.* MSC 90C25 (Convex programming). arXiv math.OC. Level 3: graduate.
 
-**Definition.** On an open convex domain, a differentiable f is smooth relative to a differentiable convex reference h with constant L &gt; 0 if Lh − f is convex. Equivalently, the gap between f and its tangent at x is at most L times the Bregman distance, the gap between h and its own tangent at x.
+**Definition.** On an open convex domain, a differentiable f is L-smooth relative to a differentiable convex h if Lh − f is convex. The Bregman distance from x is the gap between h and its tangent at x. The Bregman gradient step from x minimizes the tangent estimate of f plus the Bregman distance from x divided by a positive step size.
 
-**Problem.** At x, minimize the tangent estimate of f plus the Bregman distance from x divided by a positive step size. If a minimizer exists in the domain and the step size is at most 1/L, this step cannot raise f.
+**Problem.** Let f be L-smooth relative to h, with L &gt; 0. If the Bregman gradient step from x has a minimizer in the domain and the step size is at most 1/L, the step cannot raise f.
 
-**How the definition helps.** So the tangent estimate of f plus L times the Bregman distance is an upper bound on f that equals f at x, and a step size at most 1/L only enlarges it (our own). Minimizing a bound that touches f at x gives a value no higher than f(x) (our own).
+**How the definition helps.** Convexity of Lh − f says that the gap between f and its tangent at x is at most L times the Bregman distance. So the tangent estimate plus L times the Bregman distance is an upper bound on f that equals f at x (our own). A step size at most 1/L only enlarges this bound (our own). Minimizing a bound that touches f at x gives a value no higher than f(x) (our own).
 
 **Paper or page:** [Multilevel Bregman Proximal Gradient Descent](https://arxiv.org/abs/2506.03950v3). It says: “For any τ ∈ (0, L⁻¹\], the following inequality holds f(x⁺τ) ≤ f(x) − Dφ(x, x⁺τ)/τ.”
 
@@ -810,9 +810,9 @@
 
 *True by definition. Confidence: medium.* MSC 90C27 (Combinatorial optimization). arXiv math.OC. Level 3: graduate.
 
-**Definition.** For a nonnegative score on subsets of a finite set, with score zero for the empty set, the Lovász extension at a point of the unit cube averages the scores over thresholds chosen uniformly between zero and one. Each threshold picks the set of coordinates above it, so the extension is an average of set scores.
+**Definition.** The Lovász extension of a real score on subsets of a finite set, with score zero for the empty set, is a function on the unit cube. At a point x, each threshold t between zero and one picks the set of coordinates of x above t. The Lovász extension at x is the average score of these sets, with t chosen uniformly.
 
-**Problem.** The smallest value of the extension on the cube equals the smallest value of the set function.
+**Problem.** The smallest value of the Lovász extension on the unit cube equals the smallest score of a subset.
 
 **How the definition helps.** An average of set scores is at least their minimum, and the zero-one vector of a minimizing set attains it (our own). The usual sorted-coordinate formula is this average split at the coordinates.
 
@@ -846,11 +846,11 @@
 
 *True by definition.* MSC 90C32 (Fractional programming). arXiv math.OC. Level 3: graduate.
 
-**Definition.** Replace each positive ratio a/b by a²y + 1/(4b²y), with its own new variable y &gt; 0. The two terms have fixed product a²/(4b²), so their sum is at least a/b, with equality exactly at y = 1/(2ab) (our own).
+**Definition.** For a sum of ratios a/b with a and b positive, the enlarged cost replaces each ratio by a²y + 1/(4b²y). Each ratio gets its own new variable y &gt; 0.
 
-**Problem.** For a finite sum of positive ratios, the enlarged minimization has the same infimum. Its minimizers give exactly the original minimizers after discarding the extra variables.
+**Problem.** For a finite sum of positive ratios, minimizing the enlarged cost gives the same infimum as minimizing the sum. Its minimizers give exactly the original minimizers after the extra variables are discarded.
 
-**How the definition helps.** Minimizing over each new variable first gives back the original cost exactly (our own). So both problems have the same infimum, and minimizers correspond after the extra variables are dropped (our own).
+**How the definition helps.** The two terms a²y and 1/(4b²y) have fixed product a²/(4b²), so their sum is at least a/b, with equality exactly at y = 1/(2ab) (our own). So minimizing over each new variable first gives back the original cost exactly (our own). Both problems then have the same infimum, and minimizers correspond after the extra variables are dropped (our own).
 
 **Paper or page:** [Transforms for Multiplicative and Fractional Programming with Broad Applications in Edge Computing and Communication Networks](https://arxiv.org/abs/2312.06202v1). It says: “Fₖ(x,yₖ) ≔ \[Aₖ(x)\]²yₖ + 1/(4\[Bₖ(x)\]²yₖ)”
 
@@ -864,15 +864,15 @@
 
 *Rules out counterexamples.* MSC 90C34 (Semi-infinite programming), 90C46. arXiv math.OC. Level 3: graduate.
 
-**Definition.** Code each constraint a·x ≥ b as the pair (a, b). The closed cone is the closure of all finite nonnegative combinations of these pairs and the pair (0, −1) for 0 ≥ −1, so it also holds limits of combined inequalities.
+**Definition.** For a system of linear constraints a·x ≥ b, possibly infinitely many, code each constraint as the pair (a, b). The characteristic cone consists of all finite nonnegative combinations of these pairs and the pair (0, −1), which codes 0 ≥ −1. The closed cone is its closure, so it also holds limits of combined inequalities.
 
-**Problem.** For a consistent linear system in finite dimensions, a linear inequality follows exactly when its pair lies in that closed cone.
+**Problem.** For a consistent system of linear constraints in finitely many variables, an inequality a·x ≥ b follows from the system exactly when its pair lies in the closed cone.
 
 **How the definition helps.** Every pair in the closed cone gives an inequality that holds at each feasible point, because valid inequalities survive nonnegative combinations and limits. For the converse, the extended Farkas lemma gives a feasible point that violates any inequality whose pair lies outside the cone. In our own example, x ≥ −1/n for all positive integers n implies x ≥ 0, whose pair (1, 0) is only a limit of the pairs (1, −1/n).
 
 **Paper or page:** [On the Polyhedrality of the Chvatal-Gomory Closure](https://arxiv.org/abs/2106.00295v1). It says: “The inequality ax ≥ b is a consequence of the consistent system”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Thresholds price directed cuts
 
@@ -882,7 +882,7 @@
 
 **Definition.** Give each vertex of a finite directed graph a real label and each edge a nonnegative weight. The outgoing cut cost of a vertex set is the total weight of edges leaving it. The Lovász extension integrates, over all real thresholds t, the cut cost of the set of vertices with label above t.
 
-**Problem.** Each edge contributes its weight times the larger of zero and the tail label minus the head label.
+**Problem.** The Lovász extension of the outgoing cut cost is a sum over the edges. Each edge contributes its weight times the larger of zero and the tail label minus the head label.
 
 **How the definition helps.** An edge leaves the set exactly when the threshold lies at or above its head label and below its tail label (our own). So it contributes its weight times the length of that interval, which is the larger of zero and the tail label minus the head label (our own).
 
@@ -917,15 +917,15 @@
 
 *Rules out counterexamples.* MSC 90C46 (Optimality conditions and duality in mathematical programming). arXiv math.OC. Level 3: graduate.
 
-**Definition.** A conic linear system asks for x in a nonempty convex cone K, in finite dimensions, with Ax = b, so it is solvable exactly when b lies in the image cone A(K). The key condition is that A(K) is closed, so every point outside it lies at positive distance from it.
+**Definition.** A conic linear system asks for x in a nonempty convex cone K, in finite dimensions, with Ax = b. It is solvable exactly when b lies in the image cone A(K), the set of all Ax with x in K.
 
 **Problem.** If A(K) is closed and b lies outside it, there is a certificate of infeasibility. This is a linear functional that is nonnegative on A(K) and negative at b.
 
-**How the definition helps.** A point at positive distance from a closed convex cone can be strictly separated from it, and the separating functional is the certificate. Our own example sends a 2 × 2 positive semidefinite matrix to its upper-left and off-diagonal entries, so (ε, 1) is in the image for every ε &gt; 0 but (0, 1) is not. Since (0, 1) is a limit of image points, no continuous certificate exists for it.
+**How the definition helps.** A closed convex cone lies at positive distance from every point outside it, so a functional strictly separates b from A(K) and is the certificate. Our own example sends a 2 × 2 positive semidefinite matrix to its upper-left and off-diagonal entries. Then (ε, 1) is in the image for every ε &gt; 0, but (0, 1) is not. Since (0, 1) is a limit of image points, no continuous certificate exists for it.
 
 **Wikipedia:** [Farkas' lemma](https://en.wikipedia.org/wiki/Farkas%27_lemma). It says: “The closedness condition is necessary”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Constraint qualifications make the KKT conditions necessary at a minimizer
 
@@ -953,7 +953,7 @@
 
 **Definition.** Hidden hyperplane convexity (HHC) asks for convexity in the space of constraint values rather than in the feasible set. Precisely, homogenize each quadratic fᵢ to a quadratic form in (x, xₙ₊₁), and require the vector of these forms to have a convex image on every linear hyperplane. An aggregation is a nonnegative weighted sum of the original inequalities.
 
-**Problem.** Let n ≥ 3 and let S be the set where finitely many quadratics are all negative. Suppose S is nonempty and its convex hull is not all of ℝⁿ. Under HHC, the convex hull of S is the intersection of the sets given by suitable aggregations.
+**Problem.** Let S be the set in ℝⁿ, with n ≥ 3, where finitely many quadratics are all negative. If S is nonempty, its convex hull is not ℝⁿ and HHC holds, the convex hull of S is an intersection of sets given by aggregations.
 
 **How the definition helps.** A valid linear inequality for the hull gives a hyperplane that misses the homogenized set, by Lemma 5.4 of the paper. On that hyperplane HHC makes the image convex, and the image misses the negative orthant, so a nonnegative separating weight vector exists. Those weights give the aggregation (our own reading).
 
@@ -970,15 +970,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 90C25 (Convex programming), 49N15. arXiv math.OC. Level 4: research.
 
-**Definition.** For the lasso cost P(b) = ‖y−Xb‖²/2 + λ∑ⱼ\|bⱼ\| with λ &gt; 0, take any trial vector b and any dual point θ with \|Xⱼᵀθ\| ≤ 1 for every column Xⱼ, whose dual value is D(θ) = λ⟨y,θ⟩ − λ²‖θ‖²/2. The safe ball has center θ and radius r = √(2(P(b)−D(θ)))/λ. It contains the unknown dual maximizer, because the dual objective is strongly concave with modulus λ² (our own).
+**Definition.** The lasso cost is P(b) = ‖y−Xb‖²/2 + λ∑ⱼ\|bⱼ\| with λ &gt; 0. A dual point is a vector θ with \|Xⱼᵀθ\| ≤ 1 for every column Xⱼ, and its dual value is D(θ) = λ⟨y,θ⟩ − λ²‖θ‖²/2. For a trial vector b and a dual point θ, the safe ball has center θ and radius r = √(2(P(b)−D(θ)))/λ.
 
-**Problem.** If \|Xⱼᵀθ\| + ‖Xⱼ‖r &lt; 1 for some column Xⱼ, the corresponding coefficient is zero in every optimal solution.
+**Problem.** Let the safe ball have center θ and radius r. If \|Xⱼᵀθ\| + ‖Xⱼ‖r &lt; 1 for a column Xⱼ, the coefficient bⱼ is zero in every minimizer of the lasso cost.
 
-**How the definition helps.** At an optimum, a nonzero coefficient bⱼ forces \|Xⱼᵀθ̂\| = 1 for the dual maximizer θ̂. Since θ̂ lies in the ball, Cauchy–Schwarz gives \|Xⱼᵀθ̂\| ≤ \|Xⱼᵀθ\| + ‖Xⱼ‖r &lt; 1 under the test (our own). So that coefficient is zero in every optimal solution.
+**How the definition helps.** The safe ball contains the dual maximizer θ̂, because the dual objective is strongly concave with modulus λ² and never exceeds P(b) (our own). At an optimum, a nonzero coefficient bⱼ forces \|Xⱼᵀθ̂\| = 1. Since θ̂ lies in the ball, Cauchy–Schwarz gives \|Xⱼᵀθ̂\| ≤ \|Xⱼᵀθ\| + ‖Xⱼ‖r &lt; 1 under the test (our own). So that coefficient is zero in every optimal solution.
 
 **Paper or page:** [Continuation Path with Linear Convergence Rate](https://arxiv.org/abs/2112.05104v1). It says: “\\lVert  \\hat  {\\theta }<sup>{</sup>({\\lambda })} - \\theta  \\rVert  \\leq  \\sqrt  { \\frac  {2 \\nu }{\\lambda <sup>2</sup>}  \\Gap  <sub>\\lambda </sub>(\\beta , \\theta )} =: r(\\lambda )  \\enspace  .”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Mirror descent is a flow with frozen gradient in the Hessian metric
 
@@ -986,9 +986,9 @@
 
 *True by definition.* MSC 90C25 (Convex programming), 65K05. arXiv cs.LG, math.OC. Level 4: research.
 
-**Definition.** Freeze the objective gradient g = ∇L(wₖ) at the start of a step, and follow dw/dt = −H(w)⁻¹g for time η, where H is the Hessian of a strictly convex potential ψ. The metric H(w) changes along the path, but the gradient does not.
+**Definition.** The frozen-gradient flow for an objective L and a strictly convex potential ψ uses the Hessian H of ψ as a metric. From the iterate wₖ it fixes g = ∇L(wₖ) and follows dw/dt = −H(w)⁻¹g for time η. The metric H(w) changes along the path, but the gradient g does not.
 
-**Problem.** Assume ψ is twice continuously differentiable with positive definite Hessian, and each flow exists through time η in its domain. With the same start and step size, the flow endpoints are the mirror descent iterates, and the flow still makes sense for positive definite metrics without a Hessian potential in the given coordinates.
+**Problem.** Assume ψ is twice continuously differentiable with positive definite Hessian, and each flow exists through time η in its domain. Then the endpoints of the frozen-gradient flow are the mirror descent iterates, given by ∇ψ(wₖ₊₁) = ∇ψ(wₖ) − η∇L(wₖ), for the same start.
 
 **How the definition helps.** By the chain rule, d∇ψ(w)/dt = H(w)dw/dt = −g, so ∇ψ(w) moves at constant velocity (our own). After time η it has changed by −η∇L(wₖ), which is the mirror descent step ∇ψ(wₖ₊₁) = ∇ψ(wₖ) − η∇L(wₖ). The flow uses only the metric, so it extends to metrics without a potential.
 
@@ -1004,11 +1004,11 @@
 
 *True by definition.* MSC 90C25 (Convex programming). arXiv math.OC. Level 4: research.
 
-**Definition.** With h(x) = ‖x‖²/2 in Euclidean space and ⋆ for convex conjugation, the proximal average for 0 ≤ α ≤ 1 is (α(f₁+h)⋆ + (1−α)(f₂+h)⋆)⋆ − h, so it averages the conjugates of f₁ + h and f₂ + h. The proximal step of f at x minimizes f(y) + h(y−x), and it equals the gradient of (f+h)⋆ at x (our own).
+**Definition.** Let h(x) = ‖x‖²/2 on Euclidean space, and let g⋆(u) be the convex conjugate of g, the supremum over x of u·x − g(x). The proximal average of f₁ and f₂ with weight 0 ≤ α ≤ 1 is (α(f₁+h)⋆ + (1−α)(f₂+h)⋆)⋆ − h. The proximal step of f at x is the point y that minimizes f(y) + h(y−x).
 
-**Problem.** Take two convex functions that never equal −∞ and each take a finite value somewhere. Assume each function’s sets below or at any real level are closed. The proximal step of their proximal average equals the same weighted average of their proximal steps.
+**Problem.** Let f₁ and f₂ be convex functions that never equal −∞, take a finite value somewhere, and have closed sublevel sets. Then the proximal step of their proximal average is the same weighted average of their proximal steps.
 
-**How the definition helps.** For the proximal average p, the conjugate (p+h)⋆ is the weighted average of the two conjugates (our own). The gradient of a weighted average is the weighted average of the gradients, so the steps average (our own). The work is to show that p is convex and closed, so the step formula applies to it.
+**How the definition helps.** The proximal step of f at x equals the gradient of (f+h)⋆ at x (our own). For the proximal average p, the conjugate (p+h)⋆ is the weighted average of the two conjugates (our own). The gradient of a weighted average is the weighted average of the gradients, so the steps average (our own). The work is to show that p is convex and closed, so the step formula applies to it.
 
 **Paper or page:** [The Bregman proximal average](https://arxiv.org/abs/2108.11440v2). It says: “is convex, and (∀ x ∈ U) prox⃖λ,ϕ\[Pλ,ϕ(f₁,f₂,α)\](x) = α prox⃖λ,ϕ\[f₁\](x) + (1−α) prox⃖λ,ϕ\[f₂\](x).”
 
@@ -1022,11 +1022,11 @@
 
 *True by definition.* MSC 90C26 (Nonconvex programming, global optimization), 52A41. arXiv math.OC. Level 4: research.
 
-**Definition.** A concave tent for an objective f on a feasible set 𝒳 is a concave function g on the convex hull of 𝒳 that equals f on 𝒳. By concavity, g at any convex combination of points of 𝒳 is at least the same combination of their f-values.
+**Definition.** A concave tent for an objective f on a feasible set 𝒳 is a concave function g on the convex hull of 𝒳 that equals f on 𝒳.
 
 **Problem.** Let 𝒳 be compact and let f have a concave tent g. Then the infimum of f over 𝒳 equals the infimum of g over the convex hull of 𝒳, and every global minimizer of f is a global minimizer of g.
 
-**How the definition helps.** Each hull point is a convex combination Σλᵢxᵢ of points of 𝒳, so g(x) ≥ Σλᵢ f(xᵢ) ≥ inf f (our own calculation). Points of 𝒳 give the reverse bound, because g equals f there. So a minimizer of f attains the infimum of g.
+**How the definition helps.** Each hull point x is a convex combination Σλᵢxᵢ of points of 𝒳, so concavity gives g(x) ≥ Σλᵢ f(xᵢ) ≥ inf f (our own calculation). Points of 𝒳 give the reverse bound, because g equals f there. So a minimizer of f attains the infimum of g.
 
 **Paper or page:** [Concave tents: a new tool for constructing concave reformulations of a large class of nonconvex optimization problems](https://arxiv.org/abs/2409.18451v2). It says: “We have infₓ∈𝒳 { f(x) } = infₓ∈conv(𝒳) { g(x) }”
 
@@ -1040,7 +1040,7 @@
 
 *True by definition.* MSC 90C30 (Nonlinear programming), 90C46. arXiv math.OC. Level 4: research.
 
-**Definition.** Fix M &gt; 0 and a real cost f on a nonempty closed Euclidean set C. The penalized cost keeps f on C and charges each outside point x the cost at a chosen nearest point p of C plus M times the distance, f(p) + M‖x−p‖ (our own).
+**Definition.** Fix M &gt; 0 and a real cost f on a nonempty closed set C in Euclidean space. The penalized cost equals f on C. At a point x outside C it equals f(p) + M‖x−p‖, where p is a chosen nearest point of C to x (our own).
 
 **Problem.** Let f be lower semicontinuous on a nonempty closed set C in Euclidean space, and let M &gt; 0. Then each local or global minimum of the constrained problem is one of the penalized problem, and conversely, with the same values.
 
@@ -1058,11 +1058,11 @@
 
 *Rules out counterexamples.* MSC 90C40 (Markov and semi-Markov decision processes). arXiv math.OC. Level 4: research.
 
-**Definition.** A Blackwell optimal policy stays optimal for every discount factor in some interval (d, 1) with 0 ≤ d &lt; 1. The transition sets must be definable in one fixed o-minimal expansion of the ordered real field, a structure in which every definable set of reals is a finite union of points and intervals (our own gloss).
+**Definition.** A set is definable if it belongs to one fixed o-minimal expansion of the ordered real field. In such a structure, every definable set of real numbers is a finite union of points and intervals (our own gloss). A Blackwell optimal policy stays optimal for every discount factor in some interval (d, 1) with 0 ≤ d &lt; 1.
 
-**Problem.** Take finitely many states and actions, with a compact definable set of transition probabilities for each state and action. Then one stationary policy, which fixes one action per state, maximizes worst-case discounted reward among stationary policies for every discount factor close enough to one.
+**Problem.** Take finitely many states and actions, with a compact definable set of transition probabilities for each state and action. Then some stationary policy, which fixes one action per state, is Blackwell optimal for worst-case discounted reward among stationary policies.
 
-**How the definition helps.** Definability makes the set of discount factors where one stationary policy beats another a finite union of points and intervals, so each comparison settles near one. With finitely many such policies, one is best on a final interval (our own explanation). The paper shows that compact convex transition sets without definability do not suffice.
+**How the definition helps.** Definability makes the set of discount factors where one stationary policy beats another a finite union of points and intervals. So each comparison settles near one, and with finitely many such policies, one is best on a final interval (our own explanation). The paper shows that compact convex transition sets without definability do not suffice.
 
 **Paper or page:** [Beyond discounted returns: Robust Markov decision processes with average and Blackwell optimality](https://arxiv.org/abs/2312.03618v3), [Beyond discounted returns: Robust Markov decision processes with average and Blackwell optimality](https://arxiv.org/abs/2312.03618v3). It says: “There exists an sa-rectangular robust MDP instance, with a compact convex uncertainty set U, and with no Blackwell optimal policy:”
 
@@ -1094,11 +1094,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 90C40 (Markov and semi-Markov decision processes), 90C39. arXiv math.OC. Level 4: research.
 
-**Definition.** For a real reward R and 0 &lt; α &lt; 1, the lower α-quantile is the least threshold λ with P(R ≤ λ) ≥ α. So a policy's quantile exceeds λ exactly when its probability of reward at most λ is below α.
+**Definition.** For a real reward R and 0 &lt; α &lt; 1, the lower α-quantile is the least threshold λ with P(R ≤ λ) ≥ α.
 
-**Problem.** Take a finite-horizon finite Markov decision process. Its optimal value-at-risk is the least λ at which the minimal probability of total reward at most λ reaches α. Each such minimization is an ordinary Markov decision problem on states augmented with the remaining threshold.
+**Problem.** In a finite Markov decision process with finite horizon, let m(λ) be the least probability, over policies, that total reward is at most λ. Then the optimal value-at-risk, the largest lower α-quantile of total reward over policies, is the least λ with m(λ) ≥ α.
 
-**How the definition helps.** The best quantile is therefore found by an outer search over λ and an inner minimization of P(R ≤ λ). At a fixed λ this probability is the expectation of a 0-or-1 payoff, which dynamic programming handles once the remaining threshold joins the state (our own observation).
+**How the definition helps.** A policy's quantile exceeds λ exactly when its probability of total reward at most λ is below α. So the optimal value-at-risk exceeds λ exactly when m(λ) &lt; α, which leaves an outer search over λ. At a fixed λ, the probability is the expectation of a 0-or-1 payoff (our own observation). Dynamic programming minimizes it once the remaining threshold joins the state (our own observation).
 
 **Paper or page:** [Markov Decision Processes with Value-at-Risk Criterion](https://arxiv.org/abs/2507.22355v1), [Markov Decision Processes with Value-at-Risk Criterion](https://arxiv.org/abs/2507.22355v1). It says: “By establishing the equivalence between the VaR maximization MDP and a series of probabilistic minimization MDPs, we transform the VaR maximization MDP into a constrained bilevel optimization problem.”
 
@@ -1112,9 +1112,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 90C40 (Markov and semi-Markov decision processes), 90C17. arXiv math.OC. Level 4: research.
 
-**Definition.** A set 𝒫 of transition models is simultaneously solvable if, for every family of linear costs with one cost per state's transition row, a single model in 𝒫 minimizes every row's cost at once (our own).
+**Definition.** A transition model gives each state a row of transition probabilities. A set 𝒫 of transition models is simultaneously solvable if the following holds for every choice of one linear cost per row (our own). A single model in 𝒫 minimizes every row's cost at once (our own).
 
-**Problem.** Let 𝒫 be compact. State-by-state worst-case Bellman evaluation gives the true robust value for every stationary policy, reward and discount exactly when 𝒫 is simultaneously solvable, which for convex 𝒫 means s-rectangular, the product of its projections onto the state rows.
+**Problem.** For compact 𝒫, state-by-state worst-case Bellman evaluation gives the true robust value for every stationary policy, reward and discount exactly when 𝒫 is simultaneously solvable. For convex 𝒫 this means that 𝒫 is s-rectangular, the product of its projections onto the state rows.
 
 **How the definition helps.** State-by-state evaluation takes a separate worst case in each row, and a common minimizing model realizes all of them in one transition law (our own). The paper's Theorem 2 gives the converse and, for convex sets, the match with s-rectangularity (our own).
 
@@ -1148,11 +1148,11 @@
 
 *Rules out counterexamples.* MSC 90C40 (Markov and semi-Markov decision processes), 90C29. arXiv math.OC. Level 4: research.
 
-**Definition.** In a Markov decision process with vector rewards, a history-dependent policy may choose different actions after different sequences of visited states, so it can follow a separate continuation on each branch (our own). White's equations compute, by backward recursion, the sets of Pareto efficient returns, those that no different return matches or exceeds in every component.
+**Definition.** In a Markov decision process with vector rewards, a history-dependent policy may choose different actions after different sequences of visited states (our own). A return is Pareto efficient if no different return matches or exceeds it in every component. White's equations compute the sets of Pareto efficient returns by backward recursion.
 
 **Problem.** In a finite-horizon model, White's backward recursion gives exactly the Pareto efficient expected returns of the history-dependent policies. For policies that see only the current state, this can fail.
 
-**How the definition helps.** The recursion combines an efficient continuation chosen separately after each past path, and only a history-dependent policy can realize that combination (our own reading; Proposition 4 of the paper builds it). A policy that sees only the current state must repeat its later choice after two different histories (our own), and the paper gives a counterexample for that case.
+**How the definition helps.** The recursion combines an efficient continuation chosen separately after each past path (our own reading). Only a history-dependent policy can follow a separate continuation on each branch, and Proposition 4 of the paper builds one (our own reading). A policy that sees only the current state must repeat its later choice after two different histories (our own). The paper gives a counterexample for that case.
 
 **Paper or page:** [A Counterexample and a Corrective to the Vector Extension of the Bellman Equations of a Markov Decision Process](https://arxiv.org/abs/2306.16937v3), [A Counterexample and a Corrective to the Vector Extension of the Bellman Equations of a Markov Decision Process](https://arxiv.org/abs/2306.16937v3). It says: “For all t ≤ N, for all hₜ = (s₁, ..., sₜ) ∈ Hₜ, Uₜ(sₜ) = e(V′ₜ(hₜ)).”
 
@@ -1166,11 +1166,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 90C47 (Minimax problems in mathematical programming), 49K35. arXiv math.OC. Level 4: research.
 
-**Definition.** A calm local minimax point is one where the maximizer's best response to a move of size δ stays within κδ of the original response (our own gloss). Precisely, a feasible pair (a, b) is calm local minimax if some κ, ε &gt; 0 work for every 0 &lt; δ ≤ ε as follows. Every feasible y within δ of b has f(a, y) ≤ f(a, b), and every feasible x within δ of a has sup{f(x, y) ∣ y feasible, ‖y − b‖ ≤ κδ} ≥ f(a, b).
+**Definition.** A feasible pair (a, b) is a calm local minimax point of f if positive constants κ and ε exist with two properties. Every feasible y within ε of b has f(a, y) ≤ f(a, b). For every feasible x within ε of a, the supremum of f(x, y) over feasible y within κ‖x − a‖ of b is at least f(a, b).
 
-**Problem.** The paper proves first- and second-order necessary and sufficient conditions for calm local minimax points of nonsmooth constrained problems, and shows that calm and ordinary local minimax points coincide under a weak second-order condition on the inner maximization. In the smooth unconstrained case, calmness gives, for every direction u, some h with ∇²f(x̄, ȳ)((u,h),(u,h)) ≥ 0.
+**Problem.** In the smooth unconstrained case, let (a, b) be a calm local minimax point of f. Then for every direction u, some h satisfies ∇²f(a, b)((u,h),(u,h)) ≥ 0.
 
-**How the definition helps.** The radius bound keeps the maximizing response to a move tu within order t of the original response (our own). In finite dimensions the scaled response moves have a convergent subsequence, which gives the direction h (our own). The paper derives the optimality conditions from this and gives an inner second-order hypothesis that ensures calmness.
+**How the definition helps.** The radius κ‖x − a‖ keeps the maximizing response to a move tu within order t of the original response b (our own). In finite dimensions the scaled response moves have a convergent subsequence, which gives the direction h (our own). The paper derives the optimality conditions from this and gives an inner second-order hypothesis that ensures calmness.
 
 **Paper or page:** [Calm local optimality for nonconvex-nonconcave minimax problems](https://arxiv.org/abs/2306.17443v1), [Calm local optimality for nonconvex-nonconcave minimax problems](https://arxiv.org/abs/2306.17443v1), [Calm local optimality for nonconvex-nonconcave minimax problems](https://arxiv.org/abs/2306.17443v1). It says: “Moreover we show that the calm local minimax optimality and the local minimax optimality coincide under a weak sufficient optimality condition for the maximization problem.”
 
@@ -1184,7 +1184,7 @@
 
 *True by definition.* MSC 90C51 (Interior-point methods), 90C25, 65K10. arXiv math.OC. Level 4: research.
 
-**Definition.** Self-concordance bounds a convex function's third derivative along every line by its own second derivative on that line. Precisely, a convex, three times continuously differentiable f on an open convex set is self-concordant with constant M ≥ 0 if g(t) = f(x + th) satisfies \|g‴(0)\| ≤ M g″(0)³ᐟ² for every point x and direction h.
+**Definition.** A convex, three times continuously differentiable f on an open convex set is self-concordant with constant M ≥ 0 if the following holds. For every point x and direction h, the function g(t) = f(x + th) satisfies \|g‴(0)\| ≤ M g″(0)³ᐟ². So the second derivative along each line bounds the third derivative along that line.
 
 **Problem.** Substituting Ax + b for the argument of a self-concordant function preserves the same constant on the nonempty domain of the new function.
 

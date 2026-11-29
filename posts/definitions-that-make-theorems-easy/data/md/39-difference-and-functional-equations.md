@@ -4,7 +4,7 @@
 
 *True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** For y(n+1) = a(n)y(n) + b(n) with every a(n) nonzero, let P(n) = a(0)a(1)⋯a(n−1), with P(0) = 1, be the accumulated product of multipliers. Dividing by P(n) removes the multipliers, since P(n+1) = a(n)P(n).
+**Definition.** Take the recurrence y(n+1) = a(n)y(n) + b(n) with every a(n) nonzero. Its product integrating factor P(n) is the accumulated product a(0)a(1)⋯a(n−1) of the multipliers, with P(0) = 1.
 
 **Problem.** The solution satisfies y(n)/P(n) = y(0) plus the sum of b(k)/P(k+1) over 0 ≤ k &lt; n.
 
@@ -22,7 +22,7 @@
 
 *True by definition.* MSC 39A06 (Linear difference equations), 05A15. arXiv math.CO, math.CA. Level 2: later undergraduate.
 
-**Definition.** The reduced denominator of a sequence with rational generating function is Q in P/Q after every common factor cancels, normalized by Q(0) = 1. Every polynomial D with D(0) = 1 that multiplies the series into a polynomial is a multiple of Q (our own).
+**Definition.** The reduced denominator of a sequence with rational generating function is Q in P/Q after every common factor cancels, normalized by Q(0) = 1.
 
 **Problem.** The eventual recurrence order, the smallest lag of a homogeneous constant-coefficient recurrence that holds from some index on, equals the degree of the reduced denominator. Degree zero means the sequence is eventually zero.
 
@@ -30,7 +30,7 @@
 
 **Wikipedia:** [Linear recurrence with constant coefficients](https://en.wikipedia.org/wiki/Linear_recurrence_with_constant_coefficients). It says: “can be expressed as a rational function”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Binomial basis shifts solve resonant exponential forcing
 
@@ -38,11 +38,11 @@
 
 *True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For complex sequences and a nonzero root μ of the complex polynomial P of multiplicity r, use the sequences bⱼ(n) = μⁿ binom(n,j) for n, j ≥ 0, with binom(n,j) = 0 for j &gt; n. By Pascal's identity, the forward shift S satisfies (S − μ)bⱼ = μbⱼ₋₁ and (S − μ)b₀ = 0, so S − μ lowers the index by one.
+**Definition.** For a nonzero complex number μ, the binomial basis consists of the sequences bⱼ(n) = μⁿ binom(n,j) for j ≥ 0, indexed by n ≥ 0. Here binom(n,j) is the binomial coefficient, which is 0 for j &gt; n.
 
-**Problem.** Let q be a polynomial of degree at most d. Then P(S)y = μⁿq(n) has exactly one solution in the span of the basis elements with indices r through r+d.
+**Problem.** Let S be the forward shift, (Sy)(n) = y(n+1), and let μ be a nonzero root of multiplicity r of a complex polynomial P. For each polynomial q of degree at most d, P(S)y = μⁿq(n) has exactly one solution in the span of bⱼ for r ≤ j ≤ r+d.
 
-**How the definition helps.** Write P(z) = (z − μ)ʳQ(z) with Q(μ) ≠ 0. Then (S − μ)ʳ maps the span of indices r through r+d bijectively onto the span of indices 0 through d, which is μⁿ times polynomials of degree at most d. On that span Q(S) is triangular with nonzero diagonal Q(μ), hence invertible (our own).
+**How the definition helps.** By Pascal's identity, (S − μ)bⱼ = μbⱼ₋₁ and (S − μ)b₀ = 0, so S − μ lowers the index by one. Write P(z) = (z − μ)ʳQ(z) with Q(μ) ≠ 0. Then (S − μ)ʳ maps the span of indices r through r+d bijectively onto the span of indices 0 through d, which is μⁿ times polynomials of degree at most d. On that span Q(S) is triangular with nonzero diagonal Q(μ), hence invertible (our own).
 
 **Paper or page:** [Algebraic Modification of the Method of Undetermined Coefficients For Solving Nonhomogeneous Linear Difference Equations](https://arxiv.org/abs/2307.07182v1). It says: “and is of multiplicity m, then the particular solution”
 
@@ -64,7 +64,7 @@
 
 **Wikipedia:** [Linear recurrence with constant coefficients](https://en.wikipedia.org/wiki/Linear_recurrence_with_constant_coefficients). It says: “the coefficients determine the characteristic polynomial”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Divided differences include equal parameters
 
@@ -80,7 +80,7 @@
 
 **Paper or page:** [Recurrence Relation where n+1th Term is A by nth term + B to the n](https://proofwiki.org/wiki/Recurrence_Relation_where_n+1th_Term_is_A_by_nth_term_+_B_to_the_n). It says: “(Aⁿ − Bⁿ)/(A − B) : A ≠ B   n Aⁿ⁻¹ : A = B”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Generating series make recurrences rational
 
@@ -96,7 +96,7 @@
 
 **nLab:** [generating function](https://ncatlab.org/nlab/show/generating+function). It says: “A generating function is an element of R⟦z⟧, the rig of formal power series over the rig R”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Invertible steps make one Casoratian test enough
 
@@ -140,15 +140,15 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For a real or complex r, let uⱼ(n) be the coefficient of tʲ in (r + t)ⁿ, which is binom(n,j)rⁿ⁻ʲ. The shift multiplies (r + t)ⁿ by r + t, so S − rI sends uⱼ to uⱼ₋₁ and u₀ to zero, even when r = 0 (our own).
+**Definition.** For a real or complex number r and each integer j ≥ 0, the sequence uⱼ has nth term the coefficient of tʲ in (r + t)ⁿ. This coefficient is binom(n,j)rⁿ⁻ʲ for r ≠ 0. For r = 0 it is 1 when n = j and 0 otherwise.
 
 **Problem.** Let S shift a sequence forward by one index, and let I be the identity. For each positive integer d, the sequences uⱼ with 0 ≤ j &lt; d form a basis for solutions of (S − rI)ᵈu = 0.
 
-**How the definition helps.** Applying S − rI d times kills each uⱼ with j &lt; d (our own). Their first d values form a triangular matrix with unit diagonal, and d initial values determine each solution, so they form a basis. The usual basis nʲrⁿ misses the solutions supported at early indices when r = 0.
+**How the definition helps.** The shift multiplies (r + t)ⁿ by r + t, so S − rI sends uⱼ to uⱼ₋₁ and u₀ to zero, even when r = 0 (our own). Applying S − rI d times therefore kills each uⱼ with j &lt; d (our own). Their first d values form a triangular matrix with unit diagonal, and d initial values determine each solution, so they form a basis. The usual basis nʲrⁿ misses the solutions supported at early indices when r = 0.
 
 **Wikipedia:** [Linear recurrence with constant coefficients](https://en.wikipedia.org/wiki/Linear_recurrence_with_constant_coefficients). It says: “the terms in this formula corresponding to the second and later occurrences of the same root are multiplied by increasing powers of n.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Transition matrices turn variable forcing into a sum of propagated inputs
 
@@ -174,15 +174,15 @@
 
 *True by definition.* MSC 39A12 (Discrete version of topics in analysis). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For values b(m+1), …, b(n), let B(t) be the sum of b(k) over m &lt; k ≤ t, a step function that jumps by b(k) at each integer k. On each interval between integers B is constant, so its integral against v′ is a single difference of v.
+**Definition.** For values b(m+1), …, b(n), the step partial sum B(t) is the sum of b(k) over m &lt; k ≤ t. It is a step function of real t that jumps by b(k) at each integer k and is constant in between.
 
 **Problem.** For continuously differentiable v on \[m,n\], the sum of b(k)v(k) over m &lt; k ≤ n equals B(n)v(n)−∫ₘⁿ B(t)v′(t) dt.
 
-**How the definition helps.** On \[k, k+1\] B equals B(k), so that piece of the integral is B(k)(v(k+1) − v(k)) (our own). Collecting the coefficient of each v(k) leaves the jumps b(k) and the endpoint term B(n)v(n).
+**How the definition helps.** On \[k, k+1) the step partial sum B equals B(k), so that piece of the integral is B(k)(v(k+1) − v(k)) (our own). Collecting the coefficient of each v(k) leaves the jumps b(k) and the endpoint term B(n)v(n).
 
 **Paper or page:** [On certain harmonic zeta functions](https://arxiv.org/abs/2403.07123v1). It says: “If {b₁,b₂,b₃,…} is a sequence of complex numbers and v(x) is a function with a continuous derivative for x &gt; α”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Geometric products give q-exponential shifts
 
@@ -190,15 +190,15 @@
 
 *True by definition.* MSC 39A13 (Difference equations, scaling (q-differences)). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Fix 0 &lt; q &lt; 1. For \|(1 − q)x\| &lt; 1, let E(x) be the infinite product of 1/(1 − (1 − q)xqᵏ) over k ≥ 0. Replacing x by qx drops exactly the k = 0 factor.
+**Definition.** Fix 0 &lt; q &lt; 1. For \|(1 − q)x\| &lt; 1, the q-exponential E(x) is the infinite product of 1/(1 − (1 − q)xqᵏ) over k ≥ 0.
 
-**Problem.** For nonzero x with \|(1 − q)x\| &lt; 1, E equals its own q-derivative (E(x) − E(qx))/((1 − q)x).
+**Problem.** For nonzero x with \|(1 − q)x\| &lt; 1, the q-exponential E equals its own q-derivative, which is (E(x) − E(qx))/((1 − q)x).
 
-**How the definition helps.** Dropping that factor gives E(qx) = (1 − (1 − q)x)E(x), so E(x) − E(qx) = (1 − q)xE(x). Dividing by (1 − q)x gives the claim.
+**How the definition helps.** Replacing x by qx drops exactly the k = 0 factor of the product, so E(qx) = (1 − (1 − q)x)E(x). Hence E(x) − E(qx) = (1 − q)xE(x), and dividing by (1 − q)x gives the claim.
 
 **Wikipedia:** [Q-exponential](https://en.wikipedia.org/wiki/Q-exponential). It says: “e<sub>q</sub>(x)=\\left(\\prod<sub>k=0</sub><sup>\\infty</sup>(1-q<sup>k</sup>(1-q)x)\\right)<sup>-1</sup>.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Geometric-grid sums invert Jackson differentiation
 
@@ -214,7 +214,7 @@
 
 **Wikipedia:** [Jackson integral](https://en.wikipedia.org/wiki/Jackson_integral). It says: “then the Jackson integral converges to a function F(x) on \[0,A) which is a q-antiderivative of f(x).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Sequence updates give unique solutions
 
@@ -222,7 +222,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 39A22 (Growth, boundedness, comparison of solutions to difference equations), 39A05. arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** Treat a recurrence yₙ = Fₙ(yₙ₋₁) as one update on whole bounded sequences: the new entry at time n is Fₙ applied to the old entry at time n−1. Bounded entire solutions are exactly the fixed points of this update, measured with the supremum distance (our own).
+**Definition.** For a recurrence yₙ = Fₙ(yₙ₋₁) over all integers n, the sequence update sends a bounded sequence y to the sequence with nth entry Fₙ(yₙ₋₁). The bounded solutions on all integer times are exactly the fixed points of this update (our own). The supremum distance between two bounded sequences is the least upper bound of the distances between their entries.
 
 **Problem.** Suppose each Fₙ acts on the same complete normed vector space and reduces distances by a common factor less than one. If the values Fₙ(0) are uniformly bounded, the recurrence has exactly one bounded solution on all integer times.
 
@@ -240,11 +240,11 @@
 
 *True by definition.* MSC 39A23 (Periodic solutions of difference equations). arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** An entire solution satisfies the recurrence at every integer time, so shifting it in time by p gives a sequence on the same domain. When the recurrence repeats after p steps, that shifted sequence is again a solution.
+**Definition.** An entire solution of a recurrence is a sequence indexed by all integers that satisfies the recurrence at every integer time. The recurrence repeats after p steps if its rule at time n + p is the same as its rule at time n, for every n.
 
 **Problem.** If a recurrence repeats after p time steps and has a unique bounded entire solution, that solution is p-periodic.
 
-**How the definition helps.** The shift by p of the unique bounded entire solution is again bounded and solves the recurrence, so uniqueness makes it equal to the original (our own). A forward solution would not work, because shifting it changes its starting time.
+**How the definition helps.** The shift by p of an entire solution is again an entire solution, because the recurrence repeats after p steps. The shift of the unique bounded entire solution is also bounded, so uniqueness makes it equal to the original (our own). A forward solution would not work, because shifting it changes its starting time.
 
 **Paper or page:** [Pullback and forward attractors of contractive difference equations](https://arxiv.org/abs/2205.06652v1). It says: “is θ-periodic”
 
@@ -284,7 +284,7 @@
 
 **Wikipedia:** [Linear recurrence with constant coefficients](https://en.wikipedia.org/wiki/Linear_recurrence_with_constant_coefficients). It says: “Linear recurrences with constant coefficients can also be solved using matrix methods.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Angle doubling solves logistic iteration
 
@@ -292,15 +292,15 @@
 
 *True by definition.* MSC 39A33 (Chaotic behavior of solutions of difference equations). arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** Write x in \[0, 1\] as x = sin²θ with θ in \[0, π/2\]. In this angle the logistic map x ↦ 4x(1 − x) doubles θ, since sin²(2θ) = 4 sin²θ (1 − sin²θ) (our own).
+**Definition.** The angle coordinate of a number x in \[0, 1\] is the angle θ in \[0, π/2\] with x = sin²θ.
 
-**Problem.** After n applications of x ↦ 4x(1 − x), the value is sin²(2ⁿθ).
+**Problem.** Let x in \[0, 1\] have angle coordinate θ. After n applications of the logistic map x ↦ 4x(1 − x), the value is sin²(2ⁿθ).
 
-**How the definition helps.** The identity holds for every real angle, so n steps multiply the angle by 2ⁿ, even after it leaves \[0, π/2\] (our own).
+**How the definition helps.** The double-angle formula gives 4 sin²θ (1 − sin²θ) = sin²(2θ), so one step of the logistic map doubles the angle (our own). The identity holds for every real angle, so n steps multiply the angle by 2ⁿ, even after it leaves \[0, π/2\] (our own).
 
 **Wikipedia:** [Logistic map](https://en.wikipedia.org/wiki/Logistic_map). It says: “xₙ = sin²(2ⁿ θ π),”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fixed-point coordinates make iterates geometric
 
@@ -308,15 +308,15 @@
 
 *True by definition.* MSC 39A45 (Difference equations in the complex domain). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For f(z) = (az + b)/(cz + d) with ad − bc ≠ 0 and two distinct finite fixed points α and β, use the coordinate w = (z − α)/(z − β). It sends α to 0 and β to ∞, and a fractional linear map fixing 0 and ∞ is w ↦ kw.
+**Definition.** Let f(z) = (az + b)/(cz + d) with ad − bc ≠ 0 have two distinct finite fixed points α and β. The fixed-point coordinate of z is w = (z − α)/(z − β), which sends α to 0 and β to ∞.
 
-**Problem.** In the new coordinate, each step of the fractional linear recurrence multiplies by a constant. Its nth iterate therefore multiplies by the nth power of that constant.
+**Problem.** In the fixed-point coordinate, each step of the recurrence zₙ₊₁ = f(zₙ) multiplies w by one constant k. So n steps multiply w by kⁿ.
 
-**How the definition helps.** In the new coordinate f fixes 0 and ∞, so it is w ↦ kw for a constant k (our own). Iterating n times multiplies by kⁿ.
+**How the definition helps.** In the fixed-point coordinate f fixes 0 and ∞, and a fractional linear map that fixes 0 and ∞ is w ↦ kw for a constant k (our own). Iterating n times multiplies by kⁿ.
 
 **Wikipedia:** [Möbius transformation](https://en.wikipedia.org/wiki/M%C3%B6bius_transformation). It says: “(f(z) − γ₁)/(f(z) − γ₂) = k (z − γ₁)/(z − γ₂).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Falling powers make polynomial differences and sums simple
 
@@ -324,15 +324,15 @@
 
 *True by definition.* MSC 39A70 (Difference operators), 05A10. arXiv math.CO. Level 2: later undergraduate.
 
-**Definition.** The falling power (x)ₘ = x(x − 1)⋯(x − m + 1), with (x)₀ = 1, steps down by one in each factor. So (x + 1)ₘ and (x)ₘ share the m − 1 factors x, …, x − m + 2 and differ only in one end factor.
+**Definition.** The falling power (x)ₘ is the product x(x − 1)⋯(x − m + 1) of m factors that step down by one, with (x)₀ = 1.
 
 **Problem.** With Δf(x) = f(x + 1) − f(x), Δ(x)ₘ = m(x)ₘ₋₁ for m ≥ 1. The sum of (k)ₘ for k = 0, …, n − 1 is (n)ₘ₊₁/(m + 1) for integers m ≥ 0 and n ≥ 1.
 
-**How the definition helps.** Factoring out the shared (x)ₘ₋₁ leaves (x + 1) − (x − m + 1) = m (our own). Summing Δ(k)ₘ₊₁/(m + 1) over k telescopes to (n)ₘ₊₁/(m + 1), since (0)ₘ₊₁ = 0. Ordinary powers have no such rule, since (x + 1)ᵐ − xᵐ has many terms.
+**How the definition helps.** Both (x + 1)ₘ and (x)ₘ contain the factor (x)ₘ₋₁, and factoring it out leaves (x + 1) − (x − m + 1) = m (our own). Summing Δ(k)ₘ₊₁/(m + 1) over k telescopes to (n)ₘ₊₁/(m + 1), since (0)ₘ₊₁ = 0. Ordinary powers have no such rule, since (x + 1)ᵐ − xᵐ has many terms.
 
 **Wikipedia:** [Falling and rising factorials](https://en.wikipedia.org/wiki/Falling_and_rising_factorials). It says: “In this formula, the falling factorial (x)ₙ in the calculus of finite differences plays the role of xⁿ in differential calculus.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Abel coordinates exist exactly without cycles
 
@@ -358,11 +358,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 39B22 (Functional equations for real functions). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Represent each real x by the angle whose tangent is x, identifying angles that differ by π; only π/2 has no finite tangent. In this angle, (x + y)/(1 − xy) is addition of angles, a rotation of the circle, which keeps the uniform distribution uniform.
+**Definition.** The angle of a real number x is the θ with tan θ = x, where angles that differ by π count as the same. Every such angle except π/2 comes from exactly one real number.
 
 **Problem.** If a Borel measurable real function f satisfies f((x+y)/(1−xy)) = f(x) + f(y) whenever xy ≠ 1, then f is zero everywhere.
 
-**How the definition helps.** Let X be the tangent of a uniform random angle. Rotating by the angle of y keeps the distribution of X, so f(X) has the same distribution as f(X) + f(y), ignoring a probability-zero set where xy = 1 (our own). A real random variable cannot equal its own translate by a nonzero constant in distribution, so f(y) = 0.
+**How the definition helps.** By the tangent addition formula, (x + y)/(1 − xy) adds the angles of x and y, so it is a rotation of the circle of angles. Let X be the tangent of a uniform random angle. A rotation keeps the uniform distribution, so f(X) and f(X) + f(y) have the same distribution, ignoring a probability-zero set where Xy = 1 (our own). A real random variable cannot equal its own translate by a nonzero constant in distribution, so f(y) = 0.
 
 **Paper or page:** [Non-existence of measurable solutions of certain functional equations via probabilistic approaches](https://arxiv.org/abs/2105.09804v1). It says: “is limited to the function f(x) = 0 for every x ∈ ℝ.”
 
@@ -384,7 +384,7 @@
 
 **Wikipedia:** [Cauchy's functional equation](https://en.wikipedia.org/wiki/Cauchy%27s_functional_equation). It says: “there are infinitely many other functions that satisfy the equation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Raabe averages multiply scales
 
@@ -392,11 +392,11 @@
 
 *True by definition.* MSC 39B22 (Functional equations for real functions). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For a positive integer a, the averaging operator Aₐ replaces f(x) by the mean of f((x + k)/a) over k = 0, …, a − 1. The degree n Raabe equation at scale a is Aₐf = a⁻ⁿf, and averaging at scale b and then at scale a is averaging at scale ab.
+**Definition.** For a positive integer a, the averaging operator Aₐ replaces f(x) by the mean of f((x + k)/a) over k = 0, …, a − 1. The degree n Raabe equation at scale a is Aₐf = a⁻ⁿf.
 
 **Problem.** If f satisfies the degree n Raabe equations at positive integer scales a and b, it also satisfies the equation at scale ab.
 
-**How the definition helps.** Each integer from 0 to ab − 1 is i + aj in exactly one way, with 0 ≤ i &lt; a and 0 ≤ j &lt; b, so the two averages compose to one at scale ab (our own). Applying both equations multiplies the factors a⁻ⁿ and b⁻ⁿ into (ab)⁻ⁿ.
+**How the definition helps.** Each integer from 0 to ab − 1 is i + aj in exactly one way, with 0 ≤ i &lt; a and 0 ≤ j &lt; b. So averaging at scale b and then at scale a is averaging at scale ab (our own). Applying both equations multiplies the factors a⁻ⁿ and b⁻ⁿ into (ab)⁻ⁿ.
 
 **Paper or page:** [Characterization of the Bernoulli polynomials via the Raabe functional equation](https://arxiv.org/abs/2303.14492v1). It says: “then it is a solution of Equation $({\\mathbb E}<sub>n , a b</sub>)$.”
 
@@ -410,11 +410,11 @@
 
 *Rules out counterexamples.* MSC 39B62 (Functional inequalities, including subadditivity, convexity, etc.). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A real sequence is subadditive if aₘ₊ₙ ≤ aₘ + aₙ for all positive m and n, so joining two blocks costs at most the sum of their costs. Hence, for each fixed m, aₙ is at most ⌊n/m⌋aₘ plus the cost of a remainder shorter than m.
+**Definition.** A real sequence is subadditive if aₘ₊ₙ ≤ aₘ + aₙ for all positive m and n, so joining two blocks costs at most the sum of their costs.
 
 **Problem.** For a real subadditive sequence, aₙ/n tends to the infimum of those ratios. This limit may be −∞.
 
-**How the definition helps.** Dividing that bound by n shows that the upper limit of aₙ/n is at most aₘ/m for every m (our own). The infimum bounds every ratio below, so the limit is the infimum. Without subadditivity, aₙ = n for odd n and 0 otherwise is our own counterexample.
+**How the definition helps.** For each fixed m, subadditivity gives aₙ ≤ ⌊n/m⌋aₘ plus the cost of a remainder shorter than m. Dividing that bound by n shows that the upper limit of aₙ/n is at most aₘ/m for every m (our own). The infimum bounds every ratio below, so the limit is the infimum. Without subadditivity, aₙ = n for odd n and 0 otherwise is our own counterexample.
 
 **Wikipedia:** [Fekete's lemma](https://en.wikipedia.org/wiki/Fekete%27s_lemma). It says: “converges to its infimum. Note that this infimum may be −∞.”
 
@@ -428,7 +428,7 @@
 
 *True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 3: graduate.
 
-**Definition.** Let μ be a finite positive measure on a compact set K in ℝ, with moments aₙ = ∫ tⁿ dμ(t). For a polynomial P positive on K, set bₙ = ∫ tⁿ/P(t) dμ(t), so raising the index by one multiplies the integrand by t.
+**Definition.** Let μ be a finite positive measure on a compact set K in ℝ, with moments aₙ = ∫ tⁿ dμ(t). For a polynomial P positive on K, the divided measure is dμ(t)/P(t), and its moments are bₙ = ∫ tⁿ/P(t) dμ(t).
 
 **Problem.** With P(t) = c₀ + c₁t + ⋯ + cₘtᵐ and cₘ ≠ 0, c₀bₙ + c₁bₙ₊₁ + ⋯ + cₘbₙ₊ₘ = aₙ for every n ≥ 0. The integrals b₀, …, bₘ₋₁ supply the initial values.
 
@@ -464,11 +464,11 @@
 
 *True by definition.* MSC 39A06 (Linear difference equations), 39A70. arXiv math.CA. Level 3: graduate.
 
-**Definition.** Let Bₙ(z) = z(z − 1)⋯(z − n + 1), with B₀(z) = 1, and encode a sequence by the formal series ∑ aₙBₙ(z)tⁿ. The operator θg(z) = z(g(z) − g(z − 1)), applied to each coefficient, satisfies θBₙ = nBₙ.
+**Definition.** The falling factorial is Bₙ(z) = z(z − 1)⋯(z − n + 1), with B₀(z) = 1. The discrete generating series of a sequence a is the formal series ∑ aₙBₙ(z)tⁿ. The operator θ sends g(z) to z(g(z) − g(z − 1)) and acts on each coefficient of the series.
 
 **Problem.** For any polynomial p, multiplying the nth sequence term by p(n) acts on the discrete generating series as p(θ). Here p(θ) uses repeated applications of θ in place of powers of the variable.
 
-**How the definition helps.** Since θBₙ = nBₙ, θ multiplies the nth term by n, and repeating it turns p(θ) into multiplication by p(n) (our own). Ordinary powers of z would mix several degrees under θ.
+**How the definition helps.** The difference Bₙ(z) − Bₙ(z − 1) equals n(z − 1)⋯(z − n + 1), so θBₙ = nBₙ (our own). So θ multiplies the nth term by n, and repeating it turns p(θ) into multiplication by p(n) (our own). Ordinary powers of z would mix several degrees under θ.
 
 **Paper or page:** [Discrete Generating Series and Linear Difference Equations](https://arxiv.org/abs/2504.21722v1). It says: “For the discrete generating series, the following relation holds:”
 
@@ -502,7 +502,7 @@
 
 **Definition.** On a finite lattice, let Lf(x) = ∑ᵧ r(x,y)(f(x) − f(y)) with nonnegative rates r. Positive weights w are reversible if w(x)r(x,y) = w(y)r(y,x), so each edge carries the same weighted rate in both directions.
 
-**Problem.** L is self-adjoint for the inner product ⟨f,g⟩ = ∑ₓ w(x)f(x)g(x). Every eigenvalue is real and nonnegative.
+**Problem.** If the weights w are reversible, L is self-adjoint for the inner product ⟨f,g⟩ = ∑ₓ w(x)f(x)g(x). Every eigenvalue of L is then real and nonnegative.
 
 **How the definition helps.** Pairing the two directions of each edge gives ⟨f, Lg⟩ as the sum of w(x)r(x,y)(f(x) − f(y))(g(x) − g(y)) over unordered edges (our own). This is symmetric in f and g, and for g = f it is a sum of nonnegative squares.
 
@@ -518,11 +518,11 @@
 
 *True by definition.* MSC 39A30 (Stability theory for difference equations), 39A06. arXiv math.DS. Level 3: graduate.
 
-**Definition.** The residual of a proposed trajectory xₙ is wₙ = xₙ₊₁ − Aₙxₙ. The recurrence is admissible for bounded errors if one constant L lets every bounded w be the residual of some z with supₙ\|zₙ\| ≤ L supₙ\|wₙ\|.
+**Definition.** For the linear recurrence xₙ₊₁ = Aₙxₙ on integer times, the residual of a sequence x is wₙ = xₙ₊₁ − Aₙxₙ. The recurrence is admissible for bounded errors if one constant L works for every bounded w: some z has residual w and supₙ\|zₙ\| ≤ L supₙ\|wₙ\|.
 
-**Problem.** Bounded-error admissibility for a linear recurrence on integer times implies Hyers–Ulam stability. This means a sequence with small uniform residual stays uniformly close to some exact solution.
+**Problem.** A linear recurrence on integer times that is admissible for bounded errors is Hyers–Ulam stable. This means that a sequence with small uniform residual stays uniformly close to some exact solution.
 
-**How the definition helps.** Take z with the same residual as x; then x − z is an exact trajectory within L times the residual size of x (our own).
+**How the definition helps.** Take z with the same residual as x. Then x − z has residual zero, so it is an exact solution, and it lies within L times the residual size of x (our own).
 
 **Paper or page:** [Hyers-Ulam stability for finite-dimensional nonautonomous dynamics](https://arxiv.org/abs/2401.04516v1). It says: “supₙ∈ℤ \|zₙ\| ≤ L supₙ∈ℤ \|wₙ\|.”
 
@@ -572,11 +572,11 @@
 
 *True by definition.* MSC 39A70 (Difference operators), 44A10. arXiv math.CA. Level 3: graduate.
 
-**Definition.** Represent f(z) as the integral of exp(−zt)g(t) over t ≥ 0. Shifting z by h multiplies the integrand by exp(−ht), so the forward difference f(z + h) − f(z) multiplies it by exp(−ht) − 1.
+**Definition.** A function f has a Laplace representation if f(z) is the integral of exp(−zt)g(t) over t ≥ 0, for some function g. The forward difference of f with step h is f(z + h) − f(z).
 
-**Problem.** Suppose the integral converges absolutely at z and h&gt;0. Applying the forward difference n times multiplies the integrand by (exp(−ht)−1)ⁿ for every positive integer n.
+**Problem.** Suppose f has a Laplace representation whose integral converges absolutely at z, and let h &gt; 0. Then n forward differences with step h multiply the integrand by (exp(−ht) − 1)ⁿ, for every positive integer n.
 
-**How the definition helps.** Each further difference contributes one more factor exp(−ht) − 1 (our own). Since h &gt; 0 and t ≥ 0, every shifted integral still converges absolutely.
+**How the definition helps.** Shifting z by h multiplies the integrand by exp(−ht), so one forward difference multiplies it by exp(−ht) − 1. Each further difference contributes one more factor exp(−ht) − 1 (our own). Since h &gt; 0 and t ≥ 0, every shifted integral still converges absolutely.
 
 **Paper or page:** [On the convergence of Newton series and the asymptotics of finite differences](https://arxiv.org/abs/2404.04288v3). It says: “Suppose f has an inverse Laplace transform.”
 
@@ -626,11 +626,11 @@
 
 *True by definition.* MSC 39B12 (Iteration theory, iterative and composite equations). arXiv math.DS. Level 3: graduate.
 
-**Definition.** Let F be a continuous strictly increasing self-map of \[a, b\] with F(x) &gt; x for a ≤ x &lt; b. Build a coordinate h in which F adds one: pick a continuous increasing bijection h from \[a, F(a)\] onto \[0, 1\], and set h(Fⁿ(x)) = h(x) + n.
+**Definition.** Let F be a continuous strictly increasing self-map of \[a, b\] with F(x) &gt; x for a ≤ x &lt; b. An Abel coordinate for F is a function h on \[a, b) with h(F(x)) = h(x) + 1. To build one, pick a continuous increasing bijection h from \[a, F(a)\] onto \[0, 1\], and set h(Fⁿ(x)) = h(x) + n.
 
 **Problem.** For every c strictly between a and F(a), some continuous strictly increasing self-map g of \[a,b\] satisfies g(a)=c and g∘g=F.
 
-**How the definition helps.** In this coordinate a square root is translation by one half, and choosing h(c) = 1/2 makes g(a) = c (our own). The points Fⁿ(a) increase to b, so h is a continuous increasing bijection from \[a, b) onto \[0, ∞). Pulling back translation by 1/2 defines g below b, and g(b) = b keeps g continuous.
+**How the definition helps.** In an Abel coordinate, a square root of F is translation by one half, and choosing h(c) = 1/2 makes g(a) = c (our own). The points Fⁿ(a) increase to b, so h is a continuous increasing bijection from \[a, b) onto \[0, ∞). Pulling back translation by 1/2 defines g below b, and g(b) = b keeps g continuous.
 
 **Paper or page:** [A sufficient condition for existence of iterative roots of PM functions without the characteristic endpoints condition](https://arxiv.org/abs/2109.12747v1). It says: “has a continuous and strictly increasing iterative root φ of order 2”
 
@@ -644,11 +644,11 @@
 
 *True by definition.* MSC 39B22 (Functional equations for real functions), 39A70. arXiv math.CA. Level 3: graduate.
 
-**Definition.** For p ≥ 1, let F be a symmetric function on ℝᵖ that is additive in each variable, with diagonal f(x) = F(x, …, x). Expand f(x + h) by additivity; the forward difference f(x + h) − f(x) keeps only the terms with h in at least one slot.
+**Definition.** For p ≥ 1, let F be a symmetric real function on ℝᵖ that is additive in each variable. Its diagonal is the function f(x) = F(x, …, x) of one real variable.
 
-**Problem.** For any p real increments, taking their successive differences of f gives p! times F evaluated at those increments. All higher differences vanish.
+**Problem.** The successive forward differences of the diagonal f with real increments h₁, …, hₚ give p! times F(h₁, …, hₚ). Every further difference gives zero.
 
-**How the definition helps.** After p differences with increments h₁, …, hₚ, only the terms with each increment in exactly one slot survive (our own). There are p! such placements, and symmetry gives each the value F(h₁, …, hₚ). This is constant in x, so one more difference kills it.
+**How the definition helps.** By additivity, the forward difference f(x + h) − f(x) keeps only the terms of the expansion of f(x + h) with h in at least one slot. After p differences with increments h₁, …, hₚ, only the terms with each increment in exactly one slot survive (our own). There are p! such placements, and symmetry gives each the value F(h₁, …, hₚ). This is constant in x, so one more difference kills it.
 
 **Paper or page:** [Hyers--Ulam stability of derivations and linear functions](https://arxiv.org/abs/1307.0638v1). It says: “and let f: ℝ → ℝ be the diagonalization of F.”
 
@@ -662,11 +662,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 39B22 (Functional equations for real functions), 42A16. arXiv math.CA. Level 3: graduate.
 
-**Definition.** For continuous 1-periodic f with Fourier coefficients cₖ = ∫₀¹ f(x)exp(−2πikx) dx, rescale them to uₖ = \|k\|ⁿcₖ for k ≠ 0. The average of f((x + j)/a) over j = 0, …, a − 1 has coefficient cₐₖ at k. The Raabe equation asks this average to equal a⁻ⁿf.
+**Definition.** Let f be continuous and 1-periodic, with Fourier coefficients cₖ = ∫₀¹ f(x)exp(−2πikx) dx. The rescaled coefficients are uₖ = \|k\|ⁿcₖ for k ≠ 0. The Raabe equation at scale a asks the average of f((x + j)/a) over j = 0, …, a − 1 to equal a⁻ⁿf(x).
 
 **Problem.** Let f be continuous, 1-periodic and of mean zero, with n a positive integer and a ≥ 2 an integer scale. The Raabe equation holds exactly when uₐₖ = uₖ for every nonzero k.
 
-**How the definition helps.** The equation therefore reads cₐₖ = a⁻ⁿcₖ for every k, and the factor \|k\|ⁿ absorbs a⁻ⁿ, giving uₐₖ = uₖ (our own). At k = 0 it holds because the mean is zero. Continuous functions are determined by their Fourier coefficients, so the converse holds.
+**How the definition helps.** The average of f((x + j)/a) over j has Fourier coefficient cₐₖ at k. So the Raabe equation reads cₐₖ = a⁻ⁿcₖ for every k, and the factor \|k\|ⁿ absorbs a⁻ⁿ, giving uₐₖ = uₖ (our own). At k = 0 it holds because the mean is zero. Continuous functions are determined by their Fourier coefficients, so the converse holds.
 
 **Paper or page:** [Characterization of the Bernoulli polynomials via the Raabe functional equation](https://arxiv.org/abs/2303.14492v1). It says: “uₐₖ = uₖ, vₐₖ = vₖ (∀ k ∈ ℕ).”
 
@@ -698,11 +698,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 39B82 (Stability, separation, extension, and related topics for functional equations). arXiv math.CA. Level 4: research.
 
-**Definition.** Fix α &lt; 0 and a real function f on (0,1). Its homogeneous extension F(u,v) = (u+v)ᵅ f(v/(u+v)) on u, v &gt; 0 satisfies F(tu,tv) = tᵅF(u,v), so an error bounded on the line u+v = 1 decays like (u+v)ᵅ far out.
+**Definition.** Fix α &lt; 0 and a real function f on (0,1). Its homogeneous extension is F(u,v) = (u+v)ᵅ f(v/(u+v)) for u, v &gt; 0. It satisfies F(tu,tv) = tᵅF(u,v), so a quantity bounded on the line u+v = 1 decays like (u+v)ᵅ far out.
 
 **Problem.** For x,y &gt; 0 with x+y &lt; 1, put T(x,y) = f(x) + (1−x)ᵅ f(y/(1−x)). If \|T(x,y)−T(y,x)\| has a uniform finite bound ε, then T(x,y) = T(y,x) everywhere on this domain.
 
-**How the definition helps.** Since α &lt; 0, the uniform bound ε becomes \|E(u,v,w)\| ≤ ε(u+v+w)ᵅ for the symmetry defect E(u,v,w) = Δ(v)F(u,w) − Δ(w)F(u,v), where Δ(v)F(u,w) = F(u+v,w) − F(u,w) (our own). Commuting differences gives Δ(s)E(u,v,w) = Δ(v)E(u,s,w) − Δ(w)E(u,s,v), and letting s → ∞ sends every term containing s to zero, so E = 0 (our own). Taking (u,v,w) = (1−x−y, y, x) gives T(x,y) = T(y,x).
+**How the definition helps.** Write Δ(v)F(u,w) = F(u+v,w) − F(u,w), and let E(u,v,w) = Δ(v)F(u,w) − Δ(w)F(u,v) be the symmetry defect (our own). At (u,v,w) = (1−x−y, y, x) the defect E equals T(x,y) − T(y,x), and E has degree α, so \|E(u,v,w)\| ≤ ε(u+v+w)ᵅ everywhere (our own). Commuting differences gives Δ(s)E(u,v,w) = Δ(v)E(u,s,w) − Δ(w)E(u,s,v) (our own). As s → ∞ every term that contains s tends to zero because α &lt; 0, which leaves E = 0 and so T(x,y) = T(y,x) (our own).
 
 **Paper or page:** [Hyperstability of a functional equation](https://arxiv.org/abs/1307.0631v1). It says: “Then, and only then, there exist c,d ∈ ℝ such that f(x) = cxᵅ + d(1−x)ᵅ − d”
 

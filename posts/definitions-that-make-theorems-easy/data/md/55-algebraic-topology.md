@@ -4,15 +4,15 @@
 
 *True by definition.* MSC 55M25 (Degree, winding number), 30C15. arXiv math.AT, math.CV. Level 2: later undergraduate.
 
-**Definition.** The winding number of a loop that avoids 0 is the net number of turns made by a continuous choice of its angle. It is an integer, so it cannot change while the loop deforms without touching 0.
+**Definition.** The winding number of a loop in the plane that avoids 0 is the net number of turns made by a continuous choice of its angle.
 
 **Problem.** Every nonconstant complex polynomial has a complex root.
 
-**How the definition helps.** Suppose p has no root, and let the radius R of a circle shrink from large to 0 (our own). The image of the circle never touches 0, so its winding number stays fixed. For large R the leading term gives winding number equal to the degree, but at R = 0 the constant loop gives 0 (our own).
+**How the definition helps.** The winding number is an integer, so it cannot change while a loop deforms without touching 0. Suppose p has no root, and let the radius R of a circle shrink from large to 0 (our own). The image of the circle under p never touches 0, so its winding number stays fixed. For large R the leading term gives winding number equal to the degree, but at R = 0 the constant loop gives 0 (our own).
 
 **Wikipedia:** [Fundamental theorem of algebra](https://en.wikipedia.org/wiki/Fundamental_theorem_of_algebra), [Winding number](https://en.wikipedia.org/wiki/Winding_number). It says: “Now changing R continuously will deform the loop continuously. At some R the winding number must change. But that can only happen if the curve P(R) includes the origin (0,0) for some R.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Angle-lift winding numbers make Rouché’s zero counts agree
 
@@ -20,17 +20,17 @@
 
 *True by definition.* MSC 55M25 (Degree, winding number), 30C15. arXiv math.CV. Level 2: later undergraduate.
 
-**Definition.** The winding number of a loop that avoids 0 is the net number of turns made by a continuous choice of its angle. It is an integer, so it stays fixed while the loop deforms without touching 0.
+**Definition.** The winding number of a loop in the plane that avoids 0 is the net number of turns made by a continuous choice of its angle.
 
 **Problem.** Let f and g be holomorphic on an open set containing a simple closed piecewise smooth curve C and its interior. If \|g\| &lt; \|f\| on C, then f and f + g have the same number of zeros inside C, counted with multiplicity.
 
-**How the definition helps.** The bound \|g\| &lt; \|f\| keeps f + tg nonzero on C for 0 ≤ t ≤ 1 (our own). So the images of C under f and f + g have the same winding number around 0 (our own). The argument principle says that this winding number counts the zeros inside C with multiplicity (our own).
+**How the definition helps.** The bound \|g\| &lt; \|f\| keeps f + tg nonzero on C for 0 ≤ t ≤ 1 (our own). The winding number is an integer, so it stays fixed while the image loop deforms without touching 0. So the images of C under f and f + g have the same winding number around 0 (our own). The argument principle says that this winding number counts the zeros inside C with multiplicity (our own).
 
 **Wikipedia:** [Rouché's theorem](https://en.wikipedia.org/wiki/Rouch%C3%A9%27s_theorem). It says: “then the person and the dog go around the tree the same number of times.”
 
 **Paper or page:** [Rouché's Theorem](https://proofwiki.org/wiki/Rouché's_Theorem). It says: “Let \|g(z)\| &lt; \|f(z)\| on γ. Then f and f + g have the same number of zeroes in D counted up to multiplicity.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining winding number by lifting the angle makes it homotopy invariant
 
@@ -38,7 +38,7 @@
 
 *True by definition. Confidence: medium.* MSC 55M25 (Degree, winding number), 30E20. arXiv math.AT, math.CV. Level 2: later undergraduate.
 
-**Definition.** For a loop γ avoiding a point a, choose a continuous angle s(t) of γ(t) − a, measured in turns. The winding number about a is s(1) − s(0). It is an integer because the loop is closed, and two choices of angle differ by a constant, so it does not depend on the choice (our own).
+**Definition.** For a loop γ avoiding a point a, choose a continuous angle s(t) of γ(t) − a, measured in turns. The winding number about a is s(1) − s(0). This number is an integer and does not depend on the choice of angle (our own).
 
 **Problem.** If two loops are homotopic through loops that avoid a, they have the same winding number about a.
 
@@ -46,7 +46,7 @@
 
 **Wikipedia:** [Winding number](https://en.wikipedia.org/wiki/Winding_number). It says: “wind(γ,a) = s(1) − s(0)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Homology degree turns odd sphere maps into a coincidence test
 
@@ -54,11 +54,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55M25 (Degree, winding number), 55M20, 55N10. arXiv math.AT. Level 2: later undergraduate.
 
-**Definition.** The degree of a continuous map from a sphere to itself is the integer by which it multiplies the top reduced homology group ℤ. A sphere map that extends over the ball has degree zero, because the ball has zero reduced homology (our own).
+**Definition.** The degree of a continuous map from a sphere to itself is the integer by which it multiplies the top reduced homology group ℤ.
 
 **Problem.** Every continuous map from the n-sphere to Euclidean n-space agrees at some pair of opposite points when n ≥ 1. Equivalently, no continuous odd map takes the n-sphere into the sphere one dimension lower.
 
-**How the definition helps.** If f(x) ≠ f(−x) for every x, then (f(x) − f(−x)) / \|f(x) − f(−x)\| is an odd map to the sphere one dimension lower (our own). Its restriction to the equator extends over a hemisphere, so it has degree zero (our own). The odd-degree theorem says that this odd restriction has odd degree, a contradiction.
+**How the definition helps.** If f(x) ≠ f(−x) for every x, then (f(x) − f(−x)) / \|f(x) − f(−x)\| is an odd map to the sphere one dimension lower (our own). Its restriction to the equator extends over a hemisphere, which is a ball with zero reduced homology, so the restriction has degree zero (our own). The odd-degree theorem says that this odd restriction has odd degree, a contradiction.
 
 **Wikipedia:** [Borsuk–Ulam theorem](https://en.wikipedia.org/wiki/Borsuk%E2%80%93Ulam_theorem). It says: “any odd map Sⁿ⁻¹ → Sⁿ⁻¹ has odd degree”
 
@@ -80,7 +80,7 @@
 
 **Wikipedia:** [Winding number](https://en.wikipedia.org/wiki/Winding_number). It says: “all the fibers of p are of the form ρ₀ × (s₀ + ℤ) (so the above expression does not depend on the choice of the starting point). It is an integer because the path is closed.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Parity gives a degree even without orientations
 
@@ -92,7 +92,7 @@
 
 **Problem.** The degree modulo two is independent of the regular value and stays the same under smooth homotopy. It exists even when the manifolds have no orientation.
 
-**How the definition helps.** Near a regular value of both end maps, Sard’s theorem gives one also regular for the homotopy, with the same parities by local constancy (our own). Its preimage is a compact curve whose arcs each have two ends, so both end maps give the same parity (our own). An isotopy of the target moving one regular value to another gives independence of the value (our own).
+**How the definition helps.** The preimage of a regular value under a homotopy is a compact curve, and each of its arcs has two ends (our own). The ends are the preimages under the two end maps, so the two counts have the same parity (our own). Sard’s theorem supplies a value that is regular for both end maps and for the homotopy (our own). An isotopy of the target moving one regular value to another gives independence of the value (our own).
 
 **Wikipedia:** [Degree of a continuous mapping](https://en.wikipedia.org/wiki/Degree_of_a_continuous_mapping). It says: “the manifolds need not be orientable”
 
@@ -124,15 +124,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N10 (Singular homology and cohomology theory). arXiv math.AT. Level 2: later undergraduate.
 
-**Definition.** Reduced homology extends the singular chain complex by ℤ in degree −1, sending each point to 1. Then every contractible space, a cone included, has zero reduced homology in every degree (our own). The suspension of X collapses each end of X × \[0, 1\] to its own point, so it is two cones glued along X.
+**Definition.** Reduced homology extends the singular chain complex by ℤ in degree −1, sending each point to 1. The suspension of X collapses each end of X × \[0, 1\] to its own point, so it is two cones glued along X.
 
 **Problem.** For a nonempty space, suspension shifts reduced homology from degree n to n + 1 for every n ≥ 0. So a sphere has reduced homology ℤ in its dimension and zero in other nonnegative degrees.
 
-**How the definition helps.** The complements of the two tips are open cones with zero reduced homology, and their overlap deforms onto X (our own). The Mayer–Vietoris sequence in reduced homology then gives the shift, with no exception in degree zero (our own). Starting with two points gives the sphere calculation (our own).
+**How the definition helps.** The complements of the two tips are open cones, which are contractible and so have zero reduced homology (our own). Their overlap deforms onto X (our own). The Mayer–Vietoris sequence in reduced homology then gives the shift, with no exception in degree zero (our own). Starting with two points gives the sphere calculation (our own).
 
 **Wikipedia:** [Mayer–Vietoris sequence](https://en.wikipedia.org/wiki/Mayer%E2%80%93Vietoris_sequence). It says: “with A and B contractible. Also, the intersection A ∩ B is homotopy equivalent to Y.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cell boundaries turn surface homology into signed edge counts
 
@@ -140,7 +140,7 @@
 
 *True by definition.* MSC 55N10 (Singular homology and cohomology theory), 57K20. arXiv math.AT. Level 2: later undergraduate.
 
-**Definition.** For a surface built from one polygon with paired edges and one vertex, cellular chains have one integer generator per edge and one for the face. Each edge has boundary zero (our own), and the face's boundary adds each edge once per traversal, with sign −1 when it is traversed backwards.
+**Definition.** Take a surface built from one polygon by gluing its edges in pairs, with all corners glued to one vertex. Its cellular chains have one integer generator per edge and one for the face. Each edge has boundary zero, and the face's boundary adds each edge once per traversal, with sign −1 when traversed backwards (our own).
 
 **Problem.** The first integral homology of a connected sum of g ≥ 1 tori is free abelian of rank 2g. For k ≥ 1 projective planes, the connected sum has first homology ℤᵏ⁻¹ ⊕ ℤ/2ℤ.
 
@@ -148,7 +148,7 @@
 
 **nLab:** [cellular homology](https://ncatlab.org/nlab/show/cellular+homology). It says: “Cellular homology is a very efficient tool for computing the ordinary homology groups of topological spaces which are CW complexes”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Chain homotopy makes homotopic maps agree on homology
 
@@ -156,15 +156,15 @@
 
 *True by definition.* MSC 55N10 (Singular homology and cohomology theory), 55U15. arXiv math.AT. Level 2: later undergraduate.
 
-**Definition.** Two chain maps f and g are chain homotopic if f − g = ∂P + P∂ for some maps P that raise degree by one. On a cycle z this gives f(z) − g(z) = ∂(Pz), a boundary (our own).
+**Definition.** Two chain maps f and g are chain homotopic if f − g = ∂P + P∂ for some maps P that raise degree by one.
 
 **Problem.** Homotopic continuous maps induce the same homomorphism on singular homology. In particular homotopy equivalences induce isomorphisms.
 
-**How the definition helps.** Homology identifies cycles that differ by a boundary, so chain homotopic maps agree on homology (our own). The prism construction turns a homotopy of continuous maps into a chain homotopy of the induced singular chain maps (our own).
+**How the definition helps.** On a cycle z the formula gives f(z) − g(z) = ∂(Pz), a boundary (our own). Homology identifies cycles that differ by a boundary, so chain homotopic maps agree on homology (our own). The prism construction turns a homotopy of continuous maps into a chain homotopy of the induced singular chain maps (our own).
 
 **Paper or page:** [Homotopic Chain Maps Induce Equal Maps on Homology](https://proofwiki.org/wiki/Homotopic_Chain_Maps_Induce_Equal_Maps_on_Homology). It says: “Then f and g induce equal maps on homology.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Continuous simplices let every continuous map act on homology
 
@@ -172,15 +172,15 @@
 
 *True by definition.* MSC 55N10 (Singular homology and cohomology theory), 55U15. arXiv math.AT. Level 2: later undergraduate.
 
-**Definition.** A singular simplex in X is any continuous map from a standard simplex into X, with no condition that it be injective or fit a triangulation. So composing it with a continuous map from X to Y always gives a singular simplex in Y (our own).
+**Definition.** A singular simplex in X is any continuous map from a standard simplex into X, with no condition that it be injective or fit a triangulation.
 
 **Problem.** Every continuous map induces homomorphisms on singular homology. The identity induces the identity, and composition induces composition.
 
-**How the definition helps.** Composition with a map commutes with taking faces, so it is a chain map and acts on homology (our own). Composing with the identity, or with two maps in turn, gives the identity and the composite (our own).
+**How the definition helps.** Composing a singular simplex with a continuous map from X to Y always gives a singular simplex in Y (our own). Composition with a map commutes with taking faces, so it is a chain map and acts on homology (our own). Composing with the identity, or with two maps in turn, gives the identity and the composite (our own).
 
 **Paper or page:** [Homomorphism of Chain Complexes induces Homomorphism of Homology](https://proofwiki.org/wiki/Homomorphism_of_Chain_Complexes_induces_Homomorphism_of_Homology). It says: “Then for every n, f induces a morphism”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining relative chains as a quotient makes the exact sequence automatic
 
@@ -188,11 +188,11 @@
 
 *True by definition.* MSC 55N10 (Singular homology and cohomology theory). arXiv math.AT. Level 2: later undergraduate.
 
-**Definition.** For a subspace A of X, the relative singular chain complex C•(X, A) is the quotient C•(X)/C•(A), with boundary induced from X, and its homology is Hₙ(X, A). So 0 → C•(A) → C•(X) → C•(X, A) → 0 is a short exact sequence of chain complexes.
+**Definition.** For a subspace A of X, the relative singular chain complex C•(X, A) is the quotient C•(X)/C•(A), with boundary induced from X. Its homology is the relative homology Hₙ(X, A).
 
 **Problem.** Every pair (X, A) has a natural long exact sequence … → Hₙ(A) → Hₙ(X) → Hₙ(X, A) → Hₙ₋₁(A) → …
 
-**How the definition helps.** The zigzag lemma turns every short exact sequence of chain complexes into a natural long exact homology sequence (our own).
+**How the definition helps.** By definition, 0 → C•(A) → C•(X) → C•(X, A) → 0 is a short exact sequence of chain complexes. The zigzag lemma turns every short exact sequence of chain complexes into a natural long exact homology sequence (our own).
 
 **nLab:** [relative homology](https://ncatlab.org/nlab/show/relative+homology). It says: “The cokernel of this inclusion, hence the quotient C•(X)/C•(A) of C•(X) by the image of C•(A) under the inclusion”
 
@@ -206,15 +206,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N10 (Singular homology and cohomology theory). arXiv math.AT. Level 2: later undergraduate.
 
-**Definition.** The local homology of X at a point x is the relative homology Hₙ(X, X ∖ {x}). It sees only the space near x (our own), because chains that avoid x count as zero.
+**Definition.** The local homology of X at a point x is the relative homology Hₙ(X, X ∖ {x}). In relative homology, chains that avoid x count as zero.
 
 **Problem.** Homeomorphic nonempty open subsets of Euclidean spaces have the same dimension, which local homology detects at any point.
 
-**How the definition helps.** At a point of an open subset of ℝⁿ, excision reduces local homology to a ball, where it is ℤ in degree n and zero elsewhere (our own). A homeomorphism preserves local homology, so it preserves n (our own).
+**How the definition helps.** Chains that avoid x count as zero, so by excision local homology sees only a small ball around x (our own). For a ball in ℝⁿ it is ℤ in degree n and zero in other degrees (our own). A homeomorphism preserves local homology, so it preserves n (our own).
 
 **Wikipedia:** [Excision theorem](https://en.wikipedia.org/wiki/Excision_theorem). It says: “This follows from the excision theorem, the long exact sequence for the pair”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Opposite edge directions turn a surface orientation into a cycle
 
@@ -222,15 +222,15 @@
 
 *True by definition.* MSC 55N10 (Singular homology and cohomology theory), 57K20. arXiv math.AT. Level 2: later undergraduate.
 
-**Definition.** An orientation of a triangulated surface chooses a direction around each triangle so that two triangles sharing an edge run along it in opposite directions. Then the sum of all the oriented triangles has zero boundary (our own).
+**Definition.** An orientation of a triangulated surface chooses a direction around each triangle so that two triangles sharing an edge run along it in opposite directions.
 
 **Problem.** For a connected closed triangulated surface, the second integral homology group is ℤ if the surface is orientable and zero otherwise. Here closed means compact and without boundary.
 
-**How the definition helps.** Compatible orientations make the sum of all triangles a cycle (our own). In any 2-cycle the two triangles at an edge have coefficients of equal size, so by connectedness a nonzero cycle is a multiple of such a sum (our own). There are no 3-chains, so H₂ is the group of 2-cycles (our own).
+**How the definition helps.** With an orientation, each edge appears twice with opposite signs in the boundary of the sum of all triangles, so the sum is a cycle (our own). In any 2-cycle the two triangles at an edge have coefficients of equal size, so by connectedness a nonzero cycle is a multiple of such a sum (our own). There are no 3-chains, so H₂ is the group of 2-cycles (our own).
 
 **Wikipedia:** [Orientability](https://en.wikipedia.org/wiki/Orientability). It says: “neighboring edges are pointing in the opposite direction, then this determines an orientation of the surface.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Small singular chains make excision a quotient identity
 
@@ -238,7 +238,7 @@
 
 *True by definition.* MSC 55N10 (Singular homology and cohomology theory). arXiv math.AT. Level 2: later undergraduate.
 
-**Definition.** For open sets U and V covering X, a singular chain is small if each of its simplices lies in U or in V. Modulo chains in U, a small chain keeps only its simplices in V but not in U ∩ V (our own). Those form exactly a chain of the pair (V, U ∩ V) (our own).
+**Definition.** For open sets U and V covering X, a singular chain is small if each of its simplices lies in U or in V.
 
 **Problem.** Suppose open sets U and V cover X. Then the inclusion of (V, U ∩ V) into (X, U) induces isomorphisms on relative homology.
 
@@ -246,7 +246,7 @@
 
 **Wikipedia:** [Excision theorem](https://en.wikipedia.org/wiki/Excision_theorem). It says: “subdivide the simplices in a relative cycle”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Sliding onto a subspace gives a homotopy equivalence
 
@@ -254,15 +254,15 @@
 
 *Rules out counterexamples.* MSC 55P10 (Homotopy equivalences in algebraic topology), 55Q05. arXiv math.AT. Level 2: later undergraduate.
 
-**Definition.** A strong deformation retraction of X onto a subspace A is a continuous motion that slides every point of X into A while every point of A stays fixed. Its final map is a retraction, a map onto A that fixes A.
+**Definition.** A strong deformation retraction of X onto a subspace A continuously deforms the identity map of X into a map that lands in A. Every point of A stays fixed during the whole deformation. The final map is a retraction, a map from X onto A that fixes A.
 
 **Problem.** Including a strong deformation retract gives a homotopy equivalence, a map with an inverse up to continuous deformation. It induces an isomorphism on fundamental groups at each base point in the subspace.
 
-**How the definition helps.** The retraction after the inclusion is the identity of A, and the inclusion after the retraction moves to the identity of X by the motion (our own). An ordinary retraction is not enough: a circle retracts onto a point but has nontrivial fundamental group (our own). The motion fixes A, so the homotopy is based at each point of A (our own).
+**How the definition helps.** The retraction after the inclusion is the identity of A, and the deformation joins the inclusion after the retraction to the identity of X (our own). An ordinary retraction is not enough: a circle retracts onto a point but has nontrivial fundamental group (our own). The deformation fixes A, so it keeps each base point in A fixed, which gives the isomorphism of fundamental groups (our own).
 
 **nLab:** [deformation retract](https://ncatlab.org/nlab/show/deformation+retract). It says: “Hence a deformation retract is a (left) homotopy equivalence where one of the two homotopies occuring is in fact an identity.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The mapping cylinder replaces any map by an inclusion
 
@@ -270,15 +270,15 @@
 
 *True by definition.* MSC 55P10 (Homotopy equivalences in algebraic topology). arXiv math.AT. Level 2: later undergraduate.
 
-**Definition.** The mapping cylinder of f from X to Y glues the bottom end of X × \[0, 1\] to Y by f. Its top end stays a free copy of X. Sliding each vertical segment down to its bottom retracts the cylinder onto Y (our own).
+**Definition.** The mapping cylinder of f from X to Y glues the bottom end of X × \[0, 1\] to Y by f. Its top end stays a free copy of X.
 
 **Problem.** Every continuous map factors through its mapping cylinder as an inclusion followed by a retraction onto its target.
 
-**How the definition helps.** Including X as the top and then sliding down gives f, so f factors as an inclusion followed by a retraction (our own). The slide fixes Y throughout, so the retraction is a homotopy equivalence (our own).
+**How the definition helps.** Sliding each vertical segment down to its bottom end retracts the cylinder onto Y (our own). Including X as the top and then sliding down gives f, so f factors as an inclusion followed by a retraction (our own). The slide fixes Y throughout, so the retraction is a homotopy equivalence (our own).
 
 **nLab:** [mapping cylinder](https://ncatlab.org/nlab/show/mapping+cylinder). It says: “In particular every continuous function factors as a map into its mapping cylinder followed by a deformation retraction.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A group pushout makes disk attachments impose relations
 
@@ -294,7 +294,7 @@
 
 **nLab:** [van Kampen theorem](https://ncatlab.org/nlab/show/van+Kampen+theorem). It says: “is a pushout square in Grp.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Collapsing a spanning tree makes a graph group free
 
@@ -302,15 +302,15 @@
 
 *True by definition.* MSC 55Q05 (Homotopy groups, general; sets of homotopy classes). arXiv math.AT. Level 2: later undergraduate.
 
-**Definition.** A spanning tree of a connected graph is a connected subgraph without cycles that contains every vertex. It is contractible, and collapsing it to a point leaves a wedge of circles, one for each edge outside the tree (our own).
+**Definition.** A spanning tree of a connected graph is a connected subgraph without cycles that contains every vertex.
 
 **Problem.** A finite connected graph has free fundamental group with one generator per edge outside a spanning tree. For E edges and V vertices its rank is E − V + 1.
 
-**How the definition helps.** Collapsing a contractible subcomplex keeps the homotopy type, and a wedge of circles has free fundamental group with one generator per circle (our own). A tree on V vertices has V − 1 edges, so E − V + 1 edges remain (our own).
+**How the definition helps.** A spanning tree is contractible, and collapsing it to a point leaves a wedge of circles, one for each edge outside the tree (our own). Collapsing a contractible subcomplex keeps the homotopy type, and a wedge of circles has free fundamental group with one generator per circle (our own). A tree on V vertices has V − 1 edges, so E − V + 1 edges remain (our own).
 
 **Wikipedia:** [Fundamental group](https://en.wikipedia.org/wiki/Fundamental_group). It says: “the free product of the individual fundamental groups”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Collapsing one end turns null homotopies into extensions
 
@@ -318,15 +318,15 @@
 
 *True by definition.* MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 55P10. arXiv math.AT. Level 2: later undergraduate.
 
-**Definition.** The cone on X is X × \[0, 1\] with the top end X × {1} collapsed to one point, and its base is X × {0}. A map on the cone is the same as a deformation of its base map that ends at a constant (our own).
+**Definition.** The cone on X is X × \[0, 1\] with the top end X × {1} collapsed to one point, and its base is X × {0}.
 
 **Problem.** A continuous map from a nonempty space deforms to a constant exactly when it extends continuously over the cone. For a sphere, this means it extends over the ball.
 
-**How the definition helps.** Reading the cone's second coordinate as time matches null homotopies with extensions over the cone, and the quotient topology makes both directions continuous (our own). The cone on a sphere is a ball (our own).
+**How the definition helps.** Reading the cone's second coordinate as time matches deformations to a constant with extensions over the cone (our own). The quotient topology makes both directions continuous (our own). The cone on a sphere is a ball (our own).
 
 **nLab:** [cone](https://ncatlab.org/nlab/show/cone). It says: “is the space obtained by taking the X-shaped cylinder X × I, where I may be an interval object, and squashing one end down to a point.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fixing loop endpoints lets concatenation define a group
 
@@ -334,15 +334,15 @@
 
 *Rules out counterexamples.* MSC 55Q05 (Homotopy groups, general; sets of homotopy classes). arXiv math.AT. Level 2: later undergraduate.
 
-**Definition.** A based homotopy of loops at a point x deforms one loop into another while both ends stay at x throughout. So two such deformations can run end to end at every moment, and joining loops respects them (our own).
+**Definition.** A based homotopy of loops at a point x deforms one loop into another while both ends stay at x throughout.
 
 **Problem.** Based homotopy classes of loops form the fundamental group under concatenation, which follows one loop after another.
 
-**How the definition helps.** Fixed ends make concatenation well defined on based classes (our own). With a moving base point, b and aba⁻¹ on a wedge of two circles become equal, yet b·b and aba⁻¹·b do not (our own). The group laws follow by changing speed and cancelling a loop with its reverse (our own).
+**How the definition helps.** Both ends stay at x, so two based homotopies can be joined end to end at every moment, and concatenation is well defined on classes (our own). With a moving base point, b and aba⁻¹ on a wedge of two circles become equal, yet b·b and aba⁻¹·b do not (our own). The group laws follow by changing speed and cancelling a loop with its reverse (our own).
 
 **Paper or page:** [Homotopic Paths Implies Homotopic Composition](https://proofwiki.org/wiki/Homotopic_Paths_Implies_Homotopic_Composition). It says: “Then the concatenated paths f₁ ∗ g₁ and f₂ ∗ g₂ are homotopic.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Groupoids reveal every path component
 
@@ -368,15 +368,15 @@
 
 *True by definition.* MSC 55Q05 (Homotopy groups, general; sets of homotopy classes). arXiv math.AT. Level 2: later undergraduate.
 
-**Definition.** In a topological group, loops at the identity can be multiplied pointwise, (αβ)(t) = α(t)β(t), as well as concatenated. The pointwise product of two concatenations is the concatenation of the pointwise products, and on homotopy classes both operations have the constant class as unit (our own).
+**Definition.** In a topological group, the pointwise product of two loops α and β at the identity is the loop (αβ)(t) = α(t)β(t).
 
 **Problem.** The fundamental group of a topological group at its identity is abelian.
 
-**How the definition helps.** By the Eckmann–Hilton argument, two operations with a common unit that satisfy this interchange law agree and are commutative.
+**How the definition helps.** The pointwise product of two concatenations is the concatenation of the pointwise products (our own). On homotopy classes both operations have the constant class as unit (our own). By the Eckmann–Hilton argument, two operations with a common unit that satisfy this interchange law agree and are commutative.
 
 **nLab:** [Eckmann-Hilton argument](https://ncatlab.org/nlab/show/Eckmann-Hilton+argument). It says: “then the two structures actually coincide and the resulting monoid is commutative.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Van Kampen's theorem works for a set of base points
 
@@ -384,7 +384,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 18B40, 57M05. arXiv math.AT, math.CT. Level 2: later undergraduate.
 
-**Definition.** For a set A of points of X, the fundamental groupoid Π₁(X, A) keeps only the paths that start and end in A, up to homotopy fixing both ends. With points of A in every component, one groupoid can describe a space whose pieces overlap in several components.
+**Definition.** For a set A of points of X, the fundamental groupoid Π₁(X, A) keeps only the paths that start and end in A, up to homotopy fixing both ends.
 
 **Problem.** Suppose X = U ∪ V for open U and V, and A meets every path component of U, V and U ∩ V. Writing G(W) = Π₁(W, A ∩ W), the pushout of G(U) and G(V) over G(U ∩ V) is G(X).
 
@@ -403,11 +403,11 @@
 
 *Rules out counterexamples.* MSC 55R15 (Classification of fiber spaces or bundles in algebraic topology), 57M10. arXiv math.AT, math.GT. Level 2: later undergraduate.
 
-**Definition.** A space X is semi-locally simply connected if each point x has a neighborhood U whose loops at x all shrink to a point in X, possibly leaving U. So small loops act trivially in any action of the fundamental groupoid (our own).
+**Definition.** A space X is semi-locally simply connected if each point x has a neighborhood U whose loops at x all contract in X. The contraction may leave U.
 
-**Problem.** Let X be locally path-connected and semi-locally simply connected. Then covering spaces of X are the same as actions of the fundamental groupoid of X on sets.
+**Problem.** Let X be locally path-connected and semi-locally simply connected. Then covering spaces of X correspond to actions on sets of its fundamental groupoid, whose arrows are paths up to deformation with fixed ends.
 
-**How the definition helps.** Small loops acting trivially is what lets a set with a groupoid action be rebuilt into a covering with evenly covered neighborhoods (our own). The Hawaiian earring fails the condition, since every neighborhood of its wedge point contains a whole essential circle (our own).
+**How the definition helps.** Loops in U at x contract in X, so they act trivially in every action of the fundamental groupoid (our own). This lets a set with such an action be rebuilt into a covering in which U is evenly covered (our own). The Hawaiian earring fails the condition, since every neighborhood of its wedge point contains a whole essential circle (our own).
 
 **nLab:** [semi-locally simply-connected topological space](https://ncatlab.org/nlab/show/semi-locally+simply-connected+topological+space), [fundamental theorem of covering spaces](https://ncatlab.org/nlab/show/fundamental+theorem+of+covering+spaces), [Hawaiian earring space](https://ncatlab.org/nlab/show/Hawaiian+earring+space). It says: “Semi-local simple connectedness is the crucial condition needed to have a good theory of covering spaces”
 
@@ -422,15 +422,15 @@
 
 *True by definition.* MSC 55U10 (Simplicial sets and complexes in algebraic topology). arXiv math.AT. Level 2: later undergraduate.
 
-**Definition.** A simplicial approximation to a continuous map f sends vertices to vertices and extends linearly over each simplex. It must map stars into stars: f sends the open star of each vertex v, the union of open simplices containing v, into the open star of v's image. So for every point, its images under f and the approximation lie in one common simplex.
+**Definition.** A simplicial approximation to a continuous map f sends vertices to vertices and extends linearly over each simplex. The open star of a vertex v is the union of the open simplices that have v as a vertex. The approximation must satisfy the star condition: f sends the open star of each vertex v into the open star of the image of v.
 
 **Problem.** The realization of a simplicial approximation is homotopic to the map it approximates. The homotopy fixes every point where the two maps agree.
 
-**How the definition helps.** Each simplex is convex, so the straight segment between the two images stays inside it. These segments give a continuous deformation that fixes every point where the two maps agree.
+**How the definition helps.** By the star condition, the images of each point under f and under the approximation lie in one common simplex. Each simplex is convex, so the straight segment between the two images stays inside it. These segments give a continuous deformation that fixes every point where the two maps agree.
 
 **nLab:** [simplicial approximation theorem](https://ncatlab.org/nlab/show/simplicial+approximation+theorem). It says: “This makes sense since if f(α) ∈ \|s\|, then \|φ\|(α) ∈ \|s\| and \|s\| is closed under convex combinations.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Alternating face signs make the boundary of a boundary zero
 
@@ -446,7 +446,7 @@
 
 **Wikipedia:** [Simplicial homology](https://en.wikipedia.org/wiki/Simplicial_homology). It says: “we declare that each oriented simplex is equal to the negative of the simplex with the opposite orientation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the Lefschetz number by the diagonal class makes fixed points necessary
 
@@ -454,15 +454,15 @@
 
 *True by definition. Confidence: medium.* MSC 55M20 (Fixed points and coincidences in algebraic topology), 57R19. arXiv math.AT, math.GT. Level 3: graduate.
 
-**Definition.** For a continuous self-map f of a closed oriented manifold M, the Lefschetz number counts with signs where the graph of f meets the diagonal. The graph meets the diagonal only at fixed points (our own). Precisely, pull back the diagonal's Thom class, oriented by first coordinate minus second, along x ↦ (x, f(x)), and evaluate on \[M\] (our own).
+**Definition.** For a continuous self-map f of a closed oriented manifold M, the Lefschetz number counts with signs where the graph of f meets the diagonal. Precisely, the diagonal has a Thom class, a cohomology class of M × M that restricts to zero away from the diagonal (our own). Pull this class back along x ↦ (x, f(x)) and evaluate it on the fundamental class \[M\] (our own).
 
 **Problem.** If a continuous map of a closed oriented manifold to itself has nonzero Lefschetz number, then it has a fixed point.
 
-**How the definition helps.** The Thom class restricts to zero away from the diagonal, so if f has no fixed point the pullback is zero (our own). The Lefschetz trace formula equates this number with the alternating sum of homology traces (our own).
+**How the definition helps.** The graph of f meets the diagonal only at fixed points (our own). The Thom class restricts to zero away from the diagonal, so if f has no fixed point the pullback is zero (our own). The Lefschetz trace formula equates this number with the alternating sum of homology traces (our own).
 
 **Wikipedia:** [Lefschetz fixed-point theorem](https://en.wikipedia.org/wiki/Lefschetz_fixed-point_theorem). It says: “as the alternating sum of traces of maps induced on homologies by f”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Rational traces define the Lefschetz number and give Brouwer's theorem at once
 
@@ -470,11 +470,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55M20 (Fixed points and coincidences in algebraic topology), 55N10. arXiv math.AT. Level 3: graduate.
 
-**Definition.** For a continuous self-map f of a compact triangulable space, the Lefschetz number Λ(f) is the alternating sum of the traces of f on rational homology. In symbols, Λ(f) = ∑ₙ (−1)ⁿ tr(Hₙ(f; ℚ)), a finite sum because the homology vanishes above some degree.
+**Definition.** For a continuous self-map f of a compact triangulable space, the Lefschetz number Λ(f) is the alternating sum of its traces on rational homology. In symbols, Λ(f) = ∑ₙ (−1)ⁿ tr(Hₙ(f; ℚ)), a finite sum because the homology vanishes above some degree.
 
 **Problem.** If Λ(f) is not zero, then f has a fixed point. For the disk all higher homology vanishes, so Λ(f) = 1 for every map, which gives the Brouwer fixed point theorem.
 
-**How the definition helps.** The Lefschetz fixed point theorem turns a nonzero alternating trace into a fixed point (our own). On a disk only H₀ contributes, and every self-map acts there as the identity, giving trace one (our own).
+**How the definition helps.** If f has no fixed point, then on a fine triangulation a simplicial approximation of f moves every simplex off itself (our own). So every trace on simplicial chains is zero, and the Hopf trace formula says chains and homology give the same alternating sum (our own). On a disk only H₀ contributes, and every self-map acts there as the identity, giving trace one (our own).
 
 **Wikipedia:** [Lefschetz fixed-point theorem](https://en.wikipedia.org/wiki/Lefschetz_fixed-point_theorem). It says: “since for compact and triangulable space from some point the homologies are trivial and traces are zeros, this sum is finite and well-defined.”
 
@@ -488,15 +488,15 @@
 
 *True by definition. Confidence: medium.* MSC 55M25 (Degree, winding number), 57R19. arXiv math.AT, math.GT. Level 3: graduate.
 
-**Definition.** Let f be a continuous map between compact connected oriented n-manifolds M and N that sends ∂M into ∂N. Its degree is the integer d with f∗\[M\] = d\[N\] in Hₙ(N, ∂N), for the relative fundamental classes \[M\] and \[N\]. The connecting map sends these classes to the fundamental classes of the boundaries (our own).
+**Definition.** Let f be a continuous map between compact connected oriented n-manifolds M and N that sends ∂M into ∂N. Its degree is the integer d with f∗\[M\] = d\[N\] in Hₙ(N, ∂N), for the relative fundamental classes \[M\] and \[N\].
 
 **Problem.** Suppose that ∂M and ∂N are nonempty and connected. Then f and its restriction ∂M → ∂N have the same degree.
 
-**How the definition helps.** The connecting map commutes with f, so (f\|∂M)∗\[∂M\] = d\[∂N\] (our own). This says that the restriction to the boundary also has degree d (our own).
+**How the definition helps.** The connecting map sends the relative fundamental classes to the fundamental classes of the boundaries (our own). The connecting map commutes with f, so (f\|∂M)∗\[∂M\] = d\[∂N\] (our own). This says that the restriction to the boundary also has degree d (our own).
 
 **Wikipedia:** [Degree of a continuous mapping](https://en.wikipedia.org/wiki/Degree_of_a_continuous_mapping). It says: “The same definition works for compact manifolds with boundary but then f should send the boundary of X to the boundary of Y.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining degree by top homology makes degrees of composites multiply
 
@@ -504,7 +504,7 @@
 
 *True by definition.* MSC 55M25 (Degree, winding number), 57R19. arXiv math.AT, math.GT. Level 3: graduate.
 
-**Definition.** For connected closed oriented n-manifolds X and Y, the degree of a continuous map f from X to Y is the integer d by which f∗ multiplies top homology. In symbols, f∗\[X\] = d\[Y\] for the fundamental classes \[X\] and \[Y\].
+**Definition.** Let X and Y be connected closed oriented n-manifolds, with fundamental classes \[X\] and \[Y\] in top homology. The degree of a continuous map f from X to Y is the integer d with f∗\[X\] = d\[Y\].
 
 **Problem.** For maps f: X → Y and g: Y → Z of such manifolds, deg(g ∘ f) = deg(g) · deg(f).
 
@@ -522,7 +522,7 @@
 
 *True by definition.* MSC 55M25 (Degree, winding number), 57R19. arXiv math.AT, math.GT. Level 3: graduate.
 
-**Definition.** For connected closed oriented n-manifolds X and Y, the degree of a continuous map f from X to Y is the integer d by which f∗ multiplies top homology. In symbols, f∗\[X\] = d\[Y\] for the fundamental classes \[X\] and \[Y\].
+**Definition.** Let X and Y be connected closed oriented n-manifolds, with fundamental classes \[X\] and \[Y\] in top homology. The degree of a continuous map f from X to Y is the integer d with f∗\[X\] = d\[Y\].
 
 **Problem.** Homotopic maps between connected closed oriented manifolds of the same dimension have the same degree.
 
@@ -559,7 +559,7 @@
 
 *True by definition.* MSC 55M25 (Degree, winding number), 47H11. arXiv math.AT, math.FA. Level 3: graduate.
 
-**Definition.** Let Ω ⊂ ℝⁿ be bounded and open, and let f be smooth on a neighborhood of its closure. For a regular value p outside f(∂Ω), deg(f, Ω, p) counts the solutions of f(x) = p in Ω, each with the sign of det Df(x). For other p outside f(∂Ω), use any sufficiently close regular value.
+**Definition.** The degree deg(f, Ω, p) is defined for a bounded open Ω ⊂ ℝⁿ, a map f smooth near its closure, and p outside f(∂Ω). For a regular value p, it counts the solutions of f(x) = p in Ω, each with the sign of det Df(x). For other p, use any sufficiently close regular value.
 
 **Problem.** If deg(f, Ω, p) ≠ 0, then the equation f(x) = p has a solution in Ω.
 
@@ -567,7 +567,7 @@
 
 **Wikipedia:** [Degree of a continuous mapping](https://en.wikipedia.org/wiki/Degree_of_a_continuous_mapping). It says: “If deg(f, Ω̄, p) ≠ 0, then there exists x ∈ Ω such that f(x) = p.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Čech cohomology makes Alexander duality hold for every compact subset
 
@@ -575,11 +575,11 @@
 
 *Rules out counterexamples.* MSC 55N05 (?ech types), 55M05. arXiv math.AT. Level 3: graduate.
 
-**Definition.** Reduced Čech cohomology is the direct limit, over open covers ordered by refinement, of the reduced simplicial cohomology of their nerves. The nerve of a cover has a simplex for each finite family of members with a common point. For a compact subset of a sphere, it equals the limit of the cohomology of the set's open neighborhoods (our own).
+**Definition.** Reduced Čech cohomology is the direct limit, over open covers ordered by refinement, of the reduced simplicial cohomology of their nerves. The nerve of a cover has a simplex for each finite family of members with a common point.
 
 **Problem.** For every compact subset X of the n-sphere, the complement's reduced homology in degree q equals the reduced Čech cohomology of X in degree n − q − 1. No local condition on X is needed.
 
-**How the definition helps.** Alexander duality computes the complement through shrinking neighborhoods of X, and Čech cohomology is the limit of their cohomology (our own). The Warsaw circle splits S² into two components, so its complement has reduced H₀ = ℤ (our own). Its Čech H¹ is ℤ, but its singular H¹ is zero (our own).
+**How the definition helps.** For a compact subset of a sphere, Čech cohomology equals the limit of the cohomology of the set's open neighborhoods (our own). Alexander duality computes the complement through these shrinking neighborhoods, so no local condition is needed (our own). The Warsaw circle splits S² into two components, so its complement has reduced H₀ = ℤ (our own). Its Čech H¹ is ℤ, but its singular H¹ is zero (our own).
 
 **Wikipedia:** [Alexander duality](https://en.wikipedia.org/wiki/Alexander_duality). It says: “Note that we can drop local contractibility as part of the hypothesis if we use reduced Čech cohomology, which is designed to deal with local pathologies.”
 
@@ -601,7 +601,7 @@
 
 **nLab:** [reduced homology](https://ncatlab.org/nlab/show/reduced+homology). It says: “is the chain homology of the augmented chain complex”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cellular chains show that a CW complex without n-cells has zero Hₙ
 
@@ -671,7 +671,7 @@
 
 **Wikipedia:** [Cellular homology](https://en.wikipedia.org/wiki/Cellular_homology). It says: “Cellular homology is a functor from the category of CW complexes with cellular maps”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the Euler characteristic by Betti numbers makes it invariant
 
@@ -687,7 +687,7 @@
 
 **Wikipedia:** [Euler characteristic](https://en.wikipedia.org/wiki/Euler_characteristic). It says: “any convex polyhedron is homeomorphic to the three-dimensional ball, so its surface is homeomorphic (hence homotopy equivalent) to the two-dimensional sphere, which has Euler characteristic 2. This explains why the surface of a convex polyhedron has Euler characteristic 2.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Good pairs make the homology of a quotient equal to relative homology
 
@@ -699,7 +699,7 @@
 
 **Problem.** For a good pair, the reduced homology of the quotient X/A equals the relative homology Hₙ(X, A). With the disk and its boundary sphere, this gives the homology of all spheres by induction.
 
-**How the definition helps.** A neighborhood that slides onto A lets excision identify Hₙ(X, A) with the reduced homology of X/A (our own). In \[0, 1\], the closed set A = {0} ∪ {1/n ∣ n ≥ 1} has no such neighborhood: each contains an interval joining 0 to some 1/n, which cannot slide into the totally disconnected A (our own). Its quotient is the Hawaiian earring, whose first homology is uncountable, while the relative group is countable (our own).
+**How the definition helps.** A neighborhood that slides onto A lets excision identify Hₙ(X, A) with the reduced homology of X/A (our own). In \[0, 1\], the closed set A = {0} ∪ {1/n ∣ n ≥ 1} has no such neighborhood (our own). Each neighborhood contains an interval from 0 to some 1/n, which cannot slide into the totally disconnected A (our own). The quotient \[0, 1\]/A is the Hawaiian earring, whose first homology is uncountable, while the relative group is countable (our own).
 
 **Wikipedia:** [Relative homology](https://en.wikipedia.org/wiki/Relative_homology). It says: “In the case that A is a subspace of X fulfilling the mild regularity condition that there exists a neighborhood of A that has A as a deformation retract, then the group H̃ₙ(X/A) is isomorphic to Hₙ(X,A).”
 
@@ -731,11 +731,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55N10 (Singular homology and cohomology theory). arXiv math.AT. Level 3: graduate.
 
-**Definition.** Reduced singular homology H̃•(X) adds ℤ in degree −1 to the singular chain complex, with each 0-chain sent to the sum of its coefficients. This removes the one ℤ that a point gives in degree zero, so a point has zero reduced homology.
+**Definition.** Reduced singular homology H̃•(X) is the homology of the singular chain complex with ℤ added in degree −1, where each 0-chain maps to the sum of its coefficients. This removes the one ℤ that a point gives in degree zero, so a point has zero reduced homology.
 
 **Problem.** Contractible spaces have zero reduced homology in every degree. A wedge of well-pointed spaces has reduced homology equal to the direct sum of the reduced homologies of its summands.
 
-**How the definition helps.** Homotopy invariance passes this from the point to every contractible space (our own). For well-pointed spaces, whose base point inclusions are cofibrations, the reduced homology wedge theorem gives the direct sum in every degree (our own).
+**How the definition helps.** A point has zero reduced homology, and homotopy invariance passes this to every contractible space (our own). For well-pointed spaces, whose base point inclusions are cofibrations, the reduced homology wedge theorem gives the direct sum in every degree (our own).
 
 **nLab:** [reduced homology](https://ncatlab.org/nlab/show/reduced+homology). It says: “For some applications, though, it is convenient to divide out that contribution such as to have the homology of the point be entirely trivial.”
 
@@ -749,7 +749,7 @@
 
 *True by definition.* MSC 55N15 (Topological K-theory), 81Q10. arXiv math-ph, cond-mat.mes-hall. Level 3: graduate.
 
-**Definition.** A Hermitian matrix H on ℂⁿ ⊕ ℂⁿ has chiral symmetry if S H S⁻¹ = −H for S = diag(1, −1). Then the diagonal blocks of H vanish, the off-diagonal blocks are h and h\*, and H is gapped exactly when h is invertible.
+**Definition.** A Hermitian matrix H on ℂⁿ ⊕ ℂⁿ has chiral symmetry if S H S⁻¹ = −H for S = diag(1, −1), that is, if its diagonal blocks vanish. Its off-diagonal blocks are then h and h\*. The matrix H is gapped if 0 is not an eigenvalue of H.
 
 **Problem.** Gapped chiral Bloch Hamiltonians k ↦ H(k) over the circle are classified, up to gapped chiral deformation, by the winding number of det h(k) around 0. So the phases form ℤ.
 
@@ -757,7 +757,7 @@
 
 **nLab:** [Su-Schrieffer-Heeger model](https://ncatlab.org/nlab/show/Su-Schrieffer-Heeger+model). It says: “has a non-trivial homotopy class and hence describes a topological insulator phase, namely it has Hopf degree ("winding number") equal to ±1 (depending on conventions)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining reduced K-theory as a kernel makes it a direct summand
 
@@ -773,7 +773,7 @@
 
 **nLab:** [topological K-theory](https://ncatlab.org/nlab/show/topological+K-theory). It says: “The kernel of this map is called the reduced K-theory group”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining Â through the KO orientation makes it even in dimensions 8k+4
 
@@ -819,11 +819,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 55N15 (Topological K-theory), 55R50. arXiv math.KT, math.AT. Level 3: graduate.
 
-**Definition.** Topological K-theory K(X) of a compact Hausdorff space X is the Grothendieck group of isomorphism classes of vector bundles under direct sum, whose elements are formal differences \[E\] − \[F\]. Over such a base every bundle F has a complement G with F ⊕ G trivial (our own), so any negative term can be traded for a trivial one.
+**Definition.** The topological K-theory K(X) of a compact Hausdorff space X is the Grothendieck group of vector bundles on X under direct sum. Its elements are formal differences \[E\] − \[F\] of isomorphism classes of bundles.
 
 **Problem.** For a compact Hausdorff space X, every element of K(X) is a formal difference \[E\] − \[trivial bundle\]. Two bundles have the same class in K(X) exactly when they are stably equivalent, that is, isomorphic after adding the same trivial bundle to each.
 
-**How the definition helps.** Adding the complement G to both terms turns \[E\] − \[F\] into \[E ⊕ G\] − \[trivial\] (our own). Equality in the group completion means isomorphism after adding a common bundle, and that bundle's complement makes the added bundle trivial (our own). On the noncompact discrete space ℕ, a bundle with fibre rank n at n has no complement, so the statement fails (our own).
+**How the definition helps.** Over a compact Hausdorff base every bundle F has a complement G with F ⊕ G trivial (our own). Adding G to both terms turns \[E\] − \[F\] into \[E ⊕ G\] − \[trivial\] (our own). Equality in the Grothendieck group means isomorphism after adding a common bundle, and that bundle's complement makes the added bundle trivial (our own). On the noncompact discrete space ℕ, a bundle with fibre rank n at n has no complement, so the statement fails (our own).
 
 **nLab:** [topological K-theory](https://ncatlab.org/nlab/show/topological+K-theory). It says: “For the most part below we will invoke the assumption that the base topological space X is a compact Hausdorff space. Because then the following statement holds, which is crucial in some places:”
 
@@ -845,7 +845,7 @@
 
 **nLab:** [topological K-theory](https://ncatlab.org/nlab/show/topological+K-theory). It says: “by homotopy classes of continuous functions into the classifying spaces BO × ℤ and BU × ℤ, respectively”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Representing reduced K-theory by based maps makes it split over wedges
 
@@ -861,7 +861,7 @@
 
 **nLab:** [topological K-theory](https://ncatlab.org/nlab/show/topological+K-theory). It says: “Then there is an isomorphism K̃(X ∨ Y) ≃ K̃(X) ⊕ K̃(Y)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Flat differential classes are homotopy invariant
 
@@ -869,11 +869,11 @@
 
 *Rules out counterexamples.* MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology), 53C08. arXiv math.AT, math.DG. Level 3: graduate.
 
-**Definition.** A differential cohomology class x has a curvature R(x), a closed differential form. For a smooth homotopy H from f₀ to f₁, the difference f₁\*x − f₀\*x comes from the integral of H\*R(x) along the interval (our own). The class is flat when R(x) = 0.
+**Definition.** A differential cohomology class x on a smooth manifold refines an integral cohomology class by a closed differential form R(x), called its curvature. The class is flat when R(x) = 0.
 
 **Problem.** Smoothly homotopic maps give the same pullback on flat differential classes. They can give different pullbacks on classes with nonzero curvature.
 
-**How the definition helps.** For a flat class that integral is zero, so the two pullbacks agree (our own). In degree one, classes are smooth functions to ℝ/ℤ, with curvature their derivative (our own). The function t ↦ t mod ℤ on ℝ is not flat, and its pullbacks along the homotopic constant maps to 0 and to ½ differ (our own).
+**How the definition helps.** For a smooth homotopy H from f₀ to f₁, the difference f₁\*x − f₀\*x comes from the integral of H\*R(x) along the interval (our own). For a flat class that integral is zero, so the two pullbacks agree (our own). In degree one, classes are smooth functions to ℝ/ℤ, with curvature their derivative (our own). The function t ↦ t mod ℤ on ℝ is not flat, and its pullbacks along the homotopic constant maps to 0 and to ½ differ (our own).
 
 **nLab:** [differential cohomology](https://ncatlab.org/nlab/show/differential+cohomology). It says: “(i.e. flat cohomology) is a homotopy invariant functor.”
 
@@ -907,15 +907,15 @@
 
 *True by definition. Confidence: medium.* MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology), 55U35. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A reduced cohomology theory is a graded functor to abelian groups that sends coproducts to products and each cofiber sequence X → Y → Z to a sequence exact in the middle. It has natural suspension isomorphisms Hⁿ(X) ≅ Hⁿ⁺¹(ΣX), and the connecting map is this isomorphism followed by pullback along Z → ΣX.
+**Definition.** A reduced cohomology theory is a graded contravariant functor to abelian groups that sends coproducts to products. It sends each cofiber sequence X → Y → Z to a sequence that is exact in the middle. It has natural suspension isomorphisms Hⁿ(X) ≅ Hⁿ⁺¹(ΣX), and the connecting map is this isomorphism followed by pullback along Z → ΣX.
 
-**Problem.** In a pointed ∞-category with finite colimits, reduced cohomology sends a cofiber sequence to a long exact sequence. The connecting map from the group of X to the next-degree group of Z uses suspension and the map Z → ΣX.
+**Problem.** In a pointed ∞-category with finite colimits, a reduced cohomology theory sends each cofiber sequence X → Y → Z to a long exact sequence. Its connecting map from Hⁿ(X) to Hⁿ⁺¹(Z) is the suspension isomorphism followed by pullback along Z → ΣX.
 
 **How the definition helps.** Each consecutive triple of X → Y → Z → ΣX → ΣY → ⋯ is a cofiber sequence, so middle exactness holds at every term (our own). The suspension isomorphisms turn the maps out of the groups of ΣX into the connecting maps, so the pieces join into one long exact sequence.
 
 **nLab:** [Whitehead-generalized cohomology](https://ncatlab.org/nlab/show/Whitehead-generalized+cohomology). It says: “using that σ is by definition an isomorphism.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The wedge axiom extends uniqueness of cohomology theories to infinite complexes
 
@@ -962,9 +962,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 55P43. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A complex orientation of a homotopy commutative ring spectrum E is a class x ∈ Ẽ²(ℂℙ∞), a universal first Chern class for E (our own), whose restriction to ℂℙ¹ is the suspended unit.
+**Definition.** A complex orientation of a homotopy commutative ring spectrum E is a class x ∈ Ẽ²(ℂℙ∞) whose restriction to ℂℙ¹ is the suspended unit. It serves as a universal first Chern class for E (our own).
 
-**Problem.** For a homotopy commutative ring spectrum E, complex orientations of E correspond bijectively to homotopy ring maps MU → E.
+**Problem.** For a homotopy commutative ring spectrum E, complex orientations of E correspond bijectively to homotopy ring maps MU → E. Here MU is the complex cobordism spectrum.
 
 **How the definition helps.** MU carries a universal orientation, and a ring map MU → E sends it to an orientation of E (our own). Conversely, an orientation gives compatible multiplicative Thom classes, which the universal property of MU assembles into a ring map (our own).
 
@@ -982,9 +982,9 @@
 
 *True by definition. Confidence: medium.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 57R75. arXiv math.AT. Level 3: graduate.
 
-**Definition.** For a CW pair (X, A), oriented bordism in degree n is defined as the stable homotopy group πₙ(MSO ∧ Σ∞(X₊/A₊)), where MSO is the oriented Thom spectrum and the plus signs add base points. Smashing with MSO keeps cofiber sequences (our own).
+**Definition.** For a CW pair (X, A), oriented bordism in degree n is the stable homotopy group πₙ(MSO ∧ Σ∞(X₊/A₊)). Here MSO is the oriented Thom spectrum, and the plus signs add base points.
 
-**Problem.** For a cell complex X and a subcomplex A, oriented bordism has a long exact sequence of the pair.
+**Problem.** For a CW pair (X, A), oriented bordism has a long exact sequence of the pair.
 
 **How the definition helps.** Smashing the cofiber sequence A₊ → X₊ → X₊/A₊ with MSO gives a cofiber sequence of spectra, and its homotopy groups form a long exact sequence (our own). The Pontryagin–Thom theorem identifies this construction with geometric oriented bordism (our own).
 
@@ -1019,15 +1019,15 @@
 
 *Rules out counterexamples.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 55N15. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A ring spectrum E is even if its homotopy groups πₖE vanish for every odd k. It is complex orientable if the unit class on ℂℙ¹ extends to a class in E²(ℂℙ∞), and ℂℙ∞ is built from ℂℙ¹ by adding cells of even dimension only.
+**Definition.** A ring spectrum E is even if its homotopy groups πₖE vanish for every odd k. It is complex orientable if the unit class on ℂℙ¹ extends to a class in E²(ℂℙ∞).
 
 **Problem.** Every even ring spectrum is complex orientable. Real K-theory KO, which has π₁KO = ℤ/2, is not complex orientable.
 
-**How the definition helps.** Extending over a cell of dimension 2m meets an obstruction in π₂ₘ₋₃E, an odd homotopy group, which is zero for even E (our own). Compatible extensions give an orientation on ℂℙ∞ (our own). For KO, the Hopf map that attaches the 4-cell sends the unit to the nonzero element of π₁KO (our own).
+**How the definition helps.** ℂℙ∞ is built from ℂℙ¹ by cells of even dimension, and extending over a cell of dimension 2m meets an obstruction in π₂ₘ₋₃E (our own). This is an odd homotopy group, which is zero for even E (our own). Compatible extensions give an orientation on ℂℙ∞ (our own). For KO, the Hopf map that attaches the 4-cell sends the unit to the nonzero element of π₁KO (our own).
 
 **nLab:** [complex oriented cohomology theory](https://ncatlab.org/nlab/show/complex+oriented+cohomology+theory). It says: “A sufficient condition for this is, evidently, that the reduced E-cohomology of all odd-dimensional spheres vanishes, hence, that the graded E-cohomology ring E• is trivial in odd degrees (an even cohomology theory).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Landweber exactness says when tensoring complex cobordism gives a homology theory
 
@@ -1035,9 +1035,9 @@
 
 *Rules out counterexamples.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 14L05, 55N20. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A graded one-dimensional commutative formal group law F over R is Landweber exact if, for every prime p, multiplication by p on R and by each vᵢ on R/(p, v₁, …, vᵢ₋₁) is injective. Here vᵢ, for i ≥ 1, is the coefficient of xᵖⁱ in the p-series \[p\]F(x).
+**Definition.** A one-dimensional commutative formal group law F over a graded ring R is Landweber exact if certain multiplication maps are injective for every prime p. The maps are multiplication by p on R and by vᵢ on R/(p, v₁, …, vᵢ₋₁) for each i ≥ 1. Here vᵢ is the coefficient of x<sup>(pⁱ)</sup> in the p-series \[p\]F(x), the p-fold formal sum of x.
 
-**Problem.** For Landweber exact F, the functor X ↦ MU∗(X) ⊗<sub>L</sub> R is a generalized homology theory represented by a spectrum. Here L is the Lazard ring acting through F.
+**Problem.** For Landweber exact F, the functor X ↦ MU∗(X) ⊗<sub>L</sub> R is a generalized homology theory represented by a spectrum. Here MU∗ is complex cobordism homology, and L = MU∗(point) is the Lazard ring, which acts on R through F.
 
 **How the definition helps.** Landweber’s exact functor theorem says these injectivity tests make tensoring with R exact on MU-homology, so exact sequences of homology survive (our own). Brown representability then supplies the spectrum (our own). The additive law over ℤ fails, since its v₁ is 0 modulo p (our own).
 
@@ -1073,11 +1073,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 55N20. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A complex orientation of a homotopy commutative ring spectrum E is a class x ∈ Ẽ²(ℂℙ∞) that restricts on ℂℙ¹ to the suspended unit. It acts as a first Chern class, and Ẽ\*(ℂℙ∞ × ℂℙ∞) is then power series in its two copies x₁ and x₂ (our own).
+**Definition.** A complex orientation of a homotopy commutative ring spectrum E is a class x ∈ Ẽ²(ℂℙ∞) that restricts on ℂℙ¹ to the suspended unit. It acts as a first Chern class for E (our own).
 
-**Problem.** Every complex oriented cohomology theory carries a formal group law, from the first Chern class of a tensor product of line bundles. For a homotopy commutative ring spectrum E, complex orientations correspond exactly to ring maps MU → E, so MU is the universal complex oriented theory.
+**Problem.** Every complex oriented cohomology theory carries a formal group law, from the first Chern class of a tensor product of line bundles. For a homotopy commutative ring spectrum E, complex orientations correspond exactly to homotopy ring maps from the complex cobordism spectrum MU to E.
 
-**How the definition helps.** The class of the tensor product of the two universal line bundles is therefore a power series F(x₁, x₂), and the laws of tensor product make it a formal group law (our own). The universal property of MU identifies orientations with homotopy ring maps from MU.
+**How the definition helps.** With an orientation x, E\*(ℂℙ∞ × ℂℙ∞) is the ring of power series in the two copies x₁ and x₂ of x (our own). The class of the tensor product of the two universal line bundles is therefore a power series F(x₁, x₂) (our own). The laws of tensor product make F a formal group law (our own). The universal property of MU identifies orientations with homotopy ring maps from MU, so MU is the universal complex oriented theory.
 
 **nLab:** [complex oriented cohomology theory](https://ncatlab.org/nlab/show/complex+oriented+cohomology+theory), [Milnor-Quillen theorem on MU](https://ncatlab.org/nlab/show/Milnor-Quillen+theorem+on+MU). It says: “For E a homotopy commutative ring spectrum, there is a bijection between complex orientations of E-cohomology and homotopy commutative ring spectrum-homomorphisms MU ⟶ E out of MU.”
 
@@ -1091,11 +1091,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 14L05. arXiv math.AT. Level 3: graduate.
 
-**Definition.** Over a torsion-free ℤ₍ₚ₎-algebra R, a one-dimensional commutative formal group law is p-typical if its logarithm over R ⊗ ℚ uses only powers xᵖⁱ. Cartier’s p-typification turns every such law into an isomorphic p-typical one and fixes p-typical laws (our own).
+**Definition.** Over a torsion-free ℤ₍ₚ₎-algebra R, the logarithm of a one-dimensional commutative formal group law is the power series over R ⊗ ℚ that turns the law into addition. The law is p-typical if its logarithm uses only the powers x<sup>(pⁱ)</sup>.
 
-**Problem.** There is an idempotent ring map ε from MU₍ₚ₎ to itself whose image BP has π\*BP = ℤ₍ₚ₎\[v₁, v₂, …\]. Its formal group law is the universal p-typical one, and MU₍ₚ₎ is a wedge of suspensions of BP.
+**Problem.** The p-local complex cobordism spectrum MU₍ₚ₎ has an idempotent ring map ε whose image BP has π\*BP = ℤ₍ₚ₎\[v₁, v₂, …\]. The formal group law of BP is the universal p-typical one, and MU₍ₚ₎ is a wedge of suspensions of BP.
 
-**How the definition helps.** So p-typification is an idempotent on the universal law, and Quillen realized it as an idempotent ring map ε of MU₍ₚ₎ (our own). Quillen’s splitting theorem then gives BP its polynomial coefficients, its universal p-typical law and the wedge decomposition (our own).
+**How the definition helps.** Cartier’s p-typification turns every such law into an isomorphic p-typical one and fixes p-typical laws (our own). So p-typification is an idempotent on the universal law, and Quillen realized it as an idempotent ring map ε of MU₍ₚ₎ (our own). Quillen’s splitting theorem then gives BP its polynomial coefficients, its universal p-typical law and the wedge decomposition (our own).
 
 **nLab:** [Brown-Peterson spectrum](https://ncatlab.org/nlab/show/Brown-Peterson+spectrum). It says: “BP is related to p-typical formal groups as MU is to formal groups.”
 
@@ -1112,11 +1112,11 @@
 
 *True by definition. Confidence: medium.* MSC 55N30 (Sheaf cohomology in algebraic topology), 14B15. arXiv math.AT, math.AG. Level 3: graduate.
 
-**Definition.** For a sheaf F of abelian groups on X and closed Z ⊆ X, Γ<sub>Z</sub>(X, F) consists of the sections that vanish on X ∖ Z, and its right derived functors are cohomology with support in Z. Such a section is the same as a section over any open U ⊇ Z that vanishes off Z, since it glues with zero on X ∖ Z.
+**Definition.** For a sheaf F of abelian groups on X and a closed Z ⊆ X, Γ<sub>Z</sub>(X, F) is the group of sections of F that vanish on X ∖ Z. Cohomology with support in Z is the family of right derived functors of Γ<sub>Z</sub>(X, −).
 
 **Problem.** For every open U containing Z, restriction induces an isomorphism on cohomology with support in Z for every sheaf of abelian groups on X.
 
-**How the definition helps.** So Γ<sub>Z</sub>(X, −) and Γ<sub>Z</sub>(U, −) are the same functor up to restriction. Restriction to an open set keeps injective sheaves injective, so one injective resolution computes both derived functors (our own summary).
+**How the definition helps.** A section over an open U ⊇ Z that vanishes off Z glues with zero on X ∖ Z to a section over X. So Γ<sub>Z</sub>(X, −) and Γ<sub>Z</sub>(U, −) are the same functor up to restriction. Restriction to an open set keeps injective sheaves injective, so one injective resolution computes both derived functors (our own summary).
 
 **Wikipedia:** [Sheaf cohomology](https://en.wikipedia.org/wiki/Sheaf_cohomology). It says: “(So cohomology with support in a closed subset Y only depends on the behavior of the space X and the sheaf E near Y.)”
 
@@ -1130,15 +1130,15 @@
 
 *True by definition.* MSC 55N30 (Sheaf cohomology in algebraic topology), 14P10. arXiv math.AT. Level 3: graduate.
 
-**Definition.** For a locally compact semialgebraic set, one built from finitely many polynomial equations and inequalities, χ<sub>c</sub> is the alternating sum of dimensions of its compactly supported cohomology over ℚ. Compact supports put an open subset U, its closed complement Z and the whole set X into one long exact sequence (our own).
+**Definition.** The compactly supported Euler characteristic χ<sub>c</sub> of a locally compact semialgebraic set is the alternating sum of the dimensions of its compactly supported cohomology over ℚ. A semialgebraic set is one built from finitely many polynomial equations and inequalities.
 
 **Problem.** Let U be an open semialgebraic subset of X with complement Z. Then the compactly supported Euler characteristic of X is the sum of those of U and Z.
 
-**How the definition helps.** Alternating sums of dimensions add along a long exact sequence of finite-dimensional groups (our own). Semialgebraic finiteness makes the groups finite-dimensional and zero outside finitely many degrees (our own).
+**How the definition helps.** Compact supports put an open subset U, its closed complement Z and the whole set X into one long exact sequence (our own). Alternating sums of dimensions add along a long exact sequence of finite-dimensional groups (our own). Semialgebraic finiteness makes the groups finite-dimensional and zero outside finitely many degrees (our own).
 
 **Wikipedia:** [Euler characteristic](https://en.wikipedia.org/wiki/Euler_characteristic), [Euler calculus](https://en.wikipedia.org/wiki/Euler_calculus). It says: “if X is a locally compact space, and one uses Euler characteristics with compact supports, no assumptions on M or N are needed.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the exceptional inverse image as an adjoint makes Poincaré duality formal
 
@@ -1167,9 +1167,9 @@
 
 *Rules out counterexamples.* MSC 55N30 (Sheaf cohomology in algebraic topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate.
 
-**Definition.** Let f be a continuous map between locally compact Hausdorff spaces. On an open V, f₍!₎F consists of the sections over f⁻¹(V) whose support maps properly to V, so its stalk at y is the compactly supported sections on the fibre f⁻¹(y).
+**Definition.** Let f : X → Y be a continuous map between locally compact Hausdorff spaces, and let F be a sheaf on X. The direct image with proper supports f₍!₎F has, on an open V ⊆ Y, the sections over f⁻¹(V) whose support maps properly to V. Its stalk at y is the group of compactly supported sections on the fibre f⁻¹(y).
 
-**Problem.** Take a cartesian square of locally compact Hausdorff spaces. For any map f, the base change map g⁻¹Rf₍!₎F → Rf′₍!₎g′⁻¹F is an isomorphism.
+**Problem.** Take a cartesian square of locally compact Hausdorff spaces, in which f′ and g′ are the base changes of f and g. For direct images with proper supports, the base change map g⁻¹Rf₍!₎F → Rf′₍!₎g′⁻¹F is an isomorphism for every f.
 
 **How the definition helps.** Proper support stays proper after base change, and the stalk sees only the fibre, so the proper base change argument needs no hypothesis on f (our own summary). The plain direct image fails: for the inclusion f of ℂ ∖ {0} into ℂ, f∗ℤ has stalk ℤ at 0, though the fibre over 0 is empty. Extension by zero has stalk 0 there, which matches the empty fibre.
 
@@ -1206,11 +1206,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N30 (Sheaf cohomology in algebraic topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate.
 
-**Definition.** Let p map X to a point and let p⁽!⁾ be the right adjoint of compactly supported cohomology. The dualizing complex is ω(X) = p⁽!⁾k, and the Verdier dual of F is D(F) = RHom(F, ω(X)). Because right adjoints compose, f⁽!⁾ω(Y) ≅ ω(X) for every map f : X → Y (our own).
+**Definition.** Let p map X to a point and let p⁽!⁾ be the right adjoint of compactly supported cohomology Rp₍!₎. The dualizing complex is ω(X) = p⁽!⁾k, and the Verdier dual of F is D(F) = RHom(F, ω(X)).
 
 **Problem.** For a continuous map f between finite-dimensional locally compact Hausdorff spaces, D<sub>Y</sub>(Rf₍!₎F) ≅ Rf∗D<sub>X</sub>(F) for complexes F of sheaves of k-vector spaces in Verdier duality.
 
-**How the definition helps.** Local Verdier duality identifies D<sub>Y</sub>(Rf₍!₎F) with Rf∗RHom(F, f⁽!⁾ω(Y)) (our own). Substituting f⁽!⁾ω(Y) ≅ ω(X) gives Rf∗D<sub>X</sub>(F) (our own).
+**How the definition helps.** Right adjoints compose, so the right adjoint f⁽!⁾ of Rf₍!₎ satisfies f⁽!⁾ω(Y) ≅ ω(X) for every map f : X → Y (our own). Local Verdier duality identifies D<sub>Y</sub>(Rf₍!₎F) with Rf∗RHom(F, f⁽!⁾ω(Y)) (our own). Substituting f⁽!⁾ω(Y) ≅ ω(X) gives Rf∗D<sub>X</sub>(F) (our own).
 
 **Wikipedia:** [Verdier duality](https://en.wikipedia.org/wiki/Verdier_duality). It says: “(Intertwining of functors f∗ and f₍!₎). If f is a continuous map from X to Y, then there is an isomorphism D(Rf₍!₎(ℱ)) ≅ Rf∗D(ℱ).”
 
@@ -1306,7 +1306,7 @@
 
 *Rules out counterexamples.* MSC 55N30 (Sheaf cohomology in algebraic topology), 55N10. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A space is weakly locally contractible when every neighbourhood U of a point contains a smaller neighbourhood V whose inclusion into U is homotopic to a constant map. So, locally, singular cochains see only constant coefficients, as the constant sheaf does (our own).
+**Definition.** A space is weakly locally contractible when every neighbourhood U of a point contains a smaller neighbourhood V whose inclusion into U is homotopic to a constant map.
 
 **Problem.** For every paracompact Hausdorff weakly locally contractible space and abelian group A, constant-sheaf cohomology agrees with singular cohomology with coefficients in A.
 
@@ -1344,11 +1344,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N30 (Sheaf cohomology in algebraic topology), 58A12. arXiv math.AT, math.DG. Level 3: graduate.
 
-**Definition.** A sheaf on a paracompact Hausdorff space is soft when every section over a closed subset extends to the whole space. Soft sheaves have no higher cohomology, and smooth partitions of unity make the sheaf Ωʲ of smooth j-forms on a manifold soft.
+**Definition.** A sheaf on a paracompact Hausdorff space is soft when every section over a closed subset extends to the whole space.
 
 **Problem.** For a smooth manifold X, the sheaf cohomology Hʲ(X, ℝ) is isomorphic to de Rham cohomology, the cohomology of the complex of global smooth forms.
 
-**How the definition helps.** The Poincaré lemma, which says closed forms are locally exact, makes 0 → ℝ → Ω⁰ → Ω¹ → ⋯ a soft resolution of ℝ. A soft resolution computes sheaf cohomology from global sections, and here those form the de Rham complex.
+**How the definition helps.** Soft sheaves have no higher cohomology, and smooth partitions of unity make each sheaf Ωʲ of smooth j-forms on a manifold soft. The Poincaré lemma, which says closed forms are locally exact, makes 0 → ℝ → Ω⁰ → Ω¹ → ⋯ a soft resolution of ℝ. A soft resolution computes sheaf cohomology from global sections, and here those form the de Rham complex.
 
 **nLab:** [soft sheaf](https://ncatlab.org/nlab/show/soft+sheaf). It says: “A sheaf F of sets (or of abelian groups) over a paracompact Hausdorff space X is soft if for any closed subset V⊂X, every section of F over V can be extended to the whole X.”
 
@@ -1364,11 +1364,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N30 (Sheaf cohomology in algebraic topology), 54C10. arXiv math.AT, math.AG. Level 3: graduate.
 
-**Definition.** A continuous map f : X → Y is proper when it is closed, has quasi-compact fibres, and is separated: two distinct points of one fibre have disjoint neighbourhoods in X. Closedness makes the sets f⁻¹(W), for neighbourhoods W of y, cofinal among neighbourhoods of the fibre f⁻¹(y) (our own).
+**Definition.** A continuous map f : X → Y is proper when it is closed, has quasi-compact fibres and is separated. Separated means that two distinct points of one fibre have disjoint neighbourhoods in X.
 
 **Problem.** For a proper map f, a sheaf F on X and a point y of Y, the stalk of Rⁱf∗F at y is Hⁱ(f⁻¹(y), F). Hence higher direct images commute with every base change Y′ → Y.
 
-**How the definition helps.** So the stalk of Rⁱf∗F at y is the limit of cohomology over neighbourhoods of the fibre (our own). For a quasi-compact fibre with separated points, that limit is the cohomology of the fibre itself (our own). Properness survives base change and the fibres stay the same, so base change follows.
+**How the definition helps.** Closedness makes the sets f⁻¹(W), for neighbourhoods W of y, cofinal among neighbourhoods of the fibre f⁻¹(y) (our own). So the stalk of Rⁱf∗F at y is the limit of cohomology over neighbourhoods of the fibre (our own). For a quasi-compact fibre with separated points, that limit is the cohomology of the fibre itself (our own). Properness survives base change and the fibres stay the same, so base change follows.
 
 **Wikipedia:** [Base change theorems](https://en.wikipedia.org/wiki/Base_change_theorems). It says: “the base change map g\* Rʳf∗ℱ → Rʳf′∗g′\*ℱ is an isomorphism.”
 
@@ -1443,11 +1443,11 @@
 
 *Rules out counterexamples.* MSC 55N30 (Sheaf cohomology in algebraic topology), 55M05. arXiv math.AT. Level 3: graduate.
 
-**Definition.** For an n-manifold X without boundary and a field k, the orientation sheaf o has stalk Hₙ(X, X ∖ {x}; k) at x, the local orientations at x. It is locally isomorphic to the constant sheaf k, and o shifted by n is the dualizing complex of X (our own).
+**Definition.** For an n-manifold X without boundary and a field k, the orientation sheaf o has stalk Hₙ(X, X ∖ {x}; k) at x, the local orientations at x. It is locally isomorphic to the constant sheaf k.
 
 **Problem.** For any n-manifold X without boundary and field k, Hʲ(X,o) is dual to compactly supported cohomology in degree n − j.
 
-**How the definition helps.** Verdier duality pairs cohomology with coefficients in the dualizing complex against compactly supported cohomology, so no orientation is needed. Without the twist it fails on ℝP² over ℚ: H²(ℝP²; ℚ) = 0, but compactly supported H⁰ is ℚ (our own example). With the twist, H²(ℝP², o) ≅ ℚ, as duality requires.
+**How the definition helps.** The sheaf o shifted by n is the dualizing complex of X (our own). Verdier duality pairs cohomology with coefficients in the dualizing complex against compactly supported cohomology, so no orientation is needed. Without the twist it fails on ℝP² over ℚ: H²(ℝP²; ℚ) = 0, but compactly supported H⁰ is ℚ (our own example). With the twist, H²(ℝP², o) ≅ ℚ, as duality requires.
 
 **Wikipedia:** [Sheaf cohomology](https://en.wikipedia.org/wiki/Sheaf_cohomology). It says: “For any manifold X and field k, there is a sheaf o<sub>X</sub> on X, the orientation sheaf, which is locally (but perhaps not globally) isomorphic to the constant sheaf k.”
 
@@ -1461,7 +1461,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N31 (Persistent homology and applications, topological data analysis). arXiv math.AT. Level 3: graduate.
 
-**Definition.** Persistence modules V and W are ε-interleaved if there are natural maps V(t) → W(t + ε) and W(t) → V(t + ε) whose composites are the structure maps from t to t + 2ε. Interleaving distance is the infimum of such ε. Bottleneck distance is the infimum of ε for which a matching of the barcodes moves matched endpoints by at most ε and leaves unmatched only intervals of length at most 2ε.
+**Definition.** Persistence modules V and W are ε-interleaved if natural maps V(t) → W(t + ε) and W(t) → V(t + ε) compose to the structure maps from t to t + 2ε. Interleaving distance is the infimum of such ε, and bottleneck distance is the infimum of ε for which the barcodes have an ε-matching. An ε-matching moves matched endpoints by at most ε and leaves unmatched only intervals of length at most 2ε.
 
 **Problem.** For real-indexed pointwise finite-dimensional persistence modules over a field, interleaving distance equals bottleneck distance between their barcodes.
 
@@ -1481,7 +1481,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N31 (Persistent homology and applications, topological data analysis), 16G20. arXiv math.AT, math.RT. Level 3: graduate.
 
-**Definition.** A persistence module on S ⊆ ℝ is a functor from the ordered set S to vector spaces over a fixed field, and it is pointwise finite-dimensional if every value is finite-dimensional. An interval module is the field on one nonempty interval of S and zero elsewhere, with identity maps inside the interval.
+**Definition.** A persistence module on S ⊆ ℝ is a functor from the ordered set S to vector spaces over a fixed field. It is pointwise finite-dimensional if every value is finite-dimensional. An interval module is the field on one nonempty interval of S and zero elsewhere, with identity maps inside the interval.
 
 **Problem.** Every pointwise finite-dimensional persistence module over a subset of the real line is a direct sum of interval modules. The multiset of intervals, called the barcode, is unique.
 
@@ -1500,9 +1500,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55N33 (Intersection homology and cohomology in algebraic topology), 14F43, 14F08. arXiv math.AT, math.AG. Level 3: graduate.
 
-**Definition.** On a stratified PL pseudomanifold, a perversity p gives an integer p(k) for each singular codimension k. An intersection i-chain meets each codimension-k stratum in dimension at most i − k + p(k), and its boundary obeys the same bound with i − 1 in place of i.
+**Definition.** On a stratified PL pseudomanifold, a perversity p gives an integer p(k) for each singular codimension k. Intersection homology is the homology of the i-chains that meet each codimension-k stratum in dimension at most i − k + p(k). The boundary of such a chain must obey the same bound with i − 1 in place of i.
 
-**Problem.** On a compact oriented n-dimensional PL pseudomanifold without boundary, field-valued intersection homology pairs complementary degrees perfectly for complementary traditional perversities. On a compact pure-dimensional complex variety, middle perversity is self-complementary on a complex stratification, giving Poincaré duality even when ordinary cohomology lacks it.
+**Problem.** On a compact oriented n-dimensional PL pseudomanifold without boundary, intersection homology over a field pairs degrees i and n − i perfectly for complementary perversities p and q. On a compact complex variety of pure dimension, the middle perversity is its own complement, which gives Poincaré duality.
 
 **How the definition helps.** Complementary perversities satisfy p(k) + q(k) = k − 2, which matches the two incidence bounds in the Goresky–MacPherson duality theorem (our own). Complex strata have even real codimension, where the two middle perversities agree, so middle perversity is its own complement (our own).
 
@@ -1519,7 +1519,7 @@
 
 *True by definition.* MSC 55N35 (Other homology theories in algebraic topology), 55P57. arXiv math.AT. Level 3: graduate.
 
-**Definition.** On a locally compact Hausdorff space, a locally finite singular chain is a possibly infinite formal sum of simplices in which each compact set meets only finitely many simplices with nonzero coefficient. The boundary is taken term by term, and the homology of these chains is Borel–Moore homology.
+**Definition.** On a locally compact Hausdorff space, a locally finite singular chain is a formal sum of singular simplices that may be infinite. Each compact set must meet only finitely many simplices with nonzero coefficient. The boundary is taken term by term, and the homology of these chains is Borel–Moore homology.
 
 **Problem.** A continuous proper map induces a pushforward on Borel–Moore homology in the locally finite chain model. Proper means that every compact set has compact inverse image.
 
@@ -1539,7 +1539,7 @@
 
 **Definition.** An ordinary homology theory assigns graded abelian groups functorially to pairs of spaces, with natural boundary maps. It satisfies the Eilenberg–Steenrod axioms: homotopy invariance, exactness for pairs, excision, additivity and dimension, so any proof from the axioms holds in every such theory.
 
-**Problem.** Every ordinary homology theory gives Mayer–Vietoris for open covers by two sets and computes sphere homology from its coefficient group. With nonzero coefficients, Sⁿ⁻¹ cannot retract from Dⁿ for n ≥ 1, giving Brouwer’s fixed point theorem.
+**Problem.** Every ordinary homology theory gives Mayer–Vietoris for open covers by two sets and computes sphere homology from its coefficient group. With nonzero coefficients, the disk Dⁿ has no retraction onto Sⁿ⁻¹ for n ≥ 1, which gives Brouwer’s fixed point theorem.
 
 **How the definition helps.** Excision and exactness give Mayer–Vietoris, and covering a sphere by two contractible caps shifts reduced homology down to the equator (our own). Induction then gives H̃ₙ₋₁(Sⁿ⁻¹) ≠ 0 with nonzero coefficients, while H̃ₙ₋₁(Dⁿ) = 0, so no retraction Dⁿ → Sⁿ⁻¹ exists (our own). A fixed-point-free map of the disk would give such a retraction by radial projection (our own).
 
@@ -1555,7 +1555,7 @@
 
 *True by definition.* MSC 55N45 (Products and intersections in homology and cohomology), 57N65. arXiv math.AT, math.GT. Level 3: graduate.
 
-**Definition.** For a closed oriented 2n-manifold M, the intersection form pairs integral classes a,b ∈ Hⁿ(M) by evaluating a ⌣ b on \[M\].
+**Definition.** For a closed oriented 2n-manifold M, the intersection form pairs integral classes a, b ∈ Hⁿ(M) by evaluating the cup product a ⌣ b on the fundamental class \[M\].
 
 **Problem.** The intersection form is symmetric when n is even and skew-symmetric when n is odd.
 
@@ -1563,7 +1563,7 @@
 
 **Wikipedia:** [Intersection theory](https://en.wikipedia.org/wiki/Intersection_theory). It says: “by the evaluation of the cup product on the fundamental class”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lax monoidal homology turns space multiplication into a ring
 
@@ -1581,7 +1581,7 @@
 
 **Wikipedia:** [Pontryagin product](https://en.wikipedia.org/wiki/Pontryagin_product). It says: “is a product on the homology of a topological space induced by a product on the topological space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Equivariant formality makes fixed points carry all the Betti numbers
 
@@ -1593,11 +1593,11 @@
 
 **Problem.** For an equivariantly formal torus action on a compact manifold, the total rational Betti number of the fixed point set equals that of M. Compact Hamiltonian torus actions are equivariantly formal, so this holds for them.
 
-**How the definition helps.** By localization, equivariant cohomology has module rank equal to the total Betti number of the fixed set; freeness makes it that of M (our own). Freeness excludes the circle rotating one factor of the 2-torus, which has no fixed points (our own). Its equivariant cohomology is that of the quotient circle, a torsion module (our own).
+**How the definition helps.** By localization, the rank of equivariant cohomology over H(BT) is the total Betti number of the fixed point set (our own). Freeness makes that rank the total Betti number of M (our own). Freeness excludes the circle rotating one factor of the 2-torus, which has no fixed points (our own). Its equivariant cohomology is that of the quotient circle, a torsion module (our own).
 
 **Paper or page:** [Equivariant formality in complex-oriented theories](https://arxiv.org/abs/2405.05821). It says: “Let (M,ω) be a compact symplectic manifold equipped with a Hamiltonian G-action. Then M is equivariantly formal over any ℚ-algebra R.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Grading by representations gives equivariant suspension isomorphisms
 
@@ -1623,11 +1623,11 @@
 
 *True by definition.* MSC 55N91 (Equivariant homology and cohomology in algebraic topology), 57S15. arXiv math.AT, math.DG. Level 3: graduate.
 
-**Definition.** The equivariant Euler class e<sub>T</sub>(TM) of a torus action on M is the Euler class of the tangent bundle on the homotopy quotient. It restricts to the ordinary Euler class, whose integral is χ(M). At an isolated fixed point p, it restricts to e<sub>T</sub>(T<sub>pM</sub>), the product of the weights at p.
+**Definition.** The equivariant Euler class e<sub>T</sub>(TM) of a torus T acting on a manifold M is the Euler class of the bundle that TM induces on the homotopy quotient. At a fixed point p it restricts to e<sub>T</sub>(T<sub>pM</sub>), the product of the weights of T on T<sub>pM</sub>.
 
 **Problem.** If a torus acts on a compact oriented even-dimensional manifold M with only isolated fixed points, then χ(M) is the number of fixed points.
 
-**How the definition helps.** Apply the localization formula to α = e<sub>T</sub>(TM). At each fixed point p the normal bundle is T<sub>pM</sub>, so the contribution is e<sub>T</sub>(T<sub>pM</sub>)/e<sub>T</sub>(T<sub>pM</sub>) = 1 (our own). The left side is the number ∫<sub>M</sub> e<sub>T</sub>(TM), which is χ(M) by Gauss–Bonnet–Hopf. The usual proof instead applies the Poincaré–Hopf theorem to a generating vector field; here the work went into the localization theorem (our own).
+**How the definition helps.** The localization formula says that ∫<sub>M</sub> α = Σ<sub>p</sub> α\|<sub>p</sub> / e<sub>T</sub>(T<sub>pM</sub>) for an equivariant class α, when the fixed points p are isolated. Apply it to α = e<sub>T</sub>(TM): each fixed point contributes e<sub>T</sub>(T<sub>pM</sub>)/e<sub>T</sub>(T<sub>pM</sub>) = 1 (our own). The left side is the number ∫<sub>M</sub> e<sub>T</sub>(TM), which is χ(M) by Gauss–Bonnet–Hopf. The usual proof instead applies the Poincaré–Hopf theorem to a generating vector field; here the work went into the localization theorem (our own).
 
 **Wikipedia:** [Localization formula for equivariant cohomology](https://en.wikipedia.org/wiki/Localization_formula_for_equivariant_cohomology). It says: “where the sum runs over all connected components F of the set Mᵀ of fixed points”
 
@@ -1649,7 +1649,7 @@
 
 **nLab:** [Borel equivariant cohomology](https://ncatlab.org/nlab/show/Borel+equivariant+cohomology). It says: “For X a space and G a group acting on it, then the Borel equivariant cohomology of X is the cohomology of the homotopy quotient X//G.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Viewing equivariant cohomology as a module makes localization to fixed points statable
 
@@ -1701,7 +1701,7 @@
 
 **nLab:** [Hurewicz cofibration](https://ncatlab.org/nlab/show/Hurewicz+cofibration). It says: “to yield a retract that exhibits the cofibration property of Y × i.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weak Hausdorff spaces make every Hurewicz cofibration closed
 
@@ -1713,7 +1713,7 @@
 
 **Problem.** In compactly generated weak Hausdorff spaces, the image of every Hurewicz cofibration is closed. So the retraction and NDR-pair characterizations, proved for closed inclusions, apply to every cofibration.
 
-**How the definition helps.** The closed-image theorem holds in compactly generated weak Hausdorff spaces, so the closed-inclusion criteria apply to every cofibration. The condition is needed: the point inclusion into the indiscrete two-point space is a cofibration with nonclosed image (our own).
+**How the definition helps.** A cofibration A → X makes X × {0} ∪ A × \[0,1\] a retract of X × \[0,1\] (our own). A retract of a compactly generated weak Hausdorff space is closed, so its slice at height 1, the image of A, is closed (our own). So the closed-inclusion criteria apply to every cofibration. The condition is needed: the point inclusion into the indiscrete two-point space is a cofibration with nonclosed image (our own).
 
 **nLab:** [Hurewicz cofibration](https://ncatlab.org/nlab/show/Hurewicz+cofibration). It says: “In the category of weakly Hausdorff compactly generated spaces, the image i(A) of a Hurewicz cofibration is always closed.”
 
@@ -1768,7 +1768,7 @@
 
 **Problem.** Atiyah duality identifies the S-dual of Σ∞₊X for a closed smooth manifold X with the Thom spectrum of its stable normal bundle. The trace of the identity on Σ∞₊X equals the Euler characteristic of X.
 
-**How the definition helps.** Atiyah duality identifies the dual of Σ∞₊X with the Thom spectrum of the stable normal bundle (our own). The stable Lefschetz trace formula evaluates the trace of the identity as the Euler characteristic (our own).
+**How the definition helps.** The definition needs only the smash product, so a dual and the trace of the identity make sense for every spectrum that has a dual. Atiyah duality embeds X in a sphere and identifies the dual of Σ∞₊X with the Thom spectrum of the stable normal bundle (our own). The trace of the identity is then a map from the sphere spectrum to itself, and the Lefschetz trace formula gives its degree as the Euler characteristic of X (our own).
 
 **nLab:** [Spanier-Whitehead duality](https://ncatlab.org/nlab/show/Spanier-Whitehead+duality). It says: “Using this one shows that the trace on the identity on Σ<sup>∞</sup>₊X -- its categorical dimension -- is the Euler characteristic of X.”
 
@@ -1785,13 +1785,13 @@
 
 **Definition.** For a discrete group G, the conjugation groupoid has the elements g of G as objects and an arrow h from g to hgh⁻¹ for each h, composed by multiplying labels. It is the groupoid of functors from ℤ to G and their natural isomorphisms, which models free loops in BG (our own).
 
-**Problem.** The free loop space of BG, the space of all maps from the circle to BG, has one component for each conjugacy class of G. The component of g is homotopy equivalent to BC(g). Here the centralizer C(g) is the subgroup of elements that commute with g.
+**Problem.** The free loop space of BG, the space of all maps from the circle to BG, has one component for each conjugacy class of G. The component of g is homotopy equivalent to BC(g), where the centralizer C(g) is the subgroup of elements that commute with g.
 
 **How the definition helps.** Its connected components are the conjugacy classes, and the arrows from g to itself form the centralizer C(g) (our own). A connected groupoid is equivalent to the automorphism group of one object, so each component has classifying space BC(g) (our own).
 
 **nLab:** [free loop space of classifying space](https://ncatlab.org/nlab/show/free+loop+space+of+classifying+space). It says: “This shows that the hom-groupoid is the action groupoid of the conjugation action”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining cofibers as homotopy pushouts makes the second cofiber a suspension
 
@@ -1799,11 +1799,11 @@
 
 *True by definition.* MSC 55P40 (Suspensions), 55P05. arXiv math.AT. Level 3: graduate.
 
-**Definition.** For a map f : X → Y of pointed spaces, the homotopy cofiber C(f) is the homotopy pushout of Y ← X → ∗; concretely, attach the cone on X to Y along f. Two homotopy pushout squares placed side by side form a homotopy pushout (our own).
+**Definition.** For a map f : X → Y of pointed spaces, the homotopy cofiber C(f) is the homotopy pushout of Y ← X → ∗. Concretely, attach the cone on X to Y along f.
 
 **Problem.** Let X and Y be well-pointed, meaning that the inclusion of the base point is a cofibration. Then the homotopy cofiber of the inclusion Y → C(f) is homotopy equivalent to the reduced suspension ΣX.
 
-**How the definition helps.** Pasting the square for C(f) with the square for the cofiber of Y → C(f) gives a homotopy pushout of ∗ ← X → ∗ (our own). That pointed homotopy pushout is the reduced suspension ΣX.
+**How the definition helps.** Two homotopy pushout squares placed side by side form a homotopy pushout (our own). Pasting the square for C(f) with the square for the cofiber of Y → C(f) gives a homotopy pushout of ∗ ← X → ∗ (our own). That pointed homotopy pushout is the reduced suspension ΣX.
 
 **nLab:** [mapping cone](https://ncatlab.org/nlab/show/mapping+cone). It says: “to the terminal object is the suspension object”
 
@@ -1821,7 +1821,7 @@
 
 **Problem.** Let h be a contravariant functor from the stable homotopy category to abelian groups. If h turns wedges into products and cofiber sequences into exact sequences, then h(X) ≅ \[X, E\] for some spectrum E.
 
-**How the definition helps.** Brown's proof builds the representing spectrum E by attaching cells infinitely often, so it needs infinite spectra and arbitrary wedges (our own). The Spanier–Whitehead category lacks these wedges, and the nLab notes that the theorem fails there.
+**How the definition helps.** Brown's proof builds the representing spectrum E by attaching cells infinitely often, so it needs infinite spectra and arbitrary wedges (our own). The Spanier–Whitehead category lacks these wedges, and the theorem fails there.
 
 **nLab:** [Spanier-Whitehead category](https://ncatlab.org/nlab/show/Spanier-Whitehead+category). It says: “As a consequence, in particular a Brown representability theorem does not hold in the SW-category.”
 
@@ -1839,13 +1839,13 @@
 
 **Definition.** A spectrum X is dualizable when it has a dual DX, with maps DX ∧ X → S and S → X ∧ DX for the sphere spectrum S that satisfy the two triangle identities. It is compact when maps out of it, \[X, −\], turn every wedge of spectra into the direct sum of the groups.
 
-**Problem.** A spectrum is dualizable exactly when it is compact, and both conditions hold exactly for the finite spectra. So finiteness, which depends on a cell structure, becomes a property of the object in the stable homotopy category.
+**Problem.** A spectrum is dualizable exactly when it is compact, and exactly when it is finite. A finite spectrum is a desuspension of the suspension spectrum of a finite CW complex.
 
 **How the definition helps.** Duality turns maps out of X into smashing with DX, which commutes with wedges, so dualizable spectra are compact (our own). Finite spectra are dualizable, because the sphere is and duals survive cofibre sequences and retracts (our own). A compact spectrum is a retract of a finite stage of its cell filtration, and such a retract is finite (our own).
 
 **nLab:** [dualizable object](https://ncatlab.org/nlab/show/dualizable+object). It says: “a spectrum is dualizable in the stable homotopy category with its smash product precisely if it is a finite spectrum.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### For orthogonal spectra, naive stable homotopy groups detect stable equivalences
 
@@ -1853,9 +1853,9 @@
 
 *Rules out counterexamples.* MSC 55P42 (Stable homotopy theory, spectra), 55Q10. arXiv math.AT. Level 3: graduate.
 
-**Definition.** An orthogonal spectrum is a sequence of based spaces Xₙ with structure maps Xₙ ∧ Sᵐ → Xₙ₊ₘ, where each Xₙ has a continuous action of the orthogonal group O(n), not only of a discrete symmetric group. The structure maps are O(n) × O(m)-equivariant for the block-sum action, respect iteration, and are the identity for m = 0.
+**Definition.** An orthogonal spectrum is a sequence of based spaces Xₙ with structure maps Xₙ ∧ Sᵐ → Xₙ₊ₘ. Each Xₙ has a continuous action of the orthogonal group O(n), not only of a discrete symmetric group. The structure maps are O(n) × O(m)-equivariant for the block-sum action, respect iteration, and are the identity for m = 0.
 
-**Problem.** A map of orthogonal spectra is a stable equivalence exactly when it is an isomorphism on the naive stable homotopy groups πₙ(X) = colimₖ πₖ₊ₙ(Xₖ).
+**Problem.** A map of orthogonal spectra is a stable equivalence exactly when it is an isomorphism on the naive stable homotopy groups πₙ(X) = colimₖ πₖ₊ₙ(Xₖ). A stable equivalence is a map that becomes an isomorphism in the stable homotopy category.
 
 **How the definition helps.** The quotients O(q)/O(q − n) are Stiefel manifolds that become highly connected as q grows, and this makes the naive groups detect stable equivalences (our own). For symmetric spectra the matching quotients of symmetric groups are discrete (our own). There the map λ from F₁S¹ to F₀S⁰ is a stable equivalence that the naive groups miss (our own).
 
@@ -1872,11 +1872,11 @@
 
 *True by definition.* MSC 55P42 (Stable homotopy theory, spectra), 55P25, 55M05. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A Spanier–Whitehead dual of a spectrum A is a spectrum D with maps D ∧ A → S and S → A ∧ D for the sphere spectrum S that satisfy the two triangle identities. For a compact neighbourhood retract X in Sⁿ, the reduced spectrum of Sⁿ ∖ X, shifted by n − 1, is a dual of that of X (our own).
+**Definition.** A Spanier–Whitehead dual of a spectrum A is a spectrum D with maps D ∧ A → S and S → A ∧ D that satisfy the two triangle identities. Here S is the sphere spectrum.
 
 **Problem.** Let X be a proper, nonempty compact neighbourhood retract in the sphere Sⁿ. Then H̃ᵢ(Sⁿ ∖ X) ≅ H̃ⁿ⁻ⁱ⁻¹(X) for reduced homology and cohomology (Alexander duality).
 
-**How the definition helps.** Homology with coefficients in a spectrum turns into cohomology of its dual, so applying the integral Eilenberg–MacLane spectrum gives Alexander duality. The shift n − 1 produces the complementary degree n − i − 1 (our own).
+**How the definition helps.** For a compact neighbourhood retract X in Sⁿ, the suspension spectrum of Sⁿ ∖ X, desuspended n − 1 times, is a dual of that of X (our own). Homology with coefficients in a spectrum turns into cohomology of its dual, so applying the integral Eilenberg–MacLane spectrum gives Alexander duality. The shift n − 1 produces the complementary degree n − i − 1 (our own).
 
 **Wikipedia:** [Spanier–Whitehead duality](https://en.wikipedia.org/wiki/Spanier%E2%80%93Whitehead_duality). It says: “Taking homology and cohomology with respect to an Eilenberg–MacLane spectrum recovers Alexander duality formally.”
 
@@ -1892,7 +1892,7 @@
 
 **Definition.** A homotopy commutative ring spectrum E is flat when E∗E = π∗(E ∧ E) is a flat module over E∗ = π∗E. Then E∗(E ∧ X) ≅ E∗E ⊗ E∗X over E∗, and this gives each E∗X a coaction of E∗E (our own).
 
-**Problem.** Suppose E is flat and E∗X is projective over E∗. Then (E∗, E∗E) is a Hopf algebroid. The E-Adams spectral sequence for maps X → Y has E₂-term given by comodule Ext from E∗X to E∗Y.
+**Problem.** For a flat E, the pair (E∗, E∗E) is a Hopf algebroid. If also E∗X is projective over E∗, the E-Adams spectral sequence for maps X → Y has E₂-term given by comodule Ext from E∗X to E∗Y.
 
 **How the definition helps.** Flatness turns iterated E-homology into iterated tensor products, so (E∗, E∗E) is a Hopf algebroid and each E∗X is a comodule (our own). When E∗X is projective over E∗, the Adams cobar complex computes comodule Ext from E∗X to E∗Y (our own).
 
@@ -2018,11 +2018,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55P60 (Localization and completion in homotopy theory). arXiv math.AT. Level 3: graduate.
 
-**Definition.** Fix a set T of primes; a nilpotent group is T-local when x ↦ x<sup>q</sup> is a bijection for every prime q outside T. A connected space is nilpotent when π₁ is nilpotent and acts nilpotently on each higher πₙ, so its Postnikov tower refines into layers with abelian fibres (our own).
+**Definition.** Fix a set T of primes. A nilpotent group is T-local when x ↦ x<sup>q</sup> is a bijection for every prime q outside T. A connected space is nilpotent when π₁ is nilpotent and acts nilpotently on each higher πₙ.
 
 **Problem.** For a nilpotent CW space, three conditions agree: being local for homology equivalences with ℤ localized at T, having T-local homotopy groups, and having T-local integral homology groups. Every such space has a localization, unique up to homotopy, that localizes its homotopy and homology groups.
 
-**How the definition helps.** Nilpotence lets one localize the space one abelian layer at a time, and the three tests agree layer by layer (our own explanation). Sullivan's nilpotent localization theorem makes this precise and builds the localization. Outside nilpotent spaces these definitions can differ, as the nLab notes.
+**How the definition helps.** The Postnikov tower of a nilpotent space refines into layers with abelian fibres (our own). So one can localize the space one abelian layer at a time, and the three tests agree layer by layer (our own explanation). Sullivan's nilpotent localization theorem makes this precise and builds the localization. Outside nilpotent spaces these definitions can differ.
 
 **nLab:** [localization of a space](https://ncatlab.org/nlab/show/localization+of+a+space), [nilpotent topological space](https://ncatlab.org/nlab/show/nilpotent+topological+space). It says: “For non-nilpotent spaces, there are multiple inequivalent definitions of localization”
 
@@ -2055,7 +2055,7 @@
 
 *Rules out counterexamples.* MSC 55P60 (Localization and completion in homotopy theory), 55P42. arXiv math.AT. Level 3: graduate.
 
-**Definition.** Fix a spectrum E. A map f is an E-equivalence when it is an isomorphism on E-homology, and a spectrum X is E-local when every E-equivalence f induces a bijection \[f, X\] on homotopy classes of maps into X.
+**Definition.** Fix a spectrum E. A map f is an E-equivalence when it is an isomorphism on E-homology. A spectrum X is E-local when every E-equivalence f induces a bijection \[f, X\] on homotopy classes of maps into X.
 
 **Problem.** An E-equivalence between two E-local spectra is an equivalence. Hence the E-localization X → LX, the universal map from X to an E-local spectrum, is unique up to unique equivalence.
 
@@ -2094,9 +2094,9 @@
 
 **Definition.** A connected space X is nilpotent when π₁X is a nilpotent group and acts nilpotently on each higher πₙX, so the action is trivial on the quotients of some finite filtration of πₙX. It has finite rational type when its rational homology is finite-dimensional in each degree.
 
-**Problem.** For nilpotent spaces of finite rational type, piecewise polynomial forms identify rational homotopy types contravariantly with the corresponding finite-type minimal Sullivan algebras up to isomorphism.
+**Problem.** For nilpotent spaces of finite rational type, rational homotopy types correspond to finite-type minimal Sullivan algebras up to isomorphism. A minimal Sullivan algebra is a free graded-commutative differential algebra over ℚ whose differential has no linear part.
 
-**How the definition helps.** Nilpotence excludes classifying spaces of nontrivial acyclic groups, whose rational cohomology agrees with that of a point (our own explanation). Such groups are perfect, so their lower central series never reaches the identity (our own explanation). Sullivan's classification theorem then gives the equivalence on the stated class.
+**How the definition helps.** Nilpotence excludes classifying spaces of nontrivial acyclic groups, whose rational cohomology agrees with that of a point (our own explanation). Such groups are perfect, so their lower central series never reaches the identity (our own explanation). Sullivan's classification theorem, through piecewise polynomial forms, then gives the correspondence on the stated class.
 
 **nLab:** [rational homotopy theory](https://ncatlab.org/nlab/show/rational+homotopy+theory), [nilpotent topological space](https://ncatlab.org/nlab/show/nilpotent+topological+space). It says: “But by Hurewicz theorem asking that all spaces be simply connected precisely makes all "acyclic spaces" be contractible.”
 
@@ -2116,7 +2116,7 @@
 
 **Problem.** Brown representability says that every Brown functor is representable: F is \[−, Y\], the homotopy classes of maps into some space Y. In particular, a spectrum represents every additive reduced generalized cohomology theory.
 
-**How the definition helps.** Brown's cell-by-cell construction of Y works on connected pointed CW complexes, and the nLab notes that the theorem fails for pointed non-connected or for unpointed spaces. Freyd and Heller's nonsplitting example concerns the unpointed homotopy category (our own clarification). Applying the theorem in each degree of a reduced cohomology theory gives spaces linked by loop equivalences, a spectrum (our own explanation).
+**How the definition helps.** Brown builds Y cell by cell: the wedge condition handles each batch of cells, and the pushout condition glues them on (our own explanation). The construction needs connected pointed CW complexes, and the theorem fails for pointed non-connected or for unpointed spaces. Applying the theorem in each degree of a reduced cohomology theory gives spaces linked by loop equivalences, a spectrum (our own explanation).
 
 **nLab:** [Brown representability theorem](https://ncatlab.org/nlab/show/Brown+representability+theorem). It says: “In particular, there is no Brown representability theorem for functors from the homotopy category of pointed not-necessarily-connected spaces to pointed sets, or for functors from the homotopy category of unpointed spaces to sets.”
 
@@ -2212,7 +2212,7 @@
 
 **nLab:** [stabilization](https://ncatlab.org/nlab/show/stabilization). It says: “Under mild conditions, notably when C is a presentable (∞,1)-category, this functor has a left adjoint”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining Whitehead products by attaching maps makes them obstructions to extension
 
@@ -2228,7 +2228,7 @@
 
 **nLab:** [Whitehead product](https://ncatlab.org/nlab/show/Whitehead+product). It says: “as the result of a cell attachment to the wedge sum”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cup-product Hopf invariants scale by d² under degree-d target maps
 
@@ -2350,7 +2350,7 @@
 
 **Problem.** The homotopy kernel of ker(f) → A is equivalent to ΩB. Iteration gives the long fiber sequence … → ΩA → ΩB → ker(f) → A → B.
 
-**How the definition helps.** Pasting the two pullback squares shows that the kernel of ker(f) → A is \* ×<sub>B</sub> \*, which is ΩB by definition. An ordinary kernel of a kernel is trivial, but a homotopy pullback of the point along itself gives loops. The nLab notes that the loops come out reversed.
+**How the definition helps.** Pasting the two pullback squares shows that the kernel of ker(f) → A is \* ×<sub>B</sub> \*, which is ΩB by definition. An ordinary kernel of a kernel is trivial, but a homotopy pullback of the point along itself gives loops.
 
 **nLab:** [fiber sequence](https://ncatlab.org/nlab/show/fiber+sequence). It says: “in contrast to the ordinary kernel of a kernel, which is necessarily trivial, the homotopy kernel of a homotopy kernel is typically far from trivial, but is a loop space object.”
 
@@ -2372,7 +2372,7 @@
 
 **Wikipedia:** [Homotopy fiber](https://en.wikipedia.org/wiki/Homotopy_fiber). It says: “their homotopy fibers are homotopy equivalent.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Numerable bundles let the classification theorems work over every base space
 
@@ -2398,15 +2398,15 @@
 
 *True by definition.* MSC 55R15 (Classification of fiber spaces or bundles in algebraic topology), 55R40, 55P20. arXiv math.AT. Level 3: graduate.
 
-**Definition.** The universal first Chern class is the generator of H²(BU(1); ℤ) with value −1 on ℂP¹ for the tautological line, and as a map BU(1) → K(ℤ,2) it is a weak equivalence. The first Chern class of a line bundle is the pullback of this class along a classifying map.
+**Definition.** The universal first Chern class c₁ is the generator of H²(BU(1); ℤ) that takes the value −1 on ℂP¹ for the tautological line bundle. Here BU(1) is the classifying space of complex line bundles. The first Chern class of a line bundle is the pullback of c₁ along a classifying map.
 
 **Problem.** For a CW complex X, the first Chern class is a bijection from isomorphism classes of complex line bundles on X to H²(X, ℤ).
 
-**How the definition helps.** Line bundles on X are maps X → BU(1) up to homotopy, and classes in H²(X; ℤ) are maps X → K(ℤ,2), so composing with the equivalence c₁ is a bijection (our own proof). The work lies in building both classifying spaces and showing that c₁ is an equivalence.
+**How the definition helps.** As a map BU(1) → K(ℤ,2), the class c₁ is a weak equivalence. Line bundles on X are maps X → BU(1) up to homotopy, and classes in H²(X; ℤ) are maps X → K(ℤ,2) up to homotopy. So composing with c₁ is a bijection (our own proof). The work lies in building both classifying spaces and showing that c₁ is an equivalence.
 
 **nLab:** [first Chern class](https://ncatlab.org/nlab/show/first+Chern+class). It says: “As a universal characteristic class, the first Chern class is the weak homotopy equivalence c₁ : BU(1) ≃→ K(ℤ,2).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining Thom spaces by compactification turns exterior sums into smash products
 
@@ -2422,7 +2422,7 @@
 
 **nLab:** [Thom space](https://ncatlab.org/nlab/show/Thom+space). It says: “For X a compact topological space, Th(V) is a model for the one-point compactification of the total space V.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Naturality identifies characteristic classes with classes on the classifying space
 
@@ -2456,7 +2456,7 @@
 
 **nLab:** [valence bundle](https://ncatlab.org/nlab/show/valence+bundle). It says: “If the chemical potential of the electrons lies in a gap between two such electronic energy bands, then this Hilbert space bundle has a well-defined sub-bundle of Bloch states with energy below the chemical potential.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Represented cohomology classifies operations by classes on Eilenberg–MacLane spaces
 
@@ -2464,11 +2464,11 @@
 
 *True by definition.* MSC 55S05 (Primary cohomology operations in algebraic topology), 55P20. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A cohomology operation is a natural map from one cohomology functor to another. Here degree n cohomology with coefficients π is represented: it is homotopy classes of maps to K(π,n), the space whose only homotopy group is π in degree n.
+**Definition.** A cohomology operation is a natural map from one cohomology functor to another. The Eilenberg–MacLane space K(π,n) is a space whose only nonzero homotopy group is π in degree n. On CW complexes, degree n cohomology with coefficients π is the set of homotopy classes of maps to K(π,n).
 
-**Problem.** Let π and G be abelian groups and let n and q be positive. On CW complexes, natural operations from degree n with coefficients π to degree q with coefficients G correspond to degree q classes on K(π,n).
+**Problem.** Let π and G be abelian groups and let n and q be positive. On CW complexes, natural operations from degree n with coefficients π to degree q with coefficients G correspond to the elements of H<sup>q</sup>(K(π,n); G).
 
-**How the definition helps.** This is the Yoneda lemma: a natural operation is fixed by its value on the universal class, the identity map of K(π,n). Every input class is a pullback of the universal class, so naturality sends it to the pullback of that value, and any degree q class on K(π,n) defines an operation this way.
+**How the definition helps.** This is the Yoneda lemma: a natural operation is fixed by its value on the universal class, the identity map of K(π,n). Every input class is a pullback of the universal class, so naturality sends it to the pullback of that value. Conversely, any class in H<sup>q</sup>(K(π,n); G) defines an operation by pullback.
 
 **nLab:** [cohomology operation](https://ncatlab.org/nlab/show/cohomology+operation). It says: “by the Yoneda lemma, (non-abelian/unstable) cohomology operations are in natural bijection with homotopy classes of maps between classifying spaces.”
 
@@ -2484,7 +2484,7 @@
 
 *True by definition.* MSC 55S05 (Primary cohomology operations in algebraic topology), 55P20. arXiv math.AT. Level 3: graduate.
 
-**Definition.** For abelian G and m &gt; 0, let K(G,m) be a connected CW complex whose only nonzero homotopy group is πₘ ≅ G. On CW complexes X, homotopy classes of maps X → K(G,m) are the classes in Hᵐ(X;G), and the identity map of K(G,m) gives the universal class ι.
+**Definition.** An Eilenberg–MacLane space K(G,m), for abelian G and m &gt; 0, is a connected CW complex whose only nonzero homotopy group is πₘ ≅ G. On CW complexes X, homotopy classes of maps X → K(G,m) are the classes in Hᵐ(X;G). The identity map of K(G,m) gives the universal class ι.
 
 **Problem.** For abelian G and H, natural operations Hᵐ(−;G) → Hⁿ(−;H) on CW complexes correspond to classes in Hⁿ(K(G,m);H). The correspondence sends Θ to Θ(ι), where ι is the universal degree-m class.
 
@@ -2503,11 +2503,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55S10 (Steenrod algebra), 55P20. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A finite sequence I of positive integers is admissible when each term is at least twice the next. Its excess is the first term minus the sum of the others, and the empty sequence stands for the identity, with excess zero. By instability, Sqᴵ(ιₙ) is zero when the excess exceeds n and a square when it equals n (our own).
+**Definition.** A finite sequence I of positive integers is admissible when each term is at least twice the next. Its excess is the first term minus the sum of the others. Sqᴵ is the composite of the Steenrod squares with these exponents in order, and the empty sequence gives the identity, with excess zero.
 
-**Problem.** For n ≥ 1, let ιₙ be the fundamental mod 2 class on K(ℤ/2,n). Its mod 2 cohomology is polynomial on Sqᴵ(ιₙ) for admissible I of excess less than n.
+**Problem.** For n ≥ 1, let ιₙ be the fundamental mod 2 class on K(ℤ/2,n). The mod 2 cohomology of K(ℤ/2,n) is the polynomial ring on the classes Sqᴵ(ιₙ) for admissible I of excess less than n.
 
-**How the definition helps.** Instability removes the composites of excess above n and makes those of excess n into squares (our own explanation). Serre's spectral sequence computation shows that the remaining admissible composites, including ιₙ itself, are free polynomial generators.
+**How the definition helps.** A square Sqⁱ is zero on classes of degree below i and is the cup square on classes of degree i (our own). So Sqᴵ(ιₙ) is zero when the excess of I exceeds n and is a square when it equals n (our own explanation). Serre's spectral sequence computation shows that the remaining admissible composites, including ιₙ itself, are free polynomial generators.
 
 **Wikipedia:** [Steenrod algebra](https://en.wikipedia.org/wiki/Steenrod_algebra). It says: “where I is an admissible sequence, form a basis (the Serre–Cartan basis) for the mod 2 Steenrod algebra, called the admissible basis.”
 
@@ -2521,7 +2521,7 @@
 
 *True by definition.* MSC 55S10 (Steenrod algebra), 55S05. arXiv math.AT. Level 3: graduate.
 
-**Definition.** For a degree-n mod 2 class a on X, Steenrod's equivariant square restricted along the diagonal gives a total power P(a) in H\*(ℝP∞ × X) = H\*(X)\[x\], with x of degree 1. Define Sqⁱ(a) as the coefficient of xⁿ⁻ⁱ in P(a), so Sqⁱ(a) = 0 when n − i is negative.
+**Definition.** Let a be a mod 2 cohomology class of degree n on a space X. Steenrod's equivariant square, restricted along the diagonal, gives its total power P(a) in H\*(ℝP∞ × X) = H\*(X)\[x\], with x of degree 1. The Steenrod square Sqⁱ(a) is the coefficient of xⁿ⁻ⁱ in P(a), so Sqⁱ(a) = 0 when i &gt; n.
 
 **Problem.** The squares defined this way satisfy the Cartan formula: Sqᵏ(a ∪ b) is the sum of Sqⁱ(a) ∪ Sqʲ(b) over i + j = k. They also satisfy Sqⁱ(a) = 0 for i &gt; n and Sqⁿ(a) = a ∪ a.
 
@@ -2529,7 +2529,7 @@
 
 **nLab:** [power operation](https://ncatlab.org/nlab/show/power+operation). It says: “the second (symmetric) power of a ∈ H(X,ℤ₂) is an element in H•(ℝP∞ × X, ℤ₂) ≃ H•(X,ℤ₂)\[x\] and the coefficients of this polynomial in x are the Steenrod operations on a.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the coproduct by Cartan's formula makes the dual Steenrod algebra commutative
 
@@ -2537,7 +2537,7 @@
 
 *True by definition.* MSC 55S10 (Steenrod algebra), 16T05. arXiv math.AT. Level 3: graduate.
 
-**Definition.** The mod 2 Steenrod algebra A has the Cartan coproduct, the algebra map that sends each Sqᵏ to the symmetric sum of Sqⁱ ⊗ Sqʲ over i + j = k. The dual Steenrod algebra takes its product from the dual of this coproduct.
+**Definition.** The Cartan coproduct on the mod 2 Steenrod algebra A is the algebra map ψ: A → A ⊗ A given by the Cartan formula. It sends each generator Sqᵏ to the sum of Sqⁱ ⊗ Sqʲ over i + j = k. The dual Steenrod algebra is the graded dual of A, with product dual to ψ.
 
 **Problem.** The Steenrod algebra is cocommutative, so the dual Steenrod algebra is a commutative algebra. The Steenrod algebra itself is not commutative, since Sq¹Sq² = Sq³ but Sq²Sq¹ is a different basis element.
 
@@ -2555,15 +2555,15 @@
 
 *True by definition.* MSC 55S10 (Steenrod algebra). arXiv math.AT. Level 3: graduate.
 
-**Definition.** The total square Sq(a) = ∑ᵢ Sqⁱ(a) on mod 2 cohomology is a finite sum, because Sqⁱ(a) vanishes when i exceeds the degree of a. The Cartan formula makes Sq a ring map.
+**Definition.** The total square of a mod 2 cohomology class a is Sq(a) = ∑ᵢ Sqⁱ(a), the sum of all its Steenrod squares. The sum is finite, because Sqⁱ(a) vanishes when i exceeds the degree of a.
 
 **Problem.** In H\*(ℝP∞; 𝔽₂) = 𝔽₂\[x\], with x in degree 1, the square Sqⁱ(xⁿ) is the binomial coefficient C(n, i) mod 2 times xⁿ⁺ⁱ.
 
-**How the definition helps.** A ring map is fixed by its value on the generator, and the axioms give Sq(x) = x + x². So Sq(xⁿ) = (x + x²)ⁿ, and the binomial theorem gives Sqⁱ(xⁿ) as the part of degree n + i.
+**How the definition helps.** The Cartan formula says exactly that the total square Sq is a ring map, and a ring map is fixed by its value on the generator. The axioms give Sq(x) = x + x², so Sq(xⁿ) = (x + x²)ⁿ. The binomial theorem gives Sqⁱ(xⁿ) as the part of degree n + i.
 
 **Wikipedia:** [Steenrod algebra](https://en.wikipedia.org/wiki/Steenrod_algebra). It says: “The Cartan relation implies that the total square Sq := Sq⁰ + Sq¹ + Sq² + ⋯ is a ring homomorphism”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Via Sqⁿ, Hopf invariant one forces n to be 2ᵏ
 
@@ -2571,11 +2571,11 @@
 
 *True by definition.* MSC 55S10 (Steenrod algebra), 55Q25. arXiv math.AT. Level 3: graduate.
 
-**Definition.** For n ≥ 2, attach an oriented 2n-cell to Sⁿ along f: S²ⁿ⁻¹ → Sⁿ. The Hopf invariant H(f) is the integer with a ∪ a = H(f)b, where a and b generate the integral cohomology in degrees n and 2n. Modulo 2, a ∪ a is Sqⁿ(a), so H(f) is odd exactly when Sqⁿ is nonzero on the cone.
+**Definition.** For n ≥ 2 and a map f: S²ⁿ⁻¹ → Sⁿ, let C be the space made by attaching a 2n-cell to Sⁿ along f. Let a and b generate the integral cohomology of C in degrees n and 2n. The Hopf invariant H(f) is the integer with a ∪ a = H(f)·b.
 
 **Problem.** For n ≥ 2, an odd Hopf invariant for f: S²ⁿ⁻¹ → Sⁿ forces n to be a power of two.
 
-**How the definition helps.** If n is not a power of two, the Adem relations write Sqⁿ as a sum of composites of smaller positive squares. Each composite passes through a degree strictly between n and 2n, where the cone has no cohomology, so Sqⁿ(a) = 0 and H(f) is even (our own explanation).
+**How the definition helps.** Modulo 2, a ∪ a is Sqⁿ(a), so H(f) is odd exactly when Sqⁿ(a) is nonzero. If n is not a power of two, the Adem relations write Sqⁿ as a sum of composites of smaller positive squares. Each composite passes through a degree strictly between n and 2n, where C has no cohomology, so Sqⁿ(a) = 0 (our own explanation).
 
 **Wikipedia:** [Steenrod algebra](https://en.wikipedia.org/wiki/Steenrod_algebra), [Hopf invariant](https://en.wikipedia.org/wiki/Hopf_invariant). It says: “The proof uses the fact that each Sqᵏ is decomposable for k which is not a power of 2; that is, such an element is a product of squares of strictly smaller degree.”
 
@@ -2590,11 +2590,11 @@
 
 *True by definition.* MSC 55S45 (Postnikov systems, k-invariants), 55P15. arXiv math.AT. Level 3: graduate.
 
-**Definition.** The n-truncation of a space is its universal map to an n-type, a space with no homotopy groups above degree n: every map to an n-type factors through it, uniquely up to homotopy.
+**Definition.** An n-type is a space with no nonzero homotopy groups above degree n. The n-truncation of a space is its universal map to an n-type. That is, every map from the space to an n-type factors through it, uniquely up to homotopy.
 
 **Problem.** Truncating first at one nonnegative degree and then at another is equivalent to truncating once at the lower degree.
 
-**How the definition helps.** If the lower cutoff comes second, test maps into lower types and apply the two universal properties (our own argument). If it comes first, the result already satisfies the higher cutoff, so the second truncation fixes it.
+**How the definition helps.** Let m ≤ n, so every m-type is also an n-type. A map to an m-type then factors through the n-truncation and through its m-truncation, which is the universal property of the m-truncation (our own argument). In the other order, the m-truncation is already an n-type, so the n-truncation does not change it.
 
 **nLab:** [n-truncated object of an (infinity,1)-category](https://ncatlab.org/nlab/show/n-truncated+object+of+an+%28infinity%2C1%29-category). It says: “Under mild conditions there is for each n a universal way to send an arbitrary object A to its n-truncation”
 
@@ -2608,11 +2608,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55T10 (Serre spectral sequences), 55P35. arXiv math.AT. Level 3: graduate.
 
-**Definition.** The path space PX of a pointed space X is the space of paths that start at the base point. Evaluating a path at its end point is a fibration PX → X whose fibre is the loop space ΩX. The space PX is contractible, because each path can be shrunk back along itself.
+**Definition.** The path space PX of a pointed space X is the space of paths that start at the base point. Evaluating a path at its end point is a fibration PX → X whose fibre is the loop space ΩX.
 
 **Problem.** For n ≥ 1 and i ≥ 0, Hᵢ(ΩSⁿ⁺¹;ℤ) ≅ ℤ if n divides i and is zero otherwise.
 
-**How the definition helps.** Contractibility leaves only the degree-zero corner at the limit of the homology Serre spectral sequence. Its two columns force dₙ₊₁ to identify Hⱼ(ΩSⁿ⁺¹) with Hⱼ₊ₙ(ΩSⁿ⁺¹) for every j ≥ 0 (our own explanation). The bottom row starts with ℤ, and degrees strictly between zero and n have no incoming differential.
+**How the definition helps.** The path space is contractible, because each path shrinks back along itself. So the homology Serre spectral sequence of PSⁿ⁺¹ → Sⁿ⁺¹ leaves only the degree-zero corner at its limit. Its two columns force dₙ₊₁ to identify Hⱼ(ΩSⁿ⁺¹) with Hⱼ₊ₙ(ΩSⁿ⁺¹) for every j ≥ 0 (our own explanation). The group H₀(ΩSⁿ⁺¹) is ℤ, and the groups in degrees strictly between zero and n receive no differential, so they vanish.
 
 **Wikipedia:** [Serre spectral sequence](https://en.wikipedia.org/wiki/Serre_spectral_sequence). It says: “However, since the path space is contractible, we know that by the time the sequence gets to E∞, everything becomes 0 except for the group at p = q = 0.”
 
@@ -2626,11 +2626,11 @@
 
 *Rules out counterexamples.* MSC 55T10 (Serre spectral sequences), 55R20. arXiv math.AT. Level 3: graduate.
 
-**Definition.** Let F → E → B be a fibre bundle over a connected base, with coefficients in a field k. The fibre is totally non-homologous to zero when restriction H\*(E; k) → H\*(F; k) is onto, that is, some classes on E restrict on each fibre to a basis of its cohomology.
+**Definition.** Let F → E → B be a fibre bundle over a connected base, with coefficients in a field k. The fibre is totally non-homologous to zero when the restriction H\*(E; k) → H\*(F; k) is onto. That is, some classes on E restrict to a basis of the cohomology of each fibre.
 
-**Problem.** For a fibre bundle over a path-connected CW base, assume restriction onto H\*(F;k) is surjective and each fibre cohomology group is finite-dimensional. For any graded linear section s, the assignment b ⊗ f ↦ p\*(b) ∪ s(f) identifies H\*(B;k) ⊗ H\*(F;k) with H\*(E;k) as H\*(B;k)-modules.
+**Problem.** Let p: E → B be a fibre bundle over a path-connected CW base, with fibre F totally non-homologous to zero and each Hⁿ(F;k) finite-dimensional. For any graded linear section s of the restriction, b ⊗ f ↦ p\*(b) ∪ s(f) identifies H\*(B;k) ⊗ H\*(F;k) with H\*(E;k) as H\*(B;k)-modules.
 
-**How the definition helps.** Classes on E that restrict to a fibre basis are permanent cycles, so by the Leibniz rule every differential vanishes and the spectral sequence collapses (our own summary). The H\*(B)-module structure then solves the extension problem, so H\*(E) is free over H\*(B). The Hopf fibration S¹ → S³ → S² shows the need, because H¹(S³) = 0 cannot map onto H¹(S¹) (our own example).
+**How the definition helps.** Classes on E that restrict to a fibre basis are permanent cycles, so by the Leibniz rule every differential of the Serre spectral sequence vanishes (our own summary). The H\*(B)-module structure then solves the extension problem, so H\*(E) is free over H\*(B). The Hopf fibration S¹ → S³ → S² shows the need, because H¹(S³) = 0 cannot map onto H¹(S¹) (our own example).
 
 **nLab:** [Leray-Hirsch theorem](https://ncatlab.org/nlab/show/Leray-Hirsch+theorem). It says: “The Leray-Hirsch theorem states sufficient fiberwise condition for the ordinary cohomology of the total space of a fiber bundle with coefficients in a commutative ring to be free module over the cohomology ring of the base space.”
 
@@ -2650,7 +2650,7 @@
 
 **Problem.** The integral cohomology ring of complex projective space is H\*(ℂPⁿ; ℤ) = ℤ\[x\]/(xⁿ⁺¹) with x in degree 2. Letting n grow gives H\*(ℂP∞; ℤ) = ℤ\[x\].
 
-**How the definition helps.** Because differentials are derivations, the differential that sends the fibre generator of the circle bundle S¹ → S²ⁿ⁺¹ → ℂPⁿ to x acts as multiplication by x (our own calculation). The sphere has no cohomology in degrees 1 to 2n, so multiplication by x is an isomorphism up to degree 2n, and xⁿ⁺¹ = 0 since ℂPⁿ has dimension 2n. The finite calculations stabilize degreewise for ℂP∞.
+**How the definition helps.** Differentials are derivations, so in the circle bundle S²ⁿ⁺¹ → ℂPⁿ the differential d₂ multiplies by x, its value on the fibre generator (our own calculation). The sphere has no cohomology in degrees 1 to 2n, so multiplication by x is an isomorphism up to degree 2n. Then xⁿ⁺¹ = 0 because ℂPⁿ has dimension 2n. The finite calculations stabilize degreewise for ℂP∞.
 
 **nLab:** [multiplicative spectral sequence](https://ncatlab.org/nlab/show/multiplicative+spectral+sequence). It says: “A spectral sequence is called multiplicative or a spectral ring if there is a bi-graded algebra structure on each page such that the differentials act as graded derivations of total degree 1.”
 
@@ -2666,11 +2666,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55T10 (Serre spectral sequences), 55Q40. arXiv math.AT. Level 3: graduate.
 
-**Definition.** The 3-connected cover of S³ is the homotopy fibre X of a map S³ → K(ℤ,3) that is an isomorphism on π₃, so X keeps the higher homotopy groups of S³ and loses π₃. It fibres over S³ with fibre ΩK(ℤ,3) ≃ ℂP∞.
+**Definition.** The 3-connected cover X of S³ is the homotopy fibre of a map S³ → K(ℤ,3) that is an isomorphism on π₃. Here K(ℤ,3) is a space whose only nonzero homotopy group is ℤ in degree 3 (our own). So X keeps the homotopy groups of S³ above degree 3, loses π₃, and fibres over S³ with fibre ΩK(ℤ,3) ≃ ℂP∞.
 
 **Problem.** The fourth homotopy group of the 3-sphere is π₄(S³) ≅ ℤ/2. With the Hopf fibration S¹ → S³ → S², this also gives π₄(S²) ≅ ℤ/2.
 
-**How the definition helps.** X is 3-connected with π₄(X) = π₄(S³), so Hurewicz turns π₄(S³) into H₄(X) (our own outline). In the Serre sequence of ℂP∞ → X → S³, 3-connectivity forces d₃(a) = ι, so d₃(a²) = 2aι, H⁴(X) = 0 and H⁵(X) ≅ ℤ/2. Universal coefficients give H₄(X) ≅ ℤ/2, and the Hopf fibration identifies π₄(S²) with π₄(S³).
+**How the definition helps.** X is 3-connected with π₄(X) = π₄(S³), so Hurewicz turns π₄(S³) into H₄(X) (our own outline). In the Serre spectral sequence of X → S³, 3-connectivity forces d₃(a) = ι for generators a of H²(ℂP∞) and ι of H³(S³). So d₃(a²) = 2aι, which gives H⁴(X) = 0 and H⁵(X) ≅ ℤ/2, and universal coefficients give H₄(X) ≅ ℤ/2. The Hopf fibration identifies π₄(S²) with π₄(S³).
 
 **Wikipedia:** [Serre spectral sequence](https://en.wikipedia.org/wiki/Serre_spectral_sequence). It says: “But now since we killed off the lower homotopy groups of X (i.e., the groups in degrees less than 4) by using the iterated fibration, we know that H₄(X) = π₄(X) by the Hurewicz theorem”
 
@@ -2684,11 +2684,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55T10 (Serre spectral sequences), 55N25. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A local coefficient system on B assigns an abelian group to each point and an isomorphism to each homotopy class of paths, compatibly with constant paths and concatenation. The fibre cohomology Hᵗ(F) forms one by transport along paths, so it records how loops in the base act on the fibre.
+**Definition.** A local coefficient system on a space B assigns an abelian group to each point and an isomorphism to each homotopy class of paths. The isomorphisms respect constant paths and concatenation. For a fibration over B, the fibre cohomology Hᵗ(F) forms one by transport along paths, so it records how loops in the base act.
 
 **Problem.** Every Serre fibration F → E → B over a path-connected base has a spectral sequence from Hᵖ(B; Hᵗ(F)), with local coefficients, to H\*(E). When π₁(B) acts trivially on H\*(F), for example when B is simply connected, the E₂ term is ordinary cohomology.
 
-**How the definition helps.** The twisted coefficients absorb the action of π₁(B), so the theorem needs no hypothesis on it. Serre's construction filters E by the parts over the skeleta of B, and its first page is the cellular cochain complex of B with these coefficients (our own summary). When the action is trivial, the coefficients are constant and E₂ is ordinary cohomology.
+**How the definition helps.** The local coefficients absorb the action of π₁(B), so the theorem needs no hypothesis on it. Serre's construction filters E by the parts over the skeleta of B, and its first page is the cellular cochains of B with these coefficients (our own summary). When the action is trivial, the coefficients are constant and E₂ is ordinary cohomology.
 
 **nLab:** [Serre spectral sequence](https://ncatlab.org/nlab/show/Serre+spectral+sequence). It says: “such that the canonical group action of the fundamental group π₁(X) on the ordinary cohomology of the fiber F is trivial (for instance if X is a simply connected topological space)”
 
@@ -2704,11 +2704,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55T10 (Serre spectral sequences), 55R20. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A fibration over a path-connected base is orientable over a field K when moving the fibre around any loop in the base acts as the identity on its cohomology over K.
+**Definition.** Moving the fibre of a fibration around a loop in the base gives a map on the cohomology of the fibre. A fibration over a path-connected base is orientable over a field K when every such map on cohomology over K is the identity.
 
-**Problem.** If B is path-connected, the fibration is orientable over K and the homology of B and F is finite-dimensional, then χ(E) = χ(F)·χ(B).
+**Problem.** Let F → E → B be a fibration orientable over K, with B path-connected and the K-homology of B and F finite-dimensional. Then the Euler characteristics over K satisfy χ(E) = χ(F)·χ(B).
 
-**How the definition helps.** Orientability makes E₂ = H\*(B) ⊗ H\*(F), so its Euler characteristic is χ(B)·χ(F). Taking homology does not change the Euler characteristic, so E∞ has the same value (our own summary). E∞ is the associated graded of H\*(E), so χ(E) = χ(B)·χ(F).
+**How the definition helps.** Orientability makes the E₂ page of the Serre spectral sequence H\*(B) ⊗ H\*(F), so its Euler characteristic is χ(B)·χ(F). Taking homology does not change the Euler characteristic, so E∞ has the same value (our own summary). E∞ is the associated graded of H\*(E), so χ(E) = χ(B)·χ(F).
 
 **Wikipedia:** [Euler characteristic](https://en.wikipedia.org/wiki/Euler_characteristic). It says: “If p: E → B is a fibration with fiber F, with the base B path-connected, and the fibration is orientable over a field K, then the Euler characteristic with coefficients in the field K satisfies the product property”
 
@@ -2722,11 +2722,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55T10 (Serre spectral sequences), 55Q40. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A Serre class is a family 𝒞 of abelian groups that contains 0 and is closed under subgroups, quotients and extensions, such as the finite abelian groups. A map is an isomorphism modulo 𝒞 when its kernel and cokernel lie in 𝒞, so groups in 𝒞 count as zero.
+**Definition.** A Serre class is a family 𝒞 of abelian groups that contains 0 and is closed under subgroups, quotients and extensions. The finite abelian groups are an example. A map is an isomorphism modulo 𝒞 when its kernel and cokernel lie in 𝒞, so groups in 𝒞 count as zero.
 
 **Problem.** For i,n ≥ 1 with i ≠ n, πᵢ(Sⁿ) is finite, except that π₄ₖ₋₁(S²ᵏ) is ℤ plus a finite group. For simply connected X and n ≥ 2, finiteness of every πᵢ(X) below n makes the nth Hurewicz map an isomorphism modulo finite groups.
 
-**How the definition helps.** With finite groups counted as zero, the Hurewicz argument goes through while ignoring finite kernels and cokernels (our own explanation). Serre's spectral sequence argument applies this to successive connected covers of spheres. Finite generation and the rational cohomology of K(ℤ,n) then give the exceptional degrees.
+**How the definition helps.** A Serre class is closed under subgroups, quotients and extensions, so every step of the spectral sequence proof of the Hurewicz theorem holds modulo 𝒞 (our own explanation). Serre's spectral sequence argument applies this to successive connected covers of spheres. Finite generation and the rational cohomology of K(ℤ,n) then give the exceptional degrees.
 
 **Wikipedia:** [Homotopy groups of spheres](https://en.wikipedia.org/wiki/Homotopy_groups_of_spheres). It says: “Jean-Pierre Serre showed that homotopy groups of spheres are all finite except for those of the form πₙ(Sⁿ) or π₄ₙ₋₁(S²ⁿ) (for positive n), when the group is the product of the infinite cyclic group with a finite abelian group.”
 
@@ -2740,11 +2740,11 @@
 
 *True by definition.* MSC 55T10 (Serre spectral sequences), 55R25. arXiv math.AT. Level 3: graduate.
 
-**Definition.** For an oriented Sᵏ-bundle with k ≥ 1, the Euler class e is the image of the orientation's fibre generator u under the differential dₖ₊₁ of the cohomology Serre spectral sequence. The E₂ page has only the rows q = 0 and q = k, so this one differential carries all the information.
+**Definition.** Let E → B be an oriented Sᵏ-bundle with k ≥ 1, and let u generate Hᵏ(Sᵏ) as the orientation prescribes. The Euler class e in Hᵏ⁺¹(B) is the image of u under the differential dₖ₊₁ of the cohomology Serre spectral sequence.
 
-**Problem.** An oriented Sᵏ-bundle over a path-connected CW base has a long exact integral Gysin sequence. Its terms include Hⁿ(B) → Hⁿ⁺ᵏ⁺¹(B) → Hⁿ⁺ᵏ⁺¹(E) → Hⁿ⁺¹(B). The first arrow cups with e, and the second pulls back along the projection.
+**Problem.** An oriented Sᵏ-bundle over a path-connected CW base has a long exact integral Gysin sequence Hⁿ(B) → Hⁿ⁺ᵏ⁺¹(B) → Hⁿ⁺ᵏ⁺¹(E) → Hⁿ⁺¹(B). The first arrow cups with e, and the second pulls back along the projection.
 
-**How the definition helps.** A spectral sequence with only two rows unrolls into a long exact sequence. By the Leibniz rule dₖ₊₁(b·u) = ±b ∪ e, so the connecting map is cup with e, and the sequence is the Gysin sequence. That this e equals the Euler class defined by the Thom class is a separate theorem (our own remark).
+**How the definition helps.** The E₂ page has only the rows q = 0 and q = k, so the spectral sequence unrolls into a long exact sequence. By the Leibniz rule dₖ₊₁(b·u) = ±b ∪ e, so the map Hⁿ(B) → Hⁿ⁺ᵏ⁺¹(B) is cup with e, and the sequence is the Gysin sequence. That this e equals the Euler class defined by the Thom class is a separate theorem (our own remark).
 
 **Wikipedia:** [Serre spectral sequence](https://en.wikipedia.org/wiki/Serre_spectral_sequence), [Gysin homomorphism](https://en.wikipedia.org/wiki/Gysin_homomorphism). It says: “We see that the only non-trivial differentials are given on the E₂ᵣ-page and are defined by cupping with the Euler class e(ℰ).”
 
@@ -2758,11 +2758,11 @@
 
 *True by definition. Confidence: medium.* MSC 55T10 (Serre spectral sequences), 55S10. arXiv math.AT. Level 3: graduate.
 
-**Definition.** Over 𝔽₂, a fibre class x ∈ Hᵗ(F) of a based fibration p transgresses to y ∈ Hᵗ⁺¹(B,{b}) when its coboundary δx in Hᵗ⁺¹(E,F) is pulled back from the base, δx = p\*y. So transgression is built only from the coboundary δ and the pullback p\*, and Steenrod squares commute with both.
+**Definition.** Let p: E → B be a fibration with fibre F over the base point b, with coefficients 𝔽₂. A class x in Hᵗ(F) transgresses to y in Hᵗ⁺¹(B, b) when δx = p\*y in Hᵗ⁺¹(E, F). Here δ is the coboundary of the pair (E, F) and p\* is pullback along p.
 
-**Problem.** If x transgresses to y, then each Steenrod square Sqⁱx transgresses to Sqⁱy. With this, Serre computes H\*(K(ℤ/2, n); 𝔽₂) as a polynomial ring on the classes Sqᴵιₙ with I admissible of excess below n.
+**Problem.** If x transgresses to y, then each Steenrod square Sqⁱx transgresses to Sqⁱy. This is the main step in Serre's computation of the mod 2 cohomology of the Eilenberg–MacLane spaces K(ℤ/2, n).
 
-**How the definition helps.** Apply Sqⁱ to δx = p\*y: since Sqⁱ commutes with δ and with p\*, it gives δ(Sqⁱx) = p\*(Sqⁱy) (our own summary). Serre's theorem that this transgression is the differential of the spectral sequence, with Borel's theorem on transgressive generators, then gives the cohomology of the Eilenberg–MacLane spaces.
+**How the definition helps.** Steenrod squares commute with the coboundary δ and with the pullback p\*, so applying Sqⁱ to δx = p\*y gives δ(Sqⁱx) = p\*(Sqⁱy) (our own summary). Serre proved that this transgression is the differential of the spectral sequence from the fibre column to the base row. With Borel's theorem on transgressive generators, this gives the cohomology of K(ℤ/2, n).
 
 **nLab:** [transgression](https://ncatlab.org/nlab/show/transgression). It says: “This construction really exhibits transgression as a special case of the connecting homomorphism in cohomology”
 
@@ -2778,11 +2778,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55T10 (Serre spectral sequences), 55R40. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A fibre class of degree t is transgressive when it survives to page t+1 of the cohomology Serre spectral sequence, so its only possible differential jumps straight to the base row; a base class representing that image is a transgression. A simple system of generators is a set of classes whose ordered products over finite subsets, the empty product included, form a basis.
+**Definition.** In a fibration F → E → B, a class in Hᵗ(F) is transgressive when it survives to page t+1 of the Serre spectral sequence. Its differential there lands in the base row, and a base class that represents the image is a transgression of it. A simple system of generators is a set of classes whose ordered products over finite subsets, the empty one included, form a basis.
 
-**Problem.** Suppose E is contractible, B simply connected, and H\*(F;k) has finite type over a field k with odd-degree transgressive simple generators. Then H\*(B;k) is polynomial on chosen transgressions of those generators. In particular, H\*(BG;ℚ) is polynomial for every compact connected Lie group G.
+**Problem.** Suppose E is contractible, B is simply connected, and H\*(F;k) has finite type over a field k with a simple system of odd-degree transgressive generators. Then H\*(B;k) is the polynomial ring on chosen transgressions of those generators.
 
-**How the definition helps.** Each generator jumps straight to the base row, so the spectral sequence matches a model in which each exterior generator kills one polynomial generator (our own explanation). Zeeman's comparison theorem makes this comparison rigorous, which gives Borel's transgression theorem. For a compact connected Lie group, Hopf's theorem gives odd exterior generators of H\*(G;ℚ), and they transgress in the universal bundle.
+**How the definition helps.** Each generator jumps straight to the base row, so the spectral sequence matches a model in which each exterior generator kills one polynomial generator (our own explanation). Zeeman's comparison theorem makes this comparison rigorous, which gives Borel's transgression theorem. For a compact connected Lie group G, H\*(G;ℚ) has such generators in the universal bundle by Hopf and Borel, so H\*(BG;ℚ) is polynomial.
 
 **Wikipedia:** [Zeeman's comparison theorem](https://en.wikipedia.org/wiki/Zeeman%27s_comparison_theorem). It says: “A crucial point is that f is a "ring homomorphism"; this rests on the technical conditions that uᵢ are "transgressive”
 
@@ -2797,11 +2797,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55T99 (Spectral sequences in algebraic topology), 55N10. arXiv math.AT. Level 3: graduate.
 
-**Definition.** Fix a prime p and a chain complex C of torsion-free abelian groups. The Bockstein spectral sequence starts at E¹ = H\_∗(C/pC), and its rth differential dʳ takes a chain c with ∂c divisible by pʳ to the class of ∂c/pʳ modulo p. It comes from the exact couple of 0 → C → C → C/pC → 0, with the first map multiplication by p.
+**Definition.** Fix a prime p and a chain complex C of torsion-free abelian groups. The Bockstein spectral sequence of C has first page E¹ = H\_∗(C/pC), the homology modulo p. Its rth differential dʳ takes a chain c with ∂c divisible by pʳ to the class of ∂c/pʳ modulo p.
 
 **Problem.** If every Hₙ(C) is finitely generated, E∞ is the torsion-free quotient of integral homology tensored with 𝔽ₚ. Each cyclic summand ℤ/pʳ in Hₙ(C) gives classes in degrees n+1 and n paired by a nonzero dʳ.
 
-**How the definition helps.** A summand ℤ/pʳ generated by z, with pʳz = ∂c, gives a mod-p cycle c in degree n+1 with dʳ\[c\] = \[z\] ≠ 0, and earlier differentials vanish on this pair (our own explanation). After page r the pair is gone. A free summand meets no differential, so with finite generation E∞ is the free part tensored with 𝔽ₚ.
+**How the definition helps.** Let z generate a summand ℤ/pʳ of Hₙ(C), with pʳz = ∂c. Then c is a cycle modulo p in degree n+1 with dʳ\[c\] = \[z\] ≠ 0, and earlier differentials vanish on this pair (our own explanation). After page r the pair is gone. A free summand meets no differential, so with finite generation E∞ is the free part tensored with 𝔽ₚ.
 
 **nLab:** [Bockstein spectral sequence](https://ncatlab.org/nlab/show/Bockstein+spectral+sequence). It says: “The Bockstein spectral sequence is traditionally defined by an exact couple in a way that does not manifestly come from a filtered chain complex.”
 
@@ -2817,11 +2817,11 @@
 
 *Rules out counterexamples.* MSC 55U05 (Abstract complexes in algebraic topology), 55P10. arXiv math.AT. Level 3: graduate.
 
-**Definition.** In a CW complex, the closure of every cell meets only finitely many cells (closure-finite). A set is closed exactly when it meets every cell closure in a closed set (weak topology), so a set with at most one point in each cell is closed and discrete.
+**Definition.** A CW complex is a space built from cells with two properties. It is closure-finite: the closure of every cell meets only finitely many cells. It has the weak topology: a set is closed exactly when it meets every cell closure in a closed set.
 
 **Problem.** Every compact subset of a CW complex lies in a finite subcomplex. Thus a map from a sphere, or a homotopy of such maps, has image in a finite subcomplex.
 
-**How the definition helps.** A compact set therefore meets only finitely many cells, since one point from each of infinitely many cells would be an infinite closed discrete subset. By closure-finiteness, each of these cells lies in a finite subcomplex, and their union is a finite subcomplex. Our own example: the Hawaiian earring with infinitely many 1-cells is compact and closure-finite, but lacks the weak topology and meets infinitely many cells.
+**How the definition helps.** A set with at most one point in each cell meets every cell closure in a finite set, so it is closed and discrete. So a compact set meets only finitely many cells, since otherwise it would contain an infinite closed discrete subset. By closure-finiteness, each of these cells lies in a finite subcomplex, and their union is a finite subcomplex. Our own example: the Hawaiian earring with infinitely many 1-cells is compact and closure-finite, but lacks the weak topology and meets infinitely many cells.
 
 **Wikipedia:** [CW complex](https://en.wikipedia.org/wiki/CW_complex). It says: “A compact subspace of a CW complex is always contained in a finite subcomplex.”
 
@@ -2835,11 +2835,11 @@
 
 *Rules out counterexamples.* MSC 55U05 (Abstract complexes in algebraic topology), 55P10. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A CW complex is a space built by gluing balls (cells) of rising dimension along their boundary spheres. Each cell closure meets only finitely many cells, and a set is closed when it meets each closed cell in a closed set. So maps and homotopies can be built on it one cell at a time, and each step needs only homotopy groups.
+**Definition.** A CW complex is a space built by gluing balls (cells) of rising dimension along their boundary spheres. Each cell closure meets only finitely many cells, and a set is closed when it meets each closed cell in a closed set.
 
 **Problem.** A map between connected CW complexes that induces isomorphisms on all homotopy groups is a homotopy equivalence (Whitehead's theorem). That is, it has an inverse up to homotopy.
 
-**How the definition helps.** Built one cell at a time, the obstruction at each cell lies in a relative homotopy group, and the isomorphisms make it vanish (our own). The Warsaw circle shows that the restriction is needed: all its homotopy groups vanish, but it is not contractible. Our own description: it is a closed loop in the plane with one piece that oscillates like sin(1/x).
+**How the definition helps.** A homotopy inverse is built one cell at a time. The obstruction at each cell lies in a relative homotopy group, and the isomorphisms make it vanish (our own). The Warsaw circle shows that the restriction is needed: all its homotopy groups vanish, but it is not contractible. Our own description: it is a closed loop in the plane with one piece that oscillates like sin(1/x).
 
 **Wikipedia:** [Whitehead theorem](https://en.wikipedia.org/wiki/Whitehead_theorem), [CW complex](https://en.wikipedia.org/wiki/CW_complex). It says: “For example, the Warsaw circle, a compact subset of the plane, has all homotopy groups zero, but the map from the Warsaw circle to a single point is not a homotopy equivalence.”
 
@@ -2853,11 +2853,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55U10 (Simplicial sets and complexes in algebraic topology), 57Q55. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A subdivision cuts each simplex into smaller simplices, compatibly on faces, without changing the space. A simplicial map sends vertices to vertices and extends linearly from each simplex onto a target simplex. After enough barycentric subdivisions of the domain, a continuous map f sends the open star of each vertex into the open star of some target vertex (our own).
+**Definition.** A subdivision of a simplicial complex cuts each simplex into smaller simplices, compatibly on faces, without changing the space. A simplicial map sends vertices to vertices and extends linearly from each simplex onto a target simplex.
 
 **Problem.** Every continuous map between finite simplicial complexes is homotopic to a simplicial map from a subdivision of the domain. As a consequence, the homotopy group πₖ(Sⁿ) is zero when k is less than n.
 
-**How the definition helps.** Send each vertex v to a target vertex w with f(star v) ⊆ star w. This gives a simplicial map g, and f(x) and g(x) lie in one closed simplex, so a straight-line homotopy joins them. For k &lt; n, a simplicial map Sᵏ → Sⁿ misses a point of Sⁿ, whose complement is contractible (our own explanation).
+**How the definition helps.** After enough barycentric subdivisions, the map f sends the open star of each vertex into the open star of a target vertex (our own). The map g sends each vertex v to such a target vertex w, with f(star v) ⊆ star w. It is simplicial, and f(x) and g(x) lie in one closed simplex, so a straight-line homotopy joins them. For k &lt; n, a simplicial map Sᵏ → Sⁿ misses a point of Sⁿ, whose complement is contractible (our own explanation).
 
 **Wikipedia:** [Simplicial approximation theorem](https://en.wikipedia.org/wiki/Simplicial_approximation_theorem). It says: “In short, the theorem says any continuous map between simplicial complexes is the geometric realization of a simplicial mapping up to homotopy and subdivision.”
 
@@ -2871,11 +2871,11 @@
 
 *True by definition. Confidence: medium.* MSC 55U10 (Simplicial sets and complexes in algebraic topology), 55U05. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A simplex of a simplicial set is nondegenerate if no degeneracy map, which repeats a vertex, produces it from a lower simplex. Every simplicial set is built from the empty set by attaching one Δ\[n\] along its boundary ∂Δ\[n\] for each nondegenerate n-simplex, in order of rising n.
+**Definition.** A simplex of a simplicial set is nondegenerate if no degeneracy map, which repeats a vertex, produces it from a simplex of lower dimension.
 
 **Problem.** The geometric realization of a simplicial set is a CW complex with one n-cell for each nondegenerate n-simplex.
 
-**How the definition helps.** Realization is a left adjoint, so it keeps these attachments and turns each attached Δ\[n\] into an n-cell attached along its boundary sphere. The attaching description rests on the Eilenberg–Zilber lemma: each simplex is a degeneracy of exactly one nondegenerate simplex, in exactly one way.
+**How the definition helps.** A simplicial set is built by attaching one standard simplex Δ\[n\] along its boundary for each nondegenerate n-simplex, in order of rising n. Realization is a left adjoint, so it keeps these attachments and turns each Δ\[n\] into an n-cell attached along its boundary sphere. The attaching description rests on the Eilenberg–Zilber lemma: each simplex is a degeneracy of exactly one nondegenerate simplex, in exactly one way.
 
 **nLab:** [geometric realization](https://ncatlab.org/nlab/show/geometric+realization). It says: “can be seen as the result of iteratively adjoining nondegenerate n-simplices.”
 
@@ -2889,15 +2889,15 @@
 
 *True by definition.* MSC 55U10 (Simplicial sets and complexes in algebraic topology). arXiv math.AT. Level 3: graduate.
 
-**Definition.** Geometric realization \|K\| glues one topological n-simplex Δⁿ for each n-simplex of K, along the affine maps given by the simplex operators. Formally, it is the colimit-preserving functor that sends Δ\[n\] to Δⁿ. Sing X is the simplicial set whose n-simplices are the continuous maps Δⁿ → X.
+**Definition.** The geometric realization \|K\| of a simplicial set K glues one topological simplex Δⁿ for each n-simplex of K, along the face and degeneracy maps. Formally, it is the colimit-preserving functor that sends Δ\[n\] to Δⁿ. Sing X is the simplicial set whose n-simplices are the continuous maps Δⁿ → X.
 
 **Problem.** Continuous maps \|K\| → X correspond naturally to simplicial maps K → Sing X.
 
-**How the definition helps.** A map out of a gluing is one map per piece, agreeing on the glue: here a continuous map Δⁿ → X for each simplex of K, compatible with the simplex operators (our own explanation). Such a family is exactly a simplicial map K → Sing X, naturally in K and X.
+**How the definition helps.** A map out of a gluing is one map per piece, agreeing on the glue. Here that is a continuous map Δⁿ → X for each n-simplex of K, compatible with the face and degeneracy maps (our own explanation). Such a family is exactly a simplicial map K → Sing X, naturally in K and X.
 
 **nLab:** [geometric realization](https://ncatlab.org/nlab/show/geometric+realization). It says: “Geometric realization is the special case of the general notion of nerve and realization that is induced from the standard cosimplicial topological space”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Delta-complexes compute the homology of the torus with six simplices
 
@@ -2905,7 +2905,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 55U10 (Simplicial sets and complexes in algebraic topology), 55N10. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A Δ-complex is a space glued from ordered simplices along their faces, where faces of one simplex may be glued to each other, so vertices and edges may repeat. Formally, it is a family of sets of n-simplices with face maps dᵢ that satisfy dᵢdⱼ = dⱼ₋₁dᵢ whenever i &lt; j.
+**Definition.** A Δ-complex is a space glued from ordered simplices along their faces. Faces of one simplex may be glued to each other, so vertices and edges may repeat. Formally, it is a family of sets of n-simplices with face maps dᵢ that satisfy dᵢdⱼ = dⱼ₋₁dᵢ whenever i &lt; j.
 
 **Problem.** The torus is a Δ-complex with one vertex, three edges and two triangles. Its homology is ℤ in degree 0, ℤ² in degree 1 and ℤ in degree 2.
 
@@ -2924,11 +2924,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55U10 (Simplicial sets and complexes in algebraic topology), 05E45. arXiv math.CO, math.AT. Level 3: graduate.
 
-**Definition.** A relation R ⊆ X × Y gives two Dowker complexes. In the first, a finite subset of X is a simplex when it lies in the neighbour set of some y ∈ Y, so the complex is a union of one full simplex for each y. The second swaps the roles of X and Y.
+**Definition.** A relation R ⊆ X × Y gives two Dowker complexes. In the first, a finite nonempty subset of X is a simplex when some y ∈ Y is related to all its elements. The second swaps the roles of X and Y.
 
 **Problem.** The geometric realizations of the two Dowker complexes of a relation are homotopy equivalent.
 
-**How the definition helps.** The full simplices on the nonempty neighbour sets cover the first complex, and any finite family of them meets in the full simplex on the common neighbours, which is contractible (our own argument). A family meets exactly when its elements of Y share a neighbour in X, so its nerve is the second complex. The nerve theorem for simplicial complexes gives the equivalence.
+**How the definition helps.** Each y gives a full simplex on its neighbour set, the elements of X related to y, and these simplices cover the first complex. A finite family of them meets in the full simplex on the common neighbours, which is contractible when nonempty (our own argument). A family meets exactly when its elements of Y share a neighbour in X, so the nerve of the cover is the second complex. The nerve theorem for simplicial complexes gives the equivalence.
 
 **Paper or page:** [Dowker Complexes and filtrations on self-relations](https://arxiv.org/abs/2301.03739v1), [Dowker Complexes and filtrations on self-relations](https://arxiv.org/abs/2301.03739v1). It says: “Given a relation on X × Y, we can construct two abstract simplicial complexes called Dowker complexes. The geometric realizations of these simplicial complexes are homotopically equivalent.”
 
@@ -2943,7 +2943,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 55U10 (Simplicial sets and complexes in algebraic topology), 18N50. arXiv math.AT, math.CT. Level 3: graduate.
 
-**Definition.** A Kan complex is a simplicial set X in which every horn has a filler: each map Λᵏ\[n\] → X, from the boundary of Δ\[n\] without its k-th face, extends to Δ\[n\]. The filler supplies the missing face, which serves as a composite of the given faces, as paths compose in a space.
+**Definition.** A horn Λᵏ\[n\] is the boundary of the standard simplex Δ\[n\] without its k-th face. A Kan complex is a simplicial set X in which every horn has a filler: each map Λᵏ\[n\] → X extends to Δ\[n\]. The filler supplies the missing face, which serves as a composite of the given faces, as paths compose in a space.
 
 **Problem.** For maps into a Kan complex, simplicial homotopy is an equivalence relation. The homotopy groups of a Kan complex can be defined combinatorially, from simplices whose boundary sits at the base point.
 
@@ -2961,11 +2961,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55U10 (Simplicial sets and complexes in algebraic topology), 18N50. arXiv math.AT. Level 3: graduate.
 
-**Definition.** The upper décalage Dec₀ X shifts X down one degree: its n-simplices are the (n+1)-simplices of X, with the last face and the last degeneracy forgotten. Equivalently, a map K → Dec₀ X is a map into X from K joined with one extra last vertex, and the projection Dec₀ X → X is the forgotten last face.
+**Definition.** The upper décalage Dec₀ X of a simplicial set X has the (n+1)-simplices of X as its n-simplices. It forgets the last face map and the last degeneracy map, and the forgotten last face gives the projection Dec₀ X → X. Equivalently, a map K → Dec₀ X is a map into X from K joined with one extra last vertex.
 
-**Problem.** For Kan X, the last face projection Dec₀ X → X is a Kan fibration. The décalage deformation retracts onto its constant vertex simplices. Thus the projection replaces the vertex inclusion X₀ → X by a Kan fibration.
+**Problem.** For a Kan complex X, the projection Dec₀ X → X is a Kan fibration, and Dec₀ X deformation retracts onto the vertex set X₀. So the projection replaces the inclusion of vertices X₀ → X by a Kan fibration.
 
-**How the definition helps.** A lifting problem from Λᵏ\[n\] → Δ\[n\] against the projection is then a map Λᵏ\[n+1\] → X, so one Kan filler solves it (our own explanation). The forgotten last degeneracy is an extra degeneracy that contracts each component onto its last vertex. So Dec₀ X deformation retracts onto its vertices, and the projection replaces X₀ → X by a Kan fibration.
+**How the definition helps.** By the join description, a lifting problem for a horn Λᵏ\[n\] against the projection is the same as a horn Λᵏ\[n+1\] → X (our own explanation). One horn filler in the Kan complex X solves it, and solving all such problems is what a Kan fibration means. The forgotten last degeneracy is an extra degeneracy that contracts each component onto its last vertex, so Dec₀ X deformation retracts onto X₀.
 
 **nLab:** [decalage](https://ncatlab.org/nlab/show/decalage). It says: “As a result, the décalage construction is often more convenient than forming X<sup>I</sup> ×<sub>X</sub> X<sub>0</sub>.”
 
@@ -2979,7 +2979,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55U10 (Simplicial sets and complexes in algebraic topology), 54D20. arXiv math.AT. Level 3: graduate.
 
-**Definition.** A good open cover of a space X is an open cover in which every set, and every nonempty finite intersection of sets, is contractible. So each piece and each overlap is a point up to homotopy, and a point is all that the nerve records for it.
+**Definition.** A good open cover of a space X is an open cover in which every set, and every nonempty finite intersection of sets, is contractible. The nerve of a cover has one vertex for each set and one simplex for each finite family of sets with nonempty intersection (our own).
 
 **Problem.** For a good open cover of a paracompact space X, the geometric realization of the nerve is homotopy equivalent to X (the nerve theorem).
 
@@ -3017,7 +3017,7 @@
 
 *True by definition.* MSC 55U35 (Abstract and axiomatic homotopy theory in algebraic topology), 18N40, 18A30. arXiv math.AT. Level 3: graduate.
 
-**Definition.** The homotopy limit of a diagram is the right derived functor of the limit, taken after inverting the objectwise weak equivalences of diagrams. The homotopy colimit is the left derived functor of colimit, and both are defined on the homotopy category, where weak equivalences are already isomorphisms.
+**Definition.** The homotopy category of diagrams is formed by inverting the objectwise weak equivalences. The homotopy limit is the right derived functor of the limit: the closest functor to the limit that is defined on this homotopy category. The homotopy colimit is the left derived functor of the colimit, defined in the same way.
 
 **Problem.** Where the derived functors exist, homotopy limits and colimits send objectwise weak equivalences of diagrams to isomorphisms in the homotopy category.
 
@@ -3037,11 +3037,11 @@
 
 *True by definition.* MSC 55U40 (Topological categories, foundations of homotopy theory), 54D50, 18F60. arXiv math.AT, math.GN. Level 3: graduate.
 
-**Definition.** In a cartesian closed category of spaces, the smash product A ∧ B of pointed spaces is the quotient (A × B)/(A ∨ B), which collapses the pairs with at least one base point. Cartesian closure gives each product functor a right adjoint, so products keep quotient maps (our own explanation).
+**Definition.** The smash product A ∧ B of pointed spaces is the quotient of A × B that collapses the pairs with at least one base point. A convenient category of spaces is, in particular, cartesian closed: each functor − × B has a right adjoint, the mapping space from B (our own).
 
 **Problem.** In a convenient category of pointed spaces, the smash product is associative: A ∧ (B ∧ C) ≅ (A ∧ B) ∧ C.
 
-**How the definition helps.** Since products keep quotients, both A ∧ (B ∧ C) and (A ∧ B) ∧ C are quotients of A × B × C (our own explanation). Both collapse the same set, the triples with at least one base point. So the canonical bijection is a homeomorphism.
+**How the definition helps.** A functor with a right adjoint keeps quotient maps, so products keep quotient maps (our own explanation). So both A ∧ (B ∧ C) and (A ∧ B) ∧ C are quotients of A × B × C (our own explanation). Both collapse the same set, the triples with at least one base point. So the canonical bijection is a homeomorphism.
 
 **nLab:** [smash product](https://ncatlab.org/nlab/show/smash+product). It says: “Associativity fails in general for the category Top of all topological spaces; however, it is satisfied for pointed objects in any convenient category of topological spaces, since such a category is cartesian closed.”
 
@@ -3065,7 +3065,7 @@
 
 **Wikipedia:** [Clifford module](https://en.wikipedia.org/wiki/Clifford_module). It says: “the Morita equivalence class of a Clifford algebra (the equivalence class of the category of Clifford modules over it) depends only on the signature p − q (mod 8)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Kitaev's Clifford extension problem makes the periodic table shift along diagonals
 
@@ -3091,9 +3091,9 @@
 
 *True by definition.* MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology), 55N22. arXiv math.AT. Level 4: research.
 
-**Definition.** A degree-n differential bordism character is closed curvature data ω together with an additive ℝ/ℤ-valued holonomy h on geometric (n−1)-cycles. Its rule is that the holonomy of a boundary is the curvature integral: for every geometric n-bordism W, h(∂W) is the integral of the Chern–Weil form cw(ω) over W modulo ℤ.
+**Definition.** A geometric cycle is a closed manifold with a chosen tangential structure and connection, and a geometric bordism is such a manifold with boundary (our own). A degree-n differential bordism character is closed curvature data ω with an additive ℝ/ℤ-valued holonomy h on geometric (n−1)-cycles. Its rule is that for every geometric n-bordism W, h(∂W) is the integral over W of the Chern–Weil form cw(ω), modulo ℤ.
 
-**Problem.** On closed manifolds, these integrals give an integer-valued homomorphism on the bordism group for the chosen tangential structure.
+**Problem.** The integrals of the Chern–Weil form cw(ω) over closed geometric n-manifolds give an integer-valued homomorphism on the bordism group of the chosen tangential structure.
 
 **How the definition helps.** A closed W has empty boundary, so the additive h gives 0 = h(∂W), and the integral is an integer (our own argument). Integration adds under disjoint union, and by Stokes' theorem the closed form integrates to zero on boundaries, so the map descends to bordism.
 
@@ -3109,11 +3109,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology). arXiv math.AT. Level 4: research.
 
-**Definition.** For a sheaf of spectra F on manifolds, reduced circle evaluation at M is the homotopy fibre of the restriction F(S¹ × M) → F(M) to a basepoint slice. Geometric suspension suspends this fibre once.
+**Definition.** Let F be a sheaf of spectra on manifolds. Its reduced circle evaluation at M is the homotopy fibre of the restriction F(S¹ × M) → F(M) to a basepoint slice. Geometric suspension of F suspends this fibre once.
 
-**Problem.** Geometric suspension preserves the underlying cohomology theory of a differential refinement, obtained by forcing homotopic maps to act alike.
+**Problem.** Geometric suspension does not change the underlying cohomology theory of F, which is the homotopy-invariant approximation of F.
 
-**How the definition helps.** On a homotopy-invariant sheaf, the reduced circle part is the loop space of the theory, and suspension undoes that loop (our own). Bunke, Nikolaus and Völkl prove that the homotopy-invariant approximation commutes with reduced circle evaluation (our own), so the same holds for the underlying theory of F.
+**How the definition helps.** On a homotopy-invariant sheaf, reduced circle evaluation is the loop object of the theory, and suspension undoes that loop (our own). Bunke, Nikolaus and Völkl prove that the homotopy-invariant approximation commutes with reduced circle evaluation (our own). So the underlying theory of the geometric suspension is the underlying theory of F.
 
 **nLab:** [fiber integration in differential cohomology](https://ncatlab.org/nlab/show/fiber+integration+in+differential+cohomology). It says: “for integration over circle fibers in (Bunke-Nikolaus-Völkl 13, section 4.5).”
 
@@ -3127,7 +3127,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology). arXiv math.AT. Level 4: research.
 
-**Definition.** For a sheaf of spectra F on manifolds, curvature data are what remain after removing the constant part: the cofiber of the map from the constant sheaf on F(\*) to F. Deformations are what the homotopy-invariant approximation H(F) loses: the fiber of F → H(F).
+**Definition.** Let F be a sheaf of spectra on manifolds, and let H(F) be its homotopy-invariant approximation. The curvature data of F are the cofiber of the map from the constant sheaf on F(\*) to F. The deformations of F are the fiber of the map F → H(F).
 
 **Problem.** For data on M × \[0,1\], the difference of endpoint restrictions factors naturally through curvature data on the cylinder and then through deformations on M.
 
@@ -3145,11 +3145,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology). arXiv math.AT. Level 4: research.
 
-**Definition.** For a sheaf of spectra F on smooth manifolds, the flat part is the constant sheaf on F(\*), and the curvature target is the homotopy cofiber of the natural map from the flat part to F. So the map from F to its curvature target has the flat part as its fiber (our own).
+**Definition.** A smooth spectrum is a sheaf of spectra F on smooth manifolds. Its flat part is the constant sheaf on F(\*), and its curvature target is the cofiber of the map from the flat part to F. Its homotopy-invariant approximation is the universal map from F to a sheaf that is invariant under M × \[0,1\] → M (our own).
 
-**Problem.** A smooth spectrum can be reconstructed from its curvature target and its homotopy-invariant approximation. Reconstruction matches their images in the homotopy-invariant approximation of the curvature target, including a path witnessing each match.
+**Problem.** A smooth spectrum F is the homotopy pullback of its curvature target and its homotopy-invariant approximation over the homotopy-invariant approximation of the curvature target.
 
-**How the definition helps.** The homotopy-invariant approximation keeps fiber sequences and leaves the already invariant flat part unchanged, so its map to the approximated curvature target also has the flat part as fiber (our own). A square of spectra whose two parallel maps have the same fiber is a homotopy pullback (our own). Reconstruction is this pullback.
+**How the definition helps.** The map from F to its curvature target has the flat part as its fiber (our own). The homotopy-invariant approximation keeps fiber sequences and fixes the invariant flat part, so the approximated map has the same fiber (our own). A square of spectra whose two parallel maps have the same fiber is a homotopy pullback (our own).
 
 **nLab:** [differential cohomology diagram](https://ncatlab.org/nlab/show/differential+cohomology+diagram). It says: “where both rows are homotopy fiber sequences.”
 
@@ -3167,7 +3167,7 @@
 
 **Problem.** Curvature is constant on each connected component of the filtration-zero complex. In the unrestricted complex, a path can join distinct curvatures.
 
-**How the definition helps.** A closed form on M × Δᵏ with no parameter components has coefficients constant in the parameters, because their parameter derivatives appear in its exterior derivative (our own). Without the restriction, the exact form d(tf) on M × \[0,1\] joins zero to df for any nonconstant smooth function f (our own). The function tf modulo integers gives the matching family of degree-one differential classes (our own).
+**How the definition helps.** A closed form on M × Δᵏ with no parameter components is constant in the parameters, because its parameter derivatives appear in its exterior derivative (our own). Without the restriction, the exact form d(tf) on M × \[0,1\] joins zero to df for any nonconstant smooth function f (our own). The function tf modulo integers gives the matching family of degree-one differential classes (our own).
 
 **nLab:** [differential function complex](https://ncatlab.org/nlab/show/differential+function+complex). It says: “the sub-simplicial set of differential forms that vanish when evaluated on more than s vector fields tangent to the simplex;”
 
@@ -3181,11 +3181,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology). arXiv math.AT. Level 4: research.
 
-**Definition.** Let E be connective with finitely generated homotopy groups and rational homotopy only in even degrees. Its weight-p Hodge pullback is the homotopy pullback that matches an E-cocycle with a Hodge-filtered complex form by a path between their complex images, for the chosen weight-p comparison E → H(π\_∗E ⊗ ℂ). A form is filtered when, in coefficient degree 2j, it has holomorphic degree ≥ p+j.
+**Definition.** Let E be a connective spectrum with finitely generated homotopy groups and rational homotopy only in even degrees. The weight-p Hodge pullback of E pairs an E-cocycle with a Hodge-filtered complex form, joined by a path between their complex images. A form is Hodge-filtered when its part in coefficient degree 2j has holomorphic degree at least p+j.
 
-**Problem.** On a compact Kähler manifold, degree-2p Hodge-filtered classes map onto precisely the E-classes whose complex images belong to this filtration. The kernel is degree-(2p−1) complexified E-cohomology modulo the sum of the filtered subgroup and the image of E-cohomology.
+**Problem.** On a compact Kähler manifold, the degree-2p classes of the weight-p Hodge pullback map onto the E-classes with complex image in the Hodge filtration. The kernel is complexified E-cohomology of degree 2p−1 modulo the filtered subgroup and the image of E-cohomology.
 
-**How the definition helps.** A class needs matching complex images, which gives the image (our own). The choice of matching path is a complex class one degree lower, counted modulo the filtered part and the image of E-cohomology, and this gives the kernel (our own). Hodge decomposition on a compact Kähler manifold makes filtered cohomology a subgroup of complex cohomology, so the pullback exact sequence gives exactly these groups (our own).
+**How the definition helps.** A class needs matching complex images, which gives the image (our own). The choice of matching path is a complex class one degree lower (our own). It counts modulo the filtered part and the image of E-cohomology, and this gives the kernel (our own). Hodge decomposition on a compact Kähler manifold makes filtered cohomology a subgroup of complex cohomology, so the pullback exact sequence gives exactly these groups (our own).
 
 **nLab:** [Hodge-filtered differential cohomology](https://ncatlab.org/nlab/show/Hodge-filtered+differential+cohomology). It says: “the Hodge-filtered variant pairs instead with the Hodge filtered E• ⊗ ℂ-valued Dolbeault complexes”
 
@@ -3199,11 +3199,11 @@
 
 *True by definition.* MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology). arXiv math.AT. Level 4: research.
 
-**Definition.** On a complex manifold, the weight-p Hodge pullback is the homotopy pullback of the lattice (2πi)ᵖℤ and the truncated holomorphic de Rham complex FᵖΩ• (forms of degree ≥ p) over the full complex Ω•. Since FᵖΩ• is a subcomplex, this is the homotopy fiber of the map from the lattice to the quotient, the forms of degree below p (our own).
+**Definition.** On a complex manifold, let Ω• be the holomorphic de Rham complex and FᵖΩ• its subcomplex of forms of degree at least p. The weight-p Hodge pullback is the homotopy pullback of the constant sheaf (2πi)ᵖℤ and FᵖΩ• over Ω•.
 
-**Problem.** For positive integers p, this pullback computes analytic Deligne cohomology in every degree. Its usual defining complex starts with the lattice and continues through holomorphic forms of degrees zero to p−1.
+**Problem.** For every positive integer p, the weight-p Hodge pullback computes analytic Deligne cohomology in every degree. The Deligne complex starts with (2πi)ᵖℤ and continues through the holomorphic forms of degrees 0 to p−1.
 
-**How the definition helps.** The quotient Ω•/FᵖΩ• is the complex of holomorphic forms of degrees 0 to p−1 (our own). So the pullback is the homotopy fiber of the map from (2πi)ᵖℤ to 𝒪 → Ω¹ → ⋯ → Ωᵖ⁻¹, which is the usual Deligne complex (our own).
+**How the definition helps.** Since FᵖΩ• is a subcomplex, the pullback is the homotopy fiber of the map from (2πi)ᵖℤ to the quotient Ω•/FᵖΩ• (our own). This quotient is the complex of holomorphic forms of degrees 0 to p−1 (our own). So the pullback is the fiber of (2πi)ᵖℤ → (𝒪 → Ω¹ → ⋯ → Ωᵖ⁻¹), which is the Deligne complex (our own).
 
 **nLab:** [Hodge-filtered differential cohomology](https://ncatlab.org/nlab/show/Hodge-filtered+differential+cohomology). It says: “reproduces the Deligne complex in its original form”
 
@@ -3219,11 +3219,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology), 18N60, 53C08. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** In a cohesive ∞-topos, differential cohomology is defined as intrinsic cohomology: degree-n cohomology of X with coefficients in a spectrum object E is homotopy classes of maps X → Ω∞ΣⁿE. The hexagon comes from E itself, through the natural map from its flat part to E, whose cofiber is the curvature target.
+**Definition.** A cohesive ∞-topos is an ∞-category of generalized spaces with a shape functor and a flat functor (our own). The shape of an object is its homotopy type, and its flat part is its underlying constant object (our own). Differential cohomology is intrinsic cohomology: degree-n classes of X with coefficients in a spectrum object E are homotopy classes of maps X → Ω∞ΣⁿE.
 
 **Problem.** Every stable homotopy type in a cohesive ∞-topos sits in a differential cohomology hexagon (Bunke, Nikolaus and Völkl). The hexagon is a diagram of two fibre sequences that link curvature, characteristic class, flat classes and forms.
 
-**How the definition helps.** The map from the flat part gives one fiber sequence, and applying the shape functor gives its topological counterpart (our own explanation). Naturality links these two sequences, and their fibers give the remaining terms of the hexagon. The differential cohomology diagram theorem does this for every stable homotopy type, including the smooth spectra of Bunke, Nikolaus and Völkl.
+**How the definition helps.** The flat part of E maps naturally to E, and the cofiber of this map is the curvature target. This map gives one fiber sequence, and applying the shape functor gives its topological counterpart (our own explanation). Naturality links these two sequences, and their fibers give the remaining terms of the hexagon. The differential cohomology diagram theorem does this for every stable homotopy type, including the smooth spectra of Bunke, Nikolaus and Völkl.
 
 **nLab:** [differential cohomology](https://ncatlab.org/nlab/show/differential+cohomology), [ordinary differential cohomology](https://ncatlab.org/nlab/show/ordinary+differential+cohomology). It says: “It is therefore natural to define differential cohomology to be the intrinsic cohomology of cohesive (∞,1)-toposes.”
 
@@ -3239,9 +3239,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology). arXiv math.AT. Level 4: research.
 
-**Definition.** In the differential function complex at filtration s, a simplex's curvature form may take at most s inputs along the parameter simplex. A loop adds one parameter direction, so looping uses up one filtration step. Here E is an Ω-spectrum with compatible real cocycles, so looping its nth space gives its (n−1)st space up to equivalence.
+**Definition.** The degree-n differential function complex of an Ω-spectrum E is a simplicial set whose simplices are families of differential cocycles over a parameter simplex. At filtration s, the curvature form of a simplex may take at most s inputs along the parameter simplex. An Ω-spectrum is a sequence of spaces Eₙ with Eₙ₋₁ equivalent to the loop space of Eₙ.
 
-**Problem.** For n ≥ 1 and s ≥ 0, the degree-(n−1) complex at filtration s is weakly equivalent to loops on degree n at filtration s+1.
+**Problem.** The degree-(n−1) differential function complex at filtration s is weakly equivalent to the loop space of the degree-n complex at filtration s+1. This holds for all n ≥ 1 and s ≥ 0.
 
 **How the definition helps.** A loop is a 1-simplex with both ends at the base point, so its curvature uses one more parameter direction, which filtration s+1 allows (our own). Hopkins and Singer prove that the comparison map is an isomorphism on all homotopy groups by an analysis of the filtered forms (our own).
 
@@ -3257,7 +3257,7 @@
 
 *True by definition.* MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology). arXiv math.AT. Level 4: research.
 
-**Definition.** For a cohomology theory E, a Hopkins–Singer differential cocycle is a triple: a cocycle for an E-class, a closed differential form, and a path joining their images in the space that represents real cohomology with the real coefficients of E.
+**Definition.** For a cohomology theory E, a Hopkins–Singer differential cocycle is a triple. It has a cocycle for an E-class, a closed differential form, and a path that joins their images. The path lies in the space that represents real cohomology with the real coefficients of E.
 
 **Problem.** On a smooth manifold, an E-class and a closed form lift together to a differential E-class whenever their real classes agree.
 
@@ -3277,7 +3277,7 @@
 
 **Definition.** A Hopkins–Singer differential class is an E-cocycle and a closed form, together with a path between their real representatives. A pullback of groups would keep only the pair, but this homotopy pullback also keeps the path.
 
-**Problem.** Classes with both entries zero form a quotient of degree-(n−1) cohomology with the graded real coefficients of E. The denominator is the real image of E-cohomology in degree n−1.
+**Problem.** The differential classes of degree n with both entries zero form a quotient of degree-(n−1) cohomology with the graded real coefficients of E. The denominator is the real image of E-cohomology in degree n−1.
 
 **How the definition helps.** With both entries zero, the path becomes a loop at zero, and such loops are real cohomology one degree lower (our own). The exact sequence of the pullback identifies two loops that differ by the real image of an E-class of degree n−1 (our own).
 
@@ -3293,9 +3293,9 @@
 
 *Rules out counterexamples.* MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology). arXiv math.AT. Level 4: research.
 
-**Definition.** A sheaf of spectra P on manifolds is pure if its value on a point is zero, P(\*) ≃ 0, so it has no constant part. Its homotopy-invariant approximation H(P) is the universal map from P to a sheaf that is invariant under M × \[0,1\] → M.
+**Definition.** A sheaf of spectra P on manifolds is pure if its value on a point is zero, so it has no constant part. Its homotopy-invariant approximation H(P) is the universal map from P to a sheaf that is invariant under M × \[0,1\] → M.
 
-**Problem.** The homotopy pullback of a pure sheaf P and a constant sheaf over the invariant approximation of P defines a differential theory. Its curvature data recover P.
+**Problem.** The homotopy pullback of a pure sheaf P and a constant sheaf over H(P) is a sheaf of spectra whose curvature data are P. Here the curvature data of a sheaf are what remains after its constant part is removed (our own).
 
 **How the definition helps.** Removing the constant part preserves the pullback and kills both homotopy-invariant entries, while the pure input P has no constant part to lose (our own). So the curvature data, which Proposition 3.5 identifies with this quotient, are P (our own). For a nonzero constant P, the same construction gives zero curvature data instead (our own).
 
@@ -3311,9 +3311,9 @@
 
 *True by definition.* MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology), 55N30. arXiv math.AT. Level 4: research.
 
-**Definition.** A smooth spectrum is a contravariant functor F from smooth manifolds to spectra with descent: for every open cover, F(M) is the homotopy limit of its values on all multiple intersections. For a cover by U and V, this says F(M) is the homotopy pullback of F(U) and F(V) over F(U ∩ V) (our own).
+**Definition.** A smooth spectrum is a contravariant functor F from smooth manifolds to spectra that satisfies descent. Descent means that for every open cover of M, F(M) is the homotopy limit of the values of F on all multiple intersections. For a cover by U and V, this says F(M) is the homotopy pullback of F(U) and F(V) over F(U ∩ V) (our own).
 
-**Problem.** For a cover by two open sets, the homotopy groups form a long exact sequence relating the manifold, the two sets and their intersection.
+**Problem.** For a cover of a manifold by two open sets, the homotopy groups of a smooth spectrum form a long exact Mayer–Vietoris sequence. It relates the values on the manifold, on the two sets and on their intersection.
 
 **How the definition helps.** In spectra this pullback makes F(M) the fiber of the difference of restrictions F(U) ⊕ F(V) → F(U ∩ V) (our own). A fiber sequence of spectra gives a long exact sequence of homotopy groups (our own). A model built from geometric cocycles must first prove descent (our own).
 
@@ -3329,11 +3329,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology). arXiv math.AT. Level 4: research.
 
-**Definition.** In degree n, the Hopkins–Singer construction matches an E-cocycle with a closed real form by a path between their real images, and it keeps only forms of total degree at least n. A flat class is one whose curvature form is zero.
+**Definition.** A Hopkins–Singer differential class of degree n is an E-cocycle and a closed real form, with a path between their real images. The construction keeps only forms of total degree at least n. A flat class is one whose form, called its curvature, is zero.
 
 **Problem.** On a smooth manifold, flat differential E-classes of degree n form the E-cohomology group with ℝ/ℤ coefficients in degree n−1.
 
-**How the definition helps.** With zero curvature, a class is an E-cocycle with a path from its real image to zero, a point of the fiber of the map from E to E with real coefficients (our own). The degree cutoff leaves no forms of degree n−1 to change this (our own). That fiber is the degree shift of the cofiber that defines ℝ/ℤ coefficients, so flat classes form E-cohomology with ℝ/ℤ coefficients in degree n−1 (our own).
+**How the definition helps.** With zero curvature, a class is an E-cocycle with a path from its real image to zero (our own). This is a point of the fiber of the map from E to E with real coefficients (our own). The degree cutoff leaves no forms of degree n−1 to change this (our own). That fiber is the degree shift of the cofiber that defines ℝ/ℤ coefficients, so flat classes form E-cohomology with ℝ/ℤ coefficients in degree n−1 (our own).
 
 **nLab:** [differential cohomology](https://ncatlab.org/nlab/show/differential+cohomology). It says: “Moreover Ê(flat)⁎ = E ℝ/ℤ•⁻¹.”
 
@@ -3347,11 +3347,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55N20 (Generalized (extraordinary) homology and cohomology theories in algebraic topology). arXiv math.AT. Level 4: research.
 
-**Definition.** A Hopkins–Singer cocycle in degree n is a topological cocycle, a closed form of total degree at least n, and a path that matches their real representatives. Each of the first two entries has its own circle integration, so a map on cocycles needs only a compatible way to integrate the path.
+**Definition.** A Hopkins–Singer cocycle of degree n has a topological cocycle, a closed form and a path between their real representatives. The form has total degree at least n.
 
-**Problem.** Integrating around the oriented circle gives a natural map from degree n on S¹ × M to degree n−1 on M. It respects both curvature and the underlying topological class.
+**Problem.** Integration around the oriented circle is a natural map from Hopkins–Singer classes of degree n on S¹ × M to those of degree n−1 on M. It respects both curvature and the underlying topological class.
 
-**How the definition helps.** Integrate the form over the circle, suspend the topological cocycle, and carry the path along through the homotopy that compares these two operations on real representatives (our own). Circle integration lowers form degree by one, which matches the cutoff in degree n−1 (our own).
+**How the definition helps.** The topological cocycle and the form each have their own circle integration, so a map on cocycles needs only a compatible way to carry the path. It integrates the form over the circle, suspends the topological cocycle, and carries the path through the homotopy that compares these two operations (our own). Circle integration lowers form degree by one, which matches the cutoff in degree n−1 (our own).
 
 **nLab:** [fiber integration in differential cohomology](https://ncatlab.org/nlab/show/fiber+integration+in+differential+cohomology). It says: “General discussion of fiber integration for Hopkins-Singer coefficients is in (HopkinsSinger, section 4.10) and for integration over circle fibers in (Bunke-Nikolaus-Völkl 13, section 4.5).”
 
@@ -3368,9 +3368,9 @@
 
 **Definition.** For a divisible group A, such as ℂ or ℂˣ, Brown representability gives a spectrum I<sub>A</sub> with \[X, Σᵏ I<sub>A</sub>\] = Hom(πₖX, A). The Anderson dual I\_ℤ is the fibre of the map I\_ℂ → I\_ℂˣ induced by z ↦ exp(2πiz).
 
-**Problem.** Let Ωᴴₖ be the bordism group of k-manifolds with tangential structure H, which is πₖMTH. Then \[MTH, Σⁿ⁺² I\_ℤ\], the group Freed and Hopkins use for anomalies of n-dimensional theories, is an extension of Hom(Ωᴴₙ₊₂, ℤ) by Ext(Ωᴴₙ₊₁, ℤ). If the bordism groups are finitely generated, the subgroup is Hom(tors Ωᴴₙ₊₁, ℚ/ℤ).
+**Problem.** Let Ωᴴₖ = πₖMTH be the bordism group of k-manifolds with tangential structure H. Then \[MTH, Σⁿ⁺² I\_ℤ\], the group Freed and Hopkins use for anomalies of n-dimensional theories, is an extension of Hom(Ωᴴₙ₊₂, ℤ) by Ext(Ωᴴₙ₊₁, ℤ).
 
-**How the definition helps.** Defining I\_ℤ as the fibre of I\_ℂ → I\_ℂˣ gives a long exact sequence, because 0 → ℤ → ℂ → ℂˣ → 0 is an injective resolution of ℤ (our own). Its kernel term is Hom(Ωᴴₙ₊₂, ℤ), and its cokernel term is Ext(Ωᴴₙ₊₁, ℤ) (our own). The free quotient holds integer bordism invariants, such as integrals of the anomaly polynomial; the torsion subgroup holds the global anomalies. The work moves into the Freed–Hopkins theorem that identifies invertible theories with these maps of spectra.
+**How the definition helps.** Defining I\_ℤ as the fibre of I\_ℂ → I\_ℂˣ gives a long exact sequence, because 0 → ℤ → ℂ → ℂˣ → 0 is an injective resolution of ℤ (our own). Its kernel term is Hom(Ωᴴₙ₊₂, ℤ), and its cokernel term is Ext(Ωᴴₙ₊₁, ℤ) (our own). The quotient Hom holds integer bordism invariants, such as integrals of the anomaly polynomial. The subgroup Ext is Hom(tors Ωᴴₙ₊₁, ℚ/ℤ) for finitely generated bordism groups, and it holds the global anomalies.
 
 **Wikipedia:** [Anomaly (physics)](https://en.wikipedia.org/wiki/Anomaly_%28physics%29). It says: “the Feynman-Dyson graphs only captures the perturbative local anomalies classified by integer Z classes also known as the free part”
 
@@ -3385,7 +3385,7 @@
 
 *True by definition. Confidence: medium.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 57R77. arXiv math.AT, math.DG. Level 4: research.
 
-**Definition.** A corrected cycle for smooth complex cobordism is a proper cycle map with a connection on its stable complex normal bundle, together with a correction current α modulo exact currents. The pushforward current T of its characteristic form need not be smooth, and α is chosen so that the curvature T − dα is smooth.
+**Definition.** A corrected cycle for smooth complex cobordism is a proper cycle map with a connection on its stable complex normal bundle and a correction current α. A current is a differential form with distribution coefficients, and α counts modulo exact currents (our own). The pushforward T of the characteristic form is a current, and α is chosen to make the curvature T − dα smooth.
 
 **Problem.** Curvature depends only on the smooth complex cobordism class of a corrected cycle.
 
@@ -3403,9 +3403,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology). arXiv math.AT, math.DG. Level 4: research.
 
-**Definition.** A differential bordism character is a closed curvature form with an additive ℝ/ℤ-valued function on closed geometric test cycles, whose value on a boundary is the weighted curvature integral modulo ℤ. Along a proper oriented submersion, the pushforward evaluates a character on a test cycle by pulling the cycle back, that is, taking its fibre product with the source.
+**Definition.** A differential bordism character is a closed curvature form with an additive ℝ/ℤ-valued function on closed geometric test cycles. The value of the function on a boundary is the weighted curvature integral over the bordism, modulo ℤ. The pushforward of a character along a proper oriented submersion evaluates it on the pullback of each test cycle, its fibre product with the source.
 
-**Problem.** For a proper submersion with compatible geometric orientation, this construction lifts the topological pushforward on the Anderson dual of bordism, the theory that pairs cohomology classes with bordism cycles.
+**Problem.** For a proper submersion with a compatible geometric orientation, the pushforward of characters lifts the topological pushforward on the Anderson dual of bordism. The Anderson dual of bordism is the cohomology theory that pairs its classes with bordism cycles.
 
 **How the definition helps.** Pulling back commutes with taking boundaries of test bordisms, and fibre integration of the curvature matches the boundary rule (our own argument). So the pushforward is again a character. The geometric pushforward theorem identifies its underlying map with the topological Anderson-dual pushforward.
 
@@ -3423,9 +3423,9 @@
 
 **Definition.** A degree-2k differential spin-c bordism character is closed curvature data with an additive phase in ℝ/ℤ on closed geometric spin-c (2k−1)-cycles. Its rule is that on the boundary of every geometric spin-c bordism, the phase equals the curvature integral modulo integers.
 
-**Problem.** For a Hermitian bundle with unitary connection, the reduced eta phase and its local index form represent the spin-c index image in differential Anderson duality.
+**Problem.** For a Hermitian bundle with unitary connection, the reduced eta phase and its local index form make up a degree-2k differential spin-c bordism character. This character represents the spin-c index image of the bundle in differential Anderson duality.
 
-**How the definition helps.** The Atiyah–Patodi–Singer index theorem gives exactly this rule for the curvature form, the degree-2k part of the Chern character times the Todd form, and the reduced eta phase (our own explanation). On a closed cycle the phase is half the sum of the twisted Dirac eta invariant and the kernel dimension, modulo integers. Proposition 3.52 identifies this pair with the differential spin-c index image.
+**How the definition helps.** The Atiyah–Patodi–Singer index theorem gives exactly the boundary rule for this pair (our own explanation). The curvature form is the degree-2k part of the Chern character form times the Todd form. On a closed cycle the phase is half the sum of the twisted Dirac eta invariant and the kernel dimension, modulo integers. Proposition 3.52 of the source identifies this pair with the differential spin-c index image.
 
 **Paper or page:** [Differential models for the Anderson dual to bordism theories and invertible QFT's, II](https://arxiv.org/abs/2110.14828v2). It says: “((\\mathrm{Ch}(\\nabla ^W)\\otimes \\mathrm{Todd})\|<sub>2k</sub>, \\bar{\\eta }<sub>\\nabla ^W</sub>)= \\Phi \_{\\mathrm{ABS}}(\[W, h<sup>E</sup>, \\nabla ^E, 0\]\\otimes \\gamma \_K).”
 
@@ -3441,9 +3441,9 @@
 
 **Definition.** A degree-2k differential spinᶜ bordism character is closed curvature data with an additive ℝ/ℤ-valued phase on closed geometric spinᶜ (2k−1)-cycles over the base. Its rule is that on the boundary of every geometric bordism, the phase equals the curvature integral modulo integers.
 
-**Problem.** For a Hermitian bundle with compatible connection, the differential Atiyah–Bott–Shapiro pairing uses the total degree-2k part of the Chern character times the Todd series. Its evaluation is the twisted Dirac operator’s reduced eta invariant, a measure of spectral asymmetry that includes the kernel contribution.
+**Problem.** For a Hermitian bundle with compatible connection, the differential Atiyah–Bott–Shapiro pairing gives a degree-2k differential spinᶜ bordism character. Its curvature is the degree-2k part of Chern character times Todd form, and its phase is the twisted Dirac operator's reduced eta invariant.
 
-**How the definition helps.** The index theorem for manifolds with boundary shows that the local index form and the reduced eta invariant obey this rule modulo integers (our own). So they form a character (our own). Identifying it with the differential Atiyah–Bott–Shapiro pairing takes the differential orientation theorem (our own).
+**How the definition helps.** The index theorem for manifolds with boundary shows that the local index form and the reduced eta invariant obey this rule modulo integers (our own). So they form a character (our own). Here the reduced eta invariant measures the spectral asymmetry of the twisted Dirac operator and includes the kernel contribution. Identifying the character with the differential Atiyah–Bott–Shapiro pairing takes the differential orientation theorem (our own).
 
 **Wikipedia:** [Atiyah–Bott–Shapiro orientation](https://en.wikipedia.org/wiki/Atiyah%E2%80%93Bott%E2%80%93Shapiro_orientation). It says: “These represent the Â genus and the Todd genus.”
 
@@ -3461,7 +3461,7 @@
 
 **Definition.** Fix a tangential structure, and let B be the bordism group of closed (n−1)-dimensional backgrounds with that structure. A flat character is an additive map B → ℝ/ℤ, and it is trivial in topology when it lifts to a map B → ℝ.
 
-**Problem.** Flat characters give a subgroup of the degree n topological Anderson dual naturally isomorphic to Ext¹(B, ℤ). This group classifies abelian extensions of B by ℤ.
+**Problem.** Flat characters modulo those trivial in topology form a group naturally isomorphic to Ext¹(B, ℤ), which classifies abelian extensions of B by ℤ. It is a subgroup of the degree n topological Anderson dual of bordism.
 
 **How the definition helps.** The flat characters modulo those that lift to ℝ are Hom(B, ℝ/ℤ) modulo the image of Hom(B, ℝ) (our own derivation). Since ℝ is divisible, the sequence ℤ → ℝ → ℝ/ℤ identifies this quotient with Ext¹(B, ℤ). Comparing the character model with the spectrum definition of Anderson duality takes a separate theorem.
 
@@ -3477,9 +3477,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 57R15. arXiv math.AT, math.DG. Level 4: research.
 
-**Definition.** A differential stable isomorphism of bundle gerbes is a family of local line bundles Kᵢ with connection, whose transition maps match the gerbe multiplications and connections. Their curvatures account for the difference of the curvings, so tensoring with Kᵢ turns a module twisted by one gerbe into one twisted by the other (our own).
+**Definition.** A bundle gerbe with connection consists of line bundles with connection on the overlaps of a cover, a multiplication, and a curving 2-form (our own). A differential stable isomorphism of two such gerbes is a family of local line bundles Kᵢ with connection whose transition maps match both multiplications and connections. The curvatures of the Kᵢ account for the difference of the two curvings (our own).
 
-**Problem.** A connection-preserving stable isomorphism of gerbes gives an isomorphism between their differential spinᶜ bordism groups. It preserves the maps relating cycles to forms and underlying bordism classes.
+**Problem.** A differential stable isomorphism of bundle gerbes gives an isomorphism between the differential spinᶜ bordism groups that they twist. It preserves the maps relating cycles to forms and underlying bordism classes.
 
 **How the definition helps.** Tensoring each local spinor module of a cycle with the dual line bundle makes its gluing fit the new twist (our own explanation). The Clifford action survives, and the curving condition keeps the corrected characteristic forms, so the maps to forms and to bordism classes are kept. The operation respects boundaries, and the inverse isomorphism reverses it.
 
@@ -3496,11 +3496,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 14C30. arXiv math.AT, math.DG. Level 4: research.
 
-**Definition.** Hodge-filtered complex cobordism matches a complex cobordism cocycle with a closed filtered form by a path between their weighted complex images. In coefficient degree 2j, filtration p keeps holomorphic degrees ≥ p+j. When the topological class vanishes, the path survives as a class one degree lower (our own).
+**Definition.** A class in weight-p Hodge-filtered complex cobordism is a complex cobordism cocycle, a closed filtered form, and a path between their weighted complex images. A form is filtered when its part in coefficient degree 2j has holomorphic degree at least p+j.
 
 **Problem.** On a smooth projective complex variety, a codimension-p algebraic cobordism class that vanishes in topological complex cobordism has an Abel–Jacobi invariant. Its target is complexified cobordism in degree 2p−1 modulo the integral image and the shifted filtration p.
 
-**How the definition helps.** For a topologically trivial cycle only the path is left, and it gives a class in the stated quotient (our own). The proof builds the filtered cycle map from algebraic cobordism and identifies its topologically trivial values with elements of this quotient (our own).
+**How the definition helps.** For a topologically trivial class only the path is left, and it gives a class one degree lower, in the stated quotient (our own). The proof builds the filtered cycle map from algebraic cobordism and identifies its topologically trivial values with elements of this quotient (our own).
 
 **nLab:** [Center for Quantum and Topological Systems](https://ncatlab.org/nlab/show/Center+for+Quantum+and+Topological+Systems). It says: “This allows us to give a concrete description of an Abel-Jacobi type secondary invariant for topologically trivial cobordism cycles.”
 
@@ -3515,11 +3515,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 57R77. arXiv math.AT, math.DG. Level 4: research.
 
-**Definition.** A graded commutative MU\_∗-algebra R is Landweber exact if tensoring over MU\_∗ with R preserves every short exact sequence of graded MU\_∗MU-comodules.
+**Definition.** Let MU\_∗ be the coefficient ring of complex cobordism, and MU\_∗MU its ring of cooperations (our own). A graded commutative MU\_∗-algebra R is Landweber exact if tensoring over MU\_∗ with R preserves every short exact sequence of graded MU\_∗MU-comodules.
 
 **Problem.** On compact smooth manifolds, tensoring smooth complex cobordism with R gives a multiplicative differential extension of the corresponding cohomology theory when R is Landweber exact.
 
-**How the definition helps.** Because R is Landweber exact, tensoring every structure map of smooth complex cobordism with R, including the maps on forms, keeps the differential extension sequence exact (our own outline). The Landweber exact base-change theorem for smooth complex cobordism proves this on compact manifolds. The multiplication of R gives the product.
+**How the definition helps.** Because R is Landweber exact, tensoring the structure maps of smooth complex cobordism with R keeps the differential extension sequence exact (our own outline). The Landweber exact base-change theorem for smooth complex cobordism proves this on compact manifolds. The multiplication of R gives the product.
 
 **nLab:** [differential cobordism cohomology](https://ncatlab.org/nlab/show/differential+cobordism+cohomology). It says: “By tensoring with a Landweber exact ring, this induces various other differential cohomology theories, such as differential elliptic cohomology.”
 
@@ -3533,11 +3533,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 55P60. arXiv math.AT. Level 4: research.
 
-**Definition.** Fix a prime p and a p-local Landweber exact BP\_∗-algebra E\_∗, and put Iₙ = (p, v₁, …, vₙ₋₁) for n ≥ 1. The theory is vₙ-periodic when E\_∗/Iₙ is nonzero and vₙ acts invertibly on it, so its formal group reaches height n but no greater height.
+**Definition.** Fix a prime p, and let BP\_∗ be the coefficient ring of Brown–Peterson theory, with ideals Iₙ = (p, v₁, …, vₙ₋₁) (our own). A Landweber exact BP\_∗-algebra E\_∗ gives a homology theory E by tensoring BP-homology with E\_∗ (our own). The theory E is vₙ-periodic when E\_∗/Iₙ is nonzero and vₙ acts invertibly on it.
 
-**Problem.** For every spectrum X, its E-homology vanishes exactly when its K(m)-homology vanishes for every 0 ≤ m ≤ n. Hence E(n), Morava E-theory Eₙ and all such theories give the same localization Lₙ.
+**Problem.** Let E be Landweber exact and vₙ-periodic, and let X be a spectrum. Then E\_∗(X) vanishes exactly when K(m)\_∗(X) vanishes for every Morava K-theory K(m) with 0 ≤ m ≤ n.
 
-**How the definition helps.** By Landweber's filtration of comodules, the acyclic spectra of a Landweber exact theory depend only on which heights its formal group reaches (our own summary of Hovey's argument). Every vₙ-periodic theory reaches exactly the heights 0 to n, like E(n). So all these theories have the Bousfield class of E(n).
+**How the definition helps.** By Landweber's filtration of comodules, the spectra on which a Landweber exact theory vanishes depend only on which heights its formal group reaches (our own summary of Hovey's argument). Every vₙ-periodic theory reaches exactly the heights 0 to n, like the Johnson–Wilson theory E(n). So all these theories, Morava E-theory Eₙ among them, vanish on the same spectra as E(n) and give the same localization Lₙ.
 
 **Paper or page:** [An elementary proof of the chromatic Smith fixed point theorem](https://arxiv.org/abs/2303.02022). It says: “Let E∗ be Landweber exact and vₙ–periodic. A spectrum is E∗–acyclic if and only if it is K(m)∗–acyclic for 0 ≤ m ≤ n.”
 
@@ -3552,11 +3552,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 55T25. arXiv math.AT. Level 4: research.
 
-**Definition.** At a prime p and height h ≥ 1, the extended stabilizer group 𝔾ₕ is the group of symmetries of the Honda formal group over 𝔽ₚʰ. It combines the formal group's automorphisms with Gal(𝔽ₚʰ/𝔽ₚ) by semidirect product. A BP\_∗BP-comodule is Iₕ-nilpotent if a power of Iₕ = (p, v₁, …, vₕ₋₁) kills each element.
+**Definition.** At a prime p and height h ≥ 1, the extended stabilizer group 𝔾ₕ is the symmetry group of the Honda formal group over 𝔽ₚʰ. It combines the automorphisms of the formal group with Gal(𝔽ₚʰ/𝔽ₚ) by semidirect product. A BP\_∗BP-comodule is Iₕ-nilpotent if a power of Iₕ = (p, v₁, …, vₕ₋₁) kills each element.
 
-**Problem.** For an Iₕ-nilpotent comodule M, Ext over BP\_∗BP from BP\_∗ to vₕ⁻¹M is continuous 𝔾ₕ-cohomology with coefficients Eₕ\_∗ ⊗BP∗ M.
+**Problem.** For an Iₕ-nilpotent comodule M, the Ext groups over BP\_∗BP from BP\_∗ to vₕ⁻¹M are the continuous cohomology groups of 𝔾ₕ. The coefficients are Eₕ\_∗ ⊗ M, tensored over BP\_∗, where Eₕ\_∗ is the coefficient ring of Morava E-theory.
 
-**How the definition helps.** After inverting vₕ, an Iₕ-nilpotent comodule lives where the formal group has height exactly h, and there every formal group is locally the Honda one (our own explanation). So only its symmetry group 𝔾ₕ is left. Morava's change-of-rings theorem makes this precise.
+**How the definition helps.** After inverting vₕ, an Iₕ-nilpotent comodule lives at height exactly h, and there every formal group is locally the Honda one (our own explanation). So only its symmetry group 𝔾ₕ is left. Morava's change-of-rings theorem makes this precise.
 
 **nLab:** [Morava stabilizer group](https://ncatlab.org/nlab/show/Morava+stabilizer+group). It says: “This is called the Morava stabilizer group.”
 
@@ -3572,11 +3572,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 14L05. arXiv math.AT. Level 4: research.
 
-**Definition.** Fix a prime p. A homogeneous ideal of BP\_∗ is invariant if the BP\_∗BP-coaction maps it into itself, which means it does not depend on the choice of coordinate on the formal group (our own gloss). Set Iₙ = (p, v₁, …, vₙ₋₁) for n ≥ 1, the ideal that cuts out height at least n.
+**Definition.** Fix a prime p, and let BP\_∗ = ℤ₍ₚ₎\[v₁, v₂, …\] be the coefficient ring of Brown–Peterson theory (our own). A homogeneous ideal of BP\_∗ is invariant if the BP\_∗BP-coaction maps it into itself. This means it does not depend on the choice of coordinate on the formal group (our own gloss).
 
-**Problem.** At a prime p, the invariant prime ideals of BP\* are 0, the ideals (p, v₁, …, vₙ₋₁) for n ≥ 1, and their union. So Landweber's exactness test needs to check only these ideals.
+**Problem.** The invariant prime ideals of BP\_∗ are 0, the ideals Iₙ = (p, v₁, …, vₙ₋₁) for n ≥ 1, and their union. So Landweber's exactness test needs to check only these ideals.
 
-**How the definition helps.** Over an algebraically closed field, formal groups are classified by height (Lazard), so a closed set that every coordinate change preserves is cut out by height conditions (our own explanation). The irreducible ones are the loci of height at least n. Landweber's proof makes this algebraic, using the generators vᵢ of Hazewinkel or Araki.
+**How the definition helps.** Over an algebraically closed field, height classifies formal groups (Lazard), so an invariant closed set is cut out by height conditions (our own explanation). The ideal Iₙ cuts out height at least n, and these loci are the irreducible ones. Landweber's proof makes this algebraic, using the generators vᵢ of Hazewinkel or Araki.
 
 **Wikipedia:** [Landweber exact functor theorem](https://en.wikipedia.org/wiki/Landweber_exact_functor_theorem). It says: “the only prime ideals of BP∗ which are invariant under coaction of BP∗BP are the Iₙ = (p,v₁,…, vₙ).”
 
@@ -3590,11 +3590,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 55R35. arXiv math.AT. Level 4: research.
 
-**Definition.** The p-series \[p\](y) of a one-dimensional formal group law adds the variable y to itself p times with the group law. Over a complete local ring of residue characteristic p, the formal group has height n when \[p\](y), reduced to the residue field, starts in degree pⁿ.
+**Definition.** The p-series \[p\](y) of a one-dimensional formal group law adds the variable y to itself p times with the group law. Over a complete local ring of residue characteristic p, it has height n when \[p\](y) over the residue field starts in degree pⁿ.
 
-**Problem.** For Morava E-theory at height n, Eₙ\*(BCₚ) ≅ Eₙ\*\[\[y\]\]/(\[p\](y)) is free of rank pⁿ over Eₙ\*. Similarly K(n)\*(BCₚ) is K(n)\*\[y\] modulo y to the power pⁿ.
+**Problem.** Let BCₚ be the classifying space of the cyclic group of order p. For Morava E-theory at height n, Eₙ\*(BCₚ) ≅ Eₙ\*\[\[y\]\]/(\[p\](y)) is free of rank pⁿ over Eₙ\*.
 
-**How the definition helps.** The Gysin sequence gives E\*(BCₚ) as E\*\[\[y\]\] modulo \[p\](y), the Euler class of the p-th tensor power of the universal line bundle (our own outline). Weierstrass preparation writes \[p\](y) as a unit times a monic polynomial of degree pⁿ, the height degree. So the quotient is free of rank pⁿ, and for K(n), where \[p\](y) is a unit times y to the power pⁿ, it is the truncated polynomial ring.
+**How the definition helps.** The Gysin sequence gives E\*(BCₚ) as E\*\[\[y\]\] modulo \[p\](y), the Euler class of the p-th tensor power of the universal line bundle (our own outline). Weierstrass preparation writes \[p\](y) as a unit times a monic polynomial of degree pⁿ, the height degree. So the quotient is free of rank pⁿ. For Morava K-theory K(n), \[p\](y) is a unit times y to the power pⁿ, so K(n)\*(BCₚ) is K(n)\*\[y\] modulo that power.
 
 **Paper or page:** [An elementary proof of the chromatic Smith fixed point theorem](https://arxiv.org/abs/2303.02022), [An elementary proof of the chromatic Smith fixed point theorem](https://arxiv.org/abs/2303.02022). It says: “If A is a finite abelian p-group, then Eₙ\*(BA) is a free Eₙ\*–module of rank \|A\|ⁿ”
 
@@ -3608,7 +3608,7 @@
 
 *True by definition.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 14L05. arXiv math.AT. Level 4: research.
 
-**Definition.** Fix a finite-height formal group f over a perfect field k of characteristic p. A deformation of f over a complete local ring with residue field k is a formal group there with an identification of its special fibre with f. The Lubin–Tate ring represents deformations up to isomorphisms that respect this identification, so a symmetry of f acts on it by changing the identification.
+**Definition.** Fix a formal group f of finite height over a perfect field k of characteristic p. A deformation of f is a formal group over a complete local ring with residue field k, with its reduction identified with f. The Lubin–Tate ring is the ring whose maps to such a ring correspond to deformations over it, up to isomorphisms that respect the identification.
 
 **Problem.** The automorphism group of f acts on the Lubin–Tate ring by ring maps. Through the Landweber exact functor theorem it acts on the homology theory given by Morava E-theory Eₙ.
 
@@ -3626,15 +3626,15 @@
 
 *True by definition.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 57R90, 57R15. arXiv math.AT. Level 4: research.
 
-**Definition.** For a tangential structure B → BO, the Madsen–Tillmann spectrum MTB is the Thom spectrum of minus the pulled-back universal bundle. The Pontryagin–Thom theorem computes the homotopy groups of a Thom spectrum as bordism of manifolds with the structure on their stable normal bundle.
+**Definition.** A tangential structure is a map B → BO, such as BSpin → BO, and a B-structure on a bundle is a lift of its classifying map to B. The Madsen–Tillmann spectrum MTB is the Thom spectrum of minus the universal bundle pulled back to B.
 
 **Problem.** πₙMTB is the bordism group of n-manifolds with B-structure on the tangent bundle. In particular MTPin⁺ is MPin⁻, so pin⁺ bordism groups are the homotopy groups of the Thom spectrum of the universal pin⁻ bundle.
 
-**How the definition helps.** The stable normal bundle of M is −TM, so a B-structure on TM gives the normal map that Pontryagin–Thom needs for MTB (our own). For pin⁺, the work is the fact that V has a pin⁺ structure exactly when −V has a pin⁻ structure. It follows from w₁(−V) = w₁(V) and w₂(−V) = w₂(V) + w₁(V)², with pin⁺ meaning w₂ = 0 and pin⁻ meaning w₂ + w₁² = 0 (our own).
+**How the definition helps.** The stable normal bundle of M is −TM, so a B-structure on TM is the structure on the normal bundle that MTB encodes (our own). The Pontryagin–Thom theorem computes the homotopy groups of a Thom spectrum as bordism of manifolds with that structure on the stable normal bundle. For pin⁺, the work is the fact that V has a pin⁺ structure exactly when −V has a pin⁻ structure. It follows from w₁(−V) = w₁(V) and w₂(−V) = w₂(V) + w₁(V)², with pin⁺ meaning w₂ = 0 and pin⁻ meaning w₂ + w₁² = 0 (our own).
 
 **nLab:** [pin⁺ bordism](https://ncatlab.org/nlab/show/pin%E2%81%BA+bordism). It says: “Thus the homotopy groups of MTB are naturally isomorphic to the bordism groups of manifolds with (B, f)-structures on their tangent bundles.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Transversality allows correction current pullback
 
@@ -3642,9 +3642,9 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 55N22 (Bordism and cobordism theories and formal group laws in algebraic topology), 57R77, 58A25. arXiv math.AT, math.DG. Level 4: research.
 
-**Definition.** For a smooth cycle map f, the normal covectors are the nonzero covectors ξ at a point f(x) with ξ ∘ dfₓ = 0. Choose the correcting current so that its wavefront set, the directions in which it is singular, lies in these normal covectors.
+**Definition.** The wavefront set of a current is the set of covectors that give the directions in which it is singular. The normal covectors of a smooth map f are the nonzero covectors ξ at a point f(x) with ξ ∘ dfₓ = 0. The correcting current of a cycle map f is chosen with its wavefront set inside the normal covectors of f.
 
-**Problem.** Every smooth map transverse to the cycle map can pull back the chosen correcting current.
+**Problem.** A correcting current with wavefront set in the normal covectors of the cycle map f has a pullback along every smooth map transverse to f.
 
 **How the definition helps.** If g is transverse to f, no nonzero covector annihilates both dg and df, so the wavefront set misses the normal covectors of g (our own). Hörmander's pullback theorem for distributions then defines the pullback (our own). The paper finds such a current by changing a given one by an exact current.
 
@@ -3660,9 +3660,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 55N31 (Persistent homology and applications, topological data analysis). arXiv math.AT. Level 4: research.
 
-**Definition.** A real-indexed persistence module over a field is a family of vector spaces with compatible linear maps for s ≤ t. It is q-tame if the map for every s &lt; t has finite rank, even when the spaces themselves are infinite-dimensional.
+**Definition.** A real-indexed persistence module over a field is a family of vector spaces with compatible linear maps for s ≤ t. It is q-tame if the map for every s &lt; t has finite rank, even when the spaces themselves are infinite-dimensional. Two modules are δ-interleaved when maps that shift the parameter by δ go each way and compose to the structure maps for shift 2δ (our own).
 
-**Problem.** Two δ-interleaved q-tame persistence modules have persistence diagrams with a δ-matching. So the bottleneck distance between their diagrams is at most δ.
+**Problem.** The persistence diagrams of two δ-interleaved q-tame persistence modules have a δ-matching, a partial pairing that moves each point by at most δ. So the bottleneck distance between their diagrams is at most δ.
 
 **How the definition helps.** The persistence diagram counts bars by ranks of maps between separated parameters, so finite ranks are all it needs (our own explanation). The algebraic stability theorem for q-tame modules then turns a δ-interleaving into a δ-matching. This matching bounds the bottleneck distance by δ by definition.
 
@@ -3698,11 +3698,11 @@
 
 *True by definition. Confidence: medium.* MSC 55N34 (Elliptic cohomology), 58J26, 55N22. arXiv math.AT. Level 4: research.
 
-**Definition.** After inverting 2, the oriented cobordism ring is polynomial on \[ℂP²\], \[ℍP²\] and classes x₄ₖ (k ≥ 3) on which all elliptic genera vanish. Baas's construction kills the x₄ₖ and gives a homology theory Ell with coefficients ℤ\[1/2\]\[δ, ε\]. Landweber, Ravenel and Stong's periodic version also inverts Δ = ε(δ² − ε)².
+**Definition.** The elliptic homology theory Ell is the quotient of oriented cobordism MSO\[1/2\] by Baas's construction, which kills the classes x₄ₖ for k ≥ 3. Here the oriented cobordism ring with 2 inverted is polynomial on \[ℂP²\], \[ℍP²\] and classes x₄ₖ on which all elliptic genera vanish. So Ell has coefficients ℤ\[1/2\]\[δ, ε\], where δ and ε are the images of \[ℂP²\] and \[ℍP²\].
 
 **Problem.** The universal Ochanine elliptic genus Ω<sup>SO</sup> → ℤ\[1/2\]\[δ, ε\] is the effect on homotopy groups of a map of ring spectra MSO\[1/2\] → Ell.
 
-**How the definition helps.** Ell is made by killing the generators on which the genus vanishes. So the quotient map from MSO\[1/2\] exists by construction and induces the genus on homotopy. The work moves into showing that the quotient is a homology theory, by Baas's construction or, after inverting Δ, by Landweber exactness. It also moves into choosing the generators and into Mironov's proof that the map is multiplicative.
+**How the definition helps.** Ell is made by killing the generators on which the genus vanishes. So the quotient map from MSO\[1/2\] exists by construction and induces the genus on homotopy. The work moves into showing that the quotient is a homology theory, by Baas's construction or, after inverting Δ = ε(δ² − ε)², by Landweber exactness. It also moves into choosing the generators and into Mironov's proof that the map is multiplicative.
 
 **nLab:** [SO orientation of elliptic cohomology](https://ncatlab.org/nlab/show/SO+orientation+of+elliptic+cohomology). It says: “By construction, this comes with a quotient map MSO\[½\] ⟶ Ell which is a map of ring spectra by (Mironov 78).”
 
@@ -3758,7 +3758,7 @@
 
 **Problem.** Let a torus act on a compact oriented manifold M, and let α be equivariantly closed. Then ∫<sub>M</sub> α = Σ<sub>F</sub> ∫<sub>F</sub> α\|<sub>F</sub> / e<sub>T</sub>(N<sub>F</sub>), summed over fixed components F, where e<sub>T</sub>(N<sub>F</sub>) is the equivariant Euler class of the normal bundle of F.
 
-**How the definition helps.** Pick an invariant 1-form θ with θ(X\#) ≠ 0 off the fixed set. Then d\_𝔤θ = dθ − θ(X\#) has an invertible degree-zero part, so off the fixed set α = d\_𝔤(θα/d\_𝔤θ) (our own). Stokes' theorem on M minus small tubes around the fixed set leaves only boundary terms. These terms tend to the fixed-point contributions as the tubes shrink. The work moves into this local calculation on a normal fibre, which produces the Euler class.
+**How the definition helps.** Pick an invariant 1-form θ with θ(X\#) ≠ 0 off the fixed set. Then d\_𝔤θ = dθ − θ(X\#) has an invertible degree-zero part, so off the fixed set α = d\_𝔤(θα/d\_𝔤θ) (our own). Stokes' theorem on M minus small tubes around the fixed set leaves only boundary terms, which tend to the fixed-point contributions as the tubes shrink. The work moves into this local calculation on a normal fibre, which produces the Euler class.
 
 **Wikipedia:** [Equivariant differential form](https://en.wikipedia.org/wiki/Equivariant_differential_form), [Localization formula for equivariant cohomology](https://en.wikipedia.org/wiki/Localization_formula_for_equivariant_cohomology). It says: “The integral of an equivariantly closed form may be evaluated from its restriction to the fixed point by means of the localization formula.”
 
@@ -3772,9 +3772,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55N91 (Equivariant homology and cohomology in algebraic topology), 55P91. arXiv math.AT. Level 4: research.
 
-**Definition.** An RO(G)-graded cohomology theory has groups indexed by formal differences of finite-dimensional real G-representations, not just by integers. Smashing with Sⱽ, the one-point compactification of a representation V, shifts degree by V. So a G-manifold can have a fundamental class in a representation degree (our own).
+**Definition.** An RO(G)-graded cohomology theory has groups indexed by formal differences of finite-dimensional real G-representations, not just by integers. Smashing with Sⱽ, the one-point compactification of a representation V, shifts degree by V.
 
-**Problem.** Let G be finite and M a closed smooth G-manifold with a tangent bundle oriented in Bredon cohomology of fixed representation degree V. Equivariant Poincaré duality with the given Mackey functor coefficients exchanges cohomological degree α with homological degree V−α.
+**Problem.** Let G be a finite group and M a closed smooth G-manifold whose tangent bundle is oriented, in RO(G)-graded Bredon cohomology, with representation degree V. Then equivariant Poincaré duality with the given Mackey functor coefficients exchanges cohomological degree α with homological degree V−α.
 
 **How the definition helps.** The equivariant fundamental class of M has degree V, so only a representation grading can hold it (our own explanation). Equivariant Atiyah duality uses the stable normal bundle of an equivariant embedding. The orientation gives a Thom isomorphism that turns this bundle shift into the shift by V.
 
@@ -3790,11 +3790,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55N91 (Equivariant homology and cohomology in algebraic topology), 53D20, 14M15. arXiv math.AT, math.SG. Level 4: research.
 
-**Definition.** A torus action on a compact manifold is GKM when it is equivariantly formal, with finitely many fixed points and pairwise independent weights at each. Then the points with a codimension-one stabilizer lie on invariant 2-spheres, each joining two fixed points. These spheres are the edges of a graph on the fixed points.
+**Definition.** A torus action on a compact manifold is GKM when it is equivariantly formal, with finitely many fixed points and pairwise independent weights at each. Equivariantly formal means that the equivariant cohomology is a free module over the polynomial ring H\*(BT) of the torus T (our own). The GKM graph has the fixed points as vertices and the invariant 2-spheres, each labelled by its weight, as edges.
 
-**Problem.** For a GKM action, rational equivariant cohomology is the ring of tuples of polynomials, one per fixed point, with the right divisibility across edges. Across each edge, the difference must be divisible by that edge's weight.
+**Problem.** For a GKM action, rational equivariant cohomology is a ring of tuples of polynomials in H\*(BT; ℚ), one for each fixed point. A tuple belongs to it exactly when, across each edge, the difference of the two polynomials is divisible by the weight of the edge.
 
-**How the definition helps.** By localization, formality makes restriction to the fixed points injective, and the Chang–Skjelbred lemma cuts out the image using the one-dimensional orbits (our own). Pairwise independent weights make those orbits a union of 2-spheres with two fixed points each, so the condition becomes one divisibility per edge (our own). The work went into localization and the Chang–Skjelbred lemma; the GKM condition makes their output combinatorial (our own).
+**How the definition helps.** By localization, formality makes restriction to the fixed points injective, and the Chang–Skjelbred lemma cuts out the image using the one-dimensional orbits (our own). Pairwise independent weights make those orbits a union of 2-spheres with two fixed points each, so the condition becomes one divisibility per edge (our own). The work is in localization and the Chang–Skjelbred lemma, and the GKM condition makes their output combinatorial (our own).
 
 **Wikipedia:** [GKM variety](https://en.wikipedia.org/wiki/GKM_variety). It says: “The torus action of a GKM variety must be skeletal: both the set of fixed points of the action, and the number of one-dimensional orbits of the action, must be finite.”
 
@@ -3808,7 +3808,7 @@
 
 *True by definition.* MSC 55P35 (Loop spaces), 22E67, 14M15. arXiv math.AT, math.RT. Level 4: research.
 
-**Definition.** Let K be a compact connected Lie group with complexification G. Pressley and Segal identify the affine Grassmannian of G, up to homotopy, with the based loop group ΩK. So the affine Grassmannian gets two products, pointwise multiplication and concatenation of loops.
+**Definition.** Let K be a compact connected Lie group with complexification G. The affine Grassmannian Gr<sub>G</sub> is the quotient G(ℂ((t)))/G(ℂ\[\[t\]\]). Its loop-group model is the based loop group ΩK, which has two products: pointwise multiplication and concatenation of loops.
 
 **Problem.** The homology H\_\*(Gr<sub>G</sub>; ℤ) of the affine Grassmannian, with the Pontryagin product from the loop-group model, is a commutative ring.
 
@@ -3816,7 +3816,7 @@
 
 **Wikipedia:** [Loop group](https://en.wikipedia.org/wiki/Loop_group). It says: “Its pointwise product and the usual concatenation of based loops are different operations, but they induce the same multiplication up to homotopy; this is a manifestation of the Eckmann–Hilton argument.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining stabilization as a limit makes it commute with functor categories
 
@@ -3824,7 +3824,7 @@
 
 *True by definition.* MSC 55P42 (Stable homotopy theory, spectra), 18N60. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** For an ∞-category D with finite limits, the stabilization Stab(D) is the limit of the tower ⋯ → D∗ → D∗ of pointed objects under the loop functor Ω. For spaces this gives spectra, sequences of pointed spaces each the loop space of the next.
+**Definition.** Let D be an ∞-category with finite limits, and D∗ its ∞-category of pointed objects. The stabilization Stab(D) is the limit of the tower ⋯ → D∗ → D∗ in which every map is the loop functor Ω. For spaces this gives spectra, sequences of pointed spaces each the loop space of the next.
 
 **Problem.** For an ∞-category C and an ∞-category D with finite limits, Stab(Fun(C, D)) is equivalent to Fun(C, Stab(D)). In particular, the stabilization of presheaves of spaces on C is the ∞-category of presheaves of spectra on C.
 
@@ -3842,11 +3842,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55P42 (Stable homotopy theory, spectra), 55P25, 55N20. arXiv math.AT. Level 4: research.
 
-**Definition.** For a commutative ring spectrum R, the R-dual of an R-module N is the function module Fᴿ(N, R). An R-orientation of a rank-r bundle is a degree-r Thom class that restricts to an R-generator on every fibre. It gives a Thom isomorphism: R smashed with the Thom spectrum is R smashed with the base, shifted by r.
+**Definition.** For a commutative ring spectrum R, the R-dual of an R-module N is the function module Fᴿ(N, R). An R-orientation of a rank-r bundle is a degree-r class in the R-cohomology of its Thom space that restricts to a generator on every fibre.
 
 **Problem.** If a closed smooth n-manifold M has an R-orientation of its normal bundle, then the R-dual of R ∧ M₊ is R ∧ Σ⁻ⁿM₊. Taking homotopy groups gives Poincaré duality Rᵏ(M) ≅ Rₙ₋ₖ(M).
 
-**How the definition helps.** Atiyah duality identifies the R-dual of R ∧ M₊ with R smashed with the Thom spectrum of the stable normal bundle (our own explanation). The orientation's Thom isomorphism turns this into R ∧ Σ⁻ⁿM₊. Taking π₋ₖ gives Rᵏ(M) ≅ Rₙ₋ₖ(M).
+**How the definition helps.** Atiyah duality identifies the R-dual of R ∧ M₊ with R smashed with the Thom spectrum of the stable normal bundle (our own explanation). An R-orientation gives a Thom isomorphism: R smashed with the Thom spectrum is R smashed with the base, shifted by the rank. The stable normal bundle has rank −n, so the R-dual is R ∧ Σ⁻ⁿM₊. Taking π₋ₖ gives Rᵏ(M) ≅ Rₙ₋ₖ(M).
 
 **nLab:** [Thom spectrum](https://ncatlab.org/nlab/show/Thom+spectrum). It says: “In that case Th(N X) -- the Thom spectrum of its stable normal bundle is the corresponding dual object.”
 
@@ -3863,15 +3863,15 @@
 
 *True by definition. Confidence: medium.* MSC 55P42 (Stable homotopy theory, spectra), 55N20, 55P65. arXiv math.AT. Level 4: research.
 
-**Definition.** A spectrum can be modeled by an excisive functor from finite pointed homotopy types to spaces. It sends the point to a contractible space and every homotopy pushout square to a homotopy pullback square.
+**Definition.** An excisive functor is a functor from finite pointed homotopy types to spaces that sends every homotopy pushout square to a homotopy pullback square. A spectrum can be modeled by an excisive functor that also sends the point to a contractible space.
 
-**Problem.** For a pushout of finite pointed homotopy types, the functor gives a pullback square of values. The associated spectrum-valued functor gives a Mayer–Vietoris long exact sequence of homotopy groups.
+**Problem.** An excisive functor E sends a homotopy pushout square of finite pointed homotopy types to a homotopy pullback square of values. The values of the associated spectrum-valued functor then form a Mayer–Vietoris long exact sequence of homotopy groups.
 
 **How the definition helps.** The theorem is the excision condition itself: a pushout of inputs becomes a pullback of values. Excision on the suspension square gives E(X) ≃ ΩE(ΣX), so the values on successive suspensions form a spectrum (our own explanation). A pullback square of spectra gives a Mayer–Vietoris long exact sequence of homotopy groups.
 
 **nLab:** [excisive (∞,1)-functor](https://ncatlab.org/nlab/show/excisive+%28%E2%88%9E%2C1%29-functor). It says: “then excisive functors that send the point to the point (up to equivalence) are still equivalent to spectra (spectrum objects)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite homotopy groups make Brown–Comenetz double duality an equivalence
 
@@ -3879,11 +3879,11 @@
 
 *Rules out counterexamples.* MSC 55P42 (Stable homotopy theory, spectra), 55N20. arXiv math.AT. Level 4: research.
 
-**Definition.** The Brown–Comenetz dual of a spectrum X is IX = F(X, I), where I is the Brown–Comenetz spectrum. Its homotopy groups are the Pontryagin duals πₙ(IX) ≅ Hom(π₋ₙX, ℚ/ℤ). The natural double-duality map X → I(IX) acts on each homotopy group as the double-dual map A → Hom(Hom(A, ℚ/ℤ), ℚ/ℤ) (our own).
+**Definition.** The Brown–Comenetz spectrum I is the spectrum with \[X, I\] ≅ Hom(π₀X, ℚ/ℤ) for all spectra X. The Brown–Comenetz dual of X is the function spectrum IX = F(X, I). Its homotopy groups are the Pontryagin duals πₙ(IX) ≅ Hom(π₋ₙX, ℚ/ℤ).
 
 **Problem.** If every stable homotopy group of a spectrum X is finite, then the double-duality map X → I(IX) is an equivalence.
 
-**How the definition helps.** A finite abelian group equals its Pontryagin double dual, so the map is an isomorphism on every homotopy group (our own). For A = ℤ the double dual is the profinite integers ℤ̂, so Hℤ is not its own double dual (our own).
+**How the definition helps.** The double-duality map X → I(IX) acts on each homotopy group A as the double-dual map A → Hom(Hom(A, ℚ/ℤ), ℚ/ℤ) (our own). A finite abelian group equals its Pontryagin double dual, so the map is an isomorphism on every homotopy group (our own). For A = ℤ the double dual is the profinite integers ℤ̂, so Hℤ is not its own double dual (our own).
 
 **nLab:** [Brown-Comenetz duality](https://ncatlab.org/nlab/show/Brown-Comenetz+duality). It says: “If X is a spectrum whose stable homotopy groups are finite groups, then the natural "double-duality" map X → I\_ℚ/ℤ I\_ℚ/ℤ X (the unit of the corresponding continuation monad) is an equivalence”
 
@@ -3933,7 +3933,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55P42 (Stable homotopy theory, spectra), 55N20, 55P25. arXiv math.AT. Level 4: research.
 
-**Definition.** The Spanier–Whitehead dual DX of a finite spectrum X is the function spectrum F(X, S) into the sphere spectrum S. It reverses maps and satisfies D(DX) ≃ X, so homology of X becomes cohomology of DX (our own).
+**Definition.** The Spanier–Whitehead dual DX of a finite spectrum X is the function spectrum F(X, S) into the sphere spectrum S. The functor D reverses maps and satisfies D(DX) ≃ X (our own).
 
 **Problem.** Every reduced generalized homology theory h on finite pointed CW complexes has a representing spectrum E (Adams). Thus hₙ(X) ≅ πₙ(E ∧ X) naturally in finite pointed X.
 
@@ -3951,7 +3951,7 @@
 
 *True by definition. Confidence: medium.* MSC 55P42 (Stable homotopy theory, spectra), 18N60. arXiv math.AT. Level 4: research.
 
-**Definition.** The stabilization of a pointed ∞-category C with finite limits is the limit of the tower ⋯ → C → C in which every map is Ω. So an object is a sequence X₀, X₁, … with equivalences Xₙ ≃ ΩXₙ₊₁ for all n ≥ 0 (our own).
+**Definition.** Let C be a pointed ∞-category with finite limits and loop functor Ω. The stabilization of C is the limit of the tower ⋯ → C → C in which every map is Ω. So an object is a sequence X₀, X₁, … with equivalences Xₙ ≃ ΩXₙ₊₁ for all n ≥ 0 (our own).
 
 **Problem.** The loop functor on the stabilization is an equivalence. Its inverse sends X₀, X₁, … to X₁, X₂, ….
 
@@ -3959,7 +3959,7 @@
 
 **nLab:** [stabilization](https://ncatlab.org/nlab/show/stabilization). It says: “The stabilization Stab(C) of C is the (∞,1)-limit (in the (∞,1)-category of (∞,1)-categories) of the tower of applications of the loop space functor”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Commutative S-algebras make the smash product the coproduct of E∞ rings
 
@@ -3967,11 +3967,11 @@
 
 *True by definition.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 55P42. arXiv math.AT. Level 4: research.
 
-**Definition.** A commutative S-algebra is a commutative monoid in S-modules under smash product: a unit and an associative, commutative multiplication (our own gloss).
+**Definition.** S-modules are a category of spectra whose smash product is strictly associative, commutative and unital (our own). A commutative S-algebra is a commutative monoid in S-modules: it has a unit and an associative, commutative multiplication (our own gloss).
 
 **Problem.** For commutative S-algebras A and B under a commutative S-algebra R, the smash product A ∧ B over R is their coproduct in commutative R-algebras. For cofibrant inputs it is also the homotopy pushout of E∞ rings.
 
-**How the definition helps.** Among commutative monoids, the monoidal product is the coproduct (our own). Maps from A and B to a commutative R-algebra C combine uniquely into A ∧ B → C ∧ C → C, all over R (our own). Cofibrant inputs make this point-set coproduct compute the derived one (our own).
+**How the definition helps.** Among commutative monoids, the monoidal product is the coproduct (our own). Two maps of commutative R-algebras from A and B to C combine uniquely into A ∧ B → C ∧ C → C (our own). Cofibrant inputs make this point-set coproduct compute the derived one (our own).
 
 **Wikipedia:** [Highly structured ring spectrum](https://en.wikipedia.org/wiki/Highly_structured_ring_spectrum). It says: “Therefore, is it possible to define A<sub>∞</sub>-ring spectra and E<sub>∞</sub>-ring spectra as (commutative) monoids in the category of S-modules, so called (commutative) S-algebras.”
 
@@ -3985,11 +3985,11 @@
 
 *True by definition.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 19D10. arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** For a ring spectrum R, K(R) is the algebraic K-theory of Perf(R), the compact objects of the ∞-category of R-modules. It depends only on the module ∞-category, because compactness is defined inside it (our own).
+**Definition.** For a ring spectrum R, K(R) is the algebraic K-theory of Perf(R), the perfect R-modules. A perfect module is a compact object of the ∞-category Mod(R) of R-modules: maps out of it commute with filtered colimits (our own).
 
 **Problem.** If ring spectra R and R′ have equivalent module ∞-categories, then K(R) ≃ K(R′). For example, K(R) ≃ K(End(P)) for each compact generator P of Mod(R), such as Rⁿ with its matrix ring.
 
-**How the definition helps.** An equivalence of module ∞-categories preserves compact objects, so it restricts to Perf(R) ≃ Perf(R′) and the K-theories agree (our own). Schwede–Shipley Morita theory identifies Mod(R) with modules over End(P) for a compact generator P, which gives the example (our own).
+**How the definition helps.** Compactness is defined inside the module ∞-category, so an equivalence of module ∞-categories restricts to Perf(R) ≃ Perf(R′) and the K-theories agree (our own). Schwede–Shipley Morita theory identifies Mod(R) with modules over End(P) for a compact generator P, which gives the example (our own).
 
 **Wikipedia:** [Module spectrum](https://en.wikipedia.org/wiki/Module_spectrum). It says: “Lurie defines the K-theory of a ring spectrum R to be the K-theory of the ∞-category of perfect modules over R (a perfect module being defined as a compact object in the ∞-category of module spectra).”
 
@@ -4004,7 +4004,7 @@
 
 *True by definition. Confidence: medium.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 55N22, 55R25. arXiv math.AT. Level 4: research.
 
-**Definition.** Let f, a map of connective spectra from bg to Σgl₁(S), classify a spherical bundle on BG. An E∞ R-orientation of f is a null-homotopy of its composite with Σgl₁(S) → Σgl₁(R) (our own). It trivializes the induced R-line bundle as a map of spectra (our own).
+**Definition.** Let gl₁(R) be the spectrum of units of an E∞ ring R (our own). Let a map f: bg → Σgl₁(S) of connective spectra classify a spherical bundle on BG, where bg is a spectrum with underlying space BG. An E∞ R-orientation of f is a null-homotopy of its composite with Σgl₁(S) → Σgl₁(R), which trivializes the induced R-line bundle (our own).
 
 **Problem.** Let G → O be a map of groups that deloops to a map of spectra, as for SO, Spin, String and U. Then E∞ R-orientations correspond to E∞ ring maps from the Thom spectrum MG to R.
 
@@ -4023,11 +4023,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 55R25. arXiv math.AT. Level 4: research.
 
-**Definition.** For a prime p, let f from Ω²S³ to BGL₁ of the p-complete sphere Sₚ^ extend the loop 1 − p as a double loop map. Its Thom spectrum Mf is the colimit of the Sₚ<sup>-lines</sup> that f classifies (our own). E₂ maps out of Mf are null-homotopies of p in the target (our own).
+**Definition.** For a prime p, let 𝕊ₚ be the p-complete sphere spectrum. Let f: Ω²S³ → BGL₁(𝕊ₚ) be the double loop map that extends the loop S¹ → BGL₁(𝕊ₚ) of the unit 1 − p. Its Thom spectrum Mf is the colimit of the 𝕊ₚ-lines that f classifies (our own).
 
-**Problem.** This E₂ Thom spectrum is the Eilenberg–MacLane spectrum H𝔽ₚ (Hopkins–Mahowald). Equivalently, H𝔽ₚ is the free E₂ ring over the p-complete sphere on a null-homotopy of p.
+**Problem.** The Thom spectrum Mf is an E₂ ring equivalent to the Eilenberg–MacLane spectrum H𝔽ₚ (Hopkins–Mahowald). Equivalently, H𝔽ₚ is the free E₂ ring over the p-complete sphere on a null-homotopy of p.
 
-**How the definition helps.** Ω²S³ is the free double loop space on S¹, so f is the free E₂ extension of the loop 1 − p (our own). The Thom universal property then makes Mf the free E₂ ring with p null-homotopic, and Hopkins–Mahowald identify Mf with H𝔽ₚ (our own).
+**How the definition helps.** The space Ω²S³ is the free double loop space on S¹, so f is the free E₂ extension of the loop 1 − p (our own). The Thom universal property then says that E₂ maps out of Mf are null-homotopies of p in the target (our own). So Mf is the free E₂ ring with p null-homotopic, and Hopkins–Mahowald identify Mf with H𝔽ₚ (our own).
 
 **Paper or page:** [Perfectoid rings as Thom spectra](https://arxiv.org/abs/2003.08697v2), [Perfectoid rings as Thom spectra](https://arxiv.org/abs/2003.08697v2). It says: “For all 𝔼₂-W⁺(k)-algebras A, the mapping space Map\_{Alg<sub>W⁺(k)</sub><sup>𝔼₂</sup>}(M f<sub>k,pu</sub>, A) could be naturally identified with the space of null-homotopies of the composite map W⁺(k) →m<sub>pu</sub> W⁺(k) →η A”
 
@@ -4059,9 +4059,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 55N34, 18N70. arXiv math.AT, math.AG. Level 4: research.
 
-**Definition.** An E∞-ring spectrum is a commutative algebra in the ∞-category of spectra under smash product, with commutativity holding up to all higher homotopies (our own). Unlike cohomology theories, such rings have homotopy limits, so a sheaf of them has global sections (our own).
+**Definition.** An E∞-ring spectrum is a commutative algebra in the ∞-category of spectra under smash product, with commutativity holding up to all higher homotopies (our own).
 
-**Problem.** On the smooth elliptic moduli stack, the presheaf of elliptic cohomology theories on flat charts lifts to a sheaf of E∞-ring spectra, unique up to homotopy (Goerss–Hopkins–Miller). Its global sections give periodic topological modular forms.
+**Problem.** The presheaf of elliptic cohomology theories on étale charts of the moduli stack of smooth elliptic curves lifts to a sheaf of E∞-ring spectra (Goerss–Hopkins–Miller). The lift is unique up to homotopy, and its global sections are periodic topological modular forms.
 
 **How the definition helps.** Global sections of a sheaf of E∞-rings are a homotopy limit in E∞-rings, which a diagram of mere cohomology theories lacks (our own). Goerss–Hopkins–Miller lift the elliptic theories to such a sheaf, and its global sections are periodic TMF (our own).
 
@@ -4077,7 +4077,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)). arXiv math.AT. Level 4: research.
 
-**Definition.** A finite G-Galois extension A → B is faithful if extension to B kills no nonzero module (our own). That is, B ∧ₐ M ≃ 0 implies M ≃ 0 for every A-module M (our own).
+**Definition.** In a G-Galois extension A → B of E∞ rings, a finite group G acts on B with homotopy fixed points A (our own). Also B ∧ₐ B splits as a product of copies of B, one for each element of G (our own). The extension is faithful if B ∧ₐ M ≃ 0 implies M ≃ 0 for every A-module M (our own).
 
 **Problem.** Let A → B be a faithful G-Galois extension and A → A′ any map of E∞ rings. Then A′ → A′ ∧ B over A is again a faithful G-Galois extension.
 
@@ -4095,7 +4095,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 20C20. arXiv math.AT, math.RT. Level 4: research.
 
-**Definition.** A finite G-Galois extension A → B is faithful if extension to B kills no nonzero module (our own). That is, B ∧ₐ M ≃ 0 implies M ≃ 0 for every A-module M (our own).
+**Definition.** In a G-Galois extension A → B of E∞ rings, a finite group G acts on B with homotopy fixed points A (our own). Also B ∧ₐ B splits as a product of copies of B, one for each element of G (our own). The extension is faithful if B ∧ₐ M ≃ 0 implies M ≃ 0 for every A-module M (our own).
 
 **Problem.** For a faithful G-Galois extension A → B, A-modules are the same as B-modules with a homotopy-coherent semilinear G-action. In symbols, Mod(A) is the homotopy fixed points of G acting on Mod(B).
 
@@ -4114,11 +4114,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 55P42. arXiv math.AT. Level 4: research.
 
-**Definition.** For an E∞ ring A, the Picard spectrum pic(A) is the connective spectrum of invertible A-modules and their equivalences, added by tensor product (our own). Taking it commutes with limits of symmetric monoidal module categories (our own).
+**Definition.** For an E∞ ring A, the Picard spectrum pic(A) is the connective spectrum of invertible A-modules and their equivalences, added by tensor product (our own). Its group π₀ is the Picard group Pic(A) of invertible A-modules up to equivalence (our own).
 
 **Problem.** For a faithful finite G-Galois extension A → B, pic(A) is the connective cover of pic(B)ʰᴳ. Under strong convergence, its homotopy fixed-point spectral sequence from Hˢ(G; πₜpic(B)) computes Pic(A) in total degree zero.
 
-**How the definition helps.** Galois descent gives Mod(A) ≃ Mod(B)ʰᴳ, and pic preserves this limit, so pic(A) is the connective cover of pic(B)ʰᴳ (our own). The homotopy fixed-point spectral sequence of this limit then computes Pic(A) in total degree zero. For KO → KU this gives Pic(KO) ≅ ℤ/8 (our own summary of Mathew and Stojanoska).
+**How the definition helps.** Galois descent gives Mod(A) ≃ Mod(B)ʰᴳ, and pic preserves limits of symmetric monoidal ∞-categories, so pic(A) is the connective cover of pic(B)ʰᴳ (our own). The homotopy fixed-point spectral sequence of this limit then computes Pic(A) in total degree zero. For KO → KU this gives Pic(KO) ≅ ℤ/8 (our own summary of Mathew and Stojanoska).
 
 **Paper or page:** [The inverse limit topology and profinite descent on Picard groups in K(n)-local homotopy theory](https://arxiv.org/abs/2309.05039v3). It says: “If A → B is a faithful G-Galois extension of 𝔼<sub>∞</sub>-ring spectra, then there is a natural equivalence of symmetric monoidal ∞-categories: Mod(A) ≃ (Mod(B))<sup>hG</sup>”
 
@@ -4205,11 +4205,11 @@
 
 *True by definition.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 55R25, 55N22. arXiv math.AT. Level 4: research.
 
-**Definition.** For a map f from a space X to BGL₁(S), the Thom spectrum Mf is the colimit over X of the sphere lines that f classifies (our own). Smash products commute with colimits, so this construction turns products of maps into smash products (our own).
+**Definition.** Let BGL₁(S) be the classifying space for sphere lines, the S-modules equivalent to the sphere spectrum S (our own). The Thom spectrum Mf of a map f from a space X to BGL₁(S) is the colimit over X of the sphere lines that f classifies (our own).
 
-**Problem.** If f is a map of n-fold loop spaces, then Mf is an Eₙ ring spectrum; infinite loop maps give E∞ ring spectra. In particular MO, MSO, MSpin, MString and MU are E∞ ring spectra.
+**Problem.** If f is a map of n-fold loop spaces, then Mf is an Eₙ ring spectrum, and infinite loop maps give E∞ ring spectra. In particular MO, MSO, MSpin, MString and MU are E∞ ring spectra.
 
-**How the definition helps.** So the Thom functor from spaces over BGL₁(S) is symmetric monoidal, and such a functor carries Eₙ algebras to Eₙ algebras (our own outline). An n-fold loop map is an Eₙ algebra over BGL₁(S), so Mf is an Eₙ ring (our own). With the classical definition by Thom spaces, Lewis needed a long point-set construction for the E∞ structure (our own).
+**How the definition helps.** Smash products commute with colimits, so the Thom spectrum of a product of maps is the smash product of the Thom spectra (our own). So the Thom functor from spaces over BGL₁(S) is symmetric monoidal, and such a functor carries Eₙ algebras to Eₙ algebras (our own outline). An n-fold loop map is an Eₙ algebra over BGL₁(S), so Mf is an Eₙ ring (our own). With the classical definition by Thom spaces, Lewis needed a long point-set construction for the E∞ structure (our own).
 
 **nLab:** [Thom spectrum](https://ncatlab.org/nlab/show/Thom+spectrum). It says: “the sufficient condition for a Thom spectrum of an ∞-module bundle (as above) to have an E-∞ ring structure is that it arises as the (∞,1)-colimit of a homomorphism of E-∞ spaces B → A Line (ABG 10, prop.6.21)”
 
@@ -4224,11 +4224,11 @@
 
 *True by definition. Confidence: medium.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 19D55, 14F30. arXiv math.AT, math.KT. Level 4: research.
 
-**Definition.** For an associative ring spectrum A, THH(A) is the realization of the cyclic bar construction, with n+1 copies of A smashed around a circle in degree n (our own). When A is the Thom spectrum of a loop map, THH(A) is again a Thom spectrum, over a free loop space (our own).
+**Definition.** The topological Hochschild homology THH(A) of an associative ring spectrum A is the realization of the cyclic bar construction (our own). In degree n, this construction has n+1 copies of A smashed around a circle (our own).
 
-**Problem.** For every perfectoid ring R, the p-completed THH(HR) is HR smashed with ΩS³₊. So its homotopy ring is the polynomial ring R\[u\] with u in degree 2, which is Bökstedt's theorem when R = 𝔽ₚ.
+**Problem.** For every perfectoid ring R, a class of p-complete rings that includes 𝔽ₚ, the p-completed THH(HR) is HR smashed with ΩS³₊. So its homotopy ring is the polynomial ring R\[u\] with u in degree 2, which is Bökstedt's theorem when R = 𝔽ₚ.
 
-**How the definition helps.** Writing HR as a Thom spectrum makes THH(HR) a Thom spectrum too, which reduces it to HR smashed with ΩS³₊ (our own outline). The homology of ΩS³ is polynomial on one class of degree 2, which gives R\[u\]. Bökstedt's original proof for 𝔽ₚ needed a hard spectral sequence computation with Dyer–Lashof operations (our own).
+**How the definition helps.** When A is the Thom spectrum of a loop map, THH(A) is again a Thom spectrum, over a free loop space (our own). Writing HR as such a Thom spectrum reduces THH(HR) to HR smashed with ΩS³₊ (our own outline). The homology of ΩS³ is polynomial on one class of degree 2, which gives R\[u\]. Bökstedt's original proof for 𝔽ₚ needed a hard spectral sequence computation with Dyer–Lashof operations (our own).
 
 **Wikipedia:** [Topological Hochschild homology](https://en.wikipedia.org/wiki/Topological_Hochschild_homology). It says: “In contrast, the Topological Hochschild Homology ring has the isomorphism THH\_\*(𝔽<sub>p</sub>) = 𝔽<sub>p</sub>\[u\] giving a less pathological theory.”
 
@@ -4264,7 +4264,7 @@
 
 **Definition.** An inclusion A ⊆ B of E∞-monoids onto a union of components is cofinal if every component of B can be added into A (our own). That is, for each b ∈ π₀B some c ∈ π₀B has b + c ∈ π₀A (our own).
 
-**Problem.** After group completion, a cofinal inclusion gives an injection on components and isomorphisms on all higher homotopy groups.
+**Problem.** After group completion, which universally adds inverses, a cofinal inclusion gives an injection on components and isomorphisms on all higher homotopy groups.
 
 **How the definition helps.** Each component of B lands in A after adding something, so group completion adds no new homotopy above degree zero (our own). Lehner's cofinality theorem proves this. For example, free modules are cofinal among finitely generated projective modules, since each projective is a summand of a free one (our own).
 
@@ -4280,7 +4280,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 55P48 (Loop space machines and operads in algebraic topology), 55P91. arXiv math.AT. Level 4: research.
 
-**Definition.** For a finite group G and a real G-representation V, an 𝔼ᵥ-algebra is a G-space with multiplications given by embeddings of V-framed G-disks. When dim Vᴴ ≥ 1 its fixed points Aᴴ inherit a multiplication, and A is group-like at H if π₀(Aᴴ) is then a group (our own).
+**Definition.** For a finite group G and a real G-representation V, an 𝔼ᵥ-algebra is a G-space with multiplications given by embeddings of V-framed G-disks. When dim Vᴴ ≥ 1 its fixed points Aᴴ inherit a multiplication, and A is group-like at H if π₀(Aᴴ) is then a group (our own). A V-fold loop space is the space of based maps from the one-point compactification Sⱽ of V to a based G-space (our own).
 
 **Problem.** An 𝔼ᵥ-algebra A is equivalent to a V-fold loop space exactly when Aᴴ is group-like for every subgroup H with dim Vᴴ ≥ 1. This holds for every V; earlier results needed a trivial summand in V.
 
@@ -4317,9 +4317,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 55P48 (Loop space machines and operads in algebraic topology), 55P91. arXiv math.AT. Level 4: research.
 
-**Definition.** A transfer system on a finite group G is a partial order ≼ on subgroups, read as allowed transfers, that refines inclusion and is conjugation invariant (our own). It is closed under restriction: K ≼ H and L ≤ H give K ∩ L ≼ L (our own).
+**Definition.** A transfer system on a finite group G is a partial order ≼ on its subgroups, read as allowed transfers (our own). It refines inclusion, is conjugation invariant, and is closed under restriction: K ≼ H and L ≤ H give K ∩ L ≼ L (our own).
 
-**Problem.** The homotopy category of G-N∞ operads is equivalent to the lattice of transfer systems on G.
+**Problem.** The homotopy category of G-N∞ operads is equivalent to the lattice of transfer systems on G. An N∞ operad encodes a commutative multiplication with a chosen set of equivariant norm maps (our own).
 
 **How the definition helps.** Up to homotopy an N∞ operad is determined by which norms its algebras have, and a transfer system records exactly those norms (our own). Blumberg and Hill set up this comparison. The hard part, that every transfer system comes from an operad, is due to Rubin and to others (our own).
 
@@ -4336,7 +4336,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55P60 (Localization and completion in homotopy theory), 55P42. arXiv math.AT. Level 4: research.
 
-**Definition.** Fix a prime p and height n. A K(n)-local spectrum X is invertible if it has an inverse for the K(n)-local smash product: some K(n)-local Y has L<sub>K</sub>(n)(X ∧ Y) ≃ L<sub>K</sub>(n)S (our own).
+**Definition.** Fix a prime p and a height n, and let L be localization at the Morava K-theory K(n). A K(n)-local spectrum X is invertible if some K(n)-local spectrum Y has L(X ∧ Y) ≃ L(S), the K(n)-local sphere (our own).
 
 **Problem.** A K(n)-local spectrum X is invertible exactly when its completed Morava E-theory is an invertible graded module over Eₙ\*. That theory is the homotopy of the K(n)-localization of Eₙ ∧ X.
 
@@ -4358,7 +4358,7 @@
 
 **Problem.** Every finite localization is smashing, that is, smash product with the localized sphere, so it commutes with all homotopy colimits. In particular, finite localization away from the finite spectra on which K(0), …, K(n) vanish is smashing, where K(i) are the Morava K-theories.
 
-**How the definition helps.** Maps out of a finite spectrum commute with infinite sums, so sums of local spectra are local (our own outline). So the localization preserves sums and hence is smashing (our own outline). For a homology theory the acyclics need not come from finite spectra: p-completion is not smashing, and for Morava E-theory smashing is the deep Hopkins–Ravenel theorem.
+**How the definition helps.** Maps out of a finite spectrum commute with infinite sums, so sums of local spectra are local (our own outline). So the localization preserves sums and hence is smashing (our own outline). Localization at a homology theory can fail this: p-completion is not smashing, and for Morava E-theory smashing is the deep Hopkins–Ravenel theorem.
 
 **nLab:** [smashing localization](https://ncatlab.org/nlab/show/smashing+localization). It says: “finite localizations" are smashing”
 
@@ -4372,7 +4372,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 55P60 (Localization and completion in homotopy theory), 55Q51. arXiv math.AT. Level 4: research.
 
-**Definition.** For a prime p and height n ≥ 1, a generalized Moore spectrum of type n is a finite p-local spectrum M with Eₙ∗M ≅ Eₙ∗/J (our own). Here J is a proper homogeneous invariant ideal that contains a power of the maximal ideal (our own). M plays for K(n)-localization the role that S/pᵏ plays for p-completion (our own).
+**Definition.** Fix a prime p and a height n ≥ 1, and let Eₙ be Morava E-theory. A generalized Moore spectrum of type n is a finite p-local spectrum M with Eₙ∗M ≅ Eₙ∗/J (our own). Here J is a proper homogeneous invariant ideal that contains a power of the maximal ideal (our own).
 
 **Problem.** With Lₙ the localization at Eₙ, there is a tower of generalized Moore spectra Mⱼ of type n whose ideals intersect in zero. For every spectrum X, its K(n)-localization is the homotopy limit of LₙX ∧ Mⱼ.
 
@@ -4390,11 +4390,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55P60 (Localization and completion in homotopy theory), 55P42. arXiv math.AT. Level 4: research.
 
-**Definition.** A Moore spectrum SA of an abelian group A is a connective spectrum with integral homology A in degree zero and zero elsewhere (our own). Localization at SA inverts exactly the maps whose cofiber Y has SA ∧ Y ≃ 0, so it depends only on which spectra SA kills (our own).
+**Definition.** A Moore spectrum SA of an abelian group A is a connective spectrum with integral homology A in degree zero and zero elsewhere (our own). Localization at SA inverts exactly the maps whose cofiber Y has SA ∧ Y ≃ 0 (our own).
 
 **Problem.** The localizations at SA₁ and SA₂ agree exactly when the same primes are invertible in A₁ and A₂ and both or neither are torsion. So each such localization is either localization at a subring of ℚ or completion at a set of primes.
 
-**How the definition helps.** Because the localization depends only on the acyclic spectra, two Moore spectra with the same acyclics give the same localization. Bousfield showed that the acyclics of SA depend only on which primes are invertible in A and on whether A is torsion. The work is that computation of acyclic spectra.
+**How the definition helps.** The spectra Y with SA ∧ Y ≃ 0 are the acyclic spectra of SA, and the localization depends only on them. So two Moore spectra with the same acyclic spectra give the same localization. Bousfield showed that the acyclic spectra of SA depend only on which primes are invertible in A and on whether A is torsion. The work is that computation of acyclic spectra.
 
 **nLab:** [Bousfield localization of spectra](https://ncatlab.org/nlab/show/Bousfield+localization+of+spectra). It says: “A₁ and A₂ have the same type of acyclicity, meaning that every prime number p is invertible in A₁ precisely if it is in A₂; A₁ is a torsion group precisely if A₂ is.”
 
@@ -4410,7 +4410,7 @@
 
 **Definition.** An enriched differential graded Lie algebra over ℚ equals the inverse limit of its quotients by a directed system of differential ideals (our own). Each of these quotients is finite-dimensional and nilpotent (our own).
 
-**Problem.** Every connected space has a minimal enriched Lie model unique up to isomorphism. An algebraic process connects it to the minimal Sullivan model.
+**Problem.** Every connected space has a minimal enriched Lie model unique up to isomorphism. An algebraic process connects it to the minimal Sullivan model, the standard commutative cochain algebra model of the space.
 
 **How the definition helps.** An inverse limit of finite-dimensional nilpotent quotients can hold the completed Lie algebra that a connected space needs in degree zero, whatever its fundamental group (our own). The enriched Lie minimal-model theorem gives existence, uniqueness up to isomorphism, and the comparison with Sullivan models.
 
@@ -4426,9 +4426,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55P91 (Equivariant homotopy theory in algebraic topology), 19A22. arXiv math.AT. Level 4: research.
 
-**Definition.** To form the geometric H-fixed points ΦᴴX of a genuine G-spectrum X, restrict to H, kill cells induced from proper subgroups, and take derived H-fixed points (our own). They carry a residual action of the Weyl group W(H) = N<sub>G</sub>(H)/H (our own).
+**Definition.** The geometric H-fixed points ΦᴴX of a genuine G-spectrum X are the derived H-fixed points after killing the cells induced from proper subgroups of H (our own). They carry an action of the Weyl group W(H), the normalizer of H in G modulo H (our own).
 
-**Problem.** If p does not divide the order of G, the functors Φᴴ, one per conjugacy class of subgroups H, together give a symmetric monoidal equivalence of homotopy categories. It goes from p-local G-spectra to the product over H of p-local spectra with a W(H)-action.
+**Problem.** If a prime p does not divide the order of the finite group G, the functors Φᴴ together give a symmetric monoidal equivalence of homotopy categories. It goes from p-local G-spectra to the product, over conjugacy classes of subgroups H, of p-local spectra with a W(H)-action.
 
 **How the definition helps.** Inverting the group order splits the Burnside ring into idempotents, one per conjugacy class of subgroups, and these split every p-local G-spectrum (our own). On the summand for H, Φᴴ is an equivalence onto spectra with a W(H)-action (our own).
 
@@ -4446,7 +4446,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 55P91 (Equivariant homotopy theory in algebraic topology), 19A22, 55Q55. arXiv math.AT. Level 4: research.
 
-**Definition.** The Burnside ring A(G) of a finite group G has an augmentation ideal I, the kernel of the map to ℤ that counts the elements of a G-set. Its I-adic completion is the inverse limit of the rings A(G)/Iⁿ.
+**Definition.** The Burnside ring A(G) of a finite group G is the ring of formal differences of finite G-sets (our own). Its augmentation ideal I is the kernel of the map to ℤ that counts the elements of a G-set. The I-adic completion of A(G) is the inverse limit of the rings A(G)/Iⁿ.
 
 **Problem.** Let G be a finite group, and add a disjoint base point to BG. The inverse limit over skeleta of its stable cohomotopy in degree zero is the I-adic completion of A(G) (Carlsson).
 
@@ -4483,7 +4483,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55P91 (Equivariant homotopy theory in algebraic topology), 55P42. arXiv math.AT. Level 4: research.
 
-**Definition.** Let Cₚ be the cyclic group of order p. A genuine Cₚ-spectrum has two parts: its underlying spectrum X with a Cₚ-action, and its geometric fixed points Φ. The Tate spectrum of X, the cofibre of the norm from homotopy orbits to homotopy fixed points, is where the two parts are glued (our own).
+**Definition.** Let Cₚ be the cyclic group of prime order p, acting on a spectrum X. The Tate spectrum of X is the cofibre of the norm map from homotopy orbits to homotopy fixed points (our own). The geometric fixed points Φ of a genuine Cₚ-spectrum are its fixed points after the free part is killed (our own).
 
 **Problem.** Genuine Cₚ-spectra are equivalent to triples: a spectrum X with a Cₚ-action, a spectrum Φ, and a map from Φ to the Tate spectrum of X. The genuine fixed points are the pullback of Φ and the homotopy fixed points of X over the Tate spectrum.
 
@@ -4501,7 +4501,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 55P91 (Equivariant homotopy theory in algebraic topology), 55P42. arXiv math.AT. Level 4: research.
 
-**Definition.** A genuine G-spectrum, for a finite group G, is indexed on all representations, so every representation sphere is invertible (our own). This gives a transfer for every orbit G/H (our own). Its fixed point spectrum is the derived G-fixed points, and the Weyl group of H is W(H) = N(H)/H.
+**Definition.** A genuine G-spectrum, for a finite group G, is indexed on all representations, so every representation sphere is invertible (our own). This gives a transfer for every orbit G/H (our own). Its fixed point spectrum is the derived G-fixed points, and W(H) = N(H)/H is the Weyl group of H, where N(H) is its normalizer.
 
 **Problem.** For finite G and a based G-space X, the fixed point spectrum of the suspension G-spectrum of X is a wedge over conjugacy classes of subgroups H. The summand for H is the suspension spectrum of the homotopy orbits of Xᴴ under W(H).
 
@@ -4538,11 +4538,11 @@
 
 *True by definition.* MSC 55P91 (Equivariant homotopy theory in algebraic topology), 55Q91. arXiv math.AT. Level 4: research.
 
-**Definition.** Let G be the group of order 2. A G-spectrum has two geometric fixed point spectra: the underlying spectrum, and Φᴳ, the fixed points after killing the free part. Both functors to ordinary spectra are symmetric monoidal, unlike genuine fixed points, and together they detect equivalences.
+**Definition.** Let G be the group of order 2. A G-spectrum has two geometric fixed point spectra: its underlying spectrum, and Φᴳ, its fixed points after the free part is killed.
 
 **Problem.** Take an element of the stable homotopy groups of the G-sphere, graded by representations of G. It is nilpotent exactly when its underlying image and its geometric fixed point image are both nilpotent.
 
-**How the definition helps.** An element α is nilpotent exactly when the telescope that inverts α vanishes (our own). Both functors preserve smash products and colimits, so they carry this telescope to the telescopes of the images, and together they detect its vanishing (our own).
+**How the definition helps.** Both geometric fixed point functors are symmetric monoidal, so they preserve smash products, and together they detect equivalences. An element α is nilpotent exactly when the telescope that inverts α vanishes (our own). Both functors also preserve colimits, so they carry this telescope to the telescopes of the images, and together they detect its vanishing (our own).
 
 **Paper or page:** [The reduced ring of the RO(C₂)-graded C₂-equivariant stable stems](https://arxiv.org/abs/2211.04611). It says: “An element α ∈ π\_⋆<sup>C₂</sup> is nilpotent if and only if both its geometric fixed points Φ<sup>C₂</sup>(α) ∈ π\_\*<sup>s</sup> and its underlying non-equivariant map Φ<sup>e</sup>(α) ∈ π\_\*<sup>s</sup> are nilpotent.”
 
@@ -4556,11 +4556,11 @@
 
 *True by definition.* MSC 55P91 (Equivariant homotopy theory in algebraic topology), 55P42. arXiv math.AT. Level 4: research.
 
-**Definition.** For finite G, ΦᴳX is formed by killing all cells of X with proper isotropy, by smashing with ẼP, and then taking derived categorical fixed points (our own). Here ẼP is the cofiber of EP₊ → S⁰ for the family P of proper subgroups (our own).
+**Definition.** For a finite group G, the geometric fixed points ΦᴳX of a G-spectrum X are the derived categorical fixed points of ẼP ∧ X (our own). Here ẼP is a based G-space whose fixed points are S⁰ under G and contractible under every proper subgroup (our own).
 
-**Problem.** For every based G-space A, geometric fixed points of its derived suspension G-spectrum give the suspension spectrum of Aᴳ. Geometric fixed points are symmetric monoidal, while categorical fixed points of the sphere have π₀ equal to A(G).
+**Problem.** For every based G-space A, geometric fixed points of its derived suspension G-spectrum give the suspension spectrum of Aᴳ. Geometric fixed points are symmetric monoidal, while categorical fixed points of the sphere have π₀ equal to the Burnside ring of G.
 
-**How the definition helps.** Smashing with ẼP kills suspension cells with proper isotropy, and the remaining G-fixed cells become ordinary suspension cells of Aᴳ (our own). The functor is strong monoidal after deriving, which gives the smash product formula. Categorical fixed points instead keep the transfers, so for the sphere their π₀ is A(G) (our own).
+**How the definition helps.** Smashing with ẼP kills suspension cells with proper isotropy, and the remaining G-fixed cells become ordinary suspension cells of Aᴳ (our own). The functor is strong monoidal after deriving, which gives the smash product formula. Categorical fixed points instead keep the transfers, so for the sphere their π₀ is the Burnside ring of G (our own).
 
 **nLab:** [geometric fixed point spectrum](https://ncatlab.org/nlab/show/geometric+fixed+point+spectrum). It says: “The construction of geometric fixed point spectra is essentially uniquely characterized by the property Φᴳ(Σ∞<sub>G</sub> X) ≃ Σ∞(Xᴳ) and the property of being left derived strong monoidal and preserving homotopy colimits.”
 
@@ -4582,7 +4582,7 @@
 
 **nLab:** [homotopy fixed point](https://ncatlab.org/nlab/show/homotopy+fixed+point). It says: “Generally, for G an ∞-group and X equipped with an ∞-action, then the homotopy fixed points is the base change along/dependent product over the delooping 𝐁G”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Homotopy fixed points make the generalized Sullivan conjecture statable and true
 
@@ -4592,7 +4592,7 @@
 
 **Definition.** For a group G, choose a free contractible G-CW complex EG. The homotopy fixed points Xʰᴳ are the space of equivariant maps EG → X. Each actual fixed point gives a constant map, so Xᴳ maps to Xʰᴳ (our own).
 
-**Problem.** For a finite p-group G acting on a finite G-CW complex X, the natural map (Xᴳ)ₚ<sup>∧</sup> → (Xₚ<sup>∧</sup>)ʰᴳ is a weak equivalence.
+**Problem.** For a finite p-group G acting on a finite G-CW complex X, the natural map (Xᴳ)ₚ<sup>∧</sup> → (Xₚ<sup>∧</sup>)ʰᴳ is a weak equivalence. Here Yₚ<sup>∧</sup> is the p-completion of a space Y.
 
 **How the definition helps.** The definition gives the fixed points a homotopy-invariant target, so the comparison (Xᴳ)ₚ<sup>∧</sup> → (Xₚ<sup>∧</sup>)ʰᴳ makes sense (our own). That it is an equivalence is the generalized Sullivan conjecture, proved by Dwyer–Miller–Neisendorfer, Carlsson and Lannes (our own).
 
@@ -4610,7 +4610,7 @@
 
 *Rules out counterexamples.* MSC 55P91 (Equivariant homotopy theory in algebraic topology). arXiv math.AT. Level 4: research.
 
-**Definition.** A spectrum X is bounded below if its homotopy groups vanish below some degree N: πₖX = 0 for every k &lt; N (our own).
+**Definition.** A spectrum X is bounded below if its homotopy groups vanish below some degree N: πₖX = 0 for every k &lt; N (our own). The Tate spectrum of a finite group action on a spectrum is the cofiber of the norm map from homotopy orbits to homotopy fixed points.
 
 **Problem.** Let a cyclic group of order p², for a prime p, act on a bounded-below spectrum. Taking homotopy orbits under the subgroup of order p, and then the Tate spectrum for the quotient group, gives zero.
 
@@ -4628,11 +4628,11 @@
 
 *Rules out counterexamples.* MSC 55P91 (Equivariant homotopy theory in algebraic topology), 55P43. arXiv math.AT. Level 4: research.
 
-**Definition.** For each positive integer m, let Cₘ permute the factors of the m-fold smash power of X (our own). The Tate power of X is its Tate spectrum, the cofiber of the norm from homotopy orbits to homotopy fixed points (our own). For a sum X ∨ Y, the smash power splits into words of length m in X and Y, which Cₘ rotates (our own).
+**Definition.** For a positive integer m, the cyclic group Cₘ permutes the factors of the m-fold smash power of a spectrum X (our own). The m-th Tate power of X is the Tate spectrum of this action (our own). The Tate spectrum of a group action is the cofiber of the norm map from homotopy orbits to homotopy fixed points (our own).
 
-**Problem.** For prime m this operation preserves finite direct sums. For m = 4 it fails even on the sum of two sphere spectra, the units for the smash product.
+**Problem.** For prime m, the m-th Tate power preserves finite direct sums. For m = 4 it does not, even on the sum of two sphere spectra.
 
-**How the definition helps.** For prime m, every nonconstant word has a free rotation orbit, and free orbits have zero Tate construction, so only the two constant words remain (our own). For m = 4 the word XYXY has stabilizer C₂, so it contributes a C₂-Tate sphere (our own). The Segal conjecture for C₂ shows that this sphere is nonzero (our own).
+**How the definition helps.** The smash power of a sum X ∨ Y splits into words of length m in X and Y, which Cₘ rotates (our own). For prime m, every nonconstant word has a free rotation orbit, and free orbits have zero Tate spectrum, so only the two constant words remain (our own). For m = 4 and two spheres, the word XYXY has stabilizer C₂, so it contributes a C₂-Tate spectrum of a sphere (our own). The Segal conjecture for C₂ shows that this spectrum is nonzero (our own).
 
 **nLab:** [Tate spectrum](https://ncatlab.org/nlab/show/Tate+spectrum). It says: “Tate spectra for cyclic groups play a role in the characterization of cyclotomic spectra.”
 
@@ -4646,9 +4646,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 55P91 (Equivariant homotopy theory in algebraic topology), 55P42. arXiv math.AT. Level 4: research.
 
-**Definition.** For a normal subgroup N of a finite group G, let Ẽ𝓕\[N\] be the based G-space whose H-fixed points are S⁰ when H contains N and a point otherwise. Here 𝓕\[N\] is the family of subgroups that do not contain N. Its suspension spectrum is an idempotent ring: smashing it with itself gives it back.
+**Definition.** Let N be a normal subgroup of a finite group G, and 𝓕\[N\] the family of subgroups that do not contain N. The space Ẽ𝓕\[N\] is the based G-space whose H-fixed points are S⁰ when H contains N and a point otherwise. The suspension spectrum of Ẽ𝓕\[N\] is an idempotent ring: smashing it with itself gives it back.
 
-**Problem.** Localizing G-spectra at the maps that become equivalences after smashing with Ẽ𝓕\[N\] is a smashing localization, and the local G-spectra are equivalent to G/N-spectra. Under this equivalence, the geometric fixed points for N become extension of scalars along the unit map of this idempotent ring.
+**Problem.** The localization of G-spectra that inverts the maps that become equivalences after smashing with Ẽ𝓕\[N\] is given by smashing with Ẽ𝓕\[N\]. The local G-spectra are equivalent to G/N-spectra, and the geometric fixed point functor for N becomes extension of scalars to this idempotent ring.
 
 **How the definition helps.** Because the ring is idempotent, its modules are exactly the local objects, and base change to it is just smashing with it. So the geometric fixed points for N are symmetric monoidal and preserve colimits (our own summary). The identification of the local G-spectra with G/N-spectra is due to Lewis, May and Steinberger.
 
@@ -4669,7 +4669,7 @@
 
 **Definition.** Let a finite group G act on a spectrum X. Its Tate spectrum is the cofiber of the norm from homotopy orbits to homotopy fixed points, so it measures how far the norm is from an equivalence (our own).
 
-**Problem.** For the cyclic group Cₚ, the unit map from 𝕊 to the Cₚ-Tate spectrum of 𝕊 is a p-completion. This is Lin's theorem for p = 2 and Gunawardena's for odd p, and it is equivalent to the Segal conjecture for Cₚ.
+**Problem.** For the cyclic group Cₚ of prime order p, the unit map from the sphere spectrum 𝕊 to its Cₚ-Tate spectrum is a p-completion. This is Lin's theorem for p = 2 and Gunawardena's for odd p, and it is equivalent to the Segal conjecture for Cₚ.
 
 **How the definition helps.** The Cₚ-fixed points of the genuine sphere are the pullback of the geometric fixed points 𝕊 and the homotopy fixed points 𝕊ʰᶜᵖ over 𝕊ᵗᶜᵖ (our own). So the Segal conjecture for Cₚ becomes a statement about the map 𝕊 → 𝕊ᵗᶜᵖ (our own). Lin and Gunawardena compute that this map is p-completion, for p = 2 and for odd p (our own).
 
@@ -4708,11 +4708,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55Q45 (Stable homotopy of spheres), 55P60, 55Q50. arXiv math.AT, math.NT. Level 4: research.
 
-**Definition.** The KU-local sphere is the universal map from the sphere spectrum to a KU-local spectrum (our own). A spectrum is KU-local if it receives only null maps from spectra Y with KU ∧ Y ≃ 0 (our own). At an odd prime p, its p-completion is the fibre of ψᵍ − 1 on p-complete KU, for g generating ℤₚ<sup>×</sup> topologically (our own).
+**Definition.** The KU-local sphere is the target of the universal map from the sphere spectrum to a KU-local spectrum, where KU is complex K-theory (our own). A spectrum is KU-local if it receives only null maps from spectra Y with KU ∧ Y ≃ 0 (our own).
 
 **Problem.** For each n ≥ 1, π₂ₙ₋₁ of the KU-local sphere has order the denominator of ζ(1 − n), up to a power of 2. Away from 2, they are the image of the J-homomorphism, which maps homotopy of the orthogonal group to stable homotopy of spheres.
 
-**How the definition helps.** So π₂ₙ₋₁ of the p-completion is the cokernel of gⁿ − 1 on ℤₚ, which is zero unless p − 1 divides n (our own outline). Otherwise its order is p times the p-part of n, the p-part of the denominator of ζ(1 − n) = −Bₙ/n (our own remark). The fibre description and its link to the image of J rest on Adams operations and on Quillen's proof of the Adams conjecture.
+**How the definition helps.** At an odd prime p, the p-complete KU-local sphere is the fibre of ψᵍ − 1 on p-complete KU, where g generates ℤₚ<sup>×</sup> topologically (our own). The Adams operation ψᵍ acts on π₂ₙ by gⁿ, so π₂ₙ₋₁ of the fibre is the cokernel of gⁿ − 1 on ℤₚ (our own outline). This cokernel is zero unless p − 1 divides n, and then its order is the p-part of the denominator of ζ(1 − n) (our own remark). The fibre description and its link to the image of J rest on Adams operations and on Quillen's proof of the Adams conjecture.
 
 **Paper or page:** [Denominators of special values of zeta-functions count KU-local homotopy groups of mod p Moore spectra](https://arxiv.org/abs/2303.09550). It says: “the order \#(π₂ₙ(L<sub>KU</sub> S)) of the 2nth stable homotopy group π₂ₙ(L<sub>KU</sub> S) is a power of 2, and \#(π₂ₙ₋₁(L<sub>KU</sub> S)) = denom(ζ(1−n)) up to multiplication by a power of 2”
 
@@ -4726,9 +4726,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55Q51 (v<sub>n</sub>-periodicity), 18G80. arXiv math.AT. Level 4: research.
 
-**Definition.** A prime in an essentially small tensor triangulated category is a proper thick tensor ideal P that contains a factor of each product it contains (our own). That is, X ⊗ Y ∈ P forces X ∈ P or Y ∈ P (our own). The primes form the Balmer spectrum, with closed sets generated by the supports {P ∣ X ∉ P} (our own).
+**Definition.** In an essentially small tensor triangulated category, a thick tensor ideal is a triangulated subcategory closed under retracts and under tensoring with any object (our own). A prime is a proper thick tensor ideal P such that X ⊗ Y ∈ P forces X ∈ P or Y ∈ P (our own). The primes form the Balmer spectrum, with closed sets generated by the supports {P ∣ X ∉ P} (our own).
 
-**Problem.** The Balmer spectrum of finite p-local spectra is a chain of points, the subcategories of type at least n for 1 ≤ n ≤ ∞. The closure of each point is the set of points with larger n.
+**Problem.** The Balmer spectrum of finite p-local spectra is a chain of points Pₙ, one for each n from 1 to ∞. Here Pₙ holds the spectra with zero Morava K-theory K(m)∗ for all m &lt; n, and its closure is all Pₘ with m ≥ n.
 
 **How the definition helps.** Balmer's theorem matches radical thick tensor ideals with suitable subsets of the spectrum, so classifying ideals becomes computing a space. For finite p-local spectra the thick subcategory theorem lists the ideals, and each kernel of K(n)\* is prime by the Künneth formula for K(n) (our own outline).
 
@@ -4750,7 +4750,7 @@
 
 **Problem.** Lₙ preserves all homotopy colimits, and Lₙ(X ∧ Y) ≃ LₙX ∧ Y for all spectra X and Y. A spectrum is E(n)-local exactly when it is a module over LₙS up to homotopy.
 
-**How the definition helps.** Once Lₙ is smashing, each claim follows from LX ≃ X ∧ LS, because X ∧ − preserves colimits. Also LS ∧ LS ≃ LS makes LS an idempotent ring, whose modules are the local objects; p-completion, which is not smashing, fails these formulas. That Lₙ is smashing is the Hopkins–Ravenel smash product theorem.
+**How the definition helps.** Once Lₙ is smashing, each claim follows from LX ≃ X ∧ LS, because X ∧ − preserves colimits. Also LS ∧ LS ≃ LS makes LS an idempotent ring, whose modules are the local objects. The p-completion functor is not smashing, and it fails these formulas. That Lₙ is smashing is the Hopkins–Ravenel smash product theorem.
 
 **nLab:** [smashing localization](https://ncatlab.org/nlab/show/smashing+localization). It says: “Localization with respect to Morava E-theory is smashing (Hopkins-Ravenel).”
 
@@ -4764,11 +4764,11 @@
 
 *True by definition. Confidence: medium.* MSC 55Q51 (v<sub>n</sub>-periodicity), 55P60. arXiv math.AT. Level 4: research.
 
-**Definition.** E-localization universally inverts the maps f with E ∧ f an equivalence; Lₙ localizes at Johnson–Wilson E(n) and L<sub>K</sub>(n) at Morava K(n) (our own). E(n) has the Bousfield class of E(n−1) ∨ K(n) (our own). So a map is an E(n)-equivalence exactly when it is both an E(n−1)- and a K(n)-equivalence (our own).
+**Definition.** The Bousfield class of a spectrum E is the class of spectra Y with E ∧ Y ≃ 0 (our own). It fixes E-localization, which universally inverts the maps f with E ∧ f an equivalence (our own). Lₙ is localization at Johnson–Wilson theory E(n), and L<sub>K</sub>(n) is localization at Morava K-theory K(n) (our own).
 
 **Problem.** For n ≥ 1 and every spectrum X, LₙX is the homotopy pullback of Lₙ₋₁X → Lₙ₋₁L<sub>K</sub>(n)X ← L<sub>K</sub>(n)X.
 
-**How the definition helps.** By that Bousfield class identity, it suffices to check the pullback comparison after smashing with E(n−1) and with K(n) (our own). After K(n), the Lₙ₋₁ corners vanish, because Lₙ₋₁ is smashing and K(n) ∧ Lₙ₋₁S ≃ 0 (our own). After E(n−1), the map L<sub>K</sub>(n)X → Lₙ₋₁L<sub>K</sub>(n)X becomes an equivalence, so the square is a pullback (our own).
+**How the definition helps.** E(n) has the Bousfield class of E(n−1) ∨ K(n), so a map is an E(n)-equivalence exactly when it is both an E(n−1)- and a K(n)-equivalence (our own). So it suffices to check the pullback comparison after smashing with E(n−1) and with K(n) (our own). After K(n), the Lₙ₋₁ corners vanish, because Lₙ₋₁ is smashing and K(n) ∧ Lₙ₋₁S ≃ 0 (our own). After E(n−1), the map L<sub>K</sub>(n)X → Lₙ₋₁L<sub>K</sub>(n)X becomes an equivalence, so the square is a pullback (our own).
 
 **nLab:** [smash product theorem](https://ncatlab.org/nlab/show/smash+product+theorem). It says: “For X a homotopy type/spectrum and for all n, there is a homotopy pullback”
 
@@ -4783,7 +4783,7 @@
 
 *Rules out counterexamples.* MSC 55Q51 (v<sub>n</sub>-periodicity), 55P60. arXiv math.AT. Level 4: research.
 
-**Definition.** A finite p-local spectrum is one built, up to retracts, from finitely many shifted p-local sphere cells (our own). Its chromatic tower is the sequence of localizations LₙX at Johnson–Wilson E(n), which see only heights up to n, with maps from height n+1 to n (our own).
+**Definition.** A finite p-local spectrum X is one built, up to retracts, from finitely many shifted p-local sphere cells (our own). Its chromatic tower is the sequence of localizations LₙX at Johnson–Wilson theory E(n), with a map from each Lₙ₊₁X to LₙX (our own).
 
 **Problem.** For every finite p-local spectrum X, the homotopy limit of its chromatic tower is X. The Eilenberg–MacLane spectrum H𝔽ₚ, which is not finite, has a tower that is zero at every stage.
 
@@ -4804,7 +4804,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 55Q51 (v<sub>n</sub>-periodicity), 18G80. arXiv math.AT. Level 4: research.
 
-**Definition.** A thick subcategory is a full triangulated subcategory closed under retracts, so it contains every direct summand of each of its objects.
+**Definition.** A thick subcategory is a full triangulated subcategory closed under retracts, so it contains every direct summand of each of its objects. A finite p-local spectrum has type at least n if its Morava K-theory homology K(m)∗ vanishes for all m &lt; n (our own).
 
 **Problem.** The thick subcategories of finite p-local spectra are exactly the classes of spectra of type at least n. Without closure under retracts this fails: spectra of even rational Euler characteristic form a triangulated subcategory not on the list.
 
@@ -4823,11 +4823,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55Q51 (v<sub>n</sub>-periodicity), 55P42. arXiv math.AT. Level 4: research.
 
-**Definition.** For n ≥ 1, a vₙ self-map of a finite p-local spectrum X is a map ΣᵏX → X with k &gt; 0 that is an isomorphism on K(n)-homology and nilpotent on K(m)-homology for every m ≠ n (our own).
+**Definition.** For n ≥ 1, a vₙ self-map of a finite p-local spectrum X is a map f: ΣᵏX → X with k &gt; 0 and two properties (our own). It is an isomorphism on K(n)-homology and nilpotent on K(m)-homology for every m ≠ n, where K(m) is Morava K-theory (our own).
 
-**Problem.** Every finite p-local spectrum of type n has a vₙ self map. Given two such maps, some power of one equals some power of the other, so the telescope does not depend on the choice.
+**Problem.** Every finite p-local spectrum of type n, one whose K(m)-homology vanishes exactly for m &lt; n, has a vₙ self-map. Some power of one such map equals some power of any other, so the telescope that inverts the map does not depend on the choice.
 
-**How the definition helps.** Because the definition is a condition on Morava K-theory homology, the spectra that admit a vₙ self-map form a thick subcategory. So by the thick subcategory theorem one example of type n is enough, and Hopkins and Smith build one with a vanishing line in an Adams spectral sequence. The uniqueness of powers follows from the nilpotence theorem.
+**How the definition helps.** Because the definition is a condition on Morava K-theory homology, the spectra that admit a vₙ self-map form a thick subcategory. So by the thick subcategory theorem one example of type n is enough. Hopkins and Smith build one with a vanishing line in an Adams spectral sequence. The uniqueness of powers follows from the nilpotence theorem.
 
 **nLab:** [periodicity theorem](https://ncatlab.org/nlab/show/periodicity+theorem), [telescopic localization](https://ncatlab.org/nlab/show/telescopic+localization). It says: “A vₙ-self-map on a p-local finite spectrum X, for n ≥ 1 is a map f : Σᵏ X ⟶ X such that”
 
@@ -4841,11 +4841,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55Q51 (v<sub>n</sub>-periodicity), 55P60. arXiv math.AT. Level 4: research.
 
-**Definition.** The Bousfield class ⟨X⟩ of a spectrum X is the class of spectra Y that X kills, meaning X ∧ Y = 0. For a fixed Y, the finite spectra that kill Y form a thick subcategory, since smashing with Y keeps cofiber sequences and retracts (our own).
+**Definition.** The Bousfield class ⟨X⟩ of a spectrum X is the class of spectra Y that X kills, meaning X ∧ Y ≃ 0. A finite p-local spectrum has type n if the Morava K-theory K(m) kills it exactly when m &lt; n (our own).
 
-**Problem.** If F and F′ are finite p-local spectra of the same type n, then ⟨F⟩ = ⟨F′⟩. The classes of type 0, 1, 2, … strictly decrease.
+**Problem.** If F and F′ are finite p-local spectra of the same type n, then ⟨F⟩ = ⟨F′⟩. A spectrum of type n + 1 kills strictly more spectra than one of type n.
 
-**How the definition helps.** By the thick subcategory theorem, finite F and F′ of the same type generate the same thick subcategory, so each kills Y exactly when the other does. The decrease is strict because K(n−1) kills a type n spectrum but not one of type n − 1.
+**How the definition helps.** For a fixed Y, the finite spectra that kill Y are closed under cofiber sequences and retracts, so they form a thick subcategory (our own). By the thick subcategory theorem, F and F′ generate the same thick subcategory, so each kills Y exactly when the other does. The same theorem puts a type n + 1 spectrum in the thick subcategory of a type n spectrum, so it kills at least as much. It kills strictly more, because K(n) kills a type n + 1 spectrum but not one of type n.
 
 **nLab:** [Bousfield lattice](https://ncatlab.org/nlab/show/Bousfield+lattice), [thick subcategory theorem](https://ncatlab.org/nlab/show/thick+subcategory+theorem). It says: “let the Bousfield class of an object X, denoted ⟨X⟩, be the class { Y∈obj(T): X⊗Y=0}.”
 
@@ -4860,7 +4860,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 55Q51 (v<sub>n</sub>-periodicity), 55P42. arXiv math.AT. Level 4: research.
 
-**Definition.** A finite p-local spectrum X has type at least n when every Morava K-theory below height n is blind to it: the K(m)-homology of X vanishes for all finite m &lt; n (our own). Each such class is thick, a full triangulated subcategory closed under retracts (our own).
+**Definition.** A finite p-local spectrum X has type at least n when its Morava K-theory homology K(m)∗X vanishes for every finite m &lt; n (our own). A thick subcategory is a full triangulated subcategory closed under retracts (our own).
 
 **Problem.** Every thick subcategory of finite p-local spectra is the class of spectra of type at least n, for some n from 0 to ∞.
 
@@ -4881,9 +4881,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55R10 (Fiber bundles in algebraic topology), 54H15. arXiv math.GN, math.AT. Level 4: research.
 
-**Definition.** A free continuous right action of a locally compact group G on a completely regular space P is a Cartan principal bundle when division is continuous (our own). Division is the map P ×<sub>P/G</sub> P → G sending each pair (p,q) in one orbit to the unique g with p·g = q (our own).
+**Definition.** Let a locally compact group G act freely and continuously from the right on a completely regular space P. The division map P ×<sub>P/G</sub> P → G sends each pair (p,q) in one orbit to the unique g with p·g = q (our own). The action is a Cartan principal bundle when the division map is continuous (our own).
 
-**Problem.** For a free Lie group action on a completely regular space P, the quotient bundle is locally trivial exactly when division is continuous (Palais). In particular this holds for the translation action of a closed Lie subgroup of a Hausdorff topological group.
+**Problem.** A free Lie group action on a completely regular space has a locally trivial quotient map exactly when it is a Cartan principal bundle (Palais). In particular, the quotient by the translation action of a closed Lie subgroup of a Hausdorff topological group is locally trivial.
 
 **How the definition helps.** Palais’s slice theorem turns continuous division for a free Lie group action into local trivializations (our own). Conversely a local trivialization expresses division by continuous group operations (our own). For a closed Lie subgroup of a Hausdorff topological group, division is (p,q) ↦ p⁻¹q (our own).
 
@@ -4899,9 +4899,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55R10 (Fiber bundles in algebraic topology), 55R15, 18N50. arXiv math.AT, math.GT. Level 4: research.
 
-**Definition.** A semi-simplicial set is a simplicial set without degeneracies: sets of n-simplices joined only by face maps, that is, a contravariant functor from nonempty finite ordinals and strictly increasing maps to sets (our own). Unlike a simplicial complex, a simplex may repeat a vertex and several simplices may share the same boundary, so more triangulations exist (our own).
+**Definition.** A semi-simplicial set is a simplicial set without degeneracies: a set of n-simplices for each n ≥ 0, joined only by face maps (our own). Unlike a simplicial complex, a simplex may repeat a vertex and several simplices may share the same boundary, so more triangulations exist (our own).
 
-**Problem.** An oriented circle bundle over a finite semi-simplicial base B admits a semi-simplicial triangulation over B exactly under Mnëv’s Euler class criterion. Its integral Euler class must have a simplicial cocycle representative taking only the values zero and one on base triangles.
+**Problem.** An oriented circle bundle over a finite semi-simplicial set B has a semi-simplicial triangulation over B exactly when one condition holds (Mnëv). Its integral Euler class must have a simplicial cocycle representative that takes only the values 0 and 1 on the 2-simplices of B.
 
 **How the definition helps.** The looser notion admits more triangulations, so the criterion reduces to a cocycle with values 0 and 1 (our own reading). For classical simplicial triangulations the same condition is necessary but not sufficient. The theorem is due to Mnëv.
 
@@ -4918,11 +4918,11 @@
 
 *True by definition. Confidence: medium.* MSC 55R15 (Classification of fiber spaces or bundles in algebraic topology), 03B38. arXiv math.AT, math.LO. Level 4: research.
 
-**Definition.** In univalent homotopy type theory, a covering of X is a family of sets C(x) over the points x of X, with total space the pairs (x,c) with c ∈ C(x) (our own). Because sets form a 1-type, such a family sees only points and paths up to homotopy, that is, the fundamental groupoid (our own).
+**Definition.** In univalent homotopy type theory, a covering space of a type X is a family of sets C(x) indexed by the points x of X (our own). Its total space is the type of pairs (x,c) with c in C(x) (our own).
 
 **Problem.** Covering spaces of X are equivalent to sets with an action of the fundamental groupoid of X (the fundamental theorem of covering spaces).
 
-**How the definition helps.** Set-valued families factor through the fundamental groupoid by the universal property of 1-truncation, since the universe of sets is a 1-type (our own). Transport along paths gives the groupoid action, and such an action defines a family on the groupoid (our own).
+**How the definition helps.** The type of all sets is a 1-type, meaning it has no homotopy above dimension 1 (our own). So a family of sets on X factors through the fundamental groupoid of X, by the universal property of 1-truncation (our own). Transport along paths gives the groupoid action, and such an action defines a family on the groupoid (our own).
 
 **nLab:** [fundamental theorem of covering spaces](https://ncatlab.org/nlab/show/fundamental+theorem+of+covering+spaces). It says: “In homotopy type theory, the fundamental theorem of covering spaces is really just a special case of the universal property of 1-truncation.”
 
@@ -4936,7 +4936,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55R25 (Sphere bundles and vector bundles in algebraic topology), 03B38, 55P20. arXiv math.AT, math.LO. Level 4: research.
 
-**Definition.** Define ℝPⁿ by induction together with its tautological bundle of 2-element sets, starting from the empty type (our own). ℝPⁿ⁺¹ is the mapping cone of the bundle's projection onto ℝPⁿ, and the new bundle is the old one on ℝPⁿ and a standard pair at the cone point (our own). Over each point e of a fiber, the glue identifies that fiber with the standard pair by sending e to its first element (our own).
+**Definition.** In homotopy type theory, ℝPⁿ and its tautological bundle of 2-element sets are defined together by induction on n, starting from the empty type (our own). The space ℝPⁿ⁺¹ is the mapping cone of the bundle's projection onto ℝPⁿ (our own). The new bundle is the old one on ℝPⁿ and a standard pair at the cone point, with a gluing rule that we omit (our own).
 
 **Problem.** In homotopy type theory, ℝPⁿ⁺¹ is ℝPⁿ with one (n+1)-cell attached. The colimit ℝP∞ is K(ℤ/2, 1), the space whose only nonzero homotopy group is ℤ/2 in degree 1.
 
@@ -4954,7 +4954,7 @@
 
 *True by definition. Confidence: medium.* MSC 55R25 (Sphere bundles and vector bundles in algebraic topology), 55P43, 55N20. arXiv math.AT. Level 4: research.
 
-**Definition.** For a commutative ring spectrum E, an E-orientation of a real rank-n bundle V over X is a trivialization of the E-module bundle E ∧ Sⱽ, where Sⱽ is the fiberwise one-point compactification. That is, an equivalence over X with the constant bundle of fiber ΣⁿE.
+**Definition.** Let E be a commutative ring spectrum and V a real vector bundle of rank n over X, with fiberwise one-point compactification Sⱽ. An E-orientation of V is a trivialization of the E-module bundle E ∧ Sⱽ. That is, it is an equivalence over X with the constant bundle of fiber ΣⁿE.
 
 **Problem.** For an E-oriented bundle, the E-module Thom spectrum is equivalent to ΣⁿE smashed with X with a disjoint base point. This gives the Thom isomorphism in E-cohomology.
 
@@ -4972,11 +4972,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55R40 (Homology of classifying spaces and characteristic classes in algebraic topology), 57K20. arXiv math.GT, math.DG. Level 4: research.
 
-**Definition.** For a closed oriented surface Σ, the Euler number of a representation ρ of π₁Σ into PSL(2,ℝ) is the Euler class of the flat circle bundle that ρ defines, evaluated on the fundamental class of Σ (our own). It is an integer that depends continuously on ρ (our own).
+**Definition.** Let Σ be a closed oriented surface and ρ a representation of π₁Σ into PSL(2,ℝ), which acts on the circle (our own). The Euler number of ρ is the Euler class of the flat circle bundle that ρ defines, evaluated on the fundamental class of Σ (our own). It is an integer that depends continuously on ρ (our own).
 
 **Problem.** For a closed oriented surface Σ of genus at least two, the Euler number classifies connected components of its PSL(2,ℝ) representation space (Goldman). The integers that occur are exactly those between χ(Σ) and −χ(Σ), inclusive.
 
-**How the definition helps.** A continuous integer is constant on each connected component (our own remark). Goldman proved the converse: each value allowed by the Milnor–Wood inequality gives exactly one nonempty component, and the hard part is that each level set is connected. For punctured surfaces, Ryu and Yang also need the signs of the peripheral images.
+**How the definition helps.** A continuous integer is constant on each connected component (our own remark). Goldman proved the converse: each value allowed by the Milnor–Wood inequality gives exactly one nonempty component.
 
 **Paper or page:** [Connected components of the space of type-preserving representations](https://arxiv.org/abs/2507.07391), [Connected components of the space of type-preserving representations](https://arxiv.org/abs/2507.07391). It says: “We show that the connected components are indexed by the relative Euler classes and the signs of the images of the peripheral elements satisfying a generalized Milnor-Wood inequality”
 
@@ -4991,11 +4991,11 @@
 
 *True by definition.* MSC 55R91 (Equivariant fiber spaces and bundles in algebraic topology), 55P91. arXiv math.AT. Level 4: research.
 
-**Definition.** An equivariant principal Γ-bundle, defined inside G-spaces, is a G-map P → X with a right action of a group object Γ in G-spaces such that (p,γ) ↦ (p,pγ) is a G-isomorphism P × Γ ≅ P ×ₓ P; fibers may be empty (our own). It uses only products, pullbacks and isomorphisms, which taking H-fixed points preserves (our own).
+**Definition.** Let Γ be a group object in G-spaces, that is, a topological group on which the group G acts by automorphisms (our own). An equivariant principal Γ-bundle is a G-map P → X with a G-equivariant right action of Γ on P over X (our own). The map (p,γ) ↦ (p,pγ) must be a G-isomorphism from P × Γ to P ×ₓ P, and fibers may be empty (our own).
 
-**Problem.** Take any subgroup H ⊂ G. Then the H-fixed locus Pᴴ → Xᴴ of an equivariant principal bundle is again an equivariant principal bundle. Its group is Γᴴ, and it is equivariant for the Weyl group N(H)/H, where N(H) is the normalizer of H.
+**Problem.** For every subgroup H of G, the H-fixed locus Pᴴ → Xᴴ of an equivariant principal Γ-bundle is again an equivariant principal bundle. Its group is Γᴴ, and it is equivariant for the Weyl group N(H)/H, where N(H) is the normalizer of H.
 
-**How the definition helps.** Taking H-fixed points carries the defining isomorphism to one for Pᴴ → Xᴴ, with group Γᴴ (our own). The normalizer N(H) acts on the fixed points and H acts trivially, so the result is N(H)/H-equivariant (our own).
+**How the definition helps.** The definition uses only products, pullbacks and isomorphisms, and taking H-fixed points preserves all three (our own). So fixed points carry the defining isomorphism to one for Pᴴ → Xᴴ, with group Γᴴ (our own). The normalizer N(H) acts on the fixed points and H acts trivially, so the result is N(H)/H-equivariant (our own).
 
 **nLab:** [equivariant bundle](https://ncatlab.org/nlab/show/equivariant+bundle). It says: “serves to make manifest that they have good behaviour under passage to fixed loci”
 
@@ -5009,9 +5009,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 55S10 (Steenrod algebra). arXiv math.AT. Level 4: research.
 
-**Definition.** Put all Steenrod squares into one power series P(t) = Sq⁰ + tSq¹ + t²Sq² + ⋯ with coefficients in the Steenrod algebra, where products of series compose the operations.
+**Definition.** The generating series of the Steenrod squares Sqⁱ, which are stable operations on mod 2 cohomology, is P(t) = Sq⁰ + tSq¹ + t²Sq² + ⋯. Its coefficients lie in the Steenrod algebra, and a product of series composes the operations.
 
-**Problem.** Take the Adem relations, one for each pair 0 &lt; i &lt; 2j. Together they are equivalent to the single identity P(s² + st)·P(t²) = P(t² + st)·P(s²).
+**Problem.** The Adem relations rewrite each product SqⁱSqʲ with 0 &lt; i &lt; 2j as a sum of other products. Together they are equivalent to the single identity P(s² + st)·P(t²) = P(t² + st)·P(s²).
 
 **How the definition helps.** Comparing coefficients of each monomial in s and t on both sides gives back each Adem relation, so one identity carries them all (our own summary). Bullett and Macdonald found and proved this identity.
 
@@ -5027,9 +5027,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 55S10 (Steenrod algebra), 55S12. arXiv math.AT. Level 4: research.
 
-**Definition.** For an 𝔽₂-chain complex V, the extended square D₂(V) is the homotopy quotient of V ⊗ V by the swap of factors (our own). A symmetric multiplication is a chain map D₂(V) → V, and May's operations are its values on the homology classes of D₂(V) built from x ⊗ x (our own).
+**Definition.** For an 𝔽₂-chain complex V, the extended square D₂(V) is the homotopy quotient of V ⊗ V by the swap of factors (our own). A symmetric multiplication on V is a chain map D₂(V) → V. May's operations are its values on the homology classes of D₂(V) built from x ⊗ x (our own).
 
-**Problem.** For algebras over the E∞ operad in 𝔽₂-chain complexes, May's operations satisfy a Cartan formula and Adem relations. The Steenrod squares on spaces and the Dyer–Lashof operations on the homology of infinite loop spaces are special cases.
+**Problem.** For E∞-algebras in 𝔽₂-chain complexes, which are commutative up to all higher homotopies, May's operations satisfy a Cartan formula and Adem relations. The Steenrod squares on spaces and the Dyer–Lashof operations on the homology of infinite loop spaces are special cases.
 
 **How the definition helps.** The operations and their relations are proved from the E∞ structure alone, so they hold in every example at once. The Cartan formula compares the extended square of a tensor product with two extended squares. The Adem relations compare the two ways of iterating the square, through symmetric groups on four letters (our own summary).
 
@@ -5082,7 +5082,7 @@
 
 *True by definition.* MSC 55S10 (Steenrod algebra), 14L05. arXiv math.AT. Level 4: research.
 
-**Definition.** Maps from the dual Steenrod algebra to a commutative 𝔽₂-algebra R are the additive power series f(x) = x + a₁x² + a₂x⁴ + ⋯ over R, those with f(x+y) = f(x) + f(y) (our own). The generator ξᵢ reads off the coefficient aᵢ of x<sup>(2ⁱ)</sup>, and the coproduct is composition of series (our own).
+**Definition.** A ring map from the dual Steenrod algebra to a commutative 𝔽₂-algebra R is an additive power series f(x) = x + a₁x² + a₂x⁴ + ⋯ over R (our own). Additive means f(x+y) = f(x) + f(y), and the generator ξᵢ reads off the coefficient aᵢ of x<sup>(2ⁱ)</sup> (our own). The coproduct is composition of series (our own).
 
 **Problem.** The coproduct of the dual Steenrod algebra sends ξₙ to a sum over 0 ≤ i ≤ n. The term for i is (ξₙ₋ᵢ raised to the power 2ⁱ) ⊗ ξᵢ, where ξ₀ = 1.
 
@@ -5108,7 +5108,7 @@
 
 **Wikipedia:** [Steenrod algebra](https://en.wikipedia.org/wiki/Steenrod_algebra). It says: “These algebras are significant because they can be used to simplify many Adams spectral sequence computations, such as for π∗(ko), and π∗(tmf).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Conditional convergence gives a usable notion of convergence for spectral sequences
 
@@ -5116,11 +5116,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55T05 (General theory of spectral sequences in algebraic topology), 18G40. arXiv math.AT. Level 4: research.
 
-**Definition.** A half-plane spectral sequence converges conditionally to its specified target when its filtration tower Dˢ leaves nothing at the bottom: lim Dˢ and lim¹ Dˢ vanish degreewise as s increases (our own).
+**Definition.** A half-plane spectral sequence has a filtration tower of graded groups Dˢ over its specified target (our own). It converges conditionally to the target when lim Dˢ and lim¹ Dˢ vanish in every degree as s increases (our own).
 
-**Problem.** For a conditionally convergent half-plane spectral sequence with entering differentials, vanishing of Boardman’s degreewise lim¹ of surviving cycles implies strong convergence. This criterion applies to Adams spectral sequences of this form.
+**Problem.** Let a half-plane spectral sequence with entering differentials converge conditionally. If lim¹ of its cycle groups Zᵣ vanishes, then it converges strongly: E∞ is the graded group of a complete filtration of the target.
 
-**How the definition helps.** Conditional convergence settles the tower, so only the spectral sequence itself remains to check (our own). Boardman's half-plane theorem then gives strong convergence when the derived limit of the surviving cycles also vanishes (our own).
+**How the definition helps.** Conditional convergence settles the tower, so only the spectral sequence itself remains to check (our own). Boardman's half-plane theorem then gives strong convergence when lim¹ of the cycle groups also vanishes (our own).
 
 **nLab:** [conditional convergence of spectral sequences](https://ncatlab.org/nlab/show/conditional+convergence+of+spectral+sequences). It says: “that converges conditionally, then sufficient condition that it converges strongly (def.) is that also the lim¹ over its pages vanishes”
 
@@ -5134,11 +5134,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55T15 (Adams spectral sequences), 55P60. arXiv math.AT. Level 4: research.
 
-**Definition.** For a ring spectrum E with unit fiber Ē → S, the E-nilpotent completion of X is what remains after removing ever higher smash powers of Ē (our own). It is the homotopy limit over s of the cofibers of Ē<sup>∧s</sup> ∧ X → X, where each map uses the fiber inclusion in every factor (our own).
+**Definition.** For a ring spectrum E, let Ē → S be the fiber of the unit map S → E. The E-nilpotent completion of X is the homotopy limit over s of the cofibers of Ē<sup>∧s</sup> ∧ X → X (our own). The core of a ring R is the subring of elements r with r ⊗ 1 = 1 ⊗ r in R ⊗ R (our own).
 
 **Problem.** Bousfield's theorem: let E and X be connective, and let the core of π₀(E) be ℤ/n or ℤ with a set of primes inverted. Then the E-nilpotent completion of X is the E-localization of X, which for E = H𝔽ₚ is the p-completion of X.
 
-**How the definition helps.** The E-Adams spectral sequence comes from the tower that defines the completion, so it converges to that completion by construction, in Boardman's conditional sense. What it computes then reduces to identifying the completion with a localization, which Bousfield's theorem does using the connectivity of X and the arithmetic of π₀(E).
+**How the definition helps.** The E-Adams spectral sequence comes from the tower that defines the completion. So it converges conditionally to that completion by construction. What it computes then reduces to identifying the completion with a localization. Bousfield's theorem does this from the connectivity of X and the arithmetic of π₀(E).
 
 **nLab:** [nilpotent completion of spectra](https://ncatlab.org/nlab/show/nilpotent+completion+of+spectra), [Adams spectral sequence](https://ncatlab.org/nlab/show/Adams+spectral+sequence). It says: “The E-Adams spectral sequence induced by the given Adams tower conditionally converges to the E-nilpotent completion.”
 
@@ -5154,7 +5154,7 @@
 
 **Definition.** A stable map has mod p Adams filtration at least s if it factors into s maps inducing zero on mod p cohomology (our own).
 
-**Problem.** Composing maps of Adams filtrations at least s and t gives a map of filtration at least s+t. Composition on the stable stems therefore induces multiplication on E∞.
+**Problem.** Composing maps of Adams filtrations at least s and t gives a map of filtration at least s+t. Composition on the stable stems therefore induces a multiplication on the E∞ page of the mod p Adams spectral sequence.
 
 **How the definition helps.** Concatenating factorizations gives s+t maps, each zero on mod p cohomology (our own). Composition therefore respects the Adams filtration and induces multiplication on its associated graded group, identified here with E∞ (our own).
 
@@ -5170,11 +5170,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55T15 (Adams spectral sequences), 55Q25. arXiv math.AT. Level 4: research.
 
-**Definition.** In the mod 2 Adams spectral sequence, hⱼ (j ≥ 0) is the class in filtration one and stem 2ʲ − 1 dual to the indecomposable square Sq<sup>(2ʲ)</sup> (our own). A map of Hopf invariant one in that stem exists exactly when hⱼ survives to E∞ (our own).
+**Definition.** In the mod 2 Adams spectral sequence, hⱼ is the class in filtration one dual to the indecomposable square Sq<sup>(2ʲ)</sup>, for j ≥ 0 (our own). It lies in stem 2ʲ − 1 (our own).
 
-**Problem.** Adams's theorem: maps of Hopf invariant one exist only for n = 1, 2, 4 and 8. So ℝⁿ carries a division algebra structure only in these dimensions.
+**Problem.** In the mod 2 Adams spectral sequence, hⱼ survives to the last page E∞ only for j ≤ 3 (our own). So maps S²ⁿ⁻¹ → Sⁿ of Hopf invariant one, and division algebra structures on ℝⁿ, exist only for n = 1, 2, 4 and 8 (Adams).
 
-**How the definition helps.** The geometric question becomes whether each hⱼ survives the spectral sequence. Adams showed d₂(hⱼ₊₁) = h₀hⱼ² for j ≥ 3, and this target is nonzero, so hⱼ dies for every j ≥ 4. Computing that d₂ needs secondary cohomology operations.
+**How the definition helps.** A map S²ⁿ⁻¹ → Sⁿ of Hopf invariant one forces n = 2ʲ, and it exists exactly when hⱼ survives to E∞ (our own). Adams showed d₂(hⱼ₊₁) = h₀hⱼ² for j ≥ 3, and this target is nonzero, so hⱼ dies for every j ≥ 4. Computing that d₂ needs secondary cohomology operations.
 
 **nLab:** [Hopf invariant one](https://ncatlab.org/nlab/show/Hopf+invariant+one). It says: “A celebrated theorem due to (Adams 60, introducing and using the Adams spectral sequence) states that maps of Hopf invariant one correspond precisely to the the Hopf constructions on the four normed division algebras”
 
@@ -5209,11 +5209,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 55T15 (Adams spectral sequences), 55P60. arXiv math.AT. Level 4: research.
 
-**Definition.** For Morava K-theory K at a fixed prime and height, the K-nilpotent completion of X is the totalization of its Amitsur resolution: the cosimplicial spectrum K<sup>∧</sup>(q+1) ∧ X, with cofaces from the unit and codegeneracies from multiplication (our own).
+**Definition.** Let K(n) be Morava K-theory at a fixed prime and height n. The K(n)-nilpotent completion of a spectrum X is the totalization of the cosimplicial spectrum with terms K(n)<sup>∧</sup>(q+1) ∧ X (our own). Its cofaces come from the unit of K(n) and its codegeneracies from the multiplication (our own).
 
 **Problem.** For every spectrum X, the K(n)-nilpotent completion of X is its K(n)-localization. So the K(n)-based Adams spectral sequence converges conditionally to π\* of the K(n)-localization of X, and completely when X is K(n)-locally dualizable.
 
-**How the definition helps.** Since the completion equals the localization for every X, convergence needs no connectivity or finiteness hypothesis on X. Bousfield's theorem for H𝔽ₚ, by contrast, is stated for connective X (our own comparison).
+**How the definition helps.** The Adams spectral sequence built from this cosimplicial spectrum converges conditionally to its totalization, which is the completion by definition (our own). Since the completion equals the localization for every X, convergence needs no connectivity or finiteness hypothesis on X. Bousfield's theorem for H𝔽ₚ, by contrast, is stated for connective X (our own comparison).
 
 **Paper or page:** [Morava K-theory and Filtrations by Powers](https://arxiv.org/abs/2111.06379), [Morava K-theory and Filtrations by Powers](https://arxiv.org/abs/2111.06379). It says: “For any spectrum X, the K-nilpotent completion of X is equivalent to the K-localization of X”
 
@@ -5227,7 +5227,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 55T15 (Adams spectral sequences), 55N22. arXiv math.AT. Level 4: research.
 
-**Definition.** The integral Adams–Novikov spectral sequence of X is the Adams spectral sequence built from the unit S → MU of complex cobordism, whose π₀ is ℤ rather than 𝔽ₚ (our own). Its tower smashes X with successive smash powers of the unit fiber (our own).
+**Definition.** The Adams–Novikov spectral sequence of a spectrum X is the Adams spectral sequence built from the unit S → MU of complex cobordism (our own). Its tower smashes X with successive smash powers of the fiber of that unit (our own).
 
 **Problem.** For a connective spectrum X, the Adams–Novikov spectral sequence converges to π\*(X) itself, with no completion at a prime. In particular it converges to the stable homotopy groups of spheres.
 
@@ -5246,15 +5246,15 @@
 
 *Rules out counterexamples.* MSC 55T15 (Adams spectral sequences), 55S10. arXiv math.AT. Level 4: research.
 
-**Definition.** For a homotopy-commutative ring spectrum E, Adams's condition asks that the cooperations E∗E be flat over the coefficients π∗E: tensoring with E∗E over π∗E keeps every short exact sequence of graded modules exact (our own). Then E∗(E ∧ X) splits as E∗E ⊗ E∗X, so each E∗X is a comodule (our own).
+**Definition.** Let E be a homotopy-commutative ring spectrum with coefficients π∗E and cooperations E∗E, the E-homology of E. Adams's condition asks that E∗E be flat over π∗E (our own). That is, tensoring with E∗E over π∗E keeps every short exact sequence of graded modules exact (our own).
 
-**Problem.** Suppose E∗E is flat over π∗E. Then the second page of the E-based Adams spectral sequence for X is Ext over E∗E from π∗E to E∗X. This holds for E = H𝔽ₚ, MU and KU, but the condition fails for E = Hℤ.
+**Problem.** If E∗E is flat over π∗E, the second page of the E-based Adams spectral sequence for X is Ext over E∗E from π∗E to E∗X. The condition holds for E = H𝔽ₚ, MU and KU, and it fails for E = Hℤ.
 
-**How the definition helps.** Flatness gives the Künneth splitting, which makes the first page a resolution by comodules, so the second page is an Ext group. Hℤ fails because the integral homology of Hℤ has torsion, so it is not flat over ℤ (our own example). For H𝔽ₚ flatness is automatic over a field, and Milnor computed the comodule structure.
+**How the definition helps.** Flatness gives the splitting E∗(E ∧ X) ≅ E∗E ⊗ E∗X, so each E∗X is a comodule over E∗E (our own). The first page is then a resolution by comodules, so the second page is an Ext group. Hℤ fails because the integral homology of Hℤ has torsion, so it is not flat over ℤ (our own example). For H𝔽ₚ flatness is automatic over a field, and Milnor computed the comodule structure.
 
 **nLab:** [Steenrod algebra](https://ncatlab.org/nlab/show/Steenrod+algebra), [Adams spectral sequence](https://ncatlab.org/nlab/show/Adams+spectral+sequence). It says: “The dual 𝔽ₚ Steenrod algebra is a special case of a commutative Hopf algebroid structure canonically induced on the self generalized homology E•(E) of any ring spectrum E for which E• → E•(E) is a flat morphisms.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Synthetic spectra turn Adams differentials into powers of λ
 
@@ -5262,7 +5262,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 55T15 (Adams spectral sequences), 55P42. arXiv math.AT. Level 4: research.
 
-**Definition.** Mod 2 synthetic spectra are sheaves of spectra on finite mod 2 projective spectra that take finite sums to products, where covers are maps onto in mod 2 homology (our own). They carry a deformation parameter λ that records Adams filtration (our own).
+**Definition.** Mod 2 synthetic spectra are sheaves of spectra on the category of finite spectra that take finite sums to products (our own). Here a covering is a map that is onto in mod 2 homology (our own). Synthetic spectra carry a deformation parameter λ that records Adams filtration (our own).
 
 **Problem.** For the mod 2 synthetic analogue νX, the synthetic Adams E₂ page is the classical Adams E₂ page tensored with 𝔽₂\[λ\]. Each classical dᵣ(x) = y gives dᵣ(x) = λʳ⁻¹y, and all synthetic differentials follow by λ-linearity.
 
@@ -5280,7 +5280,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 55T20 (Eilenberg-Moore spectral sequences), 55R20. arXiv math.AT. Level 4: research.
 
-**Definition.** A π-module M is nilpotent when π acts trivially on each layer of some finite π-invariant filtration 0 = M₀ ⊂ ⋯ ⊂ Mₙ = M, so M is built from trivial modules by finitely many extensions (our own).
+**Definition.** A module M over a group π is nilpotent when it has a finite filtration by submodules with π acting trivially on each successive quotient (our own). So M is built from trivial modules by finitely many extensions (our own).
 
 **Problem.** Dwyer's theorem: let F → E → B be a fibration over a connected base, and k a field. If π₁(B) acts nilpotently on Hᵢ(F; k) for every i, then the Eilenberg–Moore spectral sequence converges strongly to H\*(F; k).
 
@@ -5298,9 +5298,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 55T20 (Eilenberg-Moore spectral sequences), 55R20. arXiv math.AT. Level 4: research.
 
-**Definition.** Tor over a graded commutative algebra A measures the tensor product together with its failure to be exact (our own). Resolve M by free A-modules P and take the homology of P ⊗ₐ N, graded by resolution degree and internal degree; Tor₀ is M ⊗ₐ N (our own).
+**Definition.** Let M and N be modules over a graded commutative algebra A, and let P be a resolution of M by free A-modules. Tor over A of M and N is the homology of P ⊗ₐ N (our own). It is graded by resolution degree and internal degree, and Tor₀ is M ⊗ₐ N (our own).
 
-**Problem.** For a fibration pullback P = X ×ᵦ E over simply connected B, with connected spaces of finite k-type, the Eilenberg–Moore spectral sequence runs from Tor over H∗(B;k) of H∗(X;k) and H∗(E;k) to H∗(P;k). For ΩSⁿ with n ≥ 2, its E₂ term has one copy of k in each nonnegative total degree divisible by n−1.
+**Problem.** Let E → B be a fibration over a simply connected space and X → B a map, with all spaces connected of finite type over a field k. Then the Eilenberg–Moore spectral sequence runs from Tor over H∗(B;k) of H∗(X;k) and H∗(E;k) to H∗(X ×ᵦ E;k).
 
 **How the definition helps.** Tor₀ is the tensor product, so when B is a point only Tor₀ survives and the theorem becomes the Künneth formula. The higher Tor groups correct for the failure of exactness, so no vanishing of Tor is assumed. The work is Eilenberg and Moore's comparison of the cobar construction on singular chains with the chains of the pullback.
 
@@ -5319,11 +5319,11 @@
 
 *Rules out counterexamples.* MSC 55U05 (Abstract complexes in algebraic topology), 18G45. arXiv math.AT. Level 4: research.
 
-**Definition.** A cubical set with connections has extra degeneracies, called connections, that fold an n-cube into an (n+1)-cube by combining two adjacent coordinates by maximum or minimum (our own). Formally it is a presheaf on the cube category generated by faces, coordinate deletions and these connections (our own).
+**Definition.** A cubical set with connections is a cubical set with extra degeneracies, called connections (our own). A connection turns an n-cube into an (n+1)-cube by taking the maximum or minimum of two adjacent coordinates (our own). Formally, such a cubical set is a presheaf on the cube category generated by faces, coordinate deletions and these connections (our own).
 
-**Problem.** Every cubical group with connections is a Kan complex (Tonks). The cube category with connections is a strict test category, so products of cubical sets have the correct homotopy type (Maltsiniotis).
+**Problem.** Every cubical group with connections is a Kan complex, meaning that every open box has a filler (Tonks). Products of cubical sets with connections have the correct homotopy type, because their cube category is a strict test category (Maltsiniotis).
 
-**How the definition helps.** Connections give fillers for open boxes in cubical groups, as Tonks proves; without them, cubical groups can lack such fillers. In plain cubical sets the product of two intervals also has the wrong homotopy type (our own). Maltsiniotis proves the strict test category result with connections (our own).
+**How the definition helps.** Connections give fillers for open boxes in cubical groups, as Tonks proves. Without connections, cubical groups can lack such fillers. In plain cubical sets the product of two intervals also has the wrong homotopy type (our own). Maltsiniotis proves the strict test category result with connections (our own).
 
 **nLab:** [cubical set](https://ncatlab.org/nlab/show/cubical+set), [connection on a cubical set](https://ncatlab.org/nlab/show/connection+on+a+cubical+set). It says: “Another reason was that cubical groups were in general not Kan complexes; however cubical groups with connection are Kan complexes.”
 
@@ -5338,9 +5338,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 55U10 (Simplicial sets and complexes in algebraic topology), 18G45. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** A cubical set with connections has extra degeneracies that fold a cube into one of the next dimension, by pulling back along the maximum or minimum of two adjacent coordinates (our own). Formally it is a presheaf on cubes whose maps include faces, projections and these connections (our own).
+**Definition.** A cubical set with connections is a cubical set with extra degeneracies, called connections (our own). A connection turns an n-cube into an (n+1)-cube by taking the maximum or minimum of two adjacent coordinates (our own). Formally, such a cubical set is a presheaf on cubes whose maps include faces, projections and these connections (our own).
 
-**Problem.** Cubical ω-groupoids with connections are equivalent to crossed complexes (Brown and Higgins). A crossed complex is like a chain complex, with a groupoid at the bottom and groupoid actions above it.
+**Problem.** Cubical ω-groupoids with connections, which also have invertible compositions in every direction, are equivalent to crossed complexes (Brown and Higgins). A crossed complex is like a chain complex, with a groupoid at the bottom and groupoid actions above it.
 
 **How the definition helps.** The connections supply the thin cells used to fold cubes into the globular pieces of a crossed complex (our own). Brown and Higgins prove that this folding gives the equivalence for cubical ω-groupoids with connections.
 
@@ -5356,9 +5356,9 @@
 
 *Rules out counterexamples.* MSC 55U35 (Abstract and axiomatic homotopy theory in algebraic topology), 55P42, 18N60. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** In a pointed cocomplete ∞-category, take a family of compact objects Sᵢ that generates under colimits, contains the suspension of each member, and consists of cogroups, so each \[Sᵢ, −\] is group-valued (our own).
+**Definition.** A cogroup in a pointed ∞-category is an object S with a structure that makes each set \[S, X\] of homotopy classes of maps a group (our own). Cogroup generators of a pointed cocomplete ∞-category are compact cogroups Sᵢ that generate it under colimits and include the suspension of each Sᵢ (our own).
 
-**Problem.** In such an ∞-category, a map f: X → Y is an equivalence when every map \[Sᵢ, X\] → \[Sᵢ, Y\] is a bijection. For spectra, a map is an equivalence exactly when it is an isomorphism on πₙ for every integer n.
+**Problem.** With cogroup generators Sᵢ, a map X → Y is an equivalence when every induced map \[Sᵢ, X\] → \[Sᵢ, Y\] is a bijection. For spectra, a map is an equivalence exactly when it is an isomorphism on πₙ for every integer n.
 
 **How the definition helps.** The cogroup structure makes each mapping space out of Sᵢ an H-group, so all its components look alike and one base point is enough (nLab). In pointed spaces S⁰ is not a cogroup, so the test can fail for X not connected (nLab). For example, the inclusion of S⁰ into a point plus a disjoint circle passes the test but is not an equivalence (our own).
 
@@ -5374,9 +5374,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 55U35 (Abstract and axiomatic homotopy theory in algebraic topology), 55P42, 18N40. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** On a right proper model category, take a coaugmented endofunctor η: Id → Q that preserves weak equivalences and is idempotent up to weak equivalence, meaning Qηₓ and η<sub>QX</sub> are weak equivalences for every X (our own). Pullback along fibrations between fibrant objects where η is a weak equivalence must preserve maps that Q sends to weak equivalences (our own).
+**Definition.** A Quillen idempotent monad on a right proper model category is an endofunctor Q with a natural map η: Id → Q and three properties (our own). First, Q preserves weak equivalences, and second, Qηₓ and η<sub>QX</sub> are weak equivalences for every X (our own). Third, pullback along fibrations between fibrant objects where η is a weak equivalence preserves maps that Q sends to weak equivalences (our own).
 
-**Problem.** For such Q, the original cofibrations and the Q-equivalences are part of a model structure (Bousfield–Friedlander). For Q the Ω-spectrification of topological sequential spectra, this is the stable model structure, whose weak equivalences are the stable weak homotopy equivalences.
+**Problem.** For a Quillen idempotent monad Q, the original cofibrations and the maps that Q sends to weak equivalences form part of a model structure (Bousfield–Friedlander). For Q the Ω-spectrification of topological sequential spectra, this is the stable model structure, whose weak equivalences are the stable weak homotopy equivalences.
 
 **How the definition helps.** The definition turns building a localized model structure into three checks on one functor (our own). For sequential spectra these are properties of Ω-spectrification, which preserves homotopy pullbacks (our own). The general Bousfield–Friedlander theorem, proved once for all such Q, does the rest.
 
@@ -5392,11 +5392,11 @@
 
 *True by definition. Confidence: medium.* MSC 55U35 (Abstract and axiomatic homotopy theory in algebraic topology), 55P15, 18F20. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** A small category A is a weak test category when, for every small category D with a terminal object, the presheaf sending a to the set of functors A/a → D has a category of elements with weakly contractible nerve (our own). Such D are contractible, so the test asks that presheaves on A keep them contractible (our own).
+**Definition.** For small categories A and D, the presheaf i\*D on A sends an object a to the set of functors A/a → D (our own). The category A is a weak test category when, for every D with a terminal object, the category of elements of i\*D has a weakly contractible nerve (our own). Such D are contractible, so the test asks that presheaves on A keep them contractible (our own).
 
 **Problem.** For a weak test category A, localizing presheaves at category-of-elements nerve equivalences gives the homotopy category of small categories localized at nerve equivalences. Thus presheaves on a test category model homotopy types.
 
-**How the definition helps.** The test is exactly what the comparison with small categories needs, so the theorem follows by a short argument (Maltsiniotis, Lemme 1.3.8 and Proposition 1.3.9). The real work is proving that small categories model homotopy types through nerves, and checking that categories such as Δ are test categories.
+**How the definition helps.** Taking the category of elements is left adjoint to D ↦ i\*D (our own). The test makes the counit of this adjunction a nerve equivalence when D has a terminal object, and Quillen's Theorem A extends this to every D (our own). So the two functors induce inverse equivalences after localization (Maltsiniotis, Lemme 1.3.8 and Proposition 1.3.9). The real work is proving that small categories model homotopy types through nerves, and checking that categories such as Δ are test categories.
 
 **nLab:** [test category](https://ncatlab.org/nlab/show/test+category), [Pursuing Stacks](https://ncatlab.org/nlab/show/Pursuing+Stacks). It says: “In other words, presheaves over a (weak) test category are models for homotopy types of ∞-groupoids.”
 

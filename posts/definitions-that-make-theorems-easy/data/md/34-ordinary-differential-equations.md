@@ -4,15 +4,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations), 34A30. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A Bernoulli equation has the form y′ + p(t)y = q(t)yⁿ, where n is a real number other than zero or one. For y &gt; 0 put u = y¹⁻ⁿ, so u′ = (1 − n)y⁻ⁿy′ and dividing the equation by yⁿ leaves only u and u′.
+**Definition.** A Bernoulli equation has the form y′ + p(t)y = q(t)yⁿ, where n is a real number other than zero or one. The Bernoulli substitution for a positive solution y is u = y¹⁻ⁿ.
 
-**Problem.** Suppose p and q are continuous. Positive Bernoulli solutions correspond exactly to positive solutions of u′ + (1 − n)pu = (1 − n)q.
+**Problem.** Suppose p and q are continuous. Under u = y¹⁻ⁿ, positive solutions of the Bernoulli equation correspond exactly to positive solutions of u′ + (1 − n)pu = (1 − n)q.
 
-**How the definition helps.** Multiplying the equation by (1 − n)y⁻ⁿ turns y′ into u′ and y into u, and the right side becomes (1 − n)q (our own argument). The change runs both ways, because positive u has the inverse y = u<sup>(1/(1−n))</sup> (our own argument).
+**How the definition helps.** The substitution gives u′ = (1 − n)y⁻ⁿy′. So multiplying the Bernoulli equation by (1 − n)y⁻ⁿ gives u′ + (1 − n)pu = (1 − n)q (our own argument). The change runs both ways, because positive u has the inverse y = u<sup>(1/(1−n))</sup> (our own argument).
 
 **Wikipedia:** [Bernoulli differential equation](https://en.wikipedia.org/wiki/Bernoulli_differential_equation). It says: “reduces any Bernoulli equation to a linear differential equation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A reciprocal integral straightens every nonstationary separable solution
 
@@ -20,17 +20,17 @@
 
 *Rules out counterexamples.* MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** For y′ = g(t)h(y), on an interval where h never vanishes, the separation coordinate is H(y), the integral of 1/h from a fixed point a to y, so that the time derivative of H(y(t)) is y′/h(y) = g(t). Assume g is continuous and h is locally Lipschitz, with difference quotients bounded near each point, so solutions are unique.
+**Definition.** A separable equation has the form y′ = g(t)h(y). On an interval of y where h never vanishes, its reciprocal integral H(y) is the integral of 1/h from a fixed point a to y.
 
-**Problem.** Every solution stays at a zero of h or stays in one interval where h never vanishes. In that interval it satisfies H(y(t)) = H(y(s)) + ∫ₛᵗ g(r) dr.
+**Problem.** For continuous g and locally Lipschitz h, every solution stays at a zero of h or stays in one interval where h never vanishes. In that interval it satisfies H(y(t)) = H(y(s)) + ∫ₛᵗ g(r) dr.
 
-**How the definition helps.** The chain rule gives the time derivative of H(y(t)) as g(t), and integrating from s to t gives the formula (our own argument). Uniqueness keeps a solution from reaching a zero of h, where a constant solution already sits. Dividing y′ = y by y would lose the constant solution y = 0 (our own example).
+**How the definition helps.** The chain rule gives the time derivative of H(y(t)) as y′/h(y) = g(t), and integrating from s to t gives the formula (our own argument). A locally Lipschitz h has bounded difference quotients near each point, and this makes solutions unique. Uniqueness keeps a solution from reaching a zero of h, where a constant solution already sits. Dividing y′ = y by y would lose the constant solution y = 0 (our own example).
 
 **Wikipedia:** [Separation of variables](https://en.wikipedia.org/wiki/Separation_of_variables). It says: “If one can evaluate the two integrals, one can find a solution to the differential equation.”
 
 **Paper or page:** [Solution to Separable Differential Equation/General Result](https://proofwiki.org/wiki/Solution_to_Separable_Differential_Equation/General_Result). It says: “Its general solution is found by solving the integration”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Exact equations give level sets
 
@@ -46,7 +46,7 @@
 
 **Paper or page:** [ProofWiki](https://proofwiki.org/wiki/Solution_to_Exact_Differential_Equation). It says: “The general solution of such an equation is: f(x, y) = C”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A Lipschitz condition makes solutions of differential equations unique
 
@@ -54,15 +54,15 @@
 
 *Rules out counterexamples.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations), 26A16. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** On a rectangle around (t₀,y₀), f is Lipschitz in y if one constant L ≥ 0 bounds every chord slope: \|f(t,y₁) − f(t,y₂)\| ≤ L\|y₁ − y₂\| for all t, y₁, y₂ in the rectangle. Then the Picard map, which sends y to y₀ + ∫ f(s,y(s)) ds, changes distances by at most L times the length of the time interval (our own).
+**Definition.** A function f on a rectangle around (t₀,y₀) is Lipschitz in y if one constant L ≥ 0 bounds every chord slope in the y direction. That is, \|f(t,y₁) − f(t,y₂)\| ≤ L\|y₁ − y₂\| for all t, y₁, y₂ in the rectangle.
 
 **Problem.** If f is continuous and Lipschitz in y, the initial value problem y′ = f(t, y), y(t₀) = y₀ has exactly one solution near t₀.
 
-**How the definition helps.** On a short enough interval the Picard map sends a closed ball of continuous functions into itself and is a contraction (our own argument). Banach's fixed-point theorem then gives exactly one solution near t₀. Without the bound, y′ = y²ᐟ³ admits both y = 0 and y = (t/3)³ through (0,0).
+**How the definition helps.** The Picard map sends y to y₀ + ∫ f(s,y(s)) ds, and the Lipschitz bound makes it multiply distances by at most L times the interval length (our own). On a short enough interval the Picard map sends a closed ball of continuous functions into itself and is a contraction (our own argument). Banach’s fixed-point theorem then gives exactly one solution near t₀. Without the bound, y′ = y²ᐟ³ admits both y = 0 and y = (t/3)³ through (0,0).
 
 **Wikipedia:** [Picard–Lindelöf theorem](https://en.wikipedia.org/wiki/Picard%E2%80%93Lindel%C3%B6f_theorem). It says: “The uniqueness theorem does not apply because the derivative of the function f(y) = y²ᐟ³ is not bounded in the neighborhood of y = 0 and therefore it is not Lipschitz continuous, violating the hypothesis of the theorem.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Derivative coordinates turn higher order equations into first order systems
 
@@ -78,7 +78,7 @@
 
 **nLab:** [ordinary differential equation](https://ncatlab.org/nlab/show/ordinary+differential+equation). It says: “a higher-order differential equation can be turned into a system of first-order equations.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Logarithmic time simplifies Euler equations
 
@@ -86,15 +86,15 @@
 
 *True by definition.* MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** For x &gt; 0, the scale derivative is Dy = xy′, the rate of change of y per unit of log x. A second-order Euler equation x²y″ + axy′ + by = 0 has constant coefficients in D, because x²y″ = D(Dy) − Dy.
+**Definition.** For x &gt; 0, the Euler operator is Dy = xy′, the rate of change of y per unit of log x. A second-order Euler equation is x²y″ + axy′ + by = 0, with constants a and b.
 
 **Problem.** Set t = log x and write Y(t) = y(exp t). Then x²y″ + axy′ + by = 0 becomes Y″ + (a − 1)Y′ + bY = 0.
 
-**How the definition helps.** With t = log x, the chain rule gives dY/dt = Dy, so D becomes ordinary differentiation (our own calculation). Then x²y″ becomes Y″ − Y′, which gives Y″ + (a − 1)Y′ + bY = 0.
+**How the definition helps.** The Euler equation has constant coefficients in D, because x²y″ = D(Dy) − Dy. With t = log x, the chain rule gives dY/dt = Dy, so D becomes ordinary differentiation (our own calculation). Then x²y″ becomes Y″ − Y′, which gives Y″ + (a − 1)Y′ + bY = 0.
 
 **Wikipedia:** [Cauchy–Euler equation](https://en.wikipedia.org/wiki/Cauchy%E2%80%93Euler_equation). It says: “can be used to reduce this equation to a linear differential equation with constant coefficients.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A clock coordinate makes a time dependent equation autonomous
 
@@ -110,7 +110,7 @@
 
 **Wikipedia:** [Autonomous system (mathematics)](https://en.wikipedia.org/wiki/Autonomous_system_%28mathematics%29). It says: “does not explicitly depend on the independent variable.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A nonzero leading coefficient keeps linear initial values free
 
@@ -126,7 +126,7 @@
 
 **Paper or page:** [Existence and Uniqueness of Solution for Linear Second Order ODE with two Initial Conditions](https://proofwiki.org/wiki/Existence_and_Uniqueness_of_Solution_for_Linear_Second_Order_ODE_with_two_Initial_Conditions). It says: “has a unique particular solution y(x) on \[a,b\] such that”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Integrating factors reduce equations to integrals
 
@@ -142,7 +142,7 @@
 
 **Paper or page:** [ProofWiki](https://proofwiki.org/wiki/Integrating_Factor_for_First_Order_ODE/Function_of_One_Variable). It says: “\\mu(x) = e<sup>\\int g(x)\\,dx</sup> is an integrating factor for (1).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reciprocal distance from a Riccati solution makes the equation linear
 
@@ -150,15 +150,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations), 34A30. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A Riccati equation has the form y′ = a(t)y² + b(t)y + c(t). Given one solution u, the difference w = y − u satisfies w′ = (2au + b)w + aw², which has no constant term, and v = 1/w removes the square (our own calculation).
+**Definition.** A Riccati equation has the form y′ = a(t)y² + b(t)y + c(t). Given one solution u, the reciprocal distance of another solution y from u is v = 1/(y − u).
 
 **Problem.** For continuous coefficients, solutions y distinct from u correspond exactly to nowhere-zero solutions of v′ + (2au + b)v = −a on the same interval.
 
-**How the definition helps.** Differentiating v = 1/w gives v′ + (2au + b)v = −a. Uniqueness keeps a solution distinct from u from ever meeting it, so v stays finite and nonzero. Then y = u + 1/v recovers the original solution.
+**How the definition helps.** The difference w = y − u satisfies w′ = (2au + b)w + aw², which has no constant term (our own calculation). Differentiating v = 1/w gives v′ + (2au + b)v = −a. Uniqueness keeps a solution distinct from u from ever meeting it, so v stays finite and nonzero. Then y = u + 1/v recovers the original solution.
 
 **Wikipedia:** [Riccati equation](https://en.wikipedia.org/wiki/Riccati_equation). It says: “Its standard substitution is z = 1/s, which gives the linear equation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Riccati equations have global solutions on the projective line
 
@@ -166,7 +166,7 @@
 
 *Rules out counterexamples.* MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations), 34A12. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A projective Riccati equation lets y = u/v range over the projective line, with \[1:0\] as ∞, as the equation induced on lines \[u:v\] by the linear system u′ = a₁u + a₀v, v′ = −a₂u (our own calculation). In the chart y it reads y′ = a₀ + a₁y + a₂y², and in the chart w = v/u it reads w′ = −a₂ − a₁w − a₀w².
+**Definition.** The projective line consists of the lines \[u:v\] through the origin of the plane, with coordinate y = u/v and with \[1:0\] as ∞. The projective Riccati equation is the motion of lines \[u:v\] induced by the linear system u′ = a₁u + a₀v, v′ = −a₂u (our own calculation). In the chart y it reads y′ = a₀ + a₁y + a₂y², and near ∞ the chart w = v/u gives a similar equation.
 
 **Problem.** If the coefficients are continuous for all t, every solution with values in the projective line exists for all time. It depends on the initial value through a fractional linear map y(t) = (A(t)y(0) + B(t))/(C(t)y(0) + D(t)).
 
@@ -174,7 +174,7 @@
 
 **nLab:** [Riccati equation](https://ncatlab.org/nlab/show/Riccati+equation). It says: “solutions of Riccati equations can blow up in finite time; however, these solutions become defined for all time if we let y take values in the projective line rather than the affine line”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The exactness test identifies integrating factors in one variable
 
@@ -182,17 +182,17 @@
 
 *Makes the theorem clean to state or prove.* MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** An integrating factor is a nowhere-zero differentiable μ such that μM and μN are the two partial derivatives of one function. Work on an open rectangle where M and N have continuous first derivatives and N never vanishes. If μ depends only on x, the exactness test ∂ᵧ(μM) = ∂ₓ(μN) becomes μ′/μ = (∂ᵧM − ∂ₓN)/N (our own calculation).
+**Definition.** An integrating factor for M dx + N dy = 0 is a nowhere-zero differentiable μ such that μM and μN are the two partial derivatives of one function. The exactness test for μ is ∂ᵧ(μM) = ∂ₓ(μN). We work on an open rectangle where M and N have continuous first derivatives and N never vanishes.
 
-**Problem.** Such a factor exists exactly when (∂ᵧM − ∂ₓN)/N depends only on x. If that quotient is g(x), one factor is exp of any antiderivative of g.
+**Problem.** An integrating factor that depends only on x exists exactly when (∂ᵧM − ∂ₓN)/N depends only on x. If that quotient is g(x), one factor is exp of any antiderivative of g.
 
-**How the definition helps.** So the quotient must be a function g of x alone, and then μ = exp of an antiderivative of g works. Sufficiency uses the theorem that matching cross derivatives on a rectangle give a potential.
+**How the definition helps.** If μ depends only on x, the exactness test becomes μ′/μ = (∂ᵧM − ∂ₓN)/N (our own calculation). So the quotient must be a function g of x alone, and then μ = exp of an antiderivative of g works. Sufficiency uses the theorem that matching cross derivatives on a rectangle give a potential.
 
 **nLab:** [Poincaré lemma](https://ncatlab.org/nlab/show/Poincar%C3%A9+lemma). It says: “a closed differential 1-form ω is exact”
 
 **Paper or page:** [Integrating Factor for First Order ODE/Function of One Variable](https://proofwiki.org/wiki/Integrating_Factor_for_First_Order_ODE/Function_of_One_Variable). It says: “is a function of x only.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A linear growth bound rules out finite time escape
 
@@ -200,7 +200,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A right side f has at most linear growth if, on each bounded closed time interval, some constants A, B ≥ 0 give ‖f(t,x)‖ ≤ A + B‖x‖ for every state x. So the speed of a solution grows at most in proportion to its distance from the origin.
+**Definition.** A right side f(t,x) has at most linear growth if ‖f(t,x)‖ ≤ A + B‖x‖ for every state x, with constants A, B ≥ 0. The constants may depend on the bounded closed time interval that contains t. So the speed of a solution grows at most in proportion to its distance from the origin.
 
 **Problem.** Suppose f is continuous on ℝ × ℝⁿ and Lipschitz in the state variable on each compact box. Under the linear growth bound, every initial value gives a unique solution for all real times.
 
@@ -208,7 +208,7 @@
 
 **Wikipedia:** [Ordinary differential equation](https://en.wikipedia.org/wiki/Ordinary_differential_equation). It says: “if the conditions of Grönwall's inequality are met.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Exponentially weighted distance makes Picard iteration work on long intervals
 
@@ -216,7 +216,7 @@
 
 *True by definition. Confidence: medium.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A Picard step sends a continuous curve x on \[0,T\] to the curve t ↦ y₀ + ∫₀ᵗ f(s,x(s)) ds. The weighted distance between two curves is the maximum over \[0,T\] of exp(−kt) times their separation, which discounts late times, where integral errors pile up.
+**Definition.** A Picard step sends a continuous curve x on \[0,T\] to the curve t ↦ y₀ + ∫₀ᵗ f(s,x(s)) ds. For a constant k &gt; 0, the weighted distance between two curves is the maximum over \[0,T\] of exp(−kt) times their separation. The weight discounts late times, where integral errors pile up.
 
 **Problem.** Suppose f is continuous on \[0,T\] × ℝⁿ and satisfies ‖f(t,x) − f(t,y)‖ ≤ L‖x − y‖. Picard iteration converges uniformly from every continuous curve to the unique solution with initial value y₀.
 
@@ -226,7 +226,7 @@
 
 **Paper or page:** [Fixed Point Formulation of Explicit ODE](https://proofwiki.org/wiki/Fixed_Point_Formulation_of_Explicit_ODE). It says: “Then a fixed point of T in 𝒳 is a solution to the above ODE.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite maximal time forces escape
 
@@ -242,7 +242,7 @@
 
 **Wikipedia:** [Ordinary differential equation](https://en.wikipedia.org/wiki/Ordinary_differential_equation). It says: “A solution that has no extension is called a maximal solution.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Integral solutions give a bound for errors in data and forcing
 
@@ -252,7 +252,7 @@
 
 **Definition.** A continuous curve x on \[0,T\] is an integral solution with initial state x₀ if x(t)=x₀+∫₀ᵗ f(s,x(s)) ds for every t∈\[0,T\].
 
-**Problem.** Let x and y solve the equations on \[0,T\] with continuous right sides f and g and initial states x₀ and y₀, where f is uniformly L-Lipschitz in the state and ‖f − g‖ ≤ ε on their common domain. Then ‖x(t) − y(t)‖ ≤ (‖x₀ − y₀‖ + εt)exp(Lt) for every t in \[0,T\].
+**Problem.** Let x and y be integral solutions on \[0,T\] for continuous right sides f and g, with initial states x₀ and y₀. If f is L-Lipschitz in the state and ‖f − g‖ ≤ ε, then ‖x(t) − y(t)‖ ≤ (‖x₀ − y₀‖ + εt)exp(Lt) for every t in \[0,T\].
 
 **How the definition helps.** Subtracting the two integral equations bounds the separation d(s) by ‖x₀ − y₀‖ + εt + L∫₀ˢ d(r) dr for s ≤ t (our own argument). Grönwall's inequality turns this into the stated bound.
 
@@ -260,7 +260,7 @@
 
 **Paper or page:** [Fixed Point Formulation of Explicit ODE](https://proofwiki.org/wiki/Fixed_Point_Formulation_of_Explicit_ODE). It says: “(Tx)(t) = x₀ + ∫ₜ₀ᵗ f(s,x(s)) ds”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### One-sided bounds control separation
 
@@ -270,9 +270,9 @@
 
 **Definition.** A velocity field b on a Euclidean domain has forward one-sided Lipschitz bound L if (b(x) − b(y))·(x − y) ≤ L‖x − y‖² for all states x, y there. This bounds only the part of the velocity difference that pulls the two states apart.
 
-**Problem.** Two solutions satisfy \|x(t) − y(t)\| ≤ exp(Lt)\|x(0) − y(0)\| for forward times where both exist. In particular they cannot split from the same starting point.
+**Problem.** Two solutions of x′ = b(x) satisfy ‖x(t) − y(t)‖ ≤ exp(Lt)‖x(0) − y(0)‖ for forward times where both exist. In particular they cannot split from the same starting point.
 
-**How the definition helps.** The dot product is half the time derivative of the squared distance between two solutions, so exp(−2Lt) times that squared distance does not increase (our own proof). Taking square roots gives the estimate. The paper states the lower bound −C, which becomes this upper bound when the velocity changes sign.
+**How the definition helps.** The dot product is half the time derivative of the squared distance between two solutions, so exp(−2Lt) times that squared distance does not increase (our own proof). Taking square roots gives the estimate.
 
 **Paper or page:** [Transport equations and flows with one-sided Lipschitz velocity fields](https://arxiv.org/abs/2306.13288v1). It says: “(B(x) − B(y)) · (x − y) ≥ −C\|x − y\|²”
 
@@ -286,7 +286,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For t²y″ + tp(t)y′ + q(t)y = 0 with p and q analytic near zero, let I(r) = r(r − 1) + p(0)r + q(0). Near a double root r₀ of I, let F(r,t) be tʳ times a series starting with one whose coefficients cancel every later power, so that substitution leaves only I(r)tʳ.
+**Definition.** For t²y″ + tp(t)y′ + q(t)y = 0 with p and q analytic near zero, the indicial polynomial is I(r) = r(r − 1) + p(0)r + q(0). For r near a double root r₀ of I, the Frobenius family F(r,t) is tʳ times a power series in t with constant term one. Its coefficients are chosen so that substituting F into the left side of the equation leaves only I(r)tʳ.
 
 **Problem.** For sufficiently small t &gt; 0, F(r₀,t) and its derivative with respect to r at r₀ are independent solutions. The second equals F(r₀,t) log t plus a convergent power series multiplied by t raised to r₀.
 
@@ -322,15 +322,15 @@
 
 *True by definition.* MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A factorial-scaled power series is ∑ₖ₌₀<sup>∞</sup> aₖtᵏ/k!, where aₖ is the kth formal derivative at zero. Since the derivative of tᵏ/k! is tᵏ⁻¹/(k−1)!, differentiation just shifts the list (a₀, a₁, …) one place left.
+**Definition.** A factorial-scaled power series is the sum of aₖtᵏ/k! over k ≥ 0, so that aₖ is its kth formal derivative at zero.
 
 **Problem.** Suppose p and q have Taylor series at zero. For y″ + py′ + qy = 0, each choice of a₀ and a₁ determines exactly one formal solution.
 
-**How the definition helps.** At index k, y″ contributes aₖ₊₂, while py′ and qy use only a₀ through aₖ₊₁ (our own argument). So the equation fixes each aₖ₊₂ from earlier terms once a₀ and a₁ are chosen. Convergence needs a separate estimate.
+**How the definition helps.** The derivative of tᵏ/k! is tᵏ⁻¹/(k − 1)!, so differentiation just shifts the list (a₀, a₁, …) one place left. At index k, y″ contributes aₖ₊₂, while py′ and qy use only a₀ through aₖ₊₁ (our own argument). So the equation fixes each aₖ₊₂ from earlier terms once a₀ and a₁ are chosen. Convergence needs a separate estimate.
 
 **Wikipedia:** [Power series solution of differential equations](https://en.wikipedia.org/wiki/Power_series_solution_of_differential_equations). It says: “A much simpler way of solving this equation (and power series solution in general) using the Taylor series form of the expansion.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The lowest power in a Frobenius series fixes its starting exponent
 
@@ -338,11 +338,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Consider t²y″ + tp(t)y′ + q(t)y = 0 with p and q convergent series at zero. A Frobenius series is tʳ times a power series with nonzero constant term c₀, and substitution gives its lowest power tʳ the coefficient c₀I(r), where I(r) = r(r − 1) + p(0)r + q(0).
+**Definition.** Consider t²y″ + tp(t)y′ + q(t)y = 0 with p and q convergent power series at zero. A Frobenius series is tʳ times a power series with nonzero constant term c₀, and r is its starting exponent. The indicial polynomial is I(r) = r(r − 1) + p(0)r + q(0).
 
 **Problem.** The starting exponent of a Frobenius solution must be a root of I. For the larger real root, or a double root, exactly one such solution exists up to scaling near zero for t &gt; 0.
 
-**How the definition helps.** Only the first term and the constant parts of p and q reach the lowest power, so c₀I(r) = 0 forces I(r) = 0 (our own calculation). At the larger real root or a double root, I(r + k) ≠ 0 for every positive integer k, so the recurrence fixes all later terms. The Frobenius convergence theorem gives convergence near zero.
+**How the definition helps.** Substitution gives the lowest power tʳ the coefficient c₀I(r), because only the first term and the constant parts of p and q reach it (our own calculation). Since c₀ ≠ 0, this forces I(r) = 0 (our own calculation). At the larger real root or a double root, I(r + k) ≠ 0 for every positive integer k, so the recurrence fixes all later terms. The Frobenius convergence theorem gives convergence near zero.
 
 **Wikipedia:** [Frobenius method](https://en.wikipedia.org/wiki/Frobenius_method). It says: “the coefficients of the generalized power series obey a recurrence relation”
 
@@ -366,7 +366,7 @@
 
 **Paper or page:** [General Vector Solution of Fundamental Matrix](https://proofwiki.org/wiki/General_Vector_Solution_of_Fundamental_Matrix). It says: “Φ(t)c is a general solution of x′ = A(t)x.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A moving solution basis removes the homogeneous part of the equation
 
@@ -374,17 +374,17 @@
 
 *True by definition.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For x′ = A(t)x + b(t), choose a fundamental matrix U, whose columns form a basis of solutions of x′ = Ax. Variation of parameters writes x = Uc with moving coordinates c(t) = U(t)⁻¹x(t), and since U′ = AU the product rule leaves Uc′ = b (our own calculation).
+**Definition.** For x′ = A(t)x + b(t), a fundamental matrix U has columns that form a basis of solutions of x′ = A(t)x. Variation of parameters writes a solution as x = Uc, with moving coordinates c(t) = U(t)⁻¹x(t).
 
 **Problem.** For continuous coefficients and forcing, the solution with x(s) = xₛ is x(t) = U(t)\[U(s)⁻¹xₛ + ∫ₛᵗ U(r)⁻¹b(r) dr\].
 
-**How the definition helps.** So c′ = U⁻¹b, and integrating from s gives the formula (our own calculation). U(t) stays invertible because a solution of x′ = Ax that is zero at one time is zero everywhere, by uniqueness (our own explanation).
+**How the definition helps.** Since U′ = AU, the product rule turns the equation for x = Uc into Uc′ = b (our own calculation). So c′ = U⁻¹b, and integrating from s gives the formula (our own calculation). U(t) stays invertible because a solution of x′ = Ax that is zero at one time is zero everywhere, by uniqueness (our own explanation).
 
 **Wikipedia:** [Variation of parameters](https://en.wikipedia.org/wiki/Variation_of_parameters). It says: “The general method of variation of parameters allows for solving an inhomogeneous linear equation”
 
 **Paper or page:** [General Vector Solution of Fundamental Matrix](https://proofwiki.org/wiki/General_Vector_Solution_of_Fundamental_Matrix). It says: “Φ(t)c is a general solution of x′ = A(t)x.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A polynomial in differentiation gives all repeated root solutions
 
@@ -392,17 +392,17 @@
 
 *Makes the theorem clean to state or prove.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Let D mean differentiation, and write a homogeneous constant-coefficient equation as p(D)y = 0, where the characteristic polynomial p carries the equation's coefficients. The key rule is (D − λ)(exp(λt)g) = exp(λt)g′, so on exp(λt) times a polynomial, D − λ just differentiates the polynomial.
+**Definition.** Let D mean differentiation with respect to t. A homogeneous linear equation with constant coefficients is p(D)y = 0, where the characteristic polynomial p carries the coefficients of the equation.
 
 **Problem.** For every root λ of multiplicity m, take the functions exp(λt)tʲ for integers j from zero through m − 1. Together these functions form a complex basis for all solutions.
 
-**How the definition helps.** A root λ of multiplicity m makes (D − λ)ᵐ a factor of p, and it kills exp(λt)tʲ for j &lt; m because m derivatives kill such a polynomial (our own argument). The other factors act invertibly on each such family, which proves independence of the whole list. The initial-value theorem gives a solution space of dimension equal to the degree of p, so the list spans.
+**How the definition helps.** The key rule is (D − λ)(exp(λt)g) = exp(λt)g′. A root λ of multiplicity m makes (D − λ)ᵐ a factor of p, and by the rule this factor kills exp(λt)tʲ for j &lt; m (our own argument). The other factors act invertibly on each such family, which proves independence of the whole list. The initial-value theorem gives a solution space of dimension equal to the degree of p, so the list spans.
 
 **Wikipedia:** [Characteristic equation (calculus)](https://en.wikipedia.org/wiki/Characteristic_equation_%28calculus%29). It says: “The roots may be real or complex, as well as distinct or repeated.”
 
 **Paper or page:** [Derivation of Auxiliary Equation to Constant Coefficient LSOODE](https://proofwiki.org/wiki/Derivation_of_Auxiliary_Equation_to_Constant_Coefficient_LSOODE). It says: “The fact that the solutions of (2) dictate the general solution of (1) can be derived.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Initial data give coordinates on the linear solution space
 
@@ -418,7 +418,7 @@
 
 **Paper or page:** [Analysis of the Geometric Structure of Neural Networks and Neural ODEs via Morse Functions](https://arxiv.org/abs/2405.09351v3). It says: “has a unique solution y: ℐ → ℝᵐ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### One Wronskian value tests independence
 
@@ -438,7 +438,7 @@
 
 **Paper or page:** [Zero Wronskian of Solutions of Homogeneous Linear Second Order ODE iff Linearly Dependent](https://proofwiki.org/wiki/Zero_Wronskian_of_Solutions_of_Homogeneous_Linear_Second_Order_ODE_iff_Linearly_Dependent). It says: “the Wronskian W(y₁, y₂) of y₁ and y₂ is zero everywhere on \[a,b\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Root multiplicity fixes the trial space for exponential polynomial forcing
 
@@ -446,7 +446,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For p(D)y = exp(λt)P(t), with p a nonzero constant-coefficient polynomial in D = d/dt and P of degree at most d, the trial space is all exp(λt)tᵐQ(t) with Q of degree at most d. Here m is the multiplicity of λ as a root of p, zero if it is not a root. The factor tᵐ restores the m degrees that the factor Dᵐ of p(D + λ) removes.
+**Definition.** Consider p(D)y = exp(λt)P(t), where p is a nonzero polynomial in D = d/dt and P is a polynomial of degree at most d. Let m be the multiplicity of λ as a root of p, which is zero if λ is not a root. The trial space is the set of all exp(λt)tᵐQ(t) with Q a polynomial of degree at most d.
 
 **Problem.** For each polynomial P of degree at most d, p(D)y = exp(λt)P(t) has exactly one solution in this trial space.
 
@@ -454,7 +454,7 @@
 
 **Wikipedia:** [Method of undetermined coefficients](https://en.wikipedia.org/wiki/Method_of_undetermined_coefficients). It says: “we have to multiply our guess by a sufficiently large power of x to make it linearly independent”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The ratio to one solution gives a second by integration
 
@@ -462,15 +462,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For y″ + py′ + qy = 0 with a known solution u that has no zeros on the interval, use the ratio v = y/u as the unknown. Because u already solves the equation, every term with v alone cancels, and v′ obeys the first-order equation (u²v′)′ = −pu²v′.
+**Definition.** Let u be a known solution of y″ + py′ + qy = 0 that has no zeros on the interval. Reduction of order takes the ratio v = y/u as the new unknown.
 
 **Problem.** Assume p and q are continuous on the interval and choose any base point s there. Then y(t) = u(t)∫ₛᵗ exp(−∫ₛʳ p(z) dz)/u(r)² dr is a second independent solution.
 
-**How the definition helps.** The equation for v′ is first order, so one exponential solves it (our own calculation). With u(s)²v′(s) = 1 we get u²v′ = exp(−∫ₛʳ p), and integrating v′ gives the formula. Since v′ ≠ 0, the ratio v is not constant, so y is independent of u.
+**How the definition helps.** Because u already solves the equation, every term with v alone cancels, and v′ obeys the first-order equation (u²v′)′ = −pu²v′ (our own calculation). One exponential solves this equation: with u(s)²v′(s) = 1 we get u²v′ = exp(−∫ₛʳ p), and integrating v′ gives the formula. Since v′ ≠ 0, the ratio v is not constant, so y is independent of u.
 
 **Wikipedia:** [Reduction of order](https://en.wikipedia.org/wiki/Reduction_of_order). It says: “a second linearly independent solution to this differential equation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Wronskian rows make Abel’s formula a scalar equation
 
@@ -478,17 +478,17 @@
 
 *Makes the theorem clean to state or prove.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The Wronskian of n solutions of a homogeneous linear equation of order n is a determinant. Its rows list the solutions, then their first derivatives, and so on through order n − 1. Differentiating it row by row changes only the last row, because every other differentiated row repeats the row below it.
+**Definition.** The Wronskian of n solutions of a homogeneous linear equation of order n is a determinant. Its rows list the solutions, then their first derivatives, and so on through order n − 1.
 
-**Problem.** Suppose the leading coefficient is one and all coefficients are continuous. If p multiplies the derivative of order n − 1, then the Wronskian satisfies W(t) = W(s) exp(−∫ₛᵗ p(r) dr).
+**Problem.** Suppose the leading coefficient is one and all coefficients are continuous. If p multiplies the derivative of order n − 1, then the Wronskian satisfies Abel’s formula W(t) = W(s) exp(−∫ₛᵗ p(r) dr).
 
-**How the definition helps.** So W′ is the determinant with the last row replaced by the nth derivatives (our own argument). The equation writes that row as a combination of all rows, and every term except −p times the last row repeats a row and vanishes. Thus W′ = −pW, which integrates to the formula.
+**How the definition helps.** The derivative of a determinant is the sum of the determinants with one row differentiated. Every differentiated row except the last repeats the row below it, so W′ is the determinant with the last row replaced by the nth derivatives (our own argument). The equation writes that row as a combination of all rows, and every term except −p times the last row repeats a row and vanishes. Thus W′ = −pW, which integrates to the formula.
 
 **nLab:** [Wronskian](https://ncatlab.org/nlab/show/Wronskian). It says: “The Wronskian is its determinant.”
 
 **Wikipedia:** [Abel's identity](https://en.wikipedia.org/wiki/Abel%27s_identity). It says: “Differentiating the Wronskian using the product rule gives”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Exponential weights give both forms of Grönwall’s inequality
 
@@ -514,7 +514,7 @@
 
 *Rules out counterexamples.* MSC 34B05 (Linear boundary value problems for ordinary differential equations), 34C10. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A real equation y″ + py′ + qy = 0 is disconjugate on an interval if no nonzero solution vanishes at two distinct points there. So two solutions with the same values at two points differ by a solution with two zeros, and are equal.
+**Definition.** A real equation y″ + py′ + qy = 0 is disconjugate on an interval if no nonzero solution vanishes at two distinct points there.
 
 **Problem.** For a disconjugate homogeneous second-order linear equation with continuous coefficients, exactly one solution takes any two prescribed values at two distinct points.
 
@@ -532,15 +532,15 @@
 
 *Rules out counterexamples.* MSC 34B05 (Linear boundary value problems for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The Neumann problem for −(py′)′ = f on \[a,b\] sets the flux py′ to zero at both ends. Integrating the equation then shows that ∫ₐᵇ f, the flux at a minus the flux at b, is zero. A solution is normalized when its own integral over \[a,b\] is zero, which removes the free constant.
+**Definition.** The Neumann problem for −(py′)′ = f on \[a,b\] sets the flux py′ to zero at both ends. A solution is normalized when its own integral over \[a,b\] is zero, which removes the free constant.
 
 **Problem.** Let p be positive and continuously differentiable and f continuous on a closed interval \[a,b\] with a&lt;b. The normalized Neumann problem −(py′)′=f has exactly one solution if ∫ₐᵇ f(x) dx=0, and none otherwise.
 
-**How the definition helps.** Integrating the equation shows the condition on f is necessary, so even the constant load f = 1 has no solution. Conversely, set py′(x) = −∫ₐˣ f, which vanishes at both ends when ∫ₐᵇ f = 0, then divide by p and integrate (our own proof). This gives y up to a constant, and the zero-mean condition fixes that constant.
+**How the definition helps.** Integrating the equation gives ∫ₐᵇ f as the flux at a minus the flux at b, which is zero, so the condition on f is necessary. Even the constant load f = 1 has no solution. Conversely, set py′(x) = −∫ₐˣ f, which vanishes at both ends when ∫ₐᵇ f = 0, then divide by p and integrate (our own proof). This gives y up to a constant, and the zero-mean condition fixes that constant.
 
 **Wikipedia:** [Neumann boundary condition](https://en.wikipedia.org/wiki/Neumann_boundary_condition). It says: “the condition specifies the values of the derivative applied at the boundary of the domain.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A shooting residual exposes the condition for a resonant load
 
@@ -556,7 +556,7 @@
 
 **Wikipedia:** [Shooting method](https://en.wikipedia.org/wiki/Shooting_method). It says: “Roots of F and solutions to the boundary value problem are equivalent.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### One extra endpoint constraint interlaces the eigenvalues
 
@@ -564,7 +564,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 34B24 (Sturm-Liouville theory), 34L15. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For a regular Sturm–Liouville problem on \[a,b\], the Rayleigh quotient of a nonzero real function y in H¹(\[a,b\]) is ∫(p(y′)² + qy²) divided by ∫wy². Mixed eigenvalues are its min-max values over functions vanishing at a, and Dirichlet eigenvalues are its min-max values over those that also vanish at b, one condition more.
+**Definition.** For the Sturm–Liouville equation −(py′)′ + qy = λwy on \[a,b\], the Rayleigh quotient of a nonzero function y with square-integrable derivative is ∫(p(y′)² + qy²) divided by ∫wy². Its nth min-max value over a space of functions is the least possible maximum of the quotient over an n-dimensional subspace. Mixed eigenvalues are the min-max values over functions vanishing at a, and Dirichlet eigenvalues are those over functions vanishing at a and b.
 
 **Problem.** For a regular Sturm–Liouville problem, the nth Dirichlet eigenvalue lies strictly between the nth and (n + 1)th mixed eigenvalues. The mixed conditions impose zero value at a and zero flux py′ at b.
 
@@ -572,7 +572,7 @@
 
 **Wikipedia:** [Min-max theorem](https://en.wikipedia.org/wiki/Min-max_theorem). It says: “a result that gives a variational characterization of eigenvalues”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Prüfer angles count the zeros of Dirichlet eigenfunctions
 
@@ -580,11 +580,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 34B24 (Sturm-Liouville theory), 34C10. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The Prüfer angle θ of a solution of −(py′)′ + qy = λwy is the continuous polar angle of the point (py′, y). It starts at θ(a) = 0 for the solution with y(a) = 0 and p(a)y′(a) = 1. The solution vanishes exactly when θ is a multiple of π, and there θ′ = 1/p &gt; 0, so θ crosses each such level once and only upward.
+**Definition.** The Prüfer angle θ of a solution of −(py′)′ + qy = λwy is the continuous polar angle of the point (py′, y). It starts at θ(a) = 0 for the left solution, which is the solution with y(a) = 0 and p(a)y′(a) = 1.
 
 **Problem.** The nth eigenfunction of a regular Dirichlet Sturm–Liouville problem has n − 1 interior zeros, numbering from one. The interior zeros of the left solution at λ count the eigenvalues strictly below λ.
 
-**How the definition helps.** So the interior zeros are the multiples of π that θ passes strictly before b, which excludes a zero at b itself (our own argument). The oscillation theorem shows that θ(b) increases strictly with λ from near zero and equals nπ exactly at the nth eigenvalue. Hence the nth eigenfunction has n − 1 interior zeros, and at λ the count equals the eigenvalues below λ.
+**How the definition helps.** The solution vanishes exactly when θ is a multiple of π, and there θ′ = 1/p &gt; 0, so θ crosses each such level once and only upward. So the interior zeros are the multiples of π that θ passes strictly before b, which excludes a zero at b itself (our own argument). The oscillation theorem shows that θ(b) increases strictly with λ from near zero and equals nπ exactly at the nth eigenvalue. Hence the nth eigenfunction has n − 1 interior zeros, and at λ the count equals the eigenvalues below λ.
 
 **Wikipedia:** [Shooting method](https://en.wikipedia.org/wiki/Shooting_method). It says: “The n-th excited state ψₙ(x) has n roots where ψₙ(x) = 0.”
 
@@ -599,15 +599,15 @@
 
 *Rules out counterexamples.* MSC 34B24 (Sturm-Liouville theory), 34B09. arXiv math.CA, math.SP. Level 2: later undergraduate.
 
-**Definition.** A regular Sturm–Liouville problem is (py′)′ + qy = −λwy on a finite closed interval, with p, p′, q and w real and continuous and p, w positive. Its separated conditions impose one nontrivial real homogeneous linear relation on y and y′ at each endpoint independently. These make the operator self-adjoint and bounded below with a compact resolvent, which a half-line or singular endpoint can destroy (our own).
+**Definition.** A regular Sturm–Liouville problem is (py′)′ + qy = −λwy on a finite closed interval, with p, p′, q and w real and continuous and p, w positive. Its separated conditions impose one nontrivial real homogeneous linear relation on y and y′ at each endpoint independently.
 
 **Problem.** For a regular problem, the eigenvalues are real, simple and increase to infinity. The normalized eigenfunctions form an orthonormal basis of the weighted L² space on \[a, b\].
 
-**How the definition helps.** A bounded-below self-adjoint operator with compact resolvent has real eigenvalues increasing to infinity and an orthonormal eigenbasis, by the compact spectral theorem (our own). Separated conditions fix the starting data up to scale, so initial-value uniqueness makes each eigenvalue simple (our own). On a half-line this fails: the Dirichlet problem −y″ = λy on \[0,∞) has purely continuous spectrum (our own).
+**How the definition helps.** The conditions of a regular problem make the operator self-adjoint and bounded below with a compact resolvent (our own). Such an operator has real eigenvalues increasing to infinity and an orthonormal eigenbasis, by the compact spectral theorem (our own). Separated conditions fix the starting data up to scale, so initial-value uniqueness makes each eigenvalue simple (our own). On a half-line this fails: the Dirichlet problem −y″ = λy on \[0,∞) has purely continuous spectrum (our own).
 
 **Wikipedia:** [Sturm–Liouville theory](https://en.wikipedia.org/wiki/Sturm%E2%80%93Liouville_theory). It says: “If the interval is unbounded, or if the coefficients have singularities at the boundary points, one calls L singular. In this case, the spectrum no longer consists of eigenvalues alone and can contain a continuous component.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Separated endpoints give simple eigenvalues
 
@@ -615,17 +615,17 @@
 
 *Rules out counterexamples.* MSC 34B24 (Sturm-Liouville theory). arXiv math.SP. Level 2: later undergraduate.
 
-**Definition.** Consider −(py′)′ + qy = λwy on a finite closed interval, with p continuously differentiable, q and w real and continuous, and p, w positive. Separated conditions impose one nontrivial homogeneous linear relation between y and y′ at each endpoint separately. So the condition at the left endpoint alone confines the starting data (y, y′) there to a line (our own).
+**Definition.** A regular Sturm–Liouville problem is −(py′)′ + qy = λwy on a finite closed interval, with p continuously differentiable, q and w real and continuous, and p, w positive. Separated conditions impose one nontrivial homogeneous linear relation between y and y′ at each endpoint separately.
 
 **Problem.** Each eigenvalue of a regular scalar Sturm–Liouville problem with separated conditions has a one-dimensional eigenspace.
 
-**How the definition helps.** Initial-value uniqueness makes a solution depend linearly and injectively on its starting data, so the eigenspace has dimension at most one (our own argument). Periodic conditions are not separated: for −y″ on \[0, 2π\] with periodic ends, sine and cosine share eigenvalue 1 (our own).
+**How the definition helps.** The condition at the left endpoint alone confines the starting data (y, y′) there to a line (our own). Initial-value uniqueness makes a solution depend linearly and injectively on its starting data, so the eigenspace has dimension at most one (our own argument). Periodic conditions are not separated: for −y″ on \[0, 2π\] with periodic ends, sine and cosine share eigenvalue 1 (our own).
 
 **Wikipedia:** [Sturm–Liouville theory](https://en.wikipedia.org/wiki/Sturm%E2%80%93Liouville_theory). It says: “is a unique eigenfunction yₙ = yₙ(x) (up to constant multiple)”
 
 **Paper or page:** [Orthogonality of Solutions to the Sturm-Liouville Equation with Distinct Eigenvalues](https://proofwiki.org/wiki/Orthogonality_of_Solutions_to_the_Sturm-Liouville_Equation_with_Distinct_Eigenvalues). It says: “with separated boundary conditions of the form”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The transfer trace detects periodic and antiperiodic modes
 
@@ -633,9 +633,9 @@
 
 *True by definition.* MSC 34B24 (Sturm-Liouville theory), 34B09. arXiv math.CA, math.DS. Level 2: later undergraduate.
 
-**Definition.** For the regular equation −(py′)′ + qy = λwy, the transfer matrix sends the left endpoint pair (y, py′) to the right endpoint pair. It has determinant one, so its eigenvalues are ξ and 1/ξ, and its trace D = ξ + 1/ξ is the Floquet discriminant.
+**Definition.** For the regular equation −(py′)′ + qy = λwy, the transfer matrix sends the left endpoint pair (y, py′) of each solution to its right endpoint pair. Its trace D is the Floquet discriminant.
 
-**Problem.** A periodic eigenvalue has discriminant 2, and an antiperiodic eigenvalue has discriminant −2. Conversely, these trace values give eigenfunctions whose right endpoint pair equals the left pair or its negative, respectively.
+**Problem.** The value λ is a periodic eigenvalue, meaning some nonzero solution has equal left and right endpoint pairs, exactly when D = 2. It is an antiperiodic eigenvalue, where the right endpoint pair is the negative of the left pair, exactly when D = −2.
 
 **How the definition helps.** A periodic or antiperiodic eigenfunction is an eigenvector of the transfer matrix for 1 or −1. With determinant one the characteristic polynomial is t² − Dt + 1, so 1 is a root exactly when D = 2 and −1 exactly when D = −2. The determinant is one because the weighted Wronskian p(uv′ − u′v) is constant (our own proof).
 
@@ -643,7 +643,7 @@
 
 **Paper or page:** [Spectral Properties of Singular Sturm-Liouville Operators via Boundary Triples and Perturbation Theory](https://arxiv.org/abs/2211.08744v1). It says: “if and only if D(R,λ) = 2 cos(α).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Zero extension shows why a longer interval lowers the first eigenvalue
 
@@ -651,11 +651,11 @@
 
 *True by definition.* MSC 34B24 (Sturm-Liouville theory), 34L15. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The first Dirichlet eigenvalue of −(py′)′ + qy = λwy is the minimum of the Rayleigh quotient ∫(p(y′)² + qy²) / ∫wy². The minimum runs over nonzero continuous, piecewise smooth y vanishing at both ends. A function admissible on a shorter interval stays admissible on a longer one after extension by zero, with the same quotient.
+**Definition.** The first Dirichlet eigenvalue of −(py′)′ + qy = λwy is the minimum of the Rayleigh quotient ∫(p(y′)² + qy²) / ∫wy². The minimum runs over nonzero continuous, piecewise smooth y vanishing at both ends.
 
 **Problem.** On finite intervals assume p is positive and continuously differentiable, q and w are real and continuous, and w is positive. Extending either endpoint outward with the same coefficients strictly lowers the first Dirichlet eigenvalue.
 
-**How the definition helps.** So the minimum on the longer interval is at most the minimum on the shorter. Equality would make the zero extension a minimizer, and every minimizer solves the differential equation (our own proof). A solution vanishing on the added piece vanishes everywhere by uniqueness, which is a contradiction.
+**How the definition helps.** A function admissible on the shorter interval stays admissible on the longer one after extension by zero, with the same quotient. So the minimum on the longer interval is at most the minimum on the shorter. Equality would make the zero extension a minimizer, and every minimizer solves the differential equation (our own proof). A solution vanishing on the added piece vanishes everywhere by uniqueness, which is a contradiction.
 
 **Paper or page:** [Strict domain monotonicity of the principal eigenvalue and a characterization of lower boundedness for the Friedrichs extension of four-coefficient Sturm-Liouville operators](https://arxiv.org/abs/2201.05948v2). It says: “so that (c,d) is strictly contained in (a,b)”
 
@@ -677,7 +677,7 @@
 
 **Paper or page:** [Symmetrization of measures and the one-dimensional Poisson equation with Dirichlet boundary conditions](https://arxiv.org/abs/2506.13311v1). It says: “The solution uμ can be represented as”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ordering the two arguments makes the Green kernel symmetric
 
@@ -685,15 +685,15 @@
 
 *True by definition.* MSC 34B27 (Green's functions for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For −(py′)′ + qy = 0, take nonzero solutions u vanishing at the left end and v vanishing at the right end. Their product formula is G(x,s) = u(min(x,s))v(max(x,s)) / p(u′v − uv′), so it sees x and s only through their smaller and larger values.
+**Definition.** For −(py′)′ + qy = 0, take nonzero solutions u vanishing at the left end and v vanishing at the right end. The Dirichlet Green function is given by the product formula G(x,s) = u(min(x,s))v(max(x,s)) / p(u′v − uv′).
 
 **Problem.** Assume p is positive and continuously differentiable and q is real and continuous on a finite closed interval. If only the zero homogeneous solution vanishes at both ends, the Dirichlet Green function satisfies G(x,s) = G(s,x).
 
-**How the definition helps.** Exchanging x and s keeps the smaller and larger values, so the formula is symmetric. In our own proof, the equation makes the denominator constant, and the endpoint assumption makes it nonzero. The formula vanishes at both ends and its flux −pG′ jumps by one at s, so it is the point-source Green function.
+**How the definition helps.** The formula sees x and s only through their smaller and larger values, so exchanging x and s does not change it. In our own proof, the equation makes the denominator constant, and the endpoint assumption makes it nonzero. The formula vanishes at both ends and its flux −pG′ jumps by one at s, so it is the point-source Green function.
 
 **Wikipedia:** [Green's function](https://en.wikipedia.org/wiki/Green%27s_function). It says: “we may construct G(x,s) by requiring u₁(a) = 0 and u₂(b) = 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A compact trap without equilibria contains a periodic orbit
 
@@ -701,11 +701,11 @@
 
 *Rules out counterexamples.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** A set is positively invariant if every forward solution starting in it stays in it while defined. If the set is compact, a trajectory inside exists forever. Its ω-limit set, the points it keeps returning near, is then nonempty and inside the set (our own).
+**Definition.** A set is positively invariant if every forward solution starting in it stays in it while defined. The ω-limit set of a trajectory is the set of points that it keeps returning near as time tends to infinity.
 
 **Problem.** A nonempty compact positively invariant set for a continuously differentiable planar field contains a periodic orbit if it contains no equilibrium. The field must be defined on an open neighborhood of the set.
 
-**How the definition helps.** By the Poincaré–Bendixson theorem, a nonempty compact ω-limit set with no equilibrium is a periodic orbit, and here it lies in the set. Compactness makes the trajectory exist for all time and gives the limit point (our own argument). Without the exclusion, the planar field x′ = −x traps every closed disk centered at zero and has no periodic orbit.
+**How the definition helps.** Compactness makes a trajectory in the set exist for all time, and its ω-limit set is nonempty and inside the set (our own argument). By the Poincaré–Bendixson theorem, a nonempty compact ω-limit set with no equilibrium is a periodic orbit. Without the exclusion, the planar field x′ = −x traps every closed disk centered at zero and has no periodic orbit.
 
 **Wikipedia:** [Poincaré–Bendixson theorem](https://en.wikipedia.org/wiki/Poincar%C3%A9%E2%80%93Bendixson_theorem). It says: “every non-empty compact ω-limit set of an orbit, which contains only finitely many fixed points”
 
@@ -719,7 +719,7 @@
 
 *True by definition.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** A first integral is a continuously differentiable function H that is constant on each trajectory. A periodic orbit lies on a regular level if the gradient of H is nonzero along it; then, near the orbit, that level is the orbit itself.
+**Definition.** A first integral is a continuously differentiable function H that is constant on each trajectory. A periodic orbit lies on a regular level of H if the gradient of H is nonzero at every point of the orbit.
 
 **Problem.** For a continuously differentiable planar field, a periodic orbit on a regular level of a first integral cannot be a limit cycle. A limit cycle is a periodic orbit that another trajectory approaches in forward or backward time.
 
@@ -727,7 +727,7 @@
 
 **Wikipedia:** [Limit cycle](https://en.wikipedia.org/wiki/Limit_cycle). It says: “A limit cycle is a cycle which is the limit set of some other trajectory.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A turning velocity forces an equilibrium inside a cycle
 
@@ -735,15 +735,15 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** The index of a field that is nonzero on a simple closed curve is the number of full turns its direction makes during one counterclockwise circuit. Along a periodic orbit the field is the velocity, which is tangent, so its index is the turning of the tangent.
+**Definition.** The index of a field that is nonzero on a simple closed curve is the number of full turns its direction makes during one counterclockwise circuit.
 
 **Problem.** Every nonconstant periodic orbit of a continuously differentiable planar field has index one when traversed counterclockwise. It encloses an equilibrium if the field is defined throughout the interior.
 
-**How the definition helps.** The tangent of a simple closed curve turns exactly once, by the turning-tangent theorem, so the index is one (our own proof). If the field had no zero inside, its direction would extend over the disk, and shrinking the loop would make the count zero. One is not zero, so an equilibrium lies inside.
+**How the definition helps.** Along a periodic orbit the field is the velocity, which is tangent, so its index is the turning of the tangent. The tangent of a simple closed curve turns exactly once, by the turning-tangent theorem, so the index is one (our own proof). If the field had no zero inside, its direction would extend over the disk, and shrinking the loop would make the count zero. One is not zero, so an equilibrium lies inside.
 
 **Wikipedia:** [Vector field](https://en.wikipedia.org/wiki/Vector_field). It says: “by dividing each vector on this sphere by its length”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dulac weights rule out cycles
 
@@ -751,15 +751,15 @@
 
 *Rules out counterexamples.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations), 34C07. arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** A Dulac function for a planar field F on a region is a continuously differentiable weight B making the divergence of BF strictly positive throughout, or strictly negative throughout. Since B only rescales F, the field BF is still tangent to every orbit.
+**Definition.** A Dulac function for a planar field F on a region is a continuously differentiable function B for which the divergence of BF is everywhere positive or everywhere negative.
 
-**Problem.** A continuously differentiable autonomous planar field with such a weight on a simply connected open region has no nonconstant periodic orbit entirely inside it.
+**Problem.** A continuously differentiable autonomous planar field with a Dulac function on a simply connected open region has no nonconstant periodic orbit entirely inside the region.
 
-**How the definition helps.** A cycle in a simply connected region bounds a disk in the region, and Green’s theorem turns the nonzero total divergence there into nonzero flux across the cycle. But BF is tangent to the cycle, so that flux is zero (our own). Simple connectivity is needed: on the annulus r &gt; ½, radial speed r − 1 and angular speed one give divergence 2 − 1/r &gt; 0, yet the unit circle is periodic (our own).
+**How the definition helps.** A cycle in a simply connected region bounds a disk in the region, and Green’s theorem turns the nonzero total divergence there into nonzero flux across the cycle. But BF is a multiple of F, so it is tangent to the cycle and that flux is zero (our own). Simple connectivity is needed. On the annulus r &gt; ½, radial speed r − 1 and angular speed one give divergence 2 − 1/r &gt; 0, yet the unit circle is periodic (our own).
 
 **Wikipedia:** [Bendixson–Dulac theorem](https://en.wikipedia.org/wiki/Bendixson%E2%80%93Dulac_theorem). It says: “has the same sign (≠ 0) almost everywhere in a simply connected region of the plane”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Energy ovals make a potential minimum a center
 
@@ -767,7 +767,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** For x″ = −U′(x), the energy H(x,v) = v²/2 + U(x), with v = x′, is constant along solutions, so each orbit stays on one level curve of H.
+**Definition.** For x″ = −U′(x), the energy of a state (x,v), with v = x′, is H(x,v) = v²/2 + U(x).
 
 **Problem.** If U is twice continuously differentiable with U′(a) = 0 and U″(a) &gt; 0, then (a,0) is a center. Every sufficiently close nonconstant trajectory is periodic.
 
@@ -785,15 +785,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations), 34C23. arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** Write nonzero z in polar form z = r(cos θ + i sin θ) with r = \|z\|. For z′ = (μ + i − \|z\|²)z this splits the system into the scalar equation r′ = r(μ − r²) and the rotation θ′ = 1.
+**Definition.** The polar form of a nonzero complex number z is z = r(cos θ + i sin θ), with radial distance r = \|z\| and angle θ.
 
 **Problem.** For z′ = (μ + i − \|z\|²)z with real μ &gt; 0, the only nonconstant periodic orbit is a stable circle of radius √μ. For μ ≤ 0 there is no nonconstant periodic orbit.
 
-**How the definition helps.** A periodic orbit needs a constant positive radius, because every other radius moves monotonically (our own proof). For μ &gt; 0 the only positive equilibrium of r′ = r(μ − r²) is √μ, and nearby radii move toward it. For μ ≤ 0 every positive radius decreases.
+**How the definition helps.** In polar form the system splits into the scalar equation r′ = r(μ − r²) and the rotation θ′ = 1. A periodic orbit needs a constant positive radius, because every other radius moves monotonically (our own proof). For μ &gt; 0 the only positive equilibrium of r′ = r(μ − r²) is √μ, and nearby radii move toward it. For μ ≤ 0 every positive radius decreases.
 
 **Wikipedia:** [Hopf bifurcation](https://en.wikipedia.org/wiki/Hopf_bifurcation). It says: “It has a simple exact solution in polar coordinates.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Shifted velocity makes the Liénard energy lose only one term
 
@@ -801,15 +801,15 @@
 
 *True by definition.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations), 34C25. arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** For x″ + f(x)x′ + g(x) = 0, let F(x) be the integral of f from zero to x and use the Liénard coordinates x and z = x′ + F(x). The system becomes x′ = z − F(x), z′ = −g(x), and the energy z²/2 + ∫₀ˣ g changes at rate −g(x)F(x).
+**Definition.** For the Liénard equation x″ + f(x)x′ + g(x) = 0, let F(x) be the integral of f from zero to x. The Liénard coordinates are x and z = x′ + F(x), which turn the equation into x′ = z − F(x), z′ = −g(x). The Liénard energy is z²/2 + ∫₀ˣ g.
 
 **Problem.** If g(x)F(x) is positive for all x ≠ 0, a smooth Liénard equation has no nonconstant periodic solution.
 
-**How the definition helps.** When gF &gt; 0 away from zero, this energy strictly decreases whenever x ≠ 0 (our own proof). A nonconstant periodic path spends some time at x ≠ 0, so it would return with less energy than it started with.
+**How the definition helps.** Along solutions, the Liénard energy changes at rate −g(x)z + g(x)(z − F(x)) = −g(x)F(x) (our own). When gF &gt; 0 away from zero, the energy strictly decreases whenever x ≠ 0 (our own proof). A nonconstant periodic path spends some time at x ≠ 0, so it would return with less energy than it started with.
 
 **Wikipedia:** [Liénard equation](https://en.wikipedia.org/wiki/Li%C3%A9nard_equation). It says: “The equation can be transformed into an equivalent two-dimensional system of ordinary differential equations.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Turning along the boundary adds the enclosed equilibrium indices
 
@@ -825,7 +825,7 @@
 
 **Wikipedia:** [Vector field](https://en.wikipedia.org/wiki/Vector_field). It says: “the sum of the indices at all zeroes.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dividing by a positive solution prevents two zeros
 
@@ -833,11 +833,11 @@
 
 *True by definition.* MSC 34C10 (Oscillation theory, zeros, disconjugacy and comparison theory for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Divide any solution y of −(py′)′ + qy = 0 by a positive solution u, writing y = uz. Then z has the same zeros as y and satisfies (pu²z′)′ = 0, so z is constant or strictly monotone.
+**Definition.** The equation −(py′)′ + qy = 0 is disconjugate on an interval if each nonzero real solution has at most one zero there. For a positive solution u, the quotient of a solution y by u is z = y/u.
 
-**Problem.** If p is positive and continuously differentiable and q is real and continuous, one positive solution makes the equation disconjugate on its interval. This means each nonzero real solution has at most one zero there.
+**Problem.** Let p be positive and continuously differentiable and q real and continuous on an interval. If −(py′)′ + qy = 0 has one positive solution there, it is disconjugate there.
 
-**How the definition helps.** A nonzero solution gives a nonzero z, which is a nonzero constant or strictly monotone (our own proof). A nonzero constant has no zero and a strictly monotone function has at most one, so y vanishes at most once.
+**How the definition helps.** The quotient z = y/u has the same zeros as y and satisfies (pu²z′)′ = 0, so z is constant or strictly monotone (our own proof). A nonzero solution y gives a nonzero z. A nonzero constant has no zero and a strictly monotone function has at most one, so y vanishes at most once.
 
 **Paper or page:** [Strict domain monotonicity of the principal eigenvalue and a characterization of lower boundedness for the Friedrichs extension of four-coefficient Sturm-Liouville operators](https://arxiv.org/abs/2201.05948v2). It says: “There exists a strictly positive solution”
 
@@ -851,11 +851,11 @@
 
 *Rules out counterexamples.* MSC 34C10 (Oscillation theory, zeros, disconjugacy and comparison theory for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For u″ + au = 0 and v″ + bv = 0 with a and b continuous, the comparison Wronskian W = uv′ − u′v satisfies W′ = (a − b)uv. So when b &gt; a, W strictly decreases wherever u and v are both positive.
+**Definition.** Let u solve u″ + au = 0 and let v solve v″ + bv = 0, with a and b continuous. Their comparison Wronskian is W = uv′ − u′v.
 
-**Problem.** For real solutions and real continuous coefficients with b &gt; a throughout the interval, every nonzero v vanishes between consecutive zeros of nonzero u.
+**Problem.** Let a and b be real and continuous with b &gt; a on an interval. Then every nonzero real solution v vanishes between each two consecutive zeros of every nonzero real solution u.
 
-**How the definition helps.** Suppose v has no zero between consecutive zeros z₁ &lt; z₂ of u, and choose signs so u, v &gt; 0 there (our own proof). Then W(z₁) = −u′(z₁)v(z₁) ≤ 0 and W(z₂) = −u′(z₂)v(z₂) ≥ 0, which contradicts strict decrease. For equal coefficients, u = v = sin x has no zero between 0 and π.
+**How the definition helps.** The comparison Wronskian satisfies W′ = (a − b)uv, so when b &gt; a it strictly decreases wherever u and v are both positive (our own). Suppose v has no zero between consecutive zeros z₁ &lt; z₂ of u, and choose signs so u, v &gt; 0 there (our own proof). Then W(z₁) = −u′(z₁)v(z₁) ≤ 0 and W(z₂) = −u′(z₂)v(z₂) ≥ 0, which contradicts strict decrease. For equal coefficients, u = v = sin x has no zero between 0 and π.
 
 **Wikipedia:** [Sturm–Picone comparison theorem](https://en.wikipedia.org/wiki/Sturm%E2%80%93Picone_comparison_theorem). It says: “There exists an x in (z₁, z₂) such that v(x) = 0”
 
@@ -869,11 +869,11 @@
 
 *True by definition.* MSC 34C10 (Oscillation theory, zeros, disconjugacy and comparison theory for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For two solutions u and v of (py′)′ + qy = 0 with p positive, the weighted Wronskian p(uv′ − u′v) is constant. It is nonzero when u and v are independent.
+**Definition.** For two solutions u and v of (py′)′ + qy = 0 with p positive, the weighted Wronskian is p(uv′ − u′v).
 
 **Problem.** Assume p is positive and continuously differentiable and q is real and continuous. Between successive zeros of one nonzero real solution lies exactly one zero of each independent real solution.
 
-**How the definition helps.** At a zero of u the constant equals −pu′v (our own proof). Consecutive zeros of u have slopes of opposite signs, so v takes opposite signs there and vanishes in between. Exchanging u and v shows that v cannot vanish twice there.
+**How the definition helps.** The weighted Wronskian is constant, and it is nonzero when u and v are independent (our own). At a zero of u it equals −pu′v (our own proof). Consecutive zeros of u have slopes of opposite signs, so v takes opposite signs there and vanishes in between. Exchanging u and v shows that v cannot vanish twice there.
 
 **Wikipedia:** [Sturm separation theorem](https://en.wikipedia.org/wiki/Sturm_separation_theorem). It says: “the zeros of the two solutions are alternating.”
 
@@ -891,11 +891,11 @@
 
 **Problem.** A point in the domain of the first return map is fixed exactly when its trajectory closes at its next crossing.
 
-**How the definition helps.** The return map replaces following an entire closed path with testing one equality. In our own argument, uniqueness repeats the path after a return to its starting point. Near a periodic orbit, the implicit function theorem gives nearby return times because the velocity crosses the surface.
+**How the definition helps.** A point is fixed by the first return map exactly when its next crossing is the point itself, so its trajectory has closed. In our own argument, uniqueness of solutions then makes the trajectory repeat that closed path. Near a periodic orbit, the implicit function theorem gives nearby return times because the velocity crosses the surface.
 
 **Wikipedia:** [Poincaré map](https://en.wikipedia.org/wiki/Poincar%C3%A9_map). It says: “Per definition this system has a fixed point at p.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Gradient systems forbid nonconstant cycles
 
@@ -903,15 +903,15 @@
 
 *Rules out counterexamples.* MSC 34C25 (Periodic solutions to ordinary differential equations). arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** A gradient system is x′ = ∇f(x) for a smooth real function f on an open subset of Euclidean space. Along a solution, f changes at rate \|∇f\|², so f strictly increases whenever the path moves.
+**Definition.** A gradient system is x′ = ∇f(x) for a smooth real function f on an open subset of Euclidean space.
 
 **Problem.** A smooth gradient system has no nonconstant periodic trajectory.
 
-**How the definition helps.** A nonconstant periodic path would return to its start with a strictly higher value of f, which is impossible (our own proof). Without the gradient condition cycles exist, for example the rotation x′ = −y, y′ = x (our own).
+**How the definition helps.** Along a solution, f changes at rate \|∇f\|², so f strictly increases whenever the path moves (our own). A nonconstant periodic path would therefore return to its start with a strictly higher value of f, which is impossible (our own proof). Without the gradient condition cycles exist, for example the rotation x′ = −y, y′ = x (our own).
 
 **nLab:** [gradient flow](https://ncatlab.org/nlab/show/gradient+flow). It says: “The flow induced by this on X is the gradient flow of f.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nonresonance gives one periodic response
 
@@ -919,11 +919,11 @@
 
 *Rules out counterexamples.* MSC 34C25 (Periodic solutions to ordinary differential equations), 34A30. arXiv math.DS, math.CA. Level 2: later undergraduate.
 
-**Definition.** The period map sends an initial state x to its state after one period, Mx + b, where M is the homogeneous part. The system is nonresonant when 1 is not an eigenvalue of M, so the fixed-point equation (I − M)x = b has exactly one solution.
+**Definition.** For a linear system x′ = A(t)x + f(t) with T-periodic A and f, the period map sends an initial state x to its state after time T. It has the form Mx + b, where M is the period map of x′ = A(t)x. The system is nonresonant when 1 is not an eigenvalue of M.
 
-**Problem.** Suppose a linear system has continuous coefficients and forcing that repeat after time T. Under nonresonance it has exactly one T-periodic solution.
+**Problem.** Suppose a linear system has continuous coefficients and forcing that repeat after time T. If the system is nonresonant, it has exactly one T-periodic solution.
 
-**How the definition helps.** A T-periodic solution is one whose initial value is fixed by the period map. Nonresonance gives exactly one such value, and uniqueness with periodic data makes that solution repeat after T (our own argument). With M = I, u′ = 0 has infinitely many periodic solutions and u′ = 1 has none (our own).
+**How the definition helps.** A T-periodic solution is one whose initial value x is fixed by the period map, which means (I − M)x = b. Nonresonance makes I − M invertible, so exactly one such x exists. Uniqueness of solutions with periodic data makes that solution repeat after T (our own argument). With M = I, u′ = 0 has infinitely many periodic solutions and u′ = 1 has none (our own).
 
 **Paper or page:** [Control Sets for Affine Systems, Spectral Properties and Projective Spaces](https://arxiv.org/abs/2201.05014v2). It says: “This solution is unique if and only if 1 ∉ spec(Φᵤ(τ,0)).”
 
@@ -937,7 +937,7 @@
 
 *True by definition.* MSC 34D20 (Stability of solutions to ordinary differential equations). arXiv math.DS. Level 2: later undergraduate.
 
-**Definition.** For x′ = Ax, let V(x) be the integral, from zero to infinity, of the squared length of the solution starting at x. Along a solution, V measures only the part of the path still ahead, so it falls at the rate ‖x‖².
+**Definition.** For x′ = Ax, the accumulated squared motion V(x) is the integral, from time zero to infinity, of the squared length of the solution starting at x. Along a solution, V counts only the part of the path still ahead.
 
 **Problem.** If every eigenvalue of A has negative real part, V is a quadratic form positive away from zero. Its time derivative along solutions is −‖x‖².
 
@@ -945,7 +945,7 @@
 
 **Wikipedia:** [Lyapunov equation](https://en.wikipedia.org/wiki/Lyapunov_equation). It says: “the solution can also be expressed as an integral (continuous time case) or as an infinite sum (discrete time case).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Asymptotic stability asks for stability as well as attraction
 
@@ -955,7 +955,7 @@
 
 **Definition.** An equilibrium is stable if every neighborhood contains a smaller neighborhood whose trajectories stay in the first for all future time. It attracts locally if every trajectory starting in some neighborhood converges to it. Asymptotic stability requires both properties.
 
-**Problem.** For a smooth autonomous field on ℝⁿ, a strict local Lyapunov function implies asymptotic stability by Lyapunov’s direct method. Massera’s converse theorem gives such a function at every asymptotically stable equilibrium (our own).
+**Problem.** For a smooth autonomous field on ℝⁿ, an equilibrium is asymptotically stable exactly when it has a strict local Lyapunov function (our own). Such a function is continuous, zero at the equilibrium, positive at nearby points, and strictly decreasing along the other nearby trajectories.
 
 **How the definition helps.** Small sublevels of a strict Lyapunov function trap trajectories, which gives stability, and its strict decrease gives attraction (our own). Massera’s converse theorem builds such a function when both properties hold (our own). Attraction alone is not enough: Vinograd’s planar example attracts nearby trajectories, but some that start arbitrarily close travel far first (our own).
 
@@ -980,7 +980,7 @@
 
 **Paper or page:** [A Sum-of-Squares approach to the Stability and Control of Interconnected Systems using Vector Lyapunov Functions](https://arxiv.org/abs/1501.05266v2). It says: “if there exists a continuously differentiable positive definite function”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The return derivative tests whether a planar orbit attracts
 
@@ -996,7 +996,7 @@
 
 **Wikipedia:** [Poincaré map](https://en.wikipedia.org/wiki/Poincar%C3%A9_map). It says: “the stability of the fixed point of the corresponding Poincaré map”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Trace and determinant locate planar sinks sources and saddles
 
@@ -1012,7 +1012,7 @@
 
 **Wikipedia:** [Linear stability](https://en.wikipedia.org/wiki/Linear_stability). It says: “If all the eigenvalues have negative real part, then the solution is called linearly stable.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Radially unbounded Lyapunov functions make asymptotic stability global
 
@@ -1020,15 +1020,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 34D23 (Global stability of solutions to ordinary differential equations), 34D20, 93D30. arXiv math.DS, math.OC. Level 2: later undergraduate.
 
-**Definition.** A function V on ℝⁿ is radially unbounded if V(x) → ∞ as ‖x‖ → ∞. Then every sublevel set {V ≤ c} of a continuous V is compact, so it can trap a trajectory (our own).
+**Definition.** A function V on ℝⁿ is radially unbounded if V(x) → ∞ as ‖x‖ → ∞.
 
-**Problem.** Consider a continuously differentiable autonomous field on ℝⁿ with equilibrium zero. A continuously differentiable, positive definite, radially unbounded V that strictly decreases along every nonstationary trajectory implies global asymptotic stability if zero is the sole equilibrium.
+**Problem.** Let a continuously differentiable autonomous field on ℝⁿ have a continuously differentiable, radially unbounded V with V(0) = 0 and V &gt; 0 elsewhere. If V strictly decreases along every trajectory other than the equilibrium zero, then zero is globally asymptotically stable: it is stable and attracts every trajectory.
 
-**How the definition helps.** Each trajectory starts in a compact sublevel and cannot leave it, so the Barbashin–Krasovskii theorem gives global asymptotic stability (our own). Without radial unboundedness this argument fails: for r² = x₁² + x₂², the function r²/(1 + r²) + (x₁ − x₂)² stays below one along the diagonal. So its unit sublevel is unbounded and gives no bounded trap (our own).
+**How the definition helps.** Radial unboundedness makes every sublevel set {V ≤ c} of the continuous V compact (our own). Each trajectory starts in such a sublevel and cannot leave it, so the Barbashin–Krasovskii theorem gives global asymptotic stability (our own). Without radial unboundedness this argument fails: for r² = x₁² + x₂², the function r²/(1 + r²) + (x₁ − x₂)² stays below one along the diagonal. So its unit sublevel is unbounded and gives no bounded trap (our own).
 
 **Wikipedia:** [Radially unbounded function](https://en.wikipedia.org/wiki/Radially_unbounded_function), [Lyapunov function](https://en.wikipedia.org/wiki/Lyapunov_function), [LaSalle's invariance principle](https://en.wikipedia.org/wiki/LaSalle%27s_invariance_principle). It says: “are not radially unbounded since along the line x₁ = x₂, the condition is not verified even though the second function is globally positive definite.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### History makes delayed evolution restartable
 
@@ -1044,7 +1044,7 @@
 
 **Wikipedia:** [Delay differential equation](https://en.wikipedia.org/wiki/Delay_differential_equation). It says: “with given initial condition φ: \[−τ,0\] → ℝⁿ. Then the solution on the interval \[0,τ\] is given by ψ(t)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Osgood bounds rule out waiting
 
@@ -1052,17 +1052,17 @@
 
 *Rules out counterexamples.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.DS. Level 3: graduate.
 
-**Definition.** An Osgood modulus μ is continuous and nondecreasing on \[0,∞), zero only at zero, and 1/μ has infinite integral over (0,ε) for every ε &gt; 0. It bounds f if ‖f(t,x) − f(t,y)‖ ≤ μ(‖x − y‖) for all states x, y at each time t, so separation grows at most at rate μ.
+**Definition.** An Osgood modulus μ is a continuous nondecreasing function on \[0,∞) that is zero only at zero. Its reciprocal 1/μ must have infinite integral over (0,ε) for every ε &gt; 0. A field f has the Osgood bound μ if ‖f(t,x) − f(t,y)‖ ≤ μ(‖x − y‖) for all times t and states x, y.
 
-**Problem.** For a continuous differential equation with this bound, two solutions with the same initial state agree forward wherever both exist.
+**Problem.** Let f be continuous with an Osgood bound. Then two solutions of x′ = f(t,x) with the same initial state agree forward wherever both exist.
 
-**How the definition helps.** Growing from zero separation at rate at most μ takes time at least the integral of 1/μ, which is infinite (our own proof). Osgood’s lemma makes this precise for the distance between two solutions. For x′ = √\|x\| this integral is finite, and in our own example a solution can wait at zero until time T and then follow (t − T)²/4.
+**How the definition helps.** By the Osgood bound, the separation of two solutions grows at rate at most μ of the separation. Growing from zero separation then takes time at least the integral of 1/μ, which is infinite (our own proof). Osgood’s lemma makes this precise. For x′ = √\|x\| the integral is finite: a solution can wait at zero until time T, then follow (t − T)²/4 (our own).
 
 **Wikipedia:** [Peano existence theorem](https://en.wikipedia.org/wiki/Peano_existence_theorem). It says: “The solution need not be unique”
 
 **Paper or page:** [Lagrangian aspects of Yudovich theory for 2D Euler](https://arxiv.org/abs/2509.21121v1). It says: “and if c = 0, then ρ = 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Commuting coefficients simplify matrix evolution
 
@@ -1070,11 +1070,11 @@
 
 *Rules out counterexamples.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 3: graduate.
 
-**Definition.** The coefficient matrices of x′ = A(t)x commute pairwise if A(s)A(t) = A(t)A(s) for all s and t. Then A(t) commutes with its integral from zero to t, so the exponential of that integral differentiates like a scalar exponential.
+**Definition.** The coefficient matrices of x′ = A(t)x commute pairwise if A(s)A(t) = A(t)A(s) for all s and t.
 
-**Problem.** For continuous pairwise commuting coefficients, the evolution from time zero is exp(∫₀ᵗ A(s) ds).
+**Problem.** If the coefficient matrices A(t) are continuous and commute pairwise, the solution of x′ = A(t)x with x(0) = x₀ is exp(∫₀ᵗ A(s) ds)x₀.
 
-**How the definition helps.** Since A(t) commutes with ∫₀ᵗ A, the derivative of exp(∫₀ᵗ A) is A(t) times itself, and it starts at the identity (our own). For a counterexample, apply a smooth pulse of integral one times E, whose only nonzero entry is E₁₂ = 1, then a later, disjoint pulse of integral one times its transpose (our own). The evolution has diagonal entries 1 and 2, but the exponential of the integral has equal diagonal entries.
+**How the definition helps.** Pairwise commuting makes A(t) commute with ∫₀ᵗ A, so exp(∫₀ᵗ A) has derivative A(t) times itself and starts at the identity (our own). For a counterexample, let E have the single nonzero entry E₁₂ = 1 (our own). Let A(t) be a smooth pulse of integral one times E, followed by a disjoint such pulse times the transpose of E (our own). The evolution then has diagonal entries 1 and 2, but the exponential of the integral has equal diagonal entries.
 
 **Wikipedia:** [Magnus expansion](https://en.wikipedia.org/wiki/Magnus_expansion). It says: “In the general case, however, the expression above is no longer the solution of the problem.”
 
@@ -1106,11 +1106,11 @@
 
 *True by definition.* MSC 34A30 (Linear ordinary differential equations and systems), 34C25. arXiv math.DS, math.CA. Level 3: graduate.
 
-**Definition.** For x′ = A(t)x with continuous T-periodic A, let Φ(t) carry initial values at time zero to their values at time t. Choose a constant complex matrix B with exp(TB) = Φ(T), a logarithm of the one-period matrix. Set P(t) = Φ(t)exp(−tB), which divides out the growth that whole periods produce.
+**Definition.** For x′ = A(t)x with continuous T-periodic A, let Φ(t) carry initial values at time zero to their values at time t. A Floquet normal form is a factorization Φ(t) = P(t)exp(tB), with B a constant complex matrix and P(t) invertible and T-periodic.
 
-**Problem.** The invertible matrix P repeats every T time units, so Φ(t) = P(t)exp(tB).
+**Problem.** Every linear system x′ = A(t)x with continuous T-periodic A has a Floquet normal form.
 
-**How the definition helps.** Periodicity of A and uniqueness give Φ(t + T) = Φ(t)Φ(T), and exp(−(t + T)B) = Φ(T)⁻¹exp(−tB), so P(t + T) = P(t) (our own proof). A logarithm B exists because Φ(T) is invertible, by the matrix logarithm theorem over the complex numbers.
+**How the definition helps.** Choose a constant complex matrix B with exp(TB) = Φ(T), and set P(t) = Φ(t)exp(−tB), which divides out the growth that whole periods produce. Periodicity of A and uniqueness give Φ(t + T) = Φ(t)Φ(T), and exp(−(t + T)B) = Φ(T)⁻¹exp(−tB), so P(t + T) = P(t) (our own proof). A logarithm B exists because Φ(T) is invertible, by the matrix logarithm theorem over the complex numbers.
 
 **Paper or page:** [ProofWiki](https://proofwiki.org/wiki/Floquet's_Theorem). It says: “\\Phi(t) = P(t)e<sup>Bt</sup>”
 
@@ -1144,15 +1144,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 34A36 (Discontinuous ordinary differential equations), 34A12. arXiv math.CA. Level 3: graduate.
 
-**Definition.** A solution in the extended sense of y′ = f(t, y), y(t₀) = y₀, is an absolutely continuous y with y(t₀) = y₀ that satisfies the equation almost everywhere. Absolute continuity makes y the integral of its own derivative, so y is y₀ plus the Lebesgue integral of f(s, y(s)) from t₀ to t. That integral allows f to jump in t.
+**Definition.** A Carathéodory solution, or solution in the extended sense, of y′ = f(t, y) is an absolutely continuous y that satisfies the equation almost everywhere. Absolutely continuous means that y is the Lebesgue integral of its own derivative. So y(t) is y(t₀) plus the integral of f(s, y(s)) from t₀ to t, which allows f to jump in t.
 
-**Problem.** Carathéodory’s theorem: let f be continuous in y, measurable in t, and bounded near (t₀, y₀) by an integrable function of t. Then the initial value problem has a solution in the extended sense near t₀.
+**Problem.** Carathéodory’s theorem: let f be continuous in y, measurable in t, and bounded near (t₀, y₀) by an integrable function of t. Then y′ = f(t, y) with y(t₀) = y₀ has a Carathéodory solution near t₀.
 
-**How the definition helps.** Asking for the equation only almost everywhere lets y have corners at the times where f jumps. For the Heaviside step H, y = max(t, 0) satisfies y′ = H(t) away from zero and is absolutely continuous (our own). Carathéodory’s existence theorem then supplies a solution under the stated conditions (our own).
+**How the definition helps.** The definition turns the problem into the integral equation y(t) = y₀ + ∫f(s, y(s)) ds, which needs f only measurable in t. The integrable bound makes approximate solutions equicontinuous, so the Arzelà–Ascoli theorem gives a uniformly convergent subsequence (our own). Continuity of f in y and dominated convergence carry the integral equation to the limit (our own). For the Heaviside step H, y = max(t, 0) satisfies y′ = H(t) away from zero and is absolutely continuous (our own).
 
 **Wikipedia:** [Carathéodory's existence theorem](https://en.wikipedia.org/wiki/Carath%C3%A9odory%27s_existence_theorem). It says: “This suggests that the idea of a solution be extended to allow for solutions that are not everywhere differentiable, thus motivating the following definition.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Filippov solutions let systems slide along a switching surface
 
@@ -1160,11 +1160,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 34A60 (Ordinary differential inclusions), 34A36. arXiv math.CA, math.DS. Level 3: graduate.
 
-**Definition.** The Filippov set F(x) is the intersection, over all radii r &gt; 0 and null sets N, of the closed convex hulls of f(B(x,r) ∖ N) (our own). A Filippov solution is an absolutely continuous path with x′(t) ∈ F(x(t)) almost everywhere, so on a switching surface it may move with an average of the two sides.
+**Definition.** For a locally bounded measurable field f, the Filippov set F(x) is the intersection of the closed convex hulls of the sets f(B(x,r) ∖ N). The intersection runs over all balls B(x,r) with r &gt; 0 and all sets N of measure zero (our own). A Filippov solution is an absolutely continuous path with x′(t) ∈ F(x(t)) for almost every t.
 
-**Problem.** Every locally bounded measurable field on ℝⁿ admits a local Filippov solution from each initial point. For example, let f be −1 for x &gt; 0 and 1 otherwise; from zero, x′ = f(x) has the Filippov solution x ≡ 0 but no forward Carathéodory solution (our own).
+**Problem.** Every locally bounded measurable field on ℝⁿ has a local Filippov solution from each initial point. This holds even from a point where no absolutely continuous path satisfying x′ = f(x) almost everywhere starts (our own).
 
-**How the definition helps.** F is upper semicontinuous and locally bounded with nonempty compact convex values, so the existence theorem for differential inclusions applies (our own). In the example, F(0) = \[−1,1\] contains zero, which permits the constant path (our own). A Carathéodory solution cannot enter either half-line, where the velocity points back to zero, and cannot stay at zero since f(0) = 1 (our own).
+**How the definition helps.** The Filippov set F(x) is nonempty, compact and convex, and F is upper semicontinuous and locally bounded, so the existence theorem for differential inclusions applies (our own). For example, let f be −1 for x &gt; 0 and 1 otherwise, so F(0) = \[−1,1\] contains zero and x ≡ 0 is a Filippov solution (our own). No absolutely continuous path that starts at zero satisfies x′ = f(x) almost everywhere (our own). It cannot enter either half-line, where the velocity points back to zero, and it cannot stay at zero, where f = 1 (our own).
 
 **Wikipedia:** [Differential inclusion](https://en.wikipedia.org/wiki/Differential_inclusion). It says: “Differential inclusions can be used to understand and suitably interpret discontinuous ordinary differential equations, such as arise for Coulomb friction in mechanical systems and ideal switches in power electronics.”
 
@@ -1180,9 +1180,9 @@
 
 **Definition.** Consider τu = (−(pu′)′ + qu)/r with real coefficients, p and r positive almost everywhere, and 1/p, q, r locally integrable. An endpoint is limit circle if, for nonreal λ, every solution of τu = λu is square integrable near it with weight r. It is limit point if only one independent solution is, so square integrability already acts as the boundary condition there (our own).
 
-**Problem.** The deficiency indices of the minimal operator are 2, 1 or 0 when both, one or neither endpoint is in the limit circle case. So the operator is self-adjoint with no boundary conditions at all exactly when both endpoints are in the limit point case.
+**Problem.** The minimal operator, the closure of τ on functions that vanish near both endpoints, is self-adjoint exactly when both endpoints are limit point. Then no boundary condition is needed at all.
 
-**How the definition helps.** Each limit-circle endpoint adds one to each deficiency index, by Weyl’s endpoint theory (our own). At a limit-point endpoint the boundary form vanishes on the whole maximal domain, so nothing needs to be imposed. The closed minimal operator is self-adjoint exactly when both deficiency indices are zero (our own).
+**How the definition helps.** The deficiency indices of the minimal operator count the independent solutions of τu = ±iu that are square integrable near both endpoints (our own). Each limit-circle endpoint adds one to each index, by Weyl’s endpoint theory, so the indices are 2, 1 or 0 (our own). At a limit-point endpoint the boundary form vanishes on the whole maximal domain, so nothing needs to be imposed. The closed minimal operator is self-adjoint exactly when both deficiency indices are zero (our own).
 
 **Paper or page:** [The Jacobi operator on (−1,1) and its various m-functions](https://arxiv.org/abs/2307.12164v1), [On Sesquilinear Forms for Lower Semibounded (Singular) Sturm-Liouville Operators](https://arxiv.org/abs/2509.07205v1). It says: “In particular, Tₘᵢₙ = Tₘₐₓ is self-adjoint (i.e., Ṫₘᵢₙ is essentially self-adjoint) if and only if τ is in the limit point case at a and b.”
 
@@ -1198,7 +1198,7 @@
 
 *True by definition.* MSC 34B27 (Green's functions for ordinary differential equations). arXiv math.SP. Level 3: graduate.
 
-**Definition.** Let Ly = (py′)′ + qy on a finite closed interval, with smooth positive p and continuous q, and assume only y = 0 solves Ly = 0 with zero endpoint values. The Green function G solves LG = δₛ with zero endpoint values, where δₛ is the point mass at an interior point s. Since δₛ enters LG only through the derivative of the flux pG′, it forces pG′ to jump by exactly one at s.
+**Definition.** Let Ly = (py′)′ + qy on a finite closed interval, with p smooth and positive and q continuous. Assume that only y = 0 solves Ly = 0 with zero endpoint values. The Green function G solves LG = δₛ with zero endpoint values, where δₛ is the unit point mass at an interior point s.
 
 **Problem.** If G is continuous and smooth on both sides of s with one-sided derivatives there, the right derivative minus the left derivative is 1/p(s).
 
@@ -1206,7 +1206,7 @@
 
 **Wikipedia:** [Green's function](https://en.wikipedia.org/wiki/Green%27s_function). It says: “G′(s₀₊,s) − G′(s₀₋,s) = 1 / p(s)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tangent cones test invariance
 
@@ -1222,7 +1222,7 @@
 
 **Paper or page:** [Positive Invariance Condition for Continuous Dynamical Systems Based on Nagumo Theorem](https://arxiv.org/abs/2207.05429v1). It says: “f(t,x)\\in \\mathcal {T}\_\\mathcal {S}(x),\\text { for all } x\\in \\partial \\mathcal {S},”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Isochrons advance phase uniformly
 
@@ -1278,7 +1278,7 @@
 
 **Paper or page:** [Linearization and Hölder continuity of generalized ODEs with application to measure differential equations](https://arxiv.org/abs/2301.09955v3). It says: “have a unique bounded solution.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Transport makes spectral projections periodic
 
@@ -1286,15 +1286,15 @@
 
 *True by definition.* MSC 34D09 (Dichotomy, trichotomy of solutions to ordinary differential equations), 34C25. arXiv math.DS. Level 3: graduate.
 
-**Definition.** For x′ = A(t)x with continuous T-periodic A, let M be the one-period matrix. Group the complex generalized eigenspaces of M by eigenvalue modulus below, equal to, or above one. Carry these three subspaces forward by the flow, and at each time project onto one along the other two.
+**Definition.** For x′ = A(t)x with continuous T-periodic A, let M be the one-period matrix. Its stable, center and unstable subspaces are the sums of the complex generalized eigenspaces with eigenvalue modulus below, equal to, or above one. The spectral projection at time t projects onto one of these subspaces, carried to time t by the flow, along the other two.
 
-**Problem.** These subspaces of a continuous periodic linear system repeat each period. Projecting onto one before transport gives the same result as transporting first and projecting onto its later copy.
+**Problem.** The spectral projections are T-periodic. They commute with the flow: projecting at time s and then transporting to time t equals transporting first and then projecting at time t.
 
 **How the definition helps.** Because the subspaces move with the flow, projecting then transporting equals transporting then projecting (our own proof). Each subspace is invariant under M, so after one period it returns to itself, which makes the projections periodic.
 
 **Paper or page:** [Periodic Center Manifolds for Nonhyperbolic Limit Cycles in ODEs](https://arxiv.org/abs/2309.11919v3). It says: “The projections commute with the fundamental matrix: U(t,s)πᵢ(s) = πᵢ(t)U(t,s)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Floquet multipliers detect exponential decay
 
@@ -1310,7 +1310,7 @@
 
 **Paper or page:** [On stability for generalized linear differential equations and applications to impulsive systems](https://arxiv.org/abs/2207.01716v2). It says: “the eigenvalues of the monodromy matrix X(ω) are inside of the unit circle.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Invariant subsets locate long-term limits
 
@@ -1318,7 +1318,7 @@
 
 *Rules out counterexamples.* MSC 34D20 (Stability of solutions to ordinary differential equations), 34D05. arXiv math.DS. Level 3: graduate.
 
-**Definition.** Let a smooth autonomous flow keep a compact set K forward invariant, and let V be continuously differentiable and nonincreasing along it. Let E be the set where V has zero derivative along the flow. Let S be the union of the complete trajectories that lie entirely in E, along each of which V stays constant.
+**Definition.** Let a smooth autonomous flow keep a compact set K forward invariant, and let V be continuously differentiable and nonincreasing along it. Let E be the set where V has zero derivative along the flow. The largest invariant subset S of E is the union of the complete trajectories that lie entirely in E.
 
 **Problem.** For every trajectory starting in K, the distance to S tends to zero as time tends to infinity.
 
@@ -1326,7 +1326,7 @@
 
 **Wikipedia:** [LaSalle's invariance principle](https://en.wikipedia.org/wiki/LaSalle%27s_invariance_principle). It says: “is the union of complete trajectories contained entirely in the set”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tangent contraction contracts path distances
 
@@ -1334,15 +1334,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 34D20 (Stability of solutions to ordinary differential equations), 34C40. arXiv math.DS. Level 3: graduate.
 
-**Definition.** A contraction metric gives each tangent vector a length, which can depend on its base point, that the derivative of the flow shrinks at a uniform rate. After time t ≥ 0, each transported vector has length at most exp(−ct) times its initial length, for one common c &gt; 0.
+**Definition.** A contraction metric gives each tangent vector a length, which can depend on its base point, that the derivative of the flow shrinks at a uniform rate. After time t ≥ 0, each transported vector has length at most exp(−ct) times its initial length, for one common c &gt; 0. The path distance between two points of a region is the infimum of the lengths of the piecewise smooth paths in the region that join them.
 
-**Problem.** Let a differentiable forward flow preserve a connected open region with a contraction metric, and use as distance the infimum of lengths of piecewise smooth connecting paths there. After time t ≥ 0, the distance between two solutions is at most exp(−ct) times their initial distance.
+**Problem.** Let a differentiable forward flow preserve a connected open region with a contraction metric. After time t ≥ 0, the path distance between two solutions is at most exp(−ct) times their initial path distance.
 
 **How the definition helps.** Path length is the integral of tangent lengths, so the flow shrinks every connecting path by the factor exp(−ct) (our own). Taking the infimum over initial paths gives the distance bound, with no need for a shortest path (our own).
 
 **Paper or page:** [Algebraic Test for Asymptotic Stability of Periodic Orbits for Polynomial Systems](https://arxiv.org/abs/2112.05998v1). It says: “L(Γ(0, ·)) eᵃᵗ ≤ L(Γ(t, ·)) ≤ L(Γ(0, ·)) eᴬᵗ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weighted row sums test stability
 
@@ -1358,7 +1358,7 @@
 
 **Paper or page:** [Qualitative analysis of solutions to mixed-order positive linear coupled systems with bounded or unbounded delays](https://arxiv.org/abs/2208.10706v2). It says: “There exists a vector λ ≻ 0 such that Aλ ≺ 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Swapping factors transfers eigenfunctions
 
@@ -1384,15 +1384,15 @@
 
 *Rules out counterexamples.* MSC 34M35 (Singularities, monodromy and local behavior of solutions to ordinary differential equations in the complex domain, normal forms). arXiv math.CA. Level 3: graduate.
 
-**Definition.** A singularity of y″ + p(z)y′ + q(z)y = 0 at zero is regular if p has at most a simple pole and q at most a double pole. Equivalently, zp(z) and z²q(z) extend analytically to zero, so powers zʳ times convergent series, possibly with a logarithm, solve the equation.
+**Definition.** A singularity of y″ + p(z)y′ + q(z)y = 0 at zero is regular if p has at most a simple pole and q at most a double pole. Equivalently, zp(z) and z²q(z) extend analytically to zero.
 
-**Problem.** On each sufficiently small sector with a fixed logarithm, every solution near zero satisfies \|y(z)\| ≤ C/\|z\|ᴺ for some positive C and N.
+**Problem.** At a regular singularity, on each sufficiently small sector with a fixed logarithm, every solution satisfies \|y(z)\| ≤ C/\|z\|ᴺ for some positive C and N.
 
 **How the definition helps.** By the Frobenius theorem, solutions combine zʳ and zʳ log z times convergent power series, which grow at most like a power of 1/\|z\| on a sector. Without the condition, z⁴y″ + (2z³ + z²)y′ = 0 has the solution exp(1/z) (our own). On the positive real axis it outgrows every inverse power (our own).
 
 **Wikipedia:** [Regular singular point](https://en.wikipedia.org/wiki/Regular_singular_point). It says: “a regular singular point, where the growth of solutions is bounded (in any small sector) by an algebraic function”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Continuous Caputo derivatives compose
 
@@ -1492,11 +1492,11 @@
 
 *True by definition.* MSC 34L40 (Particular ordinary differential operators (Dirac, one-dimensional Schrödinger, etc.)), 47B25, 47A07. arXiv math.SP, math.FA. Level 4: research.
 
-**Definition.** Let q be a real 1-periodic distribution in H⁻¹, extended periodically to ℝ. The form-sum operator for −u″ + qu is the operator that the representation theorem attaches to the energy form h\[u\] = ∫\|u′\|² + ⟨q,\|u\|²⟩ on H¹(ℝ). That theorem turns each closed form bounded below into a self-adjoint operator bounded below.
+**Definition.** Let q be a real 1-periodic distribution in H⁻¹, which locally is the derivative of a square-integrable function. Its energy form is h\[u\] = ∫\|u′\|² + ⟨q,\|u\|²⟩ on H¹(ℝ), the square-integrable functions with square-integrable derivative. The form-sum operator for −u″ + qu is the operator that the representation theorem for closed forms bounded below attaches to h.
 
-**Problem.** For real 1-periodic q in periodic H⁻¹, the form-sum operator for −u″ + qu on L²(ℝ) is self-adjoint and bounded below. The five definitions, including the quasi-differential definition, agree.
+**Problem.** For real 1-periodic q in periodic H⁻¹, the form-sum operator for −u″ + qu on L²(ℝ) is self-adjoint and bounded below. The five standard definitions of this operator agree, among them the quasi-differential definition.
 
-**How the definition helps.** Self-adjointness and the lower bound follow from the representation theorem once h is closed and bounded below. The real step is that ⟨q,\|u\|²⟩ is small compared with ∫\|u′\|² (our own). The main work, Theorem 18, identifies the quasi-differential operators with the form-sum operators, and Corollary 15 shows that the minimal, Friedrichs and maximal operators coincide.
+**How the definition helps.** The representation theorem turns each closed form that is bounded below into a self-adjoint operator bounded below, so only these two properties of h need proof. They follow from the bound \|⟨q,\|u\|²⟩\| ≤ ε∫\|u′\|² + C∫\|u\|², which holds for every ε &gt; 0 with C depending on ε (our own). The main work of the source identifies the quasi-differential operators with the form-sum operator. It also shows that the minimal, Friedrichs and maximal operators coincide.
 
 **Paper or page:** [One-dimensional Schrödinger operators with singular periodic potentials](https://arxiv.org/abs/0805.1000), [One-dimensional Schrödinger operators with singular periodic potentials](https://arxiv.org/abs/0805.1000), [One-dimensional Schrödinger operators with singular periodic potentials](https://arxiv.org/abs/0805.1000), [One-dimensional Schrödinger operators with singular periodic potentials](https://arxiv.org/abs/0805.1000). It says: “with 1-periodic real-valued singular potentials q(x) ∈ H⁻¹per(ℝ,ℝ) on the Hilbert space L₂(ℝ). We show equivalence of five basic definitions of the operators S(q) and prove that they are self-adjoint.”
 
@@ -1512,7 +1512,7 @@
 
 **Definition.** On a time scale, a closed subset of the real line, the delta integral of a continuous function over \[a,b\] is the ordinary integral of its step extension. The extension fills each gap with the function’s value at the gap’s left endpoint.
 
-**Problem.** On a time scale, the delta integral of a continuous function is the ordinary integral of its extension. On a finite interval of isolated time points it is the sum of point values weighted by the gaps, excluding the last point.
+**Problem.** On a finite interval \[a,b\] of isolated time points, the delta integral of a function is the sum of its point values, each weighted by the gap that follows it. The last point b is left out.
 
 **How the definition helps.** Each gap contributes its left endpoint value times its length, and each real interval contributes its usual integral (our own). On isolated points this leaves the gap-weighted sum without the last point, whose gap lies beyond b (our own). Equivalence with the antiderivative definition uses the time-scale fundamental theorem of calculus (our own).
 

@@ -4,9 +4,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 81P16 (Quantum state spaces, operational and probabilistic concepts), 81S22, 81P40. arXiv quant-ph. Level 2: later undergraduate.
 
-**Definition.** A density operator is a positive semidefinite operator of trace one on a system’s Hilbert space; a pure state ψ gives the projection onto ψ. The state of one part of a composite system is the partial trace over the other part, the operator that gives the same expectation as the whole state for every measurement on that part.
+**Definition.** A density operator is a positive semidefinite operator of trace one on a system’s Hilbert space, such as the projection onto a unit vector ψ. The partial trace over part B of a composite system sends each density operator of the whole to an operator on part A. It is the operator that gives the same expectation as the whole state for every measurement on A alone.
 
-**Problem.** Every part of a composite quantum system has a state that gives the probabilities of all measurements on that part alone. With state vectors only, this fails: for an entangled pure state, no vector describes one part.
+**Problem.** Every part of a composite quantum system has a density operator that gives the probabilities of all measurements on that part alone. With state vectors only, this fails: for an entangled pure state, no vector describes one part.
 
 **How the definition helps.** The partial trace keeps positivity and trace one, and its defining identity matches every local measurement (our own argument). For the entangled pair (\|R,L⟩ + \|L,R⟩)/√2, each photon gets I/2, which has rank two and so comes from no state vector.
 
@@ -23,15 +23,15 @@
 
 *True by definition.* MSC 81P40 (Quantum coherence, entanglement, quantum correlations). arXiv quant-ph. Level 2: later undergraduate.
 
-**Definition.** A Schmidt form of a finite-dimensional bipartite unit vector is ∑ᵢ sᵢ uᵢ ⊗ vᵢ with sᵢ &gt; 0, where the uᵢ are orthonormal in the first system and the vᵢ are orthonormal in the second. It pairs the two sides one vector to one vector, so tracing out either side leaves weights sᵢ² on the paired vectors.
+**Definition.** A Schmidt form of a unit vector in a tensor product of two finite-dimensional spaces writes it as ∑ᵢ sᵢ uᵢ ⊗ vᵢ. Here each sᵢ &gt; 0, the uᵢ are orthonormal in the first space and the vᵢ are orthonormal in the second.
 
-**Problem.** Ignoring either part of a finite-dimensional pure state gives a reduced state describing the other part. These two state matrices have the same nonzero eigenvalues, with multiplicities, and hence the same entropy.
+**Problem.** Ignoring either part of a finite-dimensional pure state gives a reduced state that describes the other part. The two reduced states have the same nonzero eigenvalues, with multiplicities, and hence the same entropy.
 
-**How the definition helps.** In a Schmidt form both reduced matrices are ∑ᵢ sᵢ² times projections onto the uᵢ or the vᵢ, so they share the nonzero eigenvalues sᵢ² (our own explanation). The singular value decomposition of the amplitude matrix gives every vector a Schmidt form.
+**How the definition helps.** A Schmidt form pairs the two sides one vector to one vector, so tracing out either side leaves weights sᵢ² on the paired vectors. Both reduced states are therefore ∑ᵢ sᵢ² times projections onto the uᵢ or the vᵢ, and they share the nonzero eigenvalues sᵢ² (our own explanation). The singular value decomposition of the amplitude matrix gives every vector a Schmidt form.
 
 **Wikipedia:** [Schmidt decomposition](https://en.wikipedia.org/wiki/Schmidt_decomposition). It says: “is a diagonal matrix whose non-zero diagonal elements are \|αᵢ\|².”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Partial transpose tests separability
 
@@ -39,11 +39,11 @@
 
 *True by definition.* MSC 81P42 (Entanglement measures, concurrencies, separability criteria). arXiv quant-ph. Level 2: later undergraduate.
 
-**Definition.** Partial transpose transposes only the second factor: in a fixed basis it sends A ⊗ B to A ⊗ Bᵀ and extends linearly. A separable state is a probability mixture of product states A ⊗ B of density matrices, so its partial transpose is the same mixture of the matrices A ⊗ Bᵀ.
+**Definition.** The partial transpose transposes only the second factor: in a fixed basis it sends A ⊗ B to A ⊗ Bᵀ and extends linearly. A separable state is a probability mixture of product states A ⊗ B, with A and B density matrices.
 
-**Problem.** If a state is a mixture of product states, its partial transpose is positive semidefinite.
+**Problem.** The partial transpose of every separable state is positive semidefinite.
 
-**How the definition helps.** Bᵀ has the same eigenvalues as B, so each A ⊗ Bᵀ is positive semidefinite, and so is any probability mixture of them (our own proof).
+**How the definition helps.** The partial transpose of a separable state is the same mixture of the matrices A ⊗ Bᵀ. Bᵀ has the same eigenvalues as B, so each A ⊗ Bᵀ is positive semidefinite, and so is any probability mixture of them (our own proof).
 
 **Wikipedia:** [Peres–Horodecki criterion](https://en.wikipedia.org/wiki/Peres%E2%80%93Horodecki_criterion). It says: “Note that the partial in the name implies that only part of the state is transposed.”
 
@@ -57,7 +57,7 @@
 
 *True by definition.* MSC 81Q05 (Closed and approximate solutions to the Schrödinger, Dirac, Klein-Gordon and other equations of quantum mechanics). arXiv quant-ph, math-ph. Level 2: later undergraduate.
 
-**Definition.** For the oscillator in units m = ω = ℏ = 1, the lowering operator a = (x + ip)/√2 and its adjoint a†, the raising operator, satisfy aa† − a†a = I and factor the Hamiltonian as H = a†a + ½I. So a† moves energy up by exactly one unit and a moves it down.
+**Definition.** For the harmonic oscillator in units m = ω = ℏ = 1, the lowering operator is a = (x + ip)/√2, and its adjoint a† is the raising operator. They satisfy aa† − a†a = I and factor the Hamiltonian as H = a†a + ½I.
 
 **Problem.** For the one-dimensional quantum harmonic oscillator, applying a† to an energy eigenfunction raises its energy by one unit. The eigenvalues form a single ladder starting at ½.
 
@@ -65,19 +65,19 @@
 
 **Wikipedia:** [Quantum harmonic oscillator](https://en.wikipedia.org/wiki/Quantum_harmonic_oscillator). It says: “Conceptually, it is important that there is only one solution of this equation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normal ordering kills vacuum averages
 
-**Remember:** An annihilator next to the vacuum kills the term.
+**Remember:** An annihilation operator next to the vacuum kills the term.
 
 *True by definition.* MSC 81Q12 (Nonselfadjoint operator theory in quantum theory including creation and destruction operators), 81T10. arXiv hep-th, math-ph. Level 2: later undergraduate.
 
-**Definition.** Normal ordering moves all creation operators to the left of all annihilation operators, adding no commutator terms, with a minus sign for each exchange of fermions. Then every annihilator sits at the right end, next to the vacuum, which it kills.
+**Definition.** Normal ordering rewrites a product of creation and annihilation operators with all creation operators to the left of all annihilation operators. It adds no commutator terms, and it puts a minus sign for each exchange of two fermion operators. The vacuum is the state that every annihilation operator sends to zero.
 
 **Problem.** The vacuum expectation of every nonempty normal-ordered word is zero.
 
-**How the definition helps.** A normal-ordered word with an annihilator ends in one, which kills the vacuum on the right (our own proof). A word with only creators kills the vacuum on the left, since a creator’s adjoint is an annihilator. Wick’s theorem restores the extra terms for ordinary products.
+**How the definition helps.** A normal-ordered word with an annihilation operator ends in one, which sends the vacuum on the right to zero (our own proof). A word with only creation operators sends the vacuum on the left to zero, since the adjoint of a creation operator is an annihilation operator.
 
 **Wikipedia:** [Normal order](https://en.wikipedia.org/wiki/Normal_order). It says: “The vacuum expectation value of a normal ordered product of creation and annihilation operators is zero.”
 
@@ -91,11 +91,11 @@
 
 *Rules out counterexamples.* MSC 81Q65 (Alternative quantum mechanics (including hidden variables, etc.)). arXiv quant-ph. Level 2: later undergraduate.
 
-**Definition.** In a local hidden-variable model, two observers share randomness independent of their settings, and each observer’s sign depends only on that randomness, their own setting and their own private randomness. So each observer can write down a sign for both settings in advance, giving one joint table (our own).
+**Definition.** In a local hidden-variable model, two observers share randomness that is independent of their settings, and each setting is 0 or 1. Each observer outputs a sign, +1 or −1, that depends only on the shared randomness, their own setting and their own private randomness.
 
-**Problem.** Let E(x,y) be the mean product of the two signs at settings x and y. Every local model satisfies \|E(0,0) + E(0,1) + E(1,0) − E(1,1)\| ≤ 2.
+**Problem.** Let E(x,y) be the mean product of the two signs at settings x and y. Every local hidden-variable model satisfies \|E(0,0) + E(0,1) + E(1,0) − E(1,1)\| ≤ 2.
 
-**How the definition helps.** With table signs A, B for one observer and C, D for the other, one of C + D and C − D is zero and the other is ±2, so A(C + D) + B(C − D) = ±2. Averaging over the table gives the bound. It excludes a box whose output parity equals the product of the settings, which reaches four.
+**How the definition helps.** Fix all the randomness, so that one observer has signs A, B for the two settings and the other has C, D (our own). One of C+D and C−D is zero and the other is ±2, so A(C+D) + B(C−D) = ±2. Averaging over the randomness gives the bound. The definition excludes a box whose two signs differ exactly when both settings are 1, which reaches 4.
 
 **Wikipedia:** [CHSH inequality](https://en.wikipedia.org/wiki/CHSH_inequality). It says: “the standard assumption of independence of the two sides, enabling us to obtain the joint probabilities of pairs of outcomes”
 
@@ -128,11 +128,11 @@
 
 *Rules out counterexamples.* MSC 81T25 (Quantum field theory on lattices), 81R15. arXiv quant-ph, math-ph. Level 2: later undergraduate.
 
-**Definition.** On an ordered finite chain of two-state spins, aⱼ is the lowering operator at site j (upper state to lower state, lower state to zero) times the diagonal sign operator, with entries +1 and −1, at every earlier site. The string of signs makes operators at different sites anticommute instead of commute.
+**Definition.** On an ordered finite chain of two-state spins, the Jordan–Wigner operator aⱼ is a product of operators at site j and at all earlier sites. At site j it is the lowering operator L, which sends the upper state to the lower state and the lower state to zero. At every earlier site it is the diagonal sign operator with entries +1 and −1.
 
-**Problem.** The operators aⱼ satisfy aⱼaₖ + aₖaⱼ = 0 and aⱼaₖ\* + aₖ\*aⱼ = δⱼₖ I for every pair of sites, where δⱼₖ is 1 for j = k and 0 otherwise.
+**Problem.** For every pair of sites j and k, the Jordan–Wigner operators satisfy aⱼaₖ + aₖaⱼ = 0 and aⱼaₖ\* + aₖ\*aⱼ = δⱼₖI. Here δⱼₖ is 1 for j = k and 0 otherwise.
 
-**How the definition helps.** For j &lt; k, the string of aₖ contains the sign at site j, which anticommutes with the lowering operator there, so swapping the two gives one minus sign (our own calculation). Bare lowering operators at different sites would commute instead. At one site the earlier signs square to the identity, leaving the two-state identities L² = 0 and LL\* + L\*L = I.
+**How the definition helps.** For j &lt; k, aₖ contains the sign operator at site j, which anticommutes with the lowering operator there (our own calculation). So swapping aⱼ and aₖ gives one minus sign. Bare lowering operators at different sites would commute instead. For j = k the earlier sign operators square to the identity, leaving L² = 0 and LL\* + L\*L = I.
 
 **Wikipedia:** [Jordan–Wigner transformation](https://en.wikipedia.org/wiki/Jordan%E2%80%93Wigner_transformation). It says: “The transformed spin operators now have the appropriate fermionic canonical anti-commutation relations”
 
@@ -146,11 +146,11 @@
 
 *True by definition. Confidence: medium.* MSC 81V72 (Particle exchange symmetries in quantum theory (general)), 81V73, 81V74. arXiv quant-ph, math-ph. Level 2: later undergraduate.
 
-**Definition.** In this definition, N particles are indistinguishable when permuting the arguments of their nonzero wavefunction ψ only multiplies it by a phase: σψ = s(σ)ψ with \|s(σ)\| = 1 for every permutation σ. Since permutations compose, s is a one-dimensional representation of the symmetric group.
+**Definition.** N particles are indistinguishable if permuting the arguments of their nonzero wavefunction ψ only multiplies it by a phase. That is, σψ = s(σ)ψ with \|s(σ)\| = 1 for every permutation σ.
 
 **Problem.** Indistinguishable particles in this sense are either bosons, with a symmetric wavefunction, or fermions, with an antisymmetric one.
 
-**How the definition helps.** The symmetric group has only two one-dimensional representations. A swap done twice is the identity, so its factor is ±1, and all swaps are conjugate, so they share one sign (our own argument). Swaps generate every permutation, so the sign +1 gives a symmetric ψ and −1 an antisymmetric one.
+**How the definition helps.** Permutations compose, so the phases multiply: s(στ) = s(σ)s(τ). A swap done twice is the identity, so its factor is ±1, and all swaps are conjugate, so they share one sign (our own argument). Swaps generate every permutation, so the sign +1 gives a symmetric ψ and −1 an antisymmetric one.
 
 **nLab:** [particle statistics](https://ncatlab.org/nlab/show/particle+statistics). It says: “The wavefunctions of ordinarily indistinguishable particles must, by definition, span 1-dimensional linear representations of the symmetric group and there are exactly two such, up to isomorphism”
 
@@ -164,7 +164,7 @@
 
 *True by definition.* MSC 81V74 (Fermionic systems in quantum theory), 81S05, 15A75. arXiv quant-ph, math-ph. Level 2: later undergraduate.
 
-**Definition.** Identical fermions, such as electrons, have antisymmetric many-particle states: swapping the labels of two particles reverses the sign of every coefficient. So a coefficient with two equal one-particle labels equals its own negative.
+**Definition.** A state of N identical particles has one coefficient for each list of N one-particle basis labels. The state is antisymmetric if swapping two entries of the list reverses the sign of the coefficient. Identical fermions, such as electrons, have antisymmetric states.
 
 **Problem.** No two identical fermions can occupy the same one-particle state.
 
@@ -172,7 +172,7 @@
 
 **Wikipedia:** [Pauli exclusion principle](https://en.wikipedia.org/wiki/Pauli_exclusion_principle). It says: “Antisymmetry under exchange means that A(x, y) = −A(y, x). This implies A(x, y) = 0 when x = y, which is Pauli exclusion.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unnormalized measurement maps compose
 
@@ -180,11 +180,11 @@
 
 *True by definition.* MSC 81P15 (Quantum measurement theory, state operations, state preparations). arXiv quant-ph. Level 3: graduate.
 
-**Definition.** A finite-outcome quantum instrument gives one completely positive linear map per outcome (positive even when it acts on part of a larger system), and these maps sum to a trace-preserving map. Each map leaves its output unnormalized: the output is the outcome probability times the conditional state.
+**Definition.** A finite-outcome quantum instrument gives one completely positive linear map on density matrices per outcome, and these maps sum to a trace-preserving map. Completely positive means positive even when the map acts on part of a larger system. The output of each map is unnormalized: it is the outcome probability times the conditional state.
 
-**Problem.** Apply two finite-outcome instruments in order, with the second acting on the first instrument’s output. The composed outcome maps give the final states, and their traces give the joint probabilities.
+**Problem.** Suppose two finite-outcome quantum instruments act in order, the second on the output of the first. Then the composed outcome maps give the unnormalized final states, and their traces give the joint probabilities of the outcome pairs.
 
-**How the definition helps.** Because the outputs are unnormalized, linearity of the second map multiplies its conditional probability by the first one. In our own argument, a first outcome of probability p gives p times its conditional state, and the second map carries the factor p to its output. An impossible first outcome gives the zero matrix and so zero joint probability.
+**How the definition helps.** Because the outputs are unnormalized, linearity of the second map multiplies its conditional probability by the first one. In our own argument, a first outcome of probability p gives p times its conditional state. The second map is linear, so it carries the factor p to its output. An impossible first outcome gives the zero matrix and so zero joint probability.
 
 **Wikipedia:** [Quantum instrument](https://en.wikipedia.org/wiki/Quantum_instrument). It says: “a quantum instrument is a mathematical description of a quantum measurement, capturing both the classical and quantum outputs.”
 
@@ -198,9 +198,9 @@
 
 *Rules out counterexamples.* MSC 81P15 (Quantum measurement theory, state operations, state preparations), 81P16. arXiv quant-ph. Level 3: graduate.
 
-**Definition.** A noncontextual probability rule assigns each effect E, an operator with 0 ≤ E ≤ I, one number in \[0,1\] that does not depend on which measurement contains it. A discrete POVM is a finite or countable family of effects summing weakly to I, and the rule must sum to one on each. Since two effects can be merged into one in another POVM, such a rule is additive.
+**Definition.** An effect is an operator E with 0 ≤ E ≤ I. A discrete POVM, a generalized measurement, is a finite or countable family of effects that sums weakly to I. A noncontextual probability rule assigns each effect one number in \[0,1\], whatever POVM contains it, and these numbers sum to one on each discrete POVM.
 
-**Problem.** On a separable complex Hilbert space, every noncontextual rule that sums to one on each discrete POVM is p(E) = tr(ρE) for a density operator ρ. Unlike Gleason’s theorem for projections, which needs dimension at least three, this includes dimension two.
+**Problem.** On a separable complex Hilbert space, every noncontextual probability rule has the form p(E) = tr(ρE) for a density operator ρ. Unlike Gleason’s theorem for projections, which needs dimension at least three, this includes dimension two.
 
 **How the definition helps.** Splitting or merging effects across POVMs forces p(E + F) = p(E) + p(F) whenever E + F ≤ I. In our own explanation, positivity then gives linearity, and Busch’s theorem gives the density operator. A qubit rule on projections alone can assign 0 or 1 by hemisphere, which no density operator does, so it cannot extend to all POVMs.
 
@@ -235,7 +235,7 @@
 
 *True by definition.* MSC 81P42 (Entanglement measures, concurrencies, separability criteria). arXiv quant-ph. Level 3: graduate.
 
-**Definition.** The entanglement of formation of a finite-dimensional bipartite state is the infimum of the average pure-state entanglement over all ways to write it as a probability mixture of pure states. A pure state’s entanglement is the entropy −∑ p log₂ p of the eigenvalues of either reduced state.
+**Definition.** A decomposition of a finite-dimensional bipartite state writes it as a probability mixture of pure states. The entanglement of formation of the state is the infimum, over all decompositions, of the average entanglement of the pure states. The entanglement of a pure state is the entropy −∑ p log₂ p of the eigenvalues p of either reduced state.
 
 **Problem.** Mixing two states cannot give more entanglement of formation than the weighted mean of their entanglements of formation.
 
@@ -253,7 +253,7 @@
 
 *True by definition.* MSC 81P42 (Entanglement measures, concurrencies, separability criteria), 81P48. arXiv quant-ph. Level 3: graduate.
 
-**Definition.** A finite-dimensional bipartite state is separable if it is a finite mixture of products, ρ = ∑ᵢ pᵢ αᵢ ⊗ βᵢ, with probabilities pᵢ and local density operators αᵢ and βᵢ. Read as a recipe: draw the index i, then each party prepares its own factor.
+**Definition.** A finite-dimensional bipartite state ρ is separable if it is a finite mixture of products, ρ = ∑ᵢ pᵢ αᵢ ⊗ βᵢ. Here the pᵢ are probabilities, and αᵢ and βᵢ are density operators of the two parties.
 
 **Problem.** A state can be prepared from a product state by local operations and classical communication (LOCC) exactly when it is separable. So entanglement is the resource that these operations cannot create.
 
@@ -271,7 +271,7 @@
 
 *True by definition. Confidence: medium.* MSC 81P45 (Quantum information, communication, networks (quantum-theoretic aspects)), 81P40, 81P16. arXiv quant-ph. Level 3: graduate.
 
-**Definition.** Bob’s reduced state σ is the partial trace of the joint state ρ over Alice’s space: the matrix with trace(σY) = trace(ρ(I ⊗ Y)) for each observable Y of Bob. So σ records only the statistics of operators I ⊗ Y, which act trivially on Alice.
+**Definition.** Bob’s reduced state σ is the partial trace of the joint state ρ over Alice’s space. It is the matrix on Bob’s space with trace(σY) = trace(ρ(I ⊗ Y)) for each observable Y of Bob. So σ records only the statistics of operators I ⊗ Y, which act trivially on Alice.
 
 **Problem.** In a finite-dimensional joint system, an operation on Alice’s part alone cannot change Bob’s measurement statistics when all of Alice’s outcomes are included.
 
@@ -289,15 +289,15 @@
 
 *True by definition.* MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate.
 
-**Definition.** The diamond norm of a matrix map Φ is the largest trace norm (sum of singular values) of (Φ ⊗ Iₙ)(X), over every size n of idle system and every X of trace norm at most one. Here Iₙ is the identity on n-by-n matrices, so every idle system is already included.
+**Definition.** The diamond norm of a linear map Φ on matrices is the supremum of the trace norm of (Φ ⊗ Iₙ)(X). The supremum is over every size n of idle system and every X of trace norm at most one. Here Iₙ is the identity map on n-by-n matrices, and the trace norm is the sum of singular values.
 
 **Problem.** Tensoring a finite-dimensional linear map with an identity map does not change its diamond norm.
 
-**How the definition helps.** A test of Φ ⊗ Iₘ with idle size n is a test of Φ with idle size mn, so the norm cannot grow (our own proof). Conversely, tensor any test input with a fixed pure state on the extra system, which keeps both trace norms.
+**How the definition helps.** An input X for Φ ⊗ Iₘ with idle size n is an input for Φ with idle size mn (our own proof). So the norm cannot grow. Conversely, tensor any input with a fixed pure state on the extra system, which keeps both trace norms.
 
 **Wikipedia:** [Diamond norm](https://en.wikipedia.org/wiki/Diamond_norm). It says: “The diamond norm is the trace norm of the output of a trivial extension of a linear map, maximized over all possible inputs with trace norm at most one.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fidelity as the best purification overlap cannot decrease under quantum channels
 
@@ -305,11 +305,11 @@
 
 *True by definition. Confidence: medium.* MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate.
 
-**Definition.** The root fidelity of two states is the largest overlap \|⟨u, v⟩\| between purifications u and v, pure states on a larger system that reduce to the given states. By Uhlmann’s theorem it equals the sum of the singular values of √ρ√σ.
+**Definition.** A purification of a state is a unit vector on a larger system whose reduced state is the given state. The fidelity of two states is the largest overlap \|⟨u, v⟩\| between purifications u and v of the two states on one larger system.
 
 **Problem.** A quantum channel between finite-dimensional systems cannot decrease the fidelity of two states.
 
-**How the definition helps.** A channel’s Stinespring isometry carries purifications of the inputs to purifications of the outputs with the same overlap, so the output maximum is at least the input maximum. In our own proof, choose purifications attaining the input maximum and apply the isometry to the system part of both. Uhlmann’s theorem then gives the matrix formula.
+**How the definition helps.** Every channel is an isometry into the output and an environment, followed by discarding the environment (Stinespring). Applied to purifications of the inputs, the isometry gives purifications of the outputs with the same overlap (our own proof). So the output maximum is at least the input maximum. For states ρ and σ, Uhlmann’s theorem gives the fidelity as the sum of the singular values of √ρ√σ.
 
 **Wikipedia:** [Fidelity of quantum states](https://en.wikipedia.org/wiki/Fidelity_of_quantum_states). It says: “the fidelity is the maximum overlap between purifications.”
 
@@ -325,9 +325,9 @@
 
 **Definition.** A measure-and-prepare channel measures its input and then prepares an output state chosen only from the recorded classical outcome. A channel breaks entanglement if, for every untouched reference system, the joint output is a mixture of product states.
 
-**Problem.** Every measure and prepare channel breaks entanglement with any untouched reference.
+**Problem.** Every measure-and-prepare channel breaks entanglement.
 
-**How the definition helps.** Given the outcome, the prepared state is fixed, so it is a product with the reference. In our own proof, forgetting the outcome averages these products with their probabilities, which gives a mixture of products. The cited equivalence gives the converse, in the form of rank-one Choi–Kraus terms.
+**How the definition helps.** Given the outcome, the prepared state is fixed, so it is a product with the reference. In our own proof, forgetting the outcome averages these products with their probabilities, which gives a mixture of products.
 
 **Paper or page:** [C\*-extreme entanglement breaking maps on operator systems](https://arxiv.org/abs/2306.07642v3). It says: “a Choi-Kraus decomposition with rank-one Choi-Kraus coefficients”
 
@@ -341,11 +341,11 @@
 
 *True by definition.* MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate.
 
-**Definition.** The Choi matrix of a matrix map Φ, in a fixed input basis, is the block matrix with block (i, j) equal to Φ(\|i⟩⟨j\|). A Kraus list Eₖ with Φ(X) = ∑ₖ EₖXEₖ† factors it: stacking each Eₖ into a vector vₖ gives Choi matrix ∑ₖ vₖvₖ†.
+**Definition.** The Choi matrix of a linear map Φ on matrices, in a fixed input basis, is the block matrix whose (i, j) block is Φ(\|i⟩⟨j\|). A Kraus list for Φ is a finite list of matrices Eₖ with Φ(X) = ∑ₖ EₖXEₖ† for all X.
 
-**Problem.** Any two Kraus lists for the same finite-dimensional map differ by unitary mixing after padding the shorter list with zeros.
+**Problem.** Let Eₖ and Fₗ be two Kraus lists for the same finite-dimensional map, with the shorter list padded by zeros to equal length. Then Fₗ = ∑ₖ uₗₖEₖ for some unitary matrix (uₗₖ).
 
-**How the definition helps.** Two Kraus lists give two factorizations of one positive matrix. In our own argument, put the vectors as columns of matrices A and B with AA† = BB†. After zero padding, B = AU for a unitary U, whose entries give the required unitary mixing.
+**How the definition helps.** Stacking the columns of each Eₖ into a vector vₖ writes the Choi matrix as ∑ₖ vₖvₖ†. So two Kraus lists give two factorizations of one positive matrix. In our own argument, put the vectors as columns of matrices A and B with AA† = BB†. After zero padding, B = AU for a unitary U, whose entries give the matrix (uₗₖ).
 
 **Paper or page:** [Universal Properties of Partial Quantum Maps](https://arxiv.org/abs/2206.04814v2). It says: “There is a unitary k-by-k matrix U = (uᵢⱼ)”
 
@@ -359,11 +359,11 @@
 
 *Rules out counterexamples.* MSC 81P47 (Quantum channels, fidelity), 46L07. arXiv quant-ph, math.OA. Level 3: graduate.
 
-**Definition.** A linear map φ between matrix algebras is completely positive if it stays positive when applied to one part of a larger system: id ⊗ φ sends positive k×k block matrices to positive ones, for every k. This includes the maximally entangled input, whose image is the Choi matrix.
+**Definition.** A linear map φ between matrix algebras is completely positive if it stays positive when applied to one part of a larger system. That is, id ⊗ φ sends positive semidefinite k×k block matrices to positive semidefinite ones, for every k. The Choi matrix of φ has (i, j) block φ(Eᵢⱼ), where Eᵢⱼ has entry 1 at (i, j) and 0 elsewhere.
 
 **Problem.** Choi's theorem: a linear map on n×n matrices is completely positive exactly when its Choi matrix is positive semidefinite. Then the map has the Kraus form ρ ↦ Σ Vᵢ ρ Vᵢ\*.
 
-**How the definition helps.** Applying id ⊗ φ to the positive matrix \|Ω⟩⟨Ω\|, with Ω = ∑ⱼ eⱼ ⊗ eⱼ, gives the Choi matrix, so it is positive. Conversely, in our own argument, the rank-one terms of a positive Choi matrix reshape into Kraus operators Vᵢ, and each map ρ ↦ VᵢρVᵢ\* is completely positive. Transposition is positive but not completely positive, since partially transposing a two-qubit Bell state gives a negative eigenvalue.
+**How the definition helps.** Applying id ⊗ φ to the positive matrix \|Ω⟩⟨Ω\|, with Ω = ∑ⱼ eⱼ ⊗ eⱼ, gives the Choi matrix, so it is positive. Conversely, the rank-one terms of a positive semidefinite Choi matrix reshape into Kraus operators Vᵢ (our own argument). Each map ρ ↦ VᵢρVᵢ\* is completely positive. Transposition is positive but not completely positive, since partially transposing a two-qubit Bell state gives a negative eigenvalue.
 
 **Wikipedia:** [Completely positive map](https://en.wikipedia.org/wiki/Completely_positive_map), [Choi's theorem on completely positive maps](https://en.wikipedia.org/wiki/Choi%27s_theorem_on_completely_positive_maps). It says: “The transposition of matrices is a standard example of a positive map that fails to be 2-positive.”
 
@@ -386,7 +386,7 @@
 
 **Wikipedia:** [Trace distance](https://en.wikipedia.org/wiki/Trace_distance). It says: “To understand why this maximum equals the trace distance between the states”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Commuting states can be broadcast
 
@@ -394,7 +394,7 @@
 
 *Rules out counterexamples.* MSC 81P50 (Quantum state estimation, approximate cloning). arXiv quant-ph. Level 3: graduate.
 
-**Definition.** A channel broadcasts a family of states if, for every member ρ, both reduced states of its two-part output equal ρ; the two outputs may be correlated. For a commuting family, one label sampled from a shared eigenbasis can feed both outputs.
+**Definition.** A channel broadcasts a family of states if, for every state ρ in the family, both reduced states of its two-part output equal ρ. The two parts of the output may be correlated.
 
 **Problem.** One channel broadcasts every state in a commuting family of finite-dimensional states.
 
@@ -412,15 +412,15 @@
 
 *True by definition.* MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing), 81P70. arXiv quant-ph, cs.IT. Level 3: graduate.
 
-**Definition.** A stabilizer code is the space of n-qubit states fixed by every element of a commuting group of Pauli operators that excludes −I, so each element is a check with value +1 on the code. Pauli operators are tensor products of I, X, Y and Z times ±1 or ±i.
+**Definition.** Pauli operators on n qubits are tensor products of I, X, Y and Z, times ±1 or ±i. A stabilizer code is the space of n-qubit states fixed by every element of a commuting group of Pauli operators that excludes −I. Each element of the group is called a check, and it has value +1 on the code.
 
-**Problem.** If a Pauli error anticommutes with some stabilizer element, it sends the code space into a space orthogonal to it.
+**Problem.** If a Pauli error anticommutes with some check, it sends the stabilizer code into a space orthogonal to the code.
 
 **How the definition helps.** If E anticommutes with a check S, then S(Eψ) = −ESψ = −Eψ, so Eψ has check value −1. Eigenspaces of a Hermitian operator for different eigenvalues are orthogonal, so measuring S detects the error. From a list of basis states one would instead compute all the overlaps (our own comparison).
 
 **Wikipedia:** [Stabilizer code](https://en.wikipedia.org/wiki/Stabilizer_code). It says: “E\|ψ⟩ is in the −1-eigenspace of S rather than the +1-eigenspace”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Correctable error spans stay correctable
 
@@ -428,9 +428,9 @@
 
 *True by definition.* MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph. Level 3: graduate.
 
-**Definition.** A list of errors satisfies the Knill–Laflamme condition for a code with projection P if PA†BP is a scalar multiple of P for every pair A, B in the list. The condition survives linear combinations of A and of B, so it passes from a list to its linear span.
+**Definition.** Let P be the orthogonal projection onto a code, a subspace of the state space. A list of errors satisfies the Knill–Laflamme condition if PA†BP is a scalar multiple of P for all A, B in the list.
 
-**Problem.** Suppose PA†BP is a scalar multiple of P for every pair in a spanning list of errors. Then every channel whose errors lie in their linear span can be recovered on the code.
+**Problem.** Suppose a list of errors satisfies the Knill–Laflamme condition for a code. Then every channel ρ ↦ ∑ₖ EₖρEₖ† with all Eₖ in the linear span of the list can be recovered on the code.
 
 **How the definition helps.** Expanding PA†BP for two linear combinations gives a sum of scalar multiples of P, so the span satisfies the condition (our own argument). The Knill–Laflamme theorem turns this condition into a recovery channel. Testing each error alone would miss the cross products between different errors.
 
@@ -446,11 +446,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph. Level 3: graduate.
 
-**Definition.** A stabilizer group is a commuting group of n-qubit Pauli operators, tensor products of I, X, Y and Z times ±1 or ±i, that does not contain −I. Excluding −I also excludes ±iI, so the identity is its only element with nonzero trace (our own). Its stabilizer code is the common fixed space.
+**Definition.** Pauli operators on n qubits are tensor products of I, X, Y and Z, times ±1 or ±i. A stabilizer group is a commuting group of n-qubit Pauli operators that does not contain −I. Its stabilizer code is the space of vectors fixed by every element of the group.
 
-**Problem.** Every stabilizer group on n qubits has a nonzero fixed space. Its dimension is 2ⁿ divided by the group order.
+**Problem.** The stabilizer code of every stabilizer group on n qubits is nonzero. Its dimension is 2ⁿ divided by the order of the group.
 
-**How the definition helps.** Averaging the group gives the projection onto its fixed space, and only the identity contributes to the trace, so the dimension is 2ⁿ divided by the group order (our own argument). The group {I, −I} shows why −I is excluded, since its only fixed vector is zero.
+**How the definition helps.** The average of the group elements is the projection onto the stabilizer code, and the trace of a projection is its dimension (our own argument). Excluding −I also excludes ±iI, so the identity is the only element with nonzero trace (our own). So the trace of the average is 2ⁿ divided by the order of the group. The group {I, −I} shows why −I is excluded, since its only fixed vector is zero.
 
 **Paper or page:** [Stabilizer Formalism for Operator Algebra Quantum Error Correction](https://arxiv.org/abs/2304.11442v2). It says: “Let 𝒮 be an abelian subgroup of 𝒫ₙ that does not contain −I, and let C be its stabilizer subspace.”
 
@@ -464,15 +464,15 @@
 
 *True by definition.* MSC 81Q10 (Selfadjoint operator theory in quantum theory, including spectral analysis), 81S05. arXiv quant-ph, math-ph. Level 3: graduate.
 
-**Definition.** Time reversal is an antiunitary map T, a conjugate-linear bijection with ⟨Tu, Tw⟩ = ⟨w, u⟩. When T² = −I, this gives ⟨Tv, v⟩ = −⟨Tv, v⟩, so every vector v is orthogonal to Tv.
+**Definition.** An antiunitary map is a conjugate-linear bijection T of a Hilbert space with ⟨Tu, Tw⟩ = ⟨w, u⟩ for all vectors u and w. Time reversal is an antiunitary map T.
 
 **Problem.** If the energy operator commutes with T and T² = −I, every finite-dimensional energy eigenspace has even dimension. Any eigenvector has an orthogonal partner at the same energy.
 
-**How the definition helps.** Orthogonality gives every eigenvector v an orthogonal partner Tv, and commutation with the energy operator puts Tv at the same energy. In our own proof, the span of v and Tv and its orthogonal complement in the eigenspace are both T-invariant. Repeating the pairing on the complement gives even dimension.
+**How the definition helps.** Antiunitarity and T² = −I give ⟨Tv, v⟩ = ⟨Tv, T²v⟩ = −⟨Tv, v⟩, so Tv is orthogonal to v. Commutation with the energy operator puts Tv at the same energy as an eigenvector v. In our own proof, the span of v and Tv and its orthogonal complement in the eigenspace are both T-invariant. Repeating the pairing on the complement gives even dimension.
 
 **Wikipedia:** [Kramers' theorem](https://en.wikipedia.org/wiki/Kramers%27_theorem). It says: “If T : H → H is an antiunitary operator acting on a Hilbert space H satisfying T² = −1 and v a vector in H, then T v is orthogonal to v.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Spectral flattening keeps every symmetry, so gapped Hamiltonians retract onto involutions
 
@@ -480,7 +480,7 @@
 
 *True by definition.* MSC 81Q10 (Selfadjoint operator theory in quantum theory, including spectral analysis), 55R50. arXiv math-ph, cond-mat.mes-hall. Level 3: graduate.
 
-**Definition.** The flattening of an invertible Hermitian matrix H is sign(H) = H\|H\|⁻¹. It is +1 on eigenvectors with positive eigenvalue and −1 on the others. A symmetry class is a set of unitary or antiunitary operators that commute or anticommute with H.
+**Definition.** The flattening of a gapped Hamiltonian, which is an invertible Hermitian matrix H, is sign(H) = H\|H\|⁻¹. It is +1 on eigenvectors with positive eigenvalue and −1 on the others. A symmetry class is a set of unitary or antiunitary operators that commute or anticommute with H.
 
 **Problem.** In each symmetry class, the space of gapped Hamiltonians deformation retracts onto the flat ones, those with H² = 1. For example, in class AI with N bands the flat ones form the union of the real Grassmannians Gr(n, N).
 
@@ -488,7 +488,7 @@
 
 **Wikipedia:** [Periodic table of topological insulators and topological superconductors](https://en.wikipedia.org/wiki/Periodic_table_of_topological_insulators_and_topological_superconductors). It says: “For each of the symmetry classes, the question can be simplified by deforming the Hamiltonian into a "projective" Hamiltonian”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Connected graphs have unique ground modes
 
@@ -496,11 +496,11 @@
 
 *Rules out counterexamples.* MSC 81Q35 (Quantum mechanics on special spaces: manifolds, fractals, graphs, lattices), 81Q10. arXiv math-ph. Level 3: graduate.
 
-**Definition.** On a finite metric graph, whose edges are intervals of positive finite length, the free Laplacian comes from the energy ∫\|f′\|² summed over edges. Its functions have square-integrable derivatives and one common value at each vertex, so zero energy means one constant spread across each connected piece.
+**Definition.** A finite metric graph is a finite graph whose edges are intervals of positive finite length. Its free Laplacian is the operator that comes from the energy ∫\|f′\|², summed over edges. The energy is defined on functions with square-integrable derivatives on each edge and one common value at each vertex.
 
-**Problem.** The free Laplacian on a connected compact metric graph with at least one edge has a simple zero eigenvalue. Two disjoint intervals instead give two independent zero modes.
+**Problem.** The free Laplacian on a connected finite metric graph with at least one edge has a simple zero eigenvalue. On two disjoint intervals the zero eigenvalue instead has multiplicity two.
 
-**How the definition helps.** Zero energy forces f′ = 0, so f is constant on each edge, and matching vertex values make the constant global on a connected graph (our own proof). The operator associated with the energy has these zero-energy functions as its kernel. Two disjoint intervals share no vertex, so two independent constants survive.
+**How the definition helps.** Zero energy forces f′ = 0, so f is constant on each edge (our own proof). The common value at each vertex makes the constant the same on a connected graph. The kernel of the free Laplacian is exactly the zero-energy functions. Two disjoint intervals share no vertex, so two independent constants survive.
 
 **Paper or page:** [Geometric spectral theory of quantum graphs](https://arxiv.org/abs/2310.02707v3). It says: “In particular, its spectrum is real and takes the form λ₁ &lt; λ₂ ≤ λ₃ ≤ … → ∞”
 
@@ -514,9 +514,9 @@
 
 *True by definition.* MSC 81Q35 (Quantum mechanics on special spaces: manifolds, fractals, graphs, lattices), 81Q10. arXiv math-ph. Level 3: graduate.
 
-**Definition.** On a finite metric graph, whose edges are intervals of positive finite length, the energy of f is ∫\|f′\|² summed over edges. Admit functions with square-integrable derivatives that take one common value at each vertex, so each vertex carries a single test value.
+**Definition.** On a finite metric graph, whose edges are intervals of positive finite length, the energy of f is ∫\|f′\|² summed over edges. The energy is defined on functions with square-integrable derivatives that take one common value at each vertex. The associated operator A is defined by ⟨Af, g⟩ = ∫f′ conj(g′), summed over edges, for every such function g.
 
-**Problem.** The associated operator acts as the negative second derivative on each edge. Its domain also requires square-integrable second derivatives and zero sum of outgoing derivatives at each vertex.
+**Problem.** The associated operator acts as the negative second derivative on each edge. Its domain consists of the functions above with square-integrable second derivatives and zero sum of outgoing derivatives at each vertex.
 
 **How the definition helps.** Integrating by parts against a test function leaves, at each vertex, its single value times the sum of outgoing derivatives (our own proof). Test values at different vertices are independent, so the boundary terms vanish only when each sum is zero. The theorem associating an operator to the energy makes this the operator’s domain.
 
@@ -532,11 +532,11 @@
 
 *True by definition.* MSC 81Q35 (Quantum mechanics on special spaces: manifolds, fractals, graphs, lattices), 81Q10. arXiv math-ph. Level 3: graduate.
 
-**Definition.** Give each edge of a finite graph a positive finite length. Eigenvalues of the free graph Laplacian are min–max values of the energy ∫\|f′\|² over functions with square-integrable derivatives that match at each vertex. Splitting one vertex into r + 1 vertices drops r matching conditions, so it enlarges the space of trial functions by r dimensions without changing the energy.
+**Definition.** Give each edge of a finite graph a positive finite length. A trial function has a square-integrable derivative on each edge and one common value at each vertex. The k-th eigenvalue of the free graph Laplacian is the min–max value of the energy ∫\|f′\|² over k-dimensional spaces of trial functions.
 
 **Problem.** Splitting a vertex into r + 1 vertices cannot raise any eigenvalue of the free graph Laplacian. The new eigenvalue at index k is at least the old one at index k − r when k &gt; r.
 
-**How the definition helps.** A larger trial space with the same energy can only lower each min–max value (our own proof). The old space has codimension r in the new one, so each new eigenvalue at index k is at least the old one at index k − r. This avoids solving the differential equation with new vertex conditions.
+**How the definition helps.** Splitting one vertex into r + 1 vertices drops r matching conditions, so the trial space grows and the energy stays the same. A larger trial space with the same energy can only lower each min–max value (our own proof). The old space has codimension r in the new one, so the new eigenvalue k is at least the old eigenvalue k − r.
 
 **Paper or page:** [Geometric spectral theory of quantum graphs](https://arxiv.org/abs/2310.02707v3). It says: “Suppose Γ̃ is formed from Γ by making a rank r ≥ 1 cut of a vertex v of Γ, preserving standard conditions at all vertices.”
 
@@ -550,11 +550,11 @@
 
 *True by definition.* MSC 81Q60 (Supersymmetry and quantum mechanics). arXiv hep-th, math-ph. Level 3: graduate.
 
-**Definition.** Split the state space into orthogonal even and odd parts, and let a self-adjoint Q swap them with Q² = H, the energy operator. The Witten index at inverse temperature β is the signed trace: the trace of exp(−βH) on even states minus that on odd states. At each energy E &gt; 0, Q/√E pairs even states one to one with odd states.
+**Definition.** In supersymmetric quantum mechanics, the state space splits into orthogonal even and odd parts. A self-adjoint operator Q swaps the two parts, and Q² = H is the energy operator. The Witten index at inverse temperature β is the signed trace: the trace of exp(−βH) on even states minus that on odd states.
 
-**Problem.** For supersymmetric quantum mechanics, suppose the thermal operator has finite trace for every positive inverse temperature. Then the Witten index is constant and equals the number of even zero-energy states minus the number of odd ones.
+**Problem.** Suppose exp(−βH) has finite trace for every β &gt; 0. Then the Witten index does not depend on β, and it equals the number of even zero-energy states minus the number of odd ones.
 
-**How the definition helps.** The pairing makes even and odd states at each positive energy equally many, so they cancel in the signed trace (our own proof). Q commutes with H, so it preserves each energy space, and (Q/√E)² is the identity there. Only zero-energy states remain, and their count does not depend on β.
+**How the definition helps.** At energy E &gt; 0, Q/√E pairs even states one to one with odd states, so they cancel in the signed trace (our own proof). Q commutes with H, so it preserves each energy space, and (Q/√E)² is the identity there. Only zero-energy states remain, and their count does not depend on β.
 
 **nLab:** [Witten index](https://ncatlab.org/nlab/show/Witten+index). It says: “The Witten index or supersymmetric index of a supersymmetric quantum field theory is its partition function with the trace-operation replaced by the super-trace.”
 
@@ -568,11 +568,11 @@
 
 *True by definition.* MSC 81Q70 (Differential geometric methods, including holonomy, Berry and Hannay phases, Aharonov-Bohm effect, etc. in quantum theory), 53C05. arXiv quant-ph, math-ph. Level 3: graduate.
 
-**Definition.** Take a smooth closed loop of eigenstate lines for an isolated simple eigenvalue, with P(t) the projection onto the line. Berry transport moves a unit vector ψ(t) in the line with P(t)ψ′(t) = 0, and the Berry phase factor is the scalar relating the returning vector to the starting one. It uses no choice of eigenstate phases.
+**Definition.** Take a smooth closed loop of lines, each the eigenspace of an isolated simple eigenvalue, with P(t) the projection onto the line at parameter t. Berry transport moves a unit vector ψ(t) in the line so that P(t)ψ′(t) = 0. The Berry phase factor is the scalar by which the vector at the end of the loop differs from the starting vector.
 
-**Problem.** The phase factor does not depend on how one chooses the phases of the eigenstates along the loop. The phase angle itself is only determined modulo 2π.
+**Problem.** The Berry phase factor does not depend on how one chooses the phases of the eigenstates along the loop. The phase angle itself is only determined modulo 2π.
 
-**How the definition helps.** Transport returns to the same one-dimensional space, and the scalar of a map on a line does not depend on its basis (our own). In the local integral formula, a phase change adds a derivative to the connection, so the angle shifts only by a multiple of 2π. The adiabatic theorem links this transport to slow quantum evolution after removing the dynamical phase.
+**How the definition helps.** The definition of Berry transport uses no choice of eigenstate phases. Transport returns to the same line, and the scalar of a linear map on a line does not depend on a basis (our own). In the local integral formula, a phase change adds a derivative to the connection, so the angle shifts only by a multiple of 2π.
 
 **Wikipedia:** [Berry connection and curvature](https://en.wikipedia.org/wiki/Berry_connection_and_curvature), [Geometric phase](https://en.wikipedia.org/wiki/Geometric_phase). It says: “However, its integral along a closed path, the Berry phase γₙ, is gauge-invariant up to an integer multiple of 2π.”
 
@@ -587,7 +587,7 @@
 
 *True by definition.* MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 81S05, 22E70. arXiv quant-ph, math-ph. Level 3: graduate.
 
-**Definition.** Angular momentum about an axis is the generator of rotations: iħ times the derivative at zero angle of the unitary rotation operator about that axis. Because it differentiates the rotation group, it inherits the group’s brackets, and it covers spin as well as orbital motion.
+**Definition.** Angular momentum about an axis is the generator of rotations: iħ times the derivative at zero angle of the unitary rotation operator about that axis. This definition covers spin as well as orbital motion.
 
 **Problem.** On states where all the products are defined, orbital, spin, and total angular momentum satisfy \[J₁, J₂\] = iħJ₃ and the cyclic versions. The commutator \[A, B\] means AB − BA.
 
@@ -595,7 +595,7 @@
 
 **Wikipedia:** [Angular momentum operator](https://en.wikipedia.org/wiki/Angular_momentum_operator). It says: “The most general and fundamental definition of angular momentum is as the generator of rotations.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weyl relations restore uniqueness
 
@@ -603,11 +603,11 @@
 
 *Rules out counterexamples.* MSC 81S05 (Commutation relations and statistics as related to quantum mechanics (general)), 81R15. arXiv math-ph, quant-ph. Level 3: graduate.
 
-**Definition.** The Weyl relations ask for unitary groups U(s) and V(t), for position and momentum and continuous on each vector, with U(s)V(t) = exp(icst)V(t)U(s) for all real s, t and a fixed real c ≠ 0. They force V(t) to shift the position spectrum by every real amount, which the bare commutator does not.
+**Definition.** The Weyl relations concern two one-parameter unitary groups U(s) and V(t), for position and momentum, each continuous on every vector. They require U(s)V(t) = exp(icst)V(t)U(s) for all real s and t, with a fixed real c ≠ 0.
 
-**Problem.** Any two irreducible pairs obeying these relations for the same c are unitarily equivalent. Irreducibility means they have no common proper nonzero closed invariant subspace.
+**Problem.** Any two irreducible pairs of groups that satisfy the Weyl relations for the same c are unitarily equivalent. A pair is irreducible if its groups have no common closed invariant subspace other than zero and the whole space.
 
-**How the definition helps.** Position on a bounded interval has bounded spectrum, so it cannot satisfy the Weyl relations. Yet, in our own example, it and periodic momentum satisfy the commutator on smooth functions supported inside the interval. The Stone–von Neumann theorem proves uniqueness from the Weyl relations.
+**How the definition helps.** The Weyl relations force V(t) to shift the spectrum of position by every real amount, which the commutation relation alone does not. Position on a bounded interval has bounded spectrum, so it cannot satisfy the Weyl relations. Yet, in our own example, it and periodic momentum satisfy the commutation relation on smooth functions supported inside the interval. The Stone–von Neumann theorem proves uniqueness from the Weyl relations.
 
 **Wikipedia:** [Stone–von Neumann theorem](https://en.wikipedia.org/wiki/Stone%E2%80%93von_Neumann_theorem). It says: “one must require that the operators satisfy the exponentiated form of the canonical commutation relations, known as the Weyl relations.”
 
@@ -622,11 +622,11 @@
 
 *Rules out counterexamples.* MSC 81S22 (Open systems, reduced dynamics, master equations, decoherence). arXiv quant-ph, math-ph. Level 3: graduate.
 
-**Definition.** A quantum channel Φ, a completely positive trace-preserving map on matrices, is primitive if one fixed number N of steps sends every state to a full-rank one: Φᴺ(ρ) is positive definite for all states ρ. This rules out channels that cycle through rank-deficient states forever.
+**Definition.** A quantum channel Φ is a completely positive trace-preserving linear map on matrices. It is primitive if one fixed number N of steps sends every state to a full-rank state. That is, Φᴺ(ρ) is positive definite for every state ρ.
 
 **Problem.** Every primitive channel converges under iteration to one fixed full-rank state, regardless of its input.
 
-**How the definition helps.** The quantum Perron–Frobenius theorem turns primitivity into a full-rank stationary state with simple eigenvalue one and all other eigenvalues strictly inside the unit circle. Trace preservation then makes every input converge to that state. In our own example, measuring in a basis and preparing the other basis state is irreducible but alternates forever.
+**How the definition helps.** By the quantum Perron–Frobenius theorem, a primitive channel has a full-rank stationary state with simple eigenvalue one. All its other eigenvalues lie strictly inside the unit circle. Trace preservation then makes every input converge to that state. In our own example, the qubit channel that measures in a basis and prepares the other basis state alternates between the two basis states forever.
 
 **Paper or page:** [Zero-error communication under discrete-time Markovian dynamics](https://arxiv.org/abs/2402.18703v3). It says: “∃ N ∈ ℕ such that ∀ ρ ∈ 𝕊𝒹(ℂ) and n ≥ N, Φⁿ(ρ) is of full rank.”
 
@@ -641,7 +641,7 @@
 
 *True by definition.* MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics). arXiv math-ph, hep-th. Level 3: graduate.
 
-**Definition.** The Moyal product of two smooth rapidly decaying phase-space functions is the function whose Weyl quantization W is the composition of their quantizations: f ⋆ g = W⁻¹(W(f)W(g)). It is operator composition carried over to functions.
+**Definition.** Weyl quantization W turns each smooth rapidly decaying function on phase space into an operator on wavefunctions, and W is one to one. The Moyal product of two such functions f and g is the function whose quantization is the composition of theirs. In symbols, f ⋆ g = W⁻¹(W(f)W(g)).
 
 **Problem.** The Moyal product is associative on smooth rapidly decaying functions on phase space.
 
@@ -659,7 +659,7 @@
 
 *True by definition.* MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics). arXiv math-ph. Level 3: graduate.
 
-**Definition.** The star product of Weyl symbols, functions of position and momentum, is the symbol of the composition of their operators. For square-integrable ψ and φ on ℝⁿ, the rank-one map v ↦ ψ⟨φ,v⟩ has symbol (2πℏ)ⁿ W(ψ,φ), with W the Wigner function.
+**Definition.** The Weyl symbol of an operator on wavefunctions is the function of position and momentum that Weyl quantization turns into that operator. The star product of two Weyl symbols is the symbol of the composition of their operators. The Wigner function W(ψ,φ) of square-integrable ψ and φ on ℝⁿ is (2πℏ)⁻ⁿ times the symbol of the rank-one map v ↦ ψ⟨φ,v⟩.
 
 **Problem.** The star product of W(ψ,φ) and W(ψ′,φ′) equals ⟨φ,ψ′⟩ W(ψ,φ′)/(2πℏ)ⁿ. The inner product is linear in its second argument.
 
@@ -695,9 +695,9 @@
 
 *True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T20. arXiv math-ph, hep-th. Level 3: graduate.
 
-**Definition.** For the free scalar field and real smooth compactly supported tests f and g, \[φ(f), φ(g)\] = i⟨f,(Gᵣ−Gₐ)g⟩I in units ℏ = 1, where ⟨,⟩ integrates over spacetime. The retarded and advanced propagators Gᵣ and Gₐ spread a source only into its causal future and past.
+**Definition.** The retarded and advanced propagators Gᵣ and Gₐ of the field equation spread a source only into its causal future and its causal past. The free scalar field is defined to satisfy \[φ(f), φ(g)\] = i⟨f,(Gᵣ−Gₐ)g⟩I, in units ℏ = 1. Here f and g are real smooth compactly supported tests, φ(f) is the field averaged against f, and ⟨,⟩ integrates over spacetime.
 
-**Problem.** On a spacetime admitting a surface for complete initial data, these averaged fields commute when no causal path connects their supports.
+**Problem.** On a spacetime with a surface for complete initial data, φ(f) and φ(g) commute when no causal path joins the supports of f and g.
 
 **How the definition helps.** If no causal path joins the supports, (Gᵣ−Gₐ)g vanishes on the support of f, so the commutator is zero (our own proof). This avoids evolving commutators from initial data. One must still construct Gᵣ and Gₐ and show that they match quantization from initial data.
 
@@ -713,15 +713,15 @@
 
 *Rules out counterexamples.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate.
 
-**Definition.** In a local net, the algebras of spacelike separated regions commute. Local cyclicity means that the algebra of any nonempty open region, applied to the vacuum, gives a dense set of vectors; the Reeh–Schlieder theorem supplies it under the vacuum field axioms.
+**Definition.** A local net assigns an algebra of bounded operators to each open region of spacetime, and the algebras of spacelike separated regions commute. The net is locally cyclic if the algebra of each nonempty open region, applied to the vacuum vector, gives a dense set of vectors.
 
-**Problem.** For a local net with this property, no nonzero bounded observable in a region with a nonempty spacelike open complement annihilates the vacuum.
+**Problem.** In a locally cyclic local net, take a region whose spacelike complement contains a nonempty open set. No nonzero operator in the algebra of that region annihilates the vacuum vector.
 
-**How the definition helps.** If a local observable A annihilates the vacuum, it annihilates B applied to the vacuum for every B in the commuting algebra of the spacelike complement. Local cyclicity makes those vectors dense, so the bounded A is zero. Cyclicity for the whole algebra is not enough: a product vector is cyclic for the two-qubit matrix algebra, yet a one-qubit projection kills it (our own counterexample).
+**How the definition helps.** If A annihilates the vacuum Ω, then ABΩ = BAΩ = 0 for every B in the algebra of the spacelike complement. Local cyclicity makes the vectors BΩ dense, so the bounded operator A is zero. The Reeh–Schlieder theorem proves local cyclicity from the vacuum field axioms. Cyclicity for the whole algebra is not enough: a product vector is cyclic for all two-qubit matrices, yet a one-qubit projection kills it (our own).
 
 **nLab:** [Reeh-Schlieder theorem](https://ncatlab.org/nlab/show/Reeh-Schlieder+theorem). It says: “there cannot be a nonzero localized observable that annihilates the vacuum.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Forward spectrum gives imaginary translations
 
@@ -729,15 +729,15 @@
 
 *Rules out counterexamples.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate.
 
-**Definition.** Let U(x) = exp(iP·x) be a strongly continuous unitary representation of spacetime translations, with p·(s,v) = Es − ⟨k,v⟩. The spectrum condition puts every joint spectral value p = (E,k) in the forward cone E ≥ ‖k‖, so exp(−p·y) ≤ 1 whenever y = (s,v) has s &gt; ‖v‖.
+**Definition.** Let U(x) = exp(iP·x) be a strongly continuous unitary representation of spacetime translations, with the pairing (E,k)·(s,v) = Es − ⟨k,v⟩. The spectrum condition requires every joint spectral value p = (E,k) of the generators P to lie in the forward cone E ≥ ‖k‖.
 
-**Problem.** Each coefficient ⟨a,U(x)b⟩ extends continuously from real translations to the tube x+iy, where y = (s,v) and s &gt; ‖v‖. The extension is bounded and holomorphic inside the tube.
+**Problem.** Under the spectrum condition, each coefficient ⟨a,U(x)b⟩ extends continuously from real translations to the tube x+iy, where y = (s,v) and s &gt; ‖v‖. The extension is bounded and holomorphic inside the tube.
 
-**How the definition helps.** The bounded damping lets us integrate exp(ip·(x+iy)) against the finite spectral measure of a and b, which gives a bounded holomorphic extension (our own proof). Dominated convergence gives the boundary values. Our own counterexample is the character exp(ix₁), with zero energy and nonzero momentum, whose continuation grows without bound.
+**How the definition helps.** In the forward cone p·y ≥ 0 whenever y = (s,v) has s &gt; ‖v‖, so the damping factor exp(−p·y) is at most 1. This bound lets us integrate exp(ip·(x+iy)) against the finite spectral measure of a and b, which gives a bounded holomorphic extension (our own proof). Dominated convergence gives the boundary values. Our own counterexample is the character exp(ix₁), with zero energy and nonzero momentum, whose continuation grows without bound.
 
 **nLab:** [Wightman axioms](https://ncatlab.org/nlab/show/Wightman+axioms). It says: “The spectrum of the energy-momentum operator P is concentrated in the closed upper (forward) light cone V⁺.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Spectral ground states survive symmetries
 
@@ -745,11 +745,11 @@
 
 *True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate.
 
-**Definition.** A state ω is a ground state for time evolution αₜ if some representation π, with ω(a) = ⟨Ω,π(a)Ω⟩ for a cyclic unit vector Ω, carries a strongly continuous unitary group that implements αₜ, fixes Ω and has nonnegative generator. Cyclic means that the vectors π(a)Ω are dense.
+**Definition.** A state ω on an algebra is a ground state for the time evolution αₜ if some representation π has two properties. First, a cyclic unit vector Ω gives ω(a) = ⟨Ω,π(a)Ω⟩, where cyclic means that the vectors π(a)Ω are dense. Second, a strongly continuous unitary group U(t) fixes Ω, has nonnegative generator and satisfies U(t)π(a)U(t)\* = π(αₜ(a)).
 
-**Problem.** An automorphism that commutes with time evolution pulls any ground state back to a ground state.
+**Problem.** If an automorphism β of the algebra commutes with every αₜ, then ω ∘ β is a ground state for every ground state ω.
 
-**How the definition helps.** Composing π with the automorphism represents the pulled-back state with the same vector Ω and the same unitary group (our own proof). The automorphism is onto, so Ω stays cyclic, and it commutes with time evolution, so the group still implements αₜ with nonnegative generator.
+**How the definition helps.** The representation π ∘ β gives the state ω ∘ β with the same vector Ω and the same unitary group (our own proof). Since β is onto, Ω stays cyclic. Since β commutes with αₜ, the group still satisfies U(t)π(β(a))U(t)\* = π(β(αₜ(a))).
 
 **Paper or page:** [Ground state representations of some non-rational conformal nets](https://arxiv.org/abs/1807.11723v2). It says: “If α commutes with Ad U(τ(t)), then ω ∘ α is a ground state.”
 
@@ -763,11 +763,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate.
 
-**Definition.** An inclusion M ⊂ N of von Neumann algebras is split if some type I factor sits between them, an algebra acting as all bounded operators on one tensor factor and trivially on the other. Then M lives on the first factor and the commutant N′, the operators commuting with N, lives on the second.
+**Definition.** A type I factor acts as all bounded operators on one tensor factor of the Hilbert space and trivially on the other. An inclusion M ⊂ N of von Neumann algebras is split if some type I factor F satisfies M ⊂ F ⊂ N. The commutant N′ is the set of bounded operators commuting with N.
 
 **Problem.** Suppose M ⊂ N is split and φ and ψ are normal states on M and N′. Then their generated von Neumann algebra admits a normal state ω satisfying ω(ab) = φ(a)ψ(b) for a ∈ M and b ∈ N′.
 
-**How the definition helps.** M and N′ sit on separate tensor factors, so the split theorem identifies the algebra they generate with their spatial tensor product. A product of the two normal states on this tensor product gives the required ω (our own deduction).
+**How the definition helps.** Since M ⊂ F ⊂ N, M acts on the first tensor factor and N′ acts on the second. So the algebra they generate is their spatial tensor product, by the split theorem. A product of the two normal states on this tensor product gives the required ω (our own deduction).
 
 **nLab:** [split inclusion of von Neumann algebras](https://ncatlab.org/nlab/show/split+inclusion+of+von+Neumann+algebras). It says: “extends to a spatial isomorphism, the tensor product used here is the spatial tensor product.”
 
@@ -799,11 +799,11 @@
 
 *True by definition. Confidence: medium.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 3: graduate.
 
-**Definition.** A time-symmetric law of a random field is reflection positive if 𝔼\[conj(F ∘ θ)F\] ≥ 0 for every bounded continuous F of finitely many field evaluations on positive-time tests, where θ reverses time. The field is a random continuous linear functional on rapidly decreasing smooth tests on Euclidean space.
+**Definition.** A random field is a random continuous linear functional on rapidly decreasing smooth test functions on Euclidean space. Let θ reverse time, and let the law of the field be invariant under θ. The law is reflection positive if 𝔼\[conj(F ∘ θ)F\] ≥ 0 for every bounded continuous function F of finitely many field evaluations on positive-time tests.
 
 **Problem.** Any weak limit of such reflection-positive laws is reflection positive. The limit also satisfies the inequality for every bounded measurable function of its positive-time evaluations.
 
-**How the definition helps.** Each product conj(F ∘ θ)F is bounded and continuous, so its expectation passes to a weak limit. In our own proof, such tests approximate every square-integrable future observation in mean square, and time symmetry gives the same error after reflection, which recovers the measurable tests. The cited construction also needs a weakly convergent subsequence.
+**How the definition helps.** Each product conj(F ∘ θ)F is bounded and continuous, so its expectation passes to a weak limit. Bounded continuous functions F approximate every bounded measurable function of positive-time evaluations in mean square (our own proof). Time symmetry gives the same error after reflection, which extends the inequality to the measurable functions.
 
 **Paper or page:** [Stochastic quantization of two-dimensional P(Φ) Quantum Field Theory](https://arxiv.org/abs/2311.04137). It says: “is invariant under the Euclidean symmetries of the plane and reflection positive.”
 
@@ -817,15 +817,15 @@
 
 *True by definition. Confidence: medium.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 3: graduate.
 
-**Definition.** Under a time-symmetric field law with time reversal θ, pick a bounded nonnegative future observation w with Z = 𝔼\[w(w ∘ θ)\] &gt; 0. The split weight is the new law with density w(w ∘ θ)/Z, one copy of w in the future and its mirror in the past. Reflection positivity asks 𝔼\[conj(F ∘ θ)F\] ≥ 0 for every bounded measurable future observation F.
+**Definition.** Let a field law be invariant under time reversal θ, and call a function of the field at positive times a future observation. The law is reflection positive if 𝔼\[conj(F ∘ θ)F\] ≥ 0 for every bounded measurable future observation F. For a bounded nonnegative future observation w with Z = 𝔼\[w(w ∘ θ)\] &gt; 0, the split-weighted law has density w(w ∘ θ)/Z.
 
-**Problem.** If the original law is reflection positive, the weighted law is reflection positive.
+**Problem.** If the original law is reflection positive, the split-weighted law is reflection positive.
 
 **How the definition helps.** Since w is real, the new law’s reflected test of F is the old law’s reflected test of wF, divided by Z. In our own proof, wF is still a bounded future observation, so this is nonnegative.
 
 **Wikipedia:** [Schwinger function](https://en.wikipedia.org/wiki/Schwinger_function). It says: “which only depends on φ on the positive half-space (φ₊), and S₋ which only depends upon φ on the negative half-space (φ₋)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Wick subtraction saves the square
 
@@ -833,11 +833,11 @@
 
 *Rules out counterexamples.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 3: graduate.
 
-**Definition.** On a flat two-dimensional torus, let φₙ be the centered Gaussian field with covariance (−Δ + m²)⁻¹, m &gt; 0, cut off to Fourier frequencies of length at most n. Its Wick square φₙ(x)² − 𝔼\[φₙ(x)²\] subtracts the divergent sum of mode variances and keeps only the fluctuations.
+**Definition.** On a flat two-dimensional torus, take the centered Gaussian field with covariance (−Δ + m²)⁻¹, m &gt; 0. Let φₙ be this field cut off to Fourier frequencies of length at most n. The Wick square of φₙ at a point x is φₙ(x)² − 𝔼\[φₙ(x)²\], the square minus its mean.
 
-**Problem.** The integrated Wick squares converge in L² of the probability law as the cutoff increases. The uncentered integrated squares diverge to infinity almost surely.
+**Problem.** The integrated Wick squares converge in mean square as the cutoff n increases. The integrated plain squares φₙ(x)² diverge to infinity almost surely.
 
-**How the definition helps.** Integrated, the Wick square is a sum of centered squares of independent Gaussian Fourier coefficients (our own proof). In two dimensions the coefficient variances have divergent sum but summable squares, so the centered sum converges in mean square and almost surely. Adding back the divergent means makes the uncentered integrals diverge almost surely.
+**How the definition helps.** Integrated, the Wick square is a sum of centered squares of independent Gaussian Fourier coefficients (our own proof). In two dimensions the coefficient variances have divergent sum but summable squares, so the centered sum converges in mean square and almost surely. Adding back the divergent means makes the integrated plain squares diverge almost surely.
 
 **Paper or page:** [An introduction to singular stochastic PDEs: Allen-Cahn equations, metastability and regularity structures](https://arxiv.org/abs/1901.07420). It says: “For every n ∈ ℕ, we have sup(N ≥ 1) 𝔼\[((1/L²) ∫Λ :φ(GFF,N)ⁿ(x): dx)²\] &lt; ∞.”
 
@@ -851,7 +851,7 @@
 
 *Rules out counterexamples.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory). arXiv hep-th, math-ph. Level 3: graduate.
 
-**Definition.** Away from a magnetic source, a degree-two differential character assigns a phase in ℝ/ℤ to each smooth integral one-cycle. On a boundary, the phase must equal the normalized magnetic flux through the spanning chain, modulo integers.
+**Definition.** Away from a magnetic source, a degree-two differential character assigns a phase in ℝ/ℤ to each smooth integral one-cycle, additively in the cycle. On a boundary, the phase must equal the normalized magnetic flux through the spanning chain, modulo integers.
 
 **Problem.** The normalized magnetic flux of such a character is an integer through every closed oriented surface in its domain. A monopole with normalized flux ½ through its surrounding sphere therefore admits no character.
 
@@ -880,7 +880,7 @@
 
 **Wikipedia:** [Gauge covariant derivative](https://en.wikipedia.org/wiki/Gauge_covariant_derivative). It says: “Unlike the partial derivatives, the gauge covariant derivatives do not commute. However they almost do in the sense that the commutator is not an operator of order 2 but of order 0, i.e. is linear over functions:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The trace of parallel transport makes Wilson loops gauge invariant
 
@@ -888,7 +888,7 @@
 
 *True by definition.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory), 53C05. arXiv hep-th, math-ph. Level 3: graduate.
 
-**Definition.** Parallel transport along a path is the linear map between the internal vector spaces at its ends given by a connection. A Wilson loop is the trace, in a chosen representation, of this transport around a closed path; a gauge change at the base point conjugates the transport.
+**Definition.** Parallel transport along a path is the linear map between the internal vector spaces at its ends given by a connection. A Wilson loop is the trace, in a chosen representation, of the parallel transport around a closed path.
 
 **Problem.** A Wilson loop is unchanged by local changes of basis in the internal vector spaces. These are called gauge transformations.
 
@@ -908,7 +908,7 @@
 
 *True by definition. Confidence: medium.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 3: graduate.
 
-**Definition.** In four Euclidean dimensions the scalar bubble kernel \|x\|⁻⁴ is not integrable at zero, so define its extension at scale μ &gt; 0 as T(μ) = −¼ Δ\[log(μ²\|x\|²)/\|x\|²\], a distributional Laplacian of a locally integrable function. The scale enters only through the term log μ² times −¼ Δ\|x\|⁻².
+**Definition.** In four Euclidean dimensions the scalar bubble kernel \|x\|⁻⁴ is not integrable at zero, so it needs an extension to a distribution. The differential extension at scale μ &gt; 0 is T(μ) = −¼ Δ\[log(μ²\|x\|²)/\|x\|²\], the distributional Laplacian of a locally integrable function. Away from zero, T(μ) equals \|x\|⁻⁴.
 
 **Problem.** For any positive scales μ and ν, T(ν) − T(μ) = 2π² log(ν/μ) δ₀, where δ₀ evaluates a test at zero.
 
@@ -926,15 +926,15 @@
 
 *True by definition.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 3: graduate.
 
-**Definition.** A diagram is an orbit of pairings of field occurrences under the relabelling group, which permutes identical vertices and the ends at each vertex, with external labels fixed. The formal Gaussian expansion divides by the order of this group, the product of every vertex degree factorial and every identical-vertex multiplicity factorial. Aut(G) is the subgroup of relabellings that fix one representative pairing.
+**Definition.** The relabelling group permutes identical vertices and the ends at each vertex, and it fixes the external labels. A diagram G is an orbit of this group on pairings of field occurrences, and Aut(G) is the stabilizer of one pairing in G. The formal Gaussian expansion sums over pairings and divides by the order of the relabelling group.
 
 **Problem.** After coupling constants and covariance factors are removed, each diagram has coefficient 1/\|Aut(G)\|, where Aut(G) is its automorphism group.
 
-**How the definition helps.** The coefficient of a diagram is its orbit size divided by the group order, and the orbit–stabilizer formula makes this 1/\|Aut(G)\| (our own proof).
+**How the definition helps.** The coefficient of a diagram is its orbit size divided by the group order, and the orbit–stabilizer formula makes this 1/\|Aut(G)\| (our own proof). The group order is the product of every vertex degree factorial and every identical-vertex multiplicity factorial.
 
 **Wikipedia:** [Feynman diagram](https://en.wikipedia.org/wiki/Feynman_diagram). It says: “the contribution of each Feynman diagram must be divided by the order of its group of automorphisms”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Projective gauges allow partial sums
 
@@ -942,11 +942,11 @@
 
 *True by definition.* MSC 81T18 (Feynman diagrams), 81Q30. arXiv hep-th, math-ph. Level 3: graduate.
 
-**Definition.** For f homogeneous of degree −n on positive vectors in ℝⁿ, let ω insert the radial vector x into the first slot of the coordinate volume form. The form fω is unchanged by positive scaling and vanishes on radial directions, so it is a form on the space of rays.
+**Definition.** Let f be homogeneous of degree −n on the positive vectors of ℝⁿ. Let ω be the coordinate volume form with the radial vector x inserted into its first slot. The projective form fω is unchanged by positive scaling and vanishes on radial directions, so it is a form on the space of rays.
 
-**Problem.** For an absolutely convergent integral, choose any nonempty subset of the parameters and set their sum to one. With the orientation induced from the rays, integration gives the same value for every subset.
+**Problem.** Suppose fω has an absolutely convergent integral over the rays, and take the surface where a nonempty subset of the coordinates sums to one. With the orientation induced from the rays, the integral of fω over this surface is the same for every subset.
 
-**How the definition helps.** Setting the sum of a chosen subset of parameters to one picks one point on each ray, so every such choice computes the same integral over rays (our own proof). Taking all parameters gives the usual simplex formula.
+**How the definition helps.** Each ray meets the surface where a chosen subset of coordinates sums to one in exactly one point (our own proof). So the surface is a copy of the space of rays, and every choice computes the same integral of fω. Taking all coordinates gives the usual simplex formula for Feynman parameters.
 
 **Wikipedia:** [Feynman parametrization](https://en.wikipedia.org/wiki/Feynman_parametrization). It says: “the sum in the Dirac delta function can be reduced to a subset of Feynman parameters.”
 
@@ -960,9 +960,9 @@
 
 *Rules out counterexamples.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 3: graduate.
 
-**Definition.** Give each vertex one centered variable, all jointly Gaussian. The nth Wick power of X is n! times the coefficient of tⁿ in exp(tX − t² Var(X)/2), where the subtracted variance term cancels the pairings of X with itself. A pairing groups all field occurrences into pairs and contributes the product of their covariances.
+**Definition.** Give each vertex one centered variable, all jointly Gaussian. The nth Wick power of such a variable X is n! times the coefficient of tⁿ in exp(tX − t² Var(X)/2). A pairing groups all the factors of a product into pairs and contributes the product of the covariances of the pairs.
 
-**Problem.** The expectation of a product of Wick powers equals the sum over pairings that join different vertices. An ordinary square at a single vertex instead has expectation Var(X).
+**Problem.** The expectation of a product of Wick powers equals the sum over the pairings in which every pair joins two different vertices. An ordinary square at a single vertex instead has expectation Var(X).
 
 **How the definition helps.** The expectation of exp(∑ tᵢXᵢ) is exp(½ Var(∑ tᵢXᵢ)), and the subtracted terms cancel its diagonal part (our own proof). Only cross terms tᵢtⱼ Cov(Xᵢ,Xⱼ) remain, and these pair different vertices. Comparing coefficients gives the formula, including the quoted two-vertex case.
 
@@ -978,15 +978,15 @@
 
 *True by definition.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 3: graduate.
 
-**Definition.** For regular off-shell polynomial field functionals, let C contract the second derivative with the symmetric Feynman kernel, and set T = exp(ℏC/2) with ℏ a formal parameter. Time-ordered multiplication of two functionals sums over all sets of disjoint pairs, one field from each factor, contracting each pair with ℏ times the kernel.
+**Definition.** A regular polynomial functional is a polynomial in a field with smooth compactly supported coefficients, where the field need not solve the field equation. The operator C contracts the second functional derivative with the symmetric Feynman kernel, and T = exp(ℏC/2) with ℏ a formal parameter. The time-ordered product of F and G sums over all sets of disjoint pairs, one field from each, contracted with ℏ times the kernel.
 
 **Problem.** For regular polynomial functionals F and G, the time-ordered product of TF and TG equals T(FG). Consequently the time-ordered product is associative.
 
-**How the definition helps.** By the product rule, C acting on FG splits into contractions inside F, inside G, and twice the contraction between them (our own explanation). These operators commute, so the exponential factors, and its cross part is exactly time-ordered multiplication. The series terminate on polynomials, T has inverse exp(−ℏC/2), and associativity follows from that of the ordinary product.
+**How the definition helps.** By the product rule, C acting on FG splits into contractions inside F, inside G, and twice the contraction between them (our own explanation). These operators commute, so the exponential factors, and its cross part is exactly the time-ordered product. The series terminate on polynomials, T has inverse exp(−ℏC/2), and associativity follows from that of the ordinary product.
 
 **nLab:** [Wick algebra](https://ncatlab.org/nlab/show/Wick+algebra). It says: “time-ordered product on regular polynomial observables isomorphic to pointwise product”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Field equations remove commutator degeneracy
 
@@ -994,11 +994,11 @@
 
 *Rules out counterexamples.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 3: graduate.
 
-**Definition.** Let P be the real Klein–Gordon operator on a globally hyperbolic spacetime without boundary, and E its retarded minus advanced solution operator. A smeared field is labelled by a compactly supported smooth real test f up to adding Ph with h compactly supported, since E(Ph) = 0 makes such tests pair to zero with everything.
+**Definition.** Let P be the real Klein–Gordon operator on a globally hyperbolic spacetime without boundary, and let E be its retarded minus advanced solution operator. A test class is a compactly supported smooth real function f, taken up to adding Ph with h compactly supported and smooth. Each test class labels one smeared field.
 
-**Problem.** The integral of f times Eg against spacetime volume gives a well-defined nondegenerate skew bilinear form on these test classes.
+**Problem.** The integral of f times Eg against spacetime volume gives a well-defined nondegenerate skew bilinear form on test classes.
 
-**How the definition helps.** Formal self-adjointness makes E skew-adjoint, so f pairs to zero with every g exactly when Ef = 0. The exact sequence for the causal propagator says Ef = 0 only for f = Ph with h compactly supported. So the quotient removes precisely the degenerate tests (our own explanation).
+**How the definition helps.** Since EP = 0 and PE = 0, adding Ph to either test leaves the pairing unchanged, so the form is well defined (our own). Formal self-adjointness makes E skew-adjoint, so f pairs to zero with every g exactly when Ef = 0. The exact sequence for the causal propagator says Ef = 0 only for f = Ph with h compactly supported. So the quotient removes precisely the degenerate tests (our own explanation).
 
 **nLab:** [Green hyperbolic partial differential equation](https://ncatlab.org/nlab/show/Green+hyperbolic+partial+differential+equation). It says: “the quotient space of the compactly supported dual sections by the image of P:”
 
@@ -1066,7 +1066,7 @@
 
 *True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics). arXiv math-ph. Level 3: graduate.
 
-**Definition.** In an anomaly-free Segal theory, each parametrized circle has a state space, and each annulus between two circles has a linear operator between their state spaces. Sewing two annuli along a matching circle gives the composite of their operators.
+**Definition.** A Segal theory without anomaly gives each parametrized circle a state space. It gives each annulus between two circles, up to conformal equivalence, a linear operator between their state spaces. Its sewing axiom says that sewing two annuli along a matching circle composes their operators.
 
 **Problem.** Let T(t) denote the operator for a round annulus with radii exp(−t) and 1 and standard angular parametrizations. Then T(s + t) = T(s)T(t) for all s,t &gt; 0.
 
@@ -1084,11 +1084,11 @@
 
 *True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B67, 32G34. arXiv math.QA, math-ph. Level 3: graduate.
 
-**Definition.** In the Sugawara construction, L₋₁ = (1/(k+h∨)) Σₐ Σₘ≥₀ Jᵃ₋₁₋ₘ Jᵃₘ, and L₋₁ is the translation operator. On a primary vector v, killed by all modes of positive index, this reduces to L₋₁v = (1/(k+h∨)) Σₐ Jᵃ₋₁Jᵃ₀v.
+**Definition.** Let Jᵃₘ be the modes of an affine Lie algebra at level k, for an orthonormal basis of 𝔤, and let h∨ be the dual Coxeter number. The Sugawara construction sets L₋₁ = (1/(k+h∨)) Σₐ Σₘ≥₀ Jᵃ₋₁₋ₘ Jᵃₘ, and this L₋₁ is the translation operator. A primary vector is a vector killed by all modes of positive index.
 
 **Problem.** Let Ψ be a genus-zero conformal block of primary fields at points z₁, …, zₙ, at level k ≠ −h∨. Then (k + h∨) ∂Ψ/∂zᵢ = Σⱼ≠ᵢ ΩᵢⱼΨ/(zᵢ − zⱼ), where Ωᵢⱼ is the Casimir tensor on factors i and j, up to a convention-dependent sign.
 
-**How the definition helps.** Because L₋₁ is translation, it acts on the field at zᵢ as ∂/∂zᵢ, and the Sugawara formula replaces it by (1/(k+h∨)) Σₐ Jᵃ₋₁Jᵃ₀ there. The Ward identity, the invariance of blocks under global currents, moves Jᵃ₋₁ from zᵢ to the other points (our own summary). At zⱼ it acts by Jᵃ₀ divided by zᵢ − zⱼ, up to sign, which gives the Casimir terms. The work moves into the Sugawara theorem that this L₋₁ is the translation operator.
+**How the definition helps.** Because L₋₁ is translation, it acts on the field at zᵢ as ∂/∂zᵢ, and on a primary vector the Sugawara formula leaves only (1/(k+h∨)) Σₐ Jᵃ₋₁Jᵃ₀. The Ward identity, the invariance of blocks under global currents, moves Jᵃ₋₁ from zᵢ to the other points (our own summary). At zⱼ it acts by Jᵃ₀ divided by zᵢ − zⱼ, up to sign, which gives the Casimir terms. The work moves into the Sugawara theorem that this L₋₁ is the translation operator.
 
 **Wikipedia:** [Knizhnik–Zamolodchikov equations](https://en.wikipedia.org/wiki/Knizhnik%E2%80%93Zamolodchikov_equations). It says: “The Knizhnik–Zamolodchikov equations result from the Sugawara construction of the Virasoro algebra from the affine Lie algebra.”
 
@@ -1102,11 +1102,11 @@
 
 *Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 3: graduate.
 
-**Definition.** In SU(2) Chern–Simons theory at level k, the quantum phase of a connection A is exp(iSₖ(A)). On closed oriented three-manifolds, a gauge change g shifts the action by 2πk times its winding number: Sₖ(Aᵍ) − Sₖ(A) = 2πk deg(g).
+**Definition.** On a closed oriented three-manifold, the Chern–Simons action of an SU(2) connection A at level k is Sₖ(A) = (k/4π)∫tr(A∧dA + ⅔A∧A∧A). The quantum phase of A is exp(iSₖ(A)). The theory requires the level k to be an integer.
 
 **Problem.** On a closed oriented three-manifold the phase is invariant under changes of gauge at integer level. On the three-sphere, identified with SU(2), the identity map has degree one and multiplies the phase by −1 at level one-half.
 
-**How the definition helps.** A gauge change multiplies the phase by exp(2πik deg(g)), which equals one for every integer level (our own calculation). The identity map of SU(2) has degree one, so level one-half gives the factor −1.
+**How the definition helps.** A gauge change g shifts the action by 2πk times its winding number deg(g). So it multiplies the phase by exp(2πik deg(g)), which equals one for every integer level (our own calculation). The identity map of SU(2) has degree one, so level one-half gives the factor −1.
 
 **nLab:** [level (Chern-Simons theory)](https://ncatlab.org/nlab/show/level+%28Chern-Simons+theory%29). It says: “only for certain discrete choices of the scale (a global prefactor) of the Lagrangian.”
 
@@ -1122,7 +1122,7 @@
 
 *True by definition.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 3: graduate.
 
-**Definition.** Fix a compact simply connected simple gauge group and a nonzero integral level, with its normalized invariant inner product. The Chern–Simons line over connections on a closed oriented surface integrates the universal degree-four class over the surface. That class has curvature given by pairing two curvature forms.
+**Definition.** Fix a compact simply connected simple gauge group, a nonzero integer level and the normalized invariant inner product. The Chern–Simons line is a line bundle with connection over the space of connections on a closed oriented surface. It is the integral over the surface of the universal degree-four class, whose curvature pairs two curvature forms by the inner product.
 
 **Problem.** The normalized curvature of the Chern–Simons line is the symplectic form on the space of surface connections. On two variations it integrates their wedge product paired by the chosen inner product, with the level normalization.
 
@@ -1148,7 +1148,7 @@
 
 **nLab:** [BV-BRST formalism](https://ncatlab.org/nlab/show/BV-BRST+formalism). It says: “regard the cochain cohomology of the deformed complex as the definition of quantum expectation values of observables.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Disjoint intervals make a locally constant prefactorization algebra on ℝ associative
 
@@ -1160,7 +1160,7 @@
 
 **Problem.** For a locally constant prefactorization algebra F on ℝ, the space A = F((0,1)) is a unital associative algebra, with product given by a left and a right subinterval. Every associative algebra arises this way.
 
-**How the definition helps.** Associativity is the composition axiom: the map for (0,⅓), (⅓,⅔), (⅔,1) inside (0,1) factors both through (0,⅔) and through (⅓,1) (our own). Local constancy identifies the values on all intervals, so the product does not depend on the chosen subintervals (our own). The converse is the Wikipedia example. The deeper work is the homotopy version, where locally constant factorization algebras on ℝ correspond to A∞-algebras.
+**How the definition helps.** Associativity is the composition axiom: the map for (0,⅓), (⅓,⅔), (⅔,1) inside (0,1) factors both through (0,⅔) and through (⅓,1) (our own). Local constancy identifies the values on all intervals, so the product does not depend on the chosen subintervals (our own). Conversely, an associative algebra A gives such an F: every interval gets A, and disjoint intervals multiply in their order on the line (our own). The deeper work is the homotopy version, where locally constant factorization algebras on ℝ correspond to A∞-algebras.
 
 **Wikipedia:** [Factorization algebra](https://en.wikipedia.org/wiki/Factorization_algebra). It says: “Any associative algebra A can be realized as a prefactorization algebra Aᶠ on ℝ.”
 
@@ -1218,7 +1218,7 @@
 
 **nLab:** [Fock space](https://ncatlab.org/nlab/show/Fock+space). It says: “In physics the symmetric tensor algebra on a space of quantum states of some quantum mechanical system is called its bosonic Fock space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Inside the Bohr topos, Gleason's theorem says quantum states are classical states
 
@@ -1286,7 +1286,7 @@
 
 **Problem.** For the finite-dimensional causal models in the paper, p-separation characterizes the conditional independences forced by the graph.
 
-**How the definition helps.** In our own explanation, including the success events in the conditioning set lets ordinary d-separation account for selection. The paper’s soundness and completeness theorem identifies this graph test with conditional independence in every compatible model.
+**How the definition helps.** The expansion is acyclic, so ordinary d-separation, the standard path-blocking test for conditional independence, applies to it (our own). In our own explanation, including the success events in the conditioning set lets d-separation account for selection. The paper’s soundness and completeness theorem identifies this graph test with conditional independence in every compatible model.
 
 **Paper or page:** [Cyclic quantum causal modelling with a graph separation theorem](https://arxiv.org/abs/2502.04168v2). It says: “We address these challenges by introducing a robust probability rule and a novel graph-separation property, p-separation, which we prove to be sound and complete for all such models.”
 
@@ -1302,9 +1302,9 @@
 
 **Definition.** Objects are finite-dimensional systems with a faithful prior state, and arrows from ρ to σ are quantum channels Φ with Φ(ρ) = σ. A retrodiction functor gives each arrow a reverse arrow from σ to ρ, preserving identities and reversing composition.
 
-**Problem.** In the paper's category of quantum channels paired with states, the original Petz recovery map defines a retrodiction functor. Averaged rotated Petz maps, including the universal recovery map, do not respect composition.
+**Problem.** The Petz recovery map of an arrow Φ from ρ to σ is X ↦ √ρ Φ\*(σ<sup>(−1/2)</sup>Xσ<sup>(−1/2)</sup>)√ρ, with Φ\* the adjoint of Φ. It defines a retrodiction functor, but averaged rotated Petz maps, including the universal recovery map, do not respect composition.
 
-**How the definition helps.** Each arrow carries its states, so the middle state σ is both the first channel’s output and the second channel’s prior. In our own explanation, the Petz map X ↦ ρ<sup>(1/2)</sup> Φ\*(σ<sup>(−1/2)</sup> X σ<sup>(−1/2)</sup>) ρ<sup>(1/2)</sup> then composes correctly, because the square roots of σ cancel. The paper’s functoriality result verifies this and shows that averaged rotated Petz maps can violate composition.
+**How the definition helps.** Each arrow carries its states, so the middle state σ is both the first channel’s output and the second channel’s prior. In our own explanation, the Petz recovery maps then compose correctly, because the square roots of σ cancel. The paper’s functoriality result verifies this and shows that averaged rotated Petz maps can violate composition.
 
 **Paper or page:** [Axioms for retrodiction: achieving time-reversal symmetry with a prior](https://arxiv.org/abs/2210.13531v2). It says: “such works defined time-reversal symmetry on the category of quantum channels alone, whereas we define it on the category of quantum channels and quantum states.”
 
@@ -1318,7 +1318,7 @@
 
 *True by definition.* MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 81Q05. arXiv math-ph. Level 4: research.
 
-**Definition.** Let X lie in the unitary Lie algebra, the symplectic generators that commute with the isotropic oscillator flow, a scalar rotation of phase space. Lift t ↦ exp(tX) to the metaplectic group from the identity; the quantum generator of X is the self-adjoint generator of this unitary group on oscillator wavefunctions.
+**Definition.** The metaplectic group is the double cover of the symplectic group, and it acts by unitary operators on wavefunctions. The unitary Lie algebra consists of the symplectic generators X that commute with the isotropic oscillator flow, a scalar rotation of phase space. The quantum generator of X is the self-adjoint generator of the lift of t ↦ exp(tX) to the metaplectic group, starting at the identity.
 
 **Problem.** The quantum generator for an element of the unitary Lie algebra preserves every eigenspace of the isotropic harmonic oscillator.
 
@@ -1356,7 +1356,7 @@
 
 **Definition.** A unitary matrix U = (Uᵢⱼ) with operator entries on a finite-dimensional space K is biunitary if the matrix of entrywise adjoints (Uᵢⱼ\*) is also unitary. For a state φ on the matrix index, the averaged map sends each x on K to (φ ⊗ id)(U(I ⊗ x)U\*).
 
-**Problem.** With both unitarity conditions, the averaged map preserves the ordinary trace on K. Without the second condition, swapping two equal-dimensional factors gives x ↦ φ(x)I, where φ is the averaging state.
+**Problem.** If U is biunitary, the averaged map preserves the ordinary trace on K. If U is only unitary, this can fail: the swap of two equal-dimensional factors gives x ↦ φ(x)I.
 
 **How the definition helps.** Taking the trace on K moves factors cyclically and produces sums of entry products in reversed order, which only the second unitarity condition controls (our own proof). That condition reduces the partial trace to the identity matrix times the trace of x. In our own swap example, a state concentrated on one basis vector fails to preserve the trace in dimension two.
 
@@ -1372,7 +1372,7 @@
 
 *True by definition. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
 
-**Definition.** Let N ⊂ M be a split inclusion of factors, with a vector Ω cyclic and separating for N, M and A = N ∨ M′. The canonical intermediate type I factor is F = N ∨ JNJ, where J is the modular conjugation of A for Ω. So F is built from N, M and Ω alone.
+**Definition.** In a split inclusion N ⊂ M of factors, a type I factor, a copy of some B(H), lies between N and M. Let a vector Ω be cyclic and separating for N, M and A = N ∨ M′, generated by N and the commutant of M. The canonical intermediate type I factor is F = N ∨ JNJ, where J is the modular conjugation of A for Ω.
 
 **Problem.** Let D be the density matrix of the state of Ω restricted to F. A unitary carrying Ω, N and M to another such triple preserves the entropy −Tr(D log D), including infinite values.
 
@@ -1408,11 +1408,11 @@
 
 *Rules out counterexamples.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, hep-th. Level 4: research.
 
-**Definition.** The vacuum is cyclic if the vectors obtained by applying products of smeared fields, fields averaged against smooth test functions, to it span a dense subspace. Vacuum correlations, the vacuum expectations of such products, then give the inner products of a dense set of vectors.
+**Definition.** A smeared field is a field averaged against a smooth test function. The vacuum is cyclic if the vectors obtained by applying products of smeared fields to it span a dense subspace. The vacuum correlation functions are the vacuum expectations of such products.
 
 **Problem.** Within the Wightman axioms, all vacuum correlation functions together determine the theory up to a unitary change of Hilbert space.
 
-**How the definition helps.** Matching vectors built from identical field products preserves these inner products, so it gives a unitary between the dense spans that respects the fields (our own proof). Our own counterexample adds an orthogonal positive-energy particle space with no invariant vector, on which every field vanishes. Vacuum correlations cannot detect this space.
+**How the definition helps.** The vacuum correlation functions give the inner products of the vectors built from field products, and these vectors span a dense subspace. So matching vectors built from identical field products gives a unitary that respects the fields (our own proof). Our own counterexample adds an orthogonal positive-energy particle space with no invariant vector, on which every field vanishes. The vacuum correlation functions cannot detect this space.
 
 **nLab:** [Wightman axioms](https://ncatlab.org/nlab/show/Wightman+axioms). It says: “and all such Wightman theories are then unitarily equivalent.”
 
@@ -1426,15 +1426,15 @@
 
 *True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
 
-**Definition.** A symmetric monoidal theory assigns unital algebras to spacetimes and unital algebra maps to allowed embeddings, preserving identities and composition. It identifies A(M ⊔ N) with A(M) ⊗ A(N), compatibly with embeddings, so the two components enter as a ⊗ 1 and 1 ⊗ b, which commute.
+**Definition.** A symmetric monoidal theory assigns unital algebras to spacetimes and unital algebra maps to allowed embeddings, preserving identities and composition. It identifies A(M ⊔ N) with A(M) ⊗ A(N), compatibly with the embeddings of M and N into M ⊔ N.
 
 **Problem.** If two spacetime embeddings combine to an allowed embedding of their disjoint union, their observable images commute in the target algebra.
 
-**How the definition helps.** Both embeddings factor through the embedding of the disjoint union, where their images a ⊗ 1 and 1 ⊗ b commute (our own proof). The algebra map to the target preserves products, so the images still commute.
+**How the definition helps.** Under the identification, the two components enter A(M ⊔ N) as a ⊗ 1 and 1 ⊗ b, which commute. Both embeddings factor through the embedding of the disjoint union (our own proof). The algebra map to the target preserves products, so the images still commute.
 
 **nLab:** [causally local net of observables](https://ncatlab.org/nlab/show/causally+local+net+of+observables). It says: “A local net is Einstein local precisely if it is a monoidal functor”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fixed vectors describe standard real subspaces
 
@@ -1442,9 +1442,9 @@
 
 *True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81R15. arXiv math-ph. Level 4: research.
 
-**Definition.** A standard real subspace K of a complex Hilbert space is a closed real subspace with K ∩ iK = {0} and K + iK dense. The matching object is a closed, densely defined conjugate-linear map S that preserves its domain and satisfies S²x = x there.
+**Definition.** A closed real subspace K of a complex Hilbert space is standard if K ∩ iK = {0} and K + iK is dense. A closed conjugate-linear involution is a closed, densely defined conjugate-linear map S that preserves its domain and satisfies S²x = x there.
 
-**Problem.** Taking fixed vectors gives a bijection from these maps S to standard real subspaces.
+**Problem.** Taking fixed vectors gives a bijection from closed conjugate-linear involutions to standard real subspaces.
 
 **How the definition helps.** Each domain vector splits uniquely as x = u + iv, with fixed vectors u = (x+Sx)/2 and v = (x−Sx)/(2i) (our own proof). So the fixed space K satisfies K + iK = domain and K ∩ iK = {0}, and closedness of S makes K closed. Conversely S(u+iv) = u−iv defines the inverse, and closedness of K makes its graph closed.
 
@@ -1553,7 +1553,7 @@
 
 **Definition.** A perturbative local net assigns each causal region a unital \*-algebra over formal power series in ℏ and the coupling. Inclusions induce compatible unital embeddings, and observables from spacelike separated subregions commute in any common region.
 
-**Problem.** On globally hyperbolic curved spacetimes, including in four dimensions, Epstein–Glaser perturbation theory constructs causally local interacting nets of formal power series algebras. The local construction applies even in the presence of infrared divergences.
+**Problem.** On globally hyperbolic curved spacetimes, including in four dimensions, Epstein–Glaser perturbation theory constructs perturbative local nets for interacting fields. The local construction applies even in the presence of infrared divergences.
 
 **How the definition helps.** Each bounded region needs only an interaction with a compactly supported cutoff, so no global infrared limit is taken. Epstein–Glaser causal factorization and the algebraic adiabatic limit identify the local constructions for different suitable cutoffs.
 
@@ -1573,11 +1573,11 @@
 
 **Problem.** Fix a point p on the circle. For a strongly additive net, the interval algebras avoiding p determine every interval algebra on the same Hilbert space.
 
-**How the definition helps.** An interval containing p splits at p into two intervals avoiding p, so strong additivity generates its algebra from two known algebras (our own deduction). Ordinary additivity would not suffice, since the two pieces do not cover p. The quoted reconstruction theorem starts from different data and needs more work.
+**How the definition helps.** An interval containing p splits at p into two intervals avoiding p, so strong additivity generates its algebra from two known algebras (our own deduction). Ordinary additivity would not suffice, since the two pieces do not cover p.
 
 **Paper or page:** [Ground state representations of some non-rational conformal nets](https://arxiv.org/abs/1807.11723v2). It says: “Isomorphism classes of strongly additive Möbius covariant nets”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Symplectic complements preserve standardness
 
@@ -1593,7 +1593,7 @@
 
 **Paper or page:** [The Bisognano-Wichmann property for non-unitary Wightman conformal field theories](https://arxiv.org/abs/2506.10625v1). It says: “If K is cyclic then K′ is separating, and if K′ is cyclic then K is separating.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Symplectic kernels detect central observables
 
@@ -1601,11 +1601,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
 
-**Definition.** For a closed real subspace H, R(H) is the von Neumann algebra on symmetric Fock space generated by the Weyl unitaries W(h), h ∈ H. These satisfy W(h)W(k) = exp(−i Im ⟨h,k⟩)W(h+k). So W(k) commutes with all of them exactly when k lies in H′, the k with Im ⟨k,h⟩ = 0 for all h ∈ H.
+**Definition.** For a closed real subspace H, R(H) is the von Neumann algebra on symmetric Fock space generated by the Weyl unitaries W(h), h ∈ H. These satisfy W(h)W(k) = exp(−i Im ⟨h,k⟩)W(h+k). The symplectic complement H′ is the set of vectors k with Im ⟨k,h⟩ = 0 for all h ∈ H.
 
 **Problem.** The center of R(H) consists only of scalars exactly when H ∩ H′ = {0}.
 
-**How the definition helps.** Araki’s theorems turn commutants into symplectic complements and intersections of algebras into intersections of subspaces, so the center is R(H ∩ H′) (our own deduction). A nonzero vector there gives a nonscalar Weyl unitary, while the zero subspace generates only scalars.
+**How the definition helps.** By the Weyl relation, W(k) commutes with every W(h), h ∈ H, exactly when k lies in H′. Araki’s theorems turn commutants into symplectic complements and intersections of algebras into intersections of subspaces, so the center is R(H ∩ H′) (our own deduction). A nonzero vector there gives a nonscalar Weyl unitary, while the zero subspace generates only scalars.
 
 **Paper or page:** [Modular structure of the Weyl algebra](https://arxiv.org/abs/2111.11266v5). It says: “ker β = H ∩ H′”
 
@@ -1655,11 +1655,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 4: research.
 
-**Definition.** Let θ be a distance-preserving reflection of a complete connected Riemannian manifold that swaps two halves and fixes their smooth common boundary pointwise. Let C(x,y) be the kernel of (−Δ + m²)⁻¹ with m &gt; 0. Since θ commutes with Δ, the even sum C(x,y) + C(θx,y) and the odd difference C(x,y) − C(θx,y) have the same interior source as C.
+**Definition.** Let θ be a distance-preserving reflection of a complete connected Riemannian manifold that swaps two halves and fixes their smooth common boundary pointwise. Let C(x,y) be the kernel of (−Δ + m²)⁻¹ with m &gt; 0. The even mirror sum is C(x,y) + C(θx,y), and the odd mirror difference is C(x,y) − C(θx,y).
 
-**Problem.** For interior points x ≠ y in one half, the Neumann inverse kernel (zero normal derivative) minus the Dirichlet inverse kernel (zero boundary value) equals 2C(θx,y).
+**Problem.** For interior points x ≠ y in one half, the Neumann inverse kernel minus the Dirichlet inverse kernel equals 2C(θx,y). The Neumann kernel has zero normal derivative at the boundary, and the Dirichlet kernel has zero boundary value.
 
-**How the definition helps.** The even sum has zero normal derivative at the boundary, and the odd difference vanishes there (our own derivation). By uniqueness they are the Neumann and Dirichlet kernels. Subtracting leaves 2C(θx,y).
+**How the definition helps.** Since θ commutes with Δ, the even mirror sum and the odd mirror difference have the same source in the half as C. The even mirror sum has zero normal derivative at the boundary, and the odd mirror difference vanishes there (our own derivation). By uniqueness they are the Neumann and Dirichlet kernels. Subtracting leaves 2C(θx,y).
 
 **nLab:** [Osterwalder-Schrader theorem](https://ncatlab.org/nlab/show/Osterwalder-Schrader+theorem). It says: “Let θ : (x, t) ↦ (x, −t) be the time reflection.”
 
@@ -1673,11 +1673,11 @@
 
 *Rules out counterexamples.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
-**Definition.** For positive-time observables F, G, the reflected pairing is B(F,G) = 𝔼\[conj(F ∘ θ)G\], where θ reverses time. Reflection positivity requires B(F,F) ≥ 0 for every F in the complex vector space of tests, so B is a positive semidefinite inner product.
+**Definition.** For positive-time observables F, G, the reflected pairing is B(F,G) = 𝔼\[conj(F ∘ θ)G\], where θ reverses time. Reflection positivity requires B(F,F) ≥ 0 for every F in the complex vector space of positive-time observables.
 
 **Problem.** With reflection positivity, the reflected pairing defines a Hilbert space after quotienting its zero-norm vectors and completing.
 
-**How the definition helps.** By Cauchy–Schwarz, zero-norm tests are orthogonal to all tests, so quotienting by them gives an inner product and completion gives a Hilbert space (our own proof). Our own counterexample uses covariance cos(t−s), whose reflected diagonal cos(2t) equals −1 at t = π/2. Smooth tests concentrated there keep the negative sign.
+**How the definition helps.** By Cauchy–Schwarz, zero-norm observables are orthogonal to all observables, so they form a subspace (our own proof). The quotient by this subspace has an inner product, and its completion is a Hilbert space. Our own counterexample uses covariance cos(t−s), whose reflected diagonal cos(2t) equals −1 at t = π/2. Observables that average the field near t = π/2 keep the negative sign.
 
 **nLab:** [reflection positivity](https://ncatlab.org/nlab/show/reflection+positivity). It says: “In quantum field theory reflection positivity is the incarnation of unitarity under Wick rotation via a form of the Osterwalder-Schrader theorem.”
 
@@ -1691,11 +1691,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 4: research.
 
-**Definition.** On the flat two-dimensional torus, μ(b) is the centered Gaussian law with covariance (−Δ+b)⁻¹, b &gt; 0. Changing b to a adds −(a − b)/2 times the integral of the squared field to the exponent. Q is the mean-square limit of that integral, truncated at frequency n and centered under μ(b), as n grows.
+**Definition.** On the flat two-dimensional torus, μ(b) is the centered Gaussian law with covariance (−Δ+b)⁻¹, b &gt; 0. Truncate the field at frequency n, integrate its square over the torus, and subtract the mean under μ(b). The integrated Wick square Q is the mean-square limit of these centered integrals as n grows.
 
 **Problem.** For a,b &gt; 0, the density of μ(a) relative to μ(b) is exp(−(a − b)Q/2) divided by its μ(b) mean.
 
-**How the definition helps.** On finitely many modes, the density of μ(a) relative to μ(b) is the normalized exponential of −(a − b)/2 times the integral of the squared field. In our own extension, take p &gt; 1 with b + p(a − b) &gt; 0; Gaussian integration bounds the log p-th moments of the centered weights by C∑(λ+b)⁻². That sum is finite in two dimensions, so uniform integrability gives convergence in mean to the density.
+**How the definition helps.** On finitely many modes, the density of μ(a) relative to μ(b) is the normalized exponential of −(a−b)/2 times the integrated square. In our own extension, take p &gt; 1 with b+p(a−b) &gt; 0. Gaussian integration bounds the log p-th moments of the centered weights by C∑(λ+b)⁻², summed over eigenvalues λ of −Δ. That sum is finite in two dimensions, so uniform integrability gives convergence in mean to the density.
 
 **Paper or page:** [An introduction to singular stochastic PDEs: Allen-Cahn equations, metastability and regularity structures](https://arxiv.org/abs/1901.07420). It says: “For $a&gt;0$, let $\\mu(a)$ be the Gaussian measure with covariance
 $(-\\Delta<sub>N</sub>+a)<sup>-1</sup>$. Then for any $\\mu(a)$-integrable random variable
@@ -1752,7 +1752,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Makes the theorem clean to state or prove.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory). arXiv hep-th, math-ph. Level 4: research.
 
-**Definition.** For a self-dual two-form field on a closed oriented spatial five-manifold M, flux shift operators Uₐ are labelled by degree-three differential cohomology classes a. For flat shifts a, b of odd order, Heisenberg quantization prescribes UₐUᵦUₐ⁻¹Uᵦ⁻¹ = exp(2πi∫<sub>M</sub> a∪b), with the integral in ℝ/ℤ, which sees torsion even at zero curvature.
+**Definition.** For a self-dual two-form field on a closed oriented spatial five-manifold M, flux shift operators Uₐ are labelled by degree-three differential cohomology classes a. For flat shifts a and b of odd order, Heisenberg quantization prescribes UₐUᵦUₐ⁻¹Uᵦ⁻¹ = exp(2πi∫<sub>M</sub> a∪b), with the integral in ℝ/ℤ. This integral sees torsion classes, which have finite order, even at zero curvature.
 
 **Problem.** On the product of the lens space L(3,1) and the two-torus, two flat flux shifts have commutator exp(±2πi/3).
 
@@ -1770,9 +1770,9 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory), 81T70. arXiv hep-th, math-ph. Level 4: research.
 
-**Definition.** Write the quantum master equation for an interaction I in exponential form DE = 0, with E = exp(I/ℏ) and D a linear differential with D² = 0. This equation is linear in E, and a change of pairing acts on E by a linear map R.
+**Definition.** The quantum master equation for an interaction I, in exponential form, is DE = 0. Here E = exp(I/ℏ) is the action exponential, and D is a linear differential with D² = 0. A change of pairing acts on E by a linear map R.
 
-**Problem.** If the change replaces D by D′ and D′R = RD, the transformed exponential solves the new quantum master equation.
+**Problem.** If the change replaces D by D′ and D′R = RD, then RE solves the new quantum master equation D′(RE) = 0.
 
 **How the definition helps.** Linearity makes the transport immediate: D′RE = RDE = 0 (our own proof). The work lies in proving D′R = RD for the actual change of pairing and recovering the transformed interaction.
 
@@ -1806,11 +1806,11 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Rules out counterexamples.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
-**Definition.** Split Laurent series into power series plus a complementary subspace closed under multiplication, and let P project onto that complement along the power series. Because both pieces are closed under multiplication, P satisfies P(x)P(y) = P(P(x)y + xP(y) − xy). A character assigns series to graphs and turns disjoint unions into products.
+**Definition.** A pole space is a subspace of Laurent series that is complementary to the power series and closed under multiplication. Let P project Laurent series onto the pole space along the power series. A character assigns a Laurent series to each graph and turns disjoint unions into products.
 
 **Problem.** Take a character on a connected graded graph Hopf algebra, graded by loop number with only scalars in degree zero. Recursive subtraction using P gives a counterterm that preserves products.
 
-**How the definition helps.** The product identity for P is exactly what the product step of the subtraction recursion needs (our own proof). Our own counterexample uses the complement spanned by z⁻¹+1 and the powers z⁻ᵏ for k ≥ 2, which is not closed under multiplication. A primitive graph valued at z⁻¹ has counterterm −(z⁻¹+1), whose square lies outside that complement, while the counterterm of the disjoint square lies inside.
+**How the definition helps.** Both the pole space and the power series are closed under multiplication, so P(x)P(y) = P(P(x)y + xP(y) − xy). This identity is exactly what the product step of the subtraction recursion needs (our own proof). Our own counterexample uses the complement spanned by z⁻¹+1 and the powers z⁻ᵏ for k ≥ 2, which is not closed under multiplication. A primitive graph valued at z⁻¹ has counterterm −(z⁻¹+1), whose square lies outside that complement, while the counterterm of the disjoint square lies inside.
 
 **nLab:** [Rota-Baxter algebra](https://ncatlab.org/nlab/show/Rota-Baxter+algebra), [renormalization](https://ncatlab.org/nlab/show/renormalization). It says: “P(x) P(y) = P(P(x) y) + P(x P(y)) + λ P(x y)”
 
@@ -1824,7 +1824,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Makes the theorem clean to state or prove.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
-**Definition.** A minimal-subtraction factorization of a Laurent-series character φ of the connected graded Connes–Kreimer graph Hopf algebra is φ = C⁻¹ ⋆ R, with characters C and R. On positive degrees, C takes strict pole parts and R takes power series, so R can be evaluated at zero.
+**Definition.** A character of the connected graded Connes–Kreimer graph Hopf algebra assigns a Laurent series to each graph and turns disjoint unions into products. A minimal-subtraction factorization of a character φ is φ = C⁻¹ ⋆ R, with characters C and R and ⋆ the convolution product. On graphs of positive degree, C takes values in strict pole parts and R takes values in power series.
 
 **Problem.** Each character has a unique such factorization. In minimal subtraction, which removes pole terms, evaluating R at zero gives the renormalized character.
 
@@ -1842,7 +1842,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Makes the theorem clean to state or prove.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
-**Definition.** Use the Connes–Kreimer space of graphs that stay connected after cutting any one internal edge. There x ⊳ y sums over all insertions of y into x at sites with matching external edge types. It is right pre-Lie: the defect (x ⊳ y) ⊳ z − x ⊳ (y ⊳ z) is symmetric in y and z.
+**Definition.** Take the span of the graphs that stay connected after cutting any one internal edge. Graph insertion x ⊳ y sums over all insertions of y into x at sites with matching external edge types. The product ⊳ is right pre-Lie if the defect (x⊳y)⊳z − x⊳(y⊳z) is symmetric in y and z.
 
 **Problem.** Graph insertion satisfies the right pre-Lie identity. Consequently the bracket \[x,y\] = x ⊳ y − y ⊳ x satisfies the Jacobi identity.
 
@@ -1878,11 +1878,11 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
-**Definition.** A graded Hopf ideal I of a connected graded graph Hopf algebra H is a graded ideal for which the coproduct, counit and antipode descend to H/I. So a character, a linear map preserving products and sending one to one, that kills I is a character of H/I.
+**Definition.** Let H be a connected graded graph Hopf algebra. A graded Hopf ideal I of H is a graded ideal for which the coproduct, counit and antipode descend to H/I. A character is a linear map from H to Laurent series that preserves products and sends one to one.
 
-**Problem.** If a Laurent-series character kills I, both factors in its minimal-subtraction factorization kill I. This applies to the Slavnov–Taylor relations expressing gauge symmetry when they generate such an ideal.
+**Problem.** If a character kills I, both factors of its minimal-subtraction factorization, a counterterm character and a renormalized character, kill I. This applies to the Slavnov–Taylor relations expressing gauge symmetry when they generate such an ideal.
 
-**How the definition helps.** Factor the induced character on H/I and compose both factors with the quotient map (our own proof). By uniqueness these are the factors on H, and they kill I. Van Suijlekom proves the Hopf ideal property for the gauge identities in his setting.
+**How the definition helps.** A character that kills I is a character of H/I, which is again a connected graded Hopf algebra. Factor the induced character on H/I and compose both factors with the quotient map (our own proof). By uniqueness these are the factors on H, and they kill I. Van Suijlekom proves the Hopf ideal property for the gauge identities in his setting.
 
 **nLab:** [renormalization](https://ncatlab.org/nlab/show/renormalization). It says: “the relations between amplitudes to be preserved under renormalization must define a Hopf ideal in the Hopf algebra of graphs.”
 
@@ -1950,7 +1950,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Rules out counterexamples.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
-**Definition.** A normalized Birkhoff factorization of a loop Φ of graph characters on a circle writes Φ = C⁻¹ ⋆ R under convolution. As characters, R extends holomorphically over the closed inside and C over the closed outside, including infinity, where C must equal the identity character.
+**Definition.** A graph character assigns a complex number to each Feynman graph, multiplicatively on disjoint unions. A normalized Birkhoff factorization of a loop Φ of graph characters on a circle writes Φ = C⁻¹ ⋆ R under convolution. As characters, R extends holomorphically over the closed inside and C over the closed outside, including infinity, where C must equal the identity character.
 
 **Problem.** Whenever such a factorization exists, it is unique. Without normalization, multiplying both factors on the left by the same constant character preserves Φ.
 
@@ -1968,9 +1968,9 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
-**Definition.** Let S assign a formal scattering operator to each local interaction, one depending on fields and their derivatives at a point. Scaling spacetime by λ, with masses and inputs transformed to match, gives the prescription λ·S. Then Z(λ) is the unique local change of interaction with λ·S = S ∘ Z(λ).
+**Definition.** A renormalization prescription S assigns a formal scattering operator to each local interaction, one depending on fields and their derivatives at a point. Scaling spacetime by λ, with masses and inputs transformed to match, gives the prescription λ·S. The running coupling map Z(λ) is the unique local change of interaction with λ·S = S ∘ Z(λ).
 
-**Problem.** Suppose positive scales act on the allowed prescriptions and their changes by conjugation. Then Z(λμ) = Z(λ) ∘ (λ·Z(μ)).
+**Problem.** Suppose positive scales act on the allowed prescriptions and their changes by conjugation. Then the running coupling map satisfies the cocycle identity Z(λμ) = Z(λ) ∘ (λ·Z(μ)).
 
 **How the definition helps.** Apply λ to μ·S = S ∘ Z(μ) and substitute λ·S = S ∘ Z(λ) (our own derivation). This gives (λμ)·S = S ∘ Z(λ) ∘ (λ·Z(μ)), so uniqueness gives the identity. The main renormalization theorem supplies existence and uniqueness of Z.
 
@@ -2004,7 +2004,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Rules out counterexamples. Confidence: medium.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory), 81T05. arXiv math-ph. Level 4: research.
 
-**Definition.** An adiabatic switching function g is a smooth compactly supported function on spacetime that multiplies the interaction density, so the interaction is switched off far away. For a bounded region, take g equal to 1 on a neighborhood of the region’s causal closure, so the interaction is fully on wherever the region can be influenced.
+**Definition.** An adiabatic switching function g is a smooth compactly supported function on spacetime that multiplies the interaction density. Compact support switches the interaction off far away. For a bounded region, take g equal to 1 near its causal closure, so the interaction is fully on wherever the region can be influenced.
 
 **Problem.** The interacting observables of a bounded region can be computed with any switching function g equal to 1 near the causal closure of that region. Changing g away from the region gives an isomorphic algebra, so no limit g → 1 is needed.
 
@@ -2025,7 +2025,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Definition.** A right torsor for a group G is a nonempty set X with a right G-action in which each point reaches each other point by exactly one group element. That is, for all x and y in X, exactly one g in G satisfies x·g = y.
 
-**Problem.** S-matrix schemes that satisfy field independence exist, and a unique vertex redefinition relates any two of them. So they form a torsor over the Stückelberg–Petermann renormalization group of vertex redefinitions.
+**Problem.** Take the S-matrix schemes, the choices of renormalized scattering operator, that satisfy field independence. They form a right torsor for the Stückelberg–Petermann renormalization group of vertex redefinitions, which add higher-order point interactions to the interaction.
 
 **How the definition helps.** The main theorem says that schemes exist and that any two differ by a unique vertex redefinition, which is exactly the torsor condition. In our own explanation, the Epstein–Glaser construction gives existence, and the main theorem gives the unique Stückelberg–Petermann redefinition between two schemes.
 
@@ -2043,7 +2043,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition. Confidence: medium.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
-**Definition.** Let A be the convolution inverse of a minimal-subtraction counterterm character in the regulator z, and let θ(t) multiply each value on loop degree n by exp(tzn). The running F(t) is A⁻¹ ⋆ θ(t)A evaluated at z = 0, whenever every graph value is regular there.
+**Definition.** Let A be the convolution inverse of a minimal-subtraction counterterm character, whose graph values have only negative powers of the regulator z. Let θ(t) multiply each value on a graph of loop number n by exp(tzn). The running F(t) is A⁻¹ ⋆ θ(t)A evaluated at z = 0, whenever every graph value is regular there.
 
 **Problem.** If these values exist for every real t, then F(t+s) = F(t) ⋆ F(s). On each graph of loop number n, the derivative at t = 0 equals n times the coefficient of z⁻¹ in A.
 
@@ -2061,11 +2061,11 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
-**Definition.** Take the smooth compactly supported tests on ℝᵈ whose derivatives through order r vanish at zero, so they are flat at the origin to order r. Project onto them by subtracting from each test its degree-r Taylor polynomial at zero times a fixed smooth compactly supported cutoff equal to one near zero.
+**Definition.** A smooth compactly supported test function on ℝᵈ is flat to order r if its derivatives of order at most r vanish at zero. The scaling degree of a distribution u is the infimum of the s for which λˢu(λ·) tends to zero as λ decreases to zero.
 
-**Problem.** Two extensions of the same distribution across zero agree on these tests if both have scaling degree at most d + r. Scaling degree is the infimum of s such that λˢu(λ·) tends to zero as λ decreases to zero.
+**Problem.** Let two extensions of one distribution from ℝᵈ ∖ {0} to ℝᵈ both have scaling degree at most d + r. Then they agree on every test function that is flat to order r.
 
-**How the definition helps.** In our own words, two such extensions differ by a distribution supported at zero, which is a finite sum of derivatives of the delta distribution. The scaling bound limits their orders to r. Each such term reads a derivative of order at most r of the test at zero, and these vanish on the chosen tests.
+**How the definition helps.** In our own words, two such extensions differ by a distribution supported at zero, which is a finite sum of derivatives of the delta distribution. The scaling bound limits their orders to r. Each such term reads a derivative of order at most r of the test function at zero, which vanishes for a flat test function.
 
 **nLab:** [differential renormalization](https://ncatlab.org/nlab/show/differential+renormalization), [A first idea of quantum field theory -- Renormalization](https://ncatlab.org/nlab/show/A+first+idea+of+quantum+field+theory+--+Renormalization). It says: “Restricted to the image of this projector the relevant time-ordered product Tₖ has a unique extension to the origin”
 
@@ -2097,11 +2097,11 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition.* MSC 81T18 (Feynman diagrams), 14C30. arXiv hep-th, math.NT. Level 4: research.
 
-**Definition.** Fix the affine relative cohomology of a graph G and the Betti class σ of integration over the simplex. The affine motivic period space is spanned by all motivic periods with this fixed σ and any de Rham class in this cohomology, not only the graph’s own integrand.
+**Definition.** A motivic period formally records the integral of a de Rham class ω over a Betti class σ of one cohomology space. For a graph G, fix its affine relative cohomology and the Betti class σ of integration over the simplex. The affine motivic period space of G is spanned by the motivic periods with this σ and any de Rham class of this cohomology.
 
 **Problem.** Consider a scalar graph with logarithmic overall divergence and no divergent proper subgraph. The motivic Galois coaction sends its affine motivic period space into de Rham periods tensored with that same space.
 
-**How the definition helps.** The coaction expands in a basis of de Rham classes and keeps σ fixed, so every new term has frame σ and lies in the space (our own explanation). A space spanned only by the original integrand need not contain these terms. The affine construction gives the geometric meaning of the extra periods.
+**How the definition helps.** The coaction expands in a basis of de Rham classes and keeps σ fixed, so every new term has frame σ and lies in the space (our own explanation). A space spanned only by the original integrand need not contain these terms.
 
 **Paper or page:** [An Introduction to Motivic Feynman Integrals](https://arxiv.org/abs/2009.00426v2). It says: “The Galois group acts on 𝒫ₐᵐ(G), that is Δ(𝒫ₐᵐ(G)) ⊆ 𝒫ᵈᴿ ⊗ 𝒫ₐᵐ(G).”
 
@@ -2116,9 +2116,9 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 14C30. arXiv hep-th, math.NT. Level 4: research.
 
-**Definition.** A relative period of a pair (X,D) pairs a relative de Rham class with a relative homology class, represented by a chain whose boundary lies in D. For the graph blow-up, X removes the strict transform of the graph hypersurface, where the integrand has poles, and D is the rest of the coordinate boundary, exceptional divisors included.
+**Definition.** A relative period of a pair (X,D) integrates a relative de Rham class over a chain in X whose boundary lies in D. For the graph blow-up, X is the blown-up space minus the strict transform of the graph hypersurface, where the integrand has poles. D is the rest of the coordinate boundary, exceptional divisors included.
 
-**Problem.** Let a graph have twice as many edges as independent cycles, and let every nonempty proper edge subset have more edges than twice its cycle count. Then its projective Feynman integral equals the relative period of the lifted integrand and the lifted simplex.
+**Problem.** Let a graph have twice as many edges as independent cycles, while each nonempty proper edge subset has more edges than twice its cycle count. Then its projective Feynman integral equals the relative period of the lifted integrand and the lifted simplex.
 
 **How the definition helps.** Rella’s blow-up theorem keeps the lifted simplex away from the transformed pole set, so its boundary lies in D. It also rules out poles of the lifted form along the new divisors. Changing variables on the simplex interior then identifies the two integrals (our own argument).
 
@@ -2137,11 +2137,11 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 05C31. arXiv hep-th, math.CO. Level 4: research.
 
-**Definition.** Fix a prime p and a graph H with at least three vertices. Its c₂ invariant at p is the number of affine zeros of its Kirchhoff polynomial over the field with p elements, divided by p² and reduced modulo p.
+**Definition.** The Kirchhoff polynomial of a graph sums, over spanning trees, the product of the edge variables outside the tree. For a prime p and a graph with at least three vertices, count its affine zeros over the field with p elements. The c₂ invariant at p is this count divided by p², reduced modulo p.
 
-**Problem.** Let G be a connected loopless four-regular graph with at least six vertices, and let p be prime. Then c₂(G ∖ v) is the same modulo p for every vertex v of G.
+**Problem.** Let G be a connected loopless four-regular graph with at least six vertices, and let p be prime. Then the c₂ invariant at p of G ∖ v is the same for every vertex v of G.
 
-**How the definition helps.** All vertex deletions of G have the same completion, G itself, and so share one Martin invariant (our own explanation). Panzer and Yeats relate the c₂ residue of each deletion to that invariant after replacing every edge by p−1 parallel copies. Their theorem therefore gives the same residue for every deletion.
+**How the definition helps.** The Martin invariant is a number attached to a regular graph as a whole, with no vertex chosen (our own explanation). Panzer and Yeats express the c₂ invariant at p of each deletion through the Martin invariant of a multigraph built from G alone. That multigraph replaces every edge of G by p − 1 parallel copies. So every deletion gives the same value modulo p.
 
 **Paper or page:** [Feynman symmetries of the Martin and c₂ invariants of regular graphs](https://arxiv.org/abs/2304.05299v2), [Feynman symmetries of the Martin and c₂ invariants of regular graphs](https://arxiv.org/abs/2304.05299v2), [Feynman symmetries of the Martin and c₂ invariants of regular graphs](https://arxiv.org/abs/2304.05299v2). It says: “For all primes p and any two vertices v,w of a 4-regular graph G, we have c₂⁽ᵖ⁾(G ∖ v) ≡ c₂⁽ᵖ⁾(G ∖ w) mod p.”
 
@@ -2155,9 +2155,9 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 81Q30. arXiv hep-th, math-ph. Level 4: research.
 
-**Definition.** A primitive φ⁴ graph is connected, massless and four-dimensional, with four external ends and twice as many internal edges as independent cycles. Every nonempty proper internal edge subset has more edges than twice its cycle count. Its completion joins the four external ends at one new vertex, so no vertex is marked.
+**Definition.** A primitive φ⁴ graph is a connected graph in which every vertex has degree four, counting four external ends in total. Every nonempty proper subset of its internal edges has more edges than twice its cycle count. Its completion joins the four external ends at one new vertex, so no vertex is marked.
 
-**Problem.** Deleting any vertex of the completion of a primitive φ⁴ graph gives a primitive φ⁴ graph. All these deletions have the same period.
+**Problem.** Deleting any vertex of the completion of a primitive φ⁴ graph gives a primitive φ⁴ graph. All these deletions have the same period, the number given by the graph's scale-free Feynman integral.
 
 **How the definition helps.** Completion forgets which vertex was added, so it turns a family of period identities into one statement about an unmarked graph. Inversion of position coordinates changes which vertex lies at infinity (our own explanation). The completion theorem proves that this change preserves the integral.
 
@@ -2194,9 +2194,9 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Definition.** A polynomial p is completely nonvanishing on positive inputs if p and each of its face polynomials have no zero there. A face polynomial keeps only the terms whose exponents lie on one nonempty face of the Newton polytope, the convex hull of the exponents. These are the terms that dominate near a boundary (our own gloss).
 
-**Problem.** For such a denominator there is a constant C &gt; 0 with \|p(x)\| ≥ C M(x) at every positive input. Here M is the largest value of a monomial appearing in p after its coefficient is removed.
+**Problem.** If p is completely nonvanishing on positive inputs, some constant C &gt; 0 gives \|p(x)\| ≥ C M(x) at every positive input. Here M is the largest value of a monomial appearing in p after its coefficient is removed.
 
-**How the definition helps.** Near each boundary direction the dominant terms of p form a face polynomial, so a zero of it would let p fall far below its largest monomial (our own words). Borinsky proves the resulting uniform lower bound. Our own example 1 + (x − y)² is positive, but its top face (x − y)² vanishes on x = y, where p stays 1 while M grows quadratically.
+**How the definition helps.** Near each boundary direction the dominant terms of p form a face polynomial, so a zero of it would let p fall far below its largest monomial (our own words). Borinsky proves the resulting uniform lower bound. Our own example 1 + (x − y)² is positive, but its top face polynomial (x − y)² vanishes on x = y. There p stays 1 while M grows quadratically.
 
 **Paper or page:** [Tropical Monte Carlo quadrature for Feynman integrals](https://arxiv.org/abs/2008.12310v2). It says: “If $p \\in \\mathbb{C} \[x<sub>1</sub>, \\ldots , x<sub>n</sub>\]$ is completely non-vanishing on $\\mathbb{R} <sup>n</sup><sub>&gt;0</sub>$, then there is a constant $C&gt;0$ such that”
 
@@ -2283,7 +2283,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 81Q30. arXiv hep-th, math-ph. Level 4: research.
 
-**Definition.** For each edge set S of a diagram G in dimension D, let ω(S) be the sum of its propagator exponents minus D/2 times its cycle count. The corrected power of S is ω(S), except when S contains every massive edge and one component of S carries every nonzero momentum insertion; then it is ω(S) − ω(G).
+**Definition.** For an edge set S of a diagram G, let ω(S) be the sum of its propagator exponents minus D/2 times its cycle count. Here D is the dimension, and the corrected power of S is ω(S) in general. It is ω(S) − ω(G) when S contains every massive edge and one component of S carries every nonzero momentum insertion.
 
 **Problem.** Take a connected scalar diagram with positive real propagator exponents, nonzero second Symanzik polynomial, and Euclidean momenta with no proper nonempty subset of nonzero ones summing to zero. Its projective parameter integral converges if every nonempty proper edge set has positive corrected power.
 
@@ -2301,11 +2301,11 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 4: research.
 
-**Definition.** The first Symanzik polynomial Ψ of a finite connected graph sums, over all spanning trees, the product of the edge variables outside the tree. A spanning tree omits at least as many edges of a connected subgraph γ as γ has independent cycles (our own remark).
+**Definition.** The first Symanzik polynomial Ψ of a finite connected graph G sums, over all spanning trees, the product of the edge variables outside the tree. For a connected subgraph γ, the quotient G/γ contracts γ to one vertex and discards its edges.
 
-**Problem.** Scale every edge variable of a connected subgraph γ by t. The lowest power of t in Ψ is the number of independent cycles in γ. Its coefficient is Ψ(γ)Ψ(G/γ), where G/γ contracts γ to one vertex and discards its edges.
+**Problem.** Scale every edge variable of a connected subgraph γ of G by t. Then the lowest power of t in Ψ is the number of independent cycles of γ, and its coefficient is Ψ(γ)Ψ(G/γ).
 
-**How the definition helps.** The power of t in a tree’s monomial counts the edges of γ outside the tree (our own proof). It equals the cycle count of γ exactly when the tree restricts to a spanning tree of γ, and such trees are pairs of spanning trees of γ and G/γ. Their monomials multiply to give Ψ(γ)Ψ(G/γ).
+**How the definition helps.** The power of t in a tree's monomial counts the edges of γ outside the tree (our own proof). A spanning tree omits at least as many edges of γ as γ has independent cycles (our own remark). Equality holds exactly when the tree restricts to a spanning tree of γ, and such trees are pairs of spanning trees of γ and G/γ. Their monomials multiply to give Ψ(γ)Ψ(G/γ).
 
 **Paper or page:** [Tropical Monte Carlo quadrature for Feynman integrals](https://arxiv.org/abs/2008.12310v2). It says: “z<sub>\\Psi \_G</sub>(\\gamma ) &amp;= \\ell (\\gamma )”
 
@@ -2322,9 +2322,9 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Definition.** A completed primitive graph is a four-regular graph whose vertex deletions are primitive φ⁴ graphs. Such a deletion has edge count twice its cycle count, and every nonempty proper edge subset has more edges than twice its cycle count. Its period is the scale-free integral of any vertex deletion.
 
-**Problem.** Suppose removing three vertices disconnects a completed primitive graph. Split it into two graphs that each keep those three vertices and gain the triangle on them; the original period is the product of their periods.
+**Problem.** Suppose removing three vertices splits a completed primitive graph into two sides, and give each side those three vertices with a triangle on them. Then the period of the original graph is the product of the periods of the two new graphs.
 
-**How the definition helps.** Fix the three shared positions at zero, a unit vector and infinity; the remaining variables on each side then integrate independently (our own explanation). Adding the triangle makes each side a completed graph whose period is that factor. The cited theorem proves the decomposition and the factorization.
+**How the definition helps.** Fix the three shared positions at zero, a unit vector and infinity, and the remaining variables on each side integrate independently (our own explanation). Adding the triangle makes each side a completed graph whose period is that factor. The cited theorem proves the decomposition and the factorization.
 
 **Paper or page:** [The Galois coaction on φ⁴ periods](https://arxiv.org/abs/1603.04289v2). It says: “Its period is the product”
 
@@ -2339,7 +2339,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition. Confidence: medium.* MSC 81T18 (Feynman diagrams), 05C31. arXiv hep-th, math-ph. Level 4: research.
 
-**Definition.** The second Symanzik polynomial of a massless diagram sums over spanning two-forests, the spanning forests with exactly two trees. Each term is the product of the weights outside the forest times the squared Euclidean norm of the total external momentum in one tree.
+**Definition.** The second Symanzik polynomial of a massless diagram sums over spanning two-forests, the spanning forests with exactly two trees. Each term is the product of the weights outside the forest times the squared Euclidean norm of the total external momentum in one tree. The first Symanzik polynomial sums, over spanning trees, the product of the weights outside the tree.
 
 **Problem.** Let a connected massless diagram have external momenta p and −p at two distinct vertices and zero elsewhere. Then its second Symanzik polynomial equals ‖p‖² times the first Symanzik polynomial of the graph with those two vertices identified.
 
@@ -2357,9 +2357,9 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 11M32. arXiv hep-th, math.NT. Level 4: research.
 
-**Definition.** Write a cyclotomic motivic period of level six as a sum of words in the f-alphabet, with coefficients involving powers of 2πi. The coaction cuts each word at every position into a prefix and a suffix, so the final letter appears as a coaction component.
+**Definition.** The f-alphabet representation writes a cyclotomic motivic period of level six as a sum of words in fixed letters, with coefficients involving powers of 2πi. Such periods are formal versions of numbers built from polylogarithms at sixth roots of unity (our own). In this representation the coaction cuts each word at every position into a prefix and a suffix.
 
-**Problem.** Consider a primitive massless φ⁴ period, the scale-free integral of a four-valent graph with no divergent proper subgraph. If its motivic period belongs to the level-six algebra, no word ends in the weight-two letter f₂⁶.
+**Problem.** Consider a primitive massless φ⁴ period, the scale-free integral of a four-valent graph with no divergent proper subgraph. If its motivic period belongs to the level-six algebra, no word of its f-alphabet representation ends in the weight-two letter f₂⁶.
 
 **How the definition helps.** Cutting just before the last letter makes that letter a coaction component, so a forbidden component forbids the letter (our own explanation). The small graphs theorem excludes the weight-two dilogarithm represented by f₂⁶ from these components.
 
@@ -2376,9 +2376,9 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Makes the theorem clean to state or prove.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research.
 
-**Definition.** Consider an open isometric embedding between time-oriented, globally hyperbolic spacetimes without boundary that preserves time orientation. Require its image to be causally convex: every causal curve joining two image points stays inside the image.
+**Definition.** A causal embedding is an isometric embedding between time-oriented, globally hyperbolic spacetimes without boundary that preserves time orientation and has open, causally convex image. Causally convex means that every causal curve joining two image points stays inside the image.
 
-**Problem.** Fix a real Klein–Gordon field with the same mass and curvature coupling on both spacetimes. Pulling a Hadamard two-point function back along the embedding gives a Hadamard two-point function on the smaller spacetime.
+**Problem.** Fix a real Klein–Gordon field with the same mass and curvature coupling on both spacetimes of a causal embedding. Pulling back a Hadamard two-point function gives a Hadamard two-point function, one whose singular directions are light-ray pairs, future-directed first.
 
 **How the definition helps.** The Hadamard condition pairs singular directions along light rays, and causal convexity keeps those rays inside the image, so restriction keeps the condition (our own argument). Restriction to an open set keeps exactly the singular directions there. Extending tests by zero preserves positivity, and uniqueness of advanced and retarded solutions identifies the commutator.
 
@@ -2397,7 +2397,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Definition.** The Wick square of a free real scalar field subtracts the Hadamard parametrix, built only from the local geometry, from the point-split field product. It then takes the diagonal value, with the subtraction length and finite local curvature terms fixed once for all spacetimes.
 
-**Problem.** Consider globally hyperbolic four-dimensional spacetimes with the same mass and curvature coupling. The Wick square commutes with orientation- and time-orientation-preserving isometric embeddings with causally convex image.
+**Problem.** Consider globally hyperbolic four-dimensional spacetimes with the same mass and curvature coupling. The Wick square commutes with orientation- and time-orientation-preserving isometric embeddings with causally convex image, which contains every causal curve between its points.
 
 **How the definition helps.** Isometric embeddings preserve the local metric, so the geometric subtraction agrees at corresponding points (our own explanation). The analytic work is the construction of the parametrix and of the diagonal value. Subtracting a state’s two-point function instead can fail: shifting the flat vacuum by a classical solution adds its square, which can vary under translations.
 
@@ -2431,7 +2431,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Makes the theorem clean to state or prove.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research.
 
-**Definition.** A centered quasifree state has vanishing odd correlations, and each even correlation is a sum over pairings of its arguments, with one two-point function per pair in order. It is Hadamard when the singular directions of the two-point function are light-ray pairs, future-directed first and reversed second.
+**Definition.** A centered quasifree state has vanishing odd correlations. Each even correlation is a sum over pairings of its arguments, with one two-point function per pair in order. The state is Hadamard when the singular directions of its two-point function are light-ray pairs, future-directed first and reversed second.
 
 **Problem.** For a free real Klein–Gordon field on a globally hyperbolic spacetime without boundary, every centered quasifree Hadamard state satisfies the microlocal spectrum condition. This condition bounds singular directions at all orders by sums of directed momenta carried by graph edges between arguments.
 
@@ -2449,7 +2449,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Rules out counterexamples.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research.
 
-**Definition.** Test the source-free Maxwell field on an oriented, time-oriented, globally hyperbolic four-dimensional spacetime with compactly supported smooth two-forms, modulo sums dα + δβ of compactly supported forms. The reduced space further removes the radical, the classes whose skew pairing with every test class is zero.
+**Definition.** The test classes of the source-free Maxwell field are the compactly supported smooth two-forms modulo sums dα + δβ of compactly supported forms. The spacetime is oriented, time-oriented, globally hyperbolic and four-dimensional. The reduced space is the quotient of the test classes by the radical, the classes whose skew pairing with every test class is zero.
 
 **Problem.** Consider orientation- and time-orientation-preserving isometric embeddings with open, causally convex image, so causal curves between image points stay inside. The reduced Maxwell theory assigns injective maps to these embeddings, both for classical test classes and for their quantized field algebras.
 
@@ -2467,7 +2467,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research.
 
-**Definition.** Fix a slicing of spacetime by spacelike hypersurfaces, with unit normal covector n, for a Lorentzian metric g with negative time direction. Rotating the lapse, the factor converting coordinate time to normal proper time, by an angle θ gives the complex metric g + (1 − exp(−2iθ)) n ⊗ n, built from tensors only.
+**Definition.** Fix a slicing of spacetime by spacelike hypersurfaces, with unit normal covector n, for a Lorentzian metric g with negative time direction. The lapse is the factor that converts coordinate time to proper time along the normal. The lapse rotation by an angle θ is the complex metric g + (1 − exp(−2iθ)) n ⊗ n.
 
 **Problem.** For a fixed slicing, lapse rotation commutes with coordinate changes when they also transform the normal covector. It need not agree with a new rotation based on another slicing.
 
@@ -2487,7 +2487,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Definition.** Consider a theory that assigns an algebra of observables to each spacetime and a map to each causal inclusion. The time slice axiom makes the inclusion map invertible whenever the smaller region contains a Cauchy surface of the larger. A Cauchy surface meets every inextendible causal path exactly once.
 
-**Problem.** A compactly supported change of the metric that preserves global hyperbolicity gives an automorphism of the original observable algebra. Global hyperbolicity ensures the spacetime admits a surface for complete initial data.
+**Problem.** Let a theory on globally hyperbolic spacetimes, those with a Cauchy surface, satisfy the time slice axiom. Then each compactly supported metric change that keeps the spacetime globally hyperbolic gives an automorphism of the original observable algebra.
 
 **How the definition helps.** An unchanged past region and an unchanged future region each contain Cauchy surfaces for both metrics, so their inclusion maps are invertible (our own construction). Passing from the old algebra to the new one through the past region, and back through the future region, gives the automorphism.
 
@@ -2503,11 +2503,11 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition. Confidence: medium.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 81T40. arXiv hep-th, math-ph. Level 4: research.
 
-**Definition.** A relative Wess–Zumino field is a gerbe with connection on the target, with curvature three-form H, together with a trivialization over the brane, the submanifold where surface boundaries may lie. The trivialization gives a two-form B on the brane with dB equal to the restriction of H.
+**Definition.** A gerbe with connection is the analogue of a line bundle with connection that gives phases to closed surfaces, with curvature a three-form H. A relative Wess–Zumino field is such a gerbe on the target with a trivialization over the brane, the submanifold where surface boundaries may lie. The trivialization gives a two-form B on the brane with dB equal to the restriction of H.
 
-**Problem.** Each compact oriented surface map whose boundary lies in the chosen submanifold has a scalar phase. On relative boundaries the phase in ℝ/ℤ integrates H over the filling and subtracts the integral of B over its cap.
+**Problem.** A relative Wess–Zumino field gives a scalar phase to each map of a compact oriented surface that sends the boundary into the brane. When the surface and a cap D in the brane bound a filling C, the phase in ℝ/ℤ is ∫<sub>C</sub> H − ∫<sub>D</sub> B.
 
-**How the definition helps.** The trivialization turns the gerbe’s boundary line into plain numbers, so a surface with boundary on the brane gets a scalar phase. By relative Stokes, with filling C and cap D, the phase is the integral of H over C minus the integral of B over D, modulo integers (our own derivation).
+**How the definition helps.** The trivialization turns the gerbe's boundary line into plain numbers, so a surface with boundary on the brane gets a scalar phase. The filling formula follows from the relative Stokes theorem, since dB is the restriction of H (our own derivation).
 
 **nLab:** [Wess-Zumino-Witten model](https://ncatlab.org/nlab/show/Wess-Zumino-Witten+model). It says: “their existence corresponds to a trivialization of the underlying BU(1)-principal 2-bundle (U(1)-bundle gerbe) of the restriction of the B-field to the brane.”
 
@@ -2522,7 +2522,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 19L50. arXiv hep-th, math.KT. Level 4: research.
 
-**Definition.** Fix a twisted differential K-character χ, the Ramond–Ramond field in this model, on the given spacetime. It assigns a value χ(z) in ℝ/ℤ to every geometric K-cycle z compatible with the twist, and the Wess–Zumino phase of z is exp(2πiχ(z)).
+**Definition.** A twisted differential K-character χ on a spacetime assigns a value χ(z) in ℝ/ℤ to every geometric K-cycle z compatible with the twist. A geometric K-cycle is a compact manifold with a vector bundle and a map to spacetime, which is how a brane is modelled. The character models the Ramond–Ramond field, and the Wess–Zumino phase of z is exp(2πiχ(z)).
 
 **Problem.** In the twisted K-character model on compact simply connected spacetime, a Ramond–Ramond field assigns a Wess–Zumino phase to every compatible brane cycle. This phase exists even for a field with nonzero topological class.
 
@@ -2577,11 +2577,11 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition. Confidence: medium.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 53C08. arXiv hep-th. Level 4: research.
 
-**Definition.** In a geometric T-duality correspondence, let ρ be the two-form on the fiber product of the torus bundles built from their two connections. The gerbe isomorphism identifies the first pulled-back gerbe with the second one, with curving shifted by ρ.
+**Definition.** A geometric T-duality correspondence includes two torus bundles with connection, a gerbe with connection on each, and a gerbe isomorphism on their fiber product. The isomorphism identifies the first pulled-back gerbe with the second one, with curving shifted by ρ. Here ρ is the two-form on the fiber product built from the two connections, and a curving is the two-form part of a gerbe connection.
 
-**Problem.** On the fiber product, the first pulled-back curvature minus the second equals the exterior derivative dρ.
+**Problem.** In a geometric T-duality correspondence, the pulled-back curvature three-form of the first gerbe minus that of the second equals dρ on the fiber product.
 
-**How the definition helps.** Taking curvature turns the shift by ρ into addition of dρ, so the isomorphism gives the flux equation at once (our own). A description by local fields would instead need a check of their transformation rules (our own).
+**How the definition helps.** Isomorphic gerbes with connection have equal curvature, and shifting the curving by ρ adds dρ, so the isomorphism gives the flux equation (our own). A description by local fields would instead need a check of their transformation rules (our own).
 
 **Paper or page:** [Geometric T-duality: Buscher rules in general topology](https://arxiv.org/abs/2207.11799). It says: “is a T-duality correspondence with H-flux.”
 
@@ -2649,7 +2649,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 53C08, 57R18. arXiv hep-th. Level 4: research.
 
-**Definition.** For the orbifold point with finite symmetry group G, the spaces of n composable arrows are the discrete sets Gⁿ, so all positive-degree forms on them vanish. A gerbe cocycle there is a circle-valued function ω on G² with ω(a,b)ω(ab,c) = ω(b,c)ω(a,bc) for all a, b, c in G.
+**Definition.** The orbifold point with finite symmetry group G is a single point on which G acts. Its spaces of n composable arrows are the finite sets Gⁿ, which carry no differential forms of positive degree. A gerbe cocycle there is a circle-valued function ω on G² with ω(a,b)ω(ab,c) = ω(b,c)ω(a,bc) for all a, b, c in G.
 
 **Problem.** Gerbes with connection on this orbifold point are all flat. Their classes form H²(G,U(1)), the group of circle-valued two-cocycles modulo coboundaries.
 
@@ -2669,7 +2669,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Definition.** Given a connection on a principal torus bundle, a split invariant metric makes horizontal and vertical vectors orthogonal. It is a pulled-back base metric on horizontal vectors and a smoothly varying inner product on the torus Lie algebra on vertical vectors.
 
-**Problem.** Every differential T-duality correspondence between principal torus bundles admits invariant metrics that make it a geometric T-duality correspondence with the original connections.
+**Problem.** Every differential T-duality correspondence between principal torus bundles admits invariant metrics that make it a geometric T-duality correspondence with the original connections. A differential correspondence carries connections and gerbe data, and a geometric one also carries invariant metrics that induce those connections.
 
 **How the definition helps.** In split form, the metric conditions for geometric T-duality become a shared base metric and mutually dual fiber inner products (our own). Choosing these keeps both given connections and the original matching of twists (our own). The classification of invariant metrics justifies passing to the split form (our own).
 
@@ -2685,9 +2685,9 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B69. arXiv math.QA, math-ph. Level 4: research.
 
-**Definition.** Let A, B and C be simple modules. The fusion coefficient N(A,B,C) is the dimension of the space of conformal blocks on the sphere with A at 0, B at 1, and the graded dual of C at ∞. A conformal block is a functional on the tensor product that kills the action of every global meromorphic field regular away from the marks.
+**Definition.** For simple modules A, B and C, put A at 0, B at 1 and the graded dual of C at ∞ on the sphere. The fusion coefficient N(A,B,C) is the dimension of the space of conformal blocks for these marks. A conformal block is a functional on the tensor product that kills the action of every global meromorphic field regular away from the marks.
 
-**Problem.** Let V be a simple complex vertex operator algebra of CFT type (ℕ-graded, weight zero one-dimensional) and C₂-cofinite (mode −2 products have finite codimension). If V has an invariant nondegenerate pairing and its modules graded compatibly by ℕ are semisimple, the product on simple labels with coefficients N(A,B,C) is associative.
+**Problem.** Let V be a simple complex vertex operator algebra of CFT type (ℕ-graded, weight zero one-dimensional) and C₂-cofinite (mode −2 products have finite codimension). If V has an invariant nondegenerate pairing and its modules graded compatibly by ℕ are semisimple, the fusion product A·B = ∑ N(A,B,C)·C is associative.
 
 **How the definition helps.** Both bracketings compute the rank of the same bundle of four-point blocks on the sphere (our own explanation). At each of the two nodal degenerations, factorization writes that rank as a sum over intermediate simple labels of products of three-point dimensions. The vector bundle theorem makes the rank constant over the connected family, including both limits.
 
@@ -2705,7 +2705,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Definition.** For a group H acting on a target M, an equivariant Wess–Zumino field is a degree-three differential cohomology class on the differential quotient stack. On a manifold, the fields of this stack are principal H-bundles with connection plus sections of the associated M-bundle. Pulling back along such a field gives a gerbe with connection there, up to isomorphism.
 
-**Problem.** On a closed oriented surface, an equivariant Wess–Zumino gerbe gives a gauge-invariant phase even for a nontrivial principal symmetry bundle. The field consists of a connection and a section of the bundle with the target as fiber.
+**Problem.** On a closed oriented surface, an equivariant Wess–Zumino field gives a gauge-invariant phase to each field of the quotient stack. This holds even when the principal H-bundle is nontrivial.
 
 **How the definition helps.** The class lives on the stack, so its pullback is a gerbe on the surface itself, whose holonomy gives the phase (our own explanation). Descent, the theorem that compatible local descriptions glue, is what makes this pullback a global gerbe. Constructing the equivariant class is a separate existence problem.
 
@@ -2739,7 +2739,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 18M20. arXiv math-ph, math.QA. Level 4: research.
 
-**Definition.** A modular functor gives a holomorphic vector bundle of conformal blocks over the moduli stack of labelled surfaces with parametrized boundary, a space that also records surface symmetries. Its projectively flat connection transports the lines in a fiber along paths, depending only on the homotopy class of the path.
+**Definition.** A modular functor gives a holomorphic vector bundle of conformal blocks over the moduli stack of labelled surfaces with parametrized boundary. This stack is a space that also records the symmetries of each surface. A projectively flat connection on the bundle transports the lines in a fiber along paths, depending only on the homotopy class of the path.
 
 **Problem.** For a connected surface with nonempty parametrized boundary and a nonzero block space, its mapping class group acts projectively on that space. This group consists of orientation-preserving diffeomorphisms fixing the boundary pointwise, modulo isotopy fixing the boundary.
 
@@ -2794,7 +2794,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B69. arXiv math.QA, math-ph. Level 4: research.
 
-**Definition.** Let A, B and C be simple modules. The fusion coefficient N(A,B,C) is the dimension of the space of conformal blocks on the sphere with A at 0, B at 1, and the graded dual of C at ∞. A conformal block is a functional on the tensor product that kills the action of every global meromorphic field regular away from the marks.
+**Definition.** For simple modules A, B and C, put A at 0, B at 1 and the graded dual of C at ∞ on the sphere. The fusion coefficient N(A,B,C) is the dimension of the space of conformal blocks for these marks. A conformal block is a functional on the tensor product that kills the action of every global meromorphic field regular away from the marks.
 
 **Problem.** Let V be a simple complex vertex operator algebra of CFT type (ℕ-graded, weight zero one-dimensional) and C₂-cofinite (mode −2 products have finite codimension). If V has an invariant nondegenerate pairing and its modules graded compatibly by ℕ are semisimple, then N(A,B,C) = N(B,A,C).
 
@@ -2812,11 +2812,11 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Makes the theorem clean to state or prove.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics). arXiv math-ph, hep-th. Level 4: research.
 
-**Definition.** A conformal net on the line carries a unitary representation U of the universal cover of the Möbius group, its lifted symmetries. It satisfies the scalar full-turn condition if U sends the lift of rotation by 2π to a scalar multiple of the identity.
+**Definition.** A conformal net on the line assigns an algebra of operators to each interval. It carries a unitary representation U of the universal cover of the Möbius group, its lifted symmetries. It satisfies the scalar full-turn condition if U sends the lift of rotation by 2π to a scalar multiple of the identity.
 
-**Problem.** Under this condition, a conformal net on the line extends to a conformal net on the circle.
+**Problem.** A conformal net on the line that satisfies the scalar full-turn condition extends to a conformal net on the circle.
 
-**How the definition helps.** Two lifts of one circle symmetry differ by whole turns, and a scalar turn cancels under conjugation, so transport of algebras does not depend on the lift (our own explanation). The extension theorem must still check the net axioms for the transported algebras.
+**How the definition helps.** Two lifts of one circle symmetry differ by whole turns, and a scalar turn cancels under conjugation (our own explanation). So transport of algebras does not depend on the lift. The extension theorem must still check the net axioms for the transported algebras.
 
 **Paper or page:** [Wightman fields for two-dimensional conformal field theories with pointed representation category](https://arxiv.org/abs/2301.12310v3). It says: “that is, the lift of 2π-rotation is trivial.”
 
@@ -2830,9 +2830,9 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B69. arXiv math.QA, math-ph. Level 4: research.
 
-**Definition.** Let A, B and C be simple modules. The fusion coefficient N(A,B,C) is the dimension of the space of conformal blocks on the sphere with A at 0, B at 1, and the graded dual of C at ∞. A conformal block is a functional on the tensor product that kills the action of every global meromorphic field regular away from the marks.
+**Definition.** For simple modules A, B and C, put A at 0, B at 1 and the graded dual of C at ∞ on the sphere. The fusion coefficient N(A,B,C) is the dimension of the space of conformal blocks for these marks. A conformal block is a functional on the tensor product that kills the action of every global meromorphic field regular away from the marks.
 
-**Problem.** Let V be a simple complex vertex operator algebra of CFT type (ℕ-graded, weight zero one-dimensional) and C₂-cofinite (mode −2 products have finite codimension). If V has an invariant nondegenerate pairing and its modules graded compatibly by ℕ are semisimple, then V, as a module over itself, is the identity for fusion.
+**Problem.** Let V be a simple complex vertex operator algebra of CFT type (ℕ-graded, weight zero one-dimensional) and C₂-cofinite (mode −2 products have finite codimension). If V has an invariant nondegenerate pairing and its modules graded compatibly by ℕ are semisimple, then the module V is the identity for fusion.
 
 **How the definition helps.** The vacuum insertion theorem lets one remove the point labelled by V, so the block space becomes the space of module maps from B to C. For simple modules this space has dimension one if B ≅ C and zero otherwise (our own argument).
 
@@ -2848,11 +2848,11 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv math-ph, math.DG. Level 4: research.
 
-**Definition.** A horizontal trivialization of a complex line bundle with connection is a nowhere-zero parallel section s, with ∇s = 0, so the curvature vanishes wherever one exists. In level-one SU(2) Chern–Simons theory, the exponentiated action gives each bulk connection a vector in the line over its boundary connection.
+**Definition.** A horizontal trivialization of a complex line bundle with connection is a nowhere-zero parallel section s, one with ∇s = 0. In level-one SU(2) Chern–Simons theory, the exponentiated action gives each bulk connection a vector in the line over its boundary connection.
 
 **Problem.** On the smooth irreducible loci, restricting flat connections, up to changes of frame, to the boundary pulls the boundary symplectic form back to zero. Irreducible means that only central changes of frame preserve the connection.
 
-**How the definition helps.** Over flat bulk connections the action is a nonzero parallel section of the pulled-back line, so the pulled-back curvature vanishes. By the Chern–Simons variation formula, that curvature is the pulled-back boundary symplectic form (our own comparison).
+**How the definition helps.** Over flat bulk connections the action is a horizontal trivialization of the pulled-back line, so the pulled-back curvature vanishes. By the Chern–Simons variation formula, that curvature is the pulled-back boundary symplectic form (our own comparison).
 
 **Paper or page:** [Lie groups and Chern-Simons Theory](https://arxiv.org/abs/2207.11062). It says: “and therefore the induced symplectic form rₓ\* ω vanishes.”
 
@@ -2866,9 +2866,9 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition.* MSC 81T45 (Topological field theories in quantum mechanics). arXiv math.QA. Level 4: research.
 
-**Definition.** Take finite-dimensional unital complex algebras A and C, with C commutative, both with nondegenerate symmetric trace pairings, and a unital homomorphism i from C to the center of A with adjoint j. The Cardy condition requires i(j(a)) = ∑ᵣ eʳaeᵣ for every a in A, for any trace-dual bases (eᵣ) and (eʳ) of A.
+**Definition.** Take finite-dimensional unital complex algebras A and C, with C commutative, both with nondegenerate symmetric trace pairings. Let i be a unital homomorphism from C to the center of A, with adjoint j for these pairings. The Cardy condition requires i(j(a)) = ∑ᵣ eʳaeᵣ for every a in A, for any trace-dual bases (eᵣ) and (eʳ) of A.
 
-**Problem.** The two decompositions of an annulus from an interval to an interval give the same operator on A.
+**Problem.** Under the Cardy condition, the two decompositions of the annulus from an interval to an interval give the same operator on A. One decomposition cuts along a circle, and the other cuts along an interval.
 
 **How the definition helps.** The circle cut of the annulus gives i(j(a)), and the interval cut contracts the two ends with trace-dual bases, which gives the sum (our own explanation). The Cardy condition says exactly that these two operators agree.
 
@@ -2886,9 +2886,9 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Definition.** For a compact gauge group, fix an integral degree-four characteristic class and its curvature polynomial. Its differential character gives each bundle with connection an additive phase in ℝ/ℤ on smooth three-cycles. On the boundary of a smooth four-chain, the phase is the integral of the curvature polynomial over that chain, modulo integers.
 
-**Problem.** On any closed oriented three-manifold this lift defines a Chern–Simons phase, even for a nontrivial bundle. If the bundle and connection extend over an oriented filling, integrating the curvature polynomial there gives the same phase modulo integers.
+**Problem.** On any closed oriented three-manifold the differential character defines a Chern–Simons phase, even for a nontrivial bundle. If the bundle and connection extend over an oriented filling, integrating the curvature polynomial there gives the same phase modulo integers.
 
-**How the definition helps.** Evaluation on a fundamental cycle replaces the integral of a global gauge potential (our own argument). Two fundamental cycles differ by a boundary inside the three-manifold, where the curvature four-form vanishes, and the boundary rule gives the filling formula. Theorem 22 constructs the natural lift.
+**How the definition helps.** Evaluation on a fundamental cycle replaces the integral of a global gauge potential (our own argument). Two fundamental cycles differ by a boundary inside the three-manifold, where the curvature four-form vanishes, and the boundary rule gives the filling formula. A separate theorem constructs the differential character from the characteristic class.
 
 **Paper or page:** [Bordism for the 2-group symmetries of the heterotic and CHL strings](https://arxiv.org/abs/2304.14764v1). It says: “if char: Ĥ∗(–; ℤ) → H∗(–; ℤ) denotes the characteristic class map, then char(č ∘ f) = c(P)”
 
@@ -2903,9 +2903,9 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics). arXiv math.QA. Level 4: research.
 
-**Definition.** An unoriented Frobenius algebra is a commutative unital finite-dimensional complex algebra with a nondegenerate trace ε, plus a trace-preserving algebra involution p and a Möbius band state Q. It requires p(Qa) = Qa for every a. It also requires the crosscap condition Q² = ∑ᵢ p(aⁱ)aᵢ for trace-dual bases: two crosscaps equal a handle with one reversed circle.
+**Definition.** An unoriented Frobenius algebra is a commutative unital finite-dimensional complex algebra with nondegenerate trace ε, a trace-preserving algebra involution p and an element Q. The element Q is the state of the Möbius band, and it satisfies p(Qa) = Qa for every a. It also satisfies the crosscap condition Q² = ∑ᵢ p(aⁱ)aᵢ for trace-dual bases (aᵢ) and (aⁱ).
 
-**Problem.** The oriented theory of ℂ\[x\] modulo x² with trace ε(1) = 0 and ε(x) = 1 has no unoriented extension.
+**Problem.** The algebra ℂ\[x\]/(x²) with trace ε(1) = 0 and ε(x) = 1 admits no involution p and element Q that make it an unoriented Frobenius algebra.
 
 **How the definition helps.** The crosscap condition has no solution in this algebra (our own calculation). Here p preserves the line ℂx and the trace, so p(x) = x, and the dual bases (1,x) and (x,1) give Q² = 2x. A square equal to 2x needs zero constant term, but then it is zero.
 
@@ -2995,11 +2995,11 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research.
 
-**Definition.** A spin filling of a closed spin three-manifold is a compact spin four-manifold it bounds, with the spin structure, line bundle and connection extended. At integer level k the action integrates kF ∧ F/2 over it modulo integers, with F the curvature normalized to represent the first Chern class. Spin matters because on a closed spin four-manifold every integral square is even.
+**Definition.** A spin filling of a closed spin three-manifold is a compact spin four-manifold it bounds, with the spin structure, line bundle and connection extended. At integer level k the action integrates kF ∧ F/2 over it modulo integers, with F the curvature normalized to represent the first Chern class.
 
 **Problem.** For a closed spin three-manifold with a circle connection, this action exists and is independent of the spin filling. Allowing arbitrary oriented fillings destroys independence at odd levels.
 
-**How the definition helps.** Two spin fillings glue to a closed spin four-manifold, so by the Wu formula their actions differ by k/2 times an even integer. The quoted bordism calculation guarantees a filling that carries the line bundle. In our own counterexample, adjoining the complex projective plane with its generator line changes the action by k/2.
+**How the definition helps.** Two spin fillings glue to a closed spin four-manifold, on which every integral square is even by the Wu formula. So their actions differ by k/2 times an even integer, which is an integer. The quoted bordism calculation guarantees a filling that carries the line bundle. In our own counterexample, adjoining the complex projective plane with its generator line changes the action by k/2.
 
 **nLab:** [abelian Chern-Simons theory](https://ncatlab.org/nlab/show/abelian+Chern-Simons+theory). It says: “the cobordism ring for spin manifolds equipped with complex line bundles is trivial in degree 3”
 
@@ -3050,11 +3050,11 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics). arXiv math.QA. Level 4: research.
 
-**Definition.** A unitary oriented surface theory assigns finite-dimensional complex Hilbert spaces to closed curves and linear maps to surfaces, and reversing a surface gives the adjoint. Multiplication on the circle space comes from a pair of pants, so the adjoint of a multiplication operator is again a multiplication operator (our own).
+**Definition.** A unitary oriented surface theory assigns finite-dimensional complex Hilbert spaces to closed curves and linear maps to surfaces, and reversing a surface gives the adjoint. The pair of pants gives the circle space a commutative multiplication, which makes it the circle algebra.
 
 **Problem.** The circle algebra of a unitary oriented surface theory has no nonzero nilpotent element, an element some power of which is zero.
 
-**How the definition helps.** A nilpotent a gives a nilpotent multiplication operator, which is normal because its adjoint is a multiplication and the algebra is commutative (our own). A normal nilpotent operator is zero by the spectral theorem. Applying it to the unit gives a = 0 (our own).
+**How the definition helps.** Reversing the pair of pants shows that the adjoint of a multiplication operator is again a multiplication operator (our own). So a nilpotent a gives a nilpotent multiplication operator that is normal, because the algebra is commutative (our own). A normal nilpotent operator is zero by the spectral theorem. Applying it to the unit gives a = 0 (our own).
 
 **nLab:** [unitary functorial field theory](https://ncatlab.org/nlab/show/unitary+functorial+field+theory). It says: “is called "unitary" if it is a dagger functor.”
 
@@ -3089,7 +3089,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Definition.** A twisted differential string structure identifies two degree-four fields with connection. One is the difference of the spin and gauge characteristic classes with connection. The other is the trivial field of a global three-form H, whose curvature is dH.
 
-**Problem.** For the heterotic string twist ½p₁ − c₂, the lift gives dH = ½p₁(∇) − c₂(A). The right side uses the normalized Pontryagin and Chern forms of the spin and gauge connections.
+**Problem.** For the heterotic string twist ½p₁ − c₂, a twisted differential string structure gives dH = ½p₁(∇) − c₂(A). The right side uses the normalized Pontryagin and Chern forms of the spin and gauge connections.
 
 **How the definition helps.** Identified fields have equal curvature, which here is the equation dH = ½p₁(∇) − c₂(A). In our own comparison, this recovers the Green–Schwarz equation from a lift that also records integral topology. Constructing the characteristic classes with connection takes separate work.
 
@@ -3106,9 +3106,9 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Makes the theorem clean to state or prove.* MSC 81T50 (Anomalies in quantum field theory). arXiv hep-th, math-ph. Level 4: research.
 
-**Definition.** A flat real Pfaffian line over gauge fields modulo gauge transformations can still have sign holonomy. Transport around a based loop acts on the base fiber by +1 or −1. Flatness makes this sign depend only on the loop’s homotopy class, so it survives when the local anomaly vanishes.
+**Definition.** The sign holonomy of a flat real line bundle is the sign by which transport around a based loop acts on the base fiber. Flatness makes this sign depend only on the homotopy class of the loop. The Pfaffian line is the real line bundle over gauge fields modulo gauge transformations in which the fermion path integral takes its values.
 
-**Problem.** For one four-dimensional Weyl fermion in the defining SU(2) representation, the flat Pfaffian line has transport −1 around a gauge loop on the four-sphere. The loop closes by a gauge transformation in the nonidentity component.
+**Problem.** For one four-dimensional Weyl fermion in the defining SU(2) representation, the flat Pfaffian line has sign holonomy −1 around a gauge loop on the four-sphere. The loop closes by a gauge transformation in the nonidentity component.
 
 **How the definition helps.** Flatness removes the local anomaly but leaves this sign as a global invariant that transport can measure. In our own explanation, the two gauge components match the two homotopy classes of maps from the four-sphere to SU(2). Witten computes the sign from the parity of the spectral crossings along the path.
 
@@ -3125,9 +3125,9 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Rules out counterexamples.* MSC 81T50 (Anomalies in quantum field theory). arXiv hep-th, math-ph. Level 4: research.
 
-**Definition.** A geometric Green–Schwarz trivialization writes ½p₁ − c₂, the difference of the spin and gauge characteristic fields, as the field of one global three-form. A field that comes from a global form has zero integral characteristic class, so torsion blocks it even when the curvature is exact.
+**Definition.** A geometric Green–Schwarz trivialization writes ½p₁ − c₂, the difference of the spin and gauge characteristic fields, as the field of one global three-form. Here a field is a class in differential cohomology, which has an underlying integral class and a curvature form.
 
-**Problem.** A nonzero finite-order class ½p₁ − c₂ obstructs a Green–Schwarz trivialization even when its curvature form is exact.
+**Problem.** A nonzero finite-order integral class ½p₁ − c₂ obstructs a geometric Green–Schwarz trivialization even when its curvature form is exact.
 
 **How the definition helps.** A field with a nonzero integral class comes from no global three-form, whatever its curvature. Our own example: on L(3,1) × S² with degree-two generators a, b, a line of class a+b plus its inverse has c₂ = −2ab. This class has order three, and the stably trivial tangent bundle has zero spin class, so only this torsion remains.
 
@@ -3161,7 +3161,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Rules out counterexamples.* MSC 81T50 (Anomalies in quantum field theory), 81T30. arXiv hep-th, math-ph. Level 4: research.
 
-**Definition.** In M-theory, the C-field flux is a four-form G on spin spacetime with a shifted class. The class \[G\] + λ/2 is integral, where λ = p₁/2 is the integral spin characteristic class. So on each closed four-cycle the flux is an integer minus half the value of λ.
+**Definition.** In M-theory, the C-field flux is a four-form G on spin spacetime that satisfies a shifted quantization condition. The condition is that the class \[G\] + λ/2 is integral, where λ = p₁/2 is the integral spin characteristic class.
 
 **Problem.** On every closed four-cycle, the C-field flux is integral when λ evaluates evenly and half-integral when it evaluates oddly.
 
@@ -3201,7 +3201,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Definition.** Let the gauge Lie algebra 𝔤 act on the space 𝒜 of connections by vector fields X ↦ X̂, with signs chosen to preserve brackets. If W is the effective action, a function on 𝒜, its anomaly is A(X) = X̂W, the change of W under the infinitesimal gauge transformation X.
 
-**Problem.** The anomaly satisfies X̂A(Y) − ŶA(X) = A(\[X, Y\]) for all X and Y in 𝔤. So A is a one-cocycle in the Chevalley–Eilenberg complex of 𝔤 with values in functions on 𝒜. A local counterterm F added to W changes A by the coboundary of F.
+**Problem.** The anomaly A is a Lie algebra one-cocycle of 𝔤 with values in functions on 𝒜: X̂A(Y) − ŶA(X) = A(\[X, Y\]) for all X and Y in 𝔤. A local counterterm F added to W changes A by the coboundary of F.
 
 **How the definition helps.** A is the coboundary of the zero-cochain W, and the coboundary of a coboundary is zero (our own). Concretely, X̂ŶW − ŶX̂W = \[X̂, Ŷ\]W, and this is A(\[X, Y\]) because X ↦ X̂ preserves brackets (our own). W itself is not local, so A can still be nonzero in the cohomology of local cochains, the degree-one BRST cohomology of the nLab (our own). The work moves into computing this class, by descent from the anomaly polynomial (our own).
 
@@ -3217,11 +3217,11 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Rules out counterexamples.* MSC 81T50 (Anomalies in quantum field theory). arXiv hep-th, math-ph. Level 4: research.
 
-**Definition.** On an oriented brane M, a topological B-twisted spinᶜ structure identifies the gerbe obstructing a spinᶜ lift of TM with the restricted B-field gerbe. Such an identification exists exactly when their integral degree-three classes agree: W₃, the integral Bockstein of w₂(TM), and the restricted B-field class.
+**Definition.** On an oriented brane M, a topological B-twisted spinᶜ structure identifies the gerbe obstructing a spinᶜ lift of TM with the restricted B-field gerbe. The first gerbe has class W₃, the integral Bockstein of w₂(TM).
 
-**Problem.** A single boundary gauge line passes the topological Freed–Witten anomaly test exactly when W₃ plus the restricted integral B-field class vanishes.
+**Problem.** An oriented brane M admits a topological B-twisted spinᶜ structure exactly when W₃ plus the restricted integral B-field class vanishes. This is the topological Freed–Witten anomaly test for a single boundary gauge line.
 
-**How the definition helps.** Since 2W₃ = 0, agreement of the two classes is the same as W₃ plus the B-field class vanishing. In our own example, the Wu manifold SU(3)/SO(3) has nonzero W₃ and fails the test with zero B-field. Freed and Witten identify this obstruction with the open-string anomaly.
+**How the definition helps.** Two gerbes can be identified exactly when their integral degree-three classes agree, and these are W₃ and the restricted B-field class. Since 2W₃ = 0, agreement of the two classes is the same as W₃ plus the B-field class vanishing. In our own example, the Wu manifold SU(3)/SO(3) has nonzero W₃ and fails the test with zero B-field. Freed and Witten identify this obstruction with the open-string anomaly.
 
 **nLab:** [twisted spinᶜ structure](https://ncatlab.org/nlab/show/twisted+spin%E1%B6%9C+structure). It says: “Twisted spinᶜ-structures appear similarly as the conditions for the analogous quantum anomaly cancellation, but now of the open type II superstring ending on a D-brane.”
 
@@ -3235,7 +3235,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition.* MSC 81T50 (Anomalies in quantum field theory), 55P42, 57R56. arXiv math-ph, math.AT. Level 4: research.
 
-**Definition.** In the Freed–Hopkins model, a topological anomaly theory for n-dimensional theories is a map of spectra α: MTH → Σⁿ⁺¹ I\_ℂˣ. A cancellation, or trivialization, of α is a homotopy from α to the constant map.
+**Definition.** In the Freed–Hopkins model, a topological anomaly theory for n-dimensional theories is a map of spectra α: MTH → Σⁿ⁺¹ I\_ℂˣ. Here MTH is the bordism spectrum for the structure H, and I\_ℂˣ is the spectrum with \[X, Σᵏ I\_ℂˣ\] = Hom(πₖX, ℂˣ). A cancellation, or trivialization, of α is a homotopy from α to the constant map.
 
 **Problem.** If α has a trivialization, the homotopy classes of trivializations form a torsor for \[MTH, Σⁿ I\_ℂˣ\] = Hom(Ωᴴₙ, ℂˣ). So two cancellations of the same anomaly differ by stacking with an n-dimensional invertible theory, given by a bordism character.
 
@@ -3254,7 +3254,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition. Confidence: medium.* MSC 81T60 (Supersymmetric field theories in quantum mechanics), 55N91, 53D17. arXiv math.RT, hep-th. Level 4: research.
 
-**Definition.** The equivariant cohomology of a point, H\*<sub>G</sub>(pt) = ℂ\[𝔱\]<sup>W</sup>, acts on G(𝒪)-equivariant homology and sits inside the Coulomb branch ring and its quantization A\_ħ. This gives a map from the Coulomb branch to 𝔱/W.
+**Definition.** The Coulomb branch of Braverman, Finkelberg and Nakajima is the spectrum of a ring A of G(𝒪)-equivariant Borel–Moore homology, and a quantization A\_ħ gives A a Poisson bracket (our own). The equivariant cohomology of a point, H\*<sub>G</sub>(pt) = ℂ\[𝔱\]<sup>W</sup> for the Cartan subalgebra 𝔱 and Weyl group W, sits inside A and inside A\_ħ. This inclusion gives a map from the Coulomb branch to 𝔱/W.
 
 **Problem.** The coordinate functions of the map from the Coulomb branch to 𝔱/W Poisson-commute. With the dimension count dim = 2 rank G, the map is an integrable system.
 
@@ -3352,7 +3352,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **nLab:** [BV-BRST formalism](https://ncatlab.org/nlab/show/BV-BRST+formalism). It says: “A classical BV complex is a cochain complex equipped with the structure of a Poisson 0-algebra.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Boundary obstructions live in degree two
 
@@ -3360,7 +3360,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods), 81T50. arXiv math-ph. Level 4: research.
 
-**Definition.** Let S be the degree-one charge of an exact degree-zero boundary symplectic structure, with {S,S} = 0, and let Q = {S, ·}. Degree-two local cohomology is the degree-two local boundary functionals killed by Q, modulo Q of degree-one ones. The terms divided out are exactly the changes that a local correction of the charge makes (our own).
+**Definition.** Let S be the degree-one charge of an exact degree-zero boundary symplectic structure, with {S,S} = 0, and let Q = {S, ·}. Degree-two local cohomology is the degree-two local boundary functionals killed by Q, modulo Q of degree-one ones.
 
 **Problem.** At each order in perturbative quantization of this boundary charge, the obstruction defines a degree-two local cohomology class. The charge extends through that order exactly when this class vanishes.
 
@@ -3378,7 +3378,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods), 81T50. arXiv math-ph. Level 4: research.
 
-**Definition.** Let S be a degree-zero classical Batalin–Vilkovisky action with {S,S} = 0 for the odd Poisson bracket, and let Q = {S, ·}. Degree-one BRST cohomology is the degree-one local functionals killed by Q, modulo Q of degree-zero ones. The terms divided out are exactly the changes that a local counterterm makes (our own).
+**Definition.** Let S be a degree-zero classical Batalin–Vilkovisky action with {S,S} = 0 for the odd Poisson bracket, and let Q = {S, ·}. Degree-one BRST cohomology is the degree-one local functionals killed by Q, modulo Q of degree-zero ones.
 
 **Problem.** In perturbative Batalin–Vilkovisky quantization, an order-by-order local obstruction lies in degree-one BRST cohomology. A zero class lets a local counterterm remove the obstruction at that order.
 
@@ -3432,7 +3432,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math.QA, math-ph. Level 4: research.
 
-**Definition.** A unital prefactorization algebra assigns a vector space to each open and a multilinear map to each finite disjoint family of opens inside a larger one. These maps respect identities, permutations, nesting and empty families. It is locally constant when each disk inclusion into a disk, or into the plane, is an isomorphism, so any small disk carries the plane value.
+**Definition.** A unital prefactorization algebra gives each open set a vector space, and each finite disjoint family of opens inside a larger one a multilinear map. These maps respect identities, permutations, nesting and empty families. It is locally constant when the map for each inclusion of a disk into a disk, or into the plane, is an isomorphism.
 
 **Problem.** The plane value of a locally constant prefactorization algebra in complex vector spaces is a unital commutative algebra.
 
@@ -3468,11 +3468,11 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research.
 
-**Definition.** Write the quantum master equation as ΔW = 0 for the weight W = exp(iS/ħ) of an even action S, where Δ is odd and Δ² = 0. An exact shift changes S by δS = W⁻¹Δ(FW) for odd F, with an overall scalar absorbed into F. To first order it adds a multiple of Δ(FW) to W (our own).
+**Definition.** The quantum master equation for an even action S is ΔW = 0, where W = exp(iS/ħ) is the weight. Here Δ is an odd operator with Δ² = 0. An exact shift changes S by δS = W⁻¹Δ(FW) for an odd F, with an overall scalar absorbed into F.
 
-**Problem.** If ΔW = 0, replacing S by S + εδS preserves the quantum master equation modulo ε².
+**Problem.** If ΔW = 0, replacing S by S + εδS, with δS an exact shift, preserves the quantum master equation modulo ε².
 
-**How the definition helps.** The shift adds a Δ-exact term to W, and Δ² = 0 makes Δ of that term zero (our own). Constructing Δ on functionals and proving Δ² = 0 is separate work (our own).
+**How the definition helps.** To first order the shift adds a multiple of Δ(FW) to W, and Δ² = 0 makes Δ of that term zero (our own). Constructing Δ on functionals and proving Δ² = 0 is separate work (our own).
 
 **Paper or page:** [The geometry of variations in Batalin-Vilkovisky formalism](https://arxiv.org/abs/1312.1262v1). It says: “the infinitesimal shift of the functional”
 
@@ -3524,7 +3524,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Definition.** A Weiss cover of U is a cover in which each finite subset of U lies in a single member. A vector-space factorization algebra F combines inputs from disjoint opens and glues across Weiss covers. Gluing takes the direct sum of the cover values and identifies images from pairwise overlaps.
 
-**Problem.** Let B be an open basis whose members inside each open U form a Weiss cover of U. The canonical map from their colimit to F(U) is an isomorphism. This colimit identifies vectors with their images under inclusions between basis members.
+**Problem.** Let B be an open basis whose members inside each open U form a Weiss cover of U. Then F(U) is the colimit of the values F(V) over those members V, which identifies each vector with its images under inclusions.
 
 **How the definition helps.** The basis members inside U form a Weiss cover, so gluing over it and the cosheaf basis theorem compute F(U) as their colimit (our own). An ordinary cover would fail: two disjoint intervals cover their union but miss configurations with one point in each (our own).
 
@@ -3540,7 +3540,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *Rules out counterexamples.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research.
 
-**Definition.** Take local coordinates pairing each even xᵢ with an odd θᵢ in the standard odd symplectic form. On the coefficient of a half-density, which scales by the square root of the volume change, Δ is the sum of the mixed derivatives ∂²/∂xᵢ∂θᵢ.
+**Definition.** The canonical Batalin–Vilkovisky operator Δ acts on half-densities, which scale by the square root of the volume change. Take local coordinates pairing each even xᵢ with an odd θᵢ in the standard odd symplectic form. There Δ applies the sum of the mixed derivatives ∂²/∂xᵢ∂θᵢ to the coefficient of the half-density.
 
 **Problem.** The canonical Batalin–Vilkovisky operator squares to zero on half-densities.
 
@@ -3594,9 +3594,9 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 *True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 81T13. arXiv hep-th, math-ph. Level 4: research.
 
-**Definition.** Take a real or complex graded algebra of classical observables with a degree-one odd Poisson bracket, and a degree-zero action S with {S,S} = 0. For every observable f, define df = {S,f}.
+**Definition.** Take a real or complex graded algebra of classical observables with a degree-one odd Poisson bracket, and a degree-zero action S with {S,S} = 0. The Batalin–Vilkovisky differential d sends each observable f to df = {S,f}, and {S,S} = 0 is called the master equation.
 
-**Problem.** The differential squares to zero on the graded algebra of classical observables.
+**Problem.** The Batalin–Vilkovisky differential squares to zero on the graded algebra of classical observables.
 
 **How the definition helps.** The graded Jacobi identity gives d²f = {{S,S},f}/2, which vanishes by the master equation (our own). So one identity for the action replaces a check on each observable (our own).
 

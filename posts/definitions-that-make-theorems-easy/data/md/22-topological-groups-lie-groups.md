@@ -4,15 +4,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 22A05 (Structure of general topological groups). arXiv math.GR. Level 2: later undergraduate.
 
-**Definition.** For a normal subgroup N of a topological group G, give G/N the quotient topology, where a set is open exactly when its preimage in G is open. The identity point of G/N has preimage N, so it is a closed point exactly when N is closed.
+**Definition.** Let N be a normal subgroup of a topological group G. In the quotient topology on G/N, a set is open exactly when its preimage in G is open.
 
 **Problem.** The quotient of a Hausdorff topological group by a normal subgroup is Hausdorff exactly when the subgroup is closed.
 
-**How the definition helps.** G/N is a topological group, and such a group is Hausdorff once its points are closed; translation makes every point as closed as the identity point (our own argument). Conversely, a Hausdorff quotient has closed points, so N is closed. For example, ℝ/ℚ has only two open sets because ℚ is dense.
+**How the definition helps.** The identity point of G/N has preimage N, so it is a closed point exactly when N is closed. Translation then makes every point of G/N closed, and a topological group with closed points is Hausdorff (our own argument). Conversely, a Hausdorff quotient has closed points, so N is closed. For example, ℝ/ℚ has only two open sets because ℚ is dense.
 
 **nLab:** [closed subgroup](https://ncatlab.org/nlab/show/closed+subgroup). It says: “A common condition on subgroups of a topological group is that they be closed.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### An invariant inner product makes complete reducibility immediate
 
@@ -20,15 +20,15 @@
 
 *True by definition.* MSC 22D10 (Unitary representations of locally compact groups), 20C15. arXiv math.RT. Level 2: later undergraduate.
 
-**Definition.** A finite-dimensional unitary representation of a compact group G is a continuous linear action preserving a positive definite Hermitian inner product. Then the orthogonal complement of an invariant subspace is again invariant.
+**Definition.** A finite-dimensional unitary representation of a compact group G is a continuous linear action preserving a positive definite Hermitian inner product.
 
 **Problem.** Every continuous finite-dimensional complex representation of a compact group is a direct sum of irreducible representations, which have no proper nonzero invariant subspaces.
 
-**How the definition helps.** Every continuous finite-dimensional representation of a compact group is unitary for some inner product, because averaging any inner product over G with Haar probability measure gives an invariant one (our own). So invariant subspaces have invariant complements, and induction on dimension gives a direct sum of irreducibles (our own).
+**How the definition helps.** A unitary action preserves orthogonality, so the orthogonal complement of an invariant subspace is again invariant. Induction on dimension then splits a unitary representation into a direct sum of irreducibles (our own). Every continuous finite-dimensional representation of a compact group is unitary for some inner product (our own). Averaging any inner product over G with Haar probability measure gives an invariant one (our own).
 
 **Wikipedia:** [Unitary representation](https://en.wikipedia.org/wiki/Unitary_representation). It says: “A unitary representation is completely reducible, in the sense that for any closed invariant subspace, the orthogonal complement is again a closed invariant subspace.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lorentz transformations as isometries are closed under composition and inversion
 
@@ -36,15 +36,15 @@
 
 *True by definition. Confidence: medium.* MSC 22E43 (Structure and representation of the Lorentz group), 83A05. arXiv math-ph, gr-qc. Level 2: later undergraduate.
 
-**Definition.** A Lorentz transformation is a linear map L of ℝ⁴ that preserves the spacetime interval Q(x) = x₀² − x₁² − x₂² − x₃², so Q(Lx) = Q(x) for every x.
+**Definition.** The spacetime interval of a vector x in ℝ⁴ is Q(x) = x₀² − x₁² − x₂² − x₃². A Lorentz transformation is a linear map L of ℝ⁴ with Q(Lx) = Q(x) for every x.
 
 **Problem.** The Lorentz transformations form a group: composites and inverses of them preserve the spacetime interval.
 
-**How the definition helps.** Composition and the identity preserve Q. Polarization shows that L preserves the associated nondegenerate bilinear form, so L has zero kernel and is invertible. Substituting x = L⁻¹y gives Q(L⁻¹y) = Q(y) (our own).
+**How the definition helps.** If L and M preserve Q, then Q(LMx) = Q(Mx) = Q(x), so the composite LM preserves Q. Polarization shows that L preserves the associated nondegenerate bilinear form, so L has zero kernel and is invertible. Substituting x = L⁻¹y gives Q(L⁻¹y) = Q(y) (our own).
 
 **Wikipedia:** [Lorentz group](https://en.wikipedia.org/wiki/Lorentz_group). It says: “Mathematically, the Lorentz group may be described as the indefinite orthogonal group O(1, 3), the matrix Lie group that preserves the quadratic form”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Left group uniformities make continuous homomorphisms uniformly continuous
 
@@ -60,7 +60,7 @@
 
 **nLab:** [topological group](https://ncatlab.org/nlab/show/topological+group). It says: “Since f is a homomorphism, it follows immediately from cancellation that f(U) ⊆ V.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Source-simply-connected groupoids exclude the circle counterexample to Lie II
 
@@ -104,15 +104,15 @@
 
 *True by definition. Confidence: medium.* MSC 22C05 (Compact groups). arXiv math.RT. Level 3: graduate.
 
-**Definition.** For a compact Hausdorff group G with Haar probability measure dh, the conjugation average of a continuous function f is Af(g) = ∫ f(hgh⁻¹) dh, a class function that equals f when f already is one. Apply it to a matrix coefficient g ↦ ⟨π(g)v,w⟩ of a unitary representation π.
+**Definition.** Let G be a compact Hausdorff group with Haar probability measure dh. The conjugation average of a continuous function f on G is the class function Af(g) = ∫ f(hgh⁻¹) dh. A matrix coefficient of a unitary representation π is a function g ↦ ⟨π(g)v,w⟩ for vectors v and w.
 
-**Problem.** For a continuous irreducible unitary representation, averaging a matrix coefficient gives a multiple of its character, the trace function. Finite linear combinations of these characters approximate every continuous complex class function uniformly.
+**Problem.** For a continuous irreducible unitary representation, the conjugation average of a matrix coefficient is a multiple of its character, the trace function. Finite linear combinations of these characters approximate every continuous complex class function uniformly.
 
 **How the definition helps.** Averaging π(g) over conjugation gives an operator commuting with π(G), so Schur's lemma makes it the scalar χ(g)/dim π (our own). Hence A sends matrix coefficients to multiples of the character. A fixes class functions and does not increase uniform error, so it turns Peter–Weyl approximations by matrix coefficients into approximations by characters (our own).
 
 **Wikipedia:** [Class function](https://en.wikipedia.org/wiki/Class_function). It says: “the irreducible characters form a Hilbert basis of the Hilbert space of square-integrable class functions”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Coincident group uniformities give compact groups conjugation-invariant neighbourhoods
 
@@ -120,15 +120,15 @@
 
 *True by definition.* MSC 22C05 (Compact groups), 54E15. arXiv math.GN, math.GR. Level 3: graduate.
 
-**Definition.** In a topological group G, the left uniformity consists of relations containing {(x,y) ∈ G² ∣ x⁻¹y ∈ U} for some identity neighbourhood U, and the right uniformity uses xy⁻¹ ∈ U instead. On a compact Hausdorff group they coincide, since such a space carries only one compatible uniformity.
+**Definition.** In a topological group G, the left uniformity consists of the relations that contain {(x,y) ∈ G² ∣ x⁻¹y ∈ U} for some identity neighbourhood U. The right uniformity uses xy⁻¹ ∈ U instead.
 
 **Problem.** In a compact Hausdorff group, every neighbourhood of the identity contains an open neighbourhood invariant under conjugation by every group element.
 
-**How the definition helps.** Because the uniformities agree, each identity neighbourhood U has an open symmetric identity neighbourhood V such that x⁻¹y ∈ V implies xy⁻¹ ∈ U. Taking y = xv⁻¹ puts xvx⁻¹ in U for every x ∈ G and v ∈ V. So the union of all conjugates of V is an open conjugation-invariant neighbourhood inside U (our own).
+**How the definition helps.** A compact Hausdorff space carries only one compatible uniformity, so the left and right uniformities of a compact Hausdorff group coincide. So each identity neighbourhood U has an open symmetric identity neighbourhood V such that x⁻¹y ∈ V implies xy⁻¹ ∈ U. Taking y = xv⁻¹ puts xvx⁻¹ in U for every x ∈ G and v ∈ V. So the union of all conjugates of V is an open conjugation-invariant neighbourhood inside U (our own).
 
 **nLab:** [topological group](https://ncatlab.org/nlab/show/topological+group). It says: “They also coincide if G is compact Hausdorff, since in that case there is only one uniformity whose uniform topology reproduces the given topology.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Distinct eigenvalues give covering sheets
 
@@ -136,7 +136,7 @@
 
 *Rules out counterexamples.* MSC 22C05 (Compact groups). arXiv math.GR. Level 3: graduate.
 
-**Definition.** In U(n), a matrix is regular if its eigenvalues are distinct, so its eigenlines are determined and only their order is free. The quotient G/T by the diagonal unitary matrices parametrizes ordered lists of n mutually orthogonal complex lines.
+**Definition.** A matrix in U(n) is regular if its n eigenvalues are distinct. Let T be the subgroup of diagonal matrices in U(n). The quotient U(n)/T parametrizes the ordered lists of n mutually orthogonal lines in ℂⁿ.
 
 **Problem.** Send an ordered list of orthogonal lines and a diagonal unitary matrix with distinct entries to the unitary matrix with those eigenlines and eigenvalues. Onto the regular matrices, this map is a covering with n! sheets.
 
@@ -144,7 +144,7 @@
 
 **Wikipedia:** [Weyl integration formula](https://en.wikipedia.org/wiki/Weyl_integration_formula). It says: “is a smooth covering with fiber W when it is restricted to regular points”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Haar measure gives invariant orbit measures
 
@@ -152,9 +152,9 @@
 
 *True by definition.* MSC 22C05 (Compact groups). arXiv math.GR. Level 3: graduate.
 
-**Definition.** Let a compact Hausdorff group G act continuously and transitively on a compact Hausdorff space X, and fix a point x. Give a Borel set B the Haar probability of the set of group elements g with gx ∈ B.
+**Definition.** Let a compact Hausdorff group G act continuously and transitively on a compact Hausdorff space X, and fix a point x. The orbit measure of a Borel set B is the Haar probability of the set of group elements g with gx ∈ B.
 
-**Problem.** This prescription gives the unique invariant regular probability measure on the space, independently of the chosen point.
+**Problem.** The orbit measure is the unique invariant regular probability measure on X, and it does not depend on the chosen point x.
 
 **How the definition helps.** Translating B by k left-translates that set of group elements, so invariance of Haar measure makes the measure invariant (our own). Changing x right-translates the set, which Haar probability on a compact group also ignores, and the continuous orbit map keeps regularity. By Fubini, any invariant probability integrates each continuous function to its constant orbit average, which fixes the regular measure (our own).
 
@@ -170,15 +170,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 22C05 (Compact groups). arXiv math.RT. Level 3: graduate.
 
-**Definition.** The matrix coefficients of a finite-dimensional continuous complex representation π on V are the functions g ↦ ℓ(π(g)v), for v ∈ V and linear functionals ℓ on V. A product of two of them is a coefficient of the tensor product representation.
+**Definition.** Let π be a finite-dimensional continuous complex representation of a group on V. A matrix coefficient of π is a function g ↦ ℓ(π(g)v), for v in V and a linear functional ℓ on V.
 
 **Problem.** The matrix coefficients of a compact Hausdorff group span an algebra dense in the continuous functions in the uniform norm.
 
-**How the definition helps.** Tensor products multiply coefficients, the trivial representation gives constants, and conjugate representations give complex conjugates, so the span is a unital algebra closed under conjugation (our own). Peter–Weyl gives enough finite-dimensional representations to separate points. Stone–Weierstrass then gives uniform density (our own).
+**How the definition helps.** A product of two matrix coefficients is a matrix coefficient of the tensor product representation. The trivial representation gives constants, and conjugate representations give complex conjugates, so the span is a unital algebra closed under conjugation (our own). Peter–Weyl gives enough finite-dimensional representations to separate points. Stone–Weierstrass then gives uniform density (our own).
 
 **nLab:** [Peter-Weyl theorem](https://ncatlab.org/nlab/show/Peter-Weyl+theorem). It says: “Representative functions on a compact topological group form a dense subspace of the space of all continuous functions.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Profinite matrix representations factor finitely
 
@@ -186,17 +186,17 @@
 
 *True by definition.* MSC 22C05 (Compact groups). arXiv math.RT. Level 3: graduate.
 
-**Definition.** A profinite group is a topological group isomorphic to an inverse limit of finite discrete groups. So the kernels of its maps to those finite groups are arbitrarily small open subgroups (our own).
+**Definition.** A profinite group is a topological group isomorphic to an inverse limit of finite discrete groups.
 
 **Problem.** Every continuous finite-dimensional unitary representation of a profinite group factors through a finite quotient.
 
-**How the definition helps.** A unitary group has an identity neighbourhood containing no nontrivial subgroup, and its preimage contains one of these kernels, which the representation must kill (our own). So the representation factors through the finite image of that projection (our own).
+**How the definition helps.** The kernels of the maps from a profinite group to these finite groups are arbitrarily small open subgroups (our own). A unitary group has an identity neighbourhood that contains no nontrivial subgroup. The preimage of this neighbourhood contains one of these kernels, which the representation must then send to the identity (our own). So the representation factors through the finite image of that projection (our own).
 
 **nLab:** [profinite group](https://ncatlab.org/nlab/show/profinite+group). It says: “A profinite group is an inverse limit of a system of finite groups.”
 
 **Paper or page:** [Stationary random subgroups in negative curvature](https://arxiv.org/abs/2303.04237v4). It says: “For example, Lie groups as well as discrete groups have no small subgroups.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The normalizer shows why Weyl symmetry preserves weight multiplicities
 
@@ -204,17 +204,17 @@
 
 *True by definition. Confidence: medium.* MSC 22C05 (Compact groups), 17B10. arXiv math.RT. Level 3: graduate.
 
-**Definition.** For a maximal torus T in a compact connected Lie group G, the normalizer N(T) consists of the elements n with nTn⁻¹ = T, and the Weyl group is N(T)/T. Each such n maps T to itself, so π(n) carries each weight space of T onto another weight space.
+**Definition.** Let T be a maximal torus of a compact connected Lie group G, a maximal subgroup isomorphic to a product of circles. The normalizer N(T) is the set of elements n of G with nTn⁻¹ = T. The Weyl group is the quotient N(T)/T.
 
-**Problem.** The Weyl group permutes the weights of a continuous finite-dimensional complex representation of G and preserves the dimensions of their weight spaces.
+**Problem.** Let π be a continuous finite-dimensional complex representation of G, and call the common eigenspaces of π(T) its weight spaces. The Weyl group permutes the weights, which are the eigenvalue functions μ on T, and preserves the dimensions of the weight spaces.
 
-**How the definition helps.** If v has weight μ, then π(n)v has weight t ↦ μ(n⁻¹tn), and π(n)⁻¹ carries it back, so the dimensions agree (our own). Since T is abelian, changing n by an element of T does not change this weight (our own).
+**How the definition helps.** If n is in N(T) and v has weight μ, then π(n)v has weight t ↦ μ(n⁻¹tn), because π(t)π(n) = π(n)π(n⁻¹tn) (our own). So π(n) carries each weight space onto another weight space, and π(n)⁻¹ carries it back, so the dimensions agree (our own). Since T is abelian, changing n by an element of T does not change this weight (our own).
 
 **nLab:** [Weyl group](https://ncatlab.org/nlab/show/Weyl+group). It says: “The Weyl group of a compact Lie group G is equivalently the quotient group of the normalizer of any maximal torus T by that torus.”
 
 **Wikipedia:** [Semisimple Lie algebra](https://en.wikipedia.org/wiki/Semisimple_Lie_algebra). It says: “The Weyl group is an important symmetry of the problem; for example, the weights of any finite-dimensional representation of 𝔤 are invariant under the Weyl group.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weyl orbits classify conjugacy
 
@@ -232,7 +232,7 @@
 
 **Paper or page:** [The Orbit Method for Compact Connected Lie Groups](https://arxiv.org/abs/0906.4915v1). It says: “The following map between the set of Weyl orbits in T and the set of conjugacy classes of T in G is a bijection.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bohr compactification preserves quotients
 
@@ -244,13 +244,13 @@
 
 **Problem.** Let N be a closed normal subgroup of a locally compact group G. The Bohr compactification of G/N is the Bohr compactification of G divided by the closure of the image of N.
 
-**How the definition helps.** bG divided by the closure of i(N) has the universal property for G/N, so it is the Bohr compactification of G/N (our own). A continuous homomorphism from G/N to a compact Hausdorff group is one from G that kills N, and its extension to bG kills the closure of i(N) by continuity. So it factors uniquely through the quotient, where G/N has dense image (our own).
+**How the definition helps.** bG divided by the closure of i(N) has the universal property for G/N, so it is the Bohr compactification of G/N (our own). A continuous homomorphism from G/N to a compact Hausdorff group is one from G that kills N. Its extension to bG kills the closure of i(N) by continuity. So it factors uniquely through the quotient, where G/N has dense image (our own).
 
 **nLab:** [Bohr compactification](https://ncatlab.org/nlab/show/Bohr+compactification). It says: “The Bohr compactification exists for any topological group G.”
 
 **Paper or page:** [On Bohr compactifications and profinite completions of group extensions](https://arxiv.org/abs/2305.04803v1). It says: “Bohr(p) is surjective and its kernel is $\\overline{\\beta \_G(N)}$.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Closed subgroups make Chabauty compact
 
@@ -260,7 +260,7 @@
 
 **Definition.** The Chabauty space of a locally compact Hausdorff group G is the set of all its closed subgroups, discrete or not. Represent each H by the compact set H ∪ {∞} in the one-point compactification. Use the topology in which basic conditions ask a set to meet given open sets and miss given closed sets.
 
-**Problem.** The space of closed subgroups is compact. The discrete subgroups alone need not form a compact space.
+**Problem.** The Chabauty space of a locally compact Hausdorff group is compact. The subspace of discrete subgroups need not be compact.
 
 **How the definition helps.** Limits of closed subgroups are closed subgroups, so they form a closed subset of a compact space (our own argument). In the compact space of closed sets containing ∞, a limit of subgroups contains the identity and is closed under quotients by continuity of division. Discreteness is not preserved, since (1/n)ℤ converges to ℝ.
 
@@ -277,15 +277,15 @@
 
 *True by definition.* MSC 22D05 (General properties and structure of locally compact groups). arXiv math.GR. Level 3: graduate.
 
-**Definition.** For a totally disconnected locally compact group G with left Haar measure μ, set Δ(g) = μ(U)/μ(g⁻¹Ug) for a compact open subgroup U. Both U and g⁻¹Ug are compact open subgroups, so each is a finite union of cosets of their intersection.
+**Definition.** The modular function Δ of a locally compact group measures how conjugation scales a left Haar measure μ, a measure unchanged by left translations. It is Δ(g) = μ(U)/μ(g⁻¹Ug), for any measurable set U of positive finite measure.
 
 **Problem.** The modular function of a totally disconnected locally compact group takes values in the positive rational numbers.
 
-**How the definition helps.** Cosets of the open intersection all have equal Haar measure, so the ratio is a ratio of two finite indices (our own). Uniqueness of Haar measure makes Δ independent of U, and van Dantzig's theorem provides U (our own).
+**How the definition helps.** Van Dantzig’s theorem gives a compact open subgroup U, and g⁻¹Ug is another (our own). Both are finite unions of left cosets of their intersection V, and all these cosets have the same Haar measure. So Δ(g) = \[U : V\]/\[g⁻¹Ug : V\], a ratio of two finite indices (our own).
 
 **Paper or page:** [Cayley--Abels graphs and invariants of totally disconnected, locally compact groups](https://arxiv.org/abs/2105.12630v1). It says: “the image of the modular function is a subgroup of the multiplicative group of positive rational numbers.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite stabilizer orbits give compactness
 
@@ -293,15 +293,15 @@
 
 *Rules out counterexamples.* MSC 22D05 (General properties and structure of locally compact groups). arXiv math.GR. Level 3: graduate.
 
-**Definition.** Give the permutations of a countable set the topology of pointwise convergence, and take a closed transitive group of them. Require each point stabilizer to have only finite orbits, so it lies inside a product of finite permutation groups.
+**Definition.** Let G be a transitive group of permutations of a countable set, closed in the topology of pointwise convergence. A suborbit of G is an orbit of the stabilizer of a point. G has finite suborbits if every suborbit is finite.
 
-**Problem.** Each point stabilizer is compact and open. The group is therefore locally compact.
+**Problem.** If G has finite suborbits, each point stabilizer is compact and open. So G is locally compact.
 
 **How the definition helps.** Finite orbits put a point stabilizer inside a compact product of finite permutation groups, one per orbit, and closedness makes it compact (our own argument). Fixing one point is an open condition, so the stabilizer is open. In the full permutation group of a countably infinite set, every finite-set stabilizer has an infinite orbit, so no basic neighbourhood is compact.
 
 **Paper or page:** [Cayley--Abels graphs and invariants of totally disconnected, locally compact groups](https://arxiv.org/abs/2105.12630). It says: “Assume G is closed in the permutation topology. Assume also that all suborbits are finite.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lattices force ambient unimodularity
 
@@ -311,13 +311,13 @@
 
 **Definition.** A lattice in a locally compact Hausdorff group G is a discrete subgroup Γ such that G/Γ admits a nonzero finite G-invariant Radon measure.
 
-**Problem.** A locally compact Hausdorff group with a lattice is unimodular.
+**Problem.** A locally compact Hausdorff group with a lattice is unimodular: its left Haar measure is also unchanged by right translations.
 
-**How the definition helps.** A G-invariant quotient measure forces Δ<sub>G</sub> to agree with Δ\_Γ = 1 on Γ, so log Δ<sub>G</sub> descends to G/Γ (our own). Its pushforward is a probability on ℝ invariant under translation by each log Δ<sub>G</sub>(g), and only the zero translation preserves a probability. Integer translations in the real affine group show that discreteness alone does not suffice (our own).
+**How the definition helps.** Let Δ be the modular function of G, which records how right translations scale left Haar measure. A G-invariant measure on G/Γ forces Δ = 1 on Γ, so log Δ descends to G/Γ (our own). Its pushforward is a probability on ℝ invariant under translation by each log Δ(g), and only the zero translation preserves a probability. Integer translations in the real affine group show that discreteness alone does not suffice (our own).
 
 **Wikipedia:** [Lattice (discrete subgroup)](https://en.wikipedia.org/wiki/Lattice_%28discrete_subgroup%29). It says: “a necessary condition for a group to contain a lattice is that the group must be unimodular.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### No small subgroups makes a locally compact group a Lie group
 
@@ -327,7 +327,7 @@
 
 **Definition.** A topological group has no small subgroups if some identity neighbourhood contains only one subgroup, the trivial subgroup.
 
-**Problem.** A locally compact connected Hausdorff group is a Lie group exactly when it has no small subgroups. Every such locally compact connected group is an inverse limit of Lie groups.
+**Problem.** A locally compact connected Hausdorff group is a Lie group exactly when it has no small subgroups. Every locally compact connected Hausdorff group is an inverse limit of Lie groups.
 
 **How the definition helps.** The Gleason–Yamabe theorem supplies arbitrarily small compact normal subgroups with Lie quotients, giving the inverse limit description (our own). Under the neighbourhood condition, one such kernel must be trivial, so the group itself is Lie. Conversely, the local exponential chart gives every Lie group an identity neighbourhood containing no nontrivial subgroup (our own).
 
@@ -345,11 +345,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 22D10 (Unitary representations of locally compact groups), 43A30, 46C05. arXiv math.RT, math.FA. Level 3: graduate.
 
-**Definition.** A direct integral of a measurable field of Hilbert spaces over (X,μ) consists of measurable sections s with ∫ ‖s(x)‖² dμ(x) finite, up to equality almost everywhere, with the integrated inner product. It is a direct sum with the sum replaced by an integral, so no single piece need be a subspace.
+**Definition.** A direct integral glues Hilbert spaces H(x), one for each point x of a measure space (X, μ) and varying measurably with x. Its vectors are the measurable choices s(x) ∈ H(x) with ∫ ‖s(x)‖² dμ(x) finite, where choices that agree almost everywhere are equal. The inner product of s and t is ∫ ⟨s(x), t(x)⟩ dμ(x).
 
-**Problem.** For a second countable unimodular locally compact group G of type I with fixed Haar measure, the two-sided regular representation on L²(G) decomposes as ∫ π ⊗ π\* dμ(π) over the unitary dual. The unique Plancherel measure μ satisfies ‖f‖₂² = ∫ ‖π(f)‖²<sub>HS</sub> dμ(π) for f ∈ L¹(G) ∩ L²(G).
+**Problem.** Let G be a second countable unimodular locally compact group of type I, a technical condition that we omit. Then L²(G) is a direct integral of the spaces π ⊗ π\* over the irreducible unitary representations π, for a measure μ called the Plancherel measure.
 
-**How the definition helps.** A direct integral lets irreducible pieces appear with a continuous distribution, none of them a subspace. For ℤ, no character lies in ℓ²(ℤ), so no direct sum of character spaces works. The type I Plancherel theorem supplies the measure and the norm identity (our own).
+**How the definition helps.** A direct integral lets irreducible pieces appear with a continuous distribution, none of them a subspace. For ℤ, no character lies in ℓ²(ℤ), so no direct sum of character spaces works. For a fixed Haar measure, the type I Plancherel theorem supplies the unique μ with ‖f‖₂² = ∫ ‖π(f)‖² dμ(π), with Hilbert–Schmidt norms on the right (our own).
 
 **nLab:** [Plancherel measure](https://ncatlab.org/nlab/show/Plancherel+measure). It says: “while it's not always possible to decompose L²(G) as a direct sum of irreducible reprenentations (this already fails for G=ℤ), it is always possible to decompose it as a direct integral of irreducible representations”
 
@@ -363,7 +363,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 22D10 (Unitary representations of locally compact groups), 22D05. arXiv math.RT, math.FA. Level 3: graduate.
 
-**Definition.** A unitary representation is a homomorphism into the unitary operators on a Hilbert space that is strongly continuous: g ↦ π(g)v is norm-continuous for each fixed vector v. Uniform continuity over all unit vectors is not required.
+**Definition.** A unitary representation of a group G is a strongly continuous homomorphism π from G into the unitary operators on a Hilbert space. Strongly continuous means that g ↦ π(g)v is norm-continuous for each fixed vector v. Uniform continuity over all unit vectors is not required.
 
 **Problem.** For a locally compact Hausdorff group G, the left regular action on L²(G) is a unitary representation. It sends f(x) to f(g⁻¹x) and uses left Haar measure, a measure unchanged by left translations.
 
@@ -371,7 +371,7 @@
 
 **nLab:** [topological group](https://ncatlab.org/nlab/show/topological+group). It says: “The reason that in the definition of a unitary representation, the strong operator topology on 𝒰(ℋ) is used and not the norm topology, is that only few homomorphisms turn out to be continuous in the norm topology.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Admissibility gives smooth biduality
 
@@ -379,15 +379,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 22D12 (Other representations of locally compact groups). arXiv math.RT. Level 3: graduate.
 
-**Definition.** For a totally disconnected locally compact group, a complex representation is smooth if every vector has an open stabilizer, so it is the union of its spaces fixed by compact open subgroups. It is admissible if each such fixed space is finite-dimensional, and its smooth dual keeps the linear functionals with open stabilizers.
+**Definition.** A complex representation of a totally disconnected locally compact group is smooth if every vector has an open stabilizer. A smooth representation is admissible if the vectors fixed by each compact open subgroup form a finite-dimensional space. Its smooth dual is the space of linear functionals with open stabilizers.
 
 **Problem.** The evaluation map from a smooth admissible representation to its double smooth dual is an isomorphism.
 
-**How the definition helps.** Averaging over a compact open subgroup K projects onto the K-fixed space, so the K-fixed smooth functionals are exactly the dual of that space (our own argument). Applying this twice, evaluation is an isomorphism on each finite-dimensional K-fixed space, and these spaces exhaust the representation. For the trivial group, an infinite-dimensional space fails algebraic double duality.
+**How the definition helps.** Averaging over a compact open subgroup K projects onto the K-fixed space, so the K-fixed functionals are the dual of that space (our own argument). Applying this twice, evaluation is an isomorphism on each finite-dimensional K-fixed space, and these spaces exhaust the representation. For the trivial group, an infinite-dimensional space fails algebraic double duality.
 
 **Wikipedia:** [Admissible representation](https://en.wikipedia.org/wiki/Admissible_representation). It says: “the space of vectors fixed by any compact open subgroup is finite dimensional”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Admissibility makes character traces finite
 
@@ -397,13 +397,13 @@
 
 **Definition.** Let G be a totally disconnected locally compact Hausdorff group. A complex representation is smooth if every vector has an open stabilizer. It is admissible if the vectors fixed by each compact open subgroup form a finite-dimensional space.
 
-**Problem.** Every compactly supported locally constant test function defines a finite-rank operator in an admissible smooth complex representation.
+**Problem.** Let π be an admissible smooth complex representation of G. For every compactly supported locally constant function f on G, the operator π(f) = ∫ f(g)π(g) dg has finite rank.
 
 **How the definition helps.** Compact support and local constancy give a compact open subgroup K fixing the test function under left translation (our own). Left invariance of Haar measure then puts the operator's image in the K-fixed space, which admissibility makes finite-dimensional. On infinitely many trivial summands, a function of integral one acts as the identity, of infinite rank (our own).
 
 **Wikipedia:** [Admissible representation](https://en.wikipedia.org/wiki/Admissible_representation). It says: “the space of vectors fixed by any compact open subgroup is finite dimensional”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Compact open subgroups give smoothness
 
@@ -415,11 +415,11 @@
 
 **Problem.** Every finite-dimensional continuous complex representation of a locally profinite group has open kernel and is smooth.
 
-**How the definition helps.** A continuous matrix representation pulls back an identity neighbourhood with no nontrivial subgroup, and that preimage contains a compact open subgroup, which must map to the identity (our own). So the kernel contains an open subgroup, and every vector stabilizer contains the kernel (our own).
+**How the definition helps.** The group of invertible complex matrices has an identity neighbourhood that contains no nontrivial subgroup (our own). Its preimage contains a compact open subgroup, which must map to the identity (our own). So the kernel contains an open subgroup, and every vector stabilizer contains the kernel (our own).
 
 **Wikipedia:** [Locally profinite group](https://en.wikipedia.org/wiki/Locally_profinite_group). It says: “every neighborhood of the identity element contains a compact open subgroup.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Double cosets turn reversal into commutativity
 
@@ -427,7 +427,7 @@
 
 *True by definition.* MSC 22D15 (Group algebras of locally compact groups). arXiv math.RT. Level 3: graduate.
 
-**Definition.** A closed subgroup K of a compact Hausdorff group G forms a Gelfand pair when convolution is commutative on continuous complex functions constant on each double coset KgK. Here (f ∗ h)(x) = ∫ f(y)h(y⁻¹x) dy for Haar probability dy.
+**Definition.** Let K be a closed subgroup of a compact Hausdorff group G. The pair (G, K) is a Gelfand pair if convolution commutes on the continuous complex functions that are constant on each double coset KgK. Here (f ∗ h)(x) = ∫ f(y)h(y⁻¹x) dy for the Haar probability measure dy.
 
 **Problem.** Suppose a continuous involution σ of G preserves each double coset and satisfies σ(xy) = σ(y)σ(x) for all x,y ∈ G. Then (G,K) is a Gelfand pair.
 
@@ -435,7 +435,7 @@
 
 **Wikipedia:** [Gelfand pair](https://en.wikipedia.org/wiki/Gelfand_pair). It says: “Suppose that there exists an involutive anti-automorphism σ of G such that any (K, K) double coset is σ-invariant.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the full group C\*-algebra by all representations makes every representation extend
 
@@ -443,15 +443,15 @@
 
 *True by definition.* MSC 22D25 (C<sup>\*-algebras</sup> and W<sup>\*-algebras</sup> in relation to group representations), 46L05. arXiv math.OA. Level 3: graduate.
 
-**Definition.** The full group C\*-algebra C\*(G) of a discrete group G completes its complex group algebra ℂ\[G\] in the largest norm any representation sees: ‖x‖ = sup ‖π(x)‖ over all unitary representations π, extended linearly. So every π satisfies ‖π(x)‖ ≤ ‖x‖ by construction.
+**Definition.** The full group C\*-algebra C\*(G) of a discrete group G is the completion of the complex group algebra ℂ\[G\] in a norm. The norm of x is the supremum of ‖π(x)‖ over all unitary representations π of G, extended linearly to ℂ\[G\].
 
 **Problem.** Every unitary representation of a discrete group G extends uniquely to a representation of C\*(G) that preserves adjoints.
 
-**How the definition helps.** Every π is bounded by the norm, so it extends uniquely by continuity from the dense group algebra, and multiplication and adjoints pass to limits (our own). The supremum is finite because the sum of the absolute values of the coefficients bounds it. It is a norm because the left regular representation is faithful on ℂ\[G\] (our own).
+**How the definition helps.** By construction every π satisfies ‖π(x)‖ ≤ ‖x‖, so π extends uniquely by continuity from the dense group algebra (our own). Multiplication and adjoints pass to limits (our own). The supremum is finite because the sum of the absolute values of the coefficients bounds it. It is a norm because the left regular representation is faithful on ℂ\[G\] (our own).
 
 **Wikipedia:** [Group algebra of a locally compact group](https://en.wikipedia.org/wiki/Group_algebra_of_a_locally_compact_group). It says: “It follows from the definition that, when G is a discrete group, C\*(G) has the following universal property”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Compact induction preserves exactness
 
@@ -459,7 +459,7 @@
 
 *True by definition. Confidence: medium.* MSC 22D30 (Induced representations for locally compact groups). arXiv math.RT. Level 3: graduate.
 
-**Definition.** Compact induction from an open subgroup H of a locally profinite group G takes a smooth H-representation V to the functions f from G to V with f(hg) = hf(g) that vanish outside finitely many cosets Hg, with G acting by right translation. Such a function is fixed by its values at one representative per coset, so as a vector space it is a direct sum of copies of V.
+**Definition.** Let H be an open subgroup of a locally profinite group G, and let V be a smooth representation of H. The compact induction of V consists of the functions f from G to V with f(hg) = hf(g) that vanish outside finitely many cosets Hg. G acts on these functions by right translation.
 
 **Problem.** Compact induction from H is exact on smooth representations over a field, those where each vector is fixed by an open subgroup.
 
@@ -467,7 +467,7 @@
 
 **Wikipedia:** [Induced representation](https://en.wikipedia.org/wiki/Induced_representation). It says: “φ has compact support mod H”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Equivariant functions describe bundle sections
 
@@ -475,7 +475,7 @@
 
 *True by definition.* MSC 22D30 (Induced representations for locally compact groups). arXiv math.RT. Level 3: graduate.
 
-**Definition.** The line bundle over G/H attached to a smooth homomorphism χ from a closed subgroup H to nonzero complex numbers has, over each coset gH, the pairs (g, z) with (gh, z) identified with (g, χ(h)z). So a point on the line over gH is a number attached to a chosen representative, and changing g to gh multiplies that number by χ(h)⁻¹. A section chooses one point on each line.
+**Definition.** Let χ be a smooth homomorphism from a closed subgroup H of a Lie group G to the nonzero complex numbers. The line bundle of χ over G/H consists of the pairs (g, z) in G × ℂ, with (gh, z) identified with (g, χ(h)z). A section chooses, for each coset gH, one class \[g, z\].
 
 **Problem.** Smooth sections of this line bundle correspond to smooth functions f on G with f(gh) = χ(h)⁻¹f(g). The correspondence respects the G-actions.
 
@@ -483,7 +483,7 @@
 
 **Paper or page:** [The Orbit Method for Compact Connected Lie Groups](https://arxiv.org/abs/0906.4915v1). It says: “f ↦ (gH ↦ \[g, f(g)\]) is G-equivariant bijection.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Allowing immersed Lie subgroups makes every Lie subalgebra come from a subgroup
 
@@ -491,15 +491,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 22E15 (General properties and structure of real Lie groups), 22E60. arXiv math.GR, math.DG. Level 3: graduate.
 
-**Definition.** An immersed Lie subgroup of G is a subgroup with its own Lie group structure, possibly finer than the subspace topology, for which the inclusion into G is a smooth immersion. So a line of irrational slope wound densely in the two-torus counts.
+**Definition.** An immersed Lie subgroup of a Lie group G is a subgroup H with its own Lie group structure. The inclusion of H into G must be a smooth immersion, but the topology of H may be finer than the subspace topology. So a line of irrational slope wound densely in the two-torus counts.
 
 **Problem.** Connected immersed Lie subgroups of G correspond one-to-one with Lie subalgebras of its Lie algebra.
 
-**How the definition helps.** Each Lie subalgebra gives a left-invariant distribution, and the Frobenius theorem integrates it to a unique connected leaf through the identity, which is an immersed subgroup (our own). Closed subgroups alone would not suffice. The irrational-slope line in the Lie algebra of the two-torus integrates to a dense leaf, not a closed subgroup.
+**How the definition helps.** Each Lie subalgebra gives a left-invariant distribution that is closed under bracket (our own). The Frobenius theorem integrates it to a unique connected leaf through the identity, which is an immersed Lie subgroup (our own). Closed subgroups alone would not suffice. The irrational-slope line in the Lie algebra of the two-torus integrates to a dense leaf, not a closed subgroup.
 
 **Wikipedia:** [Lie group–Lie algebra correspondence](https://en.wikipedia.org/wiki/Lie_group%E2%80%93Lie_algebra_correspondence), [Closed-subgroup theorem](https://en.wikipedia.org/wiki/Closed-subgroup_theorem). It says: “If G is a Lie group and 𝔥 is a Lie subalgebra of Lie(G), then there is a unique connected Lie subgroup (not necessarily closed) H of G with Lie algebra 𝔥.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bi-invariant metrics give subgroup geodesics
 
@@ -507,15 +507,15 @@
 
 *Rules out counterexamples.* MSC 22E15 (General properties and structure of real Lie groups). arXiv math.GR. Level 3: graduate.
 
-**Definition.** A bi-invariant Riemannian metric on a Lie group is one that both left and right translations preserve. For such a metric the Levi-Civita connection on left-invariant fields is ∇ₓY = ½\[X,Y\], so ∇ₓX = 0.
+**Definition.** A bi-invariant Riemannian metric on a Lie group is a metric that both left and right translations preserve.
 
 **Problem.** For a bi-invariant metric, the geodesics through the identity are exactly the one-parameter subgroups t ↦ exp(tX), with their usual parameter.
 
-**How the definition helps.** Since ∇ₓX = ½\[X,X\] = 0, the one-parameter subgroup of X, the integral curve of X through the identity, has zero acceleration (our own). Uniqueness of a geodesic for each initial velocity gives all geodesics through the identity. A left-invariant metric is not enough: on the real affine group with orthonormal A, B and \[A,B\] = B, the Koszul formula gives ⟨∇ᵦB,A⟩ = 1, so exp(tB) is not a geodesic (our own).
+**How the definition helps.** For a bi-invariant metric, the Levi-Civita connection on left-invariant fields is ∇ₓY = ½\[X,Y\], so ∇ₓX = 0. So the one-parameter subgroup of X, an integral curve of X, has zero acceleration (our own). A geodesic is unique for each initial velocity, so these are all the geodesics through the identity. A left-invariant metric is not enough: on the real affine group, with orthonormal A, B and \[A,B\] = B, ⟨∇ᵦB,A⟩ = 1 (our own).
 
 **Paper or page:** [Dirichlet-Voronoi domain and injectivity radius of flag manifolds -- equivariant cell structure on O(3)/O(1)³](https://arxiv.org/abs/2011.06338v4). It says: “If g is a bi-invariant Riemannian metric on a Lie group G and if ∇ is the associated Levi-Civita connection, then ∀ X,Y ∈ 𝒳ₗ(G), ∇ₓ Y = ½\[X,Y\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining exp by one-parameter subgroups makes homomorphisms commute with it
 
@@ -523,7 +523,7 @@
 
 *True by definition. Confidence: medium.* MSC 22E15 (General properties and structure of real Lie groups). arXiv math.DG, math.GR. Level 3: graduate.
 
-**Definition.** Given a tangent vector X at the identity, let γ<sub>X</sub> be the unique smooth homomorphism from ℝ to G with initial velocity X. Define exp X = γ<sub>X</sub>(1).
+**Definition.** The exponential map of a Lie group G sends a tangent vector X at the identity to exp X = γ<sub>X</sub>(1). Here γ<sub>X</sub> is the unique smooth homomorphism from ℝ to G with initial velocity X, called a one-parameter subgroup.
 
 **Problem.** Let φ be a smooth homomorphism of Lie groups, with derivative dφ at the identity. Then φ(exp X) = exp(dφ(X)) for every X in the Lie algebra.
 
@@ -531,7 +531,7 @@
 
 **Wikipedia:** [Exponential map (Lie theory)](https://en.wikipedia.org/wiki/Exponential_map_%28Lie_theory%29). It says: “is the unique one-parameter subgroup of G whose tangent vector at the identity is equal to X.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Discrete central quotients preserve Lie algebras
 
@@ -539,15 +539,15 @@
 
 *Rules out counterexamples.* MSC 22E15 (General properties and structure of real Lie groups). arXiv math.GR. Level 3: graduate.
 
-**Definition.** A discrete central subgroup D of a Lie group G consists of elements that commute with every element of G, and some identity neighbourhood meets D only at the identity. Quotienting by such a D is a covering map, a local isomorphism, so it leaves the Lie algebra unchanged (our own).
+**Definition.** A subgroup D of a Lie group G is central if its elements commute with every element of G. It is discrete if some identity neighbourhood meets D only at the identity.
 
-**Problem.** Every connected Lie group with a given finite-dimensional real Lie algebra is a quotient of its simply connected integrating group by a discrete central subgroup. Conversely, each such quotient has that Lie algebra.
+**Problem.** Let G̃ be the simply connected Lie group with a given finite-dimensional real Lie algebra. The connected Lie groups with that Lie algebra are exactly the quotients of G̃ by discrete central subgroups.
 
-**How the definition helps.** A covering homomorphism is a local isomorphism, so it induces an isomorphism of Lie algebras (our own). Conversely, a connected group is the quotient of its universal covering group by a discrete normal kernel, which is central because conjugation by a connected group cannot move a point of a discrete set. A non-discrete kernel fails: ℝ² modulo a line has a smaller Lie algebra (our own).
+**How the definition helps.** The quotient map by a discrete subgroup D is a covering map, a local isomorphism, so it leaves the Lie algebra unchanged (our own). Conversely, a connected Lie group is the quotient of its universal covering group by a discrete normal kernel. The kernel is central, because conjugation by a connected group cannot move a point of a discrete set. A non-discrete kernel fails: ℝ² modulo a line has a smaller Lie algebra (our own).
 
 **Wikipedia:** [Lie group–Lie algebra correspondence](https://en.wikipedia.org/wiki/Lie_group%E2%80%93Lie_algebra_correspondence). It says: “there is a one-to-one correspondence between quotients of G̃ by discrete central subgroups and connected Lie groups having Lie algebra 𝔤”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Positive roots give complex flags
 
@@ -555,15 +555,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 22E15 (General properties and structure of real Lie groups), 22C05. arXiv math.RT. Level 3: graduate.
 
-**Definition.** Let G be a compact connected Lie group with maximal torus T, whose roots are the nonzero weights of T on the complexified Lie algebra. Choose a real linear functional ℓ that is nonzero on every root, and call α positive when ℓ(α) &gt; 0. Since ℓ is additive, a sum of two positive roots, when it is a root, is again positive.
+**Definition.** Let G be a compact connected Lie group with maximal torus T, whose roots are the nonzero weights of T on the complexified Lie algebra. Choose a real linear functional ℓ that is nonzero on every root, and call a root α positive when ℓ(α) &gt; 0.
 
 **Problem.** Use the positive root spaces as the +i eigenspace on the complexified tangent space of G/T at the identity coset. Translating this choice gives an invariant complex structure on G/T.
 
-**How the definition helps.** The bracket of the root spaces for α and β lies in the root space for α + β, which is positive when both are (our own). So the positive root spaces, together with the complexified torus algebra, are closed under bracket. By the integrability criterion, this closure makes the translated eigenspaces an integrable complex structure (our own).
+**How the definition helps.** Since ℓ is additive, a sum of two positive roots is positive when it is a root. The bracket of the root spaces for α and β lies in the root space for α + β (our own). So the positive root spaces, together with the complexified torus algebra, are closed under bracket. By the integrability criterion, this closure makes the translated eigenspaces an integrable complex structure (our own).
 
 **Paper or page:** [The Orbit Method for Compact Connected Lie Groups](https://arxiv.org/abs/0906.4915v1). It says: “Then J is integrable if and only if P is closed under the Lie bracket.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Simply connected Lie groups are determined by their Lie algebras
 
@@ -571,11 +571,11 @@
 
 *Rules out counterexamples.* MSC 22E15 (General properties and structure of real Lie groups), 22E60. arXiv math.GR, math.DG. Level 3: graduate.
 
-**Definition.** A Lie group is simply connected if it is connected and every loop in it contracts to a point. So continuing a map defined near the identity along paths never depends on the path chosen (our own).
+**Definition.** A Lie group is simply connected if it is connected and every loop in it contracts to a point.
 
 **Problem.** Passing to the Lie algebra is an equivalence from the category of simply connected Lie groups to the category of finite-dimensional real Lie algebras.
 
-**How the definition helps.** Lie’s second theorem uses simple connectivity to integrate each Lie algebra homomorphism to a unique group homomorphism, so the functor is fully faithful. Lie’s third theorem and the universal cover give a simply connected group for each finite-dimensional real Lie algebra (our own). Without simple connectivity it fails: the inverse of the differential of SU(2) → SO(3) does not integrate to a homomorphism SO(3) → SU(2).
+**How the definition helps.** Because every loop contracts, continuing a local homomorphism along paths does not depend on the path chosen (our own). So Lie’s second theorem integrates each Lie algebra homomorphism to a unique group homomorphism, and the functor is fully faithful. Lie’s third theorem and the universal cover give a simply connected group for each finite-dimensional real Lie algebra (our own). Without simple connectivity it fails: the inverse of the differential of SU(2) → SO(3) does not integrate to a homomorphism SO(3) → SU(2).
 
 **nLab:** [Lie's three theorems](https://ncatlab.org/nlab/show/Lie%27s+three+theorems), [Lie group](https://ncatlab.org/nlab/show/Lie+group), [Lie integration](https://ncatlab.org/nlab/show/Lie+integration). It says: “The category of local Lie groups is equivalent to the category of connected and simply connected Lie groups.”
 
@@ -594,11 +594,11 @@
 
 **Problem.** Every connected nilpotent Lie group is unimodular, where nilpotent means that sufficiently long iterated commutators are trivial.
 
-**How the definition helps.** For X in the Lie algebra, Ad(exp X) is the exponential of the nilpotent map ad X, so its determinant is e to the trace of ad X, which is 1 (our own). Exponentials generate a connected Lie group, so every element has \|det Ad(g)\| = 1 (our own). The determinant formula itself comes from how conjugation changes a left-invariant volume form.
+**How the definition helps.** For X in the Lie algebra, Ad(exp X) is the exponential of the nilpotent map ad X (our own). Its determinant is e to the power of the trace of ad X, and that trace is 0 (our own). Exponentials generate a connected Lie group, so every element has \|det Ad(g)\| = 1 (our own). The determinant formula itself comes from how conjugation changes a left-invariant volume form.
 
 **Wikipedia:** [Haar measure](https://en.wikipedia.org/wiki/Haar_measure). It says: “This means also that the modular function can be computed, as the absolute value of the determinant of the adjoint representation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Universal complexification extends complex representations uniquely
 
@@ -606,7 +606,7 @@
 
 *True by definition.* MSC 22E15 (General properties and structure of real Lie groups), 22E46. arXiv math.RT, math.GR. Level 3: graduate.
 
-**Definition.** A universal complexification of a real Lie group G is a continuous homomorphism j from G to a complex Lie group through which every continuous homomorphism from G to a complex Lie group factors uniquely by a holomorphic homomorphism.
+**Definition.** A universal complexification of a real Lie group G is a continuous homomorphism j from G to a complex Lie group C. Every continuous homomorphism f from G to a complex Lie group must factor as f = h ∘ j for a unique holomorphic homomorphism h.
 
 **Problem.** Each continuous finite-dimensional complex representation of a real Lie group extends uniquely to a holomorphic representation of its universal complexification.
 
@@ -614,7 +614,7 @@
 
 **Wikipedia:** [Complexification (Lie group)](https://en.wikipedia.org/wiki/Complexification_%28Lie_group%29). It says: “every continuous homomorphism of the original group into another complex Lie group extends compatibly to a complex analytic homomorphism between the complex Lie groups”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Positive gradings give group dilations
 
@@ -622,15 +622,15 @@
 
 *True by definition.* MSC 22E25 (Nilpotent and solvable Lie groups). arXiv math.GR. Level 3: graduate.
 
-**Definition.** A positive grading splits a Lie algebra into spaces of positive integer weight, so that the bracket of weights i and j lies in weight i + j. The dilation with factor r &gt; 0 multiplies weight-j vectors by rʲ, and it preserves brackets because rⁱrʲ = rⁱ⁺ʲ.
+**Definition.** A positive grading of a Lie algebra writes it as a direct sum of subspaces V₁, V₂, … with \[Vᵢ, Vⱼ\] inside Vᵢ₊ⱼ. The dilation with factor r &gt; 0 multiplies each vector of Vⱼ by rʲ.
 
-**Problem.** Every positively graded finite-dimensional real Lie algebra gives a family of group automorphisms on its simply connected Lie group. Applying two of these multiplies their dilation factors.
+**Problem.** The dilations of a positively graded finite-dimensional real Lie algebra lift to automorphisms of its simply connected Lie group. The lifts of the dilations by r and s compose to the lift of the dilation by rs.
 
-**How the definition helps.** Each dilation is a Lie algebra automorphism with inverse the dilation by 1/r, and the dilations by r and s compose to the dilation by rs (our own). Lie’s integration theorem lifts each dilation to a unique automorphism of the simply connected group. Uniqueness carries composition along (our own).
+**How the definition helps.** A dilation preserves brackets because rⁱrʲ = rⁱ⁺ʲ, so it is a Lie algebra automorphism (our own). The dilations by r and s compose to the dilation by rs (our own). Lie’s integration theorem lifts each dilation to a unique automorphism of the simply connected group. Uniqueness carries composition along (our own).
 
 **Paper or page:** [Characteristically nilpotent Lie groups with flat coadjoint orbits](https://arxiv.org/abs/2408.10660v2). It says: “𝔤 admits a family of dilations.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Heisenberg coefficients integrate modulo the center
 
@@ -638,15 +638,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 22E27 (Representations of nilpotent and solvable Lie groups (special orbital integrals, non-type I representations, etc.)). arXiv math.RT. Level 3: graduate.
 
-**Definition.** An irreducible unitary representation π of G is square integrable modulo its center Z if some nonzero coefficient g ↦ ⟨π(g)v,w⟩ has absolute value in L²(G/Z). This makes sense because central elements act by unit scalars, so the absolute value is constant along each coset of Z.
+**Definition.** Let π be an irreducible unitary representation of a locally compact group G with center Z. The representation π is square integrable modulo the center if some nonzero coefficient g ↦ ⟨π(g)v,w⟩ has absolute value in L²(G/Z). This makes sense because central elements act by unit scalars, so the absolute value is constant along each coset of Z.
 
 **Problem.** The Schrödinger representation of the real Heisenberg group is square integrable modulo its center, but not square integrable on the full group.
 
-**How the definition helps.** On the Heisenberg group the coefficient’s absolute value is constant along the real center, so its square integral over G is infinite, while over G/Z it can be finite (our own). The Schrödinger representation acts on L²(ℝ) by translations and multiplications by phases. Parseval’s identity makes the integral over G/Z proportional to the product of the squared norms of v and w.
+**How the definition helps.** The absolute value of a coefficient is constant along the center, a copy of ℝ, so its square integral over G is infinite (our own). The Schrödinger representation acts on L²(ℝ) by translations and multiplications by phases. Over G/Z, Parseval’s identity makes the square integral proportional to the product of the squared norms of v and w.
 
 **Paper or page:** [Characteristically nilpotent Lie groups with flat coadjoint orbits](https://arxiv.org/abs/2408.10660v2). It says: “π is square-integrable modulo Z”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Brackets give coadjoint symplectic forms
 
@@ -654,15 +654,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 22E60 (Lie algebras of Lie groups). arXiv math.RT. Level 3: graduate.
 
-**Definition.** On a coadjoint orbit, pair two tangent directions at a point ξ by applying ξ to the bracket of the Lie algebra elements X, Y that generate them: ω\_ξ(X♯,Y♯) = ξ(\[X,Y\]). The generated tangent vector X♯ is zero exactly when ξ(\[X,Y\]) = 0 for all Y, so the formula is well defined and nondegenerate.
+**Definition.** A coadjoint orbit is an orbit of a Lie group acting on the dual of its Lie algebra. Each Lie algebra element X generates a tangent vector X♯ at each point ξ of the orbit. The Kirillov–Kostant–Souriau form on the orbit is ω\_ξ(X♯,Y♯) = ξ(\[X,Y\]).
 
-**Problem.** This formula gives each coadjoint orbit a symplectic form, an alternating pairing with zero kernel and zero exterior derivative.
+**Problem.** The Kirillov–Kostant–Souriau form is a well-defined symplectic form on each coadjoint orbit. That is, it is an alternating pairing of tangent vectors with zero kernel and zero exterior derivative.
 
-**How the definition helps.** The directions that pair to zero with everything are exactly those with X♯ = 0, so the form has zero kernel on the orbit (our own). Closedness holds because dω expands into a sum of three nested brackets, which vanishes by the Jacobi identity.
+**How the definition helps.** The tangent vector X♯ at ξ is zero exactly when ξ(\[X,Y\]) = 0 for all Y. So the formula does not depend on the choice of X and Y, and it has zero kernel (our own). Closedness holds because dω expands into a sum of three nested brackets, which vanishes by the Jacobi identity.
 
 **Paper or page:** [The Orbit Method for Compact Connected Lie Groups](https://arxiv.org/abs/0906.4915v1). It says: “ω is a symplectic 2-form on Oλ and the coadjoint action is Hamiltonian with Lie algebra homomorphism μ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the bracket by differentiating conjugation makes ad the derivative of Ad
 
@@ -670,7 +670,7 @@
 
 *True by definition. Confidence: medium.* MSC 22E60 (Lie algebras of Lie groups), 22E15. arXiv math.DG, math.RT. Level 3: graduate.
 
-**Definition.** For g in a Lie group G, let Ad(g) be the derivative at the identity of h ↦ ghg⁻¹. For tangent vectors X,Y at the identity, define \[X,Y\] as the derivative of Ad(exp(tX))Y at t = 0.
+**Definition.** For g in a Lie group G, the adjoint map Ad(g) is the derivative at the identity of h ↦ ghg⁻¹. The Lie bracket \[X,Y\] of tangent vectors X, Y at the identity is the derivative of Ad(exp(tX))Y at t = 0.
 
 **Problem.** The derivative of Ad at the identity is ad, the map sending X to the operator Y ↦ \[X, Y\].
 
@@ -678,7 +678,7 @@
 
 **nLab:** [adjoint action](https://ncatlab.org/nlab/show/adjoint+action). It says: “Differentiating the above example also in the second argument, yields the adjoint action of a Lie algebra on itself”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Left-invariant fields preserve brackets under differentiation
 
@@ -686,15 +686,15 @@
 
 *True by definition.* MSC 22E60 (Lie algebras of Lie groups). arXiv math.GR. Level 3: graduate.
 
-**Definition.** Each tangent vector X at the identity of a Lie group translates to a left-invariant vector field, and the Lie bracket is the commutator of these fields as differential operators on smooth functions. Because a homomorphism φ carries left translations to left translations, the fields of X and dφ(X) are φ-related: X(f∘φ) = (dφ(X)f)∘φ for every smooth f (our own).
+**Definition.** Each tangent vector X at the identity of a Lie group extends by left translations to a left-invariant vector field. The Lie bracket \[X,Y\] is the commutator XY − YX of these fields, viewed as differential operators on smooth functions.
 
 **Problem.** The derivative at the identity of a smooth Lie group homomorphism preserves the Lie bracket.
 
-**How the definition helps.** So pullback by φ turns the field of dφ(X) into the field of X, and hence turns commutators into commutators (our own). Evaluating at the identity gives dφ\[X,Y\] = \[dφ(X), dφ(Y)\] (our own).
+**How the definition helps.** A homomorphism φ carries left translations to left translations, so X(f∘φ) = (dφ(X)f)∘φ for every smooth f (our own). So composing with φ turns the field of dφ(X) into the field of X, and hence turns commutators into commutators (our own). Evaluating at the identity gives dφ\[X,Y\] = \[dφ(X), dφ(Y)\] (our own).
 
 **Paper or page:** [The Orbit Method for Compact Connected Lie Groups](https://arxiv.org/abs/0906.4915v1). It says: “Then by taking the derivative of φ at e we obtain a homomorphism of Lie algebras”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Left-invariant vector fields make the Jacobi identity free for Lie groups
 
@@ -702,7 +702,7 @@
 
 *True by definition.* MSC 22E60 (Lie algebras of Lie groups), 17B66. arXiv math.DG, math.RT. Level 3: graduate.
 
-**Definition.** The Lie algebra of a Lie group G consists of its left-invariant vector fields, viewed as differential operators on smooth functions, with bracket the commutator XY − YX.
+**Definition.** The Lie algebra of a Lie group G consists of its left-invariant vector fields, viewed as differential operators on smooth functions. Its bracket is the commutator \[X,Y\] = XY − YX.
 
 **Problem.** The bracket of left-invariant vector fields satisfies the Jacobi identity.
 
@@ -710,7 +710,7 @@
 
 **Wikipedia:** [Lie group](https://en.wikipedia.org/wiki/Lie_group). It says: “Vector fields on any smooth manifold M can be thought of as derivations X of the ring of smooth functions on the manifold”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Compact generation connects coset graphs
 
@@ -722,11 +722,11 @@
 
 **Problem.** A locally compact group whose connected components are singletons admits a Cayley–Abels graph exactly when it is compactly generated.
 
-**How the definition helps.** Take a compact open subgroup U from van Dantzig’s theorem and finitely many double cosets UsU covering the compact generating set; they give edges on G/U and a connected graph of finite valency (our own). Conversely, connectivity makes U and finitely many neighbour representatives generate G, and that set is compact. An infinite discrete direct sum of two-element groups is not compactly generated and has no such graph (our own).
+**How the definition helps.** Van Dantzig’s theorem gives a compact open subgroup U, and finitely many double cosets UsU cover the compact generating set (our own). Joining gU to gusU for each such s and each u in U gives a connected graph of finite valency on G/U (our own). Conversely, connectivity makes U and finitely many neighbour representatives generate G, and that set is compact. An infinite discrete direct sum of two-element groups is not compactly generated and has no such graph (our own).
 
 **Paper or page:** [Discretisable quasi-actions I: Topological completions and hyperbolicity](https://arxiv.org/abs/2207.04401v2). It says: “Let G be a compactly generated locally compact group containing a compact open subgroup. Then G acts geometrically on its Cayley–Abels graph.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lie quotients detect dense powers
 
@@ -734,11 +734,11 @@
 
 *True by definition.* MSC 22D05 (General properties and structure of locally compact groups). arXiv math.GR. Level 4: research.
 
-**Definition.** A connected locally compact Hausdorff group G carries the inverse limit topology of its directed family of Lie quotients G/K, with K compact and normal, by the Gleason–Yamabe theorem. So every nonempty open set of G contains the preimage of a nonempty open set of one Lie quotient.
+**Definition.** A Lie quotient of a connected locally compact Hausdorff group G is a quotient G/K, by a compact normal subgroup K, that is a Lie group.
 
-**Problem.** Fix a connected locally compact Hausdorff group G and a positive integer k. The kth powers are dense in G exactly when they are dense in every Lie quotient G/K with K compact and normal.
+**Problem.** Fix a connected locally compact Hausdorff group G and a positive integer k. The kth powers are dense in G exactly when they are dense in every Lie quotient of G.
 
-**How the definition helps.** Basic open sets come from one Lie quotient, so density of kth powers can be tested quotient by quotient. If xᵏK lies in an open set V of G/K, then xᵏ lies in the preimage of V (our own). Conversely, each quotient map sends dense sets onto dense sets and kth powers to kth powers (our own).
+**How the definition helps.** By the Gleason–Yamabe theorem, G carries the inverse limit topology of its Lie quotients. So every nonempty open set of G contains the preimage of a nonempty open set of one Lie quotient. If xᵏK lies in an open set V of G/K, then xᵏ lies in the preimage of V (our own). Conversely, each quotient map sends dense sets onto dense sets and kth powers to kth powers (our own).
 
 **Paper or page:** [Cartan subgroups in connected locally compact groups](https://arxiv.org/abs/2310.15564v1). It says: “Then Pₖ(G) is dense in G if and only if Pₖ(Gα) is dense in Gα for every α.”
 
@@ -756,7 +756,7 @@
 
 **Problem.** Let G be a locally compact group generated by a compact set. G is noncompact exactly when it admits a Borel, or equivalently clopen, translation-like action of ℤ.
 
-**How the definition helps.** Piecewise translations give free integer steps even in groups with no element of infinite order (our own). They preserve right Haar measure, so the disjoint translates of a set meeting each orbit once would give a compact G zero or infinite total measure. The locally compact geometric Burnside theorem supplies a clopen action for every noncompact compactly generated G (our own).
+**How the definition helps.** Piecewise translations give free integer steps even in groups with no element of infinite order (our own). They preserve right Haar measure, so the disjoint translates of a set meeting each orbit once would give compact G measure zero or infinity. The locally compact geometric Burnside theorem supplies a clopen action for every noncompact compactly generated G (our own).
 
 **Paper or page:** [The Burnside problem for locally compact groups](https://arxiv.org/abs/1812.11743v1). It says: “G is non-compact. G admits a Borel (or equivalently clopen) translation-like action by ℤ.”
 
@@ -770,7 +770,7 @@
 
 *True by definition.* MSC 22D45 (Automorphism groups of locally compact groups). arXiv math.GR. Level 4: research.
 
-**Definition.** The scale of an element g of a totally disconnected locally compact group measures how fast g spreads a compact open subgroup U. It is the limit of the nth roots of the number of right cosets in the U-orbit of Ugⁿ, and it equals the minimum of \[U : U ∩ g⁻¹Ug\] for every choice of U.
+**Definition.** The scale s(g) of an element g of a totally disconnected locally compact group measures how fast g spreads a compact open subgroup U. It is the limit of the nth roots of the number of right cosets Ugⁿu with u in U. The limit does not depend on U.
 
 **Problem.** Quotienting a totally disconnected locally compact group by a compact normal subgroup does not change the scale of any element.
 
@@ -778,7 +778,7 @@
 
 **Paper or page:** [Cayley--Abels graphs and invariants of totally disconnected, locally compact groups](https://arxiv.org/abs/2105.12630), [Cayley--Abels graphs and invariants of totally disconnected, locally compact groups](https://arxiv.org/abs/2105.12630). It says: “If g ∈ G, then s₍G⁄K₎(gK) = s(g).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Growth makes scale exponentiate
 
@@ -786,15 +786,15 @@
 
 *True by definition.* MSC 22D45 (Automorphism groups of locally compact groups). arXiv math.GR. Level 4: research.
 
-**Definition.** The scale of g measures how fast the orbits of a compact open subgroup U on cosets grow. Fix U in a totally disconnected locally compact Hausdorff group G, and take the limit as n → ∞ of the nth root of \|{Ugⁿu ∣ u ∈ U}\|.
+**Definition.** Let U be a compact open subgroup of a totally disconnected locally compact Hausdorff group G. The scale s(g) of an element g is the limit of the nth roots of the number of right cosets Ugⁿu with u in U. It measures how fast g spreads U.
 
 **Problem.** For every positive integer m, the scale of gᵐ is the mth power of the scale of g.
 
-**How the definition helps.** For gᵐ, the nth orbit count is the (mn)th orbit count for g, so its nth root is the mth power of the (mn)th root, which tends to s(g)ᵐ (our own). The real work is the orbit growth theorem: the limit exists and does not depend on U.
+**How the definition helps.** The nth coset count for gᵐ is the (mn)th coset count for g (our own). So its nth root is the mth power of the (mn)th root, which tends to s(g)ᵐ (our own). The real work is the orbit growth theorem: the limit exists and does not depend on U.
 
 **Paper or page:** [Cayley--Abels graphs and invariants of totally disconnected, locally compact groups](https://arxiv.org/abs/2105.12630). It says: “If g ∈ G then s(g) = limₙ→∞ \|(αgⁿ)G₍α₎\|¹⁄ⁿ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Synthetic Maurer–Cartan forms make flatness the identity x⁻¹y·y⁻¹z = x⁻¹z
 
@@ -802,7 +802,7 @@
 
 *True by definition. Confidence: medium.* MSC 22E15 (General properties and structure of real Lie groups), 58A03. arXiv math.DG. Level 4: research.
 
-**Definition.** In synthetic differential geometry, the left Maurer–Cartan form of a Lie group assigns θ(x,y) = x⁻¹y to every first-order neighbouring pair x,y.
+**Definition.** Synthetic differential geometry allows pairs of points that are infinitesimally close to first order, called neighbours. There, the left Maurer–Cartan form θ of a Lie group assigns the group element θ(x,y) = x⁻¹y to each pair of neighbours x, y.
 
 **Problem.** The left Maurer–Cartan form θ of a Lie group satisfies the Maurer–Cartan equation dθ + ½\[θ,θ\] = 0. This equation says that θ has zero curvature when viewed as a connection, a rule for comparing nearby fibers.
 
@@ -810,7 +810,7 @@
 
 **nLab:** [Maurer-Cartan form](https://ncatlab.org/nlab/show/Maurer-Cartan+form). It says: “θ(x,y) θ(y,z) = θ(x,z). This is what analytically becomes the statement of vanishing curvature.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Differences lower group polynomial degree
 
@@ -820,9 +820,9 @@
 
 **Definition.** For a function f from a group G to an abelian group, define Δₕf(x) = f(xh) − f(x). For an integer d ≥ 0, f has Leibman degree at most d if every composition of d + 1 differences vanishes identically.
 
-**Problem.** If f has degree at most d, with d ≥ 1, then every difference Δₕf has degree at most d − 1.
+**Problem.** If f has Leibman degree at most d, with d ≥ 1, then every difference Δₕf has Leibman degree at most d − 1.
 
-**How the definition helps.** Counting differences makes the degree drop immediate. In our own proof, d differences applied after Δₕ give d + 1 differences of f, hence zero. No computation of translations in coordinates is needed.
+**How the definition helps.** Applying d differences to Δₕf applies d + 1 differences to f, which gives zero by the definition (our own). No computation of translations in coordinates is needed.
 
 **Paper or page:** [Polynomial and horizontally polynomial functions on Lie groups](https://arxiv.org/abs/2011.13665v1). It says: “f is represented by a function that is polynomial in exponential chart”
 
@@ -836,11 +836,11 @@
 
 *True by definition.* MSC 22E30 (Analysis on real and complex Lie groups). arXiv math.GR. Level 4: research.
 
-**Definition.** A smooth real function f on a connected Lie group has Leibman degree at most d if every composition of d + 1 differences Δₕf(x) = f(xh) − f(x) vanishes. Equivalently, every composition of d + 1 left-invariant vector fields annihilates f, so the degree counts the derivatives f survives.
+**Definition.** A difference of a smooth real function f on a connected Lie group is Δₕf(x) = f(xh) − f(x), for a group element h. The function f has Leibman degree at most d if every composition of d + 1 differences sends f to zero.
 
-**Problem.** The product of two smooth functions of Leibman degrees at most d and e has degree at most d + e.
+**Problem.** On a connected Lie group, the product of two smooth functions of Leibman degrees at most d and e has Leibman degree at most d + e.
 
-**How the definition helps.** By the derivative test, the product rule writes d + e + 1 derivatives of fg as a sum of terms, each splitting the derivatives between the two factors (our own). Every term puts more than d derivatives on f or more than e on g, so it vanishes. The equivalence with differences transfers the result to Leibman degree.
+**How the definition helps.** A theorem gives a derivative test: Leibman degree at most d means that every composition of d + 1 left-invariant vector fields annihilates f. By the product rule, d + e + 1 derivatives of fg are a sum of terms that split them between f and g (our own). Every term puts more than d derivatives on f or more than e on g, so it vanishes.
 
 **Paper or page:** [Polynomial and horizontally polynomial functions on Lie groups](https://arxiv.org/abs/2011.13665v1). It says: “Then φ is a polynomial with degree at most d à la Leibman”
 
@@ -854,7 +854,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 22E41 (Continuous cohomology of Lie groups), 20J06. arXiv math.GR, math.AT. Level 4: research.
 
-**Definition.** Smooth Lie group cohomology Hⁿ(G,A) uses cochains that are smooth only locally. It is the hypercohomology of the nerve of G, whose degree-p manifold is Gᵖ, with coefficients in the sheaves of smooth A-valued functions, for an abelian Lie group A with trivial G-action.
+**Definition.** Let A be an abelian Lie group with trivial action of a Lie group G. Smooth Lie group cohomology Hⁿ(G,A) uses cochains that are smooth only locally, on the sets of open covers of the powers Gᵖ. In technical terms, it is the sheaf hypercohomology of the simplicial manifold with pieces Gᵖ, with coefficients in smooth A-valued functions.
 
 **Problem.** The group H²(G, A) classifies all central extensions A → Ĝ → G that are locally trivial principal A-bundles. For discrete A, Hⁿ(G, A) equals the cohomology of the classifying space BG.
 
@@ -873,9 +873,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 22E46 (Semisimple Lie groups and their representations), 22E30. arXiv math.RT. Level 4: research.
 
-**Definition.** The distribution character of an irreducible unitary representation π of a connected real semisimple Lie group G with finite centre averages the operators before taking a trace. It sends each smooth compactly supported test function f to tr(∫ f(g)π(g) dg), for a fixed Haar measure dg.
+**Definition.** Let π be an irreducible unitary representation of a connected real semisimple Lie group G with finite centre. The distribution character of π sends each smooth compactly supported function f on G to tr(∫ f(g)π(g) dg), for a fixed Haar measure dg.
 
-**Problem.** This character exists and is invariant under conjugation. Harish-Chandra’s regularity theorem says it is given by a locally integrable function, one that is integrable on every compact subset.
+**Problem.** The distribution character of π exists and is invariant under conjugation. It is given by a locally integrable function, one that is integrable on every compact subset.
 
 **How the definition helps.** In infinite dimensions π(g) has no trace, but Harish-Chandra’s trace-class theorem makes the averaged operator trace class, so the formula defines a distribution. Conjugating the test function conjugates the averaged operator and keeps its trace (our own). Harish-Chandra’s regularity theorem represents this distribution by a locally integrable function (our own).
 
@@ -892,17 +892,17 @@
 
 *Makes the theorem clean to state or prove.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields). arXiv math.RT. Level 4: research.
 
-**Definition.** For G = SL₂(F) over a nonarchimedean local field, with B upper triangular and χ a smooth diagonal character, normalized induction acts by right translation on locally constant f from G to ℂ with f(bg) = \|a\|χ(diag(a,a⁻¹))f(g), where a is the first diagonal entry of b. The factor \|a\| is the square root of the modular character \|a\|² of B. So the product of a function for χ and one for χ⁻¹ transforms by exactly the factor that integration over the cosets of B in G needs.
+**Definition.** Let B be the upper triangular subgroup of G = SL₂(F), for a nonarchimedean local field F. Normalized induction from a character χ of the diagonal subgroup is the space of locally constant f: G → ℂ with f(bg) = \|a\|χ(diag(a,a⁻¹))f(g). Here a is the first diagonal entry of b in B, and G acts by right translation.
 
 **Problem.** For a character χ with open kernel, the smooth dual of normalized induction from χ is normalized induction from χ⁻¹. The smooth dual consists of linear functionals with open stabilizer.
 
-**How the definition helps.** The product of functions induced from χ and χ⁻¹ picks up \|a\|², which makes its integral over a maximal compact subgroup a G-invariant pairing (our own explanation). Identifying every smooth functional through this pairing takes a separate duality theorem.
+**How the definition helps.** The factor \|a\| is the square root of the modular character \|a\|² of B. So the product of a function for χ and a function for χ⁻¹ picks up exactly \|a\|² (our own explanation). That is the factor that makes its integral over a maximal compact subgroup a G-invariant pairing (our own explanation). Identifying every smooth functional through this pairing takes a separate duality theorem.
 
 **Wikipedia:** [Induced representation](https://en.wikipedia.org/wiki/Induced_representation). It says: “With the addition of the normalizing factors this induction functor takes unitary representations to unitary representations.”
 
 **Paper or page:** [Representations of SL₂(F)](https://arxiv.org/abs/2404.11188). It says: “The smooth dual of iᴳ′₍B′₎(χ) is iᴳ′₍B′₎(χ⁻¹).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Order selects Langlands quotients
 
@@ -910,7 +910,7 @@
 
 *Rules out counterexamples.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F70. arXiv math.RT, math.NT. Level 4: research.
 
-**Definition.** A standard module for GLₙ over a p-adic field is normalized parabolic induction, from the upper block triangular subgroup, of irreducible tempered complex representations σ₁,…,σᵣ on the diagonal blocks. Each σᵢ is twisted by \|det\| raised to a real exponent sᵢ, with s₁ &gt; ⋯ &gt; sᵣ. The decreasing order is what picks out one irreducible quotient (our own).
+**Definition.** A standard module for GLₙ over a p-adic field is a representation induced from an upper block triangular subgroup by normalized parabolic induction. The inducing data are irreducible tempered complex representations σ₁,…,σᵣ of the diagonal blocks, where tempered is a growth bound that we omit. Each σᵢ is twisted by \|det\| raised to a real exponent sᵢ, with s₁ &gt; ⋯ &gt; sᵣ.
 
 **Problem.** Each standard module has a unique irreducible quotient. Every irreducible smooth complex representation of GLₙ, one where every vector has an open stabilizer, occurs this way with ordered data unique up to isomorphism.
 
@@ -918,7 +918,7 @@
 
 **Paper or page:** [The local Langlands conjecture](https://arxiv.org/abs/2510.00632v1). It says: “admits a unique irreducible quotient J(P,σ,ν).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A Tannakian dual group is functorial in automorphisms of G
 
@@ -944,11 +944,11 @@
 
 *True by definition.* MSC 22E57 (Geometric Langlands program: representation-theoretic aspects), 14D24. arXiv math.RT, math.AG. Level 4: research.
 
-**Definition.** The affine Grassmannian of an algebraic group G is the quotient G(ℂ((t)))/G(ℂ\[\[t\]\]) of Laurent-series loops by power-series loops. For a torus T, each Laurent loop is a power-series loop times tᵝ for a unique cocharacter β. So the reduced affine Grassmannian of T is the discrete set X\_\*(T) of cocharacters.
+**Definition.** The affine Grassmannian of an algebraic group G is the quotient G(ℂ((t)))/G(ℂ\[\[t\]\]) of Laurent-series loops by power-series loops. A cocharacter β of a torus T is a homomorphism from the multiplicative group to T, and it gives the Laurent loop tᵝ.
 
 **Problem.** For a complex torus T, the T(ℂ\[\[t\]\])-equivariant perverse sheaves on the affine Grassmannian, with convolution, form the tensor category of representations of the dual torus.
 
-**How the definition helps.** A discrete space carries only graded vector spaces, here graded by X\_\*(T), and convolution adds the grading (our own). The dual torus has X\_\*(T) as its character lattice, so its representations are also X\_\*(T)-graded vector spaces with the same tensor product (our own). The work for a general reductive group is the Mirković–Vilonen theorem, where the orbits are no longer points (our own).
+**How the definition helps.** Each Laurent loop of T is a power-series loop times tᵝ for a unique cocharacter β, so the reduced affine Grassmannian is the discrete set X\_\*(T). A discrete space carries only graded vector spaces, here graded by X\_\*(T), and convolution adds the grading (our own). The dual torus has X\_\*(T) as its character lattice, so its representations are also X\_\*(T)-graded vector spaces with the same tensor product (our own). The work for a general reductive group is the Mirković–Vilonen theorem, where the orbits are no longer points (our own).
 
 **nLab:** [geometric Satake equivalence](https://ncatlab.org/nlab/show/geometric+Satake+equivalence). It says: “Then one has an equivalence of symmetric monoidal abelian categories DMod(Gr<sub>G</sub>)<sup>𝓛⁺G</sup> ≃ Rep(ᴸG)”
 

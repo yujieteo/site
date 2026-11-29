@@ -4,7 +4,7 @@
 
 *Rules out counterexamples.* MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 2: later undergraduate.
 
-**Definition.** A unitary map is a linear isometry between Hilbert spaces that is also onto. Preserving norms gives U∗U = I, and being onto turns this left inverse into a two-sided one.
+**Definition.** A unitary map is a linear isometry between Hilbert spaces that is also onto. An isometry is a linear map U that preserves norms: ‖Ux‖ = ‖x‖ for every x.
 
 **Problem.** The adjoint of a unitary map is its inverse.
 
@@ -12,7 +12,7 @@
 
 **Paper or page:** [Linear Transformation is Isomorphism iff Inverse Equals Adjoint](https://proofwiki.org/wiki/Linear_Transformation_is_Isomorphism_iff_Inverse_Equals_Adjoint). It says: “U is invertible and U⁻¹ = U∗, where U∗ denotes the adjoint of U.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Taking adjoints preserves the operator norm
 
@@ -20,15 +20,15 @@
 
 *True by definition.* MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 2: later undergraduate.
 
-**Definition.** On Hilbert spaces, the operator norm of T is the supremum of \|⟨Tx,y⟩\| over unit vectors x and y. The adjoint is defined by ⟨Tx,y⟩ = ⟨x,T∗y⟩, so it gives the same numbers, up to conjugation, with x and y swapped.
+**Definition.** On Hilbert spaces, the operator norm of a bounded operator T is the supremum of \|⟨Tx,y⟩\| over unit vectors x and y. The adjoint T∗ is the operator with ⟨Tx,y⟩ = ⟨x,T∗y⟩ for all x and y.
 
 **Problem.** A bounded operator between Hilbert spaces and its adjoint have the same operator norm.
 
-**How the definition helps.** The two-vector formula for T∗ runs over the same absolute values as for T, so the suprema agree (our own). This formula equals the usual supremum of ‖Tx‖, since Cauchy–Schwarz bounds \|⟨Tx,y⟩\| by ‖Tx‖ and y along Tx attains it (our own).
+**How the definition helps.** Since \|⟨T∗y,x⟩\| = \|⟨Tx,y⟩\|, the two-vector formula for T∗ runs over the same numbers as for T, so the suprema agree (our own). This formula equals the usual supremum of ‖Tx‖, since Cauchy–Schwarz bounds \|⟨Tx,y⟩\| by ‖Tx‖ and y along Tx attains it (our own).
 
 **Paper or page:** [Norm of Adjoint](https://proofwiki.org/wiki/Norm_of_Adjoint). It says: “\\norm A\_{\\map B {H, K} }<sup>2</sup> = \\norm {A<sup>\*}\_{\\map</sup> B {K, H} }<sup>2</sup>”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The adjoint turns a kernel into an orthogonal complement
 
@@ -36,15 +36,15 @@
 
 *True by definition.* MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 2: later undergraduate.
 
-**Definition.** The adjoint T∗ is defined by ⟨Tx,y⟩ = ⟨x,T∗y⟩ for all x and y. So x is perpendicular to every output T∗y exactly when Tx is perpendicular to every y.
+**Definition.** The adjoint of a bounded linear map T between Hilbert spaces is the map T∗ with ⟨Tx,y⟩ = ⟨x,T∗y⟩ for all x and y.
 
 **Problem.** For a bounded linear map T between Hilbert spaces, Tx = 0 exactly when x is perpendicular to every output of the adjoint.
 
-**How the definition helps.** A vector perpendicular to every y, including itself, is zero, so Tx = 0 (our own). Conversely, Tx = 0 makes every ⟨x,T∗y⟩ vanish (our own).
+**How the definition helps.** By the definition, x is perpendicular to every output T∗y exactly when Tx is perpendicular to every y. A vector perpendicular to every y, including itself, is zero, so the second condition means Tx = 0 (our own).
 
 **Paper or page:** [Kernel of Linear Transformation is Orthocomplement of Image of Adjoint](https://proofwiki.org/wiki/Kernel_of_Linear_Transformation_is_Orthocomplement_of_Image_of_Adjoint). It says: “ker A = (im A∗)⊥”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The inner product definition turns adjoint existence into Riesz representation
 
@@ -52,15 +52,15 @@
 
 *True by definition.* MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 2: later undergraduate.
 
-**Definition.** The adjoint T∗ is defined, with no basis, by ⟨Tx,y⟩ = ⟨x,T∗y⟩ for all x and y. For each fixed y, this asks for the vector that represents the bounded functional x ↦ ⟨Tx,y⟩.
+**Definition.** An adjoint of a bounded linear map T between Hilbert spaces is a map T∗ with ⟨Tx,y⟩ = ⟨x,T∗y⟩ for all x and y. The definition uses no basis.
 
 **Problem.** Every bounded linear map between Hilbert spaces has a unique bounded adjoint.
 
-**How the definition helps.** Riesz representation gives exactly one such vector T∗y, with norm at most ‖T‖‖y‖ (our own). Uniqueness then makes T∗ linear in y, with the inner product linear in its first variable (our own).
+**How the definition helps.** For each fixed y, the definition asks for a vector that represents the bounded functional x ↦ ⟨Tx,y⟩. Riesz representation gives exactly one such vector T∗y, with norm at most ‖T‖‖y‖ (our own). Uniqueness then makes T∗ linear in y, with the inner product linear in its first variable (our own).
 
 **Paper or page:** [Existence and Uniqueness of Adjoint](https://proofwiki.org/wiki/Existence_and_Uniqueness_of_Adjoint). It says: “each bounded linear transformation between Hilbert spaces has a unique adjoint.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Invertibility makes polynomial spectral mapping a factorization
 
@@ -68,7 +68,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 47A10 (Spectrum, resolvent). arXiv math.FA. Level 2: later undergraduate.
 
-**Definition.** The spectrum σ(T) of a bounded operator is the set of scalars λ for which T − λI has no bounded inverse. Invertibility of a product of commuting operators can be tested factor by factor (our own).
+**Definition.** The spectrum σ(T) of a bounded operator T is the set of scalars λ for which T − λI has no bounded inverse.
 
 **Problem.** For a bounded operator T on a nonzero complex Banach space and a polynomial p, σ(p(T)) = p(σ(T)).
 
@@ -76,7 +76,7 @@
 
 **Paper or page:** [Spectral Mapping Theorem for Polynomials](https://proofwiki.org/wiki/Spectral_Mapping_Theorem_for_Polynomials). It says: “\\map {\\sigma<sub>A</sub>} {\\map p x} = p \\sqbrk {\\map {\\sigma<sub>A</sub>} x}”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The continuous spectrum sees failures of surjectivity missed by eigenvalues
 
@@ -92,7 +92,7 @@
 
 **Wikipedia:** [Spectrum (functional analysis)](https://en.wikipedia.org/wiki/Spectrum_%28functional_analysis%29). It says: “is injective and has dense range, but is not surjective”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Rank one projectors show numerical range convexity
 
@@ -108,7 +108,7 @@
 
 **Wikipedia:** [Numerical range](https://en.wikipedia.org/wiki/Numerical_range). It says: “The image of a 2-sphere under a linear projection is a filled ellipse.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normal pseudospectra are spectral neighborhoods
 
@@ -126,7 +126,7 @@
 
 **Paper or page:** [Stability Analysis of a Simple Discretization Method for a Class of Strongly Singular Integral Equations](https://arxiv.org/abs/2302.13159v3). It says: “‖(λ𝕀 − AΩ)⁻¹‖ = dist(λ, 𝒞)⁻¹.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Compact operators cannot have bounded inverses in infinite dimension
 
@@ -134,15 +134,15 @@
 
 *Rules out counterexamples.* MSC 47B07 (Linear operators defined by compactness properties). arXiv math.FA. Level 2: later undergraduate.
 
-**Definition.** A compact operator sends bounded sets to sets with compact closure. The spectrum of T is the set of scalars λ for which T − λI has no bounded inverse, so 0 outside the spectrum would make T itself invertible.
+**Definition.** A compact operator is a bounded linear operator that sends bounded sets to sets with compact closure. The spectrum of an operator T is the set of scalars λ for which T − λI has no bounded inverse.
 
 **Problem.** Zero belongs to the spectrum of every compact operator on an infinite-dimensional complex Banach space.
 
-**How the definition helps.** If T had a bounded inverse, the identity I = T⁻¹T would be compact, so the closed unit ball would be compact (our own). Riesz's lemma rules out a compact unit ball in infinite dimension. Without compactness, the identity is its own bounded inverse.
+**How the definition helps.** If 0 were outside the spectrum, T would have a bounded inverse, and the identity I = T⁻¹T would be compact (our own). Then the closed unit ball would be compact, which Riesz's lemma rules out in infinite dimension. Without compactness the theorem fails, since the identity is its own bounded inverse.
 
 **Paper or page:** [Spectrum of Compact Linear Operator on Infinite-Dimensional Banach Space contains Zero](https://proofwiki.org/wiki/Spectrum_of_Compact_Linear_Operator_on_Infinite-Dimensional_Banach_Space_contains_Zero). It says: “That is, T is not invertible as a bounded linear operator.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Compact self-adjoint operators have orthonormal eigenbases
 
@@ -150,15 +150,15 @@
 
 *Rules out counterexamples.* MSC 47B07 (Linear operators defined by compactness properties). arXiv math.FA. Level 2: later undergraduate.
 
-**Definition.** A compact self-adjoint operator T, one with ⟨Tx,y⟩ = ⟨x,Ty⟩, takes bounded sequences to sequences with norm-convergent subsequences. If T ≠ 0, compactness together with self-adjointness gives an eigenvector with nonzero eigenvalue, and self-adjointness keeps the space perpendicular to any eigenvectors invariant (our own).
+**Definition.** A bounded operator T on a Hilbert space is compact if it takes bounded sequences to sequences with norm-convergent subsequences. It is self-adjoint if ⟨Tx,y⟩ = ⟨x,Ty⟩ for all x and y.
 
 **Problem.** Every compact self-adjoint operator on a Hilbert space has an orthonormal basis of eigenvectors with real eigenvalues.
 
-**How the definition helps.** Take a maximal orthonormal family of eigenvectors, so T maps the space perpendicular to it into itself (our own). There T is compact and self-adjoint with no eigenvector of nonzero eigenvalue, so it is zero, and a basis of that space completes the eigenbasis (our own). Eigenvalues are real because ⟨Tx,x⟩ is real, and multiplication by t on L²\[0,1\] has no eigenvectors at all.
+**How the definition helps.** A nonzero compact self-adjoint operator has an eigenvector with nonzero eigenvalue, and the space perpendicular to any eigenvectors is invariant (our own). Take a maximal orthonormal family of eigenvectors, so T maps the space perpendicular to it into itself (our own). There T is compact and self-adjoint with no eigenvector of nonzero eigenvalue, so it is zero, and a basis of that space completes the eigenbasis (our own). Eigenvalues are real because ⟨Tx,x⟩ is real, and multiplication by t on L²\[0,1\], which is not compact, has no eigenvectors at all.
 
 **Wikipedia:** [Spectral theorem](https://en.wikipedia.org/wiki/Spectral_theorem). It says: “Then there is an orthonormal basis of V consisting of eigenvectors of A. Each eigenvalue is real.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Compactness limits the dimension of nonzero eigenspaces
 
@@ -166,15 +166,15 @@
 
 *Rules out counterexamples.* MSC 47B07 (Linear operators defined by compactness properties). arXiv math.FA. Level 2: later undergraduate.
 
-**Definition.** A compact operator sends bounded sets to sets with compact closure. On an eigenspace for λ ≠ 0 it acts as multiplication by λ, so it would make the unit ball of that eigenspace compact.
+**Definition.** A compact operator is a bounded linear operator that sends bounded sets to sets with compact closure.
 
 **Problem.** For a compact operator on a Hilbert space, every eigenspace for a nonzero eigenvalue is finite-dimensional.
 
-**How the definition helps.** The eigenspace is closed, and its closed unit ball is λ⁻¹ times a closed part of the image of a bounded set, so it is compact (our own). Riesz's lemma says a closed unit ball is compact only in finite dimension. The identity on ℓ² is bounded but not compact, and its eigenspace at 1 is infinite-dimensional.
+**How the definition helps.** On the eigenspace for λ ≠ 0 the operator T is multiplication by λ, so the closed unit ball B of the eigenspace equals λ⁻¹T(B) (our own). The eigenspace is closed, so B is a closed set with compact closure, hence compact (our own). Riesz's lemma says a closed unit ball is compact only in finite dimension. The identity on ℓ² is bounded but not compact, and its eigenspace at 1 is infinite-dimensional.
 
 **Paper or page:** [Nonzero Eigenvalue of Compact Operator has Finite Dimensional Eigenspace](https://proofwiki.org/wiki/Nonzero_Eigenvalue_of_Compact_Operator_has_Finite_Dimensional_Eigenspace). It says: “Then the eigenspace for λ has finite dimension.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite covers make operator norm limits of compact maps compact
 
@@ -190,7 +190,7 @@
 
 **Paper or page:** [Space of Compact Linear Transformations is Banach Space](https://proofwiki.org/wiki/Space_of_Compact_Linear_Transformations_is_Banach_Space). It says: “is a Banach space with respect to this norm.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Relatively compact images survive composition on either side
 
@@ -198,7 +198,7 @@
 
 *True by definition.* MSC 47B07 (Linear operators defined by compactness properties). arXiv math.FA. Level 2: later undergraduate.
 
-**Definition.** A linear map between normed spaces is compact if it sends every bounded set to a set with compact closure. A bounded map sends bounded sets to bounded sets, and a continuous map sends compact sets to compact sets.
+**Definition.** A linear map between normed spaces is compact if it sends every bounded set to a set with compact closure.
 
 **Problem.** Composing a compact operator with a bounded linear operator on either side gives a compact operator whenever the spaces match.
 
@@ -206,7 +206,7 @@
 
 **nLab:** [compact operator](https://ncatlab.org/nlab/show/compact+operator). It says: “A linear operator is compact if it sends bounded subsets to relatively compact subsets.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Commuting with the adjoint makes the two kernels agree
 
@@ -214,15 +214,15 @@
 
 *Rules out counterexamples.* MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 47A05. arXiv math.FA. Level 2: later undergraduate.
 
-**Definition.** A bounded operator T on a Hilbert space is normal if it commutes with its adjoint, T∗T = TT∗. Then ‖Tx‖² = ⟨T∗Tx,x⟩ = ⟨TT∗x,x⟩ = ‖T∗x‖² for every x.
+**Definition.** A bounded operator T on a Hilbert space is normal if it commutes with its adjoint, T∗T = TT∗.
 
 **Problem.** A bounded normal operator and its adjoint have the same kernel, the set of vectors they send to zero.
 
-**How the definition helps.** Since ‖Tx‖ = ‖T∗x‖ for every x, one is zero exactly when the other is (our own). Without commutation, (a,b) ↦ (b,0) has the first axis as kernel, but its adjoint (a,b) ↦ (0,a) has the second axis.
+**How the definition helps.** For normal T, ‖Tx‖² = ⟨T∗Tx,x⟩ = ⟨TT∗x,x⟩ = ‖T∗x‖² for every x. So Tx is zero exactly when T∗x is zero (our own). Without commutation, (a,b) ↦ (b,0) has the first axis as kernel, but its adjoint (a,b) ↦ (0,a) has the second axis.
 
 **Paper or page:** [Kernel of Normal Operator is Kernel of Adjoint](https://proofwiki.org/wiki/Kernel_of_Normal_Operator_is_Kernel_of_Adjoint). It says: “ker A = ker A∗”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Self-adjointness gives real spectrum beyond eigenvalues
 
@@ -230,15 +230,15 @@
 
 *Rules out counterexamples.* MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 47A10. arXiv math.FA. Level 2: later undergraduate.
 
-**Definition.** A bounded operator T on a complex Hilbert space is self-adjoint if ⟨Tx,y⟩ = ⟨x,Ty⟩ for all x and y. Then ⟨Tx,x⟩ is real for every x, so a nonreal shift T − λI moves every such value off the real line.
+**Definition.** A bounded operator T on a complex Hilbert space is self-adjoint if ⟨Tx,y⟩ = ⟨x,Ty⟩ for all x and y. Its spectrum is the set of complex λ for which T − λI has no bounded inverse.
 
 **Problem.** The spectrum of a bounded self-adjoint operator on a complex Hilbert space is real.
 
-**How the definition helps.** Taking imaginary parts of ⟨(T − λI)x,x⟩ and using Cauchy–Schwarz gives ‖(T − λI)x‖ ≥ \|Im λ\|‖x‖ (our own). This bound gives closed range, and the same bound for the adjoint gives dense range, so T − λI has a bounded inverse (our own). Multiplication by i is not self-adjoint and has spectrum {i}.
+**How the definition helps.** For self-adjoint T, ⟨Tx,x⟩ is real, so ⟨(T − λI)x,x⟩ has imaginary part −(Im λ)‖x‖². Cauchy–Schwarz then gives ‖(T − λI)x‖ ≥ \|Im λ\|‖x‖ (our own). This bound gives closed range, and the same bound for the adjoint gives dense range, so T − λI has a bounded inverse (our own). Multiplication by i is not self-adjoint and has spectrum {i}.
 
 **Paper or page:** [Spectrum of Self-Adjoint Bounded Linear Operator is Real](https://proofwiki.org/wiki/Spectrum_of_Self-Adjoint_Bounded_Linear_Operator_is_Real). It says: “σ(T) ⊆ ℝ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A dense domain makes the adjoint of an operator well defined
 
@@ -246,11 +246,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)), 47B25. arXiv math.FA, math.SP. Level 3: graduate.
 
-**Definition.** The adjoint sends y to the vector z with ⟨Tx,y⟩ = ⟨x,z⟩ for all x in the domain of T, when x ↦ ⟨Tx,y⟩ is continuous. Such a z is unique exactly when the domain is dense, since only zero is perpendicular to a dense subspace.
+**Definition.** The adjoint T\* of an operator T sends y to a vector z with ⟨Tx,y⟩ = ⟨x,z⟩ for all x in the domain of T. It is defined at those y for which such a z exists. T is densely defined if its domain is dense.
 
 **Problem.** The adjoint T\* of a linear operator T on a Hilbert space is a well-defined, single-valued operator exactly when T is densely defined.
 
-**How the definition helps.** Density gives the functional a unique continuous extension to the whole space, and Riesz representation gives its unique vector (our own). Without density, adding any nonzero vector perpendicular to the domain gives a second z.
+**How the definition helps.** Two choices of z differ by a vector perpendicular to the domain, and only zero is perpendicular to a dense subspace. So z is unique exactly when the domain is dense. Without density, adding any nonzero vector perpendicular to the domain gives a second z.
 
 **Wikipedia:** [Unbounded operator](https://en.wikipedia.org/wiki/Unbounded_operator). It says: “The denseness of the domain is necessary and sufficient for the existence of the adjoint (if X and Y are Hilbert spaces) and the transpose; see the sections below.”
 
@@ -272,7 +272,7 @@
 
 **Paper or page:** [Densely-Defined Linear Operator is Closable iff Adjoint is Densely-Defined](https://proofwiki.org/wiki/Densely-Defined_Linear_Operator_is_Closable_iff_Adjoint_is_Densely-Defined). It says: “A densely-defined linear operator on a complex Hilbert space is closable if and only if its adjoint is also densely-defined.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Closed densely defined operators are exactly those equal to their double adjoint
 
@@ -298,17 +298,17 @@
 
 *True by definition.* MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 3: graduate.
 
-**Definition.** The graph norm of a linear operator T between normed spaces is ‖x‖ + ‖Tx‖ on its domain. It is the norm that x ↦ (x,Tx) carries over to the graph in X × Y with the sum norm, so the domain becomes a copy of the graph (our own).
+**Definition.** The graph norm of a linear operator T from X to Y is ‖x‖ + ‖Tx‖ on the domain of T. The graph of T is the set of pairs (x,Tx) in X × Y, which carries the sum norm.
 
 **Problem.** For a linear operator between Banach spaces, the domain is complete in graph norm exactly when the operator has a closed graph.
 
-**How the definition helps.** So the domain is complete exactly when the graph is complete (our own). A subspace of the complete space X × Y is complete exactly when it is closed (our own).
+**How the definition helps.** The map x ↦ (x,Tx) carries the graph norm to the sum norm, so the domain in graph norm is a copy of the graph (our own). So the domain is complete exactly when the graph is complete (our own). A subspace of the complete space X × Y is complete exactly when it is closed (our own).
 
 **Wikipedia:** [Unbounded operator](https://en.wikipedia.org/wiki/Unbounded_operator). It says: “An operator T is said to be closed if its graph Γ(T) is a closed set.”
 
 **Paper or page:** [The spectral theorem for normal operators on a Clifford module](https://arxiv.org/abs/2112.05201v1). It says: “is a complete normed right module over ℝₙ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Partial isometries give every bounded operator a polar decomposition
 
@@ -316,15 +316,15 @@
 
 *Rules out counterexamples.* MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)), 47A68. arXiv math.FA. Level 3: graduate.
 
-**Definition.** A partial isometry preserves lengths on the orthogonal complement of its kernel, called its initial space. The absolute value \|A\| = √(A∗A) satisfies ‖\|A\|x‖ = ‖Ax‖, so a length-preserving map carries \|A\|x to Ax.
+**Definition.** A partial isometry is a bounded operator that preserves lengths on the orthogonal complement of its kernel, called its initial space. The absolute value of a bounded operator A is the positive operator \|A\| = √(A∗A).
 
 **Problem.** Every bounded operator A between complex Hilbert spaces factors as A = U\|A\|, with U a partial isometry. The factorization is unique when the initial space of U is the closure of the range of \|A\|.
 
-**How the definition helps.** Since ‖\|A\|x‖ = ‖Ax‖, the map \|A\|x ↦ Ax is well defined and preserves lengths (our own). Extending it to the closure of the range of \|A\| and setting it to zero on the complement forces uniqueness (our own). For the unilateral shift \|A\| = I, so U is the shift itself, which is not onto, so U cannot always be unitary.
+**How the definition helps.** Since ‖\|A\|x‖² = ⟨A∗Ax,x⟩ = ‖Ax‖², the map \|A\|x ↦ Ax is well defined and preserves lengths (our own). Extending it to the closure of the range of \|A\| and setting it to zero on the complement forces uniqueness (our own). For the unilateral shift \|A\| = I, so U is the shift itself, which is not onto, so U cannot always be unitary.
 
 **Wikipedia:** [Polar decomposition](https://en.wikipedia.org/wiki/Polar_decomposition). It says: “The operator U must be weakened to a partial isometry, rather than unitary, because of the following issues.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The weak operator topology makes taking adjoints continuous, unlike the strong one
 
@@ -332,15 +332,15 @@
 
 *True by definition.* MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 3: graduate.
 
-**Definition.** The weak operator topology is the weakest topology on bounded operators that makes each test T ↦ ⟨Tx,y⟩ continuous, while the strong one makes each T ↦ Tx continuous. Since ⟨T∗x,y⟩ is the conjugate of ⟨Ty,x⟩, taking adjoints only permutes the weak tests.
+**Definition.** The weak operator topology is the weakest topology on bounded operators that makes each test T ↦ ⟨Tx,y⟩ continuous. The strong operator topology is the weakest one that makes each map T ↦ Tx continuous in norm.
 
 **Problem.** On an infinite-dimensional Hilbert space, taking adjoints is continuous in the weak operator topology and discontinuous in the strong operator topology.
 
-**How the definition helps.** Each weak test of T∗ is the conjugate of a weak test of T, so taking adjoints is continuous. For our own strong counterexample, let B be the backward shift on a copy of ℓ² inside the space and zero elsewhere. Then Bⁿ tends strongly to zero, but its adjoint preserves lengths on that copy.
+**How the definition helps.** The number ⟨T∗x,y⟩ is the conjugate of ⟨Ty,x⟩, so each weak test of T∗ is the conjugate of a weak test of T. Hence taking adjoints is continuous in the weak operator topology. For our own strong counterexample, let B be the backward shift on a copy of ℓ² inside the space and zero elsewhere. Then Bⁿ tends strongly to zero, but its adjoint preserves lengths on that copy.
 
 **Wikipedia:** [Weak operator topology](https://en.wikipedia.org/wiki/Weak_operator_topology). It says: “The adjoint operation T → T\*, as an immediate consequence of its definition, is continuous in WOT.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Closability rules out energy at zero
 
@@ -350,13 +350,13 @@
 
 **Definition.** A nonnegative quadratic form q on a subspace D of a Hilbert space is closed if D is complete in the norm √(‖x‖² + q(x)). It is closable if no energy sits at zero: whenever xₙ → 0 and q(xₙ − xₘ) → 0, also q(xₙ) → 0.
 
-**Problem.** Let T be a densely defined linear operator between Hilbert spaces and put q(x)=‖Tx‖² on dom T. Then q has a closed extension exactly when the closure of the graph of T is single-valued.
+**Problem.** Let T be a densely defined linear operator between Hilbert spaces and put q(x)=‖Tx‖² on dom T. Then q is closable exactly when the closure of the graph of T is single-valued, and then q has a closed extension.
 
 **How the definition helps.** With q(x) = ‖Tx‖², the test says that if xₙ → 0 and Txₙ converges, its limit is 0, which is exactly a single-valued graph closure (our own). A closed extension forces the test by completeness, and the closure of T gives the closed extension x ↦ ‖T̄x‖² (our own). Midpoint evaluation on smooth L² functions fails both, by shrinking bumps of height one.
 
 **Paper or page:** [A generalized Birman-Schwinger principle and applications to one-dimensional Schrödinger operators with distributional potentials](https://arxiv.org/abs/2507.02251v2). It says: “Then the form 𝔞ₜ is closed (resp., closable) in ℋ₁ if and only if T is closed (resp., closable).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Closed graph forms make adjoint products self-adjoint
 
@@ -364,15 +364,15 @@
 
 *True by definition.* MSC 47A07 (Forms (bilinear, sesquilinear, multilinear)). arXiv math.FA. Level 3: graduate.
 
-**Definition.** For a closed, densely defined operator T between Hilbert spaces, the energy form is a(u,v) = ⟨Tu,Tv⟩ on the domain of T. Its form norm √(‖u‖² + ‖Tu‖²) is the graph norm, so the closed graph makes the form closed, with complete domain.
+**Definition.** For a closed, densely defined operator T between Hilbert spaces, the energy form is a(u,v) = ⟨Tu,Tv⟩ on the domain of T. A nonnegative form is closed if its domain is complete in the form norm √(‖u‖² + a(u,u)).
 
-**Problem.** The product T\*T is nonnegative and self-adjoint, with its usual product domain.
+**Problem.** For a closed, densely defined operator T between Hilbert spaces, the product T\*T is nonnegative and self-adjoint. Its domain is the set of u in the domain of T with Tu in the domain of T\*.
 
-**How the definition helps.** The representation theorem for closed nonnegative forms gives a nonnegative self-adjoint operator for this form. In our own argument, its domain is the set of u with v ↦ ⟨Tv,Tu⟩ bounded, that is Tu in the adjoint domain, and it acts as T∗T.
+**How the definition helps.** The form norm of the energy form is the graph norm of T, so the closed graph makes the form closed. The representation theorem for closed nonnegative forms then gives a nonnegative self-adjoint operator for this form. In our own argument, its domain is the set of u with v ↦ ⟨Tv,Tu⟩ bounded, which means Tu lies in the domain of T∗. There it acts as T∗T (our own).
 
 **Paper or page:** [A generalized Birman-Schwinger principle and applications to one-dimensional Schrödinger operators with distributional potentials](https://arxiv.org/abs/2507.02251v2). It says: “If T is closed, the unique nonnegative self-adjoint operator associated with 𝔞ₜ in ℋ₁ equals T\*T ≥ 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### An operator that is not closed has the whole plane as spectrum
 
@@ -380,15 +380,15 @@
 
 *Rules out counterexamples.* MSC 47A10 (Spectrum, resolvent), 47A05. arXiv math.SP, math.FA. Level 3: graduate.
 
-**Definition.** A linear operator T on a complex Banach space X is closed if its graph is closed in X × X. Its spectrum is the set of λ ∈ ℂ for which T − λI has no bounded inverse defined on all of X. Such an inverse always has a closed graph.
+**Definition.** A linear operator T on a complex Banach space X is closed if its graph is closed in X × X. Its spectrum is the set of λ ∈ ℂ for which T − λI has no bounded inverse defined on all of X.
 
 **Problem.** If an operator T on a Banach space is not closed, then its spectrum is all of ℂ. If T is closed, λ is in the spectrum exactly when T − λ is not a bijection from its domain onto the space.
 
-**How the definition helps.** If T − λI has such an inverse, its graph is closed, and swapping coordinates and shifting by λ shows that T is closed (our own short proof). So an operator that is not closed has every λ in its spectrum. For a closed operator, the closed graph theorem makes an inverse bounded as soon as it exists.
+**How the definition helps.** If T − λI has a bounded inverse defined on all of X, the graph of the inverse is closed. Swapping coordinates and shifting by λ then shows that T is closed (our own short proof). So an operator that is not closed has every λ in its spectrum. For a closed operator, the closed graph theorem makes an inverse bounded as soon as it exists.
 
 **Wikipedia:** [Spectrum (functional analysis)](https://en.wikipedia.org/wiki/Spectrum_%28functional_analysis%29), [Closed linear operator](https://en.wikipedia.org/wiki/Closed_linear_operator). It says: “If the operator T is not closed, then σ(T)=ℂ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Compact resolvents give discrete spectra
 
@@ -398,7 +398,7 @@
 
 **Definition.** A closed operator A has compact resolvent if, for some z, A − zI has a bounded inverse on the whole space that is compact. A compact inverse sends bounded sets to sets with compact closure.
 
-**Problem.** Let A be a closed operator with compact resolvent on a complex Banach space. Every spectral point is an isolated eigenvalue with a finite-dimensional space of generalized eigenvectors. The spectrum has no finite accumulation point.
+**Problem.** Let A be a closed operator with compact resolvent on a complex Banach space. Then every spectral point is an eigenvalue with a finite-dimensional space of generalized eigenvectors, and the spectrum has no finite accumulation point.
 
 **How the definition helps.** The map λ ↦ 1/(λ − z) sends the spectrum of A onto the nonzero spectrum of the compact inverse (our own). A compact operator has only eigenvalues of finite multiplicity away from 0, accumulating only at 0, so A has isolated eigenvalues accumulating only at infinity (our own).
 
@@ -406,7 +406,7 @@
 
 **Paper or page:** [Spectral properties of Schrödinger operator with translations and Neumann boundary conditions](https://arxiv.org/abs/2506.23645v1). It says: “its spectrum consists of a countably many eigenvalues with the only accumulation point at infinity”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defined by invertibility, the spectrum of an operator is never empty
 
@@ -414,15 +414,15 @@
 
 *Rules out counterexamples.* MSC 47A10 (Spectrum, resolvent), 47B01. arXiv math.SP, math.FA. Level 3: graduate.
 
-**Definition.** The spectrum of a bounded operator T on a complex Banach space is the set of λ ∈ ℂ for which T − λI has no bounded inverse. Off the spectrum, the inverse (T − λI)⁻¹ exists and depends holomorphically on λ.
+**Definition.** The spectrum of a bounded operator T on a complex Banach space is the set of λ ∈ ℂ for which T − λI has no bounded inverse.
 
 **Problem.** Every bounded operator on a nonzero complex Banach space has nonempty spectrum. This generalizes the fact that every complex square matrix has an eigenvalue.
 
-**How the definition helps.** If the spectrum were empty, (T − λI)⁻¹ would be an entire function of λ that tends to zero at infinity by the Neumann series (our own). Liouville's theorem would make it zero, which is impossible for an inverse. Invertibility matters here: the right shift on ℓ² has no eigenvalues but is not invertible at zero (our own).
+**How the definition helps.** Off the spectrum, the inverse (T − λI)⁻¹ depends holomorphically on λ. If the spectrum were empty, this inverse would be an entire function of λ that tends to zero at infinity by the Neumann series (our own). Liouville's theorem would make it zero, which is impossible for an inverse. Invertibility matters here: the right shift on ℓ² has no eigenvalues but is not invertible at zero (our own).
 
 **Wikipedia:** [Spectrum (functional analysis)](https://en.wikipedia.org/wiki/Spectrum_%28functional_analysis%29). It says: “In fact every bounded linear operator on a complex Banach space must have a non-empty spectrum.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Graph norms test resolvent compactness
 
@@ -430,15 +430,15 @@
 
 *True by definition. Confidence: medium.* MSC 47A10 (Spectrum, resolvent). arXiv math.SP, math.FA. Level 3: graduate.
 
-**Definition.** Give the domain of a closed operator A the graph norm ‖u‖ + ‖Au‖, which makes it a Banach space. At a resolvent point z, A − zI is then a bounded isomorphism from this domain onto the whole space, and its inverse is the resolvent.
+**Definition.** The graph norm of a closed operator A is ‖u‖ + ‖Au‖ on the domain of A, and it makes the domain a Banach space. A resolvent point is a scalar z for which A − zI has a bounded inverse defined on the whole space, called the resolvent. A has compact resolvent if this inverse is a compact operator.
 
-**Problem.** Let A be closed with a bounded, everywhere-defined shifted inverse. A has compact resolvent exactly when the unit ball of its domain in the graph norm has compact closure in the ambient space.
+**Problem.** Let A be a closed operator with a resolvent point. Then A has compact resolvent exactly when the unit ball of its domain in the graph norm has compact closure in the whole space.
 
-**How the definition helps.** The resolvent is the domain inclusion composed with this isomorphism's inverse, and the inclusion is the resolvent composed with A − zI (our own). Composing with a bounded map keeps compactness, so one map is compact exactly when the other is (our own).
+**How the definition helps.** At a resolvent point z, A − zI is a bounded isomorphism from the domain with the graph norm onto the whole space. The resolvent is the domain inclusion composed with this isomorphism's inverse, and the inclusion is the resolvent composed with A − zI (our own). Composing with a bounded map keeps compactness, so one map is compact exactly when the other is (our own).
 
 **Paper or page:** [Conditions for sectoriality and compactness of the resolvent for a non-self-adjoint Sturm--Liouville operator with singular distributional potential](https://arxiv.org/abs/2503.16172v1). It says: “‖L₀y‖ + ‖y‖ ≤ 1”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Self-adjoint spectra admit approximate eigenvectors
 
@@ -446,15 +446,15 @@
 
 *Rules out counterexamples.* MSC 47A10 (Spectrum, resolvent). arXiv math.SP. Level 3: graduate.
 
-**Definition.** A scalar λ is an approximate eigenvalue of T if some unit vectors x in the domain make (T − λI)x as small as we like. Otherwise T − λI is bounded below, so for closed T it is one-to-one with closed range.
+**Definition.** A scalar λ is an approximate eigenvalue of T if some unit vectors x in the domain make (T − λI)x as small as we like. Otherwise T − λI is bounded below, which means ‖(T − λI)x‖ ≥ c‖x‖ for some c &gt; 0.
 
 **Problem.** Every spectral point of a self-adjoint operator is an approximate eigenvalue.
 
-**How the definition helps.** For self-adjoint T the spectrum is real, and at real λ the orthogonal complement of the range of T − λI is its kernel, which is zero (our own). So a bounded-below T − λI is onto and has a bounded inverse, and λ is not in the spectrum. The right shift on ℓ² is bounded below at zero but not onto.
+**How the definition helps.** If a spectral point λ were not an approximate eigenvalue, T − λI would be bounded below, so one-to-one with closed range. The spectrum of a self-adjoint T is real, and for real λ the orthogonal complement of the range of T − λI is its kernel (our own). So T − λI would be onto with a bounded inverse, and λ would not be in the spectrum. The right shift on ℓ² is bounded below at zero but not onto.
 
 **Paper or page:** [Element of Spectrum of Densely-Defined Linear Operator not in Residual Spectrum is Approximate Eigenvalue/Corollary](https://proofwiki.org/wiki/Element_of_Spectrum_of_Densely-Defined_Linear_Operator_not_in_Residual_Spectrum_is_Approximate_Eigenvalue/Corollary). It says: “Then λ is an approximate eigenvalue of (D(T), T).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Singular sequences miss isolated finite eigenspaces
 
@@ -464,13 +464,13 @@
 
 **Definition.** A singular sequence for λ is a sequence of unit vectors xₙ in the domain of T with (T − λI)xₙ → 0 in norm and xₙ → 0 weakly. Weak convergence to zero makes the sequence escape every fixed finite-dimensional subspace, so it cannot just repeat an eigenvector.
 
-**Problem.** For a self-adjoint operator, the essential spectrum excludes isolated eigenvalues with finite-dimensional eigenspaces. Weyl’s criterion says that λ belongs to this spectrum exactly when λ has a singular sequence.
+**Problem.** For a self-adjoint operator, λ has a singular sequence exactly when λ belongs to the essential spectrum. The essential spectrum is the spectrum without the isolated eigenvalues of finite multiplicity.
 
-**How the definition helps.** At an isolated eigenvalue of finite multiplicity, weak convergence makes the eigenspace component of xₙ tend to zero in norm (our own). On the rest, the spectral gap bounds the norm by a constant times the residual, which tends to zero, contradicting unit norm (our own). Weyl's criterion supplies the converse.
+**How the definition helps.** At an isolated eigenvalue of finite multiplicity no singular sequence exists: weak convergence makes the eigenspace component of xₙ tend to zero in norm (our own). On the rest, the spectral gap bounds the norm by a constant times the residual, which tends to zero, contradicting unit norm (our own). At every other spectral point, the spectral projections of shrinking intervals have infinite rank, and orthonormal vectors from their ranges form a singular sequence (our own). This equivalence is Weyl’s criterion.
 
 **Wikipedia:** [Essential spectrum](https://en.wikipedia.org/wiki/Essential_spectrum). It says: “A number λ is in σₑₛₛ(T) if and only if there exists a sequence of unit vectors”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The essential spectrum is defined to survive compact perturbations
 
@@ -478,7 +478,7 @@
 
 *True by definition.* MSC 47A10 (Spectrum, resolvent), 47A55. arXiv math.SP, math.FA. Level 3: graduate.
 
-**Definition.** The essential spectrum of T is the intersection of the spectra of T + B over all compact operators B, the part of the spectrum that no compact perturbation removes.
+**Definition.** The essential spectrum of an operator T is the intersection of the spectra of T + B over all compact operators B. It is the part of the spectrum that no compact perturbation removes.
 
 **Problem.** Adding a compact self-adjoint operator to a self-adjoint operator does not change its essential spectrum (Weyl's theorem).
 
@@ -498,13 +498,13 @@
 
 **Definition.** An invertible bounded operator on a complex Banach space is doubly power bounded if one constant bounds ‖Tⁿ‖ for all integers n, positive and negative.
 
-**Problem.** An invertible bounded operator with bounded powers in both directions and singleton spectrum must be a scalar operator.
+**Problem.** A doubly power bounded operator whose spectrum is a single point λ equals the scalar operator λI (Gelfand’s theorem).
 
-**How the definition helps.** Gelfand's theorem says that a doubly power bounded operator with spectrum {λ} equals λI. One direction is not enough: for the Volterra operator V on L²(0,1), exp(−V) is a contraction with spectrum {1} (our own). Its inverse powers exp(nV) send the constant 1 to functions at least 1 + nx, so they are unbounded (our own).
+**How the definition helps.** Scale so that λ = 1, and put S = log T, so S has spectrum {0} and exp(zS) has exponential type zero (our own). The two-sided power bound keeps the entire function exp(tS) bounded for real t, so a Phragmén–Lindelöf argument makes it constant, and T = I (our own). One direction is not enough: for the Volterra operator V on L²(0,1), exp(−V) is a contraction with spectrum {1} (our own). Its inverse powers exp(nV) send the constant 1 to functions at least 1 + nx, so they are unbounded (our own).
 
 **Paper or page:** [Spectral decomposition of power-bounded operators: The finite spectrum case](https://arxiv.org/abs/2501.02769v1). It says: “Suppose further that the spectrum σ(a) = {λ} is a singleton. Then a = λe.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Averaging over a finite group is orthogonal projection onto invariant functions
 
@@ -512,11 +512,11 @@
 
 *True by definition.* MSC 47A15 (Invariant subspaces of linear operators), 60J05, 20C05. arXiv math.PR, math.FA. Level 3: graduate.
 
-**Definition.** For a finite group G acting measurably and preserving a probability measure π, the averaging operator is Qf(x) = ∑<sub>g∈G</sub> f(gx)/\|G\|, the mean of f over the orbit of x. The mean is invariant, f(gx) = f(x) almost everywhere for each g, and invariant functions are left unchanged.
+**Definition.** Let a finite group G act measurably on a space and preserve a probability measure π. The averaging operator is Qf(x) = ∑<sub>g∈G</sub> f(gx)/\|G\|, the mean of f over the orbit of x. A function f is invariant if f(gx) = f(x) almost everywhere for each g.
 
-**Problem.** In L²(π), the space of square-integrable functions, Q is the orthogonal projection onto the invariant functions. As a Markov kernel, Q is also reversible with respect to π.
+**Problem.** In L²(π), the space of square-integrable functions, the averaging operator Q is the orthogonal projection onto the invariant functions. As a Markov kernel, Q is also reversible with respect to π.
 
-**How the definition helps.** So Q is a projection onto the invariant functions, since replacing x by hx only permutes the summands (our own). Invariance of π and reindexing by g ↦ g⁻¹ give ⟨Qf,h⟩ = ⟨f,Qh⟩, so the projection is orthogonal (our own). Testing on indicator functions turns this symmetry into detailed balance, which is reversibility.
+**How the definition helps.** Replacing x by kx only permutes the summands, so Qf is invariant, and Q fixes invariant functions, so Q is a projection onto them (our own). Invariance of π and reindexing by g ↦ g⁻¹ give ⟨Qf,h⟩ = ⟨f,Qh⟩, so the projection is orthogonal (our own). Testing on indicator functions turns this symmetry into detailed balance, which is reversibility.
 
 **Paper or page:** [Group-averaged Markov chains: mixing improvement](https://arxiv.org/abs/2509.02996v2). It says: “Q is the projection operator onto V”
 
@@ -532,7 +532,7 @@
 
 **Definition.** A unitary power dilation of T is a unitary U on a larger Hilbert space with Tⁿ = PUⁿ on the original space for all n ≥ 0. Here P is the orthogonal projection back onto the original space.
 
-**Problem.** Let T have operator norm at most one. For every complex polynomial p, the norm of p(T) is at most the maximum of \|p\| on the closed unit disk.
+**Problem.** Let T be an operator on a Hilbert space with operator norm at most one. For every complex polynomial p, the norm of p(T) is at most the maximum of \|p\| on the closed unit disk.
 
 **How the definition helps.** Applying the dilation to each term gives p(T) = P p(U) on the original space, and a projection cannot increase the norm (our own). The spectral theorem for U bounds ‖p(U)‖ by the maximum of \|p\| on the unit circle, which is at most that on the disk. Sz.-Nagy's theorem supplies the dilation for every contraction.
 
@@ -548,15 +548,15 @@
 
 *True by definition.* MSC 47A53 ((Semi-) Fredholm operators; index theories). arXiv math.FA. Level 3: graduate.
 
-**Definition.** A bounded operator T on a Hilbert space is Fredholm if it is invertible up to compact errors: some bounded S makes ST − I and TS − I compact. By Atkinson's theorem this agrees with the usual definition by closed range and finite-dimensional kernel and cokernel (our own).
+**Definition.** A bounded operator T on a Hilbert space is Fredholm if it is invertible up to compact errors: some bounded S makes ST − I and TS − I compact.
 
 **Problem.** The adjoint of a bounded operator on a Hilbert space is Fredholm exactly when the operator is Fredholm.
 
-**How the definition helps.** Taking adjoints gives T∗S∗ − I and S∗T∗ − I, which are compact because adjoints of compact operators are compact (our own). So T∗ is Fredholm, and applying this to T∗ gives the converse (our own).
+**How the definition helps.** Taking adjoints gives T∗S∗ − I and S∗T∗ − I, which are compact because adjoints of compact operators are compact (our own). So T∗ is Fredholm, and applying this to T∗ gives the converse (our own). By Atkinson's theorem this definition agrees with the usual one by closed range and finite-dimensional kernel and cokernel (our own).
 
 **Paper or page:** [Perturbations of APS Boundary Conditions for Lorentzian Dirac Operators](https://arxiv.org/abs/2408.16696v3). It says: “T\* is Fredholm if and only if T is Fredholm.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Closed range matters for Fredholmness
 
@@ -564,15 +564,15 @@
 
 *Rules out counterexamples.* MSC 47A53 ((Semi-) Fredholm operators; index theories). arXiv math.FA. Level 3: graduate.
 
-**Definition.** A bounded operator T on a Hilbert space is Fredholm when its range is closed and the kernels of T and T\* are finite-dimensional. Closed range makes the range exactly the orthogonal complement of the kernel of T\* (our own).
+**Definition.** A bounded operator T on a Hilbert space is Fredholm when its range is closed and the kernels of T and T\* are finite-dimensional.
 
 **Problem.** A bounded Fredholm operator has finite-dimensional quotient by its range. The dimension of this quotient equals the dimension of the kernel of the adjoint.
 
-**How the definition helps.** The quotient by a closed range is isomorphic to its orthogonal complement, which is the kernel of T\* (our own). Without closed range this fails: on ℓ² the diagonal operator with entries 1/n has both kernels zero, but its dense range misses (1/n).
+**How the definition helps.** The closure of the range is always the orthogonal complement of the kernel of T\*, so a closed range equals that complement (our own). The quotient by a closed subspace is isomorphic to its orthogonal complement, which here is the kernel of T\* (our own). Without closed range this fails: on ℓ² the diagonal operator with entries 1/n has both kernels zero, but its dense range misses (1/n).
 
 **Paper or page:** [Perturbations of APS Boundary Conditions for Lorentzian Dirac Operators](https://arxiv.org/abs/2408.16696v3). It says: “Ker(T) and Ker(T\*) are finite dimensional and T has closed range”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fredholm as invertible modulo compacts makes compact perturbations harmless
 
@@ -580,11 +580,11 @@
 
 *True by definition.* MSC 47A53 ((Semi-) Fredholm operators; index theories), 47L20. arXiv math.FA. Level 3: graduate.
 
-**Definition.** A bounded operator on a Hilbert space is Fredholm exactly when it is invertible after we ignore compact operators, that is, when its image in the Calkin algebra (bounded modulo compact operators) is invertible. This is Atkinson’s theorem.
+**Definition.** The Calkin algebra is the algebra of bounded operators on a Hilbert space modulo the compact operators. A bounded operator is Fredholm if its image in the Calkin algebra is invertible. Its index is the dimension of its kernel minus the dimension of its cokernel.
 
-**Problem.** If T is Fredholm and K is compact, then T + K is Fredholm with the same index. The index is the dimension of the kernel minus the dimension of the cokernel.
+**Problem.** If T is Fredholm and K is compact, then T + K is Fredholm with the same index.
 
-**How the definition helps.** Adding a compact K does not change the image in the Calkin algebra, so T + K is Fredholm. The same holds for every T + sK with 0 ≤ s ≤ 1, and the index is locally constant, so it is equal at both ends (our own).
+**How the definition helps.** Adding a compact K does not change the image in the Calkin algebra, so T + K is Fredholm. The same holds for every T + sK with 0 ≤ s ≤ 1, and the index is locally constant, so it is equal at both ends (our own). By Atkinson’s theorem, this definition agrees with the classical one, which makes the kernel and cokernel finite-dimensional.
 
 **Wikipedia:** [Atkinson's theorem](https://en.wikipedia.org/wiki/Atkinson%27s_theorem), [Calkin algebra](https://en.wikipedia.org/wiki/Calkin_algebra), [Fredholm operator](https://en.wikipedia.org/wiki/Fredholm_operator). It says: “In other words, an operator T ∈ L(H) is Fredholm, in the classical sense, if and only if its projection in the Calkin algebra is invertible.”
 
@@ -599,15 +599,15 @@
 
 *True by definition.* MSC 47A53 ((Semi-) Fredholm operators; index theories). arXiv math.FA. Level 3: graduate.
 
-**Definition.** A parametrix for a bounded linear map F is an inverse up to compact errors: a bounded map P with PF − I and FP − I compact. By Atkinson’s theorem, F is Fredholm exactly when it has a parametrix.
+**Definition.** A parametrix for a bounded linear map F between Banach spaces is an inverse up to compact errors. It is a bounded map P with PF − I and FP − I compact. A bounded linear map is Fredholm if its kernel and cokernel are finite-dimensional.
 
 **Problem.** The composite of two Fredholm maps between Banach spaces is Fredholm.
 
-**How the definition helps.** If P₁ and P₂ are parametrices of F₁ and F₂, then P₁P₂ is a parametrix of F₂ ∘ F₁ (our own). Multiplying out leaves only compact errors, because compact operators stay compact when composed with bounded ones.
+**How the definition helps.** By Atkinson’s theorem, a map is Fredholm exactly when it has a parametrix. If P₁ and P₂ are parametrices of F₁ and F₂, then P₁P₂ is a parametrix of F₂ ∘ F₁ (our own). Multiplying out leaves only compact errors, because compact operators stay compact when composed with bounded ones.
 
 **nLab:** [Fredholm operator](https://ncatlab.org/nlab/show/Fredholm+operator). It says: “the composite F₂ ∘ F₁ : B₁ ⟶ B₃ is Fredholm”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Fredholm index gives the Fredholm alternative
 
@@ -633,15 +633,15 @@
 
 *Rules out counterexamples.* MSC 47A55 (Perturbation theory of linear operators). arXiv math.SP, math.FA. Level 3: graduate.
 
-**Definition.** Self-adjoint operators Aₙ converge to A in norm resolvent sense when (Aₙ − iI)⁻¹ converges to (A − iI)⁻¹ in operator norm. Then a norm limit of non-invertible operators built from these resolvents stays non-invertible (our own). Strong resolvent convergence asks only for convergence on each fixed vector.
+**Definition.** Self-adjoint operators Aₙ converge to A in norm resolvent sense when (Aₙ − iI)⁻¹ converges to (A − iI)⁻¹ in operator norm. Strong resolvent convergence asks only for convergence on each fixed vector.
 
-**Problem.** If self-adjoint operators converge in norm resolvent, a finite limit of their spectral points belongs to the limit spectrum. Strong resolvent convergence does not suffice.
+**Problem.** If self-adjoint Aₙ converge to A in norm resolvent sense, every finite limit of spectral points of the Aₙ lies in the spectrum of A. Strong resolvent convergence does not suffice.
 
 **How the definition helps.** λ lies in the spectrum of A exactly when I − (λ − i)(A − iI)⁻¹ is not invertible, and non-invertible operators form a norm-closed set (our own). So spectral points λₙ of Aₙ with λₙ → λ give λ in the spectrum of A. The projections onto the nth coordinate of ℓ² all have eigenvalue one but converge in strong resolvent sense to zero, whose spectrum is {0} (our own).
 
 **Paper or page:** [Diverging eigenvalues in domain truncations of Schrödinger operators with complex potentials](https://arxiv.org/abs/2107.10557v1). It says: “converge to T∞ in the norm resolvent sense (hence there is no spectral pollution)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the continuous functional calculus by uniqueness makes composition automatic
 
@@ -649,15 +649,15 @@
 
 *True by definition.* MSC 47A60 (Functional calculus for linear operators), 46L05. arXiv math.OA, math.FA. Level 3: graduate.
 
-**Definition.** For a normal element a of a unital C\*-algebra A, the continuous functional calculus is the only unital \*-homomorphism C(σ(a)) → A that sends the coordinate function to a. It is unique because such a map is fixed on polynomials in the coordinate and its conjugate, which are dense.
+**Definition.** Let a be a normal element of a unital C\*-algebra A, with spectrum σ(a). The continuous functional calculus f ↦ f(a) is the only unital \*-homomorphism from C(σ(a)) to A that sends the coordinate function to a.
 
 **Problem.** Let f be continuous on σ(a) and let g be continuous on σ(f(a)). Then (g ∘ f)(a) = g(f(a)).
 
-**How the definition helps.** The map g ↦ (g ∘ f)(a) is a unital \*-homomorphism on C(σ(f(a))) sending the coordinate to f(a), so uniqueness makes it the calculus of f(a) (our own). It is defined because spectral mapping gives σ(f(a)) = f(σ(a)).
+**How the definition helps.** The map g ↦ (g ∘ f)(a) is a unital \*-homomorphism on C(σ(f(a))) sending the coordinate to f(a), so uniqueness makes it the calculus of f(a) (our own). It is defined because spectral mapping gives σ(f(a)) = f(σ(a)). Uniqueness holds because such a map is fixed on polynomials in the coordinate and its conjugate, which are dense.
 
 **nLab:** [functional calculus](https://ncatlab.org/nlab/show/functional+calculus). It says: “To see uniqueness, notice that any other morphism with these properties coincides with φ on all polynomials in ι and ῑ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Spectral projections pull back
 
@@ -665,7 +665,7 @@
 
 *True by definition.* MSC 47A60 (Functional calculus for linear operators). arXiv math.SP. Level 3: graduate.
 
-**Definition.** By the spectral theorem, a self-adjoint operator A acts as multiplication by a real function a on some L² space. For a real Borel function f, f(A) is multiplication by f ∘ a, and the spectral projection of A for a Borel set B is multiplication by the indicator of B composed with a.
+**Definition.** By the spectral theorem, a self-adjoint operator A acts as multiplication by a real function a on some L² space. For a real Borel function f, the operator f(A) is multiplication by f ∘ a. The spectral projection of A for a Borel set B is multiplication by 𝟙<sub>B</sub> ∘ a, where 𝟙<sub>B</sub> is the indicator of B.
 
 **Problem.** The spectral projection of f(A) for a Borel set B equals the spectral projection of A for the inverse image of B under f.
 
@@ -673,7 +673,7 @@
 
 **Wikipedia:** [Borel functional calculus](https://en.wikipedia.org/wiki/Borel_functional_calculus). It says: “this is multiplication by the composition of h with f.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Square roots become ordinary functions
 
@@ -689,7 +689,7 @@
 
 **Paper or page:** [The spectral theorem for normal operators on a Clifford module](https://arxiv.org/abs/2112.05201v1). It says: “Then there exists a unique positive operator A ∈ ℬ(ℋₙ) such that A² = T.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The half-plane test orders fractional powers
 
@@ -697,11 +697,11 @@
 
 *True by definition.* MSC 47A63 (Linear operator inequalities). arXiv math.FA. Level 3: graduate.
 
-**Definition.** A function f on an interval is operator monotone if B − A positive semidefinite implies the same for f(B) − f(A). This must hold for Hermitian matrices of every size with eigenvalues in the interval. By Löwner’s theorem, it holds exactly when f extends holomorphically through the interval into the upper half-plane with nonnegative imaginary part.
+**Definition.** A function f on an interval is operator monotone if B − A positive semidefinite implies the same for f(B) − f(A). This must hold for Hermitian matrices of every size with eigenvalues in the interval.
 
 **Problem.** Suppose A and B are positive definite matrices with A ≤ B. Raising both matrices to any real power α with 0 &lt; α ≤ 1 preserves their order.
 
-**How the definition helps.** On (0, ∞), the principal branch extends the power tᵅ to the upper half-plane and multiplies arguments by α (our own). For 0 &lt; α ≤ 1, arguments in (0, π) stay in (0, π), so the imaginary part stays nonnegative (our own). Löwner’s theorem then makes the power tᵅ operator monotone.
+**How the definition helps.** By Löwner’s theorem, f is operator monotone exactly when it extends holomorphically from the interval into the upper half-plane with nonnegative imaginary part. On (0, ∞), the principal branch extends the power tᵅ to the upper half-plane and multiplies arguments by α (our own). For 0 &lt; α ≤ 1, arguments in (0, π) stay in (0, π), so the imaginary part stays nonnegative (our own). So the power tᵅ is operator monotone.
 
 **Wikipedia:** [Operator monotone function](https://en.wikipedia.org/wiki/Operator_monotone_function). It says: “states that a function f is operator monotone if and only if it allows an analytic continuation to the upper half-plane with non-negative imaginary part.”
 
@@ -717,9 +717,9 @@
 
 **Definition.** A rigged Hilbert space is a chain Φ ⊂ H ⊂ Φ′ of test vectors, ordinary vectors and generalized vectors. Φ is a locally convex space densely and continuously embedded in H, and Φ′ is its continuous antilinear dual. A generalized eigenvector of a symmetric operator A acting continuously on Φ is a nonzero F in Φ′ with F(Aφ) = λF(φ) for every φ in Φ.
 
-**Problem.** In the rigged space of Schwartz functions in L²(ℝ), position and momentum have complete systems of generalized eigenvectors, point masses and plane waves, with delta normalization and a resolution of the identity. Neither operator has an eigenvector in L²(ℝ).
+**Problem.** In the rigged Hilbert space of Schwartz functions in L²(ℝ), point masses and plane waves are complete systems of generalized eigenvectors of position and momentum. Neither operator has an eigenvector in L²(ℝ).
 
-**How the definition helps.** The dual of Schwartz space contains point evaluations and integration against plane waves, which satisfy the eigenvalue equations for position and momentum (our own). Point evaluation and Fourier inversion give the normalization and the resolution of the identity, as the nuclear spectral theorem does in general. No L² eigenvector exists, since it would be supported on one point or have constant modulus (our own).
+**How the definition helps.** The dual of Schwartz space contains point evaluations and integration against plane waves, which satisfy the eigenvalue equations for position and momentum (our own). Point evaluation and Fourier inversion show that each system is complete, as the nuclear spectral theorem does in general. No L² eigenvector exists, since it would be supported on one point or have constant modulus (our own).
 
 **nLab:** [rigged Hilbert space](https://ncatlab.org/nlab/show/rigged+Hilbert+space). It says: “by enlarging the given Hilbert space ℋ to a space of generalized vectors in which the missing eigenvectors do exist”
 
@@ -742,7 +742,7 @@
 
 **Wikipedia:** [Singular value](https://en.wikipedia.org/wiki/Singular_value). It says: “σₙ(T) = inf { ‖T−L‖ : L is an operator of finite rank &lt; n }.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weak limits reveal compact operators
 
@@ -752,13 +752,13 @@
 
 **Definition.** A bounded operator on a Hilbert space is compact if the image of every bounded set has compact closure. It is completely continuous if it turns weakly convergent sequences into norm-convergent ones.
 
-**Problem.** A bounded operator on a Hilbert space is compact exactly when it sends weakly convergent sequences to norm-convergent ones. So the identity on an infinite-dimensional Hilbert space is not compact.
+**Problem.** A bounded operator on a Hilbert space is compact exactly when it is completely continuous. So the identity on an infinite-dimensional Hilbert space is not compact.
 
-**How the definition helps.** Every bounded Hilbert space sequence has a weakly convergent subsequence, so a completely continuous operator maps bounded sets to sets with compact closure. Conversely, if T is compact and xₙ → x weakly, every subsequence of (Txₙ) has a norm-convergent subsequence whose limit must be Tx, so Txₙ → Tx (our own). The identity is not compact, because an orthonormal sequence tends weakly to zero but keeps norm one.
+**How the definition helps.** Every bounded Hilbert space sequence has a weakly convergent subsequence, so a completely continuous operator maps bounded sets to sets with compact closure. Conversely, let T be compact and xₙ → x weakly. Every subsequence of (Txₙ) has a norm-convergent subsequence whose limit must be Tx, so Txₙ → Tx (our own). The identity is not compact, because an orthonormal sequence tends weakly to zero but keeps norm one.
 
 **nLab:** [compact operator](https://ncatlab.org/nlab/show/compact+operator). It says: “For Hilbert spaces and more generally for reflexive Banach spaces, the two notions are equivalent.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Adjoints preserve Hilbert–Schmidt norms
 
@@ -774,7 +774,7 @@
 
 **Wikipedia:** [Hilbert–Schmidt operator](https://en.wikipedia.org/wiki/Hilbert%E2%80%93Schmidt_operator). It says: “The Hilbert–Schmidt norm does not depend on the choice of orthonormal basis.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the Fredholm determinant by eigenvalues makes its zeros detect non-invertibility
 
@@ -801,15 +801,15 @@
 
 *True by definition. Confidence: medium.* MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)). arXiv math.FA. Level 3: graduate.
 
-**Definition.** Define the trace-class operators on a Hilbert space as the completion of the finite-rank operators in the trace norm, the sum of the singular values. Define the trace by extending the finite-rank trace continuously.
+**Definition.** The trace-class operators on a Hilbert space are the completion of the finite-rank operators in the trace norm, the sum of the singular values. The trace is the continuous extension of the finite-rank trace.
 
 **Problem.** For a trace-class operator T and a bounded operator B on a Hilbert space, tr(TB) = tr(BT).
 
-**How the definition helps.** Cyclicity holds for finite-rank operators by linear algebra, and both tr(TB) and tr(BT) are continuous in T for the trace norm, since ‖TB‖₁ and ‖BT‖₁ are at most ‖B‖ ‖T‖₁ (our own). Density of the finite-rank operators extends tr(TB) = tr(BT) to all trace-class T.
+**How the definition helps.** For finite-rank T, tr(TB) = tr(BT) holds by linear algebra (our own). Both sides are continuous in T for the trace norm, since ‖TB‖₁ and ‖BT‖₁ are at most ‖B‖ ‖T‖₁ (our own). Density of the finite-rank operators extends tr(TB) = tr(BT) to all trace-class T.
 
 **Wikipedia:** [Trace class](https://en.wikipedia.org/wiki/Trace_class). It says: “the space of all finite-rank operators is a dense subspace”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Exterior powers give entire determinants
 
@@ -817,9 +817,9 @@
 
 *True by definition.* MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 45B05. arXiv math.FA. Level 3: graduate.
 
-**Definition.** For a trace-class operator K on a separable Hilbert space, det(I + zK) is the power series ∑ zⁿ tr(ΛⁿK) with constant term one. Here ΛⁿK is K acting on each factor of the nth exterior power.
+**Definition.** The Fredholm determinant of a trace-class operator K on a separable Hilbert space is the power series det(I + zK) = ∑ zⁿ tr(ΛⁿK). Here ΛⁿK is K acting on each factor of the nth exterior power, and the term for n = 0 is one.
 
-**Problem.** The Fredholm determinant of I + zK is complex differentiable on the whole plane.
+**Problem.** For a trace-class operator K, the Fredholm determinant det(I + zK) is an entire function of z.
 
 **How the definition helps.** Each coefficient is at most ‖K‖₁ⁿ/(n!) in absolute value, so the series converges on all of ℂ like exp(\|z\| ‖K‖₁) (our own). The bound holds because \|tr(ΛⁿK)\| is at most the sum of products of n distinct singular values. Each such product occurs at least n factorial times in the expansion of ‖K‖₁ⁿ.
 
@@ -827,7 +827,7 @@
 
 **Paper or page:** [Numerical Fredholm determinants for matrix-valued kernels on the real line](https://arxiv.org/abs/2507.22875v1). It says: “converges uniformly and absolutely to an entire function of z”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fredholm determinants isolate noninvertible points
 
@@ -835,15 +835,15 @@
 
 *True by definition.* MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 47A53. arXiv math.FA. Level 3: graduate.
 
-**Definition.** A trace-class operator A is one whose singular values have a finite sum. Its Fredholm determinant det(I − A) is the product of 1 − λ over the nonzero eigenvalues λ of A, with algebraic multiplicity. It is zero exactly when I − A is not invertible (our own).
+**Definition.** A trace-class operator A is one whose singular values have a finite sum. Its Fredholm determinant det(I − A) is the product of 1 − λ over the nonzero eigenvalues λ of A, with algebraic multiplicity.
 
-**Problem.** Let A(z) be a trace-class operator on a separable complex Hilbert space, depending holomorphically in trace norm on one complex variable. Suppose its parameter domain is open and connected. If I − A(z) is invertible at one point, its points of noninvertibility are isolated.
+**Problem.** Let A(z) be trace-class operators on a separable complex Hilbert space that depend holomorphically, in trace norm, on z in a connected open set. If I − A(z) is invertible at one point, the points where it is not invertible are isolated.
 
-**How the definition helps.** The determinant turns invertibility of I − A(z) into nonvanishing of one scalar function, which is holomorphic in z (our own). It is nonzero at one point, so the identity theorem makes its zeros isolated on the connected domain. The analytic Fredholm theorem gives the same conclusion for compact families, where no determinant need exist.
+**How the definition helps.** The determinant det(I − A) is zero exactly when I − A is not invertible (our own). So invertibility of I − A(z) is nonvanishing of one scalar function, which is holomorphic in z (our own). It is nonzero at one point, so the identity theorem makes its zeros isolated on the connected domain. The analytic Fredholm theorem gives the same conclusion for compact families, where no determinant need exist.
 
 **Paper or page:** [A generalized Birman-Schwinger principle and applications to one-dimensional Schrödinger operators with distributional potentials](https://arxiv.org/abs/2507.02251v2). It says: “There is a discrete set 𝒟 ⊂ Ω such that \[Iℋ − A(·)\]⁻¹ exists and is analytic on Ω ∖ 𝒟 with poles at the discrete points of 𝒟.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Trace norm preserves determinant multiplication
 
@@ -851,7 +851,7 @@
 
 *True by definition.* MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 45B05. arXiv math.FA. Level 3: graduate.
 
-**Definition.** For a finite-rank operator A on a Hilbert space, det(I + A) is the ordinary determinant on any finite-dimensional subspace containing the range of A. For a compact A of finite trace norm (summable singular values), det(I + A) is the extension of this function that is continuous in trace norm.
+**Definition.** For a finite-rank operator A on a Hilbert space, det(I + A) is the ordinary determinant on any finite-dimensional subspace containing the range of A. The trace norm of a compact operator is the sum of its singular values. For A of finite trace norm, the Fredholm determinant det(I + A) is the extension of this function that is continuous in trace norm.
 
 **Problem.** If A and B have finite trace norm, the Fredholm determinant of (I + A)(I + B) is the product of their determinants.
 
@@ -869,7 +869,7 @@
 
 *True by definition. Confidence: medium.* MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 47B06. arXiv math.FA, math.SP. Level 3: graduate.
 
-**Definition.** A bounded operator T on a separable Hilbert space is trace class if, in some orthonormal basis (eₖ), the diagonal entries ⟨\|T\|eₖ, eₖ⟩ of its absolute value \|T\| = √(T\*T) have a finite sum.
+**Definition.** The absolute value of a bounded operator T on a separable Hilbert space is \|T\| = √(T\*T). T is trace class if, in some orthonormal basis (eₖ), the diagonal entries ⟨\|T\|eₖ, eₖ⟩ have a finite sum.
 
 **Problem.** For a trace-class operator T, the sum Σₖ ⟨Teₖ, eₖ⟩ converges absolutely to a number that does not depend on the orthonormal basis (eₖ).
 
@@ -877,7 +877,7 @@
 
 **Wikipedia:** [Trace class](https://en.wikipedia.org/wiki/Trace_class). It says: “a trace-class operator is a linear operator for which a trace may be defined, such that the trace is a finite number independent of the choice of basis used to compute the trace.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Two Hilbert–Schmidt factors give trace class
 
@@ -893,7 +893,7 @@
 
 **Wikipedia:** [Hilbert–Schmidt operator](https://en.wikipedia.org/wiki/Hilbert%E2%80%93Schmidt_operator). It says: “The product of two Hilbert–Schmidt operators has finite trace-class norm”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Projection measures multiply spectral integrals
 
@@ -909,7 +909,7 @@
 
 **nLab:** [projection measure](https://ncatlab.org/nlab/show/projection+measure). It says: “P(A₁ ∩ A₂) = P(A₁) P(A₂) for all A₁,A₂ ∈ B where the product is the composition of the operators”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Spectral measures express resolvent entries
 
@@ -917,11 +917,11 @@
 
 *True by definition. Confidence: medium.* MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 44A15. arXiv math.FA. Level 3: graduate.
 
-**Definition.** Let A be a bounded self-adjoint operator on a complex Hilbert space, with spectral projection E(B) for each Borel set B. The spectral measure of a unit vector v is μ(B) = ‖E(B)v‖². It satisfies ⟨f(A)v, v⟩ = ∫ f dμ for every bounded Borel function f (our own).
+**Definition.** Let A be a bounded self-adjoint operator on a complex Hilbert space, with spectral projection E(B) for each Borel set B. The spectral measure of a unit vector v is μ(B) = ‖E(B)v‖².
 
-**Problem.** Use an inner product linear in its first argument. For nonreal z, ⟨(A−zI)⁻¹v,v⟩ equals the integral of 1/(λ−z) against μ.
+**Problem.** Use an inner product linear in its first argument. For nonreal z, ⟨(A−zI)⁻¹v,v⟩ equals the integral of 1/(λ−z) against the spectral measure μ of v.
 
-**How the definition helps.** Apply ⟨f(A)v, v⟩ = ∫ f dμ to the bounded continuous function f(λ) = 1/(λ − z) on the real spectrum, for which f(A) = (A − zI)⁻¹ (our own). For a matrix, μ puts the squared length of the projection of v onto each eigenspace at its eigenvalue (our own).
+**How the definition helps.** The spectral measure satisfies ⟨f(A)v, v⟩ = ∫ f dμ for every bounded Borel function f (our own). Apply this to the bounded continuous function f(λ) = 1/(λ − z) on the real spectrum, for which f(A) = (A − zI)⁻¹ (our own). For a matrix, μ puts the squared length of the projection of v onto each eigenspace at its eigenvalue (our own).
 
 **Paper or page:** [Spectral analysis of Jacobi operators and asymptotic behavior of orthogonal polynomials](https://arxiv.org/abs/2202.02087v1). It says: “For all z ∈ ℂ with Im z ≠ 0, we have”
 
@@ -935,15 +935,15 @@
 
 *True by definition.* MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 47A60. arXiv math.SP, math.FA. Level 3: graduate.
 
-**Definition.** Let A be a bounded normal operator, one that commutes with its adjoint, and let σ₀ be a part of its spectrum that is open and closed in the spectrum. Define the projection χ(A) by the continuous functional calculus, where χ is 1 on σ₀ and 0 on the rest of the spectrum.
+**Definition.** Let A be a bounded normal operator on a Hilbert space, one that commutes with its adjoint. Let σ₀ be a part of its spectrum that is open and closed in the spectrum. The spectral projection χ(A) comes from the continuous functional calculus, where χ is 1 on σ₀ and 0 on the rest of the spectrum.
 
-**Problem.** For a bounded normal operator, the Riesz projection onto an isolated part σ₀ of the spectrum, the integral of (z − A)⁻¹/(2πi) around σ₀ alone, is an orthogonal projection.
+**Problem.** The Riesz projection of A for σ₀ is the integral of (z − A)⁻¹/(2πi) around a contour enclosing σ₀ and no other spectrum. For a bounded normal operator A, it equals the spectral projection χ(A), so it is an orthogonal projection.
 
-**How the definition helps.** χ² = χ and χ̄ = χ, so χ(A) is a self-adjoint idempotent, which is an orthogonal projection (our own). The holomorphic and continuous calculi agree on functions holomorphic near the spectrum, and χ extends by constants near each part, so χ(A) is the Riesz projection.
+**How the definition helps.** χ² = χ and χ̄ = χ, so χ(A) is a self-adjoint idempotent, which is an orthogonal projection (our own). The holomorphic and continuous calculi agree on functions holomorphic near the spectrum. The indicator χ extends by constants near each part, so χ(A) is the Riesz projection.
 
 **nLab:** [Riesz projection](https://ncatlab.org/nlab/show/Riesz+projection). It says: “is an orthogonal projection, and it coincides with the spectral projection”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Essential self-adjointness gives a quantum Hamiltonian a unique time evolution
 
@@ -951,7 +951,7 @@
 
 *True by definition.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 81Q10, 47D03. arXiv math.FA, math-ph. Level 3: graduate.
 
-**Definition.** A densely defined symmetric operator H on a complex Hilbert space, one with ⟨Hx, y⟩ = ⟨x, Hy⟩ on its domain, is essentially self-adjoint if it has exactly one self-adjoint extension. Equivalently, its closure is self-adjoint.
+**Definition.** A densely defined operator H on a complex Hilbert space is symmetric if ⟨Hx, y⟩ = ⟨x, Hy⟩ on its domain. A symmetric H is essentially self-adjoint if it has exactly one self-adjoint extension. Equivalently, its closure is self-adjoint.
 
 **Problem.** A densely defined symmetric Hamiltonian H has exactly one strongly continuous unitary evolution exp(−itĤ) with Ĥ extending H exactly when H is essentially self-adjoint.
 
@@ -970,11 +970,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A20, 47A07. arXiv math.SP, math.FA. Level 3: graduate.
 
-**Definition.** For a densely defined symmetric operator T that is nonnegative (⟨ξ, Tξ⟩ ≥ 0), the energy form Q(ξ, η) = ⟨ξ, Tη⟩ + ⟨ξ, η⟩ is an inner product on its domain. Completing the domain in this inner product gives a Hilbert space H₁ that sits inside H.
+**Definition.** Let T be a densely defined symmetric operator on a Hilbert space H that is nonnegative, meaning ⟨ξ, Tξ⟩ ≥ 0. Its energy form is the inner product Q(ξ, η) = ⟨ξ, Tη⟩ + ⟨ξ, η⟩ on the domain of T. The energy space H₁ is the completion of the domain in this inner product.
 
-**Problem.** Every nonnegative densely defined symmetric operator has a nonnegative self-adjoint extension, the Friedrichs extension. It exists even when the deficiency indices are not zero.
+**Problem.** Every nonnegative densely defined symmetric operator has a nonnegative self-adjoint extension, the Friedrichs extension. It exists even when the operator has many self-adjoint extensions.
 
-**How the definition helps.** The Riesz representation theorem on H₁ turns the closed form Q into a self-adjoint operator at least I, and subtracting I gives a nonnegative self-adjoint extension of T (our own). The one real step is that H₁ maps injectively into H, which follows from closability of the form of a nonnegative symmetric operator.
+**How the definition helps.** The Riesz representation theorem on H₁ turns the closed form Q into a self-adjoint operator that is at least I (our own). Subtracting I gives a nonnegative self-adjoint extension of T (our own). The one real step is that H₁ maps injectively into H, which follows from closability of the form of a nonnegative symmetric operator.
 
 **Wikipedia:** [Friedrichs extension](https://en.wikipedia.org/wiki/Friedrichs_extension). It says: “This extension is particularly useful in situations where an operator may fail to be essentially self-adjoint or whose essential self-adjointness is difficult to show.”
 
@@ -1006,11 +1006,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A20. arXiv math.SP, math.FA. Level 3: graduate.
 
-**Definition.** For a densely defined symmetric operator with closure S on a complex Hilbert space, the Cayley transform (S − iI)(S + iI)⁻¹ maps ran(S + iI) isometrically onto ran(S − iI). Self-adjoint extensions correspond to unitary extensions of this isometry. The deficiency indices are the dimensions of the orthogonal complements of the two ranges.
+**Definition.** Let S be the closure of a densely defined symmetric operator on a complex Hilbert space. Its Cayley transform (S − iI)(S + iI)⁻¹ is an isometry from the range of S + iI onto the range of S − iI. The deficiency indices are the dimensions of the orthogonal complements of these two ranges.
 
 **Problem.** Von Neumann's theorem says that a densely defined symmetric operator has a self-adjoint extension exactly when its two deficiency indices are equal. It has exactly one when both are zero.
 
-**How the definition helps.** A unitary extension of the isometry must map the complement of its domain unitarily onto the complement of its range (our own). Such a map exists exactly when these dimensions agree, and it is unique exactly when both complements are zero.
+**How the definition helps.** Self-adjoint extensions of the operator correspond to unitary extensions of its Cayley transform. A unitary extension of the isometry must map the complement of its domain unitarily onto the complement of its range (our own). Such a map exists exactly when these dimensions agree, and it is unique exactly when both complements are zero.
 
 **Wikipedia:** [Extensions of symmetric operators](https://en.wikipedia.org/wiki/Extensions_of_symmetric_operators), [Cayley transform](https://en.wikipedia.org/wiki/Cayley_transform). It says: “finding self-adjoint extensions, with various requirements, of symmetric operators is equivalent to finding unitary extensions of suitable partial isometries.”
 
@@ -1042,11 +1042,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A60. arXiv math.SP, math.FA. Level 3: graduate.
 
-**Definition.** Two self-adjoint operators A and B, possibly unbounded, commute if all their spectral projections commute. Equivalently, their resolvents commute, or their unitary groups exp(itA) and exp(isB) commute for all real t and s.
+**Definition.** Two self-adjoint operators A and B, possibly unbounded, commute if every spectral projection of A commutes with every spectral projection of B.
 
-**Problem.** If two self-adjoint operators commute in this sense, all bounded Borel functions of them commute, and so do their unitary groups.
+**Problem.** If two self-adjoint operators A and B commute, all bounded Borel functions of them commute, and so do their unitary groups exp(itA) and exp(isB).
 
-**How the definition helps.** Bounded Borel functions are uniform limits of finite linear combinations of spectral projections, so they commute when the projections do, and the unitary groups are among them. Nelson’s differential operators commute on a common invariant core, yet their unitary groups do not commute. The definition excludes this example.
+**How the definition helps.** Bounded Borel functions are uniform limits of finite linear combinations of spectral projections, so they commute when the projections do. The unitary groups are among these functions. Nelson’s differential operators commute on a common invariant core, yet their unitary groups do not commute. The definition excludes this example.
 
 **nLab:** [unbounded operator](https://ncatlab.org/nlab/show/unbounded+operator). It says: “Nelson's example shows that the rather involved definition of commutativity of two unbounded operators is well motivated, because a more naive one will have unwanted consequences.”
 
@@ -1060,7 +1060,7 @@
 
 *True by definition.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)). arXiv math.SP. Level 3: graduate.
 
-**Definition.** Order nonnegative self-adjoint operators by energy: A ≤ B if the domain of √B lies in that of √A and ‖√A x‖² ≤ ‖√B x‖² there. The Krein–von Neumann and Friedrichs extensions of S are the least and the greatest nonnegative self-adjoint extensions in this order.
+**Definition.** The energy order compares nonnegative self-adjoint operators. It puts A ≤ B if the domain of √B lies in that of √A and ‖√A x‖ ≤ ‖√B x‖ there. The Krein–von Neumann and Friedrichs extensions of a nonnegative symmetric operator S are its least and greatest nonnegative self-adjoint extensions in this order.
 
 **Problem.** Let S be a densely defined closed nonnegative symmetric operator, and let U be unitary. The Friedrichs and Krein–von Neumann extensions of USU\* are U times those of S times U\*.
 
@@ -1068,7 +1068,7 @@
 
 **Paper or page:** [Some Remarks On Krein--von Neumann Extensions](https://arxiv.org/abs/2504.11718v2). It says: “among all non-negative self-adjoint extensions of S, there exist two distinguished ones”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Square integrable kernels give Hilbert–Schmidt operators
 
@@ -1076,15 +1076,15 @@
 
 *True by definition.* MSC 47B34 (Kernel operators). arXiv math.FA. Level 3: graduate.
 
-**Definition.** An operator K on L²\[0,1\] is Hilbert–Schmidt if ∑ ‖Ke‖² over an orthonormal basis is finite, and the square root of this sum is its Hilbert–Schmidt norm. For an integral operator with kernel k, (Ke)(x) = ∫₀¹ k(x,y)e(y) dy is the coefficient of k(x,·) against the conjugate of e.
+**Definition.** An operator K on L²\[0,1\] is Hilbert–Schmidt if ∑ ‖Ke‖² over an orthonormal basis is finite, and the square root of this sum is its Hilbert–Schmidt norm. The integral operator with kernel k is (Kf)(x) = ∫₀¹ k(x,y)f(y) dy.
 
 **Problem.** Every square integrable kernel on the unit square defines a Hilbert–Schmidt operator. Its Hilbert–Schmidt norm equals the L² norm of the kernel.
 
-**How the definition helps.** Parseval’s identity in y gives ∑ₑ \|(Ke)(x)\|² = ∫₀¹ \|k(x,y)\|² dy for almost every x, since the conjugate basis is also orthonormal (our own). Integrating in x, with Tonelli’s theorem to exchange sum and integral, gives ‖K‖²<sub>HS</sub> = ‖k‖₂².
+**How the definition helps.** For a basis vector e, (Ke)(x) is the coefficient of k(x,·) against the conjugate of e. Parseval’s identity in y then gives ∑ₑ \|(Ke)(x)\|² = ∫₀¹ \|k(x,y)\|² dy for almost every x, since the conjugate basis is also orthonormal (our own). Integrating in x, with Tonelli’s theorem to exchange sum and integral, gives ‖K‖²<sub>HS</sub> = ‖k‖₂².
 
 **Wikipedia:** [Hilbert–Schmidt operator](https://en.wikipedia.org/wiki/Hilbert%E2%80%93Schmidt_operator). It says: “with kernel k is a Hilbert–Schmidt operator and ‖K‖HS = ‖k‖₂.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Essential range discards invisible values
 
@@ -1100,7 +1100,7 @@
 
 **Wikipedia:** [Multiplication operator](https://en.wikipedia.org/wiki/Multiplication_operator). It says: “is the essential range of f”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dissipative operators make semigroup generation easy to check
 
@@ -1108,11 +1108,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 47B44 (Linear accretive operators, dissipative operators, etc.), 47D06. arXiv math.FA. Level 3: graduate.
 
-**Definition.** An operator A on a Banach space is dissipative if ‖(λ − A)x‖ ≥ λ‖x‖ for all λ &gt; 0 and x in its domain. So any inverse of λ − A has norm at most 1/λ; in a Hilbert space the condition means Re⟨Ax, x⟩ ≤ 0. A is maximally dissipative if, also, λ₀ − A is onto for some λ₀ &gt; 0.
+**Definition.** An operator A on a Banach space is dissipative if ‖(λ − A)x‖ ≥ λ‖x‖ for all λ &gt; 0 and x in its domain. In a Hilbert space this means Re⟨Ax, x⟩ ≤ 0. A is maximally dissipative if, also, λ₀ − A is onto for some λ₀ &gt; 0.
 
 **Problem.** A linear operator A on a Banach space generates a strongly continuous contraction semigroup exactly when it is densely defined and maximally dissipative. The evolution u′=Au then has a unique mild solution for each initial vector, with ‖u(t)‖ ≤ ‖u(0)‖.
 
-**How the definition helps.** Dissipativity gives ‖(λ − A)⁻¹‖ ≤ 1/λ, which is the Hille–Yosida resolvent bound for contraction semigroups (our own). The Lumer–Phillips theorem turns this bound and surjectivity at one λ₀ into generation of a contraction semigroup, whose orbits are the mild solutions with ‖u(t)‖ ≤ ‖u(0)‖.
+**How the definition helps.** Dissipativity gives ‖(λ − A)⁻¹‖ ≤ 1/λ, which is the Hille–Yosida resolvent bound for contraction semigroups (our own). The Lumer–Phillips theorem turns this bound and surjectivity at one λ₀ into generation of a contraction semigroup. Its orbits are the mild solutions, and contractions give ‖u(t)‖ ≤ ‖u(0)‖.
 
 **Wikipedia:** [Lumer–Phillips theorem](https://en.wikipedia.org/wiki/Lumer%E2%80%93Phillips_theorem), [C0-semigroup](https://en.wikipedia.org/wiki/C0-semigroup). It says: “Of more practical importance are however the much easier to verify conditions given by the Lumer–Phillips theorem.”
 
@@ -1126,15 +1126,15 @@
 
 *True by definition.* MSC 47D03 (Groups and semigroups of linear operators), 44A10. arXiv math.FA. Level 3: graduate.
 
-**Definition.** A uniformly continuous semigroup on a complex Banach space is a family of bounded operators T(t), t ≥ 0, with T(0) = I and T(s + t) = T(s)T(t), where T(t) → I in norm as t ↓ 0. Its generator A is the norm limit of (T(t) − I)/t. For Re λ &gt; ω its resolvent is the Laplace transform (λI − A)⁻¹ = ∫₀<sup>∞</sup> exp(−λt)T(t) dt (our own).
+**Definition.** A uniformly continuous semigroup on a complex Banach space is a family of bounded operators T(t), t ≥ 0, with T(0) = I and T(s + t) = T(s)T(t). It must satisfy T(t) → I in norm as t ↓ 0. Its generator A is the norm limit of (T(t) − I)/t as t ↓ 0.
 
 **Problem.** Suppose ‖T(t)‖ ≤ M exp(ωt) and Re λ &gt; ω. Then for each integer n ≥ 1, (λI − A)⁻ⁿ = ∫₀<sup>∞</sup> tⁿ⁻¹/(n − 1)! · exp(−λt)T(t) dt.
 
-**How the definition helps.** Multiplying n copies of the Laplace integral gives the operator T(t₁ + ⋯ + tₙ) by the semigroup law (our own). Grouping by the total time t, the times with sum t fill a simplex of volume tⁿ⁻¹/(n − 1)!, which gives the weight (our own). The growth bound makes all integrals converge absolutely (our own).
+**How the definition helps.** For Re λ &gt; ω the resolvent is the Laplace transform (λI − A)⁻¹ = ∫₀<sup>∞</sup> exp(−λt)T(t) dt (our own). Multiplying n copies of this integral gives the operator T(t₁ + ⋯ + tₙ) by the semigroup law (our own). Grouping by the total time t, the times with sum t fill a simplex of volume tⁿ⁻¹/(n − 1)!, which gives the weight (our own). The growth bound makes all integrals converge absolutely (our own).
 
 **Paper or page:** [On the Properties of the Semigroup Generated by the RL Fractional Integral](https://arxiv.org/abs/2405.05265v1). It says: “Let T be a uniformly continuous semigroup of type (M,ω) with the infinitesimal generator A.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Convolving time laws composes averages
 
@@ -1142,15 +1142,15 @@
 
 *True by definition.* MSC 47D06 (One-parameter semigroups and linear evolution equations). arXiv math.FA. Level 3: graduate.
 
-**Definition.** Let μₜ, t ≥ 0, be subprobability measures on \[0, ∞) with μ₀ the unit mass at zero and μₛ₊ₜ = μₛ ∗ μₜ, where ∗ is convolution. The subordinate operators average the semigroup S over random times: Sμ(t)x = ∫ S(r)x dμₜ(r).
+**Definition.** A convolution semigroup is a family of subprobability measures μₜ, t ≥ 0, on \[0, ∞) whose convolutions satisfy μₛ ∗ μₜ = μₛ₊ₜ. Here μ₀ is the unit mass at zero, and μₜ tends to μ₀ against continuous compactly supported functions as t ↓ 0. The subordinate operators average a semigroup S over random times: Sμ(t)x = ∫ S(r)x dμₜ(r).
 
-**Problem.** Let S be a uniformly bounded, strongly continuous semigroup on a Banach space. Suppose μₜ converges to unit mass at zero against continuous compactly supported functions as t↓0. Then the operators Sμ(t) form a uniformly bounded, strongly continuous semigroup.
+**Problem.** Let S be a uniformly bounded, strongly continuous semigroup on a Banach space. Then the subordinate operators Sμ(t) of a convolution semigroup form a uniformly bounded, strongly continuous semigroup.
 
 **How the definition helps.** Composing two averages gives a double integral of S(r + s)x, and convolution of the measures is exactly this addition of times, so the semigroup law holds (our own). Total mass at most one keeps the uniform bound. As t ↓ 0 the measures concentrate at zero, where S(r)x → x, which gives strong continuity.
 
 **Paper or page:** [Final State Observability in Banach spaces with applications to Subordination and Semigroups induced by L{é}vy processes](https://arxiv.org/abs/2202.05835v2). It says: “is again a bounded C₀-semigroup on X.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Eventually norm-continuous semigroups let the spectrum decide exponential stability
 
@@ -1162,7 +1162,7 @@
 
 **Problem.** For an eventually norm-continuous semigroup, the growth bound equals the largest real part in the spectrum of the generator A. So the semigroup decays exponentially exactly when that largest real part is negative.
 
-**How the definition helps.** Norm continuity gives the spectral mapping theorem σ(T(t)) ∖ {0} = exp(tσ(A)), and the spectral radius of T(t) is always exp(t times the growth bound) (our own). Without the condition the two bounds can differ: Zabczyk built a semigroup on a Hilbert space whose spectral bound is below its growth bound. So for parabolic equations, whose semigroups are analytic, linear stability can be read off the spectrum (our own).
+**How the definition helps.** Norm continuity gives the spectral mapping theorem σ(T(t)) ∖ {0} = exp(tσ(A)), and the spectral radius of T(t) is always exp(t times the growth bound) (our own). Without the condition the two numbers can differ. Zabczyk built a semigroup on a Hilbert space whose growth bound is above the supremum of the real parts in the spectrum of its generator. So for parabolic equations, whose semigroups are analytic, linear stability can be read off the spectrum (our own).
 
 **Wikipedia:** [C0-semigroup](https://en.wikipedia.org/wiki/C0-semigroup). It says: “There are examples where s(A) &lt; ω₀(T). If s(A) = ω₀(T), then T is said to satisfy the spectral determined growth condition. Eventually norm-continuous semigroups satisfy the spectral determined growth condition.”
 
@@ -1178,9 +1178,9 @@
 
 **Definition.** For a closed operator A on a Banach space X, a mild solution with initial vector x is a continuous map u: \[0, ∞) → X. Its integral v(t) = ∫₀ᵗ u(s) ds must lie in the domain of A and satisfy Av(t) = u(t) − x for all t ≥ 0. Only the integral, not u itself, must lie in the domain.
 
-**Problem.** Let A be a closed operator. Every starting point x in X has a unique mild solution exactly when A generates a strongly continuous semigroup T(t). The solution is then u(t) = T(t)x.
+**Problem.** For a closed operator A, every initial vector x in X has a unique mild solution exactly when A generates a strongly continuous semigroup T(t). The mild solution is then u(t) = T(t)x.
 
-**How the definition helps.** Because only v(t) must lie in the domain of A, the equation makes sense for every initial vector. In our own account, the well-posedness theorem for semigroups says these solutions exist uniquely for all x exactly when A generates a strongly continuous semigroup. If A generates T, then A applied to ∫₀ᵗ T(s)x ds gives T(t)x − x, so u(t) = T(t)x.
+**How the definition helps.** Because only v(t) must lie in the domain of A, the equation makes sense for every initial vector. In our own account, the well-posedness theorem for semigroups says that unique mild solutions for all x amount to A generating a strongly continuous semigroup. If A generates T, then A applied to ∫₀ᵗ T(s)x ds gives T(t)x − x, so u(t) = T(t)x.
 
 **Wikipedia:** [C0-semigroup](https://en.wikipedia.org/wiki/C0-semigroup). It says: “Any classical solution is a mild solution. A mild solution is a classical solution if and only if it is continuously differentiable.”
 
@@ -1196,7 +1196,7 @@
 
 **Definition.** A one-parameter semigroup is a family of bounded operators T(t), t ≥ 0, with T(0) = I and T(s + t) = T(s)T(t). It is strongly continuous if t ↦ T(t)x is continuous for each vector x. This allows an unbounded generator A, the derivative of T(t)x at t = 0 where it exists (our own).
 
-**Problem.** Let A be closed and densely defined on a Banach space, with M≥1 and ω real. It generates a strongly continuous semigroup bounded by M exp(ωt) exactly when the following resolvent conditions hold. Every real λ&gt;ω lies in the resolvent set, and ‖(λI−A)⁻ⁿ‖ ≤ M/(λ−ω)ⁿ for every integer n≥1.
+**Problem.** Fix M ≥ 1 and real ω, and let A be closed and densely defined on a Banach space, with resolvent R(λ) = (λI − A)⁻¹. Then A generates a strongly continuous semigroup bounded by M exp(ωt) exactly when R(λ) exists with ‖R(λ)ⁿ‖ ≤ M/(λ − ω)ⁿ for all real λ &gt; ω and n ≥ 1.
 
 **How the definition helps.** Norm continuity would force a bounded generator, which the heat and wave equations do not have, so continuity is asked vector by vector (our own examples). Strong continuity makes the generator closed and densely defined, and the resolvent is the Laplace transform of the semigroup, which gives the resolvent bounds (our own). The converse builds the semigroup from A by the Yosida approximation with bounded operators (our own).
 
@@ -1220,7 +1220,7 @@
 
 **Wikipedia:** [Differential operator](https://en.wikipedia.org/wiki/Differential_operator). It says: “This characterization of linear differential operators shows that they are particular mappings between modules over a commutative algebra, allowing the concept to be seen as a part of commutative algebra.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Maximal monotone graphs retain limits
 
@@ -1246,11 +1246,11 @@
 
 *True by definition.* MSC 47H09 (Contraction-type mappings, nonexpansive mappings, A-proper mappings, etc.), 47H10. arXiv math.OC, math.FA. Level 3: graduate.
 
-**Definition.** For 0 &lt; λ &lt; 1, a map T on a Hilbert space is λ-averaged if T = (1 − λ)I + λN for some nonexpansive N, one with ‖Nx − Ny‖ ≤ ‖x − y‖. Such a step moves closer to every fixed point p unless it stays put (our own). Precisely, ‖Tx − p‖² ≤ ‖x − p‖² − ((1 − λ)/λ)‖Tx − x‖².
+**Definition.** A map N on a Hilbert space is nonexpansive if ‖Nx − Ny‖ ≤ ‖x − y‖ for all x and y. For 0 &lt; λ &lt; 1, a map T is λ-averaged if T = (1 − λ)I + λN for some nonexpansive N. A map is averaged if it is λ-averaged for some λ.
 
 **Problem.** A finite composition of averaged maps on a Hilbert space is averaged. If the maps have a common fixed point, the fixed points of the composition are exactly the common fixed points.
 
-**How the definition helps.** Expanding the composition gives a convex combination of nonexpansive maps with identity weight ∏(1 − λᵢ) &gt; 0, so it is averaged (our own). If the composition fixes x and p is a common fixed point, the distance to p cannot drop at any step. The inequality then forces every step to fix x, so x is fixed by every factor.
+**How the definition helps.** Expanding the composition gives a convex combination of nonexpansive maps with identity weight ∏(1 − λᵢ) &gt; 0, so it is averaged (our own). A λ-averaged T with fixed point p satisfies ‖Tx − p‖² ≤ ‖x − p‖² − ((1 − λ)/λ)‖Tx − x‖² (our own). If the composition fixes x and p is a common fixed point, the distance to p cannot drop at any step. The inequality then forces every step to fix x, so x is fixed by every factor.
 
 **Paper or page:** [Unrestricted Douglas-Rachford algorithms for solving convex feasibility problems in Hilbert space](https://arxiv.org/abs/2204.00275v2). It says: “then Fix(T) = ⋂ᵢ₌₁ⁿ Fix(Tᵢ).”
 
@@ -1308,7 +1308,7 @@
 
 **Paper or page:** [Sequences of operators, monotone in the sense of contractive domination](https://arxiv.org/abs/2401.00312v1). It says: “In fact, Hₙ → H∞ in the strong resolvent sense or, equivalently, in the strong graph sense.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Koszul Laplacians test joint spectra
 
@@ -1316,7 +1316,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 47A13 (Several-variable operator theory (spectral, Fredholm, etc.)). arXiv math.SP. Level 4: research.
 
-**Definition.** For commuting bounded operators T₁, …, Tₙ on H and λ in ℂⁿ, the Koszul complex has spaces H ⊗ Λᵏℂⁿ and differential ∑ⱼ (Tⱼ − λⱼI) ⊗ ιⱼ. Here ιⱼ is the contraction by the jth coordinate vector. The point λ is outside the Taylor spectrum when this complex is exact, with zero maps at the ends.
+**Definition.** Let T₁, …, Tₙ be commuting bounded operators on a Hilbert space H, and let λ be in ℂⁿ. The Koszul complex has spaces H ⊗ Λᵏℂⁿ and differential ∑ⱼ (Tⱼ − λⱼI) ⊗ ιⱼ, where Λᵏ is the kth exterior power and ιⱼ is contraction by the jth coordinate vector. The point λ is outside the Taylor spectrum when this complex is exact, with zero maps at the ends.
 
 **Problem.** A point lies outside the Taylor spectrum exactly when at every stage the Laplacian BB\*+C\*C has a bounded inverse. Here B is the incoming differential and C the outgoing differential.
 
@@ -1334,9 +1334,9 @@
 
 *True by definition.* MSC 47A15 (Invariant subspaces of linear operators). arXiv math.FA. Level 4: research.
 
-**Definition.** The unitary part of an isometry V on a Hilbert space is the largest subspace where V acts unitarily; by the Wold decomposition it is the intersection of the ranges of all powers Vⁿ. The shift part is its orthogonal complement. A subspace reduces W if both W and W\* map it into itself.
+**Definition.** The unitary part of an isometry V on a Hilbert space is the intersection of the ranges of all powers Vⁿ. The shift part is its orthogonal complement, and these two subspaces are the Wold parts of V. A subspace reduces W if both W and W\* map it into itself.
 
-**Problem.** Let V and W be isometries on the same Hilbert space. For each positive integer n, suppose WVⁿ and VⁿW have equal ranges, as do W\*Vⁿ and VⁿW\*. Then both Wold parts of V reduce W.
+**Problem.** Let V and W be isometries on one Hilbert space. If WVⁿ and VⁿW have equal ranges for every n ≥ 1, as do W\*Vⁿ and VⁿW\*, then both Wold parts of V reduce W.
 
 **How the definition helps.** The range equalities give W(ran Vⁿ) = ran WVⁿ = ran VⁿW ⊆ ran Vⁿ, and the same for W\*, so each power range is invariant under W and W\* (our own). Hence so is their intersection, the unitary part, and its orthogonal complement then reduces W too (our own).
 
@@ -1352,15 +1352,15 @@
 
 *Rules out counterexamples.* MSC 47A20 (Dilations, extensions, compressions of linear operators). arXiv math.FA. Level 4: research.
 
-**Definition.** Let V(t), t ≥ 0, be isometries on H with V(0) = I and V(s + t) = V(s)V(t). A unitary dilation is a unitary group U(t) on a larger Hilbert space that agrees with V(t) on H for t ≥ 0. It is minimal if the translates U(t)x, for real t and x in H, span a dense subspace.
+**Definition.** Let V(t), t ≥ 0, be isometries on a Hilbert space H with V(0) = I and V(s + t) = V(s)V(t). A unitary dilation is a unitary group U(t) on a larger Hilbert space that agrees with V(t) on H for t ≥ 0. It is minimal if the translates U(t)x, for real t and x in H, span a dense subspace.
 
 **Problem.** Any two minimal unitary dilations of the same isometric semigroup are unitarily equivalent by a map that fixes the original space.
 
-**How the definition helps.** Inner products of translates are fixed by V: for s ≤ t, ⟨U(s)x, U(t)y⟩ = ⟨x, V(t − s)y⟩ (our own). So sending each translate in one dilation to the matching translate in the other preserves inner products, and minimality extends this by density to a unitary map fixing H (our own).
+**How the definition helps.** Inner products of translates are fixed by V: for s ≤ t, ⟨U(s)x, U(t)y⟩ = ⟨x, V(t − s)y⟩ (our own). So sending each translate in one dilation to the matching translate in the other preserves inner products, and minimality extends this by density to a unitary map fixing H (our own). Without minimality, adding a direct summand with any unitary group gives a dilation that is not equivalent to a minimal one (our own).
 
 **Paper or page:** [Notes on C\*-algebras](https://arxiv.org/abs/2505.17456v1). It says: “Moreover, any two minimal unitary dilations of V are unitarily equivalent.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unitary moments give positive Toeplitz matrices
 
@@ -1368,7 +1368,7 @@
 
 *True by definition.* MSC 47A20 (Dilations, extensions, compressions of linear operators). arXiv math.FA. Level 4: research.
 
-**Definition.** Take operators Aₙ on a Hilbert space H, with A₀ = I and A₋ₙ = Aₙ\*. They have a unitary moment dilation if some unitary U on a larger space compresses to them: Aₙ is Uⁿ followed by orthogonal projection onto H. Their Toeplitz block matrices have the entry A\_(j−i) in row i and column j.
+**Definition.** Take operators Aₙ on a Hilbert space H, with A₀ = I and A₋ₙ = Aₙ\*. They have a unitary moment dilation if some unitary U on a larger space compresses to them: Aₙ is Uⁿ followed by orthogonal projection onto H. Their Toeplitz block matrices have the entry Aⱼ₋ᵢ in row i and column j.
 
 **Problem.** A sequence has a unitary moment dilation exactly when all its finite Toeplitz block matrices are positive semidefinite.
 
@@ -1394,7 +1394,7 @@
 
 **Paper or page:** [Outgoing monotone geodesics of standard subspaces](https://arxiv.org/abs/2409.08184). It says: “Then (𝓔,𝓔₊,U) is outgoing, if and only if there exists a complex Hilbert space 𝓜 and a unitary map ψ : 𝓔 → L²(ℝ,𝓜) such that ψ(𝓔₊) = L²(ℝ₊,𝓜) and ψ∘Uₜ = Ŝₜ∘ψ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Inessential perturbations preserve Fredholmness
 
@@ -1402,15 +1402,15 @@
 
 *True by definition.* MSC 47A53 ((Semi-) Fredholm operators; index theories). arXiv math.FA. Level 4: research.
 
-**Definition.** A bounded operator K on a Banach space is inessential if I − SK is Fredholm for every bounded S on that space. By Atkinson’s theorem, this says 1 − sk is invertible in the Calkin algebra (bounded modulo compact operators) for the images s of every S and k of K.
+**Definition.** A bounded operator on a Banach space is Fredholm if its kernel has finite dimension and its range is closed with finite codimension. A bounded operator K is inessential if I − SK is Fredholm for every bounded operator S on that space.
 
 **Problem.** Adding an inessential operator to a Fredholm operator preserves Fredholmness.
 
-**How the definition helps.** If F is Fredholm, its image f in the Calkin algebra is invertible, and F + K has image f(1 + f⁻¹k) (our own). Taking S to represent −f⁻¹, inessentiality makes 1 + f⁻¹k invertible, so F + K is Fredholm by Atkinson’s theorem.
+**How the definition helps.** By Atkinson’s theorem, an operator is Fredholm exactly when its image is invertible in the Calkin algebra, the bounded operators modulo the compact ones. If F is Fredholm with image f, then F + K has image f(1 + f⁻¹k), where k is the image of K (our own). Choose S with image −f⁻¹; then I − SK is Fredholm because K is inessential, so 1 + f⁻¹k is invertible. Hence F + K is Fredholm.
 
 **Wikipedia:** [Strictly singular operator](https://en.wikipedia.org/wiki/Strictly_singular_operator). It says: “is called inessential whenever Idₓ − ST is a Fredholm operator”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Odd symmetry preserves kernel parity
 
@@ -1418,7 +1418,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 47A53 ((Semi-) Fredholm operators; index theories), 58J20. arXiv math.DG. Level 4: research.
 
-**Definition.** Fix a conjugate-linear isometry τ with τ² = −1 on a complex Hilbert space. A bounded operator D with closed range and finite-dimensional kernel and cokernel is odd symmetric if τDτ⁻¹ = D\*, its adjoint, and its parity index is dim ker D modulo two.
+**Definition.** Fix a conjugate-linear isometry τ with τ² = −1 on a complex Hilbert space. A Fredholm operator D, a bounded operator with closed range and finite-dimensional kernel and cokernel, is odd symmetric if τDτ⁻¹ equals the adjoint D\*. Its parity index is dim ker D modulo two.
 
 **Problem.** The parity index is constant under compact perturbations that preserve odd symmetry.
 
@@ -1436,11 +1436,11 @@
 
 *True by definition.* MSC 47A53 ((Semi-) Fredholm operators; index theories), 19K56, 58J20. arXiv math.FA, math.KT. Level 4: research.
 
-**Definition.** A real skew-adjoint Fredholm operator T has T\* = −T and a finite-dimensional kernel, and its mod 2 index is dim ker T modulo 2. On an eigenspace of T\*T with eigenvalue λ² &gt; 0, the map T/λ squares to −1. So it is a complex structure, and the eigenspace has even real dimension.
+**Definition.** A real skew-adjoint Fredholm operator T on a real Hilbert space has T\* = −T, closed range and a finite-dimensional kernel. Its mod 2 index is dim ker T modulo 2.
 
 **Problem.** Along any norm-continuous path of real skew-adjoint Fredholm operators, the dimension of the kernel modulo 2 stays constant.
 
-**How the definition helps.** Nonzero eigenspaces of T\*T carry the complex structures T/λ, so the kernel can change only by an even number (our own). The ordinary index is always zero for skew-adjoint T, so this parity is the useful invariant (our own). Near a given operator, the spectral subspace of T\*T below a small gap varies continuously, so its dimension is fixed (our own). The deeper work is Atiyah and Singer's identification of the components of this operator space with KO⁻¹(point) = ℤ/2.
+**How the definition helps.** On an eigenspace of T\*T with eigenvalue λ² &gt; 0, the map T/λ squares to −1, so the eigenspace has even real dimension (our own). So the kernel can change only by an even number along a path (our own). Near a given operator, the spectral subspace of T\*T below a small gap varies continuously, so its dimension is fixed (our own). The deeper work is Atiyah and Singer's identification of the components of this operator space with KO⁻¹(point) = ℤ/2.
 
 **Wikipedia:** [Kervaire semi-characteristic](https://en.wikipedia.org/wiki/Kervaire_semi-characteristic). It says: “showed that the Kervaire semi-characteristic of a differentiable manifold is given by the index of a skew-adjoint elliptic operator”
 
@@ -1454,15 +1454,15 @@
 
 *True by definition. Confidence: medium.* MSC 47A75 (Eigenvalue problems for linear operators). arXiv math.SP. Level 4: research.
 
-**Definition.** For self-adjoint A, bounded nonnegative V (⟨Vu, u⟩ ≥ 0) and λ outside the spectrum of A, the Birman–Schwinger operator is K(λ) = √V (A − λI)⁻¹ √V. Here √V is the positive square root. It turns the eigenvalue equation (A − V)u = λu, that is u = (A − λI)⁻¹Vu, into the fixed vector equation f = K(λ)f with f = √V u (our own).
+**Definition.** Let A be a self-adjoint operator on a Hilbert space, and let V be bounded and nonnegative, so ⟨Vu, u⟩ ≥ 0. For λ outside the spectrum of A, the Birman–Schwinger operator is K(λ) = √V (A − λI)⁻¹ √V. Here √V is the positive square root of V.
 
 **Problem.** For self-adjoint A, λ outside its spectrum is an eigenvalue of A − V exactly when 1 is an eigenvalue of K(λ). The eigenspace dimensions agree.
 
-**How the definition helps.** The map u ↦ √V u sends eigenvectors of A − V at λ to fixed vectors of K(λ), and f ↦ (A − λI)⁻¹√V f sends them back (our own). The two maps are inverse to each other on these eigenspaces, so the dimensions agree (our own).
+**How the definition helps.** The eigenvalue equation (A − V)u = λu says u = (A − λI)⁻¹Vu, and applying √V gives f = K(λ)f for f = √V u (our own). So u ↦ √V u sends eigenvectors of A − V at λ to fixed vectors of K(λ), and f ↦ (A − λI)⁻¹√V f sends them back (our own). The two maps are inverse to each other on these eigenspaces, so the dimensions agree (our own).
 
 **Paper or page:** [Keller and Lieb-Thirring estimates of the eigenvalues in the gap of Dirac operators](https://arxiv.org/abs/2210.03091v2). It says: “λ is an eigenvalue of 𝒟̸ₘ − V if and only if 1 is an eigenvalue of Kᵥ(λ).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Resolvent square roots preserve eigenspace dimension
 
@@ -1470,11 +1470,11 @@
 
 *True by definition.* MSC 47A75 (Eigenvalue problems for linear operators). arXiv math.SP. Level 4: research.
 
-**Definition.** For λ &lt; 0, the Birman–Schwinger operator B places the potential V between two copies of R, the inverse square root of H₀ − λI, where H₀ = −d²/dx² on L²(ℝ) with domain H²(ℝ). Precisely, ⟨f,Bg⟩ = −V((Rf)̅·Rg) for all f,g ∈ L²(ℝ), where V is a real distribution acting continuously on H¹(ℝ). So B = −RVR, and the eigenvalue equation (H₀ − λ)ψ = −Vψ becomes Bφ = φ for φ = R⁻¹ψ.
+**Definition.** Let H₀ = −d²/dx² on L²(ℝ) with domain H²(ℝ), fix λ &lt; 0, and let R be the inverse square root of H₀ − λI. For a real distribution V acting continuously on H¹(ℝ), the Birman–Schwinger operator is B = −RVR. Precisely, ⟨f,Bg⟩ = −V((Rf)̅·Rg) for all f, g in L²(ℝ).
 
 **Problem.** Let H be the Schrödinger operator H₀ + V, defined through its energy form. Its eigenspace at λ and the eigenspace of B at 1 have equal dimension.
 
-**How the definition helps.** In our own account, ψ ↦ R⁻¹ψ maps the eigenspace of H at λ bijectively onto the fixed vectors of B, with inverse φ ↦ Rφ. The remaining work is checking operator domains through the energy form.
+**How the definition helps.** The eigenvalue equation (H₀ − λ)ψ = −Vψ becomes Bφ = φ for φ = R⁻¹ψ, because B = −RVR. So ψ ↦ R⁻¹ψ maps the eigenspace of H at λ bijectively onto the fixed vectors of B, with inverse φ ↦ Rφ (our own). The remaining work is checking operator domains through the energy form.
 
 **Paper or page:** [A generalized Birman-Schwinger principle and applications to one-dimensional Schrödinger operators with distributional potentials](https://arxiv.org/abs/2507.02251v2). It says: “the geometric multiplicity of λ₀ as an eigenvalue of H coincides with the geometric multiplicity of the eigenvalue 1 of Aᵥ(λ₀).”
 
@@ -1489,11 +1489,11 @@
 
 *Rules out counterexamples.* MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 45P05. arXiv math.FA. Level 4: research.
 
-**Definition.** For an integral operator K with square-integrable kernel, the regularized determinant D(λ) is the Fredholm determinant of (I + λK)exp(−λK). The exponential cancels the linear term, so this operator is the identity plus K² times a bounded factor. The singular values of K are square-summable, so those of K² are summable and the Fredholm determinant applies.
+**Definition.** For an integral operator K with square-integrable kernel, the regularized determinant D(λ) is the Fredholm determinant of (I + λK)exp(−λK). The Fredholm determinant of I + T is the product of 1 + μ over the eigenvalues μ of T. It is defined when the singular values of T are summable.
 
 **Problem.** D is an entire function of λ. Without the exponential correction, the product of 1 + λμ over the eigenvalues μ of K can diverge.
 
-**How the definition helps.** The operator inside the determinant is the identity plus a trace-class operator that is entire in λ in trace norm, so D is entire (our own). For divergence, take K diagonal with entries 1/n in an orthonormal basis (our own). At λ = 1 the uncorrected partial products equal N + 1.
+**How the definition helps.** The exponential cancels the linear term, so (I + λK)exp(−λK) is the identity plus K² times a bounded factor that is entire in λ (our own). The singular values of K are square-summable, so those of K² are summable, the Fredholm determinant applies, and D is entire (our own). For divergence, take K diagonal with entries 1/n in an orthonormal basis (our own). At λ = 1 the uncorrected partial products equal N + 1.
 
 **Wikipedia:** [Hilbert–Schmidt integral operator](https://en.wikipedia.org/wiki/Hilbert%E2%80%93Schmidt_integral_operator). It says: “Hilbert–Schmidt integral operators are both continuous and compact.”
 
@@ -1507,9 +1507,9 @@
 
 *True by definition.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A05, 35F45. arXiv math.AP, math.FA. Level 4: research.
 
-**Definition.** An abstract Friedrichs pair is two densely defined operators T₀ and T̃₀ on a Hilbert space with a common domain, which are formal adjoints there: ⟨T₀φ, ψ⟩ = ⟨φ, T̃₀ψ⟩. Their sum is bounded on that domain, with ⟨(T₀ + T̃₀)φ, φ⟩ ≥ 2μ‖φ‖² for some μ &gt; 0. So half their sum is a bounded positive symmetric part, and half their difference is skew.
+**Definition.** An abstract Friedrichs pair is two operators T₀ and T̃₀ with a common dense domain in a Hilbert space. They are formal adjoints there, ⟨T₀φ, ψ⟩ = ⟨φ, T̃₀ψ⟩, and their sum is bounded there. For some μ &gt; 0, ⟨(T₀ + T̃₀)φ, φ⟩ ≥ 2μ‖φ‖² on that domain.
 
-**Problem.** Every such pair splits in exactly one way as T₀ = L₀ + S and T̃₀ = −L₀ + S. Here L₀ is skew-symmetric (−L₀ ⊆ L₀\*), and S is bounded and self-adjoint with ⟨Su, u⟩ ≥ μ‖u‖².
+**Problem.** Every abstract Friedrichs pair splits in exactly one way as T₀ = L₀ + S and T̃₀ = −L₀ + S. Here L₀ is skew-symmetric (−L₀ ⊆ L₀\*), and S is bounded and self-adjoint with ⟨Su, u⟩ ≥ μ‖u‖².
 
 **How the definition helps.** Adding and subtracting the two equations force S = (T₀ + T̃₀)/2 and L₀ = (T₀ − T̃₀)/2 on the common domain (our own). Formal adjointness makes S symmetric and L₀ skew-symmetric. Boundedness and density extend S uniquely to a bounded self-adjoint operator, and its lower bound passes to the extension by continuity (our own).
 
@@ -1525,7 +1525,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 81Q10. arXiv math-ph. Level 4: research.
 
-**Definition.** A boundary triple for a closed, densely defined symmetric operator S on a complex Hilbert space is a Hilbert space G with linear boundary maps Γ₀, Γ₁ from dom S\* to G that are jointly onto G × G. They turn Green's identity into a pairing of boundary values: ⟨S\*f,g⟩ − ⟨f,S\*g⟩ = ⟨Γ₁f,Γ₀g⟩ − ⟨Γ₀f,Γ₁g⟩ for all f,g ∈ dom S\*.
+**Definition.** Let S be a closed, densely defined symmetric operator on a complex Hilbert space, with adjoint S\*. A boundary triple for S is a Hilbert space G with linear boundary maps Γ₀, Γ₁ from dom S\* to G, jointly onto G × G. They satisfy ⟨S\*f,g⟩ − ⟨f,S\*g⟩ = ⟨Γ₁f,Γ₀g⟩ − ⟨Γ₀f,Γ₁g⟩ for all f, g in dom S\*.
 
 **Problem.** A boundary triple exists exactly when the eigenspaces of S\* at i and −i have equal dimension. For such a triple and a self-adjoint operator Θ in G, the condition Γ₁f = ΘΓ₀f defines a self-adjoint extension.
 
@@ -1543,11 +1543,11 @@
 
 *True by definition.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)). arXiv math.SP. Level 4: research.
 
-**Definition.** Fix a boundedly invertible self-adjoint extension A of a closed densely defined symmetric operator S, and let N = ker S\*. A Birman parameter T is a self-adjoint operator on a closed subspace M ⊆ N. Its extension S<sub>T</sub> is S\* on dom S ⊕ {v + A⁻¹(Tv + w) : v ∈ dom T, w ∈ N ⊖ M}, and it sends u + v + A⁻¹(Tv + w) to Su + Tv + w, a sum of pieces in N⊥, M and N ⊖ M.
+**Definition.** Fix a boundedly invertible self-adjoint extension A of a closed densely defined symmetric operator S, and let N = ker S\*. A Birman parameter T is a self-adjoint operator on a closed subspace M of N, with N ⊖ M the orthogonal complement of M in N. Its extension S<sub>T</sub> is the restriction of S\* to the vectors u + v + A⁻¹(Tv + w), with u in dom S, v in dom T and w in N ⊖ M.
 
 **Problem.** The extension S<sub>T</sub> and its Birman parameter T have the same kernel, as subspaces of the Hilbert space.
 
-**How the definition helps.** The three pieces of the output are orthogonal, so a zero output forces Su = 0, Tv = 0 and w = 0 (our own). Since A is invertible and extends S, Su = Au = 0 gives u = 0, so the kernel is exactly ker T. The Krein–Vishik–Birman theorem supplies the domain formula.
+**How the definition helps.** S<sub>T</sub> sends u + v + A⁻¹(Tv + w) to Su + Tv + w, a sum of pieces in N⊥, M and N ⊖ M. These three pieces are orthogonal, so a zero output forces Su = 0, Tv = 0 and w = 0 (our own). Since A is invertible and extends S, Su = Au = 0 gives u = 0, so the kernel is exactly ker T. The Krein–Vishik–Birman theorem supplies the domain formula.
 
 **Paper or page:** [On creating new essential spectrum by self-adjoint extension of gapped operators](https://arxiv.org/abs/2304.02579v3). It says: “ker Sₜ = ker T, and therefore Sₜ is injective ⇔ T is injective;”
 
@@ -1563,7 +1563,7 @@
 
 **Definition.** A boundary triplet for a closed densely defined symmetric S is a Hilbert space G with linear traces Υ₀, Υ₁ from dom S\* jointly onto G × G, satisfying ⟨S\*f,g⟩ − ⟨f,S\*g⟩ = ⟨Υ₁f,Υ₀g⟩ − ⟨Υ₀f,Υ₁g⟩. Off the spectrum of A₀ = S\* on ker Υ₀, each h ∈ G has exactly one solution γ(λ)h of S\*f = λf with Υ₀f = h. The Weyl function M(λ) = Υ₁γ(λ) reads off its second trace.
 
-**Problem.** Self-adjoint extensions AΘ of S correspond to self-adjoint linear relations Θ in G through (Υ₀f, Υ₁f) ∈ Θ. Outside the spectrum of A₀, ker(AΘ − λI) = γ(λ) ker(Θ − M(λ)), so λ is an eigenvalue exactly when ker(Θ − M(λ)) is nonzero.
+**Problem.** Self-adjoint extensions AΘ of S correspond to self-adjoint linear relations Θ, which are subspaces of G × G, through (Υ₀f, Υ₁f) ∈ Θ. Outside the spectrum of A₀, ker(AΘ − λI) = γ(λ) ker(Θ − M(λ)), so λ is an eigenvalue exactly when ker(Θ − M(λ)) is nonzero.
 
 **How the definition helps.** Every solution of S\*f = λf is γ(λ)h for a unique h, and its boundary pair (h, M(λ)h) lies in Θ exactly when h ∈ ker(Θ − M(λ)) (our own). The boundary triplet theorem supplies the correspondence between extensions and relations.
 
@@ -1580,7 +1580,7 @@
 
 *True by definition.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)). arXiv math.SP. Level 4: research.
 
-**Definition.** Let S be closed, densely defined, symmetric and bounded below by a positive constant. Its Krein–von Neumann extension S<sub>K</sub> extends S by zero on ker S\*, and its reduced operator is S<sub>K</sub> restricted to the orthogonal complement of ker S\*, which is ran S.
+**Definition.** Let S be closed, densely defined, symmetric and bounded below by a positive constant. Its Krein–von Neumann extension S<sub>K</sub> extends S by zero on ker S\*. The reduced operator is S<sub>K</sub> restricted to the orthogonal complement of ker S\*, which is ran S.
 
 **Problem.** Let y ∈ ran S, and let S̃ be any boundedly invertible self-adjoint extension of S. The orthogonal projection of S̃⁻¹y onto ran S equals the inverse of the reduced operator at y.
 
@@ -1588,7 +1588,7 @@
 
 **Paper or page:** [Some Remarks On Krein--von Neumann Extensions](https://arxiv.org/abs/2504.11718v2). It says: “let S̃ be any self-adjoint extension S such that 0 ∈ ρ(S̃).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Canonical factors invert Wiener–Hopf equations
 
@@ -1622,7 +1622,7 @@
 
 **Paper or page:** [Generalized Evolution Semigroups and $h-$Dichotomies for Evolution Families on Banach Spaces](https://arxiv.org/abs/2511.11670v1). It says: “σ(A) ∩ iℝ = ∅.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Viewing PDHG and ADMM as proximal point steps gives one rate proof
 
@@ -1630,11 +1630,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 47J25 (Iterative procedures involving nonlinear operators), 90C33, 90C47. arXiv math.OC. Level 4: research.
 
-**Definition.** Each iteration is a proximal point step in the metric of a fixed positive semidefinite matrix P: the weighted step P(zᵢ₋₁ − zᵢ) is a saddle subgradient at the new point zᵢ = (xᵢ,λᵢ). Here the saddle subgradient of a convex–concave L is F(x,λ) = ∂ₓL(x,λ) × ∂λ(−L)(x,λ), and ‖u‖²<sub>P</sub> = ⟨u,Pu⟩.
+**Definition.** A proximal point step in the metric of a positive semidefinite matrix P moves zᵢ₋₁ to a point zᵢ where P(zᵢ₋₁ − zᵢ) is a saddle subgradient. The saddle subgradient of a convex–concave L at z = (x,λ) is the set F(x,λ) = ∂ₓL(x,λ) × ∂λ(−L)(x,λ). The norm of P is given by ‖u‖²<sub>P</sub> = ⟨u,Pu⟩.
 
-**Problem.** Write proximal point, primal–dual hybrid gradient and alternating direction method of multipliers iterations in this form, and let (x̄,λ̄) average the first k updated pairs. For every feasible z = (x,λ), the saddle gap L(x̄,λ) − L(x,λ̄) is at most ‖z₀ − z‖²<sub>P</sub>/(2k).
+**Problem.** Let z₁, …, zₖ be proximal point steps in the metric of P, starting from z₀, and let (x̄,λ̄) be their average. For every feasible z = (x,λ), the saddle gap L(x̄,λ) − L(x,λ̄) is at most ‖z₀ − z‖²<sub>P</sub>/(2k).
 
-**How the definition helps.** The subgradient inequalities bound each step's gap by ⟨P(zᵢ₋₁ − zᵢ), zᵢ − z⟩, which is half of ‖zᵢ₋₁ − z‖²<sub>P</sub> − ‖zᵢ − z‖²<sub>P</sub> − ‖zᵢ − zᵢ₋₁‖²<sub>P</sub> (our own). Summing telescopes, and convexity–concavity bounds the averaged gap by the mean gap. The paper supplies the update and metric for each method.
+**How the definition helps.** The subgradient inequalities bound each step's gap by ⟨P(zᵢ₋₁ − zᵢ), zᵢ − z⟩, which is half of ‖zᵢ₋₁ − z‖²<sub>P</sub> − ‖zᵢ − z‖²<sub>P</sub> − ‖zᵢ − zᵢ₋₁‖²<sub>P</sub> (our own). Summing telescopes, and convexity–concavity bounds the averaged gap by the mean gap. The paper writes the proximal point, primal–dual hybrid gradient and alternating direction method of multipliers iterations as such steps, each with its own P.
 
 **Paper or page:** [On a Unified and Simplified Proof for the Ergodic Convergence Rates of PPM, PDHG and ADMM](https://arxiv.org/abs/2305.02165v2), [On a Unified and Simplified Proof for the Ergodic Convergence Rates of PPM, PDHG and ADMM](https://arxiv.org/abs/2305.02165v2), [On a Unified and Simplified Proof for the Ergodic Convergence Rates of PPM, PDHG and ADMM](https://arxiv.org/abs/2305.02165v2). It says: “This viewpoint shows the equivalence of these three algorithms upto a norm change, and it leads to a four-line simple proof of their 𝒪(1/k) ergodic rates.”
 
@@ -1666,7 +1666,7 @@
 
 *True by definition. Confidence: medium.* MSC 47L25 (Operator spaces (= matricially normed spaces)), 47A13, 46L07. arXiv math.OA, math.FA. Level 4: research.
 
-**Definition.** For a d-tuple X = (X₁,…,X<sub>d</sub>) of matrices and an operator space norm ℰ, ρℰ(X) is the smallest ℰ-norm that one simultaneous similarity can reach: the infimum of ‖(S⁻¹X₁S,…,S⁻¹X<sub>dS</sub>)‖ℰ over invertible matrices S of the entries' size.
+**Definition.** An operator space norm ℰ gives a norm to d-tuples of matrices of each size, with compatibility conditions that we omit. The similarity infimum ρℰ(X) of a d-tuple X = (X₁,…,X<sub>d</sub>) of matrices is the infimum of ‖(S⁻¹X₁S,…,S⁻¹X<sub>dS</sub>)‖ℰ over invertible matrices S. It is the smallest ℰ-norm that one simultaneous similarity of X can approach.
 
 **Problem.** A d-tuple X of matrices is jointly similar to a tuple of strict contractions in the norm of ℰ exactly when ρℰ(X) &lt; 1. This extends Rota's theorem, which says that one matrix is similar to a strict contraction exactly when its spectral radius is below 1.
 

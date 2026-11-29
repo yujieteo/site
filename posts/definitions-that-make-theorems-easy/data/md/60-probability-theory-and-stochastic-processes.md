@@ -12,7 +12,7 @@
 
 **Wikipedia:** [Bayes' theorem](https://en.wikipedia.org/wiki/Bayes%27_theorem). It says: “This is often summarized by saying that the posterior odds are the prior odds times the likelihood.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Countable additivity makes probability continuous on nested events
 
@@ -20,7 +20,7 @@
 
 *True by definition.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate.
 
-**Definition.** A probability measure assigns each event a nonnegative number and assigns 1 to the whole space. It is countably additive: the probability of a union of countably many disjoint events is the sum, so the limit of the partial sums, of their probabilities.
+**Definition.** A probability measure assigns each event a nonnegative number and assigns 1 to the whole space. It is countably additive: the probability of a union of countably many disjoint events is the sum of their probabilities.
 
 **Problem.** When each event contains the previous one, their probabilities approach the probability of their union. When each event lies inside the previous one, their probabilities approach the probability of their intersection.
 
@@ -28,7 +28,7 @@
 
 **Paper or page:** [Probability of Limit of Sequence of Events/Increasing](https://proofwiki.org/wiki/Probability_of_Limit_of_Sequence_of_Events/Increasing). It says: “P(A) = limₙ→∞ P(Aₙ)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Indicators count how many events occur on average
 
@@ -44,7 +44,7 @@
 
 **Paper or page:** [Integral of Characteristic Function](https://proofwiki.org/wiki/Integral_of_Characteristic_Function). It says: “The integral of the characteristic function of a measurable set over a measure space equals the measure of that set.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Mean squared deviation makes variance nonnegative and unchanged by shifts
 
@@ -60,7 +60,7 @@
 
 **Wikipedia:** [Variance](https://en.wikipedia.org/wiki/Variance). It says: “Variance is non-negative because the squares are positive or zero”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Mutual independence asks every subfamily to multiply, excluding pairwise-only examples
 
@@ -94,7 +94,7 @@
 
 **Paper or page:** [Conditional Probability Defines Probability Space](https://proofwiki.org/wiki/Conditional_Probability_Defines_Probability_Space). It says: “Then (Ω, Σ, Q) is a probability space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The probability product rule makes independence symmetric even for null events
 
@@ -110,7 +110,7 @@
 
 **Wikipedia:** [Independence (probability theory)](https://en.wikipedia.org/wiki/Independence_%28probability_theory%29). It says: “they are not the preferred definition, as the conditional probabilities may be undefined if P(A) or P(B) are 0. Furthermore, the preferred definition makes clear by symmetry that when A is independent of B, B is also independent of A.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The product rule defines independence even for events of probability zero
 
@@ -118,11 +118,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate.
 
-**Definition.** Events A and B are independent when Pr(A ∩ B) = Pr(A) Pr(B), a test that needs no division. The conditional alternative Pr(A \| B) = Pr(A) needs Pr(B) &gt; 0.
+**Definition.** Events A and B are independent when they satisfy the product rule Pr(A ∩ B) = Pr(A) Pr(B), which needs no division. The conditional definition Pr(A \| B) = Pr(A) needs Pr(B) &gt; 0.
 
 **Problem.** With the product rule, independence is symmetric in A and B, and an event of probability 0 is independent of every event (our own). When Pr(A) &gt; 0 and Pr(B) &gt; 0, the product rule agrees with the conditional definition.
 
-**How the definition helps.** The product form needs no division, so it makes sense for every pair of events and is visibly symmetric. The conditional form breaks down when the conditioning event has probability 0. When both forms make sense, their agreement is one line of algebra.
+**How the definition helps.** The product rule needs no division, so it makes sense for every pair of events, and swapping A and B does not change it. If Pr(B) = 0, then Pr(A ∩ B) = 0 too, so both sides of the product rule are zero (our own). When Pr(B) &gt; 0, dividing the product rule by Pr(B) gives the conditional definition.
 
 **Wikipedia:** [Independence (probability theory)](https://en.wikipedia.org/wiki/Independence_%28probability_theory%29). It says: “Although the derived expressions may seem more intuitive, they are not the preferred definition, as the conditional probabilities may be undefined if P(A) or P(B) are 0.”
 
@@ -146,7 +146,7 @@
 
 **Paper or page:** [Random Variable has Zero Variance iff Almost Surely Constant](https://proofwiki.org/wiki/Random_Variable_has_Zero_Variance_iff_Almost_Surely_Constant). It says: “That is, X is almost surely constant.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Averages on partition cells let known factors come out
 
@@ -162,7 +162,7 @@
 
 **Paper or page:** [Rule for Extracting Random Variable from Conditional Expectation of Product](https://proofwiki.org/wiki/Rule_for_Extracting_Random_Variable_from_Conditional_Expectation_of_Product). It says: “E\[XY ∣ G\] = Y E\[X ∣ G\] almost everywhere.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Centered products make uncorrelated variances add
 
@@ -178,7 +178,7 @@
 
 **Paper or page:** [Covariance of Sums of Random Variables](https://proofwiki.org/wiki/Covariance_of_Sums_of_Random_Variables). It says: “Cov(Σᵢ₌₁ⁿ Xᵢ, Σⱼ₌₁ⁿ Yⱼ) = Σᵢ₌₁ⁿ Σⱼ₌₁ⁿ Cov(Xᵢ, Yⱼ)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Centering at the mean splits squared prediction error
 
@@ -190,11 +190,11 @@
 
 **Problem.** If E\[X²\] is finite, the mean of X is the unique constant a that minimizes the expected squared error E\[(X − a)²\].
 
-**How the definition helps.** Write X − a as (X − m) + (m − a), with m the mean, and square it; the cross term averages to a constant times E\[X − m\] = 0 (our own). So E\[(X − a)²\] = E\[(X − m)²\] + (m − a)², which is smallest exactly at a = m (our own).
+**How the definition helps.** Write X − a as (X − m) + (m − a), with m the mean, and square it (our own). The cross term averages to a constant times E\[X − m\], which is zero (our own). So E\[(X − a)²\] = E\[(X − m)²\] + (m − a)², which is smallest exactly at a = m (our own).
 
 **Paper or page:** [First Central Moment is Zero](https://proofwiki.org/wiki/First_Central_Moment_is_Zero). It says: “Then the first central moment μ₁ of X is equal to 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Separate tail averages show that Cauchy variables have no mean
 
@@ -210,7 +210,7 @@
 
 **Wikipedia:** [Cauchy distribution](https://en.wikipedia.org/wiki/Cauchy_distribution). It says: “The Cauchy distribution does not have finite moments of order greater than or equal to one”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Convergence in distribution ignores the jumps of the limit
 
@@ -226,7 +226,7 @@
 
 **Wikipedia:** [Convergence of random variables](https://en.wikipedia.org/wiki/Convergence_of_random_variables). It says: “The requirement that only the continuity points of F should be considered is essential.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Top-k truncation is as far in total variation as its discarded mass
 
@@ -260,7 +260,7 @@
 
 **Wikipedia:** [Median](https://en.wikipedia.org/wiki/Median). It says: “m is a median of X if and only if m is a minimizer of the mean absolute error with respect to X.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting Bernoulli successes gives the binomial law and moments
 
@@ -276,7 +276,7 @@
 
 **Paper or page:** [Probability Mass Function of Binomial Distribution](https://proofwiki.org/wiki/Probability_Mass_Function_of_Binomial_Distribution). It says: “The probability mass function (pmf) of a binomially distributed random variable X is equal to:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting endpoints gives right continuity
 
@@ -292,7 +292,7 @@
 
 **Wikipedia:** [Cumulative distribution function](https://en.wikipedia.org/wiki/Cumulative_distribution_function). It says: “Every probability distribution defined on the real numbers, discrete or "mixed" as well as continuous, is uniquely identified by a right-continuous monotone increasing function”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting trials to the last success adds geometric waits
 
@@ -308,7 +308,7 @@
 
 **Wikipedia:** [Negative binomial distribution](https://en.wikipedia.org/wiki/Negative_binomial_distribution). It says: “The expected total number of trials needed to see r successes is r/p.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Distribution function jumps give exact point probabilities
 
@@ -324,7 +324,7 @@
 
 **Paper or page:** [Left Limit of Distribution Function of Finite Borel Measure](https://proofwiki.org/wiki/Left_Limit_of_Distribution_Function_of_Finite_Borel_Measure). It says: “limᵧ→ₓ⁻ Fμ(y) = μ((−∞, x))”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Exponential minimum rates add
 
@@ -340,7 +340,7 @@
 
 **Wikipedia:** [Exponential distribution](https://en.wikipedia.org/wiki/Exponential_distribution). It says: “is also exponentially distributed, with parameter λ = λ₁ + ⋯ + λₙ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Exponential tail probabilities cancel away elapsed time
 
@@ -356,7 +356,7 @@
 
 **Wikipedia:** [Exponential distribution](https://en.wikipedia.org/wiki/Exponential_distribution). It says: “The exponential distribution and the geometric distribution are the only memoryless probability distributions.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Factorial moments count distinct successes
 
@@ -390,7 +390,7 @@
 
 **Wikipedia:** [Geometric distribution](https://en.wikipedia.org/wiki/Geometric_distribution). It says: “The geometric distribution is the only memoryless discrete probability distribution.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Independent binomial counts add
 
@@ -406,7 +406,7 @@
 
 **Paper or page:** [Sum of Independent Binomial Random Variables](https://proofwiki.org/wiki/Sum_of_Independent_Binomial_Random_Variables). It says: “Then their sum Z = X + Y is distributed as: Z ∼ Binomial(m + n, p)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Joint normality makes uncorrelated normal variables independent
 
@@ -422,7 +422,7 @@
 
 **Wikipedia:** [Misconceptions about the normal distribution](https://en.wikipedia.org/wiki/Misconceptions_about_the_normal_distribution). It says: “In that case, if X and Y are uncorrelated then they are independent.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Standardization makes correlation unitless
 
@@ -438,7 +438,7 @@
 
 **Wikipedia:** [Pearson correlation coefficient](https://en.wikipedia.org/wiki/Pearson_correlation_coefficient). It says: “A key mathematical property of the Pearson correlation coefficient is that it is invariant under separate changes in location and scale in the two variables.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Subset overlap reveals hypergeometric symmetry
 
@@ -446,7 +446,7 @@
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
 
-**Definition.** The hypergeometric count is the number of elements shared by two independent, uniformly random subsets of sizes K and n of a population of size N.
+**Definition.** The hypergeometric count is the number of elements shared by two independent, uniformly random subsets of a population of size N. One subset is the marked set, of size K, and the other is the sample, of size n.
 
 **Problem.** In the hypergeometric law, swapping the number of marked elements and the sample size leaves the count distribution unchanged.
 
@@ -454,7 +454,7 @@
 
 **Wikipedia:** [Hypergeometric distribution](https://en.wikipedia.org/wiki/Hypergeometric_distribution). It says: “The symmetry in K and n stems from the fact that the two rounds are independent”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The generalized inverse makes inverse-transform sampling work for every distribution
 
@@ -462,15 +462,15 @@
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory), 65C10. arXiv math.PR, stat.CO. Level 1: early undergraduate.
 
-**Definition.** The quantile function of a distribution function F is Q(p) = inf{x : F(x) ≥ p} for p in (0, 1), the smallest x at which F reaches p. Because F is increasing and right continuous, Q(p) ≤ x holds exactly when p ≤ F(x).
+**Definition.** The quantile function of a distribution function F is Q(p) = inf{x : F(x) ≥ p} for p in (0, 1). So Q(p) is the smallest x at which F reaches p.
 
 **Problem.** If U is uniform on (0, 1), then Q(U) has distribution function F. This holds for every F, including those with jumps and flat parts.
 
-**How the definition helps.** By that equivalence, P(Q(U) ≤ x) = P(U ≤ F(x)), which is F(x) because U is uniform (our own). Jumps and flat parts of F do not matter, since the equivalence uses only monotonicity and right continuity (our own).
+**How the definition helps.** Because F is increasing and right continuous, Q(p) ≤ x holds exactly when p ≤ F(x). So P(Q(U) ≤ x) = P(U ≤ F(x)), which is F(x) because U is uniform (our own). Jumps and flat parts of F do not matter, since this equivalence uses only monotonicity and right continuity (our own).
 
 **Wikipedia:** [Quantile function](https://en.wikipedia.org/wiki/Quantile_function). It says: “the quantile function returns the minimum value of x from amongst all those values whose c.d.f value exceeds p”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Generating function coefficients give every count probability
 
@@ -486,7 +486,7 @@
 
 **Paper or page:** [Probability Generating Function defines Probability Distribution](https://proofwiki.org/wiki/Probability_Generating_Function_defines_Probability_Distribution). It says: “∀ k ∈ ℕ: P(X = k) = P(Y = k)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Squared deviations turn Markov’s inequality into Chebyshev’s inequality
 
@@ -502,7 +502,7 @@
 
 **Paper or page:** [Bienaymé-Chebyshev Inequality](https://proofwiki.org/wiki/Bienaymé-Chebyshev_Inequality). It says: “Pr(\|X − μ\| ≥ kσ) ≤ 1/k²”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Aperiodicity rules out the flip-flop chain and gives convergence
 
@@ -518,7 +518,7 @@
 
 **Wikipedia:** [Markov chain](https://en.wikipedia.org/wiki/Markov_chain). It says: “If the Markov chain is additionally irreducible and aperiodic, then there is a unique stationary distribution π. In this case Pᵏ converges to a rank-one matrix in which each row is the stationary distribution π”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Detailed balance makes stationarity a one-line check
 
@@ -554,7 +554,7 @@
 
 **Paper or page:** [Chapman-Kolmogorov Equation](https://proofwiki.org/wiki/Chapman-Kolmogorov_Equation). It says: “P⁽ⁿ ⁺ ᵐ⁾ = P⁽ⁿ⁾ P⁽ᵐ⁾”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Countable additivity blocks fair integer lotteries
 
@@ -606,7 +606,7 @@
 
 **Wikipedia:** [Expected value](https://en.wikipedia.org/wiki/Expected_value). It says: “is linear in the sense that, for any random variables X and Y, and a constant a,”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normalizing density slices gives conditional laws
 
@@ -614,7 +614,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 2: later undergraduate.
 
-**Definition.** For real variables X and Y with joint density f, the conditional density of Y given X = x is the slice y ↦ f(x, y) divided by its area g(x) = ∫ f(x, y) dy. Here g is the marginal density of X, and the rule applies wherever 0 &lt; g(x) &lt; ∞.
+**Definition.** Let real variables X and Y have joint density f, and let g(x) = ∫ f(x, y) dy be the marginal density of X. The conditional density of Y given X = x is the slice y ↦ f(x, y) divided by its area g(x). The rule applies wherever 0 &lt; g(x) &lt; ∞.
 
 **Problem.** For measurable sets A and B, integrating P(Y ∈ B given X = x) times g(x) over A gives P(X ∈ A, Y ∈ B). Any measurable choice of conditional laws where g is zero or infinite gives the same probabilities.
 
@@ -622,7 +622,7 @@
 
 **Wikipedia:** [Conditional probability distribution](https://en.wikipedia.org/wiki/Conditional_probability_distribution). It says: “Also in this case it is necessary that fₓ(x) &gt; 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Product laws make expectations multiply under independence
 
@@ -638,7 +638,7 @@
 
 **Paper or page:** [Expectation of Product of Independent Random Variables is Product of Expectations/Corollary](https://proofwiki.org/wiki/Expectation_of_Product_of_Independent_Random_Variables_is_Product_of_Expectations/Corollary). It says: “E\[XY\] = E\[X\] E\[Y\]”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The image measure definition of law gives the expectation formula
 
@@ -654,7 +654,7 @@
 
 **Wikipedia:** [Law of the unconscious statistician](https://en.wikipedia.org/wiki/Law_of_the_unconscious_statistician). It says: “However, in the framework of measure theory, the discrete case generalizes straightforwardly to general (not necessarily discrete) random elements”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A covariance matrix is a matrix of inner products
 
@@ -670,7 +670,7 @@
 
 **Wikipedia:** [Covariance matrix](https://en.wikipedia.org/wiki/Covariance_matrix). It says: “Any covariance matrix is symmetric and positive semi-definite and its main diagonal contains variances”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A quadratic exponent keeps affine sums of normals normal
 
@@ -686,7 +686,7 @@
 
 **Paper or page:** [Moment Generating Function of Normal Distribution](https://proofwiki.org/wiki/Moment_Generating_Function_of_Normal_Distribution). It says: “Mₓ(t) = exp(μt + ½σ²t²)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A shared rate makes independent gamma shapes add
 
@@ -702,7 +702,7 @@
 
 **Paper or page:** [Moment Generating Function of Gamma Distribution](https://proofwiki.org/wiki/Moment_Generating_Function_of_Gamma_Distribution). It says: “Mₓ(t) = (1 − t/β)⁻ᵅ, t &lt; β”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting ordered pairs makes Poisson variance equal its mean
 
@@ -710,15 +710,15 @@
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate.
 
-**Definition.** For a count X, the second factorial moment E\[X(X − 1)\] is the average number of ordered pairs of distinct items. Against the Poisson probabilities e<sup>(−λ)</sup>λᵏ/k!, the factor k(k − 1) cancels two factors of k! (our own).
+**Definition.** For a count X, the second factorial moment E\[X(X − 1)\] is the average number of ordered pairs of distinct items. A Poisson variable of parameter λ takes each value k = 0, 1, 2, … with probability exp(−λ)λᵏ/k!.
 
 **Problem.** A Poisson variable of parameter λ &gt; 0 has mean and variance both equal to λ.
 
-**How the definition helps.** The cancellation gives E\[X(X − 1)\] = λ², and cancelling one factor gives E\[X\] = λ (our own). Then Var(X) = E\[X(X − 1)\] + E\[X\] − (E\[X\])² = λ² + λ − λ² = λ (our own).
+**How the definition helps.** In the sum of k(k − 1) times the Poisson probabilities, the factor k(k − 1) cancels two factors of k! (our own). The remaining sum gives E\[X(X − 1)\] = λ², and cancelling one factor in the same way gives E\[X\] = λ (our own). Then Var(X) = E\[X(X − 1)\] + E\[X\] − (E\[X\])² = λ² + λ − λ² = λ (our own).
 
 **Paper or page:** [Expectation and Variance of Poisson Distribution equal its Parameter](https://proofwiki.org/wiki/Expectation_and_Variance_of_Poisson_Distribution_equal_its_Parameter). It says: “Then the expectation of X equals the variance of X, that is, λ itself.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Exponentiating a normal gives every real moment of a log-normal
 
@@ -730,11 +730,11 @@
 
 **Problem.** For every real n, the moment E\[Xⁿ\] equals exp(nμ + n²σ²/2).
 
-**How the definition helps.** So E\[Xⁿ\] is the normal moment generating function E\[exp(tY)\] = exp(μt + σ²t²/2) at t = n (our own). No log-normal density needs to be integrated (our own).
+**How the definition helps.** Since Xⁿ = exp(nY), the moment E\[Xⁿ\] is the normal moment generating function E\[exp(tY)\] = exp(μt + σ²t²/2) at t = n (our own). No log-normal density needs to be integrated (our own).
 
 **Wikipedia:** [Log-normal distribution](https://en.wikipedia.org/wiki/Log-normal_distribution). It says: “For any real or complex number n, the n-th moment of a log-normally distributed variable X is given by”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Exponentiating normals makes independent log-normal products log-normal
 
@@ -750,7 +750,7 @@
 
 **Wikipedia:** [Log-normal distribution](https://en.wikipedia.org/wiki/Log-normal_distribution). It says: “If two independent, log-normal variables X₁ and X₂ are multiplied \[divided\], the product \[ratio\] is again log-normal”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Generating functions show that Poisson means add
 
@@ -766,7 +766,7 @@
 
 **Paper or page:** [Sum of Independent Poisson Random Variables is Poisson](https://proofwiki.org/wiki/Sum_of_Independent_Poisson_Random_Variables_is_Poisson). It says: “X + Y ∼ Poisson(λ₁ + λ₂)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Product-measure convolution gives the law of independent sums
 
@@ -782,7 +782,7 @@
 
 **Wikipedia:** [Convolution](https://en.wikipedia.org/wiki/Convolution), [Convolution of probability distributions](https://en.wikipedia.org/wiki/Convolution_of_probability_distributions). It says: “This agrees with the convolution defined above when μ and ν are regarded as distributions”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Projecting a joint law gives its marginal laws
 
@@ -798,7 +798,7 @@
 
 **nLab:** [joint and marginal probability](https://ncatlab.org/nlab/show/joint+and+marginal+probability). It says: “marginal distributions by pushing forward along the product projections.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Standardization makes correlation a cosine
 
@@ -814,7 +814,7 @@
 
 **Paper or page:** [Square of Covariance is Less Than or Equal to Product of Variances](https://proofwiki.org/wiki/Square_of_Covariance_is_Less_Than_or_Equal_to_Product_of_Variances). It says: “Cov(X, Y)² ≤ Var(X) Var(Y)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Characteristic functions exist for every distribution
 
@@ -830,7 +830,7 @@
 
 **Wikipedia:** [Characteristic function (probability theory)](https://en.wikipedia.org/wiki/Characteristic_function_%28probability_theory%29). It says: “The characteristic function always exists when treated as a function of a real-valued argument, unlike the moment-generating function.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Characteristic functions turn independent sums into products
 
@@ -846,7 +846,7 @@
 
 **Wikipedia:** [Characteristic function (probability theory)](https://en.wikipedia.org/wiki/Characteristic_function_%28probability_theory%29). It says: “Characteristic functions are particularly useful for dealing with linear functions of independent random variables.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Exponential transforms make independent sums into products
 
@@ -862,7 +862,7 @@
 
 **Wikipedia:** [Moment generating function](https://en.wikipedia.org/wiki/Moment_generating_function). It says: “Mₛₙ(t) = Mₓ₁(a₁t) Mₓ₂(a₂t) ⋯ Mₓₙ(aₙt).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Logarithms of generating functions show cumulants add for independent sums
 
@@ -878,7 +878,7 @@
 
 **Wikipedia:** [Cumulant](https://en.wikipedia.org/wiki/Cumulant). It says: “In particular, when two or more random variables are statistically independent, the nth-order cumulant of their sum is equal to the sum of their nth-order cumulants.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Probability generating functions compose for independent random sums
 
@@ -888,7 +888,7 @@
 
 **Definition.** The probability generating function of a nonnegative integer variable X is G(z), the average of z raised to the power X, for 0 ≤ z ≤ 1 with 0⁰ = 1. A sum of n independent copies of X then has generating function G(z)ⁿ.
 
-**Problem.** Let X₁, X₂, and so on be independent copies of X. Let N be a nonnegative integer-valued random variable independent of all the copies. If G and F are the generating functions of X and N, the sum of the first N copies has generating function F(G(z)).
+**Problem.** Let X₁, X₂, … be independent copies of X, and let N be a nonnegative integer variable independent of them with generating function F. Then the sum of the first N copies has generating function F(G(z)).
 
 **How the definition helps.** Given N = n, the sum of n copies has generating function G(z)ⁿ, and the empty sum gives one (our own). Averaging over the independent N gives E\[G(z)ᴺ\] = F(G(z)) (our own).
 
@@ -896,7 +896,7 @@
 
 **Paper or page:** [PGF of Sum of Independent Discrete Random Variables](https://proofwiki.org/wiki/PGF_of_Sum_of_Independent_Discrete_Random_Variables). It says: “Π<sub>Z</sub>(s) = Π<sub>X</sub>(s) Π<sub>Y</sub>(s) where Π<sub>Z</sub>(s) is the probability generating function of Z.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The exponential series packs moments into one function
 
@@ -904,15 +904,15 @@
 
 *True by definition.* MSC 60E10 (Characteristic functions; other transforms), 60E05. arXiv math.PR. Level 2: later undergraduate.
 
-**Definition.** The moment generating function of X is M(t) = E\[exp(tX)\]. When M is finite near zero, expanding the exponential gives M(t) = ∑ₙ E\[Xⁿ\]tⁿ/n! for small \|t\|, so each moment sits beside tⁿ/n! (our own).
+**Definition.** The moment generating function of X is M(t) = E\[exp(tX)\], defined for each real t where this average is finite.
 
 **Problem.** If M is finite on an open interval around zero, its nth derivative at zero equals E\[Xⁿ\] for every positive integer n.
 
-**How the definition helps.** The nth derivative of a power series at zero is n! times its nth coefficient, which here is E\[Xⁿ\]/n! (our own). Finiteness of M on both sides of zero justifies averaging the series term by term (our own).
+**How the definition helps.** Expanding the exponential gives M(t) = ∑ₙ E\[Xⁿ\]tⁿ/n! for small \|t\|, so E\[Xⁿ\]/n! is the nth coefficient (our own). The nth derivative of a power series at zero is n! times its nth coefficient (our own). Finiteness of M on both sides of zero justifies averaging the series term by term (our own).
 
 **Paper or page:** [Moment in terms of Moment Generating Function](https://proofwiki.org/wiki/Moment_in_terms_of_Moment_Generating_Function). It says: “E\[Xⁿ\] = Mₓ⁽ⁿ⁾(0)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A constant limit makes convergence in law convergence in probability
 
@@ -928,7 +928,7 @@
 
 **Wikipedia:** [Convergence of random variables](https://en.wikipedia.org/wiki/Convergence_of_random_variables). It says: “when the limiting random variable X is a constant.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A transform turns the central limit theorem into a power limit
 
@@ -938,9 +938,9 @@
 
 **Definition.** The characteristic function of a random variable X is φ(t) = E\[exp(itX)\] for each real t, where i² = −1. For independent variables, the characteristic function of the sum is the product of theirs.
 
-**Problem.** Let independent observations have the same distribution, mean μ and finite positive variance σ². Their sum, centered by subtracting nμ and divided by σ√n, converges in distribution to the normal law with mean zero and variance one.
+**Problem.** Let independent observations have the same distribution, mean μ and finite positive variance σ². The sum of the first n, minus nμ and divided by σ√n, converges in distribution to the normal law with mean zero and variance one.
 
-**How the definition helps.** Let ψ be the characteristic function of one observation minus μ, divided by σ; mean zero and variance one give ψ(u) = 1 − u²/2 + o(u²) (our own). The normalized sum then has characteristic function ψ(t/√n)ⁿ, which tends to exp(−t²/2) (our own). Lévy’s continuity theorem identifies the standard normal limit (our own).
+**How the definition helps.** The normalized sum has characteristic function ψ(t/√n)ⁿ, where ψ is the characteristic function of one observation minus μ, divided by σ (our own). Mean zero and variance one give ψ(u) = 1 − u²/2 + o(u²), so this power tends to exp(−t²/2) (our own). Lévy’s continuity theorem then gives convergence in distribution to the normal law with that characteristic function (our own).
 
 **Paper or page:** [Central Limit Theorem](https://proofwiki.org/wiki/Central_Limit_Theorem). It says: “that is, converges in distribution to a standard normal distribution.”
 
@@ -958,11 +958,11 @@
 
 **Problem.** For independent events whose probabilities have infinite sum, the limit inferior of their complements has probability zero. Thus infinitely many events occur with probability one.
 
-**How the definition helps.** For the complements, this is a countable union of tails of failures, so it suffices that each tail has probability zero (our own). By independence a block of failures from n to m has probability ∏(1 − pₖ) ≤ exp(−∑pₖ), which tends to zero as m grows (our own).
+**How the definition helps.** The limit inferior of the complements is a countable union of tails of failures, so it suffices that each tail has probability zero (our own). By independence, a block of failures from n to m has probability ∏(1 − pₖ) ≤ exp(−∑pₖ), where pₖ is the probability of event k (our own). The bound tends to zero as m grows, because the probabilities have infinite sum (our own).
 
 **Paper or page:** [Second Borel-Cantelli Lemma](https://proofwiki.org/wiki/Second_Borel-Cantelli_Lemma). It says: “Then the probability that infinitely many of them occur is 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The set limit superior gives the first Borel–Cantelli lemma
 
@@ -978,7 +978,7 @@
 
 **Paper or page:** [Borel-Cantelli Lemma](https://proofwiki.org/wiki/Borel-Cantelli_Lemma). It says: “where limsup denotes limit superior of sets.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weighted partial sums give the finite variance strong law
 
@@ -1008,11 +1008,11 @@
 
 **Problem.** For a sequence of independent random variables, every tail event has probability zero or one.
 
-**How the definition helps.** Under independence, A is independent of each finite block X₁, …, Xₙ, and the monotone class theorem extends this to every event decided by the whole sequence (our own). A is one such event, so P(A) = P(A)², which forces 0 or 1 (our own).
+**How the definition helps.** Under independence, a tail event A is independent of each finite block X₁, …, Xₙ (our own). The monotone class theorem extends this to every event decided by the whole sequence (our own). A is one such event, so P(A) = P(A)², which forces 0 or 1 (our own).
 
 **Wikipedia:** [Kolmogorov's zero–one law](https://en.wikipedia.org/wiki/Kolmogorov%27s_zero%E2%80%93one_law). It says: “Tail events are precisely those events whose occurrence can still be determined”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Mean square convergence gives the finite variance weak law
 
@@ -1028,7 +1028,7 @@
 
 **Wikipedia:** [Convergence of random variables](https://en.wikipedia.org/wiki/Convergence_of_random_variables). It says: “converges in mean square (or in quadratic mean) to X.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A stopping time lets each included step keep its mean
 
@@ -1038,13 +1038,13 @@
 
 **Definition.** A stopping time is a random time T in {0, 1, 2, …} such that the first n steps decide whether T ≤ n. So whether step k is included, the event T ≥ k, is known before step k is seen.
 
-**Problem.** For independent steps with the same law and finite absolute mean, stop using only the steps observed so far. If the stopping time has finite mean, the expected sum equals the step mean times the mean stopping time.
+**Problem.** Let T be a stopping time for independent steps with the same law and finite absolute mean. If T has finite mean, the expected sum of the first T steps equals the step mean times the mean of T.
 
 **How the definition helps.** Step k is counted on the event T ≥ k, which depends only on earlier steps and so is independent of step k (our own). Summing E\[X\]P(T ≥ k) over k gives the step mean times E\[T\], and finite E\|X\| and E\[T\] justify the exchange of sum and expectation (our own). Counting one fair toss only when it lands tails gives zero heads, though the mean number of counted tosses is positive (our own).
 
 **Wikipedia:** [Wald's equation](https://en.wikipedia.org/wiki/Wald%27s_equation). It says: “is a stopping time for a sequence of independent random variables”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Stopping times cannot see the future, so fair games stay fair
 
@@ -1060,7 +1060,7 @@
 
 **Wikipedia:** [Stopping time](https://en.wikipedia.org/wiki/Stopping_time), [Optional stopping theorem](https://en.wikipedia.org/wiki/Optional_stopping_theorem), [Martingale (betting system)](https://en.wikipedia.org/wiki/Martingale_%28betting_system%29). It says: “Playing until they obtain the maximum amount ahead they will ever be is not a stopping rule and does not provide a stopping time, as it requires information about the future as well as the present and past.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A predictable drift makes the Doob decomposition unique
 
@@ -1076,7 +1076,7 @@
 
 **Wikipedia:** [Doob decomposition theorem](https://en.wikipedia.org/wiki/Doob_decomposition_theorem). It says: “the Doob decomposition theorem gives a unique decomposition of every adapted and integrable stochastic process as the sum of a martingale and a predictable process (or "drift") starting at zero.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Predictable bets preserve a martingale
 
@@ -1092,7 +1092,7 @@
 
 **Paper or page:** [Introduction to Martingales](https://arxiv.org/abs/2407.11914v1). It says: “and X is a martingale, then so is C · X”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Diagonal coordinates make planar return probabilities squares
 
@@ -1100,11 +1100,11 @@
 
 *True by definition.* MSC 60G50 (Sums of independent random variables; random walks), 60J10. arXiv math.PR. Level 2: later undergraduate.
 
-**Definition.** In a simple random walk on the square grid, each step goes to one of the four neighbors with equal chance, independently of earlier steps. In the diagonal coordinates x + y and x − y, each step changes both coordinates by independent fair signs ±1 (our own).
+**Definition.** In a simple random walk on the square grid, each step goes to one of the four neighbors with equal chance, independently of earlier steps. The diagonal coordinates of a grid point (x, y) are x + y and x − y.
 
 **Problem.** After 2n steps the grid walk’s return probability equals the square of the fair line walk’s return probability. The grid walk therefore returns to its start with probability one.
 
-**How the definition helps.** So the two diagonal coordinates are independent fair line walks, and the grid walk is at its start exactly when both are (our own). The line return probability after 2n steps is about 1/√(πn) by Stirling’s formula, so the squares have infinite sum (our own). An infinite expected number of returns gives recurrence (our own).
+**How the definition helps.** Each grid step changes the two diagonal coordinates by independent fair signs ±1, so they are independent fair line walks (our own). The grid walk is at its start exactly when both line walks are, which gives the square (our own). The line return probability after 2n steps is about 1/√(πn) by Stirling’s formula, so the squares have infinite sum (our own). An infinite expected number of returns gives recurrence (our own).
 
 **Wikipedia:** [Random walk](https://en.wikipedia.org/wiki/Random_walk). It says: “where each variable is either 1 or −1, with a 50% probability for either value”
 
@@ -1122,11 +1122,11 @@
 
 **Problem.** Consider finitely many independent steps with mean zero and finite variance. The chance that any partial sum has absolute value at least t &gt; 0 is at most the sum of the variances divided by t².
 
-**How the definition helps.** On the event that the first crossing is at step k, the later steps are independent of it and have mean zero, so the cross term in the final square has mean zero (our own). Hence the final square averages at least t² on that event (our own). Summing over k bounds t² times the crossing chance by the expected final square, the sum of the variances (our own).
+**How the definition helps.** Whether the first crossing is at step k depends only on the first k steps, and the later steps are independent of those (our own). The later steps have mean zero, so the cross term in the final square has mean zero on that event (our own). Hence the final square averages at least t² there (our own). Summing over k bounds t² times the crossing chance by the expected final square, the sum of the variances (our own).
 
 **Wikipedia:** [Kolmogorov's inequality](https://en.wikipedia.org/wiki/Kolmogorov%27s_inequality). It says: “gives a bound on the probability that the partial sums of a finite collection of independent random variables exceed some specified bound.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Generating functions split Poisson counts into independent counts
 
@@ -1134,15 +1134,15 @@
 
 *True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)), 60E10. arXiv math.PR. Level 2: later undergraduate.
 
-**Definition.** The joint probability generating function of counts U and V is the average of s raised to U times t raised to V. Its coefficients are the joint probabilities, so it splits as a function of s times a function of t exactly when U and V are independent (our own).
+**Definition.** The joint probability generating function of counts U and V is the average of s raised to U times t raised to V. Its coefficients are the joint probabilities, so it is a function of s times a function of t exactly when U and V are independent (our own).
 
 **Problem.** Keep each event of a rate λ Poisson process independently with probability p. The kept and removed events form independent Poisson processes of rates pλ and (1 − p)λ.
 
-**How the definition helps.** On an interval of length h, each of the N events contributes a factor ps + (1 − p)t, and averaging over N gives exp(λhp(s − 1))exp(λh(1 − p)(t − 1)) (our own). This product form shows independent Poisson counts of means pλh and (1 − p)λh. Independent increments and marks give the same factorization jointly over disjoint intervals (our own).
+**How the definition helps.** On an interval of length h, each of the N events contributes a factor ps + (1 − p)t to the joint generating function (our own). Averaging over the Poisson count N gives exp(λhp(s − 1))exp(λh(1 − p)(t − 1)), a function of s times a function of t (our own). So the kept and removed counts are independent Poisson counts of means pλh and (1 − p)λh. Independent increments and marks give the same factorization jointly over disjoint intervals (our own).
 
 **Paper or page:** [Mott's law for the v.r.h. random resistor network and for Mott's random walk](https://arxiv.org/abs/2301.06318v4). It says: “The p–thinning of PPP\[ρ\] is given by PPP\[pρ\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Subtracting the mean makes a Poisson count a martingale
 
@@ -1158,7 +1158,7 @@
 
 **Wikipedia:** [Martingale (probability theory)](https://en.wikipedia.org/wiki/Martingale_%28probability_theory%29). It says: “the compensated Poisson process {Nₜ − λt : t ≥ 0} is a continuous-time martingale”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Uniform arrival times build Poisson counts on a fixed interval
 
@@ -1166,15 +1166,15 @@
 
 *True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)). arXiv math.PR. Level 2: later undergraduate.
 
-**Definition.** On an interval of length T, first draw a Poisson count with mean λT. Then place that many independent uniform points in the interval and sort them to get the arrival times.
+**Definition.** Define a Poisson process of rate λ &gt; 0 on an interval of length T in two steps. First draw a Poisson count with mean λT. Then place that many independent uniform points in the interval and sort them to get the arrival times.
 
 **Problem.** Given n arrivals of a positive-rate Poisson process in a fixed interval, their ordered times have the law of n sorted independent uniform draws.
 
-**How the definition helps.** Conditioning on the count undoes the first step, so the arrival times are the sorted uniform points of the second step. The work is checking that this construction gives a Poisson process (our own). Points split among disjoint subintervals give independent Poisson counts with means proportional to their lengths (our own).
+**How the definition helps.** Conditioning on the count undoes the first step, so the arrival times are the sorted uniform points of the second step. The work is checking that this definition agrees with the usual one (our own). Points split among disjoint subintervals give independent Poisson counts with means proportional to their lengths (our own).
 
 **Wikipedia:** [Poisson point process](https://en.wikipedia.org/wiki/Poisson_point_process). It says: “For the homogeneous case in one dimension, all points are uniformly and independently placed in the window or interval W.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining Markov chains by conditional independence gives the data processing inequality
 
@@ -1182,15 +1182,15 @@
 
 *True by definition.* MSC 60J05 (Discrete-time Markov processes on general state spaces), 94A17. arXiv math.IT, math.PR. Level 2: later undergraduate.
 
-**Definition.** Random variables form a Markov chain X → Y → Z if X and Z are conditionally independent given Y. So once Y is known, Z carries no more information about X, that is, I(X;Z\|Y) = 0 (our own).
+**Definition.** Random variables form a Markov chain X → Y → Z if X and Z are conditionally independent given Y. So once Y is known, Z carries no more information about X (our own).
 
-**Problem.** If X → Y → Z is a Markov chain, then I(X;Y) ≥ I(X;Z). So no processing of Y, random or not, increases the information that it carries about X.
+**Problem.** If X → Y → Z is a Markov chain, then I(X;Y) ≥ I(X;Z), where the mutual information I(X;Y) measures what Y tells about X. So no processing of Y, random or not, increases the information that it carries about X.
 
-**How the definition helps.** Since I(X;Z\|Y) = 0, the chain rule gives I(X;Y) = I(X;Y,Z) = I(X;Z) + I(X;Y\|Z) (our own). The last term is nonnegative, which gives the inequality (our own).
+**How the definition helps.** Conditional independence says that the conditional mutual information I(X;Z\|Y) is zero (our own). The chain rule then gives I(X;Y) = I(X;Y,Z) = I(X;Z) + I(X;Y\|Z) (our own). The last term is nonnegative, which gives the inequality (our own).
 
 **Wikipedia:** [Data processing inequality](https://en.wikipedia.org/wiki/Data_processing_inequality). It says: “Let three random variables form the Markov chain X → Y → Z, implying that the conditional distribution of Z depends only on Y and is conditionally independent of X.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A return cycle gives the stationary mass as a reciprocal
 
@@ -1272,13 +1272,13 @@
 
 **Definition.** An irreducible chain can reach every state from every other state in finitely many steps. A state i is positive recurrent if the chain started at i has finite mean return time Eᵢ\[Tᵢ\]. The chain is positive recurrent if every state is.
 
-**Problem.** An irreducible chain on a countable state space has a stationary distribution if and only if it is positive recurrent. The distribution is then unique and equals πᵢ = 1/E\[Tᵢ\].
+**Problem.** An irreducible chain on a countable state space has a stationary distribution if and only if it is positive recurrent. The distribution is then unique and equals πᵢ = 1/Eᵢ\[Tᵢ\].
 
 **How the definition helps.** A finite mean return time lets one divide expected visit counts in a return cycle by it, giving a stationary law with πᵢ = 1/Eᵢ\[Tᵢ\] (our own). Conversely, Kac’s formula πᵢEᵢ\[Tᵢ\] = 1 holds in any stationary irreducible chain, which forces finite means and uniqueness (our own). Simple symmetric random walk on the integers returns almost surely but has infinite mean return time, so it has no stationary law (our own).
 
 **Wikipedia:** [Markov chain](https://en.wikipedia.org/wiki/Markov_chain). It says: “If a finite Markov chain is irreducible, then all states are positive recurrent, and it has a unique stationary distribution given by πᵢ = 1/E\[Tᵢ\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Shifted averages give every finite chain a stationary law
 
@@ -1286,7 +1286,7 @@
 
 *True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate.
 
-**Definition.** A stationary law is a probability vector that one transition leaves unchanged. The Cesàro average is the arithmetic mean of the laws at times 0 through n − 1. One transition changes it only by the two end terms divided by n.
+**Definition.** A stationary law is a probability vector that one transition leaves unchanged. The Cesàro average is the arithmetic mean of the laws at times 0 through n − 1.
 
 **Problem.** Every finite Markov chain has a stationary law, even when the laws at individual times do not converge.
 
@@ -1294,7 +1294,7 @@
 
 **Wikipedia:** [Markov chain](https://en.wikipedia.org/wiki/Markov_chain). It says: “a left eigenvector e of P with eigenvalue of 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The fundamental matrix counts visits before absorption
 
@@ -1302,15 +1302,15 @@
 
 *True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate.
 
-**Definition.** Take a finite Markov chain and a set that the chain can reach from every state and cannot leave. Let Q hold the transition probabilities among the states outside this set. The fundamental matrix is I + Q + Q² + ⋯, and entry (i,j) of Qᵏ is the chance of being at j at step k before entry.
+**Definition.** Take a finite Markov chain and a set that the chain can reach from every state and cannot leave. Let Q hold the transition probabilities among the states outside this set. The fundamental matrix is the sum I + Q + Q² + ⋯ of all powers of Q.
 
-**Problem.** For states i and j outside the set, entry (i,j) gives the expected number of visits to j before entry when starting at i. The count includes time zero.
+**Problem.** Entry (i,j) of the fundamental matrix is the expected number of visits to j, starting at i, before the chain enters the set. The count includes time zero.
 
-**How the definition helps.** Each entry of Qᵏ is the mean of a visit indicator at step k, so by monotone convergence the series gives the mean visit counts (our own). The chain enters the set eventually, so the series converges, and the matrix geometric series gives (I − Q)⁻¹ (our own).
+**How the definition helps.** Entry (i,j) of Qᵏ is the chance that the chain started at i is at j at step k, before it enters the set. This is the mean of a visit indicator, so by monotone convergence the series gives the mean visit counts (our own). The chain enters the set eventually, so the series converges, and the matrix geometric series gives (I − Q)⁻¹ (our own).
 
 **Wikipedia:** [Absorbing Markov chain](https://en.wikipedia.org/wiki/Absorbing_Markov_chain). It says: “obtained by summing Qᵏ for all k (from 0 to ∞).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Equilibrium weighting makes generators symmetric
 
@@ -1336,7 +1336,7 @@
 
 *True by definition.* MSC 60J80 (Branching processes (Galton-Watson, birth-and-death, etc.)), 60G42. arXiv math.PR. Level 2: later undergraduate.
 
-**Definition.** Start with one ancestor, and let each individual independently have a random number of children with the same law and finite positive mean m. Each generation is then on average m times the one before (our own), and the normalized population divides the size of generation n by mⁿ to cancel that growth (our own).
+**Definition.** Start with one ancestor, and let each individual independently have a random number of children with the same law and finite positive mean m. The normalized population is the size of generation n divided by mⁿ. The division cancels the average growth by a factor m in each generation (our own).
 
 **Problem.** The normalized population is a nonnegative martingale, so its expected next value given the past equals its current value. It converges to a finite limit with probability one.
 
@@ -1362,7 +1362,7 @@
 
 **Wikipedia:** [Galton–Watson process](https://en.wikipedia.org/wiki/Galton%E2%80%93Watson_process). It says: “the probability of final extinction is equal to 1 if E\[ξ₁\] ≤ 1”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The offspring generating function selects the extinction probability
 
@@ -1370,15 +1370,15 @@
 
 *True by definition.* MSC 60J80 (Branching processes (Galton-Watson, birth-and-death, etc.)), 60E10. arXiv math.PR. Level 2: later undergraduate.
 
-**Definition.** The offspring generating function f(s) is the mean of s raised to the child count, for 0 ≤ s ≤ 1, with s⁰ = 1. Child lines are independent, so if each dies out within n generations with probability q, the parent’s line dies out within n + 1 with probability f(q).
+**Definition.** The offspring generating function f(s) is the mean of s raised to the child count, for 0 ≤ s ≤ 1, with s⁰ = 1.
 
 **Problem.** Start with one ancestor and let each individual independently draw its child count from the same distribution. The extinction probability is the smallest number in \[0,1\] that the offspring generating function leaves unchanged.
 
-**How the definition helps.** Extinction within n generations has probability fⁿ(0), the n-fold iterate, and these numbers increase to the extinction probability (our own). By continuity the limit is a fixed point, and by monotonicity fⁿ(0) stays below every fixed point, so it is the least one (our own). When the mean exceeds one, this rule rejects the fixed point one (our own).
+**How the definition helps.** By independence of child lines, extinction within n + 1 generations has probability f(q), where q is the probability of extinction within n generations. Hence extinction within n generations has probability fⁿ(0), the n-fold iterate, and these numbers increase to the extinction probability (our own). By continuity the limit is a fixed point, and by monotonicity fⁿ(0) stays below every fixed point, so it is the least one (our own). When the mean exceeds one, this rule rejects the fixed point one (our own).
 
 **Wikipedia:** [Branching process](https://en.wikipedia.org/wiki/Branching_process). It says: “each of these lines must die out in m − 1 generations.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Condition on a σ-algebra, not on a single event of probability zero
 
@@ -1386,11 +1386,11 @@
 
 *Rules out counterexamples.* MSC 60A10 (Probabilistic measure theory), 28A50. arXiv math.PR. Level 3: graduate.
 
-**Definition.** A conditional probability of A given an observation Y is a measurable function q of the observed value. Its integral over each measurable set B of values, against the law of Y, must be P(A ∩ {Y ∈ B}) (our own). This fixes q only up to null sets, so a single null event, such as one great circle, gets no fixed answer (our own).
+**Definition.** A conditional probability of A given an observation Y is a measurable function q of the observed value. Its integral over each measurable set B of values, against the law of Y, must be P(A ∩ {Y ∈ B}) (our own).
 
-**Problem.** For a uniform sphere point, shrinking latitude bands give uniform arclength on their equator. Treating the same great circle as a pair of opposite meridians, shrinking longitude bands give arclength density proportional to cos φ at latitude φ.
+**Problem.** For a uniform sphere point, conditioning on shrinking latitude bands gives uniform arclength on the equator. Conditioning on shrinking longitude bands gives the same great circle, as a pair of opposite meridians, arclength density proportional to cos φ at latitude φ.
 
-**How the definition helps.** The great circle has probability zero, so its conditional law depends on which observation’s bands shrink to it (our own). Latitude bands give equal area to equal longitude intervals, so their limit is uniform. Longitude bands are wider near the equator, with area proportional to cos φ at latitude φ by the spherical area formula.
+**How the definition helps.** The defining integral fixes q only up to null sets, so a single null event, such as one great circle, gets no fixed answer (our own). Its conditional law depends on which observation’s bands shrink to it (our own). Latitude bands give equal area to equal longitude intervals, so their limit is uniform. Longitude bands are wider near the equator, with area proportional to cos φ at latitude φ by the spherical area formula.
 
 **Wikipedia:** [Borel–Kolmogorov paradox](https://en.wikipedia.org/wiki/Borel%E2%80%93Kolmogorov_paradox), [Conditional expectation](https://en.wikipedia.org/wiki/Conditional_expectation). It says: “The concept of a conditional probability with regard to an isolated hypothesis whose probability equals 0 is inadmissible.”
 
@@ -1404,15 +1404,15 @@
 
 *True by definition.* MSC 60A10 (Probabilistic measure theory), 60G25. arXiv math.PR. Level 3: graduate.
 
-**Definition.** For square-integrable X and a sub-σ-algebra ℋ, E(X \| ℋ) is the point nearest to X in the closed subspace of square-integrable ℋ-measurable variables, its orthogonal projection. So the error X − E(X \| ℋ) is orthogonal to every such variable.
+**Definition.** For square-integrable X and a sub-σ-algebra ℋ, the conditional expectation E(X \| ℋ) is the orthogonal projection of X onto the square-integrable ℋ-measurable variables. These variables form a closed subspace, and the projection is its point nearest to X in mean square.
 
-**Problem.** Among all ℋ-measurable square-integrable random variables Y, E(X \| ℋ) minimizes the mean squared error E((X − Y)²). In regression language, the conditional mean of X given another variable Z is the best predictor of X from Z.
+**Problem.** Among all ℋ-measurable square-integrable random variables Y, the conditional expectation E(X \| ℋ) minimizes the mean squared error E((X − Y)²). In regression language, the conditional expectation of X given another variable Z is the best predictor of X from Z.
 
-**How the definition helps.** The projection is by definition the nearest point, so it minimizes E((X − Y)²). Pythagoras in L² shows that the excess error of Y is E((E(X \| ℋ) − Y)²). Extending the definition to integrable variables needs a limit argument or the Radon–Nikodym theorem.
+**How the definition helps.** The projection is by definition the nearest point, so it minimizes E((X − Y)²). The error X − E(X \| ℋ) is orthogonal to the subspace, so Pythagoras shows that the excess error of Y is E((E(X \| ℋ) − Y)²).
 
 **Wikipedia:** [Conditional expectation](https://en.wikipedia.org/wiki/Conditional_expectation). It says: “This allows to define and prove the existence of the conditional expectation based on the Hilbert projection theorem.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Conditional expectation as projection makes total variance Pythagoras
 
@@ -1420,7 +1420,7 @@
 
 *True by definition.* MSC 60A10 (Probabilistic measure theory), 46N30. arXiv math.PR. Level 3: graduate.
 
-**Definition.** For square-integrable X and a sub-σ-algebra G, E\[X \| G\] is the orthogonal projection of X onto the square-integrable G-measurable variables. So the residual X − E\[X \| G\] is perpendicular to every such variable, including the centered prediction E\[X \| G\] − E\[X\] (our own).
+**Definition.** For square-integrable X and a sub-σ-algebra G, the conditional expectation E\[X \| G\] is the orthogonal projection of X onto the square-integrable G-measurable variables. So the residual X − E\[X \| G\] is perpendicular to every such variable, including the centered prediction E\[X \| G\] − E\[X\] (our own).
 
 **Problem.** If E\[X²\] is finite, then Var(X) = E\[Var(X \| G)\] + Var(E\[X \| G\]). Here Var(X \| G) = E\[(X − E\[X \| G\])² \| G\].
 
@@ -1428,7 +1428,7 @@
 
 **Wikipedia:** [Conditional expectation](https://en.wikipedia.org/wiki/Conditional_expectation), [Law of total variance](https://en.wikipedia.org/wiki/Law_of_total_variance). It says: “This allows to define and prove the existence of the conditional expectation based on the Hilbert projection theorem.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Conditional expectation defined as a Radon–Nikodym derivative
 
@@ -1436,7 +1436,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 60A10 (Probabilistic measure theory), 28A50. arXiv math.PR. Level 3: graduate.
 
-**Definition.** Given integrable X and a sub-σ-algebra 𝓗, a conditional expectation is an integrable 𝓗-measurable variable with the same integral as X over every event in 𝓗. So it is a density, with respect to P on 𝓗, of the signed measure A ↦ E\[X 1<sub>A</sub>\] (our own).
+**Definition.** For integrable X and a sub-σ-algebra 𝓗, a conditional expectation E(X \| 𝓗) is an integrable 𝓗-measurable variable. It has the same integral as X over every event in 𝓗. So it is a density, with respect to P on 𝓗, of the signed measure A ↦ E\[X 1<sub>A</sub>\] (our own).
 
 **Problem.** For every integrable X and every sub-σ-algebra 𝓗, E(X \| 𝓗) exists and is unique up to a null set. In particular, one can condition on a continuous random variable Y, although each event {Y = y} has probability zero.
 
@@ -1454,7 +1454,7 @@
 
 *True by definition.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 3: graduate.
 
-**Definition.** For integrable X and a sub-σ-algebra G, E\[X \| G\] is a G-measurable integrable variable matching X’s integral over every event in G. Such variables agree almost surely.
+**Definition.** For integrable X and a sub-σ-algebra G, the conditional expectation E\[X \| G\] is a G-measurable integrable variable. It has the same integral as X over every event in G. Any two such variables agree almost surely.
 
 **Problem.** If H and G are σ-algebras with H contained in G, then E\[E\[X \| G\] \| H\] = E\[X \| H\] almost surely.
 
@@ -1464,7 +1464,7 @@
 
 **Paper or page:** [Tower Property of Conditional Expectation](https://proofwiki.org/wiki/Tower_Property_of_Conditional_Expectation). It says: “Then: E(E(X \| G) \| H) = E(X \| H) almost everywhere.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Testing laws against bounded continuous functions proves the continuous mapping theorem
 
@@ -1492,9 +1492,9 @@
 
 **Definition.** The Lévy–Prokhorov distance between Borel probability measures μ and ν on a metric space is the infimum of the ε &gt; 0 that pass a test. For every Borel set A, the test asks μ(A) ≤ ν(Aᵋ) + ε and ν(A) ≤ μ(Aᵋ) + ε, where Aᵋ is the set of points closer than ε to A. So the test allows moving mass by less than ε and losing mass ε (our own).
 
-**Problem.** On a separable metric space, convergence in the Lévy–Prokhorov metric is the same as weak convergence. If the base space is Polish, so is the space of probability measures with this metric.
+**Problem.** On a separable metric space, convergence in the Lévy–Prokhorov metric is the same as weak convergence, the convergence of integrals of every bounded continuous function. If the base space is complete and separable, so is the space of probability measures with this metric.
 
-**How the definition helps.** The Lévy–Prokhorov metrization theorem identifies convergence in this metric with weak convergence on separable spaces. For a complete separable base space, it also makes the space of probability measures complete and separable (our own).
+**How the definition helps.** If the distance from μₙ to μ tends to zero, then μₙ(F) ≤ μ(Fᵋ) + ε for each closed set F and all large n (our own). As ε tends to 0, μ(Fᵋ) decreases to μ(F), so limsup μₙ(F) ≤ μ(F), which is weak convergence by the portmanteau theorem (our own). The converse uses separability to cover the space by countably many small balls (our own). For a complete separable base space, a Cauchy sequence of measures is tight, so Prokhorov's theorem gives it a limit (our own).
 
 **Wikipedia:** [Lévy–Prokhorov metric](https://en.wikipedia.org/wiki/L%C3%A9vy%E2%80%93Prokhorov_metric), [Convergence of measures](https://en.wikipedia.org/wiki/Convergence_of_measures). It says: “If (M, d) is separable, convergence of measures in the Lévy–Prokhorov metric is equivalent to weak convergence of measures.”
 
@@ -1516,7 +1516,7 @@
 
 **Wikipedia:** [Total variation distance of probability measures](https://en.wikipedia.org/wiki/Total_variation_distance_of_probability_measures). It says: “This result can be shown by noticing that the supremum in the definition is achieved exactly at the set where one distribution dominates the other.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tightness stops probability mass from escaping to infinity
 
@@ -1526,9 +1526,9 @@
 
 **Definition.** A family of probability measures is tight if no mass escapes to infinity uniformly. For each ε &gt; 0, one compact set K must have probability at least 1 − ε under every measure in the family.
 
-**Problem.** By Prokhorov’s theorem, on a Polish space a family of probability measures is tight exactly when every sequence in it has a weakly convergent subsequence. Weak convergence means convergence of integrals of every bounded continuous function.
+**Problem.** On a complete separable metric space, a family of probability measures is tight exactly when every sequence in it has a weakly convergent subsequence. Weak convergence means convergence of integrals of every bounded continuous function.
 
-**How the definition helps.** One compact set must hold most of every measure’s mass, which excludes point masses drifting to infinity (our own), such as the masses at successive positive integers. Prokhorov’s theorem identifies tightness with relative compactness for weak convergence on a Polish space (our own). Weak convergence is metrizable there, which gives the subsequence criterion.
+**How the definition helps.** One compact set must hold most of every measure’s mass, which excludes point masses drifting to infinity (our own), such as the masses at successive positive integers. Prokhorov’s theorem identifies tightness with relative compactness for weak convergence on a complete separable metric space (our own). Weak convergence is metrizable there, which gives the subsequence criterion.
 
 **Wikipedia:** [Tightness of measures](https://en.wikipedia.org/wiki/Tightness_of_measures). It says: “The intuitive idea is that a given collection of measures does not "escape to infinity".”
 
@@ -1550,7 +1550,7 @@
 
 **Wikipedia:** [Convergence of measures](https://en.wikipedia.org/wiki/Convergence_of_measures), [Prokhorov's theorem](https://en.wikipedia.org/wiki/Prokhorov%27s_theorem). It says: “in this case weak convergence of measures is a special case of weak-\* convergence.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Characteristic functions show that one-dimensional projections determine multivariate laws
 
@@ -1558,15 +1558,15 @@
 
 *True by definition. Confidence: medium.* MSC 60E10 (Characteristic functions; other transforms), 60B10. arXiv math.PR. Level 3: graduate.
 
-**Definition.** The characteristic function of a random vector X is φ(t) = E\[exp(i t·X)\], where t·X is the dot product and i² = −1. Its value at t is the characteristic function of the scalar t·X at 1, so the laws of all projections t·X determine φ (our own explanation).
+**Definition.** The characteristic function of a random vector X is φ(t) = E\[exp(i t·X)\], where t·X is the dot product and i² = −1.
 
 **Problem.** If t·X and t·Y have the same law for every vector t, then X and Y have the same law. Further, if every t·Xₙ converges in distribution to t·X, then Xₙ converges in distribution to X.
 
-**How the definition helps.** The laws of the projections give every value of φ, so uniqueness of characteristic functions gives the first claim (our own). For the second, convergence of every t·Xₙ makes φ converge pointwise, and Lévy’s continuity theorem gives convergence in distribution (our own).
+**How the definition helps.** The value φ(t) is the characteristic function of the scalar t·X at 1, so the laws of all projections t·X determine φ (our own explanation). Uniqueness of characteristic functions then gives the first claim (our own). For the second, convergence of every t·Xₙ makes φ converge pointwise, and Lévy’s continuity theorem gives convergence in distribution (our own).
 
 **Wikipedia:** [Cramér–Wold theorem](https://en.wikipedia.org/wiki/Cram%C3%A9r%E2%80%93Wold_theorem). It says: “is uniquely determined by the totality of its one-dimensional projections.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ordered couplings show stochastic dominance survives independent sums
 
@@ -1620,7 +1620,7 @@
 
 **Wikipedia:** [Stochastic dominance](https://en.wikipedia.org/wiki/Stochastic_dominance). It says: “These relations are transitive and increasingly more inclusive.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Utility tests show why a mean-preserving spread lowers expected utility
 
@@ -1646,11 +1646,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 60F05 (Central limit and other weak theorems), 82B21. arXiv math.PR, math-ph. Level 3: graduate.
 
-**Definition.** Laws of n particles are chaotic with limit μ if, for every fixed k, k labeled particles converge jointly in law to k independent samples from μ as n grows. The empirical measure puts mass 1/n at each particle position.
+**Definition.** Laws of n particles are chaotic with limit μ if any fixed group of particles becomes independent with law μ as n grows. That is, for each fixed k, k labeled particles converge jointly in law to k independent samples from μ.
 
 **Problem.** Assume the position space has a complete separable metric and each joint law is invariant under particle permutations. If the two-particle law converges to two independent samples from μ, the laws are chaotic with limit μ.
 
-**How the definition helps.** For exchangeable particles and bounded continuous f, the one- and two-particle laws fix the mean and variance of the empirical average of f (our own). Two-particle convergence makes the limit variance zero, so the empirical measure tends to μ in probability (our own). Drawing k particles then differs little from drawing with replacement from the empirical measure (our own).
+**How the definition helps.** For exchangeable particles and bounded continuous f, the one- and two-particle laws fix the mean and variance of the empirical average of f (our own). Two-particle convergence makes the limit variance zero, so the empirical measure, which puts mass 1/n at each particle, tends to μ in probability (our own). Drawing k particles then differs little from drawing with replacement from the empirical measure (our own).
 
 **Paper or page:** [Aspects of Coulomb gases](https://arxiv.org/abs/2108.10653v2). It says: “For all μ ∈ ℳ₁(E), the following properties are equivalent”
 
@@ -1664,15 +1664,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 60F10 (Large deviations). arXiv math.PR. Level 3: graduate.
 
-**Definition.** A rate function I maps a metric space into \[0,∞\] and is lower semicontinuous: every sublevel set {x ∣ I(x) ≤ a} is closed. Equivalently, the infimum of I over shrinking balls around x tends to I(x) (our own).
+**Definition.** A rate function I maps a metric space into \[0,∞\] and is lower semicontinuous: every sublevel set {x ∣ I(x) ≤ a} is closed. A large deviation principle with rate function I says that a set has probability about exp(−inf I/ε) as the scale ε tends to 0. Here the infimum is over the set, as a lower bound for open sets and an upper bound for closed sets.
 
 **Problem.** If the same laws at the same scale satisfy a large deviation principle with two rate functions on a metric space, those functions coincide.
 
-**How the definition helps.** The lower bound for I on an open ball around x and the upper bound for J on its closure give inf J over the closed ball ≤ I(x). Shrinking the ball, lower semicontinuity gives J(x) ≤ I(x), and exchanging I and J gives equality (our own). Raising the uniform law’s zero rate only at 0 on \[0,1\] keeps both bounds but breaks lower semicontinuity (our own).
+**How the definition helps.** The lower bound for I on an open ball around x and the upper bound for J on its closure give inf J over the closed ball ≤ I(x). As the ball shrinks, lower semicontinuity makes the infimum of J over it tend to J(x), so J(x) ≤ I(x) (our own). Exchanging I and J gives equality (our own). Raising the uniform law’s zero rate only at 0 on \[0,1\] keeps both bounds but breaks lower semicontinuity (our own).
 
 **Wikipedia:** [Rate function](https://en.wikipedia.org/wiki/Rate_function). It says: “given a sequence of probability measures (μδ)δ&gt;0 on X satisfying the large deviation principle for two rate functions I and J, it follows that I(x) = J(x) for all x ∈ X.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Laplace principle gives contraction by composing test functions
 
@@ -1680,7 +1680,7 @@
 
 *True by definition.* MSC 60F10 (Large deviations). arXiv math.PR. Level 3: graduate.
 
-**Definition.** Xε satisfies the Laplace principle with rate I if ε log E\[exp(−h(Xε)/ε)\] tends to −inf(h + I) as ε tends to zero, for every bounded continuous h. The rate I is good if it is nonnegative and each set {I ≤ c} with c finite is compact.
+**Definition.** Random elements Xε of a metric space satisfy the Laplace principle with rate I if a limit holds for every bounded continuous h. The limit is that ε log E\[exp(−h(Xε)/ε)\] tends to −inf(h + I) as ε tends to zero. The rate I is good if it is nonnegative and each set {I ≤ c} with c finite is compact.
 
 **Problem.** Let Xε satisfy the Laplace principle with good rate I. For a continuous map f between complete separable metric spaces, f(Xε) satisfies it with rate J(y) = inf{I(x) \| f(x) = y}, an empty infimum being infinity.
 
@@ -1726,7 +1726,7 @@
 
 **Wikipedia:** [Ionescu-Tulcea theorem](https://en.wikipedia.org/wiki/Ionescu-Tulcea_theorem), [Kolmogorov extension theorem](https://en.wikipedia.org/wiki/Kolmogorov_extension_theorem). It says: “In particular, the individual events may be independent or dependent with respect to each other. Thus, the statement goes beyond the mere existence of countable product measures.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Progressive measurability makes a process stopped at a random time measurable
 
@@ -1734,7 +1734,7 @@
 
 *True by definition.* MSC 60G07 (General theory of stochastic processes), 60G40. arXiv math.PR. Level 3: graduate.
 
-**Definition.** A process X is progressively measurable if, for each t, the map (s, ω) ↦ Xₛ(ω) on \[0, t\] × Ω is jointly measurable. Here \[0, t\] carries its Borel sets and Ω carries Fₜ. This is stronger than adapted, which asks only that each Xₜ be Fₜ-measurable.
+**Definition.** A process X is progressively measurable if, for each t, the map (s, ω) ↦ Xₛ(ω) on \[0, t\] × Ω is jointly measurable. Here \[0, t\] carries its Borel sets and Ω carries Fₜ, the σ-algebra of events known by time t. This is stronger than adapted, which asks only that each Xₜ be Fₜ-measurable.
 
 **Problem.** Where a stopping time τ is finite, a progressively measurable X at time τ is measurable for the events known at time τ. Every adapted process with right- or left-continuous paths is progressively measurable.
 
@@ -1752,11 +1752,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 60G10 (Stationary stochastic processes), 60G15. arXiv math.PR. Level 3: graduate.
 
-**Definition.** For a real centered stationary Gaussian process on ℝ, continuous in mean square, the spectral measure is the finite measure on frequencies whose Fourier transform is the covariance function. An atom, a frequency with positive mass, gives the process a component at that frequency with a random amplitude (our own).
+**Definition.** Take a real centered stationary Gaussian process on ℝ that is continuous in mean square. Its spectral measure is the finite measure on frequencies whose Fourier transform is the covariance function. An atom of the spectral measure is a frequency with positive mass.
 
 **Problem.** Time shifts are ergodic, meaning every shift-invariant event up to null sets has probability zero or one, exactly when the spectral measure has no atoms. A nondegenerate Gaussian random constant has an atom at frequency zero and is not ergodic.
 
-**How the definition helps.** An atom gives a random amplitude that the shifts leave unchanged but that is not constant, so ergodicity fails, as the random constant shows (our own). Maruyama’s Gaussian ergodicity theorem gives the converse (our own).
+**How the definition helps.** An atom gives the process a component at that frequency with a random amplitude (our own). The shifts leave this amplitude unchanged, but it is not constant, so ergodicity fails, as the random constant shows (our own). Maruyama’s Gaussian ergodicity theorem gives the converse (our own).
 
 **Paper or page:** [Langevin equation and fractional dynamics](https://arxiv.org/abs/1810.02412). It says: “A stationary Gaussian process is ergodic if and only if its spectral measure has no atoms.”
 
@@ -1778,7 +1778,7 @@
 
 **nLab:** [stationary stochastic process](https://ncatlab.org/nlab/show/stationary+stochastic+process), [shift](https://ncatlab.org/nlab/show/shift). It says: “Equivalently, it is stationary if the complete joint distribution on Xᵀ is shift-invariant, i.e. it is a measure-preserving dynamical system.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Gaussian white noise gives Brownian motion independent increments by orthogonality
 
@@ -1786,15 +1786,15 @@
 
 *True by definition. Confidence: medium.* MSC 60G15 (Gaussian processes), 60J65. arXiv math.PR. Level 3: graduate.
 
-**Definition.** Gaussian white noise on the positive half-line is a centered jointly Gaussian family W(h), indexed by square-integrable h, with covariances equal to inner products. Set B(t) = W(1\_\[0,t\]), so increments over disjoint intervals come from orthogonal indicators (our own explanation).
+**Definition.** Gaussian white noise on the positive half-line is a centered jointly Gaussian family W(h), indexed by square-integrable functions h, with covariances equal to inner products. Applying it to indicators of intervals gives the process B(t) = W(1\_\[0,t\]).
 
 **Problem.** The process B has independent increments, and B(t) − B(s) is normal with mean zero and variance t − s for s &lt; t. It has a Brownian version with continuous paths that agrees with B almost surely at each fixed time.
 
-**How the definition helps.** Orthogonal indicators give uncorrelated increments, and uncorrelated jointly normal variables are independent (our own explanation). The squared norm of an interval indicator is its length, which gives the variance (our own explanation). The work lies in constructing the Gaussian family and in Kolmogorov’s continuity theorem for continuous paths (our own explanation).
+**How the definition helps.** Increments of B over disjoint intervals are W of orthogonal indicators, so they are uncorrelated, and uncorrelated jointly normal variables are independent (our own explanation). The squared norm of an interval indicator is its length, which gives the variance (our own explanation). The work lies in constructing the Gaussian family and in Kolmogorov’s continuity theorem for continuous paths (our own explanation).
 
 **Paper or page:** [Limit theorems for Gaussian fields via Chaos Expansions and Applications, Proposition 2.2.2](https://arxiv.org/abs/2406.15801v2). It says: “Then there exists an isonormal Gaussian field over H. Moreover, when X, X' are isonormal Gaussian field over H, they are equal in law.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Pairings recover ordinary Gaussian products
 
@@ -1830,7 +1830,7 @@
 
 **Wikipedia:** [Kolmogorov continuity theorem](https://en.wikipedia.org/wiki/Kolmogorov_continuity_theorem). It says: “a stochastic process that satisfies certain constraints on the moments of its increments will be continuous (or, more precisely, have a "continuous version").”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Requiring continuous paths gives Brownian motion one law on path space
 
@@ -1838,7 +1838,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 60G17 (Sample path properties), 60J65. arXiv math.PR. Level 3: graduate.
 
-**Definition.** Brownian motion starts at zero, has independent centered Gaussian increments with variance equal to elapsed time, and has continuous paths almost surely. Two processes are modifications of each other if they agree almost surely at each fixed time, and indistinguishable if they agree at all times outside one null set.
+**Definition.** Brownian motion starts at zero, has independent centered Gaussian increments with variance equal to elapsed time, and has continuous paths almost surely. Two processes are modifications of each other if they agree almost surely at each fixed time. They are indistinguishable if they agree at all times outside one null set.
 
 **Problem.** Any two almost surely continuous modifications of the same process are indistinguishable, so the continuous version is unique up to a null set. The law of Brownian motion is therefore one measure, Wiener measure, on the space of continuous paths.
 
@@ -1874,15 +1874,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 35R35. arXiv math.PR, math.AP. Level 3: graduate.
 
-**Definition.** Run Brownian motion from x in a bounded domain, stop it no later than its exit, and receive the payoff ψ at the stopped position. The value u(x) is the largest expected payoff over all stopping times. This value is the least superharmonic function above ψ with boundary values ψ, so it solves the obstacle problem.
+**Definition.** A continuous function is superharmonic if its value at each point is at least its average over each small ball around the point. For a continuous payoff ψ on a bounded domain, the least superharmonic majorant u is the smallest superharmonic function above ψ with boundary values ψ. Its contact set is {u = ψ}.
 
-**Problem.** For a continuous payoff ψ, the first time the motion reaches the contact set {u = ψ} is an optimal stopping time. The contact set includes the boundary, so this time comes no later than the exit.
+**Problem.** Run Brownian motion from x in the domain, stop it no later than its exit, and receive ψ at the stopped position. Then u(x) is the largest expected payoff over all stopping times, and the first time the motion reaches the contact set attains it.
 
-**How the definition helps.** Because u is superharmonic and above ψ, it is a supermartingale along Brownian paths, so it bounds every expected payoff (our own). Off the contact set u is harmonic, so it is a martingale until the path hits the contact set, where u = ψ (our own). So stopping there attains u; the work moved into identifying the value with this majorant (our own).
+**How the definition helps.** Because u is superharmonic and above ψ, it is a supermartingale along Brownian paths, so it bounds every expected payoff (our own). Off the contact set u is harmonic, so it is a martingale until the path hits the contact set, where u = ψ (our own). So stopping there attains u(x) (our own). The contact set includes the boundary, so this time comes no later than the exit.
 
 **Wikipedia:** [Obstacle problem](https://en.wikipedia.org/wiki/Obstacle_problem). It says: “The stopping criterion is simply that one should stop upon reaching the contact set.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The cumulative event test makes minima and maxima stopping times
 
@@ -1898,7 +1898,7 @@
 
 **Wikipedia:** [Stopping time](https://en.wikipedia.org/wiki/Stopping_time). It says: “then their minimum τ₁ ∧ τ₂, their maximum τ₁ ∨ τ₂, and their sum τ₁ + τ₂ are also stopping times.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The usual conditions make hitting times of measurable sets into stopping times
 
@@ -1906,9 +1906,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 60G07. arXiv math.PR. Level 3: graduate.
 
-**Definition.** A filtration satisfies the usual conditions if it is right-continuous and complete. Right-continuous means each Fₜ is the intersection of all Fₛ with s &gt; t, and complete means F₀ contains every subset of every null event.
+**Definition.** A filtration satisfies the usual conditions if it is right-continuous and complete. Right-continuous means each Fₜ is the intersection of all Fₛ with s &gt; t, and complete means F₀ contains every subset of every null event. A process is progressively measurable if, for each t, it is jointly measurable in time and outcome on \[0,t\] × Ω, with Fₜ on Ω.
 
-**Problem.** The début theorem: under the usual conditions, the first time a progressively measurable process enters a measurable set is a stopping time. That is, the event that it has entered by time t is known at time t.
+**Problem.** The début theorem: under the usual conditions, the first time τ that a progressively measurable process enters a measurable set is a stopping time. That is, the event {τ ≤ t} that it has entered by time t is in Fₜ, for every t.
 
 **How the definition helps.** Completeness lets the measurable projection theorem, whose output is measurable only up to null sets, place {τ &lt; t} in Fₜ (our own). Right-continuity then puts {τ ≤ t}, the intersection of the events {τ &lt; t + 1/n}, in Fₜ (our own).
 
@@ -1924,7 +1924,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 60J25. arXiv math.PR. Level 3: graduate.
 
-**Definition.** For a stopping time τ, the σ-algebra at τ holds the events known by time τ. These are the events A for which A ∩ {τ ≤ t} is known at time t, for every t.
+**Definition.** A stopping time τ is a random time with each event {τ ≤ t} in Fₜ, the σ-algebra of events known at time t. The σ-algebra at τ holds the events known by time τ. These are the events A for which A ∩ {τ ≤ t} is in Fₜ, for every t.
 
 **Problem.** Brownian motion has the strong Markov property for its usual augmented natural filtration. Its increments after any almost surely finite stopping time τ form a Brownian motion independent of the σ-algebra at τ.
 
@@ -1943,17 +1943,17 @@
 
 *True by definition. Confidence: medium.* MSC 60G42 (Martingales with discrete parameter). arXiv math.PR. Level 3: graduate.
 
-**Definition.** For square-integrable variables, conditional expectation given F is orthogonal projection onto the square-integrable F-measurable variables. A square-integrable martingale is an adapted sequence whose projection at each step onto the previous information is the previous value. So each increment is perpendicular to everything known before it (our own explanation).
+**Definition.** For square-integrable variables, conditional expectation given F is orthogonal projection onto the square-integrable F-measurable variables. A square-integrable martingale is an adapted sequence whose projection at each step onto the previous information is the previous value.
 
 **Problem.** For a square-integrable martingale, M₀ and all later increments are pairwise orthogonal. The expected square of Mₙ equals E\[M₀²\] plus the sum of the expected squares of the first n increments.
 
-**How the definition helps.** Each increment is perpendicular to M₀ and to all earlier increments, which are known at the preceding step, so Pythagoras adds the expected squares (our own explanation). With event averages, one must derive this orthogonality by testing the increment against variables known at the preceding step (our own comparison).
+**How the definition helps.** Each increment is a projection error, so it is perpendicular to every square-integrable variable known at the preceding step (our own explanation). M₀ and all earlier increments are such variables, so Pythagoras adds the expected squares (our own explanation). With event averages, one must derive this orthogonality by testing the increment against variables known at the preceding step (our own comparison).
 
 **nLab:** [martingale](https://ncatlab.org/nlab/show/martingale). It says: “one takes averages over the data which are not yet known”
 
 **Wikipedia:** [Conditional expectation](https://en.wikipedia.org/wiki/Conditional_expectation). It says: “is orthogonal to the space M of all functions of Y.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Class D is exactly the condition for the Doob–Meyer decomposition
 
@@ -1963,7 +1963,7 @@
 
 **Definition.** A càdlàg submartingale Z is of class D if its values Zτ at all finite stopping times τ form a uniformly integrable family. So no Zτ hides much mass in its tail.
 
-**Problem.** Assume the usual filtration conditions and let Z be a càdlàg submartingale of class D. Then Z decomposes into a uniformly integrable martingale and a predictable increasing process starting at zero. The decomposition is unique up to indistinguishability.
+**Problem.** Under the usual filtration conditions, every càdlàg submartingale of class D is a uniformly integrable martingale plus a predictable increasing process from zero. This decomposition is unique up to indistinguishability.
 
 **How the definition helps.** Class D asks for uniform integrability exactly at the stopping times that the decomposition uses, which lets the martingale part be uniformly integrable (our own). The Doob–Meyer theorem constructs the predictable increasing part and proves uniqueness.
 
@@ -1997,9 +1997,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 60G44 (Martingales with continuous parameter), 60H05, 60J65. arXiv math.PR. Level 3: graduate.
 
-**Definition.** For a continuous local martingale M from zero, ⟨M⟩ is its quadratic variation, the continuous adapted increasing process from zero making M² − ⟨M⟩ a local martingale. Use it as a clock: Tₜ = inf{s ≥ 0 ∣ ⟨M⟩ₛ &gt; t}, with inf ∅ = ∞, is the first time this clock passes t.
+**Definition.** The quadratic variation ⟨M⟩ of a continuous local martingale M from zero is a continuous adapted increasing process from zero. It is the one that makes M² − ⟨M⟩ a local martingale. The clock time Tₜ = inf{s ≥ 0 ∣ ⟨M⟩ₛ &gt; t}, with inf ∅ = ∞, is the first time ⟨M⟩ passes t.
 
-**Problem.** Let M be a continuous local martingale with M₀ = 0 whose quadratic variation ⟨M⟩ tends to infinity. Then B, the value of M at time Tₜ, is a Brownian motion. And M at time t equals B at time ⟨M⟩ₜ.
+**Problem.** Let M be a continuous local martingale with M₀ = 0 whose quadratic variation ⟨M⟩ tends to infinity. Then Bₜ, the value of M at time Tₜ, is a Brownian motion, and M at time t equals B at time ⟨M⟩ₜ.
 
 **How the definition helps.** Run on this clock, M has quadratic variation exactly t at time t, so Lévy’s characterization makes it Brownian. The condition that ⟨M⟩ tends to infinity makes every Tₜ finite; without it one may need to enlarge the probability space. B is Brownian for the time-changed filtration, not for the original one.
 
@@ -2015,7 +2015,7 @@
 
 *True by definition.* MSC 60G48 (Generalizations of martingales), 60H05. arXiv math.PR. Level 3: graduate.
 
-**Definition.** An adapted càdlàg process is a good integrator if, at each finite time t, its integrals of simple predictable integrands bounded by one are bounded in probability. A semimartingale is an adapted càdlàg process that is a local martingale plus an adapted process of locally finite variation.
+**Definition.** An adapted càdlàg process X is a good integrator if integrals against X of simple predictable integrands bounded by one stay bounded in probability. This must hold over \[0,t\] for each finite time t. A semimartingale is an adapted càdlàg process that is a local martingale plus an adapted process of locally finite variation.
 
 **Problem.** By the Bichteler–Dellacherie theorem, an adapted càdlàg process is a semimartingale if and only if it is a good integrator. So semimartingales are the largest class of integrators for which the stochastic integral has this continuity.
 
@@ -2033,7 +2033,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 60G48 (Generalizations of martingales), 60H05. arXiv math.PR. Level 3: graduate.
 
-**Definition.** A semimartingale is an adapted càdlàg process that splits into a local martingale (the noise) plus an adapted process of finite variation (the drift) on every bounded time interval. A measure Q is absolutely continuous with respect to P if every P-null event is Q-null.
+**Definition.** A semimartingale is an adapted càdlàg process that is a local martingale, the noise, plus an adapted process of finite variation, the drift. Finite variation is required on every bounded time interval. A measure Q is absolutely continuous with respect to P if every P-null event is Q-null.
 
 **Problem.** If Q is absolutely continuous with respect to P, then every P-semimartingale is a Q-semimartingale. For Brownian motion, Girsanov's theorem gives the explicit new drift.
 
@@ -2051,9 +2051,9 @@
 
 *True by definition. Confidence: medium.* MSC 60G48 (Generalizations of martingales), 60H05. arXiv math.PR. Level 3: graduate.
 
-**Definition.** An adapted càdlàg process X is a good integrator if, for every finite t, the integrals over \[0,t\] against X of all simple predictable integrands bounded by one form a family bounded in probability. This is a test on integrands built only from the filtration's information (our own explanation).
+**Definition.** An adapted càdlàg process X is a good integrator if integrals against X of simple predictable integrands bounded by one stay bounded in probability. This must hold over \[0,t\] for every finite t. So it is a test on integrands built only from the filtration's information (our own explanation).
 
-**Problem.** Let X be a semimartingale for filtration F. If X is also adapted to a smaller filtration G, then X is also a semimartingale for G.
+**Problem.** Let X be a semimartingale for a filtration F, that is, a local martingale plus an adapted process of locally finite variation. If X is also adapted to a smaller filtration G, then X is a semimartingale for G.
 
 **How the definition helps.** Every simple predictable integrand for G is also one for F, with the same integral, so the tests for G are among the tests for F that X already passes (our own explanation). The Bichteler–Dellacherie theorem shows that good integrators are exactly the semimartingales. The decomposition definition is harder here, because the local martingale part need not be adapted to G (our own comparison).
 
@@ -2071,13 +2071,13 @@
 
 **Definition.** A Lévy process starts at 0, has independent and stationary increments, and is continuous in probability, so small time steps make large moves unlikely. Precisely, for every ε &gt; 0, the probability that \|Xₜ₊ₕ − Xₜ\| &gt; ε tends to 0 as h tends to 0.
 
-**Problem.** Every Lévy process has a version with right-continuous paths that have left limits.
+**Problem.** Every Lévy process has a version with right-continuous paths that have left limits. A version is a process that equals the original with probability 1 at each fixed time.
 
-**How the definition helps.** With continuity in probability, the regularization theorem for processes with stationary independent increments gives a càdlàg version (our own). The condition rules out the deterministic process Xₜ = f(t) with f additive but not linear (our own). Its increments are stationary and independent, yet f is unbounded on every interval (our own).
+**How the definition helps.** For each real u, exp(iuXₜ)/E\[exp(iuXₜ)\] is a martingale, so martingale regularization gives X limits from the right and the left along rational times (our own). Continuity in probability makes the right limit at t equal Xₜ almost surely, so the right-limit process is a version (our own). The condition rules out the deterministic process Xₜ = f(t) with f additive but not linear (our own). Its increments are stationary and independent, yet f is unbounded on every interval (our own).
 
 **Wikipedia:** [Lévy process](https://en.wikipedia.org/wiki/L%C3%A9vy_process). It says: “If X is a Lévy process then one may construct a version of X such that t ↦ Xₜ is almost surely right-continuous with left limits.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Stationary independent increments make the law at time 1 infinitely divisible
 
@@ -2085,7 +2085,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 60G51 (Processes with independent increments; Lévy processes), 60E07. arXiv math.PR. Level 3: graduate.
 
-**Definition.** A Lévy process starts at 0, is continuous in probability, and has independent stationary increments, so increments over disjoint steps of equal length are independent copies of one another. A law is infinitely divisible if, for each n, it is the law of a sum of n independent identically distributed variables.
+**Definition.** A Lévy process starts at 0, is continuous in probability, and has independent stationary increments. So increments over disjoint steps of equal length are independent copies of one another. A law is infinitely divisible if, for each n, it is the law of a sum of n independent identically distributed variables.
 
 **Problem.** Lévy processes correspond one to one, in law, with infinitely divisible distributions, through the law of X at time 1. The Lévy–Khintchine formula describes them all by a drift, a Gaussian part and a jump measure.
 
@@ -2103,7 +2103,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 60G53 (Feller processes), 60G40, 60J25. arXiv math.PR. Level 3: graduate.
 
-**Definition.** A Feller process is a time-homogeneous Markov process whose transition operators Pₜ map C₀, the continuous functions vanishing at infinity, into itself, with ‖Pₜf − f‖∞ tending to zero as t decreases to zero for every f in C₀. An augmented filtration is right-continuous and contains, from time zero, all subsets of null events.
+**Definition.** A Feller process is a time-homogeneous Markov process whose transition operators Pₜ map C₀ into itself, where C₀ is the continuous functions vanishing at infinity. Also ‖Pₜf − f‖∞ must tend to zero as t decreases to zero, for every f in C₀. An augmented filtration is right-continuous and contains, from time zero, all subsets of null events.
 
 **Problem.** Let X be a Feller process for an augmented filtration on a locally compact separable metric state space. Then X has a càdlàg modification with the strong Markov property.
 
@@ -2121,11 +2121,11 @@
 
 *True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)). arXiv math.PR, math-ph. Level 3: graduate.
 
-**Definition.** A finite determinantal process picks a random set of sites using a matrix K, so that given sites are all occupied with probability equal to the minor of K on those rows and columns. Its empty sites form a determinantal process with kernel I − K, so the chance that given sites are all empty is also a minor.
+**Definition.** A finite determinantal process with kernel K is a random set of sites, where K is a matrix indexed by the sites. Any given sites are all occupied with probability equal to the principal minor of K on their rows and columns.
 
 **Problem.** Conditioning a finite determinantal process to leave a specified set empty gives a determinantal process on the remaining sites. This holds when the conditioning event has positive probability.
 
-**How the definition helps.** Conditioning on a set of holes divides minors of I − K by the positive minor for those holes (our own). By the block determinant formula, this ratio is a principal minor of a Schur complement, so the holes among the remaining sites stay determinantal (our own). Taking complements again gives the conditional particle kernel (our own).
+**How the definition helps.** The empty sites form a determinantal process with kernel I − K, so minors of this kernel give the chance that given sites are all empty (our own). Conditioning on a set of holes divides minors of I − K by the positive minor for those holes (our own). By the block determinant formula, this ratio is a principal minor of a Schur complement, so the holes among the remaining sites stay determinantal (our own). Taking complements again gives the conditional particle kernel (our own).
 
 **Paper or page:** [Determinantal point processes conditioned on randomly incomplete configurations](https://arxiv.org/abs/2112.10642v2). It says: “Then Pᶿ₍∣∅₎ is also a DPP”
 
@@ -2139,11 +2139,11 @@
 
 *True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)). arXiv math.PR, math-ph. Level 3: graduate.
 
-**Definition.** A finite determinantal process with kernel K contains each set A with probability det(K<sub>A</sub>), the minor on the rows and columns in A, and its point count N satisfies E\[zᴺ\] = det(I + (z − 1)K) (our own). For a rectangular matrix W with singular values at most one, the kernels W\*W and WW\* (W\* the conjugate transpose) share their nonzero eigenvalues (our own).
+**Definition.** A finite determinantal process with kernel K is a random set of sites that contains each given set A with probability det(K<sub>A</sub>). Here K is a matrix indexed by the sites, and K<sub>A</sub> is its block on the rows and columns in A. For a rectangular matrix W with singular values at most one, W\*W and WW\* are such kernels, where W\* is the conjugate transpose.
 
 **Problem.** The determinantal processes with kernels W\*W and WW\* have the same distribution for their total number of points.
 
-**How the definition helps.** det(I + (z − 1)K) is the product of 1 + (z − 1)λ over the eigenvalues λ of K, and zero eigenvalues give factors of one, so the two count laws agree (our own). The generating function formula follows by expanding the determinant in principal minors (our own).
+**How the definition helps.** The point count N satisfies E\[zᴺ\] = det(I + (z − 1)K), which is the product of 1 + (z − 1)λ over the eigenvalues λ of K (our own). The kernels W\*W and WW\* share their nonzero eigenvalues, and zero eigenvalues give factors of one, so the two count laws agree (our own). The generating function formula follows by expanding the determinant in principal minors (our own).
 
 **Paper or page:** [Partial Isometries, Duality, and Determinantal Point Processes](https://arxiv.org/abs/1903.04945v4). It says: “P(Ξ₁⁽Λ₂⁾(Λ₁)=m) = P(Ξ₂⁽Λ₁⁾(Λ₂)=m)”
 
@@ -2195,9 +2195,9 @@
 
 *True by definition.* MSC 60G57 (Random measures), 60G60. arXiv math.PR. Level 3: graduate.
 
-**Definition.** Build a random density by adding independent, jointly measurable, centered real Gaussian layers on a space with a fixed finite measure. After n layers, with sum S at a point, the density is exp(γS − γ²Var(S)/2) for fixed real γ, which is the exponential divided by its own mean.
+**Definition.** The Wick exponential of a centered Gaussian variable S, for a fixed real γ, is exp(γS − γ²Var(S)/2). It is exp(γS) divided by its own mean. Take S at each point of a finite measure space to be the sum of n independent centered Gaussian layers, jointly measurable.
 
-**Problem.** The integral of this density over any fixed measurable set forms a nonnegative martingale. Given the first n layers, the next integral has conditional mean equal to the current integral.
+**Problem.** The integral of the Wick exponential of S over any fixed measurable set is a nonnegative martingale in n. That is, given the first n layers, the next integral has conditional mean equal to the current integral.
 
 **How the definition helps.** Subtracting half the variance divides by the mean, so the factor from the next independent layer has conditional mean one at each point (our own). Integrating over the set, which is allowed because the factors are nonnegative, gives the martingale identity (our own). Without the correction, each layer also multiplies the mean by a deterministic variance factor.
 
@@ -2213,7 +2213,7 @@
 
 *Rules out counterexamples.* MSC 60G60 (Random fields). arXiv math.PR. Level 3: graduate.
 
-**Definition.** On a bounded smooth planar domain, the zero-boundary Gaussian free field is the centered Gaussian random distribution with covariance the inverse of −Δ under zero boundary values. Its energy space, the completion of smooth compactly supported functions in the L² norm of their gradients, holds finite-energy functions that vanish on the boundary.
+**Definition.** On a bounded smooth planar domain, the zero-boundary Gaussian free field is a centered Gaussian random distribution. Its covariance is the inverse of −Δ with zero boundary values. Its energy space, the completion of smooth compactly supported functions in the L² norm of their gradients, holds finite-energy functions that vanish on the boundary.
 
 **Problem.** A deterministic distributional shift preserves the null sets of this field law exactly when it belongs to that energy space. In particular, a nonzero constant shift gives a mutually singular law.
 
@@ -2223,7 +2223,7 @@
 
 **Paper or page:** [Radial conformal welding in Liouville quantum gravity](https://arxiv.org/abs/2411.19810). It says: “the law of h under the reweighted measure agrees with the law of h + g under the unreweighted measure.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Energy projections split free fields
 
@@ -2231,11 +2231,11 @@
 
 *True by definition.* MSC 60G60 (Random fields). arXiv math.PR. Level 3: graduate.
 
-**Definition.** On a bounded smooth planar domain D, the zero-boundary Gaussian free field is a centered Gaussian family indexed by the energy space, the completion of smooth compactly supported functions under the L² norm of the gradient, with covariance the gradient inner product. For a smooth subdomain U with closure inside D, the energy space of U, extended by zero, is a closed subspace whose orthogonal complement consists of the functions harmonic in U (our own).
+**Definition.** The energy space of a bounded smooth planar domain D is the completion of smooth compactly supported functions under the L² norm of the gradient. The zero-boundary Gaussian free field on D is a centered Gaussian family indexed by the energy space, with covariance the gradient inner product. For a smooth subdomain U with closure inside D, extending by zero makes the energy space of U a closed subspace of that of D (our own).
 
 **Problem.** The field on D splits into two independent random distributions: the zero-boundary field on U extended by zero, and a part with zero Laplacian inside U. The second part agrees with the original field outside the closure of U.
 
-**How the definition helps.** Orthogonal projection onto the two complementary subspaces splits the field into two parts that are uncorrelated and jointly Gaussian, hence independent (our own). The first part has the covariance of the zero-boundary field on U, and the second is harmonic in U by orthogonality to tests supported there (our own). Outside the closure of U the first part vanishes, so the second agrees with the original field (our own).
+**How the definition helps.** The orthogonal complement of the energy space of U consists of the functions harmonic in U (our own). Orthogonal projection onto the two complementary subspaces splits the field into two parts that are uncorrelated and jointly Gaussian, hence independent (our own). The first part has the covariance of the zero-boundary field on U, and the second is harmonic in U by orthogonality to tests supported there (our own). Outside the closure of U the first part vanishes, so the second agrees with the original field (our own).
 
 **Paper or page:** [Quantum triangles and imaginary geometry flow lines](https://arxiv.org/abs/2211.04580). It says: “h₂ is the same as h outside U and harmonic inside U.”
 
@@ -2250,7 +2250,7 @@
 
 *True by definition.* MSC 60H05 (Stochastic integrals), 60G44. arXiv math.PR. Level 3: graduate.
 
-**Definition.** For a continuous semimartingale X, its stochastic exponential is the unique continuous adapted process Z with Z(t) = 1 + ∫₀ᵗ Z(s) dX(s) for all t almost surely, so Z − 1 is a stochastic integral against X (our own explanation).
+**Definition.** The stochastic exponential of a continuous semimartingale X is the unique continuous adapted process Z that solves an integral equation. The equation is Z(t) = 1 + ∫₀ᵗ Z(s) dX(s) for all t, almost surely. So Z − 1 is a stochastic integral against X (our own explanation).
 
 **Problem.** If M is a continuous local martingale, its stochastic exponential is a local martingale. It need not be an ordinary martingale.
 
@@ -2286,7 +2286,7 @@
 
 *True by definition.* MSC 60H05 (Stochastic integrals). arXiv math.PR. Level 3: graduate.
 
-**Definition.** For a predictable step process H, the Brownian Itô integral sums each step value times the Brownian increment over that step, and its expected square equals E\[∫H(t)² dt\]. For any square-integrable predictable process, the integral is the L² limit of these step integrals as step processes approximate it in L² of time and probability.
+**Definition.** For a predictable step process H, the Brownian Itô integral sums each step value times the Brownian increment over that step. For a square-integrable predictable H, choose step processes that approximate H in L² of time and probability. The Itô integral of H is the L² limit of their step integrals.
 
 **Problem.** Let H be predictable, that is, measurable for the σ-algebra generated by left-continuous adapted processes, with E\[∫₀ᵀ H(t)² dt\] finite. Then the expected square of the Itô integral of H over \[0, T\] equals E\[∫₀ᵀ H(t)² dt\].
 
@@ -2294,7 +2294,7 @@
 
 **Wikipedia:** [Itô calculus](https://en.wikipedia.org/wiki/It%C3%B4_calculus), [Itô isometry](https://en.wikipedia.org/wiki/It%C3%B4_isometry). It says: “to be the unique extension of this isometry from a certain class of simple integrands to all bounded and predictable processes.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Stratonovich integral keeps the ordinary chain rule
 
@@ -2320,9 +2320,9 @@
 
 *True by definition.* MSC 60H07 (Stochastic calculus of variations and the Malliavin calculus). arXiv math.PR. Level 3: graduate.
 
-**Definition.** Every square-integrable function of a centered Gaussian family W on a real separable Hilbert space, with covariance its inner product, expands in Gaussian chaos with symmetric coefficient tensors. For P the orthogonal projection onto finitely many orthonormal directions, Γ(P) applies P to every argument of every tensor and leaves constants unchanged, so it keeps only the parts built from those directions.
+**Definition.** Let W be a centered Gaussian family indexed by a real separable Hilbert space, with covariance the inner product. Each square-integrable function of W has a chaos expansion, a sum over n of terms given by symmetric tensors with n arguments. The second quantization Γ(P) of an orthogonal projection P applies P to every argument of every tensor and leaves constants unchanged.
 
-**Problem.** For every square-integrable function of W, Γ(P) gives its conditional expectation given the Gaussian coordinates in the chosen directions.
+**Problem.** Let P be the orthogonal projection onto the span of finitely many orthonormal directions. For every square-integrable function of W, Γ(P) gives its conditional expectation given the values of W in those directions.
 
 **How the definition helps.** Γ(P) and conditional expectation both delete exactly the chaos terms that involve an unobserved direction (our own). In a Hermite basis that starts with the observed directions, such a term has a mean-zero factor independent of the observed coordinates (our own). Completeness of the Gaussian polynomial expansion extends this to all square-integrable functions.
 
@@ -2356,7 +2356,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 60H10 (Stochastic ordinary differential equations (aspects of stochastic analysis)). arXiv math.PR. Level 3: graduate.
 
-**Definition.** A weak solution may choose its own filtered probability space and Brownian motion B, together with an adapted process X that solves the integral equation almost surely. A strong solution must use a prescribed Brownian motion and, for deterministic initial data, be adapted to its augmented natural filtration, so X is a function of the noise.
+**Definition.** A weak solution of a stochastic differential equation consists of a filtered probability space, a Brownian motion B on it, and an adapted process X. Here X must solve the integral equation with B almost surely, so the solution chooses its own noise. A strong solution from a fixed start is adapted to the augmented filtration of a prescribed Brownian motion, making X a function of the noise.
 
 **Problem.** For sgn(x) = 1 when x ≥ 0 and −1 otherwise, Tanaka’s equation dXₜ = sgn(Xₜ) dBₜ starts at X₀ = 0. It has a weak solution unique in law and no strong solution.
 
@@ -2374,11 +2374,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35R60, 35K05. arXiv math.PR, math.AP. Level 3: graduate.
 
-**Definition.** Let W be a cylindrical Wiener process on a Hilbert space U, a model of white noise whose covariance is the identity. The stochastic integral ∫Φ dW of operators Φ(s) from U to a Hilbert space H is defined exactly when ∫‖Φ(s)‖²HS ds is finite. Here ‖Φ‖²HS, the squared Hilbert–Schmidt norm, is the sum of ‖Φeᵢ‖² over an orthonormal basis (eᵢ), and the Itô isometry gives E‖∫Φ dW‖² = E∫‖Φ‖²HS ds.
+**Definition.** Let W be a cylindrical Wiener process on a Hilbert space U, a model of white noise whose covariance is the identity. The stochastic integral ∫Φ dW of operators Φ(s) from U to a Hilbert space H is defined exactly when ∫‖Φ(s)‖²HS ds is finite. Here ‖Φ‖²HS, the squared Hilbert–Schmidt norm, is the sum of ‖Φeᵢ‖² over an orthonormal basis (eᵢ) of U.
 
 **Problem.** On the d-dimensional torus, the stochastic convolution ∫₀ᵗ exp((t−s)Δ) dW(s), with W space-time white noise, is an L²-valued random variable exactly when d = 1. So the linear stochastic heat equation has a function-valued mild solution only in dimension one.
 
-**How the definition helps.** By the Itô isometry, the question is only whether ∫₀ᵗ ‖exp(sΔ)‖²HS ds is finite (our own). This number is t plus the sum of (1 − exp(−2t\|k\|²))/(2\|k\|²) over the nonzero k in ℤᵈ (our own). That sum is finite exactly when the sum of 1/\|k\|² is finite, that is, when d = 1 (our own).
+**How the definition helps.** By the Itô isometry, E‖∫Φ dW‖² = E∫‖Φ‖²HS ds, so the question is only whether ∫₀ᵗ ‖exp(sΔ)‖²HS ds is finite (our own). This number is t plus the sum of (1 − exp(−2t\|k\|²))/(2\|k\|²) over the nonzero k in ℤᵈ (our own). That sum is finite exactly when the sum of 1/\|k\|² is finite, that is, when d = 1 (our own).
 
 **Wikipedia:** [Stochastic partial differential equation](https://en.wikipedia.org/wiki/Stochastic_partial_differential_equation). It says: “For dimensions two and higher, solutions are not even function-valued, but can be made sense of as random distributions.”
 
@@ -2416,7 +2416,7 @@
 
 **Definition.** A variational solution of du = A(u) dt + B(u) dW uses a Gelfand triple V ⊂ H ⊂ V\*. Here V is a reflexive space inside a Hilbert space H, and H is identified with its own dual. The solution lies in L²(0,T;V), has continuous paths in H, and satisfies the equation as an identity in V\*.
 
-**Problem.** Let A and B be coercive, monotone, of linear growth and hemicontinuous. Then each square-integrable initial value has exactly one variational solution, and E supₜ ‖u(t)‖²H is finite.
+**Problem.** Let A and B be monotone, meaning 2⟨A(u) − A(v), u − v⟩ + ‖B(u) − B(v)‖² ≤ C‖u − v‖²H for all u and v in V, with the Hilbert–Schmidt norm on B. Under further coercivity, growth and hemicontinuity conditions, each square-integrable initial value has exactly one variational solution, and E supₜ ‖u(t)‖²H is finite.
 
 **How the definition helps.** Itô's formula for ‖u‖²H in the Gelfand triple, due to Krylov and Rozovskii, turns monotonicity into E‖u(t) − v(t)‖²H ≤ exp(Ct) E‖u(0) − v(0)‖²H (our own). Existence comes from Galerkin approximations and Minty's monotonicity trick, which identifies the weak limit of A(uₙ) without strong compactness (our own). With growth of order p − 1 in place of linear growth, the same method covers the stochastic p-Laplace and porous medium equations (our own).
 
@@ -2450,7 +2450,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 60J05 (Discrete-time Markov processes on general state spaces). arXiv math.PR. Level 3: graduate.
 
-**Definition.** A Harris chain has a measurable region A that it visits infinitely often almost surely from every start, and from which it can restart afresh. Precisely, some ε &gt; 0 and probability measure ρ satisfy P(x,C) ≥ ερ(C) for every x in A and every measurable C.
+**Definition.** A Harris chain has a measurable region A that it visits infinitely often almost surely from every start, and from which it can restart afresh. Precisely, some ε &gt; 0 and probability measure ρ make the transition probability P(x,C) ≥ ερ(C) for every x in A and measurable C.
 
 **Problem.** An aperiodic recurrent Harris chain with stationary distribution π converges to π in total variation from every start. Total variation distance is the largest difference between the probabilities that two distributions give to one event.
 
@@ -2458,7 +2458,7 @@
 
 **Wikipedia:** [Harris chain](https://en.wikipedia.org/wiki/Harris_chain), [Markov chain](https://en.wikipedia.org/wiki/Markov_chain). It says: “Many results for discrete-time Markov chains with finite state space can be generalized to chains with uncountable state space through Harris chains.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Detailed balance excludes one-way cycles
 
@@ -2466,7 +2466,7 @@
 
 *Rules out counterexamples.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)), 82C31. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate.
 
-**Definition.** A stationary chain balances the total probability flowing into and out of each state. Detailed balance asks more: in equilibrium each one-step move x → y is as likely as its reverse, that is, π(x)P(x,y) = π(y)P(y,x).
+**Definition.** A Markov chain with transition probabilities P and stationary law π balances the total probability flowing into and out of each state. Detailed balance asks more: in equilibrium each one-step move x → y is as likely as its reverse. That is, π(x)P(x,y) = π(y)P(y,x) for all states x and y.
 
 **Problem.** A finite stationary Markov chain has the same path law when read backward exactly when it satisfies detailed balance.
 
@@ -2474,7 +2474,7 @@
 
 **nLab:** [detailed balance](https://ncatlab.org/nlab/show/detailed+balance). It says: “A Markov process satisfies detailed balance if and only if it is time-reversible.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Conditional independence makes the Markov property survive time reversal
 
@@ -2482,7 +2482,7 @@
 
 *True by definition.* MSC 60J25 (Continuous-time Markov processes on general state spaces), 60J10. arXiv math.PR. Level 3: graduate.
 
-**Definition.** A process is Markov if, given its present value, its past and its future are conditionally independent. This condition is symmetric in past and future, unlike the one-sided form, in which the law of the future given the past depends only on the present.
+**Definition.** A process is Markov if, given its present value, its past and its future are conditionally independent. This condition is symmetric in past and future. The usual one-sided form says instead that the law of the future given the past depends only on the present.
 
 **Problem.** Let X be a Markov process for its natural information, the values seen so far, and fix T &gt; 0. Then X(T − t) for 0 ≤ t ≤ T is Markov, though its transition probabilities need not be constant over time.
 
@@ -2490,7 +2490,7 @@
 
 **Wikipedia:** [Markov property](https://en.wikipedia.org/wiki/Markov_property). It says: “from a time T&gt;0 has again the Markov property.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Coupling total variation bounds Markov chain error by failure to meet
 
@@ -2498,7 +2498,7 @@
 
 *True by definition.* MSC 60J27 (Continuous-time Markov processes on discrete state spaces), 60B10. arXiv math.PR. Level 3: graduate.
 
-**Definition.** A coupling of laws P and Q is a pair (X, Y) on one probability space with those separate laws. For laws on a countable set, the total variation distance is the least probability that X ≠ Y over all couplings, so the disagreement probability of any one coupling bounds it (our own).
+**Definition.** A coupling of laws P and Q is a pair (X, Y) on one probability space with those separate laws. For laws on a countable set, the total variation distance is the least probability that X ≠ Y over all couplings. So the disagreement probability of any one coupling bounds it (our own).
 
 **Problem.** Couple a continuous-time Markov chain on a countable set, started at a fixed state, with a stationary copy of law π that stays with it after they meet at time T. Then the first chain's total variation distance from π at time t is at most P(T &gt; t).
 
@@ -2508,7 +2508,7 @@
 
 **Paper or page:** [Convergence Rate Analysis of the Join-the-Shortest-Queue System](https://arxiv.org/abs/2503.15736v2). It says: “let T = inf {t &gt; 0: Xₜ = Yₜ} denote the first time that they meet. Then dTV(ℙₓᵗ, π) ≤ ℙ(T ≥ t).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tanaka's definition of local time exposes the decomposition of reflected Brownian motion
 
@@ -2516,7 +2516,7 @@
 
 *True by definition. Confidence: medium.* MSC 60J55 (Local time and additive functionals), 60J65. arXiv math.PR. Level 3: graduate.
 
-**Definition.** Tanaka local time at zero is what \|B\| has beyond its martingale part: L(t) = \|B(t)\| − ∫₀ᵗ sgn(B(s)) dB(s) for Brownian motion B started at zero. Here sgn is 1 on positive numbers and −1 on negative numbers, and we may take it to be zero at zero.
+**Definition.** Tanaka local time at zero is what \|B\| has beyond its martingale part, for Brownian motion B started at zero. That is, L(t) = \|B(t)\| − ∫₀ᵗ sgn(B(s)) dB(s). Here sgn is 1 on positive numbers and −1 on negative numbers, and we may take it to be zero at zero.
 
 **Problem.** For Brownian motion B started at zero, \|B\| is the sum of the martingale ∫₀ᵗ sgn(B(s)) dB(s) and the increasing process L(t). The process L can increase only when B is zero.
 
@@ -2542,7 +2542,7 @@
 
 **Wikipedia:** [Ornstein–Uhlenbeck process](https://en.wikipedia.org/wiki/Ornstein%E2%80%93Uhlenbeck_process). It says: “can be represented as a scaled, time-transformed Wiener process”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Brownian motion defined by covariance stays Brownian under time inversion
 
@@ -2550,7 +2550,7 @@
 
 *True by definition.* MSC 60J65 (Brownian motion), 60G15. arXiv math.PR. Level 3: graduate.
 
-**Definition.** Brownian motion is the centered Gaussian process with continuous paths and covariance min(s, t), so every finite linear combination of values is normal and the covariance fixes the law.
+**Definition.** Brownian motion is the centered Gaussian process with continuous paths and covariance min(s, t). Gaussian means that every finite linear combination of its values is normal, so the covariance fixes the law.
 
 **Problem.** Let W be Brownian motion, and set V(0) = 0 and V(t) = t·W(1/t) for t &gt; 0. Then V is Brownian motion.
 
@@ -2586,7 +2586,7 @@
 
 *True by definition. Confidence: medium.* MSC 60K05 (Renewal theory), 45E10. arXiv math.PR. Level 3: graduate.
 
-**Definition.** Take independent positive waiting times with common law F. The renewal measure U sums the laws of all arrival times, counting the start as an arrival, so it includes the unit mass δ₀ at time zero.
+**Definition.** Take independent positive waiting times with common law F. The renewal measure U sums the laws of all arrival times, counting the start as an arrival. So it includes the unit mass δ₀ at time zero.
 
 **Problem.** Then U − F ∗ U = δ₀, where convolution ∗ adds independent waiting times. For locally bounded measurable forcing g vanishing before zero, u = U ∗ g solves u = g + F ∗ u.
 
@@ -2594,7 +2594,7 @@
 
 **Wikipedia:** [Renewal theory](https://en.wikipedia.org/wiki/Renewal_theory). It says: “The renewal function satisfies a recursive integral equation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Iterated-integral signatures turn joining paths into multiplying in a tensor algebra
 
@@ -2602,7 +2602,7 @@
 
 *True by definition.* MSC 60L20 (Rough paths), 15A69. arXiv math.PR. Level 3: graduate.
 
-**Definition.** The signature of a continuous bounded-variation path x in ℝᵈ on \[s, t\] is the series of its iterated integrals in the completed tensor algebra: 1 at level zero, and at level k the integral of dx(t₁) ⊗ ⋯ ⊗ dx(tₖ) over s &lt; t₁ &lt; ⋯ &lt; tₖ &lt; t. At any time u between s and t, each ordered set of times splits into those before u and those after u.
+**Definition.** The signature of a continuous bounded-variation path x in ℝᵈ on \[s, t\] is the series of its iterated integrals. Level zero is 1, and level k integrates dx(t₁) ⊗ ⋯ ⊗ dx(tₖ) over s &lt; t₁ &lt; ⋯ &lt; tₖ &lt; t. It lies in the completed tensor algebra, the formal series of tensors of all levels over ℝᵈ.
 
 **Problem.** Chen's identity says that the signature of two joined paths is the tensor product of their signatures. So the signature is a homomorphism from the monoid of paths, under joining end to start, into the grouplike elements of the tensor algebra.
 
@@ -2621,9 +2621,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 60A05 (Axioms; other general questions in probability), 18M05, 60F20. arXiv math.PR, math.CT. Level 4: research.
 
-**Definition.** In a Markov category, a Kolmogorov product is an infinite product of the kind the Kolmogorov extension theorem builds: it has deterministic projections onto all finite subproducts, and every compatible family of finite marginals from any object determines a unique arrow into it. This limit property must still hold after tensoring the diagram and its limit with any object.
+**Definition.** A Markov category is a category whose arrows behave like Markov kernels, with a tensor product for joint systems. A Kolmogorov product in it is an infinite product with deterministic projections onto all finite subproducts. Every compatible family of finite marginals from any object must determine a unique arrow into it, also after tensoring with any object.
 
-**Problem.** Fritz and Rischel prove abstract versions of the zero-one laws of Kolmogorov and Hewitt–Savage in Markov categories with Kolmogorov products. The classical laws follow because Markov kernels on standard Borel spaces have countable Kolmogorov products.
+**Problem.** In Markov categories with Kolmogorov products, abstract versions of the zero-one laws of Kolmogorov and Hewitt–Savage hold. The classical laws follow because Markov kernels on standard Borel spaces have countable Kolmogorov products.
 
 **How the definition helps.** Zero-one laws speak about infinite sequences, and such a product lets them do so through finite marginals alone (our own). Fritz and Rischel prove the abstract laws from this structure. For Markov kernels on standard Borel spaces, the Kolmogorov extension theorem supplies countable Kolmogorov products, which gives the classical laws.
 
@@ -2639,7 +2639,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 60A05 (Axioms; other general questions in probability), 28A05, 18D15. arXiv cs.PL, math.PR. Level 4: research.
 
-**Definition.** A quasi-Borel space is a set X described by its random elements, a chosen family M of maps ℝ → X. M contains every constant map and is closed under precomposition by Borel maps ℝ → ℝ and under gluing its members along every countable Borel partition of ℝ.
+**Definition.** A quasi-Borel space is a set X described by its random elements, a chosen family M of maps ℝ → X. M contains every constant map and is closed under precomposition by Borel maps ℝ → ℝ. M is also closed under gluing its members along every countable Borel partition of ℝ.
 
 **Problem.** Quasi-Borel spaces form a cartesian closed category, so they have function spaces X → Y with measurable evaluation. They carry a probability monad that agrees with the Giry monad on standard Borel spaces.
 
@@ -2657,7 +2657,7 @@
 
 *True by definition.* MSC 60A10 (Probabilistic measure theory), 28A50, 18M35. arXiv math.PR, math.CT. Level 4: research.
 
-**Definition.** In the category of couplings, objects are standard Borel spaces with probability laws, and an arrow from (X, p) to (Y, q) is a joint law on X × Y with marginals p and q. Disintegration identifies such an arrow with a kernel taking p to q, unique up to p-almost sure equality.
+**Definition.** The category of couplings has standard Borel spaces with probability laws as objects. An arrow from (X, p) to (Y, q) is a coupling, a joint law on X × Y with marginals p and q. Disintegration identifies such an arrow with a kernel taking p to q, unique up to p-almost sure equality.
 
 **Problem.** Every measure-preserving Markov kernel k: (X, p) → (Y, q) has a Bayesian inverse k†: (Y, q) → (X, p), the conditional law of x given y, unique up to almost sure equality. Taking inverses is a dagger structure, an involution that reverses the direction of arrows.
 
@@ -2675,11 +2675,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 60B15 (Probability measures on groups or semigroups, Fourier transforms, factorization), 43A07. arXiv math.GR, math.PR. Level 4: research.
 
-**Definition.** For a random walk from the identity with step law μ, the return radius λ(G, μ) is limsup pₙ¹⁄ⁿ, where pₙ is the probability of being back at step n. Compare it with the image walk μ̄ on the abelianization Ḡ, the quotient by the commutator subgroup, which keeps the walk's drift.
+**Definition.** Let pₙ be the probability that a random walk on a group G with step law μ is back at its start at step n. The return radius λ(G, μ), usually called the spectral radius, is limsup pₙ¹⁄ⁿ. The abelianization Ḡ is the quotient of G by its commutator subgroup, and μ̄ is the image of μ on Ḡ.
 
-**Problem.** Let G be finitely generated and μ finitely supported, with support generating G as a semigroup; then G is amenable exactly when λ(G, μ) = λ(Ḡ, μ̄). For symmetric μ, λ(Ḡ, μ̄) = 1, which recovers Kesten's criterion λ(G, μ) = 1.
+**Problem.** Let G be finitely generated and μ finitely supported, with support generating G as a semigroup. Then λ(G, μ) = λ(Ḡ, μ̄) exactly when G is amenable, that is, has an invariant finitely additive probability measure on its subsets.
 
-**How the definition helps.** Drift alone lowers the return radius even on amenable groups, and comparison with the abelianization cancels that effect (our own). On ℤ, the walk stepping right with probability 2/3 has return radius 2√2/3 &lt; 1 (our own). The nonsymmetric Kesten criterion gives the equality test, and a symmetric walk on the amenable abelian quotient has radius one (our own).
+**How the definition helps.** Drift alone lowers the return radius even on amenable groups, and comparison with the abelianization cancels that effect (our own). On ℤ, the walk stepping right with probability 2/3 has return radius 2√2/3 &lt; 1 (our own). The nonsymmetric Kesten criterion gives the equality test (our own). For symmetric μ, the walk on the amenable abelian quotient has radius one, which recovers Kesten's criterion λ(G, μ) = 1 (our own).
 
 **Paper or page:** [A non-symmetric Kesten criterion and ratio limit theorem for random walks on amenable groups](https://arxiv.org/abs/2309.01766v1). It says: “G amenable ⇔ λ(G,μ) = λ(Ḡ,μ̄).”
 
@@ -2693,7 +2693,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 60E15 (Inequalities; stochastic orderings), 60G60. arXiv math.PR. Level 4: research.
 
-**Definition.** For a finite centered Gaussian vector X and fixed positive weights pⱼ, the mass is M(X) = ∑ⱼ pⱼ exp(Xⱼ − Var(Xⱼ)/2), with each term normalized to mean one. So the mean of M(X) is ∑ⱼ pⱼ, whatever the covariance.
+**Definition.** For a finite centered Gaussian vector X and fixed positive weights pⱼ, the mass is M(X) = ∑ⱼ pⱼ exp(Xⱼ − Var(Xⱼ)/2). Each term is normalized to mean one, so the mean of M(X) is ∑ⱼ pⱼ, whatever the covariance.
 
 **Problem.** Suppose X and Y have the same index set and Cov(Xᵢ,Xⱼ) ≤ Cov(Yᵢ,Yⱼ) for every pair. Then 𝔼\[F(M(X))\] ≤ 𝔼\[F(M(Y))\] for every twice continuously differentiable convex F with bounded first and second derivatives.
 
@@ -2711,7 +2711,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 60G09 (Exchangeability for stochastic processes), 18A05, 28A05. arXiv math.PR. Level 4: research.
 
-**Definition.** A Borel data structure gives each finite label set a standard Borel space of data, and each injection of label sets a measurable restriction map in the reverse direction, compatible with identities and composites. A family of laws is exchangeable if every restriction carries it to the law on the smaller label set.
+**Definition.** A Borel data structure gives each finite label set a standard Borel space of data. It gives each injection of label sets a measurable restriction map in the reverse direction, compatible with identities and composites. A family of laws is exchangeable if every restriction carries it to the law on the smaller label set.
 
 **Problem.** For a Borel data structure with exchangeable laws, the ergodic exchangeable laws, the extreme points that are not proper mixtures, form a measurable set. Every exchangeable law is a unique mixture of them.
 
@@ -2729,7 +2729,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 60G09 (Exchangeability for stochastic processes), 60A05, 18M05. arXiv math.PR, math.CT. Level 4: research.
 
-**Definition.** A probability measure on the sequence space Xᴺ is exchangeable if finite permutations of the coordinates leave it unchanged. The iid sampling map from P X, the space of probability measures on X, to Xᴺ sends p to the law of an independent sequence whose terms all have law p.
+**Definition.** A probability measure on the sequence space Xᴺ is exchangeable if finite permutations of the coordinates leave it unchanged. Let P X be the space of probability measures on X. The iid sampling map from P X to Xᴺ sends p to the law of an independent sequence whose terms all have law p.
 
 **Problem.** For standard Borel X, P X with the iid sampling map is the limit of the diagram of finite permutations of Xᴺ, in the category of Markov kernels. Equivalently, every exchangeable probability measure on Xᴺ is a unique mixture of iid measures.
 
@@ -2748,7 +2748,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 60J65, 60G44. arXiv math.PR. Level 4: research.
 
-**Definition.** Fix Brownian motion B, a target law ν, and a stopping time σ, the delay. A delayed Skorokhod embedding is a stopping time τ ≥ σ such that Bτ has law ν, so the previous stage's stopping time can serve as the delay.
+**Definition.** Fix Brownian motion B, a target law ν, and a stopping time σ, the delay. A delayed Skorokhod embedding is a stopping time τ ≥ σ such that Bτ has law ν. So the previous stage's stopping time can serve as the delay.
 
 **Problem.** Assume the Brownian starting law and target laws have finite second moments and increase in convex order. Then multi-marginal Root and Rost solutions, with randomization allowed for Rost, embed the targets at successive stopping times, and both admit optimal stopping representations.
 
@@ -2766,9 +2766,9 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 60G53 (Feller processes), 47D07, 60J35. arXiv math.PR, math.FA. Level 4: research.
 
-**Definition.** On a completely regular Hausdorff space E, take a weight ρ &gt; 0 with compact sublevel sets, and let Bρ(E) be the completion of C<sub>b</sub>(E) in the norm sup \|f\|/ρ. A generalized Feller semigroup is a family of positive bounded operators P(t) on Bρ(E) with P(0) = I and P(t + s) = P(t)P(s), whose norms stay bounded near zero. It is only required to converge pointwise: P(t)f(x) tends to f(x) as t decreases to zero, for every f and x.
+**Definition.** Let Bρ(E) complete the bounded continuous functions on a space E in the norm sup \|f\|/ρ, for a positive weight ρ with compact sublevel sets. A generalized Feller semigroup is a family of positive bounded operators P(t) on Bρ(E) with P(0) = I and P(t + s) = P(t)P(s). Their norms must stay bounded near zero, and P(t)f(x) must tend to f(x) as t decreases to zero, for every f and x.
 
-**Problem.** Every generalized Feller semigroup is strongly continuous. That is, P(t)f tends to f in the weighted norm as t tends to zero, for every f in Bρ(E).
+**Problem.** Every generalized Feller semigroup on a completely regular Hausdorff space E is strongly continuous. That is, P(t)f tends to f in the weighted norm as t tends to zero, for every f in Bρ(E).
 
 **How the definition helps.** The local norm bound and pointwise convergence give weak continuity at zero, by the weighted measure representation and dominated convergence (our own). For semigroups, weak continuity implies strong continuity (our own). Without pointwise continuity, on two points a, b the positive contractions P(0) = I and P(t)f ≡ f(a) for t &gt; 0 fail both (our own).
 
@@ -2788,7 +2788,7 @@
 
 **Problem.** For this notion of convergence, the Dyson, Airy and Bessel kernels are universal limits in the bulk, soft-edge and hard-edge scalings. This gives a short, unified derivation of the scaling limits for the Gaussian, Laguerre and Jacobi unitary ensembles.
 
-**How the definition helps.** Strong convergence of these spectral projections follows from convergence of the underlying differential operators, so one Sturm–Liouville argument replaces separate kernel asymptotics for each ensemble (our own reading). The idea comes from Borodin and Olshanski. The work is to check that the scaled differential operators converge and to pass this to their projections (our own reading).
+**How the definition helps.** Strong convergence of these spectral projections follows from convergence of the underlying differential operators, so one Sturm–Liouville argument replaces separate kernel asymptotics for each ensemble (our own reading). The work is to check that the scaled differential operators converge and to pass this to their projections (our own reading).
 
 **Paper or page:** [On the Scaling Limits of Determinantal Point Processes with Kernels Induced by Sturm-Liouville Operators](https://arxiv.org/abs/1104.0153v4). It says: “Instead of studying the convergence of the kernels as functions, the method directly addresses the strong convergence of the induced integral operators.”
 
@@ -2802,7 +2802,7 @@
 
 *True by definition. Confidence: medium.* MSC 60G60 (Random fields), 60G15, 81T40. arXiv math.PR, math-ph. Level 4: research.
 
-**Definition.** The zero-boundary Gaussian free field on a planar domain is the centered jointly Gaussian family indexed by the energy space, the completion of smooth compactly supported functions under the L² norm of the gradient. Its covariance is the Dirichlet inner product ∫∇f·∇g, so its law depends only on that inner product.
+**Definition.** The energy space of a planar domain is the completion of smooth compactly supported functions under the L² norm of the gradient. The zero-boundary Gaussian free field is the centered jointly Gaussian family indexed by the energy space. Its covariance is the Dirichlet inner product ∫∇f·∇g, so its law depends only on that inner product.
 
 **Problem.** Let φ be a conformal bijection between planar domains, so it preserves angles. It transports the zero-boundary Gaussian free field on one domain to the field on the other.
 
@@ -2865,7 +2865,7 @@
 
 **Problem.** For every continuous initial height on the circle, the Cole–Hopf solution of the KPZ equation exists for all time and has continuous paths.
 
-**How the definition helps.** The stochastic heat equation is linear, so it has a global solution, and by Mueller's theorem Z stays positive, so log Z exists for all time (our own). Formally, Itô's formula turns log Z into KPZ with an infinite constant subtracted, so the definition already contains the renormalisation (our own). Bertini and Giacomin used it to show that height functions of weakly asymmetric exclusion converge to KPZ (our own).
+**How the definition helps.** The stochastic heat equation is linear, so it has a global solution, and by Mueller's theorem Z stays positive, so log Z exists for all time (our own). Formally, Itô's formula turns log Z into KPZ with an infinite constant subtracted, so the definition already contains the renormalisation (our own).
 
 **Wikipedia:** [Kardar–Parisi–Zhang equation](https://en.wikipedia.org/wiki/Kardar%E2%80%93Parisi%E2%80%93Zhang_equation). It says: “ordinarily, tempered distributions have no square, but the divergence associated with the KPZ model can be mollified after applying the Hopf-Cole transformation.”
 
@@ -3027,7 +3027,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)), 60G40. arXiv math.PR. Level 4: research.
 
-**Definition.** For a chain started from α, a strong stationary time τ is a randomized stopping time at which the chain has reached π exactly: Xτ has law π, independently of τ. It is optimal if P(τ &gt; t) is as small as possible among all such times, for every t.
+**Definition.** For a Markov chain with stationary law π started from α, a strong stationary time τ is a randomized stopping time with two properties. The state Xτ has law π, and Xτ is independent of τ. It is optimal if P(τ &gt; t) is as small as possible among all such times, for every t.
 
 **Problem.** Let the chain be finite, irreducible and reversible with all eigenvalues positive, and fix a starting law α ≠ π. Conditioned on the optimal strong stationary time exceeding t, the law of the state at time t converges as t tends to infinity.
 
@@ -3045,7 +3045,7 @@
 
 *True by definition.* MSC 60J27 (Continuous-time Markov processes on discrete state spaces), 60J35. arXiv math.PR. Level 4: research.
 
-**Definition.** Fix a finite-state generator L, a strictly positive law π, and a symmetric mean M that is homogeneous of degree one on nonnegative numbers. The mean reversiblization averages each rate with its π-reversed rate: for x ≠ y the new rate is M(L(x,y), π(y)L(y,x)/π(x)), and each diagonal entry is minus the sum of the rest of its row.
+**Definition.** Fix a finite-state generator L, a strictly positive law π, and a symmetric mean M that is homogeneous of degree one on nonnegative numbers. The mean reversiblization averages each rate with its π-reversed rate: for x ≠ y the new rate is M(L(x,y), π(y)L(y,x)/π(x)). Each diagonal entry is minus the sum of the rest of its row.
 
 **Problem.** Every such mean reversiblization is π-reversible. That is, π(x) times the new rate from x to y equals π(y) times the new rate from y to x.
 
@@ -3063,9 +3063,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 60J46 (Dirichlet form methods in Markov processes), 60J05, 60J22. arXiv math.ST, stat.CO. Level 4: research.
 
-**Definition.** For a Markov operator P preserving π, let Q = P\*P on L²(π), where P\* is its adjoint. A weak Poincaré inequality bounds variance by energy up to a remainder of any size r &gt; 0: Varπ(f) ≤ α(r)⟨f,(I−Q)f⟩ + r(sup f − inf f)² for every bounded real f, with α(r) finite.
+**Definition.** For a Markov operator P preserving π, let Q = P\*P on L²(π), where P\* is its adjoint. A weak Poincaré inequality bounds variance by energy up to a remainder of any size r &gt; 0. It says Varπ(f) ≤ α(r)⟨f,(I−Q)f⟩ + r(sup f − inf f)² for every bounded real f, with α(r) finite.
 
-**Problem.** A weak Poincaré inequality for a reversible-type operator built from the chain gives explicit bounds on how fast the chain approaches equilibrium. The bounds can be slower than geometric, which covers cases such as pseudo-marginal methods.
+**Problem.** A weak Poincaré inequality for Q gives explicit bounds, in terms of α, on how fast the variance of Pⁿf tends to zero for bounded f. The bounds can be slower than geometric, which covers cases such as pseudo-marginal methods.
 
 **How the definition helps.** The energy ⟨f,(I−Q)f⟩ equals Varπ(f) − Varπ(Pf), the variance one step of P removes (our own). So the inequality bounds the variance of each iterate recursively, since applying P cannot increase oscillation (our own). Choosing r in that recursion gives rates governed by α, including rates slower than geometric (our own).
 
@@ -3081,7 +3081,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 60L20 (Rough paths), 60F10, 60H10. arXiv math.PR. Level 4: research.
 
-**Definition.** For 2 &lt; p &lt; 3, enhanced Brownian motion records each Brownian increment together with its second iterated Stratonovich integral. In its p-variation topology, level one converges in p-variation and level two in p/2-variation, and in this topology the solution map of the equation is continuous.
+**Definition.** For 2 &lt; p &lt; 3, enhanced Brownian motion records each Brownian increment together with its second iterated Stratonovich integral. In its p-variation topology, level one converges in p-variation and level two in p/2-variation.
 
 **Problem.** Take a Stratonovich equation on a finite interval with fixed initial value, smooth bounded coefficients with bounded derivatives, and Brownian noise scaled by √ε. Its solutions satisfy a large deviation principle with the Freidlin–Wentzell rate, the least energy ½∫\|ḣ\|² of an absolutely continuous driving path h from zero that produces the given path.
 
@@ -3100,7 +3100,7 @@
 
 *True by definition. Confidence: medium.* MSC 60L20 (Rough paths), 60H05. arXiv math.PR. Level 4: research.
 
-**Definition.** For p ≥ 1, a geometric p-rough path is a limit of the signatures of smooth paths, truncated after degree ⌊p⌋, where each level k from 1 to ⌊p⌋ converges in p/k-variation. So it is a limit of smooth data, for which ordinary calculus holds (our own explanation).
+**Definition.** The signature of a smooth path is the sequence of its iterated integrals, one level for each number of integrations. For p ≥ 1, a geometric p-rough path is a limit of signatures of smooth paths, truncated after level ⌊p⌋. Here each level k from 1 to ⌊p⌋ converges in p/k-variation.
 
 **Problem.** Let U and V be real solution coordinates driven by the same geometric rough path. Then d(UV) = U dV + V dU if the equations have smooth bounded coefficients with bounded derivatives.
 
@@ -3118,9 +3118,9 @@
 
 *Rules out counterexamples.* MSC 60L20 (Rough paths), 26A45. arXiv math.CA, math.PR. Level 4: research.
 
-**Definition.** A loop is tree-like if it factors as φ ∘ h, where φ is continuous and h is a continuous loop in a real tree, a space in which any two points are joined by a unique arc. Two paths based at zero are tree-like equivalent if the first followed by the translated reverse of the second is a tree-like loop.
+**Definition.** A real tree is a metric space in which any two points are joined by a unique arc. A loop is tree-like if it factors as φ ∘ h, where h is a continuous loop in a real tree and φ is continuous. Two paths from zero are tree-like equivalent if the first followed by the translated reverse of the second is a tree-like loop.
 
-**Problem.** Two continuous finite-variation paths in ℝᵈ based at zero have equal signatures exactly when they are tree-like equivalent. Thus signatures distinguish the equivalence classes.
+**Problem.** Two continuous finite-variation paths in ℝᵈ based at zero have equal signatures, meaning equal iterated integrals of every order, exactly when they are tree-like equivalent. Thus signatures distinguish the equivalence classes.
 
 **How the definition helps.** A tree-like loop only retraces its steps, so its signature is trivial, and signatures multiply when paths are joined, so equivalent paths have equal signatures (our own). A segment followed by its reverse shows that the signature is not one-to-one on plain paths (our own example). The hard converse, that equal signatures force tree-like equivalence, is the theorem of Hambly and Lyons.
 

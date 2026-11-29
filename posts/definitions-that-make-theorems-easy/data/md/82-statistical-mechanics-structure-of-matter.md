@@ -22,15 +22,15 @@
 
 *True by definition.* MSC 82B05 (Classical equilibrium statistical mechanics (general)), 80A05. arXiv cond-mat.stat-mech. Level 2: later undergraduate.
 
-**Definition.** For a finite list of energies Eᵢ and T &gt; 0, the Boltzmann probabilities pᵢ are proportional to exp(−Eᵢ/(kT)), with Boltzmann constant k. For any probability vector q, define F(q) = ∑ᵢ qᵢEᵢ + kT∑ᵢ qᵢ ln qᵢ, counting zero terms as zero. Its relative entropy with respect to p is ∑ᵢ qᵢ ln(qᵢ/pᵢ), with the same convention.
+**Definition.** For a finite list of energies Eᵢ and T &gt; 0, the Boltzmann probabilities pᵢ are proportional to exp(−Eᵢ/(kT)), with Boltzmann constant k. The free energy of a probability vector q is F(q) = ∑ᵢ qᵢEᵢ + kT∑ᵢ qᵢ ln qᵢ, counting zero terms as zero. Its relative entropy with respect to p is ∑ᵢ qᵢ ln(qᵢ/pᵢ), with the same convention.
 
-**Problem.** At positive temperature T, the Boltzmann distribution uniquely minimizes free energy over probability distributions on the given states.
+**Problem.** At temperature T &gt; 0, the Boltzmann probabilities p uniquely minimize the free energy F over all probability vectors on the given states.
 
 **How the definition helps.** Substituting the Boltzmann weights gives F(q) − F(p) = kT ∑ᵢ qᵢ ln(qᵢ/pᵢ), kT times the relative entropy (our own). Relative entropy is nonnegative and zero only when q = p, so p is the unique minimizer.
 
 **nLab:** [Boltzmann distribution](https://ncatlab.org/nlab/show/Boltzmann+distribution). It says: “which maximizes the entropy subject to the constraint that the expectation value of the energy is fixed.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Boson mode sums require lower chemical potential
 
@@ -38,17 +38,17 @@
 
 *Rules out counterexamples.* MSC 82B10 (Quantum equilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate.
 
-**Definition.** For finitely many ideal boson modes, a basis state gives each mode a nonnegative integer occupation n. At inverse temperature β and chemical potential μ, occupation n of a mode of energy ε has weight exp(−β(ε − μ)n). A state’s weight is the product over modes, so each mode contributes a geometric series with ratio exp(−β(ε − μ)).
+**Definition.** For finitely many ideal boson modes, a basis state gives each mode a nonnegative integer occupation n. Its grand canonical weight is the product over modes of exp(−β(ε − μ)n), for mode energy ε, inverse temperature β and chemical potential μ. The grand canonical law is the probability law proportional to these weights, which exists when their sum is finite.
 
 **Problem.** For finitely many ideal boson modes at positive temperature, the grand canonical law exists exactly when μ is below the lowest mode energy. Each mode then has a geometric occupation law.
 
-**How the definition helps.** The grand sum factors into one geometric series per mode, which converges exactly when μ &lt; ε, so that its ratio is below one (our own). At μ = ε every term is one, and above it the terms grow (our own). Normalizing each factor gives independent geometric occupation laws (our own).
+**How the definition helps.** The grand sum factors into one geometric series per mode, with ratio exp(−β(ε − μ)), which is below one exactly when μ &lt; ε (our own). At μ = ε every term is one, and above it the terms grow (our own). Normalizing each factor gives independent geometric occupation laws (our own).
 
 **nLab:** [Fock space](https://ncatlab.org/nlab/show/Fock+space). It says: “its Fock space is the space of quantum states of arbitrarily many such particles.”
 
 **Wikipedia:** [Bose–Einstein statistics](https://en.wikipedia.org/wiki/Bose%E2%80%93Einstein_statistics). It says: “the grand partition function for bosons can be considered a geometric series and may be evaluated as such”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Domain walls determine spins up to reversal
 
@@ -56,7 +56,7 @@
 
 *True by definition. Confidence: medium.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv cond-mat.stat-mech, math.PR. Level 2: later undergraduate.
 
-**Definition.** The domain walls of an Ising configuration, with spins plus or minus one, are the edges whose two endpoint spins differ. Crossing a wall flips the spin, so the walls record the spins up to a global flip.
+**Definition.** The domain walls of an Ising configuration, with spins plus or minus one on the vertices of a graph, are the edges whose two endpoint spins differ.
 
 **Problem.** On a finite connected graph with no fixed spins, an edge set is a set of domain walls exactly when it meets every cycle evenly. Each such set comes from exactly two spin configurations, which have equal probability at zero field.
 
@@ -100,7 +100,7 @@
 
 **Wikipedia:** [Ising model](https://en.wikipedia.org/wiki/Ising_model). It says: “Z(β) = Tr(Vᴸ) = λ₁ᴸ + λ₂ᴸ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Independent free energies add
 
@@ -108,7 +108,7 @@
 
 *True by definition.* MSC 82B30 (Statistical thermodynamics). arXiv cond-mat.stat-mech. Level 2: later undergraduate.
 
-**Definition.** At temperature T &gt; 0, the partition function Z sums exp(−E/(kT)) over states of energy E, with k Boltzmann’s constant. The Helmholtz free energy is −kT log Z, so a product of partition functions gives a sum of free energies.
+**Definition.** At temperature T &gt; 0, the partition function Z sums exp(−E/(kT)) over states of energy E, with k Boltzmann's constant. The Helmholtz free energy is −kT log Z.
 
 **Problem.** At a common temperature, the Helmholtz free energies of two independent finite systems add when their energies add.
 
@@ -118,7 +118,7 @@
 
 **Wikipedia:** [Partition function (statistical mechanics)](https://en.wikipedia.org/wiki/Partition_function_%28statistical_mechanics%29). It says: “the partition function of the entire system is the product of the individual partition functions”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Shared thresholds order percolation configurations
 
@@ -126,7 +126,7 @@
 
 *True by definition.* MSC 82B43 (Percolation). arXiv math.PR, cond-mat.stat-mech. Level 2: later undergraduate.
 
-**Definition.** Give each edge of a finite or countable graph an independent uniform number between zero and one. At level p, open the edges whose number is at most p. Since every level uses the same numbers, raising p only opens more edges.
+**Definition.** The standard coupling of bond percolation gives each edge of a finite or countable graph an independent uniform number between zero and one. At level p, the open edges are those whose number is at most p, so all levels use the same numbers.
 
 **Problem.** For independent bond percolation, the probability of any measurable increasing event, one that stays true when more edges open, is nondecreasing in p.
 
@@ -134,7 +134,7 @@
 
 **Wikipedia:** [Percolation theory](https://en.wikipedia.org/wiki/Percolation_theory). It says: “Since this probability is an increasing function of p (proof via coupling argument)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Random swaps give exclusion duality
 
@@ -142,9 +142,9 @@
 
 *True by definition. Confidence: medium.* MSC 82C22 (Interacting particle systems in time-dependent statistical mechanics). arXiv math.PR, cond-mat.stat-mech. Level 2: later undergraduate.
 
-**Definition.** On a finite graph, give each edge an independent Poisson clock of its fixed nonnegative rate, and swap the occupancies of its endpoints at each ring. The same swaps move labels attached to the sites, so each site at time t traces back to a unique starting site.
+**Definition.** The stirring construction of symmetric exclusion on a finite graph gives each edge an independent Poisson clock of a fixed nonnegative rate. At each ring of a clock, it swaps the occupancies of the two endpoints of that edge. The same swaps move labels attached to the sites, so each site at time t traces back to a unique starting site.
 
-**Problem.** The chance that all sites in a given set are occupied at time t equals a reverse test. Run exclusion from that set for time t and ask whether it ends inside the original occupied set.
+**Problem.** Start symmetric exclusion from an occupied set η and fix a set A of sites. The probability that all of A is occupied at time t equals the probability that exclusion started from A lies inside η at time t.
 
 **How the definition helps.** A set is fully occupied at time t exactly when its traced-back starting sites were all occupied (our own). Running the clock rings backward has the same law as running them forward, so the traced-back set is exclusion started from that set (our own). Swaps of unlike occupancies are exactly the particle jumps, so the swap process is exclusion (our own).
 
@@ -178,37 +178,17 @@
 
 *Rules out counterexamples.* MSC 82B05 (Classical equilibrium statistical mechanics (general)), 80A10. arXiv cond-mat.stat-mech. Level 3: graduate.
 
-**Definition.** Use the canonical distribution for a system in a heat bath. It assigns each state with energy E a weight proportional to exp(−E/(kT)), with k the Boltzmann constant. This fixes temperature T rather than the energy of each state.
+**Definition.** The canonical distribution describes a system in a heat bath at temperature T. It gives each state of energy E a probability proportional to exp(−E/(kT)), with k the Boltzmann constant.
 
-**Problem.** Take finitely many states with temperature-independent energies and T &gt; 0. The heat capacity d⟨E⟩/dT at fixed external parameters equals the energy variance over kT², so it is nonnegative.
+**Problem.** In the canonical distribution on finitely many states with temperature-independent energies, at T &gt; 0, the heat capacity d⟨E⟩/dT equals the energy variance over kT². So it is nonnegative.
 
-**How the definition helps.** Differentiating the exponential weights in T turns d⟨E⟩/dT into the energy variance over kT², which cannot be negative (our own). An isolated gravitating system, as in the quote, can heat up as it loses energy, so its heat capacity can be negative. Its weights are not canonical, since it has no heat bath.
+**How the definition helps.** Differentiating the exponential weights in T turns d⟨E⟩/dT into the energy variance over kT², which cannot be negative (our own). An isolated gravitating system can heat up as it loses energy, so its heat capacity can be negative. Its weights are not canonical, since it has no heat bath.
 
 **Wikipedia:** [Heat capacity](https://en.wikipedia.org/wiki/Heat_capacity). It says: “If the system loses energy, for example, by radiating energy into space, the average kinetic energy actually increases.”
 
 **Sources:**
 
 - [D. Lynden-Bell and R. M. Lynden-Bell, On the negative specific heat paradox](https://doi.org/10.1093/mnras/181.3.405)
-
-### Imaginary time implies thermal stationarity
-
-**Remember:** Correlations extend across an imaginary-time strip of width β.
-
-*True by definition.* MSC 82B10 (Quantum equilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech. Level 3: graduate.
-
-**Definition.** Let αₜ be the dynamics of a unital observable algebra and fix β &gt; 0. A state ω satisfies the thermal strip condition when each correlation t ↦ ω(Aαₜ(B)) extends to a bounded continuous function F on 0 ≤ Im z ≤ β, analytic inside. Its top edge must be F(t + iβ) = ω(αₜ(B)A), so with A the identity both edges carry ω(αₜ(B)).
-
-**Problem.** Every state satisfying this strip condition has time-independent expectations.
-
-**How the definition helps.** With A the identity the two edges match, so translated copies of F glue across their edges, analytically by Morera’s theorem (our own). The result is a bounded entire function, constant by Liouville’s theorem (our own).
-
-**nLab:** [KMS state](https://ncatlab.org/nlab/show/KMS+state). It says: “The final formulation of the KMS condition, now widely accepted, is due to Haag-Hugenholtz-Winnink 67.”
-
-**Wikipedia:** [KMS state](https://en.wikipedia.org/wiki/KMS_state). It says: “If the functions converge, then they have to be analytic within the strip they are defined over”
-
-**Sources:**
-
-- [Rudolf Haag, N. M. Hugenholtz and M. Winnink, On the equilibrium states in quantum statistical mechanics (1967)](https://doi.org/10.1007/BF01646342)
 
 ### Relative entropy measures free-energy gaps
 
@@ -224,7 +204,7 @@
 
 **nLab:** [relative entropy](https://ncatlab.org/nlab/show/relative+entropy). It says: “S(ρ/φ) := tr ρ(log ρ − log φ)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The thermal strip forces stationarity
 
@@ -232,7 +212,7 @@
 
 *True by definition. Confidence: medium.* MSC 82B10 (Quantum equilibrium statistical mechanics (general)). arXiv math-ph, cond-mat.stat-mech. Level 3: graduate.
 
-**Definition.** A Kubo–Martin–Schwinger state ω on a unital observable algebra, at inverse temperature β &gt; 0, gives each pair A, B a bounded continuous function F on 0 ≤ Im z ≤ β, analytic inside. Its edges are F(t) = ω(AB(t)) and F(t + iβ) = ω(B(t)A) for real t, where B(t) is B evolved in time.
+**Definition.** A Kubo–Martin–Schwinger state at inverse temperature β &gt; 0 is a state ω on a unital observable algebra with a time evolution. For each pair A, B it has a bounded continuous function F on the strip 0 ≤ Im z ≤ β, analytic inside. The edges of F are F(t) = ω(AB(t)) and F(t + iβ) = ω(B(t)A) for real t, where B(t) is B evolved in time.
 
 **Problem.** Every Kubo–Martin–Schwinger state at positive inverse temperature is invariant under real-time evolution.
 
@@ -252,7 +232,7 @@
 
 **Definition.** Take the full matrix algebra of a finite system with energy matrix H, and β &gt; 0. A state ω satisfies the Kubo–Martin–Schwinger condition when ω(A exp(−βH) B exp(βH)) = ω(BA) for all matrices A, B.
 
-**Problem.** On the full matrix algebra of a finite system, at β &gt; 0, the unique state satisfying this condition is the normalized exp(−βH).
+**Problem.** On the full matrix algebra of a finite system, at β &gt; 0, exactly one state satisfies the Kubo–Martin–Schwinger condition. It is the Gibbs state, with density matrix exp(−βH) divided by its trace.
 
 **How the definition helps.** Write ω(A) = tr(ρA). Then the condition for all A, B forces exp(βH)ρ to commute with every matrix, so it is scalar and ρ is the normalized exp(−βH) (our own). Stationarity alone is weaker: the uniform state for H with two distinct energies is stationary but weights both energies equally (our own).
 
@@ -270,11 +250,11 @@
 
 *True by definition.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv math-ph, math.PR. Level 3: graduate.
 
-**Definition.** On a finite graph with a finite spin space at each vertex, give each configuration probability proportional to a product of positive clique functions. A clique is a set of pairwise adjacent vertices, so no clique meets both of two groups that a vertex set separates.
+**Definition.** Let each vertex of a finite graph carry a spin from a finite set. A probability law on spin configurations factorizes over cliques if it is proportional to a product of positive clique functions. A clique is a set of pairwise adjacent vertices, and a clique function depends only on the spins in its clique.
 
-**Problem.** If deleting a set of vertices separates two groups, the groups are independent given the spins on that set.
+**Problem.** Let a law factorize over cliques, and let deleting a set S of vertices separate two groups of vertices. Then the spins of the two groups are independent given the spins on S.
 
-**How the definition helps.** Once the separating spins are fixed, no clique factor involves both sides, so the weight and its normalizing sum split into two factors (our own). The Hammersley–Clifford theorem does the work of deriving clique weights from local conditional independence (our own).
+**How the definition helps.** No clique meets both groups, since its vertices are pairwise adjacent and no edge joins the two sides. So once the separating spins are fixed, no clique factor involves both sides, and the weight and its normalizing sum split into two factors (our own). The Hammersley–Clifford theorem does the work of deriving clique weights from local conditional independence (our own).
 
 **Wikipedia:** [Hammersley–Clifford theorem](https://en.wikipedia.org/wiki/Hammersley%E2%80%93Clifford_theorem). It says: “If variables C and D are fixed, then the global Markov property requires that: A, B ⟂ E, F \| C, D”
 
@@ -288,11 +268,11 @@
 
 *True by definition.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv cond-mat.stat-mech, math.PR. Level 3: graduate.
 
-**Definition.** In the q-color Potts model on a finite graph (q ≥ 2), an edge of coupling K ≥ 0 weighs exp(K) when its colors agree, else one. Given the coloring, open each agreeing edge independently with probability 1 − exp(−K), and close the rest. Then every open cluster has one color (our own).
+**Definition.** In the q-color Potts model on a finite graph (q ≥ 2), an edge of coupling K ≥ 0 weighs exp(K) when its colors agree, else one. The cluster coupling, given the coloring, opens each agreeing edge independently with probability 1 − exp(−K) and closes the rest.
 
-**Problem.** With free boundary and no external field, the probability of equal colors at two vertices is 1/q plus (1 − 1/q) times their connection probability.
+**Problem.** With free boundary and no external field, two vertices have equal colors with probability 1/q + (1 − 1/q)c. Here c is the probability that a path of open edges connects them.
 
-**How the definition helps.** Given the open edges, all colorings constant on clusters have equal weight, since a closed edge contributes one and an open edge exp(K) − 1 (our own). So the clusters take independent uniform colors (our own). Two vertices agree surely when connected and with probability 1/q otherwise, which gives the formula (our own).
+**How the definition helps.** Open edges join equal colors, so every open cluster has one color (our own). Given the open edges, all colorings constant on clusters have equal weight, since a closed edge contributes one and an open edge exp(K) − 1 (our own). So the clusters take independent uniform colors (our own). Two vertices agree surely when connected and with probability 1/q otherwise, which gives the formula (our own).
 
 **Wikipedia:** [Potts model](https://en.wikipedia.org/wiki/Potts_model). It says: “two neighbouring FK clusters are colored independently.”
 
@@ -306,9 +286,9 @@
 
 *Rules out counterexamples.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 05C70. arXiv math-ph, cond-mat.stat-mech. Level 3: graduate.
 
-**Definition.** A Kasteleyn matrix of a finite connected bipartite plane graph has rows for black vertices and columns for white ones. Each entry is a nonnegative edge weight with a chosen sign, or zero at a missing edge. The sign product around each bounded face of length 2k, counting repeated edges, is (−1)ᵏ⁺¹, so all perfect matchings enter the determinant with one sign.
+**Definition.** A Kasteleyn matrix of a finite connected bipartite plane graph has rows for black vertices and columns for white ones. Each entry is a nonnegative edge weight with a chosen sign, or zero at a missing edge. The sign product around each bounded face of length 2k, counting repeated edges, is (−1)ᵏ⁺¹.
 
-**Problem.** Assume the graph is simple and has a perfect matching, a set of edges covering each vertex exactly once. The absolute determinant equals the sum over perfect matchings of the products of their edge weights.
+**Problem.** Assume the graph is simple and has a perfect matching, a set of edges covering each vertex exactly once. Then the absolute value of the determinant of a Kasteleyn matrix is the sum over perfect matchings of the products of their edge weights.
 
 **How the definition helps.** The face rule makes the determinant terms of all perfect matchings carry the same sign, so none cancel (our own). With unsigned unit weights on a square, the two matchings cancel to zero (our own). The work is to construct the signs and extend the face rule to cycles along which two matchings differ (our own).
 
@@ -335,7 +315,7 @@
 
 **Wikipedia:** [Gibbs measure](https://en.wikipedia.org/wiki/Gibbs_measure). It says: “The set of Gibbs measures on a system is always convex”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Gibbs measures turn a phase transition into non-uniqueness
 
@@ -345,7 +325,7 @@
 
 **Definition.** Fix an interaction, inverse temperature β and single-site reference measures. A Gibbs measure is a law whose conditional density in each finite region, for almost every exterior, is proportional to exp(−βE) against the reference product. Here E includes interactions with the exterior.
 
-**Problem.** For a fixed interaction and temperature, a phase transition in the Gibbs-measure sense means that several infinite-volume Gibbs measures exist. With fixed boundary conditions and a finite, positive partition function, a finite system has exactly one Gibbs measure.
+**Problem.** A finite system with fixed boundary conditions and a finite, positive partition function has exactly one Gibbs measure. So a phase transition, in the sense that several Gibbs measures exist for one interaction and temperature, can occur only in infinite volume.
 
 **How the definition helps.** The definition fixes only conditional laws in finite windows, so several infinite-volume laws can meet the same rules (our own). In finite volume with fixed boundary, the rule is the whole density, so normalization fixes it (our own). Proving coexistence in a given model needs a separate argument (our own).
 
@@ -380,11 +360,11 @@
 
 *True by definition. Confidence: medium.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv math-ph, cond-mat.stat-mech. Level 3: graduate.
 
-**Definition.** Build the partition sum by adding binary sites one at a time, starting from one, so that an empty new site keeps each old weight. The effective activity of a step is the occupied sum over the empty sum, and each step multiplies the partition sum by one plus it.
+**Definition.** Build the partition sum by adding binary sites one at a time, starting from one, so that an empty new site keeps each old weight. The effective activity of a step is the ratio of the sum over configurations with the new site occupied to the sum with it empty.
 
-**Problem.** If each successive denominator is nonzero, the partition sum is the product of one plus the effective activity at each step. In particular, bounds strictly below one on the moduli of those activities keep the sum from vanishing.
+**Problem.** If the empty sum at each step is nonzero, the partition sum is the product, over the steps, of one plus the effective activity. In particular, bounds strictly below one on the moduli of those activities keep the partition sum from vanishing.
 
-**How the definition helps.** Each step multiplies the partition sum by one plus its effective activity, and the product telescopes (our own). Activities of modulus below one make each factor nonzero (our own). Starting from the model’s site weights, the work is to control the effective activities on smaller sets (our own).
+**How the definition helps.** After a step the partition sum is the empty sum plus the occupied sum, which is the old sum times one plus the effective activity (our own). Multiplying over the steps gives the product (our own). Activities of modulus below one make each factor nonzero (our own). Starting from the model's site weights, the work is to control the effective activities on smaller sets (our own).
 
 **Paper or page:** [A Multi-Body Dobrushin-Sokal Criterion -- Part I](https://arxiv.org/abs/2508.12078v1). It says: “Suppose that Z(Λ) ≠ 0”
 
@@ -398,11 +378,11 @@
 
 *True by definition.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 60K35. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate.
 
-**Definition.** In a finite ferromagnetic Ising model, which favors equal neighbors, fix the boundary spins to +1 for one law and to −1 for the other. An ordered coupling draws both configurations together with these laws so that the plus spin is at least the minus spin at every site. So the two spins at a site differ exactly when the plus one is +1 and the minus one is −1 (our own).
+**Definition.** A ferromagnetic Ising model favors equal neighbors. On a finite graph, its plus law fixes the boundary spins to +1 and its minus law fixes them to −1. An ordered coupling draws one configuration from each law together, so that the plus spin is at least the minus spin at every site.
 
 **Problem.** Total variation distance is the largest probability difference over events. Between the two laws, the distance on a set of sites is at most the sum of the single-site distances.
 
-**How the definition helps.** With ordered spins, disagreement at a site has probability equal to the single-site distance (our own). An event on the set can differ between the two configurations only if some site disagrees, so a union bound gives the sum (our own). The ordered coupling exists by the ordering theorem for ferromagnetic spins (our own).
+**How the definition helps.** With ordered spins, the two spins at a site differ exactly when the plus spin is +1 and the minus spin is −1 (our own). So disagreement at a site has probability equal to the single-site distance (our own). An event on the set can differ between the two configurations only if some site disagrees, so a union bound gives the sum (our own). The ordered coupling exists by the ordering theorem for ferromagnetic spins (our own).
 
 **Paper or page:** [Fast relaxation of the random field Ising dynamics](https://arxiv.org/abs/2311.06171v2). It says: “Consider two subsets of vertices Δ ⊂ Δ′ ⊆ V”
 
@@ -452,11 +432,11 @@
 
 *True by definition.* MSC 82B21 (Continuum models (systems of particles, etc.) arising in equilibrium statistical mechanics). arXiv cond-mat.stat-mech, math-ph. Level 3: graduate.
 
-**Definition.** Take a classical gas in finite volume with pair energies, and give a pair with energy u the Mayer weight f = exp(−βu) − 1, where β is inverse temperature. Each pair’s Boltzmann factor is then 1 + f, so expanding the product sums over graphs weighted by the product of f over their edges (our own).
+**Definition.** Take a classical gas in finite volume whose energy is a sum of pair energies. The Mayer weight of a pair with energy u is f = exp(−βu) − 1, with β the inverse temperature. A Mayer graph joins some pairs of particles by edges, and its weight is the product of f over its edges.
 
-**Problem.** Assume all graph integrals at each fixed particle count exist. In the formal series for the logarithm of the grand partition function, only connected graphs contribute.
+**Problem.** Assume all graph integrals at each fixed particle count exist. In the formal series for the logarithm of the grand partition function, only connected Mayer graphs contribute.
 
-**How the definition helps.** Each graph splits uniquely into connected components, so the grand partition function sums over sets of connected clusters (our own). With the factorial for labeled particles, a sum over sets of clusters is the exponential of the sum over single clusters (our own). The argument is formal, and convergence at nonzero activity needs a separate estimate (our own).
+**How the definition helps.** Each pair has Boltzmann factor 1 + f, so the product over pairs expands into the sum of all Mayer graph weights (our own). Each graph splits uniquely into connected components, so the grand partition function sums over sets of connected clusters (our own). With the factorial for labeled particles, a sum over sets of clusters is the exponential of the sum over single clusters (our own). The argument is formal, and convergence at nonzero activity needs a separate estimate (our own).
 
 **Wikipedia:** [Cluster expansion](https://en.wikipedia.org/wiki/Cluster_expansion). It says: “Next, define the Mayer function fᵢⱼ by exp\[−βu₂(rᵢⱼ)\] = 1 + fᵢⱼ.”
 
@@ -472,11 +452,11 @@
 
 *True by definition.* MSC 82B23 (Exactly solvable models; Bethe ansatz). arXiv cond-mat.stat-mech, math-ph. Level 3: graduate.
 
-**Definition.** For the zero-field square-lattice Ising model with the same positive coupling K (coupling times inverse temperature) in both directions, the dual coupling K\* satisfies exp(−2K\*) = tanh K. It swaps high and low temperature: the polygon expansion at K has the same weights as the expansion in opposite-spin boundaries at K\* (our own).
+**Definition.** In the zero-field square-lattice Ising model, both directions have the same coupling K &gt; 0, the interaction strength times inverse temperature. The dual coupling K\* is the positive number with exp(−2K\*) = tanh K. Large K gives small K\*, so duality swaps low and high temperature.
 
 **Problem.** Suppose the free energy has exactly one singularity at a positive real coupling. That coupling satisfies sinh(2K) = 1.
 
-**How the definition helps.** Singularities of the free energy come in pairs K and K\*, so a unique positive singularity must satisfy K = K\*. Then exp(−2K) = tanh K, which is equivalent to sinh(2K) = 1. The hard step relates the infinite-volume free energies at K and K\* through the two expansions (our own).
+**How the definition helps.** The high-temperature expansion at K has the same weights as the low-temperature expansion at K\*, so the two free energies differ by an analytic term (our own). Singularities therefore come in pairs K and K\*, so a unique positive singularity must satisfy K = K\*. Then exp(−2K) = tanh K, which is equivalent to sinh(2K) = 1. The hard step carries the relation between the two expansions to the infinite-volume free energies (our own).
 
 **Wikipedia:** [Kramers–Wannier duality](https://en.wikipedia.org/wiki/Kramers%E2%80%93Wannier_duality). It says: “in the case of there being a unique critical point, it would be located at K = K\*”
 
@@ -490,9 +470,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 82B26 (Phase transitions (general) in equilibrium statistical mechanics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate.
 
-**Definition.** A phase transition is a point where the free energy is not analytic, meaning not locally a convergent power series, in a thermodynamic variable such as temperature.
+**Definition.** A phase transition is a point where the free energy is not analytic in a thermodynamic variable such as temperature. Not analytic means not locally equal to a convergent power series.
 
-**Problem.** For a finite system with finitely many states and fixed finite energies, the free energy is analytic at every positive temperature. A transition in this class requires a thermodynamic limit.
+**Problem.** For a finite system with finitely many states and fixed finite energies, the free energy is analytic at every positive temperature. So a phase transition in this class needs a thermodynamic limit, the limit of infinitely many particles.
 
 **How the definition helps.** A finite sum of positive analytic Boltzmann weights is positive and analytic at positive temperature (our own). Its logarithm times minus the thermal energy is then analytic, so no transition can occur (our own).
 
@@ -526,7 +506,7 @@
 
 *Rules out counterexamples.* MSC 82B43 (Percolation), 60K35. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate.
 
-**Definition.** Two increasing events, events that stay true when more edges open, occur disjointly if two disjoint sets of open edges certify them, each set forcing its own event.
+**Definition.** An increasing event is one that stays true when more edges open. Two increasing events occur disjointly if two disjoint sets of open edges certify them, each set forcing its own event.
 
 **Problem.** Open the edges of a finite graph independently. The probability that two increasing events occur disjointly is at most the product of their probabilities.
 
@@ -544,11 +524,11 @@
 
 *True by definition.* MSC 82C05 (Classical dynamic and nonequilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech, math-ph. Level 3: graduate.
 
-**Definition.** Drive a thermally isolated classical system by changing its Hamiltonian, and let the work W along a trajectory be its final energy minus its initial energy. The statistic exp(−βW), with β the inverse temperature, cancels the initial Boltzmann weight and leaves the weight of the final energy (our own).
+**Definition.** Drive a thermally isolated classical system by changing its Hamiltonian. The work W along a trajectory is its final energy minus its initial energy. The exponential work is exp(−βW), where β is the inverse temperature.
 
-**Problem.** Start from the density proportional to exp(−βH) for the initial Hamiltonian H, with both equilibrium weight integrals finite. Assume the evolution maps the initial phase space bijectively onto the final one; then the mean of exp(−βW) is the final weight integral over the initial one.
+**Problem.** Assume the evolution maps the initial phase space bijectively onto the final one, and exp(−βH) has a finite integral for both Hamiltonians H. Under the initial density, proportional to exp(−βH) for the initial H, the mean of exp(−βW) is the final integral divided by the initial one.
 
-**How the definition helps.** Multiplying the initial density by exp(−βW) leaves the final equilibrium weight at the final point (our own). Liouville’s theorem says Hamiltonian flow preserves phase-space volume, so changing to final coordinates gives the final weight integral (our own).
+**How the definition helps.** Multiplying the initial density by exp(−βW) leaves the final Boltzmann weight at the final point, divided by the initial integral (our own). Liouville’s theorem says Hamiltonian flow preserves phase-space volume, so changing to final coordinates gives the final integral (our own).
 
 **Wikipedia:** [Jarzynski equality](https://en.wikipedia.org/wiki/Jarzynski_equality). It says: “The final state does not need to be in equilibrium.”
 
@@ -562,11 +542,11 @@
 
 *Rules out counterexamples.* MSC 82C05 (Classical dynamic and nonequilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech. Level 3: graduate.
 
-**Definition.** A stationary state is in detailed balance if every pair of states exchanges probability at equal rates in both directions, so no net current flows along any edge. Stationarity alone only balances the total inflow and outflow at each state.
+**Definition.** A stationary state of a Markov chain is in detailed balance if every pair of states exchanges probability at equal rates in both directions. Stationarity alone only balances the total inflow and outflow at each state.
 
-**Problem.** In a finite continuous-time Markov chain, assume positive stationary probabilities and positive rates in both directions on every allowed edge. Then entropy production vanishes exactly at detailed balance.
+**Problem.** In a finite continuous-time Markov chain, assume positive stationary probabilities and positive rates in both directions on every allowed edge. The entropy production, which sums (a − b)ln(a/b) over edges with opposite stationary flows a and b, vanishes exactly at detailed balance.
 
-**How the definition helps.** Entropy production sums (a − b)ln(a/b) over edges, where a and b are the two stationary flows along an edge (our own). Each term is nonnegative and vanishes exactly when a = b, so the sum vanishes exactly at detailed balance (our own). A three-state ring with clockwise rate two and counterclockwise rate one is stationary under the uniform law yet carries a current (our own).
+**How the definition helps.** Each term is nonnegative and vanishes exactly when a = b, so the sum vanishes exactly at detailed balance (our own). A three-state ring with clockwise rate two and counterclockwise rate one is stationary under the uniform law yet carries a current (our own).
 
 **Paper or page:** [Entropy production rate and time-reversibility for general jump diffusions on ℝⁿ](https://arxiv.org/abs/2506.13135v2). It says: “The entropy production rate vanishes at the stationary measure”
 
@@ -581,15 +561,15 @@
 
 *True by definition. Confidence: medium.* MSC 82C20 (Dynamic lattice systems (kinetic Ising, etc.) and systems on graphs in time-dependent statistical mechanics), 82M31. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate.
 
-**Definition.** A heat-bath step at one site of a finite spin system with law μ redraws that spin from its μ-conditional law given all the other spins. Its operator therefore replaces each function by its conditional expectation given the other spins.
+**Definition.** For a finite spin system with law μ, a heat-bath step at one site redraws that spin from its conditional law given the other spins. The heat-bath operator replaces each function by its conditional expectation given the other spins.
 
-**Problem.** On square-integrable functions of the whole configuration, this operator projects orthogonally onto the functions of the other spins.
+**Problem.** On square-integrable functions of the whole configuration, the heat-bath operator projects orthogonally onto the functions of the other spins.
 
 **How the definition helps.** Conditional expectation onto the functions of the other spins is an orthogonal projection on square-integrable functions (our own). Averaging twice changes nothing, and the residual has conditional mean zero, so it is orthogonal to every function of the other spins (our own).
 
 **Wikipedia:** [Gibbs sampling](https://en.wikipedia.org/wiki/Gibbs_sampling). It says: “The Gibbs sampling algorithm generates an instance from the distribution of each variable in turn, conditional on the current values of the other variables.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Insertion energies make particle births reversible
 
@@ -597,11 +577,11 @@
 
 *True by definition.* MSC 82C22 (Interacting particle systems in time-dependent statistical mechanics). arXiv math.PR, cond-mat.stat-mech. Level 3: graduate.
 
-**Definition.** Fix exterior particles around a bounded region and an activity z. The Gibbs density of n particles is proportional to zⁿexp(−E)/n!, with E the energy in thermal units, including exterior interactions. The dynamics removes each particle at rate one and adds one at x at rate density z exp(−ΔE), where ΔE is the energy cost of adding it.
+**Definition.** Fix exterior particles around a bounded region and an activity z. The Gibbs density of n particles is proportional to zⁿexp(−E)/n!, with E the energy in thermal units, including exterior interactions. The birth-and-death dynamics removes each particle at rate one and adds one at x at rate density z exp(−ΔE), with ΔE the energy cost.
 
-**Problem.** Assume an allowed exterior, finite nonnegative activity and a uniform lower bound on the energy change from adding a particle. Then the process is reversible under the Gibbs law: its stationary trajectories have the same law backward in time.
+**Problem.** Assume an allowed exterior, finite nonnegative activity and a uniform lower bound on the energy change from adding a particle. Then the birth-and-death dynamics is reversible under the Gibbs law: its stationary trajectories have the same law backward in time.
 
-**How the definition helps.** The birth rate z exp(−ΔE) is the ratio of the Gibbs weights after and before the birth, so each birth flow equals the reverse removal flow (our own). Summing over which particle is removed cancels the extra factor from the factorial (our own). The energy bound keeps the total birth rate finite (our own).
+**How the definition helps.** The birth rate z exp(−ΔE) is the ratio of the Gibbs weights after and before the birth (our own). So each birth flow equals the reverse removal flow (our own). Summing over which particle is removed cancels the extra factor from the factorial (our own). The energy bound keeps the total birth rate finite (our own).
 
 **Paper or page:** [Uniqueness of locally stable Gibbs point processes via spatial birth-death dynamics](https://arxiv.org/abs/2407.01321v1). It says: “The Markov transition family associated to K₍Λ∣ξ₎ is reversible with respect to μ₍Λ∣ξ₎.”
 
@@ -633,7 +613,7 @@
 
 *True by definition.* MSC 82C31 (Stochastic methods (Fokker-Planck, Langevin, etc.) applied to problems in time-dependent statistical mechanics), 82C35. arXiv math-ph, cond-mat.stat-mech. Level 3: graduate.
 
-**Definition.** On a finite state space with energies E and inverse temperature β, each jump rate is a symmetric base rate s(x,y) = s(y,x) ≥ 0 times exp(−βΔE/2). Here ΔE is the destination energy minus the starting energy, so the energy cost is split evenly between the two directions (our own).
+**Definition.** Take a finite state space with energies E and inverse temperature β. Jump rates with a symmetric weight s have rate s(x,y)exp(−βΔE/2) from x to y, where s(x,y) = s(y,x) ≥ 0. Here ΔE = E(y) − E(x), so the energy difference is split evenly between the two directions (our own).
 
 **Problem.** Start the jump process with probabilities proportional to exp(−βE). Its law then stays the same when time runs backward.
 
@@ -651,7 +631,7 @@
 
 *True by definition.* MSC 82C35 (Irreversible thermodynamics, including Onsager-Machlup theory). arXiv cond-mat.stat-mech, math-ph. Level 3: graduate.
 
-**Definition.** Path entropy production is S = ln(dP/dQ), the log density of the forward path law P relative to the law Q of reversed paths in the reverse experiment. It requires P and Q to have the same null events.
+**Definition.** Let P be the law of forward paths and Q the law of reversed paths from the reverse experiment. Path entropy production is S = ln(dP/dQ), the log density of P relative to Q. It requires P and Q to have the same null events.
 
 **Problem.** The forward expectation of exp(−S) is one. The forward weight of paths with S = s is exp(s) times their weight under Q.
 
@@ -671,7 +651,7 @@
 
 **Definition.** Molecular chaos assumes that two particles about to collide are independent: their joint velocity density is the product of their one-particle velocity densities.
 
-**Problem.** For a smooth positive solution of the spatially homogeneous Boltzmann equation with an elastic, reversal-invariant collision kernel, finite entropy and enough integrability, H cannot increase. Here H is the integral of the velocity density times its logarithm.
+**Problem.** The spatially homogeneous Boltzmann equation evolves a gas’s velocity density under molecular chaos, and H is the integral of that density times its logarithm. For a smooth positive solution with an elastic, reversal-invariant collision kernel, finite H and enough integrability, H cannot increase.
 
 **How the definition helps.** With the product assumption, collision symmetry pairs the gain and loss terms in the derivative of H (our own). With x and y the density products before and after collision, that derivative integrates −(x − y)(ln x − ln y) ≤ 0 against nonnegative weights (our own). Time reversal makes correlated outgoing partners incoming, which violates molecular chaos (our own).
 
@@ -723,9 +703,9 @@
 
 *True by definition.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 82B26. arXiv cond-mat.stat-mech, math.PR. Level 4: research.
 
-**Definition.** Take n spins sᵢ ∈ {−1,1} with coupling a &gt; 0 and fixed site fields hᵢ. Add one real field y with joint density proportional to exp(−ny²/(2a) + ∑ᵢ(hᵢ + y)sᵢ) (our own). Each spin then feels only its own field hᵢ plus the shared field y (our own).
+**Definition.** Take n spins sᵢ ∈ {−1,1} with mean-field coupling a &gt; 0, where every pair interacts equally, and fixed site fields hᵢ. The shared field is one extra real variable y with joint density proportional to exp(−ny²/(2a) + ∑ᵢ(hᵢ + y)sᵢ) (our own). Each spin then feels only its own field hᵢ plus the shared field y (our own).
 
-**Problem.** Given the extra field and fixed site fields, all spins are independent. At fixed positive inverse temperature, concentration of the extra field at one value gives the corresponding product limit for any fixed set of spins.
+**Problem.** Given the shared field y, all spins are independent. If y concentrates at y₀ as n grows, any fixed set of spins tends in law to independent spins with fields hᵢ + y₀.
 
 **How the definition helps.** Fixing y makes the weight a product of one-spin factors, and integrating y out recovers the mean-field interaction exactly (our own). Each one-spin probability is continuous in y, so concentration of y gives the product limit (our own). The hard step in the cited model is proving that concentration for almost every choice of site fields (our own).
 
@@ -741,7 +721,7 @@
 
 *Rules out counterexamples.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv math.PR, cond-mat.stat-mech. Level 4: research.
 
-**Definition.** A law on a finite-spin lattice is quasilocal if each finite-region event has a version of its conditional probability that is continuous in the exterior configuration. That is, for every ε &gt; 0, two exteriors that agree on a large enough finite neighborhood give probabilities within ε.
+**Definition.** A law on a finite-spin lattice is quasilocal if each finite-region event has a version of its conditional probability continuous in the exterior configuration. That is, for every ε &gt; 0, two exteriors that agree on a large enough finite neighborhood give probabilities within ε.
 
 **Problem.** Take the cited square-lattice Ising model, with nearest-neighbor coupling on one axis and power-law coupling of exponent 1 &lt; α ≤ 2 on the other. In its plus state at sufficiently low temperature, keeping only the sites with both coordinates even destroys quasilocality.
 
@@ -759,9 +739,9 @@
 
 *Rules out counterexamples.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv math-ph, math.PR. Level 4: research.
 
-**Definition.** For positive edge weights Q on a tree, a boundary law is a family of positive messages u<sub>xy</sub>, one per directed edge, with u<sub>xy</sub>(i) = c<sub>xy</sub> ∏<sub>z∼x,z≠y</sub> b<sub>zx</sub>(i). Here b<sub>zx</sub>(i) = ∑ⱼ Q<sub>xz</sub>(i,j)u<sub>zx</sub>(j), and c<sub>xy</sub> &gt; 0 does not depend on the height i. It is normalizable if ∑ᵢ ∏<sub>z∼x</sub> b<sub>zx</sub>(i) is finite at every vertex x, so the incoming messages give a probability distribution there (our own).
+**Definition.** On a tree with positive edge weights Q, each directed edge xy carries a message u<sub>xy</sub>, a positive function of integer heights. The messages form a boundary law if u<sub>xy</sub>(i) = c<sub>xy</sub> ∏<sub>z∼x,z≠y</sub> b<sub>zx</sub>(i), with constants c<sub>xy</sub> &gt; 0 and b<sub>zx</sub>(i) = ∑ⱼ Q<sub>xz</sub>(i,j)u<sub>zx</sub>(j). The boundary law is normalizable if ∑ᵢ ∏<sub>z∼x</sub> b<sub>zx</sub>(i) is finite at every vertex x, so the incoming messages give a probability distribution there (our own).
 
-**Problem.** A normalizable boundary law defines a unique tree-indexed Markov chain among the Gibbs measures. For positive summable edge weights depending only on height differences, a constant boundary law solves the recursion yet gives no probability distribution at a vertex.
+**Problem.** A normalizable boundary law defines a unique tree-indexed Markov chain among the Gibbs measures, the laws whose conditional probabilities in finite regions come from Q. For positive summable edge weights depending only on height differences, a constant boundary law solves the recursion yet gives no probability distribution at a vertex.
 
 **How the definition helps.** The finite single-site sum is what turns the incoming messages into probabilities at a vertex. A constant message gives every integer height the same positive weight, so that sum diverges (our own). Once the sum is finite, the boundary-law theorem builds the Markov chain (our own).
 
@@ -777,7 +757,7 @@
 
 *True by definition.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv cond-mat.stat-mech, math.PR. Level 4: research.
 
-**Definition.** A current puts a nonnegative integer on each edge of a finite graph, read as that many copies of the edge. Each copy is colored red or blue, and the sources of a color are the vertices that meet an odd number of copy ends of that color.
+**Definition.** A current puts a nonnegative integer on each edge of a finite graph, read as that many copies of the edge. Each copy is colored red or blue. The sources of a color are the vertices that meet an odd number of copy ends of that color.
 
 **Problem.** Fix the copies and distinct vertices x and y joined by a path of copies. Equally many colorings have source sets (A, {x,y}) as (A △ {x,y}, ∅), where △ denotes symmetric difference.
 
@@ -795,7 +775,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 60K35, 37D35. arXiv math.PR, cond-mat.stat-mech. Level 4: research.
 
-**Definition.** A regular g-measure is a stationary process on finitely many symbols whose next symbol, given the whole past, has strictly positive probabilities that depend continuously on the past. Continuity means that long enough agreement on the recent past makes these probabilities close. The Schonmann projection restricts the plus phase of the zero-field square-lattice nearest-neighbor ferromagnetic Ising model to one lattice line.
+**Definition.** A regular g-measure is a stationary process on finitely many symbols whose next symbol has strictly positive probabilities that depend continuously on the whole past. Continuity means that long enough agreement on the recent past makes these probabilities close. The Schonmann projection restricts the plus phase of the zero-field square-lattice nearest-neighbor ferromagnetic Ising model to one lattice line.
 
 **Problem.** At sufficiently low temperature, the Schonmann projection is a regular g-measure. At low temperature it is also non-Gibbsian, because its conditional probabilities given both sides are discontinuous.
 
@@ -831,11 +811,11 @@
 
 *True by definition. Confidence: medium.* MSC 82B23 (Exactly solvable models; Bethe ansatz). arXiv math-ph, cond-mat.stat-mech. Level 4: research.
 
-**Definition.** A periodic six-vertex transfer matrix is the trace, over the horizontal arrow space, of the ordered product of a row’s vertex weights L<sub>aj</sub> or M<sub>bj</sub> at columns j. An invertible crossing operator R on the two horizontal spaces a and b satisfies the local swapping rule if R L<sub>aj</sub> M<sub>bj</sub> = M<sub>bj</sub> L<sub>aj</sub> R at every column (our own). So R slides past one column while swapping the two rows’ weights (our own).
+**Definition.** A periodic six-vertex transfer matrix is the trace, over the horizontal arrow space, of the ordered product of one row’s vertex weights. Write L<sub>aj</sub> and M<sub>bj</sub> for the weights of two rows at column j, with horizontal spaces a and b. An invertible crossing operator R on these spaces satisfies the local swapping rule if R L<sub>aj</sub> M<sub>bj</sub> = M<sub>bj</sub> L<sub>aj</sub> R at every column (our own).
 
-**Problem.** Periodic six-vertex row transfer matrices commute if an invertible crossing operator satisfies the local swapping relation with the row weights.
+**Problem.** Two periodic six-vertex transfer matrices commute if an invertible crossing operator satisfies the local swapping rule with their vertex weights.
 
-**How the definition helps.** Slide R across the row one column at a time, then take the trace around both closed rows, where cyclicity cancels R against its inverse (our own). This replaces multiplying large matrices with checking one local identity (our own).
+**How the definition helps.** The rule lets R slide past one column while swapping the two rows’ weights (our own). Slide R across the row one column at a time, then take the trace around both closed rows, where cyclicity cancels R against its inverse (our own). This replaces multiplying large matrices with checking one local identity (our own).
 
 **Paper or page:** [Switch Operators for the Six-Vertex Model](https://arxiv.org/abs/2302.08089v3). It says: “Consider a six-vertex model and attach a cross vertex. Then the following relationship between partition functions holds.”
 
@@ -849,7 +829,7 @@
 
 *True by definition.* MSC 82C05 (Classical dynamic and nonequilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech. Level 4: research.
 
-**Definition.** Path entropy production, in units of Boltzmann’s constant, is ln(p(x)/p(xᴿ)), where p(x) is the density of a finite chain trajectory x and xᴿ is its time reversal. It is defined where both densities are positive, and reversing the path negates it (our own).
+**Definition.** In units of Boltzmann’s constant, the path entropy production of a finite chain trajectory x is ln(p(x)/p(xᴿ)). Here p is the path density and xᴿ is the time reversal of x. It is defined where both densities are positive, and reversing the path negates it (our own).
 
 **Problem.** For the paper’s centered, stable Gaussian Markov chains, the entropy produced per step has a rate function I. It describes exponential decay of probabilities as the path length grows and satisfies I(−w) = I(w) + w.
 
@@ -885,9 +865,9 @@
 
 *Rules out counterexamples.* MSC 82C05 (Classical dynamic and nonequilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech. Level 4: research.
 
-**Definition.** Take a finite continuous-time ring chain with stationary law π and heat flow h(x) at state x. The centered flow f = h − ∑ᵧπ(y)h(y) removes the steady heat rate, and the excess heat from x is V(x) = ∫₀∞ 𝔼ₓ\[f(Xₜ)\] dt when this converges.
+**Definition.** Take a finite continuous-time ring chain with stationary law π and heat flow h(x) at state x. The centered flow f = h − ∑ᵧπ(y)h(y) removes the steady heat rate. The excess heat from x is V(x) = ∫₀∞ 𝔼ₓ\[f(Xₜ)\] dt, when this converges.
 
-**Problem.** Suppose the chain can reach every state from every other state. Then V is the unique solution of LV = −f with stationary mean zero, where the generator L gives the initial rate of change of an expected observable.
+**Problem.** For a chain that can reach every state from every other state, V is the unique solution of LV = −f with stationary mean zero. Here the generator L gives the initial rate of change of an expected observable.
 
 **How the definition helps.** Centering removes the steady heat rate, whose time integral diverges on a driven ring with nonzero mean heat flow (our own). Irreducibility makes the centered expectation decay exponentially, so the integral converges, and integrating its time derivative gives LV = −f (our own). Two solutions differ by a harmonic function, which is constant on a finite irreducible chain, so mean zero fixes V (our own).
 
@@ -903,9 +883,9 @@
 
 *True by definition.* MSC 82C35 (Irreversible thermodynamics, including Onsager-Machlup theory). arXiv cond-mat.stat-mech. Level 4: research.
 
-**Definition.** The squared transport distance between two densities of finite second moment is the least kinetic cost ∫₀¹∫ρ\|v\|² dx dt of moving one into the other in unit time. The minimum is over paths of densities ρ and velocity fields v that satisfy ∂ₜρ + div(ρv) = 0 in the weak sense.
+**Definition.** The squared transport distance between two densities of finite second moment is the least kinetic cost of moving one into the other in unit time. The cost is ∫₀¹∫ρ\|v\|² dx dt, minimized over paths of densities ρ and velocity fields v that solve ∂ₜρ + div(ρv) = 0 weakly.
 
-**Problem.** Consider particles in a changing potential at fixed temperature, with negligible inertia and constant positive friction. Mean work minus free energy change is at least friction times squared transport distance divided by the process duration.
+**Problem.** Consider particles in a changing potential at fixed temperature, with negligible inertia and constant positive friction. Mean work minus free energy change is at least friction times the squared transport distance between initial and final densities, divided by the duration.
 
 **How the definition helps.** The observed motion is one admissible path, so after rescaling to unit time its cost bounds the minimum, which gives the inverse duration factor (our own). The paper’s work balance identifies friction times this cost with mean work minus free energy change. The dynamic transport theorem identifies the minimum with the least mean squared displacement over endpoint couplings (our own).
 

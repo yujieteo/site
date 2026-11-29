@@ -4,11 +4,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 16S50 (Endomorphism rings; matrix rings), 20K30. arXiv math.RA, math.GR. Level 1: early undergraduate.
 
-**Definition.** An endomorphism of a group G is a homomorphism from G to itself. The pointwise sum of endomorphisms f and g sends x to f(x)g(x), and it preserves products only if each f(y) commutes with each g(x).
+**Definition.** An endomorphism of a group G is a homomorphism from G to itself. The pointwise sum of endomorphisms f and g is the map that sends x to f(x)g(x).
 
 **Problem.** For an abelian group, the endomorphisms form a ring under pointwise addition and composition. For a non-abelian group, this structure is not a ring.
 
-**How the definition helps.** Commutativity makes the pointwise sum an endomorphism, gives an abelian group of endomorphisms, and lets composition distribute on both sides (our own argument). In a non-abelian group the sum of the identity with itself is x ↦ x², and (xy)² = x²y² for all x, y forces xy = yx.
+**How the definition helps.** The pointwise sum of f and g preserves products exactly when each f(y) commutes with each g(x). In an abelian group this always holds, the endomorphisms form an abelian group, and composition distributes on both sides (our own argument). In a non-abelian group the sum of the identity with itself is x ↦ x². It is no endomorphism, because (xy)² = x²y² for all x, y forces xy = yx.
 
 **Paper or page:** [Set of Endomorphisms of Non-Abelian Group is not Ring](https://proofwiki.org/wiki/Set_of_Endomorphisms_of_Non-Abelian_Group_is_not_Ring). It says: “Let (G, ⊕) be a group which is non-abelian. Let 𝔾 be the set of all group endomorphisms of (G, ⊕). Then the algebraic structure (𝔾, ⊕, \*) is not a ring.”
 
@@ -30,7 +30,7 @@
 
 **Wikipedia:** [Ring homomorphism](https://en.wikipedia.org/wiki/Ring_homomorphism). It says: “For any unit a in R, f(a) is a unit element such that f(a)⁻¹ = f(a⁻¹).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Allowing 0 = 1 gives the category of rings a terminal object
 
@@ -46,7 +46,7 @@
 
 **Wikipedia:** [Zero ring](https://en.wikipedia.org/wiki/Zero_ring). It says: “In the category of rings, the zero ring is the terminal object, whereas the ring of integers Z is the initial object.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defined through ℤ → R, the target's characteristic divides the source's
 
@@ -62,7 +62,7 @@
 
 **Paper or page:** [Principal Ideal of Characteristic of Ring is Subset of Kernel of Multiple Function](https://proofwiki.org/wiki/Principal_Ideal_of_Characteristic_of_Ring_is_Subset_of_Kernel_of_Multiple_Function). It says: “(p) ⊆ ker(gₐ)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining an algebra by a central scalar map makes linearity automatic
 
@@ -78,7 +78,7 @@
 
 **Wikipedia:** [Algebra over a field](https://en.wikipedia.org/wiki/Algebra_over_a_field). It says: “This definition is equivalent to that above, with scalar multiplication”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A section makes a short exact sequence a direct sum
 
@@ -94,7 +94,7 @@
 
 **Paper or page:** [Lemma 12.5.10.](https://stacks.math.columbia.edu/tag/010G). It says: “Given a morphism s : C → B right inverse to B → C”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Composition series make module length additive
 
@@ -102,7 +102,7 @@
 
 *True by definition.* MSC 16D10 (General module theory in associative algebras). arXiv math.RA. Level 2: later undergraduate.
 
-**Definition.** A composition series of a module is a finite chain of submodules from 0 to the module whose successive quotients are simple, that is, nonzero with no proper nonzero submodule. The length is the number of steps, the same for every composition series by Jordan–Hölder.
+**Definition.** A composition series of a module is a finite chain of submodules from 0 to the module whose successive quotients are simple. A simple module is nonzero and has no proper nonzero submodule. The length of the module is the number of steps, which is the same for every composition series by Jordan–Hölder.
 
 **Problem.** If a submodule A and its quotient M/A have composition series, then M has length equal to the sum of their lengths.
 
@@ -110,7 +110,7 @@
 
 **Paper or page:** [Lemma 10.52.3.](https://stacks.math.columbia.edu/tag/00IV). It says: “then the length of M is the sum of the lengths of M′ and M″.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Requiring 1x = x makes ℤ-modules exactly the abelian groups
 
@@ -118,7 +118,7 @@
 
 *True by definition.* MSC 16D10 (General module theory in associative algebras). arXiv math.RA, math.GR. Level 2: later undergraduate.
 
-**Definition.** A unital left R-module structure on an abelian group M is a unital ring map R → End(M), the ring of group endomorphisms of M under pointwise addition and composition.
+**Definition.** Let End(M) be the ring of group endomorphisms of an abelian group M, under pointwise addition and composition. A unital left R-module structure on M is a unital ring map R → End(M).
 
 **Problem.** Every abelian group is a ℤ-module, and in only one way. So the theory of ℤ-modules is the theory of abelian groups.
 
@@ -126,7 +126,7 @@
 
 **Wikipedia:** [Module (mathematics)](https://en.wikipedia.org/wiki/Module_%28mathematics%29). It says: “every abelian group is a module over the ring of integers Z in a unique way.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The quotient property makes maps into a module left exact
 
@@ -142,7 +142,7 @@
 
 **Paper or page:** [Proposition 3.4.](https://math.uchicago.edu/~amathew/CRing.pdf). It says: “is a left-exact contravariant functor.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### With a 1, the ideal generated by f is simply Rf
 
@@ -176,7 +176,7 @@
 
 **Paper or page:** [Universal Property of Free Module on Set](https://proofwiki.org/wiki/Universal_Property_of_Free_Module_on_Set). It says: “Then there exists a unique R-module morphism”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Free modules turn generators into surjections
 
@@ -192,7 +192,7 @@
 
 **Paper or page:** [Characterisation of Spanning Set through Free Module Indexed by Set](https://proofwiki.org/wiki/Characterisation_of_Spanning_Set_through_Free_Module_Indexed_by_Set). It says: “Let Ψ: R⁽ᴵ⁾ → M be the morphism given by Universal Property of Free Module Indexed by Set.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Sums of simple modules stay semisimple under quotients
 
@@ -208,7 +208,7 @@
 
 **Wikipedia:** [Semisimple module](https://en.wikipedia.org/wiki/Semisimple_module). It says: “If M is semisimple and N is a submodule, then N and M / N are also semisimple.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Wedderburn–Artin needs semisimple rings, not simple rings
 
@@ -242,7 +242,7 @@
 
 **nLab:** [integer](https://ncatlab.org/nlab/show/integer). It says: “The ring ℤ of all integers may defined as the free group on one generator or as the initial ring.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ordering by x + y = y makes idempotent addition a join
 
@@ -258,7 +258,7 @@
 
 **nLab:** [additively idempotent semiring](https://ncatlab.org/nlab/show/additively+idempotent+semiring). It says: “Due to idempotence the addition is a join with respect to this partial order”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bimodules as modules over the enveloping algebra form an abelian category
 
@@ -266,15 +266,15 @@
 
 *True by definition.* MSC 16D20 (Bimodules in associative algebras), 16D90. arXiv math.RA. Level 3: graduate.
 
-**Definition.** The enveloping algebra of an algebra A over a commutative ring R is A ⊗<sub>R</sub> Aᵒᵖ, where Aᵒᵖ is A with its multiplication reversed. An A-bimodule, with commuting left and right actions that agree on R, is the same as a left module over it, with a ⊗ b acting by m ↦ amb (our own summary).
+**Definition.** The enveloping algebra of an algebra A over a commutative ring R is A ⊗<sub>R</sub> Aᵒᵖ, where Aᵒᵖ is A with its multiplication reversed. An A-bimodule is a module with commuting left and right actions of A that agree on R.
 
 **Problem.** The category of A-bimodules is abelian, meaning that kernels, cokernels and exact sequences behave as for modules. Kernels and cokernels are computed on the underlying abelian groups.
 
-**How the definition helps.** Bimodules then form the category of left modules over one ring, which is abelian, so no new proof is needed. The nLab states this one-to-one match, and checking that it also matches the maps makes it an isomorphism of categories (our own).
+**How the definition helps.** An A-bimodule is the same as a left module over the enveloping algebra, with a ⊗ b acting by m ↦ amb (our own summary). So bimodules form the category of left modules over one ring, which is abelian, and no new proof is needed. This match also respects the maps, so it is an isomorphism of categories (our own).
 
 **nLab:** [enveloping algebra](https://ncatlab.org/nlab/show/enveloping+algebra). It says: “The left Aᵉ-modules in C are in 1-1 correspondence with the A-A-bimodules in C.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A superfluous kernel makes the projective cover a summand of every presentation
 
@@ -282,7 +282,7 @@
 
 *True by definition.* MSC 16D40 (Free, projective, and flat modules and ideals in associative algebras), 18G05. arXiv math.RA. Level 3: graduate.
 
-**Definition.** A projective cover of M is a surjection p from a projective module P onto M with superfluous kernel. This means no proper submodule N of P has N + ker p = P, that is, no proper submodule of P still maps onto M.
+**Definition.** A projective cover of M is a surjection p from a projective module P onto M with superfluous kernel. Projective means that maps out of P lift through every surjection. Superfluous means that no proper submodule N of P has N + ker p = P, so none still maps onto M.
 
 **Problem.** Let p: P → M be a projective cover and P′ → M any surjection from a projective module. Then P is a direct summand of P′ over M, so projective covers are unique up to isomorphism.
 
@@ -302,15 +302,15 @@
 
 *True by definition.* MSC 16D40 (Free, projective, and flat modules and ideals in associative algebras), 15A69. arXiv math.RA, math.CT. Level 3: graduate.
 
-**Definition.** The free module on a set X is a module F with a map X → F such that each function from X into a module extends uniquely to a linear map from F.
+**Definition.** The free module on a set X is a module F with a map X → F that is universal. Universal means that each function from X into a module extends uniquely to a linear map from F.
 
-**Problem.** Over a commutative ring, the free module on X × Y is isomorphic to a tensor product. Its factors are the free modules on X and on Y.
+**Problem.** Over a commutative ring, the free module on X × Y is isomorphic to the tensor product of the free modules on X and on Y.
 
-**How the definition helps.** The free module on X × Y and the tensor product of the two free modules both have maps out that correspond to functions on X × Y, so they are isomorphic. A function on X × Y extends uniquely to a bilinear map on the two free modules (our own argument). Bilinear maps are the linear maps out of the tensor product.
+**How the definition helps.** Linear maps out of the free module on X × Y correspond to functions on X × Y. A function on X × Y extends uniquely to a bilinear map on the two free modules (our own argument). Bilinear maps are the linear maps out of the tensor product. So both modules have the same maps out, and they are isomorphic.
 
 **nLab:** [free module](https://ncatlab.org/nlab/show/free+module). It says: “In other words, the free module construction turns set-theoretic products into tensor products.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Three equivalent definitions of projective module make each basic fact immediate
 
@@ -318,11 +318,11 @@
 
 *True by definition.* MSC 16D40 (Free, projective, and flat modules and ideals in associative algebras), 18G05. arXiv math.RA, math.CT. Level 3: graduate.
 
-**Definition.** A module M is projective if, for every surjection p and every linear map f from M to its target, some linear map g into its source satisfies pg = f.
+**Definition.** A module M is projective when every linear map f from M to the target of a surjection p lifts through p. Lifting means that some linear map g from M has pg = f.
 
-**Problem.** For a module M over a ring, three conditions are equivalent. M has the lifting property; M is a direct summand of a free module; every short exact sequence ending in M splits.
+**Problem.** For a module M over a ring, three conditions are equivalent. They are: M is projective, M is a direct summand of a free module, and every short exact sequence ending in M splits.
 
-**How the definition helps.** Lifting the identity of M through any surjection onto M splits it, and splitting a surjection from a free module exhibits M as a summand (our own proof). Free modules lift maps by choosing preimages of the basis images. A summand lifts by extending a map by zero on the complement, lifting, and restricting.
+**How the definition helps.** Lifting the identity of M through a surjection onto M splits that surjection (our own proof). Splitting a surjection from a free module onto M exhibits M as a summand. Free modules lift maps by choosing preimages of the basis images. A summand lifts by extending a map by zero on the complement, lifting, and restricting.
 
 **Paper or page:** [Equivalence of Definitions of Projective Module](https://proofwiki.org/wiki/Equivalence_of_Definitions_of_Projective_Module). It says: “(2): M is a direct summand of a free module. (3): Every short exact sequence of the form 0 → X → Y → M → 0 splits”
 
@@ -359,7 +359,7 @@
 
 **Problem.** A module is injective exactly when it has no proper essential extension. Inside an injective module I, a submodule E is injective exactly when no E ⊊ E′ ⊆ I is an essential extension.
 
-**How the definition helps.** An injective module is a direct summand of every extension, and a nonzero complement would meet it trivially, so no proper extension is essential (our own argument). Conversely, a module with no proper essential extension equals its injective hull. Inside I, the hull of E embeds over E, so a non-injective E has a proper essential enlargement inside I.
+**How the definition helps.** An injective module is a direct summand of every extension, and a nonzero complement meets it trivially (our own argument). So no proper extension of it is essential. Conversely, every module has an injective hull, an injective essential extension, so a module with no proper essential extension equals its hull. Inside I, the hull of E embeds over E, so a non-injective E has a proper essential enlargement inside I.
 
 **Paper or page:** [Stacks Project, Dualizing Complexes, Lemma 47.3.5](https://stacks.math.columbia.edu/tag/08XS). It says: “In particular, an R-module is injective if and only if every essential extension is trivial.”
 
@@ -373,7 +373,7 @@
 
 *True by definition.* MSC 16D60 (Simple and semisimple modules, primitive rings and ideals in associative algebras), 20C15. arXiv math.RT, math.RA. Level 3: graduate.
 
-**Definition.** A simple module over a k-algebra, nonzero with no proper nonzero submodule, is absolutely simple when its only module endomorphisms are multiplications by elements of the base field k.
+**Definition.** A simple module over a k-algebra is a nonzero module with no proper nonzero submodule. It is absolutely simple when its only module endomorphisms are multiplications by elements of the base field k.
 
 **Problem.** Every central element of the algebra acts on an absolutely simple module as a scalar. So the module has a central character, a ring map from the center to k.
 
@@ -381,7 +381,7 @@
 
 **Wikipedia:** [Schur's lemma](https://en.wikipedia.org/wiki/Schur%27s_lemma). It says: “A simple module over a k-algebra is said to be absolutely simple if its endomorphism ring is isomorphic to k. This is in general stronger than being irreducible over the field k”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### With a 1, every simple ring is primitive
 
@@ -407,7 +407,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 16D70 (Structure and classification for modules, bimodules and ideals (except as in 16Gxx), direct sum decomposition and cancellation in associative algebras)), 16L30. arXiv math.RA, math.RT. Level 3: graduate.
 
-**Definition.** A nonzero module is strongly indecomposable if its endomorphism ring is local, meaning the noninvertible endomorphisms form an ideal, so a sum of noninvertible endomorphisms is never invertible.
+**Definition.** A nonzero module is strongly indecomposable if its endomorphism ring is local. Local means that the noninvertible endomorphisms form an ideal, so a sum of noninvertible endomorphisms is never invertible.
 
 **Problem.** Krull–Schmidt theorem: a nonzero module of finite length is a direct sum of indecomposable modules, unique up to order and isomorphism. Azumaya's theorem extends this to any decomposition, even infinite, into strongly indecomposable modules.
 
@@ -425,7 +425,7 @@
 
 *Rules out counterexamples.* MSC 16D90 (Module categories in associative algebras). arXiv math.RA. Level 3: graduate.
 
-**Definition.** A finite-dimensional algebra is basic when its regular right module is a direct sum of indecomposable projectives with exactly one of each isomorphism type.
+**Definition.** A finite-dimensional algebra A is basic when A, as a right module over itself, is a direct sum of pairwise non-isomorphic indecomposable modules.
 
 **Problem.** Consider finite-dimensional algebras over a field whose module categories are equivalent by functors linear over that field. Each such equivalence class has exactly one basic algebra up to algebra isomorphism.
 
@@ -435,7 +435,7 @@
 
 **Paper or page:** [Rickard's Derived Morita Theory: Review and Outlook](https://arxiv.org/abs/2509.06369v1). It says: “the regular representation of B is a direct summand of a finite direct sum of copies of P.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Determining functors by their value on R gives the Eilenberg–Watts theorem
 
@@ -443,9 +443,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 16D90 (Module categories in associative algebras), 18E10. arXiv math.RA, math.CT. Level 3: graduate.
 
-**Definition.** A functor between module categories is cocontinuous when it preserves all small colimits. Equivalently it is right exact and preserves direct sums, or it is a left adjoint.
+**Definition.** An additive functor between module categories is cocontinuous when it preserves all small colimits. Equivalently, it preserves cokernels and arbitrary direct sums.
 
-**Problem.** For rings R and S, every additive cocontinuous functor F from Mod-R to Mod-S is tensoring over R with the bimodule F(R). This gives an equivalence between R–S bimodules and cocontinuous functors.
+**Problem.** Let F be an additive cocontinuous functor from right R-modules to right S-modules. Then F is naturally isomorphic to tensoring over R with the bimodule F(R), and this gives an equivalence between R–S bimodules and such functors.
 
 **How the definition helps.** Every module is the cokernel of a map between free modules, so a functor preserving sums and cokernels is fixed by its value on R (our own). The left R-action on F(R) comes from applying F to left multiplication by each r. The comparison map M ⊗ F(R) → F(M) is natural and an isomorphism on R, hence on every module (our own).
 
@@ -469,7 +469,7 @@
 
 **Paper or page:** [Rickard's Derived Morita Theory: Review and Outlook](https://arxiv.org/abs/2509.06369v1), [On compatibility of Koszul- and higher preprojective gradings](https://arxiv.org/abs/2411.13283v3). It says: “is a graded basic algebra and Morita equivalent to R.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Module centers survive equivalence
 
@@ -477,7 +477,7 @@
 
 *True by definition.* MSC 16D90 (Module categories in associative algebras). arXiv math.RA. Level 3: graduate.
 
-**Definition.** The center of a module category is the ring of natural endomorphisms of its identity functor: a choice of map on every module that commutes with all module maps.
+**Definition.** The center of a module category is the ring of natural endomorphisms of its identity functor. Such an endomorphism is a choice of a map on every module that commutes with all module maps.
 
 **Problem.** Rings with equivalent module categories have isomorphic centers.
 
@@ -485,7 +485,7 @@
 
 **nLab:** [Morita equivalence](https://ncatlab.org/nlab/show/Morita+equivalence). It says: “the center of an algebra is isomorphic to the center of its category of modules and that Morita equivalent algebras have isomorphic centers.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ring properties defined through modules are automatically Morita invariant
 
@@ -493,15 +493,15 @@
 
 *True by definition.* MSC 16D90 (Module categories in associative algebras), 16B50. arXiv math.RA, math.CT. Level 3: graduate.
 
-**Definition.** Two rings are Morita equivalent when their module categories are equivalent as additive categories, as every ring R is with its ring of n × n matrices.
+**Definition.** Two rings are Morita equivalent when their module categories are equivalent as additive categories.
 
 **Problem.** Every categorical property of modules and their maps is invariant under Morita equivalence. In particular, every positive-size matrix ring over a von Neumann regular ring is von Neumann regular.
 
-**How the definition helps.** An equivalence preserves anything said only in terms of modules and maps. Von Neumann regularity, that each a has some x with axa = a, holds exactly when every module is flat, and flatness is such a property (our own explanation).
+**How the definition helps.** An equivalence preserves anything said only in terms of modules and maps. Every ring R is Morita equivalent to its ring of n × n matrices for n ≥ 1. Von Neumann regularity means that each a has some x with axa = a. It holds exactly when every module is flat, and flatness is such a property (our own explanation).
 
 **Wikipedia:** [Morita equivalence](https://en.wikipedia.org/wiki/Morita_equivalence). It says: “Generally speaking, any property of modules defined purely in terms of modules and their homomorphisms (and not to their underlying elements or ring) is a categorical property which will be preserved by the equivalence functor.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tensor products compose functors
 
@@ -511,13 +511,13 @@
 
 **Definition.** For unital rings R,S, an R–S bimodule P has commuting left R and right S actions. Its tensor functor sends each right R-module M to the right S-module M ⊗ᵣ P and each map f to f ⊗ id.
 
-**Problem.** The composite of two such functors is represented by the tensor product of their representing bimodules over the middle ring.
+**Problem.** Let P be an R–S bimodule and Q an S–T bimodule. The composite of their tensor functors is naturally isomorphic to the tensor functor of the R–T bimodule P ⊗ Q, formed over S.
 
 **How the definition helps.** The composite sends M to (M ⊗ P) ⊗ Q, and associativity of tensor products identifies this with M ⊗ (P ⊗ Q) (our own argument). The Eilenberg–Watts theorem shows every colimit-preserving functor has this form, with the bimodule given by its value on the ring (our own explanation).
 
 **nLab:** [Eilenberg-Watts theorem](https://ncatlab.org/nlab/show/Eilenberg-Watts+theorem). It says: “The Eilenberg-Watts theorem identifies colimit-preserving functors between categories of modules with the operations of forming tensor products with bimodules.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bimodule resolutions of an algebra bound the global dimension of its modules
 
@@ -525,15 +525,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 16E10 (Homological dimension in associative algebras), 16E40, 16H05. arXiv math.RA. Level 3: graduate.
 
-**Definition.** The Hochschild dimension of a nonzero unital k-algebra A is the projective dimension of A as an A-bimodule, that is, as a module over Aᵉ = A ⊗ₖ Aᵒᵖ. A is separable when this dimension is 0.
+**Definition.** The projective dimension of a module is the shortest length of a resolution of it by projective modules. The Hochschild dimension of a nonzero unital algebra A over a field k is the projective dimension of A as an A-bimodule. A is separable when this dimension is 0.
 
-**Problem.** The global dimension of a k-algebra A is at most its Hochschild dimension. In particular a separable algebra has global dimension 0, so it is semisimple.
+**Problem.** The global dimension of an algebra A over a field k, the largest projective dimension of a left A-module, is at most its Hochschild dimension. In particular a separable algebra has global dimension 0, so it is semisimple.
 
 **How the definition helps.** Tensoring a projective bimodule resolution of A with a left module M gives a projective resolution of M of the same length (our own proof). Exactness survives because the resolution splits as right modules, and summands of free bimodules give summands of free left modules. So M has projective dimension at most the Hochschild dimension.
 
 **Wikipedia:** [Separable algebra](https://en.wikipedia.org/wiki/Separable_algebra). It says: “A K-algebra A is separable if and only if it is projective when considered as a left module of Aᵉ in the usual way.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite global dimension makes the Cartan matrix invertible over the integers
 
@@ -541,11 +541,11 @@
 
 *True by definition.* MSC 16E10 (Homological dimension in associative algebras), 16G10, 16E20. arXiv math.RT, math.RA. Level 3: graduate.
 
-**Definition.** The Cartan matrix of a finite-dimensional algebra has entry (i, j) equal to the number of times the simple module Sᵢ occurs in a composition series of Pⱼ, the projective cover of Sⱼ.
+**Definition.** Let S₁, …, Sₙ be the simple modules of a finite-dimensional algebra, and let Pⱼ be the indecomposable projective module that maps onto Sⱼ. The Cartan matrix has entry (i, j) equal to the number of times Sᵢ occurs in a composition series of Pⱼ.
 
-**Problem.** If A has finite global dimension, then the determinant of its Cartan matrix is 1 or −1 (Eilenberg).
+**Problem.** Let a finite-dimensional algebra have finite global dimension, so that every simple module has a finite resolution by projective modules. Then the determinant of its Cartan matrix is 1 or −1 (Eilenberg).
 
-**How the definition helps.** The Cartan matrix sends classes of projectives to classes of modules in the Grothendieck group, and a square integer matrix has determinant ±1 exactly when it is onto. Finite global dimension writes each simple class as an alternating sum of projective classes, so the map is onto (our own summary). For k\[x\]/(x²) the Cartan matrix is (2), so that algebra has infinite global dimension.
+**How the definition helps.** Column j of the Cartan matrix is the vector in ℤⁿ that counts the composition factors of Pⱼ. A finite projective resolution of Sᵢ writes its vector as an alternating sum of vectors of projectives, so the columns span ℤⁿ (our own summary). A square integer matrix whose columns span ℤⁿ has determinant ±1. For k\[x\]/(x²) the Cartan matrix is (2), so that algebra has infinite global dimension.
 
 **Wikipedia:** [Cartan matrix](https://en.wikipedia.org/wiki/Cartan_matrix). It says: “a Cartan matrix is defined by considering a (finite) set of principal indecomposable modules and writing composition series for them in terms of irreducible modules, yielding a matrix of integers counting the number of occurrences of an irreducible module.”
 
@@ -631,15 +631,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 16N20. arXiv math.RA. Level 3: graduate.
 
-**Definition.** The bidimension of a k-algebra B is the projective dimension of B as a B-bimodule, that is, as a module over Bᵉ = B ⊗ₖ Bᵒᵖ. Since HHⁿ(B, N) is Extⁿ over Bᵉ from B to N, bidimension at most one makes every HH²(B, N) vanish (our own).
+**Definition.** The bidimension of a k-algebra B is the projective dimension of B as a B-bimodule, that is, as a module over Bᵉ = B ⊗ₖ Bᵒᵖ.
 
 **Problem.** Let A be a finite-dimensional algebra over a field k, with a nilpotent ideal I. If A/I has bidimension at most one, then A contains a subalgebra that maps isomorphically onto A/I.
 
-**How the definition helps.** The obstruction to splitting over a square-zero layer N = Iʲ/Iʲ⁺¹ lies in HH²(A/I, N), which vanishes, and induction over the layers finishes the proof (our own). The bound excludes A = k\[x\]/((xᵖ − t)²) over k = 𝔽ₚ(t), with I generated by xᵖ − t (our own). There A/I contains a pth root of t but A does not, so A/I does not embed in A (our own).
+**How the definition helps.** The group HHⁿ(B, N) is Extⁿ over Bᵉ from B to N, so bidimension at most one makes every HH²(B, N) vanish (our own). The obstruction to splitting over a square-zero layer N = Iʲ/Iʲ⁺¹ lies in HH²(A/I, N), so induction over the layers gives the subalgebra (our own). The bound excludes A = k\[x\]/((xᵖ − t)²) over k = 𝔽ₚ(t), with I generated by xᵖ − t (our own). There A/I contains a pth root of t but A does not, so A/I does not embed in A (our own).
 
 **Wikipedia:** [Associative algebra](https://en.wikipedia.org/wiki/Associative_algebra). It says: “if the projective dimension of A / I as a module over the enveloping algebra (A / I)ᵉ is at most one, then the natural surjection p : A → A / I splits”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Centralizers split group-ring Hochschild homology
 
@@ -647,11 +647,11 @@
 
 *True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 55P35. arXiv math.AT. Level 3: graduate.
 
-**Definition.** For a discrete group G, the conjugation groupoid has the elements of G as objects and an arrow a: g → h whenever aga⁻¹ = h. Its components are the conjugacy classes, and the automorphisms of g form the centralizer of g (our own). The Hochschild chains of k\[G\] can be modelled by chains on strings of composable arrows, with coefficients in k.
+**Definition.** For a discrete group G, the conjugation groupoid has the elements of G as objects and an arrow a: g → h whenever aga⁻¹ = h.
 
 **Problem.** For a commutative ring k, Hochschild homology of k\[G\] splits as a direct sum indexed by conjugacy classes. The summand of g is the group homology over k of its centralizer, the subgroup commuting with g.
 
-**How the definition helps.** Homology of a groupoid splits over its components, and each component is equivalent to the one-object groupoid of a centralizer (our own). So the chains split by conjugacy class, with summand the group homology of the centralizer (our own). The comparison with ordinary Hochschild chains sends a cyclic list to its product and successive conjugating elements (our own).
+**How the definition helps.** The components of the conjugation groupoid are the conjugacy classes, and each component is equivalent to the one-object groupoid of a centralizer (our own). Homology of a groupoid splits over its components, so it is the direct sum of the group homologies of the centralizers (our own). The Hochschild chains of k\[G\] can be modelled by chains on strings of composable arrows, with coefficients in k. The comparison with ordinary Hochschild chains sends a cyclic list to its product and successive conjugating elements (our own).
 
 **nLab:** [free loop space of classifying space](https://ncatlab.org/nlab/show/free+loop+space+of+classifying+space). It says: “the homotopy quotient of the conjugation ∞-action”
 
@@ -665,7 +665,7 @@
 
 *True by definition. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 19D55, 16D90. arXiv math.KT, math.RA. Level 3: graduate.
 
-**Definition.** Following Cartan and Eilenberg, the Hochschild homology HHₙ(A, M) of an algebra A over a field k is Torₙ of A and M over the enveloping algebra Aᵉ = A ⊗ₖ Aᵒᵖ, viewing bimodules as Aᵉ-modules.
+**Definition.** For an algebra A over a field k and an A-bimodule M, the Hochschild homology HHₙ(A, M) is Torₙ of A and M over Aᵉ = A ⊗ₖ Aᵒᵖ. Here A-bimodules are the same as Aᵉ-modules, and HHₙ(A) means HHₙ(A, A).
 
 **Problem.** If k-algebras A and B have k-linearly equivalent module categories, then HHₙ(A) ≅ HHₙ(B) for every n ≥ 0. In particular, HHₙ(Mₘ(A)) ≅ HHₙ(A) for every positive matrix size m.
 
@@ -683,9 +683,9 @@
 
 *True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)). arXiv math.RA, math.KT. Level 3: graduate.
 
-**Definition.** A Hochschild extension of a k-algebra R by an R-bimodule N is an algebra surjection E → R with a k-linear splitting, whose kernel is N with zero products and the given bimodule actions. Equivalent extensions are isomorphic by a map that is the identity on R and N.
+**Definition.** A Hochschild extension of a k-algebra R by an R-bimodule N is an algebra surjection E → R with a k-linear splitting and kernel N. The kernel has zero products, and E acts on it through R by the given bimodule actions. Equivalent extensions are isomorphic by a map that is the identity on R and N.
 
-**Problem.** Equivalence classes of Hochschild extensions of R by N are in bijection with HH²(R, N).
+**Problem.** Equivalence classes of Hochschild extensions of R by N are in bijection with the Hochschild cohomology group HH²(R, N), which is 2-cocycles modulo coboundaries.
 
 **How the definition helps.** The k-linear splitting writes E as R ⊕ N with product (a, m)(b, n) = (ab, an + mb + f(a, b)) (our own). Associativity of E is exactly the 2-cocycle condition on f, and changing the splitting changes f by a coboundary (our own).
 
@@ -701,15 +701,15 @@
 
 *True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 13D03. arXiv math.KT, math.AC. Level 3: graduate.
 
-**Definition.** For a k-algebra A free over its commutative base ring k, Hochschild homology is HHₙ(A) = Torₙᴬᵉ(A,A), where Aᵉ = A ⊗ₖ Aᵒᵖ. One can compute Tor using any projective bimodule resolution of A.
+**Definition.** For a k-algebra A that is free as a module over its commutative base ring k, Hochschild homology is HHₙ(A) = Torₙᴬᵉ(A,A), where Aᵉ = A ⊗ₖ Aᵒᵖ.
 
 **Problem.** For a commutative ring k and A = k\[x₁,…,xₙ\], Hochschild homology HH\_∗(A) is the exterior algebra over A on dx₁,…,dxₙ.
 
-**How the definition helps.** Because Tor may be computed with any projective resolution, use the Koszul complex: Aᵉ is a polynomial ring in 2n variables xᵢ, yᵢ, and A is Aᵉ modulo the regular sequence xᵢ − yᵢ (our own). After tensoring with A, each xᵢ − yᵢ acts as zero, so all differentials vanish and Tor is the exterior algebra (our own). The theorem that Tor does not depend on the resolution covers the bar complex when A is free over k.
+**How the definition helps.** Tor may be computed with any projective resolution of A over Aᵉ, so use the Koszul complex. Here Aᵉ is a polynomial ring in 2n variables xᵢ, yᵢ, and A is Aᵉ modulo the regular sequence xᵢ − yᵢ (our own). After tensoring with A, each xᵢ − yᵢ acts as zero, so all differentials vanish and Tor is the exterior algebra (our own). The theorem that Tor does not depend on the resolution covers the bar complex when A is free over k.
 
 **Wikipedia:** [Hochschild homology](https://en.wikipedia.org/wiki/Hochschild_homology). It says: “Bimodules over A are essentially the same as modules over the enveloping algebra of A, so in particular A and M can be considered as Aᵉ-modules.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Hochschild homology as Tor gives smooth algebras their differential forms
 
@@ -717,7 +717,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 13D03, 19D55. arXiv math.KT, math.AC. Level 3: graduate.
 
-**Definition.** For a commutative k-algebra A, let I be the kernel of multiplication A ⊗ₖ A → A, so that HH\_∗(A) is Tor over A ⊗ₖ A of A with itself. The Kähler differentials are Ω¹ = I/I², which equals HH₁(A), and Ωⁿ is the nth exterior power of Ω¹ over A.
+**Definition.** For a commutative k-algebra A, the Hochschild homology HHₙ(A) is Torₙ of A with itself over A ⊗ₖ A. The module of Kähler differentials is Ω¹ = I/I², where I is the kernel of multiplication A ⊗ₖ A → A. The module Ωⁿ is the nth exterior power of Ω¹ over A.
 
 **Problem.** Let A be a smooth commutative algebra of finite type over a field k. Then the antisymmetrization map gives an isomorphism Ωⁿ ≅ HHₙ(A) for every n ≥ 0.
 
@@ -745,7 +745,7 @@
 
 **nLab:** [separable algebra](https://ncatlab.org/nlab/show/separable+algebra). It says: “Third, a k-algebra A is separable if and only if it is projective when considered as a left module of Aᵉ in the usual way.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Smoothness in the HKR theorem excludes the dual numbers
 
@@ -755,7 +755,7 @@
 
 **Definition.** A commutative k-algebra A is smooth when it is finitely presented and every k-algebra map A → C/J lifts to C, for every commutative k-algebra C and square-zero ideal J.
 
-**Problem.** For a smooth commutative algebra A over a field, HHₙ(A) is isomorphic to the module Ωⁿ = ΛⁿΩ¹ of n-forms over A.
+**Problem.** Let A be a smooth commutative algebra over a field, and let Ωⁿ be the nth exterior power over A of its module Ω¹ of Kähler differentials. Then the Hochschild homology HHₙ(A) is isomorphic to Ωⁿ.
 
 **How the definition helps.** Smoothness makes the kernel of A ⊗ A → A locally generated by a regular sequence, so local Koszul resolutions give the n-forms (our own). The dual numbers k\[x\]/(x²) in characteristic 0 are not smooth, and there Ω² = 0 (our own). A periodic resolution over Aᵉ gives HHₙ(A) ≅ k for every n ≥ 1, so HH₂(A) ≠ Ω² (our own).
 
@@ -771,11 +771,11 @@
 
 *True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 16S80. arXiv math.RA, math.QA. Level 3: graduate.
 
-**Definition.** The Gerstenhaber bracket of two bilinear maps f, g on A is \[f,g\] = f ∘ g + g ∘ f. Here (f ∘ g)(a,b,c) = f(g(a,b),c) − f(a,g(b,c)), so μ ∘ μ is exactly the associator of μ (our own).
+**Definition.** The Gerstenhaber bracket of two bilinear maps f, g on a vector space A is \[f,g\] = f ∘ g + g ∘ f. Here (f ∘ g)(a,b,c) = f(g(a,b),c) − f(a,g(b,c)) (our own).
 
-**Problem.** Over a field of characteristic not 2, a bilinear map μ on A is associative if and only if \[μ, μ\] = 0. If μ is associative, then μ + c is associative if and only if c satisfies the Maurer–Cartan equation dc + ½\[c, c\] = 0.
+**Problem.** Over a field of characteristic not 2, a bilinear map μ on A is associative if and only if \[μ, μ\] = 0. If μ is associative, then μ + c is associative if and only if c satisfies the Maurer–Cartan equation dc + ½\[c, c\] = 0, where dc = \[μ, c\].
 
-**How the definition helps.** Since \[μ, μ\] = 2 μ ∘ μ is twice the associator, it vanishes exactly when μ is associative, once 2 is invertible (our own). Expanding \[μ + c, μ + c\] = 0 with \[μ, μ\] = 0 gives 2\[μ, c\] + \[c, c\] = 0, the Maurer–Cartan equation with d = \[μ, −\] (our own).
+**How the definition helps.** With f = g = μ, the map μ ∘ μ sends (a,b,c) to μ(μ(a,b),c) − μ(a,μ(b,c)), which is the associator of μ (our own). So \[μ, μ\] = 2 μ ∘ μ vanishes exactly when μ is associative, once 2 is invertible (our own). Expanding \[μ + c, μ + c\] = 0 with \[μ, μ\] = 0 gives 2\[μ, c\] + \[c, c\] = 0, which is the Maurer–Cartan equation (our own).
 
 **nLab:** [formal deformation quantization](https://ncatlab.org/nlab/show/formal+deformation+quantization). It says: “Note that μ is associative iff μ ∘ μ = 0 iff \[μ, μ\] = 0.”
 
@@ -797,7 +797,7 @@
 
 **Paper or page:** [Lemma 22.37.1](https://stacks.math.columbia.edu/tag/09S6). It says: “gives an R-linear equivalence of triangulated categories with quasi-inverse the restriction functor N ↦ N<sub>A</sub>.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Pseudo-inverses make commutative von Neumann regular rings a variety
 
@@ -809,7 +809,7 @@
 
 **Problem.** Commutative von Neumann regular rings are exactly the commutative rings with an operation a ↦ ā such that aāa = a and āaā = ā. So they form a variety of algebras, and every ring map between them preserves ā.
 
-**How the definition helps.** In a commutative ring, pseudo-inverses exist and are unique, so ā is an operation defined by equations (our own calculation). If axa = a, then xax is a pseudo-inverse; for two pseudo-inverses b and c, ab = ac, so b = ab² = abc = ac² = c. Uniqueness makes every ring map preserve ā.
+**How the definition helps.** In a commutative von Neumann regular ring, each a has exactly one pseudo-inverse, so ā is an operation defined by equations (our own calculation). If axa = a, then xax is a pseudo-inverse of a. For two pseudo-inverses b and c of a, ab = ac, so b = ab² = abc = ac² = c. Uniqueness makes every ring map preserve ā.
 
 **nLab:** [von Neumann regular ring](https://ncatlab.org/nlab/show/von+Neumann+regular+ring). It says: “commutative vN rings form a variety of algebras: they are the same as commutative rings equipped with a pseudo-inversion operation a ↦ ā satisfying a ā a = a and ā a ā = ā.”
 
@@ -823,17 +823,17 @@
 
 *Makes the theorem clean to state or prove.* MSC 16E50 (von Neumann regular rings and generalizations (associative algebraic aspects)), 16E10. arXiv math.RA. Level 3: graduate.
 
-**Definition.** A ring R is von Neumann regular when each a ∈ R has some x with axa = a, so that each principal left ideal Ra = R·xa is a direct summand of R. Weak global dimension 0 means every left module is flat.
+**Definition.** A ring R is von Neumann regular when each a ∈ R has some x with axa = a. A module is flat when tensoring with it preserves injective maps. A ring has weak global dimension 0 when every left module is flat.
 
 **Problem.** A ring is von Neumann regular exactly when its weak global dimension is 0, that is, when every module is flat. An infinite product of fields is such a ring, but its global dimension is not 0.
 
-**How the definition helps.** Flatness of R/Ra gives aR ∩ Ra = aRa, so a = ara for some r, and regularity conversely makes finitely generated left ideals direct summands, which gives flatness (our own explanation). An infinite product of fields is regular coordinatewise. It has an infinite descending chain of ideals, so it is not semisimple and its global dimension is not 0.
+**How the definition helps.** If axa = a, then xa is idempotent and Ra = R·xa is a direct summand of R (our own explanation). So finitely generated left ideals are direct summands, which makes every module flat (our own explanation). Conversely, flatness of R/Ra gives aR ∩ Ra = aRa, so a = ara for some r (our own explanation). An infinite product of fields is regular coordinatewise, but its infinite descending chain of ideals makes it not semisimple, so its global dimension is not 0.
 
 **Wikipedia:** [Weak dimension](https://en.wikipedia.org/wiki/Weak_dimension). It says: “A Von Neumann regular ring has weak global dimension 0. A product of infinitely many fields has weak global dimension 0 but its global dimension is nonzero.”
 
 **Paper or page:** [Stacks Project, More Algebra, Lemma 15.105.5](https://stacks.math.columbia.edu/tag/092F). It says: “A has weak dimension ≤ 0, A is absolutely flat, A is reduced and every prime is maximal, and every local ring of A is a field.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Global and dominant dimension two single out the Auslander algebras
 
@@ -845,7 +845,7 @@
 
 **Problem.** Let Λ be representation-finite, with finitely many indecomposable finitely generated modules up to isomorphism, and let M be the sum of one of each. Then Λ ↦ End(M) is a bijection from Morita classes of such Artin algebras to Morita classes of Auslander algebras.
 
-**How the definition helps.** The two bounds are exactly what End(M) satisfies when M contains every indecomposable. Every kernel of a map between sums of copies of M is again such a sum, which gives global dimension at most 2 (our own explanation). The Morita–Tachikawa theorem uses the projective-injective modules to recover Λ.
+**How the definition helps.** The two bounds are exactly what End(M) satisfies when M contains every indecomposable. Every kernel of a map between sums of summands of M is again such a sum, which gives global dimension at most 2 (our own explanation). The Morita–Tachikawa theorem uses the projective-injective modules to recover Λ.
 
 **Wikipedia:** [Auslander algebra](https://en.wikipedia.org/wiki/Auslander_algebra). It says: “Γ is called an Auslander algebra if gl dim Γ ≤ 2 and if 0 → Γ → I → J → K → 0 is a minimal injective resolution of Γ then I and J are projective”
 
@@ -880,15 +880,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 16G20 (Representations of quivers and partially ordered sets), 16E10. arXiv math.RT. Level 3: graduate.
 
-**Definition.** A ring is hereditary when every submodule of a projective module is projective, so every module has a projective resolution of length at most 1 and Ext² vanishes. The path algebra kQ of a finite acyclic quiver is hereditary, and its modules are the representations of Q.
+**Definition.** A ring is hereditary when every module has a projective resolution of length at most 1. Equivalently, every submodule of a projective module is projective.
 
-**Problem.** Let M and N be finite-dimensional representations over k of the finite acyclic quiver Q, with dimension vectors m and n. Then dim Hom(M,N) − dim Ext¹(M,N) = ∑ᵢ mᵢnᵢ − ∑ᵢ→ⱼ mᵢnⱼ. Count each vertex once in the first sum and each arrow once in the second.
+**Problem.** Let M and N be finite-dimensional representations over k of a finite acyclic quiver Q, with dimension vectors m and n. Then dim Hom(M,N) − dim Ext¹(M,N) = ∑ᵢ mᵢnᵢ − ∑ᵢ→ⱼ mᵢnⱼ, summed over the vertices i and over the arrows i → j.
 
-**How the definition helps.** Since Ext² and higher vanish, Hom minus Ext¹ is the whole Euler characteristic, which a length-1 resolution computes. Apply Hom(−, N) to the standard resolution of M. Its two terms are the linear maps Mᵢ → Nᵢ over vertices and Mᵢ → Nⱼ over arrows (our own summary).
+**How the definition helps.** The path algebra kQ is hereditary, and its modules are the representations of Q. So Ext² and higher vanish, and Hom minus Ext¹ is the whole Euler characteristic, which a length-1 resolution computes. Apply Hom(−, N) to the standard resolution of M. Its two terms are the linear maps Mᵢ → Nᵢ over vertices and Mᵢ → Nⱼ over arrows (our own summary).
 
 **Wikipedia:** [Hereditary ring](https://en.wikipedia.org/wiki/Hereditary_ring). It says: “An important example of a (left) hereditary ring is the path algebra of a quiver. This is a consequence of the existence of the standard resolution (which is of length 1) for modules over a path algebra.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Path algebras turn quiver representations into modules over one algebra
 
@@ -896,11 +896,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 16G20 (Representations of quivers and partially ordered sets), 16E60. arXiv math.RT, math.RA. Level 3: graduate.
 
-**Definition.** Over a field K, the path algebra KΓ has the directed paths of Γ as a basis, with one length-zero path eᵢ at each vertex. Paths multiply by joining end to start when they meet, and the product is zero otherwise. With finitely many vertices, the eᵢ are idempotents that sum to 1.
+**Definition.** A quiver Γ is a directed graph. Over a field K, its path algebra KΓ has the directed paths of Γ as a basis, with one length-zero path eᵢ at each vertex. Paths multiply by joining end to start when they meet, and the product is zero otherwise.
 
-**Problem.** For a quiver Γ with finitely many vertices, representations of Γ over K are the same as modules over KΓ.
+**Problem.** A representation of a quiver Γ puts a K-vector space at each vertex and a linear map on each arrow. If Γ has finitely many vertices, then representations of Γ over K are the same as modules over KΓ.
 
-**How the definition helps.** The idempotents eᵢ split a module into vertex spaces eᵢM, and each arrow maps its source space to its target space. Conversely, composing arrow maps defines how each path acts on the sum of the vertex spaces (our own argument).
+**How the definition helps.** With finitely many vertices, the eᵢ are idempotents that sum to 1, so they split a module M into vertex spaces eᵢM. Each arrow maps its source space to its target space. Conversely, composing arrow maps defines how each path acts on the sum of the vertex spaces (our own argument).
 
 **Wikipedia:** [Quiver (mathematics)](https://en.wikipedia.org/wiki/Quiver_%28mathematics%29). It says: “This algebra has a unit element if and only if the quiver has only finitely many vertices. In this case, the modules over K Γ are naturally identified with the representations of Γ.”
 
@@ -960,7 +960,7 @@
 
 **nLab:** [Azumaya algebra](https://ncatlab.org/nlab/show/Azumaya+algebra). It says: “As a left R-module, A finitely generated, faithful and projective”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bimodule projectivity kills higher cohomology
 
@@ -996,7 +996,7 @@
 
 **Paper or page:** [Stacks Project, Brauer, Lemma 11.4.9.](https://stacks.math.columbia.edu/tag/074H). It says: “Then A′ = A ⊗ₖ k′ is a finite central simple algebra over k′.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Brauer equivalence gives central simple algebras inverses
 
@@ -1004,11 +1004,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 16K50 (Brauer groups (algebraic aspects)), 11R52. arXiv math.RA, math.NT. Level 3: graduate.
 
-**Definition.** Two central simple algebras over K, finite-dimensional with center K and no proper nonzero two-sided ideals, are Brauer equivalent when they are matrix algebras over the same division algebra. So the class forgets the matrix size, and classes multiply by tensor product over K.
+**Definition.** A central simple algebra over a field K is a finite-dimensional algebra with center K and no proper nonzero two-sided ideals. Two such algebras are Brauer equivalent when they are matrix algebras over the same division algebra.
 
-**Problem.** The Brauer classes form an abelian group. For a number field, a class is determined by its local invariants, and these sum to zero.
+**Problem.** Under tensor product over K, the Brauer equivalence classes form an abelian group. For a number field, a class is determined by its local invariants, one element of ℚ/ℤ for each completion of the field, and these sum to zero.
 
-**How the definition helps.** Forgetting matrix size makes A ⊗ Aᵒᵖ ≅ End<sub>K</sub>(A), a matrix algebra over K, equal to the identity class, so Aᵒᵖ inverts A (our own argument). The swap A ⊗ B ≅ B ⊗ A makes the group abelian (our own). For a number field, the Albert–Brauer–Hasse–Noether exact sequence gives the local determination and the zero sum of invariants.
+**How the definition helps.** Brauer equivalence forgets the matrix size, so A ⊗ Aᵒᵖ ≅ End<sub>K</sub>(A), a matrix algebra over K, is in the identity class and Aᵒᵖ inverts A (our own argument). The swap A ⊗ B ≅ B ⊗ A makes the group abelian (our own). For a number field, the Albert–Brauer–Hasse–Noether exact sequence gives the local determination and the zero sum of invariants.
 
 **Wikipedia:** [Brauer group](https://en.wikipedia.org/wiki/Brauer_group). It says: “the Brauer classes are all invertible: the inverse of an algebra A is given by its opposite algebra”
 
@@ -1024,13 +1024,13 @@
 
 **Definition.** A finite-dimensional algebra over a field k is central simple when its center is exactly k and it has no proper nonzero two-sided ideals.
 
-**Problem.** A finite central simple algebra stays central simple after any field extension.
+**Problem.** A finite-dimensional central simple algebra stays central simple after any field extension.
 
-**How the definition helps.** Centrality is what makes this true: ℂ is simple over ℝ, but ℂ ⊗ℝ ℂ ≅ ℂ × ℂ is not (our own example). Over an algebraic closure, a central simple algebra becomes a full matrix algebra. A proper ideal or a nonscalar central element after an extension would survive there, which is impossible (our own argument).
+**How the definition helps.** Take a nonzero element ∑ aᵢ ⊗ cᵢ of an ideal of A ⊗ₖ k′ with the fewest terms, and use simplicity of A to arrange a₁ = 1 (our own argument). Each commutator with b ⊗ 1 has fewer terms, so it is zero, and every aᵢ is central, hence in k (our own argument). So the element is a unit 1 ⊗ c, and the same commutator step shows that a central element lies in 1 ⊗ k′ (our own argument). Centrality is needed: ℂ is simple over ℝ, but ℂ ⊗ℝ ℂ ≅ ℂ × ℂ is not (our own example).
 
 **Paper or page:** [Stacks Project, Brauer, Lemma 11.4.9.](https://stacks.math.columbia.edu/tag/074H), [Stacks Project, Brauer, Lemma 11.8.6.](https://stacks.math.columbia.edu/tag/0753). It says: “Then A′ = A ⊗ₖ k′ is a finite central simple algebra over k′.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Division representatives minimize splitting degrees
 
@@ -1046,7 +1046,7 @@
 
 **Paper or page:** [Stacks Project, Brauer, Lemma 11.5.1.](https://stacks.math.columbia.edu/tag/074K), [Stacks Project, Brauer, Lemma 11.8.3.](https://stacks.math.columbia.edu/tag/0750), [Stacks Project, Brauer, Lemma 11.8.4.](https://stacks.math.columbia.edu/tag/0751), [Stacks Project, Brauer, Proposition 11.8.5.](https://stacks.math.columbia.edu/tag/0752). It says: “For any finite splitting field k′ for K the degree \[k′ : k\] is divisible by d.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reduced norms multiply
 
@@ -1074,13 +1074,13 @@
 
 **Definition.** A unital ring is local when it has exactly one maximal left ideal, not merely one maximal two-sided ideal.
 
-**Problem.** In a local ring the non-units form a two-sided ideal. This ideal is the Jacobson radical, the intersection of all maximal left ideals. The quotient by it is a division ring.
+**Problem.** In a local ring the non-units form a two-sided ideal, and the quotient by it is a division ring. This ideal is the Jacobson radical, the intersection of all maximal left ideals.
 
-**How the definition helps.** The unique maximal left ideal is the set of nonunits and equals the unique maximal right ideal. So it is the Jacobson radical, and the quotient is a division ring because every element outside it is a unit (our own deduction). The two-sided version fails: 2×2 matrices over a field are simple, yet the two diagonal projections are nonunits that sum to 1 (our own example).
+**How the definition helps.** The unique maximal left ideal m is the Jacobson radical, which is a two-sided ideal. If x is not in m, then Rx lies in no maximal left ideal, so Rx = R and x has a left inverse (our own deduction). That left inverse is also outside m, so it has a left inverse too, and x is a unit (our own deduction). The two-sided version fails: 2×2 matrices over a field are simple, yet the two diagonal projections are non-units that sum to 1 (our own example).
 
 **Wikipedia:** [Local ring](https://en.wikipedia.org/wiki/Local_ring). It says: “However, in the non-commutative case, having a unique maximal two-sided ideal is not equivalent to being local.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Semiperfect rings give projective covers
 
@@ -1106,11 +1106,11 @@
 
 *Rules out counterexamples.* MSC 16L60 (Quasi-Frobenius rings). arXiv math.RT, math.RA. Level 3: graduate.
 
-**Definition.** A finite-dimensional algebra is self-injective when its regular module is injective, so its finite-dimensional projective and injective modules coincide. Its stable module category identifies maps whose difference factors through a projective.
+**Definition.** A finite-dimensional algebra is self-injective when it is injective as a module over itself. Its stable module category has the finite-dimensional modules as objects and identifies two maps whose difference factors through a projective module.
 
 **Problem.** For a finite-dimensional self-injective algebra, taking the kernel of a projective surjection defines an equivalence of the stable module category with itself. This kernel is called a syzygy.
 
-**How the definition helps.** Since projectives are injective, each module embeds in a projective, and the cokernel of that embedding inverts syzygy in the stable category of this Frobenius category (our own explanation). Without self-injectivity it fails: for representations of 1 → 2, the nonprojective simple at 1 has a projective syzygy, so syzygy sends it to zero (our own example).
+**How the definition helps.** Over a self-injective algebra the projective and injective modules coincide, so each module embeds in a projective module (our own explanation). The cokernel of that embedding inverts syzygy in the stable module category (our own explanation). Without self-injectivity it fails: for representations of 1 → 2, the nonprojective simple at 1 has a projective syzygy, so syzygy sends it to zero (our own example).
 
 **nLab:** [Frobenius category](https://ncatlab.org/nlab/show/Frobenius+category). It says: “The stable category of a Frobenius category is canonically a triangulated category.”
 
@@ -1132,7 +1132,7 @@
 
 **nLab:** [Frobenius algebra](https://ncatlab.org/nlab/show/Frobenius+algebra). It says: “the main point is to require that the product is the left inverse to the coproduct”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Radical quotients preserve simple modules
 
@@ -1148,7 +1148,7 @@
 
 **nLab:** [Jacobson radical](https://ncatlab.org/nlab/show/Jacobson+radical). It says: “Given any ring R, the quotient R/J(R) is semiprimitive.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Testing aRb instead of ab makes simple rings and matrix rings prime
 
@@ -1164,7 +1164,7 @@
 
 **Wikipedia:** [Prime ring](https://en.wikipedia.org/wiki/Prime_ring). It says: “This definition can be regarded as a simultaneous generalization of both integral domains and simple rings.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### With a 1, every Artinian ring is automatically Noetherian
 
@@ -1219,7 +1219,7 @@
 
 **nLab:** [symmetric algebra](https://ncatlab.org/nlab/show/symmetric+algebra). It says: “The symmetric algebra S V of a vector space is the free commutative algebra over V.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tensor algebras defined as free algebras commute with localization
 
@@ -1253,7 +1253,7 @@
 
 **Wikipedia:** [Free algebra](https://en.wikipedia.org/wiki/Free_algebra). It says: “The non-commutative polynomial ring may be identified with the monoid ring over R of the free monoid of all finite words in the Xᵢ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Group algebras as left adjoints send free products to algebra coproducts
 
@@ -1269,7 +1269,7 @@
 
 **nLab:** [group of units](https://ncatlab.org/nlab/show/group+of+units). It says: “where R\[−\] forms the group algebra over R”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Frobenius dual makes finite group algebras self-injective
 
@@ -1277,7 +1277,7 @@
 
 *True by definition.* MSC 16S34 (Group rings), 16D50, 16L60. arXiv math.RT, math.RA. Level 3: graduate.
 
-**Definition.** A finite-dimensional algebra A over k is Frobenius when A is isomorphic, as a right A-module, to its dual Homₖ(A, k), which is always injective (our own). The action on the dual is (f·a)(b) = f(ab).
+**Definition.** A finite-dimensional algebra A over a field k is Frobenius when A is isomorphic, as a right A-module, to its dual Homₖ(A, k). The action on the dual is (f·a)(b) = f(ab).
 
 **Problem.** For a finite group G and any field k, the group algebra k\[G\] is injective as a right module over itself. So every finitely generated projective right k\[G\]-module is injective.
 
@@ -1285,7 +1285,7 @@
 
 **Wikipedia:** [Frobenius algebra](https://en.wikipedia.org/wiki/Frobenius_algebra). It says: “a finite-dimensional, unital, associative algebra is Frobenius if and only if the injective right A-module Homₖ(A,k) is isomorphic to the right regular representation of A.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Linear resolutions invert Hilbert series
 
@@ -1311,11 +1311,11 @@
 
 *True by definition.* MSC 16S70 (Extensions of associative rings by ideals), 16D25. arXiv math.RA. Level 3: graduate.
 
-**Definition.** The Dorroh extension of a rng R adds a formal identity: it is ℤ × R with componentwise addition and (n₁, r₁)(n₂, r₂) = (n₁n₂, n₁r₂ + n₂r₁ + r₁r₂). Its identity is (1, 0), and the pairs (0, r) form a copy of R.
+**Definition.** A rng is a ring that need not have an identity. The Dorroh extension of a rng R is ℤ × R with componentwise addition and product (n₁, r₁)(n₂, r₂) = (n₁n₂, n₁r₂ + n₂r₁ + r₁r₂).
 
 **Problem.** Every rng is an ideal in a ring with 1, namely its Dorroh extension.
 
-**How the definition helps.** By the product formula, multiplying (0, r) by any pair on either side gives a pair (0, r′), so the copy of R is an ideal (our own). The map r ↦ (0, r) preserves sums and products.
+**How the definition helps.** By the product formula, (1, 0) is an identity, and multiplying (0, r) by any pair on either side gives a pair (0, r′) (our own). So the pairs (0, r) form an ideal. The map r ↦ (0, r) preserves sums and products, so this ideal is a copy of R.
 
 **Wikipedia:** [Rng (algebra)](https://en.wikipedia.org/wiki/Rng_%28algebra%29). It says: “Every rng is an ideal in some ring, and every ideal of a ring is a rng.”
 
@@ -1329,11 +1329,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 16S80 (Deformations of associative rings), 16E40, 53D55. arXiv math.QA, math.RA. Level 3: graduate.
 
-**Definition.** For bilinear maps f, g on A, put (f∘g)(a,b,c) = f(g(a,b),c) − f(a,g(b,c)). Then μ∘μ is the associator of a product μ, and the Gerstenhaber self-bracket \[μ, μ\] is 2(μ∘μ), so associativity becomes the single equation μ∘μ = 0.
+**Definition.** The Gerstenhaber bracket of bilinear maps f, g on a vector space A is \[f, g\] = f∘g + g∘f. Here (f∘g)(a,b,c) = f(g(a,b),c) − f(a,g(b,c)).
 
-**Problem.** Let A be an associative algebra whose third Hochschild cohomology HH³(A, A) is zero. Then every Hochschild 2-cocycle B₁ is the first term of an associative formal deformation μ + ħB₁ + ħ²B₂ + ⋯ (Gerstenhaber).
+**Problem.** Let A be an associative algebra over a field with product μ, whose third Hochschild cohomology HH³(A, A) is zero. Then every Hochschild 2-cocycle B₁ is the first term of an associative formal deformation μ + ħB₁ + ħ²B₂ + ⋯ of μ.
 
-**How the definition helps.** Expanding the associativity equation for μ + ħB₁ + ħ²B₂ + ⋯ order by order, the order-n term is the Hochschild coboundary of Bₙ plus a known sum from lower terms (our own). Gerstenhaber's obstruction theorem shows that this sum is a Hochschild 3-cocycle. Since HH³ vanishes it is a coboundary, so some Bₙ cancels it and the deformation extends one order.
+**How the definition helps.** For f = g = μ, the map μ∘μ is the associator, so a product μ is associative exactly when μ∘μ = 0. In this equation for μ + ħB₁ + ħ²B₂ + ⋯, the order-n term is the Hochschild coboundary of Bₙ, up to sign, plus a known sum from lower terms (our own). Gerstenhaber's obstruction theorem shows that this sum is a Hochschild 3-cocycle. Since HH³ vanishes it is a coboundary, so some Bₙ cancels it and the deformation extends one order.
 
 **nLab:** [formal deformation quantization](https://ncatlab.org/nlab/show/formal+deformation+quantization). It says: “Note that μ is associative iff μ ∘ μ = 0 iff \[μ, μ\] = 0.”
 
@@ -1373,7 +1373,7 @@
 
 **Paper or page:** [τ-tilting theory -- An introduction](https://arxiv.org/abs/2106.00426v3), [τ-tilting theory -- An introduction](https://arxiv.org/abs/2106.00426v3). It says: “Then the intersection of arbitrarily many torsion classes is a torsion class.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Convolution-inverse antipodes exist in connected graded bialgebras by geometric series
 
@@ -1385,11 +1385,11 @@
 
 **Problem.** Let H be a bialgebra over a field, graded by the nonnegative integers, whose degree-zero part is the field. Then H has an antipode, so H is a Hopf algebra.
 
-**How the definition helps.** Write id = u − π; then S = ∑ₖ π<sup>⋆k</sup> is a convolution inverse of id whenever the sum is finite in each degree (our own). In degree n, each term of a k-fold coproduct with k &gt; n has a degree-zero factor, which π kills. So the sum is finite in each degree and gives the antipode.
+**How the definition helps.** Write id = u − π. Then S = u + π + π ⋆ π + ⋯ is a convolution inverse of id whenever the sum is finite in each degree (our own). In degree n, each term of a k-fold coproduct with k &gt; n has a degree-zero factor, which π kills. So the sum is finite in each degree and gives the antipode.
 
 **nLab:** [Hopf algebra](https://ncatlab.org/nlab/show/Hopf+algebra). It says: “it is common to define Hopf algebras without mentioning the antipode, since in many topological cases of interest it exists automatically.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Convolution-inverse antipodes make bialgebra maps commute with antipodes
 
@@ -1405,7 +1405,7 @@
 
 **Wikipedia:** [Hopf algebra](https://en.wikipedia.org/wiki/Hopf_algebra). It says: “The identity of the convolution algebra is η ∘ ε.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining quasitriangular structures as module braidings makes module categories braided
 
@@ -1439,7 +1439,7 @@
 
 **nLab:** [Hopf algebra](https://ncatlab.org/nlab/show/Hopf+algebra). It says: “If an antipode exists then it is unique, just the way that if inverses exist in a monoid then they are unique.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Hopf ideals let all operations descend
 
@@ -1447,7 +1447,7 @@
 
 *Rules out counterexamples.* MSC 16T05 (Hopf algebras and their applications). arXiv math.RA. Level 3: graduate.
 
-**Definition.** A Hopf ideal of a Hopf algebra H is a two-sided ideal I that every other operation respects: ε(I) = 0, S(I) ⊆ I, and Δ(I) ⊆ I ⊗ H + H ⊗ I.
+**Definition.** A Hopf ideal of a Hopf algebra H, with counit ε, antipode S and coproduct Δ, is a two-sided ideal I that these maps respect. That is, ε(I) = 0, S(I) ⊆ I, and Δ(I) ⊆ I ⊗ H + H ⊗ I.
 
 **Problem.** Quotienting a Hopf algebra by a Hopf ideal gives a Hopf algebra with the induced operations.
 
@@ -1455,7 +1455,7 @@
 
 **nLab:** [quotient bialgebra](https://ncatlab.org/nlab/show/quotient+bialgebra). It says: “A Hopf ideal is a bialgebra ideal which is invariant under the antipode map.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Hopf–Galois extensions are exactly affine torsors in the commutative case
 
@@ -1463,11 +1463,11 @@
 
 *True by definition.* MSC 16T05 (Hopf algebras and their applications), 58B32, 14L30. arXiv math.QA, math.AG. Level 3: graduate.
 
-**Definition.** A right comodule algebra E over a Hopf algebra H, with coaction ρ and coinvariant subalgebra U, is H-Galois when the map E ⊗ᵤ E → E ⊗ H, x ⊗ y ↦ (x ⊗ 1)ρ(y), is bijective. This map is the coordinate-ring form of the action map (x, g) ↦ (x, xg).
+**Definition.** Let a Hopf algebra H coact on an algebra E by an algebra map ρ: E → E ⊗ H. Let U be the subalgebra of coinvariants, the elements x with ρ(x) = x ⊗ 1. The extension U ⊂ E is H-Galois when the map E ⊗ᵤ E → E ⊗ H, x ⊗ y ↦ (x ⊗ 1)ρ(y), is bijective.
 
-**Problem.** Let G = Spec H act on X = Spec E with affine quotient Y = Spec U. Then X → Y is a G-torsor exactly when U ⊂ E is H-Galois and E is faithfully flat over U. Faithfully flat means that tensoring with E preserves and detects exact sequences.
+**Problem.** Let the affine group scheme G = Spec H act on X = Spec E with affine quotient Y = Spec U. Then X → Y is a G-torsor exactly when U ⊂ E is H-Galois and E is faithfully flat over U.
 
-**How the definition helps.** On coordinate rings, the torsor map X × G → X ×<sub>Y</sub> X is exactly the Galois map, so one is an isomorphism exactly when the other is (our own). Faithful flatness supplies the covering condition in the torsor definition.
+**How the definition helps.** On coordinate rings, the torsor map X × G → X ×<sub>Y</sub> X, (x, g) ↦ (x, xg), is exactly the Galois map (our own). So one is an isomorphism exactly when the other is. Faithful flatness, which means that tensoring with E preserves and detects exact sequences, supplies the covering condition in the torsor definition.
 
 **nLab:** [Hopf-Galois extension](https://ncatlab.org/nlab/show/Hopf-Galois+extension). It says: “the algebra E of regular functions over the total scheme X of an affine G-torsor X→Y, whose base Y also happens to be affine, is a commutative H-Hopf–Galois extension of the algebra of regular functions U on the base”
 
@@ -1483,7 +1483,7 @@
 
 *Rules out counterexamples.* MSC 16T05 (Hopf algebras and their applications). arXiv math.RA. Level 3: graduate.
 
-**Definition.** A Hopf subalgebra K of H is normal when both adjoint actions, the Hopf version of conjugation, preserve it. That is, for h ∈ H with Δ(h) = ∑ a ⊗ b and x ∈ K, both ∑ a x S(b) and ∑ S(a) x b lie in K.
+**Definition.** A Hopf subalgebra K of H is normal when both adjoint actions, the Hopf version of conjugation, preserve it. That is, for h ∈ H with coproduct Δ(h) = ∑ a ⊗ b and x ∈ K, both ∑ a x S(b) and ∑ S(a) x b lie in K. Here S is the antipode of H.
 
 **Problem.** For normal K, the kernel of its counit, the map to scalars, generates the same left and right ideal in H. The quotient by this ideal inherits all the Hopf algebra operations.
 
@@ -1491,7 +1491,7 @@
 
 **Paper or page:** [Locally Frobenius algebras and Hopf algebras](https://arxiv.org/abs/2212.00437v3). It says: “Then HK⁺ = K⁺H and this is a Hopf ideal in H”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Drinfeld double is built so its modules form the centre
 
@@ -1501,9 +1501,9 @@
 
 **Definition.** Let H be a finite-dimensional Hopf algebra. Its Drinfeld double D(H) is H\* ⊗ H with a product in which H and H\* act on each other. A D(H)-module is an H-module with a compatible H-coaction, called a Yetter–Drinfeld module.
 
-**Problem.** The braided category of D(H)-modules is equivalent to the Drinfeld centre of the category of H-modules. In particular, modules over the double of a finite group G form 𝒵(Rep G).
+**Problem.** The braided category of D(H)-modules is equivalent to the Drinfeld centre of the category of H-modules. Its objects are H-modules V with a half-braiding, a natural isomorphism V ⊗ X → X ⊗ V for all X that respects tensor products.
 
-**How the definition helps.** A natural way to pass a module V through every H-module X is fixed by its value on X = H (our own). That value is an H-coaction on V. The product rule of D(H) is exactly the condition that this coaction is compatible with the action. The element R = Σᵢ eᵢ ⊗ eⁱ from dual bases gives the braiding, and the work moves into checking that D(H) is a Hopf algebra.
+**How the definition helps.** A half-braiding on V is fixed by its value on X = H (our own). That value is an H-coaction on V. The product rule of D(H) is exactly the condition that this coaction is compatible with the action. The element R = Σᵢ eᵢ ⊗ eⁱ from dual bases gives the braiding, and the work moves into checking that D(H) is a Hopf algebra.
 
 **nLab:** [Drinfeld center](https://ncatlab.org/nlab/show/Drinfeld+center). It says: “Under Tannaka duality, forming the Drinfeld center of a category of modules of some Hopf algebra corresponds to forming the category of modules over the corresponding Drinfeld double algebra”
 
@@ -1517,11 +1517,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 16T05 (Hopf algebras and their applications), 18M05. arXiv math.QA, math.RA. Level 3: graduate.
 
-**Definition.** A Hopf algebra is a bialgebra whose identity map has a two-sided inverse S, the antipode, under convolution f ⋆ g = m ∘ (f ⊗ g) ∘ Δ, whose unit is the counit followed by the unit. The coproduct lets H act on tensor products of modules, the counit on the trivial module, and S on duals (our own).
+**Definition.** A Hopf algebra H is a bialgebra with an antipode S. The antipode is a two-sided inverse of the identity map under convolution f ⋆ g = m ∘ (f ⊗ g) ∘ Δ. The unit of convolution is the counit followed by the unit.
 
-**Problem.** For a finite-dimensional Hopf algebra H over a field, its finite-dimensional modules form a rigid monoidal category with monoidal forgetful functor. Conversely, such a structure on finite-dimensional modules of a finite-dimensional algebra, with strong monoidal forgetful functor, reconstructs a Hopf structure up to isomorphism.
+**Problem.** The finite-dimensional modules of a finite-dimensional Hopf algebra H over a field form a rigid monoidal category, one with tensor products and duals, and the forgetful functor is monoidal. Conversely, such a structure on the finite-dimensional modules of a finite-dimensional algebra, with strong monoidal forgetful functor, reconstructs a Hopf structure up to isomorphism.
 
-**How the definition helps.** These three actions make finite-dimensional modules a monoidal category with duals, with monoidal forgetful functor (our own). Finite dimensionality makes S bijective, giving both left and right duals. Tannaka reconstruction recovers the Hopf operations from the monoidal structure and the forgetful functor.
+**How the definition helps.** The coproduct lets H act on tensor products of modules, the counit on the trivial module, and S on duals (our own). These three actions make finite-dimensional modules a monoidal category with duals, with monoidal forgetful functor (our own). Finite dimensionality makes S bijective, giving both left and right duals. Tannaka reconstruction recovers the Hopf operations from the monoidal structure and the forgetful functor.
 
 **nLab:** [Hopf algebra](https://ncatlab.org/nlab/show/Hopf+algebra), [Tannaka duality](https://ncatlab.org/nlab/show/Tannaka+duality). It says: “a Hopf algebra structure on an associative algebra is precisely the structure such as to make its category of modules into a rigid monoidal category equipped with a fiber functor”
 
@@ -1543,7 +1543,7 @@
 
 **nLab:** [triangular Hopf algebra](https://ncatlab.org/nlab/show/triangular+Hopf+algebra). It says: “a braided monoidal category/symmetric monoidal category”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Writing Hopf axioms as maps makes the finite dual Hopf
 
@@ -1559,7 +1559,7 @@
 
 **Wikipedia:** [Hopf algebra](https://en.wikipedia.org/wiki/Hopf_algebra). It says: “The definition of Hopf algebra is self-dual”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Building the finite dual from finite quotients makes it a coalgebra
 
@@ -1575,7 +1575,7 @@
 
 **nLab:** [dual bialgebra](https://ncatlab.org/nlab/show/dual+bialgebra). It says: “This subspace is consequently a coalgebra”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Strong gradings recover modules
 
@@ -1609,7 +1609,7 @@
 
 **nLab:** [rig](https://ncatlab.org/nlab/show/rig). It says: “this gives the left adjoint F: Rig → Ring to the forgetful functor U: Ring → Rig.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Over t-unital rings, t-unital modules form an abelian category
 
@@ -1661,7 +1661,7 @@
 
 **Paper or page:** [Nakayama-type phenomena in higher Auslander--Reiten theory](https://arxiv.org/abs/2402.15889v1). It says: “There is a one-to-one correspondence between equivalence classes of Morita–Tachikawa pairs and Morita equivalence classes of finite dimensional algebras Γ such that domdim Γ ≥ 2.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Averaging computes reflexive homology
 
@@ -1687,7 +1687,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 16E65. arXiv math.RA, math.RT. Level 4: research.
 
-**Definition.** An algebra A is Calabi–Yau of dimension d when it is homologically smooth, meaning perfect as a complex of A-bimodules, and its derived bimodule dual RHom from A to A ⊗ Aᵒᵖ is isomorphic to A shifted by −d. This dual turns bimodule Ext into bimodule Tor with degrees i and d − i exchanged (our own).
+**Definition.** An algebra A is homologically smooth when, as an A-bimodule, it has a finite resolution by finitely generated projective bimodules. Such an A is Calabi–Yau of dimension d when its derived bimodule dual, RHom from A to A ⊗ Aᵒᵖ, is isomorphic to A shifted by −d.
 
 **Problem.** Let A be Calabi–Yau of dimension d over a field k, let M be a finite-dimensional A-module and let N be any A-module. Then the k-dual of Extⁱ(M, N) is isomorphic to Ext in degree d − i from N to M.
 
@@ -1705,9 +1705,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 81T45. arXiv math-ph. Level 4: research.
 
-**Definition.** Factorization homology of A on an oriented one-manifold M places one tensor factor A on each interval of a finite disjoint union of intervals in M. When intervals merge, their factors multiply in the order the orientation gives, with units for empty products, and one takes the homotopy colimit. On the circle this order is cyclic, so the last factor also meets the first.
+**Definition.** Factorization homology of a differential graded algebra A on an oriented one-manifold M places one tensor factor A on each interval of a finite disjoint union of intervals in M. When intervals merge, their factors multiply in the order the orientation gives, with units for empty products, and one takes the homotopy colimit. On the circle this order is cyclic, so the last factor also meets the first.
 
-**Problem.** Factorization homology of A on the circle is quasi-isomorphic to the Hochschild chain complex of A.
+**Problem.** For a differential graded algebra A, factorization homology of A on the circle is quasi-isomorphic to the Hochschild chain complex of A.
 
 **How the definition helps.** On the circle the last interval lies next to the first, which gives the wraparound term of the Hochschild differential (our own). The other terms multiply neighbours, with signs from the grading (our own). The proof identifies the gluing complex with the cyclic bar construction, whose degree-n part has n + 1 tensor factors (our own).
 
@@ -1759,11 +1759,11 @@
 
 *True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)). arXiv math.KT, math.RA. Level 4: research.
 
-**Definition.** Hochschild cohomology of A is the graded ring of shifted self-maps of A in the derived category of A-bimodules, and A is the unit for the derived tensor product over A. Self-maps of a tensor unit carry two products, composition and tensor product, that obey the interchange law (our own explanation).
+**Definition.** Hochschild cohomology of A is the graded ring of shifted self-maps of A in the derived category of A-bimodules. Here A is the unit for the derived tensor product over A.
 
 **Problem.** The cup product on the Hochschild cohomology HH\*(A, A) is graded commutative.
 
-**How the definition helps.** By Eckmann–Hilton, two unital products that interchange agree and commute, so composition is graded commutative with sign (−1)ᵖᑫ (our own explanation). Composition is the Yoneda product, which agrees with the cup product. Suárez-Álvarez gives the graded form of the argument.
+**How the definition helps.** Self-maps of a tensor unit carry two products, composition and tensor product, that obey the interchange law (our own explanation). By Eckmann–Hilton, two unital products that interchange agree and commute, so composition is graded commutative with sign (−1)ᵖᑫ (our own explanation). Composition is the Yoneda product, which agrees with the cup product. Suárez-Álvarez gives the graded form of the argument.
 
 **nLab:** [Eckmann-Hilton argument](https://ncatlab.org/nlab/show/Eckmann-Hilton+argument). It says: “In other words this says that when a set is equipped with a pair of monoid structures, such that one is a homomorphism for the other, then the two structures actually coincide and the resulting monoid is commutative.”
 
@@ -1813,11 +1813,11 @@
 
 *True by definition. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 16E35, 18G80. arXiv math.RA, math.KT. Level 4: research.
 
-**Definition.** Hochschild cohomology HHⁿ(A, A) is the group of maps from A to A\[n\] in the derived category of A-bimodules, with composition as product. So any equivalence of bimodule derived categories that sends A to B carries HH\*(A, A) to HH\*(B, B) as a ring (our own).
+**Definition.** Hochschild cohomology HHⁿ(A, A) is the group of maps from A to A\[n\] in the derived category of A-bimodules, with composition as product.
 
 **Problem.** Let A and B be algebras over a field k with k-linearly equivalent derived categories of modules. Then HH\*(A, A) ≅ HH\*(B, B) as graded rings.
 
-**How the definition helps.** Rickard's derived Morita theorem gives a two-sided tilting complex for the two algebras. Tensoring with it and its inverse on both sides gives a bimodule derived equivalence that sends A to B (our own). Such an equivalence preserves maps between shifts and their composition (our own).
+**How the definition helps.** An equivalence of bimodule derived categories that sends A to B preserves maps between shifts and their composition, so it carries HH\*(A, A) to HH\*(B, B) as a ring (our own). Rickard's derived Morita theorem gives a two-sided tilting complex for the two algebras. Tensoring with it and its inverse on both sides gives a bimodule derived equivalence that sends A to B (our own).
 
 **nLab:** [derived Morita equivalence](https://ncatlab.org/nlab/show/derived+Morita+equivalence). It says: “The existence of a tilting complex is necessary and sufficient for an equivalence between the unbounded derived categories of two rings.”
 
@@ -1831,11 +1831,11 @@
 
 *True by definition. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 19D55. arXiv math.KT, math.RA. Level 4: research.
 
-**Definition.** An algebra A is quasi-free, in the sense of Cuntz and Quillen, if the bimodule Ω¹A, the kernel of multiplication A ⊗ A → A, is projective. Then 0 → Ω¹A → A ⊗ A → A → 0 is a projective bimodule resolution of A of length one (our own).
+**Definition.** An algebra A is quasi-free if the bimodule Ω¹A, the kernel of multiplication A ⊗ A → A, is projective.
 
 **Problem.** For a quasi-free algebra A over a field k, HHₙ(A,M) vanishes for every bimodule M and every n ≥ 2. Free algebras and path algebras of finite quivers are quasi-free, but k\[x,y\] is not.
 
-**How the definition helps.** A projective resolution of length one makes Hochschild homology, a Tor group over bimodules, vanish above degree one (our own). For a path algebra, Ω¹ relative to the separable vertex algebra is a sum of one projective bimodule per arrow, which also covers free algebras (our own). For k\[x,y\], the Hochschild–Kostant–Rosenberg theorem gives HH₂ ≠ 0, so it is not quasi-free (our own).
+**How the definition helps.** If Ω¹A is projective, then 0 → Ω¹A → A ⊗ A → A → 0 is a projective bimodule resolution of A of length one (our own). So Hochschild homology, a Tor group over bimodules, vanishes above degree one (our own). For a path algebra, Ω¹ relative to the separable vertex algebra is a sum of one projective bimodule per arrow, which also covers free algebras (our own). For k\[x,y\], the Hochschild–Kostant–Rosenberg theorem gives HH₂ ≠ 0, so it is not quasi-free (our own).
 
 **nLab:** [quasi-free algebra](https://ncatlab.org/nlab/show/quasi-free+algebra). It says: “However most commutative formally smooth algebras are not formally smooth in the associative noncommutative sense.”
 
@@ -1850,11 +1850,11 @@
 
 *True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 16E65. arXiv math.RA, math.KT. Level 4: research.
 
-**Definition.** A is homologically smooth when it is perfect over Aᵉ = A ⊗ Aᵒᵖ; then its bimodule dual A! = RHom over Aᵉ from A to Aᵉ gives RHom over Aᵉ(A, M) ≅ A! ⊗ M, derived over Aᵉ (our own). A is Calabi–Yau of dimension d when there is a bimodule quasi-isomorphism A → A!\[d\] homotopic to its own shifted dual.
+**Definition.** An algebra A is homologically smooth when it is perfect over Aᵉ = A ⊗ Aᵒᵖ, that is, quasi-isomorphic to a bounded complex of finitely generated projective bimodules. Its bimodule dual is A! = RHom over Aᵉ from A to Aᵉ. Such an A is Calabi–Yau of dimension d when there is a bimodule quasi-isomorphism A → A!\[d\] homotopic to its own shifted dual.
 
 **Problem.** Let A be homologically smooth and Calabi–Yau of dimension d. Then for every A-bimodule M, Hochschild cohomology HHⁱ(A, M) is isomorphic to Hochschild homology of A with coefficients in M in degree d − i.
 
-**How the definition helps.** Substituting A\[−d\] for A! in the formula for RHom turns the complex for Hochschild cohomology into the shifted complex for Hochschild homology (our own). Taking cohomology in degree i gives homology in degree d − i (our own).
+**How the definition helps.** For homologically smooth A, RHom over Aᵉ from A to M is A! ⊗ M, derived over Aᵉ (our own). Substituting A\[−d\] for A! turns the complex for Hochschild cohomology into the shifted complex for Hochschild homology (our own). Taking cohomology in degree i gives homology in degree d − i (our own).
 
 **nLab:** [Calabi-Yau algebra](https://ncatlab.org/nlab/show/Calabi-Yau+algebra). It says: “A homologically smooth dg-algebra A is a Calabi-Yau algebra of dimension d if there is a quasi-isomorphism of A-bimodules f : A → A<sup>!</sup>\[d\] such that f ≃ f<sup>!</sup>\[d\].”
 
@@ -1868,11 +1868,11 @@
 
 *Rules out counterexamples.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)). arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** An A∞-morphism from A to B is a sequence of maps fₙ from n-fold tensors of A to B, packaged as one degree-zero coalgebra map between the tensor coalgebras of A\[1\] and B\[1\] that commutes with the A∞ differentials. It is a quasi-isomorphism when f₁ induces an isomorphism on cohomology; the higher fₙ give room to build an inverse.
+**Definition.** An A∞-morphism from A to B is a sequence of maps fₙ from n-fold tensors of A to B, for n ≥ 1. Together they form one coalgebra map between the tensor coalgebras of A\[1\] and B\[1\] that commutes with the A∞ differentials. It is a quasi-isomorphism when f₁ induces an isomorphism on cohomology.
 
 **Problem.** Over a field, every A∞ quasi-isomorphism has an inverse up to homotopy. So being A∞ quasi-isomorphic is an equivalence relation that needs no chains of maps in alternating directions.
 
-**How the definition helps.** Over a field each A∞-algebra is homotopy equivalent to a minimal one, and a quasi-isomorphism of minimal ones has invertible f₁, so it inverts degree by degree (our own). A strict inverse can fail for a free dg resolution of k\[x\]/(x²) with degree-zero part k\[x\] (our own). Any dg map back sends x to a square-zero polynomial, hence to zero, so it cannot invert the cohomology map.
+**How the definition helps.** Over a field each A∞-algebra is homotopy equivalent to a minimal one, which has zero differential (our own). A quasi-isomorphism of minimal ones has invertible f₁, so it inverts one word length at a time (our own). A strict inverse can fail for a free dg resolution of k\[x\]/(x²) with degree-zero part k\[x\] (our own). Any dg map back sends x to a square-zero polynomial, hence to zero, so it cannot invert the cohomology map.
 
 **Paper or page:** [Ainfinity-algebra Structure in Cohomology and its Applications](https://arxiv.org/abs/2307.10300). It says: “Each weak equivalence of minimal A∞-algebras is an isomorphism.”
 
@@ -1886,7 +1886,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 55P62. arXiv math.KT, math.AT. Level 4: research.
 
-**Definition.** An A∞-algebra is a complex with operations mₙ of degree 2 − n for n ≥ 1: m₁ is the differential, m₂ is a product, and the higher mₙ record how associativity of m₂ holds up to coherent homotopy. It is minimal when m₁ = 0, so the underlying complex can be a cohomology H(A) with zero differential.
+**Definition.** An A∞-algebra is a complex with operations mₙ of degree 2 − n for n ≥ 1, where m₁ is the differential and m₂ is a product. The higher mₙ record how associativity of m₂ holds up to coherent homotopy. It is minimal when m₁ = 0.
 
 **Problem.** Over a field, every A∞-algebra A is A∞-quasi-isomorphic to a minimal A∞-algebra on its cohomology H(A). Its product m₂ is the product that H(A) inherits from A.
 
@@ -1924,9 +1924,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 18G80. arXiv math.KT, math.AG. Level 4: research.
 
-**Definition.** The dg endomorphism algebra E of a complex K is the complex of all graded maps from K to K with the commutator differential. Its cohomology is the Ext algebra, but E itself keeps the chain-level composition. K is compact when maps out of K commute with direct sums.
+**Definition.** The dg endomorphism algebra E of a complex K is the complex of all graded maps from K to K, with the commutator differential and composition as product. A complex K is compact when maps out of K in the derived category commute with direct sums.
 
-**Problem.** Let K be a compact complex on a ringed site whose dg endomorphism algebra E computes its Ext groups. Then the derived tensor product over E with K is a fully faithful functor from D(E), the derived category of dg E-modules, to D(𝒪).
+**Problem.** Let K be a compact complex of modules on a ringed site with structure sheaf 𝒪, whose dg endomorphism algebra E computes its Ext groups. Then the derived tensor product over E with K is a fully faithful functor from D(E), the derived category of dg E-modules, to D(𝒪).
 
 **How the definition helps.** The functor sends E to K, and E computes the maps from K to K, so it is fully faithful on E and its shifts (our own). Compactness of K extends this to everything built from E by triangles and direct sums, which is all of D(E) (our own). If K also generates D(𝒪), the functor is an equivalence, which is Keller's theorem (our own).
 
@@ -1946,7 +1946,7 @@
 
 **Problem.** A dg algebra over a field with a pure weight grading is formal.
 
-**How the definition helps.** Purity puts the cohomology of each weight-w piece in degree w, so cutting the piece off at degree w keeps that cohomology (our own). Let B be the sum over w of the weight-w piece, cut off above degree w and with only cocycles in degree w; then B is a subalgebra and B → A and B → H(A) are quasi-isomorphisms (our own). The work goes into finding weights, for example from Hodge theory or Galois actions.
+**How the definition helps.** Purity puts the cohomology of each weight-w piece in degree w, so cutting the piece off at degree w keeps that cohomology (our own). Let B be the sum over w of the weight-w piece, cut off above degree w and with only cocycles in degree w (our own). Then B is a subalgebra, and B → A and B → H(A) are quasi-isomorphisms (our own). The work goes into finding weights, for example from Hodge theory or Galois actions.
 
 **Paper or page:** [Weight structures and formality](https://arxiv.org/abs/2406.19142). It says: “A weight structure is a naturally occurring grading on certain differential graded algebras. If this weight satisfies a purity property, one can deduce formality.”
 
@@ -1960,7 +1960,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 16E40. arXiv math.KT, math.RA. Level 4: research.
 
-**Definition.** For a graded algebra H, HH(n, m) is the part of Hochschild cohomology from cochains with n inputs that raise degree by m. A higher product mₙ of a minimal A∞-structure is such a cochain with m = 2 − n (our own). H is intrinsically formal when every dg algebra with cohomology H connects to H by a zigzag of dg algebra quasi-isomorphisms.
+**Definition.** For a graded algebra H, HH(n, m) is the part of Hochschild cohomology from cochains with n inputs that raise degree by m. A minimal A∞-structure on H adds to the product higher products mₙ for n ≥ 3, where mₙ has n inputs and raises degree by 2 − n (our own). H is intrinsically formal when every dg algebra with cohomology H connects to H by a zigzag of dg algebra quasi-isomorphisms.
 
 **Problem.** Let H be a graded algebra over a field with HH(n,2 − n)(H,H) = 0 for every n ≥ 3. Every minimal A∞-structure extending its product is A∞-isomorphic to H with no higher operations, so H is intrinsically formal.
 
@@ -1996,11 +1996,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 16E65 (Homological conditions on associative rings (generalizations of regular, Gorenstein, Cohen-Macaulay rings, etc.)), 16S38, 16W50. arXiv math.RA. Level 4: research.
 
-**Definition.** A connected graded k-algebra A is Artin–Schelter regular if it has finite global dimension d, polynomial growth, and the Gorenstein condition on both sides: Extⁱ(k, A) is zero except in degree d, where it is k with a degree shift. The Gorenstein condition makes the minimal resolution of k self-dual, read backwards (our own).
+**Definition.** A connected graded k-algebra A is Artin–Schelter regular if it has finite global dimension d, polynomial growth, and the Gorenstein condition on both sides. The Gorenstein condition says that Extⁱ(k, A) is zero except in degree d, where it is k with a degree shift.
 
 **Problem.** An Artin–Schelter regular algebra of global dimension 2, generated in degree 1 over an algebraically closed field, has two generators x, y and one quadratic relation. Up to a change of generators, the relation is xy − qyx with q ≠ 0, or xy − yx − y².
 
-**How the definition helps.** Self-duality of the resolution forces one quadratic relation with an invertible coefficient matrix (our own). With n generators the Hilbert series is then 1/(1 − nt + t²), and polynomial growth with nonnegative dimensions forces n = 2. Invertible bilinear forms in two variables, up to congruence and scalars, give the two relations (our own).
+**How the definition helps.** The Gorenstein condition makes the minimal resolution of k self-dual, read backwards (our own). This self-duality forces one quadratic relation with an invertible coefficient matrix (our own). With n generators the Hilbert series is then 1/(1 − nt + t²), and polynomial growth with nonnegative dimensions forces n = 2. Invertible bilinear forms in two variables, up to congruence and scalars, give the two relations (our own).
 
 **nLab:** [Artin-Schelter regular algebra](https://ncatlab.org/nlab/show/Artin-Schelter+regular+algebra). It says: “A is Artin-Schelter regular (AS regular) if the following three conditions hold: it is of finite global dimension d”
 
@@ -2014,7 +2014,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 16E65 (Homological conditions on associative rings (generalizations of regular, Gorenstein, Cohen-Macaulay rings, etc.)), 18G80, 16G50. arXiv math.RT, math.RA. Level 4: research.
 
-**Definition.** A finitely generated module is Gorenstein projective if it is a cycle in a complete resolution, a doubly infinite exact complex of finitely generated projectives that stays exact under Hom(−, R). The singularity category is the bounded derived category of finitely generated modules modulo perfect complexes, so there a module is a shift of its syzygies.
+**Definition.** A finitely generated module is Gorenstein projective if it is a cycle in a complete resolution. A complete resolution is a doubly infinite exact complex of finitely generated projectives that stays exact under Hom(−, R). The singularity category is the bounded derived category of finitely generated modules modulo the bounded complexes of finitely generated projectives.
 
 **Problem.** Over an Iwanaga–Gorenstein ring, the stable category of finitely generated Gorenstein projectives is triangulated equivalent to the singularity category. For a finite-dimensional self-injective algebra, every finitely generated module is Gorenstein projective, giving its stable module category.
 
@@ -2032,11 +2032,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 16G10 (Representations of associative Artinian rings), 16E10, 20C08. arXiv math.RT. Level 4: research.
 
-**Definition.** A cellular algebra has a basis Cλ(s,t), with λ in a finite poset and s, t in a finite set for λ, and an anti-involution that swaps s and t. Modulo lower cells, left multiplication by a changes only the first index, with coefficients that do not depend on t. This makes the Cartan matrix factor as C = DᵀD, with D the decomposition matrix (our own).
+**Definition.** A cellular algebra has a basis Cλ(s,t), with λ in a finite poset and s, t in a finite set for λ, and an anti-involution that swaps s and t. Modulo lower cells, left multiplication by a changes only the first index, with coefficients that do not depend on t.
 
-**Problem.** For a cellular algebra over a field, three conditions are equivalent: finite global dimension, being quasi-hereditary, and Cartan determinant 1 (König and Xi).
+**Problem.** For a cellular algebra over a field, three conditions are equivalent: finite global dimension, being quasi-hereditary, and Cartan determinant 1. The Cartan matrix counts how often each simple module occurs in each indecomposable projective module.
 
-**How the definition helps.** Since C = DᵀD, the Cartan determinant is a positive integer. Finite global dimension makes it ±1 by Eilenberg's theorem, hence 1 (our own summary). König and Xi show that determinant 1 forces quasi-heredity, and quasi-hereditary algebras have finite global dimension.
+**How the definition helps.** The cellular structure makes the Cartan matrix factor as C = DᵀD, with D the decomposition matrix, so the Cartan determinant is a positive integer (our own). Finite global dimension makes it ±1 by Eilenberg's theorem, hence 1 (our own summary). König and Xi show that determinant 1 forces quasi-heredity, and quasi-hereditary algebras have finite global dimension.
 
 **Wikipedia:** [Cellular algebra](https://en.wikipedia.org/wiki/Cellular_algebra). It says: “A is quasi-hereditary (i.e. its module category is a highest-weight category).”
 
@@ -2058,7 +2058,7 @@
 
 **Paper or page:** [τ-tilting theory -- An introduction](https://arxiv.org/abs/2106.00426v3), [τ-tilting theory -- An introduction](https://arxiv.org/abs/2106.00426v3). It says: “Moreover, this filtration is unique up-to-isomorphism.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Higher Auslander algebras match cluster tilting modules one to one
 
@@ -2066,9 +2066,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 16G10 (Representations of associative Artinian rings), 16E10, 16G70. arXiv math.RT. Level 4: research.
 
-**Definition.** A d-Auslander algebra is a finite-dimensional algebra with global dimension at most d + 1 and dominant dimension at least d + 1; d = 1 gives the Auslander algebras. A finite-dimensional module M is d-cluster tilting if the modules with no Ext in degrees 1 to d − 1 against M, on either side, are exactly the summands of finite sums of copies of M.
+**Definition.** A d-Auslander algebra is a finite-dimensional algebra with global dimension at most d + 1 and dominant dimension at least d + 1. A finite-dimensional module M is d-cluster tilting if two classes of modules both equal the summands of finite sums of copies of M. These are the modules X with Extⁱ(X, M) = 0 for 0 &lt; i &lt; d, and the modules X with Extⁱ(M, X) = 0 for 0 &lt; i &lt; d.
 
-**Problem.** Iyama's correspondence sends a d-cluster tilting pair (Λ, M) to End(M)ᵒᵖ and gives a bijection from equivalence classes of such pairs to Morita classes of d-Auslander algebras. At d = 1 it is Auslander's correspondence.
+**Problem.** Iyama's correspondence sends a d-cluster tilting module M over an algebra Λ to End(M)ᵒᵖ. It gives a bijection from equivalence classes of such pairs (Λ, M) to Morita classes of d-Auslander algebras, and at d = 1 it is Auslander's correspondence.
 
 **How the definition helps.** Replacing the bound 2 by d + 1 in both inequalities is all it takes to state the higher correspondence. For d = 1 the Ext condition is empty, so M must contain every indecomposable module, as in Auslander's case. The work goes into Iyama's higher Auslander–Reiten theory (our own summary).
 
@@ -2092,7 +2092,7 @@
 
 **Paper or page:** [τ-tilting theory -- An introduction](https://arxiv.org/abs/2106.00426v3). It says: “The map S(−): wide-A → sbrick-A is a bijection with inverse Filt(−): sbrick-A → wide-A.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining cluster categories as orbit categories makes them 2-Calabi–Yau
 
@@ -2118,7 +2118,7 @@
 
 *True by definition. Confidence: medium.* MSC 16G20 (Representations of quivers and partially ordered sets), 53C26, 14D21. arXiv math.AG, math.RT. Level 4: research.
 
-**Definition.** Fix a quiver with vertex set I, a dimension vector v and a framing vector w. A Nakajima quiver variety is μ⁻¹(ζ)/G<sub>v</sub>, where μ is the hyperkähler moment map on the cotangent space of framed representations, G<sub>v</sub> = ∏ U(v<sub>i</sub>), and ζ is a generic level. Its Cartan matrix is C = 2·1 − A, where A<sub>ij</sub> counts the edges between i and j in either direction and a loop counts twice.
+**Definition.** Fix a quiver with vertex set I, a dimension vector v and a framing vector w. A Nakajima quiver variety is μ⁻¹(ζ)/G<sub>v</sub>, where μ is the hyperkähler moment map on framed representations of the doubled quiver and G<sub>v</sub> = ∏ U(v<sub>i</sub>). The Cartan matrix of the quiver is C = 2·1 − A, where A<sub>ij</sub> counts the edges between i and j in either direction and a loop counts twice.
 
 **Problem.** For generic ζ, a nonempty Nakajima quiver variety is a smooth holomorphic symplectic manifold of complex dimension 2v·w − v·Cv.
 
@@ -2136,7 +2136,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 16G20 (Representations of quivers and partially ordered sets), 16G60. arXiv math.RT. Level 4: research.
 
-**Definition.** On the listed trees, label the vertices by nonnegative integers that become constant far out along every infinite end. The Euler–Tits form is the sum of squared labels minus the products across edges, computed on a finite connected subtree that contains every branch point and every change of label. A positive root is such a labeling with form equal to one.
+**Definition.** On a tree, an eventually constant labeling gives each vertex a nonnegative integer, with the labels constant far out along every infinite end. Its Euler–Tits form is the sum of squared labels minus the products across edges, computed on a finite connected subtree that contains every branch point and every change of label. A positive root is such a labeling with form equal to one.
 
 **Problem.** Let the quiver be connected, of type Aₙ, Dₙ, E₆, E₇, E₈, A∞, A∞,∞ or D∞, and eventually outward, meaning that far along each infinite end the arrows point away from the rest. Then every representation is a direct sum of indecomposables, and taking dimensions matches indecomposables one to one with positive roots.
 
@@ -2155,9 +2155,9 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 16G50 (Cohen-Macaulay modules in associative algebras), 16E05. arXiv math.RT. Level 4: research.
 
-**Definition.** Over an Artin algebra A, write M\* = Hom(M, A). A finitely generated module M is semi-Gorenstein-projective if Extⁱ(M, A) = 0 for all i &gt; 0. It is reflexive if the evaluation map M → M\*\* is an isomorphism, a test that the Ext conditions on M and M\* do not imply.
+**Definition.** Over an Artin algebra A, write M\* = Hom(M, A). A finitely generated module M is semi-Gorenstein-projective if Extⁱ(M, A) = 0 for all i &gt; 0. It is reflexive if the evaluation map M → M\*\* is an isomorphism.
 
-**Problem.** A finitely generated module over an Artin algebra is Gorenstein-projective exactly when it and its A-dual pass the extension test and it is reflexive. Equivalently, it occurs as a cycle in an exact complex of finitely generated projectives that stays exact after A-dualizing.
+**Problem.** A finitely generated module M over an Artin algebra is Gorenstein-projective exactly when M and M\* are semi-Gorenstein-projective and M is reflexive. Here Gorenstein-projective means that M occurs as a cycle in an exact complex of finitely generated projectives that stays exact after A-dualizing.
 
 **How the definition helps.** Reflexivity removes modules that pass both Ext tests but fail the double-dual test. The paper's three-dimensional module M(q), with q of infinite multiplicative order, passes both Ext tests, but its map to M\*\* is not even injective. The main step shows that the three tests build a doubly infinite projective complex that stays exact under duality.
 
@@ -2173,7 +2173,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 16G70 (Auslander-Reiten sequences (almost split sequences) and Auslander-Reiten quivers). arXiv math.RT, math.RA. Level 4: research.
 
-**Definition.** A τ-tilting pair (M, P) over a finite-dimensional algebra is a finite-dimensional module M with Hom(M, τM) = 0 and a finitely generated projective P with Hom(P, M) = 0. The numbers of distinct indecomposable summands of M and of P add up to the number of simple modules, so P fills the count when M is small.
+**Definition.** A τ-tilting pair (M, P) over a finite-dimensional algebra is a finite-dimensional module M with Hom(M, τM) = 0 and a finitely generated projective P with Hom(P, M) = 0. Here τ is the Auslander–Reiten translate. The numbers of distinct indecomposable summands of M and of P must add up to the number of simple modules.
 
 **Problem.** Basic τ-tilting pairs, with no repeated indecomposable summands, correspond one to one with functorially finite torsion classes. The class of a pair (M, P) consists of the quotients of finite direct sums of copies of M.
 
@@ -2191,11 +2191,11 @@
 
 *True by definition.* MSC 16G70 (Auslander-Reiten sequences (almost split sequences) and Auslander-Reiten quivers), 16G10. arXiv math.RT. Level 4: research.
 
-**Definition.** A finite-dimensional module M is τ-rigid if Hom(M, τM) = 0, where τ is the Auslander–Reiten translate. It is rigid if Ext¹(M, M) = 0, so every short exact sequence of M by M splits. The Auslander–Reiten formula makes the dual of Ext¹(M, M) a quotient of Hom(M, τM) (our own).
+**Definition.** A finite-dimensional module M is τ-rigid if Hom(M, τM) = 0, where τ is the Auslander–Reiten translate. It is rigid if Ext¹(M, M) = 0, so every short exact sequence of M by M splits.
 
 **Problem.** A τ-rigid module over a finite-dimensional algebra is rigid.
 
-**How the definition helps.** A quotient of the zero space is zero, so Ext¹(M, M) = 0. The work sits in the Auslander–Reiten formula, which identifies the dual of Ext¹(M, M) with Hom(M, τM) modulo maps that factor through injectives (our own explanation).
+**How the definition helps.** The Auslander–Reiten formula identifies the dual of Ext¹(M, M) with Hom(M, τM) modulo maps that factor through injectives (our own explanation). A quotient of the zero space is zero, so Ext¹(M, M) = 0.
 
 **Paper or page:** [$τ$-tilting theory -- An introduction](https://arxiv.org/abs/2106.00426v3). It says: “Let M be an A-module. If M is τ-rigid then M is rigid.”
 
@@ -2211,7 +2211,7 @@
 
 **Definition.** In the Morita bicategory, objects are algebras and morphisms are bimodules. Every algebra A has dual A<sup>op</sup>, with evaluation and coevaluation both given by A as a bimodule. A is separable if A is projective as a module over A ⊗ A<sup>op</sup>.
 
-**Problem.** Over a field k, an algebra is fully dualizable in the Morita bicategory exactly when it is finite-dimensional and separable. So fully extended framed 2D theories in this bicategory are classified by finite-dimensional separable algebras.
+**Problem.** Over a field k, an algebra is fully dualizable in the Morita bicategory exactly when it is finite-dimensional and separable. Here fully dualizable means that the evaluation and coevaluation bimodules have left and right adjoints.
 
 **How the definition helps.** A bimodule has an adjoint exactly when it is finitely generated projective on the correct side (our own explanation). The evaluation bimodule A over A ⊗ A<sup>op</sup> has its adjoints when A is projective there, which is separability. Coevaluation has its adjoints when A is finite projective over k (our own). The work moves into the 2D cobordism hypothesis, which turns these objects into theories.
 
@@ -2254,7 +2254,7 @@
 
 **Wikipedia:** [Frobenius algebra](https://en.wikipedia.org/wiki/Frobenius_algebra). It says: “are naturally isomorphic as A-modules”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Generalized Bernstein filtrations give Bernstein's inequality on singular rings
 
@@ -2262,7 +2262,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 16S32 (Rings of differential operators (associative algebraic aspects)), 16W70, 13N10. arXiv math.AC, math.RA. Level 4: research.
 
-**Definition.** For a connected graded algebra R, fix an integer w larger than the degrees of its homogeneous generators. Give each homogeneous differential operator δ the weight deg(δ) + w·ord(δ), its degree shift plus w times its order, and let filtration step n span the operators of weight at most n.
+**Definition.** The generalized Bernstein filtration is a filtration of the ring D of differential operators on a connected graded algebra R. Fix an integer w larger than the degrees of the homogeneous generators of R, and give each homogeneous operator δ the weight deg(δ) + w·ord(δ). Here deg is the degree shift and ord is the order, and step n of the filtration is the span of the operators of weight at most n.
 
 **Problem.** Let R be the invariant ring of a finite group acting linearly on a polynomial ring in characteristic zero. Then every nonzero finitely generated D-module has dimension at least dim R, which is Bernstein's inequality, and holonomic D-modules have finite length.
 
@@ -2284,7 +2284,7 @@
 
 **Problem.** Let R be a left distributive ring, which need not be associative or have an identity. Then R\[x\] is left Noetherian if and only if R is left Noetherian and weakly left s-unital.
 
-**How the definition helps.** The local identity lets the leading-coefficient argument of Hilbert's basis theorem run (our own reading). Our own example of failure is ℤ/2 with zero multiplication: it is Noetherian, but every additive subgroup of R\[x\] is an ideal, so R\[x\] has an infinite increasing chain of ideals. Corollary 50 shows that the condition is both necessary and sufficient.
+**How the definition helps.** The local identity lets the leading-coefficient argument of Hilbert's basis theorem run (our own reading). The condition excludes R = ℤ/2 with zero multiplication, which is Noetherian (our own example). There every additive subgroup of R\[x\] is an ideal, so R\[x\] has an infinite increasing chain of ideals (our own example). The source proves that the condition is both necessary and sufficient.
 
 **Paper or page:** [Ore Extensions of Abelian Groups with Operators](https://arxiv.org/abs/2410.16761v3). It says: “Suppose that R is a left distributive ring. Then R\[x\] is left Noetherian if and only if R is left Noetherian and weakly left s-unital.”
 
@@ -2316,9 +2316,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 16E65, 14A22. arXiv math.RA. Level 4: research.
 
-**Definition.** A Noetherian connected graded algebra A satisfies χ if, for every finitely generated graded module M and every j ≥ 0, graded Extʲ(k, M), summed over all internal shifts, is finite-dimensional. This is the finiteness that local cohomology needs (our own).
+**Definition.** A Noetherian connected graded algebra A satisfies χ if graded Extʲ(k, M), summed over all internal shifts, is finite-dimensional for every finitely generated graded module M and every j ≥ 0.
 
-**Problem.** A has a balanced dualizing complex exactly when A and its opposite satisfy χ and have finite local cohomological dimension. The dualizing complex is then the graded dual of the local cohomology of A.
+**Problem.** A Noetherian connected graded algebra A has a balanced dualizing complex exactly when A and its opposite satisfy χ and have finite local cohomological dimension. The dualizing complex is then the graded dual of the local cohomology of A.
 
 **How the definition helps.** Under χ the pieces of local cohomology are finite-dimensional, so its graded dual is a candidate dualizing complex (our own summary). Local cohomology is the derived functor of taking elements killed by a power of A≥1 (our own gloss). Van den Bergh proves that this candidate dualizes.
 
@@ -2339,7 +2339,7 @@
 
 **Problem.** Every non-degenerate Sklyanin algebra is a noetherian domain. It is Artin–Schelter regular of global dimension 3, a noncommutative analogue of k\[x,y,z\], with the same dimension as k\[x,y,z\] in each degree.
 
-**How the definition helps.** The definition removes exactly the parameters where these properties fail. At \[0:0:1\] the algebra is k⟨x,y,z⟩/(x², y², z²), so x is a zero divisor, and Walton showed that every degenerate Sklyanin algebra has zero divisors and is not noetherian on either side. The non-degenerate case rests on Artin, Tate and Van den Bergh's study of point modules on an elliptic curve.
+**How the definition helps.** The definition removes exactly the parameters where these properties fail. At \[0:0:1\] the algebra is k⟨x,y,z⟩/(x², y², z²), so x is a zero divisor. Walton showed that every degenerate Sklyanin algebra has zero divisors and is not noetherian on either side. The non-degenerate case rests on Artin, Tate and Van den Bergh's study of point modules on an elliptic curve.
 
 **Wikipedia:** [Sklyanin algebra](https://en.wikipedia.org/wiki/Sklyanin_algebra). It says: “Whenever \[a:b:c\] ∈ 𝔇 we call S<sub>a,b,c</sub> a degenerate Sklyanin algebra and whenever \[a:b:c\] ∈ P² ∖ 𝔇 we say the algebra is non-degenerate.”
 
@@ -2356,11 +2356,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 14A22. arXiv math.RA, math.AG. Level 4: research.
 
-**Definition.** Let A be a graded algebra generated in degree one by a finite-dimensional space V. A point module is a graded module M₀ ⊕ M₁ ⊕ ⋯ generated by M₀ with every Mₙ one-dimensional. Each step from the line Mₙ to the line Mₙ₊₁ is cut out by V, so it picks a point of ℙ(V\*) (our own).
+**Definition.** Let A be a graded algebra generated in degree one by a finite-dimensional space V. A point module is a graded module M₀ ⊕ M₁ ⊕ ⋯ generated by M₀ with every Mₙ one-dimensional.
 
 **Problem.** Truncated point modules of length d + 1, which stop at degree d, form a closed subscheme of the product of d copies of ℙ(V\*). For a quadratic Artin–Schelter regular algebra of dimension 3, the point modules form ℙ² or a cubic curve in ℙ², possibly singular or reducible.
 
-**How the definition helps.** A truncated module is a list of d points, and a relation of degree d acts as zero exactly when its multilinear form vanishes at that list, which is a closed condition (our own summary). The hard part is the Artin–Tate–Van den Bergh theorem that, for these regular algebras, the schemes stabilize to the graph of an automorphism.
+**How the definition helps.** Each step from the line Mₙ to the line Mₙ₊₁ is given by the action of V, so it picks a point of ℙ(V\*) (our own). So a truncated point module is a list of d points (our own summary). A relation of degree d acts as zero exactly when its multilinear form vanishes at that list, which is a closed condition (our own summary). The hard part is the Artin–Tate–Van den Bergh theorem that, for these regular algebras, the schemes stabilize to the graph of an automorphism.
 
 **Wikipedia:** [Sklyanin algebra](https://en.wikipedia.org/wiki/Sklyanin_algebra). It says: “Point modules are a way of finding projective geometry in the underlying structure of noncommutative graded rings.”
 
@@ -2376,11 +2376,11 @@
 
 *True by definition.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 16E65. arXiv math.RA. Level 4: research.
 
-**Definition.** A connected graded algebra A is Artin–Schelter regular of dimension d if it has global dimension d, polynomial growth (dim Aₙ bounded by a polynomial in n) and the Gorenstein property. The Gorenstein property says that Extⁱ(k, A) is zero for i ≠ d and is k shifted by some degree l for i = d. So dualizing the minimal resolution of k gives a resolution of k again, read backwards (our own).
+**Definition.** A connected graded algebra A is Artin–Schelter regular of dimension d if it has global dimension d, polynomial growth (dim Aₙ bounded by a polynomial in n) and the Gorenstein property. The Gorenstein property says that Extⁱ(k, A) is zero for i ≠ d and is k shifted by some degree l for i = d.
 
-**Problem.** The Hilbert series of A, whose n-th coefficient is the dimension of Aₙ, is 1/p(t) for a polynomial p with tˡ p(1/t) = (−1)ᵈ p(t). For example, three generators and three quadratic relations in dimension 3 force p(t) = (1 − t)³.
+**Problem.** Let A be Artin–Schelter regular of dimension d, and let H(t) be its Hilbert series, whose n-th coefficient is the dimension of Aₙ. Then H(t) = 1/p(t) for a polynomial p with tˡ p(1/t) = (−1)ᵈ p(t).
 
-**How the definition helps.** Both resolutions give the reciprocal Hilbert series p(t) as an alternating sum of tʲ over generator degrees j, and reversal exchanges j with l − j and adds sign (−1)ᵈ. This gives tˡ p(1/t) = (−1)ᵈ p(t). In the example the degrees give p(t) = 1 − 3t + 3t² − t³ (our own).
+**How the definition helps.** By the Gorenstein property, dualizing the minimal resolution of k gives a resolution of k again, read backwards (our own). Both resolutions give p(t) as an alternating sum of tʲ over generator degrees j, and reversal exchanges j with l − j and adds sign (−1)ᵈ. This gives tˡ p(1/t) = (−1)ᵈ p(t). For three generators and three quadratic relations in dimension 3, the degrees give p(t) = 1 − 3t + 3t² − t³ = (1 − t)³ (our own).
 
 **nLab:** [Artin-Schelter regular algebra](https://ncatlab.org/nlab/show/Artin-Schelter+regular+algebra). It says: “is Gorenstein: Ext<sub>A</sub><sup>i</sup>(\_A k,A) = 0 for i≠d and Ext<sub>A</sub><sup>d</sup>(\_A k,A) = k<sub>A</sub>.”
 
@@ -2412,9 +2412,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 16E40, 16E65. arXiv math.RA. Level 4: research.
 
-**Definition.** A is twisted Calabi–Yau of dimension d if it has a finite resolution by finitely generated projective bimodules and bimodule Extⁱ(A, A ⊗ Aᵒᵖ) is zero for i ≠ d and is Aν for i = d. Here Aν is A with the right action twisted by an automorphism ν, the Nakayama automorphism, and A is Calabi–Yau when ν can be taken inner (our own).
+**Definition.** An algebra A is twisted Calabi–Yau of dimension d if two conditions hold. It has a finite resolution by finitely generated projective bimodules, and bimodule Extⁱ(A, A ⊗ Aᵒᵖ) is zero for i ≠ d and is Aν for i = d. Here Aν is A with the right action twisted by an automorphism ν, the Nakayama automorphism, and A is Calabi–Yau when ν can be taken inner (our own).
 
-**Problem.** For h ∈ k\[x\], the algebra Aₕ generated by x, y with yx − xy = h(x) is twisted Calabi–Yau of dimension two with ν(x) = x and ν(y) = y + h′, so twisted Poincaré duality holds. In characteristic zero it is Calabi–Yau only for constant h.
+**Problem.** For h ∈ k\[x\], the algebra Aₕ generated by x, y with yx − xy = h(x) is twisted Calabi–Yau of dimension two, with ν(x) = x and ν(y) = y + h′. In characteristic zero it is Calabi–Yau only for constant h.
 
 **How the definition helps.** Allowing the twist ν lets one duality statement cover every Aₕ. Van den Bergh's duality theorem turns the Ext condition into twisted Poincaré duality between Hochschild cohomology and homology. The units of Aₕ are scalars, so ν is not inner when h′ ≠ 0, and then Aₕ is not Calabi–Yau (our own).
 
@@ -2431,9 +2431,9 @@
 
 *True by definition.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 16W50. arXiv math.RA. Level 4: research.
 
-**Definition.** The Zhang twist of a graded algebra A by a graded automorphism σ keeps the graded vector space and uses the product a ∗ b = aσᵐ(b) for a of degree m. A graded module twists the same way, v ∗ a = vσⁿ(a) for v of degree n (our own).
+**Definition.** The Zhang twist of a graded algebra A by a graded automorphism σ is the same graded vector space with a new product. The new product is a ∗ b = aσᵐ(b) for a of degree m. A graded module twists the same way, v ∗ a = vσⁿ(a) for v of degree n (our own).
 
-**Problem.** For a connected nonnegatively graded algebra A, a Zhang twist by a graded automorphism has an equivalent graded module category. The twist is Noetherian, or Artin–Schelter regular, exactly when A is.
+**Problem.** For a connected nonnegatively graded algebra A, a Zhang twist by a graded automorphism has an equivalent graded module category. The twist is Noetherian exactly when A is, and Artin–Schelter regular (a homological analogue of a polynomial ring) exactly when A is.
 
 **How the definition helps.** The module twist is a functor, and twisting back by σ⁻¹ inverts it, so the graded module categories are equivalent (our own). Zhang's theorem transfers Noetherianity and Artin–Schelter regularity through this equivalence for connected nonnegatively graded algebras.
 
@@ -2454,9 +2454,9 @@
 
 **Definition.** A return path at a vertex v is a nonempty directed path from v back to v that does not pass through v in between. Condition (K) asks that no vertex has exactly one return path, so every cycle has a second way round.
 
-**Problem.** Let E be a finite directed graph and K a field. Every ideal of the Leavitt path algebra Lₖ(E) is graded if and only if E satisfies Condition (K).
+**Problem.** For a finite directed graph E, the Leavitt path algebra over a field is generated by vertices, edges (degree 1) and reversed edges (degree −1). All its ideals are graded, that is, generated by homogeneous elements, exactly when E satisfies Condition (K).
 
-**How the definition helps.** A cycle c without exits, in the graph or in a quotient graph, gives a Laurent polynomial corner, and the ideal generated by v + c at its base v is not graded. Condition (K) excludes such cycles in every quotient by a hereditary saturated vertex set (our own). The graded ideal theorem shows that this is the only obstruction (our own).
+**How the definition helps.** Condition (K) says that neither E nor any quotient graph of E has a cycle that no edge leaves (our own). Such a cycle c based at v gives a corner isomorphic to the Laurent polynomials, and the ideal generated by v + c is not graded. The graded ideal theorem shows that this is the only obstruction (our own).
 
 **Paper or page:** [Classification and Ideal Lattices of Leavitt Path Algebras](https://arxiv.org/abs/2509.25464v1), [Classification and Ideal Lattices of Leavitt Path Algebras](https://arxiv.org/abs/2509.25464v1). It says: “Let E be a finite directed graph and L(E) its associated Leavitt path algebra over a field K. All ideals of L(E) are graded if and only if E satisfies Condition (K).”
 
@@ -2472,9 +2472,9 @@
 
 **Definition.** A cycle in a directed graph has an exit when some vertex on it emits an edge other than the next edge of the cycle. Condition (L) asks every cycle to have an exit.
 
-**Problem.** Let E be a nonempty finite directed graph and K a field. Its Leavitt path algebra is simple exactly when every vertex reaches every cycle and every sink, and every cycle has an exit.
+**Problem.** Let E be a nonempty finite directed graph, and L its Leavitt path algebra over a field K, generated by vertices, edges and reversed edges. Then L is simple exactly when every vertex reaches every cycle and every sink, and every cycle has an exit.
 
-**How the definition helps.** Exits remove the one obstruction from cycles, so simplicity reduces to reachability. Without an exit, a single loop gives K\[x, x⁻¹\], which is not simple; without reachability, two vertices and no edges give K × K, which is not simple (our own examples). Abrams and Aranda Pino prove the converse by reducing nonzero ideals to vertices or cycles (our own reading).
+**How the definition helps.** Each condition removes one obstruction to simplicity. Without an exit, a single loop gives K\[x, x⁻¹\], which is not simple (our own). Without reachability, two vertices and no edges give K × K, which is not simple (our own). Abrams and Aranda Pino prove the converse by reducing nonzero ideals to vertices or cycles (our own reading).
 
 **Paper or page:** [Monoids, dynamics and Leavitt path algebras](https://arxiv.org/abs/2409.00289v1). It says: “The Leavitt path algebra Lₖ(E) is a simple ring if and only if (1) Every vertex in E connects to every cycle and every sink of E, and (2) Every cycle in E has an exit.”
 
@@ -2489,9 +2489,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 16S90 (Torsion theories; radicals on module categories (associative algebraic aspects)), 18E10, 18E40. arXiv math.RA, math.CT. Level 4: research.
 
-**Definition.** A Gabriel filter is a nonempty family F of left ideals, closed under larger ideals and finite intersections, that contains (I : r) = {s ∈ R : sr ∈ I} for each I ∈ F and r ∈ R. It also contains J when some I ∈ F has (J : r) ∈ F for every r ∈ I. These are the closure rules of a hereditary torsion class, written for the cyclic modules R/I (our own).
+**Definition.** A Gabriel filter on a ring R is a nonempty family F of left ideals, closed under larger ideals and finite intersections, with two more rules. For I in F and r in R, the ideal (I : r) = {s ∈ R : sr ∈ I} is in F. A left ideal J is in F when some I in F has (J : r) in F for every r in I.
 
-**Problem.** For any ring R, the hereditary torsion classes in R-Mod correspond one-to-one to the Gabriel filters of left ideals of R. The class 𝒯 goes to the filter of ideals I with R/I in 𝒯.
+**Problem.** The hereditary torsion classes of left R-modules, the classes closed under submodules, quotients, direct sums and extensions, correspond one-to-one to the Gabriel filters on R. The class 𝒯 goes to the filter of left ideals I with R/I in 𝒯.
 
 **How the definition helps.** Every module is a sum of cyclic submodules, so a hereditary torsion class is fixed by which R/I it contains (our own). Closure under submodules and quotients gives the first rules, and closure under extensions gives the last rule (our own). The work goes into checking that the torsion modules of a Gabriel filter are closed under extensions.
 
@@ -2510,7 +2510,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 16T05 (Hopf algebras and their applications), 16T15. arXiv math.QA, math.RA. Level 4: research.
 
-**Definition.** A Hopf algebra is a bialgebra B with an antipode, a linear map S that is a convolution inverse of the identity: m(S ⊗ id)Δ = ηε = m(id ⊗ S)Δ. Here m, Δ, η and ε are the product, coproduct, unit and counit.
+**Definition.** A Hopf algebra is a bialgebra B with an antipode. A bialgebra is an algebra with product m and unit η, and a compatible coproduct Δ and counit ε. An antipode is a linear map S from B to B with m(S ⊗ id)Δ = ηε = m(id ⊗ S)Δ.
 
 **Problem.** For a bialgebra B, the functor −⊗B into Hopf trimodules over B is an equivalence of categories if and only if B has an antipode.
 
@@ -2528,11 +2528,11 @@
 
 *True by definition.* MSC 16T05 (Hopf algebras and their applications), 17B01. arXiv math.QA. Level 4: research.
 
-**Definition.** In the completed free algebra on two letters over a field of characteristic zero, let Δ be the continuous algebra map with Δ(a) = a ⊗ 1 + 1 ⊗ a on each letter. A series Φ is group-like if its constant term is 1 and ΔΦ = Φ ⊗ Φ; an associator is group-like.
+**Definition.** Take power series in two noncommuting letters over a field of characteristic zero. Let Δ be the continuous algebra map with Δ(a) = a ⊗ 1 + 1 ⊗ a for each letter a. A series Φ is group-like if its constant term is 1 and ΔΦ = Φ ⊗ Φ.
 
-**Problem.** The formal logarithm of an associator is a Lie series, a degree-by-degree sum of iterated brackets of the two letters.
+**Problem.** The formal logarithm of every group-like series is a Lie series, a degree-by-degree sum of iterated brackets of the two letters. This holds for every associator, because an associator is group-like by definition.
 
-**How the definition helps.** Φ ⊗ 1 and 1 ⊗ Φ commute, so the logarithm of ΔΦ = (Φ ⊗ 1)(1 ⊗ Φ) is log Φ ⊗ 1 + 1 ⊗ log Φ (our own proof). So log Φ is primitive. In characteristic zero, the primitive series of the completed free algebra are exactly the Lie series.
+**How the definition helps.** Since Δ is a continuous algebra map, Δ(log Φ) = log(ΔΦ) = log((Φ ⊗ 1)(1 ⊗ Φ)) (our own). The two factors commute, so this equals log Φ ⊗ 1 + 1 ⊗ log Φ (our own). So log Φ is primitive, which means that Δ treats it like a letter. In characteristic zero, the primitive series are exactly the Lie series.
 
 **nLab:** [Drinfeld associator](https://ncatlab.org/nlab/show/Drinfeld+associator). It says: “is a grouplike element”
 
@@ -2548,11 +2548,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 16T05 (Hopf algebras and their applications), 58B32, 16S35. arXiv math.QA, math.RA. Level 4: research.
 
-**Definition.** An H-comodule algebra A with coinvariants B is cleft when it has a comodule map γ: H → A that is invertible under convolution, γ(h₍₁₎)γ⁻¹(h₍₂₎) = ε(h)1 = γ⁻¹(h₍₁₎)γ(h₍₂₎). The map γ plays the role of a global section of a principal bundle, so it trivializes A as B ⊗ H.
+**Definition.** An H-comodule algebra is an algebra A with a coaction ρ: A → A ⊗ H of a Hopf algebra H that is an algebra map. Its coinvariants are the subalgebra B of all a with ρ(a) = a ⊗ 1. Then A is cleft if it has a cleaving map, a comodule map γ: H → A that is invertible under convolution.
 
-**Problem.** A right H-comodule algebra A over a field is cleft exactly when it is a crossed product of its coinvariants B with H, using a twisted action and a convolution-invertible cocycle. Equivalently, B ⊂ A is H-Galois with a left B-linear, right H-colinear isomorphism A ≅ B ⊗ H.
+**Problem.** A right H-comodule algebra A over a field is cleft exactly when it is a crossed product of its coinvariants B with H. A crossed product is B ⊗ H with a product twisted by an action of H on B and an invertible cocycle.
 
-**How the definition helps.** A normalized cleaving map gives a twisted action and cocycle by convolution (our own). The map b ⊗ h ↦ bγ(h) identifies the resulting crossed product with A. The cleft extension theorem of Doi–Takeuchi and Blattner–Cohen–Montgomery gives the converse and the equivalent normal basis criterion.
+**How the definition helps.** The cleaving map γ, normalized so that γ(1) = 1, gives a twisted action and a cocycle by convolution (our own). The map b ⊗ h ↦ bγ(h) identifies the resulting crossed product with A. The cleft extension theorem of Doi–Takeuchi and Blattner–Cohen–Montgomery gives the converse. It also shows that cleft means H-Galois with A ≅ B ⊗ H as left B-modules and right H-comodules.
 
 **Paper or page:** [Some interactions between Hopf Galois extensions and noncommutative rings](https://arxiv.org/abs/2103.12860), [Differential Calculi on Quantum Principal Bundles over Projective Bases](https://arxiv.org/abs/2110.03481). It says: “(i) There exists an invertible 2-cocycle and an action of H on A<sup>co H</sup> such that A≅A<sup>co H</sup> \#\_σ H. (ii) The extension A<sup>co H</sup> ⊂ A is H-cleft. (iii) A<sup>co H</sup> ⊂ A is a H-Galois extension and has the normal basis property.”
 
@@ -2566,15 +2566,15 @@
 
 *True by definition.* MSC 16T05 (Hopf algebras and their applications), 17B37. arXiv math.QA. Level 4: research.
 
-**Definition.** The Nichols algebra of a Yetter–Drinfeld module V is the braided tensor Hopf algebra T(V), with V primitive, modulo the largest graded braided Hopf ideal that lies in degrees two and higher.
+**Definition.** Let V be a Yetter–Drinfeld module, a vector space with a compatible action and coaction of a Hopf algebra. Its tensor algebra T(V) is a braided Hopf algebra in which each v in V is primitive, meaning Δ(v) = 1 ⊗ v + v ⊗ 1. The Nichols algebra of V is T(V) modulo the largest graded braided Hopf ideal in degrees two and higher.
 
-**Problem.** The primitive elements of the Nichols algebra of V are exactly the elements of V. An element x is primitive when Δ(x) = 1 ⊗ x + x ⊗ 1.
+**Problem.** The primitive elements of the Nichols algebra of V are exactly the elements of V.
 
-**How the definition helps.** The coproduct respects the grading, so primitives are spanned by homogeneous ones; those in degrees two and higher span a Yetter–Drinfeld submodule (our own). If nonzero, it generates a graded braided Hopf ideal in those degrees, whose preimage in T(V) contradicts maximality (our own). Degree-one elements stay primitive, and degree zero has no nonzero primitive (our own).
+**How the definition helps.** The primitive elements of degree two or higher span a Yetter–Drinfeld submodule, so if nonzero they generate a graded braided Hopf ideal in those degrees (our own). Its preimage in T(V) would be larger than the largest such ideal (our own). The coproduct respects the grading, so homogeneous elements span the primitive elements (our own). Degree-one elements stay primitive, and degree zero has no nonzero primitive element (our own).
 
 **Paper or page:** [Eight classes of new Hopf algebras of dimension 128 without the Chevalley property](https://arxiv.org/abs/1701.01991v1). It says: “R(0) = k, R(1) = V, R(1) generates the algebra R, P(R) = V.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dual coproducts encode product identities
 
@@ -2582,11 +2582,11 @@
 
 *True by definition.* MSC 16T05 (Hopf algebras and their applications), 11M32. arXiv math.QA, math.NT. Level 4: research.
 
-**Definition.** Encode a linear evaluation φ on words as the series F = ∑ φ(w) w. For the shuffle or the stuffle product ∗, the dual coproduct Δ gives ΔF the coefficient φ(u ∗ v) at u ⊗ v.
+**Definition.** The generating series of a linear map φ on words is F = ∑ φ(w) w, summed over all words w. Let ∗ be the shuffle or the stuffle product of words. Its dual coproduct Δ gives u ⊗ v in Δw the coefficient that w has in u ∗ v.
 
-**Problem.** Over a commutative ℚ-algebra, a linear evaluation φ with φ(empty word) = 1 preserves ∗ exactly when ΔF = F ⊗ F.
+**Problem.** Let φ be a linear map from words to a commutative ℚ-algebra with φ(empty word) = 1. Then φ(u ∗ v) = φ(u)φ(v) for all words u and v exactly when ΔF = F ⊗ F.
 
-**How the definition helps.** The dual coproduct puts every product identity in one coefficient of ΔF. In our own proof, compare the coefficient of u ⊗ v on both sides. The work for multiple zeta values lies in finding the right coproduct and proving the shuffle or stuffle identity for the evaluation.
+**How the definition helps.** By the definition of Δ, the coefficient of u ⊗ v in ΔF is φ(u ∗ v) (our own). In F ⊗ F that coefficient is φ(u)φ(v), so the two series agree exactly when φ preserves ∗ (our own). For multiple zeta values, the work lies in finding the right coproduct and proving the shuffle or stuffle identity for the evaluation.
 
 **Paper or page:** [AGZT-Lectures on formal multiple zeta values](https://arxiv.org/abs/2406.13630v1). It says: “Δ∗◇(Genφ(𝒜)) = Genφ(𝒜) ⊗ Genφ(𝒜).”
 
@@ -2600,9 +2600,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 16T05 (Hopf algebras and their applications), 58B32. arXiv math.QA, math.RA. Level 4: research.
 
-**Definition.** A left H-comodule algebra E with coaction ρ and coinvariants U is H-Galois if x ⊗ y ↦ ρ(x)(1 ⊗ y) is a bijection E ⊗ᵤ E → H ⊗ E, so E is a noncommutative principal bundle over U. A relative Hopf module is a left E-module with a left H-coaction δ satisfying δ(em) = ρ(e)δ(m).
+**Definition.** A left H-comodule algebra E has an algebra map ρ: E → H ⊗ E as coaction, and coinvariants U, the e with ρ(e) = 1 ⊗ e. It is H-Galois if x ⊗ y ↦ ρ(x)(1 ⊗ y) is a bijection from E ⊗ᵤ E to H ⊗ E. A relative Hopf module is a left E-module with a left H-coaction δ satisfying δ(em) = ρ(e)δ(m).
 
-**Problem.** Let U ⊂ E be H-Galois, with E faithfully flat as a right U-module. Then M ↦ E ⊗ M over U is an equivalence from U-modules to relative Hopf modules, with inverse given by taking coinvariants.
+**Problem.** Let U ⊂ E be H-Galois, with E faithfully flat as a right U-module, meaning that E ⊗ᵤ − preserves and detects exact sequences. Then M ↦ E ⊗ᵤ M is an equivalence from left U-modules to relative Hopf modules, with inverse given by taking coinvariants.
 
 **How the definition helps.** The Galois bijection identifies the relative Hopf module compatibility law with descent data for U → E (our own). Faithfully flat descent therefore identifies these objects with left U-modules. Extension of scalars and coinvariants give the two functors.
 
@@ -2618,11 +2618,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 16T05 (Hopf algebras and their applications), 58B32. arXiv math.QA, math.RA. Level 4: research.
 
-**Definition.** A quantum torsor is an algebra T with a unital algebra map μ: T → T ⊗ Tᵒᵖ ⊗ T, a ternary operation like x y⁻¹ z (our own gloss), with (μ⊗id⊗id)μ = (id⊗id⊗μ)μ. Multiplying the first two factors of μ(t) gives 1 ⊗ t, and multiplying the last two gives t ⊗ 1.
+**Definition.** A quantum torsor is an algebra T with a unital algebra map μ: T → T ⊗ Tᵒᵖ ⊗ T. The map μ is dual to the operation x y⁻¹ z of a group (our own gloss) and satisfies (μ⊗id⊗id)μ = (id⊗id⊗μ)μ. Multiplying the first two factors of μ(t) gives 1 ⊗ t, and multiplying the last two gives t ⊗ 1.
 
-**Problem.** Every faithfully flat H-Galois object T is a quantum torsor, and the Hopf algebra Hᵣ(T) built from the torsor structure alone is isomorphic to H. Conversely, a faithfully flat quantum torsor is a Galois object over Hᵣ(T).
+**Problem.** Let T be a faithfully flat H-Galois object, an algebra with an H-coaction whose Galois map T ⊗ T → T ⊗ H is bijective. Then T is a quantum torsor, and the Hopf algebra Hᵣ(T) built from μ alone is isomorphic to H.
 
-**How the definition helps.** The coaction and the translation map h ↦ can⁻¹(1⊗h) give μ by applying translation to the coaction’s Hopf factor (our own). Schauenburg’s faithfully flat descent theorem reconstructs Hᵣ(T) inside Tᵒᵖ ⊗ T and identifies it with H for the original Galois object.
+**How the definition helps.** The coaction T → T ⊗ H, followed by sending h to the preimage of 1 ⊗ h under the Galois map, gives μ (our own). Schauenburg’s faithfully flat descent theorem reconstructs Hᵣ(T) inside Tᵒᵖ ⊗ T and identifies it with H. Conversely, it makes every faithfully flat quantum torsor a Galois object over Hᵣ(T).
 
 **Paper or page:** [Some interactions between Hopf Galois extensions and noncommutative rings](https://arxiv.org/abs/2103.12860), [Some interactions between Hopf Galois extensions and noncommutative rings](https://arxiv.org/abs/2103.12860). It says: “Let T be a faithfully flat H-Galois object. Then T is a quantum K-torsor with associated map μ:T → T ⊗ Tᵒᵖ ⊗ T defined by”
 
@@ -2636,11 +2636,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 16T05 (Hopf algebras and their applications), 16T10, 18M15. arXiv math.QA, math.RA. Level 4: research.
 
-**Definition.** A quasi-fiber functor from a finite tensor category to finite-dimensional vector spaces is faithful, exact and linear. It carries specified natural isomorphisms F(X)⊗F(Y) ≅ F(X⊗Y) and a compatible unit isomorphism, without requiring the associativity diagram to commute.
+**Definition.** A quasi-Hopf algebra H is like a Hopf algebra, but its coproduct is coassociative only up to conjugation by an invertible φ in H⊗H⊗H. A quasi-fiber functor is a faithful exact linear functor F from a finite tensor category to finite-dimensional vector spaces. It has natural isomorphisms F(X)⊗F(Y) ≅ F(X⊗Y) and a unit isomorphism, which need not respect associativity.
 
 **Problem.** The modules over a quasi-Hopf algebra form a monoidal category whose associativity isomorphisms are given by φ, so they need not be trivial. Conversely, a finite tensor category with a quasi-fiber functor is the module category of a quasi-Hopf algebra.
 
-**How the definition helps.** The quasi-bialgebra pentagon makes the action of φ a coherent associator on modules (our own). Conversely, the tensor comparisons of a quasi-fiber functor reconstruct the coproduct, and their associativity defect reconstructs φ. Quasi-Hopf Tannaka reconstruction uses rigidity to produce the quasi-antipode (our own).
+**How the definition helps.** The pentagon condition on φ makes its action a coherent associator on modules (our own). Conversely, the tensor comparisons of a quasi-fiber functor reconstruct the coproduct, and their associativity defect reconstructs φ. Quasi-Hopf Tannaka reconstruction uses rigidity to produce the quasi-antipode (our own).
 
 **nLab:** [quasi-Hopf algebra](https://ncatlab.org/nlab/show/quasi-Hopf+algebra), [Drinfeld-Kohno theorem](https://ncatlab.org/nlab/show/Drinfeld-Kohno+theorem). It says: “In RCFT, the monoidal categories appearing can be, by Tannaka reconstruction considered as categories of modules of Hopf algebra-like objects where the flexibility of associativity coherence in building a theory were natural thus leading to quasi-Hopf algebras.”
 
@@ -2655,7 +2655,7 @@
 
 *True by definition.* MSC 16T05 (Hopf algebras and their applications), 11M32. arXiv math.QA, math.NT. Level 4: research.
 
-**Definition.** Let H be a connected graded Hopf algebra over ℚ with positive-weight part H₊. The map D<sub>m</sub> applies the coproduct and keeps the left factor only as an indecomposable, its class in the weight-m part of H₊/H₊², so left factors that are products die.
+**Definition.** Let H be a connected graded Hopf algebra over ℚ with positive-weight part H₊. Let Lₘ be the weight-m part of H₊/H₊², the indecomposables, where products become zero. The map D<sub>m</sub>: H → Lₘ ⊗ H applies the coproduct, then projects the left factor to weight m and takes its class in Lₘ.
 
 **Problem.** For each m &gt; 0, D<sub>m</sub> is a derivation: D<sub>m</sub>(ab) = D<sub>m</sub>(a)(1 ⊗ b) + (1 ⊗ a)D<sub>m</sub>(b).
 
@@ -2673,7 +2673,7 @@
 
 *True by definition.* MSC 16T10 (Bialgebras), 16T25, 18M15. arXiv math.QA, math.RA. Level 4: research.
 
-**Definition.** A bialgebra H is quasitriangular if an invertible R in H ⊗ H swaps the coproduct, Δᵒᵖ(h) = R Δ(h) R⁻¹ for all h, and splits under it: (Δ ⊗ id)(R) = R₁₃R₂₃ and (id ⊗ Δ)(R) = R₁₃R₁₂. Here R₁₃ is R placed in the first and third tensor factors.
+**Definition.** A bialgebra H is quasitriangular if it has an invertible R in H ⊗ H with two properties. It swaps the coproduct: Δᵒᵖ(h) = R Δ(h) R⁻¹ for all h, where Δᵒᵖ is Δ with its two factors exchanged. It splits under the coproduct: (Δ ⊗ id)(R) = R₁₃R₂₃ and (id ⊗ Δ)(R) = R₁₃R₁₂, where Rᵢⱼ puts R in factors i and j.
 
 **Problem.** In a quasitriangular bialgebra, R satisfies the quantum Yang–Baxter equation R₁₂R₁₃R₂₃ = R₂₃R₁₃R₁₂. So every H-module gives a solution of this equation, and hence representations of the braid groups.
 
@@ -2692,9 +2692,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 16Y60 (Semirings), 11R29. arXiv math.AG, math.RA. Level 4: research.
 
-**Definition.** For a number field K, the totally nonnegative integers form the semiring S of algebraic integers a of K with σ(a) ≥ 0 at every real embedding σ, so the semiring remembers signs. An S-module is reflexive when the evaluation map to its S-linear double dual is an isomorphism.
+**Definition.** The totally nonnegative integers of a number field K are the algebraic integers a of K with σ(a) ≥ 0 for every real embedding σ. They form a semiring S, closed under sums and products but not under subtraction. An S-module is reflexive when the evaluation map to its S-linear double dual is an isomorphism.
 
-**Problem.** The reflexive Picard group of the semiring of totally nonnegative integers of a number field is the narrow class group of the field.
+**Problem.** The reflexive Picard group of S, a group of classes of reflexive S-modules, is the narrow class group of K. The narrow class group is the group of fractional ideals modulo the principal ideals with a totally positive generator.
 
 **How the definition helps.** Every nonzero element of the semiring is positive at every real embedding, so only totally positive generators are available (our own). The quoted reflexive Picard group theorem identifies the module classes with fractional ideals modulo principal ideals with totally positive generators. That quotient is the narrow class group.
 

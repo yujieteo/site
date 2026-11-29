@@ -4,15 +4,15 @@
 
 *True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A lower Dedekind cut is a set of rationals that is neither empty nor all of ℚ, contains every rational below each member, and has no greatest member. The sum of two cuts is the set of all sums a + b with a from the first cut and b from the second.
+**Definition.** A lower Dedekind cut is a nonempty proper subset of ℚ that contains every rational below each member and has no greatest member. The sum of two cuts is the set of all sums a + b with a from the first cut and b from the second.
 
 **Problem.** Addition of lower Dedekind cuts is associative.
 
-**How the definition helps.** Both (α + β) + γ and α + (β + γ) are the set of all sums a + b + c with one rational from each cut, because rational addition is associative. The only work is to check that a set of such sums is again a cut.
+**How the definition helps.** Both groupings give the set of all sums a + b + c with one rational from each cut, because rational addition is associative. The only work is to check that a set of such sums is again a cut.
 
 **Paper or page:** [Addition of Cuts is Associative](https://proofwiki.org/wiki/Addition_of_Cuts_is_Associative). It says: “(α + β) + γ = α + (β + γ)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Constant sequences embed the rationals in the Cauchy reals
 
@@ -20,7 +20,7 @@
 
 *True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A Cauchy real is a class of rational Cauchy sequences, those whose late terms all lie within any given tolerance of each other, where two sequences are equal when their difference tends to zero. Sums and products are taken term by term.
+**Definition.** A rational Cauchy sequence is one whose late terms all lie within any given tolerance of each other. A Cauchy real is a class of such sequences, where two sequences are in the same class when their difference tends to zero. Sums and products are taken term by term.
 
 **Problem.** Constant sequences give distinct Cauchy reals for distinct rationals and preserve addition and multiplication.
 
@@ -28,7 +28,7 @@
 
 **Paper or page:** [Embedding Division Ring into Quotient Ring of Cauchy Sequences](https://proofwiki.org/wiki/Embedding_Division_Ring_into_Quotient_Ring_of_Cauchy_Sequences). It says: “φ is a distance-preserving ring monomorphism.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting single points as intervals gives the intermediate value theorem without exceptions
 
@@ -44,7 +44,7 @@
 
 **Wikipedia:** [Interval (mathematics)](https://en.wikipedia.org/wiki/Interval_%28mathematics%29). It says: “The intervals are precisely the connected subsets of ℝ. It follows that the image of an interval by any continuous function from ℝ to ℝ is also an interval. This is one formulation of the intermediate value theorem.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Keeping endpoints makes nested closed intervals share a point
 
@@ -52,15 +52,15 @@
 
 *Rules out counterexamples.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A closed interval \[a, b\] keeps its endpoints: it contains every real x with a ≤ x ≤ b. Intervals are nested when each lies inside the one before, so every left endpoint is at most every right endpoint (our own).
+**Definition.** A closed interval \[a, b\] keeps its endpoints: it contains every real x with a ≤ x ≤ b. Intervals are nested when each lies inside the one before.
 
 **Problem.** Nested nonempty bounded closed intervals have a common point. If their lengths tend to zero, the common point is unique.
 
-**How the definition helps.** Completeness gives the left endpoints a least upper bound, because every right endpoint bounds them, and it lies in every interval because each interval keeps its endpoints (our own). Two distinct common points would keep every length at least their distance (our own). The open intervals (0, 1/n) show that endpoints matter: they have no common point (our own).
+**How the definition helps.** Nesting puts every left endpoint at or below every right endpoint, so completeness gives the left endpoints a least upper bound s (our own). Each interval keeps its endpoints, and s lies between them, so s is in every interval (our own). Two distinct common points would keep every length at least their distance (our own). The open intervals (0, 1/n) show that endpoints matter: they have no common point (our own).
 
 **Wikipedia:** [Nested intervals](https://en.wikipedia.org/wiki/Nested_intervals). It says: “Every interval in the sequence is contained in the previous one”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lim sup and lim inf always exist, so convergence means they agree
 
@@ -70,13 +70,13 @@
 
 **Definition.** The limit superior of a sequence is the limit of the suprema of its tails, and the limit inferior is the limit of their infima. The suprema decrease, the infima increase, and every term lies between them, so both limits exist in the extended reals.
 
-**Problem.** A sequence of extended reals converges exactly when its lim inf equals its lim sup. Theorems such as Fatou's lemma can be stated for sequences that need not converge.
+**Problem.** A sequence of extended reals converges exactly when its limit inferior equals its limit superior. Theorems such as Fatou’s lemma can be stated for sequences that need not converge.
 
-**How the definition helps.** Each term lies between its tail infimum and tail supremum, so if both tend to the same value, the sequence is squeezed to it, including at either infinity. Conversely, convergence eventually puts each tail inside any neighbourhood of the limit, so both tail limits equal it (our own). Fatou’s lemma uses these always-defined lower limits for nonnegative measurable functions (our own).
+**How the definition helps.** Each term lies between its tail infimum and tail supremum, so if both tend to the same value, the sequence is squeezed to it. Conversely, convergence eventually puts each tail inside any neighbourhood of the limit, so both tail limits equal it (our own). Fatou’s lemma uses these always-defined lower limits for nonnegative measurable functions (our own).
 
 **Wikipedia:** [Limit inferior and limit superior](https://en.wikipedia.org/wiki/Limit_inferior_and_limit_superior). It says: “If the terms in the sequence are real numbers, the limit superior and limit inferior always exist, as the real numbers together with ±∞ (i.e. the extended real number line) are complete.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nearby set members make closed sets attain their bounds
 
@@ -92,7 +92,7 @@
 
 **Paper or page:** [Closed Subset of Real Numbers with Lower Bound contains Infimum](https://proofwiki.org/wiki/Closed_Subset_of_Real_Numbers_with_Lower_Bound_contains_Infimum). It says: “Then A contains its infimum.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Negation turns least upper bounds into greatest lower bounds
 
@@ -102,15 +102,15 @@
 
 **Definition.** Define the infimum of a set by negation: negate every member, take the supremum, the least upper bound, and negate the result.
 
-**Problem.** For every nonempty real set bounded below, its greatest lower bound equals the negative of the supremum of its negatives.
+**Problem.** For every nonempty real set bounded below, this infimum exists and is the greatest lower bound of the set.
 
-**How the definition helps.** Negation reverses order, so it turns lower bounds of the set into upper bounds of the negatives, and the greatest lower bound into the least upper bound (our own). Completeness gives the negatives a supremum because they form a nonempty set bounded above (our own).
+**How the definition helps.** Negation reverses order, so it turns the lower bounds of the set into the upper bounds of the negatives (our own). So it turns the greatest lower bound into the least upper bound (our own). Completeness gives the negatives a supremum because they form a nonempty set bounded above (our own).
 
 **Wikipedia:** [Infimum and supremum](https://en.wikipedia.org/wiki/Infimum_and_supremum). It says: “The infimum is, in a precise sense, dual to the concept of a supremum.”
 
 **Paper or page:** [Negative of Supremum is Infimum of Negatives](https://proofwiki.org/wiki/Negative_of_Supremum_is_Infimum_of_Negatives). It says: “where sup and inf denote the supremum and infimum respectively.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Open lower cuts give a rational boundary only one copy
 
@@ -118,11 +118,11 @@
 
 *Rules out counterexamples.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A lower Dedekind cut is a set containing some but not all rationals, containing every rational below each member, and having no greatest member. The last condition forbids a cut from containing its rational boundary q, since q would then be its greatest member.
+**Definition.** A lower Dedekind cut is a set containing some but not all rationals, containing every rational below each member, and having no greatest member.
 
 **Problem.** For each rational q, exactly one lower Dedekind cut has q as its least rational upper bound.
 
-**How the definition helps.** The cut must omit q, so it lies inside the rationals below q, and it contains each of them since none can bound the cut (our own). All rationals below q do form a cut, because another rational always lies between two distinct rationals. Allowing a greatest member would give a second cut, the same set with q added.
+**How the definition helps.** The cut cannot contain q, since q would then be its greatest member. So it lies inside the rationals below q, and it contains each of them since none can bound the cut (our own). All rationals below q do form a cut, because another rational always lies between two distinct rationals. Allowing a greatest member would give a second cut, the same set with q added.
 
 **nLab:** [Dedekind cut](https://ncatlab.org/nlab/show/Dedekind+cut). It says: “we get two cuts for each rational number and must (as in the previous section) pass to a quotient”
 
@@ -140,11 +140,11 @@
 
 **Problem.** For bounded real sequences, the limit superior of their sum cannot exceed the sum of their limit superiors.
 
-**How the definition helps.** On every tail, the sum of the two tail suprema bounds the summed sequence, so the tail supremum of the sum is at most that sum (our own). Taking limits gives the inequality (our own).
+**How the definition helps.** On every tail, each term aₙ + bₙ is at most the sum of the two tail least upper bounds (our own). So the least upper bound of the tail of the sum is at most that sum, and taking limits gives the inequality (our own).
 
 **Wikipedia:** [Limit inferior and limit superior](https://en.wikipedia.org/wiki/Limit_inferior_and_limit_superior). It says: “lim supₙ→∞ (aₙ + bₙ) ≤ lim supₙ→∞ aₙ + lim supₙ→∞ bₙ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The approximation definition makes suprema add
 
@@ -160,7 +160,7 @@
 
 **Paper or page:** [Supremum of Sum equals Sum of Suprema](https://proofwiki.org/wiki/Supremum_of_Sum_equals_Sum_of_Suprema). It says: “sup(A + B) = sup A + sup B”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The betweenness definition makes intersections of real intervals intervals
 
@@ -176,7 +176,7 @@
 
 **Paper or page:** [Equivalence of Definitions of Real Interval](https://proofwiki.org/wiki/Equivalence_of_Definitions_of_Real_Interval). It says: “To prove the other direction, we distinguish according to if the subset is bounded on the left or on the right, and use the Continuum Property.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Using lim sup gives a radius of convergence for every power series
 
@@ -202,15 +202,15 @@
 
 *True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** In the cut construction, a real number is a lower Dedekind cut, a nonempty proper subset of ℚ that contains every rational below each member and has no greatest member. Reals are ordered by inclusion, so an upper bound of a set of cuts is a cut containing all of them.
+**Definition.** A lower Dedekind cut is a nonempty proper subset of ℚ that contains every rational below each member and has no greatest member. In the cut construction, a real number is a lower Dedekind cut, and reals are ordered by inclusion. So an upper bound of a set of cuts is a cut that contains all of them.
 
 **Problem.** Every non-empty set S of real numbers with an upper bound has a least upper bound, namely the union ⋃S of its cuts.
 
-**How the definition helps.** Since the order is inclusion, the union contains every cut in S and lies inside every upper bound (our own). It is a cut: it is nonempty, it lies inside a given upper bound so it is proper, and each member comes from a cut that supplies every smaller rational and a larger member (our own).
+**How the definition helps.** Since the order is inclusion, the union contains every cut in S and lies inside every upper bound (our own). The union is nonempty, and it is proper because it lies inside a given upper bound (our own). Each member comes from a cut that supplies every smaller rational and a larger member (our own).
 
 **Wikipedia:** [Construction of the real numbers](https://en.wikipedia.org/wiki/Construction_of_the_real_numbers), [Least-upper-bound property](https://en.wikipedia.org/wiki/Least-upper-bound_property). It says: “If a nonempty set S of real numbers has any upper bound in R, then it has a least upper bound in R that is equal to ⋃S.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Mean value tags turn the integral of a derivative into endpoint subtraction
 
@@ -218,15 +218,15 @@
 
 *True by definition. Confidence: medium.* MSC 26A06 (One-variable calculus), 26A42. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A tagged Riemann sum multiplies each piece’s length by the function value at a freely chosen point of that piece. The integral is the common limit of these sums, for every choice of tags, as the longest piece shrinks.
+**Definition.** A tagged Riemann sum adds, over the pieces of a partition, the piece length times the function value at a freely chosen tag there. The integral is the common limit of these sums, for every choice of tags, as the longest piece shrinks.
 
 **Problem.** Suppose F is continuous on \[a, b\], differentiable on (a, b), and its derivative extends to a Riemann integrable function on \[a, b\]. The integral of that extension is F(b) − F(a).
 
-**How the definition helps.** By the mean value theorem, each piece has a tag where F′ equals the average slope of F on that piece, so each term is the change of F across it and the sum telescopes to F(b) − F(a) (our own). Integrability means these particular sums also tend to the integral (our own).
+**How the definition helps.** By the mean value theorem, each piece has a tag where F′ equals the average slope of F on that piece (our own). With these tags each term is the change of F across its piece, so the sum telescopes to F(b) − F(a) (our own). Integrability means these particular sums also tend to the integral (our own).
 
 **Paper or page:** [Fundamental Theorem of Calculus/Second Part](https://proofwiki.org/wiki/Fundamental_Theorem_of_Calculus/Second_Part). It says: “∫ₐᵇ f(t) dt = F(b) − F(a)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Sequences turn the quotient limit into a sequence limit law
 
@@ -234,7 +234,7 @@
 
 *True by definition.* MSC 26A06 (One-variable calculus). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A real function has sequential limit L at a if f(xₙ) tends to L whenever domain points xₙ distinct from a tend to a.
+**Definition.** A real function f has sequential limit L at a if f(xₙ) tends to L whenever domain points xₙ distinct from a tend to a.
 
 **Problem.** Suppose f and g have limits L and M at a point approached by other points of their common domain. If M ≠ 0, then f/g has limit L/M there.
 
@@ -242,7 +242,7 @@
 
 **Paper or page:** [Combination Theorem for Limits of Functions/Real/Quotient Rule](https://proofwiki.org/wiki/Combination_Theorem_for_Limits_of_Functions/Real/Quotient_Rule). It says: “provided that m ≠ 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Signed limits give one derivative rule for two moving endpoints
 
@@ -250,15 +250,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 26A06 (One-variable calculus), 26A42. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** Signed limits make the integral from v to u the negative of the integral from u to v, and zero when the limits are equal. Then the integral from p to q equals F(q) − F(p) in either order (our own), where F(x) is the integral of f from a fixed point a to x.
+**Definition.** A signed integral allows its limits in either order. For v &lt; u, the integral from u to v is minus the integral from v to u, and the integral from u to u is zero.
 
-**Problem.** Let f be continuous on an open interval containing the values of differentiable functions p and q. The derivative of the integral from p(x) to q(x) is f(q(x))q′(x) − f(p(x))p′(x), even where the endpoints cross.
+**Problem.** Let f be continuous on an open interval containing the values of differentiable functions p and q. The derivative of the signed integral of f from p(x) to q(x) is f(q(x))q′(x) − f(p(x))p′(x), even where the endpoints cross.
 
-**How the definition helps.** Signed limits write the moving integral as F(q(x)) − F(p(x)) whether or not p(x) ≤ q(x) (our own). The fundamental theorem gives F′ = f, and the chain rule applied twice gives the formula (our own).
+**How the definition helps.** Let F(x) be the signed integral of f from a fixed point a to x. Signed limits write the moving integral as F(q(x)) − F(p(x)) whether or not p(x) ≤ q(x) (our own). The fundamental theorem gives F′ = f, and the chain rule applied twice gives the formula (our own).
 
 **nLab:** [fundamental theorem of calculus](https://ncatlab.org/nlab/show/fundamental+theorem+of+calculus). It says: “Taking for granted that ∫ᵤᵛ = ∫ₐᵛ − ∫ₐᵘ, this generalizes to”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A single series term makes the exponential outgrow powers
 
@@ -266,11 +266,11 @@
 
 *True by definition.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** Define exp(x) as the sum of xⁿ/n! over n ≥ 0. For x &gt; 0 every term is positive, so exp(x) exceeds each single term.
+**Definition.** The exponential function exp(x) is the sum of the series xⁿ/n! over n ≥ 0.
 
 **Problem.** For every nonnegative integer k, exp(x) divided by x to power k tends to infinity as x tends to infinity.
 
-**How the definition helps.** For x &gt; 0 the term of degree k + 1 gives exp(x) &gt; xᵏ⁺¹/(k + 1)!. Dividing by xᵏ leaves x/(k + 1)!, which tends to infinity.
+**How the definition helps.** For x &gt; 0 every term of the series is positive, so exp(x) exceeds each single term. The term of degree k + 1 gives exp(x) &gt; xᵏ⁺¹/(k + 1)!. Dividing by xᵏ leaves x/(k + 1)!, which tends to infinity.
 
 **Paper or page:** [Exponential Dominates Polynomial](https://proofwiki.org/wiki/Exponential_Dominates_Polynomial). It says: “exp(αx) &gt; xᵏ”
 
@@ -284,7 +284,7 @@
 
 *Rules out counterexamples.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** Arcsine is the inverse of sine restricted to \[−π/2, π/2\], an interval symmetric about zero on which sine takes each value in \[−1, 1\] exactly once (our own).
+**Definition.** Arcsine is the inverse of sine restricted to \[−π/2, π/2\]. This interval is symmetric about zero, and sine takes each value in \[−1, 1\] exactly once on it (our own).
 
 **Problem.** Arcsine is a function on \[−1, 1\] and satisfies arcsin(−x) = −arcsin(x).
 
@@ -294,7 +294,7 @@
 
 **Paper or page:** [Inverse Sine is Odd Function](https://proofwiki.org/wiki/Inverse_Sine_is_Odd_Function). It says: “arcsin(−x) = −arcsin x”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Allowing real powers only for positive bases keeps the exponent laws
 
@@ -310,7 +310,7 @@
 
 **Wikipedia:** [Exponentiation](https://en.wikipedia.org/wiki/Exponentiation). It says: “exponentiation to a real power of a negative real number is much more difficult to define consistently, as it may be non-real and have several values.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### As a power series, exp carries its derivative and addition laws
 
@@ -326,7 +326,7 @@
 
 **Wikipedia:** [Characterizations of the exponential function](https://en.wikipedia.org/wiki/Characterizations_of_the_exponential_function). It says: “In the sense of definition 2, the equation exp(x+y) = exp(x)exp(y) follows from the term-by-term manipulation of power series justified by uniform convergence, and the resulting equality of coefficients is just the Binomial theorem.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### As the area under 1/t, the logarithm turns products into sums
 
@@ -334,11 +334,11 @@
 
 *True by definition.* MSC 26A09 (Elementary functions), 26A42. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** The natural logarithm ln a, for a &gt; 0, is the area under the curve 1/t from 1 to a, counted negative when a &lt; 1. Stretching an interval \[1, y\] by a factor x turns it into \[x, xy\] and leaves the area under 1/t unchanged (our own).
+**Definition.** The natural logarithm ln a, for a &gt; 0, is the area under the curve 1/t from 1 to a, counted negative when a &lt; 1.
 
 **Problem.** For all positive x and y, ln(xy) = ln x + ln y. Also ln′(x) = 1/x, and ln is a bijection onto the real line.
 
-**How the definition helps.** Split the integral for ln(xy) at x; the piece from x to xy is the stretched piece from 1 to y, so it equals ln y (our own). The fundamental theorem of calculus gives ln′(x) = 1/x &gt; 0, so ln is continuous and strictly increasing. Since ln(2ⁿ) = n ln 2 with ln 2 &gt; 0, ln is unbounded both ways, and the intermediate value theorem gives every real value (our own).
+**How the definition helps.** Stretching \[1, y\] by a factor x leaves the area under 1/t unchanged, so the piece of ln(xy) from x to xy equals ln y (our own). The fundamental theorem of calculus gives ln′(x) = 1/x &gt; 0, so ln is continuous and strictly increasing. Since ln(2ⁿ) = n ln 2 and ln 2 &gt; 0, ln is unbounded both ways (our own). So the intermediate value theorem gives every real value (our own).
 
 **Wikipedia:** [Natural logarithm](https://en.wikipedia.org/wiki/Natural_logarithm), [Characterizations of the exponential function](https://en.wikipedia.org/wiki/Characterizations_of_the_exponential_function). It says: “The simplicity of this definition, which is matched in many other formulas involving the natural logarithm, leads to the term "natural".”
 
@@ -352,11 +352,11 @@
 
 *Rules out counterexamples.* MSC 26A09 (Elementary functions), 39B22. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A regular exponential solution is a function f: ℝ → ℝ with f(x+y) = f(x)f(y) for all real x, y and f(1) = e that is also regular. Regular means continuous at one point, monotone on an interval of positive length, or Lebesgue measurable; this rules out the wild solutions built from a basis of ℝ over ℚ.
+**Definition.** A function f: ℝ → ℝ solves the exponential equation if f(x+y) = f(x)f(y) for all real x and y. A regularity condition on f is one of these: continuous at one point, monotone on an interval of positive length, or Lebesgue measurable.
 
-**Problem.** Every function with f(x+y) = f(x)f(y), f(1) = e and one of these regularity conditions equals eˣ.
+**Problem.** Every solution f of the exponential equation with f(1) = e and one regularity condition equals eˣ.
 
-**How the definition helps.** Such f is positive, since f(x) = f(x/2)² and f(x)f(−x) = f(0) = 1, so ln f is additive with value 1 at 1 (our own). The regularity theorem for Cauchy’s equation makes ln f linear under each listed condition, so f(x) = eˣ. Without regularity, exponentiating a discontinuous additive function from a Hamel basis gives a counterexample (our own).
+**How the definition helps.** Such f is positive, since f(x) = f(x/2)² and f(x)f(−x) = f(0) = 1, so ln f is additive with value 1 at 1 (our own). The regularity theorem for Cauchy’s equation makes ln f linear under each listed condition, so f(x) = eˣ. Without regularity, exponentiating a discontinuous additive function, built from a basis of ℝ over ℚ, gives a counterexample (our own).
 
 **Wikipedia:** [Characterizations of the exponential function](https://en.wikipedia.org/wiki/Characterizations_of_the_exponential_function), [Cauchy's functional equation](https://en.wikipedia.org/wiki/Cauchy%27s_functional_equation). It says: “For the uniqueness, one must impose some regularity condition, since other functions satisfying f(x+y)=f(x)f(y) can be constructed using a basis for the real numbers over the rationals, as described by Hewitt and Stromberg.”
 
@@ -370,17 +370,17 @@
 
 *True by definition.* MSC 26A09 (Elementary functions), 26A06. arXiv math.CA, math.HO. Level 1: early undergraduate.
 
-**Definition.** The natural logarithm ln x, for x &gt; 0, is ∫₁ˣ (1/t) dt, the area under the curve 1/t from 1 to a moving right edge at x.
+**Definition.** The natural logarithm ln x, for x &gt; 0, is ∫₁ˣ (1/t) dt, the area under the curve 1/t from 1 to x.
 
 **Problem.** For x &gt; 0, the derivative of ln x is 1/x.
 
-**How the definition helps.** By the fundamental theorem of calculus, moving the right edge of an area under a continuous curve changes the area at the rate of the curve’s height. Here the height at x is 1/x. If ln is instead the inverse of exp, one needs the derivative of exp and the inverse function rule (our own comparison).
+**How the definition helps.** By the fundamental theorem of calculus, the area under a continuous curve grows at the rate of the curve’s height at the moving right edge. Here the height at x is 1/x. If ln is instead the inverse of exp, one needs the derivative of exp and the inverse function rule (our own comparison).
 
 **nLab:** [logarithm](https://ncatlab.org/nlab/show/logarithm). It says: “The real logarithms are handily defined using the Riemann integral of the reciprocal”
 
 **Wikipedia:** [Natural logarithm](https://en.wikipedia.org/wiki/Natural_logarithm). It says: “The natural logarithm can be defined as the area under the graph of a rectangular hyperbola with equation y = 1/x between x = 1 and x = a.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining ln x as area under 1/t gives rectangle bounds on it
 
@@ -388,17 +388,17 @@
 
 *True by definition. Confidence: medium.* MSC 26A09 (Elementary functions), 26D07. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** For x &gt; 0, ln x is the signed area under the decreasing curve 1/t between 1 and x, counted negative when x &lt; 1. Because the curve decreases, this area lies between the two rectangles over the same interval whose heights are the curve’s values 1 and 1/x at the ends (our own).
+**Definition.** For x &gt; 0, ln x is the signed area under the curve 1/t between 1 and x, counted negative when x &lt; 1.
 
 **Problem.** For every x &gt; 0, 1 − 1/x ≤ ln x ≤ x − 1.
 
-**How the definition helps.** The bounds are the two rectangle areas with the sign attached. For x &gt; 1 the rectangles have areas (x − 1)/x and x − 1. For 0 &lt; x &lt; 1 the area from x to 1 lies between 1 − x and (1 − x)/x, and the minus sign gives the same bounds (our own).
+**How the definition helps.** The curve 1/t decreases, so the area lies between two rectangles on the same interval, with heights the values of 1/t at the two ends (our own). For x &gt; 1 the rectangles have areas (x − 1)/x and x − 1. For 0 &lt; x &lt; 1 the area from x to 1 lies between 1 − x and (1 − x)/x (our own). The minus sign then gives the same bounds (our own).
 
 **Wikipedia:** [Characterizations of the exponential function](https://en.wikipedia.org/wiki/Characterizations_of_the_exponential_function). It says: “Here, the natural logarithm function is defined in terms of a definite integral as above.”
 
 **Paper or page:** [Bounds of Natural Logarithm](https://proofwiki.org/wiki/Bounds_of_Natural_Logarithm). It says: “1 − 1/x ≤ ln x ≤ x − 1”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Radian measure makes the derivative of sine exactly cosine
 
@@ -406,15 +406,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 26A09 (Elementary functions), 97I40. arXiv math.CA, math.HO. Level 1: early undergraduate.
 
-**Definition.** The radian measure of an oriented angle is its signed arc length on a circle divided by the radius, so a full turn is 2π radians. On the unit circle an angle of h radians cuts an arc of length h whose height sin h is nearly as long, so sin h/h → 1.
+**Definition.** The radian measure of an oriented angle is its signed arc length on a circle divided by the radius. A full turn is 2π radians.
 
 **Problem.** If x measures an angle in radians, the derivative of sin x is cos x. If x measures an angle in degrees, the derivative is (π/180) cos x, with cosine also evaluated in degrees.
 
-**How the definition helps.** The derivative of sine at 0 is the limit of sin h/h, which is 1 in radians by the triangle and sector bounds. The addition formula and (cos h − 1)/h → 0 move this to every x, giving cos x (our own). A degree increment is π/180 times a radian increment, so the chain rule gives the degree formula (our own).
+**How the definition helps.** On the unit circle an angle of h radians cuts an arc of length h, and its height sin h is nearly as long. So the derivative of sine at 0, the limit of sin h/h, is 1 in radians by the triangle and sector bounds. The addition formula and (cos h − 1)/h → 0 move this to every x, giving cos x (our own). A degree increment is π/180 times a radian increment, so the chain rule gives the degree formula (our own).
 
 **Wikipedia:** [Radian](https://en.wikipedia.org/wiki/Radian). It says: “For example, the use of radians leads to the simple limit formula lim (h→0) sin h / h = 1, which is the basis of many other identities in mathematics, including d/dx sin x = cos x”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Real powers defined by exp and ln obey the power rule
 
@@ -422,7 +422,7 @@
 
 *True by definition. Confidence: medium.* MSC 26A09 (Elementary functions), 26A24. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** For b &gt; 0 and real x, bˣ is exp(x ln b), where ln is the inverse of exp. This writes every power as exp of a product, so its derivatives come from the chain rule.
+**Definition.** For b &gt; 0 and real x, the power bˣ is exp(x ln b), where ln is the inverse of exp.
 
 **Problem.** For x &gt; 0 and every real r, the derivative of xʳ is r xʳ⁻¹. Also, for b &gt; 0, the derivative of bˣ is bˣ ln b.
 
@@ -430,7 +430,7 @@
 
 **Wikipedia:** [Exponentiation](https://en.wikipedia.org/wiki/Exponentiation). It says: “So, eˣ ˡⁿ ᵇ can be used as an alternative definition of bˣ for any positive real b.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The logarithm integral bounds its growth by every positive power
 
@@ -438,11 +438,11 @@
 
 *True by definition.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** For x &gt; 0, ln x is the area under the curve 1/t from 1 to x. For t ≥ 1 and any a &gt; 0, the curve 1/t lies below the power t<sup>(a/2 − 1)</sup>, so this area is at most the easier area under that power (our own).
+**Definition.** For x &gt; 0, the natural logarithm ln x is the area under the curve 1/t from 1 to x.
 
 **Problem.** For every a &gt; 0, ln x / xᵃ → 0 as x → ∞.
 
-**How the definition helps.** Comparing the two areas gives ln x ≤ (2/a)(√(xᵃ) − 1) for x ≥ 1 (our own). Dividing by xᵃ leaves a bound below (2/a)/√(xᵃ), which tends to zero.
+**How the definition helps.** For t ≥ 1 and a &gt; 0, the curve 1/t lies on or below the power t<sup>(a/2 − 1)</sup> (our own). Comparing the areas under both from 1 to x gives ln x ≤ (2/a)(√(xᵃ) − 1) for x ≥ 1 (our own). Dividing by xᵃ leaves a bound below (2/a)/√(xᵃ), which tends to zero.
 
 **Wikipedia:** [Natural logarithm](https://en.wikipedia.org/wiki/Natural_logarithm). It says: “("slowly" as compared to any power law of x).”
 
@@ -456,15 +456,15 @@
 
 *True by definition.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** Here the logarithm L(y) is the area ∫₁ʸ dt/t for y &gt; 0, and exp is its inverse, not a power series. L turns powers into multiples, L(yⁿ) = nL(y), and has slope L′(1) = 1 at y = 1 (our own).
+**Definition.** Here the logarithm L(y) is the area ∫₁ʸ dt/t for y &gt; 0, and exp is the inverse of L, not a power series.
 
 **Problem.** For every real x, (1 + x/n) to the nth power tends to exp(x) as n grows.
 
-**How the definition helps.** For x ≠ 0 and n large enough that 1 + x/n &gt; 0, L turns (1 + x/n)ⁿ into nL(1 + x/n) = x · (L(1 + x/n) − L(1))/(x/n). This tends to x because L′(1) = 1. Applying the continuous inverse exp gives the limit; x = 0 is trivial (our own).
+**How the definition helps.** The logarithm turns powers into multiples, L(yⁿ) = nL(y), and has slope L′(1) = 1 (our own). So for x ≠ 0 and large n, L sends (1 + x/n)ⁿ to nL(1 + x/n) = x · (L(1 + x/n) − L(1))/(x/n). This tends to x because L′(1) = 1. Applying the continuous inverse exp gives the limit, and the case x = 0 is trivial (our own).
 
 **Wikipedia:** [Characterizations of the exponential function](https://en.wikipedia.org/wiki/Characterizations_of_the_exponential_function). It says: “Define eˣ to be the unique number y &gt; 0 such that ∫₁ʸ dt/t = x.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The logarithm integral gives the Mercator series
 
@@ -472,15 +472,15 @@
 
 *True by definition.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** For x &gt; 0, ln x is the area under 1/t from 1 to x, so ln(1 + x) is the area under 1/(1 + t) from 0 to x. That integrand is the geometric series 1 − t + t² − ⋯ when \|t\| &lt; 1, and each power tᵏ integrates to xᵏ⁺¹/(k + 1).
+**Definition.** For x &gt; 0, ln x is the area under 1/t from 1 to x. So ln(1 + x) is the signed area under 1/(1 + t) from 0 to x, for x &gt; −1.
 
 **Problem.** For −1 &lt; x ≤ 1, ln(1 + x) = x − x²/2 + x³/3 − ⋯.
 
-**How the definition helps.** Integrate the finite geometric sum 1 − t + ⋯ ± tᴺ⁻¹ and its remainder ±tᴺ/(1 + t) from 0 to x (our own). For \|x\| &lt; 1 the integrated remainder is at most \|x\|ᴺ⁺¹/((N + 1)(1 − \|x\|)), which tends to zero. At x = 1 it is at most ∫₀¹ tᴺ dt = 1/(N + 1) (our own).
+**How the definition helps.** The integrand 1/(1 + t) is the finite geometric sum 1 − t + ⋯ ± tᴺ⁻¹ plus the remainder ±tᴺ/(1 + t) (our own). Each power tᵏ integrates from 0 to x to xᵏ⁺¹/(k + 1), which gives the terms of the series. For \|x\| &lt; 1 the integrated remainder is at most \|x\|ᴺ⁺¹/((N + 1)(1 − \|x\|)), which tends to zero. At x = 1 it is at most ∫₀¹ tᴺ dt = 1/(N + 1) (our own).
 
 **Wikipedia:** [Natural logarithm](https://en.wikipedia.org/wiki/Natural_logarithm). It says: “This is the Taylor series for ln x around 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The sine series gives the limit of sin x / x
 
@@ -488,17 +488,17 @@
 
 *True by definition.* MSC 26A09 (Elementary functions), 33B10. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** For real x, sin x is the sum of the power series x − x³/3! + x⁵/5! − ⋯, which converges for every x. Every term has a factor x, so sin x / x is again a power series, with constant term 1.
+**Definition.** For real x, sin x is the sum of the power series x − x³/3! + x⁵/5! − ⋯, which converges for every x.
 
 **Problem.** sin x / x → 1 as x → 0.
 
-**How the definition helps.** For x ≠ 0, sin x / x = 1 − x²/3! + x⁴/5! − ⋯, a power series that converges everywhere. Power series are continuous, so this tends to its value 1 at zero (our own).
+**How the definition helps.** Every term of the sine series has a factor x. So for x ≠ 0, sin x / x = 1 − x²/3! + x⁴/5! − ⋯, a power series that converges everywhere. Power series are continuous, so this tends to its value 1 at zero (our own).
 
 **Wikipedia:** [Trigonometric functions](https://en.wikipedia.org/wiki/Trigonometric_functions). It says: “In fact, the functions sin and cos can be defined for all complex numbers in terms of the exponential function, via power series,”
 
 **Paper or page:** [Limit of Sine of X over X at Zero](https://proofwiki.org/wiki/Limit_of_Sine_of_X_over_X_at_Zero). It says: “lim (x → 0) sin x / x = 1”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Punctured limits let us fill isolated holes
 
@@ -516,7 +516,7 @@
 
 **Paper or page:** [Limit of Functions that Agree](https://proofwiki.org/wiki/Limit_of_Functions_that_Agree). It says: “Let f and g agree for all x in a deleted neighborhood of c.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Testing continuity only inside the domain makes endpoints and restrictions work
 
@@ -524,15 +524,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A function f with domain D is continuous at a point x₀ of D if for each ε &gt; 0 some δ &gt; 0 gives \|f(x) − f(x₀)\| &lt; ε for all x in D with \|x − x₀\| &lt; δ. Only points of the domain are tested, so D need not contain an interval around x₀.
+**Definition.** A function f with domain D is continuous at a point x₀ of D if for each ε &gt; 0 some δ &gt; 0 works. That is, \|f(x) − f(x₀)\| &lt; ε for all x in D with \|x − x₀\| &lt; δ. Only points of the domain are tested, so D need not contain an interval around x₀.
 
-**Problem.** A real function on \[a,b\] can be continuous at its endpoints. Every restriction of a continuous real function is continuous, and its reciprocal is continuous wherever defined.
+**Problem.** A real function on \[a,b\] can be continuous at its endpoints. Every restriction of a continuous real function is continuous, and the reciprocal of a continuous function is continuous wherever it is defined.
 
 **How the definition helps.** Since only domain points count, an endpoint of \[a,b\] is tested from one side only, and a restriction is tested at fewer points (our own). Weierstrass’s version, which demanded an interval around x₀ inside the domain, fails at the endpoints. On the set where f ≠ 0, 1/f is the restriction of f followed by the continuous map y ↦ 1/y (our own).
 
 **Wikipedia:** [Continuous function](https://en.wikipedia.org/wiki/Continuous_function). It says: “Weierstrass had required that the interval x₀ − δ &lt; x &lt; x₀ + δ be entirely within the domain D, but Jordan removed that restriction.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Uniform continuity makes continuous functions on closed intervals integrable
 
@@ -540,11 +540,11 @@
 
 *True by definition. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable), 26A42. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A function f on D ⊆ ℝ is uniformly continuous if one δ works at every point: for every ε &gt; 0 there is δ &gt; 0 with \|f(x) − f(y)\| &lt; ε whenever x, y ∈ D and \|x − y\| &lt; δ.
+**Definition.** A function f on D ⊆ ℝ is uniformly continuous if one δ works at every point. That is, for every ε &gt; 0 there is δ &gt; 0 with \|f(x) − f(y)\| &lt; ε whenever x, y ∈ D and \|x − y\| &lt; δ.
 
 **Problem.** Every continuous function on a closed bounded interval \[a,b\] is Riemann integrable, in Darboux's form with upper and lower sums.
 
-**How the definition helps.** One δ controls every piece of a partition at once: if all pieces are shorter than δ, the upper and lower sums differ by at most ε(b − a) (our own). Plain continuity gives a δ that depends on the point. The Heine–Cantor theorem supplies the single δ, since \[a,b\] is compact.
+**How the definition helps.** One δ controls every piece of a partition at once. If all pieces are shorter than δ, the upper and lower sums differ by at most ε(b − a) (our own). Plain continuity gives a δ that depends on the point. The Heine–Cantor theorem supplies the single δ, since \[a,b\] is compact.
 
 **Wikipedia:** [Uniform continuity](https://en.wikipedia.org/wiki/Uniform_continuity). It says: “The Darboux integrability of continuous functions follows almost immediately from this theorem.”
 
@@ -558,7 +558,7 @@
 
 *True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A real function f has derivative m at a if f(a + h) = f(a) + mh + r(h) with an error r(h) that is small even compared with h, that is r(h)/h → 0 as h → 0.
+**Definition.** A real function f has derivative m at a if f(a + h) = f(a) + mh + r(h), with an error r(h) that is small even compared with h. That is, r(h)/h → 0 as h → 0.
 
 **Problem.** Every real function differentiable at a point is continuous there.
 
@@ -566,7 +566,7 @@
 
 **Paper or page:** [Differentiable Function is Continuous](https://proofwiki.org/wiki/Differentiable_Function_is_Continuous). It says: “Let x₀ ∈ I such that f is differentiable at x₀. Then f is continuous at x₀.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Carathéodory's definition of the derivative gives a two-line chain rule
 
@@ -574,7 +574,7 @@
 
 *True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A real function f on an open interval containing a is differentiable at a if its difference quotient extends to a function q continuous at a, so that f(x) − f(a) = q(x)(x − a) for all x in the interval. The derivative is q(a).
+**Definition.** Let f be a real function on an open interval containing a. Carathéodory calls f differentiable at a if f(x) − f(a) = q(x)(x − a) on the interval, for some function q continuous at a. The derivative is q(a), and q is the slope function of f at a.
 
 **Problem.** If g is differentiable at a and f is differentiable at g(a), then f∘g is differentiable at a with derivative f′(g(a))g′(a).
 
@@ -592,7 +592,7 @@
 
 *True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems), 26A15. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** The Lipschitz bound of a real function on an open interval is the supremum of its absolute chord slopes \|f(x) − f(y)\|/\|x − y\| over distinct x and y, and it may be infinite. It is the smallest constant in the usual Lipschitz inequality.
+**Definition.** The Lipschitz bound of a real function f on an open interval is the supremum of \|f(x) − f(y)\|/\|x − y\| over distinct x and y. These quotients are the absolute chord slopes, and the supremum may be infinite. When it is finite, it is the smallest constant C with \|f(x) − f(y)\| ≤ C\|x − y\| for all x and y.
 
 **Problem.** For a differentiable function on an open interval, the Lipschitz bound equals the supremum of the absolute derivative, allowing infinity.
 
@@ -600,7 +600,7 @@
 
 **nLab:** [Lipschitz map](https://ncatlab.org/nlab/show/Lipschitz+map). It says: “its Lipschitz norm is the supremum norm ‖f′‖∞ of its derivative f′.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Logarithmic derivatives turn products into sums
 
@@ -608,15 +608,15 @@
 
 *True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** The logarithmic derivative of a real function f, at points where f is nonzero, is the derivative of ln \|f\|, which the chain rule makes equal to f′/f. Since ln \|fg\| = ln \|f\| + ln \|g\|, it turns products into sums.
+**Definition.** The logarithmic derivative of a differentiable real function f, at points where f is nonzero, is the derivative of ln \|f\|. By the chain rule it equals f′/f.
 
 **Problem.** At a point where each of finitely many differentiable real factors is nonzero, their product has logarithmic derivative equal to the sum of theirs.
 
-**How the definition helps.** Near the point, the logarithm of the absolute value of the product is the sum of the logarithms of the absolute values of the factors (our own). Differentiating that sum term by term gives the result, and the chain rule turns each term into f′/f (our own).
+**How the definition helps.** Near the point, ln \|f₁ ⋯ fₙ\| = ln \|f₁\| + ⋯ + ln \|fₙ\| for the factors f₁, …, fₙ (our own). Differentiating that sum term by term gives the result, and the chain rule turns each term into f′/f (our own).
 
 **Wikipedia:** [Logarithmic derivative](https://en.wikipedia.org/wiki/Logarithmic_derivative). It says: “the logarithmic derivative of a product is the sum of the logarithmic derivatives of the factors”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normalized Taylor coefficients equal derivatives
 
@@ -624,15 +624,15 @@
 
 *True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** The order-n Taylor polynomial at c of a function f with derivatives through order n at c is ∑ₖ₌₀ⁿ f⁽ᵏ⁾(c)(x − c)ᵏ/k!. It is written in the basis (x − c)ᵏ/k!, whose jth derivative at c is 1 when j = k and 0 otherwise.
+**Definition.** The order-n Taylor polynomial at c of a function f with derivatives through order n at c is ∑ₖ₌₀ⁿ f⁽ᵏ⁾(c)(x − c)ᵏ/k!. It is written in the basis of the polynomials (x − c)ᵏ/k!.
 
-**Problem.** Suppose f has derivatives through order n at c. Its order-n Taylor polynomial uniquely matches f(c) and those derivatives among all polynomials of degree at most n.
+**Problem.** Suppose f has derivatives through order n at c. Its order-n Taylor polynomial is the only polynomial of degree at most n that matches f(c) and those derivatives.
 
-**How the definition helps.** In this basis the jth derivative at c of a polynomial is exactly its jth coefficient (our own). So prescribing f(c) and the derivatives through order n fixes every coefficient once and only once (our own).
+**How the definition helps.** The jth derivative at c of (x − c)ᵏ/k! is 1 when j = k and 0 otherwise. So in the basis of these polynomials, the jth derivative at c of a polynomial is exactly its jth coefficient (our own). So prescribing f(c) and the derivatives through order n fixes every coefficient once and only once (our own).
 
 **nLab:** [Taylor's theorem](https://ncatlab.org/nlab/show/Taylor%27s+theorem). It says: “whose derivatives at c match those of f up to order k.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Summing over set partitions turns the higher chain rule into simple induction
 
@@ -642,9 +642,9 @@
 
 **Definition.** A partition of {1,…,n} splits it into disjoint nonempty blocks. In the higher chain rule, each block lists the differentiations that land on one inner factor (our own).
 
-**Problem.** Suppose f and g have derivatives through order n where f∘g is defined. Then (f∘g)⁽ⁿ⁾(x) is the sum over partitions π of {1,…,n} of f⁽ᵏ⁾(g(x)), with k the number of blocks, times the product over blocks B of g⁽ᵐ⁾(x), with m the size of B.
+**Problem.** Let f and g have derivatives through order n, and for a partition π of {1,…,n} let k be its number of blocks. Then (f∘g)⁽ⁿ⁾(x) is the sum over all π of f⁽ᵏ⁾(g(x)) times the product of g⁽ᵐ⁾(x) over the blocks of π, with m the block size.
 
-**How the definition helps.** Differentiating a term once more either hits the outer factor, adding a new singleton block, or hits one inner factor, adding the new label to that block (our own). Removing the newest label recovers the unique earlier partition, so each partition arises exactly once. Induction from f′(g(x))g′(x) finishes the proof (our own).
+**How the definition helps.** Differentiating a term once more can hit the outer factor, which adds a new singleton block (our own). Or it can hit one inner factor, which adds the new label to that block (our own). Removing the newest label recovers the unique earlier partition, so each partition arises exactly once. Induction from f′(g(x))g′(x) finishes the proof (our own).
 
 **Paper or page:** [A one-sentence elementary proof of the combinatorial Faà di Bruno's formula](https://arxiv.org/abs/2206.02031v2). It says: “where π ranges over the set Πₙ of all partitions of {1, …, n} and B ranges over the blocks in π.”
 
@@ -658,15 +658,15 @@
 
 *Rules out counterexamples.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** The two-sided derivative at a is the finite number that the slopes (f(x) − f(a))/(x − a) approach as x approaches a from the left and from the right alike.
+**Definition.** The two-sided derivative of f at a is the finite limit of the slopes (f(x) − f(a))/(x − a) as x approaches a. The slopes from the left and from the right must approach the same number.
 
 **Problem.** If a real function has a local maximum or minimum at an interior point and a two-sided derivative there, that derivative is zero.
 
-**How the definition helps.** At a local maximum, left slopes are ≥ 0 and right slopes are ≤ 0, so their common limit is 0; a minimum reverses the signs. The symmetric derivative, the limit of (f(a + h) − f(a − h))/(2h), does not suffice: our own example \|x\| + x/2 has a minimum at 0 but symmetric derivative 1/2.
+**How the definition helps.** At a local maximum, left slopes are ≥ 0 and right slopes are ≤ 0, so their common limit is 0. A minimum reverses the signs. The symmetric derivative, the limit of (f(a + h) − f(a − h))/(2h), does not suffice. For example, \|x\| + x/2 has a minimum at 0 but symmetric derivative 1/2 (our own).
 
 **Paper or page:** [Theorem 4.3. (Fermat's theorem on stationary points)](https://venhance.github.io/napkin/Napkin.pdf). It says: “Suppose f : U → ℝ is differentiable and p ∈ U is a local extrema. Then f′(p) = 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Uniform derivative limits allow differentiation
 
@@ -674,15 +674,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems), 40A30. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** The derivatives fₙ′ converge uniformly to g on I if they come within any ε of g at all points of I at once: for every ε &gt; 0 some N gives \|fₙ′(x) − g(x)\| &lt; ε for all n ≥ N and all x ∈ I.
+**Definition.** The derivatives fₙ′ converge uniformly to g on I if they come within any ε of g at all points of I at once. That is, for every ε &gt; 0 some N gives \|fₙ′(x) − g(x)\| &lt; ε for all n ≥ N and all x ∈ I.
 
-**Problem.** Let real functions fₙ be continuous on a closed bounded interval and differentiable inside it, with fₙ converging at one point and fₙ′ converging uniformly inside. Then fₙ converges uniformly, and its limit has derivative lim fₙ′ at each interior point.
+**Problem.** Let fₙ be continuous on a closed bounded interval and differentiable inside, with fₙ converging at one point and fₙ′ converging uniformly inside. Then fₙ converges uniformly, and its limit has derivative lim fₙ′ at each interior point.
 
 **How the definition helps.** By the mean value theorem, uniformly close derivatives give uniformly close secant slopes, so convergence at one point makes fₙ uniformly Cauchy (our own). Fixing the secant, letting the index grow and then shrinking the secant gives the limit’s derivative (our own). Without the derivative condition it fails: √(x² + 1/n) tends uniformly to \|x\| on \[−1, 1\], which has no derivative at 0 (our own).
 
 **Wikipedia:** [Uniform convergence](https://en.wikipedia.org/wiki/Uniform_convergence). It says: “With additional hypotheses, differentiability can be transferred to the limit function as well.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the integral by antiderivatives makes integration by parts the product rule
 
@@ -690,7 +690,7 @@
 
 *True by definition. Confidence: medium.* MSC 26A36 (Antidifferentiation), 26A42. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** For continuous f on \[a, b\], the integral of f is F(b) − F(a), the total change of any antiderivative F of f. So each rule for derivatives becomes a rule for integrals (our own).
+**Definition.** For continuous f on \[a, b\], the integral of f is F(b) − F(a), the total change of any antiderivative F of f.
 
 **Problem.** For continuously differentiable u and v on \[a, b\], the integral of uv′ plus the integral of u′v equals u(b)v(b) − u(a)v(a).
 
@@ -700,7 +700,7 @@
 
 **Paper or page:** [Integration by Parts/Definite Integral](https://proofwiki.org/wiki/Integration_by_Parts/Definite_Integral). It says: “Let f and g have primitives F and G respectively on \[a, b\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the integral by antiderivatives makes substitution the chain rule
 
@@ -708,7 +708,7 @@
 
 *True by definition. Confidence: medium.* MSC 26A36 (Antidifferentiation), 26A42. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** For a continuous real function f on an interval, the signed integral from u to v is F(v) − F(u), the change between the two points of any antiderivative F of f.
+**Definition.** Let f be a continuous real function on an interval, and let F be any antiderivative of f. The signed integral of f from u to v is F(v) − F(u), the change of F between the two points.
 
 **Problem.** Let g be continuously differentiable on \[a, b\], and let f be continuous on an interval containing g(\[a, b\]). Then the integral of f(g(x))g′(x) from a to b equals the signed integral of f from g(a) to g(b), even when g is not one-to-one.
 
@@ -716,7 +716,7 @@
 
 **Wikipedia:** [Integration by substitution](https://en.wikipedia.org/wiki/Integration_by_substitution). It says: “combining the chain rule and the definition of an antiderivative gives:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Darboux bounds ignore changes at finitely many points
 
@@ -724,7 +724,7 @@
 
 *True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A bounded f on \[a,b\] is Darboux integrable if for every ε &gt; 0 some partition makes its upper and lower sums differ by less than ε, and its integral is the number they squeeze. Each sum adds piece length times the supremum or infimum of f there, so a piece counts only in proportion to its length.
+**Definition.** For a bounded f on \[a,b\] and a partition, the upper sum adds each piece length times the supremum of f on that piece. The lower sum uses the infimum instead, and the integral of f lies between every lower sum and every upper sum. The function f is Darboux integrable if, for every ε &gt; 0, some partition makes the upper sum minus the lower sum smaller than ε.
 
 **Problem.** Changing finitely many values of a Riemann integrable function on a closed interval leaves it integrable and preserves its integral.
 
@@ -732,7 +732,7 @@
 
 **Wikipedia:** [Riemann integral](https://en.wikipedia.org/wiki/Riemann_integral). It says: “a finite number of points can always be covered by a finite collection of intervals with arbitrarily small total length”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Darboux bounds make accumulated area change at a bounded rate
 
@@ -740,7 +740,7 @@
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** For an integrable f on \[a, b\], the accumulated area at x is the integral of f from a to x. Darboux sums trap the integral over any interval between rectangles whose heights bound f there. So when \|f\| ≤ M, its absolute value is at most M times the length (our own).
+**Definition.** For an integrable f on \[a, b\], the accumulated area at x is the integral of f from a to x. Darboux sums trap the integral over any interval between rectangles whose heights bound f there.
 
 **Problem.** Suppose \|f\| ≤ M on \[a, b\] and f is Riemann integrable there. Its accumulated area changes by at most M\|y − x\| between any two points x and y.
 
@@ -748,7 +748,7 @@
 
 **Paper or page:** [Darboux's Theorem](https://proofwiki.org/wiki/Darboux's_Theorem). It says: “M is an upper bound of f on \[a, b\]”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Darboux gaps show that products stay integrable
 
@@ -756,15 +756,15 @@
 
 *True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** The Darboux gap of a bounded f on a partition of \[a,b\] adds, over the pieces, the largest spread \|f(x) − f(y)\| within each piece times its length. f is integrable when, for every ε &gt; 0, some finite partition makes this gap smaller than ε.
+**Definition.** The spread of a bounded f on a piece of a partition of \[a,b\] is the supremum of \|f(x) − f(y)\| there. The Darboux gap of the partition adds each spread times the piece length. The function f is integrable when, for every ε &gt; 0, some partition makes this gap smaller than ε.
 
 **Problem.** The product of two Riemann integrable functions on a closed interval is Riemann integrable.
 
-**How the definition helps.** Since f(x)g(x) − f(y)g(y) = f(x)(g(x) − g(y)) + g(y)(f(x) − f(y)), the spread of fg on a piece is at most M times the spreads of f and g, where M bounds \|f\| and \|g\| (our own). On a common refinement of small-gap partitions for f and g, the gap of fg is at most M times the sum of their gaps (our own). Darboux and Riemann integrability agree, so fg is Riemann integrable (our own).
+**How the definition helps.** The identity f(x)g(x) − f(y)g(y) = f(x)(g(x) − g(y)) + g(y)(f(x) − f(y)) controls the spread of fg (our own). If M bounds \|f\| and \|g\|, each spread of fg is at most M times the sum of the spreads of f and g (our own). On a common refinement of small-gap partitions for f and g, the gap of fg is at most M times the sum of their gaps (our own). Darboux and Riemann integrability agree, so fg is Riemann integrable (our own).
 
 **Paper or page:** [Condition for Darboux Integrability](https://proofwiki.org/wiki/Condition_for_Darboux_Integrability). It says: “there exists a finite subdivision S of \[a, b\] such that U(S) – L(S) &lt; ε”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Darboux gaps split at any cut
 
@@ -772,15 +772,15 @@
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** The Darboux gap of a bounded f on a partition of \[a,b\] adds, over the pieces, the oscillation of f (supremum minus infimum) times the piece length, and adding points never increases it (our own). f is integrable when, for every ε &gt; 0, some partition makes the gap smaller than ε.
+**Definition.** The oscillation of a bounded f on a piece of a partition of \[a,b\] is its supremum minus its infimum there. The Darboux gap of the partition adds each oscillation times the piece length. The function f is integrable when, for every ε &gt; 0, some partition makes this gap smaller than ε.
 
-**Problem.** Let f be bounded on \[a, b\] and let c lie strictly between a and b. The function is integrable on \[a, b\] exactly when it is integrable on both pieces.
+**Problem.** Let f be bounded on \[a, b\] and let c lie strictly between a and b. The function f is integrable on \[a, b\] exactly when it is integrable on \[a, c\] and on \[c, b\].
 
-**How the definition helps.** A partition containing c splits into partitions of \[a, c\] and \[c, b\], and its gap is the sum of their gaps (our own). To restrict, add c to a small-gap partition; to join, combine small-gap partitions of the two pieces (our own). Darboux and Riemann integrability agree (our own).
+**How the definition helps.** A partition containing c splits into partitions of \[a, c\] and \[c, b\], and its gap is the sum of their gaps (our own). Adding the point c to a partition never increases its gap, so a small-gap partition of \[a, b\] gives small-gap partitions of both pieces (our own). Conversely, small-gap partitions of the two pieces combine to a small-gap partition of \[a, b\] (our own). Darboux and Riemann integrability agree (our own).
 
 **Paper or page:** [Existence of Integral on Union of Adjacent Intervals](https://proofwiki.org/wiki/Existence_of_Integral_on_Union_of_Adjacent_Intervals). It says: “f is Darboux integrable on \[a, c\] and \[c, b\]”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Darboux rectangles give the area under an integrable graph
 
@@ -788,15 +788,15 @@
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A region has Jordan area A if finite unions of rectangles inside it and finite unions containing it both have areas arbitrarily close to A. For a nonnegative f, the lower and upper Darboux sums are exactly the areas of such inner and outer rectangle unions for the region under the graph (our own).
+**Definition.** A region has Jordan area A if finite unions of rectangles inside it and finite unions containing it both have areas arbitrarily close to A.
 
 **Problem.** The region between a nonnegative Riemann integrable function and the horizontal axis on a closed interval has Jordan area equal to the integral.
 
-**How the definition helps.** For integrable f, some partition puts both Darboux sums within ε of the integral, so the inner and outer rectangle unions pin the area to the integral (our own). Darboux integrability matches Riemann integrability, which gives the stated form (our own).
+**How the definition helps.** For a nonnegative f, the lower and upper Darboux sums are the areas of rectangle unions inside and around the region under the graph (our own). For integrable f, some partition puts both Darboux sums within ε of the integral (our own). So the inner and outer rectangle unions pin the area to the integral (our own). Darboux integrability matches Riemann integrability, which gives the stated form (our own).
 
 **Paper or page:** [Area under Curve/Lemma](https://proofwiki.org/wiki/Area_under_Curve/Lemma). It says: “Then A equals the Darboux integral of f over \[a, b\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Darboux sums make every monotone function integrable by a telescoping sum
 
@@ -804,15 +804,15 @@
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 26A48. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** For bounded f on \[a,b\] and a partition, the upper sum adds each piece length times the supremum of f there, and the lower sum uses the infimum. f is Darboux integrable when the infimum of the upper sums equals the supremum of the lower sums. For monotone f, these heights are the values at the two ends of each piece (our own).
+**Definition.** For bounded f on \[a,b\] and a partition, the upper sum adds each piece length times the supremum of f there. The lower sum uses the infimum instead. The function f is Darboux integrable when the infimum of the upper sums equals the supremum of the lower sums.
 
 **Problem.** Every monotone real function on a closed bounded interval \[a, b\] is Darboux integrable, and hence Riemann integrable.
 
-**How the definition helps.** On n equal pieces, the gap between the sums is (b − a)/n times the sum of the end-value differences, which telescopes to (b − a)\|f(b) − f(a)\|/n (our own). This tends to zero, so the two bounds agree (our own). Darboux and Riemann integrability are equivalent (our own).
+**How the definition helps.** For monotone f, the supremum and infimum on each piece are the values at its two ends (our own). So on n equal pieces, the upper sum minus the lower sum telescopes to (b − a)\|f(b) − f(a)\|/n (our own). This tends to zero, so the two bounds agree (our own). Darboux and Riemann integrability are equivalent (our own).
 
 **Paper or page:** [Monotone Real Function is Darboux Integrable](https://proofwiki.org/wiki/Monotone_Real_Function_is_Darboux_Integrable). It says: “Then f is Darboux integrable over \[a,b\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Darboux sums reject the rational indicator
 
@@ -820,7 +820,7 @@
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** For bounded f on \[a,b\], a partition gives a lower sum built on the infimum of f on each piece and an upper sum built on the supremum, each times the piece length. f is Darboux integrable when, for every ε &gt; 0, some partition makes the upper sum minus the lower sum smaller than ε.
+**Definition.** For a bounded f on \[a,b\] and a partition, the upper sum adds each piece length times the supremum of f on that piece. The lower sum uses the infimum instead. The function f is Darboux integrable if, for every ε &gt; 0, some partition makes the upper sum minus the lower sum smaller than ε.
 
 **Problem.** The function on \[0, 1\] that equals one on rational numbers and zero elsewhere is not Riemann integrable.
 
@@ -830,7 +830,7 @@
 
 **Paper or page:** [Equivalence of Definitions of Riemann and Darboux Integrals](https://proofwiki.org/wiki/Equivalence_of_Definitions_of_Riemann_and_Darboux_Integrals). It says: “the Darboux integral of f over \[a, b\] exists and is equal to L.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Darboux sums turn integrability into one test on a single partition
 
@@ -838,11 +838,11 @@
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** For bounded f on \[a,b\] and a finite partition P, the upper sum U(P) adds each piece length times the supremum of f there, and the lower sum L(P) uses the infimum. f is Darboux integrable when inf U(P) = sup L(P) over all partitions.
+**Definition.** For bounded f on \[a,b\] and a finite partition P, the upper sum U(P) adds each piece length times the supremum of f there. The lower sum L(P) uses the infimum instead. The function f is Darboux integrable when inf U(P) = sup L(P) over all partitions.
 
-**Problem.** A bounded f is integrable exactly when, for every ε &gt; 0, some partition has upper sum minus lower sum below ε. So every monotone function on \[a, b\] is integrable.
+**Problem.** A bounded f is Darboux integrable exactly when, for every ε &gt; 0, some partition has upper sum minus lower sum below ε. So every monotone function on \[a, b\] is Darboux integrable.
 
-**How the definition helps.** One partition traps both bounds between L(P) and U(P), so a small gap forces equality; conversely, refine two near-optimal partitions together (our own). For monotone f, the gap on n equal pieces telescopes to (b − a)\|f(b) − f(a)\|/n, which tends to zero (our own). Darboux and Riemann integrability agree (our own).
+**How the definition helps.** One partition traps both inf U(P) and sup L(P) between its own L(P) and U(P), so a small gap forces equality (our own). Conversely, the common refinement of two near-optimal partitions has a small gap (our own). For monotone f, the gap on n equal pieces telescopes to (b − a)\|f(b) − f(a)\|/n, which tends to zero (our own). Darboux and Riemann integrability agree (our own).
 
 **Wikipedia:** [Darboux integral](https://en.wikipedia.org/wiki/Darboux_integral). It says: “An equivalent and sometimes useful criterion for the integrability of f is to show that for every ε &gt; 0 there exists a partition Pε of \[a, b\] such that”
 
@@ -856,15 +856,15 @@
 
 *Rules out counterexamples.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** Thomae’s function is 0 at each irrational number and 1/q at each rational p/q in lowest terms with q &gt; 0. So it exceeds a height 1/N only at rationals with denominator less than N, and a bounded interval holds finitely many of those (our own).
+**Definition.** Thomae’s function is 0 at each irrational number and 1/q at each rational p/q in lowest terms with q &gt; 0.
 
 **Problem.** Thomae’s function is Riemann integrable on every closed bounded interval and has integral zero.
 
-**How the definition helps.** Every lower sum is 0, since each piece contains an irrational number (our own). On a fine partition, the few pieces touching points above height ε have tiny total length, and all other heights are at most ε, so upper sums tend to zero (our own). Giving every rational the height 1 instead makes every upper sum equal the interval length (our own).
+**How the definition helps.** The function exceeds 1/N only at rationals with denominator less than N, and a bounded interval holds finitely many of those (our own). On a fine partition, the pieces touching those points have tiny total length, and all other heights are at most 1/N (our own). So upper sums tend to zero, and every lower sum is 0 because each piece contains an irrational number (our own). Giving every rational the height 1 instead makes every upper sum equal the interval length (our own).
 
 **Wikipedia:** [Thomae's function](https://en.wikipedia.org/wiki/Thomae%27s_function). It says: “f is Riemann integrable on any interval”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reversing the limits flips the sign, so interval additivity always holds
 
@@ -874,13 +874,13 @@
 
 **Definition.** For a &lt; b, the integral from b to a is minus the integral from a to b, and the integral from a to a is zero. This makes the integral signed, so going from a to b and back again gives zero.
 
-**Problem.** If f is Riemann integrable on an interval containing a, b and c in any order, its integrals from a to b and from b to c add up to its integral from a to c. For continuous f, F(x) = ∫ₐˣ f has derivative f(x) at interior points on either side of a.
+**Problem.** If f is Riemann integrable on an interval, then ∫ᵤᵛ f + ∫ᵥʷ f = ∫ᵤʷ f for all points u, v, w of the interval, in any order. For continuous f, F(x) = ∫ₐˣ f has derivative f(x) at interior points on either side of a.
 
-**How the definition helps.** With signs, each ordering of a, b and c is the ordered additivity rule after moving terms across the equality (our own). For x &lt; a, F(x) = −∫ₓᵃ f, so the fundamental theorem of calculus gives F′ = f on both sides of a (our own).
+**How the definition helps.** With signs, each ordering of u, v and w is the ordered additivity rule after moving terms across the equality (our own). For x &lt; a, F(x) = −∫ₓᵃ f, so the fundamental theorem of calculus gives F′ = f on both sides of a (our own).
 
 **Wikipedia:** [Integral](https://en.wikipedia.org/wiki/Integral). It says: “The first convention is necessary in consideration of taking integrals over subintervals of \[a, b\]; the second says that an integral taken over a degenerate interval, or a point, should be zero.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Signed heights make integration linear
 
@@ -888,15 +888,15 @@
 
 *Rules out counterexamples.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A Riemann sum S(P) of a tagged partition P of \[a,b\] adds each piece length times the signed value of f at its tag, so negative values subtract. The integral is I if for every ε &gt; 0 some δ &gt; 0 gives \|S(P) − I\| &lt; ε whenever every piece is shorter than δ.
+**Definition.** A Riemann sum S(P) of a tagged partition P of \[a,b\] adds each piece length times the signed value of f at its tag. So negative values subtract. The integral is I if for every ε &gt; 0 some δ &gt; 0 gives \|S(P) − I\| &lt; ε whenever every piece is shorter than δ.
 
 **Problem.** Let f and g be Riemann integrable on the same closed bounded interval. Every real linear combination is integrable there, and integration preserves that combination.
 
-**How the definition helps.** With signed values, the Riemann sum of αf + βg is α times that of f plus β times that of g for every tagged partition, so the limit laws give the same combination of integrals (our own). Unsigned area fails: the constant functions 1 and −1 each bound area 1, but their sum bounds area 0 (our own).
+**How the definition helps.** With signed values, the Riemann sum of αf + βg is α times that of f plus β times that of g, for every tagged partition (our own). So the limit laws give the same combination of integrals (our own). Unsigned area fails: the constant functions 1 and −1 each bound area 1, but their sum bounds area 0 (our own).
 
 **Paper or page:** [Linear Combination of Integrals/Definite](https://proofwiki.org/wiki/Linear_Combination_of_Integrals/Definite). It says: “The integral of this linear combination equals the same linear combination of their integrals.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Uniform limits preserve Riemann integrals
 
@@ -904,17 +904,17 @@
 
 *Rules out counterexamples.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 40A30. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A sequence fₙ converges uniformly to f on E if the errors shrink everywhere at once: for every ε &gt; 0 some N gives \|fₙ(x) − f(x)\| &lt; ε for all n ≥ N and all x in E.
+**Definition.** A sequence fₙ converges uniformly to f on E if the errors shrink everywhere at once. That is, for every ε &gt; 0 some N gives \|fₙ(x) − f(x)\| &lt; ε for all n ≥ N and all x in E.
 
 **Problem.** If Riemann integrable functions on a closed bounded interval converge uniformly, their limit is integrable. Its integral is the limit of their integrals.
 
-**How the definition helps.** If \|fₙ − f\| &lt; ε on all of \[a, b\], every upper and lower sum of f is within ε(b − a) of the matching sum of fₙ (our own). So f passes the Darboux test, and its integral is within ε(b − a) of that of fₙ (our own). Pointwise convergence is not enough: on \[0, 1\], the function equal to n on (0, 1/n) and 0 elsewhere has integral 1 but tends to 0 (our own).
+**How the definition helps.** If \|fₙ − f\| &lt; ε on \[a, b\], each upper or lower sum of f is within ε(b − a) of the matching sum of fₙ (our own). So f passes the Darboux test, and its integral is within ε(b − a) of that of fₙ (our own). Pointwise convergence is not enough: the function equal to n on (0, 1/n) and 0 elsewhere has integral 1 but tends to 0 (our own).
 
 **Wikipedia:** [Uniform convergence](https://en.wikipedia.org/wiki/Uniform_convergence). It says: “the uniform limit of Riemann integrable functions is automatically Riemann integrable.”
 
 **Paper or page:** [Definite Integral of Limit of Uniformly Convergent Sequence of Integrable Functions](https://proofwiki.org/wiki/Definite_Integral_of_Limit_of_Uniformly_Convergent_Sequence_of_Integrable_Functions). It says: “Then f is integrable, and”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Convex chords order slopes
 
@@ -922,7 +922,7 @@
 
 *True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A real function f on an interval is convex if every chord lies on or above the graph: f((1−t)u + tw) ≤ (1−t)f(u) + tf(w) for all u, w in the interval and t ∈ \[0,1\]. So a middle point v between u and w has its value on or below the chord from u to w.
+**Definition.** A real function f on an interval is convex if every chord lies on or above the graph. In symbols, f((1−t)u + tw) ≤ (1−t)f(u) + tf(w) for all u, w in the interval and t ∈ \[0,1\].
 
 **Problem.** For u &lt; v &lt; w, a convex function has nondecreasing slopes on \[u, v\], \[u, w\], and \[v, w\], in that order.
 
@@ -930,7 +930,7 @@
 
 **nLab:** [convex function](https://ncatlab.org/nlab/show/convex+function). It says: “The proof is virtually trivial; just write v as a convex combination t u + (1−t)w and use the definition of convexity.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Epigraph intersections preserve convexity
 
@@ -938,17 +938,17 @@
 
 *True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A function is convex if its epigraph, the set of points on or above its graph, contains the segment between any two of its points. A point lies above the pointwise supremum of a family exactly when it lies above every member.
+**Definition.** A function is convex if its epigraph, the set of points on or above its graph, contains the segment between any two of its points.
 
 **Problem.** On a common interval, the pointwise supremum of convex functions is convex if it is finite everywhere there.
 
-**How the definition helps.** The epigraph of the supremum is the intersection of the epigraphs (our own). A segment between two points of the intersection lies in every epigraph, hence in the intersection (our own).
+**How the definition helps.** A point lies on or above the pointwise supremum of a family exactly when it lies on or above every member. So the epigraph of the supremum is the intersection of the epigraphs (our own). A segment between two points of the intersection lies in every epigraph, hence in the intersection (our own).
 
 **nLab:** [convex function](https://ncatlab.org/nlab/show/convex+function). It says: “The pointwise maximum of two convex functions on D is again convex.”
 
 **Paper or page:** [Pointwise Supremum of Family of Convex Real Functions is Convex](https://proofwiki.org/wiki/Pointwise_Supremum_of_Family_of_Convex_Real_Functions_is_Convex). It says: “Then f is convex.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ordered slopes give one-sided derivatives
 
@@ -956,15 +956,15 @@
 
 *True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26A24. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** Here f is convex on an interval when its chord slopes rise from left to right: for x &lt; y &lt; z, the slope from x to y is at most the slope from y to z. This is equivalent to every chord lying on or above the graph (our own).
+**Definition.** A function f on an interval is convex when its chord slopes rise from left to right. That is, for x &lt; y &lt; z, the slope from x to y is at most the slope from y to z. This agrees with the usual definition, that every chord lies on or above the graph (our own).
 
 **Problem.** A finite convex function on an open real interval has finite left and right derivatives at each point.
 
-**How the definition helps.** The slope from x to z is a weighted average of the two adjacent slopes, so slopes with one end fixed rise as the other end moves right (our own). Near an interior point, chords to fixed points on each side bound these monotone slopes, so both one-sided limits exist and are finite (our own).
+**How the definition helps.** The slope from x to z is a weighted average of the two adjacent slopes, so it lies between them (our own). Hence slopes with one end fixed rise as the other end moves right (our own). Near an interior point, chords to fixed points on each side bound these monotone slopes, so both one-sided limits exist and are finite (our own).
 
 **Wikipedia:** [Convex function](https://en.wikipedia.org/wiki/Convex_function). It says: “Moreover, f admits left and right derivatives, and these are monotonically non-decreasing.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reflection makes increasing convex inverses concave
 
@@ -972,15 +972,15 @@
 
 *True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A function is convex if the region on or above its graph is a convex set, and concave if the region on or below its graph is convex. For a strictly increasing function, swapping the coordinates turns the region above its graph into the region below the inverse’s graph, within the domain and range (our own).
+**Definition.** A function on an interval is convex if the region on or above its graph is a convex set. It is concave if the region on or below its graph is a convex set.
 
 **Problem.** The inverse of a strictly increasing convex function on an open interval is concave on its range.
 
-**How the definition helps.** Strict increase makes the swap a bijection from the convex region above f, cut to the domain I and range J, onto the region below f⁻¹ (our own). Swapping preserves segments, so the region below f⁻¹ is convex (our own). A convex function on an open interval is continuous, so the range J is an interval (our own).
+**How the definition helps.** Since f strictly increases, swapping coordinates sends the region above f onto the region below f⁻¹, both cut to domain I and range J (our own). The cut region above f is convex and swapping preserves segments, so the region below f⁻¹ is convex (our own). A convex function on an open interval is continuous, so the range J is an interval (our own).
 
 **Paper or page:** [Inverse of Strictly Increasing Convex Real Function is Concave](https://proofwiki.org/wiki/Inverse_of_Strictly_Increasing_Convex_Real_Function_is_Concave). It says: “If f be strictly increasing on I, then f⁻¹ is concave on J.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Strict convexity makes minima unique
 
@@ -988,15 +988,15 @@
 
 *Rules out counterexamples.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A real function on an interval is strictly convex if each chord between two distinct graph points lies strictly above the graph between them. So between two points with equal values, the midpoint has a strictly lower value.
+**Definition.** A real function on an interval is strictly convex if each chord between two distinct graph points lies strictly above the graph between them.
 
 **Problem.** A strictly convex function on an interval has at most one point where it attains its minimum.
 
-**How the definition helps.** If two distinct points were both minimizers, their midpoint would have a value strictly below the minimum (our own). Ordinary convexity allows several minimizers, as the constant zero function on \[0, 1\] shows (our own).
+**How the definition helps.** If two distinct points were both minimizers, the chord between them would be flat at the minimum value (our own). Strict convexity would then put the midpoint value strictly below the minimum, which is impossible (our own). Ordinary convexity allows several minimizers, as the constant zero function on \[0, 1\] shows (our own).
 
 **Wikipedia:** [Convex function](https://en.wikipedia.org/wiki/Convex_function). It says: “A strictly convex function will have at most one global minimum.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### One linear derivative gives every directional derivative
 
@@ -1004,7 +1004,7 @@
 
 *True by definition.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** The total derivative of f at a is one linear map L with f(a + h) = f(a) + Lh + r(h), where the error r(h) divided by the length of h tends to zero as h → 0. It approximates f in every direction at once.
+**Definition.** The total derivative of a map f at a point a is the linear map L with f(a + h) = f(a) + Lh + r(h). Here the error r(h), divided by the length of h, tends to zero as h → 0. So one linear map approximates f in every direction at once.
 
 **Problem.** If f has total derivative L at a, then for every vector v, the function t ↦ f(a + tv) has slope Lv at t = 0.
 
@@ -1022,15 +1022,15 @@
 
 *Rules out counterexamples.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A map f from an open set in ℝⁿ to ℝᵐ is twice differentiable if its derivative df, a map into the linear maps from ℝⁿ to ℝᵐ, is itself differentiable. Then d(df)ₓ(v, w) is the limit as t → 0 of \[f(x + tv + tw) − f(x + tv) − f(x + tw) + f(x)\]/t², which is symmetric in v and w (our own).
+**Definition.** A map f from an open set in ℝⁿ to ℝᵐ is twice differentiable if its derivative df is itself differentiable. Here df sends each point x to the linear map dfₓ from ℝⁿ to ℝᵐ. The second derivative d(df)ₓ takes two vectors v and w and is linear in each.
 
 **Problem.** If f is twice differentiable, its mixed partial derivatives are equal: ∂²f/∂xᵢ∂xⱼ = ∂²f/∂xⱼ∂xᵢ. Equivalently, the bilinear map d(df) is symmetric at every point.
 
-**How the definition helps.** Differentiability of df at x and the mean value theorem make the mixed difference over t² tend to d(df)ₓ(v, w) (our own). The difference does not change when v and w swap, so neither does the limit (our own). Second partials alone are not enough: xy(x² − y²)/(x² + y²), extended by 0 at the origin, has unequal mixed partials there (our own).
+**How the definition helps.** Write Q(t) for the quotient \[f(x + tv + tw) − f(x + tv) − f(x + tw) + f(x)\]/t². Differentiability of df at x and the mean value theorem show that Q(t) tends to d(df)ₓ(v, w) as t → 0 (our own). The quotient Q(t) does not change when v and w swap, so neither does the limit (our own). Second partials alone are not enough: xy(x² − y²)/(x² + y²), extended by 0 at the origin, has unequal mixed partials there (our own).
 
 **nLab:** [differentiable map](https://ncatlab.org/nlab/show/differentiable+map). It says: “However, the theorem shows that if we require f to actually be twice differentiable rather than merely having second-order partial derivatives, then this cannot happen.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unit directions reveal steepest slopes
 
@@ -1038,7 +1038,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** Let f be a real function on an open subset of ℝⁿ. Its directional slope at a along a unit vector u is the limit of (f(a + tu) − f(a))/t as t → 0. Unit vectors compare steps of equal length, so for differentiable f the slope ∇f(a) · u depends only on the angle between u and the gradient (our own).
+**Definition.** Let f be a real function on an open subset of ℝⁿ. Its directional slope at a point a along a unit vector u is the limit of (f(a + tu) − f(a))/t as t → 0. Unit vectors compare steps of equal length.
 
 **Problem.** For a differentiable real function, the greatest directional slope equals the length of its gradient. If the gradient is nonzero, that slope occurs in the gradient direction.
 
@@ -1056,17 +1056,17 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 26B12 (Calculus of vector functions). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A bilinear map B between finite-dimensional real vector spaces is linear in each input when the other is held fixed, like the product of numbers or the dot product. So a change in B(u, v) splits as B(Δu, v) + B(u, Δv) + B(Δu, Δv).
+**Definition.** A bilinear map B takes two vectors and gives a vector, and it is linear in each input when the other is held fixed. The product of numbers and the dot product are examples. Here all vector spaces are real and finite-dimensional.
 
 **Problem.** Let u and v be differentiable at a, with derivatives U and V. The derivative of x ↦ B(u(x),v(x)) sends h to B(Uh,v(a)) + B(u(a),Vh).
 
-**How the definition helps.** Expand the change in B(u(x), v(x)) between a and a + h into these three terms (our own). The two linear terms give B(Uh, v(a)) + B(u(a), Vh) up to errors small compared with \|h\| (our own). In finite dimensions the cross term is at most a constant times \|Δu\|\|Δv\|, which is also small compared with \|h\|.
+**How the definition helps.** Bilinearity splits the change in B(u, v) as B(Δu, v) + B(u, Δv) + B(Δu, Δv), where u and v are the values at a (our own). The two linear terms give B(Uh, v(a)) + B(u(a), Vh) up to errors small compared with \|h\| (our own). In finite dimensions the cross term is at most a constant times \|Δu\|\|Δv\|, which is also small compared with \|h\|.
 
 **nLab:** [bilinear map](https://ncatlab.org/nlab/show/bilinear+map). It says: “a bilinear map f : A × B → C is a function of sets”
 
 **Paper or page:** [Derivative of Dot Product of Vector-Valued Functions](https://proofwiki.org/wiki/Derivative_of_Dot_Product_of_Vector-Valued_Functions). It says: “The derivative of their dot product is given by”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unit speed makes acceleration perpendicular
 
@@ -1074,15 +1074,15 @@
 
 *True by definition.* MSC 26B12 (Calculus of vector functions). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A curve γ is parametrized by arc length if it has unit speed, ‖γ′(s)‖ = 1 at every s, so each parameter interval \[s, t\] has length t − s. Then γ′ · γ′ is the constant 1.
+**Definition.** A curve γ is parametrized by arc length if it has unit speed, that is, ‖γ′(s)‖ = 1 at every s. Then the part of the curve over each parameter interval \[s, t\] has length t − s.
 
-**Problem.** When a twice continuously differentiable regular curve is measured by arc length, its acceleration is perpendicular to its velocity.
+**Problem.** When a twice continuously differentiable curve is parametrized by arc length, its acceleration is perpendicular to its velocity.
 
-**How the definition helps.** Differentiating γ′ · γ′ = 1 gives 2γ′ · γ″ = 0, so acceleration is perpendicular to velocity (our own). Every regular curve can be reparametrized this way, since arc length has derivative equal to the speed (our own).
+**How the definition helps.** Unit speed says γ′ · γ′ = 1, and differentiating gives 2γ′ · γ″ = 0, so acceleration is perpendicular to velocity (our own). Every regular curve can be reparametrized this way, since arc length has derivative equal to the speed (our own).
 
 **Wikipedia:** [Differentiable curve](https://en.wikipedia.org/wiki/Differentiable_curve). It says: “is at a constant unit speed.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Scalar line integrals ignore direction
 
@@ -1090,7 +1090,7 @@
 
 *True by definition.* MSC 26B15 (Integration of real functions of several variables: length, area, volume). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** The scalar line integral of a continuous f along a smooth path γ on \[a,b\] is ∫ₐᵇ f(γ(t))‖γ′(t)‖ dt, which weights f by the speed ‖γ′‖. Speed has no direction, so reversing the path does not change the weights (our own).
+**Definition.** The scalar line integral of a continuous function f along a smooth path γ on \[a, b\] is ∫ₐᵇ f(γ(t))‖γ′(t)‖ dt. It weights f by the speed ‖γ′‖, which has no direction.
 
 **Problem.** Reversing a smooth curve leaves the scalar line integral of a continuous function unchanged.
 
@@ -1114,7 +1114,7 @@
 
 **Problem.** Let a bounded plane region have a boundary of finitely many disjoint, simple, piecewise smooth closed curves, oriented positively. For a vector field with continuous first derivatives near the closed region, the circulation around this boundary equals the area integral of the scalar curl.
 
-**How the definition helps.** Cut the region into pieces without holes; Green’s theorem holds on each, and the left-hand rule makes the two sides of every cut run in opposite directions, so they cancel (our own). With all circles counterclockwise it fails: on a ring around the origin, (−y, x)/(x² + y²) has zero curl, but each circle has circulation 2π (our own).
+**How the definition helps.** Cut the region into pieces without holes, and orient the boundary of each piece positively (our own). Green’s theorem holds on each piece, and each cut is walked once in each direction, so the cut integrals cancel (our own). With all circles counterclockwise it fails: on a ring around the origin, (−y, x)/(x² + y²) has zero curl, but each circle has circulation 2π (our own).
 
 **Wikipedia:** [Green's theorem](https://en.wikipedia.org/wiki/Green%27s_theorem). It says: “where the path of integration along C is counterclockwise.”
 
@@ -1128,15 +1128,15 @@
 
 *True by definition.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** The differential df of f takes a velocity v and returns the rate of change of f in that direction, ∇f · v. To integrate df along a path, integrate df(γ′(t)) over time; this is the rate of change of f along the path (our own).
+**Definition.** The differential df of a function f takes a velocity v and returns the rate of change of f in that direction, ∇f · v. The integral of df along a path γ is the integral of df(γ′(t)) over the time t.
 
 **Problem.** Let f have continuous first derivatives. The line integral of its gradient ∇f along a piecewise smooth path from a to b is f(b) − f(a).
 
-**How the definition helps.** By the chain rule, df(γ′(t)) = (f ∘ γ)′(t), so on each smooth piece the fundamental theorem of calculus makes the integral a change in f (our own). Adding the pieces, the intermediate values cancel, leaving f(b) − f(a) (our own).
+**How the definition helps.** The line integral of ∇f along γ is the integral of df, and by the chain rule df(γ′(t)) = (f ∘ γ)′(t) (our own). So on each smooth piece the fundamental theorem of calculus makes the integral a change in f (our own). Adding the pieces, the intermediate values cancel, leaving f(b) − f(a) (our own).
 
 **Paper or page:** [Fundamental Theorem of Line Integrals](https://proofwiki.org/wiki/Fundamental_Theorem_of_Line_Integrals). It says: “∫₍C₎ ∇f · d𝐫 = f(𝐫(b)) − f(𝐫(a))”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### All directions detect joint convexity
 
@@ -1152,7 +1152,7 @@
 
 **nLab:** [convex function](https://ncatlab.org/nlab/show/convex+function). It says: “a twice-differentiable function f: D → ℝ is convex iff its Hessian is a positive semidefinite bilinear form.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Derivatives lower root multiplicity by one
 
@@ -1160,7 +1160,7 @@
 
 *True by definition.* MSC 26C05 (Real polynomials: analytic properties, etc.). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** The multiplicity of a root a of a nonzero real polynomial p is the order of the first derivative of p that is nonzero at a, where order zero is p itself.
+**Definition.** The multiplicity of a root a of a nonzero real polynomial p is the order of the first derivative of p that is not zero at a. So multiplicity k means that p and its derivatives up to order k − 1 are zero at a, and the k-th derivative is not.
 
 **Problem.** Differentiating a nonzero real polynomial lowers the multiplicity of each root by one. A root of multiplicity one is no longer a root.
 
@@ -1168,7 +1168,7 @@
 
 **Wikipedia:** [Multiplicity (mathematics)](https://en.wikipedia.org/wiki/Multiplicity_%28mathematics%29). It says: “If a is a root of multiplicity k of a polynomial, then it is a root of multiplicity k − 1 of the derivative”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Odd multiplicity makes roots cross
 
@@ -1176,15 +1176,15 @@
 
 *True by definition.* MSC 26C05 (Real polynomials: analytic properties, etc.). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** The multiplicity of a real root a of a nonzero real polynomial P is the largest m with P(x) = (x − a)ᵐQ(x) for a polynomial Q. Then Q(a) ≠ 0, so Q keeps one sign near a (our own).
+**Definition.** The multiplicity of a real root a of a nonzero real polynomial P is the largest m with P(x) = (x − a)ᵐQ(x) for some polynomial Q.
 
 **Problem.** A nonzero real polynomial changes sign across a real root exactly when that root has odd multiplicity.
 
-**How the definition helps.** Near a, P has the sign of (x − a)ᵐ times a fixed sign, and (x − a)ᵐ changes sign at a exactly when m is odd (our own). The root 0 of x² is a root where the graph does not cross (our own).
+**How the definition helps.** Because m is the largest, Q(a) ≠ 0, so by continuity Q keeps one sign near a (our own). So near a, P has the sign of (x − a)ᵐ times a fixed sign, and (x − a)ᵐ changes sign at a exactly when m is odd (our own). The root 0 of x² is a root where the graph does not cross (our own).
 
 **Wikipedia:** [Multiplicity (mathematics)](https://en.wikipedia.org/wiki/Multiplicity_%28mathematics%29). It says: “The graph traverses the x-axis at roots of odd multiplicity and does not traverse it at roots of even multiplicity”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tangent lines give Bernoulli’s inequality for real exponents
 
@@ -1200,7 +1200,7 @@
 
 **Wikipedia:** [Bernoulli's inequality](https://en.wikipedia.org/wiki/Bernoulli%27s_inequality). It says: “(1 + x)ʳ ≥ 1 + rx for every real number r ≥ 1 and x ≥ −1”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Pairwise covariance proves Chebyshev’s sum inequality
 
@@ -1210,13 +1210,13 @@
 
 **Definition.** The covariance of two lists a and b of length n is half the average, over all n² ordered pairs (i, j), of (aᵢ − aⱼ)(bᵢ − bⱼ). It equals the mean of the products aᵢbᵢ minus the product of the means.
 
-**Problem.** If two real lists are both sorted in decreasing order, the mean of their termwise products is at least the product of their means.
+**Problem.** If two real lists are both sorted in decreasing order, their covariance is at least zero. That is, the mean of their termwise products is at least the product of their means.
 
 **How the definition helps.** When both lists are sorted the same way, each product (aᵢ − aⱼ)(bᵢ − bⱼ) is ≥ 0, so the covariance is ≥ 0 (our own). Expanding the pairwise sum gives the second form, which is the inequality (our own).
 
 **Paper or page:** [Chebyshev's Sum Inequality/Discrete](https://proofwiki.org/wiki/Chebyshev's_Sum_Inequality/Discrete). It says: “Then: (1/n) ∑ₖ₌₁ⁿ aₖbₖ ≥ ((1/n) ∑ₖ₌₁ⁿ aₖ)((1/n) ∑ₖ₌₁ⁿ bₖ)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Strict convexity rules out equality for different inputs
 
@@ -1224,7 +1224,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** A function on an interval is strictly convex if, for any two distinct points of its graph, the graph lies strictly below the chord at every point strictly between them. So the graph has no straight piece.
+**Definition.** A function on an interval is strictly convex if its graph lies strictly below every chord, except at the two ends of the chord. A chord joins two distinct points of the graph. So the graph has no straight piece.
 
 **Problem.** Take a weighted average with nonnegative weights totaling one. For a strictly convex function, averaging before or after applying the function gives equal results exactly when all positive-weight inputs coincide.
 
@@ -1232,7 +1232,7 @@
 
 **nLab:** [convex function](https://ncatlab.org/nlab/show/convex+function). It says: “A function f is strictly convex if the inequality holds strictly whenever 0 &lt; t &lt; 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Strict ordering makes the best rearrangement unique
 
@@ -1248,7 +1248,7 @@
 
 **Wikipedia:** [Rearrangement inequality](https://en.wikipedia.org/wiki/Rearrangement_inequality). It says: “If y₁ &lt; ⋯ &lt; yₙ, then the only such σ is the identity.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The convex unit ball keeps the triangle inequality
 
@@ -1256,15 +1256,15 @@
 
 *Rules out counterexamples.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** For p ≥ 1, the p-norm ‖x‖ of a vector x is the infimum of the s &gt; 0 with x in sB, where B is the convex set of vectors with ∑\|xᵢ\|ᵖ ≤ 1. This infimum equals (∑\|xᵢ\|ᵖ)¹⁄ᵖ.
+**Definition.** For p ≥ 1, let B be the set of vectors x with ∑\|xᵢ\|ᵖ ≤ 1, the unit ball. The p-norm ‖x‖ of a vector x is the infimum of the s &gt; 0 with x in sB, the ball scaled by s. This infimum equals (∑\|xᵢ\|ᵖ)¹⁄ᵖ.
 
 **Problem.** For finite vectors and p ≥ 1, the p-norm of a sum is at most the sum of the two p-norms.
 
-**How the definition helps.** For nonzero x and y, x + y is (‖x‖ + ‖y‖) times a weighted average of x/‖x‖ and y/‖y‖, and convexity keeps that average in B (our own). The ball B is convex because t ↦ \|t\|ᵖ is convex for p ≥ 1 (our own). At p = ½ the ball is not convex: the two coordinate vectors in the plane have length one, but their sum has length four (our own).
+**How the definition helps.** The ball B is convex, because t ↦ \|t\|ᵖ is convex for p ≥ 1 (our own). For nonzero x and y, x + y is (‖x‖ + ‖y‖) times a weighted average of x/‖x‖ and y/‖y‖, and convexity keeps that average in B (our own). At p = ½ the ball is not convex: the two coordinate vectors in the plane have length one, but their sum has length four (our own).
 
 **nLab:** [p-norm](https://ncatlab.org/nlab/show/p-norm). It says: “For 0 ≤ p &lt; 1 one may still make sense of the formulas that define p-norms for p ≥ 1 (see at Generalizations below), but the resulting concepts are no longer genuine norms.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The maximum norm includes Hölder’s endpoint
 
@@ -1280,7 +1280,7 @@
 
 **nLab:** [p-norm](https://ncatlab.org/nlab/show/p-norm). It says: “For p = ∞ the p-norm (found by taking the limit p → ∞) is the supremum (or essential supremum in the continuous case) of the absolute values of the components of vectors, then called the supremum norm.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Analytic functions equal their Taylor series
 
@@ -1298,7 +1298,7 @@
 
 **Paper or page:** [Calculus: Taylor](https://venhance.github.io/napkin/Napkin.pdf). It says: “Then aₙ = f⁽ⁿ⁾(0)/n!.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Logarithmic averaging gives the arithmetic–geometric mean inequality
 
@@ -1332,7 +1332,7 @@
 
 **Wikipedia:** [Generalized mean](https://en.wikipedia.org/wiki/Generalized_mean). It says: “For p = 0 we set it equal to the geometric mean (which is the limit of means with exponents approaching zero, as proved below)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A fixed positive gap makes the order of Cauchy reals well-defined
 
@@ -1348,7 +1348,7 @@
 
 **nLab:** [Cauchy real number](https://ncatlab.org/nlab/show/Cauchy+real+number). It says: “with two sequences considered equivalent if their difference converges to zero.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Allowing infinite values makes the monotone convergence theorem statable
 
@@ -1358,13 +1358,13 @@
 
 **Definition.** The extended nonnegative reals \[0, +∞\] add +∞ to the nonnegative reals, so that every increasing sequence has a limit, its supremum (our own). Measure theory sets 0 · ∞ = 0.
 
-**Problem.** For an increasing sequence of non-negative measurable functions, the integral of the limit equals the limit of the integrals.
+**Problem.** For an increasing sequence of measurable functions with values in \[0, +∞\], the integral of the limit equals the limit of the integrals.
 
 **How the definition helps.** Both the limit of the functions and the limit of their integrals then exist, possibly +∞, so the equation makes sense for every such sequence (our own). The proof that the two sides agree approximates from below by nonnegative simple functions (our own).
 
 **Wikipedia:** [Extended real number line](https://en.wikipedia.org/wiki/Extended_real_number_line). It says: “Without allowing functions to take on infinite values, such essential results as the monotone convergence theorem and the dominated convergence theorem would not make sense.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dedekind cuts are subsets of ℚ, so ℝ injects into P(ℕ)
 
@@ -1380,7 +1380,7 @@
 
 **nLab:** [Dedekind cut](https://ncatlab.org/nlab/show/Dedekind+cut). It says: “Any such set L of rational numbers is a lower cut.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Quotienting by null sequences makes the Cauchy reals a field
 
@@ -1396,7 +1396,7 @@
 
 **Paper or page:** [Quotient Ring of Cauchy Sequences is Division Ring/Corollary 1](https://proofwiki.org/wiki/Quotient_Ring_of_Cauchy_Sequences_is_Division_Ring/Corollary_1). It says: “Then the quotient ring 𝒞 / 𝒩 is a field.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Rational Cauchy sequences supply limits of real Cauchy sequences
 
@@ -1412,7 +1412,7 @@
 
 **Paper or page:** [Quotient of Cauchy Sequences is Metric Completion](https://proofwiki.org/wiki/Quotient_of_Cauchy_Sequences_is_Metric_Completion). It says: “(𝒞 / 𝒩, d′) is the metric completion of (R, d)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Taking ln a as the slope of aˣ at zero differentiates aˣ
 
@@ -1428,7 +1428,7 @@
 
 **Paper or page:** [Derivative of General Exponential Function](https://proofwiki.org/wiki/Derivative_of_General_Exponential_Function), [Natural Logarithm as Derivative of Exponential at Zero](https://proofwiki.org/wiki/Natural_Logarithm_as_Derivative_of_Exponential_at_Zero). It says: “d(aˣ)/dx = aˣ ln a”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cauchy continuity lets a function extend to missing endpoints
 
@@ -1444,7 +1444,7 @@
 
 **Paper or page:** [Uniformly Continuous Function to Complete Metric Space has Unique Continuous Extension to Closure of Domain](https://proofwiki.org/wiki/Uniformly_Continuous_Function_to_Complete_Metric_Space_has_Unique_Continuous_Extension_to_Closure_of_Domain). It says: “Then there exists a unique continuous function g : A⁻ → Y”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Closed sublevel sets give minima
 
@@ -1460,7 +1460,7 @@
 
 **nLab:** [semicontinuous map](https://ncatlab.org/nlab/show/semicontinuous+map). It says: “for each y ∈ U, f(y) &gt; a.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Moduli of continuity compose with their functions
 
@@ -1468,7 +1468,7 @@
 
 *True by definition.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A modulus of continuity for f is a nondecreasing function ω from \[0, ∞) to \[0, ∞), with ω(0) = 0 and ω(t) → 0 as t → 0, such that \|f(x) − f(y)\| ≤ ω(\|x − y\|) for all inputs x, y.
+**Definition.** A modulus of continuity for f is a function ω with \|f(x) − f(y)\| ≤ ω(\|x − y\|) for all inputs x, y. Here ω is nondecreasing from \[0, ∞) to \[0, ∞), with ω(0) = 0 and ω(t) → 0 as t → 0.
 
 **Problem.** If f has modulus ω and g has modulus η on the range of f, then g ∘ f has modulus η ∘ ω.
 
@@ -1476,7 +1476,7 @@
 
 **Wikipedia:** [Modulus of continuity](https://en.wikipedia.org/wiki/Modulus_of_continuity). It says: “then the composition map g ∘ f : X → Z has modulus of continuity ω₂ ∘ ω₁.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Open rays make a strictly monotone inverse continuous
 
@@ -1484,15 +1484,15 @@
 
 *True by definition. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A map into a real interval is continuous exactly when, for every cutoff, the inputs sent above it and the inputs sent below it form relatively open sets.
+**Definition.** Let g be a map into a real interval. It is continuous exactly when, for every cutoff c, the sets {g &gt; c} and {g &lt; c} are open in its domain. A set is open in the domain if it is the domain cut by an open subset of the line.
 
 **Problem.** A strictly monotone real function on an interval has a continuous inverse on its range, even if the function itself has jumps.
 
-**How the definition helps.** For increasing f, the inverse sends values above f(c) exactly to inputs above c, so the preimage of a ray is a ray in the range, which is relatively open (our own). Lower rays work the same way, and a decreasing f swaps the rays (our own). Jumps of f leave gaps in the range, but these do not affect the argument (our own).
+**How the definition helps.** For increasing f and a cutoff c in the interval, the inverse sends a value above c exactly when that value is above f(c) (our own). So the set is the range cut by an open ray, which is open in the range (our own). Sets below a cutoff work the same way, and a decreasing f swaps the two kinds (our own). Jumps of f leave gaps in the range, but these do not affect the argument (our own).
 
 **Paper or page:** [Continuous Inverse Theorem](https://proofwiki.org/wiki/Continuous_Inverse_Theorem). It says: “Then g is strictly monotone and continuous on J.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Oscillation shows that the points of continuity form a G-delta set
 
@@ -1500,15 +1500,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable), 26A21. arXiv math.CA, math.GN. Level 2: later undergraduate.
 
-**Definition.** The oscillation of f at x is the limit, as r → 0, of the spread sup{\|f(u) − f(v)\| : u, v in (x − r, x + r)}, allowing +∞. So f is continuous at x exactly when its oscillation there is zero.
+**Definition.** The oscillation of f at x is the limit, as r → 0, of the spread of f on (x − r, x + r). The spread of f on a set is the supremum of \|f(u) − f(v)\| over u, v in the set, and it may be +∞.
 
 **Problem.** For any function f on the real line, the set of points where f is continuous is a countable intersection of open sets. So no function is continuous exactly at the rational numbers.
 
-**How the definition helps.** The set where the oscillation is less than 1/n is open, and the continuity points are the intersection of these sets over all n. The rationals are not such an intersection, by the Baire category theorem (our own).
+**How the definition helps.** A function is continuous at x exactly when its oscillation at x is zero. The set where the oscillation is less than 1/n is open, and the continuity points are the intersection of these sets over all n. The rationals are not such an intersection, by the Baire category theorem (our own).
 
 **Wikipedia:** [Oscillation (mathematics)](https://en.wikipedia.org/wiki/Oscillation_%28mathematics%29). It says: “the continuous points are the intersection of the sets where the oscillation is less than ε (hence a Gδ set) – and gives a very quick proof of one direction of the Lebesgue integrability condition.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Shrinking oscillation tests for a limit without guessing its value
 
@@ -1516,15 +1516,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The oscillation of f on a set is the supremum of \|f(x) − f(y)\| over x, y in the set, the width of its range there. Near a, use the domain points with 0 &lt; \|x − a\| &lt; r.
+**Definition.** The oscillation of f on a set is the supremum of \|f(x) − f(y)\| over x, y in the set, the width of its range there. Near a point a, write Pᵣ for the set of domain points x with 0 &lt; \|x − a\| &lt; r.
 
-**Problem.** Suppose other domain points approach a. A finite punctured limit exists at a exactly when the oscillation on these sets tends to zero as r tends to zero.
+**Problem.** Suppose other domain points approach a. Then f(x) has a finite limit as x → a with x ≠ a exactly when the oscillation of f on Pᵣ tends to zero as r → 0.
 
-**How the definition helps.** Oscillation tests clustering without naming the limit first. Values within ε of a limit differ by at most 2ε, which gives one direction. Conversely, the closed intervals spanned by the nearby values are nested and shrink to width zero, so the nested interval theorem gives one number, the limit (our own).
+**How the definition helps.** Values within ε of a limit differ from each other by at most 2ε, so the oscillation tends to zero. Conversely, the closed intervals spanned by the values of f on Pᵣ are nested and shrink to width zero as r → 0 (our own). The nested interval theorem gives one number in all of them, and that number is the limit (our own).
 
 **Wikipedia:** [Oscillation (mathematics)](https://en.wikipedia.org/wiki/Oscillation_%28mathematics%29). It says: “The oscillation of f on an interval I in its domain is the difference between the supremum and infimum of f:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Distance cones extend Lipschitz functions
 
@@ -1534,7 +1534,7 @@
 
 **Definition.** Let f on a set A satisfy \|f(a) − f(b)\| ≤ L\|a − b\|. Its McShane extension is F(x) = inf over a in A of f(a) + L\|x − a\|, the lowest of the slope-L cones above the known values.
 
-**Problem.** A real function on any nonempty subset of the line with Lipschitz constant L extends to the whole line with the same bound.
+**Problem.** Let f be a real function on a nonempty subset A of the line with \|f(a) − f(b)\| ≤ L\|a − b\|. Its McShane extension agrees with f on A and satisfies the same bound on the whole line.
 
 **How the definition helps.** Each cone x ↦ f(a) + L\|x − a\| changes by at most L times the change in x, and a finite infimum of such functions keeps this bound (our own). The infimum is finite because each cone lies above f(b) − L\|x − b\| for a fixed b in A (our own). At a point x of A the infimum is f(x), attained at a = x (our own).
 
@@ -1558,7 +1558,7 @@
 
 **Wikipedia:** [Baire function](https://en.wikipedia.org/wiki/Baire_function). It says: “The derivative of any differentiable function is of class 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A determinant states Cauchy's mean value theorem without division
 
@@ -1574,7 +1574,7 @@
 
 **nLab:** [mean value theorem](https://ncatlab.org/nlab/show/mean+value+theorem). It says: “f′(c) (g(b) − g(a)) = g′(c) (f(b) − f(a))”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Factoring differences gives the derivative of an inverse
 
@@ -1590,7 +1590,7 @@
 
 **Paper or page:** [Derivative of Inverse Function](https://proofwiki.org/wiki/Derivative_of_Inverse_Function). It says: “∀ y ∈ Jᵒ: Df⁻¹(y) = 1/Df(x)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Strict differentiability makes a nonzero derivative force local injectivity
 
@@ -1606,7 +1606,7 @@
 
 **Wikipedia:** [Strict differentiability](https://en.wikipedia.org/wiki/Strict_differentiability). It says: “the definition is made more restrictive by allowing both points used in the difference quotient to "move".”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Taylor's small remainder gives the second derivative test
 
@@ -1614,11 +1614,11 @@
 
 *True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A second-order Peano remainder is an error r(h) that is small compared with h², so r(h)/h² → 0 as h → 0. If f″(a) exists, f(a + h) = f(a) + f′(a)h + ½f″(a)h² + r(h) with such a remainder.
+**Definition.** A second-order Peano remainder is an error term r(h) that is small compared with h², which means r(h)/h² → 0 as h → 0.
 
 **Problem.** At an interior point a where f′(a) = 0 and f″(a) exists, f″(a) &gt; 0 gives a strict local minimum. If f″(a) &lt; 0, it gives a strict local maximum.
 
-**How the definition helps.** With f′(a) = 0, dividing by h² gives (f(a + h) − f(a))/h² → f″(a)/2 (our own). So for small h ≠ 0, f(a + h) − f(a) has the sign of f″(a), which gives the strict extremum (our own).
+**How the definition helps.** Taylor's theorem says that if f″(a) exists, then f(a + h) = f(a) + f′(a)h + ½f″(a)h² + r(h) with a second-order Peano remainder r. With f′(a) = 0, dividing by h² gives (f(a + h) − f(a))/h² → f″(a)/2 (our own). So for small h ≠ 0, f(a + h) − f(a) has the sign of f″(a), which gives the strict extremum (our own).
 
 **Wikipedia:** [Taylor's theorem](https://en.wikipedia.org/wiki/Taylor%27s_theorem). It says: “This is called the Peano form of the remainder.”
 
@@ -1670,7 +1670,7 @@
 
 **Definition.** A gauge δ gives each point of \[a, b\] a positive radius. A tagged partition is δ-fine if each piece lies in (t − δ(t), t + δ(t)) for its tag t, a point of that piece. The Henstock integral is I if for every ε &gt; 0 some gauge makes every δ-fine Riemann sum lie within ε of I.
 
-**Problem.** Suppose f on \[a,b\] is Henstock integrable on \[a,c\] for every a &lt; c &lt; b. Its Henstock integral on \[a,b\] exists exactly when ∫ₐᶜ f has a finite limit as c increases to b. The integral then equals that limit.
+**Problem.** Suppose f on \[a, b\] is Henstock integrable on \[a, c\] for every a &lt; c &lt; b. Then f is Henstock integrable on \[a, b\] exactly when ∫ₐᶜ f has a finite limit as c increases to b, and the integral equals that limit.
 
 **How the definition helps.** A gauge can be very small near b, so Henstock sums already control the bad endpoint without a separate limit. Thus the improper limit is a theorem, Hake’s theorem, rather than a definition, and its proof is the real work.
 
@@ -1686,15 +1686,15 @@
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A Riemann–Stieltjes sum weights the sample f(t) on each piece \[u, v\] by g(v) − g(u), and ∫ f dg is the limit of these sums as the longest piece shrinks. For this step g, every weight is zero except J on the one piece with u &lt; c ≤ v (our own).
+**Definition.** A Riemann–Stieltjes sum weights the sample f(t) on each piece \[u, v\] of a partition by g(v) − g(u). The integral ∫ f dg is the limit of these sums as the longest piece shrinks.
 
 **Problem.** Let g be zero before an interior point c and equal to J at and after c. If f is bounded and continuous at c, then ∫ f dg exists and equals Jf(c).
 
-**How the definition helps.** So each sum equals J f(t) for the tag t of that one piece, and t tends to c as the pieces shrink (our own). Continuity of f at c gives the limit J f(c) (our own).
+**How the definition helps.** For this step g, every weight g(v) − g(u) is zero except on the one piece with u &lt; c ≤ v, where it is J (our own). So each sum equals J f(t) for the tag t of that piece, and t tends to c as the pieces shrink (our own). Continuity of f at c gives the limit J f(c) (our own).
 
 **Paper or page:** [Riemann-Stieltjes Integral with Step Integrator](https://proofwiki.org/wiki/Riemann-Stieltjes_Integral_with_Step_Integrator). It says: “∫ₐᵇ f dα = f(c)(α(b) − α(a))”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Continuous changes of values preserve Riemann integrability
 
@@ -1710,7 +1710,7 @@
 
 **Paper or page:** [Condition for Darboux Integrability](https://proofwiki.org/wiki/Condition_for_Darboux_Integrability). It says: “there exists a finite subdivision S of \[a, b\] such that U(S) – L(S) &lt; ε”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Continuous Stieltjes weights integrate every monotone function
 
@@ -1728,7 +1728,7 @@
 
 **Paper or page:** [Monotone Real Function is Darboux Integrable](https://proofwiki.org/wiki/Monotone_Real_Function_is_Darboux_Integrable). It says: “Let f: \[a, b\] → ℝ be a monotone real function. Then f is Darboux integrable over \[a, b\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Darboux bounds and tagged Riemann sums give the same integral
 
@@ -1736,15 +1736,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For bounded f on \[a, b\] and a partition, the lower and upper Darboux sums use the infimum and supremum of f on each piece as heights. They are the infimum and supremum of all tagged Riemann sums on that partition (our own). Darboux integrable means that for every ε &gt; 0 some partition has upper minus lower sum below ε.
+**Definition.** For a bounded f on \[a, b\] and a partition, the lower and upper Darboux sums use the infimum and supremum of f on each piece as heights. The function f is Darboux integrable if for every ε &gt; 0 some partition has upper sum minus lower sum below ε.
 
 **Problem.** A bounded function on a closed interval is Darboux integrable exactly when its tagged Riemann sums converge as the longest piece shrinks. The two values agree.
 
-**How the definition helps.** Since the Darboux sums are the extreme tagged sums, convergence of tagged sums forces the Darboux gap to shrink (our own). Conversely, add the cuts of a partition with small gap to any fine partition; only pieces that cross those cuts change, and their total length tends to zero (our own).
+**How the definition helps.** On each partition, the Darboux sums are the infimum and supremum of all tagged Riemann sums, so convergence of tagged sums forces their difference to shrink (our own). Conversely, add the cuts of a partition with a small difference to any fine partition (our own). Only the pieces that cross those cuts change, and their total length tends to zero (our own).
 
 **Paper or page:** [Equivalence of Definitions of Riemann and Darboux Integrals](https://proofwiki.org/wiki/Equivalence_of_Definitions_of_Riemann_and_Darboux_Integrals). It says: “the Riemann integral of f over \[a, b\] exists and is equal to L”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Darboux brackets recover Lebesgue integrals
 
@@ -1760,7 +1760,7 @@
 
 **Paper or page:** [Lebesgue Integral is Extension of Darboux Integral](https://proofwiki.org/wiki/Lebesgue_Integral_is_Extension_of_Darboux_Integral). It says: “Then it is also Lebesgue integrable, and furthermore:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Darboux rectangles show an integrable graph has zero area
 
@@ -1768,15 +1768,15 @@
 
 *True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The Darboux gap of a partition of \[a, b\] is the sum over the pieces of the piece length times the spread of f there, supremum minus infimum. This is the total area of the rectangles that cover the graph piece by piece (our own), and f is integrable if the gap can be made below any ε &gt; 0.
+**Definition.** The Darboux gap of a partition of \[a, b\] is the sum over the pieces of the piece length times the spread of f there, supremum minus infimum. A bounded f is Darboux integrable if for every ε &gt; 0 some partition has gap below ε.
 
 **Problem.** The graph of a Riemann integrable function on a closed interval has Jordan area zero. This means finite rectangle covers of the graph can have arbitrarily small total area.
 
-**How the definition helps.** A small gap therefore gives a rectangle cover of the graph with small total area, even when f has jumps (our own). Riemann and Darboux integrability agree, so this applies to every Riemann integrable f (our own).
+**How the definition helps.** On each piece, the graph lies in a rectangle with the piece as base and the spread as height (our own). So the gap is the total area of finitely many rectangles that cover the graph, and it can be made arbitrarily small (our own). Riemann and Darboux integrability agree, so this applies to every Riemann integrable f (our own).
 
 **Wikipedia:** [Darboux integral](https://en.wikipedia.org/wiki/Darboux_integral). It says: “the upper and lower sums add together the areas of rectangular slices”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Indicators turn boundary length into a test for integrability
 
@@ -1784,17 +1784,17 @@
 
 *Makes the theorem clean to state or prove.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The indicator of a set E is 1 on E and 0 elsewhere. It is discontinuous exactly at the boundary of E, the points where every neighborhood meets both E and its complement (our own).
+**Definition.** The indicator of a set E is the function that is 1 on E and 0 elsewhere. The boundary of E is the set of points where every neighborhood meets both E and its complement. A set has length zero if countably many intervals of arbitrarily small total length cover it.
 
-**Problem.** Let E be a bounded set of real numbers inside an open interval (a, b). Its indicator is Riemann integrable on \[a, b\] exactly when its boundary has length zero, that is, countably many intervals of arbitrarily small total length cover it.
+**Problem.** Let E be a bounded set of real numbers inside an open interval (a, b). The indicator of E is Riemann integrable on \[a, b\] exactly when the boundary of E has length zero.
 
-**How the definition helps.** Lebesgue’s criterion says a bounded function is Riemann integrable exactly when its discontinuities have length zero (our own). For an indicator, that set of discontinuities is the boundary of E (our own).
+**How the definition helps.** The indicator takes both values near each boundary point and is constant near every other point, so it is discontinuous exactly on the boundary of E (our own). Lebesgue’s criterion says a bounded function is Riemann integrable exactly when its discontinuities have length zero (our own).
 
 **nLab:** [Jordan content](https://ncatlab.org/nlab/show/Jordan+content). It says: “A Jordan content is a kind of content which may be used to define the Riemann integral of indicator functions over a bounded set”
 
 **Wikipedia:** [Peano–Jordan measure](https://en.wikipedia.org/wiki/Peano%E2%80%93Jordan_measure). It says: “From this it follows that a bounded set is Jordan measurable if and only if its topological boundary has Lebesgue measure zero.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nonnegative Stieltjes weights give an integral mean value theorem
 
@@ -1802,15 +1802,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A Riemann–Stieltjes sum weights the sample f(t) on each piece \[u, v\] by g(v) − g(u), and ∫ f dg is the limit of these sums as the longest piece shrinks. For nondecreasing g, the weights are nonnegative, and they add up to g(b) − g(a) (our own).
+**Definition.** A Riemann–Stieltjes sum weights the sample f(t) on each piece \[u, v\] of a partition by g(v) − g(u). The integral ∫ f dg is the limit of these sums as the longest piece shrinks.
 
 **Problem.** Suppose f is continuous and g is nondecreasing on \[a, b\]. Some c in \[a, b\] then satisfies ∫ f dg = f(c)(g(b) − g(a)).
 
-**How the definition helps.** So every sum lies between min f and max f times g(b) − g(a), and so does the integral, which exists for continuous f (our own). If g(b) &gt; g(a), the intermediate value theorem gives c, and if g(b) = g(a), any c works (our own). Without monotone g this fails: f(t) = t and g(t) = t(1 − t) on \[0, 1\] give total weight 0 but integral −1/6 (our own).
+**How the definition helps.** For nondecreasing g, the weights are nonnegative and add up to g(b) − g(a), so every sum lies between min f and max f times g(b) − g(a) (our own). So does the integral, which exists for continuous f (our own). If g(b) &gt; g(a), the intermediate value theorem gives c, and if g(b) = g(a), any c works (our own). Without monotone g this fails: f(t) = t and g(t) = t(1 − t) on \[0, 1\] give total weight 0 but integral −1/6 (our own).
 
 **Paper or page:** [Riemann-Stieltjes Integral of Constant Integrand](https://proofwiki.org/wiki/Riemann-Stieltjes_Integral_of_Constant_Integrand). It says: “∫ₐᵇ f dα = c α(b) − c α(a)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Refinement lets adjacent Stieltjes integrals join at a jump
 
@@ -1822,11 +1822,11 @@
 
 **Problem.** Fix a &lt; c &lt; b. If the refinement Stieltjes integrals on \[a, c\] and \[c, b\] exist, their sum is the refinement integral on \[a, b\].
 
-**How the definition helps.** Join the controlling partitions of \[a, c\] and \[c, b\]; every refinement keeps the cut c, so each sum splits there and the two errors add (our own). In the mesh version a piece may straddle c (our own). For g zero up to 0 and one after, and f one before 0 and zero from 0 on, fine partitions of \[−1, 1\] give sums 0 or 1, though both halves give 0 (our own).
+**How the definition helps.** Join the partitions that control \[a, c\] and \[c, b\]. Every refinement keeps the cut c, so each sum splits there and the two errors add (our own). In the mesh version a piece may straddle c: take g zero up to 0 and one after, and f one before 0 and zero from 0 on (our own). Fine partitions of \[−1, 1\] then give sums 0 or 1, though both halves have integral 0 (our own).
 
 **Paper or page:** [Sum of Riemann-Stieltjes Integrals on Adjacent Intervals/Part to Whole](https://proofwiki.org/wiki/Sum_of_Riemann-Stieltjes_Integrals_on_Adjacent_Intervals/Part_to_Whole). It says: “Then, f is Riemann-Stieltjes integrable with respect to α on \[a, b\], and:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Refining partitions let some Stieltjes integrals with shared jumps exist
 
@@ -1834,15 +1834,15 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A tagged Stieltjes sum adds f(t)(g(v) − g(u)) over pieces \[u, v\] with tags t in \[u, v\]. The refinement integral equals I if for every ε &gt; 0 some partition P makes every tagged refinement of P, one that keeps all cuts of P, give a sum within ε of I.
+**Definition.** A tagged Stieltjes sum adds f(t)(g(v) − g(u)) over pieces \[u, v\] with tags t in \[u, v\]. A refinement of a partition P is a partition that keeps all cuts of P. The refinement integral equals I if for every ε &gt; 0 some P makes all tagged sums on all refinements of P lie within ε of I.
 
-**Problem.** For a nondecreasing integrator, a refinement integral can exist at a shared jump when the functions are continuous from opposite sides there. A shared interior discontinuity prevents the mesh-limit integral from existing.
+**Problem.** For nondecreasing g, the refinement integral ∫ f dg can exist when f and g jump at the same point but are continuous there from opposite sides. For such g, the limit of the sums as the longest piece shrinks never exists when f and g share an interior discontinuity.
 
-**How the definition helps.** Putting the shared jump point into P keeps it as a cut, so no piece straddles it (our own). For example, let g jump from 0 to 1 just after 0 and f drop from 1 to 0 at 0; with 0 a cut, every product is zero (our own). The mesh limit cannot fix a cut, so fine pieces straddle a shared interior discontinuity and two tag choices keep the sums apart (our own).
+**How the definition helps.** Putting the shared jump point into P keeps it as a cut, so no piece straddles it (our own). For example, let g jump from 0 to 1 just after 0 and let f drop from 1 to 0 at 0 (our own). With 0 as a cut, every product is zero (our own). Without a fixed cut, fine pieces straddle a shared interior discontinuity, and two tag choices keep the sums apart (our own).
 
 **Wikipedia:** [Riemann–Stieltjes integral](https://en.wikipedia.org/wiki/Riemann%E2%80%93Stieltjes_integral). It says: “A consequence is that with this definition, the integral ∫ f(x) dg(x) can still be defined in cases where f and g have a point of discontinuity in common.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Small Stieltjes increments isolate finitely many discontinuities
 
@@ -1858,7 +1858,7 @@
 
 **Wikipedia:** [Riemann–Stieltjes integral](https://en.wikipedia.org/wiki/Riemann%E2%80%93Stieltjes_integral). It says: “if f and g share any points of discontinuity”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Smooth Stieltjes increments become ordinary derivative weights
 
@@ -1866,15 +1866,15 @@
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A Riemann–Stieltjes sum weights the sample f(t) on each piece \[u, v\] by g(v) − g(u), and ∫ f dg is the limit of these sums as the longest piece shrinks. When g has a continuous derivative, the mean value theorem makes each weight g′(s)(v − u) for some s in the piece (our own).
+**Definition.** A Riemann–Stieltjes sum weights the sample f(t) on each piece \[u, v\] of a partition by g(v) − g(u). The integral ∫ f dg is the limit of these sums as the longest piece shrinks.
 
 **Problem.** Suppose f is bounded, ∫ f dg exists on \[a, b\], and g has a continuous derivative there. Then fg′ is Riemann integrable and its ordinary integral equals ∫ f dg.
 
-**How the definition helps.** By uniform continuity of g′, g′(s) is close to g′(t) at the tag, so the Stieltjes sum and the Riemann sum of fg′ differ by at most (b − a) sup\|f\| times a small bound (our own). Hence the Riemann sums of fg′ converge to ∫ f dg (our own).
+**How the definition helps.** The mean value theorem writes each weight g(v) − g(u) as g′(s)(v − u) for some s in the piece (our own). By uniform continuity of g′, g′(s) is close to g′(t) at the tag t (our own). So the Stieltjes sum and the Riemann sum of fg′ differ by at most (b − a) sup\|f\| times a small bound (our own). Hence the Riemann sums of fg′ converge to ∫ f dg (our own).
 
 **Paper or page:** [Reduction of Riemann-Stieltjes Integral to Identity Integrator](https://proofwiki.org/wiki/Reduction_of_Riemann-Stieltjes_Integral_to_Identity_Integrator). It says: “Let g : \[a, b\] → ℝ be defined as: g(x) = f(x) α′(x)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Splitting at each tag makes Stieltjes integration by parts telescope
 
@@ -1890,7 +1890,7 @@
 
 **Paper or page:** [Integration by Parts/Riemann-Stieltjes Integral](https://proofwiki.org/wiki/Integration_by_Parts/Riemann-Stieltjes_Integral). It says: “∫ₐᵇ f dα + ∫ₐᵇ α df = f(b) α(b) − f(a) α(a)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Stieltjes increments follow an increasing change of variable
 
@@ -1906,7 +1906,7 @@
 
 **Paper or page:** [Integration by Substitution/Riemann-Stieltjes Integral/Increasing](https://proofwiki.org/wiki/Integration_by_Substitution/Riemann-Stieltjes_Integral/Increasing). It says: “h is Riemann-Stieltjes integrable with respect to β on \[a, b\]”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Strictly increasing integrators make zero area detect the zero function
 
@@ -1922,7 +1922,7 @@
 
 **Paper or page:** [Riemann-Stieltjes Integral of Constant Integrand](https://proofwiki.org/wiki/Riemann-Stieltjes_Integral_of_Constant_Integrand). It says: “∫ₐᵇ f dα = c α(b) − c α(a)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tagged Stieltjes sums are linear in the integrator
 
@@ -1938,7 +1938,7 @@
 
 **Paper or page:** [Linear Combination of Riemann-Stieltjes Integrals/Integrator](https://proofwiki.org/wiki/Linear_Combination_of_Riemann-Stieltjes_Integrals/Integrator). It says: “∫ₐᵇ f dγ = c₁ A + c₂ B”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Darboux criterion makes the positive part of integrable f integrable
 
@@ -1954,7 +1954,7 @@
 
 **Paper or page:** [Positive Part of Darboux Integrable Function is Integrable](https://proofwiki.org/wiki/Positive_Part_of_Darboux_Integrable_Function_is_Integrable). It says: “Then f⁺ is Darboux integrable over \[a, b\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The identity integrator recovers the ordinary Riemann integral
 
@@ -1962,11 +1962,11 @@
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A Riemann–Stieltjes sum weights the sample f(t) on each piece \[u, v\] by g(v) − g(u), and ∫ f dg is the limit of these sums as the longest piece shrinks. For g(x) = x, each weight is the piece length v − u (our own).
+**Definition.** A Riemann–Stieltjes sum weights the sample f(t) on each piece \[u, v\] of a partition by g(v) − g(u). The integral ∫ f dg is the limit of these sums as the longest piece shrinks.
 
 **Problem.** On a closed interval, f is Riemann–Stieltjes integrable with respect to g(x) = x exactly when it is Riemann integrable. The integrals agree.
 
-**How the definition helps.** So each Stieltjes sum is the ordinary tagged Riemann sum, and the two limits are the same limit (our own).
+**How the definition helps.** For g(x) = x, each weight g(v) − g(u) is the piece length v − u (our own). So each Stieltjes sum is the ordinary tagged Riemann sum, and the two limits are the same limit (our own).
 
 **Paper or page:** [Riemann-Stieltjes Integral by Norm of Subdivision/Riemann Integral](https://proofwiki.org/wiki/Riemann-Stieltjes_Integral_by_Norm_of_Subdivision/Riemann_Integral). It says: “∫ₐᵇ f dι = ∫ₐᵇ f(x) dx”
 
@@ -1984,7 +1984,7 @@
 
 **Problem.** The integral of a regulated function exists and does not depend on the approximating sequence. The integral of a uniform limit of regulated functions is the limit of their integrals.
 
-**How the definition helps.** The step integral is linear with \|∫ s\| ≤ (b − a) sup\|s\|, so the continuous linear extension theorem gives existence and independence of the sequence. Uniform limits stay in the closure, and continuity of the extension passes the integral to the limit. The cost is a smaller class than the Riemann integrable functions.
+**How the definition helps.** The step integral is linear with \|∫ s\| ≤ (b − a) sup\|s\|, so it is continuous for uniform convergence. The continuous linear extension theorem then extends it uniquely to all uniform limits of step functions, which gives existence and independence of the sequence. Uniform limits of regulated functions are regulated, and continuity of the extension passes the integral to the limit.
 
 **Wikipedia:** [Regulated integral](https://en.wikipedia.org/wiki/Regulated_integral). It says: “One must check that this limit exists and is independent of the chosen sequence, but this is an immediate consequence of the continuous linear extension theorem of elementary functional analysis”
 
@@ -2016,7 +2016,7 @@
 
 *True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The supremum norm ‖f‖ is the least upper bound of \|f\| on \[a, b\], so f lies between the constant functions −‖f‖ and ‖f‖. The integral of f lies between all its lower and upper Darboux sums.
+**Definition.** The supremum norm ‖f‖ is the least upper bound of \|f\| on \[a, b\], so f lies between the constant functions −‖f‖ and ‖f‖.
 
 **Problem.** For Riemann integrable f on \[a, b\], the absolute value of its integral is at most (b − a)‖f‖. So integration is continuous for the supremum norm, and the constant function one attains equality.
 
@@ -2024,7 +2024,7 @@
 
 **Paper or page:** [Riemann Integral Operator is Continuous Linear Transformation](https://proofwiki.org/wiki/Riemann_Integral_Operator_is_Continuous_Linear_Transformation). It says: “Then T is a continuous mapping.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Total variation bounds the cost of resampling a Stieltjes sum
 
@@ -2032,15 +2032,15 @@
 
 *True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 26A45. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The total variation of g is the least upper bound of the sums of \|g(v) − g(u)\| over the pieces of a partition. Bounded variation means that it is finite. A Stieltjes sum weights each sample of f by an increment of g, so its absolute weights total at most the variation (our own).
+**Definition.** The total variation of g on \[a, b\] is the least upper bound of the sums of \|g(v) − g(u)\| over the pieces \[u, v\] of a partition. Bounded variation means that it is finite. A Stieltjes sum weights a sample of f on each piece by the increment g(v) − g(u).
 
 **Problem.** Every continuous f on \[a, b\] has a Riemann–Stieltjes integral against any g of bounded variation there. Its absolute value is at most the maximum of \|f\| times the total variation of g.
 
-**How the definition helps.** Since absolute weights total at most V, the variation, changing each sampled value by at most ε changes a sum by at most εV (our own). Refining moves samples only within original pieces, so by uniform continuity of f, two fine partitions have sums near their common refinement’s (our own). Completeness gives the limit, and the bound by max\|f\| times V gives its size (our own).
+**How the definition helps.** The absolute weights of a Stieltjes sum total at most the variation V, so changing each sampled value by at most ε changes the sum by at most εV (our own). Refining moves samples only within original pieces, so by uniform continuity of f, two fine partitions have sums near their common refinement’s (our own). Completeness gives the limit, and the bound by max\|f\| times V gives its size (our own).
 
 **Wikipedia:** [Riemann–Stieltjes integral](https://en.wikipedia.org/wiki/Riemann%E2%80%93Stieltjes_integral). It says: “if f is continuous and g is of bounded variation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Arc length as a polygon supremum ignores every reparametrization
 
@@ -2056,7 +2056,7 @@
 
 **Wikipedia:** [Arc length](https://en.wikipedia.org/wiki/Arc_length). It says: “The arc length of the curve is the same regardless of the parameterization used to define the curve.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bounded variation extends Dirichlet's Fourier test to more functions
 
@@ -2064,11 +2064,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 26A45 (Functions of bounded variation, generalizations), 42A20. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A function f on \[a,b\] has bounded variation when its total up-and-down movement, the supremum of Σ\|f(xᵢ) − f(xᵢ₋₁)\| over partitions, is finite. By Jordan's theorem, these are exactly the differences of two non-decreasing functions.
+**Definition.** A function f on \[a,b\] has bounded variation when its total up-and-down movement is finite. That movement is the supremum of Σ\|f(xᵢ) − f(xᵢ₋₁)\| over partitions of \[a,b\].
 
 **Problem.** Let f be 2π-periodic and of bounded variation on a period. Then the Fourier series of f converges at every x to (f(x+) + f(x−))/2, the average of its one-sided limits.
 
-**How the definition helps.** Dirichlet proved this convergence for monotone functions, and Fourier partial sums depend linearly on the function, so it passes to differences of monotone functions (our own remark). Jordan's theorem makes these differences exactly the functions of bounded variation, which is why he introduced them.
+**How the definition helps.** Jordan's theorem says that the functions of bounded variation are exactly the differences of two non-decreasing functions. Dirichlet proved this convergence for monotone functions, and Fourier partial sums depend linearly on the function, so it passes to these differences (our own).
 
 **Wikipedia:** [Dirichlet–Jordan test](https://en.wikipedia.org/wiki/Dirichlet%E2%80%93Jordan_test), [Bounded variation](https://en.wikipedia.org/wiki/Bounded_variation). It says: “It was extended in the late 19th century by Camille Jordan to functions of bounded variation in each period (any function of bounded variation is the difference of two monotonically increasing functions).”
 
@@ -2082,15 +2082,15 @@
 
 *Rules out counterexamples.* MSC 26A45 (Functions of bounded variation, generalizations). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A function f is bounded away from zero when one constant M &gt; 0 satisfies \|f(x)\| ≥ M for every x; never vanishing is not enough. Then every product \|f(x)f(y)\| is at least M².
+**Definition.** A function f is bounded away from zero when one constant M &gt; 0 satisfies \|f(x)\| ≥ M for every x. This is stronger than never being zero.
 
-**Problem.** Let f have bounded variation on a closed interval and satisfy \|f\| ≥ M &gt; 0. Then the variation of 1/f is at most the variation of f divided by M².
+**Problem.** Let f have bounded variation on a closed interval and be bounded away from zero, with \|f\| ≥ M &gt; 0. Then the variation of 1/f is at most the variation of f divided by M².
 
-**How the definition helps.** Each increment of 1/f is \|f(y)−f(x)\|/\|f(x)f(y)\|, at most \|f(y)−f(x)\|/M², and summing over partitions gives the bound (our own). On \[0,1\], f(0)=1 and f(x)=x for x&gt;0 has bounded variation and never vanishes, but 1/f is unbounded (our own).
+**How the definition helps.** Each increment of 1/f has size \|f(y)−f(x)\|/\|f(x)f(y)\|, which is at most \|f(y)−f(x)\|/M² because \|f(x)f(y)\| ≥ M² (our own). Summing over the pieces of a partition gives the bound (our own). On \[0,1\], f(0)=1 and f(x)=x for x&gt;0 has bounded variation and never vanishes, but 1/f is unbounded (our own).
 
 **Paper or page:** [Reciprocal of Function of Bounded Variation Bounded away from Zero is of Bounded Variation](https://proofwiki.org/wiki/Reciprocal_of_Function_of_Bounded_Variation_Bounded_away_from_Zero_is_of_Bounded_Variation). It says: “That is, there exists M ∈ ℝ such that: \|f(x)\| ≥ M &gt; 0”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The monotone-difference description of bounded variation gives countably many discontinuities
 
@@ -2106,7 +2106,7 @@
 
 **Wikipedia:** [Bounded variation](https://en.wikipedia.org/wiki/Bounded_variation). It says: “In particular, a BV function may have discontinuities, but at most countably many.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Absolute continuity leaves out the Cantor function
 
@@ -2118,11 +2118,11 @@
 
 **Problem.** If f is absolutely continuous on \[a,b\], then f′ exists almost everywhere. For every x in \[a,b\], f(x) = f(a) + ∫ₐˣ f′(t) dt.
 
-**How the definition helps.** The definition forbids a large total change across intervals of tiny total length (our own). The Cantor function does this: it rises by one across intervals of total length tending to zero, though its derivative is zero almost everywhere (our own). The fundamental theorem for absolutely continuous functions then gives f′ almost everywhere and recovers f by integrating it (our own).
+**How the definition helps.** An absolutely continuous f has bounded variation, so Lebesgue’s theorem on monotone functions gives f′ almost everywhere, and f′ is integrable (our own). The difference f(x) − ∫ₐˣ f′ is absolutely continuous with derivative zero almost everywhere, and absolute continuity forces such a function to be constant (our own). The Cantor function shows the need: it rises by one across intervals of total length tending to zero, though its derivative is zero almost everywhere (our own).
 
 **Wikipedia:** [Absolute continuity](https://en.wikipedia.org/wiki/Absolute_continuity), [Cantor function](https://en.wikipedia.org/wiki/Cantor_function). It says: “The notion of absolute continuity allows one to generalize the fundamental theorem of calculus, originally in the framework of Riemann integration, to Lebesgue integration.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lipschitz implies absolute continuity
 
@@ -2130,15 +2130,15 @@
 
 *True by definition.* MSC 26A46 (Absolutely continuous real functions in one variable), 26A16. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A function is absolutely continuous on an interval if finitely many disjoint subintervals of small total length always have small total change. A Lipschitz function, one with \|f(x) − f(y)\| ≤ K\|x − y\|, bounds the change on each subinterval by K times its length.
+**Definition.** A function f is absolutely continuous on an interval if for every ε &gt; 0 there is a δ &gt; 0 with the following property. Finitely many disjoint subintervals of total length below δ always have total change of f below ε. A Lipschitz function is one with \|f(x) − f(y)\| ≤ K\|x − y\| for some constant K.
 
 **Problem.** Every Lipschitz real function on a closed bounded interval is absolutely continuous.
 
-**How the definition helps.** Summing the Lipschitz bound over the subintervals bounds the total change by K times the total length, so δ = ε/K works (our own).
+**How the definition helps.** The Lipschitz bound limits the change on each subinterval to K times its length. Summing bounds the total change by K times the total length, so δ = ε/K works (our own).
 
 **Paper or page:** [Lipschitz Continuous Real Function is Absolutely Continuous](https://proofwiki.org/wiki/Lipschitz_Continuous_Real_Function_is_Absolutely_Continuous). It says: “Let f be Lipschitz continuous on I. Then f is absolutely continuous on I.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Coefficient ratios control quotient monotonicity
 
@@ -2146,15 +2146,15 @@
 
 *Rules out counterexamples.* MSC 26A48 (Monotonic functions, generalizations), 30B10. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Let f = Σaₙxⁿ and g = Σbₙxⁿ have common radius r &gt; 0, with every bₙ &gt; 0. For 0 &lt; x &lt; r, f(x)/g(x) is the average of the ratios aₙ/bₙ with weights bₙxⁿ/g(x), and larger x shifts weight toward larger n.
+**Definition.** Let f = Σaₙxⁿ and g = Σbₙxⁿ be power series with the same radius of convergence r &gt; 0, and with every bₙ &gt; 0. The coefficient ratios of f over g are the numbers aₙ/bₙ.
 
-**Problem.** If the ratios aₙ/bₙ never decrease, then f(x)/g(x) never decreases on (0,r).
+**Problem.** If the coefficient ratios aₙ/bₙ never decrease, then f(x)/g(x) never decreases on (0,r).
 
-**How the definition helps.** Shifting weight toward higher indices cannot lower the average of a nondecreasing sequence (our own). Precisely, the derivative of f/g is the sum over i &lt; j of (j−i)(aⱼ/bⱼ−aᵢ/bᵢ)bᵢbⱼxⁱ⁺ʲ⁻¹/g(x)², which is nonnegative (our own). For f = 1/(1−x) and g = 1/(1−x)², the ratios 1/(n+1) decrease, and so does f/g = 1−x (our own).
+**How the definition helps.** For 0 &lt; x &lt; r, f(x)/g(x) is the average of the ratios aₙ/bₙ with weights bₙxⁿ/g(x), and larger x shifts weight toward larger n (our own). Shifting weight toward higher indices cannot lower the average of a nondecreasing sequence (our own). Precisely, the derivative of f/g is the sum over i &lt; j of (j−i)(aⱼ/bⱼ−aᵢ/bᵢ)bᵢbⱼxⁱ⁺ʲ⁻¹/g(x)², which is nonnegative (our own). For f = 1/(1−x) and g = 1/(1−x)², the ratios 1/(n+1) decrease, and so does f/g = 1−x (our own).
 
 **Paper or page:** [On Kaluza's sign criterion for reciprocal power series](https://arxiv.org/abs/1010.5337v3). It says: “Then the function x ↦ f(x)/g(x) is increasing (decreasing) on (0,r) if the sequence {aₙ/bₙ} is increasing (decreasing).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Disjoint jump intervals make monotone discontinuities countable
 
@@ -2162,15 +2162,15 @@
 
 *True by definition.* MSC 26A48 (Monotonic functions, generalizations), 26A15. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** At an interior point of a monotone real function, the jump interval is the open interval between the left and right limits. The function is discontinuous there exactly when this interval is nonempty, and monotonicity makes the jump intervals at different points disjoint.
+**Definition.** At an interior point of the domain of a monotone real function, the jump interval is the open interval between the left limit and the right limit there.
 
 **Problem.** A monotone real function on an interval has at most countably many interior discontinuities. Each occurs where the jump interval is nonempty.
 
-**How the definition helps.** Disjoint nonempty open intervals each contain a different rational number, so there are at most countably many of them (our own).
+**How the definition helps.** A monotone function is discontinuous at an interior point exactly when its jump interval there is nonempty. Monotonicity makes the jump intervals at different points disjoint. Disjoint nonempty open intervals each contain a different rational number, so there are at most countably many of them (our own).
 
 **Wikipedia:** [Discontinuities of monotone functions](https://en.wikipedia.org/wiki/Discontinuities_of_monotone_functions). It says: “all discontinuities of such a (monotone) function are necessarily jump discontinuities and there are at most countably many of them.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Continuity upgrades midpoint convexity
 
@@ -2178,17 +2178,17 @@
 
 *Rules out counterexamples.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A real function f on an interval is midpoint-convex if f((x+y)/2) ≤ (f(x)+f(y))/2 for all x, y in the interval. Repeated halving then gives the chord inequality f((1−t)x + ty) ≤ (1−t)f(x) + tf(y) for every dyadic t, and these t are dense in \[0,1\] (our own).
+**Definition.** A real function f on an interval is midpoint-convex if f((x+y)/2) ≤ (f(x)+f(y))/2 for all x, y in the interval.
 
 **Problem.** A continuous midpoint-convex function on a real interval is convex.
 
-**How the definition helps.** Continuity carries the chord inequality from the dense dyadic weights to every weight, which is convexity (our own). Without continuity, a rational-linear map ℝ → ℝ that is not x ↦ cx has midpoint equality but is discontinuous (our own). It is not convex, because every finite convex function on ℝ is continuous (our own).
+**How the definition helps.** Repeated halving gives the chord inequality f((1−t)x + ty) ≤ (1−t)f(x) + tf(y) for every dyadic t in \[0,1\], and these t are dense (our own). Continuity carries the inequality from the dyadic weights to every weight, which is convexity (our own). Without continuity, a rational-linear map ℝ → ℝ that is not x ↦ cx has midpoint equality but is discontinuous (our own). It is not convex, because every finite convex function on ℝ is continuous (our own).
 
 **Wikipedia:** [Cauchy's functional equation](https://en.wikipedia.org/wiki/Cauchy%27s_functional_equation). It says: “Such functions are sometimes called Hamel functions.”
 
 **Paper or page:** [Continuous Midpoint-Convex Function is Convex](https://proofwiki.org/wiki/Continuous_Midpoint-Convex_Function_is_Convex). It says: “Let f be midpoint-convex and continuous on I. Then f is convex.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Increasing ratios allow one turn
 
@@ -2204,7 +2204,7 @@
 
 **Paper or page:** [On Kaluza's sign criterion for reciprocal power series](https://arxiv.org/abs/1010.5337v3). It says: “If a₀ ≤ a₁, then a₀ ≤ a₁ ≤ a₂ ≤ …;”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Log-convexity singles out the gamma function among extensions of the factorial
 
@@ -2216,11 +2216,11 @@
 
 **Problem.** The gamma function is the only positive function f on x &gt; 0 with three properties. The properties are f(1) = 1, f(x + 1) = x·f(x), and f is log-convex.
 
-**How the definition helps.** The recurrence fixes the chord slopes of log f between integers, log(n−1) on \[n−1, n\] and log n on \[n, n+1\], and increasing slopes trap the slope on \[n, n+x\] between them (our own). This gives (n−1)ˣ ≤ f(n+x)/f(n) ≤ nˣ for 0 &lt; x ≤ 1, and the recurrence writes the middle as f(x) times a known factor, with bounds whose ratio tends to one (our own). The gamma function satisfies all three conditions, so it is the only such function (our own).
+**How the definition helps.** The recurrence fixes the chord slopes of log f between integers: log(n−1) on \[n−1, n\] and log n on \[n, n+1\] (our own). Log-convexity traps the slope on \[n, n+x\] between them, so (n−1)ˣ ≤ f(n+x)/f(n) ≤ nˣ for 0 &lt; x ≤ 1 (our own). The recurrence writes the middle as f(x) times a known factor, and the ratio of the bounds tends to one, so f(x) is determined (our own). The gamma function satisfies all three conditions, so it is the only such function (our own).
 
 **Wikipedia:** [Bohr–Mollerup theorem](https://en.wikipedia.org/wiki/Bohr%E2%80%93Mollerup_theorem). It says: “Therefore, there is no other function defined on x &gt; 0 with all the properties assigned to Γ(x).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ordered secants give convex functions a local Lipschitz bound
 
@@ -2228,17 +2228,17 @@
 
 *True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26A15. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A function on an interval is convex if its chord slopes increase: for u &lt; v &lt; w, the slope from u to v is at most the slope from v to w.
+**Definition.** A function on an interval is convex if its chord slopes increase. That is, for u &lt; v &lt; w, the slope from u to v is at most the slope from v to w.
 
 **Problem.** A convex real function on an open interval is Lipschitz on each closed bounded subinterval inside it. That is, one constant bounds \|f(x) − f(y)\|/\|x − y\| for distinct x, y in that subinterval.
 
-**How the definition helps.** Pick s &lt; c and t &gt; d in the open interval around \[c, d\] (our own). Increasing slopes place every chord slope inside \[c, d\] between the slope from s to c and the slope from d to t (our own). The larger absolute value of these two slopes is a Lipschitz constant (our own).
+**How the definition helps.** Let \[c, d\] be the closed subinterval, and pick s &lt; c and t &gt; d in the open interval (our own). Increasing slopes place every chord slope inside \[c, d\] between the slope from s to c and the slope from d to t (our own). The larger absolute value of these two slopes is a Lipschitz constant (our own).
 
 **nLab:** [convex function](https://ncatlab.org/nlab/show/convex+function). It says: “If f : (a, b) → ℝ is convex and u &lt; v &lt; w ∈ (a, b), then (f(u) − f(v))/(u − v) ≤ (f(u) − f(w))/(u − w) ≤ (f(v) − f(w))/(v − w).”
 
 **Paper or page:** [Convex Real Function is Continuous](https://proofwiki.org/wiki/Convex_Real_Function_is_Continuous). It says: “Then f is continuous on (a, b).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ordered slopes make differentiable convex functions continuously differentiable
 
@@ -2246,15 +2246,15 @@
 
 *True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26A24. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A function on an interval is convex if its chord slopes increase: for u &lt; v &lt; w, the slope from u to v is at most the slope from v to w. So a derivative at x lies between every chord slope ending at x and every chord slope starting at x.
+**Definition.** A function on an interval is convex if its chord slopes increase. That is, for u &lt; v &lt; w, the slope from u to v is at most the slope from v to w.
 
 **Problem.** If a real convex function on an open interval is differentiable everywhere, its derivative is continuous there.
 
-**How the definition helps.** Fix u &lt; a &lt; v. For x near a, f′(x) lies between the slope from u to x and the slope from x to v, which tend to the slopes from u to a and from a to v (our own). Letting u and v tend to a squeezes both to f′(a), so f′(x) tends to f′(a) (our own).
+**How the definition helps.** Increasing chord slopes put f′(x) between every chord slope ending at x and every chord slope starting at x. Fix u &lt; a &lt; v: for x near a, f′(x) lies between the slopes from u to x and from x to v (our own). As x → a, these tend to the slopes from u to a and from a to v (our own). Letting u and v tend to a squeezes both to f′(a), so f′(x) tends to f′(a) (our own).
 
 **Wikipedia:** [Convex function](https://en.wikipedia.org/wiki/Convex_function). It says: “If a function is differentiable and convex then it is also continuously differentiable.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Sums preserve log-convexity
 
@@ -2270,7 +2270,7 @@
 
 **Wikipedia:** [Logarithmically convex function](https://en.wikipedia.org/wiki/Logarithmically_convex_function). It says: “log ∘ f is convex”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Supporting tangents show when a derivative is nondecreasing
 
@@ -2278,15 +2278,15 @@
 
 *True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26A24. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For a differentiable function on an open interval, convexity means every tangent line lies below the graph, which agrees with the usual chord definition. The tangent inequalities at x &lt; y trap the chord slope between f′(x) and f′(y).
+**Definition.** A differentiable function f on an open interval is convex if every tangent line lies on or below the graph. In symbols, f(y) ≥ f(x) + f′(x)(y − x) for all x, y in the interval. This agrees with the usual chord definition.
 
 **Problem.** A differentiable real function on an open interval is convex exactly when its derivative is nondecreasing.
 
-**How the definition helps.** The two tangent inequalities give f′(x) ≤ (f(y)−f(x))/(y−x) ≤ f′(y), so f′ is nondecreasing. Conversely, if f′ is nondecreasing, the mean value theorem puts that chord slope between f′(x) and f′(y), which gives both tangent inequalities (our own). The separate geometric work is to show that the tangent and chord definitions agree.
+**How the definition helps.** For x &lt; y, the tangent inequalities at x and at y give f′(x) ≤ (f(y)−f(x))/(y−x) ≤ f′(y), so f′ is nondecreasing. Conversely, if f′ is nondecreasing, the mean value theorem puts that chord slope between f′(x) and f′(y), which gives both tangent inequalities (our own). The separate geometric work is to show that the tangent and chord definitions agree.
 
 **Paper or page:** [Tangent Line to Convex Graph](https://proofwiki.org/wiki/Tangent_Line_to_Convex_Graph). It says: “Then all the tangent lines to f are below the graph of f.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Continuous partial derivatives give a total derivative
 
@@ -2294,11 +2294,11 @@
 
 *Rules out counterexamples.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The partial derivative ∂ᵢf(x) is the slope of f along the ith coordinate direction at x. The partial derivatives are continuous at a when each ∂ᵢf(x) tends to ∂ᵢf(a) as x tends to a, so slopes on short coordinate segments near a are close to those at a.
+**Definition.** The partial derivative ∂ᵢf(x) is the slope of f along the ith coordinate direction at x. The partial derivatives are continuous at a when each ∂ᵢf(x) tends to ∂ᵢf(a) as x tends to a.
 
 **Problem.** If all first partial derivatives exist near a and are continuous at a, the total derivative at a exists. Its matrix consists of those partial derivatives at a.
 
-**How the definition helps.** Split the step from a to a + h into coordinate segments; on each, the mean value theorem gives a slope ∂ᵢf at a nearby point, close to ∂ᵢf(a) by continuity (our own). Without continuity, xy/(x²+y²), with value zero at the origin, has both partial derivatives at the origin but is not continuous there.
+**How the definition helps.** Split the step from a to a + h into coordinate segments (our own). On each segment, the mean value theorem gives a slope ∂ᵢf at a nearby point, which is close to ∂ᵢf(a) by continuity (our own). So f(a + h) − f(a) differs from ∑ ∂ᵢf(a)hᵢ by an error small compared with ‖h‖ (our own). Without continuity, xy/(x²+y²), with value zero at the origin, has both partial derivatives at the origin but is not continuous there.
 
 **Paper or page:** [Diffgeo: Multivar](https://venhance.github.io/napkin/Napkin.pdf). It says: “Let f : U → ℝ and suppose that ∂f/∂eᵢ is defined for each i and moreover is continuous. Then f is differentiable”
 
@@ -2356,7 +2356,7 @@
 
 **Wikipedia:** [Second partial derivative test](https://en.wikipedia.org/wiki/Second_partial_derivative_test). It says: “The following test can be applied at any critical point a for which the Hessian matrix is invertible”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Repeated directions turn Taylor expansion into one variable
 
@@ -2372,7 +2372,7 @@
 
 **nLab:** [Taylor's theorem](https://ncatlab.org/nlab/show/Taylor%27s+theorem). It says: “The Taylor polynomials of a differentiable function approximate it by polynomial functions”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Uniform difference quotients let a parameter derivative pass through an integral
 
@@ -2390,7 +2390,7 @@
 
 **Paper or page:** [Definite Integral of Partial Derivative](https://proofwiki.org/wiki/Definite_Integral_of_Partial_Derivative). It says: “Let f(x, y) and (∂f/∂x)(x, y) be continuous functions of x and y”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A differentiable inverse has the inverse derivative
 
@@ -2478,7 +2478,7 @@
 
 **Wikipedia:** [Inverse function theorem](https://en.wikipedia.org/wiki/Inverse_function_theorem). It says: “the same is true for the inverse function.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Independent constraint gradients make Lagrange multipliers unique
 
@@ -2486,7 +2486,7 @@
 
 *Rules out counterexamples.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Equality constraints are regular at a point when their gradients there are linearly independent. Lagrange multipliers are the coefficients that write the objective’s gradient as a combination of the constraint gradients, so independence makes them unique.
+**Definition.** Equality constraints are regular at a point when their gradients there are linearly independent. Lagrange multipliers are the coefficients that write the objective’s gradient as a combination of the constraint gradients.
 
 **Problem.** At a local extremum of a C¹ objective under regular C¹ equality constraints, the Lagrange multiplier vector exists and is unique.
 
@@ -2494,7 +2494,7 @@
 
 **Wikipedia:** [Lagrange multiplier](https://en.wikipedia.org/wiki/Lagrange_multiplier). It says: “The constraint qualification assumption when there are multiple constraints is that the constraint gradients at the relevant point are linearly independent.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The derivative kernel gives tangents to regular level sets
 
@@ -2502,15 +2502,15 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A tangent vector to a level set at a is the velocity at a of a differentiable curve that stays in the level set, and the level F = c is regular if DF maps onto the output space at each of its points. Since F is constant along such a curve, its velocity v satisfies DF(a)v = 0.
+**Definition.** A tangent vector to a level set at a point a is the velocity at a of a differentiable curve that stays in the level set. The level set F = c is regular if the derivative DF maps onto the output space at each of its points.
 
-**Problem.** On a regular level F = c of a C¹ map, the tangent vectors at a are exactly the vectors v with DF(a)v = 0.
+**Problem.** On a regular level set F = c of a C¹ map F, the tangent vectors at a are exactly the vectors v with DF(a)v = 0.
 
-**How the definition helps.** The chain rule applied to F(γ(t)) = c gives DF(a)v = 0. For the converse, our own proof uses the implicit function theorem to write the level set near a as a graph over free coordinates. Lines in those coordinates give curves with every velocity in the kernel.
+**How the definition helps.** F is constant along a curve γ in the level set, so the chain rule applied to F(γ(t)) = c gives DF(a)v = 0 for its velocity v. For the converse, our own proof uses the implicit function theorem to write the level set near a as a graph over free coordinates. Lines in those coordinates give curves with every velocity v that satisfies DF(a)v = 0.
 
 **nLab:** [Lagrange multiplier](https://ncatlab.org/nlab/show/Lagrange+multiplier). It says: “and such that dGₓ is surjective for each x ∈ S.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Lagrangian Hessian gives the second derivative along constraints
 
@@ -2518,9 +2518,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables), 26B05. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For constraints G(x) = 0 and a multiplier vector λ, the Lagrangian L = f − λ·G equals f on the constraint set. Choosing λ with DL(a) = 0 removes its first-order term at a.
+**Definition.** For constraints G(x) = 0 and a multiplier vector λ, the Lagrangian L = f − λ·G equals f on the constraint set. At a constrained critical point a where DG(a) is onto, choose λ with DL(a) = 0. This choice removes the first-order term of L at a.
 
-**Problem.** Let a be a constrained critical point of C² data, with DG(a) surjective and λ chosen so DL(a) = 0. Along every C² constraint curve through a with velocity v, the second derivative of f is D²L(a)\[v,v\], and positivity on every nonzero tangent gives a strict constrained local minimum.
+**Problem.** For C² functions f and G, the second derivative of f along every C² curve in the constraint set through a with velocity v is D²L(a)\[v,v\]. If D²L(a)\[v,v\] &gt; 0 for every nonzero v with DG(a)v = 0, then a is a strict constrained local minimum of f.
 
 **How the definition helps.** Along a constraint curve γ, f∘γ = L∘γ, whose second derivative is D²L(a)\[v,v\] + DL(a)γ″(0), and the second term vanishes. The implicit function theorem supplies local coordinates on the constraint set, where the ordinary second derivative test proves the minimum.
 
@@ -2528,7 +2528,7 @@
 
 **Wikipedia:** [Hessian matrix](https://en.wikipedia.org/wiki/Hessian_matrix). It says: “The second derivative test consists here of sign restrictions of the determinants”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The operator norm gives a vector mean value bound
 
@@ -2544,7 +2544,7 @@
 
 **nLab:** [operator norm](https://ncatlab.org/nlab/show/operator+norm). It says: “the supremum of the norms of A-images of unit-norm vectors v ∈ V”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Divergence of the gradient puts Green’s identities in product form
 
@@ -2552,15 +2552,15 @@
 
 *True by definition.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Define the Laplacian Δv as the divergence of the gradient ∇v, so the product rule gives div(u∇v) = uΔv + ∇u·∇v (our own). The normal derivative ∂ₙv is ∇v·n, with n the outward unit normal.
+**Definition.** The Laplacian Δv of a function v is the divergence of its gradient ∇v. The normal derivative ∂ₙv on the boundary of a region is ∇v·n, where n is the outward unit normal.
 
 **Problem.** Take functions u and v smooth up to the boundary of a smooth bounded region. The boundary integrals of u∂ₙv and u∂ₙv − v∂ₙu equal the interior integrals of uΔv + ∇u·∇v and uΔv − vΔu, respectively.
 
-**How the definition helps.** The divergence theorem turns the interior integral of div(u∇v) into the boundary integral of u∂ₙv (our own). Exchanging u and v and subtracting cancels ∇u·∇v (our own).
+**How the definition helps.** Because Δv is the divergence of ∇v, the product rule gives div(u∇v) = uΔv + ∇u·∇v (our own). The divergence theorem turns the interior integral of div(u∇v) into the boundary integral of u∂ₙv (our own). Exchanging u and v and subtracting cancels ∇u·∇v (our own).
 
 **Paper or page:** [Divergence of Product of Scalar Field with Gradient of Scalar Field](https://proofwiki.org/wiki/Divergence_of_Product_of_Scalar_Field_with_Gradient_of_Scalar_Field). It says: “div(U grad W) = U∇²W + (grad U) · (grad W)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Flux forms make divergence the limit of average outward flux
 
@@ -2568,15 +2568,15 @@
 
 *True by definition.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For a smooth field F in ℝ³, the flux form β sends vectors u, v to det(F, u, v), the flux of F through the parallelogram they span. Define div F by dβ = (div F) times the volume form, so by Stokes’s theorem its integral over a region is the outward flux.
+**Definition.** For a smooth field F in ℝ³, the flux form β sends vectors u, v to det(F, u, v), the flux of F through the parallelogram they span. The divergence div F is the function with dβ = (div F) times the volume form, where dβ is the exterior derivative of β.
 
 **Problem.** Let smooth bounded regions of positive volume lie inside balls centered at p whose radii tend to zero. For a smooth field near p, outward flux divided by volume tends to the divergence at p.
 
-**How the definition helps.** Outward flux divided by volume is therefore the average of div F over the region (our own). The regions shrink to p and div F is continuous, so the average tends to div F(p) (our own). A coordinate calculation shows that this divergence is the usual sum of three partial derivatives (our own).
+**How the definition helps.** By Stokes’s theorem, the integral of dβ over a region is the integral of β over its boundary, which is the outward flux. So outward flux divided by volume is the average of div F over the region (our own). The regions shrink to p and div F is continuous, so the average tends to div F(p) (our own). A coordinate calculation shows that this divergence is the usual sum of three partial derivatives (our own).
 
 **nLab:** [divergence](https://ncatlab.org/nlab/show/divergence). It says: “The formula does not depend on the shape of boundaries taken in limiting process”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Simply connected domains give curl-free fields potentials
 
@@ -2584,15 +2584,15 @@
 
 *Rules out counterexamples.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A domain is simply connected if it is path connected and every loop in it can shrink to a point inside it. A shrinking loop sweeps out a surface, so Stokes’s theorem makes the circulation of a curl-free field around the loop zero (our own). A potential for a vector field is a function whose gradient is that field.
+**Definition.** A domain is simply connected if it is path connected and every loop in it can shrink to a point inside it. A potential for a vector field is a function whose gradient is that field.
 
 **Problem.** On a simply connected open subset of ℝ³, every continuously differentiable vector field with zero curl has a potential.
 
-**How the definition helps.** Zero circulation makes line integrals independent of path, so integrating from a fixed point gives a potential. Passing from a continuous contraction to a smooth one takes a smoothing theorem (our own). Off the z-axis, (−y,x,0)/(x² + y²) has zero curl but circulation 2π around the unit circle, counterclockwise as seen from above (our own).
+**How the definition helps.** A shrinking loop sweeps out a surface, so Stokes’s theorem makes the circulation of a curl-free field around the loop zero (our own). Zero circulation makes line integrals independent of path, so integrating from a fixed point gives a potential. Passing from a continuous contraction to a smooth one takes a smoothing theorem (our own). Off the z-axis, (−y,x,0)/(x² + y²) has zero curl but circulation 2π around the unit circle, counterclockwise as seen from above (our own).
 
 **nLab:** [Poincaré lemma](https://ncatlab.org/nlab/show/Poincar%C3%A9+lemma). It says: “a closed differential 1-form ω is exact, with potential function given at x ∈ X by the integral of ω from any fixed base point along any smooth path to x.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Small disk circulation recovers the normal component of curl
 
@@ -2600,7 +2600,7 @@
 
 *True by definition.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For a smooth field F in oriented ℝ³, the 1-form α(u) = F·u measures circulation. Define curl F by dα(u, v) = det(curl F, u, v), so the integral of dα over a surface is the flux of curl F through it.
+**Definition.** For a smooth field F in oriented ℝ³, the 1-form α(u) = F·u measures circulation. The curl of F is the field curl F with dα(u, v) = det(curl F, u, v), where dα is the exterior derivative of α. So the integral of dα over a surface is the flux of curl F through it.
 
 **Problem.** Take disks centered at p with unit normal n and traverse their boundaries counterclockwise as seen from the tip of n. As their radii shrink, the line integral of F divided by disk area tends to curl F(p) · n.
 
@@ -2608,7 +2608,7 @@
 
 **nLab:** [curl](https://ncatlab.org/nlab/show/curl). It says: “the integral of a vector field v along the boundary of an oriented surface D in X is equal to the integral of the vector field's curl across the surface”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Equalizing transfers give the derivative test for Schur convexity
 
@@ -2624,7 +2624,7 @@
 
 **Wikipedia:** [Schur-convex function](https://en.wikipedia.org/wiki/Schur-convex_function). It says: “(xᵢ − xⱼ)(∂f/∂xᵢ − ∂f/∂xⱼ) ≥ 0”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Fenchel's inequality is one line from the definition of the convex conjugate
 
@@ -2632,7 +2632,7 @@
 
 *True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 49N15. arXiv math.OC, math.CA. Level 2: later undergraduate.
 
-**Definition.** For a real function f on a nonempty set D ⊆ ℝⁿ, the convex conjugate f\*(p) = sup over x ∈ D of (⟨p,x⟩ − f(x)) is the largest gap between the linear function ⟨p,·⟩ and f.
+**Definition.** Let f be a real function on a nonempty set D ⊆ ℝⁿ. Its convex conjugate is f\*(p) = sup over x ∈ D of (⟨p,x⟩ − f(x)). This is the largest gap between the linear function ⟨p,·⟩ and f.
 
 **Problem.** Fenchel’s inequality gives ⟨p,x⟩ ≤ f(x) + f\*(p) for every x ∈ D and p ∈ ℝⁿ. For x,y ≥ 0 and r,s &gt; 1 with 1/r + 1/s = 1, Young’s inequality gives xy ≤ xʳ/r + yˢ/s.
 
@@ -2650,7 +2650,7 @@
 
 *True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 90C25. arXiv cs.LG, math.OC. Level 2: later undergraduate.
 
-**Definition.** A convex potential flow is the map x ↦ ∇f(x) for a differentiable strongly convex potential f. Strong convexity means f(z) ≥ f(x) + ⟨∇f(x),z−x⟩ + c‖z−x‖² for a fixed c &gt; 0, so f clears every tangent plane by a quadratic margin. Then each tilted function f(x) − ⟨y,x⟩ grows to infinity and has one minimizer, where ∇f(x) = y (our own).
+**Definition.** A convex potential flow is the map x ↦ ∇f(x) for a differentiable strongly convex potential f. Strong convexity means f(z) ≥ f(x) + ⟨∇f(x),z−x⟩ + c‖z−x‖² for a fixed c &gt; 0. So f clears every tangent plane by a quadratic margin.
 
 **Problem.** For a differentiable strongly convex potential on all of Euclidean space, its gradient is one-to-one and onto.
 
@@ -2686,11 +2686,11 @@
 
 *True by definition.* MSC 26D10 (Inequalities involving derivatives and differential and integral operators). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Write the Hardy average of f at x &gt; 0 as ∫₀¹ f(tx) dt, an average over t of the dilations f(t·), each with p-norm t<sup>(−1/p)</sup> times that of f (our own). By substitution it equals the usual (1/x)∫₀ˣ f (our own).
+**Definition.** The Hardy average of f at x &gt; 0 is (1/x)∫₀ˣ f(s) ds. Substituting s = tx writes it as ∫₀¹ f(tx) dt, an average over t of the dilations x ↦ f(tx) (our own).
 
 **Problem.** Let f be nonnegative and measurable on (0, ∞), with finite p-norm for p &gt; 1. Its Hardy average has p-norm at most p/(p − 1) times that of f.
 
-**How the definition helps.** Minkowski’s integral inequality bounds the norm of the average by the average of the norms, ∫₀¹ t<sup>(−1/p)</sup> dt times the p-norm of f. That integral is p/(p − 1) for p &gt; 1 (our own).
+**How the definition helps.** The Hardy average is an average of dilations, and the dilation x ↦ f(tx) has p-norm t<sup>(−1/p)</sup> times that of f (our own). Minkowski’s integral inequality bounds the norm of the average by the average of the norms, ∫₀¹ t<sup>(−1/p)</sup> dt times the p-norm of f. That integral is p/(p − 1) for p &gt; 1 (our own).
 
 **Wikipedia:** [Hardy's inequality](https://en.wikipedia.org/wiki/Hardy%27s_inequality). It says: “by Minkowski's integral inequality.”
 
@@ -2704,7 +2704,7 @@
 
 *True by definition. Confidence: medium.* MSC 26D10 (Inequalities involving derivatives and differential and integral operators). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For p &gt; 1, the Hardy operator H averages a nonnegative function f over each interval \[0, x\]. In the logarithmic coordinates g(s) = exp(s/p) f(exp(s)), which preserve the p-norm, H becomes an integral of translates of g against a positive weight (our own).
+**Definition.** For p &gt; 1, the Hardy operator H averages a nonnegative function f over each interval \[0, x\]. The logarithmic coordinates of f are g(s) = exp(s/p) f(exp(s)) for real s, and g has the same p-norm as f (our own).
 
 **Problem.** For nonnegative measurable functions of finite p-norm on (0, ∞), the smallest C satisfying ‖Hf‖ₚ ≤ C‖f‖ₚ is p/(p − 1).
 
@@ -2722,7 +2722,7 @@
 
 *True by definition.* MSC 26D10 (Inequalities involving derivatives and differential and integral operators). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** On \[0, 1\], take p, q &gt; 1 with 1/p + 1/q = 1. Define the p-norm of a continuous nonnegative h as its largest pairing ∫₀¹ hz with a continuous nonnegative z of q-norm at most one.
+**Definition.** On \[0, 1\], take p, q &gt; 1 with 1/p + 1/q = 1, and let the q-norm of z be the usual (∫₀¹ zᑫ)<sup>(1/q)</sup>. Define the p-norm of a continuous nonnegative h as its largest pairing ∫₀¹ hz with a continuous nonnegative z of q-norm at most one.
 
 **Problem.** Let F be continuous and nonnegative on \[0, 1\]². The p-norm in x of its y-integral is at most the y-integral of its p-norms in x.
 
@@ -2740,7 +2740,7 @@
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For positive a and b and f(t) = t log t, the perspective P(a, b) = b f(a/b) = a log(a/b) applies f to the ratio a/b and weights the result by b.
+**Definition.** Let f(t) = t log t. For positive a and b, the perspective of f is P(a, b) = b f(a/b) = a log(a/b). It applies f to the ratio a/b and weights the result by b.
 
 **Problem.** For positive lists a and b with totals A and B, the sum of their perspectives P(aᵢ, bᵢ) is at least P(A, B). This gives ∑ aᵢ log(aᵢ/bᵢ) ≥ A log(A/B).
 
@@ -2748,7 +2748,7 @@
 
 **Wikipedia:** [Log sum inequality](https://en.wikipedia.org/wiki/Log_sum_inequality). It says: “where the inequality follows from Jensen's inequality since bᵢ/b ≥ 0, ∑ᵢ₌₁ⁿ bᵢ/b = 1, and f is convex.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A convex set above unit length reverses Minkowski’s inequality
 
@@ -2764,7 +2764,7 @@
 
 **Paper or page:** [Minkowski's Inequality for Sums/Index Less than 1](https://proofwiki.org/wiki/Minkowski's_Inequality_for_Sums/Index_Less_than_1). It says: “If p &lt; 1, p ≠ 0, then: (∑ₖ₌₁ⁿ (aₖ + bₖ)ᵖ)¹⁄ᵖ ≥ (∑ₖ₌₁ⁿ aₖᵖ)¹⁄ᵖ + (∑ₖ₌₁ⁿ bₖᵖ)¹⁄ᵖ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A decreasing step function transfers Hardy’s bound to sums
 
@@ -2772,7 +2772,7 @@
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Turn a finite nonnegative list into a decreasing step function: sort it from largest to smallest, put the kth entry on \[k − 1, k), and put zero beyond the list.
+**Definition.** The decreasing step function of a finite nonnegative list takes the kth largest entry on \[k − 1, k) and zero beyond the list.
 
 **Problem.** For p &gt; 1, take a nonnegative sequence with finite p-norm, the pth root of the sum of its pth powers. The sequence of averages of its first n entries has p-norm at most p/(p − 1) times the original norm.
 
@@ -2790,7 +2790,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Let f be nondecreasing on \[0, A\] with f(0) = 0. Its generalized inverse g(y) = inf{x : f(x) ≥ y}, for 0 ≤ y ≤ f(A), is the first point where the graph reaches height y, even when f jumps over y.
+**Definition.** Let f be nondecreasing on \[0, A\] with f(0) = 0. Its generalized inverse is g(y) = inf{x : f(x) ≥ y} for 0 ≤ y ≤ f(A). This is the first point where the graph reaches height y, even when f jumps over y.
 
 **Problem.** For 0 ≤ a ≤ A and 0 ≤ b ≤ f(A), Young’s inequality gives ∫₀ᵃ f(x) dx + ∫₀ᵇ g(y) dy ≥ ab.
 
@@ -2798,7 +2798,7 @@
 
 **Wikipedia:** [Young's inequality for products](https://en.wikipedia.org/wiki/Young%27s_inequality_for_products). It says: “let f denote a real-valued, continuous and strictly increasing function on \[0, c\] with c &gt; 0 and f(0) = 0. Let f⁻¹ denote the inverse function of f.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A supremum over test vectors gives Minkowski’s inequality
 
@@ -2806,7 +2806,7 @@
 
 *True by definition. Confidence: medium.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For p &gt; 1 and q with 1/p + 1/q = 1, define the p-norm of a real vector x as the largest \|x·z\| over vectors z with q-norm at most one. So the p-norm is a supremum of absolute values of linear functions of x.
+**Definition.** Take p &gt; 1 and q with 1/p + 1/q = 1, and let the q-norm of z be the usual (∑ \|zᵢ\|ᑫ)<sup>(1/q)</sup>. Define the p-norm of a real vector x as the largest \|x·z\| over vectors z with q-norm at most one. So the p-norm is a supremum of absolute values of linear functions of x.
 
 **Problem.** For real vectors x and y, Minkowski’s inequality bounds the p-norm of x + y by the sum of their p-norms.
 
@@ -2814,7 +2814,7 @@
 
 **Paper or page:** [Minkowski's Inequality for Sums](https://proofwiki.org/wiki/Minkowski's_Inequality_for_Sums). It says: “If p &gt; 1, then: (∑ₖ₌₁ⁿ (aₖ + bₖ)ᵖ)¹⁄ᵖ ≤ (∑ₖ₌₁ⁿ aₖᵖ)¹⁄ᵖ + (∑ₖ₌₁ⁿ bₖᵖ)¹⁄ᵖ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Averaging permuted exponents gives Muirhead’s inequality
 
@@ -2822,7 +2822,7 @@
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Say a majorizes b if b is a mixture of permutations of a, with nonnegative weights totaling one. For fixed positive inputs x, the symmetric monomial average of an exponent vector a averages the products of each xᵢ raised to a\_σ(i) over all permutations σ, and it is a convex, permutation-invariant function of a.
+**Definition.** Say a majorizes b if b is a mixture of permutations of a, with nonnegative weights totaling one. For fixed positive inputs x, the symmetric monomial average of an exponent vector a averages the products ∏ᵢ xᵢ<sup>(a\_σ(i))</sup> over all permutations σ.
 
 **Problem.** For fixed positive inputs, the symmetric monomial average for a is at least the one for b whenever a majorizes b.
 
@@ -2840,11 +2840,11 @@
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The kth top sum of a list is the largest total of any k of its entries, which is the sum of its k largest entries. So the first k entries of any reordering add up to at most the kth top sum (our own).
+**Definition.** The kth top sum of a list is the largest total of any k of its entries, which is the sum of its k largest entries.
 
 **Problem.** Pairing two real lists in the same sorted order maximizes their sum of pairwise products. Pairing them in opposite orders minimizes it.
 
-**How the definition helps.** Sort the first list in decreasing order; the product sum is then the prefix sums of the second list weighted by nonnegative drops, plus a fixed multiple of its total (our own). Each prefix sum is at most the top sum, and sorting the second list decreasingly attains every top sum at once (our own). Negating the second list gives the minimum (our own).
+**How the definition helps.** Sort the first list in decreasing order. Then the product sum is the prefix sums of the second list weighted by nonnegative drops, plus a fixed multiple of its total (our own). The first k entries of any ordering add up to at most the kth top sum, and sorting the second list decreasingly attains every top sum at once (our own). Negating the second list gives the minimum (our own).
 
 **Wikipedia:** [Rearrangement inequality](https://en.wikipedia.org/wiki/Rearrangement_inequality). It says: “for every permutation σ of 1, …, n.”
 
@@ -2858,7 +2858,7 @@
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Say x majorizes y if y is a mixture of rearrangements of x: a weighted average of coordinate permutations of x, with nonnegative weights summing to one.
+**Definition.** Say x majorizes y if y is a weighted average of coordinate permutations of x, with nonnegative weights summing to one.
 
 **Problem.** If x majorizes y, the sum of a convex function’s values on x is at least its sum on y. For a strictly convex function, equality holds exactly when y is a permutation of x.
 
@@ -2877,11 +2877,11 @@
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For the polynomial ∏(t + aᵢ) of degree n, the kth normalized coefficient Sₖ is the coefficient of tⁿ⁻ᵏ divided by (n choose k), the average of all products of k distinct aᵢ. Differentiating and dividing by n keeps S₀, …, Sₙ₋₁ unchanged.
+**Definition.** For the polynomial ∏(t + aᵢ) of degree n, the kth normalized coefficient Sₖ is the coefficient of tⁿ⁻ᵏ divided by (n choose k). It is the average of all products of k distinct aᵢ.
 
 **Problem.** The polynomial is a product of factors t + aᵢ with aᵢ ≥ 0. Each interior normalized coefficient is at least the geometric mean of its two neighbors.
 
-**How the definition helps.** The derivative keeps the normalized coefficients, and by Rolle’s theorem its roots stay real and nonpositive, so induction on n gives every comparison except the last (our own). For positive entries, reversing the coefficients gives the last one, and a limit covers zeros (our own). The base case is a quadratic, whose discriminant is nonnegative (our own).
+**How the definition helps.** Differentiating the polynomial and dividing by n keeps S₀, …, Sₙ₋₁ unchanged (our own). By Rolle’s theorem the roots of the derivative stay real and nonpositive, so induction on n gives every comparison except the last (our own). For positive entries, reversing the coefficients gives the last one, and a limit covers zeros (our own). The base case is a quadratic, whose discriminant is nonnegative (our own).
 
 **Wikipedia:** [Newton's inequalities](https://en.wikipedia.org/wiki/Newton%27s_inequalities). It says: “Then the elementary symmetric means, given by Sₖ = eₖ/(n choose k),”
 
@@ -2905,7 +2905,7 @@
 
 **Paper or page:** [Minkowski's Inequality for Sums](https://proofwiki.org/wiki/Minkowski's_Inequality_for_Sums). It says: “If p &gt; 1, then: (∑ₖ₌₁ⁿ (aₖ + bₖ)ᵖ)¹⁄ᵖ ≤ (∑ₖ₌₁ⁿ aₖᵖ)¹⁄ᵖ + (∑ₖ₌₁ⁿ bₖᵖ)¹⁄ᵖ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Taking an infimum of linear functions proves Hölder’s inequality
 
@@ -2913,15 +2913,15 @@
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For p, q &gt; 1 with 1/p + 1/q = 1, the weighted geometric mean of u, v ≥ 0 is the infimum of su/p + tv/q over positive scales s, t with s<sup>(1/p)</sup>·t<sup>(1/q)</sup> = 1. As an infimum of sums, the mean of a sum of pairs is at least the sum of their means (our own).
+**Definition.** Take p, q &gt; 1 with 1/p + 1/q = 1. The weighted geometric mean of u, v ≥ 0 is the infimum of su/p + tv/q over positive scales s, t with s<sup>(1/p)</sup>·t<sup>(1/q)</sup> = 1.
 
 **Problem.** For nonnegative lists a and b of equal length, ∑ aᵢbᵢ is at most the weighted geometric mean of ∑ aᵢᵖ and ∑ bᵢᑫ. This bound is the p-norm of a times the q-norm of b.
 
-**How the definition helps.** Each aᵢbᵢ is the mean of aᵢᵖ and bᵢᑫ, so superadditivity of the infimum gives the bound for the sums (our own). The weighted arithmetic–geometric mean inequality shows that the infimum equals u<sup>(1/p)</sup>·v<sup>(1/q)</sup> (our own).
+**How the definition helps.** For fixed scales, su/p + tv/q is additive in the pair (u, v), so the infimum for a sum of pairs is at least the sum of their infima (our own). Each aᵢbᵢ is the mean of aᵢᵖ and bᵢᑫ, so this gives the bound for the sums (our own). The weighted arithmetic–geometric mean inequality shows that the infimum equals u<sup>(1/p)</sup>·v<sup>(1/q)</sup> (our own).
 
 **Paper or page:** [Hölder's Inequality for Sums/Finite](https://proofwiki.org/wiki/Hölder's_Inequality_for_Sums/Finite). It says: “∑ₖ₌₁ⁿ \|xₖyₖ\| ≤ (∑ₖ₌₁ⁿ \|xₖ\|ᵖ)¹⁄ᵖ (∑ₖ₌₁ⁿ \|yₖ\|ᑫ)¹⁄ᑫ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tests with all convex functions force equal totals
 
@@ -2947,7 +2947,7 @@
 
 *True by definition. Confidence: medium.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The Copson operator C is the transpose of Hardy’s averaging matrix, whose row n averages the first n entries. So (Cb)ₙ = ∑ₖ≥ₙ bₖ/k, and ⟨a, Cb⟩ = ⟨Ha, b⟩ for nonnegative sequences a and b.
+**Definition.** The Copson operator C is the transpose of Hardy’s averaging matrix H, whose row n averages the first n entries. So (Cb)ₙ = ∑ₖ≥ₙ bₖ/k, and ⟨a, Cb⟩ = ⟨Ha, b⟩ for nonnegative sequences a and b.
 
 **Problem.** For q &gt; 1, take a nonnegative sequence b with finite q-norm, the qth root of the sum of its qth powers. The q-norm of Cb is at most q times the q-norm of b.
 
@@ -2973,7 +2973,7 @@
 
 **Paper or page:** [Integral means of solutions of the one-dimensional Poisson equation with Robin boundary conditions](https://arxiv.org/abs/2312.12535). It says: “Under these assumptions, the following inequality holds φ(x₁) + ⋯ + φ(xₙ) ≤ φ(y₁) + ⋯ + φ(yₙ).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A change of coordinates orders quasi-arithmetic means
 
@@ -2981,7 +2981,7 @@
 
 *True by definition.* MSC 26E60 (Means), 26D15. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For f continuous and strictly increasing on an interval, the f-mean applies f to each input, takes a weighted average with nonnegative weights summing to one, then applies the inverse of f. So it is the ordinary weighted mean in the coordinate u = f(x).
+**Definition.** Let f be continuous and strictly increasing on an interval. The f-mean applies f to each input, takes a weighted average with nonnegative weights summing to one, then applies the inverse of f. So it is the ordinary weighted mean in the coordinate u = f(x).
 
 **Problem.** Let f and g be continuous and strictly increasing on one interval. The f-mean never exceeds the g-mean for any finite weighted list exactly when g composed with the inverse of f is convex.
 
@@ -2999,7 +2999,7 @@
 
 *True by definition.* MSC 26E60 (Means), 26D15. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Let Sₖ be the average of all products of k distinct positive entries, with S₀ = 1. The kth Maclaurin mean is the geometric mean of the first k ratios Sⱼ/Sⱼ₋₁, which equals the kth root of Sₖ, a formula that extends it to nonnegative entries.
+**Definition.** Let Sₖ be the average of all products of k distinct positive entries, with S₀ = 1. The kth Maclaurin mean is the geometric mean of the first k ratios Sⱼ/Sⱼ₋₁. It equals the kth root of Sₖ, a formula that extends it to nonnegative entries.
 
 **Problem.** The Maclaurin means do not increase as k increases. They start at the arithmetic mean and end at the geometric mean.
 
@@ -3025,7 +3025,7 @@
 
 **nLab:** [Eudoxus real number](https://ncatlab.org/nlab/show/Eudoxus+real+number). It says: “becomes a commutative ring whose addition and multiplication are descended from + and ∘ on AL(ℤ).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Two-sided Dedekind cuts put a rational between any two ordered reals
 
@@ -3041,7 +3041,7 @@
 
 **nLab:** [Dedekind cut](https://ncatlab.org/nlab/show/Dedekind+cut). It says: “We define x &lt; y to mean that there exists a rational number a such that x &lt; a &lt; y”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Scaling ratios invert growth indices
 
@@ -3057,7 +3057,7 @@
 
 **Wikipedia:** [Slowly varying function](https://en.wikipedia.org/wiki/Slowly_varying_function). It says: “Similarly, a regularly varying function is a function of a real variable whose behaviour at infinity is similar to the behaviour of a power law function”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dini continuity gives pointwise Fourier convergence
 
@@ -3073,7 +3073,7 @@
 
 **Wikipedia:** [Dini test](https://en.wikipedia.org/wiki/Dini_test). It says: “Then the Fourier series of f converges at t to f(t).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Everywhere approximate continuity gives intermediate values
 
@@ -3081,7 +3081,7 @@
 
 *Rules out counterexamples.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable), 26A24. arXiv math.CA. Level 3: graduate.
 
-**Definition.** A measurable real function f is approximately continuous at x if, for each tolerance ε &gt; 0, the points where it differs from f(x) by more than ε fill a fraction of small intervals about x that tends to zero.
+**Definition.** A measurable real function f is approximately continuous at x if the following holds for each ε &gt; 0. As h → 0, the fraction of \[x − h, x + h\] where f differs from f(x) by more than ε tends to zero.
 
 **Problem.** A real function approximately continuous at every point of an open interval takes every value between any two of its values.
 
@@ -3089,7 +3089,7 @@
 
 **Wikipedia:** [Approximately continuous function](https://en.wikipedia.org/wiki/Approximately_continuous_function). It says: “when f is essentially bounded, its points of approximate continuity coincide with its Lebesgue points.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Uniform continuity with infinitesimals gives a short Heine–Cantor proof
 
@@ -3097,7 +3097,7 @@
 
 *True by definition. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable), 26E35. arXiv math.CA, math.LO. Level 3: graduate.
 
-**Definition.** In nonstandard analysis, f is uniformly continuous on I if its extension f\* sends any two infinitely close points of I\* to infinitely close values. Plain continuity asks this only when one of the two points is real.
+**Definition.** Nonstandard analysis extends f on I to f\* on I\*, the hyperreal points of I, and calls two points infinitely close if their difference is infinitesimal. Then f is uniformly continuous on I if f\* sends any two infinitely close points of I\* to infinitely close values. Plain continuity asks this only when one of the two points is real.
 
 **Problem.** Every continuous function on a closed bounded interval is uniformly continuous.
 
@@ -3123,7 +3123,7 @@
 
 **Wikipedia:** [Baire function](https://en.wikipedia.org/wiki/Baire_function). It says: “the pointwise limit of a sequence of Baire class 0 functions.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dini derivatives exist for every function, so Denjoy–Young–Saks needs no hypothesis
 
@@ -3131,7 +3131,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems), 26A27. arXiv math.CA. Level 3: graduate.
 
-**Definition.** The four Dini derivatives of f at t are the upper and lower limits of the slope (f(t + h) − f(t))/h as h tends to zero from the right and from the left, with ±∞ allowed. Unlike the derivative, they exist at every interior point.
+**Definition.** The four Dini derivatives of f at t are the upper and lower limits of the slope (f(t + h) − f(t))/h, with ±∞ allowed. Two take h to zero from the right, and two from the left. Unlike the derivative, they exist at every interior point.
 
 **Problem.** Almost everywhere on an interval, a real function has a finite derivative, or both upper Dini derivatives are +∞ and both lower ones are −∞. Otherwise one upper derivative equals the lower one from the opposite side and is finite, while the other upper is +∞ and the other lower is −∞.
 
@@ -3157,7 +3157,7 @@
 
 **Wikipedia:** [Lebesgue differentiation theorem](https://en.wikipedia.org/wiki/Lebesgue_differentiation_theorem). It says: “The points x for which this is true are called the Lebesgue points of f.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Clock changes preserve fractional composition
 
@@ -3165,7 +3165,7 @@
 
 *True by definition.* MSC 26A33 (Fractional derivatives and integrals), 45D05. arXiv math.CA. Level 3: graduate.
 
-**Definition.** Fix a clock ψ on \[a, b\], continuously differentiable with ψ′ &gt; 0. The order-α integral for ψ, with α &gt; 0, integrates f(s) from a to t against ψ′(s)(ψ(t) − ψ(s))ᵅ⁻¹/Γ(α), which is the usual fractional integral in the new time u = ψ(s).
+**Definition.** Fix a clock ψ on \[a, b\], continuously differentiable with ψ′ &gt; 0. For α &gt; 0, the integral of order α for ψ integrates f(s) from a to t against ψ′(s)(ψ(t) − ψ(s))ᵅ⁻¹/Γ(α). With ψ(s) = s it is the usual Riemann–Liouville fractional integral of order α.
 
 **Problem.** On continuous inputs, applying these integrals successively with positive orders α and β gives the integral of order α + β for the same clock.
 
@@ -3175,7 +3175,7 @@
 
 **Paper or page:** [Existence and Ulam-Hyers Mittag-Leffler stability of ψ-Hilfer fractional functional integrodifferential equation](https://arxiv.org/abs/2001.01567v1). It says: “Then, we have the following semigroup property given by \\(I\_{a<sup>+</sup>}<sup>\\alpha ,\\psi </sup>I\_{a<sup>+</sup>}<sup>\\beta ,\\psi </sup>(\\cdot )=I\_{a<sup>+</sup>}<sup>\\alpha +\\beta ,\\psi </sup>(\\cdot )\\)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Gamma normalization adds fractional orders
 
@@ -3183,15 +3183,15 @@
 
 *True by definition.* MSC 26A33 (Fractional derivatives and integrals), 44A35. arXiv math.CA. Level 3: graduate.
 
-**Definition.** For α &gt; 0, integration of order α convolves f on \[0, t\] with the kernel tᵅ⁻¹/Γ(α), where Γ is the gamma function. Dividing by Γ(α) is what makes two such kernels convolve to the kernel of order α + β.
+**Definition.** For α &gt; 0, integration of order α convolves f on \[0, t\] with the kernel tᵅ⁻¹/Γ(α), where Γ is the gamma function. That is, it sends f to the function t ↦ ∫₀ᵗ (t − s)ᵅ⁻¹ f(s) ds / Γ(α).
 
 **Problem.** Take an integrable input on \[0,T\] and positive orders α and β. Integrating successively gives integration of order α + β almost everywhere.
 
-**How the definition helps.** Convolving the two kernels gives tᵅ⁺ᵝ⁻¹ times the beta integral Γ(α)Γ(β)/Γ(α + β), so the gamma factors leave exactly the kernel of order α + β (our own). Substituting s = tu reduces the convolution to this integral on \[0, 1\] (our own).
+**How the definition helps.** Convolving the powers tᵅ⁻¹ and tᵝ⁻¹ gives tᵅ⁺ᵝ⁻¹ times the beta integral Γ(α)Γ(β)/Γ(α + β), so dividing by Γ(α)Γ(β) leaves exactly the kernel of order α + β (our own). Substituting s = tu reduces the convolution to this integral on \[0, 1\] (our own).
 
 **Paper or page:** [An extension of the Cartwright-McMullen theorem in fractional calculus for the smooth Stieltjes case](https://arxiv.org/abs/2309.07148v1). It says: “The Index Law holds. That is, $J<sub>a<sup>+</sub><sup>\\alpha</sup> </sup> \\circ J<sub>a<sup>+</sub><sup>\\beta</sup> </sup>=J<sub>a<sup>+</sub><sup>\\alpha</sup> +\\beta </sup>$ for all $\\alpha ,\\beta &gt; 0$.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Half integration squares to integration
 
@@ -3199,17 +3199,17 @@
 
 *True by definition.* MSC 26A33 (Fractional derivatives and integrals), 45P05. arXiv math.CA, math.FA. Level 3: graduate.
 
-**Definition.** On L²(\[0, 1\]), half integration integrates f(s)/√(π(x − s)) from zero to x. Its kernel is chosen so that convolving it with itself gives the constant one, the kernel of ordinary integration.
+**Definition.** On L²(\[0, 1\]), half integration sends f to the function whose value at x is the integral of f(s)/√(π(x − s)) from zero to x.
 
 **Problem.** Applying this operator twice gives ordinary integration from zero to x.
 
-**How the definition helps.** Applying the operator twice convolves its kernel with itself, after exchanging the two integrals (our own). Rescaling the inner interval to \[0, 1\] gives (1/π)∫₀¹ ds/√(s(1 − s)) = 1 (our own). That this operator and its negative are the only square roots of integration is a separate theorem.
+**How the definition helps.** Applying the operator twice convolves the kernel 1/√(πx) with itself, after exchanging the two integrals (our own). Rescaling the inner interval to \[0, 1\] gives (1/π)∫₀¹ ds/√(s(1 − s)) = 1, the kernel of ordinary integration (our own).
 
 **Wikipedia:** [Riemann–Liouville integral](https://en.wikipedia.org/wiki/Riemann%E2%80%93Liouville_integral). It says: “the latter of which is a semigroup property.”
 
 **Paper or page:** [Square roots of some classical operators](https://arxiv.org/abs/2109.13688v1). It says: “The operators ±Y are the only two square roots of V.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Free tags turn gauge Riemann sums into the Lebesgue integral
 
@@ -3217,7 +3217,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 26A39 (Denjoy and Perron integrals, other special integrals), 28A25. arXiv math.CA. Level 3: graduate.
 
-**Definition.** The McShane integral is a gauge integral with free tags: each tag tⱼ may lie anywhere in \[a, b\], not only in its interval Iⱼ. For a positive gauge δ, a partition is fine if each Iⱼ lies within δ(tⱼ) of tⱼ. The integral is S if, for every ε &gt; 0, some δ makes every fine sum ∑ f(tⱼ)·length(Iⱼ) differ from S by less than ε.
+**Definition.** The McShane integral is a gauge integral with free tags: each tag tⱼ may lie anywhere in \[a, b\], not only in its interval Iⱼ. For a gauge δ, which is a positive function on \[a, b\], a partition is fine if each Iⱼ lies within δ(tⱼ) of tⱼ. The integral is S if, for every ε &gt; 0, some δ makes every fine sum ∑ f(tⱼ)·length(Iⱼ) differ from S by less than ε.
 
 **Problem.** A function on \[a, b\] is McShane integrable exactly when it is Lebesgue integrable, with the same integral.
 
@@ -3253,15 +3253,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 26A45 (Functions of bounded variation, generalizations), 26B12. arXiv math.CA. Level 3: graduate.
 
-**Definition.** For a continuous curve of finite length on a fixed interval \[a, b\] with a &lt; b, the new clock at time t is (t − a plus the length up to t), divided by (b − a plus the total length). This clock rises strictly from zero to one, and in it the curve is Lipschitz with constant b − a plus its length (our own).
+**Definition.** Take a continuous curve in ℝⁿ on \[a, b\] with finite length L, and let ℓ(t) be its length up to time t. Its variation clock is s(t) = (t − a + ℓ(t))/(b − a + L), which rises strictly from zero to one.
 
-**Problem.** Suppose a sequence of such curves has bounded lengths and bounded starting points. In the new clock, some subsequence converges uniformly.
+**Problem.** Suppose a sequence of such curves has bounded lengths and bounded starting points. Reparametrized by their variation clocks, some subsequence converges uniformly on \[0, 1\].
 
-**How the definition helps.** Bounded lengths give the reparametrized curves a common Lipschitz constant, and bounded starting points keep them in one compact ball (our own). The Arzelà–Ascoli theorem then gives a uniformly convergent subsequence (our own).
+**How the definition helps.** In its variation clock, a curve is Lipschitz with constant b − a + L, because it moves at most ℓ(t₂) − ℓ(t₁) between two times (our own). Bounded lengths give the reparametrized curves a common Lipschitz constant, and bounded starting points keep them in one compact ball (our own). The Arzelà–Ascoli theorem then gives a uniformly convergent subsequence (our own).
 
 **Paper or page:** [On the relaxation of polyconvex functionals with linear growth under strict convergence in BV](https://arxiv.org/abs/2508.11041v1). It says: “are Lipschitz continuous with uniformly bounded Lipschitz constants”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Continuity removes exponential jump terms
 
@@ -3277,7 +3277,7 @@
 
 **Paper or page:** [Semiclassical estimates for measure potentials on the real line](https://arxiv.org/abs/2303.17722v2). It says: “Then, as measures on a bounded Borel set of ℝ, d(eᶠ) = eᶠ df.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Absolute continuity as an indefinite integral makes zero derivative force constancy
 
@@ -3293,7 +3293,7 @@
 
 **nLab:** [absolutely continuous function](https://ncatlab.org/nlab/show/absolutely+continuous+function). It says: “That the next definition is equivalent is the fundamental theorem of calculus for the Lebesgue integral on the real line.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining absolute continuity by indefinite integrals reduces the fundamental theorem to differentiation
 
@@ -3309,7 +3309,7 @@
 
 **Wikipedia:** [Absolute continuity](https://en.wikipedia.org/wiki/Absolute_continuity). It says: “there exists a Lebesgue integrable function g on \[a,b\] such that f(x) = f(a) + ∫ₐˣ g(t) dt for all x in \[a,b\].”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weak derivatives determine continuous representatives
 
@@ -3317,15 +3317,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 26A46 (Absolutely continuous real functions in one variable). arXiv math.CA. Level 3: graduate.
 
-**Definition.** On (a, b), an integrable g is the weak derivative of an integrable f if ∫fφ′ = −∫gφ for every smooth φ with compact support in (a, b). This is integration by parts, so f minus the indefinite integral of g has weak derivative zero (our own).
+**Definition.** On (a, b), an integrable g is the weak derivative of an integrable f if ∫fφ′ = −∫gφ for every smooth φ with compact support in (a, b). This is the integration by parts formula, taken as the definition.
 
-**Problem.** An integrable real function with an integrable weak derivative on a bounded interval has a unique absolutely continuous representative on the closed interval.
+**Problem.** Let f be an integrable real function on a bounded interval with an integrable weak derivative. Then exactly one absolutely continuous function on the closed interval equals f almost everywhere.
 
-**How the definition helps.** A function with weak derivative zero on an interval is constant almost everywhere, so f agrees almost everywhere with a constant plus the indefinite integral of g (our own). That function is absolutely continuous on \[a, b\], and continuity makes it the only such representative (our own).
+**How the definition helps.** The indefinite integral G of g has weak derivative g, so f − G has weak derivative zero (our own). A function with weak derivative zero on an interval is constant almost everywhere, so f agrees almost everywhere with a constant plus G (our own). That function is absolutely continuous on \[a, b\], and continuity makes it the only such function (our own).
 
 **Wikipedia:** [Absolute continuity](https://en.wikipedia.org/wiki/Absolute_continuity). It says: “it coincides almost everywhere with an absolutely continuous function”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Absolute monotonicity forces analyticity
 
@@ -3333,15 +3333,15 @@
 
 *Rules out counterexamples.* MSC 26A48 (Monotonic functions, generalizations), 26E05. arXiv math.CA. Level 3: graduate.
 
-**Definition.** A smooth real function is absolutely monotone on an interval if it and all its derivatives are nonnegative there. Then every Taylor partial sum at x is at most the value f(y) at any point y to the right of x (our own).
+**Definition.** A smooth real function is absolutely monotone on an interval if it and all its derivatives are nonnegative there.
 
 **Problem.** Every absolutely monotone function on an open interval is real analytic there. That means its Taylor series equals the function near each point.
 
-**How the definition helps.** These bounds make the Taylor remainder tend to zero, which is Bernstein’s theorem. Our own counterexample is exp(−1/x) for x &gt; 0 and zero elsewhere: it is smooth and nondecreasing, but its Taylor series at zero vanishes.
+**How the definition helps.** All derivatives are nonnegative, so every Taylor partial sum at x is at most the value f(y) at any point y to the right of x (our own). Bernstein’s theorem uses these bounds to show that the Taylor remainder tends to zero. The function equal to exp(−1/x) for x &gt; 0 and zero elsewhere is smooth and nondecreasing, but its Taylor series at zero vanishes (our own).
 
 **Wikipedia:** [Absolutely and completely monotonic functions and sequences](https://en.wikipedia.org/wiki/Absolutely_and_completely_monotonic_functions_and_sequences). It says: “A function that is absolutely monotonic on the open interval (a,b) can be extended to an analytic function on the open disk”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Completely monotone as a Laplace transform makes derivative signs alternate
 
@@ -3351,7 +3351,7 @@
 
 **Definition.** Call f completely monotone if f(x) = ∫ exp(−xt) dμ(t) for one positive Borel measure μ on \[0, ∞), with the integral finite for every x &gt; 0. So f is a mixture of the decaying exponentials exp(−xt), whose nth derivatives have sign (−1)ⁿ.
 
-**Problem.** Let f be the Laplace transform of a positive measure, finite for every x &gt; 0. Then f is smooth, and (−1)ⁿf⁽ⁿ⁾(x) ≥ 0 for every n and every x &gt; 0.
+**Problem.** Every completely monotone function f is smooth on (0, ∞), and (−1)ⁿf⁽ⁿ⁾(x) ≥ 0 for every n and every x &gt; 0.
 
 **How the definition helps.** Differentiating under the integral gives (−1)ⁿf⁽ⁿ⁾(x) = ∫ tⁿexp(−xt) dμ(t) ≥ 0 (our own). Near x₀ &gt; 0, a constant times exp(−x₀t/2) dominates each integrand, so dominated convergence justifies this (our own). Bernstein’s theorem gives the converse (our own).
 
@@ -3367,15 +3367,15 @@
 
 *True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 28A25. arXiv math.CA. Level 3: graduate.
 
-**Definition.** A finite convex function on the line is the supremum of countably many affine minorants, straight lines that lie below it. This is equivalent to the usual chord condition.
+**Definition.** An affine minorant of a function is a straight line that lies below it. Call a finite function on the line convex if it is the supremum of countably many affine minorants. This is equivalent to the usual chord condition.
 
-**Problem.** Let X and f(X) be integrable, with f finite and convex on the line. Given the same information, f of the conditional mean of X is at most the conditional mean of f(X), with probability one.
+**Problem.** Let X and f(X) be integrable, with f finite and convex on the line. For every σ-algebra 𝒢 of events, f(E\[X \| 𝒢\]) ≤ E\[f(X) \| 𝒢\] with probability one, where E\[· \| 𝒢\] is the conditional mean.
 
 **How the definition helps.** Conditional expectation commutes with each affine minorant ℓ, so ℓ(E\[X \| 𝒢\]) = E\[ℓ(X) \| 𝒢\] ≤ E\[f(X) \| 𝒢\] almost surely (our own). With countably many ℓ, the null sets combine into one, and taking the supremum gives the claim (our own). Supporting lines at rational points suffice, by continuity of f and local bounds on their slopes (our own).
 
 **Paper or page:** [Conditional Jensen's Inequality](https://proofwiki.org/wiki/Conditional_Jensen's_Inequality). It says: “f(E\[X \| 𝒢\]) ≤ E\[f(X) \| 𝒢\]”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Whitney compatibility excludes impossible slopes
 
@@ -3409,7 +3409,7 @@
 
 **Paper or page:** [Local L¹-convergence of Jacobians of Sobolev homeomorphisms via area formula](https://arxiv.org/abs/2501.11106v2). It says: “If f satisfies the Lusin condition (N), then for any measurable function”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Averaging gradients gives a center that splits expected Bregman divergence exactly
 
@@ -3417,7 +3417,7 @@
 
 *True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 62C05. arXiv cs.LG, stat.ML. Level 3: graduate.
 
-**Definition.** For a differentiable, strictly convex F on an open convex set, the Bregman divergence D(s‖x) = F(s) − F(x) − ⟨∇F(x), s − x⟩ is the gap between F and its tangent at x. The center of a random X is the point x\* whose gradient is the mean gradient, ∇F(x\*) = E\[∇F(X)\], when such a point exists.
+**Definition.** Let F be differentiable and strictly convex on an open convex set. The Bregman divergence D(s‖x) = F(s) − F(x) − ⟨∇F(x), s − x⟩ is the gap at s between F and its tangent at x. The center of a random X is the point x\* whose gradient is the mean gradient, ∇F(x\*) = E\[∇F(X)\], when such a point exists.
 
 **Problem.** If x\* exists and the expectations are finite, then E\[D(s‖X)\] = D(s‖x\*) + E\[D(x\*‖X)\] for every s. This gives a bias–variance decomposition for squared error and for the log loss of exponential families.
 
@@ -3435,11 +3435,11 @@
 
 *Rules out counterexamples.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 49N15. arXiv math.OC, math.CA. Level 3: graduate.
 
-**Definition.** An extended real function is proper if it never takes −∞ and is finite somewhere, and lower semicontinuous if each set {x : f(x) ≤ c} is closed. A supremum of continuous affine functions is always convex and lower semicontinuous, and it is proper unless it is identically +∞ or −∞ (our own).
+**Definition.** An extended real function f is proper if it never takes −∞ and is finite somewhere. It is lower semicontinuous if each set {x : f(x) ≤ c} is closed. Its biconjugate f\*\* is the supremum of the continuous affine functions below f, which equals the conjugate of the conjugate of f (our own).
 
 **Problem.** On a Hausdorff locally convex space, every extended real function satisfies f\*\* ≤ f, using the continuous dual. Equality holds exactly for proper lower semicontinuous convex functions and the two constant functions +∞ and −∞.
 
-**How the definition helps.** The biconjugate f\*\* is the supremum of the continuous affine functions below f, so f\*\* ≤ f and f\*\* has the properties above (our own). Fenchel–Moreau separation shows that every proper lower semicontinuous convex f is recovered this way (our own). If f takes the value −∞, no affine function lies below it, so f\*\* is identically −∞ (our own).
+**How the definition helps.** The biconjugate is a supremum of functions below f, so f\*\* ≤ f (our own). A supremum of continuous affine functions is convex and lower semicontinuous, and it is proper unless it is identically +∞ or −∞ (our own). Fenchel–Moreau separation shows that every proper lower semicontinuous convex f is recovered this way (our own). If f takes the value −∞, no affine function lies below it, so f\*\* is identically −∞ (our own).
 
 **Wikipedia:** [Fenchel–Moreau theorem](https://en.wikipedia.org/wiki/Fenchel%E2%80%93Moreau_theorem), [Proper convex function](https://en.wikipedia.org/wiki/Proper_convex_function). It says: “a proper convex function is an extended real-valued convex function with a non-empty domain, that never takes on the value −∞ and also is not identically equal to +∞.”
 
@@ -3462,7 +3462,7 @@
 
 **Paper or page:** [Global propagation of singularities for magnetic mechanical systems](https://arxiv.org/abs/2509.13433v1). It says: “then ψ is K-semiconcave.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Log-concavity survives integration
 
@@ -3478,7 +3478,7 @@
 
 **Wikipedia:** [Logarithmically concave function](https://en.wikipedia.org/wiki/Logarithmically_concave_function). It says: “is log-concave (see Prékopa–Leindler inequality).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Strict epigraphs make partial minimization a projection
 
@@ -3486,15 +3486,15 @@
 
 *True by definition. Confidence: medium.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 90C25. arXiv math.OC. Level 3: graduate.
 
-**Definition.** The strict epigraph of f is the set of points (x, t) with t &gt; f(x), and f is convex when this set is convex. A height lies strictly above an infimum exactly when it lies strictly above one of its values.
+**Definition.** The strict epigraph of f is the set of points (x, t) with t &gt; f(x). A function is convex exactly when its strict epigraph is convex.
 
 **Problem.** Let f(x, y) be jointly convex and let C be a convex set. If the infimum of f(x, y) over y in C is never −∞, then it is convex as a function of x.
 
-**How the definition helps.** So the strict epigraph of the infimum is the projection, dropping y, of the convex set of (x, y, t) with y ∈ C and t &gt; f(x, y) (our own). Linear projections keep sets convex. The ordinary epigraph fails here when the infimum is not attained.
+**How the definition helps.** A height lies strictly above an infimum exactly when it lies strictly above one of its values (our own). So the strict epigraph of the infimum is the projection, dropping y, of the convex set of (x, y, t) with y ∈ C and t &gt; f(x, y) (our own). Linear projections keep sets convex. The ordinary epigraph fails here when the infimum is not attained.
 
 **Wikipedia:** [Convex function](https://en.wikipedia.org/wiki/Convex_function). It says: “provided that C is a convex set and that g(x) ≠ −∞.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Subtracting quadratics gives strong monotonicity
 
@@ -3502,15 +3502,15 @@
 
 *True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations). arXiv math.CA. Level 3: graduate.
 
-**Definition.** For ρ &gt; 0, a function on Euclidean space is strongly convex with constant ρ if subtracting ρ‖x‖²/2 leaves a convex function. This shifts each subgradient p at x, the slope of an affine function touching the graph from below, to p − ρx (our own).
+**Definition.** For ρ &gt; 0, a function on Euclidean space is strongly convex with constant ρ if subtracting ρ‖x‖²/2 leaves a convex function. A subgradient of a function at x is the slope p of an affine function that lies below the graph and touches it at x.
 
 **Problem.** For a strongly convex function with constant ρ, subgradients p at x and q at y satisfy ⟨p − q, x − y⟩ ≥ ρ‖x − y‖².
 
-**How the definition helps.** Subtracting the quadratic turns the claim into monotonicity of subgradients of a convex function (our own). Adding the two supporting inequalities of the convex remainder gives ⟨(p − ρx) − (q − ρy), x − y⟩ ≥ 0 (our own). Expanding this inner product gives the bound (our own).
+**How the definition helps.** Subtracting the quadratic shifts each subgradient p at x to p − ρx, a subgradient of the convex remainder (our own). Adding the two supporting inequalities of the convex remainder gives ⟨(p − ρx) − (q − ρy), x − y⟩ ≥ 0 (our own). Expanding this inner product gives the bound (our own).
 
 **Paper or page:** [New Douglas-Rashford Splitting Algorithms for Generalized DC Programming with Applications in Machine Learning](https://arxiv.org/abs/2404.14800v1). It says: “If f is ρ-strongly convex, then ∂f is ρ-strongly monotone.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The epigraph cone shows why a perspective stays convex
 
@@ -3518,15 +3518,15 @@
 
 *True by definition. Confidence: medium.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 52A41. arXiv math.OC. Level 3: graduate.
 
-**Definition.** The perspective of f is g(x, t) = t·f(x/t) for t &gt; 0 and x/t in the domain of f. Its epigraph is the set of positive multiples of the points (u, 1, r) with r ≥ f(u) (our own).
+**Definition.** The perspective of f is g(x, t) = t·f(x/t) for t &gt; 0 and x/t in the domain of f.
 
 **Problem.** If f is convex, its perspective is jointly convex in (x, t).
 
-**How the definition helps.** A point (x, t, s) lies above g exactly when t &gt; 0 and s/t ≥ f(x/t), that is, when it is t times a point (u, 1, r) above f (our own). Positive multiples of a convex set form a convex cone, so g has a convex epigraph and is convex (our own).
+**How the definition helps.** The epigraph of g, the set of points on or above its graph, is the set of positive multiples of the points (u, 1, r) with r ≥ f(u) (our own). Indeed, (x, t, s) lies on or above the graph of g exactly when t &gt; 0 and s/t ≥ f(x/t) (our own). Positive multiples of a convex set form a convex cone, so g has a convex epigraph and is convex (our own).
 
 **Wikipedia:** [Convex function](https://en.wikipedia.org/wiki/Convex_function). It says: “If f is convex, then its perspective g(x, t) = t f(x/t) with domain {(x,t) : x/t ∈ Dom(f), t &gt; 0} is convex.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Clipping removes perimeter levels
 
@@ -3542,7 +3542,7 @@
 
 **Paper or page:** [Free-Boundary Monotonicity for Almost-Minimizers of the Relative Perimeter](https://arxiv.org/abs/2407.05039v2). It says: “\|Df\|(Ω) = ∫ℝ P(Eₜ; Ω) dt”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Smoothing cannot increase variation
 
@@ -3550,15 +3550,15 @@
 
 *True by definition.* MSC 26B30 (Absolutely continuous real functions of several variables, functions of bounded variation). arXiv math.CA. Level 3: graduate.
 
-**Definition.** The total variation of an integrable function of bounded variation is the mass of its derivative Df, a vector measure defined by integration by parts. Smoothing averages translates of f against a nonnegative smooth bump with compact support and integral one, so its derivative is the same average of translates of Df.
+**Definition.** The total variation of an integrable function f of bounded variation is the mass of its derivative Df, a vector measure defined by integration by parts. Smoothing f averages its translates against a nonnegative smooth bump with compact support and integral one.
 
 **Problem.** On all of Euclidean space, smoothing an integrable function of bounded variation cannot increase its total variation.
 
-**How the definition helps.** The mass of an average is at most the average of the masses, and translation keeps mass, so smoothing cannot increase total variation (our own). The cited identity lets the derivative pass through the average.
+**How the definition helps.** Smoothing averages translates of f, so by the cited identity the derivative of the result is the same average of translates of Df. The mass of an average is at most the average of the masses, and translation keeps mass, so smoothing cannot increase total variation (our own).
 
 **Paper or page:** [Weighted Bounded Variation Revisited](https://arxiv.org/abs/2510.14105v1). It says: “D(f ∗ ηε) = \[Df\] ∗ ηε”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The duality definition of total variation makes it lower semicontinuous in L¹
 
@@ -3566,15 +3566,15 @@
 
 *True by definition.* MSC 26B30 (Absolutely continuous real functions of several variables, functions of bounded variation), 49J45. arXiv math.CA, math.AP. Level 3: graduate.
 
-**Definition.** For f in L¹(Ω), the total variation is the supremum of ∫ f div φ over continuously differentiable vector fields φ with compact support in Ω and \|φ\| ≤ 1. Each such integral is continuous in f for the L¹ distance, since div φ is bounded (our own).
+**Definition.** For f in L¹(Ω), the total variation is the supremum of ∫ f div φ over continuously differentiable vector fields φ with compact support in Ω and \|φ\| ≤ 1.
 
 **Problem.** If fₙ → f in L¹(Ω), then the total variation of f is at most the limit inferior of the total variations of fₙ.
 
-**How the definition helps.** A supremum of continuous functions is lower semicontinuous (our own). Each test integral for f is the limit of those for fₙ, so it is at most the limit inferior of their variations; then take the supremum over φ (our own).
+**How the definition helps.** The total variation is a supremum of integrals ∫ f div φ, and each is continuous in f for the L¹ distance, since div φ is bounded (our own). So each test integral for f is the limit of those for fₙ, and it is at most the limit inferior of their variations (our own). Taking the supremum over φ gives the claim (our own).
 
 **Wikipedia:** [Bounded variation](https://en.wikipedia.org/wiki/Bounded_variation), [Total variation](https://en.wikipedia.org/wiki/Total_variation). It says: “lim infₙ→∞ V(uₙ,Ω) ≥ V(u,Ω) which is exactly the definition of lower semicontinuity.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Centered balls maximize rearranged overlap
 
@@ -3582,15 +3582,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 26D15 (Inequalities for sums, series and integrals), 28A25. arXiv math.CA. Level 3: graduate.
 
-**Definition.** The symmetric decreasing rearrangement of a nonnegative function replaces each level set {f &gt; t} by the centered ball of the same volume. Centered balls are nested, so two of them overlap in the whole smaller ball, the most two sets of those volumes can share.
+**Definition.** The symmetric decreasing rearrangement of a nonnegative function f replaces each level set {f &gt; t} by the centered ball of the same volume. These nested balls are the level sets of the rearranged function.
 
-**Problem.** For nonnegative measurable functions on Euclidean space with finite positive-height level volumes, rearranging both cannot decrease the integral of their product.
+**Problem.** Take two nonnegative measurable functions on Euclidean space whose level sets {f &gt; t} have finite volume for every t &gt; 0. Replacing both by their symmetric decreasing rearrangements cannot decrease the integral of their product.
 
-**How the definition helps.** By the layer cake formula, the integral of a product is the integral over pairs of heights of the volume where both functions exceed them (our own). That volume is at most the smaller of the two volumes, which the centered balls attain. Tonelli’s theorem allows the change of integration order (our own).
+**How the definition helps.** Centered balls are nested, so two of them overlap in the whole smaller ball, the most that two sets of those volumes can share. By the layer cake formula, the integral of a product is the integral over pairs of heights of the volume where both functions exceed them (our own). That volume is at most the smaller of the two volumes, which the centered balls attain. Tonelli’s theorem allows the change of integration order (our own).
 
 **Wikipedia:** [Hardy–Littlewood inequality](https://en.wikipedia.org/wiki/Hardy%E2%80%93Littlewood_inequality). It says: “is exactly the smaller one of the two balls:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Concentration is convex by supremum
 
@@ -3598,11 +3598,11 @@
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 3: graduate.
 
-**Definition.** On a finite interval, the concentration of an integrable real function at a length t is the supremum of its integrals over measurable subsets of length t. Each such integral is linear in the function (our own).
+**Definition.** On a finite interval, the concentration of an integrable real function at a length t is the supremum of its integrals over measurable subsets of length t.
 
 **Problem.** On a finite interval, concentration at fixed length is convex as a function of the input function.
 
-**How the definition helps.** A supremum of linear functions is convex (our own). The decreasing rearrangement, which takes the highest values first, shows which sets attain the supremum (our own).
+**How the definition helps.** The integral over a fixed subset is linear in the function, and a supremum of linear functions is convex (our own). The decreasing rearrangement, which takes the highest values first, shows which sets attain the supremum (our own).
 
 **Paper or page:** [Symmetrization of measures and the one-dimensional Poisson equation with Dirichlet boundary conditions](https://arxiv.org/abs/2506.13311v1). It says: “there exists a Borel set E ⊂ \[−π, π\] with λ(E) = t”
 
@@ -3616,15 +3616,15 @@
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 3: graduate.
 
-**Definition.** Symmetric decreasing rearrangement replaces each upper level set of a nonnegative function by a ball of the same volume centered at zero. Concentric balls are nested, so they overlap as much as any two sets of their volumes can.
+**Definition.** Symmetric decreasing rearrangement replaces each upper level set {f &gt; t} of a nonnegative function f by the ball of the same volume centered at zero. These nested balls are the upper level sets of a radially decreasing function, up to null sets (our own).
 
 **Problem.** For two nonnegative measurable functions with finite upper level volumes at every positive height, rearranging both cannot decrease the integral of their product.
 
-**How the definition helps.** By Tonelli’s theorem, the product integral is the integral over pairs of heights of the volume where both functions exceed them (our own). Each such volume is at most the smaller volume, and concentric balls attain it. The nested balls define a radially decreasing function with the original volumes above each height, up to null sets (our own).
+**How the definition helps.** Concentric balls are nested, so two of them overlap as much as any two sets of their volumes can. By Tonelli’s theorem, the product integral is the integral over pairs of heights of the volume where both functions exceed them (our own). Each such volume is at most the smaller volume, and concentric balls attain it.
 
 **Wikipedia:** [Hardy–Littlewood inequality](https://en.wikipedia.org/wiki/Hardy%E2%80%93Littlewood_inequality). It says: “we continue by estimating the volume of the intersection by the minimum of the volumes of the two sets.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Frequency gaps bound mean squares
 
@@ -3672,7 +3672,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 26E15 (Calculus of functions on infinite-dimensional spaces), 58B10. arXiv math.FA, math.DG. Level 3: graduate.
 
-**Definition.** A convenient vector space is a Hausdorff locally convex space X in which a curve c from ℝ to X is smooth as soon as ℓ∘c is smooth for every continuous linear functional ℓ. A map between convenient spaces is smooth if it sends smooth curves to smooth curves.
+**Definition.** A convenient vector space is a Hausdorff locally convex space X with the following property. A curve c from ℝ to X is smooth as soon as ℓ∘c is smooth for every continuous linear functional ℓ. A map between convenient spaces is smooth if it sends smooth curves to smooth curves.
 
 **Problem.** For convenient vector spaces X, Y and Z, the exponential law C∞(X × Y, Z) ≅ C∞(X, C∞(Y, Z)) holds. So the category of convenient vector spaces and smooth maps is cartesian closed.
 
@@ -3695,7 +3695,7 @@
 
 **Problem.** A set E ⊆ ℝ is open exactly when its hyperreal extension \*E contains the monad of each point of E, and closed exactly when every finite point of \*E has standard part in E. E is compact exactly when every point of \*E is finite and has standard part in E.
 
-**How the definition helps.** “Within every ε” becomes “infinitely close”, so each nested ε–δ condition turns into one check on hyperreal points. The nLab calls these an elementary fact. The transfer principle, which follows from Łoś's theorem on ultraproducts, does the real work.
+**How the definition helps.** “Within every ε” becomes “infinitely close”, so each nested ε–δ condition turns into one check on hyperreal points. For open E, a real interval around r lies in E, so its extension, which contains the monad of r, lies in \*E (our own). The transfer principle, which follows from Łoś's theorem on ultraproducts, does the real work.
 
 **nLab:** [nonstandard analysis](https://ncatlab.org/nlab/show/nonstandard+analysis), [ultraproduct](https://ncatlab.org/nlab/show/ultraproduct). It says: “a subset E ⊂ ℝ is open iff μ(r) ⊂ \*E for all r ∈ E; E is closed iff st(x) ∈ E for all finite x ∈ \*E; and E is compact iff, for all x ∈ \*E, x is finite and st(x) ∈ E.”
 
@@ -3709,7 +3709,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 26E40 (Constructive real analysis), 03F60, 26A15. arXiv math.CA, math.LO. Level 3: graduate.
 
-**Definition.** Say that f has dense non-zeros when every interval (a, b) inside \[0, 1\] contains a point c with \|f(c)\| &gt; 0, so that f(c) is known to be positive or known to be negative (our own).
+**Definition.** Say that f has dense non-zeros when every interval (a, b) inside \[0, 1\] contains a point c with \|f(c)\| &gt; 0. At such a point, f(c) is known to be positive or known to be negative (our own).
 
 **Problem.** Constructively, a uniformly continuous f : \[0,1\] → ℝ with f(0) &lt; 0 &lt; f(1) and dense non-zeros has a zero. The usual intermediate value theorem, without the extra hypothesis, cannot be proved constructively.
 
@@ -3764,15 +3764,15 @@
 
 *True by definition. Confidence: medium.* MSC 26A39 (Denjoy and Perron integrals, other special integrals), 58A10. arXiv math.CA, math.DG. Level 4: research.
 
-**Definition.** Along a smooth curve, a form is o(dx) when its contribution on each small interval \[u, v\] tagged at t has absolute value at most ε(v − u). Precisely, each ε &gt; 0 and tag t admit δ &gt; 0 with this bound whenever t ∈ \[u, v\] ⊂ (t − δ, t + δ).
+**Definition.** Along a smooth curve, a cogerm form has a contribution on each small interval \[u, v\] tagged at a point t of it. Its genuine integral is the limit of sums of these contributions over tagged partitions that are fine for a gauge. The form is o(dx) if, for each ε &gt; 0 and tag t, every short enough interval has contribution at most ε(v − u) in absolute value.
 
 **Problem.** The genuine integral of every o(dx) form, such as dx² or d²x, is zero. So the trapezoid integrand f(x) dx + ½ f′(x) dx² has the same genuine integral as f(x) dx.
 
-**How the definition helps.** A fine tagged partition adds contributions of absolute value at most ε times each length, so every fine sum on \[a, b\] has absolute value at most ε(b − a) (our own). The local radii δ serve as the gauge that makes the partition fine (our own). Since ε is arbitrary, the genuine integral is zero; dx², d²x and ½ f′(x) dx² satisfy the bound, so adding them changes no integral (our own).
+**How the definition helps.** A fine tagged partition adds contributions of absolute value at most ε times each length (our own). So every fine sum on \[a, b\] has absolute value at most ε(b − a), and the genuine integral is zero because ε is arbitrary (our own). The radii that make intervals short enough at each tag serve as the gauge that makes the partition fine (our own). The forms dx², d²x and ½ f′(x) dx² satisfy the bound, so adding them changes no integral (our own).
 
 **nLab:** [cogerm differential form](https://ncatlab.org/nlab/show/cogerm+differential+form). It says: “The answer 0 given by the genuine integral is preferable if we regard dx as a "first-order change in x", so that dx² or d²x are "second-order" quantities and hence ought to be negligible.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Flat directions block convex smoothing
 
@@ -3788,7 +3788,7 @@
 
 **Paper or page:** [C²-Lusin approximation of convex functions: one variable case](https://arxiv.org/abs/2505.22975v2). It says: “The graph of f does not contain any line isometric to ℝ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Retained slopes preserve contact
 
@@ -3796,7 +3796,7 @@
 
 *True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations). arXiv math.CA. Level 4: research.
 
-**Definition.** Let f be a proper closed convex function on Euclidean space, and let C be a compact set of slopes that contains the slope of at least one affine function below f. Let g be the supremum of all affine functions below f whose slopes lie in C.
+**Definition.** Let f be a proper closed convex function on Euclidean space, that is, convex, lower semicontinuous, never −∞ and finite somewhere. Let C be a compact set of slopes that contains the slope of at least one affine function below f. Let g be the supremum of all affine functions below f whose slopes lie in C.
 
 **Problem.** The function g is globally Lipschitz, meaning its changes are bounded by a constant times distance. It equals f at x exactly when some affine function below f with slope in C touches f at x.
 
@@ -3804,7 +3804,7 @@
 
 **Paper or page:** [Singularities of Fitzpatrick and convex functions](https://arxiv.org/abs/2212.09954v3). It says: “∂f(x) ∩ C ≠ ∅ ⇔ f(x) = f꜀(x)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Height absorbs variation weights
 
@@ -3812,7 +3812,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 26B30 (Absolutely continuous real functions of several variables, functions of bounded variation). arXiv math.CA. Level 4: research.
 
-**Definition.** Lift f to one more dimension by giving the value f(x) to every point (x, t) with 0 &lt; t &lt; w(x). Here w is a positive weight on an open set whose strict upper level sets are open, and weighted variation integrates w against the total variation measure of the distributional derivative of f.
+**Definition.** Let w be a positive weight on an open set, lower semicontinuous so that the region 0 &lt; t &lt; w(x) is open. The lift of f gives the value f(x) to every point (x, t) of this region. The weighted variation of f integrates w against the total variation measure of the distributional derivative of f.
 
 **Problem.** Suppose the weighted integral of \|f\| and the weighted variation of f are both finite. Then the ordinary integral of the absolute value of the lift and its ordinary variation equal these weighted quantities.
 
@@ -3840,7 +3840,7 @@
 
 **Paper or page:** [Ultradifferentiable extension theorems: a survey](https://arxiv.org/abs/2107.01061v2). It says: “∑ₖ 1/μₖ = ∞.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Convergence at every nonstandard point makes Cauchy's proof correct
 
@@ -3848,11 +3848,11 @@
 
 *True by definition. Confidence: medium.* MSC 26E35 (Nonstandard analysis), 40A30, 26A15. arXiv math.CA, math.HO. Level 4: research.
 
-**Definition.** Extend the functions fₙ and f on D to the hyperreals. The sequence converges at every hyperreal point when, for every infinite index n and every x ∈ \*D, fₙ(x) is infinitely close to f(x); this is exactly uniform convergence.
+**Definition.** Extend the functions fₙ and f on D to the hyperreals, which add infinite and infinitesimal numbers to ℝ. The sequence converges at every hyperreal point when fₙ(x) is infinitely close to f(x) for every infinite index n and every x in the extension \*D.
 
 **Problem.** If continuous functions fₙ converge at every hyperreal point, their limit is continuous. Under this reading, Cauchy's 1821 proof of his sum theorem works as written.
 
-**How the definition helps.** For x infinitely close to a real a ∈ D, compare f(x) and f(a) through one standard continuous fₙ: they differ by two small errors plus an infinitesimal (our own). Uniform convergence makes the errors smaller than any positive real, so f(x) is infinitely close to f(a), and f is continuous (our own). The cited historical reading takes Cauchy’s convergence hypothesis to be this uniform condition.
+**How the definition helps.** Convergence at every hyperreal point is exactly uniform convergence on D. For x infinitely close to a real a ∈ D, compare f(x) and f(a) through one standard continuous fₙ: they differ by two small errors plus an infinitesimal (our own). Uniform convergence makes the errors smaller than any positive real, so f(x) is infinitely close to f(a), and f is continuous (our own). The cited historical reading takes Cauchy’s convergence hypothesis to be this uniform condition.
 
 **nLab:** [Cauchy sum theorem](https://ncatlab.org/nlab/show/Cauchy+sum+theorem). It says: “By this analysis, Cauchy's notion of convergence everywhere is our modern notion of uniform convergence, not pointwise convergence, and his theorem is true”
 
@@ -3894,4 +3894,4 @@
 
 **Paper or page:** [Hölder- and Minkowski-type inequalities for generalized quasi-arithmetic means](https://arxiv.org/abs/2511.05411v1). It says: “The function f is continuous and the function Ψ: f(I)² → ℝ defined by”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.

@@ -4,15 +4,15 @@
 
 *True by definition.* MSC 51B10 (Möbius geometries). arXiv math.MG. Level 1: early undergraduate.
 
-**Definition.** Inversion in the unit circle sends each nonzero point x of the plane to x/‖x‖², the point on the same ray at the reciprocal distance. Its derivative at x reverses the radial direction, keeps the perpendicular direction, and scales both by 1/‖x‖² (our own).
+**Definition.** Inversion in the unit circle sends each nonzero point x of the plane to x/‖x‖², the point on the same ray at the reciprocal distance.
 
 **Problem.** When two differentiable plane curves meet away from the origin with nonzero velocities, inversion preserves their unsigned angle and reverses their oriented angle.
 
-**How the definition helps.** So the derivative is a reflection times a positive scalar, which keeps the size of every angle and reverses its orientation (our own). The derivative carries the velocities of the two curves to the velocities of their images (our own).
+**How the definition helps.** The derivative of inversion at x reverses the radial direction, keeps the perpendicular direction, and scales both by 1/‖x‖² (our own). So the derivative is a reflection times a positive scalar, which keeps the size of every angle and reverses its orientation (our own). The derivative carries the velocities of the two curves to the velocities of their images (our own).
 
 **Wikipedia:** [Inversive geometry](https://en.wikipedia.org/wiki/Inversive_geometry). It says: “The circle inversion map is anticonformal, which means that at every point it preserves angles and reverses orientation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Parallel glides square to a translation of twice the distance
 
@@ -20,15 +20,15 @@
 
 *Rules out counterexamples.* MSC 51F15 (Reflection groups, reflection geometries). arXiv math.MG, math.GR. Level 1: early undergraduate.
 
-**Definition.** A glide reflection reflects the plane across a line and then shifts it by a nonzero vector parallel to that line. The reflection leaves this parallel vector unchanged.
+**Definition.** A glide reflection reflects the plane across a line and then shifts it by a nonzero vector parallel to that line, the glide vector. The reflection leaves the glide vector unchanged.
 
 **Problem.** A glide reflection squared is a translation by twice its glide vector. In particular, a glide reflection has infinite order.
 
-**How the definition helps.** So the second application does not undo the shift, and the square is translation by twice the vector (our own). Even powers are nonzero translations and odd powers reverse orientation, so no positive power is the identity (our own). A perpendicular shift would instead reverse under the reflection and cancel (our own).
+**How the definition helps.** The reflection leaves the glide vector unchanged, so the second application does not undo the shift (our own). The square is therefore translation by twice the glide vector (our own). Even powers are nonzero translations and odd powers reverse orientation, so no positive power is the identity (our own). A perpendicular shift would instead reverse under the reflection and cancel (our own).
 
 **Wikipedia:** [Glide reflection](https://en.wikipedia.org/wiki/Glide_reflection). It says: “two applications of the same glide reflection result in a double translation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Squared distances give the affine form of every Euclidean isometry
 
@@ -36,15 +36,15 @@
 
 *True by definition. Confidence: medium.* MSC 51F20 (Congruence and orthogonality in metric geometry), 20H15. arXiv math.GR, math.MG. Level 1: early undergraduate.
 
-**Definition.** Define the dot product from distances by u·v = ½(\|u\|² + \|v\|² − \|u − v\|²). Then any map that preserves distances and fixes the origin also preserves dot products (our own).
+**Definition.** The dot product of two vectors u and v is defined from lengths by u·v = ½(\|u\|² + \|v\|² − \|u − v\|²). Here \|u\| is the distance from the origin to u. Expanding \|u − v\|² shows that the formula agrees with the coordinate dot product (our own).
 
 **Problem.** Every distance-preserving map from a finite-dimensional Euclidean space to itself is an orthogonal linear map followed by a translation.
 
-**How the definition helps.** Subtracting the image of the origin gives a distance-preserving map that fixes the origin, so it preserves dot products (our own). It sends the unit coordinate vectors to a perpendicular unit basis, and dot products with that basis recover every coordinate, so the map is orthogonal and linear (our own). Expanding \|u − v\|² shows that the formula agrees with the coordinate dot product (our own).
+**How the definition helps.** The formula uses distances alone, so a distance-preserving map that fixes the origin preserves dot products (our own). Subtracting the image of the origin reduces every distance-preserving map to this case (our own). The map then sends the unit coordinate vectors to a perpendicular unit basis (our own). Dot products with that basis recover every coordinate, so the map is orthogonal and linear (our own).
 
 **nLab:** [orthogonal group](https://ncatlab.org/nlab/show/orthogonal+group). It says: “This is isomorphic to the group of n × n orthogonal matrices.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cyclic order fixes Ptolemy’s diagonals
 
@@ -54,13 +54,13 @@
 
 **Definition.** A cyclic quadrilateral ABCD has four distinct points on a circle, named in their order around the circle. This order makes AC and BD join opposite vertices, so they are the diagonals.
 
-**Problem.** For cyclic order A, B, C, D, the lengths obey AC × BD = AB × CD + BC × DA.
+**Problem.** In a cyclic quadrilateral ABCD, the lengths obey AC × BD = AB × CD + BC × DA.
 
-**How the definition helps.** Ptolemy’s equality concerns the diagonals, and the cyclic order is what makes AC and BD the diagonals; the usual proof then uses similar triangles. For a unit square with A, B at the bottom, C above A and D above B, AC × BD = 1 but AB × CD + BC × DA = 3 (our own).
+**How the definition helps.** The cyclic order makes AC and BD the diagonals, and Ptolemy’s equality is about the diagonals. The usual proof then uses similar triangles. Take a unit square with A, B at the bottom, C above A and D above B, which is not the cyclic order (our own). Then AC × BD = 1 but AB × CD + BC × DA = 3 (our own).
 
 **Paper or page:** [Some Polynomial Conditions of Cyclic Quadrilaterals, Tilted Kites and Other Quadrilaterals](https://arxiv.org/abs/2302.10071v1). It says: “Let A, B, C, D be four points lying in counterclockwise or clockwise order on a circle, then P = 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining angles by the dot product makes the law of cosines algebra
 
@@ -68,7 +68,7 @@
 
 *True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 15A63. arXiv math.MG, math.HO. Level 1: early undergraduate.
 
-**Definition.** For nonzero vectors u and v, define the angle θ in \[0,π\] between them by cos θ = u·v/(\|u\|\|v\|), where u·v sums the products of matching coordinates and \|u\| = √(u·u). The Cauchy–Schwarz inequality puts this quotient in \[−1,1\], so θ exists.
+**Definition.** The angle between nonzero vectors u and v is the number θ in \[0,π\] with cos θ = u·v/(\|u\|\|v\|). Here u·v is the sum of the products of matching coordinates, and \|u\| = √(u·u). The Cauchy–Schwarz inequality puts this quotient in \[−1,1\], so θ exists.
 
 **Problem.** In a triangle with sides a, b and c, let C be the angle between the sides of lengths a and b. Then c² = a² + b² − 2ab cos C.
 
@@ -78,7 +78,7 @@
 
 **Paper or page:** [Law of Cosines](https://proofwiki.org/wiki/Law_of_Cosines). It says: “Then: c² = a² + b² − 2 a b cos C”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Equiangularity makes regular polygons cyclic
 
@@ -90,13 +90,13 @@
 
 **Problem.** The vertices of a regular convex polygon lie on a single circle.
 
-**How the definition helps.** So one rotation through the exterior angle carries each edge to the next and each vertex to the next (our own). Every vertex is then equally far from the centre of that rotation (our own). A rhombus with a 60° angle is equilateral but not cyclic, since its opposite angles do not sum to 180° (our own).
+**How the definition helps.** Equal sides and equal angles let one rotation through the exterior angle carry each edge to the next and each vertex to the next (our own). Every vertex is then equally far from the centre of that rotation (our own). A rhombus with a 60° angle is equilateral but not cyclic, since its opposite angles do not sum to 180° (our own).
 
 **Wikipedia:** [Regular polygon](https://en.wikipedia.org/wiki/Regular_polygon). It says: “All vertices of a regular polygon lie on a common circle”
 
 **Paper or page:** [Regular Polygon is Cyclic](https://proofwiki.org/wiki/Regular_Polygon_is_Cyclic). It says: “Then P is a cyclic polygon.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Equidistance defines perpendicular bisectors and makes them meet at the circumcentre
 
@@ -112,7 +112,7 @@
 
 **Wikipedia:** [Circumcircle](https://en.wikipedia.org/wiki/Circumcircle). It says: “Therefore any point which is simultaneously on two of the perpendicular bisectors must be equidistant from all three vertices.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Equidistance makes angle bisectors meet
 
@@ -120,11 +120,11 @@
 
 *True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate.
 
-**Definition.** Define the internal angle bisector at a vertex as the vertex together with the interior points of the angle that are equally distant from its two side lines. Congruent right triangles show that this agrees with splitting the angle into two equal angles (our own).
+**Definition.** The internal angle bisector at a vertex is the vertex together with the points inside the angle equally distant from its two side lines. Congruent right triangles show that this agrees with splitting the angle into two equal angles (our own).
 
 **Problem.** The three internal angle bisectors of a nondegenerate triangle meet at one point.
 
-**How the definition helps.** Where the bisectors at A and B meet, the distance to AB equals the distances to AC and to BC, so the point is equally distant from AC and BC (our own). It lies inside the triangle, hence inside the angle at C, so it is on the third bisector (our own).
+**How the definition helps.** The point where the bisectors at A and B meet is equally distant from AB and AC, and from AB and BC (our own). So it is equally distant from AC and BC (our own). It lies inside the triangle, hence inside the angle at C, so it is on the third bisector (our own).
 
 **Paper or page:** [Angle Bisectors are Locus of Points Equidistant from Lines](https://proofwiki.org/wiki/Angle_Bisectors_are_Locus_of_Points_Equidistant_from_Lines). It says: “The locus of points which are equidistant from ℒ₁ and ℒ₂ are the angle bisectors of ℒ₁ and ℒ₂.”
 
@@ -138,15 +138,15 @@
 
 *True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51N10. arXiv math.MG. Level 1: early undergraduate.
 
-**Definition.** Define the midpoint of a segment as the average (P + Q)/2 of its endpoint position vectors. Then both segments joining midpoints of opposite sides of ABCD have the same midpoint, (A + B + C + D)/4.
+**Definition.** The midpoint of a segment PQ is the average (P + Q)/2 of the position vectors of its endpoints.
 
 **Problem.** The successive side midpoints of a convex quadrilateral with no three collinear vertices form a parallelogram.
 
-**How the definition helps.** A quadrilateral whose diagonals bisect each other is a parallelogram, so the midpoint quadrilateral is one (our own). The remaining work is checking that the vector average is the geometric halfway point (our own).
+**How the definition helps.** Averaging twice shows that both segments joining midpoints of opposite sides of ABCD have the same midpoint, (A + B + C + D)/4. These two segments are the diagonals of the midpoint quadrilateral, and a quadrilateral whose diagonals bisect each other is a parallelogram (our own). The remaining work is checking that the vector average is the geometric halfway point (our own).
 
 **Wikipedia:** [Varignon's theorem](https://en.wikipedia.org/wiki/Varignon%27s_theorem). It says: “the midpoints of the sides of an arbitrary quadrilateral form a parallelogram”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Signed lengths make the converse of Menelaus's theorem true
 
@@ -154,11 +154,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 51M04 (Elementary problems in Euclidean geometries), 51A20. arXiv math.MG. Level 1: early undergraduate.
 
-**Definition.** Choose a direction on a line and a unit coordinate increasing in it; the signed length AB is the coordinate of B minus that of A. So a ratio such as AF/FB is positive when F lies between A and B and negative when F lies outside.
+**Definition.** The signed length AB of a segment on a directed line is the coordinate of B minus the coordinate of A. So a ratio such as AF/FB is positive when F lies between A and B and negative when F lies outside.
 
 **Problem.** Let D, E, F lie on the side lines BC, CA, AB of triangle ABC, away from the vertices. They are collinear if and only if (AF/FB)(BD/DC)(CE/EA) = −1, with signed lengths.
 
-**How the definition helps.** With signed lengths the product is −1 exactly for collinear points, while Ceva’s theorem gives +1 for concurrent lines (our own comparison). Absolute values merge these two cases, so the unsigned converse fails.
+**How the definition helps.** A signed ratio AF/FB fixes the point F on line AB, but an unsigned ratio can fit one point inside the side and one outside (our own). If the line DE meets AB at F′, the direct theorem gives F′ the same signed ratio as F, so F′ = F (our own). With signed lengths the product is −1 exactly for collinear points, while Ceva’s theorem gives +1 for concurrent lines (our own comparison). Absolute values merge these two cases, so the unsigned converse fails.
 
 **Wikipedia:** [Menelaus's theorem](https://en.wikipedia.org/wiki/Menelaus%27s_theorem). It says: “Note that the converse of the weaker, unsigned statement is not necessarily true.”
 
@@ -191,17 +191,17 @@
 
 *True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51N10. arXiv math.MG, math.HO. Level 1: early undergraduate.
 
-**Definition.** Define the centroid G of triangle ABC as the vertex average (A + B + C)/3. Regrouped, G = ⅓A + ⅔·(B + C)/2, the point two thirds of the way from A to the midpoint of BC (our own).
+**Definition.** The centroid G of triangle ABC is the average (A + B + C)/3 of its vertices, taken as position vectors.
 
 **Problem.** The three medians of a triangle meet at one point. That point divides each median in the ratio 2 to 1 from the vertex.
 
-**How the definition helps.** The same regrouping at B and at C puts G two thirds along every median, so the medians meet at G and G divides each in the ratio 2 to 1 (our own).
+**How the definition helps.** Regrouping gives G = ⅓A + ⅔·(B + C)/2, the point two thirds of the way from A to the midpoint of BC (our own). The same regrouping at B and at C puts G two thirds along every median (our own). So the medians meet at G, and G divides each in the ratio 2 to 1 (our own).
 
 **Wikipedia:** [Centroid](https://en.wikipedia.org/wiki/Centroid). It says: “The centroid divides each of the medians in the ratio 2:1, which is to say it is located ⅓ of the distance from each side to the opposite vertex”
 
 **Paper or page:** [Medians of Triangle Meet at Centroid](https://proofwiki.org/wiki/Medians_of_Triangle_Meet_at_Centroid). It says: “Then the medians of △ABC meet at a single point.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Triangle weights cancel in Ceva’s theorem
 
@@ -209,15 +209,15 @@
 
 *True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51N10. arXiv math.MG. Level 1: early undergraduate.
 
-**Definition.** Give the vertices of a nondegenerate triangle ABC positive weights a, b, c; every interior point is the weighted average P = (aA + bB + cC)/(a + b + c) for weights unique up to scale. The line from A through P meets BC at the point L with BL/LC = c/b (our own).
+**Definition.** Give the vertices of a nondegenerate triangle ABC positive weights a, b, c. Their weighted average is the point P = (aA + bB + cC)/(a + b + c). Every interior point is such a weighted average, for weights unique up to scale.
 
-**Problem.** Join each vertex of a triangle to a point inside its opposite side. The three lines meet exactly when the three ratios of side segments, taken in cyclic order, multiply to one.
+**Problem.** Let L, M, N be points inside the sides BC, CA, AB of a triangle ABC. The lines AL, BM, CN meet at one point exactly when (BL/LC)(CM/MA)(AN/NB) = 1.
 
-**How the definition helps.** So the three ratios are c/b, a/c and b/a, and their product is one (our own). Conversely, two ratios fix the weights up to scale, so product one forces the third ratio to match, and the third line passes through the same point (our own).
+**How the definition helps.** The line from A through the weighted average P meets BC at the point L with BL/LC = c/b (our own). So the three ratios are c/b, a/c and b/a, and their product is one (our own). Conversely, two ratios fix the weights up to scale, and product one forces the third ratio to match (our own). So the third line passes through the same point (our own).
 
 **Paper or page:** [Ceva's Theorem](https://proofwiki.org/wiki/Ceva's_Theorem). It says: “BL/LC × CM/MA × AN/NB = 1”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Vector sums fix Euler’s ratio
 
@@ -225,15 +225,15 @@
 
 *True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate.
 
-**Definition.** Put the origin at the circumcenter, so the vertex vectors a, b, c have equal lengths. Then the point h = a + b + c lies on every altitude, because h − a = b + c is perpendicular to b − c, so h is the orthocenter (our own).
+**Definition.** The circumcenter of a triangle is the point equally far from its three vertices. With the origin there, the vertex vectors a, b, c have equal lengths.
 
-**Problem.** In a nonequilateral triangle, the centroid is a third of the way from the circumcenter to the orthocenter.
+**Problem.** In a nonequilateral triangle, the centroid is a third of the way from the circumcenter to the orthocenter, the point where the altitudes meet.
 
-**How the definition helps.** The centroid (a + b + c)/3 is h/3, a third of the way from the circumcenter to the orthocenter (our own). The perpendicularity holds because (b + c)·(b − c) = \|b\|² − \|c\|² = 0 (our own).
+**How the definition helps.** The point h = a + b + c lies on every altitude, because h − a = b + c is perpendicular to b − c (our own). The perpendicularity holds because (b + c)·(b − c) = \|b\|² − \|c\|² = 0 (our own). So h is the orthocenter, and the centroid (a + b + c)/3 is h/3, a third of the way from the circumcenter (our own).
 
 **Paper or page:** [Position of Centroid on Euler Line](https://proofwiki.org/wiki/Position_of_Centroid_on_Euler_Line). It says: “OG : GH = 1 : 2”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Congruence by isometries preserves corresponding measurements
 
@@ -249,7 +249,7 @@
 
 **Wikipedia:** [Congruence (geometry)](https://en.wikipedia.org/wiki/Congruence_%28geometry%29). It says: “In this sense, the sentence "two plane figures are congruent" implies that their corresponding characteristics are congruent (or equal) including not just their corresponding sides and angles, but also their corresponding diagonals, perimeters, and areas.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Exactly five convex solids have equal regular faces and equal corners
 
@@ -257,15 +257,15 @@
 
 *Rules out counterexamples.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15. arXiv math.MG. Level 1: early undergraduate.
 
-**Definition.** A regular polyhedron, in the Greek sense, is a convex solid whose faces are congruent regular polygons, with the same number of faces meeting in the same way at every vertex. Convexity forces the face angles at each vertex to sum to less than 2π (our own).
+**Definition.** A regular polyhedron is a convex solid whose faces are congruent regular polygons, with the same number of faces meeting at every vertex.
 
-**Problem.** Up to similarity, there are exactly five regular convex polyhedra, the Platonic solids.
+**Problem.** Up to similarity, there are exactly five regular polyhedra, the Platonic solids.
 
-**How the definition helps.** If q regular p-gons meet at each vertex, then q(1 − 2/p)π &lt; 2π with p, q ≥ 3 leaves only (3,3), (3,4), (3,5), (4,3) and (5,3) (our own). The classical classification realizes each pair by one solid up to similarity (our own). Congruent faces exclude the square pyramid, and equal vertex counts exclude the triangular bipyramid.
+**How the definition helps.** Convexity forces the face angles at each vertex to sum to less than 2π (our own). If q regular p-gons meet at each vertex, then q(1 − 2/p)π &lt; 2π with p, q ≥ 3 leaves only (3,3), (3,4), (3,5), (4,3) and (5,3) (our own). The classical classification realizes each pair by one solid up to similarity (our own). Congruent faces exclude the square pyramid, and equal vertex counts exclude the triangular bipyramid.
 
 **Wikipedia:** [Regular polyhedron](https://en.wikipedia.org/wiki/Regular_polyhedron). It says: “This definition rules out, for example, the square pyramid (since although all the faces are regular, the square base is not congruent to the triangular sides), or the shape formed by joining two tetrahedra together”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Simple polygons have angle sum 2π and n − 2 triangles
 
@@ -273,11 +273,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 51M04. arXiv math.MG, cs.CG. Level 1: early undergraduate.
 
-**Definition.** A simple polygon is a closed chain of finitely many line segments that does not cross or touch itself, that is, a Jordan curve made of segments. So it has one inside, and when it has more than three sides some diagonal cuts off a triangle and leaves a smaller simple polygon (our own).
+**Definition.** A simple polygon is a closed chain of finitely many line segments that does not cross or touch itself. So it is a Jordan curve made of segments, and it has one inside.
 
 **Problem.** The signed exterior angles of a counterclockwise simple n-gon sum to 2π. Some n − 3 of its diagonals divide it into n − 2 triangles.
 
-**How the definition helps.** Cutting off such ears one at a time, as the two ears theorem allows, uses n − 3 diagonals and leaves n − 2 triangles. Their angles give interior angle sum (n − 2)π, so the signed exterior angles sum to 2π (our own). The pentagram crosses itself, and its signed turns sum to 4π in one orientation (our own).
+**How the definition helps.** A simple polygon with more than three sides has a diagonal that cuts off a triangle and leaves a smaller simple polygon (our own). Cutting off such triangles one at a time, as the two ears theorem allows, uses n − 3 diagonals and leaves n − 2 triangles. Their angles give interior angle sum (n − 2)π, so the signed exterior angles sum to 2π (our own). The pentagram crosses itself, and its signed turns sum to 4π in one orientation (our own).
 
 **Wikipedia:** [Simple polygon](https://en.wikipedia.org/wiki/Simple_polygon). It says: “The sum of external angles of a simple polygon is 2π. Every simple polygon with n sides can be triangulated by n−3 of its diagonals”
 
@@ -299,7 +299,7 @@
 
 **Wikipedia:** [Affine transformation](https://en.wikipedia.org/wiki/Affine_transformation). It says: “In other words, f preserves barycenters.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Parallelogram diagonals share a midpoint
 
@@ -307,7 +307,7 @@
 
 *True by definition.* MSC 51N10 (Affine analytic geometry). arXiv math.MG. Level 1: early undergraduate.
 
-**Definition.** Define a parallelogram by a vertex p and independent edge vectors u and v, with vertices p, p + u, p + u + v and p + v in order. Its opposite sides are then parallel, two copies of u and two of v (our own).
+**Definition.** A parallelogram is a quadrilateral with vertices p, p + u, p + u + v and p + v in order. Here p is a point, and u and v are independent vectors, the edge vectors. Its opposite sides are then parallel, two copies of u and two of v (our own).
 
 **Problem.** The diagonals of a parallelogram bisect each other. A quadrilateral whose diagonals bisect each other is a parallelogram.
 
@@ -315,7 +315,7 @@
 
 **Paper or page:** [Condition for Points in Complex Plane to form Parallelogram](https://proofwiki.org/wiki/Condition_for_Points_in_Complex_Plane_to_form_Parallelogram), [Quadrilateral with Bisecting Diagonals is Parallelogram](https://proofwiki.org/wiki/Quadrilateral_with_Bisecting_Diagonals_is_Parallelogram). It says: “Let the diagonals of ABCD bisect each other.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Positive weights locate triangle interiors
 
@@ -323,17 +323,17 @@
 
 *True by definition.* MSC 51N10 (Affine analytic geometry). arXiv math.MG. Level 1: early undergraduate.
 
-**Definition.** For a nondegenerate triangle ABC, the weight of P at A is the signed area of PBC divided by the signed area of ABC, and cycling A, B, C gives the other two. Signed area is positive for counterclockwise order, negative for clockwise order and zero for collinear points, so the weight at A is positive exactly when P is on A’s side of BC (our own).
+**Definition.** The barycentric coordinates of a point P for a nondegenerate triangle ABC are three ratios of signed areas. The coordinate at A is the signed area of PBC divided by that of ABC, and likewise with P in place of B or C. Signed area is positive for counterclockwise order, negative for clockwise order and zero for collinear points.
 
 **Problem.** A point is strictly inside a nondegenerate triangle exactly when all three of its barycentric coordinates are positive.
 
-**How the definition helps.** The three weights therefore test the three open half-planes whose intersection is the interior of the triangle (our own). These ratios are the usual barycentric coordinates, since each is affine in P, equal to one at its own vertex and zero at the others.
+**How the definition helps.** The coordinate at A is positive exactly when P is on the same side of BC as A (our own). So the three coordinates test the three open half-planes whose intersection is the interior of the triangle (our own). These ratios are the usual barycentric coordinates, since each is affine in P, equal to one at its own vertex and zero at the others.
 
 **Wikipedia:** [Barycentric coordinate system](https://en.wikipedia.org/wiki/Barycentric_coordinate_system). It says: “they are all positive if and only if the point is strictly inside the simplex.”
 
 **Paper or page:** [Barycentric Coordinates of Point inside Triangle](https://proofwiki.org/wiki/Barycentric_Coordinates_of_Point_inside_Triangle). It says: “Let p be an arbitrary point inside T.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A curved bisector is parabolic
 
@@ -341,11 +341,11 @@
 
 *True by definition.* MSC 51N20 (Euclidean analytic geometry), 51M04. arXiv math.MG. Level 1: early undergraduate.
 
-**Definition.** Take a circle with centre O and radius r and a line tangent to it. Their bisector is the set of points outside the open disk, in the closed half-plane of the line that contains O, equally distant from the circle and the line; there the distance to the circle is the distance to O minus r (our own).
+**Definition.** Take a circle with center O and radius r, and a line tangent to it. Their distance bisector is the set of points equally distant from the circle and the line. Only points outside the open disk, on the line or on the same side of it as O, are taken.
 
 **Problem.** The distance bisector is a parabola with the circle center as its focus. Its directrix is the tangent line shifted by one radius away from the center.
 
-**How the definition helps.** On that side, distance to the line plus r is distance to the line moved r further from O (our own). So the condition says distance to O equals distance to the shifted line, which is the focus and directrix test for a parabola (our own). Conversely, every point of that parabola lies on the chosen side and outside the open disk (our own).
+**How the definition helps.** For these points the distance to the circle is the distance to O minus r (our own). The distance to the line plus r is the distance to the line moved r further from O (our own). So the condition says distance to O equals distance to the shifted line, which is the focus and directrix test for a parabola (our own). Conversely, every point of that parabola lies on the chosen side and outside the open disk (our own).
 
 **Paper or page:** [Bisecting horn angles](https://arxiv.org/abs/2206.09499v1). It says: “The metric bisector of a horn angle formed by a circle and a tangent is the parabola with focus at the center of the circle, focal distance equal to the circle’s radius, and directrix parallel to the tangent.”
 
@@ -359,11 +359,11 @@
 
 *True by definition.* MSC 51N20 (Euclidean analytic geometry), 97G70. arXiv math.MG, math.HO. Level 1: early undergraduate.
 
-**Definition.** In coordinates, a circle with centre (a,b) and radius r &gt; 0 is the set where (x − a)² + (y − b)² = r², the distance definition rewritten by the Pythagorean theorem. Every such equation has the same quadratic part x² + y², so the difference of two of them is linear.
+**Definition.** In coordinates, the circle with centre (a,b) and radius r &gt; 0 is the set of points (x,y) with (x − a)² + (y − b)² = r². This is the distance definition rewritten by the Pythagorean theorem.
 
 **Problem.** Two distinct circles in the Euclidean plane share at most two points.
 
-**How the definition helps.** Distinct concentric circles have different radii and share no points (our own). Otherwise the difference of the two equations defines a line, and on that line either equation becomes a quadratic with at most two roots (our own).
+**How the definition helps.** Every circle equation has the same quadratic part x² + y², so the difference of two circle equations is linear. Distinct concentric circles have different radii and share no points (our own). Otherwise the difference of the two equations defines a line, and on that line either equation becomes a quadratic with at most two roots (our own).
 
 **Paper or page:** [An analysis of Euclid's geometrical foundations](https://arxiv.org/abs/2501.17406). It says: “Distinct circles have at most two points in common.”
 
@@ -377,15 +377,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate.
 
-**Definition.** A parabola is the set of points equally distant from a focus F and a line, the directrix, that does not pass through F. So for a point P with foot H on the directrix, PF = PH, and P lies on the perpendicular bisector of FH (our own).
+**Definition.** A parabola is the set of points equally distant from a focus F and a line, the directrix, that does not pass through F.
 
 **Problem.** A ray travelling parallel to the axis toward a parabola from its open side reflects through the focus.
 
-**How the definition helps.** Every other point of the parabola is closer to F than to H, so this bisector touches the parabola only at P and is its tangent (our own). Reflection in it swaps the directions toward H and toward F, so a ray arriving parallel to the axis leaves through the focus (our own).
+**How the definition helps.** A parabola point P with foot H on the directrix has PF = PH, so P lies on the perpendicular bisector of FH (our own). Every other parabola point is closer to F than to H, so this bisector touches the parabola only at P and is its tangent (our own). Reflection in it swaps the directions toward H and toward F, so a ray arriving parallel to the axis leaves through the focus (our own).
 
 **Paper or page:** [Focal Property of Parabola](https://proofwiki.org/wiki/Focal_Property_of_Parabola). It says: “The tangent to 𝒦 at P bisects the angle between the straight line PF and the straight line through P perpendicular to D.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Focal sums make ellipses convex
 
@@ -393,17 +393,17 @@
 
 *True by definition.* MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate.
 
-**Definition.** A filled ellipse is the set of points whose distances to two fixed foci sum to at most a bound larger than the distance between the foci. Each distance to a focus is a convex function of the point, by the triangle inequality (our own).
+**Definition.** A filled ellipse is the set of points whose distances to two fixed points, the foci, sum to at most a fixed bound. The bound is larger than the distance between the foci.
 
 **Problem.** The segment between any two points of a filled ellipse stays in the filled ellipse (our own).
 
-**How the definition helps.** So along a segment each focal distance is at most the weighted average of its endpoint values, and adding the two bounds keeps the sum within the bound (our own). The remaining work is identifying this region with the usual quadratic region (our own).
+**How the definition helps.** Each distance to a focus is a convex function of the point, by the triangle inequality (our own). So along a segment each focal distance is at most the weighted average of its endpoint values (our own). Adding the two bounds keeps the sum within the bound of the filled ellipse (our own). The remaining work is identifying this region with the usual quadratic region (our own).
 
 **nLab:** [convex set](https://ncatlab.org/nlab/show/convex+set). It says: “the straight line segment connecting x with y in X is also contained in S.”
 
 **Wikipedia:** [Ellipse](https://en.wikipedia.org/wiki/Ellipse). It says: “the ellipse is the set of points P such that the sum of the distances \|PF₁\|, \|PF₂\| is equal to 2a”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Orthonormal frames determine rigid motions
 
@@ -413,9 +413,9 @@
 
 **Definition.** An orthonormal frame is a point with two perpendicular unit vectors, and it gives each point of the plane unique coordinates (our own). A rigid motion is a map of the plane that preserves distances.
 
-**Problem.** Any match between two orthonormal frames in the Euclidean plane extends to a unique rigid motion.
+**Problem.** For any two orthonormal frames in the Euclidean plane, exactly one rigid motion takes the first frame to the second.
 
-**How the definition helps.** Send each point to the point with the same coordinates in the second frame; the distance formula in coordinates makes this an isometry (our own). Any rigid motion with the given match fixes where the origin and both unit endpoints go, and distances to these three points determine both coordinates, so it is unique (our own).
+**How the definition helps.** Send each point to the point with the same coordinates in the second frame (our own). The distance formula in coordinates makes this map a rigid motion (our own). Any rigid motion between the frames fixes where the origin and both unit endpoints go (our own). Distances to these three points determine both coordinates, so the rigid motion is unique (our own).
 
 **Paper or page:** [An analysis of Euclid's geometrical foundations](https://arxiv.org/abs/2501.17406). It says: “Any map as above between systems of axes (l, m) and (l′, m′) extends uniquely to a rigid motion of the plane.”
 
@@ -429,15 +429,15 @@
 
 *True by definition.* MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate.
 
-**Definition.** Project each point of the unit circle other than (0, 1) to the horizontal axis along the line through (0, 1). The point (x, y) goes to t = x/(1 − y), and t comes back to (2t/(1 + t²), (t² − 1)/(1 + t²)), both by rational operations.
+**Definition.** Stereographic projection sends each point of the unit circle other than (0, 1) to the horizontal axis, along the line through (0, 1). The point (x, y) goes to t = x/(1 − y), and t comes back to (2t/(1 + t²), (t² − 1)/(1 + t²)).
 
-**Problem.** This projection gives a bijection between rational coordinate pairs on the circle other than (0, 1) and rational numbers on the axis.
+**Problem.** Stereographic projection is a bijection between the points of the unit circle with rational coordinates, other than (0, 1), and the rational numbers.
 
-**How the definition helps.** Rational operations take rational points to rational numbers and back, so the projection gives the bijection (our own). Angle coordinates would instead need to know when sine and cosine are both rational.
+**How the definition helps.** Both formulas use only rational operations, so they take rational points to rational numbers and back (our own). Angle coordinates would instead need to know when sine and cosine are both rational.
 
 **Wikipedia:** [Stereographic projection](https://en.wikipedia.org/wiki/Stereographic_projection). It says: “The rational points on a circle correspond, under stereographic projection, to the rational points of the line.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Signed areas give the shoelace formula
 
@@ -445,15 +445,15 @@
 
 *True by definition.* MSC 51N20 (Euclidean analytic geometry), 51M04. arXiv math.MG. Level 1: early undergraduate.
 
-**Definition.** The signed area of a triangle is its area with a sign: positive when its vertices run counterclockwise, negative when clockwise, and zero when they are collinear. Swapping two vertices flips the sign, so a segment walked once each way contributes nothing (our own).
+**Definition.** The signed area of a triangle with ordered vertices is its area with a sign. The sign is positive when the vertices run counterclockwise and negative when they run clockwise, and the signed area of collinear points is zero.
 
 **Problem.** A simple polygon listed counterclockwise has area equal to the sum of signed triangle areas from the origin to each successive edge. Each term is half the determinant of the two endpoint vectors.
 
-**How the definition helps.** Signed areas make each interior edge of a triangulation cancel, because its two neighbouring triangles traverse it in opposite directions (our own). For one counterclockwise triangle ABC and any origin O, the area equals \[OAB\] + \[OBC\] + \[OCA\], where \[OPQ\] is half the determinant of P and Q (our own). Adding over a triangulation of the polygon leaves only the boundary edges (our own).
+**How the definition helps.** Swapping two vertices flips the sign of a signed area, so an edge walked once each way contributes nothing (our own). For one counterclockwise triangle ABC and any origin O, the area equals \[OAB\] + \[OBC\] + \[OCA\], where \[OPQ\] is half the determinant of P and Q (our own). Adding this over a triangulation of the polygon cancels each interior edge, because its two neighbouring triangles traverse it in opposite directions (our own). Only the boundary edges remain (our own).
 
 **Wikipedia:** [Shoelace formula](https://en.wikipedia.org/wiki/Shoelace_formula). It says: “The triangle formula sums up the oriented areas Aᵢ of triangles OPᵢPᵢ₊₁”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Two point reflections give a translation
 
@@ -469,7 +469,7 @@
 
 **Wikipedia:** [Point reflection](https://en.wikipedia.org/wiki/Point_reflection). It says: “The composition of two point reflections is a translation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unequal distance ratios give circles
 
@@ -485,7 +485,7 @@
 
 **Wikipedia:** [Circles of Apollonius](https://en.wikipedia.org/wiki/Circles_of_Apollonius). It says: “a circle could be defined as the set of points P that have a given ratio of distances”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Desargues's theorem needs no special cases in the projective plane
 
@@ -501,7 +501,7 @@
 
 **Wikipedia:** [Desargues's theorem](https://en.wikipedia.org/wiki/Desargues%27s_theorem). It says: “Commonly, to remove these exceptions, mathematicians "complete" the Euclidean plane by adding points at infinity, following Jean-Victor Poncelet.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### In the projective plane, Pascal's theorem needs no special cases
 
@@ -517,7 +517,7 @@
 
 **Wikipedia:** [Pascal's theorem](https://en.wikipedia.org/wiki/Pascal%27s_theorem). It says: “The most natural setting for Pascal's theorem is in a projective plane since any two lines meet and no exceptions need to be made for parallel lines.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Point and line duality turns Pascal into Brianchon
 
@@ -543,15 +543,15 @@
 
 *True by definition.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A10. arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** A projective plane is a set of points and lines with an incidence relation: every two distinct points lie on exactly one line, and every two distinct lines meet in exactly one point. Also, some four points have no three on one line. The first two axioms turn into each other when points and lines are exchanged.
+**Definition.** A projective plane is a set of points and a set of lines with three axioms. Every two distinct points lie on exactly one line, and every two distinct lines meet in exactly one point. Also, some four points have no three on one line.
 
 **Problem.** If an incidence statement holds in every projective plane, its dual also holds in every projective plane. The dual exchanges points with lines and reverses incidence.
 
-**How the definition helps.** The axioms are symmetric in points and lines, so the dual of a projective plane is again a projective plane, and a proof dualizes step by step. The one check is that the dual of the four-point axiom, four lines with no three through one point, is a theorem.
+**How the definition helps.** Exchanging points and lines turns the first two axioms into each other, so the dual of a projective plane is again a projective plane. A proof then dualizes step by step. The one check is that the dual of the four-point axiom, four lines with no three through one point, is a theorem.
 
 **Wikipedia:** [Projective plane](https://en.wikipedia.org/wiki/Projective_plane). It says: “Thus any two distinct lines in a projective plane intersect at exactly one point.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ruling out degenerate projective planes gives every line the same size
 
@@ -559,15 +559,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51E15. arXiv math.MG, math.CO. Level 2: later undergraduate.
 
-**Definition.** A projective plane has points and lines in which every two distinct points lie on exactly one line and every two distinct lines meet in exactly one point. It must contain four points with no three on one line, which gives any two lines a point off both (our own).
+**Definition.** A projective plane is a system of points and lines with three properties. Every two distinct points lie on exactly one line, and every two distinct lines meet in exactly one point. Some four points have no three on one line.
 
 **Problem.** In a projective plane, every line has the same number s + 1 of points and every point lies on s + 1 lines, where s is the order of the plane. A finite plane has s² + s + 1 points.
 
-**How the definition helps.** Projecting from a point off two given lines is a bijection between their point sets, so all lines have the same size (our own). The four-point axiom supplies that point; without it, a near-pencil has one long line and all other lines of size two (our own). Counting the s + 1 lines through one point, each with s further points, gives s² + s + 1 (our own).
+**How the definition helps.** The four-point property gives any two lines a point off both (our own). Projecting from that point is a bijection between the point sets of the two lines, so all lines have the same size (our own). Without the property, a near-pencil has one long line and all other lines of size two (our own). Counting the s + 1 lines through one point, each with s further points, gives s² + s + 1 (our own).
 
 **Wikipedia:** [Projective plane](https://en.wikipedia.org/wiki/Projective_plane). It says: “The last condition excludes the so-called degenerate cases”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Swapping points and lines gives the converse of Desargues
 
@@ -593,15 +593,15 @@
 
 *True by definition.* MSC 51A20 (Configuration theorems in linear incidence geometry), 51A30, 51N15. arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** Over a field of characteristic not two, four distinct collinear points A, B, C, D are harmonic when a complete quadrangle draws them. That is, four points with no three collinear have two pairs of opposite sides meeting at A and at B, and the third pair meeting line AB at C and D.
+**Definition.** Four distinct collinear points A, B, C, D of a projective plane form a harmonic quadruple when some quadrangle draws them. A quadrangle is four points with no three collinear, and its six joining lines form three opposite pairs. It draws them when one pair meets at A, another pair meets at B, and the third pair meets line AB at C and D.
 
-**Problem.** A collineation is a bijection of the plane that maps lines to lines. Every collineation preserves harmonic quadruples.
+**Problem.** Let the plane be a projective plane over a field of characteristic not two. Every collineation, a bijection of the plane that maps lines to lines, preserves harmonic quadruples.
 
-**How the definition helps.** The definition uses only joins of points and meets of lines, so a collineation carries a witnessing quadrangle to a witnessing quadrangle (our own). That D does not depend on the chosen quadrangle follows from Desargues’s theorem. In coordinates, D is the fourth point with cross-ratio −1.
+**How the definition helps.** The definition uses only joins of points and meets of lines, which a collineation preserves (our own). So a collineation carries a quadrangle that draws four points to a quadrangle that draws their images (our own). That D does not depend on the chosen quadrangle follows from Desargues’s theorem. In coordinates, D is the fourth point with cross-ratio −1.
 
 **Wikipedia:** [Projective harmonic conjugate](https://en.wikipedia.org/wiki/Projective_harmonic_conjugate). It says: “The point D does not depend on what point L is taken initially, nor upon what line through C is used to find M and N. This fact follows from Desargues theorem.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Counting lines as circles removes the exceptions in inversion
 
@@ -617,7 +617,7 @@
 
 **Wikipedia:** [Generalised circle](https://en.wikipedia.org/wiki/Generalised_circle). It says: “Given any three distinct points in the extended plane, there exists precisely one generalised circle passing through all three.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Four points share a Möbius-image circle exactly when their cross-ratio is real
 
@@ -635,7 +635,7 @@
 
 **Wikipedia:** [Cross-ratio](https://en.wikipedia.org/wiki/Cross-ratio). It says: “Being on a circle means the four points are the image of four real points under a Möbius transformation, and hence the cross ratio is a real number.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normalizing three points makes the cross-ratio Möbius invariant
 
@@ -653,7 +653,7 @@
 
 **Wikipedia:** [Cross-ratio](https://en.wikipedia.org/wiki/Cross-ratio). It says: “The action of the Möbius group is simply transitive on the set of triples of distinct points of the Riemann sphere”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Absolute geometry proves once what holds in Euclidean and hyperbolic planes
 
@@ -669,7 +669,7 @@
 
 **Wikipedia:** [Absolute geometry](https://en.wikipedia.org/wiki/Absolute_geometry). It says: “The theorems of absolute geometry hold in hyperbolic geometry, which is a non-Euclidean geometry, as well as in Euclidean geometry.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Conjugation gives the product of two plane reflections
 
@@ -677,7 +677,7 @@
 
 *True by definition.* MSC 51F15 (Reflection groups, reflection geometries). arXiv math.MG, math.GR. Level 2: later undergraduate.
 
-**Definition.** In complex coordinates, reflection in the line through p at angle α to the real axis sends z to p + (cos 2α + i sin 2α)·w̄, where w = z − p and the bar is complex conjugation. Composing two reflections conjugates twice, so the bars cancel and only a turn or a shift remains (our own).
+**Definition.** In complex coordinates, take the line through p at angle α to the real axis, and write w = z − p. The reflection in this line sends z to p + (cos 2α + i sin 2α)·w̄, where the bar is complex conjugation.
 
 **Problem.** Two reflections in intersecting lines give a rotation about the intersection through twice the directed angle between the lines. Two reflections in parallel lines give a perpendicular translation by twice the displacement from the first line to the second.
 
@@ -685,7 +685,7 @@
 
 **Wikipedia:** [Dihedral group](https://en.wikipedia.org/wiki/Dihedral_group). It says: “Reflecting in one axis of symmetry followed by reflecting in another axis of symmetry produces a rotation through twice the angle between the axes.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The moved subspace gives the shortest orthogonal reflection factorization
 
@@ -693,11 +693,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 51F15 (Reflection groups, reflection geometries). arXiv math.MG, math.GR. Level 2: later undergraduate.
 
-**Definition.** The moved subspace of an orthogonal linear map A on finite-dimensional Euclidean space is the set of all displacements x − Ax. A reflection in a hyperplane through the origin moves only its normal direction, so composing with it changes the moved dimension by at most one (our own).
+**Definition.** The moved subspace of an orthogonal linear map A on finite-dimensional Euclidean space is the set of all displacements x − Ax.
 
-**Problem.** The least number of linear reflections giving A equals the dimension of its moved subspace.
+**Problem.** The least number of reflections in hyperplanes through the origin whose composite is A equals the dimension of the moved subspace of A.
 
-**How the definition helps.** Each reflection changes the moved dimension by at most one, which gives the lower bound (our own). For Ax ≠ x, the reflection in the perpendicular bisector of x and Ax fixes every vector that A fixes and sends Ax back to x, so the fixed space grows by one (our own). Repeating this reaches the identity after exactly as many steps as the moved dimension (our own).
+**How the definition helps.** A reflection moves only its normal direction, so composing with it changes the moved dimension by at most one, which gives the lower bound (our own). For Ax ≠ x, reflect in the hyperplane of vectors equally far from x and Ax (our own). This reflection fixes every vector that A fixes and sends Ax back to x, so the fixed space grows by one (our own). Repeating this reaches the identity after exactly as many steps as the moved dimension (our own).
 
 **Wikipedia:** [Cartan–Dieudonné theorem](https://en.wikipedia.org/wiki/Cartan%E2%80%93Dieudonn%C3%A9_theorem). It says: “is a composition of at most n reflections.”
 
@@ -711,15 +711,15 @@
 
 *True by definition.* MSC 51F25 (Orthogonal and unitary groups in metric geometry), 20G20. arXiv math.MG, math.RA. Level 2: later undergraduate.
 
-**Definition.** Represent a rotation of ℝ³ about the origin by a matrix A with AᵀA = I, which keeps lengths, and det A = 1, which keeps orientation. Both conditions survive multiplication, since (AB)ᵀ(AB) = I and det(AB) = 1.
+**Definition.** A rotation of ℝ³ about the origin is a linear map whose matrix A has AᵀA = I and det A = 1. The first condition keeps lengths, and the second keeps orientation.
 
 **Problem.** The composite of two rotations about axes through the same point is again a rotation about some axis through that point.
 
-**How the definition helps.** With the matrix definition, closure is a two-line check, since products keep both conditions. Euler’s rotation theorem turns the product back into a turn about an axis (our own): in three dimensions, determinant one forces an eigenvalue 1, whose eigenvector is the axis.
+**How the definition helps.** Both conditions survive multiplication, since (AB)ᵀ(AB) = BᵀAᵀAB = I and det(AB) = det A · det B = 1. So the composite of two rotations is a rotation by definition. Euler’s rotation theorem turns the product back into a turn about an axis (our own). In three dimensions, determinant one forces an eigenvalue 1, whose eigenvector is the axis (our own).
 
 **Wikipedia:** [Euler's rotation theorem](https://en.wikipedia.org/wiki/Euler%27s_rotation_theorem). It says: “It also means that the composition of two rotations is also a rotation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Proper orthogonal maps in three dimensions must fix an axis
 
@@ -745,15 +745,15 @@
 
 *True by definition.* MSC 51F25 (Orthogonal and unitary groups in metric geometry), 20H15. arXiv math.GR, math.MG. Level 2: later undergraduate.
 
-**Definition.** Treat a vector of ℝ³ as a quaternion with zero real part, and let a unit quaternion q rotate it by conjugation, v ↦ qvq⁻¹. The sign of q appears twice in this formula and cancels (our own).
+**Definition.** Quaternion conjugation by a unit quaternion q sends a vector v of ℝ³, written as a quaternion with zero real part, to qvq⁻¹. Conjugation by q is a rotation of ℝ³ about the origin.
 
 **Problem.** Each rotation of three-dimensional space about the origin is represented by exactly two unit quaternions, q and −q.
 
-**How the definition helps.** The two signs cancel, so q and −q give the same rotation (our own). Conversely, if q and r give the same rotation, then r⁻¹q commutes with every pure quaternion, in particular with i and j, so it is real and equal to 1 or −1 (our own). Every rotation arises, from cos(θ/2) + u sin(θ/2) for unit axis u and angle θ (our own).
+**How the definition helps.** The sign of q appears twice in qvq⁻¹ and cancels, so q and −q give the same rotation (our own). Conversely, if q and r give the same rotation, then r⁻¹q commutes with i, j and k (our own). So r⁻¹q is real and equal to 1 or −1 (our own). Every rotation arises, from cos(θ/2) + u sin(θ/2) for unit axis u and angle θ (our own).
 
 **Wikipedia:** [Quaternions and spatial rotation](https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation). It says: “conjugation by q and by −q must produce the same rotational transformation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unit quaternion multiplication gives the axis of a composed rotation
 
@@ -769,7 +769,7 @@
 
 **Wikipedia:** [Quaternions and spatial rotation](https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation). It says: “It follows that conjugation by the product of two quaternions is the composition of conjugations by these quaternions”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Directed line angles give one test for four points on a circle
 
@@ -803,7 +803,7 @@
 
 **Wikipedia:** [Radical axis](https://en.wikipedia.org/wiki/Radical_axis). It says: “If the centers of these circles are not collinear, their radical axes intersect in a common point R, the radical center of the three circles.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Eudoxus’s ratio definition proves Euclid’s triangle area theorem
 
@@ -811,7 +811,7 @@
 
 *True by definition. Confidence: medium.* MSC 51M04 (Elementary problems in Euclidean geometries), 01A20. arXiv math.HO, math.MG. Level 2: later undergraduate.
 
-**Definition.** Take positive magnitudes a, b of one kind and c, d of one kind. The ratios a : b and c : d are equal when, for all positive integers m and n, ma compares with nb exactly as mc compares with nd: less, equal or greater.
+**Definition.** Take positive magnitudes a, b of one kind and c, d of one kind. In Eudoxus’s definition, the ratios a:b and c:d are equal when a test holds for all positive integers m and n. The test is that ma is less than, equal to or greater than nb exactly as mc is to nd.
 
 **Problem.** Triangles with the same height have areas in the same ratio as their bases. This is Book VI, Proposition 1 of Euclid’s Elements.
 
@@ -821,7 +821,7 @@
 
 **Paper or page:** [Areas of Triangles and Parallelograms Proportional to Base](https://proofwiki.org/wiki/Areas_of_Triangles_and_Parallelograms_Proportional_to_Base). It says: “Then: AC : CD = △ABC : △ACD = □EC : □CF”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Halving from the orthocenter puts nine points on one circle
 
@@ -837,7 +837,7 @@
 
 **Paper or page:** [Nine Point Circle Theorem](https://proofwiki.org/wiki/Nine_Point_Circle_Theorem). It says: “The nine points consisting of the feet of the altitudes, the midpoints of the sides, and the midpoints of the segments from the vertices to the orthocenter all lie on a single circle.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Inverting at a vertex makes Ptolemy a triangle inequality
 
@@ -845,17 +845,17 @@
 
 *True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51B10. arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** Inversion in the unit circle about A sends each point X ≠ A to the point X′ on ray AX with AX·AX′ = 1. It rescales distances by X′Y′ = XY/(AX·AY) (our own).
+**Definition.** Inversion in the unit circle about A sends each point X ≠ A to the point X′ on ray AX with AX·AX′ = 1.
 
-**Problem.** For four distinct plane points, AC × BD ≤ AB × CD + AD × BC. Equality holds exactly when C′ lies between B′ and D′.
+**Problem.** For four distinct points A, B, C, D of the plane, AC × BD ≤ AB × CD + AD × BC. Equality holds exactly when C′ lies between B′ and D′, where the primes denote inversion about A.
 
-**How the definition helps.** With this rescaling, the triangle inequality B′D′ ≤ B′C′ + C′D′ becomes Ptolemy’s inequality after multiplying by AB·AC·AD. The rescaling formula follows from similar triangles, or from signed reciprocals when X and Y lie on one line through A (our own). Equality holds exactly when C′ lies between B′ and D′.
+**How the definition helps.** Inversion rescales distances by X′Y′ = XY/(AX·AY) (our own). With this rescaling, the triangle inequality B′D′ ≤ B′C′ + C′D′ becomes Ptolemy’s inequality after multiplying by AB·AC·AD. The rescaling formula follows from similar triangles, or from signed reciprocals when X and Y lie on one line through A (our own). Equality in the triangle inequality holds exactly when C′ lies between B′ and D′.
 
 **Wikipedia:** [Ptolemy's inequality](https://en.wikipedia.org/wiki/Ptolemy%27s_inequality). It says: “the triangle equality for these three points (from which Ptolemy's inequality may be derived) also becomes an equality.”
 
 **Paper or page:** [Ptolemy's Theorem](https://proofwiki.org/wiki/Ptolemy's_Theorem). It says: “AB × CD + AD × BC = AC × BD”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A continuity axiom is needed so Euclid's two circles meet
 
@@ -881,7 +881,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51M25. arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** Allow a vertex of a hyperbolic triangle to be an ideal point at infinity, where two sides are limiting parallel: they approach each other but never meet. The angle at an ideal vertex counts as zero.
+**Definition.** An ideal vertex of a hyperbolic triangle is a point at infinity where two sides approach each other but never meet. The angle at an ideal vertex counts as zero.
 
 **Problem.** In the hyperbolic plane of curvature −1, the area of a triangle with angles A,B,C is π−A−B−C, including triangles with ideal vertices. Three ideal vertices give the maximum area π.
 
@@ -889,7 +889,7 @@
 
 **Wikipedia:** [Hyperbolic triangle](https://en.wikipedia.org/wiki/Hyperbolic_triangle). It says: “The definition of a triangle can be generalized, permitting vertices on the ideal boundary of the plane while keeping the sides within the plane.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Horizontal horocycles show why all horocycles are congruent
 
@@ -905,7 +905,7 @@
 
 **Wikipedia:** [Horocycle](https://en.wikipedia.org/wiki/Horocycle). It says: “Any two horocycles are congruent, and can be superimposed by an isometry”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Klein chord lines give infinitely many parallels through a point
 
@@ -931,15 +931,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51B10. arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** In the upper half-plane, take the arcs of generalized circles, meaning Euclidean circles or lines with ∞ added, that meet the boundary at right angles. An isometry that moves one endpoint to ∞ turns such an arc into a vertical line (our own).
+**Definition.** The Poincaré half-plane is the upper half-plane y &gt; 0, where the length of a path is ∫\|dz\|/y. An orthogonal arc is a semicircle centered on the boundary or a vertical line. These are the arcs of circles or lines that meet the boundary at right angles.
 
-**Problem.** The shortest paths in the Poincaré half-plane are segments of these arcs. They lie on semicircles centered on the boundary or on vertical lines.
+**Problem.** Each shortest path between two points of the Poincaré half-plane is a segment of an orthogonal arc.
 
-**How the definition helps.** Real fractional linear maps with positive determinant preserve lengths and angles, so they reduce the claim to a vertical segment (our own). On a vertical line the segment is the unique shortest path, because every path costs at least the change in log height. Through two distinct points there is exactly one orthogonal arc, which finishes the proof (our own).
+**How the definition helps.** An isometry that moves one endpoint of an orthogonal arc to ∞ turns the arc into a vertical line (our own). Real fractional linear maps with positive determinant preserve lengths and angles, so they reduce the claim to a vertical segment (our own). On a vertical line the segment is the unique shortest path, because every path costs at least the change in log height. Through two distinct points there is exactly one orthogonal arc, which finishes the proof (our own).
 
 **Wikipedia:** [Poincaré half-plane model](https://en.wikipedia.org/wiki/Poincar%C3%A9_half-plane_model). It says: “Euclidean half-circles whose origin is on the x-axis”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Proper spherical triangles keep sides and angles below π for polar duality
 
@@ -947,9 +947,9 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51M10. arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** On the unit sphere, a proper triangle has three vertices not on one great circle, sides that are the shorter great-circle arcs, and interior angles below π. Its polar triangle has as vertices the poles of the three side circles, each on the same side as the opposite vertex.
+**Definition.** On the unit sphere, a proper triangle has three vertices not on one great circle and sides that are the shorter great-circle arcs between them. Its interior angles are below π. Its polar triangle has as vertices the poles of the three side circles, each on the same side as the opposite vertex.
 
-**Problem.** For a proper spherical triangle, the perimeter lies strictly between 0 and 2π, and the angle sum lies strictly between π and 3π. Its polar is proper, with angles π−a, π−b, π−c and opposite sides π−A, π−B, π−C.
+**Problem.** A proper spherical triangle with sides a, b, c and opposite angles A, B, C has perimeter below 2π and angle sum strictly between π and 3π. Its polar triangle is proper, with angles π − a, π − b, π − c and opposite sides π − A, π − B, π − C.
 
 **How the definition helps.** The convention picks one triangle from the regions that three great circles cut out; for it the bounds hold, and its polar is again proper. So each identity for proper triangles gives a dual one by replacing A with π − a and a with π − A. Without the convention, the same three points bound triangles with a side longer than π, and the formulas need case changes (our own point).
 
@@ -965,7 +965,7 @@
 
 *True by definition.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries). arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** The Poincaré disk measures a tangent vector at z by its Euclidean length times 2/(1 − \|z\|²). The factor is the same in every direction at z, so it cancels from the angle between two vectors.
+**Definition.** The Poincaré disk measures a tangent vector at z by its Euclidean length times 2/(1 − \|z\|²). The factor is the same in every direction at z.
 
 **Problem.** Two smooth curves meeting with nonzero tangent vectors in the Poincaré disk have the same hyperbolic and Euclidean angle.
 
@@ -973,7 +973,7 @@
 
 **Wikipedia:** [Beltrami–Klein model](https://en.wikipedia.org/wiki/Beltrami%E2%80%93Klein_model). It says: “This is in contrast to the Poincaré disk model, which is conformal.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The disk boundary gives exactly two limiting parallels
 
@@ -989,7 +989,7 @@
 
 **Wikipedia:** [Beltrami–Klein model](https://en.wikipedia.org/wiki/Beltrami%E2%80%93Klein_model). It says: “Chords that meet on the boundary circle are limiting parallel lines.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The half-plane length rule makes vertical segments shortest
 
@@ -997,7 +997,7 @@
 
 *True by definition.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries). arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** In the upper half-plane y &gt; 0, the length of a piecewise smooth path is the integral of its Euclidean arc length divided by its height, ∫\|dz\|/y. Since \|dz\| ≥ \|dy\|, every path is at least as long as the change of ln y along it (our own).
+**Definition.** The hyperbolic length of a piecewise smooth path in the upper half-plane y &gt; 0 is the integral ∫\|dz\|/y. This is the integral of its Euclidean arc length divided by its height.
 
 **Problem.** Between two points on a vertical line, the vertical segment is the unique shortest path, up to its parametrization. Its length is the absolute difference of the logarithms of their heights.
 
@@ -1005,7 +1005,7 @@
 
 **Wikipedia:** [Poincaré half-plane model](https://en.wikipedia.org/wiki/Poincar%C3%A9_half-plane_model). It says: “straight Euclidean vertical rays”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Identifying antipodal points makes two points determine one line
 
@@ -1021,7 +1021,7 @@
 
 **Wikipedia:** [Elliptic geometry](https://en.wikipedia.org/wiki/Elliptic_geometry). It says: “For example, the first and fourth of Euclid's postulates, that there is a unique line between any two points and that all right angles are equal, hold in elliptic geometry.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Archimedean solids need vertex-transitive symmetry to number thirteen
 
@@ -1029,11 +1029,11 @@
 
 *Rules out counterexamples.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15. arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** An Archimedean solid is a convex polyhedron with regular faces, other than the Platonic solids, prisms and antiprisms, whose symmetries carry any vertex to any other vertex (vertex-transitive). The same arrangement of faces at every vertex is not enough.
+**Definition.** An Archimedean solid is a convex polyhedron with regular faces whose symmetries carry any vertex to any other vertex. The Platonic solids, the prisms and the antiprisms are left out. The same arrangement of faces at every vertex is not enough.
 
 **Problem.** Up to similarity, there are exactly thirteen Archimedean solids.
 
-**How the definition helps.** The global symmetry condition removes the elongated square gyrobicupola, which has one triangle and three squares at every vertex but is not vertex-transitive. With only the local condition, it would be a fourteenth solid. Grünbaum noted that many authors gave the local definition but listed only thirteen.
+**How the definition helps.** The symmetry condition removes the elongated square gyrobicupola. It has one triangle and three squares at every vertex, but its symmetries do not carry every vertex to every other. With only the local condition, it would be a fourteenth solid.
 
 **Wikipedia:** [Archimedean solid](https://en.wikipedia.org/wiki/Archimedean_solid), [Elongated square gyrobicupola](https://en.wikipedia.org/wiki/Elongated_square_gyrobicupola). It says: “If only thirteen polyhedra are to be listed, the definition must use global symmetries of the polyhedron rather than local neighborhoods.”
 
@@ -1047,7 +1047,7 @@
 
 *True by definition.* MSC 51N10 (Affine analytic geometry), 08B99. arXiv math.MG, math.CT. Level 2: later undergraduate.
 
-**Definition.** An affine space over a field is a nonempty set with an operation Cᵣ, the weighted combination of n points, for every list r of n ≥ 1 weights summing to 1. A unit weight vector returns its indexed point, and Cᵣ(Cₛ₁(x), …, Cₛₙ(x)) = Cₜ(x) with tⱼ = ∑ᵢ rᵢsᵢⱼ.
+**Definition.** An affine space over a field is a nonempty set with an operation Cᵣ for each finite list r of weights that sum to 1. The operation Cᵣ sends a list of points, one per weight, to one point, their weighted combination. Weight 1 at one place and 0 elsewhere returns that point, and a combination of combinations is one combination with the weights multiplied out.
 
 **Problem.** For any finite list of points and weights summing to 1, their weighted combination, or barycentre, is unique and needs no choice of origin.
 
@@ -1057,7 +1057,7 @@
 
 **Paper or page:** [Barycenter Exists and is Well Defined](https://proofwiki.org/wiki/Barycenter_Exists_and_is_Well_Defined). It says: “Then the barycentre of p₁, …, pₙ with weights λ₁, …, λₙ exists and is unique.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Affine spaces as level sets give unique linear extensions
 
@@ -1065,7 +1065,7 @@
 
 *True by definition.* MSC 51N10 (Affine analytic geometry), 15A04. arXiv math.MG, math.CT. Level 2: later undergraduate.
 
-**Definition.** Take a vector space with a linear map onto its field k; the level set where this map equals 1 is an affine space. Affine maps are the restrictions of linear maps that preserve the value in k. For kⁿ, the space is kⁿ⁺¹ with the last coordinate, and kⁿ is the slice t = 1.
+**Definition.** An affine space is the level set where a linear map from a vector space onto its field k equals 1. An affine map is the restriction of a linear map that preserves the value in k. The affine space kⁿ is the slice t = 1 of kⁿ⁺¹, where t is the last coordinate.
 
 **Problem.** Every affine map from kⁿ to kᵐ extends uniquely to a linear map from kⁿ⁺¹ to kᵐ⁺¹ that preserves the last coordinate. Composition then uses ordinary matrix multiplication.
 
@@ -1073,7 +1073,7 @@
 
 **nLab:** [affine space](https://ncatlab.org/nlab/show/affine+space). It says: “Note that this definition embeds the category Aff of (inhabited) affine spaces fully-faithfully in the slice category Vect/k.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ellipses as affine circle images align parallel chord midpoints
 
@@ -1091,7 +1091,7 @@
 
 **Paper or page:** [Locus of Midpoints of Parallel Chords of Central Conic passes through Center](https://proofwiki.org/wiki/Locus_of_Midpoints_of_Parallel_Chords_of_Central_Conic_passes_through_Center). It says: “Let 𝒟 be the locus of the midpoints of a system of parallel chords of 𝒦. Then 𝒟 passes through the center of 𝒦.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ellipses as affine circle images give tangent parallelograms equal areas
 
@@ -1099,15 +1099,15 @@
 
 *True by definition.* MSC 51N10 (Affine analytic geometry), 51M25. arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** An ellipse with semi-axes a and b is the image of the unit circle under the stretch (x, y) ↦ (ax, by), up to a rigid motion. Two diameters are conjugate when each bisects the chords parallel to the other; they are the images of perpendicular diameters of the circle (our own).
+**Definition.** An ellipse with semi-axes a and b is the image of the unit circle under the stretch (x,y) ↦ (ax,by), up to a rigid motion. Two diameters are conjugate when each bisects the chords parallel to the other.
 
 **Problem.** The four tangents at the ends of any two conjugate diameters of an ellipse bound a parallelogram of area 4ab. Here a and b are the semi-axis lengths.
 
-**How the definition helps.** The stretch multiplies all areas by ab (our own calculation). It preserves tangents, midpoints and parallelism, so conjugate diameters come from perpendicular circle diameters. Their four tangents bound a square of area 4, which becomes a parallelogram of area 4ab.
+**How the definition helps.** The stretch multiplies all areas by ab (our own calculation). It preserves tangents, midpoints and parallelism, so conjugate diameters are the images of perpendicular diameters of the circle (our own). Their four tangents bound a square of area 4, which becomes a parallelogram of area 4ab.
 
 **Wikipedia:** [Ellipse](https://en.wikipedia.org/wiki/Ellipse). It says: “The parallelogram of tangents adjacent to the given conjugate diameters has the Area₁₂ = 4ab.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Three noncollinear points determine an affine transformation
 
@@ -1123,7 +1123,7 @@
 
 **Wikipedia:** [Affine transformation](https://en.wikipedia.org/wiki/Affine_transformation). It says: “the composition of a linear transformation of X (viewed as a vector space) and a translation of X.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A basis and its sum determine a projective map
 
@@ -1139,7 +1139,7 @@
 
 **nLab:** [projective frame](https://ncatlab.org/nlab/show/projective+frame). It says: “and such that p₀ = p(e₁+…+eₙ₊₁).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### An invertible conic matrix gives each point one tangent
 
@@ -1155,7 +1155,7 @@
 
 **nLab:** [conic section](https://ncatlab.org/nlab/show/conic+section). It says: “the projective dual of p on C is its tangent line”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### In the projective plane, ellipse, parabola and hyperbola are one curve
 
@@ -1163,15 +1163,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 51N15 (Projective analytic geometry), 14H50. arXiv math.MG, math.AG. Level 2: later undergraduate.
 
-**Definition.** A real nondegenerate conic is the set of projective points \[x\] with xᵀQx = 0, for a fixed invertible symmetric real matrix Q, provided this set is nonempty. Then Q has two eigenvalues of one sign and one of the other (our own).
+**Definition.** A real nondegenerate conic is a nonempty set of projective points \[x\] with xᵀQx = 0, for an invertible symmetric real matrix Q.
 
-**Problem.** A projective transformation carries any non-degenerate conic in the real projective plane to any other. Once a line at infinity is chosen, the conic is an ellipse, parabola or hyperbola as it misses, touches or crosses that line.
+**Problem.** A projective transformation carries any nondegenerate conic in the real projective plane to any other. Once a line at infinity is chosen, the conic is an ellipse, parabola or hyperbola as it misses, touches or crosses that line.
 
-**How the definition helps.** Sylvester’s law of inertia brings every such Q, up to sign, to diag(1, 1, −1), so a projective map carries any of these conics to any other. The affine type then depends only on whether the conic misses, touches or crosses the chosen line at infinity (our own explanation).
+**How the definition helps.** Because the conic is nonempty, Q has two eigenvalues of one sign and one of the other (our own). Sylvester’s law of inertia then brings Q, up to sign, to diag(1, 1, −1), so a projective map carries any of these conics to any other. The affine type then depends only on whether the conic misses, touches or crosses the chosen line at infinity (our own explanation).
 
 **Wikipedia:** [Conic section](https://en.wikipedia.org/wiki/Conic_section). It says: “By extending the Euclidean plane to include a line at infinity, obtaining a projective plane, the apparent difference vanishes”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Preserving the line at infinity characterizes affine transformations
 
@@ -1187,7 +1187,7 @@
 
 **Wikipedia:** [Affine transformation](https://en.wikipedia.org/wiki/Affine_transformation). It says: “the projective transformations of that projective space that leave the hyperplane at infinity invariant”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Projective lines defined by subspaces always meet in a plane
 
@@ -1203,7 +1203,7 @@
 
 **Wikipedia:** [Projective space](https://en.wikipedia.org/wiki/Projective_space). It says: “For example, in affine geometry, two distinct lines in a plane intersect in at most one point, while, in projective geometry, they intersect in exactly one point.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Symmetric matrix polars make La Hire’s theorem a symmetry
 
@@ -1221,7 +1221,7 @@
 
 **Paper or page:** [Reciprocal Property of Pole and Polar](https://proofwiki.org/wiki/Reciprocal_Property_of_Pole_and_Polar). It says: “if P lies on the polar of Q, then Q lies on the polar of P”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The cross-ratio classifies four points on a projective line
 
@@ -1237,7 +1237,7 @@
 
 **Wikipedia:** [Projective frame](https://en.wikipedia.org/wiki/Projective_frame). It says: “In the case of a projective line, a frame consists of three distinct points.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The inverse conic matrix describes all its tangents
 
@@ -1245,15 +1245,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 51N15 (Projective analytic geometry), 51N35. arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** In the dual projective plane, the line ℓᵀx = 0 is the point represented by its coefficient vector ℓ, up to a nonzero scalar. For a conic pᵀQp = 0, the tangent at p has coefficient vector Qp (our own).
+**Definition.** The dual projective plane has the lines of the projective plane as its points. The line ℓᵀx = 0 is the point represented by its coefficient vector ℓ, up to a nonzero scalar.
 
 **Problem.** For a real conic pᵀQp = 0 with Q symmetric and invertible, its tangent lines form the dual conic ℓᵀQ⁻¹ℓ = 0.
 
-**How the definition helps.** Writing ℓ = Qp gives p = Q⁻¹ℓ, and pᵀQp = 0 becomes ℓᵀQ⁻¹ℓ = 0 (our own). Conversely, each solution ℓ gives the conic point Q⁻¹ℓ, whose tangent has coefficients ℓ. The tangent formula comes from expanding the quadratic along a line through p (our own).
+**How the definition helps.** The tangent at a point p of the conic has coefficient vector ℓ = Qp (our own). Then p = Q⁻¹ℓ, and pᵀQp = 0 becomes ℓᵀQ⁻¹ℓ = 0 (our own). Conversely, each solution ℓ gives the conic point Q⁻¹ℓ, whose tangent has coefficients ℓ. The tangent formula comes from expanding the quadratic along a line through p (our own).
 
 **Wikipedia:** [Conic section](https://en.wikipedia.org/wiki/Conic_section). It says: “Such an envelope is called a line conic (or dual conic).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The tangent completes projection from a point on a conic
 
@@ -1261,15 +1261,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 51N15 (Projective analytic geometry). arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** On a nondegenerate real projective conic, fix a point P. Send each other point Q to the line PQ, and send P to the tangent at P, the line that meets the conic at P twice.
+**Definition.** Projection from a point P of a nondegenerate real projective conic sends each other conic point Q to the line PQ. It sends P itself to the tangent at P, the line that meets the conic at P twice.
 
-**Problem.** This projection is a bijection from the conic to the lines through P.
+**Problem.** Projection from P is a bijection from the conic to the set of lines through P.
 
 **How the definition helps.** Each line through P meets the conic in one further point, counted as P itself for the tangent, so the map is a bijection (our own). On such a line the conic’s equation is a quadratic with the known root P, not identically zero because a nondegenerate conic contains no line, so it has exactly one other root (our own). Without the tangent, the projection would miss one line (our own).
 
 **nLab:** [conic section](https://ncatlab.org/nlab/show/conic+section). It says: “the unique line L(p, q) incident to p and q intersects L in exactly one point”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### When do the three diagonal points lie on one line?
 
@@ -1277,15 +1277,15 @@
 
 *True by definition.* MSC 51N15 (Projective analytic geometry), 51A05. arXiv math.MG. Level 2: later undergraduate.
 
-**Definition.** Take four points in a projective plane over a field, no three on a line, split them into two pairs, and join each pair by a line; the two lines meet at a diagonal point. With the points placed at (1,0,0), (0,1,0), (0,0,1) and (1,1,1), the three diagonal points are (1,1,0), (1,0,1) and (0,1,1) (our own).
+**Definition.** Take four points in a projective plane over a field, no three on a line, and split them into two pairs. The diagonal point of the split is where the line joining one pair meets the line joining the other. The three splits give three diagonal points.
 
 **Problem.** The three diagonal points lie on one line exactly when 1 + 1 = 0 in the field.
 
-**How the definition helps.** The three diagonal points lie on one line exactly when the determinant of (1,1,0), (1,0,1) and (0,1,1) vanishes, and that determinant is −2 (our own). A projective transformation moves any four points with no three on a line to these coordinates (our own). So collinearity happens exactly when 2 = 0, as in the seven-point Fano plane.
+**How the definition helps.** A projective transformation moves any four points with no three on a line to (1,0,0), (0,1,0), (0,0,1) and (1,1,1) (our own). The three diagonal points are then (1,1,0), (1,0,1) and (0,1,1) (our own). They lie on one line exactly when their determinant vanishes, and that determinant is −2 (our own). So collinearity happens exactly when 2 = 0, as in the seven-point Fano plane.
 
 **nLab:** [projective plane](https://ncatlab.org/nlab/show/projective+plane). It says: “It satisfies Fano's axiom iff the characteristic of F is ≠ 2.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Quadratic equations put any five points on a projective conic
 
@@ -1295,13 +1295,13 @@
 
 **Definition.** A projective conic is the zero set of a nonzero homogeneous quadratic ax² + by² + cz² + dxy + exz + fyz, so it has six coefficients up to scale. Degenerate conics, such as pairs of lines, are allowed.
 
-**Problem.** Any five distinct points of the real projective plane lie on a conic. When no three are collinear, the conic is unique and nonsingular.
+**Problem.** Any five distinct points of the real projective plane lie on a conic. When no three are collinear, the conic is unique and nondegenerate.
 
-**How the definition helps.** Each point on the conic gives one linear equation in the six coefficients, so five points leave a nonzero solution (our own). When no three points are collinear, for each point a pair of lines through the other four misses it, so the five conditions are independent and the conic is unique up to scale. A singular real conic lies in at most two lines, which cannot hold five points with no three collinear.
+**How the definition helps.** Each point on the conic gives one linear equation in the six coefficients, so five points leave a nonzero solution (our own). When no three points are collinear, for each point a pair of lines through the other four misses it. So the five conditions are independent, and the conic is unique up to scale. A degenerate real conic lies in at most two lines, which cannot hold five points with no three collinear.
 
 **Wikipedia:** [Five points determine a conic](https://en.wikipedia.org/wiki/Five_points_determine_a_conic). It says: “Indeed, given any five points there is a conic passing through them, but if three of the points are collinear the conic will be degenerate (reducible, because it contains a line), and may not be unique”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Holomorphicity excludes projective field twists
 
@@ -1309,7 +1309,7 @@
 
 *Rules out counterexamples.* MSC 51A10 (Homomorphism, automorphism and dualities in linear incidence geometry). arXiv math.CV. Level 3: graduate.
 
-**Definition.** A holomorphic collineation of complex projective space is a bijection that sends lines to lines and is complex differentiable in local coordinates, as complex conjugation is not. A homography is a map induced by an invertible complex-linear map.
+**Definition.** A holomorphic collineation of complex projective space is a bijection that sends lines to lines and is complex differentiable in local coordinates. A homography is a map induced by an invertible complex-linear map.
 
 **Problem.** Every holomorphic collineation of complex projective space of dimension at least two is a homography.
 
@@ -1317,7 +1317,7 @@
 
 **Wikipedia:** [Homography](https://en.wikipedia.org/wiki/Homography). It says: “the composition of an automorphic collineation and a homography”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Hermitian forms make Möbius maps preserve generalized circles
 
@@ -1333,7 +1333,7 @@
 
 **Wikipedia:** [Generalised circle](https://en.wikipedia.org/wiki/Generalised_circle). It says: “apply the inverse of the Möbius transformation 𝔊 = ℌ⁻¹ to the vector z in the implicit equation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Thickness excludes finite generalized pentagons
 
@@ -1341,7 +1341,7 @@
 
 *Rules out counterexamples.* MSC 51E12 (Generalized quadrangles and generalized polygons in finite geometry). arXiv math.CO. Level 3: graduate.
 
-**Definition.** A generalized n-gon is a geometry of points and lines whose incidence graph, joining each point to the lines through it, has diameter n and shortest cycle length 2n. It is thick if every point lies on at least three lines and every line has at least three points.
+**Definition.** A generalized n-gon is a geometry of points and lines whose incidence graph has diameter n and shortest cycle length 2n. The incidence graph joins each point to the lines through it. The geometry is thick if every point lies on at least three lines and every line has at least three points.
 
 **Problem.** A finite thick generalized n-gon can exist only for n equal to 2, 3, 4, 6 or 8.
 
@@ -1359,11 +1359,11 @@
 
 *True by definition.* MSC 51E24 (Buildings and the geometry of diagrams). arXiv math.GR. Level 3: graduate.
 
-**Definition.** A Weyl distance gives each pair of chambers A, B an element δ(A,B) of a Coxeter group (W,S) with word length ℓ, equal to 1 exactly when A = B. Stepping from A to an s-neighbor C, one with δ(A,C) = s, turns w = δ(A,B) into δ(C,B) = w or sw, and into sw if ℓ(sw) &gt; ℓ(w). For all A, B and s ∈ S, some s-neighbor C of A has δ(C,B) = sw.
+**Definition.** A Weyl distance gives each pair of chambers A, B an element δ(A,B) of a Coxeter group W, which is 1 exactly when A = B. For a generator s, an s-neighbor C of A has δ(A,C) = s, and then δ(C,B) is w or sw, where w = δ(A,B). Some s-neighbor always gives sw, and every s-neighbor gives sw when sw has greater word length than w.
 
-**Problem.** The shortest gallery length is the word length of the Weyl distance. Every reduced expression, meaning a shortest generator word, is realized by a gallery.
+**Problem.** A gallery from A to B is a chain of chambers in which each step goes to an s-neighbor for some generator s. Its least possible length is the word length of δ(A,B), and each shortest generator word for δ(A,B) is realized by a gallery.
 
-**How the definition helps.** One step changes δ by at most one generator, so its word length changes by at most one and a gallery from A to B needs at least ℓ(δ(A,B)) steps (our own proof). For a reduced word w = s₁⋯s<sub>k</sub>, the existence axiom gives an s₁-neighbor C with δ(C,B) = s₁w = s₂⋯s<sub>k</sub>. Repeating until the distance is 1 reaches B along a gallery of type s₁⋯s<sub>k</sub>.
+**How the definition helps.** One step changes the Weyl distance to B by at most one generator, so its word length changes by at most one (our own proof). So a gallery from A to B needs at least as many steps as the word length of δ(A,B) (our own proof). For a shortest word w = s₁⋯sₖ, the last rule gives an s₁-neighbor C with δ(C,B) = s₁w = s₂⋯sₖ. Repeating until the distance is 1 reaches B along a gallery of type s₁⋯sₖ.
 
 **nLab:** [building](https://ncatlab.org/nlab/show/building). It says: “If in addition l<sub>S</sub>(sw) = l<sub>S</sub>(w) + 1, then δ(C, B) = sw.”
 
@@ -1377,7 +1377,7 @@
 
 *True by definition.* MSC 51F30 (Lipschitz and coarse geometry of metric spaces). arXiv math.MG. Level 3: graduate.
 
-**Definition.** Let K be a closed convex cone with nonempty interior in a finite-dimensional real space, pointed so that K and −K meet only at zero, and write v ≤ w when w − v ∈ K. For interior vectors v, w, the Hilbert distance is log(M/m), where M is the least and m the greatest number with mw ≤ v ≤ Mw.
+**Definition.** Let K be a closed convex cone with nonempty interior in a finite-dimensional real space, with K and −K meeting only at zero. Write v ≤ w when w − v ∈ K. The Hilbert distance of interior vectors v, w is log(M/m), for the least M and greatest m with mw ≤ v ≤ Mw.
 
 **Problem.** A linear map that sends one such cone into another, and interior to interior, does not increase Hilbert distance.
 
@@ -1385,7 +1385,7 @@
 
 **Wikipedia:** [Hilbert metric](https://en.wikipedia.org/wiki/Hilbert_metric). It says: “M(v/w) = inf{λ : v ≤ₖ λw}, m(v/w) = sup{μ : μw ≤ₖ v}.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining tight spans by minimal functions makes self-maps fixing X the identity
 
@@ -1393,7 +1393,7 @@
 
 *True by definition. Confidence: medium.* MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 54E35. arXiv math.MG. Level 3: graduate.
 
-**Definition.** The tight span of a metric space (X,d) consists of the pointwise minimal functions f on X with f(x) + f(y) ≥ d(x,y) for all x, y, so no value can be lowered without breaking an inequality. It carries the supremum distance, and each x ∈ X embeds as the function d(x,·).
+**Definition.** The tight span of a metric space (X,d) is the set of minimal functions f on X with f(x) + f(y) ≥ d(x,y) for all x, y. Minimal means that no value of f can be lowered without breaking an inequality. The tight span carries the supremum distance, and each x ∈ X embeds as the function d(x,·).
 
 **Problem.** A short map, one that does not increase distances, from the tight span to itself that fixes each point of X is the identity.
 
@@ -1401,7 +1401,7 @@
 
 **Wikipedia:** [Tight span](https://en.wikipedia.org/wiki/Tight_span). It says: “none of these distances can be reduced without violating the triangle inequality.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Quasi-isometry lets a group be compared with the space it acts on
 
@@ -1413,7 +1413,7 @@
 
 **Problem.** Švarc–Milnor lemma: let G act by isometries on a proper geodesic space X, properly discontinuously and with compact quotient. Then G is finitely generated and quasi-isometric to X.
 
-**How the definition helps.** Because only bounded errors are allowed, the orbit map g ↦ g·x₀ can match a word metric on G with distances in X (our own). Compact quotient puts every point of X within bounded distance of the orbit. The Švarc–Milnor lemma supplies finite generation and both distance bounds.
+**How the definition helps.** Because only bounded errors are allowed, the orbit map g ↦ g·x₀ can match a word metric on G with distances in X (our own). Compact quotient puts every point of X within bounded distance of the orbit. The elements that move a large ball to meet itself form a finite set, because the action is properly discontinuous and X is proper (our own). They generate G, and cutting a geodesic into short pieces bounds word length by distance in X (our own).
 
 **Wikipedia:** [Quasi-isometry](https://en.wikipedia.org/wiki/Quasi-isometry), [Hyperbolic group](https://en.wikipedia.org/wiki/Hyperbolic_group). It says: “More generally, the Švarc–Milnor lemma states that if a group G acts properly discontinuously with compact quotient on a proper geodesic space X then G is quasi-isometric to X (meaning that any Cayley graph for G is).”
 
@@ -1445,7 +1445,7 @@
 
 *Rules out counterexamples.* MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate.
 
-**Definition.** A metric space is hyperconvex if any family of closed balls has a common point whenever their centers and radii satisfy d(xᵢ,xⱼ) ≤ rᵢ + rⱼ for every pair. At scale r, sites span a Rips face if their pairwise distances are at most r, and a Čech face if their closed balls of radius r/2 share a point.
+**Definition.** A metric space is hyperconvex if the closed balls B(xᵢ,rᵢ) of any family share a point whenever d(xᵢ,xⱼ) ≤ rᵢ + rⱼ for every pair. At scale r, sites span a Rips face if their pairwise distances are at most r. They span a Čech face if their closed balls of radius r/2 share a point.
 
 **Problem.** At every scale r ≥ 0, any finite set of sites in a hyperconvex space has identical Rips and Čech complexes.
 
@@ -1464,15 +1464,15 @@
 
 *Rules out counterexamples.* MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate.
 
-**Definition.** In a length space, the distance between two points is the infimum of the lengths of paths joining them. It is locally compact if each point has a compact neighborhood, which together with completeness makes closed balls compact, by the metric Hopf–Rinow theorem.
+**Definition.** A length space is a metric space in which the distance between two points is the infimum of the lengths of paths joining them. It is locally compact if each point has a compact neighborhood.
 
 **Problem.** Every pair of points in a complete, locally compact length space has a shortest path.
 
-**How the definition helps.** Nearly shortest paths between two points stay in a compact closed ball, so by Arzelà–Ascoli a subsequence converges to a path of minimal length (our own explanation). Without local compactness, join two points by edges of lengths 1 + 1/n for every n ≥ 1 (our own example). This space is complete and the points are at distance 1, but every joining path is longer.
+**How the definition helps.** Completeness and local compactness make closed balls compact, by the metric Hopf–Rinow theorem. Nearly shortest paths between two points stay in a compact closed ball, so by Arzelà–Ascoli a subsequence converges to a path of minimal length (our own explanation). Without local compactness, join two points by edges of lengths 1 + 1/n for every n ≥ 1 (our own example). This space is complete and the points are at distance 1, but every joining path is longer.
 
 **Paper or page:** [A Gentle Introduction to CAT(0) Spaces](https://arxiv.org/abs/2406.09883v1). It says: “If (X,d) is complete and locally compact, then”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Simple connectedness excludes flat cylinders
 
@@ -1480,7 +1480,7 @@
 
 *Rules out counterexamples.* MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate.
 
-**Definition.** A CAT(0) space is a geodesic space whose triangles are no fatter than Euclidean triangles with the same side lengths. It is locally CAT(0) if this comparison holds in a neighborhood of each point, and simply connected if it is path connected and every loop contracts to a point.
+**Definition.** A CAT(0) space is a geodesic space whose triangles are no fatter than Euclidean triangles with the same side lengths. A space is locally CAT(0) if this comparison holds in a neighborhood of each point. It is simply connected if it is path connected and every loop contracts to a point.
 
 **Problem.** A complete, simply connected, locally CAT(0) length space is CAT(0) everywhere.
 
@@ -1488,7 +1488,7 @@
 
 **Paper or page:** [A Gentle Introduction to CAT(0) Spaces](https://arxiv.org/abs/2406.09883v1). It says: “then (X̃,d̃) is a (globally) CAT(0) space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Correspondences control diameters
 
@@ -1504,7 +1504,7 @@
 
 **Paper or page:** [Lectures on Hausdorff and Gromov-Hausdorff Distance Geometry](https://arxiv.org/abs/2012.00756v1). It says: “in fact, diam Xₖ → diam Y”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Uniform covers give convergent subsequences
 
@@ -1512,15 +1512,15 @@
 
 *Rules out counterexamples.* MSC 51K05 (General theory of distance geometry). arXiv math.MG. Level 3: graduate.
 
-**Definition.** A family of metric spaces is uniformly totally bounded if all their diameters are at most one number D and, for each ε &gt; 0, one number N(ε) of ε-balls suffices to cover every member.
+**Definition.** A family of metric spaces is uniformly totally bounded if two bounds hold for all members at once. Every diameter is at most one number D. For each ε &gt; 0, at most N(ε) balls of radius ε cover each member, where N(ε) does not depend on the member.
 
-**Problem.** A uniformly totally bounded family of nonempty compact metric spaces has compact closure for Gromov–Hausdorff distance.
+**Problem.** A uniformly totally bounded family of nonempty compact metric spaces has compact closure for Gromov–Hausdorff distance. This distance measures how far two compact metric spaces are from being isometric.
 
-**How the definition helps.** The ball centers approximate every member within ε by at most N(ε) points, so the family is totally bounded for Gromov–Hausdorff distance (our own explanation). That space is complete, so the closure is compact, which is Gromov's compactness theorem. Without a uniform count, finite spaces with all distances one have bounded diameter but no convergent subsequence as their sizes grow (our own example).
+**How the definition helps.** The ball centers approximate every member within ε by at most N(ε) points, so the family is totally bounded for Gromov–Hausdorff distance (our own explanation). The space of compact metric spaces is complete for this distance, so the closure is compact, which is Gromov's compactness theorem. Without a uniform count, finite spaces with all distances one have bounded diameter but no convergent subsequence as their sizes grow (our own example).
 
 **Paper or page:** [Lectures on Hausdorff and Gromov-Hausdorff Distance Geometry](https://arxiv.org/abs/2012.00756v1). It says: “There is a number D ≥ 0 and a function N : (0,∞) → ℕ such that for all X ∈ 𝒞 we have diam X ≤ D and cov(X,ε) ≤ N(ε).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Stating geometry in first-order logic makes it decidable
 
@@ -1528,7 +1528,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 51M05 (Euclidean geometries (general) and generalizations), 03C10, 03B25. arXiv math.LO, math.MG. Level 3: graduate.
 
-**Definition.** Tarski's elementary Euclidean geometry is the first-order theory of points with only two basic relations, betweenness and equal distance. Its continuity axiom is a schema about first-order definable sets only, so each statement becomes a first-order statement about an ordered field (our own).
+**Definition.** Tarski's elementary Euclidean geometry is the first-order theory of points with only two basic relations, betweenness and equal distance. Its continuity axiom is a schema that speaks only about first-order definable sets (our own).
 
 **Problem.** Tarski's elementary Euclidean geometry is consistent, complete and decidable. An algorithm decides, for every statement, whether it is provable or refutable.
 
@@ -1554,7 +1554,7 @@
 
 **Wikipedia:** [Hyperboloid model](https://en.wikipedia.org/wiki/Hyperboloid_model). It says: “which acts on S⁺ by linear automorphisms and preserves the hyperbolic distance.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Buekenhout's projective lines take the central collineations as given data
 
@@ -1580,9 +1580,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 20F69, 20E26. arXiv math.GR, math.MG. Level 4: research.
 
-**Definition.** A space is coarsely amenable at infinity if, far out, every bounded region carries slowly varying local probability measures. Precisely, for all R, ε &gt; 0 there is S &gt; 0 such that, for each L &gt; 0, there is a finite set K for which every finite subset outside K of diameter ≤ L carries probability measures μₓ on it, one per point x. Each μₓ is supported within S of x, and ‖μₓ − μᵧ‖₁ ≤ ε whenever d(x,y) ≤ R.
+**Definition.** A space is coarsely amenable at infinity if for all R, ε &gt; 0 there is S &gt; 0 with the following property. Each finite set F of diameter at most L, outside a finite set K that depends on L, carries probability measures μₓ on F. There is one μₓ for each point x of F, supported within S of x, with ‖μₓ − μᵧ‖₁ ≤ ε whenever d(x,y) ≤ R.
 
-**Problem.** Let G be finitely generated and residually finite, meaning its finite quotients separate its elements. Then G is coarsely amenable exactly when one box space, or equivalently every box space, is coarsely amenable at infinity.
+**Problem.** A box space of G is a far-apart union of finite quotients G/Nₖ, for a chain of normal subgroups Nₖ with trivial intersection. A finitely generated, residually finite group G is coarsely amenable exactly when one box space, or equivalently every box space, is coarsely amenable at infinity.
 
 **How the definition helps.** Far out in a box space, each bounded region is isometric to a region of the group, so local estimates move between them (our own explanation). The finite exceptional set may depend on L, which absorbs the small quotients where this fails. The box-space characterization theorem carries the estimates in both directions.
 
@@ -1598,15 +1598,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 51K05 (General theory of distance geometry), 52A37. arXiv math.MG. Level 4: research.
 
-**Definition.** A correspondence pairs points of two spaces so that every point has a partner, its distortion is the largest change in pairwise distance, and Gromov–Hausdorff distance is half the least distortion. Let E be the m-point space with all distances equal to λ. A correspondence between X and E labels each point of X with one or more of m labels and uses every label.
+**Definition.** A correspondence pairs points of two metric spaces so that every point has a partner. Its distortion is the largest difference \|d(x,x′) − d(y,y′)\| over paired couples (x,y) and (x′,y′). Gromov–Hausdorff distance is half the least distortion.
 
 **Problem.** Let X have finite diameter D and at least m points, with m ≥ 2 and 0 &lt; λ &lt; D, and let E be the m-point space with all distances λ. Then X partitions into m pieces of diameter below D exactly when its Gromov–Hausdorff distance to E is below D/2.
 
-**How the definition helps.** Two points with a common label have distance at most the distortion, so distortion below D gives each label's set of points diameter below D (our own proof). Give each point one label, discard empty pieces, and split pieces until there are m, which \|X\| ≥ m allows; conversely, label each point by its piece. Errors within a piece stay below D, and errors between pieces are at most max(λ, D − λ) &lt; D.
+**How the definition helps.** A correspondence between X and E labels each point of X with one or more of m labels and uses every label. Two points with a common label have distance at most the distortion, so distortion below D gives each label's set of points diameter below D (our own proof). Give each point one label, discard empty pieces, and split pieces until there are m, which \|X\| ≥ m allows; conversely, label each point by its piece. Errors within a piece stay below D, and errors between pieces are at most max(λ, D − λ) &lt; D.
 
 **Paper or page:** [Lectures on Hausdorff and Gromov-Hausdorff Distance Geometry](https://arxiv.org/abs/2012.00756v1). It says: “then X can be partitioned into m subsets having strictly smaller diameters if and only if”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Densities make Euler's formula hold for star polyhedra
 

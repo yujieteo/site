@@ -14,7 +14,7 @@
 
 **Wikipedia:** [Finite strain theory](https://en.wikipedia.org/wiki/Finite_strain_theory). It says: “Physically, the Cauchy–Green tensor gives us the square of local change in distances due to deformation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reference density fixes parcel mass
 
@@ -24,7 +24,7 @@
 
 **Definition.** Label each parcel by its initial position X, with current position x(t, X). The reference density is mass per unit reference volume: the current density times the volume ratio det Dx(t, X).
 
-**Problem.** In a smooth motion that conserves mass and has an invertible, orientation-preserving deformation map, density per reference volume stays fixed. Conversely, fixing this density enforces mass conservation for every material subregion.
+**Problem.** In a smooth motion that conserves mass and has an invertible, orientation-preserving deformation map, the reference density stays fixed in time. Conversely, a reference density fixed in time gives mass conservation for every material subregion.
 
 **How the definition helps.** By change of variables, the mass of a material region is the integral of reference density over its fixed reference region (our own). So mass is conserved on every material region exactly when reference density is constant in time, using continuity for the pointwise step (our own).
 
@@ -40,9 +40,9 @@
 
 *Rules out counterexamples.* MSC 74A70 (Peridynamics). arXiv physics.class-ph. Level 2: later undergraduate.
 
-**Definition.** In a bond model of a solid, the two end forces of a bond are equal and opposite. They act along the line joining the deformed ends, so the pair has no turning effect.
+**Definition.** In a bond model of a solid, pairs of material points form bonds, and each bond carries a force on each of its two ends. The bond forces are central if the two end forces are equal and opposite and act along the line joining the deformed ends.
 
-**Problem.** For a bounded body containing both ends of every bond considered, the internal forces produce zero total torque if the pair forces are integrable.
+**Problem.** For a bounded body containing both ends of every bond considered, central bond forces produce zero total torque if they are integrable.
 
 **How the definition helps.** Each bond’s two forces share a line through both ends, so their torques cancel, and integrating over bonds gives zero total torque. In our own counterexample, equal and opposite sideways forces at two different points cancel in total force but leave a torque.
 
@@ -58,7 +58,7 @@
 
 *True by definition.* MSC 74B05 (Classical linear elasticity), 74G05. arXiv physics.class-ph. Level 2: later undergraduate.
 
-**Definition.** Airy’s stress function φ gives planar stresses as second derivatives in crossed directions: σₓ = ∂²φ/∂y², σᵧ = ∂²φ/∂x², and shear σₓᵧ = −∂²φ/∂x∂y. Each force balance then compares two mixed third derivatives of φ (our own).
+**Definition.** Airy’s stress function φ gives planar stresses as second derivatives in crossed directions: σₓ = ∂²φ/∂y², σᵧ = ∂²φ/∂x², and shear σₓᵧ = −∂²φ/∂x∂y.
 
 **Problem.** Any three-times continuously differentiable Airy stress function generates a symmetric planar stress in equilibrium when there are no body forces.
 
@@ -66,7 +66,7 @@
 
 **Wikipedia:** [Stress functions](https://en.wikipedia.org/wiki/Stress_functions). It says: “σₓ = ∂²φ/∂y² ; σᵧ = ∂²φ/∂x² ; σₓᵧ = −∂²φ/(∂x ∂y) − (fₓy + fᵧx)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Symmetric stiffness makes work reciprocal
 
@@ -74,7 +74,7 @@
 
 *True by definition.* MSC 74B05 (Classical linear elasticity). arXiv physics.class-ph. Level 2: later undergraduate.
 
-**Definition.** For a linear elastic body with quadratic stored energy, let a be its symmetric bilinear form. A displacement u is in equilibrium under load P if a(u,v) = P(v), the work of P through v, for every allowed test displacement v.
+**Definition.** The energy form a of a linear elastic body is the symmetric bilinear form for which ½a(u,u) is the stored energy of displacement u. A displacement u is in equilibrium under load P if a(u,v) = P(v), the work of P through v, for every allowed test displacement v.
 
 **Problem.** For two loads on the same linear elastic body with the same fixed supports, each does equal work through the displacement produced by the other.
 
@@ -82,7 +82,7 @@
 
 **Wikipedia:** [Betti's theorem](https://en.wikipedia.org/wiki/Betti%27s_theorem). It says: “the work done by the set P through the displacements produced by the set Q is equal to the work done by the set Q through the displacements produced by the set P.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Symmetry leaves twenty-one elastic constants
 
@@ -100,7 +100,7 @@
 
 **Wikipedia:** [Elasticity tensor](https://en.wikipedia.org/wiki/Elasticity_tensor). It says: “This fact follows from the symmetry of the stress and strain tensors, together with the requirement that the stress derives from an elastic energy potential.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Hyperelastic cycles do zero work
 
@@ -108,15 +108,15 @@
 
 *True by definition.* MSC 74B20 (Nonlinear elasticity). arXiv physics.class-ph. Level 2: later undergraduate.
 
-**Definition.** A nominal stress law P is hyperelastic if P(F) = ∂W/∂F for one single-valued stored energy density W, at every admissible deformation gradient F. Then the rate of stress work along any path of F equals the rate of change of W (our own).
+**Definition.** A nominal stress law P is hyperelastic if P(F) = ∂W/∂F for one single-valued stored energy density W, at every admissible deformation gradient F.
 
-**Problem.** For continuously differentiable W, stress does zero net work per unit reference volume along any closed, piecewise smooth path of deformation gradients.
+**Problem.** A hyperelastic stress law with continuously differentiable W does zero net work per unit reference volume along any closed, piecewise smooth path of deformation gradients.
 
 **How the definition helps.** Along a path F(t), the chain rule gives the stress power as the time derivative of W(F(t)) (our own). Integrating around a closed path returns W to its start, so the net work is zero (our own).
 
 **Wikipedia:** [Hyperelastic material](https://en.wikipedia.org/wiki/Hyperelastic_material). It says: “the stress–strain relationship derives from a strain energy density function.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Deviatoric stress removes pressure from yield
 
@@ -124,7 +124,7 @@
 
 *True by definition.* MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv physics.class-ph. Level 2: later undergraduate.
 
-**Definition.** The deviatoric stress is the stress minus its mean normal stress, one third of the trace, times the identity, so it ignores any uniform pressure. The von Mises criterion predicts the onset of permanent deformation when the sum of squares of the deviatoric entries reaches a material threshold.
+**Definition.** The deviatoric stress is the stress minus its mean normal stress, one third of the trace, times the identity. The von Mises criterion predicts the onset of permanent deformation when the sum of squares of the deviatoric entries reaches a material threshold.
 
 **Problem.** Adding uniform pressure does not move a stress state toward or away from von Mises yield.
 
@@ -132,7 +132,7 @@
 
 **Wikipedia:** [Von Mises yield criterion](https://en.wikipedia.org/wiki/Von_Mises_yield_criterion). It says: “This implies that the yield condition is independent of hydrostatic stresses.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Parallel damping prevents instant creep
 
@@ -148,7 +148,7 @@
 
 **Wikipedia:** [Kelvin–Voigt material](https://en.wikipedia.org/wiki/Kelvin%E2%80%93Voigt_material). It says: “Since the two components of the model are arranged in parallel, the strains in each component are identical:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Effective length unifies buckling loads
 
@@ -164,7 +164,7 @@
 
 **Wikipedia:** [Buckling](https://en.wikipedia.org/wiki/Buckling). It says: “the distance between inflection points on the displacement curve of the deflected column”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Complementary energy gives displacement
 
@@ -180,7 +180,7 @@
 
 **Wikipedia:** [Castigliano's method](https://en.wikipedia.org/wiki/Castigliano%27s_method). It says: “If the force-displacement curve is nonlinear then the complementary strain energy needs to be used instead of strain energy.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Independent rotation reveals beam shear
 
@@ -196,7 +196,7 @@
 
 **Wikipedia:** [Timoshenko–Ehrenfest beam theory](https://en.wikipedia.org/wiki/Timoshenko%E2%80%93Ehrenfest_beam_theory). It says: “unlike the Euler–Bernoulli theory, the angular deflection is another variable and not approximated by the slope of the deflection.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normal lines remove plate shear
 
@@ -204,7 +204,7 @@
 
 *True by definition.* MSC 74K20 (Plates). arXiv physics.class-ph. Level 2: later undergraduate.
 
-**Definition.** In the Kirchhoff–Love plate model, lines that start straight and normal to the middle surface stay straight and normal as the plate bends. Transverse shear strain measures the change of that right angle, so the model holds it at zero.
+**Definition.** In the Kirchhoff–Love plate model, lines that start straight and normal to the middle surface stay straight and normal as the plate bends. Transverse shear strain measures the change of that right angle.
 
 **Problem.** In the linear Kirchhoff–Love plate model, both transverse shear strains vanish for every admissible displacement.
 
@@ -222,9 +222,9 @@
 
 *Rules out counterexamples.* MSC 74A05 (Kinematics of deformation), 74B05. arXiv math.AP, physics.class-ph. Level 3: graduate.
 
-**Definition.** A planar strain is compatible if it is the symmetric gradient of one single-valued displacement on the whole region. The Saint-Venant condition ∂²a/∂y² + ∂²b/∂x² = 2∂²c/∂x∂y, on diagonal entries a, b and off-diagonal entry c, guarantees this only locally (our own).
+**Definition.** A planar strain is compatible if it is the symmetric gradient of one single-valued displacement on the whole region. The Saint-Venant condition on a strain with diagonal entries a, b and off-diagonal entry c is ∂²a/∂y² + ∂²b/∂x² = 2∂²c/∂x∂y.
 
-**Problem.** A smooth planar strain satisfying the Saint-Venant condition on a simply connected region comes from a single-valued displacement. The local condition is not sufficient on an annulus.
+**Problem.** A smooth planar strain satisfying the Saint-Venant condition on a simply connected region is compatible. On an annulus the Saint-Venant condition does not suffice.
 
 **How the definition helps.** On a simply connected region curl-free fields have potentials, so integrate first for the rotation and then for both displacement components (our own). On an annulus, the local displacement (θ,0), with θ a polar-angle branch, has single-valued strain but gains (2π,0) around the hole (our own). Any other local displacement differs from it by an infinitesimal rigid motion, which is single-valued, so no single-valued displacement exists (our own).
 
@@ -242,13 +242,13 @@
 
 **Definition.** Let F be the invertible, orientation-preserving derivative of a deformation and σ the current stress matrix. The second Piola–Kirchhoff stress S = (det F)F⁻¹σF⁻ᵀ pulls both indices of σ back, with F⁻¹ and its transpose on the two sides.
 
-**Problem.** Suppose the only torques on a classical solid come from forces. Then the second stress is symmetric even for large deformations.
+**Problem.** Suppose the only torques on a classical solid come from forces. Then the second Piola–Kirchhoff stress is symmetric even for large deformations.
 
-**How the definition helps.** A product AσAᵀ is symmetric whenever σ is, and angular momentum balance with only force torques makes σ symmetric. The first stress P = (det F)σF⁻ᵀ acts on one side only. In our own example, a quarter turn under uniform pressure makes it nonsymmetric.
+**How the definition helps.** A product AσAᵀ is symmetric whenever σ is, and angular momentum balance with only force torques makes σ symmetric. The first Piola–Kirchhoff stress P = (det F)σF⁻ᵀ acts on one side only. In our own example, a quarter turn under uniform pressure makes it nonsymmetric.
 
 **Wikipedia:** [Piola–Kirchhoff stress tensors](https://en.wikipedia.org/wiki/Piola%E2%80%93Kirchhoff_stress_tensors). It says: “This tensor, a one-point tensor, is symmetric.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Weak balance detects point loads
 
@@ -256,11 +256,11 @@
 
 *Rules out counterexamples.* MSC 74A10 (Stress). arXiv math.AP. Level 3: graduate.
 
-**Definition.** A planar stress σ balances a point force b at x₀ weakly if ∫ σ:∇v dA = b·v(x₀) for every smooth compactly supported test displacement v. Here σ:∇v sums the products of matching entries, and the right side lets a test displacement feel the load through its value at x₀.
+**Definition.** A planar stress σ balances a point force b at x₀ weakly if ∫ σ:∇v dA = b·v(x₀) for every test displacement v. A test displacement is smooth and vanishes outside a compact subset of the body. Here σ:∇v sums the products of matching entries.
 
-**Problem.** Suppose the body is in equilibrium under one point force, and the stress is smooth elsewhere. Across any enclosing circle inside the body, the total outward stress force equals minus the applied force.
+**Problem.** Suppose a stress balances a point force b weakly and is smooth away from the point. Across any circle around the point inside the body, the total outward stress force equals −b.
 
-**How the definition helps.** Take v equal to a constant vector e inside the circle and zero near the outer boundary, so the right side is b·e (our own). Integration by parts outside the circle, where the stress is smooth and balanced, turns the left side into the force across the circle (our own). Zero stress balances pointwise away from the load but fails this test, as our own counterexample shows.
+**How the definition helps.** Take v equal to a constant vector e inside the circle and zero near the outer boundary, so the right side is b·e (our own). Integration by parts outside the circle, where the stress is smooth and balanced, turns the left side into minus e dotted with the outward force (our own). Zero stress balances pointwise away from the load but fails this test, as our own counterexample shows.
 
 **Paper or page:** [Point Singularities in Incompatible Elasticity](https://arxiv.org/abs/2107.10755v1). It says: “∫∂Bε (σ\|Ω−O n) dl = −b⁽⁰˒⁰⁾”
 
@@ -282,7 +282,7 @@
 
 **Wikipedia:** [Walter Noll](https://en.wikipedia.org/wiki/Walter_Noll). It says: “the constitutive laws governing the internal conditions of a physical system and the interactions between its parts should not depend on whatever external frame of reference is used to describe them.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Clamping removes Korn’s free rotation
 
@@ -290,15 +290,15 @@
 
 *Rules out counterexamples.* MSC 74B05 (Classical linear elasticity), 74G45. arXiv math.AP, physics.class-ph. Level 3: graduate.
 
-**Definition.** Infinitesimal strain is the symmetric part of the displacement gradient. A clamped displacement is a limit of smooth displacements that vanish near the boundary, in mean square for the field and its first derivatives. Clamping rules out infinitesimal rigid rotations, which have nonzero gradient but zero strain.
+**Definition.** Infinitesimal strain is the symmetric part of the displacement gradient. A clamped displacement is a limit of smooth displacements that vanish near the boundary, in mean square for the field and its first derivatives.
 
 **Problem.** For clamped displacements in a bounded region, the integral of the squared gradient is at most twice the integral of the squared strain. Each squared matrix size means the sum of its squared entries.
 
-**How the definition helps.** For smooth fields that vanish near the boundary, integration by parts has no boundary term (our own). It gives twice the squared strain integral as the squared gradient integral plus the squared divergence integral (our own). This bound passes to the limits that define clamped displacements (our own).
+**How the definition helps.** For smooth fields that vanish near the boundary, integration by parts has no boundary term (our own). It gives twice the squared strain integral as the squared gradient integral plus the squared divergence integral (our own). This bound passes to the limits that define clamped displacements (our own). Without clamping, an infinitesimal rigid rotation has nonzero gradient but zero strain, so the bound fails.
 
 **Wikipedia:** [Korn's inequality](https://en.wikipedia.org/wiki/Korn%27s_inequality). It says: “In (linear) elasticity theory, the symmetric part of the gradient is a measure of the deformation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Plane stress minimizes elastic energy
 
@@ -314,7 +314,7 @@
 
 **Wikipedia:** [Plane stress](https://en.wikipedia.org/wiki/Plane_stress). It says: “a material is said to be under plane stress if the stress vector is zero across a particular plane.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Proper rotations rule out folds
 
@@ -322,11 +322,11 @@
 
 *Rules out counterexamples.* MSC 74B20 (Nonlinear elasticity). arXiv math.AP. Level 3: graduate.
 
-**Definition.** Measure strain by the distance from the deformation gradient, the matrix of first derivatives of the new position, to the rotations with determinant one. Reflections lie at positive distance from these, so a fold that reflects part of the body has strain (our own).
+**Definition.** The strain of a deformation is the distance from its deformation gradient to the proper rotations, the rotations with determinant one. The deformation gradient is the matrix of first derivatives of the new position.
 
 **Problem.** On an open cube, suppose a deformation and its weak first derivatives are square-integrable. If its strain vanishes almost everywhere, it agrees almost everywhere with one rotation followed by a translation.
 
-**How the definition helps.** The geometric rigidity estimate does the work by bounding the distance to a single rotation. In our own counterexample, allowing all orthogonal matrices gives the fold (x, y) ↦ (\|x\|, y) zero strain, though it is not rigid.
+**How the definition helps.** Reflections lie at positive distance from the proper rotations, so a fold that reflects part of the body has strain (our own). The geometric rigidity estimate does the real work: the strain bounds the mean-square distance from the gradient to a single rotation. In our own counterexample, allowing all orthogonal matrices gives the fold (x, y) ↦ (\|x\|, y) zero strain, though it is not rigid.
 
 **Paper or page:** [Geometric rigidity in variable domains and derivation of linearized models for elastic materials with free surfaces](https://arxiv.org/abs/2107.10808v5). It says: “there exist R ∈ SO(d) and b ∈ ℝᵈ such that”
 
@@ -340,9 +340,9 @@
 
 *True by definition.* MSC 74B20 (Nonlinear elasticity). arXiv math.AP, physics.class-ph. Level 3: graduate.
 
-**Definition.** A volume-only energy has W(F) = h(det F) for every real square matrix F of a fixed size. Polyconvexity means W(F) = g(M(F)) for a convex g of the list M(F) of all minors, and det F is one of them. Rank-one convexity means convexity along every line with a rank-one direction, and det is affine on each such line (our own).
+**Definition.** A volume-only energy has W(F) = h(det F) for every real square matrix F of a fixed size. W is polyconvex if it is a convex function of the list of all minors of F, which includes det F. W is rank-one convex if it is convex along every line whose direction is a matrix of rank one.
 
-**Problem.** Suppose W(F) = h(det F) on all real square matrices of a fixed positive size. Polyconvexity, quasiconvexity and rank-one convexity of W are each equivalent to convexity of h.
+**Problem.** Suppose W(F) = h(det F) on all real square matrices of a fixed positive size. Then W is polyconvex exactly when h is convex, and likewise for rank-one convexity and for quasiconvexity, which lies between them.
 
 **How the definition helps.** If h is convex, W is a convex function of the minor det F, hence polyconvex, and the usual chain gives the other two (our own). Conversely, varying the first diagonal entry of the identity is a rank-one line with det F = 1 + t (our own). Rank-one convexity of W on it makes h convex (our own).
 
@@ -384,7 +384,7 @@
 
 **Wikipedia:** [Yield surface](https://en.wikipedia.org/wiki/Yield_surface). It says: “In terms of the principal stresses the Tresca criterion is expressed as ½ max(\|σ₁ − σ₂\|, \|σ₂ − σ₃\|, \|σ₃ − σ₁\|) = Sₛᵧ = ½ Sᵧ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Stiffer solids reduce boundary work
 
@@ -392,15 +392,15 @@
 
 *True by definition.* MSC 74G65 (Energy minimization in equilibrium problems in solid mechanics). arXiv math.AP. Level 3: graduate.
 
-**Definition.** For a fixed boundary force, half its equilibrium work is the maximum of applied work minus stored energy over displacements vanishing on the clamped boundary. Stored energy grows with the elastic coefficients, while applied work does not depend on them (our own).
+**Definition.** For a fixed boundary force, the trial value of a displacement is the applied work of the force through it minus its stored energy. Trial displacements vanish on the clamped boundary. The work of the force is its work through the equilibrium displacement.
 
 **Problem.** Take a bounded isotropic linear elastic body without body force, clamped on a boundary part of positive area. If both elastic coefficients stay bounded above and away from zero, increasing them pointwise cannot increase the work of a fixed boundary force.
 
-**How the definition helps.** Raising the coefficients raises the stored energy of each trial displacement, so every trial value and hence the maximum cannot rise (our own). The equilibrium equation shows that the maximum equals half the work through the actual displacement (our own).
+**How the definition helps.** The equilibrium equation shows that half the work of the force is the maximum trial value (our own). Stored energy grows with the elastic coefficients, while applied work does not depend on them (our own). So raising the coefficients cannot raise any trial value, and hence cannot raise the maximum (our own).
 
 **Paper or page:** [Resolution Guarantees for the Reconstruction of Inclusions in Linear Elasticity Based on Monotonicity Methods](https://arxiv.org/abs/2208.06865v1). It says: “λ₀ ≤ λ₁ and μ₀ ≤ μ₁ implies Λ(λ₀, μ₀) ≥ Λ(λ₁, μ₁).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Potentials separate elastic wave modes
 
@@ -408,15 +408,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 74J10 (Bulk waves in solid mechanics). arXiv math.AP. Level 3: graduate.
 
-**Definition.** Write a planar displacement as the gradient of one scalar potential plus the gradient of a second potential rotated through a right angle. The first part has zero curl, so it moves only by compression, and the second has zero divergence, so it moves only by shear (our own).
+**Definition.** The Helmholtz potentials of a planar displacement are two scalar functions that build it. The displacement is the gradient of the first plus the gradient of the second rotated through a right angle.
 
-**Problem.** In a uniform isotropic linear elastic solid without body force, let the potentials be time-harmonic at one nonzero frequency. If they solve the compression and shear wave equations respectively, their displacement solves the interior elastic wave equation, though boundary conditions can couple them.
+**Problem.** In a uniform isotropic linear elastic solid without body force, let the Helmholtz potentials be time-harmonic at one nonzero frequency. If they solve the compression and shear wave equations respectively, their displacement solves the interior elastic wave equation, though boundary conditions can couple them.
 
-**How the definition helps.** The elastic operator acts on a curl-free field with the compression speed and on a divergence-free field with the shear speed (our own). Derivatives commute with the constant-coefficient scalar wave operators, so each part solves the elastic equation, and so does their sum (our own).
+**How the definition helps.** The first part has zero curl and the second has zero divergence (our own). The elastic operator acts on a curl-free field with the compression speed and on a divergence-free field with the shear speed (our own). Derivatives commute with the constant-coefficient scalar wave operators, so each part solves the elastic equation, and so does their sum (our own).
 
 **Paper or page:** [A virtual element method for the solution of 2D time-harmonic elastic wave equations via scalar potentials](https://arxiv.org/abs/2303.10696v1). It says: “the decoupling of the elastic vector field into scalar Pressure (P-) and Shear (S-) waves via a suitable Helmholtz-Hodge decomposition.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Incompressible flows preserve plate volume
 
@@ -424,9 +424,9 @@
 
 *True by definition.* MSC 74K20 (Plates). arXiv math.AP. Level 3: graduate.
 
-**Definition.** An incompressible deformation has a derivative with determinant one almost everywhere. To vary it, move each deformed point along the flow of a smooth, bounded, divergence-free velocity field with bounded first derivatives. Such a flow preserves volume exactly.
+**Definition.** An incompressible deformation has a derivative with determinant one almost everywhere. A flow variation of it moves each deformed point along the flow of a smooth, bounded, divergence-free velocity field with bounded first derivatives.
 
-**Problem.** Every such variation of an incompressible plate has deformation gradient of determinant one almost everywhere.
+**Problem.** Every flow variation of an incompressible plate deformation has deformation gradient of determinant one almost everywhere.
 
 **How the definition helps.** The flow of a divergence-free field has derivative of determinant one, as differentiating the determinant along each trajectory shows. Composition multiplies determinants, so the varied deformation keeps determinant one almost everywhere. In our own comparison, adding the velocity times a small step keeps the constraint only to first order.
 
@@ -460,11 +460,11 @@
 
 *True by definition.* MSC 74R10 (Brittle fracture), 74B20. arXiv physics.class-ph. Level 3: graduate.
 
-**Definition.** Rice’s J-integral is ∫\_Γ \[W nₓ − (Pn)·∂u/∂x\] ds over a contour Γ around a straight crack tip, from the lower to the upper face. Here W is stored energy density, P nominal stress, u displacement and n the outward unit normal, in reference coordinates with x along the crack. The integrand is the flux of a field with zero divergence wherever the body is smooth and in equilibrium (our own).
+**Definition.** Rice’s J-integral is ∫\_Γ \[W nₓ − (Pn)·∂u/∂x\] ds over a contour Γ around a straight crack tip, from the lower to the upper face. Here W is stored energy density, P nominal stress, u displacement and n the outward unit normal, in reference coordinates with x along the crack.
 
 **Problem.** Assume the stored energy is one smooth function of the deformation gradient throughout the body, with equilibrium without body forces and force-free crack faces. If the fields are smooth away from the tip, contours enclosing the same tip give equal J-integrals when no other singularity lies between them.
 
-**How the definition helps.** Equilibrium and the chain rule cancel all terms of the flux divergence away from the tip (our own). On the straight faces both nₓ and the traction Pn vanish (our own). The divergence theorem on the region between two contours then gives equal integrals (our own).
+**How the definition helps.** The integrand is the flux of a field whose divergence vanishes away from the tip, by equilibrium and the chain rule (our own). On the straight faces both nₓ and the traction Pn vanish (our own). The divergence theorem on the region between two contours then gives equal integrals (our own).
 
 **Wikipedia:** [J-integral](https://en.wikipedia.org/wiki/J-integral). It says: “If the faces of the crack do not have any surface tractions on them then the J-integral is also path independent.”
 
@@ -480,9 +480,9 @@
 
 **Definition.** Let Σ(t) be the crack state and L(t) its size, its length in the plane or area in three dimensions. The size-indexed path assigns to each attained size s the state Σ(t) at any time t with L(t) = s.
 
-**Problem.** Suppose a nested crack grows continuously in size and gains positive size whenever its state changes. It has a unique path indexed by size that recovers the crack at every time.
+**Problem.** Suppose a nested crack grows continuously in size and gains positive size whenever its state changes. Its size-indexed path is well defined and recovers the crack state at every time.
 
-**How the definition helps.** The path is well defined because the state cannot change while the size stays fixed (our own). Nesting orders the states and strict size increase separates different ones, so Σ(t) = Σₚ(L(t)) (our own). Continuity of size makes the attained sizes an interval (our own).
+**How the definition helps.** The size-indexed path Σₚ is well defined because the state cannot change while the size stays fixed (our own). Nesting orders the states and strict size increase separates different ones, so Σ(t) = Σₚ(L(t)) (our own). Continuity of size makes the attained sizes an interval (our own).
 
 **Paper or page:** [What is the physical origin of the gradient flow structure of variational fracture models?](https://arxiv.org/abs/2311.00730v1). It says: “Σ(t) = Σₚ(L(t)) for t ∈ \[t₀, t₁\]”
 
@@ -504,7 +504,7 @@
 
 **Wikipedia:** [Stress intensity factor](https://en.wikipedia.org/wiki/Stress_intensity_factor). It says: “Theoretically, as r goes to 0, the stress σᵢⱼ goes to ∞ resulting in a stress singularity.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Pressure normalization permits stress bounds
 
@@ -512,11 +512,11 @@
 
 *Rules out counterexamples.* MSC 74A10 (Stress). arXiv math.AP. Level 4: research.
 
-**Definition.** Pressure normalization restricts square-integrable stress fields on a bounded connected Lipschitz body to a closed linear subspace excluding the identity matrix, a uniform pressure. That stress has nonzero trace but zero deviatoric part and zero divergence, so it would break the estimate (our own).
+**Definition.** Pressure normalization restricts square-integrable stress fields on a bounded connected Lipschitz body to a closed linear subspace excluding the identity matrix, a uniform pressure.
 
 **Problem.** For some constant C, every stress σ in this subspace satisfies ‖tr σ‖₂ ≤ C(‖dev σ‖₂ + ‖div σ‖₋₁), with ‖·‖₂ the square-integral norm. Here dev σ removes the scalar part, and ‖·‖₋₁ takes the supremum over zero-boundary vector fields whose gradient has norm at most one.
 
-**How the definition helps.** The negative-norm Poincaré inequality bounds the mean-zero part of tr σ by its gradient, which is d(div σ − div dev σ) in dimension d (our own). Closedness and exclusion of the identity give a positive distance from the identity to the subspace, which controls the constant part (our own).
+**How the definition helps.** The identity matrix has nonzero trace but zero deviatoric part and zero divergence, so the estimate fails on any subspace that contains it (our own). The negative-norm Poincaré inequality bounds the mean-zero part of tr σ by its gradient, which is d(div σ − div dev σ) in dimension d (our own). Closedness and exclusion of the identity give a positive distance from the identity to the subspace, which controls the constant part (our own).
 
 **Paper or page:** [Locking-free hybrid high-order method for linear elasticity](https://arxiv.org/abs/2404.02768v2). It says: “The subspace Σ₀ does not contain the identity matrix”
 
@@ -530,9 +530,9 @@
 
 *True by definition.* MSC 74J20 (Wave scattering in solid mechanics), 65N30. arXiv math.NA, math.AP. Level 4: research.
 
-**Definition.** On an artificial sphere around the obstacle, the Dirichlet-to-Neumann operator takes a boundary displacement g. It returns the traction, for the normal out of the sphere, of the outgoing solution of the homogeneous elastic wave equation outside with trace g. So it answers on the sphere exactly as the exterior would (our own).
+**Definition.** On an artificial sphere around the obstacle, the Dirichlet-to-Neumann operator takes a boundary displacement g. It returns the traction, for the normal out of the sphere, of the outgoing solution of the homogeneous elastic wave equation outside with trace g. The transparent boundary condition requires the scattered field’s traction on the sphere to equal this operator applied to its trace (our own).
 
-**Problem.** Take elastic scattering of an incident wave by a rigid obstacle in three dimensions. The problem on the unbounded exterior is equivalent to a boundary value problem in a bounded region, with the transparent condition on the sphere.
+**Problem.** Take elastic scattering of an incident wave by a rigid obstacle in three dimensions. The problem on the unbounded exterior is equivalent to a boundary value problem in a bounded region, with the transparent boundary condition on the sphere.
 
 **How the definition helps.** The scattered field outside is the unique outgoing solution with its own trace, so its traction equals the operator applied to that trace (our own). Conversely, a bounded-domain solution satisfying this condition extends by that outgoing exterior solution, and the tractions match across the sphere (our own).
 
@@ -548,11 +548,11 @@
 
 *True by definition.* MSC 74Q05 (Homogenization in equilibrium problems of solid mechanics). arXiv math.AP. Level 4: research.
 
-**Definition.** Fix an affine displacement, a linear map plus a constant. A cell’s energy is the infimum of its bulk energy over displacements equal to this map near the cell’s boundary. Trial displacements on neighboring cells therefore agree where they meet (our own).
+**Definition.** Fix an affine displacement, a linear map plus a constant. A cell’s energy is the infimum of its bulk energy over displacements equal to this map near the cell’s boundary.
 
 **Problem.** Partition a rectangular cell into finitely many rectangles and use the same local energy density and affine boundary values throughout. The whole cell’s energy is at most the sum of the smaller cell energies.
 
-**How the definition helps.** Matching boundary values let near-optimal trials on the small rectangles join into one trial on the whole cell without a jump (our own). Its energy is the sum of theirs, so it bounds the whole cell’s infimum from above (our own). Free boundary values would need a separate estimate for this joining.
+**How the definition helps.** Every trial equals the same affine map near its cell’s boundary, so near-optimal trials on the small rectangles join into one trial without a jump (our own). Its energy is the sum of theirs, so it bounds the whole cell’s infimum from above (our own). Free boundary values would need a separate estimate for this joining.
 
 **Paper or page:** [Non-local approximation of free-discontinuity problems in linear elasticity and application to stochastic homogenisation](https://arxiv.org/abs/2212.13759v1). It says: “defines a subadditive process on (Ω, 𝒯, P).”
 
@@ -566,7 +566,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 74R10 (Brittle fracture). arXiv math.AP. Level 4: research.
 
-**Definition.** For displacements uⱼ on U, mark as U∞ the set where \|uⱼ\| tends to infinity, as for a broken piece drifting away (our own). Convergence in measure to u outside U∞ means: for every ε &gt; 0, the volume outside U∞ where \|uⱼ − u\| &gt; ε tends to zero.
+**Definition.** The divergence set U∞ of displacements uⱼ on a body U is the set of points where \|uⱼ\| tends to infinity. Convergence in measure to u outside U∞ means: for every ε &gt; 0, the volume outside U∞ where \|uⱼ − u\| &gt; ε tends to zero.
 
 **Problem.** Let uⱼ lie in GSBDᵖ(U), the generalized special functions of bounded deformation, on a bounded open body U with p &gt; 1. If crack areas and pth-power integrals of the symmetric strain stay bounded, a subsequence converges in measure outside its divergence set, which has finite perimeter.
 
@@ -574,4 +574,4 @@
 
 **Paper or page:** [Non-local approximation of free-discontinuity problems in linear elasticity and application to stochastic homogenisation](https://arxiv.org/abs/2212.13759v1). It says: “the set U∞ := {x ∈ U : \|uⱼ\| → +∞} has finite perimeter”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.

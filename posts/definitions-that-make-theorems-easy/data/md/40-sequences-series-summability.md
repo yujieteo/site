@@ -27,11 +27,11 @@
 
 **Problem.** If two real series converge and at least one converges absolutely, their Cauchy product converges to the product of their sums. The Cauchy product groups the products aᵢbⱼ by the sum i + j.
 
-**How the definition helps.** Each partial sum of the product weights partial sums of the other series by terms of the absolutely convergent one, so its small absolute tail times a bound on those partial sums controls the late weights (our own). Each early weight multiplies a partial sum that tends to its limit (our own). Without absolute convergence, squaring Σ(−1)ⁿ/√(n+1), from n = 0, gives product terms of size at least one, so the product diverges.
+**How the definition helps.** Each partial sum of the product is a sum of partial sums of the other series, weighted by terms of the absolutely convergent series (our own). The late weights have a small absolute total and the partial sums are bounded, so the late part is small (our own). Each early weight multiplies a partial sum that tends to its limit (our own). Without absolute convergence, squaring Σ(−1)ⁿ/√(n+1), from n = 0, gives product terms of size at least one, so the product diverges.
 
 **Wikipedia:** [Cauchy product](https://en.wikipedia.org/wiki/Cauchy_product). It says: “if both sequences are conditionally convergent, the Cauchy product does not have to converge towards the product of the two series”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cauchy reciprocals work away from zero
 
@@ -47,7 +47,7 @@
 
 **Paper or page:** [Combination Theorem for Cauchy Sequences/Inverse Rule](https://proofwiki.org/wiki/Combination_Theorem_for_Cauchy_Sequences/Inverse_Rule). It says: “is well-defined and a Cauchy sequence.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Condensed terms bound whole blocks
 
@@ -55,15 +55,15 @@
 
 *Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** For a nonincreasing sequence of nonnegative terms aₙ, n ≥ 1, the condensed series Σ 2ᵏa<sub>2ᵏ</sub> replaces the block of indices from 2ᵏ to 2ᵏ⁺¹ − 1 by its length times its first, largest term. Monotonicity puts each block sum between half the next condensed term and its own condensed term.
+**Definition.** Let aₙ, n ≥ 1, be nonincreasing and nonnegative. The condensed series is Σ 2ᵏa<sub>2ᵏ</sub>, summed over k ≥ 0. Its kth term replaces the block of indices from 2ᵏ to 2ᵏ⁺¹ − 1 by the block length times the first, largest term.
 
-**Problem.** The original series converges if and only if the condensed series converges.
+**Problem.** For a nonincreasing sequence of nonnegative terms, the series Σaₙ converges if and only if its condensed series converges.
 
-**How the definition helps.** Summing these two bounds over all blocks and using the comparison test gives convergence in both directions (our own). Without monotonicity the claim fails: our own example has aₙ = 1/n at powers of two and zero elsewhere. The original series is then geometric, but every condensed term equals one.
+**How the definition helps.** Monotonicity puts each block sum between half the next condensed term and its own condensed term. Summing these two bounds over all blocks and using the comparison test gives convergence in both directions (our own). Without monotonicity the claim fails: our own example has aₙ = 1/n at powers of two and zero elsewhere. The original series is then geometric, but every condensed term equals one.
 
 **Wikipedia:** [Cauchy condensation test](https://en.wikipedia.org/wiki/Cauchy_condensation_test). It says: “each run is bounded above by replacing each term by the largest term in that run.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Consecutive blocks turn regrouping into taking a subsequence
 
@@ -79,7 +79,7 @@
 
 **Wikipedia:** [Series (mathematics)](https://en.wikipedia.org/wiki/Series_%28mathematics%29). It says: “a subsequence of the partial sums of the original series”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite exceptions make sequence limits independent of order
 
@@ -95,7 +95,7 @@
 
 **Paper or page:** [Rearrangement of Convergent Sequence Converges to Same Limit](https://proofwiki.org/wiki/Rearrangement_of_Convergent_Sequence_Converges_to_Same_Limit). It says: “Let π : ℕ → ℕ be a permutation.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite sums taken from any indices make comparison immediate
 
@@ -111,7 +111,7 @@
 
 **Paper or page:** [Positive-Term Generalized Sum Converges iff Supremum](https://proofwiki.org/wiki/Positive-Term_Generalized_Sum_Converges_iff_Supremum). It says: “x is the supremum of:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Independent tails prevent false convergence
 
@@ -127,7 +127,7 @@
 
 **nLab:** [doubly infinite series](https://ncatlab.org/nlab/show/doubly+infinite+series). It says: “A doubly infinite series converges if each of its constituent parts (positive and negative), converges; the sum of the series is then, by definition, the sum of the limits of the two series.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Pairwise tail closeness makes one convergent subsequence enough
 
@@ -143,7 +143,7 @@
 
 **Paper or page:** [Convergent Subsequence of Cauchy Sequence/Metric Space](https://proofwiki.org/wiki/Convergent_Subsequence_of_Cauchy_Sequence/Metric_Space). It says: “Let xₙ be a Cauchy sequence in A.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Partial sums turn series convergence into a test of late blocks
 
@@ -159,7 +159,7 @@
 
 **Paper or page:** [Cauchy's Convergence Criterion for Series](https://proofwiki.org/wiki/Cauchy's_Convergence_Criterion_for_Series). It says: “\|aₙ₊₁ + aₙ₊₂ + ⋯ + aₘ\| &lt; ε”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Root tests accept zero terms
 
@@ -169,13 +169,13 @@
 
 **Definition.** The root test looks at the upper limit of ⁿ√\|aₙ\|, the limit of the suprema of its tails. These roots are defined even at zero terms, where the ratios of the ratio test are not.
 
-**Problem.** The series converges absolutely if this upper limit is below one. It diverges if the upper limit is above one. The test gives no answer when the upper limit is one.
+**Problem.** The series Σaₙ converges absolutely if this upper limit is below one, and it diverges if this upper limit is above one. The test gives no answer when the upper limit is one.
 
-**How the definition helps.** Below one, late terms satisfy \|aₙ\| ≤ qⁿ for some q &lt; 1, so they compare with a geometric series; above one, infinitely many terms have size at least one and do not tend to zero (our own). No term is divided by another, so zero terms cause no trouble (our own). For terms 0 at even n and 2⁻ⁿ at odd n, the ratios are undefined infinitely often, but the roots have upper limit 1/2 (our own).
+**How the definition helps.** Below one, late terms satisfy \|aₙ\| ≤ qⁿ for some q &lt; 1, so they compare with a geometric series (our own). Above one, infinitely many terms have size at least one, so the terms do not tend to zero (our own). No term is divided by another, so zero terms cause no trouble (our own). For terms 0 at even n and 2⁻ⁿ at odd n, the ratios are undefined infinitely often, but the roots have upper limit 1/2 (our own).
 
 **Paper or page:** [Nth Root Test](https://proofwiki.org/wiki/Nth_Root_Test). It says: “If this limit is less than one, the series converges absolutely.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tail bounds reveal the largest subsequential limit
 
@@ -191,7 +191,7 @@
 
 **Paper or page:** [Bolzano-Weierstrass Theorem](https://proofwiki.org/wiki/Bolzano-Weierstrass_Theorem). It says: “Every bounded sequence of real numbers has a convergent subsequence.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Two-sided bounds give the same convergence without a ratio limit
 
@@ -207,7 +207,7 @@
 
 **Paper or page:** [Limit Comparison Test](https://proofwiki.org/wiki/Limit_Comparison_Test). It says: “are either both convergent or both divergent.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Viewing a series as its partial sums makes telescoping immediate
 
@@ -223,7 +223,7 @@
 
 **Wikipedia:** [Series (mathematics)](https://en.wikipedia.org/wiki/Series_%28mathematics%29). It says: “Some authors directly identify a series with its sequence of partial sums.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Separate limits remove cutoff dependence
 
@@ -239,7 +239,7 @@
 
 **Wikipedia:** [Improper integral](https://en.wikipedia.org/wiki/Improper_integral). It says: “Here both limits must converge to a finite value for the improper integral to be said to converge.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Symmetric cuts cancel odd integrals
 
@@ -255,7 +255,7 @@
 
 **nLab:** [Cauchy principal value](https://ncatlab.org/nlab/show/Cauchy+principal+value). It says: “is, if it exists, the limit of a sequence of the integrals of the function over subsets in the complement of this point as these integration domains tend to that point symmetrically from all sides.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Convergence of an infinite product excludes the limit zero
 
@@ -291,7 +291,7 @@
 
 **Paper or page:** [Uniformly Convergent Sequence Multiplied with Function](https://proofwiki.org/wiki/Uniformly_Convergent_Sequence_Multiplied_with_Function). It says: “Let g: X → 𝕂 be bounded.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Power series converge locally uniformly
 
@@ -301,7 +301,7 @@
 
 **Definition.** A series converges locally uniformly on an open interval if it converges uniformly on every closed bounded subinterval, each with its own cutoff index (our own).
 
-**Problem.** A real power series converges uniformly on each closed bounded subinterval strictly inside its interval of convergence.
+**Problem.** A real power series converges locally uniformly on its open interval of convergence.
 
 **How the definition helps.** A closed subinterval strictly inside stays within some distance r of the center, with r below the radius of convergence (our own). The series converges absolutely at radius r, so the numbers \|aₙ\|rⁿ bound the terms on the whole subinterval and have a finite sum, which gives uniform convergence (our own). Uniform convergence on the whole open interval can fail: Σxⁿ is not uniformly convergent on (−1, 1), since its terms do not tend uniformly to zero (our own).
 
@@ -309,7 +309,7 @@
 
 **Paper or page:** [Power Series Converges Uniformly within Radius of Convergence](https://proofwiki.org/wiki/Power_Series_Converges_Uniformly_within_Radius_of_Convergence). It says: “Then S is uniformly convergent on D = {x: \|x − ξ\| ≤ ρ}.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Uniform continuity preserves uniform convergence under composition
 
@@ -325,7 +325,7 @@
 
 **Paper or page:** [Uniformly Continuous Function Preserves Uniform Convergence](https://proofwiki.org/wiki/Uniformly_Continuous_Function_Preserves_Uniform_Convergence). It says: “Let gₙ converge to g uniformly on X as n → ∞. Let f: A₁ → A₂ be uniformly continuous on A₁.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Uniform convergence lets the evaluation point move
 
@@ -343,7 +343,7 @@
 
 **Paper or page:** [Uniformly Convergent Sequence Evaluated on Convergent Sequence](https://proofwiki.org/wiki/Uniformly_Convergent_Sequence_Evaluated_on_Convergent_Sequence). It says: “Let ⟨aₙ⟩ be a convergent sequence in K with limit a ∈ K.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Uniform convergence repairs Cauchy's sum theorem
 
@@ -377,7 +377,7 @@
 
 **nLab:** [uniform convergence](https://ncatlab.org/nlab/show/uniform+convergence). It says: “What is uniform about this convergence is that the bound N(ε) is required to work for all x ∈ X (hence uniformly over x).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cesàro averaging gives cycle means
 
@@ -393,7 +393,7 @@
 
 **Wikipedia:** [Cesàro summation](https://en.wikipedia.org/wiki/Ces%C3%A0ro_summation). It says: “This sequence of partial sums does not converge, so the series G is divergent. However, G is Cesàro summable.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Absolute convergence saves Cauchy products
 
@@ -401,15 +401,15 @@
 
 *Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences), 40B05. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The Cauchy product of Σaₙ and Σbₙ, indexed from zero, has Nth partial sum ∑ₖ₌₀ᴺ aₖB<sub>N−k</sub>, the partial sums B<sub>m</sub> of Σbₙ weighted by the terms aₖ (our own). If Σaₙ converges absolutely, meaning ∑\|aₖ\| is finite, these weights have a small total size far out.
+**Definition.** The Cauchy product of Σaₙ and Σbₙ, indexed from zero, is the series with nth term a₀bₙ + a₁bₙ₋₁ + ⋯ + aₙb₀. A series Σaₙ converges absolutely if ∑\|aₙ\| is finite, so its terms have a small total size far out.
 
 **Problem.** If two series converge and one converges absolutely, their Cauchy product converges to the product of their sums.
 
-**How the definition helps.** Subtracting the sum B of Σbₙ, the product partial sum is A<sub>N</sub>·B plus ∑ₖ aₖ(B<sub>N−k</sub> − B), where A<sub>N</sub> is a partial sum of Σaₙ (our own). The differences B<sub>m</sub> − B are bounded and tend to zero, so late weights contribute at most a bound times their small absolute total, and each early weight multiplies a vanishing difference (our own). Squaring the alternating series with magnitudes 1/√(n + 1) gives product terms of size at least one, so absolute convergence of one series cannot be dropped (our own).
+**How the definition helps.** The Nth partial sum of the Cauchy product is ∑ₖ₌₀ᴺ aₖB<sub>N−k</sub>, the partial sums B<sub>m</sub> of Σbₙ weighted by the terms aₖ (our own). Subtracting the sum B of Σbₙ, this is A<sub>N</sub>·B plus ∑ₖ aₖ(B<sub>N−k</sub> − B), where A<sub>N</sub> is a partial sum of Σaₙ (our own). The differences B<sub>m</sub> − B are bounded and tend to zero, so late weights contribute at most a bound times their small absolute total, and each early weight multiplies a vanishing difference (our own). Squaring the alternating series with magnitudes 1/√(n + 1) gives product terms of size at least one, so absolute convergence of one series cannot be dropped (our own).
 
 **Wikipedia:** [Cauchy product](https://en.wikipedia.org/wiki/Cauchy_product). It says: “if both sequences are conditionally convergent, the Cauchy product does not have to converge towards the product of the two series, as the following example shows”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Finite partitions split upper limits
 
@@ -425,7 +425,7 @@
 
 **Paper or page:** [Limit Superior in terms of Partitioning Subsequences](https://proofwiki.org/wiki/Limit_Superior_in_terms_of_Partitioning_Subsequences). It says: “\\ds \\limsup<sub>k \\mathop \\to \\infty</sub> x<sub>k</sub> = \\max<sub>1 \\le j \\le N</sub> \\limsup<sub>k \\mathop \\to \\infty</sub> x\_{\\map {\\phi<sub>j</sub>} k}”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ignoring errors that vanish makes sequence limits preserve arithmetic
 
@@ -433,15 +433,15 @@
 
 *True by definition. Confidence: medium.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Call two bounded sequences equivalent if their termwise difference tends to zero; termwise sums and products of equivalent sequences stay equivalent (our own). A sequence converges to L exactly when it is equivalent to the constant sequence L (our own).
+**Definition.** Two bounded real sequences are equivalent if their termwise difference tends to zero. A sequence converges to L exactly when it is equivalent to the constant sequence L (our own).
 
 **Problem.** The termwise sum and product of convergent real sequences converge to the sum and product of their limits, respectively.
 
-**How the definition helps.** Each convergent sequence can be replaced by its constant limit, so the termwise sum and product are equivalent to the constant sequences L + M and LM (our own). The classes respect products because replacing one factor changes the product by a vanishing error times a bounded factor, which still tends to zero (our own).
+**How the definition helps.** Termwise sums and products of equivalent sequences stay equivalent (our own). So each convergent sequence can be replaced by its constant limit, and the termwise sum and product are equivalent to the constant sequences L + M and LM (our own). Products stay equivalent because replacing one factor changes the product by a vanishing error times a bounded factor, which still tends to zero (our own).
 
 **Paper or page:** [Sum of Convergent Sequences in Topological Vector Space is Convergent](https://proofwiki.org/wiki/Sum_of_Convergent_Sequences_in_Topological_Vector_Space_is_Convergent). It says: “xₙ + yₙ → x + y”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Positive increments justify Stolz averages
 
@@ -449,15 +449,15 @@
 
 *Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For real aₙ and bₙ with bₙ strictly increasing to infinity, the local slope at n is (aₙ₊₁ − aₙ)/(bₙ₊₁ − bₙ). Because every step bₙ₊₁ − bₙ is positive, the slope (a<sub>N</sub> − a<sub>m</sub>)/(b<sub>N</sub> − b<sub>m</sub>) over a long stretch is an average of the local slopes, weighted by these steps.
+**Definition.** For real sequences aₙ and bₙ, with bₙ strictly increasing to infinity, the local slope at n is (aₙ₊₁ − aₙ)/(bₙ₊₁ − bₙ).
 
 **Problem.** If the local slopes converge to a finite limit, then aₙ/bₙ converges to the same limit.
 
-**How the definition helps.** A long-stretch slope is a weighted average of local slopes, so it approaches their limit, and a fixed initial part vanishes after division by bₙ (our own). Without increasing b the claim fails: our own example has aₙ = n, b(2k) = k and b(2k + 1) = (k + 1)² + 1. The local slopes tend to zero, yet a(2k)/b(2k) = 2 for every k ≥ 1.
+**How the definition helps.** Every step bₙ₊₁ − bₙ is positive, so the slope (a<sub>N</sub> − a<sub>m</sub>)/(b<sub>N</sub> − b<sub>m</sub>) over a long stretch is an average of the local slopes, weighted by these steps. So a long-stretch slope approaches the limit of the local slopes, and a fixed initial part vanishes after division by bₙ (our own). Without increasing b the claim fails: our own example has aₙ = n, b(2k) = k and b(2k + 1) = (k + 1)² + 1. The local slopes tend to zero, yet a(2k)/b(2k) = 2 for every k ≥ 1.
 
 **Wikipedia:** [Stolz–Cesàro theorem](https://en.wikipedia.org/wiki/Stolz%E2%80%93Ces%C3%A0ro_theorem). It says: “Since (bₙ) is strictly increasing, bₙ₊₁ − bₙ &gt; 0”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Summable changes in the weights give Dirichlet’s convergence test
 
@@ -465,7 +465,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Weights wₙ on a series have finite total variation if the sizes of their steps \|wₙ₊₁ − wₙ\| have a finite sum. Summation by parts moves the steps onto the weights, so they meet only partial sums of the series.
+**Definition.** Weights wₙ turn a series Σaₙ into the weighted series Σwₙaₙ. The weights have finite total variation if the sizes of their steps \|wₙ₊₁ − wₙ\| have a finite sum.
 
 **Problem.** Suppose a series has bounded partial sums and its weights have finite total variation. The weighted series converges if either the weights tend to zero or the original series converges.
 
@@ -491,7 +491,7 @@
 
 **Wikipedia:** [Ratio test](https://en.wikipedia.org/wiki/Ratio_test). It says: “cases where the limit L fails to exist, if limit superior and limit inferior are used.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Taking closed tails makes the set of subsequential limits closed
 
@@ -525,7 +525,7 @@
 
 **Wikipedia:** [Improper integral](https://en.wikipedia.org/wiki/Improper_integral). It says: “unconditional convergence turns out to be equivalent to absolute convergence.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cauchy tails make Dirichlet’s test a bound on one interval
 
@@ -541,7 +541,7 @@
 
 **Wikipedia:** [Dirichlet's test](https://en.wikipedia.org/wiki/Dirichlet%27s_test). It says: “An analogous statement for convergence of improper integrals is proven using integration by parts.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Improper integrals as suprema of partial areas make comparison immediate
 
@@ -557,7 +557,7 @@
 
 **Paper or page:** [Comparison Test for Improper Integral](https://proofwiki.org/wiki/Comparison_Test_for_Improper_Integral). It says: “If the improper integral of φ over I exists, then so does that of f.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Uniformly small tails let limits pass through improper integrals
 
@@ -573,7 +573,7 @@
 
 **Wikipedia:** [Riemann integral](https://en.wikipedia.org/wiki/Riemann_integral). It says: “The sequence (fₙ) converges uniformly to the zero function”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Alternating gaps make continued fractions converge
 
@@ -581,15 +581,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 40A15 (Convergence and divergence of continued fractions). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For a simple continued fraction with integer digit a₀ and digits aⱼ ≥ 1 after it, the kth convergent pₖ/qₖ is the first column of the product of the matrices with rows (aⱼ, 1) and (1, 0), for j = 0 to k. Each matrix has determinant −1, so pₖqₖ₋₁ − pₖ₋₁qₖ = (−1)ᵏ⁺¹.
+**Definition.** A simple continued fraction has an integer digit a₀ and positive integer digits a₁, a₂, …. Its kth convergent pₖ/qₖ is the value of the finite truncation a₀ + 1/(a₁ + 1/(⋯ + 1/aₖ)). The numbers pₖ and qₖ form the first column of the product of the matrices with rows (aⱼ, 1) and (1, 0), for j = 0 to k.
 
-**Problem.** Every infinite simple continued fraction with positive integer digits after the first has convergent finite truncations.
+**Problem.** The convergents of every infinite simple continued fraction converge to a real number.
 
-**How the definition helps.** Dividing the determinant identity by qₖqₖ₋₁ shows that consecutive convergents differ by (−1)ᵏ⁺¹/(qₖqₖ₋₁), with alternating sign (our own). Positive digits in qₖ = aₖqₖ₋₁ + qₖ₋₂ make the denominators grow without bound (our own). The convergents are then partial sums of an alternating series whose terms decrease to zero, so they converge.
+**How the definition helps.** Each matrix has determinant −1, so pₖqₖ₋₁ − pₖ₋₁qₖ = (−1)ᵏ⁺¹. Dividing this identity by qₖqₖ₋₁ shows that consecutive convergents differ by (−1)ᵏ⁺¹/(qₖqₖ₋₁), with alternating sign (our own). Positive digits in qₖ = aₖqₖ₋₁ + qₖ₋₂ make the denominators grow without bound (our own). The convergents are then partial sums of an alternating series whose terms decrease to zero, so they converge.
 
 **Paper or page:** [Difference between Adjacent Convergents of Simple Continued Fraction](https://proofwiki.org/wiki/Difference_between_Adjacent_Convergents_of_Simple_Continued_Fraction). It says: “Cₖ − Cₖ₋₁ = pₖ/qₖ − pₖ₋₁/qₖ₋₁ = (−1)ᵏ⁺¹/(qₖ qₖ₋₁)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Summable increments keep products nonzero
 
@@ -599,13 +599,13 @@
 
 **Definition.** A real product of factors 1 + tₙ converges absolutely when ∑\|tₙ\| is finite, so the logarithms of its late factors have a finite sum.
 
-**Problem.** If the absolute increments are summable and each factor is nonzero, the real partial products tend to a nonzero limit.
+**Problem.** If a real product of factors 1 + tₙ converges absolutely and each factor is nonzero, its partial products tend to a nonzero limit.
 
 **How the definition helps.** Once \|tₙ\| &lt; 1/2, \|log(1 + tₙ)\| ≤ 2\|tₙ\|, so the logarithms of the tail factors have a convergent sum (our own). Exponentiating gives a positive tail limit, and the finite product of the earlier nonzero factors is nonzero (our own). The factors 1 − 1/n for n ≥ 2 tend to one, yet their product up to N is 1/N, which tends to zero (our own).
 
 **Paper or page:** [Absolutely Convergent Product Does not Diverge to Zero](https://proofwiki.org/wiki/Absolutely_Convergent_Product_Does_not_Diverge_to_Zero). It says: “Then it is not divergent to 0.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Summable increments prevent spurious zeros
 
@@ -613,15 +613,15 @@
 
 *Rules out counterexamples.* MSC 40A20 (Convergence and divergence of infinite products), 40A30. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Let fₙ be continuous complex functions on a compact metric space such that ∑\|fₙ\| converges uniformly, so one cutoff makes the tail of magnitudes small at every point.
+**Definition.** A product of factors 1 + fₙ has uniformly summable increments if ∑\|fₙ\| converges uniformly. Here the fₙ are continuous complex functions on a compact metric space, and one cutoff makes the tail of magnitudes small at every point.
 
-**Problem.** Under this condition, the product of the factors 1 + fₙ vanishes exactly where at least one factor vanishes.
+**Problem.** If a product of factors 1 + fₙ has uniformly summable increments, it vanishes exactly where at least one factor vanishes.
 
 **How the definition helps.** Uniform convergence makes \|fₙ\| &lt; 1/2 everywhere for all late n, and there \|log(1 + fₙ)\| ≤ 2\|fₙ\| (our own). The logarithms then sum uniformly, so the tail product is an exponential and never zero, leaving only finitely many factors that can vanish (our own). Constant factors exp(−1/n) are never zero, yet their product is zero.
 
 **Paper or page:** [Uniform Absolute Convergence of Infinite Product of Complex Functions](https://proofwiki.org/wiki/Uniform_Absolute_Convergence_of_Infinite_Product_of_Complex_Functions). It says: “there exists n₀ ∈ ℕ such that ∏ from n = n₀ to ∞ (1 + fₙ(x)) has no zeroes.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Geometric errors make Aitken exact
 
@@ -637,7 +637,7 @@
 
 **Wikipedia:** [Aitken's delta-squared process](https://en.wikipedia.org/wiki/Aitken%27s_delta-squared_process). It says: “aₙ = xₙ − (Δxₙ)²/Δ²xₙ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Regular, linear, stable summation methods must give geometric series the value c/(1−r)
 
@@ -653,7 +653,7 @@
 
 **Wikipedia:** [Divergent series](https://en.wikipedia.org/wiki/Divergent_series). It says: “Taking regularity, linearity and stability as axioms, it is possible to sum many divergent series by elementary algebraic manipulations. This partly explains why many different summation methods give the same answer for certain series.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Stable linear summation methods cannot give 1+2+3+⋯ a value
 
@@ -705,7 +705,7 @@
 
 **Paper or page:** [Abel's Test for Uniform Convergence](https://proofwiki.org/wiki/Abel's_Test_for_Uniform_Convergence). It says: “∑ \|aₙ(z) − aₙ₊₁(z)\| is convergent with a sum which is bounded in K”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Compact tests capture local uniform convergence on open intervals
 
@@ -721,7 +721,7 @@
 
 **Paper or page:** [Local Uniform Convergence Implies Compact Convergence](https://proofwiki.org/wiki/Local_Uniform_Convergence_Implies_Compact_Convergence). It says: “Let fₙ converge locally uniformly to f : X → M. Then fₙ converges compactly to f.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Compactness gives Dini’s theorem one common index
 
@@ -739,7 +739,7 @@
 
 **Paper or page:** [Dini's Theorem](https://proofwiki.org/wiki/Dini's_Theorem). It says: “Let fₙ converge pointwise to a continuous function f.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Equicontinuity upgrades convergence on a dense set to uniform convergence
 
@@ -757,7 +757,7 @@
 
 **Wikipedia:** [Arzelà–Ascoli theorem](https://en.wikipedia.org/wiki/Arzel%C3%A0%E2%80%93Ascoli_theorem). It says: “There exists an integer K such that each open interval Uⱼ, 1 ≤ j ≤ J, contains a rational xₖ with 1 ≤ k ≤ K.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Stieltjes weights give uniform limits an integral bound
 
@@ -793,7 +793,7 @@
 
 **Paper or page:** [Weierstrass M-Test](https://proofwiki.org/wiki/Weierstrass_M-Test). It says: “Then ∑ from i = 1 to ∞ fᵢ converges uniformly on D.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Uniform convergence on a dense set extends across the domain
 
@@ -801,15 +801,15 @@
 
 *True by definition.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A sequence of functions is uniformly Cauchy if, for each ε &gt; 0, there is a cutoff after which any two functions satisfy \|fₙ(x) − fₘ(x)\| ≤ ε at every x. For continuous functions, this closed inequality passes from a dense set to every point, because each point is a limit of points of that set.
+**Definition.** A sequence of functions is uniformly Cauchy if each ε &gt; 0 has a cutoff index. After the cutoff, any two functions satisfy \|fₙ(x) − fₘ(x)\| ≤ ε at every x.
 
 **Problem.** If continuous real functions on a metric space converge uniformly on a dense subset, they converge uniformly on the whole space.
 
-**How the definition helps.** Continuity extends the uniform Cauchy bound from the dense set to every point (our own). Completeness of ℝ then turns the uniform Cauchy bound into uniform convergence. The criterion needs no limit function outside the dense set.
+**How the definition helps.** Uniform convergence on the dense set makes the functions uniformly Cauchy there. The closed inequality \|fₙ(x) − fₘ(x)\| ≤ ε passes by continuity from the dense set to every point, because each point is a limit of points of that set (our own). Completeness of ℝ then turns the uniform Cauchy bound into uniform convergence. The criterion needs no limit function outside the dense set.
 
 **Paper or page:** [Uniformly Convergent Sequence on Dense Subset](https://proofwiki.org/wiki/Uniformly_Convergent_Sequence_on_Dense_Subset). It says: “Let V be a Banach space.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Uniformly convergent sequences of continuous functions are equicontinuous
 
@@ -827,7 +827,7 @@
 
 **Paper or page:** [Uniformly Convergent Sequence of Continuous Functions is Pointwise Equicontinuous](https://proofwiki.org/wiki/Uniformly_Convergent_Sequence_of_Continuous_Functions_is_Pointwise_Equicontinuous). It says: “Then ⟨fₙ⟩ is pointwise equicontinuous.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Positive rows preserve sequence limits
 
@@ -843,7 +843,7 @@
 
 **Wikipedia:** [Silverman–Toeplitz theorem](https://en.wikipedia.org/wiki/Silverman%E2%80%93Toeplitz_theorem). It says: “A regular matrix summability method is a linear sequence transformation that preserves the limits of convergent sequences.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cesàro sums give Abel sums
 
@@ -859,7 +859,7 @@
 
 **Wikipedia:** [Divergent series](https://en.wikipedia.org/wiki/Divergent_series). It says: “Abel summation is interesting in part because it is consistent with but more powerful than Cesàro summation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Small terms let Abel recover convergence
 
@@ -867,11 +867,11 @@
 
 *Rules out counterexamples.* MSC 40E05 (Tauberian theorems). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The Abel sum of ∑aₙ is the limit of ∑aₙrⁿ as r increases to one. At r = 1 − 1/n, the damping removes at most the fraction k/n of each term aₖ with k ≤ n. This loss is small when k aₖ → 0.
+**Definition.** The Abel sum of ∑aₙ is the limit of ∑aₙrⁿ as r increases to one.
 
 **Problem.** A series with an Abel sum and n a(n) tending to zero converges ordinarily to its Abel sum.
 
-**How the definition helps.** At r = 1 − 1/n, the gap between sₙ and the damped sum is at most the mean of \|k aₖ\| for k ≤ n plus the largest \|k aₖ\| for k &gt; n (our own). Both tend to zero, so sₙ tends to the Abel sum. Without the condition, 1 − 1 + 1 − ⋯ has Abel sum ½ but diverges (our own).
+**How the definition helps.** At r = 1 − 1/n, the damping removes at most the fraction k/n of each term aₖ with k ≤ n. So the gap between the partial sum sₙ and the damped sum is at most the mean of \|k aₖ\| for k ≤ n plus the largest \|k aₖ\| for k &gt; n (our own). Both tend to zero, so sₙ tends to the Abel sum. Without the condition, 1 − 1 + 1 − ⋯ has Abel sum ½ but diverges (our own).
 
 **Wikipedia:** [Abelian and Tauberian theorems](https://en.wikipedia.org/wiki/Abelian_and_Tauberian_theorems). It says: “if the Abel sum of a series exists and the coefficients are sufficiently small (o(1/n)) then the series converges to the Abel sum.”
 
@@ -885,11 +885,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods), 42A24. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The nth Cesàro mean σₙ of a series is the average (s₀ + ⋯ + sₙ)/(n + 1) of its first n + 1 partial sums. For a Fourier series, σₙ is convolution of f with the Fejér kernel, which is nonnegative with mean one (our own).
+**Definition.** The nth Cesàro mean σₙ of a series is the average (s₀ + ⋯ + sₙ)/(n + 1) of its first n + 1 partial sums.
 
 **Problem.** Fejér's theorem: the Cesàro means of the Fourier series of a continuous 2π-periodic function converge to it uniformly.
 
-**How the definition helps.** A nonnegative kernel with mean one makes σₙ(f, x) an average of values of f, and the kernel's mass concentrates near zero (our own). Uniform continuity of f then gives uniform convergence. The plain partial sums lack this positivity, and some continuous functions have Fourier series that diverge at a point.
+**How the definition helps.** For a Fourier series, σₙ is the convolution of f with the Fejér kernel, which is nonnegative with mean one (our own). So σₙ(f, x) is an average of values of f, and the kernel's mass concentrates near zero (our own). Uniform continuity of f then gives uniform convergence. The plain partial sums lack this positivity, and some continuous functions have Fourier series that diverge at a point.
 
 **Wikipedia:** [Fejér's theorem](https://en.wikipedia.org/wiki/Fej%C3%A9r%27s_theorem), [Convergence of Fourier series](https://en.wikipedia.org/wiki/Convergence_of_Fourier_series). It says: “Sadly however, the theorem does not work in a general sense when we replace the sequence σₙ(f,x) with sₙ(f,x). This is because there exist functions whose Fourier series fails to converge at some point.”
 
@@ -903,15 +903,15 @@
 
 *True by definition.* MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The Euler sum of ∑(−1)ⁿaₙ is ∑(−1)ⁿ(Δⁿa)₀/2ⁿ⁺¹, built from forward differences (Δa)ₖ = aₖ₊₁ − aₖ. Each difference lowers the degree of a polynomial sequence by one, so for degree d every difference after the dth is zero.
+**Definition.** The Euler sum of ∑(−1)ⁿaₙ is ∑(−1)ⁿ(Δⁿa)₀/2ⁿ⁺¹. Here Δ is the forward difference (Δa)ₖ = aₖ₊₁ − aₖ, and Δⁿ applies it n times.
 
-**Problem.** The Euler sum of an alternating polynomial sequence of degree d uses only the first d + 1 differences.
+**Problem.** If aₙ is a polynomial in n of degree d, the Euler sum of ∑(−1)ⁿaₙ is a finite sum that uses only the differences Δ⁰a through Δᵈa.
 
-**How the definition helps.** The differences numbered above d vanish, so the Euler sum is a finite sum of d + 1 terms (our own). The ordinary partial sums can oscillate, even for the constant sequence 1 (our own). The Euler transformation theorem shows that the Euler sum equals the ordinary sum when the series converges (our own).
+**How the definition helps.** Each forward difference lowers the degree of a polynomial sequence by one, so every difference of order above d is zero. The Euler sum is therefore a finite sum of d + 1 terms (our own). The ordinary partial sums can oscillate, even for the constant sequence 1 (our own). The Euler transformation theorem shows that the Euler sum equals the ordinary sum when the series converges (our own).
 
 **Wikipedia:** [Euler summation](https://en.wikipedia.org/wiki/Euler_summation). It says: “the inner sum would be zero for i &gt; k, so in this case Euler summation reduces an infinite series to a finite sum.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Abel sums multiply under Cauchy products
 
@@ -919,7 +919,7 @@
 
 *True by definition. Confidence: medium.* MSC 40G10 (Abel, Borel and power series methods), 40B05. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A series ∑aₙ has Abel sum L if its damped series ∑aₙrⁿ converges for 0 ≤ r &lt; 1 and tends to L as r increases to one. Damping turns the Cauchy product, with nth term ∑ₖ₌₀ⁿ aₖbₙ₋ₖ, into a product of two absolutely convergent power series (our own).
+**Definition.** A series ∑aₙ has Abel sum L if its damped series ∑aₙrⁿ converges for 0 ≤ r &lt; 1 and tends to L as r increases to one. The Cauchy product of ∑aₙ and ∑bₙ is the series with nth term ∑ₖ₌₀ⁿ aₖbₙ₋ₖ.
 
 **Problem.** The Cauchy product of two Abel-summable series is Abel-summable to the product of their Abel sums.
 
@@ -927,7 +927,7 @@
 
 **Paper or page:** [Abel's Limit Theorem](https://proofwiki.org/wiki/Abel's_Limit_Theorem). It says: “limₓ→₁⁻ (∑ from k = 0 to ∞ aₖxᵏ) = ∑ from k = 0 to ∞ aₖ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Borel summation handles alternating factorials
 
@@ -943,7 +943,7 @@
 
 **Wikipedia:** [Borel summation](https://en.wikipedia.org/wiki/Borel_summation). It says: “so the original divergent series is Borel summable for all such z.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Geometric weights make Abel summation regular
 
@@ -951,15 +951,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 40G10 (Abel, Borel and power series methods). arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The Abel sum is the limit of ∑aₙrⁿ as r increases to one, where 0 &lt; r &lt; 1. Summation by parts writes this as ∑(1 − r)rⁿsₙ, an average of the partial sums sₙ with positive weights summing to one (our own). Each fixed weight tends to zero (our own).
+**Definition.** A series ∑aₙ has Abel sum L if ∑aₙrⁿ converges for 0 &lt; r &lt; 1 and tends to L as r increases to one.
 
 **Problem.** If a real or complex series converges ordinarily, it has the same Abel sum.
 
-**How the definition helps.** An average that forgets every fixed initial block of a convergent sequence tends to its limit (our own). Given ε, the partial sums after some index N lie within ε of the ordinary sum, and the first N weights tend to zero (our own).
+**How the definition helps.** Summation by parts writes ∑aₙrⁿ as ∑(1 − r)rⁿsₙ, an average of the partial sums sₙ with positive weights that sum to one (our own). Each fixed weight tends to zero as r increases to one (our own). Given ε, the partial sums after some index N lie within ε of the ordinary sum, and the first N weights tend to zero (our own). So the average tends to the ordinary sum.
 
 **Wikipedia:** [Abel's theorem](https://en.wikipedia.org/wiki/Abel%27s_theorem). It says: “Then substituting aₖ = sₖ − sₖ₋₁ and performing a simple manipulation of the series (summation by parts) results in”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Absolute summability forces countable support
 
@@ -967,15 +967,15 @@
 
 *True by definition.* MSC 40J05 (Summability in abstract structures), 40A05. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A family (xᵢ) is absolutely summable if the sums of \|xᵢ\| over finite sets of indices have a common upper bound M. Then, for each ε &gt; 0, at most M/ε indices have \|xᵢ\| ≥ ε (our own).
+**Definition.** A family (xᵢ) of real numbers is absolutely summable if the sums of \|xᵢ\| over finite sets of indices have a common upper bound M.
 
 **Problem.** An absolutely summable family of real numbers has at most countably many nonzero terms.
 
-**How the definition helps.** The nonzero terms are the union over n of the finite sets where \|xᵢ\| ≥ 1/n, so they are countable (our own). The definition needs no ordering of the indices.
+**How the definition helps.** For each ε &gt; 0, at most M/ε indices have \|xᵢ\| ≥ ε, because the finite sums of \|xᵢ\| stay at most M (our own). The nonzero terms are the union over n of the finite sets where \|xᵢ\| ≥ 1/n, so they are countable (our own). The definition needs no ordering of the indices.
 
 **Wikipedia:** [Absolute convergence](https://en.wikipedia.org/wiki/Absolute_convergence). It says: “the sum of f over X is absolutely convergent, then f takes non-zero values on a set that is at most countable”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unconditional convergence survives taking subseries
 
@@ -983,15 +983,15 @@
 
 *True by definition.* MSC 40J05 (Summability in abstract structures), 40A05. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A series ∑xₙ in a normed space satisfies the unordered Cauchy condition if, for each ε &gt; 0, some finite index set F has this property. Every finite sum of terms with indices outside F has norm below ε.
+**Definition.** A series ∑xₙ in a normed space is unconditionally convergent if it converges under every rearrangement. It satisfies the unordered Cauchy condition if, for each ε &gt; 0, some finite index set F has this property. Every finite sum of terms with indices outside F has norm below ε.
 
-**Problem.** In a complete normed space, every subseries of an unconditionally convergent series converges under every rearrangement.
+**Problem.** In a complete normed space, every subseries of an unconditionally convergent series is unconditionally convergent.
 
 **How the definition helps.** A finite sum from a subseries with indices outside F is also such a sum for the original series, so every subseries satisfies the condition (our own). In a complete space the condition is equivalent to convergence under every rearrangement (our own).
 
 **Paper or page:** [Infinite Subseries of Unconditionally Convergent Series is Unconditionally Convergent](https://proofwiki.org/wiki/Infinite_Subseries_of_Unconditionally_Convergent_Series_is_Unconditionally_Convergent). It says: “∑ over n ∈ A xₙ = ∑ from n = 1 to ∞ χ<sub>A</sub>(n)xₙ is unconditionally convergent”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unordered sums over index sets split over disjoint pieces
 
@@ -999,11 +999,11 @@
 
 *True by definition.* MSC 40A05 (Convergence and divergence of series and sequences), 54A20, 54H15. arXiv math.CA, math.GN. Level 3: graduate.
 
-**Definition.** A generalized sum over an index set K is the limit of the sums over nonempty finite subsets of K, directed by inclusion. A finite subset of a disjoint union I∪J is a finite subset of I together with one of J, so its sum splits in two.
+**Definition.** Let (gₖ) be a family in a commutative topological semigroup G, indexed by a set K. Its generalized sum is the limit of the sums over nonempty finite subsets F of K, as F grows under inclusion. So each neighborhood of the limit contains the sum over every finite F that contains some fixed finite set.
 
-**Problem.** Let G be a Hausdorff commutative topological semigroup, and let disjoint index sets I and J have generalized sums in G. Take both sets nonempty unless G has an additive identity. The generalized sum over I∪J then equals the sum of those two limits.
+**Problem.** Let G be a Hausdorff commutative topological semigroup. If a family in G has generalized sums over disjoint nonempty index sets I and J, then its generalized sum over I∪J is the sum of those two.
 
-**How the definition helps.** Take finite subsets of I∪J that contain prescribed nonempty finite subsets of I and of J; both parts then lie in chosen neighborhoods of their limits (our own). Continuity of addition puts the total near the sum of the limits, and the Hausdorff property makes the limit unique. When I or J is empty, its part contributes the additive identity.
+**How the definition helps.** A finite subset of the disjoint union I∪J is a finite subset of I together with one of J, so its sum splits in two. For finite subsets of I∪J that contain suitable nonempty finite subsets of I and of J, both parts lie in chosen neighborhoods of their limits (our own). Continuity of addition puts the total near the sum of the limits, and the Hausdorff property makes the limit unique.
 
 **Paper or page:** [Generalized Sum over Union of Disjoint Index Sets](https://proofwiki.org/wiki/Generalized_Sum_over_Union_of_Disjoint_Index_Sets). It says: “the generalized sum ∑ₖ gₖ converges and: ∑ₖ gₖ = (∑ᵢ gᵢ) + (∑ⱼ gⱼ)”
 
@@ -1017,9 +1017,9 @@
 
 *Rules out counterexamples.* MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods). arXiv math.CA. Level 3: graduate.
 
-**Definition.** Given positive weights p₀, p₁, … with totals Pₙ = p₀ + ⋯ + pₙ, the nth Nørlund mean is (pₙs₀ + pₙ₋₁s₁ + ⋯ + p₀sₙ)/Pₙ. The oldest partial sum s₀ gets the share pₙ/Pₙ.
+**Definition.** Take positive weights p₀, p₁, … with totals Pₙ = p₀ + ⋯ + pₙ. The nth Nørlund mean of a sequence s₀, s₁, … is (pₙs₀ + pₙ₋₁s₁ + ⋯ + p₀sₙ)/Pₙ. The oldest term s₀ gets the share pₙ/Pₙ.
 
-**Problem.** The Nørlund means preserve every ordinary limit exactly when pₙ/Pₙ tends to zero.
+**Problem.** The Nørlund means of every convergent sequence converge to the same limit exactly when pₙ/Pₙ tends to zero.
 
 **How the definition helps.** The sequence 1, 0, 0, … has mean pₙ/Pₙ, so the condition is necessary. Conversely, a fixed sₖ has share pₙ₋ₖ/Pₙ ≤ pₙ₋ₖ/Pₙ₋ₖ, which tends to zero, and a positive average that forgets each fixed term preserves limits (our own). Doubling weights pₙ = 2ⁿ fail, since s₀ keeps a share near ½.
 
@@ -1027,7 +1027,7 @@
 
 **Paper or page:** [Approximation by Nörlund means with respect to Vilenkin system in Lebesgue spaces](https://arxiv.org/abs/2312.00810). It says: “Nörlund means generated by non-decreasing sequence {qₖ: k ∈ ℕ} satisfying regularity condition”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Borel agreement needs endpoint decay
 
@@ -1035,15 +1035,15 @@
 
 *Rules out counterexamples.* MSC 40G10 (Abel, Borel and power series methods). arXiv math.CA. Level 3: graduate.
 
-**Definition.** Assume B(t) = ∑aₙtⁿ/n! is entire. The integral Borel sum is ∫₀∞ exp(−t)B(t) dt, and the weak Borel sum is the limit as T → ∞ of exp(−T)∑sₙTⁿ/n!, with sₙ the partial sums. At each T the weak average equals ∫₀ᵀ exp(−t)B(t) dt plus exp(−T)B(T) (our own).
+**Definition.** Let B(t) = ∑aₙtⁿ/n! be entire, and let sₙ be the partial sums of ∑aₙ. The integral Borel sum of ∑aₙ is ∫₀∞ exp(−t)B(t) dt. The weak Borel sum is the limit as T → ∞ of the weak average exp(−T)∑sₙTⁿ/n!.
 
 **Problem.** Assume the integral Borel sum exists. The weak Borel sum exists exactly when exp(−t)B(t) tends to zero, and then both sums agree.
 
-**How the definition helps.** Since the integral converges, the weak sum exists exactly when exp(−T)B(T) has a limit (our own). That limit must be zero, because exp(−t)B(t) has a convergent improper integral. B(t) = exp(t)sin(t²) shows that the endpoint term can oscillate while the integral converges.
+**How the definition helps.** At each T the weak average equals ∫₀ᵀ exp(−t)B(t) dt plus the endpoint term exp(−T)B(T) (our own). Since the integral converges, the weak sum exists exactly when exp(−T)B(T) has a limit (our own). That limit must be zero, because exp(−t)B(t) has a convergent improper integral. B(t) = exp(t)sin(t²) shows that the endpoint term can oscillate while the integral converges.
 
 **Wikipedia:** [Borel summation](https://en.wikipedia.org/wiki/Borel_summation). It says: “Any series A(z) that is weak Borel summable at z ∈ ℂ is also Borel summable at z.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Poisson averages preserve ordinary sums
 
@@ -1059,7 +1059,7 @@
 
 **Wikipedia:** [Borel summation](https://en.wikipedia.org/wiki/Borel_summation). It says: “A weak form of Borel's summation method defines the Borel sum of A to be”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Banach limits average periodic sequences
 
@@ -1075,7 +1075,7 @@
 
 **Wikipedia:** [Banach limit](https://en.wikipedia.org/wiki/Banach_limit). It says: “In other words, a Banach limit extends the usual limits, is linear, shift-invariant and positive.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Moving averages detect almost convergence
 
@@ -1103,7 +1103,7 @@
 
 **Definition.** An ideal on ℕ is a family of index sets that contains every finite set but not ℕ, and is closed under subsets and finite unions. A sequence converges to L along an ideal I if each exceptional set {n : \|xₙ − L\| ≥ ε} lies in I. The summable ideal holds the sets A with finite harmonic sum ∑ over n ∈ A of 1/n.
 
-**Problem.** For an ideal I on ℕ, n aₙ → 0 along I for every convergent series ∑aₙ of positive terms exactly when I contains the summable ideal. This removes the monotonicity hypothesis of Olivier's theorem.
+**Problem.** For an ideal I on ℕ, n aₙ → 0 along I for every convergent series ∑aₙ of positive terms exactly when I contains the summable ideal. Olivier's theorem gives ordinary convergence n aₙ → 0 only under the extra hypothesis that the terms decrease.
 
 **How the definition helps.** On the set where n aₙ ≥ ε we have 1/n ≤ aₙ/ε, so its harmonic sum is at most (∑aₙ)/ε (our own). Conversely, for A with finite harmonic sum, put aₙ = 1/n on A and aₙ = 1/(2n²) elsewhere. Then {n : n aₙ ≥ 1} = A, so convergence along I forces A ∈ I.
 
@@ -1119,7 +1119,7 @@
 
 *True by definition. Confidence: low.* MSC 40A35 (Ideal and statistical convergence), 54A20. arXiv math.GN. Level 4: research.
 
-**Definition.** A sequence converges to x along an ideal I on ℕ if, for each neighborhood U of x, the exceptional set {n : xₙ ∉ U} lies in I. For a set M ∉ I, the restricted ideal on M consists of the subsets of M that lie in I. The subsequence on M keeps its original indices, so its exceptional sets are the original ones intersected with M.
+**Definition.** An ideal I on ℕ is a family of index sets that is closed under subsets and finite unions. A sequence converges to x along I if, for each neighborhood U of x, the exceptional set {n : xₙ ∉ U} lies in I. For a set M ∉ I, the restricted ideal on M consists of the subsets of M that lie in I.
 
 **Problem.** Let a sequence converge to x along an ideal I, and let M be a set of indices not in I. Then the subsequence on M, with its original indices, converges to x along the restricted ideal on M.
 

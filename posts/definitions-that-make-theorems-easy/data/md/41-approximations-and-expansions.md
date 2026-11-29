@@ -12,7 +12,7 @@
 
 **Paper or page:** [Lagrange Interpolation Formula/Formulation 1](https://proofwiki.org/wiki/Lagrange_Interpolation_Formula/Formulation_1). It says: “Then there exists a unique polynomial P ∈ ℝ\[X\] of degree at most n such that: P(xᵢ) = aᵢ for all i ∈ {0, 1, …, n}”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Rational polynomials give a countable dense set of approximants
 
@@ -28,7 +28,7 @@
 
 **Wikipedia:** [Stone–Weierstrass theorem](https://en.wikipedia.org/wiki/Stone%E2%80%93Weierstrass_theorem). It says: “each polynomial function can be uniformly approximated by one with rational coefficients”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bernstein averages do not amplify uniform error
 
@@ -44,7 +44,7 @@
 
 **Wikipedia:** [Bernstein polynomial](https://en.wikipedia.org/wiki/Bernstein_polynomial). It says: “The Bernstein basis polynomials of degree n form a partition of unity”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Relative error lets asymptotic equivalents multiply and divide
 
@@ -60,7 +60,7 @@
 
 **Wikipedia:** [Asymptotic analysis](https://en.wikipedia.org/wiki/Asymptotic_analysis). It says: “asymptotically equivalent functions to be freely exchanged in many algebraic expressions”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Uniform little o lets a growing sum preserve a small error
 
@@ -76,7 +76,7 @@
 
 **nLab:** [uniform convergence](https://ncatlab.org/nlab/show/uniform+convergence). It says: “the bound N(ε) is required to work for all x ∈ X”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Unit-interval errors give a bound for the harmonic remainder
 
@@ -84,15 +84,15 @@
 
 *True by definition.* MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 40A25. arXiv math.CA. Level 1: early undergraduate.
 
-**Definition.** Let e(k) = 1/k − log((k + 1)/k), the amount by which the rectangle of height 1/k over \[k, k + 1\] exceeds the area under 1/x there. Define γ as the sum of all e(k); since 1/x decreases, each e(k) lies strictly between 0 and 1/k − 1/(k + 1).
+**Definition.** Euler's constant γ is the sum over k ≥ 1 of the excess e(k) = 1/k − log((k + 1)/k). Here e(k) is the area by which the rectangle of height 1/k over \[k, k + 1\] exceeds the area under 1/x.
 
 **Problem.** For the nth harmonic number Hₙ = 1 + ½ + ⋯ + 1/n, the difference Hₙ−log n−γ lies strictly between 0 and 1/n.
 
-**How the definition helps.** The tail sum of e(k) for k ≥ n equals 1/n − (Hₙ − log n − γ) (our own). Each tail term is positive and the upper bounds telescope to 1/n, so the tail lies strictly between 0 and 1/n.
+**How the definition helps.** Since 1/x decreases, each e(k) lies strictly between 0 and 1/k − 1/(k + 1) (our own). The tail sum of e(k) for k ≥ n equals 1/n − (Hₙ − log n − γ) (our own). Each tail term is positive and the upper bounds telescope to 1/n, so the tail lies strictly between 0 and 1/n.
 
 **Paper or page:** [Harmonic Number is Greater than Logarithm plus Gamma](https://proofwiki.org/wiki/Harmonic_Number_is_Greater_than_Logarithm_plus_Gamma). It says: “Hₙ &gt; ln n + γ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Chebyshev grids nest under refinement
 
@@ -100,15 +100,15 @@
 
 *True by definition.* MSC 41A05 (Interpolation in approximation theory), 65D05. arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** The Chebyshev grid with n + 1 points takes xₖ = cos(kπ/n) for k = 0, …, n, the cosines of equally spaced angles from 0 to π. Doubling n halves the angle spacing, so each old angle kπ/n reappears as 2kπ/(2n) (our own).
+**Definition.** The Chebyshev grid with n + 1 points takes xₖ = cos(kπ/n) for k = 0, …, n, the cosines of equally spaced angles from 0 to π.
 
 **Problem.** For n ≥ 1, the n + 1 Chebyshev grid points all occur in the refined grid with 2n + 1 points.
 
-**How the definition helps.** Each old point cos(kπ/n) equals the refined point with index 2k, so the old grid lies inside the new one (our own).
+**How the definition helps.** Doubling n halves the angle spacing, so each old angle kπ/n reappears as 2kπ/(2n) (our own). So each old point cos(kπ/n) equals the refined point with index 2k, and the old grid lies inside the new one (our own).
 
 **Wikipedia:** [Chebyshev nodes](https://en.wikipedia.org/wiki/Chebyshev_nodes). It says: “xₖ = cos(kπ/n), k = 0, …, n.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Hermite–Genocchi integral makes divided differences continuous at repeated nodes
 
@@ -124,7 +124,7 @@
 
 **Wikipedia:** [Divided differences](https://en.wikipedia.org/wiki/Divided_differences). It says: “the divided difference can be expressed as an integral over a n-simplex Δₙ:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Binomial averages give uniform polynomial approximation
 
@@ -132,11 +132,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 41A10 (Approximation by polynomials), 41A36. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** The Bernstein polynomial of f at x in \[0, 1\] is the expected value of f(K/n), where K counts successes in n independent trials with success probability x. The sample point K/n has variance x(1 − x)/n ≤ 1/(4n), so it concentrates near x as n grows.
+**Definition.** The nth Bernstein polynomial of f at x in \[0, 1\] is the expected value of f(K/n), where K counts successes in n independent trials with success probability x.
 
 **Problem.** The Bernstein polynomials of every continuous real function on \[0, 1\] converge uniformly to that function. By rescaling the interval, this gives the Weierstrass approximation theorem on any closed bounded interval.
 
-**How the definition helps.** Split the error at x into samples near x and samples far from x. Uniform continuity makes near samples close to f(x), and Chebyshev's inequality makes far samples improbable uniformly in x, while f is bounded (our own).
+**How the definition helps.** The sample point K/n has mean x and variance x(1 − x)/n ≤ 1/(4n), so it concentrates near x as n grows. Split the error at x into samples near x and samples far from x. Uniform continuity makes near samples close to f(x), and Chebyshev's inequality makes far samples improbable uniformly in x, while f is bounded (our own).
 
 **Wikipedia:** [Bernstein polynomial](https://en.wikipedia.org/wiki/Bernstein_polynomial). It says: “Bernstein polynomials look like Binomial expectations.”
 
@@ -152,15 +152,15 @@
 
 *True by definition.* MSC 41A10 (Approximation by polynomials), 41A25. arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** For 0 ≤ k ≤ n, expand xⁿ in the Chebyshev polynomials Tⱼ, defined by Tⱼ(cos θ) = cos(jθ), and keep the terms with j ≤ k. Each Tⱼ lies between −1 and 1 on \[−1, 1\] and equals 1 at x = 1.
+**Definition.** The Chebyshev polynomials Tⱼ are defined by Tⱼ(cos θ) = cos(jθ). For 0 ≤ k ≤ n, the Chebyshev truncation of xⁿ at k expands xⁿ in the Tⱼ and keeps the terms with j ≤ k.
 
-**Problem.** On \[−1, 1\], the maximum absolute error of this truncation of xⁿ equals the sum of the discarded Chebyshev coefficients.
+**Problem.** On \[−1, 1\], the maximum absolute error of the Chebyshev truncation of xⁿ at k equals the sum of the discarded Chebyshev coefficients.
 
-**How the definition helps.** The binomial expansion of cosⁿθ into cosines gives xⁿ nonnegative Chebyshev coefficients (our own). Each discarded term is at most its coefficient in absolute value, and all reach that bound together at x = 1 (our own). So the maximum error is their sum.
+**How the definition helps.** Each Tⱼ lies between −1 and 1 on \[−1, 1\] and equals 1 at x = 1. The binomial expansion of cosⁿθ into cosines gives xⁿ nonnegative Chebyshev coefficients (our own). So each discarded term is at most its coefficient in absolute value, and all reach that bound together at x = 1 (our own). Hence the maximum error is the sum of the discarded coefficients.
 
 **Paper or page:** [Approximating monomials using Chebyshev polynomials](https://arxiv.org/abs/2101.06818v1). It says: “The error in the polynomial approximation φₖ(x) satisfies ‖xⁿ − φₖ(x)‖∞ = pₙ,ₖ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Distinct hinges make distinct corners
 
@@ -168,9 +168,9 @@
 
 *Rules out counterexamples.* MSC 41A15 (Spline approximation). arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** A hinge at b is max(0, x − b), whose slope jumps by 1 at b. Write a continuous piecewise linear function as a line plus hinges with distinct locations and nonzero weights, so the slope jumps by each weight at its location (our own).
+**Definition.** A hinge at b is the function max(0, x − b) on the real line. Its slope jumps from 0 to 1 at b.
 
-**Problem.** A line plus n such hinges on the real line has exactly n breakpoints, meaning points where its slope changes.
+**Problem.** A line plus n hinges at distinct locations, each multiplied by a nonzero weight, has exactly n breakpoints. A breakpoint is a point where the slope changes.
 
 **How the definition helps.** Near each hinge location the other summands are linear, so the slope changes there by the nonzero weight (our own). Away from the locations the function is linear, so it has exactly n breakpoints. Distinct locations matter: two hinges at 0 with weights 1 and −1 cancel and leave no breakpoint (our own).
 
@@ -204,9 +204,9 @@
 
 *Rules out counterexamples.* MSC 41A15 (Spline approximation), 65D07. arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** Let f be continuous on its interval except at finitely many interior jumps, where it is left-continuous. Subtract the step function J, the sum over jumps b of (f(b+) − f(b)) times the indicator of x &gt; b. Approximate the remainder f − J, which is continuous (our own), by a continuous spline, then add J back.
+**Definition.** Let f be continuous on an interval except at finitely many interior jumps, where it is left-continuous. Its jump function J is the sum, over the jumps b, of (f(b+) − f(b)) times the indicator of x &gt; b. The approximant of f is J plus a continuous spline that approximates f − J.
 
-**Problem.** The resulting approximant has exactly the same jumps as the input. On an interval, no sequence of continuous splines alone can approximate a unit step uniformly.
+**Problem.** This approximant has exactly the same jumps as f. No sequence of continuous splines alone approximates a unit step uniformly on an interval that contains the step.
 
 **How the definition helps.** Each step carries exactly one jump of f, so f − J is continuous and the approximant's only jumps are those of J (our own). A continuous function must miss one side of a unit jump by at least ½, so continuous splines alone cannot approximate a step uniformly (our own).
 
@@ -230,7 +230,7 @@
 
 **Wikipedia:** [Padé approximant](https://en.wikipedia.org/wiki/Pad%C3%A9_approximant). It says: “When it exists, the Padé approximant is unique as a formal power series for the given m and n.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Concave moduli bound Bernstein error
 
@@ -240,13 +240,13 @@
 
 **Definition.** A concave modulus for f on \[0, 1\] is a concave bound on how much f can change over a distance. It is a nondecreasing concave function ω on \[0, 1\] with ω(0) = 0 and ω(δ) → 0 as δ ↓ 0. It must satisfy \|f(s) − f(t)\| ≤ ω(\|s − t\|) for all s, t in \[0, 1\].
 
-**Problem.** At x in \[0, 1\], the degree n Bernstein polynomial averages f(K/n), where K counts successes in n independent trials with success probability x. For n ≥ 1, the absolute error is at most ω(√(x(1 − x)/n)).
+**Problem.** At x in \[0, 1\], the degree n Bernstein polynomial averages f(K/n), where K counts successes in n independent trials with success probability x. If ω is a concave modulus for f and n ≥ 1, its absolute error at x is at most ω(√(x(1 − x)/n)).
 
 **How the definition helps.** The error is at most the mean of ω(\|K/n − x\|), and concavity bounds this by ω of the mean distance, by Jensen's inequality (our own). Cauchy–Schwarz bounds the mean distance by the standard deviation √(x(1 − x)/n), and ω is nondecreasing (our own).
 
 **Wikipedia:** [Modulus of continuity](https://en.wikipedia.org/wiki/Modulus_of_continuity). It says: “A special role is played by concave moduli of continuity, especially in connection with extension properties, and with approximation of uniformly continuous functions.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Common trials preserve Bernstein monotonicity
 
@@ -254,15 +254,15 @@
 
 *True by definition.* MSC 41A36 (Approximation by positive operators). arXiv math.NA. Level 2: later undergraduate.
 
-**Definition.** Draw n independent uniform numbers on \[0, 1\] once, and for each x let K(x) count those at most x. The nth Bernstein approximation at x is the expected value of f(K(x)/n). With the same draws for every x, K(x) can only grow as x grows (our own).
+**Definition.** Draw n independent uniform numbers on \[0, 1\] once. The common-trials count K(x) is the number of draws that are at most x. The nth Bernstein polynomial of f at x is the expected value of f(K(x)/n).
 
-**Problem.** The Bernstein approximation of any nondecreasing function on \[0,1\] is nondecreasing.
+**Problem.** The nth Bernstein polynomial of any nondecreasing function on \[0, 1\] is nondecreasing.
 
-**How the definition helps.** For nondecreasing f and each fixed draw, f(K(x)/n) never falls as x increases, so its expectation never falls (our own). K(x) has the binomial distribution with n trials and success probability x, so this expectation is the usual Bernstein polynomial.
+**How the definition helps.** With the same draws for every x, K(x) can only grow as x grows (our own). So for nondecreasing f and each fixed draw, f(K(x)/n) never falls as x increases, and its expectation never falls (our own). K(x) has the binomial distribution with n trials and success probability x, so this expectation is the usual Bernstein polynomial.
 
 **Wikipedia:** [Bernstein polynomial](https://en.wikipedia.org/wiki/Bernstein_polynomial). It says: “Suppose K is a random variable distributed as the number of successes in n independent Bernoulli trials with probability x of success on each trial”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining Bernstein polynomials as binomial expectations makes them fix affine functions
 
@@ -278,7 +278,7 @@
 
 **Wikipedia:** [Bernstein polynomial](https://en.wikipedia.org/wiki/Bernstein_polynomial). It says: “Here, we take advantage of the fact that Bernstein polynomials look like Binomial expectations.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The cosine definition makes monic Chebyshev polynomials minimize the maximum
 
@@ -286,15 +286,15 @@
 
 *True by definition.* MSC 41A50 (Best approximation, Chebyshev systems), 33C45. arXiv math.CA, math.NA. Level 2: later undergraduate.
 
-**Definition.** The Chebyshev polynomial Tₙ is defined by Tₙ(cos θ) = cos(nθ). So on \[−1, 1\] it stays between −1 and 1 and takes the values ±1 alternately at the n + 1 points cos(kπ/n) (our own). For n ≥ 1 its leading coefficient is 2ⁿ⁻¹, so 2¹⁻ⁿTₙ is monic.
+**Definition.** The Chebyshev polynomial Tₙ is the polynomial of degree n defined by Tₙ(cos θ) = cos(nθ). For n ≥ 1 its leading coefficient is 2ⁿ⁻¹, so 2¹⁻ⁿTₙ is monic, which means that its leading coefficient is 1.
 
 **Problem.** For n ≥ 1, among monic polynomials of degree n, 2¹⁻ⁿTₙ has the smallest maximum absolute value on \[−1, 1\]. That maximum is 2¹⁻ⁿ.
 
-**How the definition helps.** If a monic rival p had maximum below 2¹⁻ⁿ, then 2¹⁻ⁿTₙ − p would alternate in sign at the n + 1 points cos(kπ/n) (our own). It would then have n zeros, but its leading terms cancel, so its degree is below n. Hence it would be zero, which contradicts its nonzero values at those points.
+**How the definition helps.** By the cosine definition, Tₙ stays between −1 and 1 on \[−1, 1\] and takes the values ±1 alternately at the n + 1 points cos(kπ/n) (our own). If a monic rival p had maximum below 2¹⁻ⁿ, then 2¹⁻ⁿTₙ − p would alternate in sign at those points (our own). It would then have n zeros, but its leading terms cancel, so its degree is below n. Hence it would be zero, which contradicts its nonzero values at those points.
 
 **Wikipedia:** [Chebyshev polynomials](https://en.wikipedia.org/wiki/Chebyshev_polynomials). It says: “is the one of which the maximal absolute value on the interval \[−1, 1\] is minimal.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Taylor polynomials as best local approximations compose by substitution and truncation
 
@@ -302,17 +302,17 @@
 
 *True by definition. Confidence: medium.* MSC 41A58 (Series expansions (e.g., Taylor, Lidstone series, but not Fourier series)), 26A24. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** An order n approximation to f at c is a polynomial P of degree at most n with f(x) − P(x) = o(\|x − c\|ⁿ) as x → c. By Taylor's theorem with Peano remainder, the order n Taylor polynomial is the only such polynomial.
+**Definition.** An order n approximation to f at c is a polynomial P of degree at most n with f(x) − P(x) = o(\|x − c\|ⁿ) as x → c.
 
 **Problem.** Let g be smooth near c and f smooth near g(c), with order n Taylor polynomials Q at c and P at g(c). Then the order n Taylor polynomial of f ∘ g at c is P(Q(x)) with powers of (x − c) above n dropped.
 
-**How the definition helps.** So it suffices to show that the truncated P(Q(x)) approximates f(g(x)) to order n (our own). Since g is locally Lipschitz, f(g(x)) − P(g(x)) is o(\|x − c\|ⁿ), and P has bounded slope near g(c), so P(g(x)) − P(Q(x)) is too. Truncation adds only O(\|x − c\|ⁿ⁺¹).
+**How the definition helps.** By Taylor's theorem with Peano remainder, the order n Taylor polynomial is the only order n approximation. So it suffices to show that the truncated P(Q(x)) approximates f(g(x)) to order n (our own). Since g is locally Lipschitz, f(g(x)) − P(g(x)) is o(\|x − c\|ⁿ), and P has bounded slope near g(c), so P(g(x)) − P(Q(x)) is too. Truncation adds only O(\|x − c\|ⁿ⁺¹).
 
 **nLab:** [Taylor's theorem](https://ncatlab.org/nlab/show/Taylor%27s+theorem). It says: “whose derivatives at c match those of f up to order k.”
 
 **Wikipedia:** [Taylor's theorem](https://en.wikipedia.org/wiki/Taylor%27s_theorem). It says: “The Taylor polynomial is the unique "asymptotic best fit" polynomial”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Treating Taylor polynomials as classes modulo (x − c)ⁿ⁺¹ makes products truncate
 
@@ -320,15 +320,15 @@
 
 *True by definition. Confidence: medium.* MSC 41A58 (Series expansions (e.g., Taylor, Lidstone series, but not Fourier series)), 26A24. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Two smooth functions agree to order n at c if their difference is (x − c)ⁿ⁺¹ times a smooth function near c. This agreement is preserved by sums and products, and the order n Taylor polynomial is the unique polynomial of degree at most n agreeing with the function.
+**Definition.** Two smooth functions agree to order n at c if their difference is (x − c)ⁿ⁺¹ times a smooth function near c.
 
 **Problem.** For smooth f and g near c, the order n Taylor polynomial of fg is the truncated product of their order n Taylor polynomials. Truncation discards all powers of (x−c) above n.
 
-**How the definition helps.** The identity fg − PQ = f(g − Q) + Q(f − P) shows that fg agrees with PQ to order n (our own). Dropping powers of (x − c) above n changes PQ by a multiple of (x − c)ⁿ⁺¹, so the truncated product is the Taylor polynomial of fg. Iterating Hadamard's lemma matches this notion with the usual Taylor polynomial.
+**How the definition helps.** Let P and Q be the order n Taylor polynomials of f and g. The identity fg − PQ = f(g − Q) + Q(f − P) shows that fg agrees with PQ to order n (our own). Dropping powers of (x − c) above n changes PQ by a multiple of (x − c)ⁿ⁺¹, so the truncated product also agrees with fg to order n. By repeated use of Hadamard's lemma, the order n Taylor polynomial is the unique polynomial of degree at most n that agrees with the function to order n.
 
 **nLab:** [Hadamard lemma](https://ncatlab.org/nlab/show/Hadamard+lemma). It says: “the Taylor series of a smooth function on the real line around the origin has a remainder at order n”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A Laplace kernel gives Stirling’s first correction
 
@@ -336,15 +336,15 @@
 
 *True by definition.* MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 33B15. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For n ≥ 1, Stirling's logarithmic remainder is log(n!/Aₙ), with Aₙ = √(2πn)(n/e)ⁿ. Binet's formula writes it as ∫₀∞ exp(−nt)K(t) dt with K(t) = (½ − 1/t + 1/(exp(t) − 1))/t, so for large n only K near t = 0 matters.
+**Definition.** For n ≥ 1, Stirling's logarithmic remainder is log(n!/Aₙ), with Aₙ = √(2πn)(n/e)ⁿ. Binet's formula writes it as ∫₀∞ exp(−nt)K(t) dt, with the kernel K(t) = (½ − 1/t + 1/(exp(t) − 1))/t.
 
 **Problem.** The logarithmic remainder is 1/(12n)+O(1/n³). The ratio of the factorial to its leading Stirling approximation is 1+1/(12n)+O(1/n²).
 
-**How the definition helps.** Expanding exp(t) gives K(t) = 1/12 + O(t²) near zero (our own). Integrating against exp(−nt) gives 1/(12n) + O(1/n³), since K is bounded and the part away from zero decays exponentially. Exponentiating gives the factorial ratio.
+**How the definition helps.** For large n the factor exp(−nt) keeps only K near t = 0, and expanding exp(t) gives K(t) = 1/12 + O(t²) there (our own). Integrating against exp(−nt) gives 1/(12n) + O(1/n³), since K is bounded and the part away from zero decays exponentially. Exponentiating gives the factorial ratio.
 
 **Paper or page:** [Binet's Formula for Logarithm of Gamma Function/Formulation 1](https://proofwiki.org/wiki/Binet's_Formula_for_Logarithm_of_Gamma_Function/Formulation_1), [Stirling's Formula/Refinement](https://proofwiki.org/wiki/Stirling's_Formula/Refinement). It says: “A refinement of Stirling's Formula is:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A phase-gap coordinate gives Laplace’s endpoint term
 
@@ -360,7 +360,7 @@
 
 **Wikipedia:** [Watson's lemma](https://en.wikipedia.org/wiki/Watson%27s_lemma). It says: “Γ(a+1)/xᵃ⁺¹”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A square-root coordinate gives the Gaussian factor in Laplace’s method
 
@@ -376,7 +376,7 @@
 
 **Paper or page:** [Cyclicity in Poletsky-Stessin Weighted Bergman Spaces](https://arxiv.org/abs/2507.03767v1). It says: “Assume that h ∈ C²\[a,b\] and h ≥ 0 has a unique global minimum at x₀ ∈ (a,b)”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ordered scales make asymptotic coefficients unique
 
@@ -394,7 +394,7 @@
 
 **Wikipedia:** [Asymptotic expansion](https://en.wikipedia.org/wiki/Asymptotic_expansion). It says: “The asymptotic expansion of a function f(x) is unique for a specific region, scale and limit.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Shifting the exponential integral gives factorial terms and a remainder bound
 
@@ -402,15 +402,15 @@
 
 *True by definition.* MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 33B15. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** For x &gt; 0, the normalized exponential integral F(x) = exp(x)E₁(x), with E₁(x) = ∫ₓ∞ exp(−t)/t dt, equals ∫₀∞ exp(−u)/(x + u) du after u = t − x. Now x appears only in the factor 1/(x + u), which has an exact finite geometric expansion in u/x.
+**Definition.** For x &gt; 0, the exponential integral is E₁(x) = ∫ₓ∞ exp(−t)/t dt, and the normalized exponential integral is F(x) = exp(x)E₁(x). The substitution u = t − x gives the shifted form F(x) = ∫₀∞ exp(−u)/(x + u) du.
 
-**Problem.** As x→∞, the normalized integral has asymptotic terms (−1)ᵏk!/xᵏ⁺¹ for every integer k≥0. Each truncation error has the first omitted term’s sign and smaller absolute value.
+**Problem.** As x → ∞, the normalized exponential integral F(x) has the asymptotic terms (−1)ᵏk!/xᵏ⁺¹ for every integer k ≥ 0. Each truncation error has the sign of the first omitted term and a smaller absolute value.
 
-**How the definition helps.** Expanding 1/(x + u) to k terms and integrating uᵏexp(−u) gives the terms (−1)ᵏk!/xᵏ⁺¹ (our own). The exact remainder is the first omitted term's integral with an extra factor 1/(1 + u/x), which lies strictly between 0 and 1 for u &gt; 0. So each error has the sign of the first omitted term and a smaller size.
+**How the definition helps.** In the shifted form, x appears only in the factor 1/(x + u), which has an exact finite geometric expansion in u/x. Expanding 1/(x + u) to k terms and integrating uᵏexp(−u) gives the terms (−1)ᵏk!/xᵏ⁺¹ (our own). The exact remainder is the first omitted term's integral with an extra factor 1/(1 + u/x), which lies strictly between 0 and 1 for u &gt; 0. So each error has the sign of the first omitted term and a smaller size.
 
 **Paper or page:** [Asymptotic Expansion for Exponential Integral Function/Formulation 1](https://proofwiki.org/wiki/Asymptotic_Expansion_for_Exponential_Integral_Function/Formulation_1). It says: “1 − 1!/x + 2!/x² − 3!/x³ + ⋯”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The gamma integral turns Stirling’s formula into Laplace’s method
 
@@ -418,17 +418,17 @@
 
 *True by definition.* MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 33B15. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** Write the factorial as the gamma integral n! = Γ(n + 1) = ∫₀∞ tⁿexp(−t) dt. The substitution t = nx turns it into nⁿ⁺¹ times ∫₀∞ exp(−n(x − log x)) dx, a Laplace integral whose exponent has a single peak at x = 1.
+**Definition.** The gamma integral is Γ(n + 1) = ∫₀∞ tⁿexp(−t) dt, which equals n! for each integer n ≥ 0. The substitution t = nx gives its Laplace form, nⁿ⁺¹ times ∫₀∞ exp(−n(x − log x)) dx.
 
 **Problem.** As n tends to infinity, n! is asymptotic to √(2πn) times (n/e) raised to n.
 
-**How the definition helps.** The exponent function x − log x has its unique minimum 1 at x = 1, with second derivative 1, so Laplace's method gives nⁿ⁺¹e⁻ⁿ√(2π/n) = √(2πn)(n/e)ⁿ (our own). Integration by parts gives Γ(n + 1) = n! (our own). Outside a fixed neighborhood of 1, the positive gap above 1 and integrability of x exp(−x) bound the tails.
+**How the definition helps.** The exponent function x − log x has its unique minimum 1 at x = 1, with second derivative 1 (our own). Laplace's method, a Gaussian approximation near that minimum, then gives nⁿ⁺¹e⁻ⁿ√(2π/n) = √(2πn)(n/e)ⁿ (our own). Outside a fixed neighborhood of 1, the positive gap above 1 and integrability of x exp(−x) bound the tails. Integration by parts gives Γ(n + 1) = n! (our own).
 
 **nLab:** [Gamma function](https://ncatlab.org/nlab/show/Gamma+function). It says: “Γ(x) = ∫₀∞ tˣ e⁻ᵗ dt/t”
 
 **Paper or page:** [Stirling's Formula](https://proofwiki.org/wiki/Stirling's_Formula). It says: “The factorial function can be approximated by the formula:”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Truncated asymptotic expansions multiply like formal power series
 
@@ -444,7 +444,7 @@
 
 **nLab:** [asymptotic expansion](https://ncatlab.org/nlab/show/asymptotic+expansion). It says: “the truncation of the series at any finite order still provides a controlled approximation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Writing the endpoint weight as a power gives Watson’s expansion
 
@@ -452,15 +452,15 @@
 
 *Makes the theorem clean to state or prove.* MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 33B15. arXiv math.CA. Level 2: later undergraduate.
 
-**Definition.** A Laplace integral with endpoint power α &gt; −1 is ∫₀ᵀ exp(−xt)tᵅg(t) dt, with g continuous on \[0, T\] and N + 1 times continuously differentiable near t = 0. Each Taylor term cₖtᵏ of g then gives tᵅ⁺ᵏ, whose integral against exp(−xt) over (0, ∞) is Γ(α + k + 1)/xᵅ⁺ᵏ⁺¹.
+**Definition.** A Laplace integral with endpoint power α &gt; −1 is ∫₀ᵀ exp(−xt)tᵅg(t) dt, where T &gt; 0 and g is continuous on \[0, T\]. The power tᵅ is written apart from the factor g, which has N + 1 continuous derivatives near t = 0.
 
 **Problem.** Fix T &gt; 0 and let g be continuous on \[0,T\], with N+1 continuous derivatives near zero and Taylor coefficients cₖ there. As x→∞, ∫₀ᵀ exp(−xt)tᵅg(t) dt equals ∑ₖ₌₀ᴺ cₖΓ(α+k+1)/xᵅ⁺ᵏ⁺¹ plus O(x⁻ᵅ⁻ᴺ⁻²).
 
-**How the definition helps.** Separating the power tᵅ leaves the factor g, whose Taylor terms each give one gamma integral (our own). The Taylor error times tᵅ is at most a constant times tᵅ⁺ᴺ⁺¹ near zero, which gives O(x⁻ᵅ⁻ᴺ⁻²). Away from zero, and in the gamma-integral tails beyond T, the exponential makes the contribution exponentially small.
+**How the definition helps.** Each Taylor term cₖtᵏ of g gives tᵅ⁺ᵏ, whose integral against exp(−xt) over (0, ∞) is the gamma integral Γ(α + k + 1)/xᵅ⁺ᵏ⁺¹ (our own). The Taylor error times tᵅ is at most a constant times tᵅ⁺ᴺ⁺¹ near zero, which gives O(x⁻ᵅ⁻ᴺ⁻²). Away from zero, and in the gamma-integral tails beyond T, the exponential makes the contribution exponentially small.
 
 **Wikipedia:** [Watson's lemma](https://en.wikipedia.org/wiki/Watson%27s_lemma). It says: “Γ(a+1)/xᵃ⁺¹”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Chebyshev grids prevent Runge divergence
 
@@ -488,11 +488,11 @@
 
 *True by definition.* MSC 41A05 (Interpolation in approximation theory), 65D05. arXiv math.NA. Level 3: graduate.
 
-**Definition.** Represent each function by its values at M distinct points, with inner product ⟨u, v⟩ = ∑ⱼwⱼuⱼvⱼ for fixed weights wⱼ &gt; 0. The discrete fit projects the data onto the sample vectors of M basis functions that are nonzero and mutually orthogonal. These vectors span all of the M-dimensional space (our own).
+**Definition.** Represent each function by its values at M distinct points, with inner product ⟨u, v⟩ = ∑ⱼwⱼuⱼvⱼ for fixed weights wⱼ &gt; 0. The discrete fit is the orthogonal projection of the data vector onto the span of the sample vectors of M basis functions. These sample vectors must be nonzero and mutually orthogonal.
 
-**Problem.** The projection formed from the M discrete inner products matches the data at all M sample points.
+**Problem.** The discrete fit matches the data at all M sample points.
 
-**How the definition helps.** Projecting onto the whole space leaves the data vector unchanged, so the fit matches every sample (our own). The work is finding basis functions orthogonal at the chosen points.
+**How the definition helps.** The M sample vectors are nonzero and mutually orthogonal, so they span all of the M-dimensional space (our own). Projecting onto the whole space leaves the data vector unchanged, so the fit matches every sample (our own). The work is finding basis functions orthogonal at the chosen points.
 
 **Paper or page:** [Orthogonal polynomials on planar cubic curves](https://arxiv.org/abs/2011.10884v1). It says: “interpolates f(x,y) at (xⱼ,yⱼ)”
 
@@ -526,7 +526,7 @@
 
 **Definition.** For distinct nodes in a compact real interval, the Lebesgue constant is the largest value over the interval of the sum of the absolute values of the Lagrange basis polynomials. These are the polynomials of degree below the node count that equal one at one node and zero at the others.
 
-**Problem.** This constant equals the largest possible maximum absolute value of the interpolant when the continuous input function has absolute value at most one.
+**Problem.** The Lebesgue constant equals the largest possible maximum absolute value of the interpolant, over continuous input functions with absolute value at most one.
 
 **How the definition helps.** The interpolant is the sum of the samples times the basis polynomials, so the triangle inequality bounds it by this sum (our own). At a point where the sum is largest, give each sample the sign of its basis polynomial there, join the samples by straight lines, and keep the input constant beyond the outer nodes (our own). This continuous input of maximum one attains the bound (our own).
 
@@ -542,15 +542,15 @@
 
 *True by definition. Confidence: medium.* MSC 41A10 (Approximation by polynomials). arXiv math.NA. Level 3: graduate.
 
-**Definition.** The Landau kernels are the polynomials (1 − t²)ⁿ on \[−1, 1\], scaled to integral 1 and set to zero outside; they concentrate at 0 as n grows. Approximate a function on \[0, 1\] by convolving its zero extension with these kernels.
+**Definition.** The Landau kernels are the polynomials (1 − t²)ⁿ on \[−1, 1\], scaled to integral 1 and set to zero outside \[−1, 1\]. The nth Landau average of a function on \[0, 1\] is the convolution of its zero extension with the nth kernel, restricted to \[0, 1\].
 
-**Problem.** For 1 ≤ p &lt; ∞, every function in Lᵖ(\[0, 1\]) has polynomial averages that converge to it in the Lᵖ norm.
+**Problem.** For 1 ≤ p &lt; ∞, the Landau averages of every function in Lᵖ(\[0, 1\]) are polynomials on \[0, 1\] and converge to it in the Lᵖ norm.
 
-**How the definition helps.** The averages are polynomials because, for x and y in \[0, 1\], the kernel at x − y is a polynomial in x (our own). They converge because the unit-mass kernels concentrate at zero and translation is continuous in Lᵖ (our own).
+**How the definition helps.** The averages are polynomials because, for x and y in \[0, 1\], the kernel at x − y is a polynomial in x (our own). They converge because the unit-mass kernels concentrate at zero as n grows and translation is continuous in Lᵖ (our own).
 
 **nLab:** [approximation of the identity](https://ncatlab.org/nlab/show/approximation+of+the+identity). It says: “Hence f ∗ pₙ is polynomial.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Box averages preserve spline unity
 
@@ -566,7 +566,7 @@
 
 **Wikipedia:** [B-spline](https://en.wikipedia.org/wiki/B-spline). It says: “by iterative filtering with a rectangle function, higher-order interpolation is obtained.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Box convolutions simplify spline derivatives
 
@@ -592,15 +592,15 @@
 
 *True by definition. Confidence: medium.* MSC 41A15 (Spline approximation). arXiv math.CA. Level 3: graduate.
 
-**Definition.** Let χ be the indicator of \[0, 1). The cardinal B-spline B of degree p is the convolution of p + 1 copies of χ, and χ splits into two half boxes, χ(x) = χ(2x) + χ(2x − 1).
+**Definition.** Let χ be the indicator of \[0, 1). The cardinal B-spline B of degree p is the convolution of p + 1 copies of χ.
 
 **Problem.** For every real x, B(x)=2⁻ᵖ∑ⱼ₌₀ᵖ⁺¹ C(p+1,j)B(2x−j), where C(p+1,j) is a binomial coefficient.
 
-**How the definition helps.** Substitute the split into each factor and expand the (p + 1)-fold convolution by the binomial theorem (our own). The term with j shifted half boxes is a convolution of p + 1 half boxes shifted by j/2, which equals 2⁻ᵖB(2x − j) (our own).
+**How the definition helps.** The box splits into two half boxes, χ(x) = χ(2x) + χ(2x − 1). Substitute this split into each factor and expand the (p + 1)-fold convolution by the binomial theorem (our own). The term with j shifted half boxes is a convolution of p + 1 half boxes shifted by j/2, which equals 2⁻ᵖB(2x − j) (our own).
 
 **Wikipedia:** [B-spline](https://en.wikipedia.org/wiki/B-spline). It says: “A cardinal B-spline has uniformly spaced knots, therefore interpolation between the knots equals convolution with a smoothing kernel.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the spline by least bending gives zero end curvature for free
 
@@ -626,15 +626,15 @@
 
 *True by definition.* MSC 41A15 (Spline approximation). arXiv math.NA. Level 3: graduate.
 
-**Definition.** The smoothing spline minimizes the sum of squared data errors plus a positive multiple of ∫(f″)², over functions on the interval between the outer data sites with absolutely continuous f′ and square-integrable f″. Once the fitted values at the sites are fixed, only the bending term ∫(f″)² is left to minimize.
+**Definition.** The smoothing spline of data at given sites minimizes the sum of squared data errors plus a positive multiple of the bending term ∫(f″)². It minimizes over functions on the interval between the outer sites with absolutely continuous f′ and square-integrable f″.
 
 **Problem.** With at least two distinct sites, the unique minimizer is a natural cubic spline. Its cubic pieces join with two continuous derivatives at data sites, and its second derivative vanishes at both ends.
 
-**How the definition helps.** For fixed fitted values, the natural cubic interpolant of those values uniquely minimizes the bending term, so any minimizer is a natural cubic spline. The remaining problem in the finitely many fitted values is strictly convex and grows without bound, so it has exactly one minimum (our own).
+**How the definition helps.** Once the fitted values at the sites are fixed, only the bending term is left to minimize. For fixed fitted values, the natural cubic interpolant of those values uniquely minimizes the bending term, so any minimizer is a natural cubic spline. The remaining problem in the finitely many fitted values is strictly convex and grows without bound, so it has exactly one minimum (our own).
 
 **Wikipedia:** [Smoothing spline](https://en.wikipedia.org/wiki/Smoothing_spline). It says: “It remains only to minimize ∫ f̂″(x)² dx, and the minimizer is a natural cubic spline”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Imaginary-axis interpolation forces unit modulus
 
@@ -642,15 +642,15 @@
 
 *True by definition.* MSC 41A20 (Approximation by rational functions), 41A05. arXiv math.NA. Level 3: graduate.
 
-**Definition.** Take a rational function with numerator and denominator degrees at most n that equals the exponential at 2n + 1 distinct points of the imaginary axis where it has no pole. At those points it has modulus one, as the exponential does there.
+**Definition.** A rational function is unitary if it has absolute value one at every point of the imaginary axis where it is defined. An (n, n)-rational function has numerator and denominator of degree at most n.
 
-**Problem.** Any such rational function has absolute value one on the imaginary axis wherever it is defined.
+**Problem.** An (n, n)-rational function that equals the exponential at 2n + 1 distinct points of the imaginary axis is unitary.
 
 **How the definition helps.** Write the function in lowest terms as P/Q and set D(t) = \|P(it)\|² − \|Q(it)\|² for real t, a polynomial of degree at most 2n (our own). Each match gives D = 0 because \|exp(it)\| = 1 (our own). So D has 2n + 1 zeros and vanishes identically, which gives \|P/Q\| = 1 wherever Q(it) ≠ 0 (our own).
 
 **Paper or page:** [The error of Chebyshev approximations on shrinking domains](https://arxiv.org/abs/2410.04885v1). It says: “An (n,n)-rational function is unitary if and only if it interpolates the exponential function at ≥ 2n+1 nodes on the imaginary axis, counting multiplicity.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Alternating extremes certify optimality
 
@@ -666,7 +666,7 @@
 
 **Wikipedia:** [Equioscillation theorem](https://en.wikipedia.org/wiki/Equioscillation_theorem). It says: “Define an alternating set (given polynomial g and function f) to be a set of ordered points x₀, …, xₙ in \[a,b\]”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normalized kernels minimize squared norm
 
@@ -674,15 +674,15 @@
 
 *True by definition. Confidence: medium.* MSC 41A50 (Best approximation, Chebyshev systems). arXiv math.NA. Level 3: graduate.
 
-**Definition.** Let p₀, …, pₙ be the orthonormal polynomials of a finite positive measure μ with infinite support on a compact real interval. The kernel K(a, x) = p₀(a)p₀(x) + ⋯ + pₙ(a)pₙ(x) reproduces evaluation at a: every polynomial q of degree at most n has q(a) = ∫q(x)K(a, x) dμ(x). At a real point a, the normalized kernel is K(a, x)/K(a, a), where K(a, a) &gt; 0.
+**Definition.** Let p₀, …, pₙ be the first orthonormal polynomials of a finite positive measure μ with infinite support on a compact real interval. The reproducing kernel is K(a, x) = p₀(a)p₀(x) + ⋯ + pₙ(a)pₙ(x). At a real point a, the normalized kernel is K(a, x)/K(a, a), where K(a, a) &gt; 0.
 
 **Problem.** Among polynomials of degree at most n that have value 1 at a, the normalized kernel uniquely minimizes the integral of the squared polynomial.
 
-**How the definition helps.** If q has value 1 at a, reproduction shows that q minus the normalized kernel is orthogonal to the normalized kernel (our own). Pythagoras then shows that the normalized kernel has the least squared integral, with equality only when q equals it (our own).
+**How the definition helps.** The kernel reproduces evaluation at a: every polynomial q of degree at most n has q(a) = ∫q(x)K(a, x) dμ(x). If q has value 1 at a, reproduction shows that q minus the normalized kernel is orthogonal to the normalized kernel (our own). Pythagoras then shows that the normalized kernel has the least squared integral, with equality only when q equals it (our own).
 
 **Wikipedia:** [Christoffel–Darboux formula](https://en.wikipedia.org/wiki/Christoffel%E2%80%93Darboux_formula). It says: “In other words, the kernel is an integral operator that orthogonally projects each polynomial to the space of polynomials of degree up to n.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Flat norm faces permit ties
 
@@ -690,15 +690,15 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 41A52 (Uniqueness of best approximation). arXiv math.NA. Level 3: graduate.
 
-**Definition.** A norm is strictly convex if the midpoint of two distinct unit vectors has norm less than one, so the unit sphere has no flat piece. The permitted approximants form a convex set, so the midpoint of two approximants is again an approximant.
+**Definition.** A norm is strictly convex if the midpoint of two distinct unit vectors has norm less than one, so the unit sphere has no flat piece.
 
 **Problem.** A point has at most one closest point in a convex set under a strictly convex norm.
 
-**How the definition helps.** If two different approximants were both closest, at distance d &gt; 0, their midpoint would be strictly closer, by strict convexity applied to the two error vectors divided by d (our own). Convexity makes this midpoint an approximant, which is a contradiction (our own). Under the maximum norm in the plane, every point of \[−1, 1\] × {0} is closest to (0, 1) (our own).
+**How the definition helps.** Suppose two different points of the convex set were both closest, at distance d &gt; 0. Strict convexity, applied to the two error vectors divided by d, makes their midpoint strictly closer (our own). The midpoint lies in the set because the set is convex, which is a contradiction (our own). Under the maximum norm in the plane, every point of \[−1, 1\] × {0} is closest to (0, 1) (our own).
 
 **Wikipedia:** [Strictly convex space](https://en.wikipedia.org/wiki/Strictly_convex_space). It says: “the segment joining x and y meets ∂B only at x and y.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Haar systems give unique fits
 
@@ -706,11 +706,11 @@
 
 *Rules out counterexamples.* MSC 41A52 (Uniqueness of best approximation), 41A50. arXiv math.NA. Level 3: graduate.
 
-**Definition.** The columns of a real matrix with n rows and r columns, where n &gt; r ≥ 1, form a Haar system if every choice of r rows gives an invertible matrix. So any r rows on which two fits agree force equal coefficients.
+**Definition.** Let A be a real matrix with n rows and r columns, where n &gt; r ≥ 1. Its columns form a Haar system if every choice of r rows gives an invertible matrix. A fit of a data vector b is a coefficient vector c, and its residual is b − Ac.
 
 **Problem.** For a real Haar matrix, every data vector has a unique fit that minimizes the largest absolute residual.
 
-**How the definition helps.** A best fit exists because full column rank makes the largest residual grow without bound (our own). The midpoint of two best fits is also best, and its largest residual is attained on at least r rows, since otherwise a small correction would reduce it; both fits agree on those rows, so the Haar condition makes them equal (our own). The column (1, 0) fails the condition and gives tied fits to the data (0, 1) (our own).
+**How the definition helps.** A best fit exists by compactness, and the Haar condition makes two fits equal once they agree on r rows (our own). The largest residual of a best fit is attained on at least r rows, or a small correction would reduce it (our own). The midpoint of two best fits is also best, and on its extreme rows both fits have the same residual, so they agree there (our own). The column (1, 0) fails the condition and gives tied fits to the data (0, 1) (our own).
 
 **Paper or page:** [On the algorithm of best approximation by low rank matrices in the Chebyshev norm](https://arxiv.org/abs/2201.12301v1). It says: “Then, for any vector a ∈ ℂⁿ the solution is unique if and only if the columns of the matrix V form a Chebyshev system.”
 
@@ -724,7 +724,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 41A80 (Remainders in approximation formulas), 65D32. arXiv math.NA. Level 3: graduate.
 
-**Definition.** Let L be the error of a quadrature rule, the integral minus the weighted sum, and suppose L vanishes on all polynomials of degree at most ν, where ν ≥ 1. Its Peano kernel K(θ) is L applied to the truncated power x ↦ max(x − θ, 0) to the power ν, the building block of the Taylor remainder.
+**Definition.** Let L be the error of a quadrature rule, that is, the integral minus the weighted sum of function values. Suppose L vanishes on all polynomials of degree at most ν, where ν ≥ 1. Its Peano kernel K(θ) is L applied to the truncated power, the function of x equal to max(x − θ, 0) raised to the power ν.
 
 **Problem.** Suppose the function has ν + 1 continuous derivatives on the interval. The error is the integral of its last derivative times the Peano kernel, divided by ν factorial.
 
@@ -732,7 +732,7 @@
 
 **Wikipedia:** [Peano kernel theorem](https://en.wikipedia.org/wiki/Peano_kernel_theorem). It says: “to annihilate all but the final term on the right-hand side”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Disjoint triangles give a sharp interpolation bound
 
@@ -740,11 +740,11 @@
 
 *Rules out counterexamples.* MSC 41A05 (Interpolation in approximation theory), 41A63, 65D05. arXiv math.NA. Level 4: research.
 
-**Definition.** Take triangles of positive area with disjoint interiors in a compact polygon, and a polynomial space in which every list of triangle averages comes from exactly one polynomial. The ith basis polynomial has average one on triangle i and zero on the others. Disjoint interiors let a continuous input choose each triangle average almost independently.
+**Definition.** Take triangles with disjoint interiors in a compact polygon, and a polynomial space where each list of triangle averages belongs to exactly one polynomial. The histopolant of a continuous function is the polynomial with the same triangle averages. The ith basis polynomial has average one on triangle i and zero on the others.
 
-**Problem.** Among continuous inputs of maximum absolute value at most one, take the supremum of the maximum absolute fitted value. It equals the largest pointwise sum of absolute basis values.
+**Problem.** Take the supremum, over continuous functions with absolute value at most one, of the maximum absolute value of the histopolant on the polygon. It equals the largest value on the polygon of the sum of the absolute values of the basis polynomials.
 
-**How the definition helps.** The fitted polynomial is the sum of the input averages times the basis polynomials, so the triangle inequality gives the upper bound (our own). At a point where the basis sum is largest, let the input equal the sign of each basis value inside its triangle and taper to zero near the edges; its averages approach those signs (our own). For line fits on the overlapping intervals \[0, 2\] and \[1, 3\], shared samples keep the factor at two, although an endpoint basis sum is three (our own).
+**How the definition helps.** The histopolant is the sum of the triangle averages of the input times the basis polynomials, so the triangle inequality gives the upper bound (our own). At a point where the basis sum is largest, let the input equal the sign of each basis value inside its triangle and taper to zero near the edges (our own). Its averages approach those signs, so the supremum reaches the basis sum (our own). For line fits on the overlapping intervals \[0, 2\] and \[1, 3\], shared samples keep the factor at two, although an endpoint basis sum is three (our own).
 
 **Paper or page:** [Bivariate polynomial histopolation techniques on Padua, Fekete and Leja triangles](https://arxiv.org/abs/2506.03025v1). It says: “Then, the operator norm of the respective histopolation operator Πₘ satisfies ‖Πₘ‖ₒₚ = ℒₘ(𝒯ₘ).”
 
@@ -776,11 +776,11 @@
 
 *True by definition.* MSC 41A20 (Approximation by rational functions). arXiv math.NA. Level 4: research.
 
-**Definition.** A reflected-pole product has the form c∏ⱼ(z + s̄ⱼ)/(z − sⱼ), where \|c\| = 1, each sⱼ lies off the imaginary axis, and the bar denotes complex conjugation. Each zero −s̄ⱼ is the mirror image of its pole sⱼ across the imaginary axis, so each factor has modulus equal to the ratio of the distances from z to these two points (our own).
+**Definition.** A reflected-pole product has the form c∏ⱼ(z + s̄ⱼ)/(z − sⱼ), where \|c\| = 1, each sⱼ lies off the imaginary axis, and the bar denotes complex conjugation. Each zero −s̄ⱼ is the mirror image of its pole sⱼ across the imaginary axis.
 
-**Problem.** Take the best uniform approximation to exp(iωx) on \[−1, 1\] by such functions evaluated at ix, with numerator and denominator degrees at most n. For n ≥ 1 and 0 &lt; ω &lt; (n + 1)π, its modulus is below one throughout the open left half-plane.
+**Problem.** Take the best uniform approximation to exp(iωx) on \[−1, 1\] by reflected-pole products evaluated at ix, with numerator and denominator degrees at most n. For n ≥ 1 and 0 &lt; ω &lt; (n + 1)π, its modulus is below one throughout the open left half-plane.
 
-**How the definition helps.** The paper proves that all n poles of the best approximation lie in the open right half-plane. A point in the open left half-plane is then closer to each mirrored zero than to its pole, so every factor and the product have modulus below one (our own).
+**How the definition helps.** Each factor has modulus equal to the ratio of the distances from z to the zero −s̄ⱼ and to the pole sⱼ (our own). The paper proves that all n poles of the best approximation lie in the open right half-plane. A point in the open left half-plane is then closer to each mirrored zero than to its pole, so every factor and the product have modulus below one (our own).
 
 **Paper or page:** [Unitary rational best approximations to the exponential function](https://arxiv.org/abs/2312.13809v1). It says: “the poles s₁,…,sₙ of the unitary best approximation r(ix) ≈ exp(iωx), r ∈ 𝒰ₙ, are located in the right complex plane”
 
@@ -796,9 +796,9 @@
 
 **Definition.** Fix a height parameter 0 &lt; t ≤ 1 and two spatial axes of the cone. Let R be the rotation of the plane of those axes by the angle θ/√t, which maps the cone to itself, acting on functions by composition. For a positive integer r, the angular difference is (I − R)ʳ, with I the identity.
 
-**Problem.** At positive heights up to one, the paper’s polynomial smoothing operator commutes with these angular differences. Its error satisfies the same angular smoothness bound as the input, up to a constant.
+**Problem.** Let L be a bounded linear operator on a normed space of functions on the cone, and suppose that L commutes with R. Then L commutes with the angular difference D = (I − R)ʳ, and ‖D(f − Lf)‖ ≤ (1 + ‖L‖)‖Df‖.
 
-**How the definition helps.** R preserves the smoothing kernel and the integration measure, so it commutes with the polynomial smoothing operator L, and so does D = (I − R)ʳ (our own). Then D(f − Lf) = (I − L)Df, which bounds the error by (1 + ‖L‖)‖Df‖ in any rotation-invariant norm where L is uniformly bounded (our own).
+**How the definition helps.** An operator that commutes with R commutes with every polynomial in R, and D = (I − R)ʳ is one (our own). Then D(f − Lf) = (I − L)Df, which has norm at most (1 + ‖L‖)‖Df‖ (our own). The paper's polynomial smoothing operator commutes with R, because R preserves its kernel and the integration measure (our own).
 
 **Paper or page:** [Best approximation by polynomials on the conic domains](https://arxiv.org/abs/2506.22916v1). It says: “For 1 ≤ p ≤ ∞, 1 ≤ i ≠ j ≤ d, and t ∈ (0, 1\], Δʳᵢ,ⱼ,θ/√t Lₙᵞ f = Lₙᵞ(Δʳᵢ,ⱼ,θ/√t f).”
 

@@ -23,15 +23,15 @@
 
 *True by definition.* MSC 57K10 (Knot theory). arXiv math.GT. Level 1: early undergraduate.
 
-**Definition.** Choose a starting point away from the crossings and a direction around a knot drawing. The drawing is descending if you pass over each crossing on your first visit, so the strand only goes down and the knot is unknotted (our own).
+**Definition.** Choose a starting point away from the crossings and a direction around a knot drawing. The drawing is descending if you pass over each crossing on your first visit.
 
 **Problem.** Any knot drawing with c crossings can become a descending drawing of the unknot by switching at most half its crossings.
 
-**How the definition helps.** Reversing direction swaps which strand comes first at every crossing, so one direction already passes over first at half the crossings or more (our own count). Switching the other crossings, at most c/2 of them, gives a descending drawing and so the unknot.
+**How the definition helps.** A descending drawing shows the unknot, because the strand only goes down as you travel from the starting point (our own). Reversing direction swaps which strand comes first at every crossing, so one direction already passes over first at half the crossings or more (our own count). Switching the other crossings, at most c/2 of them, gives a descending drawing and so the unknot.
 
 **nLab:** [unknotting number](https://ncatlab.org/nlab/show/unknotting+number). It says: “Let D be a diagram with c crossings, then changing at most c/2 crossings of D produces a diagram of the unknot.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Endpoint cycles count the components of a closed braid
 
@@ -39,7 +39,7 @@
 
 *True by definition.* MSC 57K10 (Knot theory). arXiv math.GT. Level 1: early undergraduate.
 
-**Definition.** A braid's strands run without turning back from one row of labelled points to another, and its endpoint permutation sends each start to the end of its strand. Closing the braid joins each end back to the start with the same label, so a trip continues on the strand that starts there.
+**Definition.** A braid's strands run without turning back from one row of labelled points to another. Its endpoint permutation sends the label where a strand starts to the label where it ends. Closing the braid joins each end back to the start with the same label.
 
 **Problem.** The components of a closed braid correspond one-for-one to the cycles of its endpoint permutation. In particular, the closure is a knot if the permutation is a single cycle.
 
@@ -47,7 +47,7 @@
 
 **nLab:** [braid group](https://ncatlab.org/nlab/show/braid+group). It says: “the order of the given points may come out permuted by a permutation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Nonconstant tricolorings rule out the unknot
 
@@ -55,15 +55,15 @@
 
 *Rules out counterexamples.* MSC 57K10 (Knot theory). arXiv math.GT. Level 1: early undergraduate.
 
-**Definition.** A tricoloring of a knot diagram colors each arc between underpasses, using all three colors, so that at each crossing the three meeting arcs are all one color or all different.
+**Definition.** A tricoloring of a knot diagram gives one of three colors to each arc, the piece of strand between two underpasses. At each crossing the three arcs that meet must be all one color or all different, and all three colors must be used.
 
 **Problem.** A knot with a tricoloring cannot be the unknot, the knot shaped like a plain circle. The trefoil has such a coloring.
 
-**How the definition helps.** The plain circle has one arc, so it cannot use all three colors, and the Reidemeister moves relating diagrams of the same knot preserve tricolorability. Coloring the three arcs of the standard trefoil drawing differently passes the crossing test.
+**How the definition helps.** The plain circle has one arc, so it cannot use all three colors. The Reidemeister moves, which relate diagrams of the same knot, preserve the existence of a tricoloring. Coloring the three arcs of the standard trefoil drawing differently passes the crossing test. Without the rule that all three colors appear, every diagram has a one-color coloring (our own).
 
 **nLab:** [colorable knot](https://ncatlab.org/nlab/show/colorable+knot). It says: “exactly three colours are used in the assignment”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Over and under marks recover the knot from a diagram
 
@@ -71,15 +71,15 @@
 
 *Rules out counterexamples.* MSC 57K10 (Knot theory). arXiv math.GT. Level 1: early undergraduate.
 
-**Definition.** A knot diagram is a plane projection of a knot whose only crossings are double points where two branches meet at distinct angles, each marked with which branch lies higher.
+**Definition.** A knot diagram is a plane projection of a knot whose only crossings are double points where two branches cross at an angle. Each crossing is marked to show which branch lies higher.
 
-**Problem.** An over-and-under diagram determines a single knot type. One unmarked plane projection can represent both a trefoil and an unknot.
+**Problem.** A knot diagram determines a single knot type. One unmarked plane projection can represent both a trefoil and an unknot.
 
-**How the definition helps.** The marks fix the height order at each crossing, and two height assignments with the same order are joined by moving heights linearly with the drawing fixed (our own proof). No strands meet during this motion, and it extends to the surrounding space. Switching one crossing of a trefoil drawing gives an unknot with the same unmarked drawing.
+**How the definition helps.** The marks fix the height order at each crossing. Two height assignments with the same order are joined by moving heights linearly with the drawing fixed (our own proof). No strands meet during this motion, and it extends to the surrounding space. Switching one crossing of a trefoil drawing gives an unknot with the same unmarked drawing.
 
 **nLab:** [link diagram](https://ncatlab.org/nlab/show/link+diagram). It says: “Which strand of the two intersecting at the double point is the 'over strand' and which is the 'under strand' is recorded”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Disk removal makes Euler characteristic of surface sums computable
 
@@ -87,7 +87,7 @@
 
 *True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)). arXiv math.GT. Level 1: early undergraduate.
 
-**Definition.** The connected sum of two closed surfaces removes an open disk from each and glues the two boundary circles together. Euler characteristic, vertices minus edges plus faces, drops by one for each removed disk and does not change when two circles are glued (our own).
+**Definition.** The connected sum of two closed surfaces removes an open disk from each and glues the two boundary circles together. The Euler characteristic of a surface divided into polygons is vertices minus edges plus faces (our own).
 
 **Problem.** The Euler characteristic of a connected sum of closed surfaces is the sum of their Euler characteristics minus two.
 
@@ -95,7 +95,7 @@
 
 **nLab:** [Euler characteristic](https://ncatlab.org/nlab/show/Euler+characteristic). It says: “the Euler characteristic of their connected sum is the sum of their separate Euler characteristics, minus 2”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reflection across a cylinder makes two Möbius strips
 
@@ -111,7 +111,7 @@
 
 **Wikipedia:** [Klein bottle](https://en.wikipedia.org/wiki/Klein_bottle). It says: “Dissecting the Klein bottle results in two Möbius strips.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Möbius seam makes its boundary wrap twice
 
@@ -119,15 +119,15 @@
 
 *True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)). arXiv math.GT. Level 1: early undergraduate.
 
-**Definition.** Make a Möbius strip by gluing the two ends of a rectangle with a half twist, so the top edge at one end meets the bottom edge at the other and the midpoints meet.
+**Definition.** A Möbius strip is a rectangle with its two ends glued after a half twist. So the top edge at one end meets the bottom edge at the other, and the midpoints meet.
 
 **Problem.** The Möbius strip has one boundary circle. When the strip shrinks to its middle circle, the boundary goes around that circle twice.
 
-**How the definition helps.** The flipped seam joins the top edge to the bottom edge, so the two long edges form one boundary loop. Shrinking each crosswise segment to its midpoint respects the gluing, and each long edge then goes once around the centerline (our own proof). The boundary is made of both edges, so it goes around twice.
+**How the definition helps.** The flipped seam joins the top edge to the bottom edge, so the two long edges form one boundary loop. Shrinking each crosswise segment to its midpoint respects the gluing, and each long edge then goes once around the middle circle (our own proof). The boundary is made of both edges, so it goes around twice.
 
 **Wikipedia:** [Möbius strip](https://en.wikipedia.org/wiki/M%C3%B6bius_strip). It says: “The Möbius strip can be continuously transformed into its centerline”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A torus level set counts link components
 
@@ -139,11 +139,11 @@
 
 **Problem.** The torus link has gcd(p, q) components, where gcd means greatest common divisor. It is a knot exactly when p and q are coprime.
 
-**How the definition helps.** The equation describes all strands at once. Write d = gcd(p, q) and u = (q/d)x − (p/d)y; its coefficients are coprime, so by Bézout's identity u is one coordinate of a valid torus coordinate system (our own). The equation becomes du ∈ ℤ, which allows d values of u, each a whole circle.
+**How the definition helps.** The equation describes all strands at once. Write d = gcd(p, q) and u = (q/d)x − (p/d)y. The coefficients of u are coprime, so by Bézout's identity u is one coordinate of a valid torus coordinate system (our own). The equation becomes du ∈ ℤ, which allows d values of u, each a whole circle.
 
 **Wikipedia:** [Torus knot](https://en.wikipedia.org/wiki/Torus_knot). It says: “A torus link arises if p and q are not coprime”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Changing the cut leaves a closed braid unchanged
 
@@ -159,7 +159,7 @@
 
 **Wikipedia:** [Markov theorem](https://en.wikipedia.org/wiki/Markov_theorem). It says: “their closures are equivalent links”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Framed links make the Kauffman bracket an invariant with no correction
 
@@ -185,15 +185,15 @@
 
 *Rules out counterexamples.* MSC 57K10 (Knot theory), 57N37. arXiv math.GT. Level 2: later undergraduate.
 
-**Definition.** Two knots are equivalent when an ambient isotopy carries one onto the other: a continuous family of homeomorphisms of the whole surrounding space, starting at the identity. Because the whole space moves, the knot's complement keeps its homeomorphism type.
+**Definition.** An ambient isotopy is a continuous family of homeomorphisms of the whole surrounding space, starting at the identity. Two knots are equivalent when an ambient isotopy carries one onto the other.
 
 **Problem.** Under continuous isotopy through embeddings, every tame knot in ℝ³ is equivalent to the unknot. Under ambient isotopy, the trefoil is inequivalent to the unknot.
 
-**How the definition helps.** Ambient isotopy preserves the complement, so knot groups tell knots apart: the trefoil's is nonabelian and the unknot's is infinite cyclic (our own argument). Plain isotopy can shrink a knotted arc to a point while keeping each time slice embedded.
+**How the definition helps.** The last homeomorphism of an ambient isotopy carries one knot complement onto the other, so the fundamental groups of the complements agree (our own argument). The trefoil's group is nonabelian and the unknot's is infinite cyclic (our own argument). Plain isotopy can shrink a knotted arc to a point while keeping each time slice embedded.
 
 **Wikipedia:** [Knot theory](https://en.wikipedia.org/wiki/Knot_theory), [Ambient isotopy](https://en.wikipedia.org/wiki/Ambient_isotopy). It says: “However, this definition would make every knot equivalent to the unknot, as the knotted portions can be "contracted" down to a straight line.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Oriented knots have a well-defined connected sum
 
@@ -201,7 +201,7 @@
 
 *Rules out counterexamples.* MSC 57K10 (Knot theory). arXiv math.GT. Level 2: later undergraduate.
 
-**Definition.** Draw the two directed knots in separate disks and cut a short arc on the outer face of each. The oriented connected sum joins the ends by two disjoint arcs across the gap, without new crossings, so that both directions continue.
+**Definition.** Draw the two oriented knots, each with its chosen direction, in separate disks and cut a short arc on the outer face of each. The oriented connected sum joins the ends by two disjoint arcs across the gap, without new crossings, so that both directions continue.
 
 **Problem.** The oriented connected sum depends only on the oriented knot types, not the cut arcs or diagrams.
 
@@ -209,7 +209,7 @@
 
 **Wikipedia:** [Connected sum](https://en.wikipedia.org/wiki/Connected_sum). It says: “the oriented ambient isotopy class of the result is well-defined”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Oriented Seifert surfaces give an odd Euler characteristic
 
@@ -227,7 +227,7 @@
 
 **Paper or page:** [Möbius Strip has Euler Characteristic Zero](https://proofwiki.org/wiki/Möbius_Strip_has_Euler_Characteristic_Zero). It says: “Let M be a Möbius Strip. Then: χ(M) = 0”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Seifert circles and bands give a knot genus bound
 
@@ -235,11 +235,11 @@
 
 *True by definition.* MSC 57K10 (Knot theory). arXiv math.GT. Level 2: later undergraduate.
 
-**Definition.** Seifert's construction smooths each crossing of a directed diagram along the directions into s circles, fills them with disks, and joins the disks by one twisted band per crossing. The result is an oriented spanning surface with Euler characteristic s − c, one per disk minus one per band; knot genus is the least genus of any compact, connected, oriented spanning surface.
+**Definition.** The knot genus is the least genus of a compact, connected, oriented surface in space whose boundary is the knot. Seifert's construction smooths each crossing of an oriented diagram along the directions, which leaves s circles. It fills the circles with disks and joins the disks by one twisted band per crossing.
 
 **Problem.** If a knot diagram has c crossings and smoothing them gives s circles, its knot genus is at most (c − s + 1)/2.
 
-**How the definition helps.** The construction gives one oriented spanning surface, so its genus bounds the minimum without a search over all surfaces. Setting s − c = 1 − 2g for a surface with one boundary circle gives g = (c − s + 1)/2 (our own calculation). Seifert's construction ensures that the surface is embedded and consistently oriented.
+**How the definition helps.** The construction gives one oriented spanning surface, so its genus bounds the minimum without a search over all surfaces. Its Euler characteristic is s − c, one per disk minus one per band. Setting s − c = 1 − 2g for a surface with one boundary circle gives g = (c − s + 1)/2 (our own calculation). Seifert's construction ensures that the surface is embedded and consistently oriented.
 
 **Paper or page:** [Nudos y Superficies](https://arxiv.org/abs/2412.20945v1). It says: “se construye a partir de b bandas y d discos, entonces χ(F) = d − b”
 
@@ -253,17 +253,17 @@
 
 *True by definition.* MSC 57K10 (Knot theory). arXiv math.GT. Level 2: later undergraduate.
 
-**Definition.** The linking number of two directed link components is half their signed crossing count, so changing one crossing between them changes it by exactly one (our own). The absolute linking number of a link adds the absolute values over all pairs of components.
+**Definition.** The linking number of two oriented link components is half the signed count of the crossings between them (our own). The absolute linking number of a link adds the absolute values of the linking numbers over all pairs of components.
 
 **Problem.** Separating all components into disjoint balls requires at least the absolute linking number in crossing changes between different components.
 
-**How the definition helps.** Each mixed crossing change lowers the absolute linking number by at most one, and a split link has absolute linking number zero. Taking absolute values before adding prevents cancellation between different pairs. The signed count is an invariant because each Reidemeister move keeps it; an R2 move adds or removes two crossings of opposite sign.
+**How the definition helps.** Changing one crossing between two components changes their linking number by exactly one (our own). So each such crossing change lowers the absolute linking number by at most one, and a split link has absolute linking number zero. Taking absolute values before adding prevents cancellation between different pairs. The signed count is an invariant because each Reidemeister move keeps it: an R2 move adds or removes two crossings of opposite sign.
 
 **nLab:** [linking number](https://ncatlab.org/nlab/show/linking+number). It says: “An R2 move removes or introduces two crossings of opposite sign”
 
 **Paper or page:** [Slice-torus link invariants, combinatorial invariants, and positivity conditions](https://arxiv.org/abs/2008.06921v3). It says: “If there exists a splitting sequence with m mixed crossing changes, then \|ℓk\|(L) ≤ m”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tame knots have finite diagrams, so Reidemeister moves capture equivalence
 
@@ -271,7 +271,7 @@
 
 *Rules out counterexamples.* MSC 57K10 (Knot theory), 57M30. arXiv math.GT. Level 2: later undergraduate.
 
-**Definition.** A tame knot is a knot that an ambient isotopy carries onto a polygonal knot, a closed loop of finitely many straight segments in ℝ³. So every tame knot has a regular diagram with finitely many crossings.
+**Definition.** A tame knot is a knot that an ambient isotopy carries onto a polygonal knot, a closed loop of finitely many straight segments in ℝ³. A regular diagram is a plane projection with finitely many crossings, each a double point marked over and under (our own).
 
 **Problem.** Two regular diagrams of tame knots represent equivalent knots exactly when planar isotopies and finitely many Reidemeister moves relate them.
 
@@ -298,7 +298,7 @@
 
 **Wikipedia:** [Torus knot](https://en.wikipedia.org/wiki/Torus_knot). It says: “The (p,q) torus knot is equivalent to the (q,p) torus knot.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Conway's normalization fixes the Alexander polynomial by a skein relation
 
@@ -306,9 +306,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 57K14 (Knot polynomials), 57K10. arXiv math.GT. Level 2: later undergraduate.
 
-**Definition.** The Conway polynomial ∇ assigns to each oriented link a polynomial in z, with value 1 on the unknot. It obeys ∇(L₊) − ∇(L₋) = z∇(L₀) when three diagrams agree outside one disk, which holds a positive crossing, a negative crossing, or its oriented smoothing.
+**Definition.** The Conway polynomial ∇ assigns to each oriented link a polynomial in z, with value 1 on the unknot. It obeys the skein relation ∇(L₊) − ∇(L₋) = z∇(L₀). Here three diagrams agree outside one disk, which holds a positive crossing, a negative crossing, or the oriented smoothing.
 
-**Problem.** The Alexander–Conway polynomial of any oriented link can be computed from a diagram using the skein relation and the unknot value. It satisfies Δ(t²) = ∇(t − t⁻¹) for the suitably normalized Alexander polynomial.
+**Problem.** The skein relation and the unknot value determine the Conway polynomial of every oriented link. It gives the suitably normalized Alexander polynomial Δ by Δ(t²) = ∇(t − t⁻¹).
 
 **How the definition helps.** These two rules determine ∇, because crossing changes turn any diagram into an unlink and the smoothing has fewer crossings (our own). The rule applied to a curl gives zero for unlinks of two or more components (our own). Conway showed that this invariant equals the Alexander polynomial under the substitution Δ(t²) = ∇(t − t⁻¹).
 
@@ -324,9 +324,9 @@
 
 *True by definition.* MSC 57K14 (Knot polynomials), 57K10. arXiv math.GT. Level 2: later undergraduate.
 
-**Definition.** The normalized bracket X(L) is the Kauffman bracket ⟨L⟩, a Laurent polynomial in A from smoothing each crossing two ways, times (−A³)⁻ʷ⁽ᴸ⁾. The writhe w(L) counts positive minus negative crossings, so the factor cancels the −A±³ that the bracket gains under a type I move.
+**Definition.** The normalized bracket X(L) is the Kauffman bracket ⟨L⟩, a Laurent polynomial in A from smoothing each crossing two ways, times (−A³)⁻ʷ⁽ᴸ⁾. The writhe w(L) counts positive crossings minus negative crossings of the oriented diagram.
 
-**Problem.** X(L) is an invariant of oriented links. After the substitution A = t⁻¹ᐟ⁴, it is the Jones polynomial.
+**Problem.** The normalized bracket X(L) is an invariant of oriented links. After the substitution A = t⁻¹ᐟ⁴, it is the Jones polynomial.
 
 **How the definition helps.** Invariance follows because the factor undoes the only move that changes the bracket. Moves II and III change neither ⟨L⟩ nor w(L), while move I multiplies ⟨L⟩ by −A±³ and changes w(L) by ±1. The work lies in the bracket’s invariance under moves II and III.
 
@@ -351,7 +351,7 @@
 
 **Wikipedia:** [Alexander polynomial](https://en.wikipedia.org/wiki/Alexander_polynomial). It says: “the Alexander polynomial of a knot is the same polynomial for the mirror image knot.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Smoothing states make Jones polynomials multiply under knot sum
 
@@ -363,11 +363,11 @@
 
 **Problem.** The Jones polynomial of a connected sum of knots is the product of their Jones polynomials.
 
-**How the definition helps.** A state of the joined diagram is a pair of states, one per side, and the two circles at the join merge into one (our own). So the counts of circles after the first add, and the signed crossing counts add, making every factor multiply. The work lies in proving that this formula gives the Jones polynomial.
+**How the definition helps.** A state is one way to smooth every crossing, and a state of the joined diagram is a pair of states, one per side (our own). The two circles at the join merge into one, so the counts of circles after the first add (our own). The signed crossing counts also add, so every factor multiplies. The work lies in proving that this formula gives the Jones polynomial.
 
 **Wikipedia:** [Bracket polynomial](https://en.wikipedia.org/wiki/Bracket_polynomial). It says: “adding a circle disjoint from the rest of the diagram multiplies the bracket”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The bracket makes mirroring invert the Jones variable
 
@@ -393,7 +393,7 @@
 
 *True by definition.* MSC 57K14 (Knot polynomials), 57K10. arXiv math.GT. Level 2: later undergraduate.
 
-**Definition.** The Jones skein rule says t⁻¹V(D₊) − tV(D₋) = (√t − 1/√t)V(D₀) for oriented diagrams that agree except at one crossing, which is positive, negative or smoothed. The unknot has value one.
+**Definition.** The Jones polynomial V of an oriented link is fixed by two rules. The skein rule says t⁻¹V(D₊) − tV(D₋) = (√t − 1/√t)V(D₀) for diagrams that agree except at one crossing, which is positive, negative or smoothed. The unknot has value one.
 
 **Problem.** For a link with m components, setting √t equal to 1 gives the Jones polynomial the value (−2) raised to the power m − 1.
 
@@ -411,15 +411,15 @@
 
 *True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)). arXiv math.GT. Level 2: later undergraduate.
 
-**Definition.** A smooth surface in three-dimensional space is orientable if it has a continuous unit normal, a length-one arrow perpendicular to the surface at each point. A closed surface is the boundary of a solid, so the outward arrow is such a normal.
+**Definition.** A smooth surface in three-dimensional space is orientable if it has a continuous unit normal, a length-one arrow perpendicular to the surface at each point.
 
 **Problem.** Every smooth compact connected surface embedded in three-dimensional space with no boundary is orientable.
 
-**How the definition helps.** The outward normal varies continuously, so it orients the surface. The separation theorem for compact embedded surfaces without boundary supplies the inside and the outside (our own). An embedded Möbius strip has boundary, bounds no solid, and has no continuous normal.
+**How the definition helps.** The surface is the boundary of a solid, so the outward arrow is a continuous unit normal, which orients the surface. The separation theorem for compact embedded surfaces without boundary supplies the solid (our own). An embedded Möbius strip has boundary, bounds no solid, and has no continuous normal.
 
 **Wikipedia:** [Surface (topology)](https://en.wikipedia.org/wiki/Surface_%28topology%29). It says: “the boundary of a solid”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Capping and counting boundary circles classifies compact surfaces
 
@@ -427,7 +427,7 @@
 
 *Rules out counterexamples.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)). arXiv math.GT. Level 2: later undergraduate.
 
-**Definition.** Cap each boundary circle of a compact connected surface by gluing on a disk. Record the resulting closed surface and the number of disks used.
+**Definition.** The capped surface of a compact connected surface is the closed surface made by gluing a disk onto each boundary circle. The boundary count is the number of disks used.
 
 **Problem.** Two compact connected surfaces have the same topological type exactly when their capped surfaces have the same type and their boundary counts agree.
 
@@ -435,7 +435,7 @@
 
 **Wikipedia:** [Surface (topology)](https://en.wikipedia.org/wiki/Surface_%28topology%29). It says: “An alternative classification of compact connected surfaces with boundary is by orientability, genus, and the number of boundary components.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Closed surfaces are classified by Euler characteristic and orientability
 
@@ -469,7 +469,7 @@
 
 **Wikipedia:** [Klein bottle](https://en.wikipedia.org/wiki/Klein_bottle). It says: “There is a 2-1 covering map from the torus to the Klein bottle”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Local orientations detect whether the double cover is connected
 
@@ -485,7 +485,7 @@
 
 **Wikipedia:** [Orientability](https://en.wikipedia.org/wiki/Orientability). It says: “Around each point of M there are two local orientations.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Polyhedra whose surface is a manifold are classified by Euler characteristic
 
@@ -501,7 +501,7 @@
 
 **Wikipedia:** [Polyhedron](https://en.wikipedia.org/wiki/Polyhedron). It says: “For polyhedra defined in these ways, the classification of manifolds implies that the topological type of the surface is completely determined by the combination of its Euler characteristic and orientability.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Sphere quotients give lens spaces cyclic fundamental groups
 
@@ -509,15 +509,15 @@
 
 *True by definition.* MSC 57K30 (General topology of 3-manifolds), 57M10. arXiv math.GT. Level 2: later undergraduate.
 
-**Definition.** For coprime integers p ≥ 2 and q, the lens space L(p;q) is the unit sphere S³ in ℂ² modulo the group generated by (z,w) ↦ (exp(2πi/p)z, exp(2πiq/p)w). This group of order p fixes no point except by its identity, and S³ is simply connected (our own).
+**Definition.** For coprime integers p ≥ 2 and q, the lens space L(p;q) is the unit sphere S³ in ℂ² modulo the group generated by (z,w) ↦ (exp(2πi/p)z, exp(2πiq/p)w).
 
 **Problem.** For every q coprime to p, the fundamental group of L(p;q) is ℤ/pℤ.
 
-**How the definition helps.** The quotient map is then the universal cover, and its deck group ℤ/pℤ is the fundamental group (our own). The kth power fixes a point with z ≠ 0 only if p divides k. It fixes one with w ≠ 0 only if p divides kq, hence k (our own).
+**How the definition helps.** The group acts freely on the simply connected sphere S³, so the quotient map is the universal cover (our own). Its deck group, which is ℤ/pℤ, is then the fundamental group (our own). The action is free because the kth power fixes a point with z ≠ 0 only if p divides k. It fixes one with w ≠ 0 only if p divides kq, hence k (our own).
 
 **Wikipedia:** [Lens space](https://en.wikipedia.org/wiki/Lens_space). It says: “The fundamental group of all the lens spaces L(p;q₁,…, qₙ) is ℤ/pℤ independent of the qᵢ.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Sphere quotients identify lens spaces when q changes sign or inverts
 
@@ -525,15 +525,15 @@
 
 *True by definition.* MSC 57K30 (General topology of 3-manifolds), 57M10. arXiv math.GT. Level 2: later undergraduate.
 
-**Definition.** For coprime integers p ≥ 2 and q, L(p;q) is the unit sphere in ℂ² with points identified under the group generated by (z,w) ↦ (exp(2πi/p)z, exp(2πiq/p)w). A linear coordinate change carrying this group onto the group for q′ gives a homeomorphism L(p;q) → L(p;q′) (our own).
+**Definition.** For coprime integers p ≥ 2 and q, the lens space L(p;q) is the unit sphere in ℂ² with points identified under the group generated by (z,w) ↦ (exp(2πi/p)z, exp(2πiq/p)w).
 
 **Problem.** If q′ ≡ ±q or q′q ≡ ±1 modulo p, then L(p;q) and L(p;q′) are homeomorphic. The homeomorphism may reverse orientation.
 
-**How the definition helps.** Conjugating w carries the group for q onto the group for −q. If rq ≡ 1 modulo p, the rth power (exp(2πir/p)z, exp(2πi/p)w) generates the same group, and swapping coordinates makes it the generator for r. Combining these two moves gives all four cases.
+**How the definition helps.** A coordinate change that preserves the sphere and carries the group for q onto the group for q′ gives a homeomorphism L(p;q) → L(p;q′) (our own). Conjugating w carries the group for q onto the group for −q. If rq ≡ 1 modulo p, the rth power (exp(2πir/p)z, exp(2πi/p)w) generates the same group, and swapping coordinates makes it the generator for r. Combining these two moves gives all four cases.
 
 **Wikipedia:** [Lens space](https://en.wikipedia.org/wiki/Lens_space). It says: “they are "obviously" homeomorphic, as one can easily produce a homeomorphism. It is harder to show that these are the only homeomorphic lens spaces.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A polygon gluing gives the surface group relations
 
@@ -541,15 +541,15 @@
 
 *True by definition.* MSC 57M05 (Fundamental group, presentations, free differential calculus), 57K20. arXiv math.GT. Level 2: later undergraduate.
 
-**Definition.** Present a closed surface as a polygon whose edges are glued in pairs, with all vertices glued to one point. The edges then form one circle per pair, all meeting at that point, and the polygon is a disk glued along its boundary word.
+**Definition.** A polygon presentation of a closed surface is a polygon whose edges are glued in pairs, with all vertices glued to one point. The edges then form one circle per pair, all meeting at that point, and the polygon is a disk glued along its boundary word. The boundary word lists the edges once around the polygon, with an inverse for an edge traversed against its arrow.
 
-**Problem.** The fundamental group of this surface has one generator per edge pair. Its single relation sets the boundary word equal to the identity.
+**Problem.** A closed surface with a polygon presentation has a fundamental group with one generator per edge pair. Its single relation sets the boundary word equal to the identity.
 
-**How the definition helps.** By the van Kampen theorem, gluing a disk to circles meeting at a point adds exactly one relation, the word along the disk’s boundary (our own). The circles give one free generator each. The word uses the inverse of an edge traversed against its arrow.
+**How the definition helps.** By the van Kampen theorem, gluing a disk to circles meeting at a point adds exactly one relation, the word along the disk’s boundary (our own). The circles give one free generator each.
 
 **nLab:** [surface](https://ncatlab.org/nlab/show/surface). It says: “the attaching map is a representative in this free group of the composition of group commutators”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Knot complement groups are invariant without checking diagram moves
 
@@ -565,7 +565,7 @@
 
 **Wikipedia:** [Knot group](https://en.wikipedia.org/wiki/Knot_group). It says: “Such a homeomorphism restricts onto a homeomorphism of the complements of the knots, and this restricted homeomorphism induces an isomorphism of fundamental groups.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The common torus gives the torus knot group relation
 
@@ -581,7 +581,7 @@
 
 **Wikipedia:** [Torus knot](https://en.wikipedia.org/wiki/Torus_knot). It says: “the knot group of a torus knot has the presentation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Wirtinger generators give every knot group the same abelianization
 
@@ -597,7 +597,7 @@
 
 **Wikipedia:** [Wirtinger presentation](https://en.wikipedia.org/wiki/Wirtinger_presentation). It says: “The abelianization of the group is the integers.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Closed lifts identify the subgroup of a covering
 
@@ -613,7 +613,7 @@
 
 **nLab:** [monodromy](https://ncatlab.org/nlab/show/monodromy). It says: “it is independent of the choice of γ in the given homotopy class of paths due to the homotopy-lifting property”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining universal covers by a universal property makes them unique
 
@@ -657,15 +657,15 @@
 
 *Rules out counterexamples.* MSC 57M10 (Covering spaces and low-dimensional topology), 55Q05. arXiv math.AT. Level 2: later undergraduate.
 
-**Definition.** A group acts on a space by homeomorphisms, and each point has an open neighborhood U that meets none of its translates gU for g ≠ 1. The orbit space identifies points in the same orbit.
+**Definition.** A covering space action is an action of a group on a space by homeomorphisms with disjoint translates. That is, each point has an open neighborhood U that meets none of its translates gU for g ≠ 1. The orbit space identifies points in the same orbit.
 
-**Problem.** The orbit map of such an action is a covering map. If the original space is path-connected and simply connected, the orbit space has fundamental group isomorphic to the acting group.
+**Problem.** The orbit map of a covering space action is a covering map. If the original space is path-connected and simply connected, the orbit space has fundamental group isomorphic to the acting group.
 
 **How the definition helps.** The translates of such a U are disjoint sheets, each mapped homeomorphically onto the image of U, so the orbit map is a covering (our own). In a simply connected space, a loop’s lift ends at a unique translate of its start, which matches loop classes with group elements (our own). A free action is not enough: rational translations of the line have dense orbits (our own).
 
 **nLab:** [fundamental theorem of covering spaces](https://ncatlab.org/nlab/show/fundamental+theorem+of+covering+spaces). It says: “the automorphism group of the universal covering space of X coincides with the fundamental group π₁(X,x) itself”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Evenly covered neighborhoods guarantee lifts of whole paths
 
@@ -681,7 +681,7 @@
 
 **nLab:** [covering space](https://ncatlab.org/nlab/show/covering+space). It says: “by the triviality of the covering space over Uₓⱼ and the first argument above, there is a unique lift”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Pairs with matching images let coverings change base spaces
 
@@ -697,7 +697,7 @@
 
 **nLab:** [pullback bundle](https://ncatlab.org/nlab/show/pullback+bundle). It says: “the pullback bundle f∗ E → Y is (if it exists) simply the pullback of p along f, regarded as a bundle over Y.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Path classes build a simply connected covering space
 
@@ -705,15 +705,15 @@
 
 *True by definition.* MSC 57M10 (Covering spaces and low-dimensional topology), 55Q05. arXiv math.AT. Level 2: later undergraduate.
 
-**Definition.** Take the paths from a fixed point, identify those that deform into each other with both endpoints fixed, and project each class to its endpoint. A basic open set around a class consists of its continuations by paths inside a path-connected open set whose loops contract in the space.
+**Definition.** The space of path classes has as points the paths from a fixed point, identified when they deform into each other with both endpoints fixed. It projects each class to its endpoint. A basic open set around a class consists of its continuations by paths inside a path-connected open set whose loops contract in the space.
 
-**Problem.** A path-connected, locally path-connected space has a simply connected covering space if every point has a neighborhood whose loops contract in the space.
+**Problem.** Let every point of a path-connected, locally path-connected space have a neighborhood whose loops contract in the space. Then the space of path classes is a simply connected covering space.
 
 **How the definition helps.** A path class remembers how it reached its endpoint, so a closed lift must project to a loop that contracts (our own). The neighborhood condition makes the projection a covering, because continuations to the same nearby endpoint give the same class (our own). Lifting initial segments shows the cover is path-connected, and lifting a contraction shows each loop upstairs contracts (our own).
 
 **nLab:** [universal covering space](https://ncatlab.org/nlab/show/universal+covering+space). It says: “whose points are homotopy classes of paths in X starting at x₀, with the projection X⁽¹⁾ → X projecting to the endpoint of a path.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Allowing the empty manifold makes it a manifold of every dimension
 
@@ -721,11 +721,11 @@
 
 *True by definition. Confidence: low.* MSC 57N99 (Topological manifolds), 54A05. arXiv math.GT, math.GN. Level 2: later undergraduate.
 
-**Definition.** For n ≥ 0, a topological n-manifold is a second-countable Hausdorff space in which every point has a neighborhood homeomorphic to ℝⁿ. The empty space has no points to test, so it meets every condition for every n.
+**Definition.** For n ≥ 0, a topological n-manifold is a second-countable Hausdorff space in which every point has a neighborhood homeomorphic to ℝⁿ.
 
 **Problem.** The empty space is an n-manifold for every n. So the invariance of dimension, which says that a manifold has only one dimension, holds only for nonempty manifolds.
 
-**How the definition helps.** The empty family is a countable base, and the Hausdorff and chart conditions hold vacuously. Since this works for every n, uniqueness of dimension needs a nonempty manifold (our own).
+**How the definition helps.** The empty space has no points to test, so the Hausdorff and chart conditions hold for every n, and the empty family is a countable base. Since this works for every n, uniqueness of dimension needs a nonempty manifold (our own).
 
 **Paper or page:** [Empty Topological Space is n-Manifold](https://proofwiki.org/wiki/Empty_Topological_Space_is_n-Manifold), [Empty Topological Space is Hausdorff](https://proofwiki.org/wiki/Empty_Topological_Space_is_Hausdorff). It says: “Let T = (∅, {∅}) be the empty topological space. Then T is a topological n-manifold for every n ∈ ℕ.”
 
@@ -748,7 +748,7 @@
 
 **Wikipedia:** [Euler characteristic](https://en.wikipedia.org/wiki/Euler_characteristic). It says: “If X is a finite CW-complex and A is a subcomplex, then χ(X) = χ(A) + χ(X/A) − 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cell counts make Euler characteristic multiply on products
 
@@ -764,7 +764,7 @@
 
 **Wikipedia:** [Euler characteristic](https://en.wikipedia.org/wiki/Euler_characteristic). It says: “Also, the Euler characteristic of any product space M × N is χ(M × N) = χ(M) · χ(N).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Cell counts make Euler characteristic scale by the covering degree
 
@@ -772,15 +772,15 @@
 
 *True by definition.* MSC 57Q05 (General topology of complexes), 57M10. arXiv math.AT, math.GT. Level 2: later undergraduate.
 
-**Definition.** The Euler characteristic χ of a finite CW complex is the alternating sum of its numbers of cells in each dimension. It also equals the alternating sum of the Betti numbers. In a k-sheeted cover, each cell lifts to exactly k cells of the same dimension (our own).
+**Definition.** The Euler characteristic χ of a finite CW complex is the alternating sum of its numbers of cells in each dimension. A k-sheeted cover is a covering map under which every point has exactly k preimages (our own).
 
 **Problem.** A k-sheeted cover of a finite CW complex has k times its Euler characteristic.
 
-**How the definition helps.** The lifted cells make the cover a CW complex with k times as many cells in each dimension, so χ multiplies by k. Each characteristic map lifts from its disk in exactly k ways because the disk is simply connected (our own).
+**How the definition helps.** Each cell lifts to exactly k cells of the same dimension, because its characteristic map from a simply connected disk lifts in exactly k ways (our own). The lifted cells make the cover a CW complex with k times as many cells in each dimension, so χ multiplies by k.
 
 **Wikipedia:** [Euler characteristic](https://en.wikipedia.org/wiki/Euler_characteristic). It says: “Similarly, for a k-sheeted covering space M̃ → M, one has χ(M̃) = k · χ(M).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The derivative frames regular fibers through a homotopy
 
@@ -788,7 +788,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 57R15 (Specialized structures on manifolds (spin manifolds, framed manifolds, etc.)), 57R35. arXiv math.DG. Level 2: later undergraduate.
 
-**Definition.** A normal framing of a submanifold is a smooth choice of basis for its normal directions, the tangent directions modulo those along it. On a regular fiber, the derivative maps the normal directions isomorphically onto the tangent space at the target value, so one basis there frames the whole fiber.
+**Definition.** A normal framing of a submanifold is a smooth choice of basis for its normal directions, the tangent directions modulo those along it. On the fiber over a regular value, the derivative maps the normal directions isomorphically onto the tangent space at that value. The induced framing of the fiber is the preimage of one chosen basis of that tangent space.
 
 **Problem.** Take smoothly homotopic maps from a compact manifold without boundary to a sphere, and fix a basis at a common regular value. Then a submanifold of the product with an interval joins the two fibers, with a normal framing extending both induced framings.
 
@@ -806,17 +806,17 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 57R25 (Vector fields, frame fields in differential topology), 58A05. arXiv math.DG. Level 2: later undergraduate.
 
-**Definition.** A vector field on a manifold with boundary is tangent to the boundary if at each boundary point its arrow lies in the boundary’s tangent space. Then flow lines starting on the boundary stay in it, and flow lines starting inside never reach it (our own).
+**Definition.** A vector field on a manifold with boundary is tangent to the boundary if at each boundary point its arrow lies in the boundary’s tangent space.
 
 **Problem.** On a compact smooth manifold with boundary, a smooth vector field tangent to the boundary has a flow for all real times.
 
-**How the definition helps.** Since no flow line can leave, compactness extends every solution to all real times (our own). Tangency gives solutions inside the boundary, and uniqueness keeps other trajectories off it (our own). Without tangency, the constant field 1 on the closed unit interval flows out through its right endpoint (our own).
+**How the definition helps.** Tangency gives solutions inside the boundary, and uniqueness keeps other flow lines off it (our own). So no flow line can leave, and compactness extends every solution to all real times (our own). Without tangency, the constant field 1 on the closed unit interval flows out through its right endpoint (our own).
 
 **nLab:** [flow of a vector field](https://ncatlab.org/nlab/show/flow+of+a+vector+field). It says: “Then v has a unique maximal flow”
 
 **Wikipedia:** [Vector field](https://en.wikipedia.org/wiki/Vector_field). It says: “On a compact manifold without boundary, every smooth vector field is complete.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Compact support prevents a flow from escaping in finite time
 
@@ -824,7 +824,7 @@
 
 *Rules out counterexamples.* MSC 57R25 (Vector fields, frame fields in differential topology), 58A05. arXiv math.DG. Level 2: later undergraduate.
 
-**Definition.** A vector field has compact support if it vanishes outside some compact set, so every point outside that set stays fixed under the flow. The field is complete if the solution through every point exists for all real times.
+**Definition.** A vector field has compact support if it vanishes outside some compact set. The field is complete if the solution through every point exists for all real times.
 
 **Problem.** Every smooth vector field with compact support on a manifold without boundary is complete.
 
@@ -832,7 +832,7 @@
 
 **Wikipedia:** [Vector field](https://en.wikipedia.org/wiki/Vector_field). It says: “In particular, compactly supported vector fields on a manifold are complete.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The flow definition of the bracket detects commuting flows
 
@@ -848,7 +848,7 @@
 
 **nLab:** [Lie derivative](https://ncatlab.org/nlab/show/Lie+derivative), [Lie bracket of vector fields](https://ncatlab.org/nlab/show/Lie+bracket+of+vector+fields). It says: “Alternatively, we can set \[u,v\] = ℒᵤ v = −ℒᵥ u”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Constant ends make smooth homotopies easy to join
 
@@ -856,7 +856,7 @@
 
 *True by definition.* MSC 57R35 (Differentiable mappings in differential topology), 58A05. arXiv math.DG. Level 2: later undergraduate.
 
-**Definition.** A smooth homotopy is a smooth family of maps from time zero to time one. In the constant-end convention, the family equals its first map near time zero and its last map near time one. So two such families can run one after the other and stay smooth.
+**Definition.** A smooth homotopy is a smooth family of maps from time zero to time one. In the constant-end convention, the family equals its first map near time zero and its last map near time one.
 
 **Problem.** Smooth homotopy is an equivalence relation on smooth maps between two manifolds, including when the maps must stay fixed on a specified subset.
 
@@ -892,11 +892,11 @@
 
 *Rules out counterexamples.* MSC 57R35 (Differentiable mappings in differential topology). arXiv math.DG. Level 2: later undergraduate.
 
-**Definition.** A smooth map is proper if the inverse image of every compact set is compact. Between manifolds of equal dimension, a value is regular if the derivative is invertible at every preimage, so the map is a local diffeomorphism near each one.
+**Definition.** A smooth map is proper if the inverse image of every compact set is compact. Between manifolds of equal dimension, a value is regular if the derivative is invertible at every preimage.
 
 **Problem.** For a proper smooth map between manifolds of equal dimension without boundary, the number of preimages is finite and constant near each regular value.
 
-**How the definition helps.** Properness makes the regular fiber compact and discrete, hence finite, and keeps extra preimages from arriving from far away (our own). The rest of the source, outside small patches around the preimages, has closed image by properness, and nearby values avoid it (our own). Without properness, t ↦ (cos t, sin t) on (0, 4π) hits (1, 0) once and nearby circle points twice (our own).
+**How the definition helps.** By the inverse function theorem, the map is a diffeomorphism on a small patch around each preimage of a regular value. So the fiber is discrete, and properness makes it compact, hence finite (our own). The rest of the source, outside these patches, has closed image by properness, and nearby values avoid it (our own). Without properness, t ↦ (cos t, sin t) on (0, 4π) hits (1, 0) once and nearby circle points twice (our own).
 
 **nLab:** [local diffeomorphism](https://ncatlab.org/nlab/show/local+diffeomorphism). It says: “f restricted to U is a diffeomorphism onto its image”
 
@@ -931,11 +931,11 @@
 
 *Rules out counterexamples.* MSC 57R35 (Differentiable mappings in differential topology), 58A05. arXiv math.DG. Level 2: later undergraduate.
 
-**Definition.** A target point is a regular value if the derivative is onto the target tangent space at every preimage. Then near each preimage the map is a coordinate projection (our own).
+**Definition.** A target point of a smooth map is a regular value if the derivative is onto the target tangent space at every preimage.
 
-**Problem.** For a smooth map between manifolds without boundary, each nonempty regular fiber is an embedded submanifold, locally a coordinate slice. Its dimension equals the source dimension minus the target dimension.
+**Problem.** For a smooth map between manifolds without boundary, each nonempty fiber over a regular value is an embedded submanifold, locally a coordinate slice. Its dimension equals the source dimension minus the target dimension.
 
-**How the definition helps.** A fiber of a coordinate projection is a coordinate slice whose dimension is the source dimension minus the target dimension. The inverse function theorem supplies those coordinates (our own). Without regularity, the zero fiber of (x, y) ↦ xy is two crossing axes (our own).
+**How the definition helps.** Near each preimage of a regular value, the inverse function theorem supplies coordinates in which the map is a coordinate projection (our own). A fiber of a coordinate projection is a coordinate slice whose dimension is the source dimension minus the target dimension. Without regularity, the zero fiber of (x, y) ↦ xy is two crossing axes (our own).
 
 **nLab:** [regular value](https://ncatlab.org/nlab/show/regular+value). It says: “at a regular value q ∈ Y is a smooth manifold of X.”
 
@@ -969,11 +969,11 @@
 
 *Rules out counterexamples.* MSC 57R35 (Differentiable mappings in differential topology), 57R40. arXiv math.DG. Level 2: later undergraduate.
 
-**Definition.** Two embedded submanifolds meet transversely if, at every common point, their tangent spaces together span the ambient tangent space. Then their local defining equations, one per codimension, stay independent when combined (our own).
+**Definition.** Two embedded submanifolds meet transversely if, at every common point, their tangent spaces together span the ambient tangent space.
 
 **Problem.** In a smooth manifold without boundary, a nonempty transverse intersection of two embedded submanifolds without boundary is an embedded submanifold. Its codimension is the sum of their codimensions.
 
-**How the definition helps.** The combined equations are independent, so the regular value theorem gives a submanifold losing one dimension per equation (our own). So codimensions add. Without transversality, the surfaces z = 0 and z = xy meet in two crossing lines (our own).
+**How the definition helps.** Each submanifold is locally the zero set of independent equations, one per codimension, and transversality keeps the combined equations independent (our own). So the regular value theorem gives a submanifold that loses one dimension per equation, and codimensions add (our own). Without transversality, the surfaces z = 0 and z = xy meet in two crossing lines (our own).
 
 **Wikipedia:** [Transversality](https://en.wikipedia.org/wiki/Transversality). It says: “their separate tangent spaces at that point together generate the tangent space of the ambient manifold at that point”
 
@@ -995,7 +995,7 @@
 
 **nLab:** [partition of unity](https://ncatlab.org/nlab/show/partition+of+unity). It says: “Paracompact smooth manifolds admit locally finite smooth partitions of unity subordinate to any open cover”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Second countability excludes the long line from the embedding theorem
 
@@ -1003,15 +1003,15 @@
 
 *Rules out counterexamples.* MSC 57R40 (Embeddings in differential topology), 58A05. arXiv math.DG. Level 2: later undergraduate.
 
-**Definition.** A space is second countable if a countable family of open sets gives every open set as a union. Every subset of Euclidean space has this property, from balls with rational centers and radii, so smooth manifolds must assume it to embed (our own).
+**Definition.** A space is second countable if a countable family of open sets gives every open set as a union.
 
-**Problem.** Every finite-dimensional smooth manifold without boundary admits a smooth embedding into some Euclidean space. An embedding identifies the manifold smoothly with a submanifold carrying the topology inherited from that space.
+**Problem.** Every finite-dimensional smooth manifold without boundary that is Hausdorff and second countable admits a smooth embedding into some Euclidean space. An embedding identifies the manifold smoothly with a submanifold carrying the topology inherited from that space.
 
-**How the definition helps.** A space that embeds in Euclidean space inherits a countable base, so the long line, with smooth charts but no countable base, must be excluded (our own). With second countability and the Hausdorff property, Whitney’s embedding theorem builds the embedding (our own).
+**How the definition helps.** Every subset of Euclidean space is second countable, by the balls with rational centers and radii, so a manifold that embeds must be second countable (our own). This excludes the long line, which has smooth charts but is not second countable (our own). With second countability and the Hausdorff property, Whitney’s embedding theorem builds the embedding (our own).
 
 **nLab:** [Whitney embedding theorem](https://ncatlab.org/nlab/show/Whitney+embedding+theorem). It says: “It is easier to see that every smooth manifold embeds into the Euclidean space of some dimension”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Slice charts make smooth graphs embedded submanifolds
 
@@ -1027,7 +1027,7 @@
 
 **nLab:** [submanifold](https://ncatlab.org/nlab/show/submanifold). It says: “For each point σ ∈ Σ there is a coordinate chart”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tangent-map degree makes turning number invariant through immersed curves
 
@@ -1035,7 +1035,7 @@
 
 *True by definition.* MSC 57R42 (Immersions in differential topology), 55M25, 53A04. arXiv math.GT, math.DG. Level 2: later undergraduate.
 
-**Definition.** For a smooth immersion γ: S¹ → ℝ², a closed plane curve with nonzero velocity everywhere, the turning number is the degree of the unit tangent map γ′/‖γ′‖: S¹ → S¹.
+**Definition.** A smooth immersion γ: S¹ → ℝ² is a closed plane curve with nonzero velocity everywhere. Its turning number is the degree of the unit tangent map γ′/‖γ′‖: S¹ → S¹.
 
 **Problem.** The turning number stays fixed in a deformation through immersed closed plane curves with continuously varying velocities.
 
@@ -1043,7 +1043,7 @@
 
 **Wikipedia:** [Regular homotopy](https://en.wikipedia.org/wiki/Regular_homotopy). It says: “two immersions are regularly homotopic if and only if they have the same turning number – equivalently, total curvature; equivalently, if and only if their Gauss maps have the same degree/winding number.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The critical point condition makes the Hessian intrinsic
 
@@ -1051,15 +1051,15 @@
 
 *Rules out counterexamples.* MSC 57R70 (Critical points and critical submanifolds in differential topology), 58A05. arXiv math.DG. Level 2: later undergraduate.
 
-**Definition.** A critical point of a smooth real function is a point where its first derivative vanishes. There the chain rule term with first derivatives drops out, so the Hessian, the matrix of second partials, changes like a bilinear form (our own).
+**Definition.** A critical point of a smooth real function is a point where its first derivative vanishes. The Hessian of the function in given coordinates is the matrix of its second partial derivatives.
 
 **Problem.** At a critical point, the Hessian matrices in different coordinates represent the same symmetric bilinear form on tangent vectors. They have the same counts of positive and negative eigenvalues.
 
-**How the definition helps.** Under a change of coordinates with Jacobian J, the Hessian becomes JᵀHJ plus a term with the first derivatives, which is zero at a critical point (our own). Sylvester’s law of inertia then keeps the counts of positive and negative eigenvalues. Away from critical points this fails: f = x has second derivative 0 in x but 2 in y, where x = y + y².
+**How the definition helps.** Under a change of coordinates with Jacobian J, the Hessian becomes JᵀHJ plus a term with first derivatives, which vanishes at a critical point (our own). Sylvester’s law of inertia then keeps the counts of positive and negative eigenvalues. Away from critical points this fails: f = x has second derivative 0 in x but 2 in y, where x = y + y².
 
 **nLab:** [Hessian](https://ncatlab.org/nlab/show/Hessian). It says: “descends to the tangent space at x, and is pronounced as the Hessian of φ at the critical point x.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Dihedral representations make Fox coloring counts link invariants
 
@@ -1067,15 +1067,15 @@
 
 *True by definition. Confidence: medium.* MSC 57K10 (Knot theory), 57M05. arXiv math.GT. Level 3: graduate.
 
-**Definition.** For n ≥ 3, a Fox n-coloring is a homomorphism from the link group to the symmetries of a regular n-gon that sends every meridian to a reflection. In a diagram, it labels each arc by a residue modulo n (our own). At each crossing, twice the over label equals the sum of the under labels (our own).
+**Definition.** The link group is the fundamental group of the complement of a link, and a meridian is a loop that circles one strand once. For n ≥ 3, a Fox n-coloring is a homomorphism from the link group to the symmetry group of a regular n-gon. It must send every meridian to a reflection.
 
-**Problem.** The number of Fox n-colorings, including the constant colorings, does not depend on the link diagram. In particular, the existence of a nonconstant Fox 3-coloring is a link invariant.
+**Problem.** A diagram labeling gives each arc a residue modulo n, with twice the over label equal to the sum of the under labels at each crossing. The number of diagram labelings equals the number of Fox n-colorings, so it does not depend on the link diagram (our own).
 
-**How the definition helps.** The count is defined from the link group and its meridians, which link equivalences preserve, so it does not depend on the diagram (our own). Label i stands for the reflection tsⁱ, and each Wirtinger relation becomes the crossing rule (our own). Exactly n colorings are constant, so a count above n shows a nonconstant coloring.
+**How the definition helps.** A Fox n-coloring is defined from the link group and its meridians alone, and link equivalences preserve both, so the count needs no diagram (our own). A diagram presents the link group with one meridian generator per arc and one relation per crossing (our own). Label i stands for the reflection tsⁱ, with s the rotation by 2π/n and t one reflection, and each relation becomes the crossing rule (our own). Exactly n labelings are constant, so the existence of a nonconstant labeling is also a link invariant.
 
 **Wikipedia:** [Fox n-coloring](https://en.wikipedia.org/wiki/Fox_n-coloring). It says: “Such reflections correspond to elements tsⁱ of the dihedral group, where t is a reflection and s is a generating (2π/n) rotation of the n-gon.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Gauss map degree makes linking number invariant under isotopy
 
@@ -1111,7 +1111,7 @@
 
 **Wikipedia:** [Linking number](https://en.wikipedia.org/wiki/Linking_number). It says: “More generally, if either of the curves is simple, then the first homology group of its complement is isomorphic to Z. In this case, the linking number is determined by the homology class of the other curve.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Knot genus from orientable surfaces shows the unknot is not a sum
 
@@ -1119,11 +1119,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 57K10 (Knot theory), 57K14. arXiv math.GT. Level 3: graduate.
 
-**Definition.** The genus of a tame knot in S³ is the least genus of a compact connected orientable surface embedded in S³ with the knot as its boundary. Genus zero means the knot bounds a disk, so only the unknot has genus zero.
+**Definition.** The genus of a tame knot in S³ is the least genus of a compact connected orientable surface in S³ whose boundary is the knot.
 
 **Problem.** Knot genus is additive: the genus of K₁ \# K₂ is the genus of K₁ plus the genus of K₂. So a sum of two nontrivial knots is never the unknot.
 
-**How the definition helps.** Each nontrivial summand has positive genus, so additivity gives the sum positive genus, while the unknot has genus zero (our own deduction). Schubert’s genus additivity theorem supplies the equality.
+**How the definition helps.** A knot of genus zero bounds a disk, so only the unknot has genus zero. So each nontrivial summand has positive genus, and additivity gives the sum positive genus (our own deduction). Schubert’s genus additivity theorem supplies the equality.
 
 **Wikipedia:** [Seifert surface](https://en.wikipedia.org/wiki/Seifert_surface), [Connected sum](https://en.wikipedia.org/wiki/Connected_sum). It says: “In three dimensions, the unknot cannot be written as the sum of two non-trivial knots. This fact follows from additivity of knot genus”
 
@@ -1137,11 +1137,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 57K10 (Knot theory), 57K14. arXiv math.GT. Level 3: graduate.
 
-**Definition.** A Seifert surface for a tame oriented link in S³ is a compact connected oriented surface embedded in S³ whose oriented boundary is the link. Being oriented, it has a positive side, so each loop on it can be pushed off to that side and linked with other loops.
+**Definition.** A Seifert surface for a tame oriented link in S³ is a compact connected oriented surface embedded in S³ whose oriented boundary is the link. Being oriented, it has a positive side, so each loop on it can be pushed off to that side. For basis loops of its first homology, the Seifert matrix entry Vᵢⱼ is the linking number of loop i with the pushed-off loop j.
 
-**Problem.** Every tame oriented link has a Seifert surface, by Seifert’s construction. Its integral Seifert matrix V satisfies V − Vᵀ = the intersection matrix with matching sign conventions, and det(V − tVᵀ) is the one-variable Alexander polynomial up to a unit.
+**Problem.** Every tame oriented link has a Seifert surface, and its Seifert matrix V has integer entries. Up to a unit, det(V − tVᵀ) is the Alexander polynomial of the link.
 
-**How the definition helps.** The positive side lets one set Vᵢⱼ to the linking number of loop i with the positive push-off of loop j, an integer (our own explanation). Pushing to the positive side minus pushing to the negative side counts intersections, which gives V − Vᵀ. Seifert’s algorithm, joining separate pieces by tubes, gives existence, and the Seifert matrix formula gives the Alexander polynomial.
+**How the definition helps.** Because the surface has a positive side, each push-off is well defined, so each linking number Vᵢⱼ is a well-defined integer (our own explanation). The positive push-off minus the negative push-off counts intersections, so V − Vᵀ is the intersection matrix of the basis loops, up to sign convention. Seifert’s algorithm, joining separate pieces by tubes, gives existence, and the Seifert matrix formula gives the Alexander polynomial.
 
 **Wikipedia:** [Seifert surface](https://en.wikipedia.org/wiki/Seifert_surface). It says: “The standard Möbius strip has the unknot for a boundary but is not a Seifert surface for the unknot because it is not orientable.”
 
@@ -1163,7 +1163,7 @@
 
 **Wikipedia:** [Connected sum](https://en.wikipedia.org/wiki/Connected_sum), [Prime knot](https://en.wikipedia.org/wiki/Prime_knot). It says: “Under this operation, oriented knots in 3-space form a commutative monoid with unique prime factorization, which allows us to define what is meant by a prime knot.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Reduced alternating diagrams minimize crossings
 
@@ -1189,7 +1189,7 @@
 
 *True by definition. Confidence: medium.* MSC 57K10 (Knot theory). arXiv math.GT. Level 3: graduate.
 
-**Definition.** In a plane diagram of two disjoint oriented knots, each crossing between them gets a sign, +1 or −1, from which strand passes over and the directions of both strands. The linking number is half the sum of these signs. Neither the set of crossings nor the sign rule depends on which knot is named first.
+**Definition.** Take a plane diagram of two disjoint oriented knots. Each crossing between them has a sign, +1 or −1, fixed by which strand passes over and by both directions. The linking number is half the sum of these signs.
 
 **Problem.** The linking number is unchanged when the two knots switch roles.
 
@@ -1197,7 +1197,7 @@
 
 **nLab:** [linking number](https://ncatlab.org/nlab/show/linking+number). It says: “The linking number of Cᵢ with Cⱼ where Cᵢ and Cⱼ are distinct components of D, is to be one half of the sum of the signs of the crossings of Cᵢ with Cⱼ”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Alexander covering module gives monic polynomials for fibered knots
 
@@ -1205,15 +1205,15 @@
 
 *True by definition.* MSC 57K10 (Knot theory), 57K14. arXiv math.GT. Level 3: graduate.
 
-**Definition.** A knot is fibered if its exterior is a surface bundle over the circle with connected fiber F and return map g: F → F. Then the infinite cyclic cover is F × ℝ, so its first homology is H₁(F; ℤ), with t acting by the map A that g induces. The Alexander polynomial generates the zeroth Fitting ideal of this module over ℤ\[t,t⁻¹\].
+**Definition.** A knot is fibered if its exterior is a surface bundle over the circle, with connected fiber F and return map g: F → F. The Alexander module is the first homology of the infinite cyclic cover of the exterior, where t acts by the deck translation. The Alexander polynomial is the determinant of a square matrix over ℤ\[t, t⁻¹\] that presents this module.
 
 **Problem.** For a fibered knot the Alexander polynomial is det(tI − A) up to a factor ±tⁿ, where A is the action of g on H₁(F; ℤ). So it is monic and has constant term ±1.
 
-**How the definition helps.** The module is H₁(F; ℤ), free abelian of finite rank with t acting by A, so tI − A is a square presentation and its determinant generates the ideal (our own calculation). Its leading coefficient is 1, and its constant term is ±det(A) = ±1 because A is invertible over ℤ.
+**How the definition helps.** For a fibered knot the infinite cyclic cover is F × ℝ, so the Alexander module is H₁(F; ℤ), with t acting by A (our own calculation). This module is free abelian of finite rank, so tI − A is a square presentation matrix, and its determinant is the Alexander polynomial (our own calculation). Its leading coefficient is 1, and its constant term is ±det(A) = ±1 because A is invertible over ℤ.
 
 **Wikipedia:** [Fibered knot](https://en.wikipedia.org/wiki/Fibered_knot), [Alexander polynomial](https://en.wikipedia.org/wiki/Alexander_polynomial). It says: “The Alexander polynomial of a fibered knot is monic, i.e. the coefficients of the highest and lowest powers of t are plus or minus 1.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Knot quandle maps make diagram coloring counts invariant
 
@@ -1221,11 +1221,11 @@
 
 *True by definition.* MSC 57K12 (Generalized knots (virtual knots, welded knots, quandles, etc.)), 57K10. arXiv math.GT. Level 3: graduate.
 
-**Definition.** For a finite quandle Q, a Q-coloring of an oriented knot diagram gives each arc an element of Q, so that crossing an overarc of color b in its positive normal direction turns underarc color a into a ▷ b. These are exactly the homomorphisms to Q from the knot quandle, which has one generator per arc and one such relation per crossing.
+**Definition.** A quandle is a set Q with an operation ▷ that obeys three axioms, which we omit, modelled on conjugation in a group. A Q-coloring of an oriented knot diagram gives each arc an element of Q. At each crossing, an underarc of color a that passes under color b in the overarc’s positive normal direction continues as a ▷ b.
 
 **Problem.** For any finite quandle Q, the number of Q-colorings does not depend on the oriented knot diagram.
 
-**How the definition helps.** A coloring is the same as a homomorphism from the knot quandle to Q, because the diagram presents that quandle. The knot quandle depends only on the oriented knot, so every diagram has the same number of colorings (our own deduction).
+**How the definition helps.** The knot quandle of a diagram has one generator per arc and one relation of this form per crossing. So a Q-coloring is the same as a homomorphism from the knot quandle to Q. The knot quandle depends only on the oriented knot, so every diagram has the same number of Q-colorings (our own deduction).
 
 **Wikipedia:** [Racks and quandles](https://en.wikipedia.org/wiki/Racks_and_quandles). It says: “Less powerful but more easily computable invariants of knots may be obtained by counting the homomorphisms from the knot quandle to a fixed quandle Q.”
 
@@ -1239,15 +1239,15 @@
 
 *True by definition.* MSC 57K14 (Knot polynomials), 57M05. arXiv math.GT. Level 3: graduate.
 
-**Definition.** The Alexander module of a knot is the abelianization of the commutator subgroup G′ of the knot group, which is H₁ of the infinite cyclic cover, with t acting by deck translation. The Alexander polynomial generates its zeroth Fitting ideal, the ideal generated by the determinant of a square matrix over ℤ\[t, t⁻¹\] that presents this module.
+**Definition.** Let G′ be the commutator subgroup of the knot group G, the fundamental group of the knot complement. The Alexander module is the abelianization of G′, which is H₁ of the infinite cyclic cover, where t acts by deck translation. The Alexander polynomial is the determinant of a square matrix over ℤ\[t, t⁻¹\] that presents this module.
 
-**Problem.** The Alexander polynomial is a unit, so it can be normalized to 1, exactly when G′ is perfect, that is, equal to its own commutator subgroup.
+**Problem.** The Alexander polynomial of a knot is a unit exactly when G′ is perfect, that is, equal to its own commutator subgroup. A unit is ±tⁿ, so the polynomial can then be normalized to 1.
 
 **How the definition helps.** A square presentation matrix has unit determinant exactly when it is invertible, which happens exactly when the module it presents is zero. That module is the abelianization of G′, which is zero exactly when G′ is perfect (our own argument).
 
 **Wikipedia:** [Alexander polynomial](https://en.wikipedia.org/wiki/Alexander_polynomial). It says: “Since the Alexander ideal is principal, Δₖ(t) = 1 if and only if the commutator subgroup of the knot group is perfect (i.e. equal to its own commutator subgroup).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Seifert matrices multiply Alexander polynomials and add signatures under connected sum
 
@@ -1273,11 +1273,11 @@
 
 *True by definition.* MSC 57K14 (Knot polynomials). arXiv math.GT. Level 3: graduate.
 
-**Definition.** The HOMFLY polynomial P is the oriented link invariant that equals 1 on the unknot and obeys aP(L₊) − a⁻¹P(L₋) = zP(L₀). Here L₊, L₋ and L₀ agree except at one crossing, which is positive, negative or smoothed. These two rules determine P on every link (our own).
+**Definition.** The HOMFLY polynomial P is the oriented link invariant that equals 1 on the unknot and obeys aP(L₊) − a⁻¹P(L₋) = zP(L₀). Here L₊, L₋ and L₀ agree except at one crossing, which is positive, negative or smoothed.
 
 **Problem.** Setting a = 1 in the HOMFLY polynomial gives the Alexander–Conway polynomial. Setting a = s⁻² and z = s − s⁻¹ gives the normalized Jones polynomial with t = s².
 
-**How the definition helps.** Since the skein relation and the unknot value determine an invariant, it is enough to check that each substitution turns the HOMFLY relation into the Conway or Jones relation (our own). For example, a = 1 gives P(L₊) − P(L₋) = zP(L₀), the Conway relation (our own). The hard part is the existence of P (our own).
+**How the definition helps.** The skein relation and the unknot value determine an invariant on every link (our own). So it is enough to check that each substitution turns the HOMFLY relation into the Conway or the Jones relation (our own). For example, a = 1 gives P(L₊) − P(L₋) = zP(L₀), the Conway relation (our own). The hard part is the existence of P (our own).
 
 **Wikipedia:** [HOMFLY polynomial](https://en.wikipedia.org/wiki/HOMFLY_polynomial). It says: “it generalizes two polynomials previously discovered, the Alexander polynomial and the Jones polynomial, both of which can be obtained by appropriate substitutions from HOMFLY.”
 
@@ -1291,11 +1291,11 @@
 
 *True by definition. Confidence: medium.* MSC 57K14 (Knot polynomials). arXiv math.GT. Level 3: graduate.
 
-**Definition.** The HOMFLY polynomial P is the oriented link invariant that equals 1 on the unknot and obeys ℓP(L₊) + ℓ⁻¹P(L₋) + mP(L₀) = 0. Here the three diagrams differ only at one site: a positive crossing, a negative crossing or an oriented smoothing. These two rules determine P (our own).
+**Definition.** The HOMFLY polynomial P is the oriented link invariant that equals 1 on the unknot and obeys ℓP(L₊) + ℓ⁻¹P(L₋) + mP(L₀) = 0. Here the three diagrams differ only at one site: a positive crossing, a negative crossing or an oriented smoothing.
 
 **Problem.** For the mirror of an oriented link L, the HOMFLY polynomial is P(L) with ℓ replaced by ℓ⁻¹ and m unchanged.
 
-**How the definition helps.** Mirroring swaps positive and negative crossings and keeps smoothings, so the mirror’s polynomial with ℓ replaced by ℓ⁻¹ obeys the same relation and is 1 on the unknot (our own). Since the two rules determine P, the two polynomials agree, with no braids or traces needed (our own).
+**How the definition helps.** Mirroring swaps positive and negative crossings and keeps smoothings (our own). So the mirror’s polynomial with ℓ replaced by ℓ⁻¹ obeys the same relation and equals 1 on the unknot (our own). The relation and the unknot value determine P, so the two polynomials agree, with no braids or traces needed (our own).
 
 **Wikipedia:** [HOMFLY polynomial](https://en.wikipedia.org/wiki/HOMFLY_polynomial). It says: “Pₖ(ℓ,m) = P₍Mirror Image(K)₎(ℓ⁻¹,m), so the HOMFLY polynomial can often be used to distinguish between two knots of different chirality.”
 
@@ -1309,11 +1309,11 @@
 
 *True by definition.* MSC 57K14 (Knot polynomials), 57M10. arXiv math.GT. Level 3: graduate.
 
-**Definition.** Let X be the infinite cyclic cover of an oriented knot’s complement, and let t be the deck translation given by a positive meridian. The Alexander module is H₁(X; ℤ) over ℤ\[t,t⁻¹\], and the Alexander polynomial generates its zeroth Fitting ideal. Nothing here uses a diagram or a surface, only the complement and its meridian.
+**Definition.** Let X be the infinite cyclic cover of an oriented knot’s complement, and let t be the deck translation given by a positive meridian. The Alexander module is H₁(X; ℤ), viewed as a module over ℤ\[t, t⁻¹\]. The Alexander polynomial is the determinant of a square matrix over ℤ\[t, t⁻¹\] that presents this module.
 
 **Problem.** Equivalent oriented knots have the same Alexander polynomial up to a factor ±tⁿ.
 
-**How the definition helps.** An equivalence of oriented knots carries complement to complement and positive meridian to positive meridian, so it lifts to X and commutes with t. The Alexander modules are then isomorphic, so their Fitting ideals agree (our own deduction). A Seifert matrix gives a square presentation, so the ideal is principal and its generators differ by units ±tⁿ.
+**How the definition helps.** An equivalence of oriented knots carries complement to complement and positive meridian to positive meridian, so it lifts to X and commutes with t. The Alexander modules are then isomorphic, so the determinants of their square presentation matrices generate the same ideal, the zeroth Fitting ideal (our own deduction). A Seifert matrix gives a square presentation, and two generators of one principal ideal differ by a unit ±tⁿ.
 
 **Wikipedia:** [Alexander polynomial](https://en.wikipedia.org/wiki/Alexander_polynomial). It says: “The transformation t acts on the homology and so we can consider H₁(X) a module over the ring of Laurent polynomials ℤ\[t, t⁻¹\]. This is called the Alexander invariant or Alexander module.”
 
@@ -1335,7 +1335,7 @@
 
 **Wikipedia:** [Seifert surface](https://en.wikipedia.org/wiki/Seifert_surface), [Alexander polynomial](https://en.wikipedia.org/wiki/Alexander_polynomial). It says: “The Alexander polynomial is computed from the Seifert matrix by A(t) = det(V − tV\*), which is a polynomial of degree at most 2g in the indeterminate t.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The Conway skein definition makes its coefficients finite type
 
@@ -1343,11 +1343,11 @@
 
 *True by definition.* MSC 57K16 (Finite-type and quantum invariants, topological quantum field theories (TQFT)), 57K14. arXiv math.GT. Level 3: graduate.
 
-**Definition.** An invariant extends to knots with transverse double points: at each one, take its value on the positive resolution minus its value on the negative resolution. It has order at most n if this extension vanishes on all knots with n + 1 double points. The Conway relation ∇(L₊) − ∇(L₋) = z∇(L₀), with ∇ = 1 on the unknot, turns each double point into z times its smoothing.
+**Definition.** A knot invariant extends to knots with double points: at each one, take the positive resolution’s value minus the negative resolution’s value. The invariant is finite type of order at most n if this extension vanishes on all knots with n + 1 double points. The Conway polynomial ∇ is the invariant with ∇ = 1 on the unknot and ∇(L₊) − ∇(L₋) = z∇(L₀), where L₀ smooths the crossing.
 
 **Problem.** For n ≥ 0, the coefficient of zⁿ in the Conway polynomial is finite type of order at most n.
 
-**How the definition helps.** Each of the n + 1 double points contributes a factor z, so the extended polynomial is zⁿ⁺¹ times a polynomial in z. Hence its coefficient of zⁿ vanishes (our own argument).
+**How the definition helps.** By the Conway relation, each double point equals z times its smoothing, so n + 1 double points contribute a factor zⁿ⁺¹ (our own argument). Hence the coefficient of zⁿ in the extended polynomial vanishes.
 
 **nLab:** [Vassiliev invariant](https://ncatlab.org/nlab/show/Vassiliev+invariant). It says: “The nth coefficient of the Conway polynomial is a Vassiliev invariant of order ≤ n.”
 
@@ -1361,7 +1361,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)). arXiv math.GT. Level 3: graduate.
 
-**Definition.** An end of a surface picks, for each compact set K, one component U(K) of the surface outside K, with U(K′) ⊆ U(K) when K ⊆ K′. The ends form a space E, in which the ends through one given component form a basic open set. E∞ is the set of ends whose chosen components all have positive genus.
+**Definition.** An end of a surface picks one component U(K) of the complement of each compact set K, with U(K′) ⊆ U(K) when K ⊆ K′. The ends form a space E, in which the ends through one given component form a basic open set. E∞ is the set of ends whose chosen components all have positive genus.
 
 **Problem.** Two connected orientable surfaces without boundary are homeomorphic exactly when they have the same genus and homeomorphic pairs (E, E∞) of end spaces (Kerékjártó, Richards).
 
@@ -1382,11 +1382,11 @@
 
 *True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F36. arXiv math.GT, math.GR. Level 3: graduate.
 
-**Definition.** Mod(S) is the group of path components of Homeo⁺(S), the orientation-preserving homeomorphisms of a closed oriented surface S with the topology of uniform convergence. Mod(S, x) is the group of path components of the subgroup fixing a point x. Evaluation at x is a fiber bundle Homeo⁺(S) → S whose fiber is that subgroup.
+**Definition.** The mapping class group Mod(S) of a closed oriented surface S is the group of path components of Homeo⁺(S), its group of orientation-preserving homeomorphisms. Mod(S, x) is the group of path components of the subgroup fixing a point x.
 
 **Problem.** If S has genus at least two, then 1 → π₁(S, x) → Mod(S, x) → Mod(S) → 1 is exact. The left map pushes the marked point around a loop, and the right map forgets the mark.
 
-**How the definition helps.** The long exact homotopy sequence of this bundle gives the sequence, and its connecting map pushes x around a loop (our own argument). For genus at least two the identity component of Homeo⁺(S) is contractible, so π₁(Homeo⁺(S)) = 0 and point pushing is injective. S is connected, so the forgetful map is onto.
+**How the definition helps.** Evaluation at x is a fiber bundle Homeo⁺(S) → S whose fiber is the subgroup fixing x. The long exact homotopy sequence of this bundle gives the sequence, and its connecting map pushes x around a loop (our own argument). For genus at least two the identity component of Homeo⁺(S) is contractible, so π₁(Homeo⁺(S)) = 0 and point pushing is injective. S is connected, so the forgetful map is onto.
 
 **nLab:** [braid group](https://ncatlab.org/nlab/show/braid+group). It says: “In words: The mapping class group of a punctured surface is a group extension of the mapping class group of the plain surface by the surface braid group on the set of punctures.”
 
@@ -1400,15 +1400,15 @@
 
 *True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)). arXiv math.GT. Level 3: graduate.
 
-**Definition.** The mapping class group of a closed connected oriented surface S is the group of orientation-preserving homeomorphisms of S up to isotopy, a continuous deformation through homeomorphisms. Since an isotopy is a homotopy, each class acts on H₁(S; ℤ) by a well-defined map (our own).
+**Definition.** The mapping class group of a closed connected oriented surface S is the group of orientation-preserving homeomorphisms of S up to isotopy. An isotopy is a continuous deformation through homeomorphisms.
 
-**Problem.** The mapping class group of a closed genus g surface acts on H₁(S; ℤ) by matrices in Sp(2g, ℤ), the invertible integer matrices that preserve the signed intersection pairing of curves.
+**Problem.** The mapping class group of a closed genus g surface S acts on H₁(S; ℤ) by matrices in Sp(2g, ℤ). These are the integer matrices that preserve the signed intersection pairing of curves.
 
-**How the definition helps.** Isotopic maps are homotopic, so they act the same on homology, and no relations among Dehn twists need checking (our own). An orientation-preserving homeomorphism keeps signed intersection numbers, so its matrix preserves the pairing. Surjectivity onto Sp(2g, ℤ) is a separate result.
+**How the definition helps.** Isotopic maps are homotopic, so each mapping class acts on H₁(S; ℤ) by a well-defined map, and no relations among Dehn twists need checking (our own). An orientation-preserving homeomorphism keeps signed intersection numbers, so its matrix preserves the pairing. Surjectivity onto Sp(2g, ℤ) is a separate result.
 
 **Wikipedia:** [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface). It says: “As singular homology is functorial, the mapping class group Mod(S) acts by automorphisms on the first homology group H₁(S).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The torus lattice quotient realizes every matrix in SL₂(ℤ)
 
@@ -1424,7 +1424,7 @@
 
 **Wikipedia:** [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface). It says: “It is easy to construct a morphism Φ : SL₂(ℤ) → Mod(𝕋²): every A ∈ SL₂(ℤ) induces a diffeomorphism of 𝕋² via x + ℤ² ↦ Ax + ℤ².”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Excluding S³ and fixing summand types makes 3-manifold prime decomposition unique
 
@@ -1432,7 +1432,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 57K30 (General topology of 3-manifolds). arXiv math.GT. Level 3: graduate.
 
-**Definition.** A closed connected oriented 3-manifold is prime if it is not S³ and every way of writing it as a connected sum has a factor equal to S³. S³ is the unit for connected sum, as 1 is for multiplying whole numbers.
+**Definition.** A closed connected oriented 3-manifold is prime if it is not S³ and each connected sum that equals it has S³ as a summand. S³ is the unit for connected sum, as 1 is for multiplying whole numbers.
 
 **Problem.** Every closed connected oriented smooth 3-manifold other than S³ splits uniquely up to order and oriented homeomorphism into prime summands. Each summand is either S² × S¹ or irreducible and not S³, where irreducible means every embedded 2-sphere bounds a ball.
 
@@ -1453,7 +1453,7 @@
 
 *Rules out counterexamples.* MSC 57K30 (General topology of 3-manifolds), 57R60. arXiv math.GT. Level 3: graduate.
 
-**Definition.** A space is simply connected if it is path-connected and every loop in it can be shrunk to a point. This is stronger than having the homology of a sphere, which the Poincaré homology sphere has although some of its loops do not shrink.
+**Definition.** A space is simply connected if it is path-connected and every loop in it can be shrunk to a point.
 
 **Problem.** Every closed simply connected 3-manifold is homeomorphic to S³.
 
@@ -1471,15 +1471,15 @@
 
 *True by definition.* MSC 57K30 (General topology of 3-manifolds), 57M10. arXiv math.GT. Level 3: graduate.
 
-**Definition.** View the 3-sphere as the group of unit quaternions. The Poincaré sphere is its quotient by left multiplication by the binary icosahedral group, the 120 unit quaternions over the icosahedron’s rotations under the two-to-one map to rotations of 3-space. This group is perfect: it equals its own commutator subgroup.
+**Definition.** View the 3-sphere as the group of unit quaternions, which maps two-to-one onto the rotations of 3-space. The binary icosahedral group is the set of 120 unit quaternions that map to the 60 rotations of an icosahedron. The Poincaré sphere is the quotient of the 3-sphere by left multiplication by this group.
 
 **Problem.** The Poincaré sphere has fundamental group of order 120 and the same integral homology as the 3-sphere.
 
-**How the definition helps.** The group acts freely on the simply connected 3-sphere, so it is the fundamental group, of order 2 · 60 = 120. Being perfect, it has trivial abelianization, so the first homology is zero. The quotient is a closed oriented 3-manifold, so Poincaré duality and universal coefficients give the rest of the homology of S³ (our own argument).
+**How the definition helps.** The group acts freely on the simply connected 3-sphere, so it is the fundamental group, of order 2 · 60 = 120. The group is perfect, that is, equal to its own commutator subgroup, so its abelianization, the first homology, is zero. The quotient is a closed oriented 3-manifold, so Poincaré duality and universal coefficients give the rest of the homology of S³ (our own argument).
 
 **Wikipedia:** [Homology sphere](https://en.wikipedia.org/wiki/Homology_sphere). It says: “In this case, the Poincaré homology sphere is isomorphic to S³/Ĩ where Ĩ is the binary icosahedral group, the perfect double cover of I embedded in S³.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Two-sided incompressible surfaces preserve fundamental groups under inclusion
 
@@ -1487,15 +1487,15 @@
 
 *Rules out counterexamples.* MSC 57K30 (General topology of 3-manifolds). arXiv math.GT. Level 3: graduate.
 
-**Definition.** A compressing disk for a surface S in a 3-manifold is an embedded disk that meets S only in its boundary, a curve that bounds no disk in S. A closed connected locally flat surface S other than a sphere, in the interior, is incompressible if it has no compressing disk. It is two-sided if a neighborhood of S is S × (−1,1) with S as the middle slice.
+**Definition.** A compressing disk for a surface S is an embedded disk that meets S only in its boundary, which bounds no disk in S. A closed connected locally flat surface S other than a sphere, in the interior of a 3-manifold, is incompressible if it has no compressing disk. It is two-sided if a neighborhood of S is S × (−1,1) with S as the middle slice.
 
 **Problem.** For a two-sided incompressible surface, inclusion induces an injection of fundamental groups: a loop on the surface that contracts in the manifold already contracts on the surface.
 
-**How the definition helps.** The loop theorem turns a loop on S that dies in the manifold into a compressing disk, but it needs two sides so one can cut along S (our own explanation). So without compressing disks, no such loop exists. The one-sided Klein bottle in the lens space L(4,1) has no compressing disk but infinite fundamental group, while L(4,1) has fundamental group of order four.
+**How the definition helps.** The loop theorem turns a loop on S that contracts in the manifold into a compressing disk, and it needs S to be two-sided (our own explanation). So without compressing disks, no such loop exists. The one-sided Klein bottle in the lens space L(4,1) has no compressing disk but infinite fundamental group, while L(4,1) has fundamental group of order four.
 
 **Wikipedia:** [Incompressible surface](https://en.wikipedia.org/wiki/Incompressible_surface). It says: “However, if S is two-sided, the loop theorem implies Kneser's lemma, that if S is incompressible, then it is π₁-injective.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Ignoring spheres in the Euler characteristic gives Thurston's seminorm on homology
 
@@ -1503,9 +1503,9 @@
 
 *Rules out counterexamples.* MSC 57K31 (Invariants of 3-manifolds (including skein modules, character varieties)), 57K30. arXiv math.GT. Level 3: graduate.
 
-**Definition.** For a class in H₂(M; ℤ) of a compact oriented 3-manifold M, take the closed embedded oriented surfaces representing it. Measure each by the sum of max(0, −χ(C)) over its components C, so spheres count zero, and take the least value.
+**Definition.** Let M be a compact oriented 3-manifold. The complexity of a closed embedded oriented surface is the sum of max(0, −χ(C)) over its components C, so spheres count zero. The Thurston norm of a class in H₂(M; ℤ) is the least complexity of a surface that represents it.
 
-**Problem.** This minimum extends to a seminorm x on H₂(M;ℝ), the Thurston norm. It satisfies the triangle inequality and x(ra) = \|r\|x(a) for every real r and class a.
+**Problem.** The Thurston norm extends to a seminorm x on H₂(M; ℝ). It satisfies the triangle inequality and x(ra) = \|r\|x(a) for every real r and class a.
 
 **How the definition helps.** Without the maximum, each added disjoint null-homologous sphere would lower −χ by 2 without changing the class, so no minimum would exist (our own example). Counting spheres as zero removes this. Thurston’s seminorm theorem then gives the triangle inequality, absolute homogeneity and extension to real classes.
 
@@ -1523,15 +1523,15 @@
 
 *True by definition.* MSC 57K32 (Hyperbolic 3-manifolds), 57M50. arXiv math.GT. Level 3: graduate.
 
-**Definition.** A complete hyperbolic 3-manifold is hyperbolic 3-space ℍ³ modulo a discrete group of isometries acting freely, so no element other than the identity fixes a point. Its universal cover is therefore ℍ³, which is contractible (our own). Equivalently, it is a complete Riemannian 3-manifold of constant curvature −1.
+**Definition.** A complete hyperbolic 3-manifold is hyperbolic 3-space ℍ³ modulo a discrete group of isometries that acts freely. Freely means that no element other than the identity fixes a point. Equivalently, it is a complete Riemannian 3-manifold of constant curvature −1.
 
 **Problem.** A connected complete hyperbolic 3-manifold is aspherical, meaning its homotopy groups above degree one vanish. Its fundamental group has no nonidentity element of finite order.
 
-**How the definition helps.** The universal cover ℍ³ is contractible, so all homotopy groups above degree one vanish (our own). A finite-order isometry of ℍ³ fixes a point, so a free action has no nontrivial element of finite order (our own). Starting from the curvature definition, one first needs the space form theorem to identify the universal cover with ℍ³ (our own).
+**How the definition helps.** The quotient map from ℍ³ is the universal cover, and ℍ³ is contractible, so all homotopy groups above degree one vanish (our own). A finite-order isometry of ℍ³ fixes a point, so a free action has no nontrivial element of finite order (our own). Starting from the curvature definition, one first needs the space form theorem to identify the universal cover with ℍ³ (our own).
 
 **Wikipedia:** [Hyperbolic 3-manifold](https://en.wikipedia.org/wiki/Hyperbolic_3-manifold). It says: “It is generally required that this metric be also complete: in this case the manifold can be realised as a quotient of the 3-dimensional hyperbolic space by a discrete group of isometries (a Kleinian group).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Tetrahedron volumes descend to Bloch groups
 
@@ -1539,11 +1539,11 @@
 
 *True by definition.* MSC 57K32 (Hyperbolic 3-manifolds), 52B45. arXiv math.GT, math.KT. Level 3: graduate.
 
-**Definition.** The rational pre-Bloch group is the ℚ-vector space with one generator for each shape z ≠ 0, 1 of an ordered ideal tetrahedron, where z is the fourth vertex once the first three go to 0, ∞, 1. Its relations say that, for any ordered five distinct ideal points, the alternating sum of the five tetrahedra they span is zero.
+**Definition.** The shape z ≠ 0, 1 of an ordered ideal tetrahedron is its fourth vertex once the first three go to 0, ∞, 1. The rational pre-Bloch group is the ℚ-vector space with one generator for each shape and one relation for any five distinct ordered ideal points. The relation says that the alternating sum of the five tetrahedra that the points span is zero.
 
-**Problem.** Sending each shape to its signed volume defines a linear map to ℝ. For an oriented complete cusped hyperbolic three-manifold of finite volume, this map sends its Bloch class to its volume.
+**Problem.** Sending each shape to the signed volume of its tetrahedron defines a linear map from the rational pre-Bloch group to ℝ. For an oriented complete cusped hyperbolic 3-manifold of finite volume, this map sends the sum of the shapes of an ideal triangulation to the volume.
 
-**How the definition helps.** The five tetrahedra on five ideal points fill the same region in two ways, so their signed volumes cancel and volume is a linear map on the group (our own argument). This map is the Bloch–Wigner function, with flat tetrahedra counting zero. The Bloch class is the sum of the shapes of an oriented ideal triangulation, so its image is the manifold’s volume.
+**How the definition helps.** The five tetrahedra on five ideal points fill the same region in two ways, so the alternating sum of their signed volumes is zero (our own argument). So volume respects every relation and is a linear map on the group. On shapes this map is the Bloch–Wigner function, with flat tetrahedra counting zero. The tetrahedra of an oriented ideal triangulation fill the manifold, so the sum of their shapes, the Bloch class, maps to the volume.
 
 **Paper or page:** [The Andersen-Kashaev volume conjecture for FAMED geometric triangulations](https://arxiv.org/abs/2410.10776v1). It says: “Let T be an ideal tetrahedron in ℍ³ with complex shape structure z. Then, its volume is given by Vol(T) = D(z) = D((z − 1)/z) = D(1/(1 − z)).”
 
@@ -1558,9 +1558,9 @@
 
 *True by definition. Confidence: medium.* MSC 57K33 (Contact structures in 3 dimensions), 57K10. arXiv math.SG, math.GT. Level 3: graduate.
 
-**Definition.** In standard R³ the vector fields ∂x + y∂z and ∂y span every contact plane, so they form one frame over all of space. The rotation number of a Legendrian knot is the number of turns its tangent vector makes in this frame.
+**Definition.** In standard contact ℝ³ the contact plane at each point is the kernel of dz − y dx. The vector fields ∂x + y∂z and ∂y span every contact plane, so they form one frame over all of space. The rotation number of a Legendrian knot, a knot tangent to the contact planes, is the number of turns its tangent makes in this frame.
 
-**Problem.** The rotation number of a Legendrian knot equals the winding number of the tangent of its Lagrangian projection to the (x, y)-plane. In the front it equals half the difference between the numbers of downward and upward cusps.
+**Problem.** The rotation number of a Legendrian knot equals the winding number of the tangent of its Lagrangian projection to the (x, y)-plane. In the front, the projection to the (x, z)-plane, it equals half the difference between the numbers of downward and upward cusps.
 
 **How the definition helps.** The frame projects to the constant frame ∂x, ∂y of the plane, so both tangents turn alike (our own). In the front the tangent points along ±∂y only at cusps, so signed cusp counts give the turns (our own). The general definition uses a frame over a Seifert surface, and the work moves into noting that the global frame restricts to one (our own).
 
@@ -1576,11 +1576,11 @@
 
 *True by definition. Confidence: medium.* MSC 57K33 (Contact structures in 3 dimensions), 32T15. arXiv math.SG, math.GT. Level 3: graduate.
 
-**Definition.** The standard contact structure on the 3-sphere is the field of complex tangent lines to the unit sphere in ℂ². With this definition the unit 4-ball is a symplectic filling, a symplectic 4-manifold whose boundary carries the structure.
+**Definition.** The standard contact structure on the 3-sphere is the field of complex lines tangent to the unit sphere in ℂ². A symplectic filling of a contact 3-manifold is a compact symplectic 4-manifold whose boundary carries the contact structure, with a compatibility condition that we omit.
 
-**Problem.** The standard contact structure on the 3-sphere is tight.
+**Problem.** The standard contact structure on the 3-sphere is tight. Tight means that no embedded disk has boundary tangent to the contact planes with zero twisting of the planes relative to the disk.
 
-**How the definition helps.** The 4-ball fills the sphere, and the Gromov–Eliashberg theorem says that fillable structures are tight, the principle the quote applies (our own). Bennequin's first proof started from the formula dz + x dy − y dx and needed a long study of braids (our own). The work moves into Gromov's holomorphic disks, which would fill an overtwisted disk and escape the filling (our own).
+**How the definition helps.** With this definition the unit 4-ball in ℂ² is a symplectic filling of the 3-sphere, and the Gromov–Eliashberg theorem says that fillable structures are tight (our own). Bennequin's first proof started from the formula dz + x dy − y dx and needed a long study of braids (our own). The work moves into Gromov's holomorphic disks, which would fill an overtwisted disk and escape the filling (our own).
 
 **Paper or page:** [Transverse fibered knots and Taut Foliations](https://arxiv.org/abs/2509.04680). It says: “Contact structures, C⁰-close to a taut foliation, are symplectically semi-fillable, and therefore, tight.”
 
@@ -1594,11 +1594,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 57K33 (Contact structures in 3 dimensions), 32Q28, 57R65. arXiv math.GT, math.SG. Level 3: graduate.
 
-**Definition.** The Thurston–Bennequin framing tb of a Legendrian knot is the framing given by the contact planes along it. Framings of 2-handles attached along Legendrian knots are measured against tb.
+**Definition.** A Legendrian knot in a contact 3-manifold is a knot tangent to the contact planes. Its Thurston–Bennequin framing tb is the framing given by the contact planes along it. Framings of 2-handles attached along Legendrian knots are measured against tb.
 
-**Problem.** Take a 4-dimensional handlebody with 0- and 1-handles, and attach 2-handles along Legendrian knots in its boundary with framing tb − 1. It carries a Stein structure, and every compact Stein surface arises this way (Eliashberg, Gompf).
+**Problem.** A 4-dimensional handlebody with 0- and 1-handles, plus 2-handles attached along Legendrian knots in its boundary with framing tb − 1, carries a Stein structure. Every compact Stein surface arises this way (Eliashberg, Gompf).
 
-**How the definition helps.** A Weinstein 2-handle can be attached exactly with framing one less than the contact framing, so against tb the condition is one number (our own). Stabilizing a Legendrian knot lowers tb by one, so any framing below tb can be reached (our own). Gompf used this to draw Stein surfaces as Legendrian link diagrams (our own).
+**How the definition helps.** A Weinstein 2-handle can be attached exactly with framing one less than the Thurston–Bennequin framing, so the condition is the single number tb − 1 (our own). Stabilizing a Legendrian knot lowers tb by one, so any framing below tb can be reached (our own). Gompf used this to draw Stein surfaces as Legendrian link diagrams (our own).
 
 **Wikipedia:** [Stein manifold](https://en.wikipedia.org/wiki/Stein_manifold). It says: “when n = 2 the same holds provided the 2-handles are attached with certain framings (framing less than the Thurston–Bennequin framing).”
 
@@ -1635,7 +1635,7 @@
 
 **Problem.** Every open book on a closed oriented 3-manifold supports a contact structure (Thurston and Winkelnkemper). Since every such manifold has an open book, every one carries a contact structure.
 
-**How the definition helps.** The definition only asks for dβ &gt; 0 on pages, and adding K dφ for large K then gives a contact form (our own). Then d(β + K dφ) = dβ, and K dφ ∧ dβ dominates (β + K dφ) ∧ dβ for large K (our own). This replaces Martinet's proof by surgery on links, and the work moves into Alexander's theorem that open books exist (our own).
+**How the definition helps.** The definition asks only for positivity, which a large multiple of dφ supplies, where φ is the circle coordinate (our own). Away from the binding, take a 1-form β with dβ positive on each page. Then d(β + K dφ) = dβ, and for large K the positive term K dφ ∧ dβ dominates β ∧ dβ (our own). This replaces Martinet's proof by surgery on links, and the work moves into Alexander's theorem that open books exist (our own).
 
 **Wikipedia:** [Contact geometry](https://en.wikipedia.org/wiki/Contact_geometry). It says: “Every connected compact orientable three-dimensional manifold admits a contact structure.”
 
@@ -1649,11 +1649,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 57K33 (Contact structures in 3 dimensions). arXiv math.GT, math.SG. Level 3: graduate.
 
-**Definition.** A convex surface Σ carries a dividing set Γ, the disjoint curves where a transverse field preserving the contact structure lies in the planes. Up to isotopy, Γ determines the contact structure near Σ.
+**Definition.** A surface Σ in a contact 3-manifold is convex if some vector field that preserves the contact structure is transverse to Σ. Its dividing set Γ is the family of disjoint curves on Σ where this field lies in the contact planes. A contact structure is tight if it has no overtwisted disk, an embedded disk that is tangent to the contact planes along its whole boundary.
 
 **Problem.** Giroux's criterion: a closed convex surface other than a sphere has a tight neighbourhood exactly when no dividing curve bounds a disk in it. A closed convex sphere has a tight neighbourhood exactly when its dividing set is connected.
 
-**How the definition helps.** Because Γ determines the structure near Σ, tightness near Σ must be a property of Γ alone, and the criterion names it (our own). A dividing curve bounding a disk lets one build an overtwisted disk by Legendrian realization (our own). Building a tight neighbourhood when no such curve exists is the hard direction, due to Giroux.
+**How the definition helps.** Up to isotopy, Γ determines the contact structure near Σ, so tightness near Σ must be a property of Γ alone (our own). A dividing curve bounding a disk lets one build an overtwisted disk by Legendrian realization (our own). Building a tight neighbourhood when no such curve exists is the hard direction, due to Giroux.
 
 **Paper or page:** [The homotopy type of the contactomorphism groups of tight contact 3-manifolds, part I](https://arxiv.org/abs/2012.14948). It says: “Let S ⊆ (M,ξ) be a convex surface in a tight contact 3–manifold. Then, if S is an sphere the dividing set is connected, if S is not an sphere the dividing set does not contain any homotopically trivial curve.”
 
@@ -1721,7 +1721,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 57K33 (Contact structures in 3 dimensions), 57K30. arXiv math.GT, math.SG. Level 3: graduate.
 
-**Definition.** An open book supports a contact structure when a contact form is positive on the binding and its differential is positive on each page. A positive stabilization adds a 1-handle to the page and a right-handed Dehn twist along a curve crossing it once.
+**Definition.** An open book is a link, the binding, whose complement fibers over the circle by surfaces, the pages, bounded by the binding. It supports a contact structure when some contact form for the structure is positive on the binding and has positive differential on each page. A positive stabilization adds a 1-handle to the page and a right-handed Dehn twist to the return map along a curve crossing the handle once.
 
 **Problem.** On a closed oriented 3-manifold, the supporting relation gives a bijection between contact structures up to isotopy and open books up to positive stabilization (Giroux).
 
@@ -1757,11 +1757,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 57K33 (Contact structures in 3 dimensions), 57K10. arXiv math.GT, math.SG. Level 3: graduate.
 
-**Definition.** The self-linking number sl(T) of a transverse knot T is its linking number with a copy pushed along a nonvanishing field in the contact planes. That field is taken over a Seifert surface, an oriented surface bounded by T. With this definition, the two transverse push-offs of a Legendrian knot L satisfy sl(L±) = tb(L) ∓ rot(L).
+**Definition.** A transverse knot T is a knot that is nowhere tangent to the contact planes. Its self-linking number sl(T) is its linking number with a copy pushed along a nonvanishing field in the contact planes. That field is taken over a Seifert surface, an oriented surface bounded by T.
 
-**Problem.** Wherever transverse knots satisfy the Bennequin bound sl(T) ≤ −χ(Σ), Legendrian knots satisfy tb(L) + \|rot(L)\| ≤ −χ(Σ). This holds in particular in standard contact R³.
+**Problem.** In a contact 3-manifold where every transverse knot satisfies sl(T) ≤ −χ(Σ), every Legendrian knot satisfies tb(L) + \|rot(L)\| ≤ −χ(Σ). Here L is tangent to the contact planes, tb counts turns of the planes along L, and rot counts turns of its tangent in them.
 
-**How the definition helps.** The bound for both push-offs gives tb(L) − rot(L) ≤ −χ(Σ) and tb(L) + rot(L) ≤ −χ(Σ), hence the claim (our own). The push-offs lie in a thin tube around L, so they bound surfaces like Σ (our own). So the Legendrian bound needs no separate proof; the work is the transverse bound, which Bennequin proved with braids (our own).
+**How the definition helps.** Each Legendrian knot L has two transverse push-offs L₊ and L₋, with sl(L±) = tb(L) ∓ rot(L) (our own). The bound for both push-offs gives tb(L) − rot(L) ≤ −χ(Σ) and tb(L) + rot(L) ≤ −χ(Σ), hence the claim (our own). The push-offs lie in a thin tube around L, so they bound surfaces like Σ (our own). So the Legendrian bound needs no separate proof, and the work is the transverse bound, which Bennequin proved in standard contact R³ with braids (our own).
 
 **Wikipedia:** [Thurston–Bennequin number](https://en.wikipedia.org/wiki/Thurston%E2%80%93Bennequin_number). It says: “He proved that for all Legendrian knot K in the standard contact ℝ³ the following inequality is true: tb(K) + \|rot(K)\| ≤ −χ(Σ),”
 
@@ -1777,11 +1777,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 57K33 (Contact structures in 3 dimensions), 57K10. arXiv math.SG, math.GT. Level 3: graduate.
 
-**Definition.** A Legendrian knot in standard contact R³ is tangent everywhere to the planes where the 1-form dz − y dx vanishes. Along such a knot dz = y dx. So the coordinate y equals the slope dz/dx of the front, the projection to the (x, z)-plane.
+**Definition.** A Legendrian knot in standard contact R³ is tangent everywhere to the planes where the 1-form dz − y dx vanishes. Its front is its projection to the (x, z)-plane.
 
 **Problem.** A Legendrian knot is determined by its front, a closed curve with cusps but no vertical tangents. At each crossing of the front, the two slopes alone decide which strand lies in front.
 
-**How the definition helps.** Since y = dz/dx along the knot away from cusps, the front gives back y at every point, and so the whole knot (our own). A vertical tangent would need infinite y, and two strands that cross with equal slopes would meet in R³ (our own). An ordinary knot diagram needs over and under marks, but here the contact condition supplies them (our own).
+**How the definition helps.** Along a Legendrian knot dz = y dx, so the coordinate y equals the slope dz/dx of the front. So the front gives back y at every point, and with it the whole knot (our own). A vertical tangent would need infinite y, and two strands that cross with equal slopes would meet in R³ (our own). An ordinary knot diagram needs over and under marks, but here the contact condition supplies them (our own).
 
 **Wikipedia:** [Thurston–Bennequin number](https://en.wikipedia.org/wiki/Thurston%E2%80%93Bennequin_number). It says: “The front diagram of a Legendrian knot does not have vertical tangencies, however cusps can appear.”
 
@@ -1795,15 +1795,15 @@
 
 *True by definition. Confidence: medium.* MSC 57K33 (Contact structures in 3 dimensions), 57K10. arXiv math.SG, math.GT. Level 3: graduate.
 
-**Definition.** A Legendrian knot K is tangent to the contact planes everywhere. Its Thurston–Bennequin number tb(K) is its linking number with a copy pushed slightly off those planes. In standard R³ the z direction leaves the contact planes, and pushing along it moves the front straight up.
+**Definition.** A Legendrian knot K is tangent to the contact planes everywhere. Its Thurston–Bennequin number tb(K) is its linking number with a copy pushed slightly off those planes. In standard R³ the z direction leaves the contact planes, and pushing along it moves the front, the projection to the (x, z)-plane, straight up.
 
-**Problem.** For a Legendrian knot with a generic front, tb(K) equals the writhe of the front minus half the number of its cusps. So tb(K) can be read off any front by counting.
+**Problem.** For a Legendrian knot with a generic front, tb(K) equals the writhe of the front minus half the number of its cusps. The writhe is the sum of the signs of the crossings of the front.
 
 **How the definition helps.** The copy pushed along ∂z is the front moved up a little, so one front picture shows all its crossings with the knot (our own). Each front crossing gives two such crossings with its sign, and each cusp one of sign −1, so halving gives the formula (our own). With the Seifert-surface definition this count needs a surface, and the work moves into showing that the two definitions agree (our own).
 
 **Wikipedia:** [Thurston–Bennequin number](https://en.wikipedia.org/wiki/Thurston%E2%80%93Bennequin_number). It says: “In this case the Thurston-Bennequin number is tb(K) = writhe(Π(K)) − ½(\# number of cusps),”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Vanishing Euler class makes the rotation number independent of the Seifert surface
 
@@ -1811,7 +1811,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 57K33 (Contact structures in 3 dimensions). arXiv math.SG, math.GT. Level 3: graduate.
 
-**Definition.** Fix a Seifert surface Σ for a Legendrian knot K, that is, an oriented surface with boundary K. The rotation number rot(K, Σ) counts the turns of the tangent of K in a frame of the contact planes over Σ. One writes rot(K) only when the Euler class e(ξ) of the contact planes is zero, so that frames exist over closed surfaces too.
+**Definition.** Let K be a Legendrian knot, tangent to the contact planes ξ, and let Σ be a Seifert surface, an oriented surface with boundary K. The rotation number rot(K, Σ) counts the turns of the tangent of K in a frame of the contact planes over Σ. The Euler class e(ξ) is the obstruction to a frame of ξ over closed surfaces, and one writes rot(K) only when it is zero.
 
 **Problem.** If e(ξ) = 0, the rotation number of a Legendrian knot that bounds a surface does not depend on the Seifert surface. It is then an invariant of the Legendrian isotopy class.
 
@@ -1829,9 +1829,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 57K40 (General topology of 4-manifolds), 57K41. arXiv math.GT. Level 3: graduate.
 
-**Definition.** The intersection form of a closed oriented topological 4-manifold M pairs two integral degree-two classes, modulo torsion, by evaluating their cup product on \[M\]. Here M need only be a topological manifold, not a smooth one.
+**Definition.** The intersection form of a closed oriented topological 4-manifold M pairs two integral degree-two classes, modulo torsion, by evaluating their cup product on \[M\]. Here M need only be a topological manifold, not a smooth one. A symmetric integer form is unimodular if its matrix has determinant ±1.
 
-**Problem.** Every symmetric unimodular form on a finite-rank free abelian group occurs as the intersection form of a closed simply connected oriented topological 4-manifold. The form and the Kirby–Siebenmann invariant classify these manifolds up to orientation-preserving homeomorphism.
+**Problem.** Every symmetric unimodular form on a finite-rank free abelian group occurs as the intersection form of a closed simply connected oriented topological 4-manifold. The form and the Kirby–Siebenmann invariant, an element of ℤ/2, classify these manifolds up to orientation-preserving homeomorphism.
 
 **How the definition helps.** Allowing topological manifolds lets Freedman use pieces that are only topologically standard, such as Casson handles, and his disc embedding theorem does the hard work (our own remark). The smooth version fails: by Donaldson’s theorem, no smooth closed simply connected 4-manifold has the E8 form (our own remark). For even forms, the Kirby–Siebenmann invariant must equal one eighth of the signature mod 2.
 
@@ -1848,7 +1848,7 @@
 
 *True by definition.* MSC 57K40 (General topology of 4-manifolds), 57R20, 55S10. arXiv math.GT, math.AT. Level 3: graduate.
 
-**Definition.** On a closed oriented smooth 4-manifold M, the Wu class v₂ is the unique class in H²(M; ℤ/2) with v₂ ⌣ x = x ⌣ x for every x. Wu’s formula says v₂ = w₂, which is zero on a spin manifold.
+**Definition.** Let M be a closed oriented smooth 4-manifold. Its Wu class v₂ is the unique class in H²(M; ℤ/2) with v₂ ⌣ x = x ⌣ x for every x. M is spin when its second Stiefel–Whitney class w₂ vanishes.
 
 **Problem.** The intersection form of a closed spin four-manifold is even: every integral class has even self-pairing.
 
@@ -1856,7 +1856,7 @@
 
 **nLab:** [Wu formula](https://ncatlab.org/nlab/show/Wu+formula), [Wu class](https://ncatlab.org/nlab/show/Wu+class). It says: “The intersection form of a closed spin topological 4-manifold is even.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Lifting w₂ makes every spinᶜ class square to the signature mod 8
 
@@ -1959,7 +1959,7 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 57K43 (Symplectic structures in 4 dimensions), 14J27, 57K20. arXiv math.GT, math.SG. Level 3: graduate.
 
-**Definition.** A genus-one Lefschetz fibration has tori as fibers. It is relatively minimal when no fiber contains a sphere of square −1. Equivalently, no vanishing cycle bounds a disk in the fiber.
+**Definition.** A genus-one Lefschetz fibration maps a 4-manifold to a surface with torus fibers, and is (z₁, z₂) ↦ z₁² + z₂² near each critical point. The vanishing cycle of a critical point is the circle in a nearby fiber that shrinks to that point. The fibration is relatively minimal when no vanishing cycle bounds a disk in the fiber, or equivalently no fiber contains a sphere of square −1.
 
 **Problem.** A relatively minimal genus-one Lefschetz fibration over the 2-sphere has 12k singular fibers for some k ≥ 0. So its total space has Euler characteristic 12k.
 
@@ -2001,7 +2001,7 @@
 
 **Problem.** Every locally flat (n − 1)-sphere in the n-sphere bounds a ball on each side (the generalized Schoenflies theorem).
 
-**How the definition helps.** Local flatness excludes Alexander’s horned sphere, whose wild points have no flat chart and whose exterior is not simply connected. Under this hypothesis, the generalized Schoenflies theorem gives a ball on each side.
+**How the definition helps.** Local flatness gives the sphere a two-sided collar, and Brown’s proof of the generalized Schoenflies theorem builds a ball on each side from that collar (our own). Local flatness excludes Alexander’s horned sphere, whose wild points have no flat chart and whose exterior is not simply connected.
 
 **Wikipedia:** [Schoenflies problem](https://en.wikipedia.org/wiki/Schoenflies_problem), [Alexander horned sphere](https://en.wikipedia.org/wiki/Alexander_horned_sphere), [Knot (mathematics)](https://en.wikipedia.org/wiki/Knot_%28mathematics%29). It says: “At these Cantor points, the sphere is "wild". This set of wild points is the reason the Schoenflies theorem fails in three dimensions.”
 
@@ -2017,11 +2017,11 @@
 
 *Rules out counterexamples.* MSC 57N65 (Algebraic topology of manifolds), 55N25, 55M05. arXiv math.AT, math.GT. Level 3: graduate.
 
-**Definition.** An R-orientation of an n-manifold M is a continuous choice, at each point x, of a generator of the local homology group Hₙ(M, M ∖ x; R). With R = ℤ/2 that group is ℤ/2, which has one generator, so every manifold has exactly one mod 2 orientation.
+**Definition.** An R-orientation of an n-manifold M is a continuous choice, at each point x, of a generator of the local homology group Hₙ(M, M ∖ x; R).
 
 **Problem.** For a closed n-manifold M, the cohomology Hᵏ(M; ℤ/2) is isomorphic to the homology Hₙ₋ₖ(M; ℤ/2) for all k.
 
-**How the definition helps.** Poincaré duality holds with coefficients in R for every closed R-oriented manifold, and every manifold is ℤ/2-oriented. For example, the real projective plane has zero top integral homology but nonzero integral H⁰ (our own example). With mod 2 coefficients both groups are ℤ/2.
+**How the definition helps.** With R = ℤ/2 each local homology group is ℤ/2, which has one generator, so every manifold has exactly one mod 2 orientation. Poincaré duality holds with coefficients in R for every closed R-oriented manifold, so it holds mod 2 on every closed manifold. For example, the real projective plane has zero top integral homology but nonzero integral H⁰ (our own example). With mod 2 coefficients both groups are ℤ/2.
 
 **Wikipedia:** [Poincaré duality](https://en.wikipedia.org/wiki/Poincar%C3%A9_duality). It says: “Poincaré duality holds for any coefficient ring, so long as one has taken an orientation with respect to that coefficient ring; in particular, since every manifold has a unique orientation mod 2, Poincaré duality holds mod 2”
 
@@ -2035,9 +2035,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 57N65 (Algebraic topology of manifolds), 55N25, 55M05. arXiv math.AT, math.GT. Level 3: graduate.
 
-**Definition.** At each point p of an n-manifold M without boundary, a local orientation is one of the two generators of Hₙ(M, M ∖ p; ℤ) ≅ ℤ. The orientation cover is the space of all local orientations, a two-sheeted cover of M, and an orientation of M is a continuous section of it.
+**Definition.** A local orientation at a point p of an n-manifold M without boundary is a generator of Hₙ(M, M ∖ p; ℤ) ≅ ℤ. The orientation cover is the space of all local orientations, a two-sheeted cover of M. An orientation of M is a continuous section of this cover.
 
-**Problem.** Every nonempty connected manifold M without boundary has an orientation double cover, which is disconnected exactly when M is orientable. When M is not orientable, the cover is connected and orientable.
+**Problem.** Every nonempty connected manifold M without boundary has an orientation cover, which is disconnected exactly when M is orientable. When M is not orientable, the orientation cover is connected and orientable.
 
 **How the definition helps.** A section and its opposite split the cover into two sheets, and conversely each sheet of a disconnected cover is a section. The cover always orients itself, since each point upstairs is a chosen generator (our own observation).
 
@@ -2053,11 +2053,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 57Q10 (Simple homotopy type, Whitehead torsion, Reidemeister-Franz torsion, etc.), 57K31. arXiv math.GT, math.AT. Level 3: graduate.
 
-**Definition.** For coprime integers p ≥ 2 and q, the lens space L(p;q) is the unit sphere in ℂ² modulo the rotation (z,w) ↦ (exp(2πi/p)z, exp(2πiq/p)w) and its powers.
+**Definition.** For coprime integers p ≥ 2 and q, the lens space L(p;q) is the unit sphere in ℂ² modulo the powers of one rotation. The rotation is (z,w) ↦ (ζz, ζ<sup>q</sup> w), where ζ = exp(2πi/p). A simple homotopy equivalence is a homotopy equivalence built from elementary expansions and collapses of cells.
 
 **Problem.** L(p;q₁) and L(p;q₂) are homotopy equivalent when q₁q₂ is ± a square mod p, but homeomorphic only when q₁ is ±q₂ or ±q₂⁻¹ mod p. For example (our own), L(7;1) and L(7;2) are homotopy equivalent but not homeomorphic.
 
-**How the definition helps.** Both tests read the same rotation exponent q mod p: homotopy type sees only whether q₁q₂ is ± a square, while Reidemeister torsion, a simple homotopy invariant, gives the stricter congruences. In our own example, 2 ≡ 3² mod 7, but 2 is neither 1 nor −1 mod 7.
+**How the definition helps.** Homotopy type sees only whether q₁q₂ is ± a square mod p. Reidemeister torsion, an invariant of simple homotopy type computed from the cells, sees q up to sign and inverse, which gives the stricter congruences. In our own example, 2 ≡ 3² mod 7, but 2 is neither 1 nor −1 mod 7.
 
 **Wikipedia:** [Lens space](https://en.wikipedia.org/wiki/Lens_space). It says: “The homeomorphism classification is more subtle, and is given by Reidemeister torsion.”
 
@@ -2090,9 +2090,9 @@
 
 *Rules out counterexamples.* MSC 57Q15 (Triangulating manifolds), 57Q25. arXiv math.GT. Level 3: graduate.
 
-**Definition.** A combinatorial n-manifold is a simplicial complex in which the link of every vertex, the simplices of its star that miss it, is a PL (piecewise linear) (n−1)-sphere. A triangulated manifold asks only that the whole space be a topological manifold.
+**Definition.** The link of a vertex in a simplicial complex consists of the simplices that miss the vertex but lie in a simplex containing it. A combinatorial n-manifold is a simplicial complex in which every vertex link is a PL (piecewise linear) (n−1)-sphere. A triangulated manifold asks only that the whole space be a topological manifold.
 
-**Problem.** The vertex-link condition survives subdivision and PL homeomorphism. Two PL-equivalent finite closed combinatorial manifolds of the same dimension are related by finitely many Pachner moves.
+**Problem.** The vertex-link condition survives subdivision. Two PL homeomorphic finite closed combinatorial n-manifolds are related by finitely many Pachner moves, which swap two complementary parts of the boundary of an (n+1)-simplex.
 
 **How the definition helps.** The vertex-link condition is local and survives subdivision, so PL manifolds become finite combinatorial objects for Pachner’s moves. It excludes the double suspension of the Poincaré sphere, a topological sphere by the theorem of Edwards and Cannon (our own detail). There the link of a suspension vertex is the single suspension of the Poincaré sphere, which is not a sphere.
 
@@ -2108,11 +2108,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 57Q70 (Discrete Morse theory and related ideas in manifold topology), 55U05. arXiv math.AT, math.CO. Level 3: graduate.
 
-**Definition.** An acyclic matching pairs cells of a CW complex disjointly, each lower cell with a coface one dimension up, so that the pair can be cancelled. The coface’s attaching map must cover the open lower cell exactly once, homeomorphically, and reversing matched arrows in the face graph must leave no directed cycle. Unmatched cells are critical.
+**Definition.** A matching on a CW complex is a set of disjoint pairs, each a cell and a coface one dimension up. The coface’s attaching map must cover the open lower cell homeomorphically, and unmatched cells are called critical. The matching is acyclic if the graph of arrows from cells to their codimension-one faces, with matched arrows reversed, has no directed cycle.
 
 **Problem.** A finite CW complex X with an acyclic matching with n critical cells is homotopy equivalent to a CW complex with n cells. The Morse complex, built on the critical cells, has the same integer homology as X.
 
-**How the definition helps.** Each matched pair can be cancelled, and acyclicity gives an order in which to cancel them all, leaving only the critical cells. The discrete Morse theorem makes this a homotopy equivalence, and its boundary formula sums over gradient paths, which acyclicity keeps finite (our own explanation).
+**How the definition helps.** Each matched pair can be collapsed away, because the coface covers the lower cell homeomorphically. Acyclicity gives an order in which to cancel all pairs, leaving only the critical cells. The discrete Morse theorem makes this a homotopy equivalence, and its boundary formula sums over gradient paths, which acyclicity keeps finite (our own explanation).
 
 **nLab:** [discrete Morse theory](https://ncatlab.org/nlab/show/discrete+Morse+theory). It says: “The first axiom of the partial matching guarantees that one only divides by ±1, while the second axiom guarantees that no such path can go "backwards" from c′ up to c.”
 
@@ -2126,11 +2126,11 @@
 
 *True by definition. Confidence: medium.* MSC 57R15 (Specialized structures on manifolds (spin manifolds, framed manifolds, etc.)), 55R40, 55R15. arXiv math.DG, math.AT. Level 3: graduate.
 
-**Definition.** A spin structure on an oriented smooth manifold X is a null-homotopy of w₂ ∘ f: X → K(ℤ/2,2), where f: X → BSO classifies the tangent bundle. This is the same as a lift of f to BSpin, since BSpin is the homotopy fiber of w₂.
+**Definition.** Let f: X → BSO classify the tangent bundle of an oriented smooth manifold X, and view w₂ as a map BSO → K(ℤ/2, 2). Here K(ℤ/2, 2) is the space whose homotopy classes of maps from X are the classes in H²(X; ℤ/2). A spin structure on X is a null-homotopy of w₂ ∘ f, a homotopy from w₂ ∘ f to a constant map.
 
-**Problem.** An oriented smooth manifold X admits a spin structure exactly when w₂(TX) = 0. When structures exist, their isomorphism classes form a torsor for H¹(X; ℤ/2).
+**Problem.** An oriented smooth manifold X admits a spin structure exactly when w₂(TX) = 0. When spin structures exist, H¹(X; ℤ/2) acts freely and transitively on their isomorphism classes.
 
-**How the definition helps.** A map to K(ℤ/2,2) is null-homotopic exactly when the class it represents, here w₂(TX), vanishes. Two null-homotopies differ by a map to the loop space K(ℤ/2,1), a class in H¹(X; ℤ/2), so H¹ acts freely and transitively on isomorphism classes (our own argument).
+**How the definition helps.** A map to K(ℤ/2,2) is null-homotopic exactly when the class it represents, here w₂(TX), vanishes. Two null-homotopies differ by a map to the loop space K(ℤ/2,1), a class in H¹(X; ℤ/2), so H¹ acts freely and transitively on isomorphism classes (our own argument). A null-homotopy is the same as a lift of f to BSpin, the homotopy fiber of w₂.
 
 **nLab:** [spin structure](https://ncatlab.org/nlab/show/spin+structure). It says: “By construction (the universal property of the homotopy fiber) this is the obstruction to the existence of a lift”
 
@@ -2145,11 +2145,11 @@
 
 *Rules out counterexamples.* MSC 57R17 (Symplectic and contact topology in high or arbitrary dimension), 53D35, 58A20. arXiv math.SG. Level 3: graduate.
 
-**Definition.** An open manifold is one with no compact component without boundary. On such manifolds every open condition on derivatives that diffeomorphisms preserve satisfies Gromov's h-principle. This means that any formal solution, with derivatives replaced by free variables, deforms to a true solution.
+**Definition.** An open manifold is one with no compact component without boundary. A condition on derivatives satisfies the h-principle if every formal solution, with derivatives replaced by free variables, deforms to a true solution.
 
 **Problem.** On an open manifold, every nondegenerate 2-form deforms through nondegenerate 2-forms to an exact symplectic form dλ. On closed manifolds this fails: the sphere S⁶ carries a nondegenerate 2-form but no symplectic form.
 
-**How the definition helps.** Nondegeneracy of dλ is an open, diffeomorphism-invariant condition on first derivatives of λ, so Gromov's theorem applies, with nondegenerate 2-forms as formal solutions (our own). On a closed 2n-manifold a symplectic class has nonzero n-th power, which fails on S⁶ because its second cohomology vanishes (our own). S⁶ is still almost symplectic, since it has an almost complex structure, so openness removes a real counterexample (our own).
+**How the definition helps.** Gromov's theorem says that on an open manifold every open condition on derivatives that diffeomorphisms preserve satisfies the h-principle. Nondegeneracy of dλ is such a condition on first derivatives of λ, with nondegenerate 2-forms as formal solutions (our own). On a closed 2n-manifold a symplectic class has nonzero n-th power, which fails on S⁶ because its second cohomology vanishes (our own). S⁶ is still almost symplectic, since it has an almost complex structure, so openness removes a real counterexample (our own).
 
 **nLab:** [h-principle](https://ncatlab.org/nlab/show/h-principle). It says: “if B is an open n-manifold, and if R is open as a subspace of X⁽ʳ⁾ and is Diff(B)-invariant, then R satisfies the h-principle”
 
@@ -2165,11 +2165,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 57R18 (Topology and geometry of orbifolds), 57K20. arXiv math.GT, math.DG. Level 3: graduate.
 
-**Definition.** For a compact 2-orbifold with underlying surface X₀, corner reflectors of orders nᵢ and cone points of orders mᵢ, set χ = χ(X₀) − Σ(1 − 1/nᵢ)/2 − Σ(1 − 1/mᵢ). Each singular point counts as a fraction, so χ multiplies by the degree of a finite orbifold cover.
+**Definition.** A 2-orbifold is locally the plane modulo a finite group of rotations and reflections. Its underlying surface X₀ has cone points, from rotation groups of orders mᵢ, and corner reflectors, from dihedral groups of orders 2nᵢ. Its orbifold Euler characteristic is χ = χ(X₀) − Σ(1 − 1/nᵢ)/2 − Σ(1 − 1/mᵢ).
 
-**Problem.** A compact connected 2-orbifold is hyperbolic when χ &lt; 0 and Euclidean when χ = 0. When χ &gt; 0 it is either spherical or bad, which means it has no manifold cover.
+**Problem.** A compact connected 2-orbifold with orbifold Euler characteristic χ is hyperbolic when χ &lt; 0 and Euclidean when χ = 0. When χ &gt; 0 it is either spherical or bad, which means it has no manifold cover.
 
-**How the definition helps.** Since χ multiplies under covers and, by Gauss–Bonnet, has the sign of the curvature, its sign decides the geometry. Orbifold uniformization supplies the structures, with bad orbifolds the only exceptions when χ &gt; 0 (our own explanation).
+**How the definition helps.** Each singular point counts as a fraction, so χ multiplies by the degree under a finite orbifold cover. By Gauss–Bonnet χ has the sign of the curvature, so its sign decides the geometry. Orbifold uniformization supplies the structures, with bad orbifolds the only exceptions when χ &gt; 0 (our own explanation).
 
 **Wikipedia:** [Orbifold](https://en.wikipedia.org/wiki/Orbifold), [Euler characteristic](https://en.wikipedia.org/wiki/Euler_characteristic). It says: “A 2-dimensional compact connected orbifold has a hyperbolic structure if its Euler characteristic is less than 0, a Euclidean structure if it is 0, and if its Euler characteristic is positive it is either bad or has an elliptic structure”
 
@@ -2183,11 +2183,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 57R18 (Topology and geometry of orbifolds), 58H05. arXiv math.DG, math.GT. Level 3: graduate.
 
-**Definition.** An orbifold is a proper étale Lie groupoid up to Morita equivalence, so each point keeps its finite group of symmetries instead of being flattened into a quotient. Étale means source and target are local diffeomorphisms, and proper means the map from arrows to pairs of objects has compact preimages of compact sets.
+**Definition.** An orbifold is a proper étale Lie groupoid up to Morita equivalence, which relates two groupoids that present the same orbit space and symmetry groups. Proper means the map from arrows to pairs of objects has compact preimages of compact sets, and étale means source and target are local diffeomorphisms. So each point keeps its finite group of symmetries, the arrows from the point to itself.
 
-**Problem.** The orbifold bicategory localizes proper étale Lie groupoids at Morita equivalences. The inertia orbifold of X is the mapping stack from Bℤ to X, where Bℤ has one object and automorphism group ℤ.
+**Problem.** The inertia orbifold of X, whose objects are the automorphisms in X, is the mapping stack, the groupoid of maps, from Bℤ to X. Here Bℤ is the groupoid with one object and automorphism group ℤ.
 
-**How the definition helps.** Morita localization identifies the groupoid presentations of one orbifold, as in the Moerdijk–Pronk theorem. A map from Bℤ to X picks an object and an automorphism of it, and maps between such choices act by conjugation, giving the inertia groupoid (our own calculation).
+**How the definition helps.** A map from Bℤ to X picks an object and one of its automorphisms, and maps between such choices act by conjugation, giving the inertia groupoid (our own calculation). The groupoid keeps these automorphisms, while the quotient space alone has lost them (our own). The Moerdijk–Pronk theorem makes maps of orbifolds well defined by inverting Morita equivalences.
 
 **nLab:** [orbifold](https://ncatlab.org/nlab/show/orbifold). It says: “It has been noticed that the topological invariants of the underlying topological space of an orbifold as a topological space with an orbifold structure are not appropriate, but have to be corrected”
 
@@ -2210,7 +2210,7 @@
 
 **nLab:** [Chern character](https://ncatlab.org/nlab/show/Chern+character). It says: “and it is multiplicative under the tensor product of vector bundles”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Complexification expresses Pontryagin classes of complex bundles through Chern classes
 
@@ -2218,11 +2218,11 @@
 
 *True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 55R40. arXiv math.AT. Level 3: graduate.
 
-**Definition.** The Pontryagin class pₖ(F) of a real vector bundle F is (−1)ᵏc₂ₖ(F ⊗ ℂ), where F ⊗ ℂ extends each fiber to complex scalars. When F is a complex bundle E viewed as real, F ⊗ ℂ splits as E ⊕ Ē, where Ē is E with i acting as −i.
+**Definition.** The Pontryagin class pₖ(F) of a real vector bundle F is (−1)ᵏc₂ₖ(F ⊗ ℂ), where F ⊗ ℂ extends each fiber to complex scalars.
 
-**Problem.** For a complex vector bundle E, the Pontryagin classes of the underlying real bundle satisfy 1 − p₁ + p₂ − ⋯ = c(E)c(Ē). In particular, p₁ = c₁² − 2c₂.
+**Problem.** For a complex vector bundle E, the Pontryagin classes of the underlying real bundle satisfy 1 − p₁ + p₂ − ⋯ = c(E)c(Ē). Here Ē is E with i acting as −i, and in particular p₁ = c₁² − 2c₂.
 
-**How the definition helps.** The splitting and the Whitney product rule give c(F ⊗ ℂ) = c(E)c(Ē). Conjugation multiplies cᵢ by (−1)ⁱ, so the odd-degree terms cancel and the even terms give the alternating Pontryagin sum. In degree four this reads −p₁ = 2c₂ − c₁², so p₁ = c₁² − 2c₂.
+**How the definition helps.** When F is a complex bundle E viewed as real, F ⊗ ℂ splits as E ⊕ Ē. The Whitney product rule then gives c(F ⊗ ℂ) = c(E)c(Ē). Conjugation multiplies cᵢ by (−1)ⁱ, so the odd-degree terms cancel and the even terms give the alternating Pontryagin sum. In degree four this reads −p₁ = 2c₂ − c₁², so p₁ = c₁² − 2c₂.
 
 **Wikipedia:** [Pontryagin class](https://en.wikipedia.org/wiki/Pontryagin_class). It says: “This follows from the fact that E⊗ℝℂ ≅ E⊕Ē, the Whitney sum formula, and properties of Chern classes of its complex conjugate bundle.”
 
@@ -2236,11 +2236,11 @@
 
 *True by definition. Confidence: medium.* MSC 57R20 (Characteristic classes and numbers in differential topology), 55R40. arXiv math.AT. Level 3: graduate.
 
-**Definition.** The Pontryagin class pₖ(E) of a real vector bundle E is (−1)ᵏc₂ₖ(E ⊗ ℂ), a Chern class of its complexification, which extends each fiber to complex scalars. A trivial real summand complexifies to a trivial complex summand.
+**Definition.** The Pontryagin class pₖ(E) of a real vector bundle E is (−1)ᵏc₂ₖ(E ⊗ ℂ), where E ⊗ ℂ extends each fiber to complex scalars.
 
 **Problem.** Adding a trivial real bundle does not change any integral Pontryagin class.
 
-**How the definition helps.** A trivial complex bundle has total Chern class 1, so the Whitney product rule for Chern classes, which holds over ℤ, leaves every c₂ₖ unchanged. In our own comparison, the Pontryagin product rule alone holds only up to elements of order two.
+**How the definition helps.** A trivial real summand complexifies to a trivial complex summand, which has total Chern class 1. So the Whitney product rule for Chern classes, which holds over ℤ, leaves every c₂ₖ unchanged. In our own comparison, the Pontryagin product rule alone holds only up to elements of order two.
 
 **Wikipedia:** [Pontryagin class](https://en.wikipedia.org/wiki/Pontryagin_class). It says: “The axiom set above also implies that Pontryagin classes are stable: adding a trivial real bundle does not change p(E).”
 
@@ -2254,11 +2254,11 @@
 
 *True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 55R40. arXiv math.AT. Level 3: graduate.
 
-**Definition.** For an oriented real vector bundle E of rank 2k, the Euler class e(E) is the pullback of its Thom class along the zero section. The top Pontryagin class is pₖ(E) = (−1)ᵏc₂ₖ(E ⊗ ℂ), and c₂ₖ is the Euler class of E ⊗ ℂ with its complex orientation.
+**Definition.** For an oriented real vector bundle E of rank 2k, the Euler class e(E) is the pullback of its Thom class along the zero section. The Thom class is the class on E, relative to the complement of the zero section, that restricts to the orientation generator on each fiber. The top Pontryagin class is pₖ(E) = (−1)ᵏc₂ₖ(E ⊗ ℂ), where E ⊗ ℂ extends each fiber to complex scalars.
 
 **Problem.** For an oriented real vector bundle E of rank 2k, the square of the Euler class is the top Pontryagin class: e(E)² = pₖ(E).
 
-**How the definition helps.** As a real bundle, E ⊗ ℂ is E ⊕ E, whose Euler class in the product orientation is e(E)². The complex orientation differs from the product one by (−1)ᵏ, which cancels the sign in pₖ.
+**How the definition helps.** The top Chern class c₂ₖ(E ⊗ ℂ) is the Euler class of E ⊗ ℂ with its complex orientation. As a real bundle, E ⊗ ℂ is E ⊕ E, whose Euler class in the product orientation is e(E)². The complex orientation differs from the product one by (−1)ᵏ, which cancels the sign in pₖ.
 
 **nLab:** [Euler class](https://ncatlab.org/nlab/show/Euler+class). It says: “For E a vector bundle of even rank rank(E) = 2k, the cup product of the Euler class with itself equals the kth Pontryagin class”
 
@@ -2292,7 +2292,7 @@
 
 *True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 53C05. arXiv math.DG. Level 3: graduate.
 
-**Definition.** For a smooth complex vector bundle with a connection of curvature Ω, the coefficient of tʲ in det(I + itΩ/2π) represents its jth real Chern class, whatever connection is chosen. A connection is flat if Ω vanishes everywhere.
+**Definition.** For a smooth complex vector bundle whose connection has curvature Ω, the coefficient of tʲ in det(I + itΩ/2π) represents the jth real Chern class. A connection is flat if Ω vanishes everywhere.
 
 **Problem.** Every positive-degree real Chern class of a bundle with a flat connection vanishes.
 
@@ -2310,11 +2310,11 @@
 
 *True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 57R75. arXiv math.AT, math.GT. Level 3: graduate.
 
-**Definition.** For a closed smooth n-manifold M, a Stiefel–Whitney number evaluates a product of Stiefel–Whitney classes of TM, of total degree n, on the mod 2 fundamental class \[M\]. If M bounds W, these classes extend over W, while \[M\] becomes zero in W.
+**Definition.** Let M be a closed smooth n-manifold with mod 2 fundamental class \[M\]. A Stiefel–Whitney number of M evaluates on \[M\] a product, of total degree n, of Stiefel–Whitney classes of TM.
 
 **Problem.** If M is the boundary of a compact smooth manifold W, then every Stiefel–Whitney number of M is zero.
 
-**How the definition helps.** Along M, the tangent bundle of W is TM plus a trivial line, so stability and naturality make the classes of TM restrictions of classes of W (our own proof). The fundamental class of M bounds the relative fundamental class of W, so it maps to zero in W. Naturality of evaluation then gives zero.
+**How the definition helps.** Along M, the tangent bundle of W is TM plus a trivial line, so the classes of TM are restrictions of classes of W (our own proof). The fundamental class of M bounds the relative fundamental class of W, so it maps to zero in W. Naturality of evaluation then gives zero.
 
 **nLab:** [Stiefel-Whitney number](https://ncatlab.org/nlab/show/Stiefel-Whitney+number). It says: “All Stiefel-Whitney numbers of the boundary of a compact smooth manifold vanish.”
 
@@ -2329,7 +2329,7 @@
 
 *True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 55R25. arXiv math.AT, math.GT. Level 3: graduate.
 
-**Definition.** The Thom class of an oriented real rank-n bundle E is the class in Hⁿ(E, E ∖ Z; ℤ), with Z the zero section, that restricts to the orientation generator on each fibre. The Euler class is its pullback along the zero section.
+**Definition.** Let E be an oriented real bundle of rank n with zero section Z. Its Thom class is the class in Hⁿ(E, E ∖ Z; ℤ) that restricts to the orientation generator on each fibre. The Euler class e(E) is the pullback of the Thom class along the zero section.
 
 **Problem.** For oriented real vector bundles E and F over the same base, e(E ⊕ F) = e(E) ⌣ e(F).
 
@@ -2365,11 +2365,11 @@
 
 *True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 55R25. arXiv math.AT. Level 3: graduate.
 
-**Definition.** For a real rank-n bundle E over a CW complex X, w₁(E) is the class in H¹(X; ℤ/2) that classifies the determinant line ∧ⁿE, so it is zero exactly when that line is trivial. An orientation of E is the same as an orientation of ∧ⁿE.
+**Definition.** For a real rank-n bundle E over a CW complex X, the determinant line is the top exterior power ∧ⁿE. The first Stiefel–Whitney class w₁(E) in H¹(X; ℤ/2) classifies this line bundle, so it is zero exactly when the line is trivial. An orientation of E is the same as an orientation of ∧ⁿE.
 
 **Problem.** A real vector bundle E is orientable exactly when w₁(E) = 0.
 
-**How the definition helps.** So E is orientable exactly when ∧ⁿE is orientable, which for a line bundle means trivial. With a bundle metric, the positive unit vectors give a nowhere-zero section, and conversely a trivialization orients the line (our own argument).
+**How the definition helps.** An orientation of E is the same as an orientation of ∧ⁿE, and a line bundle is orientable exactly when it is trivial. With a bundle metric, the positive unit vectors give a nowhere-zero section, and conversely a trivialization orients the line (our own argument). So E is orientable exactly when ∧ⁿE is trivial, that is, when w₁(E) = 0.
 
 **Wikipedia:** [Orientation of a vector bundle](https://en.wikipedia.org/wiki/Orientation_of_a_vector_bundle), [Stiefel–Whitney class](https://en.wikipedia.org/wiki/Stiefel%E2%80%93Whitney_class). It says: “To give an orientation to a real vector bundle E of rank n is to give an orientation to the (real) determinant bundle det E = ∧ⁿE of E.”
 
@@ -2383,7 +2383,7 @@
 
 *True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 14C17. arXiv math.AT, math.AG. Level 3: graduate.
 
-**Definition.** On the projective bundle π: P(E) → X of lines in a complex rank-n bundle E with n &gt; 0, let a be minus the first Chern class of the tautological line. The classes cᵢ(E) are the unique coefficients with aⁿ + ∑ᵢ₌₁ⁿ π\*(cᵢ(E))aⁿ⁻ⁱ = 0, and cᵢ(E) = 0 for i &gt; n.
+**Definition.** Let π: P(E) → X be the bundle of lines in the fibers of a complex bundle E of rank n &gt; 0. Let a be minus the first Chern class of its tautological line bundle. The Chern classes cᵢ(E) are the unique coefficients with aⁿ + ∑ᵢ₌₁ⁿ π\*(cᵢ(E))aⁿ⁻ⁱ = 0, and cᵢ(E) = 0 for i &gt; n.
 
 **Problem.** For a complex vector bundle E of rank n, the classes cᵢ(E) vanish for i &gt; n. Pulling back the bundle along a map pulls back its Chern classes.
 
@@ -2401,7 +2401,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 57R20 (Characteristic classes and numbers in differential topology), 55R40. arXiv math.AT. Level 3: graduate.
 
-**Definition.** The total Stiefel–Whitney class of a real vector bundle E is w(E) = 1 + w₁(E) + w₂(E) + ⋯, the sum of its mod 2 classes with w₀(E) = 1 put in front. So the degree-k part of w(E)w(F) includes the end terms wₖ(E) and wₖ(F).
+**Definition.** The total Stiefel–Whitney class of a real vector bundle E is w(E) = 1 + w₁(E) + w₂(E) + ⋯. It is the sum of the mod 2 classes wᵢ(E), with w₀(E) = 1 put in front.
 
 **Problem.** The total Stiefel–Whitney class is multiplicative: w(E ⊕ F) = w(E)w(F).
 
@@ -2419,11 +2419,11 @@
 
 *True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 55N45. arXiv math.AT, math.GT. Level 3: graduate.
 
-**Definition.** The Thom class of an oriented real rank-n bundle E lies in Hⁿ(E, E ∖ Z; ℤ), with Z the zero section, and restricts to each fibre’s orientation generator. The Euler class is its pullback along the zero section. For a submanifold M, the normal bundle’s Thom class is the Poincaré dual of M, seen in a tubular neighbourhood.
+**Definition.** Let E be an oriented real bundle of rank n with zero section Z. Its Thom class is the class in Hⁿ(E, E ∖ Z; ℤ) that restricts to the orientation generator on each fibre. The Euler class e(E) is the pullback of the Thom class along the zero section.
 
 **Problem.** Let M be a closed oriented m-manifold smoothly embedded in a closed oriented 2m-manifold W. The self-intersection number of M equals the Euler class of its normal bundle, evaluated on \[M\].
 
-**How the definition helps.** The self-intersection number is the Poincaré dual of M restricted to M and evaluated on \[M\]. In a tubular neighbourhood that dual is the normal Thom class, and restricting to M pulls it back along the zero section, giving the normal Euler class (our own proof).
+**How the definition helps.** The self-intersection number is the Poincaré dual of M restricted to M and evaluated on \[M\]. In a tubular neighbourhood, which is a copy of the normal bundle, that dual is the Thom class of the normal bundle. Restricting to M pulls it back along the zero section, which gives the normal Euler class (our own proof).
 
 **Wikipedia:** [Euler class](https://en.wikipedia.org/wiki/Euler_class). It says: “if Y is a compact submanifold, then the Euler class of the normal bundle of Y in X is naturally identified with the self-intersection of Y in X.”
 
@@ -2437,7 +2437,7 @@
 
 *True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 55R25. arXiv math.AT, math.GT. Level 3: graduate.
 
-**Definition.** The Euler class e(E) of an oriented real vector bundle E over X is the Thom class u pulled back to X along the zero section. Here u is the class of E relative to E ∖ E₀, the complement of the zero section, that restricts to the orientation generator on each fibre.
+**Definition.** Let E be an oriented real vector bundle over X, and let E₀ be its zero section. The Thom class u is the class of E relative to E ∖ E₀ that restricts to the orientation generator on each fibre. The Euler class e(E) is u pulled back to X along the zero section.
 
 **Problem.** If an oriented real vector bundle has a section that is nowhere zero, its Euler class is zero.
 
@@ -2455,7 +2455,7 @@
 
 *True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 55S10. arXiv math.AT. Level 3: graduate.
 
-**Definition.** Thom defines the Stiefel–Whitney classes of a rank-n real vector bundle E by wᵢ(E) = Φ⁻¹(Sqⁱ(u)): apply the Steenrod square Sqⁱ to the mod 2 Thom class u, of degree n, and undo the Thom isomorphism Φ. On a class of degree n, Sq⁰ is the identity, Sqⁿ is the cup square, and Sqⁱ is zero for i &gt; n.
+**Definition.** A real bundle E of rank n has a mod 2 Thom class u of degree n and a Thom isomorphism Φ, multiplication by u. Thom defines the Stiefel–Whitney classes by wᵢ(E) = Φ⁻¹(Sqⁱ(u)), where Sqⁱ is the ith Steenrod square. On a class of degree n, Sq⁰ is the identity, Sqⁿ is the cup square, and Sqⁱ is zero for i &gt; n.
 
 **Problem.** For a real vector bundle E of rank n, wᵢ(E) = 0 for i &gt; n and w₀(E) = 1. The top class wₙ(E) is the mod 2 Euler class.
 
@@ -2509,7 +2509,7 @@
 
 *True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 55S10. arXiv math.AT. Level 3: graduate.
 
-**Definition.** On a closed smooth n-manifold M, the Wu class vₖ is the unique mod 2 class of degree k with vₖ ⌣ x = Sqᵏ(x) for every class x of degree n − k. It is built only from cup products and Steenrod squares, which a homotopy equivalence preserves.
+**Definition.** Let M be a closed smooth n-manifold. Its Wu class vₖ is the unique mod 2 class of degree k with vₖ ⌣ x = Sqᵏ(x) for all x of degree n−k. Here Sqᵏ is the kth Steenrod square, a natural operation on mod 2 cohomology.
 
 **Problem.** A homotopy equivalence between closed smooth manifolds pulls back the Stiefel–Whitney classes of one tangent bundle to those of the other.
 
@@ -2529,7 +2529,7 @@
 
 *True by definition.* MSC 57R25 (Vector fields, frame fields in differential topology), 37C10. arXiv math.DG, math.DS. Level 3: graduate.
 
-**Definition.** A global flow on a smooth manifold M is a smooth action of the additive group ℝ on M: a smooth map φ: ℝ × M → M, written φₜ(x) = φ(t, x), with φ₀ = id and φₛ ∘ φₜ = φₛ₊ₜ for all real s and t.
+**Definition.** A global flow on a smooth manifold M is a smooth action of the additive group ℝ on M. It is a smooth map φ: ℝ × M → M, written φₜ(x) = φ(t, x). It satisfies φ₀ = id and φₛ ∘ φₜ = φₛ₊ₜ for all real s and t.
 
 **Problem.** Each time map φₜ of a global flow is a diffeomorphism, with inverse φ₋ₜ.
 
@@ -2537,7 +2537,7 @@
 
 **nLab:** [flow of a vector field](https://ncatlab.org/nlab/show/flow+of+a+vector+field). It says: “This yields an action of the additive group (ℝ,+) of real numbers on the differentiable manifold X by diffeomorphisms”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining indices by the Thom class reduces Poincaré–Hopf to Euler class evaluation
 
@@ -2545,7 +2545,7 @@
 
 *True by definition. Confidence: medium.* MSC 57R25 (Vector fields, frame fields in differential topology), 57R20, 55M25. arXiv math.GT, math.AT. Level 3: graduate.
 
-**Definition.** The index of an isolated zero p of a vector field v on a closed oriented manifold is the local share of the pulled-back Thom class. Pull the tangent Thom class back by v and evaluate it on \[B, ∂B\], for a small oriented ball B around p containing no other zero.
+**Definition.** Let v be a vector field on a closed oriented manifold M, and let B be a small ball around an isolated zero p. The field v pulls the tangent Thom class, a class relative to the nonzero vectors, back to a class on B relative to ∂B. The index of p is the value of this class on the fundamental class \[B, ∂B\].
 
 **Problem.** For a vector field with isolated zeros on a closed oriented manifold, the indices sum to the Euler characteristic.
 
@@ -2564,7 +2564,7 @@
 
 *True by definition. Confidence: medium.* MSC 57R25 (Vector fields, frame fields in differential topology), 17B66. arXiv math.DG. Level 3: graduate.
 
-**Definition.** Treat a vector field as a derivation, an operator on smooth functions that obeys the product rule, and set \[X, Y\] = XY − YX. Fields X on M and X′ on N are F-related when they intertwine pullback: X(f ∘ F) = (X′f) ∘ F for every smooth f on N.
+**Definition.** View a vector field as a derivation, an operator on smooth functions that obeys the product rule. The Lie bracket of X and Y is the commutator \[X, Y\] = XY − YX. Fields X on M and X′ on N are F-related when X(f ∘ F) = (X′f) ∘ F for every smooth f on N.
 
 **Problem.** Let F: M → N be smooth. If X is F-related to X′ and Y is F-related to Y′, then \[X, Y\] is F-related to \[X′, Y′\].
 
@@ -2572,7 +2572,7 @@
 
 **nLab:** [Lie bracket of vector fields](https://ncatlab.org/nlab/show/Lie+bracket+of+vector+fields). It says: “Taking the commutator uv−vu of these derivations produces another derivation”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining the Lie derivative by flows makes zero derivative mean invariance
 
@@ -2580,7 +2580,7 @@
 
 *True by definition. Confidence: medium.* MSC 57R25 (Vector fields, frame fields in differential topology), 37C10. arXiv math.DG. Level 3: graduate.
 
-**Definition.** The Lie derivative of a tensor field T along a vector field X is the rate at which T changes under the flow φₜ of X: the derivative at t = 0 of the pullback φₜ\*T.
+**Definition.** Let X be a vector field with flow φₜ, and let T be a tensor field. The Lie derivative of T along X is the derivative at t = 0 of the pullback φₜ\*T. It is the rate at which T changes under the flow.
 
 **Problem.** Let X be a complete vector field. If the Lie derivative of T along X is zero, then every flow map φₜ preserves T.
 
@@ -2588,7 +2588,7 @@
 
 **Wikipedia:** [Lie derivative](https://en.wikipedia.org/wiki/Lie_derivative). It says: “The Lie derivative is the speed with which the tensor field changes under the space deformation caused by the flow.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The outward-boundary condition is what makes Poincaré–Hopf hold on manifolds with boundary
 
@@ -2604,7 +2604,7 @@
 
 **Wikipedia:** [Poincaré–Hopf theorem](https://en.wikipedia.org/wiki/Poincar%C3%A9%E2%80%93Hopf_theorem). It says: “If M has a boundary, then we insist that v be pointing in the outward normal direction along the boundary and have no zeros on the boundary.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining submersions as local projections gives local sections immediately
 
@@ -2612,7 +2612,7 @@
 
 *True by definition. Confidence: medium.* MSC 57R35 (Differentiable mappings in differential topology), 58A05. arXiv math.DG, math.GT. Level 3: graduate.
 
-**Definition.** A submersion f: X → Y is a map that is locally a coordinate projection: near each point, some charts make it (x₁, …, xₙ) ↦ (x₁, …, xₘ). By the rank theorem, this agrees with the usual definition, that the derivative is onto at every point.
+**Definition.** A submersion f: X → Y is a smooth map that is locally a coordinate projection. Near each point, some charts make it (x₁, …, xₙ) ↦ (x₁, …, xₘ). By the rank theorem, this agrees with the usual definition, that the derivative is onto at every point.
 
 **Problem.** A submersion f: X → Y has a local section through every point. For each x in X there is a smooth map s near f(x) with f ∘ s the identity and s(f(x)) = x.
 
@@ -2620,7 +2620,7 @@
 
 **nLab:** [submersion](https://ncatlab.org/nlab/show/submersion). It says: “In terms of coordinates, the map f is a submersion at a point p : X if and only if there exists a coordinate chart on X near p and a coordinate chart on Y near f(p) relative to which f is the projection f(x₁,…,xₙ) = (x₁,…,xₘ).”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining submersions as local projections gives local sections that detect smoothness
 
@@ -2628,15 +2628,15 @@
 
 *True by definition. Confidence: medium.* MSC 57R35 (Differentiable mappings in differential topology). arXiv math.DG. Level 3: graduate.
 
-**Definition.** A smooth map p is a submersion if, near each point, suitable charts turn it into a coordinate projection, so p has smooth local sections that fix the coordinates p forgets. The derivative definition, that dp is onto at each point, agrees with this by the submersion theorem.
+**Definition.** A smooth map p is a submersion if, near each point, suitable charts turn it into a coordinate projection. The derivative definition, that dp is onto at each point, agrees with this by the submersion theorem.
 
 **Problem.** Let p from M to N be a surjective submersion, and let h be a map from N to a smooth manifold. If h ∘ p is smooth, then h is smooth.
 
-**How the definition helps.** Near p(x), h equals (h ∘ p) ∘ s for a local section s through x, so h is smooth there (our own step). Surjectivity gives such a point x over every point of N. With the derivative definition, local sections come only after the submersion theorem (our own comparison).
+**How the definition helps.** A coordinate projection has a smooth section that fixes the forgotten coordinates, so p has a smooth local section s through each point x. Near p(x), h equals (h ∘ p) ∘ s, so h is smooth there (our own step). Surjectivity gives such a point x over every point of N. With the derivative definition, local sections come only after the submersion theorem (our own comparison).
 
 **Wikipedia:** [Submersion (mathematics)](https://en.wikipedia.org/wiki/Submersion_%28mathematics%29). It says: “the map f in these local coordinates is the standard projection”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining submersions as local projections makes them stable under pullback
 
@@ -2644,7 +2644,7 @@
 
 *True by definition. Confidence: medium.* MSC 57R35 (Differentiable mappings in differential topology), 58A05. arXiv math.DG. Level 3: graduate.
 
-**Definition.** A smooth map p: E → B is a submersion if, near each point, suitable charts turn it into a projection U × V → U that forgets the V coordinates. The derivative definition, that dp is onto everywhere, agrees with this by the submersion theorem.
+**Definition.** A smooth map p: E → B is a submersion if charts near each point turn it into a projection U × V → U. The derivative definition, that dp is onto everywhere, agrees with this by the submersion theorem.
 
 **Problem.** Let p: E → B be a submersion and f: A → B any smooth map. Then the fibre product of all pairs (a, e) with f(a) = p(e) is a smooth manifold, and its projection to A is a submersion.
 
@@ -2652,7 +2652,7 @@
 
 **nLab:** [submersion](https://ncatlab.org/nlab/show/submersion). It says: “Moreover, submersions are stable under pullback.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Diagonal transversality makes the fibre product of two maps smooth
 
@@ -2660,7 +2660,7 @@
 
 *True by definition. Confidence: medium.* MSC 57R35 (Differentiable mappings in differential topology), 58A05. arXiv math.GT, math.DG. Level 3: graduate.
 
-**Definition.** Maps f: X → Z and g: Y → Z are transverse when, wherever f(x) = g(y), the images of their derivatives together span the tangent space of Z there. Equivalently, f × g: X × Y → Z × Z is transverse to the diagonal Δ of pairs (z, z), whose preimage is exactly the set of pairs with f(x) = g(y).
+**Definition.** Take smooth maps f: X → Z and g: Y → Z. They are transverse when, wherever f(x) = g(y), the images of their derivatives together span the tangent space of Z. Equivalently, f × g: X × Y → Z × Z is transverse to the diagonal Δ of pairs (z, z).
 
 **Problem.** Let f: X → Z and g: Y → Z be transverse maps between manifolds without boundary. Then the pairs (x, y) with f(x) = g(y) form a submanifold of X × Y, of dimension dim X + dim Y − dim Z when nonempty.
 
@@ -2668,7 +2668,7 @@
 
 **nLab:** [transversal maps](https://ncatlab.org/nlab/show/transversal+maps). It says: “the differentials of f and g in these points span the entire tangent space at z”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Properness is the condition that makes a submersion a fibre bundle
 
@@ -2684,7 +2684,7 @@
 
 **Wikipedia:** [Ehresmann's lemma](https://en.wikipedia.org/wiki/Ehresmann%27s_lemma). It says: “a proper map (in particular, this condition is always satisfied if M is compact), then it is a locally trivial fibration.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining embeddings as homeomorphic immersions makes proper injective immersions embeddings
 
@@ -2700,7 +2700,7 @@
 
 **nLab:** [embedding of differentiable manifolds](https://ncatlab.org/nlab/show/embedding+of+differentiable+manifolds). It says: “proper injective immersions are equivalently the closed embeddings”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining injective immersions by jet conditions makes embeddings dense in high dimension
 
@@ -2727,15 +2727,15 @@
 
 *True by definition. Confidence: medium.* MSC 57R40 (Embeddings in differential topology), 57R22. arXiv math.DG, math.GT. Level 3: graduate.
 
-**Definition.** The normal bundle of a submanifold X in Y is the quotient of TY restricted to X by TX: at each point, the tangent vectors of Y modulo those tangent to X.
+**Definition.** The normal bundle of a submanifold X in Y is the quotient of TY restricted to X by TX. At each point, its fibre is the tangent vectors of Y modulo those tangent to X.
 
-**Problem.** Let X ⊂ Y ⊂ Z be embedded submanifolds. The normal bundle of X in Y injects into the normal bundle of X in Z. The quotient is the normal bundle of Y in Z, restricted to X.
+**Problem.** For embedded submanifolds X ⊂ Y ⊂ Z, the normal bundle of X in Y injects into the normal bundle of X in Z. The quotient is the normal bundle of Y in Z, restricted to X.
 
 **How the definition helps.** At each point the theorem is the third isomorphism theorem (TZ/TX)/(TY/TX) ≅ TZ/TY for TX ⊂ TY ⊂ TZ. Slice charts show that these maps vary smoothly (our own account). With perpendicular vectors, the bundles depend on a metric and the maps need orthogonal projections.
 
 **nLab:** [normal bundle](https://ncatlab.org/nlab/show/normal+bundle). It says: “The normal bundle is fiberwise the quotient of the fiber of the tangent bundle of Y by the fiber of the tangent bundle of X”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining normal bundles as quotients makes transverse preimages pull them back
 
@@ -2743,7 +2743,7 @@
 
 *True by definition. Confidence: medium.* MSC 57R40 (Embeddings in differential topology), 57R22. arXiv math.DG, math.GT. Level 3: graduate.
 
-**Definition.** The normal bundle of a submanifold Z of N is TN restricted to Z, modulo TZ. A map f: M → N is transverse to Z when, at each point of f⁻¹(Z), the image of df and TZ together span TN, so df followed by the quotient map is onto the normal space.
+**Definition.** The normal bundle of a submanifold Z of N is TN restricted to Z, modulo TZ. A map f: M → N is transverse to Z when the image of df and TZ together span TN at each point of f⁻¹(Z).
 
 **Problem.** Let f: M → N be transverse to Z, and let W be the inverse image of Z. Then the normal bundle of W in M is isomorphic to the pullback by f of the normal bundle of Z.
 
@@ -2751,7 +2751,7 @@
 
 **nLab:** [normal bundle](https://ncatlab.org/nlab/show/normal+bundle). It says: “The normal bundle is fiberwise the quotient of the fiber of the tangent bundle of Y by the fiber of the tangent bundle of X”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining normal bundles as tangent quotients makes them independent of metric
 
@@ -2759,15 +2759,15 @@
 
 *True by definition. Confidence: medium.* MSC 57R40 (Embeddings in differential topology), 57R22. arXiv math.DG, math.GT. Level 3: graduate.
 
-**Definition.** The normal bundle of an embedded submanifold X of Y is TY restricted to X, modulo TX, and it uses no metric. For any Riemannian metric, the vectors perpendicular to TX meet each coset in exactly one vector.
+**Definition.** The normal bundle of an embedded submanifold X of Y is TY restricted to X, modulo TX, and it uses no metric. For a Riemannian metric on Y, the perpendicular bundle of X consists of the vectors of TY along X that are perpendicular to TX.
 
 **Problem.** For any two Riemannian metrics on Y, the two perpendicular bundles of X are canonically isomorphic.
 
-**How the definition helps.** Each perpendicular bundle maps isomorphically and smoothly onto the quotient, because each coset has exactly one perpendicular representative (our own argument). Composing one of these isomorphisms with the inverse of the other gives the canonical isomorphism.
+**How the definition helps.** Each coset of TX contains exactly one perpendicular vector, so each perpendicular bundle maps isomorphically and smoothly onto the normal bundle (our own argument). Composing one of these isomorphisms with the inverse of the other gives the canonical isomorphism.
 
 **nLab:** [normal bundle](https://ncatlab.org/nlab/show/normal+bundle). It says: “The normal bundle is fiberwise the quotient of the fiber of the tangent bundle of Y by the fiber of the tangent bundle of X”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining submanifolds by slice charts makes restricting the target smooth
 
@@ -2775,7 +2775,7 @@
 
 *True by definition. Confidence: medium.* MSC 57R40 (Embeddings in differential topology), 58A05. arXiv math.DG, math.GT. Level 3: graduate.
 
-**Definition.** An embedded submanifold S of M is a subset that, near each of its points, is a coordinate slice of a chart of M, the set where the last few coordinates are zero. Dropping those zero coordinates gives the charts of S.
+**Definition.** An embedded submanifold S of M is a subset that, near each of its points, is a coordinate slice of a chart of M. A coordinate slice is the set where the last few coordinates are zero. Dropping those zero coordinates gives the charts of S.
 
 **Problem.** Let F: N → M be smooth with image inside an embedded submanifold S. Then F is smooth as a map into S.
 
@@ -2783,7 +2783,7 @@
 
 **nLab:** [embedding of differentiable manifolds](https://ncatlab.org/nlab/show/embedding+of+differentiable+manifolds). It says: “For each point σ ∈ Σ there is a coordinate chart”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### A one-dimensional sphere space makes field theory invariants multiplicative under connected sum
 
@@ -2810,9 +2810,9 @@
 
 *True by definition.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)). arXiv math.QA, math.GT. Level 3: graduate.
 
-**Definition.** An oriented topological field theory is a symmetric monoidal functor Z from oriented bordisms to vector spaces. It turns gluing of bordisms into composition of linear maps, and disjoint union into tensor product.
+**Definition.** An oriented topological field theory is a symmetric monoidal functor Z from oriented bordisms to vector spaces. It turns gluing of bordisms into composition of linear maps, and disjoint union into tensor product. The mapping torus T(f) of a diffeomorphism f of Σ is Σ × \[0, 1\] with the two ends glued by f.
 
-**Problem.** Let f be an orientation-preserving diffeomorphism of a closed manifold Σ, and let T(f) be its mapping torus, Σ × \[0, 1\] with the two ends glued by f. Then Z(T(f)) is the trace of the linear map Z(f) on Z(Σ).
+**Problem.** Let f be an orientation-preserving diffeomorphism of a closed oriented manifold Σ, with mapping torus T(f). Then Z(T(f)) is the trace of the linear map Z(f) on Z(Σ).
 
 **How the definition helps.** Gluing the two ends of a cylinder becomes a trace, because the bent cylinders make Z of Σ with reversed orientation the dual of Z(Σ) (our own explanation). The mapping torus is the cylinder of f composed with these two bent cylinders. Applying Z gives coevaluation, then Z(f), then evaluation, which is the trace of Z(f) (our own).
 
@@ -2828,11 +2828,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 18M05. arXiv math.QA, math.AT. Level 3: graduate.
 
-**Definition.** A fully extended framed n-dimensional TQFT with values in a symmetric monoidal (∞,n)-category 𝒞 is a symmetric monoidal functor from framed bordisms Bordₙ to 𝒞. A morphism of theories is a symmetric monoidal natural transformation, so it must commute with the duality maps that bent bordisms give (our own).
+**Definition.** A fully extended framed n-dimensional topological field theory (TQFT) is a symmetric monoidal functor from framed bordisms Bordₙ to a symmetric monoidal (∞,n)-category 𝒞. An (∞,n)-category has morphisms between morphisms at every level, and those above level n are invertible. A morphism of theories is a symmetric monoidal natural transformation.
 
 **Problem.** Every morphism between two framed n-dimensional TQFTs with values in 𝒞 is invertible. So two such theories are either equivalent or have no morphism between them.
 
-**How the definition helps.** The cobordism hypothesis identifies these theories, by evaluation at a point, with the ∞-groupoid of fully dualizable objects of 𝒞 (our own explanation). In a groupoid, every morphism is invertible.
+**How the definition helps.** Every object of Bordₙ has a dual, because bent cylinders give its evaluation and coevaluation maps (our own). A morphism of theories commutes with these maps, so the dual of its component at the dual object is an inverse (our own). By the cobordism hypothesis, evaluation at a point identifies these theories with the ∞-groupoid of fully dualizable objects of 𝒞 (our own explanation). In a groupoid, every morphism is invertible.
 
 **nLab:** [cobordism hypothesis](https://ncatlab.org/nlab/show/cobordism+hypothesis). It says: “In particular, any two of them are either equivalent or have no morphism between them.”
 
@@ -2865,11 +2865,11 @@
 
 *True by definition. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)). arXiv math.QA, math.GT. Level 3: graduate.
 
-**Definition.** An oriented topological field theory is a symmetric monoidal functor Z from oriented bordisms to vector spaces over a field. The bent cylinders on Σ become evaluation and coevaluation maps between Z(Σ) and Z of Σ reversed, which satisfy the zigzag identities (our own).
+**Definition.** An oriented topological field theory is a symmetric monoidal functor Z from oriented bordisms to vector spaces over a field. It turns gluing of bordisms into composition of linear maps, and disjoint union into tensor product. The state space of a closed oriented manifold Σ is the vector space Z(Σ).
 
 **Problem.** Every state space Z(Σ) of such a field theory is finite-dimensional, although the target allows all vector spaces.
 
-**How the definition helps.** A vector space with such a pair of maps is finite-dimensional (our own argument). Coevaluation sends 1 to a finite sum ∑ aᵢ ⊗ bᵢ. The zigzag identity then writes every state as a combination of the finitely many aᵢ.
+**How the definition helps.** Bent cylinders on Σ give evaluation and coevaluation maps for Z(Σ), and a vector space with such maps is finite-dimensional (our own). Two bent cylinders glue to a straight cylinder, so coevaluation followed by evaluation is the identity of Z(Σ), the zigzag identity (our own argument). Coevaluation sends 1 to a finite sum ∑ aᵢ ⊗ bᵢ. The zigzag identity then writes every state as a combination of the finitely many aᵢ.
 
 **nLab:** [functorial field theory](https://ncatlab.org/nlab/show/functorial+field+theory). It says: “For genuine topological field theories, all spaces of quantum states are finite dimensional”
 
@@ -2992,7 +2992,7 @@
 
 *True by definition.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)). arXiv math.AT. Level 3: graduate.
 
-**Definition.** A spin structure on a closed oriented surface gives a quadratic refinement q of the mod 2 intersection form on first homology: q(x + y) = q(x) + q(y) + x·y. Its Arf invariant is ∑ᵢ q(aᵢ)q(bᵢ) mod 2 for any symplectic basis (aᵢ, bᵢ), and the theory assigns the sign (−1) to the power Arf(q).
+**Definition.** For a closed oriented surface, a quadratic refinement is a function q from mod 2 first homology to ℤ/2 with q(x+y) = q(x)+q(y)+x·y. Here x·y is the intersection number, and the Arf invariant of q is ∑ᵢ q(aᵢ)q(bᵢ) mod 2 for any symplectic basis (aᵢ, bᵢ). A spin structure on the surface gives such a q, and the Arf sign of the spin surface is (−1) to the power Arf(q).
 
 **Problem.** For closed connected spin surfaces Σ and Σ′, the Arf sign of Σ \# Σ′ equals the product of their Arf signs.
 
@@ -3029,11 +3029,11 @@
 
 *True by definition.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)). arXiv math.AT. Level 3: graduate.
 
-**Definition.** Let Z be an oriented n-dimensional topological field theory over a field, with n ≥ 2, with Z(Sⁿ⁻¹) one-dimensional and Z(Sⁿ) ≠ 0, and set F(M) = Z(M)/Z(Sⁿ). Dividing by the sphere cancels the scalar that the line Z(Sⁿ⁻¹) introduces when two punctured manifolds are glued (our own).
+**Definition.** Let Z be an oriented n-dimensional topological field theory over a field, with n ≥ 2. Suppose that Z(Sⁿ⁻¹) is one-dimensional and Z(Sⁿ) ≠ 0. The normalized value of a closed oriented n-manifold M is F(M) = Z(M)/Z(Sⁿ).
 
 **Problem.** For closed connected oriented n-manifolds M and N, the normalized value satisfies F(M \# N) = F(M)F(N).
 
-**How the definition helps.** Cut a ball from each manifold: the punctured manifolds give a vector and a functional on the line Z(Sⁿ⁻¹), and the two balls pair to Z(Sⁿ) (our own calculation). Since the line is one-dimensional, this gives Z(Sⁿ)Z(M \# N) = Z(M)Z(N). Dividing by Z(Sⁿ)² gives F(M \# N) = F(M)F(N).
+**How the definition helps.** Cut a ball from each manifold, so each punctured manifold and each ball gives a vector or functional on Z(Sⁿ⁻¹) (our own calculation). On a one-dimensional space these are multiples of one another, so Z(Sⁿ)Z(M \# N) = Z(M)Z(N). Dividing by Z(Sⁿ)² gives F(M \# N) = F(M)F(N).
 
 **Paper or page:** [Turaev-Viro TQFT and the Rank versus Genus Conjecture](https://arxiv.org/abs/2206.02650v1). It says: “Z(Sⁿ) Z(M) = Z(M₀) Z(M₁).”
 
@@ -3047,11 +3047,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 18M05. arXiv math.QA, math.AT. Level 3: graduate.
 
-**Definition.** A 2d TQFT is a symmetric monoidal functor Z to vector spaces from 2Cob, whose objects are unions of circles and whose morphisms are oriented surfaces between them. In 2Cob the circle is a commutative Frobenius algebra, with the pair of pants as product and the cap as trace.
+**Definition.** A two-dimensional topological field theory (2d TQFT) is a symmetric monoidal functor Z from 2Cob to vector spaces. The objects of 2Cob are unions of circles, its morphisms are oriented surfaces between them, and Z turns disjoint union into tensor product. A commutative Frobenius algebra is a finite-dimensional commutative algebra with a linear trace ε to the field such that the pairing ε(ab) is nondegenerate.
 
 **Problem.** Two-dimensional TQFTs are equivalent to commutative Frobenius algebras. The equivalence sends Z to Z(S¹) with the product from the pair of pants and the trace from the cap.
 
-**How the definition helps.** Abrams proved that 2Cob is generated by the circle with these operations, subject exactly to the commutative Frobenius algebra relations. So a symmetric monoidal functor is the same as the commutative Frobenius algebra Z(S¹) (our own explanation). The relations make the value independent of how a surface is cut into pieces.
+**How the definition helps.** In 2Cob the circle is itself a commutative Frobenius algebra, with the pair of pants as product and the cap as trace. Abrams proved that 2Cob is generated by the circle with these operations, subject exactly to the commutative Frobenius algebra relations. So a symmetric monoidal functor from 2Cob is the same as the commutative Frobenius algebra Z(S¹) (our own explanation). The relations make the value independent of how a surface is cut into pieces.
 
 **nLab:** [Frobenius algebra](https://ncatlab.org/nlab/show/Frobenius+algebra), [functorial field theory](https://ncatlab.org/nlab/show/functorial+field+theory). It says: “The PROP for commutative Frobenius algebras is 2Cob, as noted by many people and formally proved in Abrams (1996).”
 
@@ -3066,7 +3066,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 57R60 (Homotopy spheres, Poincaré conjecture), 57R80. arXiv math.GT, math.AT. Level 3: graduate.
 
-**Definition.** An oriented homotopy n-sphere is a closed oriented smooth manifold homotopy equivalent to Sⁿ. Θₙ is the set of these up to oriented h-cobordism, a compact oriented cobordism whose two boundary inclusions are homotopy equivalences, with connected sum as the operation.
+**Definition.** An oriented homotopy n-sphere is a closed oriented smooth manifold homotopy equivalent to Sⁿ. An h-cobordism is a compact oriented cobordism whose two boundary inclusions are homotopy equivalences. The set Θₙ consists of the oriented homotopy n-spheres up to h-cobordism, with connected sum as the operation.
 
 **Problem.** Kervaire and Milnor showed that Θₙ is a finite abelian group for every n ≠ 3. For example, Θ₇ has order 28, so there are 28 oriented smooth structures on the 7-sphere.
 
@@ -3084,7 +3084,7 @@
 
 *Rules out counterexamples.* MSC 57R60 (Homotopy spheres, Poincaré conjecture). arXiv math.GT. Level 3: graduate.
 
-**Definition.** A homotopy n-sphere is a closed n-manifold, compact and without boundary, that is homotopy equivalent to Sⁿ, so it has all of the sphere's homotopy type, not just simple connectivity. Homotopy equivalent means that there are maps both ways whose composites deform to the identity maps.
+**Definition.** A homotopy n-sphere is a closed n-manifold, compact and without boundary, that is homotopy equivalent to Sⁿ. Homotopy equivalent means that there are maps both ways whose composites deform to the identity maps.
 
 **Problem.** Every homotopy n-sphere is homeomorphic to the n-sphere (the generalized Poincaré theorem).
 
@@ -3102,7 +3102,7 @@
 
 *Rules out counterexamples.* MSC 57R60 (Homotopy spheres, Poincaré conjecture), 57R55. arXiv math.GT. Level 3: graduate.
 
-**Definition.** A homeomorphism is a continuous bijection with continuous inverse, while a diffeomorphism must be smooth both ways. An exotic n-sphere is a smooth manifold homeomorphic to Sⁿ but not diffeomorphic to it, so a smooth conclusion would fail.
+**Definition.** A homeomorphism is a continuous bijection with continuous inverse, while a diffeomorphism must be smooth both ways. An exotic n-sphere is a smooth manifold that is homeomorphic to Sⁿ but not diffeomorphic to it.
 
 **Problem.** Every homotopy n-sphere, a closed n-manifold with the homotopy type of the n-sphere, is homeomorphic to the n-sphere.
 
@@ -3121,7 +3121,7 @@
 
 *True by definition. Confidence: medium.* MSC 57R70 (Critical points and critical submanifolds in differential topology), 58E05. arXiv math.GT, math.AT. Level 3: graduate.
 
-**Definition.** Over a fixed field, the Morse complex of a Morse function on a closed manifold has one basis vector in degree k for each critical point of index k. Its differential counts, with signs from coherent orientations, the unparametrized negative gradient trajectories of a Morse–Smale gradient between critical points whose indices differ by one.
+**Definition.** A Morse function is a smooth function whose critical points all have invertible Hessian, and the index of a critical point counts negative Hessian eigenvalues. Over a field, its Morse complex on a closed manifold has one basis vector in degree k for each index-k critical point. The differential counts, with signs, the downward gradient flow lines of a generic metric between critical points whose indices differ by one.
 
 **Problem.** For a Morse function on a closed manifold, let cₖ be the number of critical points of index k. Then the alternating sum of the cₖ equals the Euler characteristic.
 
@@ -3141,7 +3141,7 @@
 
 *True by definition. Confidence: medium.* MSC 57R70 (Critical points and critical submanifolds in differential topology), 58E05. arXiv math.GT, math.AT. Level 3: graduate.
 
-**Definition.** Over a fixed field, the Morse complex of a Morse function on a closed manifold has one basis vector in degree k for each critical point of index k. Its differential counts, with signs from coherent orientations, the unparametrized negative gradient trajectories of a Morse–Smale gradient between critical points whose indices differ by one.
+**Definition.** A Morse function is a smooth function whose critical points all have invertible Hessian, and the index of a critical point counts negative Hessian eigenvalues. Over a field, its Morse complex on a closed manifold has one basis vector in degree k for each index-k critical point. The differential counts, with signs, the downward gradient flow lines of a generic metric between critical points whose indices differ by one.
 
 **Problem.** Suppose a Morse function on a closed manifold has only critical points of even index. For each k, the number of index-k critical points equals the k-th Betti number.
 
@@ -3149,7 +3149,7 @@
 
 **Wikipedia:** [Morse homology](https://en.wikipedia.org/wiki/Morse_homology). It says: “the boundary maps in the Morse and cellular complexes correspond”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Defining homology by the Morse complex makes the weak Morse inequalities immediate
 
@@ -3157,7 +3157,7 @@
 
 *True by definition.* MSC 57R70 (Critical points and critical submanifolds in differential topology), 58E05. arXiv math.GT, math.AT. Level 3: graduate.
 
-**Definition.** Over a fixed field, the Morse complex of a Morse function on a closed manifold has one basis vector in degree k for each critical point of index k. Its differential counts, with signs from coherent orientations, the unparametrized negative gradient trajectories of a Morse–Smale gradient between critical points whose indices differ by one.
+**Definition.** A Morse function is a smooth function whose critical points all have invertible Hessian, and the index of a critical point counts negative Hessian eigenvalues. Over a field, its Morse complex on a closed manifold has one basis vector in degree k for each index-k critical point. The differential counts, with signs, the downward gradient flow lines of a generic metric between critical points whose indices differ by one.
 
 **Problem.** For a Morse function on a closed manifold, the number of index-k critical points is at least the k-th Betti number.
 
@@ -3177,7 +3177,7 @@
 
 *True by definition. Confidence: medium.* MSC 57R70 (Critical points and critical submanifolds in differential topology), 58K05, 57R45. arXiv math.GT, math.DG. Level 3: graduate.
 
-**Definition.** The first jet of a smooth real function f records, at each point, the value and derivative of f. Call f Morse if its first-jet map is transverse to the submanifold of jets with zero derivative, which in coordinates says the Hessian is invertible at each critical point (our own check).
+**Definition.** The first jet of a smooth real function f records, at each point, the value and derivative of f. A Morse function is one whose first-jet map is transverse to the submanifold of jets with zero derivative. In coordinates, this says that the Hessian is invertible at each critical point (our own check).
 
 **Problem.** On a compact manifold without boundary, Morse functions form an open dense set of smooth functions. Here two functions are close when they and all their derivatives are uniformly close.
 
@@ -3195,7 +3195,7 @@
 
 *True by definition. Confidence: medium.* MSC 57R70 (Critical points and critical submanifolds in differential topology), 58E05. arXiv math.GT, math.AT. Level 3: graduate.
 
-**Definition.** Take a Morse–Smale negative gradient on a closed manifold, Euclidean in Morse coordinates near each critical point. Its unstable cells, the points that tend to a critical point in backward time, are oriented cells. Define the Morse differential as the cellular boundary map for these cells.
+**Definition.** On a closed manifold, take a Morse function and a Morse–Smale metric, a generic choice, that is Euclidean in Morse coordinates near each critical point. The unstable cell of a critical point is the set of points that tend to it in backward time under the negative gradient flow. The Morse differential is the cellular boundary map for these cells, once they are oriented.
 
 **Problem.** For a Morse function on a closed manifold with a Morse–Smale metric of this kind, the Morse differential applied twice gives zero.
 
@@ -3203,7 +3203,7 @@
 
 **Wikipedia:** [Morse homology](https://en.wikipedia.org/wiki/Morse_homology). It says: “the boundary maps in the Morse and cellular complexes correspond”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Requiring nondegenerate critical points makes Morse theory see every change
 
@@ -3211,11 +3211,11 @@
 
 *Rules out counterexamples.* MSC 57R70 (Critical points and critical submanifolds in differential topology). arXiv math.DG, math.GT. Level 3: graduate.
 
-**Definition.** A Morse function is a smooth function whose critical points, where the derivative is zero, are all nondegenerate: the Hessian, the matrix of second derivatives, is invertible there. By the Morse lemma, f near such a point is its critical value minus k squares plus the remaining squares.
+**Definition.** A Morse function is a smooth function whose critical points, where the derivative is zero, are all nondegenerate. Nondegenerate means that the Hessian, the matrix of second derivatives, is invertible there. The index of a critical point is the number of negative eigenvalues of the Hessian.
 
 **Problem.** Let f be a Morse function on a compact manifold without boundary. Crossing a critical value containing one critical point of index k changes the sublevel set up to homotopy by attaching one k-cell.
 
-**How the definition helps.** The k descending directions of the normal form span a k-disk, which is the attached cell (our own explanation). Without nondegeneracy this fails: for x³ on ℝ, both sublevel sets near zero are contractible, so crossing the critical point attaches nothing.
+**How the definition helps.** By the Morse lemma, f near a critical point of index k is its critical value minus k squares plus the remaining squares. The k descending directions of this normal form span a k-disk, which is the attached cell (our own explanation). Without nondegeneracy this fails: for x³ on ℝ, both sublevel sets near zero are contractible, so crossing the critical point attaches nothing.
 
 **Wikipedia:** [Morse theory](https://en.wikipedia.org/wiki/Morse_theory). It says: “One must take care to make the critical points non-degenerate. To see what can pose a problem, let M = ℝ and let f(x) = x³.”
 
@@ -3230,9 +3230,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 57R75 (O- and SO-cobordism), 55N22. arXiv math.AT, math.GT. Level 3: graduate.
 
-**Definition.** Two closed smooth n-manifolds are unoriented cobordant if their disjoint union is the boundary of a compact smooth (n+1)-manifold, so a manifold represents zero exactly when it bounds. The classes form a graded ring under disjoint union and Cartesian product.
+**Definition.** Two closed smooth n-manifolds are unoriented cobordant if their disjoint union is the boundary of a compact smooth (n+1)-manifold. The cobordism classes form a graded ring, the unoriented cobordism ring, with disjoint union as sum and Cartesian product as product.
 
-**Problem.** Thom showed that the unoriented cobordism ring is a polynomial ring over ℤ/2, with one generator in each positive degree not of the form 2ᵏ − 1. A closed manifold bounds if and only if all its Stiefel–Whitney numbers vanish.
+**Problem.** The unoriented cobordism ring is a polynomial ring over ℤ/2 with one generator in each positive degree not of the form 2ᵏ − 1 (Thom). A closed manifold bounds exactly when all its Stiefel–Whitney numbers, mod 2 characteristic numbers of its tangent bundle, vanish.
 
 **How the definition helps.** The definition turns 'bounds' into 'represents zero', so the question becomes one about a ring (our own explanation). The Pontryagin–Thom construction identifies the graded groups with the homotopy groups of the unoriented Thom spectrum. Thom's computation of these groups gives the polynomial generators and shows that Stiefel–Whitney numbers detect zero.
 
@@ -3248,7 +3248,7 @@
 
 *True by definition. Confidence: medium.* MSC 57R75 (O- and SO-cobordism), 55N22. arXiv math.AT. Level 3: graduate.
 
-**Definition.** An oriented bordism class over X is represented by a closed oriented manifold M with a map f: M → X. Two such maps are bordant when a map from a compact oriented manifold W to X restricts on its boundary to the first map and to the second with reversed orientation.
+**Definition.** An oriented bordism class over X is represented by a closed oriented manifold M with a map f: M → X. Two such maps are bordant when some map from a compact oriented manifold W to X restricts to them on the boundary of W. Here the boundary of W is the first manifold together with the second with reversed orientation.
 
 **Problem.** Homotopic maps from the same closed oriented manifold to X represent the same oriented bordism class over X.
 
@@ -3266,15 +3266,15 @@
 
 *True by definition.* MSC 57R75 (O- and SO-cobordism), 57R20, 55N22. arXiv math.AT. Level 3: graduate.
 
-**Definition.** Write the total rational Pontryagin class as a formal product of factors (1 + zⱼ), and, for a rational power series Q with constant term 1, take ∏ Q(zⱼ) rewritten in Pontryagin classes. This class turns a direct sum of bundles into a product of classes. The genus of a closed oriented manifold is its top-degree part evaluated on the fundamental class.
+**Definition.** Let Q be a rational power series with constant term 1. Its multiplicative sequence assigns to a real vector bundle the class ∏Q(zⱼ), where the total rational Pontryagin class is written formally as ∏(1+zⱼ). The genus of a closed oriented manifold is the top-degree part of this class for its tangent bundle, evaluated on the fundamental class.
 
 **Problem.** The genus defined by a multiplicative sequence is multiplicative on products of manifolds. It vanishes on oriented boundaries.
 
-**How the definition helps.** The tangent bundle of M × N is the sum of the two pulled-back tangent bundles, so the class of M × N is the product of the two classes. Only the top-degree parts pair with \[M × N\] = \[M\] × \[N\], so the genus values multiply. On a boundary ∂W the class extends over W, and every class from W pairs to zero with \[∂W\] (our own calculation).
+**How the definition helps.** The class ∏Q(zⱼ) turns a direct sum of bundles into a product of classes, because a sum has the formal factors of both summands. The tangent bundle of M × N is the sum of the pulled-back tangent bundles, so its class is the product of their classes. Only the top-degree parts pair with \[M × N\] = \[M\] × \[N\], so the genus values multiply. On a boundary ∂W the class extends over W, and every class from W pairs to zero with \[∂W\] (our own calculation).
 
 **Wikipedia:** [Genus of a multiplicative sequence](https://en.wikipedia.org/wiki/Genus_of_a_multiplicative_sequence). It says: “The conditions on Φ can be rephrased as saying that Φ is a ring homomorphism from the cobordism ring of manifolds (with additional structure) to another ring.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### The fixed points of a proper action form a submanifold
 
@@ -3282,11 +3282,11 @@
 
 *Rules out counterexamples. Confidence: medium.* MSC 57S15 (Compact Lie groups of differentiable transformations), 57S20, 22F05. arXiv math.DG, math.GT. Level 3: graduate.
 
-**Definition.** A smooth action of a Lie group G on X is proper if the map (g, x) ↦ (g·x, x) from G × X to X × X pulls back compact sets to compact sets. By the slice theorem, near a fixed point a proper action then looks like a linear representation.
+**Definition.** A smooth action of a Lie group G on a manifold X is proper if the map (g,x) ↦ (g·x,x) is a proper map. A proper map is one for which the preimage of every compact set is compact.
 
-**Problem.** For a smooth proper action of a Lie group G on a manifold X, the fixed locus Xᴳ, the set of points fixed by every element of G, is a smooth submanifold.
+**Problem.** Let a Lie group G act smoothly and properly on a manifold X. Then the fixed locus Xᴳ, the set of points fixed by every element of G, is a smooth submanifold.
 
-**How the definition helps.** Near a fixed point, X is G-equivariantly a representation V, so the fixed locus is locally the linear subspace Vᴳ. Without properness, let ℝ act on ℝ² by the flow of x²y²/(1 + x²y²)·∂/∂x (our own example). Its fixed points are the two axes, a cross, which is not a submanifold.
+**How the definition helps.** By the slice theorem, a proper action near a fixed point is equivalent to a linear representation V. So the fixed locus is locally the linear subspace Vᴳ. Without properness, let ℝ act on ℝ² by the flow of x²y²/(1 + x²y²)·∂/∂x (our own example). Its fixed points are the two axes, a cross, which is not a submanifold.
 
 **nLab:** [fixed point space](https://ncatlab.org/nlab/show/fixed+point+space). It says: “Let X be a smooth manifold, G a Lie group and ρ : G × X → X a proper action by diffeomorphisms. Then the G-fixed locus Xᴳ ↪︎ X is a smooth submanifold.”
 
@@ -3302,7 +3302,7 @@
 
 **Definition.** A link-homotopy deforms an ordered oriented link through maps of circles into three-space in which each component may pass through itself but distinct components never meet.
 
-**Problem.** Every ordered oriented link is link-homotopic to the closure of a pure braid. Two such braids have link-homotopic closures exactly when partial conjugations relate them in the homotopy braid group.
+**Problem.** Every ordered oriented link is link-homotopic to the closure of a pure braid, a braid whose strands each end where they start. Two pure braids have link-homotopic closures exactly when partial conjugations relate their classes in the homotopy braid group, the pure braids up to link-homotopy.
 
 **How the definition helps.** Self-crossings erase the knotting within each component, so only the linking between components remains (our own explanation). The Habegger–Lin classification identifies closure classes with orbits of the homotopy braid group under partial conjugations.
 
@@ -3319,11 +3319,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 57K12 (Generalized knots (virtual knots, welded knots, quandles, etc.)). arXiv math.GT. Level 4: research.
 
-**Definition.** A virtual knot is a knot in a thickened closed oriented surface, up to isotopy, surface diffeomorphisms and stabilization, which adds or removes a handle away from the knot. Kuperberg proved that each virtual knot has a minimal-genus representative, unique up to isotopy and surface diffeomorphism.
+**Definition.** A virtual knot is a knot in a thickened closed oriented surface, up to isotopy, surface diffeomorphisms and stabilization. Stabilization adds or removes a handle of the surface away from the knot. A minimal genus representative of a virtual knot is a representative whose surface has the least possible genus.
 
 **Problem.** The authors' Heegaard Floer homology of knots in thickened surfaces changes under stabilization. Evaluated on Kuperberg's minimal genus representative, it is nevertheless an invariant of virtual knots.
 
-**How the definition helps.** Any invariant of knots in thickened surfaces, evaluated on the unique minimal representative, is an invariant of virtual knots, even when stabilization changes it (our own explanation).
+**How the definition helps.** Kuperberg proved that each virtual knot has a minimal genus representative that is unique up to isotopy and surface diffeomorphism. So any invariant of knots in thickened surfaces, evaluated on that representative, is an invariant of virtual knots (our own explanation).
 
 **Wikipedia:** [Virtual knot](https://en.wikipedia.org/wiki/Virtual_knot). It says: “a virtual knot is a generalization of knots in 3-dimensional Euclidean space, R³, to knots in thickened surfaces Σ × \[0,1\] modulo an equivalence relation called stabilization/destabilization.”
 
@@ -3340,11 +3340,11 @@
 
 *True by definition. Confidence: medium.* MSC 57K12 (Generalized knots (virtual knots, welded knots, quandles, etc.)), 57K45. arXiv math.GT. Level 4: research.
 
-**Definition.** A quandle is a set Q with an operation ∗ such that x ∗ x = x, each right translation y ↦ y ∗ x is a bijection, and (x ∗ y) ∗ z = (x ∗ z) ∗ (y ∗ z); these axioms mirror the Reidemeister moves (our own). A coloring of an oriented singular marked diagram assigns elements of Q to arcs by fixed rules at crossings and vertices.
+**Definition.** A quandle is a set Q with an operation ∗ such that x∗x = x and each map y ↦ y∗x is a bijection. It also satisfies (x∗y)∗z = (x∗z)∗(y∗z). A coloring of an oriented singular marked diagram assigns elements of Q to arcs by fixed rules at crossings and vertices.
 
 **Problem.** The number of quandle colorings of an oriented singular marked diagram is an invariant of the oriented immersed surface-link that it presents.
 
-**How the definition helps.** Each generating diagram move gives a bijection of colorings (Proposition 7.1), because the quandle axioms encode the moves (our own summary). Theorem 6.1 joins any two diagrams of the same immersed surface-link by these moves, so the count is preserved.
+**How the definition helps.** The quandle axioms mirror the diagram moves, so each generating move gives a bijection of colorings (our own summary). A generating set of moves joins any two diagrams of the same immersed surface-link, so the count is preserved.
 
 **Paper or page:** [Minimal generating sets of moves for surfaces immersed in the four-space](https://arxiv.org/abs/2208.08244). It says: “The number of quandle colorings \#ColQ(D) of an oriented singular marked diagram D is an invariant of an oriented surface-link ℒ presented by D”
 
@@ -3358,9 +3358,9 @@
 
 *True by definition.* MSC 57K12 (Generalized knots (virtual knots, welded knots, quandles, etc.)), 53D10. arXiv math.GT, math.SG. Level 4: research.
 
-**Definition.** A rack is a set with an operation ∗ whose right translations are bijections and which satisfies (x ∗ y) ∗ z = (x ∗ z) ∗ (y ∗ z). A generalized Legendrian rack adds maps u and d, for up and down cusps, that commute with right translations. They satisfy x ∗ u(y) = x ∗ d(y) = x ∗ y and u(d(x ∗ x)) = d(u(x ∗ x)) = x, axioms that copy the Legendrian Reidemeister moves.
+**Definition.** A rack is a set with an operation ∗ whose right translations y ↦ y∗x are bijections and which satisfies (x∗y)∗z = (x∗z)∗(y∗z). A generalized Legendrian rack adds maps u and d, for up and down cusps, that commute with right translations. They satisfy x∗u(y) = x∗d(y) = x∗y and u(d(x∗x)) = d(u(x∗x)) = x.
 
-**Problem.** The generalised Legendrian rack of a front diagram, up to isomorphism, is an invariant of oriented Legendrian links up to Legendrian isotopy.
+**Problem.** Each front diagram of an oriented Legendrian link presents a generalized Legendrian rack by generators and relations. Up to isomorphism, this rack is an invariant of the link up to Legendrian isotopy.
 
 **How the definition helps.** Each oriented front move gives isomorphic rack presentations, because the axioms copy the moves (our own explanation). The Legendrian Reidemeister theorem connects fronts of isotopic links by these moves.
 
@@ -3377,7 +3377,7 @@
 
 *True by definition.* MSC 57K12 (Generalized knots (virtual knots, welded knots, quandles, etc.)). arXiv math.GT. Level 4: research.
 
-**Definition.** A virtual diagram marks each crossing as classical or virtual. Virtual isotopy is generated by classical Reidemeister moves and detours, which redraw an arc that meets only virtual crossings and mark every new crossing virtual.
+**Definition.** A virtual link diagram marks each crossing as classical or virtual. Virtual isotopy is generated by classical Reidemeister moves and detours, which redraw an arc that meets only virtual crossings and mark every new crossing virtual. The surface link of a virtual diagram lives in a thickened surface, where an added handle carries one strand of each virtual crossing.
 
 **Problem.** Two virtual link diagrams are virtually isotopic exactly when their surface links are equivalent. Equivalence allows isotopy in the thickened surface, orientation-preserving surface diffeomorphisms and handle stabilization.
 
@@ -3395,9 +3395,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: low.* MSC 57K12 (Generalized knots (virtual knots, welded knots, quandles, etc.)), 57K10. arXiv math.GT. Level 4: research.
 
-**Definition.** For a positive integer q, wq-concordance of welded string links is the equivalence generated by welded concordance and by surgery along w-trees of degree at least q, where the degree counts a tree's tails (our own summary).
+**Definition.** Welded string links are diagrams of strands with classical and virtual crossings, up to moves that extend the Reidemeister moves. A w-tree is a tree attached to such a diagram that encodes a pattern of crossings, and its degree counts its tails (our own summary). For q ≥ 1, wq-concordance is the equivalence generated by welded concordance and surgery along w-trees of degree at least q (our own summary).
 
-**Problem.** Two classical string links have equal Milnor invariants through length q exactly when they are wq-concordant as welded string links (our own reading).
+**Problem.** Milnor invariants measure higher-order linking among the strands of a string link. Two classical string links have equal Milnor invariants through length q exactly when they are wq-concordant as welded string links (our own reading).
 
 **How the definition helps.** Welded concordance and surgery on w-trees of degree at least q leave Milnor invariants through length q unchanged (our own explanation). Meilhan and Yasuhara's classification proves the converse, for classical string links viewed as welded string links.
 
@@ -3413,11 +3413,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 57K12 (Generalized knots (virtual knots, welded knots, quandles, etc.)), 57K45. arXiv math.GT. Level 4: research.
 
-**Definition.** Welded equivalence is virtual equivalence plus one extra move, which swaps two consecutive overcrossings along the same overpassing strand. Satoh's Tube map thickens a diagram into a ribbon torus knot in four-space, where that swap becomes an isotopy (our own).
+**Definition.** Welded equivalence is virtual equivalence plus one extra move, which swaps two consecutive overcrossings along the same overpassing strand. Satoh's tube map thickens a diagram into a ribbon torus knot in four-space.
 
 **Problem.** If two virtual diagrams are welded equivalent, the tube map sends them to isotopic ribbon torus knots. The knot group and knot quandle of a welded diagram equal those of its tube.
 
-**How the definition helps.** Every virtual move and the extra overcrossing move give isotopic tubes in four-space, which is Satoh's Theorem 5. Theorem 6 shows that the tube has the same knot group and knot quandle as the diagram.
+**How the definition helps.** In four-space each virtual move and the extra overcrossing move becomes an isotopy of tubes, so welded equivalent diagrams have isotopic tubes (our own). Satoh proved this, and he also showed that the tube has the same knot group and knot quandle as the diagram.
 
 **Paper or page:** [Some generalizations of Satoh's Tube map](https://arxiv.org/abs/2103.08766), [Some generalizations of Satoh's Tube map](https://arxiv.org/abs/2103.08766). It says: “If K and K′ are w-equivalent, then Tube(K) and Tube(K′) are isotopic through a stable equivalence of ribbon links.”
 
@@ -3451,9 +3451,9 @@
 
 *True by definition. Confidence: medium.* MSC 57K14 (Knot polynomials), 20F36. arXiv math.GT, math.QA. Level 4: research.
 
-**Definition.** Use the normalized Temperley–Lieb trace tr, which is cyclic and has loop value δ = −A² − A⁻², and send each braid generator to A·1 + A⁻¹eᵢ. For an n-strand braid β of writhe w, set J(β) = (−A³)⁻ʷ δⁿ⁻¹ tr(ρ(β)).
+**Definition.** On the Temperley–Lieb algebra, the normalized trace tr is cyclic and gives each closed loop the value δ = −A² − A⁻². The map ρ sends the i-th braid generator to A·1 + A⁻¹eᵢ, where eᵢ is the i-th generator of the algebra. For an n-strand braid β of writhe w, the corrected trace is J(β) = (−A³)⁻ʷ δⁿ⁻¹ tr(ρ(β)).
 
-**Problem.** The corrected trace is independent of the braid chosen to close to a given oriented link. After the Jones change of variable it equals the Jones polynomial.
+**Problem.** The corrected trace is independent of the braid chosen to close to a given oriented link. After the change of variable t = A⁻⁴ it equals the Jones polynomial.
 
 **How the definition helps.** By Markov's theorem it is enough to check conjugation and stabilization. Cyclicity handles conjugation, and a positive or negative stabilization multiplies the scaled trace by −A³ or its inverse, which the writhe factor cancels (our own calculation). The bracket trace formula identifies J with the Jones polynomial after t = A⁻⁴.
 
@@ -3480,7 +3480,7 @@
 
 **Paper or page:** [Seifert forms and slice Euler characteristic of links](https://arxiv.org/abs/2405.14076v1). It says: “If L bounds a locally flat surface in B⁴ with Euler characteristic 1, then there exists F ∈ ℤ\[t\]”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Normalization cancels isolated surgery blowups
 
@@ -3488,7 +3488,7 @@
 
 *True by definition.* MSC 57K16 (Finite-type and quantum invariants, topological quantum field theories (TQFT)), 81T45. arXiv math.QA. Level 4: research.
 
-**Definition.** In the Reshetikhin–Turaev surgery formula, color each component of the framed link by the sum of simple labels weighted by quantum dimension. Divide the link evaluation by u for each positive and v for each negative eigenvalue of the linking matrix, where u and v are the nonzero values of isolated unknots with framing +1 and −1.
+**Definition.** The Reshetikhin–Turaev link evaluation colors each component of a framed link by the sum of simple labels weighted by quantum dimension. Let u and v be its values on isolated unknots of framing +1 and −1, both nonzero. The normalized Reshetikhin–Turaev surgery value divides the link evaluation by u for each positive and by v for each negative eigenvalue of the linking matrix.
 
 **Problem.** The normalized Reshetikhin–Turaev surgery value is unchanged by adding or removing an isolated unknot of framing +1 or −1.
 
@@ -3506,9 +3506,9 @@
 
 *True by definition. Confidence: medium.* MSC 57K16 (Finite-type and quantum invariants, topological quantum field theories (TQFT)), 18M20, 81T45. arXiv math.QA, hep-th. Level 4: research.
 
-**Definition.** Let Z be the 3D Reshetikhin–Turaev theory of a modular tensor category with simple objects 0, 1, …, r, where 0 is the unit. Set W(Σ) = Z(Σ × S¹). Then W is a 2D theory whose circle algebra Z(T²) is the Verlinde algebra, the complexified fusion ring.
+**Definition.** Let Z be the 3D Reshetikhin–Turaev theory of a modular tensor category with simple objects 0, 1, …, r, where 0 is the unit. Its reduction on a circle is the 2D theory W with W(Σ) = Z(Σ × S¹). The circle algebra W(S¹) = Z(T²) is the Verlinde algebra, the complexified fusion ring.
 
-**Problem.** The state space of the genus-g surface has dimension dim Z(Σ<sub>g</sub>) = Σᵢ S₀ᵢ<sup>(2−2g)</sup>, summed over the simple objects i.
+**Problem.** The state space of the genus-g surface has dimension dim Z(Σ<sub>g</sub>) = Σᵢ S₀ᵢ<sup>(2−2g)</sup>, summed over the simple objects i. Here S is the unitary modular S-matrix of the category.
 
 **How the definition helps.** The value of Σ × S¹ is the trace of the identity on Z(Σ), so dim Z(Σ<sub>g</sub>) = Z(Σ<sub>g</sub> × S¹) (our own explanation). So the dimension is the genus-g value of the 2D theory W, and the genus formula for semisimple Frobenius algebras applies (our own). The work moved into the Verlinde formula itself: the S-matrix diagonalizes fusion, so the idempotents have traces S₀ᵢ² (our own).
 
@@ -3525,11 +3525,11 @@
 
 *True by definition.* MSC 57K16 (Finite-type and quantum invariants, topological quantum field theories (TQFT)). arXiv math.GT. Level 4: research.
 
-**Definition.** Extend a knot invariant v to knots with double points by v(K×) = v(K₊) − v(K₋), the difference of the positive and negative resolutions. It has degree at most n if it vanishes on knots with n + 1 double points, so on knots with n double points v ignores crossing changes (our own). The chord diagram records which pairs of points on the circle each double point joins.
+**Definition.** A knot invariant v extends to knots with double points by v(K×) = v(K₊) − v(K₋), the difference of the positive and negative resolutions. It has degree at most n if it vanishes on all knots with n + 1 double points. The chord diagram of a singular knot records which pairs of points on the circle its double points join.
 
 **Problem.** For an invariant of degree at most n, its value on a singular knot with n double points depends only on the chord diagram.
 
-**How the definition helps.** Two singular knots with n double points and the same chord diagram are related by isotopy and ordinary crossing changes (our own). So v takes the same value on both. For the first claim, fix matching neighbourhoods of the double points, then move the connecting arcs, letting them cross away from those neighbourhoods (our own).
+**How the definition helps.** With n double points, a crossing change alters v by a value on n + 1 double points, which is zero (our own). Two singular knots with n double points and the same chord diagram are related by isotopy and ordinary crossing changes (our own). To see this, fix matching neighbourhoods of the double points, then move the connecting arcs, letting them cross away from those neighbourhoods (our own). So v takes the same value on both.
 
 **nLab:** [Vassiliev invariant](https://ncatlab.org/nlab/show/Vassiliev+invariant). It says: “Let v be a Vassiliev invariant of degree ≤ n. Then the value of v on a singular knot with n distinct double points depends only on the chord diagram of the singular knot, and not on the knot itself.”
 
@@ -3544,7 +3544,7 @@
 
 *True by definition.* MSC 57K18 (Homology theories in knot theory (Khovanov, Heegaard-Floer, etc.)), 57K14. arXiv math.GT. Level 4: research.
 
-**Definition.** Khovanov's chain complex puts V⊗ᵏ at each resolution with k circles, where V has basis elements in q-degrees 1 and −1, so each circle contributes q + q⁻¹ (our own). A resolution with r one-smoothings sits in homological degree r−n₋ and has q-degree shifted by r+n₊−2n₋. Here n₊ and n₋ count positive and negative crossings.
+**Definition.** A resolution of a link diagram smooths each crossing in one of two ways, called 0 and 1, and leaves k circles. Khovanov's chain complex puts V⊗ᵏ at each resolution, where V has one basis element in q-degree 1 and one in q-degree −1. A resolution with r one-smoothings sits in homological degree r−n₋ with q-degree shifted by r+n₊−2n₋, for n₊ positive and n₋ negative crossings.
 
 **Problem.** The graded Euler characteristic of unreduced Khovanov homology equals the Jones state sum normalized to give q + q⁻¹ on the unknot.
 
@@ -3586,7 +3586,7 @@
 
 **Definition.** A homology cylinder over a surface Σ is a compact oriented 3-manifold whose boundary is marked by two copies of Σ, each inducing an integral homology isomorphism. When Σ has boundary, the two markings agree on it. Two cylinders are homology cobordant when a compact oriented 4-manifold, compatible with the markings, joins them by integral homology isomorphisms.
 
-**Problem.** Homology cylinders over Σ, up to homology cobordism, form a group under stacking. Mapping cylinders give a homomorphism from the mapping class group, and string-link exteriors give one for the corresponding punctured disk.
+**Problem.** Homology cylinders over Σ, up to homology cobordism, form a group under stacking. Mapping cylinders give a homomorphism from the mapping class group, and for a punctured disk, string-link exteriors give one from the string link concordance group.
 
 **How the definition helps.** Up to homology cobordism, a cylinder stacked with its upside-down copy is trivial, so stacking has inverses (our own summary of Garoufalidis and Levine). Mapping cylinders of mapping classes and exteriors of string links are homology cylinders, which gives the two homomorphisms (our own remark).
 
@@ -3641,11 +3641,11 @@
 
 *True by definition. Confidence: medium.* MSC 57K31 (Invariants of 3-manifolds (including skein modules, character varieties)), 18M20. arXiv math.GT, math.QA. Level 4: research.
 
-**Definition.** For a modular category 𝒞, the Drinfeld centre is equivalent to the product 𝒞 ⊠ 𝒞̄, where 𝒞̄ is 𝒞 with the reversed braiding. Take the Turaev–Viro invariant of 𝒞 to be the Reshetikhin–Turaev invariant of this centre.
+**Definition.** The Drinfeld centre 𝒵(𝒞) of a tensor category 𝒞 consists of the objects of 𝒞 with a natural way to pass every other object through them. Take the Turaev–Viro invariant of 𝒞 to be the Reshetikhin–Turaev invariant of 𝒵(𝒞). For a modular category 𝒞, write 𝒞̄ for 𝒞 with the reversed braiding.
 
 **Problem.** For a modular category 𝒞 and a closed oriented 3-manifold M, with Turaev's normalization, TV\_𝒞(M) = RT\_𝒞(M) · RT\_𝒞(−M). For a unitary 𝒞 this is \|RT\_𝒞(M)\|², so the Turaev–Viro invariant is real, nonnegative and blind to orientation.
 
-**How the definition helps.** The Reshetikhin–Turaev invariant of a product of two modular categories is the product of their invariants. Reversing the braiding gives the invariant of the oppositely oriented manifold −M (our own). So the identity follows from 𝒵(𝒞) ≃ 𝒞 ⊠ 𝒞̄. The work moves into Müger's factorization of the centre and into the theorem that Turaev–Viro equals Reshetikhin–Turaev of the centre.
+**How the definition helps.** For a modular category, Müger's theorem factors the centre as 𝒵(𝒞) ≃ 𝒞 ⊠ 𝒞̄, so the invariant of the centre factors too. The Reshetikhin–Turaev invariant of a product of two modular categories is the product of their invariants. Reversing the braiding gives the invariant of the oppositely oriented manifold −M (our own). The work moves into Müger's factorization of the centre and into the theorem that Turaev–Viro equals Reshetikhin–Turaev of the centre.
 
 **nLab:** [Turaev-Viro model](https://ncatlab.org/nlab/show/Turaev-Viro+model). It says: “If 𝒞 is moreover a modular tensor category then there exists also the Reshetikhin-Turaev construction 3d TQFT. In this case the Turaev-Viro model is something like the "norm square" of the Reshetikhin-Turaev construction on 𝒞.”
 
@@ -3662,7 +3662,7 @@
 
 **Definition.** A flattening of a tetrahedron with shape z picks integers p, q and uses the edge logarithms log z + pπi, −log(1−z) + qπi and minus their sum. A strong flattening makes these signed logarithms sum to zero around each edge and along each closed normal path in a vertex link. Their parity must also sum to zero around edges and along every closed normal path.
 
-**Problem.** Take an ordered ideal triangulation of a complete oriented cusped hyperbolic three-manifold of finite volume, with complete shapes and a strong flattening. Then the signed sum over tetrahedra of R = Li₂(z) + log(z)log(1−z)/2 + πi(p log(1−z)+q log z)/2 − π²/6 is i times volume minus the Chern–Simons invariant, modulo π²ℤ in Neumann's convention.
+**Problem.** Take an ordered ideal triangulation of a complete oriented cusped hyperbolic three-manifold of finite volume, with complete shapes and a strong flattening. Then the signed sum over tetrahedra of R = Li₂(z) + log(z)log(1−z)/2 + πi(p log(1−z)+q log z)/2 − π²/6 equals i·Vol − CS modulo π²ℤ, for the volume Vol and the Chern–Simons invariant CS in Neumann's convention.
 
 **How the definition helps.** With every branch fixed by the flattening, complex volume becomes one sum of R over tetrahedra (our own terms). The lifted five-term relation makes this sum independent of the triangulation. Neumann identifies the sum with the Cheeger–Chern–Simons class.
 
@@ -3678,7 +3678,7 @@
 
 *True by definition.* MSC 57K31 (Invariants of 3-manifolds (including skein modules, character varieties)), 18M20, 81T45. arXiv math.GT, math.QA. Level 4: research.
 
-**Definition.** The Turaev–Viro invariant of a triangulated closed 3-manifold labels the edges by simple objects of a spherical fusion category. It sums products of tetrahedron weights (6j symbols) and quantum dimensions, divided by the global dimension D² for each vertex. In Vec<sub>G</sub><sup>ω</sup> the simple objects are the elements of G, each of dimension one, with δ<sub>g</sub> ⊗ δ<sub>h</sub> = δ<sub>gh</sub>.
+**Definition.** The Turaev–Viro invariant of a triangulated closed 3-manifold labels the edges by simple objects of a spherical fusion category. It sums products of tetrahedron weights (6j symbols) and quantum dimensions, divided by the global dimension D² for each vertex. In Vec<sub>G</sub><sup>ω</sup>, the G-graded vector spaces with associator a 3-cocycle ω, the simple objects are the elements of G, each of dimension one, with δ<sub>g</sub> ⊗ δ<sub>h</sub> = δ<sub>gh</sub>.
 
 **Problem.** For the category Vec<sub>G</sub><sup>ω</sup>, the Turaev–Viro invariant of a closed oriented 3-manifold equals its Dijkgraaf–Witten invariant with twist ω. With trivial twist and M connected, it is \|Hom(π₁(M), G)\| / \|G\|.
 
@@ -3716,7 +3716,7 @@
 
 *Rules out counterexamples.* MSC 57K31 (Invariants of 3-manifolds (including skein modules, character varieties)), 11G55, 33B30. arXiv math.GT, math.NT. Level 4: research.
 
-**Definition.** The extended pre-Bloch group is generated by symbols \[z,p,q\], a shape z outside {0,1} with two integer logarithm branches, modulo Neumann's lifted five-term relations and the transfer relation \[z,p,q\]+\[z,r,s\]=\[z,p,s\]+\[z,r,q\]. The transfer relation lets two symbols with the same shape swap their second integers.
+**Definition.** The extended pre-Bloch group is generated by symbols \[z,p,q\], a shape z outside {0,1} with two integers that fix logarithm branches. Its relations are Neumann's lifted five-term relations and the transfer relation \[z,p,q\]+\[z,r,s\] = \[z,p,s\]+\[z,r,q\]. The transfer relation lets two symbols with the same shape swap their second integers.
 
 **Problem.** The map from Neumann’s group with only the lifted five-term relations to the extended pre-Bloch group has kernel cyclic of order two. Its generator is \[z,1,1\]+\[z,0,0\]−\[z,1,0\]−\[z,0,1\], independent of z.
 
@@ -3734,11 +3734,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 57K31 (Invariants of 3-manifolds (including skein modules, character varieties)), 57K14. arXiv math.GT. Level 4: research.
 
-**Definition.** Fix an integral class φ and a finite quotient α of π₁N onto G. The twisted Alexander polynomial is the order of the first homology of N with coefficients in ℤ\[G\]\[t,t⁻¹\], where a loop g acts by α(g) times t raised to φ(g). It is defined up to sign and powers of t.
+**Definition.** Let N be a 3-manifold, φ an integral first cohomology class, and α a finite quotient, a homomorphism from π₁N onto a finite group G. A loop g acts on ℤ\[G\]\[t,t⁻¹\] by α(g) times t raised to φ(g). The twisted Alexander polynomial is the order of the first homology of N with these coefficients, a polynomial defined up to sign and powers of t.
 
-**Problem.** Let N be compact, orientable and irreducible with empty or toroidal boundary, and let φ be a nonzero primitive integral first cohomology class. It fibres in direction φ exactly when every finite quotient α gives a monic twisted Alexander polynomial of the Friedl–Vidussi degree.
+**Problem.** Let N be a compact, orientable, irreducible 3-manifold with empty or toroidal boundary, and let φ be a nonzero primitive integral first cohomology class. Then N fibres over the circle with class φ exactly when every finite quotient α gives a monic twisted Alexander polynomial of one prescribed degree.
 
-**How the definition helps.** Each finite quotient gives one necessary test of fibering (our own explanation), and Friedl and Vidussi prove that passing all the tests is sufficient. For quotient G, the required degree is \|G\| times the Thurston norm of φ plus (1+b₃(N)) times the divisibility of φ restricted to ker α.
+**How the definition helps.** Each finite quotient gives one necessary test of fibering (our own explanation), and Friedl and Vidussi prove that passing all the tests is sufficient. For quotient G, the prescribed degree is \|G\| times the Thurston norm of φ plus (1+b₃(N)) times the divisibility of φ restricted to ker α.
 
 **Paper or page:** [Twisted Alexander polynomials detect fibered 3-manifolds](https://arxiv.org/abs/0805.1234). It says: “In this paper we show that the conditions on twisted Alexander polynomials are not only necessary but also sufficient for a 3-manifold to be fibered.”
 
@@ -3792,9 +3792,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 57K32 (Hyperbolic 3-manifolds), 52B45, 19F27. arXiv math.GT, math.KT. Level 4: research.
 
-**Definition.** The Borel regulator vector of a manifold lists the signed volumes of its rational Bloch class under one embedding K → ℂ from each conjugate pair of nonreal embeddings. Here K is a conjugation-stable number field containing both invariant trace fields, which are generated by squared holonomy traces.
+**Definition.** Let K be a conjugation-stable number field that contains the invariant trace fields of two hyperbolic three-manifolds, which are generated by squared holonomy traces. The Borel regulator vector lists the signed volumes of a manifold's rational Bloch class under the nonreal embeddings of K, one per conjugate pair. Two manifolds are stably scissors congruent if they are cut-and-reassemble equivalent after adding the same polyhedron to both.
 
-**Problem.** Suppose every embedding of K ∩ ℝ into ℂ has real image. Then two complete oriented hyperbolic three-manifolds of finite volume are stably scissors congruent, meaning cut-and-reassemble equivalent after adding the same polyhedron to both, exactly when their vectors agree.
+**Problem.** Suppose every embedding of K ∩ ℝ into ℂ has real image. Then two complete oriented hyperbolic three-manifolds of finite volume are stably scissors congruent exactly when their Borel regulator vectors agree.
 
 **How the definition helps.** The vector records the volume at every complex place, so Neumann's criterion becomes an equality test (our own). His theorem says stable scissors congruence holds exactly when the vector difference comes from a Bloch class over K ∩ ℝ. Borel's rank theorem gives that totally real field a rational Bloch group of rank zero, so the only such difference is zero (our own).
 
@@ -3868,7 +3868,7 @@
 
 **Definition.** A flattening of an ideal tetrahedron with shape z, the cross-ratio of its four vertices, gives its three opposite-edge pairs logarithms of z, 1/(1−z) and 1−1/z. Each is shifted by an integer multiple of πi, chosen so the three values sum to zero.
 
-**Problem.** Five distinct ordered points at infinity give five tetrahedra by deleting one point at a time. Flatten any three so their signed logarithms sum to zero at their common edge. Exactly one choice on the remaining two gives zero signed sum at every edge.
+**Problem.** Five distinct ordered points at infinity span five ideal tetrahedra, and any three of these share one edge. Flattenings of three with zero signed logarithm sum at that edge extend uniquely to all five with zero signed sum at every edge.
 
 **How the definition helps.** With the shapes fixed, each edge condition is a linear equation in the integer shifts (our own). Neumann's Lemma 3.5 solves these equations. The single condition at the common edge of the first three tetrahedra suffices, and the rest determine both missing flattenings.
 
@@ -3920,7 +3920,7 @@
 
 *True by definition.* MSC 57K32 (Hyperbolic 3-manifolds), 19D55. arXiv math.GT, math.KT. Level 4: research.
 
-**Definition.** The ordinary Bloch class of a closed oriented hyperbolic three-manifold pushes its fundamental class forward under holonomy. It lands in the third integral homology of the discrete group PSL(2, ℂ), modulo all elements of finite order.
+**Definition.** The ordinary Bloch class of a closed oriented hyperbolic three-manifold pushes its fundamental class forward under holonomy, the map sending loops to isometries. It lands in the third integral homology of the discrete group PSL(2, ℂ), modulo all elements of finite order.
 
 **Problem.** Cut along an essential embedded two-sided surface and reglue by a finite-order isometry of its neighborhood that preserves orientation and sides. This generalized mutation preserves the ordinary Bloch class.
 
@@ -3938,7 +3938,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 57K32 (Hyperbolic 3-manifolds). arXiv math.GT. Level 4: research.
 
-**Definition.** A flattening shifts two shape logarithms of each tetrahedron by integer multiples of πi and picks the third so the three sum to zero. For a filled manifold, signed log sums vanish around edges, along closed normal paths in unfilled vertex links, and along normal loops that contract in added solid tori. Parity sums also vanish around edges and along every closed normal path.
+**Definition.** A flattening shifts two shape logarithms of each tetrahedron by integer multiples of πi and picks the third so the three sum to zero. For a filled manifold, signed log sums vanish around edges and along closed normal paths in unfilled vertex links. They also vanish along normal loops that contract in added solid tori, and parity sums vanish around edges and along every closed normal path.
 
 **Problem.** For Neumann's degree-one triangulation of a hyperbolic Dehn filling, such flattenings exist. Their signed tetrahedron sum is the filled manifold's extended Bloch class.
 
@@ -3956,15 +3956,15 @@
 
 *Rules out counterexamples.* MSC 57K32 (Hyperbolic 3-manifolds), 57K20. arXiv math.GT. Level 4: research.
 
-**Definition.** A pseudo-Anosov surface map stretches one measured foliation by a factor λ &gt; 1 and shrinks a transverse one by 1/λ, where the foliations have finitely many prong singularities. So no power of the map fixes an essential simple closed curve up to isotopy (our own remark).
+**Definition.** A pseudo-Anosov map of a surface preserves two transverse measured foliations, which have finitely many prong singularities. It stretches one foliation by a factor λ &gt; 1 and shrinks the other by 1/λ.
 
 **Problem.** Let the surface be closed and oriented with genus at least two. The mapping torus of an orientation-preserving pseudo-Anosov map, the surface times an interval with ends glued by the map, is hyperbolic.
 
-**How the definition helps.** Since no curve returns, the mapping torus has no essential torus, and Thurston's hyperbolization theorem for fibered manifolds gives the metric. The identity gluing gives the surface times a circle, which is excluded (our own example). There a curve times the circle gives a subgroup ℤ², which no closed hyperbolic three-manifold group has.
+**How the definition helps.** No power of the map fixes an essential simple closed curve up to isotopy, so the mapping torus has no essential torus (our own remark). Thurston's hyperbolization theorem for fibered manifolds then gives the metric. The identity gluing gives the surface times a circle, which is excluded (our own example). There a curve times the circle gives a subgroup ℤ², which no closed hyperbolic three-manifold group has.
 
 **Paper or page:** [Cusp geometry of fibered 3-manifolds](https://arxiv.org/abs/1108.5748v2). It says: “For every orientation-preserving, pseudo-Anosov homeomorphism φ : F → F, the mapping torus Mφ is a hyperbolic 3–manifold”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Relative classes record cusp boundaries
 
@@ -3972,7 +3972,7 @@
 
 *Rules out counterexamples.* MSC 57K32 (Hyperbolic 3-manifolds), 20J06. arXiv math.GT. Level 4: research.
 
-**Definition.** The relative holonomy class of a one-cusped oriented complete finite-volume hyperbolic three-manifold is the image of its truncated core C, relative to its boundary torus, in H₃(G,P;ℤ). Here G = PSL(2,ℂ) is discrete, and P = (ℂ,+) is the translation group into which holonomy is conjugated to send the cusp group.
+**Definition.** Take a one-cusped oriented complete finite-volume hyperbolic three-manifold, and cut off the cusp to leave a compact core with boundary torus. Its relative holonomy class is the image of the core's fundamental class, relative to the torus, in the integral relative homology H₃(G,P). Here G = PSL(2,ℂ) is discrete, and P = (ℂ,+) is the translation subgroup into which holonomy sends the cusp group after conjugation.
 
 **Problem.** For an oriented basis of torus loops with translations a and b, the boundary of this class is a ∧ b. In the figure-eight knot complement this boundary is nonzero, so the class cannot come from absolute homology H₃(G).
 
@@ -3993,7 +3993,7 @@
 
 **Definition.** The projective Chern–Simons invariant of an oriented complete cusped hyperbolic three-manifold of finite volume is a real number modulo π², not 2π². It comes from evaluating a characteristic class on the holonomy, the isometries representing loops.
 
-**Problem.** Cut along an essential embedded thrice-punctured sphere and reglue by the mutation involution, a symmetry of order two. The invariant changes by π²/2 modulo π². Neither lift of this change modulo 2π² has order two.
+**Problem.** Cutting along an essential embedded thrice-punctured sphere and regluing by the mutation involution, of order two, changes the projective Chern–Simons invariant by π²/2 modulo π². Neither lift of this change modulo 2π² has order two.
 
 **How the definition helps.** The mutation involution has order two, and modulo π² the jump π²/2 also has order two, so the modulus fits the mutation (our own). Modulo 2π², doubling either lift gives π², which is nonzero. Neumann proves the mutation formula and exhibits the jump with the two orientations of the Whitehead link complement.
 
@@ -4122,11 +4122,11 @@
 
 *Makes the theorem clean to state or prove.* MSC 57K33 (Contact structures in 3 dimensions), 57K10. arXiv math.GT, math.SG. Level 4: research.
 
-**Definition.** Write the standard contact structure as the kernel of the symmetric form dz + r² dθ in cylindrical coordinates. A closed braid around the z-axis is a link along which the angle θ always increases. Moved far from the axis through braids, it becomes transverse, because there r² dθ outweighs dz.
+**Definition.** A closed braid around the z-axis is a link in ℝ³ along which the angle θ always increases. A transverse link is a link that is nowhere tangent to the contact planes. Here the standard contact structure is the kernel of the symmetric form dz + r² dθ in cylindrical coordinates.
 
 **Problem.** Every transverse link in standard contact R³ is transversely isotopic to a closed braid. Two braids give the same transverse link exactly when conjugations and positive Markov stabilizations, which add one strand and one positive crossing, relate them.
 
-**How the definition helps.** With the symmetric form, braids are a natural supply of transverse links, and Bennequin's theorem says that they give all of them (our own). The transverse Markov theorem of Orevkov–Shevchishin and Wrinkle then drops only negative stabilization from the classical Markov theorem. That move must go, because it lowers the self-linking number, writhe minus strand count, by 2 (our own).
+**How the definition helps.** Far from the axis r² dθ outweighs dz, so a closed braid moved out there through braids is transverse. With the symmetric form, braids are a natural supply of transverse links, and Bennequin's theorem says that they give all of them (our own). The transverse Markov theorem of Orevkov–Shevchishin and Wrinkle then drops only negative stabilization from the classical Markov theorem. That move must go, because it lowers the self-linking number, writhe minus strand count, by 2 (our own).
 
 **Paper or page:** [A Transverse Braiding Theorem with Rational Open Book Decomposition](https://arxiv.org/abs/2503.18106), [Grid Diagrams, Braids, and Contact Geometry](https://arxiv.org/abs/0812.3665). It says: “Any transverse link L in (ℝ³, ξ<sub>std</sub>) is transversely isotopic to a link braided about the z-axis.”
 
@@ -4160,11 +4160,11 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 57K33 (Contact structures in 3 dimensions), 53D42. arXiv math.SG, math.GT. Level 4: research.
 
-**Definition.** The height of a crossing of the Lagrangian projection is the difference of the z-values of the two knot points above it. Because dz = y dx along the knot, a polygon bounded by the projection has area equal to a difference of corner heights. It is the height of its positive corner minus those of its negative corners.
+**Definition.** The Lagrangian projection of a Legendrian knot in standard contact ℝ³ is its projection to the xy-plane. The height of a crossing of this projection is the difference of the z-values of the two knot points above it.
 
 **Problem.** The differential of the Chekanov–Eliashberg algebra counts immersed polygons with corners at crossings, and it strictly lowers height, since they have positive area. So the algebra is filtered by height, and its linearized homology becomes a persistence module.
 
-**How the definition helps.** By Stokes' theorem a polygon's area is the integral of y dx around it, which along the knot is the change in z (our own). So each term of ∂a lies below a in height, and the generators below any height bound span a subcomplex (our own). These nested subcomplexes form the persistence module, which records how long each homology class lasts as the bound grows (our own).
+**How the definition helps.** Along the knot dz = y dx, so by Stokes' theorem the area of a polygon is a difference of corner heights (our own). It is the height of the positive corner minus the heights of the negative corners. Area is positive, so each term of ∂a lies below a in height, and the generators below any height bound span a subcomplex (our own). These nested subcomplexes form the persistence module, which records how long each homology class lasts as the bound grows (our own).
 
 **Paper or page:** [Persistent Legendrian contact homology in ℝ³](https://arxiv.org/abs/2312.09144). It says: “The Chekanov-Eliashberg DGA with a height filtration is an example of a persistence module of DGAs.”
 
@@ -4196,9 +4196,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 57K33 (Contact structures in 3 dimensions). arXiv math.GT, math.SG. Level 4: research.
 
-**Definition.** A solid torus with convex boundary has two parallel dividing curves on its boundary, and their slope is a rational number. In the Farey graph two slopes are joined when curves of those slopes can meet exactly once.
+**Definition.** When the convex boundary of a solid torus has two parallel dividing curves, their slope is a rational number, the dividing slope. The Farey graph has the rational slopes as vertices, and it joins two slopes when curves of those slopes can meet exactly once.
 
-**Problem.** Tight structures on a solid torus with two boundary dividing curves of given slope correspond to decorated Farey paths, up to shuffling in blocks. It is universally tight, meaning tight on the universal cover, exactly when all signs agree.
+**Problem.** Tight contact structures on a solid torus with two boundary dividing curves of given slope correspond to decorated Farey paths, up to shuffling in blocks. The decoration puts signs on edges, and the structure is universally tight, meaning tight on the universal cover, exactly when all signs agree.
 
 **How the definition helps.** Recording a convex torus by one rational slope turns layers of bypasses into steps along Farey edges (our own). Each step carries a sign, the side of its bypass, and these signs are the decorations (our own). Giroux and Honda proved the correspondence, and it classifies tight lens spaces by continued fractions (our own).
 
@@ -4215,7 +4215,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 57K33 (Contact structures in 3 dimensions), 57R17. arXiv math.GT, math.SG. Level 4: research.
 
-**Definition.** Fix an embedded disk Δ and a contact structure near Δ for which Δ is an overtwisted disk. Contact structures overtwisted along Δ are those that agree with this fixed structure near Δ.
+**Definition.** An overtwisted disk is an embedded disk with boundary tangent to the contact planes, along which the planes do not twist relative to the disk. Fix an embedded disk Δ and a contact structure near Δ for which Δ is an overtwisted disk. A contact structure is overtwisted along Δ when it agrees with this fixed structure near Δ.
 
 **Problem.** On a closed oriented 3-manifold, consider the contact structures overtwisted along a fixed disk Δ. Their inclusion into the plane fields that agree with the fixed structure near Δ is a homotopy equivalence.
 
@@ -4312,7 +4312,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 57K33 (Contact structures in 3 dimensions), 53D35, 57K43. arXiv math.SG, math.GT. Level 4: research.
 
-**Definition.** An open book is planar when its pages have genus zero, so each page is a sphere with holes. A contact 3-manifold is planar when some planar open book supports it.
+**Definition.** An open book cuts a 3-manifold minus a link, the binding, into surfaces called pages. It is planar when its pages have genus zero, so each page is a sphere with holes. A contact 3-manifold is planar when some planar open book supports it.
 
 **Problem.** Let a contact 3-manifold be supported by a planar open book. Then every minimal strong filling of it is, up to deformation, a Lefschetz fibration inducing that open book on the boundary (Wendl).
 
@@ -4332,7 +4332,7 @@
 
 **Definition.** A transverse link T in a contact 3-manifold is non-loose when its complement is tight. Tight means that it contains no overtwisted disk, a disk with Legendrian boundary along which the contact planes do not twist relative to the disk.
 
-**Problem.** A non-loose transverse link T that bounds an oriented surface Σ satisfies sl(T, \[Σ\]) ≤ −χ(Σ). This holds even when the whole contact manifold is overtwisted.
+**Problem.** A non-loose transverse link T that bounds an oriented surface Σ has self-linking number sl(T, \[Σ\]) ≤ −χ(Σ). This holds even when the whole contact manifold is overtwisted.
 
 **How the definition helps.** In a tight manifold every null-homologous transverse link satisfies this bound, and the proof needs tightness only off the link (our own). Loose links can fail: an overtwisted 3-sphere holds a loose Legendrian unknot with tb = 0 and rot = 1 (our own). One of its transverse push-offs is loose with sl = 1, which is more than −χ(disk) = −1 (our own).
 
@@ -4385,11 +4385,11 @@
 
 *True by definition. Confidence: medium.* MSC 57K33 (Contact structures in 3 dimensions), 53D12, 53D42. arXiv math.SG, math.GT. Level 4: research.
 
-**Definition.** An exact Lagrangian filling of Λ is a surface in the 4-ball, ending in the cylinder over Λ, on which the form λ is exact. Here dλ is the symplectic form. So it is an exact Lagrangian cobordism from the empty link to Λ, and such cobordisms induce maps of Chekanov–Eliashberg algebras.
+**Definition.** An exact Lagrangian filling of a Legendrian link Λ is a surface in the 4-ball that ends in the cylinder over Λ. The form λ, whose derivative dλ is the symplectic form, must be exact on the surface. An augmentation is a map ε from the Chekanov–Eliashberg algebra of Λ to its coefficient ring that respects products and satisfies ε∘∂ = 0.
 
 **Problem.** An exact Lagrangian filling with Maslov number 0, a condition that makes gradings work, induces an augmentation of the Chekanov–Eliashberg algebra of Λ. So a Legendrian link whose algebra has no augmentation has no such filling.
 
-**How the definition helps.** The empty link's algebra is a coefficient ring with zero differential, so any chain map to it satisfies ε∘∂ = 0 (our own). The work lies in functoriality, the theorem of Ekholm, Honda and Kálmán that exact cobordisms induce algebra maps (our own). For example, a stabilized Legendrian knot has no augmentation, so it has no such filling (our own).
+**How the definition helps.** A filling is an exact Lagrangian cobordism from the empty link to Λ, and such cobordisms induce maps of Chekanov–Eliashberg algebras. The empty link's algebra is a coefficient ring with zero differential, so any chain map to it satisfies ε∘∂ = 0 (our own). The work lies in functoriality, the theorem of Ekholm, Honda and Kálmán that exact cobordisms induce algebra maps (our own). For example, a stabilized Legendrian knot has no augmentation, so it has no such filling (our own).
 
 **Paper or page:** [Braid Loops with infinite monodromy on the Legendrian contact DGA](https://arxiv.org/abs/2101.02318). It says: “Then L induces a DGA map ε<sub>L</sub> : (𝒜\_Λ, ∂) → (ℤ\[H₁(L)\], 0) where ℤ\[H₁(L)\] lies entirely in grading 0. (The map ε<sub>L</sub> is referred to as an augmentation.)”
 
@@ -4534,7 +4534,7 @@
 
 *Rules out counterexamples.* MSC 57K41 (Invariants of 4-manifolds (including Donaldson and Seiberg-Witten invariants)), 57R10. arXiv math.GT. Level 4: research.
 
-**Definition.** A smooth four-manifold has an atlas with smooth transition maps, which Freedman's topological E₈ manifold lacks. Its intersection form pairs second homology classes modulo torsion by signed intersection, and is definite when all nonzero squares have one strict sign.
+**Definition.** A smooth four-manifold is one with an atlas whose transition maps are smooth. The intersection form of a closed oriented four-manifold pairs second homology classes modulo torsion by signed intersection. The form is definite when all nonzero classes have squares of one strict sign.
 
 **Problem.** Donaldson's theorem. If a closed, oriented, simply connected smooth 4-manifold has definite intersection form, some integer basis makes the form diagonal.
 
@@ -4740,7 +4740,7 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 57M10 (Covering spaces and low-dimensional topology), 55Q05. arXiv math.AT, math.GN. Level 4: research.
 
-**Definition.** A semicovering is a local homeomorphism that lifts based paths and based path homotopies uniquely and continuously, in the compact-open topology, from every chosen lift of the basepoint. So it induces homeomorphisms between the spaces of based paths and of based path homotopies (our own gloss).
+**Definition.** A semicovering is a local homeomorphism that lifts based paths and based path homotopies uniquely and continuously, from every chosen lift of the basepoint. Continuity is in the compact-open topology on the spaces of paths and of homotopies. So it gives homeomorphisms from the paths and path homotopies based at any point to those based at its image (our own gloss).
 
 **Problem.** Let f = g ∘ h be continuous maps between nonempty spaces, with path-connected middle space and base. If two of f, g and h are semicoverings, so is the third.
 
@@ -4796,9 +4796,9 @@
 
 *True by definition.* MSC 57R15 (Specialized structures on manifolds (spin manifolds, framed manifolds, etc.)), 55R40, 53C27. arXiv math.AT, math.DG. Level 4: research.
 
-**Definition.** A string structure on a spin manifold X is a homotopy lift of its spin classifying map f to BString(n), the homotopy fibre of a map λ representing ½p₁. Equivalently, it is a chosen nullhomotopy of λ ∘ f.
+**Definition.** A string structure on a spin manifold X is a homotopy lift of its spin classifying map f to BString(n). Here BString(n) is the homotopy fibre of a map λ from BSpin(n) to K(ℤ,4) that represents ½p₁, half the first Pontryagin class. Equivalently, a string structure is a chosen nullhomotopy of λ ∘ f.
 
-**Problem.** A spin manifold X has a string structure exactly when ½p₁(X) = 0. The string structures on X form the homotopy fiber of ½p₁ on X.
+**Problem.** A spin manifold X has a string structure exactly when ½p₁(X) = 0. The string structures on X form the homotopy fibre of ½p₁ on X.
 
 **How the definition helps.** A lift exists exactly when λ ∘ f is nullhomotopic, that is when ½p₁(X) = 0 (our own explanation). Mapping out of X preserves homotopy fibres, so the lifts form the homotopy fibre of ½p₁ on X.
 
@@ -4853,7 +4853,7 @@
 
 **Definition.** The inertia orbifold has, in a chart U with group G, the pairs (x,g) with g·x = x, where h sends (x,g) to (h·x, hgh⁻¹). Each pair is a constant loop at x closed up by the symmetry g.
 
-**Problem.** The holonomy line of an orbifold gerbe has flat connection on the inertia orbifold, even when the gerbe has nonzero curvature.
+**Problem.** A gerbe with connection on an orbifold, a higher analogue of a line bundle, has a holonomy line bundle over loops (our own). On the inertia orbifold this holonomy line has flat connection, even when the gerbe has nonzero curvature.
 
 **How the definition helps.** On a constant loop the circle tangent is zero, so the gerbe curvature integrated around the circle vanishes (our own). This uses the curvature formula of Lupercio and Uribe for the holonomy line (our own). The closing symmetry can still act on the flat line (our own).
 
@@ -4892,7 +4892,7 @@
 
 **Problem.** For every flat oriented Euclidean bundle of odd rank at least three, twice the flat Euler class is zero.
 
-**How the definition helps.** In odd rank the antipodal map negates the sphere volume form but keeps the projected cycle, so the value equals its negative. The homology sequence makes the value independent of the lift. Our own summary uses this sphere integral in place of a calculation with universal characteristic classes.
+**How the definition helps.** In odd rank the antipodal map negates the sphere volume form but keeps the projected cycle, so the value equals its negative (our own). The homology sequence makes the value independent of the lift (our own).
 
 **nLab:** [secondary characteristic class](https://ncatlab.org/nlab/show/secondary+characteristic+class). It says: “If that curvature form happens to vanish, the corresponding Chern-Simons form itself becomes closed, and now itself represents a cohomology class, in one degree lower.”
 
@@ -4908,7 +4908,7 @@
 
 **Definition.** A flat degree-k differential character is a homomorphism from integral homology in degree k−1 to ℝ/ℤ. Its curvature is zero, but its integral class, up to sign the Bockstein of the corresponding cohomology class, can be nonzero torsion.
 
-**Problem.** A smooth codimension-two foliation can have a normal plane bundle whose squared first Pontryagin class is nonzero integrally, although its adapted curvature form vanishes.
+**Problem.** A smooth codimension-two foliation can have a normal plane bundle whose squared first Pontryagin class is nonzero integrally, although its adapted curvature form vanishes. The differential character of this class is then flat, and its integral class is nonzero torsion (our own).
 
 **How the definition helps.** A flat character has zero curvature but may have a nonzero torsion class (our own example). Take the total space of the flat line with generator holonomy over the nine-dimensional lens space with fundamental group ℤ/3, with its horizontal foliation. Along the zero section the normal bundle is that line, and its squared Pontryagin class restricts to c₁⁴, which generates degree-eight integral cohomology ℤ/3.
 
@@ -4927,9 +4927,9 @@
 
 **Definition.** The first differential Chern class of a flat complex bundle is that of its determinant line, the top exterior power. On a loop it is the logarithm of parallel transport on that line, divided by 2πi, modulo integers.
 
-**Problem.** The first differential Chern class on a loop equals the logarithm of the determinant of its transport matrix, divided by 2πi, modulo integers.
+**Problem.** Let T be the parallel transport matrix of a flat complex bundle around a loop. The first differential Chern class of the bundle on that loop is log(det T)/2πi, modulo integers.
 
-**How the definition helps.** Transport on the top exterior power is the determinant of the transport matrix, so the value is the logarithm of that determinant over 2πi (our own explanation). Proposition 4.4 identifies this with the universal differential class, with the stated sign.
+**How the definition helps.** Transport on the top exterior power is the determinant of the transport matrix, so the value is the logarithm of that determinant over 2πi (our own explanation). The source's Proposition 4.4 identifies this with the universal differential class, with a sign that it specifies.
 
 **Paper or page:** [Classification of indecomposable reflexive modules on quotient singularities through Atiyah--Patodi--Singer theory](https://arxiv.org/abs/2504.21204). It says: “\\widehat{c}<sub>\\rho ,1</sub>(\\bar{\\nu })=\\widehat{c}<sub>\\det (\\rho ),1</sub>(\\bar{\\nu })=\\frac{1}{2\\pi i}\\log (\\det (\\rho )\_{\\mathrm{Ab}}(\\bar{\\nu }))”
 
@@ -4944,9 +4944,9 @@
 
 *True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 53C08. arXiv math.DG, math.AT. Level 4: research.
 
-**Definition.** The differential Euler class of an oriented Euclidean bundle with metric connection lives on cycles one dimension below the rank. It is the unique natural differential character whose curvature is the Euler form and whose integral class is the Euler class.
+**Definition.** A differential character is a homomorphism h from smooth cycles to ℝ/ℤ with h(∂c) = ∫<sub>c</sub> ω modulo integers for one fixed form ω, its curvature. The differential Euler class of an oriented Euclidean bundle with metric connection is a natural differential character on cycles one dimension below the rank. It is the unique one whose curvature is the Euler form and whose integral class is the Euler class.
 
-**Problem.** For two such bundles of positive even rank, the differential Euler class of their oriented direct sum with the sum connection equals the product.
+**Problem.** Take two oriented Euclidean bundles of positive even rank with metric connections, and their direct sum with the sum connection. The differential Euler class of the sum is the product of the two differential Euler classes.
 
 **How the definition helps.** By uniqueness it is enough to check the curvature and the integral class of the product, and both multiply under direct sums. Our own summary applies uniqueness to the universal pair of bundles, which avoids a calculation on individual cycles.
 
@@ -4962,7 +4962,7 @@
 
 *Makes the theorem clean to state or prove.* MSC 57R20 (Characteristic classes and numbers in differential topology), 53C05. arXiv math.DG, math.AT. Level 4: research.
 
-**Definition.** Invert the total differential Chern class of the complexified tangent bundle, with the Levi-Civita connection, in the ring of differential characters. The inverse differential Pontryagin class of index i is (−1)ⁱ times the degree-4i part.
+**Definition.** The inverse differential Pontryagin classes of a Riemannian manifold start from the total differential Chern class of its complexified tangent bundle with the Levi-Civita connection. This class lives in the ring of differential characters, which refine cohomology classes by the data of a connection. The class of index i is (−1)ⁱ times the degree-4i part of its inverse in that ring.
 
 **Problem.** If a Riemannian manifold admits a conformal immersion into Euclidean space of codimension k, its inverse differential Pontryagin classes vanish for 2i &gt; k.
 
@@ -4980,7 +4980,7 @@
 
 *True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 53C05. arXiv math.DG, math.AT. Level 4: research.
 
-**Definition.** In a structured Hermitian bundle, two unitary connections count as the same when their Chern character transgression is exact. This transgression is the odd form that integrates Chern character curvature along a path between the connections.
+**Definition.** A structured Hermitian bundle is a Hermitian bundle with an equivalence class of unitary connections. Two connections are equivalent when their Chern character transgression is exact. This transgression is the odd form that integrates Chern character curvature along a path between the connections.
 
 **Problem.** Over a compact smooth manifold, each differential Chern class depends only on the structured Hermitian bundle. It extends to formal differences of such bundles in differential K-theory.
 
@@ -4998,11 +4998,11 @@
 
 *Rules out counterexamples.* MSC 57R20 (Characteristic classes and numbers in differential topology), 53C05. arXiv math.DG, math.AT. Level 4: research.
 
-**Definition.** The first secondary Chern class of a flat complex bundle records, on each loop, the logarithm of determinant transport divided by 2πi, modulo integers. Its coboundary is the integral first Chern class up to sign.
+**Definition.** The first secondary Chern class of a flat complex bundle records the determinant of parallel transport around each loop. Its value on a loop is the logarithm of that determinant divided by 2πi, modulo integers.
 
-**Problem.** On a closed oriented rational homology three-sphere, a flat complex bundle is topologically trivial exactly when every loop has determinant transport one.
+**Problem.** On a closed oriented rational homology three-sphere, a flat complex bundle is topologically trivial exactly when parallel transport around every loop has determinant one.
 
-**How the definition helps.** With no rational first cohomology, the coboundary map is injective, so determinant transport detects the first Chern class. In dimension three, rank and first Chern class classify complex bundles. On S¹ × S², a flat line with nontrivial transport around the circle is still topologically trivial (our own counterexample).
+**How the definition helps.** The coboundary of this class, from ℝ/ℤ to integer coefficients, is the integral first Chern class up to sign. It is injective when rational first cohomology vanishes, so the determinant of transport detects the first Chern class. In dimension three, rank and first Chern class classify complex bundles. On S¹ × S², a flat line with nontrivial transport around the circle is still topologically trivial (our own counterexample).
 
 **Paper or page:** [Classification of indecomposable reflexive modules on quotient singularities through Atiyah--Patodi--Singer theory](https://arxiv.org/abs/2504.21204). It says: “The representation ρ is topologically trivial if and only if cᵨ,₁ = 0, if and only if ĉᵨ,₁ = 0.”
 
@@ -5016,9 +5016,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 57R20 (Characteristic classes and numbers in differential topology), 57R30. arXiv math.DG, math.AT. Level 4: research.
 
-**Definition.** A cooriented codimension-one foliation is the kernel of a nowhere-zero one-form α, and dα = β ∧ α for some one-form β. The Godbillon–Vey number of a closed oriented three-manifold is the integral of the closed form β ∧ dβ, which does not depend on the choice of α and β.
+**Definition.** A cooriented codimension-one foliation is the kernel of a nowhere-zero one-form α, and dα = β ∧ α for some one-form β. Its Godbillon–Vey number, on a closed oriented three-manifold, is the integral of β ∧ dβ.
 
-**Problem.** Thurston constructed foliations of the three-sphere with every real Godbillon–Vey number. Different numbers rule out a cooriented foliated cobordism, an oriented interpolating manifold whose foliation restricts to the two given foliations.
+**Problem.** Every real number is the Godbillon–Vey number of some foliation of the three-sphere (Thurston). Two foliations with different numbers have no cooriented foliated cobordism, an oriented manifold whose foliation restricts to them on its boundary.
 
 **How the definition helps.** The form β ∧ dβ is closed wherever the foliation is defined, so Stokes' theorem on a foliated cobordism makes the two boundary integrals equal. The ends keep their original orientations. Our own summary uses independence of α and β for the invariant and Thurston's construction for the range.
 
@@ -5034,9 +5034,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 57R20 (Characteristic classes and numbers in differential topology), 53C08. arXiv math.DG, math.AT. Level 4: research.
 
-**Definition.** A degree-2k Cheeger–Simons input for G pairs an invariant degree-k polynomial P with an integral class u ∈ H²ᵏ(BG; ℤ). The real image of u must be the Chern–Weil class of P, so u can carry torsion that P cannot see.
+**Definition.** Let G be a Lie group with classifying space BG. A degree-2k Cheeger–Simons pair is an invariant degree-k polynomial P on the Lie algebra with a class u ∈ H²ᵏ(BG; ℤ). The real image of u must be the Chern–Weil class of P.
 
-**Problem.** For the cyclic group of order two, the zero polynomial admits two distinct natural differential characteristic classes of degree two.
+**Problem.** For the cyclic group of order two, the zero polynomial lies in two Cheeger–Simons pairs of degree two. They give two distinct natural differential characteristic classes with the same zero curvature.
 
 **How the definition helps.** For G of order two, H²(BG; ℤ) has order two and both its classes map to zero over ℝ, so both pair with the zero polynomial (our own example). The Cheeger–Simons theorem refines each pair to a natural differential class with that integral class, so the two refinements differ.
 
@@ -5052,9 +5052,9 @@
 
 *True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 53C08, 58J28. arXiv math.DG, math.AT. Level 4: research.
 
-**Definition.** A degree-four differential character is a homomorphism h from smooth integral three-cycles to ℝ/ℤ. For one fixed four-form ω, h(∂c) = ∫<sub>c</sub> ω modulo integers for every smooth four-chain c. Integrating along closed oriented surface fibres gives the degree-two character of the Chern–Simons line.
+**Definition.** A degree-four differential character is a homomorphism h from smooth three-cycles to ℝ/ℤ. For one fixed four-form ω, h(∂c) = ∫<sub>c</sub> ω modulo integers for every smooth four-chain c. Its fibre integral along a bundle of closed oriented surfaces is a degree-two character on the base, the holonomy of the Chern–Simons line bundle.
 
-**Problem.** Parallel transport around a loop in the base equals exp(2πi h), where h is the original character evaluated on the surface family over that loop.
+**Problem.** Let h be a degree-four differential character on the total space of a bundle of closed oriented surfaces. Around each loop in the base, parallel transport of the Chern–Simons line bundle equals exp(2πi h(T)), where T is the three-cycle of surfaces over the loop.
 
 **How the definition helps.** Fibre integration evaluates the character on the three-manifold swept out by the surfaces over the loop, which is the mapping torus of the surface family (our own explanation). This replaces building transport by gluing local trivializations of the line (our own).
 
@@ -5070,11 +5070,11 @@
 
 *True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 53C08. arXiv math.DG, math.AT. Level 4: research.
 
-**Definition.** Over the total space of a principal bundle π:P → M, the pulled-back bundle π\*P = P ×<sub>M</sub> P has the tautological section p ↦ (p,p). This section gives a trivial reference connection, so the pulled-back connection is compared with it by a Chern–Simons form.
+**Definition.** The Chern–Simons form of a connection on a principal bundle π: P → M is a form on the total space P. The pulled-back bundle π\*P = P ×<sub>M</sub> P has the tautological section p ↦ (p,p), which gives a trivial connection. The Chern–Simons form is the transgression form from that trivial connection to the pulled-back connection, whose derivative is the pulled-back characteristic form.
 
 **Problem.** On the total space, the differential characteristic class evaluates on cycles by integrating this Chern–Simons form modulo integers. A global section gives the same formula on the base.
 
-**How the definition helps.** The trivial connection has zero differential characteristic class in positive degree, by naturality from a point (our own argument). The connection-change formula then makes the class equal the integral of the transgression form modulo integers. Pullback along any global section gives the base formula.
+**How the definition helps.** The trivial connection has zero differential characteristic class in positive degree, by naturality from a point (our own argument). The connection-change formula then makes the class equal the integral of the Chern–Simons form modulo integers. Pullback along any global section gives the base formula.
 
 **nLab:** [secondary characteristic class](https://ncatlab.org/nlab/show/secondary+characteristic+class). It says: “Using refined Chern-Weil theory the notions of curvature characteristic forms and their Chern-Simons forms are unified into the notion of cocycles in ordinary differential cohomology.”
 
@@ -5090,9 +5090,9 @@
 
 *True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 57R30. arXiv math.DG, math.AT. Level 4: research.
 
-**Definition.** The truncated Weil algebra in codimension q is ℝ\[c₁,…,c<sub>q</sub>\] ⊗ Λ(y₁,…,y<sub>q</sub>), with deg cᵢ = 2i, deg yᵢ = 2i−1, dcᵢ = 0 and dyᵢ = cᵢ. It kills all curvature monomials of degree above 2q, so yᵢc is closed whenever cᵢc has degree above 2q.
+**Definition.** The truncated Weil algebra in codimension q is ℝ\[c₁,…,c<sub>q</sub>\] ⊗ Λ(y₁,…,y<sub>q</sub>), with deg cᵢ = 2i, deg yᵢ = 2i−1, dcᵢ = 0 and dyᵢ = cᵢ. In it, every monomial in the cᵢ of degree above 2q is set to zero.
 
-**Problem.** For a smooth foliation with a framed normal bundle, a polynomial c of degree at most 2q gives a secondary class whenever degree(cᵢc) exceeds 2q. The class is represented in the algebra by yᵢc.
+**Problem.** Take a smooth codimension-q foliation with framed normal bundle and a homogeneous polynomial c in the cⱼ of degree at most 2q. Whenever cᵢc has degree above 2q, the element yᵢc of the truncated Weil algebra is closed and gives a secondary class of the foliation.
 
 **How the definition helps.** In the truncated algebra d(yᵢc) = cᵢc is zero, so yᵢc is a cocycle (our own calculation). Bott vanishing, that normal Chern forms of a foliation vanish above degree 2q, justifies the cutoff. The characteristic map sends the class to the manifold using the chosen normal frame.
 
@@ -5113,7 +5113,7 @@
 
 **Definition.** A flat principal G-bundle is a bundle with an atlas whose transition functions are locally constant, compatible flat atlases giving the same structure. So it is a bundle for G with the discrete topology.
 
-**Problem.** Choose a positive-degree integral characteristic class and a curvature polynomial representing it over the reals. One universal secondary class then gives every flat bundle’s secondary class by pullback.
+**Problem.** Fix a positive-degree integral characteristic class and an invariant polynomial that represents it over the reals. Then one universal secondary class, with coefficients in ℝ/ℤ, gives the secondary class of every flat principal G-bundle by pullback.
 
 **How the definition helps.** A flat bundle is pulled back from the classifying space of G with the discrete topology (our own summary). So one universal class there gives every flat bundle's class by naturality. Cheeger and Simons construct that universal class with coefficients in ℝ/ℤ.
 
@@ -5129,9 +5129,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 57R20 (Characteristic classes and numbers in differential topology), 57R30, 55R40. arXiv math.DG, math.AT. Level 4: research.
 
-**Definition.** A smooth codimension-q Haefliger cocycle assigns local maps to ℝᑫ, glued on overlaps by germs of local diffeomorphisms that compose on triple overlaps. A framing trivializes the rank-q bundle glued by their derivatives.
+**Definition.** A smooth codimension-q Haefliger cocycle on a space gives each set of an open cover a continuous map to ℝᑫ. On overlaps, germs of local diffeomorphisms of ℝᑫ relate these maps, and the germs compose correctly on triple overlaps. A framing trivializes the rank-q bundle glued by the derivatives of the germs.
 
-**Problem.** Every secondary class from the truncated Weil algebra of a framed foliation comes by pullback from the framed Haefliger classifying space.
+**Problem.** A framed foliation gives a framed Haefliger cocycle, and the framed Haefliger classifying space classifies such cocycles. Every secondary class that the truncated Weil algebra gives a framed foliation is the pullback of a universal class on that space.
 
 **How the definition helps.** Every framed foliation is pulled back from the framed Haefliger classifying space, so its secondary classes are pulled back too. Our own summary uses the universal characteristic map of Theorem 3.2 to obtain the pullback formula.
 
@@ -5148,9 +5148,9 @@
 
 *True by definition. Confidence: low.* MSC 57R30 (Foliations in differential topology; geometric theory), 18F40, 18N60. arXiv math.DG, math.CT. Level 4: research.
 
-**Definition.** In differential cohesion, a foliation of X is a formally smooth 1-epimorphism X → X//𝒟 onto its leaf stack, a higher stack. Its leaves are the fibres over points.
+**Definition.** In differential cohesion, a setting where spaces may be higher stacks, a foliation of X is a map X → X//𝒟 onto its leaf stack. The map must be a formally smooth 1-epimorphism, which is the analogue there of a surjective submersion. The leaves are the fibres of this map over points.
 
-**Problem.** In differential cohesion every foliation is simple: its leaves are the fibres of a formally smooth epimorphism onto its leaf space, a higher stack. For an étale foliation groupoid, these are the traditional leaves.
+**Problem.** A foliation is simple if its leaves are the fibres of a surjective submersion onto a leaf space. In differential cohesion every foliation is simple in the analogous sense, and for an étale foliation groupoid its leaves are the traditional leaves.
 
 **How the definition helps.** The defining map already shows each leaf as a fibre. In our own groupoid description, the fibre over a represented point projects onto its orbit, which is the traditional leaf.
 
@@ -5166,9 +5166,9 @@
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 57R42 (Immersions in differential topology), 18F20. arXiv math.DG, math.GT. Level 4: research.
 
-**Definition.** A continuous sheaf on a polyhedron is flexible if, for all compact K ⊂ L, restricting sections from L to K is a Serre fibration. So homotopies of sections over K lift to L, where sections over a compact set are germs on its neighbourhoods.
+**Definition.** A continuous sheaf has topological spaces of sections and continuous restriction maps. Such a sheaf on a polyhedron is flexible if, for all compact K ⊂ L, restricting sections from L to K is a Serre fibration. So homotopies of sections over K lift to L, where sections over a compact set are germs on its neighbourhoods.
 
-**Problem.** Every flexible sheaf on a polyhedron satisfies the parametric h-principle.
+**Problem.** Every flexible sheaf on a polyhedron satisfies the parametric h-principle. This principle says that its sections map by a weak homotopy equivalence to its formal sections, the continuous families of germs at the points (our own).
 
 **How the definition helps.** Lifting homotopies through these restrictions lets one extend homotopies of sections from smaller compact sets to larger ones (our own). Gromov's flexible sheaf theorem uses this to prove the parametric h-principle.
 
@@ -5185,7 +5185,7 @@
 
 *True by definition. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 16L60, 81T40. arXiv math.QA, hep-th. Level 4: research.
 
-**Definition.** An open–closed 2D theory has a commutative closed algebra C on the circle and a symmetric open algebra A on the interval. The zipper bordism gives a map i: C → A, and the reversed zipper gives j: A → C.
+**Definition.** An open–closed 2D theory has a commutative Frobenius algebra C with trace λ<sub>C</sub> on the circle and a symmetric Frobenius algebra A with trace λ<sub>A</sub> on the interval. The zipper bordism from the circle to the interval gives a map i: C → A, and the reversed zipper gives j: A → C.
 
 **Problem.** In every open–closed 2D field theory, i is an algebra map from C into the center of A. Also j is adjoint to i: λ<sub>A</sub>(i(c)a) = λ<sub>C</sub>(c j(a)) for all c and a.
 
@@ -5203,11 +5203,11 @@
 
 *True by definition. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 18N65. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** The (∞,n)-category of correspondences Corr<sub>n</sub> has spaces as objects and spans of spans as higher morphisms. Every object of Corr<sub>n</sub> is fully dualizable, and the canonical O(n) action on these objects is trivial.
+**Definition.** The (∞,n)-category of correspondences Corr<sub>n</sub> has spaces as objects and spans of spans as higher morphisms. A span from X to Y is a space Z with maps to X and to Y.
 
 **Problem.** Unoriented fully extended n-dimensional theories with values in correspondences are equivalent to spaces X with an O(n)-action. For ∞-groupoids, the theory sends Σ to the space of lifts of its tangent map Σ → BO(n) to X//O(n).
 
-**How the definition helps.** Unoriented theories are O(n) homotopy fixed points, and a homotopy fixed point of a trivial action is an object with an O(n)-action (our own explanation). So the classification needs no further computation. The work went into the cobordism hypothesis and into the triviality of the O(n) action on correspondences, which the nLab states without proof.
+**How the definition helps.** By the cobordism hypothesis, unoriented theories are homotopy fixed points of the canonical O(n) action on fully dualizable objects (our own explanation). In Corr<sub>n</sub> every object is fully dualizable and this action is trivial, and a homotopy fixed point of a trivial action is an object with an O(n)-action (our own explanation). So the classification needs no further computation. The work went into the cobordism hypothesis and into the triviality of the O(n) action on correspondences, which the nLab states without proof.
 
 **nLab:** [cobordism hypothesis](https://ncatlab.org/nlab/show/cobordism+hypothesis). It says: “Local unoriented-topological field theory Bord<sub>n</sub><sup>⊔</sup> → Corr<sub>n</sub>(H)<sup>⊗</sup> are equivalent to objects X ∈ H equipped with an O(n)-∞-action.”
 
@@ -5221,15 +5221,15 @@
 
 *True by definition. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 81T45, 57R15. arXiv math-ph, math.GT. Level 4: research.
 
-**Definition.** In a spin theory with values in super vector spaces, closing a cylinder Y × \[0, 1\] into Y × S¹ with the periodic (non-bounding) spin structure gives the supertrace. The supertrace is the trace with a sign −1 on odd vectors; the antiperiodic circle gives the ordinary trace.
+**Definition.** The supertrace of a linear map on a super vector space is its trace with a sign −1 on odd vectors. In a spin theory with values in super vector spaces, closing a cylinder Y × \[0, 1\] into Y × S¹ with the periodic (non-bounding) spin structure gives the supertrace. Closing with the antiperiodic spin structure gives the ordinary trace.
 
-**Problem.** Suppose an invertible spin theory in dimension 2 assigns an odd line to the periodic circle. Then its partition function on the torus with both circles periodic is −1, and it is 1 on the other three spin tori. This is (−1) to the power of the Arf invariant, as in the Arf theory behind the Kitaev chain.
+**Problem.** Let an invertible spin theory in dimension 2 assign an odd line to the periodic circle. Then its partition function on a spin torus is (−1) to the power of the Arf invariant: −1 when both circles are periodic, and 1 otherwise.
 
 **How the definition helps.** On the doubly periodic torus, the value is the supertrace of the identity on the odd line, which is −1 (our own). The antiperiodic circle bounds a disk, whose value is a nonzero even map from ℂ, so its line is even (our own). On the other three tori, either the line is even or the gluing gives the ordinary trace, so the value is 1 (our own). The work moves into constructing the Arf theory with this odd line (our own).
 
 **Wikipedia:** [Super vector space](https://en.wikipedia.org/wiki/Super_vector_space). It says: “It effectively says that a minus sign is picked up whenever two odd elements are interchanged.”
 
-**Sources:** none listed. No primary source with a working link was found.
+**Sources:** none listed.
 
 ### Bordisms with maps to a space make 1D theories local systems
 
@@ -5237,11 +5237,11 @@
 
 *True by definition. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 18N65. arXiv math.AT, math-ph. Level 4: research.
 
-**Definition.** A 1D field theory over a space X assigns values to oriented 1-manifolds and bordisms equipped with maps to X. By the cobordism hypothesis, such theories are functors from the fundamental ∞-groupoid of X to the groupoid of fully dualizable objects.
+**Definition.** A 1D oriented field theory over a space X is a symmetric monoidal functor from a bordism category to vector spaces. The objects are oriented points with maps to X, and the morphisms are oriented 1-dimensional bordisms with maps to X, up to homotopy.
 
 **Problem.** For a connected space X, 1D oriented field theories over X with values in vector spaces are equivalent to finite-dimensional representations of π₁(X). A loop γ in X, viewed as a circle over X, gets the trace of the holonomy of γ.
 
-**How the definition helps.** A point over x gives a finite-dimensional space V<sub>x</sub> (our own explanation). A path from x to y, read as an interval over X, gives an isomorphism V<sub>x</sub> → V<sub>y</sub> (our own). So the theory is a local system, and the circle over γ is the closed-up interval, whose value is the trace (our own). The work went into the cobordism hypothesis with maps to X.
+**How the definition helps.** A point over x gives a finite-dimensional space V<sub>x</sub> (our own explanation). A path from x to y, read as an interval over X, gives an isomorphism V<sub>x</sub> → V<sub>y</sub> (our own). So the theory is a local system, and the circle over γ is the closed-up interval, whose value is the trace (our own). The work went into the cobordism hypothesis with maps to X, which makes such theories functors from the fundamental ∞-groupoid of X to fully dualizable objects.
 
 **nLab:** [cobordism hypothesis](https://ncatlab.org/nlab/show/cobordism+hypothesis). It says: “Such theories are classified by X-families of fully dualizable objects.”
 
@@ -5257,7 +5257,7 @@
 
 **Definition.** In the bordism category with singularities, a boundary condition is a new generating 1-morphism from the empty manifold to the point. Bordisms may then end on a boundary that carries this label.
 
-**Problem.** Let C have all duals. Framed fully extended theories in C with one kind of boundary are equivalent to a fully dualizable object A with a morphism 1 → A.
+**Problem.** Let C be a symmetric monoidal (∞,n)-category with all duals. Framed fully extended theories in C with one kind of boundary are equivalent to a fully dualizable object A with a morphism 1 → A from the unit.
 
 **How the definition helps.** The enlarged bordism category is free on the point and on the new generator (our own explanation). So a functor out of it is the image of the point together with the image of the generator, a morphism 1 → A. The work went into Lurie's cobordism hypothesis for manifolds with singularities.
 
@@ -5275,7 +5275,7 @@
 
 **Definition.** The untwisted Dijkgraaf–Witten value Z(M), for a finite group G and closed manifold M, is the groupoid cardinality of G-bundles on M. It is the sum of 1/\|Aut(P)\| over isomorphism classes of principal G-bundles P.
 
-**Problem.** Let M be a connected closed manifold and G a finite group. The untwisted Dijkgraaf–Witten value of M does not depend on a basepoint. It equals \|Hom(π₁(M, x), G)\| / \|G\| for every basepoint x.
+**Problem.** Let M be a connected closed manifold and G a finite group. The untwisted Dijkgraaf–Witten value Z(M) equals \|Hom(π₁(M, x), G)\| / \|G\| for every basepoint x.
 
 **How the definition helps.** The sum uses no basepoint, so neither does Z(M) (our own observation). For connected M and any basepoint x, monodromy identifies the bundle groupoid with G acting by conjugation on Hom(π₁(M,x),G) (our own explanation). That action groupoid has cardinality \|Hom(π₁(M,x),G)\| / \|G\|.
 
@@ -5292,7 +5292,7 @@
 
 *True by definition. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 20J06, 81T45. arXiv math.GT, math.QA. Level 4: research.
 
-**Definition.** A 2D homotopy field theory with target K(G,1) is a theory of surfaces with principal G-bundles. A circle with holonomy g gets a space L<sub>g</sub>, and pants give products L<sub>g</sub> ⊗ L<sub>h</sub> → L<sub>gh</sub>. A crossed G-algebra adds a G-action with φ<sub>h</sub>(L<sub>g</sub>) = L<sub>hgh</sub>⁻¹ and a torus condition on traces.
+**Definition.** A 2D homotopy field theory with target K(G,1) is a field theory of surfaces with principal G-bundles, and it gives a circle with holonomy g a space L<sub>g</sub>. A crossed G-algebra is a graded algebra ⊕L<sub>g</sub> with products L<sub>g</sub> ⊗ L<sub>h</sub> → L<sub>gh</sub>, a G-action φ<sub>h</sub>(L<sub>g</sub>) = L<sub>hgh</sub>⁻¹ and some axioms. One axiom is the torus condition: for c in L<sub>k</sub> with k = ghg⁻¹h⁻¹, the maps c·φ<sub>h</sub> on L<sub>g</sub> and φ<sub>g</sub>⁻¹(c·−) on L<sub>h</sub> have equal traces (our own).
 
 **Problem.** 2D homotopy quantum field theories with target K(G,1) are equivalent to crossed G-algebras (Turaev). For G trivial, this recovers commutative Frobenius algebras.
 
@@ -5312,7 +5312,7 @@
 
 **Definition.** Derived sewing glues two correspondences along their common boundary by homotopy fiber product, which keeps the higher homology of the intersection. For affine derived schemes Spec B and Spec C over Spec R, the glued object is Spec(B ⊗ᴸ<sub>R</sub> C).
 
-**Problem.** Take the oriented two-dimensional theory of Theorem C with point value X = Spec A and the canonical trivialization of its Serre automorphism. It assigns to the circle Spec of the Hochschild chains of A.
+**Problem.** Let an oriented two-dimensional field theory, valued in correspondences of derived schemes, assign X = Spec A to a point, with the canonical orientation data. The theory assigns to the circle Spec of the Hochschild chains of A.
 
 **How the definition helps.** The circle is two arcs glued at both ends, and each arc gives the diagonal correspondence from X to X × X (our own). Derived sewing then gives the derived self-intersection of the diagonal, Spec of A ⊗ᴸ<sub>A⊗A</sub> A, which is the Hochschild chain complex (our own). The construction of the oriented theory shows that the two arcs carry these diagonal correspondences.
 
@@ -5328,9 +5328,9 @@
 
 *True by definition. Confidence: medium.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 18N65, 16E40. arXiv math.AT, math.QA. Level 4: research.
 
-**Definition.** In the noncompact 2D bordism (∞,2)-category, every surface component needs boundary on one fixed side. So the disc that ends a circle is allowed, and the disc that starts one is missing. A Calabi–Yau object is a dualizable object X with a circle-invariant map dim X → 1 that is a counit for evaluation and coevaluation.
+**Definition.** In the noncompact 2D bordism (∞,2)-category, every surface component needs boundary on one fixed side, so the disc that starts a circle is missing. A Calabi–Yau object is a dualizable object X with a circle-invariant map dim X → 1 that is a counit for evaluation and coevaluation. Here dim X is the composite of coevaluation and evaluation, and 1 is the unit.
 
-**Problem.** Functors from the noncompact 2D bordism category to C are equivalent to Calabi–Yau objects of C, by evaluation at the point (Lurie, Theorem 4.2.11). For algebras, these carry a circle-invariant trace on Hochschild homology that makes A self-dual.
+**Problem.** Functors from the noncompact 2D bordism category to a symmetric monoidal (∞,2)-category C are equivalent to Calabi–Yau objects of C, by evaluation at the point (Lurie, Theorem 4.2.11). For an algebra A, the structure is a circle-invariant trace on Hochschild homology that makes A self-dual.
 
 **How the definition helps.** The disappearing-circle bordism survives but its adjoint does not, so the point must carry exactly a counit and no unit (our own explanation). The definition of a Calabi–Yau object records this half of full dualizability. The work moved into the noncompact cobordism hypothesis, which in chain complexes is Costello's theorem on topological conformal field theories.
 
@@ -5347,11 +5347,11 @@
 
 *True by definition.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)), 18N65, 81T45. arXiv math.AT, math.CT. Level 4: research.
 
-**Definition.** By the cobordism hypothesis, unoriented n-dimensional theories are the homotopy fixed points of an O(n) action on fully dualizable objects. In dimension 1, the group O(1) = ℤ/2 acts by sending a vector space V to its dual V\*.
+**Definition.** In dimension 1, the group O(1) = ℤ/2 acts on the fully dualizable objects, here the finite-dimensional vector spaces, by sending V to its dual V\*. A homotopy fixed point of a group action is an object with coherent isomorphisms to its images under the group.
 
 **Problem.** One-dimensional unoriented topological field theories with values in vector spaces are equivalent to finite-dimensional vector spaces with a nondegenerate symmetric bilinear form.
 
-**How the definition helps.** A homotopy fixed point for the duality action is an isomorphism V → V\* equal to its own transpose (our own explanation). That is a nondegenerate symmetric form. The work went into the cobordism hypothesis, which makes the O(1) action exist and classifies unoriented theories by its fixed points. Without orientations, a theory needs this extra structure, not just a property.
+**How the definition helps.** By the cobordism hypothesis, unoriented 1D theories are the homotopy fixed points of the O(1) action on fully dualizable objects. A homotopy fixed point for the duality action is an isomorphism V → V\* equal to its own transpose (our own explanation). That is a nondegenerate symmetric form. The work went into the cobordism hypothesis, which makes the O(1) action exist and classifies unoriented theories by its fixed points.
 
 **nLab:** [cobordism hypothesis](https://ncatlab.org/nlab/show/cobordism+hypothesis). It says: “In the 1d case, this O(1) action on dualizable objects takes every object to its dual, and an O(1) fixed point is indeed a vector space with a nondegenerate symmetric inner product.”
 
@@ -5367,7 +5367,7 @@
 
 **Definition.** For a finite group G, the gauge groupoid of a manifold has principal G-bundles as objects and bundle isomorphisms as arrows. Restriction to the boundary turns a bordism into a span of gauge groupoids. A homotopy pullback over the common boundary records a bundle on each side and an isomorphism between their boundary restrictions.
 
-**Problem.** For oriented three-dimensional bordisms, the gauge groupoid of a glued bordism is equivalent to the homotopy pullback of the gauge groupoids of the two pieces over their common boundary.
+**Problem.** Let an oriented three-dimensional bordism be glued from two pieces along their common boundary. The gauge groupoid of the glued bordism is equivalent to the homotopy pullback of the gauge groupoids of the pieces over that of the boundary.
 
 **How the definition helps.** Gluing two bundles along a collar by a boundary isomorphism inverts restriction, up to natural isomorphism (our own). Arrows glue the same way: two bundle isomorphisms that respect the boundary identification glue to one isomorphism (our own).
 
@@ -5383,9 +5383,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)). arXiv math.AT. Level 4: research.
 
-**Definition.** In Clivio’s planar construction, a (c,d)-graded Frobenius algebra is a monoidal representation of the graded planar graph bordism category pGCob(c,d), so gluing graphs obeys that category's signs. Its product has degree c, its coproduct has degree d, and each operation's degree is fixed by its numbers of inputs and outputs.
+**Definition.** A (c,d)-graded Frobenius algebra is a graded abelian group with a product of degree c and a coproduct of degree d. They satisfy the Frobenius algebra relations up to signs. Clivio's planar construction fixes the signs by defining the algebra as a monoidal functor from a category pGCob(c,d) of graded planar graphs.
 
-**Problem.** Let A be a graded abelian group and let ΣA raise every degree by one. Suspension gives a bijection between Frobenius structures of degrees (c,d) on A and structures of degrees (c−1,d+1) on ΣA.
+**Problem.** Let A be a graded abelian group and let ΣA raise every degree by one. Suspension gives a bijection between (c,d)-graded Frobenius algebra structures on A and (c−1,d+1)-graded Frobenius algebra structures on ΣA.
 
 **How the definition helps.** Moving an operation from A to ΣA changes its degree by its number of outputs minus its number of inputs (our own). So the product, with two inputs and one output, drops to degree c − 1, and the coproduct rises to d + 1 (our own). The cited theorem checks that the induced sign changes preserve all the relations.
 
@@ -5457,7 +5457,7 @@
 
 **Definition.** An invertible complex topological field theory is a symmetric monoidal functor from the bordism category to complex lines and linear isomorphisms. All its values are one-dimensional, so gluing only multiplies numbers, and numbers commute.
 
-**Problem.** Let N₁, N₂ be bordisms into a closed boundary and N₁′, N₂′ bordisms out of it. Then Z(N₁ ∪ N₁′)Z(N₂ ∪ N₂′) = Z(N₁ ∪ N₂′)Z(N₂ ∪ N₁′), so closed values define a homomorphism from the cut-and-paste group to the nonzero complex numbers.
+**Problem.** Let Z be an invertible complex topological field theory, N₁, N₂ bordisms from the empty manifold to a closed manifold, and N₁′, N₂′ bordisms back. Then Z(N₁ ∪ N₁′)Z(N₂ ∪ N₂′) = Z(N₁ ∪ N₂′)Z(N₂ ∪ N₁′), so closed values define a homomorphism from the cut-and-paste group to the nonzero complex numbers.
 
 **How the definition helps.** A line has dimension one, so the exchange identity is an identity between products of scalars. In a basis, write the incoming vectors as a, b and the outgoing functionals as c, d; then (ca)(db) = (da)(cb) (our own). The cited proposition shows that these exchanges generate the relations of the cut-and-paste group.
 
@@ -5473,9 +5473,9 @@
 
 *True by definition.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)). arXiv math.GT, math.QA. Level 4: research.
 
-**Definition.** Fix a Lagrangian L in the real first homology of a closed oriented surface. A weighted mapping cylinder is a mapping class f with an integer weight m. Weights multiply by (f,m)(g,n) = (fg, m + n + μ(L,fL,fgL)), where μ is the Gilmer–Masbaum Maslov index.
+**Definition.** Fix a Lagrangian L, a half-dimensional subspace on which the intersection form vanishes, in the real first homology of a closed oriented surface. The extended mapping class group consists of pairs (f,m) of a mapping class f and an integer weight m. Its product is (f,m)(g,n) = (fg, m + n + μ(L,fL,fgL)), where μ is the Gilmer–Masbaum Maslov index.
 
-**Problem.** For the surface theories of Gilmer and Masbaum, the operators assigned to weighted mapping cylinders form a linear representation of the extended mapping class group.
+**Problem.** For the surface theories of Gilmer and Masbaum, assign to each pair (f,m) the operator of the mapping cylinder of f with weight m. These operators form a linear representation of the extended mapping class group.
 
 **How the definition helps.** The sewing theorem multiplies a glued operator by exactly the scalar that the Maslov term records, so the operators compose with no leftover factor (our own explanation). The Maslov index is a 2-cocycle, which makes the group law associative.
 
@@ -5510,9 +5510,9 @@
 
 *True by definition.* MSC 57R56 (Topological quantum field theories (aspects of differential topology)). arXiv math.AT. Level 4: research.
 
-**Definition.** For a boundary, form the free vector space on bordisms from the empty boundary into it, and the one on bordisms out of it to the empty boundary. Pair two basis bordisms by the scalar of the closed manifold they glue to, extended bilinearly. Quotient each space by the vectors that pair to zero with every vector of the other.
+**Definition.** Fix a scalar invariant of closed manifolds and a boundary manifold. Pair a bordism from the empty manifold into the boundary with a bordism out of it by the invariant of their glued closed manifold. The radical quotients are the two free vector spaces on such bordisms, each modulo the vectors that pair to zero with the other space.
 
-**Problem.** The induced pairing has zero left and right radicals. Gluing another bordism gives a well-defined linear map between the quotients.
+**Problem.** The induced pairing between the two radical quotients has zero left and right radicals. Gluing on another bordism gives a well-defined linear map between radical quotients.
 
 **How the definition helps.** The quotient removes exactly the vectors that no test can see, so both radicals vanish. Testing a glued vector equals testing the original against the composite bordism, by associativity of gluing (our own). So gluing sends radical vectors to radical vectors and descends to the quotients (our own).
 
@@ -5565,9 +5565,9 @@
 
 *Makes the theorem clean to state or prove.* MSC 57R95 (Realizing cycles by submanifolds), 53D45. arXiv math.GT, math.SG. Level 4: research.
 
-**Definition.** A pseudocycle is a smooth map from an oriented manifold whose limit set is covered by images of manifolds two dimensions smaller. The limit set is what the closure adds to the image, and evaluation maps on simple J-curves are pseudocycles.
+**Definition.** A pseudocycle is a smooth map f from an oriented manifold, with image of compact closure, whose limit set has codimension at least two. The limit set consists of the limits of f(xₙ) for sequences xₙ that leave every compact set. Codimension two means that smooth maps from manifolds at least two dimensions smaller cover it.
 
-**Problem.** Equivalence classes of pseudocycles in a smooth manifold X correspond one-to-one to integral homology classes of X (Zinger). So Gromov–Witten invariants defined by pseudocycles are integral homology classes.
+**Problem.** Pseudocycles in a smooth manifold X, up to pseudocycle bordism, correspond one-to-one to the integral homology classes of X (Zinger). So Gromov–Witten invariants defined by pseudocycles are integral homology classes.
 
 **How the definition helps.** A generic pseudocycle of complementary dimension misses a codimension-two limit set, so intersection numbers are well defined (our own). Zinger's theorem identifies these numbers with integral homology, so no triangulation of moduli spaces is needed (our own). A limit set of codimension one would make the counts depend on choices (our own).
 
