@@ -1773,6 +1773,38 @@
 
 **Sources:** none listed.
 
+### Semisimple classes of matrices are fixed by the characteristic polynomial
+
+**Remember:** A diagonal matrix with its entries in any order.
+
+*Rules out counterexamples. Confidence: medium.* MSC 15A20 (Diagonalization, Jordan forms), 15A18, 20E45. arXiv math.RA, math.RT. Level 2: later undergraduate.
+
+**Definition.** An invertible complex matrix is semisimple when it is diagonalizable. A semisimple conjugacy class in GL<sub>n</sub>(ℂ) is the set of all PAP⁻¹ for one semisimple matrix A. Each such class contains a diagonal matrix, unique up to the order of its diagonal entries, and repeated entries are allowed.
+
+**Problem.** Two diagonalizable complex matrices are conjugate exactly when they have the same characteristic polynomial. So the semisimple conjugacy classes in GL<sub>n</sub>(ℂ) match the unordered lists of n nonzero complex numbers.
+
+**How the definition helps.** A diagonalizable matrix is conjugate to the diagonal matrix of its eigenvalues, and the characteristic polynomial records these eigenvalues with multiplicity (our own). A permutation matrix reorders the diagonal entries. Without semisimplicity the statement fails: the size-two Jordan block with eigenvalue 3 and diag(3, 3) both have characteristic polynomial (x − 3)<sup>2</sup>, but they are not conjugate (our own).
+
+**Wikipedia:** [Diagonalizable matrix](https://en.wikipedia.org/wiki/Diagonalizable_matrix). It says: “changing the order of the eigenvectors in P just changes the order of the eigenvalues in the diagonalized form of A”
+
+**Sources:** none listed.
+
+### Semisimplifying one matrix keeps its semisimple part
+
+**Remember:** Keep the diagonal blocks and erase everything above them.
+
+*True by definition. Confidence: medium.* MSC 15A20 (Diagonalization, Jordan forms), 16D60. arXiv math.RT, math.RA. Level 2: later undergraduate.
+
+**Definition.** Take a finite-dimensional representation V and a longest possible chain of invariant subspaces. The semisimplification of V is the direct sum of the successive quotients, which are simple, so they have no invariant subspace of their own. In a basis that follows the chain, every matrix is block upper triangular, and the semisimplification keeps the diagonal blocks and sets the blocks above them to zero.
+
+**Problem.** Let A be an invertible complex matrix, and let the integers act on ℂⁿ by n ↦ Aⁿ. The semisimplification of this representation is n ↦ A<sub>s</sub>ⁿ, where A<sub>s</sub> is the semisimple part of A in its Jordan–Chevalley decomposition A = A<sub>s</sub> + A<sub>n</sub>. So the size-two Jordan block with eigenvalue 3 becomes diag(3, 3), and the representation is semisimple exactly when A is diagonalizable.
+
+**How the definition helps.** Choose a basis in which A is upper triangular. The spans of the first k basis vectors form a longest chain of invariant subspaces, and A acts on the kth quotient line by the kth diagonal entry (our own). So the semisimplification is the diagonal matrix of the eigenvalues of A, and any triangular form gives it, with no need for the Jordan normal form (our own). The matrix A<sub>s</sub> is diagonalizable with the same eigenvalues, so it is conjugate to that diagonal matrix (our own). The work is the Jordan–Hölder theorem, which makes the result independent of the chain.
+
+**Wikipedia:** [Semisimple representation](https://en.wikipedia.org/wiki/Semisimple_representation), [Jordan–Chevalley decomposition](https://en.wikipedia.org/wiki/Jordan%E2%80%93Chevalley_decomposition). It says: “is a semisimple representation called an associated semisimple representation, which, up to an isomorphism, is uniquely determined by V”
+
+**Sources:** none listed.
+
 ### A common invariant flag triangularizes commuting matrices together
 
 **Remember:** One nested chain of subspaces, each preserved by every matrix.
@@ -2077,6 +2109,38 @@
 
 - [George T. Gilbert, Positive Definite Matrices and Sylvester’s Criterion (1991)](https://doi.org/10.1080/00029890.1991.11995702)
 
+### Commuting with A is a linear condition, so centralizers in GLₙ(ℂ) are connected
+
+**Remember:** Solve a linear equation, then remove the matrices with determinant zero.
+
+*True by definition. Confidence: medium.* MSC 15A27 (Commutativity of matrices), 20G20. arXiv math.RA, math.GR. Level 2: later undergraduate.
+
+**Definition.** The centralizer of a square matrix A is the group of invertible matrices g with gA = Ag. The same set is the set of g with gAg⁻¹ = A, the changes of basis that leave A as it is. For A = diag(1, 1, −1), a matrix in the centralizer may mix the first two coordinates, and it must preserve the third coordinate line and the plane of the first two.
+
+**Problem.** For every complex n by n matrix A, the centralizer of A in GLₙ(ℂ) is connected. For A = diag(1, 1, −1) it is the block group GL₂(ℂ) × GL₁(ℂ), because a matrix that commutes with A maps each eigenspace of A to itself.
+
+**How the definition helps.** Written as gA = Ag, the condition is linear in g, so the matrices that commute with A form a complex vector space V, and the centralizer is the part of V where the determinant is not zero (our own). The determinant is a polynomial on V that is not zero at the identity, so a complex line through two points of the centralizer meets its zeros in finitely many points, and a plane with finitely many points removed is connected (our own). The description by conjugation gives a closed subgroup but no reason for connectedness, and in PGL₂(ℂ) the centralizer of the class of diag(1, −1) has two components (our own). The same linear equation gives the block form: if Av = λv, then A(gv) = g(Av) = λ(gv).
+
+**Wikipedia:** [Commuting matrices](https://en.wikipedia.org/wiki/Commuting_matrices). It says: “Commuting matrices preserve each other's eigenspaces.”
+
+**Sources:** none listed.
+
+### The trace of a commutator is zero, so no finite matrices satisfy DX − XD = I
+
+**Remember:** Take the trace of both sides: zero on the left, n on the right.
+
+*True by definition.* MSC 15A27 (Commutativity of matrices), 16S32. arXiv math.RA, math-ph. Level 2: later undergraduate.
+
+**Definition.** The commutator of two operators A and B is \[A, B\] = AB − BA, the difference between applying them in the two orders. On polynomials, let X be multiplication by x and D differentiation; then D(Xf) − X(Df) = f, so DX − XD = I. In the polynomial model of Fock space, X is the creation operator, which raises the degree, and D is the annihilation operator, which lowers it.
+
+**Problem.** Over a field of characteristic zero, no pair of n × n matrices with n ≥ 1 satisfies DX − XD = I. So the relation needs an infinite-dimensional space, such as the polynomials.
+
+**How the definition helps.** The trace of AB equals the trace of BA, so every commutator of matrices has trace zero. The identity matrix has trace n, which is not zero in characteristic zero. The work is the rule tr(AB) = tr(BA), which is one line with matrix entries (our own). Another proof shows that X would move each eigenvalue of DX by one, and it is longer (our own). In characteristic p the trace of the p × p identity is zero, and p × p solutions exist.
+
+**Wikipedia:** [Weyl algebra](https://en.wikipedia.org/wiki/Weyl_algebra). It says: “Since the trace of a commutator is zero, and the trace of the identity is the dimension of the representation, the representation must be zero dimensional.”
+
+**Sources:** none listed.
+
 ### Compression makes eigenvalue interlacing a restriction of subspaces
 
 **Remember:** A compression tests the same form on fewer subspaces.
@@ -2313,6 +2377,22 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Sergei Winitzki, Linear Algebra via Exterior Products, version 1.3 (2020), §1.7.3](https://raw.githubusercontent.com/winitzki/linear-algebra-book/master/linalg.pdf)
+
+### Acting on quadratic expressions makes the symmetric square a map from GL₂ to GL₃ with kernel ±I
+
+**Remember:** Substitute into x², xy and y².
+
+*True by definition. Confidence: medium.* MSC 15A69 (Multilinear algebra, tensor calculus), 20G05. arXiv math.RT, math.RA. Level 2: later undergraduate.
+
+**Definition.** Let V be a two-dimensional complex space with basis x, y. Its symmetric square Sym²V is the three-dimensional space of quadratic expressions, with basis x², xy, y². A 2 × 2 matrix A acts on it by vw ↦ (Av)(Aw), that is, by substitution. If A has eigenvalues α and β, its symmetric square has eigenvalues α², αβ, β².
+
+**Problem.** The symmetric square is a group homomorphism from GL₂(ℂ) to GL₃(ℂ). Its kernel is {I, −I}, and the determinant of the symmetric square of A is det(A)³.
+
+**How the definition helps.** Substituting by B and then by A is substituting by AB, so the map is a homomorphism (our own). The determinant is the product of the eigenvalues, α² · αβ · β² = (αβ)³ (our own). If the symmetric square of A is the identity, then α² = αβ = β² = 1, so α = β = ±1 (our own). A matrix with α = β = ±1 that is not I or −I sends x to ±x and y to ±(y + x) in a suitable basis. Then y² goes to y² + 2xy + x², so the matrix is not in the kernel (our own). The work is to check that the action on products is well defined.
+
+**Wikipedia:** [Symmetric algebra](https://en.wikipedia.org/wiki/Symmetric_algebra). It says: “(The second symmetric power S²(V) is sometimes called the symmetric square of V).”
+
+**Sources:** none listed.
 
 ### Bilinearity lets tensor products distribute over direct sums
 
@@ -2721,6 +2801,22 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Sergei Winitzki, Linear Algebra via Exterior Products, version 1.3 (2020), §5.5.2](https://raw.githubusercontent.com/winitzki/linear-algebra-book/master/linalg.pdf)
+
+### The exterior square of a 3 × 3 matrix is its cofactor matrix
+
+**Remember:** A pair of directions in space is the same as the one direction left over.
+
+*True by definition.* MSC 15A75 (Exterior algebra, Grassmann algebras), 15A15, 20G05. arXiv math.RA, math.RT. Level 2: later undergraduate.
+
+**Definition.** The exterior square Λ²V of a vector space V is spanned by symbols v ∧ w that are linear in each entry and satisfy v ∧ w = −w ∧ v. A matrix A acts on it by v ∧ w ↦ Av ∧ Aw. If A has eigenvalues α, β, γ, counted with multiplicity, then its exterior square has eigenvalues αβ, αγ, βγ.
+
+**Problem.** For an invertible 3 × 3 matrix A, the matrix of the exterior square of A in the basis e₂ ∧ e₃, e₃ ∧ e₁, e₁ ∧ e₂ is det(A) times the inverse transpose of A. This is the matrix of cofactors of A.
+
+**How the definition helps.** The wedge of a pair with a third vector lies in the top exterior power, which is a line where A acts by det(A). So (Av ∧ Aw) ∧ Au = det(A) (v ∧ w ∧ u) (our own). This pairing identifies Λ²V with the dual space of V, and the identity says that A on Λ²V is det(A) times the dual action, which is the inverse transpose (our own). The eigenvalues agree: αβ = αβγ · (1/γ) (our own). The work is that the top exterior power is a line and that the pairing is perfect.
+
+**Wikipedia:** [Adjugate matrix](https://en.wikipedia.org/wiki/Adjugate_matrix). It says: “Abstractly, ∧ⁿV is isomorphic to R, and under any such isomorphism the exterior product is a perfect pairing.”
+
+**Sources:** none listed.
 
 ### The last nonzero exterior power detects rank
 

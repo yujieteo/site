@@ -907,6 +907,22 @@
 
 **Sources:** none listed.
 
+### Acting by the inverse transpose makes the dual character the complex conjugate
+
+**Remember:** Transpose to act on functionals, and invert to keep the order of products.
+
+*True by definition.* MSC 20C15 (Ordinary representations and characters), 15A04. arXiv math.RT. Level 2: later undergraduate.
+
+**Definition.** Let a group G act on a finite-dimensional space V by matrices ρ(g). The dual representation is the action on linear functionals given by (gφ)(v) = φ(g⁻¹v). In the dual basis its matrices are the inverse transposes of the ρ(g). An eigenvalue α of ρ(g) becomes 1/α.
+
+**Problem.** For a complex representation of a finite group, the character of the dual representation is the complex conjugate of the character of the representation.
+
+**How the definition helps.** The transpose alone reverses products, and the inverse reverses them again, so the inverse transpose is a homomorphism (our own). Each ρ(g) has finite order, so it is diagonalizable and its eigenvalues α are roots of unity (our own). The dual has eigenvalues 1/α, and 1/α is the conjugate of α on the unit circle (our own). Summing gives the conjugate trace. The same definition keeps the pairing φ(v) invariant, since (gφ)(gv) = φ(v) (our own).
+
+**Wikipedia:** [Dual representation](https://en.wikipedia.org/wiki/Dual_representation). It says: “ρ\*(g) is the transpose of ρ(g⁻¹), that is, ρ\*(g) = ρ(g⁻¹)ᵀ for all g ∈ G.”
+
+**Sources:** none listed.
+
 ### Algebraic closure removes nonscalar maps from Schur’s lemma
 
 **Remember:** An eigenvalue gives Schur’s lemma its scalar.
@@ -922,6 +938,24 @@
 **nLab:** [Schur's lemma](https://ncatlab.org/nlab/show/Schur%27s+lemma). It says: “are multiples c · id of the identity operator.”
 
 **Sources:** none listed.
+
+### An invertible intertwining operator is a change of basis, so characters agree
+
+**Remember:** Slide S past the group action.
+
+*True by definition.* MSC 20C15 (Ordinary representations and characters), 15A04. arXiv math.RT, math.GR. Level 2: later undergraduate.
+
+**Definition.** Let ρ and π be representations of a group G on vector spaces V and W. An intertwining operator from ρ to π is a linear map S from V to W that respects the two actions: Sρ(g) = π(g)S for every g in G. The representations are isomorphic if some intertwining operator is invertible. The character of a finite-dimensional representation sends g to the trace of ρ(g).
+
+**Problem.** Isomorphic finite-dimensional representations have the same character.
+
+**How the definition helps.** If S is invertible, the defining equation reads π(g) = Sρ(g)S<sup>−1</sup> (our own). So π(g) and ρ(g) are the same linear map in two bases, and the trace does not change under a change of basis. The work is the identity tr(AB) = tr(BA). The converse is the harder theorem: over a field of characteristic 0, two representations of a finite group with the same character are isomorphic.
+
+**Wikipedia:** [Character theory](https://en.wikipedia.org/wiki/Character_theory), [Equivariant map](https://en.wikipedia.org/wiki/Equivariant_map). It says: “Isomorphic representations have the same characters.”
+
+**Sources:**
+
+- [J.-P. Serre, Linear Representations of Finite Groups, Graduate Texts in Mathematics 42, Springer (1977)](https://doi.org/10.1007/978-1-4684-9458-7)
 
 ### Averaging rank-one maps gives matrix coefficient orthogonality
 
@@ -954,6 +988,24 @@
 **Wikipedia:** [Representation theory of finite groups](https://en.wikipedia.org/wiki/Representation_theory_of_finite_groups). It says: “Since the trace of the projection is the sum of all eigenvalues”
 
 **Sources:** none listed.
+
+### Central elements act by scalars, so irreducible representations of abelian groups are lines
+
+**Remember:** The centre can only scale.
+
+*True by definition.* MSC 20C15 (Ordinary representations and characters), 20C05. arXiv math.RT, math.GR. Level 2: later undergraduate.
+
+**Definition.** Let π be an irreducible finite-dimensional complex representation of a group G. Each element z of the centre of G commutes with every group element, so by Schur's lemma π(z) is a scalar multiple of the identity. The central character of π sends z to this scalar, and it is a homomorphism from the centre to the nonzero complex numbers. For GL<sub>n</sub>, the central elements are the scalar matrices zI.
+
+**Problem.** Every irreducible finite-dimensional complex representation of an abelian group has dimension 1.
+
+**How the definition helps.** In an abelian group every element is central, so every element acts by a scalar (our own). Then every subspace is preserved, and an irreducible representation has dimension 1 (our own). The usual proof instead finds a common eigenvector of the commuting matrices π(g) (our own). The work in both proofs is the existence of an eigenvalue, so it needs the complex numbers. Over the real numbers, rotation of the plane by a quarter turn gives an irreducible representation of dimension 2 of the cyclic group of order 4. The irreducible admissible representations of the Langlands programme also have central characters, by a version of Schur's lemma for them (our own).
+
+**Wikipedia:** [Schur's lemma](https://en.wikipedia.org/wiki/Schur%27s_lemma). It says: “any element of the center of a group must act as a scalar operator (a scalar multiple of the identity) on M”
+
+**Sources:**
+
+- [J.-P. Serre, Linear Representations of Finite Groups, Graduate Texts in Mathematics 42, Springer (1977)](https://doi.org/10.1007/978-1-4684-9458-7)
 
 ### Character averages project onto each irreducible type
 
@@ -1192,6 +1244,22 @@
 **How the definition helps.** With this definition, transitivity is the associativity of tensor products (our own). Inducing in two steps gives k\[K\] ⊗ (k\[G\] ⊗ W), and associativity regroups it as (k\[K\] ⊗ k\[G\]) ⊗ W (our own). Multiplication identifies k\[K\] ⊗ k\[G\], taken over k\[G\], with k\[K\], which gives the direct induction (our own).
 
 **Wikipedia:** [Representation theory of finite groups](https://en.wikipedia.org/wiki/Representation_theory_of_finite_groups). It says: “Transitivity of induction. Let W be a representation of H and let H ≤ G ≤ K be an ascending series of groups.”
+
+**Sources:** none listed.
+
+### Tensoring with a one-dimensional representation keeps a representation irreducible
+
+**Remember:** A scalar factor does not change which subspaces are preserved.
+
+*True by definition.* MSC 20C15 (Ordinary representations and characters), 15A69. arXiv math.RT. Level 2: later undergraduate.
+
+**Definition.** Let a group G act on spaces V and W by matrices A(g) and B(g). The tensor product representation is the action on V ⊗ W in which g sends v ⊗ w to A(g)v ⊗ B(g)w. If Av = αv and Bw = βw, then A ⊗ B sends v ⊗ w to αβ(v ⊗ w).
+
+**Problem.** Let V be an irreducible representation of a group G, and let L be a one-dimensional representation on which g acts by the scalar ψ(g). Then V ⊗ L is irreducible.
+
+**How the definition helps.** Choose a nonzero w in L. Then v ↦ v ⊗ w identifies V with V ⊗ L, and g acts on the right side by the matrix ψ(g)A(g) (our own). Multiplying a matrix by a nonzero scalar does not change which subspaces it preserves, so the invariant subspaces of V ⊗ L are those of V (our own). The proof with characters needs a finite group and the orthogonality relations, while this one works for every group and every field (our own).
+
+**Wikipedia:** [Tensor product of representations](https://en.wikipedia.org/wiki/Tensor_product_of_representations). It says: “with the linear action of G uniquely determined by the condition that g · (v₁ ⊗ v₂) = (g · v₁) ⊗ (g · v₂)”
 
 **Sources:** none listed.
 
@@ -1952,6 +2020,70 @@
 
 - [H. S. M. Coxeter, Discrete Groups Generated by Reflections, 1934](https://sites.math.washington.edu/~billey/classes/reflection.groups/references/Coxeter.1934.pdf)
 
+### Matrices acting on column vectors make the standard representation irreducible
+
+**Remember:** Any nonzero column can be moved to any other by an invertible matrix.
+
+*True by definition. Confidence: medium.* MSC 20G05 (Representation theory for linear algebraic groups), 15A04. arXiv math.RT. Level 2: later undergraduate.
+
+**Definition.** The standard representation of GLₙ over a field F is the action of invertible n × n matrices on column vectors in Fⁿ by matrix multiplication. For GL₃, a 3 × 3 matrix acts on a three-dimensional space. Each matrix group inside GLₙ gets a standard representation by restriction.
+
+**Problem.** The standard representation of GLₙ(F) is irreducible: the only subspaces of Fⁿ that every invertible matrix maps into themselves are zero and Fⁿ.
+
+**How the definition helps.** An invariant subspace that contains a nonzero vector v contains Av for every invertible A (our own). Extend v to a basis and any other nonzero vector w to a basis. The matrix that maps the first basis to the second is invertible and sends v to w, so the subspace is all of Fⁿ (our own). The quoted page states the fact for classical groups through highest weights, where it needs more theory.
+
+**Wikipedia:** [Fundamental representation](https://en.wikipedia.org/wiki/Fundamental_representation). It says: “For example, the defining module of a classical Lie group is a fundamental representation.”
+
+**Sources:** none listed.
+
+### Defining SL<sub>n</sub> as the kernel of the determinant makes it normal
+
+**Remember:** Determinant one is the kernel of the determinant.
+
+*True by definition.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 15A15. arXiv math.GR, math.RA. Level 2: later undergraduate.
+
+**Definition.** For a field F, SL<sub>n</sub>(F) is the group of n × n matrices over F with determinant 1. It is the kernel of the determinant, a group homomorphism from GL<sub>n</sub>(F) onto the nonzero elements of F. Over the real numbers, \|det A\| is the factor by which A scales volume and the sign of det A says whether A keeps orientation, so SL<sub>n</sub>(ℝ) consists of the matrices that preserve oriented volume.
+
+**Problem.** SL<sub>n</sub>(F) is a normal subgroup of GL<sub>n</sub>(F), and the quotient GL<sub>n</sub>(F)/SL<sub>n</sub>(F) is isomorphic to the multiplicative group of nonzero elements of F.
+
+**How the definition helps.** The kernel of a group homomorphism is always a normal subgroup. The determinant is onto, because diag(a, 1, …, 1) has determinant a, so the first isomorphism theorem gives the quotient (our own). A direct check from the equation det A = 1 would compute det(BAB<sup>−1</sup>) by hand (our own). The work is the product rule det(AB) = det(A) det(B).
+
+**Wikipedia:** [Special linear group](https://en.wikipedia.org/wiki/Special_linear_group). It says: “This is a normal subgroup of the general linear group, since it is the kernel of the determinant”
+
+**Sources:** none listed.
+
+### For 2 × 2 matrices the symplectic equation is det A = 1
+
+**Remember:** In the plane, keeping the alternating form means keeping area.
+
+*True by definition.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 15A63, 51A50. arXiv math.GR, math.RA. Level 2: later undergraduate.
+
+**Definition.** An alternating form ω on a vector space is a bilinear form with ω(v, v) = 0 for every v. It is nondegenerate if only v = 0 pairs to zero with every vector. Write ω(v, w) = vᵀJw. The symplectic group Sp<sub>2n</sub>(F) consists of the 2n × 2n matrices that preserve a nondegenerate alternating form on F<sup>2n</sup>, and the equation is AᵀJA = J. In dimension 2 one takes J with rows (0, 1) and (−1, 0).
+
+**Problem.** For every field F, Sp<sub>2</sub>(F) = SL<sub>2</sub>(F). A 2 × 2 matrix preserves the alternating form exactly when its determinant is 1.
+
+**How the definition helps.** For a 2 × 2 matrix A, a direct product of three matrices gives AᵀJA = det(A) J (our own). So the equation AᵀJA = J holds exactly when det A = 1. The reason is that ω(v, w) is the determinant of the matrix with columns v and w, and the determinant is multiplicative (our own). In dimension 2n &gt; 2 the symplectic group is strictly smaller than SL<sub>2n</sub>(F).
+
+**Wikipedia:** [Symplectic group](https://en.wikipedia.org/wiki/Symplectic_group). It says: “the symplectic condition on a matrix is satisfied if and only if the determinant is one”
+
+**Sources:** none listed.
+
+### Reading invertible matrices as bases counts GL<sub>n</sub> over a finite field
+
+**Remember:** An invertible matrix is a basis written in columns.
+
+*True by definition.* MSC 20G40 (Linear algebraic groups over finite fields), 15A04. arXiv math.GR, math.RA. Level 2: later undergraduate.
+
+**Definition.** For a field F, GL<sub>n</sub>(F) is the group of invertible n × n matrices with entries in F. These are the possible changes of basis of F<sup>n</sup>. A matrix is invertible exactly when its columns form a basis, so the elements of GL<sub>n</sub>(F) match the ordered bases of F<sup>n</sup> one to one.
+
+**Problem.** Over a finite field with q elements, GL<sub>n</sub> has exactly (q<sup>n</sup> − 1)(q<sup>n</sup> − q)(q<sup>n</sup> − q<sup>2</sup>)⋯(q<sup>n</sup> − q<sup>n−1</sup>) elements.
+
+**How the definition helps.** Counting matrices becomes counting ordered bases, one column at a time. The first column is any nonzero vector, which gives q<sup>n</sup> − 1 choices. Column k + 1 is any vector outside the span of the first k columns, and that span has q<sup>k</sup> vectors. The definition by a nonzero determinant gives no direct count (our own). The work is the fact that a square matrix is invertible exactly when its columns are linearly independent.
+
+**Wikipedia:** [General linear group](https://en.wikipedia.org/wiki/General_linear_group). It says: “This can be shown by counting the possible columns of the matrix: the first column can be anything but the zero vector”
+
+**Sources:** none listed.
+
 ### A full period lattice makes the wallpaper point group finite
 
 **Remember:** A linear part keeps lengths and keeps the lattice.
@@ -2272,6 +2404,22 @@
 **Sources:**
 
 - [L. Solomon, The Burnside algebra of a finite group, 1967](https://doi.org/10.1016/S0021-9800(67)80064-4)
+
+### Irreducible pieces of a representation do not depend on the chain that finds them
+
+**Remember:** The atoms are fixed even when the way to split is not.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)), 16D60. arXiv math.RT, math.RA. Level 3: graduate.
+
+**Definition.** A representation of a group is a vector space with a linear action of the group. It is irreducible if it is not zero and the only subspaces preserved by every group element are zero and the whole space. For infinite-dimensional representations, such as those of the Langlands programme, one asks this only of closed preserved subspaces. A composition series of a representation V is a chain of preserved subspaces from zero up to V in which each quotient of one subspace by the one before it is irreducible.
+
+**Problem.** Every finite-dimensional representation has a composition series. Any two composition series have the same length and the same irreducible quotients up to isomorphism and order, counted with multiplicity. This is the Jordan–Hölder theorem.
+
+**How the definition helps.** The definition gives the pieces that the theorem counts. A nonzero preserved subspace of least dimension is irreducible, and induction on the dimension builds the chain (our own). Uniqueness is proved by comparing two chains through their intersections (our own). The condition that an irreducible representation is not zero is needed, or zero quotients could be added to any chain (our own). The theorem does not need the representation to be a direct sum of irreducible ones. The invertible upper triangular 2 × 2 matrices acting on the plane preserve the line of e<sub>1</sub>, with a quotient line and no preserved complement (our own).
+
+**Wikipedia:** [Composition series](https://en.wikipedia.org/wiki/Composition_series), [Irreducible representation](https://en.wikipedia.org/wiki/Irreducible_representation). It says: “the isomorphism classes of simple pieces (although, perhaps, not their location in the composition series in question) and their multiplicities are uniquely determined”
+
+**Sources:** none listed.
 
 ### Mackey functors defined on spans have the double coset formula built in
 
@@ -4351,6 +4499,24 @@
 
 - [G. Bell and A. Dranishnikov, Asymptotic dimension, Topology and its Applications 155 (2008) 1265–1296](https://doi.org/10.1016/j.topol.2008.02.011)
 
+### Shears fix a vector, so irreducible representations ignore the unipotent radical
+
+**Remember:** A normal group of shears acts trivially on anything irreducible.
+
+*True by definition. Confidence: medium.* MSC 20G05 (Representation theory for linear algebraic groups), 20G15. arXiv math.RT, math.GR. Level 3: graduate.
+
+**Definition.** Over an algebraically closed field, a matrix is unipotent if all its eigenvalues equal 1. The unipotent radical of a linear algebraic group is its largest connected normal subgroup that consists of unipotent elements. For a group of block upper triangular matrices it is the part with identity diagonal blocks. For 2 × 2 upper triangular matrices it consists of the shear matrices sending (x, y) to (x + by, y).
+
+**Problem.** Let P be a group of invertible block upper triangular matrices and U its unipotent radical. In every irreducible finite-dimensional algebraic representation of P, every element of U acts as the identity. So the irreducible representations of P are those of the block diagonal quotient P/U.
+
+**How the definition helps.** The definition asks for a normal group of unipotent elements, and both words are used (our own). A group of unipotent operators on a nonzero finite-dimensional space has a nonzero fixed vector, so the space of vectors fixed by U is not zero. Because U is normal in P, that space is preserved by P (our own). An irreducible representation has no invariant subspace between zero and the whole space, so U fixes every vector (our own). With only the matrix picture of identity diagonal blocks, one would have to analyse the action entry by entry (our own). The work is the fixed vector theorem, and the fact that an algebraic representation sends unipotent elements to unipotent operators.
+
+**Wikipedia:** [Unipotent](https://en.wikipedia.org/wiki/Unipotent). It says: “if it acts linearly on a finite-dimensional vector space then it has a non-zero fixed vector”
+
+**Sources:**
+
+- [E. R. Kolchin, Algebraic matric groups and the Picard–Vessiot theory of homogeneous linear ordinary differential equations, Ann. of Math. 49 (1948)](https://doi.org/10.2307/1969111)
+
 ### Defining Borel subgroups by complete quotients makes conjugacy short
 
 **Remember:** A fixed coset puts one Borel subgroup inside a conjugate of the other.
@@ -4440,6 +4606,98 @@
 **Wikipedia:** [Langlands dual group](https://en.wikipedia.org/wiki/Langlands_dual_group). It says: “If G has trivial center then ᴸG is simply connected, and if G is simply connected then ᴸG has trivial center.”
 
 **Sources:** none listed.
+
+### Swapping roots and coroots turns Sp₂ₙ into SO₂ₙ₊₁
+
+**Remember:** Swap the two lists of integer vectors, and read off the new group.
+
+*True by definition.* MSC 20G07 (Structure theory for linear algebraic groups), 11F70. arXiv math.RT, math.NT. Level 3: graduate.
+
+**Definition.** For a split connected reductive group G, choose a maximal torus T, such as the diagonal matrices in GLₙ. The root datum of G is the lattice of characters of T and the lattice of cocharacters, paired with each other, with the roots in the first lattice and the coroots in the second. The Langlands dual group Ĝ is the complex reductive group whose root datum has the two lattices swapped and the roots swapped with the coroots. In the split case, Langlands parameters take values in Ĝ.
+
+**Problem.** The Langlands dual group of GLₙ is GLₙ(ℂ), so GLₙ is its own dual. The Langlands dual group of Sp₂ₙ is SO₂ₙ₊₁(ℂ).
+
+**How the definition helps.** With this definition the theorem is a comparison of two lists of integer vectors. For GLₙ the roots and the coroots are both the vectors e<sub>i</sub> − e<sub>j</sub>, so the swap changes nothing (our own). For Sp₂ₙ the roots are ±e<sub>i</sub> ± e<sub>j</sub> and ±2e<sub>i</sub>, and the coroots are ±e<sub>i</sub> ± e<sub>j</sub> and ±e<sub>i</sub>, while for SO₂ₙ₊₁ the two lists are the other way round (our own). The Tannakian definition, as the symmetry group of a category of sheaves, needs the geometric Satake theorem for the same answer (our own). Here the work is in the theorems that a root datum determines its group and that every root datum comes from a group.
+
+**Wikipedia:** [Langlands dual group](https://en.wikipedia.org/wiki/Langlands_dual_group). It says: “components of type Bₙ are changed to components of type Cₙ and vice versa”
+
+**Sources:**
+
+- [A. Borel, Automorphic L-functions, in Automorphic Forms, Representations and L-Functions, Proc. Sympos. Pure Math. 33, Part 2 (1979), 27–61](https://doi.org/10.1090/pspum/033.2/546608)
+
+### Maximal connected solvable subgroups of GL<sub>n</sub> are the stabilizers of full flags
+
+**Remember:** Solvable and connected means triangular in some basis.
+
+*Makes the theorem clean to state or prove.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 14M15. arXiv math.GR, math.AG. Level 3: graduate.
+
+**Definition.** A Borel subgroup of a linear algebraic group is a maximal subgroup among those that are closed, connected and solvable. For GL<sub>n</sub> the model is the group of invertible upper triangular matrices. These matrices preserve the standard full flag: the line spanned by e<sub>1</sub>, the plane spanned by e<sub>1</sub> and e<sub>2</sub>, and each larger coordinate subspace in turn.
+
+**Problem.** Over an algebraically closed field, the Borel subgroups of GL<sub>n</sub> are exactly the stabilizers of full flags. Each one is the group of upper triangular matrices in some basis, so all are conjugate.
+
+**How the definition helps.** The Lie–Kolchin theorem says that a connected solvable subgroup of GL<sub>n</sub> preserves some full flag. So a Borel subgroup lies inside the stabilizer of a flag. That stabilizer is connected and solvable, so by maximality the Borel subgroup equals it (our own). Conversely, a connected solvable group that contains the upper triangular group preserves some full flag, and the upper triangular group preserves only the standard one, so the larger group is upper triangular too (our own). The work is the Lie–Kolchin theorem, which finds a common eigenvector and uses induction on the dimension.
+
+**Wikipedia:** [Lie–Kolchin theorem](https://en.wikipedia.org/wiki/Lie%E2%80%93Kolchin_theorem), [Borel subgroup](https://en.wikipedia.org/wiki/Borel_subgroup). It says: “the image group ρ(G) is conjugate in GL(n,K) (where n = dim V) to a subgroup of the group T of upper triangular matrices, the standard Borel subgroup of GL(n,K)”
+
+**Sources:**
+
+- [E. R. Kolchin, Algebraic matric groups and the Picard–Vessiot theory of homogeneous linear ordinary differential equations, Ann. of Math. 49 (1948)](https://doi.org/10.2307/1969111)
+- [A. Borel, Linear Algebraic Groups, 2nd edition, Graduate Texts in Mathematics 126, Springer (1991)](https://doi.org/10.1007/978-1-4612-0941-6)
+
+### Parabolic subgroups as flag stabilizers give GL<sub>n</sub> exactly 2<sup>n−1</sup> classes
+
+**Remember:** Choose which of the n − 1 steps of the flag to keep.
+
+*True by definition. Confidence: medium.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 14M15. arXiv math.GR, math.AG. Level 3: graduate.
+
+**Definition.** A parabolic subgroup of a connected reductive group G over a field k is a closed subgroup P, defined over k, for which the quotient G/P is a projective variety. For GL<sub>n</sub> these are the stabilizers of flags, which are chains of subspaces of increasing dimension. In a suitable basis such a stabilizer is a group of invertible block upper triangular matrices. For example, the invertible 3 × 3 matrices that preserve the plane spanned by e<sub>1</sub> and e<sub>2</sub> form a parabolic subgroup, with blocks of sizes 2 and 1.
+
+**Problem.** Over any field, each parabolic subgroup of GL<sub>n</sub> is conjugate to exactly one group of block upper triangular matrices. So GL<sub>n</sub> has exactly 2<sup>n−1</sup> conjugacy classes of parabolic subgroups, counting the upper triangular group and GL<sub>n</sub> itself.
+
+**How the definition helps.** With the flag definition, the count is a count of flags up to change of basis (our own). A change of basis carries any flag to a flag of coordinate subspaces with the same dimensions. So the only invariant is the set of dimensions that occur, a subset of {1, …, n − 1}, and there are 2<sup>n−1</sup> such subsets (our own). Equivalently, the block sizes are an ordered list of positive integers with sum n. The definition by projective quotients gives no direct count (our own). The work is the theorem that the subgroups with projective quotient are exactly the flag stabilizers.
+
+**Wikipedia:** [Reductive group](https://en.wikipedia.org/wiki/Reductive_group). It says: “the parabolic subgroups of GL(n) that contain the Borel subgroup B above are the groups of invertible matrices with zero entries below a given set of squares along the diagonal”
+
+**Sources:**
+
+- [A. Borel and J. Tits, Groupes réductifs, Publ. Math. IHÉS 27 (1965)](https://doi.org/10.1007/BF02684375)
+- [A. Borel, Linear Algebraic Groups, 2nd edition, Graduate Texts in Mathematics 126, Springer (1991)](https://doi.org/10.1007/978-1-4612-0941-6)
+
+### The block diagonal part splits a block triangular group as a semidirect product
+
+**Remember:** Block triangular equals block diagonal times identity blocks.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 20G05. arXiv math.GR, math.RT. Level 3: graduate.
+
+**Definition.** Let P be a parabolic subgroup and U its unipotent radical, the largest connected normal subgroup whose elements have all eigenvalues equal to 1. A Levi subgroup of P is a closed subgroup L such that every element of P is a product ℓu in exactly one way, with ℓ in L and u in U. For block upper triangular matrices, the block diagonal part is a Levi subgroup. For blocks of sizes 2 and 1, its matrices consist of an invertible 2 × 2 block and a nonzero scalar. A Levi subgroup is not unique: its conjugates by elements of U are Levi subgroups too.
+
+**Problem.** Over any field, the group P of invertible block upper triangular matrices is the semidirect product of its block diagonal subgroup L and its subgroup U with identity diagonal blocks. So P/U is isomorphic to L, a product of smaller general linear groups.
+
+**How the definition helps.** The definition asks for a unique factorization, and for matrices it is one line (our own). Let ℓ be the block diagonal part of p. Then ℓ<sup>−1</sup>p has identity diagonal blocks, so p = ℓu with u in U, and ℓ is determined by p (our own). The map that sends p to its diagonal blocks is a group homomorphism with kernel U, so U is normal (our own). U is the unipotent radical, because the quotient L has no nontrivial connected normal unipotent subgroup (our own). For parabolic subgroups of every reductive group, a Levi subgroup exists in every characteristic, and this splitting is what parabolic induction uses.
+
+**Wikipedia:** [Levi decomposition](https://en.wikipedia.org/wiki/Levi_decomposition). It says: “Levi decomposition of parabolic subgroups of a reductive group is needed to construct a large family of the so-called parabolically induced representations”
+
+**Sources:**
+
+- [A. Borel and J. Tits, Groupes réductifs, Publ. Math. IHÉS 27 (1965)](https://doi.org/10.1007/BF02684375)
+
+### Tori as diagonal groups make all maximal tori of GL<sub>n</sub> conjugate
+
+**Remember:** Every maximal torus is the diagonal group of some basis.
+
+*Makes the theorem clean to state or prove.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 20G20. arXiv math.GR, math.AG. Level 3: graduate.
+
+**Definition.** A torus is an algebraic group that becomes isomorphic to a product of copies of the group of nonzero scalars after the field is extended to its algebraic closure. A maximal torus of a linear algebraic group G is a torus in G that no larger torus in G contains. For GL<sub>n</sub> the model is the group of invertible diagonal matrices in one basis, where each coordinate direction scales independently. Over ℝ there are other maximal tori, such as the nonzero complex numbers acting on ℂ = ℝ<sup>2</sup> inside GL<sub>2</sub>(ℝ).
+
+**Problem.** Over an algebraically closed field, any two maximal tori of a linear algebraic group are conjugate. In GL<sub>n</sub>, every maximal torus is the group of all diagonal matrices in some basis, so every maximal torus has dimension n.
+
+**How the definition helps.** The definition turns the theorem for GL<sub>n</sub> into a statement about eigenvectors (our own). A torus in GL<sub>n</sub> is a commuting family of diagonalizable matrices, so it has a common basis of eigenvectors. In that basis the torus lies inside the diagonal group, and a maximal one must equal it. A change of basis is a conjugation, so all maximal tori are conjugate. The work for GL<sub>n</sub> is the fact that the elements of a torus are diagonalizable (our own). For a general group the proof needs the Borel fixed point theorem (our own).
+
+**Wikipedia:** [Linear algebraic group](https://en.wikipedia.org/wiki/Linear_algebraic_group). It says: “any two maximal tori in a group G over an algebraically closed field k are conjugate by some element of G(k).”
+
+**Sources:**
+
+- [A. Borel, Linear Algebraic Groups, 2nd edition, Graduate Texts in Mathematics 126, Springer (1991)](https://doi.org/10.1007/978-1-4612-0941-6)
 
 ### Lattices turn the Cartan decomposition of GLₙ into elementary divisors
 

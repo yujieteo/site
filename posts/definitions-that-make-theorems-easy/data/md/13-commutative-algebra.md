@@ -1424,6 +1424,22 @@
 
 **Sources:** none listed.
 
+### The Weyl group of GL<sub>n</sub> says that invariant polynomials are symmetric in the eigenvalues
+
+**Remember:** A conjugation that keeps the diagonal can only shuffle it.
+
+*Makes the theorem clean to state or prove.* MSC 13A50 (Actions of groups on commutative rings; invariant theory), 20G05, 20G20. arXiv math.RT, math.GR. Level 3: graduate.
+
+**Definition.** Let T be a maximal torus of a group G and N the group of elements g with gTg<sup>−1</sup> = T. The Weyl group is the quotient N/T. For GL<sub>n</sub> with T the diagonal matrices, N consists of the matrices with exactly one nonzero entry in each row and each column. So N/T is the group S<sub>n</sub> of permutations of the n coordinate directions, and it acts on a diagonal matrix by reordering its entries.
+
+**Problem.** Restriction to the diagonal matrices is an isomorphism from the polynomial functions on n × n complex matrices that are invariant under conjugation to the symmetric polynomials in n variables. This is the Chevalley restriction theorem for GL<sub>n</sub>.
+
+**How the definition helps.** The Weyl group names the exact symmetry that remains on the diagonal. Conjugation by a permutation matrix reorders the diagonal entries, so the restriction of an invariant polynomial is symmetric (our own). Restriction is injective because the diagonalizable matrices are dense and each is conjugate to a diagonal matrix (our own). It is surjective because the coefficients of the characteristic polynomial restrict to the elementary symmetric polynomials, which generate all symmetric polynomials (our own). This is why a set of Satake parameters has no order (our own).
+
+**Wikipedia:** [Chevalley restriction theorem](https://en.wikipedia.org/wiki/Chevalley_restriction_theorem). It says: “the Weyl group can be identified with the symmetric group acting on diagonal matrices by permutations”
+
+**Sources:** none listed.
+
 ### Finite algebra generation forces finite field extensions
 
 **Remember:** Polynomials in finitely many elements, with no division, reach everything.

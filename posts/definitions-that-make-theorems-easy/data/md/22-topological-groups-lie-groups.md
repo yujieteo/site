@@ -14,6 +14,38 @@
 
 **Sources:** none listed.
 
+### Conjugation preserves the identity component, so the components form a group
+
+**Remember:** Shrink each connected piece to a point, and the points still multiply.
+
+*True by definition.* MSC 22A05 (Structure of general topological groups), 22E15. arXiv math.GR. Level 2: later undergraduate.
+
+**Definition.** The identity component G⁰ of a topological group G is the connected component that contains the identity. The component group is the quotient G/G⁰. Its elements are the connected components of G, each collapsed to one point. For the real orthogonal group O(n) with n ≥ 1, the identity component is SO(n), and the two components are the matrices of determinant +1 and the matrices of determinant −1.
+
+**Problem.** The identity component of a topological group is a closed normal subgroup, so the connected components form a group. For O(n) with n ≥ 1 this group has two elements, and the determinant identifies it with {+1, −1}.
+
+**How the definition helps.** Because G⁰ is defined by connectedness, normality is immediate. Conjugation by any g is a continuous map that fixes the identity, so it maps G⁰ onto a connected set that contains the identity, which lies in G⁰. The same argument with multiplication and inversion shows that G⁰ is a subgroup, and each coset gG⁰ is the component of g, since multiplication by g is a homeomorphism (our own). A proof that starts from equations for G⁰, such as determinant +1 for O(n), must check normality case by case (our own). For O(n) the determinant is continuous with values ±1, so there are at least two components, and the work is the proof that SO(n) is connected (our own).
+
+**Wikipedia:** [Identity component](https://en.wikipedia.org/wiki/Identity_component). It says: “The quotient group G/G⁰ is called the group of components or component group of G.”
+
+**Sources:** none listed.
+
+### The equation AᵀA = I makes the orthogonal group compact
+
+**Remember:** Orthonormal columns cannot run off to infinity.
+
+*True by definition.* MSC 22C05 (Compact groups), 15B10, 20G20. arXiv math.GR, math.RA. Level 2: later undergraduate.
+
+**Definition.** The orthogonal group of a nondegenerate quadratic form consists of the invertible matrices that preserve the form. For the Euclidean form x<sub>1</sub><sup>2</sup> + ⋯ + x<sub>n</sub><sup>2</sup> on ℝ<sup>n</sup>, the condition is AᵀA = I, and the group is written O(n). The equation says that the columns of A are orthonormal.
+
+**Problem.** The orthogonal group O(n) of the Euclidean form is compact. The orthogonal group of an indefinite real form, such as x<sup>2</sup> − y<sup>2</sup>, is not compact.
+
+**How the definition helps.** The equation AᵀA = I gives both halves of the proof (our own). It is a system of polynomial equations in the entries, so O(n) is closed in the space of n × n real matrices. It makes every column a unit vector, so every entry lies between −1 and 1 and O(n) is bounded. The Heine–Borel theorem then gives compactness. For x<sup>2</sup> − y<sup>2</sup>, the matrices with rows (cosh t, sinh t) and (sinh t, cosh t) preserve the form and are unbounded (our own).
+
+**Wikipedia:** [Orthogonal group](https://en.wikipedia.org/wiki/Orthogonal_group). It says: “The groups O(n) and SO(n) are real compact Lie groups of dimension n(n − 1) / 2.”
+
+**Sources:** none listed.
+
 ### An invariant inner product makes complete reducibility immediate
 
 **Remember:** An invariant subspace has an invariant orthogonal complement.
@@ -778,6 +810,22 @@
 
 **Sources:** none listed.
 
+### The orbital integral of the integer-matrix function counts lattices
+
+**Remember:** Count the bases in which the matrix and its inverse have integer entries.
+
+*True by definition. Confidence: medium.* MSC 22E35 (Analysis on p-adic Lie groups), 11F72, 22E50. arXiv math.RT, math.NT. Level 3: graduate.
+
+**Definition.** Let G be a group of invertible matrices, A an element of G and G<sub>A</sub> the centralizer of A. The orbital integral of a test function f at A is the integral of f(g⁻¹Ag) over the cosets G<sub>A</sub>·g, with an invariant measure. The matrix g⁻¹Ag is the same linear map written in the basis formed by the columns of g, so the integral adds up f over the ways to write A in different bases. For a finite group it is the sum of f over the conjugates of A. It is an average in the strict sense only when the set of conjugates has finite measure.
+
+**Problem.** Let G = GLₙ(ℚₚ), give K = GLₙ(ℤₚ) measure 1, and let f be the characteristic function of K. Let A in G be diagonalizable over an algebraic closure of ℚₚ, with distinct eigenvalues. Then the orbital integral of f at A is a count of the lattices L in ℚₚⁿ with AL = L: one term for each orbit of G<sub>A</sub> on these lattices, equal to 1 divided by the measure of the subgroup of G<sub>A</sub> that fixes L.
+
+**How the definition helps.** The definition turns the integral into a count in one step. The matrix g⁻¹Ag lies in K exactly when A maps the lattice g·ℤₚⁿ onto itself, because g⁻¹Ag is A written in a basis of this lattice (our own). The cosets gK correspond to the lattices, so the integral becomes a sum over lattices (our own). For A = diag(a, b) with a, b and a − b units of ℤₚ, each such lattice is the sum of a lattice in each coordinate line, the invertible diagonal matrices carry any one of them to any other, and the orbital integral is 1 when the diagonal matrices in K have measure 1 (our own). The usual route writes g in coordinates, for example by the Iwasawa decomposition, and integrates, which is much longer (our own).
+
+**Wikipedia:** [Selberg trace formula](https://en.wikipedia.org/wiki/Selberg_trace_formula). It says: “The terms ∫<sub>Gᵞ∖G</sub> φ(x⁻¹γx) dx are orbital integrals.”
+
+**Sources:** none listed.
+
 ### Nonpositive curvature of G/K makes all maximal compact subgroups of a semisimple Lie group conjugate
 
 **Remember:** A compact subgroup fixes a point of G/K, and the point stabilizers are the conjugates of K.
@@ -795,6 +843,63 @@
 **Sources:**
 
 - [M. R. Bridson and A. Haefliger, Metric Spaces of Non-Positive Curvature, Grundlehren der mathematischen Wissenschaften 319, Springer, 1999](https://doi.org/10.1007/978-3-662-12494-9)
+
+### A commutative Hecke algebra gives an irreducible spherical representation one line of fixed vectors
+
+**Remember:** Commuting operators on a space with no invariant subspace act on a line.
+
+*True by definition.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F70, 43A90. arXiv math.RT, math.NT. Level 3: graduate.
+
+**Definition.** Let F be a p-adic field with integer ring O, G = GLₙ(F) and K = GLₙ(O). A spherical representation, also called unramified, is a smooth representation of G that contains a nonzero vector v with kv = v for every k in K. Smooth means that each vector is fixed by some open subgroup.
+
+**Problem.** In an irreducible spherical representation of GLₙ(F), the K-fixed vectors form a line.
+
+**How the definition helps.** The K-fixed vectors are a module over the spherical Hecke algebra, and for an irreducible representation this module has no proper submodule except zero (our own). The spherical Hecke algebra is commutative. The module has countable dimension, so by Schur's lemma each operator of the algebra acts on it by a scalar. Then every line is a submodule and the module is one line (our own). The work is the commutativity, which follows from the Satake isomorphism or from Gelfand's transpose argument (our own). Without irreducibility the statement fails, since a direct sum of two such representations has a plane of fixed vectors (our own).
+
+**Wikipedia:** [Gelfand pair](https://en.wikipedia.org/wiki/Gelfand_pair). It says: “For any continuous locally convex irreducible representation π of G, the space π<sup>K</sup> of K-invariant vectors in π is no more than one-dimensional.”
+
+**Sources:**
+
+- [Martin H. Weissman, Representations of p-adic groups for the modularity seminar, lecture notes (8 January 2010), Section 5 (the case GL₂)](https://math.stanford.edu/~conrad/modseminar/pdf/L09.pdf)
+- [P. Cartier, Representations of p-adic groups: a survey, Proc. Sympos. Pure Math. 33, part 1 (1979) 111–155](https://doi.org/10.1090/pspum/033.1/546593)
+
+### The Iwasawa decomposition leaves one line of spherical vectors in an unramified principal series
+
+**Remember:** A function fixed by K is known everywhere once you know it at the identity.
+
+*True by definition. Confidence: medium.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F70. arXiv math.RT, math.NT. Level 3: graduate.
+
+**Definition.** Let a group G act linearly on a space V, and let K be a chosen compact subgroup. A spherical vector is a vector v with kv = v for every k in K. In the Langlands setting, G = GLₙ(F) for a p-adic field F with integer ring O, and K = GLₙ(O).
+
+**Problem.** Let B be the upper triangular subgroup of GLₙ(F), and let χ be a character of B that is trivial on B ∩ K and on the matrices with 1s on the diagonal. Let G act by right translation on the locally constant functions f with f(bg) = χ(b)f(g) for all b in B. Then the spherical vectors of this representation form a line.
+
+**How the definition helps.** A spherical vector here is a function with f(bk) = χ(b)f(1), because kv = v means f(gk) = f(g) (our own). The Iwasawa decomposition says that every g is a product bk, so f(1) determines f (our own). The formula is consistent because χ is trivial on B ∩ K, so the line is not zero (our own). The work is the Iwasawa decomposition, which is column reduction over O (our own).
+
+**Wikipedia:** [Iwasawa decomposition](https://en.wikipedia.org/wiki/Iwasawa_decomposition). It says: “the group GLₙ(F) can be written as a product of the subgroup of upper-triangular matrices and the (maximal compact) subgroup GLₙ(O<sub>F</sub>)”
+
+**Sources:**
+
+- [Daniel Bump, Automorphic Forms and Representations, Cambridge University Press (1997)](https://doi.org/10.1017/CBO9780511609572)
+- [P. Cartier, Representations of p-adic groups: a survey, Proc. Sympos. Pure Math. 33, part 1 (1979) 111–155](https://doi.org/10.1090/pspum/033.1/546593)
+
+### The spherical Hecke algebra labels each unramified representation by a list of scalars
+
+**Remember:** Average over K on both sides, and the operators land on the fixed vectors.
+
+*True by definition. Confidence: medium.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F70, 20G05. arXiv math.RT, math.NT. Level 3: graduate.
+
+**Definition.** Let G = GLₙ(F) for a p-adic field F with integer ring O, and K = GLₙ(O). The spherical Hecke algebra H(G, K) consists of the compactly supported functions on G that are invariant under K on both sides, with convolution as product. A function f acts on any smooth representation by v ↦ ∫ f(g) gv dg, and this operator sends every vector to a K-fixed vector. So the owner's operators on K-fixed vectors are the action of this one algebra, which is the same for all representations.
+
+**Problem.** Two irreducible unramified representations of GLₙ(F) are isomorphic exactly when every element of the spherical Hecke algebra acts by the same scalar on their lines of K-fixed vectors.
+
+**How the definition helps.** Sending a representation to its K-fixed vectors is a bijection from irreducible representations with a nonzero K-fixed vector to simple modules over H(G, K), up to isomorphism. The algebra is commutative, so a simple module is a line, and a line is known by its scalars (our own). The work is the bijection, and the Satake isomorphism, which gives the commutativity. For GL₂ the scalars amount to an unordered pair of nonzero complex numbers.
+
+**Wikipedia:** [Hecke algebra of a pair](https://en.wikipedia.org/wiki/Hecke_algebra_of_a_pair). It says: “can be endowed with a structure of an associative algebra under the operation of convolution”
+
+**Sources:**
+
+- [Martin H. Weissman, Representations of p-adic groups for the modularity seminar, lecture notes (8 January 2010), Section 5 (the case GL₂)](https://math.stanford.edu/~conrad/modseminar/pdf/L09.pdf)
+- [Ichirō Satake, Theory of spherical functions on reductive algebraic groups over p-adic fields, Publ. Math. IHÉS 18 (1963) 5–69](https://doi.org/10.1007/BF02684781)
 
 ### Brackets give coadjoint symplectic forms
 
@@ -1143,6 +1248,44 @@
 - [Jean-Luc Brylinski, Differentiable Cohomology of Gauge Groups (2000), arXiv:math/0011069](https://arxiv.org/abs/math/0011069)
 - [Christopher Schommer-Pries, Central extensions of smooth 2-groups and a finite-dimensional string 2-group, Geom. Topol. 15 (2011), arXiv:0911.2483](https://arxiv.org/abs/0911.2483)
 
+### L-packets pair the two discrete series of SL₂(ℝ) of each weight
+
+**Remember:** Put together the representations that one parameter cannot tell apart.
+
+*Makes the theorem clean to state or prove.* MSC 22E45 (Representations of Lie and linear algebraic groups over real fields: analytic methods), 22E50, 11F70. arXiv math.RT, math.NT. Level 4: research.
+
+**Definition.** An L-packet is the set of irreducible representations of a reductive group over a local field that have the same Langlands parameter. Each member of a packet is itself a representation. The elementary analogy is a set of matrices that share one invariant, such as the characteristic polynomial: the invariant does not tell the members apart. This is only an analogy. For GLₙ every packet has one member.
+
+**Problem.** Langlands proved that the irreducible admissible representations of a real reductive group fall into finite L-packets, one for each parameter. For SL₂(ℝ) and each integer k ≥ 2, the holomorphic and the antiholomorphic discrete series representations of weight k form one L-packet with two members.
+
+**How the definition helps.** The statement needs the packet, because the parameter cannot separate the two representations. Conjugation by the matrix diag(1, −1), which has determinant −1 and so is not in SL₂(ℝ), swaps the two (our own). They are the two halves of one irreducible representation of the larger group of real 2 by 2 matrices with determinant ±1, and so they get the same parameter (our own). The centralizer of this parameter in the dual group PGL₂(ℂ) has two components, which matches the two members (our own). The work is the Langlands classification for real groups.
+
+**Wikipedia:** [L-packet](https://en.wikipedia.org/wiki/L-packet). It says: “the discrete series representations of SL₂(R) are grouped into L-packets with two elements”
+
+**Sources:**
+
+- [R. P. Langlands, On the classification of irreducible representations of real algebraic groups, in Representation Theory and Harmonic Analysis on Semisimple Lie Groups, Math. Surveys Monogr. 31 (1989), 101–170](https://doi.org/10.1090/surv/031/03)
+- [J.-P. Labesse and R. P. Langlands, L-indistinguishability for SL(2), Canad. J. Math. 31 (1979), 726–785](https://doi.org/10.4153/CJM-1979-070-3)
+
+### Vogan packets of unitary groups use all 2<sup>n</sup> characters of the component group
+
+**Remember:** Collect the packets of all the related forms, and every label gets used once.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 22E45 (Representations of Lie and linear algebraic groups over real fields: analytic methods), 22E50, 11F70. arXiv math.RT, math.NT. Level 4: research.
+
+**Definition.** A Vogan packet of a parameter is the union of its L-packets over a family of related forms of the group, called pure inner forms. For the real unitary groups in n variables, these forms are the groups U(p, q) with p + q = n, the matrices that preserve a Hermitian form with p plus signs and q minus signs. The members of a Vogan packet are labelled by the irreducible representations of a finite group: the component group of the centralizer of the parameter in the dual group.
+
+**Problem.** Fix a discrete series parameter of the real unitary groups in n variables. Its centralizer in the dual group GLₙ(ℂ) is the group of diagonal matrices with entries ±1, which has 2<sup>n</sup> elements. The L-packet of U(p, q) has n!/(p!·q!) discrete series representations, so the Vogan packet has 2<sup>n</sup> members, and they correspond one to one to the 2<sup>n</sup> characters of the centralizer.
+
+**How the definition helps.** For one group the labels do not fit: U(p, q) has only n!/(p!·q!) representations in its packet, and there are 2<sup>n</sup> labels (our own). The binomial coefficients for p from 0 to n add up to 2<sup>n</sup>, so the union over all the forms can use each label exactly once (our own). Here U(p, q) and U(q, p) count as two forms (our own). The count for each group is Harish-Chandra's count of discrete series, and the matching with characters comes from the work of Langlands, Shelstad and Vogan on real groups (our own). The quoted paper constructs the packets on each inner form in a more general case, for discrete parameters of disconnected real groups.
+
+**Paper or page:** [On the refined local Langlands conjecture for discrete L-parameters of inner forms of quasi-split disconnected real reductive groups](https://arxiv.org/abs/2605.06922). It says: “we construct for each discrete L-parameter for G a corresponding L-packet of irreducible discrete series representations on each inner forms”
+
+**Sources:**
+
+- [T. Kaletha and P. Mezo, On the refined local Langlands conjecture for discrete L-parameters of inner forms of quasi-split disconnected real reductive groups, arXiv:2605.06922 (2026)](https://arxiv.org/abs/2605.06922)
+- [D. A. Vogan, The local Langlands conjecture, in Representation Theory of Groups and Algebras, Contemp. Math. 145 (1993), 305–379](https://doi.org/10.1090/conm/145/1216197)
+
 ### A distribution defines characters when operators have no trace
 
 **Remember:** Average the operators before taking their trace.
@@ -1161,6 +1304,43 @@
 
 - [Harish-Chandra, Representations of Semisimple Lie Groups. III. Characters, in Collected Papers, Springer (1984) 370–373](https://doi.org/10.1007/978-1-4899-7407-5_23)
 - [Harish-Chandra, Invariant Eigendistributions on a Semisimple Lie Group, in Collected Papers, Springer (1984) 1457–1508](https://doi.org/10.1007/978-1-4899-7407-5_63)
+
+### A prescribed character on unipotent matrices leaves at most one Whittaker functional
+
+**Remember:** It reads off the first Fourier coefficient, and there is only one way to do it.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F70. arXiv math.RT, math.NT. Level 4: research.
+
+**Definition.** Let F be a local field, U the group of upper triangular unipotent matrices in GL<sub>n</sub>(F), and ψ a nontrivial character of the additive group of F. Define a character χ of U by χ(u) = ψ(u<sub>12</sub> + u<sub>23</sub> + ⋯ + u<sub>n−1,n</sub>), using the entries just above the diagonal. A Whittaker functional on a representation π of GL<sub>n</sub>(F) is a linear functional L with L(π(u)v) = χ(u)L(v) for every u in U and every vector v; in short, L(uv) = ψ(u)L(v). Over ℝ or ℂ, L is defined on the smooth vectors and must be continuous. For a modular form the model is the functional that extracts the first Fourier coefficient.
+
+**Problem.** For an irreducible unitary representation of GL<sub>n</sub>(F), the space of Whittaker functionals has dimension at most 1. So the representation has at most one Whittaker model, a copy of itself inside the functions W on GL<sub>n</sub>(F) with W(ug) = χ(u)W(g).
+
+**How the definition helps.** The definition makes the question a count of linear functionals with a transformation rule, like a count of eigenvectors for one eigenvalue (our own). The functions g ↦ L(π(g)v) give the Whittaker model, so one functional gives one model (our own). For a p-adic field, Gelfand and Kazhdan proved the bound for every irreducible admissible representation, with the transpose along the other diagonal, which preserves U and χ (our own). Shalika proved it for irreducible unitary representations over every local field, including ℝ and ℂ (our own). The character must be nontrivial on every entry above the diagonal: for an irreducible principal series of GL<sub>2</sub> over a p-adic field, the functionals fixed by U form a space of dimension 2 (our own).
+
+**Wikipedia:** [Whittaker model](https://en.wikipedia.org/wiki/Whittaker_model). It says: “the space of Whittaker functionals has dimension at most equal to one”
+
+**Sources:**
+
+- [I. M. Gelfand and D. A. Kazhdan, On the representation of the group GL(n, K) where K is a local field, Funct. Anal. Appl. 6 (1972)](https://doi.org/10.1007/BF01077652)
+- [J. A. Shalika, The multiplicity one theorem for GL<sub>n</sub>, Ann. of Math. 100 (1974)](https://doi.org/10.2307/1971071)
+
+### Centralizers in the dual group name the second group of the fundamental lemma
+
+**Remember:** Choose a diagonal matrix in the dual group, and keep what commutes with it.
+
+*Makes the theorem clean to state or prove.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F72, 11F70. arXiv math.RT, math.NT. Level 4: research.
+
+**Definition.** Let G be a reductive group over a local field, with dual group Ĝ. Choose a semisimple element s of Ĝ, for example a diagonal matrix, and take the identity component of its centralizer. An endoscopic group H of G is a quasi-split group whose dual group is this identity component, with a matching action of the field symmetries. For s = diag(1, 1, −1) in GL₃(ℂ) the centralizer is the block group GL₂(ℂ) × GL₁(ℂ). When G is the unitary group U(3), whose dual group is GL₃(ℂ), this s gives the endoscopic group U(2) × U(1). In general H is not a subgroup of G.
+
+**Problem.** The fundamental lemma holds for an unramified group G over a p-adic field of large enough residue characteristic and an unramified endoscopic group H. At matching regular semisimple elements, a sum of orbital integrals on G of the characteristic function of the integer points, weighted by a character κ, equals a stable orbital integral on H of the characteristic function of its integer points, times an explicit transfer factor.
+
+**How the definition helps.** The lemma compares orbital integrals on two groups, and the definition is what names the second group, so the lemma cannot be stated without it. The element s also gives the weights: it defines the character κ on the conjugacy classes inside one stable conjugacy class (our own). The block form shows how a smaller group enters: the centralizer of diag(1, 1, −1) keeps all the diagonal matrices of GL₃ and loses the entries that mix the third coordinate with the first two (our own). For G = GL₃ itself, conjugacy and stable conjugacy agree, so this s gives nothing new (our own). The work is Ngô's proof for Lie algebras, with reductions by Waldspurger and others to reach the groups.
+
+**Wikipedia:** [Endoscopic group](https://en.wikipedia.org/wiki/Endoscopic_group), [Fundamental lemma (Langlands program)](https://en.wikipedia.org/wiki/Fundamental_lemma_%28Langlands_program%29). It says: “an endoscopic group H of G is a quasi-split group whose L-group is the connected component of the centralizer of a semisimple element of the L-group of G”
+
+**Sources:**
+
+- [Ngô Bảo Châu, Le lemme fondamental pour les algèbres de Lie, Publ. Math. Inst. Hautes Études Sci. 111 (2010), 1–169](https://doi.org/10.1007/s10240-010-0026-7)
 
 ### Normalized induction preserves smooth duals
 
@@ -1249,6 +1429,26 @@
 **Sources:**
 
 - [Ivan Mirković, Kari Vilonen, Geometric Langlands duality and representations of algebraic groups over commutative rings, Annals of Mathematics 166 (2007)](https://doi.org/10.4007/annals.2007.166.95)
+
+### Geometric Satake turns the cohomology of spaces of lattices into representations of the dual group
+
+**Remember:** Stack two modifications, and tensor two representations.
+
+*Makes the theorem clean to state or prove.* MSC 22E57 (Geometric Langlands program: representation-theoretic aspects), 14M15, 14D24. arXiv math.RT, math.AG. Level 4: research.
+
+**Definition.** Let Gr be the affine Grassmannian of a connected complex reductive group G, and let G(𝒪) be the group of points of G in power series. The Satake category consists of the G(𝒪)-equivariant perverse sheaves on Gr, and its product is convolution, which comes from doing one modification after another. The geometric Satake equivalence identifies this category, with convolution, with the finite-dimensional representations of the Langlands dual group, with tensor product, and the total cohomology of a sheaf becomes the vector space of the representation.
+
+**Problem.** The geometric Satake equivalence holds for every connected complex reductive group. For GLₙ, the lattices Λ with tΛ<sub>0</sub> ⊂ Λ ⊂ Λ<sub>0</sub> and Λ<sub>0</sub>/Λ of dimension one form a projective space of dimension n − 1, whose cohomology has dimension n. With the usual conventions, its shifted constant sheaf corresponds to the standard n-dimensional representation of the dual group GLₙ.
+
+**How the definition helps.** Without the equivalence, the cohomology of an orbit closure is only a graded vector space. With it, each such space is a representation, and the dimension count in the example becomes a check of the theorem (our own). The classical Satake isomorphism compares two algebras of functions, and this statement replaces functions by sheaves. The work is the proof of Mirković and Vilonen, which builds the dual group from the category.
+
+**Wikipedia:** [Satake isomorphism](https://en.wikipedia.org/wiki/Satake_isomorphism). It says: “The geometric Satake equivalence is a geometric version of the Satake isomorphism”
+
+**Paper or page:** [Geometric Langlands duality and representations of algebraic groups over commutative rings](https://arxiv.org/abs/math/0401222). It says: “we show that the category of representations of its Langlands dual is naturally equivalent to a certain category of perverse sheaves on the complex affine Grassmannian”
+
+**Sources:**
+
+- [I. Mirković, K. Vilonen, Geometric Langlands duality and representations of algebraic groups over commutative rings, Ann. of Math. 166 (2007)](https://arxiv.org/abs/math/0401222)
 
 ### Lattices make the minuscule Schubert variety of GLₙ an ordinary Grassmannian
 

@@ -1106,6 +1106,22 @@
 - [D. Quillen, On the formal group laws of unoriented and complex cobordism theory, Bulletin of the American Mathematical Society 75 (1969) 1293–1298](https://doi.org/10.1090/s0002-9904-1969-12401-8)
 - [E. H. Brown, F. P. Peterson, A spectrum whose ℤₚ cohomology is the algebra of reduced pth powers, Topology 5 (1966) 149–154](https://doi.org/10.1016/0040-9383(66)90015-2)
 
+### Defining local systems by transport makes them representations of the fundamental group
+
+**Remember:** Carry a vector around every loop and you have a representation.
+
+*True by definition.* MSC 55N25 (Homology with local coefficients, equivariant cohomology), 14F35. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** A local system on a space X is a locally constant sheaf of finite-dimensional vector spaces. On a space with a universal cover, it is the same as a vector space L<sub>x</sub> at each point x and an invertible linear map L<sub>x</sub> → L<sub>y</sub> for each path from x to y, called transport. Transport depends only on the path up to deformation with its endpoints fixed, and transport along two paths in a row is the composite of the two transports.
+
+**Problem.** Let X be path-connected with a universal cover, and let x be a point of X. Then local systems of vector spaces over a field k on X correspond, up to isomorphism, to finite-dimensional k-linear representations of the fundamental group π<sub>1</sub>(X, x).
+
+**How the definition helps.** A loop at x transports L<sub>x</sub> to itself, and by the two rules in the definition this gives a homomorphism from π<sub>1</sub>(X, x) to the invertible linear maps of L<sub>x</sub> (our own). Conversely, transport along any path from x identifies each L<sub>y</sub> with L<sub>x</sub>, so the representation fixes the local system (our own). The work is the theorem that locally constant sheaves are the same as these transport rules, which uses the universal cover.
+
+**Wikipedia:** [Local system](https://en.wikipedia.org/wiki/Local_system). It says: “A local system of k-vector spaces on X is equivalent to a k-linear representation of π₁(X,x).”
+
+**Sources:** none listed.
+
 ### Cohomology with supports in a closed set depends only near it
 
 **Remember:** Sections vanishing off Z glue with zero, so only near Z matters.

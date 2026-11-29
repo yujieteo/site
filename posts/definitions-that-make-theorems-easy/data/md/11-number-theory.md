@@ -2381,6 +2381,24 @@
 
 **Sources:** none listed.
 
+### A one-dimensional space of modular forms forces E<sub>4</sub><sup>2</sup> = E<sub>8</sub>
+
+**Remember:** Two vectors in a line are proportional, so compare one coordinate.
+
+*True by definition.* MSC 11F11 (Holomorphic modular forms of integral weight), 11F30. arXiv math.NT. Level 3: graduate.
+
+**Definition.** A modular form of weight k for SL<sub>2</sub>(ℤ) is a holomorphic function f on the upper half-plane with f((az+b)/(cz+d)) = (cz+d)<sup>k</sup> f(z) for every integer matrix with rows (a,b), (c,d) and determinant 1, and with f bounded as Im z → ∞. The sum of two such forms and any scalar multiple of one satisfy the same rule, so the forms of weight k make a complex vector space M<sub>k</sub>. The same holds for forms of one weight, level and character, but a product of forms of weights k and l lies in the different space M<sub>k+l</sub>.
+
+**Problem.** The Eisenstein series E<sub>4</sub> = 1 + 240∑σ<sub>3</sub>(n)q<sup>n</sup> and E<sub>8</sub> = 1 + 480∑σ<sub>7</sub>(n)q<sup>n</sup> satisfy E<sub>4</sub><sup>2</sup> = E<sub>8</sub>. Here σ<sub>j</sub>(n) is the sum of the jth powers of the divisors of n. So σ<sub>7</sub>(n) = σ<sub>3</sub>(n) + 120∑σ<sub>3</sub>(m)σ<sub>3</sub>(n−m), summed over 0 &lt; m &lt; n.
+
+**How the definition helps.** The space M<sub>8</sub> has dimension 1, and both E<sub>4</sub><sup>2</sup> and E<sub>8</sub> lie in it, so one is a scalar multiple of the other. Both have constant term 1, so the scalar is 1. Comparing the coefficients of q<sup>n</sup> gives the divisor sum identity (our own step). The work is the dimension formula for M<sub>k</sub>, which comes from counting the zeros of a modular form in a fundamental domain (our own). A direct proof from the divisor sums is much longer (our own).
+
+**Wikipedia:** [Eisenstein series](https://en.wikipedia.org/wiki/Eisenstein_series). It says: “Since the space of modular forms of weight 2k has dimension 1 for 2k=4,6,8,10,14, different products of Eisenstein series having those weights have to be equal up to a scalar multiple.”
+
+**Sources:**
+
+- [J.-P. Serre, A Course in Arithmetic, Graduate Texts in Mathematics 7, Springer, 1973](https://doi.org/10.1007/978-1-4684-9884-4)
+
 ### Bounding modular forms at the cusp makes each space finite-dimensional
 
 **Remember:** No poles at the cusp, so only finitely many forms fit.
@@ -2399,6 +2417,42 @@
 
 - [J.-P. Serre, A Course in Arithmetic, Graduate Texts in Mathematics 7, Springer, 1973](https://doi.org/10.1007/978-1-4684-9884-4)
 - [N. Koblitz, Introduction to Elliptic Curves and Modular Forms, 2nd ed., Springer, 1993](https://doi.org/10.1007/978-1-4612-0909-6)
+
+### Cusp forms are the kernel of the constant term, so one Eisenstein series completes them
+
+**Remember:** One linear equation cuts the dimension by one.
+
+*True by definition.* MSC 11F11 (Holomorphic modular forms of integral weight), 11F30. arXiv math.NT. Level 3: graduate.
+
+**Definition.** A cusp form is a modular form whose constant term vanishes at every cusp. A cusp is a point at infinity of the quotient of the upper half-plane by the group, and the form has one Fourier expansion at each cusp. Each constant term is a linear function of the form. So the cusp forms are the vectors that satisfy several linear equations, one for each cusp. For SL<sub>2</sub>(ℤ) there is one cusp and one equation, a<sub>0</sub> = 0.
+
+**Problem.** For even k ≥ 4, every modular form of weight k for SL<sub>2</sub>(ℤ) is in exactly one way a multiple of the Eisenstein series E<sub>k</sub> plus a cusp form. So M<sub>k</sub> = ℂE<sub>k</sub> ⊕ S<sub>k</sub>, and the space S<sub>k</sub> of cusp forms has dimension one less than M<sub>k</sub>.
+
+**How the definition helps.** The constant term a<sub>0</sub> is a linear map from M<sub>k</sub> to ℂ, and S<sub>k</sub> is its kernel by definition. The Eisenstein series E<sub>k</sub> has constant term 1, so the map is onto and the kernel has dimension one less (our own). The form f − a<sub>0</sub>(f)E<sub>k</sub> has constant term 0, which gives the splitting (our own). The work is to show that E<sub>k</sub> is a modular form, which needs the convergence of its defining sum for k ≥ 4. The Eisenstein series is also orthogonal to every cusp form for the Petersson inner product.
+
+**Wikipedia:** [Cusp form](https://en.wikipedia.org/wiki/Cusp_form). It says: “With respect to this inner product, there is an orthogonal decomposition M<sub>k</sub>(Γ) = E<sub>k</sub>(Γ) ⊕ S<sub>k</sub>(Γ)”
+
+**Sources:**
+
+- [J.-P. Serre, A Course in Arithmetic, Graduate Texts in Mathematics 7, Springer, 1973](https://doi.org/10.1007/978-1-4684-9884-4)
+
+### Diamond operators split the forms for Γ<sub>1</sub>(N) by Dirichlet character
+
+**Remember:** A finite abelian group of operators cuts the space into character pieces.
+
+*True by definition. Confidence: medium.* MSC 11F11 (Holomorphic modular forms of integral weight), 11F25, 20C15. arXiv math.NT, math.RT. Level 3: graduate.
+
+**Definition.** Let Γ<sub>0</sub>(N) be the matrices in SL<sub>2</sub>(ℤ) with rows (a,b), (c,δ) and c divisible by N, and Γ<sub>1</sub>(N) those that also have a and δ congruent to 1 modulo N. For a unit d modulo N, choose such a matrix γ in Γ<sub>0</sub>(N) with δ congruent to d. The diamond operator ⟨d⟩ sends a weight k form f for Γ<sub>1</sub>(N) to (cz+δ)<sup>−k</sup>f(γz). It is a symmetry of the space of forms for Γ<sub>1</sub>(N). A form has character χ if ⟨d⟩ acts on it by the scalar χ(d) for every d.
+
+**Problem.** The diamond operators satisfy ⟨d⟩⟨e⟩ = ⟨de⟩. The space of weight k modular forms for Γ<sub>1</sub>(N) is the direct sum, over the Dirichlet characters χ modulo N, of the subspaces of forms with character χ.
+
+**How the definition helps.** The diamond operators form a finite abelian group of linear maps, a copy of the action of the units modulo N. A complex representation of a finite abelian group is the direct sum of the subspaces on which the group acts through each of its characters (our own). The piece for χ is cut out by the average of χ(d)<sup>−1</sup>⟨d⟩ over the units d (our own). The work is to show that ⟨d⟩ does not depend on the chosen matrix. It holds because Γ<sub>1</sub>(N) is a normal subgroup of Γ<sub>0</sub>(N) and the quotient is the group of units modulo N (our own).
+
+**Wikipedia:** [Diamond operator](https://en.wikipedia.org/wiki/Diamond_operator). It says: “The diamond operators form an abelian group and commute with the Hecke operators.”
+
+**Sources:**
+
+- [F. Diamond and J. Shurman, A First Course in Modular Forms, Graduate Texts in Mathematics 228, Springer, 2005](https://doi.org/10.1007/978-0-387-27226-9)
 
 ### Lattice homogeneity gives Eisenstein series their modular transformation law
 
@@ -2433,6 +2487,42 @@
 **Sources:**
 
 - [A. O. L. Atkin and J. Lehner, Hecke operators on Γ₀(m), Math. Ann. 185 (1970) 134–160](https://doi.org/10.1007/BF01359701)
+
+### Scaling the local matrices by χ(p) explains the level and character of a twisted form
+
+**Remember:** Multiply every matrix by one scalar, and the determinant picks up its square.
+
+*Makes the theorem clean to state or prove.* MSC 11F11 (Holomorphic modular forms of integral weight), 11F66, 11F30. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let χ be a character of a group G, that is, a homomorphism to the nonzero complex numbers. The twist of a representation ρ by χ sends g to χ(g)ρ(g). For a modular form f with coefficients a(n) and a Dirichlet character χ, the twist is the series with coefficients χ(n)a(n). At a prime p that divides neither the level of f nor the modulus of χ, twisting changes the local matrix Aₚ to χ(p)Aₚ.
+
+**Problem.** Let f be a modular form of weight k, level M and character ψ, and let χ be a primitive Dirichlet character modulo N. Then the twist of f by χ is a modular form of weight k, level MN² and character ψχ². It is a cusp form if f is.
+
+**How the definition helps.** For an eigenform, the matrix χ(p)Aₚ has trace χ(p)a(p), the new coefficient, and determinant χ(p)² det(Aₚ) = (ψχ²)(p)pᵏ⁻¹ (our own). So the matrix picture predicts the new character ψχ² and the new local factor 1/det(I − χ(p)p⁻ˢAₚ) (our own). The proof that the twist is modular writes it as a sum of translates of f weighted by a Gauss sum, and this is where N² enters (our own).
+
+**Wikipedia:** [Dirichlet character](https://en.wikipedia.org/wiki/Dirichlet_character). It says: “Then f<sub>χ₁</sub>(z) ∈ M<sub>k</sub>(MN², χχ₁²).”
+
+**Sources:**
+
+- [Neal Koblitz, Introduction to Elliptic Curves and Modular Forms, 2nd edition, Graduate Texts in Mathematics 97, Springer (1993), Chapter III](https://doi.org/10.1007/978-1-4612-0909-6)
+
+### The nebentypus must match the parity of the weight, so only half the characters occur
+
+**Remember:** Test the transformation rule on minus the identity.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11F11 (Holomorphic modular forms of integral weight), 11F06. arXiv math.NT. Level 3: graduate.
+
+**Definition.** A Dirichlet character modulo N is a map χ from the units modulo N to the nonzero complex numbers with χ(de) = χ(d)χ(e). So it is a one-dimensional representation. A modular form of level N, weight k and nebentypus χ is a holomorphic function f on the upper half-plane, holomorphic at the cusps, with f((az+b)/(cz+d)) = χ(d)(cz+d)<sup>k</sup> f(z) for every matrix in SL<sub>2</sub>(ℤ) with rows (a,b), (c,d) and c divisible by N. The nebentypus is the character that lists the scalars by which the diamond operators act on f.
+
+**Problem.** A nonzero modular form of weight k and nebentypus χ exists only if χ(−1) = (−1)<sup>k</sup>. So the forms of weight k for Γ<sub>1</sub>(N) are the direct sum of the spaces with nebentypus χ over the characters with χ(−1) = (−1)<sup>k</sup>, and for N &gt; 2 these are half of the φ(N) characters modulo N.
+
+**How the definition helps.** The matrix −I has c = 0 and d = −1, and it fixes every point z. The transformation rule for −I therefore reads f(z) = χ(−1)(−1)<sup>k</sup> f(z), so f = 0 unless χ(−1)(−1)<sup>k</sup> = 1 (our own). With the diamond operators, the same fact says that ⟨−1⟩ acts on every weight k form for Γ<sub>1</sub>(N) by (−1)<sup>k</sup>, so the splitting by characters uses only these χ (our own). For N &gt; 2 the unit −1 is not 1, so some character takes the value −1 there, and the characters with χ(−1) = 1 are exactly half (our own). The parity rule needs nothing beyond the definition; the work is the splitting by the diamond operators.
+
+**Wikipedia:** [Modular form](https://en.wikipedia.org/wiki/Modular_form). It says: “The function ε(a,b,c,d) is called the nebentypus of the modular form.”
+
+**Sources:**
+
+- [F. Diamond and J. Shurman, A First Course in Modular Forms, Graduate Texts in Mathematics 228, Springer, 2005](https://doi.org/10.1007/978-0-387-27226-9)
 
 ### Vanishing at the cusps makes the Petersson inner product finite
 
@@ -2501,6 +2591,61 @@
 
 **Sources:** none listed.
 
+### A one-dimensional space makes Δ a common eigenvector, so Ramanujan's τ is multiplicative
+
+**Remember:** In a line, every nonzero vector is an eigenvector of every operator.
+
+*True by definition.* MSC 11F25 (Hecke-Petersson operators, differential operators (one variable)), 11F30, 15A18. arXiv math.NT. Level 3: graduate.
+
+**Definition.** A Hecke eigenform is a nonzero modular form f that is an eigenvector of every Hecke operator at once: T₂f = a₂f, T₃f = a₃f, and so on. The vector f is the same in every equation, but each operator may scale it by a different number. At a level N &gt; 1 the definition asks this of the Hecke operators that act on the space, and some authors ask it only of T<sub>n</sub> with n prime to N.
+
+**Problem.** The discriminant form Δ = q∏(1−q<sup>n</sup>)<sup>24</sup> = ∑τ(n)q<sup>n</sup> is a Hecke eigenform with T<sub>n</sub>Δ = τ(n)Δ. So τ(mn) = τ(m)τ(n) when m and n have no common factor, and τ(p<sup>r+1</sup>) = τ(p)τ(p<sup>r</sup>) − p<sup>11</sup>τ(p<sup>r−1</sup>) for every prime p and r ≥ 1. Ramanujan conjectured both rules and Mordell proved them.
+
+**How the definition helps.** The cusp forms of weight 12 for SL<sub>2</sub>(ℤ) form a space of dimension 1, spanned by Δ. Each Hecke operator maps this space to itself, so it multiplies Δ by a scalar. The coefficient of q in T<sub>n</sub>Δ is τ(n), so the scalar is τ(n) (our own step). The rules for τ are then the rules T<sub>mn</sub> = T<sub>m</sub> T<sub>n</sub> for coprime m and n and T(p<sup>r+1</sup>) = T(p)T(p<sup>r</sup>) − p<sup>11</sup>T(p<sup>r−1</sup>) for the operators, where T(n) is written for T<sub>n</sub> (our own). Ramanujan had only the product formula for Δ and could not prove the rules from it (our own). The work is the dimension count and these operator rules.
+
+**Wikipedia:** [Cusp form](https://en.wikipedia.org/wiki/Cusp_form). It says: “that accounts for the action of Hecke operators on the space being by scalar multiplication (Mordell's proof of Ramanujan's identities)”
+
+**Sources:**
+
+- [E. Hecke, Über Modulfunktionen und die Dirichletschen Reihen mit Eulerscher Produktentwicklung. I, Math. Ann. 114 (1937)](https://doi.org/10.1007/BF01594160)
+
+### Eigenvalue maps show that conjugating the coefficients of an eigenform gives an eigenform
+
+**Remember:** An eigenvector turns each operator into a number, and sums and products go along.
+
+*True by definition. Confidence: medium.* MSC 11F25 (Hecke-Petersson operators, differential operators (one variable)), 11F30, 11F11. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let f be a Hecke eigenform. Each element T of the Hecke algebra has Tf = λ(T)f for one number λ(T). If Tf = λf and Sf = μf, then (T + S)f = (λ + μ)f and TSf = λμf. So λ is a homomorphism of algebras from the Hecke algebra to ℂ. It is also called the system of Hecke eigenvalues of f. It is not a Hecke character in the usual sense, which is a character of the idele class group of a number field.
+
+**Problem.** Let f = ∑ a<sub>n</sub> q<sup>n</sup> be a normalized Hecke eigenform among the cusp forms of weight k for SL<sub>2</sub>(ℤ), and let σ be a field automorphism of ℂ. Then ∑σ(a<sub>n</sub>)q<sup>n</sup> is also a normalized Hecke eigenform of weight k for SL<sub>2</sub>(ℤ).
+
+**How the definition helps.** Let R be the ring of integer combinations of products of Hecke operators. The map λ of f restricts to a ring homomorphism from R to ℂ, and σ composed with λ is again one. Every ring homomorphism from R to ℂ is the map λ of some normalized eigenform g (our own). The nth coefficient of g is then its T<sub>n</sub> eigenvalue σ(a<sub>n</sub>), so g is the conjugate series (our own). The work is in that middle step: R preserves the forms with integer coefficients, so R spans the Hecke algebra with no new linear relations, and the Hecke algebra is a product of copies of ℂ (our own).
+
+**Wikipedia:** [Eigenform](https://en.wikipedia.org/wiki/Eigenform). It says: “an eigenform is a modular form which is a simultaneous eigenvector for all Hecke operators that act on the space.”
+
+**Sources:**
+
+- [F. Diamond and J. Shurman, A First Course in Modular Forms, Graduate Texts in Mathematics 228, Springer, 2005](https://doi.org/10.1007/978-0-387-27226-9)
+
+### Hecke eigenvalues are roots of an integer matrix, so they are algebraic integers
+
+**Remember:** An eigenvalue of an integer matrix is an algebraic integer.
+
+*True by definition. Confidence: medium.* MSC 11F25 (Hecke-Petersson operators, differential operators (one variable)), 15A18, 11F30. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let T be a Hecke operator and f a nonzero modular form with Tf = λf. The scalar λ is the Hecke eigenvalue of T on f. If T₃f = −2f, then −2 is the eigenvalue of T<sub>3</sub> on f. For example T<sub>2</sub>Δ = −24Δ for the discriminant form Δ of weight 12.
+
+**Problem.** Every eigenvalue of every Hecke operator T<sub>m</sub> on the cusp forms of weight k for SL<sub>2</sub>(ℤ) is an algebraic integer, a root of a polynomial with integer coefficients and leading coefficient 1.
+
+**How the definition helps.** The eigenvalues of T<sub>m</sub> are the roots of its characteristic polynomial, so it is enough to write T<sub>m</sub> as a matrix of integers. Products of Δ, E<sub>4</sub> and E<sub>6</sub> give a basis f<sub>1</sub>, …, f<sub>d</sub> of the cusp forms with integer coefficients and f<sub>i</sub> = q<sup>i</sup> + O(q<sup>d+1</sup>), so every cusp form with integer coefficients is an integer combination of them (our own). If f = ∑a(n)q<sup>n</sup>, then the nth coefficient of T<sub>m</sub> f is ∑d<sup>k−1</sup>a(mn/d<sup>2</sup>) over the common divisors d of m and n, an integer combination of the a(n). So T<sub>m</sub> has an integer matrix in this basis, and its characteristic polynomial has integer coefficients and leading coefficient 1 (our own). The work is the integer basis, which comes from writing every form as a polynomial in E<sub>4</sub> and E<sub>6</sub>.
+
+**Wikipedia:** [Hecke operator](https://en.wikipedia.org/wiki/Hecke_operator). It says: “the normalization constant m<sup>k−1</sup> assures that the image of a form with integer Fourier coefficients has integer Fourier coefficients”
+
+**Sources:**
+
+- [J.-P. Serre, A Course in Arithmetic, Graduate Texts in Mathematics 7, Springer, 1973](https://doi.org/10.1007/978-1-4684-9884-4)
+- [F. Diamond and J. Shurman, A First Course in Modular Forms, Graduate Texts in Mathematics 228, Springer, 2005](https://doi.org/10.1007/978-0-387-27226-9)
+
 ### Hecke operators at distinct primes commute
 
 **Remember:** Translations in separate prime factors commute.
@@ -2516,6 +2661,25 @@
 **nLab:** [automorphic form](https://ncatlab.org/nlab/show/automorphic+form). It says: “These are the adelic automorphic forms. They may be thought of as subsuming ordinary modular forms for all level structures.”
 
 **Sources:** none listed.
+
+### Normalizing by a<sub>1</sub> = 1 leaves exactly one eigenform on each eigenline
+
+**Remember:** Fix the scale by making the coefficient of q equal to 1.
+
+*True by definition.* MSC 11F25 (Hecke-Petersson operators, differential operators (one variable)), 11F30. arXiv math.NT. Level 3: graduate.
+
+**Definition.** An eigenvector keeps its eigenvalues when it is multiplied by a nonzero scalar, so 7f has the same Hecke eigenvalues as f. A Hecke eigenform f = ∑ a<sub>n</sub> q<sup>n</sup> is normalized if a<sub>1</sub> = 1. This picks one vector from each line of eigenvectors.
+
+**Problem.** Every cusp form for SL<sub>2</sub>(ℤ) that is a common eigenvector of all Hecke operators has a<sub>1</sub> ≠ 0, so exactly one scalar multiple of it is normalized. The cusp forms of weight k have exactly as many normalized eigenforms as their dimension. These form a basis that needs no choices, and they are pairwise orthogonal for the Petersson inner product.
+
+**How the definition helps.** The coefficient of q in T<sub>n</sub> f is a<sub>n</sub>. So if T<sub>n</sub> f = λ<sub>n</sub> f, then a<sub>n</sub> = λ<sub>n</sub> a<sub>1</sub>. If a<sub>1</sub> = 0, then every a<sub>n</sub> is zero and f = 0. Two normalized eigenforms with the same eigenvalues have the same coefficients, so they are equal, and each common eigenspace is a line (our own). The spectral theorem gives a basis of common eigenvectors, hence one normalized eigenform on each of these lines. Two different ones differ in some T<sub>n</sub> eigenvalue, and T<sub>n</sub> is self-adjoint, so they are orthogonal (our own). The work is the formula for the coefficients of T<sub>n</sub> f.
+
+**Wikipedia:** [Hecke operator](https://en.wikipedia.org/wiki/Hecke_operator). It says: “If a (non-zero) cusp form f is a simultaneous eigenform of all Hecke operators T<sub>m</sub> with eigenvalues λ<sub>m</sub> then a(m) = λ<sub>m</sub> a(1)”
+
+**Sources:**
+
+- [E. Hecke, Über Modulfunktionen und die Dirichletschen Reihen mit Eulerscher Produktentwicklung. I, Math. Ann. 114 (1937)](https://doi.org/10.1007/BF01594160)
+- [J.-P. Serre, A Course in Arithmetic, Graduate Texts in Mathematics 7, Springer, 1973](https://doi.org/10.1007/978-1-4684-9884-4)
 
 ### Normalizing eigenforms by a(1) = 1 makes coefficients equal Hecke eigenvalues
 
@@ -2573,6 +2737,44 @@
 
 **Sources:** none listed.
 
+### Summing over sublattices makes Hecke operators preserve the weight
+
+**Remember:** Replace the value at a lattice by the sum over its sublattices of index n.
+
+*True by definition.* MSC 11F25 (Hecke-Petersson operators, differential operators (one variable)), 05C50. arXiv math.NT. Level 3: graduate.
+
+**Definition.** A lattice is the set of integer combinations of two complex numbers that are independent over the real numbers. For a function F on lattices, the Hecke operator T(n) gives the function whose value at Λ is the sum of F(Λ′) over the sublattices Λ′ of index n in Λ. For a prime p this is an adjacency operator: join each lattice to its p + 1 sublattices of index p, and replace each value by the sum of the values at these neighbours. A weight k modular form is f(τ) = F(ℤ + ℤτ) with F(αΛ) = α<sup>−k</sup>F(Λ), and the classical operator is T<sub>n</sub> = n<sup>k−1</sup>T(n). The graph of lattices is infinite, so a finite adjacency matrix is only a model.
+
+**Problem.** For SL<sub>2</sub>(ℤ), each Hecke operator T<sub>n</sub> sends modular forms of weight k to modular forms of weight k. For a prime p, T(p)<sup>2</sup> = T(p<sup>2</sup>) + pR, where (RF)(Λ) = F(pΛ). On weight k forms this reads T<sub>p</sub><sup>2</sup> = T<sub>p²</sub> + p<sup>k−1</sup>.
+
+**How the definition helps.** The sublattices of index n in αΛ are α times those in Λ, so the sum keeps the rule F(αΛ) = α<sup>−k</sup>F(Λ). The square T(p)<sup>2</sup> counts paths of two steps. A sublattice of index p<sup>2</sup> other than pΛ is reached by one path, and pΛ is reached by p + 1 paths, which gives the extra term pR (our own count). The other definition is the explicit sum of f((aτ+b)/d) over ad = n and b modulo d. The work is to match the two definitions and to check holomorphy and the bound at the cusp (our own).
+
+**Wikipedia:** [Hecke operator](https://en.wikipedia.org/wiki/Hecke_operator). It says: “these conditions are preserved by the summation, and so Hecke operators preserve the space of modular forms of a given weight.”
+
+**Sources:**
+
+- [E. Hecke, Über Modulfunktionen und die Dirichletschen Reihen mit Eulerscher Produktentwicklung. I, Math. Ann. 114 (1937)](https://doi.org/10.1007/BF01594160)
+- [J.-P. Serre, A Course in Arithmetic, Graduate Texts in Mathematics 7, Springer, 1973](https://doi.org/10.1007/978-1-4684-9884-4)
+
+### The Hecke algebra of level one is a product of copies of ℂ, one for each eigenform
+
+**Remember:** Commuting diagonal matrices are just lists of numbers.
+
+*True by definition. Confidence: medium.* MSC 11F25 (Hecke-Petersson operators, differential operators (one variable)), 15A27. arXiv math.NT, math.RT. Level 3: graduate.
+
+**Definition.** The Hecke algebra of a space of modular forms is the algebra of linear maps of the space that the Hecke operators generate. Starting with T<sub>2</sub> and T<sub>3</sub> it contains sums such as T<sub>2</sub> + T<sub>3</sub>, compositions such as T<sub>2</sub> T<sub>3</sub>, and all scalar multiples. The Hecke operators T<sub>n</sub> with n prime to the level commute, so they generate a commutative algebra; here we take the cusp forms S<sub>k</sub> of weight k for SL<sub>2</sub>(ℤ), where every T<sub>n</sub> is used and all of them commute.
+
+**Problem.** Let d be the dimension of S<sub>k</sub>. The Hecke algebra of S<sub>k</sub> is isomorphic to ℂ<sup>d</sup> with entry by entry addition and multiplication. The d coordinates are the d normalized Hecke eigenforms. In particular the Hecke algebra has dimension d.
+
+**How the definition helps.** The Hecke operators commute and are self-adjoint for the Petersson inner product, so S<sub>k</sub> has a basis of d common eigenvectors. In that basis every element of the algebra is a diagonal matrix, and the diagonal gives a one-to-one algebra map into ℂ<sup>d</sup> (our own). Scale each eigenvector so that its coefficient of q is 1. Then the diagonal entry of T<sub>n</sub> is the nth Fourier coefficient, so the d coordinate maps are different (our own). Different algebra maps to ℂ are linearly independent, so the image is all of ℂ<sup>d</sup> (our own). The work is the self-adjointness of the Hecke operators.
+
+**Wikipedia:** [Hecke algebra](https://en.wikipedia.org/wiki/Hecke_algebra). It says: “Therefore, the spectral theorem implies that there is a basis of modular forms that are eigenfunctions for these Hecke operators.”
+
+**Sources:**
+
+- [E. Hecke, Über Modulfunktionen und die Dirichletschen Reihen mit Eulerscher Produktentwicklung. I, Math. Ann. 114 (1937)](https://doi.org/10.1007/BF01594160)
+- [J.-P. Serre, A Course in Arithmetic, Graduate Texts in Mathematics 7, Springer, 1973](https://doi.org/10.1007/978-1-4684-9884-4)
+
 ### Even self-dual lattices give modular theta series
 
 **Remember:** Even norms give translation and self-duality gives inversion.
@@ -2606,6 +2808,25 @@
 **Sources:**
 
 - [Timothy Cheek, Pico Gilman, Kareem Jaber, Steven J. Miller and Marie-Hélène Tomé, On the Density of Low Lying Zeros of a Large Family of Automorphic L-functions.](https://arxiv.org/abs/2408.09050v2)
+
+### Finitely many Fourier coefficients determine a modular form
+
+**Remember:** Read the coefficients up to index k/12 and you know the form.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11F30 (Fourier coefficients of automorphic forms), 11F11, 11F33. arXiv math.NT. Level 3: graduate.
+
+**Definition.** A modular form f for SL<sub>2</sub>(ℤ) satisfies f(z + 1) = f(z), so it has an expansion f = a<sub>0</sub> + a<sub>1</sub> q + a<sub>2</sub> q<sup>2</sup> + ⋯ with q = exp(2πiz). The number a<sub>n</sub> is the nth Fourier coefficient of f. It is the coordinate of f along q<sup>n</sup>, so the coordinate of q<sup>3</sup> is a<sub>3</sub>. The constant term a<sub>0</sub> is zero exactly for cusp forms. For a normalized Hecke eigenform, a<sub>3</sub> is also the T<sub>3</sub> eigenvalue.
+
+**Problem.** Let f be a modular form of weight k for SL<sub>2</sub>(ℤ) with a<sub>n</sub> = 0 for every n ≤ k/12. Then f = 0. So two forms of weight k that agree in these coefficients are equal.
+
+**How the definition helps.** The coefficients are coordinates, so the theorem says that the linear map from f to (a<sub>0</sub>, …, a<sub>m</sub>), with m the integer part of k/12, is one-to-one. The proof counts zeros (our own account). A nonzero form of weight k has k/12 zeros in a fundamental domain, counted with weights and including the point at infinity. The order of the zero at infinity is the index of the first nonzero coefficient, so that index is at most k/12. The work is this zero count. Sturm's theorem extends the bound to other levels and to congruences modulo a prime.
+
+**Wikipedia:** [Modular form](https://en.wikipedia.org/wiki/Modular_form). It says: “modular forms are periodic functions with period 1, and thus have a Fourier series.”
+
+**Sources:**
+
+- [J.-P. Serre, A Course in Arithmetic, Graduate Texts in Mathematics 7, Springer, 1973](https://doi.org/10.1007/978-1-4684-9884-4)
+- [J. Sturm, On the congruence of modular forms, in Number Theory (New York, 1984–1985), Lecture Notes in Mathematics 1240, Springer, 1987](https://doi.org/10.1007/BFb0072985)
 
 ### Harmonic weights normalize Petersson diagonals
 
@@ -2887,6 +3108,43 @@
 
 **Sources:** none listed.
 
+### Tensor products of local matrices give the series of a(n)b(n) an Euler product
+
+**Remember:** Multiply the eigenvalues of two forms in all four ways.
+
+*True by definition. Confidence: medium.* MSC 11F66 (Langlands L-functions; one variable Dirichlet series and functional equations), 11F30, 11F11. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let f and g be normalized Hecke eigenforms of weight k for SL₂(ℤ), with coefficients a(n) and b(n) and local matrices Aₚ = diag(α, β) and Bₚ = diag(γ, δ). Their Rankin–Selberg L-function is the product over the primes of 1/det(I − p⁻ˢ Aₚ ⊗ Bₚ). The 4 × 4 matrix Aₚ ⊗ Bₚ has the eigenvalues αγ, αδ, βγ, βδ.
+
+**Problem.** Where both sides converge absolutely, the Rankin–Selberg L-function of f and g equals ζ(2s − 2k + 2) times the sum of a(n)b(n)n⁻ˢ over n ≥ 1.
+
+**How the definition helps.** The product a(n)b(n) is multiplicative, so its series is a product over primes, and only one prime at a time needs a check (our own). There, a(pᵐ) and b(pᵐ) are the complete symmetric sums of degree m in α, β and in γ, δ. The sum of a(pᵐ)b(pᵐ)tᵐ equals (1 − αβγδt²) divided by the four factors 1 − αγt, 1 − αδt, 1 − βγt, 1 − βδt (our own). Since αβγδ = p²ᵏ⁻², the numerator is the inverse of the factor of ζ(2s − 2k + 2) (our own). The work is this identity of power series. The analytic continuation is a separate theorem of Rankin and Selberg.
+
+**Wikipedia:** [Rankin–Selberg method](https://en.wikipedia.org/wiki/Rankin%E2%80%93Selberg_method). It says: “now thought of as the Langlands L-function associated to the tensor product of standard representation of GL(2) with itself”
+
+**Sources:**
+
+- [R. A. Rankin, Contributions to the theory of Ramanujan's function τ(n) and similar arithmetical functions. II, Proc. Cambridge Philos. Soc. 35 (1939) 357–372](https://doi.org/10.1017/S0305004100021101)
+- [Daniel Bump, Automorphic Forms and Representations, Cambridge University Press (1997)](https://doi.org/10.1017/CBO9780511609572)
+
+### The local factor 1/det(I − tA) generates the prime power coefficients of an eigenform
+
+**Remember:** Expand one over the characteristic polynomial as a geometric series.
+
+*True by definition.* MSC 11F66 (Langlands L-functions; one variable Dirichlet series and functional equations), 11F30, 11F25. arXiv math.NT. Level 3: graduate.
+
+**Definition.** The local L-factor at a prime p of a matrix Aₚ is 1/det(I − tAₚ) with t = p⁻ˢ. For Aₚ = diag(α, β) this is 1/\[(1 − αt)(1 − βt)\]. For a Galois representation, Aₚ is Frobenius acting on the vectors fixed by inertia. For an unramified automorphic representation, Aₚ is the Satake matrix. At a bad prime the factor is defined separately and has lower degree (our own).
+
+**Problem.** Let f be a normalized Hecke eigenform of weight k for SL₂(ℤ) with coefficients a(n), and let Aₚ = diag(α, β) with α + β = a(p) and αβ = pᵏ⁻¹. Then the sum of a(pᵐ)tᵐ over m ≥ 0 equals 1/det(I − tAₚ) = 1/(1 − a(p)t + pᵏ⁻¹t²). So a(pᵐ) = αᵐ + αᵐ⁻¹β + … + βᵐ.
+
+**How the definition helps.** Multiplying the two geometric series for 1/(1 − αt) and 1/(1 − βt) gives the coefficient αᵐ + αᵐ⁻¹β + … + βᵐ at tᵐ (our own). These numbers satisfy the same recursion as the a(pᵐ), namely a(pᵐ⁺¹) = a(p)a(pᵐ) − pᵏ⁻¹a(pᵐ⁻¹), with the same first two terms (our own). The work is Hecke's multiplication law, which gives the recursion. The coefficient at tᵐ is also the trace of the mth symmetric power of Aₚ (our own).
+
+**Wikipedia:** [Hecke algebra](https://en.wikipedia.org/wiki/Hecke_algebra). It says: “the local factor for each prime p is the reciprocal of the Hecke polynomial, a quadratic polynomial in p⁻ˢ”
+
+**Sources:**
+
+- [E. Hecke, Über Modulfunktionen und die Dirichletschen Reihen mit Eulerscher Produktentwicklung. I, Math. Ann. 114 (1937) 1–28](https://doi.org/10.1007/BF01594160)
+
 ### Unfolding reads the Petersson pairing
 
 **Remember:** The constant residue of E leaves precisely the inner product.
@@ -2938,6 +3196,65 @@
 **Sources:**
 
 - [Ichirō Satake, Theory of spherical functions on reductive algebraic groups over p-adic fields (1963)](https://doi.org/10.1007/bf02684781)
+
+### Satake parameters turn the Ramanujan bound into a statement about eigenvalue sizes
+
+**Remember:** Store the Hecke eigenvalues at p as the eigenvalues of one diagonal matrix.
+
+*Makes the theorem clean to state or prove.* MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 11F30, 22E50. arXiv math.NT, math.RT. Level 3: graduate.
+
+**Definition.** Let K = GLₙ(ℤₚ). An irreducible representation of GLₙ(ℚₚ) is unramified if it has a nonzero K-fixed vector. Its Satake parameter is an invertible diagonal matrix diag(α₁, …, αₙ), up to reordering. The elementary symmetric functions of the αᵢ, times fixed powers of p, are the scalars by which the basic Hecke operators at p act on the K-fixed vectors. For a Hecke eigenform of weight k and character ε, at a prime p outside the level, the classical scaling takes the pair with α + β = a(p) and αβ = ε(p)pᵏ⁻¹ (our own).
+
+**Problem.** Let f be a normalized cuspidal Hecke eigenform of weight k ≥ 2, level N and character ε, and let p be a prime not dividing N. Then both Satake parameters α and β of f at p have absolute value p<sup>(k−1)/2</sup>. So \|a(p)\| ≤ 2p<sup>(k−1)/2</sup>.
+
+**How the definition helps.** The bound on a(p) alone hides its reason. With the Satake parameters the theorem says that the two eigenvalues of diag(α, β) have the same size, and the bound follows from a(p) = α + β (our own). Deligne proved the equal sizes by showing that α and β are eigenvalues of Frobenius on a cohomology group, where the Weil conjectures apply. The scaling of the parameters is a choice: dividing by p<sup>(k−1)/2</sup> puts both on the unit circle (our own).
+
+**Wikipedia:** [Ramanujan–Petersson conjecture](https://en.wikipedia.org/wiki/Ramanujan%E2%80%93Petersson_conjecture). It says: “Deligne (1971) used the Eichler–Shimura isomorphism to reduce this conjecture to the Weil conjectures that he later proved.”
+
+**Sources:**
+
+- [Pierre Deligne, Formes modulaires et représentations ℓ-adiques, Séminaire Bourbaki 1968/69, exposé 355, Lecture Notes in Mathematics 179 (1971) 139–172](https://doi.org/10.1007/BFb0058810)
+- [Pierre Deligne, La conjecture de Weil. I, Publ. Math. IHÉS 43 (1974) 273–307](https://doi.org/10.1007/BF02684373)
+- [Ichirō Satake, Theory of spherical functions on reductive algebraic groups over p-adic fields, Publ. Math. IHÉS 18 (1963) 5–69](https://doi.org/10.1007/BF02684781)
+
+### The Satake isomorphism turns each system of Hecke eigenvalues at p into a pair of numbers
+
+**Remember:** Translate Hecke operators into symmetric functions, then substitute numbers.
+
+*True by definition.* MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 22E50, 11F25. arXiv math.NT, math.RT. Level 3: graduate.
+
+**Definition.** Let G = GL₂(ℚₚ) and K = GL₂(ℤₚ). The spherical Hecke algebra consists of the compactly supported functions on G that are invariant under K on both sides, with convolution as product. The Satake isomorphism is an isomorphism of algebras from it onto the Laurent polynomials in α and β that do not change when α and β are swapped. In the unitary scaling, the function that is 1 on K diag(p,1) K and 0 elsewhere goes to √p(α + β), and the one for the coset of the scalar matrix p goes to αβ. For a form of weight k this pair is the classical pair divided by p<sup>(k−1)/2</sup> (our own).
+
+**Problem.** Every algebra homomorphism from the spherical Hecke algebra of GL₂(ℚₚ) to ℂ is the substitution of one unordered pair of nonzero complex numbers for α and β. Different unordered pairs give different homomorphisms.
+
+**How the definition helps.** The symmetric Laurent polynomials in α and β are the polynomials in s = α + β, d = αβ and 1/d (our own). So a homomorphism to ℂ is a free choice of a value for s and a nonzero value for d (our own). These two values are the same data as the roots of X² − sX + d, taken without order (our own). Without the isomorphism one must first show by hand that the two basic operators and the inverse of the second generate the algebra with no relations (our own). The work is Satake's theorem that the map is an isomorphism of algebras.
+
+**Wikipedia:** [Satake isomorphism](https://en.wikipedia.org/wiki/Satake_isomorphism). It says: “identifies the Hecke algebra of a reductive group over a local field with a ring of invariants of the Weyl group”
+
+**Sources:**
+
+- [Ichirō Satake, Theory of spherical functions on reductive algebraic groups over p-adic fields, Publ. Math. IHÉS 18 (1963) 5–69](https://doi.org/10.1007/BF02684781)
+- [Benedict H. Gross, On the Satake isomorphism, in Galois Representations in Arithmetic Algebraic Geometry (Durham, 1996), Cambridge University Press (1998) 223–238](https://doi.org/10.1017/CBO9780511662010.006)
+
+### Three Hecke operators at p give the characteristic polynomial of the Satake matrix of GL₃
+
+**Remember:** One operator for each coefficient of the cubic.
+
+*True by definition. Confidence: medium.* MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 20C08, 22E50. arXiv math.NT, math.RT. Level 3: graduate.
+
+**Definition.** Let G = GL₃(ℚₚ) and K = GL₃(ℤₚ). The Hecke operators T₁, T₂, T₃ are the functions that are 1 on the double cosets K diag(p,1,1) K, K diag(p,p,1) K and K diag(p,p,p) K and 0 elsewhere. They lie in the spherical Hecke algebra. Let an unramified representation sit in the principal series induced, with the usual square root normalization, from unramified characters χ₁, χ₂, χ₃, and put α = χ₁(p), β = χ₂(p), γ = χ₃(p). Then T₁, T₂, T₃ act on its K-fixed line by p(α + β + γ), p(αβ + αγ + βγ) and αβγ (our own check).
+
+**Problem.** Let T₁, T₂, T₃ act by the scalars λ₁, λ₂, λ₃ on the K-fixed line of an irreducible unramified representation of GL₃(ℚₚ). Then its Satake matrix has characteristic polynomial X³ − (λ₁/p)X² + (λ₂/p)X − λ₃. So the three scalars determine the representation.
+
+**How the definition helps.** The normalized scalars λ₁/p, λ₂/p and λ₃ are the three elementary symmetric functions of α, β, γ. These are the coefficients of (X − α)(X − β)(X − γ) up to sign (our own). The roots of the cubic give the diagonal matrix up to reordering, and this matrix determines the unramified representation (our own). The work is the count that gives the factors: each double coset with one or two entries p splits into p² + p + 1 single cosets, and the square root normalization weights them so that each αᵢ gets the factor p (our own).
+
+**Wikipedia:** [Satake isomorphism](https://en.wikipedia.org/wiki/Satake_isomorphism). It says: “Then the Satake isomorphism is an algebra isomorphism from the category of spherical functions to the W-invariant part of the aforementioned cocharacter variety.”
+
+**Sources:**
+
+- [Tsuneo Tamagawa, On the ζ-functions of a division algebra, Ann. of Math. 77 (1963), starting at page 387](https://doi.org/10.2307/1970221)
+- [Benedict H. Gross, On the Satake isomorphism, in Galois Representations in Arithmetic Algebraic Geometry (Durham, 1996), Cambridge University Press (1998) 223–238](https://doi.org/10.1017/CBO9780511662010.006)
+- [Ichirō Satake, Theory of spherical functions on reductive algebraic groups over p-adic fields, Publ. Math. IHÉS 18 (1963) 5–69](https://doi.org/10.1007/BF02684781)
 
 ### Bessel weights transfer modulus sums
 
@@ -3177,6 +3494,22 @@
 
 - [Dennis A. Hejhal, The Selberg Trace Formula for PSL(2,ℝ), volume I (1976).](https://doi.org/10.1007/BFb0079608)
 
+### Two ways to take one trace give the trace formula
+
+**Remember:** Add the diagonal, add the eigenvalues, and set the two sums equal.
+
+*True by definition.* MSC 11F72 (Spectral theory; trace formulas (e.g., that of Selberg)), 20C15, 22E55. arXiv math.RT, math.NT. Level 3: graduate.
+
+**Definition.** The trace of a square matrix is the sum of its diagonal entries, and it equals the sum of the eigenvalues. A trace formula applies this to one operator. Let Γ be a subgroup of a finite group G, and let f be a function on G. The operator R(f) acts on the functions on the cosets Γg by (R(f)φ)(x) = Σ f(y)φ(xy), summed over y in G. The geometric side is the diagonal sum of its matrix. The spectral side is its trace on the irreducible representations of G inside this space of functions.
+
+**Problem.** For a finite group G, a subgroup Γ and a function f on G, the sum of m(π)·tr π(f) over the irreducible representations π of G equals the sum of (\|G<sub>γ</sub>\|/\|Γ<sub>γ</sub>\|)·O<sub>γ</sub>(f) over the conjugacy classes of Γ. Here m(π) is the multiplicity of π in the functions on Γ∖G, π(f) is the sum of f(y)π(y) over y, G<sub>γ</sub> and Γ<sub>γ</sub> are the centralizers of γ, and O<sub>γ</sub>(f) is the sum of f(g⁻¹γg) over the cosets G<sub>γ</sub>·g.
+
+**How the definition helps.** Both sides are the trace of R(f), so the formula holds as soon as the trace is defined. In the basis of point functions on Γ∖G, the matrix of R(f) has the entries K(x, y) = Σ f(x⁻¹γy), summed over γ in Γ. The diagonal sum, with γ collected by conjugacy class, is the geometric side (our own for the finite count). In a basis adapted to the irreducible pieces, R(f) is block diagonal with m(π) copies of π(f), which gives the spectral side. The work is the fact that the trace does not depend on the basis. When G is a Lie group and Γ∖G is compact, the same proof works after one shows that R(f) has a trace, and for a quotient that is not compact that step is the hard part of the Arthur–Selberg trace formula.
+
+**Wikipedia:** [Arthur–Selberg trace formula](https://en.wikipedia.org/wiki/Arthur%E2%80%93Selberg_trace_formula). It says: “If Γ and G are both finite, the trace formula is equivalent to the Frobenius formula for the character of an induced representation.”
+
+**Sources:** none listed.
+
 ### Weighted counts control unweighted errors
 
 **Remember:** Weigh each geodesic by its length, as Chebyshev weighs each prime.
@@ -3212,6 +3545,38 @@
 **Sources:**
 
 - [Henryk Iwaniec, Spectral Methods of Automorphic Forms, second edition (2002).](https://doi.org/10.1090/gsm/053)
+
+### An unramified representation is one Frobenius matrix
+
+**Remember:** Inertia does nothing, so Frobenius says everything.
+
+*True by definition. Confidence: medium.* MSC 11F80 (Galois representations), 11S15. arXiv math.NT, math.RT. Level 3: graduate.
+
+**Definition.** Let ρ be a continuous representation of the Galois group of a p-adic field such as ℚₚ. Its inertia group is the subgroup that acts trivially on the residue field of the algebraic closure. The representation ρ is unramified when every inertia element acts by the identity matrix. A representation of the Galois group of ℚ is unramified at p when its restriction to a decomposition group at p is unramified.
+
+**Problem.** A continuous unramified representation of the Galois group of a p-adic field is determined by the single matrix A = ρ(Frobenius). Two such representations are isomorphic exactly when their Frobenius matrices are conjugate.
+
+**How the definition helps.** An unramified ρ factors through the quotient by inertia, so every lift of Frobenius gives the same matrix A (our own). That quotient is the Galois group of the residue field, in which the powers of Frobenius are dense (our own). So ρ sends the nth power of Frobenius to Aⁿ, and continuity fixes ρ everywhere else (our own). An isomorphism of representations is a change of basis, which carries one Frobenius matrix to the other. Not every matrix occurs: over ℂ, A must have finite order (our own).
+
+**Wikipedia:** [Galois representation](https://en.wikipedia.org/wiki/Galois_representation). It says: “A Galois module ρ : G → Aut(V) is said to be unramified if ρ(I<sub>w</sub>) = {1}.”
+
+**Sources:** none listed.
+
+### Continuity gives every complex Galois representation finite image
+
+**Remember:** One matrix for each symmetry, and nearby symmetries get nearby matrices.
+
+*Rules out counterexamples.* MSC 11F80 (Galois representations), 11R32, 20E18. arXiv math.NT, math.RT. Level 3: graduate.
+
+**Definition.** A Galois representation gives each element g of a Galois group G an invertible n × n matrix ρ(g), with ρ(gh) = ρ(g)ρ(h). The map ρ must also be continuous, where the subgroups of G that fix a finite extension are the basic open sets around the identity. The matrix rule alone is not the whole definition: continuity is part of it.
+
+**Problem.** Every continuous representation of the absolute Galois group of ℚ by complex matrices has finite image. So it factors through Gal(L/ℚ) for some finite Galois extension L of ℚ.
+
+**How the definition helps.** Near the identity, GL<sub>n</sub>(ℂ) contains no subgroup except the trivial one (our own). By continuity, some open subgroup of G maps into that region, so it maps to the identity (our own). Open subgroups of G have finite index, so ρ takes only finitely many values (our own). A homomorphism that is not continuous can have infinite image, and the continuity condition removes it (our own).
+
+**Wikipedia:** [Galois representation](https://en.wikipedia.org/wiki/Galois_representation). It says: “the image of an Artin representation is always finite”
+
+**Sources:** none listed.
 
 ### Cyclotomic determinants detect abelian quotients
 
@@ -3283,6 +3648,24 @@
 
 - [Eisenstein degeneration of Euler systems](https://arxiv.org/abs/2201.02078v2)
 
+### The Frobenius rule forces the monodromy operator to be nilpotent
+
+**Remember:** N pushes each Frobenius eigenvalue up by a factor q until nothing is left.
+
+*True by definition. Confidence: medium.* MSC 11F80 (Galois representations), 11S37, 15A18. arXiv math.NT, math.RT. Level 3: graduate.
+
+**Definition.** Let ρ be a continuous ℓ-adic representation of the Galois group of a p-adic field whose residue field has q elements, with ℓ ≠ p. Its monodromy operator is the matrix N with ρ(g) = exp(t(g)N) for all g in some open subgroup of inertia, where t is the tame ℓ-adic character, a continuous surjective homomorphism from inertia to ℤℓ. The arithmetic Frobenius φ acts on the residue field by x ↦ x<sup>q</sup>. The smallest nonzero example of N sends e₂ to e₁ and e₁ to zero, so N<sup>2</sup> = 0 and exp(tN) has rows (1, t) and (0, 1).
+
+**Problem.** Let A be an invertible matrix and N a square matrix over a field of characteristic zero with ANA⁻¹ = qN for an integer q &gt; 1. Then N is nilpotent. The monodromy operator satisfies this rule with A = ρ(φ) for an arithmetic Frobenius φ, and with the factor q⁻¹ for the geometric Frobenius φ⁻¹.
+
+**How the definition helps.** The usual definition of a Weil–Deligne representation asks for N to be nilpotent, but the rule makes this automatic (our own). Conjugation by φ multiplies t by q, because φ raises roots of unity of order prime to p to the qth power, and this gives the rule (our own). The rule says AN = qNA, so N sends a generalized eigenvector of A with eigenvalue λ to zero or to one with eigenvalue qλ (our own). The numbers λ, qλ, q<sup>2</sup> λ and so on are distinct, and A has finitely many eigenvalues, so a power of N kills every vector (our own). With A = diag(q, 1), N carries e₂, with eigenvalue 1, to e₁, with eigenvalue q, and then to zero (our own). The work is Grothendieck’s monodromy theorem, which shows that N exists (our own).
+
+**Wikipedia:** [Galois representation](https://en.wikipedia.org/wiki/Galois_representation). It says: “a nilpotent endomorphism N : V → V such that r(w)Nr(w)⁻¹ = \|\|w\|\|N for all w ∈ W<sub>K</sub>”
+
+**Sources:**
+
+- [J.-P. Serre and J. Tate, Good reduction of abelian varieties, Annals of Mathematics 88 (1968), from page 492](https://doi.org/10.2307/1970722)
+
 ### The Weil pairing gives the determinant
 
 **Remember:** The Weil pairing turns the determinant line into roots of unity.
@@ -3296,6 +3679,22 @@
 **How the definition helps.** An alternating pairing factors through the exterior square, and a perfect one makes the exterior square of E\[n\] isomorphic to the nth roots of unity (our own). Galois equivariance makes this an isomorphism of Galois modules, so the action on roots of unity is the determinant character (our own).
 
 **Wikipedia:** [Weil pairing](https://en.wikipedia.org/wiki/Weil_pairing). It says: “With this definition it can be shown that w is alternating and bilinear,”
+
+**Sources:** none listed.
+
+### ℓ-adic coefficients let the cyclotomic character send Frobenius at p to p
+
+**Remember:** The prime ℓ picks the number system; the prime p picks the Frobenius.
+
+*Makes the theorem clean to state or prove.* MSC 11F80 (Galois representations), 11R18. arXiv math.NT. Level 3: graduate.
+
+**Definition.** An ℓ-adic representation is a continuous homomorphism from a Galois group to invertible n × n matrices with entries in a finite extension of the ℓ-adic numbers ℚℓ. The prime ℓ fixes where the entries live, and the Frobenius elements at other primes p give the matrices to examine. The simplest example is the ℓ-adic cyclotomic character χℓ, a 1 × 1 matrix with g(ζ) = ζ<sup>χℓ(g)</sup> for every root of unity ζ of ℓ-power order.
+
+**Problem.** For every prime p ≠ ℓ, the ℓ-adic cyclotomic character of the Galois group of ℚ is unramified at p and sends the Frobenius at p to the number p. Its image is the whole unit group ℤℓ<sup>×</sup> of the ℓ-adic integers, so it is infinite.
+
+**How the definition helps.** A continuous complex character has finite image, so its values are roots of unity and can never be p (our own). The ℓ-adic topology allows infinite images. Frobenius at p raises each root of unity of order prime to p to its pth power, so its 1 × 1 matrix is (p) (our own). The fields of ℓ-power roots of unity are unramified at p, and the cyclotomic polynomials are irreducible, which gives the full image (our own).
+
+**Wikipedia:** [Galois representation](https://en.wikipedia.org/wiki/Galois_representation), [Cyclotomic character](https://en.wikipedia.org/wiki/Cyclotomic_character). It says: “Unlike Artin representations, ℓ-adic representations can have infinite image.”
 
 **Sources:** none listed.
 
@@ -3630,6 +4029,24 @@
 
 **Sources:** none listed.
 
+### Hecke correspondences state the Eichler–Shimura congruence
+
+**Remember:** Keep the list of edges, not only the sum over neighbours.
+
+*Makes the theorem clean to state or prove.* MSC 11G18 (Arithmetic aspects of modular and Shimura varieties), 11F25, 14D24. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** A correspondence between two spaces is a third space with a map to each, like the list of edges of a graph with a start and an end on each edge. The Hecke correspondence at a point x is the space of pairs E′ ⊂ E of bundles that differ by an allowed modification at x, with its maps to E and to E′. On the modular curve X<sub>0</sub>(N), the Hecke correspondence T<sub>p</sub> is the same idea for lattices in the plane: its points are pairs of elliptic curves joined by a map of degree p that respects the level structure.
+
+**Problem.** Let p be a prime that does not divide N. Modulo p, the Hecke correspondence T<sub>p</sub> on X<sub>0</sub>(N) is the sum of the graph of the Frobenius map and the transpose of that graph, so T<sub>p</sub> = Frob + Ver as endomorphisms of the Jacobian of X<sub>0</sub>(N) over the field with p elements.
+
+**How the definition helps.** The statement is about the edge list, so it needs the correspondence as a geometric object and not only the operator on modular forms. In characteristic p, a map of degree p from an elliptic curve is the Frobenius map or the dual of a Frobenius map (our own). So the edges split into two sets, the graph of Frobenius and its transpose (our own). The work is a model of the curve and of the correspondence that reduces well modulo p (our own).
+
+**Wikipedia:** [Eichler–Shimura congruence relation](https://en.wikipedia.org/wiki/Eichler%E2%80%93Shimura_congruence_relation). It says: “the correspondence on the modular curve inducing the Hecke operator Tₚ is congruent mod p to the sum of the Frobenius map Frob and its transpose Ver”
+
+**Sources:**
+
+- [M. Eichler, Quaternäre quadratische Formen und die Riemannsche Vermutung für die Kongruenzzetafunktion, Arch. Math. 5 (1954)](https://doi.org/10.1007/BF01898377)
+
 ### Frobenius degree gives Hasse’s bound
 
 **Remember:** Point count is a degree, and degrees cannot be negative.
@@ -3645,6 +4062,42 @@
 **nLab:** [isogeny](https://ncatlab.org/nlab/show/isogeny). It says: “ker(Lang) = G(𝔽q).”
 
 **Sources:** none listed.
+
+### The Frobenius polynomial gives the point counts over every extension field
+
+**Remember:** Powers of a matrix have the powers of its eigenvalues.
+
+*True by definition.* MSC 11G20 (Curves over finite and local fields), 14G15, 15A18. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** The Frobenius polynomial is the characteristic polynomial det(x − Aₚ) of the Frobenius matrix Aₚ. In dimension two it is x<sup>2</sup> − trace(Aₚ)x + det(Aₚ), and its roots α and β are the two Frobenius eigenvalues. For an elliptic curve over 𝔽ₚ, with Aₚ acting on the Tate module for a prime ℓ ≠ p, it is x<sup>2</sup> − aₚx + p.
+
+**Problem.** Let E be an elliptic curve over 𝔽ₚ and let α and β be the roots of its Frobenius polynomial x<sup>2</sup> − aₚx + p. Then E has pⁿ + 1 − αⁿ − βⁿ points over the field with pⁿ elements, for every n ≥ 1. So the count over 𝔽ₚ fixes the count over every finite extension.
+
+**How the definition helps.** The Frobenius map of the field with pⁿ elements is the nth power of the Frobenius map over 𝔽ₚ, so its matrix is Aₚⁿ (our own). The eigenvalues of Aₚⁿ are αⁿ and βⁿ, so its trace is αⁿ + βⁿ and its determinant is pⁿ (our own). As over 𝔽ₚ, the point count is det(1 − Aₚⁿ), which is 1 − trace + determinant (our own). The work is again the theorem that the degree of an endomorphism is its determinant on the Tate module (our own). The quoted page reaches the same counts through the zeta function.
+
+**Wikipedia:** [Elliptic curve](https://en.wikipedia.org/wiki/Elliptic_curve), [Local zeta function](https://en.wikipedia.org/wiki/Local_zeta_function). It says: “Studying the curve over the field extensions of F<sub>q</sub> is facilitated by the introduction of the local zeta function of E over F<sub>q</sub>”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, Graduate Texts in Mathematics, Springer (2009)](https://doi.org/10.1007/978-0-387-09494-6)
+
+### The trace of Frobenius on the Tate module counts points on an elliptic curve
+
+**Remember:** Add the diagonal of Aₚ, then subtract from p + 1.
+
+*True by definition.* MSC 11G20 (Curves over finite and local fields), 14G15, 11G05. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** The trace of Frobenius is the sum of the diagonal entries of the Frobenius matrix Aₚ, which is the sum α + β of its eigenvalues in dimension two. Conjugate matrices have the same trace, so it depends only on the Frobenius class. For an elliptic curve E over 𝔽ₚ and a prime ℓ ≠ p, Aₚ is the matrix of the map (x, y) ↦ (xᵖ, yᵖ) on the Tate module, the rank two ℤℓ-module of compatible systems of ℓ-power torsion points.
+
+**Problem.** For an elliptic curve E over 𝔽ₚ and a prime ℓ ≠ p, the number of points of E over 𝔽ₚ is p + 1 − trace(Aₚ). So the trace is an integer that does not depend on ℓ.
+
+**How the definition helps.** The points over 𝔽ₚ are the kernel of 1 − F, where F is the Frobenius map (our own). This map is separable, so its kernel has deg(1 − F) elements (our own). The work is the theorem that the degree of an endomorphism equals its determinant on the Tate module (our own). It gives det(Aₚ) = deg F = p and \#E(𝔽ₚ) = det(1 − Aₚ) = 1 − trace(Aₚ) + p (our own). The other definition sets aₚ = p + 1 − \#E(𝔽ₚ), and then the same theorem is needed to show that aₚ is a trace (our own).
+
+**Wikipedia:** [Elliptic curve](https://en.wikipedia.org/wiki/Elliptic_curve), [Tate module](https://en.wikipedia.org/wiki/Tate_module). It says: “the 'trace of Frobenius' term a<sub>p</sub> is defined to be the difference between the 'expected' number p+1 and the number of points on the elliptic curve E over 𝔽<sub>p</sub>”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, Graduate Texts in Mathematics, Springer (2009)](https://doi.org/10.1007/978-0-387-09494-6)
 
 ### Branch partitions survive Galois action
 
@@ -6080,6 +6533,22 @@
 
 - [General Boyd-Lawton Theorems with Multivariable Limits, Corollary 5.2](https://arxiv.org/abs/2508.05910)
 
+### Frobenius in a cyclotomic field is the residue of p
+
+**Remember:** Frobenius is the symmetry that looks like x ↦ xᵖ modulo the prime.
+
+*Makes the theorem clean to state or prove.* MSC 11R18 (Cyclotomic extensions), 11R32. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let L/ℚ be a finite Galois extension and let P be a prime of L above a rational prime p that does not ramify. The Frobenius element at P is the unique σ in Gal(L/ℚ) with σ(x) ≡ xᵖ modulo P for every algebraic integer x of L. So it acts on the residue field by x ↦ xᵖ, and a representation ρ turns it into a matrix Aₚ = ρ(σ).
+
+**Problem.** Let p be a prime not dividing n, and let ζ be a primitive nth root of unity. The Frobenius element at p in Gal(ℚ(ζ)/ℚ) ≅ (ℤ/nℤ)<sup>×</sup> is the class of p, the map ζ ↦ ζᵖ. So p splits into φ(n)/f primes of ℚ(ζ), where f is the order of p modulo n.
+
+**How the definition helps.** Write an algebraic integer x of ℚ(ζ) as Σ a<sub>i</sub> ζ<sup>i</sup> with integers a<sub>i</sub> (our own). Then xᵖ ≡ Σ a<sub>i</sub> ζ<sup>ip</sup> modulo p, because pth powers are additive modulo p and a<sub>i</sub>ᵖ ≡ a<sub>i</sub> (our own). So the map ζ ↦ ζᵖ satisfies the defining congruence, and uniqueness makes it the Frobenius. Frobenius generates the decomposition group, so that group has order f, and the number of primes above p is its index φ(n)/f (our own). The work is that the integers of ℚ(ζ) are ℤ\[ζ\] and that p does not ramify (our own).
+
+**Wikipedia:** [Cyclotomic field](https://en.wikipedia.org/wiki/Cyclotomic_field), [Frobenius endomorphism](https://en.wikipedia.org/wiki/Frobenius_endomorphism). It says: “If q is a prime not dividing n, then the Frobenius element Frob<sub>q</sub> ∈ Gal(ℚ(ζ<sub>n</sub>)/ℚ) corresponds to the residue of q in (ℤ/nℤ)<sup>×</sup>.”
+
+**Sources:** none listed.
+
 ### Regular primes are the primes where Kummer's proof of Fermat works
 
 **Remember:** For regular p, an ideal with principal pth power is principal already.
@@ -6412,6 +6881,22 @@
 
 **Sources:** none listed.
 
+### The Frobenius class has the cycle type of the factorization modulo p
+
+**Remember:** Change the prime above p, and Frobenius changes by a change of basis.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11R32 (Galois theory), 11R09. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let p be a prime that does not ramify in a finite Galois extension L/ℚ with group G. The Frobenius elements at the primes of L above p are conjugate to each other, and together they form one conjugacy class of G, the Frobenius class of p. A representation ρ sends this class to matrices Aₚ and PAₚP⁻¹, which describe one linear map in two bases.
+
+**Problem.** Let f be a monic integer polynomial of degree n with splitting field L, and let p be a prime not dividing the discriminant of f. As a permutation of the n roots of f, each element of the Frobenius class of p has one cycle of length d for each irreducible factor of degree d of f modulo p.
+
+**How the definition helps.** Conjugate permutations have the same cycle type, so the answer does not depend on the prime above p (our own). The discriminant is the product of the squared differences of the roots, so modulo a prime P above p the roots stay distinct, and p does not ramify in L (our own). Frobenius acts on the reduced roots by x ↦ xᵖ, and the orbits of this map are the root sets of the irreducible factors of f modulo p (our own). In matrix terms, Aₚ is a permutation matrix, and its characteristic polynomial is the product of x<sup>d</sup> − 1 over the factors (our own).
+
+**Wikipedia:** [Chebotarev density theorem](https://en.wikipedia.org/wiki/Chebotarev_density_theorem). It says: “the Frobenius element of a prime (ideal), which is in fact an associated conjugacy class C of elements of the Galois group G”
+
+**Sources:** none listed.
+
 ### Restricted products put Poitou–Tate duality in one sequence
 
 **Remember:** Unramified almost everywhere makes the infinite product locally compact.
@@ -6603,6 +7088,24 @@
 **Sources:**
 
 - [Philipp Furtwängler, Allgemeiner Existenzbeweis für den Klassenkörper eines beliebigen algebraischen Zahlkörpers, Mathematische Annalen 63 (1906)](https://doi.org/10.1007/bf01448421)
+
+### An Euler product of matrix factors turns direct sums into products of L-functions
+
+**Remember:** One determinant for each prime, and block matrices multiply determinants.
+
+*True by definition.* MSC 11R42 (Zeta functions and L-functions of number fields), 11M41. arXiv math.NT. Level 3: graduate.
+
+**Definition.** An Euler product writes a global function as a product over the primes p of local factors, valid where the product converges. In the Langlands setting the factor at an unramified prime is 1/det(I − p⁻ˢAₚ) for a matrix Aₚ attached to p. The Artin L-function of a complex representation ρ of the Galois group of a finite Galois extension of number fields is such a product. Its matrix at a prime is ρ of a Frobenius element, restricted to the vectors fixed by inertia, and p⁻ˢ is replaced by the inverse sth power of the norm of the prime.
+
+**Problem.** For two representations ρ₁ and ρ₂ of the same Galois group, the Artin L-function of the direct sum ρ₁ ⊕ ρ₂ is the product of the Artin L-functions of ρ₁ and ρ₂.
+
+**How the definition helps.** The matrix of a direct sum is block diagonal, so det(I − tA) is the product of the determinants of the two blocks (our own). The inertia-fixed vectors of a direct sum are the direct sum of the inertia-fixed vectors, so this holds at every prime (our own). Multiplying over the primes gives the result. A definition by a Dirichlet series would need a separate comparison of coefficients (our own). The work is the convergence of the product for Re s &gt; 1.
+
+**Wikipedia:** [Artin L-function](https://en.wikipedia.org/wiki/Artin_L-function). It says: “Artin L-functions behave well with respect to direct sum of representations”
+
+**Sources:**
+
+- [E. Artin, Über eine neue Art von L-Reihen, Abh. Math. Sem. Univ. Hamburg 3 (1924) 89–108](https://doi.org/10.1007/BF02954618)
 
 ### Centering pairs Hadamard factors
 
@@ -7156,6 +7659,22 @@
 - [Daniel Quillen, Higher algebraic K-theory I (1973)](https://doi.org/10.1007/BFb0067053)
 - [Daniel Quillen, On the cohomology and K-theory of the general linear groups over a finite field (1972)](https://doi.org/10.2307/1970825)
 
+### A primitive Dirichlet character is ramified exactly at the primes of its modulus
+
+**Remember:** Ramified means some inertia element moves a vector.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11S15 (Ramification and extension theory), 11R18, 11R37. arXiv math.NT. Level 3: graduate.
+
+**Definition.** A Galois representation is ramified at a prime p when some inertia element at p acts by a matrix other than the identity, so it moves some vector. This already happens in dimension one. The character of Gal(ℚ(i)/ℚ) that sends complex conjugation to (−1) is ramified at 2, because the inertia group at 2 is the whole group. A 1 × 1 matrix has no Jordan block, so ramification is not the same as failing to be diagonalizable.
+
+**Problem.** Let χ be a primitive Dirichlet character modulo N, viewed as a one-dimensional representation of Gal(ℚ(ζ)/ℚ) ≅ (ℤ/Nℤ)<sup>×</sup> for a primitive Nth root of unity ζ. This representation is ramified at a prime p exactly when p divides N.
+
+**How the definition helps.** Write N = pᵃm with p not dividing m, so that (ℤ/Nℤ)<sup>×</sup> is the product of (ℤ/pᵃℤ)<sup>×</sup> and (ℤ/mℤ)<sup>×</sup>. The inertia group at p is the first factor, because the field of mth roots of unity is unramified at p and ℚ(ζ) is totally ramified at p over it (our own). So χ is unramified at p exactly when it comes from a character modulo m (our own). A primitive character comes from no smaller modulus, so this happens only when m = N (our own). The quoted page gives the same answer for the field cut out by χ, whose conductor is N, because χ is faithful on its Galois group and so ramifies where the field does (our own).
+
+**Wikipedia:** [Conductor (class field theory)](https://en.wikipedia.org/wiki/Conductor_%28class_field_theory%29), [Cyclotomic field](https://en.wikipedia.org/wiki/Cyclotomic_field). It says: “a finite prime is ramified in L/K if, and only if, it divides 𝔣(L/K)”
+
+**Sources:** none listed.
+
 ### Defining ramification index as a group index makes ramification indices multiply
 
 **Remember:** Indices of nested groups multiply.
@@ -7205,6 +7724,22 @@
 **Sources:**
 
 - [Cahit Arf, Untersuchungen über reinverzweigte Erweiterungen diskret bewerteter perfekter Körper, Journal für die reine und angewandte Mathematik 181 (1940)](https://doi.org/10.1515/crll.1940.181.1)
+
+### Inertia as a kernel makes the residue field symmetries a quotient
+
+**Remember:** Inertia is what the residue field cannot see.
+
+*True by definition.* MSC 11S15 (Ramification and extension theory), 11R32. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let L/K be a finite Galois extension of number fields and let P be a prime of L. The decomposition group D is the set of symmetries that send P to itself, and each of them acts on the residue field, the integers of L modulo P. The inertia group I is the set of elements of D that act trivially on the residue field, so σ(x) ≡ x modulo P for every integer x of L. Under a representation ρ, the matrices of inertia elements can still differ from the identity.
+
+**Problem.** The quotient D/I is isomorphic to the Galois group of the residue field of P over the residue field of the prime below. So D/I is cyclic, generated by the Frobenius, and I has order e, the ramification index.
+
+**How the definition helps.** By definition I is the kernel of the map from D to the residue field symmetries, so D/I embeds in that Galois group. The work is to show that this map is surjective. A Galois group of finite fields is cyclic, generated by x ↦ x<sup>q</sup>, where q is the size of the smaller field (our own). D has order ef, where f is the residue degree, so I has order e (our own). So Frobenius is only a coset of I, and ρ gives it one matrix only on the vectors that ρ(I) fixes (our own).
+
+**Wikipedia:** [Splitting of prime ideals in Galois extensions](https://en.wikipedia.org/wiki/Splitting_of_prime_ideals_in_Galois_extensions). It says: “It can be shown that this map is surjective, and it follows that Gal(F<sub>j</sub>/F) is isomorphic to D<sub>Pⱼ</sub>/I<sub>Pⱼ</sub> and the order of the inertia group I<sub>Pⱼ</sub> is e.”
+
+**Sources:** none listed.
 
 ### Reduced poles give ramification breaks
 
@@ -8504,6 +9039,118 @@
 
 **Sources:** none listed.
 
+### Standard L-functions of cuspidal representations of GLₙ with n ≥ 2 are entire
+
+**Remember:** Feed the Satake matrices straight into the Euler product.
+
+*Makes the theorem clean to state or prove.* MSC 11F66 (Langlands L-functions; one variable Dirichlet series and functional equations), 11F70, 22E55. arXiv math.NT, math.RT. Level 4: research.
+
+**Definition.** A cuspidal automorphic representation π of GLₙ over ℚ has a Satake matrix Aₚ in GLₙ(ℂ) at each prime p where it is unramified, which is all but finitely many primes. Its standard L-function is the product over the primes of 1/det(I − p⁻ˢAₚ), with suitable factors at the other primes. Each eigenvalue α of Aₚ contributes a factor 1/(1 − αp⁻ˢ). Standard means that the matrices are used in the standard representation, as they are.
+
+**Problem.** For n ≥ 2, the standard L-function of a cuspidal automorphic representation of GLₙ over ℚ extends to an entire function of s. After the factor at infinity is included, it satisfies a functional equation that relates s for π to 1 − s for the dual of π.
+
+**How the definition helps.** The Satake matrices give one Euler product for every n, so one theorem covers all cases (our own). For n = 1 the definition gives the Dirichlet L-functions, up to a shift in s, and for n = 2 it gives the L-functions of cuspidal newforms after a shift in s (our own). Godement and Jacquet proved the theorem with zeta integrals over n × n matrices, which extend the method of Tate's thesis (our own). For n = 1 the Riemann zeta function has a pole, so the condition n ≥ 2 is needed.
+
+**Wikipedia:** [Standard L-function](https://en.wikipedia.org/wiki/Standard_L-function). It says: “These L-functions were proven to always be entire by Roger Godement and Hervé Jacquet, with the sole exception of Riemann ζ-function, which arises for n = 1.”
+
+**Sources:**
+
+- [Roger Godement and Hervé Jacquet, Zeta Functions of Simple Algebras, Lecture Notes in Mathematics 260, Springer (1972)](https://doi.org/10.1007/BFb0070263)
+
+### The symmetric-square L-function packages the coefficients a(n²) of an eigenform
+
+**Remember:** Square the local matrices first, then take the Euler product.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11F66 (Langlands L-functions; one variable Dirichlet series and functional equations), 11F70, 11F30. arXiv math.NT. Level 4: research.
+
+**Definition.** Let f be a normalized Hecke eigenform of weight k for SL₂(ℤ), with local matrices Aₚ = diag(α, β), where α + β = a(p) and αβ = pᵏ⁻¹. Its symmetric-square L-function is the product over the primes of 1/det(I − p⁻ˢ Sym²Aₚ). So each prime contributes the three factors 1/(1 − α²p⁻ˢ), 1/(1 − αβp⁻ˢ) and 1/(1 − β²p⁻ˢ).
+
+**Problem.** Where both sides converge, the symmetric-square L-function of f equals ζ(2s − 2k + 2) times the sum of a(n²)n⁻ˢ over n ≥ 1. It extends to an entire function of s.
+
+**How the definition helps.** The definition by matrices gives an Euler product of degree 3 at once, which the series of the a(n²) alone does not have (our own). At one prime, the sum of a(p²ᵐ)tᵐ equals (1 − (αβ)²t²) divided by (1 − α²t)(1 − αβt)(1 − β²t), and the numerator is the inverse of the factor of ζ(2s − 2k + 2) (our own). Shimura first continued the function by integrating f against a theta series and an Eisenstein series. A form of level 1 is not induced from a character of a quadratic field, so Gelbart and Jacquet make its symmetric square a cuspidal representation of GL₃, and Godement and Jacquet make its L-function entire (our own).
+
+**Wikipedia:** [Rankin–Selberg method](https://en.wikipedia.org/wiki/Rankin%E2%80%93Selberg_method). It says: “Symmetric square on GL(n) due to Shimura, and Gelbart–Jacquet (n = 2)”
+
+**Sources:**
+
+- [Goro Shimura, On the holomorphy of certain Dirichlet series, Proc. London Math. Soc. (3) 31 (1975) 79–98](https://doi.org/10.1112/plms/s3-31.1.79)
+- [Stephen Gelbart and Hervé Jacquet, A relation between automorphic representations of GL(2) and GL(3), Ann. Sci. École Norm. Sup. (4) 11 (1978) 471–542](https://doi.org/10.24033/asens.1355)
+
+### For the plane with the scaling action, the period is Tate's zeta integral and gives the L-function
+
+**Remember:** A period for the group is an L-function for the dual group.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11F67 (Special values of automorphic L-series, periods of automorphic forms, cohomology, modular symbols), 53D20, 11R42. arXiv math.NT, math.RT. Level 4: research.
+
+**Definition.** Let V be a vector space with a symplectic form ω and a linear action of a group G that preserves ω. The moment map sends v to the linear function ξ ↦ ½ω(ξv, v) on the Lie algebra of G, and it records the quantities that generate the infinitesimal symmetries. Ben-Zvi, Sakellaridis and Venkatesh propose a duality that pairs certain Hamiltonian spaces for G, symplectic varieties with such an action and moment map, with Hamiltonian spaces for the Langlands dual group, so that a period for one matches an L-function for the other. The simplest example is the plane with coordinates (x, y), where the multiplicative group acts by (ax, a<sup>−1</sup>y) and the moment map is xy.
+
+**Problem.** For this example the matching of period and L-function is a theorem of Tate. Let F be a non-archimedean local field with ring of integers O, residue field of q elements and uniformizer ϖ, and let χ be an unramified character of F<sup>×</sup>. With the units of O of measure 1, the integral of χ(x)\|x\|<sup>s</sup> over the nonzero elements of O is 1/(1 − χ(ϖ)q<sup>−s</sup>) for s of large real part, which is the local factor of the L-function of χ, and over a number field the integral over the ideles gives the Hecke L-function up to finitely many factors, with a functional equation.
+
+**How the definition helps.** The duality names the two sides: functions on the x-line give the period, and the one-dimensional representation of the dual group gives the L-function (our own). The local integral is a geometric series with one term for each power of ϖ, and the Fourier transform, which exchanges the x-line and the y-line, gives the functional equation through Poisson summation (our own). In the proposal the dual of this plane is the same plane for the dual multiplicative group, which the quoted abstract does not state (our own summary). For most other pairs of spaces the matching is still a conjecture (our own).
+
+**Wikipedia:** [Tate's thesis](https://en.wikipedia.org/wiki/Tate%27s_thesis). It says: “to lift the zeta function twisted by a Hecke character, i.e. a Hecke L-function, of a number field to a zeta integral”
+
+**Paper or page:** [Relative Langlands Duality](https://arxiv.org/abs/2409.04677). It says: “This duality pairs a Hamiltonian space for a group G with a Hamiltonian space under its dual group Ǧ”
+
+**Sources:**
+
+- [D. Ben-Zvi, Y. Sakellaridis, A. Venkatesh, Relative Langlands Duality (2024)](https://arxiv.org/abs/2409.04677)
+
+### Arthur parameters index the discrete spectrum of GLₙ by SL₂ blocks
+
+**Remember:** Add an SL₂, and split the space into its blocks.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 22E55, 11F72. arXiv math.NT, math.RT. Level 4: research.
+
+**Definition.** Over a local field, an Arthur parameter is a Langlands parameter with an additional SL₂(ℂ): a homomorphism from the domain of the Langlands parameters times SL₂(ℂ) into the L-group, with bounded image on the Weil group. Over a number field the needed domain is not known, so for GLₙ a global Arthur parameter is written as a formal sum of pairs (μ, d), with μ a cuspidal automorphic representation of GL<sub>m</sub>, standing for μ ⊗ Sym<sup>d−1</sup>. As a representation of SL₂(ℂ), the space splits into irreducible blocks, and SL₂(ℂ) has exactly one irreducible block of each dimension d, the symmetric power Sym<sup>d−1</sup> of ℂ². The pair (μ, d) has dimension m·d.
+
+**Problem.** Mœglin and Waldspurger proved that the discrete spectrum of GLₙ over a number field, taken modulo the center, consists of the representations attached to the pairs (μ, d), where μ is a unitary cuspidal automorphic representation of GL<sub>m</sub>, d is a positive integer and m·d = n. Each occurs with multiplicity one. The pairs with d = 1 give the cuspidal representations, and the pairs with m = 1 and d = n give the one-dimensional representations.
+
+**How the definition helps.** The pair (μ, d) is the Arthur parameter μ ⊗ Sym<sup>d−1</sup>, so the theorem says that the discrete spectrum is indexed by the parameters with a single pair (our own). The matrix diag(t, t⁻¹) in SL₂ acts on Sym<sup>d−1</sup> with eigenvalues t<sup>d−1</sup>, t<sup>d−3</sup>, …, t<sup>1−d</sup>, and these exponents are the shifts of μ that build the representation (our own). For the trivial representation of GLₙ the block Sym<sup>n−1</sup> gives the Frobenius eigenvalues q<sup>(n−1)/2</sup>, …, q<sup>(1−n)/2</sup> at a prime with q residue classes (our own). The work is the study of the residues of Eisenstein series, with multiplicity one for the cuspidal part due to Shalika and Piatetski-Shapiro.
+
+**Paper or page:** [Theta correspondence and simple factors in global Arthur parameters](https://arxiv.org/abs/2208.06566). It says: “b is an integer which is the dimension of an irreducible representation of SL₂”
+
+**Sources:**
+
+- [C. Mœglin and J.-L. Waldspurger, Le spectre résiduel de GL(n), Ann. Sci. École Norm. Sup. (4) 22 (1989), 605–674](https://doi.org/10.24033/asens.1595)
+
+### Counting copies of a representation states multiplicity one for cusp forms on GL<sub>n</sub>
+
+**Remember:** One copy, of any dimension.
+
+*Makes the theorem clean to state or prove.* MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 22E55. arXiv math.NT, math.RT. Level 4: research.
+
+**Definition.** Let π be an irreducible representation and V a larger representation of the same group. The multiplicity of π in V is the dimension of the space of intertwining operators from π to V. When V is a direct sum of irreducible representations, this is the number of summands isomorphic to π, and multiplicity one means that π occurs once. The representation π itself can have dimension greater than one: in block diagonal form, one block of size d is multiplicity one, and two equal blocks of size d is multiplicity two.
+
+**Problem.** Each irreducible admissible representation of GL<sub>n</sub>(𝔸) occurs at most once in the space of cusp forms with a given central character. Jacquet and Langlands proved this for n = 2, and Shalika and Piatetski-Shapiro for n &gt; 2. It fails for SL<sub>n</sub> with n &gt; 2.
+
+**How the definition helps.** The definition turns the theorem into a bound on a space of linear maps: the intertwining operators from π to the cusp forms have dimension at most 1 (our own). A cusp form on GL<sub>n</sub> is determined by one Fourier coefficient, taken along the upper triangular unipotent matrices with a generic character (our own). So an embedding of π into the cusp forms is determined by one Whittaker functional on π (our own). Such functionals form a space of dimension at most 1, because the local Whittaker functional is unique at every place. The work is this local uniqueness and the Fourier expansion of cusp forms on GL<sub>n</sub>.
+
+**Wikipedia:** [Multiplicity-one theorem](https://en.wikipedia.org/wiki/Multiplicity-one_theorem), [Cuspidal representation](https://en.wikipedia.org/wiki/Cuspidal_representation). It says: “occurs with multiplicity at most one in the space of cusp forms of central character ω”
+
+**Sources:**
+
+- [J. A. Shalika, The multiplicity one theorem for GL<sub>n</sub>, Ann. of Math. 100 (1974)](https://doi.org/10.2307/1971071)
+
+### Local components at almost all places determine a cuspidal representation of GL<sub>n</sub>
+
+**Remember:** One factor for each place, and almost all factors decide the whole.
+
+*Makes the theorem clean to state or prove.* MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 22E55, 22E50. arXiv math.NT, math.RT. Level 4: research.
+
+**Definition.** The adelic group G(𝔸) is built from the local groups G(F<sub>v</sub>), one for each place v of the number field F: the finite primes and the real or complex places. By Flath's theorem, an irreducible admissible representation π of G(𝔸) is a restricted tensor product of irreducible representations π<sub>v</sub> of the groups G(F<sub>v</sub>), each determined by π up to isomorphism. The representation π<sub>v</sub> is the local component of π at v. For all but finitely many v, π<sub>v</sub> has a vector fixed by the standard maximal compact subgroup, and the restricted tensor product uses these vectors.
+
+**Problem.** Two cuspidal automorphic representations of GL<sub>n</sub> whose local components are isomorphic at all but finitely many places are isomorphic. This is the strong multiplicity one theorem of Piatetski-Shapiro and of Jacquet and Shalika.
+
+**How the definition helps.** Without local components the theorem cannot be stated, because it compares two global objects one place at a time. The model is a tensor product of matrices: A ⊗ B acts on a tensor product of two spaces, and each factor acts on its own space (our own). For a classical newform, the local component at a prime p outside the level is determined by the Hecke eigenvalue at p and the character of the form (our own). So the theorem says that the Hecke eigenvalues at almost all primes determine the newform (our own). The work is the theory of L-functions of pairs of representations.
+
+**Wikipedia:** [Multiplicity-one theorem](https://en.wikipedia.org/wiki/Multiplicity-one_theorem). It says: “two cuspidal automorphic representations of the general linear group are isomorphic if their local components are isomorphic for all but a finite number of places”
+
+**Sources:**
+
+- [D. Flath, Decomposition of representations into tensor products, Proc. Sympos. Pure Math. 33, Part 1 (1979)](https://doi.org/10.1090/pspum/033.1/546596)
+- [H. Jacquet and J. A. Shalika, On Euler products and the classification of automorphic representations I, Amer. J. Math. 103 (1981)](https://doi.org/10.2307/2374103)
+
 ### Monodromy distinguishes Steinberg
 
 **Remember:** The Weil action can agree while monodromy differs.
@@ -8537,6 +9184,42 @@
 **Sources:**
 
 - [James Arthur and Laurent Clozel, Simple Algebras, Base Change, and the Advanced Theory of the Trace Formula (1989)](https://doi.org/10.1515/9781400882403)
+
+### The symmetric square transfers automorphic representations from GL₂ to GL₃
+
+**Remember:** Apply the map to every Satake matrix, then ask for a representation with those matrices.
+
+*Makes the theorem clean to state or prove.* MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 11F66, 22E55. arXiv math.NT, math.RT. Level 4: research.
+
+**Definition.** Take a homomorphism r between the complex dual groups of two reductive groups, for example the symmetric square from GL₂(ℂ) to GL₃(ℂ). A functorial transfer of an automorphic representation π along r is an automorphic representation of the second group whose Satake matrix is r(Aₚ) at almost every prime p, where Aₚ is the Satake matrix of π. Langlands functoriality is the conjecture that a transfer exists for every such r. It is open in general.
+
+**Problem.** Every cuspidal automorphic representation π of GL₂ over a number field has a symmetric square transfer to an automorphic representation of GL₃. The transfer is cuspidal exactly when π is not induced from a character of a quadratic extension, that is, when π is not isomorphic to its twist by a nontrivial quadratic character. Otherwise the transfer is a sum of smaller automorphic representations.
+
+**How the definition helps.** The definition turns a rule on 2 × 2 matrices, diag(α, β) ↦ diag(α², αβ, β²), into a precise claim about representations, one prime at a time (our own). Without Satake matrices there is no way to say which representation of GL₃ should correspond to π (our own). Gelbart and Jacquet proved this case in 1978. They used Shimura's integral for the symmetric-square L-function and a converse theorem for GL₃ (our own).
+
+**Wikipedia:** [Langlands program](https://en.wikipedia.org/wiki/Langlands_program). It says: “The functoriality conjecture states that a suitable homomorphism of L-groups is expected to give a correspondence between automorphic forms (in the global case) or representations (in the local case).”
+
+**Sources:**
+
+- [Stephen Gelbart and Hervé Jacquet, A relation between automorphic representations of GL(2) and GL(3), Ann. Sci. École Norm. Sup. (4) 11 (1978) 471–542](https://doi.org/10.24033/asens.1355)
+
+### Translates of cusp forms split into irreducible pieces with finite multiplicity
+
+**Remember:** Translate one form in every direction and split the span.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 22E55. arXiv math.NT, math.RT. Level 4: research.
+
+**Definition.** Let G be a reductive group, such as GL<sub>n</sub>, over a number field F with adele ring 𝔸. An automorphic form is a function on G(𝔸) that is unchanged under left multiplication by G(F) and satisfies smoothness, finiteness and growth conditions. The owner's picture takes one automorphic form, the space spanned by its translates, and the linear action on this space. An automorphic representation is an irreducible representation that is isomorphic to a quotient of one preserved subspace of automorphic forms by a smaller one, not only to a direct summand. At the real and complex places a translate of an automorphic form need not be one, so there only the Lie algebra and a maximal compact subgroup act (our own).
+
+**Problem.** The space of square-integrable cusp forms on G(𝔸) with a fixed unitary central character is a Hilbert space direct sum of irreducible unitary representations of G(𝔸). Each irreducible representation occurs with finite multiplicity.
+
+**How the definition helps.** The definition makes a space of functions into a linear action, so decomposing it is a question about linear maps (our own). A smooth function of compact support on G(𝔸) acts on cusp forms by averaging translates, and this operator is compact (our own). A compact self-adjoint operator has finite-dimensional eigenspaces for nonzero eigenvalues, as a symmetric matrix does, and this forces a discrete sum with finite multiplicities (our own). In each summand, the smooth vectors that are finite under the maximal compact subgroup form an automorphic representation (our own). The work is the compactness, which uses the vanishing of the integrals of a cusp form over unipotent radicals.
+
+**Wikipedia:** [Cuspidal representation](https://en.wikipedia.org/wiki/Cuspidal_representation), [Automorphic form](https://en.wikipedia.org/wiki/Automorphic_form). It says: “each irreducible subrepresentation occurs with finite multiplicity”
+
+**Sources:**
+
+- [A. Borel and H. Jacquet, Automorphic forms and automorphic representations, Proc. Sympos. Pure Math. 33, Part 1 (1979)](https://doi.org/10.1090/pspum/033.1/546598)
 
 ### Crystalline periods detect good reduction
 
@@ -8608,6 +9291,25 @@
 **Paper or page:** [Deformation Theory of Galois Representations and the Taylor--Wiles Method](https://arxiv.org/abs/2510.12202v1). It says: “We call the representing ring of it the universal lifting ring or universal framed deformation ring”
 
 **Sources:** none listed.
+
+### Frobenius traces equal Hecke eigenvalues for the Galois representations of eigenforms
+
+**Remember:** Two matrices at each good prime, one characteristic polynomial.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11F80 (Galois representations), 11R39, 11F11. arXiv math.NT. Level 4: research.
+
+**Definition.** Langlands reciprocity is the conjecture that each suitable n-dimensional representation of a Galois group of a number field matches an automorphic representation of GLₙ. To match means that at almost every prime p the Frobenius matrix on the Galois side and the Satake matrix on the automorphic side have the same characteristic polynomial. For a modular eigenform the visible part of the match is trace(Aₚ) = a(p). The conjecture is open in general.
+
+**Problem.** Let f be a normalized Hecke newform of weight k ≥ 2, level N and character ε, with coefficients a(n) in a number field E. For each prime ℓ and each place λ of E above ℓ, there is a continuous representation ρ of the Galois group of ℚ on a two-dimensional space over the completion of E at λ. It is unramified at every prime p not dividing ℓN, and there the Frobenius element has trace a(p) and determinant ε(p)pᵏ⁻¹.
+
+**How the definition helps.** The definition says what to compare: the characteristic polynomial X² − a(p)X + ε(p)pᵏ⁻¹ of a Frobenius matrix and the Hecke polynomial of f at p (our own). A Frobenius element is defined only up to conjugacy, and the trace and determinant do not see this choice (our own). Eichler and Shimura built ρ for k = 2 from the points of finite order on the Jacobian of a modular curve, and Deligne built it for k ≥ 2 from the cohomology of a family of elliptic curves (our own). The quoted sentence is the conjecture for Artin representations. The theorem here is a proved case for ℓ-adic representations (our own).
+
+**Wikipedia:** [Langlands program](https://en.wikipedia.org/wiki/Langlands_program). It says: “conjectured that every Artin L-function arising from a finite-dimensional representation of the Galois group of a number field is equal to one arising from an automorphic cuspidal representation”
+
+**Sources:**
+
+- [Kenneth A. Ribet and William A. Stein, Lectures on Modular Forms and Hecke Operators (version of 12 January 2017), Section 2.1](https://www.wstein.org/books/ribet-stein/main.pdf)
+- [Pierre Deligne, Formes modulaires et représentations ℓ-adiques, Séminaire Bourbaki 1968/69, exposé 355, Lecture Notes in Mathematics 179 (1971) 139–172](https://doi.org/10.1007/BFb0058810)
 
 ### Isogeny degrees determine pairing type
 
@@ -8775,6 +9477,25 @@
 
 - [J.-M. Fontaine, Représentations p-adiques des corps locaux (1ère partie), Modern Birkhäuser Classics (2007 reprint)](https://doi.org/10.1007/978-0-8176-4575-5_6)
 - [M. Kisin and W. Ren, Galois representations and Lubin–Tate groups, Documenta Mathematica 14 (2009) 441–461](https://doi.org/10.4171/dm/278)
+
+### The determinant of Frobenius makes the Galois representation of an eigenform odd
+
+**Remember:** Multiply the eigenvalues; the product is a character you can evaluate anywhere.
+
+*True by definition.* MSC 11F80 (Galois representations), 11F11. arXiv math.NT. Level 4: research.
+
+**Definition.** The determinant of Frobenius is the product of the eigenvalues of Aₚ, so det(Aₚ) = αβ in dimension two. Since det is multiplicative, g ↦ det ρ(g) is a one-dimensional representation. For the ℓ-adic representation ρ of a normalized Hecke eigenform of weight k, level N and character χ, det(Aₚ) = χ(p)p<sup>k−1</sup> for the arithmetic Frobenius at each prime p not dividing Nℓ.
+
+**Problem.** The ℓ-adic Galois representation of a normalized Hecke eigenform of weight k ≥ 1 is odd: complex conjugation has determinant −1.
+
+**How the definition helps.** The direct route would compute ρ(complex conjugation) from the construction of ρ (our own). The determinant avoids this, because a continuous character is fixed by its values at Frobenius elements, which are dense by Chebotarev’s theorem (our own). So det ρ is χ times the (k−1)th power of the ℓ-adic cyclotomic character, which sends Frobenius at p to p (our own). Complex conjugation gives χ(−1) = (−1)<sup>k</sup> for a nonzero form and (−1)<sup>k−1</sup> from the cyclotomic part, so the product is −1 (our own). The work is the construction of ρ, by Eichler, Shimura and Deligne for k ≥ 2 and by Deligne and Serre for k = 1.
+
+**Wikipedia:** [Serre's modularity conjecture](https://en.wikipedia.org/wiki/Serre%27s_modularity_conjecture). It says: “det(ρ<sub>f</sub>(Frob<sub>p</sub>)) = p<sup>k−1</sup> χ(p).”
+
+**Sources:**
+
+- [P. Deligne, Formes modulaires et représentations ℓ-adiques, Séminaire Bourbaki vol. 1968/69, Exposés 347–363, Lecture Notes in Mathematics, Springer, 139–172](https://doi.org/10.1007/BFb0058810)
+- [P. Deligne and J.-P. Serre, Formes modulaires de poids 1, Annales scientifiques de l'École normale supérieure 7 (1974), 507–530](https://doi.org/10.24033/asens.1277)
 
 ### The self-product prism gives a one-line criterion for crystalline lattices
 
@@ -12571,6 +13292,62 @@
 **Sources:**
 
 - [Marwa Ala Eddine, The norm residue symbol for formal Drinfeld modules](https://arxiv.org/abs/2211.10368v1)
+
+### Langlands parameters classify the representations of GLₙ over a p-adic field
+
+**Remember:** In the simplest case, a parameter is one diagonalizable matrix up to change of basis.
+
+*Makes the theorem clean to state or prove.* MSC 11S37 (Langlands-Weil conjectures, nonabelian class field theory), 22E50, 11F80. arXiv math.NT, math.RT. Level 4: research.
+
+**Definition.** Let F be a p-adic field with Weil group W<sub>F</sub>, a variant of its Galois group. A local Langlands parameter for GLₙ is an n-dimensional complex representation of W<sub>F</sub> together with a nilpotent matrix N such that wNw⁻¹ = ‖w‖N, taken up to change of basis, where the elements that lift Frobenius act by diagonalizable matrices. For a general group, a parameter is a homomorphism into the L-group, up to conjugation by the dual group. In the unramified case N = 0 and the inertia subgroup acts trivially, so the parameter is one diagonalizable Frobenius matrix up to conjugation, that is, a list of n nonzero eigenvalues without order.
+
+**Problem.** For a p-adic field F and each n, there is a unique family of bijections between the irreducible smooth representations of GLₙ(F) and the n-dimensional local Langlands parameters that matches the L-functions and ε-factors of pairs and agrees with local class field theory for n = 1. Harris and Taylor proved this, and Henniart gave a second proof.
+
+**How the definition helps.** The parameter is the object on the Galois side that the representations are matched with, so the theorem cannot be stated without it. The nilpotent matrix N is needed for a bijection, because representations of the Weil group alone do not account for representations such as the Steinberg representation (our own). On the unramified representations the bijection is given by the Satake parameters: n nonzero numbers without order, which are the eigenvalues of the Frobenius matrix (our own). Conjugate matrices give the same parameter, which is why only the eigenvalues count (our own).
+
+**Wikipedia:** [Local Langlands conjectures](https://en.wikipedia.org/wiki/Local_Langlands_conjectures). It says: “unique bijections π↔︎ρ<sub>π</sub> from equivalence classes of irreducible admissible representations π of GLₙ(F) to equivalence classes of continuous Frobenius semisimple complex n-dimensional Weil–Deligne representations”
+
+**Sources:**
+
+- [M. Harris and R. Taylor, The Geometry and Cohomology of Some Simple Shimura Varieties, Annals of Mathematics Studies 151, Princeton University Press (2001)](https://doi.org/10.1515/9781400837205)
+- [G. Henniart, Une preuve simple des conjectures de Langlands pour GL(n) sur un corps p-adique, Invent. Math. 139 (2000), 439–455](https://doi.org/10.1007/s002220050012)
+
+### The L-group states the Langlands correspondence for tori
+
+**Remember:** Keep the dual group, and remember how the field symmetries move it.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11S37 (Langlands-Weil conjectures, nonabelian class field theory), 22E50, 11R39. arXiv math.NT, math.RT. Level 4: research.
+
+**Definition.** Let G be a connected reductive group over a field F, with complex dual group Ĝ. The Galois group of F acts on the root datum of G, and so it acts on Ĝ by automorphisms that fix a chosen torus and a chosen set of simple roots. The L-group ᴸG is the semidirect product of Ĝ with the Galois group: the pairs (g, σ) with product (g, σ)(h, τ) = (g·σ(h), στ). For a split group the action is trivial. For the torus of elements of norm 1 in a quadratic extension E of F, the dual group is ℂ<sup>×</sup>, the invertible 1 by 1 matrices, and the nontrivial element of Gal(E/F) acts by z ↦ z⁻¹.
+
+**Problem.** Let T be a torus over a local field F, with dual torus T̂. Form the L-group of T with the Weil group W<sub>F</sub>, a variant of the Galois group, in place of the Galois group. Then the continuous characters of T(F) correspond one to one to the continuous homomorphisms from W<sub>F</sub> to the L-group that are the identity on the W<sub>F</sub> part, taken up to conjugation by T̂.
+
+**How the definition helps.** The dual torus alone cannot state this theorem, because the homomorphisms must respect the Galois action, and the L-group records that action. The norm 1 torus and F<sup>×</sup> have the same dual torus ℂ<sup>×</sup>, and only the inversion action tells them apart (our own). For T = F<sup>×</sup> the action is trivial, the homomorphisms are the characters of W<sub>F</sub>, and the theorem is local class field theory (our own). Langlands proved the general case from local class field theory for finite extensions of F (our own).
+
+**Wikipedia:** [Langlands dual group](https://en.wikipedia.org/wiki/Langlands_dual_group). It says: “The full L-group ᴸG is the semidirect product”
+
+**Sources:**
+
+- [R. P. Langlands, Representations of abelian algebraic groups, Pacific J. Math. 181 (1997), no. 3, 231–250](https://doi.org/10.2140/pjm.1997.181.231)
+- [A. Borel, Automorphic L-functions, in Automorphic Forms, Representations and L-Functions, Proc. Sympos. Pure Math. 33, Part 2 (1979), 27–61](https://doi.org/10.1090/pspum/033.2/546608)
+
+### Weil–Deligne representations describe ℓ-adic representations without the ℓ-adic topology
+
+**Remember:** A group action with open kernel on inertia, plus one nilpotent matrix.
+
+*Makes the theorem clean to state or prove.* MSC 11S37 (Langlands-Weil conjectures, nonabelian class field theory), 11F80, 22E50. arXiv math.NT, math.RT. Level 4: research.
+
+**Definition.** Let K be a p-adic field whose residue field has q elements. Its Weil group W is the set of Galois elements that act on the residue field of the algebraic closure by an integer power of the arithmetic Frobenius x ↦ x<sup>q</sup>, and ‖w‖ = qⁿ when w acts as x ↦ x<sup>qⁿ</sup>. A Weil–Deligne representation is a pair (r, N) on one finite-dimensional space: r is a representation of W that is trivial on an open subgroup of inertia, and N is a nilpotent map with r(w)Nr(w)⁻¹ = ‖w‖N. An example is r(w) = diag(‖w‖, 1), with N sending e₂ to e₁ and e₁ to zero.
+
+**Problem.** Let ℓ be a prime different from p. Then the continuous ℓ-adic representations of the Weil group of K, over an algebraic closure of ℚℓ, correspond one to one, up to isomorphism, with the Weil–Deligne representations over the same field.
+
+**How the definition helps.** The pair (r, N) uses only the discrete topology on the vector space, so the same objects make sense over ℂ and over any ℓ-adic field. Grothendieck’s monodromy theorem gives a nilpotent N with ρ(g) = exp(t(g)N) on an open subgroup of inertia, where t is the tame ℓ-adic character (our own). Fix a lift F of the arithmetic Frobenius and put r(Fⁿg) = ρ(Fⁿg)exp(−t(g)N) for g in inertia; this r is trivial on an open subgroup of inertia (our own). Other choices of F and t change the pair only up to isomorphism (our own). Some books, and a footnote on the quoted page, normalize ‖w‖ the other way, so that the geometric Frobenius gets the factor q (our own).
+
+**Wikipedia:** [Galois representation](https://en.wikipedia.org/wiki/Galois_representation). It says: “sets up a bijection between ℓ-adic representations of W<sub>K</sub> (over ℚ̄<sub>ℓ</sub>) and Weil–Deligne representations of W<sub>K</sub> over ℚ̄<sub>ℓ</sub>”
+
+**Sources:**
+
+- [P. Deligne, Les constantes des équations fonctionnelles des fonctions L, in Modular Functions of One Variable II, Lecture Notes in Mathematics 349, Springer (1973), 501–597](https://doi.org/10.1007/978-3-540-37855-6_7)
 
 ### Deleting one factor restores continuity
 
