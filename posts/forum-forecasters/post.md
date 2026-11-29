@@ -275,7 +275,7 @@ Profit rewards time and the size of bets as well as skill, and the site gives no
 
 ## Forums that are not covered
 
-- **Slate Star Codex.** The comments of the blog that came before Astral Codex Ten are not judged yet. A later version of this page will add them.
+- **Slate Star Codex.** The comments of the blog that came before Astral Codex Ten were not judged. A full copy of them takes many hours to fetch, and the fetch was stopped part way.
 - **Lobsters and Data Secrets Lox.** The `robots.txt` file of each forbids all automated reading, so neither was read.
 - **Metaculus.** Its interface needs an account token. It publishes its own leaderboards, which are a better record than its comments.
 - **OpenReview.** Its site and its interface ask each visitor to pass a check against automated reading.
