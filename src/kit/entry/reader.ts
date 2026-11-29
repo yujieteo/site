@@ -608,6 +608,8 @@ function wire(box: HTMLElement): void {
       const jump = button(section.title, "");
       jump.addEventListener("click", () => {
         go(locate(tokens, section.block, 0));
+        // The stage takes the focus, so that Space starts the reader and does not press this button again.
+        stage.focus({ preventScroll: true });
         stage.scrollIntoView({ block: "nearest" });
       });
       item.append(jump);
@@ -737,8 +739,8 @@ function wire(box: HTMLElement): void {
   document.addEventListener("keydown", (event) => {
     if (paper === null || event.altKey || event.ctrlKey || event.metaKey) return;
     const target = event.target instanceof Element ? event.target : null;
-    if (target?.closest("input, textarea, select, summary, a, [contenteditable]")) return;
-    const onButton = target?.closest("button, [role=button]") ?? null;
+    if (target?.closest("input, textarea, select, a, [contenteditable]")) return;
+    const onButton = target?.closest("button, [role=button], summary") ?? null;
     if (event.key === " " || (event.key === "Enter" && onButton === stage)) {
       // A focused button takes its own Space, except the stage, which is the reader.
       if (onButton !== null && onButton !== stage) return;
