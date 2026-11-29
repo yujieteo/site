@@ -1046,6 +1046,22 @@
 
 **Sources:** none listed.
 
+### The monodromy matrix of v′ = (A/x)v is exp(2πiA)
+
+**Remember:** Go once around the puncture and see which matrix you come back with.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34M35 (Singularities, monodromy and local behavior of solutions to ordinary differential equations in the complex domain, normal forms), 32S40. arXiv math.CA, math.AG. Level 2: later undergraduate.
+
+**Definition.** Take a family of vector spaces with a rule for transporting vectors along paths, where transport depends only on the path up to deformation with fixed endpoints. Transport around a closed loop at x returns to the space at x, so the whole trip is one invertible linear map of that space, called the monodromy of the loop, and in a basis it is the monodromy matrix. For a linear differential equation the spaces are the local solutions, and transport is analytic continuation along the path.
+
+**Problem.** Let A be a constant n × n complex matrix. For the equation v′(x) = (A/x)v(x) on the complex plane without 0, the monodromy matrix of a loop that goes once counterclockwise around 0 is exp(2πiA). For A with rows (0, 1) and (0, 0), the solutions are spanned by (1, 0) and (log x, 1), and the monodromy matrix has rows (1, 2πi) and (0, 1).
+
+**How the definition helps.** The definition needs only the solutions near one point and their continuation around the loop, not a single-valued formula on the whole punctured plane. The solutions are v(x) = exp(A log x)c for constant vectors c (our own). Along the loop log x increases by 2πi, so each solution comes back multiplied by exp(2πiA) (our own). The work is the existence and uniqueness theorem for linear equations, which makes continuation along a path well defined (our own).
+
+**Wikipedia:** [Monodromy](https://en.wikipedia.org/wiki/Monodromy). It says: “Linear differential equations defined in an open, connected set S in the complex plane have a monodromy group”
+
+**Sources:** none listed.
+
 ### Osgood bounds rule out waiting
 
 **Remember:** An infinite reciprocal integral prevents a solution from leaving zero separation.
@@ -1377,6 +1393,24 @@
 **Sources:**
 
 - [Exceptional Gegenbauer polynomials via isospectral deformation](https://arxiv.org/abs/2110.04059v1)
+
+### Horizontal vectors turn flat connections on a curve into local systems
+
+**Remember:** Solve v′ + Av = 0 on each patch, and the solutions are the transported vectors.
+
+*Makes the theorem clean to state or prove.* MSC 34M03 (Linear ordinary differential equations and systems in the complex domain), 32L05. arXiv math.AG, math.CA. Level 3: graduate.
+
+**Definition.** A connection ∇ on a vector bundle differentiates sections and obeys the product rule ∇(fv) = f′v + f∇v. On a coordinate patch of a curve with a basis, it is ∇v = v′(x) + A(x)v(x) for a matrix of functions A(x), and a section is horizontal when v′(x) + A(x)v(x) = 0. The connection is flat when its curvature is zero, which means that transport of horizontal vectors around small loops is trivial. On a curve there is only one variable, so every holomorphic connection is flat.
+
+**Problem.** On a Riemann surface X, sending a holomorphic vector bundle with a holomorphic connection to its horizontal sections is an equivalence onto the local systems of finite-dimensional complex vector spaces. For connected X these are the finite-dimensional complex representations of the fundamental group of X.
+
+**How the definition helps.** On a small disc the equation v′ + A(x)v = 0 has exactly one solution for each starting vector (our own). So the horizontal sections on a disc form an n-dimensional space, and they agree on overlaps of discs, which makes them a local system (our own). In the other direction, a local system L gives the bundle of functions with values in L, with the connection that differentiates the functions (our own). The work is the existence and uniqueness theorem for linear differential equations (our own).
+
+**Wikipedia:** [Riemann–Hilbert correspondence](https://en.wikipedia.org/wiki/Riemann%E2%80%93Hilbert_correspondence). It says: “The problem is usually formulated as a correspondence between flat connections on algebraic vector bundles and representations of the fundamental group.”
+
+**Sources:**
+
+- [P. Deligne, Équations différentielles à points singuliers réguliers, Lecture Notes in Mathematics 163 (1970)](https://doi.org/10.1007/BFb0061194)
 
 ### Regular singularities prevent exponential blow-up
 

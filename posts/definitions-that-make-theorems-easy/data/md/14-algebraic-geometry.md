@@ -1425,6 +1425,24 @@
 - [J. Alper, Stacks and Moduli (lecture notes), theorem titled Characterization of Deligne–Mumford Stacks](https://sites.math.washington.edu//~jarod/moduli.pdf)
 - [P. Deligne, D. Mumford, The irreducibility of the space of curves of given genus, Publ. Math. IHÉS 36 (1969) 75–109](https://doi.org/10.1007/bf02684599)
 
+### Lattice bases show that simple Hecke modifications at a point form a projective space
+
+**Remember:** Multiply one basis vector by t, and remember which hyperplane you kept.
+
+*True by definition. Confidence: medium.* MSC 14D24 (Geometric Langlands program (algebro-geometric aspects)), 14H60. arXiv math.AG, math.RT. Level 3: graduate.
+
+**Definition.** Let E be a rank n vector bundle on a curve, and let t be a function that vanishes to first order at a point x. A Hecke modification of E at x is a bundle E′ with an isomorphism to E away from x, and in the simplest case E′ is a subsheaf of E with E/E′ one-dimensional. In a basis near x this replaces (e<sub>1</sub>, e<sub>2</sub>, …, e<sub>n</sub>) by (te<sub>1</sub>, e<sub>2</sub>, …, e<sub>n</sub>), and away from x the two bases span the same bundle because t is invertible there.
+
+**Problem.** The modifications E′ ⊂ E at x with one-dimensional quotient correspond exactly to the hyperplanes in the fibre E<sub>x</sub>, so they form a projective space of dimension n − 1. Over a field with q elements and at a rational point x, a rank 2 bundle has exactly q + 1 of them, each of degree deg E − 1.
+
+**How the definition helps.** The quotient E/E′ is one-dimensional, so t acts on it as zero and tE ⊂ E′ ⊂ E (our own). So E′ is fixed by its image in E/tE, which is the fibre E<sub>x</sub>, and this image is a hyperplane, spanned by e<sub>2</sub>, …, e<sub>n</sub> in the basis above (our own). The quoted page counts three sublattices of index 2 in a lattice of rank 2, which is q + 1 for q = 2. The usual route counts the q + 1 cosets in a double coset of GL₂ over a local field, and here the work moves into the translation between bundles near x and lattices over power series (our own).
+
+**Wikipedia:** [Hecke operator](https://en.wikipedia.org/wiki/Hecke_operator). It says: “For example, with n = 2 and two dimensions, there are three such Λ′.”
+
+**Sources:**
+
+- [Edward Frenkel, Lectures on the Langlands Program and Conformal Field Theory (2005)](https://arxiv.org/abs/hep-th/0512172)
+
 ### Defining the blowup by a universal property makes it intrinsic
 
 **Remember:** The blowup is the first place where the centre becomes a divisor.
@@ -1656,6 +1674,22 @@
 
 - [Jean-Pierre Serre, Un théorème de dualité, Commentarii Mathematici Helvetici 29 (1955) 9–26](https://doi.org/10.1007/BF02564268)
 - [Robin Hartshorne, Residues and Duality, Lecture Notes in Mathematics 20 (1966)](https://doi.org/10.1007/BFb0080482)
+
+### The product rule excludes torsion, so finitely generated D-modules are bundles with connection
+
+**Remember:** If you can differentiate it, it cannot live at one point and stay small.
+
+*Rules out counterexamples.* MSC 14F10 (Differentials and other special sheaves; D-modules; Bernstein-Sato ideals and polynomials), 16S32. arXiv math.AG, math.RA. Level 3: graduate.
+
+**Definition.** A D-module on the line is a vector space M on which polynomials act by multiplication and an operator D acts by differentiation, with the product rule D(fm) = f′m + f·Dm. The simplest example is the space of polynomials, with X acting as multiplication by x and D as d/dx. On a smooth variety over a field of characteristic zero, a D-module is a sheaf of modules over the sheaf of differential operators.
+
+**Problem.** A D-module that is finitely generated as a module over the functions is locally free, so it is a vector bundle with a flat connection. On the line it is the space of vectors of n polynomials, with D acting as d/dx + A(x) for a matrix of polynomials A(x).
+
+**How the definition helps.** A finitely generated module over the polynomials can have torsion, such as a space supported at one point a, and the product rule excludes this (our own). If (x − a)m = 0 and m ≠ 0, then (x − a)<sup>j</sup> D<sup>j</sup> m = (−1)<sup>j</sup> j! m ≠ 0, so no fixed power of x − a kills every D<sup>j</sup> m (our own). So a D-module with torsion is never finitely generated over the functions, and a finitely generated module without torsion over the polynomials is free (our own). The delta module at a point, spanned by the D<sup>j</sup> m, is the example that the hypothesis excludes (our own).
+
+**Wikipedia:** [D-module](https://en.wikipedia.org/wiki/D-module). It says: “A D<sub>X</sub>-module that is coherent as an O<sub>X</sub>-module can be shown to be necessarily locally free (of finite rank).”
+
+**Sources:** none listed.
 
 ### Coordinate crossings allow small poles
 
@@ -2842,6 +2876,24 @@ $$”
 - [S. He, R. Mazzeo, X. Na and R. Wentworth, The Algebraic and Analytic Compactifications of the Hitchin Moduli Space, Moduli 1 (2024) e2](https://arxiv.org/abs/2304.08198)
 - [N. J. Hitchin, The Self-Duality Equations on a Riemann Surface, Proceedings of the London Mathematical Society s3-55 (1987)](https://doi.org/10.1112/plms/s3-55.1.59)
 
+### Transition matrices turn bundles on the projective line into one matrix factorization
+
+**Remember:** A bundle on the sphere is one matrix of Laurent polynomials, and it can be made diagonal.
+
+*Makes the theorem clean to state or prove.* MSC 14H60 (Vector bundles on curves and their moduli), 32L05. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A vector bundle of rank n on a curve attaches an n-dimensional vector space to every point, in a way that varies smoothly with the point. On each small patch of the curve one can choose a basis, and on the overlap of two patches an invertible matrix of functions g<sub>ij</sub> changes one basis into the other. These matrices satisfy g<sub>ij</sub>g<sub>jk</sub> = g<sub>ik</sub>, and two sets of them give the same bundle when they differ by a change of basis on each patch.
+
+**Problem.** Every holomorphic vector bundle on the complex projective line is a direct sum 𝒪(a<sub>1</sub>) ⊕ … ⊕ 𝒪(a<sub>n</sub>) of line bundles, and the integers a<sub>i</sub> are unique up to order. In matrix terms, every invertible matrix g(t) of Laurent polynomials factors as A(t)·diag(t<sup>a<sub>1</sub></sup>, …, t<sup>a<sub>n</sub></sup>)·B(1/t), where A is invertible over the polynomials in t and B is invertible over the polynomials in 1/t.
+
+**How the definition helps.** The projective line has two patches, where t is finite and where 1/t is finite, and every bundle on either patch has a basis (our own). So a bundle is one transition matrix g(t) on the overlap, and a change of basis on the two patches replaces g(t) by A(t)g(t)B(1/t) (our own). The classification of bundles becomes a normal form for matrices. The work is the factorization itself, which is Birkhoff factorization (our own).
+
+**Wikipedia:** [Birkhoff–Grothendieck theorem](https://en.wikipedia.org/wiki/Birkhoff%E2%80%93Grothendieck_theorem). It says: “every holomorphic vector bundle over ℂℙ¹ is a direct sum of holomorphic line bundles”
+
+**Sources:**
+
+- [A. Grothendieck, Sur la classification des fibrés holomorphes sur la sphère de Riemann, Amer. J. Math. 79 (1957)](https://doi.org/10.2307/2372388)
+
 ### A holomorphic volume form makes Calabi–Yau threefold complex moduli number h<sup>(2,1)</sup>
 
 **Remember:** Feeding vectors into the volume form turns tangent vectors into 2-forms.
@@ -3107,6 +3159,22 @@ $$”
 **nLab:** [affine Grassmannian](https://ncatlab.org/nlab/show/affine+Grassmannian). It says: “An R-family of lattices in k((t))ⁿ is a finitely generated projective submodule Λ of R((t))ⁿ such that Λ ⊗<sub>R</sub>\[\[t\]\] R((t)) = R((t))ⁿ.”
 
 **Wikipedia:** [Affine Grassmannian](https://en.wikipedia.org/wiki/Affine_Grassmannian). It says: “When G is a reductive group, Gr<sub>G</sub> is in fact ind-projective, i.e., an inductive limit of projective schemes.”
+
+**Sources:** none listed.
+
+### Lattices in Laurent series are bundles on a curve with a basis away from one point
+
+**Remember:** A lattice is the trivial bundle, changed at one point.
+
+*Makes the theorem clean to state or prove.* MSC 14M15 (Grassmannians, Schubert varieties, flag manifolds), 14D24, 22E67. arXiv math.AG, math.RT. Level 3: graduate.
+
+**Definition.** Let k((t)) be the field of Laurent series and k\[\[t\]\] the ring of power series. A lattice is a k\[\[t\]\]-submodule of k((t))<sup>n</sup> spanned by n vectors that are also a basis of k((t))<sup>n</sup>, and the affine Grassmannian of GLₙ is the space of all lattices. An invertible matrix g of Laurent series gives the lattice g·k\[\[t\]\]<sup>n</sup>, so the lattices are the cosets GLₙ(k((t)))/GLₙ(k\[\[t\]\]).
+
+**Problem.** Fix a smooth curve X over k, a k-point x and a coordinate t that vanishes to first order at x. Then lattices correspond exactly to pairs of a rank n bundle E on X and a basis of E on X without x, up to isomorphism. So the affine Grassmannian is the space of all modifications of the trivial bundle at x.
+
+**How the definition helps.** Given the pair, the basis away from x writes each section of E near x as a vector of Laurent series, and these vectors form a lattice (our own). Given a lattice, glue the trivial bundle on X without x to the lattice on the formal disc at x. The formal disc is not an open set, so ordinary gluing of bundles does not apply (our own). The work is the Beauville–Laszlo theorem, which allows this gluing.
+
+**Wikipedia:** [Affine Grassmannian](https://en.wikipedia.org/wiki/Affine_Grassmannian), [Beauville–Laszlo theorem](https://en.wikipedia.org/wiki/Beauville%E2%80%93Laszlo_theorem). It says: “By the Beauville–Laszlo theorem, it is also possible to specify this data by fixing an algebraic curve X over k, a k-point x on X, and taking E to be a G-bundle on X<sub>A</sub> and φ a trivialization on (X − x)<sub>A</sub>.”
 
 **Sources:** none listed.
 
@@ -4367,6 +4435,24 @@ $$”
 
 - [Ben Moore, The de Rham period map for punctured elliptic curves and the KZB equation](https://arxiv.org/abs/2306.02171)
 
+### Scaling the derivative by ℏ joins flat connections to Higgs fields
+
+**Remember:** Turn ℏ down to zero and the derivative goes away, but the matrix stays.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14D20 (Algebraic moduli problems, moduli of vector bundles), 53C07. arXiv math.AG, math.DG. Level 4: research.
+
+**Definition.** Let ℏ be a number. An ℏ-connection on a vector bundle, also called a λ-connection, is a rule ∇ on sections with the scaled product rule ∇(fv) = ℏf′v + f∇v, and on a coordinate patch with a basis it is ℏD + A(x), where D is differentiation and A(x) is a matrix of functions. At ℏ = 1 it is a connection. At ℏ = 0 the rule becomes ∇(fv) = f∇v, so ∇ is multiplication by the matrix A(x) in that coordinate, and such a ∇ is called a Higgs field.
+
+**Problem.** For ℏ ≠ 0, dividing by ℏ turns the ℏ-connections on a bundle into its connections, one to one, and the ℏ-connections at ℏ = 0 are exactly the Higgs fields. So on a compact Riemann surface the bundles with an ℏ-connection, for all ℏ at once, form one family over the ℏ-line that joins bundles with a connection at ℏ = 1 to Higgs bundles at ℏ = 0.
+
+**How the definition helps.** Both statements follow from the scaled product rule in one line (our own). If ℏ ≠ 0, then ∇/ℏ obeys the usual product rule, and if ℏ = 0, then ∇ commutes with multiplication by functions, so it is a matrix of functions in each basis (our own). Simpson reads Deligne's space of λ-connections as the Hodge filtration on the moduli of flat connections, and building that space as a moduli space is where the work goes. The harmonic metrics of Corlette and Simpson give a deeper link, a homeomorphism between the two moduli spaces, and that needs hard analysis (our own).
+
+**Paper or page:** [The Hodge filtration on nonabelian cohomology](https://arxiv.org/abs/alg-geom/9604005). It says: “the interpretation of Deligne's space of λ-connections as the Hodge filtration of the nonabelian de Rham cohomology”
+
+**Sources:**
+
+- [C. Simpson, The Hodge filtration on nonabelian cohomology (1996)](https://arxiv.org/abs/alg-geom/9604005)
+
 ### An equivariant-integral definition makes the Nekrasov partition function a sum over partitions
 
 **Remember:** Fixed sheaves are tuples of Young diagrams, so instanton sums become partition sums.
@@ -4477,6 +4563,22 @@ $$”
 
 - [Emiliano Ambrosi, Olivier de Gaay Fortman, Topological groupoids with involution and real algebraic stacks, arXiv:2504.02760 (2025)](https://arxiv.org/abs/2504.02760v2)
 
+### Keeping automorphisms gives the moduli of rank n bundles the constant dimension n<sup>2</sup>(g − 1)
+
+**Remember:** Count deformations, then subtract symmetries.
+
+*Makes the theorem clean to state or prove.* MSC 14D23 (Stacks and moduli problems), 14H60, 14D20. arXiv math.AG. Level 4: research.
+
+**Definition.** Fix a smooth connected projective curve X over an algebraically closed field. The moduli stack Bun<sub>n</sub> sends each test space S to the rank n vector bundles on X × S together with their isomorphisms. So a point of Bun<sub>n</sub> is a bundle with its group of automorphisms, as a vector space comes with its invertible self-maps, and Bun<sub>G</sub> does the same for principal G-bundles, with Bun<sub>n</sub> the case G = GLₙ.
+
+**Problem.** Let X have genus g. Then Bun<sub>n</sub> is a smooth algebraic stack of dimension n<sup>2</sup>(g − 1), and for a connected reductive group G, Bun<sub>G</sub> is smooth of dimension (g − 1) dim G. For g = 0 the dimension is −n<sup>2</sup>, and the trivial bundle shows why: it has no deformations, and its automorphism group GLₙ has dimension n<sup>2</sup>.
+
+**How the definition helps.** The dimension of a stack at a point is the dimension of the deformations minus the dimension of the automorphisms, here h<sup>1</sup>(X, End E) − h<sup>0</sup>(X, End E) (our own). The bundle End E has rank n<sup>2</sup> and degree 0, so the Riemann–Roch theorem gives n<sup>2</sup>(g − 1) for every E, while each of the two numbers jumps from bundle to bundle (our own). There are no obstructions, because H<sup>2</sup> vanishes on a curve (our own). The work is in showing that Bun<sub>n</sub> is an algebraic stack.
+
+**Wikipedia:** [Moduli stack of principal bundles](https://en.wikipedia.org/wiki/Moduli_stack_of_principal_bundles). It says: “It is known that Bun<sub>G</sub>(X) is a smooth stack of dimension (g(X) − 1) dim G where g(X) is the genus of X.”
+
+**Sources:** none listed.
+
 ### Regular stacks are those where every bounded coherent complex is perfect
 
 **Remember:** Regular means every coherent sheaf has a finite vector bundle resolution.
@@ -4569,6 +4671,49 @@ $$”
 - [R. Donagi, T. Pantev, Langlands duality for Hitchin systems, Inventiones mathematicae 189 (2012) 653–735](https://doi.org/10.1007/s00222-012-0373-8)
 - [A. Kapustin, E. Witten, Electric-magnetic duality and the geometric Langlands program, Communications in Number Theory and Physics 1 (2007) 1–236](https://doi.org/10.4310/CNTP.2007.v1.n1.a1)
 
+### Feigin–Frenkel duality inverts the shifted level, so the Virasoro charge is the same at t and 1/t
+
+**Remember:** Twist by a level on one side, and by the inverse level on the dual side.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14D24 (Geometric Langlands program (algebro-geometric aspects)), 17B69, 81R10. arXiv math.AG, math.QA. Level 4: research.
+
+**Definition.** A twisted D-module on Bun<sub>G</sub> is a module over the differential operators that act on sections of a power of a line bundle, where the power may be any complex number. The twist is measured by a level, an invariant symmetric bilinear form on the Lie algebra of G, which is one number for a simple group. Quantum geometric Langlands is the conjecture that the twisted D-modules on Bun<sub>G</sub> at a level are equivalent to the twisted D-modules on Bun of the dual group at the dual level, which after a shift by the critical level is the inverse of the level, up to a sign and a factor fixed by conventions.
+
+**Problem.** Feigin and Frenkel proved a local form of this duality. For a simple Lie algebra 𝔤 and a generic level k, the W-algebra of 𝔤 at level k is isomorphic to the W-algebra of the Langlands dual Lie algebra at the level ǩ with r(k + h<sup>∨</sup>)(ǩ + ȟ<sup>∨</sup>) = 1, where h<sup>∨</sup> and ȟ<sup>∨</sup> are the dual Coxeter numbers of the two algebras and r is the largest number of lines joining two nodes of the Dynkin diagram. For 𝔰𝔩₂ the W-algebra is the Virasoro algebra of central charge 13 − 6t − 6/t with t = k + 2, which is the same for t and 1/t.
+
+**How the definition helps.** The level is what makes the duality statable, since without a twist there is no parameter to invert (our own). For 𝔰𝔩₂ the check is one line: the Virasoro algebra depends only on its central charge, and the quoted formula at N = 2 gives 1 − 6(1/t + t − 2) = 13 − 6t − 6/t (our own). The link from this local theorem to the conjecture on Bun<sub>G</sub> is our own remark. The quoted paper of Zhao builds the space of levels and the twisted D-modules for every level, and the work for general 𝔤 is the proof of Feigin and Frenkel.
+
+**Wikipedia:** [W-algebra](https://en.wikipedia.org/wiki/W-algebra). It says: “The central charge of the W(N) algebra is given in terms of the level k of the affine Lie algebra by c<sub>W(N)</sub> = (N − 1)(1 − N(N + 1)(1/(k + N) + k + N − 2))”
+
+**Paper or page:** [Quantum parameters of the geometric Langlands theory](https://arxiv.org/abs/1708.05108). It says: “whose module categories give rise to twisted D-modules on Bun<sub>G</sub> as well as quasi-coherent sheaves on the DG stack LocSys<sub>G</sub>”
+
+**Sources:**
+
+- [Yifei Zhao, Quantum parameters of the geometric Langlands theory (2017)](https://arxiv.org/abs/1708.05108)
+- [B. Feigin, E. Frenkel, Duality in W-algebras, Internat. Math. Res. Notices 1991, no. 6, 75–82](https://doi.org/10.1155/S1073792891000119)
+
+### Hecke eigensheaves state geometric Langlands for GLₙ, where a local system is the eigenvalue
+
+**Remember:** Tv = λv, with a sheaf for v and a fibre of a local system for λ.
+
+*Makes the theorem clean to state or prove.* MSC 14D24 (Geometric Langlands program (algebro-geometric aspects)), 11R39. arXiv math.AG, math.RT. Level 4: research.
+
+**Definition.** Let E be a local system of rank n on a curve X. A Hecke eigensheaf with eigenvalue E is a nonzero sheaf F on Bun<sub>n</sub> with an isomorphism H(F) ≅ E ⊠ F, where H is the standard Hecke functor taken at all points of X at once. At one point x it reads H<sub>x</sub>(F) ≅ E<sub>x</sub> ⊗ F, which is Tv = λv with the fibre E<sub>x</sub> in the place of the number λ.
+
+**Problem.** Let X be a smooth, projective, geometrically connected curve over a finite field. Let E be an ℓ-adic local system of rank n on X that stays irreducible over the algebraic closure of the field. Then there is a perverse sheaf on Bun<sub>n</sub>, irreducible on each connected component, that is a Hecke eigensheaf with eigenvalue E.
+
+**How the definition helps.** The theorem says that every eigenvalue of this kind has an eigenvector, so it cannot be stated without the definition. A number cannot record how the eigenvalue changes with x, and the local system E does (our own). Deligne proved the case n = 1 and Drinfeld the case n = 2. Frenkel, Gaitsgory and Vilonen reduced the general case to a vanishing statement and proved that over finite fields with results of Lafforgue, and Gaitsgory later proved the vanishing statement in general (our own summary).
+
+**Wikipedia:** [Geometric Langlands correspondence](https://en.wikipedia.org/wiki/Geometric_Langlands_correspondence). It says: “The geometric Langlands conjecture was proved for GL(1) by Pierre Deligne and for GL(2) by Drinfeld in 1983.”
+
+**Paper or page:** [On the geometric Langlands conjecture](https://arxiv.org/abs/math/0012255). It says: “we prove this vanishing conjecture, and hence the geometric Langlands conjecture, in the case when the ground field is finite”
+
+**Sources:**
+
+- [E. Frenkel, D. Gaitsgory, K. Vilonen, On the geometric Langlands conjecture, J. Amer. Math. Soc. 15 (2002)](https://doi.org/10.1090/S0894-0347-01-00388-5)
+- [V. G. Drinfeld, Two-dimensional ℓ-adic representations of the fundamental group of a curve over a finite field and automorphic forms on GL(2), Amer. J. Math. 105 (1983)](https://doi.org/10.2307/2374382)
+- [D. Gaitsgory, On a vanishing conjecture appearing in the geometric Langlands correspondence (2002)](https://arxiv.org/abs/math/0204081)
+
 ### Multiplicative local systems on the Picard variety are Hecke eigensheaves for GL₁
 
 **Remember:** Translation by 𝒪(x) multiplies a character sheaf by its value at 𝒪(x).
@@ -4607,6 +4752,24 @@ $$”
 
 - [D. Arinkin, D. Gaitsgory, Singular support of coherent sheaves, and the geometric Langlands conjecture, arXiv:1201.6343 (2012)](https://arxiv.org/abs/1201.6343)
 - [D. Gaitsgory, S. Raskin, Proof of the geometric Langlands conjecture I: construction of the functor, arXiv:2405.03599 (2024)](https://arxiv.org/abs/2405.03599)
+
+### Pull and push along the Hecke correspondence gives the Hecke operator on Frobenius traces
+
+**Remember:** Pull back to the edges, then push forward to the other end.
+
+*True by definition. Confidence: medium.* MSC 14D24 (Geometric Langlands program (algebro-geometric aspects)), 11F25. arXiv math.AG, math.RT. Level 4: research.
+
+**Definition.** The Hecke operator at x sends a function f on bundles to the function whose value at E is the sum of f(E′) over the allowed modifications E′ of E at x. This is multiplication by the matrix that counts edges. The Hecke functor H<sub>x</sub> does the same to a sheaf F on Bun<sub>n</sub>: it pulls F back to the Hecke correspondence along the map to E′ and pushes it forward along the map to E, with compact supports and a shift and twist that we omit.
+
+**Problem.** Let the curve be smooth, projective and geometrically connected over a finite field, let x be a rational point, and let F be a complex of ℓ-adic sheaves on Bun<sub>n</sub> whose trace-of-Frobenius function on bundles is f<sub>F</sub>. Then the function of H<sub>x</sub>(F) is the Hecke operator at x applied to f<sub>F</sub>, up to the sign and power of q that come from the shift and twist.
+
+**How the definition helps.** Defining the Hecke functor by pull and push, rather than stalk by stalk, makes the comparison follow from two general rules (our own). Pull back turns a function into its composite with the map, and push forward sums over the rational points of each fibre, by the Grothendieck–Lefschetz trace formula and proper base change (our own). The fibre over E is the projective space of modifications of E, so the sum is the sum over neighbours, and no matrix entries are computed (our own).
+
+**Wikipedia:** [Hecke eigensheaf](https://en.wikipedia.org/wiki/Hecke_eigensheaf). It says: “It is an object that is a tensor-multiple of itself when formed under the integral transform of a Hecke correspondence.”
+
+**Sources:**
+
+- [Edward Frenkel, Lectures on the Langlands Program and Conformal Field Theory (2005)](https://arxiv.org/abs/hep-th/0512172)
 
 ### Generalized pairs make adjunction hold for log canonical centers of any codimension
 

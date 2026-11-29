@@ -1595,6 +1595,24 @@
 
 **Sources:** none listed.
 
+### The Yang–Baxter equation is the braid relation, so R-matrices give braid group representations
+
+**Remember:** Swap with a twist, and three strands still cross consistently.
+
+*True by definition.* MSC 16T25 (Yang-Baxter equations), 20F36, 17B37. arXiv math.QA, math.RT. Level 3: graduate.
+
+**Definition.** Let P be the usual swap on V ⊗ V, which sends v ⊗ w to w ⊗ v. An R-matrix is an invertible map R of V ⊗ V that satisfies the Yang–Baxter equation R<sub>12</sub>R<sub>13</sub>R<sub>23</sub> = R<sub>23</sub>R<sub>13</sub>R<sub>12</sub> on V ⊗ V ⊗ V, where R<sub>ij</sub> acts on factors i and j, and its braiding Ř = PR is the swap modified by R. For Ř the equation reads (Ř ⊗ 1)(1 ⊗ Ř)(Ř ⊗ 1) = (1 ⊗ Ř)(Ř ⊗ 1)(1 ⊗ Ř), which says that the two ways of exchanging three factors agree.
+
+**Problem.** If Ř is the braiding of an R-matrix, then sending the i-th generator of the braid group on n strands to Ř on factors i and i + 1 of V<sup>⊗n</sup> gives a representation of the braid group. For the quantum group of 𝔰𝔩₂ on V with basis e<sub>1</sub>, e<sub>2</sub>, one braiding multiplies e<sub>1</sub> ⊗ e<sub>1</sub> and e<sub>2</sub> ⊗ e<sub>2</sub> by q, sends e<sub>1</sub> ⊗ e<sub>2</sub> to (q − q<sup>−1</sup>)e<sub>1</sub> ⊗ e<sub>2</sub> + e<sub>2</sub> ⊗ e<sub>1</sub>, and sends e<sub>2</sub> ⊗ e<sub>1</sub> to e<sub>1</sub> ⊗ e<sub>2</sub>. It satisfies (Ř − q)(Ř + q<sup>−1</sup>) = 0, so it gives a representation of the Hecke algebra of the symmetric group, and at q = 1 it is the symmetric group permuting the factors.
+
+**How the definition helps.** The braid group has generators σ<sub>1</sub>, …, σ<sub>n−1</sub> with two kinds of relations. The relation σ<sub>i</sub>σ<sub>i+1</sub>σ<sub>i</sub> = σ<sub>i+1</sub>σ<sub>i</sub>σ<sub>i+1</sub> is the Yang–Baxter equation for Ř, and σ<sub>i</sub>σ<sub>j</sub> = σ<sub>j</sub>σ<sub>i</sub> for i and j far apart holds because the two maps act on different factors (our own). The quadratic equation is a check on a 4 × 4 matrix (our own). The work is Artin's theorem that these relations present the braid group (our own).
+
+**Wikipedia:** [Yang–Baxter equation](https://en.wikipedia.org/wiki/Yang%E2%80%93Baxter_equation). It says: “a representation of the braid group, B<sub>n</sub>, can be constructed on V<sup>⊗n</sup>”
+
+**Sources:**
+
+- [M. Jimbo, A q-analogue of U(𝔤𝔩(N+1)), Hecke algebra, and the Yang–Baxter equation, Lett. Math. Phys. 11 (1986)](https://doi.org/10.1007/BF00400222)
+
 ### Strong gradings recover modules
 
 **Remember:** Strong: each pair of pieces multiplies onto the whole product piece.
