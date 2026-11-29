@@ -1,6 +1,7 @@
 """Calibrate, fit, summarise and forecast. See research/singapore-food/prereg.md.
 
-    run.py sbc    50 fake datasets, each with the shape of 1,500 random real places; writes derived/sbc.md
+    run.py sbc K      share K (0 or 1) of 50 fake datasets, each with the shape of 1,500 random real places
+    run.py sbc merge  pools the shares and writes derived/sbc.md
     run.py fit    the real fit; writes derived/*.tsv and derived/fit.md
     run.py freeze copies the forecasts of the fit to forecasts.tsv, once, when the calibration and the fit have passed
 
@@ -44,11 +45,13 @@ def gates(idata) -> dict:
     return {"max_rhat": worst_r, "min_ess_bulk": worst_e, "divergences": div, "pass": worst_r < 1.01 and worst_e > 400 and div == 0}
 
 
-def sbc(n: int = 50, size: int = 1500) -> None:
+def sbc_part(part: int, parts: int, n: int = 50, size: int = 1500) -> None:
+    """One share of the n fake datasets. Each share has its own random stream, so the shares can run side by side."""
     real, _ = assemble()
-    rng = np.random.default_rng(SEED)
+    rng = np.random.default_rng([SEED, part])
+    mine = [k for k in range(n) if k % parts == part]
     ranks_all, rows = [], []
-    for k in range(n):
+    for k in mine:
         shape = subsample(real, size, rng)
         fake, truth = simulate(shape, rng)
         idata = fit(fake, draws=500, tune=500, chains=4, seed=1000 + k)
@@ -57,22 +60,30 @@ def sbc(n: int = 50, size: int = 1500) -> None:
         g = gates(idata)
         rows.append((k, g["max_rhat"], g["min_ess_bulk"], g["divergences"]))
         print(f"sbc {k + 1}/{n}  rhat {g['max_rhat']:.3f}  ess {g['min_ess_bulk']:.0f}  div {g['divergences']}", flush=True)
-    allr = np.concatenate(ranks_all)
+    OUT.mkdir(parents=True, exist_ok=True)
+    np.savez(OUT / f"sbc_part{part}.npz", ranks=np.concatenate(ranks_all), rows=np.array(rows))
+
+
+def sbc_merge(parts: int, n: int = 50, size: int = 1500) -> None:
+    got = [np.load(OUT / f"sbc_part{k}.npz") for k in range(parts)]
+    allr = np.concatenate([g["ranks"] for g in got])
+    rows = np.concatenate([g["rows"] for g in got])
     counts = np.histogram(allr, bins=10, range=(0, 101))[0]
     stat, p = chisquare(counts)
-    OUT.mkdir(parents=True, exist_ok=True)
     lines = [
         "# Calibration on fake data",
         "",
-        f"Run {date.today().isoformat()}: {n} fake datasets drawn from the priors. Each has the shape of a random sample of {size} real places with their pairs and price rows. 4 chains, 500 warm-up and 500 draws each; 100 thinned draws per fit.",
+        f"Run {date.today().isoformat()}: {len(rows)} fake datasets drawn from the priors. Each has the shape of a random sample of {size} real places with their pairs and price rows. 4 chains, 500 warm-up and 500 draws each; 100 thinned draws per fit. The fits ran as {parts} shares side by side, each with its own random stream.",
         "",
         f"Ranks of the true θ among the posterior draws, pooled over {len(allr)} place-datasets, in 10 bins: {', '.join(str(c) for c in counts)}.",
         "",
         f"Chi-square {stat:.2f} on 9 degrees of freedom, p = {p:.3f}. The pre-registered test passes when p > 0.01: **{'pass' if p > 0.01 else 'fail'}**.",
         "",
-        f"Sampler checks over the {n} fits: worst R-hat {max(r[1] for r in rows):.3f}, lowest bulk ESS {min(r[2] for r in rows):.0f}, {sum(r[3] for r in rows)} divergences.",
+        f"Sampler checks over the {len(rows)} short fits: worst R-hat {rows[:, 1].max():.3f}, lowest bulk ESS {rows[:, 2].min():.0f}, {int(rows[:, 3].sum())} divergences. These fits are a quarter of the length of the real fit, and the gates apply to the real fit.",
     ]
     (OUT / "sbc.md").write_text("\n".join(lines) + "\n")
+    for path in OUT.glob("sbc_part*.npz"):
+        path.unlink()
     print("\n".join(lines))
 
 
@@ -228,7 +239,11 @@ def real(draws: int, tune: int, fake: bool = False) -> None:
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else ""
     if mode == "sbc":
-        sbc(int(os.environ.get("SGFOOD_SBC", "50")))
+        parts = int(os.environ.get("SGFOOD_SBC_PARTS", "2"))
+        if len(sys.argv) > 2 and sys.argv[2] == "merge":
+            sbc_merge(parts)
+        else:
+            sbc_part(int(sys.argv[2]) if len(sys.argv) > 2 else 0, parts if len(sys.argv) > 2 else 1)
     elif mode == "fit":
         n = int(os.environ.get("SGFOOD_DRAWS", "1000"))
         real(n, n)
