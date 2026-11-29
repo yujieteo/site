@@ -44,6 +44,7 @@ type_check() {
 run "bun test" bun test
 run "prices tests" "${prices_python[@]}" -m unittest discover -s scripts/prices
 run "tampines tests" "${tampines_python[@]}" -m unittest discover -s scripts/tampines
+run "singapore food tests" "${tampines_python[@]}" -m unittest discover -s scripts/singapore-food
 run "questions tests" "${CHECK_PYTHON:-python3}" -m unittest discover -s tests/questions
 run "shellcheck" shellcheck scripts/check.sh scripts/deploy.sh tests/questions/fetch.sh
 run "ruff" "${ruff[@]}" check --no-cache --select F scripts tests

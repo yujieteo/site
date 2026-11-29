@@ -11,6 +11,7 @@ list it fetches each address in the sitemap list. Run after sitemaps.py:
 Each line: {"id", "url", "date", "modified", "title", "html"}. A second run adds only what is missing.
 """
 import csv
+import os
 import json
 import re
 import sys
@@ -94,10 +95,34 @@ def from_api(name: str, titles_only: bool, only: set[int] | None = None) -> None
     print(f"{name}: {len(have)} articles in {out.name}", flush=True)
 
 
-def from_pages(name: str) -> None:
+def classes(name: str) -> None:
+    """The taxonomy classes of each article (section, country, cuisine, concept), into OUTLET.classes.jsonl."""
+    out = CACHE / "posts" / f"{name}.classes.jsonl"
+    page = 1
+    with out.open("w") as f:
+        while True:
+            code, body = get(f"{API[name]}?per_page=100&page={page}&orderby=id&order=asc&_fields=id,link,class_list")
+            if code != 200:
+                break
+            rows = json.loads(body)
+            for r in rows:
+                cl = r.get("class_list") or []
+                cl = list(cl.values()) if isinstance(cl, dict) else cl
+                f.write(json.dumps({"id": r["id"], "url": r["link"], "classes": [c for c in cl if "-" in c and not c.startswith(("post-", "status-", "format-", "has-", "type-"))]}) + "\n")
+            if len(rows) < 100:
+                break
+            page += 1
+            time.sleep(1.05)
+    print(f"{name}: classes of {page * 100 - 100 + len(rows) if code == 200 else 0} articles", flush=True)
+
+
+def from_pages(name: str, only: list[str] | None = None) -> None:
     """Fetch each sitemap address into the page cache. parse.py reads the pages from there."""
-    with (CACHE / "urls" / f"{name}.tsv").open() as f:
-        urls = [r["url"] for r in csv.DictReader(f, delimiter="\t")]
+    if only is None:
+        with (CACHE / "urls" / f"{name}.tsv").open() as f:
+            urls = [r["url"] for r in csv.DictReader(f, delimiter="\t")]
+    else:
+        urls = only
     done = 0
     with ThreadPoolExecutor(max_workers=1) as pool:
         for _, info in pool.map(fetch, urls):
@@ -110,7 +135,11 @@ def from_pages(name: str) -> None:
 def main() -> None:
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     for name in args:
-        if "--pages" in sys.argv:
+        if "--classes" in sys.argv:
+            classes(name)
+        elif "--page-list" in sys.argv:
+            from_pages(name, (CACHE / "posts" / f"{os.environ.get('SGFOOD_PAGELIST', name)}.pagelist").read_text().split())
+        elif "--pages" in sys.argv:
             from_pages(name)
         elif "--ids" in sys.argv:
             ids = {int(x) for x in (CACHE / "posts" / f"{name}.ids").read_text().split()}

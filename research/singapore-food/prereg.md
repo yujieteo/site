@@ -87,4 +87,43 @@ The extraction is the weakest part, so it is checked against work done by hand:
 
 ## Deviations
 
-None yet.
+All of these are dated 29 November 2026. They were made while writing the extraction, before the calibration and before any fit to real data. I looked at extracted names, addresses and price rows to write the rules. I did not look at any count of guides per place by name, or at any ranking.
+
+**Sources.**
+
+- Miss Tam Chiak's sitemap gives no dates, and its 5,096 pages take too long to read at one request a second. Its listing pages give the articles from newest to oldest. The study reads all 261 guide pages and the newest 459 other articles, which reach back to 2022.
+- HungryGoWhere: only its 480 guide pages ("what to eat") changed since 2023 are read. Its reviews and news items give no address.
+- HungryGoWhere writes dish names in lower case, so the price rule finds almost none of its prices. It adds guide mentions, not prices.
+- Seth Lui keeps the address of a reviewed place in a box outside the article text. For its food articles about Singapore published since 2023, the address is read from the article's page.
+- TheSmartLocal and Honeycombers write about more than food. Only their articles with a food word in the title are read in full.
+- guide.michelin.com answers a script with a robot check. The 2026 list is read from The Ranting Panda's article that prints the full list. That article names 33 one-star restaurants under a heading that says 34.
+- OneMap now needs an account, so postal codes are not looked up there. The map position of a postal code comes from OpenStreetMap (every object in Singapore with a postal code, 35,086 rows) and NEA's hawker centre list. A postal code that neither holds takes the position of the nearest known code by number among those that share its first four digits (three, then two, when none shares four). `raw/places.tsv` says which rule placed each place.
+
+**Extraction rules.**
+
+- Rule 1 (window). Daniel Food Diary and Honeycombers carry a "modified" date in the window on more than a quarter of their older articles, which is a mass edit and not a rewrite. For an outlet like that, only the published date counts. For the others, an article published before 2023 and modified since counts as a guide of the window, as planned.
+- Rule 2 (address). Hawker centre guides give a unit number and no postal code ("Zion Riverside Food Centre #01-17"), and HungryGoWhere gives a street address with no postal code. Such an address takes the postal code of its building or its street address, when other articles print that building or address with a postal code. A unit-only address can also take the building named in the article's title. An address that cannot be placed is left out.
+- Rule 3 (item and name). A heading or a first line counts as a name only when it reads like one. Fixed rules reject taglines in sentence case, dates, street addresses, dish names, area names and building names. When the heading of a one-place article is not a name, the name comes from the title, or from the words of the article's address as the text writes them. The rules are in `parse.py`, with tests in `test_parse.py`.
+- Rule 4 (place). Articles misprint postal codes: the same stall appears under 521137 and 522137. Two extracted names are one place when the names agree and the postal codes are the same or lie within 300 metres of each other. Two stalls with different unit numbers are one place only when the names are equal.
+- Rule 5 (guide). An article also counts as news, and so is not a guide, when the outlet files it under news, new openings, deals or recipes.
+- Rule 6 (sponsored). An article is also sponsored when the outlet files it as an advertorial.
+- Rule 7 (closed). A place is also closed when Eatbook tags its article "closed", or when the title starts with "[Closed]".
+- Rule 8 (kind). The rules use more than the address and the name: the NEA hawker centre list, the outlet's category of a one-place article, and the title of a guide when it names one kind only. The vote counts are in `places.py`. They were written before the fit.
+- Rule 9 (prices). A price row takes the published date of its article, also when the article was modified later. Rows from articles published before 2023 are dropped. Where one place has the same dish twice, the newest row is kept. A dish with several sizes in one bracket takes the middle size, and the lower of two. Set menus, courses and prices per person are dropped with the buffets.
+- Cuisine. The dish-type rules of the Tampines study need a cuisine for each place. Fixed keyword rules on the name, the dishes and the outlet's categories give it.
+- Meal, snack and drink places. The Tampines study ranked places that sell meals. Here a place is a snack place when its cuisine is Dessert or Bakery, and a drinks place when its cuisine is Coffee or Drinks and most of its price rows are drinks. Both stay in the model and are not ranked.
+
+**The check by eye, and what it changed.**
+
+- I drew the pre-registered sample (100 ranked places and 100 fitted price rows, seed 20261129) before any fit had finished, and read it against the articles. It showed 8 wrong places and 14 wrong price rows, and 8 more rows that were drinks or add-ons. One error was a bug: a hawker centre guide whose building was not known took the postal code of a generic name such as "food centre", so some stalls sat in the wrong town. Most of the others were headlines taken as names.
+- I fixed the bug and tightened the rules: a first line above a labelled "Address:" line is an outlet label, not a name; a headline in title case is not a name; the name of a one-place article comes first from "X Review" in the title, then from the words of the article's address as the text writes them; a size such as "Large" is not a dish; more drinks and add-ons are set aside; a drinks place is not ranked; prices from festive and promotion articles are dropped. Each rule has a test in `test_parse.py`.
+- I then stopped the calibration and the fit, which had run for a few minutes and had written nothing, ran the extraction again, and drew a fresh sample with another seed (20261130). That sample is the one reported: `raw/eye_check.tsv`. 5 of 100 places are wrong. 9 of 100 price rows are wrong, 9 more are right prices of drinks, add-ons or a sharing platter that the rules should have set aside, and 4 could not be judged from the text shown. Both shares are inside the pre-registered marks of 10% and 15%. I changed no rule after reading the second sample.
+
+**Forecasts.**
+
+- Forecast 2 needs a chance for one year, and the model gives the chance of being named in a guide of the window, which is 3.91 years long. The yearly chance is 1 − (1 − p)^(1/3.91).
+- Each forecast row carries the name and the postal code of the place, because a rerun renumbers the places.
+
+**Page.**
+
+- The page was built and tested with fake numbers, drawn from the priors on the real shape (`run.py fake`), so that no real result was seen before the calibration passed.
