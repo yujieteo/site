@@ -119,6 +119,18 @@ All of these are dated 29 November 2026. They were made while writing the extrac
 - I fixed the bug and tightened the rules: a first line above a labelled "Address:" line is an outlet label, not a name; a headline in title case is not a name; the name of a one-place article comes first from "X Review" in the title, then from the words of the article's address as the text writes them; a size such as "Large" is not a dish; more drinks and add-ons are set aside; a drinks place is not ranked; prices from festive and promotion articles are dropped. Each rule has a test in `test_parse.py`.
 - I then stopped the calibration and the fit, which had run for a few minutes and had written nothing, ran the extraction again, and drew a fresh sample with another seed (20261130). That sample is the one reported: `raw/eye_check.tsv`. 5 of 100 places are wrong. 9 of 100 price rows are wrong, 9 more are right prices of drinks, add-ons or a sharing platter that the rules should have set aside, and 4 could not be judged from the text shown. Both shares are inside the pre-registered marks of 10% and 15%. I changed no rule after reading the second sample.
 
+**The fit and the calibration.**
+
+- The first real fit (4 chains, 1,000 warm-up, 1,000 draws) missed the R-hat gate: worst R-hat 1.0103 against 1.01, bulk ESS 601, no divergences. It was not accepted and wrote nothing but that line. The pre-registered remedy, chains of 2,000 and 2,000 with nothing else changed, passed: worst R-hat 1.0051, bulk ESS 1,173, no divergences.
+- The fit ran before the calibration had finished, to save time. I did not read any result of the fit until the calibration had passed. The scripts that export the page data ran in between, and I did not read what they wrote.
+- The 50 calibration fits ran as two shares, each with its own random stream, because one fit of 1,500 places takes about two minutes.
+- The calibration test as first coded printed "fail" (chi-square 82.6). The code, taken from the Tampines study, gave each of the 10 bins the same expected count. A rank among 100 draws takes 101 values, so the first bin holds 11 values and the others 10. With the expected counts in that proportion, the same counts give chi-square 7.24 on 9 degrees of freedom, p = 0.61, which passes. `derived/sbc.md` has the counts. The Tampines calibration has the same error. There it made the test stricter, and the test passed anyway.
+- The forecasts were frozen after both had passed: 3,817 Michelin forecasts and 22,022 new-guide forecasts.
+
+**Tables in the post.**
+
+- The pre-registered value ranking is led by stalls that sell by the piece, with typical prices near S$1. The post also shows the value ranking among places whose typical dish is S$3 or more. That cut was chosen after the results were seen, and the post says so.
+
 **Forecasts.**
 
 - Forecast 2 needs a chance for one year, and the model gives the chance of being named in a guide of the window, which is 3.91 years long. The yearly chance is 1 − (1 − p)^(1/3.91).

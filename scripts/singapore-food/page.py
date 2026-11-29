@@ -112,17 +112,19 @@ def main() -> None:
     lines += ["## Value: the leading group and the next places", "", "| Value rank (80%) | Place | Cuisine and kind | Town | Backing percentile | Typical dish |", "| --- | --- | --- | --- | --- | --- |"]
     top = sorted(R, key=lambda p: (-(p["id"] in lead_v), int(p["rank_value_p50"])))[:30]
     lines += [row_of(p) for p in top]
+    lines += ["", "## Value among places whose typical dish is S$3 or more (not pre-registered)", "", "| Value rank (80%) | Place | Cuisine and kind | Town | Backing percentile | Typical dish |", "| --- | --- | --- | --- | --- | --- |"]
+    lines += [row_of(p) for p in sorted((p for p in R if float(p["own_median"]) >= 3), key=lambda p: int(p["rank_value_p50"]))[:15]]
     lines += ["", "## Backing alone: the 30 most backed ranked places", "", "| Backing rank (80%) | Place | Cuisine and kind | Town | Named by | Typical dish |", "| --- | --- | --- | --- | --- | --- |"]
     for p in sorted(R, key=lambda p: (-float(p["theta_p50"]), p["name"]))[:30]:
         tag = f" ({MICHELIN[p['michelin']]})" if p["michelin"] else ""
         lines.append(f"| {span(int(p['rank_backing_p10']), int(p['rank_backing_p90']))} | {p['name']}{tag} | {p['cuisine'] or '–'} · {KIND[p['kind']]} | {p['town']} | {len(p['named_by'].split(';')) if p['named_by'] else 0} of {len(outlets)} | S${float(p['own_median']):.2f} |")
-    lines += ["", "## Towns", "", "| Town | Places | Ranked | Hawker typical dish, median | Restaurant typical dish, median | Leading on value (town rank, 80%) |", "| --- | --- | --- | --- | --- | --- |"]
+    lines += ["", "## Towns", "", "| Town | Places | Ranked | Hawker typical dish, median | Restaurant typical dish, median | Most backed (backing rank in the town, 80%) |", "| --- | --- | --- | --- | --- | --- |"]
     for t in towns:
         allp = [p for p in places if p["town"] == t]
         rk = [p for p in R if p["town"] == t]
         med = lambda k: (lambda xs: f"S${statistics.median(xs):.2f} ({len(xs)})" if len(xs) >= 3 else "–")([float(p["own_median"]) for p in rk if p["kind"] == k])  # noqa: E731
-        best = sorted(rk, key=lambda p: int(p["rank_value_p50"]))[:3]
-        names = "; ".join(f"{p['name']} ({span(int(p['town_rank_value_p10']), int(p['town_rank_value_p90']))})" for p in best)
+        best = sorted(rk, key=lambda p: (-float(p["theta_p50"]), p["name"]))[:3]
+        names = "; ".join(f"{p['name']} ({span(int(p['town_rank_backing_p10']), int(p['town_rank_backing_p90']))})" for p in best)
         lines.append(f"| {t} | {len(allp)} | {len(rk)} | {med('h')} | {med('r')} | {names or '–'} |")
     lines += ["", "## Kinds", "", "| Kind | Places | Ranked | Typical dish, median | Middle half |", "| --- | --- | --- | --- | --- |"]
     for k, label in KIND.items():

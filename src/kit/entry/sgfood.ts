@@ -146,6 +146,8 @@ async function wire(figure: HTMLElement): Promise<void> {
   const kind = choice([["", "All kinds"], ["h", "Hawker and coffee shop"], ["r", "Restaurant"], ["c", "Cafe"], ["f", "Fast food"]]);
   const cuisine = choice([["", "All cuisines"], ...data.cuisines.map((c, i): [string, string] => [String(i), `${c === "" ? "Not known" : c} (${cuisineCount.get(i) ?? 0})`]).filter(([i]) => (cuisineCount.get(Number(i)) ?? 0) > 0)]);
   const budget = choice([["", "Any price"], ["5", "Typical dish up to S$5"], ["10", "Up to S$10"], ["20", "Up to S$20"]]);
+  // Stalls that sell by the piece have a typical price near S$1. This leaves them out.
+  const floor = choice([["", "Any typical dish"], ["3", "Typical dish S$3 or more"], ["5", "S$5 or more"], ["10", "S$10 or more"]]);
   const search = document.createElement("input");
   search.type = "search";
   search.className = "food-search";
@@ -154,7 +156,7 @@ async function wire(figure: HTMLElement): Promise<void> {
   const tools = document.createElement("div");
   tools.className = "sgf-tools";
   if (all) tools.append(field("Town", town), field("Kind", kind), field("Cuisine", cuisine), field("Budget", budget));
-  else tools.append(field("Rank by", sort), field("Town", town), field("Kind", kind), field("Cuisine", cuisine));
+  else tools.append(field("Rank by", sort), field("Town", town), field("Kind", kind), field("Cuisine", cuisine), field("Price", floor));
   const shown = document.createElement("p");
   shown.className = "food-pick";
   shown.setAttribute("aria-live", "polite");
@@ -241,13 +243,14 @@ async function wire(figure: HTMLElement): Promise<void> {
     const words = clean(search.value).split(" ").filter((w) => w !== "");
     const byValue = !all && sort.value === "value";
     const cap = Number(budget.value || 0);
+    const least = Number(floor.value || 0);
     const found = rows.filter((row) => (town.value === "" || String(row.town) === town.value) && (kind.value === "" || row.kind === kind.value)
-      && (cuisine.value === "" || String(row.cuisine) === cuisine.value) && (cap === 0 || (row.typical > 0 && row.typical <= cap)) && words.every((w) => row.words.includes(w)));
+      && (cuisine.value === "" || String(row.cuisine) === cuisine.value) && (cap === 0 || (row.typical > 0 && row.typical <= cap)) && (least === 0 || row.typical >= least) && words.every((w) => row.words.includes(w)));
     const lead = (row: Row): number => (row.ranked ? (byValue ? row.ranked[25] : row.ranked[26]) : 0);
     if (all) found.sort((x, y) => y.q50 - x.q50 || x.name.localeCompare(y.name));
     else if (byValue) found.sort((x, y) => lead(y) - lead(x) || (x.ranked?.[18] ?? 0) - (y.ranked?.[18] ?? 0) || x.name.localeCompare(y.name));
     else found.sort((x, y) => lead(y) - lead(x) || y.q50 - x.q50 || (x.ranked?.[15] ?? 0) - (y.ranked?.[15] ?? 0) || x.name.localeCompare(y.name));
-    const plain = town.value === "" && kind.value === "" && cuisine.value === "" && words.length === 0 && !all;
+    const plain = town.value === "" && kind.value === "" && cuisine.value === "" && floor.value === "" && words.length === 0 && !all;
     let html = "";
     let last = "";
     for (const row of found.slice(0, limit)) {
@@ -273,7 +276,7 @@ async function wire(figure: HTMLElement): Promise<void> {
     clearTimeout(typing);
     typing = setTimeout(() => draw(true), 120);
   });
-  for (const select of [sort, town, kind, cuisine, budget]) select.addEventListener("change", () => draw(true));
+  for (const select of [sort, town, kind, cuisine, budget, floor]) select.addEventListener("change", () => draw(true));
   more.addEventListener("click", () => {
     limit += PAGE;
     draw(false);

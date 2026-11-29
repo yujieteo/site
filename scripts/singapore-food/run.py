@@ -64,26 +64,33 @@ def sbc_part(part: int, parts: int, n: int = 50, size: int = 1500) -> None:
     np.savez(OUT / f"sbc_part{part}.npz", ranks=np.concatenate(ranks_all), rows=np.array(rows))
 
 
+def rank_bins(ranks: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+    """Counts in 10 bins, and the counts that uniform ranks would give. A rank among 100 draws takes 101 values,
+    0 to 100, so the first bin holds 11 values and the others 10. The expected counts follow that."""
+    edges = [0, 11, 21, 31, 41, 51, 61, 71, 81, 91, 101]
+    counts = np.array([int(((ranks >= lo) & (ranks < hi)).sum()) for lo, hi in zip(edges, edges[1:])])
+    share = np.array([hi - lo for lo, hi in zip(edges, edges[1:])]) / 101
+    return counts, share * counts.sum()
+
+
 def sbc_merge(parts: int, n: int = 50, size: int = 1500) -> None:
     got = [np.load(OUT / f"sbc_part{k}.npz") for k in range(parts)]
     allr = np.concatenate([g["ranks"] for g in got])
     rows = np.concatenate([g["rows"] for g in got])
-    counts = np.histogram(allr, bins=10, range=(0, 101))[0]
-    stat, p = chisquare(counts)
+    counts, expected = rank_bins(allr)
+    stat, p = chisquare(counts, expected)
     lines = [
         "# Calibration on fake data",
         "",
         f"Run {date.today().isoformat()}: {len(rows)} fake datasets drawn from the priors. Each has the shape of a random sample of {size} real places with their pairs and price rows. 4 chains, 500 warm-up and 500 draws each; 100 thinned draws per fit. The fits ran as {parts} shares side by side, each with its own random stream.",
         "",
-        f"Ranks of the true θ among the posterior draws, pooled over {len(allr)} place-datasets, in 10 bins: {', '.join(str(c) for c in counts)}.",
+        f"Ranks of the true θ among the posterior draws, pooled over {len(allr)} place-datasets, in 10 bins: {', '.join(str(c) for c in counts)}. Uniform ranks would give {expected[0]:.0f} in the first bin, which holds 11 of the 101 rank values, and {expected[1]:.0f} in each other bin.",
         "",
         f"Chi-square {stat:.2f} on 9 degrees of freedom, p = {p:.3f}. The pre-registered test passes when p > 0.01: **{'pass' if p > 0.01 else 'fail'}**.",
         "",
         f"Sampler checks over the {len(rows)} short fits: worst R-hat {rows[:, 1].max():.3f}, lowest bulk ESS {rows[:, 2].min():.0f}, {int(rows[:, 3].sum())} divergences. These fits are a quarter of the length of the real fit, and the gates apply to the real fit.",
     ]
     (OUT / "sbc.md").write_text("\n".join(lines) + "\n")
-    for path in OUT.glob("sbc_part*.npz"):
-        path.unlink()
     print("\n".join(lines))
 
 

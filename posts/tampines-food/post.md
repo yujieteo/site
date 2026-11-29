@@ -8,6 +8,8 @@ summary: Backing measures how often food writers and Michelin name a place. Nobo
 ---
 At Tampines Round Market, S$2.50 bought a small black or white carrot cake at Song Han (#01-07) or one plain thosai at Rajarani (#01-33). Song Han’s June menu also listed a regular plate at S$3.50. Rajarani’s April menu offered two plain thosai or one potato masala thosai for S$4. These are dated prices. [Song Han menu](https://danielfooddiary.com/2026/06/15/songhancarrotcake/), [Rajarani menu](https://danielfooddiary.com/2026/04/14/rajaranithosai/) and [October guide](https://eatbook.sg/tampines-hawker-food/).
 
+The same method now covers all of Singapore, with a script in place of the list made by hand: [Singapore food](/essays/singapore-food/).
+
 ## Ranked by backing and value
 
 Each row shows the middle 80% of ranks across model draws. Tap for the sources and prices. The bar shows the range of backing percentiles. The model groups a stall with the leader if it beats the leader in at least one draw in five.
