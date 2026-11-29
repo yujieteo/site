@@ -40,7 +40,7 @@ The build publishes each file as `/notes/PART.txt`, because the server sends `.t
 
 - `tests/schema.test.ts` checks that every deployed table has `as_of` and a `source` or `url` column.
 - `bun test` runs that check and the bad notes lines in `tests/notes/bad.txt`, each of which must stop the build. It also builds the whole site and checks it before a release: every page has one `h1`, a `lang` and a `title`, and every link inside the site and every `#` target resolves.
-- After a deploy, run `bun scripts/api/verify.ts`.
+- `bun scripts/api/verify.ts` checks every file of a site against its manifest. Do not run it against the live site after a deploy: see "Deploy".
 - `tests/questions/`: `derive.ts` writes questions with answers taken from the source data, `run.py` records a model answering them from `/llms.txt` alone, and `score.py` scores exact match, tokens fetched, date cited, and whether each cited URL was successfully fetched.
 
 ## Deploy
@@ -52,7 +52,13 @@ The build publishes each file as `/notes/PART.txt`, because the server sends `.t
 
 To roll back, run `scripts/deploy.sh COMMIT` with the last good commit. It builds that commit in a fresh clone and sends it with the same checks.
 
-The post-deploy verifier requires both the static and live manifests.
+The checks in `scripts/deploy.sh` are enough after a deploy. Do not run
+`bun scripts/api/verify.ts` against the live site then. It fetches every file
+in the manifest with parallel requests, on top of the deploy script's own
+requests, and the server's connection limit then blocks your address for
+about a day.
+
+The verifier requires both the static and live manifests.
 For a static preview without live feeds, run
 `bun scripts/api/verify.ts PREVIEW_URL --allow-missing-feeds`. Only HTTP 404
 for the live manifest is skipped, and the verifier reports that the live feeds
