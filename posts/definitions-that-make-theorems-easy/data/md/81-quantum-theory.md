@@ -440,6 +440,24 @@
 
 - [Kitaev's quantum double model as an error correcting code](https://arxiv.org/abs/1908.02829v3)
 
+### Defining the toric code by commuting checks makes its dimension a count of independent checks
+
+**Remember:** Each independent check halves the space, and a torus leaves two qubits unchecked.
+
+*True by definition.* MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph, cond-mat.str-el. Level 3: graduate.
+
+**Definition.** Put one qubit on each edge of a d × d square grid drawn on a torus, 2d<sup>2</sup> qubits in all. The vertex check A<sub>v</sub> is the product of the Pauli X operators on the four edges at the vertex v, and the plaquette check B<sub>p</sub> is the product of the Pauli Z operators on the four edges around the face p. The code space is the set of states that every check fixes.
+
+**Problem.** The code space of the toric code has dimension 4 for every grid size d, so it stores two qubits. The same definition on any grid of faces drawn on a closed orientable surface of genus g gives dimension 4<sup>g</sup>.
+
+**How the definition helps.** Defined as the space that commuting checks fix, the code has dimension 2<sup>n−k</sup>, where n is the number of qubits and k the number of independent checks; this is the general count for stabilizer codes (our own). The other definition, as the lowest-energy space of the Hamiltonian −Σ A<sub>v</sub> − Σ B<sub>p</sub>, would need a diagonalization. Here the count needs only the relations between checks. The product of all vertex checks is 1, and so is the product of all plaquette checks. Because the grid is connected, these are the only relations, so k = (V − 1) + (F − 1) for V vertices, F faces and n = E edges (our own). Then n − k = 2 − (V − E + F) = 2g, by Euler's formula V − E + F = 2 − 2g, and the dimension is 2<sup>2g</sup>, which is 4 for the torus (our own).
+
+**Wikipedia:** [Surface code](https://en.wikipedia.org/wiki/Surface_code). It says: “For the toric code, this space is four-dimensional, and so can be used to store two qubits of quantum information.”
+
+**Sources:**
+
+- [A. Yu. Kitaev, Fault-tolerant quantum computation by anyons, Annals of Physics 303 (2003) 2–30](https://doi.org/10.1016/S0003-4916(02)00018-0)
+
 ### Valid stabilizers leave nonzero codes
 
 **Remember:** Without minus identity, averaging the group projects onto a nonzero space.
@@ -1060,6 +1078,25 @@
 
 - [Radzikowski, Micro-local approach to the Hadamard condition in quantum field theory on curved space-time](https://doi.org/10.1007/BF02100096)
 
+### Adding twisted sectors makes the partition function of an orbifold modular invariant
+
+**Remember:** The modular group turns an insertion into a twist, so the sum must hold both.
+
+*True by definition. Confidence: medium.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 81T30. arXiv hep-th, math-ph. Level 3: graduate.
+
+**Definition.** Let a finite group G act by symmetries on a two-dimensional conformal field theory. The orbifold theory keeps only the states that G fixes, and for each g in G it adds a twisted sector: states of a closed string whose field returns to itself only up to the action of g. Its partition function on the torus is Z = (1/\|G\|) Σ Z(g, h), a sum over the commuting pairs (g, h), where Z(g, h) is the trace over the sector twisted by g with h inserted.
+
+**Problem.** Suppose the modular group SL(2, ℤ) only permutes the terms, with no extra phases: Z(g, h)(τ + 1) = Z(g, gh)(τ) and Z(g, h)(−1/τ) = Z(h, g⁻¹)(τ). Then Z is modular invariant. The sum of the terms Z(1, h) with no twist is, in general, not modular invariant.
+
+**How the definition helps.** The modular group mixes the two directions of the torus, so the transformation τ ↦ −1/τ turns the insertion of h into a twist by h. The older definition keeps only the states that G fixes, with partition function (1/\|G\|) Σ Z(1, h), and this transformation sends it to the sum of the twisted terms Z(h, 1), so it is not invariant. With all commuting pairs in the sum, the two rules map the set of commuting pairs to itself one-to-one, so the sum is invariant by its definition (our own). The work moves into the construction of the twisted sectors and into the check that no phases appear. The check can fail, and the failure is called an anomaly (our own).
+
+**Wikipedia:** [Orbifold](https://en.wikipedia.org/wiki/Orbifold). It says: “However string theory requires us to add new parts of the closed string Hilbert space — namely the twisted sectors where the fields defined on the closed strings are periodic up to an action from G.”
+
+**Sources:**
+
+- [L. Dixon, J. A. Harvey, C. Vafa, E. Witten, Strings on orbifolds, Nuclear Physics B 261 (1985) 678–686](https://doi.org/10.1016/0550-3213(85)90593-0)
+- [L. Dixon, J. Harvey, C. Vafa, E. Witten, Strings on orbifolds (II), Nuclear Physics B 274 (1986) 285–314](https://doi.org/10.1016/0550-3213(86)90287-7)
+
 ### Sewing gives an annulus semigroup
 
 **Remember:** Lengths add under sewing, so the operators multiply.
@@ -1203,6 +1240,25 @@
 **Sources:**
 
 - [Frank Wilczek, Quantum Mechanics of Fractional-Spin Particles (1982)](https://doi.org/10.1103/PhysRevLett.49.957)
+
+### Statistics as a representation of the fundamental group of configuration space allows anyons only in the plane
+
+**Remember:** In space a double swap can be undone; in the plane it winds one particle around the other.
+
+*Makes the theorem clean to state or prove.* MSC 81V27 (Anyons), 20F36, 55R80. arXiv math-ph, cond-mat.mes-hall. Level 3: graduate.
+
+**Definition.** The configuration space of N identical particles in ℝ<sup>d</sup> is the set of subsets of ℝ<sup>d</sup> with N elements, so a swap of two particles gives the same point. Its fundamental group is the group of loops of configurations, up to continuous deformation. An exchange statistics is a homomorphism from this group to the unit circle: it gives the phase that the wave function gains along each loop of configurations. The older definition asks how the wave function changes under the permutations in the symmetric group S<sub>N</sub>.
+
+**Problem.** Let N ≥ 2. For d ≥ 3 the fundamental group is S<sub>N</sub>, which has only two one-dimensional representations, so the particles are bosons or fermions. For d = 2 it is the braid group B<sub>N</sub>, and for each angle θ it has a representation that sends every elementary exchange to exp(iθ). Particles with such a phase are called anyons.
+
+**How the definition helps.** With this definition the possible statistics are read from a group, and the dimension of space enters only through that group. For d ≥ 3 the loop of a double exchange can be shrunk to a point, so an exchange squares to the identity; in the plane one particle can wind around the other any number of times. The work moves into the computation of the fundamental groups and into the fact that quantum mechanics on a space that is not simply connected allows one theory for each such representation (our own).
+
+**Wikipedia:** [Anyon](https://en.wikipedia.org/wiki/Anyon), [Indistinguishable particles](https://en.wikipedia.org/wiki/Indistinguishable_particles). It says: “in two dimensions the group of permutations of two particles is no longer the symmetric group S<sub>2</sub> (with two elements) but rather the braid group B<sub>2</sub> (with an infinite number of elements).”
+
+**Sources:**
+
+- [J. M. Leinaas, J. Myrheim, On the theory of identical particles, Il Nuovo Cimento B 37 (1977) 1–23](https://doi.org/10.1007/BF02727953)
+- [Frank Wilczek, Quantum mechanics of fractional-spin particles, Physical Review Letters 49 (1982) 957–959](https://doi.org/10.1103/PhysRevLett.49.957)
 
 ### Boson Fock spaces factor
 
@@ -1420,6 +1476,26 @@
 
 - [Arthur S. Wightman, Quantum Field Theory in Terms of Vacuum Expectation Values (1956)](https://doi.org/10.1103/PhysRev.101.860)
 
+### Defining temperature by the KMS condition makes the vacuum thermal for an accelerated observer
+
+**Remember:** Every state is thermal for its own modular flow; for the vacuum on a wedge, that flow is the boost.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T20, 46L60. arXiv math-ph, gr-qc. Level 4: research.
+
+**Definition.** A state φ is a KMS state at inverse temperature β for a one-parameter group of automorphisms α<sub>t</sub> if, for all a and b, the functions t ↦ φ(a α<sub>t</sub>(b)) and t ↦ φ(α<sub>t</sub>(b) a) are the two boundary values of one analytic function on a strip of width β. For a finite quantum system with energy operator H, this holds exactly for the Gibbs state, whose density operator is proportional to exp(−βH). Tomita–Takesaki theory gives each faithful normal state on a von Neumann algebra a one-parameter group, its modular flow.
+
+**Problem.** Let 𝔄(W) be the algebra of observables of a Wightman quantum field in the wedge W of Minkowski space where x<sub>1</sub> &gt; \|x<sub>0</sub>\|. The vacuum state on 𝔄(W) is a KMS state at inverse temperature 2π for the Lorentz boosts that keep W, with the boost parameter as time. So an observer with constant acceleration a, who moves along an orbit of these boosts, finds the temperature a/2π in units with ħ = c = k = 1 (the Unruh effect).
+
+**How the definition helps.** The Gibbs formula needs exp(−βH) to have a finite trace. The generator of the boosts has continuous spectrum, so this fails and the formula gives no state (our own). The KMS condition needs no trace, so the statement makes sense. By the Reeh–Schlieder theorem the vacuum is faithful on 𝔄(W), and by Takesaki and Winnink, as quoted, it is a KMS state for its own modular flow run backwards, at inverse temperature 1. The work moves into the theorem of Bisognano and Wichmann that the modular flow at time t is the boost with parameter −2πt, in the usual sign convention, so the inverse temperature for the boosts is 2π (our own). The proper time of the observer is the boost parameter divided by a, which turns 2π into 2π/a, so the temperature is a/2π (our own).
+
+**Wikipedia:** [Tomita–Takesaki theory](https://en.wikipedia.org/wiki/Tomita%E2%80%93Takesaki_theory), [Unruh effect](https://en.wikipedia.org/wiki/Unruh_effect), [KMS state](https://en.wikipedia.org/wiki/KMS_state). It says: “Takesaki and Winnink showed that any (faithful semi finite normal) state φ is a KMS state for the 1-parameter group of modular automorphisms”
+
+**Sources:**
+
+- [Joseph J. Bisognano, Eyvind H. Wichmann, On the duality condition for a Hermitian scalar field, Journal of Mathematical Physics 16 (1975) 985–1007](https://doi.org/10.1063/1.522605)
+- [W. G. Unruh, Notes on black-hole evaporation, Physical Review D 14 (1976) 870–892](https://doi.org/10.1103/PhysRevD.14.870)
+- [Geoffrey L. Sewell, Quantum fields on manifolds: PCT and gravitationally induced thermal states, Annals of Physics 141 (1982) 201–224](https://doi.org/10.1016/0003-4916(82)90285-8)
+
 ### Disjoint unions make observables commute
 
 **Remember:** Separate spacetime components land in separate tensor factors.
@@ -1612,6 +1688,25 @@
 **Sources:**
 
 - [Huzihiro Araki, Von Neumann Algebras of Local Observables for Free Scalar Field](https://doi.org/10.1063/1.1704063)
+
+### Taking the algebra of observables as the system keeps inequivalent representations in one theory
+
+**Remember:** Fix the algebra, and each Hilbert space is only one family of its states.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 46L60, 81R15. arXiv math-ph, math.OA. Level 4: research.
+
+**Definition.** In the algebraic approach, a quantum system is a C\*-algebra 𝔄 of observables, and a state is a positive linear functional of norm 1 on 𝔄. Each state gives a representation of 𝔄 on a Hilbert space by the Gelfand–Naimark–Segal construction, so the Hilbert space is derived and not chosen first. The older definition fixes one Hilbert space and the operators on it.
+
+**Problem.** For a system with infinitely many degrees of freedom, the canonical commutation relations have many irreducible representations that are not unitarily equivalent, so the Stone–von Neumann theorem fails. But any two faithful (that is, injective) representations of 𝔄 are weakly equivalent (Fell): for finitely many observables and any ε &gt; 0, each state given by a density operator in one representation has the same expectation values, up to ε, as some state given by a density operator in the other.
+
+**How the definition helps.** With the algebra as the system, different representations are different families of states of one theory, and the theory does not have to choose one of them. The algebra of the canonical commutation relations in Weyl form is simple, so every nonzero representation of it is faithful (our own). Fell's theorem then says that finitely many measurements of finite accuracy cannot detect the choice (our own). The work moves into the choice of the states of physical interest, such as a vacuum or a thermal state; Fell's theorem itself follows from the Hahn–Banach theorem (our own).
+
+**Wikipedia:** [Haag's theorem](https://en.wikipedia.org/wiki/Haag%27s_theorem), [Algebraic quantum field theory](https://en.wikipedia.org/wiki/Algebraic_quantum_field_theory). It says: “in the latter perspective, the underlying algebra of operators is the same, but different field theories correspond to different (i.e., unitarily inequivalent) representations.”
+
+**Sources:**
+
+- [Rudolf Haag, Daniel Kastler, An algebraic approach to quantum field theory, Journal of Mathematical Physics 5 (1964) 848–861](https://doi.org/10.1063/1.1704187)
+- [J. M. G. Fell, The dual spaces of C\*-algebras, Transactions of the American Mathematical Society 94 (1960) 365–403](https://doi.org/10.1090/S0002-9947-1960-0146681-0)
 
 ### Wedge intersections preserve local commutation
 

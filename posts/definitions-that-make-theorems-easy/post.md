@@ -3,14 +3,14 @@ title: Definitions that make theorems easy
 date: 2026-11-27
 draft: false
 split: true
-summary: 9380 cases where a well-chosen definition makes a theorem easy to state or to prove. The cases come from the nLab, from Wikipedia, and from research papers and ProofWiki in the TheoremSearch data set.
+summary: 9396 cases where a well-chosen definition makes a theorem easy to state or to prove. The cases come from the nLab, from Wikipedia, and from research papers and ProofWiki in the TheoremSearch data set.
 summary: Each entry gives the definition in plain words, a line to remember it by, the problem it solves and how it solves it. It also gives a quote from the page or paper that supports it, and the original papers.
 summary: Some definitions make a result true by definition. Some rule out a known counterexample. Most let a theorem be stated with no exceptions, or make a long proof short.
 summary: An AI model found and wrote the entries. A second pass checked them, and a third pass rewrote them in plain English. Nobody checked them by hand.
 ---
 A good definition does part of the work of a theorem. Take the number 1. If 1 were a prime number, the factorization of 6 would not be unique: 6 = 2 · 3 = 1 · 2 · 3. So the definition of a prime leaves 1 out, and the theorem needs no exception.
 
-This page collects 9380 cases of this kind, in 63 subjects of the Mathematics Subject Classification. Open an entry to read it. Each subject also has its own page, listed under "Sections" at the end. Each entry gives the definition in plain words, the problem it solves, how it solves it, a quote that supports it, and the original papers.
+This page collects 9396 cases of this kind, in 63 subjects of the Mathematics Subject Classification. Open an entry to read it. Each subject also has its own page, listed under "Sections" at the end. Each entry gives the definition in plain words, the problem it solves, how it solves it, a quote that supports it, and the original papers.
 
 ## How to read an entry
 
@@ -24,7 +24,7 @@ Each entry has the same parts, in the same order:
 - **Quote and pages.** A sentence from the nLab, Wikipedia, or a paper or page in the TheoremSearch data set that supports the entry, and links to the pages.
 - **Sources.** Papers on the definition or the theorem. Most are the original papers. A few are surveys, books or histories.
 
-The entries come from three places. 2074 come from the [nLab](https://ncatlab.org/nlab/show/HomePage), a wiki on category theory and the mathematics around it. 4040 come from [Wikipedia](https://en.wikipedia.org/). 3266 come from the [TheoremSearch data set](https://huggingface.co/datasets/uw-math-ai/theorem-search-dataset) ([paper](https://arxiv.org/abs/2602.05216)). It holds 1.34 million theorem statements from openly licensed arXiv papers, ProofWiki, the Stacks Project and some open textbooks. Use the source menu to see one source at a time.
+The entries come from three places. 2074 come from the [nLab](https://ncatlab.org/nlab/show/HomePage), a wiki on category theory and the mathematics around it. 4056 come from [Wikipedia](https://en.wikipedia.org/). 3266 come from the [TheoremSearch data set](https://huggingface.co/datasets/uw-math-ai/theorem-search-dataset) ([paper](https://arxiv.org/abs/2602.05216)). It holds 1.34 million theorem statements from openly licensed arXiv papers, ProofWiki, the Stacks Project and some open textbooks. Use the source menu to see one source at a time.
 
 ## Tags and order
 
@@ -38,11 +38,11 @@ The entries are always in the same order. They are sorted first by the main MSC 
 
 ## Three kinds of help
 
-**True by definition** (4866 entries). The definition builds the result in. The [homotopy hypothesis](#the-homotopy-hypothesis-is-a-tautology-or-a-theorem-depending-on-definitions) says that ∞-groupoids are the same as spaces. If you define an ∞-groupoid to be a space, the hypothesis is "of course a tautology", as the nLab says. This kind of definition does not remove the work. It moves the work into a second theorem. That theorem says that the new definition agrees with the old one, or that the objects you care about meet the definition. Take [Weil cohomology](#weil-cohomology-gives-rationality-and-the-functional-equation-of-zeta-functions). The Lefschetz trace formula follows from the axioms. The hard part is to prove that ℓ-adic cohomology satisfies the axioms.
+**True by definition** (4870 entries). The definition builds the result in. The [homotopy hypothesis](#the-homotopy-hypothesis-is-a-tautology-or-a-theorem-depending-on-definitions) says that ∞-groupoids are the same as spaces. If you define an ∞-groupoid to be a space, the hypothesis is "of course a tautology", as the nLab says. This kind of definition does not remove the work. It moves the work into a second theorem. That theorem says that the new definition agrees with the old one, or that the objects you care about meet the definition. Take [Weil cohomology](#weil-cohomology-gives-rationality-and-the-functional-equation-of-zeta-functions). The Lefschetz trace formula follows from the axioms. The hard part is to prove that ℓ-adic cohomology satisfies the axioms.
 
 **Rules out counterexamples** (1874 entries). The definition adds a condition that removes a known bad case. Then the theorem holds with no exceptions. [Brown representability](#brown-representability-needs-connected-pointed-spaces) is false for spaces that are not connected. Freyd and Heller found a counterexample with Thompson's group F. If the definition asks for connected spaces with a base point, the theorem is true.
 
-**Makes the theorem clean to state or prove** (2640 entries). The definition lets you state the theorem at all, or it makes a long argument short. Take the [compactly generated spaces](#compactly-generated-spaces-make-the-exponential-law-hold-for-all-spaces). For any two of them, maps X × Y → Z are the same as maps X → Map(Y, Z). For all topological spaces, this is true only for some X and Y.
+**Makes the theorem clean to state or prove** (2652 entries). The definition lets you state the theorem at all, or it makes a long argument short. Take the [compactly generated spaces](#compactly-generated-spaces-make-the-exponential-law-hold-for-all-spaces). For any two of them, maps X × Y → Z are the same as maps X → Map(Y, Z). For all topological spaces, this is true only for some X and Y.
 
 ## Patterns that repeat
 
@@ -76,7 +76,7 @@ The list is long, but it is not complete. It contains only cases where the page 
 
 ## Entries
 
-::figure kind=definitions alt="A list of 9380 entries with a search box, filters for kind, MSC2020 subject, arXiv category, level and source, and a button that copies the matching entries as notes." caption="Open an entry to read it. The filters are kept in the address, so a filtered list can be shared."
+::figure kind=definitions alt="A list of 9396 entries with a search box, filters for kind, MSC2020 subject, arXiv category, level and source, and a button that copies the matching entries as notes." caption="Open an entry to read it. The filters are kept in the address, so a filtered list can be shared."
 
 ## 00 General and overarching topics; collections
 
@@ -55564,6 +55564,26 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### Asking for a non-degenerate braiding makes the S-matrix invertible, so the modular group acts
+
+**Remember:** If only the vacuum is invisible to braiding, the Hopf link matrix can be inverted.
+
+*Makes the theorem clean to state or prove.* MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 57K16, 81V27. arXiv math.QA, math.CT. Level 4: research.
+
+**Definition.** A braided fusion category has finitely many simple objects, a tensor product, and a braiding, which is an isomorphism from X ⊗ Y to Y ⊗ X for each pair of objects. If it is also spherical, closed diagrams have numbers as values, and the S-matrix has the entries S<sub>ij</sub>, the value of two linked circles labelled by the simple objects i and j. A modular tensor category is a braided spherical fusion category with a non-degenerate braiding: the unit is the only simple object whose double braiding with every object is the identity.
+
+**Problem.** In a modular tensor category the S-matrix is invertible. With the diagonal matrix T of twists, it satisfies the relations of the modular group SL(2, ℤ) up to scalars: (ST)<sup>3</sup> is a nonzero multiple of S<sup>2</sup>, and S<sup>2</sup> is a nonzero multiple of a permutation matrix whose square is 1. So S and T give a projective representation of SL(2, ℤ).
+
+**How the definition helps.** Non-degeneracy is the right condition because, by Bruguières's theorem as quoted, it holds exactly when S is invertible. Only an invertible S can stand for the element of the modular group that sends τ to −1/τ (our own). Invertibility also makes the Gauss sum p = Σ<sub>i</sub> θ<sub>i</sub> d<sub>i</sub><sup>2</sup> nonzero, with θ<sub>i</sub> the twists and d<sub>i</sub> the dimensions, and p is the scalar in (ST)<sup>3</sup> = pS<sup>2</sup> (our own). The relations themselves come from moving strands in diagrams. Without the condition the statement fails: for the representations of a finite group with the usual swap, every double braiding is the identity and S has rank 1 (our own).
+
+**Wikipedia:** [Modular tensor category](https://en.wikipedia.org/wiki/Modular_tensor_category). It says: “The Bruguières modularity theorem asserts that a braided spherical fusion category has non-degenerate braiding if and only if its modular S-matrix is non-degenerate (invertible).”
+
+**Sources:**
+
+- [Vladimir G. Turaev, Modular categories and 3-manifold invariants, International Journal of Modern Physics B 6 (1992) 1807–1824](https://doi.org/10.1142/S0217979292000876)
+- [Alain Bruguières, Catégories prémodulaires, modularisations et invariants des variétés de dimension 3, Mathematische Annalen 316 (2000) 215–236](https://doi.org/10.1007/s002080050011)
+- [Michael Müger, On the structure of modular categories, Proceedings of the London Mathematical Society 87 (2003) 291–308](https://doi.org/10.1112/S0024611503014187)
+
 ### Cohomologous twists rescale tensor constraints
 
 **Remember:** A coboundary changes rebracketing by a change of tensor coordinates.
@@ -67764,6 +67784,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Paper or page:** [The Orbit Method for Compact Connected Lie Groups](https://arxiv.org/abs/0906.4915v1). It says: “f ↦ (gH ↦ \[g, f(g)\]) is G-equivariant bijection.”
 
 **Sources:** none listed.
+
+### Systems of imprimitivity turn Wigner's classification of particles into orbits and little groups
+
+**Remember:** Pick an orbit of momenta, then a representation of the group that fixes one momentum.
+
+*Makes the theorem clean to state or prove.* MSC 22D30 (Induced representations for locally compact groups), 22E43, 81R05. arXiv math.RT, math-ph. Level 3: graduate.
+
+**Definition.** Let G = N ⋊ H be a semidirect product with N abelian. The group H acts on the characters of N, the continuous homomorphisms from N to the unit circle. The little group H<sub>χ</sub> of a character χ is the subgroup of H that fixes χ. A system of imprimitivity for a unitary representation U of G is a projection-valued measure P on the characters with U(h)P(E)U(h)\* = P(h·E) for h in H.
+
+**Problem.** Let G be second countable and locally compact, and let every orbit of H on the characters of N be locally closed. Then every irreducible unitary representation of G is induced from a representation of N ⋊ H<sub>χ</sub> that acts as χ on N and as an irreducible unitary representation σ of the little group H<sub>χ</sub>. This matches the irreducible representations of G one-to-one with the pairs of an orbit and such a σ, up to equivalence. For the Poincaré group, the orbit fixes the mass and the sign of the energy, and σ fixes the spin or, for massless particles of finite spin, the helicity (Wigner).
+
+**How the definition helps.** The restriction of a representation of G to N gives, by the spectral theorem, a projection-valued measure on the characters of N, and it is a system of imprimitivity (our own). If the representation is irreducible, H acts ergodically on this measure, and because the orbits are locally closed, the measure lives on one orbit, which is the coset space H/H<sub>χ</sub> (our own). Then Mackey's imprimitivity theorem says that the representation is induced from the little group (our own). The work moves into the imprimitivity theorem and into the proof that the measure lives on one orbit.
+
+**Wikipedia:** [System of imprimitivity](https://en.wikipedia.org/wiki/System_of_imprimitivity), [Wigner's classification](https://en.wikipedia.org/wiki/Wigner%27s_classification). It says: “Systems of imprimitivity arise naturally in the determination of the representations of a group G which is the semi-direct product of an abelian group N by a group H that acts by automorphisms of N.”
+
+**Sources:**
+
+- [E. Wigner, On unitary representations of the inhomogeneous Lorentz group, Annals of Mathematics 40 (1939) 149–204](https://doi.org/10.2307/1968551)
+- [George W. Mackey, Imprimitivity for representations of locally compact groups I, Proceedings of the National Academy of Sciences 35 (1949) 537–545](https://doi.org/10.1073/pnas.35.9.537)
 
 ### A finite Kazhdan set makes every discrete Kazhdan group finitely generated
 
@@ -103500,6 +103539,99 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [Arthur J. Parzygnat, From observables and states to Hilbert space and back: a 2-categorical adjunction, arXiv:1609.08975v2 (2018)](https://arxiv.org/abs/1609.08975v2)
 - [Arthur J. Parzygnat, From Observables and States to Hilbert Space and Back: A 2-Categorical Adjunction, Applied Categorical Structures 26(6), 1123–1157 (2018)](https://doi.org/10.1007/s10485-018-9522-6)
 
+### Intersecting the modular spectra over all states gives an invariant that sorts type III factors
+
+**Remember:** One state's spectrum depends on the state; what all states share belongs to the algebra.
+
+*True by definition.* MSC 46L36 (Classification of factors), 46L10. arXiv math.OA. Level 4: research.
+
+**Definition.** Each faithful normal semifinite weight φ on a von Neumann algebra M, for example a faithful normal state, has a modular operator Δ<sub>φ</sub>. It is a positive operator, and conjugation with its powers Δ<sub>φ</sub><sup>it</sup> is the modular flow. Connes's invariant S(M) is the intersection of the spectra of the operators Δ<sub>φ</sub> over all such φ.
+
+**Problem.** S(M) depends only on M. If M is a factor, the nonzero part of S(M) is a closed subgroup of the positive real numbers under multiplication, and 0 lies in S(M) exactly when M is of type III. So a type III factor has exactly one of three forms: S(M) = {0, 1} (type III<sub>0</sub>), S(M) = {0} ∪ {λ<sup>n</sup> : n ∈ ℤ} for one λ with 0 &lt; λ &lt; 1 (type III<sub>λ</sub>), or S(M) = \[0, ∞) (type III<sub>1</sub>).
+
+**How the definition helps.** The spectrum of one Δ<sub>φ</sub> changes with φ, but an intersection over all φ makes no choice, so S(M) is an invariant of M by definition. The usual way to get an invariant is to fix one state and prove that the result does not depend on it; Connes did this for his invariant T(M), the set of t for which σ<sub>t</sub> is inner, with his cocycle theorem (our own). Here the work moves into Connes's theorems that 0 lies in S(M) exactly for type III and that the nonzero part is a closed group; the group property uses that two modular flows differ by a cocycle of unitaries (our own). A closed subgroup of the positive real numbers is {1}, the powers of one λ, or all of them, and this gives the three types.
+
+**Wikipedia:** [Von Neumann algebra](https://en.wikipedia.org/wiki/Von_Neumann_algebra), [Tomita–Takesaki theory](https://en.wikipedia.org/wiki/Tomita%E2%80%93Takesaki_theory). It says: “The Connes spectrum is a closed subgroup of the positive reals, so these are the only possibilities.”
+
+**Sources:**
+
+- [Alain Connes, Une classification des facteurs de type III, Annales scientifiques de l'École normale supérieure 6 (1973) 133–252](https://doi.org/10.24033/asens.1247)
+
+### Takesaki duality writes every type III factor as an algebra with a trace crossed with ℝ
+
+**Remember:** Cross twice and you are back, so cross once and keep the way home.
+
+*Makes the theorem clean to state or prove.* MSC 46L36 (Classification of factors), 46L55, 46L10. arXiv math.OA. Level 4: research.
+
+**Definition.** For a von Neumann algebra M with modular flow σ, the crossed product N = M ⋊ ℝ by σ is generated by M and unitaries that implement σ. It carries the dual action θ of ℝ, which fixes M and multiplies those unitaries by phases. B(L<sup>2</sup>(ℝ)) is the algebra of all bounded operators on L<sup>2</sup>(ℝ).
+
+**Problem.** Every type III factor M with separable predual is isomorphic to N ⋊ ℝ, where N is a von Neumann algebra of type II<sub>∞</sub> with a faithful normal semifinite trace τ, and the action θ of ℝ scales the trace: τ∘θ<sub>s</sub> = exp(−s)τ.
+
+**How the definition helps.** Takesaki's duality theorem says that the second crossed product N ⋊ ℝ, taken with θ, is isomorphic to M ⊗ B(L<sup>2</sup>(ℝ)). A type III factor with separable predual is isomorphic to M ⊗ B(L<sup>2</sup>(ℝ)), because all its nonzero projections are equivalent (our own). So M ≅ N ⋊ ℝ, and N has a trace that θ scales (our own). The work moves into the duality theorem and into the trace on N. The gain is that a question about a type III factor becomes a question about a flow that scales a trace.
+
+**Wikipedia:** [Von Neumann algebra](https://en.wikipedia.org/wiki/Von_Neumann_algebra), [Crossed product](https://en.wikipedia.org/wiki/Crossed_product). It says: “In particular, any type III factor can be written in a canonical way as the crossed product of a type II∞ factor and the real numbers.”
+
+**Sources:**
+
+- [Masamichi Takesaki, Duality for crossed products and the structure of von Neumann algebras of type III, Acta Mathematica 131 (1973) 249–310](https://doi.org/10.1007/BF02392041)
+- [Alain Connes, Une classification des facteurs de type III, Annales scientifiques de l'École normale supérieure 6 (1973) 133–252](https://doi.org/10.24033/asens.1247)
+
+### Defining the index of a subfactor by a real-valued dimension lets it take the values 4cos<sup>2</sup>(π/n)
+
+**Remember:** Measure the big factor as a module over the small one, with the trace as the ruler.
+
+*Makes the theorem clean to state or prove.* MSC 46L37 (Subfactors and their classification), 46L10. arXiv math.OA. Level 4: research.
+
+**Definition.** A type II<sub>1</sub> factor is an infinite-dimensional factor with a tracial state; the tracial state tr is unique. The trace gives each Hilbert space on which M acts a dimension dim<sub>M</sub> in \[0, ∞\], which can be any non-negative real value. For a type II<sub>1</sub> factor N inside M, the index \[M:N\] is dim<sub>N</sub>(L<sup>2</sup>(M)), where L<sup>2</sup>(M) is the completion of M in the inner product ⟨a, b⟩ = tr(b\*a). For the von Neumann algebras of a group and a subgroup, when both are factors, this is the usual index of the subgroup.
+
+**Problem.** The index of a subfactor of a type II<sub>1</sub> factor is either 4cos<sup>2</sup>(π/n) for an integer n ≥ 3, or a real number that is at least 4, and every one of these values occurs (Jones).
+
+**How the definition helps.** A count of cosets cannot give 4cos<sup>2</sup>(π/5) = 2.618…, so the theorem needs a dimension with real values, and the trace gives one (our own). The proof builds a tower of factors with projections e<sub>1</sub>, e<sub>2</sub>, … that satisfy the Temperley–Lieb relations with the parameter λ = 1/\[M:N\]: e<sub>i</sub> e<sub>i±1</sub> e<sub>i</sub> = λe<sub>i</sub>, and e<sub>i</sub> e<sub>j</sub> = e<sub>j</sub> e<sub>i</sub> when \|i − j\| ≥ 2. The trace must be positive on the algebra that they generate, and this allows only the listed values. The work is in this positivity argument.
+
+**Wikipedia:** [Subfactor](https://en.wikipedia.org/wiki/Subfactor). It says: “The index \[M:N\] of a subfactor N is defined to be dim<sub>N</sub>(L<sup>2</sup>(M)).”
+
+**Sources:**
+
+- [V. F. R. Jones, Index for subfactors, Inventiones Mathematicae 72 (1983) 1–25](https://doi.org/10.1007/BF01389127)
+
+### A trace gives every state a density operator, so entropy is defined on factors of type I and II but not on type III
+
+**Remember:** No trace, no density matrix, no entropy.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L51 (Noncommutative measure and integration), 46L10, 81P17. arXiv math.OA, quant-ph. Level 4: research.
+
+**Definition.** A trace on a von Neumann algebra is an additive map τ from its positive elements to \[0, ∞\] with τ(ca) = cτ(a) for c ≥ 0 and τ(a\*a) = τ(aa\*). A factor is a von Neumann algebra whose centre is the scalars. A factor of type I or II has a faithful normal trace that is finite on enough elements (a semifinite trace); a factor of type III has none.
+
+**Problem.** On a factor with a faithful normal semifinite trace τ, each normal state φ has a unique density operator ρ ≥ 0, possibly unbounded, with φ(a) = τ(ρa). So the entropy S(φ) = −τ(ρ log ρ) is defined whenever this trace converges. If τ is replaced by cτ, the density operator becomes ρ/c and every entropy increases by log c, so differences of entropy do not depend on the choice of trace.
+
+**How the definition helps.** The trace plays the part of the sum of the diagonal entries of a matrix, and the density operator is the derivative of the state with respect to the trace, in the sense of the Radon–Nikodym theorem (our own). On a type II<sub>∞</sub> factor the trace is unique only up to a positive factor, and no choice is natural, so only differences of entropy have a meaning (our own). On a type III factor the only trace is infinite on every nonzero positive element, so no state has a density operator. The work moves into the Radon–Nikodym theorem for traces (our own).
+
+**Wikipedia:** [Von Neumann algebra](https://en.wikipedia.org/wiki/Von_Neumann_algebra), [Von Neumann entropy](https://en.wikipedia.org/wiki/Von_Neumann_entropy). It says: “A factor of type II∞ has a semifinite trace, unique up to rescaling, and the set of traces of projections is \[0,∞\].”
+
+**Sources:**
+
+- [I. E. Segal, A note on the concept of entropy, Journal of Mathematics and Mechanics 9 (1960) 623–629](https://doi.org/10.1512/iumj.1960.9.59036)
+- [Edward Witten, Gravity and the crossed product, Journal of High Energy Physics 2022 (2022) 8](https://doi.org/10.1007/JHEP10(2022)008)
+
+### With the trace of a type II<sub>1</sub> factor normalized to 1, the trace is the state of greatest entropy
+
+**Remember:** Entropy is at most zero, and only the trace reaches zero.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L51 (Noncommutative measure and integration), 81P17. arXiv math.OA, hep-th. Level 4: research.
+
+**Definition.** A type II<sub>1</sub> factor has a unique tracial state tr, a normal state with tr(ab) = tr(ba). Each normal state φ has a density operator ρ ≥ 0 with φ(a) = tr(ρa) and tr(ρ) = 1, and its entropy is S(φ) = −tr(ρ log ρ). In the algebra of N × N matrices with the usual trace, which has trace N on the identity, the same formula gives entropies from 0 to log N.
+
+**Problem.** On a type II<sub>1</sub> factor, S(φ) ≤ 0 for every normal state φ, and S(φ) = 0 only for φ = tr. So the tracial state is the unique state of greatest entropy.
+
+**How the definition helps.** Because tr(1) = 1, the distribution of ρ under tr is a probability measure with mean tr(ρ) = 1. Jensen's inequality for the strictly convex function x log x then gives tr(ρ log ρ) ≥ 0, with equality only for ρ = 1 (our own). In the N × N matrices with the trace divided by N, the entropy is the usual entropy minus log N, so its greatest value is 0 for every N (our own). The usual greatest value log N has no limit as N grows, but the normalized one does, so only the normalized entropy gives a statement that makes sense on a type II<sub>1</sub> factor (our own). The work moves into the existence of the tracial state and of density operators. Chandrasekaran, Longo, Penington and Witten use this to say that empty de Sitter space is the state of greatest entropy (our own).
+
+**Wikipedia:** [Von Neumann entropy](https://en.wikipedia.org/wiki/Von_Neumann_entropy), [Von Neumann algebra](https://en.wikipedia.org/wiki/Von_Neumann_algebra). It says: “S(ρ) is maximal and equal to ln N for a maximally mixed state, N being the dimension of the Hilbert space.”
+
+**Sources:**
+
+- [Venkatesa Chandrasekaran, Roberto Longo, Geoff Penington, Edward Witten, An algebra of observables for de Sitter space, Journal of High Energy Physics 2023 (2023) 82](https://doi.org/10.1007/JHEP02(2023)082)
+- [I. E. Segal, A note on the concept of entropy, Journal of Mathematics and Mechanics 9 (1960) 623–629](https://doi.org/10.1512/iumj.1960.9.59036)
+
 ### A quantum Bayesian inverse is a disintegration exactly for deterministic maps
 
 **Remember:** Multiplicative wherever the state can see.
@@ -103716,6 +103848,44 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Alain Connes, Une classification des facteurs de type III](https://doi.org/10.24033/asens.1247)
+
+### The crossed product makes the modular flow inner, and an inner modular flow gives a trace
+
+**Remember:** Add a clock whose energy generates the flow, and the algebra gains a trace.
+
+*Makes the theorem clean to state or prove.* MSC 46L55 (Noncommutative dynamical systems), 46L10, 81T05. arXiv math.OA, hep-th. Level 4: research.
+
+**Definition.** Tomita–Takesaki theory gives each faithful normal state φ on a von Neumann algebra M a one-parameter group of automorphisms σ<sub>t</sub>, the modular flow. The crossed product M ⋊ ℝ by this flow is generated by M and a one-parameter unitary group λ<sub>t</sub> = h<sup>it</sup>, with h a positive operator and λ<sub>t</sub> a λ<sub>t</sub>\* = σ<sub>t</sub>(a). Its dual action θ<sub>s</sub> fixes M and multiplies λ<sub>t</sub> by exp(−ist), so it sends h to exp(−s)h.
+
+**Problem.** For every faithful normal state on M, the crossed product M ⋊ ℝ by the modular flow has a faithful normal semifinite trace τ, and the dual action scales it: τ∘θ<sub>s</sub> = exp(−s)τ. If M is a factor of type III<sub>1</sub>, the crossed product is a factor of type II<sub>∞</sub>.
+
+**How the definition helps.** A von Neumann algebra has a faithful normal semifinite trace exactly when its modular flow is inner, that is, given by conjugation with a continuous one-parameter group of unitaries of the algebra (our own). In the crossed product the flow is conjugation with λ<sub>t</sub> by construction. The state φ extends to a weight on the crossed product, the dual weight, which θ keeps fixed and whose modular flow is conjugation with h<sup>it</sup>. So the weight τ = φ̃(h<sup>−1/2</sup> · h<sup>−1/2</sup>), with φ̃ the dual weight, has trivial modular flow, and it is a trace; because θ<sub>s</sub> sends h to exp(−s)h, it gives τ∘θ<sub>s</sub> = exp(−s)τ (our own). The work moves into the construction of the dual weight and into the Radon–Nikodym theorem of Pedersen and Takesaki (our own).
+
+**Wikipedia:** [Crossed product](https://en.wikipedia.org/wiki/Crossed_product), [Tomita–Takesaki theory](https://en.wikipedia.org/wiki/Tomita%E2%80%93Takesaki_theory). It says: “The corresponding crossed product is a Type II∞ von Neumann algebra and the corresponding dual action restricts to an ergodic action of the reals on its centre, an Abelian von Neumann algebra.”
+
+**Sources:**
+
+- [Masamichi Takesaki, Duality for crossed products and the structure of von Neumann algebras of type III, Acta Mathematica 131 (1973) 249–310](https://doi.org/10.1007/BF02392041)
+- [Edward Witten, Gravity and the crossed product, Journal of High Energy Physics 2022 (2022) 8](https://doi.org/10.1007/JHEP10(2022)008)
+
+### The fixed points of the dual action give back the original algebra
+
+**Remember:** Characters see the group unitaries and nothing else, so what no character moves is the old algebra.
+
+*Makes the theorem clean to state or prove.* MSC 46L55 (Noncommutative dynamical systems), 46L10. arXiv math.OA. Level 4: research.
+
+**Definition.** Let a locally compact abelian group G act on a von Neumann algebra A. The crossed product A ⋊ G is generated by a copy of A and unitaries u<sub>g</sub>, one for each g in G, with u<sub>g</sub> a u<sub>g</sub>\* = g·a. The dual action is an action of the character group Ĝ on A ⋊ G: a character χ fixes every element of A and multiplies each u<sub>g</sub> by the number χ(g).
+
+**Problem.** The elements of A ⋊ G that every character fixes are exactly the elements of A. So the crossed product together with its dual action determines A.
+
+**How the definition helps.** The dual action is defined so that it fixes A and multiplies each u<sub>g</sub> by χ(g), so A lies in the fixed points by definition. For a finite sum of terms a<sub>g</sub> u<sub>g</sub>, the characters separate the points of G, so the sum is fixed by every character only if a<sub>g</sub> = 0 for g ≠ e (our own). The work moves into the passage from finite sums to the whole crossed product, which is part of Takesaki's duality theory (our own).
+
+**Wikipedia:** [Crossed product](https://en.wikipedia.org/wiki/Crossed_product). It says: “More generally A is the fixed point algebra of Γ in the crossed product.”
+
+**Sources:**
+
+- [Masamichi Takesaki, Duality for crossed products and the structure of von Neumann algebras of type III, Acta Mathematica 131 (1973) 249–310](https://doi.org/10.1007/BF02392041)
+- [Magnus B. Landstad, Duality theory for covariant systems, Transactions of the American Mathematical Society 248 (1979) 223–267](https://doi.org/10.1090/S0002-9947-1979-0522262-6)
 
 ### Modular equilibrium recovers Gibbs states
 
@@ -103935,6 +104105,26 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Paper or page:** [Finitely Summable K-homology, the Index Pairing, and Cantor Minimal Systems](https://arxiv.org/abs/2505.24135). It says: “for each n, Mₙ(𝒜) is closed under the holomorphic functional calculus in Mₙ(A) so that ι\*:K\*(𝒜) → K\*(A) is an isomorphism”
 
 **Sources:** none listed.
+
+### Placing gap projections in the rotation algebra labels each gap of Hofstadter's butterfly by ℤ + θℤ
+
+**Remember:** A gap gives a projection, and the trace of a projection can only be an integer plus an integer times θ.
+
+*True by definition. Confidence: medium.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 47B36, 81Q10. arXiv math.OA, math-ph. Level 4: research.
+
+**Definition.** For irrational θ, the rotation algebra A<sub>θ</sub> is generated by unitaries U and V with VU = exp(2πiθ)UV, and it has a unique tracial state τ. Let h = U + U\* + λ(V + V\*). If E lies in a gap of the spectrum of h, the spectral projection P<sub>E</sub> of h for (−∞, E\] is a continuous function of h, so it lies in A<sub>θ</sub>. The integrated density of states at E is defined as τ(P<sub>E</sub>); the older definition counts the eigenvalues below E per unit length in large boxes.
+
+**Problem.** In every gap of the spectrum of the almost Mathieu operator with irrational θ, the integrated density of states is a number m + nθ in \[0, 1\], with m and n integers.
+
+**How the definition helps.** Because P<sub>E</sub> is a projection in A<sub>θ</sub>, it has a class in the group K<sub>0</sub>(A<sub>θ</sub>), which is built from classes of projections. So τ(P<sub>E</sub>) lies in the image of K<sub>0</sub> under τ, and Pimsner, Voiculescu and Rieffel showed that this image is ℤ + θℤ, as quoted. The work moves into that computation and into Shubin's formula, which says that τ(P<sub>E</sub>) agrees with the count in boxes (our own). Up to sign, the integer n is the Hall conductance of the gap, in units of e<sup>2</sup>/h, for the two-dimensional lattice model behind the operator; this is a separate theorem (our own).
+
+**Wikipedia:** [Noncommutative torus](https://en.wikipedia.org/wiki/Noncommutative_torus), [Hofstadter's butterfly](https://en.wikipedia.org/wiki/Hofstadter%27s_butterfly). It says: “But as an ordered group, K<sub>0</sub> ≃ Z + θZ.”
+
+**Sources:**
+
+- [Marc A. Rieffel, C\*-algebras associated with irrational rotations, Pacific Journal of Mathematics 93 (1981) 415–429](https://doi.org/10.2140/pjm.1981.93.415)
+- [Jean Bellissard, Gap labelling theorems for Schrödinger operators, in From Number Theory to Physics, Springer (1992) 538–630](https://doi.org/10.1007/978-3-662-02838-4_12)
+- [G. H. Wannier, A result not dependent on rationality for Bloch electrons in a magnetic field, physica status solidi (b) 88 (1978) 757–765](https://doi.org/10.1002/pssb.2220880243)
 
 ### Stabilizing by the compact operators makes algebraic and topological K-theory agree
 
@@ -105715,6 +105905,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [A new systems theory perspective on canonical Wiener-Hopf factorization on the unit circle](https://arxiv.org/abs/2409.17324v3)
+
+### Simplicity of the irrational rotation algebra gives the almost Mathieu operator one spectrum for all phases
+
+**Remember:** A simple algebra has no room to lose spectrum, so every phase shows all of it.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 47B36 (Jacobi (tridiagonal) operators (matrices) and generalizations), 46L55, 81Q10. arXiv math.SP, math.OA. Level 4: research.
+
+**Definition.** A C\*-algebra is simple if its only closed two-sided ideals are 0 and the whole algebra. Then every nonzero \*-representation is injective, and an injective \*-homomorphism keeps the spectrum of each element. For irrational θ, the rotation algebra A<sub>θ</sub> is generated by unitaries U and V with VU = exp(2πiθ)UV, and it is simple.
+
+**Problem.** The almost Mathieu operator on ℓ<sup>2</sup>(ℤ) is (Hψ)(n) = ψ(n+1) + ψ(n−1) + 2λ cos(2π(nθ + ω)) ψ(n). For irrational θ, its spectrum is the same set for every phase ω.
+
+**How the definition helps.** For each ω, the shift (Uψ)(n) = ψ(n−1) and multiplication V by exp(2πi(nθ + ω)) satisfy the defining relation, so they give a representation of A<sub>θ</sub> that sends h = U + U\* + λ(V + V\*) to H (our own). Because A<sub>θ</sub> is simple, this representation is injective, so the spectrum of H is the spectrum of h in A<sub>θ</sub>, which does not mention ω (our own). The work moves into the proof that A<sub>θ</sub> is simple, which uses that an irrational rotation is minimal, that is, every orbit is dense.
+
+**Wikipedia:** [Almost Mathieu operator](https://en.wikipedia.org/wiki/Almost_Mathieu_operator), [Noncommutative torus](https://en.wikipedia.org/wiki/Noncommutative_torus). It says: “Since the transformation ω ↦ ω + α is minimal, it follows that the spectrum of H<sup>λ,α</sup><sub>ω</sub> does not depend on ω.”
+
+**Sources:**
+
+- [Douglas R. Hofstadter, Energy levels and wave functions of Bloch electrons in rational and irrational magnetic fields, Physical Review B 14 (1976) 2239–2249](https://doi.org/10.1103/PhysRevB.14.2239)
+- [Joseph Avron, Barry Simon, Almost periodic Schrödinger operators II. The integrated density of states, Duke Mathematical Journal 50 (1983) 369–391](https://doi.org/10.1215/S0012-7094-83-05016-0)
 
 ### Evolution semigroups put dichotomies in spectra
 
@@ -153562,6 +153771,24 @@ a parallelogram.”
 
 - [Kitaev's quantum double model as an error correcting code](https://arxiv.org/abs/1908.02829v3)
 
+### Defining the toric code by commuting checks makes its dimension a count of independent checks
+
+**Remember:** Each independent check halves the space, and a torus leaves two qubits unchecked.
+
+*True by definition.* MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph, cond-mat.str-el. Level 3: graduate.
+
+**Definition.** Put one qubit on each edge of a d × d square grid drawn on a torus, 2d<sup>2</sup> qubits in all. The vertex check A<sub>v</sub> is the product of the Pauli X operators on the four edges at the vertex v, and the plaquette check B<sub>p</sub> is the product of the Pauli Z operators on the four edges around the face p. The code space is the set of states that every check fixes.
+
+**Problem.** The code space of the toric code has dimension 4 for every grid size d, so it stores two qubits. The same definition on any grid of faces drawn on a closed orientable surface of genus g gives dimension 4<sup>g</sup>.
+
+**How the definition helps.** Defined as the space that commuting checks fix, the code has dimension 2<sup>n−k</sup>, where n is the number of qubits and k the number of independent checks; this is the general count for stabilizer codes (our own). The other definition, as the lowest-energy space of the Hamiltonian −Σ A<sub>v</sub> − Σ B<sub>p</sub>, would need a diagonalization. Here the count needs only the relations between checks. The product of all vertex checks is 1, and so is the product of all plaquette checks. Because the grid is connected, these are the only relations, so k = (V − 1) + (F − 1) for V vertices, F faces and n = E edges (our own). Then n − k = 2 − (V − E + F) = 2g, by Euler's formula V − E + F = 2 − 2g, and the dimension is 2<sup>2g</sup>, which is 4 for the torus (our own).
+
+**Wikipedia:** [Surface code](https://en.wikipedia.org/wiki/Surface_code). It says: “For the toric code, this space is four-dimensional, and so can be used to store two qubits of quantum information.”
+
+**Sources:**
+
+- [A. Yu. Kitaev, Fault-tolerant quantum computation by anyons, Annals of Physics 303 (2003) 2–30](https://doi.org/10.1016/S0003-4916(02)00018-0)
+
 ### Valid stabilizers leave nonzero codes
 
 **Remember:** Without minus identity, averaging the group projects onto a nonzero space.
@@ -154182,6 +154409,25 @@ a parallelogram.”
 
 - [Radzikowski, Micro-local approach to the Hadamard condition in quantum field theory on curved space-time](https://doi.org/10.1007/BF02100096)
 
+### Adding twisted sectors makes the partition function of an orbifold modular invariant
+
+**Remember:** The modular group turns an insertion into a twist, so the sum must hold both.
+
+*True by definition. Confidence: medium.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 81T30. arXiv hep-th, math-ph. Level 3: graduate.
+
+**Definition.** Let a finite group G act by symmetries on a two-dimensional conformal field theory. The orbifold theory keeps only the states that G fixes, and for each g in G it adds a twisted sector: states of a closed string whose field returns to itself only up to the action of g. Its partition function on the torus is Z = (1/\|G\|) Σ Z(g, h), a sum over the commuting pairs (g, h), where Z(g, h) is the trace over the sector twisted by g with h inserted.
+
+**Problem.** Suppose the modular group SL(2, ℤ) only permutes the terms, with no extra phases: Z(g, h)(τ + 1) = Z(g, gh)(τ) and Z(g, h)(−1/τ) = Z(h, g⁻¹)(τ). Then Z is modular invariant. The sum of the terms Z(1, h) with no twist is, in general, not modular invariant.
+
+**How the definition helps.** The modular group mixes the two directions of the torus, so the transformation τ ↦ −1/τ turns the insertion of h into a twist by h. The older definition keeps only the states that G fixes, with partition function (1/\|G\|) Σ Z(1, h), and this transformation sends it to the sum of the twisted terms Z(h, 1), so it is not invariant. With all commuting pairs in the sum, the two rules map the set of commuting pairs to itself one-to-one, so the sum is invariant by its definition (our own). The work moves into the construction of the twisted sectors and into the check that no phases appear. The check can fail, and the failure is called an anomaly (our own).
+
+**Wikipedia:** [Orbifold](https://en.wikipedia.org/wiki/Orbifold). It says: “However string theory requires us to add new parts of the closed string Hilbert space — namely the twisted sectors where the fields defined on the closed strings are periodic up to an action from G.”
+
+**Sources:**
+
+- [L. Dixon, J. A. Harvey, C. Vafa, E. Witten, Strings on orbifolds, Nuclear Physics B 261 (1985) 678–686](https://doi.org/10.1016/0550-3213(85)90593-0)
+- [L. Dixon, J. Harvey, C. Vafa, E. Witten, Strings on orbifolds (II), Nuclear Physics B 274 (1986) 285–314](https://doi.org/10.1016/0550-3213(86)90287-7)
+
 ### Sewing gives an annulus semigroup
 
 **Remember:** Lengths add under sewing, so the operators multiply.
@@ -154325,6 +154571,25 @@ a parallelogram.”
 **Sources:**
 
 - [Frank Wilczek, Quantum Mechanics of Fractional-Spin Particles (1982)](https://doi.org/10.1103/PhysRevLett.49.957)
+
+### Statistics as a representation of the fundamental group of configuration space allows anyons only in the plane
+
+**Remember:** In space a double swap can be undone; in the plane it winds one particle around the other.
+
+*Makes the theorem clean to state or prove.* MSC 81V27 (Anyons), 20F36, 55R80. arXiv math-ph, cond-mat.mes-hall. Level 3: graduate.
+
+**Definition.** The configuration space of N identical particles in ℝ<sup>d</sup> is the set of subsets of ℝ<sup>d</sup> with N elements, so a swap of two particles gives the same point. Its fundamental group is the group of loops of configurations, up to continuous deformation. An exchange statistics is a homomorphism from this group to the unit circle: it gives the phase that the wave function gains along each loop of configurations. The older definition asks how the wave function changes under the permutations in the symmetric group S<sub>N</sub>.
+
+**Problem.** Let N ≥ 2. For d ≥ 3 the fundamental group is S<sub>N</sub>, which has only two one-dimensional representations, so the particles are bosons or fermions. For d = 2 it is the braid group B<sub>N</sub>, and for each angle θ it has a representation that sends every elementary exchange to exp(iθ). Particles with such a phase are called anyons.
+
+**How the definition helps.** With this definition the possible statistics are read from a group, and the dimension of space enters only through that group. For d ≥ 3 the loop of a double exchange can be shrunk to a point, so an exchange squares to the identity; in the plane one particle can wind around the other any number of times. The work moves into the computation of the fundamental groups and into the fact that quantum mechanics on a space that is not simply connected allows one theory for each such representation (our own).
+
+**Wikipedia:** [Anyon](https://en.wikipedia.org/wiki/Anyon), [Indistinguishable particles](https://en.wikipedia.org/wiki/Indistinguishable_particles). It says: “in two dimensions the group of permutations of two particles is no longer the symmetric group S<sub>2</sub> (with two elements) but rather the braid group B<sub>2</sub> (with an infinite number of elements).”
+
+**Sources:**
+
+- [J. M. Leinaas, J. Myrheim, On the theory of identical particles, Il Nuovo Cimento B 37 (1977) 1–23](https://doi.org/10.1007/BF02727953)
+- [Frank Wilczek, Quantum mechanics of fractional-spin particles, Physical Review Letters 49 (1982) 957–959](https://doi.org/10.1103/PhysRevLett.49.957)
 
 ### Boson Fock spaces factor
 
@@ -154542,6 +154807,26 @@ a parallelogram.”
 
 - [Arthur S. Wightman, Quantum Field Theory in Terms of Vacuum Expectation Values (1956)](https://doi.org/10.1103/PhysRev.101.860)
 
+### Defining temperature by the KMS condition makes the vacuum thermal for an accelerated observer
+
+**Remember:** Every state is thermal for its own modular flow; for the vacuum on a wedge, that flow is the boost.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T20, 46L60. arXiv math-ph, gr-qc. Level 4: research.
+
+**Definition.** A state φ is a KMS state at inverse temperature β for a one-parameter group of automorphisms α<sub>t</sub> if, for all a and b, the functions t ↦ φ(a α<sub>t</sub>(b)) and t ↦ φ(α<sub>t</sub>(b) a) are the two boundary values of one analytic function on a strip of width β. For a finite quantum system with energy operator H, this holds exactly for the Gibbs state, whose density operator is proportional to exp(−βH). Tomita–Takesaki theory gives each faithful normal state on a von Neumann algebra a one-parameter group, its modular flow.
+
+**Problem.** Let 𝔄(W) be the algebra of observables of a Wightman quantum field in the wedge W of Minkowski space where x<sub>1</sub> &gt; \|x<sub>0</sub>\|. The vacuum state on 𝔄(W) is a KMS state at inverse temperature 2π for the Lorentz boosts that keep W, with the boost parameter as time. So an observer with constant acceleration a, who moves along an orbit of these boosts, finds the temperature a/2π in units with ħ = c = k = 1 (the Unruh effect).
+
+**How the definition helps.** The Gibbs formula needs exp(−βH) to have a finite trace. The generator of the boosts has continuous spectrum, so this fails and the formula gives no state (our own). The KMS condition needs no trace, so the statement makes sense. By the Reeh–Schlieder theorem the vacuum is faithful on 𝔄(W), and by Takesaki and Winnink, as quoted, it is a KMS state for its own modular flow run backwards, at inverse temperature 1. The work moves into the theorem of Bisognano and Wichmann that the modular flow at time t is the boost with parameter −2πt, in the usual sign convention, so the inverse temperature for the boosts is 2π (our own). The proper time of the observer is the boost parameter divided by a, which turns 2π into 2π/a, so the temperature is a/2π (our own).
+
+**Wikipedia:** [Tomita–Takesaki theory](https://en.wikipedia.org/wiki/Tomita%E2%80%93Takesaki_theory), [Unruh effect](https://en.wikipedia.org/wiki/Unruh_effect), [KMS state](https://en.wikipedia.org/wiki/KMS_state). It says: “Takesaki and Winnink showed that any (faithful semi finite normal) state φ is a KMS state for the 1-parameter group of modular automorphisms”
+
+**Sources:**
+
+- [Joseph J. Bisognano, Eyvind H. Wichmann, On the duality condition for a Hermitian scalar field, Journal of Mathematical Physics 16 (1975) 985–1007](https://doi.org/10.1063/1.522605)
+- [W. G. Unruh, Notes on black-hole evaporation, Physical Review D 14 (1976) 870–892](https://doi.org/10.1103/PhysRevD.14.870)
+- [Geoffrey L. Sewell, Quantum fields on manifolds: PCT and gravitationally induced thermal states, Annals of Physics 141 (1982) 201–224](https://doi.org/10.1016/0003-4916(82)90285-8)
+
 ### Disjoint unions make observables commute
 
 **Remember:** Separate spacetime components land in separate tensor factors.
@@ -154734,6 +155019,25 @@ a parallelogram.”
 **Sources:**
 
 - [Huzihiro Araki, Von Neumann Algebras of Local Observables for Free Scalar Field](https://doi.org/10.1063/1.1704063)
+
+### Taking the algebra of observables as the system keeps inequivalent representations in one theory
+
+**Remember:** Fix the algebra, and each Hilbert space is only one family of its states.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 46L60, 81R15. arXiv math-ph, math.OA. Level 4: research.
+
+**Definition.** In the algebraic approach, a quantum system is a C\*-algebra 𝔄 of observables, and a state is a positive linear functional of norm 1 on 𝔄. Each state gives a representation of 𝔄 on a Hilbert space by the Gelfand–Naimark–Segal construction, so the Hilbert space is derived and not chosen first. The older definition fixes one Hilbert space and the operators on it.
+
+**Problem.** For a system with infinitely many degrees of freedom, the canonical commutation relations have many irreducible representations that are not unitarily equivalent, so the Stone–von Neumann theorem fails. But any two faithful (that is, injective) representations of 𝔄 are weakly equivalent (Fell): for finitely many observables and any ε &gt; 0, each state given by a density operator in one representation has the same expectation values, up to ε, as some state given by a density operator in the other.
+
+**How the definition helps.** With the algebra as the system, different representations are different families of states of one theory, and the theory does not have to choose one of them. The algebra of the canonical commutation relations in Weyl form is simple, so every nonzero representation of it is faithful (our own). Fell's theorem then says that finitely many measurements of finite accuracy cannot detect the choice (our own). The work moves into the choice of the states of physical interest, such as a vacuum or a thermal state; Fell's theorem itself follows from the Hahn–Banach theorem (our own).
+
+**Wikipedia:** [Haag's theorem](https://en.wikipedia.org/wiki/Haag%27s_theorem), [Algebraic quantum field theory](https://en.wikipedia.org/wiki/Algebraic_quantum_field_theory). It says: “in the latter perspective, the underlying algebra of operators is the same, but different field theories correspond to different (i.e., unitarily inequivalent) representations.”
+
+**Sources:**
+
+- [Rudolf Haag, Daniel Kastler, An algebraic approach to quantum field theory, Journal of Mathematical Physics 5 (1964) 848–861](https://doi.org/10.1063/1.1704187)
+- [J. M. G. Fell, The dual spaces of C\*-algebras, Transactions of the American Mathematical Society 94 (1960) 365–403](https://doi.org/10.1090/S0002-9947-1960-0146681-0)
 
 ### Wedge intersections preserve local commutation
 

@@ -8151,6 +8151,26 @@
 
 **Sources:** none listed.
 
+### Asking for a non-degenerate braiding makes the S-matrix invertible, so the modular group acts
+
+**Remember:** If only the vacuum is invisible to braiding, the Hopf link matrix can be inverted.
+
+*Makes the theorem clean to state or prove.* MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 57K16, 81V27. arXiv math.QA, math.CT. Level 4: research.
+
+**Definition.** A braided fusion category has finitely many simple objects, a tensor product, and a braiding, which is an isomorphism from X ⊗ Y to Y ⊗ X for each pair of objects. If it is also spherical, closed diagrams have numbers as values, and the S-matrix has the entries S<sub>ij</sub>, the value of two linked circles labelled by the simple objects i and j. A modular tensor category is a braided spherical fusion category with a non-degenerate braiding: the unit is the only simple object whose double braiding with every object is the identity.
+
+**Problem.** In a modular tensor category the S-matrix is invertible. With the diagonal matrix T of twists, it satisfies the relations of the modular group SL(2, ℤ) up to scalars: (ST)<sup>3</sup> is a nonzero multiple of S<sup>2</sup>, and S<sup>2</sup> is a nonzero multiple of a permutation matrix whose square is 1. So S and T give a projective representation of SL(2, ℤ).
+
+**How the definition helps.** Non-degeneracy is the right condition because, by Bruguières's theorem as quoted, it holds exactly when S is invertible. Only an invertible S can stand for the element of the modular group that sends τ to −1/τ (our own). Invertibility also makes the Gauss sum p = Σ<sub>i</sub> θ<sub>i</sub> d<sub>i</sub><sup>2</sup> nonzero, with θ<sub>i</sub> the twists and d<sub>i</sub> the dimensions, and p is the scalar in (ST)<sup>3</sup> = pS<sup>2</sup> (our own). The relations themselves come from moving strands in diagrams. Without the condition the statement fails: for the representations of a finite group with the usual swap, every double braiding is the identity and S has rank 1 (our own).
+
+**Wikipedia:** [Modular tensor category](https://en.wikipedia.org/wiki/Modular_tensor_category). It says: “The Bruguières modularity theorem asserts that a braided spherical fusion category has non-degenerate braiding if and only if its modular S-matrix is non-degenerate (invertible).”
+
+**Sources:**
+
+- [Vladimir G. Turaev, Modular categories and 3-manifold invariants, International Journal of Modern Physics B 6 (1992) 1807–1824](https://doi.org/10.1142/S0217979292000876)
+- [Alain Bruguières, Catégories prémodulaires, modularisations et invariants des variétés de dimension 3, Mathematische Annalen 316 (2000) 215–236](https://doi.org/10.1007/s002080050011)
+- [Michael Müger, On the structure of modular categories, Proceedings of the London Mathematical Society 87 (2003) 291–308](https://doi.org/10.1112/S0024611503014187)
+
 ### Cohomologous twists rescale tensor constraints
 
 **Remember:** A coboundary changes rebracketing by a change of tensor coordinates.

@@ -485,6 +485,25 @@
 
 **Sources:** none listed.
 
+### Systems of imprimitivity turn Wigner's classification of particles into orbits and little groups
+
+**Remember:** Pick an orbit of momenta, then a representation of the group that fixes one momentum.
+
+*Makes the theorem clean to state or prove.* MSC 22D30 (Induced representations for locally compact groups), 22E43, 81R05. arXiv math.RT, math-ph. Level 3: graduate.
+
+**Definition.** Let G = N ⋊ H be a semidirect product with N abelian. The group H acts on the characters of N, the continuous homomorphisms from N to the unit circle. The little group H<sub>χ</sub> of a character χ is the subgroup of H that fixes χ. A system of imprimitivity for a unitary representation U of G is a projection-valued measure P on the characters with U(h)P(E)U(h)\* = P(h·E) for h in H.
+
+**Problem.** Let G be second countable and locally compact, and let every orbit of H on the characters of N be locally closed. Then every irreducible unitary representation of G is induced from a representation of N ⋊ H<sub>χ</sub> that acts as χ on N and as an irreducible unitary representation σ of the little group H<sub>χ</sub>. This matches the irreducible representations of G one-to-one with the pairs of an orbit and such a σ, up to equivalence. For the Poincaré group, the orbit fixes the mass and the sign of the energy, and σ fixes the spin or, for massless particles of finite spin, the helicity (Wigner).
+
+**How the definition helps.** The restriction of a representation of G to N gives, by the spectral theorem, a projection-valued measure on the characters of N, and it is a system of imprimitivity (our own). If the representation is irreducible, H acts ergodically on this measure, and because the orbits are locally closed, the measure lives on one orbit, which is the coset space H/H<sub>χ</sub> (our own). Then Mackey's imprimitivity theorem says that the representation is induced from the little group (our own). The work moves into the imprimitivity theorem and into the proof that the measure lives on one orbit.
+
+**Wikipedia:** [System of imprimitivity](https://en.wikipedia.org/wiki/System_of_imprimitivity), [Wigner's classification](https://en.wikipedia.org/wiki/Wigner%27s_classification). It says: “Systems of imprimitivity arise naturally in the determination of the representations of a group G which is the semi-direct product of an abelian group N by a group H that acts by automorphisms of N.”
+
+**Sources:**
+
+- [E. Wigner, On unitary representations of the inhomogeneous Lorentz group, Annals of Mathematics 40 (1939) 149–204](https://doi.org/10.2307/1968551)
+- [George W. Mackey, Imprimitivity for representations of locally compact groups I, Proceedings of the National Academy of Sciences 35 (1949) 537–545](https://doi.org/10.1073/pnas.35.9.537)
+
 ### A finite Kazhdan set makes every discrete Kazhdan group finitely generated
 
 **Remember:** A vector that Q fixes exactly forces the cosets of ⟨Q⟩ to be finitely many.
