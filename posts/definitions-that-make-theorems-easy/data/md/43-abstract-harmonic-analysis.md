@@ -84,6 +84,24 @@
 
 - [M. M. Day, Fixed-point theorems for compact convex sets, Illinois J. Math. 5 (1961) 585–590](https://doi.org/10.1215/ijm/1255631582)
 
+### Building elementary amenable groups by amenability-preserving steps makes them amenable
+
+**Remember:** The smallest closed class lies inside every closed class that contains its seeds.
+
+*True by definition.* MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 20F65. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The class of elementary amenable groups is the smallest class of groups that contains all finite groups and all abelian groups and is closed under isomorphism, subgroups, quotients, extensions and directed unions.
+
+**Problem.** Every elementary amenable group is amenable, and in particular so is every solvable group. More generally, any property of groups that holds for finite and abelian groups and survives subgroups, quotients, extensions and directed unions holds for every elementary amenable group.
+
+**How the definition helps.** The amenable groups form a class that contains the finite and abelian groups and is closed under the same operations, and the smallest such class lies inside every such class. A solvable group is built from abelian groups by finitely many extensions (our own). The work went into the closure theorems for amenability under subgroups, quotients, extensions and directed unions. The converse fails: the Grigorchuk group is amenable but not elementary amenable.
+
+**Wikipedia:** [Elementary amenable group](https://en.wikipedia.org/wiki/Elementary_amenable_group), [Grigorchuk group](https://en.wikipedia.org/wiki/Grigorchuk_group). It says: “Since finite groups and abelian groups are amenable, every elementary amenable group is amenable - however, the converse is not true.”
+
+**Sources:**
+
+- [C. Chou, Elementary amenable groups, Illinois Journal of Mathematics 24 (1980), 396–407](https://doi.org/10.1215/ijm/1256047608)
+
 ### Coset representatives transfer invariant means
 
 **Remember:** Copy the function onto every coset, then let G average.
@@ -158,6 +176,58 @@
 
 - [Erling Følner, On groups with full Banach mean value (1955)](https://doi.org/10.7146/math.scand.a-10442)
 
+### Følner sets show that infinite amenable groups have no expanding finite quotients
+
+**Remember:** A set with small boundary upstairs keeps it when it is pushed into a large quotient.
+
+*True by definition. Confidence: medium.* MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 05C48, 20E26. arXiv math.GR, math.CO. Level 3: graduate.
+
+**Definition.** A group G with finite generating set S is amenable, in Følner's form, if for every δ &gt; 0 there is a finite nonempty set F ⊂ G such that fewer than δ\|F\| elements of SF lie outside F. A family of finite graphs of bounded degree is an expander family if their Cheeger constants are bounded below by a positive number; the Cheeger constant is the least ratio of the number of edges leaving a vertex set to its size, over sets with at most half the vertices.
+
+**Problem.** Let G be an infinite amenable group with finite generating set S, and let N<sub>1</sub> ⊃ N<sub>2</sub> ⊃ … be normal subgroups of finite index with trivial intersection. Then the Cayley graphs of the quotients G/N<sub>i</sub> with respect to the image of S are not an expander family.
+
+**How the definition helps.** Push a Følner set F into G/N<sub>i</sub>. For large i the map is injective on F, because N<sub>i</sub> meets the finite set F⁻¹F only in the identity, the image is at most half of the large quotient, and fewer than \|S\|·δ\|F\| edges leave it (our own). So the Cheeger constants tend to 0. The work went into the equivalence of Følner's condition with the invariant-mean definition.
+
+**Wikipedia:** [Følner sequence](https://en.wikipedia.org/wiki/F%C3%B8lner_sequence), [Cheeger constant (graph theory)](https://en.wikipedia.org/wiki/Cheeger_constant_%28graph_theory%29). It says: “With the original definition of Følner sequence, a group has a Følner sequence if and only if it is countable and amenable.”
+
+**Sources:**
+
+- [A. Lubotzky, Discrete Groups, Expanding Graphs and Invariant Measures, Birkhäuser, 1994](https://doi.org/10.1007/978-3-0346-0332-4)
+
+### Følner's boundary condition makes amenability a quasi-isometry invariant
+
+**Remember:** Sets with small boundary stay small-boundaried under a coarse map.
+
+*True by definition. Confidence: medium.* MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 20F65, 51F30. arXiv math.GR, math.MG. Level 3: graduate.
+
+**Definition.** A finitely generated group is amenable, in Følner's form, if for every ε &gt; 0 its Cayley graph has a finite nonempty set F of vertices whose boundary has at most ε\|F\| elements. The boundary of F is the set of vertices outside F that are joined to F by an edge.
+
+**Problem.** If two finitely generated groups are quasi-isometric and one of them is amenable, then so is the other.
+
+**How the definition helps.** The boundary condition uses only vertices, edges and counting in a graph of bounded degree, so it can be carried across a quasi-isometry f between Cayley graphs (our own). Replace f(F) by its C-neighbourhood for a suitable constant C: its size is at least \|F\| divided by a constant, because f sends boundedly many vertices to each vertex, and each of its boundary vertices lies within a bounded distance of the image of the boundary of F (our own). Bounded degree turns each bounded distance into a constant factor, so a small ratio of boundary to size stays small (our own). The work went into Følner's theorem that this condition is equivalent to an invariant mean, a notion with no clear way across a map that is not a homomorphism.
+
+**Wikipedia:** [Quasi-isometry](https://en.wikipedia.org/wiki/Quasi-isometry), [Følner sequence](https://en.wikipedia.org/wiki/F%C3%B8lner_sequence), [Geometric group theory](https://en.wikipedia.org/wiki/Geometric_group_theory). It says: “The following are some examples of properties of group Cayley graphs that are invariant under quasi-isometry”
+
+**Sources:**
+
+- [E. Følner, On groups with full Banach mean value, Mathematica Scandinavica 3 (1955) 243–254](https://doi.org/10.7146/math.scand.a-10442)
+
+### Invariant means forbid paradoxical decompositions, so the free group of rank two is not amenable
+
+**Remember:** A mean that sums to one cannot also sum to two.
+
+*True by definition.* MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 20E05. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A discrete group G is amenable if it has an invariant mean: a finitely additive measure μ on all subsets of G with μ(G) = 1 and μ(gA) = μ(A) for every g in G. G is paradoxical if it has pairwise disjoint subsets A<sub>1</sub>, …, A<sub>n</sub>, B<sub>1</sub>, …, B<sub>m</sub> and elements g<sub>i</sub>, h<sub>j</sub> such that the sets g<sub>i</sub> A<sub>i</sub> cover G and the sets h<sub>j</sub> B<sub>j</sub> also cover G.
+
+**Problem.** No amenable group is paradoxical. The free group F<sub>2</sub> on a and b is paradoxical, so neither F<sub>2</sub> nor any group that contains it is amenable.
+
+**How the definition helps.** Apply the mean to a paradoxical decomposition: 1 = μ(G) ≥ Σ μ(A<sub>i</sub>) + Σ μ(B<sub>j</sub>) = Σ μ(g<sub>i</sub> A<sub>i</sub>) + Σ μ(h<sub>j</sub> B<sub>j</sub>) ≥ μ(G) + μ(G) = 2, which is impossible (our own). For F<sub>2</sub>, sort the reduced words by their first letter: the words that start with a, together with a times the words that start with a⁻¹, give all of F<sub>2</sub>, and the same holds for b. The step to groups that contain F<sub>2</sub> uses the theorem that subgroups of amenable groups are amenable, and the hard direction is Tarski's converse, that every non-amenable group is paradoxical.
+
+**Wikipedia:** [Banach–Tarski paradox](https://en.wikipedia.org/wiki/Banach%E2%80%93Tarski_paradox), [Paradoxical set](https://en.wikipedia.org/wiki/Paradoxical_set). It says: “Tarski proved that amenable groups are precisely those for which no paradoxical decompositions exist.”
+
+**Sources:** none listed.
+
 ### Invariant means make quotients of amenable groups amenable
 
 **Remember:** Pull functions back from the quotient and reuse the mean.
@@ -191,6 +261,24 @@
 **nLab:** [unitarization](https://ncatlab.org/nlab/show/unitarization). It says: “every bounded strong-operator-continuous representation of a locally compact amenable group on a Hilbert space ℋ is unitarizable.”
 
 **Sources:** none listed.
+
+### Means as finitely additive measures make a two-sided invariant mean one integral away
+
+**Remember:** Average the right translates with the left-invariant mean itself.
+
+*True by definition.* MSC 43A07 (Means on groups, semigroups, etc.; amenable groups). arXiv math.GR, math.FA. Level 3: graduate.
+
+**Definition.** A discrete group G is amenable if it has a left-invariant mean: a finitely additive probability measure μ on all subsets of G with μ(gA) = μ(A) for every g in G and every subset A.
+
+**Problem.** Every amenable discrete group has a finitely additive probability measure on its subsets that is invariant under both left and right translation.
+
+**How the definition helps.** A finitely additive probability measure integrates bounded functions, and left invariance of μ makes this integral invariant under left translation of the function. Set ν(A) = ∫ μ(Ag) dμ(g). Left invariance of μ gives ν(hA) = ν(A) term by term, and replacing g by kg in the integral gives ν(Ak) = ν(A) (our own). The work went into the identification of finitely additive measures with means on bounded functions, which is what makes the integral exist and be invariant.
+
+**Wikipedia:** [Amenable group](https://en.wikipedia.org/wiki/Amenable_group). It says: “If a group has a left-invariant measure μ, it automatically has a bi-invariant one, which can be defined as”
+
+**Sources:**
+
+- [M. M. Day, Amenable semigroups, Illinois Journal of Mathematics 1 (1957), 509–544](https://doi.org/10.1215/ijm/1255380675)
 
 ### The fixed-point definition makes locally compact abelian groups amenable
 
@@ -626,6 +714,24 @@
 **Sources:**
 
 - [Felix Pogorzelski, Christoph Richard, Nicolae Strungaru, Leptin densities in amenable groups, arXiv:2107.04760v2 (2021)](https://arxiv.org/abs/2107.04760v2)
+
+### The fixed-point definition of amenability leaves no room for a nontrivial boundary action
+
+**Remember:** A fixed measure on a boundary has to be a fixed point.
+
+*True by definition. Confidence: medium.* MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 37B05. arXiv math.GR, math.DS. Level 4: research.
+
+**Definition.** A group G is amenable if every continuous affine action of G on a nonempty compact convex subset of a locally convex space has a fixed point. A G-boundary, in Furstenberg's sense, is a compact Hausdorff G-space X in which every orbit is dense and the closure of the orbit of every probability measure on X contains a point mass.
+
+**Problem.** Every boundary of an amenable group is a single point. So a group with a boundary of more than one point, such as the free group F<sub>2</sub> acting on the space of ends of its Cayley tree, is not amenable.
+
+**How the definition helps.** The probability measures on X form a compact convex set on which G acts affinely and continuously, so G fixes some measure ν. The orbit of ν is ν alone, and its closure must contain a point mass, so ν is the point mass at a fixed point x, and the orbit of x is dense only if X = {x} (our own). The work went into the equivalence of the fixed-point definition with invariant means. The converse, that a group whose boundaries are all points is amenable, also holds and is harder (Glasner).
+
+**Wikipedia:** [Amenable group](https://en.wikipedia.org/wiki/Amenable_group), [Furstenberg boundary](https://en.wikipedia.org/wiki/Furstenberg_boundary). It says: “Any action of the group by continuous affine transformations on a compact convex subset of a (separable) locally convex topological vector space has a fixed point.”
+
+**Sources:**
+
+- [S. Glasner, Proximal Flows, Lecture Notes in Mathematics 517, Springer, 1976](https://doi.org/10.1007/BFb0080139)
 
 ### Finite Brascamp–Lieb bounds require properness
 

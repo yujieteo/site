@@ -1552,6 +1552,24 @@
 
 **Sources:** none listed.
 
+### Almost invariant vectors in ℓ² make Kesten's spectral radius criterion short
+
+**Remember:** Return probabilities decay slower than every exponential exactly when ℓ² has almost fixed vectors.
+
+*True by definition. Confidence: medium.* MSC 60B15 (Probability measures on groups or semigroups, Fourier transforms, factorization), 43A07, 05C81. arXiv math.PR, math.GR. Level 3: graduate.
+
+**Definition.** A countable group G is amenable, in Dixmier's form, if for every finite set F ⊂ G and every ε &gt; 0 there is a unit vector f in ℓ²(G) with ‖λ(g)f − f‖ &lt; ε for all g in F, where λ is left translation. For a symmetric probability measure μ on G, the spectral radius of the random walk with step law μ is ρ = limsup μ<sup>\*2n</sup>(e)<sup>1/2n</sup>, the exponential decay rate of the probability of return to the start.
+
+**Problem.** Kesten's criterion: let μ be a symmetric probability measure whose support generates the countable group G. Then G is amenable if and only if ρ = 1.
+
+**How the definition helps.** With Dixmier's form, amenability says that the averaging operator P = Σ μ(s)λ(s) on ℓ²(G) has norm 1, and Kesten showed that ρ = ‖P‖. An almost invariant unit vector f gives ⟨Pf, f⟩ near 1 (our own). Conversely, if ‖Pf‖ is near 1, then the unit vectors λ(s)f nearly agree, so f is almost fixed by every product s⁻¹t of two steps; these products generate a subgroup of index at most 2, and amenability passes up to G (our own). The work went into the equality ρ = ‖P‖ and into the equivalence of Dixmier's condition with invariant means.
+
+**Wikipedia:** [Harry Kesten](https://en.wikipedia.org/wiki/Harry_Kesten), [Amenable group](https://en.wikipedia.org/wiki/Amenable_group). It says: “He showed later that this is strictly less than 1 if and only if the group is non-amenable.”
+
+**Sources:**
+
+- [H. Kesten, Symmetric random walks on groups, Transactions of the American Mathematical Society 92 (1959), 336–354](https://doi.org/10.1090/s0002-9947-1959-0109367-6)
+
 ### Characteristic functions show that one-dimensional projections determine multivariate laws
 
 **Remember:** Each value of φ is one projection’s characteristic function at one.
@@ -2686,6 +2704,24 @@
 **Sources:**
 
 - [Rhiannon Dougall, Richard Sharp, A non-symmetric Kesten criterion and ratio limit theorem for random walks on amenable groups, arXiv:2309.01766v1 (2023)](https://arxiv.org/abs/2309.01766v1)
+
+### Reiter's condition turns a Liouville random walk into a proof of amenability
+
+**Remember:** If the walk forgets its start, its distributions are almost invariant.
+
+*True by definition. Confidence: medium.* MSC 60B15 (Probability measures on groups or semigroups, Fourier transforms, factorization), 60J50, 43A07. arXiv math.PR, math.GR. Level 4: research.
+
+**Definition.** A countable group G is amenable, in Reiter's form, if there are probability measures μ<sub>n</sub> on G with ‖gμ<sub>n</sub> − μ<sub>n</sub>‖<sub>1</sub> → 0 for every g in G, where gμ<sub>n</sub> is the left translate of μ<sub>n</sub>. A probability measure μ on G has the Liouville property if every bounded μ-harmonic function, that is, every bounded f with f(g) = Σ<sub>h</sub> f(gh)μ(h), is constant; equivalently, its Poisson boundary is trivial.
+
+**Problem.** If a countable group G carries a probability measure μ whose support generates G and which has the Liouville property, then G is amenable.
+
+**How the definition helps.** By a criterion of Kaimanovich and Vershik, a trivial Poisson boundary for the lazy measure ν = (δ<sub>e</sub> + μ)/2, which has the same harmonic functions as μ, means ‖gν<sup>\*n</sup> − ν<sup>\*n</sup>‖<sub>1</sub> → 0 for every g (our own). So the convolution powers of ν themselves satisfy Reiter's condition. The work went into that criterion, which identifies the bounded harmonic functions with the tail behaviour of the walk.
+
+**Wikipedia:** [Poisson boundary](https://en.wikipedia.org/wiki/Poisson_boundary), [Amenable group](https://en.wikipedia.org/wiki/Amenable_group). It says: “In particular the Poisson boundary of (G, μ) is trivial, that is reduced to a point, if and only if the only bounded μ-harmonic functions on G are constant.”
+
+**Sources:**
+
+- [V. A. Kaimanovich, A. M. Vershik, Random walks on discrete groups: boundary and entropy, The Annals of Probability 11 (1983), 457–490](https://doi.org/10.1214/aop/1176993497)
 
 ### Variance normalization orders Gaussian masses
 

@@ -2447,6 +2447,25 @@
 
 - [Schur, I. (1904). Über die Darstellung der endlichen Gruppen durch gebrochen lineare Substitutionen. Journal für die reine und angewandte Mathematik 127.](https://doi.org/10.1515/crll.1904.127.20)
 
+### Defining the Steinberg module as top homology of the building makes its degree the p-part of the group order
+
+**Remember:** One sphere for each opposite chamber, and the opposite chambers are counted by a Sylow subgroup.
+
+*True by definition. Confidence: medium.* MSC 20C33 (Representations of finite groups of Lie type), 51E24, 20E42. arXiv math.RT, math.GR. Level 3: graduate.
+
+**Definition.** Let G be a finite group of Lie type of rank n over a field of characteristic p, and let Δ be its spherical building, a simplicial complex of dimension n − 1 on which G acts and whose top simplices are called chambers. The Steinberg module of G is the top reduced homology group H̃<sub>n−1</sub>(Δ; ℂ), with the action of G that comes from its action on Δ.
+
+**Problem.** The Steinberg module is a representation of G whose dimension is the largest power of p that divides \|G\|.
+
+**How the definition helps.** G acts on the building, so it acts on the homology, and the representation needs no further construction (our own). By the Solomon–Tits theorem, Δ has the homotopy type of a wedge of (n−1)-spheres, one for each chamber opposite a fixed chamber C, so the dimension is the number of these chambers (our own). The unipotent radical U of the stabilizer of C acts simply transitively on them, and U is a Sylow p-subgroup of G, so the dimension is \|U\| (our own). The work went into the Solomon–Tits theorem, which also shows that this module has the character of the representation that Steinberg first built.
+
+**Wikipedia:** [Steinberg representation](https://en.wikipedia.org/wiki/Steinberg_representation), [Building (mathematics)](https://en.wikipedia.org/wiki/Building_%28mathematics%29). It says: “Over a finite field of characteristic p, the Steinberg representation has degree equal to the largest power of p dividing the order of the group.”
+
+**Sources:**
+
+- [P. Abramenko and K. S. Brown, Buildings: Theory and Applications, Graduate Texts in Mathematics 248, Springer, 2008](https://doi.org/10.1007/978-0-387-78835-7)
+- [C. Ku, A new proof of the Solomon–Tits theorem, Proceedings of the American Mathematical Society 126 (1998), 1941–1944](https://doi.org/10.1090/S0002-9939-98-04453-0)
+
 ### The generalized Fitting subgroup always contains its own centralizer
 
 **Remember:** With components added, the Fitting subgroup contains its own centralizer.
@@ -2465,6 +2484,118 @@
 
 - [H. Bender, On groups with abelian Sylow 2-subgroups, Mathematische Zeitschrift 117 (1970) 164–176](https://doi.org/10.1007/BF01109839)
 
+### Completing a Stallings graph to a covering proves Marshall Hall's theorem
+
+**Remember:** Every partial injection of a finite set extends to a permutation.
+
+*True by definition. Confidence: medium.* MSC 20E05 (Free nonabelian groups), 20E26, 57M10. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A finite folded graph labelled by X is the same thing as a finite set of vertices with one partial injection for each letter x in X: the edges labelled x send some vertices to distinct vertices. The Stallings graph of a finitely generated subgroup H of F(X) is such a graph. It is a finite covering of the graph with one vertex and one loop for each letter exactly when every partial injection is a permutation.
+
+**Problem.** (Marshall Hall) Every finitely generated subgroup H of a free group F of finite rank is a free factor of a subgroup of finite index in F. Moreover, free groups are subgroup separable: every finitely generated subgroup is an intersection of subgroups of finite index.
+
+**How the definition helps.** Every partial injection of a finite set extends to a permutation of the same set, and extending each one adds edges until the Stallings graph is a finite covering, whose group K has finite index (our own). A spanning tree of the Stallings graph is still a spanning tree of the covering, so a free basis of H is part of a free basis of K (our own). For separability, given g outside H, first attach the path that reads g, which does not return to the base vertex, and then complete, so that K does not contain g (our own). The work moves into the correspondence between finite coverings and subgroups of finite index.
+
+**Wikipedia:** [John R. Stallings](https://en.wikipedia.org/wiki/John_R._Stallings). It says: “Most classical results regarding subgroups of free groups acquired simple and straightforward proofs in this set-up”
+
+**Sources:**
+
+- [M. Hall, Coset representations in free groups, Transactions of the American Mathematical Society 67 (1949), 421–432](https://doi.org/10.1090/S0002-9947-1949-0032642-4)
+- [J. R. Stallings, Topology of finite graphs, Inventiones Mathematicae 71 (1983), 551–565](https://doi.org/10.1007/BF02095993)
+
+### Nielsen-reduced generating sets limit cancellation and so are free bases
+
+**Remember:** Every factor keeps a middle letter that its neighbours cannot cancel.
+
+*True by definition.* MSC 20E05 (Free nonabelian groups), 20F05. arXiv math.GR. Level 3: graduate.
+
+**Definition.** Let \|w\| be the length of the reduced word w in a free group. A set U with no two elements inverse to each other is Nielsen-reduced if for all u, v, w in U ∪ U<sup>-1</sup>: (N0) u ≠ 1; (N1) if uv ≠ 1 then \|uv\| ≥ \|u\| and \|uv\| ≥ \|v\|; (N2) if uv ≠ 1 and vw ≠ 1 then \|uvw\| &gt; \|u\| − \|v\| + \|w\|.
+
+**Problem.** A Nielsen-reduced set U is a free basis of the subgroup that it generates. In fact, every product u<sub>1</sub> ⋯ u<sub>k</sub> of elements of U ∪ U<sup>-1</sup> in which no u<sub>i</sub> u<sub>i+1</sub> equals 1 has reduced length at least k, so it is not 1.
+
+**How the definition helps.** The conditions are chosen to limit cancellation: (N1) says that a product cancels at most half of each factor, and (N2) covers the case where exactly half is cancelled on both sides, so each factor keeps at least one letter in the reduced word. The work moves into Nielsen's reduction: every finite generating set of a subgroup can be changed into a Nielsen-reduced one by Nielsen transformations (invert an element, multiply one element by another, delete 1). A failure of (N1) allows a move that shortens the set, and a failure of (N2) needs a finer ordering of words. This proves that finitely generated subgroups of free groups are free, and the same method shows that Nielsen transformations generate Aut(F<sub>n</sub>).
+
+**Wikipedia:** [Nielsen transformation](https://en.wikipedia.org/wiki/Nielsen_transformation). It says: “a Nielsen reduced generating set is a free basis for the subgroup, so the subgroup is free”
+
+**Sources:**
+
+- [R. C. Lyndon and P. E. Schupp, Combinatorial Group Theory, Springer (1977; Classics in Mathematics reprint 2001), Chapter I.2](https://doi.org/10.1007/978-3-642-61896-3)
+
+### Products of Stallings graphs make intersections of finitely generated subgroups finitely generated
+
+**Remember:** A word closes up in both graphs exactly when it closes up in their product.
+
+*True by definition.* MSC 20E05 (Free nonabelian groups), 20E07. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The product of two graphs with edges labelled by X has as vertices the pairs (u, v) of one vertex from each graph. It has an edge labelled x from (u, v) to (u′, v′) whenever the first graph has an edge labelled x from u to u′ and the second has one from v to v′. It is applied to Stallings graphs: the Stallings graph of a finitely generated subgroup H of F(X) is a finite graph, with at most one edge of each label leaving and entering each vertex, whose reduced closed paths at a base vertex read exactly the reduced words in H.
+
+**Problem.** In a free group, the intersection of two finitely generated subgroups is finitely generated (Howson's theorem). That is, free groups have the Howson property.
+
+**How the definition helps.** A word labels a closed path at the pair of base vertices in the product exactly when it labels closed paths at the base vertices of both graphs. So in the product of the Stallings graphs of H and K, the reduced closed paths at the base pair read exactly H ∩ K (our own). The product of two finite graphs is finite, so H ∩ K has finite rank (our own). The work moves into the theorem that a Stallings graph reads its subgroup exactly.
+
+**Wikipedia:** [Howson property](https://en.wikipedia.org/wiki/Howson_property), [John R. Stallings](https://en.wikipedia.org/wiki/John_R._Stallings). It says: “The property is named after Albert G. Howson who in a 1954 paper established that free groups have this property.”
+
+**Sources:**
+
+- [A. G. Howson, On the intersection of finitely generated free groups, Journal of the London Mathematical Society 29 (1954), 428–434](https://doi.org/10.1112/jlms/s1-29.4.428)
+- [J. R. Stallings, Topology of finite graphs, Inventiones Mathematicae 71 (1983), 551–565](https://doi.org/10.1007/BF02095993)
+
+### Reduced words define free products, so ping-pong shows two integer matrices generate a free group
+
+**Remember:** Each factor hits the ball into its own court, so no reduced word comes home.
+
+*True by definition.* MSC 20E05 (Free nonabelian groups), 20E06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** Subgroups H<sub>1</sub>, …, H<sub>k</sub> of a group G generate their free product in G when no reduced word is the identity of G. A reduced word is a nonempty product h<sub>1</sub> h<sub>2</sub> ⋯ h<sub>m</sub> in which every h<sub>i</sub> ≠ 1 lies in one of the subgroups and consecutive h<sub>i</sub> lie in different subgroups.
+
+**Problem.** Ping-pong lemma: let G act on a set X, and let H<sub>1</sub> and H<sub>2</sub> be subgroups, one of them with more than 2 elements, with disjoint nonempty subsets X<sub>1</sub> and X<sub>2</sub> of X such that every h ≠ 1 in H<sub>1</sub> maps X<sub>2</sub> into X<sub>1</sub> and every h ≠ 1 in H<sub>2</sub> maps X<sub>1</sub> into X<sub>2</sub>; then H<sub>1</sub> and H<sub>2</sub> generate their free product. For example, the matrices A with rows (1, 2), (0, 1) and B with rows (1, 0), (2, 1) generate a free subgroup of rank 2 of SL<sub>2</sub>(ℤ).
+
+**How the definition helps.** The definition asks only that reduced words are not the identity, and the sets show this: a reduced word that begins and ends in H<sub>1</sub> carries X<sub>2</sub> into X<sub>1</sub> step by step, so it is not the identity, and every other reduced word is conjugate to one of this form. For the matrices, take X<sub>1</sub> = {(x, y) : \|x\| &gt; \|y\|} and X<sub>2</sub> = {(x, y) : \|x\| &lt; \|y\|} in ℝ<sup>2</sup>; every A<sup>n</sup> with n ≠ 0 maps X<sub>2</sub> into X<sub>1</sub>, since \|x + 2ny\| &gt; \|y\| when \|x\| &lt; \|y\|, and every B<sup>n</sup> with n ≠ 0 maps X<sub>1</sub> into X<sub>2</sub>. With the definition of a free product by maps out, one would have to build homomorphisms out of the subgroup instead (our own). The work moves into the normal form theorem, which says that the reduced-word definition agrees with the definition by maps out.
+
+**Wikipedia:** [Ping-pong lemma](https://en.wikipedia.org/wiki/Ping-pong_lemma). It says: “By the definition of free product, it suffices to check that a given (nonempty) reduced word represents a nontrivial element of G.”
+
+**Sources:**
+
+- [J. Tits, Free subgroups in linear groups, Journal of Algebra 20 (1972), 250–270](https://doi.org/10.1016/0021-8693(72)90058-0)
+
+### Stallings graphs detect finite index and count it in vertices
+
+**Remember:** Finite index means the folded graph is already a full covering.
+
+*True by definition. Confidence: medium.* MSC 20E05 (Free nonabelian groups), 20E07, 05C25. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The Schreier coset graph of a subgroup H of the free group F(X) has the cosets Hg as vertices and an edge labelled x from Hg to Hgx for each letter x in X. The Stallings graph of a finitely generated subgroup H is the finite subgraph formed by the reduced closed paths at the base coset H.
+
+**Problem.** Let X be finite and let H be a finitely generated subgroup of F(X). Then H has finite index exactly when every vertex of its Stallings graph has, for each letter x, one incoming and one outgoing edge labelled x, and in that case the index of H is the number of vertices.
+
+**How the definition helps.** The index is the number of vertices of the Schreier graph, so the question is when the Stallings graph is the whole Schreier graph (our own). If every label is present at every vertex, no edge of the Schreier graph leaves the Stallings graph, and the Schreier graph is connected, so the two are equal. If some vertex lacks an edge labelled x, the missing edge of the Schreier graph leads into an infinite tree, so there are infinitely many cosets (our own). The work moves into identifying the folded graph of H with this part of the Schreier graph.
+
+**Wikipedia:** [Schreier coset graph](https://en.wikipedia.org/wiki/Schreier_coset_graph), [John R. Stallings](https://en.wikipedia.org/wiki/John_R._Stallings). It says: “are retracts of Schreier graphs of free groups, and are an essential tool for computing with subgroups of a free group.”
+
+**Sources:**
+
+- [J. R. Stallings, Topology of finite graphs, Inventiones Mathematicae 71 (1983), 551–565](https://doi.org/10.1007/BF02095993)
+- [I. Kapovich and A. Myasnikov, Stallings foldings and subgroups of free groups, Journal of Algebra 248 (2002), 608–668](https://doi.org/10.1006/jabr.2001.9033)
+
+### Stallings graphs turn membership in a subgroup of a free group into reading a word
+
+**Remember:** In a folded graph a word has only one path to follow.
+
+*True by definition.* MSC 20E05 (Free nonabelian groups), 20F10, 05C25. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A graph with edges labelled by the letters of X is folded if no two edges with the same label leave the same vertex and no two enter the same vertex. The Stallings graph of a finitely generated subgroup H of the free group F(X) is a finite folded graph with a base vertex, in which the labels of the reduced closed paths at the base vertex are exactly the reduced words in H. It is built from a wedge of loops, one reading each generator of H, by merging two edges whenever they have the same label and the same start, or the same label and the same end, until the graph is folded.
+
+**Problem.** A reduced word w lies in a finitely generated subgroup H of a free group exactly when w labels a closed path at the base vertex of the Stallings graph of H. So membership in H is decidable, and the test takes one step for each letter of w once the graph is built.
+
+**How the definition helps.** In a folded graph a word has at most one path to follow from the base vertex, so the test is to read w and see whether the path exists and returns to the base (our own). The work moves into two facts. Folding ends in the same graph whatever the order of the folds. That graph is the core of the covering graph that belongs to H, so its reduced closed paths at the base read exactly the elements of H.
+
+**Wikipedia:** [John R. Stallings](https://en.wikipedia.org/wiki/John_R._Stallings). It says: “Stallings subgroup graphs can also be viewed as finite-state automata”
+
+**Sources:**
+
+- [J. R. Stallings, Topology of finite graphs, Inventiones Mathematicae 71 (1983), 551–565](https://doi.org/10.1007/BF02095993)
+- [I. Kapovich and A. Myasnikov, Stallings foldings and subgroups of free groups, Journal of Algebra 248 (2002), 608–668](https://doi.org/10.1006/jabr.2001.9033)
+
 ### HNN extensions make isomorphic subgroups conjugate by construction
 
 **Remember:** Add one letter whose job is to conjugate H to K.
@@ -2482,6 +2613,24 @@
 **Sources:**
 
 - [G. Higman, B. H. Neumann, H. Neumann, Embedding theorems for groups, Journal of the London Mathematical Society 24 (1949) 247–254](https://doi.org/10.1112/jlms/s1-24.4.247)
+
+### Counting subgroups as transitive actions gives Marshall Hall's formula for free groups
+
+**Remember:** Free groups map to S<sub>n</sub> in (n!)<sup>k</sup> ways; sifting out the intransitive ones counts subgroups.
+
+*True by definition.* MSC 20E07 (Subgroup theorems; subgroup growth), 20E05. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A subgroup of index n in a group G can be recorded as a transitive action of G on {1, …, n}: the subgroup is the stabilizer of 1, and each subgroup comes from exactly (n − 1)! such actions, one for each numbering of its other cosets by 2, …, n. A free group F<sub>k</sub> is defined by its maps out: a homomorphism from F<sub>k</sub> to any group is a free choice of k elements of that group.
+
+**Problem.** The number s<sub>n</sub> of subgroups of index n in the free group F<sub>k</sub> satisfies Marshall Hall's recursion s<sub>n</sub> = n(n!)<sup>k−1</sup> − Σ<sub>ν=1</sub><sup>n−1</sup> ((n − ν)!)<sup>k−1</sup> s\_ν. In particular, s<sub>n</sub>(F<sub>2</sub>) is asymptotic to n·n!.
+
+**How the definition helps.** By the definition of F<sub>k</sub>, there are exactly (n!)<sup>k</sup> actions of F<sub>k</sub> on {1, …, n}, with no relations to check. Sorting these actions by the orbit of 1, which carries a transitive action on ν points next to an arbitrary action on the other n − ν points, gives the recursion. The work moves into this sorting step and into the correspondence between subgroups and transitive actions.
+
+**Wikipedia:** [Subgroup growth](https://en.wikipedia.org/wiki/Subgroup_growth). It says: “we find that s<sub>n</sub>(G) is equal to the number of transitive G-actions divided by (n-1)!”
+
+**Sources:**
+
+- [M. Hall, Subgroups of finite index in free groups, Canadian Journal of Mathematics 1 (1949), 187–190](https://doi.org/10.4153/CJM-1949-017-2)
 
 ### Modelling free groups by graphs makes Schreier's index formula an edge count
 
@@ -2519,6 +2668,62 @@
 
 - [J.-P. Serre, Trees, 1980](https://doi.org/10.1007/978-3-642-61856-7)
 
+### Bass–Serre trees put every finite subgroup of an amalgam inside a conjugate of a factor
+
+**Remember:** A finite group on a tree fixes the centre of an orbit.
+
+*True by definition.* MSC 20E08 (Groups acting on trees), 20E06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The Bass–Serre tree of a graph of groups with fundamental group G is a tree on which G acts without flipping an edge, with the given graph as quotient. The stabilizers of its vertices are exactly the conjugates of the vertex groups. For an amalgamated product A ∗<sub>C</sub> B, the vertices are the cosets gA and gB and the edges are the cosets gC.
+
+**Problem.** Every finite subgroup of the fundamental group of a graph of groups is conjugate into a vertex group. For example, SL<sub>2</sub>(ℤ) ≅ ℤ/4 ∗<sub>ℤ/2</sub> ℤ/6, so every element of finite order in SL<sub>2</sub>(ℤ) has order 1, 2, 3, 4 or 6.
+
+**How the definition helps.** A finite subgroup F has a finite orbit of vertices, the finite subtree that this orbit spans has a centre (the middle of a longest path), and F fixes this centre (our own). The centre is a vertex or the midpoint of an edge, and no edge is flipped, so F fixes a vertex and lies in a conjugate of a vertex group (our own). The usual algebraic proof works with normal forms and cyclically reduced words (our own). The work moves into constructing the Bass–Serre tree and proving that it is a tree.
+
+**Wikipedia:** [Bass–Serre theory](https://en.wikipedia.org/wiki/Bass%E2%80%93Serre_theory), [Serre's property FA](https://en.wikipedia.org/wiki/Serre%27s_property_FA). It says: “If F ≤ G is a finite subgroup then F is conjugate in G to a subgroup of some vertex group A<sub>v</sub>.”
+
+**Sources:**
+
+- [J.-P. Serre, Trees, Springer (1980; translation of Arbres, amalgames, SL<sub>2</sub>, Astérisque 46, 1977)](https://doi.org/10.1007/978-3-642-61856-7)
+
+### Fixed points on trees make property FA forbid maps onto the integers
+
+**Remember:** The integers slide along a line, so no FA group can map onto them.
+
+*True by definition.* MSC 20E08 (Groups acting on trees), 20F65. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A group G has Serre's property FA if every action of G on a tree by graph automorphisms that flip no edge has a vertex that every element of G fixes.
+
+**Problem.** A group with property FA has no surjective homomorphism onto ℤ. In particular, a finitely generated group with property FA has finite abelianization.
+
+**How the definition helps.** The definition speaks of all trees, so one tree without a fixed vertex is enough. The group ℤ translates the line (the vertices are the integers, with an edge from n to n + 1) and fixes no vertex, and a surjection G → ℤ turns this into an action of G with no fixed vertex (our own). An infinite finitely generated abelian group maps onto ℤ, so the abelianization must be finite (our own). The work moves into Serre's converse: a countable group has FA exactly when it is finitely generated, has no quotient ℤ and is not an amalgamated product A ∗<sub>C</sub> B with C ≠ A and C ≠ B.
+
+**Wikipedia:** [Serre's property FA](https://en.wikipedia.org/wiki/Serre%27s_property_FA). It says: “In particular, a finitely generated group with property FA has finite abelianization.”
+
+**Sources:**
+
+- [J.-P. Serre, Amalgames et points fixes, Proceedings of the Second International Conference on the Theory of Groups, Lecture Notes in Mathematics 372 (1974), 633–640](https://doi.org/10.1007/978-3-662-21571-5_67)
+- [J.-P. Serre, Trees, Springer (1980; translation of Arbres, amalgames, SL<sub>2</sub>, Astérisque 46, 1977)](https://doi.org/10.1007/978-3-642-61856-7)
+
+### Free actions on trees make finite graphs of finite groups virtually free
+
+**Remember:** Kill the vertex groups in a finite quotient and the kernel acts freely.
+
+*True by definition.* MSC 20E08 (Groups acting on trees), 20E06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** Bass–Serre theory gives a second definition of a free group: a group that acts on a tree so that no element except the identity fixes a vertex or flips an edge. This definition agrees with the usual one by a free basis.
+
+**Problem.** If a finite graph of groups has only finite vertex groups, then its fundamental group G is virtually free: G has a free subgroup of finite index. Karrass, Pietrowski and Solitar proved the converse for finitely generated groups.
+
+**How the definition helps.** A subgroup that meets every conjugate of every vertex group trivially acts on the Bass–Serre tree with trivial vertex stabilizers and flips no edge, so it is free by the tree definition (our own). The work moves into finding such a subgroup of finite index: Serre builds a homomorphism from G to a finite group that is injective on every vertex group, and its kernel is normal, so it meets every conjugate trivially. The agreement of the tree definition with the basis definition is also a theorem. The converse is harder and uses Stallings' theorem on ends of groups.
+
+**Wikipedia:** [Bass–Serre theory](https://en.wikipedia.org/wiki/Bass%E2%80%93Serre_theory), [Free group](https://en.wikipedia.org/wiki/Free_group). It says: “If the graph A is finite and all vertex groups A<sub>v</sub> are finite then the group G is virtually free, that is, G contains a free subgroup of finite index.”
+
+**Sources:**
+
+- [J.-P. Serre, Trees, Springer (1980; translation of Arbres, amalgames, SL<sub>2</sub>, Astérisque 46, 1977)](https://doi.org/10.1007/978-3-642-61856-7)
+- [A. Karrass, A. Pietrowski and D. Solitar, Finite and infinite cyclic extensions of free groups, Journal of the Australian Mathematical Society 16 (1973), 458–466](https://doi.org/10.1017/S1446788700015445)
+
 ### Graphs of groups make the Kurosh subgroup theorem a short corollary
 
 **Remember:** Let the subgroup act on the tree, then read off its pieces.
@@ -2536,6 +2741,118 @@
 **Sources:**
 
 - [J.-P. Serre, Trees, translated by J. Stillwell, Springer (1980); French original Arbres, amalgames, SL₂, Astérisque 46 (1977)](https://doi.org/10.1007/978-3-642-61856-7)
+
+### Lattice labels make SL<sub>2</sub> of the p-adic numbers an amalgam of two copies of SL<sub>2</sub> of the p-adic integers
+
+**Remember:** Determinant one keeps the labels, so no edge is flipped and the quotient is one edge.
+
+*True by definition. Confidence: medium.* MSC 20E08 (Groups acting on trees), 20G25, 20E06. arXiv math.GR, math.NT. Level 3: graduate.
+
+**Definition.** The tree of SL<sub>2</sub>(ℚ<sub>p</sub>) has as vertices the ℤ<sub>p</sub>-lattices in ℚ<sub>p</sub><sup>2</sup> (the ℤ<sub>p</sub>-spans of bases) up to scaling, and two classes are joined by an edge when they have representatives M′ ⊂ M with M/M′ of order p. The label of the class of M is the parity of n, where \|M / p<sup>k</sup> L<sub>0</sub>\| = p<sup>n</sup> for a fixed lattice L<sub>0</sub> and any k so large that p<sup>k</sup> L<sub>0</sub> ⊂ M.
+
+**Problem.** SL<sub>2</sub>(ℚ<sub>p</sub>) is the amalgamated product of SL<sub>2</sub>(ℤ<sub>p</sub>) and g SL<sub>2</sub>(ℤ<sub>p</sub>) g<sup>-1</sup>, where g = diag(1, p), over their intersection (Ihara). The intersection consists of the matrices in SL<sub>2</sub>(ℤ<sub>p</sub>) that are upper triangular modulo p.
+
+**How the definition helps.** The two ends of an edge have different labels, and an element h of GL<sub>2</sub>(ℚ<sub>p</sub>) shifts every label by the parity of the p-adic valuation of det h, so elements of determinant 1 keep labels and cannot flip an edge. SL<sub>2</sub>(ℚ<sub>p</sub>) is also transitive on edges, so the quotient graph is one edge with two different ends (our own). The Bass–Serre structure theorem then makes the group the amalgamated product of the two vertex stabilizers over the edge stabilizer. The work moves into proving that the lattice graph is a tree, and into the structure theorem.
+
+**Wikipedia:** [Building (mathematics)](https://en.wikipedia.org/wiki/Building_%28mathematics%29), [Bass–Serre theory](https://en.wikipedia.org/wiki/Bass%E2%80%93Serre_theory). It says: “Thus g preserves labels if g lies in SL<sub>n</sub>(Q<sub>p</sub>).”
+
+**Sources:**
+
+- [J.-P. Serre, Trees, Springer (1980; translation of Arbres, amalgames, SL<sub>2</sub>, Astérisque 46, 1977)](https://doi.org/10.1007/978-3-642-61856-7)
+- [Y. Ihara, On discrete subgroups of the two by two projective linear group over p-adic fields, Journal of the Mathematical Society of Japan 18 (1966), 219–235](https://doi.org/10.2969/jmsj/01830219)
+
+### Letting SL<sub>2</sub> of the p-adic numbers act on its tree makes torsion-free discrete subgroups free
+
+**Remember:** Discrete meets compact in a finite group, and torsion-free makes it trivial.
+
+*True by definition. Confidence: medium.* MSC 20E08 (Groups acting on trees), 22E40, 20G25. arXiv math.GR, math.NT. Level 3: graduate.
+
+**Definition.** The tree of SL<sub>2</sub>(ℚ<sub>p</sub>) has as vertices the ℤ<sub>p</sub>-lattices in ℚ<sub>p</sub><sup>2</sup> (the ℤ<sub>p</sub>-spans of bases) up to scaling, and two classes are joined by an edge when they have representatives M′ ⊂ M with M/M′ of order p. The group SL<sub>2</sub>(ℚ<sub>p</sub>) acts on this graph by moving lattices.
+
+**Problem.** Every torsion-free discrete subgroup of SL<sub>2</sub>(ℚ<sub>p</sub>) is a free group (Ihara's theorem). Torsion-free means that only the identity has finite order.
+
+**How the definition helps.** The stabilizer of a vertex is compact, so a discrete subgroup Γ meets it in a finite group, and this group is trivial when Γ is torsion-free (our own). SL<sub>2</sub>(ℚ<sub>p</sub>) also flips no edge, so Γ acts freely on the tree, and a group that acts freely on a tree is free. The work moves into proving that the lattice graph is a tree, and into the Bass–Serre theorem on free actions.
+
+**Wikipedia:** [Lattice (discrete subgroup)](https://en.wikipedia.org/wiki/Lattice_%28discrete_subgroup%29), [Building (mathematics)](https://en.wikipedia.org/wiki/Building_%28mathematics%29). It says: “a subgroup of Aut(T) is discrete if and only if all vertex stabilisers are finite groups.”
+
+**Sources:**
+
+- [Y. Ihara, On discrete subgroups of the two by two projective linear group over p-adic fields, Journal of the Mathematical Society of Japan 18 (1966), 219–235](https://doi.org/10.2969/jmsj/01830219)
+- [J.-P. Serre, Trees, Springer (1980; translation of Arbres, amalgames, SL<sub>2</sub>, Astérisque 46, 1977)](https://doi.org/10.1007/978-3-642-61856-7)
+
+### Property FA as a fixed-point condition stops a group from splitting
+
+**Remember:** A fixed vertex of the Bass–Serre tree is a factor that holds the whole group.
+
+*True by definition.* MSC 20E08 (Groups acting on trees), 20E06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A group has Serre's property FA if every action of it on a tree that flips no edge fixes a vertex. The Bass–Serre tree of an amalgamated product G = A ∗<sub>C</sub> B has the cosets gA and gB as vertices and the cosets gC as edges, where gC joins gA to gB. The group G acts on it by left multiplication.
+
+**Problem.** A group with property FA is not an amalgamated product A ∗<sub>C</sub> B with C ≠ A and C ≠ B, and it is not an HNN extension. A subgroup with property FA of any amalgamated product A ∗<sub>C</sub> B lies in a conjugate of A or of B.
+
+**How the definition helps.** A subgroup H with FA fixes a vertex gA or gB of the Bass–Serre tree, and the stabilizer of gA is gAg<sup>-1</sup>, so H lies in a conjugate of a factor (our own). If H is the whole group, then A or B is the whole group, which forces C = B or C = A (our own). An HNN extension maps onto ℤ by sending the stable letter to 1, and ℤ translates a line with no fixed vertex (our own). The work moves into proving that the coset graph is a tree, which is the normal form theorem for amalgamated products.
+
+**Wikipedia:** [Serre's property FA](https://en.wikipedia.org/wiki/Serre%27s_property_FA), [Bass–Serre theory](https://en.wikipedia.org/wiki/Bass%E2%80%93Serre_theory). It says: “if G is contained in an amalgamated product then it is contained in one of the factors”
+
+**Sources:**
+
+- [J.-P. Serre, Amalgames et points fixes, Proceedings of the Second International Conference on the Theory of Groups, Lecture Notes in Mathematics 372 (1974), 633–640](https://doi.org/10.1007/978-3-662-21571-5_67)
+- [J.-P. Serre, Trees, Springer (1980; translation of Arbres, amalgames, SL<sub>2</sub>, Astérisque 46, 1977)](https://doi.org/10.1007/978-3-642-61856-7)
+
+### Stabilisers of finite subtrees as identity neighbourhoods make discrete tree groups those with finite vertex stabilisers
+
+**Remember:** Compact meets discrete in a finite set.
+
+*True by definition.* MSC 20E08 (Groups acting on trees), 22D05. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The automorphism group Aut(T) of a locally finite tree T carries the topology in which the pointwise stabilisers of finite subtrees form a basis of neighbourhoods of the identity. So two automorphisms are close when they agree on a large finite subtree.
+
+**Problem.** For a locally finite tree T, a subgroup Γ of Aut(T) is discrete exactly when the stabiliser in Γ of every vertex is finite.
+
+**How the definition helps.** The stabiliser of a vertex in Aut(T) is compact and open in this topology, and a discrete subgroup meets a compact set in a finite set (our own). Conversely, if the stabiliser of v in Γ is finite, each of its nontrivial elements moves some vertex, and the pointwise stabiliser of the finite subtree spanned by v and these vertices meets Γ only in the identity, so Γ is discrete (our own). The work goes into the compactness of vertex stabilisers: because T is locally finite, the stabiliser of v is a closed subgroup of a product of finite permutation groups, one for each sphere around v (our own).
+
+**Wikipedia:** [Lattice (discrete subgroup)](https://en.wikipedia.org/wiki/Lattice_%28discrete_subgroup%29). It says: “a subgroup of Aut(T) is discrete if and only if all vertex stabilisers are finite groups.”
+
+**Sources:**
+
+- [H. Bass and A. Lubotzky, Tree Lattices, Progress in Mathematics 176, Birkhäuser, 2001](https://doi.org/10.1007/978-1-4612-2098-5)
+
+### The Euler characteristic of a graph of finite groups gives the rank of each free subgroup of finite index
+
+**Remember:** Weight each vertex and edge by one over its group, and the count scales with the index.
+
+*True by definition. Confidence: medium.* MSC 20E08 (Groups acting on trees), 20J05, 20E06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** For a finite graph of finite groups with fundamental group G, the rational Euler characteristic is χ(G) = Σ<sub>v</sub> 1/\|G<sub>v</sub>\| − Σ<sub>e</sub> 1/\|G<sub>e</sub>\|. Here v runs over the vertices and e over the edges, each edge counted once, and G<sub>v</sub> and G<sub>e</sub> are the vertex and edge groups.
+
+**Problem.** If F is a free subgroup of finite index m in G, then F has rank 1 − m·χ(G). For SL<sub>2</sub>(ℤ) ≅ ℤ/4 ∗<sub>ℤ/2</sub> ℤ/6 this gives χ = 1/4 + 1/6 − 1/2 = −1/12, so every free subgroup of index 12 in SL<sub>2</sub>(ℤ) has rank 2.
+
+**How the definition helps.** The weights 1/\|G<sub>v</sub>\| and 1/\|G<sub>e</sub>\| make the count of vertices and edges multiply by the index. The group F acts freely on the Bass–Serre tree T, and the quotient graph T/F has m/\|G<sub>v</sub>\| vertices over each vertex v and m/\|G<sub>e</sub>\| edges over each edge e, so its Euler characteristic is m·χ(G) (our own). The reason is that the vertices of T/F over v are the orbits of G<sub>v</sub> on the m cosets Fg, and G<sub>v</sub> acts freely on these cosets because F has no element of finite order except 1 (our own). The work moves into the Bass–Serre theorem that a group acting freely on a tree is free of rank 1 minus the Euler characteristic of the quotient graph.
+
+**Wikipedia:** [Free group](https://en.wikipedia.org/wiki/Free_group), [Serre's property FA](https://en.wikipedia.org/wiki/Serre%27s_property_FA). It says: “Any group that acts on a tree, freely and preserving the orientation, is a free group of countable rank”
+
+**Sources:**
+
+- [C. T. C. Wall, Rational Euler characteristics, Mathematical Proceedings of the Cambridge Philosophical Society 57 (1961), 182–184](https://doi.org/10.1017/s030500410003499x)
+- [J.-P. Serre, Trees, Springer (1980; translation of Arbres, amalgames, SL<sub>2</sub>, Astérisque 46, 1977)](https://doi.org/10.1007/978-3-642-61856-7)
+
+### The tree of SL<sub>2</sub> over the p-adic numbers gives two classes of maximal compact subgroups
+
+**Remember:** A compact group has a finite orbit, and a finite orbit has a fixed centre.
+
+*True by definition. Confidence: medium.* MSC 20E08 (Groups acting on trees), 20G25, 22E40. arXiv math.GR, math.NT. Level 3: graduate.
+
+**Definition.** The tree of SL<sub>2</sub>(ℚ<sub>p</sub>) has as vertices the ℤ<sub>p</sub>-lattices in ℚ<sub>p</sub><sup>2</sup> (the ℤ<sub>p</sub>-spans of bases) up to scaling, and two classes are joined by an edge when they have representatives M′ ⊂ M with M/M′ of order p. The group SL<sub>2</sub>(ℚ<sub>p</sub>) acts on it by moving lattices, and the stabilizer of the class of ℤ<sub>p</sub><sup>2</sup> is SL<sub>2</sub>(ℤ<sub>p</sub>).
+
+**Problem.** Every compact subgroup of SL<sub>2</sub>(ℚ<sub>p</sub>) lies in a conjugate of SL<sub>2</sub>(ℤ<sub>p</sub>) or of g SL<sub>2</sub>(ℤ<sub>p</sub>) g<sup>-1</sup>, where g = diag(1, p). These two subgroups are maximal compact subgroups, and they are not conjugate in SL<sub>2</sub>(ℚ<sub>p</sub>).
+
+**How the definition helps.** The theorem becomes a fixed-point statement on the tree: vertex stabilizers are open, so a compact subgroup K has finite orbits, and a finite orbit spans a finite subtree whose centre K fixes (our own). SL<sub>2</sub>(ℚ<sub>p</sub>) flips no edge, so K fixes a vertex and lies in its stabilizer (our own). The vertices form two orbits, at even and at odd distance from the class of ℤ<sub>p</sub><sup>2</sup>, and each stabilizer fixes only its own vertex, which gives two classes of maximal compact subgroups (our own). The work moves into proving that the lattice graph is a tree.
+
+**Wikipedia:** [Building (mathematics)](https://en.wikipedia.org/wiki/Building_%28mathematics%29), [Bass–Serre theory](https://en.wikipedia.org/wiki/Bass%E2%80%93Serre_theory). It says: “the definition shows that GL<sub>n</sub>(Q<sub>p</sub>) admits a natural simplicial action on the building.”
+
+**Sources:**
+
+- [J.-P. Serre, Trees, Springer (1980; translation of Arbres, amalgames, SL<sub>2</sub>, Astérisque 46, 1977)](https://doi.org/10.1007/978-3-642-61856-7)
 
 ### Completion commutes with abelianization
 
@@ -2735,6 +3052,42 @@
 
 - [I. Schur, Über die Darstellung der endlichen Gruppen durch gebrochen lineare Substitutionen, Journal für die reine und angewandte Mathematik 127 (1904) 20–50](https://doi.org/10.1515/crll.1904.127.20)
 
+### Using all functions in the wreath product lets it contain every extension
+
+**Remember:** Each element of G records, coset by coset, how it moves the chosen representatives.
+
+*Makes the theorem clean to state or prove.* MSC 20E22 (Extensions, wreath products, and other compositions of groups). arXiv math.GR. Level 3: graduate.
+
+**Definition.** The unrestricted regular wreath product A Wr H is the semidirect product of the group A<sup>H</sup> of all functions from H to A, multiplied pointwise, by H, which acts by shifting the argument: (h·φ)(g) = φ(h<sup>-1</sup>g).
+
+**Problem.** Krasner–Kaloujnine theorem: if A is a normal subgroup of a group G with quotient H = G/A, then G is isomorphic to a subgroup of A Wr H.
+
+**How the definition helps.** Because every function from H to A is allowed, each element x of G can record how it moves a full set of coset representatives. Choose representatives t<sub>u</sub> of the cosets of A, one for each u in H, and let ψ: G → H be the quotient map; then f<sub>x</sub>(u) = t<sub>u</sub><sup>-1</sup> x t\_{ψ(x)<sup>-1</sup>u} takes values in A, and x ↦ (f<sub>x</sub>, ψ(x)) is an injective homomorphism by a short cancellation. When H is infinite, f<sub>x</sub> can be nontrivial at infinitely many u, so functions of finite support would not be enough for this construction. The work is only this computation.
+
+**Wikipedia:** [Universal embedding theorem](https://en.wikipedia.org/wiki/Universal_embedding_theorem), [Wreath product](https://en.wikipedia.org/wiki/Wreath_product). It says: “is isomorphic to a subgroup of the regular wreath product”
+
+**Sources:**
+
+- [John D. Dixon and Brian Mortimer, Permutation Groups, Graduate Texts in Mathematics 163 (1996).](https://doi.org/10.1007/978-1-4612-0731-3)
+
+### Acting on a rooted tree makes the Grigorchuk group residually finite
+
+**Remember:** A tree automorphism that moves something moves it at some finite depth.
+
+*True by definition.* MSC 20E26 (Residual properties and generalizations; residually finite groups), 20E08, 20F50. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The Grigorchuk group is the group of automorphisms of the infinite rooted binary tree generated by four automorphisms a, b, c, d. Here a swaps the two subtrees below the root, and b, c, d act on the left and right subtrees by the rules b = (a, c), c = (a, d) and d = (1, b).
+
+**Problem.** The Grigorchuk group is residually finite: every nontrivial element survives in some finite quotient.
+
+**How the definition helps.** Restricting to the first n levels of the tree is a homomorphism into the finite group of automorphisms of that finite tree. A nontrivial automorphism moves some vertex, which lies at some finite level n, so the element survives in that finite quotient. The same argument works for every group that acts faithfully on a rooted tree with finite levels; a description by generators and relations, which cannot be finite for this group, would not show it. The work moves into the properties that the definition does not give for free, such as that the group is infinite and that every element has order a power of 2.
+
+**Wikipedia:** [Grigorchuk group](https://en.wikipedia.org/wiki/Grigorchuk_group). It says: “The groups Aut(T\[n\]) are finite and for every nontrivial g in G there exists n such that”
+
+**Sources:**
+
+- [R. I. Grigorchuk, On Burnside's problem on periodic groups, Functional Analysis and Its Applications 14 (1980).](https://doi.org/10.1007/bf01078416)
+
 ### Finite quotients detect surviving elements
 
 **Remember:** An element survives if some finite quotient sees it.
@@ -2768,6 +3121,24 @@
 **Sources:**
 
 - [Quasirandom and quasisimple groups, Lemma 2.10](https://arxiv.org/abs/2404.05550v3)
+
+### BN-pair axioms make the Bruhat decomposition a closure argument
+
+**Remember:** The union of all BwB is closed under multiplying by generators, so it is the whole group.
+
+*True by definition.* MSC 20E42 (Groups with a BN-pair; buildings), 51E24. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A BN-pair in a group G is a pair of subgroups B and N that generate G, with T = B ∩ N normal in N and the quotient W = N/T generated by a set S of elements of order 2. For each s ∈ S and each w ∈ W the axioms require sBw ⊆ BswB ∪ BwB and sBs ≠ B, where s and w also stand for representatives in N.
+
+**Problem.** A group G with a BN-pair is the disjoint union of the double cosets BwB, one for each element w of the group W.
+
+**How the definition helps.** The union of all the double cosets BwB contains 1 and is closed under left multiplication by B and, by the axiom sBw ⊆ BswB ∪ BwB, by each s ∈ S; these elements generate G, so the union is all of G (our own). Distinct elements of W give distinct double cosets, by a short induction on word length that uses the same axiom (our own). The work went into checking the axioms in each group, for example in GL<sub>n</sub> with B the upper triangular matrices and N the monomial matrices.
+
+**Wikipedia:** [Bruhat decomposition](https://en.wikipedia.org/wiki/Bruhat_decomposition), [(B, N) pair](https://en.wikipedia.org/wiki/%28B%2C_N%29_pair). It says: “More generally, any group with a (B, N) pair has a Bruhat decomposition.”
+
+**Sources:**
+
+- [P. Abramenko and K. S. Brown, Buildings: Theory and Applications, Graduate Texts in Mathematics 248, Springer, 2008](https://doi.org/10.1007/978-0-387-78835-7)
 
 ### BN-pair axioms prove simplicity for all groups of Lie type at once
 
@@ -2805,6 +3176,24 @@
 
 - [Sushil Bhunia and Swathi Krishna, Twisted Conjugacy in Big Mapping Class Groups, Corollary 2.9](https://arxiv.org/abs/2112.06612v2)
 
+### Counting generators minus relators shows that finite groups have non-positive deficiency
+
+**Remember:** More generators than relators leaves a copy of ℤ in the abelianization.
+
+*Makes the theorem clean to state or prove.* MSC 20F05 (Generators, relations, and presentations of groups), 20J06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The deficiency of a finite presentation ⟨S \| R⟩ is \|S\| − \|R\|, the number of generators minus the number of relators. The deficiency def(G) of a finitely presented group G is the largest deficiency of its finite presentations.
+
+**Problem.** Every finite group G has deficiency at most 0, and its Schur multiplier H<sub>2</sub>(G, ℤ) can be generated by −def(G) elements.
+
+**How the definition helps.** Making a presentation abelian turns it into linear algebra: the abelianization is ℤ<sup>\|S\|</sup> modulo the subgroup generated by \|R\| vectors, which has rank at least \|S\| − \|R\| (our own). So the deficiency of every presentation is at most the rank of the abelianization, which shows that the maximum exists, and for a finite group that rank is 0. The second bound needs Hopf's formula: with G = F/N for the free group F on S, the abelian group N/\[F, N\] is generated by the \|R\| relators and is the Schur multiplier plus a free abelian group of rank \|S\|, so the multiplier needs at most \|R\| − \|S\| generators (our own).
+
+**Wikipedia:** [Presentation of a group](https://en.wikipedia.org/wiki/Presentation_of_a_group). It says: “The deficiency of a finite group is non-positive.”
+
+**Sources:**
+
+- [D. B. A. Epstein, Finite presentations of groups and 3-manifolds, Quarterly Journal of Mathematics 12 (1961).](https://doi.org/10.1093/qmath/12.1.205)
+
 ### Defining finitely presented groups as compact objects makes retracts finitely presented
 
 **Remember:** Maps out of a compact group reach a colimit through some stage.
@@ -2839,6 +3228,24 @@
 
 - [Ralph H. Fox, Free Differential Calculus. I: Derivation in the Free Group Ring (1953).](https://doi.org/10.2307/1969736)
 
+### Recursive presentations let Higman's theorem name the subgroups of finitely presented groups
+
+**Remember:** Listable relators are exactly what a finitely presented group can hide inside it.
+
+*Makes the theorem clean to state or prove.* MSC 20F05 (Generators, relations, and presentations of groups), 20F10, 20E06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A finitely generated group is recursively presented when it has a presentation with finitely many generators and a set of relators that a computer program can list. The list may be infinite, and the program need not decide which words are relators.
+
+**Problem.** Higman's embedding theorem: a finitely generated group is isomorphic to a subgroup of some finitely presented group if and only if it is recursively presented. In particular, one finitely presented group contains a copy of every finitely presented group.
+
+**How the definition helps.** The concept matches the easy direction exactly: the relations of a finitely generated subgroup of a finitely presented group are the consequences of finitely many relators that are words in the subgroup's generators, and a program can list these. Without the concept there is no description of this class of groups to state. The hard direction, that every recursively presented group embeds, is Higman's construction by a sequence of HNN extensions.
+
+**Wikipedia:** [Higman's embedding theorem](https://en.wikipedia.org/wiki/Higman%27s_embedding_theorem). It says: “so the recursively presented finitely generated groups are (up to isomorphism) exactly the finitely generated subgroups of finitely presented groups.”
+
+**Sources:**
+
+- [Graham Higman, Subgroups of finitely presented groups, Proceedings of the Royal Society A 262 (1961).](https://doi.org/10.1098/rspa.1961.0132)
+
 ### The small cancellation condition C′(1/6) makes Dehn's algorithm solve the word problem
 
 **Remember:** Relators overlap little, so a trivial word shows over half a relator.
@@ -2854,6 +3261,114 @@
 **Wikipedia:** [Small cancellation theory](https://en.wikipedia.org/wiki/Small_cancellation_theory). It says: “Note that the assumption λ ≤ 1/6 implies that (1 − 3λ) ≥ 1/2, so that w contains a subword more than a half of some defining relator.”
 
 **Sources:** none listed.
+
+### Van Kampen diagrams in the square tiling give ℤ<sup>2</sup> a quadratic Dehn function
+
+**Remember:** Area of a word is area of a picture, and pictures of ℤ<sup>2</sup> live on graph paper.
+
+*True by definition.* MSC 20F06 (Cancellation theory of groups; application of van Kampen diagrams), 20F65, 20F05. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A van Kampen diagram for a word w over a group presentation is a finite, connected and simply connected planar 2-complex with labelled directed edges, in which the boundary reads w and the boundary of each face reads a relator or its inverse. The area of w is the least number of faces in such a diagram.
+
+**Problem.** The group ℤ<sup>2</sup> = ⟨a, b \| aba<sup>-1</sup>b<sup>-1</sup>⟩ has a quadratic Dehn function. The largest area of a word of length at most n that equals 1 is at most n<sup>2</sup>/4, and for n = 4m it is at least m<sup>2</sup>.
+
+**How the definition helps.** Every diagram over this presentation maps, label by label, into the square tiling of the plane, so the area of a word is a count of unit squares (our own). Upper bound: moving a letter a<sup>±1</sup> past an adjacent letter b<sup>±1</sup> adds one square, and sorting a word of length n takes at most n<sup>2</sup>/4 such moves (our own). Lower bound: the boundary of a diagram for a<sup>m</sup> b<sup>m</sup> a<sup>-m</sup> b<sup>-m</sup> maps once around an m × m square, so the diagram must cover each of its m<sup>2</sup> unit squares (our own). The work went into van Kampen's lemma, which says that this area equals the least number of relator conjugates whose product is the word in the free group.
+
+**Wikipedia:** [Dehn function](https://en.wikipedia.org/wiki/Dehn_function), [Van Kampen diagram](https://en.wikipedia.org/wiki/Van_Kampen_diagram). It says: “This fact can be used to show that Area(w) is the smallest number of 2-cells in a van Kampen diagram over (∗) with boundary cycle labelled by w.”
+
+**Sources:**
+
+- [M. R. Bridson, The geometry of the word problem, in Invitations to Geometry and Topology, Oxford University Press (2002) 29–91](https://doi.org/10.1093/oso/9780198507727.003.0002)
+
+### Complete rewriting systems give each group element one irreducible word
+
+**Remember:** Rewrite until stuck; completeness makes the stuck word unique.
+
+*True by definition.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 68Q42, 20F05. arXiv math.GR, cs.LO. Level 3: graduate.
+
+**Definition.** A rewriting system for a group is a set of rules u → v between words in the generators and their inverses such that two words are equal in the group exactly when a chain of rule applications, forward or backward, connects them. It is complete when it is terminating, meaning no infinite chain of forward rewrites exists, and confluent, meaning any two chains of forward rewrites from one word can be continued to a common word.
+
+**Problem.** If a group has a finite complete rewriting system, then two words are equal in the group exactly when they rewrite to the same irreducible word. So its word problem is solvable.
+
+**How the definition helps.** Termination gives every word an irreducible form, and confluence makes that form the same for all words that represent the same element (our own). So deciding equality is rewriting and then comparing two strings, and with finitely many rules each step is a finite search. The work moves into finding a complete system, which the Knuth–Bendix completion procedure attempts by adding rules that resolve overlaps; the procedure may run forever.
+
+**Wikipedia:** [Knuth–Bendix completion algorithm](https://en.wikipedia.org/wiki/Knuth%E2%80%93Bendix_completion_algorithm). It says: “When the algorithm succeeds, it effectively solves the word problem for the specified algebra.”
+
+**Sources:**
+
+- [Donald E. Knuth and Peter B. Bendix, Simple word problems in universal algebras, in Computational Problems in Abstract Algebra (1970).](https://doi.org/10.1016/b978-0-08-012975-4.50028-x)
+
+### Conjugacy separability decides the conjugacy problem
+
+**Remember:** Search for a conjugator and for a finite witness of non-conjugacy at once; one search must succeed.
+
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20E26. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A group is conjugacy separable when any two elements that are not conjugate have non-conjugate images in some finite quotient of the group. Equivalently, every conjugacy class is closed in the profinite topology.
+
+**Problem.** A finitely presented conjugacy separable group has solvable conjugacy problem (Mostowski): an algorithm decides whether two words represent conjugate elements.
+
+**How the definition helps.** Conjugacy separability gives every non-conjugate pair a finite witness, so both answers can be found by search. One search lists elements z and consequences of the relators to find y = z x z<sup>-1</sup>; the other lists homomorphisms to finite symmetric groups, which only need the finitely many relators checked, and tests whether the images of x and y are conjugate inside the image of the group (our own). The definition says exactly that the second search succeeds whenever the first cannot, so the algorithm always stops. The work moves into proving conjugacy separability for particular groups, such as free groups and polycyclic groups.
+
+**Wikipedia:** [Residually finite group](https://en.wikipedia.org/wiki/Residually_finite_group), [Conjugacy problem](https://en.wikipedia.org/wiki/Conjugacy_problem). It says: “A group in which every conjugacy class is closed in the profinite topology is called conjugacy separable.”
+
+**Sources:**
+
+- [A. W. Mostowski, On the decidability of some problems in special classes of groups, Fundamenta Mathematicae 59 (1966).](https://doi.org/10.4064/fm-59-2-123-135)
+
+### Markov properties make triviality, finiteness and commutativity undecidable at once
+
+**Remember:** Two witnesses, one inside and one that can never get inside, make a property undecidable.
+
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 03D40. arXiv math.GR, math.LO. Level 3: graduate.
+
+**Definition.** A property P of finitely presented groups is a Markov property when it is preserved by isomorphism, some finitely presented group A\_+ has P, and some finitely presented group A\_- embeds in no finitely presented group with P.
+
+**Problem.** Adian–Rabin theorem: for a Markov property P, no algorithm decides from a finite presentation whether the group it defines has P. So no algorithm decides whether a finitely presented group is trivial, finite, abelian, nilpotent, solvable, free or torsion-free.
+
+**How the definition helps.** The concept turns seven undecidability results into seven two-line checks of one hypothesis. In each case A\_+ is the trivial group: for trivial and finite take A\_- = ℤ, for abelian, nilpotent and solvable take A\_- a free group of rank 2, and for free and torsion-free take A\_- = ℤ/2 (our own choices, except for finite). The work moves into the Adian–Rabin theorem, which reduces to the Novikov–Boone theorem by amalgamated products and HNN extensions.
+
+**Wikipedia:** [Adian–Rabin theorem](https://en.wikipedia.org/wiki/Adian%E2%80%93Rabin_theorem). It says: “For example, being a finite group is a Markov property: We can take A\_+ to be the trivial group and we can take A\_- to be the infinite cyclic group ℤ.”
+
+**Sources:**
+
+- [Michael O. Rabin, Recursive unsolvability of group theoretic problems, Annals of Mathematics 67 (1958).](https://doi.org/10.2307/1969933)
+
+### Multiplier automata solve the word problem of automatic groups in quadratic time
+
+**Remember:** Read the word one letter at a time and let the multiplier keep it in normal form.
+
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20F65, 68Q45. arXiv math.GR, cs.FL. Level 3: graduate.
+
+**Definition.** An automatic structure on a group G with a finite generating set A, closed under inverses, is a regular language L of words in A, recognized by a finite automaton called the word acceptor, that contains at least one word for each element of G. For each a in A and for a = 1 it also has a finite automaton, called a multiplier, that accepts a pair (w<sub>1</sub>, w<sub>2</sub>) of words of L exactly when w<sub>1</sub> a = w<sub>2</sub> in G.
+
+**Problem.** Every automatic group has word problem solvable in quadratic time: one can decide whether a word of length n is the identity in time proportional to n<sup>2</sup>.
+
+**How the definition helps.** The multipliers are the algorithm. Start from an accepted word for the identity and, for each letter a of the input in turn, run the multiplier for a with its first word fixed to find an accepted word for the next prefix, in time linear in the current word (our own). A pumping argument on the multiplier shows that this word can be chosen at most a constant longer each time, so the n steps take time proportional to n<sup>2</sup>, and the multiplier for 1 then tests whether the last word equals the accepted word for the identity. The work moves into building automatic structures for particular groups, such as hyperbolic groups and braid groups.
+
+**Wikipedia:** [Automatic group](https://en.wikipedia.org/wiki/Automatic_group). It says: “Automatic groups have word problem solvable in quadratic time.”
+
+**Sources:**
+
+- [D. B. A. Epstein, J. W. Cannon, D. F. Holt, S. V. F. Levy, M. S. Paterson and W. P. Thurston, Word Processing in Groups (1992).](https://doi.org/10.1201/9781439865699)
+
+### Recursive presentations make an unsolvable word problem easy to build before Higman embeds it
+
+**Remember:** Write the undecidable set into the relators, then let Higman make the presentation finite.
+
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 03D40, 20F05. arXiv math.GR, math.LO. Level 3: graduate.
+
+**Definition.** A finitely generated group is recursively presented when a computer program can list its relators. Listing is weaker than deciding: a set of integers can be listable by a program while no program decides membership in it.
+
+**Problem.** There is a finitely presented group with unsolvable word problem (the Novikov–Boone theorem).
+
+**How the definition helps.** A listable set of relators can encode an undecidable set, and Higman's embedding theorem then makes the presentation finite. For a listable but undecidable set S of positive integers, take generators a, b, c, d and the relators a<sup>-n</sup> b a<sup>n</sup> = c<sup>-n</sup> d c<sup>n</sup> for n in S; a normal form argument shows that this relation holds exactly for n in S, so the word problem of this recursively presented group is unsolvable (our own). Higman's theorem puts the group inside a finitely presented group, which then has unsolvable word problem too, because solvability passes to finitely generated subgroups. All the work moves into Higman's embedding theorem; Novikov and Boone first proved the result by other methods.
+
+**Wikipedia:** [Higman's embedding theorem](https://en.wikipedia.org/wiki/Higman%27s_embedding_theorem), [Word problem for groups](https://en.wikipedia.org/wiki/Word_problem_for_groups). It says: “Higman's embedding theorem also implies the Novikov-Boone theorem (originally proved in the 1950s by other methods) about the existence of a finitely presented group with algorithmically undecidable word problem.”
+
+**Sources:**
+
+- [Graham Higman, Subgroups of finitely presented groups, Proceedings of the Royal Society A 262 (1961).](https://doi.org/10.1098/rspa.1961.0132)
 
 ### Residual finiteness decides word problems
 
@@ -2873,6 +3388,40 @@
 
 **Sources:** none listed.
 
+### Self-similar rules give the Grigorchuk group a solvable word problem
+
+**Remember:** Split the word into its two halves on the subtrees, and repeat.
+
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20E08, 20F65. arXiv math.GR. Level 3: graduate.
+
+**Definition.** An automorphism of the rooted binary tree that fixes the two vertices of level one is written as a pair (u, v): its actions on the left and right subtrees. The Grigorchuk group is generated by a, which swaps the two subtrees, and by b, c, d, which are given in terms of each other by b = (a, c), c = (a, d) and d = (1, b).
+
+**Problem.** The Grigorchuk group has solvable word problem.
+
+**How the definition helps.** The pair rules turn one word into two words of about half the length. First shorten a word with a<sup>2</sup> = b<sup>2</sup> = c<sup>2</sup> = d<sup>2</sup> = 1 and bc = d, cd = b, db = c, so that a alternates with single letters b, c, d; it is the identity exactly when it has an even number of letters a and both u and v in w = (u, v) are the identity. The rules above, with aba = (c, a), aca = (d, a) and ada = (b, 1), compute u and v letter by letter, and only the letters b, c, d contribute, one letter to each side, so u and v have length at most (\|w\| + 1)/2: this is the contraction property. After about log<sub>2</sub> \|w\| rounds, shortening each time, every word has length at most one and is checked directly (our own count).
+
+**Wikipedia:** [Grigorchuk group](https://en.wikipedia.org/wiki/Grigorchuk_group). It says: “The group G has solvable word problem and solvable conjugacy problem (consequence of the contraction property).”
+
+**Sources:**
+
+- [R. I. Grigorchuk, Degrees of growth of finitely generated groups, and the theory of invariant means, Mathematics of the USSR-Izvestiya 25 (1985).](https://doi.org/10.1070/im1985v025n02abeh001281)
+
+### Simplicity gives every recursively presented simple group a solvable word problem
+
+**Remember:** In a simple group, killing any nontrivial word kills everything, and that collapse can be detected.
+
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20E32. arXiv math.GR, math.LO. Level 3: graduate.
+
+**Definition.** A group S is simple when its only quotient groups are S itself and the trivial group. A presentation is recursive when a computer program can list its set of relators.
+
+**Problem.** Kuznetsov's theorem: every recursively presented simple group has solvable word problem.
+
+**How the definition helps.** Simplicity turns 'w is not the identity' into something a search can confirm. Fix one nontrivial element a; adding a word w as a new relator gives a quotient of S, so by simplicity a becomes 1 exactly when w is not the identity in S. Both 'w = 1 in S' and 'a = 1 after adding w' can be confirmed by listing all consequences of a listable set of relators, so running the two searches side by side always stops. The method is not uniform over all simple groups, because one must know a nontrivial element a.
+
+**Wikipedia:** [Word problem for groups](https://en.wikipedia.org/wiki/Word_problem_for_groups). It says: “A recursively presented simple group S has solvable word problem.”
+
+**Sources:** none listed.
+
 ### Subgroup separability decides subgroup membership
 
 **Remember:** Finite quotients certify nonmembership when the group is subgroup separable.
@@ -2888,6 +3437,42 @@
 **Paper or page:** [Membership problems in braid groups and Artin groups](https://arxiv.org/abs/2409.11335v3). It says: “Every subgroup separable Artin group has decidable rational subset membership problem.”
 
 **Sources:** none listed.
+
+### Treating the word problem as a language makes it regular exactly for finite groups
+
+**Remember:** The automaton's states for the word problem are just the group elements.
+
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 68Q45. arXiv math.GR, cs.FL. Level 3: graduate.
+
+**Definition.** The word problem of a group G with finite generating set X is the formal language W(G, X) of all words in X and X<sup>-1</sup> that equal the identity in G. A language is regular when a finite automaton recognizes it.
+
+**Problem.** Anisimov's theorem: the word problem W(G, X) of a finitely generated group is a regular language if and only if G is finite.
+
+**How the definition helps.** The word problem is a language, so the Myhill–Nerode theorem applies: a language is regular exactly when it has finitely many classes, where words u and v are in the same class if uw and vw are both inside or both outside the language for every word w. For W(G, X), u and v are in the same class exactly when u = v in G: equal elements stay equal after multiplying by w, and taking w = v<sup>-1</sup> shows uv<sup>-1</sup> = 1 (our own). So the classes are the elements of G, and finitely many classes means finitely many elements. The work moves into the Myhill–Nerode theorem of automata theory.
+
+**Wikipedia:** [Muller–Schupp theorem](https://en.wikipedia.org/wiki/Muller%E2%80%93Schupp_theorem). It says: “is a regular language if and only if the group G is finite.”
+
+**Sources:**
+
+- [A. V. Anisimov, Group languages, Cybernetics (English translation of Kibernetika, 1971).](https://doi.org/10.1007/bf01071030)
+
+### Treating the word problem as a set of words makes its solvability independent of the generators
+
+**Remember:** Rewrite each new generator as an old word, and one decision procedure becomes the other.
+
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 03D40. arXiv math.GR, math.LO. Level 3: graduate.
+
+**Definition.** For a group G with a finite generating set A, the word problem is the set W(G, A) of all words in the letters of A and their inverses that represent the identity of G. The word problem is solvable when a computer program decides whether a given word lies in this set.
+
+**Problem.** If A and B are two finite generating sets of G, then W(G, A) is solvable exactly when W(G, B) is solvable. So solvability of the word problem is a property of the finitely generated group alone, and it passes to every finitely generated subgroup.
+
+**How the definition helps.** Because the word problem is a set of words over the generators, a change of generators is a substitution: write each letter of B once and for all as a word in A, and a word lies in W(G, B) exactly when its image lies in W(G, A), because both represent the same element (our own). So a program for one set gives a program for the other, and the same substitution for the generators of a finitely generated subgroup gives the subgroup statement. Dehn asked the question for a group given by a finite presentation; this definition needs no presentation, and the only work is fixing finitely many substitution words (our own).
+
+**Wikipedia:** [Word problem for groups](https://en.wikipedia.org/wiki/Word_problem_for_groups). It says: “Thus one can speak unambiguously of the decidability of the word problem for the finitely generated group G.”
+
+**Sources:**
+
+- [Max Dehn, Über unendliche diskontinuierliche Gruppen, Mathematische Annalen 71 (1911).](https://doi.org/10.1007/BF01456932)
 
 ### Isoclinism makes the Schur cover of every finite group unique
 
@@ -2906,6 +3491,24 @@
 **Sources:**
 
 - [P. Hall, The classification of prime-power groups, Journal für die reine und angewandte Mathematik 182 (1940) 130–141](https://doi.org/10.1515/crll.1940.182.130)
+
+### Magnus power series make free groups residually nilpotent
+
+**Remember:** Commutators push the first nonzero term to higher degree.
+
+*Makes the theorem clean to state or prove.* MSC 20F14 (Derived series, central series, and generalizations for groups), 20E26, 20E05. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The Magnus map sends the free group on x<sub>1</sub>, …, x<sub>n</sub> into the units of the ring of power series in noncommuting variables X<sub>1</sub>, …, X<sub>n</sub> by x<sub>i</sub> ↦ 1 + X<sub>i</sub> and x<sub>i</sub><sup>-1</sup> ↦ 1 − X<sub>i</sub> + X<sub>i</sub><sup>2</sup> − …. The lower central series is γ<sub>1</sub> = F and γ<sub>k+1</sub> = \[γ<sub>k</sub>, F\].
+
+**Problem.** Free groups are residually nilpotent: the terms of the lower central series of a free group intersect in the identity, so every nontrivial element survives in some nilpotent quotient.
+
+**How the definition helps.** In power series, a commutator pushes the first nonzero term to a higher degree: if a has no terms of degree below k and b has no constant term, then the commutator of 1 + a and 1 + b is 1 + (ab − ba) + (terms of higher degree), with no terms of degree below k + 1 (our own). By induction the Magnus map sends γ<sub>k</sub> to series of the form 1 + (terms of degree at least k). A nontrivial element maps to 1 plus a series with a nonzero term of some degree d, so it does not lie in γ<sub>d+1</sub>. The work moves into showing that the Magnus map is injective: for a reduced word x<sub>i<sub>1</sub></sub><sup>e<sub>1</sub></sup> ⋯ x<sub>i<sub>r</sub></sub><sup>e<sub>r</sub></sup> with neighbouring letters different, the monomial X<sub>i<sub>1</sub></sub> ⋯ X<sub>i<sub>r</sub></sub> has coefficient e<sub>1</sub> ⋯ e<sub>r</sub>, which is not zero (our own).
+
+**Wikipedia:** [Central series](https://en.wikipedia.org/wiki/Central_series). It says: “In the field of combinatorial group theory, it is an important and early result that free groups are residually nilpotent.”
+
+**Sources:**
+
+- [Wilhelm Magnus, Beziehungen zwischen Gruppen und Idealen in einem speziellen Ring, Mathematische Annalen 111 (1935).](https://doi.org/10.1007/bf01472217)
 
 ### Polycyclic groups have finite presentations
 
@@ -3053,6 +3656,61 @@
 
 **Sources:** none listed.
 
+### The Salvetti complex is a finite classifying space for a right-angled Artin group
+
+**Remember:** Tori for sets of commuting generators give flag links, so the Salvetti complex is a K(π,1).
+
+*True by definition.* MSC 20F36 (Braid groups; Artin groups), 20F65, 57M07. arXiv math.GR, math.GT. Level 3: graduate.
+
+**Definition.** For a finite graph Γ, the right-angled Artin group A<sub>Γ</sub> has one generator for each vertex and the relation uv = vu for each edge {u,v}. Its Salvetti complex has one vertex, one circle for each generator, and one k-dimensional torus (a k-cube with opposite faces glued) for each set of k pairwise adjacent vertices of Γ.
+
+**Problem.** For every finite graph Γ, the Salvetti complex is an aspherical space with fundamental group A<sub>Γ</sub>, and A<sub>Γ</sub> is torsion-free. The dimension of the complex and the cohomological dimension of A<sub>Γ</sub> both equal the largest number of pairwise adjacent vertices of Γ.
+
+**How the definition helps.** In the link of the single vertex, a set of edge ends spans a simplex exactly when their generators are distinct and pairwise adjacent, which is a condition on pairs, so the link is a flag complex (our own). The squares give exactly the commuting relations, so the fundamental group is A<sub>Γ</sub> (our own). Gromov's link condition and the Cartan–Hadamard theorem then make the universal cover a CAT(0) space on which A<sub>Γ</sub> acts freely, which gives asphericity and, by the Bruhat–Tits fixed point theorem, no torsion. A free abelian subgroup of rank k for each set of k pairwise adjacent vertices gives the lower bound on the cohomological dimension, and the work went into the link condition and the Cartan–Hadamard theorem (our own).
+
+**Wikipedia:** [Artin–Tits group](https://en.wikipedia.org/wiki/Artin%E2%80%93Tits_group). It says: “acts freely and cocompactly on a finite-dimensional CAT(0) cube complex”
+
+**Sources:**
+
+- [R. Charney, An introduction to right-angled Artin groups, Geometriae Dedicata 125 (2007), 141–158](https://doi.org/10.1007/s10711-007-9148-6)
+
+### Defining Tarski monsters by their tiny subgroups makes them simple
+
+**Remember:** A normal subgroup of order p would build a subgroup of order p², which a monster cannot have.
+
+*True by definition.* MSC 20F50 (Periodic groups; locally finite groups), 20E32, 20F06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** For a prime p, a Tarski monster is an infinite group in which every subgroup other than the trivial subgroup and the whole group has order p.
+
+**Problem.** Every Tarski monster is simple, and it is generated by any two elements that do not lie in a common subgroup of order p.
+
+**How the definition helps.** The definition leaves no room for a normal subgroup. If N were a nontrivial proper normal subgroup, it would have order p; an element x outside N generates a proper subgroup, since an infinite cyclic group has infinite proper subgroups, so x has order p and N⟨x⟩ is a subgroup with exactly p<sup>2</sup> elements, which is neither p nor infinite. In the same way, two elements in no common subgroup of order p generate a subgroup that is not of order p, so they generate the whole group (our own). The work moves into the existence of Tarski monsters, which Ol'shanskii proved for every prime p &gt; 10<sup>75</sup>.
+
+**Wikipedia:** [Tarski monster group](https://en.wikipedia.org/wiki/Tarski_monster_group). It says: “If G is a Tarski monster group, then G is simple.”
+
+**Sources:**
+
+- [A. Yu. Ol'shanskii, An infinite group with subgroups of prime orders, Mathematics of the USSR-Izvestiya 16 (1981).](https://doi.org/10.1070/im1981v016n02abeh001307)
+
+### The free Burnside group turns the bounded Burnside problem into a question about one group
+
+**Remember:** All m-generator groups of exponent n are finite exactly when the largest one is.
+
+*True by definition.* MSC 20F50 (Periodic groups; locally finite groups), 20F05. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A group has exponent n when x<sup>n</sup> = 1 for every element x. The free Burnside group B(m, n) is the largest group with m generators and exponent n: every group with m generators and exponent n is a quotient of it by a map that sends generators to generators. It can be built as the free group of rank m divided by the normal subgroup generated by all n-th powers.
+
+**Problem.** Every group with m generators and exponent n is finite if and only if B(m, n) is finite. Novikov and Adian proved that B(m, n) is infinite for m ≥ 2 and every odd n ≥ 4381, and Adian later lowered the bound to odd n ≥ 665.
+
+**How the definition helps.** B(m, n) is defined as the group that all the others are quotients of, and a quotient of a finite group is finite; conversely B(m, n) is itself such a group. So a question about all such groups becomes a question about one group. The work moves into the long combinatorial proof that B(m, n) is infinite for large odd n.
+
+**Wikipedia:** [Burnside problem](https://en.wikipedia.org/wiki/Burnside_problem). It says: “It turns out that this problem can be restated as a question about the finiteness of groups in a particular family.”
+
+**Sources:**
+
+- [P. S. Novikov and S. I. Adian, Infinite periodic groups I, Mathematics of the USSR-Izvestiya 2 (1968).](https://doi.org/10.1070/im1968v002n01abeh000637)
+- [S. I. Adian, The Burnside Problem and Identities in Groups, Springer (1979).](https://doi.org/10.1007/978-3-642-66932-3)
+
 ### Coxeter presentations turn finite reflection groups into diagrams to classify
 
 **Remember:** Record the angles between mirrors, and the group is determined.
@@ -3088,6 +3746,96 @@
 
 **Sources:** none listed.
 
+### The Davis cube complex puts every finite subgroup of a right-angled Coxeter group inside a clique subgroup
+
+**Remember:** A fixed point lies inside some cube, and the stabilizer of a cube is a conjugate of a clique subgroup.
+
+*True by definition. Confidence: medium.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)), 20F65, 20F67. arXiv math.GR. Level 3: graduate.
+
+**Definition.** For a finite graph Γ, the right-angled Coxeter group W<sub>Γ</sub> has one generator of order 2 for each vertex and the relation uv = vu for each edge. A clique σ is a set of pairwise adjacent vertices, and it generates a clique subgroup W<sub>σ</sub> ≅ (ℤ/2)<sup>k</sup>, where k is the size of σ. The Davis complex is the cube complex with one vertex for each element of W<sub>Γ</sub> and, for each clique σ of size k and each coset wW<sub>σ</sub>, one k-cube with vertex set wW<sub>σ</sub>.
+
+**Problem.** Every finite subgroup of a right-angled Coxeter group W<sub>Γ</sub> is conjugate to a subgroup of W<sub>σ</sub> for some clique σ of Γ. So it is isomorphic to (ℤ/2)<sup>r</sup> with r at most the largest size of a clique.
+
+**How the definition helps.** W<sub>Γ</sub> acts on its Davis complex by left multiplication, and the cubes at each vertex correspond to the cliques of Γ, so every vertex link is the flag complex of Γ; the complex is simply connected, so Gromov's link condition makes it CAT(0) (our own). A finite subgroup H fixes a point by the Bruhat–Tits fixed point theorem, so H maps to itself the cube that contains this point in its interior (our own). W<sub>Γ</sub> acts simply transitively on the vertices, so the stabilizer of the cube on wW<sub>σ</sub> is wW<sub>σ</sub>w<sup>-1</sup> (our own). The work went into Gromov's link condition, the simple connectivity of the Davis complex and the fixed point theorem.
+
+**Wikipedia:** [CAT(0) group](https://en.wikipedia.org/wiki/CAT%280%29_group), [Clique complex](https://en.wikipedia.org/wiki/Clique_complex). It says: “Coxeter groups are CAT(0), and act properly cocompactly on CAT(0) cube complexes.”
+
+**Sources:**
+
+- [M. R. Bridson and A. Haefliger, Metric Spaces of Non-Positive Curvature, Grundlehren der mathematischen Wissenschaften 319, Springer, 1999](https://doi.org/10.1007/978-3-662-12494-9)
+
+### The Tits representation makes every finitely generated Coxeter group residually finite
+
+**Remember:** A faithful picture by matrices turns Malcev's theorem into a theorem about Coxeter groups.
+
+*True by definition.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)), 20E26. arXiv math.GR. Level 3: graduate.
+
+**Definition.** For a Coxeter system (W,S) with Coxeter matrix m(s,t), the Tits representation, also called the canonical representation, acts on the real vector space with basis e<sub>s</sub> (s ∈ S) and symmetric bilinear form B(e<sub>s</sub>,e<sub>t</sub>) = −cos(π/m(s,t)), which is −1 when m(s,t) = ∞. Each generator s acts as the reflection v ↦ v − 2B(e<sub>s</sub>,v)e<sub>s</sub>.
+
+**Problem.** For a Coxeter system (W,S) with S finite, the Tits representation is faithful, so W is isomorphic to a subgroup of GL<sub>n</sub>(ℝ) with n = \|S\|. Hence W is residually finite (Malcev) and has a torsion-free subgroup of finite index (Selberg).
+
+**How the definition helps.** The Tits representation is a second description of W, as a group of real matrices generated by reflections, and Malcev's theorem and Selberg's lemma apply to every finitely generated group of matrices (our own). A short calculation shows that the reflections satisfy s<sup>2</sup> = 1 and (st)<sup>m(s,t)</sup> = 1, so they define a homomorphism from W to GL<sub>n</sub>(ℝ) (our own). The work went into Tits's theorem that this homomorphism is injective, that is, that the two descriptions agree; the proof follows a chamber around the Tits cone.
+
+**Wikipedia:** [Coxeter complex](https://en.wikipedia.org/wiki/Coxeter_complex). It says: “It is a faithful representation of W.”
+
+**Sources:**
+
+- [J. E. Humphreys, Reflection Groups and Coxeter Groups, Cambridge University Press, 1990](https://doi.org/10.1017/CBO9780511623646)
+
+### Uniqueness of the longest element makes it an involution that permutes the simple reflections
+
+**Remember:** Only one element is longest, so its inverse must be itself.
+
+*True by definition.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)). arXiv math.GR, math.CO. Level 3: graduate.
+
+**Definition.** In a finite Coxeter group W with set S of simple reflections, the length ℓ(w) of an element w is the least number of factors in a product of simple reflections equal to w. The longest element w<sub>0</sub> is the element of greatest length, and there is exactly one such element.
+
+**Problem.** The longest element w<sub>0</sub> of a finite Coxeter group is an involution, and conjugation by w<sub>0</sub> maps the set S of simple reflections onto itself.
+
+**How the definition helps.** Inverting a word reverses it, so an element and its inverse have the same length, and uniqueness gives w<sub>0</sub><sup>-1</sup> = w<sub>0</sub>. The longest element also satisfies ℓ(w<sub>0</sub>w) = ℓ(w<sub>0</sub>) − ℓ(w) for every w. For s ∈ S this gives ℓ(sw<sub>0</sub>) = ℓ(w<sub>0</sub>s) = ℓ(w<sub>0</sub>) − 1 and then ℓ(w<sub>0</sub>sw<sub>0</sub>) = ℓ(w<sub>0</sub>) − ℓ(sw<sub>0</sub>) = 1, so w<sub>0</sub>sw<sub>0</sub> is again in S (our own). The work went into the uniqueness of w<sub>0</sub> and the length formula, which come from the exchange condition.
+
+**Wikipedia:** [Longest element of a Coxeter group](https://en.wikipedia.org/wiki/Longest_element_of_a_Coxeter_group). It says: “by uniqueness of maximal length (the inverse of an element has the same length as the element)”
+
+**Sources:**
+
+- [J. E. Humphreys, Reflection Groups and Coxeter Groups, Cambridge University Press, 1990](https://doi.org/10.1017/CBO9780511623646)
+
+### A free action on the line orders the group Archimedeanly, so Hölder makes it abelian
+
+**Remember:** With no fixed points, every element pushes the whole line one way.
+
+*True by definition.* MSC 20F60 (Ordered groups (group-theoretic aspects)), 37C85, 06F15. arXiv math.GR, math.DS. Level 3: graduate.
+
+**Definition.** A linearly ordered group, with its order unchanged by multiplication on both sides, is Archimedean if for any two elements g and h above the identity some power g<sup>n</sup> is above h. For a group acting freely on the real line by homeomorphisms, which means that only the identity fixes a point, put g &lt; h when g(x) &lt; h(x) at a point x.
+
+**Problem.** A group acting freely by homeomorphisms on the real line is abelian: it is isomorphic to a subgroup of the additive group ℝ.
+
+**How the definition helps.** Freeness makes this order well defined and Archimedean, and then Hölder's theorem applies. For g ≠ h the continuous function h(x) − g(x) has no zero, so its sign does not depend on x; every element is increasing, because a decreasing homeomorphism of the line has a fixed point, and so the order is unchanged by multiplication on both sides (our own). If g is above the identity and g<sup>n</sup> &lt; h for all n, the bounded increasing sequence g<sup>n</sup>(x) converges to a fixed point of g, which is impossible (our own). The work goes into Hölder's theorem that every Archimedean group is isomorphic, as an ordered group, to a subgroup of ℝ, which also gives commutativity.
+
+**Wikipedia:** [Archimedean group](https://en.wikipedia.org/wiki/Archimedean_group). It says: “It follows from this that every Archimedean group is necessarily an abelian group: its addition operation must be commutative.”
+
+**Sources:**
+
+- [A. Navas, Groups of Circle Diffeomorphisms, Chicago Lectures in Mathematics, University of Chicago Press, 2011](https://doi.org/10.7208/chicago/9780226569505.001.0001)
+
+### Comparing images of a dense sequence turns an action on the line into a left order
+
+**Remember:** Order maps of the line by who is ahead at the first test point where they differ.
+
+*Makes the theorem clean to state or prove.* MSC 20F60 (Ordered groups (group-theoretic aspects)), 06F15, 37E05. arXiv math.GR, math.DS. Level 3: graduate.
+
+**Definition.** A left order on a group G is a total order that multiplication on the left preserves: g &lt; h implies fg &lt; fh for all f, g, h in G. Nothing is asked of multiplication on the right. A group is left-orderable when it has a left order.
+
+**Problem.** A countable group is left-orderable if and only if it acts faithfully on the real line by orientation-preserving homeomorphisms.
+
+**How the definition helps.** Invariance on one side is exactly what composing with an increasing map preserves. Given such an action, fix a dense sequence x<sub>1</sub>, x<sub>2</sub>, … in ℝ and set g &lt; h when g(x<sub>i</sub>) &lt; h(x<sub>i</sub>) at the first i where g(x<sub>i</sub>) ≠ h(x<sub>i</sub>); faithfulness, continuity and density make the order total, and applying an increasing map f after g and h keeps each equality and inequality (our own). Invariance on the right can fail, and the full group of such homeomorphisms has no order invariant on both sides (our own). The converse, the dynamical realization, carries the work: one places the countable ordered group in order inside ℝ and extends left multiplication across the gaps.
+
+**Wikipedia:** [Linearly ordered group](https://en.wikipedia.org/wiki/Linearly_ordered_group). It says: “it is known that a countable group is left-orderable if and only if it acts on the real line by homeomorphisms.”
+
+**Sources:**
+
+- [Andrés Navas, On the dynamics of (left) orderable groups, Annales de l'Institut Fourier 60 (2010).](https://doi.org/10.5802/aif.2570)
+
 ### Finite support preserves wreath bi-orders
 
 **Remember:** Finite support gives the sequence a last place where two values differ.
@@ -3103,6 +3851,41 @@
 **Paper or page:** [The complexity of knapsack problems in wreath products](https://arxiv.org/abs/2002.08086v2). It says: “This holds only for the restricted wreath product; which is the wreath product construction we are dealing with.”
 
 **Sources:** none listed.
+
+### Piecewise linear maps give Thompson's group F a bi-order by its leftmost slope
+
+**Remember:** Look where a map first leaves the identity; if it starts steep, it is positive.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F60 (Ordered groups (group-theoretic aspects)), 20F65, 06F15. arXiv math.GR. Level 3: graduate.
+
+**Definition.** Thompson's group F is the group of piecewise linear homeomorphisms of the interval \[0, 1\] that fix 0 and 1, have finitely many breakpoints, all at dyadic rationals, and have slopes that are powers of 2.
+
+**Problem.** Thompson's group F is bi-orderable: it has a total order that is invariant under multiplication on the left and on the right.
+
+**How the definition helps.** Maps of an interval can be compared where they first leave the identity. Call f ≠ 1 positive when, at the smallest point x<sub>f</sub> where f stops being the identity, its slope just to the right of x<sub>f</sub> is greater than 1; a composite of two positive maps departs at the smaller of the two points with a slope above 1, and conjugating f by h moves x<sub>f</sub> to h(x<sub>f</sub>) without changing that slope, by the chain rule (our own). Every f ≠ 1 is positive or has a positive inverse, so the positive maps define a total order invariant on both sides. In the presentation of F by generators and relations this order is invisible; here the only work is the chain rule at one point.
+
+**Wikipedia:** [Thompson groups](https://en.wikipedia.org/wiki/Thompson_groups). It says: “F is totally ordered, has exponential growth, and does not contain a subgroup isomorphic to the free group of rank 2.”
+
+**Sources:** none listed.
+
+### Asking only for a finite-index free abelian subgroup lets ℤ<sup>n</sup> be quasi-isometrically rigid
+
+**Remember:** Quasi-isometry is blind to finite index, so the theorem must be too.
+
+*Rules out counterexamples.* MSC 20F65 (Geometric group theory), 20F69, 20F18. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A group is virtually ℤ<sup>n</sup> if it has a subgroup of finite index that is isomorphic to ℤ<sup>n</sup>. In general, virtually means up to a subgroup of finite index.
+
+**Problem.** Every finitely generated group quasi-isometric to ℤ<sup>n</sup> is virtually ℤ<sup>n</sup>. The infinite dihedral group is quasi-isometric to ℤ but is not abelian, so 'virtually' cannot be dropped.
+
+**How the definition helps.** Quasi-isometry cannot see finite-index subgroups, so a rigidity theorem must be about a class that is closed under passing to and from finite-index subgroups, and 'virtually ℤ<sup>n'</sup> is such a class (our own). The infinite dihedral group ℤ ⋊ ℤ/2 contains ℤ with index 2, so it is quasi-isometric to ℤ, yet it is not abelian. The work went into Gromov's polynomial growth theorem, which gives a nilpotent subgroup N of finite index, and into showing that N is virtually abelian. For this, the Bass–Guivarc'h formula gives Σ<sub>k</sub> k·rank(N<sub>k</sub>/N<sub>k+1</sub>) = n, and Pansu's theorem gives an asymptotic cone of dimension Σ<sub>k</sub> rank(N<sub>k</sub>/N<sub>k+1</sub>), which must also be n, so the ranks vanish for k ≥ 2 (our own).
+
+**Wikipedia:** [Gromov's theorem on groups of polynomial growth](https://en.wikipedia.org/wiki/Gromov%27s_theorem_on_groups_of_polynomial_growth). It says: “any group which is quasi-isometric to a finitely generated abelian group contains a free abelian group of finite index”
+
+**Sources:**
+
+- [M. Gromov, Groups of polynomial growth and expanding maps, Publ. Math. IHÉS 53 (1981) 53–73](https://doi.org/10.1007/BF02698687)
+- [P. Pansu, Croissance des boules et des géodésiques fermées dans les nilvariétés, Ergodic Theory and Dynamical Systems 3 (1983) 415–445](https://doi.org/10.1017/S0143385700002054)
 
 ### Defining ends through Cayley graphs makes them invariants of the group
 
@@ -3122,6 +3905,79 @@
 
 - [H. Freudenthal, Über die Enden diskreter Räume und Gruppen, Commentarii Mathematici Helvetici 17 (1944) 1–38](https://doi.org/10.1007/BF02566233)
 - [J. R. Stallings, On torsion-free groups with infinitely many ends, Annals of Mathematics 88 (1968) 312–334](https://doi.org/10.2307/1970577)
+
+### Defining real trees as 0-hyperbolic spaces makes limits of ever thinner hyperbolic spaces trees
+
+**Remember:** A four-point inequality survives limits, and δ<sub>i</sub> → 0 leaves δ = 0.
+
+*True by definition.* MSC 20F65 (Geometric group theory), 53C23, 20E08. arXiv math.GR, math.MG. Level 3: graduate.
+
+**Definition.** A real tree is a connected metric space that is 0-hyperbolic: for all points x, y, z, t, the Gromov product satisfies (x, y)<sub>t</sub> ≥ min{(x, z)<sub>t</sub>, (y, z)<sub>t</sub>}, where (x, y)<sub>t</sub> = ½(d(x, t) + d(y, t) − d(x, y)). This is equivalent to the definition as a geodesic space in which every triangle is a tripod.
+
+**Problem.** Every ultralimit of geodesic δ<sub>i</sub>-hyperbolic spaces with δ<sub>i</sub> → 0 is a real tree. In particular, every asymptotic cone of a geodesic hyperbolic space, such as the Cayley graph of a hyperbolic group, is a real tree.
+
+**How the definition helps.** The δ<sub>i</sub>-hyperbolic inequality involves only six distances among four points, so it passes to the ultralimit with constant lim δ<sub>i</sub> = 0, and an ultralimit of geodesic spaces is geodesic, hence connected (our own). For an asymptotic cone, scaling distances by 1/d<sub>i</sub> scales δ to δ/d<sub>i</sub> → 0 (our own). The work moves into the theorem that a connected 0-hyperbolic space is a real tree in the tripod sense.
+
+**Wikipedia:** [Real tree](https://en.wikipedia.org/wiki/Real_tree). It says: “Any ultralimit of a sequence (X<sub>i</sub>) of δ<sub>i</sub>-hyperbolic spaces with δ<sub>i</sub> → 0 is a real tree.”
+
+**Sources:**
+
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987), 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+
+### Dehn functions up to equivalence make a solvable word problem a quasi-isometry invariant
+
+**Remember:** A recursive area bound survives coarse rescaling, and so does the algorithm.
+
+*True by definition.* MSC 20F65 (Geometric group theory), 20F10. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The area of a word w that equals 1 in a finitely presented group is the least number of conjugates of relators and their inverses whose product is w in the free group. The Dehn function Dehn(n) is the largest area of such words of length at most n. Two functions f and g are equivalent if f(n) ≤ C·g(Cn + C) + Cn + C and g(n) ≤ C·f(Cn + C) + Cn + C for some constant C and all n.
+
+**Problem.** If two finitely presented groups are quasi-isometric and one of them has solvable word problem, then so does the other.
+
+**How the definition helps.** Equivalence keeps a recursive upper bound: if f is recursive, that is, computable by an algorithm, then so is C·f(Cn + C) + Cn + C (our own). A finitely presented group has solvable word problem exactly when its Dehn function has a recursive upper bound, and quasi-isometric finitely presented groups have equivalent Dehn functions, so the property passes across. The work went into these two theorems.
+
+**Wikipedia:** [Dehn function](https://en.wikipedia.org/wiki/Dehn_function). It says: “In particular, this implies that solvability of the word problem is a quasi-isometry invariant for finitely presented groups.”
+
+**Sources:**
+
+- [M. R. Bridson, The geometry of the word problem, in Invitations to Geometry and Topology, Oxford University Press (2002) 29–91](https://doi.org/10.1093/oso/9780198507727.003.0002)
+
+### Geometric actions make commensurable groups quasi-isometric
+
+**Remember:** Anything that acts nicely on your Cayley graph looks like you from far away.
+
+*True by definition.* MSC 20F65 (Geometric group theory), 51F30. arXiv math.GR, math.MG. Level 3: graduate.
+
+**Definition.** An action of a group on a metric space is geometric if it is by isometries, properly discontinuous and cocompact. Properly discontinuous means that each compact set meets only finitely many of its translates, and cocompact means that the quotient is compact. Two groups are abstractly commensurable if they have isomorphic subgroups of finite index.
+
+**Problem.** Abstractly commensurable finitely generated groups are quasi-isometric. A finitely generated group is also quasi-isometric to its quotient by any finite normal subgroup.
+
+**How the definition helps.** A subgroup H of finite index in G acts geometrically on a Cayley graph of G by left multiplication: only the identity fixes a vertex, and there are finitely many orbits of vertices (our own). The Švarc–Milnor lemma says that a group with a geometric action on a proper geodesic space is finitely generated and quasi-isometric to that space, so H is quasi-isometric to G; the work went into this lemma. Quasi-isometry is an equivalence relation, so the chain from G to its finite-index subgroup, to the isomorphic subgroup of G′, and to G′ gives the first claim. For a finite normal subgroup K, the group G acts geometrically on a Cayley graph of G/K, with every vertex stabilizer equal to K (our own).
+
+**Wikipedia:** [Commensurability (group theory)](https://en.wikipedia.org/wiki/Commensurability_%28group_theory%29), [Švarc–Milnor lemma](https://en.wikipedia.org/wiki/%C5%A0varc%E2%80%93Milnor_lemma). It says: “If two groups are (abstractly) commensurable, then they are quasi-isometric.”
+
+**Sources:**
+
+- [C. Druţu and M. Kapovich, Geometric Group Theory, AMS Colloquium Publications 63 (2018)](https://doi.org/10.1090/coll/063)
+
+### Gromov's flag condition on vertex links makes cube complexes aspherical
+
+**Remember:** Check the links for missing simplices, and the whole complex is a K(π,1).
+
+*True by definition.* MSC 20F65 (Geometric group theory), 57M07, 53C23. arXiv math.GR, math.GT. Level 3: graduate.
+
+**Definition.** A simplicial complex is a flag complex if every finite set of vertices that are pairwise joined by edges spans a simplex. A cube complex is built from unit Euclidean cubes glued along faces by isometries, and the link of a vertex is the complex formed by the corners of the cubes at that vertex. The cube complex is called nonpositively curved when every vertex link is a flag complex.
+
+**Problem.** A connected finite-dimensional cube complex whose vertex links are all flag complexes is aspherical: its universal cover is a CAT(0) space, and so is contractible.
+
+**How the definition helps.** Gromov's link condition says that the flag condition is exactly the local CAT(0) condition for the metric in which each cube is a unit Euclidean cube. The metric Cartan–Hadamard theorem then makes the universal cover CAT(0), and CAT(0) spaces are contractible. So a combinatorial test on links replaces a curvature estimate. The work went into Gromov's link condition and into the Cartan–Hadamard theorem.
+
+**Wikipedia:** [Clique complex](https://en.wikipedia.org/wiki/Clique_complex), [Cubical complex](https://en.wikipedia.org/wiki/Cubical_complex). It says: “forms a CAT(0) space if and only if the complex is simply connected and the link of every vertex forms a flag complex”
+
+**Sources:**
+
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer, 1987, 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+- [M. R. Bridson and A. Haefliger, Metric Spaces of Non-Positive Curvature, Grundlehren der mathematischen Wissenschaften 319, Springer, 1999](https://doi.org/10.1007/978-3-662-12494-9)
 
 ### Homogeneous quasimorphisms ignore conjugation
 
@@ -3157,6 +4013,216 @@
 
 **Sources:** none listed.
 
+### Translation length shows Baumslag–Solitar groups BS(m,n) with \|m\| ≠ \|n\| are not CAT(0)
+
+**Remember:** Conjugate elements have equal translation lengths, so a<sup>m</sup> conjugate to a<sup>n</sup> with \|m\| ≠ \|n\| forces \|a\| = 0.
+
+*True by definition. Confidence: medium.* MSC 20F65 (Geometric group theory), 20F67. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The translation length of an isometry g of a metric space X is \|g\| = inf{d(x,gx) : x ∈ X}. The isometry is semisimple if some point attains this infimum. A semisimple isometry is elliptic if \|g\| = 0, so that it fixes a point, and hyperbolic if \|g\| &gt; 0.
+
+**Problem.** If m and n are nonzero integers with \|m\| ≠ \|n\|, then the Baumslag–Solitar group BS(m,n) = ⟨a, t \| t a<sup>m</sup> t<sup>-1</sup> = a<sup>n</sup>⟩ is not a subgroup of any group that acts properly and cocompactly by isometries on a CAT(0) space.
+
+**How the definition helps.** Conjugate isometries have the same translation length, straight from the definition, and a semisimple isometry g of a CAT(0) space has \|g<sup>k</sup>\| = \|k\|·\|g\|; so t a<sup>m</sup> t<sup>-1</sup> = a<sup>n</sup> gives \|m\|·\|a\| = \|n\|·\|a\| and hence \|a\| = 0 (our own). In a proper cocompact action every element is semisimple, so a fixes a point, and properness makes point stabilizers finite; but a has infinite order in BS(m,n) (our own). The work went into the theorem that the elements of such an action are semisimple and into the power formula, which uses the minimal set of g and its axes.
+
+**Wikipedia:** [CAT(0) group](https://en.wikipedia.org/wiki/CAT%280%29_group). It says: “is a nonempty, closed, convex, g-invariant subset of X, called the minimal set of g”
+
+**Sources:**
+
+- [M. R. Bridson and A. Haefliger, Metric Spaces of Non-Positive Curvature, Grundlehren der mathematischen Wissenschaften 319, Springer, 1999](https://doi.org/10.1007/978-3-662-12494-9)
+
+### Building the boundary from quasi-geodesic rays makes the Gromov boundary a quasi-isometry invariant
+
+**Remember:** A quasi-isometry moves rough rays to rough rays, so it moves the boundary too.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 51F30. arXiv math.GR, math.MG. Level 3: graduate.
+
+**Definition.** A quasi-geodesic ray in a metric space X is a map from \[0, ∞) into X that changes distances by at most a fixed factor and a fixed additive error. The Gromov boundary of a proper geodesic hyperbolic space X is the set of quasi-geodesic rays in X, where two rays are identified when each stays within a bounded distance of the other. Two boundary points are close when rays from a base point that represent them stay close for a long time.
+
+**Problem.** A quasi-isometry between proper geodesic hyperbolic spaces induces a homeomorphism between their Gromov boundaries. So the boundary ∂G of a hyperbolic group G is the same for every Cayley graph, and for every proper geodesic space on which G acts properly discontinuously and cocompactly by isometries.
+
+**How the definition helps.** A quasi-isometry sends quasi-geodesic rays to quasi-geodesic rays and keeps bounded distances bounded, so it induces a map of boundaries by definition, and a quasi-inverse gives the inverse map (our own). With geodesic rays alone this fails, because the image of a geodesic ray is only a quasi-geodesic ray (our own). The work goes into the Morse lemma: every quasi-geodesic ray stays near a geodesic ray, so this boundary agrees with the boundary built from geodesic rays or from the Gromov product. The same lemma makes the induced map continuous (our own).
+
+**Wikipedia:** [Hyperbolic metric space](https://en.wikipedia.org/wiki/Hyperbolic_metric_space), [Gromov boundary](https://en.wikipedia.org/wiki/Gromov_boundary), [Quasi-isometry](https://en.wikipedia.org/wiki/Quasi-isometry). It says: “A quasi-isometry between two hyperbolic spaces X, Y induces a homeomorphism between the boundaries.”
+
+**Sources:**
+
+- [É. Ghys and P. de la Harpe (eds.), Sur les groupes hyperboliques d'après Mikhael Gromov, Progress in Mathematics 83, Birkhäuser (1990)](https://doi.org/10.1007/978-1-4684-9167-8)
+- [M. Coornaert, T. Delzant and A. Papadopoulos, Géométrie et théorie des groupes, Lecture Notes in Mathematics 1441, Springer (1990)](https://doi.org/10.1007/BFb0084913)
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+
+### Cone types turn the geodesic words of a hyperbolic group into a finite automaton
+
+**Remember:** A geodesic only needs to remember its cone type, and there are finitely many.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F10, 68Q45. arXiv math.GR. Level 3: graduate.
+
+**Definition.** For an element g of a group with a finite generating set S, the cone type of g is the set of words w in the elements of S and their inverses with \|gw\| = \|g\| + (length of w). These are the words that continue a geodesic word for g to a longer geodesic word.
+
+**Problem.** In a hyperbolic group with any finite generating set, the geodesic words form a regular language. Cannon: the growth series, whose coefficient of t<sup>n</sup> is the number of elements of length n, is a rational function.
+
+**How the definition helps.** If \|gs\| = \|g\| + 1 for a generator s, the cone type of gs is the set of words w with sw in the cone type of g, so it depends only on the cone type of g and on s (our own). So, once there are finitely many cone types, they are the states of a finite automaton that accepts exactly the geodesic words (our own). A transfer matrix on these states counts words of each length, and a variant that keeps one geodesic for each element counts elements, so the growth series is rational (our own). The work goes into Cannon's theorem that a hyperbolic group has finitely many cone types, because the cone type of g is determined by word lengths in a ball of radius about 2δ around g (our own).
+
+**Wikipedia:** [James W. Cannon](https://en.wikipedia.org/wiki/James_W._Cannon). It says: “Now standard proofs of the fact that the set of geodesic words in a word-hyperbolic group is a regular language also use finiteness of the number of cone types.”
+
+**Sources:**
+
+- [J. W. Cannon, The combinatorial structure of cocompact discrete hyperbolic groups, Geometriae Dedicata 16 (1984) 123–148](https://doi.org/10.1007/BF00146825)
+- [D. B. A. Epstein, J. W. Cannon, D. F. Holt, S. V. F. Levy, M. S. Paterson and W. P. Thurston, Word Processing in Groups, Jones and Bartlett (1992)](https://doi.org/10.1201/9781439865699)
+
+### Defining the elementary subgroup as a boundary stabilizer makes centralizers in hyperbolic groups virtually cyclic
+
+**Remember:** What commutes with g must keep the two ends of g.
+
+*True by definition. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 3: graduate.
+
+**Definition.** In a hyperbolic group G, an element g of infinite order fixes exactly two points g<sup>+</sup> and g<sup>−</sup> of the Gromov boundary ∂G. Its elementary subgroup E(g) is the set of elements of G that send the set {g<sup>+</sup>, g<sup>−}</sup> to itself.
+
+**Problem.** In a hyperbolic group, the centralizer of every element of infinite order is virtually cyclic. In particular, a hyperbolic group has no subgroup isomorphic to ℤ².
+
+**How the definition helps.** If h commutes with g, then h sends the fixed points of g to the fixed points of hgh<sup>−1</sup> = g, so the centralizer lies in E(g) by definition (our own). The work goes into showing that E(g) is virtually cyclic: E(g) keeps a quasi-geodesic line from g<sup>−</sup> to g<sup>+</sup> within a bounded distance of itself, and it acts properly on a thin neighbourhood of that line, so ⟨g⟩ has finite index (our own). If ℤ² = ⟨g, h⟩ lay in G, the centralizer of g would contain ℤ², which is not virtually cyclic (our own).
+
+**Wikipedia:** [Hyperbolic group](https://en.wikipedia.org/wiki/Hyperbolic_group), [Ping-pong lemma](https://en.wikipedia.org/wiki/Ping-pong_lemma). It says: “any group which contains ℤ² as a subgroup is not hyperbolic.”
+
+**Sources:**
+
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+- [É. Ghys and P. de la Harpe (eds.), Sur les groupes hyperboliques d'après Mikhael Gromov, Progress in Mathematics 83, Birkhäuser (1990)](https://doi.org/10.1007/978-1-4684-9167-8)
+
+### Dehn presentations make the word problem of a hyperbolic group a shortening procedure
+
+**Remember:** If every trivial word holds over half a relator, cutting halves decides triviality.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F10, 20F06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A finite presentation whose set of relators is closed under cyclic shifts and inverses is a Dehn presentation if every nonempty freely reduced word that equals 1 in the group contains more than half of some relator as a subword. Dehn's algorithm replaces such a piece v of a relator vu by the shorter word u<sup>−1</sup> and freely reduces, until no such piece is left.
+
+**Problem.** A group is hyperbolic exactly when it has a Dehn presentation. In a Dehn presentation, a word w equals 1 exactly when Dehn's algorithm reduces it to the empty word, which takes at most \|w\| steps.
+
+**How the definition helps.** Each step shortens the word and keeps its value, and a nonempty freely reduced trivial word always allows another step by definition, so the algorithm is correct with no further proof (our own). Each step uses one relator, so a trivial word of length n is a product of at most n conjugates of relators, and this linear isoperimetric inequality makes the group hyperbolic (our own). The work goes into the other direction: take as relators all trivial words of length at most a constant times δ, and show that a word with no long relator piece is a local geodesic and therefore not trivial (our own).
+
+**Wikipedia:** [Small cancellation theory](https://en.wikipedia.org/wiki/Small_cancellation_theory), [James W. Cannon](https://en.wikipedia.org/wiki/James_W._Cannon), [Hyperbolic group](https://en.wikipedia.org/wiki/Hyperbolic_group). It says: “One of the equivalent characterizations of word-hyperbolic groups is as those admitting finite presentations where Dehn's algorithm solves the word problem.”
+
+**Sources:**
+
+- [J. W. Cannon, The combinatorial structure of cocompact discrete hyperbolic groups, Geometriae Dedicata 16 (1984) 123–148](https://doi.org/10.1007/BF00146825)
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+- [M. Dehn, Über unendliche diskontinuierliche Gruppen, Mathematische Annalen 71 (1911) 116–144](https://doi.org/10.1007/BF01456932)
+
+### Fixed points give CAT(0) groups finitely many conjugacy classes of finite subgroups
+
+**Remember:** Push the fixed point into the compact piece, and only finitely many elements are left to choose from.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A group G acts geometrically on a metric space X if it acts by isometries, properly (each point has a ball B around it with gB ∩ B ≠ ∅ for only finitely many g ∈ G) and cocompactly (some compact set K has G·K = X). A CAT(0) group is a group that acts geometrically on a CAT(0) space, a geodesic space whose triangles are no fatter than flat triangles with the same side lengths.
+
+**Problem.** A CAT(0) group has only finitely many conjugacy classes of finite subgroups. So the orders of its finite subgroups are bounded.
+
+**How the definition helps.** A geometric action makes X proper, hence complete, so a finite subgroup H fixes a point x by the Bruhat–Tits fixed point theorem. Cocompactness gives g with g<sup>-1</sup>x in the compact set K, so g<sup>-1</sup>Hg fixes a point of K (our own). Properness leaves only finitely many elements γ with γK ∩ K ≠ ∅, and a finite set has finitely many subsets (our own). The work went into the fixed point theorem, that is, into the uniqueness of circumcentres in complete CAT(0) spaces.
+
+**Wikipedia:** [CAT(0) group](https://en.wikipedia.org/wiki/CAT%280%29_group). It says: “There are finitely many conjugacy classes of finite subgroups in G.”
+
+**Sources:**
+
+- [M. R. Bridson and A. Haefliger, Metric Spaces of Non-Positive Curvature, Grundlehren der mathematischen Wissenschaften 319, Springer, 1999](https://doi.org/10.1007/978-3-662-12494-9)
+
+### North–south dynamics on the boundary make large powers of non-commuting elements generate a free group
+
+**Remember:** Attracting and repelling points are ready-made ping-pong tables.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20E05, 37B05. arXiv math.GR, math.DS. Level 3: graduate.
+
+**Definition.** A homeomorphism g of a compact space M has north–south dynamics if it has an attracting fixed point g<sup>∞</sup> and a repelling fixed point g<sup>−∞</sup> with the following property. For any neighbourhoods U\_+ of g<sup>∞</sup> and U\_− of g<sup>−∞</sup>, all large n satisfy g<sup>n</sup>(M − U\_−) ⊆ U\_+ and g<sup>−n</sup>(M − U\_+) ⊆ U\_−.
+
+**Problem.** In a torsion-free hyperbolic group, if g and h do not commute, then ⟨g<sup>n</sup>, h<sup>m⟩</sup> is free of rank two for all large n and m. The same argument, with more care about torsion, gives the Tits alternative for hyperbolic groups: every subgroup is virtually cyclic or contains a free group of rank two.
+
+**How the definition helps.** The inclusions in the definition are exactly the hypotheses of the ping-pong lemma, once g and h have four distinct fixed points on the boundary ∂G with disjoint neighbourhoods U\_± and V\_±. So every nontrivial reduced word in g<sup>n</sup> and h<sup>m</sup> moves a point out of the set it started in and is not the identity. The work goes into two facts: every element of infinite order in a hyperbolic group has north–south dynamics on ∂G, and non-commuting elements of a torsion-free hyperbolic group have no common fixed point, because their elementary subgroups are cyclic (our own).
+
+**Wikipedia:** [Ping-pong lemma](https://en.wikipedia.org/wiki/Ping-pong_lemma), [Tits alternative](https://en.wikipedia.org/wiki/Tits_alternative), [Hyperbolic group](https://en.wikipedia.org/wiki/Hyperbolic_group). It says: “the subgroup H = ⟨g<sup>n</sup>, h<sup>m⟩</sup> ≤ G is free of rank two.”
+
+**Sources:**
+
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+- [J. Tits, Free subgroups in linear groups, Journal of Algebra 20 (1972) 250–270](https://doi.org/10.1016/0021-8693(72)90058-0)
+
+### Quasiconvexity makes subgroups of hyperbolic groups finitely generated, undistorted and hyperbolic
+
+**Remember:** If geodesics between subgroup elements hug the subgroup, the subgroup inherits the geometry.
+
+*True by definition. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20E07, 20F65. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A subgroup H of a group G with a finite generating set is quasiconvex if there is a constant C such that every geodesic in the Cayley graph of G between two elements of H stays within distance C of H.
+
+**Problem.** A quasiconvex subgroup H of a hyperbolic group G is finitely generated and itself hyperbolic. It is also quasi-isometrically embedded: on H, each of the word metrics of H and of G is bounded by a linear function of the other.
+
+**How the definition helps.** The constant C turns a geodesic of G into a chain of short steps inside H: along a geodesic from 1 to an element h of H, choose an element of H within C of each vertex. Consecutive choices differ by elements of H of length at most 2C + 1, so these finitely many elements generate H, and the length of h in them is at most its length in G (our own). So the Cayley graph of H is quasi-isometrically embedded in a hyperbolic space, and the Morse lemma makes its geodesic triangles thin (our own). The Morse lemma also shows that in a hyperbolic group quasiconvexity does not depend on the generating set and is equivalent to being quasi-isometrically embedded (our own).
+
+**Wikipedia:** [Hyperbolic metric space](https://en.wikipedia.org/wiki/Hyperbolic_metric_space), [Glossary of Riemannian and metric geometry](https://en.wikipedia.org/wiki/Glossary_of_Riemannian_and_metric_geometry). It says: “A quasi-convex subspace of an hyperbolic space is hyperbolic.”
+
+**Sources:**
+
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+- [É. Ghys and P. de la Harpe (eds.), Sur les groupes hyperboliques d'après Mikhael Gromov, Progress in Mathematics 83, Birkhäuser (1990)](https://doi.org/10.1007/978-1-4684-9167-8)
+
+### Rips complexes make hyperbolic groups finitely presented and give torsion-free ones a finite classifying space
+
+**Remember:** Fill in every small set of group elements, and the group acts on a finite-type contractible complex.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 57M07. arXiv math.GR, math.GT. Level 3: graduate.
+
+**Definition.** For a group G with the word metric of a finite generating set and a number d &gt; 0, the Rips complex P<sub>d</sub>(G) is the simplicial complex whose simplices are the finite subsets of G of diameter at most d. The group G acts on it by left multiplication.
+
+**Problem.** Every hyperbolic group is finitely presented, and in fact of type F<sub>∞</sub>: it has a classifying space K(G,1) with finitely many cells in each dimension. A torsion-free hyperbolic group has a finite K(G,1), so it has finite cohomological dimension.
+
+**How the definition helps.** By construction, G acts on P<sub>d</sub>(G) with finitely many orbits of simplices and finite stabilizers, because balls in G are finite, and it acts freely when G is torsion-free (our own). So once P<sub>d</sub>(G) is contractible, its quotient by a torsion-free G is a finite K(G,1), and in general the action gives a finite presentation and type F<sub>∞</sub> (our own). The work goes into Rips's theorem that P<sub>d</sub>(G) is contractible when d ≥ 4δ + 2 for a Cayley graph with δ-thin triangles, proved by pushing the vertices of any finite subcomplex toward a base point (our own).
+
+**Wikipedia:** [Vietoris–Rips complex](https://en.wikipedia.org/wiki/Vietoris%E2%80%93Rips_complex), [Hyperbolic group](https://en.wikipedia.org/wiki/Hyperbolic_group). It says: “When G is hyperbolic, for δ large enough the associated Vietoris-Rips complex is contractible.”
+
+**Sources:**
+
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+- [É. Ghys and P. de la Harpe (eds.), Sur les groupes hyperboliques d'après Mikhael Gromov, Progress in Mathematics 83, Birkhäuser (1990)](https://doi.org/10.1007/978-1-4684-9167-8)
+
+### Stable translation length keeps Baumslag–Solitar groups with unequal exponents out of hyperbolic groups
+
+**Remember:** Conjugation keeps the speed, but b a<sup>m</sup> b<sup>−1</sup> = a<sup>n</sup> multiplies it by n/m, so the speed is zero.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 3: graduate.
+
+**Definition.** For an element g of a finitely generated group with a word metric, the stable translation length is τ(g) = lim<sub>n→∞</sub> \|g<sup>n\|</sup>/n, the average distance per step that the powers of g move away from the identity.
+
+**Problem.** No hyperbolic group contains a Baumslag–Solitar group BS(m,n) = ⟨a, b \| b a<sup>m</sup> b<sup>−1</sup> = a<sup>n⟩</sup> with m, n nonzero and \|m\| ≠ \|n\|.
+
+**How the definition helps.** The limit makes τ unchanged by conjugation, because \|h g<sup>k</sup> h<sup>−1</sup>\| differs from \|g<sup>k\|</sup> by at most 2\|h\|, and it gives τ(g<sup>k</sup>) = \|k\|τ(g); the plain word length \|g\| has neither property (our own). The relation b a<sup>m</sup> b<sup>−1</sup> = a<sup>n</sup> then gives \|m\|τ(a) = \|n\|τ(a), so τ(a) = 0 when \|m\| ≠ \|n\| (our own). The work goes into the theorem that every element of infinite order in a hyperbolic group has τ &gt; 0, because its powers lie along a quasi-geodesic; a has infinite order in BS(m,n), so the subgroup cannot exist (our own). The case \|m\| = \|n\| needs a separate argument, because BS(m, ±m) contains ℤ² (our own).
+
+**Wikipedia:** [Hyperbolic group](https://en.wikipedia.org/wiki/Hyperbolic_group), [Baumslag–Solitar group](https://en.wikipedia.org/wiki/Baumslag%E2%80%93Solitar_group). It says: “The Baumslag–Solitar groups B(m,n) and any group that contains a subgroup isomorphic to some B(m,n) fail to be hyperbolic”
+
+**Sources:**
+
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+- [S. M. Gersten and H. B. Short, Rational subgroups of biautomatic groups, Annals of Mathematics 134 (1991) 125–158](https://doi.org/10.2307/2944334)
+- [G. Baumslag and D. Solitar, Some two-generator one-relator non-Hopfian groups, Bulletin of the American Mathematical Society 68 (1962) 199–201](https://doi.org/10.1090/S0002-9904-1962-10745-9)
+
+### The fellow traveller definition makes hyperbolic groups automatic with all geodesic words
+
+**Remember:** Thin triangles make nearby geodesics travel together, which is all an automatic structure asks.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F10, 68Q45. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A regular language L of words in a finite generating set of a group, with at least one word for every element, has the fellow traveller property if there is a constant C as follows. For any two words u and v in L whose values are equal or differ by one generator, the prefixes of u and v of each length k are at most C apart in the Cayley graph. The group is automatic if it has such a language, which is then called an automatic structure.
+
+**Problem.** Every hyperbolic group is strongly geodesically automatic: for every finite generating set, the language of all geodesic words is an automatic structure. So its word problem is solvable in quadratic time.
+
+**How the definition helps.** Two geodesics in a δ-hyperbolic Cayley graph that start together and end at most one edge apart form, with that edge, a thin geodesic triangle, so they fellow travel with a constant that depends only on δ (our own). That is the condition in the definition; the usual definition, by finite automata that recognise multiplication by each generator, is equivalent to it by a general theorem. The rest of the work goes into regularity of the geodesic language, which follows from Cannon's finiteness of cone types (our own).
+
+**Wikipedia:** [Hyperbolic group](https://en.wikipedia.org/wiki/Hyperbolic_group), [Automatic group](https://en.wikipedia.org/wiki/Automatic_group). It says: “there is an automatic structure on the group, where the language accepted by the word acceptor is the set of all geodesic words.”
+
+**Sources:**
+
+- [D. B. A. Epstein, J. W. Cannon, D. F. Holt, S. V. F. Levy, M. S. Paterson and W. P. Thurston, Word Processing in Groups, Jones and Bartlett (1992)](https://doi.org/10.1201/9781439865699)
+- [J. W. Cannon, The combinatorial structure of cocompact discrete hyperbolic groups, Geometriae Dedicata 16 (1984) 123–148](https://doi.org/10.1007/BF00146825)
+
 ### Thin triangles survive quasi-isometry, so hyperbolic groups need no chosen generators
 
 **Remember:** Some δ always works; which δ depends on the generators.
@@ -3174,6 +4240,43 @@
 **Sources:**
 
 - [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8 (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+
+### Visual metrics make the boundary of a free group a Cantor set of infinite reduced words
+
+**Remember:** Close in the visual metric means a long common prefix.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20E05. arXiv math.GR. Level 3: graduate.
+
+**Definition.** For a tree T with base point x, the visual metric on the boundary ∂T puts two rays α and β from x at distance exp(−length(α ∩ β)), where α ∩ β is their common initial segment. For a free group F<sub>n</sub> with a free basis, the rays from the identity in the Cayley tree are the infinite reduced words in the basis.
+
+**Problem.** For n ≥ 2, the Gromov boundary of the free group F<sub>n</sub> is homeomorphic to the Cantor set.
+
+**How the definition helps.** With the visual metric, two infinite reduced words are close exactly when they share a long prefix, so the boundary is the space of infinite reduced words with the product topology (our own). That space is compact and totally disconnected, and it has no isolated points, because after any prefix the next letter has 2n − 1 ≥ 3 choices (our own). Brouwer's characterisation of the Cantor set does the remaining work, and the quasi-isometry invariance of the boundary makes the result independent of the basis (our own).
+
+**Wikipedia:** [Hyperbolic metric space](https://en.wikipedia.org/wiki/Hyperbolic_metric_space), [Gromov boundary](https://en.wikipedia.org/wiki/Gromov_boundary). It says: “When X = T is a simplicial regular tree the boundary is just the space of ends, which is a Cantor set.”
+
+**Sources:**
+
+- [É. Ghys and P. de la Harpe (eds.), Sur les groupes hyperboliques d'après Mikhael Gromov, Progress in Mathematics 83, Birkhäuser (1990)](https://doi.org/10.1007/978-1-4684-9167-8)
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+
+### Ball boundaries are spheres, so an isoperimetric inequality forces volume growth
+
+**Remember:** If every set has a large boundary, each ball must gain a large new shell.
+
+*True by definition.* MSC 20F69 (Asymptotic properties of groups), 51F30. arXiv math.GR, math.MG. Level 3: graduate.
+
+**Definition.** A graph satisfies a d-dimensional isoperimetric inequality if, for some constant C &gt; 0, every finite nonempty set D of vertices has a boundary with at least C·\|D\|<sup>(d−1)/d</sup> elements. The boundary of D is the set of vertices outside D that are joined to D by an edge. The isoperimetric dimension of the graph is the supremum of such d.
+
+**Problem.** In an infinite connected graph of bounded degree that satisfies a d-dimensional isoperimetric inequality, every ball has \|B(x, r)\| ≥ c·r<sup>d</sup>, with a constant c &gt; 0 that does not depend on x or r. The converse fails for general graphs, but a finitely generated group with polynomial growth of order d has a Cayley graph of isoperimetric dimension d (Coulhon–Saloff-Coste).
+
+**How the definition helps.** The boundary of the ball B(x, r) is exactly the sphere of radius r + 1, so the inequality for balls reads \|B(x, r+1)\| − \|B(x, r)\| ≥ C·\|B(x, r)\|<sup>(d−1)/d</sup> (our own). Summing this over r, the discrete form of integrating a differential inequality, gives \|B(x, r)\|<sup>1/d</sup> ≥ c<sub>1</sub>·r for a constant c<sub>1</sub> &gt; 0. The converse fails for the graph ℤ with a complete binary tree of height \|n\| attached at each n: it has exponential growth, but a segment of ℤ together with its trees has only two boundary vertices (our own). The work for groups went into the theorem of Coulhon and Saloff-Coste.
+
+**Wikipedia:** [Isoperimetric dimension](https://en.wikipedia.org/wiki/Isoperimetric_dimension). It says: “A simple integration over r (or sum in the case of graphs) shows that a d-dimensional isoperimetric inequality implies a d-dimensional volume growth”
+
+**Sources:**
+
+- [T. Coulhon and L. Saloff-Coste, Isopérimétrie pour les groupes et les variétés, Revista Matemática Iberoamericana 9 (1993) 293–314](https://doi.org/10.4171/RMI/138)
 
 ### Comparing growth functions up to rescaling makes group growth independent of generators
 
@@ -3211,6 +4314,42 @@
 
 - [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8 (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
 - [M. Dehn, Über unendliche diskontinuierliche Gruppen, Mathematische Annalen 71 (1911) 116–144](https://doi.org/10.1007/BF01456932)
+
+### Growth up to rescaling lets a manifold's volume growth pass to its fundamental group
+
+**Remember:** Count group elements by measuring balls in the universal cover.
+
+*True by definition.* MSC 20F69 (Asymptotic properties of groups), 53C20. arXiv math.GR, math.DG. Level 3: graduate.
+
+**Definition.** The growth function of a finitely generated group counts the elements of word length at most n. Two nondecreasing functions a and b are equivalent if a(n/C) ≤ b(n) ≤ a(Cn) for some constant C ≥ 1 and all n ≥ 1. The growth rate of the group is the equivalence class of its growth function, so it ignores any rescaling of the radius.
+
+**Problem.** Milnor (1968): the fundamental group of a closed Riemannian manifold with negative sectional curvature has exponential growth. That is, its growth function is at least a<sup>n</sup> for some a &gt; 1.
+
+**How the definition helps.** Exponential growth survives a rescaling of the radius, so it is enough to compare the group with the universal cover M̃ up to such a rescaling (our own). By the Švarc–Milnor lemma the orbit map from π<sub>1</sub>(M) to M̃ is a quasi-isometry, so a ball of radius r in M̃ is covered by the translates of one compact set under the group elements of word length at most Cr + C, and its volume is at most a constant times the growth function at Cr + C (our own). The manifold is compact, so its curvature is at most −k<sup>2</sup> &lt; 0, and comparison with hyperbolic space makes the volume of balls in M̃ grow exponentially in r (our own). The work went into the Švarc–Milnor lemma and the volume comparison theorem.
+
+**Wikipedia:** [Growth rate (group theory)](https://en.wikipedia.org/wiki/Growth_rate_%28group_theory%29), [Švarc–Milnor lemma](https://en.wikipedia.org/wiki/%C5%A0varc%E2%80%93Milnor_lemma). It says: “John Milnor proved this using the fact that the word metric on π<sub>1</sub>(M) is quasi-isometric to the universal cover of M.”
+
+**Sources:**
+
+- [J. Milnor, A note on curvature and fundamental group, Journal of Differential Geometry 2 (1968) 1–7](https://doi.org/10.4310/jdg/1214501132)
+
+### The covering definition makes asymptotic dimension drop to subgroups, so Thompson's group F has infinite asymptotic dimension
+
+**Remember:** Restrict the cover, and the overlap count can only go down.
+
+*True by definition.* MSC 20F69 (Asymptotic properties of groups), 51F30, 54F45. arXiv math.GR, math.MG. Level 3: graduate.
+
+**Definition.** A metric space has asymptotic dimension at most n if, for every R &gt; 0, it has a cover by sets of uniformly bounded diameter such that every ball of radius R meets at most n + 1 of them. The asymptotic dimension asdim of a finitely generated group is that of the group with a word metric.
+
+**Problem.** If H is a finitely generated subgroup of a finitely generated group G, then asdim H ≤ asdim G. So Thompson's group F has infinite asymptotic dimension, because it contains ℤ<sup>n</sup> for every n and asdim ℤ<sup>n</sup> = n.
+
+**How the definition helps.** A cover of G restricts to a cover of H, and the number of sets that meet a ball can only go down. A ball of radius R in H lies in a ball of radius CR in G, where C bounds the G-length of the generators of H, so it meets at most n + 1 sets of a cover of G chosen for the radius CR (our own). A set of bounded G-diameter meets H in a set of bounded H-diameter, because only finitely many elements of H have G-length below a given bound (our own). The work went into the lower bound asdim ℤ<sup>n</sup> ≥ n, which uses the covering dimension of ℝ<sup>n</sup> (our own).
+
+**Wikipedia:** [Asymptotic dimension](https://en.wikipedia.org/wiki/Asymptotic_dimension). It says: “For Thompson's group F we have asdim(F) = ∞ since F contains subgroups isomorphic to ℤ<sup>n</sup> for arbitrarily large n.”
+
+**Sources:**
+
+- [G. Bell and A. Dranishnikov, Asymptotic dimension, Topology and its Applications 155 (2008) 1265–1296](https://doi.org/10.1016/j.topol.2008.02.011)
 
 ### Defining Borel subgroups by complete quotients makes conjugacy short
 
@@ -3336,6 +4475,60 @@
 
 - [André Weil, Adeles and Algebraic Groups (1982)](https://doi.org/10.1007/978-1-4684-9156-2)
 
+### Congruence subgroups are kernels, so Minkowski's lemma gives linear groups torsion-free subgroups of finite index
+
+**Remember:** A finite subgroup that injects mod n cannot touch the kernel of reduction mod n.
+
+*True by definition.* MSC 20H05 (Unimodular groups, congruence subgroups (group-theoretic aspects)), 20G30, 20E26. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The principal congruence subgroup Γ(n) of SL<sub>m</sub>(ℤ) is the kernel of reduction modulo n, the map SL<sub>m</sub>(ℤ) → SL<sub>m</sub>(ℤ/nℤ). More generally, in a subgroup of GL<sub>m</sub>(A), for a finitely generated integral domain A, a congruence subgroup is the kernel of reduction modulo an ideal of A with finite quotient ring.
+
+**Problem.** Every finitely generated subgroup of GL<sub>m</sub>(K), for a field K of characteristic 0, has a torsion-free normal subgroup of finite index (Selberg's lemma). In SL<sub>m</sub>(ℤ), the congruence subgroup Γ(n) is such a subgroup for every n ≥ 3.
+
+**How the definition helps.** A congruence subgroup is the kernel of a map to a finite group, so it is normal of finite index by definition, and only torsion-freeness is left to prove. For SL<sub>m</sub>(ℤ) this is Minkowski's lemma: a matrix of finite order that is congruent to the identity modulo n ≥ 3 is the identity. For a general finitely generated group, the entries lie in a finitely generated domain A, and the work goes into showing that the kernel of reduction modulo a maximal ideal of A has only torsion of order a power of the residue characteristic p. The intersection of two such kernels for different primes p is then torsion-free (our own summary).
+
+**Wikipedia:** [Linear group](https://en.wikipedia.org/wiki/Linear_group), [Congruence subgroup](https://en.wikipedia.org/wiki/Congruence_subgroup). It says: “Selberg's lemma: any finitely generated linear group contains a torsion-free subgroup of finite index.”
+
+**Sources:**
+
+- [M. S. Raghunathan, Discrete Subgroups of Lie Groups (1972)](https://doi.org/10.1007/978-3-642-86426-1)
+
+### Requiring an invariant disk makes a discrete Möbius group act discontinuously, which the Picard group fails
+
+**Remember:** The disk supplies the hyperbolic metric that turns discreteness into discontinuity.
+
+*Rules out counterexamples.* MSC 20H10 (Fuchsian groups and their generalizations (group-theoretic aspects)), 30F35, 30F40. arXiv math.CV, math.GT. Level 3: graduate.
+
+**Definition.** A Fuchsian group is a discrete group Γ of Möbius maps, that is, a discrete subgroup of PSL(2, ℂ), that maps some open round disk Δ in the Riemann sphere onto itself. The unit disk and the upper half-plane are the usual choices.
+
+**Problem.** For a group of Möbius maps that preserves an open round disk Δ, being discrete is equivalent to acting properly discontinuously on Δ: each compact subset of Δ meets only finitely many of its translates. Without an invariant disk this fails: the Picard group PSL(2, ℤ\[i\]) is discrete, but it acts properly discontinuously on no nonempty open subset of the sphere.
+
+**How the definition helps.** The invariant disk Δ carries the hyperbolic metric, and Γ acts on it by isometries. For a group of isometries of a metric space whose closed balls are compact, discreteness is the same as proper discontinuity (our own), and this general theorem is where the work went. The Riemann sphere has no metric that all Möbius maps preserve, and the Picard group shows the gap: it has finite covolume in PSL(2, ℂ), so its limit set, where orbits accumulate, is the whole sphere, and no open subset is left for a properly discontinuous action (our own).
+
+**Wikipedia:** [Fuchsian group](https://en.wikipedia.org/wiki/Fuchsian_group). It says: “the so-called Picard group PSL(2, Z\[i\]) is discrete but does not preserve any disk in the Riemann sphere.”
+
+**Sources:**
+
+- [Alan F. Beardon, The Geometry of Discrete Groups (1983)](https://doi.org/10.1007/978-1-4612-1146-4)
+
+### Requiring isometries in Bieberbach's theorem excludes the Heisenberg group
+
+**Remember:** Isometries keep the rotation parts in a compact group; affine maps let the Heisenberg group in.
+
+*Rules out counterexamples.* MSC 20H15 (Other geometric groups, including crystallographic groups), 20F65. arXiv math.GR, math.MG. Level 3: graduate.
+
+**Definition.** A crystallographic group of ℝ<sup>n</sup>, also called a space group, is a discrete group of isometries of Euclidean space ℝ<sup>n</sup> with compact quotient. The definition asks for isometries, not for general affine maps.
+
+**Problem.** In every crystallographic group of ℝ<sup>n</sup>, the translations form a normal subgroup of finite index that is free abelian of rank n. This is Bieberbach's first theorem.
+
+**How the definition helps.** Isometries have their linear parts in the compact group O(n), and Bieberbach's proof needs this: it uses commutators to show that elements whose linear part is close enough to the identity are translations, and compactness then gives finite index (our own). For affine maps the theorem fails: the integer Heisenberg group acts on the real Heisenberg group, identified with ℝ<sup>3</sup>, by affine maps, discretely and with compact quotient, but it has no subgroup isomorphic to ℤ<sup>3</sup>. The work went into the commutator estimates of Bieberbach's proof.
+
+**Wikipedia:** [Space group](https://en.wikipedia.org/wiki/Space_group). It says: “It is essential in Bieberbach's theorems to assume that the group acts as isometries; the theorems do not generalize to discrete cocompact groups of affine transformations of Euclidean space.”
+
+**Sources:**
+
+- [L. Bieberbach, Über die Bewegungsgruppen der Euklidischen Räume, Mathematische Annalen 70 (1911), 297–336](https://doi.org/10.1007/BF01564500)
+
 ### Finitely generated linear groups are residually finite
 
 **Remember:** Finite matrix generators let finite quotients detect nonidentity elements.
@@ -3351,6 +4544,24 @@
 **Paper or page:** [Residual finiteness and discrete subgroups of Lie groups](https://arxiv.org/abs/2407.07680v2). It says: “Let $\\Gamma$ be a finitely generated subgroup of $\\operatorname{GL}<sub>N</sub>(\\mathbb{C})$ for some $N \\ge 1$. Then $\\Gamma$ is residually finite.”
 
 **Sources:** none listed.
+
+### Cellular chains of the universal cover make every group of type F<sub>n</sub> of type FP<sub>n</sub>
+
+**Remember:** Count the cells of a classifying space and you have the ranks of a free resolution.
+
+*True by definition.* MSC 20J05 (Homological methods in group theory), 57M07, 55P20. arXiv math.GR, math.AT. Level 3: graduate.
+
+**Definition.** A group G is of type F<sub>n</sub> if some classifying space K(G,1), a connected CW complex with fundamental group G and contractible universal cover, has finitely many cells of dimension at most n. It is of type FP<sub>n</sub> if the trivial ℤG-module ℤ has a projective resolution whose terms in degrees 0 to n are finitely generated.
+
+**Problem.** Every group of type F<sub>n</sub> is of type FP<sub>n</sub>. In particular every finitely presented group is of type FP<sub>2</sub>.
+
+**How the definition helps.** The cellular chain complex of the universal cover of a K(G,1) is a resolution of ℤ by free ℤG-modules with one basis element for each cell of the K(G,1): it is exact because the universal cover is contractible, and free because G permutes the cells of the cover freely (our own). So finitely many cells up to dimension n give finitely generated free modules up to degree n. The work goes into showing that a finitely presented group is of type F<sub>2</sub>: attach cells of dimension 3 and higher to the 2-complex of a finite presentation until its universal cover is contractible (our own). The converse fails, because Bestvina and Brady found groups of type FP<sub>2</sub> that are not finitely presented.
+
+**Wikipedia:** [Finiteness properties of groups](https://en.wikipedia.org/wiki/Finiteness_properties_of_groups). It says: “Either of the conditions F<sub>n</sub> or FH<sub>n</sub> imply FP<sub>n</sub> and FL<sub>n</sub> (over any commutative ring).”
+
+**Sources:**
+
+- [Kenneth S. Brown, Cohomology of Groups, Graduate Texts in Mathematics 87, Springer, 1982](https://doi.org/10.1007/978-1-4684-9327-6)
 
 ### Cohomological dimension at most one means every abelian-kernel extension splits
 
@@ -3370,6 +4581,42 @@
 
 - [Richard G. Swan, Groups of cohomological dimension one, Journal of Algebra 12 (1969) 585–610](https://doi.org/10.1016/0021-8693(69)90030-1)
 - [John R. Stallings, On torsion-free groups with infinitely many ends, Annals of Mathematics 88 (1968) 312–334](https://doi.org/10.2307/1970577)
+
+### Defining a group's Euler characteristic by a finite free resolution makes it multiply by the index
+
+**Remember:** Restrict the resolution and every rank is multiplied by the index.
+
+*True by definition. Confidence: medium.* MSC 20J05 (Homological methods in group theory), 20J06, 57M10. arXiv math.GR, math.AT. Level 3: graduate.
+
+**Definition.** A group G is of type FL if the trivial ℤG-module ℤ has a finite resolution by finitely generated free modules F<sub>i</sub> ≅ (ℤG)<sup>r<sub>i</sub></sup>. Its Euler characteristic is the alternating sum of the ranks, χ(G) = Σ (−1)<sup>i</sup> r<sub>i</sub>.
+
+**Problem.** If G is of type FL and H is a subgroup of finite index k, then H is of type FL and χ(H) = k · χ(G). So a group of type FL with χ(G) ≠ 0 is not isomorphic to any of its proper subgroups of finite index.
+
+**How the definition helps.** As a ℤH-module, ℤG is free of rank k, so the same resolution is a finite free resolution over ℤH with ranks k · r<sub>i</sub> (our own). The work goes into showing that χ(G) does not depend on the resolution: tensoring with ℚ over ℤG shows that it is the alternating sum of the dimensions of the groups H<sub>i</sub>(G; ℚ) (our own). For a group with a finite K(G,1), this is the covering-space rule χ(M̃) = k · χ(M) seen through the cellular chains.
+
+**Wikipedia:** [Finiteness properties of groups](https://en.wikipedia.org/wiki/Finiteness_properties_of_groups), [Euler characteristic](https://en.wikipedia.org/wiki/Euler_characteristic). It says: “The same statement with projective modules replaced by free modules defines the classes FL<sub>n</sub> for n ≥ 1, FL<sub>∞</sub> and FL.”
+
+**Sources:**
+
+- [Kenneth S. Brown, Cohomology of Groups, Graduate Texts in Mathematics 87, Springer, 1982](https://doi.org/10.1007/978-1-4684-9327-6)
+
+### Defining cohomological dimension by resolution length bounds it on direct products
+
+**Remember:** Tensor two short resolutions and the lengths add.
+
+*True by definition.* MSC 20J05 (Homological methods in group theory), 20J06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The cohomological dimension cd(G) of a group G is the least length of a projective resolution of the trivial ℤG-module ℤ, or infinity if there is no finite one. Equivalently, it is the largest degree in which some cohomology group H<sup>k</sup>(G; M) is nonzero.
+
+**Problem.** For any two groups G and H, cd(G × H) ≤ cd(G) + cd(H). For example the product of two free groups of rank 2 has cohomological dimension 2, and ℤ<sup>n</sup> has cohomological dimension n.
+
+**How the definition helps.** If P is a projective resolution of length m over ℤG and Q one of length n over ℤH, then the tensor product P ⊗ Q over ℤ is a projective resolution of ℤ over ℤ\[G × H\] = ℤG ⊗ ℤH of length m + n (our own). Exactness is the Künneth theorem, since all the terms are free abelian groups (our own). The work goes into the equivalence with the definition by vanishing cohomology, which is the definition used for lower bounds; for ℤ<sup>n</sup> the lower bound comes from the n-torus, a closed aspherical n-manifold.
+
+**Wikipedia:** [Cohomological dimension](https://en.wikipedia.org/wiki/Cohomological_dimension). It says: “The group G has cohomological dimension less than or equal to n, denoted cd<sub>R</sub>(G) ≤ n, if the trivial RG-module R has a projective resolution of length n”
+
+**Sources:**
+
+- [Kenneth S. Brown, Cohomology of Groups, Graduate Texts in Mathematics 87, Springer, 1982](https://doi.org/10.1007/978-1-4684-9327-6)
 
 ### Defining H₂ as a derived functor makes Hopf's quotient independent of presentation
 
@@ -3407,6 +4654,25 @@
 **Sources:**
 
 - [Roger C. Lyndon, Cohomology theory of groups with a single defining relation, Annals of Mathematics 52 (1950) 650–665](https://doi.org/10.2307/1969440)
+
+### Finitely generated resolutions make the low homology of a group of type FP<sub>n</sub> finitely generated
+
+**Remember:** Finitely many generators in the resolution leave finitely many generators in homology.
+
+*True by definition.* MSC 20J05 (Homological methods in group theory), 20J06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A group G is of type FP<sub>n</sub> if the trivial ℤG-module ℤ has a projective resolution P whose terms P<sub>0</sub>, …, P<sub>n</sub> are finitely generated ℤG-modules.
+
+**Problem.** If G is of type FP<sub>n</sub>, then the homology groups H<sub>i</sub>(G; ℤ) and the cohomology groups H<sup>i</sup>(G; ℤ) are finitely generated abelian groups for 0 ≤ i ≤ n. So a group with H<sub>3</sub>(G; ℤ) not finitely generated is not of type FP<sub>3</sub>.
+
+**How the definition helps.** Compute with the resolution P: for i ≤ n the groups P<sub>i</sub> ⊗ ℤ and Hom(P<sub>i</sub>, ℤ) over ℤG are finitely generated abelian groups, and the homology and cohomology in degree i are quotients of subgroups of them (our own). No condition on P<sub>n+1</sub> is needed. The work goes into showing that a given group has such a resolution, or into computing its homology to show that it has none. Stallings's group, the kernel of the map F<sub>2</sub> × F<sub>2</sub> × F<sub>2</sub> → ℤ that sends each free generator to 1, is finitely presented but has H<sub>3</sub> not finitely generated, so it is not of type FP<sub>3</sub> (our own).
+
+**Wikipedia:** [Finiteness properties of groups](https://en.wikipedia.org/wiki/Finiteness_properties_of_groups). It says: “If a group is of type FP<sub>n</sub> then its cohomology groups H<sup>i</sup>(Γ) are finitely generated for 0 ≤ i ≤ n.”
+
+**Sources:**
+
+- [Kenneth S. Brown, Cohomology of Groups, Graduate Texts in Mathematics 87, Springer, 1982](https://doi.org/10.1007/978-1-4684-9327-6)
+- [J. Stallings, A finitely presented group whose 3-dimensional integral homology is not finitely generated, American Journal of Mathematics 85 (1963), 541 onward](https://doi.org/10.2307/2373106)
 
 ### A free group's augmentation ideal is free, so higher cohomology vanishes
 
@@ -3586,6 +4852,24 @@
 
 - [Alexander Grothendieck, Sur quelques points d'algèbre homologique (I), Tôhoku Math. J. 9 (1957) 119–221](https://doi.org/10.2748/tmj/1178244839)
 - [Kenneth S. Brown, Cohomology of Groups, Graduate Texts in Mathematics 87, Springer (1982)](https://doi.org/10.1007/978-1-4684-9327-6)
+
+### Homogeneity makes every quasimorphism on an abelian group a homomorphism
+
+**Remember:** Scale the defect by n and it must vanish.
+
+*True by definition.* MSC 20J06 (Cohomology of groups), 20F65. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A quasimorphism on a group G is a function f: G → ℝ whose defect D = sup \|f(gh) − f(g) − f(h)\| is finite. It is homogeneous if f(g<sup>n</sup>) = n·f(g) for all g in G and all integers n.
+
+**Problem.** On an abelian group every homogeneous quasimorphism is a homomorphism. Hence every quasimorphism on an abelian group is a homomorphism plus a bounded function.
+
+**How the definition helps.** In an abelian group (gh)<sup>n</sup> = g<sup>n</sup> h<sup>n</sup>, so homogeneity gives n·\|f(gh) − f(g) − f(h)\| = \|f(g<sup>n</sup> h<sup>n</sup>) − f(g<sup>n</sup>) − f(h<sup>n</sup>)\|, which is at most the defect D for every n (our own). Letting n grow forces f(gh) = f(g) + f(h). The second statement follows because every quasimorphism f lies at bounded distance from a homogeneous one, the limit of f(g<sup>n</sup>)/n, and the work went into the existence of this limit.
+
+**Wikipedia:** [Quasimorphism](https://en.wikipedia.org/wiki/Quasimorphism). It says: “If G is abelian, then f is a group homomorphism.”
+
+**Sources:**
+
+- [R. Frigerio, Bounded Cohomology of Discrete Groups, Mathematical Surveys and Monographs 227, AMS, 2017](https://doi.org/10.1090/surv/227)
 
 ### Tate cohomology joins homology and cohomology so reciprocity is one isomorphism
 
@@ -3932,6 +5216,43 @@
 - [Dave Benson, Jon F. Carlson and Jeremy Rickard, Thick subcategories of the stable module category, Fund. Math. 153 (1997) 59–80](https://doi.org/10.4064/fm-153-1-59-80)
 - [Paul Balmer, The spectrum of prime ideals in tensor triangulated categories, J. Reine Angew. Math. 588 (2005) 149–168](https://doi.org/10.1515/crll.2005.2005.588.149)
 
+### Measuring rank by Euler characteristic makes Hanna Neumann's bound a count over vertices
+
+**Remember:** Each vertex of the product graph pays at most the product of what its two factors pay.
+
+*True by definition. Confidence: medium.* MSC 20E05 (Free nonabelian groups), 20E07, 05C25. arXiv math.GR. Level 4: research.
+
+**Definition.** The core graph Γ<sub>H</sub> of a nontrivial finitely generated subgroup H of a free group is its Stallings graph with the hanging trees removed, so every vertex has degree at least 2. The reduced rank of H is rank(H) − 1, and it equals minus the Euler characteristic of Γ<sub>H</sub>, which is the sum over the vertices v of (deg v − 2)/2.
+
+**Problem.** (Hanna Neumann, 1957) If H and K are nontrivial finitely generated subgroups of a free group, then rank(H ∩ K) − 1 ≤ 2(rank(H) − 1)(rank(K) − 1).
+
+**How the definition helps.** Reduced rank is a sum over vertices, so the bound can be checked one vertex at a time. In the product of Γ<sub>H</sub> and Γ<sub>K</sub>, a vertex (u, v) has degree at most min(deg u, deg v), and min(a, b) − 2 ≤ (a − 2)(b − 2) for integers a, b ≥ 2, so the sum of (deg − 2)/2 over the vertices of degree at least 2 is at most 2(rank(H) − 1)(rank(K) − 1) (our own). The core graph of H ∩ K is a part of this product, and its vertices are among these, which gives the bound (our own). The work moves into identifying that part of the product with H ∩ K; removing the factor 2 needed the 2011 proofs of Friedman and of Mineyev.
+
+**Wikipedia:** [Hanna Neumann conjecture](https://en.wikipedia.org/wiki/Hanna_Neumann_conjecture). It says: “As most other approaches to the Hanna Neumann conjecture, Tardos used the technique of Stallings subgroup graphs”
+
+**Sources:**
+
+- [H. Neumann, On the intersection of finitely generated free groups. Addendum, Publicationes Mathematicae Debrecen 5 (1957), 128](https://doi.org/10.5486/PMD.1957.5.1-2.14)
+- [J. R. Stallings, Topology of finite graphs, Inventiones Mathematicae 71 (1983), 551–565](https://doi.org/10.1007/BF02095993)
+
+### Uniform trees have uniform lattices by deck transformations
+
+**Remember:** A finite graph below gives a cocompact lattice above.
+
+*True by definition.* MSC 20E08 (Groups acting on trees), 22D05. arXiv math.GR. Level 4: research.
+
+**Definition.** A uniform tree is a locally finite tree that is the universal cover of a finite graph. A uniform lattice in the locally compact group Aut(X) of automorphisms of a tree X is a discrete subgroup with a finite quotient graph.
+
+**Problem.** For a locally finite tree X, the group Aut(X) contains a uniform lattice exactly when X is a uniform tree. Both conditions hold exactly when Aut(X) is unimodular, which means that its left Haar measure is also right invariant, and has finitely many orbits on X (Bass–Kulkarni).
+
+**How the definition helps.** If X is the universal cover of a finite graph Y, the deck group π<sub>1</sub>(Y) acts freely on X with quotient Y, so it is discrete with a finite quotient: a uniform lattice by definition (our own). Conversely, a uniform lattice has a free subgroup of finite index that acts freely, and X is the universal cover of the finite quotient graph of that subgroup (our own). A group with a lattice is unimodular, so that condition also follows. The work goes into the converse of Bass and Kulkarni, which builds a uniform lattice from a unimodular group with a finite quotient.
+
+**Wikipedia:** [Uniform tree](https://en.wikipedia.org/wiki/Uniform_tree), [Lattice (discrete subgroup)](https://en.wikipedia.org/wiki/Lattice_%28discrete_subgroup%29). It says: “a uniform tree is a locally finite tree which is the universal cover of a finite graph.”
+
+**Sources:**
+
+- [H. Bass and R. Kulkarni, Uniform tree lattices, Journal of the American Mathematical Society 3 (1990), 843–902](https://doi.org/10.1090/S0894-0347-1990-1065928-2)
+
 ### Strong completeness forces continuity
 
 **Remember:** Strong completeness makes every finite-index subgroup open.
@@ -3952,6 +5273,62 @@
 
 - [N. Nikolov and D. Segal, On finitely generated profinite groups, I, 2007](https://doi.org/10.4007/annals.2007.165.171)
 
+### Fully residually free groups inherit commutative transitivity from free groups
+
+**Remember:** To test a law on finitely many elements, map them faithfully into a free group.
+
+*Rules out counterexamples.* MSC 20E26 (Residual properties and generalizations; residually finite groups), 20E05, 20F65. arXiv math.GR. Level 4: research.
+
+**Definition.** A finitely generated group G is fully residually free if for every finite subset B of G there is a homomorphism from G to a free group that is injective on B. It is residually free if this holds for every subset B with two elements. The fully residually free groups are exactly the limit groups.
+
+**Problem.** Every fully residually free group is commutative-transitive: if b ≠ 1 commutes with a and with c, then a commutes with c. Residually free groups can fail this: in F<sub>2</sub> × ℤ the generator of ℤ commutes with two elements of F<sub>2</sub> that do not commute, so F<sub>2</sub> × ℤ is residually free but not fully residually free.
+
+**How the definition helps.** The word 'fully' is what the proof needs, because the law involves several elements at once. Take a homomorphism f to a free group that is injective on {1, b, aca<sup>-1</sup>c<sup>-1</sup>}; then f(b) ≠ 1 commutes with f(a) and f(c), and the centralizer of a nontrivial element of a free group is cyclic, so f(a) and f(c) commute and therefore a and c commute (our own). The same argument carries every universal sentence that holds in all free groups to G (our own). The work moves into the facts about free groups, and into the theorem that these groups are exactly the limit groups.
+
+**Wikipedia:** [Limit group](https://en.wikipedia.org/wiki/Limit_group). It says: “Limit groups are commutative-transitive and satisfy the CSA property”
+
+**Sources:**
+
+- [B. Baumslag, Residually free groups, Proceedings of the London Mathematical Society 17 (1967), 402–418](https://doi.org/10.1112/plms/s3-17.3.402)
+- [V. N. Remeslennikov, ∃-free groups, Siberian Mathematical Journal 30 (1989), 998–1001](https://doi.org/10.1007/bf00970922)
+
+### The fully residually free definition makes finitely generated subgroups of limit groups limit groups
+
+**Remember:** A map that separates points of a group still separates points of a subgroup.
+
+*True by definition.* MSC 20E26 (Residual properties and generalizations; residually finite groups), 20F65, 20E05. arXiv math.GR. Level 4: research.
+
+**Definition.** A limit group is a finitely generated group F<sub>n</sub>/N in which N is a limit of kernels N<sub>i</sub> of homomorphisms from F<sub>n</sub> onto a fixed free group; this means that each element of F<sub>n</sub> lies in N exactly when it lies in N<sub>i</sub> for all large i. Equivalently, it is a finitely generated group G that is fully residually free: for every finite subset B of G, some homomorphism from G to a free group is injective on B.
+
+**Problem.** Every finitely generated subgroup of a limit group is a limit group.
+
+**How the definition helps.** With the fully residually free definition the proof is a restriction: a homomorphism from G that is injective on a finite subset B of a subgroup H is still injective on B when restricted to H. With the definition by limits, one must choose generators of H, build new approximating maps and use that subgroups of free groups are free. The work moves into the equivalence of the two definitions, whose harder direction, from limits to fully residually free, is in the work of Sela and of Champetier and Guirardel.
+
+**Wikipedia:** [Limit group](https://en.wikipedia.org/wiki/Limit_group). It says: “Any finitely generated subgroup of a limit group is itself a limit group”
+
+**Sources:**
+
+- [C. Champetier and V. Guirardel, Limit groups as limits of free groups, Israel Journal of Mathematics 146 (2005), 1–75](https://doi.org/10.1007/BF02773526)
+- [Z. Sela, Diophantine geometry over groups I: Makanin–Razborov diagrams, Publications Mathématiques de l'IHÉS 93 (2001), 31–105](https://doi.org/10.1007/s10240-001-8188-y)
+
+### No cancellation in iterates makes train track lengths grow by powers of the transition matrix
+
+**Remember:** If nothing cancels, lengths of iterates are matrix powers.
+
+*True by definition.* MSC 20E36 (Automorphisms of infinite groups), 20F65, 37E25. arXiv math.GR, math.DS. Level 4: research.
+
+**Definition.** A train track map is a map f from a finite graph Γ to itself that sends vertices to vertices and edges to edge paths, such that for every edge e and every n ≥ 1 the path f<sup>n</sup>(e) has no backtracking (no subpath h h<sup>-1</sup>). Its transition matrix M has entry m<sub>ij</sub> equal to the number of times f(e<sub>j</sub>) crosses e<sub>i</sub>.
+
+**Problem.** For a train track map f with transition matrix M, the reduced edge path f<sup>n</sup>(e<sub>j</sub>) has exactly as many edges as the j-th column sum of M<sup>n</sup>. So when M is irreducible, these lengths grow like λ<sup>n</sup>, where λ is the Perron–Frobenius eigenvalue of M.
+
+**How the definition helps.** Because f<sup>n</sup>(e) has no backtracking, it is already reduced, and f<sup>n</sup>(e) = f<sup>n−1</sup>(f(e)) is the concatenation of the paths f<sup>n−1</sup> of the edges of f(e), so the edge counts multiply as matrices (our own). For a general topological representative, cancellation between consecutive images breaks this count (our own). The work moves into the Bestvina–Handel theorem that every irreducible outer automorphism of F<sub>k</sub> has a train track representative, which makes λ the growth rate of the automorphism.
+
+**Wikipedia:** [Train track map](https://en.wikipedia.org/wiki/Train_track_map). It says: “Train tracks are particularly useful since they allow to understand long-term growth (in terms of length) and cancellation behavior for large iterates of an automorphism”
+
+**Sources:**
+
+- [M. Bestvina and M. Handel, Train tracks and automorphisms of free groups, Annals of Mathematics 135 (1992), 1–51](https://doi.org/10.2307/2946562)
+
 ### Relators without powers give local indicability
 
 **Remember:** Forbid relators of the form uᵏ, and subgroups map onto ℤ.
@@ -3970,6 +5347,24 @@
 
 - [James Howie, On locally indicable groups (1982).](https://doi.org/10.1007/bf01214717)
 
+### Small cancellation condition C(4)–T(4) with single-letter pieces is Gromov's link condition
+
+**Remember:** No triangles in the links, and corners of at least a right angle, add up to 2π.
+
+*True by definition. Confidence: medium.* MSC 20F06 (Cancellation theory of groups; application of van Kampen diagrams), 20F67, 57M07. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** Take a presentation with cyclically reduced relators and close the relators under cyclic shifts and inverses. A piece is a word that starts two different relators. The condition C(4) says that no relator is a product of fewer than 4 pieces, and T(4) says that three relator cells never fit together around a vertex: for relators r<sub>1</sub>, r<sub>2</sub>, r<sub>3</sub> with no r<sub>i+1</sub> equal to the inverse of r<sub>i</sub>, one of the products r<sub>1r</sub><sub>2</sub>, r<sub>2r</sub><sub>3</sub>, r<sub>3r</sub><sub>1</sub> has no cancellation.
+
+**Problem.** Let a finite presentation satisfy C(4)–T(4), with every piece of length one, every relator of length at least 4, and no relator a proper power or a cyclic shift of another relator or of its inverse. Then the universal cover of its presentation complex (one vertex, a loop for each generator and a polygon for each relator), with each polygon regular and Euclidean, is a CAT(0) space: its triangles are no fatter than Euclidean ones.
+
+**How the definition helps.** The conditions translate into Gromov's link condition: in the link of the vertex, the graph whose edges are the corners of the polygons, every cycle must have total angle at least 2π. A cycle of 1 or 2 edges would need a relator that is not reduced, a piece of length two or a repeated relator; a cycle of 3 edges is exactly what T(4) forbids; and every corner of a regular polygon with at least 4 sides has angle at least π/2, so every cycle has angle at least 2π (our own). The work moves into Gromov's link condition and the Cartan–Hadamard theorem, which turn this local check into the global CAT(0) property. When every relator has length 4 the cells are squares, which is the case the page states.
+
+**Wikipedia:** [Small cancellation theory](https://en.wikipedia.org/wiki/Small_cancellation_theory). It says: “for such a presentation the universal cover of the presentation complex is a CAT(0) square complex.”
+
+**Sources:**
+
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8 (1987).](https://doi.org/10.1007/978-1-4613-9586-7_3)
+
 ### Polyhedral descriptions of rational sets give rational growth in virtually abelian groups
 
 **Remember:** Turn regular words into lattice points before counting by word length.
@@ -3987,6 +5382,24 @@
 **Sources:**
 
 - [Laura Ciobanu, Alex Evetts, Rational sets in virtually abelian groups: languages and growth, arXiv:2205.05621v2 (2023)](https://arxiv.org/abs/2205.05621v2)
+
+### Treating the word problem as a language lets Muller and Schupp characterize virtually free groups
+
+**Remember:** One stack can check identities exactly in groups that are free up to finite index.
+
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 68Q45, 20E08. arXiv math.GR, cs.FL. Level 4: research.
+
+**Definition.** The word problem of a group G with finite generating set X is the formal language W(G, X) of words in X and X<sup>-1</sup> that equal the identity. A language is context-free when a pushdown automaton (a finite automaton with one stack) recognizes it.
+
+**Problem.** Muller–Schupp theorem: a finitely generated group has context-free word problem if and only if it has a free subgroup of finite index. The property does not depend on the finite generating set.
+
+**How the definition helps.** The statement compares a group-theoretic class with a class of languages, so it needs the word problem as a language before it can be written. For a free group a stack does the free cancellation, and a finite-index free subgroup adds only finite bookkeeping (our own). The work moves into the converse: the grammar gives a bound on triangulations of loops in the Cayley graph, then Stallings' theorem on ends and Dunwoody's accessibility give a splitting into finite groups.
+
+**Wikipedia:** [Muller–Schupp theorem](https://en.wikipedia.org/wiki/Muller%E2%80%93Schupp_theorem). It says: “states that a finitely generated group G has context-free word problem if and only if G is virtually free.”
+
+**Sources:**
+
+- [David E. Muller and Paul E. Schupp, Groups, the theory of ends, and context-free languages, Journal of Computer and System Sciences 26 (1983).](https://doi.org/10.1016/0022-0000(83)90003-X)
 
 ### Measuring nilpotence against the whole brace makes nilpotent ideals closed under sums
 
@@ -4024,6 +5437,348 @@
 
 - [Isabel Martin-Lyons, Paul J. Truman, Skew bracoids, arXiv:2305.15848v1 (2023)](https://arxiv.org/abs/2305.15848v1)
 
+### A Garside element makes every element of a Garside group a fraction with a power of Δ below
+
+**Remember:** The inverse of each generator is an element of M over Δ, and Δ can be pushed to the left.
+
+*True by definition. Confidence: medium.* MSC 20F36 (Braid groups; Artin groups), 20F10, 20M05. arXiv math.GR. Level 4: research.
+
+**Definition.** A Garside monoid M is a finitely generated cancellative monoid in which the factorizations of each element into generators have bounded length, left and right divisibility are lattice orders, and there is a Garside element Δ: the left divisors and the right divisors of Δ form the same set, and this set generates M. A Garside group is the group of fractions of a Garside monoid; braid groups and Artin groups of spherical type are examples.
+
+**Problem.** In a Garside group with Garside element Δ, every element can be written as Δ<sup>-k</sup>x with k ≥ 0 and x in the monoid M. So the word problem of the group reduces to the word problem of M, which the greedy normal form solves.
+
+**How the definition helps.** Each divisor a of Δ, with Δ = ab, has a<sup>-1</sup> = bΔ<sup>-1</sup>, and the divisors generate M, so every element of the group is a product of elements of M and copies of Δ<sup>-1</sup> (our own). If Δ = de then e is also a left divisor, Δ = ef, and so dΔ = Δf; hence conjugation by Δ permutes the finite set of divisors and maps M onto M, and one can move every Δ<sup>-1</sup> to the left (our own). The work went into proving that given monoids are Garside monoids (Garside for braids, then Brieskorn–Saito and Deligne for Artin groups of spherical type) and into the normal form.
+
+**Wikipedia:** [Garside element](https://en.wikipedia.org/wiki/Garside_element), [Artin–Tits group](https://en.wikipedia.org/wiki/Artin%E2%80%93Tits_group). It says: “A Garside group is biautomatic and hence has solvable word problem and conjugacy problem.”
+
+**Sources:**
+
+- [P. Dehornoy and L. Paris, Gaussian groups and Garside groups, two generalisations of Artin groups, Proceedings of the London Mathematical Society (3) 79 (1999), 569–604](https://doi.org/10.1112/S0024611599012071)
+- [F. A. Garside, The braid group and other groups, Quarterly Journal of Mathematics 20 (1969), 235–254](https://doi.org/10.1093/qmath/20.1.235)
+
+### Equal left and right divisors make a power of the Garside element central
+
+**Remember:** Conjugating by Δ shuffles a finite set of generators, so some power of Δ shuffles nothing.
+
+*True by definition. Confidence: medium.* MSC 20F36 (Braid groups; Artin groups), 20M05. arXiv math.GR. Level 4: research.
+
+**Definition.** An element Δ of a monoid M is a Garside element if its left divisors and its right divisors form the same set and this set generates M. A Garside monoid is a finitely generated cancellative monoid with a Garside element in which factorizations have bounded length and left and right divisibility are lattice orders; its group of fractions is a Garside group.
+
+**Problem.** In every Garside group, some positive power of the Garside element Δ is central. In the braid group on n strands, where Δ is the half twist, Δ<sup>2</sup> is central.
+
+**How the definition helps.** If Δ = de then e is also a left divisor, Δ = ef, and so Δ<sup>-1</sup>dΔ = f is again a divisor; conjugation by Δ is therefore an injective map from the finite set of divisors of Δ to itself, that is, a permutation (our own). If this permutation has order r, then conjugation by Δ<sup>r</sup> fixes a generating set, so Δ<sup>r</sup> is central (our own). For braids, conjugation by the half twist exchanges the generators σ<sub>i</sub> and σ<sub>n−i</sub>, so r is 1 or 2 (our own). The work went into proving that a given monoid, such as the monoid of positive braids, is a Garside monoid with this Δ.
+
+**Wikipedia:** [Garside element](https://en.wikipedia.org/wiki/Garside_element). It says: “Examples of such groups include braid groups and, more generally, Artin groups of finite Coxeter type.”
+
+**Sources:**
+
+- [F. A. Garside, The braid group and other groups, Quarterly Journal of Mathematics 20 (1969), 235–254](https://doi.org/10.1093/qmath/20.1.235)
+- [P. Dehornoy and L. Paris, Gaussian groups and Garside groups, two generalisations of Artin groups, Proceedings of the London Mathematical Society (3) 79 (1999), 569–604](https://doi.org/10.1112/S0024611599012071)
+
+### The free restricted Burnside group turns bounded orders into the finiteness of one group
+
+**Remember:** Divide out everything finite quotients cannot see, and one group bounds all the finite ones.
+
+*True by definition.* MSC 20F50 (Periodic groups; locally finite groups), 20F05. arXiv math.GR. Level 4: research.
+
+**Definition.** The free Burnside group B(m, n) is the largest group with m generators and exponent n, which means that x<sup>n</sup> = 1 for every element x. The free restricted Burnside group B<sub>0</sub>(m, n) is the quotient of B(m, n) by the intersection of all its normal subgroups of finite index.
+
+**Problem.** Every finite group with m generators and exponent n is a quotient of B<sub>0</sub>(m, n), so the orders of these groups are bounded exactly when B<sub>0</sub>(m, n) is finite. Zelmanov proved that B<sub>0</sub>(m, n) is finite for all m and n, which solves the restricted Burnside problem.
+
+**How the definition helps.** Each finite group with m generators and exponent n is B(m, n)/N with N of finite index, and N contains the intersection, so the group is a quotient of B<sub>0</sub>(m, n). So a bound on infinitely many groups becomes the finiteness of one group. The work moves into Zelmanov's proof, through Lie algebras, that B<sub>0</sub>(m, n) is finite for prime-power n, and into the Hall–Higman reduction of general n to prime powers, which also uses the classification of finite simple groups (our own).
+
+**Wikipedia:** [Burnside problem](https://en.wikipedia.org/wiki/Burnside_problem). It says: “Every finite group of exponent n with m generators is isomorphic to B(m,n)/N where N is a normal subgroup of B(m,n) with finite index.”
+
+**Sources:**
+
+- [E. I. Zel'manov, Solution of the restricted Burnside problem for groups of odd exponent, Mathematics of the USSR-Izvestiya 36 (1991).](https://doi.org/10.1070/im1991v036n01abeh001946)
+
+### Defining convergence groups by proper actions on triples makes 'convergence groups on the circle are Fuchsian' statable
+
+**Remember:** Fuchsian is a topological property once you look at triples.
+
+*Makes the theorem clean to state or prove.* MSC 20F65 (Geometric group theory), 30F35, 37E10. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** A group Γ acting by homeomorphisms on a compact metrizable space M is a convergence group if every sequence of distinct elements has a subsequence that converges, uniformly on compact sets away from one point a, to a constant map with value b. Equivalently, Γ acts properly discontinuously on the space Θ(M) of triples of distinct points of M.
+
+**Problem.** A group of homeomorphisms of the circle is a convergence group exactly when a homeomorphism of the circle conjugates it to a discrete group of isometries of the hyperbolic plane, acting on the boundary circle (Tukia, Gabai, Casson–Jungreis).
+
+**How the definition helps.** The condition uses only the topology of M, so it is unchanged by conjugation by a homeomorphism, and the theorem says that it captures the discrete groups of isometries exactly (our own). One direction is by definition: the isometry group of the hyperbolic plane acts simply transitively on triples of distinct boundary points, so a subgroup acts properly discontinuously on triples exactly when it is discrete (our own). The work goes into the converse, which Tukia proved in most cases and Gabai and, independently, Casson and Jungreis completed.
+
+**Wikipedia:** [Convergence group](https://en.wikipedia.org/wiki/Convergence_group). It says: “Then this action is a discrete convergence action if and only if the induced action of Γ on Θ(M) is properly discontinuous.”
+
+**Sources:**
+
+- [F. W. Gehring and G. J. Martin, Discrete quasiconformal groups I, Proceedings of the London Mathematical Society 55 (1987), 331–358](https://doi.org/10.1093/plms/s3-55_2.331)
+- [D. Gabai, Convergence groups are Fuchsian groups, Annals of Mathematics 136 (1992), 447 onward](https://doi.org/10.2307/2946597)
+- [A. Casson and D. Jungreis, Convergence groups and Seifert fibered 3-manifolds, Inventiones Mathematicae 118 (1994), 441–456](https://doi.org/10.1007/BF01231540)
+
+### Dual cube complexes make every action on walls an action on a CAT(0) cube complex
+
+**Remember:** A vertex is a consistent vote on every wall, so whatever moves the walls moves the votes.
+
+*True by definition. Confidence: medium.* MSC 20F65 (Geometric group theory), 20F67, 57M07. arXiv math.GR. Level 4: research.
+
+**Definition.** A wallspace is a set Y with a family of walls, each a partition of Y into two halfspaces, such that only finitely many walls separate any two points. A vertex of its dual cube complex is a choice of one halfspace from every wall such that any two chosen halfspaces intersect and the choice differs on only finitely many walls from the halfspaces that contain some point of Y. Two vertices span an edge when they differ on exactly one wall, and a cube is added wherever its edges are present.
+
+**Problem.** If a group acts on a wallspace and maps walls to walls, then it acts by automorphisms on the dual cube complex, which is a CAT(0) cube complex whose hyperplanes correspond to the walls. The edge-path distance between the vertices of two points of Y is the number of walls that separate them.
+
+**How the definition helps.** The vertices are defined from the walls alone, so a map that permutes the walls permutes the vertices, edges and cubes, and each edge of a path changes the choice on one wall (our own). Sageev's theorem uses this construction: for a finitely generated group with a codimension-one subgroup, the translates of a suitable subset of the group, with their complements, are the walls, and the action on the dual complex has no global fixed point. The work went into showing that the dual complex is simply connected with flag vertex links, which is the combinatorial form of CAT(0), and that one can change the separating walls one at a time.
+
+**Wikipedia:** [Cubical complex](https://en.wikipedia.org/wiki/Cubical_complex). It says: “The Sageev construction can be understood as a higher-dimensional generalization of Bass-Serre theory, where the trees are replaced by CAT(0) cube complexes.”
+
+**Sources:**
+
+- [M. Sageev, Ends of group pairs and non-positively curved cube complexes, Proceedings of the London Mathematical Society (3) 71 (1995), 585–617](https://doi.org/10.1112/plms/s3-71.3.585)
+- [I. Chatterji and G. Niblo, From wall spaces to CAT(0) cube complexes, International Journal of Algebra and Computation 15 (2005), 875–885](https://doi.org/10.1142/S0218196705002669)
+
+### Equivalence of Dehn functions makes the isoperimetric spectrum a set of numbers
+
+**Remember:** Coarse enough to ignore presentations, fine enough to keep the exponent.
+
+*Makes the theorem clean to state or prove.* MSC 20F65 (Geometric group theory), 20F69. arXiv math.GR. Level 4: research.
+
+**Definition.** The Dehn function of a finitely presented group gives, for each n, the largest number of relators needed to show that a word of length at most n equals 1. Two functions f and g are equivalent, written f ≈ g, if f(n) ≤ C·g(Cn + C) + Cn + C and g(n) ≤ C·f(Cn + C) + Cn + C for some constant C and all n. The isoperimetric spectrum is the set of real α ≥ 1 such that some finitely presented group has Dehn function ≈ n<sup>α</sup>.
+
+**Problem.** The closure of the isoperimetric spectrum is {1} ∪ \[2, ∞). No finitely presented group has Dehn function equivalent to n<sup>α</sup> with 1 &lt; α &lt; 2 (Gromov, Olshanskii, Bowditch), and the exponents that occur are dense in \[2, ∞) (Brady–Bridson).
+
+**How the definition helps.** The Dehn function itself changes with the presentation, but its equivalence class belongs to the group, and for α, β ≥ 1 the relation n<sup>α</sup> ≈ n<sup>β</sup> holds only when α = β, so the exponent of a group is a well-defined number (our own). The work went into the gap theorem, that a subquadratic isoperimetric inequality forces hyperbolicity and hence a linear one. The rest went into Brady and Bridson's groups with Dehn functions n<sup>2 log<sub>2</sub>(2p/q)</sup> for integers p ≥ q ≥ 1 (our own).
+
+**Wikipedia:** [Dehn function](https://en.wikipedia.org/wiki/Dehn_function). It says: “Thus there are no finitely presented groups with Dehn functions equivalent to n<sup>d</sup> with d ∈ (1,2).”
+
+**Sources:**
+
+- [B. H. Bowditch, A short proof that a subquadratic isoperimetric inequality implies a linear one, Michigan Mathematical Journal 42 (1995) 103–107](https://doi.org/10.1307/mmj/1029005156)
+- [N. Brady and M. R. Bridson, There is only one gap in the isoperimetric spectrum, Geometric and Functional Analysis 10 (2000) 1053–1070](https://doi.org/10.1007/PL00001646)
+- [A. Yu. Olshanskii, Hyperbolicity of groups with subquadratic isoperimetric inequality, International Journal of Algebra and Computation 1 (1991) 281–289](https://doi.org/10.1142/S0218196791000183)
+
+### Haglund–Wise's hyperplane conditions make special cube complexes map locally isometrically to Salvetti complexes
+
+**Remember:** Label each edge by its hyperplane; the four bans are what make the labelling a local isometry.
+
+*True by definition. Confidence: medium.* MSC 20F65 (Geometric group theory), 20F36, 57M07. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** A hyperplane of a nonpositively curved cube complex is a class of edges under the relation generated by being opposite sides of a square; two hyperplanes cross if some square has an edge from each, and osculate if an edge from each share a vertex but span no square. The complex is special (Haglund and Wise) if every hyperplane is two-sided (its edges can be oriented consistently across squares), no hyperplane crosses itself, no hyperplane osculates itself along two edges that both point into or both point out of the shared vertex, and no two hyperplanes both cross and osculate.
+
+**Problem.** If X is a compact connected special cube complex, then labelling each edge by its hyperplane gives a local isometry from X to the Salvetti complex of a right-angled Artin group, which has one generator for each hyperplane and one commuting relation for each pair of hyperplanes that cross. So π<sub>1</sub>(X) is a subgroup of a finitely generated right-angled Artin group, and hence is linear over ℤ and residually finite.
+
+**How the definition helps.** The four conditions are exactly what the labelling needs: two-sidedness orients the labels, the bans on self-crossing and on self-osculation make the map on each vertex link injective, and the ban on crossing and osculating at once makes the image of each link a full subcomplex (our own summary of Haglund and Wise). A map of nonpositively curved cube complexes with these two link properties is a local isometry. A local isometry is injective on fundamental groups, because it lifts to an embedding of the CAT(0) universal covers with convex image. The work went into this injectivity theorem and, in applications such as Agol's theorem, into the proof that a given cube complex has a finite cover that is special.
+
+**Wikipedia:** [Virtually Haken conjecture](https://en.wikipedia.org/wiki/Virtually_Haken_conjecture), [Cubical complex](https://en.wikipedia.org/wiki/Cubical_complex). It says: “Agol's theorem that cubulated hyperbolic groups are virtually special has settled the hyperbolic virtually Haken conjecture”
+
+**Sources:**
+
+- [F. Haglund and D. T. Wise, Special cube complexes, Geometric and Functional Analysis 17 (2008), 1551–1620](https://doi.org/10.1007/s00039-007-0629-4)
+- [I. Agol, The virtual Haken conjecture, Documenta Mathematica 18 (2013), 1045–1087](https://doi.org/10.4171/dm/421)
+
+### The spine of outer space bounds the virtual cohomological dimension of Out(F<sub>n</sub>) by 2n − 3
+
+**Remember:** A free action on a contractible complex of dimension d bounds cohomological dimension by d.
+
+*True by definition.* MSC 20F65 (Geometric group theory), 20F28, 20J05. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** A point of outer space X<sub>n</sub> is a finite connected graph with all vertices of degree at least 3 and positive edge lengths of sum 1, together with a marking, which is a homotopy equivalence from the graph with one vertex and n loops; Out(F<sub>n</sub>) acts by changing the marking. The spine K<sub>n</sub> is the simplicial complex whose vertices are the marked graphs without lengths and whose simplices are the chains of marked graphs in which each is obtained from the one before by collapsing a forest.
+
+**Problem.** For n ≥ 2, every torsion-free subgroup of finite index in Out(F<sub>n</sub>) has cohomological dimension at most 2n − 3, so the virtual cohomological dimension of Out(F<sub>n</sub>) is at most 2n − 3. Culler and Vogtmann showed that equality holds.
+
+**How the definition helps.** The spine turns the bound into a count of dimension: a graph of rank n with all degrees 3 has 2n − 2 vertices, a maximal forest in it has 2n − 3 edges, so the longest chains have 2n − 2 members and K<sub>n</sub> has dimension 2n − 3 (our own). The stabilizer of each point is a finite group of graph symmetries, so a torsion-free subgroup Γ of finite index acts freely on K<sub>n</sub>, and K<sub>n</sub>/Γ is a classifying space for Γ of dimension 2n − 3. The work moves into Culler and Vogtmann's proof that outer space is contractible and deformation retracts onto the spine.
+
+**Wikipedia:** [Outer space (mathematics)](https://en.wikipedia.org/wiki/Outer_space_%28mathematics%29), [Out(Fn)](https://en.wikipedia.org/wiki/Out%28Fn%29). It says: “The spine K<sub>n</sub> has dimension 2n − 3, is Out(F<sub>n</sub>)-invariant and has compact quotient under the action of Out(F<sub>n</sub>).”
+
+**Sources:**
+
+- [M. Culler and K. Vogtmann, Moduli of graphs and automorphisms of free groups, Inventiones Mathematicae 84 (1986), 91–119](https://doi.org/10.1007/BF01388734)
+
+### Translation length functions let outer space be compactified inside a projective space
+
+**Remember:** Record every loop length and outer space becomes a subset of one big projective space.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F65 (Geometric group theory), 20E08, 20F28. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** For an action of F<sub>n</sub> by isometries on a real tree T, the translation length of g is ℓ<sub>T</sub>(g) = inf d(x, gx), the infimum over the points x of T. It depends only on the conjugacy class of g, so T gives a function ℓ<sub>T</sub> on the set C of nontrivial conjugacy classes. A point of outer space, seen as a free action of F<sub>n</sub> on a metric tree, thus gives a point of the projective space of ℝ<sup>C</sup>: the nonzero functions on C up to positive scalars.
+
+**Problem.** The map T ↦ ℓ<sub>T</sub> embeds outer space X<sub>n</sub> in the projective space of ℝ<sup>C</sup>, and the closure of the image is compact. The points of the closure are the projective classes of the minimal very small actions of F<sub>n</sub> on real trees, a class of actions defined by conditions on the stabilizers of arcs and of tripods.
+
+**How the definition helps.** The compactification is a closure inside one fixed projective space, so it cannot be stated until each marked graph is replaced by its length function. The work moves into two theorems. A minimal free action on a tree is determined by its length function, and the closure is compact (Culler and Morgan). The closure consists exactly of the very small actions (Cohen and Lustig, Bestvina and Feighn).
+
+**Wikipedia:** [Outer space (mathematics)](https://en.wikipedia.org/wiki/Outer_space_%28mathematics%29), [Bass–Serre theory](https://en.wikipedia.org/wiki/Bass%E2%80%93Serre_theory). It says: “a point of the Outer space is uniquely determined by its translation length function”
+
+**Sources:**
+
+- [M. Culler and J. W. Morgan, Group actions on R-trees, Proceedings of the London Mathematical Society 55 (1987), 571–604](https://doi.org/10.1112/plms/s3-55.3.571)
+- [M. Culler and K. Vogtmann, Moduli of graphs and automorphisms of free groups, Inventiones Mathematicae 84 (1986), 91–119](https://doi.org/10.1007/BF01388734)
+
+### Von Neumann dimension scales by the index, so a nonzero ℓ²-Betti number blocks proper self-embeddings
+
+**Remember:** Measured per copy of the identity, a subgroup of index d sees d times as much.
+
+*True by definition. Confidence: medium.* MSC 20F65 (Geometric group theory), 55N35, 46L10. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** The ℓ²-Betti number b<sub>n</sub><sup>(2)</sup>(G) of a group G with a finite classifying space is the von Neumann dimension of the reduced ℓ²-homology of the universal cover in degree n. The von Neumann dimension of a closed G-invariant subspace V of ℓ²(G)<sup>k</sup> is the trace Σ<sub>i</sub> ⟨P δ<sub>i</sub>, δ<sub>i</sub>⟩ of the orthogonal projection P onto V, where δ<sub>i</sub> is the point mass at the identity in the i-th copy of ℓ²(G).
+
+**Problem.** If H has finite index in G, then b<sub>n</sub><sup>(2)</sup>(H) = \[G : H\]·b<sub>n</sub><sup>(2)</sup>(G). Hence if G is the fundamental group of a closed aspherical manifold and some b<sub>n</sub><sup>(2)</sup>(G) is nonzero, then G is not isomorphic to any proper subgroup of itself (G is co-Hopfian).
+
+**How the definition helps.** As a representation of H, ℓ²(G) is a sum of \[G : H\] copies of ℓ²(H), one for each coset, so the H-dimension of a subspace is \[G : H\] times its G-dimension, and G and H act on the same universal cover (our own). An injective endomorphism of G has image of finite index, because a subgroup of infinite index is the fundamental group of a non-compact cover, whose top-degree homology vanishes. The image is isomorphic to G, so it has the same ℓ²-Betti numbers, and a nonzero one forces the index to be 1. The work went into Atiyah's construction of ℓ²-Betti numbers as von Neumann dimensions and into their independence of the chosen classifying space.
+
+**Wikipedia:** [Co-Hopfian group](https://en.wikipedia.org/wiki/Co-Hopfian_group), [Atiyah conjecture](https://en.wikipedia.org/wiki/Atiyah_conjecture). It says: “If G is the fundamental group of a closed aspherical manifold with nonzero Euler characteristic (or with nonzero simplicial volume or nonzero L²-Betti number), then G is co-Hopfian.”
+
+**Sources:**
+
+- [W. Lück, L²-Invariants: Theory and Applications to Geometry and K-Theory, Springer, 2002](https://doi.org/10.1007/978-3-662-04687-6)
+
+### Acylindricity counts elements, so infinite normal subgroups of acylindrically hyperbolic groups stay acylindrically hyperbolic
+
+**Remember:** A bound on how many elements do something survives passing to a subgroup.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 4: research.
+
+**Definition.** A group is acylindrically hyperbolic if it has a non-elementary acylindrical action by isometries on a geodesic hyperbolic space. Acylindrical means that for every R there are L and N such that, for any two points at least L apart, at most N group elements move both of them by at most R. Non-elementary means that there are two loxodromic elements, which translate along quasi-geodesic lines, with disjoint pairs of fixed points on the boundary.
+
+**Problem.** Every infinite normal subgroup of an acylindrically hyperbolic group is acylindrically hyperbolic.
+
+**How the definition helps.** Acylindricity is an upper bound on the number of elements with a property, so the restriction of the action to any subgroup is acylindrical by definition (our own). It remains to show that an infinite normal subgroup N is non-elementary. If N had bounded orbits, then, because N is normal, all of N would move both x and g<sup>k</sup> x a bounded amount for a loxodromic g, and acylindricity would make N finite (our own). If N were virtually cyclic with a loxodromic element, G would preserve its fixed-point pair, which contradicts non-elementarity of G; so Osin's classification of acylindrical actions leaves only the non-elementary case (our own).
+
+**Wikipedia:** [Acylindrically hyperbolic group](https://en.wikipedia.org/wiki/Acylindrically_hyperbolic_group). It says: “The class of acylindrically hyperbolic groups is closed under taking infinite normal subgroups”
+
+**Sources:**
+
+- [D. Osin, Acylindrically hyperbolic groups, Transactions of the American Mathematical Society 368 (2016) 851–888](https://doi.org/10.1090/tran/6343)
+
+### Acylindricity excludes parabolic actions, so an acylindrical action is bounded, virtually cyclic or non-elementary
+
+**Remember:** Few elements may move two distant points only a little, and parabolic drifting needs many.
+
+*Rules out counterexamples. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 4: research.
+
+**Definition.** An isometric action of a group G on a geodesic hyperbolic space X is acylindrical if for every R ≥ 0 there are L, N &gt; 0 such that, for all points x and y with d(x, y) ≥ L, at most N elements of G move both x and y by at most R.
+
+**Problem.** Osin: for an acylindrical action of a group G on a hyperbolic space, exactly one of three things holds. The orbits are bounded; or G is virtually cyclic and contains a loxodromic element, one that translates along a quasi-geodesic line; or G contains two loxodromic elements whose pairs of fixed points on the boundary are disjoint, so the action is non-elementary.
+
+**How the definition helps.** The condition excludes parabolic actions, the standard bad case: ℤ acting on the upper half-plane by z ↦ z + 1 has unbounded orbits but no loxodromic element (our own example). For two points it and ite<sup>L</sup> on the imaginary axis, the translations z ↦ z + k with \|k\| ≤ 2t sinh(R/2) move both points by at most R, so as t grows no single bound N works and the action is not acylindrical (our own). The work goes into Bowditch's theorem that every element of an acylindrical action is elliptic or loxodromic, and into Osin's argument that unbounded orbits then force loxodromic elements (our own).
+
+**Wikipedia:** [Acylindrically hyperbolic group](https://en.wikipedia.org/wiki/Acylindrically_hyperbolic_group). It says: “this action has unbounded orbits in X and the group G is not a finite extension of a cyclic group generated by loxodromic isometry of X.”
+
+**Sources:**
+
+- [D. Osin, Acylindrically hyperbolic groups, Transactions of the American Mathematical Society 368 (2016) 851–888](https://doi.org/10.1090/tran/6343)
+- [B. H. Bowditch, Tight geodesics in the curve complex, Inventiones Mathematicae 171 (2008) 281–300](https://doi.org/10.1007/s00222-007-0081-y)
+
+### Acylindricity needs no finite generation, so every non-elementary subgroup of a hyperbolic group is acylindrically hyperbolic
+
+**Remember:** A subgroup keeps its parent's acylindrical action, even when it is not finitely generated.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 4: research.
+
+**Definition.** An isometric action of a group on a geodesic hyperbolic space is acylindrical if for every R there are L and N such that, for any two points at least L apart, at most N group elements move both points by at most R. A group is acylindrically hyperbolic if it has such an action with two loxodromic elements, which translate along quasi-geodesic lines, whose pairs of fixed points on the boundary are disjoint.
+
+**Problem.** Every subgroup of a hyperbolic group that is not virtually cyclic is acylindrically hyperbolic. This includes subgroups that are not finitely generated, which cannot be hyperbolic groups themselves.
+
+**How the definition helps.** A hyperbolic group acts on its locally finite Cayley graph so that, for each R, only a fixed finite number of elements move a given vertex by at most R; so the action is acylindrical, with any L (our own). Restricting to a subgroup keeps this count, so every subgroup acts acylindrically on the same hyperbolic graph by definition (our own). The work goes into Gromov's theorem that a subgroup of a hyperbolic group that is not virtually cyclic contains two loxodromic elements with disjoint fixed-point pairs (our own).
+
+**Wikipedia:** [Acylindrically hyperbolic group](https://en.wikipedia.org/wiki/Acylindrically_hyperbolic_group). It says: “Every non-elementary subgroup of a word-hyperbolic group is acylindrically hyperbolic.”
+
+**Sources:**
+
+- [D. Osin, Acylindrically hyperbolic groups, Transactions of the American Mathematical Society 368 (2016) 851–888](https://doi.org/10.1090/tran/6343)
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+
+### Convergence actions on triples characterise hyperbolic groups by a topological action on a compact space
+
+**Remember:** Properly and cocompactly on triples of points means hyperbolic, with those points as the boundary.
+
+*Makes the theorem clean to state or prove.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 37B05. arXiv math.GR, math.DS. Level 4: research.
+
+**Definition.** A group Γ acting by homeomorphisms on a compact metrizable space M is a convergence group if its action on the space of triples of distinct points of M is properly discontinuous. It is a uniform convergence group if this action on triples is also cocompact.
+
+**Problem.** Bowditch: if a group G acts as a uniform convergence group on a nonempty compact metrizable space M with no isolated points, then G is hyperbolic and M is G-equivariantly homeomorphic to its Gromov boundary ∂G. Conversely, every hyperbolic group that is not virtually cyclic acts in this way on ∂G.
+
+**How the definition helps.** The definition uses no metric on G and no hyperbolic space, only a topological action, so it lets hyperbolicity be stated as a purely dynamical property. The converse is the easy direction: a triple of distinct boundary points has a coarse centre in the Cayley graph, so properness and cocompactness of the action on the graph pass to triples (our own). The work goes into Bowditch's theorem, which builds a hyperbolic structure on the space of triples from the action alone (our own).
+
+**Wikipedia:** [Convergence group](https://en.wikipedia.org/wiki/Convergence_group). It says: “Then the group G is word-hyperbolic and there exists a G-equivariant homeomorphism M→∂G.”
+
+**Sources:**
+
+- [B. H. Bowditch, A topological characterisation of hyperbolic groups, Journal of the American Mathematical Society 11 (1998) 643–667](https://doi.org/10.1090/S0894-0347-98-00264-1)
+- [F. W. Gehring and G. J. Martin, Discrete quasiconformal groups I, Proceedings of the London Mathematical Society 55 (1987) 331–358](https://doi.org/10.1093/plms/s3-55_2.331)
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+
+### Defining Cannon–Thurston maps as continuous boundary extensions lets injectivity detect quasiconvex subgroups
+
+**Remember:** Ask only that the inclusion extend continuously; injectivity on the boundary is then exactly undistortion.
+
+*Makes the theorem clean to state or prove.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 57K32. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** Let H be a hyperbolic subgroup of a hyperbolic group G. A Cannon–Thurston map is a continuous map ∂H → ∂G which, together with the inclusion of H into G, gives a continuous map from H ∪ ∂H to G ∪ ∂G.
+
+**Problem.** A hyperbolic subgroup H of a hyperbolic group G is quasiconvex exactly when the Cannon–Thurston map ∂H → ∂G exists and is injective. Mitra: the map still exists when H is normal in G, although then it is not injective if H and G/H are infinite.
+
+**How the definition helps.** The definition asks only for a continuous extension of the inclusion, so it makes sense for every hyperbolic subgroup, including distorted ones, and injectivity becomes a test for quasiconvexity. For a quasiconvex subgroup the inclusion is a quasi-isometric embedding, which sends quasi-geodesic rays to quasi-geodesic rays and keeps inequivalent rays apart, so the map exists and is injective almost by definition (our own). The work goes into Mitra's existence theorem for normal subgroups, which contains the original Cannon–Thurston theorem for fibred hyperbolic 3-manifolds, and into the converse, which uses convergence group arguments (our own).
+
+**Wikipedia:** [Cannon–Thurston map](https://en.wikipedia.org/wiki/Cannon%E2%80%93Thurston_map). It says: “If H ≤ G is quasi-isometrically embedded (i.e. quasiconvex) subgroup, then the Cannon–Thurston map ∂i: ∂H → ∂G exists and is a topological embedding.”
+
+**Sources:**
+
+- [M. Mitra, Cannon–Thurston maps for hyperbolic group extensions, Topology 37 (1998) 527–538](https://doi.org/10.1016/S0040-9383(97)00036-0)
+- [J. W. Cannon and W. P. Thurston, Group invariant Peano curves, Geometry &amp; Topology 11 (2007) 1315–1355](https://doi.org/10.2140/gt.2007.11.1315)
+
+### Fineness excludes ℤ² relative to ℤ, so hyperbolic peripheral subgroups make the whole group hyperbolic
+
+**Remember:** Coning off is not enough; fineness stops the cones from hiding flat planes.
+
+*Rules out counterexamples.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 4: research.
+
+**Definition.** For a subgroup H of a finitely generated group G, the coned-off Cayley graph adds one vertex for each left coset gH and joins it by edges of length 1/2 to every element of gH. Bowditch: G is hyperbolic relative to H if this graph is hyperbolic and fine, where fine means that for each L every edge lies in only finitely many simple cycles of length L. Farb's weak relative hyperbolicity asks only that the graph be hyperbolic.
+
+**Problem.** If a finitely generated group G is hyperbolic relative to a subgroup H and H is hyperbolic, then G is hyperbolic.
+
+**How the definition helps.** Fineness is there to exclude ℤ² relative to the subgroup ℤ × {0}: coning off the horizontal lines of ℤ² gives a hyperbolic graph, and ℤ is hyperbolic, but ℤ² is not. There the vertical edge from (0,0) to (0,1) lies in a simple cycle of length 4 through the two cone points for every nonzero horizontal shift, so the graph is not fine (our own). The work goes into the general theorem, which uses fineness to show that two paths with the same ends pass through each coset of H at nearby points, so that the hyperbolic pieces fit together into a hyperbolic group (our own).
+
+**Wikipedia:** [Relatively hyperbolic group](https://en.wikipedia.org/wiki/Relatively_hyperbolic_group). It says: “is weakly hyperbolic, but not hyperbolic, relative to the cyclic subgroup Z”
+
+**Sources:**
+
+- [B. H. Bowditch, Relatively hyperbolic groups, International Journal of Algebra and Computation 22 (2012) 1250016](https://doi.org/10.1142/S0218196712500166)
+- [B. Farb, Relatively hyperbolic groups, Geometric and Functional Analysis 8 (1998) 810–840](https://doi.org/10.1007/s000390050075)
+
+### Geometrically finite convergence actions characterise relatively hyperbolic groups by their Bowditch boundary
+
+**Remember:** Every boundary point is either seen by the group or is a tidy cusp.
+
+*Makes the theorem clean to state or prove.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 37B05. arXiv math.GR, math.DS. Level 4: research.
+
+**Definition.** A convergence action of a group G on a compact metrizable space M, that is, an action that is properly discontinuous on triples of distinct points, is geometrically finite if every point of M is a conical limit point or a bounded parabolic point. A point x is a conical limit point if some sequence g<sub>n</sub> in G has g<sub>n</sub> x → a and g<sub>n</sub> y → b for every y ≠ x, with a ≠ b. A point p is bounded parabolic if its stabilizer is infinite, contains no element of infinite order with exactly two fixed points, and acts cocompactly on M − {p}.
+
+**Problem.** Yaman: let G act as a geometrically finite convergence group on a nonempty compact metrizable space M with no isolated points, with finitely many orbits of bounded parabolic points, each with a finitely generated stabilizer. Then G is hyperbolic relative to the stabilizers of one point from each orbit, and M is equivariantly homeomorphic to the Bowditch boundary; conversely, every relatively hyperbolic group acts as a geometrically finite convergence group on its Bowditch boundary.
+
+**How the definition helps.** The definition uses only the topological action, so relative hyperbolicity becomes a dynamical property of a compact space. It extends Bowditch's characterisation of hyperbolic groups, which is the case in which every point is conical (our own). The converse direction comes from the boundary of a hyperbolic space obtained by gluing horoballs to the cosets of the peripheral subgroups. The work goes into Yaman's theorem, which builds such a space from the action alone (our own).
+
+**Wikipedia:** [Relatively hyperbolic group](https://en.wikipedia.org/wiki/Relatively_hyperbolic_group), [Convergence group](https://en.wikipedia.org/wiki/Convergence_group). It says: “Yaman later gave a fully dynamical characterization, no longer involving a hyperbolic space but only its boundary (called the Bowditch boundary).”
+
+**Sources:**
+
+- [A. Yaman, A topological characterisation of relatively hyperbolic groups, Journal für die reine und angewandte Mathematik 566 (2004) 41–89](https://doi.org/10.1515/crll.2004.007)
+- [B. H. Bowditch, Relatively hyperbolic groups, International Journal of Algebra and Computation 22 (2012) 1250016](https://doi.org/10.1142/S0218196712500166)
+
+### One weakly properly discontinuous element is enough to make a group acylindrically hyperbolic
+
+**Remember:** Acylindricity along one axis is enough to get acylindricity everywhere, after changing the space.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** Let a group G act by isometries on a hyperbolic space X. A loxodromic element g, one that translates along a quasi-geodesic line, satisfies WPD (weak proper discontinuity) if for every ε &gt; 0 and every point x there is M such that only finitely many elements of G move both x and g<sup>M</sup> x by at most ε.
+
+**Problem.** Osin: a group that is not virtually cyclic is acylindrically hyperbolic exactly when it acts by isometries on a geodesic hyperbolic space with at least one loxodromic element that satisfies WPD.
+
+**How the definition helps.** WPD asks for acylindricity only along the axis of one element, so it is easy to check in examples, such as a pseudo-Anosov mapping class acting on the curve complex. Every loxodromic element of an acylindrical action satisfies WPD by definition, which gives one direction (our own). The work goes into the converse: Dahmani, Guirardel and Osin show that the elementary subgroup of a WPD element is hyperbolically embedded, and Osin turns this into a non-elementary acylindrical action on a Cayley graph for an infinite generating set (our own).
+
+**Wikipedia:** [Acylindrically hyperbolic group](https://en.wikipedia.org/wiki/Acylindrically_hyperbolic_group). It says: “there exists an isometric action of G on a geodesic hyperbolic metric space X such that at least one element of G acts on X with the WPD ('Weakly Properly Discontinuous') property.”
+
+**Sources:**
+
+- [M. Bestvina and K. Fujiwara, Bounded cohomology of subgroups of mapping class groups, Geometry &amp; Topology 6 (2002) 69–89](https://doi.org/10.2140/gt.2002.6.69)
+- [D. Osin, Acylindrically hyperbolic groups, Transactions of the American Mathematical Society 368 (2016) 851–888](https://doi.org/10.1090/tran/6343)
+- [F. Dahmani, V. Guirardel and D. Osin, Hyperbolically embedded subgroups and rotating families in groups acting on hyperbolic spaces, Memoirs of the American Mathematical Society 245 (2017), no. 1156](https://doi.org/10.1090/memo/1156)
+
 ### Relative hyperbolicity covers the cusped hyperbolic manifolds that hyperbolic groups miss
 
 **Remember:** Allow the cusp groups, and ask hyperbolicity only of the rest.
@@ -4043,6 +5798,83 @@
 - [B. Farb, Relatively hyperbolic groups, Geometric and Functional Analysis 8 (1998) 810–840](https://doi.org/10.1007/s000390050075)
 - [B. H. Bowditch, Relatively hyperbolic groups, International Journal of Algebra and Computation 22 (2012) 1250016](https://doi.org/10.1142/S0218196712500166)
 
+### Relative hyperbolicity lets Dehn filling be stated and proved for groups
+
+**Remember:** Kill a deep enough part of the cusp group and the quotient stays relatively hyperbolic.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F06, 57K32. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** A group G is hyperbolic relative to a subgroup H if its coned-off Cayley graph, with a cone point joined to each coset of H, is hyperbolic and fine, that is, each edge lies in finitely many simple cycles of each length. A Dehn filling of G along a normal subgroup N of H is the quotient G/⟨⟨N⟩⟩ of G by the normal closure of N.
+
+**Problem.** Osin: if G is hyperbolic relative to H, there is a finite set F of nontrivial elements of H such that, for every normal subgroup N of H that contains no element of F, the subgroup H/N embeds in G/⟨⟨N⟩⟩ and G/⟨⟨N⟩⟩ is hyperbolic relative to H/N. In particular, G/⟨⟨N⟩⟩ is hyperbolic when H/N is hyperbolic.
+
+**How the definition helps.** The conclusion is itself relative hyperbolicity of the quotient with peripheral subgroup H/N, so the theorem needs the concept even to be stated. It is the group version of Thurston's hyperbolic Dehn surgery theorem, where H is the ℤ² of a cusp of a hyperbolic 3-manifold and N is generated by a long slope (our own). The work goes into a version of small cancellation theory relative to the peripheral subgroups (our own).
+
+**Wikipedia:** [Small cancellation theory](https://en.wikipedia.org/wiki/Small_cancellation_theory), [Relatively hyperbolic group](https://en.wikipedia.org/wiki/Relatively_hyperbolic_group). It says: “Osin used a generalization of small cancellation theory to obtain an analog of Thurston's hyperbolic Dehn surgery theorem for relatively hyperbolic groups.”
+
+**Sources:**
+
+- [D. V. Osin, Peripheral fillings of relatively hyperbolic groups, Inventiones Mathematicae 167 (2007) 295–326](https://doi.org/10.1007/s00222-006-0012-3)
+- [B. H. Bowditch, Relatively hyperbolic groups, International Journal of Algebra and Computation 22 (2012) 1250016](https://doi.org/10.1142/S0218196712500166)
+
+### Taking the infimum over the conformal gauge makes the conformal dimension of the boundary a quasi-isometry invariant
+
+**Remember:** Take the best Hausdorff dimension over the whole gauge, and no quasisymmetry can change it.
+
+*True by definition. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 30L10, 51F30. arXiv math.GR, math.MG. Level 4: research.
+
+**Definition.** The conformal gauge of a metric space Z is the class of all metric spaces quasisymmetric to Z; a quasisymmetric map is a homeomorphism that changes ratios of distances in a controlled way. The conformal dimension of Z is the infimum of the Hausdorff dimensions of the spaces in its gauge.
+
+**Problem.** For a hyperbolic group G, the conformal dimension of the Gromov boundary ∂G with a visual metric is a quasi-isometry invariant of G. It lies between the topological dimension of ∂G and the Hausdorff dimension of any visual metric.
+
+**How the definition helps.** A quasisymmetric map does not change the gauge, so it does not change the conformal dimension; the Hausdorff dimension of one visual metric has no such invariance, because it changes with the choice of visual metric (our own). So one fact is enough: a quasi-isometry between hyperbolic groups induces a quasisymmetric map between their boundaries with visual metrics (our own). The work goes into that boundary theorem, which rests on the Morse lemma (our own). The lower bound holds because the topological dimension does not change under homeomorphisms and is at most the Hausdorff dimension.
+
+**Wikipedia:** [Conformal dimension](https://en.wikipedia.org/wiki/Conformal_dimension), [Quasisymmetric map](https://en.wikipedia.org/wiki/Quasisymmetric_map). It says: “the infimum of the Hausdorff dimension over the conformal gauge of X, that is, the class of all metric spaces quasisymmetric to X”
+
+**Sources:**
+
+- [P. Pansu, Dimension conforme et sphère à l'infini des variétés à courbure négative, Annales Academiae Scientiarum Fennicae Series A I Mathematica 14 (1989) 177–212](https://doi.org/10.5186/aasfm.1989.1424)
+- [M. Bonk and O. Schramm, Embeddings of Gromov hyperbolic spaces, Geometric and Functional Analysis 10 (2000) 266–306](https://doi.org/10.1007/s000390050009)
+- [J. M. Mackay and J. T. Tyson, Conformal Dimension: Theory and Application, University Lecture Series 54, American Mathematical Society (2010)](https://doi.org/10.1090/ulect/054)
+
+### Asymptotic cones tell the Heisenberg group from ℤ<sup>4</sup>, though both grow like n<sup>4</sup>
+
+**Remember:** From far away the additive error vanishes, and dimension shows.
+
+*True by definition.* MSC 20F69 (Asymptotic properties of groups), 20F18, 53C17. arXiv math.GR, math.MG. Level 4: research.
+
+**Definition.** The asymptotic cone of a finitely generated group G with word metric d is the limit of the rescaled spaces (G, d/n) along a non-principal ultrafilter ω, a rule that gives every bounded sequence of real numbers a limit. Its points are classes of sequences (g<sub>n</sub>) with d(g<sub>n</sub>, 1)/n bounded, and the distance between two classes is the ω-limit of d(g<sub>n</sub>, h<sub>n</sub>)/n.
+
+**Problem.** The discrete Heisenberg group H<sub>3</sub>, the group of upper unitriangular 3 × 3 integer matrices, and ℤ<sup>4</sup> both have polynomial growth of order 4, but they are not quasi-isometric. Their asymptotic cones are homeomorphic to ℝ<sup>3</sup> and to ℝ<sup>4</sup>.
+
+**How the definition helps.** A quasi-isometry with d(x,y)/A − B ≤ d(f(x),f(y)) ≤ A·d(x,y) + B changes the rescaled distance d/n by at most the factor A and the error B/n, and the error vanishes in the ω-limit, so it induces a bi-Lipschitz homeomorphism of asymptotic cones (our own). The cone of ℤ<sup>4</sup> with its standard generators is ℝ<sup>4</sup> with the ℓ<sup>1</sup> norm (our own). By Pansu's theorem the cone of H<sub>3</sub> is the real Heisenberg group with a Carnot–Carathéodory metric, which is homeomorphic to ℝ<sup>3</sup>. The work went into Pansu's theorem and into invariance of domain, which shows that ℝ<sup>3</sup> and ℝ<sup>4</sup> are not homeomorphic.
+
+**Wikipedia:** [Ultralimit](https://en.wikipedia.org/wiki/Ultralimit), [Carnot group](https://en.wikipedia.org/wiki/Carnot_group), [Growth rate (group theory)](https://en.wikipedia.org/wiki/Growth_rate_%28group_theory%29). It says: “asymptotic cones (or, more precisely, their topological types and bi-Lipschitz types) provide quasi-isometry invariants of metric spaces in general and of finitely generated groups in particular”
+
+**Sources:**
+
+- [P. Pansu, Croissance des boules et des géodésiques fermées dans les nilvariétés, Ergodic Theory and Dynamical Systems 3 (1983) 415–445](https://doi.org/10.1017/S0143385700002054)
+- [J. Roe, Lectures on Coarse Geometry, AMS University Lecture Series 31 (2003)](https://doi.org/10.1090/ulect/031)
+
+### Carnot dilations read off the Bass–Guivarc'h growth degree
+
+**Remember:** Layer i stretches by λ<sup>i</sup>, so volume stretches by λ to the sum of i times dim V<sub>i</sub>.
+
+*True by definition. Confidence: medium.* MSC 20F69 (Asymptotic properties of groups), 20F18, 22E25. arXiv math.GR, math.MG. Level 4: research.
+
+**Definition.** A Carnot group is a simply connected nilpotent Lie group whose Lie algebra splits into layers V<sub>1</sub> ⊕ … ⊕ V<sub>k</sub> with \[V<sub>1</sub>, V<sub>i</sub>\] = V<sub>i+1</sub> for i &lt; k and \[V<sub>1</sub>, V<sub>k</sub>\] = 0. Its dilation δ\_λ, for λ &gt; 0, is the group automorphism whose derivative multiplies each layer V<sub>i</sub> by λ<sup>i</sup>. A Carnot–Carathéodory distance is the least length of a path whose velocity stays in the left translates of V<sub>1</sub>, for a fixed norm on V<sub>1</sub>, and δ\_λ multiplies it by λ.
+
+**Problem.** Bass–Guivarc'h formula: a finitely generated nilpotent group G with lower central series G = G<sub>1</sub> ⊇ G<sub>2</sub> ⊇ … has polynomial growth of order exactly Σ<sub>k</sub> k·rank(G<sub>k</sub>/G<sub>k+1</sub>). This number is the exponent Q = Σ<sub>i</sub> i·dim V<sub>i</sub> in the factor λ<sup>Q</sup> by which δ\_λ scales volume in the asymptotic cone of G, a Carnot group with dim V<sub>i</sub> = rank(G<sub>i</sub>/G<sub>i+1</sub>) (Pansu).
+
+**How the definition helps.** The dilation δ\_λ multiplies distances by λ and Haar measure by λ<sup>Q</sup> with Q = Σ<sub>i</sub> i·dim V<sub>i</sub>, so a ball of radius r has r<sup>Q</sup> times the volume of the unit ball (our own). Pansu proved that the asymptotic cone of G is a Carnot group with dim V<sub>i</sub> = rank(G<sub>i</sub>/G<sub>i+1</sub>), and that \|B(n)\|/n<sup>Q</sup> converges to a positive limit. The work went into this convergence theorem. Bass and Guivarc'h had found the order earlier, with different proofs.
+
+**Wikipedia:** [Carnot group](https://en.wikipedia.org/wiki/Carnot_group), [Gromov's theorem on groups of polynomial growth](https://en.wikipedia.org/wiki/Gromov%27s_theorem_on_groups_of_polynomial_growth). It says: “Carnot–Carathéodory metrics have metric dilations; they are asymptotic cones (see Ultralimit) of finitely-generated nilpotent groups”
+
+**Sources:**
+
+- [P. Pansu, Croissance des boules et des géodésiques fermées dans les nilvariétés, Ergodic Theory and Dynamical Systems 3 (1983) 415–445](https://doi.org/10.1017/S0143385700002054)
+- [H. Bass, The degree of polynomial growth of finitely generated nilpotent groups, Proceedings of the London Mathematical Society 25 (1972) 603–614](https://doi.org/10.1112/plms/s3-25.4.603)
+
 ### Smallness of the Grothendieck–Springer map gives Weyl group actions on Springer fibres
 
 **Remember:** A small map pushes forward to an intersection cohomology sheaf, which remembers the cover.
@@ -4061,6 +5893,82 @@
 
 - [G. Lusztig, Green polynomials and singularities of unipotent classes, Advances in Mathematics 42 (1981) 169–178](https://doi.org/10.1016/0001-8708(81)90038-4)
 
+### The Bruhat–Tits curvature condition puts compact subgroups of SL<sub>n</sub>(ℚ<sub>p</sub>) inside vertex stabilizers
+
+**Remember:** A compact group has bounded orbits, so it fixes a point, and with it a lattice.
+
+*True by definition.* MSC 20G25 (Linear algebraic groups over local fields and their integers), 51E24, 20E42. arXiv math.GR, math.RT. Level 4: research.
+
+**Definition.** The Bruhat–Tits non-positive curvature condition on a metric space is the CAT(0) inequality: in every geodesic triangle, the distance from a vertex to the midpoint of the opposite side is at most the corresponding distance in the Euclidean triangle with the same side lengths. The affine building of SL<sub>n</sub>(ℚ<sub>p</sub>) is the simplicial complex whose vertices are the ℤ<sub>p</sub>-lattices in ℚ<sub>p</sub><sup>n</sup> up to scaling, and whose maximal simplices are the chains p·L<sub>n</sub> ⊂ L<sub>1</sub> ⊂ … ⊂ L<sub>n</sub> in which each step has index p.
+
+**Problem.** Every compact subgroup of SL<sub>n</sub>(ℚ<sub>p</sub>) fixes a vertex of the affine building. So it stabilizes a lattice, and some element of GL<sub>n</sub>(ℚ<sub>p</sub>) conjugates it into SL<sub>n</sub>(ℤ<sub>p</sub>).
+
+**How the definition helps.** The building is a complete metric space that satisfies the curvature condition, and a compact subgroup has bounded orbits, so the Bruhat–Tits fixed point theorem gives it a fixed point (our own). The subgroup then maps to itself the simplex that contains this point in its interior, and SL<sub>n</sub>(ℚ<sub>p</sub>) preserves the labels of the vertices, so the subgroup fixes each vertex of that simplex (our own). An element of determinant 1 that fixes the class of a lattice L fixes L, and the stabilizer of L is a conjugate of SL<sub>n</sub>(ℤ<sub>p</sub>) (our own). The work went into proving the curvature condition for the building; for SL<sub>n</sub> one can instead add up the finitely many translates of one lattice, but the curvature argument works for every reductive group over a local field.
+
+**Wikipedia:** [Building (mathematics)](https://en.wikipedia.org/wiki/Building_%28mathematics%29). It says: “For affine buildings, this metric satisfies the CAT(0) comparison inequality of Alexandrov, known in this setting as the Bruhat–Tits non-positive curvature condition for geodesic triangles”
+
+**Sources:**
+
+- [F. Bruhat and J. Tits, Groupes réductifs sur un corps local: I. Données radicielles valuées, Publications Mathématiques de l'IHÉS 41 (1972), 5–251](https://doi.org/10.1007/BF02715544)
+- [P. Abramenko and K. S. Brown, Buildings: Theory and Applications, Graduate Texts in Mathematics 248, Springer, 2008](https://doi.org/10.1007/978-0-387-78835-7)
+
+### Defining arithmetic groups up to commensurability makes them independent of the chosen integer structure
+
+**Remember:** Change the matrices and the integer points move, but only within one commensurability class.
+
+*Makes the theorem clean to state or prove.* MSC 20G30 (Linear algebraic groups over global fields and their integers), 22E40, 11F06. arXiv math.GR, math.NT. Level 4: research.
+
+**Definition.** Two subgroups of a group are commensurable if their intersection has finite index in both. For a linear algebraic group G over ℚ, a subgroup of G(ℚ) is arithmetic if it is commensurable with G(ℚ) ∩ GL<sub>n</sub>(ℤ) for some embedding of G in GL<sub>n</sub> defined over ℚ.
+
+**Problem.** The arithmetic subgroups of G(ℚ) form a single commensurability class, which depends only on G and not on the embedding in GL<sub>n</sub>. If G is semisimple, every arithmetic subgroup is a lattice in G(ℝ), a discrete subgroup of finite covolume (Borel–Harish-Chandra).
+
+**How the definition helps.** The integer points G(ℚ) ∩ GL<sub>n</sub>(ℤ) change when the embedding changes, so they are not attached to G alone, but their commensurability class is. The input is the lemma that the integer points for two embeddings over ℚ are commensurable: a ℚ-isomorphism has bounded denominators, so it maps a congruence subgroup of one into the integer points of the other (our own summary). A subgroup commensurable with a lattice is a lattice (our own), so the Borel–Harish-Chandra theorem is a statement about G alone. Its hard part, the finite covolume of the integer points, is reduction theory.
+
+**Wikipedia:** [Arithmetic group](https://en.wikipedia.org/wiki/Arithmetic_group). It says: “With this definition, to the algebraic group G is associated a collection of "discrete" subgroups all commensurable to each other.”
+
+**Sources:**
+
+- [Armand Borel and Harish-Chandra, Arithmetic subgroups of algebraic groups (1962)](https://doi.org/10.2307/1970210)
+
+### The congruence kernel turns the congruence subgroup problem into a finiteness statement
+
+**Remember:** The kernel measures the finite-index subgroups that congruences miss.
+
+*Makes the theorem clean to state or prove.* MSC 20H05 (Unimodular groups, congruence subgroups (group-theoretic aspects)), 20G30, 11F06. arXiv math.GR, math.NT. Level 4: research.
+
+**Definition.** For an arithmetic group Γ such as SL<sub>n</sub>(ℤ), a congruence subgroup is one that contains the kernel of reduction modulo some integer m ≥ 1. The congruence kernel C(Γ) is the kernel of the natural surjection from the profinite completion of Γ, built from all subgroups of finite index, onto its congruence completion, built from congruence subgroups only. Γ has the congruence subgroup property if C(Γ) is finite.
+
+**Problem.** The congruence kernel of SL<sub>n</sub>(ℤ) is trivial for n ≥ 3, so every subgroup of finite index is a congruence subgroup, while the congruence kernel of SL<sub>2</sub>(ℤ) is infinite. For SL<sub>2</sub> over a ring of S-integers of a number field (its integers with finitely many primes inverted) that has infinitely many units, the congruence kernel is finite, but it can be nontrivial (Serre).
+
+**How the definition helps.** C(Γ) is trivial exactly when every subgroup of finite index is a congruence subgroup, so the naive question asks if C(Γ) = 1. Asking only for finiteness gives a property that holds in Serre's SL<sub>2</sub> cases where the naive question has the answer no (our own summary of the cases). The work goes into computing C(Γ). For SL<sub>n</sub>(ℤ) this is due to Mennicke and to Bass, Lazard and Serre, and Bass, Milnor and Serre computed it over number fields with Mennicke symbols and algebraic K-theory.
+
+**Wikipedia:** [Congruence subgroup](https://en.wikipedia.org/wiki/Congruence_subgroup). It says: “When the problem has a positive solution one says that Γ has the congruence subgroup property.”
+
+**Sources:**
+
+- [H. Bass, J. Milnor and J.-P. Serre, Solution of the congruence subgroup problem for SL<sub>n</sub> (n ≥ 3) and Sp<sub>2n</sub> (n ≥ 2) (1967)](https://doi.org/10.1007/BF02684586)
+- [Jean-Pierre Serre, Le problème des groupes de congruence pour SL2 (1970)](https://doi.org/10.2307/1970630)
+
+### Cohomological dimension makes torsion-free virtually free groups free
+
+**Remember:** Pass the dimension up from the free subgroup, then read freeness off the dimension.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20J05 (Homological methods in group theory), 20E05, 20F65. arXiv math.GR. Level 4: research.
+
+**Definition.** The cohomological dimension cd(G) of a group G is the least length n of a projective resolution 0 → P<sub>n</sub> → … → P<sub>0</sub> → ℤ → 0 of the trivial ℤG-module ℤ, or infinity if there is none. A group is virtually free if it has a free subgroup of finite index.
+
+**Problem.** Every torsion-free virtually free group is free. Torsion-freeness is needed: PSL<sub>2</sub>(ℤ) ≅ ℤ/2 \* ℤ/3 is virtually free but is not free.
+
+**How the definition helps.** The definition turns freeness into a number, and a number can be compared between a group and its subgroups of finite index (our own). By the Stallings–Swan theorem the free groups are exactly the groups with cd(G) ≤ 1, and by Serre's theorem a torsion-free group has the same cohomological dimension as each of its subgroups of finite index. So cd(G) ≤ 1 and G is free. The work is in those two theorems: Stallings's uses his theorem on ends of groups, which Swan extended to groups that are not finitely generated, and Serre's builds a finite-dimensional contractible complex with a free action of G from one for the subgroup (our own).
+
+**Wikipedia:** [Stallings theorem about ends of groups](https://en.wikipedia.org/wiki/Stallings_theorem_about_ends_of_groups), [Cohomological dimension](https://en.wikipedia.org/wiki/Cohomological_dimension). It says: “every finitely generated group of cohomological dimension one is free and that every torsion-free virtually free group is free.”
+
+**Sources:**
+
+- [J. R. Stallings, On torsion-free groups with infinitely many ends, Annals of Mathematics 88 (1968), 312 onward](https://doi.org/10.2307/1970577)
+- [R. G. Swan, Groups of cohomological dimension one, Journal of Algebra 12 (1969), 585–610](https://doi.org/10.1016/0021-8693(69)90030-1)
+- [J.-P. Serre, Cohomologie des groupes discrets, in Prospects in Mathematics, Annals of Mathematics Studies 70 (1971), 77–170](https://doi.org/10.1515/9781400881697-005)
+
 ### Cohomological generator and relation counts make Golod–Shafarevich a statement about the group
 
 **Remember:** Count generators and relators in a minimal pro-p presentation.
@@ -4078,6 +5986,24 @@
 **Sources:**
 
 - [Jean-Pierre Serre, Galois Cohomology, Springer (1997)](https://doi.org/10.1007/978-3-642-59141-9)
+
+### Homological finiteness lets Bestvina–Brady separate FP<sub>2</sub> from finite presentability
+
+**Remember:** Homology cannot hear the fundamental group of the link.
+
+*Makes the theorem clean to state or prove.* MSC 20J05 (Homological methods in group theory), 20F65, 57M07. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** A group G is of type FP<sub>n</sub> if the trivial ℤG-module ℤ has a projective resolution with finitely generated terms in degrees 0 to n; unlike finite presentability, this is a condition in homological algebra alone. Let L be a finite flag complex: a simplicial complex in which every set of pairwise adjacent vertices spans a simplex. The Bestvina–Brady group of L is the kernel of the map to ℤ that sends every generator to 1, from the right-angled Artin group of L, which has one generator for each vertex of L and one relation making two generators commute for each edge.
+
+**Problem.** The Bestvina–Brady group of L is finitely presented exactly when L is simply connected, and it is of type FP<sub>n</sub> exactly when the reduced integral homology of L vanishes in all degrees below n. So if L has the homology of a point but is not simply connected, the group is of type FP<sub>n</sub> for every n and is not finitely presented.
+
+**How the definition helps.** FP<sub>n</sub> is a condition on resolutions, so it can see the homology of L and miss its fundamental group; without a finiteness property defined by resolutions the theorem cannot be stated. The work goes into Bestvina and Brady's Morse theory on the cube complex on which the right-angled Artin group acts (our own). There the ascending and descending links of every vertex are copies of L, so the level sets of the height function inherit the connectivity or the vanishing homology of L (our own). Wikipedia notes a bridge in the other direction: a group of type F<sub>2</sub> and FP<sub>n</sub> is of type F<sub>n</sub>.
+
+**Wikipedia:** [Finiteness properties of groups](https://en.wikipedia.org/wiki/Finiteness_properties_of_groups). It says: “for any n ≥ 2 there exists groups which are of type FP<sub>n</sub> but not F<sub>n</sub>.”
+
+**Sources:**
+
+- [M. Bestvina and N. Brady, Morse theory and finiteness properties of groups, Inventiones Mathematicae 129 (1997), 445–470](https://doi.org/10.1007/s002220050168)
 
 ### Invariant means make bounded cocycles of amenable groups into dual modules coboundaries
 
@@ -4135,6 +6061,24 @@
 - [William D. Cohen and Julian Wykowski, Cohomological Separability of Baumslag–Solitar groups and Their Generalisations, arXiv:2406.03960 (2024)](https://arxiv.org/abs/2406.03960)
 - [Jean-Pierre Serre, Galois Cohomology, Springer (1997)](https://doi.org/10.1007/978-3-642-59141-9)
 
+### Quasimorphisms are exactly the cochains whose coboundaries are bounded
+
+**Remember:** Bounded defect is the same as bounded coboundary.
+
+*True by definition. Confidence: medium.* MSC 20J06 (Cohomology of groups), 20F65. arXiv math.GR. Level 4: research.
+
+**Definition.** A quasimorphism on a group G is a function f: G → ℝ whose defect D(f) = sup \|f(gh) − f(g) − f(h)\| is finite. Bounded cohomology H<sub>b</sub><sup>2</sup>(G; ℝ) is computed like the group cohomology H<sup>2</sup>(G; ℝ), but from bounded cochains only; in both, the coboundary of a function f on G is the function (g, h) ↦ f(g) + f(h) − f(gh).
+
+**Problem.** For every group G, the kernel of the comparison map H<sub>b</sub><sup>2</sup>(G; ℝ) → H<sup>2</sup>(G; ℝ), which forgets boundedness, is the space of quasimorphisms modulo the sums of a homomorphism and a bounded function. Since H<sup>2</sup>(F<sub>2</sub>; ℝ) = 0, Brooks's counting quasimorphisms make H<sub>b</sub><sup>2</sup>(F<sub>2</sub>; ℝ) infinite-dimensional.
+
+**How the definition helps.** A bounded 2-cocycle that is zero in ordinary cohomology is the coboundary of some function f, and that coboundary is bounded exactly when f is a quasimorphism. It is the coboundary of a bounded function exactly when f differs from a bounded function by a function with zero coboundary, that is, by a homomorphism (our own). The work went into constructing many quasimorphisms, such as the counting quasimorphisms on free groups.
+
+**Wikipedia:** [Quasimorphism](https://en.wikipedia.org/wiki/Quasimorphism), [Robert W. Brooks](https://en.wikipedia.org/wiki/Robert_W._Brooks). It says: “The sum of a group homomorphism and a bounded function is also a quasimorphism”
+
+**Sources:**
+
+- [R. Frigerio, Bounded Cohomology of Discrete Groups, Mathematical Surveys and Monographs 227, AMS, 2017](https://doi.org/10.1090/surv/227)
+
 ### The twisting identity makes the twisted product of monoids associative
 
 **Remember:** Charge the same total for both ways of multiplying three elements.
@@ -4189,3 +6133,22 @@
 **Sources:**
 
 - [Yang Dandan, Victoria Gould, Coherency for monoids and purity for their acts, arXiv:2209.01915v3 (2023)](https://arxiv.org/abs/2209.01915v3)
+
+### The density model makes random groups collapse above density one half by a birthday count
+
+**Remember:** More relators than the square root of the number of words means two of them nearly coincide.
+
+*True by definition.* MSC 20P05 (Probabilistic methods in group theory), 20F67, 20F06. arXiv math.GR, math.PR. Level 4: research.
+
+**Definition.** In Gromov's density model, a random group has m ≥ 2 generators and (2m−1)<sup>dℓ</sup> relators, chosen uniformly and independently among the reduced words of length ℓ; the number d between 0 and 1 is the density. A property holds with overwhelming probability if its probability tends to 1 as ℓ → ∞.
+
+**Problem.** Gromov and Ollivier: at density d &gt; 1/2 a random group is trivial or of order 2 with overwhelming probability, and at density d &lt; 1/2 it is infinite and hyperbolic with overwhelming probability.
+
+**How the definition helps.** There are about (2m−1)<sup>ℓ</sup> reduced words of length ℓ, so with d &gt; 1/2 the number of relators is much larger than the square root of the number of possible first ℓ − 1 letters, and by the birthday paradox some two relators ua and ub differ only in the last letter (our own). Then a = b in the group, and with overwhelming probability this happens for every such pair of letters, so all generators are equal to each other and to their inverses and the group has order at most 2 (our own). The work goes into the case d &lt; 1/2, where Ollivier proves a linear isoperimetric inequality for the van Kampen diagrams of a random presentation (our own).
+
+**Wikipedia:** [Random group](https://en.wikipedia.org/wiki/Random_group). It says: “below the threshold the resulting random group is infinite and hyperbolic.”
+
+**Sources:**
+
+- [Y. Ollivier, Sharp phase transition theorems for hyperbolicity of random groups, Geometric and Functional Analysis 14 (2004) 595–679](https://doi.org/10.1007/s00039-004-0470-y)
+- [Y. Ollivier, A January 2005 invitation to random groups, Ensaios Matemáticos 10, Sociedade Brasileira de Matemática (2005)](https://doi.org/10.21711/217504322005/em101)

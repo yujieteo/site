@@ -1355,6 +1355,24 @@
 
 - [Joan S. Birman and Xiao-Song Lin, Knot polynomials and Vassiliev's invariants, Inventiones Mathematicae (1993)](https://doi.org/10.1007/BF01231287)
 
+### Fixing the boundary lets the lantern relation pass to every larger surface
+
+**Remember:** Extend by the identity, and every relation travels with the subsurface.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F05. arXiv math.GT, math.GR. Level 3: graduate.
+
+**Definition.** For a compact surface S with boundary, the mapping class group Mod(S) is the group of orientation-preserving homeomorphisms of S that are the identity on the boundary, modulo isotopy through such maps. The other choice would let the maps move the points of the boundary circles.
+
+**Problem.** The lantern relation D<sub>A</sub> D<sub>B</sub> D<sub>C</sub> = D<sub>R</sub> D<sub>S</sub> D<sub>T</sub> D<sub>U</sub> among seven Dehn twists holds in the mapping class group of every compact orientable surface that contains a sphere with four holes as a subsurface. A Dehn twist cuts the surface along a circle and glues it back after one full turn; R, S, T, U are the four boundary circles of the sphere with four holes, and A, B, C are three circles inside it that each enclose two of the holes.
+
+**How the definition helps.** A homeomorphism that is the identity on the boundary of a subsurface extends by the identity to the whole surface, and this extension respects composition and isotopy. So an inclusion of surfaces gives a homomorphism of mapping class groups, and it sends each Dehn twist to the Dehn twist about the same circle. A homomorphism keeps every relation, so the lantern relation needs a proof only once, in the sphere with four holes. If the boundary circles could turn, the four boundary twists would be trivial there, and the relation would read D<sub>A</sub> D<sub>B</sub> D<sub>C</sub> = 1, which is false in larger surfaces (our own argument).
+
+**Wikipedia:** [Lantern relation](https://en.wikipedia.org/wiki/Lantern_relation), [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface). It says: “Though we have stated the lantern relation for a disk with three holes, the relation appears in the mapping class group of any surface in which such a disk can be embedded in a nontrivial way.”
+
+**Sources:**
+
+- [Dennis L. Johnson, Homeomorphisms of a surface which act trivially on homology, Proceedings of the American Mathematical Society 75 (1979), 119–125](https://doi.org/10.1090/S0002-9939-1979-0529227-4)
+
 ### Genus and nested end spaces classify all orientable surfaces
 
 **Remember:** Genus plus the shape of infinity tells you which surface you have.
@@ -1375,6 +1393,24 @@
 
 - [J. Hernández Hernández, M. Hrušák, I. Morales, A. Randecker, M. Sedano, F. Valdez, Conjugacy classes of big mapping class groups, arXiv:2105.11282 (2021)](https://arxiv.org/abs/2105.11282)
 - [Ian Richards, On the classification of noncompact surfaces, Trans. Amer. Math. Soc. (1963)](https://doi.org/10.1090/s0002-9947-1963-0143186-0)
+
+### Geodesic lengths make the mapping class group act properly discontinuously on Teichmüller space
+
+**Remember:** Few short geodesics leave few mapping classes that keep a surface in place.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 30F60, 32G15. arXiv math.GT. Level 3: graduate.
+
+**Definition.** A point x of the Teichmüller space of a closed surface S of genus g ≥ 2 is a hyperbolic metric on S up to isotopy. Each homotopy class α of closed curves gives the length function ℓ\_α(x), the length of the one closed geodesic in the class α for the metric x. A mapping class φ, a diffeomorphism of S up to isotopy, moves the metric, and ℓ\_α(φ·x) = ℓ\_β(x) for the class β = φ<sup>−1</sup>(α).
+
+**Problem.** The mapping class group acts properly discontinuously on Teichmüller space: for every compact set K, only finitely many mapping classes φ have φ(K) ∩ K ≠ ∅. So the quotient, the moduli space of Riemann surfaces of genus g, is a Hausdorff space.
+
+**How the definition helps.** If φ moves a point x of K back into K, then φ sends a fixed finite set of curves to curves whose lengths at x are bounded by a constant that depends only on K, because the length functions are continuous and K is compact; a hyperbolic surface has only finitely many closed geodesics below a given length, so there are finitely many choices (our own account of the usual proof). Choose the finite set so that it cuts S into discs; then only finitely many mapping classes send it to a given set of curves (our own). The work went into these two finiteness facts and into the continuity of the length functions.
+
+**Wikipedia:** [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface). It says: “The action of the mapping class group MCG(S) on the Teichmüller space is properly discontinuous, and the quotient is the moduli space.”
+
+**Sources:**
+
+- [Benson Farb and Dan Margalit, A Primer on Mapping Class Groups, Princeton University Press (2012)](https://doi.org/10.1515/9781400839049)
 
 ### Homeomorphism group components give Birman’s point-pushing exact sequence
 
@@ -1410,6 +1446,78 @@
 
 **Sources:** none listed.
 
+### Joining curves that meet least makes the curve complex of small surfaces the Farey graph
+
+**Remember:** Curves are slopes, and slopes that meet least are Farey neighbours.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F65. arXiv math.GT. Level 3: graduate.
+
+**Definition.** The curve complex of a surface has a vertex for each essential simple closed curve up to homotopy, and it usually joins two vertices when the curves can be made disjoint. For the torus, the torus with one puncture and the sphere with four holes, one joins two vertices instead when the curves meet as few times as two different curves can: once on the two tori and twice on the sphere with four holes.
+
+**Problem.** With this definition, the curve complex of each of these three surfaces is isomorphic to the Farey graph, so it is connected. The Farey graph has the fractions p/q in lowest terms and 1/0 as vertices, and it joins p/q to r/s when \|ps − qr\| = 1.
+
+**How the definition helps.** On these surfaces two different essential curves always meet, so the usual definition gives a set of points with no edge. The essential curves correspond to the slopes p/q, and curves of slopes p/q and r/s meet \|ps − qr\| times on the tori and 2\|ps − qr\| times on the sphere with four holes. So the new edge rule is the condition \|ps − qr\| = 1, which is the edge rule of the Farey graph (our own argument). The work went into the classification of curves by slopes and the count of their intersections.
+
+**Wikipedia:** [Curve complex](https://en.wikipedia.org/wiki/Curve_complex). It says: “One can give an alternate and more useful definition by joining vertices if the corresponding curves have minimal intersection number. With this alternate definition, the resulting complex is isomorphic to the Farey graph.”
+
+**Sources:**
+
+- [Benson Farb and Dan Margalit, A Primer on Mapping Class Groups, Princeton University Press (2012)](https://doi.org/10.1515/9781400839049)
+
+### Outer automorphisms remove the base point, so mapping classes act on the surface group
+
+**Remember:** Another path to the moved base point changes the automorphism only by a conjugation.
+
+*Makes the theorem clean to state or prove.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F34. arXiv math.GT, math.GR. Level 3: graduate.
+
+**Definition.** The outer automorphism group Out(G) of a group G is the group of automorphisms of G modulo the inner ones, which are the conjugations x ↦ gxg<sup>-1</sup>. It replaces the automorphism group when a map of G is known only up to a conjugation.
+
+**Problem.** For a closed orientable surface S of genus at least one, the extended mapping class group of S is isomorphic to Out(π<sub>1</sub>(S)) (Dehn, Nielsen, Baer). The extended mapping class group is the group of all homeomorphisms of S up to isotopy, a continuous deformation through homeomorphisms.
+
+**How the definition helps.** A homeomorphism f need not fix the base point x<sub>0</sub> of the fundamental group π<sub>1</sub>(S, x<sub>0</sub>), so one needs a path γ from x<sub>0</sub> to f(x<sub>0</sub>) to get an automorphism. Another path changes this automorphism by a conjugation, so its class in Out(π<sub>1</sub>(S)) depends only on f, and isotopic maps give the same class. The work went into the two hard directions: every automorphism comes from a homeomorphism, and a homeomorphism with trivial class is isotopic to the identity.
+
+**Wikipedia:** [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface), [Homeotopy](https://en.wikipedia.org/wiki/Homeotopy). It says: “This automorphism depends on the choice of γ, but only up to conjugation. Thus we get a well-defined map from Homeo(S) to the outer automorphism group Out(π<sub>1</sub>(S, x<sub>0</sub>)).”
+
+**Sources:**
+
+- [Jakob Nielsen, Untersuchungen zur Topologie der geschlossenen zweiseitigen Flächen, Acta Mathematica 50 (1927), 189–358](https://doi.org/10.1007/BF02421324)
+
+### Reading torus mapping classes as integer matrices sorts them by trace
+
+**Remember:** Trace below two turns, trace two shears, trace above two stretches.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 37D20. arXiv math.GT, math.DS. Level 3: graduate.
+
+**Definition.** The mapping class group of the torus T<sup>2</sup> = ℝ<sup>2</sup>/ℤ<sup>2</sup>, the group of orientation-preserving homeomorphisms up to isotopy, is identified with the group SL<sub>2</sub>(ℤ) of integer matrices of determinant one. A matrix A acts on T<sup>2</sup> by x ↦ Ax, and a mapping class is recorded by its action on the homology group H<sub>1</sub>(T<sup>2</sup>) = ℤ<sup>2</sup>.
+
+**Problem.** A mapping class of the torus with matrix A has finite order if \|tr A\| &lt; 2, preserves a simple closed curve if \|tr A\| = 2, and is Anosov if \|tr A\| &gt; 2. Anosov means that it stretches one family of parallel lines by a factor above one and shrinks another family by the inverse factor.
+
+**How the definition helps.** The characteristic polynomial of A is x<sup>2</sup> − (tr A)x + 1, so the trace decides the eigenvalues (our own linear algebra). If \|tr A\| &lt; 2 the eigenvalues are distinct roots of unity and A has order 3, 4 or 6. If \|tr A\| = 2 an eigenvalue is ±1 with an integer eigenvector, whose direction is a closed curve that A preserves; if \|tr A\| &gt; 2 the eigenvalues λ and 1/λ are real with irrational directions, which give the two families of lines. The work went into the identification with SL<sub>2</sub>(ℤ); in genus two or more the action on homology forgets the Torelli group, and Thurston's classification takes its place.
+
+**Wikipedia:** [Torus bundle](https://en.wikipedia.org/wiki/Torus_bundle), [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface). It says: “These three cases exactly correspond to the three possibilities for the absolute value of the trace of the action of f on the homology of the torus: either less than two, equal to two, or greater than two.”
+
+**Sources:**
+
+- [Benson Farb and Dan Margalit, A Primer on Mapping Class Groups, Princeton University Press (2012)](https://doi.org/10.1515/9781400839049)
+
+### Splitting off the Torelli group shows that mapping classes of level three or more have no torsion
+
+**Remember:** Finite order and trivial modulo n force a trivial matrix, and the Torelli group has no element of finite order.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F34. arXiv math.GT, math.GR. Level 3: graduate.
+
+**Definition.** Let S be a closed orientable surface of genus g ≥ 1. Its mapping class group Mod(S), the group of orientation-preserving homeomorphisms of S up to isotopy, acts on the homology group H<sub>1</sub>(S; ℤ) = ℤ<sup>2g</sup> by matrices in the integer symplectic group Sp<sub>2g</sub>(ℤ), the matrices that preserve the intersection pairing of curves. The Torelli group is the kernel of this action, and the congruence subgroup of level n is the kernel of the action on H<sub>1</sub>(S; ℤ/n).
+
+**Problem.** For n ≥ 3, the identity is the only element of finite order in the congruence subgroup of level n of Mod(S). So Mod(S) has a subgroup of finite index in which only the identity has finite order, and every finite subgroup of Mod(S) embeds in the finite group Sp<sub>2g</sub>(ℤ/3).
+
+**How the definition helps.** The definition splits the question into a matrix part and a kernel part. Take an element h of finite order in the congruence subgroup: its matrix in Sp<sub>2g</sub>(ℤ) has finite order and is the identity modulo n, so it is the identity by a classical result of Minkowski for n ≥ 3. So h lies in the Torelli group, which has no element of finite order except the identity, and h is trivial. The work went into that fact about the Torelli group: a nontrivial mapping class of finite order acts nontrivially on homology (our own summary; the quote only names it).
+
+**Wikipedia:** [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface). It says: “It is a torsion-free group for all n ≥ 3 (this follows easily from a classical result of Minkowski on linear groups and the fact that the Torelli group is torsion-free).”
+
+**Sources:**
+
+- [Benson Farb and Dan Margalit, A Primer on Mapping Class Groups, Princeton University Press (2012)](https://doi.org/10.1515/9781400839049)
+
 ### The torus lattice quotient realizes every matrix in SL₂(ℤ)
 
 **Remember:** A determinant-one integer matrix preserves the lattice and acts on the torus.
@@ -1425,6 +1533,24 @@
 **Wikipedia:** [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface). It says: “It is easy to construct a morphism Φ : SL₂(ℤ) → Mod(𝕋²): every A ∈ SL₂(ℤ) induces a diffeomorphism of 𝕋² via x + ℤ² ↦ Ax + ℤ².”
 
 **Sources:** none listed.
+
+### Dehn twists turn the gluing of two handlebodies into surgery on a link
+
+**Remember:** One twist in the gluing map is one surgery on a curve.
+
+*True by definition.* MSC 57K30 (General topology of 3-manifolds), 57K20, 57R65. arXiv math.GT. Level 3: graduate.
+
+**Definition.** A Dehn twist about a simple closed curve c on a surface is the homeomorphism that cuts the surface along c, turns one side by a full rotation and glues it back. It is the identity outside a thin band around c.
+
+**Problem.** Every closed, orientable, connected 3-manifold comes from the 3-sphere by Dehn surgery on a link, with surgery coefficients ±1 (Lickorish, Wallace). Dehn surgery removes a solid torus around each component of the link and glues it back in a different way, which the coefficient records.
+
+**How the definition helps.** Each such manifold is two handlebodies, balls with solid handles attached, glued along their boundary surface (a Heegaard splitting), and the 3-sphere has such a splitting of every genus; the two gluing maps differ by an orientation-preserving homeomorphism of the surface. By the Lickorish twist theorem this homeomorphism is a product of Dehn twists, up to isotopy. A twist is the identity outside a band, so one more twist in the gluing changes the manifold only near one curve, and the change is a ±1 surgery on that curve pushed into a handlebody (our own summary of Lickorish's argument). The work went into the twist theorem and into the existence of Heegaard splittings.
+
+**Wikipedia:** [Lickorish–Wallace theorem](https://en.wikipedia.org/wiki/Lickorish%E2%80%93Wallace_theorem), [Dehn twist](https://en.wikipedia.org/wiki/Dehn_twist). It says: “Lickorish's proof rested on the Lickorish twist theorem, which states that any orientable automorphism of a closed orientable surface is generated by Dehn twists along 3g − 1 specific simple closed curves in the surface, where g denotes the genus of the surface.”
+
+**Sources:**
+
+- [W. B. R. Lickorish, A representation of orientable combinatorial 3-manifolds, Annals of Mathematics 76 (1962), 531–540](https://doi.org/10.2307/1970373)
 
 ### Excluding S³ and fixing summand types makes 3-manifold prime decomposition unique
 
@@ -1990,6 +2116,42 @@
 
 - [R. E. Gompf and A. I. Stipsicz, 4-Manifolds and Kirby Calculus, Graduate Studies in Mathematics 20, American Mathematical Society (1999)](https://doi.org/10.1090/gsm/020)
 - [S. K. Donaldson, Lefschetz pencils on symplectic manifolds, Journal of Differential Geometry 53 (1999) 205–236](https://doi.org/10.4310/jdg/1214425535)
+
+### Covering spaces of a finite-dimensional classifying space force a group to be torsion-free
+
+**Remember:** A subgroup inherits the classifying space by passing to a cover.
+
+*True by definition.* MSC 57M07 (Topological methods in group theory), 55P20, 20J06. arXiv math.GR, math.AT. Level 3: graduate.
+
+**Definition.** The geometric dimension of a group G is the least dimension of a classifying space K(G,1): a connected CW complex with fundamental group G and contractible universal cover. It is infinite if no classifying space of G has finite dimension.
+
+**Problem.** A group of finite geometric dimension is torsion-free. In particular every group of type F, which means a group with a finite classifying space, is torsion-free.
+
+**How the definition helps.** A subgroup inherits a classifying space by passing to a cover: if X is an n-dimensional K(G,1) and C is a finite cyclic subgroup, the covering space of X with fundamental group C is an n-dimensional K(C,1), so H<sup>k</sup>(C; ℤ) = 0 for k &gt; n (our own). But a cyclic group of order m &gt; 1 has H<sup>2k</sup>(C; ℤ) ≅ ℤ/m for every k ≥ 1, so C is trivial (our own). The work goes into computing the cohomology of finite cyclic groups, from their periodic free resolution.
+
+**Wikipedia:** [Finiteness properties of groups](https://en.wikipedia.org/wiki/Finiteness_properties_of_groups), [Cohomological dimension](https://en.wikipedia.org/wiki/Cohomological_dimension). It says: “A non-trivial finite group is never of type F because it has infinite cohomological dimension. This also implies that a group with a non-trivial torsion subgroup is never of type F.”
+
+**Sources:**
+
+- [Kenneth S. Brown, Cohomology of Groups, Graduate Texts in Mathematics 87, Springer, 1982](https://doi.org/10.1007/978-1-4684-9327-6)
+
+### Working with homeomorphisms makes the mapping class group of a ball trivial by coning
+
+**Remember:** Shrink the map toward the centre until nothing of it is left.
+
+*True by definition.* MSC 57N37 (Isotopy and pseudo-isotopy), 57K20, 57S05. arXiv math.GT. Level 3: graduate.
+
+**Definition.** The mapping class group of the closed n-dimensional ball D<sup>n</sup> is the group of homeomorphisms of D<sup>n</sup> that fix every boundary point, modulo isotopy, which is a continuous path of such homeomorphisms. The maps need only be continuous with a continuous inverse; the smooth version of the definition uses diffeomorphisms instead.
+
+**Problem.** The mapping class group of D<sup>n</sup> is trivial for every n. Each homeomorphism of the ball that fixes the boundary pointwise is isotopic to the identity through homeomorphisms that fix the boundary (the Alexander trick).
+
+**How the definition helps.** For such a homeomorphism f, set J<sub>t</sub>(x) = t·f(x/t) when \|x\| &lt; t and J<sub>t</sub>(x) = x otherwise. This is a path of homeomorphisms that fix the boundary, from the identity at t = 0 to f at t = 1, and only its continuity needs a check. When f is smooth each J<sub>t</sub> is smooth, but the derivatives of J<sub>t</sub> near the centre do not settle down as t → 0, so the path is not a smooth isotopy and the proof does not work for diffeomorphisms. There the work stays: the smooth statement is a theorem of Smale for the disk and is false in some higher dimensions, for example for the 6-dimensional ball, because of exotic spheres (our own remark).
+
+**Wikipedia:** [Alexander's trick](https://en.wikipedia.org/wiki/Alexander%27s_trick). It says: “Base case: every homeomorphism which fixes the boundary is isotopic to the identity relative to the boundary.”
+
+**Sources:**
+
+- [J. W. Alexander, On the deformation of an n-cell, Proceedings of the National Academy of Sciences 9 (1923), 406–407](https://doi.org/10.1073/pnas.9.12.406)
 
 ### Locally flat spheres make the Schoenflies theorem true in every dimension
 
@@ -3558,6 +3720,191 @@
 
 - [Mikhail Khovanov, A categorification of the Jones polynomial, Duke Mathematical Journal (2000)](https://doi.org/10.1215/S0012-7094-00-10131-7)
 
+### A simply connected complex of pants decompositions makes the mapping class group finitely presented
+
+**Remember:** Finitely many orbits on a simply connected complex give a finite presentation.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F05, 57M07. arXiv math.GT, math.GR. Level 4: research.
+
+**Definition.** A pants decomposition of a closed orientable surface S is a maximal set of disjoint simple closed curves, up to isotopy (continuous deformation), none of which bounds a disk and no two of which are isotopic; it cuts S into spheres with three holes. The pants complex has the pants decompositions as vertices, an edge when an elementary move, which replaces one curve, takes one to the other, and 2-cells glued along certain short cycles of moves (of length 3, 4 and 5).
+
+**Problem.** The mapping class group of a closed orientable surface, the group of its orientation-preserving homeomorphisms up to isotopy, is finitely presented. This means that finitely many generators and finitely many relations describe it.
+
+**How the definition helps.** A group that acts on a connected and simply connected 2-dimensional complex with finitely many orbits of cells, finitely presented vertex stabilisers and finitely generated edge stabilisers is finitely presented (K. S. Brown's criterion; our own citation). The mapping class group acts on the complex because a homeomorphism takes a pants decomposition to a pants decomposition, and the stabiliser of a vertex, built from the twists about its curves and a finite group, is finitely presented. So the work went into one fact about curves on a surface: the complex is connected and simply connected. Hatcher and Thurston proved this for a close variant, the cut system complex, and Hatcher, Lochak and Schneps for the pants complex (our own attribution).
+
+**Wikipedia:** [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface), [Pair of pants (mathematics)](https://en.wikipedia.org/wiki/Pair_of_pants_%28mathematics%29). It says: “One way to prove this theorem is to deduce it from the properties of the action of the mapping class group on the pants complex: the stabiliser of a vertex is seen to be finitely presented, and the action is cofinite.”
+
+**Sources:**
+
+- [Allen Hatcher and William Thurston, A presentation for the mapping class group of a closed orientable surface, Topology 19 (1980), 221–237](https://doi.org/10.1016/0040-9383(80)90009-9)
+
+### An affine map of a translation surface with hyperbolic derivative is pseudo-Anosov by definition
+
+**Remember:** The eigenlines are the two foliations.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 37E30, 32G15. arXiv math.GT, math.DS. Level 4: research.
+
+**Definition.** A homeomorphism of a closed surface is pseudo-Anosov if it preserves two transverse measured foliations, which are families of curves with a way to measure distance across them, and multiplies this distance by λ for one foliation and by 1/λ for the other, for some λ &gt; 1. A translation surface is a surface glued from plane polygons by translations, and an affine automorphism of it is a homeomorphism that is an affine map in each polygon; its derivative is one matrix A.
+
+**Problem.** Let an affine automorphism of a translation surface preserve orientation, and let its derivative A have \|trace A\| &gt; 2. Then the automorphism is pseudo-Anosov, and its stretch factor λ is the largest absolute value of an eigenvalue of A.
+
+**How the definition helps.** The matrix A has two real eigenlines, with eigenvalues of absolute values λ &gt; 1 and 1/λ, and the straight lines parallel to each eigenline form a measured foliation of the surface, measured by the distance across the lines (our own). The automorphism maps each foliation to itself and multiplies the two distances by λ and 1/λ, which is the definition. Without the flat structure one must show that no power of the map can be deformed to the identity and that the map preserves no family of disjoint closed curves; the work moves into finding affine automorphisms, for example by Thurston's construction from two families of curves (our own).
+
+**Wikipedia:** [Pseudo-Anosov map](https://en.wikipedia.org/wiki/Pseudo-Anosov_map), [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “A homeomorphism f: S → S of a closed surface S is called pseudo-Anosov if there exists a transverse pair of measured foliations on S, F<sup>s</sup> (stable) and F<sup>u</sup> (unstable), and a real number λ &gt; 1 such that the foliations are preserved by f and their transverse measures are multiplied by 1/λ and λ.”
+
+**Sources:**
+
+- [W. P. Thurston, On the geometry and dynamics of diffeomorphisms of surfaces, Bulletin of the American Mathematical Society 19 (1988), no. 2, 417–431](https://doi.org/10.1090/S0273-0979-1988-15685-6)
+- [W. A. Veech, Teichmüller curves in moduli space, Eisenstein series and an application to triangular billiards, Inventiones Mathematicae 97 (1989), no. 3, 553–583](https://doi.org/10.1007/BF01388890)
+
+### Compactifying Teichmüller space to a ball turns the Nielsen–Thurston classification into a fixed-point argument
+
+**Remember:** A map of a ball has a fixed point, and the place of that point names the type of the map.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 37E30, 30F60. arXiv math.GT, math.DS. Level 4: research.
+
+**Definition.** Let S be a closed orientable surface of genus g ≥ 2. Its Teichmüller space T(S) is the space of hyperbolic metrics on S, those of constant curvature −1, up to isotopy, which is deformation by homeomorphisms that can be moved continuously to the identity. The Thurston compactification sends each metric to the function that gives the geodesic length of every simple closed curve, viewed up to scale, and takes the closure of the image.
+
+**Problem.** Every orientation-preserving mapping class of S, that is every orientation-preserving homeomorphism of S up to isotopy, is of finite order, reducible or pseudo-Anosov (Thurston). Reducible means that it preserves, up to isotopy, a nonempty finite set of disjoint and pairwise non-isotopic simple closed curves, none of which bounds a disk; pseudo-Anosov means that it stretches one measured foliation by a factor λ &gt; 1 and shrinks a transverse one by 1/λ.
+
+**How the definition helps.** Thurston proved that the compactification is a closed ball of dimension 6g − 6 and that each mapping class acts on it by a homeomorphism, so Brouwer's fixed point theorem gives a fixed point. A fixed point inside T(S) gives a class of finite order. A fixed point on the boundary is a measured foliation, a family of curves that fills S with a width across the curves, which the class multiplies by a constant; if the foliation has a closed leaf the class is reducible, and otherwise one finds a second fixed point, a transverse foliation, and deduces that the class is pseudo-Anosov. The work went into the proof that the closure is a ball, and into this boundary case.
+
+**Wikipedia:** [Thurston boundary](https://en.wikipedia.org/wiki/Thurston_boundary), [Nielsen–Thurston classification](https://en.wikipedia.org/wiki/Nielsen%E2%80%93Thurston_classification). It says: “The proof relies on the Brouwer fixed point theorem applied to the action of φ on the Thurston compactification 𝒯̄. If the fixed point is in the interior then the class is of finite order; if it is on the boundary and the underlying foliation has a closed leaf then it is reducible; in the remaining case it is possible to show that there is another fixed point corresponding to a transverse measured foliation, and to deduce the pseudo-Anosov property.”
+
+**Sources:**
+
+- [William P. Thurston, On the geometry and dynamics of diffeomorphisms of surfaces, Bulletin of the American Mathematical Society 19 (1988), 417–431](https://doi.org/10.1090/S0273-0979-1988-15685-6)
+- [Albert Fathi, François Laudenbach and Valentin Poénaru, Thurston's Work on Surfaces, Princeton University Press (2012), translated from the 1979 French original](https://doi.org/10.1515/9781400839032)
+
+### Comparing measured foliations by curve intersections puts them on the boundary of Teichmüller space
+
+**Remember:** A foliation is known by how much every curve must cross it.
+
+*Makes the theorem clean to state or prove.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 30F60, 57R30. arXiv math.GT. Level 4: research.
+
+**Definition.** A measured foliation on a closed surface S is a foliation by curves called leaves, with finitely many singular points, and a transverse measure, which gives a width to each arc that crosses the leaves. Its intersection number with a class of simple closed curves is the least total transverse measure of a curve in the class. Two measured foliations are equivalent when they have the same intersection number with every class.
+
+**Problem.** For a closed surface of genus g ≥ 2, the boundary of Teichmüller space in Thurston's compactification is exactly the set of measured foliations up to equivalence and scale, and this set is a sphere of dimension 6g − 7. Teichmüller space is the space of metrics of constant curvature −1 on the surface up to isotopy, a continuous deformation.
+
+**How the definition helps.** With this equivalence a measured foliation is, by definition, a function on the set of classes of curves, and a hyperbolic metric gives such a function too, through the lengths of its closed geodesics. So both lie in one space of functions, and it has a meaning that metrics converge to a foliation: after a change of scale, lengths converge to intersection numbers. The work went into the proof that the limits are exactly the foliations and form a sphere. It also went into the geometric meaning of equivalence, by isotopy and Whitehead moves, which collapse a leaf between two singular points.
+
+**Wikipedia:** [Thurston boundary](https://en.wikipedia.org/wiki/Thurston_boundary). It says: “Two measured foliations are said to be equivalent if they define the same function on 𝒮 (there is a topological criterion for this equivalence via Whitehead moves).”
+
+**Sources:**
+
+- [Albert Fathi, François Laudenbach and Valentin Poénaru, Thurston's Work on Surfaces, Princeton University Press (2012), translated from the 1979 French original](https://doi.org/10.1515/9781400839032)
+- [William P. Thurston, On the geometry and dynamics of diffeomorphisms of surfaces, Bulletin of the American Mathematical Society 19 (1988), 417–431](https://doi.org/10.1090/S0273-0979-1988-15685-6)
+
+### Markings turn Nielsen realization into a fixed-point statement on Teichmüller space
+
+**Remember:** A fixed marked surface is a surface on which the group acts by isometries.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 30F60, 57M60. arXiv math.GT. Level 4: research.
+
+**Definition.** The Teichmüller space T(S) of a closed orientable surface S of genus g ≥ 2 is the set of pairs (X, f), where X is a hyperbolic surface, one with a metric of constant curvature −1, and f: S → X is a homeomorphism, called a marking. Two pairs (X, f) and (Y, h) are the same point when h∘f<sup>-1</sup> is isotopic to an isometry, that is, can be deformed to one through homeomorphisms. A mapping class g, an orientation-preserving homeomorphism of S up to isotopy, acts by (X, f) ↦ (X, f∘g<sup>-1</sup>).
+
+**Problem.** Every finite subgroup of the mapping class group of S fixes a point of T(S), which says exactly that the subgroup acts by isometries of some hyperbolic metric on S (Kerckhoff). Hence its order is at most 84(g − 1), by Hurwitz's bound for such isometry groups.
+
+**How the definition helps.** By the definition of equal pairs, g fixes the point (X, f) exactly when f∘g∘f<sup>-1</sup> is isotopic to an isometry of X. In genus at least two an isometry that is isotopic to the identity is the identity, so the isometry is unique, and a common fixed point of a finite group G gives a copy of G inside the isometry group of X (our own reading of the definition). These isometries preserve orientation, so they are conformal automorphisms of a Riemann surface, and Hurwitz's bound applies. The work went into Kerckhoff's proof that a fixed point exists, which uses Thurston's earthquake deformations.
+
+**Wikipedia:** [Nielsen realization problem](https://en.wikipedia.org/wiki/Nielsen_realization_problem), [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface). It says: “The mapping class group acts on Teichmüller space. An equivalent way of stating the question asks whether every finite subgroup of the mapping class group fixes some point of Teichmüller space.”
+
+**Sources:**
+
+- [Steven P. Kerckhoff, The Nielsen realization problem, Annals of Mathematics 117 (1983), 235–265](https://doi.org/10.2307/2007076)
+
+### Markings with transversal curves give a locally finite model of the mapping class group
+
+**Remember:** Add transversal curves, and the twists no longer fix the picture.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F65. arXiv math.GT, math.GR. Level 4: research.
+
+**Definition.** A pants decomposition of a surface S is a maximal set of disjoint simple closed curves α<sub>1</sub>, …, α<sub>k</sub>, up to isotopy (continuous deformation), none of which bounds a disk and no two of which are isotopic. A marking adds to each α<sub>i</sub> a transversal curve β<sub>i</sub> that meets α<sub>i</sub> as few times as possible and meets no other α<sub>j</sub>. The marking complex has the markings as vertices and joins two of them when one elementary move takes one to the other.
+
+**Problem.** For a surface S of finite type, a closed orientable surface with finitely many punctures, the marking complex is connected and locally finite, and the mapping class group of S acts on it with finite stabilisers and finitely many orbits. Hence the complex is quasi-isometric to the mapping class group (Masur and Minsky): distances in the two agree up to a bounded factor and a bounded error.
+
+**How the definition helps.** The twists about the curves of a pants decomposition fix it, and they form an infinite group, so the complexes built from curves or from pants decompositions cannot be models of the mapping class group, the group of homeomorphisms of S up to isotopy. The twists do not fix the transversal curves, so only finitely many mapping classes fix a marking. A group that acts on a connected, locally finite graph with finite stabilisers and finitely many orbits is quasi-isometric to the graph (the Švarc–Milnor lemma; our own argument). The work went into the proof that elementary moves join any two markings.
+
+**Wikipedia:** [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface). It says: “The markings complex is a complex whose vertices are markings of S, which are acted upon by, and have trivial stabilisers in, the mapping class group Mod(S). It is (in opposition to the curve or pants complex) a locally finite complex which is quasi-isometric to the mapping class group.”
+
+**Sources:**
+
+- [Howard A. Masur and Yair N. Minsky, Geometry of the complex of curves II: Hierarchical structure, Geometric and Functional Analysis 10 (2000), 902–974](https://doi.org/10.1007/PL00001643)
+
+### Scaling two transverse measures keeps a pseudo-Anosov map from fixing any curve
+
+**Remember:** A curve that returns to itself cannot have grown by a factor λ.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 37E30. arXiv math.GT, math.DS. Level 4: research.
+
+**Definition.** A measured foliation on a closed surface is a foliation by curves called leaves, with finitely many singular points, together with a transverse measure, which gives a width to each arc that crosses the leaves. A homeomorphism f of the surface is pseudo-Anosov if it preserves a transverse pair of measured foliations and multiplies their transverse measures by λ and 1/λ for some number λ &gt; 1.
+
+**Problem.** No power f<sup>n</sup> with n ≠ 0 of a pseudo-Anosov map f takes an essential simple closed curve to a curve isotopic to it; essential means that the curve does not bound a disk. So f is never isotopic to a periodic map, or to a reducible map, one that preserves a finite set of disjoint essential curves.
+
+**How the definition helps.** For a curve c, let m(c) be the least transverse measure of a curve isotopic to c, for the foliation whose measure f multiplies by λ. The definition gives m(f<sup>n</sup>(c)) = λ<sup>n·m</sup>(c), so if f<sup>n</sup>(c) is isotopic to c then m(c) = 0 (our own two-line argument). The work went into the lemma that m(c) &gt; 0 for every essential curve c. It holds because the foliations of a pseudo-Anosov map have no closed leaf and no leaf that joins two singular points.
+
+**Wikipedia:** [Pseudo-Anosov map](https://en.wikipedia.org/wiki/Pseudo-Anosov_map), [Nielsen–Thurston classification](https://en.wikipedia.org/wiki/Nielsen%E2%80%93Thurston_classification). It says: “The three types in this classification are not mutually exclusive, though a pseudo-Anosov homeomorphism is never periodic or reducible.”
+
+**Sources:**
+
+- [Albert Fathi, François Laudenbach and Valentin Poénaru, Thurston's Work on Surfaces, Princeton University Press (2012), translated from the 1979 French original](https://doi.org/10.1515/9781400839032)
+- [William P. Thurston, On the geometry and dynamics of diffeomorphisms of surfaces, Bulletin of the American Mathematical Society 19 (1988), 417–431](https://doi.org/10.1090/S0273-0979-1988-15685-6)
+
+### Source–sink dynamics on Thurston's boundary let pseudo-Anosov classes play ping-pong
+
+**Remember:** Four fixed points on a sphere make a ping-pong table.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F65, 20E05. arXiv math.GT, math.GR. Level 4: research.
+
+**Definition.** A measured foliation on a closed surface S is a family of curves that fills S, with a notion of width across the curves. Teichmüller space is the space of metrics of constant curvature −1 on S up to deformation, and for genus at least two its Thurston boundary is the space of measured foliations up to equivalence and scale. The mapping class group, the group of homeomorphisms of S up to isotopy, acts on it by homeomorphisms.
+
+**Problem.** Let f and g be pseudo-Anosov mapping classes with no common fixed point on the Thurston boundary; a pseudo-Anosov class stretches one measured foliation and shrinks a transverse one. Then for all large n the powers f<sup>n</sup> and g<sup>n</sup> generate a free group of rank two.
+
+**How the definition helps.** On the boundary a pseudo-Anosov class has one attracting and one repelling fixed point, and its high powers push everything outside a small neighbourhood of the repelling point into a small neighbourhood of the attracting point. Choose disjoint neighbourhoods of the four fixed points of f and g; then the ping-pong lemma applies to f<sup>n</sup> and g<sup>n</sup> and gives a free group (our own summary). The work went into the proof of this source–sink behaviour. The same method gives the Tits alternative for mapping class groups (Ivanov, McCarthy).
+
+**Wikipedia:** [Ping-pong lemma](https://en.wikipedia.org/wiki/Ping-pong_lemma), [Pseudo-Anosov map](https://en.wikipedia.org/wiki/Pseudo-Anosov_map), [Thurston boundary](https://en.wikipedia.org/wiki/Thurston_boundary), [Tits alternative](https://en.wikipedia.org/wiki/Tits_alternative). It says: “The ping-pong lemma is also used for studying Schottky-type subgroups of mapping class groups of Riemann surfaces, where the set on which the mapping class group acts is the Thurston boundary of the Teichmüller space.”
+
+**Sources:**
+
+- [John McCarthy, A "Tits-alternative" for subgroups of surface mapping class groups, Transactions of the American Mathematical Society 291 (1985), 583–612](https://doi.org/10.1090/S0002-9947-1985-0800253-8)
+
+### Switch conditions turn measured laminations into points of a polyhedral cone
+
+**Remember:** What flows into a switch flows out, and that is a linear equation.
+
+*True by definition. Confidence: medium.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 57R30. arXiv math.GT. Level 4: research.
+
+**Definition.** A train track on a surface is a graph of smooth curves, called branches, that meet at switches; at a switch three branches share one tangent line, one on one side and two on the other. A weight system gives each branch a number that is zero or more, so that at each switch the weight of the single branch equals the sum of the weights of the other two (the switch condition).
+
+**Problem.** On a closed surface of genus g ≥ 2, take a train track whose complementary regions are not disks with fewer than three corners. The measured laminations carried by it correspond one-to-one to its weight systems, so they form a convex cone cut out by linear equations and the inequalities that weights are zero or more (Thurston; Penner and Harer). A measured lamination is a closed union of disjoint simple geodesics with a measure across them, and it is carried when its leaves run along the branches.
+
+**How the definition helps.** The switch condition is linear, so the weight systems form a convex polyhedral cone by definition (our own remark). A weight system gives a lamination when each branch is replaced by a band of parallel leaves of that width, and the switch condition says that the bands fit at each switch. The work went into the converse, which the quoted text does not state: every measured lamination is carried by some track, and its weights determine it (our own summary of Penner and Harer). A maximal track has 18g − 18 branches and 12g − 12 switches, so its cone has dimension 6g − 6.
+
+**Wikipedia:** [Train track (mathematics)](https://en.wikipedia.org/wiki/Train_track_%28mathematics%29), [Lamination (topology)](https://en.wikipedia.org/wiki/Lamination_%28topology%29). It says: “Weights must satisfy the following switch condition: The weight assigned to the ingoing branch at a switch should equal the sum of the weights assigned to the branches outgoing from that switch.”
+
+**Sources:**
+
+- [R. C. Penner and John L. Harer, Combinatorics of Train Tracks, Annals of Mathematics Studies 125, Princeton University Press (1992)](https://doi.org/10.1515/9781400882458)
+
+### The curve complex gives the mapping class group a hyperbolic space to act on
+
+**Remember:** The group is not hyperbolic, but its complex of curves is.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F65, 20F67. arXiv math.GT, math.GR. Level 4: research.
+
+**Definition.** The curve complex C(S) of a surface S has a vertex for each essential simple closed curve up to homotopy; essential means that the curve bounds neither a disk nor a disk with one puncture. A finite set of vertices spans a simplex when the curves can be made pairwise disjoint.
+
+**Problem.** For a surface S of genus g with p punctures and 3g − 3 + p ≥ 2, the curve complex is a Gromov hyperbolic space (Masur and Minsky), and the mapping class group of S acts on it by isometries. With Bowditch's theorem that this action is acylindrical, the mapping class group, which is not a hyperbolic group, is acylindrically hyperbolic.
+
+**How the definition helps.** A homeomorphism takes disjoint curves to disjoint curves, so the mapping class group, the group of homeomorphisms of S up to isotopy, acts on C(S) with no further proof. The group contains copies of ℤ<sup>2</sup>, generated by twists about two disjoint curves, and a hyperbolic group contains no such copy (our own remark). The complex is the space where hyperbolicity can be stated: Gromov hyperbolic means that all its triangles are uniformly thin. The work went into Masur and Minsky's proof of this, and into the proof that the action is acylindrical, a weak form of properness, which is due to Bowditch (our own attribution).
+
+**Wikipedia:** [Curve complex](https://en.wikipedia.org/wiki/Curve_complex), [Acylindrically hyperbolic group](https://en.wikipedia.org/wiki/Acylindrically_hyperbolic_group), [Hyperbolic metric space](https://en.wikipedia.org/wiki/Hyperbolic_metric_space). It says: “While the mapping class group itself is not a hyperbolic group, the fact that C(S) is hyperbolic still has implications for its structure and geometry.”
+
+**Sources:**
+
+- [Howard A. Masur and Yair N. Minsky, Geometry of the complex of curves I: Hyperbolicity, Inventiones Mathematicae 138 (1999), 103–149](https://doi.org/10.1007/s002220050343)
+- [Brian H. Bowditch, Tight geodesics in the curve complex, Inventiones Mathematicae 171 (2008), 281–300](https://doi.org/10.1007/s00222-007-0081-y)
+
 ### Using real curves, not isotopy classes, makes graph automorphisms the homeomorphisms
 
 **Remember:** Keep the curves themselves, and the graph's symmetries are all homeomorphisms.
@@ -3577,6 +3924,25 @@
 - [F. Le Roux, M. Wolff, Automorphisms of some variants of fine graphs, Algebr. Geom. Topol. 24 (2024) 4697-4730, arXiv:2210.05460](https://arxiv.org/abs/2210.05460)
 - [Long, Margalit, Pham, Verberne, Yao, Automorphisms of the fine curve graph, Trans. Amer. Math. Soc. (2025)](https://doi.org/10.1090/tran/9374)
 - [Bowden, Hensel, Webb, Quasi-morphisms on surface diffeomorphism groups, J. Amer. Math. Soc. (2021)](https://doi.org/10.1090/jams/981)
+
+### Defining Haken manifolds by an incompressible surface makes every cut piece Haken again, giving a hierarchy
+
+**Remember:** Cut along a good surface and the pieces still have good surfaces to cut along.
+
+*True by definition. Confidence: medium.* MSC 57K30 (General topology of 3-manifolds), 57M07. arXiv math.GT. Level 4: research.
+
+**Definition.** A Haken manifold is a compact orientable irreducible 3-manifold (every embedded 2-sphere bounds a ball) that contains a properly embedded orientable incompressible surface. Incompressible means that the surface is not a sphere and that its fundamental group injects into that of the manifold; a disk counts only if its boundary bounds no disk in the boundary of the manifold.
+
+**Problem.** Every Haken manifold has a hierarchy: a finite sequence of cuts along incompressible surfaces that ends in a disjoint union of 3-balls (Haken). Waldhausen used hierarchies to prove that closed Haken manifolds with isomorphic fundamental groups are homeomorphic.
+
+**How the definition helps.** The definition gives the first cut, and the class is closed under cutting, so proofs can go by induction from 3-balls. Cutting along an incompressible surface keeps the pieces irreducible, and a piece with a boundary component that is not a sphere has infinite first homology, which gives a non-separating incompressible surface in it; a piece whose boundary consists of spheres is a ball. So every piece that is not a ball is Haken again. The work goes into Haken's theorem that the surfaces can be chosen so that the cutting stops after finitely many steps, which he proved with normal surface theory.
+
+**Wikipedia:** [Haken manifold](https://en.wikipedia.org/wiki/Haken_manifold). It says: “Given an orientable Haken manifold M, by definition it contains an orientable, incompressible surface S.”
+
+**Sources:**
+
+- [Wolfgang Haken, Über das Homöomorphieproblem der 3-Mannigfaltigkeiten. I (1962)](https://doi.org/10.1007/BF01162369)
+- [Friedhelm Waldhausen, On irreducible 3-manifolds which are sufficiently large (1968)](https://doi.org/10.2307/1970594)
 
 ### Homology cobordism turns homology cylinders into one group containing mapping classes
 
@@ -3804,6 +4170,45 @@
 
 - [Walter D. Neumann, Realizing arithmetic invariants of hyperbolic 3-manifolds (2011)](https://doi.org/10.1090/conm/541/10687)
 
+### Defining geometric finiteness by the convex core makes finite-volume hyperbolic 3-manifolds geometrically finite
+
+**Remember:** With finite volume the convex core is everything, and its thick part has room for only finitely many balls.
+
+*True by definition. Confidence: medium.* MSC 57K32 (Hyperbolic 3-manifolds), 30F40, 22E40. arXiv math.GT. Level 4: research.
+
+**Definition.** Let M = ℍ<sup>3</sup>/Γ be a complete hyperbolic 3-manifold. Its convex core is the quotient by Γ of the convex hull of the limit set of Γ: the smallest convex subset of ℍ<sup>3</sup> that contains every geodesic with both ends in the set where orbits of Γ accumulate on the sphere at infinity. M is geometrically finite if the thick part of the convex core is compact, where the thick part consists of the points at which the injectivity radius, the radius of the largest embedded ball centred at the point, is at least a fixed small constant ε.
+
+**Problem.** Every complete hyperbolic 3-manifold of finite volume is geometrically finite.
+
+**How the definition helps.** For a manifold of finite volume the limit set is the whole sphere, so the convex hull is all of ℍ<sup>3</sup> and the convex core is the manifold itself (our own). Its thick part is compact, because disjoint embedded balls of radius ε/2 each use a fixed amount of volume, so only finitely many fit (our own). No fundamental polyhedron has to be found. The work moved to the theorem that this definition agrees in dimension 3 with the older one, a fundamental polyhedron with finitely many sides; in dimension 4 and above the article notes that such polyhedra can have infinitely many sides.
+
+**Wikipedia:** [Hyperbolic 3-manifold](https://en.wikipedia.org/wiki/Hyperbolic_3-manifold), [Geometric finiteness](https://en.wikipedia.org/wiki/Geometric_finiteness). It says: “A hyperbolic 3-manifold is said to be geometrically finite if it contains a convex submanifold (its convex core) onto which it retracts, and whose thick part is compact (note that all manifolds have a convex core, but in general it is not compact).”
+
+**Sources:**
+
+- [B. H. Bowditch, Geometrical finiteness for hyperbolic groups, Journal of Functional Analysis 113 (1993), 245–317](https://doi.org/10.1006/jfan.1993.1052)
+- [L. V. Ahlfors, Fundamental polyhedrons and limit point sets of Kleinian groups, Proceedings of the National Academy of Sciences 55 (1966), 251–254](https://doi.org/10.1073/pnas.55.2.251)
+
+### Ending laminations give degenerate ends an invariant, so hyperbolic 3-manifolds can be classified
+
+**Remember:** Where an end has no surface at infinity, record the curves whose geodesics escape through it.
+
+*Makes the theorem clean to state or prove.* MSC 57K32 (Hyperbolic 3-manifolds), 30F40, 57K20. arXiv math.GT. Level 4: research.
+
+**Definition.** A geodesic lamination on a hyperbolic surface S is a closed subset that is a disjoint union of simple geodesics. Let an end of a hyperbolic 3-manifold, that is, one of the ways to go to infinity in it, have the form S × \[0, ∞), and suppose that some sequence of simple closed curves on S has closed geodesic representatives in the 3-manifold that leave every compact set through this end. The ending lamination of the end is the support of the limit of these curves in the space of measured laminations, the geodesic laminations that carry a transverse measure.
+
+**Problem.** A complete hyperbolic 3-manifold with finitely generated fundamental group is determined up to isometry by its topology and its end invariants. The end invariant is a Riemann surface at infinity for each end that flares out (a geometrically finite end) and an ending lamination for each other end (a degenerate end).
+
+**How the definition helps.** A degenerate end has no Riemann surface at infinity, so before this definition there was no invariant to attach to it and the classification could not be stated. The work is in two places. One is the proof that the support of the limit does not depend on the sequence of curves, by Thurston and Bonahon (our own). The other is the theorem itself, proved by Minsky and by Brock, Canary and Minsky for surface groups, and extended to all finitely generated groups with the tameness theorem of Agol and of Calegari and Gabai, which says that every end has the product form S × \[0, ∞) (our own).
+
+**Wikipedia:** [Ending lamination theorem](https://en.wikipedia.org/wiki/Ending_lamination_theorem). It says: “When the volume is infinite the fundamental group is not enough to determine the manifold: one also needs to know the hyperbolic structure on the surfaces at the "ends" of the manifold, and also the ending laminations on these surfaces.”
+
+**Sources:**
+
+- [W. P. Thurston, Three dimensional manifolds, Kleinian groups and hyperbolic geometry, Bulletin of the American Mathematical Society 6 (1982), 357–381](https://doi.org/10.1090/S0273-0979-1982-15003-0)
+- [Y. Minsky, The classification of Kleinian surface groups, I: models and bounds, Annals of Mathematics 171 (2010), 1–107](https://doi.org/10.4007/annals.2010.171.1)
+- [J. Brock, R. Canary, Y. Minsky, The classification of Kleinian surface groups, II: The Ending Lamination Conjecture, Annals of Mathematics 176 (2012), 1–149](https://doi.org/10.4007/annals.2012.176.1.1)
+
 ### Extended classes retain Chern–Simons torsion
 
 **Remember:** Keep the torsion that volume forgets, because Chern–Simons sees it.
@@ -3950,6 +4355,25 @@
 
 - [Walter D. Neumann, Extended Bloch group and the Cheeger–Chern–Simons class (2004)](https://doi.org/10.2140/gt.2004.8.413)
 
+### Pleated surfaces are intrinsically hyperbolic, so the Euler characteristic fixes their area
+
+**Remember:** Bend the surface as much as needed; its own metric stays hyperbolic.
+
+*True by definition. Confidence: medium.* MSC 57K32 (Hyperbolic 3-manifolds), 57K20. arXiv math.GT, math.DG. Level 4: research.
+
+**Definition.** A pleated surface in a hyperbolic 3-manifold M is a map f from a complete hyperbolic surface S to M that preserves the lengths of paths, such that every point of S lies in the interior of a geodesic arc of S that f sends to a geodesic arc of M. The image may be bent along geodesics, but the metric on the domain S is hyperbolic by definition.
+
+**Problem.** Let f: S → M be a pleated surface whose domain S has finite area. Then the area of S, which is the area of the image measured along the surface, is exactly 2π\|χ(S)\|, that is, 4π(g − 1) for a closed surface of genus g, whatever the 3-manifold M and however the surface is bent.
+
+**How the definition helps.** The definition puts a hyperbolic metric on the domain and asks the map to preserve path lengths, so the area is that of a hyperbolic surface, and the Gauss–Bonnet theorem gives 2π\|χ(S)\| (our own). For a general smooth surface in M the area is not fixed by the topology. The work moved to existence: one must show that a map of a surface into M that is injective on fundamental groups, and sends no non-peripheral curve to a parabolic element, can be deformed to a pleated surface, and that each boundary component of the convex core, the smallest convex part of M that carries all its closed geodesics, is one (Thurston; our own summary).
+
+**Wikipedia:** [Pleated surface](https://en.wikipedia.org/wiki/Pleated_surface). It says: “More precisely, a pleated surface is an isometry from a complete hyperbolic surface S to a hyperbolic 3-fold such that every point of S is in the interior of a geodesic that is mapped to a geodesic.”
+
+**Sources:**
+
+- [R. D. Canary, D. B. A. Epstein, P. Green, Notes on notes of Thurston, chapter Pleated surfaces, in Fundamentals of Hyperbolic Manifolds, Cambridge University Press (2006), 89–116](https://doi.org/10.1017/CBO9781139106986.009)
+- [F. Bonahon, Bouts des variétés hyperboliques de dimension 3, Annals of Mathematics 124 (1986), 71–158](https://doi.org/10.2307/1971388)
+
 ### Pseudo-Anosov gluing gives hyperbolic bundles
 
 **Remember:** Stretch one way, shrink the other, and no curve ever returns.
@@ -4002,6 +4426,25 @@
 **Sources:**
 
 - [Walter D. Neumann, Realizing arithmetic invariants of hyperbolic 3-manifolds (2011)](https://doi.org/10.1090/conm/541/10687)
+
+### The skinning map turns the gluing of hyperbolic 3-manifolds into a fixed-point problem on Teichmüller space
+
+**Remember:** Each boundary surface looks out and sees a second surface; gluing asks that the two views match.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 57K32 (Hyperbolic 3-manifolds), 30F60, 30F40. arXiv math.GT. Level 4: research.
+
+**Definition.** Let N be a compact 3-manifold whose boundary surfaces inject on fundamental groups, and consider the complete hyperbolic metrics on its interior whose ends flare out to Riemann surfaces at infinity (geometrically finite structures without cusps). Such a structure is fixed by a point X of the Teichmüller space T(∂N), the space of marked complex structures on the boundary, which records the Riemann surfaces at infinity. For each boundary component, the covering space of the hyperbolic manifold that belongs to it is the quotient of hyperbolic 3-space by a quasi-Fuchsian group, a deformed surface group, and it has two Riemann surfaces at infinity: one is the component of X, and the skinning map σ sends X to the collection of the other ones.
+
+**Problem.** Let τ be an orientation-reversing involution of ∂N that glues the boundary to itself, and let M = N/τ. If the composite τ∘σ has a fixed point X in T(∂N), then the hyperbolic structure on N with boundary data X glues up to a complete hyperbolic structure on M.
+
+**How the definition helps.** A fixed point says that, on each pair of boundary components glued by τ, the surface seen from outside one component is exactly the surface that the other component carries. This is the matching condition under which the two groups fit together by Maskit's combination theorems, which glue discrete groups along matching subgroups (our own). So a problem about 3-manifolds becomes a fixed-point problem for one map of a finite-dimensional space. The work moved to the existence of the fixed point when M is atoroidal, which means that every embedded torus that injects on fundamental groups is parallel to the boundary: Thurston proved it, with the bounded image theorem in the main case where N has no essential annuli, and McMullen gave another proof by showing that the skinning map contracts (our own summary of the sources).
+
+**Wikipedia:** [Hyperbolization theorem](https://en.wikipedia.org/wiki/Hyperbolization_theorem). It says: “By induction one assumes that the interior of N has a hyperbolic structure, and the problem is to modify it so that it can be extended to the boundary of N and glued together. Thurston showed that this follows from the existence of a fixed point for a map of Teichmuller space called the skinning map.”
+
+**Sources:**
+
+- [C. McMullen, Iteration on Teichmüller space, Inventiones Mathematicae 99 (1990), 425–454](https://doi.org/10.1007/BF01234427)
+- [J.-P. Otal, Thurston's hyperbolization of Haken manifolds, Surveys in Differential Geometry 3 (1996), 77–194](https://doi.org/10.4310/sdg.1996.v3.n1.a2)
 
 ### Trace fields fix conjugate volumes
 
@@ -5142,6 +5585,24 @@
 - [Raoul Bott and André Haefliger, On characteristic classes of Γ-foliations (1972)](https://doi.org/10.1090/S0002-9904-1972-13101-X)
 - [Steven Hurder, Rigid secondary characteristic classes](https://arxiv.org/abs/2403.09371)
 
+### A bounded Euler cocycle makes the Milnor–Wood inequality one line
+
+**Remember:** A cocycle of size one half against a fundamental class of size 4g − 4.
+
+*True by definition.* MSC 57R22 (Topology of vector bundles and fiber bundles), 37E10, 20J06. arXiv math.GT, math.DS. Level 4: research.
+
+**Definition.** Let a group G act on the circle ℝ/ℤ by orientation-preserving homeomorphisms, and lift each g to the homeomorphism g̃ of ℝ that commutes with x ↦ x + 1 and has 0 ≤ g̃(0) &lt; 1. The Euler cocycle is the integer c(g, h) with g̃h̃ = (gh)̃ + c(g, h). Its class in H<sup>2</sup>(G; ℤ) is the Euler class of the action, and for a surface group the Euler number e is the value of this class on the fundamental class of the surface.
+
+**Problem.** For every action of the fundamental group of a closed oriented surface of genus g ≥ 1 on the circle by orientation-preserving homeomorphisms, the Euler number satisfies \|e\| ≤ 2g − 2. This is the Milnor–Wood inequality in the form that Wood proved.
+
+**How the definition helps.** The Euler cocycle is bounded: g̃(h̃(0)) lies in \[0, 2) and (gh)̃(0) lies in \[0, 1), so c takes only the values 0 and 1 (our own). So the real cocycle c − 1/2, which differs from c by a coboundary, has absolute value at most 1/2, and \|e\| is at most 1/2 times the least ℓ¹-norm of a real cycle that represents the fundamental class (our own). The work goes into showing that this least norm is at most 4g − 4: a triangulation with one vertex of a d-sheeted cover has 4d(g − 1) + 2 triangles, and dividing by d gives the bound as d grows (our own). Wood's own proof instead estimates how far a product of g commutators of lifts can move a point (our own).
+
+**Wikipedia:** [Milnor–Wood inequality](https://en.wikipedia.org/wiki/Milnor%E2%80%93Wood_inequality). It says: “Let π: E → Σ<sub>g</sub> be a flat oriented topological circle bundle. Then the Euler number of the bundle satisfies \|e(π)\| ≤ 2g −2.”
+
+**Sources:**
+
+- [J. W. Wood, Bundles with totally disconnected structure group, Commentarii Mathematici Helvetici 46 (1971), 257–273](https://doi.org/10.1007/BF02566843)
+
 ### In cohesive higher geometry every foliation is simple
 
 **Remember:** Let the leaf space be a stack, and every foliation becomes a submersion.
@@ -5576,3 +6037,22 @@
 **Sources:**
 
 - [A. Zinger, Pseudocycles and integral homology, Trans. Amer. Math. Soc. 360 (2008) 2741–2765](https://doi.org/10.1090/S0002-9947-07-04440-6)
+
+### Complex structures modulo isotopy make the identity component of a surface diffeomorphism group contractible
+
+**Remember:** A contractible space fibres over a contractible space, so the fibre is contractible.
+
+*True by definition.* MSC 57S05 (Topological properties of groups of homeomorphisms or diffeomorphisms), 30F60, 58D05. arXiv math.GT, math.DG. Level 4: research.
+
+**Definition.** Let S be a closed oriented surface of genus g ≥ 2. Let M(S) be the space of all smooth complex structures on S that agree with its orientation, and let Diff<sub>0</sub>(S) be the group of diffeomorphisms of S isotopic to the identity, which acts on M(S) by pullback. Teichmüller space is defined as the quotient T(S) = M(S)/Diff<sub>0</sub>(S).
+
+**Problem.** For a closed oriented surface S of genus g ≥ 2, the group Diff<sub>0</sub>(S) is contractible. So the group of all orientation-preserving diffeomorphisms of S has the homotopy type of its group of components, the mapping class group.
+
+**How the definition helps.** With this definition Diff<sub>0</sub>(S) is the fibre of the quotient map M(S) → T(S), and both M(S) and T(S) are contractible. On a surface a complex structure is the same as a rotation J by a quarter turn in each tangent plane that agrees with the orientation, and at one point these choices form a disc, so M(S) is contractible (our own). A principal bundle over a contractible base is a product, so M(S) is T(S) × Diff<sub>0</sub>(S) and Diff<sub>0</sub>(S) is contractible (our own). The work moves into the proof of Earle and Eells that the quotient map is a principal bundle, which uses that for g ≥ 2 no conformal automorphism other than the identity is isotopic to the identity, and into Teichmüller's theorem that T(S) is homeomorphic to a ball.
+
+**Wikipedia:** [Diffeomorphism](https://en.wikipedia.org/wiki/Diffeomorphism), [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Clifford John Earle Jr.](https://en.wikipedia.org/wiki/Clifford_John_Earle_Jr.). It says: “The diffeomorphism groups of orientable surfaces of genus g &gt; 1 have the homotopy-type of their mapping class groups (i.e. the components are contractible).”
+
+**Sources:**
+
+- [Clifford J. Earle and James Eells, The diffeomorphism group of a compact Riemann surface, Bulletin of the American Mathematical Society 73 (1967) 557–559](https://doi.org/10.1090/S0002-9904-1967-11746-4)
+- [Clifford J. Earle and James Eells, A fibre bundle description of Teichmüller theory, Journal of Differential Geometry 3 (1969) 19–43](https://doi.org/10.4310/jdg/1214428816)

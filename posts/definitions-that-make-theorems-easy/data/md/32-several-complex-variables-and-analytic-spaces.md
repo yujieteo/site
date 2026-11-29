@@ -1425,6 +1425,62 @@
 
 **Sources:** none listed.
 
+### Deformations as H<sup>1</sup> of the tangent sheaf make the dimension of Teichmüller space a Riemann–Roch count
+
+**Remember:** Tangent vectors to Teichmüller space are dual to quadratic differentials, and Riemann–Roch counts those.
+
+*True by definition.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 14H15, 32G05. arXiv math.AG, math.CV. Level 3: graduate.
+
+**Definition.** A first-order deformation of a compact Riemann surface X is a change, to first order, of the gluing maps between its coordinate charts. Kodaira and Spencer showed that these are classified by H<sup>1</sup>(X, Θ), the first cohomology of the sheaf Θ of holomorphic vector fields, and they take this space as the tangent space at X of the space of deformations of X, here the Teichmüller space of the genus of X.
+
+**Problem.** For genus g ≥ 2, Teichmüller space has complex dimension 3g − 3, which is the dimension of the space of holomorphic quadratic differentials φ(z) dz<sup>2</sup> on a Riemann surface of genus g.
+
+**How the definition helps.** Once tangent vectors are cohomology classes of a sheaf on X, standard tools count them. Serre duality identifies H<sup>1</sup>(X, Θ) with the dual of the space of holomorphic quadratic differentials, the sections of the square K<sup>2</sup> of the canonical bundle. The bundle K<sup>2</sup> has degree 4g − 4 &gt; 2g − 2, so Riemann–Roch gives dimension (4g − 4) − g + 1 = 3g − 3 (the computation is our own). The work moves into the theorems that make this first-order count the true dimension: the obstruction space H<sup>2</sup>(X, Θ) is zero on a curve, and a universal family exists over Teichmüller space (our own).
+
+**Wikipedia:** [Deformation (mathematics)](https://en.wikipedia.org/wiki/Deformation_%28mathematics%29), [Kodaira–Spencer map](https://en.wikipedia.org/wiki/Kodaira%E2%80%93Spencer_map), [Quadratic differential](https://en.wikipedia.org/wiki/Quadratic_differential). It says: “In other words, deformations are regulated by holomorphic quadratic differentials on a Riemann surface, again something known classically. The dimension of the moduli space, called Teichmüller space in this case, is computed as 3g − 3, by the Riemann–Roch theorem.”
+
+**Sources:**
+
+- [Kunihiko Kodaira and Donald C. Spencer, On deformations of complex analytic structures, I, Annals of Mathematics 67 (1958) 328–401](https://doi.org/10.2307/1970009)
+
+### Polygons glued by translations make the SL(2,ℝ) action on translation surfaces immediate
+
+**Remember:** Move the polygons, and the surface moves with them.
+
+*True by definition.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 37D40, 30F30. arXiv math.DS, math.GT. Level 3: graduate.
+
+**Definition.** A translation surface is a closed surface made from finitely many polygons in the plane by gluing their sides in pairs by translations. The other definition is a compact Riemann surface with a nonzero holomorphic 1-form.
+
+**Problem.** The group SL(2,ℝ) of real 2 × 2 matrices of determinant one acts on the set of translation surfaces of each genus. The action keeps the area, the number of cone points, where corners of the polygons meet with a total angle above 2π, and the angle at each cone point.
+
+**How the definition helps.** A linear map of the plane sends polygons to polygons, and it sends two parallel sides of equal length to two parallel sides of equal length, so the image polygons are again glued by translations. With the 1-form definition, one must instead build a new complex structure from the real and imaginary parts of the form (our own). The work goes into showing that the new surface does not depend on how the old surface was cut into polygons, and that the two definitions agree (our own).
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “If (X, ω) is a translation surface obtained by identifying the faces of a polygon P and g ∈ SL<sub>2</sub>(ℝ) then the translation surface g·(X,ω) is that associated to the polygon g(P).”
+
+**Sources:**
+
+- [A. Zorich, Flat surfaces, in Frontiers in Number Theory, Physics, and Geometry I, Springer (2006), 437–583](https://doi.org/10.1007/978-3-540-31347-2_13)
+
+### Short pants decompositions make the thick part of moduli space compact
+
+**Remember:** A surface can leave every compact set only if a closed geodesic shrinks.
+
+*True by definition.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 30F60, 30F45. arXiv math.GT, math.DG. Level 3: graduate.
+
+**Definition.** The systole of a closed hyperbolic surface is the length of its shortest closed geodesic. The ε-thick part of the moduli space of closed hyperbolic surfaces of genus g ≥ 2, the space of these surfaces up to isometry, is the set of surfaces with systole at least ε. Fenchel–Nielsen coordinates describe a surface by a length ℓ<sub>i</sub> and a twist for each of the 3g − 3 curves of a pants decomposition, a set of disjoint curves that cut the surface into spheres with three holes.
+
+**Problem.** For every ε &gt; 0 and every g ≥ 2, the ε-thick part of the moduli space of closed hyperbolic surfaces of genus g is compact. This is Mumford's compactness theorem.
+
+**How the definition helps.** In Fenchel–Nielsen coordinates the thick part lies in the image of finitely many compact boxes, so it is compact (our own account of the usual proof; Mumford's own proof extends Mahler's theorem on lattices). Bers proved that every hyperbolic surface of genus g has a pants decomposition in which all lengths are at most a constant B<sub>g</sub>, and there are finitely many pants decompositions up to homeomorphism. So lengths in \[ε, B<sub>g</sub>\] and twists in \[0, ℓ<sub>i</sub>\] reach every thick surface, and the thick part is a closed subset of the image. The work went into the bound of Bers and into the theorem that Fenchel–Nielsen coordinates are continuous coordinates.
+
+**Wikipedia:** [Mumford's compactness theorem](https://en.wikipedia.org/wiki/Mumford%27s_compactness_theorem), [Mahler's compactness theorem](https://en.wikipedia.org/wiki/Mahler%27s_compactness_theorem). It says: “Mumford's compactness theorem states that the space of compact Riemann surfaces of fixed genus g &gt; 1 with no closed geodesics of length less than some fixed ε &gt; 0 in the Poincaré metric is compact.”
+
+**Sources:**
+
+- [David Mumford, A remark on Mahler's compactness theorem, Proceedings of the American Mathematical Society 28 (1971) 289–294](https://doi.org/10.2307/2037802)
+- [Lipman Bers, An inequality for Riemann surfaces, in Differential Geometry and Complex Analysis, Springer (1985) 87–93](https://doi.org/10.1007/978-3-642-69828-6_7)
+- [Benson Farb and Dan Margalit, A Primer on Mapping Class Groups, Princeton University Press (2012)](https://doi.org/10.1515/9781400839049)
+
 ### Hodge flags make periods holomorphic
 
 **Remember:** The filtration varies holomorphically even when its split summands do not.
@@ -3944,6 +4000,236 @@
 **Sources:**
 
 - [M. Verbitsky, Teichmuller spaces, ergodic theory and global Torelli theorem](https://arxiv.org/abs/1404.3847)
+
+### A lattice Veech group excludes directions that are minimal but not ergodic
+
+**Remember:** Enough symmetry leaves only two kinds of direction.
+
+*Rules out counterexamples.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 37E35, 37A25. arXiv math.DS, math.GT. Level 4: research.
+
+**Definition.** A translation surface is a closed surface made from plane polygons by gluing their sides by translations. Its Veech group is the group of matrices in SL(2,ℝ) that, applied to the polygons, give back the same translation surface up to cutting and regluing. A Veech surface is a translation surface whose Veech group is a lattice: the quotient of the hyperbolic plane by the group has finite area.
+
+**Problem.** On a Veech surface, the straight-line flow in each direction is either periodic, so that every infinite straight line closes up, or uniquely ergodic, so that every infinite straight line spreads evenly over the surface (the Veech dichotomy). On a general translation surface, a direction can have every line dense and still fail to be ergodic, so that some lines do not spread evenly.
+
+**How the definition helps.** The lattice condition leaves only two behaviours for the path that a direction traces in the finite-area quotient of the hyperbolic plane: the path runs out into a cusp, one of the thin ends of the quotient, or it keeps coming back to a compact part (our own). In the first case a parabolic matrix of the Veech group, one with a single eigenline, fixes the direction and the surface splits into cylinders of closed lines; in the second case a later criterion of Masur gives unique ergodicity (our own). The quote says only ergodic; Veech proved unique ergodicity. The work goes into Masur's criterion, and into proving that a given surface, such as one made from a regular polygon, has a lattice Veech group.
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “Let (X, ω) be a Veech surface and θ a direction. Then either all trajectories defied over ℝ are periodic or the flow in the direction θ is ergodic.”
+
+**Sources:**
+
+- [W. A. Veech, Teichmüller curves in moduli space, Eisenstein series and an application to triangular billiards, Inventiones Mathematicae 97 (1989), no. 3, 553–583](https://doi.org/10.1007/BF01388890)
+
+### A pairing defined on the surface itself makes the Weil–Petersson metric invariant under the mapping class group
+
+**Remember:** The pairing sees the Riemann surface and never the marking.
+
+*True by definition.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 30F60, 53D30. arXiv math.DG, math.CV. Level 4: research.
+
+**Definition.** The cotangent space of Teichmüller space at a marked Riemann surface X of genus g ≥ 2 is the space of holomorphic quadratic differentials on X, the expressions q(z) dz<sup>2</sup> with q holomorphic. Write the hyperbolic metric of X as ρ(z)<sup>2</sup> \|dz\|<sup>2</sup>. The Weil–Petersson pairing of q<sub>1</sub> and q<sub>2</sub> is the integral over X of q<sub>1</sub> q̄<sub>2</sub> / ρ<sup>2</sup>, which is an area form and so needs no choice of coordinates; the dual pairing on tangent vectors is the Weil–Petersson metric.
+
+**Problem.** The mapping class group, the diffeomorphisms of the surface up to isotopy, acts on Teichmüller space by isometries of the Weil–Petersson metric. So the metric and its Kähler form descend to the moduli space of Riemann surfaces, and Wolpert's expression Σ dℓ<sub>i</sub> ∧ dτ<sub>i</sub> for this form in the lengths ℓ<sub>i</sub> and twists τ<sub>i</sub> of a pants decomposition gives the same form for every pants decomposition.
+
+**How the definition helps.** The pairing uses only the Riemann surface X and its hyperbolic metric, and a mapping class changes only the marking, so the invariance is immediate (our own). If the form were defined as Σ dℓ<sub>i</sub> ∧ dτ<sub>i</sub>, the fact that it does not depend on the pants decomposition would be a hard theorem (our own). The work went into the identification of the cotangent space with quadratic differentials, into the proof by Ahlfors that the metric is Kähler, and into Wolpert's proof of the formula, which holds up to a constant factor fixed by convention.
+
+**Wikipedia:** [Weil–Petersson metric](https://en.wikipedia.org/wiki/Weil%E2%80%93Petersson_metric), [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space). It says: “Since the Riemann surface has a natural hyperbolic metric, at least if it has negative Euler characteristic, one can define a Hermitian inner product on the space of quadratic differentials by integrating over the Riemann surface. This induces a Hermitian inner product on the tangent space to each point of Teichmüller space, and hence a Riemannian metric.”
+
+**Sources:**
+
+- [Lars V. Ahlfors, Some remarks on Teichmüller's space of Riemann surfaces, Annals of Mathematics 74 (1961) 171–191](https://doi.org/10.2307/1970309)
+- [Scott Wolpert, On the Weil–Petersson geometry of the moduli space of curves, American Journal of Mathematics 107 (1985) 969–997](https://doi.org/10.2307/2374363)
+- [Scott Wolpert, On the symplectic geometry of deformations of a hyperbolic surface, Annals of Mathematics 117 (1983) 207–234](https://doi.org/10.2307/2007075)
+
+### Boundary lengths as variables let Mirzakhani's volume recursion close
+
+**Remember:** Cut off a pair of pants, and the new boundaries can have any length.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 14H10, 53D30. arXiv math.GT, math.AG. Level 4: research.
+
+**Definition.** For numbers L<sub>1</sub>, …, L<sub>n</sub> ≥ 0, let M<sub>g,n</sub>(L) be the moduli space of hyperbolic surfaces of genus g with n boundary components that are closed geodesics of lengths L<sub>1</sub>, …, L<sub>n</sub>, up to isometry; a length 0 means a cusp. Let V<sub>g,n</sub>(L) be the volume of this space for the Weil–Petersson symplectic form, which is Σ dℓ<sub>i</sub> ∧ dτ<sub>i</sub> in the lengths and twists of a decomposition of the surface into pairs of pants, the spheres with three holes.
+
+**Problem.** For n ≥ 1 and 2g − 2 + n &gt; 0, the volume V<sub>g,n</sub>(L) is a polynomial in L<sub>1</sub><sup>2</sup>, …, L<sub>n</sub><sup>2</sup> of degree 3g − 3 + n. A recursion that removes one pair of pants determines all these polynomials from V<sub>0,3</sub> = 1 and V<sub>1,1</sub>(L) for the torus with one hole (Mirzakhani).
+
+**How the definition helps.** When a pair of pants that contains a boundary component is cut off, the new boundary geodesics can have any length, so a recursion exists only for the whole family with the lengths as variables (our own). Even the volumes for surfaces with cusps, where every L<sub>i</sub> is 0, come from this larger family (our own). The work went into Mirzakhani's extension of McShane's identity, a sum over simple closed geodesics, to surfaces with boundary, and into the integration of that identity over moduli space with Wolpert's formula for the symplectic form.
+
+**Wikipedia:** [Maryam Mirzakhani](https://en.wikipedia.org/wiki/Maryam_Mirzakhani), [Topological recursion](https://en.wikipedia.org/wiki/Topological_recursion), [McShane's identity](https://en.wikipedia.org/wiki/McShane%27s_identity). It says: “In her thesis, Mirzakhani found a volume formula for the moduli space of bordered Riemann surfaces of genus g with n geodesic boundary components.”
+
+**Sources:**
+
+- [Maryam Mirzakhani, Simple geodesics and Weil–Petersson volumes of moduli spaces of bordered Riemann surfaces, Inventiones Mathematicae 167 (2007) 179–222](https://doi.org/10.1007/s00222-006-0013-2)
+- [Greg McShane, Simple geodesics and a series constant over Teichmüller space, Inventiones Mathematicae 132 (1998) 607–632](https://doi.org/10.1007/s002220050235)
+- [Scott Wolpert, On the Weil–Petersson geometry of the moduli space of curves, American Journal of Mathematics 107 (1985) 969–997](https://doi.org/10.2307/2374363)
+
+### Counting squares shows that every square-tiled surface is a Veech surface
+
+**Remember:** Integer matrices only shuffle a finite set of square tilings.
+
+*True by definition.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 14H30, 37D40. arXiv math.GT, math.DS. Level 4: research.
+
+**Definition.** A square-tiled surface is a closed surface made from finitely many unit squares by gluing each right side to a left side and each top side to a bottom side by translations. The Veech group of such a surface is the group of matrices in SL(2,ℝ) that, applied to the squares, give back the same surface up to cutting and regluing. A Veech surface is one whose Veech group is a lattice in SL(2,ℝ), a discrete subgroup with a quotient of finite volume.
+
+**Problem.** The Veech group of a square-tiled surface shares a subgroup of finite index with SL(2,ℤ). So it is a lattice in SL(2,ℝ), and every square-tiled surface is a Veech surface.
+
+**How the definition helps.** A matrix in SL(2,ℤ) maps the grid ℤ<sup>2</sup> to itself, so it turns a surface made from N unit squares into a surface that can be cut again into N unit squares (our own). Only finitely many surfaces can be made from N squares, so SL(2,ℤ) permutes a finite set, and the matrices that give back the same surface form a subgroup of finite index (our own). With the other definition, a branched cover of the square torus over one point, one must instead count the subgroups of index N in a free group. The work goes into the theorem that every Veech group is discrete, which turns a Veech group that contains a lattice into a lattice, and into the converse of Gutkin and Judge: only surfaces tiled by parallelograms have Veech groups of this kind.
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “Examples of Veech surfaces are the square-tiled surfaces, whose Veech groups are commensurable to the modular group PSL<sub>2</sub>(ℤ).”
+
+**Sources:**
+
+- [W. A. Veech, Teichmüller curves in moduli space, Eisenstein series and an application to triangular billiards, Inventiones Mathematicae 97 (1989), no. 3, 553–583](https://doi.org/10.1007/BF01388890)
+- [E. Gutkin, C. Judge, Affine mappings of translation surfaces: geometry and arithmetic, Duke Mathematical Journal 103 (2000), no. 2, 191–213](https://doi.org/10.1215/S0012-7094-00-10321-3)
+
+### Identifying the Teichmüller metric with the Kobayashi metric makes every holomorphic automorphism an isometry
+
+**Remember:** A distance made only from holomorphic discs is kept by every biholomorphic map.
+
+*True by definition.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 32F45, 30F60. arXiv math.CV, math.GT. Level 4: research.
+
+**Definition.** Define the Teichmüller metric as the Kobayashi metric of Teichmüller space, the complex manifold of marked Riemann surfaces of genus g ≥ 2. The Kobayashi metric is the largest distance for which no holomorphic map from the unit disc, with its hyperbolic metric \|dz\|/(1 − \|z\|<sup>2</sup>), increases distance. The classical definition is ½ log K, where K is the least dilatation, the largest stretch of small circles into ellipses, of a quasiconformal map between two marked surfaces in the isotopy class given by the markings.
+
+**Problem.** Every biholomorphic map of the Teichmüller space of genus g ≥ 2 onto itself is an isometry of the Teichmüller metric.
+
+**How the definition helps.** A biholomorphic map and its inverse carry holomorphic discs to holomorphic discs, so they keep any distance that is defined from holomorphic discs alone (our own). No property of quasiconformal maps enters. The work moves into Royden's theorem that the Kobayashi metric of Teichmüller space equals ½ log K. Royden then used the isometry property to show that these maps all come from the mapping class group, the group of isotopy classes of diffeomorphisms of the surface.
+
+**Wikipedia:** [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Kobayashi metric](https://en.wikipedia.org/wiki/Kobayashi_metric), [Halsey Royden](https://en.wikipedia.org/wiki/Halsey_Royden). It says: “Teichmüller space is Kobayashi hyperbolic and its Kobayashi metric coincides with the Teichmüller metric. This latter result is used in Royden's proof that the mapping class group is the full group of isometries for the Teichmüller metric.”
+
+**Sources:**
+
+- [H. L. Royden, Report on the Teichmüller metric, Proceedings of the National Academy of Sciences 65 (1970) 497–499](https://doi.org/10.1073/pnas.65.3.497)
+- [H. L. Royden, Automorphisms and isometries of Teichmüller space, in Advances in the Theory of Riemann Surfaces, Annals of Mathematics Studies 66 (1971) 369–384](https://doi.org/10.1515/9781400822492-026)
+- [Shoshichi Kobayashi, Invariant distances on complex manifolds and holomorphic mappings, Journal of the Mathematical Society of Japan 19 (1967) 460–480](https://doi.org/10.2969/jmsj/01940460)
+
+### Integer period coordinates turn Masur–Veech volumes into counts of square-tiled surfaces
+
+**Remember:** Volume is what lattice points count in the limit.
+
+*True by definition.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 14H30, 14N10. arXiv math.GT, math.AG. Level 4: research.
+
+**Definition.** A stratum H(α) is the set of compact Riemann surfaces of genus g with a holomorphic 1-form whose zeros have prescribed orders. Period coordinates, the integrals of the form along closed loops and along paths between its zeros, make a stratum look like an open subset of ℂ<sup>n</sup>. The Masur–Veech measure is Lebesgue measure in these coordinates, scaled so that the points with all coordinates in ℤ + iℤ have one point per unit of volume; these integer points are the square-tiled surfaces, the surfaces glued from unit squares.
+
+**Problem.** Let V be the Masur–Veech measure of the set of surfaces of area at most one in a stratum of complex dimension n, with the zeros labelled. Then V is the limit, as N grows, of the number of square-tiled surfaces in the stratum with at most N squares, each counted with weight 1/\|Aut\| for its group Aut of translation automorphisms, divided by N<sup>n</sup>.
+
+**How the definition helps.** The Lebesgue measure of a region is the limit of the number of points of a fine grid inside it, and scaling a surface by √N multiplies its area by N and the measure of a set of surfaces by N<sup>n</sup> (our own). So with this scaling of the measure the equality restates its definition, once one knows that the region of area at most one is finite and has a boundary of measure zero, which is not automatic in a space that is not compact (our own). The work moves into counting the surfaces made from N squares, which are the covers of a torus branched over one point; Eskin and Okounkov did this count and proved that the volume is a rational number times π<sup>2g</sup>.
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “In the 90's Maxim Kontsevich and Anton Zorich evaluated these volumes numerically by counting the lattice points of H(α). They observed that Vol(α) should be of the form π<sup>2g</sup> times a rational number.”
+
+**Sources:**
+
+- [A. Eskin, A. Okounkov, Asymptotics of numbers of branched coverings of a torus and volumes of moduli spaces of holomorphic differentials, Inventiones Mathematicae 145 (2001), no. 1, 59–103](https://doi.org/10.1007/s002220100142)
+- [A. Zorich, Square tiled surfaces and Teichmüller volumes of the moduli spaces of Abelian differentials, in Rigidity in Dynamics and Geometry, Springer (2002), 459–471](https://doi.org/10.1007/978-3-662-04743-9_25)
+
+### Period coordinates give each stratum of translation surfaces an invariant volume
+
+**Remember:** Integer changes of basis keep Lebesgue measure.
+
+*True by definition.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 37D40, 30F30. arXiv math.DS, math.GT. Level 4: research.
+
+**Definition.** A translation surface is a compact Riemann surface with a nonzero holomorphic 1-form ω, and a stratum is the set of translation surfaces of genus g whose forms have zeros of prescribed orders, m zeros in all. Period coordinates describe the surfaces near a given one by the integrals of ω along a basis of the relative homology group H<sub>1</sub>(S, Σ; ℤ), which is made of the closed loops and the paths that join the zeros. These are 2g + m − 1 complex numbers.
+
+**Problem.** Lebesgue measure in period coordinates is a well-defined measure on each stratum, the Masur–Veech measure. The group SL(2,ℝ) acts on a stratum by applying a real 2 × 2 matrix of determinant one to the polygons from which a surface is glued, and this action preserves the measure.
+
+**How the definition helps.** Two bases of the relative homology group differ by an integer matrix of determinant ±1, so Lebesgue measure on ℂ<sup>2g+m−1</sup> is the same in every period chart. A matrix in SL(2,ℝ) acts on every period, seen as a vector in ℝ<sup>2</sup>, by the same linear map of determinant one, so it preserves this measure (our own). The work goes into the theorem that the periods are local coordinates, and into the theorem of Masur and Veech that the surfaces of area at most one have finite measure.
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “The existence of the above period coordinates allows to endow the stratum H(α) with an integral affine structure and thus a natural volume form ν.”
+
+**Sources:**
+
+- [H. Masur, Interval exchange transformations and measured foliations, Annals of Mathematics 115 (1982), no. 1, 169–200](https://doi.org/10.2307/1971341)
+- [W. A. Veech, Gauss measures for transformations on the space of interval exchange maps, Annals of Mathematics 115 (1982), no. 2, 201–242](https://doi.org/10.2307/1971391)
+
+### Period coordinates make it possible to state that orbit closures of translation surfaces are linear
+
+**Remember:** Charts with linear changes let you call a subset linear.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 37D40. arXiv math.DS, math.GT. Level 4: research.
+
+**Definition.** A translation surface is a compact Riemann surface with a nonzero holomorphic 1-form ω. Period coordinates describe the nearby surfaces whose forms have zeros of the same orders by the integrals of ω along closed loops and along paths between the zeros, and two period charts differ by an integer linear map. An affine invariant submanifold is a set of translation surfaces that every period chart shows as a finite union of pieces of linear subspaces given by real linear equations.
+
+**Problem.** Take any translation surface and apply all real 2 × 2 matrices of positive determinant to the polygons from which it is glued. The closure of this orbit, among the surfaces with zeros of the same orders, is an affine invariant submanifold (Eskin, Mirzakhani and Mohammadi).
+
+**How the definition helps.** The word linear has a meaning on a space of translation surfaces only because changes of period coordinates are linear, so a subset that is linear in one chart is linear in every chart (our own). The work is in the proof, which first classifies the invariant measures (Eskin and Mirzakhani) and then passes from measures to orbit closures (our own). The quote says only that the closures are algebraic; that they are algebraic varieties was proved later by Filip, from the linear description (our own).
+
+**Wikipedia:** [Maryam Mirzakhani](https://en.wikipedia.org/wiki/Maryam_Mirzakhani), [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “The closures of complex geodesics are algebraic objects defined in terms of polynomials and therefore, they have certain rigidity properties, which is analogous to a celebrated result that Marina Ratner arrived at during the 1990s.”
+
+**Sources:**
+
+- [A. Eskin, M. Mirzakhani, A. Mohammadi, Isolation, equidistribution, and orbit closures for the SL(2,ℝ) action on moduli space, Annals of Mathematics 182 (2015), no. 2, 673–721](https://doi.org/10.4007/annals.2015.182.2.7)
+- [A. Eskin, M. Mirzakhani, Invariant and stationary measures for the SL(2,ℝ) action on moduli space, Publications Mathématiques de l'IHÉS 127 (2018), 95–324](https://doi.org/10.1007/s10240-018-0099-2)
+
+### Saddle connections that move with the surface make every Veech group discrete and never cocompact
+
+**Remember:** A group that keeps a discrete set of vectors is discrete.
+
+*True by definition. Confidence: medium.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 30F35, 20H10. arXiv math.GT, math.DS. Level 4: research.
+
+**Definition.** A translation surface is a closed surface glued from plane polygons by translations, and its Veech group is the group of matrices in SL(2,ℝ) that, applied to the polygons, give back the same surface up to cutting and regluing. The holonomy set of the surface is the set of vectors in ℝ<sup>2</sup> from start to end of its saddle connections, the straight segments that join cone points.
+
+**Problem.** The Veech group of a translation surface of genus at least two is a discrete subgroup of SL(2,ℝ). It is never cocompact: the quotient of SL(2,ℝ) by it is not compact.
+
+**How the definition helps.** A matrix applied to the surface moves the holonomy set by the same matrix, so the Veech group maps the holonomy set to itself; with the other definition, as the derivatives of affine self-maps of the surface, one must first see that such a map sends saddle connections to saddle connections (our own). This set is a discrete subset of the plane and contains two independent vectors, so a matrix of the group close to the identity fixes both vectors and is the identity (our own). If the quotient were compact, the saddle connections of all surfaces in the orbit would have lengths bounded below; but turning one saddle connection upright and applying the matrices diag(e<sup>t</sup>, e<sup>−t</sup>) makes it as short as we like (our own). The work goes into showing that the holonomy set is discrete, that is, that a surface has only finitely many saddle connections of bounded length.
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “Veech groups have the following properties: They are discrete subgroups in PSL<sub>2</sub>(ℝ); They are never cocompact.”
+
+**Sources:**
+
+- [W. A. Veech, Teichmüller curves in moduli space, Eisenstein series and an application to triangular billiards, Inventiones Mathematicae 97 (1989), no. 3, 553–583](https://doi.org/10.1007/BF01388890)
+- [P. Hubert, T. A. Schmidt, An introduction to Veech surfaces, in Handbook of Dynamical Systems, vol. 1B, Elsevier (2006), 501–526](https://doi.org/10.1016/S1874-575X(06)80031-7)
+
+### The orbifold Euler characteristic lets the moduli space of curves have Euler characteristic ζ(1 − 2g)/(2 − 2g)
+
+**Remember:** A point with k symmetries counts as 1/k of a point.
+
+*Makes the theorem clean to state or prove.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 57K20, 57R18. arXiv math.GT, math.AG. Level 4: research.
+
+**Definition.** Let a group Γ act on a contractible space with finite stabilizers, and let Γ′ be a subgroup of finite index d that acts freely. The orbifold Euler characteristic of the quotient by Γ is the ordinary Euler characteristic of the quotient by Γ′, divided by d. The moduli space M<sub>g</sub> of compact Riemann surfaces of genus g is such a quotient: it is Teichmüller space, a contractible space of surfaces with a marking, divided by the mapping class group, which changes the marking.
+
+**Problem.** For g ≥ 2 the orbifold Euler characteristic of M<sub>g</sub> is B<sub>2g</sub>/(2g(2g − 2)), where B<sub>2g</sub> is a Bernoulli number; this equals ζ(1 − 2g)/(2 − 2g) for the Riemann zeta function ζ (Harer and Zagier). For genus two the value is −1/240.
+
+**How the definition helps.** The value is not an integer, so no ordinary Euler characteristic can equal it; the theorem needs a count in which a surface with k automorphisms weighs 1/k. The definition does not depend on the subgroup Γ′, because the Euler characteristic of a finite cover is the degree times the Euler characteristic of the base (our own). The work is in the computation, which cuts the moduli space of surfaces with one marked point into cells indexed by graphs drawn on the surface and counts these graphs with a matrix integral (our own).
+
+**Wikipedia:** [Don Zagier](https://en.wikipedia.org/wiki/Don_Zagier). It says: “Zagier collaborated with John Harer to calculate the orbifold Euler characteristics of moduli spaces of algebraic curves, relating them to special values of the Riemann zeta function.”
+
+**Sources:**
+
+- [J. Harer, D. Zagier, The Euler characteristic of the moduli space of curves, Inventiones Mathematicae 85 (1986), no. 3, 457–485](https://doi.org/10.1007/BF01390325)
+
+### The Siegel–Veech transform makes the mean count of saddle connections a multiple of area
+
+**Remember:** An invariant way to integrate over the plane must be area.
+
+*True by definition. Confidence: medium.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 37D40. arXiv math.DS, math.GT. Level 4: research.
+
+**Definition.** A translation surface is a closed surface glued from plane polygons by translations. A saddle connection on it is a straight segment that joins two cone points and has no cone point inside, and its holonomy is the vector in ℝ<sup>2</sup> from its start to its end. The Siegel–Veech transform of a function f on ℝ<sup>2</sup> is the function on a space of translation surfaces whose value at a surface is the sum of f over the holonomy vectors of all its saddle connections.
+
+**Problem.** Fix a connected component of a stratum, the set of translation surfaces with prescribed cone angles. There is a constant c, the Siegel–Veech constant, such that for every continuous function f with compact support on ℝ<sup>2</sup>, the average of the Siegel–Veech transform of f over the surfaces of area one in the component, for the natural Masur–Veech probability measure, is c times the integral of f over ℝ<sup>2</sup> (Veech).
+
+**How the definition helps.** A matrix in SL(2,ℝ) moves the holonomy vectors of a surface by the same matrix and preserves the measure on surfaces, so the average of the transform is a way to integrate f over ℝ<sup>2</sup> that SL(2,ℝ) cannot change, and every such integral away from the origin is a multiple of area (our own). No count of saddle connections is needed to get the formula: applied to the indicator of a disc of radius L, it says that the mean number of saddle connections of length at most L is exactly cπL<sup>2</sup>. The work goes into showing that the average is finite; the stronger theorem of Eskin and Masur, that almost every surface of area one has about cπL<sup>2</sup> such saddle connections, needs a separate ergodic argument.
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “The constants c<sub>cg</sub>, c<sub>sc</sub> are called Siegel–Veech constants. Using the ergodicity of the SL<sub>2</sub>(ℝ)-action on H(α), it was shown that these constants can explicitly be computed as ratios of certain Masur-Veech volumes.”
+
+**Sources:**
+
+- [W. A. Veech, Siegel measures, Annals of Mathematics 148 (1998), no. 3, 895–944](https://doi.org/10.2307/121033)
+- [A. Eskin, H. Masur, Asymptotic formulas on flat surfaces, Ergodic Theory and Dynamical Systems 21 (2001), no. 2, 443–478](https://doi.org/10.1017/S0143385701001225)
+
+### Uniqueness of the complete Kähler–Einstein metric makes it invariant under the mapping class group
+
+**Remember:** A metric that is the only one of its kind must be kept by every symmetry.
+
+*True by definition. Confidence: medium.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 32Q20. arXiv math.DG, math.CV. Level 4: research.
+
+**Definition.** A Kähler–Einstein metric of negative curvature on a complex manifold is a Kähler metric whose Ricci form is a fixed negative multiple of its Kähler form; fix the multiple −1. On Teichmüller space, the complex manifold of marked Riemann surfaces of genus g ≥ 2, the Kähler–Einstein metric is defined as the unique complete metric of this kind.
+
+**Problem.** Every biholomorphic map of Teichmüller space onto itself is an isometry of the complete Kähler–Einstein metric. In particular the mapping class group, which acts by changing the marking, acts by isometries, and the metric descends to the moduli space of Riemann surfaces.
+
+**How the definition helps.** The pullback of the metric by a biholomorphic map is again a complete Kähler–Einstein metric with the same constant, so by uniqueness it is the same metric (our own). No formula for the metric is needed. The work moves into the existence and uniqueness theorem of Cheng and Yau, with its extension by Mok and Yau to every bounded domain of holomorphy (our own). It also moves into two facts about Teichmüller space: the Bers embedding makes it a bounded domain, and Bers and Ehrenpreis proved that it is a domain of holomorphy.
+
+**Wikipedia:** [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space). It says: “Cheng and Yau showed that there is a unique complete Kähler–Einstein metric on Teichmüller space.”
+
+**Sources:**
+
+- [Shiu-Yuen Cheng and Shing-Tung Yau, On the existence of a complete Kähler metric on non-compact complex manifolds and the regularity of Fefferman's equation, Communications on Pure and Applied Mathematics 33 (1980) 507–544](https://doi.org/10.1002/cpa.3160330404)
+- [Ngaiming Mok and Shing-Tung Yau, Completeness of the Kähler–Einstein metric on bounded domains and the characterization of domains of holomorphy by curvature conditions, Proceedings of Symposia in Pure Mathematics 39.1 (1983) 41–59](https://doi.org/10.1090/pspum/039.1/720056)
+- [Lipman Bers and Leon Ehrenpreis, Holomorphic convexity of Teichmüller spaces, Bulletin of the American Mathematical Society 70 (1964) 761–764](https://doi.org/10.1090/s0002-9904-1964-11230-1)
 
 ### Interior monodromy excludes weight jumps
 

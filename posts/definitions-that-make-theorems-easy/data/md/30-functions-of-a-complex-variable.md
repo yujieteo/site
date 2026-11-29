@@ -1194,6 +1194,25 @@
 
 - [L. de Branges, A proof of the Bieberbach conjecture, Acta Mathematica 154 (1985)](https://doi.org/10.1007/BF02392821)
 
+### A Beltrami coefficient factors every planar quasiregular map into a holomorphic map after a quasiconformal one
+
+**Remember:** Straighten the ellipse field with a homeomorphism, and what is left is holomorphic.
+
+*True by definition. Confidence: medium.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30C65. arXiv math.CV. Level 3: graduate.
+
+**Definition.** A quasiregular map on a plane domain is a non-constant continuous map f with locally square-integrable weak derivatives and \|f<sub>z</sub>̄\| ≤ k\|f<sub>z</sub>\| almost everywhere, for some k &lt; 1, where f<sub>z</sub> = (f<sub>x</sub> − i f<sub>y</sub>)/2 and f<sub>z</sub>̄ = (f<sub>x</sub> + i f<sub>y</sub>)/2; it need not be injective. Its Beltrami coefficient is μ = f<sub>z</sub>̄/f<sub>z</sub>, set to 0 where f<sub>z</sub> = 0. The injective quasiregular maps are the quasiconformal maps.
+
+**Problem.** Every quasiregular map f on a plane domain is g ∘ h with h a quasiconformal homeomorphism and g holomorphic (Stoilow factorization). So quasiregular maps in the plane are open and discrete, like holomorphic functions: they send open sets to open sets, and the preimage of each point consists of isolated points.
+
+**How the definition helps.** By the measurable Riemann mapping theorem there is a quasiconformal homeomorphism h with the same Beltrami coefficient μ as f, and then g = f ∘ h⁻¹ has Beltrami coefficient 0, so it is holomorphic by Weyl's lemma (our own). The map f = g ∘ h is open and discrete because g is. The work went into the measurable Riemann mapping theorem and into the chain rule for these weakly differentiable maps (our own); in higher dimensions there is no such factorization, and openness and discreteness is a hard theorem of Reshetnyak.
+
+**Wikipedia:** [Quasiregular map](https://en.wikipedia.org/wiki/Quasiregular_map). It says: “The fundamental theorem about quasiregular maps was proved by Reshetnyak: Quasiregular maps are open and discrete. … every continuous open and discrete map of a plane domain to the plane can be pre-composed with a homeomorphism, so that the result is an analytic function. This is a theorem of Simion Stoilov.”
+
+**Sources:**
+
+- [Kari Astala, Tadeusz Iwaniec, Gaven Martin, Elliptic Partial Differential Equations and Quasiconformal Mappings in the Plane, Princeton University Press (2009)](https://doi.org/10.1515/9781400830114)
+- [O. Lehto, K. I. Virtanen, Quasiconformal Mappings in the Plane, second edition, Springer (1973)](https://doi.org/10.1007/978-3-642-65513-5)
+
 ### Curve modulus multiplies distortion bounds
 
 **Remember:** Two distortions multiply, and reversing a map swaps the bounds.
@@ -1248,6 +1267,137 @@
 
 - [C. B. Morrey, On the solutions of quasi-linear elliptic partial differential equations, Transactions of the American Mathematical Society 43 (1938)](https://doi.org/10.1090/s0002-9947-1938-1501936-8)
 - [L. Ahlfors and L. Bers, Riemann's Mapping Theorem for Variable Metrics, Annals of Mathematics 72 (1960)](https://doi.org/10.2307/1970141)
+
+### Quadrilateral moduli make boundary maps of quasiconformal maps quasisymmetric
+
+**Remember:** Three equally spaced points and ∞ mark a square, and a quasiconformal map keeps it nearly square.
+
+*True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60. arXiv math.CV. Level 3: graduate.
+
+**Definition.** A homeomorphism of the upper half-plane is K-quasiconformal if it changes the modulus of every quadrilateral by a factor between 1/K and K. Here a quadrilateral is a Jordan domain with four marked boundary points, and its modulus is the side ratio of the rectangle onto which it maps conformally. An increasing homeomorphism h of the real line is quasisymmetric if there is M ≥ 1 with 1/M ≤ (h(x + t) − h(x))/(h(x) − h(x − t)) ≤ M for all x and all t &gt; 0.
+
+**Problem.** An increasing homeomorphism of the real line is the boundary map of a quasiconformal self-map of the upper half-plane that fixes ∞ exactly when it is quasisymmetric (Beurling and Ahlfors). In the disc model, the circle homeomorphisms induced by quasiconformal self-maps of the disc are exactly the quasisymmetric ones.
+
+**How the definition helps.** The half-plane with marked points x − t, x, x + t and ∞ is a quadrilateral of modulus 1 by symmetry, and its image has marked points h(x − t), h(x), h(x + t) and ∞ and modulus between 1/K and K (our own). That modulus is an increasing function of the ratio in the definition of quasisymmetry, so the ratio is bounded in terms of K alone (our own). The work went into the converse, for which Beurling and Ahlfors write down an explicit quasiconformal extension of a quasisymmetric map, and into the fact that a quasiconformal self-map of the half-plane extends continuously to the boundary (our own).
+
+**Wikipedia:** [Schwarzian derivative](https://en.wikipedia.org/wiki/Schwarzian_derivative), [Quasisymmetric map](https://en.wikipedia.org/wiki/Quasisymmetric_map). It says: “In fact the homeomorphisms of S¹ induced by quasiconformal self-maps of D are precisely the quasisymmetric homeomorphisms of S¹; these are exactly homeomorphisms which do not send four points with cross ratio 1/2 to points with cross ratio near 1 or 0.”
+
+**Sources:**
+
+- [A. Beurling, L. Ahlfors, The boundary correspondence under quasiconformal mappings, Acta Mathematica 96 (1956), 125–142](https://doi.org/10.1007/BF02392360)
+- [Lars V. Ahlfors, Lectures on Quasiconformal Mappings, second edition, University Lecture Series 38, American Mathematical Society (2006)](https://doi.org/10.1090/ulect/038)
+
+### Quasiconformal reflections extend conformal maps onto quasidiscs to the whole sphere
+
+**Remember:** Reflect in the circle, map, and reflect back in the quasicircle.
+
+*True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30C35. arXiv math.CV. Level 3: graduate.
+
+**Definition.** A quasicircle is the image of a circle under a quasiconformal homeomorphism of the Riemann sphere, that is, a homeomorphism that distorts small circles to ellipses of bounded axis ratio; a quasidisc is the inside of a quasicircle. A quasiconformal reflection in a Jordan curve is an orientation-reversing quasiconformal map of the sphere that is its own inverse, fixes each point of the curve and swaps the two sides.
+
+**Problem.** Every conformal map f from the unit disc onto a quasidisc extends to a quasiconformal homeomorphism of the Riemann sphere. One extension is f(z) = R<sub>1</sub>(f(R<sub>0</sub>(z))) for \|z\| &gt; 1, where R<sub>0</sub>(z) = 1/z̄ and R<sub>1</sub> is a quasiconformal reflection in the boundary of the quasidisc.
+
+**How the definition helps.** If the quasicircle is φ(unit circle) with φ quasiconformal, then R<sub>1</sub> = φ ∘ R<sub>0</sub> ∘ φ⁻¹ is a quasiconformal reflection, so reflections exist by the definition of a quasicircle. The formula R<sub>1</sub> ∘ f ∘ R<sub>0</sub> is then a composition of quasiconformal maps that agrees with f on the circle, because R<sub>0</sub> and R<sub>1</sub> fix their curves. The work went into the boundary behaviour of f and the fact that a homeomorphism that is quasiconformal off a circle is quasiconformal (our own), and into Ahlfors's converse that a Jordan curve with a quasiconformal reflection is a quasicircle.
+
+**Wikipedia:** [Quasicircle](https://en.wikipedia.org/wiki/Quasicircle). It says: “Since the map R<sub>0</sub>(z) = 1/z̄ provides such a reflection for the unit circle, any quasicircle admits a quasiconformal reflection. Ahlfors (1963) proved that this property characterizes quasicircles.”
+
+**Sources:**
+
+- [Lars V. Ahlfors, Quasiconformal reflections, Acta Mathematica 109 (1963), 291–301](https://doi.org/10.1007/BF02391816)
+- [Olli Lehto, Univalent Functions and Teichmüller Spaces, Graduate Texts in Mathematics 109, Springer (1987)](https://doi.org/10.1007/978-1-4613-8652-0)
+
+### The Beltrami coefficient of a metric turns the search for isothermal coordinates into a linear equation
+
+**Remember:** Write the metric as λ\|dz + μ dz̄\|², and conformal coordinates are the solutions of w<sub>z</sub>̄ = μw<sub>z</sub>.
+
+*True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane), 53B20. arXiv math.CV, math.DG. Level 3: graduate.
+
+**Definition.** Write a Riemannian metric on a plane domain as ds² = E dx² + 2F dx dy + G dy² = λ\|dz + μ dz̄\|² with λ &gt; 0. The complex function μ = (E − G + 2iF)/(E + G + 2√(EG − F²)) is the Beltrami coefficient of the metric, and \|μ\| &lt; 1. Isothermal coordinates are coordinates (u, v) in which the metric is a positive function times du² + dv².
+
+**Problem.** An orientation-preserving diffeomorphism w = u + iv gives isothermal coordinates for a smooth metric exactly when it solves the Beltrami equation w<sub>z</sub>̄ = μw<sub>z</sub>, where w<sub>z</sub> = (w<sub>x</sub> − i w<sub>y</sub>)/2 and w<sub>z</sub>̄ = (w<sub>x</sub> + i w<sub>y</sub>)/2. This equation has local solutions that are diffeomorphisms, so every Riemannian metric on a surface has isothermal coordinates near each point, and every oriented Riemannian surface is a Riemann surface.
+
+**How the definition helps.** The pull-back of \|dw\|² is \|w<sub>z</sub>\|²·\|dz + (w<sub>z</sub>̄/w<sub>z</sub>) dz̄\|², so it is a positive multiple of the given metric exactly when w<sub>z</sub>̄/w<sub>z</sub> = μ. The unknown scale factor drops out, and a quadratic condition on the four partial derivatives of u and v becomes one complex linear equation. The work went into solving that equation: Gauss did it for real-analytic metrics, and Lichtenstein, building on Korn, for smooth and Hölder continuous ones. Morrey, and later Ahlfors and Bers, solved it for a μ that is only measurable, where the solutions are no longer coordinate charts in the usual sense.
+
+**Wikipedia:** [Beltrami equation](https://en.wikipedia.org/wiki/Beltrami_equation), [Isothermal coordinates](https://en.wikipedia.org/wiki/Isothermal_coordinates). It says: “Thus, the local coordinate system given by a diffeomorphism f is isothermal just when f solves the Beltrami equation for μ(z).”
+
+**Sources:**
+
+- [Shiing-shen Chern, An elementary proof of the existence of isothermal parameters on a surface, Proceedings of the American Mathematical Society 6 (1955), 771–782](https://doi.org/10.1090/S0002-9939-1955-0074856-1)
+- [Lars Ahlfors, Lipman Bers, Riemann's mapping theorem for variable metrics, Annals of Mathematics 72 (1960), 385–404](https://doi.org/10.2307/1970141)
+
+### The composition formula turns the distortion of G ∘ F⁻¹ into a hyperbolic distance between Beltrami coefficients
+
+**Remember:** Beltrami coefficients live in the hyperbolic disc, and distortion is the distance between them.
+
+*True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60, 30F45. arXiv math.CV. Level 3: graduate.
+
+**Definition.** The Beltrami coefficient of an orientation-preserving diffeomorphism F between plane domains is μ<sub>F</sub> = F<sub>z</sub>̄/F<sub>z</sub>, where F<sub>z</sub> = (F<sub>x</sub> − i F<sub>y</sub>)/2 and F<sub>z</sub>̄ = (F<sub>x</sub> + i F<sub>y</sub>)/2; it is a function with values in the open unit disc. The dilatation of F at a point is K<sub>F</sub> = (1 + \|μ<sub>F</sub>\|)/(1 − \|μ<sub>F</sub>\|), the axis ratio of the ellipse that the derivative of F makes from a circle. The unit disc carries the hyperbolic distance d(a, b) = log((1 + r)/(1 − r)), where r = \|a − b\|/\|1 − āb\|.
+
+**Problem.** For two such diffeomorphisms F and G of the same domain, log K of the map G ∘ F⁻¹ at the point F(z) equals the hyperbolic distance between μ<sub>F</sub>(z) and μ<sub>G</sub>(z). So the dilatation of G ∘ F⁻¹ is at most K<sub>F</sub>·K<sub>G</sub>, with equality at a point exactly when μ<sub>F</sub> and μ<sub>G</sub> there point in opposite directions or one of them is 0.
+
+**How the definition helps.** The chain rule gives μ of G ∘ F⁻¹ at F(z) as (F<sub>z</sub>/F̄<sub>z</sub>)·(μ<sub>G</sub> − μ<sub>F</sub>)/(1 − μ̄<sub>F</sub>μ<sub>G</sub>) at z, where F̄<sub>z</sub> and μ̄<sub>F</sub> are the complex conjugates of F<sub>z</sub> and μ<sub>F</sub>, so the first factor has absolute value 1. The second factor is the image of μ<sub>G</sub>(z) under the disc automorphism that moves μ<sub>F</sub>(z) to 0, so its absolute value r gives log((1 + r)/(1 − r)) = d(μ<sub>F</sub>(z), μ<sub>G</sub>(z)) (our own). The bound K<sub>F</sub>·K<sub>G</sub> and its equality case are the triangle inequality through the point 0 (our own); the work is in the chain rule, and for maps with only weak derivatives in the proof that it holds almost everywhere (our own).
+
+**Wikipedia:** [Douady–Earle extension](https://en.wikipedia.org/wiki/Douady%E2%80%93Earle_extension), [Beltrami equation](https://en.wikipedia.org/wiki/Beltrami_equation). It says: “If F and G are diffeomorphisms of the disk, then μ<sub>G∘F⁻¹</sub>∘F = (F<sub>z</sub>/F̄<sub>z</sub>)·(μ<sub>G</sub> − μ<sub>F</sub>)/(1 − μ̄<sub>F</sub>μ<sub>G</sub>).”
+
+**Sources:**
+
+- [Lars V. Ahlfors, Lectures on Quasiconformal Mappings, second edition, University Lecture Series 38, American Mathematical Society (2006)](https://doi.org/10.1090/ulect/038)
+
+### The extremal length definition of distortion gives Grötzsch's rectangle bound at once
+
+**Remember:** A K-quasiconformal map changes the shape a/b of a rectangle by at most the factor K.
+
+*True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30C75. arXiv math.CV. Level 3: graduate.
+
+**Definition.** The extremal length of a family Γ of curves in a plane domain is the supremum of L(ρ)²/A(ρ) over weights ρ ≥ 0 of finite positive area, where L(ρ) is the least ρ-length of a curve of Γ and A(ρ) = ∫ρ² dA is the ρ-area. A homeomorphism f between plane domains is K-quasiconformal if the extremal length of every curve family Γ is at most K times the extremal length of its image family f(Γ). The analytic definition instead asks that the derivative of f send small circles to ellipses with axis ratio at most K.
+
+**Problem.** Let f be a K-quasiconformal map from an a × b rectangle onto an a′ × b′ rectangle that extends to a homeomorphism of the closed rectangles and sends each side to the matching side. Then (a/b)/K ≤ a′/b′ ≤ K(a/b), so no such map has a smaller dilatation than the affine stretch between the two rectangles (Grötzsch).
+
+**How the definition helps.** The curves that join the two vertical sides have extremal length a/b, and f carries them to the curves that join the vertical sides of the image, so the definition gives a/b ≤ K·a′/b′ at once (our own). The curves that join the horizontal sides give the other bound in the same way (our own). The work went into the computation that the rectangle has extremal length a/b, which is Grötzsch's length–area argument, and into the theorem that this definition agrees with the analytic one, under which the affine stretch has K equal to the quotient of the two shapes (our own).
+
+**Wikipedia:** [Quasiconformal mapping](https://en.wikipedia.org/wiki/Quasiconformal_mapping), [Extremal length](https://en.wikipedia.org/wiki/Extremal_length). It says: “A definition based on the notion of extremal length is as follows. If there is a finite K such that for every collection Γ of curves in D the extremal length of Γ is at most K times the extremal length of {f o γ : γ ∈ Γ}. Then f is K-quasiconformal.”
+
+**Sources:**
+
+- [Lars V. Ahlfors, Lectures on Quasiconformal Mappings, second edition, University Lecture Series 38, American Mathematical Society (2006)](https://doi.org/10.1090/ulect/038)
+- [O. Lehto, K. I. Virtanen, Quasiconformal Mappings in the Plane, second edition, Springer (1973)](https://doi.org/10.1007/978-3-642-65513-5)
+
+### The quadrilateral definition makes limits of K-quasiconformal maps K-quasiconformal
+
+**Remember:** An inequality between moduli survives uniform limits, but derivatives do not.
+
+*True by definition. Confidence: medium.* MSC 30C62 (Quasiconformal mappings in the complex plane). arXiv math.CV. Level 3: graduate.
+
+**Definition.** A quadrilateral Q is a Jordan domain with four marked boundary points, and its modulus M(Q) is the side ratio of the rectangle onto which Q maps conformally with the marked points sent to the corners. An orientation-preserving homeomorphism f between plane domains is K-quasiconformal if M(f(Q)) ≤ K·M(Q) for every quadrilateral Q whose closure lies in the domain. The analytic definition instead asks for weak derivatives with \|f<sub>z</sub>̄\| ≤ k\|f<sub>z</sub>\| almost everywhere, where f<sub>z</sub> = (f<sub>x</sub> − i f<sub>y</sub>)/2, f<sub>z</sub>̄ = (f<sub>x</sub> + i f<sub>y</sub>)/2 and k = (K − 1)/(K + 1).
+
+**Problem.** If K-quasiconformal maps converge locally uniformly to a homeomorphism, then the limit is K-quasiconformal. As a result, the K-quasiconformal maps of the plane onto itself that fix 0 and 1 form a compact family.
+
+**How the definition helps.** Under locally uniform convergence the quadrilaterals f<sub>n</sub>(Q) converge to f(Q), and the modulus depends continuously on the quadrilateral, so the inequality M(f<sub>n</sub>(Q)) ≤ K·M(Q) passes to the limit (our own). The analytic definition gives no such argument, because the derivatives of the maps f<sub>n</sub> need not converge (our own). The work went into the continuity of the modulus, into the equicontinuity of normalized K-quasiconformal maps and the injectivity of their limits, and into the theorem that the two definitions agree (our own).
+
+**Wikipedia:** [Quasiconformal mapping](https://en.wikipedia.org/wiki/Quasiconformal_mapping). It says: “The space of K-quasiconformal mappings from the complex plane to itself mapping three distinct points to three given points is compact.”
+
+**Sources:**
+
+- [O. Lehto, K. I. Virtanen, Quasiconformal Mappings in the Plane, second edition, Springer (1973)](https://doi.org/10.1007/978-3-642-65513-5)
+
+### The three-point condition makes bi-Lipschitz images of circles quasicircles
+
+**Remember:** A curve that never doubles back too far is a quasicircle, and no map of the plane is needed to check it.
+
+*True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane). arXiv math.CV. Level 3: graduate.
+
+**Definition.** A Jordan curve in the plane has bounded turning if there is a constant C such that any two points z<sub>1</sub>, z<sub>2</sub> of the curve are joined by an arc of the curve on which every point z<sub>3</sub> satisfies \|z<sub>1</sub> − z<sub>3</sub>\| + \|z<sub>3</sub> − z<sub>2</sub>\| ≤ C\|z<sub>1</sub> − z<sub>2</sub>\|. By a theorem of Ahlfors this can be taken as the definition of a quasicircle. The other definition, as the image of a circle under a quasiconformal homeomorphism of the plane (one that distorts small circles to ellipses of bounded axis ratio), asks for a map of the whole plane.
+
+**Problem.** Let f be a bi-Lipschitz map from the unit circle into the plane, so that C<sub>1</sub>\|s − t\| ≤ \|f(s) − f(t)\| ≤ C<sub>2</sub>\|s − t\| for all s and t. Then the image of f is a quasicircle; for example every simple closed polygon is a quasicircle.
+
+**How the definition helps.** For z<sub>3</sub> = f(u) with u on the shorter circular arc from s to t, \|f(s) − f(u)\| + \|f(u) − f(t)\| ≤ C<sub>2</sub>(\|s − u\| + \|u − t\|) ≤ (π/2)C<sub>2</sub>\|s − t\| ≤ (πC<sub>2</sub>/(2C<sub>1</sub>))\|f(s) − f(t)\| (our own). So bounded turning holds with C = πC<sub>2</sub>/(2C<sub>1</sub>), and no map of the plane has to be built. The work went into Ahlfors's theorem that bounded turning characterizes quasicircles; with the other definition one would have to extend f to a quasiconformal map of the plane.
+
+**Wikipedia:** [Quasicircle](https://en.wikipedia.org/wiki/Quasicircle). It says: “These metric characterizations imply that an arc or closed curve is quasiconformal whenever it arises as the image of an interval or the circle under a bi-Lipschitz map f”
+
+**Sources:**
+
+- [Lars V. Ahlfors, Quasiconformal reflections, Acta Mathematica 109 (1963), 291–301](https://doi.org/10.1007/BF02391816)
+- [O. Lehto, K. I. Virtanen, Quasiconformal Mappings in the Plane, second edition, Springer (1973)](https://doi.org/10.1007/978-3-642-65513-5)
 
 ### Curve modulus is subadditive
 
@@ -1567,6 +1717,24 @@
 
 **Sources:** none listed.
 
+### Hyperbolic area turns Hurwitz's bound 84(g − 1) into a division of two areas
+
+**Remember:** The order of the group is the area of the surface divided by the area of the quotient.
+
+*True by definition.* MSC 30F10 (Compact Riemann surfaces and uniformization), 14H37. arXiv math.CV, math.GT. Level 3: graduate.
+
+**Definition.** A compact Riemann surface X of genus g ≥ 2 has exactly one metric of curvature −1 that fits its complex structure, the hyperbolic metric, and every holomorphic automorphism of X is an isometry of this metric. For a finite group G of automorphisms, the quotient X/G is a hyperbolic orbifold, a hyperbolic surface with finitely many cone points. Its area is the area of X divided by the order of G.
+
+**Problem.** A compact Riemann surface of genus g ≥ 2 has at most 84(g − 1) holomorphic automorphisms (Hurwitz). The bound is attained exactly when the quotient is the sphere with three cone points of orders 2, 3 and 7.
+
+**How the definition helps.** The automorphisms are isometries of the hyperbolic metric, so the order of G is the area 4π(g − 1) of X, from the Gauss–Bonnet theorem, divided by the area of the orbifold X/G. The area of an orientable hyperbolic orbifold of genus h with cone points of orders m<sub>i</sub> is 2π(2h − 2 + Σ(1 − 1/m<sub>i</sub>)), and its smallest value is π/21, for orders 2, 3 and 7 (our own statement of the arithmetic step). The work went into the uniformization theorem, which gives the hyperbolic metric, and into the Schwarz–Pick lemma, which makes every automorphism an isometry (our own).
+
+**Wikipedia:** [Hurwitz's automorphisms theorem](https://en.wikipedia.org/wiki/Hurwitz%27s_automorphisms_theorem). It says: “By the Gauss–Bonnet theorem, the area of the surface is A(X) = − 2π χ(X) = 4π(g − 1). In order to make the automorphism group G of X as large as possible, we want the area of its fundamental domain D for this action to be as small as possible.”
+
+**Sources:**
+
+- [Adolf Hurwitz, Ueber algebraische Gebilde mit eindeutigen Transformationen in sich, Mathematische Annalen 41 (1893) 403–442](https://doi.org/10.1007/BF01443420)
+
 ### Ramification indices make the Riemann–Hurwitz formula an exact count
 
 **Remember:** Each ramification point costs e − 1 from the Euler characteristic.
@@ -1617,6 +1785,22 @@
 
 **Sources:** none listed.
 
+### A holomorphic 1-form turns the cone angles of a translation surface into a count of zeros
+
+**Remember:** Zeros of the form are the extra turns at the cone points.
+
+*True by definition.* MSC 30F30 (Differentials on Riemann surfaces), 32G15. arXiv math.CV, math.GT. Level 3: graduate.
+
+**Definition.** A translation surface can be defined as a compact Riemann surface X of genus g with a nonzero holomorphic 1-form ω, which in a local coordinate z is f(z) dz with f holomorphic. The other definition glues plane polygons along their sides by translations; its cone points, where corners meet with a total angle above 2π, are the zeros of ω.
+
+**Problem.** The orders of the zeros of ω add up to 2g − 2. A zero of order k is a cone point of angle 2π(k + 1), so the cone angles of a translation surface of genus g exceed 2π by a total of 2π(2g − 2), and a translation surface with no cone point is a torus.
+
+**How the definition helps.** With the 1-form definition the count is a standard fact: the zeros of a holomorphic 1-form, counted with their orders, form a canonical divisor, and the Riemann–Roch theorem gives every canonical divisor on a surface of genus g the degree 2g − 2. With the polygon definition one must cut the polygons into triangles, add up all the angles and use Euler's formula. The work goes into the Riemann–Roch theorem, and into the local fact that near a zero of order k the form is w<sup>k</sup> dw in a suitable coordinate w, which wraps k + 1 times around a flat disc (our own).
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “Suppose that the surface X is a closed Riemann surface of genus g and that ω is a nonzero holomorphic 1-form on X, with zeroes of order d<sub>1</sub>, …, d<sub>m</sub>. Then the Riemann–Roch theorem implies that ∑<sub>j=1</sub><sup>m</sup> d<sub>j</sub> = 2g − 2.”
+
+**Sources:** none listed.
+
 ### Periods cancel Abel–Jacobi path choices
 
 **Remember:** Two paths differ by a period, which the Jacobian removes.
@@ -1632,6 +1816,81 @@
 **Wikipedia:** [Abel–Jacobi map](https://en.wikipedia.org/wiki/Abel%E2%80%93Jacobi_map). It says: “Thus the difference is erased in the passage to the quotient by Λ.”
 
 **Sources:** none listed.
+
+### The Schwarzian derivative makes projective structures an affine space over quadratic differentials
+
+**Remember:** Two projective atlases differ by a Schwarzian, and a Schwarzian is a quadratic differential.
+
+*True by definition.* MSC 30F30 (Differentials on Riemann surfaces), 57M50, 30F10. arXiv math.CV, math.GT. Level 3: graduate.
+
+**Definition.** A projective structure on a Riemann surface X is an atlas of holomorphic charts whose transition maps are Möbius maps. The Schwarzian derivative of a locally injective holomorphic function f is S(f) = (f″/f′)′ − (1/2)(f″/f′)<sup>2</sup>; it is zero exactly for Möbius maps and satisfies S(f∘g) = (S(f)∘g)·(g′)<sup>2</sup> + S(g). The difference of two projective structures is defined in each chart z of the first as S(w∘z<sup>−1</sup>) dz<sup>2</sup>, where w is a chart of the second.
+
+**Problem.** The difference of two projective structures on X is a well-defined holomorphic quadratic differential on X, an expression q(z) dz<sup>2</sup> with q holomorphic that changes by the square of the derivative under a change of chart. Hence the projective structures on a compact Riemann surface of genus g ≥ 2 form an affine space over the vector space of holomorphic quadratic differentials, which has complex dimension 3g − 3.
+
+**How the definition helps.** The composition rule does all the checking: a Möbius change of the chart w does not change S(w∘z<sup>−1</sup>), and a Möbius change of the chart z multiplies it by the square of a derivative, which is how a quadratic differential changes (our own; the article states the composition rule as a cocycle with values in quadratic differentials). The work moved to three other results. Uniformization gives one projective structure to start from. Solving S(w) = q locally, through the linear equation u″ + (q/2)u = 0 with w a quotient of two solutions, shows that every quadratic differential can be added, and the Riemann–Roch theorem gives the dimension 3g − 3 (our own).
+
+**Wikipedia:** [Schwarzian derivative](https://en.wikipedia.org/wiki/Schwarzian_derivative). It says: “The identity S(f∘g) = g\_\*S(f) + S(g) is thus the analogue of a 1-cocycle for the pseudogroup of biholomorphisms with coefficients in holomorphic quadratic differentials.”
+
+**Sources:**
+
+- [R. C. Gunning, Special coordinate coverings of Riemann surfaces, Mathematische Annalen 170 (1967), 67–86](https://doi.org/10.1007/BF01362287)
+
+### Defining the Dirichlet polygon by distances to an orbit makes it a convex fundamental domain
+
+**Remember:** Keep the points nearer to the centre than to any of its copies.
+
+*True by definition.* MSC 30F35 (Fuchsian groups and automorphic functions (aspects of compact Riemann surfaces and uniformization)), 20H10, 51M10. arXiv math.GT, math.CV. Level 3: graduate.
+
+**Definition.** Let Γ be a Fuchsian group, a discrete group of orientation-preserving isometries of the hyperbolic plane H, and let z<sub>0</sub> be a point that no element of Γ except the identity fixes. The Dirichlet polygon centred at z<sub>0</sub> is F = {z in H : d(z, z<sub>0</sub>) &lt; d(z, g z<sub>0</sub>) for every g ≠ 1 in Γ}, where d is the hyperbolic distance. It is the set of points that are strictly closer to z<sub>0</sub> than to any other point of the orbit of z<sub>0</sub>.
+
+**Problem.** The Dirichlet polygon F is a convex fundamental domain for Γ. The geodesic segment between two points of F lies in F, no two points of F are in the same orbit, and the images of the closure of F under Γ cover H.
+
+**How the definition helps.** For each g, the points closer to z<sub>0</sub> than to g z<sub>0</sub> form an open half-plane bounded by the perpendicular bisector of the segment from z<sub>0</sub> to g z<sub>0</sub>, so F is an intersection of half-planes and is convex with no calculation (our own). If z and h z were both in F with h ≠ 1, then d(z, z<sub>0</sub>) &lt; d(z, h<sup>−1</sup> z<sub>0</sub>) = d(h z, z<sub>0</sub>) &lt; d(h z, h z<sub>0</sub>) = d(z, z<sub>0</sub>), which is impossible (our own). The work moved to the discreteness of Γ. Because the orbit of z<sub>0</sub> has no accumulation point, every point of H has a nearest orbit point, and only finitely many bisectors meet a compact set, so the closed copies cover H and F has geodesic sides.
+
+**Wikipedia:** [Fundamental polygon](https://en.wikipedia.org/wiki/Fundamental_polygon). It says: “This fundamental polygon is convex in that the geodesic joining any two points of the polygon is contained entirely inside the polygon.”
+
+**Sources:**
+
+- [H. Poincaré, Théorie des groupes fuchsiens, Acta Mathematica 1 (1882), 1–62](https://doi.org/10.1007/BF02592124)
+- [A. F. Beardon, The Geometry of Discrete Groups, Graduate Texts in Mathematics 91, Springer (1983)](https://doi.org/10.1007/978-1-4612-1146-4)
+
+### Defining quasi-Fuchsian groups as quasiconformal deformations makes their limit sets quasicircles
+
+**Remember:** Deform the group by a map of the sphere, and the limit circle goes along.
+
+*True by definition. Confidence: medium.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30C62. arXiv math.CV, math.GT. Level 3: graduate.
+
+**Definition.** A quasi-Fuchsian group is a group f∘Γ∘f<sup>−1</sup> of Möbius maps, where f is a quasiconformal homeomorphism of the Riemann sphere (a homeomorphism that distorts angles by a bounded amount) and Γ is a discrete group of Möbius maps of the unit disc whose limit set, the set where its orbits accumulate, is the whole unit circle. A quasicircle is the image of a round circle under a quasiconformal homeomorphism of the sphere. Another definition asks for a discrete group of Möbius maps whose limit set is an invariant Jordan curve.
+
+**Problem.** The limit set of a quasi-Fuchsian group is a quasicircle. This curve cuts the sphere into two discs, and the group maps each disc to itself.
+
+**How the definition helps.** The limit set of f∘Γ∘f<sup>−1</sup> is the image under f of the limit set of Γ, and that set is the unit circle, so the limit set is a quasicircle by definition. The two discs are the images of the inside and the outside of the unit circle (our own). The work moves into two theorems. The measurable Riemann mapping theorem supplies the maps f, and a theorem of Maskit (1970) shows that a finitely generated discrete group whose limit set is a Jordan curve with both sides invariant arises this way (our own).
+
+**Wikipedia:** [Quasicircle](https://en.wikipedia.org/wiki/Quasicircle), [Quasi-Fuchsian group](https://en.wikipedia.org/wiki/Quasi-Fuchsian_group). It says: “Quasi-Fuchsian groups are obtained as quasiconformal deformations of Fuchsian groups. By definition their limit sets are quasicircles.”
+
+**Sources:**
+
+- [Bernard Maskit, On boundaries of Teichmüller spaces and on Kleinian groups: II, Annals of Mathematics 91 (1970) 607–639](https://doi.org/10.2307/1970640)
+- [Lars Ahlfors and Lipman Bers, Riemann's mapping theorem for variable metrics, Annals of Mathematics 72 (1960) 385–404](https://doi.org/10.2307/1970141)
+
+### Group-invariant Beltrami coefficients make simultaneous uniformization a single conjugation
+
+**Remember:** Put one surface's distortion above the real line and the other's below, then solve once.
+
+*True by definition.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30F60, 30C62. arXiv math.CV, math.GT. Level 3: graduate.
+
+**Definition.** Let Γ be a Fuchsian group, a discrete group of Möbius maps of the upper half-plane ℍ, with ℍ/Γ a closed surface of genus g ≥ 2. A Beltrami coefficient for Γ is a measurable function μ on the Riemann sphere with sup \|μ\| &lt; 1 and μ(γ(z))·conj(γ′(z))/γ′(z) = μ(z) for every γ in Γ, where conj is complex conjugation. A quasi-Fuchsian group is a group w∘Γ∘w<sup>−1</sup>, where w is a homeomorphism of the sphere that solves the Beltrami equation w<sub>z</sub>̄ = μ w<sub>z</sub>.
+
+**Problem.** For any two marked Riemann surfaces X and Y of genus g ≥ 2 (Riemann surfaces identified up to isotopy with one reference surface), some quasi-Fuchsian group, unique up to conjugation by a Möbius map, acts on the two sides of a Jordan curve with quotients X and the mirror image of Y. So marked quasi-Fuchsian groups of genus g correspond to pairs of points of Teichmüller space, the space of such marked surfaces.
+
+**How the definition helps.** The invariance rule says that w∘γ and w have the same Beltrami coefficient, so w∘γ∘w<sup>−1</sup> is conformal on the whole sphere and hence a Möbius map (our own wording). Choose μ on ℍ to describe X and μ on the lower half-plane to describe the mirror image of Y; then one solution w gives both surfaces at once, and the Jordan curve is the image of the real line (our own). The work moves into the measurable Riemann mapping theorem of Ahlfors and Bers, which is needed because this μ jumps across the real line. Uniqueness up to conjugation also uses the fact that a homeomorphism of the sphere that is conformal off a quasicircle is a Möbius map (our own).
+
+**Wikipedia:** [Simultaneous uniformization theorem](https://en.wikipedia.org/wiki/Simultaneous_uniformization_theorem), [Beltrami equation](https://en.wikipedia.org/wiki/Beltrami_equation), [Quasicircle](https://en.wikipedia.org/wiki/Quasicircle). It says: “The quasi-Fuchsian group is essentially uniquely determined by the two Riemann surfaces, so the space of marked quasi-Fuchsian group of the first kind of some fixed genus g can be identified with the product of two copies of Teichmüller space of the same genus.”
+
+**Sources:**
+
+- [Lipman Bers, Simultaneous uniformization, Bulletin of the American Mathematical Society 66 (1960) 94–97](https://doi.org/10.1090/S0002-9904-1960-10413-2)
+- [Lars Ahlfors and Lipman Bers, Riemann's mapping theorem for variable metrics, Annals of Mathematics 72 (1960) 385–404](https://doi.org/10.2307/1970141)
 
 ### Schottky quotients omit fixed points
 
@@ -1649,6 +1908,25 @@
 
 **Sources:** none listed.
 
+### Schottky's disk-pairing definition sets up ping-pong, so Schottky groups are free with an explicit fundamental domain
+
+**Remember:** Each letter throws the common outside into its own disk, so no reduced word comes back home.
+
+*True by definition.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 20H10, 20E05. arXiv math.GT, math.CV. Level 3: graduate.
+
+**Definition.** A Schottky group of genus g is a group generated by Möbius maps T<sub>1</sub>, …, T<sub>g</sub> for which there are 2g disjoint Jordan curves A<sub>1</sub>, B<sub>1</sub>, …, A<sub>g</sub>, B<sub>g</sub> in the Riemann sphere, bounding 2g disjoint disks, such that T<sub>i</sub> maps the outside of A<sub>i</sub> onto the inside of B<sub>i</sub>. The inside of a curve is the disk that it bounds, and the outside is the other component of its complement. The domain of discontinuity of the group is the largest open subset of the sphere on which it acts properly discontinuously.
+
+**Problem.** A Schottky group of genus g is discrete and is a free group on T<sub>1</sub>, …, T<sub>g</sub>. The common outside of the 2g curves is a fundamental domain for its action on its domain of discontinuity.
+
+**How the definition helps.** The definition is the ping-pong configuration. A nontrivial reduced word in the T<sub>i</sub> and their inverses sends each point of the common outside into the disk that belongs to the letter applied last, so the word is not the identity and it moves the common outside off itself (our own summary). This gives freeness, discreteness and the disjointness of the translates of the common outside at once. The work went into showing that these translates fill the domain of discontinuity, and into the converse, Maskit's theorem that a finitely generated Kleinian group is a Schottky group if it is free, has only loxodromic nontrivial elements (none of finite order and none parabolic) and has a nonempty domain of discontinuity.
+
+**Wikipedia:** [Schottky group](https://en.wikipedia.org/wiki/Schottky_group), [Ping-pong lemma](https://en.wikipedia.org/wiki/Ping-pong_lemma). It says: “A fundamental domain for the action of a Schottky group G on its regular points Ω(G) in the Riemann sphere is given by the exterior of the Jordan curves defining it.”
+
+**Sources:**
+
+- [Friedrich Schottky, Ueber die conforme Abbildung mehrfach zusammenhängender ebener Flächen (1877)](https://doi.org/10.1515/crll.1877.83.300)
+- [Bernard Maskit, A characterization of Schottky groups (1967)](https://doi.org/10.1007/BF02788719)
+
 ### Cross-ratio distance makes real Möbius maps hyperbolic isometries
 
 **Remember:** Distance is a log cross-ratio, and Möbius maps keep cross-ratios.
@@ -1664,6 +1942,63 @@
 **Wikipedia:** [Cross-ratio](https://en.wikipedia.org/wiki/Cross-ratio), [Poincaré half-plane model](https://en.wikipedia.org/wiki/Poincar%C3%A9_half-plane_model). It says: “Since the cross-ratio is invariant under projective transformations, it follows that the hyperbolic distance is invariant under the projective transformations that preserve the conic C.”
 
 **Sources:** none listed.
+
+### The thin part of a hyperbolic surface keeps short closed geodesics apart
+
+**Remember:** Where the surface is thin, it is a tube or a cusp.
+
+*True by definition.* MSC 30F45 (Conformal metrics (hyperbolic, Poincaré, distance functions)), 30F35, 53C22. arXiv math.DG, math.GT. Level 3: graduate.
+
+**Definition.** On a hyperbolic surface, the injectivity radius at a point is half the length of the shortest geodesic loop from the point back to itself that cannot be contracted. The ε-thin part of the surface is the set of points where the injectivity radius is less than ε, and the thick part is its complement.
+
+**Problem.** There is a constant ε &gt; 0, the same for all surfaces, with this property: on every complete hyperbolic surface of finite area, each component of the ε-thin part is a neighbourhood of a cusp or an annulus around a closed geodesic shorter than 2ε. So closed geodesics shorter than 2ε do not cross themselves or each other, and a closed surface of genus g has at most 3g − 3 of them.
+
+**How the definition helps.** By the Margulis lemma, the loops shorter than 2ε at one point generate a group that is nilpotent up to finite index, and in the fundamental group of a hyperbolic surface such a group is cyclic (our own step). Two short geodesics that cross would give two short loops at the crossing point that do not commute (our own). The number 3g − 3 is the largest number of disjoint simple closed curves on the surface of which no two are homotopic (our own). The work went into the Margulis lemma; for surfaces the collar lemma of Keen gives explicit annuli, and Buser's book gives the length bound 2 arcsinh 1.
+
+**Wikipedia:** [Margulis lemma](https://en.wikipedia.org/wiki/Margulis_lemma). It says: “The thin part of M is the subset of points x ∈ M where the injectivity radius of M at x is less than ε, usually denoted M<sub>&lt;ε</sub>, and the thick part its complement, usually denoted M<sub>≥ε</sub>.”
+
+**Sources:**
+
+- [Linda Keen, Collars on Riemann surfaces, in Discontinuous Groups and Riemann Surfaces, Annals of Mathematics Studies 79, Princeton University Press (1974) 263–268](https://doi.org/10.1515/9781400881642-021)
+- [Peter Buser, Geometry and Spectra of Compact Riemann Surfaces, Birkhäuser (1992, reprinted 2010)](https://doi.org/10.1007/978-0-8176-4992-0)
+
+### Holonomy matrices turn the length of a closed geodesic into a trace
+
+**Remember:** Half the trace is the hyperbolic cosine of half the length.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 30F35, 20H10. arXiv math.GT, math.CV. Level 3: graduate.
+
+**Definition.** A marked hyperbolic metric on a closed surface S of genus g ≥ 2 has a holonomy representation ρ from the fundamental group π<sub>1</sub>(S) to PSL<sub>2</sub>(ℝ), the group of orientation-preserving isometries of the hyperbolic plane ℍ. This ρ is injective, its image is discrete, the surface is the quotient of ℍ by the image, and ρ is fixed up to conjugation. In this model, Teichmüller space is the set of these representations up to conjugation.
+
+**Problem.** For each nontrivial element α of π<sub>1</sub>(S), the closed geodesic in the free homotopy class of α has length ℓ\_α = 2 arccosh(\|tr ρ(α)\|/2). So every length function ℓ\_α is a real-analytic function on Teichmüller space.
+
+**How the definition helps.** On a closed surface every ρ(α) is a hyperbolic element: it translates along an invariant line, its axis, and the closed geodesic of α is the image of this axis (our own). So the length of that geodesic is the translation length L, and \|tr\| = 2 cosh(L/2). The absolute value of the trace does not change under conjugation or under the sign choice in PSL<sub>2</sub>(ℝ), so it is a function on Teichmüller space (our own). The work went into the uniformization theorem, which gives the holonomy, and into the proof that this model agrees with the model by marked Riemann surfaces.
+
+**Wikipedia:** [Fuchsian group](https://en.wikipedia.org/wiki/Fuchsian_group), [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Fuchsian model](https://en.wikipedia.org/wiki/Fuchsian_model). It says: “If h is a hyperbolic element, the translation length L of its action in the upper half-plane is related to the trace of h as a 2×2 matrix by the relation \|tr h\| = 2 cosh(L/2).”
+
+**Sources:**
+
+- [Alan F. Beardon, The Geometry of Discrete Groups, Graduate Texts in Mathematics 91, Springer (1983)](https://doi.org/10.1007/978-1-4612-1146-4)
+- [Yoichi Imayoshi and Masahiko Taniguchi, An Introduction to Teichmüller Spaces, Springer (1992)](https://doi.org/10.1007/978-4-431-68174-8)
+
+### Lengths and twists on a pants decomposition make Teichmüller space a cell of dimension 6g − 6
+
+**Remember:** Three lengths fix each pair of pants, one twist fixes each gluing.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20, 32G15. arXiv math.GT, math.CV. Level 3: graduate.
+
+**Definition.** The Teichmüller space T(S) of a closed surface S of genus g ≥ 2 is the set of metrics of curvature −1 on S, where two metrics are the same point when a diffeomorphism that can be deformed to the identity carries one to the other. Fix 3g − 3 disjoint simple closed curves that cut S into pairs of pants, which are spheres with three holes. The Fenchel–Nielsen coordinates of a metric are, for each of these curves, the length of the closed geodesic in its homotopy class and a real number, the twist, that measures how far the two sides are rotated against each other along that geodesic.
+
+**Problem.** For each pants decomposition, the Fenchel–Nielsen coordinates are a homeomorphism from T(S) onto (0, ∞)<sup>3g−3</sup> × ℝ<sup>3g−3</sup>. So the Teichmüller space of a closed surface of genus g ≥ 2 is homeomorphic to ℝ<sup>6g−6</sup>.
+
+**How the definition helps.** A hyperbolic pair of pants is fixed by its three boundary lengths, so the lengths fix every piece and the twists fix every gluing (our own summary). Every choice of lengths and twists can be glued to a surface, so the map is onto (our own). The work went into the classification of hyperbolic pairs of pants by right-angled hexagons, and into the definition of the twist as a real number and not only as an angle. For a surface with k punctures the same method gives ℝ<sup>6g−6+2k</sup>.
+
+**Wikipedia:** [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Fenchel–Nielsen coordinates](https://en.wikipedia.org/wiki/Fenchel%E2%80%93Nielsen_coordinates). It says: “In case of a closed surface of genus g there are 3g − 3 curves in a pants decomposition and we get 6g − 6 parameters, which is the dimension of T(S<sub>g</sub>). The Fenchel–Nielsen coordinates in fact define a homeomorphism T(S<sub>g</sub>) → \]0, +∞\[<sup>3g−3</sup> × ℝ<sup>3g−3</sup>.”
+
+**Sources:**
+
+- [Werner Fenchel and Jakob Nielsen, Discontinuous Groups of Isometries in the Hyperbolic Plane, edited by Asmus L. Schmidt, de Gruyter (2003)](https://doi.org/10.1515/9783110891355)
+- [Yoichi Imayoshi and Masahiko Taniguchi, An Introduction to Teichmüller Spaces, Springer (1992)](https://doi.org/10.1007/978-4-431-68174-8)
 
 ### Logarithms give the Teichmüller triangle inequality
 
@@ -1681,6 +2016,24 @@
 
 **Sources:** none listed.
 
+### Marking a lattice by a basis makes the Teichmüller space of the torus the upper half-plane
+
+**Remember:** Scale the first basis vector to 1, and the second is the coordinate τ.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 14H52, 32G15. arXiv math.CV, math.AG. Level 3: graduate.
+
+**Definition.** A marked complex torus is a quotient ℂ/Λ of the complex plane by a lattice Λ, together with an oriented basis (ω<sub>1</sub>, ω<sub>2</sub>) of Λ. The basis is the same thing as an identification, up to isotopy, of the standard torus ℝ<sup>2</sup>/ℤ<sup>2</sup> with ℂ/Λ. The Teichmüller space of the torus is the set of marked complex tori up to holomorphic isomorphisms that carry one basis to the other.
+
+**Problem.** The Teichmüller space of the torus is the upper half-plane ℍ: every marked complex torus is ℂ/(ℤ + τℤ) with basis (1, τ) for exactly one τ with Im τ &gt; 0. Unmarked complex tori correspond to the points of the quotient ℍ/SL(2, ℤ).
+
+**How the definition helps.** An isomorphism of complex tori lifts to a map z ↦ λz + c of ℂ, so dividing by ω<sub>1</sub> brings the basis to (1, τ) with τ = ω<sub>2</sub>/ω<sub>1</sub>, and τ is the only freedom left (our own). The orientation puts τ in ℍ. Without the basis, one must also identify τ with (aτ + b)/(cτ + d) for integer matrices of determinant 1 and find a fundamental domain. The work moves into the uniformization theorem, which shows that every complex structure on the torus is some ℂ/Λ (our own).
+
+**Wikipedia:** [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Riemann surface](https://en.wikipedia.org/wiki/Riemann_surface). It says: “Then we have a bijection: ℍ → T(𝕋<sup>2</sup>), τ ↦ (ℂ/(ℤ + τℤ), (x, y) ↦ x + τy) and thus the Teichmüller space of 𝕋<sup>2</sup> is ℍ.”
+
+**Sources:**
+
+- [Yoichi Imayoshi and Masahiko Taniguchi, An Introduction to Teichmüller Spaces, Springer (1992)](https://doi.org/10.1007/978-4-431-68174-8)
+
 ### Markings give moduli by quotient
 
 **Remember:** Forget the marking, and only the Riemann surface remains.
@@ -1696,6 +2049,101 @@
 **nLab:** [Teichmüller theory](https://ncatlab.org/nlab/show/Teichm%C3%BCller+theory). It says: “Hence the Riemann moduli space is the orbifold quotient of Teichmüller space by the mapping class group of Σ.”
 
 **Sources:** none listed.
+
+### Naming marked surfaces by quadratic differentials makes Teichmüller space a ball
+
+**Remember:** Each quadratic differential of norm below 1 says in which direction and how far to stretch.
+
+*True by definition. Confidence: medium.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 30C75, 30F30. arXiv math.CV, math.GT. Level 3: graduate.
+
+**Definition.** Let Q(X) be the space of holomorphic quadratic differentials q = q(z) dz<sup>2</sup> on a closed Riemann surface X of genus g ≥ 2, with norm ‖q‖ = ∫<sub>X</sub> \|q\|. For 0 &lt; ‖q‖ &lt; 1 the Teichmüller deformation X<sub>q</sub> is the surface X with a new complex structure: its holomorphic coordinates w satisfy ∂w/∂z̄ = μ ∂w/∂z with Beltrami coefficient μ = ‖q‖·conj(q)/\|q\|, where conj is complex conjugation. In a coordinate ζ with q = dζ<sup>2</sup>, the identity map X → X<sub>q</sub> stretches the real direction by 1 + ‖q‖ and the imaginary direction by 1 − ‖q‖; such a map is called a Teichmüller map.
+
+**Problem.** The map q ↦ X<sub>q</sub>, with X<sub>q</sub> marked by the identity map and 0 sent to X, is a homeomorphism from the open unit ball of Q(X) onto Teichmüller space, the space of marked Riemann surfaces of genus g. So Teichmüller space of genus g ≥ 2 is homeomorphic to an open ball in ℝ<sup>6g−6</sup>.
+
+**How the definition helps.** When quadratic differentials name the points, the parameter space is already the open unit ball of a complex vector space of dimension 3g − 3, and no coordinates from hyperbolic geometry, such as lengths and twists, are needed (our own). The work moves into Teichmüller's theorem. Existence says that every isotopy class of maps from X contains a Teichmüller map, so every point is some X<sub>q</sub>; uniqueness says that the Teichmüller map is the only map of least dilatation in its class, so the point determines q (our own summary). The remaining step, that the bijection is continuous in both directions, is part of Teichmüller's theorem as proved by Ahlfors and Bers (our own).
+
+**Wikipedia:** [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Oswald Teichmüller](https://en.wikipedia.org/wiki/Oswald_Teichm%C3%BCller), [Quadratic differential](https://en.wikipedia.org/wiki/Quadratic_differential). It says: “Teichmüller's theorem states that between two marked Riemann surfaces (X, g) and (Y, h) there is always a unique quasiconformal mapping X → Y in the isotopy class of h∘g<sup>−1</sup> which has minimal dilatation. This map is called a Teichmüller mapping.”
+
+**Sources:**
+
+- [Lars V. Ahlfors, On quasiconformal mappings, Journal d'Analyse Mathématique 3 (1953) 1–58](https://doi.org/10.1007/BF02803585)
+
+### Real-valued twists make a Dehn twist a translation of Teichmüller space
+
+**Remember:** One full turn adds one cuff length to the twist.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20. arXiv math.GT. Level 3: graduate.
+
+**Definition.** A point of Teichmüller space is a hyperbolic surface M with a marking, a diffeomorphism from a fixed model surface S to M up to isotopy. Fenchel–Nielsen coordinates describe the point by a length ℓ<sub>i</sub> and a twist τ<sub>i</sub> for each curve γ<sub>i</sub> of a pants decomposition, a set of disjoint curves that cut S into spheres with three holes. The hyperbolic surface alone fixes τ<sub>i</sub> only up to multiples of ℓ<sub>i</sub>; the marking makes τ<sub>i</sub> a real number.
+
+**Problem.** The Dehn twist about γ<sub>i</sub>, which cuts the surface along γ<sub>i</sub> and glues it back after one full turn, acts on Teichmüller space by τ<sub>i</sub> ↦ τ<sub>i</sub> ± ℓ<sub>i</sub> and fixes all other Fenchel–Nielsen coordinates. So a Dehn twist has infinite order in the mapping class group, the group of diffeomorphisms of S up to isotopy, and no nonzero power of it fixes a point of Teichmüller space.
+
+**How the definition helps.** One full turn along γ<sub>i</sub> gives back the same hyperbolic surface but changes the marking by the Dehn twist, so the real twist coordinate records exactly this change. The sign depends on the orientation convention (our own remark). The statements on the order and on fixed points are our own; they hold because ℓ<sub>i</sub> is positive. The work went into the proof that the real-valued twist is well defined and continuous, by analytic continuation or by a geometric construction.
+
+**Wikipedia:** [Pair of pants (mathematics)](https://en.wikipedia.org/wiki/Pair_of_pants_%28mathematics%29), [Fenchel–Nielsen coordinates](https://en.wikipedia.org/wiki/Fenchel%E2%80%93Nielsen_coordinates), [Dehn twist](https://en.wikipedia.org/wiki/Dehn_twist). It says: “One can refine the definition (using either analytic continuation or geometric techniques) to obtain twist parameters valued in ℝ (roughly, the point is that when one makes a full turn one changes the point in Teichmüller space by precomposing f with a Dehn twist around γ<sub>i</sub>).”
+
+**Sources:**
+
+- [Yoichi Imayoshi and Masahiko Taniguchi, An Introduction to Teichmüller Spaces, Springer (1992)](https://doi.org/10.1007/978-4-431-68174-8)
+- [Benson Farb and Dan Margalit, A Primer on Mapping Class Groups, Princeton University Press (2012)](https://doi.org/10.1515/9781400839049)
+
+### Right-angled hexagons make three cuff lengths determine a hyperbolic pair of pants
+
+**Remember:** Cut along the seams: the pants are two copies of one hexagon.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 51M10, 57K20. arXiv math.GT, math.DG. Level 3: graduate.
+
+**Definition.** A hyperbolic pair of pants is a sphere with three holes that carries a metric of constant curvature −1 in which the three boundary circles, called cuffs, are closed geodesics, that is, closed curves that are locally shortest. Its seams are the three shortest arcs that join the cuffs in pairs; each seam meets its two cuffs at right angles. The seams cut the pants into two hyperbolic hexagons whose six angles are right angles.
+
+**Problem.** For every three positive numbers there is a hyperbolic pair of pants whose cuffs have these lengths, and it is unique up to isometry. When a length is allowed to be zero, the cuff becomes a cusp, an infinitely long thin end, and the sphere with three punctures has exactly one complete hyperbolic metric of finite area.
+
+**How the definition helps.** A right-angled hexagon is fixed up to isometry by the lengths of three alternate sides, and every three positive lengths occur. The two hexagons share the three seams, so they are isometric, and each one contains half of every cuff (our own step). So the pants are the double of the hexagon whose alternate sides are half the cuff lengths. The work went into the existence and uniqueness of the seams and into the hexagon lemma, which is trigonometry in the hyperbolic plane.
+
+**Wikipedia:** [Pair of pants (mathematics)](https://en.wikipedia.org/wiki/Pair_of_pants_%28mathematics%29). It says: “So we see that the pair of pants is the double of a right-angled hexagon along alternate sides. Since the isometry class of the hexagon is also uniquely determined by the lengths of the remaining sides, the classification of pants follows from that of hexagons.”
+
+**Sources:**
+
+- [John G. Ratcliffe, Foundations of Hyperbolic Manifolds, second edition, Graduate Texts in Mathematics 149, Springer (2006)](https://doi.org/10.1007/978-0-387-47322-2)
+- [Werner Fenchel and Jakob Nielsen, Discontinuous Groups of Isometries in the Hyperbolic Plane, edited by Asmus L. Schmidt, de Gruyter (2003)](https://doi.org/10.1515/9783110891355)
+
+### Schwarzian derivatives make Teichmüller space an open set of quadratic differentials
+
+**Remember:** Record a deformed surface by the Schwarzian derivative of its uniformizing map.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 32G15. arXiv math.CV, math.GT. Level 3: graduate.
+
+**Definition.** The Bers embedding gives a coordinate to each point of the Teichmüller space of a closed surface of genus g ≥ 2, the space of complex structures on the surface up to diffeomorphisms isotopic to the identity. Write a base surface as ℍ/Γ for a group Γ of Möbius maps of the upper half-plane ℍ, and let f be the homeomorphism of the sphere that solves the Beltrami equation f<sub>z</sub>̄ = μ f<sub>z</sub>, where μ is a Γ-invariant function on ℍ that describes the new complex structure and μ = 0 on the lower half-plane. The coordinate is the Schwarzian derivative S(f) = (f″/f′)′ − ½(f″/f′)<sup>2</sup> of f on the lower half-plane, where f is holomorphic.
+
+**Problem.** The Bers embedding maps the Teichmüller space of genus g ≥ 2 injectively onto an open subset of the complex vector space of holomorphic quadratic differentials φ(z) dz<sup>2</sup> on the mirror image of the base surface, a space of dimension 3g − 3. So Teichmüller space is a complex manifold of dimension 3g − 3 with a single chart.
+
+**How the definition helps.** The Schwarzian derivative ignores a Möbius map applied after f, and it gains the factor (γ′)<sup>2</sup> when a Möbius map γ is applied before f (our own). For γ in Γ the map f∘γ∘f<sup>−1</sup> is a Möbius map, so φ = S(f) satisfies φ(γ(z))·γ′(z)<sup>2</sup> = φ(z), which is the rule for a quadratic differential on the quotient surface (our own). The complex structure is then that of the vector space, and no charts need to be glued. The work moves into the measurable Riemann mapping theorem of Ahlfors and Bers, into the proof that the map is injective, and into the proof that its image is open (our own).
+
+**Wikipedia:** [Schwarzian derivative](https://en.wikipedia.org/wiki/Schwarzian_derivative), [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Bers slice](https://en.wikipedia.org/wiki/Bers_slice). It says: “In this way, the Teichmüller space of S is realized as an open subspace of the finite-dimensional complex vector space of quadratic differentials on S.”
+
+**Sources:**
+
+- [Lipman Bers, Spaces of Riemann surfaces as bounded domains, Bulletin of the American Mathematical Society 66 (1960) 98–103](https://doi.org/10.1090/S0002-9904-1960-10415-6)
+- [Lars Ahlfors and Lipman Bers, Riemann's mapping theorem for variable metrics, Annals of Mathematics 72 (1960) 385–404](https://doi.org/10.2307/1970141)
+- [Lars Ahlfors and Georges Weill, A uniqueness theorem for Beltrami equations, Proceedings of the American Mathematical Society 13 (1962) 975–978](https://doi.org/10.1090/S0002-9939-1962-0148896-1)
+
+### The Kraus–Nehari bound on Schwarzian derivatives makes Teichmüller space a bounded domain
+
+**Remember:** An injective holomorphic map has Schwarzian norm at most 6, so the Bers image fits in a ball.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 30C55, 32G15. arXiv math.CV. Level 3: graduate.
+
+**Definition.** The Bers embedding records a point of Teichmüller space, which is a Riemann surface of genus g ≥ 2 identified up to isotopy with a reference surface, by the Schwarzian derivative S(f) = (f″/f′)′ − ½(f″/f′)<sup>2</sup> of a univalent function f, that is, an injective holomorphic function on a half-plane. After a Möbius map carries the half-plane to the unit disc, the size of a Schwarzian derivative φ is the norm ‖φ‖ = sup (1 − \|z\|<sup>2</sup>)<sup>2</sup> \|φ(z)\|, which does not depend on the Möbius map chosen.
+
+**Problem.** Every point in the image of the Bers embedding has norm at most 6. So the Teichmüller space of genus g ≥ 2 is biholomorphic to a bounded domain in ℂ<sup>3g−3</sup>, and every holomorphic map from ℂ into Teichmüller space is constant.
+
+**How the definition helps.** Each function f in the Bers embedding is injective and holomorphic on the lower half-plane, because it is a homeomorphism of the sphere with μ = 0 there, so the Kraus–Nehari inequality bounds its Schwarzian derivative in one step. Liouville's theorem then makes every holomorphic map from ℂ into the bounded image constant (our own). The work moves into the Kraus–Nehari inequality, which comes from the area theorem for univalent functions (our own), and into the theorem that the Bers embedding is an injective holomorphic map onto an open set.
+
+**Wikipedia:** [Schwarzian derivative](https://en.wikipedia.org/wiki/Schwarzian_derivative), [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Bers slice](https://en.wikipedia.org/wiki/Bers_slice). It says: “If f is a holomorphic function on the unit disc, D, then W. Kraus (1932) and Nehari (1949) proved that a necessary condition for f to be univalent is \|S(f)\| ≤ 6(1 − \|z\|<sup>2</sup>)<sup>−2</sup>.”
+
+**Sources:**
+
+- [Zeev Nehari, The Schwarzian derivative and schlicht functions, Bulletin of the American Mathematical Society 55 (1949) 545–551](https://doi.org/10.1090/S0002-9904-1949-09241-8)
+- [Lipman Bers, Spaces of Riemann surfaces as bounded domains, Bulletin of the American Mathematical Society 66 (1960) 98–103](https://doi.org/10.1090/S0002-9904-1960-10415-6)
 
 ### A countable base makes Riemann surfaces metrizable
 
@@ -1863,6 +2311,24 @@
 
 **Sources:** none listed.
 
+### The three-point definition makes inverses of quasisymmetric maps quasisymmetric
+
+**Remember:** A bound on ratios of distances for all triples can be read backwards.
+
+*True by definition.* MSC 30L10 (Quasiconformal mappings in metric spaces), 30C65. arXiv math.MG, math.CV. Level 3: graduate.
+
+**Definition.** Let η be an increasing homeomorphism of \[0, ∞) onto itself. A homeomorphism f between metric spaces is η-quasisymmetric if d(f(x), f(y))/d(f(x), f(z)) ≤ η(d(x, y)/d(x, z)) for all distinct points x, y, z. This condition on all triples replaces the metric definition of a quasiconformal map, which only bounds how far the images of very small spheres are from round.
+
+**Problem.** The inverse of an η-quasisymmetric homeomorphism is η′-quasisymmetric, with η′(t) = 1/η⁻¹(1/t). An η<sub>1</sub>-quasisymmetric map followed by an η<sub>2</sub>-quasisymmetric map is (η<sub>2</sub> ∘ η<sub>1</sub>)-quasisymmetric.
+
+**How the definition helps.** Apply the inequality to the triple (x, z, y) and solve for d(x, y)/d(x, z); this gives the bound for the inverse in one line, and the composition rule is just as direct (our own). The definition of quasiconformal maps by very small spheres gives neither fact directly (our own). The work went into the theorem that a K-quasiconformal map between Euclidean domains is η-quasisymmetric on each ball B(x, r) for which B(x, 2r) lies in the domain, with η depending only on K and the dimension (our own).
+
+**Wikipedia:** [Quasisymmetric map](https://en.wikipedia.org/wiki/Quasisymmetric_map). It says: “If f: X→Y is an invertible η-quasisymmetric map as above, then its inverse map is η′-quasisymmetric, where η′(t) = 1/η⁻¹(1/t).”
+
+**Sources:**
+
+- [P. Tukia, J. Väisälä, Quasisymmetric embeddings of metric spaces, Annales Academiae Scientiarum Fennicae Series A I Mathematica 5 (1980), 97–114](https://doi.org/10.5186/aasfm.1980.0531)
+
 ### Disjoint prime blocks factor moments
 
 **Remember:** Disjoint primes make every product index split in one way.
@@ -1899,6 +2365,25 @@
 
 - [Andreas Defant, Ingo Schoolmann, Hardy spaces of general Dirichlet series - a survey, arXiv:1902.02073 (2019), Banach Center Publ. 119 (2019) 123–149](https://arxiv.org/abs/1902.02073v1)
 
+### A cross-ratio form of quasisymmetry reduces quasiconformality of the Douady–Earle extension to one point
+
+**Remember:** Möbius maps keep cross-ratios, so one estimate at the origin serves every point.
+
+*True by definition. Confidence: medium.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60. arXiv math.CV. Level 4: research.
+
+**Definition.** A homeomorphism f of the unit circle is quasi-Möbius if there are constants c, d &gt; 0 with \|(f(z<sub>1</sub>), f(z<sub>2</sub>); f(z<sub>3</sub>), f(z<sub>4</sub>))\| ≤ c·\|(z<sub>1</sub>, z<sub>2</sub>; z<sub>3</sub>, z<sub>4</sub>)\|<sup>d</sup> for all distinct z<sub>1</sub>, z<sub>2</sub>, z<sub>3</sub>, z<sub>4</sub>, where (z<sub>1</sub>, z<sub>2</sub>; z<sub>3</sub>, z<sub>4</sub>) = (z<sub>1</sub> − z<sub>3</sub>)(z<sub>2</sub> − z<sub>4</sub>)/((z<sub>2</sub> − z<sub>3</sub>)(z<sub>1</sub> − z<sub>4</sub>)) is the cross-ratio. On the circle this is equivalent to quasisymmetry, which bounds ratios of distances between three points in the same way. The Douady–Earle extension E(f) is an extension of f to a diffeomorphism of the disc, built so that E(g ∘ f ∘ h) = g ∘ E(f) ∘ h for all Möbius maps g, h of the disc.
+
+**Problem.** The Douady–Earle extension of a quasisymmetric homeomorphism of the circle is quasiconformal. This means that its Beltrami coefficient μ = F<sub>z</sub>̄/F<sub>z</sub>, where F = E(f), F<sub>z</sub> = (F<sub>x</sub> − i F<sub>y</sub>)/2 and F<sub>z</sub>̄ = (F<sub>x</sub> + i F<sub>y</sub>)/2, satisfies sup \|μ\| &lt; 1 on the disc; μ vanishes exactly where the map is conformal.
+
+**How the definition helps.** Möbius maps preserve cross-ratios, so g ∘ f ∘ h is quasi-Möbius with the same constants c and d as f, and \|μ\| at any point of the disc equals \|μ\| at the origin for another map with the same constants that fixes 1, i and −i. The maps with fixed constants that fix these three points form a compact family by the Arzelà–Ascoli theorem, and \|μ(0)\| is a continuous function on it with values below 1, because each extension is a diffeomorphism with positive Jacobian, so its supremum is below 1. The work went into the uniform Hölder estimate that gives compactness, into the positivity of the Jacobian of the extension, and into the equivalence of the quasi-Möbius and quasisymmetric conditions (Väisälä).
+
+**Wikipedia:** [Douady–Earle extension](https://en.wikipedia.org/wiki/Douady%E2%80%93Earle_extension). It says: “Since f is a quasi-Möbius homeomorphism the compositions g<sub>1</sub> ∘ f ∘ g<sub>2</sub> with g<sub>i</sub> Möbius transformations satisfy exactly the same estimates, since Möbius transformations preserve the cross ratio.”
+
+**Sources:**
+
+- [Adrien Douady, Clifford J. Earle, Conformally natural extension of homeomorphisms of the circle, Acta Mathematica 157 (1986), 23–48](https://doi.org/10.1007/BF02392590)
+- [Jussi Väisälä, Quasimöbius maps, Journal d'Analyse Mathématique 44 (1984), 218–234](https://doi.org/10.1007/BF02790198)
+
 ### Beltrami disks interpolate quasiconformal maps
 
 **Remember:** Maps are coded by coefficients below one, and coefficients move linearly.
@@ -1917,6 +2402,25 @@
 
 - [Holomorphic motions, dimension, area and quasiconformal mappings](https://arxiv.org/abs/2302.07743v2)
 
+### Extending a Beltrami coefficient by zero welds two discs along a quasisymmetric map
+
+**Remember:** Solve one Beltrami equation whose coefficient is switched off outside the disc.
+
+*True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60. arXiv math.CV. Level 4: research.
+
+**Definition.** A Beltrami coefficient is a measurable function μ on the plane with sup \|μ\| &lt; 1; it need not be continuous. A solution of the Beltrami equation f<sub>z</sub>̄ = μf<sub>z</sub>, where f<sub>z</sub> = (f<sub>x</sub> − i f<sub>y</sub>)/2 and f<sub>z</sub>̄ = (f<sub>x</sub> + i f<sub>y</sub>)/2, is a homeomorphism of the plane with locally square-integrable weak derivatives that satisfies the equation almost everywhere. A conformal welding of a circle homeomorphism φ is a pair of conformal maps, f<sub>1</sub> on \|z\| &lt; 1 and f<sub>2</sub> on \|z\| &gt; 1, onto the two sides of a Jordan curve, with φ = f<sub>1</sub>⁻¹ ∘ f<sub>2</sub> on the circle.
+
+**Problem.** Every quasisymmetric homeomorphism φ of the unit circle has a conformal welding. Quasisymmetric means that φ distorts the ratio of the lengths of adjacent arcs of equal length by a bounded factor.
+
+**How the definition helps.** Extend φ to a homeomorphism F of the disc whose Beltrami coefficient F<sub>z</sub>̄/F<sub>z</sub> is bounded away from 1 in absolute value, let μ be that coefficient inside the disc and 0 outside, and let G solve the Beltrami equation for μ. Then f<sub>2</sub> = G is conformal outside the disc and f<sub>1</sub> = G ∘ F⁻¹ is conformal inside, because G and F have the same coefficient there, and f<sub>1</sub>⁻¹ ∘ f<sub>2</sub> = F = φ on the circle by construction. The work went into the measurable Riemann mapping theorem, which allows μ to jump across the circle, and into the theorem of Beurling and Ahlfors that the extension F exists (our own).
+
+**Wikipedia:** [Conformal welding](https://en.wikipedia.org/wiki/Conformal_welding), [Beltrami equation](https://en.wikipedia.org/wiki/Beltrami_equation). It says: “Now extend μ to a Beltrami coefficient on the whole of C by setting it equal to 0 for \|z\| ≥ 1. Let G be the corresponding solution of the Beltrami equation”
+
+**Sources:**
+
+- [Olli Lehto, Univalent Functions and Teichmüller Spaces, Graduate Texts in Mathematics 109, Springer (1987)](https://doi.org/10.1007/978-1-4613-8652-0)
+- [O. Lehto, K. I. Virtanen, Quasiconformal Mappings in the Plane, second edition, Springer (1973)](https://doi.org/10.1007/978-3-642-65513-5)
+
 ### Infima preserve Harnack bounds
 
 **Remember:** A common Harnack bound survives taking the infimum.
@@ -1934,6 +2438,25 @@
 **Sources:**
 
 - [Holomorphic motions, dimension, area and quasiconformal mappings](https://arxiv.org/abs/2302.07743v2)
+
+### Solving the Beltrami equation by a power series in μ makes the solution holomorphic in μ
+
+**Remember:** The solution is a power series in the coefficient, and power series are holomorphic.
+
+*True by definition. Confidence: medium.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60, 42B20. arXiv math.CV, math.AP. Level 4: research.
+
+**Definition.** The Beurling transform T is the singular integral operator with T(f<sub>z</sub>̄) = f<sub>z</sub>, where f<sub>z</sub> = (f<sub>x</sub> − i f<sub>y</sub>)/2 and f<sub>z</sub>̄ = (f<sub>x</sub> + i f<sub>y</sub>)/2; on L² it multiplies the Fourier transform by ζ̄/ζ, so it preserves the L² norm. For a measurable μ with compact support and sup \|μ\| &lt; 1, the solution of the Beltrami equation f<sub>z</sub>̄ = μf<sub>z</sub> with f(z) − z → 0 at ∞ is defined by the Neumann series f<sub>z</sub>̄ = μ + μTμ + μTμTμ + ⋯. Then f(z) = z + C(f<sub>z</sub>̄)(z), where the Cauchy transform C is convolution with 1/(πz) and inverts ∂/∂z̄.
+
+**Problem.** If the Beltrami coefficient μ<sub>t</sub> depends holomorphically on a complex parameter t, then for each point z the value f<sub>t</sub>(z) of the normalized solution for μ<sub>t</sub> is a holomorphic function of t (Ahlfors and Bers). This is the fact used to give Teichmüller space, the space of marked complex structures on a surface, its complex structure.
+
+**How the definition helps.** The n-th term of the series is homogeneous of degree n in μ, and for sup \|μ\| ≤ k &lt; 1 and support in a fixed compact set the series converges in L<sup>p</sup>, uniformly in μ, for each p &gt; 2 with k·‖T‖<sub>p</sub> &lt; 1, so the sum is holomorphic in μ; the Cauchy transform is linear, so the point values f(z) are holomorphic in μ too (our own). The work went into the Calderón–Zygmund theorem that T is bounded on L<sup>p</sup> with norm tending to 1 as p tends to 2, which gives convergence in some L<sup>p</sup> with p &gt; 2 and so a continuous f. The work also went into the proof that f is a homeomorphism and into the reduction of a general μ to one with compact support (our own).
+
+**Wikipedia:** [Beltrami equation](https://en.wikipedia.org/wiki/Beltrami_equation), [Measurable Riemann mapping theorem](https://en.wikipedia.org/wiki/Measurable_Riemann_mapping_theorem). It says: “Hence h = (I−A)⁻¹Tμ, T\*h = (I−B)⁻¹μ where the right hand sides can be expanded as Neumann series.”
+
+**Sources:**
+
+- [Lars Ahlfors, Lipman Bers, Riemann's mapping theorem for variable metrics, Annals of Mathematics 72 (1960), 385–404](https://doi.org/10.2307/1970141)
+- [Lars V. Ahlfors, Lectures on Quasiconformal Mappings, second edition, University Lecture Series 38, American Mathematical Society (2006)](https://doi.org/10.1090/ulect/038)
 
 ### Disk differences let Schwarz–Pick iterate
 
@@ -1989,6 +2512,210 @@
 **Sources:**
 
 - [Centralizers of non-elliptic univalent self-maps and the embeddability problem in the unit disc, Proposition 4.3](https://arxiv.org/abs/2311.04134v3)
+
+### Invariant Beltrami coefficients make quasiconformal conjugates of Fuchsian groups Möbius
+
+**Remember:** If the group does not change the equation, it can change a solution only by a Möbius map.
+
+*True by definition.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30F60, 30C62. arXiv math.CV, math.GT. Level 4: research.
+
+**Definition.** Let Γ be a Fuchsian group, a discrete group of Möbius maps that preserve the unit disc D. A Beltrami coefficient for Γ is a measurable function μ on D with sup \|μ\| &lt; 1 and μ(g(z))·ḡ′(z)/g′(z) = μ(z) for every g in Γ, where ḡ′(z) is the complex conjugate of g′(z). The condition says that each g pulls μ back to itself, so μ is a Beltrami differential on the Riemann surface D/Γ.
+
+**Problem.** Extend μ by 0 outside D, and let f be a homeomorphism of the sphere with locally square-integrable weak derivatives that solves the Beltrami equation f<sub>z</sub>̄ = μf<sub>z</sub> almost everywhere (a quasiconformal map); here f<sub>z</sub> = (f<sub>x</sub> − i f<sub>y</sub>)/2 and f<sub>z</sub>̄ = (f<sub>x</sub> + i f<sub>y</sub>)/2. Then f ∘ g ∘ f⁻¹ is a Möbius map for every g in Γ, so fΓf⁻¹ is a group of Möbius maps that preserves the Jordan curve f(∂D); such a group is called quasi-Fuchsian and such a curve a quasicircle.
+
+**How the definition helps.** The invariance of μ says that f ∘ g has the same Beltrami coefficient as f, so f ∘ g is another solution of the same Beltrami equation. Solutions are unique up to composition with a Möbius map, so f ∘ g = α(g) ∘ f with α(g) a Möbius map. The work went into the measurable Riemann mapping theorem, which gives the solution f and its uniqueness when μ is only measurable; this is needed because μ jumps across the circle (our own).
+
+**Wikipedia:** [Quasicircle](https://en.wikipedia.org/wiki/Quasicircle), [Beltrami equation](https://en.wikipedia.org/wiki/Beltrami_equation). It says: “If g is an element of Γ, then f(g(z)) gives another solution of the Beltrami equation, so that α(g) = f∘g∘f⁻¹ is a Möbius transformation.”
+
+**Sources:**
+
+- [Lipman Bers, Simultaneous uniformization, Bulletin of the American Mathematical Society 66 (1960), 94–97](https://doi.org/10.1090/S0002-9904-1960-10413-2)
+- [Lars Ahlfors, Lipman Bers, Riemann's mapping theorem for variable metrics, Annals of Mathematics 72 (1960), 385–404](https://doi.org/10.2307/1970141)
+
+### Quasiconformal deformations turn the Ahlfors finiteness theorem into a parameter count
+
+**Remember:** N generators allow 3N parameters, so the surface at infinity cannot have infinitely many moduli.
+
+*True by definition. Confidence: medium.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30F60, 30C62. arXiv math.CV, math.GT. Level 4: research.
+
+**Definition.** Let Γ be a Kleinian group, a discrete group of Möbius maps of the Riemann sphere, and let Ω be its region of discontinuity, the open set on which Γ acts properly discontinuously. A quasiconformal deformation of Γ is a group φ∘Γ∘φ<sup>−1</sup>, where φ is a quasiconformal homeomorphism of the sphere whose Beltrami coefficient μ = (∂φ/∂z̄)/(∂φ/∂z) satisfies μ(g(z))·conj(g′(z))/g′(z) = μ(z) for all g in Γ. Such coefficients supported on Ω are the same as Beltrami coefficients on the Riemann surface Ω/Γ, that is, new complex structures on it.
+
+**Problem.** Let Γ be a Kleinian group generated by N elements, with region of discontinuity Ω. Then Ω/Γ has finitely many components, and each is of finite type: a compact Riemann surface with finitely many points removed.
+
+**How the definition helps.** Each deformation is again a group of Möbius maps isomorphic to Γ, so it is fixed by the images of N generators and depends on at most 3N complex parameters, while infinitely many deformable components of Ω/Γ, or one component that is not of finite type, would supply infinitely many independent deformations (our own account of the dimension count behind Ahlfors's proof; the article gives only the statement). The work moved to the measurable Riemann mapping theorem and to the theorem that different complex structures on Ω/Γ give different groups, up to a discrete ambiguity. The count does not see components with no deformations, such as spheres with three punctures, and the exclusion of infinitely many of those needed the separate arguments of Greenberg and Bers (our own).
+
+**Wikipedia:** [Ahlfors finiteness theorem](https://en.wikipedia.org/wiki/Ahlfors_finiteness_theorem). It says: “The Ahlfors finiteness theorem states that if Γ is a finitely-generated Kleinian group with region of discontinuity Ω, then Ω/Γ has a finite number of components, each of which is a compact Riemann surface with a finite number of points removed.”
+
+**Sources:**
+
+- [L. V. Ahlfors, Finitely generated Kleinian groups, American Journal of Mathematics 86 (1964), 413–429](https://doi.org/10.2307/2373173)
+- [L. Greenberg, On a theorem of Ahlfors and conjugate subgroups of Kleinian groups, American Journal of Mathematics 89 (1967), 56–68](https://doi.org/10.2307/2373096)
+- [L. Bers, On Ahlfors' finiteness theorem, American Journal of Mathematics 89 (1967), 1078–1082](https://doi.org/10.2307/2373419)
+
+### The Bers slice is a bounded domain, so degenerate Kleinian groups exist on its boundary
+
+**Remember:** Hold one side fixed, push the other side to the edge of a bounded domain, and see what is left.
+
+*True by definition. Confidence: medium.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30F60, 32G15. arXiv math.GT, math.CV. Level 4: research.
+
+**Definition.** Fix a compact Riemann surface X of genus g ≥ 2. By simultaneous uniformization, each marked Riemann surface Y of genus g gives a quasi-Fuchsian group, a discrete group of Möbius maps whose limit set is a Jordan curve, with X, up to mirror image, as the quotient of one side and Y as the quotient of the other. The Bers slice of X is the set of these groups; the Schwarzian derivative, a differential operator that vanishes on Möbius maps, applied to the map that uniformizes the X side, identifies it with an open set in the vector space of holomorphic quadratic differentials on X, of complex dimension 3g − 3.
+
+**Problem.** Singly degenerate Kleinian groups exist. These are discrete groups of Möbius maps, isomorphic to the fundamental group of a closed surface, whose domain of discontinuity is a single simply connected region, so that one of the two sides of a quasi-Fuchsian group has disappeared.
+
+**How the definition helps.** The slice is a bounded open set in ℂ<sup>3g−3</sup>, so it has boundary points, and each boundary point is still a faithful discrete representation of the surface group in which the X side survives as an invariant simply connected region (our own summary of Bers's indirect proof). By Bers's analysis of these boundary groups, a boundary group is singly degenerate unless some element has become parabolic, that is, conjugate to the translation z ↦ z + 1, and for each element this happens only on a proper analytic subset, the zero set of trace<sup>2</sup> − 4. Countably many such subsets have real dimension at most 2(3g − 3) − 2, so they cannot cover the boundary of a bounded domain (our own). The work moved to the Kraus–Nehari bound on Schwarzian derivatives of injective functions, which makes the slice bounded, to the theorem that limits of discrete faithful groups stay discrete and faithful, and to that analysis of boundary groups.
+
+**Wikipedia:** [Kleinian group](https://en.wikipedia.org/wiki/Kleinian_group), [Bers slice](https://en.wikipedia.org/wiki/Bers_slice). It says: “The existence of degenerate Kleinian groups was first shown indirectly by Bers, and the first explicit example was found by Jørgensen.”
+
+**Sources:**
+
+- [L. Bers, On boundaries of Teichmüller spaces and on Kleinian groups: I, Annals of Mathematics 91 (1970), 570–600](https://doi.org/10.2307/1970638)
+
+### Defining Teichmüller spaces by boundary maps puts every one inside the universal Teichmüller space
+
+**Remember:** Keep only the boundary maps that respect the group, and the subspace is the Teichmüller space of that group.
+
+*True by definition. Confidence: medium.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 32G15, 30F35. arXiv math.CV, math.GT. Level 4: research.
+
+**Definition.** The universal Teichmüller space T(1) is the set of boundary maps, on the real line, of quasiconformal self-maps of the upper half-plane H that fix 0, 1 and ∞; a quasiconformal map is a homeomorphism that distorts small circles to ellipses of bounded axis ratio. For a Fuchsian group G, a discrete group of Möbius maps of H, the space T(G) is the set of boundary maps of those quasiconformal maps w for which w ∘ g ∘ w⁻¹ is again a Möbius map for every g in G.
+
+**Problem.** The universal Teichmüller space T(1) contains the Teichmüller space T(G) of every Fuchsian group G, and it is the Teichmüller space of the trivial group. In particular the Teichmüller space of every closed Riemann surface of genus at least 2 lies inside this one space.
+
+**How the definition helps.** With this definition T(G) is cut out of T(1) by the compatibility condition, so the inclusion holds by definition. The work went into the proof that this T(G) is the usual Teichmüller space of the surface H/G, the space of its marked complex structures (our own). When H/G is compact, that proof shows that two compatible normalized quasiconformal maps have the same boundary values exactly when they give the same marked Riemann surface, that is, when the maps they induce from H/G are homotopic up to a conformal map between the targets (our own).
+
+**Wikipedia:** [Universal Teichmüller space](https://en.wikipedia.org/wiki/Universal_Teichm%C3%BCller_space). It says: “universal Teichmüller space T(1) is a Teichmüller space containing the Teichmüller space T(G) of every Fuchsian group G. It was introduced by Bers (1965) as the set of boundary values of quasiconformal maps of the upper half-plane that fix 0, 1, and ∞.”
+
+**Sources:**
+
+- [Lipman Bers, Automorphic forms and general Teichmüller spaces, in Proceedings of the Conference on Complex Analysis (Minneapolis 1964), Springer (1965), 109–113](https://doi.org/10.1007/978-3-642-48016-4_11)
+- [Lipman Bers, Uniformization, moduli, and Kleinian groups, Bulletin of the London Mathematical Society 4 (1972), 257–300](https://doi.org/10.1112/blms/4.3.257)
+
+### Defining the Douady–Earle extension by conformal barycentres makes it commute with Möbius maps
+
+**Remember:** A Möbius-invariant recipe gives a Möbius-equivariant extension.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 30C62. arXiv math.CV, math.GT. Level 4: research.
+
+**Definition.** Let f be a homeomorphism of the unit circle and z a point of the open unit disc. Harmonic measure seen from z is the probability measure on the circle with density (1 − \|z\|²)/(2π\|z − ζ\|²) with respect to arc length, and f pushes it forward to a measure ν. The Douady–Earle extension E(f) sends z to the conformal barycentre of ν, the unique point w of the disc with ∫ (ζ − w)/(1 − w̄ζ) dν(ζ) = 0.
+
+**Problem.** For all Möbius maps g and h that preserve the disc, E(g ∘ f ∘ h) = g ∘ E(f) ∘ h. So if f conjugates a Fuchsian group, a discrete group of such Möbius maps, into another one, then E(f) does the same inside the disc, and the Teichmüller space of every Fuchsian group, which parametrizes the marked complex structures on the quotient surface, is contractible.
+
+**How the definition helps.** A Möbius map of the disc carries harmonic measure seen from z to harmonic measure seen from the image of z, and it carries barycentres to barycentres, so the identity holds by construction. The work went into the proof that the barycentre exists and is unique, that E(f) is a homeomorphism of the closed disc and a diffeomorphism inside, and that E(f) has bounded distortion when f distorts the ratio of the lengths of adjacent arcs of equal length by a bounded factor. Contractibility also uses that the distortion of E(f) depends continuously on f (our own).
+
+**Wikipedia:** [Douady–Earle extension](https://en.wikipedia.org/wiki/Douady%E2%80%93Earle_extension). It says: “The extension has an important equivariance property: if the homeomorphism is composed on either side with a Möbius transformation preserving the unit circle the extension is also obtained by composition with the same Möbius transformation. Equivariant extensions have important applications in Teichmüller theory; for example, they lead to a quick proof of the contractibility of the Teichmüller space of a Fuchsian group.”
+
+**Sources:**
+
+- [Adrien Douady, Clifford J. Earle, Conformally natural extension of homeomorphisms of the circle, Acta Mathematica 157 (1986), 23–48](https://doi.org/10.1007/BF02392590)
+
+### Earthquakes along measured laminations join any two hyperbolic structures
+
+**Remember:** Finitely many fault lines are too few, and laminations are exactly enough.
+
+*Makes the theorem clean to state or prove.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20, 51M10. arXiv math.GT. Level 4: research.
+
+**Definition.** On a hyperbolic surface, one with a metric of constant curvature −1, a simple left earthquake cuts along finitely many disjoint simple closed geodesics and glues back after it slides each cut to the left by a chosen distance. A measured lamination is a closed set that is a union of disjoint simple geodesics, with a measure across them. A left earthquake along a measured lamination is a limit of simple left earthquakes, with the measure in place of the distances.
+
+**Problem.** For any two points x and y of the Teichmüller space of a closed surface of genus g ≥ 2, exactly one left earthquake takes x to y (Thurston). Teichmüller space is the space of hyperbolic metrics on the surface up to isotopy, a continuous deformation.
+
+**How the definition helps.** Simple earthquakes alone cannot reach every point. There are countably many sets of disjoint curves, and each set gives a family with at most 3g − 3 sliding distances, but Teichmüller space has dimension 6g − 6 (our own count). Measured laminations are the limits of weighted curves; they fill the gaps, and then the statement is true with a unique answer. The work went into the proof of existence and uniqueness, which Kerckhoff was the first to publish.
+
+**Wikipedia:** [Earthquake map](https://en.wikipedia.org/wiki/Earthquake_map), [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space). It says: “Thurston's earthquake theorem states that for any two points x, y of a Teichmüller space there is a unique left earthquake from x to y.”
+
+**Sources:**
+
+- [Steven P. Kerckhoff, The Nielsen realization problem, Annals of Mathematics 117 (1983), 235–265](https://doi.org/10.2307/2007076)
+
+### Half-translation coordinates make Teichmüller maps affine stretches, so stretching traces a geodesic
+
+**Remember:** In the coordinates of a quadratic differential, the best map is a stretch, and stretches compose by adding exponents.
+
+*True by definition. Confidence: medium.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 30F30, 32G15. arXiv math.GT, math.CV. Level 4: research.
+
+**Definition.** A half-translation structure on a Riemann surface X presents it as plane polygons whose sides are glued in pairs by maps z ↦ ±z + c; this is the same as a holomorphic quadratic differential q on X that is not identically zero, equal to dz² in the polygon coordinate. A Teichmüller map is a homeomorphism between two such surfaces that in polygon coordinates is the affine stretch f<sub>t</sub>(x, y) = (e<sup>t</sup> x, e<sup>−t</sup> y); its dilatation, the axis ratio of the ellipses that it makes from circles, is e<sup>2\|t\|</sup>. The Teichmüller distance between two marked Riemann surfaces is ½ log K, where K is the least dilatation of a homeomorphism between them in the homotopy class that the markings give.
+
+**Problem.** Let X be a closed Riemann surface of genus at least 2 with a half-translation structure, and let X<sub>t</sub> be the surface glued from the polygons of X stretched by f<sub>t</sub>, marked by f<sub>t</sub>. Then the Teichmüller distance between X<sub>s</sub> and X<sub>t</sub> is \|t − s\|, so t ↦ X<sub>t</sub> is a geodesic line in Teichmüller space.
+
+**How the definition helps.** In polygon coordinates f<sub>t</sub> ∘ f<sub>s</sub>⁻¹ = f<sub>t−s</sub>, so the natural map from X<sub>s</sub> to X<sub>t</sub> is again an affine stretch of polygons, with dilatation e<sup>2\|t − s\|</sup> (our own). By Teichmüller's uniqueness theorem an affine stretch has the least dilatation in its homotopy class, so the distance is ½ log e<sup>2\|t − s\|</sup> = \|t − s\| (our own). The work went into that uniqueness theorem, a length–area argument in the flat metric \|q\| modelled on Grötzsch's argument for rectangles (our own). Teichmüller's existence theorem, which the quote states, is needed only for the converse that every geodesic arises in this way.
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface), [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space). It says: “there exists two polygons P,Q whose faces can be identified by half-translations to give flat surfaces with underlying Riemann surfaces isomorphic to X,Y respectively, and an affine map f of the plane sending P to Q which has the smallest distortion among the quasiconformal mappings in its isotopy class”
+
+**Sources:**
+
+- [Yoichi Imayoshi, Masahiko Taniguchi, An Introduction to Teichmüller Spaces, Springer (1992)](https://doi.org/10.1007/978-4-431-68174-8)
+
+### Ideal triangles have no shape parameters, so shears alone are coordinates on Teichmüller space
+
+**Remember:** All the pieces are the same triangle; only the gluings vary.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20, 51M10. arXiv math.GT. Level 4: research.
+
+**Definition.** An ideal triangle is a triangle in the hyperbolic plane whose three vertices lie at infinity; all ideal triangles are congruent. Let S be a surface of genus g with k ≥ 1 punctures and 2g − 2 + k &gt; 0, with an ideal triangulation, a decomposition into triangles whose vertices are the punctures. A hyperbolic metric on S makes each triangle an ideal triangle, and the shear on an edge is the signed distance by which the two adjacent ideal triangles are slid against each other along that edge.
+
+**Problem.** The shears on the 6g − 6 + 3k edges of an ideal triangulation identify the Teichmüller space of S, the space of marked complete hyperbolic metrics of finite area, with the linear subspace of ℝ<sup>6g−6+3k</sup> on which the shears around each puncture have sum zero. So this Teichmüller space is homeomorphic to ℝ<sup>6g−6+2k</sup>.
+
+**How the definition helps.** All ideal triangles are congruent, so the pieces carry no parameters and the gluings alone fix the metric, with one real number for each edge. The metric is complete at a puncture exactly when the shears around it have sum zero, and these k linear conditions are independent (our own count; the quote speaks of one linear equation). The work went into the proof that each marked metric makes the triangulation geodesic in exactly one way. On the sphere with three punctures the conditions make all three shears zero, so it has one metric only (our own).
+
+**Wikipedia:** [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Ideal triangle](https://en.wikipedia.org/wiki/Ideal_triangle). It says: “The parameters for such a structure are the translation lengths for each pair of sides of the triangles glued in the triangulation. There are 6g − 6 + 3k such parameters which can each take any value in ℝ, and the completeness of the structure corresponds to a linear equation and thus we get the right dimension 6g − 6 + 2k.”
+
+**Sources:**
+
+- [Francis Bonahon, Shearing hyperbolic surfaces, bending pleated surfaces and Thurston's symplectic form, Annales de la Faculté des sciences de Toulouse: Mathématiques 5 (1996) 233–297](https://doi.org/10.5802/afst.829)
+
+### Lipschitz constants give Thurston's asymmetric distance its triangle inequality and its positivity
+
+**Remember:** Stretch factors multiply, so their logarithms add.
+
+*True by definition. Confidence: medium.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20, 53C23. arXiv math.GT, math.MG. Level 4: research.
+
+**Definition.** Let x and y be two points of the Teichmüller space of a closed surface S of genus g ≥ 2, that is, two hyperbolic metrics on S up to isotopy. Let L(x, y) be the logarithm of the infimum of the Lipschitz constants of the homeomorphisms from (S, x) to (S, y) that are isotopic to the identity. A map has Lipschitz constant C when it multiplies no distance by more than C.
+
+**Problem.** The function L satisfies L(x, z) ≤ L(x, y) + L(y, z), and L(x, y) &gt; 0 unless x = y, although L(x, y) and L(y, x) differ in general. Thurston proved that L(x, y) is also the logarithm of the supremum of ℓ\_α(y)/ℓ\_α(x) over the simple closed curves α, where ℓ\_α is the length of the closed geodesic in the class of α.
+
+**How the definition helps.** Lipschitz constants multiply under composition, so the triangle inequality is immediate (our own). A map with constant C between surfaces of the same area 4π(g − 1) needs C ≥ 1, so L ≥ 0; if L(x, y) = 0, a limit of maps with constants tending to 1 (by the Arzelà–Ascoli theorem) is a 1-Lipschitz map of degree one, and such a map between surfaces of equal area is an isometry, so x = y (our own account of Thurston's argument). A map with constant C makes the geodesic of α at most C times longer, which gives one inequality of the length-ratio formula at once (our own). The work went into the other inequality, for which Thurston builds stretch maps that attain the supremum.
+
+**Wikipedia:** [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space). It says: “There is a function similarly defined, using the Lipschitz constants of maps between hyperbolic surfaces instead of the quasiconformal dilatations, on T(S) × T(S), which is not symmetric.”
+
+**Sources:**
+
+- [Athanase Papadopoulos and Guillaume Théret, On Teichmüller's metric and Thurston's asymmetric metric on Teichmüller space, in Handbook of Teichmüller Theory, Volume I, European Mathematical Society (2007) 111–204](https://doi.org/10.4171/029-1/3)
+
+### Recording only curve lengths lets the mapping class group act on Thurston's compactification
+
+**Remember:** The set of curves has no base point, so the boundary has none either.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20. arXiv math.GT. Level 4: research.
+
+**Definition.** Let 𝒮 be the set of simple closed curves, up to isotopy (continuous deformation), on a closed surface S of genus at least two. The Thurston compactification of the Teichmüller space T(S), the space of metrics of constant curvature −1 on S up to isotopy, is the closure of the image of the map that sends a metric to the function that gives the length of the shortest curve in each class of 𝒮, viewed up to scale. It uses no base point, while the older Bers compactification starts from a chosen point of T(S).
+
+**Problem.** The action of the mapping class group on T(S) extends continuously to the Thurston compactification. Kerckhoff and Thurston showed that it does not always extend continuously to the Bers compactification.
+
+**How the definition helps.** A mapping class, a homeomorphism of S up to isotopy, permutes the curves in 𝒮, so it permutes the coordinates of the space of functions on 𝒮, and that is a homeomorphism (our own argument). The length map respects the two actions, so the image of T(S) is an invariant set and its closure is invariant too. The work went into the proof that the length map is an embedding, and into the description of the added points as measured foliations up to scale.
+
+**Wikipedia:** [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Thurston boundary](https://en.wikipedia.org/wiki/Thurston_boundary). It says: “Several of the earlier compactifications depend on the choice of a point in Teichmüller space so are not invariant under the modular group, which can be inconvenient. William Thurston later found a compactification without this disadvantage, which has become the most widely used compactification.”
+
+**Sources:**
+
+- [William P. Thurston, On the geometry and dynamics of diffeomorphisms of surfaces, Bulletin of the American Mathematical Society 19 (1988), 417–431](https://doi.org/10.1090/S0273-0979-1988-15685-6)
+- [Steven P. Kerckhoff and William P. Thurston, Non-continuity of the action of the modular group at Bers' boundary of Teichmüller space, Inventiones Mathematicae 100 (1990), 25–47](https://doi.org/10.1007/BF01231179)
+
+### Trace coordinates turn the once-punctured torus into the Markov surface x<sup>2</sup> + y<sup>2</sup> + z<sup>2</sup> = xyz
+
+**Remember:** A cusp means commutator trace −2, and that is Markov's equation.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 20H10, 11J06. arXiv math.GT, math.NT. Level 4: research.
+
+**Definition.** The fundamental group of a torus with one puncture is free on two loops a and b, and the loop around the puncture is the commutator aba<sup>−1</sup>b<sup>−1</sup>. A complete hyperbolic metric of finite area on it gives matrices A and B in SL<sub>2</sub>(ℝ) for a and b, fixed up to conjugation and sign; the puncture is a cusp, an infinitely long thin end, and this makes the trace of the commutator of A and B equal to −2. The trace coordinates of the metric are x = tr A, y = tr B and z = tr AB, with the signs of A and B chosen so that x and y are positive.
+
+**Problem.** The Teichmüller space of the once-punctured torus, the space of its marked complete hyperbolic metrics of finite area, is the set of real triples with x, y, z &gt; 2 and x<sup>2</sup> + y<sup>2</sup> + z<sup>2</sup> = xyz (Fricke). Because x = 2 cosh(ℓ<sub>a</sub>/2), and likewise for y and z, the lengths of the three closed geodesics in the classes of a, b and ab fix the metric.
+
+**How the definition helps.** For all A and B in SL<sub>2</sub>, tr(A) tr(B) tr(AB) + tr(ABA<sup>−1</sup>B<sup>−1</sup>) + 2 = tr(A)<sup>2</sup> + tr(B)<sup>2</sup> + tr(AB)<sup>2</sup>, so the cusp condition is exactly the cubic equation. The work went into the converse: every such triple comes from an injective representation with discrete image, and the three traces fix the pair (A, B) up to conjugation (our own). A change of generators acts by maps such as (x, y, z) ↦ (x, y, xy − z), and these moves produce three times the Markov triples from the point (3, 3, 3) (our own).
+
+**Wikipedia:** [Markov number](https://en.wikipedia.org/wiki/Markov_number), [Character variety](https://en.wikipedia.org/wiki/Character_variety). It says: “If X and Y are in SL<sub>2</sub>(ℂ), then tr(X) tr(Y) tr(XY) + tr(XYX<sup>−1</sup>Y<sup>−1</sup>) + 2 = tr(X)<sup>2</sup> + tr(Y)<sup>2</sup> + tr(XY)<sup>2</sup> so that if tr(XYX<sup>−1</sup>Y<sup>−1</sup>) = −2 then tr(X) tr(Y) tr(XY) = tr(X)<sup>2</sup> + tr(Y)<sup>2</sup> + tr(XY)<sup>2</sup>”
+
+**Sources:**
+
+- [Linda Keen, On Fricke moduli, in Advances in the Theory of Riemann Surfaces, Annals of Mathematics Studies 66, Princeton University Press (1971) 205–224](https://doi.org/10.1515/9781400822492-015)
+- [Scott Wolpert, On the Kähler form of the moduli space of once punctured tori, Commentarii Mathematici Helvetici 58 (1983) 246–256](https://doi.org/10.1007/BF02564634)
 
 ### Linear local connectivity is exactly what quasisymmetric spheres need
 

@@ -3,14 +3,14 @@ title: Definitions that make theorems easy
 date: 2026-11-27
 draft: false
 split: true
-summary: 9136 cases where a well-chosen definition makes a theorem easy to state or to prove. The cases come from the nLab, from Wikipedia, and from research papers and ProofWiki in the TheoremSearch data set.
+summary: 9380 cases where a well-chosen definition makes a theorem easy to state or to prove. The cases come from the nLab, from Wikipedia, and from research papers and ProofWiki in the TheoremSearch data set.
 summary: Each entry gives the definition in plain words, a line to remember it by, the problem it solves and how it solves it. It also gives a quote from the page or paper that supports it, and the original papers.
 summary: Some definitions make a result true by definition. Some rule out a known counterexample. Most let a theorem be stated with no exceptions, or make a long proof short.
 summary: An AI model found and wrote the entries. A second pass checked them, and a third pass rewrote them in plain English. Nobody checked them by hand.
 ---
 A good definition does part of the work of a theorem. Take the number 1. If 1 were a prime number, the factorization of 6 would not be unique: 6 = 2 · 3 = 1 · 2 · 3. So the definition of a prime leaves 1 out, and the theorem needs no exception.
 
-This page collects 9136 cases of this kind, in 63 subjects of the Mathematics Subject Classification. Open an entry to read it. Each subject also has its own page, listed under "Sections" at the end. Each entry gives the definition in plain words, the problem it solves, how it solves it, a quote that supports it, and the original papers.
+This page collects 9380 cases of this kind, in 63 subjects of the Mathematics Subject Classification. Open an entry to read it. Each subject also has its own page, listed under "Sections" at the end. Each entry gives the definition in plain words, the problem it solves, how it solves it, a quote that supports it, and the original papers.
 
 ## How to read an entry
 
@@ -24,7 +24,7 @@ Each entry has the same parts, in the same order:
 - **Quote and pages.** A sentence from the nLab, Wikipedia, or a paper or page in the TheoremSearch data set that supports the entry, and links to the pages.
 - **Sources.** Papers on the definition or the theorem. Most are the original papers. A few are surveys, books or histories.
 
-The entries come from three places. 2060 come from the [nLab](https://ncatlab.org/nlab/show/HomePage), a wiki on category theory and the mathematics around it. 3810 come from [Wikipedia](https://en.wikipedia.org/). 3266 come from the [TheoremSearch data set](https://huggingface.co/datasets/uw-math-ai/theorem-search-dataset) ([paper](https://arxiv.org/abs/2602.05216)). It holds 1.34 million theorem statements from openly licensed arXiv papers, ProofWiki, the Stacks Project and some open textbooks. Use the source menu to see one source at a time.
+The entries come from three places. 2074 come from the [nLab](https://ncatlab.org/nlab/show/HomePage), a wiki on category theory and the mathematics around it. 4040 come from [Wikipedia](https://en.wikipedia.org/). 3266 come from the [TheoremSearch data set](https://huggingface.co/datasets/uw-math-ai/theorem-search-dataset) ([paper](https://arxiv.org/abs/2602.05216)). It holds 1.34 million theorem statements from openly licensed arXiv papers, ProofWiki, the Stacks Project and some open textbooks. Use the source menu to see one source at a time.
 
 ## Tags and order
 
@@ -38,11 +38,11 @@ The entries are always in the same order. They are sorted first by the main MSC 
 
 ## Three kinds of help
 
-**True by definition** (4677 entries). The definition builds the result in. The [homotopy hypothesis](#the-homotopy-hypothesis-is-a-tautology-or-a-theorem-depending-on-definitions) says that ∞-groupoids are the same as spaces. If you define an ∞-groupoid to be a space, the hypothesis is "of course a tautology", as the nLab says. This kind of definition does not remove the work. It moves the work into a second theorem. That theorem says that the new definition agrees with the old one, or that the objects you care about meet the definition. Take [Weil cohomology](#weil-cohomology-gives-rationality-and-the-functional-equation-of-zeta-functions). The Lefschetz trace formula follows from the axioms. The hard part is to prove that ℓ-adic cohomology satisfies the axioms.
+**True by definition** (4866 entries). The definition builds the result in. The [homotopy hypothesis](#the-homotopy-hypothesis-is-a-tautology-or-a-theorem-depending-on-definitions) says that ∞-groupoids are the same as spaces. If you define an ∞-groupoid to be a space, the hypothesis is "of course a tautology", as the nLab says. This kind of definition does not remove the work. It moves the work into a second theorem. That theorem says that the new definition agrees with the old one, or that the objects you care about meet the definition. Take [Weil cohomology](#weil-cohomology-gives-rationality-and-the-functional-equation-of-zeta-functions). The Lefschetz trace formula follows from the axioms. The hard part is to prove that ℓ-adic cohomology satisfies the axioms.
 
-**Rules out counterexamples** (1864 entries). The definition adds a condition that removes a known bad case. Then the theorem holds with no exceptions. [Brown representability](#brown-representability-needs-connected-pointed-spaces) is false for spaces that are not connected. Freyd and Heller found a counterexample with Thompson's group F. If the definition asks for connected spaces with a base point, the theorem is true.
+**Rules out counterexamples** (1874 entries). The definition adds a condition that removes a known bad case. Then the theorem holds with no exceptions. [Brown representability](#brown-representability-needs-connected-pointed-spaces) is false for spaces that are not connected. Freyd and Heller found a counterexample with Thompson's group F. If the definition asks for connected spaces with a base point, the theorem is true.
 
-**Makes the theorem clean to state or prove** (2595 entries). The definition lets you state the theorem at all, or it makes a long argument short. Take the [compactly generated spaces](#compactly-generated-spaces-make-the-exponential-law-hold-for-all-spaces). For any two of them, maps X × Y → Z are the same as maps X → Map(Y, Z). For all topological spaces, this is true only for some X and Y.
+**Makes the theorem clean to state or prove** (2640 entries). The definition lets you state the theorem at all, or it makes a long argument short. Take the [compactly generated spaces](#compactly-generated-spaces-make-the-exponential-law-hold-for-all-spaces). For any two of them, maps X × Y → Z are the same as maps X → Map(Y, Z). For all topological spaces, this is true only for some X and Y.
 
 ## Patterns that repeat
 
@@ -76,7 +76,7 @@ The list is long, but it is not complete. It contains only cases where the page 
 
 ## Entries
 
-::figure kind=definitions alt="A list of 9136 entries with a search box, filters for kind, MSC2020 subject, arXiv category, level and source, and a button that copies the matching entries as notes." caption="Open an entry to read it. The filters are kept in the address, so a filtered list can be shared."
+::figure kind=definitions alt="A list of 9380 entries with a search box, filters for kind, MSC2020 subject, arXiv category, level and source, and a button that copies the matching entries as notes." caption="Open an entry to read it. The filters are kept in the address, so a filtered list can be shared."
 
 ## 00 General and overarching topics; collections
 
@@ -8831,6 +8831,24 @@ $$x + y = z$”
 
 - [W. T. Tutte, A Census of Planar Triangulations, Canadian Journal of Mathematics 14 (1962)](https://doi.org/10.4153/CJM-1962-002-9)
 - [W. T. Tutte, A Census of Planar Maps, Canadian Journal of Mathematics (1963)](https://doi.org/10.4153/CJM-1963-029-x)
+
+### The unique median definition makes retracts of median graphs median
+
+**Remember:** A retraction cannot lengthen paths, so it carries the median to a median.
+
+*True by definition.* MSC 05C12 (Distance in graphs), 05C60. arXiv math.CO. Level 3: graduate.
+
+**Definition.** A median graph is a connected graph in which every three vertices a, b, c have exactly one median m(a,b,c): a vertex that lies on a shortest path between each two of them. A retraction of a graph G is a graph homomorphism φ from G to itself with φ(v) = v for every vertex v of the image, and the image φ(G) is called a retract of G.
+
+**Problem.** Every retract of a median graph is a median graph. In particular, every retract of a hypercube graph is a median graph.
+
+**How the definition helps.** A retraction φ does not increase distances and fixes the retract, so distances in the retract equal those in G, and φ maps the median m(a,b,c) of three vertices of the retract to a vertex that again lies on a shortest path between each two of them. Because medians in G are unique, φ(m(a,b,c)) = m(a,b,c), so the median lies in the retract and is the only median there. The deep statement is the converse, Bandelt's theorem that every median graph is a retract of a hypercube.
+
+**Wikipedia:** [Median graph](https://en.wikipedia.org/wiki/Median_graph). It says: “Therefore, φ(G) contains medians of all triples of its vertices, and must also be a median graph.”
+
+**Sources:**
+
+- [H.-J. Bandelt, Retracts of hypercubes, Journal of Graph Theory 8 (1984), 501–510](https://doi.org/10.1002/jgt.3190080407)
 
 ### Requiring perfection in every induced subgraph keeps complements perfect
 
@@ -33863,6 +33881,22 @@ $$”
 
 **Sources:** none listed.
 
+### Double covers of the sphere count the moduli of hyperelliptic curves as 2g − 1
+
+**Remember:** A double cover is its set of branch points.
+
+*True by definition.* MSC 14H10 (Families, moduli of curves (algebraic)), 14H45. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A hyperelliptic curve of genus g ≥ 2 is a compact Riemann surface with a holomorphic map of degree two to the Riemann sphere. The other definition asks that the canonical map, which the holomorphic 1-forms define, is not an embedding.
+
+**Problem.** The hyperelliptic curves of genus g form a set of dimension 2g − 1 in the moduli space of curves of genus g, which has dimension 3g − 3. So for g ≥ 3 a general curve is not hyperelliptic.
+
+**How the definition helps.** A double cover of the sphere is determined by its branch points, and the Riemann–Hurwitz formula gives exactly 2g + 2 of them for genus g. The Möbius maps of the sphere, a group of dimension three, move the branch points without changing the curve, which leaves (2g + 2) − 3 parameters. With the canonical-map definition this count is not visible (our own). The work goes into the theorem that for g ≥ 2 the degree-two map of a hyperelliptic curve is unique up to Möbius maps of the sphere, so that different branch sets up to Möbius maps give different curves (our own).
+
+**Wikipedia:** [Hyperelliptic curve](https://en.wikipedia.org/wiki/Hyperelliptic_curve). It says: “Counting constants, with n = 2g + 2, the collection of n points subject to the action of the automorphisms of the projective line has (2g + 2) − 3 degrees of freedom, which is less than 3g − 3, the number of moduli of a curve of genus g, unless g is 2.”
+
+**Sources:** none listed.
+
 ### Stability removes blowup models
 
 **Remember:** Every rational component must meet the rest at least three times.
@@ -33915,6 +33949,24 @@ $$”
 **Sources:**
 
 - [Robin Hartshorne, Generalized divisors on Gorenstein curves and a theorem of Noether, Journal of Mathematics of Kyoto University 26 (1986) 375–386](https://doi.org/10.1215/kjm/1250520873)
+
+### Keeping the principal polarization lets the Jacobian determine the curve
+
+**Remember:** The torus alone forgets; the pairing of loops remembers.
+
+*Rules out counterexamples.* MSC 14H40 (Jacobians, Prym varieties), 32G20. arXiv math.AG. Level 3: graduate.
+
+**Definition.** The Jacobian of a compact Riemann surface C of genus g is a complex torus of dimension g: the dual of the space of holomorphic 1-forms on C, divided by the lattice of the functionals that integrate a form along a closed loop. The intersection number of loops gives this lattice an integer symplectic form, the principal polarization, and the Jacobian is defined as the torus together with this form.
+
+**Problem.** Two compact Riemann surfaces are isomorphic exactly when their Jacobians are isomorphic as tori with principal polarization (Torelli's theorem). Without the polarization the statement fails: some non-isomorphic curves of genus two have Jacobians that are isomorphic as complex tori, for example products E × E of an elliptic curve E with complex multiplication carrying two principal polarizations (our own).
+
+**How the definition helps.** The polarization picks out a hypersurface in the torus, the theta divisor, up to translation, and the curve can be rebuilt from the geometry of this hypersurface (our own). A complex torus can carry several principal polarizations that no automorphism of the torus exchanges, and these can come from different curves (our own). The work goes into the rebuilding step, for which Andreotti used the tangent hyperplanes of the theta divisor.
+
+**Wikipedia:** [Torelli theorem](https://en.wikipedia.org/wiki/Torelli_theorem), [Jacobian variety](https://en.wikipedia.org/wiki/Jacobian_variety). It says: “In mathematics, the Torelli theorem, named after Ruggiero Torelli, is a classical result of algebraic geometry over the complex number field, stating that a non-singular projective algebraic curve (compact Riemann surface) C is determined by its Jacobian variety J(C), when the latter is given in the form of a principally polarized abelian variety.”
+
+**Sources:**
+
+- [A. Andreotti, On a theorem of Torelli, American Journal of Mathematics 80 (1958), no. 4, 801–828](https://doi.org/10.2307/2372835)
 
 ### Reading theta parity as an Arf invariant counts the even theta characteristics
 
@@ -34656,6 +34708,24 @@ $$”
 
 - [Jacob Lurie, Derived Algebraic Geometry V: Structured Spaces (2009), arXiv:0905.0459](https://arxiv.org/abs/0905.0459)
 
+### Geometric stacks are recovered from their tensor categories of quasi-coherent sheaves
+
+**Remember:** A point of X is a tensor functor out of QC(X).
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14A20 (Generalizations (algebraic spaces, stacks)), 18M05, 14D23. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A geometric stack is an algebraic stack that is quasi-compact and has affine diagonal. A tensor functor from QC(X), the category of quasi-coherent sheaves on X, to the A-modules is a symmetric monoidal functor that preserves colimits. It is tame when it sends flat objects to flat objects and preserves short exact sequences that end in a flat object.
+
+**Problem.** For a geometric stack X and a commutative ring A, the groupoid X(A) of maps Spec A → X is equivalent to the groupoid of tame tensor functors from QC(X) to the A-modules. So X is determined by the tensor category QC(X).
+
+**How the definition helps.** With these definitions, pullback along any point Spec A → X is a tame tensor functor, because pullback preserves colimits and tensor products, keeps flat objects flat and keeps exact the short exact sequences that end in a flat object (our own). So the theorem can be stated as a precise converse. The converse is the real work, Lurie’s Theorem 5.11, and it is there that quasi-compactness and the affine diagonal are used: they give X enough quasi-coherent sheaves.
+
+**nLab:** [Tannaka duality for geometric stacks](https://ncatlab.org/nlab/show/Tannaka+duality+for+geometric+stacks). It says: “X(Spec A) ≃ Hom\_⊗(QC(X), QC(Spec A))”
+
+**Sources:**
+
+- [Jacob Lurie, Tannaka duality for geometric stacks, arXiv:math/0412266 (2004)](https://arxiv.org/abs/math/0412266)
+
 ### Gluing a formal model to its generic fibre works for algebraic spaces
 
 **Remember:** Glue the rigid generic fibre to an open part of the algebraic generic piece.
@@ -34886,6 +34956,78 @@ $$”
 
 - [Damien Calaque, Shifted cotangent stacks are shifted symplectic, Ann. Fac. Sci. Toulouse Math. 28 (2019) 67–90](https://doi.org/10.5802/afst.1593)
 
+### Blow-ups defined by virtual Cartier divisors commute with every base change
+
+**Remember:** A point of the blow-up is a divisor lying over the centre, and divisors pull back.
+
+*True by definition. Confidence: low.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14E05. arXiv math.AG. Level 4: research.
+
+**Definition.** Let Z → X be a quasi-smooth closed immersion of derived schemes: locally, Z is the derived zero locus of finitely many functions on X. A virtual Cartier divisor over Z on an X-scheme S is a closed derived subscheme D of S that is locally the derived zero locus of one function, with a map D → Z over X that is surjective on conormal sheaves and for which D and S ×<sub>X</sub> Z have the same underlying classical scheme. The derived blow-up Bl<sub>Z</sub> X is the functor that sends S to the space of these divisors.
+
+**Problem.** The derived blow-up Bl<sub>Z</sub> X is a derived scheme, and it commutes with every base change X′ → X when Z is replaced by the derived fibre product Z ×<sub>X</sub> X′. For a regular closed immersion of ordinary schemes it is the usual blow-up.
+
+**How the definition helps.** A functor defined by data that pull back commutes with base change for free (our own summary of Khan and Rydh). The usual blow-up commutes with flat base change but not with base change in general: base change along Z → X itself gives the empty blow-up of Z along Z, while the derived blow-up gives the exceptional divisor, the projectivized normal bundle of Z (our own example). The work moves into showing that the functor is a derived scheme, and into the comparison with the usual blow-up.
+
+**nLab:** [derived blow-up](https://ncatlab.org/nlab/show/derived+blow-up). It says: “The notion of derived blow up is the generalization to derived algebraic geometry and generally to derived geometry of the notion of blow-up in ordinary algebraic geometry.”
+
+**Sources:**
+
+- [Adeel A. Khan and David Rydh, Virtual Cartier divisors and blow-ups, arXiv:1802.05702 (2018)](https://arxiv.org/abs/1802.05702)
+
+### Cohesive, nilcomplete and integrable functors let Artin’s criterion be stated for E∞-rings
+
+**Remember:** A functor that behaves like a stack on thickenings, towers and completions is a stack.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14D23, 14D15. arXiv math.AG. Level 4: research.
+
+**Definition.** Let X be a functor from connective E∞-rings (commutative ring spectra with no negative homotopy groups) to spaces. It is infinitesimally cohesive when it preserves pullbacks of ring maps that are surjective on π₀ with nilpotent kernel, and nilcomplete when X(A) is the limit of the spaces X(τ<sub>≤n</sub>A). It is integrable when its value on a complete local Noetherian ring is determined by the formal spectrum of that ring.
+
+**Problem.** Let R be a Noetherian E∞-ring whose π₀R is a Grothendieck ring. A functor X from connective R-algebras to spaces is represented by a spectral Deligne–Mumford n-stack locally almost of finite presentation over R exactly when it meets five conditions: it is an étale sheaf; its values on ordinary rings are n-truncated; it is nilcomplete, integrable and infinitesimally cohesive; it has a connective cotangent complex; and it is locally almost of finite presentation over R.
+
+**How the definition helps.** Each condition names, in the language of E∞-rings, a property that every such stack has, so the list can be stated and is necessary (our own). That the list is sufficient is Lurie’s theorem, and that is the real work. Unlike Artin’s classical criterion, no obstruction theory is supplied by hand: its role is played by the cotangent complex, whose existence is one of the conditions and which can be defined because X is a functor on derived rings (our own).
+
+**nLab:** [Artin-Lurie representability theorem](https://ncatlab.org/nlab/show/Artin-Lurie+representability+theorem), [cohesive (∞,1)-presheaf on E-∞ rings](https://ncatlab.org/nlab/show/cohesive+%28%E2%88%9E%2C1%29-presheaf+on+E-%E2%88%9E+rings). It says: “𝓕 is nilcomplete, integrable, and an infinitesimally cohesive (∞,1)-presheaf on E-∞ rings.”
+
+**Sources:**
+
+- [Jacob Lurie, Derived Algebraic Geometry XIV: Representability Theorems (2012 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XIV.pdf)
+
+### Defining complete modules by orthogonality makes completion a left adjoint
+
+**Remember:** Complete means: only the zero map comes in from a local module.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 13B35, 55P60. arXiv math.AG, math.AC. Level 4: research.
+
+**Definition.** Let A be an E∞-ring (a commutative ring spectrum) and I a finitely generated ideal of π₀A. An A-module is I-torsion when each element of its homotopy groups is killed by a power of each element of I, and I-local when it receives only the zero map from every I-torsion module. An A-module N is I-complete when the mapping space Hom<sub>A</sub>(L, N) is contractible for every I-local module L.
+
+**Problem.** The I-complete modules are closed under all limits in the ∞-category of A-modules. Their inclusion has a left adjoint, the I-completion M ↦ M<sup>∧<sub>I</sub></sup>, which preserves exact (cofibre) sequences.
+
+**How the definition helps.** A class of modules cut out by conditions Hom<sub>A</sub>(L, −) ≃ ∗ is closed under limits for free. Because I is generated by finitely many elements x<sub>1</sub>, …, x<sub>k</sub>, a module N is I-complete exactly when Hom<sub>A</sub>(A\[x<sub>i</sub>⁻¹\], N) ≃ ∗ for each i, so the class is cut out by a small set of conditions, and the adjoint functor theorem gives the left adjoint; it preserves cofibre sequences because the class is closed under shifts and fibres (our own). By contrast, the classical completion M ↦ lim M/IⁿM is not exact on all modules. The work moves into Lurie’s comparison theorem: for a finitely generated module over a Noetherian ring, this completion is the classical one.
+
+**nLab:** [completion of a module](https://ncatlab.org/nlab/show/completion+of+a+module). It says: “An ∞-module N over A is 𝔞-complete if for all 𝔞-local ∞-modules L then Hom<sub>A</sub>(L,N) ≃ ∗.”
+
+**Sources:**
+
+- [Jacob Lurie, Derived Algebraic Geometry XII: Proper Morphisms, Completions, and the Grothendieck Existence Theorem (2011 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XII.pdf)
+
+### Defining quasi-coherent sheaves as a limit of module categories makes pullback automatic
+
+**Remember:** A sheaf on X is a compatible family of modules, one for each affine over X.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14F08, 18F20. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** For a derived stack X, written as a colimit of affine derived schemes Spec A that map to it, the ∞-category QC(X) of quasi-coherent sheaves is the limit of the ∞-categories Mod<sub>A</sub> of A-modules. So a quasi-coherent sheaf is a module M<sub>A</sub> for each map Spec A → X, with compatible equivalences M<sub>A</sub> ⊗<sub>A</sub> B ≃ M<sub>B</sub>. The older definition uses sheaves of modules on a site that are locally presented by free modules.
+
+**Problem.** Every map f: X → Y of derived stacks has a pullback functor f<sup>\*</sup>: QC(Y) → QC(X) that preserves colimits and tensor products, and (g∘f)<sup>\*</sup> ≃ f<sup>\*g^\*</sup>. The ∞-category QC(X) is stable and has all colimits.
+
+**How the definition helps.** A map f turns each affine over X into an affine over Y, so f<sup>\*</sup> only restricts the family of modules; and a limit of stable ∞-categories with colimits, along functors that preserve colimits, is again one (our own). The work moves into two places. One is descent for modules, which shows that for a scheme this limit is the usual derived category of quasi-coherent sheaves. The other is the pushforward f\_\*, which exists as an adjoint but behaves well only under conditions on f.
+
+**nLab:** [geometric infinity-function theory](https://ncatlab.org/nlab/show/geometric+infinity-function+theory), [perfect infinity-stack](https://ncatlab.org/nlab/show/perfect+infinity-stack). It says: “where QC(U) for an affine stack U = Spec A is simply defined as Mod<sub>A</sub>.”
+
+**Sources:**
+
+- [David Ben-Zvi, John Francis and David Nadler, Integral transforms and Drinfeld centers in derived algebraic geometry, Journal of the American Mathematical Society 23 (2010) 909–966](https://doi.org/10.1090/S0894-0347-10-00669-7)
+
 ### Derived Azumaya algebras realize the whole bigger Brauer group
 
 **Remember:** A derived Azumaya algebra has a module category invertible under tensor product.
@@ -34905,6 +35047,43 @@ $$”
 - [Benjamin Antieau, David Gepner, Brauer groups and étale cohomology in derived algebraic geometry, Geom. Topol. 18 (2014) 1149–1244, arXiv:1210.0290](https://arxiv.org/abs/1210.0290)
 - [Bertrand Toën, Derived Azumaya algebras and generators for twisted derived categories, Invent. Math. 189 (2012) 581–652, arXiv:1002.2599](https://arxiv.org/abs/1002.2599)
 
+### Derived completion lets Beauville–Laszlo gluing work for every module
+
+**Remember:** A module is its part away from f, glued to its completion along f.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 13B35, 14D15. arXiv math.AG, math.AC. Level 4: research.
+
+**Definition.** For a commutative ring A and an element f, the derived f-completion of a complex M of A-modules is the limit, formed in the derived category, of the cones of the maps fⁿ: M → M. Write Â for the derived completion of A; it is a derived ring, which can have homology in positive degrees. The classical completion is the limit of the quotient modules M/fⁿM.
+
+**Problem.** For every commutative ring A and every element f, the derived ∞-category of A is equivalent to the ∞-category of triples: a complex over A\[1/f\], a complex over the derived completion Â, and an isomorphism between them over Â\[1/f\]. The classical Beauville–Laszlo theorem needs f to be a non-zero-divisor and covers only modules with no f-torsion.
+
+**How the definition helps.** The derived completion has the property that A → Â becomes an isomorphism after the derived quotient by f. So for every complex M, the maps M → M\[1/f\] and M ⊗<sub>A</sub> Â → (M ⊗<sub>A</sub> Â)\[1/f\] have the same fibre, the derived f-power torsion of M, and M is the pullback of M\[1/f\] and M ⊗<sub>A</sub> Â over (M ⊗<sub>A</sub> Â)\[1/f\] (our own). The same fibre computation shows that every triple glues to a complex over A, so no torsion condition is needed (our own). Bhatt proves the equivalence; the remaining work is to see that Â is the classical completion when the f-power torsion of A is bounded, for example when f is a non-zero-divisor.
+
+**Wikipedia:** [Beauville–Laszlo theorem](https://en.wikipedia.org/wiki/Beauville%E2%80%93Laszlo_theorem). It says: “The technical condition that G has no f-torsion is referred to by the authors as "f-regularity".”
+
+**Sources:**
+
+- [Bhargav Bhatt, Algebraization and Tannaka duality, Cambridge Journal of Mathematics 4 (2016) 403–461](https://doi.org/10.4310/CJM.2016.v4.n4.a1)
+- [Jacob Lurie, Spectral Algebraic Geometry (2018 preprint)](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf)
+
+### Derived fibre products make base change hold without flatness
+
+**Remember:** Keep the higher Tor groups in the fibre product, and base change always holds.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14F08. arXiv math.AG. Level 4: research.
+
+**Definition.** The derived fibre product of affine schemes Spec A and Spec B′ over Spec B is the spectrum of the derived tensor product A ⊗<sup>L<sub>B</sub></sup> B′, a ring up to homotopy whose homotopy groups are the groups Tor<sub>i</sub><sup>B</sup>(A, B′). Derived schemes are glued from such spectra. The ordinary fibre product keeps only Tor₀.
+
+**Problem.** Let f: X → S and g: S′ → S be maps of quasi-compact, quasi-separated derived schemes, and let f′: X′ → S′ and g′: X′ → X be the projections from the derived fibre product. Then g<sup>\*f\_\*</sup> ≅ f′\_\*g′<sup>\*</sup> on quasi-coherent sheaves, with derived pullback and pushforward and with no flatness assumption.
+
+**How the definition helps.** For affine schemes both sides send an A-module M to M ⊗<sub>B</sub> B′, because M ⊗<sub>A</sub> (A ⊗<sub>B</sub> B′) ≅ M ⊗<sub>B</sub> B′ by associativity of the derived tensor product. The work moves into reducing to this case with finite affine covers, which is where quasi-compact and quasi-separated are used. With the ordinary fibre product the formula fails unless the higher Tor groups vanish, as they do when g is flat.
+
+**Wikipedia:** [Base change theorems](https://en.wikipedia.org/wiki/Base_change_theorems). It says: “Derived algebraic geometry provides a means to drop the flatness assumption, provided that the pullback X' is replaced by the homotopy pullback.”
+
+**Sources:**
+
+- [David Ben-Zvi, John Francis and David Nadler, Integral transforms and Drinfeld centers in derived algebraic geometry, Journal of the American Mathematical Society 23 (2010) 909–966](https://doi.org/10.1090/S0894-0347-10-00669-7)
+
 ### Derived intersections give the right intersection count without transversality
 
 **Remember:** Intersect with Tor, not with the tensor product, and the count comes out right.
@@ -34922,6 +35101,42 @@ $$”
 **Sources:**
 
 - [Jacob Lurie, Derived Algebraic Geometry V: Structured Spaces, arXiv:0905.0459](https://arxiv.org/abs/0905.0459)
+
+### Flatness defined on homotopy groups makes base change of E∞-modules computable
+
+**Remember:** Flat means the higher homotopy groups are the ones of A, base-changed from π₀.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 55P43. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let A be an E∞-ring, that is, a ring spectrum that is commutative up to all higher homotopies. An A-module M is flat when π₀M is a flat module over the ordinary ring π₀A and each natural map πₙA ⊗<sub>π₀A</sub> π₀M → πₙM is an isomorphism. The classical test, that tensoring with M is exact, says nothing here, because every functor N ↦ N ⊗<sub>A</sub> M preserves cofibre sequences.
+
+**Problem.** If M is a flat A-module, then πₙ(N ⊗<sub>A</sub> M) ≅ πₙN ⊗<sub>π₀A</sub> π₀M for every A-module N and every n.
+
+**How the definition helps.** The definition says that π\_\*M ≅ π\_\*A ⊗<sub>π₀A</sub> π₀M, which is a flat module over the graded ring π\_\*A. So the Tor spectral sequence, which starts from the Tor groups over π\_\*A of π\_\*N and π\_\*M and converges to π\_\*(N ⊗<sub>A</sub> M), has only its bottom row, and that row is the formula (our own). The work moves into building the Tor spectral sequence and proving that it converges.
+
+**nLab:** [flat morphism in derived geometry](https://ncatlab.org/nlab/show/flat+morphism+in+derived+geometry). It says: “For each n, the induced map πₙA ⊗<sub>π₀A</sub> π₀M → πₙM is an isomorphism.”
+
+**Sources:**
+
+- [Jacob Lurie, Higher Algebra (2017 preprint)](https://www.math.ias.edu/~lurie/papers/HA.pdf)
+
+### Flatness on homotopy groups reduces descent for E∞-rings to the classical Amitsur complex
+
+**Remember:** Flatness turns the cobar complex of ring spectra into Amitsur’s complex, one homotopy group at a time.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 55P43, 13B40. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** A map A → B of E∞-rings (commutative ring spectra) is faithfully flat when π₀A → π₀B is faithfully flat and each map πₙA ⊗<sub>π₀A</sub> π₀B → πₙB is an isomorphism. Its Amitsur complex is the cosimplicial E∞-ring B, B ⊗<sub>A</sub> B, B ⊗<sub>A</sub> B ⊗<sub>A</sub> B, and so on.
+
+**Problem.** If A → B is a faithfully flat map of E∞-rings, then every A-module M is the limit (totalization) of the cosimplicial module M ⊗<sub>A</sub> B, M ⊗<sub>A</sub> B ⊗<sub>A</sub> B, and so on. In particular A is the limit of the Amitsur complex of B.
+
+**How the definition helps.** By flatness, the t-th homotopy groups of the cosimplicial module form the classical Amitsur complex of π₀A → π₀B with coefficients in πₜM (our own). Grothendieck’s theorem says that this complex is exact for a faithfully flat ring map, so the spectral sequence of the cosimplicial module has only one column and gives π\_\*M. The work moves into that classical theorem.
+
+**Wikipedia:** [Amitsur complex](https://en.wikipedia.org/wiki/Amitsur_complex). It says: “When the homomorphism is faithfully flat, the Amitsur complex is exact (thus determining a resolution), which is the basis of the theory of faithfully flat descent.”
+
+**Sources:**
+
+- [Jacob Lurie, Spectral Algebraic Geometry (2018 preprint)](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf)
 
 ### Hochschild homology is functions on the derived self-intersection of the diagonal
 
@@ -34961,6 +35176,24 @@ $$”
 - [Bertrand Toën, Derived algebraic geometry, EMS Surveys in Mathematical Sciences 1 (2014) 153–240, arXiv:1401.1044](https://arxiv.org/abs/1401.1044)
 - [Bertrand Toën, Higher and derived stacks: a global overview, arXiv:math/0604504](https://arxiv.org/abs/math/0604504)
 
+### Infinitesimal cohesion makes the tangent spaces of a moduli functor a spectrum
+
+**Remember:** Cohesion turns each thickened point into the loop space of a thicker one.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14D15, 14B10. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** A functor X from connective E∞-rings (commutative ring spectra with no negative homotopy groups) to spaces is infinitesimally cohesive when it preserves pullback squares of rings in which the maps are surjective on π₀ with nilpotent kernel. For a point x of X over a field k, let Tₙ be the space of lifts of x to the trivial square-zero extension k ⊕ Σⁿk.
+
+**Problem.** If X is infinitesimally cohesive, then Tₙ ≃ ΩTₙ₊₁ for every n ≥ 0. So the spaces Tₙ form a spectrum, the tangent complex of X at x.
+
+**How the definition helps.** The ring k ⊕ Σⁿk is the pullback of two copies of the zero section k → k ⊕ Σⁿ⁺¹k, and this section is an isomorphism on π₀, so cohesion applies and gives Tₙ ≃ ΩTₙ₊₁ (our own). This replaces Schlessinger’s conditions, which make the classical tangent space a vector space. The work moves into checking cohesion for each moduli problem. It also moves into Lurie’s theorem that, in characteristic zero, the shifted tangent complex is a Lie algebra that determines X near x.
+
+**nLab:** [cohesive (∞,1)-presheaf on E-∞ rings](https://ncatlab.org/nlab/show/cohesive+%28%E2%88%9E%2C1%29-presheaf+on+E-%E2%88%9E+rings). It says: “If at least those fiber products whose kernels are nilpotent ideals are preserved, then X is called infinitesimally cohesive.”
+
+**Sources:**
+
+- [Jacob Lurie, Derived Algebraic Geometry XIV: Representability Theorems (2012 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XIV.pdf)
+
 ### Keeping the tensor product lets perfect complexes recover the scheme
 
 **Remember:** A prime tensor ideal contains a product only if it contains a factor.
@@ -34999,6 +35232,42 @@ $$”
 
 - [Jacob Lurie, Derived Algebraic Geometry V: Structured Spaces, 2009, arXiv:0905.0459](https://arxiv.org/abs/0905.0459)
 
+### Over an E∞-ring, the monoid ring on ℕ is a flat polynomial ring and the free algebra is not
+
+**Remember:** The free algebra on one generator carries all the symmetric groups; the monoid ℕ carries none.
+
+*Rules out counterexamples. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 55P43, 55S12. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Over an E∞-ring R (a commutative ring spectrum) there are two polynomial rings in one variable. The free E∞-algebra R{x} = Sym<sub>R</sub>(R) is the sum over n of the homotopy orbits R ∧ (BΣₙ)₊ of the symmetric groups. The monoid algebra R\[x\] = R ∧ Σ<sup>∞</sup>ℕ₊ is a sum of copies of R, one for each power of x.
+
+**Problem.** The ring R\[x\] is flat over R, with π\_\*(R\[x\]) ≅ (π\_\*R)\[x\], and it agrees with R{x} when R is a ℚ-algebra. The free algebra R{x} is not flat in general: for R = 𝔽<sub>p</sub> its homotopy groups are the mod p homology groups of all the symmetric groups.
+
+**How the definition helps.** A sum of copies of R is flat, and its homotopy groups are a sum of copies of π\_\*R (our own). The homotopy groups of 𝔽<sub>p</sub>{x} contain the mod p homology of the symmetric groups, which is not zero in positive degrees, so they are not base-changed from π₀ (our own). The work moves into mapping properties: a map R{x} → B is just a point of the underlying space of B, but a map R\[x\] → B is a map of E∞-monoids from ℕ to B under multiplication, which is harder to describe (our own).
+
+**nLab:** [spectral symmetric algebra](https://ncatlab.org/nlab/show/spectral+symmetric+algebra), [spectral affine line](https://ncatlab.org/nlab/show/spectral+affine+line). It says: “Beware that there is a similar construction that is in general different”
+
+**Sources:**
+
+- [Jacob Lurie, Spectral Algebraic Geometry (2018 preprint)](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf)
+
+### The cotangent complex of a map of E∞-rings detects equivalences above π₀
+
+**Remember:** The same π₀ and no differentials means the same ring.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 55P43, 13D03. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** For a map A → B of E∞-rings (commutative ring spectra), the relative cotangent complex L<sub>B/A</sub> is the B-module that classifies derivations: maps of B-modules L<sub>B/A</sub> → M are the same as maps of A-algebras B → B ⊕ M that split the projection. It replaces the module of Kähler differentials, and this universal property replaces the definition by resolutions.
+
+**Problem.** A map A → B of connective E∞-rings is an equivalence when it is an isomorphism on π₀ and L<sub>B/A</sub> is zero.
+
+**How the definition helps.** Each stage τ<sub>≤n+1</sub>A → τ<sub>≤n</sub>A of the Postnikov tower of A is a square-zero extension of A-algebras, so the space of A-algebra maps from B into τ<sub>≤n+1</sub>A differs from the space of maps into τ<sub>≤n</sub>A only by maps out of L<sub>B/A</sub>, and these spaces of maps are contractible (our own). Since A is the limit of its Postnikov tower, A-algebra maps B → A are the same as A-algebra maps B → π₀A, which are ring maps π₀B → π₀A over π₀A; so there is exactly one, the inverse of the given isomorphism (our own). The same argument applied to the Postnikov tower of B shows that the only A-algebra map B → B is the identity, so this map is inverse to A → B (our own). The work moves into the theorem that Postnikov stages are square-zero extensions; Lurie’s own proof instead uses connectivity estimates for the cotangent complex.
+
+**nLab:** [cotangent complex](https://ncatlab.org/nlab/show/cotangent+complex). It says: “A map of connective E∞-rings is an equivalence, if it induces an isomorphism at the level of π₀ plus a condition on the relative cotangent complex.”
+
+**Sources:**
+
+- [Jacob Lurie, Higher Algebra (2017 preprint)](https://www.math.ias.edu/~lurie/papers/HA.pdf)
+
 ### The Koszul model makes derived critical loci classical when ∂f is regular
 
 **Remember:** Contracting with df is the Koszul complex of the partial derivatives.
@@ -35016,6 +35285,43 @@ $$”
 **Wikipedia:** [Derived scheme](https://en.wikipedia.org/wiki/Derived_scheme). It says: “The derived enhancement of Crit(f), the derived critical locus, is given by the differential graded scheme (M, 𝒜•, Q) where the underlying graded ring are the polyvector fields”
 
 **Sources:** none listed.
+
+### Torsion modules and complete modules over an E∞-ring form equivalent categories
+
+**Remember:** Torsion and complete are the two orthogonals of local, so they match.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 13D45, 55P60. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let A be an E∞-ring (a commutative ring spectrum) and I a finitely generated ideal of π₀A. An A-module is I-torsion when each element of its homotopy groups is killed by a power of each element of I. It is I-local when it receives only the zero map from I-torsion modules, and I-complete when it receives only the zero map from I-local modules.
+
+**Problem.** I-completion restricts to an equivalence from the ∞-category of I-torsion A-modules to the ∞-category of I-complete A-modules. Its inverse takes the I-torsion part of a complete module.
+
+**How the definition helps.** Both categories are copies of the quotient of all A-modules by the I-local ones: the torsion modules are the modules with no maps to local modules, and the complete modules are the modules with no maps from them (our own). When the inclusion of a subcategory of a stable ∞-category has both adjoints, its two orthogonals are equivalent. The work moves into showing that the I-torsion part of a module exists and is given by tensoring with a fixed module, which uses that I is finitely generated. For ordinary rings this is the theorem of Greenlees–May and Dwyer–Greenlees.
+
+**nLab:** [fracture theorem](https://ncatlab.org/nlab/show/fracture+theorem). It says: “the equivalence of (∞,1)-categories on the left is induced by the restriction of Π\_𝔞 and ♭\_𝔞”
+
+**Sources:**
+
+- [W. G. Dwyer and J. P. C. Greenlees, Complete modules and torsion modules, American Journal of Mathematics 124 (2002) 199–220](https://doi.org/10.1353/ajm.2002.0001)
+- [Jacob Lurie, Derived Algebraic Geometry XII: Proper Morphisms, Completions, and the Grothendieck Existence Theorem (2011 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XII.pdf)
+
+### Étale maps of E∞-rings are determined by what they do on π₀
+
+**Remember:** Étale over A is the same as étale over π₀A.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 55P43, 13B40. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** A map A → B of E∞-rings (ring spectra that are commutative up to all higher homotopies) is étale when the map of ordinary rings π₀A → π₀B is étale and B is flat over A. Flat means that each map πₙA ⊗<sub>π₀A</sub> π₀B → πₙB is an isomorphism.
+
+**Problem.** For every E∞-ring A, the functor B ↦ π₀B is an equivalence from the étale A-algebras to the étale π₀A-algebras. So every étale π₀A-algebra lifts to an étale A-algebra in an essentially unique way.
+
+**How the definition helps.** The flatness condition fixes every homotopy group of B from π₀B, since πₙB ≅ πₙA ⊗<sub>π₀A</sub> π₀B, so an étale A-algebra has no room for data beyond π₀B; this is what lets the theorem be stated (our own). The proof is real work, in Lurie’s Higher Algebra, Theorem 7.5.0.6. For connective A one lifts along the Postnikov tower of A one stage at a time, and each lift exists and is unique because the cotangent complex of an étale map is zero; the general case reduces to the connective cover of A (our own summary).
+
+**nLab:** [étale morphism of E-∞ rings](https://ncatlab.org/nlab/show/%C3%A9tale+morphism+of+E-%E2%88%9E+rings). It says: “étale morphisms of underlying rings lift essentially uniquely to étale morphisms of E-∞ rings”
+
+**Sources:**
+
+- [Jacob Lurie, Higher Algebra (2017 preprint)](https://www.math.ias.edu/~lurie/papers/HA.pdf)
 
 ### Differentiating d² = W makes the Jacobian ideal kill morphisms of factorizations
 
@@ -37879,6 +38185,45 @@ $$”
 **Sources:**
 
 - [Untilting Line Bundles on Perfectoid Spaces](https://arxiv.org/abs/2102.04354v3)
+
+### Defining tautological rings as the smallest family closed under pushforward makes the ψ, κ and boundary classes tautological
+
+**Remember:** Ask for the smallest family closed under the natural maps.
+
+*True by definition.* MSC 14H10 (Families, moduli of curves (algebraic)), 14C15, 14C17. arXiv math.AG. Level 4: research.
+
+**Definition.** The Chow ring of a space is the ring of its algebraic cycles up to rational equivalence, with intersection as the product. The tautological rings are the smallest family of subrings of the Chow rings of the moduli spaces of stable curves, for all genera and all numbers of marked points at once, that is closed under pushforward, which sends a cycle to its image, along the maps that forget a marked point and the maps that glue two marked points together.
+
+**Problem.** The class of every boundary stratum, the set of curves with a given pattern of nodes, is tautological, and so is every ψ class and every κ class. Here ψ<sub>k</sub> is the first Chern class of the line bundle of cotangent lines at the k-th marked point, and κ<sub>i</sub> is the pushforward of the power ψ<sup>i+1</sup> at an extra marked point along the map that forgets this point.
+
+**How the definition helps.** Each of these classes is built from the class 1 by the allowed maps: a boundary stratum is the image of a gluing map, ψ<sub>k</sub> is minus the pushforward of the square of a boundary divisor class, and κ<sub>i</sub> is a pushforward of ψ<sup>i+1</sup>. Mumford's first definition, the ring generated by the κ classes on the smooth curves of one genus, could not relate different genera (our own). The work goes into the theorem that these classes span the tautological rings, and that the rings are also closed under pullback (Faber and Pandharipande, Graber and Pandharipande).
+
+**Wikipedia:** [Tautological ring](https://en.wikipedia.org/wiki/Tautological_ring). It says: “The tautological rings R<sup>•</sup>(M̄<sub>g,n</sub>) are simultaneously defined as the smallest subrings of the Chow rings closed under pushforward by forgetful and gluing maps.”
+
+**Sources:**
+
+- [C. Faber, R. Pandharipande, Relative maps and tautological classes, Journal of the European Mathematical Society 7 (2005), no. 1, 13–49](https://doi.org/10.4171/JEMS/20)
+- [T. Graber, R. Pandharipande, Constructions of nontautological classes of moduli spaces of curves, Michigan Mathematical Journal 51 (2003), no. 1, 93–110](https://doi.org/10.1307/mmj/1049832895)
+- [D. Mumford, Towards an enumerative geometry of the moduli space of curves, in Arithmetic and Geometry, vol. II, Birkhäuser (1983), 271–328](https://doi.org/10.1007/978-1-4757-9286-7_12)
+
+### Dual graphs describe each boundary stratum of the moduli of stable curves as a product of smaller moduli spaces
+
+**Remember:** Cut the nodes, and the pieces are smaller stable curves.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14H10 (Families, moduli of curves (algebraic)), 14D23. arXiv math.AG. Level 4: research.
+
+**Definition.** A stable curve is a compact connected complex curve whose only singular points are nodes, where two branches cross, and which, with its distinct smooth marked points, has only finitely many automorphisms. Its dual graph has one vertex for each irreducible component, labelled by the genus g<sub>v</sub> of that component after its nodes are separated, one edge for each node and one numbered loose half-edge for each marked point.
+
+**Problem.** In the moduli space of stable curves of genus g with n marked points, the curves with a given dual graph Γ form the product, over the vertices v of Γ, of the moduli spaces of smooth curves of genus g<sub>v</sub> with n<sub>v</sub> marked points, divided by the finite group of automorphisms of Γ. Here n<sub>v</sub> counts the half-edges at v, the codimension of this set is the number of edges of Γ, and g is the sum of the g<sub>v</sub> plus the number of independent cycles of Γ.
+
+**How the definition helps.** Separating the two branches at every node turns a curve with dual graph Γ into one smooth curve for each vertex, marked at the points that the half-edges name, and gluing those points in pairs gives the curve back (our own). The only choice is the naming of the pieces and of the points, and two namings differ by an automorphism of Γ. The quote states this for the closure with the compactified spaces M̄<sub>g<sub>v</sub>,n<sub>v</sub></sub>; there the gluing map is only finite onto the closure and is its normalization, since a curve with two nodes of the same kind is glued in two ways (our own). The work goes into the construction of the moduli space of stable curves, and of the gluing maps as maps between moduli spaces (Deligne and Mumford, Knudsen).
+
+**Wikipedia:** [Moduli of algebraic curves](https://en.wikipedia.org/wiki/Moduli_of_algebraic_curves). It says: “The closure of the locus of curves with a given dual graph in M̄<sub>g,n</sub> is isomorphic to the stack quotient of a product ∏<sub>v</sub> M̄<sub>g<sub>v</sub>,n<sub>v</sub></sub> of compactified moduli spaces of curves by a finite group.”
+
+**Sources:**
+
+- [P. Deligne, D. Mumford, The irreducibility of the space of curves of given genus, Publications Mathématiques de l'IHÉS 36 (1969), 75–109](https://doi.org/10.1007/BF02684599)
+- [F. F. Knudsen, The projectivity of the moduli space of stable curves, II: The stacks M<sub>g,n</sub>, Mathematica Scandinavica 52 (1983), 161–199](https://doi.org/10.7146/math.scand.a-12001)
 
 ### Even stabilizers preserve Weil pairings
 
@@ -43595,6 +43940,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Wikipedia:** [Frobenius algebra](https://en.wikipedia.org/wiki/Frobenius_algebra). It says: “a finite-dimensional, unital, associative algebra is Frobenius if and only if the injective right A-module Homₖ(A,k) is isomorphic to the right regular representation of A.”
 
 **Sources:** none listed.
+
+### Unique products give group rings no zero divisors
+
+**Remember:** A product that occurs once cannot cancel.
+
+*True by definition.* MSC 16S34 (Group rings), 20C07, 20F60. arXiv math.RA, math.GR. Level 3: graduate.
+
+**Definition.** A group G has unique products when, for any two finite nonempty subsets A and B of G, some element of the product set AB can be written as ab with a in A and b in B in only one way.
+
+**Problem.** If G has unique products and K is a field, the group ring K\[G\] has no zero divisors. So Kaplansky's zero-divisor conjecture holds for free groups and for every left-orderable group.
+
+**How the definition helps.** Take nonzero elements α and β of K\[G\] with supports A and B; if g = ab is a uniquely written product, then the coefficient of g in αβ is the single product α(a)β(b), which is nonzero (our own). So αβ ≠ 0 in one line. The work moves into showing that groups have unique products: in a left-ordered group the largest element ab of the product set AB is written in only one way, because a second way a'b' would have b ≠ b', say b &lt; b', and then ab &lt; ab' is a larger element of AB (our own). Free groups are orderable, so they are covered.
+
+**Wikipedia:** [Group ring](https://en.wikipedia.org/wiki/Group_ring), [Kaplansky's conjectures](https://en.wikipedia.org/wiki/Kaplansky%27s_conjectures). It says: “Unique product groups (e.g. orderable groups, in particular free groups)”
+
+**Sources:**
+
+- [Walter Rudin and Hans Schneider, Idempotents in group rings, Duke Mathematical Journal 31 (1964).](https://doi.org/10.1215/s0012-7094-64-03157-6)
 
 ### Linear resolutions invert Hilbert series
 
@@ -63207,6 +63570,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Schur, I. (1904). Über die Darstellung der endlichen Gruppen durch gebrochen lineare Substitutionen. Journal für die reine und angewandte Mathematik 127.](https://doi.org/10.1515/crll.1904.127.20)
 
+### Defining the Steinberg module as top homology of the building makes its degree the p-part of the group order
+
+**Remember:** One sphere for each opposite chamber, and the opposite chambers are counted by a Sylow subgroup.
+
+*True by definition. Confidence: medium.* MSC 20C33 (Representations of finite groups of Lie type), 51E24, 20E42. arXiv math.RT, math.GR. Level 3: graduate.
+
+**Definition.** Let G be a finite group of Lie type of rank n over a field of characteristic p, and let Δ be its spherical building, a simplicial complex of dimension n − 1 on which G acts and whose top simplices are called chambers. The Steinberg module of G is the top reduced homology group H̃<sub>n−1</sub>(Δ; ℂ), with the action of G that comes from its action on Δ.
+
+**Problem.** The Steinberg module is a representation of G whose dimension is the largest power of p that divides \|G\|.
+
+**How the definition helps.** G acts on the building, so it acts on the homology, and the representation needs no further construction (our own). By the Solomon–Tits theorem, Δ has the homotopy type of a wedge of (n−1)-spheres, one for each chamber opposite a fixed chamber C, so the dimension is the number of these chambers (our own). The unipotent radical U of the stabilizer of C acts simply transitively on them, and U is a Sylow p-subgroup of G, so the dimension is \|U\| (our own). The work went into the Solomon–Tits theorem, which also shows that this module has the character of the representation that Steinberg first built.
+
+**Wikipedia:** [Steinberg representation](https://en.wikipedia.org/wiki/Steinberg_representation), [Building (mathematics)](https://en.wikipedia.org/wiki/Building_%28mathematics%29). It says: “Over a finite field of characteristic p, the Steinberg representation has degree equal to the largest power of p dividing the order of the group.”
+
+**Sources:**
+
+- [P. Abramenko and K. S. Brown, Buildings: Theory and Applications, Graduate Texts in Mathematics 248, Springer, 2008](https://doi.org/10.1007/978-0-387-78835-7)
+- [C. Ku, A new proof of the Solomon–Tits theorem, Proceedings of the American Mathematical Society 126 (1998), 1941–1944](https://doi.org/10.1090/S0002-9939-98-04453-0)
+
 ### The generalized Fitting subgroup always contains its own centralizer
 
 **Remember:** With components added, the Fitting subgroup contains its own centralizer.
@@ -63225,6 +63607,118 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [H. Bender, On groups with abelian Sylow 2-subgroups, Mathematische Zeitschrift 117 (1970) 164–176](https://doi.org/10.1007/BF01109839)
 
+### Completing a Stallings graph to a covering proves Marshall Hall's theorem
+
+**Remember:** Every partial injection of a finite set extends to a permutation.
+
+*True by definition. Confidence: medium.* MSC 20E05 (Free nonabelian groups), 20E26, 57M10. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A finite folded graph labelled by X is the same thing as a finite set of vertices with one partial injection for each letter x in X: the edges labelled x send some vertices to distinct vertices. The Stallings graph of a finitely generated subgroup H of F(X) is such a graph. It is a finite covering of the graph with one vertex and one loop for each letter exactly when every partial injection is a permutation.
+
+**Problem.** (Marshall Hall) Every finitely generated subgroup H of a free group F of finite rank is a free factor of a subgroup of finite index in F. Moreover, free groups are subgroup separable: every finitely generated subgroup is an intersection of subgroups of finite index.
+
+**How the definition helps.** Every partial injection of a finite set extends to a permutation of the same set, and extending each one adds edges until the Stallings graph is a finite covering, whose group K has finite index (our own). A spanning tree of the Stallings graph is still a spanning tree of the covering, so a free basis of H is part of a free basis of K (our own). For separability, given g outside H, first attach the path that reads g, which does not return to the base vertex, and then complete, so that K does not contain g (our own). The work moves into the correspondence between finite coverings and subgroups of finite index.
+
+**Wikipedia:** [John R. Stallings](https://en.wikipedia.org/wiki/John_R._Stallings). It says: “Most classical results regarding subgroups of free groups acquired simple and straightforward proofs in this set-up”
+
+**Sources:**
+
+- [M. Hall, Coset representations in free groups, Transactions of the American Mathematical Society 67 (1949), 421–432](https://doi.org/10.1090/S0002-9947-1949-0032642-4)
+- [J. R. Stallings, Topology of finite graphs, Inventiones Mathematicae 71 (1983), 551–565](https://doi.org/10.1007/BF02095993)
+
+### Nielsen-reduced generating sets limit cancellation and so are free bases
+
+**Remember:** Every factor keeps a middle letter that its neighbours cannot cancel.
+
+*True by definition.* MSC 20E05 (Free nonabelian groups), 20F05. arXiv math.GR. Level 3: graduate.
+
+**Definition.** Let \|w\| be the length of the reduced word w in a free group. A set U with no two elements inverse to each other is Nielsen-reduced if for all u, v, w in U ∪ U<sup>-1</sup>: (N0) u ≠ 1; (N1) if uv ≠ 1 then \|uv\| ≥ \|u\| and \|uv\| ≥ \|v\|; (N2) if uv ≠ 1 and vw ≠ 1 then \|uvw\| &gt; \|u\| − \|v\| + \|w\|.
+
+**Problem.** A Nielsen-reduced set U is a free basis of the subgroup that it generates. In fact, every product u<sub>1</sub> ⋯ u<sub>k</sub> of elements of U ∪ U<sup>-1</sup> in which no u<sub>i</sub> u<sub>i+1</sub> equals 1 has reduced length at least k, so it is not 1.
+
+**How the definition helps.** The conditions are chosen to limit cancellation: (N1) says that a product cancels at most half of each factor, and (N2) covers the case where exactly half is cancelled on both sides, so each factor keeps at least one letter in the reduced word. The work moves into Nielsen's reduction: every finite generating set of a subgroup can be changed into a Nielsen-reduced one by Nielsen transformations (invert an element, multiply one element by another, delete 1). A failure of (N1) allows a move that shortens the set, and a failure of (N2) needs a finer ordering of words. This proves that finitely generated subgroups of free groups are free, and the same method shows that Nielsen transformations generate Aut(F<sub>n</sub>).
+
+**Wikipedia:** [Nielsen transformation](https://en.wikipedia.org/wiki/Nielsen_transformation). It says: “a Nielsen reduced generating set is a free basis for the subgroup, so the subgroup is free”
+
+**Sources:**
+
+- [R. C. Lyndon and P. E. Schupp, Combinatorial Group Theory, Springer (1977; Classics in Mathematics reprint 2001), Chapter I.2](https://doi.org/10.1007/978-3-642-61896-3)
+
+### Products of Stallings graphs make intersections of finitely generated subgroups finitely generated
+
+**Remember:** A word closes up in both graphs exactly when it closes up in their product.
+
+*True by definition.* MSC 20E05 (Free nonabelian groups), 20E07. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The product of two graphs with edges labelled by X has as vertices the pairs (u, v) of one vertex from each graph. It has an edge labelled x from (u, v) to (u′, v′) whenever the first graph has an edge labelled x from u to u′ and the second has one from v to v′. It is applied to Stallings graphs: the Stallings graph of a finitely generated subgroup H of F(X) is a finite graph, with at most one edge of each label leaving and entering each vertex, whose reduced closed paths at a base vertex read exactly the reduced words in H.
+
+**Problem.** In a free group, the intersection of two finitely generated subgroups is finitely generated (Howson's theorem). That is, free groups have the Howson property.
+
+**How the definition helps.** A word labels a closed path at the pair of base vertices in the product exactly when it labels closed paths at the base vertices of both graphs. So in the product of the Stallings graphs of H and K, the reduced closed paths at the base pair read exactly H ∩ K (our own). The product of two finite graphs is finite, so H ∩ K has finite rank (our own). The work moves into the theorem that a Stallings graph reads its subgroup exactly.
+
+**Wikipedia:** [Howson property](https://en.wikipedia.org/wiki/Howson_property), [John R. Stallings](https://en.wikipedia.org/wiki/John_R._Stallings). It says: “The property is named after Albert G. Howson who in a 1954 paper established that free groups have this property.”
+
+**Sources:**
+
+- [A. G. Howson, On the intersection of finitely generated free groups, Journal of the London Mathematical Society 29 (1954), 428–434](https://doi.org/10.1112/jlms/s1-29.4.428)
+- [J. R. Stallings, Topology of finite graphs, Inventiones Mathematicae 71 (1983), 551–565](https://doi.org/10.1007/BF02095993)
+
+### Reduced words define free products, so ping-pong shows two integer matrices generate a free group
+
+**Remember:** Each factor hits the ball into its own court, so no reduced word comes home.
+
+*True by definition.* MSC 20E05 (Free nonabelian groups), 20E06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** Subgroups H<sub>1</sub>, …, H<sub>k</sub> of a group G generate their free product in G when no reduced word is the identity of G. A reduced word is a nonempty product h<sub>1</sub> h<sub>2</sub> ⋯ h<sub>m</sub> in which every h<sub>i</sub> ≠ 1 lies in one of the subgroups and consecutive h<sub>i</sub> lie in different subgroups.
+
+**Problem.** Ping-pong lemma: let G act on a set X, and let H<sub>1</sub> and H<sub>2</sub> be subgroups, one of them with more than 2 elements, with disjoint nonempty subsets X<sub>1</sub> and X<sub>2</sub> of X such that every h ≠ 1 in H<sub>1</sub> maps X<sub>2</sub> into X<sub>1</sub> and every h ≠ 1 in H<sub>2</sub> maps X<sub>1</sub> into X<sub>2</sub>; then H<sub>1</sub> and H<sub>2</sub> generate their free product. For example, the matrices A with rows (1, 2), (0, 1) and B with rows (1, 0), (2, 1) generate a free subgroup of rank 2 of SL<sub>2</sub>(ℤ).
+
+**How the definition helps.** The definition asks only that reduced words are not the identity, and the sets show this: a reduced word that begins and ends in H<sub>1</sub> carries X<sub>2</sub> into X<sub>1</sub> step by step, so it is not the identity, and every other reduced word is conjugate to one of this form. For the matrices, take X<sub>1</sub> = {(x, y) : \|x\| &gt; \|y\|} and X<sub>2</sub> = {(x, y) : \|x\| &lt; \|y\|} in ℝ<sup>2</sup>; every A<sup>n</sup> with n ≠ 0 maps X<sub>2</sub> into X<sub>1</sub>, since \|x + 2ny\| &gt; \|y\| when \|x\| &lt; \|y\|, and every B<sup>n</sup> with n ≠ 0 maps X<sub>1</sub> into X<sub>2</sub>. With the definition of a free product by maps out, one would have to build homomorphisms out of the subgroup instead (our own). The work moves into the normal form theorem, which says that the reduced-word definition agrees with the definition by maps out.
+
+**Wikipedia:** [Ping-pong lemma](https://en.wikipedia.org/wiki/Ping-pong_lemma). It says: “By the definition of free product, it suffices to check that a given (nonempty) reduced word represents a nontrivial element of G.”
+
+**Sources:**
+
+- [J. Tits, Free subgroups in linear groups, Journal of Algebra 20 (1972), 250–270](https://doi.org/10.1016/0021-8693(72)90058-0)
+
+### Stallings graphs detect finite index and count it in vertices
+
+**Remember:** Finite index means the folded graph is already a full covering.
+
+*True by definition. Confidence: medium.* MSC 20E05 (Free nonabelian groups), 20E07, 05C25. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The Schreier coset graph of a subgroup H of the free group F(X) has the cosets Hg as vertices and an edge labelled x from Hg to Hgx for each letter x in X. The Stallings graph of a finitely generated subgroup H is the finite subgraph formed by the reduced closed paths at the base coset H.
+
+**Problem.** Let X be finite and let H be a finitely generated subgroup of F(X). Then H has finite index exactly when every vertex of its Stallings graph has, for each letter x, one incoming and one outgoing edge labelled x, and in that case the index of H is the number of vertices.
+
+**How the definition helps.** The index is the number of vertices of the Schreier graph, so the question is when the Stallings graph is the whole Schreier graph (our own). If every label is present at every vertex, no edge of the Schreier graph leaves the Stallings graph, and the Schreier graph is connected, so the two are equal. If some vertex lacks an edge labelled x, the missing edge of the Schreier graph leads into an infinite tree, so there are infinitely many cosets (our own). The work moves into identifying the folded graph of H with this part of the Schreier graph.
+
+**Wikipedia:** [Schreier coset graph](https://en.wikipedia.org/wiki/Schreier_coset_graph), [John R. Stallings](https://en.wikipedia.org/wiki/John_R._Stallings). It says: “are retracts of Schreier graphs of free groups, and are an essential tool for computing with subgroups of a free group.”
+
+**Sources:**
+
+- [J. R. Stallings, Topology of finite graphs, Inventiones Mathematicae 71 (1983), 551–565](https://doi.org/10.1007/BF02095993)
+- [I. Kapovich and A. Myasnikov, Stallings foldings and subgroups of free groups, Journal of Algebra 248 (2002), 608–668](https://doi.org/10.1006/jabr.2001.9033)
+
+### Stallings graphs turn membership in a subgroup of a free group into reading a word
+
+**Remember:** In a folded graph a word has only one path to follow.
+
+*True by definition.* MSC 20E05 (Free nonabelian groups), 20F10, 05C25. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A graph with edges labelled by the letters of X is folded if no two edges with the same label leave the same vertex and no two enter the same vertex. The Stallings graph of a finitely generated subgroup H of the free group F(X) is a finite folded graph with a base vertex, in which the labels of the reduced closed paths at the base vertex are exactly the reduced words in H. It is built from a wedge of loops, one reading each generator of H, by merging two edges whenever they have the same label and the same start, or the same label and the same end, until the graph is folded.
+
+**Problem.** A reduced word w lies in a finitely generated subgroup H of a free group exactly when w labels a closed path at the base vertex of the Stallings graph of H. So membership in H is decidable, and the test takes one step for each letter of w once the graph is built.
+
+**How the definition helps.** In a folded graph a word has at most one path to follow from the base vertex, so the test is to read w and see whether the path exists and returns to the base (our own). The work moves into two facts. Folding ends in the same graph whatever the order of the folds. That graph is the core of the covering graph that belongs to H, so its reduced closed paths at the base read exactly the elements of H.
+
+**Wikipedia:** [John R. Stallings](https://en.wikipedia.org/wiki/John_R._Stallings). It says: “Stallings subgroup graphs can also be viewed as finite-state automata”
+
+**Sources:**
+
+- [J. R. Stallings, Topology of finite graphs, Inventiones Mathematicae 71 (1983), 551–565](https://doi.org/10.1007/BF02095993)
+- [I. Kapovich and A. Myasnikov, Stallings foldings and subgroups of free groups, Journal of Algebra 248 (2002), 608–668](https://doi.org/10.1006/jabr.2001.9033)
+
 ### HNN extensions make isomorphic subgroups conjugate by construction
 
 **Remember:** Add one letter whose job is to conjugate H to K.
@@ -63242,6 +63736,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [G. Higman, B. H. Neumann, H. Neumann, Embedding theorems for groups, Journal of the London Mathematical Society 24 (1949) 247–254](https://doi.org/10.1112/jlms/s1-24.4.247)
+
+### Counting subgroups as transitive actions gives Marshall Hall's formula for free groups
+
+**Remember:** Free groups map to S<sub>n</sub> in (n!)<sup>k</sup> ways; sifting out the intransitive ones counts subgroups.
+
+*True by definition.* MSC 20E07 (Subgroup theorems; subgroup growth), 20E05. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A subgroup of index n in a group G can be recorded as a transitive action of G on {1, …, n}: the subgroup is the stabilizer of 1, and each subgroup comes from exactly (n − 1)! such actions, one for each numbering of its other cosets by 2, …, n. A free group F<sub>k</sub> is defined by its maps out: a homomorphism from F<sub>k</sub> to any group is a free choice of k elements of that group.
+
+**Problem.** The number s<sub>n</sub> of subgroups of index n in the free group F<sub>k</sub> satisfies Marshall Hall's recursion s<sub>n</sub> = n(n!)<sup>k−1</sup> − Σ<sub>ν=1</sub><sup>n−1</sup> ((n − ν)!)<sup>k−1</sup> s\_ν. In particular, s<sub>n</sub>(F<sub>2</sub>) is asymptotic to n·n!.
+
+**How the definition helps.** By the definition of F<sub>k</sub>, there are exactly (n!)<sup>k</sup> actions of F<sub>k</sub> on {1, …, n}, with no relations to check. Sorting these actions by the orbit of 1, which carries a transitive action on ν points next to an arbitrary action on the other n − ν points, gives the recursion. The work moves into this sorting step and into the correspondence between subgroups and transitive actions.
+
+**Wikipedia:** [Subgroup growth](https://en.wikipedia.org/wiki/Subgroup_growth). It says: “we find that s<sub>n</sub>(G) is equal to the number of transitive G-actions divided by (n-1)!”
+
+**Sources:**
+
+- [M. Hall, Subgroups of finite index in free groups, Canadian Journal of Mathematics 1 (1949), 187–190](https://doi.org/10.4153/CJM-1949-017-2)
 
 ### Modelling free groups by graphs makes Schreier's index formula an edge count
 
@@ -63279,6 +63791,62 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [J.-P. Serre, Trees, 1980](https://doi.org/10.1007/978-3-642-61856-7)
 
+### Bass–Serre trees put every finite subgroup of an amalgam inside a conjugate of a factor
+
+**Remember:** A finite group on a tree fixes the centre of an orbit.
+
+*True by definition.* MSC 20E08 (Groups acting on trees), 20E06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The Bass–Serre tree of a graph of groups with fundamental group G is a tree on which G acts without flipping an edge, with the given graph as quotient. The stabilizers of its vertices are exactly the conjugates of the vertex groups. For an amalgamated product A ∗<sub>C</sub> B, the vertices are the cosets gA and gB and the edges are the cosets gC.
+
+**Problem.** Every finite subgroup of the fundamental group of a graph of groups is conjugate into a vertex group. For example, SL<sub>2</sub>(ℤ) ≅ ℤ/4 ∗<sub>ℤ/2</sub> ℤ/6, so every element of finite order in SL<sub>2</sub>(ℤ) has order 1, 2, 3, 4 or 6.
+
+**How the definition helps.** A finite subgroup F has a finite orbit of vertices, the finite subtree that this orbit spans has a centre (the middle of a longest path), and F fixes this centre (our own). The centre is a vertex or the midpoint of an edge, and no edge is flipped, so F fixes a vertex and lies in a conjugate of a vertex group (our own). The usual algebraic proof works with normal forms and cyclically reduced words (our own). The work moves into constructing the Bass–Serre tree and proving that it is a tree.
+
+**Wikipedia:** [Bass–Serre theory](https://en.wikipedia.org/wiki/Bass%E2%80%93Serre_theory), [Serre's property FA](https://en.wikipedia.org/wiki/Serre%27s_property_FA). It says: “If F ≤ G is a finite subgroup then F is conjugate in G to a subgroup of some vertex group A<sub>v</sub>.”
+
+**Sources:**
+
+- [J.-P. Serre, Trees, Springer (1980; translation of Arbres, amalgames, SL<sub>2</sub>, Astérisque 46, 1977)](https://doi.org/10.1007/978-3-642-61856-7)
+
+### Fixed points on trees make property FA forbid maps onto the integers
+
+**Remember:** The integers slide along a line, so no FA group can map onto them.
+
+*True by definition.* MSC 20E08 (Groups acting on trees), 20F65. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A group G has Serre's property FA if every action of G on a tree by graph automorphisms that flip no edge has a vertex that every element of G fixes.
+
+**Problem.** A group with property FA has no surjective homomorphism onto ℤ. In particular, a finitely generated group with property FA has finite abelianization.
+
+**How the definition helps.** The definition speaks of all trees, so one tree without a fixed vertex is enough. The group ℤ translates the line (the vertices are the integers, with an edge from n to n + 1) and fixes no vertex, and a surjection G → ℤ turns this into an action of G with no fixed vertex (our own). An infinite finitely generated abelian group maps onto ℤ, so the abelianization must be finite (our own). The work moves into Serre's converse: a countable group has FA exactly when it is finitely generated, has no quotient ℤ and is not an amalgamated product A ∗<sub>C</sub> B with C ≠ A and C ≠ B.
+
+**Wikipedia:** [Serre's property FA](https://en.wikipedia.org/wiki/Serre%27s_property_FA). It says: “In particular, a finitely generated group with property FA has finite abelianization.”
+
+**Sources:**
+
+- [J.-P. Serre, Amalgames et points fixes, Proceedings of the Second International Conference on the Theory of Groups, Lecture Notes in Mathematics 372 (1974), 633–640](https://doi.org/10.1007/978-3-662-21571-5_67)
+- [J.-P. Serre, Trees, Springer (1980; translation of Arbres, amalgames, SL<sub>2</sub>, Astérisque 46, 1977)](https://doi.org/10.1007/978-3-642-61856-7)
+
+### Free actions on trees make finite graphs of finite groups virtually free
+
+**Remember:** Kill the vertex groups in a finite quotient and the kernel acts freely.
+
+*True by definition.* MSC 20E08 (Groups acting on trees), 20E06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** Bass–Serre theory gives a second definition of a free group: a group that acts on a tree so that no element except the identity fixes a vertex or flips an edge. This definition agrees with the usual one by a free basis.
+
+**Problem.** If a finite graph of groups has only finite vertex groups, then its fundamental group G is virtually free: G has a free subgroup of finite index. Karrass, Pietrowski and Solitar proved the converse for finitely generated groups.
+
+**How the definition helps.** A subgroup that meets every conjugate of every vertex group trivially acts on the Bass–Serre tree with trivial vertex stabilizers and flips no edge, so it is free by the tree definition (our own). The work moves into finding such a subgroup of finite index: Serre builds a homomorphism from G to a finite group that is injective on every vertex group, and its kernel is normal, so it meets every conjugate trivially. The agreement of the tree definition with the basis definition is also a theorem. The converse is harder and uses Stallings' theorem on ends of groups.
+
+**Wikipedia:** [Bass–Serre theory](https://en.wikipedia.org/wiki/Bass%E2%80%93Serre_theory), [Free group](https://en.wikipedia.org/wiki/Free_group). It says: “If the graph A is finite and all vertex groups A<sub>v</sub> are finite then the group G is virtually free, that is, G contains a free subgroup of finite index.”
+
+**Sources:**
+
+- [J.-P. Serre, Trees, Springer (1980; translation of Arbres, amalgames, SL<sub>2</sub>, Astérisque 46, 1977)](https://doi.org/10.1007/978-3-642-61856-7)
+- [A. Karrass, A. Pietrowski and D. Solitar, Finite and infinite cyclic extensions of free groups, Journal of the Australian Mathematical Society 16 (1973), 458–466](https://doi.org/10.1017/S1446788700015445)
+
 ### Graphs of groups make the Kurosh subgroup theorem a short corollary
 
 **Remember:** Let the subgroup act on the tree, then read off its pieces.
@@ -63296,6 +63864,118 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [J.-P. Serre, Trees, translated by J. Stillwell, Springer (1980); French original Arbres, amalgames, SL₂, Astérisque 46 (1977)](https://doi.org/10.1007/978-3-642-61856-7)
+
+### Lattice labels make SL<sub>2</sub> of the p-adic numbers an amalgam of two copies of SL<sub>2</sub> of the p-adic integers
+
+**Remember:** Determinant one keeps the labels, so no edge is flipped and the quotient is one edge.
+
+*True by definition. Confidence: medium.* MSC 20E08 (Groups acting on trees), 20G25, 20E06. arXiv math.GR, math.NT. Level 3: graduate.
+
+**Definition.** The tree of SL<sub>2</sub>(ℚ<sub>p</sub>) has as vertices the ℤ<sub>p</sub>-lattices in ℚ<sub>p</sub><sup>2</sup> (the ℤ<sub>p</sub>-spans of bases) up to scaling, and two classes are joined by an edge when they have representatives M′ ⊂ M with M/M′ of order p. The label of the class of M is the parity of n, where \|M / p<sup>k</sup> L<sub>0</sub>\| = p<sup>n</sup> for a fixed lattice L<sub>0</sub> and any k so large that p<sup>k</sup> L<sub>0</sub> ⊂ M.
+
+**Problem.** SL<sub>2</sub>(ℚ<sub>p</sub>) is the amalgamated product of SL<sub>2</sub>(ℤ<sub>p</sub>) and g SL<sub>2</sub>(ℤ<sub>p</sub>) g<sup>-1</sup>, where g = diag(1, p), over their intersection (Ihara). The intersection consists of the matrices in SL<sub>2</sub>(ℤ<sub>p</sub>) that are upper triangular modulo p.
+
+**How the definition helps.** The two ends of an edge have different labels, and an element h of GL<sub>2</sub>(ℚ<sub>p</sub>) shifts every label by the parity of the p-adic valuation of det h, so elements of determinant 1 keep labels and cannot flip an edge. SL<sub>2</sub>(ℚ<sub>p</sub>) is also transitive on edges, so the quotient graph is one edge with two different ends (our own). The Bass–Serre structure theorem then makes the group the amalgamated product of the two vertex stabilizers over the edge stabilizer. The work moves into proving that the lattice graph is a tree, and into the structure theorem.
+
+**Wikipedia:** [Building (mathematics)](https://en.wikipedia.org/wiki/Building_%28mathematics%29), [Bass–Serre theory](https://en.wikipedia.org/wiki/Bass%E2%80%93Serre_theory). It says: “Thus g preserves labels if g lies in SL<sub>n</sub>(Q<sub>p</sub>).”
+
+**Sources:**
+
+- [J.-P. Serre, Trees, Springer (1980; translation of Arbres, amalgames, SL<sub>2</sub>, Astérisque 46, 1977)](https://doi.org/10.1007/978-3-642-61856-7)
+- [Y. Ihara, On discrete subgroups of the two by two projective linear group over p-adic fields, Journal of the Mathematical Society of Japan 18 (1966), 219–235](https://doi.org/10.2969/jmsj/01830219)
+
+### Letting SL<sub>2</sub> of the p-adic numbers act on its tree makes torsion-free discrete subgroups free
+
+**Remember:** Discrete meets compact in a finite group, and torsion-free makes it trivial.
+
+*True by definition. Confidence: medium.* MSC 20E08 (Groups acting on trees), 22E40, 20G25. arXiv math.GR, math.NT. Level 3: graduate.
+
+**Definition.** The tree of SL<sub>2</sub>(ℚ<sub>p</sub>) has as vertices the ℤ<sub>p</sub>-lattices in ℚ<sub>p</sub><sup>2</sup> (the ℤ<sub>p</sub>-spans of bases) up to scaling, and two classes are joined by an edge when they have representatives M′ ⊂ M with M/M′ of order p. The group SL<sub>2</sub>(ℚ<sub>p</sub>) acts on this graph by moving lattices.
+
+**Problem.** Every torsion-free discrete subgroup of SL<sub>2</sub>(ℚ<sub>p</sub>) is a free group (Ihara's theorem). Torsion-free means that only the identity has finite order.
+
+**How the definition helps.** The stabilizer of a vertex is compact, so a discrete subgroup Γ meets it in a finite group, and this group is trivial when Γ is torsion-free (our own). SL<sub>2</sub>(ℚ<sub>p</sub>) also flips no edge, so Γ acts freely on the tree, and a group that acts freely on a tree is free. The work moves into proving that the lattice graph is a tree, and into the Bass–Serre theorem on free actions.
+
+**Wikipedia:** [Lattice (discrete subgroup)](https://en.wikipedia.org/wiki/Lattice_%28discrete_subgroup%29), [Building (mathematics)](https://en.wikipedia.org/wiki/Building_%28mathematics%29). It says: “a subgroup of Aut(T) is discrete if and only if all vertex stabilisers are finite groups.”
+
+**Sources:**
+
+- [Y. Ihara, On discrete subgroups of the two by two projective linear group over p-adic fields, Journal of the Mathematical Society of Japan 18 (1966), 219–235](https://doi.org/10.2969/jmsj/01830219)
+- [J.-P. Serre, Trees, Springer (1980; translation of Arbres, amalgames, SL<sub>2</sub>, Astérisque 46, 1977)](https://doi.org/10.1007/978-3-642-61856-7)
+
+### Property FA as a fixed-point condition stops a group from splitting
+
+**Remember:** A fixed vertex of the Bass–Serre tree is a factor that holds the whole group.
+
+*True by definition.* MSC 20E08 (Groups acting on trees), 20E06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A group has Serre's property FA if every action of it on a tree that flips no edge fixes a vertex. The Bass–Serre tree of an amalgamated product G = A ∗<sub>C</sub> B has the cosets gA and gB as vertices and the cosets gC as edges, where gC joins gA to gB. The group G acts on it by left multiplication.
+
+**Problem.** A group with property FA is not an amalgamated product A ∗<sub>C</sub> B with C ≠ A and C ≠ B, and it is not an HNN extension. A subgroup with property FA of any amalgamated product A ∗<sub>C</sub> B lies in a conjugate of A or of B.
+
+**How the definition helps.** A subgroup H with FA fixes a vertex gA or gB of the Bass–Serre tree, and the stabilizer of gA is gAg<sup>-1</sup>, so H lies in a conjugate of a factor (our own). If H is the whole group, then A or B is the whole group, which forces C = B or C = A (our own). An HNN extension maps onto ℤ by sending the stable letter to 1, and ℤ translates a line with no fixed vertex (our own). The work moves into proving that the coset graph is a tree, which is the normal form theorem for amalgamated products.
+
+**Wikipedia:** [Serre's property FA](https://en.wikipedia.org/wiki/Serre%27s_property_FA), [Bass–Serre theory](https://en.wikipedia.org/wiki/Bass%E2%80%93Serre_theory). It says: “if G is contained in an amalgamated product then it is contained in one of the factors”
+
+**Sources:**
+
+- [J.-P. Serre, Amalgames et points fixes, Proceedings of the Second International Conference on the Theory of Groups, Lecture Notes in Mathematics 372 (1974), 633–640](https://doi.org/10.1007/978-3-662-21571-5_67)
+- [J.-P. Serre, Trees, Springer (1980; translation of Arbres, amalgames, SL<sub>2</sub>, Astérisque 46, 1977)](https://doi.org/10.1007/978-3-642-61856-7)
+
+### Stabilisers of finite subtrees as identity neighbourhoods make discrete tree groups those with finite vertex stabilisers
+
+**Remember:** Compact meets discrete in a finite set.
+
+*True by definition.* MSC 20E08 (Groups acting on trees), 22D05. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The automorphism group Aut(T) of a locally finite tree T carries the topology in which the pointwise stabilisers of finite subtrees form a basis of neighbourhoods of the identity. So two automorphisms are close when they agree on a large finite subtree.
+
+**Problem.** For a locally finite tree T, a subgroup Γ of Aut(T) is discrete exactly when the stabiliser in Γ of every vertex is finite.
+
+**How the definition helps.** The stabiliser of a vertex in Aut(T) is compact and open in this topology, and a discrete subgroup meets a compact set in a finite set (our own). Conversely, if the stabiliser of v in Γ is finite, each of its nontrivial elements moves some vertex, and the pointwise stabiliser of the finite subtree spanned by v and these vertices meets Γ only in the identity, so Γ is discrete (our own). The work goes into the compactness of vertex stabilisers: because T is locally finite, the stabiliser of v is a closed subgroup of a product of finite permutation groups, one for each sphere around v (our own).
+
+**Wikipedia:** [Lattice (discrete subgroup)](https://en.wikipedia.org/wiki/Lattice_%28discrete_subgroup%29). It says: “a subgroup of Aut(T) is discrete if and only if all vertex stabilisers are finite groups.”
+
+**Sources:**
+
+- [H. Bass and A. Lubotzky, Tree Lattices, Progress in Mathematics 176, Birkhäuser, 2001](https://doi.org/10.1007/978-1-4612-2098-5)
+
+### The Euler characteristic of a graph of finite groups gives the rank of each free subgroup of finite index
+
+**Remember:** Weight each vertex and edge by one over its group, and the count scales with the index.
+
+*True by definition. Confidence: medium.* MSC 20E08 (Groups acting on trees), 20J05, 20E06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** For a finite graph of finite groups with fundamental group G, the rational Euler characteristic is χ(G) = Σ<sub>v</sub> 1/\|G<sub>v</sub>\| − Σ<sub>e</sub> 1/\|G<sub>e</sub>\|. Here v runs over the vertices and e over the edges, each edge counted once, and G<sub>v</sub> and G<sub>e</sub> are the vertex and edge groups.
+
+**Problem.** If F is a free subgroup of finite index m in G, then F has rank 1 − m·χ(G). For SL<sub>2</sub>(ℤ) ≅ ℤ/4 ∗<sub>ℤ/2</sub> ℤ/6 this gives χ = 1/4 + 1/6 − 1/2 = −1/12, so every free subgroup of index 12 in SL<sub>2</sub>(ℤ) has rank 2.
+
+**How the definition helps.** The weights 1/\|G<sub>v</sub>\| and 1/\|G<sub>e</sub>\| make the count of vertices and edges multiply by the index. The group F acts freely on the Bass–Serre tree T, and the quotient graph T/F has m/\|G<sub>v</sub>\| vertices over each vertex v and m/\|G<sub>e</sub>\| edges over each edge e, so its Euler characteristic is m·χ(G) (our own). The reason is that the vertices of T/F over v are the orbits of G<sub>v</sub> on the m cosets Fg, and G<sub>v</sub> acts freely on these cosets because F has no element of finite order except 1 (our own). The work moves into the Bass–Serre theorem that a group acting freely on a tree is free of rank 1 minus the Euler characteristic of the quotient graph.
+
+**Wikipedia:** [Free group](https://en.wikipedia.org/wiki/Free_group), [Serre's property FA](https://en.wikipedia.org/wiki/Serre%27s_property_FA). It says: “Any group that acts on a tree, freely and preserving the orientation, is a free group of countable rank”
+
+**Sources:**
+
+- [C. T. C. Wall, Rational Euler characteristics, Mathematical Proceedings of the Cambridge Philosophical Society 57 (1961), 182–184](https://doi.org/10.1017/s030500410003499x)
+- [J.-P. Serre, Trees, Springer (1980; translation of Arbres, amalgames, SL<sub>2</sub>, Astérisque 46, 1977)](https://doi.org/10.1007/978-3-642-61856-7)
+
+### The tree of SL<sub>2</sub> over the p-adic numbers gives two classes of maximal compact subgroups
+
+**Remember:** A compact group has a finite orbit, and a finite orbit has a fixed centre.
+
+*True by definition. Confidence: medium.* MSC 20E08 (Groups acting on trees), 20G25, 22E40. arXiv math.GR, math.NT. Level 3: graduate.
+
+**Definition.** The tree of SL<sub>2</sub>(ℚ<sub>p</sub>) has as vertices the ℤ<sub>p</sub>-lattices in ℚ<sub>p</sub><sup>2</sup> (the ℤ<sub>p</sub>-spans of bases) up to scaling, and two classes are joined by an edge when they have representatives M′ ⊂ M with M/M′ of order p. The group SL<sub>2</sub>(ℚ<sub>p</sub>) acts on it by moving lattices, and the stabilizer of the class of ℤ<sub>p</sub><sup>2</sup> is SL<sub>2</sub>(ℤ<sub>p</sub>).
+
+**Problem.** Every compact subgroup of SL<sub>2</sub>(ℚ<sub>p</sub>) lies in a conjugate of SL<sub>2</sub>(ℤ<sub>p</sub>) or of g SL<sub>2</sub>(ℤ<sub>p</sub>) g<sup>-1</sup>, where g = diag(1, p). These two subgroups are maximal compact subgroups, and they are not conjugate in SL<sub>2</sub>(ℚ<sub>p</sub>).
+
+**How the definition helps.** The theorem becomes a fixed-point statement on the tree: vertex stabilizers are open, so a compact subgroup K has finite orbits, and a finite orbit spans a finite subtree whose centre K fixes (our own). SL<sub>2</sub>(ℚ<sub>p</sub>) flips no edge, so K fixes a vertex and lies in its stabilizer (our own). The vertices form two orbits, at even and at odd distance from the class of ℤ<sub>p</sub><sup>2</sup>, and each stabilizer fixes only its own vertex, which gives two classes of maximal compact subgroups (our own). The work moves into proving that the lattice graph is a tree.
+
+**Wikipedia:** [Building (mathematics)](https://en.wikipedia.org/wiki/Building_%28mathematics%29), [Bass–Serre theory](https://en.wikipedia.org/wiki/Bass%E2%80%93Serre_theory). It says: “the definition shows that GL<sub>n</sub>(Q<sub>p</sub>) admits a natural simplicial action on the building.”
+
+**Sources:**
+
+- [J.-P. Serre, Trees, Springer (1980; translation of Arbres, amalgames, SL<sub>2</sub>, Astérisque 46, 1977)](https://doi.org/10.1007/978-3-642-61856-7)
 
 ### Completion commutes with abelianization
 
@@ -63495,6 +64175,42 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [I. Schur, Über die Darstellung der endlichen Gruppen durch gebrochen lineare Substitutionen, Journal für die reine und angewandte Mathematik 127 (1904) 20–50](https://doi.org/10.1515/crll.1904.127.20)
 
+### Using all functions in the wreath product lets it contain every extension
+
+**Remember:** Each element of G records, coset by coset, how it moves the chosen representatives.
+
+*Makes the theorem clean to state or prove.* MSC 20E22 (Extensions, wreath products, and other compositions of groups). arXiv math.GR. Level 3: graduate.
+
+**Definition.** The unrestricted regular wreath product A Wr H is the semidirect product of the group A<sup>H</sup> of all functions from H to A, multiplied pointwise, by H, which acts by shifting the argument: (h·φ)(g) = φ(h<sup>-1</sup>g).
+
+**Problem.** Krasner–Kaloujnine theorem: if A is a normal subgroup of a group G with quotient H = G/A, then G is isomorphic to a subgroup of A Wr H.
+
+**How the definition helps.** Because every function from H to A is allowed, each element x of G can record how it moves a full set of coset representatives. Choose representatives t<sub>u</sub> of the cosets of A, one for each u in H, and let ψ: G → H be the quotient map; then f<sub>x</sub>(u) = t<sub>u</sub><sup>-1</sup> x t\_{ψ(x)<sup>-1</sup>u} takes values in A, and x ↦ (f<sub>x</sub>, ψ(x)) is an injective homomorphism by a short cancellation. When H is infinite, f<sub>x</sub> can be nontrivial at infinitely many u, so functions of finite support would not be enough for this construction. The work is only this computation.
+
+**Wikipedia:** [Universal embedding theorem](https://en.wikipedia.org/wiki/Universal_embedding_theorem), [Wreath product](https://en.wikipedia.org/wiki/Wreath_product). It says: “is isomorphic to a subgroup of the regular wreath product”
+
+**Sources:**
+
+- [John D. Dixon and Brian Mortimer, Permutation Groups, Graduate Texts in Mathematics 163 (1996).](https://doi.org/10.1007/978-1-4612-0731-3)
+
+### Acting on a rooted tree makes the Grigorchuk group residually finite
+
+**Remember:** A tree automorphism that moves something moves it at some finite depth.
+
+*True by definition.* MSC 20E26 (Residual properties and generalizations; residually finite groups), 20E08, 20F50. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The Grigorchuk group is the group of automorphisms of the infinite rooted binary tree generated by four automorphisms a, b, c, d. Here a swaps the two subtrees below the root, and b, c, d act on the left and right subtrees by the rules b = (a, c), c = (a, d) and d = (1, b).
+
+**Problem.** The Grigorchuk group is residually finite: every nontrivial element survives in some finite quotient.
+
+**How the definition helps.** Restricting to the first n levels of the tree is a homomorphism into the finite group of automorphisms of that finite tree. A nontrivial automorphism moves some vertex, which lies at some finite level n, so the element survives in that finite quotient. The same argument works for every group that acts faithfully on a rooted tree with finite levels; a description by generators and relations, which cannot be finite for this group, would not show it. The work moves into the properties that the definition does not give for free, such as that the group is infinite and that every element has order a power of 2.
+
+**Wikipedia:** [Grigorchuk group](https://en.wikipedia.org/wiki/Grigorchuk_group). It says: “The groups Aut(T\[n\]) are finite and for every nontrivial g in G there exists n such that”
+
+**Sources:**
+
+- [R. I. Grigorchuk, On Burnside's problem on periodic groups, Functional Analysis and Its Applications 14 (1980).](https://doi.org/10.1007/bf01078416)
+
 ### Finite quotients detect surviving elements
 
 **Remember:** An element survives if some finite quotient sees it.
@@ -63528,6 +64244,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Quasirandom and quasisimple groups, Lemma 2.10](https://arxiv.org/abs/2404.05550v3)
+
+### BN-pair axioms make the Bruhat decomposition a closure argument
+
+**Remember:** The union of all BwB is closed under multiplying by generators, so it is the whole group.
+
+*True by definition.* MSC 20E42 (Groups with a BN-pair; buildings), 51E24. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A BN-pair in a group G is a pair of subgroups B and N that generate G, with T = B ∩ N normal in N and the quotient W = N/T generated by a set S of elements of order 2. For each s ∈ S and each w ∈ W the axioms require sBw ⊆ BswB ∪ BwB and sBs ≠ B, where s and w also stand for representatives in N.
+
+**Problem.** A group G with a BN-pair is the disjoint union of the double cosets BwB, one for each element w of the group W.
+
+**How the definition helps.** The union of all the double cosets BwB contains 1 and is closed under left multiplication by B and, by the axiom sBw ⊆ BswB ∪ BwB, by each s ∈ S; these elements generate G, so the union is all of G (our own). Distinct elements of W give distinct double cosets, by a short induction on word length that uses the same axiom (our own). The work went into checking the axioms in each group, for example in GL<sub>n</sub> with B the upper triangular matrices and N the monomial matrices.
+
+**Wikipedia:** [Bruhat decomposition](https://en.wikipedia.org/wiki/Bruhat_decomposition), [(B, N) pair](https://en.wikipedia.org/wiki/%28B%2C_N%29_pair). It says: “More generally, any group with a (B, N) pair has a Bruhat decomposition.”
+
+**Sources:**
+
+- [P. Abramenko and K. S. Brown, Buildings: Theory and Applications, Graduate Texts in Mathematics 248, Springer, 2008](https://doi.org/10.1007/978-0-387-78835-7)
 
 ### BN-pair axioms prove simplicity for all groups of Lie type at once
 
@@ -63565,6 +64299,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Sushil Bhunia and Swathi Krishna, Twisted Conjugacy in Big Mapping Class Groups, Corollary 2.9](https://arxiv.org/abs/2112.06612v2)
 
+### Counting generators minus relators shows that finite groups have non-positive deficiency
+
+**Remember:** More generators than relators leaves a copy of ℤ in the abelianization.
+
+*Makes the theorem clean to state or prove.* MSC 20F05 (Generators, relations, and presentations of groups), 20J06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The deficiency of a finite presentation ⟨S \| R⟩ is \|S\| − \|R\|, the number of generators minus the number of relators. The deficiency def(G) of a finitely presented group G is the largest deficiency of its finite presentations.
+
+**Problem.** Every finite group G has deficiency at most 0, and its Schur multiplier H<sub>2</sub>(G, ℤ) can be generated by −def(G) elements.
+
+**How the definition helps.** Making a presentation abelian turns it into linear algebra: the abelianization is ℤ<sup>\|S\|</sup> modulo the subgroup generated by \|R\| vectors, which has rank at least \|S\| − \|R\| (our own). So the deficiency of every presentation is at most the rank of the abelianization, which shows that the maximum exists, and for a finite group that rank is 0. The second bound needs Hopf's formula: with G = F/N for the free group F on S, the abelian group N/\[F, N\] is generated by the \|R\| relators and is the Schur multiplier plus a free abelian group of rank \|S\|, so the multiplier needs at most \|R\| − \|S\| generators (our own).
+
+**Wikipedia:** [Presentation of a group](https://en.wikipedia.org/wiki/Presentation_of_a_group). It says: “The deficiency of a finite group is non-positive.”
+
+**Sources:**
+
+- [D. B. A. Epstein, Finite presentations of groups and 3-manifolds, Quarterly Journal of Mathematics 12 (1961).](https://doi.org/10.1093/qmath/12.1.205)
+
 ### Defining finitely presented groups as compact objects makes retracts finitely presented
 
 **Remember:** Maps out of a compact group reach a colimit through some stage.
@@ -63599,6 +64351,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Ralph H. Fox, Free Differential Calculus. I: Derivation in the Free Group Ring (1953).](https://doi.org/10.2307/1969736)
 
+### Recursive presentations let Higman's theorem name the subgroups of finitely presented groups
+
+**Remember:** Listable relators are exactly what a finitely presented group can hide inside it.
+
+*Makes the theorem clean to state or prove.* MSC 20F05 (Generators, relations, and presentations of groups), 20F10, 20E06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A finitely generated group is recursively presented when it has a presentation with finitely many generators and a set of relators that a computer program can list. The list may be infinite, and the program need not decide which words are relators.
+
+**Problem.** Higman's embedding theorem: a finitely generated group is isomorphic to a subgroup of some finitely presented group if and only if it is recursively presented. In particular, one finitely presented group contains a copy of every finitely presented group.
+
+**How the definition helps.** The concept matches the easy direction exactly: the relations of a finitely generated subgroup of a finitely presented group are the consequences of finitely many relators that are words in the subgroup's generators, and a program can list these. Without the concept there is no description of this class of groups to state. The hard direction, that every recursively presented group embeds, is Higman's construction by a sequence of HNN extensions.
+
+**Wikipedia:** [Higman's embedding theorem](https://en.wikipedia.org/wiki/Higman%27s_embedding_theorem). It says: “so the recursively presented finitely generated groups are (up to isomorphism) exactly the finitely generated subgroups of finitely presented groups.”
+
+**Sources:**
+
+- [Graham Higman, Subgroups of finitely presented groups, Proceedings of the Royal Society A 262 (1961).](https://doi.org/10.1098/rspa.1961.0132)
+
 ### The small cancellation condition C′(1/6) makes Dehn's algorithm solve the word problem
 
 **Remember:** Relators overlap little, so a trivial word shows over half a relator.
@@ -63614,6 +64384,114 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Wikipedia:** [Small cancellation theory](https://en.wikipedia.org/wiki/Small_cancellation_theory). It says: “Note that the assumption λ ≤ 1/6 implies that (1 − 3λ) ≥ 1/2, so that w contains a subword more than a half of some defining relator.”
 
 **Sources:** none listed.
+
+### Van Kampen diagrams in the square tiling give ℤ<sup>2</sup> a quadratic Dehn function
+
+**Remember:** Area of a word is area of a picture, and pictures of ℤ<sup>2</sup> live on graph paper.
+
+*True by definition.* MSC 20F06 (Cancellation theory of groups; application of van Kampen diagrams), 20F65, 20F05. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A van Kampen diagram for a word w over a group presentation is a finite, connected and simply connected planar 2-complex with labelled directed edges, in which the boundary reads w and the boundary of each face reads a relator or its inverse. The area of w is the least number of faces in such a diagram.
+
+**Problem.** The group ℤ<sup>2</sup> = ⟨a, b \| aba<sup>-1</sup>b<sup>-1</sup>⟩ has a quadratic Dehn function. The largest area of a word of length at most n that equals 1 is at most n<sup>2</sup>/4, and for n = 4m it is at least m<sup>2</sup>.
+
+**How the definition helps.** Every diagram over this presentation maps, label by label, into the square tiling of the plane, so the area of a word is a count of unit squares (our own). Upper bound: moving a letter a<sup>±1</sup> past an adjacent letter b<sup>±1</sup> adds one square, and sorting a word of length n takes at most n<sup>2</sup>/4 such moves (our own). Lower bound: the boundary of a diagram for a<sup>m</sup> b<sup>m</sup> a<sup>-m</sup> b<sup>-m</sup> maps once around an m × m square, so the diagram must cover each of its m<sup>2</sup> unit squares (our own). The work went into van Kampen's lemma, which says that this area equals the least number of relator conjugates whose product is the word in the free group.
+
+**Wikipedia:** [Dehn function](https://en.wikipedia.org/wiki/Dehn_function), [Van Kampen diagram](https://en.wikipedia.org/wiki/Van_Kampen_diagram). It says: “This fact can be used to show that Area(w) is the smallest number of 2-cells in a van Kampen diagram over (∗) with boundary cycle labelled by w.”
+
+**Sources:**
+
+- [M. R. Bridson, The geometry of the word problem, in Invitations to Geometry and Topology, Oxford University Press (2002) 29–91](https://doi.org/10.1093/oso/9780198507727.003.0002)
+
+### Complete rewriting systems give each group element one irreducible word
+
+**Remember:** Rewrite until stuck; completeness makes the stuck word unique.
+
+*True by definition.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 68Q42, 20F05. arXiv math.GR, cs.LO. Level 3: graduate.
+
+**Definition.** A rewriting system for a group is a set of rules u → v between words in the generators and their inverses such that two words are equal in the group exactly when a chain of rule applications, forward or backward, connects them. It is complete when it is terminating, meaning no infinite chain of forward rewrites exists, and confluent, meaning any two chains of forward rewrites from one word can be continued to a common word.
+
+**Problem.** If a group has a finite complete rewriting system, then two words are equal in the group exactly when they rewrite to the same irreducible word. So its word problem is solvable.
+
+**How the definition helps.** Termination gives every word an irreducible form, and confluence makes that form the same for all words that represent the same element (our own). So deciding equality is rewriting and then comparing two strings, and with finitely many rules each step is a finite search. The work moves into finding a complete system, which the Knuth–Bendix completion procedure attempts by adding rules that resolve overlaps; the procedure may run forever.
+
+**Wikipedia:** [Knuth–Bendix completion algorithm](https://en.wikipedia.org/wiki/Knuth%E2%80%93Bendix_completion_algorithm). It says: “When the algorithm succeeds, it effectively solves the word problem for the specified algebra.”
+
+**Sources:**
+
+- [Donald E. Knuth and Peter B. Bendix, Simple word problems in universal algebras, in Computational Problems in Abstract Algebra (1970).](https://doi.org/10.1016/b978-0-08-012975-4.50028-x)
+
+### Conjugacy separability decides the conjugacy problem
+
+**Remember:** Search for a conjugator and for a finite witness of non-conjugacy at once; one search must succeed.
+
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20E26. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A group is conjugacy separable when any two elements that are not conjugate have non-conjugate images in some finite quotient of the group. Equivalently, every conjugacy class is closed in the profinite topology.
+
+**Problem.** A finitely presented conjugacy separable group has solvable conjugacy problem (Mostowski): an algorithm decides whether two words represent conjugate elements.
+
+**How the definition helps.** Conjugacy separability gives every non-conjugate pair a finite witness, so both answers can be found by search. One search lists elements z and consequences of the relators to find y = z x z<sup>-1</sup>; the other lists homomorphisms to finite symmetric groups, which only need the finitely many relators checked, and tests whether the images of x and y are conjugate inside the image of the group (our own). The definition says exactly that the second search succeeds whenever the first cannot, so the algorithm always stops. The work moves into proving conjugacy separability for particular groups, such as free groups and polycyclic groups.
+
+**Wikipedia:** [Residually finite group](https://en.wikipedia.org/wiki/Residually_finite_group), [Conjugacy problem](https://en.wikipedia.org/wiki/Conjugacy_problem). It says: “A group in which every conjugacy class is closed in the profinite topology is called conjugacy separable.”
+
+**Sources:**
+
+- [A. W. Mostowski, On the decidability of some problems in special classes of groups, Fundamenta Mathematicae 59 (1966).](https://doi.org/10.4064/fm-59-2-123-135)
+
+### Markov properties make triviality, finiteness and commutativity undecidable at once
+
+**Remember:** Two witnesses, one inside and one that can never get inside, make a property undecidable.
+
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 03D40. arXiv math.GR, math.LO. Level 3: graduate.
+
+**Definition.** A property P of finitely presented groups is a Markov property when it is preserved by isomorphism, some finitely presented group A\_+ has P, and some finitely presented group A\_- embeds in no finitely presented group with P.
+
+**Problem.** Adian–Rabin theorem: for a Markov property P, no algorithm decides from a finite presentation whether the group it defines has P. So no algorithm decides whether a finitely presented group is trivial, finite, abelian, nilpotent, solvable, free or torsion-free.
+
+**How the definition helps.** The concept turns seven undecidability results into seven two-line checks of one hypothesis. In each case A\_+ is the trivial group: for trivial and finite take A\_- = ℤ, for abelian, nilpotent and solvable take A\_- a free group of rank 2, and for free and torsion-free take A\_- = ℤ/2 (our own choices, except for finite). The work moves into the Adian–Rabin theorem, which reduces to the Novikov–Boone theorem by amalgamated products and HNN extensions.
+
+**Wikipedia:** [Adian–Rabin theorem](https://en.wikipedia.org/wiki/Adian%E2%80%93Rabin_theorem). It says: “For example, being a finite group is a Markov property: We can take A\_+ to be the trivial group and we can take A\_- to be the infinite cyclic group ℤ.”
+
+**Sources:**
+
+- [Michael O. Rabin, Recursive unsolvability of group theoretic problems, Annals of Mathematics 67 (1958).](https://doi.org/10.2307/1969933)
+
+### Multiplier automata solve the word problem of automatic groups in quadratic time
+
+**Remember:** Read the word one letter at a time and let the multiplier keep it in normal form.
+
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20F65, 68Q45. arXiv math.GR, cs.FL. Level 3: graduate.
+
+**Definition.** An automatic structure on a group G with a finite generating set A, closed under inverses, is a regular language L of words in A, recognized by a finite automaton called the word acceptor, that contains at least one word for each element of G. For each a in A and for a = 1 it also has a finite automaton, called a multiplier, that accepts a pair (w<sub>1</sub>, w<sub>2</sub>) of words of L exactly when w<sub>1</sub> a = w<sub>2</sub> in G.
+
+**Problem.** Every automatic group has word problem solvable in quadratic time: one can decide whether a word of length n is the identity in time proportional to n<sup>2</sup>.
+
+**How the definition helps.** The multipliers are the algorithm. Start from an accepted word for the identity and, for each letter a of the input in turn, run the multiplier for a with its first word fixed to find an accepted word for the next prefix, in time linear in the current word (our own). A pumping argument on the multiplier shows that this word can be chosen at most a constant longer each time, so the n steps take time proportional to n<sup>2</sup>, and the multiplier for 1 then tests whether the last word equals the accepted word for the identity. The work moves into building automatic structures for particular groups, such as hyperbolic groups and braid groups.
+
+**Wikipedia:** [Automatic group](https://en.wikipedia.org/wiki/Automatic_group). It says: “Automatic groups have word problem solvable in quadratic time.”
+
+**Sources:**
+
+- [D. B. A. Epstein, J. W. Cannon, D. F. Holt, S. V. F. Levy, M. S. Paterson and W. P. Thurston, Word Processing in Groups (1992).](https://doi.org/10.1201/9781439865699)
+
+### Recursive presentations make an unsolvable word problem easy to build before Higman embeds it
+
+**Remember:** Write the undecidable set into the relators, then let Higman make the presentation finite.
+
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 03D40, 20F05. arXiv math.GR, math.LO. Level 3: graduate.
+
+**Definition.** A finitely generated group is recursively presented when a computer program can list its relators. Listing is weaker than deciding: a set of integers can be listable by a program while no program decides membership in it.
+
+**Problem.** There is a finitely presented group with unsolvable word problem (the Novikov–Boone theorem).
+
+**How the definition helps.** A listable set of relators can encode an undecidable set, and Higman's embedding theorem then makes the presentation finite. For a listable but undecidable set S of positive integers, take generators a, b, c, d and the relators a<sup>-n</sup> b a<sup>n</sup> = c<sup>-n</sup> d c<sup>n</sup> for n in S; a normal form argument shows that this relation holds exactly for n in S, so the word problem of this recursively presented group is unsolvable (our own). Higman's theorem puts the group inside a finitely presented group, which then has unsolvable word problem too, because solvability passes to finitely generated subgroups. All the work moves into Higman's embedding theorem; Novikov and Boone first proved the result by other methods.
+
+**Wikipedia:** [Higman's embedding theorem](https://en.wikipedia.org/wiki/Higman%27s_embedding_theorem), [Word problem for groups](https://en.wikipedia.org/wiki/Word_problem_for_groups). It says: “Higman's embedding theorem also implies the Novikov-Boone theorem (originally proved in the 1950s by other methods) about the existence of a finitely presented group with algorithmically undecidable word problem.”
+
+**Sources:**
+
+- [Graham Higman, Subgroups of finitely presented groups, Proceedings of the Royal Society A 262 (1961).](https://doi.org/10.1098/rspa.1961.0132)
 
 ### Residual finiteness decides word problems
 
@@ -63633,6 +64511,40 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### Self-similar rules give the Grigorchuk group a solvable word problem
+
+**Remember:** Split the word into its two halves on the subtrees, and repeat.
+
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20E08, 20F65. arXiv math.GR. Level 3: graduate.
+
+**Definition.** An automorphism of the rooted binary tree that fixes the two vertices of level one is written as a pair (u, v): its actions on the left and right subtrees. The Grigorchuk group is generated by a, which swaps the two subtrees, and by b, c, d, which are given in terms of each other by b = (a, c), c = (a, d) and d = (1, b).
+
+**Problem.** The Grigorchuk group has solvable word problem.
+
+**How the definition helps.** The pair rules turn one word into two words of about half the length. First shorten a word with a<sup>2</sup> = b<sup>2</sup> = c<sup>2</sup> = d<sup>2</sup> = 1 and bc = d, cd = b, db = c, so that a alternates with single letters b, c, d; it is the identity exactly when it has an even number of letters a and both u and v in w = (u, v) are the identity. The rules above, with aba = (c, a), aca = (d, a) and ada = (b, 1), compute u and v letter by letter, and only the letters b, c, d contribute, one letter to each side, so u and v have length at most (\|w\| + 1)/2: this is the contraction property. After about log<sub>2</sub> \|w\| rounds, shortening each time, every word has length at most one and is checked directly (our own count).
+
+**Wikipedia:** [Grigorchuk group](https://en.wikipedia.org/wiki/Grigorchuk_group). It says: “The group G has solvable word problem and solvable conjugacy problem (consequence of the contraction property).”
+
+**Sources:**
+
+- [R. I. Grigorchuk, Degrees of growth of finitely generated groups, and the theory of invariant means, Mathematics of the USSR-Izvestiya 25 (1985).](https://doi.org/10.1070/im1985v025n02abeh001281)
+
+### Simplicity gives every recursively presented simple group a solvable word problem
+
+**Remember:** In a simple group, killing any nontrivial word kills everything, and that collapse can be detected.
+
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20E32. arXiv math.GR, math.LO. Level 3: graduate.
+
+**Definition.** A group S is simple when its only quotient groups are S itself and the trivial group. A presentation is recursive when a computer program can list its set of relators.
+
+**Problem.** Kuznetsov's theorem: every recursively presented simple group has solvable word problem.
+
+**How the definition helps.** Simplicity turns 'w is not the identity' into something a search can confirm. Fix one nontrivial element a; adding a word w as a new relator gives a quotient of S, so by simplicity a becomes 1 exactly when w is not the identity in S. Both 'w = 1 in S' and 'a = 1 after adding w' can be confirmed by listing all consequences of a listable set of relators, so running the two searches side by side always stops. The method is not uniform over all simple groups, because one must know a nontrivial element a.
+
+**Wikipedia:** [Word problem for groups](https://en.wikipedia.org/wiki/Word_problem_for_groups). It says: “A recursively presented simple group S has solvable word problem.”
+
+**Sources:** none listed.
+
 ### Subgroup separability decides subgroup membership
 
 **Remember:** Finite quotients certify nonmembership when the group is subgroup separable.
@@ -63648,6 +64560,42 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Paper or page:** [Membership problems in braid groups and Artin groups](https://arxiv.org/abs/2409.11335v3). It says: “Every subgroup separable Artin group has decidable rational subset membership problem.”
 
 **Sources:** none listed.
+
+### Treating the word problem as a language makes it regular exactly for finite groups
+
+**Remember:** The automaton's states for the word problem are just the group elements.
+
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 68Q45. arXiv math.GR, cs.FL. Level 3: graduate.
+
+**Definition.** The word problem of a group G with finite generating set X is the formal language W(G, X) of all words in X and X<sup>-1</sup> that equal the identity in G. A language is regular when a finite automaton recognizes it.
+
+**Problem.** Anisimov's theorem: the word problem W(G, X) of a finitely generated group is a regular language if and only if G is finite.
+
+**How the definition helps.** The word problem is a language, so the Myhill–Nerode theorem applies: a language is regular exactly when it has finitely many classes, where words u and v are in the same class if uw and vw are both inside or both outside the language for every word w. For W(G, X), u and v are in the same class exactly when u = v in G: equal elements stay equal after multiplying by w, and taking w = v<sup>-1</sup> shows uv<sup>-1</sup> = 1 (our own). So the classes are the elements of G, and finitely many classes means finitely many elements. The work moves into the Myhill–Nerode theorem of automata theory.
+
+**Wikipedia:** [Muller–Schupp theorem](https://en.wikipedia.org/wiki/Muller%E2%80%93Schupp_theorem). It says: “is a regular language if and only if the group G is finite.”
+
+**Sources:**
+
+- [A. V. Anisimov, Group languages, Cybernetics (English translation of Kibernetika, 1971).](https://doi.org/10.1007/bf01071030)
+
+### Treating the word problem as a set of words makes its solvability independent of the generators
+
+**Remember:** Rewrite each new generator as an old word, and one decision procedure becomes the other.
+
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 03D40. arXiv math.GR, math.LO. Level 3: graduate.
+
+**Definition.** For a group G with a finite generating set A, the word problem is the set W(G, A) of all words in the letters of A and their inverses that represent the identity of G. The word problem is solvable when a computer program decides whether a given word lies in this set.
+
+**Problem.** If A and B are two finite generating sets of G, then W(G, A) is solvable exactly when W(G, B) is solvable. So solvability of the word problem is a property of the finitely generated group alone, and it passes to every finitely generated subgroup.
+
+**How the definition helps.** Because the word problem is a set of words over the generators, a change of generators is a substitution: write each letter of B once and for all as a word in A, and a word lies in W(G, B) exactly when its image lies in W(G, A), because both represent the same element (our own). So a program for one set gives a program for the other, and the same substitution for the generators of a finitely generated subgroup gives the subgroup statement. Dehn asked the question for a group given by a finite presentation; this definition needs no presentation, and the only work is fixing finitely many substitution words (our own).
+
+**Wikipedia:** [Word problem for groups](https://en.wikipedia.org/wiki/Word_problem_for_groups). It says: “Thus one can speak unambiguously of the decidability of the word problem for the finitely generated group G.”
+
+**Sources:**
+
+- [Max Dehn, Über unendliche diskontinuierliche Gruppen, Mathematische Annalen 71 (1911).](https://doi.org/10.1007/BF01456932)
 
 ### Isoclinism makes the Schur cover of every finite group unique
 
@@ -63666,6 +64614,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [P. Hall, The classification of prime-power groups, Journal für die reine und angewandte Mathematik 182 (1940) 130–141](https://doi.org/10.1515/crll.1940.182.130)
+
+### Magnus power series make free groups residually nilpotent
+
+**Remember:** Commutators push the first nonzero term to higher degree.
+
+*Makes the theorem clean to state or prove.* MSC 20F14 (Derived series, central series, and generalizations for groups), 20E26, 20E05. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The Magnus map sends the free group on x<sub>1</sub>, …, x<sub>n</sub> into the units of the ring of power series in noncommuting variables X<sub>1</sub>, …, X<sub>n</sub> by x<sub>i</sub> ↦ 1 + X<sub>i</sub> and x<sub>i</sub><sup>-1</sup> ↦ 1 − X<sub>i</sub> + X<sub>i</sub><sup>2</sup> − …. The lower central series is γ<sub>1</sub> = F and γ<sub>k+1</sub> = \[γ<sub>k</sub>, F\].
+
+**Problem.** Free groups are residually nilpotent: the terms of the lower central series of a free group intersect in the identity, so every nontrivial element survives in some nilpotent quotient.
+
+**How the definition helps.** In power series, a commutator pushes the first nonzero term to a higher degree: if a has no terms of degree below k and b has no constant term, then the commutator of 1 + a and 1 + b is 1 + (ab − ba) + (terms of higher degree), with no terms of degree below k + 1 (our own). By induction the Magnus map sends γ<sub>k</sub> to series of the form 1 + (terms of degree at least k). A nontrivial element maps to 1 plus a series with a nonzero term of some degree d, so it does not lie in γ<sub>d+1</sub>. The work moves into showing that the Magnus map is injective: for a reduced word x<sub>i<sub>1</sub></sub><sup>e<sub>1</sub></sup> ⋯ x<sub>i<sub>r</sub></sub><sup>e<sub>r</sub></sup> with neighbouring letters different, the monomial X<sub>i<sub>1</sub></sub> ⋯ X<sub>i<sub>r</sub></sub> has coefficient e<sub>1</sub> ⋯ e<sub>r</sub>, which is not zero (our own).
+
+**Wikipedia:** [Central series](https://en.wikipedia.org/wiki/Central_series). It says: “In the field of combinatorial group theory, it is an important and early result that free groups are residually nilpotent.”
+
+**Sources:**
+
+- [Wilhelm Magnus, Beziehungen zwischen Gruppen und Idealen in einem speziellen Ring, Mathematische Annalen 111 (1935).](https://doi.org/10.1007/bf01472217)
 
 ### Polycyclic groups have finite presentations
 
@@ -63813,6 +64779,61 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### The Salvetti complex is a finite classifying space for a right-angled Artin group
+
+**Remember:** Tori for sets of commuting generators give flag links, so the Salvetti complex is a K(π,1).
+
+*True by definition.* MSC 20F36 (Braid groups; Artin groups), 20F65, 57M07. arXiv math.GR, math.GT. Level 3: graduate.
+
+**Definition.** For a finite graph Γ, the right-angled Artin group A<sub>Γ</sub> has one generator for each vertex and the relation uv = vu for each edge {u,v}. Its Salvetti complex has one vertex, one circle for each generator, and one k-dimensional torus (a k-cube with opposite faces glued) for each set of k pairwise adjacent vertices of Γ.
+
+**Problem.** For every finite graph Γ, the Salvetti complex is an aspherical space with fundamental group A<sub>Γ</sub>, and A<sub>Γ</sub> is torsion-free. The dimension of the complex and the cohomological dimension of A<sub>Γ</sub> both equal the largest number of pairwise adjacent vertices of Γ.
+
+**How the definition helps.** In the link of the single vertex, a set of edge ends spans a simplex exactly when their generators are distinct and pairwise adjacent, which is a condition on pairs, so the link is a flag complex (our own). The squares give exactly the commuting relations, so the fundamental group is A<sub>Γ</sub> (our own). Gromov's link condition and the Cartan–Hadamard theorem then make the universal cover a CAT(0) space on which A<sub>Γ</sub> acts freely, which gives asphericity and, by the Bruhat–Tits fixed point theorem, no torsion. A free abelian subgroup of rank k for each set of k pairwise adjacent vertices gives the lower bound on the cohomological dimension, and the work went into the link condition and the Cartan–Hadamard theorem (our own).
+
+**Wikipedia:** [Artin–Tits group](https://en.wikipedia.org/wiki/Artin%E2%80%93Tits_group). It says: “acts freely and cocompactly on a finite-dimensional CAT(0) cube complex”
+
+**Sources:**
+
+- [R. Charney, An introduction to right-angled Artin groups, Geometriae Dedicata 125 (2007), 141–158](https://doi.org/10.1007/s10711-007-9148-6)
+
+### Defining Tarski monsters by their tiny subgroups makes them simple
+
+**Remember:** A normal subgroup of order p would build a subgroup of order p², which a monster cannot have.
+
+*True by definition.* MSC 20F50 (Periodic groups; locally finite groups), 20E32, 20F06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** For a prime p, a Tarski monster is an infinite group in which every subgroup other than the trivial subgroup and the whole group has order p.
+
+**Problem.** Every Tarski monster is simple, and it is generated by any two elements that do not lie in a common subgroup of order p.
+
+**How the definition helps.** The definition leaves no room for a normal subgroup. If N were a nontrivial proper normal subgroup, it would have order p; an element x outside N generates a proper subgroup, since an infinite cyclic group has infinite proper subgroups, so x has order p and N⟨x⟩ is a subgroup with exactly p<sup>2</sup> elements, which is neither p nor infinite. In the same way, two elements in no common subgroup of order p generate a subgroup that is not of order p, so they generate the whole group (our own). The work moves into the existence of Tarski monsters, which Ol'shanskii proved for every prime p &gt; 10<sup>75</sup>.
+
+**Wikipedia:** [Tarski monster group](https://en.wikipedia.org/wiki/Tarski_monster_group). It says: “If G is a Tarski monster group, then G is simple.”
+
+**Sources:**
+
+- [A. Yu. Ol'shanskii, An infinite group with subgroups of prime orders, Mathematics of the USSR-Izvestiya 16 (1981).](https://doi.org/10.1070/im1981v016n02abeh001307)
+
+### The free Burnside group turns the bounded Burnside problem into a question about one group
+
+**Remember:** All m-generator groups of exponent n are finite exactly when the largest one is.
+
+*True by definition.* MSC 20F50 (Periodic groups; locally finite groups), 20F05. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A group has exponent n when x<sup>n</sup> = 1 for every element x. The free Burnside group B(m, n) is the largest group with m generators and exponent n: every group with m generators and exponent n is a quotient of it by a map that sends generators to generators. It can be built as the free group of rank m divided by the normal subgroup generated by all n-th powers.
+
+**Problem.** Every group with m generators and exponent n is finite if and only if B(m, n) is finite. Novikov and Adian proved that B(m, n) is infinite for m ≥ 2 and every odd n ≥ 4381, and Adian later lowered the bound to odd n ≥ 665.
+
+**How the definition helps.** B(m, n) is defined as the group that all the others are quotients of, and a quotient of a finite group is finite; conversely B(m, n) is itself such a group. So a question about all such groups becomes a question about one group. The work moves into the long combinatorial proof that B(m, n) is infinite for large odd n.
+
+**Wikipedia:** [Burnside problem](https://en.wikipedia.org/wiki/Burnside_problem). It says: “It turns out that this problem can be restated as a question about the finiteness of groups in a particular family.”
+
+**Sources:**
+
+- [P. S. Novikov and S. I. Adian, Infinite periodic groups I, Mathematics of the USSR-Izvestiya 2 (1968).](https://doi.org/10.1070/im1968v002n01abeh000637)
+- [S. I. Adian, The Burnside Problem and Identities in Groups, Springer (1979).](https://doi.org/10.1007/978-3-642-66932-3)
+
 ### Coxeter presentations turn finite reflection groups into diagrams to classify
 
 **Remember:** Record the angles between mirrors, and the group is determined.
@@ -63848,6 +64869,96 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### The Davis cube complex puts every finite subgroup of a right-angled Coxeter group inside a clique subgroup
+
+**Remember:** A fixed point lies inside some cube, and the stabilizer of a cube is a conjugate of a clique subgroup.
+
+*True by definition. Confidence: medium.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)), 20F65, 20F67. arXiv math.GR. Level 3: graduate.
+
+**Definition.** For a finite graph Γ, the right-angled Coxeter group W<sub>Γ</sub> has one generator of order 2 for each vertex and the relation uv = vu for each edge. A clique σ is a set of pairwise adjacent vertices, and it generates a clique subgroup W<sub>σ</sub> ≅ (ℤ/2)<sup>k</sup>, where k is the size of σ. The Davis complex is the cube complex with one vertex for each element of W<sub>Γ</sub> and, for each clique σ of size k and each coset wW<sub>σ</sub>, one k-cube with vertex set wW<sub>σ</sub>.
+
+**Problem.** Every finite subgroup of a right-angled Coxeter group W<sub>Γ</sub> is conjugate to a subgroup of W<sub>σ</sub> for some clique σ of Γ. So it is isomorphic to (ℤ/2)<sup>r</sup> with r at most the largest size of a clique.
+
+**How the definition helps.** W<sub>Γ</sub> acts on its Davis complex by left multiplication, and the cubes at each vertex correspond to the cliques of Γ, so every vertex link is the flag complex of Γ; the complex is simply connected, so Gromov's link condition makes it CAT(0) (our own). A finite subgroup H fixes a point by the Bruhat–Tits fixed point theorem, so H maps to itself the cube that contains this point in its interior (our own). W<sub>Γ</sub> acts simply transitively on the vertices, so the stabilizer of the cube on wW<sub>σ</sub> is wW<sub>σ</sub>w<sup>-1</sup> (our own). The work went into Gromov's link condition, the simple connectivity of the Davis complex and the fixed point theorem.
+
+**Wikipedia:** [CAT(0) group](https://en.wikipedia.org/wiki/CAT%280%29_group), [Clique complex](https://en.wikipedia.org/wiki/Clique_complex). It says: “Coxeter groups are CAT(0), and act properly cocompactly on CAT(0) cube complexes.”
+
+**Sources:**
+
+- [M. R. Bridson and A. Haefliger, Metric Spaces of Non-Positive Curvature, Grundlehren der mathematischen Wissenschaften 319, Springer, 1999](https://doi.org/10.1007/978-3-662-12494-9)
+
+### The Tits representation makes every finitely generated Coxeter group residually finite
+
+**Remember:** A faithful picture by matrices turns Malcev's theorem into a theorem about Coxeter groups.
+
+*True by definition.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)), 20E26. arXiv math.GR. Level 3: graduate.
+
+**Definition.** For a Coxeter system (W,S) with Coxeter matrix m(s,t), the Tits representation, also called the canonical representation, acts on the real vector space with basis e<sub>s</sub> (s ∈ S) and symmetric bilinear form B(e<sub>s</sub>,e<sub>t</sub>) = −cos(π/m(s,t)), which is −1 when m(s,t) = ∞. Each generator s acts as the reflection v ↦ v − 2B(e<sub>s</sub>,v)e<sub>s</sub>.
+
+**Problem.** For a Coxeter system (W,S) with S finite, the Tits representation is faithful, so W is isomorphic to a subgroup of GL<sub>n</sub>(ℝ) with n = \|S\|. Hence W is residually finite (Malcev) and has a torsion-free subgroup of finite index (Selberg).
+
+**How the definition helps.** The Tits representation is a second description of W, as a group of real matrices generated by reflections, and Malcev's theorem and Selberg's lemma apply to every finitely generated group of matrices (our own). A short calculation shows that the reflections satisfy s<sup>2</sup> = 1 and (st)<sup>m(s,t)</sup> = 1, so they define a homomorphism from W to GL<sub>n</sub>(ℝ) (our own). The work went into Tits's theorem that this homomorphism is injective, that is, that the two descriptions agree; the proof follows a chamber around the Tits cone.
+
+**Wikipedia:** [Coxeter complex](https://en.wikipedia.org/wiki/Coxeter_complex). It says: “It is a faithful representation of W.”
+
+**Sources:**
+
+- [J. E. Humphreys, Reflection Groups and Coxeter Groups, Cambridge University Press, 1990](https://doi.org/10.1017/CBO9780511623646)
+
+### Uniqueness of the longest element makes it an involution that permutes the simple reflections
+
+**Remember:** Only one element is longest, so its inverse must be itself.
+
+*True by definition.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)). arXiv math.GR, math.CO. Level 3: graduate.
+
+**Definition.** In a finite Coxeter group W with set S of simple reflections, the length ℓ(w) of an element w is the least number of factors in a product of simple reflections equal to w. The longest element w<sub>0</sub> is the element of greatest length, and there is exactly one such element.
+
+**Problem.** The longest element w<sub>0</sub> of a finite Coxeter group is an involution, and conjugation by w<sub>0</sub> maps the set S of simple reflections onto itself.
+
+**How the definition helps.** Inverting a word reverses it, so an element and its inverse have the same length, and uniqueness gives w<sub>0</sub><sup>-1</sup> = w<sub>0</sub>. The longest element also satisfies ℓ(w<sub>0</sub>w) = ℓ(w<sub>0</sub>) − ℓ(w) for every w. For s ∈ S this gives ℓ(sw<sub>0</sub>) = ℓ(w<sub>0</sub>s) = ℓ(w<sub>0</sub>) − 1 and then ℓ(w<sub>0</sub>sw<sub>0</sub>) = ℓ(w<sub>0</sub>) − ℓ(sw<sub>0</sub>) = 1, so w<sub>0</sub>sw<sub>0</sub> is again in S (our own). The work went into the uniqueness of w<sub>0</sub> and the length formula, which come from the exchange condition.
+
+**Wikipedia:** [Longest element of a Coxeter group](https://en.wikipedia.org/wiki/Longest_element_of_a_Coxeter_group). It says: “by uniqueness of maximal length (the inverse of an element has the same length as the element)”
+
+**Sources:**
+
+- [J. E. Humphreys, Reflection Groups and Coxeter Groups, Cambridge University Press, 1990](https://doi.org/10.1017/CBO9780511623646)
+
+### A free action on the line orders the group Archimedeanly, so Hölder makes it abelian
+
+**Remember:** With no fixed points, every element pushes the whole line one way.
+
+*True by definition.* MSC 20F60 (Ordered groups (group-theoretic aspects)), 37C85, 06F15. arXiv math.GR, math.DS. Level 3: graduate.
+
+**Definition.** A linearly ordered group, with its order unchanged by multiplication on both sides, is Archimedean if for any two elements g and h above the identity some power g<sup>n</sup> is above h. For a group acting freely on the real line by homeomorphisms, which means that only the identity fixes a point, put g &lt; h when g(x) &lt; h(x) at a point x.
+
+**Problem.** A group acting freely by homeomorphisms on the real line is abelian: it is isomorphic to a subgroup of the additive group ℝ.
+
+**How the definition helps.** Freeness makes this order well defined and Archimedean, and then Hölder's theorem applies. For g ≠ h the continuous function h(x) − g(x) has no zero, so its sign does not depend on x; every element is increasing, because a decreasing homeomorphism of the line has a fixed point, and so the order is unchanged by multiplication on both sides (our own). If g is above the identity and g<sup>n</sup> &lt; h for all n, the bounded increasing sequence g<sup>n</sup>(x) converges to a fixed point of g, which is impossible (our own). The work goes into Hölder's theorem that every Archimedean group is isomorphic, as an ordered group, to a subgroup of ℝ, which also gives commutativity.
+
+**Wikipedia:** [Archimedean group](https://en.wikipedia.org/wiki/Archimedean_group). It says: “It follows from this that every Archimedean group is necessarily an abelian group: its addition operation must be commutative.”
+
+**Sources:**
+
+- [A. Navas, Groups of Circle Diffeomorphisms, Chicago Lectures in Mathematics, University of Chicago Press, 2011](https://doi.org/10.7208/chicago/9780226569505.001.0001)
+
+### Comparing images of a dense sequence turns an action on the line into a left order
+
+**Remember:** Order maps of the line by who is ahead at the first test point where they differ.
+
+*Makes the theorem clean to state or prove.* MSC 20F60 (Ordered groups (group-theoretic aspects)), 06F15, 37E05. arXiv math.GR, math.DS. Level 3: graduate.
+
+**Definition.** A left order on a group G is a total order that multiplication on the left preserves: g &lt; h implies fg &lt; fh for all f, g, h in G. Nothing is asked of multiplication on the right. A group is left-orderable when it has a left order.
+
+**Problem.** A countable group is left-orderable if and only if it acts faithfully on the real line by orientation-preserving homeomorphisms.
+
+**How the definition helps.** Invariance on one side is exactly what composing with an increasing map preserves. Given such an action, fix a dense sequence x<sub>1</sub>, x<sub>2</sub>, … in ℝ and set g &lt; h when g(x<sub>i</sub>) &lt; h(x<sub>i</sub>) at the first i where g(x<sub>i</sub>) ≠ h(x<sub>i</sub>); faithfulness, continuity and density make the order total, and applying an increasing map f after g and h keeps each equality and inequality (our own). Invariance on the right can fail, and the full group of such homeomorphisms has no order invariant on both sides (our own). The converse, the dynamical realization, carries the work: one places the countable ordered group in order inside ℝ and extends left multiplication across the gaps.
+
+**Wikipedia:** [Linearly ordered group](https://en.wikipedia.org/wiki/Linearly_ordered_group). It says: “it is known that a countable group is left-orderable if and only if it acts on the real line by homeomorphisms.”
+
+**Sources:**
+
+- [Andrés Navas, On the dynamics of (left) orderable groups, Annales de l'Institut Fourier 60 (2010).](https://doi.org/10.5802/aif.2570)
+
 ### Finite support preserves wreath bi-orders
 
 **Remember:** Finite support gives the sequence a last place where two values differ.
@@ -63863,6 +64974,41 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Paper or page:** [The complexity of knapsack problems in wreath products](https://arxiv.org/abs/2002.08086v2). It says: “This holds only for the restricted wreath product; which is the wreath product construction we are dealing with.”
 
 **Sources:** none listed.
+
+### Piecewise linear maps give Thompson's group F a bi-order by its leftmost slope
+
+**Remember:** Look where a map first leaves the identity; if it starts steep, it is positive.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F60 (Ordered groups (group-theoretic aspects)), 20F65, 06F15. arXiv math.GR. Level 3: graduate.
+
+**Definition.** Thompson's group F is the group of piecewise linear homeomorphisms of the interval \[0, 1\] that fix 0 and 1, have finitely many breakpoints, all at dyadic rationals, and have slopes that are powers of 2.
+
+**Problem.** Thompson's group F is bi-orderable: it has a total order that is invariant under multiplication on the left and on the right.
+
+**How the definition helps.** Maps of an interval can be compared where they first leave the identity. Call f ≠ 1 positive when, at the smallest point x<sub>f</sub> where f stops being the identity, its slope just to the right of x<sub>f</sub> is greater than 1; a composite of two positive maps departs at the smaller of the two points with a slope above 1, and conjugating f by h moves x<sub>f</sub> to h(x<sub>f</sub>) without changing that slope, by the chain rule (our own). Every f ≠ 1 is positive or has a positive inverse, so the positive maps define a total order invariant on both sides. In the presentation of F by generators and relations this order is invisible; here the only work is the chain rule at one point.
+
+**Wikipedia:** [Thompson groups](https://en.wikipedia.org/wiki/Thompson_groups). It says: “F is totally ordered, has exponential growth, and does not contain a subgroup isomorphic to the free group of rank 2.”
+
+**Sources:** none listed.
+
+### Asking only for a finite-index free abelian subgroup lets ℤ<sup>n</sup> be quasi-isometrically rigid
+
+**Remember:** Quasi-isometry is blind to finite index, so the theorem must be too.
+
+*Rules out counterexamples.* MSC 20F65 (Geometric group theory), 20F69, 20F18. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A group is virtually ℤ<sup>n</sup> if it has a subgroup of finite index that is isomorphic to ℤ<sup>n</sup>. In general, virtually means up to a subgroup of finite index.
+
+**Problem.** Every finitely generated group quasi-isometric to ℤ<sup>n</sup> is virtually ℤ<sup>n</sup>. The infinite dihedral group is quasi-isometric to ℤ but is not abelian, so 'virtually' cannot be dropped.
+
+**How the definition helps.** Quasi-isometry cannot see finite-index subgroups, so a rigidity theorem must be about a class that is closed under passing to and from finite-index subgroups, and 'virtually ℤ<sup>n'</sup> is such a class (our own). The infinite dihedral group ℤ ⋊ ℤ/2 contains ℤ with index 2, so it is quasi-isometric to ℤ, yet it is not abelian. The work went into Gromov's polynomial growth theorem, which gives a nilpotent subgroup N of finite index, and into showing that N is virtually abelian. For this, the Bass–Guivarc'h formula gives Σ<sub>k</sub> k·rank(N<sub>k</sub>/N<sub>k+1</sub>) = n, and Pansu's theorem gives an asymptotic cone of dimension Σ<sub>k</sub> rank(N<sub>k</sub>/N<sub>k+1</sub>), which must also be n, so the ranks vanish for k ≥ 2 (our own).
+
+**Wikipedia:** [Gromov's theorem on groups of polynomial growth](https://en.wikipedia.org/wiki/Gromov%27s_theorem_on_groups_of_polynomial_growth). It says: “any group which is quasi-isometric to a finitely generated abelian group contains a free abelian group of finite index”
+
+**Sources:**
+
+- [M. Gromov, Groups of polynomial growth and expanding maps, Publ. Math. IHÉS 53 (1981) 53–73](https://doi.org/10.1007/BF02698687)
+- [P. Pansu, Croissance des boules et des géodésiques fermées dans les nilvariétés, Ergodic Theory and Dynamical Systems 3 (1983) 415–445](https://doi.org/10.1017/S0143385700002054)
 
 ### Defining ends through Cayley graphs makes them invariants of the group
 
@@ -63882,6 +65028,79 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [H. Freudenthal, Über die Enden diskreter Räume und Gruppen, Commentarii Mathematici Helvetici 17 (1944) 1–38](https://doi.org/10.1007/BF02566233)
 - [J. R. Stallings, On torsion-free groups with infinitely many ends, Annals of Mathematics 88 (1968) 312–334](https://doi.org/10.2307/1970577)
+
+### Defining real trees as 0-hyperbolic spaces makes limits of ever thinner hyperbolic spaces trees
+
+**Remember:** A four-point inequality survives limits, and δ<sub>i</sub> → 0 leaves δ = 0.
+
+*True by definition.* MSC 20F65 (Geometric group theory), 53C23, 20E08. arXiv math.GR, math.MG. Level 3: graduate.
+
+**Definition.** A real tree is a connected metric space that is 0-hyperbolic: for all points x, y, z, t, the Gromov product satisfies (x, y)<sub>t</sub> ≥ min{(x, z)<sub>t</sub>, (y, z)<sub>t</sub>}, where (x, y)<sub>t</sub> = ½(d(x, t) + d(y, t) − d(x, y)). This is equivalent to the definition as a geodesic space in which every triangle is a tripod.
+
+**Problem.** Every ultralimit of geodesic δ<sub>i</sub>-hyperbolic spaces with δ<sub>i</sub> → 0 is a real tree. In particular, every asymptotic cone of a geodesic hyperbolic space, such as the Cayley graph of a hyperbolic group, is a real tree.
+
+**How the definition helps.** The δ<sub>i</sub>-hyperbolic inequality involves only six distances among four points, so it passes to the ultralimit with constant lim δ<sub>i</sub> = 0, and an ultralimit of geodesic spaces is geodesic, hence connected (our own). For an asymptotic cone, scaling distances by 1/d<sub>i</sub> scales δ to δ/d<sub>i</sub> → 0 (our own). The work moves into the theorem that a connected 0-hyperbolic space is a real tree in the tripod sense.
+
+**Wikipedia:** [Real tree](https://en.wikipedia.org/wiki/Real_tree). It says: “Any ultralimit of a sequence (X<sub>i</sub>) of δ<sub>i</sub>-hyperbolic spaces with δ<sub>i</sub> → 0 is a real tree.”
+
+**Sources:**
+
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987), 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+
+### Dehn functions up to equivalence make a solvable word problem a quasi-isometry invariant
+
+**Remember:** A recursive area bound survives coarse rescaling, and so does the algorithm.
+
+*True by definition.* MSC 20F65 (Geometric group theory), 20F10. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The area of a word w that equals 1 in a finitely presented group is the least number of conjugates of relators and their inverses whose product is w in the free group. The Dehn function Dehn(n) is the largest area of such words of length at most n. Two functions f and g are equivalent if f(n) ≤ C·g(Cn + C) + Cn + C and g(n) ≤ C·f(Cn + C) + Cn + C for some constant C and all n.
+
+**Problem.** If two finitely presented groups are quasi-isometric and one of them has solvable word problem, then so does the other.
+
+**How the definition helps.** Equivalence keeps a recursive upper bound: if f is recursive, that is, computable by an algorithm, then so is C·f(Cn + C) + Cn + C (our own). A finitely presented group has solvable word problem exactly when its Dehn function has a recursive upper bound, and quasi-isometric finitely presented groups have equivalent Dehn functions, so the property passes across. The work went into these two theorems.
+
+**Wikipedia:** [Dehn function](https://en.wikipedia.org/wiki/Dehn_function). It says: “In particular, this implies that solvability of the word problem is a quasi-isometry invariant for finitely presented groups.”
+
+**Sources:**
+
+- [M. R. Bridson, The geometry of the word problem, in Invitations to Geometry and Topology, Oxford University Press (2002) 29–91](https://doi.org/10.1093/oso/9780198507727.003.0002)
+
+### Geometric actions make commensurable groups quasi-isometric
+
+**Remember:** Anything that acts nicely on your Cayley graph looks like you from far away.
+
+*True by definition.* MSC 20F65 (Geometric group theory), 51F30. arXiv math.GR, math.MG. Level 3: graduate.
+
+**Definition.** An action of a group on a metric space is geometric if it is by isometries, properly discontinuous and cocompact. Properly discontinuous means that each compact set meets only finitely many of its translates, and cocompact means that the quotient is compact. Two groups are abstractly commensurable if they have isomorphic subgroups of finite index.
+
+**Problem.** Abstractly commensurable finitely generated groups are quasi-isometric. A finitely generated group is also quasi-isometric to its quotient by any finite normal subgroup.
+
+**How the definition helps.** A subgroup H of finite index in G acts geometrically on a Cayley graph of G by left multiplication: only the identity fixes a vertex, and there are finitely many orbits of vertices (our own). The Švarc–Milnor lemma says that a group with a geometric action on a proper geodesic space is finitely generated and quasi-isometric to that space, so H is quasi-isometric to G; the work went into this lemma. Quasi-isometry is an equivalence relation, so the chain from G to its finite-index subgroup, to the isomorphic subgroup of G′, and to G′ gives the first claim. For a finite normal subgroup K, the group G acts geometrically on a Cayley graph of G/K, with every vertex stabilizer equal to K (our own).
+
+**Wikipedia:** [Commensurability (group theory)](https://en.wikipedia.org/wiki/Commensurability_%28group_theory%29), [Švarc–Milnor lemma](https://en.wikipedia.org/wiki/%C5%A0varc%E2%80%93Milnor_lemma). It says: “If two groups are (abstractly) commensurable, then they are quasi-isometric.”
+
+**Sources:**
+
+- [C. Druţu and M. Kapovich, Geometric Group Theory, AMS Colloquium Publications 63 (2018)](https://doi.org/10.1090/coll/063)
+
+### Gromov's flag condition on vertex links makes cube complexes aspherical
+
+**Remember:** Check the links for missing simplices, and the whole complex is a K(π,1).
+
+*True by definition.* MSC 20F65 (Geometric group theory), 57M07, 53C23. arXiv math.GR, math.GT. Level 3: graduate.
+
+**Definition.** A simplicial complex is a flag complex if every finite set of vertices that are pairwise joined by edges spans a simplex. A cube complex is built from unit Euclidean cubes glued along faces by isometries, and the link of a vertex is the complex formed by the corners of the cubes at that vertex. The cube complex is called nonpositively curved when every vertex link is a flag complex.
+
+**Problem.** A connected finite-dimensional cube complex whose vertex links are all flag complexes is aspherical: its universal cover is a CAT(0) space, and so is contractible.
+
+**How the definition helps.** Gromov's link condition says that the flag condition is exactly the local CAT(0) condition for the metric in which each cube is a unit Euclidean cube. The metric Cartan–Hadamard theorem then makes the universal cover CAT(0), and CAT(0) spaces are contractible. So a combinatorial test on links replaces a curvature estimate. The work went into Gromov's link condition and into the Cartan–Hadamard theorem.
+
+**Wikipedia:** [Clique complex](https://en.wikipedia.org/wiki/Clique_complex), [Cubical complex](https://en.wikipedia.org/wiki/Cubical_complex). It says: “forms a CAT(0) space if and only if the complex is simply connected and the link of every vertex forms a flag complex”
+
+**Sources:**
+
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer, 1987, 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+- [M. R. Bridson and A. Haefliger, Metric Spaces of Non-Positive Curvature, Grundlehren der mathematischen Wissenschaften 319, Springer, 1999](https://doi.org/10.1007/978-3-662-12494-9)
 
 ### Homogeneous quasimorphisms ignore conjugation
 
@@ -63917,6 +65136,216 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### Translation length shows Baumslag–Solitar groups BS(m,n) with \|m\| ≠ \|n\| are not CAT(0)
+
+**Remember:** Conjugate elements have equal translation lengths, so a<sup>m</sup> conjugate to a<sup>n</sup> with \|m\| ≠ \|n\| forces \|a\| = 0.
+
+*True by definition. Confidence: medium.* MSC 20F65 (Geometric group theory), 20F67. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The translation length of an isometry g of a metric space X is \|g\| = inf{d(x,gx) : x ∈ X}. The isometry is semisimple if some point attains this infimum. A semisimple isometry is elliptic if \|g\| = 0, so that it fixes a point, and hyperbolic if \|g\| &gt; 0.
+
+**Problem.** If m and n are nonzero integers with \|m\| ≠ \|n\|, then the Baumslag–Solitar group BS(m,n) = ⟨a, t \| t a<sup>m</sup> t<sup>-1</sup> = a<sup>n</sup>⟩ is not a subgroup of any group that acts properly and cocompactly by isometries on a CAT(0) space.
+
+**How the definition helps.** Conjugate isometries have the same translation length, straight from the definition, and a semisimple isometry g of a CAT(0) space has \|g<sup>k</sup>\| = \|k\|·\|g\|; so t a<sup>m</sup> t<sup>-1</sup> = a<sup>n</sup> gives \|m\|·\|a\| = \|n\|·\|a\| and hence \|a\| = 0 (our own). In a proper cocompact action every element is semisimple, so a fixes a point, and properness makes point stabilizers finite; but a has infinite order in BS(m,n) (our own). The work went into the theorem that the elements of such an action are semisimple and into the power formula, which uses the minimal set of g and its axes.
+
+**Wikipedia:** [CAT(0) group](https://en.wikipedia.org/wiki/CAT%280%29_group). It says: “is a nonempty, closed, convex, g-invariant subset of X, called the minimal set of g”
+
+**Sources:**
+
+- [M. R. Bridson and A. Haefliger, Metric Spaces of Non-Positive Curvature, Grundlehren der mathematischen Wissenschaften 319, Springer, 1999](https://doi.org/10.1007/978-3-662-12494-9)
+
+### Building the boundary from quasi-geodesic rays makes the Gromov boundary a quasi-isometry invariant
+
+**Remember:** A quasi-isometry moves rough rays to rough rays, so it moves the boundary too.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 51F30. arXiv math.GR, math.MG. Level 3: graduate.
+
+**Definition.** A quasi-geodesic ray in a metric space X is a map from \[0, ∞) into X that changes distances by at most a fixed factor and a fixed additive error. The Gromov boundary of a proper geodesic hyperbolic space X is the set of quasi-geodesic rays in X, where two rays are identified when each stays within a bounded distance of the other. Two boundary points are close when rays from a base point that represent them stay close for a long time.
+
+**Problem.** A quasi-isometry between proper geodesic hyperbolic spaces induces a homeomorphism between their Gromov boundaries. So the boundary ∂G of a hyperbolic group G is the same for every Cayley graph, and for every proper geodesic space on which G acts properly discontinuously and cocompactly by isometries.
+
+**How the definition helps.** A quasi-isometry sends quasi-geodesic rays to quasi-geodesic rays and keeps bounded distances bounded, so it induces a map of boundaries by definition, and a quasi-inverse gives the inverse map (our own). With geodesic rays alone this fails, because the image of a geodesic ray is only a quasi-geodesic ray (our own). The work goes into the Morse lemma: every quasi-geodesic ray stays near a geodesic ray, so this boundary agrees with the boundary built from geodesic rays or from the Gromov product. The same lemma makes the induced map continuous (our own).
+
+**Wikipedia:** [Hyperbolic metric space](https://en.wikipedia.org/wiki/Hyperbolic_metric_space), [Gromov boundary](https://en.wikipedia.org/wiki/Gromov_boundary), [Quasi-isometry](https://en.wikipedia.org/wiki/Quasi-isometry). It says: “A quasi-isometry between two hyperbolic spaces X, Y induces a homeomorphism between the boundaries.”
+
+**Sources:**
+
+- [É. Ghys and P. de la Harpe (eds.), Sur les groupes hyperboliques d'après Mikhael Gromov, Progress in Mathematics 83, Birkhäuser (1990)](https://doi.org/10.1007/978-1-4684-9167-8)
+- [M. Coornaert, T. Delzant and A. Papadopoulos, Géométrie et théorie des groupes, Lecture Notes in Mathematics 1441, Springer (1990)](https://doi.org/10.1007/BFb0084913)
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+
+### Cone types turn the geodesic words of a hyperbolic group into a finite automaton
+
+**Remember:** A geodesic only needs to remember its cone type, and there are finitely many.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F10, 68Q45. arXiv math.GR. Level 3: graduate.
+
+**Definition.** For an element g of a group with a finite generating set S, the cone type of g is the set of words w in the elements of S and their inverses with \|gw\| = \|g\| + (length of w). These are the words that continue a geodesic word for g to a longer geodesic word.
+
+**Problem.** In a hyperbolic group with any finite generating set, the geodesic words form a regular language. Cannon: the growth series, whose coefficient of t<sup>n</sup> is the number of elements of length n, is a rational function.
+
+**How the definition helps.** If \|gs\| = \|g\| + 1 for a generator s, the cone type of gs is the set of words w with sw in the cone type of g, so it depends only on the cone type of g and on s (our own). So, once there are finitely many cone types, they are the states of a finite automaton that accepts exactly the geodesic words (our own). A transfer matrix on these states counts words of each length, and a variant that keeps one geodesic for each element counts elements, so the growth series is rational (our own). The work goes into Cannon's theorem that a hyperbolic group has finitely many cone types, because the cone type of g is determined by word lengths in a ball of radius about 2δ around g (our own).
+
+**Wikipedia:** [James W. Cannon](https://en.wikipedia.org/wiki/James_W._Cannon). It says: “Now standard proofs of the fact that the set of geodesic words in a word-hyperbolic group is a regular language also use finiteness of the number of cone types.”
+
+**Sources:**
+
+- [J. W. Cannon, The combinatorial structure of cocompact discrete hyperbolic groups, Geometriae Dedicata 16 (1984) 123–148](https://doi.org/10.1007/BF00146825)
+- [D. B. A. Epstein, J. W. Cannon, D. F. Holt, S. V. F. Levy, M. S. Paterson and W. P. Thurston, Word Processing in Groups, Jones and Bartlett (1992)](https://doi.org/10.1201/9781439865699)
+
+### Defining the elementary subgroup as a boundary stabilizer makes centralizers in hyperbolic groups virtually cyclic
+
+**Remember:** What commutes with g must keep the two ends of g.
+
+*True by definition. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 3: graduate.
+
+**Definition.** In a hyperbolic group G, an element g of infinite order fixes exactly two points g<sup>+</sup> and g<sup>−</sup> of the Gromov boundary ∂G. Its elementary subgroup E(g) is the set of elements of G that send the set {g<sup>+</sup>, g<sup>−}</sup> to itself.
+
+**Problem.** In a hyperbolic group, the centralizer of every element of infinite order is virtually cyclic. In particular, a hyperbolic group has no subgroup isomorphic to ℤ².
+
+**How the definition helps.** If h commutes with g, then h sends the fixed points of g to the fixed points of hgh<sup>−1</sup> = g, so the centralizer lies in E(g) by definition (our own). The work goes into showing that E(g) is virtually cyclic: E(g) keeps a quasi-geodesic line from g<sup>−</sup> to g<sup>+</sup> within a bounded distance of itself, and it acts properly on a thin neighbourhood of that line, so ⟨g⟩ has finite index (our own). If ℤ² = ⟨g, h⟩ lay in G, the centralizer of g would contain ℤ², which is not virtually cyclic (our own).
+
+**Wikipedia:** [Hyperbolic group](https://en.wikipedia.org/wiki/Hyperbolic_group), [Ping-pong lemma](https://en.wikipedia.org/wiki/Ping-pong_lemma). It says: “any group which contains ℤ² as a subgroup is not hyperbolic.”
+
+**Sources:**
+
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+- [É. Ghys and P. de la Harpe (eds.), Sur les groupes hyperboliques d'après Mikhael Gromov, Progress in Mathematics 83, Birkhäuser (1990)](https://doi.org/10.1007/978-1-4684-9167-8)
+
+### Dehn presentations make the word problem of a hyperbolic group a shortening procedure
+
+**Remember:** If every trivial word holds over half a relator, cutting halves decides triviality.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F10, 20F06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A finite presentation whose set of relators is closed under cyclic shifts and inverses is a Dehn presentation if every nonempty freely reduced word that equals 1 in the group contains more than half of some relator as a subword. Dehn's algorithm replaces such a piece v of a relator vu by the shorter word u<sup>−1</sup> and freely reduces, until no such piece is left.
+
+**Problem.** A group is hyperbolic exactly when it has a Dehn presentation. In a Dehn presentation, a word w equals 1 exactly when Dehn's algorithm reduces it to the empty word, which takes at most \|w\| steps.
+
+**How the definition helps.** Each step shortens the word and keeps its value, and a nonempty freely reduced trivial word always allows another step by definition, so the algorithm is correct with no further proof (our own). Each step uses one relator, so a trivial word of length n is a product of at most n conjugates of relators, and this linear isoperimetric inequality makes the group hyperbolic (our own). The work goes into the other direction: take as relators all trivial words of length at most a constant times δ, and show that a word with no long relator piece is a local geodesic and therefore not trivial (our own).
+
+**Wikipedia:** [Small cancellation theory](https://en.wikipedia.org/wiki/Small_cancellation_theory), [James W. Cannon](https://en.wikipedia.org/wiki/James_W._Cannon), [Hyperbolic group](https://en.wikipedia.org/wiki/Hyperbolic_group). It says: “One of the equivalent characterizations of word-hyperbolic groups is as those admitting finite presentations where Dehn's algorithm solves the word problem.”
+
+**Sources:**
+
+- [J. W. Cannon, The combinatorial structure of cocompact discrete hyperbolic groups, Geometriae Dedicata 16 (1984) 123–148](https://doi.org/10.1007/BF00146825)
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+- [M. Dehn, Über unendliche diskontinuierliche Gruppen, Mathematische Annalen 71 (1911) 116–144](https://doi.org/10.1007/BF01456932)
+
+### Fixed points give CAT(0) groups finitely many conjugacy classes of finite subgroups
+
+**Remember:** Push the fixed point into the compact piece, and only finitely many elements are left to choose from.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A group G acts geometrically on a metric space X if it acts by isometries, properly (each point has a ball B around it with gB ∩ B ≠ ∅ for only finitely many g ∈ G) and cocompactly (some compact set K has G·K = X). A CAT(0) group is a group that acts geometrically on a CAT(0) space, a geodesic space whose triangles are no fatter than flat triangles with the same side lengths.
+
+**Problem.** A CAT(0) group has only finitely many conjugacy classes of finite subgroups. So the orders of its finite subgroups are bounded.
+
+**How the definition helps.** A geometric action makes X proper, hence complete, so a finite subgroup H fixes a point x by the Bruhat–Tits fixed point theorem. Cocompactness gives g with g<sup>-1</sup>x in the compact set K, so g<sup>-1</sup>Hg fixes a point of K (our own). Properness leaves only finitely many elements γ with γK ∩ K ≠ ∅, and a finite set has finitely many subsets (our own). The work went into the fixed point theorem, that is, into the uniqueness of circumcentres in complete CAT(0) spaces.
+
+**Wikipedia:** [CAT(0) group](https://en.wikipedia.org/wiki/CAT%280%29_group). It says: “There are finitely many conjugacy classes of finite subgroups in G.”
+
+**Sources:**
+
+- [M. R. Bridson and A. Haefliger, Metric Spaces of Non-Positive Curvature, Grundlehren der mathematischen Wissenschaften 319, Springer, 1999](https://doi.org/10.1007/978-3-662-12494-9)
+
+### North–south dynamics on the boundary make large powers of non-commuting elements generate a free group
+
+**Remember:** Attracting and repelling points are ready-made ping-pong tables.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20E05, 37B05. arXiv math.GR, math.DS. Level 3: graduate.
+
+**Definition.** A homeomorphism g of a compact space M has north–south dynamics if it has an attracting fixed point g<sup>∞</sup> and a repelling fixed point g<sup>−∞</sup> with the following property. For any neighbourhoods U\_+ of g<sup>∞</sup> and U\_− of g<sup>−∞</sup>, all large n satisfy g<sup>n</sup>(M − U\_−) ⊆ U\_+ and g<sup>−n</sup>(M − U\_+) ⊆ U\_−.
+
+**Problem.** In a torsion-free hyperbolic group, if g and h do not commute, then ⟨g<sup>n</sup>, h<sup>m⟩</sup> is free of rank two for all large n and m. The same argument, with more care about torsion, gives the Tits alternative for hyperbolic groups: every subgroup is virtually cyclic or contains a free group of rank two.
+
+**How the definition helps.** The inclusions in the definition are exactly the hypotheses of the ping-pong lemma, once g and h have four distinct fixed points on the boundary ∂G with disjoint neighbourhoods U\_± and V\_±. So every nontrivial reduced word in g<sup>n</sup> and h<sup>m</sup> moves a point out of the set it started in and is not the identity. The work goes into two facts: every element of infinite order in a hyperbolic group has north–south dynamics on ∂G, and non-commuting elements of a torsion-free hyperbolic group have no common fixed point, because their elementary subgroups are cyclic (our own).
+
+**Wikipedia:** [Ping-pong lemma](https://en.wikipedia.org/wiki/Ping-pong_lemma), [Tits alternative](https://en.wikipedia.org/wiki/Tits_alternative), [Hyperbolic group](https://en.wikipedia.org/wiki/Hyperbolic_group). It says: “the subgroup H = ⟨g<sup>n</sup>, h<sup>m⟩</sup> ≤ G is free of rank two.”
+
+**Sources:**
+
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+- [J. Tits, Free subgroups in linear groups, Journal of Algebra 20 (1972) 250–270](https://doi.org/10.1016/0021-8693(72)90058-0)
+
+### Quasiconvexity makes subgroups of hyperbolic groups finitely generated, undistorted and hyperbolic
+
+**Remember:** If geodesics between subgroup elements hug the subgroup, the subgroup inherits the geometry.
+
+*True by definition. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20E07, 20F65. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A subgroup H of a group G with a finite generating set is quasiconvex if there is a constant C such that every geodesic in the Cayley graph of G between two elements of H stays within distance C of H.
+
+**Problem.** A quasiconvex subgroup H of a hyperbolic group G is finitely generated and itself hyperbolic. It is also quasi-isometrically embedded: on H, each of the word metrics of H and of G is bounded by a linear function of the other.
+
+**How the definition helps.** The constant C turns a geodesic of G into a chain of short steps inside H: along a geodesic from 1 to an element h of H, choose an element of H within C of each vertex. Consecutive choices differ by elements of H of length at most 2C + 1, so these finitely many elements generate H, and the length of h in them is at most its length in G (our own). So the Cayley graph of H is quasi-isometrically embedded in a hyperbolic space, and the Morse lemma makes its geodesic triangles thin (our own). The Morse lemma also shows that in a hyperbolic group quasiconvexity does not depend on the generating set and is equivalent to being quasi-isometrically embedded (our own).
+
+**Wikipedia:** [Hyperbolic metric space](https://en.wikipedia.org/wiki/Hyperbolic_metric_space), [Glossary of Riemannian and metric geometry](https://en.wikipedia.org/wiki/Glossary_of_Riemannian_and_metric_geometry). It says: “A quasi-convex subspace of an hyperbolic space is hyperbolic.”
+
+**Sources:**
+
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+- [É. Ghys and P. de la Harpe (eds.), Sur les groupes hyperboliques d'après Mikhael Gromov, Progress in Mathematics 83, Birkhäuser (1990)](https://doi.org/10.1007/978-1-4684-9167-8)
+
+### Rips complexes make hyperbolic groups finitely presented and give torsion-free ones a finite classifying space
+
+**Remember:** Fill in every small set of group elements, and the group acts on a finite-type contractible complex.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 57M07. arXiv math.GR, math.GT. Level 3: graduate.
+
+**Definition.** For a group G with the word metric of a finite generating set and a number d &gt; 0, the Rips complex P<sub>d</sub>(G) is the simplicial complex whose simplices are the finite subsets of G of diameter at most d. The group G acts on it by left multiplication.
+
+**Problem.** Every hyperbolic group is finitely presented, and in fact of type F<sub>∞</sub>: it has a classifying space K(G,1) with finitely many cells in each dimension. A torsion-free hyperbolic group has a finite K(G,1), so it has finite cohomological dimension.
+
+**How the definition helps.** By construction, G acts on P<sub>d</sub>(G) with finitely many orbits of simplices and finite stabilizers, because balls in G are finite, and it acts freely when G is torsion-free (our own). So once P<sub>d</sub>(G) is contractible, its quotient by a torsion-free G is a finite K(G,1), and in general the action gives a finite presentation and type F<sub>∞</sub> (our own). The work goes into Rips's theorem that P<sub>d</sub>(G) is contractible when d ≥ 4δ + 2 for a Cayley graph with δ-thin triangles, proved by pushing the vertices of any finite subcomplex toward a base point (our own).
+
+**Wikipedia:** [Vietoris–Rips complex](https://en.wikipedia.org/wiki/Vietoris%E2%80%93Rips_complex), [Hyperbolic group](https://en.wikipedia.org/wiki/Hyperbolic_group). It says: “When G is hyperbolic, for δ large enough the associated Vietoris-Rips complex is contractible.”
+
+**Sources:**
+
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+- [É. Ghys and P. de la Harpe (eds.), Sur les groupes hyperboliques d'après Mikhael Gromov, Progress in Mathematics 83, Birkhäuser (1990)](https://doi.org/10.1007/978-1-4684-9167-8)
+
+### Stable translation length keeps Baumslag–Solitar groups with unequal exponents out of hyperbolic groups
+
+**Remember:** Conjugation keeps the speed, but b a<sup>m</sup> b<sup>−1</sup> = a<sup>n</sup> multiplies it by n/m, so the speed is zero.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 3: graduate.
+
+**Definition.** For an element g of a finitely generated group with a word metric, the stable translation length is τ(g) = lim<sub>n→∞</sub> \|g<sup>n\|</sup>/n, the average distance per step that the powers of g move away from the identity.
+
+**Problem.** No hyperbolic group contains a Baumslag–Solitar group BS(m,n) = ⟨a, b \| b a<sup>m</sup> b<sup>−1</sup> = a<sup>n⟩</sup> with m, n nonzero and \|m\| ≠ \|n\|.
+
+**How the definition helps.** The limit makes τ unchanged by conjugation, because \|h g<sup>k</sup> h<sup>−1</sup>\| differs from \|g<sup>k\|</sup> by at most 2\|h\|, and it gives τ(g<sup>k</sup>) = \|k\|τ(g); the plain word length \|g\| has neither property (our own). The relation b a<sup>m</sup> b<sup>−1</sup> = a<sup>n</sup> then gives \|m\|τ(a) = \|n\|τ(a), so τ(a) = 0 when \|m\| ≠ \|n\| (our own). The work goes into the theorem that every element of infinite order in a hyperbolic group has τ &gt; 0, because its powers lie along a quasi-geodesic; a has infinite order in BS(m,n), so the subgroup cannot exist (our own). The case \|m\| = \|n\| needs a separate argument, because BS(m, ±m) contains ℤ² (our own).
+
+**Wikipedia:** [Hyperbolic group](https://en.wikipedia.org/wiki/Hyperbolic_group), [Baumslag–Solitar group](https://en.wikipedia.org/wiki/Baumslag%E2%80%93Solitar_group). It says: “The Baumslag–Solitar groups B(m,n) and any group that contains a subgroup isomorphic to some B(m,n) fail to be hyperbolic”
+
+**Sources:**
+
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+- [S. M. Gersten and H. B. Short, Rational subgroups of biautomatic groups, Annals of Mathematics 134 (1991) 125–158](https://doi.org/10.2307/2944334)
+- [G. Baumslag and D. Solitar, Some two-generator one-relator non-Hopfian groups, Bulletin of the American Mathematical Society 68 (1962) 199–201](https://doi.org/10.1090/S0002-9904-1962-10745-9)
+
+### The fellow traveller definition makes hyperbolic groups automatic with all geodesic words
+
+**Remember:** Thin triangles make nearby geodesics travel together, which is all an automatic structure asks.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F10, 68Q45. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A regular language L of words in a finite generating set of a group, with at least one word for every element, has the fellow traveller property if there is a constant C as follows. For any two words u and v in L whose values are equal or differ by one generator, the prefixes of u and v of each length k are at most C apart in the Cayley graph. The group is automatic if it has such a language, which is then called an automatic structure.
+
+**Problem.** Every hyperbolic group is strongly geodesically automatic: for every finite generating set, the language of all geodesic words is an automatic structure. So its word problem is solvable in quadratic time.
+
+**How the definition helps.** Two geodesics in a δ-hyperbolic Cayley graph that start together and end at most one edge apart form, with that edge, a thin geodesic triangle, so they fellow travel with a constant that depends only on δ (our own). That is the condition in the definition; the usual definition, by finite automata that recognise multiplication by each generator, is equivalent to it by a general theorem. The rest of the work goes into regularity of the geodesic language, which follows from Cannon's finiteness of cone types (our own).
+
+**Wikipedia:** [Hyperbolic group](https://en.wikipedia.org/wiki/Hyperbolic_group), [Automatic group](https://en.wikipedia.org/wiki/Automatic_group). It says: “there is an automatic structure on the group, where the language accepted by the word acceptor is the set of all geodesic words.”
+
+**Sources:**
+
+- [D. B. A. Epstein, J. W. Cannon, D. F. Holt, S. V. F. Levy, M. S. Paterson and W. P. Thurston, Word Processing in Groups, Jones and Bartlett (1992)](https://doi.org/10.1201/9781439865699)
+- [J. W. Cannon, The combinatorial structure of cocompact discrete hyperbolic groups, Geometriae Dedicata 16 (1984) 123–148](https://doi.org/10.1007/BF00146825)
+
 ### Thin triangles survive quasi-isometry, so hyperbolic groups need no chosen generators
 
 **Remember:** Some δ always works; which δ depends on the generators.
@@ -63934,6 +65363,43 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8 (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+
+### Visual metrics make the boundary of a free group a Cantor set of infinite reduced words
+
+**Remember:** Close in the visual metric means a long common prefix.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20E05. arXiv math.GR. Level 3: graduate.
+
+**Definition.** For a tree T with base point x, the visual metric on the boundary ∂T puts two rays α and β from x at distance exp(−length(α ∩ β)), where α ∩ β is their common initial segment. For a free group F<sub>n</sub> with a free basis, the rays from the identity in the Cayley tree are the infinite reduced words in the basis.
+
+**Problem.** For n ≥ 2, the Gromov boundary of the free group F<sub>n</sub> is homeomorphic to the Cantor set.
+
+**How the definition helps.** With the visual metric, two infinite reduced words are close exactly when they share a long prefix, so the boundary is the space of infinite reduced words with the product topology (our own). That space is compact and totally disconnected, and it has no isolated points, because after any prefix the next letter has 2n − 1 ≥ 3 choices (our own). Brouwer's characterisation of the Cantor set does the remaining work, and the quasi-isometry invariance of the boundary makes the result independent of the basis (our own).
+
+**Wikipedia:** [Hyperbolic metric space](https://en.wikipedia.org/wiki/Hyperbolic_metric_space), [Gromov boundary](https://en.wikipedia.org/wiki/Gromov_boundary). It says: “When X = T is a simplicial regular tree the boundary is just the space of ends, which is a Cantor set.”
+
+**Sources:**
+
+- [É. Ghys and P. de la Harpe (eds.), Sur les groupes hyperboliques d'après Mikhael Gromov, Progress in Mathematics 83, Birkhäuser (1990)](https://doi.org/10.1007/978-1-4684-9167-8)
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+
+### Ball boundaries are spheres, so an isoperimetric inequality forces volume growth
+
+**Remember:** If every set has a large boundary, each ball must gain a large new shell.
+
+*True by definition.* MSC 20F69 (Asymptotic properties of groups), 51F30. arXiv math.GR, math.MG. Level 3: graduate.
+
+**Definition.** A graph satisfies a d-dimensional isoperimetric inequality if, for some constant C &gt; 0, every finite nonempty set D of vertices has a boundary with at least C·\|D\|<sup>(d−1)/d</sup> elements. The boundary of D is the set of vertices outside D that are joined to D by an edge. The isoperimetric dimension of the graph is the supremum of such d.
+
+**Problem.** In an infinite connected graph of bounded degree that satisfies a d-dimensional isoperimetric inequality, every ball has \|B(x, r)\| ≥ c·r<sup>d</sup>, with a constant c &gt; 0 that does not depend on x or r. The converse fails for general graphs, but a finitely generated group with polynomial growth of order d has a Cayley graph of isoperimetric dimension d (Coulhon–Saloff-Coste).
+
+**How the definition helps.** The boundary of the ball B(x, r) is exactly the sphere of radius r + 1, so the inequality for balls reads \|B(x, r+1)\| − \|B(x, r)\| ≥ C·\|B(x, r)\|<sup>(d−1)/d</sup> (our own). Summing this over r, the discrete form of integrating a differential inequality, gives \|B(x, r)\|<sup>1/d</sup> ≥ c<sub>1</sub>·r for a constant c<sub>1</sub> &gt; 0. The converse fails for the graph ℤ with a complete binary tree of height \|n\| attached at each n: it has exponential growth, but a segment of ℤ together with its trees has only two boundary vertices (our own). The work for groups went into the theorem of Coulhon and Saloff-Coste.
+
+**Wikipedia:** [Isoperimetric dimension](https://en.wikipedia.org/wiki/Isoperimetric_dimension). It says: “A simple integration over r (or sum in the case of graphs) shows that a d-dimensional isoperimetric inequality implies a d-dimensional volume growth”
+
+**Sources:**
+
+- [T. Coulhon and L. Saloff-Coste, Isopérimétrie pour les groupes et les variétés, Revista Matemática Iberoamericana 9 (1993) 293–314](https://doi.org/10.4171/RMI/138)
 
 ### Comparing growth functions up to rescaling makes group growth independent of generators
 
@@ -63971,6 +65437,42 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8 (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
 - [M. Dehn, Über unendliche diskontinuierliche Gruppen, Mathematische Annalen 71 (1911) 116–144](https://doi.org/10.1007/BF01456932)
+
+### Growth up to rescaling lets a manifold's volume growth pass to its fundamental group
+
+**Remember:** Count group elements by measuring balls in the universal cover.
+
+*True by definition.* MSC 20F69 (Asymptotic properties of groups), 53C20. arXiv math.GR, math.DG. Level 3: graduate.
+
+**Definition.** The growth function of a finitely generated group counts the elements of word length at most n. Two nondecreasing functions a and b are equivalent if a(n/C) ≤ b(n) ≤ a(Cn) for some constant C ≥ 1 and all n ≥ 1. The growth rate of the group is the equivalence class of its growth function, so it ignores any rescaling of the radius.
+
+**Problem.** Milnor (1968): the fundamental group of a closed Riemannian manifold with negative sectional curvature has exponential growth. That is, its growth function is at least a<sup>n</sup> for some a &gt; 1.
+
+**How the definition helps.** Exponential growth survives a rescaling of the radius, so it is enough to compare the group with the universal cover M̃ up to such a rescaling (our own). By the Švarc–Milnor lemma the orbit map from π<sub>1</sub>(M) to M̃ is a quasi-isometry, so a ball of radius r in M̃ is covered by the translates of one compact set under the group elements of word length at most Cr + C, and its volume is at most a constant times the growth function at Cr + C (our own). The manifold is compact, so its curvature is at most −k<sup>2</sup> &lt; 0, and comparison with hyperbolic space makes the volume of balls in M̃ grow exponentially in r (our own). The work went into the Švarc–Milnor lemma and the volume comparison theorem.
+
+**Wikipedia:** [Growth rate (group theory)](https://en.wikipedia.org/wiki/Growth_rate_%28group_theory%29), [Švarc–Milnor lemma](https://en.wikipedia.org/wiki/%C5%A0varc%E2%80%93Milnor_lemma). It says: “John Milnor proved this using the fact that the word metric on π<sub>1</sub>(M) is quasi-isometric to the universal cover of M.”
+
+**Sources:**
+
+- [J. Milnor, A note on curvature and fundamental group, Journal of Differential Geometry 2 (1968) 1–7](https://doi.org/10.4310/jdg/1214501132)
+
+### The covering definition makes asymptotic dimension drop to subgroups, so Thompson's group F has infinite asymptotic dimension
+
+**Remember:** Restrict the cover, and the overlap count can only go down.
+
+*True by definition.* MSC 20F69 (Asymptotic properties of groups), 51F30, 54F45. arXiv math.GR, math.MG. Level 3: graduate.
+
+**Definition.** A metric space has asymptotic dimension at most n if, for every R &gt; 0, it has a cover by sets of uniformly bounded diameter such that every ball of radius R meets at most n + 1 of them. The asymptotic dimension asdim of a finitely generated group is that of the group with a word metric.
+
+**Problem.** If H is a finitely generated subgroup of a finitely generated group G, then asdim H ≤ asdim G. So Thompson's group F has infinite asymptotic dimension, because it contains ℤ<sup>n</sup> for every n and asdim ℤ<sup>n</sup> = n.
+
+**How the definition helps.** A cover of G restricts to a cover of H, and the number of sets that meet a ball can only go down. A ball of radius R in H lies in a ball of radius CR in G, where C bounds the G-length of the generators of H, so it meets at most n + 1 sets of a cover of G chosen for the radius CR (our own). A set of bounded G-diameter meets H in a set of bounded H-diameter, because only finitely many elements of H have G-length below a given bound (our own). The work went into the lower bound asdim ℤ<sup>n</sup> ≥ n, which uses the covering dimension of ℝ<sup>n</sup> (our own).
+
+**Wikipedia:** [Asymptotic dimension](https://en.wikipedia.org/wiki/Asymptotic_dimension). It says: “For Thompson's group F we have asdim(F) = ∞ since F contains subgroups isomorphic to ℤ<sup>n</sup> for arbitrarily large n.”
+
+**Sources:**
+
+- [G. Bell and A. Dranishnikov, Asymptotic dimension, Topology and its Applications 155 (2008) 1265–1296](https://doi.org/10.1016/j.topol.2008.02.011)
 
 ### Defining Borel subgroups by complete quotients makes conjugacy short
 
@@ -64096,6 +65598,60 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [André Weil, Adeles and Algebraic Groups (1982)](https://doi.org/10.1007/978-1-4684-9156-2)
 
+### Congruence subgroups are kernels, so Minkowski's lemma gives linear groups torsion-free subgroups of finite index
+
+**Remember:** A finite subgroup that injects mod n cannot touch the kernel of reduction mod n.
+
+*True by definition.* MSC 20H05 (Unimodular groups, congruence subgroups (group-theoretic aspects)), 20G30, 20E26. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The principal congruence subgroup Γ(n) of SL<sub>m</sub>(ℤ) is the kernel of reduction modulo n, the map SL<sub>m</sub>(ℤ) → SL<sub>m</sub>(ℤ/nℤ). More generally, in a subgroup of GL<sub>m</sub>(A), for a finitely generated integral domain A, a congruence subgroup is the kernel of reduction modulo an ideal of A with finite quotient ring.
+
+**Problem.** Every finitely generated subgroup of GL<sub>m</sub>(K), for a field K of characteristic 0, has a torsion-free normal subgroup of finite index (Selberg's lemma). In SL<sub>m</sub>(ℤ), the congruence subgroup Γ(n) is such a subgroup for every n ≥ 3.
+
+**How the definition helps.** A congruence subgroup is the kernel of a map to a finite group, so it is normal of finite index by definition, and only torsion-freeness is left to prove. For SL<sub>m</sub>(ℤ) this is Minkowski's lemma: a matrix of finite order that is congruent to the identity modulo n ≥ 3 is the identity. For a general finitely generated group, the entries lie in a finitely generated domain A, and the work goes into showing that the kernel of reduction modulo a maximal ideal of A has only torsion of order a power of the residue characteristic p. The intersection of two such kernels for different primes p is then torsion-free (our own summary).
+
+**Wikipedia:** [Linear group](https://en.wikipedia.org/wiki/Linear_group), [Congruence subgroup](https://en.wikipedia.org/wiki/Congruence_subgroup). It says: “Selberg's lemma: any finitely generated linear group contains a torsion-free subgroup of finite index.”
+
+**Sources:**
+
+- [M. S. Raghunathan, Discrete Subgroups of Lie Groups (1972)](https://doi.org/10.1007/978-3-642-86426-1)
+
+### Requiring an invariant disk makes a discrete Möbius group act discontinuously, which the Picard group fails
+
+**Remember:** The disk supplies the hyperbolic metric that turns discreteness into discontinuity.
+
+*Rules out counterexamples.* MSC 20H10 (Fuchsian groups and their generalizations (group-theoretic aspects)), 30F35, 30F40. arXiv math.CV, math.GT. Level 3: graduate.
+
+**Definition.** A Fuchsian group is a discrete group Γ of Möbius maps, that is, a discrete subgroup of PSL(2, ℂ), that maps some open round disk Δ in the Riemann sphere onto itself. The unit disk and the upper half-plane are the usual choices.
+
+**Problem.** For a group of Möbius maps that preserves an open round disk Δ, being discrete is equivalent to acting properly discontinuously on Δ: each compact subset of Δ meets only finitely many of its translates. Without an invariant disk this fails: the Picard group PSL(2, ℤ\[i\]) is discrete, but it acts properly discontinuously on no nonempty open subset of the sphere.
+
+**How the definition helps.** The invariant disk Δ carries the hyperbolic metric, and Γ acts on it by isometries. For a group of isometries of a metric space whose closed balls are compact, discreteness is the same as proper discontinuity (our own), and this general theorem is where the work went. The Riemann sphere has no metric that all Möbius maps preserve, and the Picard group shows the gap: it has finite covolume in PSL(2, ℂ), so its limit set, where orbits accumulate, is the whole sphere, and no open subset is left for a properly discontinuous action (our own).
+
+**Wikipedia:** [Fuchsian group](https://en.wikipedia.org/wiki/Fuchsian_group). It says: “the so-called Picard group PSL(2, Z\[i\]) is discrete but does not preserve any disk in the Riemann sphere.”
+
+**Sources:**
+
+- [Alan F. Beardon, The Geometry of Discrete Groups (1983)](https://doi.org/10.1007/978-1-4612-1146-4)
+
+### Requiring isometries in Bieberbach's theorem excludes the Heisenberg group
+
+**Remember:** Isometries keep the rotation parts in a compact group; affine maps let the Heisenberg group in.
+
+*Rules out counterexamples.* MSC 20H15 (Other geometric groups, including crystallographic groups), 20F65. arXiv math.GR, math.MG. Level 3: graduate.
+
+**Definition.** A crystallographic group of ℝ<sup>n</sup>, also called a space group, is a discrete group of isometries of Euclidean space ℝ<sup>n</sup> with compact quotient. The definition asks for isometries, not for general affine maps.
+
+**Problem.** In every crystallographic group of ℝ<sup>n</sup>, the translations form a normal subgroup of finite index that is free abelian of rank n. This is Bieberbach's first theorem.
+
+**How the definition helps.** Isometries have their linear parts in the compact group O(n), and Bieberbach's proof needs this: it uses commutators to show that elements whose linear part is close enough to the identity are translations, and compactness then gives finite index (our own). For affine maps the theorem fails: the integer Heisenberg group acts on the real Heisenberg group, identified with ℝ<sup>3</sup>, by affine maps, discretely and with compact quotient, but it has no subgroup isomorphic to ℤ<sup>3</sup>. The work went into the commutator estimates of Bieberbach's proof.
+
+**Wikipedia:** [Space group](https://en.wikipedia.org/wiki/Space_group). It says: “It is essential in Bieberbach's theorems to assume that the group acts as isometries; the theorems do not generalize to discrete cocompact groups of affine transformations of Euclidean space.”
+
+**Sources:**
+
+- [L. Bieberbach, Über die Bewegungsgruppen der Euklidischen Räume, Mathematische Annalen 70 (1911), 297–336](https://doi.org/10.1007/BF01564500)
+
 ### Finitely generated linear groups are residually finite
 
 **Remember:** Finite matrix generators let finite quotients detect nonidentity elements.
@@ -64111,6 +65667,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Paper or page:** [Residual finiteness and discrete subgroups of Lie groups](https://arxiv.org/abs/2407.07680v2). It says: “Let $\\Gamma$ be a finitely generated subgroup of $\\operatorname{GL}<sub>N</sub>(\\mathbb{C})$ for some $N \\ge 1$. Then $\\Gamma$ is residually finite.”
 
 **Sources:** none listed.
+
+### Cellular chains of the universal cover make every group of type F<sub>n</sub> of type FP<sub>n</sub>
+
+**Remember:** Count the cells of a classifying space and you have the ranks of a free resolution.
+
+*True by definition.* MSC 20J05 (Homological methods in group theory), 57M07, 55P20. arXiv math.GR, math.AT. Level 3: graduate.
+
+**Definition.** A group G is of type F<sub>n</sub> if some classifying space K(G,1), a connected CW complex with fundamental group G and contractible universal cover, has finitely many cells of dimension at most n. It is of type FP<sub>n</sub> if the trivial ℤG-module ℤ has a projective resolution whose terms in degrees 0 to n are finitely generated.
+
+**Problem.** Every group of type F<sub>n</sub> is of type FP<sub>n</sub>. In particular every finitely presented group is of type FP<sub>2</sub>.
+
+**How the definition helps.** The cellular chain complex of the universal cover of a K(G,1) is a resolution of ℤ by free ℤG-modules with one basis element for each cell of the K(G,1): it is exact because the universal cover is contractible, and free because G permutes the cells of the cover freely (our own). So finitely many cells up to dimension n give finitely generated free modules up to degree n. The work goes into showing that a finitely presented group is of type F<sub>2</sub>: attach cells of dimension 3 and higher to the 2-complex of a finite presentation until its universal cover is contractible (our own). The converse fails, because Bestvina and Brady found groups of type FP<sub>2</sub> that are not finitely presented.
+
+**Wikipedia:** [Finiteness properties of groups](https://en.wikipedia.org/wiki/Finiteness_properties_of_groups). It says: “Either of the conditions F<sub>n</sub> or FH<sub>n</sub> imply FP<sub>n</sub> and FL<sub>n</sub> (over any commutative ring).”
+
+**Sources:**
+
+- [Kenneth S. Brown, Cohomology of Groups, Graduate Texts in Mathematics 87, Springer, 1982](https://doi.org/10.1007/978-1-4684-9327-6)
 
 ### Cohomological dimension at most one means every abelian-kernel extension splits
 
@@ -64130,6 +65704,42 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Richard G. Swan, Groups of cohomological dimension one, Journal of Algebra 12 (1969) 585–610](https://doi.org/10.1016/0021-8693(69)90030-1)
 - [John R. Stallings, On torsion-free groups with infinitely many ends, Annals of Mathematics 88 (1968) 312–334](https://doi.org/10.2307/1970577)
+
+### Defining a group's Euler characteristic by a finite free resolution makes it multiply by the index
+
+**Remember:** Restrict the resolution and every rank is multiplied by the index.
+
+*True by definition. Confidence: medium.* MSC 20J05 (Homological methods in group theory), 20J06, 57M10. arXiv math.GR, math.AT. Level 3: graduate.
+
+**Definition.** A group G is of type FL if the trivial ℤG-module ℤ has a finite resolution by finitely generated free modules F<sub>i</sub> ≅ (ℤG)<sup>r<sub>i</sub></sup>. Its Euler characteristic is the alternating sum of the ranks, χ(G) = Σ (−1)<sup>i</sup> r<sub>i</sub>.
+
+**Problem.** If G is of type FL and H is a subgroup of finite index k, then H is of type FL and χ(H) = k · χ(G). So a group of type FL with χ(G) ≠ 0 is not isomorphic to any of its proper subgroups of finite index.
+
+**How the definition helps.** As a ℤH-module, ℤG is free of rank k, so the same resolution is a finite free resolution over ℤH with ranks k · r<sub>i</sub> (our own). The work goes into showing that χ(G) does not depend on the resolution: tensoring with ℚ over ℤG shows that it is the alternating sum of the dimensions of the groups H<sub>i</sub>(G; ℚ) (our own). For a group with a finite K(G,1), this is the covering-space rule χ(M̃) = k · χ(M) seen through the cellular chains.
+
+**Wikipedia:** [Finiteness properties of groups](https://en.wikipedia.org/wiki/Finiteness_properties_of_groups), [Euler characteristic](https://en.wikipedia.org/wiki/Euler_characteristic). It says: “The same statement with projective modules replaced by free modules defines the classes FL<sub>n</sub> for n ≥ 1, FL<sub>∞</sub> and FL.”
+
+**Sources:**
+
+- [Kenneth S. Brown, Cohomology of Groups, Graduate Texts in Mathematics 87, Springer, 1982](https://doi.org/10.1007/978-1-4684-9327-6)
+
+### Defining cohomological dimension by resolution length bounds it on direct products
+
+**Remember:** Tensor two short resolutions and the lengths add.
+
+*True by definition.* MSC 20J05 (Homological methods in group theory), 20J06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The cohomological dimension cd(G) of a group G is the least length of a projective resolution of the trivial ℤG-module ℤ, or infinity if there is no finite one. Equivalently, it is the largest degree in which some cohomology group H<sup>k</sup>(G; M) is nonzero.
+
+**Problem.** For any two groups G and H, cd(G × H) ≤ cd(G) + cd(H). For example the product of two free groups of rank 2 has cohomological dimension 2, and ℤ<sup>n</sup> has cohomological dimension n.
+
+**How the definition helps.** If P is a projective resolution of length m over ℤG and Q one of length n over ℤH, then the tensor product P ⊗ Q over ℤ is a projective resolution of ℤ over ℤ\[G × H\] = ℤG ⊗ ℤH of length m + n (our own). Exactness is the Künneth theorem, since all the terms are free abelian groups (our own). The work goes into the equivalence with the definition by vanishing cohomology, which is the definition used for lower bounds; for ℤ<sup>n</sup> the lower bound comes from the n-torus, a closed aspherical n-manifold.
+
+**Wikipedia:** [Cohomological dimension](https://en.wikipedia.org/wiki/Cohomological_dimension). It says: “The group G has cohomological dimension less than or equal to n, denoted cd<sub>R</sub>(G) ≤ n, if the trivial RG-module R has a projective resolution of length n”
+
+**Sources:**
+
+- [Kenneth S. Brown, Cohomology of Groups, Graduate Texts in Mathematics 87, Springer, 1982](https://doi.org/10.1007/978-1-4684-9327-6)
 
 ### Defining H₂ as a derived functor makes Hopf's quotient independent of presentation
 
@@ -64167,6 +65777,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Roger C. Lyndon, Cohomology theory of groups with a single defining relation, Annals of Mathematics 52 (1950) 650–665](https://doi.org/10.2307/1969440)
+
+### Finitely generated resolutions make the low homology of a group of type FP<sub>n</sub> finitely generated
+
+**Remember:** Finitely many generators in the resolution leave finitely many generators in homology.
+
+*True by definition.* MSC 20J05 (Homological methods in group theory), 20J06. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A group G is of type FP<sub>n</sub> if the trivial ℤG-module ℤ has a projective resolution P whose terms P<sub>0</sub>, …, P<sub>n</sub> are finitely generated ℤG-modules.
+
+**Problem.** If G is of type FP<sub>n</sub>, then the homology groups H<sub>i</sub>(G; ℤ) and the cohomology groups H<sup>i</sup>(G; ℤ) are finitely generated abelian groups for 0 ≤ i ≤ n. So a group with H<sub>3</sub>(G; ℤ) not finitely generated is not of type FP<sub>3</sub>.
+
+**How the definition helps.** Compute with the resolution P: for i ≤ n the groups P<sub>i</sub> ⊗ ℤ and Hom(P<sub>i</sub>, ℤ) over ℤG are finitely generated abelian groups, and the homology and cohomology in degree i are quotients of subgroups of them (our own). No condition on P<sub>n+1</sub> is needed. The work goes into showing that a given group has such a resolution, or into computing its homology to show that it has none. Stallings's group, the kernel of the map F<sub>2</sub> × F<sub>2</sub> × F<sub>2</sub> → ℤ that sends each free generator to 1, is finitely presented but has H<sub>3</sub> not finitely generated, so it is not of type FP<sub>3</sub> (our own).
+
+**Wikipedia:** [Finiteness properties of groups](https://en.wikipedia.org/wiki/Finiteness_properties_of_groups). It says: “If a group is of type FP<sub>n</sub> then its cohomology groups H<sup>i</sup>(Γ) are finitely generated for 0 ≤ i ≤ n.”
+
+**Sources:**
+
+- [Kenneth S. Brown, Cohomology of Groups, Graduate Texts in Mathematics 87, Springer, 1982](https://doi.org/10.1007/978-1-4684-9327-6)
+- [J. Stallings, A finitely presented group whose 3-dimensional integral homology is not finitely generated, American Journal of Mathematics 85 (1963), 541 onward](https://doi.org/10.2307/2373106)
 
 ### A free group's augmentation ideal is free, so higher cohomology vanishes
 
@@ -64346,6 +65975,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Alexander Grothendieck, Sur quelques points d'algèbre homologique (I), Tôhoku Math. J. 9 (1957) 119–221](https://doi.org/10.2748/tmj/1178244839)
 - [Kenneth S. Brown, Cohomology of Groups, Graduate Texts in Mathematics 87, Springer (1982)](https://doi.org/10.1007/978-1-4684-9327-6)
+
+### Homogeneity makes every quasimorphism on an abelian group a homomorphism
+
+**Remember:** Scale the defect by n and it must vanish.
+
+*True by definition.* MSC 20J06 (Cohomology of groups), 20F65. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A quasimorphism on a group G is a function f: G → ℝ whose defect D = sup \|f(gh) − f(g) − f(h)\| is finite. It is homogeneous if f(g<sup>n</sup>) = n·f(g) for all g in G and all integers n.
+
+**Problem.** On an abelian group every homogeneous quasimorphism is a homomorphism. Hence every quasimorphism on an abelian group is a homomorphism plus a bounded function.
+
+**How the definition helps.** In an abelian group (gh)<sup>n</sup> = g<sup>n</sup> h<sup>n</sup>, so homogeneity gives n·\|f(gh) − f(g) − f(h)\| = \|f(g<sup>n</sup> h<sup>n</sup>) − f(g<sup>n</sup>) − f(h<sup>n</sup>)\|, which is at most the defect D for every n (our own). Letting n grow forces f(gh) = f(g) + f(h). The second statement follows because every quasimorphism f lies at bounded distance from a homogeneous one, the limit of f(g<sup>n</sup>)/n, and the work went into the existence of this limit.
+
+**Wikipedia:** [Quasimorphism](https://en.wikipedia.org/wiki/Quasimorphism). It says: “If G is abelian, then f is a group homomorphism.”
+
+**Sources:**
+
+- [R. Frigerio, Bounded Cohomology of Discrete Groups, Mathematical Surveys and Monographs 227, AMS, 2017](https://doi.org/10.1090/surv/227)
 
 ### Tate cohomology joins homology and cohomology so reciprocity is one isomorphism
 
@@ -64692,6 +66339,43 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [Dave Benson, Jon F. Carlson and Jeremy Rickard, Thick subcategories of the stable module category, Fund. Math. 153 (1997) 59–80](https://doi.org/10.4064/fm-153-1-59-80)
 - [Paul Balmer, The spectrum of prime ideals in tensor triangulated categories, J. Reine Angew. Math. 588 (2005) 149–168](https://doi.org/10.1515/crll.2005.2005.588.149)
 
+### Measuring rank by Euler characteristic makes Hanna Neumann's bound a count over vertices
+
+**Remember:** Each vertex of the product graph pays at most the product of what its two factors pay.
+
+*True by definition. Confidence: medium.* MSC 20E05 (Free nonabelian groups), 20E07, 05C25. arXiv math.GR. Level 4: research.
+
+**Definition.** The core graph Γ<sub>H</sub> of a nontrivial finitely generated subgroup H of a free group is its Stallings graph with the hanging trees removed, so every vertex has degree at least 2. The reduced rank of H is rank(H) − 1, and it equals minus the Euler characteristic of Γ<sub>H</sub>, which is the sum over the vertices v of (deg v − 2)/2.
+
+**Problem.** (Hanna Neumann, 1957) If H and K are nontrivial finitely generated subgroups of a free group, then rank(H ∩ K) − 1 ≤ 2(rank(H) − 1)(rank(K) − 1).
+
+**How the definition helps.** Reduced rank is a sum over vertices, so the bound can be checked one vertex at a time. In the product of Γ<sub>H</sub> and Γ<sub>K</sub>, a vertex (u, v) has degree at most min(deg u, deg v), and min(a, b) − 2 ≤ (a − 2)(b − 2) for integers a, b ≥ 2, so the sum of (deg − 2)/2 over the vertices of degree at least 2 is at most 2(rank(H) − 1)(rank(K) − 1) (our own). The core graph of H ∩ K is a part of this product, and its vertices are among these, which gives the bound (our own). The work moves into identifying that part of the product with H ∩ K; removing the factor 2 needed the 2011 proofs of Friedman and of Mineyev.
+
+**Wikipedia:** [Hanna Neumann conjecture](https://en.wikipedia.org/wiki/Hanna_Neumann_conjecture). It says: “As most other approaches to the Hanna Neumann conjecture, Tardos used the technique of Stallings subgroup graphs”
+
+**Sources:**
+
+- [H. Neumann, On the intersection of finitely generated free groups. Addendum, Publicationes Mathematicae Debrecen 5 (1957), 128](https://doi.org/10.5486/PMD.1957.5.1-2.14)
+- [J. R. Stallings, Topology of finite graphs, Inventiones Mathematicae 71 (1983), 551–565](https://doi.org/10.1007/BF02095993)
+
+### Uniform trees have uniform lattices by deck transformations
+
+**Remember:** A finite graph below gives a cocompact lattice above.
+
+*True by definition.* MSC 20E08 (Groups acting on trees), 22D05. arXiv math.GR. Level 4: research.
+
+**Definition.** A uniform tree is a locally finite tree that is the universal cover of a finite graph. A uniform lattice in the locally compact group Aut(X) of automorphisms of a tree X is a discrete subgroup with a finite quotient graph.
+
+**Problem.** For a locally finite tree X, the group Aut(X) contains a uniform lattice exactly when X is a uniform tree. Both conditions hold exactly when Aut(X) is unimodular, which means that its left Haar measure is also right invariant, and has finitely many orbits on X (Bass–Kulkarni).
+
+**How the definition helps.** If X is the universal cover of a finite graph Y, the deck group π<sub>1</sub>(Y) acts freely on X with quotient Y, so it is discrete with a finite quotient: a uniform lattice by definition (our own). Conversely, a uniform lattice has a free subgroup of finite index that acts freely, and X is the universal cover of the finite quotient graph of that subgroup (our own). A group with a lattice is unimodular, so that condition also follows. The work goes into the converse of Bass and Kulkarni, which builds a uniform lattice from a unimodular group with a finite quotient.
+
+**Wikipedia:** [Uniform tree](https://en.wikipedia.org/wiki/Uniform_tree), [Lattice (discrete subgroup)](https://en.wikipedia.org/wiki/Lattice_%28discrete_subgroup%29). It says: “a uniform tree is a locally finite tree which is the universal cover of a finite graph.”
+
+**Sources:**
+
+- [H. Bass and R. Kulkarni, Uniform tree lattices, Journal of the American Mathematical Society 3 (1990), 843–902](https://doi.org/10.1090/S0894-0347-1990-1065928-2)
+
 ### Strong completeness forces continuity
 
 **Remember:** Strong completeness makes every finite-index subgroup open.
@@ -64712,6 +66396,62 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [N. Nikolov and D. Segal, On finitely generated profinite groups, I, 2007](https://doi.org/10.4007/annals.2007.165.171)
 
+### Fully residually free groups inherit commutative transitivity from free groups
+
+**Remember:** To test a law on finitely many elements, map them faithfully into a free group.
+
+*Rules out counterexamples.* MSC 20E26 (Residual properties and generalizations; residually finite groups), 20E05, 20F65. arXiv math.GR. Level 4: research.
+
+**Definition.** A finitely generated group G is fully residually free if for every finite subset B of G there is a homomorphism from G to a free group that is injective on B. It is residually free if this holds for every subset B with two elements. The fully residually free groups are exactly the limit groups.
+
+**Problem.** Every fully residually free group is commutative-transitive: if b ≠ 1 commutes with a and with c, then a commutes with c. Residually free groups can fail this: in F<sub>2</sub> × ℤ the generator of ℤ commutes with two elements of F<sub>2</sub> that do not commute, so F<sub>2</sub> × ℤ is residually free but not fully residually free.
+
+**How the definition helps.** The word 'fully' is what the proof needs, because the law involves several elements at once. Take a homomorphism f to a free group that is injective on {1, b, aca<sup>-1</sup>c<sup>-1</sup>}; then f(b) ≠ 1 commutes with f(a) and f(c), and the centralizer of a nontrivial element of a free group is cyclic, so f(a) and f(c) commute and therefore a and c commute (our own). The same argument carries every universal sentence that holds in all free groups to G (our own). The work moves into the facts about free groups, and into the theorem that these groups are exactly the limit groups.
+
+**Wikipedia:** [Limit group](https://en.wikipedia.org/wiki/Limit_group). It says: “Limit groups are commutative-transitive and satisfy the CSA property”
+
+**Sources:**
+
+- [B. Baumslag, Residually free groups, Proceedings of the London Mathematical Society 17 (1967), 402–418](https://doi.org/10.1112/plms/s3-17.3.402)
+- [V. N. Remeslennikov, ∃-free groups, Siberian Mathematical Journal 30 (1989), 998–1001](https://doi.org/10.1007/bf00970922)
+
+### The fully residually free definition makes finitely generated subgroups of limit groups limit groups
+
+**Remember:** A map that separates points of a group still separates points of a subgroup.
+
+*True by definition.* MSC 20E26 (Residual properties and generalizations; residually finite groups), 20F65, 20E05. arXiv math.GR. Level 4: research.
+
+**Definition.** A limit group is a finitely generated group F<sub>n</sub>/N in which N is a limit of kernels N<sub>i</sub> of homomorphisms from F<sub>n</sub> onto a fixed free group; this means that each element of F<sub>n</sub> lies in N exactly when it lies in N<sub>i</sub> for all large i. Equivalently, it is a finitely generated group G that is fully residually free: for every finite subset B of G, some homomorphism from G to a free group is injective on B.
+
+**Problem.** Every finitely generated subgroup of a limit group is a limit group.
+
+**How the definition helps.** With the fully residually free definition the proof is a restriction: a homomorphism from G that is injective on a finite subset B of a subgroup H is still injective on B when restricted to H. With the definition by limits, one must choose generators of H, build new approximating maps and use that subgroups of free groups are free. The work moves into the equivalence of the two definitions, whose harder direction, from limits to fully residually free, is in the work of Sela and of Champetier and Guirardel.
+
+**Wikipedia:** [Limit group](https://en.wikipedia.org/wiki/Limit_group). It says: “Any finitely generated subgroup of a limit group is itself a limit group”
+
+**Sources:**
+
+- [C. Champetier and V. Guirardel, Limit groups as limits of free groups, Israel Journal of Mathematics 146 (2005), 1–75](https://doi.org/10.1007/BF02773526)
+- [Z. Sela, Diophantine geometry over groups I: Makanin–Razborov diagrams, Publications Mathématiques de l'IHÉS 93 (2001), 31–105](https://doi.org/10.1007/s10240-001-8188-y)
+
+### No cancellation in iterates makes train track lengths grow by powers of the transition matrix
+
+**Remember:** If nothing cancels, lengths of iterates are matrix powers.
+
+*True by definition.* MSC 20E36 (Automorphisms of infinite groups), 20F65, 37E25. arXiv math.GR, math.DS. Level 4: research.
+
+**Definition.** A train track map is a map f from a finite graph Γ to itself that sends vertices to vertices and edges to edge paths, such that for every edge e and every n ≥ 1 the path f<sup>n</sup>(e) has no backtracking (no subpath h h<sup>-1</sup>). Its transition matrix M has entry m<sub>ij</sub> equal to the number of times f(e<sub>j</sub>) crosses e<sub>i</sub>.
+
+**Problem.** For a train track map f with transition matrix M, the reduced edge path f<sup>n</sup>(e<sub>j</sub>) has exactly as many edges as the j-th column sum of M<sup>n</sup>. So when M is irreducible, these lengths grow like λ<sup>n</sup>, where λ is the Perron–Frobenius eigenvalue of M.
+
+**How the definition helps.** Because f<sup>n</sup>(e) has no backtracking, it is already reduced, and f<sup>n</sup>(e) = f<sup>n−1</sup>(f(e)) is the concatenation of the paths f<sup>n−1</sup> of the edges of f(e), so the edge counts multiply as matrices (our own). For a general topological representative, cancellation between consecutive images breaks this count (our own). The work moves into the Bestvina–Handel theorem that every irreducible outer automorphism of F<sub>k</sub> has a train track representative, which makes λ the growth rate of the automorphism.
+
+**Wikipedia:** [Train track map](https://en.wikipedia.org/wiki/Train_track_map). It says: “Train tracks are particularly useful since they allow to understand long-term growth (in terms of length) and cancellation behavior for large iterates of an automorphism”
+
+**Sources:**
+
+- [M. Bestvina and M. Handel, Train tracks and automorphisms of free groups, Annals of Mathematics 135 (1992), 1–51](https://doi.org/10.2307/2946562)
+
 ### Relators without powers give local indicability
 
 **Remember:** Forbid relators of the form uᵏ, and subgroups map onto ℤ.
@@ -64730,6 +66470,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [James Howie, On locally indicable groups (1982).](https://doi.org/10.1007/bf01214717)
 
+### Small cancellation condition C(4)–T(4) with single-letter pieces is Gromov's link condition
+
+**Remember:** No triangles in the links, and corners of at least a right angle, add up to 2π.
+
+*True by definition. Confidence: medium.* MSC 20F06 (Cancellation theory of groups; application of van Kampen diagrams), 20F67, 57M07. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** Take a presentation with cyclically reduced relators and close the relators under cyclic shifts and inverses. A piece is a word that starts two different relators. The condition C(4) says that no relator is a product of fewer than 4 pieces, and T(4) says that three relator cells never fit together around a vertex: for relators r<sub>1</sub>, r<sub>2</sub>, r<sub>3</sub> with no r<sub>i+1</sub> equal to the inverse of r<sub>i</sub>, one of the products r<sub>1r</sub><sub>2</sub>, r<sub>2r</sub><sub>3</sub>, r<sub>3r</sub><sub>1</sub> has no cancellation.
+
+**Problem.** Let a finite presentation satisfy C(4)–T(4), with every piece of length one, every relator of length at least 4, and no relator a proper power or a cyclic shift of another relator or of its inverse. Then the universal cover of its presentation complex (one vertex, a loop for each generator and a polygon for each relator), with each polygon regular and Euclidean, is a CAT(0) space: its triangles are no fatter than Euclidean ones.
+
+**How the definition helps.** The conditions translate into Gromov's link condition: in the link of the vertex, the graph whose edges are the corners of the polygons, every cycle must have total angle at least 2π. A cycle of 1 or 2 edges would need a relator that is not reduced, a piece of length two or a repeated relator; a cycle of 3 edges is exactly what T(4) forbids; and every corner of a regular polygon with at least 4 sides has angle at least π/2, so every cycle has angle at least 2π (our own). The work moves into Gromov's link condition and the Cartan–Hadamard theorem, which turn this local check into the global CAT(0) property. When every relator has length 4 the cells are squares, which is the case the page states.
+
+**Wikipedia:** [Small cancellation theory](https://en.wikipedia.org/wiki/Small_cancellation_theory). It says: “for such a presentation the universal cover of the presentation complex is a CAT(0) square complex.”
+
+**Sources:**
+
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8 (1987).](https://doi.org/10.1007/978-1-4613-9586-7_3)
+
 ### Polyhedral descriptions of rational sets give rational growth in virtually abelian groups
 
 **Remember:** Turn regular words into lattice points before counting by word length.
@@ -64747,6 +66505,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Laura Ciobanu, Alex Evetts, Rational sets in virtually abelian groups: languages and growth, arXiv:2205.05621v2 (2023)](https://arxiv.org/abs/2205.05621v2)
+
+### Treating the word problem as a language lets Muller and Schupp characterize virtually free groups
+
+**Remember:** One stack can check identities exactly in groups that are free up to finite index.
+
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 68Q45, 20E08. arXiv math.GR, cs.FL. Level 4: research.
+
+**Definition.** The word problem of a group G with finite generating set X is the formal language W(G, X) of words in X and X<sup>-1</sup> that equal the identity. A language is context-free when a pushdown automaton (a finite automaton with one stack) recognizes it.
+
+**Problem.** Muller–Schupp theorem: a finitely generated group has context-free word problem if and only if it has a free subgroup of finite index. The property does not depend on the finite generating set.
+
+**How the definition helps.** The statement compares a group-theoretic class with a class of languages, so it needs the word problem as a language before it can be written. For a free group a stack does the free cancellation, and a finite-index free subgroup adds only finite bookkeeping (our own). The work moves into the converse: the grammar gives a bound on triangulations of loops in the Cayley graph, then Stallings' theorem on ends and Dunwoody's accessibility give a splitting into finite groups.
+
+**Wikipedia:** [Muller–Schupp theorem](https://en.wikipedia.org/wiki/Muller%E2%80%93Schupp_theorem). It says: “states that a finitely generated group G has context-free word problem if and only if G is virtually free.”
+
+**Sources:**
+
+- [David E. Muller and Paul E. Schupp, Groups, the theory of ends, and context-free languages, Journal of Computer and System Sciences 26 (1983).](https://doi.org/10.1016/0022-0000(83)90003-X)
 
 ### Measuring nilpotence against the whole brace makes nilpotent ideals closed under sums
 
@@ -64784,6 +66560,348 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Isabel Martin-Lyons, Paul J. Truman, Skew bracoids, arXiv:2305.15848v1 (2023)](https://arxiv.org/abs/2305.15848v1)
 
+### A Garside element makes every element of a Garside group a fraction with a power of Δ below
+
+**Remember:** The inverse of each generator is an element of M over Δ, and Δ can be pushed to the left.
+
+*True by definition. Confidence: medium.* MSC 20F36 (Braid groups; Artin groups), 20F10, 20M05. arXiv math.GR. Level 4: research.
+
+**Definition.** A Garside monoid M is a finitely generated cancellative monoid in which the factorizations of each element into generators have bounded length, left and right divisibility are lattice orders, and there is a Garside element Δ: the left divisors and the right divisors of Δ form the same set, and this set generates M. A Garside group is the group of fractions of a Garside monoid; braid groups and Artin groups of spherical type are examples.
+
+**Problem.** In a Garside group with Garside element Δ, every element can be written as Δ<sup>-k</sup>x with k ≥ 0 and x in the monoid M. So the word problem of the group reduces to the word problem of M, which the greedy normal form solves.
+
+**How the definition helps.** Each divisor a of Δ, with Δ = ab, has a<sup>-1</sup> = bΔ<sup>-1</sup>, and the divisors generate M, so every element of the group is a product of elements of M and copies of Δ<sup>-1</sup> (our own). If Δ = de then e is also a left divisor, Δ = ef, and so dΔ = Δf; hence conjugation by Δ permutes the finite set of divisors and maps M onto M, and one can move every Δ<sup>-1</sup> to the left (our own). The work went into proving that given monoids are Garside monoids (Garside for braids, then Brieskorn–Saito and Deligne for Artin groups of spherical type) and into the normal form.
+
+**Wikipedia:** [Garside element](https://en.wikipedia.org/wiki/Garside_element), [Artin–Tits group](https://en.wikipedia.org/wiki/Artin%E2%80%93Tits_group). It says: “A Garside group is biautomatic and hence has solvable word problem and conjugacy problem.”
+
+**Sources:**
+
+- [P. Dehornoy and L. Paris, Gaussian groups and Garside groups, two generalisations of Artin groups, Proceedings of the London Mathematical Society (3) 79 (1999), 569–604](https://doi.org/10.1112/S0024611599012071)
+- [F. A. Garside, The braid group and other groups, Quarterly Journal of Mathematics 20 (1969), 235–254](https://doi.org/10.1093/qmath/20.1.235)
+
+### Equal left and right divisors make a power of the Garside element central
+
+**Remember:** Conjugating by Δ shuffles a finite set of generators, so some power of Δ shuffles nothing.
+
+*True by definition. Confidence: medium.* MSC 20F36 (Braid groups; Artin groups), 20M05. arXiv math.GR. Level 4: research.
+
+**Definition.** An element Δ of a monoid M is a Garside element if its left divisors and its right divisors form the same set and this set generates M. A Garside monoid is a finitely generated cancellative monoid with a Garside element in which factorizations have bounded length and left and right divisibility are lattice orders; its group of fractions is a Garside group.
+
+**Problem.** In every Garside group, some positive power of the Garside element Δ is central. In the braid group on n strands, where Δ is the half twist, Δ<sup>2</sup> is central.
+
+**How the definition helps.** If Δ = de then e is also a left divisor, Δ = ef, and so Δ<sup>-1</sup>dΔ = f is again a divisor; conjugation by Δ is therefore an injective map from the finite set of divisors of Δ to itself, that is, a permutation (our own). If this permutation has order r, then conjugation by Δ<sup>r</sup> fixes a generating set, so Δ<sup>r</sup> is central (our own). For braids, conjugation by the half twist exchanges the generators σ<sub>i</sub> and σ<sub>n−i</sub>, so r is 1 or 2 (our own). The work went into proving that a given monoid, such as the monoid of positive braids, is a Garside monoid with this Δ.
+
+**Wikipedia:** [Garside element](https://en.wikipedia.org/wiki/Garside_element). It says: “Examples of such groups include braid groups and, more generally, Artin groups of finite Coxeter type.”
+
+**Sources:**
+
+- [F. A. Garside, The braid group and other groups, Quarterly Journal of Mathematics 20 (1969), 235–254](https://doi.org/10.1093/qmath/20.1.235)
+- [P. Dehornoy and L. Paris, Gaussian groups and Garside groups, two generalisations of Artin groups, Proceedings of the London Mathematical Society (3) 79 (1999), 569–604](https://doi.org/10.1112/S0024611599012071)
+
+### The free restricted Burnside group turns bounded orders into the finiteness of one group
+
+**Remember:** Divide out everything finite quotients cannot see, and one group bounds all the finite ones.
+
+*True by definition.* MSC 20F50 (Periodic groups; locally finite groups), 20F05. arXiv math.GR. Level 4: research.
+
+**Definition.** The free Burnside group B(m, n) is the largest group with m generators and exponent n, which means that x<sup>n</sup> = 1 for every element x. The free restricted Burnside group B<sub>0</sub>(m, n) is the quotient of B(m, n) by the intersection of all its normal subgroups of finite index.
+
+**Problem.** Every finite group with m generators and exponent n is a quotient of B<sub>0</sub>(m, n), so the orders of these groups are bounded exactly when B<sub>0</sub>(m, n) is finite. Zelmanov proved that B<sub>0</sub>(m, n) is finite for all m and n, which solves the restricted Burnside problem.
+
+**How the definition helps.** Each finite group with m generators and exponent n is B(m, n)/N with N of finite index, and N contains the intersection, so the group is a quotient of B<sub>0</sub>(m, n). So a bound on infinitely many groups becomes the finiteness of one group. The work moves into Zelmanov's proof, through Lie algebras, that B<sub>0</sub>(m, n) is finite for prime-power n, and into the Hall–Higman reduction of general n to prime powers, which also uses the classification of finite simple groups (our own).
+
+**Wikipedia:** [Burnside problem](https://en.wikipedia.org/wiki/Burnside_problem). It says: “Every finite group of exponent n with m generators is isomorphic to B(m,n)/N where N is a normal subgroup of B(m,n) with finite index.”
+
+**Sources:**
+
+- [E. I. Zel'manov, Solution of the restricted Burnside problem for groups of odd exponent, Mathematics of the USSR-Izvestiya 36 (1991).](https://doi.org/10.1070/im1991v036n01abeh001946)
+
+### Defining convergence groups by proper actions on triples makes 'convergence groups on the circle are Fuchsian' statable
+
+**Remember:** Fuchsian is a topological property once you look at triples.
+
+*Makes the theorem clean to state or prove.* MSC 20F65 (Geometric group theory), 30F35, 37E10. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** A group Γ acting by homeomorphisms on a compact metrizable space M is a convergence group if every sequence of distinct elements has a subsequence that converges, uniformly on compact sets away from one point a, to a constant map with value b. Equivalently, Γ acts properly discontinuously on the space Θ(M) of triples of distinct points of M.
+
+**Problem.** A group of homeomorphisms of the circle is a convergence group exactly when a homeomorphism of the circle conjugates it to a discrete group of isometries of the hyperbolic plane, acting on the boundary circle (Tukia, Gabai, Casson–Jungreis).
+
+**How the definition helps.** The condition uses only the topology of M, so it is unchanged by conjugation by a homeomorphism, and the theorem says that it captures the discrete groups of isometries exactly (our own). One direction is by definition: the isometry group of the hyperbolic plane acts simply transitively on triples of distinct boundary points, so a subgroup acts properly discontinuously on triples exactly when it is discrete (our own). The work goes into the converse, which Tukia proved in most cases and Gabai and, independently, Casson and Jungreis completed.
+
+**Wikipedia:** [Convergence group](https://en.wikipedia.org/wiki/Convergence_group). It says: “Then this action is a discrete convergence action if and only if the induced action of Γ on Θ(M) is properly discontinuous.”
+
+**Sources:**
+
+- [F. W. Gehring and G. J. Martin, Discrete quasiconformal groups I, Proceedings of the London Mathematical Society 55 (1987), 331–358](https://doi.org/10.1093/plms/s3-55_2.331)
+- [D. Gabai, Convergence groups are Fuchsian groups, Annals of Mathematics 136 (1992), 447 onward](https://doi.org/10.2307/2946597)
+- [A. Casson and D. Jungreis, Convergence groups and Seifert fibered 3-manifolds, Inventiones Mathematicae 118 (1994), 441–456](https://doi.org/10.1007/BF01231540)
+
+### Dual cube complexes make every action on walls an action on a CAT(0) cube complex
+
+**Remember:** A vertex is a consistent vote on every wall, so whatever moves the walls moves the votes.
+
+*True by definition. Confidence: medium.* MSC 20F65 (Geometric group theory), 20F67, 57M07. arXiv math.GR. Level 4: research.
+
+**Definition.** A wallspace is a set Y with a family of walls, each a partition of Y into two halfspaces, such that only finitely many walls separate any two points. A vertex of its dual cube complex is a choice of one halfspace from every wall such that any two chosen halfspaces intersect and the choice differs on only finitely many walls from the halfspaces that contain some point of Y. Two vertices span an edge when they differ on exactly one wall, and a cube is added wherever its edges are present.
+
+**Problem.** If a group acts on a wallspace and maps walls to walls, then it acts by automorphisms on the dual cube complex, which is a CAT(0) cube complex whose hyperplanes correspond to the walls. The edge-path distance between the vertices of two points of Y is the number of walls that separate them.
+
+**How the definition helps.** The vertices are defined from the walls alone, so a map that permutes the walls permutes the vertices, edges and cubes, and each edge of a path changes the choice on one wall (our own). Sageev's theorem uses this construction: for a finitely generated group with a codimension-one subgroup, the translates of a suitable subset of the group, with their complements, are the walls, and the action on the dual complex has no global fixed point. The work went into showing that the dual complex is simply connected with flag vertex links, which is the combinatorial form of CAT(0), and that one can change the separating walls one at a time.
+
+**Wikipedia:** [Cubical complex](https://en.wikipedia.org/wiki/Cubical_complex). It says: “The Sageev construction can be understood as a higher-dimensional generalization of Bass-Serre theory, where the trees are replaced by CAT(0) cube complexes.”
+
+**Sources:**
+
+- [M. Sageev, Ends of group pairs and non-positively curved cube complexes, Proceedings of the London Mathematical Society (3) 71 (1995), 585–617](https://doi.org/10.1112/plms/s3-71.3.585)
+- [I. Chatterji and G. Niblo, From wall spaces to CAT(0) cube complexes, International Journal of Algebra and Computation 15 (2005), 875–885](https://doi.org/10.1142/S0218196705002669)
+
+### Equivalence of Dehn functions makes the isoperimetric spectrum a set of numbers
+
+**Remember:** Coarse enough to ignore presentations, fine enough to keep the exponent.
+
+*Makes the theorem clean to state or prove.* MSC 20F65 (Geometric group theory), 20F69. arXiv math.GR. Level 4: research.
+
+**Definition.** The Dehn function of a finitely presented group gives, for each n, the largest number of relators needed to show that a word of length at most n equals 1. Two functions f and g are equivalent, written f ≈ g, if f(n) ≤ C·g(Cn + C) + Cn + C and g(n) ≤ C·f(Cn + C) + Cn + C for some constant C and all n. The isoperimetric spectrum is the set of real α ≥ 1 such that some finitely presented group has Dehn function ≈ n<sup>α</sup>.
+
+**Problem.** The closure of the isoperimetric spectrum is {1} ∪ \[2, ∞). No finitely presented group has Dehn function equivalent to n<sup>α</sup> with 1 &lt; α &lt; 2 (Gromov, Olshanskii, Bowditch), and the exponents that occur are dense in \[2, ∞) (Brady–Bridson).
+
+**How the definition helps.** The Dehn function itself changes with the presentation, but its equivalence class belongs to the group, and for α, β ≥ 1 the relation n<sup>α</sup> ≈ n<sup>β</sup> holds only when α = β, so the exponent of a group is a well-defined number (our own). The work went into the gap theorem, that a subquadratic isoperimetric inequality forces hyperbolicity and hence a linear one. The rest went into Brady and Bridson's groups with Dehn functions n<sup>2 log<sub>2</sub>(2p/q)</sup> for integers p ≥ q ≥ 1 (our own).
+
+**Wikipedia:** [Dehn function](https://en.wikipedia.org/wiki/Dehn_function). It says: “Thus there are no finitely presented groups with Dehn functions equivalent to n<sup>d</sup> with d ∈ (1,2).”
+
+**Sources:**
+
+- [B. H. Bowditch, A short proof that a subquadratic isoperimetric inequality implies a linear one, Michigan Mathematical Journal 42 (1995) 103–107](https://doi.org/10.1307/mmj/1029005156)
+- [N. Brady and M. R. Bridson, There is only one gap in the isoperimetric spectrum, Geometric and Functional Analysis 10 (2000) 1053–1070](https://doi.org/10.1007/PL00001646)
+- [A. Yu. Olshanskii, Hyperbolicity of groups with subquadratic isoperimetric inequality, International Journal of Algebra and Computation 1 (1991) 281–289](https://doi.org/10.1142/S0218196791000183)
+
+### Haglund–Wise's hyperplane conditions make special cube complexes map locally isometrically to Salvetti complexes
+
+**Remember:** Label each edge by its hyperplane; the four bans are what make the labelling a local isometry.
+
+*True by definition. Confidence: medium.* MSC 20F65 (Geometric group theory), 20F36, 57M07. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** A hyperplane of a nonpositively curved cube complex is a class of edges under the relation generated by being opposite sides of a square; two hyperplanes cross if some square has an edge from each, and osculate if an edge from each share a vertex but span no square. The complex is special (Haglund and Wise) if every hyperplane is two-sided (its edges can be oriented consistently across squares), no hyperplane crosses itself, no hyperplane osculates itself along two edges that both point into or both point out of the shared vertex, and no two hyperplanes both cross and osculate.
+
+**Problem.** If X is a compact connected special cube complex, then labelling each edge by its hyperplane gives a local isometry from X to the Salvetti complex of a right-angled Artin group, which has one generator for each hyperplane and one commuting relation for each pair of hyperplanes that cross. So π<sub>1</sub>(X) is a subgroup of a finitely generated right-angled Artin group, and hence is linear over ℤ and residually finite.
+
+**How the definition helps.** The four conditions are exactly what the labelling needs: two-sidedness orients the labels, the bans on self-crossing and on self-osculation make the map on each vertex link injective, and the ban on crossing and osculating at once makes the image of each link a full subcomplex (our own summary of Haglund and Wise). A map of nonpositively curved cube complexes with these two link properties is a local isometry. A local isometry is injective on fundamental groups, because it lifts to an embedding of the CAT(0) universal covers with convex image. The work went into this injectivity theorem and, in applications such as Agol's theorem, into the proof that a given cube complex has a finite cover that is special.
+
+**Wikipedia:** [Virtually Haken conjecture](https://en.wikipedia.org/wiki/Virtually_Haken_conjecture), [Cubical complex](https://en.wikipedia.org/wiki/Cubical_complex). It says: “Agol's theorem that cubulated hyperbolic groups are virtually special has settled the hyperbolic virtually Haken conjecture”
+
+**Sources:**
+
+- [F. Haglund and D. T. Wise, Special cube complexes, Geometric and Functional Analysis 17 (2008), 1551–1620](https://doi.org/10.1007/s00039-007-0629-4)
+- [I. Agol, The virtual Haken conjecture, Documenta Mathematica 18 (2013), 1045–1087](https://doi.org/10.4171/dm/421)
+
+### The spine of outer space bounds the virtual cohomological dimension of Out(F<sub>n</sub>) by 2n − 3
+
+**Remember:** A free action on a contractible complex of dimension d bounds cohomological dimension by d.
+
+*True by definition.* MSC 20F65 (Geometric group theory), 20F28, 20J05. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** A point of outer space X<sub>n</sub> is a finite connected graph with all vertices of degree at least 3 and positive edge lengths of sum 1, together with a marking, which is a homotopy equivalence from the graph with one vertex and n loops; Out(F<sub>n</sub>) acts by changing the marking. The spine K<sub>n</sub> is the simplicial complex whose vertices are the marked graphs without lengths and whose simplices are the chains of marked graphs in which each is obtained from the one before by collapsing a forest.
+
+**Problem.** For n ≥ 2, every torsion-free subgroup of finite index in Out(F<sub>n</sub>) has cohomological dimension at most 2n − 3, so the virtual cohomological dimension of Out(F<sub>n</sub>) is at most 2n − 3. Culler and Vogtmann showed that equality holds.
+
+**How the definition helps.** The spine turns the bound into a count of dimension: a graph of rank n with all degrees 3 has 2n − 2 vertices, a maximal forest in it has 2n − 3 edges, so the longest chains have 2n − 2 members and K<sub>n</sub> has dimension 2n − 3 (our own). The stabilizer of each point is a finite group of graph symmetries, so a torsion-free subgroup Γ of finite index acts freely on K<sub>n</sub>, and K<sub>n</sub>/Γ is a classifying space for Γ of dimension 2n − 3. The work moves into Culler and Vogtmann's proof that outer space is contractible and deformation retracts onto the spine.
+
+**Wikipedia:** [Outer space (mathematics)](https://en.wikipedia.org/wiki/Outer_space_%28mathematics%29), [Out(Fn)](https://en.wikipedia.org/wiki/Out%28Fn%29). It says: “The spine K<sub>n</sub> has dimension 2n − 3, is Out(F<sub>n</sub>)-invariant and has compact quotient under the action of Out(F<sub>n</sub>).”
+
+**Sources:**
+
+- [M. Culler and K. Vogtmann, Moduli of graphs and automorphisms of free groups, Inventiones Mathematicae 84 (1986), 91–119](https://doi.org/10.1007/BF01388734)
+
+### Translation length functions let outer space be compactified inside a projective space
+
+**Remember:** Record every loop length and outer space becomes a subset of one big projective space.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F65 (Geometric group theory), 20E08, 20F28. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** For an action of F<sub>n</sub> by isometries on a real tree T, the translation length of g is ℓ<sub>T</sub>(g) = inf d(x, gx), the infimum over the points x of T. It depends only on the conjugacy class of g, so T gives a function ℓ<sub>T</sub> on the set C of nontrivial conjugacy classes. A point of outer space, seen as a free action of F<sub>n</sub> on a metric tree, thus gives a point of the projective space of ℝ<sup>C</sup>: the nonzero functions on C up to positive scalars.
+
+**Problem.** The map T ↦ ℓ<sub>T</sub> embeds outer space X<sub>n</sub> in the projective space of ℝ<sup>C</sup>, and the closure of the image is compact. The points of the closure are the projective classes of the minimal very small actions of F<sub>n</sub> on real trees, a class of actions defined by conditions on the stabilizers of arcs and of tripods.
+
+**How the definition helps.** The compactification is a closure inside one fixed projective space, so it cannot be stated until each marked graph is replaced by its length function. The work moves into two theorems. A minimal free action on a tree is determined by its length function, and the closure is compact (Culler and Morgan). The closure consists exactly of the very small actions (Cohen and Lustig, Bestvina and Feighn).
+
+**Wikipedia:** [Outer space (mathematics)](https://en.wikipedia.org/wiki/Outer_space_%28mathematics%29), [Bass–Serre theory](https://en.wikipedia.org/wiki/Bass%E2%80%93Serre_theory). It says: “a point of the Outer space is uniquely determined by its translation length function”
+
+**Sources:**
+
+- [M. Culler and J. W. Morgan, Group actions on R-trees, Proceedings of the London Mathematical Society 55 (1987), 571–604](https://doi.org/10.1112/plms/s3-55.3.571)
+- [M. Culler and K. Vogtmann, Moduli of graphs and automorphisms of free groups, Inventiones Mathematicae 84 (1986), 91–119](https://doi.org/10.1007/BF01388734)
+
+### Von Neumann dimension scales by the index, so a nonzero ℓ²-Betti number blocks proper self-embeddings
+
+**Remember:** Measured per copy of the identity, a subgroup of index d sees d times as much.
+
+*True by definition. Confidence: medium.* MSC 20F65 (Geometric group theory), 55N35, 46L10. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** The ℓ²-Betti number b<sub>n</sub><sup>(2)</sup>(G) of a group G with a finite classifying space is the von Neumann dimension of the reduced ℓ²-homology of the universal cover in degree n. The von Neumann dimension of a closed G-invariant subspace V of ℓ²(G)<sup>k</sup> is the trace Σ<sub>i</sub> ⟨P δ<sub>i</sub>, δ<sub>i</sub>⟩ of the orthogonal projection P onto V, where δ<sub>i</sub> is the point mass at the identity in the i-th copy of ℓ²(G).
+
+**Problem.** If H has finite index in G, then b<sub>n</sub><sup>(2)</sup>(H) = \[G : H\]·b<sub>n</sub><sup>(2)</sup>(G). Hence if G is the fundamental group of a closed aspherical manifold and some b<sub>n</sub><sup>(2)</sup>(G) is nonzero, then G is not isomorphic to any proper subgroup of itself (G is co-Hopfian).
+
+**How the definition helps.** As a representation of H, ℓ²(G) is a sum of \[G : H\] copies of ℓ²(H), one for each coset, so the H-dimension of a subspace is \[G : H\] times its G-dimension, and G and H act on the same universal cover (our own). An injective endomorphism of G has image of finite index, because a subgroup of infinite index is the fundamental group of a non-compact cover, whose top-degree homology vanishes. The image is isomorphic to G, so it has the same ℓ²-Betti numbers, and a nonzero one forces the index to be 1. The work went into Atiyah's construction of ℓ²-Betti numbers as von Neumann dimensions and into their independence of the chosen classifying space.
+
+**Wikipedia:** [Co-Hopfian group](https://en.wikipedia.org/wiki/Co-Hopfian_group), [Atiyah conjecture](https://en.wikipedia.org/wiki/Atiyah_conjecture). It says: “If G is the fundamental group of a closed aspherical manifold with nonzero Euler characteristic (or with nonzero simplicial volume or nonzero L²-Betti number), then G is co-Hopfian.”
+
+**Sources:**
+
+- [W. Lück, L²-Invariants: Theory and Applications to Geometry and K-Theory, Springer, 2002](https://doi.org/10.1007/978-3-662-04687-6)
+
+### Acylindricity counts elements, so infinite normal subgroups of acylindrically hyperbolic groups stay acylindrically hyperbolic
+
+**Remember:** A bound on how many elements do something survives passing to a subgroup.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 4: research.
+
+**Definition.** A group is acylindrically hyperbolic if it has a non-elementary acylindrical action by isometries on a geodesic hyperbolic space. Acylindrical means that for every R there are L and N such that, for any two points at least L apart, at most N group elements move both of them by at most R. Non-elementary means that there are two loxodromic elements, which translate along quasi-geodesic lines, with disjoint pairs of fixed points on the boundary.
+
+**Problem.** Every infinite normal subgroup of an acylindrically hyperbolic group is acylindrically hyperbolic.
+
+**How the definition helps.** Acylindricity is an upper bound on the number of elements with a property, so the restriction of the action to any subgroup is acylindrical by definition (our own). It remains to show that an infinite normal subgroup N is non-elementary. If N had bounded orbits, then, because N is normal, all of N would move both x and g<sup>k</sup> x a bounded amount for a loxodromic g, and acylindricity would make N finite (our own). If N were virtually cyclic with a loxodromic element, G would preserve its fixed-point pair, which contradicts non-elementarity of G; so Osin's classification of acylindrical actions leaves only the non-elementary case (our own).
+
+**Wikipedia:** [Acylindrically hyperbolic group](https://en.wikipedia.org/wiki/Acylindrically_hyperbolic_group). It says: “The class of acylindrically hyperbolic groups is closed under taking infinite normal subgroups”
+
+**Sources:**
+
+- [D. Osin, Acylindrically hyperbolic groups, Transactions of the American Mathematical Society 368 (2016) 851–888](https://doi.org/10.1090/tran/6343)
+
+### Acylindricity excludes parabolic actions, so an acylindrical action is bounded, virtually cyclic or non-elementary
+
+**Remember:** Few elements may move two distant points only a little, and parabolic drifting needs many.
+
+*Rules out counterexamples. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 4: research.
+
+**Definition.** An isometric action of a group G on a geodesic hyperbolic space X is acylindrical if for every R ≥ 0 there are L, N &gt; 0 such that, for all points x and y with d(x, y) ≥ L, at most N elements of G move both x and y by at most R.
+
+**Problem.** Osin: for an acylindrical action of a group G on a hyperbolic space, exactly one of three things holds. The orbits are bounded; or G is virtually cyclic and contains a loxodromic element, one that translates along a quasi-geodesic line; or G contains two loxodromic elements whose pairs of fixed points on the boundary are disjoint, so the action is non-elementary.
+
+**How the definition helps.** The condition excludes parabolic actions, the standard bad case: ℤ acting on the upper half-plane by z ↦ z + 1 has unbounded orbits but no loxodromic element (our own example). For two points it and ite<sup>L</sup> on the imaginary axis, the translations z ↦ z + k with \|k\| ≤ 2t sinh(R/2) move both points by at most R, so as t grows no single bound N works and the action is not acylindrical (our own). The work goes into Bowditch's theorem that every element of an acylindrical action is elliptic or loxodromic, and into Osin's argument that unbounded orbits then force loxodromic elements (our own).
+
+**Wikipedia:** [Acylindrically hyperbolic group](https://en.wikipedia.org/wiki/Acylindrically_hyperbolic_group). It says: “this action has unbounded orbits in X and the group G is not a finite extension of a cyclic group generated by loxodromic isometry of X.”
+
+**Sources:**
+
+- [D. Osin, Acylindrically hyperbolic groups, Transactions of the American Mathematical Society 368 (2016) 851–888](https://doi.org/10.1090/tran/6343)
+- [B. H. Bowditch, Tight geodesics in the curve complex, Inventiones Mathematicae 171 (2008) 281–300](https://doi.org/10.1007/s00222-007-0081-y)
+
+### Acylindricity needs no finite generation, so every non-elementary subgroup of a hyperbolic group is acylindrically hyperbolic
+
+**Remember:** A subgroup keeps its parent's acylindrical action, even when it is not finitely generated.
+
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 4: research.
+
+**Definition.** An isometric action of a group on a geodesic hyperbolic space is acylindrical if for every R there are L and N such that, for any two points at least L apart, at most N group elements move both points by at most R. A group is acylindrically hyperbolic if it has such an action with two loxodromic elements, which translate along quasi-geodesic lines, whose pairs of fixed points on the boundary are disjoint.
+
+**Problem.** Every subgroup of a hyperbolic group that is not virtually cyclic is acylindrically hyperbolic. This includes subgroups that are not finitely generated, which cannot be hyperbolic groups themselves.
+
+**How the definition helps.** A hyperbolic group acts on its locally finite Cayley graph so that, for each R, only a fixed finite number of elements move a given vertex by at most R; so the action is acylindrical, with any L (our own). Restricting to a subgroup keeps this count, so every subgroup acts acylindrically on the same hyperbolic graph by definition (our own). The work goes into Gromov's theorem that a subgroup of a hyperbolic group that is not virtually cyclic contains two loxodromic elements with disjoint fixed-point pairs (our own).
+
+**Wikipedia:** [Acylindrically hyperbolic group](https://en.wikipedia.org/wiki/Acylindrically_hyperbolic_group). It says: “Every non-elementary subgroup of a word-hyperbolic group is acylindrically hyperbolic.”
+
+**Sources:**
+
+- [D. Osin, Acylindrically hyperbolic groups, Transactions of the American Mathematical Society 368 (2016) 851–888](https://doi.org/10.1090/tran/6343)
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+
+### Convergence actions on triples characterise hyperbolic groups by a topological action on a compact space
+
+**Remember:** Properly and cocompactly on triples of points means hyperbolic, with those points as the boundary.
+
+*Makes the theorem clean to state or prove.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 37B05. arXiv math.GR, math.DS. Level 4: research.
+
+**Definition.** A group Γ acting by homeomorphisms on a compact metrizable space M is a convergence group if its action on the space of triples of distinct points of M is properly discontinuous. It is a uniform convergence group if this action on triples is also cocompact.
+
+**Problem.** Bowditch: if a group G acts as a uniform convergence group on a nonempty compact metrizable space M with no isolated points, then G is hyperbolic and M is G-equivariantly homeomorphic to its Gromov boundary ∂G. Conversely, every hyperbolic group that is not virtually cyclic acts in this way on ∂G.
+
+**How the definition helps.** The definition uses no metric on G and no hyperbolic space, only a topological action, so it lets hyperbolicity be stated as a purely dynamical property. The converse is the easy direction: a triple of distinct boundary points has a coarse centre in the Cayley graph, so properness and cocompactness of the action on the graph pass to triples (our own). The work goes into Bowditch's theorem, which builds a hyperbolic structure on the space of triples from the action alone (our own).
+
+**Wikipedia:** [Convergence group](https://en.wikipedia.org/wiki/Convergence_group). It says: “Then the group G is word-hyperbolic and there exists a G-equivariant homeomorphism M→∂G.”
+
+**Sources:**
+
+- [B. H. Bowditch, A topological characterisation of hyperbolic groups, Journal of the American Mathematical Society 11 (1998) 643–667](https://doi.org/10.1090/S0894-0347-98-00264-1)
+- [F. W. Gehring and G. J. Martin, Discrete quasiconformal groups I, Proceedings of the London Mathematical Society 55 (1987) 331–358](https://doi.org/10.1093/plms/s3-55_2.331)
+- [M. Gromov, Hyperbolic groups, in Essays in Group Theory, MSRI Publications 8, Springer (1987) 75–263](https://doi.org/10.1007/978-1-4613-9586-7_3)
+
+### Defining Cannon–Thurston maps as continuous boundary extensions lets injectivity detect quasiconvex subgroups
+
+**Remember:** Ask only that the inclusion extend continuously; injectivity on the boundary is then exactly undistortion.
+
+*Makes the theorem clean to state or prove.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 57K32. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** Let H be a hyperbolic subgroup of a hyperbolic group G. A Cannon–Thurston map is a continuous map ∂H → ∂G which, together with the inclusion of H into G, gives a continuous map from H ∪ ∂H to G ∪ ∂G.
+
+**Problem.** A hyperbolic subgroup H of a hyperbolic group G is quasiconvex exactly when the Cannon–Thurston map ∂H → ∂G exists and is injective. Mitra: the map still exists when H is normal in G, although then it is not injective if H and G/H are infinite.
+
+**How the definition helps.** The definition asks only for a continuous extension of the inclusion, so it makes sense for every hyperbolic subgroup, including distorted ones, and injectivity becomes a test for quasiconvexity. For a quasiconvex subgroup the inclusion is a quasi-isometric embedding, which sends quasi-geodesic rays to quasi-geodesic rays and keeps inequivalent rays apart, so the map exists and is injective almost by definition (our own). The work goes into Mitra's existence theorem for normal subgroups, which contains the original Cannon–Thurston theorem for fibred hyperbolic 3-manifolds, and into the converse, which uses convergence group arguments (our own).
+
+**Wikipedia:** [Cannon–Thurston map](https://en.wikipedia.org/wiki/Cannon%E2%80%93Thurston_map). It says: “If H ≤ G is quasi-isometrically embedded (i.e. quasiconvex) subgroup, then the Cannon–Thurston map ∂i: ∂H → ∂G exists and is a topological embedding.”
+
+**Sources:**
+
+- [M. Mitra, Cannon–Thurston maps for hyperbolic group extensions, Topology 37 (1998) 527–538](https://doi.org/10.1016/S0040-9383(97)00036-0)
+- [J. W. Cannon and W. P. Thurston, Group invariant Peano curves, Geometry &amp; Topology 11 (2007) 1315–1355](https://doi.org/10.2140/gt.2007.11.1315)
+
+### Fineness excludes ℤ² relative to ℤ, so hyperbolic peripheral subgroups make the whole group hyperbolic
+
+**Remember:** Coning off is not enough; fineness stops the cones from hiding flat planes.
+
+*Rules out counterexamples.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 4: research.
+
+**Definition.** For a subgroup H of a finitely generated group G, the coned-off Cayley graph adds one vertex for each left coset gH and joins it by edges of length 1/2 to every element of gH. Bowditch: G is hyperbolic relative to H if this graph is hyperbolic and fine, where fine means that for each L every edge lies in only finitely many simple cycles of length L. Farb's weak relative hyperbolicity asks only that the graph be hyperbolic.
+
+**Problem.** If a finitely generated group G is hyperbolic relative to a subgroup H and H is hyperbolic, then G is hyperbolic.
+
+**How the definition helps.** Fineness is there to exclude ℤ² relative to the subgroup ℤ × {0}: coning off the horizontal lines of ℤ² gives a hyperbolic graph, and ℤ is hyperbolic, but ℤ² is not. There the vertical edge from (0,0) to (0,1) lies in a simple cycle of length 4 through the two cone points for every nonzero horizontal shift, so the graph is not fine (our own). The work goes into the general theorem, which uses fineness to show that two paths with the same ends pass through each coset of H at nearby points, so that the hyperbolic pieces fit together into a hyperbolic group (our own).
+
+**Wikipedia:** [Relatively hyperbolic group](https://en.wikipedia.org/wiki/Relatively_hyperbolic_group). It says: “is weakly hyperbolic, but not hyperbolic, relative to the cyclic subgroup Z”
+
+**Sources:**
+
+- [B. H. Bowditch, Relatively hyperbolic groups, International Journal of Algebra and Computation 22 (2012) 1250016](https://doi.org/10.1142/S0218196712500166)
+- [B. Farb, Relatively hyperbolic groups, Geometric and Functional Analysis 8 (1998) 810–840](https://doi.org/10.1007/s000390050075)
+
+### Geometrically finite convergence actions characterise relatively hyperbolic groups by their Bowditch boundary
+
+**Remember:** Every boundary point is either seen by the group or is a tidy cusp.
+
+*Makes the theorem clean to state or prove.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 37B05. arXiv math.GR, math.DS. Level 4: research.
+
+**Definition.** A convergence action of a group G on a compact metrizable space M, that is, an action that is properly discontinuous on triples of distinct points, is geometrically finite if every point of M is a conical limit point or a bounded parabolic point. A point x is a conical limit point if some sequence g<sub>n</sub> in G has g<sub>n</sub> x → a and g<sub>n</sub> y → b for every y ≠ x, with a ≠ b. A point p is bounded parabolic if its stabilizer is infinite, contains no element of infinite order with exactly two fixed points, and acts cocompactly on M − {p}.
+
+**Problem.** Yaman: let G act as a geometrically finite convergence group on a nonempty compact metrizable space M with no isolated points, with finitely many orbits of bounded parabolic points, each with a finitely generated stabilizer. Then G is hyperbolic relative to the stabilizers of one point from each orbit, and M is equivariantly homeomorphic to the Bowditch boundary; conversely, every relatively hyperbolic group acts as a geometrically finite convergence group on its Bowditch boundary.
+
+**How the definition helps.** The definition uses only the topological action, so relative hyperbolicity becomes a dynamical property of a compact space. It extends Bowditch's characterisation of hyperbolic groups, which is the case in which every point is conical (our own). The converse direction comes from the boundary of a hyperbolic space obtained by gluing horoballs to the cosets of the peripheral subgroups. The work goes into Yaman's theorem, which builds such a space from the action alone (our own).
+
+**Wikipedia:** [Relatively hyperbolic group](https://en.wikipedia.org/wiki/Relatively_hyperbolic_group), [Convergence group](https://en.wikipedia.org/wiki/Convergence_group). It says: “Yaman later gave a fully dynamical characterization, no longer involving a hyperbolic space but only its boundary (called the Bowditch boundary).”
+
+**Sources:**
+
+- [A. Yaman, A topological characterisation of relatively hyperbolic groups, Journal für die reine und angewandte Mathematik 566 (2004) 41–89](https://doi.org/10.1515/crll.2004.007)
+- [B. H. Bowditch, Relatively hyperbolic groups, International Journal of Algebra and Computation 22 (2012) 1250016](https://doi.org/10.1142/S0218196712500166)
+
+### One weakly properly discontinuous element is enough to make a group acylindrically hyperbolic
+
+**Remember:** Acylindricity along one axis is enough to get acylindricity everywhere, after changing the space.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** Let a group G act by isometries on a hyperbolic space X. A loxodromic element g, one that translates along a quasi-geodesic line, satisfies WPD (weak proper discontinuity) if for every ε &gt; 0 and every point x there is M such that only finitely many elements of G move both x and g<sup>M</sup> x by at most ε.
+
+**Problem.** Osin: a group that is not virtually cyclic is acylindrically hyperbolic exactly when it acts by isometries on a geodesic hyperbolic space with at least one loxodromic element that satisfies WPD.
+
+**How the definition helps.** WPD asks for acylindricity only along the axis of one element, so it is easy to check in examples, such as a pseudo-Anosov mapping class acting on the curve complex. Every loxodromic element of an acylindrical action satisfies WPD by definition, which gives one direction (our own). The work goes into the converse: Dahmani, Guirardel and Osin show that the elementary subgroup of a WPD element is hyperbolically embedded, and Osin turns this into a non-elementary acylindrical action on a Cayley graph for an infinite generating set (our own).
+
+**Wikipedia:** [Acylindrically hyperbolic group](https://en.wikipedia.org/wiki/Acylindrically_hyperbolic_group). It says: “there exists an isometric action of G on a geodesic hyperbolic metric space X such that at least one element of G acts on X with the WPD ('Weakly Properly Discontinuous') property.”
+
+**Sources:**
+
+- [M. Bestvina and K. Fujiwara, Bounded cohomology of subgroups of mapping class groups, Geometry &amp; Topology 6 (2002) 69–89](https://doi.org/10.2140/gt.2002.6.69)
+- [D. Osin, Acylindrically hyperbolic groups, Transactions of the American Mathematical Society 368 (2016) 851–888](https://doi.org/10.1090/tran/6343)
+- [F. Dahmani, V. Guirardel and D. Osin, Hyperbolically embedded subgroups and rotating families in groups acting on hyperbolic spaces, Memoirs of the American Mathematical Society 245 (2017), no. 1156](https://doi.org/10.1090/memo/1156)
+
 ### Relative hyperbolicity covers the cusped hyperbolic manifolds that hyperbolic groups miss
 
 **Remember:** Allow the cusp groups, and ask hyperbolicity only of the rest.
@@ -64803,6 +66921,83 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [B. Farb, Relatively hyperbolic groups, Geometric and Functional Analysis 8 (1998) 810–840](https://doi.org/10.1007/s000390050075)
 - [B. H. Bowditch, Relatively hyperbolic groups, International Journal of Algebra and Computation 22 (2012) 1250016](https://doi.org/10.1142/S0218196712500166)
 
+### Relative hyperbolicity lets Dehn filling be stated and proved for groups
+
+**Remember:** Kill a deep enough part of the cusp group and the quotient stays relatively hyperbolic.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F06, 57K32. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** A group G is hyperbolic relative to a subgroup H if its coned-off Cayley graph, with a cone point joined to each coset of H, is hyperbolic and fine, that is, each edge lies in finitely many simple cycles of each length. A Dehn filling of G along a normal subgroup N of H is the quotient G/⟨⟨N⟩⟩ of G by the normal closure of N.
+
+**Problem.** Osin: if G is hyperbolic relative to H, there is a finite set F of nontrivial elements of H such that, for every normal subgroup N of H that contains no element of F, the subgroup H/N embeds in G/⟨⟨N⟩⟩ and G/⟨⟨N⟩⟩ is hyperbolic relative to H/N. In particular, G/⟨⟨N⟩⟩ is hyperbolic when H/N is hyperbolic.
+
+**How the definition helps.** The conclusion is itself relative hyperbolicity of the quotient with peripheral subgroup H/N, so the theorem needs the concept even to be stated. It is the group version of Thurston's hyperbolic Dehn surgery theorem, where H is the ℤ² of a cusp of a hyperbolic 3-manifold and N is generated by a long slope (our own). The work goes into a version of small cancellation theory relative to the peripheral subgroups (our own).
+
+**Wikipedia:** [Small cancellation theory](https://en.wikipedia.org/wiki/Small_cancellation_theory), [Relatively hyperbolic group](https://en.wikipedia.org/wiki/Relatively_hyperbolic_group). It says: “Osin used a generalization of small cancellation theory to obtain an analog of Thurston's hyperbolic Dehn surgery theorem for relatively hyperbolic groups.”
+
+**Sources:**
+
+- [D. V. Osin, Peripheral fillings of relatively hyperbolic groups, Inventiones Mathematicae 167 (2007) 295–326](https://doi.org/10.1007/s00222-006-0012-3)
+- [B. H. Bowditch, Relatively hyperbolic groups, International Journal of Algebra and Computation 22 (2012) 1250016](https://doi.org/10.1142/S0218196712500166)
+
+### Taking the infimum over the conformal gauge makes the conformal dimension of the boundary a quasi-isometry invariant
+
+**Remember:** Take the best Hausdorff dimension over the whole gauge, and no quasisymmetry can change it.
+
+*True by definition. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 30L10, 51F30. arXiv math.GR, math.MG. Level 4: research.
+
+**Definition.** The conformal gauge of a metric space Z is the class of all metric spaces quasisymmetric to Z; a quasisymmetric map is a homeomorphism that changes ratios of distances in a controlled way. The conformal dimension of Z is the infimum of the Hausdorff dimensions of the spaces in its gauge.
+
+**Problem.** For a hyperbolic group G, the conformal dimension of the Gromov boundary ∂G with a visual metric is a quasi-isometry invariant of G. It lies between the topological dimension of ∂G and the Hausdorff dimension of any visual metric.
+
+**How the definition helps.** A quasisymmetric map does not change the gauge, so it does not change the conformal dimension; the Hausdorff dimension of one visual metric has no such invariance, because it changes with the choice of visual metric (our own). So one fact is enough: a quasi-isometry between hyperbolic groups induces a quasisymmetric map between their boundaries with visual metrics (our own). The work goes into that boundary theorem, which rests on the Morse lemma (our own). The lower bound holds because the topological dimension does not change under homeomorphisms and is at most the Hausdorff dimension.
+
+**Wikipedia:** [Conformal dimension](https://en.wikipedia.org/wiki/Conformal_dimension), [Quasisymmetric map](https://en.wikipedia.org/wiki/Quasisymmetric_map). It says: “the infimum of the Hausdorff dimension over the conformal gauge of X, that is, the class of all metric spaces quasisymmetric to X”
+
+**Sources:**
+
+- [P. Pansu, Dimension conforme et sphère à l'infini des variétés à courbure négative, Annales Academiae Scientiarum Fennicae Series A I Mathematica 14 (1989) 177–212](https://doi.org/10.5186/aasfm.1989.1424)
+- [M. Bonk and O. Schramm, Embeddings of Gromov hyperbolic spaces, Geometric and Functional Analysis 10 (2000) 266–306](https://doi.org/10.1007/s000390050009)
+- [J. M. Mackay and J. T. Tyson, Conformal Dimension: Theory and Application, University Lecture Series 54, American Mathematical Society (2010)](https://doi.org/10.1090/ulect/054)
+
+### Asymptotic cones tell the Heisenberg group from ℤ<sup>4</sup>, though both grow like n<sup>4</sup>
+
+**Remember:** From far away the additive error vanishes, and dimension shows.
+
+*True by definition.* MSC 20F69 (Asymptotic properties of groups), 20F18, 53C17. arXiv math.GR, math.MG. Level 4: research.
+
+**Definition.** The asymptotic cone of a finitely generated group G with word metric d is the limit of the rescaled spaces (G, d/n) along a non-principal ultrafilter ω, a rule that gives every bounded sequence of real numbers a limit. Its points are classes of sequences (g<sub>n</sub>) with d(g<sub>n</sub>, 1)/n bounded, and the distance between two classes is the ω-limit of d(g<sub>n</sub>, h<sub>n</sub>)/n.
+
+**Problem.** The discrete Heisenberg group H<sub>3</sub>, the group of upper unitriangular 3 × 3 integer matrices, and ℤ<sup>4</sup> both have polynomial growth of order 4, but they are not quasi-isometric. Their asymptotic cones are homeomorphic to ℝ<sup>3</sup> and to ℝ<sup>4</sup>.
+
+**How the definition helps.** A quasi-isometry with d(x,y)/A − B ≤ d(f(x),f(y)) ≤ A·d(x,y) + B changes the rescaled distance d/n by at most the factor A and the error B/n, and the error vanishes in the ω-limit, so it induces a bi-Lipschitz homeomorphism of asymptotic cones (our own). The cone of ℤ<sup>4</sup> with its standard generators is ℝ<sup>4</sup> with the ℓ<sup>1</sup> norm (our own). By Pansu's theorem the cone of H<sub>3</sub> is the real Heisenberg group with a Carnot–Carathéodory metric, which is homeomorphic to ℝ<sup>3</sup>. The work went into Pansu's theorem and into invariance of domain, which shows that ℝ<sup>3</sup> and ℝ<sup>4</sup> are not homeomorphic.
+
+**Wikipedia:** [Ultralimit](https://en.wikipedia.org/wiki/Ultralimit), [Carnot group](https://en.wikipedia.org/wiki/Carnot_group), [Growth rate (group theory)](https://en.wikipedia.org/wiki/Growth_rate_%28group_theory%29). It says: “asymptotic cones (or, more precisely, their topological types and bi-Lipschitz types) provide quasi-isometry invariants of metric spaces in general and of finitely generated groups in particular”
+
+**Sources:**
+
+- [P. Pansu, Croissance des boules et des géodésiques fermées dans les nilvariétés, Ergodic Theory and Dynamical Systems 3 (1983) 415–445](https://doi.org/10.1017/S0143385700002054)
+- [J. Roe, Lectures on Coarse Geometry, AMS University Lecture Series 31 (2003)](https://doi.org/10.1090/ulect/031)
+
+### Carnot dilations read off the Bass–Guivarc'h growth degree
+
+**Remember:** Layer i stretches by λ<sup>i</sup>, so volume stretches by λ to the sum of i times dim V<sub>i</sub>.
+
+*True by definition. Confidence: medium.* MSC 20F69 (Asymptotic properties of groups), 20F18, 22E25. arXiv math.GR, math.MG. Level 4: research.
+
+**Definition.** A Carnot group is a simply connected nilpotent Lie group whose Lie algebra splits into layers V<sub>1</sub> ⊕ … ⊕ V<sub>k</sub> with \[V<sub>1</sub>, V<sub>i</sub>\] = V<sub>i+1</sub> for i &lt; k and \[V<sub>1</sub>, V<sub>k</sub>\] = 0. Its dilation δ\_λ, for λ &gt; 0, is the group automorphism whose derivative multiplies each layer V<sub>i</sub> by λ<sup>i</sup>. A Carnot–Carathéodory distance is the least length of a path whose velocity stays in the left translates of V<sub>1</sub>, for a fixed norm on V<sub>1</sub>, and δ\_λ multiplies it by λ.
+
+**Problem.** Bass–Guivarc'h formula: a finitely generated nilpotent group G with lower central series G = G<sub>1</sub> ⊇ G<sub>2</sub> ⊇ … has polynomial growth of order exactly Σ<sub>k</sub> k·rank(G<sub>k</sub>/G<sub>k+1</sub>). This number is the exponent Q = Σ<sub>i</sub> i·dim V<sub>i</sub> in the factor λ<sup>Q</sup> by which δ\_λ scales volume in the asymptotic cone of G, a Carnot group with dim V<sub>i</sub> = rank(G<sub>i</sub>/G<sub>i+1</sub>) (Pansu).
+
+**How the definition helps.** The dilation δ\_λ multiplies distances by λ and Haar measure by λ<sup>Q</sup> with Q = Σ<sub>i</sub> i·dim V<sub>i</sub>, so a ball of radius r has r<sup>Q</sup> times the volume of the unit ball (our own). Pansu proved that the asymptotic cone of G is a Carnot group with dim V<sub>i</sub> = rank(G<sub>i</sub>/G<sub>i+1</sub>), and that \|B(n)\|/n<sup>Q</sup> converges to a positive limit. The work went into this convergence theorem. Bass and Guivarc'h had found the order earlier, with different proofs.
+
+**Wikipedia:** [Carnot group](https://en.wikipedia.org/wiki/Carnot_group), [Gromov's theorem on groups of polynomial growth](https://en.wikipedia.org/wiki/Gromov%27s_theorem_on_groups_of_polynomial_growth). It says: “Carnot–Carathéodory metrics have metric dilations; they are asymptotic cones (see Ultralimit) of finitely-generated nilpotent groups”
+
+**Sources:**
+
+- [P. Pansu, Croissance des boules et des géodésiques fermées dans les nilvariétés, Ergodic Theory and Dynamical Systems 3 (1983) 415–445](https://doi.org/10.1017/S0143385700002054)
+- [H. Bass, The degree of polynomial growth of finitely generated nilpotent groups, Proceedings of the London Mathematical Society 25 (1972) 603–614](https://doi.org/10.1112/plms/s3-25.4.603)
+
 ### Smallness of the Grothendieck–Springer map gives Weyl group actions on Springer fibres
 
 **Remember:** A small map pushes forward to an intersection cohomology sheaf, which remembers the cover.
@@ -64821,6 +67016,82 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [G. Lusztig, Green polynomials and singularities of unipotent classes, Advances in Mathematics 42 (1981) 169–178](https://doi.org/10.1016/0001-8708(81)90038-4)
 
+### The Bruhat–Tits curvature condition puts compact subgroups of SL<sub>n</sub>(ℚ<sub>p</sub>) inside vertex stabilizers
+
+**Remember:** A compact group has bounded orbits, so it fixes a point, and with it a lattice.
+
+*True by definition.* MSC 20G25 (Linear algebraic groups over local fields and their integers), 51E24, 20E42. arXiv math.GR, math.RT. Level 4: research.
+
+**Definition.** The Bruhat–Tits non-positive curvature condition on a metric space is the CAT(0) inequality: in every geodesic triangle, the distance from a vertex to the midpoint of the opposite side is at most the corresponding distance in the Euclidean triangle with the same side lengths. The affine building of SL<sub>n</sub>(ℚ<sub>p</sub>) is the simplicial complex whose vertices are the ℤ<sub>p</sub>-lattices in ℚ<sub>p</sub><sup>n</sup> up to scaling, and whose maximal simplices are the chains p·L<sub>n</sub> ⊂ L<sub>1</sub> ⊂ … ⊂ L<sub>n</sub> in which each step has index p.
+
+**Problem.** Every compact subgroup of SL<sub>n</sub>(ℚ<sub>p</sub>) fixes a vertex of the affine building. So it stabilizes a lattice, and some element of GL<sub>n</sub>(ℚ<sub>p</sub>) conjugates it into SL<sub>n</sub>(ℤ<sub>p</sub>).
+
+**How the definition helps.** The building is a complete metric space that satisfies the curvature condition, and a compact subgroup has bounded orbits, so the Bruhat–Tits fixed point theorem gives it a fixed point (our own). The subgroup then maps to itself the simplex that contains this point in its interior, and SL<sub>n</sub>(ℚ<sub>p</sub>) preserves the labels of the vertices, so the subgroup fixes each vertex of that simplex (our own). An element of determinant 1 that fixes the class of a lattice L fixes L, and the stabilizer of L is a conjugate of SL<sub>n</sub>(ℤ<sub>p</sub>) (our own). The work went into proving the curvature condition for the building; for SL<sub>n</sub> one can instead add up the finitely many translates of one lattice, but the curvature argument works for every reductive group over a local field.
+
+**Wikipedia:** [Building (mathematics)](https://en.wikipedia.org/wiki/Building_%28mathematics%29). It says: “For affine buildings, this metric satisfies the CAT(0) comparison inequality of Alexandrov, known in this setting as the Bruhat–Tits non-positive curvature condition for geodesic triangles”
+
+**Sources:**
+
+- [F. Bruhat and J. Tits, Groupes réductifs sur un corps local: I. Données radicielles valuées, Publications Mathématiques de l'IHÉS 41 (1972), 5–251](https://doi.org/10.1007/BF02715544)
+- [P. Abramenko and K. S. Brown, Buildings: Theory and Applications, Graduate Texts in Mathematics 248, Springer, 2008](https://doi.org/10.1007/978-0-387-78835-7)
+
+### Defining arithmetic groups up to commensurability makes them independent of the chosen integer structure
+
+**Remember:** Change the matrices and the integer points move, but only within one commensurability class.
+
+*Makes the theorem clean to state or prove.* MSC 20G30 (Linear algebraic groups over global fields and their integers), 22E40, 11F06. arXiv math.GR, math.NT. Level 4: research.
+
+**Definition.** Two subgroups of a group are commensurable if their intersection has finite index in both. For a linear algebraic group G over ℚ, a subgroup of G(ℚ) is arithmetic if it is commensurable with G(ℚ) ∩ GL<sub>n</sub>(ℤ) for some embedding of G in GL<sub>n</sub> defined over ℚ.
+
+**Problem.** The arithmetic subgroups of G(ℚ) form a single commensurability class, which depends only on G and not on the embedding in GL<sub>n</sub>. If G is semisimple, every arithmetic subgroup is a lattice in G(ℝ), a discrete subgroup of finite covolume (Borel–Harish-Chandra).
+
+**How the definition helps.** The integer points G(ℚ) ∩ GL<sub>n</sub>(ℤ) change when the embedding changes, so they are not attached to G alone, but their commensurability class is. The input is the lemma that the integer points for two embeddings over ℚ are commensurable: a ℚ-isomorphism has bounded denominators, so it maps a congruence subgroup of one into the integer points of the other (our own summary). A subgroup commensurable with a lattice is a lattice (our own), so the Borel–Harish-Chandra theorem is a statement about G alone. Its hard part, the finite covolume of the integer points, is reduction theory.
+
+**Wikipedia:** [Arithmetic group](https://en.wikipedia.org/wiki/Arithmetic_group). It says: “With this definition, to the algebraic group G is associated a collection of "discrete" subgroups all commensurable to each other.”
+
+**Sources:**
+
+- [Armand Borel and Harish-Chandra, Arithmetic subgroups of algebraic groups (1962)](https://doi.org/10.2307/1970210)
+
+### The congruence kernel turns the congruence subgroup problem into a finiteness statement
+
+**Remember:** The kernel measures the finite-index subgroups that congruences miss.
+
+*Makes the theorem clean to state or prove.* MSC 20H05 (Unimodular groups, congruence subgroups (group-theoretic aspects)), 20G30, 11F06. arXiv math.GR, math.NT. Level 4: research.
+
+**Definition.** For an arithmetic group Γ such as SL<sub>n</sub>(ℤ), a congruence subgroup is one that contains the kernel of reduction modulo some integer m ≥ 1. The congruence kernel C(Γ) is the kernel of the natural surjection from the profinite completion of Γ, built from all subgroups of finite index, onto its congruence completion, built from congruence subgroups only. Γ has the congruence subgroup property if C(Γ) is finite.
+
+**Problem.** The congruence kernel of SL<sub>n</sub>(ℤ) is trivial for n ≥ 3, so every subgroup of finite index is a congruence subgroup, while the congruence kernel of SL<sub>2</sub>(ℤ) is infinite. For SL<sub>2</sub> over a ring of S-integers of a number field (its integers with finitely many primes inverted) that has infinitely many units, the congruence kernel is finite, but it can be nontrivial (Serre).
+
+**How the definition helps.** C(Γ) is trivial exactly when every subgroup of finite index is a congruence subgroup, so the naive question asks if C(Γ) = 1. Asking only for finiteness gives a property that holds in Serre's SL<sub>2</sub> cases where the naive question has the answer no (our own summary of the cases). The work goes into computing C(Γ). For SL<sub>n</sub>(ℤ) this is due to Mennicke and to Bass, Lazard and Serre, and Bass, Milnor and Serre computed it over number fields with Mennicke symbols and algebraic K-theory.
+
+**Wikipedia:** [Congruence subgroup](https://en.wikipedia.org/wiki/Congruence_subgroup). It says: “When the problem has a positive solution one says that Γ has the congruence subgroup property.”
+
+**Sources:**
+
+- [H. Bass, J. Milnor and J.-P. Serre, Solution of the congruence subgroup problem for SL<sub>n</sub> (n ≥ 3) and Sp<sub>2n</sub> (n ≥ 2) (1967)](https://doi.org/10.1007/BF02684586)
+- [Jean-Pierre Serre, Le problème des groupes de congruence pour SL2 (1970)](https://doi.org/10.2307/1970630)
+
+### Cohomological dimension makes torsion-free virtually free groups free
+
+**Remember:** Pass the dimension up from the free subgroup, then read freeness off the dimension.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20J05 (Homological methods in group theory), 20E05, 20F65. arXiv math.GR. Level 4: research.
+
+**Definition.** The cohomological dimension cd(G) of a group G is the least length n of a projective resolution 0 → P<sub>n</sub> → … → P<sub>0</sub> → ℤ → 0 of the trivial ℤG-module ℤ, or infinity if there is none. A group is virtually free if it has a free subgroup of finite index.
+
+**Problem.** Every torsion-free virtually free group is free. Torsion-freeness is needed: PSL<sub>2</sub>(ℤ) ≅ ℤ/2 \* ℤ/3 is virtually free but is not free.
+
+**How the definition helps.** The definition turns freeness into a number, and a number can be compared between a group and its subgroups of finite index (our own). By the Stallings–Swan theorem the free groups are exactly the groups with cd(G) ≤ 1, and by Serre's theorem a torsion-free group has the same cohomological dimension as each of its subgroups of finite index. So cd(G) ≤ 1 and G is free. The work is in those two theorems: Stallings's uses his theorem on ends of groups, which Swan extended to groups that are not finitely generated, and Serre's builds a finite-dimensional contractible complex with a free action of G from one for the subgroup (our own).
+
+**Wikipedia:** [Stallings theorem about ends of groups](https://en.wikipedia.org/wiki/Stallings_theorem_about_ends_of_groups), [Cohomological dimension](https://en.wikipedia.org/wiki/Cohomological_dimension). It says: “every finitely generated group of cohomological dimension one is free and that every torsion-free virtually free group is free.”
+
+**Sources:**
+
+- [J. R. Stallings, On torsion-free groups with infinitely many ends, Annals of Mathematics 88 (1968), 312 onward](https://doi.org/10.2307/1970577)
+- [R. G. Swan, Groups of cohomological dimension one, Journal of Algebra 12 (1969), 585–610](https://doi.org/10.1016/0021-8693(69)90030-1)
+- [J.-P. Serre, Cohomologie des groupes discrets, in Prospects in Mathematics, Annals of Mathematics Studies 70 (1971), 77–170](https://doi.org/10.1515/9781400881697-005)
+
 ### Cohomological generator and relation counts make Golod–Shafarevich a statement about the group
 
 **Remember:** Count generators and relators in a minimal pro-p presentation.
@@ -64838,6 +67109,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Jean-Pierre Serre, Galois Cohomology, Springer (1997)](https://doi.org/10.1007/978-3-642-59141-9)
+
+### Homological finiteness lets Bestvina–Brady separate FP<sub>2</sub> from finite presentability
+
+**Remember:** Homology cannot hear the fundamental group of the link.
+
+*Makes the theorem clean to state or prove.* MSC 20J05 (Homological methods in group theory), 20F65, 57M07. arXiv math.GR, math.GT. Level 4: research.
+
+**Definition.** A group G is of type FP<sub>n</sub> if the trivial ℤG-module ℤ has a projective resolution with finitely generated terms in degrees 0 to n; unlike finite presentability, this is a condition in homological algebra alone. Let L be a finite flag complex: a simplicial complex in which every set of pairwise adjacent vertices spans a simplex. The Bestvina–Brady group of L is the kernel of the map to ℤ that sends every generator to 1, from the right-angled Artin group of L, which has one generator for each vertex of L and one relation making two generators commute for each edge.
+
+**Problem.** The Bestvina–Brady group of L is finitely presented exactly when L is simply connected, and it is of type FP<sub>n</sub> exactly when the reduced integral homology of L vanishes in all degrees below n. So if L has the homology of a point but is not simply connected, the group is of type FP<sub>n</sub> for every n and is not finitely presented.
+
+**How the definition helps.** FP<sub>n</sub> is a condition on resolutions, so it can see the homology of L and miss its fundamental group; without a finiteness property defined by resolutions the theorem cannot be stated. The work goes into Bestvina and Brady's Morse theory on the cube complex on which the right-angled Artin group acts (our own). There the ascending and descending links of every vertex are copies of L, so the level sets of the height function inherit the connectivity or the vanishing homology of L (our own). Wikipedia notes a bridge in the other direction: a group of type F<sub>2</sub> and FP<sub>n</sub> is of type F<sub>n</sub>.
+
+**Wikipedia:** [Finiteness properties of groups](https://en.wikipedia.org/wiki/Finiteness_properties_of_groups). It says: “for any n ≥ 2 there exists groups which are of type FP<sub>n</sub> but not F<sub>n</sub>.”
+
+**Sources:**
+
+- [M. Bestvina and N. Brady, Morse theory and finiteness properties of groups, Inventiones Mathematicae 129 (1997), 445–470](https://doi.org/10.1007/s002220050168)
 
 ### Invariant means make bounded cocycles of amenable groups into dual modules coboundaries
 
@@ -64895,6 +67184,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [William D. Cohen and Julian Wykowski, Cohomological Separability of Baumslag–Solitar groups and Their Generalisations, arXiv:2406.03960 (2024)](https://arxiv.org/abs/2406.03960)
 - [Jean-Pierre Serre, Galois Cohomology, Springer (1997)](https://doi.org/10.1007/978-3-642-59141-9)
 
+### Quasimorphisms are exactly the cochains whose coboundaries are bounded
+
+**Remember:** Bounded defect is the same as bounded coboundary.
+
+*True by definition. Confidence: medium.* MSC 20J06 (Cohomology of groups), 20F65. arXiv math.GR. Level 4: research.
+
+**Definition.** A quasimorphism on a group G is a function f: G → ℝ whose defect D(f) = sup \|f(gh) − f(g) − f(h)\| is finite. Bounded cohomology H<sub>b</sub><sup>2</sup>(G; ℝ) is computed like the group cohomology H<sup>2</sup>(G; ℝ), but from bounded cochains only; in both, the coboundary of a function f on G is the function (g, h) ↦ f(g) + f(h) − f(gh).
+
+**Problem.** For every group G, the kernel of the comparison map H<sub>b</sub><sup>2</sup>(G; ℝ) → H<sup>2</sup>(G; ℝ), which forgets boundedness, is the space of quasimorphisms modulo the sums of a homomorphism and a bounded function. Since H<sup>2</sup>(F<sub>2</sub>; ℝ) = 0, Brooks's counting quasimorphisms make H<sub>b</sub><sup>2</sup>(F<sub>2</sub>; ℝ) infinite-dimensional.
+
+**How the definition helps.** A bounded 2-cocycle that is zero in ordinary cohomology is the coboundary of some function f, and that coboundary is bounded exactly when f is a quasimorphism. It is the coboundary of a bounded function exactly when f differs from a bounded function by a function with zero coboundary, that is, by a homomorphism (our own). The work went into constructing many quasimorphisms, such as the counting quasimorphisms on free groups.
+
+**Wikipedia:** [Quasimorphism](https://en.wikipedia.org/wiki/Quasimorphism), [Robert W. Brooks](https://en.wikipedia.org/wiki/Robert_W._Brooks). It says: “The sum of a group homomorphism and a bounded function is also a quasimorphism”
+
+**Sources:**
+
+- [R. Frigerio, Bounded Cohomology of Discrete Groups, Mathematical Surveys and Monographs 227, AMS, 2017](https://doi.org/10.1090/surv/227)
+
 ### The twisting identity makes the twisted product of monoids associative
 
 **Remember:** Charge the same total for both ways of multiplying three elements.
@@ -64949,6 +67256,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Yang Dandan, Victoria Gould, Coherency for monoids and purity for their acts, arXiv:2209.01915v3 (2023)](https://arxiv.org/abs/2209.01915v3)
+
+### The density model makes random groups collapse above density one half by a birthday count
+
+**Remember:** More relators than the square root of the number of words means two of them nearly coincide.
+
+*True by definition.* MSC 20P05 (Probabilistic methods in group theory), 20F67, 20F06. arXiv math.GR, math.PR. Level 4: research.
+
+**Definition.** In Gromov's density model, a random group has m ≥ 2 generators and (2m−1)<sup>dℓ</sup> relators, chosen uniformly and independently among the reduced words of length ℓ; the number d between 0 and 1 is the density. A property holds with overwhelming probability if its probability tends to 1 as ℓ → ∞.
+
+**Problem.** Gromov and Ollivier: at density d &gt; 1/2 a random group is trivial or of order 2 with overwhelming probability, and at density d &lt; 1/2 it is infinite and hyperbolic with overwhelming probability.
+
+**How the definition helps.** There are about (2m−1)<sup>ℓ</sup> reduced words of length ℓ, so with d &gt; 1/2 the number of relators is much larger than the square root of the number of possible first ℓ − 1 letters, and by the birthday paradox some two relators ua and ub differ only in the last letter (our own). Then a = b in the group, and with overwhelming probability this happens for every such pair of letters, so all generators are equal to each other and to their inverses and the group has order at most 2 (our own). The work goes into the case d &lt; 1/2, where Ollivier proves a linear isoperimetric inequality for the van Kampen diagrams of a random presentation (our own).
+
+**Wikipedia:** [Random group](https://en.wikipedia.org/wiki/Random_group). It says: “below the threshold the resulting random group is infinite and hyperbolic.”
+
+**Sources:**
+
+- [Y. Ollivier, Sharp phase transition theorems for hyperbolicity of random groups, Geometric and Functional Analysis 14 (2004) 595–679](https://doi.org/10.1007/s00039-004-0470-y)
+- [Y. Ollivier, A January 2005 invitation to random groups, Ensaios Matemáticos 10, Sociedade Brasileira de Matemática (2005)](https://doi.org/10.21711/217504322005/em101)
 
 ## 22 Topological groups, Lie groups
 
@@ -65439,6 +67765,117 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### A finite Kazhdan set makes every discrete Kazhdan group finitely generated
+
+**Remember:** A vector that Q fixes exactly forces the cosets of ⟨Q⟩ to be finitely many.
+
+*True by definition.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 20F05. arXiv math.GR, math.RT. Level 3: graduate.
+
+**Definition.** A countable discrete group G has property (T) if it has a Kazhdan pair (Q, ε): a finite set Q ⊂ G and a number ε &gt; 0 such that every unitary representation with a unit vector moved by less than ε by each element of Q has a nonzero invariant vector.
+
+**Problem.** Every countable discrete group with property (T) is finitely generated.
+
+**How the definition helps.** The point mass at the coset H in ℓ²(G/H), where H is the subgroup generated by Q, is fixed exactly by every element of Q, so the Kazhdan pair gives a nonzero G-invariant vector there. Such a vector is constant on G/H and square-summable, so G/H is finite, and G is generated by Q and finitely many coset representatives (our own). The work went into showing that the almost-invariant-vector definition of (T) gives a Kazhdan pair with Q finite.
+
+**Wikipedia:** [Kazhdan's property (T)](https://en.wikipedia.org/wiki/Kazhdan%27s_property_%28T%29). It says: “Any countable discrete group with property (T) is finitely generated.”
+
+**Sources:**
+
+- [D. A. Kazhdan, Connection of the dual space of a group with the structure of its close subgroups, Functional Analysis and Its Applications 1 (1967), 63–65](https://doi.org/10.1007/BF01075866)
+- [B. Bekka, P. de la Harpe, A. Valette, Kazhdan's Property (T), Cambridge University Press, 2008](https://doi.org/10.1017/CBO9780511542749)
+
+### A Kazhdan constant makes the finite quotients of a Kazhdan group expanders
+
+**Remember:** One constant for every representation means one expansion bound for every quotient.
+
+*True by definition.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 05C48, 05C25. arXiv math.GR, math.CO. Level 3: graduate.
+
+**Definition.** A group G with finite generating set S has property (T) with Kazhdan constant ε &gt; 0 if, in every unitary representation of G without nonzero invariant vectors, every unit vector is moved a distance at least ε by some element of S. A family of finite graphs of bounded degree is an expander family if, for one c &gt; 0, every vertex set A with at most half the vertices of its graph has at least c\|A\| edges leaving it.
+
+**Problem.** Margulis's theorem: if G has property (T), then the Cayley graphs of its finite quotients G/N with respect to the image of S form an expander family. In particular, for a fixed finite generating set of SL<sub>3</sub>(ℤ), the Cayley graphs of the groups SL<sub>3</sub>(ℤ/pℤ) for primes p form an expander family.
+
+**How the definition helps.** The functions of mean zero on G/N form a unitary representation of G with no nonzero invariant vector, so one Kazhdan constant ε applies to every quotient at once. Testing it on the indicator function of a vertex set A, minus its mean, gives some s in S for which at least ε²\|A\|/4 elements a of A have sa outside A, whenever A has at most half the vertices (our own). The work went into proving that SL<sub>3</sub>(ℤ) has property (T), which Kazhdan did through the Lie group SL<sub>3</sub>(ℝ).
+
+**Wikipedia:** [Kazhdan's property (T)](https://en.wikipedia.org/wiki/Kazhdan%27s_property_%28T%29), [Expander graph](https://en.wikipedia.org/wiki/Expander_graph). It says: “Grigory Margulis used the fact that SL(n, Z) (for n ≥ 3) has property (T) to construct explicit families of expanding graphs”
+
+**Sources:**
+
+- [D. A. Kazhdan, Connection of the dual space of a group with the structure of its close subgroups, Functional Analysis and Its Applications 1 (1967), 63–65](https://doi.org/10.1007/BF01075866)
+- [A. Lubotzky, Discrete Groups, Expanding Graphs and Invariant Measures, Birkhäuser, 1994](https://doi.org/10.1007/978-3-0346-0332-4)
+
+### Almost invariant vectors make amenable Kazhdan groups finite
+
+**Remember:** Amenability supplies almost invariant vectors and (T) turns them into a constant in ℓ².
+
+*True by definition.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 43A07. arXiv math.GR, math.RT. Level 3: graduate.
+
+**Definition.** A countable discrete group G has Kazhdan's property (T) if every unitary representation of G with almost invariant vectors has a nonzero invariant vector. A representation has almost invariant vectors if for every finite set Q ⊂ G and every ε &gt; 0 some unit vector is moved by less than ε by each element of Q. G is amenable, in Dixmier's form, if its regular representation on ℓ²(G) has almost invariant vectors.
+
+**Problem.** A countable discrete group that is both amenable and has property (T) is finite.
+
+**How the definition helps.** Amenability gives almost invariant vectors in ℓ²(G), so (T) gives a nonzero invariant vector there. An invariant function on G is constant, and a nonzero constant is square-summable only when G is finite (our own). The work went into the equivalence of Dixmier's condition with the invariant-mean definition.
+
+**Wikipedia:** [Kazhdan's property (T)](https://en.wikipedia.org/wiki/Kazhdan%27s_property_%28T%29), [Amenable group](https://en.wikipedia.org/wiki/Amenable_group). It says: “An amenable group which has property (T) is necessarily compact.”
+
+**Sources:**
+
+- [B. Bekka, P. de la Harpe, A. Valette, Kazhdan's Property (T), Cambridge University Press, 2008](https://doi.org/10.1017/CBO9780511542749)
+
+### Fixed points against proper actions show that Haagerup and Kazhdan groups are compact
+
+**Remember:** A fixed point makes all orbits bounded, and properness turns bounded orbits into compactness.
+
+*True by definition.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations). arXiv math.GR, math.RT. Level 3: graduate.
+
+**Definition.** A locally compact group has the Haagerup property (a-T-menability) if it has a proper continuous affine isometric action on a Hilbert space: for every bounded set B, the elements g with gB meeting B form a relatively compact set. It has property FH if every continuous affine isometric action on a real Hilbert space has a fixed point.
+
+**Problem.** A σ-compact locally compact group with both property (T) and the Haagerup property is compact. In particular an infinite discrete group cannot have both.
+
+**How the definition helps.** Property (T) gives FH, so the proper action has a fixed point x. Every element g then sends the bounded set {x} to itself, and properness says that the elements with this property form a relatively compact set, so the whole group is compact (our own). The work went into the Delorme–Guichardet theorem, which gives FH from (T), and into the equivalence of the proper-action definition with the other definitions of the Haagerup property.
+
+**Wikipedia:** [Haagerup property](https://en.wikipedia.org/wiki/Haagerup_property), [Kazhdan's property (T)](https://en.wikipedia.org/wiki/Kazhdan%27s_property_%28T%29). It says: “if a group has both property (T) and the Haagerup property, then it is compact.”
+
+**Sources:**
+
+- [P.-A. Cherix, M. Cowling, P. Jolissaint, P. Julg, A. Valette, Groups with the Haagerup Property, Birkhäuser, 2001](https://doi.org/10.1007/978-3-0348-8237-8)
+- [B. Bekka, P. de la Harpe, A. Valette, Kazhdan's Property (T), Cambridge University Press, 2008](https://doi.org/10.1017/CBO9780511542749)
+
+### Fixed points on Hilbert space make property (T) survive group extensions
+
+**Remember:** The normal subgroup's fixed points form a Hilbert space on which the quotient acts.
+
+*True by definition. Confidence: medium.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 20E22. arXiv math.GR, math.RT. Level 3: graduate.
+
+**Definition.** A group has property FH if every affine isometric action of it on a real Hilbert space has a fixed point. For countable discrete groups FH is the same as property (T), by the Delorme–Guichardet theorem.
+
+**Problem.** Let N be a normal subgroup of a countable discrete group G. If N and G/N both have property (T), then G has property (T).
+
+**How the definition helps.** With FH the proof is two fixed-point steps: given an affine isometric action of G, the points fixed by N form a nonempty closed affine subspace, by FH for N. Because N is normal, G maps this subspace to itself, and N acts trivially on it, so G/N acts on it by affine isometries and has a fixed point there, which G fixes (our own). The work went into the Delorme–Guichardet theorem. With the almost-invariant-vector definition one must also show that almost invariant vectors can be found among the vectors fixed by N (our own).
+
+**Wikipedia:** [Kazhdan's property (T)](https://en.wikipedia.org/wiki/Kazhdan%27s_property_%28T%29). It says: “The equivalence of (4) and (5) (Property (FH)) is the Delorme-Guichardet theorem.”
+
+**Sources:**
+
+- [B. Bekka, P. de la Harpe, A. Valette, Kazhdan's Property (T), Cambridge University Press, 2008](https://doi.org/10.1017/CBO9780511542749)
+
+### Quotients keep property (T), so a Kazhdan group has finite abelianization
+
+**Remember:** Representations of the quotient are representations of the group.
+
+*True by definition.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 20F65. arXiv math.GR, math.RT. Level 3: graduate.
+
+**Definition.** A countable discrete group G has property (T) if every unitary representation of G with almost invariant vectors has a nonzero invariant vector. A representation has almost invariant vectors if for every finite set Q ⊂ G and every ε &gt; 0 some unit vector is moved by less than ε by each element of Q.
+
+**Problem.** Every quotient of a countable discrete group with property (T) has property (T). Hence such a group has finite abelianization, so neither ℤ nor any nonabelian free group has (T).
+
+**How the definition helps.** A representation of a quotient G/N is a representation of G that is trivial on N, with the same almost invariant vectors and the same invariant vectors, so (T) passes down at once (our own). The abelianization is an abelian, hence amenable, quotient with (T), and an amenable discrete group with (T) is finite. The work went into the facts that abelian groups are amenable and that amenability with (T) forces finiteness.
+
+**Wikipedia:** [Kazhdan's property (T)](https://en.wikipedia.org/wiki/Kazhdan%27s_property_%28T%29). It says: “If G has property (T) then G/\[G, G\] is compact.”
+
+**Sources:**
+
+- [B. Bekka, P. de la Harpe, A. Valette, Kazhdan's Property (T), Cambridge University Press, 2008](https://doi.org/10.1017/CBO9780511542749)
+
 ### Allowing immersed Lie subgroups makes every Lie subalgebra come from a subgroup
 
 **Remember:** Let subgroups wind densely, and every subalgebra gets its subgroup.
@@ -65602,6 +68039,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### Nonpositive curvature of G/K makes all maximal compact subgroups of a semisimple Lie group conjugate
+
+**Remember:** A compact subgroup fixes a point of G/K, and the point stabilizers are the conjugates of K.
+
+*True by definition.* MSC 22E46 (Semisimple Lie groups and their representations), 53C35. arXiv math.GR, math.DG. Level 3: graduate.
+
+**Definition.** A Hadamard manifold is a complete, simply connected Riemannian manifold of nonpositive sectional curvature. For a connected semisimple Lie group G with finite centre, let K be the compact subgroup fixed by a Cartan involution; for SL<sub>n</sub>(ℝ) the involution is the inverse transpose and K = SO(n). The symmetric space of G is G/K with a G-invariant Riemannian metric.
+
+**Problem.** Let G be a connected semisimple Lie group with finite centre. Every compact subgroup of G lies in a conjugate of K, so K is a maximal compact subgroup and all maximal compact subgroups of G are conjugate.
+
+**How the definition helps.** The symmetric space G/K is a Hadamard manifold on which G acts by isometries, so a compact subgroup H has bounded orbits and fixes the circumcentre g·o of one of them, where o is the point with stabilizer K. The stabilizer of g·o is gKg<sup>-1</sup>, so H lies in gKg<sup>-1</sup> (our own). The work went into showing that G/K is a Hadamard space, which the page derives from Mostow's estimate on the exponential map, and into the fixed point theorem of Cartan and of Bruhat and Tits.
+
+**Wikipedia:** [Maximal compact subgroup](https://en.wikipedia.org/wiki/Maximal_compact_subgroup). It says: “In particular a compact group acting by isometries must fix the circumcenter of each of its orbits.”
+
+**Sources:**
+
+- [M. R. Bridson and A. Haefliger, Metric Spaces of Non-Positive Curvature, Grundlehren der mathematischen Wissenschaften 319, Springer, 1999](https://doi.org/10.1007/978-3-662-12494-9)
+
 ### Brackets give coadjoint symplectic forms
 
 **Remember:** Pair the point of the orbit with the bracket of two directions.
@@ -65700,6 +68155,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Arunava Mandal and Riddhi Shah, Cartan subgroups in connected locally compact groups (2023), Lemma 8.1](https://arxiv.org/abs/2310.15564v1)
 
+### Tidy subgroups make the modular function a ratio of scales
+
+**Remember:** Measure one tidy subgroup and both indices are scales.
+
+*True by definition. Confidence: medium.* MSC 22D05 (General properties and structure of locally compact groups), 22D45. arXiv math.GR. Level 4: research.
+
+**Definition.** In a totally disconnected locally compact group G, the scale s(x) of an element x is the least value of the index \[xUx<sup>-1</sup> : xUx<sup>-1</sup> ∩ U\] over all compact open subgroups U. A compact open subgroup is tidy for x if it attains this least value.
+
+**Problem.** For every element x of a totally disconnected locally compact group, the modular function is Δ(x) = s(x)/s(x<sup>-1</sup>), where Δ(x) is the factor by which conjugation by x multiplies Haar measure. So the group is unimodular exactly when s(x) = s(x<sup>-1</sup>) for every x.
+
+**How the definition helps.** For every compact open subgroup U, counting cosets of xUx<sup>-1</sup> ∩ U gives Δ(x) = \[xUx<sup>-1</sup> : xUx<sup>-1</sup> ∩ U\] / \[U : xUx<sup>-1</sup> ∩ U\], and the second index equals \[x<sup>-1</sup>Ux : x<sup>-1</sup>Ux ∩ U\], the index that defines s(x<sup>-1</sup>) (our own). The ratio is the same for every U, so a subgroup that is tidy for x gives the least value of both indices, and these are s(x) and s(x<sup>-1</sup>) (our own). The work goes into van Dantzig's theorem that compact open subgroups exist, and into Willis's theorem that the tidy subgroups are exactly those with the structure U = U\_+U\_− = U\_−U\_+ by which Wikipedia defines them; that theorem is what makes the scale computable.
+
+**Wikipedia:** [Totally disconnected group](https://en.wikipedia.org/wiki/Totally_disconnected_group). It says: “The modular function on G is given by Δ(x)=s(x)s(x<sup>-1</sup>)<sup>-1</sup>.”
+
+**Sources:**
+
+- [G. A. Willis, The structure of totally disconnected, locally compact groups, Mathematische Annalen 300 (1994), 341–363](https://doi.org/10.1007/BF01450491)
+- [G. A. Willis, Further properties of the scale function on a totally disconnected group, Journal of Algebra 237 (2001), 142–164](https://doi.org/10.1006/jabr.2000.8584)
+
 ### Translation-like actions make a Burnside-type theorem true for locally compact groups
 
 **Remember:** Ask for bounded integer steps, not an element of infinite order.
@@ -65749,6 +68223,97 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Paper or page:** [Cayley--Abels graphs and invariants of totally disconnected, locally compact groups](https://arxiv.org/abs/2105.12630). It says: “If g ∈ G then s(g) = limₙ→∞ \|(αgⁿ)G₍α₎\|¹⁄ⁿ”
 
 **Sources:** none listed.
+
+### Counting separating edges makes groups acting properly on trees a-T-menable
+
+**Remember:** Tree distance is a squared Hilbert distance, so it is a negative definite length.
+
+*True by definition.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 20E08, 43A35. arXiv math.GR, math.OA. Level 4: research.
+
+**Definition.** A countable group G has the Haagerup property if it has a proper conditionally negative definite function ψ: G → \[0, ∞). Conditionally negative definite, with ψ(e) = 0, means that ψ(h⁻¹g) = ‖ξ<sub>g</sub> − ξ<sub>h</sub>‖² for some vectors ξ<sub>g</sub> in a real Hilbert space, and proper means that each set {g : ψ(g) ≤ R} is finite.
+
+**Problem.** Let a countable group G act on a tree so that, for each vertex v and each R, only finitely many g in G have d(v, gv) ≤ R. Then G has the Haagerup property; in particular finitely generated free groups have it (Haagerup).
+
+**How the definition helps.** For a vertex x let χ<sub>x</sub> be the indicator of the oriented edges that point towards x. Then ‖χ<sub>x</sub> − χ<sub>y</sub>‖² is twice the number of edges that separate x from y, which is twice the tree distance (our own). So ψ(g) = d(v, gv) has the form ‖ξ<sub>g</sub> − ξ<sub>h</sub>‖² with ξ<sub>g</sub> = (χ<sub>gv</sub> − χ<sub>v</sub>)/√2, and it is proper by the condition on the action. The work went into the equivalence of this definition with the proper affine action and with Haagerup's approximation property, which is what the applications use.
+
+**Wikipedia:** [Haagerup property](https://en.wikipedia.org/wiki/Haagerup_property). It says: “There is a proper continuous conditionally negative definite function”
+
+**Sources:**
+
+- [U. Haagerup, An example of a non nuclear C\*-algebra, which has the metric approximation property, Inventiones Mathematicae 50 (1978), 279–293](https://doi.org/10.1007/BF01410082)
+- [P.-A. Cherix, M. Cowling, P. Jolissaint, P. Julg, A. Valette, Groups with the Haagerup Property, Birkhäuser, 2001](https://doi.org/10.1007/978-3-0348-8237-8)
+
+### Defining a-T-menability by a proper affine action makes the orbit map a coarse embedding
+
+**Remember:** The orbit of zero under a proper affine action is already the embedding.
+
+*True by definition.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 46B85, 20F65. arXiv math.GR, math.OA. Level 4: research.
+
+**Definition.** A countable group is a-T-menable, or has the Haagerup property, if it has a proper affine isometric action on a Hilbert space: g·v = π(g)v + b(g) with π a unitary representation, and ‖b(g)‖ → ∞ as g leaves every finite set. A coarse embedding of a metric space into a Hilbert space is a map f with ρ\_−(d(x,y)) ≤ ‖f(x) − f(y)‖ ≤ ρ\_+(d(x,y)) for nondecreasing functions ρ\_− and ρ\_+, where ρ\_−(t) → ∞ as t → ∞.
+
+**Problem.** Every finitely generated a-T-menable group, with a word metric, has a coarse embedding into a Hilbert space. This covers finitely generated amenable groups, Coxeter groups, and groups that act properly on trees or on CAT(0) cube complexes.
+
+**How the definition helps.** The orbit map g ↦ b(g) = g·0 is the embedding: since the action is isometric, ‖b(g) − b(h)‖ = ‖b(h<sup>-1</sup>g)‖, which depends only on h<sup>-1</sup>g (our own). The triangle inequality bounds this by a constant times the word length of h<sup>-1</sup>g, and properness makes it tend to infinity with that length, which gives ρ\_+ and ρ\_− (our own). The other definitions, by positive definite functions or by unitary representations whose coefficients vanish at infinity, do not show a map into Hilbert space directly (our own). The work went into the equivalence of the definitions and into building a proper action for each class, for example from walls in trees and cube complexes (our own).
+
+**Wikipedia:** [Haagerup property](https://en.wikipedia.org/wiki/Haagerup_property). It says: “Groups with the Haagerup property are also uniformly embeddable into a Hilbert space.”
+
+**Sources:**
+
+- [P.-A. Cherix, M. Cowling, P. Jolissaint, P. Julg and A. Valette, Groups with the Haagerup Property: Gromov's a-T-menability, Progress in Mathematics 197, Birkhäuser (2001)](https://doi.org/10.1007/978-3-0348-8237-8)
+
+### Fixed points on Hilbert space give Kazhdan groups fixed points on trees
+
+**Remember:** A tree sits inside a Hilbert space with distance as squared norm.
+
+*True by definition.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 20E08. arXiv math.GR. Level 4: research.
+
+**Definition.** A group has property FH if every affine isometric action of it on a real Hilbert space has a fixed point; for countable groups this is equivalent to property (T), by the Delorme–Guichardet theorem. A group has Serre's property FA if every action of it on a tree that inverts no edge fixes a vertex.
+
+**Problem.** Watatani's theorem: every countable group with property (T) has property FA. So it is not an amalgamated free product or an HNN extension in a nontrivial way.
+
+**How the definition helps.** A tree embeds in a Hilbert space with squared distance equal to twice the tree distance: send each vertex x to the indicator of the oriented edges that point towards x. Two such indicators differ on exactly the oriented edges between the two vertices, so the tree action becomes an affine isometric action on ℓ² of the oriented edges (our own). FH gives a fixed point there, so every orbit in the tree is bounded, and a group with a bounded orbit in a tree fixes a vertex when it inverts no edge. The work went into the Delorme–Guichardet theorem, which links FH to the almost-invariant-vector definition of (T).
+
+**Wikipedia:** [Serre's property FA](https://en.wikipedia.org/wiki/Serre%27s_property_FA), [Kazhdan's property (T)](https://en.wikipedia.org/wiki/Kazhdan%27s_property_%28T%29). It says: “It is a theorem of Watatani that Kazhdan's property (T) implies property FA, but not conversely.”
+
+**Sources:**
+
+- [B. Bekka, P. de la Harpe, A. Valette, Kazhdan's Property (T), Cambridge University Press, 2008](https://doi.org/10.1017/CBO9780511542749)
+
+### Property (τ) asks for a spectral gap only where expanders need one
+
+**Remember:** Isolate the trivial representation only among the finite quotients you care about.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 05C48, 11F72. arXiv math.GR, math.NT. Level 4: research.
+
+**Definition.** Let G be a group with finite generating set S, and let N<sub>i</sub> be a family of normal subgroups of finite index. G has property (τ) with respect to the N<sub>i</sub> if there is ε &gt; 0 such that, in every unitary representation of G that factors through some quotient G/N<sub>i</sub> and has no nonzero invariant vector, every unit vector is moved a distance at least ε by some element of S. Property (T) asks the same of all unitary representations of G.
+
+**Problem.** The Cayley graphs of the quotients G/N<sub>i</sub> with respect to the image of S form an expander family (each vertex set with at most half the vertices has at least c times its size in edges leaving it, for one c &gt; 0) exactly when G has property (τ) with respect to the N<sub>i</sub>. By Selberg's theorem SL<sub>2</sub>(ℤ) has property (τ) with respect to its principal congruence subgroups, so the Cayley graphs of the groups SL<sub>2</sub>(ℤ/pℤ) for a fixed generating set of SL<sub>2</sub>(ℤ) are expanders, although SL<sub>2</sub>(ℤ) does not have property (T).
+
+**How the definition helps.** A representation that factors through the finite group G/N<sub>i</sub> is built from pieces of the functions on G/N<sub>i</sub>, so property (τ) is one Kazhdan constant for the mean-zero functions on all the quotients, which is the only place where expansion needs it (our own). The constant gives expansion by testing it on indicator functions, and the converse is the discrete Cheeger inequality. Property (T) fails for SL<sub>2</sub>(ℤ) because it has a free subgroup of finite index, which maps onto ℤ (our own). The work went into Selberg's 3/16 theorem on the Laplacian of congruence quotients of the hyperbolic plane, and into its transfer to the Cayley graphs.
+
+**Wikipedia:** [Kazhdan's property (T)](https://en.wikipedia.org/wiki/Kazhdan%27s_property_%28T%29). It says: “although SL(2,Z) has property (τ) with respect to principal congruence subgroups, by Selberg's theorem”
+
+**Sources:**
+
+- [A. Lubotzky, Discrete Groups, Expanding Graphs and Invariant Measures, Birkhäuser, 1994](https://doi.org/10.1007/978-3-0346-0332-4)
+
+### The C<sub>0</sub>-representation definition of the Haagerup property makes amenable groups a-T-menable
+
+**Remember:** The regular representation already has both properties when the group is amenable.
+
+*True by definition.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 43A07. arXiv math.GR, math.RT. Level 4: research.
+
+**Definition.** A second countable locally compact group G has the Haagerup property if it has a strongly continuous unitary representation with two properties. It weakly contains the trivial representation, that is, it has unit vectors that are almost invariant on every compact set, and all its matrix coefficients g ↦ ⟨π(g)ξ, η⟩ vanish at infinity on G.
+
+**Problem.** Every amenable second countable locally compact group has the Haagerup property. So it has a proper continuous affine isometric action on a Hilbert space (Bekka, Cherix and Valette).
+
+**How the definition helps.** The regular representation on L²(G) already has both properties when G is amenable. Its coefficients vanish at infinity, as one sees first for compactly supported functions (our own), and for an amenable group it weakly contains the trivial representation (Hulanicki–Reiter). The work went into the theorem that this definition agrees with the proper-action definition, and into the representation characterization of amenability.
+
+**Wikipedia:** [Haagerup property](https://en.wikipedia.org/wiki/Haagerup_property), [Amenable group](https://en.wikipedia.org/wiki/Amenable_group). It says: “There is a strongly continuous unitary representation of G which weakly contains the trivial representation and whose matrix coefficients vanish at infinity on G.”
+
+**Sources:**
+
+- [P.-A. Cherix, M. Cowling, P. Jolissaint, P. Julg, A. Valette, Groups with the Haagerup Property, Birkhäuser, 2001](https://doi.org/10.1007/978-3-0348-8237-8)
 
 ### Synthetic Maurer–Cartan forms make flatness the identity x⁻¹y·y⁻¹z = x⁻¹z
 
@@ -65801,6 +68366,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Gioacchino Antonelli and Enrico Le Donne, Polynomial and horizontally polynomial functions on Lie groups (2020), Proposition 5.1](https://arxiv.org/abs/2011.13665v1)
+
+### The commensurator lets Margulis state arithmeticity as a density condition
+
+**Remember:** Arithmetic lattices have many hidden symmetries up to finite index, and only they do.
+
+*Makes the theorem clean to state or prove.* MSC 22E40 (Discrete subgroups of Lie groups), 20G30, 20F65. arXiv math.GR. Level 4: research.
+
+**Definition.** The commensurator of a subgroup Γ of a group G is Comm<sub>G</sub>(Γ) = {g ∈ G : gΓg<sup>−1</sup> ∩ Γ has finite index in both Γ and gΓg<sup>−1</sup>}. It is the set of elements whose conjugation changes Γ only up to finite index.
+
+**Problem.** Let Γ be an irreducible lattice (a discrete subgroup of finite covolume) in a connected semisimple Lie group G with trivial centre and no compact factors. Then Γ is arithmetic if and only if its commensurator is dense in G (Margulis).
+
+**How the definition helps.** Arithmetic lattices are defined only up to commensurability, and commensurable subgroups have the same commensurator (our own), so density of the commensurator is a condition that fits the notion. One direction is short: the commensurator of SL(n, ℤ) in SL(n, ℝ) contains SL(n, ℚ), which is dense, and other arithmetic lattices behave the same way. The converse carries the work: Margulis proves a superrigidity theorem for lattices with dense commensurator and uses it to build the ℚ-structure that makes Γ arithmetic.
+
+**Wikipedia:** [Commensurability (group theory)](https://en.wikipedia.org/wiki/Commensurability_%28group_theory%29). It says: “Grigory Margulis showed that the commensurator of a lattice Γ in a semisimple Lie group G is dense in G if and only if Γ is an arithmetic subgroup of G.”
+
+**Sources:**
+
+- [G. A. Margulis, Discrete Subgroups of Semisimple Lie Groups (1991)](https://doi.org/10.1007/978-3-642-51445-6)
 
 ### Locally smooth cochains let Lie group cohomology see all central extensions
 
@@ -72595,6 +75178,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [L. de Branges, A proof of the Bieberbach conjecture, Acta Mathematica 154 (1985)](https://doi.org/10.1007/BF02392821)
 
+### A Beltrami coefficient factors every planar quasiregular map into a holomorphic map after a quasiconformal one
+
+**Remember:** Straighten the ellipse field with a homeomorphism, and what is left is holomorphic.
+
+*True by definition. Confidence: medium.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30C65. arXiv math.CV. Level 3: graduate.
+
+**Definition.** A quasiregular map on a plane domain is a non-constant continuous map f with locally square-integrable weak derivatives and \|f<sub>z</sub>̄\| ≤ k\|f<sub>z</sub>\| almost everywhere, for some k &lt; 1, where f<sub>z</sub> = (f<sub>x</sub> − i f<sub>y</sub>)/2 and f<sub>z</sub>̄ = (f<sub>x</sub> + i f<sub>y</sub>)/2; it need not be injective. Its Beltrami coefficient is μ = f<sub>z</sub>̄/f<sub>z</sub>, set to 0 where f<sub>z</sub> = 0. The injective quasiregular maps are the quasiconformal maps.
+
+**Problem.** Every quasiregular map f on a plane domain is g ∘ h with h a quasiconformal homeomorphism and g holomorphic (Stoilow factorization). So quasiregular maps in the plane are open and discrete, like holomorphic functions: they send open sets to open sets, and the preimage of each point consists of isolated points.
+
+**How the definition helps.** By the measurable Riemann mapping theorem there is a quasiconformal homeomorphism h with the same Beltrami coefficient μ as f, and then g = f ∘ h⁻¹ has Beltrami coefficient 0, so it is holomorphic by Weyl's lemma (our own). The map f = g ∘ h is open and discrete because g is. The work went into the measurable Riemann mapping theorem and into the chain rule for these weakly differentiable maps (our own); in higher dimensions there is no such factorization, and openness and discreteness is a hard theorem of Reshetnyak.
+
+**Wikipedia:** [Quasiregular map](https://en.wikipedia.org/wiki/Quasiregular_map). It says: “The fundamental theorem about quasiregular maps was proved by Reshetnyak: Quasiregular maps are open and discrete. … every continuous open and discrete map of a plane domain to the plane can be pre-composed with a homeomorphism, so that the result is an analytic function. This is a theorem of Simion Stoilov.”
+
+**Sources:**
+
+- [Kari Astala, Tadeusz Iwaniec, Gaven Martin, Elliptic Partial Differential Equations and Quasiconformal Mappings in the Plane, Princeton University Press (2009)](https://doi.org/10.1515/9781400830114)
+- [O. Lehto, K. I. Virtanen, Quasiconformal Mappings in the Plane, second edition, Springer (1973)](https://doi.org/10.1007/978-3-642-65513-5)
+
 ### Curve modulus multiplies distortion bounds
 
 **Remember:** Two distortions multiply, and reversing a map swaps the bounds.
@@ -72649,6 +75251,137 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [C. B. Morrey, On the solutions of quasi-linear elliptic partial differential equations, Transactions of the American Mathematical Society 43 (1938)](https://doi.org/10.1090/s0002-9947-1938-1501936-8)
 - [L. Ahlfors and L. Bers, Riemann's Mapping Theorem for Variable Metrics, Annals of Mathematics 72 (1960)](https://doi.org/10.2307/1970141)
+
+### Quadrilateral moduli make boundary maps of quasiconformal maps quasisymmetric
+
+**Remember:** Three equally spaced points and ∞ mark a square, and a quasiconformal map keeps it nearly square.
+
+*True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60. arXiv math.CV. Level 3: graduate.
+
+**Definition.** A homeomorphism of the upper half-plane is K-quasiconformal if it changes the modulus of every quadrilateral by a factor between 1/K and K. Here a quadrilateral is a Jordan domain with four marked boundary points, and its modulus is the side ratio of the rectangle onto which it maps conformally. An increasing homeomorphism h of the real line is quasisymmetric if there is M ≥ 1 with 1/M ≤ (h(x + t) − h(x))/(h(x) − h(x − t)) ≤ M for all x and all t &gt; 0.
+
+**Problem.** An increasing homeomorphism of the real line is the boundary map of a quasiconformal self-map of the upper half-plane that fixes ∞ exactly when it is quasisymmetric (Beurling and Ahlfors). In the disc model, the circle homeomorphisms induced by quasiconformal self-maps of the disc are exactly the quasisymmetric ones.
+
+**How the definition helps.** The half-plane with marked points x − t, x, x + t and ∞ is a quadrilateral of modulus 1 by symmetry, and its image has marked points h(x − t), h(x), h(x + t) and ∞ and modulus between 1/K and K (our own). That modulus is an increasing function of the ratio in the definition of quasisymmetry, so the ratio is bounded in terms of K alone (our own). The work went into the converse, for which Beurling and Ahlfors write down an explicit quasiconformal extension of a quasisymmetric map, and into the fact that a quasiconformal self-map of the half-plane extends continuously to the boundary (our own).
+
+**Wikipedia:** [Schwarzian derivative](https://en.wikipedia.org/wiki/Schwarzian_derivative), [Quasisymmetric map](https://en.wikipedia.org/wiki/Quasisymmetric_map). It says: “In fact the homeomorphisms of S¹ induced by quasiconformal self-maps of D are precisely the quasisymmetric homeomorphisms of S¹; these are exactly homeomorphisms which do not send four points with cross ratio 1/2 to points with cross ratio near 1 or 0.”
+
+**Sources:**
+
+- [A. Beurling, L. Ahlfors, The boundary correspondence under quasiconformal mappings, Acta Mathematica 96 (1956), 125–142](https://doi.org/10.1007/BF02392360)
+- [Lars V. Ahlfors, Lectures on Quasiconformal Mappings, second edition, University Lecture Series 38, American Mathematical Society (2006)](https://doi.org/10.1090/ulect/038)
+
+### Quasiconformal reflections extend conformal maps onto quasidiscs to the whole sphere
+
+**Remember:** Reflect in the circle, map, and reflect back in the quasicircle.
+
+*True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30C35. arXiv math.CV. Level 3: graduate.
+
+**Definition.** A quasicircle is the image of a circle under a quasiconformal homeomorphism of the Riemann sphere, that is, a homeomorphism that distorts small circles to ellipses of bounded axis ratio; a quasidisc is the inside of a quasicircle. A quasiconformal reflection in a Jordan curve is an orientation-reversing quasiconformal map of the sphere that is its own inverse, fixes each point of the curve and swaps the two sides.
+
+**Problem.** Every conformal map f from the unit disc onto a quasidisc extends to a quasiconformal homeomorphism of the Riemann sphere. One extension is f(z) = R<sub>1</sub>(f(R<sub>0</sub>(z))) for \|z\| &gt; 1, where R<sub>0</sub>(z) = 1/z̄ and R<sub>1</sub> is a quasiconformal reflection in the boundary of the quasidisc.
+
+**How the definition helps.** If the quasicircle is φ(unit circle) with φ quasiconformal, then R<sub>1</sub> = φ ∘ R<sub>0</sub> ∘ φ⁻¹ is a quasiconformal reflection, so reflections exist by the definition of a quasicircle. The formula R<sub>1</sub> ∘ f ∘ R<sub>0</sub> is then a composition of quasiconformal maps that agrees with f on the circle, because R<sub>0</sub> and R<sub>1</sub> fix their curves. The work went into the boundary behaviour of f and the fact that a homeomorphism that is quasiconformal off a circle is quasiconformal (our own), and into Ahlfors's converse that a Jordan curve with a quasiconformal reflection is a quasicircle.
+
+**Wikipedia:** [Quasicircle](https://en.wikipedia.org/wiki/Quasicircle). It says: “Since the map R<sub>0</sub>(z) = 1/z̄ provides such a reflection for the unit circle, any quasicircle admits a quasiconformal reflection. Ahlfors (1963) proved that this property characterizes quasicircles.”
+
+**Sources:**
+
+- [Lars V. Ahlfors, Quasiconformal reflections, Acta Mathematica 109 (1963), 291–301](https://doi.org/10.1007/BF02391816)
+- [Olli Lehto, Univalent Functions and Teichmüller Spaces, Graduate Texts in Mathematics 109, Springer (1987)](https://doi.org/10.1007/978-1-4613-8652-0)
+
+### The Beltrami coefficient of a metric turns the search for isothermal coordinates into a linear equation
+
+**Remember:** Write the metric as λ\|dz + μ dz̄\|², and conformal coordinates are the solutions of w<sub>z</sub>̄ = μw<sub>z</sub>.
+
+*True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane), 53B20. arXiv math.CV, math.DG. Level 3: graduate.
+
+**Definition.** Write a Riemannian metric on a plane domain as ds² = E dx² + 2F dx dy + G dy² = λ\|dz + μ dz̄\|² with λ &gt; 0. The complex function μ = (E − G + 2iF)/(E + G + 2√(EG − F²)) is the Beltrami coefficient of the metric, and \|μ\| &lt; 1. Isothermal coordinates are coordinates (u, v) in which the metric is a positive function times du² + dv².
+
+**Problem.** An orientation-preserving diffeomorphism w = u + iv gives isothermal coordinates for a smooth metric exactly when it solves the Beltrami equation w<sub>z</sub>̄ = μw<sub>z</sub>, where w<sub>z</sub> = (w<sub>x</sub> − i w<sub>y</sub>)/2 and w<sub>z</sub>̄ = (w<sub>x</sub> + i w<sub>y</sub>)/2. This equation has local solutions that are diffeomorphisms, so every Riemannian metric on a surface has isothermal coordinates near each point, and every oriented Riemannian surface is a Riemann surface.
+
+**How the definition helps.** The pull-back of \|dw\|² is \|w<sub>z</sub>\|²·\|dz + (w<sub>z</sub>̄/w<sub>z</sub>) dz̄\|², so it is a positive multiple of the given metric exactly when w<sub>z</sub>̄/w<sub>z</sub> = μ. The unknown scale factor drops out, and a quadratic condition on the four partial derivatives of u and v becomes one complex linear equation. The work went into solving that equation: Gauss did it for real-analytic metrics, and Lichtenstein, building on Korn, for smooth and Hölder continuous ones. Morrey, and later Ahlfors and Bers, solved it for a μ that is only measurable, where the solutions are no longer coordinate charts in the usual sense.
+
+**Wikipedia:** [Beltrami equation](https://en.wikipedia.org/wiki/Beltrami_equation), [Isothermal coordinates](https://en.wikipedia.org/wiki/Isothermal_coordinates). It says: “Thus, the local coordinate system given by a diffeomorphism f is isothermal just when f solves the Beltrami equation for μ(z).”
+
+**Sources:**
+
+- [Shiing-shen Chern, An elementary proof of the existence of isothermal parameters on a surface, Proceedings of the American Mathematical Society 6 (1955), 771–782](https://doi.org/10.1090/S0002-9939-1955-0074856-1)
+- [Lars Ahlfors, Lipman Bers, Riemann's mapping theorem for variable metrics, Annals of Mathematics 72 (1960), 385–404](https://doi.org/10.2307/1970141)
+
+### The composition formula turns the distortion of G ∘ F⁻¹ into a hyperbolic distance between Beltrami coefficients
+
+**Remember:** Beltrami coefficients live in the hyperbolic disc, and distortion is the distance between them.
+
+*True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60, 30F45. arXiv math.CV. Level 3: graduate.
+
+**Definition.** The Beltrami coefficient of an orientation-preserving diffeomorphism F between plane domains is μ<sub>F</sub> = F<sub>z</sub>̄/F<sub>z</sub>, where F<sub>z</sub> = (F<sub>x</sub> − i F<sub>y</sub>)/2 and F<sub>z</sub>̄ = (F<sub>x</sub> + i F<sub>y</sub>)/2; it is a function with values in the open unit disc. The dilatation of F at a point is K<sub>F</sub> = (1 + \|μ<sub>F</sub>\|)/(1 − \|μ<sub>F</sub>\|), the axis ratio of the ellipse that the derivative of F makes from a circle. The unit disc carries the hyperbolic distance d(a, b) = log((1 + r)/(1 − r)), where r = \|a − b\|/\|1 − āb\|.
+
+**Problem.** For two such diffeomorphisms F and G of the same domain, log K of the map G ∘ F⁻¹ at the point F(z) equals the hyperbolic distance between μ<sub>F</sub>(z) and μ<sub>G</sub>(z). So the dilatation of G ∘ F⁻¹ is at most K<sub>F</sub>·K<sub>G</sub>, with equality at a point exactly when μ<sub>F</sub> and μ<sub>G</sub> there point in opposite directions or one of them is 0.
+
+**How the definition helps.** The chain rule gives μ of G ∘ F⁻¹ at F(z) as (F<sub>z</sub>/F̄<sub>z</sub>)·(μ<sub>G</sub> − μ<sub>F</sub>)/(1 − μ̄<sub>F</sub>μ<sub>G</sub>) at z, where F̄<sub>z</sub> and μ̄<sub>F</sub> are the complex conjugates of F<sub>z</sub> and μ<sub>F</sub>, so the first factor has absolute value 1. The second factor is the image of μ<sub>G</sub>(z) under the disc automorphism that moves μ<sub>F</sub>(z) to 0, so its absolute value r gives log((1 + r)/(1 − r)) = d(μ<sub>F</sub>(z), μ<sub>G</sub>(z)) (our own). The bound K<sub>F</sub>·K<sub>G</sub> and its equality case are the triangle inequality through the point 0 (our own); the work is in the chain rule, and for maps with only weak derivatives in the proof that it holds almost everywhere (our own).
+
+**Wikipedia:** [Douady–Earle extension](https://en.wikipedia.org/wiki/Douady%E2%80%93Earle_extension), [Beltrami equation](https://en.wikipedia.org/wiki/Beltrami_equation). It says: “If F and G are diffeomorphisms of the disk, then μ<sub>G∘F⁻¹</sub>∘F = (F<sub>z</sub>/F̄<sub>z</sub>)·(μ<sub>G</sub> − μ<sub>F</sub>)/(1 − μ̄<sub>F</sub>μ<sub>G</sub>).”
+
+**Sources:**
+
+- [Lars V. Ahlfors, Lectures on Quasiconformal Mappings, second edition, University Lecture Series 38, American Mathematical Society (2006)](https://doi.org/10.1090/ulect/038)
+
+### The extremal length definition of distortion gives Grötzsch's rectangle bound at once
+
+**Remember:** A K-quasiconformal map changes the shape a/b of a rectangle by at most the factor K.
+
+*True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30C75. arXiv math.CV. Level 3: graduate.
+
+**Definition.** The extremal length of a family Γ of curves in a plane domain is the supremum of L(ρ)²/A(ρ) over weights ρ ≥ 0 of finite positive area, where L(ρ) is the least ρ-length of a curve of Γ and A(ρ) = ∫ρ² dA is the ρ-area. A homeomorphism f between plane domains is K-quasiconformal if the extremal length of every curve family Γ is at most K times the extremal length of its image family f(Γ). The analytic definition instead asks that the derivative of f send small circles to ellipses with axis ratio at most K.
+
+**Problem.** Let f be a K-quasiconformal map from an a × b rectangle onto an a′ × b′ rectangle that extends to a homeomorphism of the closed rectangles and sends each side to the matching side. Then (a/b)/K ≤ a′/b′ ≤ K(a/b), so no such map has a smaller dilatation than the affine stretch between the two rectangles (Grötzsch).
+
+**How the definition helps.** The curves that join the two vertical sides have extremal length a/b, and f carries them to the curves that join the vertical sides of the image, so the definition gives a/b ≤ K·a′/b′ at once (our own). The curves that join the horizontal sides give the other bound in the same way (our own). The work went into the computation that the rectangle has extremal length a/b, which is Grötzsch's length–area argument, and into the theorem that this definition agrees with the analytic one, under which the affine stretch has K equal to the quotient of the two shapes (our own).
+
+**Wikipedia:** [Quasiconformal mapping](https://en.wikipedia.org/wiki/Quasiconformal_mapping), [Extremal length](https://en.wikipedia.org/wiki/Extremal_length). It says: “A definition based on the notion of extremal length is as follows. If there is a finite K such that for every collection Γ of curves in D the extremal length of Γ is at most K times the extremal length of {f o γ : γ ∈ Γ}. Then f is K-quasiconformal.”
+
+**Sources:**
+
+- [Lars V. Ahlfors, Lectures on Quasiconformal Mappings, second edition, University Lecture Series 38, American Mathematical Society (2006)](https://doi.org/10.1090/ulect/038)
+- [O. Lehto, K. I. Virtanen, Quasiconformal Mappings in the Plane, second edition, Springer (1973)](https://doi.org/10.1007/978-3-642-65513-5)
+
+### The quadrilateral definition makes limits of K-quasiconformal maps K-quasiconformal
+
+**Remember:** An inequality between moduli survives uniform limits, but derivatives do not.
+
+*True by definition. Confidence: medium.* MSC 30C62 (Quasiconformal mappings in the complex plane). arXiv math.CV. Level 3: graduate.
+
+**Definition.** A quadrilateral Q is a Jordan domain with four marked boundary points, and its modulus M(Q) is the side ratio of the rectangle onto which Q maps conformally with the marked points sent to the corners. An orientation-preserving homeomorphism f between plane domains is K-quasiconformal if M(f(Q)) ≤ K·M(Q) for every quadrilateral Q whose closure lies in the domain. The analytic definition instead asks for weak derivatives with \|f<sub>z</sub>̄\| ≤ k\|f<sub>z</sub>\| almost everywhere, where f<sub>z</sub> = (f<sub>x</sub> − i f<sub>y</sub>)/2, f<sub>z</sub>̄ = (f<sub>x</sub> + i f<sub>y</sub>)/2 and k = (K − 1)/(K + 1).
+
+**Problem.** If K-quasiconformal maps converge locally uniformly to a homeomorphism, then the limit is K-quasiconformal. As a result, the K-quasiconformal maps of the plane onto itself that fix 0 and 1 form a compact family.
+
+**How the definition helps.** Under locally uniform convergence the quadrilaterals f<sub>n</sub>(Q) converge to f(Q), and the modulus depends continuously on the quadrilateral, so the inequality M(f<sub>n</sub>(Q)) ≤ K·M(Q) passes to the limit (our own). The analytic definition gives no such argument, because the derivatives of the maps f<sub>n</sub> need not converge (our own). The work went into the continuity of the modulus, into the equicontinuity of normalized K-quasiconformal maps and the injectivity of their limits, and into the theorem that the two definitions agree (our own).
+
+**Wikipedia:** [Quasiconformal mapping](https://en.wikipedia.org/wiki/Quasiconformal_mapping). It says: “The space of K-quasiconformal mappings from the complex plane to itself mapping three distinct points to three given points is compact.”
+
+**Sources:**
+
+- [O. Lehto, K. I. Virtanen, Quasiconformal Mappings in the Plane, second edition, Springer (1973)](https://doi.org/10.1007/978-3-642-65513-5)
+
+### The three-point condition makes bi-Lipschitz images of circles quasicircles
+
+**Remember:** A curve that never doubles back too far is a quasicircle, and no map of the plane is needed to check it.
+
+*True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane). arXiv math.CV. Level 3: graduate.
+
+**Definition.** A Jordan curve in the plane has bounded turning if there is a constant C such that any two points z<sub>1</sub>, z<sub>2</sub> of the curve are joined by an arc of the curve on which every point z<sub>3</sub> satisfies \|z<sub>1</sub> − z<sub>3</sub>\| + \|z<sub>3</sub> − z<sub>2</sub>\| ≤ C\|z<sub>1</sub> − z<sub>2</sub>\|. By a theorem of Ahlfors this can be taken as the definition of a quasicircle. The other definition, as the image of a circle under a quasiconformal homeomorphism of the plane (one that distorts small circles to ellipses of bounded axis ratio), asks for a map of the whole plane.
+
+**Problem.** Let f be a bi-Lipschitz map from the unit circle into the plane, so that C<sub>1</sub>\|s − t\| ≤ \|f(s) − f(t)\| ≤ C<sub>2</sub>\|s − t\| for all s and t. Then the image of f is a quasicircle; for example every simple closed polygon is a quasicircle.
+
+**How the definition helps.** For z<sub>3</sub> = f(u) with u on the shorter circular arc from s to t, \|f(s) − f(u)\| + \|f(u) − f(t)\| ≤ C<sub>2</sub>(\|s − u\| + \|u − t\|) ≤ (π/2)C<sub>2</sub>\|s − t\| ≤ (πC<sub>2</sub>/(2C<sub>1</sub>))\|f(s) − f(t)\| (our own). So bounded turning holds with C = πC<sub>2</sub>/(2C<sub>1</sub>), and no map of the plane has to be built. The work went into Ahlfors's theorem that bounded turning characterizes quasicircles; with the other definition one would have to extend f to a quasiconformal map of the plane.
+
+**Wikipedia:** [Quasicircle](https://en.wikipedia.org/wiki/Quasicircle). It says: “These metric characterizations imply that an arc or closed curve is quasiconformal whenever it arises as the image of an interval or the circle under a bi-Lipschitz map f”
+
+**Sources:**
+
+- [Lars V. Ahlfors, Quasiconformal reflections, Acta Mathematica 109 (1963), 291–301](https://doi.org/10.1007/BF02391816)
+- [O. Lehto, K. I. Virtanen, Quasiconformal Mappings in the Plane, second edition, Springer (1973)](https://doi.org/10.1007/978-3-642-65513-5)
 
 ### Curve modulus is subadditive
 
@@ -72968,6 +75701,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### Hyperbolic area turns Hurwitz's bound 84(g − 1) into a division of two areas
+
+**Remember:** The order of the group is the area of the surface divided by the area of the quotient.
+
+*True by definition.* MSC 30F10 (Compact Riemann surfaces and uniformization), 14H37. arXiv math.CV, math.GT. Level 3: graduate.
+
+**Definition.** A compact Riemann surface X of genus g ≥ 2 has exactly one metric of curvature −1 that fits its complex structure, the hyperbolic metric, and every holomorphic automorphism of X is an isometry of this metric. For a finite group G of automorphisms, the quotient X/G is a hyperbolic orbifold, a hyperbolic surface with finitely many cone points. Its area is the area of X divided by the order of G.
+
+**Problem.** A compact Riemann surface of genus g ≥ 2 has at most 84(g − 1) holomorphic automorphisms (Hurwitz). The bound is attained exactly when the quotient is the sphere with three cone points of orders 2, 3 and 7.
+
+**How the definition helps.** The automorphisms are isometries of the hyperbolic metric, so the order of G is the area 4π(g − 1) of X, from the Gauss–Bonnet theorem, divided by the area of the orbifold X/G. The area of an orientable hyperbolic orbifold of genus h with cone points of orders m<sub>i</sub> is 2π(2h − 2 + Σ(1 − 1/m<sub>i</sub>)), and its smallest value is π/21, for orders 2, 3 and 7 (our own statement of the arithmetic step). The work went into the uniformization theorem, which gives the hyperbolic metric, and into the Schwarz–Pick lemma, which makes every automorphism an isometry (our own).
+
+**Wikipedia:** [Hurwitz's automorphisms theorem](https://en.wikipedia.org/wiki/Hurwitz%27s_automorphisms_theorem). It says: “By the Gauss–Bonnet theorem, the area of the surface is A(X) = − 2π χ(X) = 4π(g − 1). In order to make the automorphism group G of X as large as possible, we want the area of its fundamental domain D for this action to be as small as possible.”
+
+**Sources:**
+
+- [Adolf Hurwitz, Ueber algebraische Gebilde mit eindeutigen Transformationen in sich, Mathematische Annalen 41 (1893) 403–442](https://doi.org/10.1007/BF01443420)
+
 ### Ramification indices make the Riemann–Hurwitz formula an exact count
 
 **Remember:** Each ramification point costs e − 1 from the Euler characteristic.
@@ -73018,6 +75769,22 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### A holomorphic 1-form turns the cone angles of a translation surface into a count of zeros
+
+**Remember:** Zeros of the form are the extra turns at the cone points.
+
+*True by definition.* MSC 30F30 (Differentials on Riemann surfaces), 32G15. arXiv math.CV, math.GT. Level 3: graduate.
+
+**Definition.** A translation surface can be defined as a compact Riemann surface X of genus g with a nonzero holomorphic 1-form ω, which in a local coordinate z is f(z) dz with f holomorphic. The other definition glues plane polygons along their sides by translations; its cone points, where corners meet with a total angle above 2π, are the zeros of ω.
+
+**Problem.** The orders of the zeros of ω add up to 2g − 2. A zero of order k is a cone point of angle 2π(k + 1), so the cone angles of a translation surface of genus g exceed 2π by a total of 2π(2g − 2), and a translation surface with no cone point is a torus.
+
+**How the definition helps.** With the 1-form definition the count is a standard fact: the zeros of a holomorphic 1-form, counted with their orders, form a canonical divisor, and the Riemann–Roch theorem gives every canonical divisor on a surface of genus g the degree 2g − 2. With the polygon definition one must cut the polygons into triangles, add up all the angles and use Euler's formula. The work goes into the Riemann–Roch theorem, and into the local fact that near a zero of order k the form is w<sup>k</sup> dw in a suitable coordinate w, which wraps k + 1 times around a flat disc (our own).
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “Suppose that the surface X is a closed Riemann surface of genus g and that ω is a nonzero holomorphic 1-form on X, with zeroes of order d<sub>1</sub>, …, d<sub>m</sub>. Then the Riemann–Roch theorem implies that ∑<sub>j=1</sub><sup>m</sup> d<sub>j</sub> = 2g − 2.”
+
+**Sources:** none listed.
+
 ### Periods cancel Abel–Jacobi path choices
 
 **Remember:** Two paths differ by a period, which the Jacobian removes.
@@ -73033,6 +75800,81 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Wikipedia:** [Abel–Jacobi map](https://en.wikipedia.org/wiki/Abel%E2%80%93Jacobi_map). It says: “Thus the difference is erased in the passage to the quotient by Λ.”
 
 **Sources:** none listed.
+
+### The Schwarzian derivative makes projective structures an affine space over quadratic differentials
+
+**Remember:** Two projective atlases differ by a Schwarzian, and a Schwarzian is a quadratic differential.
+
+*True by definition.* MSC 30F30 (Differentials on Riemann surfaces), 57M50, 30F10. arXiv math.CV, math.GT. Level 3: graduate.
+
+**Definition.** A projective structure on a Riemann surface X is an atlas of holomorphic charts whose transition maps are Möbius maps. The Schwarzian derivative of a locally injective holomorphic function f is S(f) = (f″/f′)′ − (1/2)(f″/f′)<sup>2</sup>; it is zero exactly for Möbius maps and satisfies S(f∘g) = (S(f)∘g)·(g′)<sup>2</sup> + S(g). The difference of two projective structures is defined in each chart z of the first as S(w∘z<sup>−1</sup>) dz<sup>2</sup>, where w is a chart of the second.
+
+**Problem.** The difference of two projective structures on X is a well-defined holomorphic quadratic differential on X, an expression q(z) dz<sup>2</sup> with q holomorphic that changes by the square of the derivative under a change of chart. Hence the projective structures on a compact Riemann surface of genus g ≥ 2 form an affine space over the vector space of holomorphic quadratic differentials, which has complex dimension 3g − 3.
+
+**How the definition helps.** The composition rule does all the checking: a Möbius change of the chart w does not change S(w∘z<sup>−1</sup>), and a Möbius change of the chart z multiplies it by the square of a derivative, which is how a quadratic differential changes (our own; the article states the composition rule as a cocycle with values in quadratic differentials). The work moved to three other results. Uniformization gives one projective structure to start from. Solving S(w) = q locally, through the linear equation u″ + (q/2)u = 0 with w a quotient of two solutions, shows that every quadratic differential can be added, and the Riemann–Roch theorem gives the dimension 3g − 3 (our own).
+
+**Wikipedia:** [Schwarzian derivative](https://en.wikipedia.org/wiki/Schwarzian_derivative). It says: “The identity S(f∘g) = g\_\*S(f) + S(g) is thus the analogue of a 1-cocycle for the pseudogroup of biholomorphisms with coefficients in holomorphic quadratic differentials.”
+
+**Sources:**
+
+- [R. C. Gunning, Special coordinate coverings of Riemann surfaces, Mathematische Annalen 170 (1967), 67–86](https://doi.org/10.1007/BF01362287)
+
+### Defining the Dirichlet polygon by distances to an orbit makes it a convex fundamental domain
+
+**Remember:** Keep the points nearer to the centre than to any of its copies.
+
+*True by definition.* MSC 30F35 (Fuchsian groups and automorphic functions (aspects of compact Riemann surfaces and uniformization)), 20H10, 51M10. arXiv math.GT, math.CV. Level 3: graduate.
+
+**Definition.** Let Γ be a Fuchsian group, a discrete group of orientation-preserving isometries of the hyperbolic plane H, and let z<sub>0</sub> be a point that no element of Γ except the identity fixes. The Dirichlet polygon centred at z<sub>0</sub> is F = {z in H : d(z, z<sub>0</sub>) &lt; d(z, g z<sub>0</sub>) for every g ≠ 1 in Γ}, where d is the hyperbolic distance. It is the set of points that are strictly closer to z<sub>0</sub> than to any other point of the orbit of z<sub>0</sub>.
+
+**Problem.** The Dirichlet polygon F is a convex fundamental domain for Γ. The geodesic segment between two points of F lies in F, no two points of F are in the same orbit, and the images of the closure of F under Γ cover H.
+
+**How the definition helps.** For each g, the points closer to z<sub>0</sub> than to g z<sub>0</sub> form an open half-plane bounded by the perpendicular bisector of the segment from z<sub>0</sub> to g z<sub>0</sub>, so F is an intersection of half-planes and is convex with no calculation (our own). If z and h z were both in F with h ≠ 1, then d(z, z<sub>0</sub>) &lt; d(z, h<sup>−1</sup> z<sub>0</sub>) = d(h z, z<sub>0</sub>) &lt; d(h z, h z<sub>0</sub>) = d(z, z<sub>0</sub>), which is impossible (our own). The work moved to the discreteness of Γ. Because the orbit of z<sub>0</sub> has no accumulation point, every point of H has a nearest orbit point, and only finitely many bisectors meet a compact set, so the closed copies cover H and F has geodesic sides.
+
+**Wikipedia:** [Fundamental polygon](https://en.wikipedia.org/wiki/Fundamental_polygon). It says: “This fundamental polygon is convex in that the geodesic joining any two points of the polygon is contained entirely inside the polygon.”
+
+**Sources:**
+
+- [H. Poincaré, Théorie des groupes fuchsiens, Acta Mathematica 1 (1882), 1–62](https://doi.org/10.1007/BF02592124)
+- [A. F. Beardon, The Geometry of Discrete Groups, Graduate Texts in Mathematics 91, Springer (1983)](https://doi.org/10.1007/978-1-4612-1146-4)
+
+### Defining quasi-Fuchsian groups as quasiconformal deformations makes their limit sets quasicircles
+
+**Remember:** Deform the group by a map of the sphere, and the limit circle goes along.
+
+*True by definition. Confidence: medium.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30C62. arXiv math.CV, math.GT. Level 3: graduate.
+
+**Definition.** A quasi-Fuchsian group is a group f∘Γ∘f<sup>−1</sup> of Möbius maps, where f is a quasiconformal homeomorphism of the Riemann sphere (a homeomorphism that distorts angles by a bounded amount) and Γ is a discrete group of Möbius maps of the unit disc whose limit set, the set where its orbits accumulate, is the whole unit circle. A quasicircle is the image of a round circle under a quasiconformal homeomorphism of the sphere. Another definition asks for a discrete group of Möbius maps whose limit set is an invariant Jordan curve.
+
+**Problem.** The limit set of a quasi-Fuchsian group is a quasicircle. This curve cuts the sphere into two discs, and the group maps each disc to itself.
+
+**How the definition helps.** The limit set of f∘Γ∘f<sup>−1</sup> is the image under f of the limit set of Γ, and that set is the unit circle, so the limit set is a quasicircle by definition. The two discs are the images of the inside and the outside of the unit circle (our own). The work moves into two theorems. The measurable Riemann mapping theorem supplies the maps f, and a theorem of Maskit (1970) shows that a finitely generated discrete group whose limit set is a Jordan curve with both sides invariant arises this way (our own).
+
+**Wikipedia:** [Quasicircle](https://en.wikipedia.org/wiki/Quasicircle), [Quasi-Fuchsian group](https://en.wikipedia.org/wiki/Quasi-Fuchsian_group). It says: “Quasi-Fuchsian groups are obtained as quasiconformal deformations of Fuchsian groups. By definition their limit sets are quasicircles.”
+
+**Sources:**
+
+- [Bernard Maskit, On boundaries of Teichmüller spaces and on Kleinian groups: II, Annals of Mathematics 91 (1970) 607–639](https://doi.org/10.2307/1970640)
+- [Lars Ahlfors and Lipman Bers, Riemann's mapping theorem for variable metrics, Annals of Mathematics 72 (1960) 385–404](https://doi.org/10.2307/1970141)
+
+### Group-invariant Beltrami coefficients make simultaneous uniformization a single conjugation
+
+**Remember:** Put one surface's distortion above the real line and the other's below, then solve once.
+
+*True by definition.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30F60, 30C62. arXiv math.CV, math.GT. Level 3: graduate.
+
+**Definition.** Let Γ be a Fuchsian group, a discrete group of Möbius maps of the upper half-plane ℍ, with ℍ/Γ a closed surface of genus g ≥ 2. A Beltrami coefficient for Γ is a measurable function μ on the Riemann sphere with sup \|μ\| &lt; 1 and μ(γ(z))·conj(γ′(z))/γ′(z) = μ(z) for every γ in Γ, where conj is complex conjugation. A quasi-Fuchsian group is a group w∘Γ∘w<sup>−1</sup>, where w is a homeomorphism of the sphere that solves the Beltrami equation w<sub>z</sub>̄ = μ w<sub>z</sub>.
+
+**Problem.** For any two marked Riemann surfaces X and Y of genus g ≥ 2 (Riemann surfaces identified up to isotopy with one reference surface), some quasi-Fuchsian group, unique up to conjugation by a Möbius map, acts on the two sides of a Jordan curve with quotients X and the mirror image of Y. So marked quasi-Fuchsian groups of genus g correspond to pairs of points of Teichmüller space, the space of such marked surfaces.
+
+**How the definition helps.** The invariance rule says that w∘γ and w have the same Beltrami coefficient, so w∘γ∘w<sup>−1</sup> is conformal on the whole sphere and hence a Möbius map (our own wording). Choose μ on ℍ to describe X and μ on the lower half-plane to describe the mirror image of Y; then one solution w gives both surfaces at once, and the Jordan curve is the image of the real line (our own). The work moves into the measurable Riemann mapping theorem of Ahlfors and Bers, which is needed because this μ jumps across the real line. Uniqueness up to conjugation also uses the fact that a homeomorphism of the sphere that is conformal off a quasicircle is a Möbius map (our own).
+
+**Wikipedia:** [Simultaneous uniformization theorem](https://en.wikipedia.org/wiki/Simultaneous_uniformization_theorem), [Beltrami equation](https://en.wikipedia.org/wiki/Beltrami_equation), [Quasicircle](https://en.wikipedia.org/wiki/Quasicircle). It says: “The quasi-Fuchsian group is essentially uniquely determined by the two Riemann surfaces, so the space of marked quasi-Fuchsian group of the first kind of some fixed genus g can be identified with the product of two copies of Teichmüller space of the same genus.”
+
+**Sources:**
+
+- [Lipman Bers, Simultaneous uniformization, Bulletin of the American Mathematical Society 66 (1960) 94–97](https://doi.org/10.1090/S0002-9904-1960-10413-2)
+- [Lars Ahlfors and Lipman Bers, Riemann's mapping theorem for variable metrics, Annals of Mathematics 72 (1960) 385–404](https://doi.org/10.2307/1970141)
 
 ### Schottky quotients omit fixed points
 
@@ -73050,6 +75892,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### Schottky's disk-pairing definition sets up ping-pong, so Schottky groups are free with an explicit fundamental domain
+
+**Remember:** Each letter throws the common outside into its own disk, so no reduced word comes back home.
+
+*True by definition.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 20H10, 20E05. arXiv math.GT, math.CV. Level 3: graduate.
+
+**Definition.** A Schottky group of genus g is a group generated by Möbius maps T<sub>1</sub>, …, T<sub>g</sub> for which there are 2g disjoint Jordan curves A<sub>1</sub>, B<sub>1</sub>, …, A<sub>g</sub>, B<sub>g</sub> in the Riemann sphere, bounding 2g disjoint disks, such that T<sub>i</sub> maps the outside of A<sub>i</sub> onto the inside of B<sub>i</sub>. The inside of a curve is the disk that it bounds, and the outside is the other component of its complement. The domain of discontinuity of the group is the largest open subset of the sphere on which it acts properly discontinuously.
+
+**Problem.** A Schottky group of genus g is discrete and is a free group on T<sub>1</sub>, …, T<sub>g</sub>. The common outside of the 2g curves is a fundamental domain for its action on its domain of discontinuity.
+
+**How the definition helps.** The definition is the ping-pong configuration. A nontrivial reduced word in the T<sub>i</sub> and their inverses sends each point of the common outside into the disk that belongs to the letter applied last, so the word is not the identity and it moves the common outside off itself (our own summary). This gives freeness, discreteness and the disjointness of the translates of the common outside at once. The work went into showing that these translates fill the domain of discontinuity, and into the converse, Maskit's theorem that a finitely generated Kleinian group is a Schottky group if it is free, has only loxodromic nontrivial elements (none of finite order and none parabolic) and has a nonempty domain of discontinuity.
+
+**Wikipedia:** [Schottky group](https://en.wikipedia.org/wiki/Schottky_group), [Ping-pong lemma](https://en.wikipedia.org/wiki/Ping-pong_lemma). It says: “A fundamental domain for the action of a Schottky group G on its regular points Ω(G) in the Riemann sphere is given by the exterior of the Jordan curves defining it.”
+
+**Sources:**
+
+- [Friedrich Schottky, Ueber die conforme Abbildung mehrfach zusammenhängender ebener Flächen (1877)](https://doi.org/10.1515/crll.1877.83.300)
+- [Bernard Maskit, A characterization of Schottky groups (1967)](https://doi.org/10.1007/BF02788719)
+
 ### Cross-ratio distance makes real Möbius maps hyperbolic isometries
 
 **Remember:** Distance is a log cross-ratio, and Möbius maps keep cross-ratios.
@@ -73065,6 +75926,63 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Wikipedia:** [Cross-ratio](https://en.wikipedia.org/wiki/Cross-ratio), [Poincaré half-plane model](https://en.wikipedia.org/wiki/Poincar%C3%A9_half-plane_model). It says: “Since the cross-ratio is invariant under projective transformations, it follows that the hyperbolic distance is invariant under the projective transformations that preserve the conic C.”
 
 **Sources:** none listed.
+
+### The thin part of a hyperbolic surface keeps short closed geodesics apart
+
+**Remember:** Where the surface is thin, it is a tube or a cusp.
+
+*True by definition.* MSC 30F45 (Conformal metrics (hyperbolic, Poincaré, distance functions)), 30F35, 53C22. arXiv math.DG, math.GT. Level 3: graduate.
+
+**Definition.** On a hyperbolic surface, the injectivity radius at a point is half the length of the shortest geodesic loop from the point back to itself that cannot be contracted. The ε-thin part of the surface is the set of points where the injectivity radius is less than ε, and the thick part is its complement.
+
+**Problem.** There is a constant ε &gt; 0, the same for all surfaces, with this property: on every complete hyperbolic surface of finite area, each component of the ε-thin part is a neighbourhood of a cusp or an annulus around a closed geodesic shorter than 2ε. So closed geodesics shorter than 2ε do not cross themselves or each other, and a closed surface of genus g has at most 3g − 3 of them.
+
+**How the definition helps.** By the Margulis lemma, the loops shorter than 2ε at one point generate a group that is nilpotent up to finite index, and in the fundamental group of a hyperbolic surface such a group is cyclic (our own step). Two short geodesics that cross would give two short loops at the crossing point that do not commute (our own). The number 3g − 3 is the largest number of disjoint simple closed curves on the surface of which no two are homotopic (our own). The work went into the Margulis lemma; for surfaces the collar lemma of Keen gives explicit annuli, and Buser's book gives the length bound 2 arcsinh 1.
+
+**Wikipedia:** [Margulis lemma](https://en.wikipedia.org/wiki/Margulis_lemma). It says: “The thin part of M is the subset of points x ∈ M where the injectivity radius of M at x is less than ε, usually denoted M<sub>&lt;ε</sub>, and the thick part its complement, usually denoted M<sub>≥ε</sub>.”
+
+**Sources:**
+
+- [Linda Keen, Collars on Riemann surfaces, in Discontinuous Groups and Riemann Surfaces, Annals of Mathematics Studies 79, Princeton University Press (1974) 263–268](https://doi.org/10.1515/9781400881642-021)
+- [Peter Buser, Geometry and Spectra of Compact Riemann Surfaces, Birkhäuser (1992, reprinted 2010)](https://doi.org/10.1007/978-0-8176-4992-0)
+
+### Holonomy matrices turn the length of a closed geodesic into a trace
+
+**Remember:** Half the trace is the hyperbolic cosine of half the length.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 30F35, 20H10. arXiv math.GT, math.CV. Level 3: graduate.
+
+**Definition.** A marked hyperbolic metric on a closed surface S of genus g ≥ 2 has a holonomy representation ρ from the fundamental group π<sub>1</sub>(S) to PSL<sub>2</sub>(ℝ), the group of orientation-preserving isometries of the hyperbolic plane ℍ. This ρ is injective, its image is discrete, the surface is the quotient of ℍ by the image, and ρ is fixed up to conjugation. In this model, Teichmüller space is the set of these representations up to conjugation.
+
+**Problem.** For each nontrivial element α of π<sub>1</sub>(S), the closed geodesic in the free homotopy class of α has length ℓ\_α = 2 arccosh(\|tr ρ(α)\|/2). So every length function ℓ\_α is a real-analytic function on Teichmüller space.
+
+**How the definition helps.** On a closed surface every ρ(α) is a hyperbolic element: it translates along an invariant line, its axis, and the closed geodesic of α is the image of this axis (our own). So the length of that geodesic is the translation length L, and \|tr\| = 2 cosh(L/2). The absolute value of the trace does not change under conjugation or under the sign choice in PSL<sub>2</sub>(ℝ), so it is a function on Teichmüller space (our own). The work went into the uniformization theorem, which gives the holonomy, and into the proof that this model agrees with the model by marked Riemann surfaces.
+
+**Wikipedia:** [Fuchsian group](https://en.wikipedia.org/wiki/Fuchsian_group), [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Fuchsian model](https://en.wikipedia.org/wiki/Fuchsian_model). It says: “If h is a hyperbolic element, the translation length L of its action in the upper half-plane is related to the trace of h as a 2×2 matrix by the relation \|tr h\| = 2 cosh(L/2).”
+
+**Sources:**
+
+- [Alan F. Beardon, The Geometry of Discrete Groups, Graduate Texts in Mathematics 91, Springer (1983)](https://doi.org/10.1007/978-1-4612-1146-4)
+- [Yoichi Imayoshi and Masahiko Taniguchi, An Introduction to Teichmüller Spaces, Springer (1992)](https://doi.org/10.1007/978-4-431-68174-8)
+
+### Lengths and twists on a pants decomposition make Teichmüller space a cell of dimension 6g − 6
+
+**Remember:** Three lengths fix each pair of pants, one twist fixes each gluing.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20, 32G15. arXiv math.GT, math.CV. Level 3: graduate.
+
+**Definition.** The Teichmüller space T(S) of a closed surface S of genus g ≥ 2 is the set of metrics of curvature −1 on S, where two metrics are the same point when a diffeomorphism that can be deformed to the identity carries one to the other. Fix 3g − 3 disjoint simple closed curves that cut S into pairs of pants, which are spheres with three holes. The Fenchel–Nielsen coordinates of a metric are, for each of these curves, the length of the closed geodesic in its homotopy class and a real number, the twist, that measures how far the two sides are rotated against each other along that geodesic.
+
+**Problem.** For each pants decomposition, the Fenchel–Nielsen coordinates are a homeomorphism from T(S) onto (0, ∞)<sup>3g−3</sup> × ℝ<sup>3g−3</sup>. So the Teichmüller space of a closed surface of genus g ≥ 2 is homeomorphic to ℝ<sup>6g−6</sup>.
+
+**How the definition helps.** A hyperbolic pair of pants is fixed by its three boundary lengths, so the lengths fix every piece and the twists fix every gluing (our own summary). Every choice of lengths and twists can be glued to a surface, so the map is onto (our own). The work went into the classification of hyperbolic pairs of pants by right-angled hexagons, and into the definition of the twist as a real number and not only as an angle. For a surface with k punctures the same method gives ℝ<sup>6g−6+2k</sup>.
+
+**Wikipedia:** [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Fenchel–Nielsen coordinates](https://en.wikipedia.org/wiki/Fenchel%E2%80%93Nielsen_coordinates). It says: “In case of a closed surface of genus g there are 3g − 3 curves in a pants decomposition and we get 6g − 6 parameters, which is the dimension of T(S<sub>g</sub>). The Fenchel–Nielsen coordinates in fact define a homeomorphism T(S<sub>g</sub>) → \]0, +∞\[<sup>3g−3</sup> × ℝ<sup>3g−3</sup>.”
+
+**Sources:**
+
+- [Werner Fenchel and Jakob Nielsen, Discontinuous Groups of Isometries in the Hyperbolic Plane, edited by Asmus L. Schmidt, de Gruyter (2003)](https://doi.org/10.1515/9783110891355)
+- [Yoichi Imayoshi and Masahiko Taniguchi, An Introduction to Teichmüller Spaces, Springer (1992)](https://doi.org/10.1007/978-4-431-68174-8)
 
 ### Logarithms give the Teichmüller triangle inequality
 
@@ -73082,6 +76000,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### Marking a lattice by a basis makes the Teichmüller space of the torus the upper half-plane
+
+**Remember:** Scale the first basis vector to 1, and the second is the coordinate τ.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 14H52, 32G15. arXiv math.CV, math.AG. Level 3: graduate.
+
+**Definition.** A marked complex torus is a quotient ℂ/Λ of the complex plane by a lattice Λ, together with an oriented basis (ω<sub>1</sub>, ω<sub>2</sub>) of Λ. The basis is the same thing as an identification, up to isotopy, of the standard torus ℝ<sup>2</sup>/ℤ<sup>2</sup> with ℂ/Λ. The Teichmüller space of the torus is the set of marked complex tori up to holomorphic isomorphisms that carry one basis to the other.
+
+**Problem.** The Teichmüller space of the torus is the upper half-plane ℍ: every marked complex torus is ℂ/(ℤ + τℤ) with basis (1, τ) for exactly one τ with Im τ &gt; 0. Unmarked complex tori correspond to the points of the quotient ℍ/SL(2, ℤ).
+
+**How the definition helps.** An isomorphism of complex tori lifts to a map z ↦ λz + c of ℂ, so dividing by ω<sub>1</sub> brings the basis to (1, τ) with τ = ω<sub>2</sub>/ω<sub>1</sub>, and τ is the only freedom left (our own). The orientation puts τ in ℍ. Without the basis, one must also identify τ with (aτ + b)/(cτ + d) for integer matrices of determinant 1 and find a fundamental domain. The work moves into the uniformization theorem, which shows that every complex structure on the torus is some ℂ/Λ (our own).
+
+**Wikipedia:** [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Riemann surface](https://en.wikipedia.org/wiki/Riemann_surface). It says: “Then we have a bijection: ℍ → T(𝕋<sup>2</sup>), τ ↦ (ℂ/(ℤ + τℤ), (x, y) ↦ x + τy) and thus the Teichmüller space of 𝕋<sup>2</sup> is ℍ.”
+
+**Sources:**
+
+- [Yoichi Imayoshi and Masahiko Taniguchi, An Introduction to Teichmüller Spaces, Springer (1992)](https://doi.org/10.1007/978-4-431-68174-8)
+
 ### Markings give moduli by quotient
 
 **Remember:** Forget the marking, and only the Riemann surface remains.
@@ -73097,6 +76033,101 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **nLab:** [Teichmüller theory](https://ncatlab.org/nlab/show/Teichm%C3%BCller+theory). It says: “Hence the Riemann moduli space is the orbifold quotient of Teichmüller space by the mapping class group of Σ.”
 
 **Sources:** none listed.
+
+### Naming marked surfaces by quadratic differentials makes Teichmüller space a ball
+
+**Remember:** Each quadratic differential of norm below 1 says in which direction and how far to stretch.
+
+*True by definition. Confidence: medium.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 30C75, 30F30. arXiv math.CV, math.GT. Level 3: graduate.
+
+**Definition.** Let Q(X) be the space of holomorphic quadratic differentials q = q(z) dz<sup>2</sup> on a closed Riemann surface X of genus g ≥ 2, with norm ‖q‖ = ∫<sub>X</sub> \|q\|. For 0 &lt; ‖q‖ &lt; 1 the Teichmüller deformation X<sub>q</sub> is the surface X with a new complex structure: its holomorphic coordinates w satisfy ∂w/∂z̄ = μ ∂w/∂z with Beltrami coefficient μ = ‖q‖·conj(q)/\|q\|, where conj is complex conjugation. In a coordinate ζ with q = dζ<sup>2</sup>, the identity map X → X<sub>q</sub> stretches the real direction by 1 + ‖q‖ and the imaginary direction by 1 − ‖q‖; such a map is called a Teichmüller map.
+
+**Problem.** The map q ↦ X<sub>q</sub>, with X<sub>q</sub> marked by the identity map and 0 sent to X, is a homeomorphism from the open unit ball of Q(X) onto Teichmüller space, the space of marked Riemann surfaces of genus g. So Teichmüller space of genus g ≥ 2 is homeomorphic to an open ball in ℝ<sup>6g−6</sup>.
+
+**How the definition helps.** When quadratic differentials name the points, the parameter space is already the open unit ball of a complex vector space of dimension 3g − 3, and no coordinates from hyperbolic geometry, such as lengths and twists, are needed (our own). The work moves into Teichmüller's theorem. Existence says that every isotopy class of maps from X contains a Teichmüller map, so every point is some X<sub>q</sub>; uniqueness says that the Teichmüller map is the only map of least dilatation in its class, so the point determines q (our own summary). The remaining step, that the bijection is continuous in both directions, is part of Teichmüller's theorem as proved by Ahlfors and Bers (our own).
+
+**Wikipedia:** [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Oswald Teichmüller](https://en.wikipedia.org/wiki/Oswald_Teichm%C3%BCller), [Quadratic differential](https://en.wikipedia.org/wiki/Quadratic_differential). It says: “Teichmüller's theorem states that between two marked Riemann surfaces (X, g) and (Y, h) there is always a unique quasiconformal mapping X → Y in the isotopy class of h∘g<sup>−1</sup> which has minimal dilatation. This map is called a Teichmüller mapping.”
+
+**Sources:**
+
+- [Lars V. Ahlfors, On quasiconformal mappings, Journal d'Analyse Mathématique 3 (1953) 1–58](https://doi.org/10.1007/BF02803585)
+
+### Real-valued twists make a Dehn twist a translation of Teichmüller space
+
+**Remember:** One full turn adds one cuff length to the twist.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20. arXiv math.GT. Level 3: graduate.
+
+**Definition.** A point of Teichmüller space is a hyperbolic surface M with a marking, a diffeomorphism from a fixed model surface S to M up to isotopy. Fenchel–Nielsen coordinates describe the point by a length ℓ<sub>i</sub> and a twist τ<sub>i</sub> for each curve γ<sub>i</sub> of a pants decomposition, a set of disjoint curves that cut S into spheres with three holes. The hyperbolic surface alone fixes τ<sub>i</sub> only up to multiples of ℓ<sub>i</sub>; the marking makes τ<sub>i</sub> a real number.
+
+**Problem.** The Dehn twist about γ<sub>i</sub>, which cuts the surface along γ<sub>i</sub> and glues it back after one full turn, acts on Teichmüller space by τ<sub>i</sub> ↦ τ<sub>i</sub> ± ℓ<sub>i</sub> and fixes all other Fenchel–Nielsen coordinates. So a Dehn twist has infinite order in the mapping class group, the group of diffeomorphisms of S up to isotopy, and no nonzero power of it fixes a point of Teichmüller space.
+
+**How the definition helps.** One full turn along γ<sub>i</sub> gives back the same hyperbolic surface but changes the marking by the Dehn twist, so the real twist coordinate records exactly this change. The sign depends on the orientation convention (our own remark). The statements on the order and on fixed points are our own; they hold because ℓ<sub>i</sub> is positive. The work went into the proof that the real-valued twist is well defined and continuous, by analytic continuation or by a geometric construction.
+
+**Wikipedia:** [Pair of pants (mathematics)](https://en.wikipedia.org/wiki/Pair_of_pants_%28mathematics%29), [Fenchel–Nielsen coordinates](https://en.wikipedia.org/wiki/Fenchel%E2%80%93Nielsen_coordinates), [Dehn twist](https://en.wikipedia.org/wiki/Dehn_twist). It says: “One can refine the definition (using either analytic continuation or geometric techniques) to obtain twist parameters valued in ℝ (roughly, the point is that when one makes a full turn one changes the point in Teichmüller space by precomposing f with a Dehn twist around γ<sub>i</sub>).”
+
+**Sources:**
+
+- [Yoichi Imayoshi and Masahiko Taniguchi, An Introduction to Teichmüller Spaces, Springer (1992)](https://doi.org/10.1007/978-4-431-68174-8)
+- [Benson Farb and Dan Margalit, A Primer on Mapping Class Groups, Princeton University Press (2012)](https://doi.org/10.1515/9781400839049)
+
+### Right-angled hexagons make three cuff lengths determine a hyperbolic pair of pants
+
+**Remember:** Cut along the seams: the pants are two copies of one hexagon.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 51M10, 57K20. arXiv math.GT, math.DG. Level 3: graduate.
+
+**Definition.** A hyperbolic pair of pants is a sphere with three holes that carries a metric of constant curvature −1 in which the three boundary circles, called cuffs, are closed geodesics, that is, closed curves that are locally shortest. Its seams are the three shortest arcs that join the cuffs in pairs; each seam meets its two cuffs at right angles. The seams cut the pants into two hyperbolic hexagons whose six angles are right angles.
+
+**Problem.** For every three positive numbers there is a hyperbolic pair of pants whose cuffs have these lengths, and it is unique up to isometry. When a length is allowed to be zero, the cuff becomes a cusp, an infinitely long thin end, and the sphere with three punctures has exactly one complete hyperbolic metric of finite area.
+
+**How the definition helps.** A right-angled hexagon is fixed up to isometry by the lengths of three alternate sides, and every three positive lengths occur. The two hexagons share the three seams, so they are isometric, and each one contains half of every cuff (our own step). So the pants are the double of the hexagon whose alternate sides are half the cuff lengths. The work went into the existence and uniqueness of the seams and into the hexagon lemma, which is trigonometry in the hyperbolic plane.
+
+**Wikipedia:** [Pair of pants (mathematics)](https://en.wikipedia.org/wiki/Pair_of_pants_%28mathematics%29). It says: “So we see that the pair of pants is the double of a right-angled hexagon along alternate sides. Since the isometry class of the hexagon is also uniquely determined by the lengths of the remaining sides, the classification of pants follows from that of hexagons.”
+
+**Sources:**
+
+- [John G. Ratcliffe, Foundations of Hyperbolic Manifolds, second edition, Graduate Texts in Mathematics 149, Springer (2006)](https://doi.org/10.1007/978-0-387-47322-2)
+- [Werner Fenchel and Jakob Nielsen, Discontinuous Groups of Isometries in the Hyperbolic Plane, edited by Asmus L. Schmidt, de Gruyter (2003)](https://doi.org/10.1515/9783110891355)
+
+### Schwarzian derivatives make Teichmüller space an open set of quadratic differentials
+
+**Remember:** Record a deformed surface by the Schwarzian derivative of its uniformizing map.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 32G15. arXiv math.CV, math.GT. Level 3: graduate.
+
+**Definition.** The Bers embedding gives a coordinate to each point of the Teichmüller space of a closed surface of genus g ≥ 2, the space of complex structures on the surface up to diffeomorphisms isotopic to the identity. Write a base surface as ℍ/Γ for a group Γ of Möbius maps of the upper half-plane ℍ, and let f be the homeomorphism of the sphere that solves the Beltrami equation f<sub>z</sub>̄ = μ f<sub>z</sub>, where μ is a Γ-invariant function on ℍ that describes the new complex structure and μ = 0 on the lower half-plane. The coordinate is the Schwarzian derivative S(f) = (f″/f′)′ − ½(f″/f′)<sup>2</sup> of f on the lower half-plane, where f is holomorphic.
+
+**Problem.** The Bers embedding maps the Teichmüller space of genus g ≥ 2 injectively onto an open subset of the complex vector space of holomorphic quadratic differentials φ(z) dz<sup>2</sup> on the mirror image of the base surface, a space of dimension 3g − 3. So Teichmüller space is a complex manifold of dimension 3g − 3 with a single chart.
+
+**How the definition helps.** The Schwarzian derivative ignores a Möbius map applied after f, and it gains the factor (γ′)<sup>2</sup> when a Möbius map γ is applied before f (our own). For γ in Γ the map f∘γ∘f<sup>−1</sup> is a Möbius map, so φ = S(f) satisfies φ(γ(z))·γ′(z)<sup>2</sup> = φ(z), which is the rule for a quadratic differential on the quotient surface (our own). The complex structure is then that of the vector space, and no charts need to be glued. The work moves into the measurable Riemann mapping theorem of Ahlfors and Bers, into the proof that the map is injective, and into the proof that its image is open (our own).
+
+**Wikipedia:** [Schwarzian derivative](https://en.wikipedia.org/wiki/Schwarzian_derivative), [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Bers slice](https://en.wikipedia.org/wiki/Bers_slice). It says: “In this way, the Teichmüller space of S is realized as an open subspace of the finite-dimensional complex vector space of quadratic differentials on S.”
+
+**Sources:**
+
+- [Lipman Bers, Spaces of Riemann surfaces as bounded domains, Bulletin of the American Mathematical Society 66 (1960) 98–103](https://doi.org/10.1090/S0002-9904-1960-10415-6)
+- [Lars Ahlfors and Lipman Bers, Riemann's mapping theorem for variable metrics, Annals of Mathematics 72 (1960) 385–404](https://doi.org/10.2307/1970141)
+- [Lars Ahlfors and Georges Weill, A uniqueness theorem for Beltrami equations, Proceedings of the American Mathematical Society 13 (1962) 975–978](https://doi.org/10.1090/S0002-9939-1962-0148896-1)
+
+### The Kraus–Nehari bound on Schwarzian derivatives makes Teichmüller space a bounded domain
+
+**Remember:** An injective holomorphic map has Schwarzian norm at most 6, so the Bers image fits in a ball.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 30C55, 32G15. arXiv math.CV. Level 3: graduate.
+
+**Definition.** The Bers embedding records a point of Teichmüller space, which is a Riemann surface of genus g ≥ 2 identified up to isotopy with a reference surface, by the Schwarzian derivative S(f) = (f″/f′)′ − ½(f″/f′)<sup>2</sup> of a univalent function f, that is, an injective holomorphic function on a half-plane. After a Möbius map carries the half-plane to the unit disc, the size of a Schwarzian derivative φ is the norm ‖φ‖ = sup (1 − \|z\|<sup>2</sup>)<sup>2</sup> \|φ(z)\|, which does not depend on the Möbius map chosen.
+
+**Problem.** Every point in the image of the Bers embedding has norm at most 6. So the Teichmüller space of genus g ≥ 2 is biholomorphic to a bounded domain in ℂ<sup>3g−3</sup>, and every holomorphic map from ℂ into Teichmüller space is constant.
+
+**How the definition helps.** Each function f in the Bers embedding is injective and holomorphic on the lower half-plane, because it is a homeomorphism of the sphere with μ = 0 there, so the Kraus–Nehari inequality bounds its Schwarzian derivative in one step. Liouville's theorem then makes every holomorphic map from ℂ into the bounded image constant (our own). The work moves into the Kraus–Nehari inequality, which comes from the area theorem for univalent functions (our own), and into the theorem that the Bers embedding is an injective holomorphic map onto an open set.
+
+**Wikipedia:** [Schwarzian derivative](https://en.wikipedia.org/wiki/Schwarzian_derivative), [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Bers slice](https://en.wikipedia.org/wiki/Bers_slice). It says: “If f is a holomorphic function on the unit disc, D, then W. Kraus (1932) and Nehari (1949) proved that a necessary condition for f to be univalent is \|S(f)\| ≤ 6(1 − \|z\|<sup>2</sup>)<sup>−2</sup>.”
+
+**Sources:**
+
+- [Zeev Nehari, The Schwarzian derivative and schlicht functions, Bulletin of the American Mathematical Society 55 (1949) 545–551](https://doi.org/10.1090/S0002-9904-1949-09241-8)
+- [Lipman Bers, Spaces of Riemann surfaces as bounded domains, Bulletin of the American Mathematical Society 66 (1960) 98–103](https://doi.org/10.1090/S0002-9904-1960-10415-6)
 
 ### A countable base makes Riemann surfaces metrizable
 
@@ -73264,6 +76295,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### The three-point definition makes inverses of quasisymmetric maps quasisymmetric
+
+**Remember:** A bound on ratios of distances for all triples can be read backwards.
+
+*True by definition.* MSC 30L10 (Quasiconformal mappings in metric spaces), 30C65. arXiv math.MG, math.CV. Level 3: graduate.
+
+**Definition.** Let η be an increasing homeomorphism of \[0, ∞) onto itself. A homeomorphism f between metric spaces is η-quasisymmetric if d(f(x), f(y))/d(f(x), f(z)) ≤ η(d(x, y)/d(x, z)) for all distinct points x, y, z. This condition on all triples replaces the metric definition of a quasiconformal map, which only bounds how far the images of very small spheres are from round.
+
+**Problem.** The inverse of an η-quasisymmetric homeomorphism is η′-quasisymmetric, with η′(t) = 1/η⁻¹(1/t). An η<sub>1</sub>-quasisymmetric map followed by an η<sub>2</sub>-quasisymmetric map is (η<sub>2</sub> ∘ η<sub>1</sub>)-quasisymmetric.
+
+**How the definition helps.** Apply the inequality to the triple (x, z, y) and solve for d(x, y)/d(x, z); this gives the bound for the inverse in one line, and the composition rule is just as direct (our own). The definition of quasiconformal maps by very small spheres gives neither fact directly (our own). The work went into the theorem that a K-quasiconformal map between Euclidean domains is η-quasisymmetric on each ball B(x, r) for which B(x, 2r) lies in the domain, with η depending only on K and the dimension (our own).
+
+**Wikipedia:** [Quasisymmetric map](https://en.wikipedia.org/wiki/Quasisymmetric_map). It says: “If f: X→Y is an invertible η-quasisymmetric map as above, then its inverse map is η′-quasisymmetric, where η′(t) = 1/η⁻¹(1/t).”
+
+**Sources:**
+
+- [P. Tukia, J. Väisälä, Quasisymmetric embeddings of metric spaces, Annales Academiae Scientiarum Fennicae Series A I Mathematica 5 (1980), 97–114](https://doi.org/10.5186/aasfm.1980.0531)
+
 ### Disjoint prime blocks factor moments
 
 **Remember:** Disjoint primes make every product index split in one way.
@@ -73300,6 +76349,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Andreas Defant, Ingo Schoolmann, Hardy spaces of general Dirichlet series - a survey, arXiv:1902.02073 (2019), Banach Center Publ. 119 (2019) 123–149](https://arxiv.org/abs/1902.02073v1)
 
+### A cross-ratio form of quasisymmetry reduces quasiconformality of the Douady–Earle extension to one point
+
+**Remember:** Möbius maps keep cross-ratios, so one estimate at the origin serves every point.
+
+*True by definition. Confidence: medium.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60. arXiv math.CV. Level 4: research.
+
+**Definition.** A homeomorphism f of the unit circle is quasi-Möbius if there are constants c, d &gt; 0 with \|(f(z<sub>1</sub>), f(z<sub>2</sub>); f(z<sub>3</sub>), f(z<sub>4</sub>))\| ≤ c·\|(z<sub>1</sub>, z<sub>2</sub>; z<sub>3</sub>, z<sub>4</sub>)\|<sup>d</sup> for all distinct z<sub>1</sub>, z<sub>2</sub>, z<sub>3</sub>, z<sub>4</sub>, where (z<sub>1</sub>, z<sub>2</sub>; z<sub>3</sub>, z<sub>4</sub>) = (z<sub>1</sub> − z<sub>3</sub>)(z<sub>2</sub> − z<sub>4</sub>)/((z<sub>2</sub> − z<sub>3</sub>)(z<sub>1</sub> − z<sub>4</sub>)) is the cross-ratio. On the circle this is equivalent to quasisymmetry, which bounds ratios of distances between three points in the same way. The Douady–Earle extension E(f) is an extension of f to a diffeomorphism of the disc, built so that E(g ∘ f ∘ h) = g ∘ E(f) ∘ h for all Möbius maps g, h of the disc.
+
+**Problem.** The Douady–Earle extension of a quasisymmetric homeomorphism of the circle is quasiconformal. This means that its Beltrami coefficient μ = F<sub>z</sub>̄/F<sub>z</sub>, where F = E(f), F<sub>z</sub> = (F<sub>x</sub> − i F<sub>y</sub>)/2 and F<sub>z</sub>̄ = (F<sub>x</sub> + i F<sub>y</sub>)/2, satisfies sup \|μ\| &lt; 1 on the disc; μ vanishes exactly where the map is conformal.
+
+**How the definition helps.** Möbius maps preserve cross-ratios, so g ∘ f ∘ h is quasi-Möbius with the same constants c and d as f, and \|μ\| at any point of the disc equals \|μ\| at the origin for another map with the same constants that fixes 1, i and −i. The maps with fixed constants that fix these three points form a compact family by the Arzelà–Ascoli theorem, and \|μ(0)\| is a continuous function on it with values below 1, because each extension is a diffeomorphism with positive Jacobian, so its supremum is below 1. The work went into the uniform Hölder estimate that gives compactness, into the positivity of the Jacobian of the extension, and into the equivalence of the quasi-Möbius and quasisymmetric conditions (Väisälä).
+
+**Wikipedia:** [Douady–Earle extension](https://en.wikipedia.org/wiki/Douady%E2%80%93Earle_extension). It says: “Since f is a quasi-Möbius homeomorphism the compositions g<sub>1</sub> ∘ f ∘ g<sub>2</sub> with g<sub>i</sub> Möbius transformations satisfy exactly the same estimates, since Möbius transformations preserve the cross ratio.”
+
+**Sources:**
+
+- [Adrien Douady, Clifford J. Earle, Conformally natural extension of homeomorphisms of the circle, Acta Mathematica 157 (1986), 23–48](https://doi.org/10.1007/BF02392590)
+- [Jussi Väisälä, Quasimöbius maps, Journal d'Analyse Mathématique 44 (1984), 218–234](https://doi.org/10.1007/BF02790198)
+
 ### Beltrami disks interpolate quasiconformal maps
 
 **Remember:** Maps are coded by coefficients below one, and coefficients move linearly.
@@ -73318,6 +76386,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Holomorphic motions, dimension, area and quasiconformal mappings](https://arxiv.org/abs/2302.07743v2)
 
+### Extending a Beltrami coefficient by zero welds two discs along a quasisymmetric map
+
+**Remember:** Solve one Beltrami equation whose coefficient is switched off outside the disc.
+
+*True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60. arXiv math.CV. Level 4: research.
+
+**Definition.** A Beltrami coefficient is a measurable function μ on the plane with sup \|μ\| &lt; 1; it need not be continuous. A solution of the Beltrami equation f<sub>z</sub>̄ = μf<sub>z</sub>, where f<sub>z</sub> = (f<sub>x</sub> − i f<sub>y</sub>)/2 and f<sub>z</sub>̄ = (f<sub>x</sub> + i f<sub>y</sub>)/2, is a homeomorphism of the plane with locally square-integrable weak derivatives that satisfies the equation almost everywhere. A conformal welding of a circle homeomorphism φ is a pair of conformal maps, f<sub>1</sub> on \|z\| &lt; 1 and f<sub>2</sub> on \|z\| &gt; 1, onto the two sides of a Jordan curve, with φ = f<sub>1</sub>⁻¹ ∘ f<sub>2</sub> on the circle.
+
+**Problem.** Every quasisymmetric homeomorphism φ of the unit circle has a conformal welding. Quasisymmetric means that φ distorts the ratio of the lengths of adjacent arcs of equal length by a bounded factor.
+
+**How the definition helps.** Extend φ to a homeomorphism F of the disc whose Beltrami coefficient F<sub>z</sub>̄/F<sub>z</sub> is bounded away from 1 in absolute value, let μ be that coefficient inside the disc and 0 outside, and let G solve the Beltrami equation for μ. Then f<sub>2</sub> = G is conformal outside the disc and f<sub>1</sub> = G ∘ F⁻¹ is conformal inside, because G and F have the same coefficient there, and f<sub>1</sub>⁻¹ ∘ f<sub>2</sub> = F = φ on the circle by construction. The work went into the measurable Riemann mapping theorem, which allows μ to jump across the circle, and into the theorem of Beurling and Ahlfors that the extension F exists (our own).
+
+**Wikipedia:** [Conformal welding](https://en.wikipedia.org/wiki/Conformal_welding), [Beltrami equation](https://en.wikipedia.org/wiki/Beltrami_equation). It says: “Now extend μ to a Beltrami coefficient on the whole of C by setting it equal to 0 for \|z\| ≥ 1. Let G be the corresponding solution of the Beltrami equation”
+
+**Sources:**
+
+- [Olli Lehto, Univalent Functions and Teichmüller Spaces, Graduate Texts in Mathematics 109, Springer (1987)](https://doi.org/10.1007/978-1-4613-8652-0)
+- [O. Lehto, K. I. Virtanen, Quasiconformal Mappings in the Plane, second edition, Springer (1973)](https://doi.org/10.1007/978-3-642-65513-5)
+
 ### Infima preserve Harnack bounds
 
 **Remember:** A common Harnack bound survives taking the infimum.
@@ -73335,6 +76422,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Holomorphic motions, dimension, area and quasiconformal mappings](https://arxiv.org/abs/2302.07743v2)
+
+### Solving the Beltrami equation by a power series in μ makes the solution holomorphic in μ
+
+**Remember:** The solution is a power series in the coefficient, and power series are holomorphic.
+
+*True by definition. Confidence: medium.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60, 42B20. arXiv math.CV, math.AP. Level 4: research.
+
+**Definition.** The Beurling transform T is the singular integral operator with T(f<sub>z</sub>̄) = f<sub>z</sub>, where f<sub>z</sub> = (f<sub>x</sub> − i f<sub>y</sub>)/2 and f<sub>z</sub>̄ = (f<sub>x</sub> + i f<sub>y</sub>)/2; on L² it multiplies the Fourier transform by ζ̄/ζ, so it preserves the L² norm. For a measurable μ with compact support and sup \|μ\| &lt; 1, the solution of the Beltrami equation f<sub>z</sub>̄ = μf<sub>z</sub> with f(z) − z → 0 at ∞ is defined by the Neumann series f<sub>z</sub>̄ = μ + μTμ + μTμTμ + ⋯. Then f(z) = z + C(f<sub>z</sub>̄)(z), where the Cauchy transform C is convolution with 1/(πz) and inverts ∂/∂z̄.
+
+**Problem.** If the Beltrami coefficient μ<sub>t</sub> depends holomorphically on a complex parameter t, then for each point z the value f<sub>t</sub>(z) of the normalized solution for μ<sub>t</sub> is a holomorphic function of t (Ahlfors and Bers). This is the fact used to give Teichmüller space, the space of marked complex structures on a surface, its complex structure.
+
+**How the definition helps.** The n-th term of the series is homogeneous of degree n in μ, and for sup \|μ\| ≤ k &lt; 1 and support in a fixed compact set the series converges in L<sup>p</sup>, uniformly in μ, for each p &gt; 2 with k·‖T‖<sub>p</sub> &lt; 1, so the sum is holomorphic in μ; the Cauchy transform is linear, so the point values f(z) are holomorphic in μ too (our own). The work went into the Calderón–Zygmund theorem that T is bounded on L<sup>p</sup> with norm tending to 1 as p tends to 2, which gives convergence in some L<sup>p</sup> with p &gt; 2 and so a continuous f. The work also went into the proof that f is a homeomorphism and into the reduction of a general μ to one with compact support (our own).
+
+**Wikipedia:** [Beltrami equation](https://en.wikipedia.org/wiki/Beltrami_equation), [Measurable Riemann mapping theorem](https://en.wikipedia.org/wiki/Measurable_Riemann_mapping_theorem). It says: “Hence h = (I−A)⁻¹Tμ, T\*h = (I−B)⁻¹μ where the right hand sides can be expanded as Neumann series.”
+
+**Sources:**
+
+- [Lars Ahlfors, Lipman Bers, Riemann's mapping theorem for variable metrics, Annals of Mathematics 72 (1960), 385–404](https://doi.org/10.2307/1970141)
+- [Lars V. Ahlfors, Lectures on Quasiconformal Mappings, second edition, University Lecture Series 38, American Mathematical Society (2006)](https://doi.org/10.1090/ulect/038)
 
 ### Disk differences let Schwarz–Pick iterate
 
@@ -73390,6 +76496,210 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Centralizers of non-elliptic univalent self-maps and the embeddability problem in the unit disc, Proposition 4.3](https://arxiv.org/abs/2311.04134v3)
+
+### Invariant Beltrami coefficients make quasiconformal conjugates of Fuchsian groups Möbius
+
+**Remember:** If the group does not change the equation, it can change a solution only by a Möbius map.
+
+*True by definition.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30F60, 30C62. arXiv math.CV, math.GT. Level 4: research.
+
+**Definition.** Let Γ be a Fuchsian group, a discrete group of Möbius maps that preserve the unit disc D. A Beltrami coefficient for Γ is a measurable function μ on D with sup \|μ\| &lt; 1 and μ(g(z))·ḡ′(z)/g′(z) = μ(z) for every g in Γ, where ḡ′(z) is the complex conjugate of g′(z). The condition says that each g pulls μ back to itself, so μ is a Beltrami differential on the Riemann surface D/Γ.
+
+**Problem.** Extend μ by 0 outside D, and let f be a homeomorphism of the sphere with locally square-integrable weak derivatives that solves the Beltrami equation f<sub>z</sub>̄ = μf<sub>z</sub> almost everywhere (a quasiconformal map); here f<sub>z</sub> = (f<sub>x</sub> − i f<sub>y</sub>)/2 and f<sub>z</sub>̄ = (f<sub>x</sub> + i f<sub>y</sub>)/2. Then f ∘ g ∘ f⁻¹ is a Möbius map for every g in Γ, so fΓf⁻¹ is a group of Möbius maps that preserves the Jordan curve f(∂D); such a group is called quasi-Fuchsian and such a curve a quasicircle.
+
+**How the definition helps.** The invariance of μ says that f ∘ g has the same Beltrami coefficient as f, so f ∘ g is another solution of the same Beltrami equation. Solutions are unique up to composition with a Möbius map, so f ∘ g = α(g) ∘ f with α(g) a Möbius map. The work went into the measurable Riemann mapping theorem, which gives the solution f and its uniqueness when μ is only measurable; this is needed because μ jumps across the circle (our own).
+
+**Wikipedia:** [Quasicircle](https://en.wikipedia.org/wiki/Quasicircle), [Beltrami equation](https://en.wikipedia.org/wiki/Beltrami_equation). It says: “If g is an element of Γ, then f(g(z)) gives another solution of the Beltrami equation, so that α(g) = f∘g∘f⁻¹ is a Möbius transformation.”
+
+**Sources:**
+
+- [Lipman Bers, Simultaneous uniformization, Bulletin of the American Mathematical Society 66 (1960), 94–97](https://doi.org/10.1090/S0002-9904-1960-10413-2)
+- [Lars Ahlfors, Lipman Bers, Riemann's mapping theorem for variable metrics, Annals of Mathematics 72 (1960), 385–404](https://doi.org/10.2307/1970141)
+
+### Quasiconformal deformations turn the Ahlfors finiteness theorem into a parameter count
+
+**Remember:** N generators allow 3N parameters, so the surface at infinity cannot have infinitely many moduli.
+
+*True by definition. Confidence: medium.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30F60, 30C62. arXiv math.CV, math.GT. Level 4: research.
+
+**Definition.** Let Γ be a Kleinian group, a discrete group of Möbius maps of the Riemann sphere, and let Ω be its region of discontinuity, the open set on which Γ acts properly discontinuously. A quasiconformal deformation of Γ is a group φ∘Γ∘φ<sup>−1</sup>, where φ is a quasiconformal homeomorphism of the sphere whose Beltrami coefficient μ = (∂φ/∂z̄)/(∂φ/∂z) satisfies μ(g(z))·conj(g′(z))/g′(z) = μ(z) for all g in Γ. Such coefficients supported on Ω are the same as Beltrami coefficients on the Riemann surface Ω/Γ, that is, new complex structures on it.
+
+**Problem.** Let Γ be a Kleinian group generated by N elements, with region of discontinuity Ω. Then Ω/Γ has finitely many components, and each is of finite type: a compact Riemann surface with finitely many points removed.
+
+**How the definition helps.** Each deformation is again a group of Möbius maps isomorphic to Γ, so it is fixed by the images of N generators and depends on at most 3N complex parameters, while infinitely many deformable components of Ω/Γ, or one component that is not of finite type, would supply infinitely many independent deformations (our own account of the dimension count behind Ahlfors's proof; the article gives only the statement). The work moved to the measurable Riemann mapping theorem and to the theorem that different complex structures on Ω/Γ give different groups, up to a discrete ambiguity. The count does not see components with no deformations, such as spheres with three punctures, and the exclusion of infinitely many of those needed the separate arguments of Greenberg and Bers (our own).
+
+**Wikipedia:** [Ahlfors finiteness theorem](https://en.wikipedia.org/wiki/Ahlfors_finiteness_theorem). It says: “The Ahlfors finiteness theorem states that if Γ is a finitely-generated Kleinian group with region of discontinuity Ω, then Ω/Γ has a finite number of components, each of which is a compact Riemann surface with a finite number of points removed.”
+
+**Sources:**
+
+- [L. V. Ahlfors, Finitely generated Kleinian groups, American Journal of Mathematics 86 (1964), 413–429](https://doi.org/10.2307/2373173)
+- [L. Greenberg, On a theorem of Ahlfors and conjugate subgroups of Kleinian groups, American Journal of Mathematics 89 (1967), 56–68](https://doi.org/10.2307/2373096)
+- [L. Bers, On Ahlfors' finiteness theorem, American Journal of Mathematics 89 (1967), 1078–1082](https://doi.org/10.2307/2373419)
+
+### The Bers slice is a bounded domain, so degenerate Kleinian groups exist on its boundary
+
+**Remember:** Hold one side fixed, push the other side to the edge of a bounded domain, and see what is left.
+
+*True by definition. Confidence: medium.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30F60, 32G15. arXiv math.GT, math.CV. Level 4: research.
+
+**Definition.** Fix a compact Riemann surface X of genus g ≥ 2. By simultaneous uniformization, each marked Riemann surface Y of genus g gives a quasi-Fuchsian group, a discrete group of Möbius maps whose limit set is a Jordan curve, with X, up to mirror image, as the quotient of one side and Y as the quotient of the other. The Bers slice of X is the set of these groups; the Schwarzian derivative, a differential operator that vanishes on Möbius maps, applied to the map that uniformizes the X side, identifies it with an open set in the vector space of holomorphic quadratic differentials on X, of complex dimension 3g − 3.
+
+**Problem.** Singly degenerate Kleinian groups exist. These are discrete groups of Möbius maps, isomorphic to the fundamental group of a closed surface, whose domain of discontinuity is a single simply connected region, so that one of the two sides of a quasi-Fuchsian group has disappeared.
+
+**How the definition helps.** The slice is a bounded open set in ℂ<sup>3g−3</sup>, so it has boundary points, and each boundary point is still a faithful discrete representation of the surface group in which the X side survives as an invariant simply connected region (our own summary of Bers's indirect proof). By Bers's analysis of these boundary groups, a boundary group is singly degenerate unless some element has become parabolic, that is, conjugate to the translation z ↦ z + 1, and for each element this happens only on a proper analytic subset, the zero set of trace<sup>2</sup> − 4. Countably many such subsets have real dimension at most 2(3g − 3) − 2, so they cannot cover the boundary of a bounded domain (our own). The work moved to the Kraus–Nehari bound on Schwarzian derivatives of injective functions, which makes the slice bounded, to the theorem that limits of discrete faithful groups stay discrete and faithful, and to that analysis of boundary groups.
+
+**Wikipedia:** [Kleinian group](https://en.wikipedia.org/wiki/Kleinian_group), [Bers slice](https://en.wikipedia.org/wiki/Bers_slice). It says: “The existence of degenerate Kleinian groups was first shown indirectly by Bers, and the first explicit example was found by Jørgensen.”
+
+**Sources:**
+
+- [L. Bers, On boundaries of Teichmüller spaces and on Kleinian groups: I, Annals of Mathematics 91 (1970), 570–600](https://doi.org/10.2307/1970638)
+
+### Defining Teichmüller spaces by boundary maps puts every one inside the universal Teichmüller space
+
+**Remember:** Keep only the boundary maps that respect the group, and the subspace is the Teichmüller space of that group.
+
+*True by definition. Confidence: medium.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 32G15, 30F35. arXiv math.CV, math.GT. Level 4: research.
+
+**Definition.** The universal Teichmüller space T(1) is the set of boundary maps, on the real line, of quasiconformal self-maps of the upper half-plane H that fix 0, 1 and ∞; a quasiconformal map is a homeomorphism that distorts small circles to ellipses of bounded axis ratio. For a Fuchsian group G, a discrete group of Möbius maps of H, the space T(G) is the set of boundary maps of those quasiconformal maps w for which w ∘ g ∘ w⁻¹ is again a Möbius map for every g in G.
+
+**Problem.** The universal Teichmüller space T(1) contains the Teichmüller space T(G) of every Fuchsian group G, and it is the Teichmüller space of the trivial group. In particular the Teichmüller space of every closed Riemann surface of genus at least 2 lies inside this one space.
+
+**How the definition helps.** With this definition T(G) is cut out of T(1) by the compatibility condition, so the inclusion holds by definition. The work went into the proof that this T(G) is the usual Teichmüller space of the surface H/G, the space of its marked complex structures (our own). When H/G is compact, that proof shows that two compatible normalized quasiconformal maps have the same boundary values exactly when they give the same marked Riemann surface, that is, when the maps they induce from H/G are homotopic up to a conformal map between the targets (our own).
+
+**Wikipedia:** [Universal Teichmüller space](https://en.wikipedia.org/wiki/Universal_Teichm%C3%BCller_space). It says: “universal Teichmüller space T(1) is a Teichmüller space containing the Teichmüller space T(G) of every Fuchsian group G. It was introduced by Bers (1965) as the set of boundary values of quasiconformal maps of the upper half-plane that fix 0, 1, and ∞.”
+
+**Sources:**
+
+- [Lipman Bers, Automorphic forms and general Teichmüller spaces, in Proceedings of the Conference on Complex Analysis (Minneapolis 1964), Springer (1965), 109–113](https://doi.org/10.1007/978-3-642-48016-4_11)
+- [Lipman Bers, Uniformization, moduli, and Kleinian groups, Bulletin of the London Mathematical Society 4 (1972), 257–300](https://doi.org/10.1112/blms/4.3.257)
+
+### Defining the Douady–Earle extension by conformal barycentres makes it commute with Möbius maps
+
+**Remember:** A Möbius-invariant recipe gives a Möbius-equivariant extension.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 30C62. arXiv math.CV, math.GT. Level 4: research.
+
+**Definition.** Let f be a homeomorphism of the unit circle and z a point of the open unit disc. Harmonic measure seen from z is the probability measure on the circle with density (1 − \|z\|²)/(2π\|z − ζ\|²) with respect to arc length, and f pushes it forward to a measure ν. The Douady–Earle extension E(f) sends z to the conformal barycentre of ν, the unique point w of the disc with ∫ (ζ − w)/(1 − w̄ζ) dν(ζ) = 0.
+
+**Problem.** For all Möbius maps g and h that preserve the disc, E(g ∘ f ∘ h) = g ∘ E(f) ∘ h. So if f conjugates a Fuchsian group, a discrete group of such Möbius maps, into another one, then E(f) does the same inside the disc, and the Teichmüller space of every Fuchsian group, which parametrizes the marked complex structures on the quotient surface, is contractible.
+
+**How the definition helps.** A Möbius map of the disc carries harmonic measure seen from z to harmonic measure seen from the image of z, and it carries barycentres to barycentres, so the identity holds by construction. The work went into the proof that the barycentre exists and is unique, that E(f) is a homeomorphism of the closed disc and a diffeomorphism inside, and that E(f) has bounded distortion when f distorts the ratio of the lengths of adjacent arcs of equal length by a bounded factor. Contractibility also uses that the distortion of E(f) depends continuously on f (our own).
+
+**Wikipedia:** [Douady–Earle extension](https://en.wikipedia.org/wiki/Douady%E2%80%93Earle_extension). It says: “The extension has an important equivariance property: if the homeomorphism is composed on either side with a Möbius transformation preserving the unit circle the extension is also obtained by composition with the same Möbius transformation. Equivariant extensions have important applications in Teichmüller theory; for example, they lead to a quick proof of the contractibility of the Teichmüller space of a Fuchsian group.”
+
+**Sources:**
+
+- [Adrien Douady, Clifford J. Earle, Conformally natural extension of homeomorphisms of the circle, Acta Mathematica 157 (1986), 23–48](https://doi.org/10.1007/BF02392590)
+
+### Earthquakes along measured laminations join any two hyperbolic structures
+
+**Remember:** Finitely many fault lines are too few, and laminations are exactly enough.
+
+*Makes the theorem clean to state or prove.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20, 51M10. arXiv math.GT. Level 4: research.
+
+**Definition.** On a hyperbolic surface, one with a metric of constant curvature −1, a simple left earthquake cuts along finitely many disjoint simple closed geodesics and glues back after it slides each cut to the left by a chosen distance. A measured lamination is a closed set that is a union of disjoint simple geodesics, with a measure across them. A left earthquake along a measured lamination is a limit of simple left earthquakes, with the measure in place of the distances.
+
+**Problem.** For any two points x and y of the Teichmüller space of a closed surface of genus g ≥ 2, exactly one left earthquake takes x to y (Thurston). Teichmüller space is the space of hyperbolic metrics on the surface up to isotopy, a continuous deformation.
+
+**How the definition helps.** Simple earthquakes alone cannot reach every point. There are countably many sets of disjoint curves, and each set gives a family with at most 3g − 3 sliding distances, but Teichmüller space has dimension 6g − 6 (our own count). Measured laminations are the limits of weighted curves; they fill the gaps, and then the statement is true with a unique answer. The work went into the proof of existence and uniqueness, which Kerckhoff was the first to publish.
+
+**Wikipedia:** [Earthquake map](https://en.wikipedia.org/wiki/Earthquake_map), [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space). It says: “Thurston's earthquake theorem states that for any two points x, y of a Teichmüller space there is a unique left earthquake from x to y.”
+
+**Sources:**
+
+- [Steven P. Kerckhoff, The Nielsen realization problem, Annals of Mathematics 117 (1983), 235–265](https://doi.org/10.2307/2007076)
+
+### Half-translation coordinates make Teichmüller maps affine stretches, so stretching traces a geodesic
+
+**Remember:** In the coordinates of a quadratic differential, the best map is a stretch, and stretches compose by adding exponents.
+
+*True by definition. Confidence: medium.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 30F30, 32G15. arXiv math.GT, math.CV. Level 4: research.
+
+**Definition.** A half-translation structure on a Riemann surface X presents it as plane polygons whose sides are glued in pairs by maps z ↦ ±z + c; this is the same as a holomorphic quadratic differential q on X that is not identically zero, equal to dz² in the polygon coordinate. A Teichmüller map is a homeomorphism between two such surfaces that in polygon coordinates is the affine stretch f<sub>t</sub>(x, y) = (e<sup>t</sup> x, e<sup>−t</sup> y); its dilatation, the axis ratio of the ellipses that it makes from circles, is e<sup>2\|t\|</sup>. The Teichmüller distance between two marked Riemann surfaces is ½ log K, where K is the least dilatation of a homeomorphism between them in the homotopy class that the markings give.
+
+**Problem.** Let X be a closed Riemann surface of genus at least 2 with a half-translation structure, and let X<sub>t</sub> be the surface glued from the polygons of X stretched by f<sub>t</sub>, marked by f<sub>t</sub>. Then the Teichmüller distance between X<sub>s</sub> and X<sub>t</sub> is \|t − s\|, so t ↦ X<sub>t</sub> is a geodesic line in Teichmüller space.
+
+**How the definition helps.** In polygon coordinates f<sub>t</sub> ∘ f<sub>s</sub>⁻¹ = f<sub>t−s</sub>, so the natural map from X<sub>s</sub> to X<sub>t</sub> is again an affine stretch of polygons, with dilatation e<sup>2\|t − s\|</sup> (our own). By Teichmüller's uniqueness theorem an affine stretch has the least dilatation in its homotopy class, so the distance is ½ log e<sup>2\|t − s\|</sup> = \|t − s\| (our own). The work went into that uniqueness theorem, a length–area argument in the flat metric \|q\| modelled on Grötzsch's argument for rectangles (our own). Teichmüller's existence theorem, which the quote states, is needed only for the converse that every geodesic arises in this way.
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface), [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space). It says: “there exists two polygons P,Q whose faces can be identified by half-translations to give flat surfaces with underlying Riemann surfaces isomorphic to X,Y respectively, and an affine map f of the plane sending P to Q which has the smallest distortion among the quasiconformal mappings in its isotopy class”
+
+**Sources:**
+
+- [Yoichi Imayoshi, Masahiko Taniguchi, An Introduction to Teichmüller Spaces, Springer (1992)](https://doi.org/10.1007/978-4-431-68174-8)
+
+### Ideal triangles have no shape parameters, so shears alone are coordinates on Teichmüller space
+
+**Remember:** All the pieces are the same triangle; only the gluings vary.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20, 51M10. arXiv math.GT. Level 4: research.
+
+**Definition.** An ideal triangle is a triangle in the hyperbolic plane whose three vertices lie at infinity; all ideal triangles are congruent. Let S be a surface of genus g with k ≥ 1 punctures and 2g − 2 + k &gt; 0, with an ideal triangulation, a decomposition into triangles whose vertices are the punctures. A hyperbolic metric on S makes each triangle an ideal triangle, and the shear on an edge is the signed distance by which the two adjacent ideal triangles are slid against each other along that edge.
+
+**Problem.** The shears on the 6g − 6 + 3k edges of an ideal triangulation identify the Teichmüller space of S, the space of marked complete hyperbolic metrics of finite area, with the linear subspace of ℝ<sup>6g−6+3k</sup> on which the shears around each puncture have sum zero. So this Teichmüller space is homeomorphic to ℝ<sup>6g−6+2k</sup>.
+
+**How the definition helps.** All ideal triangles are congruent, so the pieces carry no parameters and the gluings alone fix the metric, with one real number for each edge. The metric is complete at a puncture exactly when the shears around it have sum zero, and these k linear conditions are independent (our own count; the quote speaks of one linear equation). The work went into the proof that each marked metric makes the triangulation geodesic in exactly one way. On the sphere with three punctures the conditions make all three shears zero, so it has one metric only (our own).
+
+**Wikipedia:** [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Ideal triangle](https://en.wikipedia.org/wiki/Ideal_triangle). It says: “The parameters for such a structure are the translation lengths for each pair of sides of the triangles glued in the triangulation. There are 6g − 6 + 3k such parameters which can each take any value in ℝ, and the completeness of the structure corresponds to a linear equation and thus we get the right dimension 6g − 6 + 2k.”
+
+**Sources:**
+
+- [Francis Bonahon, Shearing hyperbolic surfaces, bending pleated surfaces and Thurston's symplectic form, Annales de la Faculté des sciences de Toulouse: Mathématiques 5 (1996) 233–297](https://doi.org/10.5802/afst.829)
+
+### Lipschitz constants give Thurston's asymmetric distance its triangle inequality and its positivity
+
+**Remember:** Stretch factors multiply, so their logarithms add.
+
+*True by definition. Confidence: medium.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20, 53C23. arXiv math.GT, math.MG. Level 4: research.
+
+**Definition.** Let x and y be two points of the Teichmüller space of a closed surface S of genus g ≥ 2, that is, two hyperbolic metrics on S up to isotopy. Let L(x, y) be the logarithm of the infimum of the Lipschitz constants of the homeomorphisms from (S, x) to (S, y) that are isotopic to the identity. A map has Lipschitz constant C when it multiplies no distance by more than C.
+
+**Problem.** The function L satisfies L(x, z) ≤ L(x, y) + L(y, z), and L(x, y) &gt; 0 unless x = y, although L(x, y) and L(y, x) differ in general. Thurston proved that L(x, y) is also the logarithm of the supremum of ℓ\_α(y)/ℓ\_α(x) over the simple closed curves α, where ℓ\_α is the length of the closed geodesic in the class of α.
+
+**How the definition helps.** Lipschitz constants multiply under composition, so the triangle inequality is immediate (our own). A map with constant C between surfaces of the same area 4π(g − 1) needs C ≥ 1, so L ≥ 0; if L(x, y) = 0, a limit of maps with constants tending to 1 (by the Arzelà–Ascoli theorem) is a 1-Lipschitz map of degree one, and such a map between surfaces of equal area is an isometry, so x = y (our own account of Thurston's argument). A map with constant C makes the geodesic of α at most C times longer, which gives one inequality of the length-ratio formula at once (our own). The work went into the other inequality, for which Thurston builds stretch maps that attain the supremum.
+
+**Wikipedia:** [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space). It says: “There is a function similarly defined, using the Lipschitz constants of maps between hyperbolic surfaces instead of the quasiconformal dilatations, on T(S) × T(S), which is not symmetric.”
+
+**Sources:**
+
+- [Athanase Papadopoulos and Guillaume Théret, On Teichmüller's metric and Thurston's asymmetric metric on Teichmüller space, in Handbook of Teichmüller Theory, Volume I, European Mathematical Society (2007) 111–204](https://doi.org/10.4171/029-1/3)
+
+### Recording only curve lengths lets the mapping class group act on Thurston's compactification
+
+**Remember:** The set of curves has no base point, so the boundary has none either.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20. arXiv math.GT. Level 4: research.
+
+**Definition.** Let 𝒮 be the set of simple closed curves, up to isotopy (continuous deformation), on a closed surface S of genus at least two. The Thurston compactification of the Teichmüller space T(S), the space of metrics of constant curvature −1 on S up to isotopy, is the closure of the image of the map that sends a metric to the function that gives the length of the shortest curve in each class of 𝒮, viewed up to scale. It uses no base point, while the older Bers compactification starts from a chosen point of T(S).
+
+**Problem.** The action of the mapping class group on T(S) extends continuously to the Thurston compactification. Kerckhoff and Thurston showed that it does not always extend continuously to the Bers compactification.
+
+**How the definition helps.** A mapping class, a homeomorphism of S up to isotopy, permutes the curves in 𝒮, so it permutes the coordinates of the space of functions on 𝒮, and that is a homeomorphism (our own argument). The length map respects the two actions, so the image of T(S) is an invariant set and its closure is invariant too. The work went into the proof that the length map is an embedding, and into the description of the added points as measured foliations up to scale.
+
+**Wikipedia:** [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Thurston boundary](https://en.wikipedia.org/wiki/Thurston_boundary). It says: “Several of the earlier compactifications depend on the choice of a point in Teichmüller space so are not invariant under the modular group, which can be inconvenient. William Thurston later found a compactification without this disadvantage, which has become the most widely used compactification.”
+
+**Sources:**
+
+- [William P. Thurston, On the geometry and dynamics of diffeomorphisms of surfaces, Bulletin of the American Mathematical Society 19 (1988), 417–431](https://doi.org/10.1090/S0273-0979-1988-15685-6)
+- [Steven P. Kerckhoff and William P. Thurston, Non-continuity of the action of the modular group at Bers' boundary of Teichmüller space, Inventiones Mathematicae 100 (1990), 25–47](https://doi.org/10.1007/BF01231179)
+
+### Trace coordinates turn the once-punctured torus into the Markov surface x<sup>2</sup> + y<sup>2</sup> + z<sup>2</sup> = xyz
+
+**Remember:** A cusp means commutator trace −2, and that is Markov's equation.
+
+*True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 20H10, 11J06. arXiv math.GT, math.NT. Level 4: research.
+
+**Definition.** The fundamental group of a torus with one puncture is free on two loops a and b, and the loop around the puncture is the commutator aba<sup>−1</sup>b<sup>−1</sup>. A complete hyperbolic metric of finite area on it gives matrices A and B in SL<sub>2</sub>(ℝ) for a and b, fixed up to conjugation and sign; the puncture is a cusp, an infinitely long thin end, and this makes the trace of the commutator of A and B equal to −2. The trace coordinates of the metric are x = tr A, y = tr B and z = tr AB, with the signs of A and B chosen so that x and y are positive.
+
+**Problem.** The Teichmüller space of the once-punctured torus, the space of its marked complete hyperbolic metrics of finite area, is the set of real triples with x, y, z &gt; 2 and x<sup>2</sup> + y<sup>2</sup> + z<sup>2</sup> = xyz (Fricke). Because x = 2 cosh(ℓ<sub>a</sub>/2), and likewise for y and z, the lengths of the three closed geodesics in the classes of a, b and ab fix the metric.
+
+**How the definition helps.** For all A and B in SL<sub>2</sub>, tr(A) tr(B) tr(AB) + tr(ABA<sup>−1</sup>B<sup>−1</sup>) + 2 = tr(A)<sup>2</sup> + tr(B)<sup>2</sup> + tr(AB)<sup>2</sup>, so the cusp condition is exactly the cubic equation. The work went into the converse: every such triple comes from an injective representation with discrete image, and the three traces fix the pair (A, B) up to conjugation (our own). A change of generators acts by maps such as (x, y, z) ↦ (x, y, xy − z), and these moves produce three times the Markov triples from the point (3, 3, 3) (our own).
+
+**Wikipedia:** [Markov number](https://en.wikipedia.org/wiki/Markov_number), [Character variety](https://en.wikipedia.org/wiki/Character_variety). It says: “If X and Y are in SL<sub>2</sub>(ℂ), then tr(X) tr(Y) tr(XY) + tr(XYX<sup>−1</sup>Y<sup>−1</sup>) + 2 = tr(X)<sup>2</sup> + tr(Y)<sup>2</sup> + tr(XY)<sup>2</sup> so that if tr(XYX<sup>−1</sup>Y<sup>−1</sup>) = −2 then tr(X) tr(Y) tr(XY) = tr(X)<sup>2</sup> + tr(Y)<sup>2</sup> + tr(XY)<sup>2</sup>”
+
+**Sources:**
+
+- [Linda Keen, On Fricke moduli, in Advances in the Theory of Riemann Surfaces, Annals of Mathematics Studies 66, Princeton University Press (1971) 205–224](https://doi.org/10.1515/9781400822492-015)
+- [Scott Wolpert, On the Kähler form of the moduli space of once punctured tori, Commentarii Mathematici Helvetici 58 (1983) 246–256](https://doi.org/10.1007/BF02564634)
 
 ### Linear local connectivity is exactly what quasisymmetric spheres need
 
@@ -75777,6 +79087,62 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Paper or page:** [Teichmuller spaces, ergodic theory and global Torelli theorem](https://arxiv.org/abs/1404.3847v1). It says: “the space of all complex operators on H¹(M,ℝ) compatible with the orientation.”
 
 **Sources:** none listed.
+
+### Deformations as H<sup>1</sup> of the tangent sheaf make the dimension of Teichmüller space a Riemann–Roch count
+
+**Remember:** Tangent vectors to Teichmüller space are dual to quadratic differentials, and Riemann–Roch counts those.
+
+*True by definition.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 14H15, 32G05. arXiv math.AG, math.CV. Level 3: graduate.
+
+**Definition.** A first-order deformation of a compact Riemann surface X is a change, to first order, of the gluing maps between its coordinate charts. Kodaira and Spencer showed that these are classified by H<sup>1</sup>(X, Θ), the first cohomology of the sheaf Θ of holomorphic vector fields, and they take this space as the tangent space at X of the space of deformations of X, here the Teichmüller space of the genus of X.
+
+**Problem.** For genus g ≥ 2, Teichmüller space has complex dimension 3g − 3, which is the dimension of the space of holomorphic quadratic differentials φ(z) dz<sup>2</sup> on a Riemann surface of genus g.
+
+**How the definition helps.** Once tangent vectors are cohomology classes of a sheaf on X, standard tools count them. Serre duality identifies H<sup>1</sup>(X, Θ) with the dual of the space of holomorphic quadratic differentials, the sections of the square K<sup>2</sup> of the canonical bundle. The bundle K<sup>2</sup> has degree 4g − 4 &gt; 2g − 2, so Riemann–Roch gives dimension (4g − 4) − g + 1 = 3g − 3 (the computation is our own). The work moves into the theorems that make this first-order count the true dimension: the obstruction space H<sup>2</sup>(X, Θ) is zero on a curve, and a universal family exists over Teichmüller space (our own).
+
+**Wikipedia:** [Deformation (mathematics)](https://en.wikipedia.org/wiki/Deformation_%28mathematics%29), [Kodaira–Spencer map](https://en.wikipedia.org/wiki/Kodaira%E2%80%93Spencer_map), [Quadratic differential](https://en.wikipedia.org/wiki/Quadratic_differential). It says: “In other words, deformations are regulated by holomorphic quadratic differentials on a Riemann surface, again something known classically. The dimension of the moduli space, called Teichmüller space in this case, is computed as 3g − 3, by the Riemann–Roch theorem.”
+
+**Sources:**
+
+- [Kunihiko Kodaira and Donald C. Spencer, On deformations of complex analytic structures, I, Annals of Mathematics 67 (1958) 328–401](https://doi.org/10.2307/1970009)
+
+### Polygons glued by translations make the SL(2,ℝ) action on translation surfaces immediate
+
+**Remember:** Move the polygons, and the surface moves with them.
+
+*True by definition.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 37D40, 30F30. arXiv math.DS, math.GT. Level 3: graduate.
+
+**Definition.** A translation surface is a closed surface made from finitely many polygons in the plane by gluing their sides in pairs by translations. The other definition is a compact Riemann surface with a nonzero holomorphic 1-form.
+
+**Problem.** The group SL(2,ℝ) of real 2 × 2 matrices of determinant one acts on the set of translation surfaces of each genus. The action keeps the area, the number of cone points, where corners of the polygons meet with a total angle above 2π, and the angle at each cone point.
+
+**How the definition helps.** A linear map of the plane sends polygons to polygons, and it sends two parallel sides of equal length to two parallel sides of equal length, so the image polygons are again glued by translations. With the 1-form definition, one must instead build a new complex structure from the real and imaginary parts of the form (our own). The work goes into showing that the new surface does not depend on how the old surface was cut into polygons, and that the two definitions agree (our own).
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “If (X, ω) is a translation surface obtained by identifying the faces of a polygon P and g ∈ SL<sub>2</sub>(ℝ) then the translation surface g·(X,ω) is that associated to the polygon g(P).”
+
+**Sources:**
+
+- [A. Zorich, Flat surfaces, in Frontiers in Number Theory, Physics, and Geometry I, Springer (2006), 437–583](https://doi.org/10.1007/978-3-540-31347-2_13)
+
+### Short pants decompositions make the thick part of moduli space compact
+
+**Remember:** A surface can leave every compact set only if a closed geodesic shrinks.
+
+*True by definition.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 30F60, 30F45. arXiv math.GT, math.DG. Level 3: graduate.
+
+**Definition.** The systole of a closed hyperbolic surface is the length of its shortest closed geodesic. The ε-thick part of the moduli space of closed hyperbolic surfaces of genus g ≥ 2, the space of these surfaces up to isometry, is the set of surfaces with systole at least ε. Fenchel–Nielsen coordinates describe a surface by a length ℓ<sub>i</sub> and a twist for each of the 3g − 3 curves of a pants decomposition, a set of disjoint curves that cut the surface into spheres with three holes.
+
+**Problem.** For every ε &gt; 0 and every g ≥ 2, the ε-thick part of the moduli space of closed hyperbolic surfaces of genus g is compact. This is Mumford's compactness theorem.
+
+**How the definition helps.** In Fenchel–Nielsen coordinates the thick part lies in the image of finitely many compact boxes, so it is compact (our own account of the usual proof; Mumford's own proof extends Mahler's theorem on lattices). Bers proved that every hyperbolic surface of genus g has a pants decomposition in which all lengths are at most a constant B<sub>g</sub>, and there are finitely many pants decompositions up to homeomorphism. So lengths in \[ε, B<sub>g</sub>\] and twists in \[0, ℓ<sub>i</sub>\] reach every thick surface, and the thick part is a closed subset of the image. The work went into the bound of Bers and into the theorem that Fenchel–Nielsen coordinates are continuous coordinates.
+
+**Wikipedia:** [Mumford's compactness theorem](https://en.wikipedia.org/wiki/Mumford%27s_compactness_theorem), [Mahler's compactness theorem](https://en.wikipedia.org/wiki/Mahler%27s_compactness_theorem). It says: “Mumford's compactness theorem states that the space of compact Riemann surfaces of fixed genus g &gt; 1 with no closed geodesics of length less than some fixed ε &gt; 0 in the Poincaré metric is compact.”
+
+**Sources:**
+
+- [David Mumford, A remark on Mahler's compactness theorem, Proceedings of the American Mathematical Society 28 (1971) 289–294](https://doi.org/10.2307/2037802)
+- [Lipman Bers, An inequality for Riemann surfaces, in Differential Geometry and Complex Analysis, Springer (1985) 87–93](https://doi.org/10.1007/978-3-642-69828-6_7)
+- [Benson Farb and Dan Margalit, A Primer on Mapping Class Groups, Princeton University Press (2012)](https://doi.org/10.1515/9781400839049)
 
 ### Hodge flags make periods holomorphic
 
@@ -78297,6 +81663,236 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [M. Verbitsky, Teichmuller spaces, ergodic theory and global Torelli theorem](https://arxiv.org/abs/1404.3847)
+
+### A lattice Veech group excludes directions that are minimal but not ergodic
+
+**Remember:** Enough symmetry leaves only two kinds of direction.
+
+*Rules out counterexamples.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 37E35, 37A25. arXiv math.DS, math.GT. Level 4: research.
+
+**Definition.** A translation surface is a closed surface made from plane polygons by gluing their sides by translations. Its Veech group is the group of matrices in SL(2,ℝ) that, applied to the polygons, give back the same translation surface up to cutting and regluing. A Veech surface is a translation surface whose Veech group is a lattice: the quotient of the hyperbolic plane by the group has finite area.
+
+**Problem.** On a Veech surface, the straight-line flow in each direction is either periodic, so that every infinite straight line closes up, or uniquely ergodic, so that every infinite straight line spreads evenly over the surface (the Veech dichotomy). On a general translation surface, a direction can have every line dense and still fail to be ergodic, so that some lines do not spread evenly.
+
+**How the definition helps.** The lattice condition leaves only two behaviours for the path that a direction traces in the finite-area quotient of the hyperbolic plane: the path runs out into a cusp, one of the thin ends of the quotient, or it keeps coming back to a compact part (our own). In the first case a parabolic matrix of the Veech group, one with a single eigenline, fixes the direction and the surface splits into cylinders of closed lines; in the second case a later criterion of Masur gives unique ergodicity (our own). The quote says only ergodic; Veech proved unique ergodicity. The work goes into Masur's criterion, and into proving that a given surface, such as one made from a regular polygon, has a lattice Veech group.
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “Let (X, ω) be a Veech surface and θ a direction. Then either all trajectories defied over ℝ are periodic or the flow in the direction θ is ergodic.”
+
+**Sources:**
+
+- [W. A. Veech, Teichmüller curves in moduli space, Eisenstein series and an application to triangular billiards, Inventiones Mathematicae 97 (1989), no. 3, 553–583](https://doi.org/10.1007/BF01388890)
+
+### A pairing defined on the surface itself makes the Weil–Petersson metric invariant under the mapping class group
+
+**Remember:** The pairing sees the Riemann surface and never the marking.
+
+*True by definition.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 30F60, 53D30. arXiv math.DG, math.CV. Level 4: research.
+
+**Definition.** The cotangent space of Teichmüller space at a marked Riemann surface X of genus g ≥ 2 is the space of holomorphic quadratic differentials on X, the expressions q(z) dz<sup>2</sup> with q holomorphic. Write the hyperbolic metric of X as ρ(z)<sup>2</sup> \|dz\|<sup>2</sup>. The Weil–Petersson pairing of q<sub>1</sub> and q<sub>2</sub> is the integral over X of q<sub>1</sub> q̄<sub>2</sub> / ρ<sup>2</sup>, which is an area form and so needs no choice of coordinates; the dual pairing on tangent vectors is the Weil–Petersson metric.
+
+**Problem.** The mapping class group, the diffeomorphisms of the surface up to isotopy, acts on Teichmüller space by isometries of the Weil–Petersson metric. So the metric and its Kähler form descend to the moduli space of Riemann surfaces, and Wolpert's expression Σ dℓ<sub>i</sub> ∧ dτ<sub>i</sub> for this form in the lengths ℓ<sub>i</sub> and twists τ<sub>i</sub> of a pants decomposition gives the same form for every pants decomposition.
+
+**How the definition helps.** The pairing uses only the Riemann surface X and its hyperbolic metric, and a mapping class changes only the marking, so the invariance is immediate (our own). If the form were defined as Σ dℓ<sub>i</sub> ∧ dτ<sub>i</sub>, the fact that it does not depend on the pants decomposition would be a hard theorem (our own). The work went into the identification of the cotangent space with quadratic differentials, into the proof by Ahlfors that the metric is Kähler, and into Wolpert's proof of the formula, which holds up to a constant factor fixed by convention.
+
+**Wikipedia:** [Weil–Petersson metric](https://en.wikipedia.org/wiki/Weil%E2%80%93Petersson_metric), [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space). It says: “Since the Riemann surface has a natural hyperbolic metric, at least if it has negative Euler characteristic, one can define a Hermitian inner product on the space of quadratic differentials by integrating over the Riemann surface. This induces a Hermitian inner product on the tangent space to each point of Teichmüller space, and hence a Riemannian metric.”
+
+**Sources:**
+
+- [Lars V. Ahlfors, Some remarks on Teichmüller's space of Riemann surfaces, Annals of Mathematics 74 (1961) 171–191](https://doi.org/10.2307/1970309)
+- [Scott Wolpert, On the Weil–Petersson geometry of the moduli space of curves, American Journal of Mathematics 107 (1985) 969–997](https://doi.org/10.2307/2374363)
+- [Scott Wolpert, On the symplectic geometry of deformations of a hyperbolic surface, Annals of Mathematics 117 (1983) 207–234](https://doi.org/10.2307/2007075)
+
+### Boundary lengths as variables let Mirzakhani's volume recursion close
+
+**Remember:** Cut off a pair of pants, and the new boundaries can have any length.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 14H10, 53D30. arXiv math.GT, math.AG. Level 4: research.
+
+**Definition.** For numbers L<sub>1</sub>, …, L<sub>n</sub> ≥ 0, let M<sub>g,n</sub>(L) be the moduli space of hyperbolic surfaces of genus g with n boundary components that are closed geodesics of lengths L<sub>1</sub>, …, L<sub>n</sub>, up to isometry; a length 0 means a cusp. Let V<sub>g,n</sub>(L) be the volume of this space for the Weil–Petersson symplectic form, which is Σ dℓ<sub>i</sub> ∧ dτ<sub>i</sub> in the lengths and twists of a decomposition of the surface into pairs of pants, the spheres with three holes.
+
+**Problem.** For n ≥ 1 and 2g − 2 + n &gt; 0, the volume V<sub>g,n</sub>(L) is a polynomial in L<sub>1</sub><sup>2</sup>, …, L<sub>n</sub><sup>2</sup> of degree 3g − 3 + n. A recursion that removes one pair of pants determines all these polynomials from V<sub>0,3</sub> = 1 and V<sub>1,1</sub>(L) for the torus with one hole (Mirzakhani).
+
+**How the definition helps.** When a pair of pants that contains a boundary component is cut off, the new boundary geodesics can have any length, so a recursion exists only for the whole family with the lengths as variables (our own). Even the volumes for surfaces with cusps, where every L<sub>i</sub> is 0, come from this larger family (our own). The work went into Mirzakhani's extension of McShane's identity, a sum over simple closed geodesics, to surfaces with boundary, and into the integration of that identity over moduli space with Wolpert's formula for the symplectic form.
+
+**Wikipedia:** [Maryam Mirzakhani](https://en.wikipedia.org/wiki/Maryam_Mirzakhani), [Topological recursion](https://en.wikipedia.org/wiki/Topological_recursion), [McShane's identity](https://en.wikipedia.org/wiki/McShane%27s_identity). It says: “In her thesis, Mirzakhani found a volume formula for the moduli space of bordered Riemann surfaces of genus g with n geodesic boundary components.”
+
+**Sources:**
+
+- [Maryam Mirzakhani, Simple geodesics and Weil–Petersson volumes of moduli spaces of bordered Riemann surfaces, Inventiones Mathematicae 167 (2007) 179–222](https://doi.org/10.1007/s00222-006-0013-2)
+- [Greg McShane, Simple geodesics and a series constant over Teichmüller space, Inventiones Mathematicae 132 (1998) 607–632](https://doi.org/10.1007/s002220050235)
+- [Scott Wolpert, On the Weil–Petersson geometry of the moduli space of curves, American Journal of Mathematics 107 (1985) 969–997](https://doi.org/10.2307/2374363)
+
+### Counting squares shows that every square-tiled surface is a Veech surface
+
+**Remember:** Integer matrices only shuffle a finite set of square tilings.
+
+*True by definition.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 14H30, 37D40. arXiv math.GT, math.DS. Level 4: research.
+
+**Definition.** A square-tiled surface is a closed surface made from finitely many unit squares by gluing each right side to a left side and each top side to a bottom side by translations. The Veech group of such a surface is the group of matrices in SL(2,ℝ) that, applied to the squares, give back the same surface up to cutting and regluing. A Veech surface is one whose Veech group is a lattice in SL(2,ℝ), a discrete subgroup with a quotient of finite volume.
+
+**Problem.** The Veech group of a square-tiled surface shares a subgroup of finite index with SL(2,ℤ). So it is a lattice in SL(2,ℝ), and every square-tiled surface is a Veech surface.
+
+**How the definition helps.** A matrix in SL(2,ℤ) maps the grid ℤ<sup>2</sup> to itself, so it turns a surface made from N unit squares into a surface that can be cut again into N unit squares (our own). Only finitely many surfaces can be made from N squares, so SL(2,ℤ) permutes a finite set, and the matrices that give back the same surface form a subgroup of finite index (our own). With the other definition, a branched cover of the square torus over one point, one must instead count the subgroups of index N in a free group. The work goes into the theorem that every Veech group is discrete, which turns a Veech group that contains a lattice into a lattice, and into the converse of Gutkin and Judge: only surfaces tiled by parallelograms have Veech groups of this kind.
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “Examples of Veech surfaces are the square-tiled surfaces, whose Veech groups are commensurable to the modular group PSL<sub>2</sub>(ℤ).”
+
+**Sources:**
+
+- [W. A. Veech, Teichmüller curves in moduli space, Eisenstein series and an application to triangular billiards, Inventiones Mathematicae 97 (1989), no. 3, 553–583](https://doi.org/10.1007/BF01388890)
+- [E. Gutkin, C. Judge, Affine mappings of translation surfaces: geometry and arithmetic, Duke Mathematical Journal 103 (2000), no. 2, 191–213](https://doi.org/10.1215/S0012-7094-00-10321-3)
+
+### Identifying the Teichmüller metric with the Kobayashi metric makes every holomorphic automorphism an isometry
+
+**Remember:** A distance made only from holomorphic discs is kept by every biholomorphic map.
+
+*True by definition.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 32F45, 30F60. arXiv math.CV, math.GT. Level 4: research.
+
+**Definition.** Define the Teichmüller metric as the Kobayashi metric of Teichmüller space, the complex manifold of marked Riemann surfaces of genus g ≥ 2. The Kobayashi metric is the largest distance for which no holomorphic map from the unit disc, with its hyperbolic metric \|dz\|/(1 − \|z\|<sup>2</sup>), increases distance. The classical definition is ½ log K, where K is the least dilatation, the largest stretch of small circles into ellipses, of a quasiconformal map between two marked surfaces in the isotopy class given by the markings.
+
+**Problem.** Every biholomorphic map of the Teichmüller space of genus g ≥ 2 onto itself is an isometry of the Teichmüller metric.
+
+**How the definition helps.** A biholomorphic map and its inverse carry holomorphic discs to holomorphic discs, so they keep any distance that is defined from holomorphic discs alone (our own). No property of quasiconformal maps enters. The work moves into Royden's theorem that the Kobayashi metric of Teichmüller space equals ½ log K. Royden then used the isometry property to show that these maps all come from the mapping class group, the group of isotopy classes of diffeomorphisms of the surface.
+
+**Wikipedia:** [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Kobayashi metric](https://en.wikipedia.org/wiki/Kobayashi_metric), [Halsey Royden](https://en.wikipedia.org/wiki/Halsey_Royden). It says: “Teichmüller space is Kobayashi hyperbolic and its Kobayashi metric coincides with the Teichmüller metric. This latter result is used in Royden's proof that the mapping class group is the full group of isometries for the Teichmüller metric.”
+
+**Sources:**
+
+- [H. L. Royden, Report on the Teichmüller metric, Proceedings of the National Academy of Sciences 65 (1970) 497–499](https://doi.org/10.1073/pnas.65.3.497)
+- [H. L. Royden, Automorphisms and isometries of Teichmüller space, in Advances in the Theory of Riemann Surfaces, Annals of Mathematics Studies 66 (1971) 369–384](https://doi.org/10.1515/9781400822492-026)
+- [Shoshichi Kobayashi, Invariant distances on complex manifolds and holomorphic mappings, Journal of the Mathematical Society of Japan 19 (1967) 460–480](https://doi.org/10.2969/jmsj/01940460)
+
+### Integer period coordinates turn Masur–Veech volumes into counts of square-tiled surfaces
+
+**Remember:** Volume is what lattice points count in the limit.
+
+*True by definition.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 14H30, 14N10. arXiv math.GT, math.AG. Level 4: research.
+
+**Definition.** A stratum H(α) is the set of compact Riemann surfaces of genus g with a holomorphic 1-form whose zeros have prescribed orders. Period coordinates, the integrals of the form along closed loops and along paths between its zeros, make a stratum look like an open subset of ℂ<sup>n</sup>. The Masur–Veech measure is Lebesgue measure in these coordinates, scaled so that the points with all coordinates in ℤ + iℤ have one point per unit of volume; these integer points are the square-tiled surfaces, the surfaces glued from unit squares.
+
+**Problem.** Let V be the Masur–Veech measure of the set of surfaces of area at most one in a stratum of complex dimension n, with the zeros labelled. Then V is the limit, as N grows, of the number of square-tiled surfaces in the stratum with at most N squares, each counted with weight 1/\|Aut\| for its group Aut of translation automorphisms, divided by N<sup>n</sup>.
+
+**How the definition helps.** The Lebesgue measure of a region is the limit of the number of points of a fine grid inside it, and scaling a surface by √N multiplies its area by N and the measure of a set of surfaces by N<sup>n</sup> (our own). So with this scaling of the measure the equality restates its definition, once one knows that the region of area at most one is finite and has a boundary of measure zero, which is not automatic in a space that is not compact (our own). The work moves into counting the surfaces made from N squares, which are the covers of a torus branched over one point; Eskin and Okounkov did this count and proved that the volume is a rational number times π<sup>2g</sup>.
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “In the 90's Maxim Kontsevich and Anton Zorich evaluated these volumes numerically by counting the lattice points of H(α). They observed that Vol(α) should be of the form π<sup>2g</sup> times a rational number.”
+
+**Sources:**
+
+- [A. Eskin, A. Okounkov, Asymptotics of numbers of branched coverings of a torus and volumes of moduli spaces of holomorphic differentials, Inventiones Mathematicae 145 (2001), no. 1, 59–103](https://doi.org/10.1007/s002220100142)
+- [A. Zorich, Square tiled surfaces and Teichmüller volumes of the moduli spaces of Abelian differentials, in Rigidity in Dynamics and Geometry, Springer (2002), 459–471](https://doi.org/10.1007/978-3-662-04743-9_25)
+
+### Period coordinates give each stratum of translation surfaces an invariant volume
+
+**Remember:** Integer changes of basis keep Lebesgue measure.
+
+*True by definition.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 37D40, 30F30. arXiv math.DS, math.GT. Level 4: research.
+
+**Definition.** A translation surface is a compact Riemann surface with a nonzero holomorphic 1-form ω, and a stratum is the set of translation surfaces of genus g whose forms have zeros of prescribed orders, m zeros in all. Period coordinates describe the surfaces near a given one by the integrals of ω along a basis of the relative homology group H<sub>1</sub>(S, Σ; ℤ), which is made of the closed loops and the paths that join the zeros. These are 2g + m − 1 complex numbers.
+
+**Problem.** Lebesgue measure in period coordinates is a well-defined measure on each stratum, the Masur–Veech measure. The group SL(2,ℝ) acts on a stratum by applying a real 2 × 2 matrix of determinant one to the polygons from which a surface is glued, and this action preserves the measure.
+
+**How the definition helps.** Two bases of the relative homology group differ by an integer matrix of determinant ±1, so Lebesgue measure on ℂ<sup>2g+m−1</sup> is the same in every period chart. A matrix in SL(2,ℝ) acts on every period, seen as a vector in ℝ<sup>2</sup>, by the same linear map of determinant one, so it preserves this measure (our own). The work goes into the theorem that the periods are local coordinates, and into the theorem of Masur and Veech that the surfaces of area at most one have finite measure.
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “The existence of the above period coordinates allows to endow the stratum H(α) with an integral affine structure and thus a natural volume form ν.”
+
+**Sources:**
+
+- [H. Masur, Interval exchange transformations and measured foliations, Annals of Mathematics 115 (1982), no. 1, 169–200](https://doi.org/10.2307/1971341)
+- [W. A. Veech, Gauss measures for transformations on the space of interval exchange maps, Annals of Mathematics 115 (1982), no. 2, 201–242](https://doi.org/10.2307/1971391)
+
+### Period coordinates make it possible to state that orbit closures of translation surfaces are linear
+
+**Remember:** Charts with linear changes let you call a subset linear.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 37D40. arXiv math.DS, math.GT. Level 4: research.
+
+**Definition.** A translation surface is a compact Riemann surface with a nonzero holomorphic 1-form ω. Period coordinates describe the nearby surfaces whose forms have zeros of the same orders by the integrals of ω along closed loops and along paths between the zeros, and two period charts differ by an integer linear map. An affine invariant submanifold is a set of translation surfaces that every period chart shows as a finite union of pieces of linear subspaces given by real linear equations.
+
+**Problem.** Take any translation surface and apply all real 2 × 2 matrices of positive determinant to the polygons from which it is glued. The closure of this orbit, among the surfaces with zeros of the same orders, is an affine invariant submanifold (Eskin, Mirzakhani and Mohammadi).
+
+**How the definition helps.** The word linear has a meaning on a space of translation surfaces only because changes of period coordinates are linear, so a subset that is linear in one chart is linear in every chart (our own). The work is in the proof, which first classifies the invariant measures (Eskin and Mirzakhani) and then passes from measures to orbit closures (our own). The quote says only that the closures are algebraic; that they are algebraic varieties was proved later by Filip, from the linear description (our own).
+
+**Wikipedia:** [Maryam Mirzakhani](https://en.wikipedia.org/wiki/Maryam_Mirzakhani), [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “The closures of complex geodesics are algebraic objects defined in terms of polynomials and therefore, they have certain rigidity properties, which is analogous to a celebrated result that Marina Ratner arrived at during the 1990s.”
+
+**Sources:**
+
+- [A. Eskin, M. Mirzakhani, A. Mohammadi, Isolation, equidistribution, and orbit closures for the SL(2,ℝ) action on moduli space, Annals of Mathematics 182 (2015), no. 2, 673–721](https://doi.org/10.4007/annals.2015.182.2.7)
+- [A. Eskin, M. Mirzakhani, Invariant and stationary measures for the SL(2,ℝ) action on moduli space, Publications Mathématiques de l'IHÉS 127 (2018), 95–324](https://doi.org/10.1007/s10240-018-0099-2)
+
+### Saddle connections that move with the surface make every Veech group discrete and never cocompact
+
+**Remember:** A group that keeps a discrete set of vectors is discrete.
+
+*True by definition. Confidence: medium.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 30F35, 20H10. arXiv math.GT, math.DS. Level 4: research.
+
+**Definition.** A translation surface is a closed surface glued from plane polygons by translations, and its Veech group is the group of matrices in SL(2,ℝ) that, applied to the polygons, give back the same surface up to cutting and regluing. The holonomy set of the surface is the set of vectors in ℝ<sup>2</sup> from start to end of its saddle connections, the straight segments that join cone points.
+
+**Problem.** The Veech group of a translation surface of genus at least two is a discrete subgroup of SL(2,ℝ). It is never cocompact: the quotient of SL(2,ℝ) by it is not compact.
+
+**How the definition helps.** A matrix applied to the surface moves the holonomy set by the same matrix, so the Veech group maps the holonomy set to itself; with the other definition, as the derivatives of affine self-maps of the surface, one must first see that such a map sends saddle connections to saddle connections (our own). This set is a discrete subset of the plane and contains two independent vectors, so a matrix of the group close to the identity fixes both vectors and is the identity (our own). If the quotient were compact, the saddle connections of all surfaces in the orbit would have lengths bounded below; but turning one saddle connection upright and applying the matrices diag(e<sup>t</sup>, e<sup>−t</sup>) makes it as short as we like (our own). The work goes into showing that the holonomy set is discrete, that is, that a surface has only finitely many saddle connections of bounded length.
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “Veech groups have the following properties: They are discrete subgroups in PSL<sub>2</sub>(ℝ); They are never cocompact.”
+
+**Sources:**
+
+- [W. A. Veech, Teichmüller curves in moduli space, Eisenstein series and an application to triangular billiards, Inventiones Mathematicae 97 (1989), no. 3, 553–583](https://doi.org/10.1007/BF01388890)
+- [P. Hubert, T. A. Schmidt, An introduction to Veech surfaces, in Handbook of Dynamical Systems, vol. 1B, Elsevier (2006), 501–526](https://doi.org/10.1016/S1874-575X(06)80031-7)
+
+### The orbifold Euler characteristic lets the moduli space of curves have Euler characteristic ζ(1 − 2g)/(2 − 2g)
+
+**Remember:** A point with k symmetries counts as 1/k of a point.
+
+*Makes the theorem clean to state or prove.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 57K20, 57R18. arXiv math.GT, math.AG. Level 4: research.
+
+**Definition.** Let a group Γ act on a contractible space with finite stabilizers, and let Γ′ be a subgroup of finite index d that acts freely. The orbifold Euler characteristic of the quotient by Γ is the ordinary Euler characteristic of the quotient by Γ′, divided by d. The moduli space M<sub>g</sub> of compact Riemann surfaces of genus g is such a quotient: it is Teichmüller space, a contractible space of surfaces with a marking, divided by the mapping class group, which changes the marking.
+
+**Problem.** For g ≥ 2 the orbifold Euler characteristic of M<sub>g</sub> is B<sub>2g</sub>/(2g(2g − 2)), where B<sub>2g</sub> is a Bernoulli number; this equals ζ(1 − 2g)/(2 − 2g) for the Riemann zeta function ζ (Harer and Zagier). For genus two the value is −1/240.
+
+**How the definition helps.** The value is not an integer, so no ordinary Euler characteristic can equal it; the theorem needs a count in which a surface with k automorphisms weighs 1/k. The definition does not depend on the subgroup Γ′, because the Euler characteristic of a finite cover is the degree times the Euler characteristic of the base (our own). The work is in the computation, which cuts the moduli space of surfaces with one marked point into cells indexed by graphs drawn on the surface and counts these graphs with a matrix integral (our own).
+
+**Wikipedia:** [Don Zagier](https://en.wikipedia.org/wiki/Don_Zagier). It says: “Zagier collaborated with John Harer to calculate the orbifold Euler characteristics of moduli spaces of algebraic curves, relating them to special values of the Riemann zeta function.”
+
+**Sources:**
+
+- [J. Harer, D. Zagier, The Euler characteristic of the moduli space of curves, Inventiones Mathematicae 85 (1986), no. 3, 457–485](https://doi.org/10.1007/BF01390325)
+
+### The Siegel–Veech transform makes the mean count of saddle connections a multiple of area
+
+**Remember:** An invariant way to integrate over the plane must be area.
+
+*True by definition. Confidence: medium.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 37D40. arXiv math.DS, math.GT. Level 4: research.
+
+**Definition.** A translation surface is a closed surface glued from plane polygons by translations. A saddle connection on it is a straight segment that joins two cone points and has no cone point inside, and its holonomy is the vector in ℝ<sup>2</sup> from its start to its end. The Siegel–Veech transform of a function f on ℝ<sup>2</sup> is the function on a space of translation surfaces whose value at a surface is the sum of f over the holonomy vectors of all its saddle connections.
+
+**Problem.** Fix a connected component of a stratum, the set of translation surfaces with prescribed cone angles. There is a constant c, the Siegel–Veech constant, such that for every continuous function f with compact support on ℝ<sup>2</sup>, the average of the Siegel–Veech transform of f over the surfaces of area one in the component, for the natural Masur–Veech probability measure, is c times the integral of f over ℝ<sup>2</sup> (Veech).
+
+**How the definition helps.** A matrix in SL(2,ℝ) moves the holonomy vectors of a surface by the same matrix and preserves the measure on surfaces, so the average of the transform is a way to integrate f over ℝ<sup>2</sup> that SL(2,ℝ) cannot change, and every such integral away from the origin is a multiple of area (our own). No count of saddle connections is needed to get the formula: applied to the indicator of a disc of radius L, it says that the mean number of saddle connections of length at most L is exactly cπL<sup>2</sup>. The work goes into showing that the average is finite; the stronger theorem of Eskin and Masur, that almost every surface of area one has about cπL<sup>2</sup> such saddle connections, needs a separate ergodic argument.
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “The constants c<sub>cg</sub>, c<sub>sc</sub> are called Siegel–Veech constants. Using the ergodicity of the SL<sub>2</sub>(ℝ)-action on H(α), it was shown that these constants can explicitly be computed as ratios of certain Masur-Veech volumes.”
+
+**Sources:**
+
+- [W. A. Veech, Siegel measures, Annals of Mathematics 148 (1998), no. 3, 895–944](https://doi.org/10.2307/121033)
+- [A. Eskin, H. Masur, Asymptotic formulas on flat surfaces, Ergodic Theory and Dynamical Systems 21 (2001), no. 2, 443–478](https://doi.org/10.1017/S0143385701001225)
+
+### Uniqueness of the complete Kähler–Einstein metric makes it invariant under the mapping class group
+
+**Remember:** A metric that is the only one of its kind must be kept by every symmetry.
+
+*True by definition. Confidence: medium.* MSC 32G15 (Moduli of Riemann surfaces, Teichmüller theory (complex-analytic aspects in several variables)), 32Q20. arXiv math.DG, math.CV. Level 4: research.
+
+**Definition.** A Kähler–Einstein metric of negative curvature on a complex manifold is a Kähler metric whose Ricci form is a fixed negative multiple of its Kähler form; fix the multiple −1. On Teichmüller space, the complex manifold of marked Riemann surfaces of genus g ≥ 2, the Kähler–Einstein metric is defined as the unique complete metric of this kind.
+
+**Problem.** Every biholomorphic map of Teichmüller space onto itself is an isometry of the complete Kähler–Einstein metric. In particular the mapping class group, which acts by changing the marking, acts by isometries, and the metric descends to the moduli space of Riemann surfaces.
+
+**How the definition helps.** The pullback of the metric by a biholomorphic map is again a complete Kähler–Einstein metric with the same constant, so by uniqueness it is the same metric (our own). No formula for the metric is needed. The work moves into the existence and uniqueness theorem of Cheng and Yau, with its extension by Mok and Yau to every bounded domain of holomorphy (our own). It also moves into two facts about Teichmüller space: the Bers embedding makes it a bounded domain, and Bers and Ehrenpreis proved that it is a domain of holomorphy.
+
+**Wikipedia:** [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space). It says: “Cheng and Yau showed that there is a unique complete Kähler–Einstein metric on Teichmüller space.”
+
+**Sources:**
+
+- [Shiu-Yuen Cheng and Shing-Tung Yau, On the existence of a complete Kähler metric on non-compact complex manifolds and the regularity of Fefferman's equation, Communications on Pure and Applied Mathematics 33 (1980) 507–544](https://doi.org/10.1002/cpa.3160330404)
+- [Ngaiming Mok and Shing-Tung Yau, Completeness of the Kähler–Einstein metric on bounded domains and the characterization of domains of holomorphy by curvature conditions, Proceedings of Symposia in Pure Mathematics 39.1 (1983) 41–59](https://doi.org/10.1090/pspum/039.1/720056)
+- [Lipman Bers and Leon Ehrenpreis, Holomorphic convexity of Teichmüller spaces, Bulletin of the American Mathematical Society 70 (1964) 761–764](https://doi.org/10.1090/s0002-9904-1964-11230-1)
 
 ### Interior monodromy excludes weight jumps
 
@@ -90353,6 +93949,26 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Invariant measures as obstructions to attractors in dynamical systems and their role in nonholonomic mechanics](https://arxiv.org/abs/2404.14156v1)
 
+### Rational angles let a billiard table unfold into a compact translation surface
+
+**Remember:** Reflect the table, not the ball.
+
+*True by definition.* MSC 37C83 (Dynamical systems with singularities (billiards, etc.)), 37E35, 32G15. arXiv math.DS. Level 3: graduate.
+
+**Definition.** A simply connected polygon is rational if each of its angles is a rational multiple of π. Then the reflections in its sides, with their translation parts removed, generate a finite dihedral group G. The unfolding of the polygon takes one copy of the polygon for each element of G and glues each side of each copy, by a translation, to the same side of the copy reflected in that side.
+
+**Problem.** The unfolding of a rational polygon is a compact translation surface, a surface glued from polygons by translations, and every billiard path in the polygon is the image of a straight line on this surface. So a billiard path takes only finitely many directions, and the billiard flow in a fixed direction is the straight-line flow on a compact translation surface.
+
+**How the definition helps.** Reflecting the table at each bounce makes the path of the ball a straight line through the reflected copies, and two copies that differ by a translation count as the same copy. Rational angles are exactly what makes the group G finite, so that finitely many copies suffice and the surface is compact (our own). The usual phase space of the billiard is three-dimensional, the positions and directions of the ball; the unfolding replaces it by a surface on which each direction gives a flow (our own). The work moves into the study of straight-line flows on translation surfaces; for example, Kerckhoff, Masur and Smillie proved that the flow is uniquely ergodic in almost every direction, so that every infinite billiard path in such a direction spreads evenly over the table.
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “Namely, if all angles of the polygon P<sub>0</sub> are rational multiples of π there is ramified cover of this surface which is a translation surface, which can be constructed from a union of copies of P<sub>0</sub>. The dynamics of the billiard flow can then be studied through the geodesic flow on the translation surface.”
+
+**Sources:**
+
+- [R. H. Fox, R. B. Kershner, Concerning the transitive properties of geodesics on a rational polyhedron, Duke Mathematical Journal 2 (1936), no. 1, 147–150](https://doi.org/10.1215/S0012-7094-36-00213-2)
+- [A. N. Zemlyakov, A. B. Katok, Topological transitivity of billiards in polygons, Mathematical Notes of the Academy of Sciences of the USSR 18 (1975), no. 2, 760–764](https://doi.org/10.1007/BF01818045)
+- [S. Kerckhoff, H. Masur, J. Smillie, Ergodicity of billiard flows and quadratic differentials, Annals of Mathematics 124 (1986), no. 2, 293–311](https://doi.org/10.2307/1971280)
+
 ### Transversality excludes fragile saddle connections in Morse–Smale flows
 
 **Remember:** Stable and unstable manifolds must cross cleanly, never merely touch.
@@ -90407,6 +94023,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### Translation charts give every direction its own flow on the surface
+
+**Remember:** Translations do not turn a compass needle.
+
+*True by definition.* MSC 37E35 (Flows on surfaces), 30F30, 57M50. arXiv math.DS, math.GT. Level 3: graduate.
+
+**Definition.** A translation surface is a closed surface with finitely many cone points and, away from them, charts to the plane whose changes of charts are translations z ↦ z + c. A general flat surface with cone points only has changes of charts that are a rotation followed by a translation.
+
+**Problem.** On a translation surface, each direction θ gives a field of parallel unit vectors away from the cone points. So the straight lines of direction θ are the orbits of one area-preserving flow on the surface itself, defined except on the finitely many lines that run into a cone point, and a straight line never comes back to a point in a new direction.
+
+**How the definition helps.** A translation has derivative the identity, so the constant vector field of direction θ in one chart is the same constant field in every chart, and the fields glue (our own). When the changes of charts include rotations, carrying a vector around a loop can turn it, and the straight lines only form a flow on the three-dimensional space of unit tangent vectors (our own). The work moves into finding translation charts: a holomorphic 1-form ω gives them by integrating ω, and a billiard table with rational angles gives them by unfolding.
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “Moreover, the changes of charts are holomorphic maps, more precisely maps of the form z ↦ z + w for some w ∈ ℂ.”
+
+**Sources:**
+
+- [A. Zorich, Flat surfaces, in Frontiers in Number Theory, Physics, and Geometry I, Springer (2006), 437–583](https://doi.org/10.1007/978-3-540-31347-2_13)
+
 ### Bounded variation excludes wandering intervals
 
 **Remember:** Control the total changes of the derivative to control orbit distortion.
@@ -90425,6 +94059,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Arnaud Denjoy, Sur les courbes définies par les équations différentielles à la surface du tore (1932)](https://www.numdam.org/item/JMPA_1932_9_11__333_0/)
 
+### Defining Lattès maps as quotients of torus maps makes their Julia set the whole sphere
+
+**Remember:** Chaos on the torus is plain multiplication, and the quotient map carries it to the sphere.
+
+*True by definition.* MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 30D05. arXiv math.DS, math.CV. Level 3: graduate.
+
+**Definition.** A Lattès map is a rational map f of the Riemann sphere, of degree at least 2, for which there are a complex torus T = ℂ/Λ, a non-constant holomorphic map Θ from T onto the sphere, and an affine map L(z) = az + b of T with f∘Θ = Θ∘L. So f is the map that the torus map L induces on a quotient of the torus.
+
+**Problem.** The Julia set of a Lattès map is the whole Riemann sphere. The Julia set is the closure of the repelling periodic points, and it is the set on which the iterates of f behave chaotically.
+
+**How the definition helps.** Since deg f = deg L = \|a\|<sup>2</sup> ≥ 2, the torus map L multiplies all lengths by \|a\| &gt; 1, and its periodic points are dense in T, because the points of period n form a coset of the finite subgroup (a<sup>n</sup> − 1)<sup>−1</sup>Λ/Λ, which gets finer as n grows (our own; the article gives only the definition). The map Θ sends them to a dense set of periodic points of f, and each of these is repelling, because its multiplier, the derivative of the return map at the point, is a power of a. The Julia set is closed and contains every repelling periodic point, so it is the whole sphere. The work moved to the existence of such f as explicit rational maps, for example through the duplication formula for the Weierstrass ℘-function, and to the recognition of a torus behind a given formula such as (z<sup>2</sup> + 1)<sup>2</sup>/(4z(z<sup>2</sup> − 1)) (our own).
+
+**Wikipedia:** [Lattès map](https://en.wikipedia.org/wiki/Latt%C3%A8s_map), [Complex dynamics](https://en.wikipedia.org/wiki/Complex_dynamics). It says: “In mathematics, a Lattès map is a rational map f = ΘLΘ<sup>−1</sup> from the complex sphere to itself such that Θ is a holomorphic map from a complex torus to the complex sphere and L is an affine map z → az + b from the complex torus to itself.”
+
+**Sources:**
+
+- [J. Milnor, On Lattès maps, in Dynamics on the Riemann Sphere, European Mathematical Society (2006), 9–43](https://doi.org/10.4171/011-1/1)
+
 ### Normalized escape rates scale
 
 **Remember:** One more iterate multiplies the escape rate by the degree.
@@ -90442,6 +94094,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Paper or page:** [Non-autonomous iteration of polynomials in the complex plane](https://arxiv.org/abs/2309.13447v3). It says: “In particular the function sequence \\\[ \\left(\\frac1{ \\deg p<sub>n</sub>\\cdot ...\\cdot \\deg p<sub>1</sub>}\\log ^+\\left\|p<sub>n</sub>\\circ ...\\circ p<sub>1</sub>\\right\|\\right)<sub>n=1</sub><sup>\\infty</sup> \\\]is uniformly convergent in $\\mathbb {C}$.”
 
 **Sources:** none listed.
+
+### Evaluating the Böttcher coordinate at the critical value shows that the Mandelbrot set is connected
+
+**Remember:** Ask where the critical value sits in its own dynamical plane.
+
+*True by definition.* MSC 37F46 (Bifurcations; parameter spaces in holomorphic dynamics; the Mandelbrot and Multibrot sets), 37F10. arXiv math.DS, math.CV. Level 3: graduate.
+
+**Definition.** For f<sub>c</sub>(z) = z<sup>2</sup> + c, the Böttcher coordinate Φ<sub>c</sub> is the holomorphic function near ∞ with Φ<sub>c</sub>(f<sub>c</sub>(z)) = Φ<sub>c</sub>(z)<sup>2</sup> and Φ<sub>c</sub>(z)/z → 1. It extends to every point that escapes to ∞ faster than the critical point 0, and the critical value c is such a point when c lies outside the Mandelbrot set M, the set of c for which the orbit of 0 stays bounded. For c outside M, Douady and Hubbard define Φ<sub>M</sub>(c) = Φ<sub>c</sub>(c), the Böttcher coordinate of the point c in its own dynamical plane.
+
+**Problem.** The map Φ<sub>M</sub> is a conformal isomorphism from the complement of the Mandelbrot set onto the complement of the closed unit disc. Hence the Mandelbrot set is connected.
+
+**How the definition helps.** The definition replaces a question about the parameter plane by the position of one point in a dynamical plane, where the Böttcher coordinate is already available. Then Φ<sub>M</sub> is holomorphic, \|Φ<sub>M</sub>(c)\| tends to 1 as c tends to M, and Φ<sub>M</sub>(c)/c tends to 1 at ∞, so Φ<sub>M</sub> is a proper map (preimages of compact sets are compact) of degree one (our own summary). The work moved to the proof that Φ<sub>c</sub>(c) depends holomorphically on c and that the escape rate of the point c is continuous in c.
+
+**Wikipedia:** [Mandelbrot set](https://en.wikipedia.org/wiki/Mandelbrot_set), [External ray](https://en.wikipedia.org/wiki/External_ray). It says: “Douady and Hubbard showed that the Mandelbrot set is connected. They constructed an explicit conformal isomorphism between the complement of the Mandelbrot set and the complement of the closed unit disk.”
+
+**Sources:**
+
+- [A. Douady, Julia sets and the Mandelbrot set, in H.-O. Peitgen, P. H. Richter, The Beauty of Fractals, Springer (1986), 161–174](https://doi.org/10.1007/978-3-642-61717-1_13)
 
 ### Shared randomness gives unique stationarity
 
@@ -90815,6 +94485,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### Sofic approximations let one surjunctivity proof cover amenable and residually finite groups
+
+**Remember:** Finite almost-actions are enough to count patterns.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 37B15 (Dynamical aspects of cellular automata), 20E26, 20F65. arXiv math.GR, math.DS. Level 4: research.
+
+**Definition.** A group G is sofic if for every finite set F ⊂ G and every ε &gt; 0 there are a finite set V and a map σ from G to the permutations of V that is almost a free action on F: for g, h in F, σ(gh)v = σ(g)σ(h)v for all but at most ε\|V\| points v, and for g ≠ e in F, σ(g)v ≠ v for all but at most ε\|V\| points v. A cellular automaton over G is a continuous map from A<sup>G</sup> to itself, for a finite alphabet A, that commutes with the shift action of G, and G is surjunctive if every injective cellular automaton over G is surjective.
+
+**Problem.** Gromov's theorem: every sofic group is surjunctive. Amenable groups and residually finite groups are sofic, so both classes are surjunctive.
+
+**How the definition helps.** Følner sets with the translation action, and finite quotients acting on themselves, give such finite models, so both classes fall under the one definition (our own). If an injective automaton were not surjective, its image would miss some finite pattern. On a finite model V the automaton would still be almost injective on the colourings of V, yet its image would avoid that pattern near most points, which leaves too few colourings (our own). The work went into this counting estimate, which needs only the almost-action that the definition provides.
+
+**Wikipedia:** [Sofic group](https://en.wikipedia.org/wiki/Sofic_group), [Surjunctive group](https://en.wikipedia.org/wiki/Surjunctive_group). It says: “They were introduced by Gromov as a common generalization of amenable and residually finite groups.”
+
+**Sources:**
+
+- [M. Gromov, Endomorphisms of symbolic algebraic varieties, Journal of the European Mathematical Society 1 (1999), 109–197](https://doi.org/10.1007/pl00011162)
+
 ### Maximum distance ensures set convergence
 
 **Remember:** Every m updates replace the whole tuple, shrinking all distances by q.
@@ -91011,6 +94699,26 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Sebastián Barbieri, Tom Meyerovitch, The Lanford-Ruelle theorem for actions of sofic groups, arXiv:2112.02334 (2022)](https://arxiv.org/abs/2112.02334v4)
 
+### Irreducible permutations exclude the interval exchanges that split in two
+
+**Remember:** No block of pieces may stay on the left.
+
+*Rules out counterexamples.* MSC 37E05 (Dynamical systems involving maps of the interval), 37A25, 32G15. arXiv math.DS. Level 4: research.
+
+**Definition.** An interval exchange transformation cuts the interval \[0, 1) into n pieces of lengths λ<sub>1</sub>, …, λ<sub>n</sub> and puts them back in a new order, given by a permutation π, moving each piece by a translation. The permutation is irreducible if for no k with 0 &lt; k &lt; n it maps the set {1, …, k} to itself.
+
+**Problem.** For every irreducible permutation and almost every choice of lengths, the interval exchange transformation is uniquely ergodic: Lebesgue measure is its only invariant probability measure (Masur, Veech).
+
+**How the definition helps.** If π maps {1, …, k} to itself, the first k pieces only change places among themselves, so their union is an invariant set of measure strictly between 0 and 1; the map is then not even ergodic, since ergodic means that every invariant set has measure 0 or 1 (our own). The irreducible permutations are exactly the ones that do not split in this way. The theorem itself stays hard: the proofs see the map as the first return map of a straight-line flow on a translation surface, and they use the finite Masur–Veech measure on the space of such surfaces (our own).
+
+**Wikipedia:** [Interval exchange transformation](https://en.wikipedia.org/wiki/Interval_exchange_transformation). It says: “If n&gt;2, and provided π satisfies certain non-degeneracy conditions (namely there is no integer 0 &lt; k &lt; n such that π({1,…,k}) = {1,…,k}), a deep theorem which was a conjecture of M.Keane and due independently to William A. Veech and to Howard Masur asserts that for almost all choices of λ in the unit simplex {(t<sub>1</sub>, …, t<sub>n</sub>) : ∑ t<sub>i</sub> = 1} the interval exchange transformation T<sub>π,λ</sub> is again uniquely ergodic.”
+
+**Sources:**
+
+- [M. Keane, Interval exchange transformations, Mathematische Zeitschrift 141 (1975), no. 1, 25–31](https://doi.org/10.1007/BF01236981)
+- [H. Masur, Interval exchange transformations and measured foliations, Annals of Mathematics 115 (1982), no. 1, 169–200](https://doi.org/10.2307/1971341)
+- [W. A. Veech, Gauss measures for transformations on the space of interval exchange maps, Annals of Mathematics 115 (1982), no. 2, 201–242](https://doi.org/10.2307/1971391)
+
 ### Forbidding cycles of whole disks makes filled-set components of box maps compact
 
 **Remember:** Forbid whole-disk cycles, so orbits keep entering compactly contained disks.
@@ -91028,6 +94736,44 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Trevor Clark, Kostiantyn Drach, Oleg Kozlovski, Sebastian van Strien, The dynamics of complex box mappings, arXiv:2105.08654 (2022)](https://arxiv.org/abs/2105.08654v2)
+
+### Invariant Beltrami coefficients turn Sullivan's no-wandering-domain theorem into a dimension count
+
+**Remember:** A wandering domain has room for infinitely many deformations, but rational maps of one degree have finitely many parameters.
+
+*True by definition. Confidence: medium.* MSC 37F31 (Quasiconformal methods in holomorphic dynamics; quasiconformal dynamics), 37F10, 30C62. arXiv math.DS, math.CV. Level 4: research.
+
+**Definition.** Let f be a rational map of the Riemann sphere. An f-invariant Beltrami coefficient is a measurable function μ on the sphere with sup\|μ\| &lt; 1 and μ(f(z))·conj(f′(z))/f′(z) = μ(z) almost everywhere; it is a measurable field of small ellipses that f preserves. The quasiconformal deformation of f by μ is the map φ∘f∘φ<sup>−1</sup>, where φ is the homeomorphism of the sphere that solves the Beltrami equation ∂φ/∂z̄ = μ·∂φ/∂z.
+
+**Problem.** Let f be a rational map of degree at least 2, and let U be a connected component of its Fatou set, the open set on which the iterates of f form a normal family (every sequence of iterates has a locally uniformly convergent subsequence). Then the sequence U, f(U), f(f(U)), … is eventually periodic, so f has no wandering domain.
+
+**How the definition helps.** Each deformation φ∘f∘φ<sup>−1</sup> is holomorphic, so it is again a rational map of the same degree d, and such maps form a space of complex dimension 2d + 1 (our own summary of Sullivan's proof; the article gives only the statement). If U were wandering, its images would be pairwise disjoint, so a Beltrami coefficient chosen freely on one image of U could be spread along the whole orbit of U, forward and backward, to an f-invariant one (our own). This would put an infinite-dimensional family of deformations inside a finite-dimensional space. The work moved to the measurable Riemann mapping theorem, which solves the Beltrami equation with a solution that depends holomorphically on μ, and to the proof that enough of these deformations give different maps, which needs a study of the boundary of U (our own).
+
+**Wikipedia:** [No-wandering-domain theorem](https://en.wikipedia.org/wiki/No-wandering-domain_theorem), [Complex dynamics](https://en.wikipedia.org/wiki/Complex_dynamics). It says: “The theorem states that a rational map f : Ĉ → Ĉ with deg(f) ≥ 2 does not have a wandering domain, where Ĉ denotes the Riemann sphere.”
+
+**Sources:**
+
+- [D. Sullivan, Quasiconformal homeomorphisms and dynamics I. Solution of the Fatou–Julia problem on wandering domains, Annals of Mathematics 122 (1985), 401–418](https://doi.org/10.2307/1971308)
+
+### A conformal density on the limit set gives an eigenfunction with eigenvalue δ(2 − δ)
+
+**Remember:** Integrate a power of the Poisson kernel against the measure on the limit set.
+
+*True by definition. Confidence: medium.* MSC 37F32 (Fuchsian and Kleinian groups as dynamical systems), 58J50, 30F40. arXiv math.DS, math.GT. Level 4: research.
+
+**Definition.** Let Γ be a discrete group of isometries of hyperbolic 3-space ℍ<sup>3</sup> in the unit ball model; it also acts on the boundary sphere. A conformal density of dimension δ for Γ is a finite measure μ on the sphere with μ(γ(A)) = ∫<sub>A</sub> \|γ′\|<sup>δ</sup> dμ for all γ in Γ and all Borel sets A, where \|γ′\| is the factor by which γ stretches the round metric. The Patterson–Sullivan measure is such a μ carried by the limit set of Γ, the set where orbits accumulate, with δ the critical exponent: the infimum of the numbers s for which the sum over γ of e<sup>−s·d(x, γx)</sup> converges.
+
+**Problem.** Let Γ be a finitely generated quasi-Fuchsian group, a discrete group of Möbius maps whose limit set is a Jordan curve, and let d &lt; 2 be the Hausdorff dimension of that curve. Then d(2 − d) is the lowest eigenvalue of the Laplacian on the hyperbolic 3-manifold ℍ<sup>3</sup>/Γ.
+
+**How the definition helps.** For each boundary point ξ, the power P(x, ξ)<sup>δ</sup> of the Poisson kernel P(x, ξ) = (1 − \|x\|<sup>2</sup>)/\|x − ξ\|<sup>2</sup> is an eigenfunction of the hyperbolic Laplacian with eigenvalue δ(2 − δ), and the rule for μ is exactly what makes φ(x) = ∫ P(x, ξ)<sup>δ</sup> dμ(ξ) invariant under Γ (our own; the article states only the result). So φ is a positive eigenfunction on ℍ<sup>3</sup>/Γ with no further calculation, and a positive eigenfunction has eigenvalue at most the bottom of the spectrum, so δ(2 − δ) is at most the lowest eigenvalue (our own). The work moved to Patterson's construction of μ from the series above, to Sullivan's theorem that δ equals the Hausdorff dimension of the limit set for these groups, and to the reverse inequality, which holds because φ is square-integrable on the quotient when δ &gt; 1 (our own).
+
+**Wikipedia:** [Quasicircle](https://en.wikipedia.org/wiki/Quasicircle). It says: “For a quasi-Fuchsian group Bowen (1979) and Sullivan (1982) showed that the Hausdorff dimension d of the limit set is always greater than 1. When d &lt; 2, the quantity λ = d(2 − d) ∈ (0,1) is the lowest eigenvalue of the Laplacian of the corresponding hyperbolic 3-manifold.”
+
+**Sources:**
+
+- [S. J. Patterson, The limit set of a Fuchsian group, Acta Mathematica 136 (1976), 241–273](https://doi.org/10.1007/BF02392046)
+- [D. Sullivan, The density at infinity of a discrete group of hyperbolic motions, Publications Mathématiques de l'IHÉS 50 (1979), 171–202](https://doi.org/10.1007/BF02684773)
+- [D. Sullivan, Related aspects of positivity in Riemannian geometry, Journal of Differential Geometry 25 (1987), 327–351](https://doi.org/10.4310/jdg/1214440979)
 
 ### Wedge powers give stochastic volume conservation
 
@@ -95305,6 +99051,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [M. M. Day, Fixed-point theorems for compact convex sets, Illinois J. Math. 5 (1961) 585–590](https://doi.org/10.1215/ijm/1255631582)
 
+### Building elementary amenable groups by amenability-preserving steps makes them amenable
+
+**Remember:** The smallest closed class lies inside every closed class that contains its seeds.
+
+*True by definition.* MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 20F65. arXiv math.GR. Level 3: graduate.
+
+**Definition.** The class of elementary amenable groups is the smallest class of groups that contains all finite groups and all abelian groups and is closed under isomorphism, subgroups, quotients, extensions and directed unions.
+
+**Problem.** Every elementary amenable group is amenable, and in particular so is every solvable group. More generally, any property of groups that holds for finite and abelian groups and survives subgroups, quotients, extensions and directed unions holds for every elementary amenable group.
+
+**How the definition helps.** The amenable groups form a class that contains the finite and abelian groups and is closed under the same operations, and the smallest such class lies inside every such class. A solvable group is built from abelian groups by finitely many extensions (our own). The work went into the closure theorems for amenability under subgroups, quotients, extensions and directed unions. The converse fails: the Grigorchuk group is amenable but not elementary amenable.
+
+**Wikipedia:** [Elementary amenable group](https://en.wikipedia.org/wiki/Elementary_amenable_group), [Grigorchuk group](https://en.wikipedia.org/wiki/Grigorchuk_group). It says: “Since finite groups and abelian groups are amenable, every elementary amenable group is amenable - however, the converse is not true.”
+
+**Sources:**
+
+- [C. Chou, Elementary amenable groups, Illinois Journal of Mathematics 24 (1980), 396–407](https://doi.org/10.1215/ijm/1256047608)
+
 ### Coset representatives transfer invariant means
 
 **Remember:** Copy the function onto every coset, then let G average.
@@ -95379,6 +99143,58 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Erling Følner, On groups with full Banach mean value (1955)](https://doi.org/10.7146/math.scand.a-10442)
 
+### Følner sets show that infinite amenable groups have no expanding finite quotients
+
+**Remember:** A set with small boundary upstairs keeps it when it is pushed into a large quotient.
+
+*True by definition. Confidence: medium.* MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 05C48, 20E26. arXiv math.GR, math.CO. Level 3: graduate.
+
+**Definition.** A group G with finite generating set S is amenable, in Følner's form, if for every δ &gt; 0 there is a finite nonempty set F ⊂ G such that fewer than δ\|F\| elements of SF lie outside F. A family of finite graphs of bounded degree is an expander family if their Cheeger constants are bounded below by a positive number; the Cheeger constant is the least ratio of the number of edges leaving a vertex set to its size, over sets with at most half the vertices.
+
+**Problem.** Let G be an infinite amenable group with finite generating set S, and let N<sub>1</sub> ⊃ N<sub>2</sub> ⊃ … be normal subgroups of finite index with trivial intersection. Then the Cayley graphs of the quotients G/N<sub>i</sub> with respect to the image of S are not an expander family.
+
+**How the definition helps.** Push a Følner set F into G/N<sub>i</sub>. For large i the map is injective on F, because N<sub>i</sub> meets the finite set F⁻¹F only in the identity, the image is at most half of the large quotient, and fewer than \|S\|·δ\|F\| edges leave it (our own). So the Cheeger constants tend to 0. The work went into the equivalence of Følner's condition with the invariant-mean definition.
+
+**Wikipedia:** [Følner sequence](https://en.wikipedia.org/wiki/F%C3%B8lner_sequence), [Cheeger constant (graph theory)](https://en.wikipedia.org/wiki/Cheeger_constant_%28graph_theory%29). It says: “With the original definition of Følner sequence, a group has a Følner sequence if and only if it is countable and amenable.”
+
+**Sources:**
+
+- [A. Lubotzky, Discrete Groups, Expanding Graphs and Invariant Measures, Birkhäuser, 1994](https://doi.org/10.1007/978-3-0346-0332-4)
+
+### Følner's boundary condition makes amenability a quasi-isometry invariant
+
+**Remember:** Sets with small boundary stay small-boundaried under a coarse map.
+
+*True by definition. Confidence: medium.* MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 20F65, 51F30. arXiv math.GR, math.MG. Level 3: graduate.
+
+**Definition.** A finitely generated group is amenable, in Følner's form, if for every ε &gt; 0 its Cayley graph has a finite nonempty set F of vertices whose boundary has at most ε\|F\| elements. The boundary of F is the set of vertices outside F that are joined to F by an edge.
+
+**Problem.** If two finitely generated groups are quasi-isometric and one of them is amenable, then so is the other.
+
+**How the definition helps.** The boundary condition uses only vertices, edges and counting in a graph of bounded degree, so it can be carried across a quasi-isometry f between Cayley graphs (our own). Replace f(F) by its C-neighbourhood for a suitable constant C: its size is at least \|F\| divided by a constant, because f sends boundedly many vertices to each vertex, and each of its boundary vertices lies within a bounded distance of the image of the boundary of F (our own). Bounded degree turns each bounded distance into a constant factor, so a small ratio of boundary to size stays small (our own). The work went into Følner's theorem that this condition is equivalent to an invariant mean, a notion with no clear way across a map that is not a homomorphism.
+
+**Wikipedia:** [Quasi-isometry](https://en.wikipedia.org/wiki/Quasi-isometry), [Følner sequence](https://en.wikipedia.org/wiki/F%C3%B8lner_sequence), [Geometric group theory](https://en.wikipedia.org/wiki/Geometric_group_theory). It says: “The following are some examples of properties of group Cayley graphs that are invariant under quasi-isometry”
+
+**Sources:**
+
+- [E. Følner, On groups with full Banach mean value, Mathematica Scandinavica 3 (1955) 243–254](https://doi.org/10.7146/math.scand.a-10442)
+
+### Invariant means forbid paradoxical decompositions, so the free group of rank two is not amenable
+
+**Remember:** A mean that sums to one cannot also sum to two.
+
+*True by definition.* MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 20E05. arXiv math.GR. Level 3: graduate.
+
+**Definition.** A discrete group G is amenable if it has an invariant mean: a finitely additive measure μ on all subsets of G with μ(G) = 1 and μ(gA) = μ(A) for every g in G. G is paradoxical if it has pairwise disjoint subsets A<sub>1</sub>, …, A<sub>n</sub>, B<sub>1</sub>, …, B<sub>m</sub> and elements g<sub>i</sub>, h<sub>j</sub> such that the sets g<sub>i</sub> A<sub>i</sub> cover G and the sets h<sub>j</sub> B<sub>j</sub> also cover G.
+
+**Problem.** No amenable group is paradoxical. The free group F<sub>2</sub> on a and b is paradoxical, so neither F<sub>2</sub> nor any group that contains it is amenable.
+
+**How the definition helps.** Apply the mean to a paradoxical decomposition: 1 = μ(G) ≥ Σ μ(A<sub>i</sub>) + Σ μ(B<sub>j</sub>) = Σ μ(g<sub>i</sub> A<sub>i</sub>) + Σ μ(h<sub>j</sub> B<sub>j</sub>) ≥ μ(G) + μ(G) = 2, which is impossible (our own). For F<sub>2</sub>, sort the reduced words by their first letter: the words that start with a, together with a times the words that start with a⁻¹, give all of F<sub>2</sub>, and the same holds for b. The step to groups that contain F<sub>2</sub> uses the theorem that subgroups of amenable groups are amenable, and the hard direction is Tarski's converse, that every non-amenable group is paradoxical.
+
+**Wikipedia:** [Banach–Tarski paradox](https://en.wikipedia.org/wiki/Banach%E2%80%93Tarski_paradox), [Paradoxical set](https://en.wikipedia.org/wiki/Paradoxical_set). It says: “Tarski proved that amenable groups are precisely those for which no paradoxical decompositions exist.”
+
+**Sources:** none listed.
+
 ### Invariant means make quotients of amenable groups amenable
 
 **Remember:** Pull functions back from the quotient and reuse the mean.
@@ -95412,6 +99228,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **nLab:** [unitarization](https://ncatlab.org/nlab/show/unitarization). It says: “every bounded strong-operator-continuous representation of a locally compact amenable group on a Hilbert space ℋ is unitarizable.”
 
 **Sources:** none listed.
+
+### Means as finitely additive measures make a two-sided invariant mean one integral away
+
+**Remember:** Average the right translates with the left-invariant mean itself.
+
+*True by definition.* MSC 43A07 (Means on groups, semigroups, etc.; amenable groups). arXiv math.GR, math.FA. Level 3: graduate.
+
+**Definition.** A discrete group G is amenable if it has a left-invariant mean: a finitely additive probability measure μ on all subsets of G with μ(gA) = μ(A) for every g in G and every subset A.
+
+**Problem.** Every amenable discrete group has a finitely additive probability measure on its subsets that is invariant under both left and right translation.
+
+**How the definition helps.** A finitely additive probability measure integrates bounded functions, and left invariance of μ makes this integral invariant under left translation of the function. Set ν(A) = ∫ μ(Ag) dμ(g). Left invariance of μ gives ν(hA) = ν(A) term by term, and replacing g by kg in the integral gives ν(Ak) = ν(A) (our own). The work went into the identification of finitely additive measures with means on bounded functions, which is what makes the integral exist and be invariant.
+
+**Wikipedia:** [Amenable group](https://en.wikipedia.org/wiki/Amenable_group). It says: “If a group has a left-invariant measure μ, it automatically has a bi-invariant one, which can be defined as”
+
+**Sources:**
+
+- [M. M. Day, Amenable semigroups, Illinois Journal of Mathematics 1 (1957), 509–544](https://doi.org/10.1215/ijm/1255380675)
 
 ### The fixed-point definition makes locally compact abelian groups amenable
 
@@ -95847,6 +99681,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Felix Pogorzelski, Christoph Richard, Nicolae Strungaru, Leptin densities in amenable groups, arXiv:2107.04760v2 (2021)](https://arxiv.org/abs/2107.04760v2)
+
+### The fixed-point definition of amenability leaves no room for a nontrivial boundary action
+
+**Remember:** A fixed measure on a boundary has to be a fixed point.
+
+*True by definition. Confidence: medium.* MSC 43A07 (Means on groups, semigroups, etc.; amenable groups), 37B05. arXiv math.GR, math.DS. Level 4: research.
+
+**Definition.** A group G is amenable if every continuous affine action of G on a nonempty compact convex subset of a locally convex space has a fixed point. A G-boundary, in Furstenberg's sense, is a compact Hausdorff G-space X in which every orbit is dense and the closure of the orbit of every probability measure on X contains a point mass.
+
+**Problem.** Every boundary of an amenable group is a single point. So a group with a boundary of more than one point, such as the free group F<sub>2</sub> acting on the space of ends of its Cayley tree, is not amenable.
+
+**How the definition helps.** The probability measures on X form a compact convex set on which G acts affinely and continuously, so G fixes some measure ν. The orbit of ν is ν alone, and its closure must contain a point mass, so ν is the point mass at a fixed point x, and the orbit of x is dense only if X = {x} (our own). The work went into the equivalence of the fixed-point definition with invariant means. The converse, that a group whose boundaries are all points is amenable, also holds and is harder (Glasner).
+
+**Wikipedia:** [Amenable group](https://en.wikipedia.org/wiki/Amenable_group), [Furstenberg boundary](https://en.wikipedia.org/wiki/Furstenberg_boundary). It says: “Any action of the group by continuous affine transformations on a compact convex subset of a (separable) locally convex topological vector space has a fixed point.”
+
+**Sources:**
+
+- [S. Glasner, Proximal Flows, Lecture Notes in Mathematics 517, Springer, 1976](https://doi.org/10.1007/BFb0080139)
 
 ### Finite Brascamp–Lieb bounds require properness
 
@@ -106478,6 +110330,25 @@ a parallelogram.”
 
 - [Goran Malić, Ileana Streinu, Combinatorial Resultants in the Algebraic Rigidity Matroid, arXiv:2103.08432 (2021)](https://arxiv.org/abs/2103.08432)
 
+### The reflection group of a circle packing makes its uniqueness a case of Mostow rigidity
+
+**Remember:** Turn the circles into mirrors in hyperbolic space and let rigidity do the rest.
+
+*True by definition. Confidence: medium.* MSC 52C26 (Circle packings and discrete conformal geometry), 57K32, 30F40. arXiv math.GT, math.MG. Level 3: graduate.
+
+**Definition.** A circle packing of a finite triangulation G of the sphere is a family of round discs on the sphere with disjoint interiors, one for each vertex, in which two discs touch exactly when their vertices are joined by an edge. View the sphere as the boundary of hyperbolic 3-space: the boundary circle of each disc bounds a hyperbolic plane, and so does each dual circle, the circle through the three points where the discs of one triangle touch. The reflection group of the packing is the group generated by the reflections in all these planes.
+
+**Problem.** Two circle packings of the same finite triangulation of the sphere differ by a Möbius transformation, possibly followed by a reflection. This is the uniqueness part of the Koebe–Andreev–Thurston circle packing theorem.
+
+**How the definition helps.** The planes of the circles meet the planes of the dual circles at right angles and meet each other only at points at infinity, so they bound a polyhedron of finite volume, and the reflection group is a discrete group of isometries with a quotient of finite volume whose structure as an abstract group depends only on G (our own wording of the article's argument). Mostow rigidity, in Prasad's form for quotients of finite volume, says that such a group is unique up to an isometry of hyperbolic space, and an isometry acts on the boundary sphere as a Möbius map or its mirror image. The work moved entirely to Mostow–Prasad rigidity, whose proof extends a map between two copies of hyperbolic space to a quasiconformal map of the boundary sphere and shows that this map is conformal (our own).
+
+**Wikipedia:** [Circle packing theorem](https://en.wikipedia.org/wiki/Circle_packing_theorem). It says: “These two sets of planes meet at right angles, and form the generators of a reflection group whose fundamental domain can be viewed as a hyperbolic manifold. By Mostow rigidity, the hyperbolic structure of this domain is uniquely determined, up to isometry of the hyperbolic space; these isometries, when viewed in terms of their actions on the Euclidean plane on the boundary of the half-plane model, translate to Möbius transformations.”
+
+**Sources:**
+
+- [G. D. Mostow, Quasi-conformal mappings in n-space and the rigidity of hyperbolic space forms, Publications Mathématiques de l'IHÉS 34 (1968), 53–104](https://doi.org/10.1007/BF02684590)
+- [G. Prasad, Strong rigidity of Q-rank 1 lattices, Inventiones Mathematicae 21 (1973), 255–286](https://doi.org/10.1007/BF01418789)
+
 ### Chambers index zonotope vertices
 
 **Remember:** Choose the winning endpoint of each segment to find a vertex.
@@ -108409,6 +112280,25 @@ a parallelogram.”
 
 - [Søren Poulsen, A Gentle Introduction to CAT(0) Spaces, arXiv:2406.09883v1 (2024)](https://arxiv.org/abs/2406.09883v1)
 
+### Defining the boundary by horofunctions makes it compact, basepoint-free and isometry-invariant
+
+**Remember:** Distance functions normalized at a point lie in a compact space, and a new base point only subtracts a constant.
+
+*True by definition. Confidence: medium.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67, 51F30. arXiv math.MG, math.GR. Level 3: graduate.
+
+**Definition.** Let X be a proper geodesic metric space with base point x<sub>0</sub>, and send each point x to the function f<sub>x</sub>(y) = d(y,x) − d(x<sub>0</sub>,x). The horofunction compactification X̄ is the closure of these functions in the space of continuous functions on X, with uniform convergence on compact sets, and the horofunction boundary is ∂X = X̄ ∖ X.
+
+**Problem.** For a proper geodesic metric space X, the space X̄ is compact and metrizable and contains X as an open dense subset. Up to a natural homeomorphism it does not depend on the base point, and every isometry of X extends to a homeomorphism of X̄; for a proper CAT(0) space, ∂X is the visual boundary, whose points are classes of geodesic rays.
+
+**How the definition helps.** The functions f<sub>x</sub> are 1-Lipschitz and vanish at x<sub>0</sub>, so the Arzelà–Ascoli theorem gives compactness, and a new base point x<sub>1</sub> only replaces each function g by g − g(x<sub>1</sub>). An isometry φ acts by g ↦ g∘φ<sup>-1</sup> − g(φ<sup>-1</sup>x<sub>0</sub>), which is continuous for this topology (our own). With the definition by classes of geodesic rays, each of these facts needs its own proof (our own). The work went into showing that X is open in X̄ and, for a CAT(0) space, that each boundary function is the Busemann function of exactly one geodesic ray from x<sub>0</sub>.
+
+**Wikipedia:** [Busemann function](https://en.wikipedia.org/wiki/Busemann_function). It says: “moreover compactifications arising from different choices of basepoint are naturally homeomorphic”
+
+**Sources:**
+
+- [P. Eberlein and B. O'Neill, Visibility manifolds, Pacific Journal of Mathematics 46 (1973), 45–109](https://doi.org/10.2140/pjm.1973.46.45)
+- [M. R. Bridson and A. Haefliger, Metric Spaces of Non-Positive Curvature, Grundlehren der mathematischen Wissenschaften 319, Springer, 1999](https://doi.org/10.1007/978-3-662-12494-9)
+
 ### Fundamental-cycle norms make simplicial volume bound absolute degree times target volume
 
 **Remember:** Pushing a cycle forward never increases the sum of its absolute coefficients.
@@ -108496,6 +112386,43 @@ a parallelogram.”
 **Wikipedia:** [Metric derivative](https://en.wikipedia.org/wiki/Metric_derivative). It says: “It generalizes the notion of "speed" or "absolute velocity" to spaces which have a notion of distance”
 
 **Sources:** none listed.
+
+### Nonpositive curvature makes fundamental groups torsion-free through the universal cover
+
+**Remember:** A torsion element would generate a finite group that acts freely on a CAT(0) space, and that cannot happen.
+
+*True by definition.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67, 55P20. arXiv math.MG, math.GR. Level 3: graduate.
+
+**Definition.** A metric space is nonpositively curved, or locally CAT(0), if each point has a neighbourhood in which any two points are joined by a geodesic and the CAT(0) midpoint inequality holds: d(z,m)<sup>2</sup> ≤ ½d(z,x)<sup>2</sup> + ½d(z,y)<sup>2</sup> − ¼d(x,y)<sup>2</sup>, where m is the midpoint of a geodesic from x to y.
+
+**Problem.** A complete, connected, nonpositively curved metric space has a contractible universal cover, and its fundamental group is torsion-free.
+
+**How the definition helps.** By the metric Cartan–Hadamard theorem the universal cover is a complete CAT(0) space, so it is contractible, and the fundamental group acts on it freely by isometries. An element of finite order generates a finite group of isometries, which fixes a point by the Bruhat–Tits fixed point theorem, so freeness makes the element trivial (our own). The work went into the Cartan–Hadamard theorem, which turns the local condition into the global CAT(0) inequality.
+
+**Wikipedia:** [Cartan–Hadamard theorem](https://en.wikipedia.org/wiki/Cartan%E2%80%93Hadamard_theorem), [Aspherical space](https://en.wikipedia.org/wiki/Aspherical_space). It says: “the universal cover of a connected non-positively curved complete metric space X is a Hadamard space”
+
+**Sources:**
+
+- [M. R. Bridson and A. Haefliger, Metric Spaces of Non-Positive Curvature, Grundlehren der mathematischen Wissenschaften 319, Springer, 1999](https://doi.org/10.1007/978-3-662-12494-9)
+
+### The circumcentre of an orbit gives the Bruhat–Tits fixed point theorem
+
+**Remember:** An isometry that permutes a bounded set must fix its only centre.
+
+*True by definition.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67. arXiv math.MG, math.GR. Level 3: graduate.
+
+**Definition.** The circumcentre of a bounded set S in a metric space is a point c that makes the radius sup{d(c,s) : s ∈ S} as small as possible. A complete CAT(0) space is a complete geodesic space whose triangles are no fatter than flat triangles with the same side lengths.
+
+**Problem.** If a group acts by isometries on a nonempty complete CAT(0) space and one orbit is bounded, then the group fixes a point. In particular, every finite group of isometries has a fixed point, and so does every compact group that acts continuously.
+
+**How the definition helps.** The circumcentre is defined by distances alone, so an isometry that maps a bounded set onto itself maps each circumcentre of the set to a circumcentre of the set. In a complete CAT(0) space every nonempty bounded set has exactly one circumcentre, so every element of the group fixes the circumcentre of the bounded orbit (our own wording). The work went into the uniqueness of circumcentres, which comes from the CAT(0) midpoint inequality and completeness.
+
+**Wikipedia:** [Hadamard space](https://en.wikipedia.org/wiki/Hadamard_space). It says: “If Γ is the group of isometries of a Hadamard space leaving invariant B, then Γ fixes the circumcenter of B”
+
+**Sources:**
+
+- [F. Bruhat and J. Tits, Groupes réductifs sur un corps local: I. Données radicielles valuées, Publications Mathématiques de l'IHÉS 41 (1972), 5–251](https://doi.org/10.1007/BF02715544)
+- [M. R. Bridson and A. Haefliger, Metric Spaces of Non-Positive Curvature, Grundlehren der mathematischen Wissenschaften 319, Springer, 1999](https://doi.org/10.1007/978-3-662-12494-9)
 
 ### The Gromov product definition of hyperbolicity makes equivalence at infinity transitive
 
@@ -113984,6 +117911,26 @@ a parallelogram.”
 
 - [A. Alekseev, A. Malkin, E. Meinrenken, Lie group valued moment maps, J. Differential Geom. 48 (1998) 445–495](https://doi.org/10.4310/jdg/1214460860)
 - [W. M. Goldman, The symplectic nature of fundamental groups of surfaces, Adv. Math. 54 (1984) 200–225](https://doi.org/10.1016/0001-8708(84)90040-9)
+
+### Goldman's cup-product form makes the twist flow the Hamiltonian flow of geodesic length
+
+**Remember:** The length of a curve generates the twist along that curve.
+
+*True by definition. Confidence: medium.* MSC 53D30 (Symplectic structures of moduli spaces), 30F60, 57K20. arXiv math.SG, math.GT. Level 4: research.
+
+**Definition.** View the Teichmüller space of a closed surface S of genus g ≥ 2 as a space of representations ρ of the fundamental group of S in PSL<sub>2</sub>(ℝ), up to conjugation. Its tangent space at ρ is the first cohomology group of S with coefficients in the Lie algebra of PSL<sub>2</sub>(ℝ), twisted by ρ. Goldman's symplectic form pairs two such classes by the cup product, followed by the Killing form on the Lie algebra and by evaluation on the fundamental class of S.
+
+**Problem.** Let ℓ\_α be the function on Teichmüller space that gives the length of the closed geodesic in the class of a simple closed curve α. Its Hamiltonian flow, the flow of the vector field X with ω(X, ·) = dℓ\_α, is up to a constant factor the Fenchel–Nielsen twist flow along α, which cuts the surface along that geodesic and glues it back after a slide of length t (Wolpert). So the length functions of two disjoint curves Poisson-commute: each is constant along the flow of the other.
+
+**How the definition helps.** With the cup-product form, the derivative of a function of ρ(α) is represented by a class that is carried by the curve α itself, so its Hamiltonian flow changes ρ only across α, by the one-parameter group through ρ(α); this is the twist (our own summary of Goldman's argument). The work went into Goldman's proof that his form is closed and that on Teichmüller space it equals the Weil–Petersson Kähler form up to a constant factor. Wolpert's first proof worked with the Weil–Petersson form directly and used the analytic theory of deformations of Riemann surfaces.
+
+**Wikipedia:** [William Goldman (mathematician)](https://en.wikipedia.org/wiki/William_Goldman_%28mathematician%29), [Weil–Petersson metric](https://en.wikipedia.org/wiki/Weil%E2%80%93Petersson_metric). It says: “Traces of representations of the corresponding curves on the surfaces generate a Poisson algebra, whose Lie bracket has a topological description in terms of the intersections of curves. Furthermore, the Hamiltonian vector fields of these trace functions define flows generalizing the Fenchel–Nielsen flows on Teichmüller space.”
+
+**Sources:**
+
+- [Scott Wolpert, The Fenchel–Nielsen deformation, Annals of Mathematics 115 (1982) 501–528](https://doi.org/10.2307/2007011)
+- [William M. Goldman, The symplectic nature of fundamental groups of surfaces, Advances in Mathematics 54 (1984) 200–225](https://doi.org/10.1016/0001-8708(84)90040-9)
+- [William M. Goldman, Invariant functions on Lie groups and Hamiltonian flows of surface group representations, Inventiones Mathematicae 85 (1986) 263–302](https://doi.org/10.1007/BF01389091)
 
 ### Goldman's loop bracket computes Poisson brackets of trace functions by intersections
 
@@ -122729,6 +126676,25 @@ a parallelogram.”
 
 - [A. D. Elmendorf, I. Kriz, M. A. Mandell and J. P. May, Rings, Modules, and Algebras in Stable Homotopy Theory, Mathematical Surveys and Monographs 47, American Mathematical Society (1997)](https://doi.org/10.1090/surv/047)
 
+### Defining A\[a⁻¹\] as a telescope makes its homotopy groups the localized ones
+
+**Remember:** Multiply by a forever; the colimit inverts a.
+
+*True by definition. Confidence: medium.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 14A30, 55P60. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** Let A be an E∞-ring (a ring spectrum that is commutative up to all higher homotopies) and let a be an element of π₀A. The localization A\[a⁻¹\] is the colimit of the sequence A → A → A → ⋯ in which every map is multiplication by a. The other definition is by a universal property: A\[a⁻¹\] is the initial E∞-algebra over A in which a is invertible.
+
+**Problem.** The homotopy groups of the localization are π\_\*(A\[a⁻¹\]) ≅ (π\_\*A)\[a⁻¹\], so the map A → A\[a⁻¹\] is flat.
+
+**How the definition helps.** Homotopy groups commute with sequential colimits, so π\_\*(A\[a⁻¹\]) is the colimit of π\_\*A under multiplication by a, which is the ordinary localization (our own). The work moves into showing that this colimit of modules is an E∞-ring with the universal property. One way is to lift the étale map π₀A → (π₀A)\[a⁻¹\] to an étale map of E∞-rings.
+
+**nLab:** [localization of a module](https://ncatlab.org/nlab/show/localization+of+a+module). It says: “is given by the (∞,1)-colimit over the sequence of right-multiplication with a”
+
+**Sources:**
+
+- [Jacob Lurie, Derived Algebraic Geometry XII: Proper Morphisms, Completions, and the Grothendieck Existence Theorem (2011 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XII.pdf)
+- [Jacob Lurie, Higher Algebra (2017 preprint)](https://www.math.ias.edu/~lurie/papers/HA.pdf)
+
 ### Defining K-theory of ring spectra through perfect modules makes it Morita invariant
 
 **Remember:** K-theory reads only compact modules, so equal module categories agree.
@@ -122858,6 +126824,25 @@ a parallelogram.”
 - [John Rognes, Galois extensions of structured ring spectra. Stably dualizable groups, Memoirs of the American Mathematical Society 192 (2008), no. 898](https://doi.org/10.1090/memo/0898)
 - [Akhil Mathew, The Galois group of a stable homotopy theory, Advances in Mathematics 291 (2016) 403–541](https://doi.org/10.1016/j.aim.2015.12.017)
 
+### Lubin–Tate spectra defined by a moduli problem carry the Morava stabilizer action by construction
+
+**Remember:** A ring that classifies deformations inherits every symmetry of the thing deformed.
+
+*True by definition. Confidence: medium.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 55N22, 14L05. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** Let Γ be a formal group of finite height over a perfect field k of characteristic p. Lurie defines the Lubin–Tate spectrum E(k, Γ) by a moduli problem: it is the E∞-ring (commutative ring spectrum) that classifies oriented deformations of Γ, that is, deformations of Γ over E∞-rings together with an identification of the deformation with the formal group that the ring spectrum itself carries. The older definition makes a cohomology theory from the Lubin–Tate ring by Landweber’s exact functor theorem.
+
+**Problem.** The assignment (k, Γ) ↦ E(k, Γ) is a functor from pairs (k, Γ) to E∞-rings, and the formal group over π₀E(k, Γ) is the universal deformation of Γ. So the automorphism group of the pair (k, Γ) acts on E(k, Γ) by maps of E∞-rings; for the Honda formal group over a finite field this is the extended Morava stabilizer group.
+
+**How the definition helps.** A ring defined by a moduli problem about (k, Γ) depends on (k, Γ) as a functor by its universal property, so the group action needs no separate construction (our own summary of Lurie). The work moves into the construction itself: Lurie first builds the spectral deformation ring of Γ and then its orientation classifier, and he must show that the result is even periodic with π₀ the Lubin–Tate ring. With the Landweber definition, the E∞ structure and the action are the Goerss–Hopkins–Miller theorem, which is proved by obstruction theory.
+
+**nLab:** [Goerss-Hopkins-Miller theorem](https://ncatlab.org/nlab/show/Goerss-Hopkins-Miller+theorem). It says: “the corresponding formal group law over π₀E<sub>k,Γ</sub> is the universal deformation of (k,Γ)”
+
+**Sources:**
+
+- [Paul G. Goerss and Michael J. Hopkins, Moduli spaces of commutative ring spectra, in Structured Ring Spectra, London Mathematical Society Lecture Note Series 315, Cambridge University Press (2004) 151–200](https://doi.org/10.1017/CBO9780511529955.009)
+- [Jacob Lurie, Elliptic Cohomology II: Orientations (2018 preprint)](https://www.math.ias.edu/~lurie/papers/Elliptic-II.pdf)
+
 ### Picard spectra let Galois descent compute Picard groups of ring spectra
 
 **Remember:** Make Pic a spectrum, then descend it like any limit.
@@ -122948,6 +126933,25 @@ a parallelogram.”
 **Sources:**
 
 - [John Rognes, Galois extensions of structured ring spectra. Stably dualizable groups, Memoirs of the American Mathematical Society 192 (2008), no. 898](https://doi.org/10.1090/memo/0898)
+
+### Square-zero extensions defined by derivations make every Postnikov stage one
+
+**Remember:** Each new homotopy group is glued on by a derivation.
+
+*Makes the theorem clean to state or prove.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 14A30, 13D10. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** For an E∞-ring A (a commutative ring spectrum) and an A-module M, a derivation from A to M is a ring map A → A ⊕ M that splits the projection from the trivial square-zero extension A ⊕ M. A square-zero extension of A by M is the pullback of a derivation A → A ⊕ ΣM along the zero derivation. The classical definition, a surjection whose kernel I has I² = 0, cannot be stated for ring spectra.
+
+**Problem.** For a connective E∞-ring A, each stage τ<sub>≤n+1</sub>A → τ<sub>≤n</sub>A of the Postnikov tower is a square-zero extension of τ<sub>≤n</sub>A by the module Σ<sup>n+1</sup>π<sub>n+1</sub>A.
+
+**How the definition helps.** The definition by derivations uses only ring maps and pullbacks, so it makes sense for ring spectra and the theorem can be stated (our own). The proof is real work, due to Kriz and Basterra and given in Lurie’s Higher Algebra, Section 7.4.1. Its use is this: a derivation is a map out of the cotangent complex, so moving up the tower is a linear problem at each stage.
+
+**nLab:** [E-infinity-ring](https://ncatlab.org/nlab/show/E-infinity-ring). It says: “The Postnikov tower of a connective E-infinity-ring is a sequence of square-zero extensions”
+
+**Sources:**
+
+- [Maria Basterra, André–Quillen cohomology of commutative S-algebras, Journal of Pure and Applied Algebra 144 (1999) 111–143](https://doi.org/10.1016/S0022-4049(98)00051-6)
+- [Jacob Lurie, Higher Algebra (2017 preprint)](https://www.math.ias.edu/~lurie/papers/HA.pdf)
 
 ### Thom spectra as colimits make n-fold loop maps give Eₙ ring spectra
 
@@ -125513,6 +129517,24 @@ a parallelogram.”
 
 - [Joan S. Birman and Xiao-Song Lin, Knot polynomials and Vassiliev's invariants, Inventiones Mathematicae (1993)](https://doi.org/10.1007/BF01231287)
 
+### Fixing the boundary lets the lantern relation pass to every larger surface
+
+**Remember:** Extend by the identity, and every relation travels with the subsurface.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F05. arXiv math.GT, math.GR. Level 3: graduate.
+
+**Definition.** For a compact surface S with boundary, the mapping class group Mod(S) is the group of orientation-preserving homeomorphisms of S that are the identity on the boundary, modulo isotopy through such maps. The other choice would let the maps move the points of the boundary circles.
+
+**Problem.** The lantern relation D<sub>A</sub> D<sub>B</sub> D<sub>C</sub> = D<sub>R</sub> D<sub>S</sub> D<sub>T</sub> D<sub>U</sub> among seven Dehn twists holds in the mapping class group of every compact orientable surface that contains a sphere with four holes as a subsurface. A Dehn twist cuts the surface along a circle and glues it back after one full turn; R, S, T, U are the four boundary circles of the sphere with four holes, and A, B, C are three circles inside it that each enclose two of the holes.
+
+**How the definition helps.** A homeomorphism that is the identity on the boundary of a subsurface extends by the identity to the whole surface, and this extension respects composition and isotopy. So an inclusion of surfaces gives a homomorphism of mapping class groups, and it sends each Dehn twist to the Dehn twist about the same circle. A homomorphism keeps every relation, so the lantern relation needs a proof only once, in the sphere with four holes. If the boundary circles could turn, the four boundary twists would be trivial there, and the relation would read D<sub>A</sub> D<sub>B</sub> D<sub>C</sub> = 1, which is false in larger surfaces (our own argument).
+
+**Wikipedia:** [Lantern relation](https://en.wikipedia.org/wiki/Lantern_relation), [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface). It says: “Though we have stated the lantern relation for a disk with three holes, the relation appears in the mapping class group of any surface in which such a disk can be embedded in a nontrivial way.”
+
+**Sources:**
+
+- [Dennis L. Johnson, Homeomorphisms of a surface which act trivially on homology, Proceedings of the American Mathematical Society 75 (1979), 119–125](https://doi.org/10.1090/S0002-9939-1979-0529227-4)
+
 ### Genus and nested end spaces classify all orientable surfaces
 
 **Remember:** Genus plus the shape of infinity tells you which surface you have.
@@ -125533,6 +129555,24 @@ a parallelogram.”
 
 - [J. Hernández Hernández, M. Hrušák, I. Morales, A. Randecker, M. Sedano, F. Valdez, Conjugacy classes of big mapping class groups, arXiv:2105.11282 (2021)](https://arxiv.org/abs/2105.11282)
 - [Ian Richards, On the classification of noncompact surfaces, Trans. Amer. Math. Soc. (1963)](https://doi.org/10.1090/s0002-9947-1963-0143186-0)
+
+### Geodesic lengths make the mapping class group act properly discontinuously on Teichmüller space
+
+**Remember:** Few short geodesics leave few mapping classes that keep a surface in place.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 30F60, 32G15. arXiv math.GT. Level 3: graduate.
+
+**Definition.** A point x of the Teichmüller space of a closed surface S of genus g ≥ 2 is a hyperbolic metric on S up to isotopy. Each homotopy class α of closed curves gives the length function ℓ\_α(x), the length of the one closed geodesic in the class α for the metric x. A mapping class φ, a diffeomorphism of S up to isotopy, moves the metric, and ℓ\_α(φ·x) = ℓ\_β(x) for the class β = φ<sup>−1</sup>(α).
+
+**Problem.** The mapping class group acts properly discontinuously on Teichmüller space: for every compact set K, only finitely many mapping classes φ have φ(K) ∩ K ≠ ∅. So the quotient, the moduli space of Riemann surfaces of genus g, is a Hausdorff space.
+
+**How the definition helps.** If φ moves a point x of K back into K, then φ sends a fixed finite set of curves to curves whose lengths at x are bounded by a constant that depends only on K, because the length functions are continuous and K is compact; a hyperbolic surface has only finitely many closed geodesics below a given length, so there are finitely many choices (our own account of the usual proof). Choose the finite set so that it cuts S into discs; then only finitely many mapping classes send it to a given set of curves (our own). The work went into these two finiteness facts and into the continuity of the length functions.
+
+**Wikipedia:** [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface). It says: “The action of the mapping class group MCG(S) on the Teichmüller space is properly discontinuous, and the quotient is the moduli space.”
+
+**Sources:**
+
+- [Benson Farb and Dan Margalit, A Primer on Mapping Class Groups, Princeton University Press (2012)](https://doi.org/10.1515/9781400839049)
 
 ### Homeomorphism group components give Birman’s point-pushing exact sequence
 
@@ -125568,6 +129608,78 @@ a parallelogram.”
 
 **Sources:** none listed.
 
+### Joining curves that meet least makes the curve complex of small surfaces the Farey graph
+
+**Remember:** Curves are slopes, and slopes that meet least are Farey neighbours.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F65. arXiv math.GT. Level 3: graduate.
+
+**Definition.** The curve complex of a surface has a vertex for each essential simple closed curve up to homotopy, and it usually joins two vertices when the curves can be made disjoint. For the torus, the torus with one puncture and the sphere with four holes, one joins two vertices instead when the curves meet as few times as two different curves can: once on the two tori and twice on the sphere with four holes.
+
+**Problem.** With this definition, the curve complex of each of these three surfaces is isomorphic to the Farey graph, so it is connected. The Farey graph has the fractions p/q in lowest terms and 1/0 as vertices, and it joins p/q to r/s when \|ps − qr\| = 1.
+
+**How the definition helps.** On these surfaces two different essential curves always meet, so the usual definition gives a set of points with no edge. The essential curves correspond to the slopes p/q, and curves of slopes p/q and r/s meet \|ps − qr\| times on the tori and 2\|ps − qr\| times on the sphere with four holes. So the new edge rule is the condition \|ps − qr\| = 1, which is the edge rule of the Farey graph (our own argument). The work went into the classification of curves by slopes and the count of their intersections.
+
+**Wikipedia:** [Curve complex](https://en.wikipedia.org/wiki/Curve_complex). It says: “One can give an alternate and more useful definition by joining vertices if the corresponding curves have minimal intersection number. With this alternate definition, the resulting complex is isomorphic to the Farey graph.”
+
+**Sources:**
+
+- [Benson Farb and Dan Margalit, A Primer on Mapping Class Groups, Princeton University Press (2012)](https://doi.org/10.1515/9781400839049)
+
+### Outer automorphisms remove the base point, so mapping classes act on the surface group
+
+**Remember:** Another path to the moved base point changes the automorphism only by a conjugation.
+
+*Makes the theorem clean to state or prove.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F34. arXiv math.GT, math.GR. Level 3: graduate.
+
+**Definition.** The outer automorphism group Out(G) of a group G is the group of automorphisms of G modulo the inner ones, which are the conjugations x ↦ gxg<sup>-1</sup>. It replaces the automorphism group when a map of G is known only up to a conjugation.
+
+**Problem.** For a closed orientable surface S of genus at least one, the extended mapping class group of S is isomorphic to Out(π<sub>1</sub>(S)) (Dehn, Nielsen, Baer). The extended mapping class group is the group of all homeomorphisms of S up to isotopy, a continuous deformation through homeomorphisms.
+
+**How the definition helps.** A homeomorphism f need not fix the base point x<sub>0</sub> of the fundamental group π<sub>1</sub>(S, x<sub>0</sub>), so one needs a path γ from x<sub>0</sub> to f(x<sub>0</sub>) to get an automorphism. Another path changes this automorphism by a conjugation, so its class in Out(π<sub>1</sub>(S)) depends only on f, and isotopic maps give the same class. The work went into the two hard directions: every automorphism comes from a homeomorphism, and a homeomorphism with trivial class is isotopic to the identity.
+
+**Wikipedia:** [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface), [Homeotopy](https://en.wikipedia.org/wiki/Homeotopy). It says: “This automorphism depends on the choice of γ, but only up to conjugation. Thus we get a well-defined map from Homeo(S) to the outer automorphism group Out(π<sub>1</sub>(S, x<sub>0</sub>)).”
+
+**Sources:**
+
+- [Jakob Nielsen, Untersuchungen zur Topologie der geschlossenen zweiseitigen Flächen, Acta Mathematica 50 (1927), 189–358](https://doi.org/10.1007/BF02421324)
+
+### Reading torus mapping classes as integer matrices sorts them by trace
+
+**Remember:** Trace below two turns, trace two shears, trace above two stretches.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 37D20. arXiv math.GT, math.DS. Level 3: graduate.
+
+**Definition.** The mapping class group of the torus T<sup>2</sup> = ℝ<sup>2</sup>/ℤ<sup>2</sup>, the group of orientation-preserving homeomorphisms up to isotopy, is identified with the group SL<sub>2</sub>(ℤ) of integer matrices of determinant one. A matrix A acts on T<sup>2</sup> by x ↦ Ax, and a mapping class is recorded by its action on the homology group H<sub>1</sub>(T<sup>2</sup>) = ℤ<sup>2</sup>.
+
+**Problem.** A mapping class of the torus with matrix A has finite order if \|tr A\| &lt; 2, preserves a simple closed curve if \|tr A\| = 2, and is Anosov if \|tr A\| &gt; 2. Anosov means that it stretches one family of parallel lines by a factor above one and shrinks another family by the inverse factor.
+
+**How the definition helps.** The characteristic polynomial of A is x<sup>2</sup> − (tr A)x + 1, so the trace decides the eigenvalues (our own linear algebra). If \|tr A\| &lt; 2 the eigenvalues are distinct roots of unity and A has order 3, 4 or 6. If \|tr A\| = 2 an eigenvalue is ±1 with an integer eigenvector, whose direction is a closed curve that A preserves; if \|tr A\| &gt; 2 the eigenvalues λ and 1/λ are real with irrational directions, which give the two families of lines. The work went into the identification with SL<sub>2</sub>(ℤ); in genus two or more the action on homology forgets the Torelli group, and Thurston's classification takes its place.
+
+**Wikipedia:** [Torus bundle](https://en.wikipedia.org/wiki/Torus_bundle), [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface). It says: “These three cases exactly correspond to the three possibilities for the absolute value of the trace of the action of f on the homology of the torus: either less than two, equal to two, or greater than two.”
+
+**Sources:**
+
+- [Benson Farb and Dan Margalit, A Primer on Mapping Class Groups, Princeton University Press (2012)](https://doi.org/10.1515/9781400839049)
+
+### Splitting off the Torelli group shows that mapping classes of level three or more have no torsion
+
+**Remember:** Finite order and trivial modulo n force a trivial matrix, and the Torelli group has no element of finite order.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F34. arXiv math.GT, math.GR. Level 3: graduate.
+
+**Definition.** Let S be a closed orientable surface of genus g ≥ 1. Its mapping class group Mod(S), the group of orientation-preserving homeomorphisms of S up to isotopy, acts on the homology group H<sub>1</sub>(S; ℤ) = ℤ<sup>2g</sup> by matrices in the integer symplectic group Sp<sub>2g</sub>(ℤ), the matrices that preserve the intersection pairing of curves. The Torelli group is the kernel of this action, and the congruence subgroup of level n is the kernel of the action on H<sub>1</sub>(S; ℤ/n).
+
+**Problem.** For n ≥ 3, the identity is the only element of finite order in the congruence subgroup of level n of Mod(S). So Mod(S) has a subgroup of finite index in which only the identity has finite order, and every finite subgroup of Mod(S) embeds in the finite group Sp<sub>2g</sub>(ℤ/3).
+
+**How the definition helps.** The definition splits the question into a matrix part and a kernel part. Take an element h of finite order in the congruence subgroup: its matrix in Sp<sub>2g</sub>(ℤ) has finite order and is the identity modulo n, so it is the identity by a classical result of Minkowski for n ≥ 3. So h lies in the Torelli group, which has no element of finite order except the identity, and h is trivial. The work went into that fact about the Torelli group: a nontrivial mapping class of finite order acts nontrivially on homology (our own summary; the quote only names it).
+
+**Wikipedia:** [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface). It says: “It is a torsion-free group for all n ≥ 3 (this follows easily from a classical result of Minkowski on linear groups and the fact that the Torelli group is torsion-free).”
+
+**Sources:**
+
+- [Benson Farb and Dan Margalit, A Primer on Mapping Class Groups, Princeton University Press (2012)](https://doi.org/10.1515/9781400839049)
+
 ### The torus lattice quotient realizes every matrix in SL₂(ℤ)
 
 **Remember:** A determinant-one integer matrix preserves the lattice and acts on the torus.
@@ -125583,6 +129695,24 @@ a parallelogram.”
 **Wikipedia:** [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface). It says: “It is easy to construct a morphism Φ : SL₂(ℤ) → Mod(𝕋²): every A ∈ SL₂(ℤ) induces a diffeomorphism of 𝕋² via x + ℤ² ↦ Ax + ℤ².”
 
 **Sources:** none listed.
+
+### Dehn twists turn the gluing of two handlebodies into surgery on a link
+
+**Remember:** One twist in the gluing map is one surgery on a curve.
+
+*True by definition.* MSC 57K30 (General topology of 3-manifolds), 57K20, 57R65. arXiv math.GT. Level 3: graduate.
+
+**Definition.** A Dehn twist about a simple closed curve c on a surface is the homeomorphism that cuts the surface along c, turns one side by a full rotation and glues it back. It is the identity outside a thin band around c.
+
+**Problem.** Every closed, orientable, connected 3-manifold comes from the 3-sphere by Dehn surgery on a link, with surgery coefficients ±1 (Lickorish, Wallace). Dehn surgery removes a solid torus around each component of the link and glues it back in a different way, which the coefficient records.
+
+**How the definition helps.** Each such manifold is two handlebodies, balls with solid handles attached, glued along their boundary surface (a Heegaard splitting), and the 3-sphere has such a splitting of every genus; the two gluing maps differ by an orientation-preserving homeomorphism of the surface. By the Lickorish twist theorem this homeomorphism is a product of Dehn twists, up to isotopy. A twist is the identity outside a band, so one more twist in the gluing changes the manifold only near one curve, and the change is a ±1 surgery on that curve pushed into a handlebody (our own summary of Lickorish's argument). The work went into the twist theorem and into the existence of Heegaard splittings.
+
+**Wikipedia:** [Lickorish–Wallace theorem](https://en.wikipedia.org/wiki/Lickorish%E2%80%93Wallace_theorem), [Dehn twist](https://en.wikipedia.org/wiki/Dehn_twist). It says: “Lickorish's proof rested on the Lickorish twist theorem, which states that any orientable automorphism of a closed orientable surface is generated by Dehn twists along 3g − 1 specific simple closed curves in the surface, where g denotes the genus of the surface.”
+
+**Sources:**
+
+- [W. B. R. Lickorish, A representation of orientable combinatorial 3-manifolds, Annals of Mathematics 76 (1962), 531–540](https://doi.org/10.2307/1970373)
 
 ### Excluding S³ and fixing summand types makes 3-manifold prime decomposition unique
 
@@ -126148,6 +130278,42 @@ a parallelogram.”
 
 - [R. E. Gompf and A. I. Stipsicz, 4-Manifolds and Kirby Calculus, Graduate Studies in Mathematics 20, American Mathematical Society (1999)](https://doi.org/10.1090/gsm/020)
 - [S. K. Donaldson, Lefschetz pencils on symplectic manifolds, Journal of Differential Geometry 53 (1999) 205–236](https://doi.org/10.4310/jdg/1214425535)
+
+### Covering spaces of a finite-dimensional classifying space force a group to be torsion-free
+
+**Remember:** A subgroup inherits the classifying space by passing to a cover.
+
+*True by definition.* MSC 57M07 (Topological methods in group theory), 55P20, 20J06. arXiv math.GR, math.AT. Level 3: graduate.
+
+**Definition.** The geometric dimension of a group G is the least dimension of a classifying space K(G,1): a connected CW complex with fundamental group G and contractible universal cover. It is infinite if no classifying space of G has finite dimension.
+
+**Problem.** A group of finite geometric dimension is torsion-free. In particular every group of type F, which means a group with a finite classifying space, is torsion-free.
+
+**How the definition helps.** A subgroup inherits a classifying space by passing to a cover: if X is an n-dimensional K(G,1) and C is a finite cyclic subgroup, the covering space of X with fundamental group C is an n-dimensional K(C,1), so H<sup>k</sup>(C; ℤ) = 0 for k &gt; n (our own). But a cyclic group of order m &gt; 1 has H<sup>2k</sup>(C; ℤ) ≅ ℤ/m for every k ≥ 1, so C is trivial (our own). The work goes into computing the cohomology of finite cyclic groups, from their periodic free resolution.
+
+**Wikipedia:** [Finiteness properties of groups](https://en.wikipedia.org/wiki/Finiteness_properties_of_groups), [Cohomological dimension](https://en.wikipedia.org/wiki/Cohomological_dimension). It says: “A non-trivial finite group is never of type F because it has infinite cohomological dimension. This also implies that a group with a non-trivial torsion subgroup is never of type F.”
+
+**Sources:**
+
+- [Kenneth S. Brown, Cohomology of Groups, Graduate Texts in Mathematics 87, Springer, 1982](https://doi.org/10.1007/978-1-4684-9327-6)
+
+### Working with homeomorphisms makes the mapping class group of a ball trivial by coning
+
+**Remember:** Shrink the map toward the centre until nothing of it is left.
+
+*True by definition.* MSC 57N37 (Isotopy and pseudo-isotopy), 57K20, 57S05. arXiv math.GT. Level 3: graduate.
+
+**Definition.** The mapping class group of the closed n-dimensional ball D<sup>n</sup> is the group of homeomorphisms of D<sup>n</sup> that fix every boundary point, modulo isotopy, which is a continuous path of such homeomorphisms. The maps need only be continuous with a continuous inverse; the smooth version of the definition uses diffeomorphisms instead.
+
+**Problem.** The mapping class group of D<sup>n</sup> is trivial for every n. Each homeomorphism of the ball that fixes the boundary pointwise is isotopic to the identity through homeomorphisms that fix the boundary (the Alexander trick).
+
+**How the definition helps.** For such a homeomorphism f, set J<sub>t</sub>(x) = t·f(x/t) when \|x\| &lt; t and J<sub>t</sub>(x) = x otherwise. This is a path of homeomorphisms that fix the boundary, from the identity at t = 0 to f at t = 1, and only its continuity needs a check. When f is smooth each J<sub>t</sub> is smooth, but the derivatives of J<sub>t</sub> near the centre do not settle down as t → 0, so the path is not a smooth isotopy and the proof does not work for diffeomorphisms. There the work stays: the smooth statement is a theorem of Smale for the disk and is false in some higher dimensions, for example for the 6-dimensional ball, because of exotic spheres (our own remark).
+
+**Wikipedia:** [Alexander's trick](https://en.wikipedia.org/wiki/Alexander%27s_trick). It says: “Base case: every homeomorphism which fixes the boundary is isotopic to the identity relative to the boundary.”
+
+**Sources:**
+
+- [J. W. Alexander, On the deformation of an n-cell, Proceedings of the National Academy of Sciences 9 (1923), 406–407](https://doi.org/10.1073/pnas.9.12.406)
 
 ### Locally flat spheres make the Schoenflies theorem true in every dimension
 
@@ -127716,6 +131882,191 @@ a parallelogram.”
 
 - [Mikhail Khovanov, A categorification of the Jones polynomial, Duke Mathematical Journal (2000)](https://doi.org/10.1215/S0012-7094-00-10131-7)
 
+### A simply connected complex of pants decompositions makes the mapping class group finitely presented
+
+**Remember:** Finitely many orbits on a simply connected complex give a finite presentation.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F05, 57M07. arXiv math.GT, math.GR. Level 4: research.
+
+**Definition.** A pants decomposition of a closed orientable surface S is a maximal set of disjoint simple closed curves, up to isotopy (continuous deformation), none of which bounds a disk and no two of which are isotopic; it cuts S into spheres with three holes. The pants complex has the pants decompositions as vertices, an edge when an elementary move, which replaces one curve, takes one to the other, and 2-cells glued along certain short cycles of moves (of length 3, 4 and 5).
+
+**Problem.** The mapping class group of a closed orientable surface, the group of its orientation-preserving homeomorphisms up to isotopy, is finitely presented. This means that finitely many generators and finitely many relations describe it.
+
+**How the definition helps.** A group that acts on a connected and simply connected 2-dimensional complex with finitely many orbits of cells, finitely presented vertex stabilisers and finitely generated edge stabilisers is finitely presented (K. S. Brown's criterion; our own citation). The mapping class group acts on the complex because a homeomorphism takes a pants decomposition to a pants decomposition, and the stabiliser of a vertex, built from the twists about its curves and a finite group, is finitely presented. So the work went into one fact about curves on a surface: the complex is connected and simply connected. Hatcher and Thurston proved this for a close variant, the cut system complex, and Hatcher, Lochak and Schneps for the pants complex (our own attribution).
+
+**Wikipedia:** [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface), [Pair of pants (mathematics)](https://en.wikipedia.org/wiki/Pair_of_pants_%28mathematics%29). It says: “One way to prove this theorem is to deduce it from the properties of the action of the mapping class group on the pants complex: the stabiliser of a vertex is seen to be finitely presented, and the action is cofinite.”
+
+**Sources:**
+
+- [Allen Hatcher and William Thurston, A presentation for the mapping class group of a closed orientable surface, Topology 19 (1980), 221–237](https://doi.org/10.1016/0040-9383(80)90009-9)
+
+### An affine map of a translation surface with hyperbolic derivative is pseudo-Anosov by definition
+
+**Remember:** The eigenlines are the two foliations.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 37E30, 32G15. arXiv math.GT, math.DS. Level 4: research.
+
+**Definition.** A homeomorphism of a closed surface is pseudo-Anosov if it preserves two transverse measured foliations, which are families of curves with a way to measure distance across them, and multiplies this distance by λ for one foliation and by 1/λ for the other, for some λ &gt; 1. A translation surface is a surface glued from plane polygons by translations, and an affine automorphism of it is a homeomorphism that is an affine map in each polygon; its derivative is one matrix A.
+
+**Problem.** Let an affine automorphism of a translation surface preserve orientation, and let its derivative A have \|trace A\| &gt; 2. Then the automorphism is pseudo-Anosov, and its stretch factor λ is the largest absolute value of an eigenvalue of A.
+
+**How the definition helps.** The matrix A has two real eigenlines, with eigenvalues of absolute values λ &gt; 1 and 1/λ, and the straight lines parallel to each eigenline form a measured foliation of the surface, measured by the distance across the lines (our own). The automorphism maps each foliation to itself and multiplies the two distances by λ and 1/λ, which is the definition. Without the flat structure one must show that no power of the map can be deformed to the identity and that the map preserves no family of disjoint closed curves; the work moves into finding affine automorphisms, for example by Thurston's construction from two families of curves (our own).
+
+**Wikipedia:** [Pseudo-Anosov map](https://en.wikipedia.org/wiki/Pseudo-Anosov_map), [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “A homeomorphism f: S → S of a closed surface S is called pseudo-Anosov if there exists a transverse pair of measured foliations on S, F<sup>s</sup> (stable) and F<sup>u</sup> (unstable), and a real number λ &gt; 1 such that the foliations are preserved by f and their transverse measures are multiplied by 1/λ and λ.”
+
+**Sources:**
+
+- [W. P. Thurston, On the geometry and dynamics of diffeomorphisms of surfaces, Bulletin of the American Mathematical Society 19 (1988), no. 2, 417–431](https://doi.org/10.1090/S0273-0979-1988-15685-6)
+- [W. A. Veech, Teichmüller curves in moduli space, Eisenstein series and an application to triangular billiards, Inventiones Mathematicae 97 (1989), no. 3, 553–583](https://doi.org/10.1007/BF01388890)
+
+### Compactifying Teichmüller space to a ball turns the Nielsen–Thurston classification into a fixed-point argument
+
+**Remember:** A map of a ball has a fixed point, and the place of that point names the type of the map.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 37E30, 30F60. arXiv math.GT, math.DS. Level 4: research.
+
+**Definition.** Let S be a closed orientable surface of genus g ≥ 2. Its Teichmüller space T(S) is the space of hyperbolic metrics on S, those of constant curvature −1, up to isotopy, which is deformation by homeomorphisms that can be moved continuously to the identity. The Thurston compactification sends each metric to the function that gives the geodesic length of every simple closed curve, viewed up to scale, and takes the closure of the image.
+
+**Problem.** Every orientation-preserving mapping class of S, that is every orientation-preserving homeomorphism of S up to isotopy, is of finite order, reducible or pseudo-Anosov (Thurston). Reducible means that it preserves, up to isotopy, a nonempty finite set of disjoint and pairwise non-isotopic simple closed curves, none of which bounds a disk; pseudo-Anosov means that it stretches one measured foliation by a factor λ &gt; 1 and shrinks a transverse one by 1/λ.
+
+**How the definition helps.** Thurston proved that the compactification is a closed ball of dimension 6g − 6 and that each mapping class acts on it by a homeomorphism, so Brouwer's fixed point theorem gives a fixed point. A fixed point inside T(S) gives a class of finite order. A fixed point on the boundary is a measured foliation, a family of curves that fills S with a width across the curves, which the class multiplies by a constant; if the foliation has a closed leaf the class is reducible, and otherwise one finds a second fixed point, a transverse foliation, and deduces that the class is pseudo-Anosov. The work went into the proof that the closure is a ball, and into this boundary case.
+
+**Wikipedia:** [Thurston boundary](https://en.wikipedia.org/wiki/Thurston_boundary), [Nielsen–Thurston classification](https://en.wikipedia.org/wiki/Nielsen%E2%80%93Thurston_classification). It says: “The proof relies on the Brouwer fixed point theorem applied to the action of φ on the Thurston compactification 𝒯̄. If the fixed point is in the interior then the class is of finite order; if it is on the boundary and the underlying foliation has a closed leaf then it is reducible; in the remaining case it is possible to show that there is another fixed point corresponding to a transverse measured foliation, and to deduce the pseudo-Anosov property.”
+
+**Sources:**
+
+- [William P. Thurston, On the geometry and dynamics of diffeomorphisms of surfaces, Bulletin of the American Mathematical Society 19 (1988), 417–431](https://doi.org/10.1090/S0273-0979-1988-15685-6)
+- [Albert Fathi, François Laudenbach and Valentin Poénaru, Thurston's Work on Surfaces, Princeton University Press (2012), translated from the 1979 French original](https://doi.org/10.1515/9781400839032)
+
+### Comparing measured foliations by curve intersections puts them on the boundary of Teichmüller space
+
+**Remember:** A foliation is known by how much every curve must cross it.
+
+*Makes the theorem clean to state or prove.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 30F60, 57R30. arXiv math.GT. Level 4: research.
+
+**Definition.** A measured foliation on a closed surface S is a foliation by curves called leaves, with finitely many singular points, and a transverse measure, which gives a width to each arc that crosses the leaves. Its intersection number with a class of simple closed curves is the least total transverse measure of a curve in the class. Two measured foliations are equivalent when they have the same intersection number with every class.
+
+**Problem.** For a closed surface of genus g ≥ 2, the boundary of Teichmüller space in Thurston's compactification is exactly the set of measured foliations up to equivalence and scale, and this set is a sphere of dimension 6g − 7. Teichmüller space is the space of metrics of constant curvature −1 on the surface up to isotopy, a continuous deformation.
+
+**How the definition helps.** With this equivalence a measured foliation is, by definition, a function on the set of classes of curves, and a hyperbolic metric gives such a function too, through the lengths of its closed geodesics. So both lie in one space of functions, and it has a meaning that metrics converge to a foliation: after a change of scale, lengths converge to intersection numbers. The work went into the proof that the limits are exactly the foliations and form a sphere. It also went into the geometric meaning of equivalence, by isotopy and Whitehead moves, which collapse a leaf between two singular points.
+
+**Wikipedia:** [Thurston boundary](https://en.wikipedia.org/wiki/Thurston_boundary). It says: “Two measured foliations are said to be equivalent if they define the same function on 𝒮 (there is a topological criterion for this equivalence via Whitehead moves).”
+
+**Sources:**
+
+- [Albert Fathi, François Laudenbach and Valentin Poénaru, Thurston's Work on Surfaces, Princeton University Press (2012), translated from the 1979 French original](https://doi.org/10.1515/9781400839032)
+- [William P. Thurston, On the geometry and dynamics of diffeomorphisms of surfaces, Bulletin of the American Mathematical Society 19 (1988), 417–431](https://doi.org/10.1090/S0273-0979-1988-15685-6)
+
+### Markings turn Nielsen realization into a fixed-point statement on Teichmüller space
+
+**Remember:** A fixed marked surface is a surface on which the group acts by isometries.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 30F60, 57M60. arXiv math.GT. Level 4: research.
+
+**Definition.** The Teichmüller space T(S) of a closed orientable surface S of genus g ≥ 2 is the set of pairs (X, f), where X is a hyperbolic surface, one with a metric of constant curvature −1, and f: S → X is a homeomorphism, called a marking. Two pairs (X, f) and (Y, h) are the same point when h∘f<sup>-1</sup> is isotopic to an isometry, that is, can be deformed to one through homeomorphisms. A mapping class g, an orientation-preserving homeomorphism of S up to isotopy, acts by (X, f) ↦ (X, f∘g<sup>-1</sup>).
+
+**Problem.** Every finite subgroup of the mapping class group of S fixes a point of T(S), which says exactly that the subgroup acts by isometries of some hyperbolic metric on S (Kerckhoff). Hence its order is at most 84(g − 1), by Hurwitz's bound for such isometry groups.
+
+**How the definition helps.** By the definition of equal pairs, g fixes the point (X, f) exactly when f∘g∘f<sup>-1</sup> is isotopic to an isometry of X. In genus at least two an isometry that is isotopic to the identity is the identity, so the isometry is unique, and a common fixed point of a finite group G gives a copy of G inside the isometry group of X (our own reading of the definition). These isometries preserve orientation, so they are conformal automorphisms of a Riemann surface, and Hurwitz's bound applies. The work went into Kerckhoff's proof that a fixed point exists, which uses Thurston's earthquake deformations.
+
+**Wikipedia:** [Nielsen realization problem](https://en.wikipedia.org/wiki/Nielsen_realization_problem), [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface). It says: “The mapping class group acts on Teichmüller space. An equivalent way of stating the question asks whether every finite subgroup of the mapping class group fixes some point of Teichmüller space.”
+
+**Sources:**
+
+- [Steven P. Kerckhoff, The Nielsen realization problem, Annals of Mathematics 117 (1983), 235–265](https://doi.org/10.2307/2007076)
+
+### Markings with transversal curves give a locally finite model of the mapping class group
+
+**Remember:** Add transversal curves, and the twists no longer fix the picture.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F65. arXiv math.GT, math.GR. Level 4: research.
+
+**Definition.** A pants decomposition of a surface S is a maximal set of disjoint simple closed curves α<sub>1</sub>, …, α<sub>k</sub>, up to isotopy (continuous deformation), none of which bounds a disk and no two of which are isotopic. A marking adds to each α<sub>i</sub> a transversal curve β<sub>i</sub> that meets α<sub>i</sub> as few times as possible and meets no other α<sub>j</sub>. The marking complex has the markings as vertices and joins two of them when one elementary move takes one to the other.
+
+**Problem.** For a surface S of finite type, a closed orientable surface with finitely many punctures, the marking complex is connected and locally finite, and the mapping class group of S acts on it with finite stabilisers and finitely many orbits. Hence the complex is quasi-isometric to the mapping class group (Masur and Minsky): distances in the two agree up to a bounded factor and a bounded error.
+
+**How the definition helps.** The twists about the curves of a pants decomposition fix it, and they form an infinite group, so the complexes built from curves or from pants decompositions cannot be models of the mapping class group, the group of homeomorphisms of S up to isotopy. The twists do not fix the transversal curves, so only finitely many mapping classes fix a marking. A group that acts on a connected, locally finite graph with finite stabilisers and finitely many orbits is quasi-isometric to the graph (the Švarc–Milnor lemma; our own argument). The work went into the proof that elementary moves join any two markings.
+
+**Wikipedia:** [Mapping class group of a surface](https://en.wikipedia.org/wiki/Mapping_class_group_of_a_surface). It says: “The markings complex is a complex whose vertices are markings of S, which are acted upon by, and have trivial stabilisers in, the mapping class group Mod(S). It is (in opposition to the curve or pants complex) a locally finite complex which is quasi-isometric to the mapping class group.”
+
+**Sources:**
+
+- [Howard A. Masur and Yair N. Minsky, Geometry of the complex of curves II: Hierarchical structure, Geometric and Functional Analysis 10 (2000), 902–974](https://doi.org/10.1007/PL00001643)
+
+### Scaling two transverse measures keeps a pseudo-Anosov map from fixing any curve
+
+**Remember:** A curve that returns to itself cannot have grown by a factor λ.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 37E30. arXiv math.GT, math.DS. Level 4: research.
+
+**Definition.** A measured foliation on a closed surface is a foliation by curves called leaves, with finitely many singular points, together with a transverse measure, which gives a width to each arc that crosses the leaves. A homeomorphism f of the surface is pseudo-Anosov if it preserves a transverse pair of measured foliations and multiplies their transverse measures by λ and 1/λ for some number λ &gt; 1.
+
+**Problem.** No power f<sup>n</sup> with n ≠ 0 of a pseudo-Anosov map f takes an essential simple closed curve to a curve isotopic to it; essential means that the curve does not bound a disk. So f is never isotopic to a periodic map, or to a reducible map, one that preserves a finite set of disjoint essential curves.
+
+**How the definition helps.** For a curve c, let m(c) be the least transverse measure of a curve isotopic to c, for the foliation whose measure f multiplies by λ. The definition gives m(f<sup>n</sup>(c)) = λ<sup>n·m</sup>(c), so if f<sup>n</sup>(c) is isotopic to c then m(c) = 0 (our own two-line argument). The work went into the lemma that m(c) &gt; 0 for every essential curve c. It holds because the foliations of a pseudo-Anosov map have no closed leaf and no leaf that joins two singular points.
+
+**Wikipedia:** [Pseudo-Anosov map](https://en.wikipedia.org/wiki/Pseudo-Anosov_map), [Nielsen–Thurston classification](https://en.wikipedia.org/wiki/Nielsen%E2%80%93Thurston_classification). It says: “The three types in this classification are not mutually exclusive, though a pseudo-Anosov homeomorphism is never periodic or reducible.”
+
+**Sources:**
+
+- [Albert Fathi, François Laudenbach and Valentin Poénaru, Thurston's Work on Surfaces, Princeton University Press (2012), translated from the 1979 French original](https://doi.org/10.1515/9781400839032)
+- [William P. Thurston, On the geometry and dynamics of diffeomorphisms of surfaces, Bulletin of the American Mathematical Society 19 (1988), 417–431](https://doi.org/10.1090/S0273-0979-1988-15685-6)
+
+### Source–sink dynamics on Thurston's boundary let pseudo-Anosov classes play ping-pong
+
+**Remember:** Four fixed points on a sphere make a ping-pong table.
+
+*True by definition.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F65, 20E05. arXiv math.GT, math.GR. Level 4: research.
+
+**Definition.** A measured foliation on a closed surface S is a family of curves that fills S, with a notion of width across the curves. Teichmüller space is the space of metrics of constant curvature −1 on S up to deformation, and for genus at least two its Thurston boundary is the space of measured foliations up to equivalence and scale. The mapping class group, the group of homeomorphisms of S up to isotopy, acts on it by homeomorphisms.
+
+**Problem.** Let f and g be pseudo-Anosov mapping classes with no common fixed point on the Thurston boundary; a pseudo-Anosov class stretches one measured foliation and shrinks a transverse one. Then for all large n the powers f<sup>n</sup> and g<sup>n</sup> generate a free group of rank two.
+
+**How the definition helps.** On the boundary a pseudo-Anosov class has one attracting and one repelling fixed point, and its high powers push everything outside a small neighbourhood of the repelling point into a small neighbourhood of the attracting point. Choose disjoint neighbourhoods of the four fixed points of f and g; then the ping-pong lemma applies to f<sup>n</sup> and g<sup>n</sup> and gives a free group (our own summary). The work went into the proof of this source–sink behaviour. The same method gives the Tits alternative for mapping class groups (Ivanov, McCarthy).
+
+**Wikipedia:** [Ping-pong lemma](https://en.wikipedia.org/wiki/Ping-pong_lemma), [Pseudo-Anosov map](https://en.wikipedia.org/wiki/Pseudo-Anosov_map), [Thurston boundary](https://en.wikipedia.org/wiki/Thurston_boundary), [Tits alternative](https://en.wikipedia.org/wiki/Tits_alternative). It says: “The ping-pong lemma is also used for studying Schottky-type subgroups of mapping class groups of Riemann surfaces, where the set on which the mapping class group acts is the Thurston boundary of the Teichmüller space.”
+
+**Sources:**
+
+- [John McCarthy, A "Tits-alternative" for subgroups of surface mapping class groups, Transactions of the American Mathematical Society 291 (1985), 583–612](https://doi.org/10.1090/S0002-9947-1985-0800253-8)
+
+### Switch conditions turn measured laminations into points of a polyhedral cone
+
+**Remember:** What flows into a switch flows out, and that is a linear equation.
+
+*True by definition. Confidence: medium.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 57R30. arXiv math.GT. Level 4: research.
+
+**Definition.** A train track on a surface is a graph of smooth curves, called branches, that meet at switches; at a switch three branches share one tangent line, one on one side and two on the other. A weight system gives each branch a number that is zero or more, so that at each switch the weight of the single branch equals the sum of the weights of the other two (the switch condition).
+
+**Problem.** On a closed surface of genus g ≥ 2, take a train track whose complementary regions are not disks with fewer than three corners. The measured laminations carried by it correspond one-to-one to its weight systems, so they form a convex cone cut out by linear equations and the inequalities that weights are zero or more (Thurston; Penner and Harer). A measured lamination is a closed union of disjoint simple geodesics with a measure across them, and it is carried when its leaves run along the branches.
+
+**How the definition helps.** The switch condition is linear, so the weight systems form a convex polyhedral cone by definition (our own remark). A weight system gives a lamination when each branch is replaced by a band of parallel leaves of that width, and the switch condition says that the bands fit at each switch. The work went into the converse, which the quoted text does not state: every measured lamination is carried by some track, and its weights determine it (our own summary of Penner and Harer). A maximal track has 18g − 18 branches and 12g − 12 switches, so its cone has dimension 6g − 6.
+
+**Wikipedia:** [Train track (mathematics)](https://en.wikipedia.org/wiki/Train_track_%28mathematics%29), [Lamination (topology)](https://en.wikipedia.org/wiki/Lamination_%28topology%29). It says: “Weights must satisfy the following switch condition: The weight assigned to the ingoing branch at a switch should equal the sum of the weights assigned to the branches outgoing from that switch.”
+
+**Sources:**
+
+- [R. C. Penner and John L. Harer, Combinatorics of Train Tracks, Annals of Mathematics Studies 125, Princeton University Press (1992)](https://doi.org/10.1515/9781400882458)
+
+### The curve complex gives the mapping class group a hyperbolic space to act on
+
+**Remember:** The group is not hyperbolic, but its complex of curves is.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 57K20 (2-dimensional topology (including mapping class groups of surfaces, Teichmüller theory, curve complexes, etc.)), 20F65, 20F67. arXiv math.GT, math.GR. Level 4: research.
+
+**Definition.** The curve complex C(S) of a surface S has a vertex for each essential simple closed curve up to homotopy; essential means that the curve bounds neither a disk nor a disk with one puncture. A finite set of vertices spans a simplex when the curves can be made pairwise disjoint.
+
+**Problem.** For a surface S of genus g with p punctures and 3g − 3 + p ≥ 2, the curve complex is a Gromov hyperbolic space (Masur and Minsky), and the mapping class group of S acts on it by isometries. With Bowditch's theorem that this action is acylindrical, the mapping class group, which is not a hyperbolic group, is acylindrically hyperbolic.
+
+**How the definition helps.** A homeomorphism takes disjoint curves to disjoint curves, so the mapping class group, the group of homeomorphisms of S up to isotopy, acts on C(S) with no further proof. The group contains copies of ℤ<sup>2</sup>, generated by twists about two disjoint curves, and a hyperbolic group contains no such copy (our own remark). The complex is the space where hyperbolicity can be stated: Gromov hyperbolic means that all its triangles are uniformly thin. The work went into Masur and Minsky's proof of this, and into the proof that the action is acylindrical, a weak form of properness, which is due to Bowditch (our own attribution).
+
+**Wikipedia:** [Curve complex](https://en.wikipedia.org/wiki/Curve_complex), [Acylindrically hyperbolic group](https://en.wikipedia.org/wiki/Acylindrically_hyperbolic_group), [Hyperbolic metric space](https://en.wikipedia.org/wiki/Hyperbolic_metric_space). It says: “While the mapping class group itself is not a hyperbolic group, the fact that C(S) is hyperbolic still has implications for its structure and geometry.”
+
+**Sources:**
+
+- [Howard A. Masur and Yair N. Minsky, Geometry of the complex of curves I: Hyperbolicity, Inventiones Mathematicae 138 (1999), 103–149](https://doi.org/10.1007/s002220050343)
+- [Brian H. Bowditch, Tight geodesics in the curve complex, Inventiones Mathematicae 171 (2008), 281–300](https://doi.org/10.1007/s00222-007-0081-y)
+
 ### Using real curves, not isotopy classes, makes graph automorphisms the homeomorphisms
 
 **Remember:** Keep the curves themselves, and the graph's symmetries are all homeomorphisms.
@@ -127735,6 +132086,25 @@ a parallelogram.”
 - [F. Le Roux, M. Wolff, Automorphisms of some variants of fine graphs, Algebr. Geom. Topol. 24 (2024) 4697-4730, arXiv:2210.05460](https://arxiv.org/abs/2210.05460)
 - [Long, Margalit, Pham, Verberne, Yao, Automorphisms of the fine curve graph, Trans. Amer. Math. Soc. (2025)](https://doi.org/10.1090/tran/9374)
 - [Bowden, Hensel, Webb, Quasi-morphisms on surface diffeomorphism groups, J. Amer. Math. Soc. (2021)](https://doi.org/10.1090/jams/981)
+
+### Defining Haken manifolds by an incompressible surface makes every cut piece Haken again, giving a hierarchy
+
+**Remember:** Cut along a good surface and the pieces still have good surfaces to cut along.
+
+*True by definition. Confidence: medium.* MSC 57K30 (General topology of 3-manifolds), 57M07. arXiv math.GT. Level 4: research.
+
+**Definition.** A Haken manifold is a compact orientable irreducible 3-manifold (every embedded 2-sphere bounds a ball) that contains a properly embedded orientable incompressible surface. Incompressible means that the surface is not a sphere and that its fundamental group injects into that of the manifold; a disk counts only if its boundary bounds no disk in the boundary of the manifold.
+
+**Problem.** Every Haken manifold has a hierarchy: a finite sequence of cuts along incompressible surfaces that ends in a disjoint union of 3-balls (Haken). Waldhausen used hierarchies to prove that closed Haken manifolds with isomorphic fundamental groups are homeomorphic.
+
+**How the definition helps.** The definition gives the first cut, and the class is closed under cutting, so proofs can go by induction from 3-balls. Cutting along an incompressible surface keeps the pieces irreducible, and a piece with a boundary component that is not a sphere has infinite first homology, which gives a non-separating incompressible surface in it; a piece whose boundary consists of spheres is a ball. So every piece that is not a ball is Haken again. The work goes into Haken's theorem that the surfaces can be chosen so that the cutting stops after finitely many steps, which he proved with normal surface theory.
+
+**Wikipedia:** [Haken manifold](https://en.wikipedia.org/wiki/Haken_manifold). It says: “Given an orientable Haken manifold M, by definition it contains an orientable, incompressible surface S.”
+
+**Sources:**
+
+- [Wolfgang Haken, Über das Homöomorphieproblem der 3-Mannigfaltigkeiten. I (1962)](https://doi.org/10.1007/BF01162369)
+- [Friedhelm Waldhausen, On irreducible 3-manifolds which are sufficiently large (1968)](https://doi.org/10.2307/1970594)
 
 ### Homology cobordism turns homology cylinders into one group containing mapping classes
 
@@ -127962,6 +132332,45 @@ a parallelogram.”
 
 - [Walter D. Neumann, Realizing arithmetic invariants of hyperbolic 3-manifolds (2011)](https://doi.org/10.1090/conm/541/10687)
 
+### Defining geometric finiteness by the convex core makes finite-volume hyperbolic 3-manifolds geometrically finite
+
+**Remember:** With finite volume the convex core is everything, and its thick part has room for only finitely many balls.
+
+*True by definition. Confidence: medium.* MSC 57K32 (Hyperbolic 3-manifolds), 30F40, 22E40. arXiv math.GT. Level 4: research.
+
+**Definition.** Let M = ℍ<sup>3</sup>/Γ be a complete hyperbolic 3-manifold. Its convex core is the quotient by Γ of the convex hull of the limit set of Γ: the smallest convex subset of ℍ<sup>3</sup> that contains every geodesic with both ends in the set where orbits of Γ accumulate on the sphere at infinity. M is geometrically finite if the thick part of the convex core is compact, where the thick part consists of the points at which the injectivity radius, the radius of the largest embedded ball centred at the point, is at least a fixed small constant ε.
+
+**Problem.** Every complete hyperbolic 3-manifold of finite volume is geometrically finite.
+
+**How the definition helps.** For a manifold of finite volume the limit set is the whole sphere, so the convex hull is all of ℍ<sup>3</sup> and the convex core is the manifold itself (our own). Its thick part is compact, because disjoint embedded balls of radius ε/2 each use a fixed amount of volume, so only finitely many fit (our own). No fundamental polyhedron has to be found. The work moved to the theorem that this definition agrees in dimension 3 with the older one, a fundamental polyhedron with finitely many sides; in dimension 4 and above the article notes that such polyhedra can have infinitely many sides.
+
+**Wikipedia:** [Hyperbolic 3-manifold](https://en.wikipedia.org/wiki/Hyperbolic_3-manifold), [Geometric finiteness](https://en.wikipedia.org/wiki/Geometric_finiteness). It says: “A hyperbolic 3-manifold is said to be geometrically finite if it contains a convex submanifold (its convex core) onto which it retracts, and whose thick part is compact (note that all manifolds have a convex core, but in general it is not compact).”
+
+**Sources:**
+
+- [B. H. Bowditch, Geometrical finiteness for hyperbolic groups, Journal of Functional Analysis 113 (1993), 245–317](https://doi.org/10.1006/jfan.1993.1052)
+- [L. V. Ahlfors, Fundamental polyhedrons and limit point sets of Kleinian groups, Proceedings of the National Academy of Sciences 55 (1966), 251–254](https://doi.org/10.1073/pnas.55.2.251)
+
+### Ending laminations give degenerate ends an invariant, so hyperbolic 3-manifolds can be classified
+
+**Remember:** Where an end has no surface at infinity, record the curves whose geodesics escape through it.
+
+*Makes the theorem clean to state or prove.* MSC 57K32 (Hyperbolic 3-manifolds), 30F40, 57K20. arXiv math.GT. Level 4: research.
+
+**Definition.** A geodesic lamination on a hyperbolic surface S is a closed subset that is a disjoint union of simple geodesics. Let an end of a hyperbolic 3-manifold, that is, one of the ways to go to infinity in it, have the form S × \[0, ∞), and suppose that some sequence of simple closed curves on S has closed geodesic representatives in the 3-manifold that leave every compact set through this end. The ending lamination of the end is the support of the limit of these curves in the space of measured laminations, the geodesic laminations that carry a transverse measure.
+
+**Problem.** A complete hyperbolic 3-manifold with finitely generated fundamental group is determined up to isometry by its topology and its end invariants. The end invariant is a Riemann surface at infinity for each end that flares out (a geometrically finite end) and an ending lamination for each other end (a degenerate end).
+
+**How the definition helps.** A degenerate end has no Riemann surface at infinity, so before this definition there was no invariant to attach to it and the classification could not be stated. The work is in two places. One is the proof that the support of the limit does not depend on the sequence of curves, by Thurston and Bonahon (our own). The other is the theorem itself, proved by Minsky and by Brock, Canary and Minsky for surface groups, and extended to all finitely generated groups with the tameness theorem of Agol and of Calegari and Gabai, which says that every end has the product form S × \[0, ∞) (our own).
+
+**Wikipedia:** [Ending lamination theorem](https://en.wikipedia.org/wiki/Ending_lamination_theorem). It says: “When the volume is infinite the fundamental group is not enough to determine the manifold: one also needs to know the hyperbolic structure on the surfaces at the "ends" of the manifold, and also the ending laminations on these surfaces.”
+
+**Sources:**
+
+- [W. P. Thurston, Three dimensional manifolds, Kleinian groups and hyperbolic geometry, Bulletin of the American Mathematical Society 6 (1982), 357–381](https://doi.org/10.1090/S0273-0979-1982-15003-0)
+- [Y. Minsky, The classification of Kleinian surface groups, I: models and bounds, Annals of Mathematics 171 (2010), 1–107](https://doi.org/10.4007/annals.2010.171.1)
+- [J. Brock, R. Canary, Y. Minsky, The classification of Kleinian surface groups, II: The Ending Lamination Conjecture, Annals of Mathematics 176 (2012), 1–149](https://doi.org/10.4007/annals.2012.176.1.1)
+
 ### Extended classes retain Chern–Simons torsion
 
 **Remember:** Keep the torsion that volume forgets, because Chern–Simons sees it.
@@ -128108,6 +132517,25 @@ a parallelogram.”
 
 - [Walter D. Neumann, Extended Bloch group and the Cheeger–Chern–Simons class (2004)](https://doi.org/10.2140/gt.2004.8.413)
 
+### Pleated surfaces are intrinsically hyperbolic, so the Euler characteristic fixes their area
+
+**Remember:** Bend the surface as much as needed; its own metric stays hyperbolic.
+
+*True by definition. Confidence: medium.* MSC 57K32 (Hyperbolic 3-manifolds), 57K20. arXiv math.GT, math.DG. Level 4: research.
+
+**Definition.** A pleated surface in a hyperbolic 3-manifold M is a map f from a complete hyperbolic surface S to M that preserves the lengths of paths, such that every point of S lies in the interior of a geodesic arc of S that f sends to a geodesic arc of M. The image may be bent along geodesics, but the metric on the domain S is hyperbolic by definition.
+
+**Problem.** Let f: S → M be a pleated surface whose domain S has finite area. Then the area of S, which is the area of the image measured along the surface, is exactly 2π\|χ(S)\|, that is, 4π(g − 1) for a closed surface of genus g, whatever the 3-manifold M and however the surface is bent.
+
+**How the definition helps.** The definition puts a hyperbolic metric on the domain and asks the map to preserve path lengths, so the area is that of a hyperbolic surface, and the Gauss–Bonnet theorem gives 2π\|χ(S)\| (our own). For a general smooth surface in M the area is not fixed by the topology. The work moved to existence: one must show that a map of a surface into M that is injective on fundamental groups, and sends no non-peripheral curve to a parabolic element, can be deformed to a pleated surface, and that each boundary component of the convex core, the smallest convex part of M that carries all its closed geodesics, is one (Thurston; our own summary).
+
+**Wikipedia:** [Pleated surface](https://en.wikipedia.org/wiki/Pleated_surface). It says: “More precisely, a pleated surface is an isometry from a complete hyperbolic surface S to a hyperbolic 3-fold such that every point of S is in the interior of a geodesic that is mapped to a geodesic.”
+
+**Sources:**
+
+- [R. D. Canary, D. B. A. Epstein, P. Green, Notes on notes of Thurston, chapter Pleated surfaces, in Fundamentals of Hyperbolic Manifolds, Cambridge University Press (2006), 89–116](https://doi.org/10.1017/CBO9781139106986.009)
+- [F. Bonahon, Bouts des variétés hyperboliques de dimension 3, Annals of Mathematics 124 (1986), 71–158](https://doi.org/10.2307/1971388)
+
 ### Pseudo-Anosov gluing gives hyperbolic bundles
 
 **Remember:** Stretch one way, shrink the other, and no curve ever returns.
@@ -128160,6 +132588,25 @@ a parallelogram.”
 **Sources:**
 
 - [Walter D. Neumann, Realizing arithmetic invariants of hyperbolic 3-manifolds (2011)](https://doi.org/10.1090/conm/541/10687)
+
+### The skinning map turns the gluing of hyperbolic 3-manifolds into a fixed-point problem on Teichmüller space
+
+**Remember:** Each boundary surface looks out and sees a second surface; gluing asks that the two views match.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 57K32 (Hyperbolic 3-manifolds), 30F60, 30F40. arXiv math.GT. Level 4: research.
+
+**Definition.** Let N be a compact 3-manifold whose boundary surfaces inject on fundamental groups, and consider the complete hyperbolic metrics on its interior whose ends flare out to Riemann surfaces at infinity (geometrically finite structures without cusps). Such a structure is fixed by a point X of the Teichmüller space T(∂N), the space of marked complex structures on the boundary, which records the Riemann surfaces at infinity. For each boundary component, the covering space of the hyperbolic manifold that belongs to it is the quotient of hyperbolic 3-space by a quasi-Fuchsian group, a deformed surface group, and it has two Riemann surfaces at infinity: one is the component of X, and the skinning map σ sends X to the collection of the other ones.
+
+**Problem.** Let τ be an orientation-reversing involution of ∂N that glues the boundary to itself, and let M = N/τ. If the composite τ∘σ has a fixed point X in T(∂N), then the hyperbolic structure on N with boundary data X glues up to a complete hyperbolic structure on M.
+
+**How the definition helps.** A fixed point says that, on each pair of boundary components glued by τ, the surface seen from outside one component is exactly the surface that the other component carries. This is the matching condition under which the two groups fit together by Maskit's combination theorems, which glue discrete groups along matching subgroups (our own). So a problem about 3-manifolds becomes a fixed-point problem for one map of a finite-dimensional space. The work moved to the existence of the fixed point when M is atoroidal, which means that every embedded torus that injects on fundamental groups is parallel to the boundary: Thurston proved it, with the bounded image theorem in the main case where N has no essential annuli, and McMullen gave another proof by showing that the skinning map contracts (our own summary of the sources).
+
+**Wikipedia:** [Hyperbolization theorem](https://en.wikipedia.org/wiki/Hyperbolization_theorem). It says: “By induction one assumes that the interior of N has a hyperbolic structure, and the problem is to modify it so that it can be extended to the boundary of N and glued together. Thurston showed that this follows from the existence of a fixed point for a map of Teichmuller space called the skinning map.”
+
+**Sources:**
+
+- [C. McMullen, Iteration on Teichmüller space, Inventiones Mathematicae 99 (1990), 425–454](https://doi.org/10.1007/BF01234427)
+- [J.-P. Otal, Thurston's hyperbolization of Haken manifolds, Surveys in Differential Geometry 3 (1996), 77–194](https://doi.org/10.4310/sdg.1996.v3.n1.a2)
 
 ### Trace fields fix conjugate volumes
 
@@ -129300,6 +133747,24 @@ a parallelogram.”
 - [Raoul Bott and André Haefliger, On characteristic classes of Γ-foliations (1972)](https://doi.org/10.1090/S0002-9904-1972-13101-X)
 - [Steven Hurder, Rigid secondary characteristic classes](https://arxiv.org/abs/2403.09371)
 
+### A bounded Euler cocycle makes the Milnor–Wood inequality one line
+
+**Remember:** A cocycle of size one half against a fundamental class of size 4g − 4.
+
+*True by definition.* MSC 57R22 (Topology of vector bundles and fiber bundles), 37E10, 20J06. arXiv math.GT, math.DS. Level 4: research.
+
+**Definition.** Let a group G act on the circle ℝ/ℤ by orientation-preserving homeomorphisms, and lift each g to the homeomorphism g̃ of ℝ that commutes with x ↦ x + 1 and has 0 ≤ g̃(0) &lt; 1. The Euler cocycle is the integer c(g, h) with g̃h̃ = (gh)̃ + c(g, h). Its class in H<sup>2</sup>(G; ℤ) is the Euler class of the action, and for a surface group the Euler number e is the value of this class on the fundamental class of the surface.
+
+**Problem.** For every action of the fundamental group of a closed oriented surface of genus g ≥ 1 on the circle by orientation-preserving homeomorphisms, the Euler number satisfies \|e\| ≤ 2g − 2. This is the Milnor–Wood inequality in the form that Wood proved.
+
+**How the definition helps.** The Euler cocycle is bounded: g̃(h̃(0)) lies in \[0, 2) and (gh)̃(0) lies in \[0, 1), so c takes only the values 0 and 1 (our own). So the real cocycle c − 1/2, which differs from c by a coboundary, has absolute value at most 1/2, and \|e\| is at most 1/2 times the least ℓ¹-norm of a real cycle that represents the fundamental class (our own). The work goes into showing that this least norm is at most 4g − 4: a triangulation with one vertex of a d-sheeted cover has 4d(g − 1) + 2 triangles, and dividing by d gives the bound as d grows (our own). Wood's own proof instead estimates how far a product of g commutators of lifts can move a point (our own).
+
+**Wikipedia:** [Milnor–Wood inequality](https://en.wikipedia.org/wiki/Milnor%E2%80%93Wood_inequality). It says: “Let π: E → Σ<sub>g</sub> be a flat oriented topological circle bundle. Then the Euler number of the bundle satisfies \|e(π)\| ≤ 2g −2.”
+
+**Sources:**
+
+- [J. W. Wood, Bundles with totally disconnected structure group, Commentarii Mathematici Helvetici 46 (1971), 257–273](https://doi.org/10.1007/BF02566843)
+
 ### In cohesive higher geometry every foliation is simple
 
 **Remember:** Let the leaf space be a stack, and every foliation becomes a submersion.
@@ -129734,6 +134199,25 @@ a parallelogram.”
 **Sources:**
 
 - [A. Zinger, Pseudocycles and integral homology, Trans. Amer. Math. Soc. 360 (2008) 2741–2765](https://doi.org/10.1090/S0002-9947-07-04440-6)
+
+### Complex structures modulo isotopy make the identity component of a surface diffeomorphism group contractible
+
+**Remember:** A contractible space fibres over a contractible space, so the fibre is contractible.
+
+*True by definition.* MSC 57S05 (Topological properties of groups of homeomorphisms or diffeomorphisms), 30F60, 58D05. arXiv math.GT, math.DG. Level 4: research.
+
+**Definition.** Let S be a closed oriented surface of genus g ≥ 2. Let M(S) be the space of all smooth complex structures on S that agree with its orientation, and let Diff<sub>0</sub>(S) be the group of diffeomorphisms of S isotopic to the identity, which acts on M(S) by pullback. Teichmüller space is defined as the quotient T(S) = M(S)/Diff<sub>0</sub>(S).
+
+**Problem.** For a closed oriented surface S of genus g ≥ 2, the group Diff<sub>0</sub>(S) is contractible. So the group of all orientation-preserving diffeomorphisms of S has the homotopy type of its group of components, the mapping class group.
+
+**How the definition helps.** With this definition Diff<sub>0</sub>(S) is the fibre of the quotient map M(S) → T(S), and both M(S) and T(S) are contractible. On a surface a complex structure is the same as a rotation J by a quarter turn in each tangent plane that agrees with the orientation, and at one point these choices form a disc, so M(S) is contractible (our own). A principal bundle over a contractible base is a product, so M(S) is T(S) × Diff<sub>0</sub>(S) and Diff<sub>0</sub>(S) is contractible (our own). The work moves into the proof of Earle and Eells that the quotient map is a principal bundle, which uses that for g ≥ 2 no conformal automorphism other than the identity is isotopic to the identity, and into Teichmüller's theorem that T(S) is homeomorphic to a ball.
+
+**Wikipedia:** [Diffeomorphism](https://en.wikipedia.org/wiki/Diffeomorphism), [Teichmüller space](https://en.wikipedia.org/wiki/Teichm%C3%BCller_space), [Clifford John Earle Jr.](https://en.wikipedia.org/wiki/Clifford_John_Earle_Jr.). It says: “The diffeomorphism groups of orientable surfaces of genus g &gt; 1 have the homotopy-type of their mapping class groups (i.e. the components are contractible).”
+
+**Sources:**
+
+- [Clifford J. Earle and James Eells, The diffeomorphism group of a compact Riemann surface, Bulletin of the American Mathematical Society 73 (1967) 557–559](https://doi.org/10.1090/S0002-9904-1967-11746-4)
+- [Clifford J. Earle and James Eells, A fibre bundle description of Teichmüller theory, Journal of Differential Geometry 3 (1969) 19–43](https://doi.org/10.4310/jdg/1214428816)
 
 ## 58 Global analysis, analysis on manifolds
 
@@ -136633,6 +141117,24 @@ a parallelogram.”
 
 **Sources:** none listed.
 
+### Almost invariant vectors in ℓ² make Kesten's spectral radius criterion short
+
+**Remember:** Return probabilities decay slower than every exponential exactly when ℓ² has almost fixed vectors.
+
+*True by definition. Confidence: medium.* MSC 60B15 (Probability measures on groups or semigroups, Fourier transforms, factorization), 43A07, 05C81. arXiv math.PR, math.GR. Level 3: graduate.
+
+**Definition.** A countable group G is amenable, in Dixmier's form, if for every finite set F ⊂ G and every ε &gt; 0 there is a unit vector f in ℓ²(G) with ‖λ(g)f − f‖ &lt; ε for all g in F, where λ is left translation. For a symmetric probability measure μ on G, the spectral radius of the random walk with step law μ is ρ = limsup μ<sup>\*2n</sup>(e)<sup>1/2n</sup>, the exponential decay rate of the probability of return to the start.
+
+**Problem.** Kesten's criterion: let μ be a symmetric probability measure whose support generates the countable group G. Then G is amenable if and only if ρ = 1.
+
+**How the definition helps.** With Dixmier's form, amenability says that the averaging operator P = Σ μ(s)λ(s) on ℓ²(G) has norm 1, and Kesten showed that ρ = ‖P‖. An almost invariant unit vector f gives ⟨Pf, f⟩ near 1 (our own). Conversely, if ‖Pf‖ is near 1, then the unit vectors λ(s)f nearly agree, so f is almost fixed by every product s⁻¹t of two steps; these products generate a subgroup of index at most 2, and amenability passes up to G (our own). The work went into the equality ρ = ‖P‖ and into the equivalence of Dixmier's condition with invariant means.
+
+**Wikipedia:** [Harry Kesten](https://en.wikipedia.org/wiki/Harry_Kesten), [Amenable group](https://en.wikipedia.org/wiki/Amenable_group). It says: “He showed later that this is strictly less than 1 if and only if the group is non-amenable.”
+
+**Sources:**
+
+- [H. Kesten, Symmetric random walks on groups, Transactions of the American Mathematical Society 92 (1959), 336–354](https://doi.org/10.1090/s0002-9947-1959-0109367-6)
+
 ### Characteristic functions show that one-dimensional projections determine multivariate laws
 
 **Remember:** Each value of φ is one projection’s characteristic function at one.
@@ -137767,6 +142269,24 @@ a parallelogram.”
 **Sources:**
 
 - [Rhiannon Dougall, Richard Sharp, A non-symmetric Kesten criterion and ratio limit theorem for random walks on amenable groups, arXiv:2309.01766v1 (2023)](https://arxiv.org/abs/2309.01766v1)
+
+### Reiter's condition turns a Liouville random walk into a proof of amenability
+
+**Remember:** If the walk forgets its start, its distributions are almost invariant.
+
+*True by definition. Confidence: medium.* MSC 60B15 (Probability measures on groups or semigroups, Fourier transforms, factorization), 60J50, 43A07. arXiv math.PR, math.GR. Level 4: research.
+
+**Definition.** A countable group G is amenable, in Reiter's form, if there are probability measures μ<sub>n</sub> on G with ‖gμ<sub>n</sub> − μ<sub>n</sub>‖<sub>1</sub> → 0 for every g in G, where gμ<sub>n</sub> is the left translate of μ<sub>n</sub>. A probability measure μ on G has the Liouville property if every bounded μ-harmonic function, that is, every bounded f with f(g) = Σ<sub>h</sub> f(gh)μ(h), is constant; equivalently, its Poisson boundary is trivial.
+
+**Problem.** If a countable group G carries a probability measure μ whose support generates G and which has the Liouville property, then G is amenable.
+
+**How the definition helps.** By a criterion of Kaimanovich and Vershik, a trivial Poisson boundary for the lazy measure ν = (δ<sub>e</sub> + μ)/2, which has the same harmonic functions as μ, means ‖gν<sup>\*n</sup> − ν<sup>\*n</sup>‖<sub>1</sub> → 0 for every g (our own). So the convolution powers of ν themselves satisfy Reiter's condition. The work went into that criterion, which identifies the bounded harmonic functions with the tail behaviour of the walk.
+
+**Wikipedia:** [Poisson boundary](https://en.wikipedia.org/wiki/Poisson_boundary), [Amenable group](https://en.wikipedia.org/wiki/Amenable_group). It says: “In particular the Poisson boundary of (G, μ) is trivial, that is reduced to a point, if and only if the only bounded μ-harmonic functions on G are constant.”
+
+**Sources:**
+
+- [V. A. Kaimanovich, A. M. Vershik, Random walks on discrete groups: boundary and entropy, The Annals of Probability 11 (1983), 457–490](https://doi.org/10.1214/aop/1176993497)
 
 ### Variance normalization orders Gaussian masses
 

@@ -1080,6 +1080,26 @@
 
 - [Invariant measures as obstructions to attractors in dynamical systems and their role in nonholonomic mechanics](https://arxiv.org/abs/2404.14156v1)
 
+### Rational angles let a billiard table unfold into a compact translation surface
+
+**Remember:** Reflect the table, not the ball.
+
+*True by definition.* MSC 37C83 (Dynamical systems with singularities (billiards, etc.)), 37E35, 32G15. arXiv math.DS. Level 3: graduate.
+
+**Definition.** A simply connected polygon is rational if each of its angles is a rational multiple of π. Then the reflections in its sides, with their translation parts removed, generate a finite dihedral group G. The unfolding of the polygon takes one copy of the polygon for each element of G and glues each side of each copy, by a translation, to the same side of the copy reflected in that side.
+
+**Problem.** The unfolding of a rational polygon is a compact translation surface, a surface glued from polygons by translations, and every billiard path in the polygon is the image of a straight line on this surface. So a billiard path takes only finitely many directions, and the billiard flow in a fixed direction is the straight-line flow on a compact translation surface.
+
+**How the definition helps.** Reflecting the table at each bounce makes the path of the ball a straight line through the reflected copies, and two copies that differ by a translation count as the same copy. Rational angles are exactly what makes the group G finite, so that finitely many copies suffice and the surface is compact (our own). The usual phase space of the billiard is three-dimensional, the positions and directions of the ball; the unfolding replaces it by a surface on which each direction gives a flow (our own). The work moves into the study of straight-line flows on translation surfaces; for example, Kerckhoff, Masur and Smillie proved that the flow is uniquely ergodic in almost every direction, so that every infinite billiard path in such a direction spreads evenly over the table.
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “Namely, if all angles of the polygon P<sub>0</sub> are rational multiples of π there is ramified cover of this surface which is a translation surface, which can be constructed from a union of copies of P<sub>0</sub>. The dynamics of the billiard flow can then be studied through the geodesic flow on the translation surface.”
+
+**Sources:**
+
+- [R. H. Fox, R. B. Kershner, Concerning the transitive properties of geodesics on a rational polyhedron, Duke Mathematical Journal 2 (1936), no. 1, 147–150](https://doi.org/10.1215/S0012-7094-36-00213-2)
+- [A. N. Zemlyakov, A. B. Katok, Topological transitivity of billiards in polygons, Mathematical Notes of the Academy of Sciences of the USSR 18 (1975), no. 2, 760–764](https://doi.org/10.1007/BF01818045)
+- [S. Kerckhoff, H. Masur, J. Smillie, Ergodicity of billiard flows and quadratic differentials, Annals of Mathematics 124 (1986), no. 2, 293–311](https://doi.org/10.2307/1971280)
+
 ### Transversality excludes fragile saddle connections in Morse–Smale flows
 
 **Remember:** Stable and unstable manifolds must cross cleanly, never merely touch.
@@ -1134,6 +1154,24 @@
 
 **Sources:** none listed.
 
+### Translation charts give every direction its own flow on the surface
+
+**Remember:** Translations do not turn a compass needle.
+
+*True by definition.* MSC 37E35 (Flows on surfaces), 30F30, 57M50. arXiv math.DS, math.GT. Level 3: graduate.
+
+**Definition.** A translation surface is a closed surface with finitely many cone points and, away from them, charts to the plane whose changes of charts are translations z ↦ z + c. A general flat surface with cone points only has changes of charts that are a rotation followed by a translation.
+
+**Problem.** On a translation surface, each direction θ gives a field of parallel unit vectors away from the cone points. So the straight lines of direction θ are the orbits of one area-preserving flow on the surface itself, defined except on the finitely many lines that run into a cone point, and a straight line never comes back to a point in a new direction.
+
+**How the definition helps.** A translation has derivative the identity, so the constant vector field of direction θ in one chart is the same constant field in every chart, and the fields glue (our own). When the changes of charts include rotations, carrying a vector around a loop can turn it, and the straight lines only form a flow on the three-dimensional space of unit tangent vectors (our own). The work moves into finding translation charts: a holomorphic 1-form ω gives them by integrating ω, and a billiard table with rational angles gives them by unfolding.
+
+**Wikipedia:** [Translation surface](https://en.wikipedia.org/wiki/Translation_surface). It says: “Moreover, the changes of charts are holomorphic maps, more precisely maps of the form z ↦ z + w for some w ∈ ℂ.”
+
+**Sources:**
+
+- [A. Zorich, Flat surfaces, in Frontiers in Number Theory, Physics, and Geometry I, Springer (2006), 437–583](https://doi.org/10.1007/978-3-540-31347-2_13)
+
 ### Bounded variation excludes wandering intervals
 
 **Remember:** Control the total changes of the derivative to control orbit distortion.
@@ -1152,6 +1190,24 @@
 
 - [Arnaud Denjoy, Sur les courbes définies par les équations différentielles à la surface du tore (1932)](https://www.numdam.org/item/JMPA_1932_9_11__333_0/)
 
+### Defining Lattès maps as quotients of torus maps makes their Julia set the whole sphere
+
+**Remember:** Chaos on the torus is plain multiplication, and the quotient map carries it to the sphere.
+
+*True by definition.* MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 30D05. arXiv math.DS, math.CV. Level 3: graduate.
+
+**Definition.** A Lattès map is a rational map f of the Riemann sphere, of degree at least 2, for which there are a complex torus T = ℂ/Λ, a non-constant holomorphic map Θ from T onto the sphere, and an affine map L(z) = az + b of T with f∘Θ = Θ∘L. So f is the map that the torus map L induces on a quotient of the torus.
+
+**Problem.** The Julia set of a Lattès map is the whole Riemann sphere. The Julia set is the closure of the repelling periodic points, and it is the set on which the iterates of f behave chaotically.
+
+**How the definition helps.** Since deg f = deg L = \|a\|<sup>2</sup> ≥ 2, the torus map L multiplies all lengths by \|a\| &gt; 1, and its periodic points are dense in T, because the points of period n form a coset of the finite subgroup (a<sup>n</sup> − 1)<sup>−1</sup>Λ/Λ, which gets finer as n grows (our own; the article gives only the definition). The map Θ sends them to a dense set of periodic points of f, and each of these is repelling, because its multiplier, the derivative of the return map at the point, is a power of a. The Julia set is closed and contains every repelling periodic point, so it is the whole sphere. The work moved to the existence of such f as explicit rational maps, for example through the duplication formula for the Weierstrass ℘-function, and to the recognition of a torus behind a given formula such as (z<sup>2</sup> + 1)<sup>2</sup>/(4z(z<sup>2</sup> − 1)) (our own).
+
+**Wikipedia:** [Lattès map](https://en.wikipedia.org/wiki/Latt%C3%A8s_map), [Complex dynamics](https://en.wikipedia.org/wiki/Complex_dynamics). It says: “In mathematics, a Lattès map is a rational map f = ΘLΘ<sup>−1</sup> from the complex sphere to itself such that Θ is a holomorphic map from a complex torus to the complex sphere and L is an affine map z → az + b from the complex torus to itself.”
+
+**Sources:**
+
+- [J. Milnor, On Lattès maps, in Dynamics on the Riemann Sphere, European Mathematical Society (2006), 9–43](https://doi.org/10.4171/011-1/1)
+
 ### Normalized escape rates scale
 
 **Remember:** One more iterate multiplies the escape rate by the degree.
@@ -1169,6 +1225,24 @@
 **Paper or page:** [Non-autonomous iteration of polynomials in the complex plane](https://arxiv.org/abs/2309.13447v3). It says: “In particular the function sequence \\\[ \\left(\\frac1{ \\deg p<sub>n</sub>\\cdot ...\\cdot \\deg p<sub>1</sub>}\\log ^+\\left\|p<sub>n</sub>\\circ ...\\circ p<sub>1</sub>\\right\|\\right)<sub>n=1</sub><sup>\\infty</sup> \\\]is uniformly convergent in $\\mathbb {C}$.”
 
 **Sources:** none listed.
+
+### Evaluating the Böttcher coordinate at the critical value shows that the Mandelbrot set is connected
+
+**Remember:** Ask where the critical value sits in its own dynamical plane.
+
+*True by definition.* MSC 37F46 (Bifurcations; parameter spaces in holomorphic dynamics; the Mandelbrot and Multibrot sets), 37F10. arXiv math.DS, math.CV. Level 3: graduate.
+
+**Definition.** For f<sub>c</sub>(z) = z<sup>2</sup> + c, the Böttcher coordinate Φ<sub>c</sub> is the holomorphic function near ∞ with Φ<sub>c</sub>(f<sub>c</sub>(z)) = Φ<sub>c</sub>(z)<sup>2</sup> and Φ<sub>c</sub>(z)/z → 1. It extends to every point that escapes to ∞ faster than the critical point 0, and the critical value c is such a point when c lies outside the Mandelbrot set M, the set of c for which the orbit of 0 stays bounded. For c outside M, Douady and Hubbard define Φ<sub>M</sub>(c) = Φ<sub>c</sub>(c), the Böttcher coordinate of the point c in its own dynamical plane.
+
+**Problem.** The map Φ<sub>M</sub> is a conformal isomorphism from the complement of the Mandelbrot set onto the complement of the closed unit disc. Hence the Mandelbrot set is connected.
+
+**How the definition helps.** The definition replaces a question about the parameter plane by the position of one point in a dynamical plane, where the Böttcher coordinate is already available. Then Φ<sub>M</sub> is holomorphic, \|Φ<sub>M</sub>(c)\| tends to 1 as c tends to M, and Φ<sub>M</sub>(c)/c tends to 1 at ∞, so Φ<sub>M</sub> is a proper map (preimages of compact sets are compact) of degree one (our own summary). The work moved to the proof that Φ<sub>c</sub>(c) depends holomorphically on c and that the escape rate of the point c is continuous in c.
+
+**Wikipedia:** [Mandelbrot set](https://en.wikipedia.org/wiki/Mandelbrot_set), [External ray](https://en.wikipedia.org/wiki/External_ray). It says: “Douady and Hubbard showed that the Mandelbrot set is connected. They constructed an explicit conformal isomorphism between the complement of the Mandelbrot set and the complement of the closed unit disk.”
+
+**Sources:**
+
+- [A. Douady, Julia sets and the Mandelbrot set, in H.-O. Peitgen, P. H. Richter, The Beauty of Fractals, Springer (1986), 161–174](https://doi.org/10.1007/978-3-642-61717-1_13)
 
 ### Shared randomness gives unique stationarity
 
@@ -1542,6 +1616,24 @@
 
 **Sources:** none listed.
 
+### Sofic approximations let one surjunctivity proof cover amenable and residually finite groups
+
+**Remember:** Finite almost-actions are enough to count patterns.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 37B15 (Dynamical aspects of cellular automata), 20E26, 20F65. arXiv math.GR, math.DS. Level 4: research.
+
+**Definition.** A group G is sofic if for every finite set F ⊂ G and every ε &gt; 0 there are a finite set V and a map σ from G to the permutations of V that is almost a free action on F: for g, h in F, σ(gh)v = σ(g)σ(h)v for all but at most ε\|V\| points v, and for g ≠ e in F, σ(g)v ≠ v for all but at most ε\|V\| points v. A cellular automaton over G is a continuous map from A<sup>G</sup> to itself, for a finite alphabet A, that commutes with the shift action of G, and G is surjunctive if every injective cellular automaton over G is surjective.
+
+**Problem.** Gromov's theorem: every sofic group is surjunctive. Amenable groups and residually finite groups are sofic, so both classes are surjunctive.
+
+**How the definition helps.** Følner sets with the translation action, and finite quotients acting on themselves, give such finite models, so both classes fall under the one definition (our own). If an injective automaton were not surjective, its image would miss some finite pattern. On a finite model V the automaton would still be almost injective on the colourings of V, yet its image would avoid that pattern near most points, which leaves too few colourings (our own). The work went into this counting estimate, which needs only the almost-action that the definition provides.
+
+**Wikipedia:** [Sofic group](https://en.wikipedia.org/wiki/Sofic_group), [Surjunctive group](https://en.wikipedia.org/wiki/Surjunctive_group). It says: “They were introduced by Gromov as a common generalization of amenable and residually finite groups.”
+
+**Sources:**
+
+- [M. Gromov, Endomorphisms of symbolic algebraic varieties, Journal of the European Mathematical Society 1 (1999), 109–197](https://doi.org/10.1007/pl00011162)
+
 ### Maximum distance ensures set convergence
 
 **Remember:** Every m updates replace the whole tuple, shrinking all distances by q.
@@ -1738,6 +1830,26 @@
 
 - [Sebastián Barbieri, Tom Meyerovitch, The Lanford-Ruelle theorem for actions of sofic groups, arXiv:2112.02334 (2022)](https://arxiv.org/abs/2112.02334v4)
 
+### Irreducible permutations exclude the interval exchanges that split in two
+
+**Remember:** No block of pieces may stay on the left.
+
+*Rules out counterexamples.* MSC 37E05 (Dynamical systems involving maps of the interval), 37A25, 32G15. arXiv math.DS. Level 4: research.
+
+**Definition.** An interval exchange transformation cuts the interval \[0, 1) into n pieces of lengths λ<sub>1</sub>, …, λ<sub>n</sub> and puts them back in a new order, given by a permutation π, moving each piece by a translation. The permutation is irreducible if for no k with 0 &lt; k &lt; n it maps the set {1, …, k} to itself.
+
+**Problem.** For every irreducible permutation and almost every choice of lengths, the interval exchange transformation is uniquely ergodic: Lebesgue measure is its only invariant probability measure (Masur, Veech).
+
+**How the definition helps.** If π maps {1, …, k} to itself, the first k pieces only change places among themselves, so their union is an invariant set of measure strictly between 0 and 1; the map is then not even ergodic, since ergodic means that every invariant set has measure 0 or 1 (our own). The irreducible permutations are exactly the ones that do not split in this way. The theorem itself stays hard: the proofs see the map as the first return map of a straight-line flow on a translation surface, and they use the finite Masur–Veech measure on the space of such surfaces (our own).
+
+**Wikipedia:** [Interval exchange transformation](https://en.wikipedia.org/wiki/Interval_exchange_transformation). It says: “If n&gt;2, and provided π satisfies certain non-degeneracy conditions (namely there is no integer 0 &lt; k &lt; n such that π({1,…,k}) = {1,…,k}), a deep theorem which was a conjecture of M.Keane and due independently to William A. Veech and to Howard Masur asserts that for almost all choices of λ in the unit simplex {(t<sub>1</sub>, …, t<sub>n</sub>) : ∑ t<sub>i</sub> = 1} the interval exchange transformation T<sub>π,λ</sub> is again uniquely ergodic.”
+
+**Sources:**
+
+- [M. Keane, Interval exchange transformations, Mathematische Zeitschrift 141 (1975), no. 1, 25–31](https://doi.org/10.1007/BF01236981)
+- [H. Masur, Interval exchange transformations and measured foliations, Annals of Mathematics 115 (1982), no. 1, 169–200](https://doi.org/10.2307/1971341)
+- [W. A. Veech, Gauss measures for transformations on the space of interval exchange maps, Annals of Mathematics 115 (1982), no. 2, 201–242](https://doi.org/10.2307/1971391)
+
 ### Forbidding cycles of whole disks makes filled-set components of box maps compact
 
 **Remember:** Forbid whole-disk cycles, so orbits keep entering compactly contained disks.
@@ -1755,6 +1867,44 @@
 **Sources:**
 
 - [Trevor Clark, Kostiantyn Drach, Oleg Kozlovski, Sebastian van Strien, The dynamics of complex box mappings, arXiv:2105.08654 (2022)](https://arxiv.org/abs/2105.08654v2)
+
+### Invariant Beltrami coefficients turn Sullivan's no-wandering-domain theorem into a dimension count
+
+**Remember:** A wandering domain has room for infinitely many deformations, but rational maps of one degree have finitely many parameters.
+
+*True by definition. Confidence: medium.* MSC 37F31 (Quasiconformal methods in holomorphic dynamics; quasiconformal dynamics), 37F10, 30C62. arXiv math.DS, math.CV. Level 4: research.
+
+**Definition.** Let f be a rational map of the Riemann sphere. An f-invariant Beltrami coefficient is a measurable function μ on the sphere with sup\|μ\| &lt; 1 and μ(f(z))·conj(f′(z))/f′(z) = μ(z) almost everywhere; it is a measurable field of small ellipses that f preserves. The quasiconformal deformation of f by μ is the map φ∘f∘φ<sup>−1</sup>, where φ is the homeomorphism of the sphere that solves the Beltrami equation ∂φ/∂z̄ = μ·∂φ/∂z.
+
+**Problem.** Let f be a rational map of degree at least 2, and let U be a connected component of its Fatou set, the open set on which the iterates of f form a normal family (every sequence of iterates has a locally uniformly convergent subsequence). Then the sequence U, f(U), f(f(U)), … is eventually periodic, so f has no wandering domain.
+
+**How the definition helps.** Each deformation φ∘f∘φ<sup>−1</sup> is holomorphic, so it is again a rational map of the same degree d, and such maps form a space of complex dimension 2d + 1 (our own summary of Sullivan's proof; the article gives only the statement). If U were wandering, its images would be pairwise disjoint, so a Beltrami coefficient chosen freely on one image of U could be spread along the whole orbit of U, forward and backward, to an f-invariant one (our own). This would put an infinite-dimensional family of deformations inside a finite-dimensional space. The work moved to the measurable Riemann mapping theorem, which solves the Beltrami equation with a solution that depends holomorphically on μ, and to the proof that enough of these deformations give different maps, which needs a study of the boundary of U (our own).
+
+**Wikipedia:** [No-wandering-domain theorem](https://en.wikipedia.org/wiki/No-wandering-domain_theorem), [Complex dynamics](https://en.wikipedia.org/wiki/Complex_dynamics). It says: “The theorem states that a rational map f : Ĉ → Ĉ with deg(f) ≥ 2 does not have a wandering domain, where Ĉ denotes the Riemann sphere.”
+
+**Sources:**
+
+- [D. Sullivan, Quasiconformal homeomorphisms and dynamics I. Solution of the Fatou–Julia problem on wandering domains, Annals of Mathematics 122 (1985), 401–418](https://doi.org/10.2307/1971308)
+
+### A conformal density on the limit set gives an eigenfunction with eigenvalue δ(2 − δ)
+
+**Remember:** Integrate a power of the Poisson kernel against the measure on the limit set.
+
+*True by definition. Confidence: medium.* MSC 37F32 (Fuchsian and Kleinian groups as dynamical systems), 58J50, 30F40. arXiv math.DS, math.GT. Level 4: research.
+
+**Definition.** Let Γ be a discrete group of isometries of hyperbolic 3-space ℍ<sup>3</sup> in the unit ball model; it also acts on the boundary sphere. A conformal density of dimension δ for Γ is a finite measure μ on the sphere with μ(γ(A)) = ∫<sub>A</sub> \|γ′\|<sup>δ</sup> dμ for all γ in Γ and all Borel sets A, where \|γ′\| is the factor by which γ stretches the round metric. The Patterson–Sullivan measure is such a μ carried by the limit set of Γ, the set where orbits accumulate, with δ the critical exponent: the infimum of the numbers s for which the sum over γ of e<sup>−s·d(x, γx)</sup> converges.
+
+**Problem.** Let Γ be a finitely generated quasi-Fuchsian group, a discrete group of Möbius maps whose limit set is a Jordan curve, and let d &lt; 2 be the Hausdorff dimension of that curve. Then d(2 − d) is the lowest eigenvalue of the Laplacian on the hyperbolic 3-manifold ℍ<sup>3</sup>/Γ.
+
+**How the definition helps.** For each boundary point ξ, the power P(x, ξ)<sup>δ</sup> of the Poisson kernel P(x, ξ) = (1 − \|x\|<sup>2</sup>)/\|x − ξ\|<sup>2</sup> is an eigenfunction of the hyperbolic Laplacian with eigenvalue δ(2 − δ), and the rule for μ is exactly what makes φ(x) = ∫ P(x, ξ)<sup>δ</sup> dμ(ξ) invariant under Γ (our own; the article states only the result). So φ is a positive eigenfunction on ℍ<sup>3</sup>/Γ with no further calculation, and a positive eigenfunction has eigenvalue at most the bottom of the spectrum, so δ(2 − δ) is at most the lowest eigenvalue (our own). The work moved to Patterson's construction of μ from the series above, to Sullivan's theorem that δ equals the Hausdorff dimension of the limit set for these groups, and to the reverse inequality, which holds because φ is square-integrable on the quotient when δ &gt; 1 (our own).
+
+**Wikipedia:** [Quasicircle](https://en.wikipedia.org/wiki/Quasicircle). It says: “For a quasi-Fuchsian group Bowen (1979) and Sullivan (1982) showed that the Hausdorff dimension d of the limit set is always greater than 1. When d &lt; 2, the quantity λ = d(2 − d) ∈ (0,1) is the lowest eigenvalue of the Laplacian of the corresponding hyperbolic 3-manifold.”
+
+**Sources:**
+
+- [S. J. Patterson, The limit set of a Fuchsian group, Acta Mathematica 136 (1976), 241–273](https://doi.org/10.1007/BF02392046)
+- [D. Sullivan, The density at infinity of a discrete group of hyperbolic motions, Publications Mathématiques de l'IHÉS 50 (1979), 171–202](https://doi.org/10.1007/BF02684773)
+- [D. Sullivan, Related aspects of positivity in Riemannian geometry, Journal of Differential Geometry 25 (1987), 327–351](https://doi.org/10.4310/jdg/1214440979)
 
 ### Wedge powers give stochastic volume conservation
 

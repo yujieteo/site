@@ -3329,6 +3329,24 @@ $$x + y = z$”
 - [W. T. Tutte, A Census of Planar Triangulations, Canadian Journal of Mathematics 14 (1962)](https://doi.org/10.4153/CJM-1962-002-9)
 - [W. T. Tutte, A Census of Planar Maps, Canadian Journal of Mathematics (1963)](https://doi.org/10.4153/CJM-1963-029-x)
 
+### The unique median definition makes retracts of median graphs median
+
+**Remember:** A retraction cannot lengthen paths, so it carries the median to a median.
+
+*True by definition.* MSC 05C12 (Distance in graphs), 05C60. arXiv math.CO. Level 3: graduate.
+
+**Definition.** A median graph is a connected graph in which every three vertices a, b, c have exactly one median m(a,b,c): a vertex that lies on a shortest path between each two of them. A retraction of a graph G is a graph homomorphism φ from G to itself with φ(v) = v for every vertex v of the image, and the image φ(G) is called a retract of G.
+
+**Problem.** Every retract of a median graph is a median graph. In particular, every retract of a hypercube graph is a median graph.
+
+**How the definition helps.** A retraction φ does not increase distances and fixes the retract, so distances in the retract equal those in G, and φ maps the median m(a,b,c) of three vertices of the retract to a vertex that again lies on a shortest path between each two of them. Because medians in G are unique, φ(m(a,b,c)) = m(a,b,c), so the median lies in the retract and is the only median there. The deep statement is the converse, Bandelt's theorem that every median graph is a retract of a hypercube.
+
+**Wikipedia:** [Median graph](https://en.wikipedia.org/wiki/Median_graph). It says: “Therefore, φ(G) contains medians of all triples of its vertices, and must also be a median graph.”
+
+**Sources:**
+
+- [H.-J. Bandelt, Retracts of hypercubes, Journal of Graph Theory 8 (1984), 501–510](https://doi.org/10.1002/jgt.3190080407)
+
 ### Requiring perfection in every induced subgraph keeps complements perfect
 
 **Remember:** Perfect in every induced part, so complements stay perfect too.

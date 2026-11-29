@@ -1696,6 +1696,25 @@
 
 - [Søren Poulsen, A Gentle Introduction to CAT(0) Spaces, arXiv:2406.09883v1 (2024)](https://arxiv.org/abs/2406.09883v1)
 
+### Defining the boundary by horofunctions makes it compact, basepoint-free and isometry-invariant
+
+**Remember:** Distance functions normalized at a point lie in a compact space, and a new base point only subtracts a constant.
+
+*True by definition. Confidence: medium.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67, 51F30. arXiv math.MG, math.GR. Level 3: graduate.
+
+**Definition.** Let X be a proper geodesic metric space with base point x<sub>0</sub>, and send each point x to the function f<sub>x</sub>(y) = d(y,x) − d(x<sub>0</sub>,x). The horofunction compactification X̄ is the closure of these functions in the space of continuous functions on X, with uniform convergence on compact sets, and the horofunction boundary is ∂X = X̄ ∖ X.
+
+**Problem.** For a proper geodesic metric space X, the space X̄ is compact and metrizable and contains X as an open dense subset. Up to a natural homeomorphism it does not depend on the base point, and every isometry of X extends to a homeomorphism of X̄; for a proper CAT(0) space, ∂X is the visual boundary, whose points are classes of geodesic rays.
+
+**How the definition helps.** The functions f<sub>x</sub> are 1-Lipschitz and vanish at x<sub>0</sub>, so the Arzelà–Ascoli theorem gives compactness, and a new base point x<sub>1</sub> only replaces each function g by g − g(x<sub>1</sub>). An isometry φ acts by g ↦ g∘φ<sup>-1</sup> − g(φ<sup>-1</sup>x<sub>0</sub>), which is continuous for this topology (our own). With the definition by classes of geodesic rays, each of these facts needs its own proof (our own). The work went into showing that X is open in X̄ and, for a CAT(0) space, that each boundary function is the Busemann function of exactly one geodesic ray from x<sub>0</sub>.
+
+**Wikipedia:** [Busemann function](https://en.wikipedia.org/wiki/Busemann_function). It says: “moreover compactifications arising from different choices of basepoint are naturally homeomorphic”
+
+**Sources:**
+
+- [P. Eberlein and B. O'Neill, Visibility manifolds, Pacific Journal of Mathematics 46 (1973), 45–109](https://doi.org/10.2140/pjm.1973.46.45)
+- [M. R. Bridson and A. Haefliger, Metric Spaces of Non-Positive Curvature, Grundlehren der mathematischen Wissenschaften 319, Springer, 1999](https://doi.org/10.1007/978-3-662-12494-9)
+
 ### Fundamental-cycle norms make simplicial volume bound absolute degree times target volume
 
 **Remember:** Pushing a cycle forward never increases the sum of its absolute coefficients.
@@ -1783,6 +1802,43 @@
 **Wikipedia:** [Metric derivative](https://en.wikipedia.org/wiki/Metric_derivative). It says: “It generalizes the notion of "speed" or "absolute velocity" to spaces which have a notion of distance”
 
 **Sources:** none listed.
+
+### Nonpositive curvature makes fundamental groups torsion-free through the universal cover
+
+**Remember:** A torsion element would generate a finite group that acts freely on a CAT(0) space, and that cannot happen.
+
+*True by definition.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67, 55P20. arXiv math.MG, math.GR. Level 3: graduate.
+
+**Definition.** A metric space is nonpositively curved, or locally CAT(0), if each point has a neighbourhood in which any two points are joined by a geodesic and the CAT(0) midpoint inequality holds: d(z,m)<sup>2</sup> ≤ ½d(z,x)<sup>2</sup> + ½d(z,y)<sup>2</sup> − ¼d(x,y)<sup>2</sup>, where m is the midpoint of a geodesic from x to y.
+
+**Problem.** A complete, connected, nonpositively curved metric space has a contractible universal cover, and its fundamental group is torsion-free.
+
+**How the definition helps.** By the metric Cartan–Hadamard theorem the universal cover is a complete CAT(0) space, so it is contractible, and the fundamental group acts on it freely by isometries. An element of finite order generates a finite group of isometries, which fixes a point by the Bruhat–Tits fixed point theorem, so freeness makes the element trivial (our own). The work went into the Cartan–Hadamard theorem, which turns the local condition into the global CAT(0) inequality.
+
+**Wikipedia:** [Cartan–Hadamard theorem](https://en.wikipedia.org/wiki/Cartan%E2%80%93Hadamard_theorem), [Aspherical space](https://en.wikipedia.org/wiki/Aspherical_space). It says: “the universal cover of a connected non-positively curved complete metric space X is a Hadamard space”
+
+**Sources:**
+
+- [M. R. Bridson and A. Haefliger, Metric Spaces of Non-Positive Curvature, Grundlehren der mathematischen Wissenschaften 319, Springer, 1999](https://doi.org/10.1007/978-3-662-12494-9)
+
+### The circumcentre of an orbit gives the Bruhat–Tits fixed point theorem
+
+**Remember:** An isometry that permutes a bounded set must fix its only centre.
+
+*True by definition.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67. arXiv math.MG, math.GR. Level 3: graduate.
+
+**Definition.** The circumcentre of a bounded set S in a metric space is a point c that makes the radius sup{d(c,s) : s ∈ S} as small as possible. A complete CAT(0) space is a complete geodesic space whose triangles are no fatter than flat triangles with the same side lengths.
+
+**Problem.** If a group acts by isometries on a nonempty complete CAT(0) space and one orbit is bounded, then the group fixes a point. In particular, every finite group of isometries has a fixed point, and so does every compact group that acts continuously.
+
+**How the definition helps.** The circumcentre is defined by distances alone, so an isometry that maps a bounded set onto itself maps each circumcentre of the set to a circumcentre of the set. In a complete CAT(0) space every nonempty bounded set has exactly one circumcentre, so every element of the group fixes the circumcentre of the bounded orbit (our own wording). The work went into the uniqueness of circumcentres, which comes from the CAT(0) midpoint inequality and completeness.
+
+**Wikipedia:** [Hadamard space](https://en.wikipedia.org/wiki/Hadamard_space). It says: “If Γ is the group of isometries of a Hadamard space leaving invariant B, then Γ fixes the circumcenter of B”
+
+**Sources:**
+
+- [F. Bruhat and J. Tits, Groupes réductifs sur un corps local: I. Données radicielles valuées, Publications Mathématiques de l'IHÉS 41 (1972), 5–251](https://doi.org/10.1007/BF02715544)
+- [M. R. Bridson and A. Haefliger, Metric Spaces of Non-Positive Curvature, Grundlehren der mathematischen Wissenschaften 319, Springer, 1999](https://doi.org/10.1007/978-3-662-12494-9)
 
 ### The Gromov product definition of hyperbolicity makes equivalence at infinity transitive
 
@@ -7271,6 +7327,26 @@
 
 - [A. Alekseev, A. Malkin, E. Meinrenken, Lie group valued moment maps, J. Differential Geom. 48 (1998) 445–495](https://doi.org/10.4310/jdg/1214460860)
 - [W. M. Goldman, The symplectic nature of fundamental groups of surfaces, Adv. Math. 54 (1984) 200–225](https://doi.org/10.1016/0001-8708(84)90040-9)
+
+### Goldman's cup-product form makes the twist flow the Hamiltonian flow of geodesic length
+
+**Remember:** The length of a curve generates the twist along that curve.
+
+*True by definition. Confidence: medium.* MSC 53D30 (Symplectic structures of moduli spaces), 30F60, 57K20. arXiv math.SG, math.GT. Level 4: research.
+
+**Definition.** View the Teichmüller space of a closed surface S of genus g ≥ 2 as a space of representations ρ of the fundamental group of S in PSL<sub>2</sub>(ℝ), up to conjugation. Its tangent space at ρ is the first cohomology group of S with coefficients in the Lie algebra of PSL<sub>2</sub>(ℝ), twisted by ρ. Goldman's symplectic form pairs two such classes by the cup product, followed by the Killing form on the Lie algebra and by evaluation on the fundamental class of S.
+
+**Problem.** Let ℓ\_α be the function on Teichmüller space that gives the length of the closed geodesic in the class of a simple closed curve α. Its Hamiltonian flow, the flow of the vector field X with ω(X, ·) = dℓ\_α, is up to a constant factor the Fenchel–Nielsen twist flow along α, which cuts the surface along that geodesic and glues it back after a slide of length t (Wolpert). So the length functions of two disjoint curves Poisson-commute: each is constant along the flow of the other.
+
+**How the definition helps.** With the cup-product form, the derivative of a function of ρ(α) is represented by a class that is carried by the curve α itself, so its Hamiltonian flow changes ρ only across α, by the one-parameter group through ρ(α); this is the twist (our own summary of Goldman's argument). The work went into Goldman's proof that his form is closed and that on Teichmüller space it equals the Weil–Petersson Kähler form up to a constant factor. Wolpert's first proof worked with the Weil–Petersson form directly and used the analytic theory of deformations of Riemann surfaces.
+
+**Wikipedia:** [William Goldman (mathematician)](https://en.wikipedia.org/wiki/William_Goldman_%28mathematician%29), [Weil–Petersson metric](https://en.wikipedia.org/wiki/Weil%E2%80%93Petersson_metric). It says: “Traces of representations of the corresponding curves on the surfaces generate a Poisson algebra, whose Lie bracket has a topological description in terms of the intersections of curves. Furthermore, the Hamiltonian vector fields of these trace functions define flows generalizing the Fenchel–Nielsen flows on Teichmüller space.”
+
+**Sources:**
+
+- [Scott Wolpert, The Fenchel–Nielsen deformation, Annals of Mathematics 115 (1982) 501–528](https://doi.org/10.2307/2007011)
+- [William M. Goldman, The symplectic nature of fundamental groups of surfaces, Advances in Mathematics 54 (1984) 200–225](https://doi.org/10.1016/0001-8708(84)90040-9)
+- [William M. Goldman, Invariant functions on Lie groups and Hamiltonian flows of surface group representations, Inventiones Mathematicae 85 (1986) 263–302](https://doi.org/10.1007/BF01389091)
 
 ### Goldman's loop bracket computes Poisson brackets of trace functions by intersections
 

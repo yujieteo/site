@@ -2575,6 +2575,22 @@ $$”
 
 **Sources:** none listed.
 
+### Double covers of the sphere count the moduli of hyperelliptic curves as 2g − 1
+
+**Remember:** A double cover is its set of branch points.
+
+*True by definition.* MSC 14H10 (Families, moduli of curves (algebraic)), 14H45. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A hyperelliptic curve of genus g ≥ 2 is a compact Riemann surface with a holomorphic map of degree two to the Riemann sphere. The other definition asks that the canonical map, which the holomorphic 1-forms define, is not an embedding.
+
+**Problem.** The hyperelliptic curves of genus g form a set of dimension 2g − 1 in the moduli space of curves of genus g, which has dimension 3g − 3. So for g ≥ 3 a general curve is not hyperelliptic.
+
+**How the definition helps.** A double cover of the sphere is determined by its branch points, and the Riemann–Hurwitz formula gives exactly 2g + 2 of them for genus g. The Möbius maps of the sphere, a group of dimension three, move the branch points without changing the curve, which leaves (2g + 2) − 3 parameters. With the canonical-map definition this count is not visible (our own). The work goes into the theorem that for g ≥ 2 the degree-two map of a hyperelliptic curve is unique up to Möbius maps of the sphere, so that different branch sets up to Möbius maps give different curves (our own).
+
+**Wikipedia:** [Hyperelliptic curve](https://en.wikipedia.org/wiki/Hyperelliptic_curve). It says: “Counting constants, with n = 2g + 2, the collection of n points subject to the action of the automorphisms of the projective line has (2g + 2) − 3 degrees of freedom, which is less than 3g − 3, the number of moduli of a curve of genus g, unless g is 2.”
+
+**Sources:** none listed.
+
 ### Stability removes blowup models
 
 **Remember:** Every rational component must meet the rest at least three times.
@@ -2627,6 +2643,24 @@ $$”
 **Sources:**
 
 - [Robin Hartshorne, Generalized divisors on Gorenstein curves and a theorem of Noether, Journal of Mathematics of Kyoto University 26 (1986) 375–386](https://doi.org/10.1215/kjm/1250520873)
+
+### Keeping the principal polarization lets the Jacobian determine the curve
+
+**Remember:** The torus alone forgets; the pairing of loops remembers.
+
+*Rules out counterexamples.* MSC 14H40 (Jacobians, Prym varieties), 32G20. arXiv math.AG. Level 3: graduate.
+
+**Definition.** The Jacobian of a compact Riemann surface C of genus g is a complex torus of dimension g: the dual of the space of holomorphic 1-forms on C, divided by the lattice of the functionals that integrate a form along a closed loop. The intersection number of loops gives this lattice an integer symplectic form, the principal polarization, and the Jacobian is defined as the torus together with this form.
+
+**Problem.** Two compact Riemann surfaces are isomorphic exactly when their Jacobians are isomorphic as tori with principal polarization (Torelli's theorem). Without the polarization the statement fails: some non-isomorphic curves of genus two have Jacobians that are isomorphic as complex tori, for example products E × E of an elliptic curve E with complex multiplication carrying two principal polarizations (our own).
+
+**How the definition helps.** The polarization picks out a hypersurface in the torus, the theta divisor, up to translation, and the curve can be rebuilt from the geometry of this hypersurface (our own). A complex torus can carry several principal polarizations that no automorphism of the torus exchanges, and these can come from different curves (our own). The work goes into the rebuilding step, for which Andreotti used the tangent hyperplanes of the theta divisor.
+
+**Wikipedia:** [Torelli theorem](https://en.wikipedia.org/wiki/Torelli_theorem), [Jacobian variety](https://en.wikipedia.org/wiki/Jacobian_variety). It says: “In mathematics, the Torelli theorem, named after Ruggiero Torelli, is a classical result of algebraic geometry over the complex number field, stating that a non-singular projective algebraic curve (compact Riemann surface) C is determined by its Jacobian variety J(C), when the latter is given in the form of a principally polarized abelian variety.”
+
+**Sources:**
+
+- [A. Andreotti, On a theorem of Torelli, American Journal of Mathematics 80 (1958), no. 4, 801–828](https://doi.org/10.2307/2372835)
 
 ### Reading theta parity as an Arf invariant counts the even theta characteristics
 
@@ -3368,6 +3402,24 @@ $$”
 
 - [Jacob Lurie, Derived Algebraic Geometry V: Structured Spaces (2009), arXiv:0905.0459](https://arxiv.org/abs/0905.0459)
 
+### Geometric stacks are recovered from their tensor categories of quasi-coherent sheaves
+
+**Remember:** A point of X is a tensor functor out of QC(X).
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14A20 (Generalizations (algebraic spaces, stacks)), 18M05, 14D23. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A geometric stack is an algebraic stack that is quasi-compact and has affine diagonal. A tensor functor from QC(X), the category of quasi-coherent sheaves on X, to the A-modules is a symmetric monoidal functor that preserves colimits. It is tame when it sends flat objects to flat objects and preserves short exact sequences that end in a flat object.
+
+**Problem.** For a geometric stack X and a commutative ring A, the groupoid X(A) of maps Spec A → X is equivalent to the groupoid of tame tensor functors from QC(X) to the A-modules. So X is determined by the tensor category QC(X).
+
+**How the definition helps.** With these definitions, pullback along any point Spec A → X is a tame tensor functor, because pullback preserves colimits and tensor products, keeps flat objects flat and keeps exact the short exact sequences that end in a flat object (our own). So the theorem can be stated as a precise converse. The converse is the real work, Lurie’s Theorem 5.11, and it is there that quasi-compactness and the affine diagonal are used: they give X enough quasi-coherent sheaves.
+
+**nLab:** [Tannaka duality for geometric stacks](https://ncatlab.org/nlab/show/Tannaka+duality+for+geometric+stacks). It says: “X(Spec A) ≃ Hom\_⊗(QC(X), QC(Spec A))”
+
+**Sources:**
+
+- [Jacob Lurie, Tannaka duality for geometric stacks, arXiv:math/0412266 (2004)](https://arxiv.org/abs/math/0412266)
+
 ### Gluing a formal model to its generic fibre works for algebraic spaces
 
 **Remember:** Glue the rigid generic fibre to an open part of the algebraic generic piece.
@@ -3598,6 +3650,78 @@ $$”
 
 - [Damien Calaque, Shifted cotangent stacks are shifted symplectic, Ann. Fac. Sci. Toulouse Math. 28 (2019) 67–90](https://doi.org/10.5802/afst.1593)
 
+### Blow-ups defined by virtual Cartier divisors commute with every base change
+
+**Remember:** A point of the blow-up is a divisor lying over the centre, and divisors pull back.
+
+*True by definition. Confidence: low.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14E05. arXiv math.AG. Level 4: research.
+
+**Definition.** Let Z → X be a quasi-smooth closed immersion of derived schemes: locally, Z is the derived zero locus of finitely many functions on X. A virtual Cartier divisor over Z on an X-scheme S is a closed derived subscheme D of S that is locally the derived zero locus of one function, with a map D → Z over X that is surjective on conormal sheaves and for which D and S ×<sub>X</sub> Z have the same underlying classical scheme. The derived blow-up Bl<sub>Z</sub> X is the functor that sends S to the space of these divisors.
+
+**Problem.** The derived blow-up Bl<sub>Z</sub> X is a derived scheme, and it commutes with every base change X′ → X when Z is replaced by the derived fibre product Z ×<sub>X</sub> X′. For a regular closed immersion of ordinary schemes it is the usual blow-up.
+
+**How the definition helps.** A functor defined by data that pull back commutes with base change for free (our own summary of Khan and Rydh). The usual blow-up commutes with flat base change but not with base change in general: base change along Z → X itself gives the empty blow-up of Z along Z, while the derived blow-up gives the exceptional divisor, the projectivized normal bundle of Z (our own example). The work moves into showing that the functor is a derived scheme, and into the comparison with the usual blow-up.
+
+**nLab:** [derived blow-up](https://ncatlab.org/nlab/show/derived+blow-up). It says: “The notion of derived blow up is the generalization to derived algebraic geometry and generally to derived geometry of the notion of blow-up in ordinary algebraic geometry.”
+
+**Sources:**
+
+- [Adeel A. Khan and David Rydh, Virtual Cartier divisors and blow-ups, arXiv:1802.05702 (2018)](https://arxiv.org/abs/1802.05702)
+
+### Cohesive, nilcomplete and integrable functors let Artin’s criterion be stated for E∞-rings
+
+**Remember:** A functor that behaves like a stack on thickenings, towers and completions is a stack.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14D23, 14D15. arXiv math.AG. Level 4: research.
+
+**Definition.** Let X be a functor from connective E∞-rings (commutative ring spectra with no negative homotopy groups) to spaces. It is infinitesimally cohesive when it preserves pullbacks of ring maps that are surjective on π₀ with nilpotent kernel, and nilcomplete when X(A) is the limit of the spaces X(τ<sub>≤n</sub>A). It is integrable when its value on a complete local Noetherian ring is determined by the formal spectrum of that ring.
+
+**Problem.** Let R be a Noetherian E∞-ring whose π₀R is a Grothendieck ring. A functor X from connective R-algebras to spaces is represented by a spectral Deligne–Mumford n-stack locally almost of finite presentation over R exactly when it meets five conditions: it is an étale sheaf; its values on ordinary rings are n-truncated; it is nilcomplete, integrable and infinitesimally cohesive; it has a connective cotangent complex; and it is locally almost of finite presentation over R.
+
+**How the definition helps.** Each condition names, in the language of E∞-rings, a property that every such stack has, so the list can be stated and is necessary (our own). That the list is sufficient is Lurie’s theorem, and that is the real work. Unlike Artin’s classical criterion, no obstruction theory is supplied by hand: its role is played by the cotangent complex, whose existence is one of the conditions and which can be defined because X is a functor on derived rings (our own).
+
+**nLab:** [Artin-Lurie representability theorem](https://ncatlab.org/nlab/show/Artin-Lurie+representability+theorem), [cohesive (∞,1)-presheaf on E-∞ rings](https://ncatlab.org/nlab/show/cohesive+%28%E2%88%9E%2C1%29-presheaf+on+E-%E2%88%9E+rings). It says: “𝓕 is nilcomplete, integrable, and an infinitesimally cohesive (∞,1)-presheaf on E-∞ rings.”
+
+**Sources:**
+
+- [Jacob Lurie, Derived Algebraic Geometry XIV: Representability Theorems (2012 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XIV.pdf)
+
+### Defining complete modules by orthogonality makes completion a left adjoint
+
+**Remember:** Complete means: only the zero map comes in from a local module.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 13B35, 55P60. arXiv math.AG, math.AC. Level 4: research.
+
+**Definition.** Let A be an E∞-ring (a commutative ring spectrum) and I a finitely generated ideal of π₀A. An A-module is I-torsion when each element of its homotopy groups is killed by a power of each element of I, and I-local when it receives only the zero map from every I-torsion module. An A-module N is I-complete when the mapping space Hom<sub>A</sub>(L, N) is contractible for every I-local module L.
+
+**Problem.** The I-complete modules are closed under all limits in the ∞-category of A-modules. Their inclusion has a left adjoint, the I-completion M ↦ M<sup>∧<sub>I</sub></sup>, which preserves exact (cofibre) sequences.
+
+**How the definition helps.** A class of modules cut out by conditions Hom<sub>A</sub>(L, −) ≃ ∗ is closed under limits for free. Because I is generated by finitely many elements x<sub>1</sub>, …, x<sub>k</sub>, a module N is I-complete exactly when Hom<sub>A</sub>(A\[x<sub>i</sub>⁻¹\], N) ≃ ∗ for each i, so the class is cut out by a small set of conditions, and the adjoint functor theorem gives the left adjoint; it preserves cofibre sequences because the class is closed under shifts and fibres (our own). By contrast, the classical completion M ↦ lim M/IⁿM is not exact on all modules. The work moves into Lurie’s comparison theorem: for a finitely generated module over a Noetherian ring, this completion is the classical one.
+
+**nLab:** [completion of a module](https://ncatlab.org/nlab/show/completion+of+a+module). It says: “An ∞-module N over A is 𝔞-complete if for all 𝔞-local ∞-modules L then Hom<sub>A</sub>(L,N) ≃ ∗.”
+
+**Sources:**
+
+- [Jacob Lurie, Derived Algebraic Geometry XII: Proper Morphisms, Completions, and the Grothendieck Existence Theorem (2011 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XII.pdf)
+
+### Defining quasi-coherent sheaves as a limit of module categories makes pullback automatic
+
+**Remember:** A sheaf on X is a compatible family of modules, one for each affine over X.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14F08, 18F20. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** For a derived stack X, written as a colimit of affine derived schemes Spec A that map to it, the ∞-category QC(X) of quasi-coherent sheaves is the limit of the ∞-categories Mod<sub>A</sub> of A-modules. So a quasi-coherent sheaf is a module M<sub>A</sub> for each map Spec A → X, with compatible equivalences M<sub>A</sub> ⊗<sub>A</sub> B ≃ M<sub>B</sub>. The older definition uses sheaves of modules on a site that are locally presented by free modules.
+
+**Problem.** Every map f: X → Y of derived stacks has a pullback functor f<sup>\*</sup>: QC(Y) → QC(X) that preserves colimits and tensor products, and (g∘f)<sup>\*</sup> ≃ f<sup>\*g^\*</sup>. The ∞-category QC(X) is stable and has all colimits.
+
+**How the definition helps.** A map f turns each affine over X into an affine over Y, so f<sup>\*</sup> only restricts the family of modules; and a limit of stable ∞-categories with colimits, along functors that preserve colimits, is again one (our own). The work moves into two places. One is descent for modules, which shows that for a scheme this limit is the usual derived category of quasi-coherent sheaves. The other is the pushforward f\_\*, which exists as an adjoint but behaves well only under conditions on f.
+
+**nLab:** [geometric infinity-function theory](https://ncatlab.org/nlab/show/geometric+infinity-function+theory), [perfect infinity-stack](https://ncatlab.org/nlab/show/perfect+infinity-stack). It says: “where QC(U) for an affine stack U = Spec A is simply defined as Mod<sub>A</sub>.”
+
+**Sources:**
+
+- [David Ben-Zvi, John Francis and David Nadler, Integral transforms and Drinfeld centers in derived algebraic geometry, Journal of the American Mathematical Society 23 (2010) 909–966](https://doi.org/10.1090/S0894-0347-10-00669-7)
+
 ### Derived Azumaya algebras realize the whole bigger Brauer group
 
 **Remember:** A derived Azumaya algebra has a module category invertible under tensor product.
@@ -3617,6 +3741,43 @@ $$”
 - [Benjamin Antieau, David Gepner, Brauer groups and étale cohomology in derived algebraic geometry, Geom. Topol. 18 (2014) 1149–1244, arXiv:1210.0290](https://arxiv.org/abs/1210.0290)
 - [Bertrand Toën, Derived Azumaya algebras and generators for twisted derived categories, Invent. Math. 189 (2012) 581–652, arXiv:1002.2599](https://arxiv.org/abs/1002.2599)
 
+### Derived completion lets Beauville–Laszlo gluing work for every module
+
+**Remember:** A module is its part away from f, glued to its completion along f.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 13B35, 14D15. arXiv math.AG, math.AC. Level 4: research.
+
+**Definition.** For a commutative ring A and an element f, the derived f-completion of a complex M of A-modules is the limit, formed in the derived category, of the cones of the maps fⁿ: M → M. Write Â for the derived completion of A; it is a derived ring, which can have homology in positive degrees. The classical completion is the limit of the quotient modules M/fⁿM.
+
+**Problem.** For every commutative ring A and every element f, the derived ∞-category of A is equivalent to the ∞-category of triples: a complex over A\[1/f\], a complex over the derived completion Â, and an isomorphism between them over Â\[1/f\]. The classical Beauville–Laszlo theorem needs f to be a non-zero-divisor and covers only modules with no f-torsion.
+
+**How the definition helps.** The derived completion has the property that A → Â becomes an isomorphism after the derived quotient by f. So for every complex M, the maps M → M\[1/f\] and M ⊗<sub>A</sub> Â → (M ⊗<sub>A</sub> Â)\[1/f\] have the same fibre, the derived f-power torsion of M, and M is the pullback of M\[1/f\] and M ⊗<sub>A</sub> Â over (M ⊗<sub>A</sub> Â)\[1/f\] (our own). The same fibre computation shows that every triple glues to a complex over A, so no torsion condition is needed (our own). Bhatt proves the equivalence; the remaining work is to see that Â is the classical completion when the f-power torsion of A is bounded, for example when f is a non-zero-divisor.
+
+**Wikipedia:** [Beauville–Laszlo theorem](https://en.wikipedia.org/wiki/Beauville%E2%80%93Laszlo_theorem). It says: “The technical condition that G has no f-torsion is referred to by the authors as "f-regularity".”
+
+**Sources:**
+
+- [Bhargav Bhatt, Algebraization and Tannaka duality, Cambridge Journal of Mathematics 4 (2016) 403–461](https://doi.org/10.4310/CJM.2016.v4.n4.a1)
+- [Jacob Lurie, Spectral Algebraic Geometry (2018 preprint)](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf)
+
+### Derived fibre products make base change hold without flatness
+
+**Remember:** Keep the higher Tor groups in the fibre product, and base change always holds.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14F08. arXiv math.AG. Level 4: research.
+
+**Definition.** The derived fibre product of affine schemes Spec A and Spec B′ over Spec B is the spectrum of the derived tensor product A ⊗<sup>L<sub>B</sub></sup> B′, a ring up to homotopy whose homotopy groups are the groups Tor<sub>i</sub><sup>B</sup>(A, B′). Derived schemes are glued from such spectra. The ordinary fibre product keeps only Tor₀.
+
+**Problem.** Let f: X → S and g: S′ → S be maps of quasi-compact, quasi-separated derived schemes, and let f′: X′ → S′ and g′: X′ → X be the projections from the derived fibre product. Then g<sup>\*f\_\*</sup> ≅ f′\_\*g′<sup>\*</sup> on quasi-coherent sheaves, with derived pullback and pushforward and with no flatness assumption.
+
+**How the definition helps.** For affine schemes both sides send an A-module M to M ⊗<sub>B</sub> B′, because M ⊗<sub>A</sub> (A ⊗<sub>B</sub> B′) ≅ M ⊗<sub>B</sub> B′ by associativity of the derived tensor product. The work moves into reducing to this case with finite affine covers, which is where quasi-compact and quasi-separated are used. With the ordinary fibre product the formula fails unless the higher Tor groups vanish, as they do when g is flat.
+
+**Wikipedia:** [Base change theorems](https://en.wikipedia.org/wiki/Base_change_theorems). It says: “Derived algebraic geometry provides a means to drop the flatness assumption, provided that the pullback X' is replaced by the homotopy pullback.”
+
+**Sources:**
+
+- [David Ben-Zvi, John Francis and David Nadler, Integral transforms and Drinfeld centers in derived algebraic geometry, Journal of the American Mathematical Society 23 (2010) 909–966](https://doi.org/10.1090/S0894-0347-10-00669-7)
+
 ### Derived intersections give the right intersection count without transversality
 
 **Remember:** Intersect with Tor, not with the tensor product, and the count comes out right.
@@ -3634,6 +3795,42 @@ $$”
 **Sources:**
 
 - [Jacob Lurie, Derived Algebraic Geometry V: Structured Spaces, arXiv:0905.0459](https://arxiv.org/abs/0905.0459)
+
+### Flatness defined on homotopy groups makes base change of E∞-modules computable
+
+**Remember:** Flat means the higher homotopy groups are the ones of A, base-changed from π₀.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 55P43. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let A be an E∞-ring, that is, a ring spectrum that is commutative up to all higher homotopies. An A-module M is flat when π₀M is a flat module over the ordinary ring π₀A and each natural map πₙA ⊗<sub>π₀A</sub> π₀M → πₙM is an isomorphism. The classical test, that tensoring with M is exact, says nothing here, because every functor N ↦ N ⊗<sub>A</sub> M preserves cofibre sequences.
+
+**Problem.** If M is a flat A-module, then πₙ(N ⊗<sub>A</sub> M) ≅ πₙN ⊗<sub>π₀A</sub> π₀M for every A-module N and every n.
+
+**How the definition helps.** The definition says that π\_\*M ≅ π\_\*A ⊗<sub>π₀A</sub> π₀M, which is a flat module over the graded ring π\_\*A. So the Tor spectral sequence, which starts from the Tor groups over π\_\*A of π\_\*N and π\_\*M and converges to π\_\*(N ⊗<sub>A</sub> M), has only its bottom row, and that row is the formula (our own). The work moves into building the Tor spectral sequence and proving that it converges.
+
+**nLab:** [flat morphism in derived geometry](https://ncatlab.org/nlab/show/flat+morphism+in+derived+geometry). It says: “For each n, the induced map πₙA ⊗<sub>π₀A</sub> π₀M → πₙM is an isomorphism.”
+
+**Sources:**
+
+- [Jacob Lurie, Higher Algebra (2017 preprint)](https://www.math.ias.edu/~lurie/papers/HA.pdf)
+
+### Flatness on homotopy groups reduces descent for E∞-rings to the classical Amitsur complex
+
+**Remember:** Flatness turns the cobar complex of ring spectra into Amitsur’s complex, one homotopy group at a time.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 55P43, 13B40. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** A map A → B of E∞-rings (commutative ring spectra) is faithfully flat when π₀A → π₀B is faithfully flat and each map πₙA ⊗<sub>π₀A</sub> π₀B → πₙB is an isomorphism. Its Amitsur complex is the cosimplicial E∞-ring B, B ⊗<sub>A</sub> B, B ⊗<sub>A</sub> B ⊗<sub>A</sub> B, and so on.
+
+**Problem.** If A → B is a faithfully flat map of E∞-rings, then every A-module M is the limit (totalization) of the cosimplicial module M ⊗<sub>A</sub> B, M ⊗<sub>A</sub> B ⊗<sub>A</sub> B, and so on. In particular A is the limit of the Amitsur complex of B.
+
+**How the definition helps.** By flatness, the t-th homotopy groups of the cosimplicial module form the classical Amitsur complex of π₀A → π₀B with coefficients in πₜM (our own). Grothendieck’s theorem says that this complex is exact for a faithfully flat ring map, so the spectral sequence of the cosimplicial module has only one column and gives π\_\*M. The work moves into that classical theorem.
+
+**Wikipedia:** [Amitsur complex](https://en.wikipedia.org/wiki/Amitsur_complex). It says: “When the homomorphism is faithfully flat, the Amitsur complex is exact (thus determining a resolution), which is the basis of the theory of faithfully flat descent.”
+
+**Sources:**
+
+- [Jacob Lurie, Spectral Algebraic Geometry (2018 preprint)](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf)
 
 ### Hochschild homology is functions on the derived self-intersection of the diagonal
 
@@ -3673,6 +3870,24 @@ $$”
 - [Bertrand Toën, Derived algebraic geometry, EMS Surveys in Mathematical Sciences 1 (2014) 153–240, arXiv:1401.1044](https://arxiv.org/abs/1401.1044)
 - [Bertrand Toën, Higher and derived stacks: a global overview, arXiv:math/0604504](https://arxiv.org/abs/math/0604504)
 
+### Infinitesimal cohesion makes the tangent spaces of a moduli functor a spectrum
+
+**Remember:** Cohesion turns each thickened point into the loop space of a thicker one.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14D15, 14B10. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** A functor X from connective E∞-rings (commutative ring spectra with no negative homotopy groups) to spaces is infinitesimally cohesive when it preserves pullback squares of rings in which the maps are surjective on π₀ with nilpotent kernel. For a point x of X over a field k, let Tₙ be the space of lifts of x to the trivial square-zero extension k ⊕ Σⁿk.
+
+**Problem.** If X is infinitesimally cohesive, then Tₙ ≃ ΩTₙ₊₁ for every n ≥ 0. So the spaces Tₙ form a spectrum, the tangent complex of X at x.
+
+**How the definition helps.** The ring k ⊕ Σⁿk is the pullback of two copies of the zero section k → k ⊕ Σⁿ⁺¹k, and this section is an isomorphism on π₀, so cohesion applies and gives Tₙ ≃ ΩTₙ₊₁ (our own). This replaces Schlessinger’s conditions, which make the classical tangent space a vector space. The work moves into checking cohesion for each moduli problem. It also moves into Lurie’s theorem that, in characteristic zero, the shifted tangent complex is a Lie algebra that determines X near x.
+
+**nLab:** [cohesive (∞,1)-presheaf on E-∞ rings](https://ncatlab.org/nlab/show/cohesive+%28%E2%88%9E%2C1%29-presheaf+on+E-%E2%88%9E+rings). It says: “If at least those fiber products whose kernels are nilpotent ideals are preserved, then X is called infinitesimally cohesive.”
+
+**Sources:**
+
+- [Jacob Lurie, Derived Algebraic Geometry XIV: Representability Theorems (2012 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XIV.pdf)
+
 ### Keeping the tensor product lets perfect complexes recover the scheme
 
 **Remember:** A prime tensor ideal contains a product only if it contains a factor.
@@ -3711,6 +3926,42 @@ $$”
 
 - [Jacob Lurie, Derived Algebraic Geometry V: Structured Spaces, 2009, arXiv:0905.0459](https://arxiv.org/abs/0905.0459)
 
+### Over an E∞-ring, the monoid ring on ℕ is a flat polynomial ring and the free algebra is not
+
+**Remember:** The free algebra on one generator carries all the symmetric groups; the monoid ℕ carries none.
+
+*Rules out counterexamples. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 55P43, 55S12. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Over an E∞-ring R (a commutative ring spectrum) there are two polynomial rings in one variable. The free E∞-algebra R{x} = Sym<sub>R</sub>(R) is the sum over n of the homotopy orbits R ∧ (BΣₙ)₊ of the symmetric groups. The monoid algebra R\[x\] = R ∧ Σ<sup>∞</sup>ℕ₊ is a sum of copies of R, one for each power of x.
+
+**Problem.** The ring R\[x\] is flat over R, with π\_\*(R\[x\]) ≅ (π\_\*R)\[x\], and it agrees with R{x} when R is a ℚ-algebra. The free algebra R{x} is not flat in general: for R = 𝔽<sub>p</sub> its homotopy groups are the mod p homology groups of all the symmetric groups.
+
+**How the definition helps.** A sum of copies of R is flat, and its homotopy groups are a sum of copies of π\_\*R (our own). The homotopy groups of 𝔽<sub>p</sub>{x} contain the mod p homology of the symmetric groups, which is not zero in positive degrees, so they are not base-changed from π₀ (our own). The work moves into mapping properties: a map R{x} → B is just a point of the underlying space of B, but a map R\[x\] → B is a map of E∞-monoids from ℕ to B under multiplication, which is harder to describe (our own).
+
+**nLab:** [spectral symmetric algebra](https://ncatlab.org/nlab/show/spectral+symmetric+algebra), [spectral affine line](https://ncatlab.org/nlab/show/spectral+affine+line). It says: “Beware that there is a similar construction that is in general different”
+
+**Sources:**
+
+- [Jacob Lurie, Spectral Algebraic Geometry (2018 preprint)](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf)
+
+### The cotangent complex of a map of E∞-rings detects equivalences above π₀
+
+**Remember:** The same π₀ and no differentials means the same ring.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 55P43, 13D03. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** For a map A → B of E∞-rings (commutative ring spectra), the relative cotangent complex L<sub>B/A</sub> is the B-module that classifies derivations: maps of B-modules L<sub>B/A</sub> → M are the same as maps of A-algebras B → B ⊕ M that split the projection. It replaces the module of Kähler differentials, and this universal property replaces the definition by resolutions.
+
+**Problem.** A map A → B of connective E∞-rings is an equivalence when it is an isomorphism on π₀ and L<sub>B/A</sub> is zero.
+
+**How the definition helps.** Each stage τ<sub>≤n+1</sub>A → τ<sub>≤n</sub>A of the Postnikov tower of A is a square-zero extension of A-algebras, so the space of A-algebra maps from B into τ<sub>≤n+1</sub>A differs from the space of maps into τ<sub>≤n</sub>A only by maps out of L<sub>B/A</sub>, and these spaces of maps are contractible (our own). Since A is the limit of its Postnikov tower, A-algebra maps B → A are the same as A-algebra maps B → π₀A, which are ring maps π₀B → π₀A over π₀A; so there is exactly one, the inverse of the given isomorphism (our own). The same argument applied to the Postnikov tower of B shows that the only A-algebra map B → B is the identity, so this map is inverse to A → B (our own). The work moves into the theorem that Postnikov stages are square-zero extensions; Lurie’s own proof instead uses connectivity estimates for the cotangent complex.
+
+**nLab:** [cotangent complex](https://ncatlab.org/nlab/show/cotangent+complex). It says: “A map of connective E∞-rings is an equivalence, if it induces an isomorphism at the level of π₀ plus a condition on the relative cotangent complex.”
+
+**Sources:**
+
+- [Jacob Lurie, Higher Algebra (2017 preprint)](https://www.math.ias.edu/~lurie/papers/HA.pdf)
+
 ### The Koszul model makes derived critical loci classical when ∂f is regular
 
 **Remember:** Contracting with df is the Koszul complex of the partial derivatives.
@@ -3728,6 +3979,43 @@ $$”
 **Wikipedia:** [Derived scheme](https://en.wikipedia.org/wiki/Derived_scheme). It says: “The derived enhancement of Crit(f), the derived critical locus, is given by the differential graded scheme (M, 𝒜•, Q) where the underlying graded ring are the polyvector fields”
 
 **Sources:** none listed.
+
+### Torsion modules and complete modules over an E∞-ring form equivalent categories
+
+**Remember:** Torsion and complete are the two orthogonals of local, so they match.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 13D45, 55P60. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let A be an E∞-ring (a commutative ring spectrum) and I a finitely generated ideal of π₀A. An A-module is I-torsion when each element of its homotopy groups is killed by a power of each element of I. It is I-local when it receives only the zero map from I-torsion modules, and I-complete when it receives only the zero map from I-local modules.
+
+**Problem.** I-completion restricts to an equivalence from the ∞-category of I-torsion A-modules to the ∞-category of I-complete A-modules. Its inverse takes the I-torsion part of a complete module.
+
+**How the definition helps.** Both categories are copies of the quotient of all A-modules by the I-local ones: the torsion modules are the modules with no maps to local modules, and the complete modules are the modules with no maps from them (our own). When the inclusion of a subcategory of a stable ∞-category has both adjoints, its two orthogonals are equivalent. The work moves into showing that the I-torsion part of a module exists and is given by tensoring with a fixed module, which uses that I is finitely generated. For ordinary rings this is the theorem of Greenlees–May and Dwyer–Greenlees.
+
+**nLab:** [fracture theorem](https://ncatlab.org/nlab/show/fracture+theorem). It says: “the equivalence of (∞,1)-categories on the left is induced by the restriction of Π\_𝔞 and ♭\_𝔞”
+
+**Sources:**
+
+- [W. G. Dwyer and J. P. C. Greenlees, Complete modules and torsion modules, American Journal of Mathematics 124 (2002) 199–220](https://doi.org/10.1353/ajm.2002.0001)
+- [Jacob Lurie, Derived Algebraic Geometry XII: Proper Morphisms, Completions, and the Grothendieck Existence Theorem (2011 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XII.pdf)
+
+### Étale maps of E∞-rings are determined by what they do on π₀
+
+**Remember:** Étale over A is the same as étale over π₀A.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 55P43, 13B40. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** A map A → B of E∞-rings (ring spectra that are commutative up to all higher homotopies) is étale when the map of ordinary rings π₀A → π₀B is étale and B is flat over A. Flat means that each map πₙA ⊗<sub>π₀A</sub> π₀B → πₙB is an isomorphism.
+
+**Problem.** For every E∞-ring A, the functor B ↦ π₀B is an equivalence from the étale A-algebras to the étale π₀A-algebras. So every étale π₀A-algebra lifts to an étale A-algebra in an essentially unique way.
+
+**How the definition helps.** The flatness condition fixes every homotopy group of B from π₀B, since πₙB ≅ πₙA ⊗<sub>π₀A</sub> π₀B, so an étale A-algebra has no room for data beyond π₀B; this is what lets the theorem be stated (our own). The proof is real work, in Lurie’s Higher Algebra, Theorem 7.5.0.6. For connective A one lifts along the Postnikov tower of A one stage at a time, and each lift exists and is unique because the cotangent complex of an étale map is zero; the general case reduces to the connective cover of A (our own summary).
+
+**nLab:** [étale morphism of E-∞ rings](https://ncatlab.org/nlab/show/%C3%A9tale+morphism+of+E-%E2%88%9E+rings). It says: “étale morphisms of underlying rings lift essentially uniquely to étale morphisms of E-∞ rings”
+
+**Sources:**
+
+- [Jacob Lurie, Higher Algebra (2017 preprint)](https://www.math.ias.edu/~lurie/papers/HA.pdf)
 
 ### Differentiating d² = W makes the Jacobian ideal kill morphisms of factorizations
 
@@ -6591,6 +6879,45 @@ $$”
 **Sources:**
 
 - [Untilting Line Bundles on Perfectoid Spaces](https://arxiv.org/abs/2102.04354v3)
+
+### Defining tautological rings as the smallest family closed under pushforward makes the ψ, κ and boundary classes tautological
+
+**Remember:** Ask for the smallest family closed under the natural maps.
+
+*True by definition.* MSC 14H10 (Families, moduli of curves (algebraic)), 14C15, 14C17. arXiv math.AG. Level 4: research.
+
+**Definition.** The Chow ring of a space is the ring of its algebraic cycles up to rational equivalence, with intersection as the product. The tautological rings are the smallest family of subrings of the Chow rings of the moduli spaces of stable curves, for all genera and all numbers of marked points at once, that is closed under pushforward, which sends a cycle to its image, along the maps that forget a marked point and the maps that glue two marked points together.
+
+**Problem.** The class of every boundary stratum, the set of curves with a given pattern of nodes, is tautological, and so is every ψ class and every κ class. Here ψ<sub>k</sub> is the first Chern class of the line bundle of cotangent lines at the k-th marked point, and κ<sub>i</sub> is the pushforward of the power ψ<sup>i+1</sup> at an extra marked point along the map that forgets this point.
+
+**How the definition helps.** Each of these classes is built from the class 1 by the allowed maps: a boundary stratum is the image of a gluing map, ψ<sub>k</sub> is minus the pushforward of the square of a boundary divisor class, and κ<sub>i</sub> is a pushforward of ψ<sup>i+1</sup>. Mumford's first definition, the ring generated by the κ classes on the smooth curves of one genus, could not relate different genera (our own). The work goes into the theorem that these classes span the tautological rings, and that the rings are also closed under pullback (Faber and Pandharipande, Graber and Pandharipande).
+
+**Wikipedia:** [Tautological ring](https://en.wikipedia.org/wiki/Tautological_ring). It says: “The tautological rings R<sup>•</sup>(M̄<sub>g,n</sub>) are simultaneously defined as the smallest subrings of the Chow rings closed under pushforward by forgetful and gluing maps.”
+
+**Sources:**
+
+- [C. Faber, R. Pandharipande, Relative maps and tautological classes, Journal of the European Mathematical Society 7 (2005), no. 1, 13–49](https://doi.org/10.4171/JEMS/20)
+- [T. Graber, R. Pandharipande, Constructions of nontautological classes of moduli spaces of curves, Michigan Mathematical Journal 51 (2003), no. 1, 93–110](https://doi.org/10.1307/mmj/1049832895)
+- [D. Mumford, Towards an enumerative geometry of the moduli space of curves, in Arithmetic and Geometry, vol. II, Birkhäuser (1983), 271–328](https://doi.org/10.1007/978-1-4757-9286-7_12)
+
+### Dual graphs describe each boundary stratum of the moduli of stable curves as a product of smaller moduli spaces
+
+**Remember:** Cut the nodes, and the pieces are smaller stable curves.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14H10 (Families, moduli of curves (algebraic)), 14D23. arXiv math.AG. Level 4: research.
+
+**Definition.** A stable curve is a compact connected complex curve whose only singular points are nodes, where two branches cross, and which, with its distinct smooth marked points, has only finitely many automorphisms. Its dual graph has one vertex for each irreducible component, labelled by the genus g<sub>v</sub> of that component after its nodes are separated, one edge for each node and one numbered loose half-edge for each marked point.
+
+**Problem.** In the moduli space of stable curves of genus g with n marked points, the curves with a given dual graph Γ form the product, over the vertices v of Γ, of the moduli spaces of smooth curves of genus g<sub>v</sub> with n<sub>v</sub> marked points, divided by the finite group of automorphisms of Γ. Here n<sub>v</sub> counts the half-edges at v, the codimension of this set is the number of edges of Γ, and g is the sum of the g<sub>v</sub> plus the number of independent cycles of Γ.
+
+**How the definition helps.** Separating the two branches at every node turns a curve with dual graph Γ into one smooth curve for each vertex, marked at the points that the half-edges name, and gluing those points in pairs gives the curve back (our own). The only choice is the naming of the pieces and of the points, and two namings differ by an automorphism of Γ. The quote states this for the closure with the compactified spaces M̄<sub>g<sub>v</sub>,n<sub>v</sub></sub>; there the gluing map is only finite onto the closure and is its normalization, since a curve with two nodes of the same kind is glued in two ways (our own). The work goes into the construction of the moduli space of stable curves, and of the gluing maps as maps between moduli spaces (Deligne and Mumford, Knudsen).
+
+**Wikipedia:** [Moduli of algebraic curves](https://en.wikipedia.org/wiki/Moduli_of_algebraic_curves). It says: “The closure of the locus of curves with a given dual graph in M̄<sub>g,n</sub> is isomorphic to the stack quotient of a product ∏<sub>v</sub> M̄<sub>g<sub>v</sub>,n<sub>v</sub></sub> of compactified moduli spaces of curves by a finite group.”
+
+**Sources:**
+
+- [P. Deligne, D. Mumford, The irreducibility of the space of curves of given genus, Publications Mathématiques de l'IHÉS 36 (1969), 75–109](https://doi.org/10.1007/BF02684599)
+- [F. F. Knudsen, The projectivity of the moduli space of stable curves, II: The stacks M<sub>g,n</sub>, Mathematica Scandinavica 52 (1983), 161–199](https://doi.org/10.7146/math.scand.a-12001)
 
 ### Even stabilizers preserve Weil pairings
 

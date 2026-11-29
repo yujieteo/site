@@ -3979,6 +3979,25 @@
 
 - [A. D. Elmendorf, I. Kriz, M. A. Mandell and J. P. May, Rings, Modules, and Algebras in Stable Homotopy Theory, Mathematical Surveys and Monographs 47, American Mathematical Society (1997)](https://doi.org/10.1090/surv/047)
 
+### Defining A\[a⁻¹\] as a telescope makes its homotopy groups the localized ones
+
+**Remember:** Multiply by a forever; the colimit inverts a.
+
+*True by definition. Confidence: medium.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 14A30, 55P60. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** Let A be an E∞-ring (a ring spectrum that is commutative up to all higher homotopies) and let a be an element of π₀A. The localization A\[a⁻¹\] is the colimit of the sequence A → A → A → ⋯ in which every map is multiplication by a. The other definition is by a universal property: A\[a⁻¹\] is the initial E∞-algebra over A in which a is invertible.
+
+**Problem.** The homotopy groups of the localization are π\_\*(A\[a⁻¹\]) ≅ (π\_\*A)\[a⁻¹\], so the map A → A\[a⁻¹\] is flat.
+
+**How the definition helps.** Homotopy groups commute with sequential colimits, so π\_\*(A\[a⁻¹\]) is the colimit of π\_\*A under multiplication by a, which is the ordinary localization (our own). The work moves into showing that this colimit of modules is an E∞-ring with the universal property. One way is to lift the étale map π₀A → (π₀A)\[a⁻¹\] to an étale map of E∞-rings.
+
+**nLab:** [localization of a module](https://ncatlab.org/nlab/show/localization+of+a+module). It says: “is given by the (∞,1)-colimit over the sequence of right-multiplication with a”
+
+**Sources:**
+
+- [Jacob Lurie, Derived Algebraic Geometry XII: Proper Morphisms, Completions, and the Grothendieck Existence Theorem (2011 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XII.pdf)
+- [Jacob Lurie, Higher Algebra (2017 preprint)](https://www.math.ias.edu/~lurie/papers/HA.pdf)
+
 ### Defining K-theory of ring spectra through perfect modules makes it Morita invariant
 
 **Remember:** K-theory reads only compact modules, so equal module categories agree.
@@ -4108,6 +4127,25 @@
 - [John Rognes, Galois extensions of structured ring spectra. Stably dualizable groups, Memoirs of the American Mathematical Society 192 (2008), no. 898](https://doi.org/10.1090/memo/0898)
 - [Akhil Mathew, The Galois group of a stable homotopy theory, Advances in Mathematics 291 (2016) 403–541](https://doi.org/10.1016/j.aim.2015.12.017)
 
+### Lubin–Tate spectra defined by a moduli problem carry the Morava stabilizer action by construction
+
+**Remember:** A ring that classifies deformations inherits every symmetry of the thing deformed.
+
+*True by definition. Confidence: medium.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 55N22, 14L05. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** Let Γ be a formal group of finite height over a perfect field k of characteristic p. Lurie defines the Lubin–Tate spectrum E(k, Γ) by a moduli problem: it is the E∞-ring (commutative ring spectrum) that classifies oriented deformations of Γ, that is, deformations of Γ over E∞-rings together with an identification of the deformation with the formal group that the ring spectrum itself carries. The older definition makes a cohomology theory from the Lubin–Tate ring by Landweber’s exact functor theorem.
+
+**Problem.** The assignment (k, Γ) ↦ E(k, Γ) is a functor from pairs (k, Γ) to E∞-rings, and the formal group over π₀E(k, Γ) is the universal deformation of Γ. So the automorphism group of the pair (k, Γ) acts on E(k, Γ) by maps of E∞-rings; for the Honda formal group over a finite field this is the extended Morava stabilizer group.
+
+**How the definition helps.** A ring defined by a moduli problem about (k, Γ) depends on (k, Γ) as a functor by its universal property, so the group action needs no separate construction (our own summary of Lurie). The work moves into the construction itself: Lurie first builds the spectral deformation ring of Γ and then its orientation classifier, and he must show that the result is even periodic with π₀ the Lubin–Tate ring. With the Landweber definition, the E∞ structure and the action are the Goerss–Hopkins–Miller theorem, which is proved by obstruction theory.
+
+**nLab:** [Goerss-Hopkins-Miller theorem](https://ncatlab.org/nlab/show/Goerss-Hopkins-Miller+theorem). It says: “the corresponding formal group law over π₀E<sub>k,Γ</sub> is the universal deformation of (k,Γ)”
+
+**Sources:**
+
+- [Paul G. Goerss and Michael J. Hopkins, Moduli spaces of commutative ring spectra, in Structured Ring Spectra, London Mathematical Society Lecture Note Series 315, Cambridge University Press (2004) 151–200](https://doi.org/10.1017/CBO9780511529955.009)
+- [Jacob Lurie, Elliptic Cohomology II: Orientations (2018 preprint)](https://www.math.ias.edu/~lurie/papers/Elliptic-II.pdf)
+
 ### Picard spectra let Galois descent compute Picard groups of ring spectra
 
 **Remember:** Make Pic a spectrum, then descend it like any limit.
@@ -4198,6 +4236,25 @@
 **Sources:**
 
 - [John Rognes, Galois extensions of structured ring spectra. Stably dualizable groups, Memoirs of the American Mathematical Society 192 (2008), no. 898](https://doi.org/10.1090/memo/0898)
+
+### Square-zero extensions defined by derivations make every Postnikov stage one
+
+**Remember:** Each new homotopy group is glued on by a derivation.
+
+*Makes the theorem clean to state or prove.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 14A30, 13D10. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** For an E∞-ring A (a commutative ring spectrum) and an A-module M, a derivation from A to M is a ring map A → A ⊕ M that splits the projection from the trivial square-zero extension A ⊕ M. A square-zero extension of A by M is the pullback of a derivation A → A ⊕ ΣM along the zero derivation. The classical definition, a surjection whose kernel I has I² = 0, cannot be stated for ring spectra.
+
+**Problem.** For a connective E∞-ring A, each stage τ<sub>≤n+1</sub>A → τ<sub>≤n</sub>A of the Postnikov tower is a square-zero extension of τ<sub>≤n</sub>A by the module Σ<sup>n+1</sup>π<sub>n+1</sub>A.
+
+**How the definition helps.** The definition by derivations uses only ring maps and pullbacks, so it makes sense for ring spectra and the theorem can be stated (our own). The proof is real work, due to Kriz and Basterra and given in Lurie’s Higher Algebra, Section 7.4.1. Its use is this: a derivation is a map out of the cotangent complex, so moving up the tower is a linear problem at each stage.
+
+**nLab:** [E-infinity-ring](https://ncatlab.org/nlab/show/E-infinity-ring). It says: “The Postnikov tower of a connective E-infinity-ring is a sequence of square-zero extensions”
+
+**Sources:**
+
+- [Maria Basterra, André–Quillen cohomology of commutative S-algebras, Journal of Pure and Applied Algebra 144 (1999) 111–143](https://doi.org/10.1016/S0022-4049(98)00051-6)
+- [Jacob Lurie, Higher Algebra (2017 preprint)](https://www.math.ias.edu/~lurie/papers/HA.pdf)
 
 ### Thom spectra as colimits make n-fold loop maps give Eₙ ring spectra
 

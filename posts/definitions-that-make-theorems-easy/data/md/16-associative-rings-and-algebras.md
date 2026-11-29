@@ -1287,6 +1287,24 @@
 
 **Sources:** none listed.
 
+### Unique products give group rings no zero divisors
+
+**Remember:** A product that occurs once cannot cancel.
+
+*True by definition.* MSC 16S34 (Group rings), 20C07, 20F60. arXiv math.RA, math.GR. Level 3: graduate.
+
+**Definition.** A group G has unique products when, for any two finite nonempty subsets A and B of G, some element of the product set AB can be written as ab with a in A and b in B in only one way.
+
+**Problem.** If G has unique products and K is a field, the group ring K\[G\] has no zero divisors. So Kaplansky's zero-divisor conjecture holds for free groups and for every left-orderable group.
+
+**How the definition helps.** Take nonzero elements α and β of K\[G\] with supports A and B; if g = ab is a uniquely written product, then the coefficient of g in αβ is the single product α(a)β(b), which is nonzero (our own). So αβ ≠ 0 in one line. The work moves into showing that groups have unique products: in a left-ordered group the largest element ab of the product set AB is written in only one way, because a second way a'b' would have b ≠ b', say b &lt; b', and then ab &lt; ab' is a larger element of AB (our own). Free groups are orderable, so they are covered.
+
+**Wikipedia:** [Group ring](https://en.wikipedia.org/wiki/Group_ring), [Kaplansky's conjectures](https://en.wikipedia.org/wiki/Kaplansky%27s_conjectures). It says: “Unique product groups (e.g. orderable groups, in particular free groups)”
+
+**Sources:**
+
+- [Walter Rudin and Hans Schneider, Idempotents in group rings, Duke Mathematical Journal 31 (1964).](https://doi.org/10.1215/s0012-7094-64-03157-6)
+
 ### Linear resolutions invert Hilbert series
 
 **Remember:** Linear resolution: the n-th term sits exactly in degree n.
