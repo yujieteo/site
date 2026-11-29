@@ -1,0 +1,145 @@
+{
+ "towns": [
+  "Tampines",
+  "Bedok",
+  "Sengkang",
+  "Jurong West",
+  "Woodlands",
+  "Hougang",
+  "Yishun",
+  "Punggol",
+  "Choa Chu Kang",
+  "Ang Mo Kio",
+  "Bukit Batok",
+  "Bukit Merah",
+  "Pasir Ris",
+  "Bukit Panjang",
+  "Toa Payoh",
+  "Serangoon",
+  "Geylang",
+  "Sembawang",
+  "Kallang",
+  "Queenstown",
+  "Clementi",
+  "Jurong East",
+  "Bishan",
+  "Bukit Timah",
+  "Novena",
+  "Marine Parade",
+  "Tengah",
+  "Orchard Road",
+  "Chinatown",
+  "Bugis",
+  "Raffles Place"
+ ],
+ "terms": [
+  [
+   "stationery",
+   "stationery shop"
+  ],
+  [
+   "printing",
+   "printing photocopy shop"
+  ],
+  [
+   "photos",
+   "passport photo"
+  ],
+  [
+   "shoe-repair",
+   "cobbler shoe repair"
+  ],
+  [
+   "keys",
+   "locksmith"
+  ],
+  [
+   "watch",
+   "watch repair"
+  ],
+  [
+   "tailor",
+   "tailor alteration"
+  ],
+  [
+   "laundry",
+   "laundry"
+  ],
+  [
+   "laundry",
+   "dry cleaning"
+  ],
+  [
+   "phone",
+   "phone repair"
+  ],
+  [
+   "computer",
+   "computer repair"
+  ],
+  [
+   "bicycle",
+   "bicycle repair"
+  ],
+  [
+   "framing",
+   "picture framing"
+  ],
+  [
+   "appliance",
+   "appliance repair"
+  ],
+  [
+   "optician",
+   "optician"
+  ],
+  [
+   "post",
+   "post office"
+  ],
+  [
+   "barber",
+   "barber"
+  ],
+  [
+   "money",
+   "money changer"
+  ],
+  [
+   "money",
+   "pawn shop"
+  ],
+  [
+   "pet",
+   "pet grooming"
+  ],
+  [
+   "car",
+   "car workshop"
+  ],
+  [
+   "aircon",
+   "aircon servicing"
+  ],
+  [
+   "handyman",
+   "plumber"
+  ],
+  [
+   "handyman",
+   "handyman"
+  ],
+  [
+   "jewellery",
+   "jewellery shop"
+  ],
+  [
+   "trophy",
+   "trophy engraving"
+  ],
+  [
+   "curtain",
+   "curtains and blinds"
+  ]
+ ]
+}
