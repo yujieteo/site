@@ -32,7 +32,7 @@ A post can hold summaries in `posts/NAME/papers/SLUG.md`. A file starts with `so
 
 `/speed-read/` shows an arXiv paper one word at a time, and stops at each displayed equation. `src/kit/reader/extract.ts` turns the paper's HTML into data, `src/kit/reader/tokens.ts` sets the time of each unit, and `src/kit/entry/reader.ts` draws the units and runs the clock. `tests/reader.test.ts` checks the first two on hand-made nodes, so it needs no browser.
 
-The page gets a paper from `https://arxiv.org/html/NUMBER`, which arXiv serves with `Access-Control-Allow-Origin: *`. The server's Content-Security-Policy must allow that request: add `connect-src 'self' https://arxiv.org` to it. Without that, the page says so and reads only a saved copy of the paper's HTML page. `/speed-read/?arxiv=NUMBER` opens a paper at once, so another page can link to it.
+The page gets a paper from `https://arxiv.org/html/NUMBER`, which arXiv serves with `Access-Control-Allow-Origin: *`. The server's Content-Security-Policy must allow that request. The server repo's `etc/httpd.conf` gives `/speed-read/` its own policy with `connect-src 'self' https://arxiv.org`; no other page may connect to another host. Without that policy, the page says so and reads only a saved copy of the paper's HTML page. `/speed-read/?arxiv=NUMBER` opens a paper at once, so another page can link to it.
 
 ## Notes from agents
 
