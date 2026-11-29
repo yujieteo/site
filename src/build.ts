@@ -1,6 +1,6 @@
 import { relative, resolve, sep } from "node:path";
 import { cpSync, existsSync, mkdirSync, renameSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { apiPage, callsPage, dealsPage, errorPage, forecastsPage, homePage, notFoundPage, paperPage, postPage, sectionPage } from "./pages.ts";
+import { apiPage, callsPage, dealsPage, errorPage, forecastsPage, homePage, notFoundPage, paperPage, postPage, readerPage, sectionPage } from "./pages.ts";
 import { SITE, deals, loadNotes, notesGuide, today, type Note } from "./notes.ts";
 import { postApi, writeApi, writeManifest } from "./api.ts";
 import { checkBets, scoreBets } from "./bets.ts";
@@ -33,7 +33,7 @@ async function buildAssets(out: string): Promise<void> {
   // The comments hold the sources of the rules. They stay in static/ for people who edit the CSS; readers do not download them.
   const css = readFileSync("static/kowalski.css", "utf8") + readFileSync("static/style.css", "utf8");
   writeFileSync(`${out}/style.css`, css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\n\s*\n/g, "\n"));
-  const entrypoints = ["src/kit/entry/kit.ts"];
+  const entrypoints = ["src/kit/entry/kit.ts", "src/kit/entry/reader.ts"];
   for (const kind of FIGURE_KINDS) entrypoints.push(`src/kit/entry/${kind}.ts`);
   const built = await Bun.build({ entrypoints, outdir: `${out}/kit`, root: "src/kit/entry", minify: true, splitting: true, target: "browser" });
   if (!built.success) throw new Error("the kit did not build");
@@ -90,6 +90,8 @@ async function renderSite(out: string, postsDir: string, posts: Post[]): Promise
   mkdirSync(`${out}/errdocs`, { recursive: true });
   writeFileSync(`${out}/errdocs/404.html`, notFoundPage());
   writeFileSync(`${out}/errdocs/err.html`, errorPage());
+  mkdirSync(`${out}/speed-read`, { recursive: true });
+  writeFileSync(`${out}/speed-read/index.html`, readerPage());
   for (const post of posts) {
     const papers = loadPapers(`${postsDir}/${post.slug}/papers`, post);
     post.source = linkPapers(post, papers);

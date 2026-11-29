@@ -90,6 +90,7 @@ interface Entry {
 }
 
 const PAGES: readonly Entry[] = [
+  { href: "/speed-read/", title: "arXiv speed reader", date: "2026-11-29", summary: "Read an arXiv paper one word at a time, at a speed you set. It stops at each displayed equation and waits for you." },
   { href: "/singapore-errands/", title: "Singapore errands", date: "2026-11-29", summary: "Service shops in every town in Singapore, ranked, with phone numbers, a map and what to check before you go." },
   { href: "/tampines-errands/", title: "Tampines errands", date: "2026-11-09", summary: "Service shops in Tampines, with phone numbers, a map and the prices I could find." },
 ];
@@ -157,6 +158,44 @@ export function paperPage(post: Post, paper: Paper, bodyHtml: string): string {
   const note = `<p class="muted">An AI model wrote this summary. Nobody checked it by hand.${basis} Check each statement against the source before you rely on it.</p>`;
   const article = `<article><h1>${escapeHtml(paper.title)}</h1>${meta}${slogan}${bodyHtml}${note}</article>`;
   return shell(paper.title, paper.slogan, HEADER, `<main class="wrap page">${article}</main>`, []);
+}
+
+// The speed reader. Its script, kit/reader.js, draws the form and the reader into #reader. The words under it say what
+// the pace rests on, with the studies, and what one word at a time costs.
+export function readerPage(): string {
+  const study = (label: string, doi: string) => `<a href="https://doi.org/${doi}" rel="noopener noreferrer">${label} ↗</a>`;
+  const article = `<article><h1>arXiv speed reader</h1>
+<p class="meta muted">One word at a time, with stops for the mathematics</p>
+<p>Give this page an arXiv paper. It shows the paper one word at a time at one place on the screen, so your eyes do not move. A formula in a line of text is one unit. At a displayed equation it stops and waits for you.</p>
+<div id="reader"><noscript><p>The reader needs JavaScript.</p></noscript></div>
+<h2 id="keys">Keys</h2>
+<table><thead><tr><th>Key</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Space, or a tap on the reader</td><td>Start, stop, or go on from an equation</td></tr>
+<tr><td>←</td><td>Back to the start of the sentence, then to the sentence before</td></tr>
+<tr><td>→</td><td>On to the next sentence</td></tr>
+<tr><td>↑ and ↓</td><td>25 words a minute faster or slower</td></tr>
+</tbody></table>
+<p>When the reader is stopped, the whole paragraph is under it. Click a word there to go on from it.</p>
+<h2 id="pace">How it sets the pace</h2>
+<p>Reading one word at a time is fast because the eyes do not move. But a page gives you two things that it takes away: a look ahead at the next word, and a look back. Readers who could not look back understood less (${study("Schotter, Tran and Rayner 2014", "10.1177/0956797614531148")}). Readers of a novel in a one-word app, at an ordinary speed, remembered fewer of its facts and had more tired eyes than readers of the page (${study("Benedetto and others 2015", "10.1016/j.chb.2014.12.043")}). A review of the field found no method that makes reading much faster at the same understanding (${study("Rayner and others 2016", "10.1177/1529100615623267")}). So no setting here gives you both at once. The reader does these things to lose as little as it can:</p>
+<ul>
+<li><strong>It gives the look back again.</strong> ← plays the sentence again. A start after a stop begins at the start of the sentence. When the reader is stopped, the paragraph is on the screen.</li>
+<li><strong>The time of a word follows the word.</strong> A long word gets more time than a short one, and the most common words get the least. A comma, the end of a sentence and the end of a paragraph each add a pause. Readers of one-word text liked it better with such pauses (${study("Castelhano and Muter 2001", "10.1080/01449290110069400")}). The speed you set is the true speed of the prose, with every pause counted.</li>
+<li><strong>Small words of logic get more time, not less.</strong> At speed, short words are the ones a reader misses. In mathematics, a missed “not”, “only” or “every” turns a claim into another claim.</li>
+<li><strong>The eye rests left of the middle of each word.</strong> The orange letter stays at one place. A word is recognised fastest from a point a little left of its middle (${study("Brysbaert and Nazir 2005", "10.1111/j.1467-9817.2005.00266.x")}).</li>
+<li><strong>Mathematics is not read in a line.</strong> Mathematicians who read a proof move back and forth between its lines and the words around them (${study("Inglis and Alcock 2012", "10.5951/jresematheduc.43.4.0358")}). So a formula in the text is one unit, with time for each of its symbols, and a displayed equation stops the clock until you go on. A theorem or a definition runs a quarter slower than the text around it.</li>
+<li><strong>It asks you to recall.</strong> At the end of each section the reader stops and asks for the main point in your own words. To recall a text keeps it in memory longer than to read it again (${study("Roediger and Karpicke 2006", "10.1111/j.1467-9280.2006.01693.x")}). Students who explained each step of a proof to themselves understood it better (${study("Hodds, Alcock and Inglis 2014", "10.5951/jresematheduc.45.1.0062")}).</li>
+</ul>
+<p>The studies support the pauses, the look back, the point where the eye rests and the recall. The size of each number is my choice: how much longer a long word stays, or how much time a symbol gets. Nobody has tested them on mathematics.</p>
+<p>To find your speed, start at 300 words a minute. Go up while you can still say the point of each section at its end. If you play sentences again often, go down.</p>
+<h2 id="limits">What it leaves out</h2>
+<ul>
+<li>arXiv has an HTML version of most papers that were sent as TeX, but not of all. A paper with none cannot be read here.</li>
+<li>Figures, tables and diagrams are not drawn. The reader names each one, reads its caption and links to its place in the paper.</li>
+<li>Footnotes and the reference list are left out.</li>
+<li>The paper comes from arxiv.org to your browser. This site does not see which paper you read. Your speed and your place in each paper stay in your browser.</li>
+</ul></article>`;
+  return shell("arXiv speed reader", "Read an arXiv paper one word at a time, at a speed you set, with stops at the displayed equations.", HEADER, `<main class="wrap page">${article}</main>`, ["kit/reader.js"]);
 }
 
 export function apiPage(apis: PostApi[], all: Table[]): string {

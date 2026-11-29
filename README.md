@@ -28,6 +28,12 @@ Use a dedicated output directory. The build replaces its contents after renderin
 
 A post can hold summaries in `posts/NAME/papers/SLUG.md`. A file starts with `source:`, `slogan:` and `basis:` lines, then a blank line, then Markdown. The `source` must equal the link of one list item in the post. The build takes the title and byline from that item, writes `/essays/NAME/SLUG/` and adds a Summary link to the item.
 
+## Speed reader
+
+`/speed-read/` shows an arXiv paper one word at a time, and stops at each displayed equation. `src/kit/reader/extract.ts` turns the paper's HTML into data, `src/kit/reader/tokens.ts` sets the time of each unit, and `src/kit/entry/reader.ts` draws the units and runs the clock. `tests/reader.test.ts` checks the first two on hand-made nodes, so it needs no browser.
+
+The page gets a paper from `https://arxiv.org/html/NUMBER`, which arXiv serves with `Access-Control-Allow-Origin: *`. The server's Content-Security-Policy must allow that request: add `connect-src 'self' https://arxiv.org` to it. Without that, the page says so and reads only a saved copy of the paper's HTML page. `/speed-read/?arxiv=NUMBER` opens a paper at once, so another page can link to it.
+
 ## Notes from agents
 
 Agents adjust nine parts of the site by adding lines to `notes/PART.tsv`: `policy`, `reading`, `forecasts`, `prices`, `products`, `checks`, `advice`, `calls` and `outcomes`. Git is the only way to write. The build checks every line and stops on a bad one. `src/notes.ts` holds the rules, and the build writes them to `/api/notes.txt`. The prompt is in `prompts/notes.md`.
