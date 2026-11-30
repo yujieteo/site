@@ -454,6 +454,25 @@
 
 - [The Stacks Project Authors, The Stacks Project, Tag 01KS (Schemes, Lemma 26.21.10)](https://stacks.math.columbia.edu/tag/01KS)
 
+### A connected scheme over a field with a rational point stays connected over every larger field
+
+**Remember:** Geometrically connected, irreducible or integral means: still connected, irreducible or integral after every extension of the base field.
+
+*Rules out counterexamples.* MSC 14A15 (Schemes and morphisms), 14G05. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let X be a scheme over a field K. For a field extension K′ of K, write X<sub>K′</sub> for the base change X ×<sub>K</sub> Spec K′. The scheme X is geometrically connected if X<sub>K′</sub> is connected for every field extension K′ of K. In the same way, X is geometrically irreducible, or geometrically integral, if every X<sub>K′</sub> is irreducible, or integral. It is enough to test one algebraic closure of K. The word excludes Spec ℚ(i) over ℚ: it is one point, but over ℂ it becomes Spec(ℂ × ℂ), two points.
+
+**Problem.** Let X be a connected scheme over K with a K-rational point, that is, a point with residue field K. Then X is geometrically connected. The curve x² − 2y² = 0 in the affine plane over ℚ is integral and has the rational point (0, 0), so it is geometrically connected. Over ℚ(√2) it is the union of the two lines x = ±√2·y, so it is not geometrically irreducible. An integral variety with a smooth K-rational point is geometrically integral.
+
+**How the definition helps.** A rational point is fixed by every Galois group, and this keeps the pieces from being swapped. For a finite Galois extension L of K with group G the proof is short (our own summary). Suppose X<sub>L</sub> is the union of two disjoint nonempty open sets U and V. One point of X<sub>L</sub> lies over the rational point, and G fixes it; say it lies in U. The intersection W of the sets σ(U), for σ in G, is open and closed, stable under G, and contains this point. The map X<sub>L</sub> → X is open and closed, and its fibres are the orbits of G. So the images of W and of its complement split X into two disjoint nonempty open sets. The work is to pass to all extensions. The claim on a smooth point is our own: over K̄ the components are conjugate, so all of them pass through the one point over the rational point, and a smooth point lies on only one component.
+
+**Paper or page:** [Varieties, Lemma 33.7.14](https://stacks.math.columbia.edu/tag/04KV), [Varieties, Example 33.7.2](https://stacks.math.columbia.edu/tag/020E). It says: “In particular, if X has a k-rational point and X is connected, then X is geometrically connected.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 04KV (Varieties, Lemma 33.7.14)](https://stacks.math.columbia.edu/tag/04KV)
+- [B. Poonen, Rational Points on Varieties, Graduate Studies in Mathematics 186, American Mathematical Society, 2017](https://doi.org/10.1090/gsm/186)
+
 ### A function that is zero on an open set containing all associated points is zero
 
 **Remember:** A point is associated if some germ of a function there is killed by exactly the germs that vanish at the point.
@@ -1946,6 +1965,25 @@
 - [G. Kempf, F. Knudsen, D. Mumford and B. Saint-Donat, Toroidal Embeddings I, Lecture Notes in Mathematics 339, Springer, 1973](https://doi.org/10.1007/BFb0070318)
 - [J.-F. Boutot, Singularités rationnelles et quotients par les groupes réductifs, Inventiones Mathematicae 88 (1987), 65–68](https://doi.org/10.1007/BF01405091)
 
+### On a regular model every R-point reduces to a smooth point of the special fibre
+
+**Remember:** Regular tests the local rings of the whole scheme and smooth tests the fibres, so xy = π is regular and not smooth over R.
+
+*True by definition.* MSC 14B05 (Singularities in algebraic geometry), 14G20, 13H05. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K, residue field k and uniformizer π. A scheme is regular if it is locally Noetherian and the maximal ideal 𝔪 of each local ring has as many generators as the Krull dimension of the ring. A regular model of a variety X over K is a flat R-scheme of finite type with generic fibre X that is a regular scheme. A flat R-scheme of finite type is smooth over R exactly when both fibres are smooth, and then it is regular. The scheme xy = π is regular, but its special fibre xy = 0 is not smooth at the origin.
+
+**Problem.** Let 𝒳 be a regular scheme of finite type over R. Then every R-point Spec R → 𝒳 sends the closed point to a smooth point of the special fibre. So if 𝒳 is a proper regular model and its generic fibre has a K-point, the special fibre has a smooth k-point, and the component through it has multiplicity 1. For example, no R-point of xy = π reduces to the origin. But x = y = π is an R-point of xy = π² through the origin, which is not a regular point.
+
+**How the definition helps.** The definition of regular turns the claim into a statement about 𝔪 and 𝔪². Let x be the image of the closed point, with local ring 𝒪 and maximal ideal 𝔪. The R-point gives a homomorphism of R-algebras ψ: 𝒪 → R with ψ(𝔪) = πR. So ψ maps 𝔪² into π²R, while ψ(π) = π, and π is not in 𝔪². A regular local ring divided by an element of 𝔪 that is not in 𝔪² is regular. So 𝒪/π𝒪, the local ring of the special fibre at x, is regular with residue field k, and such a point is smooth. This account is our own; the quote states the result for regular proper models of curves.
+
+**Paper or page:** [Semistable Reduction, Lemma 55.11.7](https://stacks.math.columbia.edu/tag/0CE8), [Semistable Reduction, Example 55.14.1](https://stacks.math.columbia.edu/tag/0CDC). It says: “In Situation 55.9.3 assume C has a K-rational point. Then X<sub>k</sub> has a k-rational point x which is a smooth point of X<sub>k</sub> over k, if x ∈ C<sub>i</sub>, then H⁰(Cᵢ, 𝒪<sub>Cᵢ</sub>) = k and m<sub>i</sub> = 1, and H⁰(X<sub>k</sub>, 𝒪<sub>Xₖ</sub>) = k and X<sub>k</sub> has genus equal to the genus of C.”
+
+**Sources:**
+
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+- [Q. Liu, Algebraic Geometry and Arithmetic Curves, Oxford Graduate Texts in Mathematics 6, Oxford University Press, 2002](https://doi.org/10.1093/oso/9780198502845.001.0001)
+
 ### Regular local rings are domains, so the components of a regular scheme never cross
 
 **Remember:** At each point the maximal ideal needs only as many generators as the dimension of the local ring.
@@ -2477,6 +2515,26 @@
 - [W. Fulton, Intersection Theory, 2nd edition, Springer, 1998](https://doi.org/10.1007/978-1-4612-1700-8)
 - [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
 
+### The whole fibre meets every vertical divisor with number 0, and the intersection form on a fibre is negative semi-definite
+
+**Remember:** D·C is the degree, over the residue field, of the line bundle 𝒪(D) restricted to the curve C in the special fibre.
+
+*True by definition.* MSC 14C17 (Intersection theory, characteristic classes, intersection multiplicities in algebraic geometry), 14G40, 11G30. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K, residue field k and uniformizer π. Let 𝒳 be a regular integral scheme, proper and flat over R, whose generic fibre C is a smooth projective curve with H⁰(C, 𝒪) = K. Its special fibre is a divisor F = Σ m<sub>i</sub> C<sub>i</sub>, where the C<sub>i</sub> are its irreducible components and the m<sub>i</sub> their multiplicities. A vertical divisor is an integer sum of the C<sub>i</sub>. Because 𝒳 is regular, every divisor D has a line bundle 𝒪(D). The intersection number D·C<sub>i</sub> is the degree over k of 𝒪(D) restricted to C<sub>i</sub>. It is defined only when one of the two divisors is vertical.
+
+**Problem.** For i ≠ j the number C<sub>i</sub>·C<sub>j</sub> is at least 0, and it is 0 exactly when C<sub>i</sub> and C<sub>j</sub> do not meet. The whole fibre has F·C<sub>j</sub> = 0 for every j. For integers a<sub>i</sub>, the divisor D = Σ a<sub>i</sub> C<sub>i</sub> has D·D ≤ 0, with equality exactly when D is a rational multiple of F. For example, the special fibre of xy = πz² in ℙ² over R is two lines of multiplicity 1 that cross at one k-point, so C<sub>1</sub>·C<sub>2</sub> = 1 and C<sub>1</sub>·C<sub>1</sub> = C<sub>2</sub>·C<sub>2</sub> = −1.
+
+**How the definition helps.** With degrees of line bundles, the claim on F holds by definition. F is the divisor of the function π, so 𝒪(F) is trivial and has degree 0 on every curve. The third claim is then linear algebra (our own account). Put b<sub>i</sub> = a<sub>i</sub>/m<sub>i</sub>. The relations F·C<sub>i</sub> = 0 give D·D = −Σ m<sub>i</sub> m<sub>j</sub> (C<sub>i</sub>·C<sub>j</sub>)(b<sub>i</sub> − b<sub>j</sub>)², summed over the pairs i &lt; j. Every term is at least 0. The special fibre is connected, so D·D = 0 forces all b<sub>i</sub> to be equal. The work is in the proofs that degrees on a singular curve add, that C<sub>i</sub>·C<sub>j</sub> = C<sub>j</sub>·C<sub>i</sub>, and that the fibre is connected.
+
+**Wikipedia:** [Arithmetic surface](https://en.wikipedia.org/wiki/Arithmetic_surface). It says: “A partial resolution to this is to restrict the set of divisors we want to intersect, in particular forcing at least one divisor to be "fibral" (every component is a component of a special fiber) allows us to define a unique intersection pairing having this property, amongst other desirable ones.”
+
+**Paper or page:** [Semistable Reduction, Lemma 55.9.7](https://stacks.math.columbia.edu/tag/0C66), [Semistable Reduction, Lemma 55.9.6](https://stacks.math.columbia.edu/tag/0C64), [Semistable Reduction, Lemma 55.9.1](https://stacks.math.columbia.edu/tag/0C5Z). It says: “(∑ a<sub>i</sub> C<sub>i</sub> · ∑ a<sub>i</sub> C<sub>i</sub>) ≤ 0 with equality if and only if there exists a q ∈ ℚ such that a<sub>i</sub> = qm<sub>i</sub> for i = 1, …, n”
+
+**Sources:**
+
+- [Q. Liu, Algebraic Geometry and Arithmetic Curves, Oxford Graduate Texts in Mathematics 6, Oxford University Press, 2002](https://doi.org/10.1093/oso/9780198502845.001.0001)
+
 ### Virtual classes of zero loci push forward to top Chern classes
 
 **Remember:** Excess zero loci still count c<sub>top</sub> of the bundle.
@@ -2636,6 +2694,26 @@
 **Wikipedia:** [Divisor (algebraic geometry)](https://en.wikipedia.org/wiki/Divisor_%28algebraic_geometry%29). It says: “On singular varieties, this property can also fail, and so one has to distinguish between codimension-1 subvarieties and varieties which can locally be defined by one equation.”
 
 **Sources:** none listed.
+
+### On a regular arithmetic surface the adjunction formula 2pₐ(C) − 2 = C·(C + 𝒦) holds for every curve C in a fibre
+
+**Remember:** A canonical divisor 𝒦 is a divisor of the relative dualizing sheaf, which on the smooth part is the sheaf of differential forms along the fibres.
+
+*True by definition. Confidence: medium.* MSC 14C20 (Divisors, linear systems, invertible sheaves), 14G40, 11G30. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K and residue field k. Let 𝒳 be a regular integral scheme, proper and flat over R, whose generic fibre is a smooth projective curve of genus g over K with no global functions but K. The morphism 𝒳 → Spec R has a relative dualizing sheaf ω. It is a line bundle because 𝒳 is regular, and where the morphism is smooth it is the sheaf of differential forms along the fibres. A canonical divisor 𝒦 is a divisor with 𝒪(𝒦) ≅ ω. Let F be the special fibre as a divisor. For a divisor C with 0 &lt; C ≤ F, the number D·C is the degree over k of 𝒪(D) on C, and pₐ(C) = 1 − dim H⁰(C, 𝒪) + dim H¹(C, 𝒪), with dimensions over k.
+
+**Problem.** For every divisor C with 0 &lt; C ≤ F, 2pₐ(C) − 2 = C·(C + 𝒦). With C = F this gives 𝒦·F = 2g − 2. If C is a component isomorphic to the projective line over k, then C·C = −1 gives 𝒦·C = −1, and C·C = −2 gives 𝒦·C = 0. For the model xy = πz² of the projective line, the two lines give 𝒦·F = −1 − 1 = −2, which is 2g − 2 for g = 0.
+
+**How the definition helps.** With 𝒦 defined by the dualizing sheaf, the formula is duality on C plus the adjunction rule. C is an effective Cartier divisor on a regular scheme, so it is Gorenstein, and its dualizing sheaf is ω ⊗ 𝒪(C) restricted to C. By Riemann–Roch and duality this sheaf has degree 2pₐ(C) − 2 over k, and its degree is 𝒦·C + C·C. For C = F, use F·F = 0 and pₐ(F) = g: the Euler characteristic of 𝒪 is the same on both fibres. The work is in duality theory. Wikipedia states the rule for a smooth divisor; this account is our own. An exceptional curve E, a projective line over k′ with E·E = −\[k′ : k\], has pₐ(E) = 1 − \[k′ : k\], so 𝒦·E = −\[k′ : k\] &lt; 0 (our own).
+
+**Wikipedia:** [Adjunction formula](https://en.wikipedia.org/wiki/Adjunction_formula). It says: “In terms of canonical classes, this says that K<sub>D</sub> = (K<sub>X</sub> + D)\|<sub>D</sub>. Both of these two formulas are called the adjunction formula.”
+
+**Paper or page:** [Semistable Reduction, Lemma 55.9.2](https://stacks.math.columbia.edu/tag/0C60), [Semistable Reduction, Lemma 55.11.2](https://stacks.math.columbia.edu/tag/0CA3). It says: “Then X → Spec(R) is a Gorenstein morphism of relative dimension 1, each of the irreducible components C<sub>i</sub> of X<sub>k</sub> is Gorenstein.”
+
+**Sources:**
+
+- [Q. Liu, Algebraic Geometry and Arithmetic Curves, Oxford Graduate Texts in Mathematics 6, Oxford University Press, 2002](https://doi.org/10.1093/oso/9780198502845.001.0001)
 
 ### Orders of vanishing are valuations, so the divisor of a product is the sum of the divisors
 
@@ -3055,6 +3133,26 @@
 
 **Sources:** none listed.
 
+### Over a discrete valuation ring, the closure of a projective scheme over the fraction field is its only flat extension
+
+**Remember:** The generic fibre is the scheme with π inverted, and the special fibre is the scheme modulo π.
+
+*True by definition.* MSC 14D10 (Arithmetic ground fields (finite, local, global) and families or fibrations), 14B25, 13C11. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with uniformizer π (a generator of its maximal ideal), fraction field K and residue field k = R/πR. For a scheme X over R, the generic fibre X<sub>K</sub> is the fibre over the generic point of Spec R, and the special fibre X<sub>k</sub> is the fibre over the closed point. On an affine open set Spec A they are Spec A\[1/π\] and Spec A/πA.
+
+**Problem.** An R-module is flat exactly when π is not a zero divisor on it. So let Z be a closed subscheme of projective space ℙⁿ over K, and let W be its scheme-theoretic closure in ℙⁿ over R, the smallest closed subscheme that contains Z. Then W is flat over R with generic fibre Z, and it is the only closed subscheme of ℙⁿ over R with these two properties. For example, the K-point x = 1/π of the affine line has closure the R-point \[1 : π\] of ℙ¹. Its special fibre is the point at infinity.
+
+**How the definition helps.** The fibres turn flatness into a statement about π. Every nonzero element of R is a unit times a power of π. So a module is torsion free exactly when π is not a zero divisor on it, and the quoted lemma says that this is flatness. On an affine open set Spec A, a closed subscheme with generic fibre Z is Spec A/I, where I generates the ideal J of Z in A\[1/π\]. The ring A/I has no π-torsion exactly when I is the whole preimage of J in A. This preimage is the ideal of the closure, so one computation gives existence and uniqueness (our own account). Flatness excludes the subscheme πx = 0 of the affine line over R. Its generic fibre is the point x = 0, but its special fibre is the whole line.
+
+**Wikipedia:** [Generic point](https://en.wikipedia.org/wiki/Generic_point). It says: “For morphisms to Spec(R), the fiber above the special point is the special fiber, an important concept for example in reduction modulo p, monodromy theory and other theories about degeneration. The generic fiber, equally, is the fiber above the generic point.”
+
+**Paper or page:** [More on Algebra, Lemma 15.22.11](https://stacks.math.columbia.edu/tag/0AUW). It says: “Let A be a Dedekind domain (for example a discrete valuation ring or more generally a PID). An A-module is flat if and only if it is torsion free.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
 ### Counting each elliptic curve with weight 1/\|Aut\| gives the moduli stack the Euler characteristic −1/12
 
 **Remember:** A point of the moduli stack is an elliptic curve with its automorphism group, and it counts as 1 over the order of that group.
@@ -3129,6 +3227,24 @@
 
 - [O. Zariski, Foundations of a general theory of birational correspondences, Trans. Amer. Math. Soc. 53 (1943), 490–542](https://doi.org/10.1090/S0002-9947-1943-0008468-9)
 - [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### A curve in a fibre contracts to a regular point exactly when it is a projective line over a field k′ with self-intersection −\[k′ : k\]
+
+**Remember:** An exceptional curve is a curve in a fibre that a blow-up of one regular point puts in place of that point.
+
+*Makes the theorem clean to state or prove.* MSC 14E05 (Rational and birational maps), 14G40, 14J17. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with residue field k and uniformizer π. Here a regular surface is a regular integral scheme of dimension 2, proper and flat over R. A curve E in the special fibre of a regular surface 𝒳 is exceptional if it can be contracted to a regular point: some morphism from 𝒳 to a regular surface 𝒴 maps E to a point y and is an isomorphism from 𝒳 minus E to 𝒴 minus y. Then 𝒳 is the blow-up of 𝒴 at y. The self-intersection E·E is the degree over k of the line bundle 𝒪(E) on E.
+
+**Problem.** Castelnuovo's criterion. Let E be an irreducible curve in the special fibre of a regular surface 𝒳, and let k′ = H⁰(E, 𝒪<sub>E</sub>), a finite extension of k. Then E is exceptional exactly when E is isomorphic to the projective line over k′ and E·E = −\[k′ : k\]. For example, both lines in the special fibre of xy = πz² in ℙ² over R are exceptional. A special fibre that is a cycle of n ≥ 2 projective lines over k, each with self-intersection −2, has none.
+
+**How the definition helps.** The definition says what one wants, and the criterion shows how to see it in the fibre. The Stacks Project takes the criterion as its definition of an exceptional curve of the first kind. One direction is a computation. E is the projective line of tangent directions at y, over the residue field k′ of y. The ideal sheaf 𝒪(−E) restricts on E to 𝒪(1), so 𝒪(E) has degree −1 over k′, which is −\[k′ : k\] over k. The other direction is hard, because one must build 𝒴. A proper regular surface is projective (Stacks, Lemma 54.16.11), so a contraction of E exists (Lemma 54.16.9). The functions on the thickenings of E form a regular local ring of dimension 2, so the image point is regular (Section 54.16).
+
+**Paper or page:** [Resolution of Surfaces, Lemma 54.16.9](https://stacks.math.columbia.edu/tag/0C2N), [Resolution of Surfaces, Section 54.16](https://stacks.math.columbia.edu/tag/0C2I), [Resolution of Surfaces, Lemma 54.16.2](https://stacks.math.columbia.edu/tag/0C5K), [Resolution of Surfaces, Lemma 54.16.11](https://stacks.math.columbia.edu/tag/0C5P). It says: “Let E ⊂ X be an exceptional curve of the first kind which is in a fibre of f. If X is projective over S, then there exists a contraction X → X′ of E and X′ is projective over S.”
+
+**Sources:**
+
+- [T. Chinburg, Minimal models for curves over Dedekind rings, in: G. Cornell and J. H. Silverman (editors), Arithmetic Geometry, Springer, 1986, 309–326](https://doi.org/10.1007/978-1-4613-8655-1_13)
 
 ### A reduced source and a separated target give a rational map one largest domain
 
@@ -3988,6 +4104,27 @@
 
 - [M. Artin, A. Grothendieck and J.-L. Verdier, Théorie des topos et cohomologie étale des schémas (SGA 4), Tome 1, Lecture Notes in Mathematics 269, Springer, 1972](https://doi.org/10.1007/BFb0081551)
 
+### The n-th power map on the multiplicative group is surjective in the fppf topology for every n, and not in the étale topology when p divides n
+
+**Remember:** Exact as sheaves for flat coverings: a point of the quotient lifts after a flat, finitely presented, surjective change of base.
+
+*True by definition.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14L15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** An fppf covering of a scheme T is a family of flat morphisms Tᵢ → T, locally of finite presentation, whose images cover T. A sequence 0 → G′ → G → G″ → 0 of commutative group schemes over S is exact in the fppf topology if G′ is the kernel of G → G″ and each point of G″(T) lifts to G after pullback to the members of some fppf covering of T.
+
+**Problem.** For every n ≥ 1 and every scheme S, the sequence 0 → μₙ → 𝔾ₘ → 𝔾ₘ → 0 is exact in the fppf topology. Here 𝔾ₘ is the multiplicative group, μₙ is the group scheme of n-th roots of unity, and the second map is u ↦ uⁿ. If n is invertible on S, the sequence is also exact in the étale topology. Over 𝔽ₚ it is not: the unit t of 𝔽ₚ\[t, 1/t\] is not a p-th power on any étale covering.
+
+**How the definition helps.** The definition allows the covering that solves the equation. For a unit a of a ring A, the ring A\[x\]/(xⁿ − a) is free of rank n over A. So its spectrum is an fppf covering of Spec A, and on it a = xⁿ. This covering is étale only when n is invertible. Let B ≠ 0 be étale over A = 𝔽ₚ\[t, 1/t\]. Then dt is not zero in the differentials of B, while d(uᵖ) = p·uᵖ⁻¹du = 0, so t is not a p-th power in B (our own). In the same way, a flat surjective homomorphism G → G″ locally of finite presentation is surjective as a map of fppf sheaves: the pullback of G along a point T → G″ is a covering of T on which the point lifts (our own). The quotient of G by a finite flat closed subgroup scheme is a scheme (Wikipedia quote), so such sequences are plentiful.
+
+**Wikipedia:** [Group scheme](https://en.wikipedia.org/wiki/Group_scheme). It says: “However, if H is finite, flat, and closed in G, then the quotient is representable, and admits a canonical left G-action by translation.”
+
+**Paper or page:** [Étale Cohomology, Lemma 59.28.3](https://stacks.math.columbia.edu/tag/040N), [Étale Cohomology, Remark 59.28.4](https://stacks.math.columbia.edu/tag/040O), [Étale Cohomology, Lemma 59.28.1](https://stacks.math.columbia.edu/tag/03PL). It says: “For any n ∈ ℕ the sequence 0 → μ<sub>n,S</sub> → 𝔾<sub>m,S</sub> —(·)ⁿ→ 𝔾<sub>m,S</sub> → 0 is a short exact sequence of sheaves on the site (Sch/S)<sub>fppf</sub> and (Sch/S)<sub>syntomic</sub>. … Lemma 59.28.3 is false for the smooth, étale, or Zariski topology.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 040N (Étale Cohomology, Lemma 59.28.3)](https://stacks.math.columbia.edu/tag/040N)
+- [J. S. Milne, Étale Cohomology, Princeton Mathematical Series 33, Princeton University Press, 1980](https://doi.org/10.1515/9781400883981)
+
 ### The Nisnevich topology sits between the Zariski and étale topologies
 
 **Remember:** Étale covers that catch every point without changing its residue field.
@@ -4005,6 +4142,25 @@
 **Sources:**
 
 - [Yevsey Nisnevich, The completely decomposed topology on schemes and associated descent spectral sequences in algebraic K-theory, in: Algebraic K-Theory: Connections with Geometry and Topology, NATO ASI Ser. C 279, Kluwer (1989) 241–342](https://doi.org/10.1007/978-94-009-2399-7_11)
+
+### The torsors under μₙ over a field are the schemes xⁿ = a, classified by K× modulo n-th powers, also when the characteristic divides n
+
+**Remember:** A scheme on which G acts simply transitively and which has a point after a flat covering of the base.
+
+*True by definition.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14L15, 12G05. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let G be a group scheme over a scheme S that is affine, flat and locally of finite presentation. A G-torsor in the fppf topology is a scheme X over S with an action of G such that (g, x) ↦ (gx, x) is an isomorphism G × X → X × X, and such that X has a point over each member of some fppf covering of S: a family of flat morphisms Sᵢ → S, locally of finite presentation, whose images cover S. X is trivial if it is isomorphic to G acting on itself by translation.
+
+**Problem.** A G-torsor X is trivial exactly when it has a section S → X. For commutative G, the isomorphism classes of G-torsors match H¹(S, G), the first cohomology of G as an fppf sheaf. Let K be a field and μₙ the group scheme of n-th roots of unity. Every μₙ-torsor over K is X<sub>a</sub> = Spec K\[x\]/(xⁿ − a) for some a in K<sup>×</sup>, and X<sub>a</sub> ≅ X<sub>b</sub> exactly when a/b is an n-th power. So H¹(K, μₙ) ≅ K<sup>×</sup>/K<sup>×n</sup>, also when the characteristic p of K divides n. Over 𝔽ₚ(t) the torsor xᵖ = t is not trivial, yet it has no point over any separable extension.
+
+**How the definition helps.** A section s gives the map g ↦ gs from G to X, which is an isomorphism by the first condition. The quoted lemma says that H¹ classifies torsors of the sheaf G. The work is that such a sheaf torsor is a scheme, by descent along the covering, which needs G affine. For μₙ, the n-th power map on the multiplicative group 𝔾ₘ is surjective as a map of fppf sheaves, with kernel μₙ. Also H¹(K, 𝔾ₘ) = Pic(Spec K) = 0 (Hilbert's Theorem 90). So H¹(K, μₙ) is the cokernel of the n-th power map on K<sup>×</sup>, and X<sub>a</sub> is the fibre of that map over a (our own account; compare Stacks Lemma 59.28.5). Galois cohomology misses the case n = p: a separable closure holds no p-th root of unity other than 1, so its H¹ is zero.
+
+**Paper or page:** [Cohomology on Sites, Lemma 21.4.3](https://stacks.math.columbia.edu/tag/03AJ), [Groupoid Schemes, Lemma 39.11.2](https://stacks.math.columbia.edu/tag/0499), [Étale Cohomology, Lemma 59.28.5](https://stacks.math.columbia.edu/tag/040Q). It says: “Let 𝒞 be a site. Let ℋ be an abelian sheaf on 𝒞. There is a canonical bijection between the set of isomorphism classes of ℋ-torsors and H¹(𝒞, ℋ). … A pseudo G-torsor X is trivial if and only if the morphism X → S has a section.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 049A (Groupoid Schemes, Definition 39.11.3)](https://stacks.math.columbia.edu/tag/049A)
+- [J. S. Milne, Étale Cohomology, Princeton Mathematical Series 33, Princeton University Press, 1980](https://doi.org/10.1515/9781400883981)
 
 ### The trace formula writes every point count as a signed sum of nth powers of finitely many numbers
 
@@ -4664,6 +4820,82 @@
 
 - [Alexander Grothendieck, Éléments de géométrie algébrique IV, première partie, Publications Mathématiques de l'IHÉS 20 (1964), Théorème 1.8.4](https://doi.org/10.1007/BF02684747)
 
+### For a finite étale cover of proper varieties over a number field, all rational points of the base lift over one finite extension
+
+**Remember:** A finite étale cover is unramified, so the fibres over rational points are made of fields unramified outside one fixed finite set of primes.
+
+*True by definition. Confidence: medium.* MSC 14G05 (Rational points), 11G35, 14E20. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** A morphism φ : X → Y of varieties is finite étale if it is finite, flat and unramified. For Y connected, its degree d is the number of points in a fibre over an algebraically closed field. The fibre over a rational point y of Y is then Spec of a product of finite separable extensions of the base field, of total degree d: the residue fields of the points of X over y. A finite extension of a number field K is unramified outside a finite set S of primes of K if no prime outside S divides its relative discriminant.
+
+**Problem.** Let φ : X → Y be a finite étale morphism of proper varieties over a number field K. Then there is a finite set S of primes of K such that, for every point y in Y(K), the residue fields of the points of X over y are unramified outside S. So there is one finite extension L of K such that every point of Y(K) is the image of a point of X(L) (Chevalley and Weil). Proper is needed: the map x ↦ x² from the affine line minus 0 to itself is finite étale, and the point a lifts only over K(√a).
+
+**How the definition helps.** Étale means unramified, and a pullback of a finite étale map is again finite étale (our own account). Spread out: for a suitable finite set S, φ extends to a finite étale morphism of proper schemes over the ring 𝒪<sub>S</sub> of elements of K with denominators only at primes of S. The model of Y is proper, so by the valuative criterion the point y extends to a section over Spec 𝒪<sub>S</sub>. Pull the cover back along this section. The result is finite étale of degree d over Spec 𝒪<sub>S</sub>, so it is Spec of a product of rings of S-integers of fields that are unramified outside S. By the Hermite–Minkowski theorem, K has only finitely many extensions of degree at most d that are unramified outside S. Let L contain them all. The work is in that theorem and in spreading out.
+
+**Paper or page:** [Quantitative Chevalley-Weil theorem for curves](https://arxiv.org/abs/0908.1233). It says: “The classical Chevalley-Weil theorem asserts that for an étale covering of projective varieties over a number field K, the discriminant of the field of definition of the fiber over a K-rational point is uniformly bounded.”
+
+**Sources:**
+
+- [J.-P. Serre, Lectures on the Mordell–Weil Theorem, Aspects of Mathematics, Vieweg, 1997](https://doi.org/10.1007/978-3-663-10632-6)
+- [Y. Bilu, M. Strambi and A. Surroca, Quantitative Chevalley–Weil theorem for curves, Monatshefte für Mathematik 171 (2013) 1–32](https://doi.org/10.1007/s00605-013-0507-0)
+
+### Integral points depend on the model, and on a proper model every rational point is integral
+
+**Remember:** An S-integral point is a section of a model over the ring of S-integers: a solution whose coordinates have denominators only at the primes of S.
+
+*True by definition. Confidence: medium.* MSC 14G05 (Rational points), 11G35, 11D45. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let K be a number field and S a finite set of prime ideals of its ring of integers. The ring of S-integers 𝒪<sub>S</sub> holds the elements of K whose denominators involve only primes of S. Here a model over 𝒪<sub>S</sub> of a variety X over K is a separated scheme 𝒳 of finite type over 𝒪<sub>S</sub> whose generic fibre, the base change of 𝒳 to K, is X. An S-integral point of 𝒳 is a section of 𝒳 → Spec 𝒪<sub>S</sub>, that is, an element of 𝒳(𝒪<sub>S</sub>). For 𝒳 = Spec 𝒪<sub>S</sub>\[x₁, …, xₙ\]/(f₁, …, fₘ) these are the solutions with all coordinates in 𝒪<sub>S</sub>.
+
+**Problem.** The set of S-integral points depends on the model. The affine line over ℚ has the models Spec ℤ\[x\] and Spec ℤ\[y\] with y = x/2; their integral points are the integers and the even integers. But two models of X become isomorphic over 𝒪<sub>T</sub> for some finite set T that contains S, so finiteness of the T-integral points for every finite T does not depend on the model. If 𝒳 is proper over 𝒪<sub>S</sub>, then every K-rational point is S-integral: 𝒳(𝒪<sub>S</sub>) = X(K).
+
+**How the definition helps.** A point is a morphism, so an integral point is a morphism from Spec 𝒪<sub>S</sub>, and the valuative criterion applies (our own account). Let P be a K-point of the proper scheme 𝒳. For each prime 𝔭 outside S, the local ring of 𝒪<sub>S</sub> at 𝔭 is a discrete valuation ring, so P extends in exactly one way over this local ring. Each extension spreads to an open neighbourhood of 𝔭, because 𝒳 is of finite type, and two extensions agree where both exist, because 𝒳 is separated. So they glue to a section. For projective space this says: scale the coordinates until, at 𝔭, all are integral and one is a unit. The work is the valuative criterion. So integral points are a new notion only on varieties that are not proper, such as the affine curves of the quotation.
+
+**Wikipedia:** [Siegel's theorem on integral points](https://en.wikipedia.org/wiki/Siegel%27s_theorem_on_integral_points). It says: “For a smooth algebraic curve C of genus g defined over a number field K, presented in affine space in a given coordinate system, there are only finitely many points on C with coordinates in the ring of integers O of K, provided g &gt; 0.”
+
+**Sources:**
+
+- [M. Hindry and J. H. Silverman, Diophantine Geometry: An Introduction, Graduate Texts in Mathematics 201, Springer, 2000](https://doi.org/10.1007/978-1-4612-1210-2)
+
+### The closed points of a variety over a perfect field are the Galois orbits of its points over the algebraic closure
+
+**Remember:** A closed point of degree d is d conjugate points over the algebraic closure, seen as one; the index is the greatest common divisor of the degrees.
+
+*True by definition. Confidence: medium.* MSC 14G05 (Rational points), 14A10, 12F10. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let X be a variety over a field K, here a scheme of finite type over K, and let K̄ be an algebraic closure of K. A point x of X is closed exactly when its residue field κ(x) is a finite extension of K; this is a form of the Nullstellensatz. The degree of a closed point x is \[κ(x) : K\]. A K-rational point is a closed point of degree 1. The index of X is the greatest common divisor of the degrees of its closed points. A K̄-point of X is a morphism Spec K̄ → X over K, and the automorphisms of K̄ over K act on the set X(K̄) of these points.
+
+**Problem.** The image of each K̄-point of X is a closed point, and two K̄-points have the same image exactly when an automorphism of K̄ over K moves one to the other. Let K be perfect. Then the closed points of X are the orbits of Gal(K̄/K) on X(K̄), and the orbit of a closed point x has exactly \[κ(x) : K\] elements. On the affine line over ℚ, the point x² − 2 is the orbit {√2, −√2}, of degree 2. The conic x² + y² + z² = 0 over ℚ has no rational point and has the point (1 : i : 0) of degree 2, so its index is 2.
+
+**How the definition helps.** The bijection is close to the definition (our own account). The K̄-points over x are the embeddings of κ(x) in K̄ over K. Every such embedding extends to an automorphism of K̄, so the automorphisms permute them transitively. If K is perfect, κ(x) is separable over K, so there are \[κ(x) : K\] embeddings. Otherwise an orbit can be smaller: over 𝔽ₚ(t), the point xᵖ = t of the affine line has degree p and only one K̄-point. The work is the Nullstellensatz. The quoted lemma says more: a closed set of X<sub>K̄</sub> that the Galois group preserves comes from a closed set of X. The conic has index 2 and not 1, because by the Riemann–Roch theorem a conic with a closed point of odd degree has a rational point (our own).
+
+**Wikipedia:** [Scheme (mathematics)](https://en.wikipedia.org/wiki/Scheme_%28mathematics%29). It says: “The closed subscheme V(f(x)) contains the points in each characteristic p corresponding to Galois orbits of roots of f(x) in the algebraic closure 𝔽̄ₚ.”
+
+**Paper or page:** [Varieties, Lemma 33.7.10](https://stacks.math.columbia.edu/tag/038B). It says: “Then there exists a closed subset T ⊂ X whose inverse image in X<sub>k̄</sub> is T̄.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 038B (Varieties, Lemma 33.7.10)](https://stacks.math.columbia.edu/tag/038B)
+- [B. Poonen, Rational Points on Varieties, Graduate Studies in Mathematics 186, American Mathematical Society, 2017](https://doi.org/10.1090/gsm/186)
+
+### The first Galois cohomology set of the automorphism group classifies the forms of a quasi-projective variety, and the forms of the projective line are the conics
+
+**Remember:** A form of X is a variety over K that becomes isomorphic to X over a larger field L.
+
+*True by definition. Confidence: medium.* MSC 14G05 (Rational points), 12G05, 11E72. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let X be a variety over a field K, and let L be a finite Galois extension of K with group G. An L/K-form (or twist) of X is a variety Y over K such that Y<sub>L</sub> and X<sub>L</sub> are isomorphic over L. The group G acts on the group Aut(X<sub>L</sub>) of automorphisms of X<sub>L</sub> over L, through its action on coefficients. A 1-cocycle is a map σ ↦ a<sub>σ</sub> from G to Aut(X<sub>L</sub>) with a<sub>στ</sub> = a<sub>σ</sub>·σ(a<sub>τ</sub>). Two cocycles a and b are equivalent if b<sub>σ</sub> = c⁻¹·a<sub>σ</sub>·σ(c) for one c in Aut(X<sub>L</sub>). The set of classes is H¹(G, Aut(X<sub>L</sub>)).
+
+**Problem.** Let X be quasi-projective: an open subscheme of a projective variety. Then the L/K-forms of X, up to isomorphism over K, are in bijection with H¹(G, Aut(X<sub>L</sub>)). For the projective line, Aut(X<sub>L</sub>) is PGL₂(L), the invertible 2 × 2 matrices up to scalars, and the forms of the projective line are the smooth conics in the plane. Over ℝ there are two: the projective line and the conic x² + y² + z² = 0, which has no real point.
+
+**How the definition helps.** A form comes with an isomorphism f : X<sub>L</sub> → Y<sub>L</sub>, and a<sub>σ</sub> = f⁻¹·σ(f) measures how far f is from being defined over K. A short check shows that a is a cocycle and that its class depends only on Y. So the map from forms to H¹ is defined and one-to-one by the definitions alone (our own account, after Serre). The work is to show that every cocycle comes from a form. A cocycle gives a new action of G on X<sub>L</sub>, and Y is the quotient of X<sub>L</sub> by this action. This quotient exists when every orbit lies in an affine open set, which holds for quasi-projective varieties; this step is Galois descent. The conics need one more step (our own): a form of the projective line is a curve of genus 0, and the dual of its canonical bundle has degree 2 and embeds it in the plane as a conic.
+
+**Wikipedia:** [Severi–Brauer variety](https://en.wikipedia.org/wiki/Severi%E2%80%93Brauer_variety). It says: “They represent (at least if K is a perfect field) Galois cohomology classes in H¹(G(Kˢ/K),PGLₙ), where PGLₙ is the projective linear group, and n is one more than the dimension of the variety V.”
+
+**Sources:**
+
+- [J.-P. Serre, Galois Cohomology, Springer Monographs in Mathematics, Springer, 1997](https://doi.org/10.1007/978-3-642-59141-9)
+
 ### Products over closed points make arithmetic zeta multiply over pieces
 
 **Remember:** Partition the closed points, and the product splits into matching factors.
@@ -4750,6 +4982,25 @@
 
 - [Pullback Method with Applications to Severi-Brauer Fibrations](https://arxiv.org/abs/2410.15125v3)
 
+### For a proper variety the adelic points are the full product of the local points, and projective space satisfies weak approximation
+
+**Remember:** An adelic point is one local point at each place, integral at almost all places; weak approximation says that the rational points are dense in the product of the local points.
+
+*True by definition. Confidence: medium.* MSC 14G12 (Hasse principle, weak and strong approximation, Brauer-Manin obstruction), 11R56, 14G05. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let K be a number field. For each place v let K<sub>v</sub> be the completion of K at v, and for a finite place let 𝒪<sub>v</sub> be the ring of integers of K<sub>v</sub>. Let X be a variety over K with a model: a separated scheme 𝒳 of finite type over the ring of integers of K with finitely many primes inverted, whose base change to K is X. An adelic point of X is a family (x<sub>v</sub>) with x<sub>v</sub> in X(K<sub>v</sub>) for each place v, such that x<sub>v</sub> lies in 𝒳(𝒪<sub>v</sub>) for all but finitely many v. The set of adelic points, X(𝔸<sub>K</sub>), does not depend on the model. The variety X satisfies weak approximation if X(K) is dense in the product of the spaces X(K<sub>v</sub>) over all places v.
+
+**Problem.** If X is proper over K, then X(𝔸<sub>K</sub>) is the product of all the sets X(K<sub>v</sub>). Projective space ℙⁿ satisfies weak approximation: given finitely many places and a point of ℙⁿ(K<sub>v</sub>) at each of them, some point of ℙⁿ(K) is arbitrarily close to all of them. For the affine line, X(𝔸<sub>K</sub>) is the adele ring, which is smaller than the product of the fields K<sub>v</sub>. An elliptic curve E over ℚ with E(ℚ) finite does not satisfy weak approximation, because E(ℝ) is infinite.
+
+**How the definition helps.** For a proper variety the condition at almost all places is empty (our own account, after Conrad). A proper X has a proper model 𝒳, by spreading out. By the valuative criterion every point of X(K<sub>v</sub>) extends to a point of 𝒳(𝒪<sub>v</sub>), so 𝒳(𝒪<sub>v</sub>) = X(K<sub>v</sub>) at each place where the model is defined. For ℙⁿ the quoted theorem about the field K does the work. Write each given point with n + 1 homogeneous coordinates. For each i, choose an element of K close to the i-th coordinate at all the given places. These elements are the coordinates of the point wanted. The work is the existence of a proper model and the theorem for K. The Brauer–Manin set, which holds the closure of X(K), is a subset of X(𝔸<sub>K</sub>).
+
+**Wikipedia:** [Adele ring](https://en.wikipedia.org/wiki/Adele_ring). It says: “Embed K diagonally in K₁×⋯×K<sub>N</sub>. Then K is everywhere dense in K₁×⋯×K<sub>N</sub>.”
+
+**Sources:**
+
+- [B. Conrad, Weil and Grothendieck approaches to adelic points, L'Enseignement Mathématique 58 (2012) 61–97](https://doi.org/10.4171/LEM/58-1-3)
+- [B. Poonen, Rational Points on Varieties, Graduate Studies in Mathematics 186, American Mathematical Society, 2017](https://doi.org/10.1090/gsm/186)
+
 ### Tate–Shafarevich detects Hasse failures
 
 **Remember:** Keep the torsors that acquire an origin over every completion.
@@ -4767,6 +5018,25 @@
 **Sources:**
 
 - [Serge Lang and John Tate, Principal Homogeneous Spaces Over Abelian Varieties (1958)](https://doi.org/10.2307/2372778)
+
+### An abelian variety of dimension g over the field with q elements has at least (√q − 1)²ᵍ and at most (√q + 1)²ᵍ rational points
+
+**Remember:** The number of points is P(1), where P(n) is the degree of n minus Frobenius.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14G15 (Finite ground fields in algebraic geometry), 11G25, 11G10. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety of dimension g over the finite field 𝔽<sub>q</sub> (a proper, geometrically integral group scheme over 𝔽<sub>q</sub>). The Frobenius endomorphism F of A raises the coordinates of a point to the q-th power; the points that F fixes are the points of A(𝔽<sub>q</sub>). The degree of an endomorphism is its degree as a map if it is surjective, and 0 if not. The characteristic polynomial of an endomorphism α is the monic integer polynomial P of degree 2g with P(n) = deg(n − α) for all integers n.
+
+**Problem.** Let P be the characteristic polynomial of F, with complex roots a₁, …, a<sub>2g</sub>. Then \#A(𝔽<sub>q</sub>) = P(1) = (1 − a₁) ⋯ (1 − a<sub>2g</sub>). Every root has absolute value √q (Weil), so (√q − 1)<sup>2g</sup> ≤ \#A(𝔽<sub>q</sub>) ≤ (√q + 1)<sup>2g</sup>. So for q ≥ 5 every abelian variety of positive dimension over 𝔽<sub>q</sub> has a rational point other than 0. For q = 2 this can fail: the elliptic curve y² + y = x³ + x + 1 over 𝔽₂ has only the point at infinity. The Jacobian of y² + y = x⁵ over 𝔽₄₁ has P(1) = 1 − 9 + 71 − 369 + 1681 = 1375 points.
+
+**How the definition helps.** The definition of P by degrees turns the count into one value of P. The points of A(𝔽<sub>q</sub>) are the kernel of 1 − F. The differential of F is 0, because the derivative of x<sup>q</sup> is 0 in characteristic p. So 1 − F is étale, and its kernel has exactly deg(1 − F) = P(1) points (our own account, after Milne, chapter II, Theorem 1.1). The work is Weil's theorem that every root has absolute value √q, the Riemann hypothesis for abelian varieties. A polarization (an isogeny from A to its dual abelian variety that comes from an ample line bundle) gives an involution † of End(A) ⊗ ℚ with F†F = q, and the trace of α†α is positive for α ≠ 0. This forces each \|aᵢ\|² to be q. Then each factor \|1 − aᵢ\| lies between √q − 1 and √q + 1, and for q ≥ 5 the lower bound is above 1.
+
+**Wikipedia:** [Weil conjectures](https://en.wikipedia.org/wiki/Weil_conjectures). It says: “There are algebraic integers α₁,…,α₄ such that the polynomial P(x) = ∏<sub>j=1</sub><sup>4</sup> (x − α<sub>j</sub>) has coefficients in ℤ; M<sub>m</sub> := \|Jac(C/𝔽<sub>41ᵐ</sub>)\| = ∏<sub>j=1</sub><sup>4</sup> (1 − α<sub>j</sub>ᵐ) for all m ∈ ℕ; and \|α<sub>j</sub>\| = √41 for j = 1,…,4.”
+
+**Sources:**
+
+- [J. S. Milne, Abelian Varieties (v2.00), course notes, 2008](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+- [J. S. Milne, Abelian Varieties, in: G. Cornell and J. H. Silverman (editors), Arithmetic Geometry, Springer, 1986, 103–150](https://doi.org/10.1007/978-1-4613-8655-1_5)
 
 ### Connected groups have trivial finite-field torsors
 
@@ -4835,6 +5105,63 @@
 **Paper or page:** [Varieties, Lemma 33.36.3](https://stacks.math.columbia.edu/tag/0CC8), [Varieties, Lemma 33.36.2](https://stacks.math.columbia.edu/tag/0CC7), [Varieties, Definition 33.36.4](https://stacks.math.columbia.edu/tag/0CC9). It says: “Then the absolute frobenius F<sub>X</sub> : X → X is a universal homeomorphism, is integral, and induces purely inseparable residue field extensions.”
 
 **Sources:** none listed.
+
+### Good reduction makes the inertia group act trivially on ℓ-adic cohomology, so y² = x³ + p has bad reduction at every odd prime p
+
+**Remember:** The variety extends to a smooth proper scheme over the valuation ring.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14G20 (Local ground fields in algebraic geometry), 11G25, 14F20. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K and residue field k of characteristic p ≥ 0. A smooth proper variety X over K has good reduction if there is a smooth proper scheme 𝒳 over R whose generic fibre, its base change to K, is isomorphic to X. Otherwise X has bad reduction. Good reduction is a property of X, not of a chosen equation: y² = x³ + p⁶ is singular modulo p, but it is isomorphic to y² = x³ + 1, which is smooth modulo p for p ≥ 5.
+
+**Problem.** Let X have good reduction, and let ℓ be a prime different from p. Fix a separable closure K<sup>s</sup> of K. The inertia group is the subgroup of Gal(K<sup>s</sup>/K) that keeps an extension of the valuation and acts trivially on its residue field. It acts trivially on the étale cohomology groups Hⁱ of X over K<sup>s</sup> with coefficients ℤ/ℓⁿ, ℤ<sub>ℓ</sub> or ℚ<sub>ℓ</sub>. For example, for every odd prime p the elliptic curve y² = x³ + p over ℚₚ has bad reduction.
+
+**How the definition helps.** The definition makes the theorem possible to state, and the proof is deep. The smooth and proper base change theorems give the quoted lemma: for a smooth proper morphism and torsion coefficients of order prime to p, the specialization maps are isomorphisms. Over Spec R, they match the cohomology of X over K<sup>s</sup> with that of the special fibre, on which the inertia group acts trivially. Coefficients ℤ<sub>ℓ</sub> and ℚ<sub>ℓ</sub> follow by a limit over n (our own step). The example uses ℓ = 2, which differs from p because p is odd (our own). The points of order 2 are (r, 0) with r³ = −p, and H¹ with coefficients ℤ/2 is dual to the group they form with 0. The polynomial x³ + p is Eisenstein at p, also for p = 3, so r generates a ramified extension, and the inertia group moves r.
+
+**Wikipedia:** [Glossary of arithmetic and diophantine geometry](https://en.wikipedia.org/wiki/Glossary_of_arithmetic_and_diophantine_geometry), [Néron–Ogg–Shafarevich criterion](https://en.wikipedia.org/wiki/N%C3%A9ron%E2%80%93Ogg%E2%80%93Shafarevich_criterion). It says: “Good reduction refers to the reduced variety having the same properties as the original, for example, an algebraic curve having the same genus, or a smooth variety remaining smooth.”
+
+**Paper or page:** [Étale Cohomology, Lemma 59.94.4](https://stacks.math.columbia.edu/tag/0GKD), [Semistable Reduction, Definition 55.14.8](https://stacks.math.columbia.edu/tag/0CDJ). It says: “Then for every geometric point s̄ of S and every geometric point t̄ of Spec(𝒪<sup>sh</sup><sub>S, s̄</sub>) the specialization map sp : (Rf<sub>\*</sub>ℱ)<sub>s̄</sub> → (Rf<sub>\*</sub>ℱ)<sub>t̄</sub> is an isomorphism.”
+
+**Sources:**
+
+- [P. Deligne, Cohomologie étale (SGA 4½), Lecture Notes in Mathematics, Springer, 1977](https://doi.org/10.1007/BFb0091516)
+
+### Models exist but are not unique: ℙ¹ over R and the conic xy = πz² are two projective models of the projective line
+
+**Remember:** A model of X over R is a flat R-scheme of finite type whose generic fibre is X.
+
+*True by definition.* MSC 14G20 (Local ground fields in algebraic geometry), 14D10, 11G25. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K, residue field k and uniformizer π, a generator of the maximal ideal. A scheme 𝒳 over R has a generic fibre 𝒳<sub>K</sub>, its base change to K, and a special fibre 𝒳<sub>k</sub>, its base change to k. A model of a scheme X of finite type over K is a flat R-scheme 𝒳 of finite type with an isomorphism from X to 𝒳<sub>K</sub>. Over R, flat means that π is not a zero divisor on the functions of 𝒳. This is the convention of the Stacks Project; some books also ask for proper, normal or regular.
+
+**Problem.** Every closed subscheme X of projective space ℙⁿ over K has a projective model: its closure in ℙⁿ over R. Models are not unique, and the special fibre depends on the model. The projective line over K has the model ℙ¹ over R, whose special fibre is one line. It also has the model xy = πz² in ℙ² over R, whose special fibre is the pair of lines xy = 0.
+
+**How the definition helps.** Flatness makes existence a short check. On an affine piece Spec A of ℙⁿ over R, the closure is Spec A/I, where I holds the functions that vanish on X. So A/I is a subring of a K-algebra, and π is not a zero divisor on it (our own account of Stacks, Lemma 55.8.1). Flatness does not fix the special fibre. The conic xy = πz² is flat over R and has the K-point (1 : 0 : 0), so its generic fibre is a projective line. Projection from a point contracts one of its two lines onto ℙ¹ over R, so the conic is ℙ¹ over R blown up at a point of the special fibre (Stacks, Example 55.10.3). To get a model that X determines, one adds a condition such as regular and minimal, or stable.
+
+**Paper or page:** [Semistable Reduction, Section 55.8](https://stacks.math.columbia.edu/tag/0C2R), [Semistable Reduction, Lemma 55.8.1](https://stacks.math.columbia.edu/tag/0C2S), [Semistable Reduction, Example 55.10.3](https://stacks.math.columbia.edu/tag/0CA0). It says: “A model for V will mean a flat finite type morphism X → Spec(R) endowed with an isomorphism V → X<sub>K</sub> = X ×<sub>Spec(R)</sub> Spec(K). If X<sub>2</sub> is a model for V<sub>2</sub>, then the scheme theoretic image of V<sub>1</sub> → X<sub>2</sub> is a model for V<sub>1</sub>.”
+
+**Sources:**
+
+- [Q. Liu, Algebraic Geometry and Arithmetic Curves, Oxford Graduate Texts in Mathematics 6, Oxford University Press, 2002](https://doi.org/10.1093/oso/9780198502845.001.0001)
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+
+### On a proper model every K-point has exactly one reduction, and on projective space it is found by clearing denominators
+
+**Remember:** Extend the K-point to an R-point of the proper model, then restrict the R-point to the residue field.
+
+*True by definition.* MSC 14G20 (Local ground fields in algebraic geometry), 11G25, 14A15. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K, residue field k and uniformizer π. Let 𝒳 be a proper scheme over R with generic fibre X over K and special fibre 𝒳<sub>k</sub> over k. An R-point of 𝒳 is a morphism Spec R → 𝒳 over R. It restricts to a K-point of X and a k-point of 𝒳<sub>k</sub>. By the valuative criterion for proper morphisms, each K-point of X comes from exactly one R-point. The reduction map X(K) → 𝒳<sub>k</sub>(k) sends a K-point to the k-point of its R-point.
+
+**Problem.** For ℙⁿ over R, scale the coordinates of a K-point until all lie in R and one is a unit, then take residue classes. The result does not depend on the scaling. The reduction depends on the model. The points t = π and t = π² of the projective line both reduce to t = 0 on ℙ¹ over R. On the model xy = πz² in ℙ² over R, with t = x/z, they are (π : 1 : 1) and (π³ : 1 : π), and they reduce to the different points (0 : 1 : 1) and (0 : 1 : 0).
+
+**How the definition helps.** Proper is exactly what the definition needs. The existence half of the valuative criterion gives the R-point, and the uniqueness half, which is separatedness, makes the reduction well defined. For ℙⁿ, divide the coordinates by one of least valuation. The new coordinates lie in R and one is 1, and two such scalings differ by a unit of R (our own account). The work is the proof of the valuative criterion. Each half excludes a bad example (our own). On the affine line over R, which is not proper, the K-point 1/π has no reduction. Two copies of the affine line over R glued along their generic fibres form a scheme that is not separated, and there the K-point 0 has two reductions.
+
+**Wikipedia:** [Glossary of arithmetic and diophantine geometry](https://en.wikipedia.org/wiki/Glossary_of_arithmetic_and_diophantine_geometry), [Valuative criterion](https://en.wikipedia.org/wiki/Valuative_criterion). It says: “With a little extra sophistication, homogeneous coordinates allow clearing of denominators by multiplying by a common scalar. For a given, single point one can do this and not leave a common factor p.”
+
+**Sources:**
+
+- [Q. Liu, Algebraic Geometry and Arithmetic Curves, Oxford Graduate Texts in Mathematics 6, Oxford University Press, 2002](https://doi.org/10.1093/oso/9780198502845.001.0001)
 
 ### A closed subset of a product of intervals makes the Berkovich spectrum compact and Hausdorff
 
@@ -5269,6 +5596,27 @@
 - [J. Tate, Rigid analytic spaces, Inventiones Mathematicae 12 (1971) 257–289](https://doi.org/10.1007/BF01403307)
 - [S. Bosch, Lectures on Formal and Rigid Geometry, Lecture Notes in Mathematics 2105, Springer, 2014](https://doi.org/10.1007/978-3-319-04417-0)
 
+### A smooth proper variety over a number field has good reduction at all but finitely many primes
+
+**Remember:** A variety over K needs only finitely many coefficients, so it is defined over the ring of integers with finitely many primes inverted.
+
+*True by definition.* MSC 14G25 (Global ground fields in algebraic geometry), 14D10, 11G35. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let K be a number field with ring of integers 𝒪<sub>K</sub>. For a nonzero integer N, the ring 𝒪<sub>K</sub>\[1/N\] holds the elements of K whose denominators divide a power of N, and K is the union of these rings. To spread out a variety X over K is to choose N and a scheme 𝒳 of finite type over 𝒪<sub>K</sub>\[1/N\] whose generic fibre, the base change of 𝒳 to K, is X. The variety X has good reduction at a prime ideal 𝔭 if X is the generic fibre of a smooth proper scheme over the local ring of 𝒪<sub>K</sub> at 𝔭.
+
+**Problem.** Every variety X over K spreads out over 𝒪<sub>K</sub>\[1/N\] for some N. Two ways to spread out X become isomorphic after N is replaced by a multiple. If X is smooth and proper over K, then N can be chosen such that 𝒳 is smooth and proper over 𝒪<sub>K</sub>\[1/N\]. So X has good reduction at all primes outside a finite set. For the elliptic curve y² = x³ + p over ℚ, with p a prime, the projective equation is smooth over ℤ\[1/6p\], so the curve has good reduction at every prime other than 2, 3 and p.
+
+**How the definition helps.** Finitely many equations with finitely many coefficients define X, and the coefficients have finitely many denominators; let N be a multiple of all of them. For a closed subscheme of projective space this is the whole proof of the first claim (our own account). The quoted lemma says the same for all schemes: Spec K is the limit of the schemes Spec 𝒪<sub>K</sub>\[1/N\], so every scheme of finite presentation over K comes from one of them. The same lemma for morphisms gives the second claim. The work is to show that a property of the generic fibre holds over an open set of the base. The Stacks Project proves this for smooth and for proper morphisms (Limits of Schemes, Lemmas 32.8.9 and 32.13.1).
+
+**Wikipedia:** [Glossary of arithmetic and diophantine geometry](https://en.wikipedia.org/wiki/Glossary_of_arithmetic_and_diophantine_geometry). It says: “In general there will be a finite set S of primes for a given variety V, assumed smooth, such that there is otherwise a smooth reduced V<sub>p</sub> over Z/pZ.”
+
+**Paper or page:** [Limits of Schemes, Lemma 32.10.1](https://stacks.math.columbia.edu/tag/01ZM), [Limits of Schemes, Lemma 32.8.9](https://stacks.math.columbia.edu/tag/0C0C), [Limits of Schemes, Lemma 32.13.1](https://stacks.math.columbia.edu/tag/081F). It says: “For any morphism of finite presentation X → S there exists an index i ∈ I and a morphism of finite presentation X<sub>i</sub> → S<sub>i</sub> such that X ≅ X<sub>i, S</sub> as schemes over S.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 01ZM (Limits of Schemes, Lemma 32.10.1)](https://stacks.math.columbia.edu/tag/01ZM)
+- [A. Grothendieck, Éléments de géométrie algébrique IV: Étude locale des schémas et des morphismes de schémas, Troisième partie, Publications Mathématiques de l'IHÉS 28 (1966) 5–255](https://doi.org/10.1007/BF02684343)
+
 ### Finite covers detect Galois
 
 **Remember:** If every cover stays fixed, every algebraic j-invariant stays fixed.
@@ -5325,6 +5673,26 @@
 **Sources:**
 
 - [Nicholas M. Katz and Barry Mazur, Arithmetic Moduli of Elliptic Curves (1985)](https://doi.org/10.1515/9781400881710)
+
+### A geometrically connected generic fibre makes every fibre of an arithmetic surface connected
+
+**Remember:** An arithmetic surface is a normal integral scheme, projective and flat over a Dedekind domain, whose generic fibre is a smooth geometrically connected curve.
+
+*Rules out counterexamples.* MSC 14G40 (Arithmetic varieties and schemes; Arakelov theory; heights), 14D10, 11G30. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Conventions differ. Here R is a Dedekind domain that is not a field, with fraction field K. An arithmetic surface over R is an integral normal scheme 𝒳 with a projective flat morphism f: 𝒳 → Spec R whose generic fibre is a smooth curve over K that is geometrically connected: it stays connected over an algebraic closure of K. As Wikipedia reports, Silverman asks for an integral, normal, excellent scheme, flat and of finite type over R, and Liu asks for a regular fibred surface.
+
+**Problem.** Let f: 𝒳 → Spec R be an arithmetic surface. Then the only global functions on 𝒳 are the elements of R, and every fibre of f is connected, also after every extension of its residue field. Without the word "geometrically" this fails. Let R be ℤ localized at 5 and let R′ = R\[i\] with i² = −1. Then ℙ¹ over R′ is regular, projective and flat over R, and its generic fibre, ℙ¹ over ℚ(i), is connected. Its fibre over 5 is two disjoint projective lines over 𝔽₅, because −1 is a square modulo 5.
+
+**How the definition helps.** The condition excludes exactly this example, and with it the proof is short. A smooth, proper, geometrically connected curve over K has only the constants K as global functions. This is the last hypothesis of the quoted lemma (Stacks, Lemma 37.53.6), which then gives both claims. Its other hypotheses are that f is proper, R is normal, 𝒳 is reduced, and each component of 𝒳 dominates Spec R, which flatness gives. Normality of 𝒳 is not used (our own remark). The work is in the lemma, which rests on Zariski's connectedness theorem. In the example the generic fibre has the global functions ℚ(i), not ℚ (our own example).
+
+**Wikipedia:** [Arithmetic surface](https://en.wikipedia.org/wiki/Arithmetic_surface). It says: “An arithmetic surface is then a regular fibered surface over a Dedekind scheme of dimension one.”
+
+**Paper or page:** [More on Morphisms, Lemma 37.53.6](https://stacks.math.columbia.edu/tag/0AY8). It says: “Then f<sub>\*</sub>𝒪<sub>X</sub> = 𝒪<sub>S</sub> and f has geometrically connected fibres.”
+
+**Sources:**
+
+- [Q. Liu, Algebraic Geometry and Arithmetic Curves, Oxford Graduate Texts in Mathematics 6, Oxford University Press, 2002](https://doi.org/10.1093/oso/9780198502845.001.0001)
 
 ### Arithmetic principal divisors have degree zero
 
@@ -5399,6 +5767,24 @@
 **Sources:**
 
 - [Henri Gillet and Christophe Soulé, Arithmetic intersection theory (1990)](https://www.numdam.org/item/PMIHES_1990__72__93_0/)
+
+### The horizontal prime divisors of an arithmetic surface are the closures of the closed points of the generic fibre
+
+**Remember:** A prime divisor is vertical if it lies in one fibre and horizontal if it maps onto the base.
+
+*True by definition. Confidence: medium.* MSC 14G40 (Arithmetic varieties and schemes; Arakelov theory; heights), 14C20, 11G30. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let R be a Dedekind domain that is not a field, with fraction field K. Let 𝒳 be an integral scheme, proper and flat over R, whose generic fibre C is a smooth curve over K. A prime divisor on 𝒳 is an integral closed subscheme D of dimension 1. Its image in Spec R is closed and irreducible. So either D lies in the fibre over one maximal ideal, and D is vertical: a component of that fibre. Or D maps onto Spec R, and D is horizontal.
+
+**Problem.** Sending D to its generic point is a bijection from the horizontal prime divisors to the closed points of C, and its inverse takes the closure. The K-points of C match the sections Spec R → 𝒳. Now let R be a discrete valuation ring, let 𝒳 be regular, and let H⁰(C, 𝒪) = K. Then restriction gives an exact sequence 0 → ℤ → ℤⁿ → Pic(𝒳) → Pic(C) → 0. Here Pic is the group of line bundles up to isomorphism, and ℤⁿ is spanned by the components C<sub>i</sub> of the special fibre. The first map sends 1 to the whole fibre Σ m<sub>i</sub> C<sub>i</sub>, where m<sub>i</sub> is the multiplicity of C<sub>i</sub>.
+
+**How the definition helps.** The definition sorts the prime divisors by their image in Spec R, and the bijection is then a count of dimensions (our own account). A horizontal D is integral and dominates Spec R, so its generic fibre is one point, a closed point of C. Conversely, the closure of a closed point of C is integral of dimension 1 and maps onto Spec R. A K-point extends to exactly one section by the valuative criterion at each maximal ideal. The quoted sequence says that restriction to C forgets exactly the vertical divisors, and that the whole fibre is the divisor of a uniformizer. The work is in its proof, which needs 𝒳 regular to turn divisors into line bundles.
+
+**Paper or page:** [Semistable Reduction, Lemma 55.9.5](https://stacks.math.columbia.edu/tag/0C63). It says: “In Situation 55.9.3 there is an exact sequence 0 → ℤ → ℤ<sup>⊕n</sup> → Pic(X) → Pic(C) → 0 where the first map sends 1 to (m<sub>1</sub>, …, m<sub>n</sub>) and the second maps sends the ith basis vector to 𝒪<sub>X</sub>(C<sub>i</sub>).”
+
+**Sources:**
+
+- [Q. Liu, Algebraic Geometry and Arithmetic Curves, Oxford Graduate Texts in Mathematics 6, Oxford University Press, 2002](https://doi.org/10.1093/oso/9780198502845.001.0001)
 
 ### Zero mean fixes Green functions
 
@@ -5528,6 +5914,44 @@ $$”
 - [Pierre Deligne, David Mumford, The irreducibility of the space of curves of given genus, Publ. Math. IHÉS 36 (1969) 75–109](https://doi.org/10.1007/BF02684599)
 - [William Fulton, Rahul Pandharipande, Notes on stable maps and quantum cohomology, 1996, arXiv:alg-geom/9608011](https://arxiv.org/abs/alg-geom/9608011)
 
+### The stable model commutes with every extension of the valuation ring, and the minimal regular model does not
+
+**Remember:** A stable curve is a connected curve of genus at least 2 with only nodes, in which each smooth projective line meets the other components in at least three points.
+
+*True by definition. Confidence: medium.* MSC 14H10 (Families, moduli of curves (algebraic)), 11G20, 14H25. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let k be a field with algebraic closure k̄, and let g ≥ 2. A stable curve of genus g over k is a proper curve that over k̄ is connected and reduced, has only nodes (points where two smooth branches cross) as singular points, has arithmetic genus g, and in which each component that is a smooth projective line meets the other components in at least three points. Let R be a discrete valuation ring with fraction field K and residue field k, and let C be a smooth, projective, geometrically connected curve of genus g over K. A stable model of C is a proper flat R-scheme with generic fibre C and a stable special fibre.
+
+**Problem.** A stable model of C is unique if it exists (Deligne and Mumford). Let R′ be a discrete valuation ring that contains R, whose maximal ideal lies over that of R, with fraction field K′. Then the base change of the stable model to R′ is the stable model of C over K′. So if the stable model over R is not smooth, C has bad reduction over every such R′. The minimal regular model does not commute with ramified extensions: xy = π is regular, and with π = ϖ² it becomes xy = ϖ², which is not regular.
+
+**How the definition helps.** Given uniqueness, the claim on base change holds by definition (our own account). Stable asks for proper and flat, and for conditions on the special fibre over an algebraically closed field. Base change keeps proper and flat, and it only enlarges the residue field of the special fibre. So the base change is a stable model, and by uniqueness it is the stable model. A smooth proper model over R′ would have a smooth connected special fibre of genus g ≥ 2, so it would be a stable model, and so this base change, which is not smooth. The work is the uniqueness. The condition on projective lines is needed for it: it excludes the lines that a blow-up adds.
+
+**Wikipedia:** [Stable curve](https://en.wikipedia.org/wiki/Stable_curve). It says: “The condition that the automorphism group is finite can be replaced by the condition that it is not of arithmetic genus one and every non-singular rational component meets the other components in at least 3 points (Deligne &amp; Mumford 1969).”
+
+**Paper or page:** [Moduli of Curves, Definition 109.22.2](https://stacks.math.columbia.edu/tag/0E75). It says: “We say f is a stable family of curves if X → S is a prestable family of curves, and X<sub>s</sub> has genus ≥ 2 and does not have a rational tails or bridges for all s ∈ S.”
+
+**Sources:**
+
+- [P. Deligne and D. Mumford, The irreducibility of the space of curves of given genus, Publications Mathématiques de l'IHÉS 36 (1969) 75–109](https://doi.org/10.1007/BF02684599)
+
+### A node of thickness n is a regular point exactly when n = 1, and resolving it adds a chain of n − 1 projective lines
+
+**Remember:** Near the node the surface is xy = c, and the thickness is the valuation of c.
+
+*True by definition.* MSC 14H20 (Singularities of curves, local rings), 11G20, 14B05. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with uniformizer π, valuation v and residue field k. Let 𝒳 be a flat R-scheme of finite type whose fibres are curves and whose generic fibre is smooth. A node P of the special fibre is split if P is a k-point and the two branches through P are defined over k. Then the completed local ring of 𝒳 at P is R̂\[\[x, y\]\]/(xy − c), where R̂ is the completion of R and c is a nonzero element of its maximal ideal. The thickness of the node is n = v(c) ≥ 1. So near P the scheme 𝒳 looks like xy = πⁿ.
+
+**Problem.** P is a regular point of 𝒳 exactly when n = 1. For n ≥ 2, blow up P. When n = 2, one projective line replaces P, and the surface is regular along it. When n ≥ 3, two projective lines replace P, and they cross at one new node of thickness n − 2. So ⌊n/2⌋ blow-ups make 𝒳 regular near P, and they put a chain of n − 1 projective lines over k between the two old branches. On a regular proper model each line of the chain has self-intersection −2.
+
+**How the definition helps.** The definition is made so that "regular" reads "thickness 1". The maximal ideal at P is generated by x, y and π, and the dimension is 2. If n = 1, then π is a unit times xy, so x and y generate it. If n ≥ 2, then xy − c lies in the square of the maximal ideal of R̂\[\[x, y\]\], so three generators are needed. In the blow-up of xy = πⁿ, the chart x = πx′, y = πy′ gives x′y′ = πⁿ⁻², and the other charts are regular (Stacks, Example 55.14.1). Induction gives n − 1 lines. Each has multiplicity 1, meets its two neighbours once and meets the whole fibre with number 0, so its self-intersection is −2 (our own). The work is the normal form xy = c of a split node (Liu; Stacks, Lemma 55.14.2 gives the étale local form).
+
+**Paper or page:** [Semistable Reduction, Example 55.14.1](https://stacks.math.columbia.edu/tag/0CDC), [Semistable Reduction, Lemma 55.14.2](https://stacks.math.columbia.edu/tag/0CDD). It says: “If n = 1, then X is regular, but if n &gt; 1, then X is not regular as (x, y) no longer generate the maximal ideal 𝔪 = (π, x, y).”
+
+**Sources:**
+
+- [Q. Liu, Algebraic Geometry and Arithmetic Curves, Oxford Graduate Texts in Mathematics 6, Oxford University Press, 2002](https://doi.org/10.1093/oso/9780198502845.001.0001)
+
 ### Arithmetic genus makes Riemann–Roch hold on singular Gorenstein curves
 
 **Remember:** Use the genus from cohomology, and singular curves obey Riemann–Roch too.
@@ -5545,6 +5969,82 @@ $$”
 **Sources:**
 
 - [Robin Hartshorne, Generalized divisors on Gorenstein curves and a theorem of Noether, Journal of Mathematics of Kyoto University 26 (1986) 375–386](https://doi.org/10.1215/kjm/1250520873)
+
+### The genus of a nodal curve is the sum of the genera of its normalized components plus the number of independent cycles of its dual graph
+
+**Remember:** One vertex for each component and one edge for each node, joining the components that carry the two branches at the node.
+
+*True by definition. Confidence: medium.* MSC 14H20 (Singularities of curves, local rings), 14H10, 11G20. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let k be an algebraically closed field. Let X be a connected semistable curve over k: a connected proper curve that is reduced and has only nodes, points where two smooth branches cross, as singular points. The dual graph Γ of X has one vertex for each irreducible component X<sub>i</sub> and one edge for each node. The edge joins the components that carry the two branches; it is a loop when both lie on one component. Label the vertex of X<sub>i</sub> by the genus g<sub>i</sub> of its normalization Y<sub>i</sub>, a smooth curve. If X has c components and d nodes, Γ has b = d − c + 1 independent cycles.
+
+**Problem.** The arithmetic genus of X, the dimension of H¹(X, 𝒪), is g<sub>1</sub> + … + g<sub>c</sub> + b. More exactly, there is an exact sequence 0 → H¹(Γ, k) → H¹(X, 𝒪) → ⊕ H¹(Y<sub>i</sub>, 𝒪) → 0, where H¹(Γ, k) is the cohomology of the graph, of dimension b. For example, a cycle of n projective lines has genus 0 + 1 = 1, and two curves of genus 1 that cross at one point give genus 2.
+
+**How the definition helps.** The graph is defined so that its cochain complex compares functions on the components at the nodes. Let ν: Y → X be the normalization, the disjoint union of the Y<sub>i</sub>. A function on Y comes from X exactly when it takes the same value at the two points over each node. So there is an exact sequence of sheaves 0 → 𝒪<sub>X</sub> → ν∗𝒪<sub>Y</sub> → ⊕ k → 0, with one copy of k at each node. On H⁰ the last map sends a function on the vertices to its differences along the edges: the cochain complex of Γ, with kernel k and cokernel H¹(Γ, k). As ν is finite, the long exact sequence gives the claim (our own account). The label must be the genus of the normalization: the nodal cubic has one vertex with label 0 and one loop.
+
+**Wikipedia:** [Moduli of algebraic curves](https://en.wikipedia.org/wiki/Moduli_of_algebraic_curves). It says: “The total genus g is the sum of the g<sub>v</sub> plus the number of closed cycles in the graph.”
+
+**Sources:**
+
+- [Q. Liu, Algebraic Geometry and Arithmetic Curves, Oxford Graduate Texts in Mathematics 6, Oxford University Press, 2002](https://doi.org/10.1093/oso/9780198502845.001.0001)
+
+### A curve of genus at least 1 has exactly one minimal regular model, but the projective line has many relatively minimal models
+
+**Remember:** Relatively minimal: a regular proper model with no exceptional curve left to contract. Minimal: every regular proper model maps to it.
+
+*Makes the theorem clean to state or prove.* MSC 14H25 (Arithmetic ground fields for curves), 14E30, 11G20. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K and uniformizer π. Let C be a smooth projective curve over K with H⁰(C, 𝒪) = K. A regular proper model of C is a regular scheme, proper and flat over R, with generic fibre C. A morphism of models is a morphism over R that is the identity on C. An exceptional curve is a curve in the special fibre that a morphism of models contracts to a regular point. A regular proper model is relatively minimal if it has no exceptional curve, and minimal if every regular proper model maps to it. The Stacks Project calls the first a minimal model.
+
+**Problem.** Every regular proper model maps to a relatively minimal one. If C has genus at least 1, the relatively minimal model is unique up to isomorphism, and it is minimal, so its special fibre depends only on C. In genus 0 this fails. ℙ¹ over R with coordinate t and ℙ¹ over R with coordinate t/π are two relatively minimal models of the projective line over K, and the identity of the generic fibre extends to a morphism in neither direction.
+
+**How the definition helps.** The two definitions separate two questions: can more be contracted, and does the order of the contractions matter? Given a regular proper model, which exists by resolution of singularities, existence is short. Contract exceptional curves one at a time by Castelnuovo's criterion; each step removes a component of the special fibre. The work is in uniqueness (Stacks, Lemmas 55.10.1 and 55.10.2). If two relatively minimal models differ, a regular model that maps to both has two exceptional curves that meet, and then C has genus 0 (Stacks, Lemma 55.9.11). The conic xy = πz² in ℙ² over R is this case: contracting either line gives one of the two models above (Stacks, Example 55.10.3).
+
+**Paper or page:** [Semistable Reduction, Lemma 55.10.1](https://stacks.math.columbia.edu/tag/0C6B), [Semistable Reduction, Lemma 55.10.2](https://stacks.math.columbia.edu/tag/0C9Z), [Semistable Reduction, Example 55.10.3](https://stacks.math.columbia.edu/tag/0CA0), [Semistable Reduction, Lemma 55.9.11](https://stacks.math.columbia.edu/tag/0C6A). It says: “Let C be a smooth projective curve over K with H⁰(C, 𝒪<sub>C</sub>) = K and genus &gt; 0. There is a unique minimal model for C.”
+
+**Sources:**
+
+- [S. Lichtenbaum, Curves over discrete valuation rings, American Journal of Mathematics 90 (1968), starting on page 380](https://doi.org/10.2307/2373535)
+- [T. Chinburg, Minimal models for curves over Dedekind rings, in: G. Cornell and J. H. Silverman (editors), Arithmetic Geometry, Springer, 1986, 309–326](https://doi.org/10.1007/978-1-4613-8655-1_13)
+
+### Every curve gets semistable reduction after a finite separable extension of K, and y² = x³ + p shows that the extension is needed
+
+**Remember:** A semistable curve is reduced with only nodes as singular points, and semistable reduction means that some proper model has such a special fibre.
+
+*Makes the theorem clean to state or prove.* MSC 14H25 (Arithmetic ground fields for curves), 11G20, 14D06. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let k be a field with algebraic closure k̄. A node of a curve over k̄ is a point where two smooth branches cross. A semistable curve over k is a proper curve that over k̄ is reduced and has only nodes as singular points. Let R be a discrete valuation ring with fraction field K and residue field k, and let C be a smooth projective curve over K with H⁰(C, 𝒪) = K. C has semistable reduction if some proper flat R-scheme with generic fibre C has a semistable special fibre. For an abelian variety the word has another meaning.
+
+**Problem.** Semistable reduction theorem. There is a finite separable extension K′ of K such that C over K′ has semistable reduction at every discrete valuation ring of K′ over R. Deligne and Mumford first proved it for genus at least 2; the Stacks Project proves it for every genus. For a prime p ≥ 5 the elliptic curve y² = x³ + p over ℚₚ does not have semistable reduction. Over ℚₚ(ϖ) with ϖ⁶ = p, the substitution x = ϖ²x′, y = ϖ³y′ gives y′² = x′³ + 1, which has good reduction.
+
+**How the definition helps.** The definition allows the mildest singular points that cannot be avoided, so a theorem with no exceptions becomes possible. The proof is deep. Deligne and Mumford reduce it to Grothendieck's semistable reduction theorem for the Jacobian of C. The Stacks Project follows Artin and Winters, who study the special fibre of a regular model (Theorem 55.18.1). The example is our own. The closure of y² = x³ + p in the projective plane over ℤₚ is regular: x and y generate the maximal ideal at the cusp of the special fibre, which is smooth elsewhere. That fibre is one cuspidal cubic and contains no exceptional curve, so the model is minimal. By Stacks, Lemma 55.14.5, semistable reduction would force every minimal model to have only nodes.
+
+**Wikipedia:** [Semistable reduction theorem](https://en.wikipedia.org/wiki/Semistable_reduction_theorem). It says: “The important semistable reduction theorem for algebraic curves was first proved by Deligne and Mumford.”
+
+**Paper or page:** [Semistable Reduction, Theorem 55.18.1](https://stacks.math.columbia.edu/tag/0CDN), [Semistable Reduction, Definition 55.14.6](https://stacks.math.columbia.edu/tag/0CDH), [Semistable Reduction, Lemma 55.14.5](https://stacks.math.columbia.edu/tag/0CDG). It says: “Then there exists an extension of discrete valuation rings R ⊂ R′ which induces a finite separable extension of fraction fields K′/K such that C<sub>K′</sub> has semistable reduction.”
+
+**Sources:**
+
+- [P. Deligne and D. Mumford, The irreducibility of the space of curves of given genus, Publications Mathématiques de l'IHÉS 36 (1969) 75–109](https://doi.org/10.1007/BF02684599)
+- [M. Artin and G. Winters, Degenerate fibres and stable reduction of curves, Topology 10 (1971) 373–383](https://doi.org/10.1016/0040-9383(71)90028-0)
+
+### Every smooth projective curve over K has a regular proper model over R
+
+**Remember:** A regular model is a flat model over R whose local rings are all regular, also at the singular points of the special fibre.
+
+*Makes the theorem clean to state or prove.* MSC 14H25 (Arithmetic ground fields for curves), 14E15, 11G20. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K and uniformizer π. Let C be a smooth projective curve over K with H⁰(C, 𝒪) = K. A model of C is a flat R-scheme 𝒳 of finite type with generic fibre C. A regular model is a model that is a regular scheme: at each point, the maximal ideal of the local ring has as many generators as the dimension of the ring. This is a condition on 𝒳, not on its special fibre. If 6 is nonzero in K, the model y² = x³ + π is regular at the cusp of its special fibre, because x and y generate the maximal ideal there. The model y² = x³ + π² is not.
+
+**Problem.** C has a regular proper model over R. More exactly, take any proper model, for example the closure of C in a projective space over R. Normalize it, blow up a singular point, normalize again, and repeat. After finitely many steps the result is regular (Lipman). Every regular proper model is projective over R.
+
+**How the definition helps.** The definition makes the statement possible, and the proof is hard. Smooth would be too strong: a curve with bad reduction has no smooth proper model. Regular is enough to give every divisor a line bundle, and so intersection numbers (our own remark). The work is the resolution of singularities of surfaces. Lipman's theorem (Stacks, Theorem 54.14.5) resolves an integral Noetherian surface by normalized blow-ups when its normalization is finite and has finitely many singular points, each with a normal completed local ring. The Stacks Project checks this for any model of a smooth curve (Lemma 55.8.3). A proper scheme over R that is regular of dimension 2 is projective (Stacks, Lemma 54.16.11).
+
+**Paper or page:** [Semistable Reduction, Lemma 55.8.3](https://stacks.math.columbia.edu/tag/0C2U), [Resolution of Surfaces, Theorem 54.14.5](https://stacks.math.columbia.edu/tag/0BGP), [Resolution of Surfaces, Lemma 54.16.11](https://stacks.math.columbia.edu/tag/0C5P). It says: “Let X be a model of a smooth curve C over K. Then there exists a resolution of singularities of X and any resolution is a model of C.”
+
+**Sources:**
+
+- [J. Lipman, Desingularization of two-dimensional schemes, Annals of Mathematics 107 (1978), starting on page 151](https://doi.org/10.2307/1971141)
 
 ### Tame covers obey the Riemann–Hurwitz count, so the affine line in characteristic p has no tame covers
 
@@ -5564,6 +6064,27 @@ $$”
 
 - [A. Grothendieck and M. Raynaud, Revêtements étales et groupe fondamental (SGA 1), Lecture Notes in Mathematics 224, Springer, 1971](https://doi.org/10.1007/BFb0058656)
 
+### A curve of genus g ≥ 1 with a rational point embeds in its Jacobian, and its g-th symmetric power is birational to the Jacobian
+
+**Remember:** The Jacobian is the abelian variety whose points are the line bundles of degree 0 on the curve; the Abel–Jacobi map sends x to the class of x minus the base point.
+
+*Makes the theorem clean to state or prove.* MSC 14H40 (Jacobians, Prym varieties), 14K30. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let C be a smooth, projective, geometrically connected curve of genus g over a field k, with a rational point P. The Jacobian J of C is the abelian variety over k (a proper, geometrically integral group scheme) that represents families of line bundles of degree 0 on C. A morphism T → J is a line bundle on C × T of degree 0 on each fibre C × t, up to line bundles pulled back from T. So J(k) = Pic⁰(C), the group of line bundles of degree 0 on C, and J has dimension g. The Abel–Jacobi map f : C → J sends x to the class of 𝒪((x) − (P)).
+
+**Problem.** Assume g ≥ 1. Then the Abel–Jacobi map f : C → J is a closed immersion. Let Symᵍ(C) be the g-th symmetric power of C, whose points are the effective divisors of degree g. The map Symᵍ(C) → J that sends D to the class of 𝒪(D − gP) is surjective and birational. So J is the only abelian variety birational to Symᵍ(C). For g = 1 the map f is an isomorphism: a curve of genus 1 with a rational point is its own Jacobian, so it is a group.
+
+**How the definition helps.** Because J represents families, the map from Symʳ(C) to J has known fibres: two effective divisors have the same image exactly when they are linearly equivalent. If f(x) = f(y) with x ≠ y, then (x) − (y) is the divisor of a function of degree 1, so C ≅ ℙ¹ and g = 0. So f is one-to-one for g ≥ 1, and a look at tangent spaces shows that it is a closed immersion. By the Riemann–Roch theorem a general effective divisor of degree g is the only effective divisor in its class. So the map from Symᵍ(C) is one-to-one on a dense open set, and both sides have dimension g (our own account, after Milne's notes, chapter III, Proposition 2.3 and Theorem 5.1). The work is the existence of J: one must show that the functor is representable.
+
+**Wikipedia:** [Jacobian variety](https://en.wikipedia.org/wiki/Jacobian_variety). It says: “If p is a point of C, then the curve C can be mapped to a subvariety of J with the given point p mapping to the identity of J, and C generates J as a group.”
+
+**Paper or page:** [Picard Schemes of Curves, Lemma 44.6.7](https://stacks.math.columbia.edu/tag/0BA0). It says: “Let k be a separably closed field. Let X be a smooth projective curve of genus g over k. … the morphism Hilbᵍ<sub>X/k</sub> → Picᵍ<sub>X/k</sub> is birational.”
+
+**Sources:**
+
+- [J. S. Milne, Abelian Varieties (v2.00), course notes, 2008](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+- [J. S. Milne, Jacobian Varieties, in: G. Cornell and J. H. Silverman (editors), Arithmetic Geometry, Springer, 1986, 167–212](https://doi.org/10.1007/978-1-4613-8655-1_7)
+
 ### Keeping the principal polarization lets the Jacobian determine the curve
 
 **Remember:** The torus alone forgets; the pairing of loops remembers.
@@ -5581,6 +6102,27 @@ $$”
 **Sources:**
 
 - [A. Andreotti, On a theorem of Torelli, American Journal of Mathematics 80 (1958), no. 4, 801–828](https://doi.org/10.2307/2372835)
+
+### Line bundles of degree 0 on a nodal cubic form the multiplicative group, and on a cuspidal cubic the additive group
+
+**Remember:** The generalized Jacobian is the group of line bundles of degree 0 on each component of a curve that may be singular.
+
+*True by definition.* MSC 14H40 (Jacobians, Prym varieties), 14K30, 14H20. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let C be a reduced, connected, projective curve over an algebraically closed field k, possibly singular. Pic(C) is the group of line bundles on C up to isomorphism, and Pic⁰(C) is the subgroup of those of degree 0 on every irreducible component. The generalized Jacobian of C is Pic⁰(C) with its structure of a connected commutative algebraic group. For a smooth curve it is the Jacobian, an abelian variety (a proper connected group variety).
+
+**Problem.** Let C′ → C be the normalization. If the only singular points of C are nodes (ordinary double points), then Pic⁰(C) is an extension of the abelian variety Pic⁰(C′) by a torus of dimension δ − c + 1, a product of copies of the multiplicative group 𝔾ₘ. Here C has δ nodes and c irreducible components. For the nodal cubic y² = x³ + x² (characteristic not 2), C′ is the projective line and Pic⁰(C) ≅ 𝔾ₘ. For the cuspidal cubic y² = x³, Pic⁰(C) ≅ 𝔾ₐ, the additive group.
+
+**How the definition helps.** Pic(C) is H¹ of the sheaf of invertible functions, so the computation is one exact sequence (our own account; the quoted lemmas do one node and one cusp). Rosenlicht built these groups in another way, from a smooth curve and a modulus. An invertible function on C near a node is an invertible function on C′ with the same value at the two points above the node. So the quotient of the two sheaves is a copy of k<sup>×</sup> at each node, and cohomology gives 1 → k<sup>×</sup> → (k<sup>×</sup>)ᶜ → (k<sup>×</sup>)<sup>δ</sup> → Pic(C) → Pic(C′) → 0. The image of (k<sup>×</sup>)ᶜ has dimension c − 1, which leaves a torus of dimension δ − c + 1. For the nodal cubic, δ = c = 1, so Pic⁰(C) = k<sup>×</sup>. At a cusp the condition is that the derivative of the function at the point is 0, the quotient is (k, +), and Pic⁰(C) = k. The work is to construct the Picard scheme, which makes these isomorphisms of algebraic groups.
+
+**Wikipedia:** [Generalized Jacobian](https://en.wikipedia.org/wiki/Generalized_Jacobian). It says: “Generalized Jacobians of a curve are extensions of the Jacobian of the curve by a commutative affine algebraic group, giving nontrivial examples of Chevalley's structure theorem.”
+
+**Paper or page:** [Algebraic Curves, Lemma 53.15.5](https://stacks.math.columbia.edu/tag/0C1M), [Algebraic Curves, Lemma 53.15.6](https://stacks.math.columbia.edu/tag/0C1N). It says: “If f : X′ → X is the glueing of two points a, b as in Example 53.15.2, then there is an exact sequence k<sup>\*</sup> → Pic(X) → Pic(X′) → 0. The first map is zero if a and b are on different connected components of X′ and injective if X′ is proper and a and b are on the same connected component of X′.”
+
+**Sources:**
+
+- [M. Rosenlicht, Generalized Jacobian varieties, Annals of Mathematics 59 (1954), first page 505](https://doi.org/10.2307/1969715)
+- [J.-P. Serre, Algebraic Groups and Class Fields, Graduate Texts in Mathematics 117, Springer, 1988](https://doi.org/10.1007/978-1-4612-1035-1)
 
 ### Reading theta parity as an Arf invariant counts the even theta characteristics
 
@@ -5702,6 +6244,24 @@ $$”
 **Sources:**
 
 - [An Elementary Formal Proof of the Group Law on Weierstrass Elliptic Curves in any Characteristic, arXiv:2302.10640 (2023)](https://arxiv.org/abs/2302.10640v2)
+
+### Pullback of the invariant differential is additive, so multiplication by n is separable exactly when the characteristic does not divide n
+
+**Remember:** The differential dx/(2y + a₁x + a₃): it has no zeros or poles, and no translation changes it.
+
+*True by definition.* MSC 14H52 (Elliptic curves), 11G05, 14L15. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let E be an elliptic curve over a field K with Weierstrass equation y² + a₁xy + a₃y = x³ + a₂x² + a₄x + a₆. Its invariant differential is ω = dx/(2y + a₁x + a₃). It is a regular differential form with no zeros and no poles on E, and every regular differential form on E is a constant multiple of it. It is invariant under translation: for every point Q, the map τ(P) = P + Q satisfies τ<sup>\*</sup>ω = ω, where τ<sup>\*</sup> is the pullback of differential forms.
+
+**Problem.** For two morphisms φ and ψ from an elliptic curve E′ to E, (φ + ψ)<sup>\*</sup>ω = φ<sup>\*</sup>ω + ψ<sup>\*</sup>ω. So multiplication by a nonzero integer n satisfies \[n\]<sup>\*</sup>ω = nω. A nonconstant map of curves is separable exactly when the pullback of a nonzero differential form is not zero. So \[n\] is separable exactly when the characteristic of K does not divide n, and then E has exactly n² points of order dividing n over the algebraic closure of K. Over a finite field 𝔽<sub>q</sub> the Frobenius map Fr has Fr<sup>\*</sup>ω = 0. So 1 − Fr is separable, and the number of points of E over 𝔽<sub>q</sub> is the degree of 1 − Fr.
+
+**How the definition helps.** Invariance makes φ ↦ φ<sup>\*</sup>ω additive, and this turns separability into arithmetic in K. On E × E let μ be the addition map and p₁, p₂ the projections. Invariance under translation in each variable gives μ<sup>\*</sup>ω = p₁<sup>\*</sup>ω + p₂<sup>\*</sup>ω, and the pullback by the pair (φ, ψ) gives the formula (our own account). The work is to prove that ω has no zeros or poles and is invariant. For invariance, τ<sup>\*</sup>ω is again regular, so τ<sup>\*</sup>ω = c(Q)ω. The function Q ↦ c(Q) is regular on the projective curve E, so it is constant, and it is 1 at the zero point. The quoted lemma is the general fact: the differentials of a group scheme are pulled back from the identity section.
+
+**Paper or page:** [Groupoid Schemes, Lemma 39.6.3](https://stacks.math.columbia.edu/tag/047I). It says: “Let (G, m, e, i) be a group scheme over the scheme S. Denote f : G → S the structure morphism. Then there exist canonical isomorphisms Ω<sub>G/S</sub> ≅ f\*𝒞<sub>S/G</sub> ≅ f\*e\*Ω<sub>G/S</sub> where 𝒞<sub>S/G</sub> denotes the conormal sheaf of the immersion e. In particular, if S is the spectrum of a field, then Ω<sub>G/S</sub> is a free 𝒪<sub>G</sub>-module.”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
 
 ### The Hasse invariant makes supersingularity one polynomial equation in the coefficients of the curve
 
@@ -5836,6 +6396,24 @@ $$”
 
 - [A. N. Todorov, The Weil–Petersson geometry of the moduli space of SU(n ≥ 3) (Calabi–Yau) manifolds I, Communications in Mathematical Physics 126 (1989), 325–346](https://doi.org/10.1007/BF02125128)
 
+### An isogeny of degree n has an isogeny back with composite multiplication by n, so being isogenous is symmetric
+
+**Remember:** An isogeny is a surjective homomorphism of abelian varieties with finite kernel; its degree is the order of the kernel as a group scheme.
+
+*True by definition.* MSC 14K02 (Isogeny), 14L15. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** An abelian variety over a field k is a proper, geometrically integral group scheme over k; its group law is commutative. A homomorphism f : A → B of abelian varieties is an isogeny if it is surjective and its kernel is finite. The kernel is the fibre of f over 0 as a scheme, a finite group scheme over k. The degree of f is the degree of the extension of function fields k(A)/k(B). It equals the order of the kernel, the dimension over k of its ring of functions.
+
+**Problem.** Let f : A → B be an isogeny of degree n, and write \[n\] for multiplication by n. Then there is an isogeny g : B → A with g ∘ f = \[n\] on A and f ∘ g = \[n\] on B. So being isogenous is a symmetric relation, and it is an equivalence relation.
+
+**How the definition helps.** The kernel N of f is a finite commutative group scheme of order n, and such a group scheme is killed by n (a theorem of Deligne). So N lies in the kernel A\[n\] of \[n\]. The map f makes B the quotient A/N, and \[n\] is trivial on N, so \[n\] factors as g ∘ f. Then f ∘ g ∘ f = f ∘ \[n\] = \[n\] ∘ f, and f is surjective, so f ∘ g = \[n\] (our own account, after Milne, chapter I, Remark 8.6). The work is in three facts: \[n\] is an isogeny, quotients by finite group schemes exist, and Deligne's theorem. The kernel must be taken as a scheme. In characteristic p the Frobenius isogeny of an elliptic curve, which raises coordinates to the p-th power, has degree p and a kernel with only one point.
+
+**Wikipedia:** [Isogeny](https://en.wikipedia.org/wiki/Isogeny). It says: “Two abelian varieties E₁ and E₂ are called isogenous if there is an isogeny E₁ → E₂. This can be shown to be an equivalence relation; in the case of elliptic curves, symmetry is due to the existence of the dual isogeny.”
+
+**Sources:**
+
+- [J. S. Milne, Abelian Varieties (v2.00), course notes, 2008](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+
 ### Complex abelian varieties up to isogeny are the rational vector spaces with a polarizable complex structure
 
 **Remember:** Forget the lattice, keep the rational vector space.
@@ -5906,6 +6484,63 @@ $$”
 
 - [J. Tate, Endomorphisms of abelian varieties over finite fields, Invent. Math. 2 (1966)](https://doi.org/10.1007/BF01404549)
 
+### The kernel of the dual isogeny is the Cartier dual of the kernel of the isogeny
+
+**Remember:** The dual isogeny pulls line bundles back; what it kills are the characters of the kernel.
+
+*True by definition.* MSC 14K02 (Isogeny), 14L15, 14K05. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let f : A → B be an isogeny of abelian varieties over a field k: a surjective homomorphism whose kernel N is a finite group scheme. The dual abelian variety A<sup>∨</sup> parametrizes the group Pic⁰(A) of line bundles on A that translations do not change. The dual isogeny f<sup>∨</sup> : B<sup>∨</sup> → A<sup>∨</sup> pulls line bundles back along f. The Cartier dual N<sup>∨</sup> of a finite commutative group scheme N is the group scheme of homomorphisms from N to the multiplicative group 𝔾ₘ. The dual of ℤ/n is μₙ, the group scheme of n-th roots of 1.
+
+**Problem.** The dual f<sup>∨</sup> is an isogeny, and its kernel is the Cartier dual N<sup>∨</sup> of the kernel N of f. So f and f<sup>∨</sup> have the same degree. For multiplication by n this says that A<sup>∨</sup>\[n\] is the Cartier dual of A\[n\], which gives a perfect pairing A\[n\] × A<sup>∨</sup>\[n\] → μₙ, the Weil pairing. Let E be an ordinary elliptic curve (one with a point of order p) over an algebraically closed field of characteristic p. The kernel of its Frobenius isogeny, which raises coordinates to the p-th power, is μₚ. So the dual isogeny has kernel ℤ/p and is separable.
+
+**How the definition helps.** By definition, a point of the kernel of f<sup>∨</sup> is a line bundle M on B whose pull-back to A is trivial. Since B is the quotient A/N, such an M is the trivial line bundle on A with an action of N that lifts the translations by N. Such an action is multiplication by an invertible function on N × A. Because A is proper and connected, the function depends only on the point of N, and the rule for an action makes it a homomorphism N → 𝔾ₘ. So the kernel of f<sup>∨</sup> is N<sup>∨</sup> (our own account of the idea; the theorem is Milne, chapter I, Theorem 9.1, which refers to proofs by Mumford and by Oort). The work is descent of line bundles along A → A/N for a finite group scheme N.
+
+**Wikipedia:** [Dual abelian variety](https://en.wikipedia.org/wiki/Dual_abelian_variety). It says: “The n-torsion of an abelian variety and the n-torsion of its dual are dual to each other when n is coprime to the characteristic of the base. In general - for all n - the n-torsion group schemes of dual abelian varieties are Cartier duals of each other.”
+
+**Sources:**
+
+- [J. S. Milne, Abelian Varieties (v2.00), course notes, 2008](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+- [F. Oort, Commutative Group Schemes, Lecture Notes in Mathematics 15, Springer, 1966](https://doi.org/10.1007/BFb0097479)
+
+### A morphism of abelian varieties that sends 0 to 0 is a homomorphism, so the zero point fixes the group law
+
+**Remember:** An abelian variety is a group scheme over a field that is proper and geometrically integral.
+
+*Rules out counterexamples.* MSC 14K05 (Algebraic theory of abelian varieties), 14L10. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let k be a field. An abelian variety over k is a group scheme A over k that is proper over k and geometrically integral: it stays reduced and irreducible over an algebraic closure of k. A group scheme is a scheme with morphisms for sum, inverse and zero that satisfy the group axioms. The condition 'smooth, proper and geometrically connected' gives the same objects. An elliptic curve is an abelian variety of dimension 1.
+
+**Problem.** Let f : A → B be a morphism of varieties between abelian varieties over k with f(0) = 0. Then f is a homomorphism of groups. So every morphism A → B is a homomorphism followed by a translation, and the variety with its point 0 fixes the group law. The word proper is needed: on the additive group 𝔾ₐ over ℚ, which is not proper, the map x ↦ x² sends 0 to 0 and is not a homomorphism.
+
+**How the definition helps.** Properness is the part of the definition that the proof uses. The rigidity lemma says: let V be a proper variety and φ : V × W → U a morphism, with V × W geometrically irreducible; if φ sends one slice V × w₀ and one slice v₀ × W to the same point, then φ is constant. Apply it to φ(a, a′) = f(a + a′) − f(a′) − f(a) on A × A. It is 0 on A × 0 and on 0 × A, so it is 0 everywhere (our own account, after Milne, chapter I, Theorem 1.1 and Corollary 1.2). The work is the rigidity lemma. Its proof uses two facts: the projection V × W → W is a closed map, and a proper connected variety has only constant morphisms to an affine variety. Applied to x ↦ −x, the theorem gives the quoted lemma: the group law is commutative.
+
+**Wikipedia:** [Isogeny](https://en.wikipedia.org/wiki/Isogeny). It says: “This is equivalent to the above notion, as every dense morphism between two abelian varieties of the same dimension is automatically surjective with finite fibres, and if it preserves identities then it is a homomorphism of groups.”
+
+**Paper or page:** [Groupoid Schemes, Definition 39.9.1](https://stacks.math.columbia.edu/tag/03RO), [Groupoid Schemes, Lemma 39.9.5](https://stacks.math.columbia.edu/tag/0BFD). It says: “Let k be a field. An abelian variety is a group scheme over k which is also a proper, geometrically integral variety over k. … An abelian variety is an abelian group scheme, i.e., the group law is commutative.”
+
+**Sources:**
+
+- [J. S. Milne, Abelian Varieties (v2.00), course notes, 2008](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+
+### A rational map from a smooth variety to an abelian variety is defined everywhere, so every map from the projective line is constant
+
+**Remember:** A rational map is a morphism on a dense open set; into an abelian variety it extends to all of a smooth source.
+
+*Rules out counterexamples. Confidence: medium.* MSC 14K05 (Algebraic theory of abelian varieties), 14E05. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A rational map from a variety V to a variety W over a field k is a morphism U → W from a dense open subset U of V; two such maps are the same if they agree on a dense open subset. It is defined at a point x if some representative has x in U. An abelian variety over k is a group scheme over k that is proper and geometrically integral.
+
+**Problem.** Let V be a smooth variety over k and A an abelian variety over k. Then every rational map from V to A is a morphism V → A (Weil). So two abelian varieties that are birational are isomorphic, and every rational map from the projective line ℙ¹ to A is constant. Each half of the definition is needed. The map (x, y) ↦ \[x : y\] from the plane to ℙ¹ has no value at the origin: ℙ¹ is proper and is not a group. The map x ↦ 1/x from the line to the multiplicative group 𝔾ₘ has no value at 0: 𝔾ₘ is a group and is not proper.
+
+**How the definition helps.** The proof has one step for each half of the definition (our own account, after Milne, chapter I, Theorems 3.1 and 3.2, Lemma 3.3 and Proposition 3.9). A is proper and V is normal, so by the valuative criterion the map is defined outside a closed set of codimension at least 2. A is a group, so the set where the map φ is not defined is empty or has pure codimension 1. One sees this from the map (x, y) ↦ φ(x) − φ(y) near the diagonal of V × V, because the poles of a rational function on a smooth variety form a divisor. This second step is the work. For ℙ¹: after a translation the map α is a morphism on the line with α(0) = 0, so it is a homomorphism for addition (Milne, Corollary 3.7). On the line minus 0 it also satisfies α(xy) = α(x) + α(y) + c. Then α(x(y − 1)) = α(xy) − α(x) = α(y) + c does not depend on x, so α is constant.
+
+**Wikipedia:** [Convexity (algebraic geometry)](https://en.wikipedia.org/wiki/Convexity_%28algebraic_geometry%29). It says: “If the only maps from a rational curve to X are constants maps, then the pullback of the tangent sheaf is the free sheaf 𝒪<sub>C</sub><sup>⊕n</sup> where n = dim(X). … In particular, Abelian varieties have this property since the Albanese variety of a rational curve C is trivial, and every map from a variety to an Abelian variety factors through the Albanese.”
+
+**Sources:**
+
+- [J. S. Milne, Abelian Varieties (v2.00), course notes, 2008](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+
 ### Complete connected algebraic groups are automatically commutative
 
 **Remember:** Complete and connected: the commutator map has nowhere to go.
@@ -5943,6 +6578,135 @@ $$”
 - [Joseph H. Silverman, The Arithmetic of Elliptic Curves, Chapter III, §6 (2009)](https://doi.org/10.1007/978-0-387-09494-6)
 - [James S. Milne, Abelian Varieties, §8](https://www.jmilne.org/math/CourseNotes/AV.pdf)
 
+### If an abelian variety A has a polarization of degree prime to the characteristic, the fourth power of A times its dual has a principal polarization (Zarhin's trick)
+
+**Remember:** A polarization is an isogeny from A to its dual that comes from an ample line bundle over the algebraic closure, and a principal one is an isomorphism.
+
+*Makes the theorem clean to state or prove.* MSC 14K05 (Algebraic theory of abelian varieties), 14K10, 11G10. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety over a field k, and let A<sup>∨</sup> be its dual abelian variety, which parametrizes the line bundles on A that translations do not change. A line bundle L on A gives a homomorphism φ<sub>L</sub> : A → A<sup>∨</sup>, x ↦ t<sub>x</sub><sup>\*</sup>L ⊗ L⁻¹, where t<sub>x</sub> is translation by x. A polarization of A is an isogeny λ : A → A<sup>∨</sup> that becomes equal to φ<sub>L</sub> for some ample L after extension to an algebraic closure of k; L need not exist over k (Milne's convention). An isogeny is a surjective homomorphism with finite kernel. The polarization is principal if λ is an isomorphism.
+
+**Problem.** An elliptic curve E has a canonical principal polarization, φ<sub>L</sub> for L = 𝒪((0)). Not every abelian variety has a principal polarization: over ℂ, an abelian surface whose polarizations are all multiples of one polarization of degree 4 has none (our own). Zarhin's trick: if A has a polarization of degree prime to the characteristic of k (always true in characteristic 0), then (A × A<sup>∨</sup>)⁴ has a principal polarization.
+
+**How the definition helps.** The definition asks for a map, not a line bundle, so it works over any field. For an elliptic curve, φ<sub>L</sub> sends x to 𝒪((−x) − (0)), an isomorphism onto E<sup>∨</sup> = Pic⁰(E). The work in Zarhin's trick is this (our own summary of Milne, chapter I, Corollary 13.11 and Theorem 13.12). Let λ have kernel inside A\[m\], with m prime to the characteristic. Corollary 13.11 says: if an endomorphism α of A maps the kernel of λ into itself and α<sup>∨</sup> ∘ λ ∘ α = −λ on A\[m²\], then A × A<sup>∨</sup> is principally polarized. Apply it to A⁴ with λ on each factor. By Lagrange's four-square theorem there are integers a, b, c, d with a² + b² + c² + d² ≡ −1 modulo m². Let α be the 4 × 4 integer matrix of multiplication by the quaternion a + bi + cj + dk. Its dual is its transpose, and the transpose times α is a² + b² + c² + d², which is −1 on A\[m²\].
+
+**Wikipedia:** [Abelian variety](https://en.wikipedia.org/wiki/Abelian_variety), [Zarhin trick](https://en.wikipedia.org/wiki/Zarhin_trick). It says: “A polarisation of an abelian variety is an isogeny from an abelian variety to its dual that is symmetric with respect to double-duality for abelian varieties and for which the pullback of the Poincaré bundle along the associated graph morphism is ample (so it is analogous to a positive definite quadratic form). … In mathematics, the Zarhin trick is a method for eliminating the polarization of abelian varieties A by observing that the abelian variety A⁴ × Â⁴ is principally polarized.”
+
+**Sources:**
+
+- [J. S. Milne, Abelian Varieties (v2.00), course notes, 2008](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+- [Ju. G. Zarhin, A remark on endomorphisms of abelian varieties over function fields of finite characteristic, Mathematics of the USSR-Izvestiya 8 (1974) 477–480](https://doi.org/10.1070/IM1974v008n03ABEH002115)
+
+### Multiplication by n on an abelian variety of dimension g has degree n²ᵍ, and it is étale exactly when n is invertible
+
+**Remember:** A\[n\] is the kernel of multiplication by n, taken as a group scheme, so its order is the degree of that map.
+
+*True by definition.* MSC 14K05 (Algebraic theory of abelian varieties), 14L15. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety of dimension g over a field k: a proper, geometrically integral group scheme over k, with a commutative group law. For an integer n ≥ 1, the morphism \[n\] : A → A sends x to x + … + x with n summands. The n-torsion subgroup A\[n\] is the kernel of \[n\], taken as a scheme: the fibre of \[n\] over 0. It is a group scheme over k, and not only the set of points x with nx = 0. The order of a finite group scheme over k is the dimension over k of its ring of functions.
+
+**Problem.** The morphism \[n\] is finite and flat of degree n<sup>2g</sup>. So A\[n\] is a finite group scheme of order n<sup>2g</sup> in every characteristic. For g ≥ 1, \[n\] is étale exactly when the characteristic of k does not divide n. Then A\[n\] has n<sup>2g</sup> points over a separable closure of k, and they form a group isomorphic to (ℤ/n)<sup>2g</sup>. In characteristic p the group scheme A\[p\] has order p<sup>2g</sup> but at most pᵍ points.
+
+**How the definition helps.** Because A\[n\] is a fibre, its order is the degree of \[n\], so one computation covers all characteristics. The degree comes from line bundles (our own summary, after Milne, chapter I, Theorem 7.2). Choose an ample line bundle L with \[−1\]<sup>\*</sup>L ≅ L. The theorem of the cube shows that \[n\]<sup>\*</sup>L is the n²-th tensor power of L. On the kernel this line bundle is both ample and trivial, so the kernel is finite. Intersection numbers then give deg\[n\] · (Lᵍ) = n<sup>2g</sup> · (Lᵍ), where the self-intersection number (Lᵍ) is positive. This is the work. The differential of \[n\] at 0 is multiplication by n on the tangent space. So \[n\] is étale at 0 exactly when n is invertible in k, and translations carry this to every point. A group of order n<sup>2g</sup> in which each divisor d of n kills exactly d<sup>2g</sup> elements is (ℤ/n)<sup>2g</sup>.
+
+**Paper or page:** [Groupoid Schemes, Lemma 39.9.8](https://stacks.math.columbia.edu/tag/0BFG), [Groupoid Schemes, Lemma 39.9.9](https://stacks.math.columbia.edu/tag/0BFH), [Groupoid Schemes, Lemma 39.9.10](https://stacks.math.columbia.edu/tag/0C0Y), [Groupoid Schemes, Proposition 39.9.11](https://stacks.math.columbia.edu/tag/03RP). It says: “Let \[d\] : A → A be the multiplication by d. Then \[d\] is finite locally free of degree d<sup>2 dim(A)</sup>. … Let A be a nonzero abelian variety over k. Then \[d\] : A → A is étale if and only if d is invertible in k.”
+
+**Sources:**
+
+- [J. S. Milne, Abelian Varieties (v2.00), course notes, 2008](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+
+### Over a perfect field every abelian variety is isogenous to a product of simple ones, and the endomorphism algebra of a simple one is a division algebra
+
+**Remember:** Simple: the only abelian subvarieties are 0 and the whole variety.
+
+*True by definition.* MSC 14K05 (Algebraic theory of abelian varieties), 14K02, 16K20. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** An abelian variety over a field k is a proper, geometrically integral group scheme over k. An abelian subvariety of A is a closed subgroup scheme that is an abelian variety. A nonzero abelian variety A is simple if its only abelian subvarieties are 0 and A. An isogeny is a surjective homomorphism with finite kernel. Write End⁰(A) for the algebra End(A) ⊗ ℚ.
+
+**Problem.** Let k be a perfect field, and let B be an abelian subvariety of an abelian variety A over k. Then there is an abelian subvariety B′ of A such that B ∩ B′ is finite and the sum map B × B′ → A is an isogeny (Poincaré). So A is isogenous to a product of powers of simple abelian varieties A₁, …, A<sub>r</sub>, no two of them isogenous. If A is simple, End⁰(A) is a division algebra. In general End⁰(A) is a product of matrix algebras over the division algebras End⁰(Aᵢ), so it is semisimple.
+
+**How the definition helps.** The definition of simple gives the division algebra as in Schur's lemma. Let α be a nonzero endomorphism of a simple A. Its image is a nonzero abelian subvariety, so it is A, and then α has finite kernel. An isogeny α has an isogeny β with β ∘ α equal to multiplication by an integer n ≥ 1, so α has an inverse in End⁰(A). The work is the complement B′ (our own account, after Milne, chapter I, Proposition 10.1). An ample line bundle L on A gives a map from A to the dual abelian variety A<sup>∨</sup>, and restriction gives A<sup>∨</sup> → B<sup>∨</sup>. Let B′ be the identity component of the kernel of the composite A → B<sup>∨</sup>. On B the composite is the map of L restricted to B, which has finite kernel. So B ∩ B′ is finite, and a count of dimensions finishes the proof. Some authors define simple as not isogenous to a product of lower dimension; the theorem makes the two definitions agree.
+
+**Wikipedia:** [Abelian variety](https://en.wikipedia.org/wiki/Abelian_variety), [Honda–Tate theorem](https://en.wikipedia.org/wiki/Honda%E2%80%93Tate_theorem). It says: “An abelian variety is simple if it is not isogenous to a product of abelian varieties of lower dimension. Any abelian variety is isogenous to a product of simple abelian varieties. … Since A is simple, End(A) ⊗ ℚ is a division algebra”
+
+**Sources:**
+
+- [J. S. Milne, Abelian Varieties (v2.00), course notes, 2008](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+
+### The degrees of the maps n − α define the characteristic polynomial of an endomorphism α, so it does not depend on ℓ
+
+**Remember:** The characteristic polynomial of α is the monic integer polynomial P of degree 2 dim A with P(n) = deg(n − α) for every integer n.
+
+*True by definition. Confidence: medium.* MSC 14K05 (Algebraic theory of abelian varieties), 11G10. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety of dimension g over a field k (a proper, geometrically integral group scheme), and let α be an endomorphism of A. The degree of an isogeny (a surjective homomorphism with finite kernel) is the degree of the extension of function fields; set deg β = 0 if β is not an isogeny. The characteristic polynomial of α is the monic polynomial P of degree 2g with integer coefficients such that P(n) = deg(n − α) for every integer n. The other definition uses the Tate module T<sub>ℓ</sub>A, a free ℤ<sub>ℓ</sub>-module of rank 2g made from the points of ℓ-power order, for a prime ℓ that is not the characteristic.
+
+**Problem.** Exactly one such P exists. For every prime ℓ different from the characteristic of k, P is the characteristic polynomial of the linear map that α induces on T<sub>ℓ</sub>A. So that polynomial has integer coefficients and does not depend on ℓ. Also P(α) = 0 in End(A), so α is integral over ℤ. For the Frobenius endomorphism of an elliptic curve over 𝔽<sub>q</sub> with q + 1 − a points, P = X² − aX + q.
+
+**How the definition helps.** The first definition does not mention ℓ, so independence of ℓ is built in. The work is in two theorems (our own account, after Milne, chapter I, Theorem 10.9 and Proposition 10.20). First, the degree is a polynomial function of degree 2g on End(A) ⊗ ℚ; this comes from intersection numbers and the theorem of the cube. Second, for each ℓ the power of ℓ in deg β equals the power of ℓ in the determinant of β on T<sub>ℓ</sub>A. The reason is that the kernel of β on points of ℓ-power order has the size of the cokernel of β on T<sub>ℓ</sub>A. Applied to all polynomials in α, this forces the two polynomials to agree. Then P(α) = 0 by the Cayley–Hamilton theorem, because End(A) acts faithfully on T<sub>ℓ</sub>A.
+
+**Wikipedia:** [Honda–Tate theorem](https://en.wikipedia.org/wiki/Honda%E2%80%93Tate_theorem). It says: “Since A is simple, End(A) ⊗ ℚ is a division algebra, so π<sub>A</sub> generates a number field ℚ(π<sub>A</sub>), in which it is an algebraic integer because End(A) is a finitely generated ℤ-module. For every prime ℓ ≠ p, the conjugates of π<sub>A</sub> are the eigenvalues of π<sub>A</sub> acting on the rational Tate module V<sub>ℓ</sub>(A) …”
+
+**Sources:**
+
+- [J. S. Milne, Abelian Varieties (v2.00), course notes, 2008](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+
+### The dual abelian variety parametrizes the line bundles that translations fix, and the dual of the dual is the variety itself
+
+**Remember:** The points of the dual are the line bundles on A that every translation fixes; the Poincaré bundle is the universal family of them.
+
+*Makes the theorem clean to state or prove.* MSC 14K05 (Algebraic theory of abelian varieties), 14K30, 14C22. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety over a field k (a proper, geometrically integral group scheme over k). Pic⁰(A) is the group of line bundles L on A, up to isomorphism, with t<sub>x</sub><sup>\*</sup>L ≅ L for every translation t<sub>x</sub>, also after extension of the field. The dual abelian variety is a variety A<sup>∨</sup> with a line bundle 𝒫 on A × A<sup>∨</sup>, the Poincaré bundle, such that 𝒫 is trivial on 0 × A<sup>∨</sup> and its restriction to A × b lies in Pic⁰ for each point b. The pair is universal: for every variety T and line bundle M on A × T with the same two properties, exactly one morphism f : T → A<sup>∨</sup> has (1 × f)<sup>\*</sup>𝒫 ≅ M.
+
+**Problem.** The dual abelian variety exists, and it is an abelian variety of the same dimension as A. For an ample line bundle L on A, the map φ<sub>L</sub> : A → A<sup>∨</sup>, x ↦ t<sub>x</sub><sup>\*</sup>L ⊗ L⁻¹, is surjective with finite kernel K(L), so A<sup>∨</sup> ≅ A/K(L). The Poincaré bundle, read as a family of line bundles on A<sup>∨</sup> with parameter in A, makes A the dual of A<sup>∨</sup>. An elliptic curve E is its own dual: x ↦ 𝒪((x) − (0)) is an isomorphism from E to E<sup>∨</sup>.
+
+**How the definition helps.** The universal property makes the statements possible, and it gives the formal ones at once. For example, a homomorphism f : A → B has a dual f<sup>∨</sup> : B<sup>∨</sup> → A<sup>∨</sup>, given by pulling the Poincaré bundle of B back to A × B<sup>∨</sup>. Existence is the work. One shows that φ<sub>L</sub> maps A onto Pic⁰(A) when L is ample, and then makes A<sup>∨</sup> as the quotient A/K(L). In characteristic p, K(L) is a finite group scheme that need not be reduced, so one needs quotients by group schemes. The dual of the dual comes from a symmetric test. Let L be a line bundle on A × B that is trivial on A × 0 and on 0 × B. Then L makes B the dual of A exactly when it makes A the dual of B (our own account, after Milne, chapter I, Theorem 8.9 and Proposition 8.14).
+
+**Wikipedia:** [Dual abelian variety](https://en.wikipedia.org/wiki/Dual_abelian_variety). It says: “Then there is a variety Aᵛ and a line bundle P → A × A<sup>∨</sup>, called the Poincaré bundle, which is a family of degree 0 line bundles parametrized by Aᵛ in the sense of the above definition. Moreover, this family is universal, that is, to any family L parametrized by T is associated a unique morphism f: T → Aᵛ so that L is isomorphic to the pullback of P along the morphism 1<sub>A</sub>×f: A×T → A×Aᵛ.”
+
+**Sources:**
+
+- [J. S. Milne, Abelian Varieties (v2.00), course notes, 2008](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+
+### The line bundle of an effective divisor on an abelian variety is ample exactly when only finitely many translations fix it
+
+**Remember:** K(L) is the group of points x such that translation by x does not change L up to isomorphism.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14K05 (Algebraic theory of abelian varieties), 14C20. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety over an algebraically closed field k (a proper integral group variety over k), and let L be a line bundle on A. For a point x, let t<sub>x</sub> be the translation y ↦ x + y. The group K(L) is the set of points x of A with t<sub>x</sub><sup>\*</sup>L ≅ L; it is a closed subgroup of A. A line bundle is ample if a positive power of it gives an embedding in a projective space. For an effective divisor D, let H be the group of points x with D + x = D, where D + x is the translate of D. Then H lies in K(𝒪(D)).
+
+**Problem.** Let D be an effective divisor on A and L = 𝒪(D). Then these are equivalent: L is ample; K(L) is finite; H is finite. So every abelian variety is projective. On E × E, for an elliptic curve E, the divisor E × 0 is not ample, because K contains E × 0. The divisor E × 0 + 0 × E is ample. A nonzero section is needed: if L is ample and dim A &gt; 0, then L⁻¹ has the same finite group K but is not ample.
+
+**How the definition helps.** The group K(L) turns ampleness into a question about a subgroup. For projectivity, let U be an affine open neighbourhood of 0 and D its complement, a divisor. A point x of H has U + x = U, so x lies in U. So H is a closed subgroup inside U; it is proper and affine, hence finite, and D is ample. The theorem itself is the work. Milne (chapter I, Proposition 8.1) proves only that ample implies K(L) finite: the identity component B of K(L) is an abelian variety on which L ⊗ \[−1\]<sup>\*</sup>L is both ample and trivial, so B is a point. Mumford's book Abelian Varieties proves the rest (our own summary). If H is finite, the theorem of the square makes D<sub>x</sub> + D<sub>−x</sub> linearly equivalent to 2D for the translates D<sub>x</sub> of D. So the linear system of 2D has no base point, and a curve that its map contracts would give infinitely many x with D + x = D.
+
+**Wikipedia:** [Theta representation](https://en.wikipedia.org/wiki/Theta_representation). It says: “More generally, one can associate to a line bundle L on an abelian variety A its theta group G(L). … When L is ample, K(L) is finite, and G(L) is a finite algebraic analogue of the Heisenberg group.”
+
+**Sources:**
+
+- [J. S. Milne, Abelian Varieties (v2.00), course notes, 2008](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+
+### The p-rank of an abelian variety does not change under isogeny, so being ordinary is a property of the isogeny class
+
+**Remember:** The points killed by p form (ℤ/p)ʳ; r is the p-rank, and ordinary means r = dim A.
+
+*True by definition. Confidence: medium.* MSC 14K05 (Algebraic theory of abelian varieties), 14G17, 14K02. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety of dimension g over a field k of characteristic p &gt; 0 (a proper, geometrically integral group scheme over k), and let k̄ be an algebraic closure of k. There is an integer r with 0 ≤ r ≤ g such that, for every m ≥ 1, the points of A over k̄ that pᵐ kills form a group isomorphic to (ℤ/pᵐ)ʳ. This r is the p-rank of A. In other words, the p-adic Tate module TₚA, the inverse limit of these groups under multiplication by p, is a free ℤₚ-module of rank r. A is ordinary if r = g.
+
+**Problem.** Let f : A → B be an isogeny of abelian varieties over k, that is, a surjective homomorphism with finite kernel. Then A and B have the same p-rank. So an abelian variety isogenous to an ordinary one is ordinary, and A and its dual abelian variety have the same p-rank, because a polarization is an isogeny between them. An elliptic curve has p-rank 1 (ordinary) or 0 (supersingular), and the product of one of each has p-rank 1.
+
+**How the definition helps.** With the Tate module form of the definition the proof is linear algebra (our own account). The isogeny f induces a ℤₚ-linear map TₚA → TₚB. There is an isogeny g : B → A such that g ∘ f is multiplication by n, the degree of f. Multiplication by n is injective on the free module TₚA, so TₚA → TₚB is injective and r(A) ≤ r(B). The same argument for g gives r(B) ≤ r(A). The work is in the definition: that one r serves for all m, and that r ≤ g (the quoted proposition). The bound holds because multiplication by p is the Frobenius isogeny, which raises coordinates to the p-th power, followed by another isogeny. Both have degree pᵍ, and the Frobenius isogeny is one-to-one on points. The group scheme A\[p\] always has order p<sup>2g</sup>; the p-rank counts only its points.
+
+**Wikipedia:** [Hasse–Witt matrix](https://en.wikipedia.org/wiki/Hasse%E2%80%93Witt_matrix). It says: “The p-rank of an abelian variety A over a field K of characteristic p is the integer k for which the kernel A\[p\] of multiplication by p has pᵏ points. It may take any value from 0 to d, the dimension of A; by contrast for any other prime number l there are l<sup>2d</sup> points in A\[l\].”
+
+**Paper or page:** [Groupoid Schemes, Proposition 39.9.11](https://stacks.math.columbia.edu/tag/03RP), [Groupoid Schemes, Lemma 39.9.10](https://stacks.math.columbia.edu/tag/0C0Y). It says: “Let A be an abelian variety over a field k. Then … if k is algebraically closed of characteristic p &gt; 0, then there exists an integer 0 ≤ f ≤ dim(A) such that A(k)\[pᵐ\] ≅ (ℤ/pᵐℤ)<sup>⊕f</sup> for all m ≥ 1.”
+
+**Sources:**
+
+- [J. S. Milne, Abelian Varieties (v2.00), course notes, 2008](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+
 ### The positive Rosati involution makes the automorphism group of a polarized abelian variety finite
 
 **Remember:** Automorphisms that keep the polarization are lattice points on a sphere.
@@ -5960,6 +6724,24 @@ $$”
 **Sources:**
 
 - [C. Rosati, Sulle corrispondenze algebriche fra i punti di due curve algebriche, Annali di Matematica Pura ed Applicata (3) 28, 35–60 (volume dated 1918 in common citations; Crossref gives December 1919)](https://doi.org/10.1007/BF02419717)
+
+### Translating a line bundle on an abelian variety and dividing by the line bundle gives a homomorphism to the Picard group
+
+**Remember:** The translate of L by x + y, times L, is the translate by x times the translate by y.
+
+*Makes the theorem clean to state or prove.* MSC 14K05 (Algebraic theory of abelian varieties), 14C22. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety over a field k (a proper, geometrically integral group scheme over k; its group law is commutative). For a point x of A(k), the translation t<sub>x</sub> : A → A sends y to x + y. A line bundle L on A pulls back along t<sub>x</sub> to a line bundle t<sub>x</sub><sup>\*</sup>L. Pic(A) is the group of line bundles on A up to isomorphism, under the tensor product. Define φ<sub>L</sub> : A(k) → Pic(A) by φ<sub>L</sub>(x) = t<sub>x</sub><sup>\*</sup>L ⊗ L⁻¹.
+
+**Problem.** For every line bundle L on A and all points x and y of A(k), t<sub>x+y</sub><sup>\*</sup>L ⊗ L ≅ t<sub>x</sub><sup>\*</sup>L ⊗ t<sub>y</sub><sup>\*</sup>L. In other words, φ<sub>L</sub> is a homomorphism of groups. For divisors: if D<sub>x</sub> is the translate of a divisor D by x, then D<sub>x+y</sub> + D is linearly equivalent to D<sub>x</sub> + D<sub>y</sub>. On an elliptic curve with D the point 0, this says that (x + y) + (0) is linearly equivalent to (x) + (y), the usual description of the group law by divisor classes.
+
+**How the definition helps.** The map φ<sub>L</sub> turns a statement about four line bundles into the statement that one map is a homomorphism, and the proof is a substitution. The theorem of the cube implies: for three morphisms f, g, h from a variety V to A, the line bundle (f + g + h)<sup>\*</sup>L ⊗ (f + g)<sup>\*</sup>L⁻¹ ⊗ (g + h)<sup>\*</sup>L⁻¹ ⊗ (f + h)<sup>\*</sup>L⁻¹ ⊗ f<sup>\*</sup>L ⊗ g<sup>\*</sup>L ⊗ h<sup>\*</sup>L is trivial. Take V = A, f the identity, and g and h the constant maps with values x and y. A pull-back by a constant map is trivial, and what remains is the theorem (our own account, after Milne, chapter I, Corollary 5.3 and Theorem 5.5). The work is the theorem of the cube: a line bundle on a product of three proper, geometrically irreducible varieties is trivial if it is trivial on the three faces through one point.
+
+**Wikipedia:** [Theorem of the cube](https://en.wikipedia.org/wiki/Theorem_of_the_cube). It says: “The theorem of the square is a corollary (also due to Weil) applying to an abelian variety A. One version of it states that the function φ<sub>L</sub> taking x∈A to T<sub>x</sub><sup>\*</sup>L⊗L⁻¹ is a group homomorphism from A to Pic(A) (where T<sub>x</sub><sup>\*</sup> is translation by x on line bundles).”
+
+**Sources:**
+
+- [J. S. Milne, Abelian Varieties (v2.00), course notes, 2008](https://www.jmilne.org/math/CourseNotes/AV.pdf)
 
 ### A principal polarization gives a complex abelian variety a period matrix in the Siegel upper half-space
 
@@ -5979,6 +6761,63 @@ $$”
 
 - [C. Birkenhake and H. Lange, Complex Abelian Varieties, 2nd edition, Grundlehren der mathematischen Wissenschaften 302, Springer, 2004](https://doi.org/10.1007/978-3-662-06307-1)
 
+### Abelian rank, toric rank and unipotent rank add up to the dimension and sort the kinds of reduction
+
+**Remember:** Split the identity component of the special fibre of the Néron model into an abelian variety, a torus and a unipotent group, and take the three dimensions.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14K15 (Arithmetic ground fields for abelian varieties), 14L10, 11G10. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K and perfect residue field k. Let A be an abelian variety of dimension g over K with Néron model 𝒩, the smooth group scheme of finite type over R with generic fibre A to which morphisms from smooth R-schemes extend. Let G be the identity component of the special fibre of 𝒩. By Chevalley's theorem G is an extension of an abelian variety B by a commutative connected linear group L = T × U. Here T is a torus (a power of 𝔾ₘ over an algebraic closure of k), and U is unipotent (built by extensions from copies of 𝔾ₐ). The abelian, toric and unipotent ranks are a = dim B, t = dim T and u = dim U.
+
+**Problem.** The three ranks satisfy a + t + u = g. A has good reduction exactly when t = u = 0. For an elliptic curve exactly one rank is 1: a = 1 is good reduction, t = 1 is multiplicative reduction and u = 1 is additive reduction. Examples: y² = x³ + p over ℚₚ with p ≥ 5 has (a, t, u) = (0, 0, 1), and a Tate curve has (0, 1, 0).
+
+**How the definition helps.** The definition turns the kind of bad reduction into three numbers. The sum is a count of dimensions: 𝒩 is smooth over R with a unit section, so G has the dimension g of the generic fibre (our own account; the quote defines t and u, and the same article states the criterion for good reduction). The work is in two places. Chevalley's theorem and the splitting L = T × U need a perfect field; for other k one passes to an algebraic closure. And if G is an abelian variety, one must show that the identity component of 𝒩 is proper over R. Then it is an abelian scheme, which is its own Néron model, so it is all of 𝒩.
+
+**Wikipedia:** [Conductor of an abelian variety](https://en.wikipedia.org/wiki/Conductor_of_an_abelian_variety). It says: “This linear group is an extension of a torus by a unipotent group. Let u<sub>P</sub> be the dimension of the unipotent group and t<sub>P</sub> the dimension of the torus.”
+
+**Sources:**
+
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+- [J.-P. Serre and J. Tate, Good reduction of abelian varieties, Annals of Mathematics 88 (1968) 492–517](https://doi.org/10.2307/1970722)
+
+### An abelian scheme over a discrete valuation ring is the Néron model of its generic fibre
+
+**Remember:** A smooth proper group scheme with connected fibres: a family of abelian varieties with no bad member.
+
+*True by definition.* MSC 14K15 (Arithmetic ground fields for abelian varieties), 14L15, 14K05. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** An abelian scheme over a scheme S is a group scheme 𝒜 → S that is smooth and proper and whose geometric fibres are connected. A group scheme over S is an S-scheme with a group law given by morphisms over S. Each fibre of an abelian scheme is an abelian variety, a proper connected group variety. Let R be a discrete valuation ring with fraction field K. An abelian variety A over K has good reduction if it is the generic fibre of an abelian scheme over R.
+
+**Problem.** Let 𝒜 be an abelian scheme over R with generic fibre A. Then 𝒜 is the Néron model of A: for every smooth scheme Y over R, each morphism from the generic fibre of Y to A extends in exactly one way to a morphism Y → 𝒜. So an abelian scheme with generic fibre A is unique up to a unique isomorphism. Properness is needed: the multiplicative group 𝔾ₘ over R is smooth with connected fibres, and its K-point π, a uniformizer of R, does not extend to an R-point.
+
+**How the definition helps.** Each word of the definition does one step. Because 𝒜 is proper, the valuative criterion extends the morphism at the generic points of the special fibre of Y, where the local ring of Y is a discrete valuation ring. So the morphism is defined outside a closed set of codimension at least 2. Because 𝒜 is a smooth separated group scheme, Weil's extension theorem applies: a rational map from a smooth scheme over a normal noetherian base to such a group scheme that is defined in codimension 1 is defined everywhere. The extension is unique because 𝒜 is separated (our own account of the proof in Bosch, Lütkebohmert and Raynaud; the quote states the result). The work is Weil's theorem.
+
+**Wikipedia:** [Néron model](https://en.wikipedia.org/wiki/N%C3%A9ron_model), [Abelian variety](https://en.wikipedia.org/wiki/Abelian_variety). It says: “An Abelian scheme A<sub>R</sub> is the Néron model of its generic fibre.”
+
+**Sources:**
+
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+- [M. Artin, Néron models, in: G. Cornell and J. H. Silverman (editors), Arithmetic Geometry, Springer, 1986, 213–230](https://doi.org/10.1007/978-1-4613-8655-1_8)
+
+### An abelian variety always has a Néron model, and the model is proper only when the reduction is good
+
+**Remember:** The Néron model keeps smoothness and the extension of points and gives up properness, and then it always exists.
+
+*Makes the theorem clean to state or prove.* MSC 14K15 (Arithmetic ground fields for abelian varieties), 11G10, 11G07. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K and residue field k, and let A be an abelian variety over K, a proper connected group variety. A Néron model of A is a smooth separated scheme 𝒩 of finite type over R with generic fibre A such that, for every smooth scheme Y over R, each morphism from the generic fibre of Y to A extends in exactly one way to a morphism Y → 𝒩. A has good reduction if it is the generic fibre of an abelian scheme, a smooth proper group scheme over R with connected fibres.
+
+**Problem.** Every abelian variety A over K has a Néron model 𝒩 (Néron for perfect residue fields, Raynaud in general). 𝒩 is proper over R exactly when A has good reduction. Example: for a prime p ≥ 5, the curve y² = x³ + p over ℚₚ has additive reduction. The special fibre of its Néron model is the cubic y² = x³ over 𝔽ₚ without its cusp. This is the additive group 𝔾ₐ, which is smooth and not proper.
+
+**How the definition helps.** The definition asks for smoothness and not for properness, and then the theorem can be stated; the proof is hard. Néron blows up a projective model in the special fibre until all points pass through smooth points, and then builds the group law from a rational one (our own summary; the quote says what the special fibre can be). The second claim is short (our own). An abelian scheme is its own Néron model. A proper Néron model has a connected special fibre by Zariski's connectedness theorem, so it is an abelian scheme. In the example the Weierstrass model is regular with an irreducible special fibre, so its smooth part is the Néron model.
+
+**Wikipedia:** [Néron model](https://en.wikipedia.org/wiki/N%C3%A9ron_model). It says: “The fiber of a Néron model over a closed point of Spec(R) is a smooth commutative algebraic group, but need not be an abelian variety: for example, it may be disconnected or a torus.”
+
+**Sources:**
+
+- [A. Néron, Modèles minimaux des variétés abéliennes sur les corps locaux et globaux, Publications Mathématiques de l'IHÉS 21 (1964) 5–128](https://doi.org/10.1007/BF02684271)
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+
 ### Defining Weil restriction by points makes its Tate module an induced module
 
 **Remember:** Each embedding of the larger field supplies one copy of the torsion data.
@@ -5997,6 +6836,25 @@ $$”
 
 - [Siegfried Bosch, Werner Lütkebohmert and Michel Raynaud, Néron Models, §7.6 (1990)](https://doi.org/10.1007/978-3-642-51438-8)
 
+### Every abelian variety gets semi-abelian reduction after a finite separable extension of the field
+
+**Remember:** The identity component of the special fibre of the Néron model is an abelian variety extended by a torus, with no additive part.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14K15 (Arithmetic ground fields for abelian varieties), 11G10, 14D06. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K and residue field k, and let A be an abelian variety over K. Let G be the identity component of the special fibre of its Néron model, the smooth group scheme of finite type over R with generic fibre A to which morphisms from smooth R-schemes extend. A has semi-abelian reduction if G is an extension of an abelian variety by a torus, a group that becomes a power of the multiplicative group over an algebraic closure of k. Grothendieck calls this semistable reduction; for a curve, semistable means a reduced special fibre with only ordinary double points.
+
+**Problem.** Grothendieck's semistable reduction theorem: there is a finite separable extension L of K such that A over L has semi-abelian reduction at every maximal ideal of the integral closure of R in L. One may take for L the field generated by the points of A of order m, for any m ≥ 3 not divisible by the characteristic of k (Raynaud). Example: for p ≥ 5 the curve y² = x³ + p over ℚₚ has additive reduction. Over ℚₚ(p<sup>1/6</sup>) the substitution x = p<sup>1/3</sup>X, y = p<sup>1/2</sup>Y gives Y² = X³ + 1, which has good reduction.
+
+**How the definition helps.** The definition makes the theorem possible to state, and the proof is hard. Take a prime ℓ different from the characteristic of k, and the Tate module T<sub>ℓ</sub>A, the inverse limit of the groups of points of order ℓⁿ. The inertia group is the part of the Galois group of K that acts trivially on residue fields. One hard step: an open subgroup of the inertia group acts on T<sub>ℓ</sub>A through unipotent matrices, and it contains the inertia group of a finite separable extension L. The other is a criterion: unipotent action is the same as semi-abelian reduction (our own summary; the quote states the theorem).
+
+**Wikipedia:** [Semistable reduction theorem](https://en.wikipedia.org/wiki/Semistable_reduction_theorem), [Semistable abelian variety](https://en.wikipedia.org/wiki/Semistable_abelian_variety). It says: “The fundamental semistable reduction theorem for Abelian varieties by Grothendieck shows that if A is an Abelian variety over the fraction field K of a discrete valuation ring 𝒪, then there is a finite field extension L/K such that A<sub>(L)</sub> = A ⊗<sub>K</sub> L has semistable reduction over the integral closure 𝒪<sub>L</sub> of 𝒪 in L.”
+
+**Sources:**
+
+- [A. Grothendieck, with M. Raynaud and D. S. Rim, Groupes de monodromie en géométrie algébrique (SGA 7 I), Lecture Notes in Mathematics 288, Springer, 1972](https://doi.org/10.1007/BFb0068688)
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+
 ### Néron's mapping property makes rational points extend by definition
 
 **Remember:** Define the model by what maps into it, and points extend.
@@ -6014,6 +6872,120 @@ $$”
 **Sources:**
 
 - [André Néron, Modèles minimaux des variétés abéliennes sur les corps locaux et globaux, Publications Mathématiques de l'IHÉS 21 (1964) 5–128](https://doi.org/10.1007/BF02684271)
+
+### Reduction through the Néron model is a homomorphism that is one-to-one on torsion of order prime to p
+
+**Remember:** A K-point is an R-point of the Néron model, and its reduction is the value of that R-point at the closed point.
+
+*True by definition. Confidence: medium.* MSC 14K15 (Arithmetic ground fields for abelian varieties), 11G10, 11G07. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K and residue field k of characteristic p ≥ 0. Let A be an abelian variety over K with Néron model 𝒩, the smooth group scheme of finite type over R with generic fibre A to which morphisms from smooth R-schemes extend in exactly one way. With Spec R as test scheme, A(K) = 𝒩(R). The reduction map A(K) → 𝒩<sub>k</sub>(k) restricts an R-point to the closed point. Here 𝒩<sub>k</sub> = 𝒩 ×<sub>R</sub> k is the special fibre.
+
+**Problem.** The reduction map is a group homomorphism, for good and for bad reduction. Its kernel has no element of finite order n &gt; 1 with n prime to p. So the torsion of A(K) of order prime to p embeds in 𝒩<sub>k</sub>(k). When R is henselian, for example complete, the reduction map is onto. Example: y² = x³ − x over ℚ has good reduction at 3 and at 5, with 4 and 8 points modulo 3 and 5. Reduction at 3 bounds the torsion of order prime to 3 by 4, and reduction at 5 excludes points of order 3. So the rational torsion is {∞, (0, 0), (1, 0), (−1, 0)}.
+
+**How the definition helps.** The definition gives the map at no cost: no equations are chosen, and the map is a homomorphism because 𝒩 is a group scheme. For n prime to p, multiplication by n on 𝒩 is étale, because it is multiplication by n on tangent spaces. So its kernel 𝒩\[n\] is étale and separated over R. Two R-points of it that agree at the closed point are equal, because the set where they agree is open and closed in Spec R. When R is henselian, Hensel's lemma lifts every k-point of the smooth scheme 𝒩 (our own account; the quote gives A(K) = 𝒩(R)). A point of order p can reduce to 0.
+
+**Wikipedia:** [Néron model](https://en.wikipedia.org/wiki/N%C3%A9ron_model). It says: “In particular, the canonical map A<sub>R</sub>(R) → A<sub>K</sub>(K) is an isomorphism.”
+
+**Sources:**
+
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+- [J.-P. Serre and J. Tate, Good reduction of abelian varieties, Annals of Mathematics 88 (1968) 492–517](https://doi.org/10.2307/1970722)
+
+### The class of a torsor in H¹(K, A) is killed by the degree of any separable extension over which the torsor has a point
+
+**Remember:** Torsors under A up to isomorphism, made into a group by identifying them with H¹(K, A).
+
+*True by definition.* MSC 14K15 (Arithmetic ground fields for abelian varieties), 12G05, 11G05. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety (a connected projective group variety) over a field K with separable closure K̄. A torsor under A, or principal homogeneous space, is a variety X over K with an action A × X → X that becomes, over K̄, the action of A on itself by translation. It is trivial, that is, isomorphic to A with this action, exactly when X has a K-point. The Weil–Châtelet group WC(A/K) is the set of isomorphism classes of torsors. Choose x in X(K̄), and for σ in Gal(K̄/K) let a(σ) be the point of A(K̄) with a(σ) + x = σ(x). This cocycle gives a bijection from WC(A/K) to the Galois cohomology group H¹(K, A), which defines the group law.
+
+**Problem.** Let X be a torsor under A with a point over a finite separable extension L of K of degree d. Then d times the class of X is 0. So the order of the class, called the period, divides every such d. Example: Selmer's curve 3x³ + 4y³ + 5z³ = 0 over ℚ is a torsor under its Jacobian with no rational point. A line meets it in a point of degree 3, so its period is 3.
+
+**How the definition helps.** The bijection with H¹ turns a question on varieties into group cohomology, where two standard maps do the work (our own account). Restriction to L sends the class of X to the class of X over L, which is 0 because X has an L-point. Corestriction back to K after restriction is multiplication by d. So d kills the class. The work is the bijection: every cocycle class must come from a variety, and Weil's descent theorem provides it. In the example, a rational line meets the curve in a divisor of degree 3 defined over ℚ. It is one point of degree 3, because the curve has no rational point. So the period divides 3, and it is not 1.
+
+**Wikipedia:** [Weil–Châtelet group](https://en.wikipedia.org/wiki/Weil%E2%80%93Ch%C3%A2telet_group). It says: “It can be defined directly from Galois cohomology, as H¹(G<sub>K</sub>,A), where G<sub>K</sub> is the absolute Galois group of K.”
+
+**Sources:**
+
+- [S. Lang and J. Tate, Principal homogeneous spaces over abelian varieties, American Journal of Mathematics 80 (1958) 659–684](https://doi.org/10.2307/2372778)
+- [S. Lichtenbaum, The period-index problem for elliptic curves, American Journal of Mathematics 90 (1968) 1209–1223](https://doi.org/10.2307/2373297)
+
+### The group of components of a Néron model is finite, so the points that reduce into the identity component have finite index
+
+**Remember:** Φ is the special fibre of the Néron model divided by its identity component: the finite group of its connected components.
+
+*True by definition. Confidence: medium.* MSC 14K15 (Arithmetic ground fields for abelian varieties), 11G07, 14L15. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K and residue field k. Let A be an abelian variety over K with Néron model 𝒩, the smooth group scheme of finite type over R with generic fibre A to which morphisms from smooth R-schemes extend; so A(K) = 𝒩(R). The special fibre 𝒩<sub>k</sub> is a smooth group variety over k that need not be connected. Its identity component G is the connected component of the unit element. The group of components Φ = 𝒩<sub>k</sub>/G is a finite étale group scheme over k: a finite group with an action of the Galois group of k. Let A⁰(K) be the set of points that reduce into G.
+
+**Problem.** A⁰(K) is a subgroup of finite index in A(K), and A(K)/A⁰(K) embeds in the finite group Φ(k). When R is henselian and k is finite, A(K)/A⁰(K) ≅ Φ(k); its order is the Tamagawa number of A. Φ is trivial when A has good reduction. Example: y² = x³ + x² + p² over ℚₚ, p odd, has v(Δ) = 2 and split multiplicative reduction (type I₂), so Φ(k) has order 2. The point (0, p) reduces to the node, so it is not in A⁰(K).
+
+**How the definition helps.** The definition makes the first claim a count. 𝒩 is of finite type, so 𝒩<sub>k</sub> has finitely many components. Reduction is a homomorphism and A⁰(K) is the preimage of G(k), so A(K)/A⁰(K) embeds in Φ(k). For equality, a component defined over the finite field k is a torsor under the connected group G (G acts on it simply transitively). By Lang's theorem it has a k-point, and Hensel's lemma lifts that point (our own account; the quote states finiteness for algebraic groups of finite type). An abelian scheme has connected fibres, so good reduction gives a trivial Φ. The work is the existence of the Néron model.
+
+**Wikipedia:** [Identity component](https://en.wikipedia.org/wiki/Identity_component), [Tate's algorithm](https://en.wikipedia.org/wiki/Tate%27s_algorithm). It says: “If G is an algebraic group of finite type, such as an affine algebraic group, then G/G⁰ is actually a finite group.”
+
+**Sources:**
+
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+- [J. H. Silverman, Advanced Topics in the Arithmetic of Elliptic Curves, Graduate Texts in Mathematics 151, Springer, 1994](https://doi.org/10.1007/978-1-4612-0851-8)
+
+### The local Néron models of an abelian variety glue to one Néron model over a Dedekind domain, which is an abelian scheme away from finitely many primes
+
+**Remember:** One smooth group scheme over the whole Dedekind domain that is the Néron model at every prime.
+
+*True by definition. Confidence: medium.* MSC 14K15 (Arithmetic ground fields for abelian varieties), 11G10, 14D10. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let D be a Dedekind domain with fraction field K, and let A be an abelian variety over K. A Néron model of A over D is a smooth separated scheme 𝒩 of finite type over D with generic fibre A such that, for every smooth D-scheme Y, each morphism from the generic fibre of Y to A extends in exactly one way to a morphism Y → 𝒩. For a maximal ideal 𝔭 of D, the local ring D<sub>𝔭</sub> is a discrete valuation ring. A has good reduction at 𝔭 if A is the generic fibre of an abelian scheme over D<sub>𝔭</sub>, a smooth proper group scheme with connected fibres.
+
+**Problem.** A has good reduction at all but finitely many maximal ideals of D. It has a Néron model 𝒩 over D, and for each 𝔭 the base change of 𝒩 to D<sub>𝔭</sub> is the Néron model over D<sub>𝔭</sub>. Example: for integers a and b with Δ = −16(4a³ + 27b²) ≠ 0, the equation y² = x³ + ax + b defines an abelian scheme over ℤ\[1/Δ\]. Its Néron model over ℤ is not proper, because no abelian variety of positive dimension over ℚ has good reduction at every prime (Fontaine, Abrashkin).
+
+**How the definition helps.** The mapping property determines a Néron model up to a unique isomorphism, so local models glue with no choices. Finitely many equations define A and its group law. After one suitable element f of D is inverted, they define an abelian scheme over D\[1/f\], which is the Néron model there by Weil's extension theorem. Only finitely many maximal ideals contain f. At each of them the local Néron model is of finite type, so it spreads out to a neighbourhood, and by uniqueness it agrees there with the model already built. So the pieces glue (our own account; the quote gives the example). The work is the existence of the local Néron models at the bad primes.
+
+**Wikipedia:** [Abelian variety](https://en.wikipedia.org/wiki/Abelian_variety), [Néron model](https://en.wikipedia.org/wiki/N%C3%A9ron_model). It says: “It can be extended to a Néron model over Spec ℤ, which is a smooth group scheme over Spec ℤ, but the Néron model is not proper and hence is not an abelian scheme over Spec ℤ.”
+
+**Sources:**
+
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+- [A. Néron, Modèles minimaux des variétés abéliennes sur les corps locaux et globaux, Publications Mathématiques de l'IHÉS 21 (1964) 5–128](https://doi.org/10.1007/BF02684271)
+
+### The Néron mapping property extends the group law, so the Néron model of a group is a group scheme
+
+**Remember:** A smooth separated model of finite type to which every map from the generic fibre of a smooth scheme extends in exactly one way.
+
+*True by definition.* MSC 14K15 (Arithmetic ground fields for abelian varieties), 14L15, 11G10. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K and residue field k. Let A be a smooth separated group scheme of finite type over K, such as an abelian variety (a proper connected group variety). A Néron model of A is a smooth separated scheme 𝒩 of finite type over R with generic fibre A that has the Néron mapping property: for every smooth scheme Y over R, every morphism from the generic fibre Y<sub>K</sub> to A extends in exactly one way to a morphism Y → 𝒩. This entry asks for finite type, as Bosch, Lütkebohmert and Raynaud do.
+
+**Problem.** Let A have a Néron model 𝒩. Then the multiplication, the inverse and the unit element of A extend in exactly one way to 𝒩. They make 𝒩 a group scheme over R, commutative when A is. Every homomorphism A → B between two such groups extends in exactly one way to a homomorphism of their Néron models. So every endomorphism of A acts on the special fibre 𝒩 ×<sub>R</sub> k.
+
+**How the definition helps.** The mapping property speaks about all smooth test schemes, and a product of smooth schemes is smooth. So the multiplication A × A → A extends to 𝒩 ×<sub>R</sub> 𝒩 → 𝒩. The inverse extends because 𝒩 is smooth, and the unit element extends because Spec R is smooth. Associativity compares two morphisms from the smooth scheme 𝒩 ×<sub>R</sub> 𝒩 ×<sub>R</sub> 𝒩 to 𝒩 that agree on the generic fibre, so uniqueness makes them equal. The other axioms and the extension of homomorphisms follow in the same way (our own account; the quote states only the result). The work is the existence of 𝒩, which Néron proved for abelian varieties.
+
+**Wikipedia:** [Néron model](https://en.wikipedia.org/wiki/N%C3%A9ron_model). It says: “For abelian varieties A<sub>K</sub> Néron models exist and are unique (up to unique isomorphism) and are commutative quasi-projective group schemes over R.”
+
+**Sources:**
+
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+- [A. Néron, Modèles minimaux des variétés abéliennes sur les corps locaux et globaux, Publications Mathématiques de l'IHÉS 21 (1964) 5–128](https://doi.org/10.1007/BF02684271)
+
+### With good reduction, the endomorphism ring of an abelian variety embeds in the endomorphism ring of its reduction
+
+**Remember:** Extend an endomorphism to the abelian scheme and restrict it to the special fibre.
+
+*True by definition. Confidence: medium.* MSC 14K15 (Arithmetic ground fields for abelian varieties), 14K22, 11G15. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K and residue field k of characteristic p. Let A be an abelian variety over K with good reduction: A is the generic fibre of an abelian scheme 𝒜 over R, a smooth proper group scheme with connected fibres. The reduction of A is the special fibre A<sub>k</sub> = 𝒜 ×<sub>R</sub> k, an abelian variety over k. An abelian scheme is the Néron model of its generic fibre: every morphism from the generic fibre of a smooth R-scheme to A extends in exactly one way. So every endomorphism φ of A extends to exactly one endomorphism of 𝒜, and its restriction to A<sub>k</sub> is the reduction of φ.
+
+**Problem.** Reduction is an injective ring homomorphism End(A) → End(A<sub>k</sub>). Example: the curve y² = x³ − x over ℚ(i) has the endomorphism (x, y) ↦ (−x, iy), whose square is −1, so its endomorphism ring contains ℤ\[i\]. The same formula works modulo every prime 𝔭 of ℤ\[i\] that does not divide 2, so each reduction also has endomorphisms by ℤ\[i\]. When 𝔭 lies over a prime p ≡ 3 mod 4, the reduction is supersingular, by Deuring's criterion, because p is inert in ℚ(i).
+
+**How the definition helps.** The mapping property gives the map, and the map respects sums and composites because extensions are unique. For injectivity take a prime ℓ ≠ p. The points of order dividing ℓⁿ form a finite étale group scheme 𝒜\[ℓⁿ\] over R. A morphism between finite étale schemes over the connected base Spec R is determined by its restriction to the special fibre. So an endomorphism φ with reduction 0 kills all points of order ℓⁿ, for every n. These points are dense in A, so φ = 0 (our own account; the quote states Deuring's criterion). The work is in the theorem that an abelian scheme is a Néron model and in the étaleness of 𝒜\[ℓⁿ\].
+
+**Wikipedia:** [Supersingular prime (algebraic number theory)](https://en.wikipedia.org/wiki/Supersingular_prime_%28algebraic_number_theory%29). It says: “A classical result of Deuring (1941) implies that a prime p of good reduction is supersingular for E if and only if p is inert or ramified in K.”
+
+**Sources:**
+
+- [M. Deuring, Die Typen der Multiplikatorenringe elliptischer Funktionenkörper, Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg 14 (1941) 197–272](https://doi.org/10.1007/BF02940746)
+- [J.-P. Serre and J. Tate, Good reduction of abelian varieties, Annals of Mathematics 88 (1968) 492–517](https://doi.org/10.2307/1970722)
 
 ### A complex structure is a Hodge structure of type (−1,0), (0,−1), so a complex torus is a lattice with such a Hodge structure
 
@@ -6071,6 +7043,25 @@ $$”
 - [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
 - [G. Shimura, Abelian Varieties with Complex Multiplication and Modular Functions, Princeton University Press, 1998](https://doi.org/10.1515/9781400883943)
 
+### A rational point of the Picard scheme of a curve is a line bundle only up to a Brauer class, unless the curve has a rational point
+
+**Remember:** A K-point of the Picard scheme is a class of line bundles over the separable closure that the Galois group fixes; it need not be a line bundle over K.
+
+*Rules out counterexamples. Confidence: medium.* MSC 14K30 (Picard schemes, higher Jacobians), 14C22, 14F22. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let C be a smooth, projective, geometrically integral curve over a field K. Let K<sub>s</sub> be a separable closure of K and G its Galois group over K. Pic(C) is the group of line bundles on C. The Picard functor Pic<sub>C/K</sub> is the fppf sheafification of the rule that sends a K-scheme T to Pic(C × T), and a scheme represents it. Its group of K-points is the group of classes of line bundles on C over K<sub>s</sub> that G fixes; such a class need not come from a line bundle on C. Br(K) is the Brauer group, the classes of central simple algebras over K.
+
+**Problem.** There is an exact sequence 0 → Pic(C) → Pic<sub>C/K</sub>(K) → Br(K) → Br(C). If C has a K-point, then Pic(C) → Pic<sub>C/K</sub>(K) is an isomorphism. Let C be the conic x² + y² + z² = 0 over ℝ, which has no real point. Over ℂ it is the projective line, so Pic<sub>C/ℝ</sub>(ℝ) = ℤ, generated by a class of degree 1. But every closed point of C has degree 2, so every line bundle on C has even degree and Pic(C) is 2ℤ. The class of degree 1 maps to the class of Hamilton's quaternions in Br(ℝ) = ℤ/2.
+
+**How the definition helps.** The sheaf condition makes the functor representable, and the sequence is its price (our own account; the terms with Br come from the Hochschild–Serre spectral sequence for C over K<sub>s</sub>). A K-point x of C removes the obstruction. A line bundle with a chosen basis of its fibre at x has no automorphisms, so it descends from K<sub>s</sub> to K; this is the quoted lemma. For the conic, a line bundle of degree 1 would have a space of sections of dimension 2, by the Riemann–Roch theorem, and the zero of a section would be a real point. So the class of degree 1 is a real point of the Picard scheme that no line bundle on C gives. The work is Grothendieck's theorem that the Picard scheme exists.
+
+**Paper or page:** [Picard Schemes of Curves, Lemma 44.7.1](https://stacks.math.columbia.edu/tag/0CDT), [Picard Schemes of Curves, Definition 44.4.1](https://stacks.math.columbia.edu/tag/0B9L), [Picard Schemes of Curves, Lemma 44.4.3](https://stacks.math.columbia.edu/tag/0B9N). It says: “Let k be a field. Let X be a quasi-compact and quasi-separated scheme over k with H⁰(X, 𝒪<sub>X</sub>) = k. If X has a k-rational point, then for any Galois extension k′/k we have Pic(X) = Pic(X<sub>k′</sub>)<sup>Gal(k′/k)</sup>.”
+
+**Sources:**
+
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Springer, 1990 (chapter 8, the Picard functor)](https://doi.org/10.1007/978-3-642-51438-8)
+- [J. S. Milne, Abelian Varieties (v2.00), course notes, 2008](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+
 ### A universal-property Albanese makes an abelian variety its own Albanese
 
 **Remember:** Every pointed map to an abelian variety factors uniquely through the Albanese.
@@ -6088,6 +7079,24 @@ $$”
 **Sources:**
 
 - [James S. Milne, Abelian Varieties (course notes)](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+
+### An elliptic curve in characteristic p whose formal group has height h has exactly p to the power 2 − h points of order dividing p
+
+**Remember:** The first nonzero term of the multiplication by p series has exponent p to the power h.
+
+*True by definition.* MSC 14L05 (Formal groups, p-divisible groups), 14H52, 11G20. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let F be a one-dimensional commutative formal group law over a field k of characteristic p &gt; 0: a power series F(X, Y) = X + Y + … that satisfies the axioms of a commutative group law. Adding T to itself p times with F gives a power series \[p\](T). If \[p\] is not zero, its first nonzero term is cT<sup>q</sup> with q = pʰ for an integer h ≥ 1. This h is the height of F. For an elliptic curve E over k, the formal group law of E is its group law written as a series in a function z with a simple zero at the zero point, such as z = −x/y.
+
+**Problem.** Let E be an elliptic curve over a field k of characteristic p, and let h be the height of its formal group law. Then h is 1 or 2, and E has exactly p<sup>2−h</sup> points of order dividing p over the algebraic closure k̄. So h = 2 exactly when E has no point of order p over k̄, which is the definition of a supersingular curve. The other case, h = 1, is the ordinary case.
+
+**How the definition helps.** The height measures how inseparable multiplication by p is. A nonconstant map of curves has a separable degree, the number of points in a general fibre, and an inseparable degree, a power of p. Their product is the degree. Near the zero point, \[p\](z) = g(z<sup>q</sup>) with q = pʰ and g′(0) ≠ 0, so the inseparable degree of multiplication by p is pʰ (our own account of the theorem in Silverman). The degree is p², so h ≤ 2. Multiplication by p multiplies the invariant differential by p = 0, so it is not separable and h ≥ 1. The kernel has as many points as the separable degree, p²/pʰ. The work is in two facts: multiplication by p has degree p², and its inseparable degree is pʰ. For comparison, the multiplicative formal group law X + Y + XY has \[p\](T) = Tᵖ and height 1.
+
+**Wikipedia:** [Formal group law](https://en.wikipedia.org/wiki/Formal_group_law), [Supersingular elliptic curve](https://en.wikipedia.org/wiki/Supersingular_elliptic_curve). It says: “The formal group law of an elliptic curve has height 1 if the curve is ordinary and height 2 if the curve is supersingular.”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
 
 ### Dieudonné modules of rank 1 show that there are exactly two p-divisible groups of height 1
 
@@ -6126,6 +7135,43 @@ $$”
 
 - [M. Levine and F. Morel, Algebraic Cobordism, Springer Monographs in Mathematics, Springer, 2007](https://doi.org/10.1007/3-540-36824-8)
 
+### Over a ℚ-algebra the logarithm makes every commutative one-dimensional formal group law additive; in characteristic p the height tells laws apart
+
+**Remember:** The power series F(x, y) that writes the group law near the identity in a coordinate x that is 0 at the identity.
+
+*True by definition.* MSC 14L05 (Formal groups, p-divisible groups), 11S31. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** A commutative one-dimensional formal group law over a ring R is a power series F(x, y) over R with F(x, 0) = x, F(x, y) = F(y, x) and F(F(x, y), z) = F(x, F(y, z)). Written in a coordinate x at the identity, a function that generates the ideal of the identity section, the group law of a smooth commutative group scheme of relative dimension 1 over R is such a series. The additive group gives x + y, and the multiplicative group, with x = u − 1, gives x + y + xy. Let F₁ be the derivative of F in its first variable. Over a ℚ-algebra, the logarithm log<sub>F</sub> is the series with constant term 0 and derivative 1/F₁(0, x).
+
+**Problem.** Let F be a commutative one-dimensional formal group law over a ℚ-algebra R. Then log<sub>F</sub>(F(x, y)) = log<sub>F</sub>(x) + log<sub>F</sub>(y), so log<sub>F</sub> is an isomorphism from F to the additive law x + y. Over a field of characteristic p this fails: multiplication by p is the series 0 for x + y and xᵖ for x + y + xy, so these two laws are not isomorphic. The height of F is the number h such that the series for multiplication by p has its first nonzero term in degree pʰ, and ∞ if the series is 0.
+
+**How the definition helps.** The definition of the logarithm makes the theorem a short check. The form dx/F₁(0, x) is invariant, so the derivative in x of log<sub>F</sub>(F(x, y)) equals the derivative of log<sub>F</sub>(x). So log<sub>F</sub>(F(x, y)) − log<sub>F</sub>(x) does not depend on x, and at x = 0 it is log<sub>F</sub>(y). The work is the invariance, which follows from the associative law by a derivative at 0 (our own account). Integrating xⁿ⁻¹ gives xⁿ/n, so the logarithm needs a ℚ-algebra. In characteristic p the height takes its place: over an algebraically closed field it is the only invariant (Lazard; second quote).
+
+**Wikipedia:** [Formal group law](https://en.wikipedia.org/wiki/Formal_group_law). It says: “If F is a commutative n-dimensional formal group law over a commutative ℚ-algebra R, then it is strictly isomorphic to the additive formal group law. … Two one-dimensional formal group laws over an algebraically closed field of characteristic p &gt; 0 are isomorphic if and only if they have the same height, and the height can be any positive integer or ∞.”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, second edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+- [M. Lazard, Sur les groupes de Lie formels à un paramètre, Bulletin de la Société Mathématique de France 83 (1955) 251–274](https://doi.org/10.24033/bsmf.1462)
+
+### The kernel of reduction is the group of points of a formal group, so a p-adic elliptic curve has a subgroup of finite index isomorphic to the ring of integers
+
+**Remember:** Write the group law near the zero point as a power series in the parameter z = −x/y.
+
+*True by definition.* MSC 14L05 (Formal groups, p-divisible groups), 11G07, 11S31. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let E be an elliptic curve with a Weierstrass equation whose coefficients a₁, …, a₆ lie in a ring R. Near the zero point O use the functions z = −x/y and w = −1/y. The equation gives w as a power series w(z) = z³ + a₁z⁴ + … with coefficients in R. The sum of the points with parameters z₁ and z₂ has parameter F(z₁, z₂), a power series z₁ + z₂ + … with coefficients in R. This F is the formal group law of E, written Ê. If R is a complete discrete valuation ring with maximal ideal 𝔪, then F converges on 𝔪 and makes 𝔪 a group Ê(𝔪).
+
+**Problem.** Let R be a complete discrete valuation ring with fraction field K and residue characteristic p &gt; 0, and let the equation be minimal. Then z ↦ (z/w(z), −1/w(z)) is a group isomorphism from Ê(𝔪) onto E₁(K), the points of E(K) that reduce to the zero point. So E₁(K) has no point of finite order prime to p other than O. If K is a finite extension of ℚₚ, then E(K) has a subgroup of finite index isomorphic to the additive group of R.
+
+**How the definition helps.** On E₁(K) the group law is one power series, so questions on points become questions on series. Multiplication by n is the series nz + …. If n is a unit of R, this series has an inverse, so no point of E₁(K) has order n. In characteristic 0 the formal logarithm z + …, the integral of the invariant differential, turns F into addition. Normalize v so that a uniformizer has valuation 1. Then the logarithm is an isomorphism from Ê(𝔪<sup>r</sup>) onto the additive group 𝔪<sup>r</sup> for every integer r &gt; v(p)/(p − 1), and 𝔪<sup>r</sup> ≅ R. For a finite residue field, 𝔪<sup>r</sup> has finite index in 𝔪, and E₁(K) has finite index in E(K) (our own account). The work is to show that w(z) and F have coefficients in R, and to bound the denominators of the logarithm, which gives the bound on r.
+
+**Wikipedia:** [Formal group law](https://en.wikipedia.org/wiki/Formal_group_law). It says: “Another important special case of this is the formal group (law) of an elliptic curve (or abelian variety). … If F is a commutative n-dimensional formal group law over a commutative Q-algebra R, then it is strictly isomorphic to the additive formal group law.”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+
 ### The Lazard ring carries the universal formal group law by definition
 
 **Remember:** Free coefficients, only the forced relations: that is the Lazard ring.
@@ -6163,6 +7209,109 @@ $$”
 
 - [J. T. Tate, p-divisible groups, in Proceedings of a Conference on Local Fields (Driebergen, 1966), Springer, 1967](https://doi.org/10.1007/978-3-642-87942-5_12)
 - [M. Demazure, Lectures on p-divisible groups, Lecture Notes in Mathematics 302, Springer, 1972](https://doi.org/10.1007/BFb0060741)
+
+### A semi-abelian variety with abelian part of dimension a and torus of dimension t has a Tate module of rank 2a + t
+
+**Remember:** A commutative group variety that is an extension of an abelian variety by a torus, with no additive part.
+
+*True by definition.* MSC 14L10 (Group varieties), 14K15, 11G10. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let K be a field with separable closure Kˢ. An abelian variety is a group scheme over K that is smooth, connected and proper. A torus is a group scheme over K that becomes a product of copies of the multiplicative group 𝔾ₘ over Kˢ. A semi-abelian variety is a connected smooth commutative group scheme G of finite type over K with a closed subgroup scheme T that is a torus, such that the quotient A = G/T is an abelian variety. Write t = dim T and a = dim A. For a prime ℓ, the Tate module T<sub>ℓ</sub>G is the inverse limit, along multiplication by ℓ, of the groups of points of order dividing ℓᵐ in G(Kˢ).
+
+**Problem.** Let n be invertible in K. Then the kernel G\[n\] of multiplication by n is finite étale of order n<sup>2a+t</sup>, and G\[n\](Kˢ) ≅ (ℤ/n)<sup>2a+t</sup>. So for a prime ℓ different from the characteristic, T<sub>ℓ</sub>G is a free ℤ<sub>ℓ</sub>-module of rank 2a + t. A unipotent part would add nothing: a connected unipotent group, such as the additive group 𝔾ₐ, has no point of order n other than 0, and in characteristic 0 it has no torsion at all.
+
+**How the definition helps.** The definition is an exact sequence 0 → T → G → A → 0, and the theorem is the snake lemma for multiplication by n on it. Multiplication by n is surjective on T, because over Kˢ it is the n-th power map on each factor 𝔾ₘ. So 0 → T\[n\] → G\[n\] → A\[n\] → 0 is exact. Over Kˢ the group T\[n\] is t copies of the n-th roots of unity, of order nᵗ. The work is the theorem that A\[n\] has order n<sup>2a</sup> (quote). An extension of free ℤ/n-modules is free, which gives the group structure, and the limit over the powers of ℓ gives the Tate module (our own account).
+
+**Wikipedia:** [Abelian variety](https://en.wikipedia.org/wiki/Abelian_variety). It says: “A semiabelian variety is a commutative group variety which is an extension of an abelian variety by a torus.”
+
+**Paper or page:** [Groupoid Schemes, Proposition 39.9.11](https://stacks.math.columbia.edu/tag/03RP). It says: “Let A be an abelian variety over a field k. Then … A\[n\] = Ker(\[n\] : A → A) is a finite group scheme of degree n<sup>2 dim A</sup> over k”
+
+**Sources:**
+
+- [J.-P. Serre and J. Tate, Good reduction of abelian varieties, Annals of Mathematics 88 (1968) 492–517](https://doi.org/10.2307/1970722)
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+
+### Over a perfect field every connected smooth algebraic group is, in exactly one way, an extension of an abelian variety by a linear group
+
+**Remember:** Linear means affine: a closed subgroup of invertible matrices. Unipotent means a closed subgroup of the upper triangular matrices with 1 on the diagonal.
+
+*Makes the theorem clean to state or prove.* MSC 14L10 (Group varieties), 20G15, 14K05. arXiv math.AG, math.GR. Level 3: graduate.
+
+**Definition.** An algebraic group over a field K is here a group scheme of finite type over K. It is linear if it is affine, or equivalently a closed subgroup scheme of the group GLₙ of invertible matrices. A linear group is unipotent if it is a closed subgroup scheme of the upper triangular matrices with 1 on the diagonal, such as the additive group 𝔾ₐ. A torus becomes a product of multiplicative groups over a separable closure. An abelian variety is a smooth, connected and proper algebraic group.
+
+**Problem.** Chevalley's structure theorem: let K be a perfect field and G a connected smooth algebraic group over K. Then G has exactly one connected smooth linear normal closed subgroup H such that G/H is an abelian variety. If G is commutative, H is the product of a torus and a connected smooth unipotent group. So such a G is built from an abelian variety, a torus and a unipotent group.
+
+**How the definition helps.** The definitions make the theorem statable, and they give the uniqueness. A connected smooth linear group has only the trivial homomorphism to an abelian variety: the image would be affine, proper and connected, so a point. So if H and H′ both satisfy the theorem, H maps trivially to G/H′, so H lies in H′, and the same holds the other way (our own summary). The existence of H is hard, and the definitions do not help with it. For commutative H the splitting into a torus and a unipotent part is the Jordan decomposition, which needs K perfect (our own remark). Over an imperfect field a smallest such linear subgroup still exists, but it need not be smooth (quote).
+
+**Wikipedia:** [Chevalley's structure theorem](https://en.wikipedia.org/wiki/Chevalley%27s_structure_theorem). It says: “Chevalley's structure theorem states that a smooth connected algebraic group over a perfect field has a unique normal smooth connected affine algebraic subgroup such that the quotient is an abelian variety. … Over non-perfect fields there is still a smallest normal connected linear subgroup such that the quotient is an abelian variety, but the linear subgroup need not be smooth.”
+
+**Sources:**
+
+- [B. Conrad, A modern proof of Chevalley's theorem on algebraic groups, Journal of the Ramanujan Mathematical Society 17 (2002) 1–18](https://math.stanford.edu/~conrad/papers/chev.pdf)
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+
+### A commutative finite locally free group scheme is killed by its order, even when it has only one point
+
+**Remember:** The functions on G form a locally free module of finite rank over the base, and this rank is the order of G.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14L15 (Group schemes), 14G17. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let S be a scheme. A group scheme G over S is finite locally free if G = Spec 𝒜 for a sheaf of 𝒪<sub>S</sub>-algebras 𝒜 that is locally free of finite rank as a module. The rank, a locally constant function on S, is the order of G. Over a Noetherian base this is the same as finite and flat, so many texts say finite flat. A constant group scheme has the order of its group. Over a field k of characteristic p, μₚ = Spec k\[x\]/(xᵖ − 1) has order p and one point.
+
+**Problem.** Deligne's theorem: let G be a commutative finite locally free group scheme of order n over a scheme S. Then multiplication by n is zero on G: for every scheme T over S, every g in the group G(T) satisfies gⁿ = 1. For example μₚ in characteristic p has one point, and it is killed by p but not by 1.
+
+**How the definition helps.** The order counts the rank of the functions, not the points. This makes Lagrange's theorem statable for group schemes with nilpotent functions. The quotes do not state Deligne's theorem. Tate and Oort state it and give Deligne's proof in section 1 of their paper (checked on Numdam). For a finite abelian group one multiplies all the elements: translation by g permutes them, so the product P satisfies gⁿP = P. Deligne replaces this product by a norm map G(T′) → G(T) for T′ finite locally free over T, and applies it to the identity map in G(G). The work is in this norm map, which needs commutativity. Without the word commutative, the statement over a general base is an open question of Grothendieck (arXiv quote).
+
+**Wikipedia:** [Group scheme](https://en.wikipedia.org/wiki/Group_scheme). It says: “A group scheme G over a noetherian scheme S is finite and flat if and only if O<sub>G</sub> is a locally free O<sub>S</sub>-module of finite rank. The rank is a locally constant function on S, and is called the order of G.”
+
+**Paper or page:** [Lagrange's theorem for a family of finite flat group schemes over local Artin rings](https://arxiv.org/abs/2411.12129). It says: “The main result answers positively in a new case a question of Grothendieck in SGA 3 on whether all finite flat group schemes are killed by their order.”
+
+**Sources:**
+
+- [J. Tate and F. Oort, Group schemes of prime order, Annales scientifiques de l'École normale supérieure (4) 3 (1970) 1–21](https://doi.org/10.24033/asens.1186)
+- [J. Tate, Finite flat group schemes, in: G. Cornell, J. H. Silverman and G. Stevens (editors), Modular Forms and Fermat's Last Theorem, Springer, 1997, 121–154](https://doi.org/10.1007/978-1-4612-1974-3_5)
+
+### A finite étale group scheme over a field is a finite group with a Galois action, and it is constant when the action is trivial
+
+**Remember:** A constant group scheme is one copy of the base for each element of a group; a finite étale group scheme over K becomes constant over a separable closure.
+
+*True by definition.* MSC 14L15 (Group schemes), 12F10. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let K be a field, Kˢ a separable closure and G<sub>K</sub> = Gal(Kˢ/K). For a finite group Γ, the constant group scheme Γ<sub>K</sub> is a disjoint union of copies of Spec K, one for each element of Γ. The product sends the copies for g and h to the copy for gh. A finite group scheme G = Spec A over K is étale if A is a finite product of finite separable field extensions of K.
+
+**Problem.** The functor G ↦ G(Kˢ) is an equivalence from the finite étale group schemes over K to the finite groups with a continuous action of G<sub>K</sub> by group automorphisms; continuous means that an open subgroup acts trivially. G is constant exactly when the action is trivial. For n invertible in K, μₙ = Spec K\[x\]/(xⁿ − 1) is finite étale, and it is constant exactly when K holds n distinct n-th roots of unity. So μ₃ is not constant over ℚ, and it becomes ℤ/3 over ℚ(√−3).
+
+**How the definition helps.** The quoted lemma matches the schemes étale over K with the sets that carry a continuous action of G<sub>K</sub>. The equivalence respects products, so a group structure on one side gives a group structure on the other (our own). The work is in the lemma, which is Galois theory in Grothendieck's form: the points of Spec L with values in Kˢ are the embeddings of L in Kˢ. A constant group scheme has all its points over K, so the action is trivial. For μₙ the group is the n-th roots of unity in Kˢ, with the usual Galois action. In characteristic p, μₚ has one point and is not étale, so no Galois set describes it (our own).
+
+**Wikipedia:** [Group scheme](https://en.wikipedia.org/wiki/Group_scheme). It says: “Given a group G, one can form the constant group scheme G<sub>S</sub>. As a scheme, it is a disjoint union of copies of S, and by choosing an identification of these copies with elements of G, one can define the multiplication, unit, and inverse maps by transport of structure.”
+
+**Paper or page:** [Fundamental Groups of Schemes, Lemma 58.2.2](https://stacks.math.columbia.edu/tag/03QR), [Groupoid Schemes, Example 39.5.6](https://stacks.math.columbia.edu/tag/03YW). It says: “Let K be a field. Let K<sup>sep</sup> be a separable closure of K. Consider the profinite group G = Gal(K<sup>sep</sup>/K). The functor schemes étale over K ⟶ G-Sets, X/K ⟼ Mor<sub>Spec(K)</sub>(Spec(K<sup>sep</sup>), X) is an equivalence of categories.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 03QR (Fundamental Groups of Schemes, Lemma 58.2.2)](https://stacks.math.columbia.edu/tag/03QR)
+- [W. C. Waterhouse, Introduction to Affine Group Schemes, Graduate Texts in Mathematics 66, Springer, 1979](https://doi.org/10.1007/978-1-4612-6217-6)
+
+### A group scheme locally of finite type over a field of characteristic 0 is smooth, and μₚ shows why the characteristic matters
+
+**Remember:** A group scheme is a scheme whose sets of points G(T) are groups, with every change of T a group homomorphism.
+
+*True by definition.* MSC 14L15 (Group schemes), 14G17. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let S be a scheme. A group scheme over S is a scheme G over S with a group structure on each set G(T) of morphisms T → G over S, such that each morphism T′ → T over S gives a group homomorphism G(T) → G(T′). Examples: the additive group 𝔾ₐ, with 𝔾ₐ(T) the functions on T under addition; the multiplicative group 𝔾ₘ, with the invertible functions; and μₙ, with the functions f such that fⁿ = 1. Over a field K they are Spec K\[x\], Spec K\[x, 1/x\] and Spec K\[x\]/(xⁿ − 1).
+
+**Problem.** Cartier's theorem: every group scheme locally of finite type over a field K of characteristic 0 is smooth over K. In particular its rings of functions have no nilpotent elements. In characteristic p this fails. Over 𝔽ₚ the group schemes μₚ = Spec 𝔽ₚ\[x\]/(xᵖ − 1) and αₚ = Spec 𝔽ₚ\[x\]/(xᵖ), the kernel of x ↦ xᵖ on 𝔾ₐ, have one point each and are not reduced.
+
+**How the definition helps.** Translations move any point to the identity, so a group scheme looks the same at all its points. In exact form, the sheaf of differentials of G over K is free (Stacks Lemma 39.6.3). In characteristic 0, a scheme locally of finite type over a field with locally free differentials is smooth (Stacks Lemma 33.25.1). This second lemma carries the work, and it uses the characteristic. In characteristic p the derivative of xᵖ is 0, so μₚ and αₚ have free differentials of rank 1 although they have dimension 0 (our own check). Points with values in A = 𝔽ₚ\[ε\]/(ε²) show that they are not trivial: 1 + ε lies in μₚ(A), and ε lies in αₚ(A) (our own).
+
+**Wikipedia:** [Group scheme](https://en.wikipedia.org/wiki/Group_scheme). It says: “If n is not invertible in the base, then this scheme is not smooth. In particular, over a field of characteristic p, μₚ is not smooth.”
+
+**Paper or page:** [Groupoid Schemes, Lemma 39.8.2](https://stacks.math.columbia.edu/tag/047N), [Groupoid Schemes, Lemma 39.6.3](https://stacks.math.columbia.edu/tag/047I), [Varieties, Lemma 33.25.1](https://stacks.math.columbia.edu/tag/04QN). It says: “Let k be a field of characteristic 0. Let G be a locally algebraic group scheme over k. Then the structure morphism G → Spec(k) is smooth, i.e., G is a smooth group scheme.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 047N (Groupoid Schemes, Lemma 39.8.2)](https://stacks.math.columbia.edu/tag/047N)
+- [W. C. Waterhouse, Introduction to Affine Group Schemes, Graduate Texts in Mathematics 66, Springer, 1979](https://doi.org/10.1007/978-1-4612-6217-6)
 
 ### A group scheme over a field is separated, because its diagonal is a pullback of the identity point
 
@@ -6213,6 +7362,105 @@ $$”
 **nLab:** [Hopf algebra](https://ncatlab.org/nlab/show/Hopf+algebra). It says: “A commutative Hopf monoid in a symmetric monoidal category V is the same as a group object in the opposite category CMon(V)ᵒᵖ”
 
 **Sources:** none listed.
+
+### Over a henselian local ring a finite flat group scheme is an extension of an étale group scheme by a connected one; over a perfect field it splits
+
+**Remember:** The connected part is the factor of the functions through the identity section; the étale quotient is the spectrum of the largest étale subalgebra.
+
+*True by definition. Confidence: medium.* MSC 14L15 (Group schemes), 14G17, 14H52. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let R be a henselian local ring with residue field k: every finite R-algebra is a product of local rings. Fields and complete discrete valuation rings are examples. Let G = Spec A be a commutative finite flat group scheme over R, so A is a product of local rings. The connected part G⁰ is the spectrum of the factor through which the identity section passes. The étale quotient G<sup>ét</sup> is the spectrum of the largest subalgebra of A that is finite étale over R.
+
+**Problem.** G⁰ is a closed subgroup scheme, and G → G<sup>ét</sup> is a flat surjective homomorphism with kernel G⁰. This is the connected–étale sequence 0 → G⁰ → G → G<sup>ét</sup> → 0. If R = k is a perfect field, the sequence splits: G ≅ G⁰ × G<sup>ét</sup>. Let E be an ordinary elliptic curve over an algebraically closed field of characteristic p: the kernel E\[p\] of multiplication by p has p points. Then E\[p\] ≅ μₚ × ℤ/p, where μₚ is the group scheme of p-th roots of unity.
+
+**How the definition helps.** By definition G⁰ has a connected special fibre and G<sup>ét</sup> is étale. The product maps G⁰ × G⁰ into G⁰ because G⁰ × G⁰ is again connected (our own summary of Tate's account). The work is to show that G → G<sup>ét</sup> is a homomorphism with kernel G⁰. Over a perfect field the reduced subscheme G<sub>red</sub> is a closed subgroup scheme (quote), and it maps isomorphically onto G<sup>ét</sup>, which splits the sequence. Over an imperfect field G<sub>red</sub> need not be a subgroup scheme (our own remark). For the ordinary curve, E\[p\]⁰ has order p. The Weil pairing makes E\[p\] its own Cartier dual. So the dual sequence puts μₚ, the dual of the quotient ℤ/p, inside E\[p\]. Since μₚ is connected, it is E\[p\]⁰ (our own).
+
+**Wikipedia:** [Group scheme](https://en.wikipedia.org/wiki/Group_scheme). It says: “Then G is an extension of a finite étale group scheme by G⁰. G has a unique maximal reduced subscheme G<sub>red</sub>, and if k is perfect, then G<sub>red</sub> is a smooth group variety that is a subgroup scheme of G.”
+
+**Paper or page:** [Groupoid Schemes, Lemma 39.7.6](https://stacks.math.columbia.edu/tag/047R). It says: “Let G be a group scheme over a perfect field k. Then the reduction G<sub>red</sub> of G is a closed subgroup scheme of G.”
+
+**Sources:**
+
+- [J. Tate, Finite flat group schemes, in: G. Cornell, J. H. Silverman and G. Stevens (editors), Modular Forms and Fermat's Last Theorem, Springer, 1997, 121–154](https://doi.org/10.1007/978-1-4612-1974-3_5)
+- [S. S. Shatz, Group schemes, formal groups, and p-divisible groups, in: G. Cornell and J. H. Silverman (editors), Arithmetic Geometry, Springer, 1986, 29–78](https://doi.org/10.1007/978-1-4613-8655-1_3)
+
+### The Cartier dual of ℤ/n is μₙ by definition, αₚ is its own dual, and the double dual is the group scheme itself
+
+**Remember:** The points of the dual group scheme are the homomorphisms to the multiplicative group.
+
+*True by definition.* MSC 14L15 (Group schemes), 16T05. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let G be a commutative group scheme over a scheme S that is finite locally free: its functions form a locally free 𝒪<sub>S</sub>-module A of finite rank, the order of G. A character of G over an S-scheme T is a homomorphism from the base change G<sub>T</sub> to the multiplicative group 𝔾ₘ over T. The Cartier dual G<sup>D</sup> is the functor that sends T to the group of characters over T. A second definition: G<sup>D</sup> is the spectrum of the dual module Hom(A, 𝒪<sub>S</sub>), with the product and the group law of A exchanged.
+
+**Problem.** G<sup>D</sup> is again a commutative finite locally free group scheme of the same order, and evaluation is an isomorphism from G to the double dual (G<sup>D</sup>)<sup>D</sup>. The dual of the constant group scheme ℤ/n is μₙ, the group scheme of n-th roots of unity, and the dual of μₙ is ℤ/n. Over a field of characteristic p, the group scheme αₚ, the kernel of x ↦ xᵖ on the additive group, is its own dual. So the dual of ℤ/p, with p points, is μₚ, with one point.
+
+**How the definition helps.** With the first definition the dual of ℤ/n needs no proof. A homomorphism ℤ/n → 𝔾ₘ over T is fixed by the image u of 1, an invertible function with uⁿ = 1, and that is a point of μₙ(T). With the second definition the double dual is the double dual of a locally free module of finite rank, which is the module itself. The work is to show that the two definitions agree. A character is a function u on G<sub>T</sub> with m<sup>\*</sup>u = u ⊗ u, where m is the product of G, and such functions are the algebra homomorphisms from Hom(A, 𝒪<sub>S</sub>) to the functions on T (our own account). For αₚ the pairing is (a, b) ↦ 1 + ab + (ab)²/2! + ⋯ + (ab)<sup>p−1</sup>/(p − 1)!, the exponential series cut off before degree p. It is bilinear because aᵖ = bᵖ = 0 (our own check).
+
+**Wikipedia:** [Cartier duality](https://en.wikipedia.org/wiki/Cartier_duality). It says: “This functor is representable by a finite flat S-group scheme, and Cartier duality forms an additive involutive antiequivalence from the category of finite flat commutative S-group schemes to itself. … The Cartier dual of the cyclic group ℤ/nℤ of order n is the n-th roots of unity μₙ.”
+
+**Sources:**
+
+- [J. Tate and F. Oort, Group schemes of prime order, Annales scientifiques de l'École normale supérieure (4) 3 (1970) 1–21](https://doi.org/10.24033/asens.1186)
+- [S. S. Shatz, Group schemes, formal groups, and p-divisible groups, in: G. Cornell and J. H. Silverman (editors), Arithmetic Geometry, Springer, 1986, 29–78](https://doi.org/10.1007/978-1-4613-8655-1_3)
+
+### The differentials of a group scheme are pulled back from the identity section, so a smooth projective curve that is a group has genus 1
+
+**Remember:** A differential form that every translation of the group pulls back to itself; its value at the identity fixes it.
+
+*True by definition.* MSC 14L15 (Group schemes), 13N05, 14H52. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let G be a group scheme over a scheme S, with structure morphism f : G → S and identity section e : S → G. Let Ω<sub>G/S</sub> be the sheaf of relative differentials. For a scheme T over S and a point g in G(T), translation by g is the automorphism h ↦ gh of the base change G<sub>T</sub>. A differential form ω on G is invariant if, for every T and every g, translation by g pulls back ω on G<sub>T</sub> to itself.
+
+**Problem.** For every group scheme G over S, with no further condition, there is a canonical isomorphism Ω<sub>G/S</sub> ≅ f<sup>\*</sup>e<sup>\*</sup>Ω<sub>G/S</sub>. So the invariant forms match the sections of e<sup>\*</sup>Ω<sub>G/S</sub>, the cotangent vectors along the identity section. Over a field K the sheaf Ω<sub>G/K</sub> is free. So a smooth projective geometrically connected curve over K that is a group scheme has genus 1.
+
+**How the definition helps.** A translation moves the identity to any other point, so an invariant form is fixed by its value at the identity. The definition of a group scheme by its points makes this exact. The map (g, h) ↦ (g, gh) is an automorphism of G ×<sub>S</sub> G over the first factor, and it turns the second projection into the product m. Differentials commute with base change, so the differentials of G ×<sub>S</sub> G over the first factor are the pullback of Ω<sub>G/S</sub> by the second projection, and also by m. Pulling back along g ↦ (g, e) gives the isomorphism (our own summary of the Stacks proof). For the curve, a free sheaf of rank 1 has degree 0, and the differentials have degree 2·genus − 2 (our own).
+
+**Paper or page:** [Groupoid Schemes, Lemma 39.6.3](https://stacks.math.columbia.edu/tag/047I). It says: “Let (G, m, e, i) be a group scheme over the scheme S. Denote f : G → S the structure morphism. Then there exist canonical isomorphisms Ω<sub>G/S</sub> ≅ f<sup>\*</sup>𝒞<sub>S/G</sub> ≅ f<sup>\*</sup>e<sup>\*</sup>Ω<sub>G/S</sub> where 𝒞<sub>S/G</sub> denotes the conormal sheaf of the immersion e. In particular, if S is the spectrum of a field, then Ω<sub>G/S</sub> is a free 𝒪<sub>G</sub>-module.”
+
+**Sources:**
+
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, second edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+
+### The identity component of a group scheme over a field is geometrically irreducible, and the components form an étale group scheme
+
+**Remember:** The identity component is the connected component through the identity point; the components form an étale group scheme.
+
+*True by definition.* MSC 14L15 (Group schemes), 14L10. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let G be a group scheme locally of finite type over a field K, with identity point e in G(K). The identity component G⁰ is the connected component of G that contains e, taken as an open subscheme. For G of finite type, the group of components is the quotient G/G⁰. It is the finite étale group scheme whose points over a separable closure Kˢ are the connected components of G over Kˢ.
+
+**Problem.** G⁰ is an open and closed subgroup scheme of G. It is of finite type and geometrically irreducible: it stays irreducible over every field extension L of K, so the identity component of G over L is G⁰ over L. For G of finite type, G/G⁰ is finite étale, and it need not be constant. For example μ₃ = Spec ℚ\[x\]/(x³ − 1) over ℚ has two components, the point 1 and Spec ℚ(√−3). Its identity component is the point 1, and its group of components is μ₃ itself, with three points over ℚ(√−3).
+
+**How the definition helps.** A connected scheme with a point over K stays connected over every field extension (Stacks Lemma 33.7.14). So G⁰ × G⁰ is connected, its image under the product contains e, and so it lies in G⁰. The same holds for the inverse, so G⁰ is a subgroup scheme (our own summary of the Stacks proof). The work is the step from connected to irreducible (Stacks Lemma 39.7.10) and to quasi-compact. It uses that a group scheme looks the same at all its points. G⁰ is open because G is locally Noetherian, and of finite type because it is quasi-compact (our own). A component with no point over K can split, as Spec ℚ(√−3) does over ℚ(√−3). So the components form a group scheme with a Galois action, not a plain group.
+
+**Wikipedia:** [Group scheme](https://en.wikipedia.org/wiki/Group_scheme). It says: “Suppose that G is a group scheme of finite type over a field k. Let G⁰ be the connected component of the identity, i.e., the maximal connected subgroup scheme. Then G is an extension of a finite étale group scheme by G⁰.”
+
+**Paper or page:** [Groupoid Schemes, Proposition 39.7.11](https://stacks.math.columbia.edu/tag/0B7R), [Groupoid Schemes, Remark 39.7.5](https://stacks.math.columbia.edu/tag/04L9), [Groupoid Schemes, Lemma 39.7.10](https://stacks.math.columbia.edu/tag/0B7Q). It says: “Let G be a group scheme over a field k. There exists a canonical closed subgroup scheme G⁰ ⊂ G with the following properties: G⁰ → G is a flat closed immersion, G⁰ ⊂ G is the connected component of the identity, G⁰ is geometrically irreducible, and G⁰ is quasi-compact.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 0B7R (Groupoid Schemes, Proposition 39.7.11)](https://stacks.math.columbia.edu/tag/0B7R)
+- [J. S. Milne, Algebraic Groups: The Theory of Group Schemes of Finite Type over a Field, Cambridge University Press, 2017](https://doi.org/10.1017/9781316711736)
+
+### Verschiebung after Frobenius is multiplication by p, and the two maps tell ℤ/p, μₚ and αₚ apart
+
+**Remember:** Frobenius raises coordinates to the p-th power; Verschiebung is the homomorphism back whose composite with Frobenius is multiplication by p.
+
+*True by definition. Confidence: medium.* MSC 14L15 (Group schemes), 14G17. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let k be a field of characteristic p and G a commutative group scheme of finite type over k. The scheme G<sup>(p)</sup> is G with each coefficient of its equations raised to the p-th power. The relative Frobenius F : G → G<sup>(p)</sup> raises each coordinate to the p-th power. The Verschiebung V : G<sup>(p)</sup> → G is the natural morphism from G<sup>(p)</sup> to the p-th symmetric power of G, followed by the sum of the p factors. For finite G it is the Cartier dual of the Frobenius of the dual G<sup>D</sup>, the group scheme of homomorphisms from G to the multiplicative group.
+
+**Problem.** V ∘ F is multiplication by p on G, and F ∘ V is multiplication by p on G<sup>(p)</sup>. On the constant group scheme ℤ/p, F is an isomorphism and V = 0. On μₚ, the group scheme of p-th roots of unity, F = 0 and V is an isomorphism. On αₚ, the kernel of x ↦ xᵖ on the additive group, F = 0 and V = 0.
+
+**How the definition helps.** The symmetric-power construction makes V ∘ F = p true by construction. F followed by the morphism to the symmetric power is the diagonal g ↦ (g, …, g), and the sum of p copies of g is pg. Frobenius commutes with every morphism, so F ∘ V equals V ∘ F for the group scheme G<sup>(p)</sup>, which is p (our own summary of Demazure's notes). The work is the morphism to the symmetric power, which exists only in characteristic p, and the proof that V is the Cartier dual of F. In the examples, F is the identity on ℤ/p, and F = 0 on μₚ and αₚ because xᵖ = 1 and xᵖ = 0 there. Cartier duality exchanges ℤ/p and μₚ, fixes αₚ and turns F into V. So V = 0 on ℤ/p and αₚ, and V is an isomorphism on μₚ (our own).
+
+**Wikipedia:** [Verschiebung operator](https://en.wikipedia.org/wiki/Verschiebung_operator). It says: “For finite group schemes it is the Cartier dual of the Frobenius homomorphism. … The Verschiebung operator V and the Frobenius operator F are related by FV = VF = \[p\], where \[p\] is the pth power homomorphism of an abelian group scheme.”
+
+**Sources:**
+
+- [M. Demazure, Lectures on p-Divisible Groups, Lecture Notes in Mathematics 302, Springer, 1972](https://doi.org/10.1007/BFb0060741)
+- [S. S. Shatz, Group schemes, formal groups, and p-divisible groups, in: G. Cornell and J. H. Silverman (editors), Arithmetic Geometry, Springer, 1986, 29–78](https://doi.org/10.1007/978-1-4613-8655-1_3)
 
 ### Keeping only stable points gives group quotients that are varieties
 
@@ -14006,6 +15254,24 @@ $$”
 
 - [Jonathan Huang, A MacDonald formula for zeta functions of varieties over finite fields](https://arxiv.org/abs/1707.03479)
 
+### The smooth part of a regular proper model is a weak Néron model, and a variety can have many weak Néron models
+
+**Remember:** A smooth model to which every point over the strict henselization extends; unlike a Néron model it need not be unique.
+
+*True by definition. Confidence: medium.* MSC 14G20 (Local ground fields in algebraic geometry), 14K15, 11G25. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K, uniformizer π and residue field k. Let R<sup>sh</sup> be its strict henselization, the limit of the local étale extensions of R, with fraction field K<sup>sh</sup>. Let X be a smooth separated scheme of finite type over K. A weak Néron model of X is a smooth separated scheme 𝒳 of finite type over R with generic fibre X such that every point of X over K<sup>sh</sup> extends to a point of 𝒳 over R<sup>sh</sup>. A Néron model asks more: every morphism from the generic fibre of a smooth R-scheme must extend, in exactly one way.
+
+**Problem.** Let 𝒴 be a regular scheme, proper and flat over R, with smooth generic fibre X. Then the open part of 𝒴 where 𝒴 → Spec R is smooth is a weak Néron model of X. Weak Néron models are not unique. The projective line over R is a weak Néron model of the projective line over K. Blow up a k-point of its special fibre: the smooth part of the result is another weak Néron model, and its special fibre has two components, each an affine line.
+
+**How the definition helps.** The definition asks only for points, so a regular proper model gives one at once. Since 𝒴 is proper, a point of X over K<sup>sh</sup> extends to a point of 𝒴 over R<sup>sh</sup>, and 𝒴 stays regular over R<sup>sh</sup>. Where this section meets the special fibre, π is not in the square of the maximal ideal, because the section sends π to a uniformizer. So the special fibre is regular at that point, which is rational over a separable closure of k, and 𝒴 is smooth there (our own proof). The general theorem is harder: X has a weak Néron model exactly when its points over K<sup>sh</sup> are bounded, as for every proper X. The proof uses the Néron smoothening, a chain of blow-ups in the special fibre (the quote gives the definition and this theorem).
+
+**Paper or page:** [H. Esnault and J. Nicaise, Finite group actions, rational fixed points and weak Néron models](https://arxiv.org/abs/1009.1281). It says: “A weak Néron model for X is a smooth R-variety 𝒳 endowed with an isomorphism 𝒳<sub>K</sub> → X such that the natural map 𝒳(R<sup>sh</sup>) → X(K<sup>sh</sup>) is a bijection. If X is a smooth K-variety, then X admits a weak Néron model if and only if X is bounded.”
+
+**Sources:**
+
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+
 ### A definition by fibres gives each analytic Banach ring a quasi-pro-étale cover that is strictly totally disconnected
 
 **Remember:** Over each geometric point, the map is a profinite set of copies of the point.
@@ -15504,6 +16770,25 @@ $$”
 
 - [Michel Brion, Actions of finite group schemes on curves, arXiv:2207.08209v2 (2024)](https://arxiv.org/abs/2207.08209v2)
 
+### The intersection matrix of a regular model of a curve gives the group of components of the Néron model of the Jacobian
+
+**Remember:** Line bundles of degree 0 on a regular model, modulo twists by the components of the special fibre, are the points of the Néron model of the Jacobian.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14H40 (Jacobians, Prym varieties), 14K30, 11G20. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let R be a complete discrete valuation ring with fraction field K and algebraically closed residue field k. Let C be a smooth projective geometrically connected curve over K with Jacobian J, the abelian variety of line bundles of degree 0 on C. Let X be a regular model of C: a regular scheme, proper and flat over R, with generic fibre C. Its special fibre is d₁C₁ + … + dₙCₙ, with components Cᵢ of multiplicity dᵢ; assume that the dᵢ have greatest common divisor 1. M is the matrix of intersection numbers Cᵢ·Cⱼ. Let Φ be the group of components of the special fibre of the Néron model 𝒩 of J.
+
+**Problem.** Raynaud's theorem: the line bundles on X of degree 0 on every Cᵢ form a smooth group scheme over R, the identity component of 𝒩. Φ is the group of integer vectors (a₁, …, aₙ) with d₁a₁ + … + dₙaₙ = 0, divided by the image of M. Example: for Kodaira type Iₙ the special fibre is a cycle of n projective lines with Cᵢ·Cᵢ = −2, and Φ ≅ ℤ/n. For n = 2 the two lines meet twice, M has rows (−2, 2) and (2, −2), and its image has index 2 in the vectors (a, −a).
+
+**How the definition helps.** The mapping property does not compute the Néron model; this deep theorem does. The easy part is on points (our own account; the quote names Raynaud's description). Because X is regular, every line bundle on C extends to X, and two extensions differ by 𝒪(D) with D a combination of the Cᵢ. A line bundle has a vector a of degrees on the components. Degree 0 on C means d₁a₁ + … + dₙaₙ = 0, and 𝒪(Cⱼ) has column j of M as its vector. So the vectors modulo the image of M label the components. The work is Raynaud's: the part of the Picard functor of X of total degree 0, divided by the closure of its unit section, is the Néron model.
+
+**Paper or page:** [B. W. Jordan, K. A. Ribet and A. J. Scholl, Modular curves and Néron models of generalized Jacobians](https://arxiv.org/abs/2207.13203). It says: “We describe its Néron model, together with the character and component groups of the special fibre, in terms of a regular model of X over R. This generalizes Raynaud's well-known description for the usual Jacobian.”
+
+**Sources:**
+
+- [M. Raynaud, Spécialisation du foncteur de Picard, Publications Mathématiques de l'IHÉS 38 (1970) 27–76](https://doi.org/10.1007/BF02684651)
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+
 ### Theta characteristics as spin structures make their parity deformation invariant
 
 **Remember:** Sections of a square root of K flip parity only in pairs.
@@ -15724,6 +17009,26 @@ $$”
 
 - [A. Beauville, M. S. Narasimhan, S. Ramanan, Spectral curves and the generalised theta divisor, J. reine angew. Math. 398 (1989) 169–179](https://doi.org/10.1515/crll.1989.398.169)
 
+### On an elliptic surface the rational points of the generic fibre are sections, so the Mordell–Weil group is a quotient of the Néron–Severi group and is finitely generated
+
+**Remember:** An elliptic surface is a surface fibred over a curve with fibres of genus 1 and a section: an elliptic curve over the function field of the base, spread out.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14J27 (Elliptic surfaces, elliptic or Calabi-Yau fibrations), 11G05, 14C22. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let C be a smooth projective curve over an algebraically closed field k, with function field K. An elliptic surface over C is here a smooth projective surface S with a morphism π : S → C whose generic fibre E is a smooth curve of genus 1 over K, with a section O : C → S that makes E an elliptic curve, and such that no fibre contains a smooth rational curve of self-intersection −1. The Néron–Severi group NS(S) is the group of divisors on S modulo algebraic equivalence. The trivial lattice T is its subgroup generated by the curve O(C) and the irreducible components of the fibres.
+
+**Problem.** Assume that π has at least one singular fibre. Then the K-rational points of E are in bijection with the sections of π, and the group E(K) is isomorphic to NS(S)/T. So E(K) is finitely generated, and rank NS(S) = 2 + ∑(mᵥ − 1) + rank E(K). The sum is over the points v of C, and mᵥ is the number of irreducible components of the fibre over v (the Shioda–Tate formula). For y² = x³ + t⁵ + 1 over ℂ(t) the surface is rational, NS(S) has rank 10, and the six singular fibres are irreducible, so E(ℂ(t)) has rank 8.
+
+**How the definition helps.** The surface turns a point into a curve (our own account, after Shioda). A K-point of E is a morphism Spec K → S over C. The curve C is smooth and π is proper, so the valuative criterion extends this morphism to a section, whose image is a divisor on S. In the other direction, a divisor on S restricts to a divisor on E, and the group law of E adds up its points. This gives a map from NS(S) onto E(K), and Shioda proved that its kernel is T. The theorem of the base, which holds the work, says that NS(S) is finitely generated. The singular fibre excludes the product E₀ × C of a fixed elliptic curve E₀ with C; there E(K) contains E₀(k), which is not finitely generated.
+
+**Wikipedia:** [Elliptic surface](https://en.wikipedia.org/wiki/Elliptic_surface). It says: “In mathematics, an elliptic surface is a surface that has an elliptic fibration, in other words a proper morphism with connected fibers to an algebraic curve such that almost all fibers are smooth curves of genus 1.”
+
+**Paper or page:** [Numerical equivalence of ℝ-divisors and Shioda-Tate formula for arithmetic varieties](https://arxiv.org/abs/2010.16134). It says: “We give a formula that relates the dimension of the first Arakelov-Chow vector space of X with the Mordell-Weil rank of the Albanese variety of X<sub>K</sub> and the rank of the Néron-Severi group of X<sub>K</sub>. This is a higher dimensional and arithmetic version of the classical Shioda-Tate formula for elliptic surfaces.”
+
+**Sources:**
+
+- [M. Schütt and T. Shioda, Elliptic surfaces, in: Algebraic Geometry in East Asia – Seoul 2008, Advanced Studies in Pure Mathematics 60, Mathematical Society of Japan, 2010](https://doi.org/10.2969/aspm/06010051)
+
 ### Saturation recovers torsion sections
 
 **Remember:** A section is torsion when a multiple of its class lands in T.
@@ -15812,6 +17117,25 @@ $$”
 - [D. Mumford, J. Fogarty and F. Kirwan, Geometric Invariant Theory, 3rd edition, Ergebnisse der Mathematik und ihrer Grenzgebiete 34, Springer, 1994](https://doi.org/10.1007/978-3-642-57916-5)
 - [C. L. Siegel, Symplectic geometry, American Journal of Mathematics 65 (1943), 1–86](https://doi.org/10.2307/2371774)
 
+### An abelian variety has semi-abelian reduction exactly when inertia acts unipotently on the Tate module
+
+**Remember:** Semi-abelian reduction means no additive part in the special fibre of the Néron model; the Galois test is that inertia acts unipotently on T<sub>ℓ</sub>A.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14K15 (Arithmetic ground fields for abelian varieties), 11G10, 11F80. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let R be a henselian discrete valuation ring with fraction field K and residue field k of characteristic p ≥ 0, and let A be an abelian variety over K. A has semi-abelian reduction if the identity component of the special fibre of its Néron model, the smooth group scheme of finite type over R with generic fibre A to which morphisms from smooth R-schemes extend, is an extension of an abelian variety by a torus. For a prime ℓ ≠ p, the inertia group I (the part of the Galois group of K that fixes the maximal unramified extension) acts on the Tate module T<sub>ℓ</sub>A, the inverse limit of the groups of points of order dividing ℓⁿ. σ acts unipotently if a power of σ − 1 is zero.
+
+**Problem.** A has semi-abelian reduction exactly when every element of I acts unipotently on T<sub>ℓ</sub>A, and then (σ − 1)² = 0 for every σ in I. Examples: on the Tate module of a Tate curve, inertia acts through matrices with rows (1, c) and (0, 1). On that of y² = x³ + p over ℚₚ with p ≥ 5, which has additive reduction, inertia acts through a nontrivial finite group.
+
+**How the definition helps.** The definition lets Galois theory test a property of a group scheme, and the proof is hard (our own summary of SGA 7; the quote states the criterion). One direction is a count from two results. First, T<sub>ℓ</sub>(A)<sup>I</sup> is the Tate module of the special fibre of the Néron model, of rank 2a + t for abelian rank a and toric rank t. Second, Grothendieck's orthogonality theorem: under the Weil pairing with the Tate module of the dual abelian variety, the toric part of T<sub>ℓ</sub>(A)<sup>I</sup> is the part orthogonal to the fixed part of the dual. If dim A = a + t, a count of ranks puts this orthogonal part inside T<sub>ℓ</sub>(A)<sup>I</sup>. The quotient by it is dual to a fixed part, so I acts trivially on it, and (σ − 1)² = 0. The converse is the harder direction.
+
+**Paper or page:** [A. Silverberg and Yu. G. Zarhin, Subgroups of inertia groups arising from abelian varieties](https://arxiv.org/abs/alg-geom/9706002). It says: “X has semistable reduction at v if and only if ℐ<sub>v</sub> acts unipotently on V<sub>ℓ</sub>(X).”
+
+**Sources:**
+
+- [A. Grothendieck, with M. Raynaud and D. S. Rim, Groupes de monodromie en géométrie algébrique (SGA 7 I), Lecture Notes in Mathematics 288, Springer, 1972](https://doi.org/10.1007/BFb0068688)
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+
 ### Néron models survive smooth pullback
 
 **Remember:** Smooth tests over the new base are smooth tests over the old one.
@@ -15849,6 +17173,27 @@ $$”
 - [N. Katz, Serre–Tate local moduli, in Surfaces Algébriques, Lecture Notes in Mathematics 868, Springer, 1981](https://doi.org/10.1007/BFb0090648)
 - [W. Messing, The crystals associated to Barsotti–Tate groups: with applications to abelian schemes, Lecture Notes in Mathematics 264, Springer, 1972](https://doi.org/10.1007/BFb0058301)
 
+### With semi-abelian reduction, the identity component of the Néron model commutes with every extension of the valuation ring
+
+**Remember:** A Néron model survives unramified base change, and its identity component survives every base change once the reduction is semi-abelian.
+
+*Rules out counterexamples. Confidence: medium.* MSC 14K15 (Arithmetic ground fields for abelian varieties), 14L15, 11G10. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let R ⊂ S be discrete valuation rings with fraction fields K ⊂ L, such that the maximal ideal of S lies over that of R. Let A be an abelian variety over K with Néron model 𝒩 over R, the smooth group scheme with generic fibre A to which morphisms from smooth R-schemes extend. Let 𝒩′ be the Néron model over S of A over L. Its mapping property gives a morphism 𝒩 ×<sub>R</sub> S → 𝒩′. A has semi-abelian reduction if the identity component of the special fibre of 𝒩 is an extension of an abelian variety by a torus.
+
+**Problem.** The morphism is an isomorphism when R ⊂ S has ramification index 1 and a separable residue field extension, such as an étale extension, the strict henselization or the completion. If A has semi-abelian reduction over R, then for every R ⊂ S the morphism is an isomorphism on identity components. So semi-abelian reduction and good reduction persist. Without the condition this fails: for p ≥ 5, y² = x³ + p over ℤₚ has the additive group as special fibre of its Néron model, and good reduction over ℤₚ\[p<sup>1/6</sup>\].
+
+**How the definition helps.** The Néron property is tested on smooth schemes. An étale S is smooth over R, so 𝒩 ×<sub>R</sub> S keeps the property; a ramified S is not. Bosch, Lütkebohmert and Raynaud prove a statement that survives base change: a smooth separated group scheme of finite type with connected fibres over a discrete valuation ring, whose generic fibre is an abelian variety and whose special fibre is semi-abelian, is the identity component of the Néron model. The identity component of 𝒩 ×<sub>R</sub> S is such a group scheme over S (our own account; the quotes state the étale case and name the subject). The work is that proposition.
+
+**Wikipedia:** [Néron model](https://en.wikipedia.org/wiki/N%C3%A9ron_model). It says: “The formation of Néron models commutes with étale base change.”
+
+**Paper or page:** [L. H. Halle and J. Nicaise, Néron models and base change](https://arxiv.org/abs/1209.5556). It says: “We study various aspects of the behaviour of Néron models of semi-abelian varieties under finite extensions of the base field, with a special emphasis on wildly ramified Jacobians.”
+
+**Sources:**
+
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+- [A. Grothendieck, with M. Raynaud and D. S. Rim, Groupes de monodromie en géométrie algébrique (SGA 7 I), Lecture Notes in Mathematics 288, Springer, 1972](https://doi.org/10.1007/BFb0068688)
+
 ### A quasi-isogeny of height 0 is an isomorphism, so the Rapoport–Zink space of a formal group is copies of the Lubin–Tate space
 
 **Remember:** One power series ring in h − 1 variables for each integer.
@@ -15867,6 +17212,27 @@ $$”
 
 - [J. Lubin and J. Tate, Formal moduli for one-parameter formal Lie groups, Bull. Soc. Math. France 94 (1966)](https://doi.org/10.24033/bsmf.1633)
 - [M. Rapoport and Th. Zink, Period Spaces for p-divisible Groups, Annals of Mathematics Studies 141, Princeton University Press, 1996](https://doi.org/10.1515/9781400882601)
+
+### Homomorphisms of p-divisible groups over a complete discrete valuation ring of mixed characteristic are the Galois-equivariant maps of Tate modules
+
+**Remember:** A chain of finite flat group schemes Gₙ of order p<sup>nh</sup>, where Gₙ is the part of Gₙ₊₁ that pⁿ kills; h is the height.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14L05 (Formal groups, p-divisible groups), 14L15, 11G10. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A p-divisible group (Barsotti–Tate group) of height h over a scheme S is a chain G₁ ⊂ G₂ ⊂ ⋯ of commutative finite locally free group schemes over S, where the functions on Gₙ have rank p<sup>nh</sup> and Gₙ is the kernel of multiplication by pⁿ on Gₙ₊₁. Examples: the constant groups ℤ/pⁿ and the groups of pⁿ-th roots of unity, of height 1, and the pⁿ-torsion of an abelian scheme of relative dimension g, of height 2g. Over a field K of characteristic 0, the Tate module T(G), the inverse limit of the groups Gₙ(K̄), is a free ℤₚ-module of rank h, on which Gal(K̄/K) acts.
+
+**Problem.** Tate's theorem: let R be a complete discrete valuation ring with fraction field K of characteristic 0 and perfect residue field of characteristic p. Let G and H be p-divisible groups over R. Then every homomorphism G<sub>K</sub> → H<sub>K</sub> of the generic fibres extends uniquely to a homomorphism G → H. So the homomorphisms G → H are the ℤₚ-linear maps T(G<sub>K</sub>) → T(H<sub>K</sub>) that commute with Gal(K̄/K). This fails for single finite flat group schemes: over ℤₚ\[ζ\], with ζ a primitive p-th root of unity, ℤ/p and μₚ have isomorphic generic fibres but are not isomorphic.
+
+**How the definition helps.** The definition makes the statement possible: it joins all the levels Gₙ in one object. In the example, 1 ↦ ζ is an isomorphism ℤ/p → μₚ over K, and its inverse does not extend: μₚ is connected over R, and ℤ/p is a disjoint union of copies of Spec R (our own check). The ramification index here is p − 1; below p − 1 the generic fibre determines the maps (our own remark, after Raynaud). Uniqueness is easy: Gₙ is flat over R, so its generic fibre is dense. Existence is hard: Tate shows that T(G<sub>K</sub>) determines the dimension of G, which fixes the discriminant of each Gₙ, and a generic isomorphism with equal discriminants is an isomorphism (our own summary).
+
+**Wikipedia:** [Barsotti–Tate group](https://en.wikipedia.org/wiki/Barsotti%E2%80%93Tate_group). It says: “Take Gₙ to be the subgroup scheme of elements of order pⁿ of an abelian variety. This is a p-divisible group of height 2d where d is the dimension of the Abelian variety.”
+
+**Paper or page:** [Boundedness results for finite flat group schemes over discrete valuation rings of mixed characteristic](https://arxiv.org/abs/0911.2474). It says: “As an application we obtain a new proof of an extension theorem for homomorphisms of truncated Barsotti–Tate groups which strengthens Tate's extension theorem for homomorphisms of p-divisible groups.”
+
+**Sources:**
+
+- [J. T. Tate, p-divisible groups, in: Proceedings of a Conference on Local Fields (Driebergen, 1966), Springer, 1967, 158–183](https://doi.org/10.1007/978-3-642-87942-5_12)
+- [S. S. Shatz, Group schemes, formal groups, and p-divisible groups, in: G. Cornell and J. H. Silverman (editors), Arithmetic Geometry, Springer, 1986, 29–78](https://doi.org/10.1007/978-1-4613-8655-1_3)
 
 ### Asking suaveness of the zero section gives a class of spectrum objects closed under Cartier duality
 
@@ -16068,6 +17434,42 @@ $$”
 
 - [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
 - [V. Drinfeld, Prismatization, arXiv:2005.04746](https://arxiv.org/abs/2005.04746)
+
+### The multiplicative group has a Néron model only locally of finite type, with group of components ℤ, and the additive group has none
+
+**Remember:** A smooth separated model with the Néron mapping property that is only locally of finite type, so its special fibre may have infinitely many components.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14L15 (Group schemes), 14K15, 14L10. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K, uniformizer π and valuation v, and let G be a smooth group scheme of finite type over K. A Néron model locally of finite type of G is a smooth separated scheme 𝒩, locally of finite type over R, with generic fibre G, such that every morphism from the generic fibre of a smooth R-scheme Y to G extends in exactly one way to a morphism Y → 𝒩. Its special fibre may have infinitely many connected components. On this page "Néron model" alone means finite type, as in the book of Bosch, Lütkebohmert and Raynaud.
+
+**Problem.** The multiplicative group 𝔾ₘ over K has a Néron model locally of finite type. Its group of R-points is K<sup>×</sup>, its identity component is 𝔾ₘ over R, and the valuation v : K<sup>×</sup> → ℤ identifies its group of components with ℤ. So 𝔾ₘ has no Néron model of finite type. The additive group 𝔾ₐ over K has no Néron model, even locally of finite type, over any discrete valuation ring.
+
+**How the definition helps.** The wider definition lets the first statement be made. The model is glued from copies of 𝔾ₘ over R, one for each integer n; the copy with index n holds the points πⁿu with u a unit. For a smooth R-scheme Y with irreducible special fibre, a unit f on the generic fibre has an order n along the special fibre, and f/πⁿ is a unit on the normal scheme Y (our own account; the quote states the two facts). For 𝔾ₐ, suppose a model 𝒩 exists; it stays one over the strict henselization, so take R strictly henselian. Multiplication by 1/π extends to an automorphism of 𝒩. So the map from 𝔾ₐ over R to 𝒩 that extends the identity factors through multiplication by π, which is zero on the special fibre. Then every R-point of 𝒩 reduces to the unit element, but Hensel's lemma lifts every point of the one-dimensional special fibre (our own sketch).
+
+**Wikipedia:** [Néron model](https://en.wikipedia.org/wiki/N%C3%A9ron_model). It says: “Néron models exist as well for certain commutative groups other than abelian varieties such as tori, but these are only locally of finite type. Néron models do not exist for the additive group.”
+
+**Sources:**
+
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+
+### The R-points of a dilatation are exactly the points that reduce into the centre
+
+**Remember:** The part of the blow-up of the centre where the equations of the centre become divisible by π.
+
+*True by definition. Confidence: medium.* MSC 14L15 (Group schemes), 14K15, 14A15. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let R be a discrete valuation ring with uniformizer π, fraction field K and residue field k. Let X be a flat scheme over R, and Z a closed subscheme of the special fibre X<sub>k</sub>. The dilatation of Z in X is a flat R-scheme X′ with a morphism X′ → X. Over an affine open set Spec A of X where the ideal (π, g₁, …, gₙ) defines Z, it is Spec A′, with A′ = A\[g₁/π, …, gₙ/π\] inside A ⊗<sub>R</sub> K. It is the open part of the blow-up of X in Z where π generates the pulled-back ideal. X′ → X is an isomorphism on generic fibres and sends the special fibre of X′ into Z.
+
+**Problem.** The dilatation has a universal property: for every flat R-scheme Y, a morphism Y → X that maps the special fibre of Y into Z factors in exactly one way through X′. So the R-points of X′ are the R-points of X that reduce into Z. If G is a smooth group scheme over R and H is a smooth subgroup scheme of its special fibre, the dilatation of H in G is a smooth group scheme over R. Example: for the group of invertible n × n matrices and H the unit element, the R-points are the matrices congruent to 1 modulo π.
+
+**How the definition helps.** The local formula proves the universal property in one line. Let B be a flat R-algebra and A → B a homomorphism that sends every gᵢ into πB. Then gᵢ/π is a well-defined element of B, because π is not a zero divisor on B, so A → B extends to A′ in exactly one way (our own account; Mayeux, Richarz and Romagny prove it for general schemes). The group law comes from the same property: the product of the dilatation with itself is flat, and a product of two points that reduce into H reduces into H. The work is to show that the dilatation is smooth when G and H are.
+
+**Paper or page:** [A. Mayeux, T. Richarz and M. Romagny, Néron blowups and low-degree cohomological applications](https://arxiv.org/abs/2001.03597). It says: “We define dilatations of general schemes and study their basic properties. Dilatations of group schemes are -- in favorable cases -- again group schemes, called Néron blowups.”
+
+**Sources:**
+
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
 
 ### Two checks compute the Cartier dual of a group Gestalt
 

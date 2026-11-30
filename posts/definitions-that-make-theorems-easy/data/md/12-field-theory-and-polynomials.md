@@ -1597,6 +1597,43 @@
 - [Emmy Noether, Der Hauptgeschlechtssatz für relativ-galoissche Zahlkörper, Mathematische Annalen 108 (1933)](https://doi.org/10.1007/BF01452845)
 - [David Hilbert, Die Theorie der algebraischen Zahlkörper, Jahresbericht der Deutschen Mathematiker-Vereinigung 4 (1897)](http://resolver.sub.uni-goettingen.de/purl?GDZPPN002115344)
 
+### Hilbert's Theorem 90 turns the μₙ-classes unramified outside S into elements of K, and they form a finite group made from S-units and the class group
+
+**Remember:** Every cocycle with values in the multiplicative group of K̄ has the form σ ↦ σ(b)/b, so H¹(K, 𝔾ₘ) = 0.
+
+*True by definition. Confidence: medium.* MSC 12G05 (Galois cohomology), 11R34, 11R29. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let K be a field with separable closure K̄. Hilbert's Theorem 90 says that the Galois cohomology group H¹(K, K̄<sup>×</sup>) is 0; this is written H¹(K, 𝔾ₘ) = 0, for the multiplicative group 𝔾ₘ. Let n be an integer that the characteristic of K does not divide, and μₙ the group of n-th roots of unity in K̄. The exact sequence 1 → μₙ → K̄<sup>×</sup> → K̄<sup>×</sup> → 1 then gives H¹(K, μₙ) ≅ K<sup>×</sup>/K<sup>×n</sup>: the class of a is the cocycle σ ↦ σ(b)/b with bⁿ = a.
+
+**Problem.** Let K be a number field, S a finite set of places that contains the archimedean places and those dividing n, and R<sub>S</sub> the ring of elements of K integral outside S. Let K(S, n) be the group of classes in H¹(K, μₙ) that are unramified outside S: they restrict to 0 on the inertia group at each place outside S. There is an exact sequence 0 → R<sub>S</sub><sup>×</sup>/R<sub>S</sub><sup>×n</sup> → K(S, n) → Cl(R<sub>S</sub>)\[n\] → 0, where Cl(R<sub>S</sub>)\[n\] is the group of ideal classes of R<sub>S</sub> killed by n. So K(S, n) is finite. For K = ℚ, n = 2 and S the places ∞ and 2, it has the four elements 1, −1, 2, −2: the quadratic fields unramified outside 2 are ℚ(√−1), ℚ(√2) and ℚ(√−2).
+
+**How the definition helps.** The theorem replaces a class by an element a of K up to n-th powers, so a condition on the class becomes one on valuations (our own account). At v outside S, n is a unit, and by Hensel's lemma the class of a is unramified at v exactly when n divides v(a). Then aR<sub>S</sub> = 𝔞ⁿ for an ideal 𝔞, and a goes to the class of 𝔞. A unit that is an n-th power in K is one in R<sub>S</sub>, so the first map is injective. The class of 𝔞 is trivial exactly when 𝔞 = bR<sub>S</sub>, that is, a = ubⁿ with u a unit. The map is onto, because 𝔞ⁿ = aR<sub>S</sub> gives a. The work is in two finiteness theorems: the class group is finite, and the units of R<sub>S</sub> form a finitely generated group.
+
+**Wikipedia:** [Hilbert's Theorem 90](https://en.wikipedia.org/wiki/Hilbert%27s_Theorem_90), [Kummer theory](https://en.wikipedia.org/wiki/Kummer_theory). It says: “The theorem can be stated in terms of group cohomology: if L<sup>×</sup> is the multiplicative group of any (not necessarily finite) Galois extension L of a field K with corresponding Galois group G, then H¹(G,L<sup>×</sup>)={1}.”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+- [J.-P. Serre, Local Fields, Graduate Texts in Mathematics 67, Springer, 1979](https://doi.org/10.1007/978-1-4757-5673-9)
+
+### Over a finite field with q elements, Frobenius multiplies the n-th Tate twist by qⁿ, so different twists are different Galois modules
+
+**Remember:** ℤ<sub>ℓ</sub>(1) is the group of compatible sequences of roots of unity of ℓ-power order, with its Galois action.
+
+*True by definition. Confidence: medium.* MSC 12G05 (Galois cohomology), 11F80, 14F20. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let K be a field with separable closure K<sup>sep</sup> and Galois group G<sub>K</sub>, and let ℓ be a prime different from the characteristic of K. The module ℤ<sub>ℓ</sub>(1) is the group of sequences (ζ₁, ζ₂, …) of roots of unity in K<sup>sep</sup> in which ζ₁ has order dividing ℓ and the ℓ-th power of ζₙ₊₁ is ζₙ. It is the Tate module of the multiplicative group. G<sub>K</sub> acts on it through the ℓ-adic cyclotomic character χ: σ(ζ) = ζ<sup>χ(σ)</sup>. For an integer n, ℤ<sub>ℓ</sub>(n) is ℤ<sub>ℓ</sub> with σ acting as multiplication by χ(σ)ⁿ.
+
+**Problem.** Let k be a finite field with q elements, where ℓ does not divide q. The Frobenius automorphism x ↦ x<sup>q</sup> acts on ℤ<sub>ℓ</sub>(n) as multiplication by qⁿ. So for n ≠ 0 it fixes no nonzero element, and ℤ<sub>ℓ</sub>(m) and ℤ<sub>ℓ</sub>(n) are isomorphic Galois modules only for m = n. For n ≠ 0 the continuous cohomology group H¹(k, ℤ<sub>ℓ</sub>(n)) is ℤ<sub>ℓ</sub>/(qⁿ − 1), a finite cyclic group, while H¹(k, ℤ<sub>ℓ</sub>) = ℤ<sub>ℓ</sub> is infinite. For n = 1 it is the ℓ-part of the group k<sup>×</sup> of nonzero elements. For q = 7 and ℓ = 3 the orders for n = 1, 2, 3 are 3, 3 and 9.
+
+**How the definition helps.** The twist records how the Galois group scales the roots of unity. The Frobenius F raises each root of unity to the power q. So it acts on ℤ<sub>ℓ</sub>(1) as multiplication by q, and on ℤ<sub>ℓ</sub>(n) as multiplication by qⁿ. F generates the absolute Galois group of k as a topological group. For such a group and a finitely generated ℤ<sub>ℓ</sub>-module M, H⁰ is the kernel of F − 1 on M and continuous H¹ is the cokernel. On ℤ<sub>ℓ</sub>(n) the map F − 1 is multiplication by qⁿ − 1, which gives all the claims (our own account). The work is in these two facts about finite fields.
+
+**Wikipedia:** [Tate module](https://en.wikipedia.org/wiki/Tate_module). It says: “When the abelian group A is the group of roots of unity in a separable closure K<sup>s</sup> of K, the p-adic Tate module of A is sometimes referred to as the Tate module (where the choice of p and K are tacitly understood). It is a free rank one module over Zₚ with a linear action of the absolute Galois group G<sub>K</sub> of K.”
+
+**Sources:**
+
+- [J.-P. Serre, Local Fields, Graduate Texts in Mathematics 67, Springer, 1979](https://doi.org/10.1007/978-1-4757-5673-9)
+
 ### Cohomological dimension one of finite fields makes finite division rings commutative
 
 **Remember:** Above the cohomological dimension, all discrete torsion modules have zero cohomology.

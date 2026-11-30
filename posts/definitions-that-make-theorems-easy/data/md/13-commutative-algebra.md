@@ -3350,6 +3350,44 @@
 - [M. Nagata, On the theory of Henselian rings, Nagoya Mathematical Journal 5 (1953) 45–57](https://doi.org/10.1017/S0027763000015439)
 - [M. Raynaud, Anneaux locaux henséliens, Lecture Notes in Mathematics 169, Springer, 1970](https://doi.org/10.1007/BFb0069571)
 
+### Over a henselian local ring, every point of the special fibre of a smooth scheme lifts to a section
+
+**Remember:** A local ring is henselian when every simple root in the residue field of a monic polynomial lifts to a root in the ring.
+
+*True by definition.* MSC 13J15 (Henselian rings), 14B25, 14G20. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A local ring R with maximal ideal 𝔪 and residue field k = R/𝔪 is henselian if simple roots lift: for every monic polynomial f in R\[T\] and every a₀ in k with f(a₀) = 0 and f′(a₀) ≠ 0, some a in R has f(a) = 0 and reduction a₀. Every complete discrete valuation ring, such as the ring ℤₚ of p-adic integers, is henselian. An equivalent test uses étale algebras (smooth of relative dimension 0): for every étale R-algebra S, each k-point of Spec S lifts to exactly one R-point.
+
+**Problem.** Let R be a henselian local ring and let X be a smooth scheme over R. Then every k-point of the special fibre of X (the fibre over the closed point of Spec R) is the reduction of an R-point of X. This fails for the ring ℤ<sub>(5)</sub> of fractions with denominator prime to 5. The scheme x² + 1 = 0 is étale over it and has the points 2 and 3 over 𝔽₅. It has no point over ℤ<sub>(5)</sub>, because −1 is not a square in ℚ. Over ℤ₅ both points lift.
+
+**How the definition helps.** Lifting points of a smooth scheme reduces to lifting roots, which the definition provides. The quoted lemma is the theorem for an affine X = Spec S. Take A = R and I = 𝔪: a local ring is henselian exactly when (R, 𝔪) is a henselian pair, and a k-point is an R-algebra map S → R/𝔪. For a general X, apply the lemma to an affine open set that contains the point (our own). The work is in the lemma. One proof (our own) writes X near the point as étale over affine space, lifts the coordinates of the image point in any way, and applies the étale test to the fibre over the lifted point.
+
+**Paper or page:** [More on Algebra, Lemma 15.13.3](https://stacks.math.columbia.edu/tag/0H74), [Commutative Algebra, Lemma 10.153.3](https://stacks.math.columbia.edu/tag/04GG). It says: “Let R be a ring and S a smooth R-algebra. Assume that A is an R-algebra and (A,I) is a henselian pair. Then any R-algebra map S → A/I can be lifted to an R-algebra map S → A.”
+
+**Sources:**
+
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+
+### The integers of the maximal unramified extension are the strict henselization, and its Galois group is the Galois group of the residue field
+
+**Remember:** The strict henselization adds all unramified extensions: π stays a uniformizer and the residue field becomes separably closed.
+
+*True by definition.* MSC 13J15 (Henselian rings), 11S15, 13B40. arXiv math.AC, math.NT. Level 3: graduate.
+
+**Definition.** Let R be a henselian discrete valuation ring with uniformizer π, fraction field K and residue field k. A finite separable extension L of K is unramified if π is still a uniformizer of L and the residue field of L is separable over k. The maximal unramified extension K<sup>ur</sup> is the union of all such L in a separable closure K<sup>sep</sup> of K. Fix a separable closure k<sup>sep</sup> of k. The strict henselization R<sup>sh</sup> is the colimit of the local rings S<sub>𝔮</sub>, where S is an étale R-algebra, 𝔮 is a prime of S above πR, and the residue field of 𝔮 is embedded in k<sup>sep</sup> over k.
+
+**Problem.** The ring of integers of K<sup>ur</sup> is the strict henselization R<sup>sh</sup>. It is a discrete valuation ring with uniformizer π and residue field k<sup>sep</sup>. Reduction gives an isomorphism Gal(K<sup>ur</sup>/K) ≅ Gal(k<sup>sep</sup>/k). So the inertia group is Gal(K<sup>sep</sup>/K<sup>ur</sup>). For K = ℚₚ, the roots of unity of order prime to p generate K<sup>ur</sup>, and the Frobenius automorphism generates Gal(K<sup>ur</sup>/K) as a topological group.
+
+**How the definition helps.** The definition builds R<sup>sh</sup> from étale algebras, and over a henselian ring these are known. An étale R-algebra S is a product A × B, where A is finite over R and B has no prime above πR (Stacks Lemma 10.153.3). So each S<sub>𝔮</sub> is a local finite étale R-algebra, which is the ring of integers of a finite unramified extension of K (our own account). The quoted lemma gives the maximal ideal πR<sup>sh</sup> and the residue field k<sup>sep</sup>; Stacks Lemma 10.155.11 identifies the colimit with its ring. The Galois groups match because finite étale algebras over R and over k match by lifting simple roots. The work is in that match.
+
+**Wikipedia:** [Henselian ring](https://en.wikipedia.org/wiki/Henselian_ring). It says: “For example, a strict Henselization of the field of p-adic numbers is given by the maximal unramified extension, generated by all roots of unity of order prime to p.”
+
+**Paper or page:** [Commutative Algebra, Lemma 10.155.2](https://stacks.math.columbia.edu/tag/04GP), [Fundamental Groups of Schemes, Lemma 58.13.6](https://stacks.math.columbia.edu/tag/0BUB). It says: “Let (R, 𝔪, κ) be a local ring. Let κ ⊂ κ<sup>sep</sup> be a separable algebraic closure. There exists a commutative diagram … with the following properties … R<sup>sh</sup> is strictly henselian, R<sup>sh</sup> is a filtered colimit of étale R-algebras, 𝔪R<sup>sh</sup> is the maximal ideal of R<sup>sh</sup>, and κ<sup>sep</sup> = R<sup>sh</sup>/𝔪R<sup>sh</sup>.”
+
+**Sources:**
+
+- [J.-P. Serre, Local Fields, Graduate Texts in Mathematics 67, Springer, 1979](https://doi.org/10.1007/978-1-4757-5673-9)
+
 ### A subring of a Huber ring is a ring of definition exactly when it is open and bounded
 
 **Remember:** Open and bounded: no ideal has to be named.
