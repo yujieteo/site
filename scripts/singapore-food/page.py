@@ -43,6 +43,21 @@ def span(lo: int, hi: int) -> str:
     return f"{lo}" if lo == hi else f"{lo}–{hi}"
 
 
+def directory_places(study: list[dict[str, str]], labels: list[dict[str, str]]) -> list[dict[str, str]]:
+    """Overlay reviewed branch labels for browsing while preserving the fit and its tables."""
+    def branch(p):
+        return p["name"], p["postal"], p["unit"]
+
+    counts = Counter(branch(p) for p in study)
+    reviewed = {}
+    for label in labels:
+        key = branch(label)
+        if key in reviewed:
+            raise ValueError(f"Duplicate reviewed branch {key}")
+        reviewed[key] = {field: label[field] for field in ("cuisine", "kind") if label[field]}
+    return [{**p, **(reviewed.get(branch(p), {}) if counts[branch(p)] == 1 else {})} for p in study]
+
+
 def main() -> None:
     derived = arg("--derived", ROOT / "research/singapore-food/derived")
     out = arg("--out", ROOT / "posts/singapore-food/data")
@@ -50,7 +65,8 @@ def main() -> None:
     places = read(derived / "places.tsv")
     outlets = summary["outlets"][:-1]
     towns = sorted({p["town"] for p in places})
-    cuisines = sorted({p["cuisine"] for p in places})
+    directory = directory_places(places, read(RAW / "directory_labels.tsv"))
+    cuisines = sorted({p["cuisine"] for p in directory})
     ti, ci = {t: i for i, t in enumerate(towns)}, {c: i for i, c in enumerate(cuisines)}
     lead_v, lead_b = set(summary["leaders_value"]), set(summary["leaders_backing"])
 
@@ -59,7 +75,7 @@ def main() -> None:
         return sum(1 << i for i, o in enumerate(outlets) if o in named)
 
     ranked, rest = [], []
-    for p in places:
+    for p in directory:
         if p["ranked"] == "1":
             ranked.append([
                 p["id"], p["name"], p["kind"], ci[p["cuisine"]], ti[p["town"]], p["unit"],
@@ -148,7 +164,7 @@ def main() -> None:
         else:
             lines.append(f"| {label} | {n} | {len(xs)} | – | – |")
     lines += ["", "## Cuisines", "", "| Cuisine | Ranked places | Typical dish, median | Leading on value |", "| --- | --- | --- | --- |"]
-    for c in cuisines:
+    for c in sorted({p["cuisine"] for p in places}):
         rk = [p for p in R if p["cuisine"] == c]
         if len(rk) < 5:
             continue
