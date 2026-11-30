@@ -23,10 +23,10 @@ function definitionsFigure(id: string, alt: string, caption: string): string {
 }
 
 // A list of the Singapore food post. Its script draws the list from the post's data/ folder. Without the script, the
-// reader has the tables in the post, which hold the leading places of every town.
+// reader has the worked comparison in the post.
 function sgfoodFigure(id: string, alt: string, caption: string, view: string): string {
   const slug = id.replace(/-\d+$/, "");
-  const fallback = `<noscript><p>The list needs JavaScript. The tables in this post give the leading places.</p></noscript>`;
+  const fallback = `<noscript><p>The list needs JavaScript. The worked example below explains one branch’s score.</p></noscript>`;
   return `<figure id="${id}" data-kind="sgfood" data-view="${escapeHtml(view)}" data-data="/essays/${slug}/data/"><div class="sgf" role="region" aria-label="${escapeHtml(alt)}"><p class="muted sgf-wait">Loading the list…</p>${fallback}</div><figcaption>${caption}</figcaption></figure>`;
 }
 

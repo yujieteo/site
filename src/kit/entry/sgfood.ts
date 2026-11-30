@@ -155,7 +155,7 @@ async function wire(figure: HTMLElement): Promise<void> {
     [data, rest, ratings, prices] = await Promise.all([load<Data>(`${base}ranked.json`), load<Rest[]>(`${base}rest.json`), load<Record<string, Rating>>(`${base}ratings.json`).catch(() => null), load<PriceEvidence>(`${base}price-examples.json`)]);
   } catch {
     const wait = box.querySelector(".sgf-wait");
-    if (wait) wait.textContent = "The list did not load. The tables in this post and the files in the repository hold the same numbers.";
+    if (wait) wait.textContent = "The list did not load. The worked example below explains one branch’s score. Reload to try the directory again.";
     return;
   }
   const namedBy = (mask: number): string[] => data.outlets.filter((_, i) => (mask & (1 << i)) !== 0);
