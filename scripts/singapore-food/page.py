@@ -132,7 +132,14 @@ def main() -> None:
             quoted[pid].append(d)
     ambiguous = {(d["place_id"], d["article_id"], d["dish"].casefold()) for d in read(RAW / "ambiguous_prices.tsv")}
     withheld = sorted({pid for pid, _, _ in ambiguous})
-    (out / "price-examples.json").write_text(json.dumps({"examples": examples, "withheld": withheld}, ensure_ascii=False, separators=(",", ":")))
+    unrepresentative = {}
+    for d in read(RAW / "unrepresentative_prices.tsv"):
+        ids = branch_ids[d["name"], d["postal"], d["unit"]]
+        if len(ids) == 1 and ids[0] not in main_prices:
+            pid = ids[0]
+            examples.pop(pid, None)
+            unrepresentative[pid] = [d["reason"], d["url"]]
+    (out / "price-examples.json").write_text(json.dumps({"examples": examples, "withheld": withheld, "unrepresentative": unrepresentative}, ensure_ascii=False, separators=(",", ":")))
 
     # Dishes by town, with the address of the article that gives each price.
     arts = {a["article_id"]: a["url"] for a in read(RAW / "articles.tsv")}

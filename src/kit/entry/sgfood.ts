@@ -28,7 +28,7 @@ interface Data {
 
 type Example = [amount: number, mark: string, dish: string, date: string, main?: "from" | "main"];
 
-interface PriceEvidence { examples: Record<string, Example>; withheld: string[] }
+interface PriceEvidence { examples: Record<string, Example>; withheld: string[]; unrepresentative: Record<string, [string, string]> }
 
 interface Dishes {
   q?: Record<string, [dish: string, amount: number, date: string, article: number, mark: string, from?: boolean][]>;
@@ -40,6 +40,7 @@ interface Row {
   id: string; name: string; kind: string; cuisine: number; town: number; unit: string; q50: number; named: number; michelin: string; rows: number; typical: number;
   example?: Example;
   withheld?: boolean;
+  sampleIssue?: [string, string];
   ranked?: Ranked;
   rating?: Rating;
   words: string;
@@ -152,7 +153,8 @@ async function wire(figure: HTMLElement): Promise<void> {
   const withheld = new Set(prices.withheld);
   for (const row of rows) {
     row.example = prices.examples[row.id];
-    row.withheld = withheld.has(row.id);
+    row.sampleIssue = prices.unrepresentative[row.id];
+    row.withheld = withheld.has(row.id) || !!row.sampleIssue;
     row.rating = ratings?.[row.id];
     row.words = clean(`${row.name} ${data.cuisines[row.cuisine] ?? ""} ${data.towns[row.town] ?? ""} ${KIND[row.kind] ?? ""} ${row.unit} ${row.rating?.postal ?? ""}`);
   }
@@ -242,7 +244,7 @@ async function wire(figure: HTMLElement): Promise<void> {
     }
     const price = row.example && usesQuote(row)
       ? `<span class="food-price">${quoteLabel(row.example)}</span><span class="food-sub">${esc(row.example[2])} · ${esc(row.example[3].slice(0, 4))}</span>`
-      : !row.withheld && row.typical > 0 ? `<span class="food-price">${money(row.typical)}</span><span class="food-sub">${row.rows === 1 ? "one fit price" : "fit median"} · ${esc(data.cpi)}</span>` : `<span class="food-sub">No price</span>`;
+      : !row.withheld && row.typical > 0 ? `<span class="food-price">${money(row.typical)}</span><span class="food-sub">${row.rows === 1 ? "one fit price" : "fit median"} · ${esc(data.cpi)}</span>` : `<span class="food-sub">${row.sampleIssue ? "Main price unknown" : "No price"}</span>`;
     return `<li><details class="food-item" data-id="${row.id}" data-town="${row.town}"><summary class="food-row food-best press"><span class="food-score${p ? "" : " food-other"}" aria-label="${label}">${score}</span><span class="food-body"><span class="food-name">${esc(row.name)}</span>${tag}<span class="food-sub">${where}${row.unit ? " · " + esc(row.unit) : ""}</span><span class="food-sub">${ratingLine}</span><span class="food-sub">${backing}</span></span><span class="food-end">${price}</span>${track}</summary><div class="food-open"></div></details></li>`;
   }
 
@@ -258,7 +260,9 @@ async function wire(figure: HTMLElement): Promise<void> {
       const [, , dish, date] = row.example;
       lines.push(`Price filters use the published price for ${esc(dish)}, ${quoteLabel(row.example)} on ${esc(date)}.`);
     }
-    if (row.withheld) lines.push("The historical fit included an item with uncertain outlet or dish attribution. The directory omits that item and its affected median from price filtering.");
+    if (row.sampleIssue) {
+      lines.push(`${esc(row.sampleIssue[0])} <a href="${esc(row.sampleIssue[1])}" rel="noopener">Source</a>`);
+    } else if (row.withheld) lines.push("The historical fit included an item with uncertain outlet or dish attribution. The directory omits that item and its affected median from price filtering.");
     if (row.michelin !== "") lines.push(`On the 2026 Michelin list: ${MICHELIN[row.michelin] ?? ""}.`);
     if (p) {
       lines.push(`Backing between the ${ordinal(p[6])} and ${ordinal(p[8])} percentile, 8 times in 10.`);
