@@ -6304,6 +6304,24 @@ $$”
 
 - [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 
+### Affine truncations compute a Cartier dual one level at a time
+
+**Remember:** Keep the algebra at level n, rebuild the higher levels as its modules, and forget the rest.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14L15, 18N65. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let Y → X be a map of Gestalten. The n-affine truncation of Y over X is the n-affine Gestalt over X given by the level-n algebra of Y over X. It is the universal n-affine Gestalt over X that receives a map from Y, and Y is the limit of its n-affine truncations as n grows.
+
+**Problem.** Let M be a spectrum object in Gestalten over X = Gest(A) such that the zero section ∗ → M<sub>k+1</sub> is k-suave for all k ≥ n. Let M\* be its Cartier dual. Then the term M\*<sub>0</sub> is n-prim over X: pullback along it has right adjoints inside the higher categories of A from level n+1 on. Its n-affine truncation is the Gestalt of homomorphisms from M<sub>n</sub> to the level-n multiplicative group. So for every m ≥ n the level-m algebra of functions on M\*<sub>0</sub> is the level-m homology algebra of M<sub>m</sub>.
+
+**How the definition helps.** The term M\*<sub>0</sub> is the limit over m of the objects of homomorphisms from M<sub>m</sub> to the level-m multiplicative group. Each of these is an explicit m-affine Gestalt, but the limit is not explicit. The truncation is the tool that compares two neighbouring terms. The key lemma says: if a group G is (n+1)-suave and its zero section is n-suave, then the homomorphisms from G to level n+1 are n-prim, and their n-affine truncation is the homomorphisms from the loop object of G to level n. An induction and a passage to the limit finish the proof. Primness is what lets these two steps work: an m-prim map with an n-prim m-affine truncation is n-prim, a countable limit of n-prim maps is n-prim, and the n-affine truncation commutes with that limit. The work is in the lemma, which computes the endomorphisms of the unit of a homology algebra by base change along the zero section.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “is the limit of its n-affine truncations”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
 ### Affineness of a map of Gestalten can be checked on a cover
 
 **Remember:** Glue the rings by a limit, level by level, and the algebra glues with them.
@@ -6339,6 +6357,24 @@ $$”
 **Sources:**
 
 - [Damien Calaque, Shifted cotangent stacks are shifted symplectic, Ann. Fac. Sci. Toulouse Math. 28 (2019) 67–90](https://doi.org/10.5802/afst.1593)
+
+### As Gestalten, countable sums and products of 𝔽ₚ are dual to each other at every depth
+
+**Remember:** Each exchange of sum and product costs one categorical level, and there are levels to spare.
+
+*Rules out counterexamples. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18F20, 46A20. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Work in Gestalten over the Gestalt of D(ℂ), the derived category of complex vector spaces, and fix a prime p. The group ℤ/p is a 0-étale Gestalt, and so is a countable sum of copies of it; 0-étale means that the map to the base and all its iterated diagonals have left adjoints to pullback from level 1 on. Sums and products are taken in the derived category of sheaves of 𝔽ₚ-vector spaces on Gestalten. On such sheaves, Cartier duality is the linear dual, the maps to 𝔽ₚ.
+
+**Problem.** The countable sum of copies of 𝔽ₚ, which is 0-étale, and the countable product of copies of 𝔽ₚ, which is 0-proper, are Cartier duals of each other. So are the sum of products and the product of sums, the sum of products of sums and the product of sums of products, and so on. Each of these objects is isomorphic to its double dual.
+
+**How the definition helps.** For plain vector spaces the first statement already fails: the double dual of a countable sum is much larger. Condensed vector spaces repair the first statement. For the second, the notes report that derived biduality in condensed 𝔽ₚ-vector spaces is independent of the axioms of set theory, and the third does not hold there. In Gestalten each step costs one categorical level. The dual of an n-étale object is n-proper, and an n-proper object is (n+1)-étale by ambidexterity, so the next dual is covered by the duality theorem as well. The first duality comes from the duality between ℤ and the multiplicative group: duality is exact, so ℤ/p is dual to the group of pth roots of unity, which is ℤ/p once a root is chosen. The notes give these dualities as an example, derived in a few lines from the duality theorem and biduality; the work is in that theorem. Only countable sums and products are allowed, because the theory is built on ℵ₁-presentable categories.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “It is, to me, extremely surprising that there is any topos which supports these bidualities.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### Asking admissible squares to be pullbacks makes local maps the maps that reflect units
 
@@ -6856,7 +6892,7 @@ $$”
 - [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 - [L. Hesselholt and P. Pstrągowski, Dirac geometry I: commutative algebra, Peking Math. J. 8 (2023)](https://doi.org/10.1007/s42543-023-00072-6)
 
-### Keeping every categorical level tells B²G<sub>m</sub> apart from a point
+### Keeping every categorical level tells B²Gₘ apart from a point
 
 **Remember:** A stack that hides at level n shows itself at level n+1.
 
@@ -7075,6 +7111,24 @@ $$”
 **Wikipedia:** [Derived scheme](https://en.wikipedia.org/wiki/Derived_scheme). It says: “The derived enhancement of Crit(f), the derived critical locus, is given by the differential graded scheme (M, 𝒜•, Q) where the underlying graded ring are the polyvector fields”
 
 **Sources:** none listed.
+
+### The multiplicative group at level n is the Gestalt of the free category on an invertible object
+
+**Remember:** To give an invertible object is to give a functor from the free category on one invertible object.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18N65, 14L15. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** For a Gestalt Y, write O(Y)<sub>n</sub> for the level-n term of its Stefanich ring, the string of categories that the Gestalt stands for: functions for n = 0, the category of quasi-coherent sheaves for n = 1, and so on. The level-n multiplicative group sends Y to the commutative group of invertible objects of O(Y)<sub>n</sub> under the tensor product. The level-n affine line sends Y to the commutative monoid of ℵ₁-compact objects of O(Y)<sub>n</sub>, the objects built from countably many pieces.
+
+**Problem.** The level-n multiplicative group is representable by an n-affine Gestalt: the Gestalt of the free presentable (∞,n)-category with a symmetric tensor product on one invertible object. The level-n affine line is the n-affine Gestalt of the free such category on one object. The loop object of the level-n multiplicative group is the level-(n−1) multiplicative group, so the levels form one spectrum object, called GL<sub>1</sub>.
+
+**How the definition helps.** By the definition of Gestalten, a map from Y to the Gestalt of C is a map of Stefanich rings from C to the ring of Y. A tensor functor out of the free category on an invertible object is the choice of an invertible object in the target. So representability holds by definition once the free object exists. At level 0 the free object is the free commutative group on one element, taken in spaces. The higher levels follow by the shift of Stefanich rings: the free object at level n is the image of the level-0 one under the tensor functor from spaces to nPr. The loop statement holds because the automorphisms of the unit of O(Y)<sub>n</sub> are the invertible objects of its endomorphisms, which are O(Y)<sub>n−1</sub> (our own unwinding). The work is in the existence of the free object, which the shift gives. Only ℵ₁-compact objects are points of the affine line, because maps in nPr preserve ℵ₁-compact objects; every invertible object is ℵ₁-compact.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “is the free presentably symmetric monoidal (∞, n)-category on an invertible object”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### The real number object of Gestalten is sheaves on the real line
 
@@ -8280,6 +8334,24 @@ $$”
 
 - [R. W. Thomason, The classification of triangulated subcategories, Compositio Math. 105 (1997) 1–27](https://doi.org/10.1023/A:1017932514274)
 
+### Seeing the exponential D-module as a character makes the Fourier transform of D-modules a Cartier duality
+
+**Remember:** The exponential function turns addition into multiplication, so its D-module is a homomorphism.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F10 (Differentials and other special sheaves; D-modules; Bernstein-Sato ideals and polynomials), 14L15, 14A30. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let k be a field of characteristic 0. D-modules on a smooth variety X are the quasi-coherent sheaves on its de Rham stack. For the affine line, the de Rham stack is the quotient of the affine line by the formal additive group. The exponential D-module on the affine line is generated by one element e with derivative e. It induces a homomorphism of commutative group stacks from the de Rham stack of the affine line to the classifying stack of the multiplicative group, which the exponential map from the formal additive group to the multiplicative group also gives.
+
+**Problem.** Let V be a finite-dimensional vector space over k with dual V\*. Pull the exponential D-module back along the pairing of V and V\*. The resulting kernel gives an equivalence between the D-modules on V and the D-modules on V\*. On the affine line it is the automorphism of the Weyl algebra that sends t to the derivation and the derivation to −t. The notes state that this equivalence is a case of Cartier duality for Gestalten.
+
+**How the definition helps.** A homomorphism to the classifying stack of the multiplicative group is a character with values in line bundles. Pulled back along the pairing of V and V\*, it gives a kernel on their product that respects addition in each variable. The transform then has the same shape as the transform for ℤ and the multiplicative group: pull back, tensor with the kernel, push forward. On the affine line the equivalence can be checked by hand, because an automorphism of the Weyl algebra gives an equivalence of its module categories (our own). The notes recall this example and do not prove it. They list beside it that, over a field of characteristic 0, the affine line is Cartier dual to the formal additive group. The work for the general case would be in the duality theorem for Gestalten and in checking its hypotheses.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “automorphism of the Weyl algebra taking t to ∇ and ∇ to −t”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
 ### With crystalline differential operators, D-modules are flat connections in characteristic p
 
 **Remember:** Crystalline operators are just vector fields and functions, with bracket and Leibniz rules.
@@ -9472,6 +9544,24 @@ $$”
 
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
 
+### Exponential motives are the complement of zero in the Cartier dual of the motivic affine line
+
+**Remember:** A nonzero character of the affine line is an exponential; the space of such characters carries exponential motives.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14A30, 14F08. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let X = \[Spec ℤ\]<sub>SH</sub> be the Gestalt made from motivic stable homotopy theory SH over ℤ, and let M\* be the Cartier dual of the motivic affine line over X. The zero section of the term M\*<sub>1</sub> is a closed immersion. Let X̃ be its open complement. A point of X̃ is a nontrivial homomorphism from the affine line to the invertible motivic sheaves, which the notes call an exponential local system.
+
+**Problem.** The map from X̃ to X is a cover, that is, a surjection of Gestalten. For a scheme S of finite type over ℤ, the level-one category of the fibre product of S and X̃ is the quotient of SH of the affine line over S by SH of S, with the convolution product in the direction of the affine line.
+
+**How the definition helps.** Here exponential motives are defined by a property: roughly, X̃ is what one gets when one freely adds an exponential local system to motivic homotopy theory. The quotient formula is then a computation. The zero section of M\*<sub>1</sub> is an injection, because the connective part of the dual is trivial, and it is 0-prim, by the duality between suave and prim. So it is a closed immersion, and the functions on its open complement are the quotient of the level-one category of the affine line by that of the base. The map to X is a cover because pullback from SH of ℤ to the quotient, which is the inclusion along the zero section of the affine line, detects isomorphisms. The notes identify the result with the six-functor formalism of exponential motives, citing Fresán–Jossen and Gallauer–Pepin Lehalleur, who built it directly. They also state without proof that X̃ is a torsor under the motivic multiplicative group. The work is in the Cartier duality theorems and in the description of complements of closed immersions of Gestalten.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “This is in fact the 6-functor formalism of “exponential motives”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
 ### For the projective line, homology along the fibres is cohomology twisted by ℤ(1)\[2\]
 
 **Remember:** The projective line is a point plus one twist, and the twist is invertible.
@@ -9751,6 +9841,25 @@ $$”
 **Sources:**
 
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Definition 10.7, Propositions 10.8 and 10.9](https://arxiv.org/abs/2412.03382)
+
+### The Cartier dual of the motivic affine line is, on a cover, the affine line shifted by one
+
+**Remember:** The affine line is its own dual once an exponential is available, and the shift records that it is contractible.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14A30, 14L15. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let X = \[Spec ℤ\]<sub>SH</sub> be the Gestalt that the transmutation construction makes from the motivic stable homotopy theory SH of Morel and Voevodsky over ℤ. The affine line over ℤ gives a commutative ring object in Gestalten over X, the motivic affine line. Its Cartier dual, the spectrum object of maps from its additive group to GL<sub>1</sub>, is a module over the motivic affine line.
+
+**Problem.** There is a cover of X, that is, a surjection of Gestalten onto X, over which the Cartier dual of the motivic affine line is isomorphic, as a module, to the motivic affine line shifted by −1. Over 𝔽ₚ, with 1/p and a pth root of unity added to the coefficients, the Artin–Schreier sheaf gives a point of this cover, so there the dual of the affine line is the affine line shifted by −1: a motivic form of Deligne's Fourier transform.
+
+**How the definition helps.** A Fourier transform is usually a functor that is built from a kernel and then proved to be an equivalence. Here it is a statement about one object, the Cartier dual, and the recipe for duals computes it. The motivic affine line is 1-affine, so its dual is determined by its term at level 1, the Gestalt of the level-1 homology with the convolution product. The connective part of the dual is trivial, because the level-0 homology of the affine line is trivial: the affine line is contractible in SH. So the dual sits in degree −1, which is the shift. An isomorphism with the affine line needs an exponential local system, and the cover is the universal place where one exists. The work is in the recipe and in two checks: the map to X is a cover, and the cohomology with compact support of the exponential local system vanishes. The notes prove the first statement (Proposition 12.6). They state the statement over 𝔽ₚ, and that base change to ℓ-adic sheaves gives Deligne's Fourier transform, without proof.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “yielding a motivic version of Deligne’s Fourier equivalence”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [G. Laumon, Transformation de Fourier, constantes d'équations fonctionnelles et conjecture de Weil, Publications Mathématiques de l'IHÉS 65 (1987) 131–210](https://doi.org/10.1007/BF02698937)
 
 ### The discrete norm makes every field a Banach ring, so Berkovich motives can be compared with Voevodsky's
 
@@ -12101,6 +12210,42 @@ $$”
 - [J. Lubin and J. Tate, Formal moduli for one-parameter formal Lie groups, Bull. Soc. Math. France 94 (1966)](https://doi.org/10.24033/bsmf.1633)
 - [M. Rapoport and Th. Zink, Period Spaces for p-divisible Groups, Annals of Mathematics Studies 141, Princeton University Press, 1996](https://doi.org/10.1515/9781400882601)
 
+### Asking suaveness of the zero section gives a class of spectrum objects closed under Cartier duality
+
+**Remember:** Test the map from the point into the group, not the map from the group to the point.
+
+*Makes the theorem clean to state or prove.* MSC 14L15 (Group schemes), 14A30, 55P42. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** A spectrum object M<sub>0</sub>, M<sub>1</sub>, … in Gestalten over X is called nice in the notes if there is an n such that the zero section ∗ → M<sub>k</sub> is (n+k)-suave for all k ≥ n. Here a map is j-suave if pullback along it has left adjoints, inside the higher categories of X, from level j+1 on, with one more technical condition. The condition is on the map from the base point into M<sub>k</sub>. It is not on the map from M<sub>k</sub> to the base.
+
+**Problem.** For a nice spectrum object M the Cartier dual M\* exists and is nice, and the map from M to the dual of M\* is an isomorphism. So Cartier duality is an equivalence between the nice spectrum objects and their opposite category. Moreover, for a nice M and any n ≥ 0, the zero section ∗ → M<sub>k+1</sub> is k-suave for all k ≥ n if and only if the zero section ∗ → M\*<sub>k+1</sub> is (n+k)-prim for all k ≥ 0; prim is the same condition with right adjoints in place of left adjoints.
+
+**How the definition helps.** The condition looks at the zero section and not at the map to the base. Suaveness of the zero section of M<sub>k+1</sub> implies suaveness of M<sub>k</sub> over the base by base change, and the converse fails in general, so the condition is the stronger one. Its point is that it passes to the dual. The proof that the zero section of the dual is prim is a kernel argument that uses the diagonal of M<sub>m</sub>, which is a pullback of the zero section of M<sub>m</sub>. By ambidexterity, a prim map whose diagonal is also prim is suave one level up, so the dual of a nice object is nice again. Biduality then follows by comparing two pairings into GL<sub>1</sub> in the range where all objects are dualizable. The class is larger than the class in Theorem 10.8, where all terms are n-étale for one n. The notes say that Anschütz and Le Bras suggested a duality between suave and prim of this shape.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “a perfect Cartier selfduality, on an even larger class of spectrum objects than promised in Theorem 10.8”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### Cartier duality exchanges affine and connective
+
+**Remember:** The group is given by one algebra exactly when its dual has nothing in negative degrees.
+
+*Makes the theorem clean to state or prove.* MSC 14L15 (Group schemes), 14A30, 55P42. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** A spectrum object M in Gestalten over X is connective if it has no part in negative degrees: each M<sub>k+1</sub> is the classifying object of M<sub>k</sub>. A Gestalt over X is m-affine if it is given by one commutative algebra at level m of the Stefanich ring of X, with the higher levels the iterated module categories. M is nice if, for some n, the zero section of M<sub>k</sub> is (n+k)-suave for all k ≥ n; suave asks for left adjoints to pullback from some level on.
+
+**Problem.** Let M be a nice spectrum object in Gestalten over X, and suppose that the zero section ∗ → M<sub>k+1</sub> is k-prim for all k ≥ n, that is, pullback along it has right adjoints from level k+1 on. Then M<sub>n+1</sub> is (n+1)-affine over X if and only if the Cartier dual of M is connective. For example, the multiplicative group is 0-affine, so its classifying object is 1-affine, and its dual, the group ℤ, is connective (our own check against the theorem).
+
+**How the definition helps.** The link between the two notions is the affine truncation. For the dual pair, the (n+k)-affine truncation of M<sub>k</sub> is the Gestalt of homomorphisms from the nth term of the dual to level n+k of GL<sub>1</sub>. The dual is connective exactly when these objects do not depend on n. That says that the affine truncations of M<sub>k</sub> stop changing, which means that M<sub>k</sub> is k-affine. The theorem that a diagonal lowers the level of affineness by one then shows that this condition for one k ≥ 1 gives it for all k. The notes call the duality between affine and connective a new phenomenon; the dualities between suave and prim and between étale and proper were expected. It fits abelian varieties (our own reading; the notes do not work this case out): an abelian variety is not affine, it has no nonzero homomorphisms to the multiplicative group, and its dual appears one degree lower, as a first Ext sheaf. The work is in the computation of the affine truncations of a Cartier dual.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “this last duality, between affineness and connectivity, is a new phenomenon”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
 ### Cartier duality for Gestalten is a perfect duality with no finiteness condition
 
 **Remember:** The dual is the maps into GL<sub>1</sub>, and GL<sub>1</sub> remembers invertible objects at every level.
@@ -12119,6 +12264,61 @@ $$”
 
 - [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
+### Cartier's dual Hopf algebra is the homology of the group scheme
+
+**Remember:** Functions on the dual group are the linear dual of functions on the group.
+
+*True by definition.* MSC 14L15 (Group schemes), 16T05, 14A30. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A finite flat commutative group scheme G over a commutative ring R is the spectrum of an algebra O(G) that is a finite projective R-module, with a coproduct that encodes the addition of G. Cartier's dual of G is the spectrum of the dual module of O(G): the coproduct of O(G) gives the product of the dual, and the product gives the coproduct. For example, the dual of ℤ/n is the group μ<sub>n</sub> of nth roots of unity.
+
+**Problem.** Regard G as a commutative group in Gestalten over the Gestalt of the derived category D(R). Then G is 0-suave, its level-0 homology algebra is the dual module of O(G) with Cartier's product, and the object of homomorphisms from G to the level-0 part of GL<sub>1</sub> is Cartier's dual of G. The full Cartier dual of G in Gestalten has no part in negative degrees, so it is Cartier's dual.
+
+**How the definition helps.** The general theorem says that the homomorphisms from a suave group to the level-0 part of GL<sub>1</sub> form the Gestalt of its homology algebra. For G finite flat, homology is the linear dual of functions, because a finite projective module is reflexive, and the product on homology that comes from addition is the product that Cartier wrote down. So Cartier's construction is the group algebra of G, and his theorem that the dual represents homomorphisms into the multiplicative group is one case of the general theorem. The work is in two inputs. First, G is 0-suave: finite flat group schemes are local complete intersections, which the notes derive from a theorem of Raynaud, and finite local complete intersections are 0-suave. Second, the dual has no part in negative degrees: G is 0-affine, so its classifying object is 1-affine, and the criterion of Proposition 12.4, which rests on the exchange of affine and connective, applies. The notes state this second step only as the remark that the dual "will turn out" to have no such part.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “The commutative algebra structure is then given by Cartier’s construction.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### For a suave group, the maps to GL₁ are the Gestalt of its homology with the convolution product
+
+**Remember:** The characters of a group are the points of its group algebra.
+
+*True by definition.* MSC 14L15 (Group schemes), 14A30, 18N65. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let X = Gest(A) and let G be a Gestalt over X that is n-suave: from level n+1 on, pullback to G has a left adjoint inside the higher categories of A, with one more technical condition. The level-n homology of G is the object of A<sub>n+1</sub> that this left adjoint makes from the unit. Homology is covariant in G and sends products to tensor products. So if G is a commutative group, its homology is a commutative algebra: the zero section gives the unit and the addition gives the product. It plays the part of the group algebra of G at level n.
+
+**Problem.** Let G be a commutative group in Gestalten over X that is n-suave. Then the object of group homomorphisms from G to the level-n multiplicative group is the n-affine Gestalt of the level-n homology algebra of G. For example, over the Gestalt of D(R) for a commutative ring R, the homology of the group ℤ is the algebra of Laurent polynomials in one variable, so the homomorphisms from ℤ to the level-0 multiplicative group form the multiplicative group over R.
+
+**How the definition helps.** The notes say that the definition of n-suave makes this theorem almost a tautology. A map from G × Y to the level-n affine line is an ℵ₁-compact object of the level-n category of G × Y. Because G × Y is n-suave over Y, such an object is a map from the homology of G × Y to the unit. For suave maps homology commutes with base change, so by adjunction this is a map from the homology of G to the level-n algebra of Y over X. When G is a commutative monoid, the maps that respect addition are the maps of commutative algebras, and those are the maps from Y to the n-affine Gestalt of the homology algebra. The work was done earlier, in the proof that suave maps satisfy base change and the Künneth formula. This is not yet the Cartier dual: the dual spectrum object could still have a part in negative degrees.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “the definition and basic properties of n-suave maps make Theorem 11.1 almost tautological”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### Functions on the Cartier dual are the homology of the group, at every categorical level
+
+**Remember:** Level m of the dual at position m − k is the homology of position k.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14L15 (Group schemes), 14F08, 14A30. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let M be a spectrum object in Gestalten over X whose terms are all n-étale, and let M\* be its Cartier dual; n-étale means that the map to the base and all its iterated diagonals have left adjoints to pullback from level n+1 on. For a Gestalt Y over X and a level m there are two objects: the level-m functions on Y, an algebra, and the level-m homology of Y, a coalgebra made by the left adjoint of pullback. For m = 1 the functions are the category of quasi-coherent sheaves on Y.
+
+**Problem.** For every m ≥ n and every k from 0 to m, the level-m homology of M<sub>k</sub> is equivalent to the level-m functions on the term M\*<sub>m−k</sub> of the dual, by an explicit Fourier transform. If m &gt; n, then the homology of M<sub>k</sub> is also its functions, so the level-m categories of M<sub>k</sub> and of M\*<sub>m−k</sub> are equivalent. For example, with M the group ℤ and m = 1, the sheaves on the classifying stack of ℤ are the sheaves on the multiplicative group (our own match with Example 10.2 of the notes).
+
+**How the definition helps.** The pairing between M<sub>k</sub> and M\*<sub>m−k</sub> with values in level m of GL<sub>1</sub> is an invertible object at level m on their product, the analogue of the Poincaré line bundle in Mukai's transform for abelian varieties. The transform pulls back, tensors with this object and pushes forward. The equivalence comes from the computation of the dual by affine truncations: the level-m functions on the dual are the homology of the group. In the range where these objects are dualizable, the proof of Corollary 12.2 shows that the pairing induces this identification; the Fourier description in all degrees is stated in Theorem 10.8. So the classical equivalences of this kind, for finite flat group schemes and for ℤ and the multiplicative group, become cases of one theorem. For m &gt; n, homology and functions agree by ambidexterity.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “induced by an explicit Fourier transform”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [S. Mukai, Duality between D(X) and D(X̂) with its application to Picard sheaves, Nagoya Mathematical Journal 81 (1981) 153–175](https://doi.org/10.1017/S002776300001922X)
+
 ### Right-invariant derivations are determined by their values at the identity
 
 **Remember:** Evaluate at the identity and use translations to recover the rest.
@@ -12136,6 +12336,42 @@ $$”
 **Sources:**
 
 - [Dave Benson, Julia Pevtsova, Group schemes and their Lie algebras over a symmetric tensor category, arXiv:2507.02031 (2025)](https://arxiv.org/abs/2507.02031v1)
+
+### Spectrum objects of Gestalten have a Cartier dual as soon as infinitely many terms are suave
+
+**Remember:** A group, its classifying object, the classifying object of that, and so on: dualize the whole string at once.
+
+*Makes the theorem clean to state or prove.* MSC 14L15 (Group schemes), 14A30, 55P42. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Fix a Gestalt X. A commutative group in Gestalten over X is a Gestalt over X with an addition that is commutative up to all higher homotopies. A spectrum object is a sequence M<sub>0</sub>, M<sub>1</sub>, M<sub>2</sub>, … of commutative groups in Gestalten over X in which M<sub>n</sub> is the loop object of M<sub>n+1</sub>. A commutative group G gives the spectrum object made of G, its classifying object BG, then B²G, and so on. The Cartier dual of M is the spectrum object of maps from M to GL<sub>1</sub>, where GL<sub>1</sub> has the invertible functions at level 0, the invertible quasi-coherent sheaves at level 1, and the invertible objects of each higher level after that.
+
+**Problem.** Let M be a spectrum object in Gestalten over X. Suppose that for infinitely many n the term M<sub>n</sub> is m-suave for some m, which may depend on n; roughly, m-suave means that pullback along M<sub>n</sub> → X has a left adjoint at every categorical level above m. Then the object of maps from M to GL<sub>1</sub> is representable by a spectrum object in Gestalten over X. So the Cartier dual of M exists.
+
+**How the definition helps.** For group schemes there is no single formula for the dual. The dual of a finite flat group scheme G is the sheaf of homomorphisms from G to the multiplicative group. For an abelian variety that sheaf is zero, and the dual is the first Ext sheaf. The notes recall a warning of Breen: the higher Ext sheaves are hard to compute, probably depend on the topology, and do not vanish where one expects. So a derived Hom into the multiplicative group is not a good general dual. A spectrum object with the target GL<sub>1</sub> holds the homomorphisms and the first Ext in one object, because maps into level 1 of GL<sub>1</sub> are families of invertible sheaves (our own gloss). The proof of existence is short. For an m-suave group, the maps to level m of GL<sub>1</sub> form an explicit m-affine Gestalt, and an m-suave group is also suave at every larger level. Looping gives the lower levels, and a limit of representable objects is representable. The work is in that explicit computation, Theorem 11.1.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “it is better to work stably, and consider spectrum objects in Gestalten over X”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### Two checks compute the Cartier dual of a group Gestalt
+
+**Remember:** Suave gives the algebra of the dual; an affine classifying object says the dual has nothing more.
+
+*Makes the theorem clean to state or prove.* MSC 14L15 (Group schemes), 14A30, 18N65. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A commutative group G in Gestalten over X = Gest(A) gives the spectrum object G, BG, B²G, …, where BG is the classifying object. The Cartier dual of G is the spectrum object of maps from this spectrum object to GL<sub>1</sub>. A spectrum object is (−n)-connective if, from its nth term on, each term is the classifying object of the one before; then its nth term determines it.
+
+**Problem.** Suppose that G is n-suave, so that pullback along G → X has left adjoints from level n+1 on, and that BG is (n+1)-affine. Then the Cartier dual of G is (−n)-connective, and its nth term is the n-affine Gestalt of the level-n homology algebra of G. The condition on BG holds when G is n-affine. For example, over a commutative ring the dual of ℤ is the multiplicative group, and the dual of a finite flat group scheme is Cartier's dual.
+
+**How the definition helps.** The two hypotheses feed two theorems. Each classifying object B<sup>k</sup>G is a colimit of products of copies of G, so it is n-suave, and so is its zero section. By ambidexterity B<sup>k</sup>G is then (n+1)-prim for k ≥ 1. If BG is (n+1)-affine, then B<sup>k</sup>G is (n+k)-affine for all k ≥ 1, and the exchange of affine and connective shows that the dual is (−n)-connective. The computation of homomorphisms into level n of GL<sub>1</sub> then gives the nth term. The notes say that this recipe gives the expected dual in all the examples they list; they do not write out each case. The work is in the two theorems. To check that BG is (n+1)-affine, the notes give a criterion: G is (n+1)-affine and the adjunction between the unit and the level-(n+1) algebra of G is comonadic.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “one always gets the expected answer”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### The dot action centered at −ρ makes Bott's theorem one formula
 

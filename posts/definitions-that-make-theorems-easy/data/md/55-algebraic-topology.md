@@ -3834,7 +3834,7 @@
 
 **Sources:** none listed.
 
-### As a sheaf on Gestalten, GL<sub>1</sub> is the Brown–Comenetz dual of the sphere
+### As a sheaf on Gestalten, GL₁ is the Brown–Comenetz dual of the sphere
 
 **Remember:** Take GL<sub>1</sub> as a sheaf, not its global sections, and the expected dual appears.
 
