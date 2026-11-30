@@ -2911,6 +2911,25 @@
 
 **Sources:** none listed.
 
+### A strict p-ring is determined by its residue ring, and its elements are series of Teichmüller representatives
+
+**Remember:** A strict p-ring is p-adically complete, has no p-torsion and is perfect modulo p, so it is the ring of Witt vectors of its residue ring.
+
+*True by definition. Confidence: medium.* MSC 13F35 (Witt vectors and related rings), 11S15, 13J10. arXiv math.AC, math.NT. Level 3: graduate.
+
+**Definition.** Fix a prime p. A ring of characteristic p is perfect if x ↦ xᵖ is a bijection. A strict p-ring is a commutative ring A in which p is not a zero divisor, which is the inverse limit of the rings A/pⁿA, and whose residue ring A/pA is perfect; ℤₚ is the first example. The Teichmüller representative \[x\] of x in A/pA is the limit of aₙ<sup>pⁿ</sup>, where aₙ in A reduces to the pⁿth root of x.
+
+**Problem.** Let A be a strict p-ring with residue ring R. Each element of A is in exactly one way a sum ∑ \[xₖ\]pᵏ over k ≥ 0 with xₖ in R. If A′ is a strict p-ring with residue ring R′, each ring homomorphism R → R′ is the reduction of exactly one ring homomorphism A → A′. So R fixes A up to unique isomorphism: A is the ring W(R) of Witt vectors. For q = pᶠ, W(𝔽<sub>q</sub>) is ℤₚ with a root of unity of order q − 1 adjoined.
+
+**How the definition helps.** The definition serves one lemma: if a ≡ b modulo pᵏ with k ≥ 1, then aᵖ ≡ bᵖ modulo pᵏ⁺¹. So \[x\] exists, does not depend on the aₙ, and \[xy\] = \[x\]\[y\] (our own account). For the series, x₀ is the residue of a, and a − \[x₀\] = pa′ for one a′ only, since p is not a zero divisor; repeat with a′. A lift of φ: R → R′ sends \[x\] to \[φ(x)\], so the series fixes it. The work is the existence of W(R) and of the lift, through Witt's polynomials for the digits of a sum. Perfectness matters: ℤₚ\[√p\] is complete with residue field 𝔽ₚ but is not ℤₚ, and modulo p it is 𝔽ₚ\[t\]/(t²), which is not perfect (our own example).
+
+**Wikipedia:** [Witt vector](https://en.wikipedia.org/wiki/Witt_vector). It says: “This operation identifies the set of integers in ℤₚ(η) with infinite sequences of elements of ω(𝔽<sub>q</sub><sup>×</sup>) ∪ {0}.”
+
+**Sources:**
+
+- [J.-P. Serre, Local Fields, Graduate Texts in Mathematics 67, Springer, 1979](https://doi.org/10.1007/978-1-4757-5673-9)
+- [E. Witt, Zyklische Körper und Algebren der Charakteristik p vom Grad pⁿ. Struktur diskret bewerteter perfekter Körper mit vollkommenem Restklassenkörper der Charakteristik p, Journal für die reine und angewandte Mathematik 176 (1937) 126–140](https://doi.org/10.1515/crll.1937.176.126)
+
 ### Defining δ-rings by a p-derivation makes Frobenius lifts ring maps
 
 **Remember:** δ is the Frobenius lift minus the pth power, over p.
@@ -3496,6 +3515,24 @@
 - [J. Borger, The basic geometry of Witt vectors, I: The affine case, 2008, arXiv:0801.1691](https://arxiv.org/abs/0801.1691)
 - [J. Borger, Lambda-rings and the field with one element, 2009, arXiv:0906.3146](https://arxiv.org/abs/0906.3146)
 
+### Elements of the Habiro ring have a value at every root of unity, and the values determine the element
+
+**Remember:** Allow infinite sums of polynomial multiples of (1 − q)(1 − q²)⋯(1 − qⁿ); at a root of unity all but finitely many terms are zero.
+
+*Makes the theorem clean to state or prove.* MSC 13B35 (Completion of commutative rings), 57K16, 11B65. arXiv math.AC, math.QA. Level 4: research.
+
+**Definition.** Write (q)ₙ for the polynomial (1 − q)(1 − q²)⋯(1 − qⁿ). The Habiro ring is the inverse limit of the rings ℤ\[q\]/((q)ₙ). So an element is an infinite sum a₀ + a₁(q)₁ + a₂(q)₂ + ⋯ with each aₙ a polynomial with integer coefficients. If ζ is a root of unity of order m, then (q)ₙ is zero at ζ for every n ≥ m. So the sum is finite at ζ and has a value in ℤ\[ζ\]. Example: Kontsevich's series F = 1 + (q)₁ + (q)₂ + ⋯ has F(1) = 1 and F(−1) = 3.
+
+**Problem.** Habiro's theorems: an element of the Habiro ring is determined by its values at all the roots of unity. Also, for each single root of unity ζ, an element is determined by its power series in q − ζ, which has coefficients in ℤ\[ζ\].
+
+**How the definition helps.** The definition makes the theorems possible to state. A power series in q − 1 has no value at q = −1, and Kontsevich's series diverges for \|q\| &lt; 1, because its terms tend to a nonzero infinite product (our own). In the Habiro ring each value is a finite sum. If ζ has order m, then (q − ζ)ʲ divides (q)ₙ for n ≥ jm, so the sum is also a power series in q − ζ (our own). So the elements behave like holomorphic functions on the set of roots of unity. The work is the injectivity. Habiro proves it with completions of ℤ\[q\] along products of powers of cyclotomic polynomials (our own account).
+
+**Paper or page:** [Cyclotomic completions of polynomial rings](https://arxiv.org/abs/math/0209324). It says: “We show that any element of Z\[q\]<sup>N</sup> is uniquely determined by its power series expansion in q−ζ for each root ζ of unity. We also show that any element of Z\[q\]<sup>N</sup> is uniquely determined by its values at the roots of unity.”
+
+**Sources:**
+
+- [K. Habiro, Cyclotomic completions of polynomial rings, Publ. Res. Inst. Math. Sci. 40 (2004), 1127–1146](https://doi.org/10.2977/prims/1145475444)
+
 ### Flatness makes weakly étale maps compose and survive base change
 
 **Remember:** Weakly étale: the map and its multiplication map are both flat.
@@ -3714,6 +3751,25 @@
 **Sources:**
 
 - [Tobias Dyckerhoff, Compact generators in categories of matrix factorizations, Duke Math. J. 159 (2011) 223–274](https://doi.org/10.1215/00127094-1415869)
+
+### The derived tensor product is an animated ring, so Tor is a graded-commutative ring
+
+**Remember:** An animated ring is a commutative ring in each simplicial degree, taken up to the maps that are isomorphisms on all homotopy groups.
+
+*True by definition. Confidence: medium.* MSC 13D03 ((Co)homology of commutative rings and algebras (e.g., Hochschild, André-Quillen, cyclic, dihedral, etc.)), 13D07, 18G31. arXiv math.AC, math.AG. Level 4: research.
+
+**Definition.** A simplicial commutative ring A is a sequence of commutative rings A₀, A₁, A₂, … with face maps Aₙ → Aₙ₋₁ and degeneracy maps Aₙ → Aₙ₊₁ that are ring maps and satisfy the simplicial identities. The alternating sum of the face maps makes A a chain complex, and πᵢ(A) is its ith homology. Animated rings are these objects with every map that is an isomorphism on all πᵢ made invertible. For ring maps R → A and R → B, the derived tensor product is the simplicial ring with rings Pₙ ⊗ B over R, where P is a simplicial R-algebra of polynomial rings with π₀(P) = A and no other homotopy.
+
+**Problem.** Let R → A and R → B be maps of commutative rings. Then the groups Torᵢ(A, B) over R form a graded-commutative ring: ab = (−1)<sup>ij</sup> ba for a of degree i and b of degree j. For R = k\[x\] over a field k and A = B = k = R/(x), this ring is k\[ε\]/(ε²) with ε of degree 1.
+
+**How the definition helps.** The derived tensor product is again a simplicial commutative ring, and its πᵢ are the Torᵢ(A, B), because every Pₙ is a free R-module (our own). The homotopy groups of every simplicial commutative ring form a graded-commutative ring, as the quoted page shows. So the product on Tor needs no construction from resolutions with a product (our own). In the example, multiplication by x resolves k, so Tor₀ = Tor₁ = k and Tor₂ = 0 (our own check). The work is Quillen's theorem that P exists and that the result does not depend on P (our own).
+
+**Wikipedia:** [Simplicial commutative ring](https://en.wikipedia.org/wiki/Simplicial_commutative_ring). It says: “Then the ring structure of A gives π∗A = ⊕<sub>i ≥ 0</sub> πᵢA the structure of a graded-commutative graded ring as follows.”
+
+**Sources:**
+
+- [D. G. Quillen, Homotopical Algebra, Lecture Notes in Mathematics 43, Springer, 1967](https://doi.org/10.1007/BFb0097438)
+- [K. Česnavičius and P. Scholze, Purity for flat cohomology, arXiv:1912.10932](https://arxiv.org/abs/1912.10932)
 
 ### Complete intersection dimension gives Serre's criterion for complete intersections
 

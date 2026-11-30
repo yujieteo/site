@@ -1817,6 +1817,24 @@
 
 **Sources:** none listed.
 
+### Hodge symmetry makes the number of holomorphic 1-forms half the first Betti number
+
+**Remember:** The number h<sup>p,q</sup> is the dimension of the degree q cohomology of the holomorphic p-forms; on a Kähler manifold, complex conjugation exchanges p and q.
+
+*True by definition. Confidence: medium.* MSC 32Q15 (Kähler manifolds), 14C30, 58A14. arXiv math.AG, math.CV. Level 3: graduate.
+
+**Definition.** The Hodge number h<sup>p,q</sup> of a compact complex manifold X is the dimension of H<sup>q</sup>(X, Ωᵖ), the qth cohomology of the sheaf of holomorphic p-forms; h<sup>p,0</sup> counts the independent holomorphic p-forms. Let X be Kähler: it has a Hermitian metric whose 2-form is closed, as every smooth projective variety has. Then Hᵏ(X, ℂ) is the direct sum of subspaces H<sup>p,q</sup>, p + q = k, of dimension h<sup>p,q</sup>, and complex conjugation sends H<sup>p,q</sup> onto H<sup>q,p</sup>. So h<sup>p,q</sup> = h<sup>q,p</sup> (Hodge symmetry).
+
+**Problem.** On a compact Kähler manifold, the number of independent holomorphic 1-forms is half the first Betti number, so it depends only on the topology. The Iwasawa manifold has first Betti number 4 and three independent holomorphic 1-forms, so it has no Kähler metric, although its odd Betti numbers are even.
+
+**How the definition helps.** For k = 1, H¹(X, ℂ) = H<sup>1,0</sup> ⊕ H<sup>0,1</sup>, where H<sup>1,0</sup> is the space of holomorphic 1-forms, and symmetry makes the first Betti number 2h<sup>1,0</sup>. The Iwasawa manifold is the group of upper triangular complex 3 × 3 matrices with 1 on the diagonal, divided by the left action of those with entries in ℤ\[i\]. With z₁, z₂ the entries next to the diagonal and z₃ the corner, dz₁, dz₂ and dz₃ − z₁dz₂ are independent holomorphic 1-forms, and the last is not closed (our own); on a compact Kähler manifold every holomorphic form is closed. The work is the Hodge decomposition, by harmonic forms (our own).
+
+**Wikipedia:** [Hodge theory](https://en.wikipedia.org/wiki/Hodge_theory), [Iwasawa manifold](https://en.wikipedia.org/wiki/Iwasawa_manifold). It says: “Among the properties of Hodge numbers are Hodge symmetry h<sup>p,q</sup> = h<sup>q,p</sup> (because H<sup>p,q</sup>(X) is the complex conjugate of H<sup>q,p</sup>(X)) and h<sup>p,q</sup> = h<sup>n−p,n−q</sup> (by Serre duality).”
+
+**Sources:**
+
+- [C. Voisin, Hodge Theory and Complex Algebraic Geometry I, Cambridge University Press, 2002](https://doi.org/10.1017/CBO9780511615344)
+
 ### Kähler closedness excludes Hopf obstruction
 
 **Remember:** A closed Kähler form gives one harmonic theory for both complex derivatives.
@@ -5073,6 +5091,24 @@
 **Sources:**
 
 - [Joseph Bernstein, The analytic continuation of generalized functions with respect to a parameter, 1972](https://doi.org/10.1007/bf01077645)
+
+### Regular singularities exclude the connection with solution eᶻ, and then the monodromy determines an algebraic connection
+
+**Remember:** At a regular singular point the bundle extends so that the connection has at most a simple pole, d + A(t) dt/t; the canonical extension has the eigenvalues of A(0) with real part in \[0, 1).
+
+*Rules out counterexamples.* MSC 32S40 (Monodromy; relations with differential equations and D-modules (complex-analytic aspects)), 34M35, 14F10. arXiv math.AG, math.CA. Level 4: research.
+
+**Definition.** Let Y be a compact Riemann surface, S a finite subset and X = Y − S. A connection ∇ on an algebraic vector bundle on X differentiates sections, with ∇(fs) = df·s + f∇s; its horizontal sections solve ∇s = 0. It has a regular singularity at a point of S, with coordinate t, if the bundle extends over the point with a basis in which ∇ = d + A(t) dt/t, with A holomorphic at t = 0. Deligne's canonical extension is the one such extension in which every eigenvalue of A(0) has real part in \[0, 1).
+
+**Problem.** Deligne's theorem (1970), for curves: taking horizontal sections is an equivalence from the algebraic vector bundles with connection on X, regular singular at every point of S, to the local systems of finite-dimensional complex vector spaces on X. The condition is needed: on the affine line, d and d − dz have isomorphic local systems but are not isomorphic.
+
+**How the definition helps.** The condition makes analytic maps algebraic. Near S, horizontal sections of a regular singular connection grow at most like a power of 1/\|t\|, so a horizontal map between two such bundles is meromorphic at S and hence algebraic (our own). The horizontal sections of d − dz are the multiples of eᶻ, which grows faster than every power at ∞. For existence, the canonical extension extends the bundle of a local system over Y, with exp(−2πiA) equal to the monodromy near each point of S (our own). Serre's GAGA theorem makes it algebraic (our own). The work is in the growth estimate and in GAGA.
+
+**Wikipedia:** [Riemann–Hilbert correspondence](https://en.wikipedia.org/wiki/Riemann%E2%80%93Hilbert_correspondence). It says: “there is a functor Sol called the local solutions functor, that is an equivalence from the category of flat connections on algebraic vector bundles on X with regular singularities to the category of local systems of finite-dimensional complex vector spaces on X.”
+
+**Sources:**
+
+- [P. Deligne, Équations différentielles à points singuliers réguliers, Lecture Notes in Mathematics 163, Springer, 1970](https://doi.org/10.1007/BFb0061194)
 
 ### Crossings contribute no zeta factor
 

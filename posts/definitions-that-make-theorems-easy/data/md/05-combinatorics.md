@@ -1342,6 +1342,24 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### Lagrange inversion gives the power series of the Lambert W function, and its coefficients count rooted trees
+
+**Remember:** W undoes the map w ↦ w·exp(w).
+
+*True by definition.* MSC 05A15 (Exact enumeration problems, generating functions), 05C05, 30B10. arXiv math.CO, math.CA. Level 2: later undergraduate.
+
+**Definition.** The Lambert W function is the inverse of the map w ↦ w·exp(w), so W(x)·exp(W(x)) = x. Near x = 0 exactly one branch is analytic with W(0) = 0: the principal branch. The tree function is T(x) = −W(−x). It satisfies T = x·exp(T).
+
+**Problem.** For \|x\| &lt; 1/e the principal branch is W(x) = ∑ (−n)ⁿ⁻¹xⁿ/n! = x − x² + (3/2)x³ − (8/3)x⁴ + ⋯, summed over n ≥ 1, and the radius of convergence is exactly 1/e. So T(x) = ∑ nⁿ⁻¹xⁿ/n!, and nⁿ⁻¹ is the number of rooted trees on the vertices 1, …, n. Dividing by the n choices of root gives Cayley's formula nⁿ⁻² for trees on n labelled vertices.
+
+**How the definition helps.** W is an inverse function, so Lagrange's inversion theorem gives each coefficient in one line. If w = x·g(w) with g(0) ≠ 0, the coefficient of xⁿ in w is 1/n times the coefficient of wⁿ⁻¹ in g(w)ⁿ. Here g(w) = exp(−w), so the coefficient is (1/n)·(−n)ⁿ⁻¹/(n − 1)! = (−n)ⁿ⁻¹/n! (our own calculation). The equation T = x·exp(T) also says what T counts: a rooted tree is a root, giving the factor x, with a set of rooted trees attached, giving exp(T) for series of the form ∑ cₙxⁿ/n!. The ratio test gives the radius 1/e. The work is in Lagrange's theorem and in the rule that 'a set of' becomes exp.
+
+**Wikipedia:** [Lambert W function](https://en.wikipedia.org/wiki/Lambert_W_function). It says: “Cayley's formula states that the number of tree graphs on n labeled vertices is nⁿ⁻², so that the number of trees with a designated root vertex is nⁿ⁻¹.”
+
+**Sources:**
+
+- [R. M. Corless, G. H. Gonnet, D. E. G. Hare, D. J. Jeffrey and D. E. Knuth, On the Lambert W function, Advances in Computational Mathematics 5 (1996), 329–359](https://doi.org/10.1007/BF02124750)
+
 ### Marked starts give the ballot probability even for repeated words
 
 **Remember:** Count starting positions even when two starts read the same votes.
@@ -1509,6 +1527,42 @@ $$x + y = z$”
 **Wikipedia:** [Gaussian binomial coefficient](https://en.wikipedia.org/wiki/Gaussian_binomial_coefficient). It says: “Although the formula at first appears to be a rational function, it actually is a polynomial, because the division is exact in Z\[q\].”
 
 **Sources:** none listed.
+
+### Putting q = 1 in the number of complete flags over a field with q elements gives the number of permutations
+
+**Remember:** Count over the field with q elements, get a polynomial in q, and put q = 1: vector spaces become finite sets and GLₙ becomes the symmetric group.
+
+*Makes the theorem clean to state or prove.* MSC 05A30 (q-calculus and related topics), 14A23, 20G40. arXiv math.CO, math.AG. Level 2: later undergraduate.
+
+**Definition.** No field has one element, because a field needs 0 ≠ 1. The name stands for a rule of translation: a vector space of dimension n over the field with one element is a set of n elements, a subspace is a subset, and GLₙ is the symmetric group Sₙ. Tits suggested such a geometry in 1956. The rule is tested by counting over the field 𝔽<sub>q</sub> with q elements. Write \[k\] for 1 + q + ⋯ + q<sup>k−1</sup>, the number of lines through 0 in a space of dimension k over 𝔽<sub>q</sub>, and \[n\]! for \[1\]\[2\]⋯\[n\]. At q = 1 these are k and n!.
+
+**Problem.** A complete flag in a vector space V of dimension n over 𝔽<sub>q</sub> is a chain of subspaces V₁ ⊂ V₂ ⊂ ⋯ ⊂ Vₙ = V with dim Vᵢ = i. The number of complete flags is \[n\]!, a polynomial in q. Its value at q = 1 is n!, which is the number of chains of subsets of sizes 1, 2, …, n in a set of n elements and the order of Sₙ. For n = 3 and q = 2 there are 3·7 = 21 complete flags.
+
+**How the definition helps.** The rule makes the statement possible: without it, there is nothing to count at q = 1. The count is an induction: choose V₁ in \[n\] ways and pass to V/V₁ (our own). The reason why q = 1 gives Sₙ is the Bruhat decomposition (our own). It sorts the complete flags into cells, one for each permutation w, with q<sup>ℓ(w)</sup> elements in the cell of w, where ℓ(w) counts the inversions of w. At q = 1 each cell counts once. The work is this decomposition, which holds for every split reductive group with its Weyl group (our own).
+
+**Wikipedia:** [Field with one element](https://en.wikipedia.org/wiki/Field_with_one_element). It says: “There are n! permutations of a set with n elements, and \[n\]!<sub>q</sub> maximal flags in F<sub>q</sub>ⁿ”
+
+**Sources:**
+
+- [O. Lorscheid, 𝔽₁ for everyone, Jahresber. Dtsch. Math.-Ver. 120 (2018), 83–116](https://doi.org/10.1365/s13291-018-0177-x)
+
+### The q-Pochhammer symbol counts partitions with bounded parts, so the Durfee square gives a series for all partitions
+
+**Remember:** The symbol (a;q) with index n is the product of the n factors 1 − a, 1 − aq, …, 1 − aqⁿ⁻¹.
+
+*True by definition.* MSC 05A30 (q-calculus and related topics), 11P84, 05A17. arXiv math.CO, math.NT. Level 2: later undergraduate.
+
+**Definition.** For an integer n ≥ 0, the q-Pochhammer symbol is (a;q)<sub>n</sub> = (1 − a)(1 − aq)⋯(1 − aqⁿ⁻¹), with (a;q)<sub>0</sub> = 1. The symbol (a;q)<sub>∞</sub> is the product of 1 − aqᵏ over all k ≥ 0, for \|q\| &lt; 1 or as a formal power series. The case a = q is (q;q)<sub>n</sub> = (1 − q)(1 − q²)⋯(1 − qⁿ). Expand each factor 1/(1 − qʲ) as a geometric series. Then the coefficient of qᵐ in 1/(q;q)<sub>n</sub> is the number of partitions of m into parts of size at most n.
+
+**Problem.** The sum of q<sup>n²</sup>/((q;q)<sub>n</sub>)² over all n ≥ 0 equals 1/(q;q)<sub>∞</sub>, the series ∑ p(m)qᵐ in which p(m) is the number of all partitions of m. For example the coefficient of q⁴ on the left is 4 from n = 1 and 1 from n = 2, and p(4) = 5.
+
+**How the definition helps.** By the definition, 1/(q;q)<sub>n</sub> counts the partitions with parts of size at most n. It also counts the partitions with at most n parts, because flipping the diagram of dots of a partition exchanges the two conditions. Each partition has a largest square of n × n dots in the corner of its diagram, the Durfee square. The dots to the right of the square form a partition with at most n parts, and the dots below it form a partition with parts of size at most n. So the partitions with a Durfee square of side n have the series q<sup>n²</sup>/((q;q)<sub>n</sub>)², and the sum over n counts each partition once. The work moves into this cutting of the diagram.
+
+**Wikipedia:** [Durfee square](https://en.wikipedia.org/wiki/Durfee_square), [Q-Pochhammer symbol](https://en.wikipedia.org/wiki/Q-Pochhammer_symbol). It says: “where x<sup>k²</sup> is the size of the Durfee square, and (1−x<sup>i</sup>)² represents the two sections to the right and below a Durfee square of size k (being two partitions into parts of size at most k, equivalently partitions with at most k parts).”
+
+**Sources:**
+
+- [G. E. Andrews, The Theory of Partitions, Cambridge University Press, 1984](https://doi.org/10.1017/CBO9780511608650)
 
 ### A fixed point turns one design level into the next lower one
 
@@ -3309,6 +3363,25 @@ $$x + y = z$”
 **Sources:**
 
 - [G.-C. Rota, On the foundations of combinatorial theory I. Theory of Möbius functions, Z. Wahrscheinlichkeitstheorie verw. Gebiete 2 (1964) 340–368](https://doi.org/10.1007/BF00531932)
+
+### Ribbon graphs with edge lengths cut the moduli space of curves into cells
+
+**Remember:** A ribbon graph is a graph with a cyclic order of the half-edges at each vertex, and its faces are the boundary circles of the thickened graph.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 32G15, 57M15. arXiv math.GT, math.CO. Level 3: graduate.
+
+**Definition.** A ribbon graph is a finite connected graph, with loops and multiple edges allowed, and a cyclic order of the half-edges at each vertex. Thickening vertices to discs and edges to untwisted bands, in the cyclic order, gives an oriented surface whose boundary circles are the faces. In terms of half-edges, a face is a cycle of the rule: cross the edge to its other half-edge, then move to the next half-edge in the cyclic order. Gluing a disc to each face gives a closed surface of genus g with V − E + F = 2 − 2g.
+
+**Problem.** Let g ≥ 0 and n ≥ 1 with 2g − 2 + n &gt; 0. Take the ribbon graphs of genus g with n numbered faces and at least three half-edges at every vertex. Each gives a cell of positive edge lengths, divided by the automorphisms of the graph, and cells are glued where edges with no cycle shrink to length 0. This space is homeomorphic to M<sub>g,n</sub> × (0, ∞)ⁿ, where M<sub>g,n</sub> is the moduli space of Riemann surfaces of genus g with n marked points (Harer, Mumford, Thurston, Penner).
+
+**How the definition helps.** The genus is a count of cycles. Join two vertices by three edges. With the same cyclic order at both vertices the rule has one cycle of length 6, so 2 − 3 + 1 = 2 − 2g gives g = 1. With opposite orders it has three cycles, and g = 0 (our own check). A graph with three half-edges at every vertex has 6g − 6 + 3n edges, the real dimension of M<sub>g,n</sub> plus n (our own count). The work is the map from surfaces to graphs, by Strebel's quadratic differentials or by hyperbolic geometry (our own summary).
+
+**Wikipedia:** [Ribbon graph](https://en.wikipedia.org/wiki/Ribbon_graph). It says: “In the other direction, from a ribbon graph one may find the faces of its corresponding embedding as the components of the boundary of the topological surface formed by the ribbon graph.”
+
+**Sources:**
+
+- [M. Kontsevich, Intersection theory on the moduli space of curves and the matrix Airy function, Communications in Mathematical Physics 147 (1992), 1–23](https://doi.org/10.1007/BF02099526)
+- [J. L. Harer, The virtual cohomological dimension of the mapping class group of an orientable surface, Inventiones Mathematicae 84 (1986), 157–176](https://doi.org/10.1007/BF01388737)
 
 ### Rooted maps have no automorphisms, so they are easy to count
 

@@ -1772,6 +1772,25 @@ a parallelogram.”
 
 - [B. Grünbaum, Are your polyhedra the same as my polyhedra?, in Discrete and Computational Geometry, Algorithms and Combinatorics 25, Springer (2003) 461–488](https://doi.org/10.1007/978-3-642-55566-4_21)
 
+### The canonical form of a convex polytope is the volume of its dual, so it has no zeros inside
+
+**Remember:** The canonical form has a simple pole along each boundary piece, and its residue there is the canonical form of that piece; a point has form ±1.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 52B11 (n-dimensional polytopes), 14M15, 14P10. arXiv hep-th, math.CO. Level 4: research.
+
+**Definition.** A positive geometry is a closed region in the real points of a complex projective variety of dimension m that has exactly one canonical form Ω. This is a rational m-form with only simple poles, along the boundary pieces, whose residue on each piece is the canonical form of that piece, again a positive geometry. A point has Ω = ±1, and \[a, b\] has Ω = dx/(x − a) − dx/(x − b). The amplituhedron is the image of the k-planes in ℝⁿ with all k × k minors ≥ 0 under an n × (k + m) matrix with positive maximal minors. For k = 1 it is the convex hull of the n rows in ℙᵐ, which has the faces of a cyclic polytope.
+
+**Problem.** Let P be a convex polytope of dimension m in ℝᵐ ⊂ ℙᵐ. Then P is a positive geometry. At an interior point x its canonical form is Ω = ±m!·vol(Q) dx₁ ∧ … ∧ dx<sub>m</sub>, where Q = {ξ : ξ·(p − x) ≤ 1 for all p in P} is the dual polytope seen from x (Arkani-Hamed, Bai and Lam). So Ω has no zeros inside P.
+
+**How the definition helps.** The definition makes the form unique: by induction on m two forms have the same residues, so their difference has no poles, and ℙᵐ has no nonzero m-form without poles (our own). For the interval, Q = \[−1/(x − a), 1/(b − x)\] has length (b − a)/((x − a)(b − x)), the coefficient of Ω. For the triangle with vertices (1, 0), (0, 1), (−1, −1) and x = 0, Ω = 9 dx ∧ dy, and Q has vertices (1, 1), (1, −2), (−2, 1) and area 9/2 (our own check). The work is to show that the dual volume has the right poles and residues.
+
+**Paper or page:** [Positive Geometries and Canonical Forms](https://arxiv.org/abs/1703.04541). It says: “The connection between the geometry and physics is provided by a unique differential form canonically determined by the property of having logarithmic singularities (only) on all the boundaries of the space, with residues on each boundary given by the canonical form on that boundary.”
+
+**Sources:**
+
+- [N. Arkani-Hamed, Y. Bai and T. Lam, Positive geometries and canonical forms, Journal of High Energy Physics 2017 (2017), no. 11, 039](https://doi.org/10.1007/JHEP11(2017)039)
+- [N. Arkani-Hamed and J. Trnka, The Amplituhedron, Journal of High Energy Physics 2014 (2014), no. 10, 030](https://doi.org/10.1007/JHEP10(2014)030)
+
 ### Cobar signs cancel repeated Dehn maps
 
 **Remember:** Splitting twice gives the same face flag with opposite signs.

@@ -1633,6 +1633,25 @@
 
 - [J. P. May et al., Equivariant Homotopy and Cohomology Theory, CBMS Regional Conference Series in Mathematics 91, AMS (1996)](https://doi.org/10.1090/cbms/091)
 
+### Localisation applied to the constant 1 shows that a circle action cannot have exactly one fixed point
+
+**Remember:** The integral of an equivariantly closed form is a sum over the fixed points, each term divided by the product of the weights there.
+
+*True by definition. Confidence: medium.* MSC 55N91 (Equivariant homology and cohomology in algebraic topology), 57S15, 53D20. arXiv math.DG, math.SG. Level 3: graduate.
+
+**Definition.** Let the circle ℝ/2πℤ act smoothly on a compact oriented manifold M of dimension 2n, with vector field X. An equivariant form is a polynomial α in a variable u whose coefficients are invariant differential forms. It is equivariantly closed if dα = u·ι<sub>X</sub> α, where ι<sub>X</sub> is contraction with X. If the fixed points are isolated, the localisation formula of Atiyah–Bott and Berline–Vergne says ∫<sub>M</sub> α = (2π)ⁿ ∑ α₀(p)/(uⁿw₁(p)⋯wₙ(p)) over the fixed points p. Here ∫<sub>M</sub> takes the part of degree 2n, α₀ is the part of degree 0, and the weights wᵢ(p) are the integer speeds at which the circle turns n planes spanning the tangent space at p, oriented to match M.
+
+**Problem.** If the circle acts smoothly on a compact oriented manifold of dimension 2n ≥ 2 with isolated fixed points, then ∑ 1/(w₁(p)⋯wₙ(p)) = 0 over the fixed points p. So there cannot be exactly one fixed point. For the rotation of the 2-sphere the sum is 1/1 + 1/(−1).
+
+**How the definition helps.** The constant α = 1 is equivariantly closed. Its integral is 0, since it has no part of degree 2n, and α₀ = 1 at each fixed point, so the formula gives the identity (our own). Orientation is needed: the rotation of the 2-sphere passes to the real projective plane with one fixed point (our own). The definition lets Stokes' theorem prove the formula: off the fixed points, once division by u is allowed, α is d − u·ι<sub>X</sub> applied to another form. So only small spheres around the fixed points remain, and their limit gives the weights.
+
+**Wikipedia:** [Localization formula for equivariant cohomology](https://en.wikipedia.org/wiki/Localization_formula_for_equivariant_cohomology). It says: “In differential geometry, the localization formula states that for an equivariantly closed equivariant differential form α on an orbifold M with a torus action and for a sufficient small ξ in the Lie algebra of the torus T, we have (1/d<sub>M</sub>)∫<sub>M</sub> α(ξ) = ∑<sub>F</sub> (1/d<sub>F</sub>)∫<sub>F</sub> α(ξ)/e<sub>T</sub>(F)(ξ) where the sum runs over all connected components F of the set Mᵀ of fixed points”
+
+**Sources:**
+
+- [M. F. Atiyah and R. Bott, The moment map and equivariant cohomology, Topology 23 (1984), 1–28](https://doi.org/10.1016/0040-9383(84)90021-1)
+- [N. Berline and M. Vergne, Zéros d'un champ de vecteurs et classes caractéristiques équivariantes, Duke Mathematical Journal 50 (1983), 539–549](https://doi.org/10.1215/S0012-7094-83-05024-X)
+
 ### Localizing the equivariant Euler class makes the Euler characteristic count fixed points
 
 **Remember:** Each isolated fixed point contributes its Euler class divided by itself, which is one.
@@ -1973,6 +1992,25 @@
 - [Stefan Schwede and Brooke Shipley, Stable model categories are categories of modules, Topology 42 (2003) 103–153](https://doi.org/10.1016/S0040-9383(02)00006-X)
 - [Brooke Shipley, HZ-algebra spectra are differential graded algebras, American Journal of Mathematics 129 (2007) 351–379](https://doi.org/10.1353/ajm.2007.0014)
 
+### Evaluating a Γ-space on spheres gives a spectrum, and every connective spectrum arises in this way
+
+**Remember:** A Γ-space is a functor on finite pointed sets; extend it to spheres to get a spectrum.
+
+*True by definition. Confidence: medium.* MSC 55P47 (Infinite loop spaces), 55P42, 19D23. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** Let ⟨n⟩ be the pointed set {∗, 1, …, n}. A Γ-space is a functor X from finite pointed sets to pointed spaces with X(⟨0⟩) a point. It is very special if the maps ⟨n⟩ → ⟨1⟩ that keep one element give a weak homotopy equivalence X(⟨n⟩) → X(⟨1⟩)ⁿ, and the components of X(⟨1⟩) form a group. An abelian group A gives the Γ-space ⟨n⟩ ↦ Aⁿ, in which a map adds the entries sent to the same element. A Γ-space extends, degree by degree, to pointed simplicial sets, so it has a value X(Sⁿ) on each sphere. A spectrum is a sequence of pointed spaces with a map from the suspension of each one to the next.
+
+**Problem.** For every Γ-space X the spaces X(S⁰), X(S¹), … form a connective spectrum, one with no homotopy groups in negative degrees. Every connective spectrum arises from a very special Γ-space, and the homotopy category of Γ-spaces, with stable equivalences inverted, is equivalent to that of connective spectra (Segal; Bousfield and Friedlander).
+
+**How the definition helps.** Functoriality gives the maps from the suspension of X(Sⁿ) to X(Sⁿ⁺¹), so the spectrum comes for free. Check: for an abelian group A, the value on Sⁿ is the free simplicial A-module on Sⁿ with the base point set to 0. By the Dold–Kan correspondence its only homotopy group is A in degree n, so it is K(A, n) (our own check). The work is the proof of Bousfield and Friedlander that no information is lost.
+
+**Paper or page:** [Units of equivariant ring spectra](https://arxiv.org/abs/0912.4346). It says: “It is well known that very special Γ-spaces and grouplike E<sub>∞</sub> spaces both model connective spectra.”
+
+**Sources:**
+
+- [G. Segal, Categories and cohomology theories, Topology 13 (1974) 293–312](https://doi.org/10.1016/0040-9383(74)90022-6)
+- [A. K. Bousfield and E. M. Friedlander, Homotopy theory of Γ-spaces, spectra, and bisimplicial sets, in Geometric Applications of Homotopy Theory II, Lecture Notes in Mathematics 658, Springer, 1978, 80–130](https://doi.org/10.1007/BFb0068711)
+
 ### Segal's condition makes Γ-spaces model infinite loop spaces
 
 **Remember:** X of n points is n copies of X of one point.
@@ -2118,6 +2156,24 @@
 **Sources:**
 
 - [A. K. Bousfield, The localization of spectra with respect to homology, Topology 18 (1979) 257–281](https://doi.org/10.1016/0040-9383(79)90018-1)
+
+### Iterated integrals detect the commutator of two loops, which ordinary line integrals cannot
+
+**Remember:** Pull the forms back to \[0, 1\] and integrate their product over the ordered times t₁ ≤ t₂ ≤ … ≤ tₙ.
+
+*True by definition. Confidence: medium.* MSC 55P62 (Rational homotopy theory), 58A10, 14F35. arXiv math.AT, math.DG. Level 3: graduate.
+
+**Definition.** Let ω₁, …, ωₙ be smooth 1-forms on a manifold, and let γ be a piecewise smooth path with parameter t in \[0, 1\]. Write the pullback of ω<sub>i</sub> to \[0, 1\] as f<sub>i</sub>(t) dt. Chen's iterated integral ∫<sub>γ</sub> ω₁…ωₙ is the integral of f₁(t₁)f₂(t₂)…fₙ(tₙ) over the region 0 ≤ t₁ ≤ t₂ ≤ … ≤ tₙ ≤ 1. For n = 1 it is the usual line integral.
+
+**Problem.** Let ω₁, ω₂ be closed 1-forms and let α, β be loops at one base point. The iterated integral of ω₁ω₂ over the commutator loop αβα⁻¹β⁻¹, run with α first, is ∫<sub>α</sub> ω₁ · ∫<sub>β</sub> ω₂ − ∫<sub>β</sub> ω₁ · ∫<sub>α</sub> ω₂. On the plane minus 0 and 1, take ω₁ = dz/z, ω₂ = dz/(z − 1), α once counterclockwise around 0 only and β once counterclockwise around 1 only. The value is (2πi)² = −4π², so the commutator loop cannot be shrunk to a point, although every line integral of a closed 1-form over it is 0.
+
+**How the definition helps.** For γ followed by δ, the ordered times both lie on γ, both lie on δ, or the first lies on γ and the second on δ. So ∫<sub>γδ</sub> ω₁ω₂ = ∫<sub>γ</sub> ω₁ω₂ + ∫<sub>γ</sub> ω₁ · ∫<sub>δ</sub> ω₂ + ∫<sub>δ</sub> ω₁ω₂. Reversing a path reverses the order of the forms, and ∫<sub>γ</sub> ω₁ω₂ + ∫<sub>γ</sub> ω₂ω₁ = ∫<sub>γ</sub> ω₁ · ∫<sub>γ</sub> ω₂. With these rules every term for αβα⁻¹β⁻¹ cancels except the two products (our own calculation). The work is the invariance under homotopy. By Stokes' theorem it holds when both forms are closed and ω₁ ∧ ω₂ = 0, as for any two multiples of dz (our own check).
+
+**Paper or page:** [Iterated integrals on the Legendre family of elliptic curves](https://arxiv.org/abs/2507.13790). It says: “K.T. Chen showed that iterated integrals give comparison isomorphisms between the cohomologies of bar complexes and fundamental group rings.”
+
+**Sources:**
+
+- [K.-T. Chen, Iterated path integrals, Bull. Amer. Math. Soc. 83 (1977), 831–879](https://doi.org/10.1090/S0002-9904-1977-14320-6)
 
 ### Minimal Sullivan models are unique and show the rational homotopy groups
 
@@ -2636,6 +2692,24 @@
 - [J. Adem, The iteration of the Steenrod squares in algebraic topology, Proceedings of the National Academy of Sciences 38 (1952) 720–726](https://doi.org/10.1073/pnas.38.8.720)
 - [J. F. Adams, On the non-existence of elements of Hopf invariant one, Annals of Mathematics 72 (1960) 20–104](https://doi.org/10.2307/1970147)
 
+### The triple Massey product shows that the Borromean rings are linked although every linking number is 0
+
+**Remember:** When ab = 0 and bc = 0, choose s with ds = αβ and t with dt = βγ; the Massey product is the class of sγ ± αt.
+
+*Makes the theorem clean to state or prove.* MSC 55S30 (Massey products), 57K10. arXiv math.AT, math.GT. Level 3: graduate.
+
+**Definition.** Let a, b, c be cohomology classes of a space with ab = 0 and bc = 0, and let p be the degree of a. Choose cocycles α, β, γ for them and cochains s and t with ds = αβ and dt = βγ. Then sγ − (−1)ᵖαt is a cocycle, and the triple Massey product ⟨a, b, c⟩ is its class. Other choices change the class by an element ax + yc, so ⟨a, b, c⟩ is defined up to such elements.
+
+**Problem.** Let a₁, a₂, a₃ be the classes of degree 1 of the complement of the Borromean rings in 3-space, where aᵢ sends a loop to its linking number with ring i. Every product aᵢaⱼ is 0, because each two rings have linking number 0. But ⟨a₁, a₂, a₃⟩ is defined with no ambiguity and is not 0, while for three unlinked circles it is 0. So the Borromean rings cannot be pulled apart.
+
+**How the definition helps.** The cohomology rings of the two complements are isomorphic: the groups agree by Alexander duality, and all products of classes of positive degree are 0 (our own). So cup products cannot tell the links apart. The Massey product does not change under homotopy equivalence, and the complement of three unlinked circles is homotopy equivalent to a wedge of circles and 2-spheres, where every Massey product is 0 (our own). The ambiguity a₁x + ya₃ is 0 because all products of degree 1 classes vanish. The work is the computation of ⟨a₁, a₂, a₃⟩, which uses surfaces bounded by the rings (our own summary).
+
+**Wikipedia:** [Massey product](https://en.wikipedia.org/wiki/Massey_product). It says: “If u, v, and w are 1-cochains dual to the 3 rings, then the cup product of any pair is a multiple of the corresponding linking number and so zero, while the Massey product of all three elements is non-zero, showing that the Borromean rings are linked.”
+
+**Sources:**
+
+- [W. S. Massey, Higher order linking numbers, Journal of Knot Theory and Its Ramifications 7 (1998), 393–414](https://doi.org/10.1142/S0218216598000206)
+
 ### Truncation keeps lower cutoff
 
 **Remember:** Once only lower groups matter, an earlier higher cutoff makes no difference.
@@ -3102,6 +3176,25 @@
 **Sources:**
 
 - [P. S. Hirschhorn, Model Categories and Their Localizations, Mathematical Surveys and Monographs 99, American Mathematical Society, 2003](https://doi.org/10.1090/surv/099)
+
+### Quillen's Theorem A is the cofinality theorem for the homotopy colimit of a diagram of points
+
+**Remember:** Take a copy of X(c₀) for each string of arrows c₀ → ⋯ → cₙ and realize; when every X(c) is a point this is the nerve.
+
+*True by definition. Confidence: medium.* MSC 55U35 (Abstract and axiomatic homotopy theory in algebraic topology), 18N40, 19D06. arXiv math.AT, math.CT. Level 3: graduate.
+
+**Definition.** Let X be a diagram of spaces on a small category C. Its simplicial replacement has as n-simplices the disjoint union of one copy of X(c₀) for each string c₀ → c₁ → ⋯ → cₙ of arrows of C. The homotopy colimit of X is the geometric realization of the simplicial replacement (Bousfield and Kan). If every X(c) is a point, the simplicial replacement is the nerve of C and the homotopy colimit is the classifying space BC. A functor F: C → D is homotopy final if for each object d of D the comma category d ↓ F, of pairs of an object c and an arrow d → F(c), has a contractible classifying space.
+
+**Problem.** If F: C → D is homotopy final, then for every diagram X of spaces on D the map from the homotopy colimit of X∘F to the homotopy colimit of X is a weak homotopy equivalence. For the diagram of points this is Quillen's Theorem A: then F induces a homotopy equivalence BC → BD.
+
+**How the definition helps.** With this definition BC is the homotopy colimit of the diagram of points, so Theorem A is the cofinality theorem for one diagram. Check: if D has a terminal object t, the inclusion of t is homotopy final, since d ↓ F is the single arrow d → t. So the homotopy colimit of X is X(t) up to weak equivalence (our own check). For homotopy limits one needs F ↓ d instead. The work is the cofinality theorem.
+
+**Wikipedia:** [Quillen's theorems A and B](https://en.wikipedia.org/wiki/Quillen%27s_theorems_A_and_B), [Homotopy colimit and limit](https://en.wikipedia.org/wiki/Homotopy_colimit_and_limit). It says: “If f: C → D is a functor such that the classifying space B(d ↓ f) of the comma category d ↓ f is contractible for any object d in D, then f induces a homotopy equivalence BC → BD.”
+
+**Sources:**
+
+- [D. Quillen, Higher algebraic K-theory: I, in Higher K-Theories, Lecture Notes in Mathematics 341, Springer, 1973, 85–147](https://doi.org/10.1007/BFb0067053)
+- [A. K. Bousfield and D. M. Kan, Homotopy Limits, Completions and Localizations, Lecture Notes in Mathematics 304, Springer, 1972](https://doi.org/10.1007/978-3-540-38117-4)
 
 ### Smash products are associative in a convenient category of spaces
 
@@ -4236,6 +4329,24 @@
 - [Paul G. Goerss and Michael J. Hopkins, Moduli spaces of commutative ring spectra, in Structured Ring Spectra, London Mathematical Society Lecture Note Series 315, Cambridge University Press (2004) 151–200](https://doi.org/10.1017/CBO9780511529955.009)
 - [Jacob Lurie, Elliptic Cohomology II: Orientations (2018 preprint)](https://www.math.ias.edu/~lurie/papers/Elliptic-II.pdf)
 
+### Nullstellensatzian rings are the algebraically closed fields, and the same test finds the Lubin–Tate theories
+
+**Remember:** A is Nullstellensatzian if every nonzero finitely presented algebra over A maps back to A over A.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 55N22, 13B25. arXiv math.AT, math.AC. Level 4: research.
+
+**Definition.** An object of a category is compact if maps out of it commute with filtered colimits. For commutative algebras over a ring A, the compact objects are the finitely presented algebras A\[x₁, …, xₙ\]/(f₁, …, fₘ). An object A that is not terminal is Nullstellensatzian if every compact object B under A that is not terminal has a map B → A under A (Burklund, Schlank and Yuan). For commutative rings the terminal object is the zero ring.
+
+**Problem.** A nonzero commutative ring is Nullstellensatzian exactly when it is an algebraically closed field. Chromatic Nullstellensatz (Burklund, Schlank and Yuan): fix a prime p and a height n ≥ 1. A commutative ring spectrum (E∞-ring) that is local for the telescope T(n) is Nullstellensatzian among such ring spectra exactly when it is the Lubin–Tate theory E(L) of an algebraically closed field L of characteristic p, built from the universal deformation of a formal group of height n over L.
+
+**How the definition helps.** For rings the proof is short (our own). An algebraically closed field passes by Hilbert's Nullstellensatz. Conversely, if A passes and a ≠ 0, a map A/(a) → A under A would send a to 0 and to a, so A/(a) = 0 and a is a unit. For monic f of degree at least 1, A\[x\]/(f) is nonzero, so it maps to A and f has a root. The definition needs no polynomials, so it makes sense for ring spectra. The work is the proof that E(L) passes and nothing else does.
+
+**Paper or page:** [The Chromatic Nullstellensatz](https://arxiv.org/abs/2207.09929). It says: “We show that Lubin–Tate theories attached to algebraically closed fields are characterized among T(n)-local 𝔼<sub>∞</sub>-rings as those that satisfy an analogue of Hilbert's Nullstellensatz.”
+
+**Sources:**
+
+- [R. Burklund, T. M. Schlank and A. Yuan, The Chromatic Nullstellensatz, arXiv:2207.09929 (2022)](https://arxiv.org/abs/2207.09929)
+
 ### Picard spectra let Galois descent compute Picard groups of ring spectra
 
 **Remember:** Make Pic a spectrum, then descend it like any limit.
@@ -4345,6 +4456,24 @@
 
 - [Maria Basterra, André–Quillen cohomology of commutative S-algebras, Journal of Pure and Applied Algebra 144 (1999) 111–143](https://doi.org/10.1016/S0022-4049(98)00051-6)
 - [Jacob Lurie, Higher Algebra (2017 preprint)](https://www.math.ias.edu/~lurie/papers/HA.pdf)
+
+### The even filtration is the Postnikov filtration for even rings and the Adams–Novikov filtration for the sphere
+
+**Remember:** The nth step is the limit, over all maps from A to even rings B, of the part of B in degrees 2n and above.
+
+*True by definition. Confidence: medium.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 19D55, 55T15. arXiv math.AT, math.KT. Level 4: research.
+
+**Definition.** A commutative ring spectrum A, or E∞-ring, has a homotopy group πₖ(A) for each integer k. It is even if πₖ(A) = 0 for all odd k. Complex bordism MU is even, and so is every commutative ring. The sphere spectrum 𝕊 is not, since π₁(𝕊) = ℤ/2. For a spectrum B let P(n, B) be its Postnikov cover that keeps the homotopy groups in degrees 2n and above. The even filtration of A has as its nth step filⁿ(A) the limit of P(n, B) over all maps of commutative ring spectra A → B with B even (Hahn, Raksit and Wilson).
+
+**Problem.** If A is even, filⁿ(A) = P(n, A). For the sphere, filⁿ(𝕊) is the limit of P(n, −) over the cosimplicial diagram MU, MU ⊗ MU, …, and its spectral sequence is the Adams–Novikov spectral sequence, reindexed. For a p-quasisyntomic commutative ring R, the p-complete even filtration on THH(R) is the motivic filtration of Bhatt, Morrow and Scholze (Hahn, Raksit and Wilson).
+
+**How the definition helps.** If A is even, the identity of A is an initial object of the diagram, so the limit is P(n, A) with no proof. The other cases reduce to this by descent along evenly faithfully flat maps A → B: the filtration of A is the limit of the filtrations of the tensor powers of B over A. The map 𝕊 → MU is such a map, and all tensor powers of MU are even. The work is this descent theorem.
+
+**Paper or page:** [A motivic filtration on the topological cyclic homology of commutative ring spectra](https://arxiv.org/abs/2206.11208). It says: “We give an alternate construction of these filtrations that applies also when R is a well-behaved commutative ring spectrum; for example, we can take R to be 𝕊, MU, ku, ko, or tmf.”
+
+**Sources:**
+
+- [J. Hahn, A. Raksit and D. Wilson, A motivic filtration on the topological cyclic homology of commutative ring spectra, arXiv:2206.11208 (2022)](https://arxiv.org/abs/2206.11208)
 
 ### Thom spectra as colimits make n-fold loop maps give Eₙ ring spectra
 
@@ -5117,6 +5246,25 @@
 - [Gaiane Panina, Maksim Turevskii, Minimal triangulations of circle bundles, Funct. Anal. Appl. 59 (2025) 430–439, arXiv:2311.04214](https://arxiv.org/abs/2311.04214)
 - [N. Mnëv, Minimal triangulations of circle bundles, circular permutations, and the binary Chern cocycle, J. Math. Sci. 247 (2020) 696–710](https://doi.org/10.1007/s10958-020-04832-y)
 
+### The Dixmier–Douady class of a bundle of projective spaces ℙ(ℂⁿ) is killed by n
+
+**Remember:** Lift the gluing maps from PU(n) to U(n); the circle-valued amount by which the lifts fail to compose on triple overlaps is the class.
+
+*True by definition. Confidence: medium.* MSC 55R10 (Fiber bundles in algebraic topology), 46M20, 16K50. arXiv math.AT, math.KT. Level 4: research.
+
+**Definition.** Let X be a paracompact Hausdorff space. A bundle with fibre the projective space ℙ(ℂⁿ) is glued by maps g<sub>ij</sub> from Uᵢ ∩ U<sub>j</sub> to PU(n) = U(n)/U(1), the unitary matrices up to a phase. On a fine enough cover each g<sub>ij</sub> lifts to a map ĝ<sub>ij</sub> into U(n), and ĝ<sub>ij</sub> ĝ<sub>jk</sub> = c<sub>ijk</sub> ĝ<sub>ik</sub> for circle-valued functions c<sub>ijk</sub>. The c<sub>ijk</sub> form a Čech 2-cocycle. Its class δ in H² of the sheaf of continuous circle-valued functions, which is H³(X, ℤ), is the Dixmier–Douady class.
+
+**Problem.** The class satisfies nδ = 0. It is 0 exactly when the bundle is the bundle ℙ(E) of lines in a complex vector bundle E. On a finite CW complex every class of finite order in H³(X, ℤ) is the class of such a bundle for some n (Serre). So on the 3-sphere, where H³ = ℤ, every such bundle is some ℙ(E).
+
+**How the definition helps.** The class is a cocycle, so one determinant gives nδ = 0. Put d<sub>ij</sub> = det ĝ<sub>ij</sub>. Determinants turn the gluing rule into (c<sub>ijk</sub>)ⁿ = d<sub>ij</sub> d<sub>jk</sub> / d<sub>ik</sub>, a coboundary (our own). If c<sub>ijk</sub> = λ<sub>ij</sub> λ<sub>jk</sub> / λ<sub>ik</sub> for circle-valued λ<sub>ij</sub>, the lifts ĝ<sub>ij</sub>/λ<sub>ij</sub> compose exactly and glue a vector bundle E (our own). The work is in Serre's converse. For the projective space of an infinite-dimensional Hilbert space every class in H³(X, ℤ) occurs, by Kuiper's theorem.
+
+**Paper or page:** [Twisted K-theory](https://arxiv.org/abs/math/0407054). It says: “Twisted complex K-theory can be defined for a space X equipped with a bundle of complex projective spaces, or, equivalently, with a bundle of C\*-algebras. Up to equivalence, the twisting corresponds to an element of H³(X;ℤ).”
+
+**Sources:**
+
+- [J. Dixmier and A. Douady, Champs continus d'espaces hilbertiens et de C\*-algèbres, Bulletin de la Société mathématique de France 91 (1963), 227–284](https://doi.org/10.24033/bsmf.1596)
+- [M. Atiyah and G. Segal, Twisted K-theory, arXiv:math/0407054 (2004)](https://arxiv.org/abs/math/0407054)
+
 ### Covering spaces as families of sets make classification follow from 1-truncation
 
 **Remember:** A covering space is a set that varies with the point of X.
@@ -5189,6 +5337,27 @@
 
 - [I. Ryu, T. Yang, Connected components of the space of type-preserving representations, arXiv:2507.07391 (2025)](https://arxiv.org/abs/2507.07391)
 - [W. M. Goldman, Topological components of spaces of representations, Invent. Math. 93 (1988) 557-607](https://doi.org/10.1007/bf01410200)
+
+### The Fulton–MacPherson compactification makes configuration spaces an operad, and on a line it gives the associahedra
+
+**Remember:** Remember the direction between each two points and the ratio of distances among each three, and take the closure.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 55R80 (Discriminantal varieties and configuration spaces in algebraic topology), 18M75. arXiv math.AT, math.GT. Level 4: research.
+
+**Definition.** Let C(k) be the space of k ≥ 2 distinct labelled points of ℝⁿ up to translation and positive scaling. Send a configuration to the unit vector from p to q for each two of its points, and to \|p − q\| / \|p − r\| for each three. This lands in a product of spheres and copies of \[0, ∞\]. The Fulton–MacPherson compactification FM(k) is the closure of the image. A boundary point records which points have collided and, for each group of collided points, its shape under a microscope.
+
+**Problem.** FM(k) is a compact manifold with corners of dimension nk − n − 1, with interior C(k), so it is homotopy equivalent to C(k) (Sinha). Putting one configuration at a point of another makes the FM(k) an operad (Getzler and Jones), weakly equivalent to the little n-discs operad (Salvatore). For n = 1 each of the k! components is an associahedron: a point, an interval, a pentagon for k = 2, 3, 4.
+
+**How the definition helps.** C(k) itself is no operad: a configuration has no size, so it cannot be put at a point of another. The limit points supply this, since a collided group is a configuration put at a point (our own account). Check for n = 1, k = 3: for a &lt; b &lt; c the only invariant is t = (b − a)/(c − a), and t = 0, t = 1 are the bracketings (ab)c and a(bc) (our own check). The ratios matter: with directions alone one gets Kontsevich's version, which is not a manifold with corners (Sinha).
+
+**Wikipedia:** [Fulton–MacPherson compactification](https://en.wikipedia.org/wiki/Fulton%E2%80%93MacPherson_compactification). It says: “the Fulton–MacPherson compactification of the configuration space of n distinct labeled points in a compact complex manifold is a compact complex manifold that contains the configuration space as an open dense subset and is constructed in a canonical way.”
+
+**Paper or page:** [Manifold theoretic compactifications of configuration spaces](https://arxiv.org/abs/math/0306385). It says: “We stratify the canonical compactification, identifying the diffeomorphism types of the strata in terms of spaces of configurations in the tangent bundle, and give completely explicit local coordinates around the strata as needed to define a manifold with corners.”
+
+**Sources:**
+
+- [W. Fulton and R. MacPherson, A compactification of configuration spaces, Annals of Mathematics 139 (1994) 183–225](https://doi.org/10.2307/2946631)
+- [D. P. Sinha, Manifold-theoretic compactifications of configuration spaces, Selecta Mathematica 10 (2004) 391–428](https://doi.org/10.1007/s00029-004-0381-7)
 
 ### Internally defined equivariant principal bundles restrict to fixed loci
 

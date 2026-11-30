@@ -1538,6 +1538,45 @@
 
 - [V. Mikhailets, V. Molyboga, One-dimensional Schrödinger operators with singular periodic potentials, Methods Funct. Anal. Topology 14 (2008), no. 2, 184–200, arXiv:0805.1000](https://arxiv.org/abs/0805.1000)
 
+### The Stokes filtration sorts solutions by growth in each direction and classifies irregular singular points
+
+**Remember:** In each direction, order the solutions by their exponential growth along that ray; the Stokes phenomenon is that this order changes with the direction.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34M40 (Stokes phenomena and connection problems (linear and nonlinear) for ordinary differential equations in the complex domain), 34M35, 33C10. arXiv math.CA, math.AG. Level 4: research.
+
+**Definition.** Take a linear differential equation with a pole, here at z = ∞. Its formal solutions carry factors e<sup>φ</sup>, where each exponent φ is a polynomial in a root of z. For the Airy equation y″ = zy the exponents are ±(2/3)z<sup>3/2</sup>. For a direction θ and an exponent φ, let L(θ, φ) be the space of solutions y on a small sector around θ such that e<sup>−φ</sup>·y grows at most like a power of \|z\|. For fixed θ these spaces form the Stokes filtration. A Stokes filtered local system is a local system on the circle of directions with such a filtration at each θ that comes, near θ, from a splitting into pieces labelled by the exponents.
+
+**Problem.** Theorem of Deligne and Malgrange. A meromorphic connection near a point is a finite-dimensional vector space over the convergent Laurent series with a derivation that obeys the Leibniz rule. Sending it to the Stokes filtered local system of its solutions is an equivalence of categories.
+
+**How the definition helps.** A local system alone records only the monodromy, and the Airy equation has trivial monodromy at ∞, because its solutions are entire. So the theorem needs the filtration. With ω = e<sup>2πi/3</sup>, the decaying solutions on the three sectors of angle 2π/3 are the lines of Ai(z), Ai(ωz) and Ai(ω²z). Any two are independent, and Ai(z) + ωAi(ωz) + ω²Ai(ω²z) = 0 (our own check against the standard formulas). The work is the theorem of Hukuhara and Turrittin that on each small sector every formal solution is the asymptotic expansion of a true solution (our own summary).
+
+**Wikipedia:** [Stokes phenomenon](https://en.wikipedia.org/wiki/Stokes_phenomenon). It says: “In complex analysis the Stokes phenomenon, discovered by Sir George Gabriel Stokes, is where the asymptotic behavior of functions can differ in different regions of the complex plane.”
+
+**Paper or page:** [Introduction to Stokes structures](https://arxiv.org/abs/0912.2762). It says: “The purpose of these lectures is to introduce the notion of a Stokes-perverse sheaf as a receptacle for the Riemann-Hilbert correspondence for holonomic D-modules. They develop the original idea of P. Deligne in dimension one, and make it enter the frame of perverse sheaves.”
+
+**Sources:**
+
+- [C. Sabbah, Introduction to Stokes Structures, Lecture Notes in Mathematics 2060, Springer, 2013](https://doi.org/10.1007/978-3-642-31695-1)
+
+### The two lateral Borel sums of Euler's series differ by exactly 2πi·exp(1/x)
+
+**Remember:** A series is resurgent when its Borel transform continues past isolated singular points; each such point ω adds a term with exp(−ω/x).
+
+*True by definition. Confidence: medium.* MSC 34M40 (Stokes phenomena and connection problems (linear and nonlinear) for ordinary differential equations in the complex domain), 34M30, 40G10. arXiv math.CA, math-ph. Level 4: research.
+
+**Definition.** The Borel transform of a formal series ∑ aₙxⁿ⁺¹ is B(t) = ∑ aₙtⁿ/n!. The series is resurgent if B converges near 0 and continues analytically along every path that avoids a closed discrete set of singular points. Its Borel sum in the direction θ integrates exp(−t/x)B(t) along the ray of angle θ; it jumps when the ray crosses a singular point ω. The alien derivative at ω measures the singularity of B there; at a simple pole that is first on its ray it is 2πi times the residue (Écalle's normalisation). A trans-series is a formal sum of power series in x times terms exp(−ω/x).
+
+**Problem.** Euler's series ∑ (−1)ⁿ n! xⁿ⁺¹ is resurgent: its Borel transform is 1/(1 + t), with one simple pole, at t = −1. Let x &lt; 0. The Borel sums along the rays just above and just below the negative real axis both solve x²y′ + y = x. The first minus the second is exactly 2πi·exp(1/x), which tends to 0 faster than every power of x as x → 0.
+
+**How the definition helps.** The pole lies between the two rays, so the difference is a counterclockwise integral around it, and the residue theorem gives 2πi·exp(1/x) (our own calculation). This is the alien derivative 2πi at ω = −1 times exp(−ω/x). The general solution is the trans-series ∑ (−1)ⁿ n! xⁿ⁺¹ + C·exp(1/x), and crossing the pole only changes C: this is the Stokes phenomenon (our own). The work is Écalle's theory: if the singular set is closed under addition, products of resurgent series are resurgent, and alien derivatives obey the product rule.
+
+**Paper or page:** [Introduction to 1-summability and resurgence](https://arxiv.org/abs/1405.0356). It says: “A power series is said to be resurgent when its Borel transform is convergent and has good analytic continuation properties: there may be singularities but they must be isolated. The analysis of these singularities, through the so-called alien calculus, allows one to compare the various Borel-Laplace sums attached to the same resurgent 1-summable series.”
+
+**Sources:**
+
+- [D. Sauzin, Introduction to 1-summability and resurgence, arXiv:1405.0356 (2014)](https://arxiv.org/abs/1405.0356)
+- [C. Mitschi and D. Sauzin, Divergent Series, Summability and Resurgence I: Monodromy and Resurgence, Lecture Notes in Mathematics 2153, Springer, 2016](https://doi.org/10.1007/978-3-319-28736-2)
+
 ### Time gaps weight delta integrals
 
 **Remember:** Each point’s value fills the gap that follows it.

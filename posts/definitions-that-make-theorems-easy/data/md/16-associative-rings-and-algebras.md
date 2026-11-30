@@ -260,6 +260,27 @@
 
 **Sources:** none listed.
 
+### When addition is the maximum, every power map x ↦ xⁿ is an endomorphism
+
+**Remember:** Add by taking the maximum and multiply by adding; then x + x = x, which is the rule 1 + 1 = 1.
+
+*True by definition. Confidence: medium.* MSC 16Y60 (Semirings), 15A80, 12K10. arXiv math.RA, math.AG. Level 2: later undergraduate.
+
+**Definition.** A semiring has an addition and a multiplication that satisfy the axioms of a ring with 1, except that elements need not have negatives, and 0·x = 0. It has characteristic one, or is idempotent, if 1 + 1 = 1; then x + x = x for every x. A semifield is a commutative semiring in which every nonzero element has an inverse for multiplication. The tropical semifield is ℝ ∪ {−∞} with the sum max(x, y) and the product x + y. Its zero is −∞ and its one is the number 0.
+
+**Problem.** In the tropical semifield, and in every semifield of characteristic one, (x + y)ⁿ = xⁿ + yⁿ for all x and y and every integer n ≥ 1. So every map x ↦ xⁿ is an endomorphism of the semifield. In the tropical semifield it is the map that multiplies a real number by n.
+
+**How the definition helps.** In the tropical semifield the identity says n·max(x, y) = max(nx, ny). In general, x + x = x removes the binomial coefficients, so (x + y)ᵐ is the sum of all xⁱyʲ with i + j = m (our own). For m = 2n − 1 each term has i ≥ n or j ≥ n, so (x + y)<sup>2n−1</sup> = (xⁿ + yⁿ)(x + y)<sup>n−1</sup>. Cancel (x + y)<sup>n−1</sup>, which is invertible unless x = y = 0 (our own). Without inverses this fails: for polynomials with coefficients in {0, 1} and 1 + 1 = 1, (x + y)² has the extra term xy. In characteristic p the identity needs n to be a power of p (our own).
+
+**Wikipedia:** [Tropical semiring](https://en.wikipedia.org/wiki/Tropical_semiring). It says: “In idempotent analysis, the tropical semiring is a semiring of extended real numbers with the operations of minimum (or maximum) and addition replacing the usual ("classical") operations of addition and multiplication, respectively.”
+
+**Paper or page:** [Characteristic one, entropy and the absolute point](https://arxiv.org/abs/0911.3537). It says: “We show that the mathematical meaning of working in characteristic one is directly connected to the fields of idempotent analysis and tropical algebraic geometry and we relate this idea to the notion of the absolute point.”
+
+**Sources:**
+
+- [A. Connes and C. Consani, Characteristic one, entropy and the absolute point, 2009, arXiv:0911.3537](https://arxiv.org/abs/0911.3537)
+- [J.-É. Pin, Tropical semirings, in Idempotency, Cambridge University Press, 1998, 50–69](https://doi.org/10.1017/CBO9780511662508.004)
+
 ### Bimodules as modules over the enveloping algebra form an abelian category
 
 **Remember:** Reverse right multiplication and it becomes a left action.
@@ -2721,6 +2742,25 @@
 
 - [Vladimir Drinfeld, Quantum groups, Proc. ICM 1986, Vol. 1 (1987) 798–820; expanded version J. Soviet Math. 41 (1988) 898–915](https://doi.org/10.1007/BF01247086)
 - [Shahn Majid, Quasitriangular Hopf algebras and Yang–Baxter equations, Int. J. Mod. Phys. A 5 (1990) 1–91](https://doi.org/10.1142/S0217751X90000027)
+
+### Homomorphisms to the Krasner hyperfield are the prime ideals, and homomorphisms to the sign hyperfield are the orderings
+
+**Remember:** A hyperfield is a field in which the sum of two elements is a nonempty set of elements; in the Krasner hyperfield {0, 1} the sum of 1 and 1 is {0, 1}.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16Y20 (Hyperrings), 12K99, 14A15. arXiv math.AG, math.AC. Level 4: research.
+
+**Definition.** A hyperfield is like a field, except that the sum x ⊞ y is a nonempty set of elements. The nonzero elements form an abelian group under multiplication, 0·x = 0, ⊞ is commutative and associative, x ⊞ 0 = {x} and a(x ⊞ y) = ax ⊞ ay; each x has exactly one −x with 0 in x ⊞ (−x), and x ∈ y ⊞ z implies z ∈ x ⊞ (−y). The Krasner hyperfield 𝕂 is {0, 1} with 1 ⊞ 1 = {0, 1}. The sign hyperfield 𝕊 is {−1, 0, 1} with 1 ⊞ 1 = {1}, (−1) ⊞ (−1) = {−1} and 1 ⊞ (−1) = {−1, 0, 1}. A homomorphism f from a ring keeps 0, 1 and products, and f(x + y) lies in f(x) ⊞ f(y).
+
+**Problem.** Let R be a commutative ring. Sending f to the set where f is 0 is a bijection from the homomorphisms R → 𝕂 to the prime ideals of R. Let K be a field. Sending f to the set where f is 1 is a bijection from the homomorphisms K → 𝕊 to the orderings of K, each given by its set of positive elements.
+
+**How the definition helps.** The definition makes prime ideals and orderings into points with values in a hyperfield, as Jun's theorem in the quote does for schemes. Both bijections are direct checks (our own). In 𝕂, 0 ⊞ 0 = {0} makes the zero set of f an ideal, products make its complement closed under multiplication, and 1 ⊞ 1 = {0, 1} puts no condition on other sums. In 𝕊, 0 = f(1 + (−1)) forces f(−1) = −1, and 1 ⊞ 1 = {1} says that sums of positive elements are positive. The work is in checking the axioms; 𝕊 is Krasner's quotient of ℝ by the positive numbers (our own).
+
+**Paper or page:** [Geometry of hyperfields](https://arxiv.org/abs/1707.09348). It says: “We then prove that; (1) when H is the Krasner hyperfield, X(H) is homeomorphic to the underlying space of X, (2) when H is the tropical hyperfield and X is of finite type over a complete non-Archimedean valued field k, X(H) is homeomorphic to the underlying space of the Berkovich analytificaiton X<sup>an</sup> of X, and (3) when H is the hyperfield of signs, X(H) is homeomorphic to the underlying space of the real scheme X<sub>r</sub> associated with X.”
+
+**Sources:**
+
+- [A. Connes and C. Consani, The hyperring of adèle classes, J. Number Theory 131 (2011), 159–194](https://doi.org/10.1016/j.jnt.2010.09.001)
+- [M. Baker and N. Bowler, Matroids over partial hyperstructures, Adv. Math. 343 (2019), 821–863](https://doi.org/10.1016/j.aim.2018.12.004)
 
 ### Totally nonnegative integers turn the narrow class group into a Picard group
 
