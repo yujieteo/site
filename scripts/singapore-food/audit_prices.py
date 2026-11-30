@@ -54,6 +54,9 @@ GUIDE = re.compile(r"\b(?:food guide|where to (?:eat|dine)|(?:best|\d+)\s+.{0,40
 BOLD_HEADER = re.compile(r"<p\b[^>]*>\s*<(?:strong|b)\b[^>]*>(\s*\d{1,3}\s*[.)]\s*[^<>]+)</(?:strong|b)>\s*</p>", re.I)
 
 
+NON_DISH = re.compile(r"^(?:\d+(?:\.\d+)?\s*(?:g|kg|ml|l)|\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]+\s+20\d{2})$", re.I)
+
+
 def units(text):
     return {f"#{floor}-{unit}".upper() for floor, unit in UNIT.findall(text)}
 
@@ -134,7 +137,9 @@ def main():
     place_names = {p["id"]: norm(p["name"]) for p in places}
     for d in read(ROOT / "research/singapore-food/derived/dishes.tsv"):
         name = place_names[d["place_id"]]
-        if name in bad_names or (name, norm(d["dish"])) in bad_pairs:
+        if NON_DISH.fullmatch(d["dish"]):
+            ambiguous.add((d["place_id"], d["article_id"], d["dish"], "label gives only a date or a weight"))
+        elif name in bad_names or (name, norm(d["dish"])) in bad_pairs:
             ambiguous.add((d["place_id"], d["article_id"], d["dish"], "publisher attribution rejected in eye check"))
     fit_rows = read(ROOT / "research/singapore-food/derived/dishes.tsv")
     verified = set()

@@ -5446,6 +5446,7 @@ s03903	a03047	S'mores Toasticles	dish and amount unconfirmed in branch-specific 
 s03903	a03047	Smoked Salmon	dish and amount unconfirmed in branch-specific publisher section
 s03903	a03047	Thai Red Ruby In Coconut Milk	dish and amount unconfirmed in branch-specific publisher section
 s03903	a03047	Wado's Classic Rosti	dish and amount unconfirmed in branch-specific publisher section
+s03903	a07869	21st January 2023	label gives only a date or a weight
 s03904	a07516	Chicken Katsu Curry	dish and amount unconfirmed in branch-specific publisher section
 s03904	a07516	Emperor Unagi Tamagoyaki Kani Don	dish and amount unconfirmed in branch-specific publisher section
 s03904	a07516	Saba Teriyaki	dish and amount unconfirmed in branch-specific publisher section
@@ -12766,6 +12767,9 @@ s07802	a06174	Niku King Shoyu Ramen	dish and amount unconfirmed in branch-specif
 s07802	a06174	Tonkotsu Ramen	dish and amount unconfirmed in branch-specific publisher section
 s07805	a02748	Lamb Shank Rendang	dish and amount unconfirmed in branch-specific publisher section
 s07805	a02748	Shredded Chicken Noodles	dish and amount unconfirmed in branch-specific publisher section
+s07806	a01843	100g	label gives only a date or a weight
+s07806	a01843	200g	label gives only a date or a weight
+s07806	a01843	300g	label gives only a date or a weight
 s07806	a05944	Char Siew Noodle	dish and amount unconfirmed in branch-specific publisher section
 s07806	a05944	Hakka Noodle	dish and amount unconfirmed in branch-specific publisher section
 s07806	a05944	Roast Duck Rice	dish and amount unconfirmed in branch-specific publisher section
@@ -17532,6 +17536,7 @@ s11478	a07193	Mixed Beef Noodle	dish and amount unconfirmed in branch-specific p
 s11479	a01833	Crepes	dish and amount unconfirmed in branch-specific publisher section
 s11479	a01833	Deluxe Dim Sum Platter	dish and amount unconfirmed in branch-specific publisher section
 s11480	a03560	2 Kilo Crab	dish and amount unconfirmed in branch-specific publisher section
+s11480	a04065	500g	label gives only a date or a weight
 s11483	a02157	Chocolate Dome	dish and amount unconfirmed in branch-specific publisher section
 s11483	a02157	Dark Chocolate Choux Puff	dish and amount unconfirmed in branch-specific publisher section
 s11483	a04213	Beef Burger	multiple outlet addresses in source item

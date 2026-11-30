@@ -152,16 +152,27 @@ def main() -> None:
             pid = ids[0]
             examples.pop(pid, None)
             unrepresentative[pid] = [d["reason"], d["url"]]
-    (out / "price-examples.json").write_text(json.dumps({"examples": examples, "withheld": withheld, "unrepresentative": unrepresentative}, ensure_ascii=False, separators=(",", ":")))
+
 
     # Dishes by town, with the address of the article that gives each price.
     arts = {a["article_id"]: a["url"] for a in read(RAW / "articles.tsv")}
     town_of = {p["id"]: p["town"] for p in places}
     by_town: dict[str, dict[str, list]] = defaultdict(lambda: defaultdict(list))
+    fit_items = {(r["name"], r["postal"], r["unit"], r["dish"], r["published"], r["url"])
+                 for r in read(RAW / "reviewed_fit_items.tsv")}
+    place_by_id = {p["id"]: p for p in places}
+    withheld_ids = set(withheld)
     for d in read(derived / "dishes.tsv"):
         if (d["place_id"], d["article_id"], d["dish"].casefold()) in ambiguous:
             continue
         by_town[town_of[d["place_id"]]][d["place_id"]].append(d)
+        pid = d["place_id"]
+        if pid in withheld_ids and pid not in examples and pid not in unrepresentative:
+            p = place_by_id[pid]
+            url = arts.get(d["article_id"], "")
+            if (p["name"], p["postal"], p["unit"], d["dish"], d["date"], url) in fit_items:
+                examples[pid] = [float(d["sgd_latest"]), "", d["dish"], d["date"], "fit-item", url]
+    (out / "price-examples.json").write_text(json.dumps({"examples": examples, "withheld": withheld, "unrepresentative": unrepresentative}, ensure_ascii=False, separators=(",", ":")))
     for pid in quoted:
         by_town[town_of[pid]].setdefault(pid, [])
     (out / "dishes").mkdir(exist_ok=True)

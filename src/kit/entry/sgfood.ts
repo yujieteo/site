@@ -34,7 +34,7 @@ interface Data {
   places: Ranked[];
 }
 
-type Example = [amount: number, mark: string, dish: string, date: string, main?: "from" | "main" | "from-item"];
+type Example = [amount: number, mark: string, dish: string, date: string, basis?: "from" | "main" | "from-item" | "fit-item", url?: string];
 
 interface PriceEvidence { examples: Record<string, Example>; withheld: string[]; unrepresentative: Record<string, [string, string]> }
 
@@ -223,7 +223,7 @@ async function wire(figure: HTMLElement): Promise<void> {
   search.id = sid;
   const priceHelp = document.createElement("p");
   priceHelp.className = "food-pick";
-  priceHelp.textContent = "Price filters use the amount shown on each row. A named item shows its published price, including any “from”, + or ++ terms. A fit median uses the dishes sampled for the historical study.";
+  priceHelp.textContent = "Price filters use the amount shown on each row. Named items show published prices, including any “from”, + or ++ terms, unless marked as fit-adjusted. A fit median uses the dishes sampled for the historical study.";
   box.replaceChildren(searchLabel, search, tools, priceHelp, shown, listing, more);
 
   // The dishes of a town, loaded once.
@@ -278,7 +278,7 @@ async function wire(figure: HTMLElement): Promise<void> {
       label = `Backing percentile: ${score}`;
     }
     const price = row.example && usesQuote(row)
-      ? `<span class="food-price">${quoteLabel(row.example)}</span><span class="food-sub">${esc(row.example[2])} · ${esc(row.example[3].slice(0, 4))}</span>`
+      ? `<span class="food-price">${quoteLabel(row.example)}</span><span class="food-sub">${esc(row.example[2])} · ${row.example[4] === "fit-item" ? `fit-adjusted to ${esc(data.cpi)}` : esc(row.example[3].slice(0, 4))}</span>`
       : !row.withheld && row.typical > 0 ? `<span class="food-price">${money(row.typical)}</span><span class="food-sub">${row.rows === 1 ? "one fit price" : "fit median"} · ${esc(data.cpi)}</span>` : `<span class="food-sub">${row.sampleIssue ? "Main price unknown" : "No price"}</span>`;
     return `<li><details class="food-item" data-id="${row.id}" data-town="${row.town}"><summary class="food-row food-best press"><span class="food-score${p ? "" : " food-other"}" aria-label="${label}">${score}</span><span class="food-body"><span class="food-name">${esc(row.name)}</span>${tag}<span class="food-sub">${where}${postal ? " · " + esc(postal) : ""}${row.unit ? " · " + esc(row.unit) : ""}</span><span class="food-sub">${ratingLine}</span><span class="food-sub">${backing}</span>${correction ? `<span class="food-sub">${esc(correction.note)}</span>` : ""}</span><span class="food-end">${price}</span>${track}</summary><div class="food-open"></div></details></li>`;
   }
@@ -304,7 +304,9 @@ async function wire(figure: HTMLElement): Promise<void> {
     }
     if (row.example && usesQuote(row)) {
       const [, , dish, date] = row.example;
-      lines.push(`Price filters use the published price for ${esc(dish)}, ${quoteLabel(row.example)} on ${esc(date)}.`);
+      if (row.example[4] === "fit-item" && row.example[5]) {
+        lines.push(`Price filters use ${money(row.example[0])} for ${esc(dish)} in ${month(data.cpi)} dollars. The historical fit adjusted the <a href="${esc(row.example[5])}" rel="noopener">price published on ${esc(date)}</a> for inflation and applicable charges.`);
+      } else lines.push(`Price filters use the published price for ${esc(dish)}, ${quoteLabel(row.example)} on ${esc(date)}.`);
     }
     if (row.sampleIssue) {
       lines.push(`${esc(row.sampleIssue[0])} <a href="${esc(row.sampleIssue[1])}" rel="noopener">Source</a>`);
