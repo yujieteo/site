@@ -72,6 +72,25 @@ function make<K extends keyof HTMLElementTagNameMap>(tag: K, className = "", tex
   return node;
 }
 
+// The line to remember an entry by may hold x_1, x^2, f_{*} or f^{!}. The Markdown of an entry already has these as
+// <sub> and <sup>; the list gets plain text, so it applies the same rules here (they match `script` in the build of
+// the entries). The marks \x01 to \x04 stand for the tags until the text is split into nodes.
+function scripted(text: string): (Node | string)[] {
+  if (!text.includes("_") && !text.includes("^")) return [text];
+  const marked = text
+    .replace(/(?<![\w\\])_([A-Za-z][^_]*?[A-Za-z.])_(?![\w])/g, "$1")
+    .replace(/_\{([^{}]*)\}/g, "\x01$1\x02")
+    .replace(/\^\{([^{}]*)\}/g, "\x03$1\x04")
+    .replace(/(?<=[^\s_(])_([A-Za-z0-9•∞]+)/g, "\x01$1\x02")
+    .replaceAll("^∞", "\x03∞\x04")
+    .replace(/(?<=[^\s^(])\^(\((?:[^()]|\([^()]*\))*\)|[^\s,.;:/()[\]]+)/g, "\x03$1\x04");
+  return marked.split(/(\x01[^\x02]*\x02|\x03[^\x04]*\x04)/).filter((part) => part !== "").map((part) => {
+    if (part.startsWith("\x01")) return make("sub", "", part.slice(1, -1));
+    if (part.startsWith("\x03")) return make("sup", "", part.slice(1, -1));
+    return part;
+  });
+}
+
 function option(value: string, label: string): HTMLOptionElement {
   const node = make("option", "", label);
   node.value = value;
@@ -185,7 +204,9 @@ async function wire(figure: HTMLElement): Promise<void> {
     const item = make("li");
     const details = make("details");
     const summary = make("summary");
-    summary.append(make("span", `defs-dot defs-k${entry[3]}`), make("b", "", entry[1]), make("span", "", entry[2]), make("span", "", `MSC ${entry[5].replaceAll(" ", ", ")} · ${entry[6].replaceAll(" ", ", ")} · Level ${entry[4]}`));
+    const remember = make("span");
+    remember.append(...scripted(entry[2]));
+    summary.append(make("span", `defs-dot defs-k${entry[3]}`), make("b", "", entry[1]), remember, make("span", "",`MSC ${entry[5].replaceAll(" ", ", ")} · ${entry[6].replaceAll(" ", ", ")} · Level ${entry[4]}`));
     details.append(summary, make("div", "defs-body"));
     item.append(details);
     list.append(item);
