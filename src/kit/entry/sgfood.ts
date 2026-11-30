@@ -27,7 +27,7 @@ interface Data {
   places: Ranked[];
 }
 
-type Example = [amount: number, mark: string, dish: string, date: string, main?: "from" | "main"];
+type Example = [amount: number, mark: string, dish: string, date: string, main?: "from" | "main" | "from-item"];
 
 interface PriceEvidence { examples: Record<string, Example>; withheld: string[]; unrepresentative: Record<string, [string, string]> }
 
@@ -74,11 +74,11 @@ function money(value: number): string {
 }
 
 function usesQuote(row: Row): boolean {
-  return !!row.example && (!!row.example[4] || !!row.withheld || !row.typical);
+  return !!row.example && ((row.example[4] === "main" || row.example[4] === "from") || !!row.withheld || !row.typical);
 }
 
 function quoteLabel(example: Example): string {
-  return `${example[4] === "from" ? "from " : ""}${money(example[0])}${esc(example[1])}`;
+  return `${example[4]?.startsWith("from") ? "from " : ""}${money(example[0])}${esc(example[1])}`;
 }
 
 function ordinal(n: number): string {

@@ -107,7 +107,7 @@ def main() -> None:
 
     # Use branch keys for nominal quotations. Sources retain their publication date and tax notation.
     quoted = defaultdict(list)
-    for d in read(RAW / "quoted_prices.tsv"):
+    for d in [*read(RAW / "quoted_prices.tsv"), *read(RAW / "reviewed_item_prices.tsv")]:
         ids = branch_ids[d["name"], d["postal"], d["unit"]]
         if len(ids) == 1:
             quoted[ids[0]].append(d)
@@ -117,6 +117,8 @@ def main() -> None:
         latest = max((d["published"], d["url"]) for d in observations)
         example = min((d for d in observations if (d["published"], d["url"]) == latest), key=lambda d: d["dish"])
         examples[pid] = [float(example["sgd"]), example["mark"], example["dish"], example["published"]]
+        if example.get("from") == "1":
+            examples[pid].append("from-item")
     main_prices = {}
     overrides = RAW / "main_price_overrides.tsv"
     if overrides.exists():
