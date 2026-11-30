@@ -5137,6 +5137,44 @@
 
 - [Carsten Führmann, Direct models of the computational lambda-calculus, Electronic Notes in Theoretical Computer Science 20 (1999)](https://doi.org/10.1016/S1571-0661(04)80078-1)
 
+### Coproducts of presentable categories are products, so finite sets are 1-affine Gestalten
+
+**Remember:** Maps are left adjoints, so a colimit is a limit of the right adjoints.
+
+*True by definition.* MSC 18C35 (Accessible and locally presentable categories), 18N60, 14A30. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** In the category Pr<sup>L</sup> of presentable categories the maps are the functors that preserve colimits, and each of them has a right adjoint. So a colimit in Pr<sup>L</sup> can be computed as the limit of the same diagram with every functor replaced by its right adjoint. That this limit is again presentable is a theorem of Lurie.
+
+**Problem.** The coproduct of presentable categories C<sub>i</sub> in Pr<sup>L</sup> is their product as categories. So over any Gestalt X = Gest(A), a finite set I is the Gestalt whose nth term is the product of copies of A<sub>n</sub> indexed by I, and this Gestalt is 1-affine over X. It is 0-affine when finite sums in A<sub>1</sub> are also products, for example when A<sub>1</sub> is a derived category.
+
+**How the definition helps.** A coproduct is a colimit over a diagram with no maps, so the limit of right adjoints has no transition functors and is the product. That is the whole proof. For the second statement, shifting reduces 1-affine to 0-affine over the Gestalt of 1Pr, and in 1Pr finite coproducts are products by the first statement. Then a module over a product of two copies of the unit is a module M with two idempotents that sum to 1, so M splits as M<sub>1</sub> ⊕ M<sub>2</sub>, and modules over the product are pairs of modules. The work is in Lurie's theorem and in the shifting equivalence.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “finite sets being 0-affine when working over X = Gest(1Pr); and 1Pr is semiadditive.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press (2009)](https://doi.org/10.1515/9781400830558)
+
+### Fixing the cardinal ℵ₁ lets the category of presentable categories contain itself
+
+**Remember:** Bound the size of the generators once, and the category of categories fits inside itself.
+
+*Makes the theorem clean to state or prove.* MSC 18C35 (Accessible and locally presentable categories), 18N60, 03E10. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** An (∞,1)-category is a category in which the maps between two objects form a space. It is ℵ₁-presentable if it has all small colimits and a set of ℵ₁-compact objects from which every object is a colimit; ℵ₁-compact means, roughly, presented by countably many pieces. Let 1Pr be the (∞,1)-category of ℵ₁-presentable categories, with the functors that preserve colimits and ℵ₁-compact objects as maps.
+
+**Problem.** The (∞,1)-category 1Pr is itself ℵ₁-presentable, so it is one of its own objects. Without the fixed cardinal this fails: the category Pr<sup>L</sup> of all presentable categories and all colimit-preserving functors is not even locally small.
+
+**How the definition helps.** The fixed cardinal turns each object into small data. An ℵ₁-presentable category is determined by its small subcategory of ℵ₁-compact objects, and a map is a functor between these subcategories that preserves countable colimits (Gabriel–Ulmer duality). So 1Pr is equivalent to a category of small categories with countable colimits. The proof, due to Campion and Aoki, shows with the Barr–Beck–Lurie theorem that this category is described by algebraic structure on small (∞,1)-categories, and so it is presentable. The gain is that one can form categories of categories of categories with no tower of universes. The cost is that a colimit-preserving functor that does not preserve ℵ₁-compact objects is not a map in 1Pr (our own remark).
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “we have a “category of categories” that literally contains itself”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [K. Aoki, Higher presentable categories and limits, arXiv:2510.13503 (2025)](https://arxiv.org/abs/2510.13503)
+
 ### Define extended natural numbers as monotone sequences of bits
 
 **Remember:** The position of the first 1 is the number; no 1 means ∞.
@@ -6180,6 +6218,25 @@
 
 **Sources:** none listed.
 
+### Postnikov sheaves come with a descent spectral sequence, and étale K-theory is one
+
+**Remember:** A sheaf that is the limit of its Postnikov tower can be computed from its homotopy sheaves.
+
+*Makes the theorem clean to state or prove.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 19F27, 14F20. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** An étale sheaf of spectra F is a Postnikov sheaf if it is the limit of its Postnikov tower formed in sheaves. The n-th stage of that tower keeps the homotopy sheaves π<sub>i</sub><sup>ét</sup> F for i ≤ n. Every Postnikov sheaf is hypercomplete, and under the hypotheses below the two notions agree; a general sheaf of spectra can be nonzero and still have all homotopy sheaves zero.
+
+**Problem.** Let X be a quasi-compact quasi-separated scheme of finite Krull dimension whose residue fields have bounded virtual Galois cohomological dimension. Then étale K-theory on X is a Postnikov sheaf. So there is a conditionally convergent spectral sequence from H<sup>s</sup>(X<sub>ét</sub>; π<sub>t</sub><sup>ét</sup> K) to π<sub>t−s</sub> K<sup>ét</sup>(X).
+
+**How the definition helps.** The limit of a tower of spectra always has a spectral sequence built from the layers of the tower. The layers of the sheafified Postnikov tower are shifted homotopy sheaves, whose sections compute étale cohomology. So for a Postnikov sheaf the descent spectral sequence exists by construction (our own summary of the paper's Proposition 2.13). The work is to show that étale K-theory is a Postnikov sheaf. That uses the comparison with Selmer K-theory, the norm residue theorem, and the theorem that hypercompletion agrees with Postnikov completion under these hypotheses.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “the étale sheaf of spectra K<sup>et</sup> is a Postnikov sheaf: it maps by an equivalence to the inverse limit of its (étale-sheafified) Postnikov tower”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [R. W. Thomason, Algebraic K-theory and étale cohomology, Annales scientifiques de l'École normale supérieure 18 (1985) 437–552](https://doi.org/10.24033/asens.1495)
+
 ### Principal 2-bundles let quotient families glue
 
 **Remember:** A quotient family remembers the torsor, not just the orbit.
@@ -6274,6 +6331,60 @@
 
 - [Brian J. Day, Stephen Lack, Limits of small functors, Journal of Pure and Applied Algebra 210 (2007) 651–663, arXiv:math/0610439](https://arxiv.org/abs/math/0610439)
 
+### Smashing hypercompletion makes every module over a hypersheaf a hypersheaf
+
+**Remember:** If hypercompletion is a tensor product, modules inherit it.
+
+*Makes the theorem clean to state or prove.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 14F20, 55P42. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** Hypercompletion sends an étale sheaf of spectra to the universal hypersheaf that receives a map from it. It is called smashing if it is given by tensoring with one fixed sheaf S<sup>h</sup>, the hypercompletion of the constant sheaf on the sphere spectrum.
+
+**Problem.** Let X be a quasi-compact quasi-separated algebraic space of finite Krull dimension whose residue fields have bounded virtual Galois cohomological dimension. Then every étale sheaf of spectra on X that is a module over an étale hypersheaf of ring spectra is a hypersheaf. In particular every étale sheaf of Hℤ-modules, that is of chain complexes of abelian groups, is a hypersheaf.
+
+**How the definition helps.** Let R be a hypersheaf of ring spectra and M an R-module. If hypercompletion is tensoring with S<sup>h</sup>, then M ⊗ S<sup>h</sup> ≃ M ⊗<sub>R</sub> (R ⊗ S<sup>h</sup>) ≃ M ⊗<sub>R</sub> R ≃ M, so M is hypercomplete (our own steps). The work is the theorem that hypercompletion is smashing on such X. Clausen and Mathew prove it by bounding how the sections of a sheaf over a Galois cover are built from free pieces. An example in their paper shows that a sheaf of spectra can fail to be a hypersheaf even over a field with Galois group ℤₚ.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “Then any étale sheaf on X which is a module over an étale hypersheaf is itself an étale hypersheaf.”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+
+### The étale sheaf condition for a Galois extension is a homotopy fixed point formula
+
+**Remember:** The value on the small field is the fixed points of the value on the big field.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 19F27, 55P91. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** Let a finite group G act on a spectrum E. The homotopy fixed points E<sup>hG</sup> are the limit of E over the classifying space of G. They come with a spectral sequence from the group cohomology H<sup>s</sup>(G; π<sub>t</sub> E) to π<sub>t−s</sub> E<sup>hG</sup>.
+
+**Problem.** Let F be an étale sheaf of spectra and L/k a finite Galois extension of fields with group G. Then F(k) ≃ F(L)<sup>hG</sup>. This holds for Selmer K-theory, and it fails for algebraic K-theory in general.
+
+**How the definition helps.** For a Galois extension, L ⊗<sub>k</sub> L is a product of copies of L indexed by G. So the Čech nerve of Spec L → Spec k has in degree n a product of copies of Spec L indexed by Gⁿ, and the limit over it is the limit over the classifying space of G (our own). The sheaf condition is then the formula. The work is to prove that a given functor is an étale sheaf. For Selmer K-theory this is the theorem of Clausen and Mathew, and the formula makes its values computable from Galois cohomology.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “the sheaf condition involves infinite limits, namely homotopy fixed points for finite group actions”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+
+### A cone construction on categories realizes the cofiber of any localizing invariant
+
+**Remember:** Make the functor an inclusion with swindles, then take the quotient.
+
+*Makes the theorem clean to state or prove.* MSC 18F25 (Algebraic K-theory and L-theory (category-theoretic aspects)), 18G80, 19D55. arXiv math.KT, math.CT. Level 4: research.
+
+**Definition.** For an exact functor G: 𝒞 → 𝒟 of stable ∞-categories, Clausen builds the category cone(G) in two steps. First he glues to 𝒟 countable sums and countable products of objects of 𝒞 along G, so that 𝒞 embeds as a full subcategory. Then he takes the Verdier quotient by that copy of 𝒞.
+
+**Problem.** For every localizing invariant A there is a cofiber sequence A(𝒞) → A(𝒟) → A(cone(G)). The cone of Perf(ℤ) → Perf(ℝ) is equivalent to lc<sub>ℤ</sub>, the derived category of locally compact abelian groups.
+
+**How the definition helps.** The added sums and products vanish under every localizing invariant by Eilenberg swindles, and the enlarged category splits into them and 𝒟 by a semi-orthogonal decomposition. So the enlarged category has the same invariant as 𝒟, and the quotient by 𝒞 has the cofiber (our own summary of the proof). A Verdier quotient 𝒟/𝒞 needs G to be fully faithful, but the cone needs nothing. For a global field F, the same cone turns the cofiber of K(F) → K(𝔸<sub>F</sub>), which contains the idele class group, into the K-theory of a category with a functor to lc<sub>F</sub>. The cofiber sequence is formal; the work is the identification with lc<sub>ℤ</sub>, which uses Hoffmann and Spitzweck's computation of maps between sums of ℤ and products of ℝ/ℤ.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “To build cone(F), we enlarge D along Eilenberg swindles in such a way that F becomes fully faithful, and then we take the usual Verdier quotient.”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+
 ### Flags determine their Waldhausen quotients
 
 **Remember:** A flag determines its quotient data up to unique compatible isomorphism.
@@ -6329,6 +6440,25 @@
 
 - [Friedhelm Waldhausen, Algebraic K-theory of spaces (1985)](https://doi.org/10.1007/BFb0074449)
 - [Tanner Nathan Carawan, 2-Segal maps associated to a category with cofibrations](https://arxiv.org/abs/2405.11561)
+
+### Swindles for discrete and compact groups make K-theory of locally compact groups the cofiber of K(ℤ) → K(ℝ)
+
+**Remember:** Discrete and compact groups cancel; only the real line counts.
+
+*Makes the theorem clean to state or prove.* MSC 18F25 (Algebraic K-theory and L-theory (category-theoretic aspects)), 22B05, 19F05. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** LCA is the category of second countable Hausdorff locally compact abelian groups and continuous homomorphisms. A sequence A → B → C in it is exact if A is a closed subgroup of B and C is the quotient. The stable ∞-category lc<sub>ℤ</sub> is the bounded derived category D<sup>b</sup>(LCA).
+
+**Problem.** For every localizing invariant E of ℤ-linear stable ∞-categories there is a cofiber sequence E(Perf(ℤ)) → E(Perf(ℝ)) → E(lc<sub>ℤ</sub>). In particular K(lc<sub>ℤ</sub>) is the cofiber of K(ℤ) → K(ℝ).
+
+**How the definition helps.** An Eilenberg swindle shows that a localizing invariant vanishes on a category with countable sums or countable products, because A ⊕ A ⊕ ⋯ absorbs one more copy of A. Discrete groups have countable sums and compact groups have countable products, so E sees neither. Every locally compact abelian group is built from discrete groups, compact groups and real vector spaces, and the exact sequence ℤ → ℝ → ℝ/ℤ ties the real line to both kinds (our own summary). The work is the structure theory of these groups and the computation of maps between sums of ℤ and products of ℝ/ℤ.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “The first term is discrete, and hence canonically trivialized by A using an Eilenberg swindle with direct sums; similarly the last term is compact and hence canonically trivialized by A using an Eilenberg swindle with products.”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+- [N. Hoffmann and M. Spitzweck, Homological algebra with locally compact abelian groups, Advances in Mathematics 212 (2007) 504–524](https://doi.org/10.1016/j.aim.2006.09.019)
 
 ### The motive of finite spectra corepresents K-theory
 
@@ -8011,6 +8141,25 @@
 
 - [Brendan Fong, David I. Spivak, Hypergraph categories, 2018, arXiv:1806.08304](https://arxiv.org/abs/1806.08304)
 
+### Rigid tensor categories are the countably presented 1-affine Stefanich algebras that are 0-proper
+
+**Remember:** Rigid means the unit and the multiplication both have linear right adjoints.
+
+*Makes the theorem clean to state or prove.* MSC 18M05 (Monoidal categories, symmetric monoidal categories), 14A30, 18N10. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** Let A be a Stefanich ring and R a commutative algebra in A<sub>2</sub>; think of R as a linear category with a tensor product. R is rigid (Gaitsgory–Rozenblyum) if the unit map 1 → R has a right adjoint in A<sub>2</sub> and the multiplication R ⊗ R → R has a right adjoint that is linear over R ⊗ R. A map of Stefanich rings is 0-proper if it and all its iterated diagonals are 0-prim: pushforward is a right adjoint inside the higher category, from level one on.
+
+**Problem.** Let B be a countably presented 1-affine algebra over A, given by the algebra R in A<sub>2</sub>. Then B is 0-proper over A if and only if R is rigid.
+
+**How the definition helps.** Being 0-proper is an infinite list of conditions, one for each iterated diagonal. A 1-affine map already satisfies the conditions from level two on, so only the lowest level is left. There, the condition for the map itself is the adjoint of the unit, and the condition for the first diagonal is the adjoint of the multiplication. The theorem says that the list stops: once these two hold, the diagonal is 0-affine, and all further diagonals are then automatic. So the two conditions in the definition of rigid are the first two of a uniform sequence. The work is in a lemma that lowers the level of affineness of a map that has a section.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “Being 0-proper is closely related to being rigid in the sense of Gaitsgory–Rozenblyum”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [D. Gaitsgory and N. Rozenblyum, A Study in Derived Algebraic Geometry, Volume I, Mathematical Surveys and Monographs 221, American Mathematical Society (2017)](https://doi.org/10.1090/surv/221.1)
+
 ### Semicartesian monoidal categories are the right models of affine logic
 
 **Remember:** Weakening is a map to the unit; make it monoidal and the unit is terminal.
@@ -9069,6 +9218,25 @@
 
 - [Jacob Lurie, Higher Topos Theory, Annals of Mathematics Studies 170 (2009), arXiv:math/0608040 (shape theory)](https://arxiv.org/abs/math/0608040)
 
+### Countable toposes let the opposite of a presentable category be a topos
+
+**Remember:** Ask Giraud's axioms only for countable colimits.
+
+*Makes the theorem clean to state or prove.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18B25, 18C35. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A countably (∞,1)-topos is a small (∞,1)-category C with finite limits and countable colimits that satisfies Giraud's axioms for countable colimits: pullback preserves countable colimits, coproducts are disjoint, and groupoid objects are effective. Equivalently, Ind<sub>ℵ₁</sub>(C), made from C by freely adding colimits of ℵ₁-filtered diagrams, is an (∞,1)-topos in Lurie's sense.
+
+**Problem.** For every Stefanich ring A and n ≥ 0, the opposite of the category of n-étale A-algebras is a countably (∞,1)-topos (Scholze–Stefanich). The whole category of Gestalten cannot be a topos in Lurie's sense: the category of Stefanich rings is presentable, so its opposite is not, and every (∞,1)-topos is presentable.
+
+**How the definition helps.** The definition keeps exactly the colimits that exist: a countable colimit of Gestalten is a countable limit of Stefanich rings, and such limits are computed level by level. The limit to countable diagrams comes from the choice of ℵ₁-presentable categories in the definition of Stefanich rings; a larger cardinal would allow larger diagrams. The notes show, by reduction to Lurie's theorem, that the usual descriptions of a topos (a left exact localization of presheaves, Giraud's axioms, and the condition on Ind<sub>ℵ₁</sub>(C)) still agree in the countable setting. Disjoint coproducts and effective groupoids only concern countable diagrams, so the main content of being a topos is kept. The work is in the theorem itself: countable limits of n-étale algebras stay n-étale and commute with base change.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “so the “essence” of being an (∞, 1)-topos is contained in the countable colimits.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press (2009)](https://doi.org/10.1515/9781400830558)
+
 ### Defining n-connected maps by orthogonality gives closure under pushouts
 
 **Remember:** Every square against a truncated map has a contractible space of lifts.
@@ -9297,6 +9465,42 @@
 
 - [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press, 2009](https://doi.org/10.1515/9781400830558)
 
+### A Stefanich ring is a string of categories, so commutative rings embed by construction
+
+**Remember:** Each level is the endomorphisms of the unit of the next level.
+
+*True by definition.* MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 14A30, 18N70. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A Stefanich ring is a sequence A = (A<sub>1</sub>, A<sub>2</sub>, A<sub>3</sub>, …) in which A<sub>n</sub> is a commutative algebra in nPr, the presentable (∞,n)-categories, together with an equivalence between A<sub>n</sub> and the endomorphisms of the unit object of A<sub>n+1</sub>, for every n. Equivalently, the category StRing of Stefanich rings is the colimit, among presentable categories, of the full embeddings CAlg(1Pr) ↪︎ CAlg(2Pr) ↪︎ … that send an algebra to its category of modules.
+
+**Problem.** The functor from CAlg(1Pr) to StRing that sends C to the string (C, modules over C in 1Pr, modules over that in 2Pr, …) is fully faithful. In particular a commutative ring R, or more generally an E<sub>∞</sub>-ring, gives the Stefanich ring (D(R), 1Pr<sub>R</sub>, 2Pr<sub>R</sub>, …), where D(R) is the derived category of R, and maps of rings are the same as maps of these Stefanich rings.
+
+**How the definition helps.** The embedding is part of the definition. A colimit of presentable categories along left adjoints is the limit along their right adjoints. Here each left adjoint is fully faithful, so the right adjoint, endomorphisms of the unit, undoes it, and the string built from C projects back to C (our own unwinding; the notes call the embedding obvious from the colimit description). The work is in the full embedding at each level, which is Lurie's theorem that an algebra can be recovered from its category of modules. The embedding of E<sub>∞</sub>-rings into CAlg(1Pr) by R ↦ D(R) is the same theorem one level down.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “an abbreviation for “Stefanich ring”, “stable ring”, and “string of categories”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### Adjoints asked inside higher categories make proper maps étale one level up
+
+**Remember:** A right adjoint whose unit and counit have right adjoints is also a left adjoint.
+
+*True by definition.* MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 18N10, 14A30. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A map of Stefanich rings is n-prim if pullback has a right adjoint inside the higher categories from level n+1 on, and n-suave if it has a left adjoint there. It is n-proper, or n-étale, if all its iterated diagonals are n-prim, or n-suave. In each case the adjoint is a map inside a higher category, so its unit and counit are maps that can have adjoints of their own.
+
+**Problem.** If f and its diagonal are n-prim, then f is (n+1)-suave. So an n-proper map is (n+1)-étale, and in the same way an n-étale map is (n+1)-proper. From level n+1 on, the left and right adjoints of pullback agree. For example, every bi-countably presented fpqc stack is 1-étale and 2-proper.
+
+**How the definition helps.** In an (∞,3)-category, suppose that a map F has a right adjoint and that the unit and counit of this adjunction have right adjoints. Then the right adjoint of F is also its left adjoint: the adjoints of the counit and of the unit are the new unit and counit. This is a formal statement with a proof of a few lines. The definitions are set up so that it applies. The unit of the adjunction one level up is the unit map one level down, which has a right adjoint because f is n-prim. The counit comes from the diagonal of f, which is n-prim by hypothesis. The work is in the translation of the counit into the diagonal, and in the general fact. The price is one categorical level.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “This phenomenon, of functors having identical left and right adjoints, is known as “ambidexterity”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
 ### Defining monoidal n-categories as degenerate higher categories makes delooping true by definition
 
 **Remember:** Squash an (n+k)-category to one point below level k.
@@ -9336,6 +9540,25 @@
 - [David Gepner, Rune Haugseng, Enriched ∞-categories via non-symmetric ∞-operads, Adv. Math. (2015), arXiv:1312.3178](https://arxiv.org/abs/1312.3178)
 - [John C. Baez, James Dolan, Higher-dimensional algebra and topological quantum field theory, J. Math. Phys. 36 (1995) 6073–6105, arXiv:q-alg/9503002](https://arxiv.org/abs/q-alg/9503002)
 
+### Defining presentable (∞,n)-categories as modules lets one theorem embed every level in the next
+
+**Remember:** A category one level up is a module over the category of categories one level down.
+
+*True by definition.* MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 18C35, 18N70. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** Let 1Pr be the (∞,1)-category of ℵ₁-presentable categories; it has a tensor product and it is an object of itself. For n ≥ 2 define nPr as the category of modules over (n−1)Pr inside 1Pr. So a presentable (∞,n)-category is an ℵ₁-presentable category on which (n−1)Pr acts. The definition is due to Aoki; it repairs the theory in Stefanich's thesis, in which presentable (∞,n)-categories need not have limits.
+
+**Problem.** For every n ≥ 1, the functor that sends a commutative algebra C in nPr to its category of modules Mod<sub>C</sub>(nPr) is fully faithful from CAlg(nPr) to CAlg((n+1)Pr). Its right adjoint sends D to the endomorphisms of the unit object of D.
+
+**How the definition helps.** Each nPr is again a commutative algebra in 1Pr, so one theorem of Lurie covers every level. The theorem says: for a presentable category V with a tensor product, the functor A ↦ Mod<sub>A</sub>(V) is fully faithful from commutative algebras in V to commutative algebras among the V-linear presentable categories. Take V = nPr; by definition the V-linear categories form (n+1)Pr. Nothing new is proved when n grows. The work is in Lurie's theorem and in the fact that 1Pr is an object of itself, which is what allows the definition. The classical case is that a commutative ring A is the ring of endomorphisms of the unit A in its category of modules.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “each of which is itself a symmetric monoidal κ-presentable (∞, 1)-category”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [K. Aoki, Higher presentable categories and limits, arXiv:2510.13503 (2025)](https://arxiv.org/abs/2510.13503)
+
 ### Fully dualizable objects make the cobordism hypothesis a precise statement
 
 **Remember:** Like the point: a dual, and adjoints in every dimension.
@@ -9354,6 +9577,60 @@
 
 - [Jacob Lurie, On the Classification of Topological Field Theories, Current Developments in Mathematics 2008 (2009) 129–280, arXiv:0905.0465](https://arxiv.org/abs/0905.0465)
 - [John C. Baez, James Dolan, Higher-dimensional algebra and topological quantum field theory, J. Math. Phys. 36 (1995) 6073–6105, arXiv:q-alg/9503002](https://arxiv.org/abs/q-alg/9503002)
+
+### Limits of Stefanich rings are taken level by level
+
+**Remember:** Limits go level by level; colimits must be forced back into shape.
+
+*True by definition.* MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 18A35, 14A30. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** The category StRing of Stefanich rings is the limit of the categories CAlg(nPr) along the functors that send an algebra D in (n+1)Pr to the endomorphisms of its unit object. So a Stefanich ring is a compatible string (A<sub>1</sub>, A<sub>2</sub>, …), and a map of Stefanich rings is a compatible string of maps.
+
+**Problem.** The limit of a diagram of Stefanich rings is computed at each level: its nth term is the limit of the nth terms. Colimits do not have this property. For a tensor product of Stefanich rings, the levelwise tensor products D<sub>n</sub> only come with maps from D<sub>n</sub> to the endomorphisms of the unit of D<sub>n+1</sub>, and these maps are usually not equivalences.
+
+**How the definition helps.** Each transition functor is a right adjoint, so it preserves limits, and a limit in a limit of categories along limit-preserving functors is computed in each factor (our own; the notes state the result without proof). The work moves to colimits: one must replace D<sub>n</sub> by the endomorphisms of the unit of D<sub>n+1</sub> again and again, up to ℵ₁ times, a process that the notes call spectrification. Much of the theory then finds classes of maps (affine, prim, suave) for which this process changes only finitely many terms. The easy half has a geometric use: a countable colimit of Gestalten, the objects dual to Stefanich rings, is a countable limit of Stefanich rings, so it is computed level by level (Proposition 7.9 uses this).
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “Limits of Stefanich rings are easy to compute, as they are just limits at each level.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### Stefanich rings deloop multiplication as spectra deloop addition
+
+**Remember:** Addition lives in loops; multiplication lives in endomorphisms of the unit.
+
+*True by definition. Confidence: low.* MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 55P42, 18N70. arXiv math.AT, math.CT. Level 4: research.
+
+**Definition.** A spectrum is a sequence of pointed spaces M<sub>0</sub>, M<sub>1</sub>, … with M<sub>n</sub> equivalent to the loop space of M<sub>n+1</sub>. In the same way, a Stefanich ring can be given as a sequence of pointed objects A<sub>n</sub> of nPr with A<sub>n</sub> equivalent to the endomorphisms of the base point of A<sub>n+1</sub>. No tensor product on A<sub>n</sub> is given in advance.
+
+**Problem.** In a spectrum the addition on M<sub>0</sub> is not extra data: it comes from composing loops in M<sub>1</sub>, and it is commutative because M<sub>0</sub> is a k-fold loop space for every k. In the same way, the notes remark that the tensor product on each A<sub>n</sub> is not extra data. It comes from the description of A<sub>n</sub> as the endomorphisms of the base point of A<sub>n+1</sub>, which is in turn the endomorphisms of the base point of A<sub>n+2</sub>, and so on.
+
+**How the definition helps.** Composition of endomorphisms is a multiplication. An object that is an endomorphism object in two compatible ways has two multiplications that agree and commute, by the Eckmann–Hilton argument, and infinitely many levels give full commutativity (our own gloss). So the definition by endomorphisms gives the tensor product with no list of axioms. The notes state the equivalence of the two definitions in a remark and do not prove it. If A<sub>1</sub> is stable, then A<sub>0</sub>, the endomorphisms of the unit of A<sub>1</sub>, is an E<sub>∞</sub>-ring (a commutative ring in the sense of homotopy theory), and its multiplication arises in the same way.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “by “taking full deloopings of both addition and multiplication”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### Treating nPr as a plain presentable category lets every proof start at level zero
+
+**Remember:** Drop the first term of the string, and remember what the unit became.
+
+*True by definition.* MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 18C35, 18N70. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** In this theory nPr is treated as an (∞,1)-category, in fact as a commutative algebra in 1Pr; its higher morphisms are not part of the data. So a commutative algebra in (n+1)Pr is the same as a commutative algebra in 1Pr with a map from nPr. The shift of a Stefanich ring (A<sub>1</sub>, A<sub>2</sub>, A<sub>3</sub>, …) is (A<sub>2</sub>, A<sub>3</sub>, …).
+
+**Problem.** Shifting is an equivalence from the category of Stefanich rings to the category of Stefanich rings under the string (1Pr, 2Pr, 3Pr, …). So many statements about n-affine, n-prim or n-suave maps reduce to the case n = 0.
+
+**How the definition helps.** The proof is two lines: commutative algebras in (n+1)Pr are commutative algebras in nPr under the object nPr, and this is immediate from the definition of nPr as modules. Many proofs in the theory then begin with “by shifting, assume n = 0”. The price is that the operation depends on the foundations chosen. It uses a forgetful functor from 2Pr to 1Pr, it changes if the cardinal ℵ₁ is changed, and it does not exist for Stefanich rings over the sphere spectrum. No geometric meaning of it is known.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “the shifting operation allows us to assume without loss of generality that n = 0”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### Trimble n-categories build the fundamental n-groupoid into the definition
 

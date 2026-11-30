@@ -3,14 +3,14 @@ title: Definitions that make theorems easy
 date: 2026-11-27
 draft: false
 split: true
-summary: 9485 cases where a well-chosen definition makes a theorem easy to state or to prove. The cases come from the nLab, from Wikipedia, and from research papers and ProofWiki in the TheoremSearch data set.
+summary: 9552 cases where a well-chosen definition makes a theorem easy to state or to prove. The cases come from the nLab, from Wikipedia, and from research papers and ProofWiki in the TheoremSearch data set.
 summary: Each entry gives the definition in plain words, a line to remember it by, the problem it solves and how it solves it. It also gives a quote from the page or paper that supports it, and the original papers.
 summary: Some definitions make a result true by definition. Some rule out a known counterexample. Most let a theorem be stated with no exceptions, or make a long proof short.
 summary: An AI model found and wrote the entries. A second pass checked them, and a third pass rewrote them in plain English. Nobody checked them by hand.
 ---
 A good definition does part of the work of a theorem. Take the number 1. If 1 were a prime number, the factorization of 6 would not be unique: 6 = 2 · 3 = 1 · 2 · 3. So the definition of a prime leaves 1 out, and the theorem needs no exception.
 
-This page collects 9485 cases of this kind, in 63 subjects of the Mathematics Subject Classification. Open an entry to read it. Each subject also has its own page, listed under "Sections" at the end. Each entry gives the definition in plain words, the problem it solves, how it solves it, a quote that supports it, and the original papers.
+This page collects 9552 cases of this kind, in 63 subjects of the Mathematics Subject Classification. Open an entry to read it. Each subject also has its own page, listed under "Sections" at the end. Each entry gives the definition in plain words, the problem it solves, how it solves it, a quote that supports it, and the original papers.
 
 ## How to read an entry
 
@@ -24,7 +24,7 @@ Each entry has the same parts, in the same order:
 - **Quote and pages.** A sentence from the nLab, Wikipedia, or a paper or page in the TheoremSearch data set that supports the entry, and links to the pages.
 - **Sources.** Papers on the definition or the theorem. Most are the original papers. A few are surveys, books or histories.
 
-The entries come from three places. 2074 come from the [nLab](https://ncatlab.org/nlab/show/HomePage), a wiki on category theory and the mathematics around it. 4142 come from [Wikipedia](https://en.wikipedia.org/). 3269 come from the [TheoremSearch data set](https://huggingface.co/datasets/uw-math-ai/theorem-search-dataset) ([paper](https://arxiv.org/abs/2602.05216)). It holds 1.34 million theorem statements from openly licensed arXiv papers, ProofWiki, the Stacks Project and some open textbooks. Use the source menu to see one source at a time.
+The entries come from three places. 2074 come from the [nLab](https://ncatlab.org/nlab/show/HomePage), a wiki on category theory and the mathematics around it. 4142 come from [Wikipedia](https://en.wikipedia.org/). 3336 come from the [TheoremSearch data set](https://huggingface.co/datasets/uw-math-ai/theorem-search-dataset) ([paper](https://arxiv.org/abs/2602.05216)). It holds 1.34 million theorem statements from openly licensed arXiv papers, ProofWiki, the Stacks Project and some open textbooks. Use the source menu to see one source at a time.
 
 ## Tags and order
 
@@ -38,11 +38,11 @@ The entries are always in the same order. They are sorted first by the main MSC 
 
 ## Three kinds of help
 
-**True by definition** (4917 entries). The definition builds the result in. The [homotopy hypothesis](#the-homotopy-hypothesis-is-a-tautology-or-a-theorem-depending-on-definitions) says that ∞-groupoids are the same as spaces. If you define an ∞-groupoid to be a space, the hypothesis is "of course a tautology", as the nLab says. This kind of definition does not remove the work. It moves the work into a second theorem. That theorem says that the new definition agrees with the old one, or that the objects you care about meet the definition. Take [Weil cohomology](#weil-cohomology-gives-rationality-and-the-functional-equation-of-zeta-functions). The Lefschetz trace formula follows from the axioms. The hard part is to prove that ℓ-adic cohomology satisfies the axioms.
+**True by definition** (4937 entries). The definition builds the result in. The [homotopy hypothesis](#the-homotopy-hypothesis-is-a-tautology-or-a-theorem-depending-on-definitions) says that ∞-groupoids are the same as spaces. If you define an ∞-groupoid to be a space, the hypothesis is "of course a tautology", as the nLab says. This kind of definition does not remove the work. It moves the work into a second theorem. That theorem says that the new definition agrees with the old one, or that the objects you care about meet the definition. Take [Weil cohomology](#weil-cohomology-gives-rationality-and-the-functional-equation-of-zeta-functions). The Lefschetz trace formula follows from the axioms. The hard part is to prove that ℓ-adic cohomology satisfies the axioms.
 
-**Rules out counterexamples** (1877 entries). The definition adds a condition that removes a known bad case. Then the theorem holds with no exceptions. [Brown representability](#brown-representability-needs-connected-pointed-spaces) is false for spaces that are not connected. Freyd and Heller found a counterexample with Thompson's group F. If the definition asks for connected spaces with a base point, the theorem is true.
+**Rules out counterexamples** (1881 entries). The definition adds a condition that removes a known bad case. Then the theorem holds with no exceptions. [Brown representability](#brown-representability-needs-connected-pointed-spaces) is false for spaces that are not connected. Freyd and Heller found a counterexample with Thompson's group F. If the definition asks for connected spaces with a base point, the theorem is true.
 
-**Makes the theorem clean to state or prove** (2691 entries). The definition lets you state the theorem at all, or it makes a long argument short. Take the [compactly generated spaces](#compactly-generated-spaces-make-the-exponential-law-hold-for-all-spaces). For any two of them, maps X × Y → Z are the same as maps X → Map(Y, Z). For all topological spaces, this is true only for some X and Y.
+**Makes the theorem clean to state or prove** (2734 entries). The definition lets you state the theorem at all, or it makes a long argument short. Take the [compactly generated spaces](#compactly-generated-spaces-make-the-exponential-law-hold-for-all-spaces). For any two of them, maps X × Y → Z are the same as maps X → Map(Y, Z). For all topological spaces, this is true only for some X and Y.
 
 ## Patterns that repeat
 
@@ -76,7 +76,7 @@ The list is long, but it is not complete. It contains only cases where the page 
 
 ## Entries
 
-::figure kind=definitions alt="A list of 9485 entries with a search box, filters for kind, MSC2020 subject, arXiv category, level and source, and a button that copies the matching entries as notes." caption="Open an entry to read it. The filters are kept in the address, so a filtered list can be shared."
+::figure kind=definitions alt="A list of 9552 entries with a search box, filters for kind, MSC2020 subject, arXiv category, level and source, and a button that copies the matching entries as notes." caption="Open an entry to read it. The filters are kept in the address, so a filtered list can be shared."
 
 ## 00 General and overarching topics; collections
 
@@ -20090,6 +20090,24 @@ $$x + y = z$”
 
 - [Tom Weston, The idelic approach to number theory, lecture notes (undated)](https://drive.google.com/file/d/1PK0lPR7yq-1s1aooX4ZLr_zY4s2Ej36z/view)
 
+### Defining absolute values by Haar measure gives the product formula with no computation
+
+**Remember:** Size is how much a map stretches Haar measure.
+
+*True by definition. Confidence: medium.* MSC 11R56 (Adèle rings and groups), 28C10, 22B05. arXiv math.NT, math.KT. Level 3: graduate.
+
+**Definition.** An automorphism α of a locally compact abelian group A multiplies Haar measure by a constant \|α\| &gt; 0, its modulus: μ(αS) = \|α\| μ(S). If α preserves a closed subgroup B, then the modulus on A is the product of the moduli on B and on A/B. On a discrete group and on a compact group every automorphism has modulus 1. For a place v of a global field F, define \|x\|<sub>v</sub> as the modulus of multiplication by x on the completion F<sub>v</sub>.
+
+**Problem.** For a global field F and x ∈ F<sup>×</sup>, the product of \|x\|<sub>v</sub> over all places v is 1.
+
+**How the definition helps.** The usual proof factors x into prime ideals and checks the formula place by place. With the modulus, no valuation is computed. Multiplication by x on the adeles 𝔸<sub>F</sub> has modulus equal to the product of the \|x\|<sub>v</sub>, a finite product because x is a unit at almost every place. It preserves the discrete subgroup F, and the quotient 𝔸<sub>F</sub>/F is compact, so its modulus is 1 · 1 = 1 (our own steps, after Tate). The work is the existence and uniqueness of Haar measure, the fact that F is discrete in 𝔸<sub>F</sub> with compact quotient, and, to compare with the usual formula, the agreement of \|x\|v with the normalized absolute value. Clausen's argument for the idele class group has the same form, and Haar measure gives his isomorphism π₁K(lc{ℤ}) ≅ ℝ<sub>&gt;0</sub>.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “this argument takes the same form as Tate's observation (\[Ta\] Theorem 4.3.1) that the theory of Haar measures formally implies the product formula for valuations of a global field”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+
 ### Finite ideles recover ideal classes
 
 **Remember:** Forget the local units and keep the prime exponents.
@@ -25584,6 +25602,24 @@ $$x + y = z$”
 **Sources:**
 
 - [Thomas Rüd, Alan Bu, A Projective Twist on the Hasse Norm Theorem](https://arxiv.org/abs/2410.11159v1)
+
+### Functoriality and the finite field case determine all Artin maps
+
+**Remember:** Say where Frobenius goes, demand compatibility, and nothing is left to choose.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11R37 (Class field theory), 11S31, 19F05. arXiv math.NT, math.KT. Level 4: research.
+
+**Definition.** Write C<sub>F</sub> for the idele class group 𝔸<sub>F</sub><sup>×</sup>/F<sup>×</sup> if F is a global field, for F<sup>×</sup> if F is a local field, and for ℤ if F is a finite field. A system of Artin maps is a homomorphism C<sub>F</sub> → G<sub>F</sub><sup>ab</sup> for each such field, compatible with finite extensions through the norm, with completion of a global field at a place, and with passage from a nonarchimedean local field to its residue field.
+
+**Problem.** There is at most one system of Artin maps in which, for every finite field, 1 ∈ ℤ goes to the Frobenius element. The existence of this system is equivalent to the Artin reciprocity law.
+
+**How the definition helps.** Treating finite, local and global fields together turns uniqueness into a density argument. Compatibility with the norm makes each map continuous, because norm subgroups are open. Uniformizers at unramified primes must go to Frobenius elements, by compatibility with completion and with the residue field. These uniformizers generate a dense subgroup of the idele class group, so continuity fixes the map (our own summary of the standard argument). So to identify a new construction with the classical Artin map, it is enough to check functoriality and one normalization. Clausen's maps are functorial by definition. He checks the normalization on the units of ℤₚ with the cyclotomic character, and finds the p-completed negatives of the usual maps, a matter of sign convention. The work is existence.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “Together with a certain functoriality in F, this uniquely determines the whole system of maps Art<sub>F</sub>, for all fields F as above.”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
 
 ### Local unit intersections join ring class fields
 
@@ -35551,6 +35587,26 @@ $$”
 - [Anton Deitmar, Remarks on zeta functions and K-theory over F1, 2006, arXiv:math/0605429](https://arxiv.org/abs/math/0605429)
 - [Graeme Segal, Categories and cohomology theories, Topology 13 (1974) 293–312](https://doi.org/10.1016/0040-9383(74)90022-6)
 
+### Remembering the tensor product makes quasi-coherent sheaves a full invariant of a scheme
+
+**Remember:** The ring is the endomorphisms of the unit; the tensor category remembers the gluing too.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14A15 (Schemes and morphisms), 18M05, 14A30. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** For a scheme X let QCoh(X) be the category of quasi-coherent sheaves with its tensor product; for X = Spec A it is the category of A-modules. Regard QCoh(X) as a symmetric monoidal presentable abelian category, and take as maps the functors that preserve colimits and the tensor product.
+
+**Problem.** On quasi-compact quasi-separated schemes the functor X ↦ QCoh(X) is fully faithful: maps of schemes Y → X are the same as tensor functors QCoh(X) → QCoh(Y) that preserve colimits (Brandenburg–Chirvasitu). Stefanich extended this to quasi-compact quasi-separated Artin stacks with affine diagonal. By contrast, the ring of global functions cannot tell the projective line from a point.
+
+**How the definition helps.** With the tensor product kept, the structure sheaf is the unit object and its endomorphisms are the global functions, so the category contains the ring and much more (our own). An affine scheme is recovered because the category of A-modules with its tensor product determines A; the theorem extends this to glued objects (our own). The work is in the proof that every tensor functor is pullback along a map, which uses the quasi-compact and quasi-separated hypotheses (our own; the notes only cite the theorems). This is the first step on the way to Stefanich rings: replace a ring by a category with a tensor product, and then by a string of such categories, one for each level.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “we can fully capture the geometry of (qcqs) schemes”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [M. Brandenburg and A. Chirvasitu, Tensor functors between categories of quasi-coherent sheaves, Journal of Algebra 399 (2014) 675–692](https://doi.org/10.1016/j.jalgebra.2013.09.050)
+- [G. Stefanich, Tannaka duality and 1-affineness, arXiv:2311.04515 (2023)](https://arxiv.org/abs/2311.04515)
+
 ### Treat Spec A as a locale or ∞-topos, not a topological space
 
 **Remember:** Keep the lattice of opens of Spec A; forget whether it has enough points.
@@ -35799,6 +35855,24 @@ $$”
 
 - [B. Toën, Derived algebraic geometry, EMS Surv. Math. Sci. 1 (2014) 153–240](https://doi.org/10.4171/EMSS/4)
 
+### Affineness of a map of Gestalten can be checked on a cover
+
+**Remember:** Glue the rings by a limit, level by level, and the algebra glues with them.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18F20, 14G22. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A map X′ → X of Gestalten is a cover (an effective epimorphism) if X is the colimit of the Čech nerve of the map: X′, the fibre product of X′ with itself over X, and so on. No topology is chosen; this is the tautological topology. A map Y → X is n-affine if Y is given over X by one commutative algebra in the category O(X)<sub>n+1</sub>.
+
+**Problem.** Let X′ → X be a cover. A map f: Y → X is n-affine if and only if its base change to X′ is n-affine; the same holds for n-prim, n-proper, n-suave and n-étale. For example, let X be the closed unit disc of dimension 2 over ℚ<sub>p</sub>, seen as a Gestalt over the solid p-adic numbers, and let U be the part where \|x<sub>1</sub>\| ≥ 1/p or \|x<sub>2</sub>\| ≥ 1/p. Then U is not affinoid, since it has cohomology in degree 1, but as a Gestalt U is 0-affine, given by the nonconnective E<sub>∞</sub>-algebra of its global functions.
+
+**How the definition helps.** A countable colimit of Gestalten is a countable limit of Stefanich rings, and that limit is computed level by level. So the mth category of O(X) is the limit of the mth categories over the Čech nerve, and a compatible family of commutative algebras on the nerve is a commutative algebra in the limit. That is the proof for n-affine; the other cases use that the adjoints commute with base change. For schemes with the fpqc topology, the same statement for affine maps is a theorem of descent theory (our own), and in rigid geometry there is no good notion of affine map at all. In the example, three rational subsets cover X, and U meets each of them in an affinoid set or the empty set. That such classical covers are covers of Gestalten comes from the map from analytic stacks to Gestalten (our own).
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “the properties of morphisms introduced above are local with respect to the tautological topology.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
 ### An exact Liouville form makes shifted cotangent stacks closed by construction
 
 **Remember:** An exact form needs no closing homotopies.
@@ -35816,6 +35890,79 @@ $$”
 **Sources:**
 
 - [Damien Calaque, Shifted cotangent stacks are shifted symplectic, Ann. Fac. Sci. Toulouse Math. 28 (2019) 67–90](https://doi.org/10.5802/afst.1593)
+
+### Asking affineness at every level makes the diagonal lower it by exactly one
+
+**Remember:** One step to the diagonal, one level less of affineness.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14A20, 18N65. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A map f: Y → X of Gestalten is n-affine if Y is given over X by one commutative algebra in the category O(X)<sub>n+1</sub>, with all higher levels of O(Y) its iterated module categories. In the literature, 1-affineness (Gaitsgory) is a statement about one level only: sheaves of categories on Y are the modules over the category of quasi-coherent sheaves. The definition for Gestalten asks the same at every higher level.
+
+**Problem.** Let f be a map of Gestalten that is n-proper. Then f is (n+1)-affine if and only if its diagonal is n-affine. For example, over the rational numbers the classifying object Bⁿ⁺¹(ℤ/2) is not n-affine for any n ≥ 0.
+
+**How the definition helps.** With affineness asked at every level, the notion is stable under base change and diagonals, so the statement can be an equivalence and can be used in an induction (our own). One direction is a short lemma: a map that is (n+1)-affine and n-prim and has an (n+1)-affine section is n-affine. The other direction is where the work is; it uses that the map from Y to its (n+1)-affine truncation is surjective. The result extends theorems of Gaitsgory on 1-affineness and results in Stefanich's thesis. The example follows by induction from the fact that B(ℤ/2) is not 0-affine: over ℚ its algebra of functions is just ℚ, as for a point, because 2 is invertible.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “passing to the diagonal drops the level of affineness by precisely one”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [D. Gaitsgory, Sheaves of categories and the notion of 1-affineness, in Stacks and Categories in Geometry, Topology, and Algebra, Contemporary Mathematics 643 (2015) 127–225](https://doi.org/10.1090/conm/643/12899)
+
+### Asking every diagonal to be prim gives proper maps a cancellation rule
+
+**Remember:** Proper means prim, with the diagonal prim, and its diagonal prim, and so on.
+
+*Rules out counterexamples.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14A20, 18N65. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A map f: A → B of Stefanich rings is n-prim if pushforward along f is a right adjoint to pullback inside the higher categories of A, from level n+1 on. It is n-proper if f and all its iterated diagonals (the multiplication map from B ⊗<sub>A</sub> B to B, then the diagonal of that map, and so on) are n-prim.
+
+**Problem.** Let f: A → B be n-proper and let g: B → C be any map. Then g is n-proper if and only if the composite A → C is n-proper, and the same holds with n-prim in place of n-proper. Also n-proper maps are stable under base change and under countable colimits. The diagonals are needed: the notes state, without proof, that the de Rham stack of a variety over a field of characteristic 0 is 0-prim over the field, but its diagonal is not 0-prim.
+
+**How the definition helps.** The diagonals are in the definition because the proof needs them. The map g factors as B → B ⊗<sub>A</sub> C → C. The first map is a base change of A → C. The second is a base change of the diagonal of f. So g is prim once the composite and the diagonal of f are prim, and the diagonal of f is prim by definition. Separated morphisms of schemes have the same cancellation rule for the same reason (our own comparison). The work is in the stability of n-prim maps under base change and composition. An n-affine, countably presented map is n-proper, because n-affine maps are stable under diagonals.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “the notion of n-prim is not stable under passing to diagonals”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### Asking every diagonal to be suave keeps étale Stefanich algebras closed under countable limits
+
+**Remember:** Étale means suave, with the diagonal suave, and its diagonal suave, and so on.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18N65, 18B25. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A map of Stefanich rings is n-suave if pullback has a left adjoint inside the higher categories from level n+1 on, with one more adjoint for the coalgebra that results. The map is n-étale if it and all its iterated diagonals are n-suave.
+
+**Problem.** Every countable limit of n-étale algebras over a Stefanich ring A is n-étale over A, and base change commutes with these limits. So the n-étale Gestalten (Stefanich rings with the arrows reversed) over a base are closed under countable gluing; this is the key step in the theorem that they form a countable version of an ∞-topos, a category that behaves like a category of sheaves. Every bi-countably presented fpqc stack is 1-étale, so in practice one fixed small n is enough.
+
+**How the definition helps.** A limit of suave algebras is suave, but a topos also needs fibre products, and the fibre product of two maps involves their diagonals. With the diagonals in the definition, the proof shows two things: every map between n-étale Gestalten over the base is n-suave, and functions on a fibre product are the tensor product of the functions (a Künneth formula). Then the condition on diagonals holds for the limit too. The work is in that proof, which goes by descent from representable objects. Étale maps also have a cancellation rule: if f is n-étale, then g is n-étale if and only if the composite of f and g is n-étale.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “Any countable limit of n-étale Stefanich A-algebras is itself n-étale over A.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### Asking for the right adjoint inside the next level makes proper base change automatic
+
+**Remember:** An adjunction inside a 2-category survives every 2-functor.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18N10, 14F08. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let f: A → B be a map of Stefanich rings. At each level, pullback is a functor from A<sub>m</sub> to B<sub>m</sub>, and it has a right adjoint, pushforward, as a plain functor. The map f is n-prim if, for all m ≥ n+1, this adjunction exists inside the higher category A<sub>m+1</sub>: the unit map from 1 to the algebra (B/A)<sub>m</sub>, which is a map between two objects of A<sub>m+1</sub>, has a right adjoint there. Then pushforward preserves colimits and is linear over A<sub>m</sub>.
+
+**Problem.** If f: A → B is n-prim and g: A → C is any map of Stefanich rings, then the base change of f along g is n-prim, and pushforward along f commutes with base change along g at all levels m ≥ n. Composites of n-prim maps are n-prim.
+
+**How the definition helps.** An adjunction inside a 2-category is a unit, a counit and two triangle identities, so every functor of 2-categories carries it to an adjunction. Base change along g is such a functor from A<sub>m+1</sub> to C<sub>m+1</sub>. It sends the adjunction for f to the adjunction for the base change of f, and that is the base change formula. In algebraic geometry, base change and the projection formula for pushforward are separate theorems with hypotheses; here their formal part comes with the definition (our own comparison). The work is in the check that the base-changed algebras again form a Stefanich ring, with each level the endomorphisms of the unit of the next. Every n-affine and countably presented map is n-prim.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “In particular, n-prim maps are stable under base change and composition.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### Blow-ups defined by virtual Cartier divisors commute with every base change
 
@@ -35853,6 +36000,44 @@ $$”
 
 - [Jacob Lurie, Derived Algebraic Geometry XIV: Representability Theorems (2012 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XIV.pdf)
 
+### Countably generated linear categories descend along every faithfully flat cover
+
+**Remember:** Put the countability on the categories, and the covers need none.
+
+*Rules out counterexamples.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14F08, 18F20. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** For an E<sub>∞</sub>-ring A let 1Pr<sub>A</sub> be the category of D(A)-linear categories that are ℵ₁-presentable, with the linear functors that preserve colimits and ℵ₁-compact objects, and let (n+1)Pr<sub>A</sub> be the modules over nPr<sub>A</sub>. The usual definition takes all presentable D(A)-linear categories and all colimit-preserving linear functors.
+
+**Problem.** For every n ≥ 0 the functor A ↦ nPr<sub>A</sub> (with 0Pr<sub>A</sub> = D(A)) is a hypersheaf for the fpqc topology: for every faithfully flat hypercover of A, the category nPr<sub>A</sub> is the limit of the categories on the cover. There is no countability condition on the cover. With the usual definition this fails already for n = 1; the notes cite counterexamples of Zelich and of Aoki.
+
+**How the definition helps.** The size condition moves from the covers to the categories. A faithfully flat map is an ℵ₁-filtered colimit of countably presented faithfully flat maps, and in 1Pr such colimits commute with countable limits, so the theorem reduces to covers that are countably presented. For such covers the proof goes by induction on n. For n = 0 it is descent for modules, in a strong form that also gives descent along the exceptional pullback functors (the right adjoints of pushforward). For n ≥ 1 pullback has a linear left adjoint. For n = 1 the strong form for modules finishes the step; for n ≥ 2 a duality argument reduces it to level n − 1. The work is in the case n = 0, which follows arguments of Mathew.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “we do not need to put it on the fpqc covers”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [A. Mathew, The Galois group of a stable homotopy theory, Advances in Mathematics 291 (2016) 403–541](https://doi.org/10.1016/j.aim.2015.12.017)
+
+### Covers of Gestalten are the descendable maps, by a theorem and not by a choice
+
+**Remember:** A map is a cover when the unit can be built from its pushforward in finitely many steps.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18F10, 55P43. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** A map Y → X of Gestalten is surjective if it is an effective epimorphism: X is the colimit of the Čech nerve of the map. A map is 0-prim if pullback has a right adjoint inside the Stefanich ring at every categorical level above 0, and eventually suave if pullback has suitable left adjoints at all levels above some m. A commutative algebra R in a stable category with a tensor product is descendable (Mathew) if the unit object can be built from objects of the form R ⊗ M by finitely many cofibres, shifts and retracts.
+
+**Problem.** Let X be a 0-prim Gestalt whose category O(X)<sub>1</sub> is stable, and let f: Y → X be 0-prim and eventually suave. Then f is surjective if and only if the pushforward of the unit, an algebra in O(X)<sub>1</sub>, is descendable. For example, over a stable base, the closed immersion of affine schemes defined by a nilpotent ideal is a cover of Gestalten, since Mathew showed that it is descendable.
+
+**How the definition helps.** In scheme theory one first chooses which maps are covers, for example the faithfully flat ones, and then proves descent for them. For Gestalten the covers are fixed by the category, so the question of which maps are covers has a theorem as its answer. Mathew showed that descendable maps satisfy descent for modules; the theorem says that, under the conditions above, they are exactly the covers. The work is in a criterion for suave maps: f is surjective if pullback to Y detects isomorphisms, and, one level down, it is enough that the unit is a retract of an object in the image of the exceptional pushforward from Y. That step uses a lemma on retracts in presentable (∞,2)-categories, and a reduction to the case that f is 0-affine.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “Now we can also relate surjectivity to the notion of descendability of Mathew”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [A. Mathew, The Galois group of a stable homotopy theory, Advances in Mathematics 291 (2016) 403–541](https://doi.org/10.1016/j.aim.2015.12.017)
+
 ### Defining complete modules by orthogonality makes completion a left adjoint
 
 **Remember:** Complete means: only the zero map comes in from a local module.
@@ -35870,6 +36055,42 @@ $$”
 **Sources:**
 
 - [Jacob Lurie, Derived Algebraic Geometry XII: Proper Morphisms, Completions, and the Grothendieck Existence Theorem (2011 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XII.pdf)
+
+### Defining Gestalten as the opposite of Stefanich rings removes the choice of a topology
+
+**Remember:** Every Gestalt is affine, and gluing Gestalten is taking a limit of their rings.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18N65, 18F10. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A Stefanich ring is a sequence A = (A<sub>0</sub>, A<sub>1</sub>, A<sub>2</sub>, …) in which A<sub>n</sub> is a symmetric monoidal presentable (∞,n)-category (for n = 0, a commutative monoid in spaces), and A<sub>n</sub> is identified with the endomorphisms of the unit object of A<sub>n+1</sub>; an ordinary ring R gives (R, D(R), …), with D(R) the derived category of R-modules. The category Gest of Gestalten is the opposite of the category StRing of Stefanich rings, and O(X) is the Stefanich ring of a Gestalt X. This copies the definition of affine schemes as the opposite of commutative rings. For schemes one must then choose a Grothendieck topology (Zariski, étale, fpqc and others) and pass to sheaves in order to glue.
+
+**Problem.** For every Stefanich ring A and every n ≥ 0, the opposite of the category of n-étale A-algebras is a countably (∞,1)-topos, a topos in Lurie's sense in which only countable colimits are asked for (Scholze–Stefanich). Here n-étale means that pullback has well-behaved left adjoints at every categorical level above n, for the map and all its iterated diagonals. So Gestalten that are n-étale over a fixed base can be glued along countable diagrams inside the category, gluing commutes with base change, and the covers are the effective epimorphisms of this topos.
+
+**How the definition helps.** The duality between geometry and algebra holds by definition, as it does for affine schemes. The new point is that no colimits need to be added: a countable colimit of Gestalten is a countable limit of Stefanich rings, which exists and is computed level by level. The work is the theorem that such limits of n-étale algebras stay n-étale and commute with base change. For ordinary commutative rings both statements are very false. The notes name ambidexterity, the agreement of left and right adjoints of pullback one categorical level up, as the key phenomenon. Schemes and stacks map to Gestalten by X ↦ (O(X), D(X), …).
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “it is no longer necessary to choose a Grothendieck topology, or pass to sheaves”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### Defining n-affine maps as an essential image makes them closed under colimits
+
+**Remember:** An n-affine algebra is one algebra at level n; every higher level is its modules.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18N65, 18N70. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let A be a Stefanich ring. A commutative algebra R in the category A<sub>n+1</sub> gives an A-algebra: at the next level take the image in A<sub>n+2</sub> of the category of R-modules in A<sub>n+1</sub>, then do the same again, and so on. This functor from CAlg(A<sub>n+1</sub>) to Stefanich rings under A is fully faithful and is a left adjoint. An A-algebra B is n-affine if it lies in the essential image; then B is known from one algebra, written (B/A)<sub>n</sub>, in A<sub>n+1</sub>.
+
+**Problem.** The n-affine A-algebras are closed under all small colimits, in particular under tensor products. They are also stable under base change, and for maps f: A → B and g: B → C with f n-affine, g is n-affine if and only if the composite A → C is. So n-affine maps are stable under composition, base change and passage to diagonals. If B is n-affine over A, then for every m ≥ n the category B<sub>m+1</sub> is the category of modules over the algebra (B/A)<sub>m</sub> in A<sub>m+1</sub>.
+
+**How the definition helps.** A left adjoint preserves colimits, so the image of a colimit of algebras in A<sub>n+1</sub> is the colimit of the images; the notes call this step clear. Base change follows from a commutative square of such functors. The work is in the proof that the functor is fully faithful (Proposition 6.2). That proof uses that A<sub>n</sub> is the endomorphisms of the unit of A<sub>n+1</sub>, and that a functor of 2-categories keeps adjunctions. The statement about B<sub>m+1</sub> also uses that module categories over countably presented algebras are dualizable. Over the Stefanich ring of a commutative ring k, a 0-affine algebra is a commutative algebra in the derived category D(k), so the notion extends affine morphisms of schemes (our own).
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “In particular, n-affine maps are stable under composition, base change, and passage to diagonals.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### Defining quasi-coherent sheaves as a limit of module categories makes pullback automatic
 
@@ -35999,6 +36220,25 @@ $$”
 
 - [Jacob Lurie, Spectral Algebraic Geometry (2018 preprint)](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf)
 
+### From sheaves of categories upward, the Künneth formula holds for all countably glued stacks
+
+**Remember:** One level up all maps are étale; two levels up all maps are proper.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14F08, 14A20. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** For a commutative ring A let D(A) be its derived category, let 1Pr<sub>A</sub> be the category of D(A)-linear presentable categories, and let (n+1)Pr<sub>A</sub> be the modules over nPr<sub>A</sub>. These satisfy descent for faithfully flat covers. So for a stack X one defines nPr<sub>X</sub> as the limit over the affine schemes that map to X; 1Pr<sub>X</sub> is the category of sheaves of categories on X. The string (O(X), D(X), 1Pr<sub>X</sub>, 2Pr<sub>X</sub>, …) is the Stefanich ring of X.
+
+**Problem.** Let Y → X ← Y′ be maps of fpqc stacks that are countable colimits of affine schemes. For n ≥ 2 the tensor product of (n−1)Pr<sub>Y</sub> and (n−1)Pr<sub>Y′</sub> over nPr<sub>X</sub> is (n−1)Pr of the fibre product Y ×<sub>X</sub> Y′. So the functor from such stacks to Gestalten (Stefanich rings with the arrows reversed) preserves fibre products and countable colimits. The notes point out that the same formula for D, or for functions, needs strong assumptions on Y and Y′.
+
+**How the definition helps.** The reason is a gain of adjoints with the level. For a bi-countably presented map f (over each affine scheme, a countable colimit of countably presented affine schemes), pullback on nPr has a linear left adjoint when n ≥ 1, and when n ≥ 2 this left adjoint is also the right adjoint (Theorem 5.2). A pushforward that is linear and commutes with base change gives the Künneth formula by the formal argument of six-functor formalisms. General maps of countable colimits of affines are approximated by bi-countably presented ones, and the properties pass to the limit (Corollary 5.4). The work is in the affine case and in the descent theorem, which rests on arguments of Mathew. The slogan is that everything becomes affine after enough categorification. It is not literally true: the stack BⁿG<sub>m</sub> is n-affine and not (n−1)-affine.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “Thus, for n ≥ 1 “all maps are étale”, while for n ≥ 2 “all maps are proper”.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [D. Gaitsgory, Sheaves of categories and the notion of 1-affineness, in Stacks and Categories in Geometry, Topology, and Algebra, Contemporary Mathematics 643 (2015) 127–225](https://doi.org/10.1090/conm/643/12899)
+
 ### Hochschild homology is functions on the derived self-intersection of the diagonal
 
 **Remember:** Intersect the diagonal with itself using the derived fibre product.
@@ -36017,6 +36257,25 @@ $$”
 
 - [Bertrand Toën, Gabriele Vezzosi, S¹-equivariant simplicial algebras and de Rham theory, 2009, arXiv:0904.3256](https://arxiv.org/abs/0904.3256)
 - [David Ben-Zvi, David Nadler, Loop spaces and connections, Journal of Topology 5 (2012), arXiv:1002.3636](https://arxiv.org/abs/1002.3636)
+
+### In Gestalten the de Rham stack is the 0-truncation of the variety
+
+**Remember:** Nilpotent directions are homotopy, and truncation removes them.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14F40, 14F10. arXiv math.AG. Level 4: research.
+
+**Definition.** Let X be a variety over a field k of characteristic 0. Its de Rham stack X<sub>dR</sub> is the stack made from the functor that sends a k-algebra R to X(R<sub>red</sub>), where R<sub>red</sub> is R modulo its nilpotent elements; quasi-coherent sheaves on X<sub>dR</sub> are D-modules on X. In an (∞,1)-topos every object X has a 0-truncation π<sub>0</sub> X, the universal map from X to an object with no higher homotopy. Here X is regarded as a Gestalt over the Gestalt of the derived category D(k).
+
+**Problem.** The map X → X<sub>dR</sub> identifies X<sub>dR</sub> with the 0-truncation π<sub>0</sub> X in Gestalten.
+
+**How the definition helps.** In Gestalten a closed immersion defined by a nilpotent ideal is a cover, because Mathew showed that it is descendable, and descendable maps are covers. So X → X<sub>dR</sub> is surjective: every point of X<sub>dR</sub> lifts to X after such a cover. In the same way X maps onto the formal completion of the diagonal in X × X. That completion is a sub-Gestalt of X × X, so the 0-truncation of X is the quotient of X by it, and this quotient is X<sub>dR</sub>. With the fpqc topology on schemes, a nilpotent immersion is not a cover, so the de Rham stack is a separate construction there (our own). The work is in the descendability of nilpotent immersions and in the theorem that descendable maps are covers of Gestalten.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “identifies X<sub>dR</sub> as the 0-truncation X<sub>dR</sub> = π<sub>0</sub> X in Gestalten”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [A. Mathew, The Galois group of a stable homotopy theory, Advances in Mathematics 291 (2016) 403–541](https://doi.org/10.1016/j.aim.2015.12.017)
 
 ### In K-theory, the virtual class is the class of the structure sheaf
 
@@ -36054,6 +36313,24 @@ $$”
 **Sources:**
 
 - [Jacob Lurie, Derived Algebraic Geometry XIV: Representability Theorems (2012 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XIV.pdf)
+
+### Keeping every categorical level tells B²G<sub>m</sub> apart from a point
+
+**Remember:** A stack that hides at level n shows itself at level n+1.
+
+*Rules out counterexamples. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14A20, 14D23. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** The Stefanich ring of a stack X is the whole string (O(X), D(X), 1Pr<sub>X</sub>, 2Pr<sub>X</sub>, …): functions, quasi-coherent sheaves, sheaves of categories, sheaves of 2-categories, and so on. Earlier proposals for geometry built on categories keep one level only, usually D(X) with its tensor product.
+
+**Problem.** A map between countably presented presheaves on analytic rings becomes an isomorphism of analytic stacks if and only if it gives an isomorphism of Stefanich rings; the notes state this as a Fact. No fixed level is enough. Over a field k, with the étale topology, pullback along the map from B²G<sub>m</sub> to a point is an equivalence on quasi-coherent sheaves, and pullback along the map from B³G<sub>m</sub> to a point is an equivalence on sheaves of categories.
+
+**How the definition helps.** The stack BⁿG<sub>m</sub> carries a canonical invertible sheaf of linear (∞,n−1)-categories, the analogue of the tautological line bundle on BG<sub>m</sub>. It is an object of (n−1)Pr<sub>X</sub>, and the notes show for n = 2 and 3 that the levels below do not see BⁿG<sub>m</sub>. So any fixed finite number of levels misses some stack, and the definition must keep them all. With all levels kept, the passage from geometry to algebra loses no isomorphisms; the notes state this as a Fact and do not prove it there. The stack B²G<sub>m</sub> occurs in practice: a map from a scheme X to it is a class in H²(X, G<sub>m</sub>), which for regular X is a Brauer class.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “the only possibility to reflect all geometric objects in terms of (higher) algebra”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### Keeping the tensor product lets perfect complexes recover the scheme
 
@@ -36093,6 +36370,42 @@ $$”
 
 - [Jacob Lurie, Derived Algebraic Geometry V: Structured Spaces, 2009, arXiv:0905.0459](https://arxiv.org/abs/0905.0459)
 
+### On Gestalten, a line bundle with trivial swap is locally trivial
+
+**Remember:** Even shifts of the unit are trivial on a periodic cover; only the sign of the swap survives.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14C22, 55P43. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Work over the Gestalt of the derived category D(ℚ). The Picard object Pic sends a Gestalt Y to the space of invertible objects of the level-one category of O(Y), the “line bundles” on Y. For a line bundle L, the exchange of the two factors of L ⊗ L is an automorphism of square 1; this gives a map from Pic to μ<sub>2</sub>, the group of square roots of 1.
+
+**Problem.** The maps from the classifying object of G<sub>m</sub> to Pic and from Pic to μ<sub>2</sub> form a fibre sequence of sheaves of spectra on Gestalten over D(ℚ). So a line bundle whose swap is the identity is trivial on a cover. For example, the shifted complex ℚ\[2n\] is a locally trivial line bundle, and ℚ\[1\] is not.
+
+**How the definition helps.** Let L have trivial swap. Then the symmetric groups act trivially on the tensor powers of L, so the sum B of all tensor powers of L, positive and negative, is a commutative algebra, and L becomes trivial over B. The map from the Gestalt of B to the base is a cover because the unit splits off B. In scheme theory this cover is not available: for the Zariski or fpqc topology on Spec ℚ, the complex ℚ\[2\] is an invertible object that no cover makes trivial (our own). The covers of Gestalten are fixed by the category, and they include this periodic algebra. The work is in the criterion that a split unit gives a cover, and in the vanishing of the symmetric group actions, which uses that the base is rational.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “However, the proof shows that for even n, these classes are locally trivial in Gestalten.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### Open and closed immersions of Gestalten are coidempotent coalgebras and idempotent algebras
+
+**Remember:** A closed piece is an algebra with A ⊗ A = A; the open complement is what is left of the unit.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18M05, 18N65. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A map Y → X of Gestalten is an injection if its diagonal Y → Y ×<sub>X</sub> Y is an isomorphism. An open immersion is a 0-étale injection, and a closed immersion is a 0-proper injection; 0-étale and 0-proper ask that pullback has suitable left or right adjoints at every categorical level, for the map and all its diagonals. An idempotent algebra in a category with a tensor product is a commutative algebra A whose multiplication A ⊗ A → A is an isomorphism, and a coidempotent coalgebra C is one whose comultiplication C → C ⊗ C is an isomorphism.
+
+**Problem.** The n-proper injections into a Gestalt X correspond exactly to the idempotent algebras in the category O(X)<sub>n+1</sub>, and the n-étale injections correspond exactly to the coidempotent coalgebras. Let C be the coalgebra of an n-étale injection Y → X, and suppose that n ≥ 1 or that O(X)<sub>1</sub> has a zero object. Then the cofibre A of C → 1 is an idempotent algebra, and its Gestalt is the complement of Y in X: the maps S → X with S ×<sub>X</sub> Y empty.
+
+**How the definition helps.** For an injection the diagonal is an isomorphism, so the conditions on diagonals hold automatically: n-étale is the same as n-suave, and n-proper is the same as n-prim and as n-affine. The tensor square of the algebra of Y over X describes Y ×<sub>X</sub> Y, which is Y, so the algebra is idempotent; the same argument works for the coalgebra. For the complement, A ⊗ C = 0, so a map S → X factors through the Gestalt of A exactly when C vanishes on S, that is, when S misses Y. The work is in the converse: every coidempotent coalgebra comes from an injection. For schemes, open subsets come from a topology on a set of points; here they are described by algebra alone (our own).
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “An open immersion of Gestalten is a 0-étale injection.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
 ### Over an E∞-ring, the monoid ring on ℕ is a flat polynomial ring and the free algebra is not
 
 **Remember:** The free algebra on one generator carries all the symmetric groups; the monoid ℕ carries none.
@@ -36110,6 +36423,42 @@ $$”
 **Sources:**
 
 - [Jacob Lurie, Spectral Algebraic Geometry (2018 preprint)](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf)
+
+### Suave maps of Stefanich rings make limits commute with base change
+
+**Remember:** A suave algebra has a coalgebra behind it, and limits of algebras are colimits of coalgebras.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18N10, 18N65. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A map f: A → B of Stefanich rings is n-suave if, for all m ≥ n+1, the unit map from 1 to the algebra (B/A)<sub>m</sub> has a left adjoint inside the higher category A<sub>m+1</sub>, and the counit of the coalgebra that these left adjoints produce has a right adjoint. The coalgebra is the image of the unit under the left adjoint of pullback one level up. Its dual is the algebra (B/A)<sub>m</sub>, and it plays the part of homology (our own gloss).
+
+**Problem.** A countable limit of n-suave A-algebras is n-suave. For every map A → C of Stefanich rings, base change from A to C commutes with countable limits of n-suave A-algebras. The notes remark that such statements are very false for ordinary commutative rings; for example, a tensor product does not commute with infinite products (our own example).
+
+**How the definition helps.** For a suave algebra, base change is computed on the coalgebra: pull the coalgebra back and then take the dual. A limit of algebras corresponds to a colimit of coalgebras, and pullback functors preserve colimits. So the limit commutes with base change because, on the coalgebra side, it is a colimit. The work is in a lemma on presentable (∞,2)-categories: a map into a countable limit has a left adjoint when each component has one, and that left adjoint is the colimit of the component adjoints. In geometric terms, a countable colimit of n-suave Gestalten over X is again n-suave and commutes with pullback.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “At the level of usual commutative rings, such statements are very false.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### The affine line of Gestalten represents the functions at level zero
+
+**Remember:** A map to the affine line is a function, because the free algebra on x maps to any element.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 55P43, 18N70. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Over a base Gestalt X = Gest(A), the affine line A¹ is the 0-affine Gestalt of the free commutative (E<sub>∞</sub>-) algebra on one generator x over A<sub>0</sub>; 0-affine means that it is given by one commutative algebra at the lowest level. A second version, G<sub>a</sub>, is the Gestalt of the polynomial algebra over A<sub>0</sub>. The multiplicative versions GL<sub>1</sub> and G<sub>m</sub> are defined in the same way with x made invertible.
+
+**Problem.** For every Gestalt Y over X, the maps from Y to A¹ over X form the space O(Y)<sub>0</sub> of level-zero functions on Y, and the maps to GL<sub>1</sub> form its invertible elements. Both A¹ and G<sub>a</sub> are 0-affine, and hence 0-proper and 1-étale. Over ℚ the two versions agree. Over ℤ they differ: the free E<sub>∞</sub>-algebra on x contains the group homology of all symmetric groups.
+
+**How the definition helps.** A map of commutative algebras out of the free algebra on x is a choice of one element; that is the definition of free. A map from Y to a 0-affine Gestalt over X is the same as a map from its algebra to the level-zero algebra of Y over X, because the functor from algebras to Stefanich rings is left adjoint to taking that level-zero algebra. So the statement is the universal property, read in Gestalten. The other choice, the polynomial algebra G<sub>a</sub>, represents this functor only after base change to ℚ (our own). The two differ because, in homotopy theory, a strictly commuting polynomial variable is not free: in the free E<sub>∞</sub>-algebra the part of degree n is the homotopy orbits of the symmetric group Σ<sub>n</sub>.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “After base change to Q, the two versions of the polynomial algebra agree.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### The cotangent complex of a map of E∞-rings detects equivalences above π₀
 
@@ -36147,6 +36496,24 @@ $$”
 
 **Sources:** none listed.
 
+### The real number object of Gestalten is sheaves on the real line
+
+**Remember:** Build the reals by Cauchy sequences inside the topos, and get the real line as a space.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18B25, 26E40. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Every topos with an object of natural numbers has an object of Cauchy real numbers: the object of Cauchy sequences of rational numbers with a fixed rate of convergence, divided by the null sequences, all formed inside the topos. Work in Gestalten over the Gestalt of D(𝕊), the category of modules over the sphere spectrum. A space T such as ℝ gives the 1-affine Gestalt whose level-one category is the category of sheaves on T with values in D(𝕊); 1-affine means that the Gestalt is determined by that category.
+
+**Problem.** The object of Cauchy real numbers in Gestalten over D(𝕊) is the Gestalt of the category of sheaves on the real line ℝ with values in D(𝕊). It is 1-affine, and it is the image of ℝ under the functor from light condensed anima to Gestalten.
+
+**How the definition helps.** The theorem can be stated because Gestalten form a topos, in which the construction of the real numbers makes sense, and because a category of sheaves is the level-one part of a Stefanich ring. The internal object of Cauchy sequences is the Gestalt of sheaves on the space of Cauchy sequences, a closed part of a countable product of 1-affine Gestalten. Its map to the real line is surjective, because a cover of ℝ by Cantor sets factors through it, and the fibre over 0 is the object of null sequences. The work is in the descendability of the pushforward along this cover, which the notes check with a criterion of Clausen. It needs the stable base D(𝕊): over the base of spaces, the notes do not know whether the map is surjective.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “As an important example, we can identify the internal real number object.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
 ### Torsion modules and complete modules over an E∞-ring form equivalent categories
 
 **Remember:** Torsion and complete are the two orthogonals of local, so they match.
@@ -36165,6 +36532,24 @@ $$”
 
 - [W. G. Dwyer and J. P. C. Greenlees, Complete modules and torsion modules, American Journal of Mathematics 124 (2002) 199–220](https://doi.org/10.1353/ajm.2002.0001)
 - [Jacob Lurie, Derived Algebraic Geometry XII: Proper Morphisms, Completions, and the Grothendieck Existence Theorem (2011 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XII.pdf)
+
+### Working over D(k), not its connective part, makes Zariski covers into covers of Gestalten
+
+**Remember:** To glue from open pieces you need a shift, and only a stable category has one.
+
+*Rules out counterexamples.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18G80, 18F10. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let k be a field. The base Gestalt can be the Gestalt of the full derived category D(k), which is stable, or the Gestalt of its connective part D<sub>≥0</sub>(k), the complexes in non-negative homological degrees. A map of Gestalten is surjective if it is an effective epimorphism.
+
+**Problem.** Cover the affine line Spec k\[T\] by the two open sets where T ≠ 0 and where T ≠ 1. Over D<sub>≥0</sub>(k), the map from the disjoint union of the two Gestalten to the Gestalt of k\[T\] is not surjective. After base change to D(k) it is surjective.
+
+**How the definition helps.** For a surjection of this kind, the objects pushed forward from the cover must generate the target category under colimits. The module k\[T\] receives no nonzero map from a connective module over either of the two localized rings, so no colimit of such modules is k\[T\]. In D(k) the module k\[T\] is the fibre of a map between such modules, and in a stable category a fibre is a shifted cofibre, hence a colimit (our own gloss). So the choice of the base decides the outcome: over the stable base, the fpqc descent theorem shows that Zariski covers, and fpqc covers in general, become covers of Gestalten. The work is in that descent theorem, essentially due to Mathew, and in the criterion for surjectivity. Most later examples in the notes are over a stable base.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “Zariski covers are not usually covers in D<sub>≥0</sub>(k)”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### Étale maps of E∞-rings are determined by what they do on π₀
 
@@ -37033,6 +37418,24 @@ $$”
 - [S. Mukai, Duality between D(X) and D(X̂) with its application to Picard sheaves, Nagoya Mathematical Journal 81 (1981) 153–175](https://doi.org/10.1017/S002776300001922X)
 - [D. Huybrechts, Fourier–Mukai Transforms in Algebraic Geometry, Oxford University Press (2006)](https://doi.org/10.1093/acprof:oso/9780199296866.001.0001)
 
+### Covers for a six-functor formalism are covers of Gestalten
+
+**Remember:** Descent for sheaves with compact support is surjectivity after transmutation.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18F10, 14A30. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let D be a six-functor formalism on a category C, and let \[X\]<sub>D</sub> be the transmutation of X, a Gestalt whose level-one category is D(X). A family of maps Y<sub>i</sub> → X satisfies universal !-descent if, after every pullback, D(X) is the limit of the categories D on the Čech nerve of the family, taken along the exceptional pullback functors.
+
+**Problem.** If a family Y<sub>i</sub> → X satisfies universal !-descent, then the map from the disjoint union of the Gestalten \[Y<sub>i</sub>\]<sub>D</sub> to \[X\]<sub>D</sub> is an effective epimorphism. So the transmutation extends to the countably presented sheaves for the D-topology, the Grothendieck topology that Scholze's earlier six-functor lectures attach to D, and the extension preserves countable colimits and finite limits.
+
+**How the definition helps.** A 1-étale map of Gestalten is surjective exactly when a certain colimit over its Čech nerve, formed in the level-two category, is the unit. For a transmutation the level-two category is the category of kernels, which is generated by the objects that come from C. Testing the colimit against these objects gives the !-descent condition, so !-descent gives a cover. For an uncountable family, the unit is countably compact, so a countable subfamily already gives a cover. The work is in the general criterion for surjectivity of suave maps. The D-topology was first introduced as extra structure for each D; the notes remark that it was secretly the canonical topology of Gestalten.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “one was actually secretly already seeing the canonical topology on Gestalten.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
 ### Defining Hochschild homology through the category makes Hodge diagonals derived invariants
 
 **Remember:** An invariant of the category cannot tell derived equivalent varieties apart.
@@ -37088,6 +37491,25 @@ $$”
 **Sources:**
 
 - [Paul Seidel and Richard Thomas, Braid group actions on derived categories of coherent sheaves, Duke Mathematical Journal 108 (2001) 37–108](https://doi.org/10.1215/S0012-7094-01-10812-0)
+
+### Every six-functor formalism is quasi-coherent sheaves on a Gestalt
+
+**Remember:** Build the Gestalt whose level-one category is D(X), then read D back off.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 14A30, 18N65. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A six-functor formalism D on a category C of spaces gives each X a presentable category D(X) with a tensor product, with pullbacks and with pushforwards with compact support, and these satisfy base change. Its category of kernels K<sub>D</sub> has the objects of C as objects and D(X × Y) as the category of maps from X to Y. The transmutation of X is the Gestalt \[X\]<sub>D</sub> of the Stefanich ring (D(X), K<sub>D,X</sub>, …), where K<sub>D,X</sub> is the category of kernels over X and the higher terms repeat the construction. The construction is due to Stefanich.
+
+**Problem.** The functor X ↦ \[X\]<sub>D</sub> from C to Gestalten preserves finite limits. For every map f in C, the map \[f\]<sub>D</sub> is 1-étale and 1-proper. The level-one category of functions on \[X\]<sub>D</sub> is D(X), with its pullbacks and its tensor product. So the pullback and tensor part of D is the composite of the transmutation and the functor that takes a Gestalt to its level-one category, its “quasi-coherent sheaves”.
+
+**How the definition helps.** The Stefanich ring is built with D(X) at level one, so the last statement holds by construction. Before, such factorizations were found one formalism at a time, for example D-modules through the de Rham stack (our own example). With Gestalten as the geometric objects, the factorization always exists and involves no choice. The work is in showing that the iterated categories of kernels form a Stefanich ring and that fibre products go to fibre products. The second point needs the higher levels, because a Künneth formula can fail at the level of kernels. Whether the !-functors can also be read off the Gestalt is only partly answered in the notes.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “in fact completely canonical, when taking Gestalten as the notion of geometric objects”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [G. Stefanich, Categorification of sheaf theory, arXiv:2511.09553 (2025)](https://arxiv.org/abs/2511.09553)
 
 ### Point objects let Dᵇ(X) determine X with ample or anti-ample ω
 
@@ -38132,6 +38554,24 @@ $$”
 **Sources:**
 
 - [Carlo Mazza, Vladimir Voevodsky and Charles Weibel, Lecture Notes on Motivic Cohomology (2006)](https://www.claymath.org/library/monographs/cmim02.pdf)
+
+### Gestalten let motives be stated as a moduli problem of rings
+
+**Remember:** A theory of motives is an affine line: smooth, contractible, and cut into 0 and the units.
+
+*Makes the theorem clean to state or prove. Confidence: low.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14A30, 14D23. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** A Ringgestalt over a Gestalt S is a commutative ring object in Gestalten over S. The stable motivic homotopy theory SH of Morel and Voevodsky is a six-functor formalism on separated schemes of finite type over ℤ, and its transmutation gives a Gestalt \[Spec ℤ\]<sub>SH</sub>. Open and closed immersions and 1-affine maps of Gestalten are defined by adjoints in the Stefanich ring, and cohomologically smooth means 0-suave with an invertible dualizing complex, using the six-functor formalism on Gestalten from the appendix to Lecture IX.
+
+**Problem.** The Gestalt \[Spec ℤ\]<sub>SH</sub> represents the functor that sends a Gestalt S over D(𝕊) to the space of Ringgestalten R over S with two properties. First, R is 1-affine, cohomologically smooth and homologically contractible over S. Second, the zero section is a closed immersion, the inclusion of the units of R is an open immersion, and each of the two is the complement of the other. This is a theorem of Aoki, which the notes announce for his thesis.
+
+**How the definition helps.** SH is the initial six-functor formalism that is stable, satisfies excision and makes the affine line contractible (Drew–Gallauer). The conditions on R say the same things about one ring object: contractible is invariance under the affine line, and the division into 0 and the units is excision (our own reading). The statement needs a category of geometric objects in which a six-functor formalism is itself an object and in which these words have a meaning; Gestalten are such a category. The work is Aoki's proof, which is not in the notes. A first step is in the notes: \[Spec ℤ\]<sub>SH</sub> is 2-affine, and its level-two category is generated by the affine spaces, from which an injection into the moduli of Ringgestalten follows.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “giving a precise sense in which the whole theory of motives comes from Ringgestalten.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### Proper motives agree with compact supports
 
@@ -39592,6 +40032,24 @@ $$”
 **Sources:**
 
 - [Néron models of Jacobians over bases of arbitrary dimension](https://arxiv.org/abs/2103.06917v3)
+
+### Cartier duality for Gestalten is a perfect duality with no finiteness condition
+
+**Remember:** The dual is the maps into GL<sub>1</sub>, and GL<sub>1</sub> remembers invertible objects at every level.
+
+*Makes the theorem clean to state or prove.* MSC 14L15 (Group schemes), 14A30, 55P42. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Fix a Gestalt X. A spectrum object over X is a sequence M<sub>0</sub>, M<sub>1</sub>, … of commutative group objects in Gestalten over X with M<sub>n</sub> the loop object of M<sub>n+1</sub>. The spectrum object GL<sub>1</sub> sends a Gestalt Y to the invertible objects of each level of O(Y): invertible functions, line bundles, invertible sheaves of categories, and so on. The Cartier dual M\* of M is the internal object of maps from M to GL<sub>1</sub>.
+
+**Problem.** Let M be a spectrum object whose terms are all n-étale over X for some n. Then M\* exists and is again of this kind, and the map from M to the dual of M\* is an isomorphism (Scholze–Stefanich). The functor M ↦ M\* is an equivalence between the n-étale spectrum objects and the opposite of the n-proper ones. For example, over the Gestalt of D(𝕊), modules over the sphere spectrum, ℤ is Cartier dual to G<sub>m</sub>, the Gestalt of 𝕊\[t, t⁻¹\].
+
+**How the definition helps.** Classical Cartier duality needs finite flat group schemes, and Pontryagin duality needs locally compact groups (our own). Here the only condition is n-étale for some n. Two choices make this possible: spectrum objects in place of groups, so that the classifying objects of a group are included, and a target GL<sub>1</sub> that has a term at every categorical level. Given the equivalence, biduality takes three lines: maps from N to the double dual of M are pairings of N and M\* into GL<sub>1</sub>, which are maps from M\* to N\*, which are maps from N to M. The work is in the equivalence, which the notes prove in Lectures XI and XII. Its first step shows that the maps from an n-suave group G to the level-n part of GL<sub>1</sub> form the n-affine Gestalt of the homology of G at level n, made into an algebra by the group law.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “We note that this result imposes virtually no finiteness hypothesis on M!”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### Right-invariant derivations are determined by their values at the identity
 
@@ -53620,6 +54078,44 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Carsten Führmann, Direct models of the computational lambda-calculus, Electronic Notes in Theoretical Computer Science 20 (1999)](https://doi.org/10.1016/S1571-0661(04)80078-1)
 
+### Coproducts of presentable categories are products, so finite sets are 1-affine Gestalten
+
+**Remember:** Maps are left adjoints, so a colimit is a limit of the right adjoints.
+
+*True by definition.* MSC 18C35 (Accessible and locally presentable categories), 18N60, 14A30. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** In the category Pr<sup>L</sup> of presentable categories the maps are the functors that preserve colimits, and each of them has a right adjoint. So a colimit in Pr<sup>L</sup> can be computed as the limit of the same diagram with every functor replaced by its right adjoint. That this limit is again presentable is a theorem of Lurie.
+
+**Problem.** The coproduct of presentable categories C<sub>i</sub> in Pr<sup>L</sup> is their product as categories. So over any Gestalt X = Gest(A), a finite set I is the Gestalt whose nth term is the product of copies of A<sub>n</sub> indexed by I, and this Gestalt is 1-affine over X. It is 0-affine when finite sums in A<sub>1</sub> are also products, for example when A<sub>1</sub> is a derived category.
+
+**How the definition helps.** A coproduct is a colimit over a diagram with no maps, so the limit of right adjoints has no transition functors and is the product. That is the whole proof. For the second statement, shifting reduces 1-affine to 0-affine over the Gestalt of 1Pr, and in 1Pr finite coproducts are products by the first statement. Then a module over a product of two copies of the unit is a module M with two idempotents that sum to 1, so M splits as M<sub>1</sub> ⊕ M<sub>2</sub>, and modules over the product are pairs of modules. The work is in Lurie's theorem and in the shifting equivalence.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “finite sets being 0-affine when working over X = Gest(1Pr); and 1Pr is semiadditive.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press (2009)](https://doi.org/10.1515/9781400830558)
+
+### Fixing the cardinal ℵ₁ lets the category of presentable categories contain itself
+
+**Remember:** Bound the size of the generators once, and the category of categories fits inside itself.
+
+*Makes the theorem clean to state or prove.* MSC 18C35 (Accessible and locally presentable categories), 18N60, 03E10. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** An (∞,1)-category is a category in which the maps between two objects form a space. It is ℵ₁-presentable if it has all small colimits and a set of ℵ₁-compact objects from which every object is a colimit; ℵ₁-compact means, roughly, presented by countably many pieces. Let 1Pr be the (∞,1)-category of ℵ₁-presentable categories, with the functors that preserve colimits and ℵ₁-compact objects as maps.
+
+**Problem.** The (∞,1)-category 1Pr is itself ℵ₁-presentable, so it is one of its own objects. Without the fixed cardinal this fails: the category Pr<sup>L</sup> of all presentable categories and all colimit-preserving functors is not even locally small.
+
+**How the definition helps.** The fixed cardinal turns each object into small data. An ℵ₁-presentable category is determined by its small subcategory of ℵ₁-compact objects, and a map is a functor between these subcategories that preserves countable colimits (Gabriel–Ulmer duality). So 1Pr is equivalent to a category of small categories with countable colimits. The proof, due to Campion and Aoki, shows with the Barr–Beck–Lurie theorem that this category is described by algebraic structure on small (∞,1)-categories, and so it is presentable. The gain is that one can form categories of categories of categories with no tower of universes. The cost is that a colimit-preserving functor that does not preserve ℵ₁-compact objects is not a map in 1Pr (our own remark).
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “we have a “category of categories” that literally contains itself”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [K. Aoki, Higher presentable categories and limits, arXiv:2510.13503 (2025)](https://arxiv.org/abs/2510.13503)
+
 ### Define extended natural numbers as monotone sequences of bits
 
 **Remember:** The position of the first 1 is the number; no 1 means ∞.
@@ -54663,6 +55159,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### Postnikov sheaves come with a descent spectral sequence, and étale K-theory is one
+
+**Remember:** A sheaf that is the limit of its Postnikov tower can be computed from its homotopy sheaves.
+
+*Makes the theorem clean to state or prove.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 19F27, 14F20. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** An étale sheaf of spectra F is a Postnikov sheaf if it is the limit of its Postnikov tower formed in sheaves. The n-th stage of that tower keeps the homotopy sheaves π<sub>i</sub><sup>ét</sup> F for i ≤ n. Every Postnikov sheaf is hypercomplete, and under the hypotheses below the two notions agree; a general sheaf of spectra can be nonzero and still have all homotopy sheaves zero.
+
+**Problem.** Let X be a quasi-compact quasi-separated scheme of finite Krull dimension whose residue fields have bounded virtual Galois cohomological dimension. Then étale K-theory on X is a Postnikov sheaf. So there is a conditionally convergent spectral sequence from H<sup>s</sup>(X<sub>ét</sub>; π<sub>t</sub><sup>ét</sup> K) to π<sub>t−s</sub> K<sup>ét</sup>(X).
+
+**How the definition helps.** The limit of a tower of spectra always has a spectral sequence built from the layers of the tower. The layers of the sheafified Postnikov tower are shifted homotopy sheaves, whose sections compute étale cohomology. So for a Postnikov sheaf the descent spectral sequence exists by construction (our own summary of the paper's Proposition 2.13). The work is to show that étale K-theory is a Postnikov sheaf. That uses the comparison with Selmer K-theory, the norm residue theorem, and the theorem that hypercompletion agrees with Postnikov completion under these hypotheses.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “the étale sheaf of spectra K<sup>et</sup> is a Postnikov sheaf: it maps by an equivalence to the inverse limit of its (étale-sheafified) Postnikov tower”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [R. W. Thomason, Algebraic K-theory and étale cohomology, Annales scientifiques de l'École normale supérieure 18 (1985) 437–552](https://doi.org/10.24033/asens.1495)
+
 ### Principal 2-bundles let quotient families glue
 
 **Remember:** A quotient family remembers the torsor, not just the orbit.
@@ -54757,6 +55272,60 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Brian J. Day, Stephen Lack, Limits of small functors, Journal of Pure and Applied Algebra 210 (2007) 651–663, arXiv:math/0610439](https://arxiv.org/abs/math/0610439)
 
+### Smashing hypercompletion makes every module over a hypersheaf a hypersheaf
+
+**Remember:** If hypercompletion is a tensor product, modules inherit it.
+
+*Makes the theorem clean to state or prove.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 14F20, 55P42. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** Hypercompletion sends an étale sheaf of spectra to the universal hypersheaf that receives a map from it. It is called smashing if it is given by tensoring with one fixed sheaf S<sup>h</sup>, the hypercompletion of the constant sheaf on the sphere spectrum.
+
+**Problem.** Let X be a quasi-compact quasi-separated algebraic space of finite Krull dimension whose residue fields have bounded virtual Galois cohomological dimension. Then every étale sheaf of spectra on X that is a module over an étale hypersheaf of ring spectra is a hypersheaf. In particular every étale sheaf of Hℤ-modules, that is of chain complexes of abelian groups, is a hypersheaf.
+
+**How the definition helps.** Let R be a hypersheaf of ring spectra and M an R-module. If hypercompletion is tensoring with S<sup>h</sup>, then M ⊗ S<sup>h</sup> ≃ M ⊗<sub>R</sub> (R ⊗ S<sup>h</sup>) ≃ M ⊗<sub>R</sub> R ≃ M, so M is hypercomplete (our own steps). The work is the theorem that hypercompletion is smashing on such X. Clausen and Mathew prove it by bounding how the sections of a sheaf over a Galois cover are built from free pieces. An example in their paper shows that a sheaf of spectra can fail to be a hypersheaf even over a field with Galois group ℤₚ.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “Then any étale sheaf on X which is a module over an étale hypersheaf is itself an étale hypersheaf.”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+
+### The étale sheaf condition for a Galois extension is a homotopy fixed point formula
+
+**Remember:** The value on the small field is the fixed points of the value on the big field.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 19F27, 55P91. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** Let a finite group G act on a spectrum E. The homotopy fixed points E<sup>hG</sup> are the limit of E over the classifying space of G. They come with a spectral sequence from the group cohomology H<sup>s</sup>(G; π<sub>t</sub> E) to π<sub>t−s</sub> E<sup>hG</sup>.
+
+**Problem.** Let F be an étale sheaf of spectra and L/k a finite Galois extension of fields with group G. Then F(k) ≃ F(L)<sup>hG</sup>. This holds for Selmer K-theory, and it fails for algebraic K-theory in general.
+
+**How the definition helps.** For a Galois extension, L ⊗<sub>k</sub> L is a product of copies of L indexed by G. So the Čech nerve of Spec L → Spec k has in degree n a product of copies of Spec L indexed by Gⁿ, and the limit over it is the limit over the classifying space of G (our own). The sheaf condition is then the formula. The work is to prove that a given functor is an étale sheaf. For Selmer K-theory this is the theorem of Clausen and Mathew, and the formula makes its values computable from Galois cohomology.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “the sheaf condition involves infinite limits, namely homotopy fixed points for finite group actions”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+
+### A cone construction on categories realizes the cofiber of any localizing invariant
+
+**Remember:** Make the functor an inclusion with swindles, then take the quotient.
+
+*Makes the theorem clean to state or prove.* MSC 18F25 (Algebraic K-theory and L-theory (category-theoretic aspects)), 18G80, 19D55. arXiv math.KT, math.CT. Level 4: research.
+
+**Definition.** For an exact functor G: 𝒞 → 𝒟 of stable ∞-categories, Clausen builds the category cone(G) in two steps. First he glues to 𝒟 countable sums and countable products of objects of 𝒞 along G, so that 𝒞 embeds as a full subcategory. Then he takes the Verdier quotient by that copy of 𝒞.
+
+**Problem.** For every localizing invariant A there is a cofiber sequence A(𝒞) → A(𝒟) → A(cone(G)). The cone of Perf(ℤ) → Perf(ℝ) is equivalent to lc<sub>ℤ</sub>, the derived category of locally compact abelian groups.
+
+**How the definition helps.** The added sums and products vanish under every localizing invariant by Eilenberg swindles, and the enlarged category splits into them and 𝒟 by a semi-orthogonal decomposition. So the enlarged category has the same invariant as 𝒟, and the quotient by 𝒞 has the cofiber (our own summary of the proof). A Verdier quotient 𝒟/𝒞 needs G to be fully faithful, but the cone needs nothing. For a global field F, the same cone turns the cofiber of K(F) → K(𝔸<sub>F</sub>), which contains the idele class group, into the K-theory of a category with a functor to lc<sub>F</sub>. The cofiber sequence is formal; the work is the identification with lc<sub>ℤ</sub>, which uses Hoffmann and Spitzweck's computation of maps between sums of ℤ and products of ℝ/ℤ.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “To build cone(F), we enlarge D along Eilenberg swindles in such a way that F becomes fully faithful, and then we take the usual Verdier quotient.”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+
 ### Flags determine their Waldhausen quotients
 
 **Remember:** A flag determines its quotient data up to unique compatible isomorphism.
@@ -54812,6 +55381,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Friedhelm Waldhausen, Algebraic K-theory of spaces (1985)](https://doi.org/10.1007/BFb0074449)
 - [Tanner Nathan Carawan, 2-Segal maps associated to a category with cofibrations](https://arxiv.org/abs/2405.11561)
+
+### Swindles for discrete and compact groups make K-theory of locally compact groups the cofiber of K(ℤ) → K(ℝ)
+
+**Remember:** Discrete and compact groups cancel; only the real line counts.
+
+*Makes the theorem clean to state or prove.* MSC 18F25 (Algebraic K-theory and L-theory (category-theoretic aspects)), 22B05, 19F05. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** LCA is the category of second countable Hausdorff locally compact abelian groups and continuous homomorphisms. A sequence A → B → C in it is exact if A is a closed subgroup of B and C is the quotient. The stable ∞-category lc<sub>ℤ</sub> is the bounded derived category D<sup>b</sup>(LCA).
+
+**Problem.** For every localizing invariant E of ℤ-linear stable ∞-categories there is a cofiber sequence E(Perf(ℤ)) → E(Perf(ℝ)) → E(lc<sub>ℤ</sub>). In particular K(lc<sub>ℤ</sub>) is the cofiber of K(ℤ) → K(ℝ).
+
+**How the definition helps.** An Eilenberg swindle shows that a localizing invariant vanishes on a category with countable sums or countable products, because A ⊕ A ⊕ ⋯ absorbs one more copy of A. Discrete groups have countable sums and compact groups have countable products, so E sees neither. Every locally compact abelian group is built from discrete groups, compact groups and real vector spaces, and the exact sequence ℤ → ℝ → ℝ/ℤ ties the real line to both kinds (our own summary). The work is the structure theory of these groups and the computation of maps between sums of ℤ and products of ℝ/ℤ.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “The first term is discrete, and hence canonically trivialized by A using an Eilenberg swindle with direct sums; similarly the last term is compact and hence canonically trivialized by A using an Eilenberg swindle with products.”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+- [N. Hoffmann and M. Spitzweck, Homological algebra with locally compact abelian groups, Advances in Mathematics 212 (2007) 504–524](https://doi.org/10.1016/j.aim.2006.09.019)
 
 ### The motive of finite spectra corepresents K-theory
 
@@ -56494,6 +57082,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Brendan Fong, David I. Spivak, Hypergraph categories, 2018, arXiv:1806.08304](https://arxiv.org/abs/1806.08304)
 
+### Rigid tensor categories are the countably presented 1-affine Stefanich algebras that are 0-proper
+
+**Remember:** Rigid means the unit and the multiplication both have linear right adjoints.
+
+*Makes the theorem clean to state or prove.* MSC 18M05 (Monoidal categories, symmetric monoidal categories), 14A30, 18N10. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** Let A be a Stefanich ring and R a commutative algebra in A<sub>2</sub>; think of R as a linear category with a tensor product. R is rigid (Gaitsgory–Rozenblyum) if the unit map 1 → R has a right adjoint in A<sub>2</sub> and the multiplication R ⊗ R → R has a right adjoint that is linear over R ⊗ R. A map of Stefanich rings is 0-proper if it and all its iterated diagonals are 0-prim: pushforward is a right adjoint inside the higher category, from level one on.
+
+**Problem.** Let B be a countably presented 1-affine algebra over A, given by the algebra R in A<sub>2</sub>. Then B is 0-proper over A if and only if R is rigid.
+
+**How the definition helps.** Being 0-proper is an infinite list of conditions, one for each iterated diagonal. A 1-affine map already satisfies the conditions from level two on, so only the lowest level is left. There, the condition for the map itself is the adjoint of the unit, and the condition for the first diagonal is the adjoint of the multiplication. The theorem says that the list stops: once these two hold, the diagonal is 0-affine, and all further diagonals are then automatic. So the two conditions in the definition of rigid are the first two of a uniform sequence. The work is in a lemma that lowers the level of affineness of a map that has a section.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “Being 0-proper is closely related to being rigid in the sense of Gaitsgory–Rozenblyum”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [D. Gaitsgory and N. Rozenblyum, A Study in Derived Algebraic Geometry, Volume I, Mathematical Surveys and Monographs 221, American Mathematical Society (2017)](https://doi.org/10.1090/surv/221.1)
+
 ### Semicartesian monoidal categories are the right models of affine logic
 
 **Remember:** Weakening is a map to the unit; make it monoidal and the unit is terminal.
@@ -57552,6 +58159,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Jacob Lurie, Higher Topos Theory, Annals of Mathematics Studies 170 (2009), arXiv:math/0608040 (shape theory)](https://arxiv.org/abs/math/0608040)
 
+### Countable toposes let the opposite of a presentable category be a topos
+
+**Remember:** Ask Giraud's axioms only for countable colimits.
+
+*Makes the theorem clean to state or prove.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18B25, 18C35. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A countably (∞,1)-topos is a small (∞,1)-category C with finite limits and countable colimits that satisfies Giraud's axioms for countable colimits: pullback preserves countable colimits, coproducts are disjoint, and groupoid objects are effective. Equivalently, Ind<sub>ℵ₁</sub>(C), made from C by freely adding colimits of ℵ₁-filtered diagrams, is an (∞,1)-topos in Lurie's sense.
+
+**Problem.** For every Stefanich ring A and n ≥ 0, the opposite of the category of n-étale A-algebras is a countably (∞,1)-topos (Scholze–Stefanich). The whole category of Gestalten cannot be a topos in Lurie's sense: the category of Stefanich rings is presentable, so its opposite is not, and every (∞,1)-topos is presentable.
+
+**How the definition helps.** The definition keeps exactly the colimits that exist: a countable colimit of Gestalten is a countable limit of Stefanich rings, and such limits are computed level by level. The limit to countable diagrams comes from the choice of ℵ₁-presentable categories in the definition of Stefanich rings; a larger cardinal would allow larger diagrams. The notes show, by reduction to Lurie's theorem, that the usual descriptions of a topos (a left exact localization of presheaves, Giraud's axioms, and the condition on Ind<sub>ℵ₁</sub>(C)) still agree in the countable setting. Disjoint coproducts and effective groupoids only concern countable diagrams, so the main content of being a topos is kept. The work is in the theorem itself: countable limits of n-étale algebras stay n-étale and commute with base change.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “so the “essence” of being an (∞, 1)-topos is contained in the countable colimits.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press (2009)](https://doi.org/10.1515/9781400830558)
+
 ### Defining n-connected maps by orthogonality gives closure under pushouts
 
 **Remember:** Every square against a truncated map has a contractible space of lifts.
@@ -57780,6 +58406,42 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press, 2009](https://doi.org/10.1515/9781400830558)
 
+### A Stefanich ring is a string of categories, so commutative rings embed by construction
+
+**Remember:** Each level is the endomorphisms of the unit of the next level.
+
+*True by definition.* MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 14A30, 18N70. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A Stefanich ring is a sequence A = (A<sub>1</sub>, A<sub>2</sub>, A<sub>3</sub>, …) in which A<sub>n</sub> is a commutative algebra in nPr, the presentable (∞,n)-categories, together with an equivalence between A<sub>n</sub> and the endomorphisms of the unit object of A<sub>n+1</sub>, for every n. Equivalently, the category StRing of Stefanich rings is the colimit, among presentable categories, of the full embeddings CAlg(1Pr) ↪︎ CAlg(2Pr) ↪︎ … that send an algebra to its category of modules.
+
+**Problem.** The functor from CAlg(1Pr) to StRing that sends C to the string (C, modules over C in 1Pr, modules over that in 2Pr, …) is fully faithful. In particular a commutative ring R, or more generally an E<sub>∞</sub>-ring, gives the Stefanich ring (D(R), 1Pr<sub>R</sub>, 2Pr<sub>R</sub>, …), where D(R) is the derived category of R, and maps of rings are the same as maps of these Stefanich rings.
+
+**How the definition helps.** The embedding is part of the definition. A colimit of presentable categories along left adjoints is the limit along their right adjoints. Here each left adjoint is fully faithful, so the right adjoint, endomorphisms of the unit, undoes it, and the string built from C projects back to C (our own unwinding; the notes call the embedding obvious from the colimit description). The work is in the full embedding at each level, which is Lurie's theorem that an algebra can be recovered from its category of modules. The embedding of E<sub>∞</sub>-rings into CAlg(1Pr) by R ↦ D(R) is the same theorem one level down.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “an abbreviation for “Stefanich ring”, “stable ring”, and “string of categories”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### Adjoints asked inside higher categories make proper maps étale one level up
+
+**Remember:** A right adjoint whose unit and counit have right adjoints is also a left adjoint.
+
+*True by definition.* MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 18N10, 14A30. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A map of Stefanich rings is n-prim if pullback has a right adjoint inside the higher categories from level n+1 on, and n-suave if it has a left adjoint there. It is n-proper, or n-étale, if all its iterated diagonals are n-prim, or n-suave. In each case the adjoint is a map inside a higher category, so its unit and counit are maps that can have adjoints of their own.
+
+**Problem.** If f and its diagonal are n-prim, then f is (n+1)-suave. So an n-proper map is (n+1)-étale, and in the same way an n-étale map is (n+1)-proper. From level n+1 on, the left and right adjoints of pullback agree. For example, every bi-countably presented fpqc stack is 1-étale and 2-proper.
+
+**How the definition helps.** In an (∞,3)-category, suppose that a map F has a right adjoint and that the unit and counit of this adjunction have right adjoints. Then the right adjoint of F is also its left adjoint: the adjoints of the counit and of the unit are the new unit and counit. This is a formal statement with a proof of a few lines. The definitions are set up so that it applies. The unit of the adjunction one level up is the unit map one level down, which has a right adjoint because f is n-prim. The counit comes from the diagonal of f, which is n-prim by hypothesis. The work is in the translation of the counit into the diagonal, and in the general fact. The price is one categorical level.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “This phenomenon, of functors having identical left and right adjoints, is known as “ambidexterity”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
 ### Defining monoidal n-categories as degenerate higher categories makes delooping true by definition
 
 **Remember:** Squash an (n+k)-category to one point below level k.
@@ -57819,6 +58481,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [David Gepner, Rune Haugseng, Enriched ∞-categories via non-symmetric ∞-operads, Adv. Math. (2015), arXiv:1312.3178](https://arxiv.org/abs/1312.3178)
 - [John C. Baez, James Dolan, Higher-dimensional algebra and topological quantum field theory, J. Math. Phys. 36 (1995) 6073–6105, arXiv:q-alg/9503002](https://arxiv.org/abs/q-alg/9503002)
 
+### Defining presentable (∞,n)-categories as modules lets one theorem embed every level in the next
+
+**Remember:** A category one level up is a module over the category of categories one level down.
+
+*True by definition.* MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 18C35, 18N70. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** Let 1Pr be the (∞,1)-category of ℵ₁-presentable categories; it has a tensor product and it is an object of itself. For n ≥ 2 define nPr as the category of modules over (n−1)Pr inside 1Pr. So a presentable (∞,n)-category is an ℵ₁-presentable category on which (n−1)Pr acts. The definition is due to Aoki; it repairs the theory in Stefanich's thesis, in which presentable (∞,n)-categories need not have limits.
+
+**Problem.** For every n ≥ 1, the functor that sends a commutative algebra C in nPr to its category of modules Mod<sub>C</sub>(nPr) is fully faithful from CAlg(nPr) to CAlg((n+1)Pr). Its right adjoint sends D to the endomorphisms of the unit object of D.
+
+**How the definition helps.** Each nPr is again a commutative algebra in 1Pr, so one theorem of Lurie covers every level. The theorem says: for a presentable category V with a tensor product, the functor A ↦ Mod<sub>A</sub>(V) is fully faithful from commutative algebras in V to commutative algebras among the V-linear presentable categories. Take V = nPr; by definition the V-linear categories form (n+1)Pr. Nothing new is proved when n grows. The work is in Lurie's theorem and in the fact that 1Pr is an object of itself, which is what allows the definition. The classical case is that a commutative ring A is the ring of endomorphisms of the unit A in its category of modules.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “each of which is itself a symmetric monoidal κ-presentable (∞, 1)-category”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [K. Aoki, Higher presentable categories and limits, arXiv:2510.13503 (2025)](https://arxiv.org/abs/2510.13503)
+
 ### Fully dualizable objects make the cobordism hypothesis a precise statement
 
 **Remember:** Like the point: a dual, and adjoints in every dimension.
@@ -57837,6 +58518,60 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Jacob Lurie, On the Classification of Topological Field Theories, Current Developments in Mathematics 2008 (2009) 129–280, arXiv:0905.0465](https://arxiv.org/abs/0905.0465)
 - [John C. Baez, James Dolan, Higher-dimensional algebra and topological quantum field theory, J. Math. Phys. 36 (1995) 6073–6105, arXiv:q-alg/9503002](https://arxiv.org/abs/q-alg/9503002)
+
+### Limits of Stefanich rings are taken level by level
+
+**Remember:** Limits go level by level; colimits must be forced back into shape.
+
+*True by definition.* MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 18A35, 14A30. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** The category StRing of Stefanich rings is the limit of the categories CAlg(nPr) along the functors that send an algebra D in (n+1)Pr to the endomorphisms of its unit object. So a Stefanich ring is a compatible string (A<sub>1</sub>, A<sub>2</sub>, …), and a map of Stefanich rings is a compatible string of maps.
+
+**Problem.** The limit of a diagram of Stefanich rings is computed at each level: its nth term is the limit of the nth terms. Colimits do not have this property. For a tensor product of Stefanich rings, the levelwise tensor products D<sub>n</sub> only come with maps from D<sub>n</sub> to the endomorphisms of the unit of D<sub>n+1</sub>, and these maps are usually not equivalences.
+
+**How the definition helps.** Each transition functor is a right adjoint, so it preserves limits, and a limit in a limit of categories along limit-preserving functors is computed in each factor (our own; the notes state the result without proof). The work moves to colimits: one must replace D<sub>n</sub> by the endomorphisms of the unit of D<sub>n+1</sub> again and again, up to ℵ₁ times, a process that the notes call spectrification. Much of the theory then finds classes of maps (affine, prim, suave) for which this process changes only finitely many terms. The easy half has a geometric use: a countable colimit of Gestalten, the objects dual to Stefanich rings, is a countable limit of Stefanich rings, so it is computed level by level (Proposition 7.9 uses this).
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “Limits of Stefanich rings are easy to compute, as they are just limits at each level.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### Stefanich rings deloop multiplication as spectra deloop addition
+
+**Remember:** Addition lives in loops; multiplication lives in endomorphisms of the unit.
+
+*True by definition. Confidence: low.* MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 55P42, 18N70. arXiv math.AT, math.CT. Level 4: research.
+
+**Definition.** A spectrum is a sequence of pointed spaces M<sub>0</sub>, M<sub>1</sub>, … with M<sub>n</sub> equivalent to the loop space of M<sub>n+1</sub>. In the same way, a Stefanich ring can be given as a sequence of pointed objects A<sub>n</sub> of nPr with A<sub>n</sub> equivalent to the endomorphisms of the base point of A<sub>n+1</sub>. No tensor product on A<sub>n</sub> is given in advance.
+
+**Problem.** In a spectrum the addition on M<sub>0</sub> is not extra data: it comes from composing loops in M<sub>1</sub>, and it is commutative because M<sub>0</sub> is a k-fold loop space for every k. In the same way, the notes remark that the tensor product on each A<sub>n</sub> is not extra data. It comes from the description of A<sub>n</sub> as the endomorphisms of the base point of A<sub>n+1</sub>, which is in turn the endomorphisms of the base point of A<sub>n+2</sub>, and so on.
+
+**How the definition helps.** Composition of endomorphisms is a multiplication. An object that is an endomorphism object in two compatible ways has two multiplications that agree and commute, by the Eckmann–Hilton argument, and infinitely many levels give full commutativity (our own gloss). So the definition by endomorphisms gives the tensor product with no list of axioms. The notes state the equivalence of the two definitions in a remark and do not prove it. If A<sub>1</sub> is stable, then A<sub>0</sub>, the endomorphisms of the unit of A<sub>1</sub>, is an E<sub>∞</sub>-ring (a commutative ring in the sense of homotopy theory), and its multiplication arises in the same way.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “by “taking full deloopings of both addition and multiplication”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### Treating nPr as a plain presentable category lets every proof start at level zero
+
+**Remember:** Drop the first term of the string, and remember what the unit became.
+
+*True by definition.* MSC 18N65 ((∞, n)-categories and (∞,∞)-categories), 18C35, 18N70. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** In this theory nPr is treated as an (∞,1)-category, in fact as a commutative algebra in 1Pr; its higher morphisms are not part of the data. So a commutative algebra in (n+1)Pr is the same as a commutative algebra in 1Pr with a map from nPr. The shift of a Stefanich ring (A<sub>1</sub>, A<sub>2</sub>, A<sub>3</sub>, …) is (A<sub>2</sub>, A<sub>3</sub>, …).
+
+**Problem.** Shifting is an equivalence from the category of Stefanich rings to the category of Stefanich rings under the string (1Pr, 2Pr, 3Pr, …). So many statements about n-affine, n-prim or n-suave maps reduce to the case n = 0.
+
+**How the definition helps.** The proof is two lines: commutative algebras in (n+1)Pr are commutative algebras in nPr under the object nPr, and this is immediate from the definition of nPr as modules. Many proofs in the theory then begin with “by shifting, assume n = 0”. The price is that the operation depends on the foundations chosen. It uses a forgetful functor from 2Pr to 1Pr, it changes if the cardinal ℵ₁ is changed, and it does not exist for Stefanich rings over the sphere spectrum. No geometric meaning of it is known.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “the shifting operation allows us to assume without loss of generality that n = 0”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### Trimble n-categories build the fundamental n-groupoid into the definition
 
@@ -59592,6 +60327,45 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Ofer Gabber, K-theory of Henselian local rings and Henselian pairs (1992)](https://doi.org/10.1090/conm/126/00509)
 
+### K(1)-local K-theory of a ring does not change when p is inverted
+
+**Remember:** K(1)-local K-theory at p only sees the ring away from p.
+
+*Makes the theorem clean to state or prove.* MSC 19D50 (Computations of higher K-theory of rings), 19D55, 55P60. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** For a ring A, the perfect complexes whose cohomology is killed by a power of p form the kernel of Perf(A) → Perf(A\[1/p\]). Nonconnective K-theory is a localizing invariant: it turns such a kernel and quotient into a fiber sequence. So the K-theory of this kernel is the fiber of K(A) → K(A\[1/p\]).
+
+**Problem.** For every ring A, the map K(A) → K(A\[1/p\]) becomes an equivalence after K(1)-localization at p.
+
+**How the definition helps.** The localization sequence turns the theorem into a vanishing statement for one category, the complexes killed by a power of p. For A = ℤ, Quillen's dévissage identifies the K-theory of that category with K(𝔽ₚ), whose K(1)-localization is zero (our own illustration). For general A the vanishing is the theorem. Bhatt, Clausen and Mathew prove it with prismatic cohomology, and Land, Mathew, Meier and Tamme by homotopy theory. So K(1)-local K-theory cannot see the p-adic geometry of A, and Selmer K-theory adds TC to see it.
+
+**Paper or page:** [Remarks on K(1)-local K-theory](https://arxiv.org/abs/2001.11622). It says: “states that L<sub>K(1)</sub>K(R) is insensitive to inverting p on R”
+
+**Sources:**
+
+- [B. Bhatt, D. Clausen and A. Mathew, Remarks on K(1)-local K-theory, Selecta Mathematica 26 (2020), no. 3](https://doi.org/10.1007/s00029-020-00566-6)
+- [M. Land, A. Mathew, L. Meier and G. Tamme, Purity in chromatically localized algebraic K-theory, Journal of the American Mathematical Society (2024)](https://doi.org/10.1090/jams/1043)
+
+### Module structures over K(𝔽ₚ) make K(1)-local K-theory vanish in characteristic p
+
+**Remember:** A module over the zero ring is zero.
+
+*Makes the theorem clean to state or prove.* MSC 19D50 (Computations of higher K-theory of rings), 19D55, 55P60. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** K(1)-localization L<sub>K(1)</sub> at a prime p is L₁ followed by p-completion. Algebraic K-theory is multiplicative: for a commutative ring R and an R-linear stable ∞-category 𝒞, the spectrum K(𝒞) is a module over the ring spectrum K(R).
+
+**Problem.** For every 𝔽ₚ-linear stable ∞-category 𝒞, such as the perfect complexes over an 𝔽ₚ-algebra, L<sub>K(1)</sub>K(𝒞) = 0.
+
+**How the definition helps.** K(𝒞) is a module over K(𝔽ₚ), so its K(1)-localization is a module over L<sub>K(1)</sub>K(𝔽ₚ). If that ring is zero, then 1 = 0 acts on the module, and the module is zero (our own wording). So one computation for 𝔽ₚ covers every 𝔽ₚ-linear category. Quillen proved that K₀(𝔽ₚ) = ℤ and that the groups K<sub>n</sub>(𝔽ₚ) for n &gt; 0 are finite of order prime to p. So the p-completion of K(𝔽ₚ) is Hℤₚ, and L<sub>K(1)</sub>Hℤₚ = 0 because L₁Hℤₚ is rational. The work is Quillen's computation. So K(1)-local K-theory sees nothing in characteristic p, and Selmer K-theory uses TC there.
+
+**Paper or page:** [Remarks on K(1)-local K-theory](https://arxiv.org/abs/2001.11622). It says: “When A is simple p-torsion (i.e., an 𝔽ₚ-algebra), this follows from Quillen's calculation \[Qui72\] of the K-theory of finite fields, in particular that K(𝔽ₚ; ℤₚ) ≃ Hℤₚ.”
+
+**Sources:**
+
+- [B. Bhatt, D. Clausen and A. Mathew, Remarks on K(1)-local K-theory, Selecta Mathematica 26 (2020), no. 3](https://doi.org/10.1007/s00029-020-00566-6)
+- [D. Quillen, On the cohomology and K-theory of the general linear groups over a finite field, Annals of Mathematics 96 (1972) 552–586](https://doi.org/10.2307/1970825)
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+
 ### Reduction removes the constant defect
 
 **Remember:** Kill the constant \[x\] + \[1−x\], and complements become negatives.
@@ -59610,6 +60384,44 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Andrei A. Suslin, K₃ of a field and the Bloch group (1990), §1](https://www.maths.dur.ac.uk/users/herbert.gangl/Suslin_K3_Bloch_group.pdf)
 - [Wenhuan Huang, A full-rank subgroup of Bloch Groups of CM Fields (2025), Lemma 1 and Theorem 2](https://arxiv.org/abs/2507.05792v2)
+
+### A multiplicative cyclotomic trace makes Selmer K-theory multiplicative
+
+**Remember:** A pullback of rings along ring maps is a ring.
+
+*Makes the theorem clean to state or prove.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 18M05, 55P43. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** A localizing invariant E is multiplicative if it has natural maps E(𝒞) ⊗ E(𝒟) → E(𝒞 ⊗ 𝒟) that are associative, commutative and unital up to coherent homotopy. Then E(R) is a commutative ring spectrum for each commutative ring R, and E(𝒞) is a module over it when 𝒞 is R-linear.
+
+**Problem.** Selmer K-theory is multiplicative. So K<sup>Sel</sup>(R) is a commutative ring spectrum for each commutative ring R, the map K(R) → K<sup>Sel</sup>(R) is a ring map, and a pairing of categories 𝒞 ⊗ 𝒟 → ℰ gives a pairing K<sup>Sel</sup>(𝒞) ⊗ K<sup>Sel</sup>(𝒟) → K<sup>Sel</sup>(ℰ).
+
+**How the definition helps.** Selmer K-theory is a pullback of multiplicative functors along multiplicative maps, so it inherits products, and a pullback of ring spectra along ring maps is a ring spectrum (our own). K-theory, TC and the cyclotomic trace are multiplicative by the work of Blumberg, Gepner and Tabuada. L₁ is tensoring with the ring spectrum L₁𝕊, so it keeps products. The work is the multiplicativity of the trace. The product makes the Artin map statable: Clausen pairs Selmer K-theory of the category lc<sub>𝒫</sub> of locally compact modules with Selmer K-homology, through K<sup>Sel</sup>(lc<sub>𝒫</sub>) ⊗ dK<sup>Sel</sup>(lc<sub>ℤ</sub>) → dK<sup>Sel</sup>(𝒫).
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “Since K-theory, TC-theory, and the trace map between them are multiplicative with respect to the tensor product in PerfCat<sub>ℤ</sub> (\[BGT2\]), the theory K<sup>Sel</sup> of the introduction is also multiplicative.”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+- [A. J. Blumberg, D. Gepner and G. Tabuada, Uniqueness of the multiplicative cyclotomic trace, Advances in Mathematics 260 (2014) 191–232](https://doi.org/10.1016/j.aim.2014.02.004)
+
+### Away from p Selmer K-homology is the K(1)-local dual, and at p it is the dual of TC
+
+**Remember:** One corner of the pushout wins on each side of p.
+
+*True by definition.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 19F05. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** The p-adic Selmer K-homology dK<sup>Sel</sup>(𝒞) is the homotopy pushout of d<sub>K(1)</sub>K(𝒞) ← d<sub>K(1)</sub>TC(𝒞) → d<sub>TC</sub> TC(𝒞), where d<sub>K(1)</sub> and d<sub>TC</sub> are duality functors. In a pushout of spectra, if both terms on one leg vanish, or if one leg is an equivalence, then the pushout is the remaining corner.
+
+**Problem.** If 𝒞 is linear over ℤ\[1/p\], then d<sub>K(1)</sub>K(𝒞) → dK<sup>Sel</sup>(𝒞) is an equivalence. If 𝒞 is linear over 𝔽ₚ, then d<sub>TC</sub> TC(𝒞) → dK<sup>Sel</sup>(𝒞) is an equivalence.
+
+**How the definition helps.** Both claims are read off the pushout square. If 𝒞 is linear over ℤ\[1/p\], then TC(𝒞) is a module over TC(ℤ\[1/p\]), whose p-completion is zero. Both dualizing objects are p-complete, so both duals of TC(𝒞) vanish (our own step). If 𝒞 is linear over 𝔽ₚ, the K(1)-localization of the fiber of K → TC is a module over L<sub>K(1)</sub>K(𝔽ₚ) = 0, so d<sub>K(1)</sub>TC(𝒞) → d<sub>K(1)</sub>K(𝒞) is an equivalence. The work is Quillen's computation of K(𝔽ₚ). For étale-sheafified K-theory, the same split into a part away from p and a part at p rests on the theorems of Thomason and of Geisser and Hesselholt (our own comparison, after Clausen's Remark 0.5). For a ring such as ℤ, all three corners contribute, as in the definition of a Selmer group.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “Both claims are immediate from the pushout square defining dK<sup>Sel</sup>.”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+- [D. Quillen, On the cohomology and K-theory of the general linear groups over a finite field, Annals of Mathematics 96 (1972) 552–586](https://doi.org/10.2307/1970825)
 
 ### Coinvariants restore ordinary pre-Bloch groups
 
@@ -59761,6 +60573,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Thomas Nikolaus and Peter Scholze, On topological cyclic homology](https://people.mpim-bonn.mpg.de/scholze/CyclotomicSpectra.pdf)
 
+### Defined on categories, Selmer K-theory has localization sequences that sheafified K-theory lacks
+
+**Remember:** A quotient of categories gives a fiber sequence.
+
+*True by definition.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 18F25, 19E08. arXiv math.KT, math.CT. Level 4: research.
+
+**Definition.** A sequence 𝒜 → ℬ → 𝒞 of small stable ∞-categories is a Verdier sequence if 𝒜 is a full subcategory of ℬ and 𝒞 is the quotient ℬ/𝒜, up to direct summands. A localizing invariant is a functor to spectra that sends every Verdier sequence to a fiber sequence. Nonconnective algebraic K-theory and TC are localizing invariants.
+
+**Problem.** Selmer K-theory is a localizing invariant. For a commutative ring R and an element f, it gives a fiber sequence from K<sup>Sel</sup> of the perfect complexes over R that vanish over R\[1/f\], to K<sup>Sel</sup>(R), to K<sup>Sel</sup>(R\[1/f\]).
+
+**How the definition helps.** K and TC send Verdier sequences to fiber sequences. L₁ preserves fiber sequences, and a pullback of fiber sequences is a fiber sequence (our own). So Selmer K-theory inherits the property from K-theory and TC. Étale K-theory, the étale sheafification of K-theory, is defined only on schemes and their relatives, not on categories, so the statement has no meaning for it. Clausen and Mathew show that étale K-theory agrees with Selmer K-theory in degrees ≥ −1. So in those degrees étale K-theory is the homotopy of a localizing invariant.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “by definition only depends on the category of perfect complexes”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [A. J. Blumberg, D. Gepner and G. Tabuada, A universal characterization of higher algebraic K-theory, Geometry &amp; Topology 17 (2013) 733–838](https://doi.org/10.2140/gt.2013.17.733)
+
 ### Defining Hochschild homology by derived loops gives it a circle action
 
 **Remember:** Loops can be rotated, so functions on loops carry a circle action.
@@ -59798,6 +60629,45 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Zhouhang Mao, Perfectoid rings as Thom spectra, arXiv:2003.08697 (2021)](https://arxiv.org/abs/2003.08697)
 - [Bhargav Bhatt, Matthew Morrow and Peter Scholze, Topological Hochschild homology and integral p-adic Hodge theory, Publ. Math. IHÉS 129 (2019)](https://doi.org/10.1007/s10240-019-00106-9)
+
+### For p-henselian rings, K(1)-local TC is K(1)-local K-theory of the ring with p inverted
+
+**Remember:** For p-henselian rings, the middle corner of Selmer K-theory is K(1)-local K-theory of the generic fiber.
+
+*Makes the theorem clean to state or prove.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 13J15, 14F30. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** A commutative ring R is henselian along p if p lies in every maximal ideal and every root modulo p of a monic polynomial over R, at which the derivative is a unit modulo p, lifts to a root in R. K(1)-localization L<sub>K(1)</sub> at p is localization at complex K-theory followed by p-completion.
+
+**Problem.** For every commutative ring R that is henselian along p, there is a natural equivalence L<sub>K(1)</sub>TC(R) ≃ L<sub>K(1)</sub>K(R\[1/p\]).
+
+**How the definition helps.** Two theorems meet in the spectrum L<sub>K(1)</sub>K(R). Clausen, Mathew and Morrow show that the fiber of the trace K → TC, taken modulo p, is the same for R and for R/p. For the 𝔽ₚ-algebra R/p both K and TC are modules over K(𝔽ₚ), so their K(1)-localizations vanish, and so L<sub>K(1)</sub>K(R) ≃ L<sub>K(1)</sub>TC(R). Purity gives L<sub>K(1)</sub>K(R) ≃ L<sub>K(1)</sub>K(R\[1/p\]) (our own summary). So for such R, the corner L₁TC of Selmer K-theory becomes, after p-completion, the K(1)-local K-theory of R\[1/p\]. The work is in the two theorems; the proof of purity uses prismatic cohomology.
+
+**Paper or page:** [Remarks on K(1)-local K-theory](https://arxiv.org/abs/2001.11622). It says: “Let R be any commutative ring which is henselian along (p). Then there is a natural equivalence L<sub>K(1)</sub>TC(R) ≃ L<sub>K(1)</sub>K(R\[1/p\]).”
+
+**Sources:**
+
+- [B. Bhatt, D. Clausen and A. Mathew, Remarks on K(1)-local K-theory, Selecta Mathematica 26 (2020), no. 3](https://doi.org/10.1007/s00029-020-00566-6)
+- [D. Clausen, A. Mathew and M. Morrow, K-theory and topological cyclic homology of henselian pairs, Journal of the American Mathematical Society 34 (2021) 411–473](https://doi.org/10.1090/jams/961)
+
+### For p-henselian rings, Selmer K-theory at p is topological cyclic homology
+
+**Remember:** Near p, only TC survives.
+
+*Makes the theorem clean to state or prove.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 13J15, 19D50. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** A commutative ring R is p-henselian if p lies in every maximal ideal and every simple root modulo p of a monic polynomial over R lifts to a root in R. Every p-adically complete ring is p-henselian. Selmer K-theory K<sup>Sel</sup> is the homotopy pullback of L₁K → L₁TC ← TC.
+
+**Problem.** For a p-henselian commutative ring R, the map K<sup>Sel</sup>(R) → TC(R) is an equivalence after p-completion.
+
+**How the definition helps.** In a pullback square, K<sup>Sel</sup> → TC is an equivalence as soon as the opposite side L₁K → L₁TC is one. After p-completion that side is L<sub>K(1)</sub>K(R) → L<sub>K(1)</sub>TC(R), where L<sub>K(1)</sub> is L₁ followed by p-completion (our own wording). Clausen, Mathew and Morrow prove that the fiber of K → TC modulo p is the same for R and for R/p. For R/p, both terms are modules over K(𝔽ₚ), and L<sub>K(1)</sub>K(𝔽ₚ) = 0 by Quillen's computation, so their K(1)-localizations vanish. The work is in those two theorems.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “It follows that in this case, we have that the top horizontal arrow in (14) is an equivalence”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [D. Clausen, A. Mathew and M. Morrow, K-theory and topological cyclic homology of henselian pairs, Journal of the American Mathematical Society 34 (2021) 411–473](https://doi.org/10.1090/jams/961)
+- [D. Quillen, On the cohomology and K-theory of the general linear groups over a finite field, Annals of Mathematics 96 (1972) 552–586](https://doi.org/10.2307/1970825)
 
 ### Groups need no logarithmic correction
 
@@ -59852,6 +60722,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Federico Binda, Tommy Lundemo, Doosung Park and Paul Arne Østvær, Logarithmic Prismatic Cohomology via Logarithmic THH](https://arxiv.org/abs/2306.01368v2)
+
+### Localization at complex K-theory changes nothing rationally, so Selmer K-theory is K-theory rationally
+
+**Remember:** Rationally the pullback collapses back to K.
+
+*True by definition.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 55P60. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** The rationalization T<sub>ℚ</sub> of a spectrum T inverts every prime, so π<sub>n</sub>(T<sub>ℚ</sub>) = π<sub>n</sub>(T) ⊗ ℚ. Selmer K-theory K<sup>Sel</sup> is the homotopy pullback of L₁K → L₁TC ← TC, where L₁ is Bousfield localization at complex K-theory.
+
+**Problem.** For every small stable ∞-category 𝒞, the map K(𝒞) → K<sup>Sel</sup>(𝒞) is an equivalence after rationalization. So K<sub>n</sub>(𝒞) ⊗ ℚ ≅ π<sub>n</sub>(K<sup>Sel</sup>(𝒞)) ⊗ ℚ for every integer n.
+
+**How the definition helps.** Rationalization preserves homotopy pullbacks. For every spectrum T the map T<sub>ℚ</sub> → (L₁T)<sub>ℚ</sub> is an equivalence, because the fiber of T → L₁T has zero complex K-theory and hence zero rational homology. So the side TC<sub>ℚ</sub> → (L₁TC)<sub>ℚ</sub> of the rationalized square is an equivalence, and the opposite side K<sub>ℚ</sub> → (K<sup>Sel</sup>)<sub>ℚ</sub> is one too (our own steps). This depends on the choice of L₁: with K(1)-localization in its place, which kills all rational information, the pullback would not recover K rationally (our own remark). So K-theory and Selmer K-theory differ only in torsion information, which is seen after completion at a prime.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “the rationalization of K<sup>Sel</sup> is simply the rationalization of K”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
 
 ### Periodic cyclic homology ignores positive gradings, unlike cyclic homology
 
@@ -59998,6 +60886,62 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Jens Hornbostel and Doosung Park, Real Topological Hochschild Homology of Perfectoid Rings, arXiv:2310.11183 (2025)](https://arxiv.org/abs/2310.11183)
 
+### Selmer K-homology is a pushout of duals, so it turns quotients of categories into fiber sequences
+
+**Remember:** Dualize each corner of the pullback and glue.
+
+*True by definition.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 19F05, 55M05. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** Fix a prime p. Clausen defines two duality functors on spectra, d<sub>K(1)</sub> for K(1)-local spectra and d<sub>TC</sub> for modules over TC(ℤ), both close to p-adic Anderson duality, and a natural map d<sub>K(1)</sub> → d<sub>TC</sub>. The Selmer K-homology dK<sup>Sel</sup>(𝒞) of a ℤ-linear stable ∞-category 𝒞 is the homotopy pushout of d<sub>K(1)</sub>K(𝒞) ← d<sub>K(1)</sub>TC(𝒞) → d<sub>TC</sub> TC(𝒞). It dualizes the pullback that defines Selmer K-theory.
+
+**Problem.** Selmer K-homology sends every Verdier sequence ℳ → 𝒩 → 𝒫 of ℤ-linear stable ∞-categories to a fiber sequence dK<sup>Sel</sup>(𝒫) → dK<sup>Sel</sup>(𝒩) → dK<sup>Sel</sup>(ℳ). So X ↦ dK<sup>Sel</sup>(X) is a cosheaf for the Nisnevich topology on quasi-compact quasi-separated schemes.
+
+**How the definition helps.** K and TC send Verdier sequences to fiber sequences. Each duality functor is a mapping spectrum, so it turns fiber sequences around, and a pushout of fiber sequences of spectra is a fiber sequence (our own). So the property holds by construction. The theory is meant to be dual to étale-sheafified K-theory, which is not defined for a general category and so has no such property. The work is the stronger statement that Selmer K-homology is a cosheaf for the étale topology.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “which satisfies localization, i.e. it sends fiber-cofiber sequences to fiber-cofiber sequences”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+
+### Selmer K-theory changes under a nilpotent ideal exactly as K-theory does
+
+**Remember:** The gap between K and Selmer K depends only on the trace fiber.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 19D50. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** Let F be the fiber of the cyclotomic trace K → TC. Selmer K-theory K<sup>Sel</sup> is the homotopy pullback of L₁K → L₁TC ← TC. So the fiber of K<sup>Sel</sup> → TC is L₁F, and the fiber of K → K<sup>Sel</sup> is the fiber of F → L₁F (our own deduction).
+
+**Problem.** Let A be a ring and I a nilpotent ideal. Then the square with corners K(A), K<sup>Sel</sup>(A), K(A/I) and K<sup>Sel</sup>(A/I) is a homotopy pullback. So the fibers of K(A) → K(A/I) and of K<sup>Sel</sup>(A) → K<sup>Sel</sup>(A/I) agree.
+
+**How the definition helps.** The definition makes the fiber of K → K<sup>Sel</sup> a functor of F alone. The theorem of Dundas, Goodwillie and McCarthy says that F(A) → F(A/I) is an equivalence. Then L₁F and the fiber of F → L₁F are unchanged too, and a square whose horizontal fibers agree is a pullback (our own steps). Clausen and Mathew use the same argument for a connective ring spectrum A and the ring π₀(A). The work is the theorem on F.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “Using the Dundas-Goodwillie-McCarthy theorem \[DGM13\] twice, we have a homotopy pullback square”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [B. I. Dundas, T. G. Goodwillie and R. McCarthy, The Local Structure of Algebraic K-Theory, Algebra and Applications 18, Springer (2013)](https://doi.org/10.1007/978-1-4471-4393-2)
+
+### Selmer K-theory commutes with filtered colimits of rings, because TC modulo p does
+
+**Remember:** A union of rings gives the colimit of their Selmer K-theories.
+
+*Makes the theorem clean to state or prove.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 19D50. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** A functor from rings to spectra commutes with filtered colimits if its value on a filtered colimit of rings, such as an increasing union, is the colimit of its values. Algebraic K-theory has this property. Topological cyclic homology is built with an inverse limit, and it does not.
+
+**Problem.** The functor R ↦ K<sup>Sel</sup>(R) commutes with filtered colimits of rings. So the stalk of Selmer K-theory at a geometric point is its value on the strictly henselian local ring there.
+
+**How the definition helps.** A map of spectra is an equivalence if it is one rationally and modulo every prime. Rationally, Selmer K-theory is K-theory. Modulo p it is the pullback of L₁K/p → L₁TC/p ← TC/p, and L₁ commutes with all colimits, so everything rests on TC/p (our own expansion of the quoted step). The work is the theorem of Clausen, Mathew and Morrow that TC modulo p commutes with filtered colimits. It is not formal, since limits and filtered colimits of spectra do not commute in general.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “we reduce to the claim that TC/p commutes with filtered colimits for any prime p”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [D. Clausen, A. Mathew and M. Morrow, K-theory and topological cyclic homology of henselian pairs, Journal of the American Mathematical Society 34 (2021) 411–473](https://doi.org/10.1090/jams/961)
+
 ### TC⁻ over 𝕊\[z\] gives Breuil–Kisin modules
 
 **Remember:** Frobenius pullback agrees with the module once E is inverted.
@@ -60141,6 +61085,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Bjørn Dundas, Thomas Goodwillie and Randy McCarthy, The Local Structure of Algebraic K-Theory](https://doi.org/10.1007/978-1-4471-4393-2)
+
+### Where p is invertible, Selmer K-theory at p is K(1)-local K-theory
+
+**Remember:** No p in the ring, no TC at p.
+
+*True by definition.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 19F27, 55P60. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** Fix a prime p. The p-completion of a spectrum is the limit of its quotients modulo pⁿ. K(1)-localization L<sub>K(1)</sub> at p is L₁ followed by p-completion. Selmer K-theory K<sup>Sel</sup> is the homotopy pullback of L₁K → L₁TC ← TC.
+
+**Problem.** Let 𝒞 be a stable ∞-category on which p is invertible, such as the perfect complexes over a ring in which p is invertible. Then the p-completion of K<sup>Sel</sup>(𝒞) is L<sub>K(1)</sub>K(𝒞), Thomason's K(1)-local K-theory.
+
+**How the definition helps.** The definition is chosen so that, away from p, Selmer K-theory is the theory Thomason already studied. If p is invertible on 𝒞, then it is invertible on the topological Hochschild homology of 𝒞, and so on TC(𝒞). It is then invertible on L₁TC(𝒞) as well. A spectrum on which p is invertible has zero p-completion, so after p-completion only L₁K(𝒞) is left (our own steps after the first). This identification is formal. The deep input is Thomason's theorem that L<sub>K(1)</sub>K has étale descent and, for suitable schemes, is computed from étale cohomology.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “In this case, p is also invertible on THH(C) and hence on TC(C).”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [R. W. Thomason, Algebraic K-theory and étale cohomology, Annales scientifiques de l'École normale supérieure 18 (1985) 437–552](https://doi.org/10.24033/asens.1495)
 
 ### Scaling erases split square-zero ideals
 
@@ -60412,6 +61375,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Robert Thomason, Algebraic K-theory and étale cohomology (1985)](https://doi.org/10.24033/asens.1495)
 
+### Defining the Artin map by pulling back one class makes it natural in the field
+
+**Remember:** Send a locally compact module to the pullback of the fundamental class.
+
+*True by definition.* MSC 19F05 (Generalized class field theory (K-theoretic aspects)), 11R37, 19D55. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** For a ℤ-linear stable ∞-category 𝒫, lc<sub>𝒫</sub> is the category of ℤ-linear functors from 𝒫 to lc<sub>ℤ</sub>, the derived category of locally compact abelian groups. The Artin map K(lc<sub>𝒫</sub>) → dK<sup>Sel</sup>(𝒫) sends the class of a functor M: 𝒫 → lc<sub>ℤ</sub> to the pullback of the fundamental class j ∈ dK<sup>Sel</sup>(lc<sub>ℤ</sub>) along M.
+
+**Problem.** The Artin maps form a natural transformation of functors of 𝒫. So they commute with the maps induced by extensions of fields and by completion at a place. For a finite, local or global field F, the map on π₁ gives the classical Artin map to G<sub>F</sub><sup>ab</sup>, after pro-p completion and up to a sign convention.
+
+**How the definition helps.** Pullback along a functor is natural by definition. So the compatibility of Artin maps with field extensions and completions, which the classical theory proves with norm and transfer computations, costs nothing here (our own comparison). Reciprocity also costs nothing, because principal ideles act trivially in the K-theory of locally compact modules. The work is in three places: the class j, the isomorphism of π₁dK<sup>Sel</sup>(F) with the abelianized Galois group, and one check for ℚₚ that the map is the classical one.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “We define a functorial “Artin map” attached to any small ℤ-linear stable ∞-category, which in the case of perfect complexes over a global field F recovers the usual Artin map from the idele class group of F to the abelianized absolute Galois group of F.”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+
 ### Dividing out divisible elements separates Kₙ
 
 **Remember:** Divisible elements are invisible to Galois groups, so divide them out first.
@@ -60485,6 +61466,62 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Ivan Fesenko and Masato Kurihara (eds.), Invitation to Higher Local Fields, Geometry and Topology Monographs 3 (2000)](https://doi.org/10.2140/gtm.2000.3)
 - [Kazuya Kato, Existence theorem for higher local fields, in Invitation to Higher Local Fields (2000)](https://doi.org/10.2140/gtm.2000.3.165)
+
+### One class over ℤ, built from J-homomorphisms, determines every Artin map
+
+**Remember:** A real sphere and a p-adic sphere that agree over the integers.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 19F05 (Generalized class field theory (K-theoretic aspects)), 55Q50, 11R37. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** Let Pic be the spectrum of invertible modules over the p-complete sphere spectrum. The real J-homomorphism K(ℝ) → Pic sends a real vector space to the p-completed sphere that is its one-point compactification. The p-adic J-homomorphism K(ℤₚ) → Pic sends a finite free ℤₚ-module M to the invertible spectrum that controls duality for the classifying space of M.
+
+**Problem.** The two J-homomorphisms agree on K(ℤ). With the fiber sequence dK<sup>Sel</sup>(lc<sub>ℤ</sub>) → dK<sup>Sel</sup>(ℝ) → dK<sup>Sel</sup>(ℤ), this agreement gives a class j in π₀dK<sup>Sel</sup>(lc<sub>ℤ</sub>), and every Artin map is a pullback of j.
+
+**How the definition helps.** By the fiber sequence, a point of dK<sup>Sel</sup>(lc<sub>ℤ</sub>) is a point of dK<sup>Sel</sup>(ℝ) with a nullhomotopy of its image in dK<sup>Sel</sup>(ℤ). The real J-homomorphism gives the point. The p-adic J-homomorphism gives a point of the TC part of dK<sup>Sel</sup>(ℤ), and the agreement of the two over ℤ glues these into the nullhomotopy. For a lattice M in a real vector space V, both spectra describe duality on the torus V/M, which is why they agree (our own summary of a remark in the paper). The work is this product formula for J-homomorphisms, from an earlier paper of Clausen.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “Thus, to construct a point in dK<sup>Sel</sup>(lc<sub>ℤ</sub>), it is enough to construct a point in dK<sup>Sel</sup>(ℝ) and a nullhomotopy of the image of that point in dK<sup>Sel</sup>(ℤ).”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+- [D. Clausen, p-adic J-homomorphisms and a product formula, arXiv:1110.5851 (2011)](https://arxiv.org/abs/1110.5851)
+
+### The first Selmer K-homology group of a number field is its abelianized Galois group
+
+**Remember:** Degree 1 of the dual theory is the Galois group made abelian.
+
+*Makes the theorem clean to state or prove.* MSC 19F05 (Generalized class field theory (K-theoretic aspects)), 11R37, 11R34. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** For a scheme X, the group H₁(X<sub>ét</sub>; ℤₚ) is the Pontryagin dual of H¹(X<sub>ét</sub>; ℚₚ/ℤₚ). It is the largest abelian pro-p quotient of the étale fundamental group, and for a field F it is the pro-p completion of G<sub>F</sub><sup>ab</sup>, the abelianized absolute Galois group. Selmer K-homology has a spectral sequence that starts from étale homology, with an edge map e: H₁(X<sub>ét</sub>; ℤₚ) → π₁dK<sup>Sel</sup>(X).
+
+**Problem.** The edge map is an isomorphism for X = Spec F when F is a field of virtual mod p Galois cohomological dimension at most 2. So π₁dK<sup>Sel</sup>(F) is the pro-p completion of G<sub>F</sub><sup>ab</sup> when F is a finite field, a local field or a number field.
+
+**How the definition helps.** Dualizing turns the descent spectral sequence of Selmer K-theory, which starts from Galois cohomology, into one that starts from Galois homology, and H₁ sits on its edge (our own summary). Classes of higher cohomological degree could disturb the edge, and the bound 2 rules them out. So the target of the Artin map becomes a homotopy group of a functor of the category of F-vector spaces. The work is étale descent for the dual theory and the dimension bounds. For number fields these rest on the local-global principle for central simple algebras.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “coming from an etale descent spectral sequence and Galois cohomological dimension estimates on F (Theorem 2.15)”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+
+### Two Eilenberg swindles prove that principal ideles act trivially in locally compact K-theory
+
+**Remember:** F is discrete, the adeles modulo F are compact, so F<sup>×</sup> counts for nothing.
+
+*Makes the theorem clean to state or prove.* MSC 19F05 (Generalized class field theory (K-theoretic aspects)), 11R56, 22B05. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** For a global field F, lc<sub>F</sub> is the stable ∞-category of complexes of locally compact abelian groups with an action of F. The adele ring 𝔸<sub>F</sub> is an object of it. An idele a ∈ 𝔸<sub>F</sub><sup>×</sup> acts on this object by an automorphism, and an automorphism of an object has a class in π₁K(lc<sub>F</sub>).
+
+**Problem.** The map 𝔸<sub>F</sub><sup>×</sup> → π₁K(lc<sub>F</sub>) is trivial on F<sup>×</sup>. So it defines a homomorphism from the idele class group 𝔸<sub>F</sub><sup>×</sup>/F<sup>×</sup> to π₁K(lc<sub>F</sub>). Clausen states that this homomorphism is an isomorphism and leaves the proof out.
+
+**How the definition helps.** The sequence F → 𝔸<sub>F</sub> → 𝔸<sub>F</sub>/F is exact, and an element of F<sup>×</sup> acts on all three terms. By additivity, its class on 𝔸<sub>F</sub> is the sum of its classes on F and on 𝔸<sub>F</sub>/F (our own wording). F is discrete, so it has countable sums, and an Eilenberg swindle kills its class; 𝔸<sub>F</sub>/F is compact, and a swindle with countable products kills its class. So reciprocity, which here is the triviality on F<sup>×</sup>, needs no computation. For number fields, later work of Braunling, Henrard and van Roosmalen confirms that the idele class group is the first K-group of locally compact F-vector spaces. The work moved to the comparison of π₁ of Selmer K-homology with the Galois group.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “The first term is discrete and hence trivial in K-theory by an Eilenberg swindle with direct sums; the last term is compact and hence trivial in K-theory by an Eilenberg swindle with direct products.”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+- [O. Braunling, R. Henrard and A.-C. van Roosmalen, A non-commutative analogue of Clausen's view on the idèle class group, arXiv:2109.04331 (2021)](https://arxiv.org/abs/2109.04331)
 
 ### Milnor norms pass constant factors
 
@@ -60563,6 +61600,45 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [C. C. Moore, Group extensions of p-adic and adelic linear groups, Publications Mathématiques de l'IHÉS 35 (1968) 5–70](https://doi.org/10.1007/BF02698923)
 - [A. S. Merkurjev, On the torsion in K₂ of local fields, Annals of Mathematics 118 (1983) 375–381](https://doi.org/10.2307/2007033)
 - [O. Braunling, R. Henrard and A.-C. van Roosmalen, A non-commutative analogue of Clausen's view on the idèle class group, arXiv:2109.04331 (2021)](https://arxiv.org/abs/2109.04331)
+
+### A dualizing spectrum makes K(1)-local K-theory of ℚₚ its own dual
+
+**Remember:** Local duality is one equivalence of spectra, R ≃ dR.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 55M05, 11S25. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** Let Pic be the spectrum of invertible modules over the p-complete sphere spectrum, and let ω be its K(1)-localization. The dual of a spectrum X is d(X) = map(X, ω), the spectrum of maps from X to ω. For odd p this is p-adic Anderson duality on K(1)-local spectra, so π₋ₙ d(M) is built from Hom(π<sub>n</sub> M, ℤₚ) and Ext(π<sub>n−1</sub> M, ℤₚ).
+
+**Problem.** Let R be the K(1)-localization of K(ℚₚ). The p-adic J-homomorphism gives a map j: R → ω, and the map R → d(R) that sends x to the map y ↦ j(xy) is an equivalence. For odd p it follows that π₋₁R ≅ Hom(π₁R, ℤₚ): the continuous characters G → ℤₚ of the Galois group of ℚₚ are the homomorphisms from the p-completion of ℚₚ<sup>×</sup> to ℤₚ (our own reading).
+
+**How the definition helps.** Duality is defined as a mapping spectrum, so a duality theorem is the statement that one map of spectra is an equivalence, and that can be checked on homotopy groups. Clausen checks it with a descent spectral sequence for d(R), where the product becomes the cup product in the Galois cohomology of ℚₚ, so the claim becomes local Tate duality (our own summary). For odd p, the exact sequence for n = 1 has the term Ext(π₀R, ℤₚ), which vanishes because π₀R ≅ ℤₚ ⊕ ℤₚ is free. Since j sends ε to 2\[S¹\], the resulting pairing is ±2 times the reciprocity pairing ϕ(x), and 2 is a unit for odd p (our own check). The work is that classical duality and the construction of j. For p = 2 the dual differs from Anderson duality by a twist.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “Thus on K(1)-local spectra d<sub>K(1)</sub> is a W-twist of p-adic Anderson duality”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+- [D. Clausen, p-adic J-homomorphisms and a product formula, arXiv:1110.5851 (2011)](https://arxiv.org/abs/1110.5851)
+
+### A fracture square at p shows why Selmer K-theory is named after Selmer groups
+
+**Remember:** Étale classes away from p, with an integrality condition at p.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 19D55, 11R34. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** A localizing invariant is a functor from small stable ∞-categories to spectra that sends each sequence 𝒜 → ℬ → ℬ/𝒜 to a fiber sequence. K-theory, TC and Selmer K-theory are localizing invariants. For a ring R, write R̂ for its p-adic completion.
+
+**Problem.** Let R be a commutative ring in which p is not a zero divisor, and let R̂ be its p-adic completion. Then K<sup>Sel</sup>(R) is the homotopy pullback of K<sup>Sel</sup>(R\[1/p\]) → K<sup>Sel</sup>(R̂\[1/p\]) ← K<sup>Sel</sup>(R̂). For R = ℤ the three corners are K<sup>Sel</sup> of ℤ\[1/p\], ℚₚ and ℤₚ.
+
+**How the definition helps.** A localizing invariant turns R → R\[1/p\] and R̂ → R̂\[1/p\] into fiber sequences. In both, the fiber is the invariant of the perfect complexes killed by a power of p. This category is the same for R and R̂, so the square is a pullback. After p-completion, K<sup>Sel</sup>(R\[1/p\]) is K(1)-local K-theory, which Thomason's theorem relates to étale cohomology. K<sup>Sel</sup>(R̂) is TC(R̂), because R̂ is p-henselian. So a class in K<sup>Sel</sup>(R) is roughly a class of étale type away from p that meets a condition at p. A Selmer group is defined in the same way: Galois cohomology classes with a local condition at each prime (our own comparison, after the quoted remark).
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “The theory L₁K plays the role of Galois cohomology, and gluing on TC plays the role of imposing integrality conditions over Spec(ℤₚ).”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [B. Bhatt, D. Clausen and A. Mathew, Remarks on K(1)-local K-theory, Selecta Mathematica 26 (2020), no. 3](https://doi.org/10.1007/s00029-020-00566-6)
 
 ### Absolute values forget unitary monodromy
 
@@ -60709,6 +61785,26 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Armand Borel, Cohomologie de SLₙ et valeurs de fonctions zêta aux points entiers (1977)](https://www.numdam.org/item/ASNSP_1977_4_4_4_613_0/)
 
+### Defining Selmer K-theory as a pullback of three étale sheaves makes it an étale sheaf
+
+**Remember:** Glue étale K-theory away from p to TC at p.
+
+*Makes the theorem clean to state or prove.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 19D55, 14F20. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** For a scheme X, K(X) is the nonconnective algebraic K-theory spectrum of its perfect complexes, TC(X) is its topological cyclic homology, and the cyclotomic trace is a natural map K → TC. Let L₁ be Bousfield localization at complex K-theory: it keeps only what complex K-theory can detect. Selmer K-theory K<sup>Sel</sup>(X) is the homotopy pullback of L₁K(X) → L₁TC(X) ← TC(X).
+
+**Problem.** On quasi-compact quasi-separated schemes, Selmer K-theory is a sheaf for the étale topology. Algebraic K-theory itself is not.
+
+**How the definition helps.** A sheaf condition says that a map into a limit is an equivalence. Limits commute with pullbacks, so a pullback of sheaves is a sheaf (our own wording). The real work is in the three corners. L₁K and L₁TC are étale sheaves by a theorem of Clausen, Mathew, Naumann and Noel that extends work of Thomason. TC is an étale sheaf by a theorem of Geisser and Hesselholt. The other route to an étale sheaf is to sheafify K-theory, but the result no longer depends only on the category of perfect complexes.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “it follows now that the pullback K<sup>Sel</sup> is an étale sheaf”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+- [D. Clausen, A. Mathew, N. Naumann and J. Noel, Descent in algebraic K-theory and a conjecture of Ausoni–Rognes, Journal of the European Mathematical Society 22 (2020) 1149–1200](https://doi.org/10.4171/JEMS/942)
+
 ### Direct limits give function-field regulators
 
 **Remember:** Shrink to a common open subset to compare regulator classes.
@@ -60784,6 +61880,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Ningchuan Zhang, Borel’s rank theorem for Artin L-functions](https://arxiv.org/abs/2209.10044v2)
 
+### K(1)-local K-theory of ℚₚ holds the units in degree 1 and the Galois characters in degree −1
+
+**Remember:** Odd homotopy groups are first Galois cohomology groups with Tate twists.
+
+*Makes the theorem clean to state or prove.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 11S25, 11S31. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** Let G be the absolute Galois group of ℚₚ, and let ℤₚ(j) be the j-th Tate twist: the group ℤₚ, on which G acts by the j-th power of its action on the p-power roots of unity. Let R be the K(1)-localization of K(ℚₚ). Thomason's descent spectral sequence starts from the groups H<sup>s</sup>(G; ℤₚ(j)) and converges to π<sub>2j−s</sub> R.
+
+**Problem.** For n = 2j − 1 odd, π<sub>n</sub> R = H¹(G; ℤₚ(j)). So π₁R = H¹(G; ℤₚ(1)), which Kummer theory identifies with the p-completion of ℚₚ<sup>×</sup>, and π₋₁R = H¹(G; ℤₚ) is the group of continuous homomorphisms G → ℤₚ.
+
+**How the definition helps.** The field ℚₚ has cohomological dimension 2, so only s = 0, 1, 2 occur and the spectral sequence has no differentials. Each odd degree then receives exactly one group. So the two sides of local class field theory, the units of the field and the characters of its Galois group, are homotopy groups of one spectrum, two degrees apart (our own reading). The work is Thomason's theorem that K(1)-local K-theory has étale descent.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “For n = 2j − 1 odd, there is a canonical identification πₙR = H¹(BG<sub>ℚₚ</sub>; ℤₚ(j)).”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+- [R. W. Thomason, Algebraic K-theory and étale cohomology, Annales scientifiques de l'École normale supérieure 18 (1985) 437–552](https://doi.org/10.24033/asens.1495)
+
 ### Monodromy gives tame reciprocity
 
 **Remember:** Transport around a loop in a flat bundle multiplies by a scalar.
@@ -60821,6 +61936,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Vladimir Voevodsky, On motivic cohomology with ℤ/ℓ-coefficients (2011)](https://doi.org/10.4007/annals.2011.174.1.11)
+
+### On strictly henselian local rings, K-theory and Selmer K-theory agree from degree −1 up
+
+**Remember:** Locally in the étale topology, Selmer K-theory is K-theory.
+
+*Makes the theorem clean to state or prove.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 13J15, 19D50. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** A local ring A is strictly henselian if its residue field is separably closed and every simple root in the residue field of a monic polynomial over A lifts to a root in A. These rings are the stalks of the étale topology: the stalk of an étale sheaf at a geometric point is its value on such a ring, when the sheaf commutes with filtered colimits.
+
+**Problem.** Let A be a strictly henselian local ring with residue field k. Then K(A) → K<sup>Sel</sup>(A) is an isomorphism on homotopy groups in degrees ≥ −1. For a prime p, the p-completion of K<sup>Sel</sup>(A) is the p-completion of TC(A) if k has characteristic p, and is non-canonically equivalent to p-completed complex K-theory KU if not.
+
+**How the definition helps.** At residue characteristic p, A is p-henselian, so K<sup>Sel</sup>(A) is TC(A) after p-completion. Clausen, Mathew and Morrow identify this with p-completed connective K-theory. For other p, Gabber–Suslin rigidity moves the question to the complex numbers. There Suslin's theorem gives connective complex K-theory ku modulo p, and ku → KU is an isomorphism in degrees ≥ 0. Degree −1 needs two more facts: the map is a rational equivalence, and K<sub>−1</sub>(A) = 0 by a theorem of Drinfeld. The work is in the rigidity theorems.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “Then the map K(A) → K<sup>Sel</sup>(A) is an isomorphism on homotopy in degrees ≥ −1.”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [D. Clausen, A. Mathew and M. Morrow, K-theory and topological cyclic homology of henselian pairs, Journal of the American Mathematical Society 34 (2021) 411–473](https://doi.org/10.1090/jams/961)
 
 ### Picard–Fuchs operators remove period choices
 
@@ -60933,6 +62067,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [A shifted Mahler measure identity for Boyd's family, Lemma 2.1](https://arxiv.org/abs/2202.09974)
 - [Yang, Liu and Tang, A Mahler Measure Identity Involving a Genus 2 Family, Section 1](https://ccj.pku.edu.cn/Article/DownLoad?id=364490499&type=ArticleFile)
 
+### Tate twists name the homotopy sheaves that Selmer K-theory adds to TC
+
+**Remember:** In even degree 2q the extra sheaf is the q-th Tate twist, away from p.
+
+*Makes the theorem clean to state or prove.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 14F20, 19D55. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** On schemes where p is invertible, the Tate twist ℤ/pⁿ(q) is the étale sheaf μ<sup>⊗q</sup>, the q-th tensor power of the sheaf μ of pⁿ-th roots of unity, with the dual sheaf used for q &lt; 0. For an étale sheaf of spectra F, the homotopy sheaf π<sub>d</sub><sup>ét</sup> F is the sheafification of U ↦ π<sub>d</sub> F(U).
+
+**Problem.** On every quasi-compact quasi-separated scheme X, the map π<sub>d</sub><sup>ét</sup>(K<sup>Sel</sup>/pⁿ) → π<sub>d</sub><sup>ét</sup>(TC/pⁿ) is surjective. Its kernel is zero for odd d. For d = 2q it is the sheaf ℤ/pⁿ(q) on the open set where p is invertible, extended by zero to X.
+
+**How the definition helps.** A bare group ℤ/pⁿ would lose the Galois action, and the twist records it, so one formula holds on every X. On a stalk of residue characteristic different from p, Selmer K-theory modulo pⁿ is complex K-theory modulo pⁿ, which repeats with period 2. Its group in degree 2 maps by the Bockstein isomorphism to the pⁿ-th roots of unity, because units of a local ring are its K₁. On a stalk of residue characteristic p, Selmer K-theory modulo pⁿ is TC modulo pⁿ, so the kernel is zero there. The work is the computation of the stalks.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “For d = 2q even, F<sub>d</sub> = j<sub>!</sub>ℤ/pⁿℤ(q) with j the open inclusion of the characteristic ≠ p locus of X into X.”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+
 ### Tate twists repeat K-group p-ranks
 
 **Remember:** A twist’s weight matters only modulo the order of the cyclotomic action.
@@ -61005,6 +62157,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [A. B. Goncharov and D. Rudenko, Motivic correlators, cluster varieties and Zagier’s conjecture on ζ of F at 4](https://annals.math.princeton.edu/articles/22927)
 
+### The local invariant of the Brauer group is a square-zero class in K(1)-local K-theory of ℚₚ
+
+**Remember:** Character times unit equals the invariant class ε, and ε² = 0.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 11S25, 11S31. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** Let G be the absolute Galois group of ℚₚ and R the K(1)-localization of K(ℚₚ). The group π₀R is an extension of H⁰(G; ℤₚ) = ℤₚ by H²(G; ℤₚ(1)). The invariant map of local class field theory identifies H²(G; ℤₚ(1)) with ℤₚ, and ε is the class that goes to 1.
+
+**Problem.** The ring π₀R is ℤₚ\[ε\]/ε². The class ε is the product f · \[p\], where f ∈ π₋₁R is the unramified character that sends Frobenius to 1, and \[p\] ∈ π₁R is the class of the unit p of ℚₚ.
+
+**How the definition helps.** Thomason's spectral sequence is multiplicative, so products in the homotopy of R are cup products in Galois cohomology. The class ε lies in filtration 2 of the spectral sequence, so ε² lies in filtration 4. That part is zero because G has cohomological dimension 2, so ε² = 0. The cup product of the unramified character with the Kummer class of p is the class with invariant 1; this is the standard computation of the invariant of a cyclic algebra (our own summary). More generally, Clausen finds \[x\] · \[ϕ\] = ϕ(x) ε for units x of ℤₚ and characters ϕ of ℤₚ<sup>×</sup>. So the reciprocity pairing of characters with units becomes multiplication in a ring spectrum. The work is local class field theory.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “The ring π₀R is ℤₚ\[ε\]/ε².”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+
 ### Three tame symbols prove the Steinberg relation
 
 **Remember:** Transport scalars around loops of a flat bundle form the regulator.
@@ -61060,6 +62230,44 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Ningchuan Zhang, Borel's rank theorem for Artin L-functions](https://arxiv.org/abs/2209.10044)
 - [Armand Borel, Cohomologie de SLₙ et valeurs de fonctions zêta aux points entiers (1977)](https://www.numdam.org/item/ASNSP_1977_4_4_4_613_0/)
+
+### Virtual cohomological dimension bounds the degrees where K-theory differs from Selmer K-theory
+
+**Remember:** Above the Galois dimension, K-theory already has étale descent.
+
+*Makes the theorem clean to state or prove.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 12G10, 19D50. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** The mod p cohomological dimension of a field k is the largest n for which Hⁿ(G, M) ≠ 0 for some p-primary torsion module M of the absolute Galois group G. The virtual dimension vcdₚ(k) is the same number for k with a square root of −1 adjoined. It differs from the first only when p = 2 and k has an ordering, which gives G an element of order 2.
+
+**Problem.** Let k be a field, p a prime that is not the characteristic of k, and d = vcdₚ(k). Then the fiber of K(k) → K<sup>Sel</sup>(k), localized at p, has homotopy groups only in degrees ≤ d − 4. A number field F has d = 2 for every p, so K<sub>n</sub>(F) ≅ π<sub>n</sub> K<sup>Sel</sup>(F) for all n ≥ 0 (our own corollary).
+
+**How the definition helps.** The number d is the degree above which Galois cohomology vanishes, and above it the layers of K-theory modulo p become étale sheaves. The fiber of K → K<sup>Sel</sup> is torsion, because the map is a rational equivalence, so it is enough to bound it modulo p. Modulo p, K<sup>Sel</sup>(k) is K(1)-local K-theory. The norm residue theorem of Voevodsky and Rost identifies the layer of weight n of K-theory modulo p with étale cohomology cut off above degree n, and for n ≥ d nothing is cut off. For p = 2 and a field with an ordering, the proof also needs the nilpotence of the Hopf map. The result is essentially due to Rosenschon and Østvær, and the work is the norm residue theorem.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “The map K(k)<sub>(p)</sub> → K<sup>Sel</sup>(k)<sub>(p)</sub> induces an equivalence on (d − 2)-connective covers: more precisely, its homotopy fiber is concentrated in degrees ≤ d − 4.”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [A. Rosenschon and P. A. Østvær, The homotopy limit problem for two-primary algebraic K-theory, Topology 44 (2005) 1159–1179](https://doi.org/10.1016/j.top.2005.04.004)
+
+### Étale K-theory, the sheafification of K-theory, is Selmer K-theory in degrees ≥ −1
+
+**Remember:** Sheafify K-theory and you get, nearly, an explicit pullback.
+
+*Makes the theorem clean to state or prove.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 19E08, 14F20. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** Étale K-theory K<sup>ét</sup> is the étale sheafification of the presheaf of spectra X ↦ K(X). It is the universal étale sheaf of spectra with a map from K. Sheafification of spectra has no simple formula: it is a transfinite iteration of Čech constructions.
+
+**Problem.** For every quasi-compact quasi-separated scheme X, the natural map K<sup>ét</sup>(X) → K<sup>Sel</sup>(X) is an isomorphism on homotopy groups in degrees ≥ −1.
+
+**How the definition helps.** Selmer K-theory is an étale sheaf with a map from K, so the universal property of sheafification gives the map K<sup>ét</sup> → K<sup>Sel</sup> at once (our own wording). The theorem then replaces an object with no formula by an explicit pullback that depends only on the category of perfect complexes. So, in degrees ≥ −1, étale K-theory regains what sheafification seemed to destroy, such as pushforwards along proper maps and a meaning for a general category. The work is the comparison on stalks, the control of hypercompleteness, and a reduction to schemes of finite type over ℤ.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “Our main results show that étale K-theory is very close to a noncommutative invariant called Selmer K-theory, which is defined at the level of categories.”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
 
 ### Larger residue fields preserve Witt presentations
 
@@ -128302,6 +129510,24 @@ a parallelogram.”
 
 **Sources:** none listed.
 
+### As a sheaf on Gestalten, GL<sub>1</sub> is the Brown–Comenetz dual of the sphere
+
+**Remember:** Take GL<sub>1</sub> as a sheaf, not its global sections, and the expected dual appears.
+
+*Makes the theorem clean to state or prove.* MSC 55P42 (Stable homotopy theory, spectra), 14A30, 81T45. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** Over the complex numbers, GL<sub>1</sub> is the spectrum object in Gestalten that sends Y to the invertible objects of every level of O(Y). Its global sections form the spectrum of invertible ℂ-linear higher categories: nonzero numbers, invertible complexes, invertible linear categories, and so on. The Brown–Comenetz dual of the sphere spectrum 𝕊 with values in ℂ× is the spectrum whose homotopy group in degree −n is the group of homomorphisms from π<sub>n</sub> 𝕊 to ℂ×.
+
+**Problem.** Inside Gestalten over D(ℂ), the object of maps from ℤ to GL<sub>1</sub> is G<sub>m</sub>, and for all n &gt; 0 the homotopy sheaf π<sub>−n</sub> GL<sub>1</sub> is the finite group of homomorphisms from π<sub>n</sub> 𝕊 to ℂ×. The global sections give a different answer: their π<sub>−1</sub> is ℤ, generated by the shift ℂ\[1\], and their π<sub>−2</sub> is 0 by a theorem of Stefanich, while π<sub>1</sub> 𝕊 and π<sub>2</sub> 𝕊 are both ℤ/2.
+
+**How the definition helps.** Physicists expect invertible topological field theories with values in higher linear categories to be classified by the Brown–Comenetz dual. The spectrum of global sections does not match this: π<sub>−1</sub> is too large, because the shifts ℂ\[n\] are invertible complexes not isomorphic to the unit, and π<sub>−2</sub> is too small. As a sheaf on Gestalten the answer is the expected one. In degree −1 this generalizes the computation of Pic, where the even shifts become trivial on a cover by a periodic ring. The first statement is Cartier duality between ℤ and G<sub>m</sub>, and that duality theorem holds the work. The homotopy sheaves then follow from a general fact about Brown–Comenetz duality, because the higher homotopy of G<sub>m</sub> is rational.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “rather at GL<sub>1</sub> as a sheaf on Gestalten, we get the expected answer”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
 ### Defining stabilization as a limit makes it commute with functor categories
 
 **Remember:** Loops in a functor category are taken pointwise, so stabilize pointwise.
@@ -128870,6 +130096,25 @@ a parallelogram.”
 
 - [Linus Bao, Christy Hazel, Tia Karkos, Alice Kessler, Austin Nicolas, Kyle Ormsby, Jeremie Park, Cait Schleff, Scotty Tilton, Transfer systems for rank two elementary abelian groups: characteristic functions and matchstick games, Tunisian J. Math. 7 (2025) 167–191, arXiv:2310.13835](https://doi.org/10.2140/tunis.2025.7.167)
 - [Andrew J. Blumberg, Michael A. Hill, Operadic multiplications in equivariant spectra, norms, and transfers, Adv. Math. 285 (2015) 658–708](https://doi.org/10.1016/j.aim.2015.07.013)
+
+### Complex K-theory cannot see the mod p Eilenberg–MacLane spectrum, so L₁ kills its modules
+
+**Remember:** L₁ of X is zero exactly when KU ⊗ X is zero.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 55P60 (Localization and completion in homotopy theory), 55N22, 55N15. arXiv math.AT, math.KT. Level 4: research.
+
+**Definition.** A spectrum X is acyclic for complex K-theory KU if KU ⊗ X = 0. The localization L₁ kills exactly the acyclic spectra: X → L₁X is the universal map to a spectrum that receives no nonzero map from an acyclic one, and L₁X = 0 exactly when X is acyclic.
+
+**Problem.** The Eilenberg–MacLane spectrum H𝔽ₚ is acyclic for KU. So L₁ sends every module over H𝔽ₚ to zero, and L₁Hℤ = Hℚ.
+
+**How the definition helps.** The definition of L₁ reduces the claim to the one equation KU ⊗ H𝔽ₚ = 0, but the definition does not prove it. A formal group law is a power series F(x, y) that behaves like addition, and each complex-oriented ring spectrum carries one. The ring spectrum KU ⊗ H𝔽ₚ carries two that are isomorphic: the multiplicative law x + y + uxy from KU, with u the invertible Bott class, and the additive law x + y from H𝔽ₚ. The ring is an 𝔽ₚ-algebra, so the p-series, the sum of p copies of x, is 0 for the additive law and u<sup>p−1</sup>xᵖ for the multiplicative law. An isomorphism of formal group laws matches the p-series, so u<sup>p−1</sup> = 0, and the ring is zero because u is a unit (our own argument, which is standard). A module M over H𝔽ₚ is a retract of H𝔽ₚ ⊗ M, so KU ⊗ M = 0 as well (our own). The fiber of Hℤ → Hℚ is a shift of H(ℚ/ℤ), a colimit of spectra Hℤ/pⁿ built from H𝔽ₚ by extensions. L₁ commutes with colimits, so it kills this fiber, and Hℚ is already local (our own).
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “L₁ annihilates the thick subcategory of Sp generated by 𝔽ₚ-modules”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [A. K. Bousfield, The localization of spectra with respect to homology, Topology 18 (1979) 257–281](https://doi.org/10.1016/0040-9383(79)90018-1)
 
 ### Defining invertibility with the K(n)-local smash product gives an algebraic test
 

@@ -7506,6 +7506,24 @@
 
 - [Tom Weston, The idelic approach to number theory, lecture notes (undated)](https://drive.google.com/file/d/1PK0lPR7yq-1s1aooX4ZLr_zY4s2Ej36z/view)
 
+### Defining absolute values by Haar measure gives the product formula with no computation
+
+**Remember:** Size is how much a map stretches Haar measure.
+
+*True by definition. Confidence: medium.* MSC 11R56 (Adèle rings and groups), 28C10, 22B05. arXiv math.NT, math.KT. Level 3: graduate.
+
+**Definition.** An automorphism α of a locally compact abelian group A multiplies Haar measure by a constant \|α\| &gt; 0, its modulus: μ(αS) = \|α\| μ(S). If α preserves a closed subgroup B, then the modulus on A is the product of the moduli on B and on A/B. On a discrete group and on a compact group every automorphism has modulus 1. For a place v of a global field F, define \|x\|<sub>v</sub> as the modulus of multiplication by x on the completion F<sub>v</sub>.
+
+**Problem.** For a global field F and x ∈ F<sup>×</sup>, the product of \|x\|<sub>v</sub> over all places v is 1.
+
+**How the definition helps.** The usual proof factors x into prime ideals and checks the formula place by place. With the modulus, no valuation is computed. Multiplication by x on the adeles 𝔸<sub>F</sub> has modulus equal to the product of the \|x\|<sub>v</sub>, a finite product because x is a unit at almost every place. It preserves the discrete subgroup F, and the quotient 𝔸<sub>F</sub>/F is compact, so its modulus is 1 · 1 = 1 (our own steps, after Tate). The work is the existence and uniqueness of Haar measure, the fact that F is discrete in 𝔸<sub>F</sub> with compact quotient, and, to compare with the usual formula, the agreement of \|x\|v with the normalized absolute value. Clausen's argument for the idele class group has the same form, and Haar measure gives his isomorphism π₁K(lc{ℤ}) ≅ ℝ<sub>&gt;0</sub>.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “this argument takes the same form as Tate's observation (\[Ta\] Theorem 4.3.1) that the theory of Haar measures formally implies the product formula for valuations of a global field”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+
 ### Finite ideles recover ideal classes
 
 **Remember:** Forget the local units and keep the prime exponents.
@@ -13000,6 +13018,24 @@
 **Sources:**
 
 - [Thomas Rüd, Alan Bu, A Projective Twist on the Hasse Norm Theorem](https://arxiv.org/abs/2410.11159v1)
+
+### Functoriality and the finite field case determine all Artin maps
+
+**Remember:** Say where Frobenius goes, demand compatibility, and nothing is left to choose.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11R37 (Class field theory), 11S31, 19F05. arXiv math.NT, math.KT. Level 4: research.
+
+**Definition.** Write C<sub>F</sub> for the idele class group 𝔸<sub>F</sub><sup>×</sup>/F<sup>×</sup> if F is a global field, for F<sup>×</sup> if F is a local field, and for ℤ if F is a finite field. A system of Artin maps is a homomorphism C<sub>F</sub> → G<sub>F</sub><sup>ab</sup> for each such field, compatible with finite extensions through the norm, with completion of a global field at a place, and with passage from a nonarchimedean local field to its residue field.
+
+**Problem.** There is at most one system of Artin maps in which, for every finite field, 1 ∈ ℤ goes to the Frobenius element. The existence of this system is equivalent to the Artin reciprocity law.
+
+**How the definition helps.** Treating finite, local and global fields together turns uniqueness into a density argument. Compatibility with the norm makes each map continuous, because norm subgroups are open. Uniformizers at unramified primes must go to Frobenius elements, by compatibility with completion and with the residue field. These uniformizers generate a dense subgroup of the idele class group, so continuity fixes the map (our own summary of the standard argument). So to identify a new construction with the classical Artin map, it is enough to check functoriality and one normalization. Clausen's maps are functorial by definition. He checks the normalization on the units of ℤₚ with the cyclotomic character, and finds the p-completed negatives of the usual maps, a matter of sign convention. The work is existence.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “Together with a certain functoriality in F, this uniquely determines the whole system of maps Art<sub>F</sub>, for all fields F as above.”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
 
 ### Local unit intersections join ring class fields
 
