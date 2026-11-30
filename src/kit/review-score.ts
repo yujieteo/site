@@ -39,8 +39,8 @@ export interface ReviewPeer {
 }
 
 // Match the directory's mixture of venue types and guide visibility within each cuisine.
-// These uniform-within-cell weights minimize KL divergence from equal rated-peer weights.
-export function rankCuisinePeers(rows: ReviewPeer[], family: number, unknown: number, block: number, contamination: number): void {
+// Each group contributes its observed wins plus a KL-discounted estimate for its missing peers.
+export function rankCuisinePeers(rows: ReviewPeer[], family: number, unknown: number, block: number, contamination: number, extrapolate = true): void {
   type Cell = { total: number; observed: ReviewPeer[] };
   const groups = new Map<number, Map<string, Cell>>();
   const cellOf = (r: ReviewPeer) => r.kind + (r.named ? "/guide" : "/other");
@@ -90,7 +90,7 @@ export function rankCuisinePeers(rows: ReviewPeer[], family: number, unknown: nu
       wins += cellWins;
       // Only extrapolate to unobserved peers. Choose the least favourable win rate
       // within a KL radius of log(20)/sampled around the observed cell fraction.
-      const cautiousRate = lowerProbability(cellWins / sampled, Math.log(20) / sampled);
+      const cautiousRate = extrapolate ? lowerProbability(cellWins / sampled, Math.log(20) / sampled) : 0;
       weightedWins += cellWins + (n - sampled) * cautiousRate;
     }
     if (rated && total) row.comparison = { adjusted: Math.floor(1000 * weightedWins / total) / 10, wins, losses, total, rated };
