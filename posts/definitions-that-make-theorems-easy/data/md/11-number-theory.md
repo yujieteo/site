@@ -2293,6 +2293,24 @@
 - [A. Thue, Über Annäherungswerte algebraischer Zahlen, J. reine angew. Math. 135 (1909) 284–305](https://doi.org/10.1515/crll.1909.135.284)
 - [E. Bombieri and W. M. Schmidt, On Thue's equation, Invent. Math. 88 (1987) 69–81](https://doi.org/10.1007/BF01405092)
 
+### The S-integral points of the projective line minus three points are the solutions of the S-unit equation, and there are finitely many
+
+**Remember:** Solve u + v = 1 with u and v both S-units: numbers whose prime factors all lie in S.
+
+*Makes the theorem clean to state or prove.* MSC 11D61 (Exponential Diophantine equations), 14G05, 11R27. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let K be a number field and S a finite set of prime ideals of its ring of integers. The ring of S-integers 𝒪<sub>S</sub> holds the elements of K whose denominators involve only primes of S. An S-unit is an invertible element of 𝒪<sub>S</sub>: a nonzero x whose principal ideal is a product of powers of primes of S. The S-unit equation is u + v = 1, to be solved with u and v both S-units. For K = ℚ and S = {2} the S-units are the numbers ±2ⁿ, and the solutions (u, v) are (2, −1), (−1, 2) and (1/2, 1/2).
+
+**Problem.** The S-unit equation has only finitely many solutions. In geometric words: for every S, the projective line over K minus the points 0, 1 and ∞ has only finitely many S-integral points. Evertse gave a bound for the number of solutions that depends only on the degree \[K : ℚ\] and the number of elements of S.
+
+**How the definition helps.** The definition turns a question of geometry into one equation, and this step is by definition (our own account). The scheme Spec 𝒪<sub>S</sub>\[x, 1/x, 1/(1 − x)\] is a model of the projective line minus 0, 1 and ∞. Its S-integral points are the x in 𝒪<sub>S</sub> such that x and 1 − x are invertible, which are the solutions u = x, v = 1 − x. The finiteness is hard, and the definition does not help with it. One proof: the group of S-units modulo cubes is finite, so u = aw³ and v = bz³ with a and b from a finite list and w and z S-units. Each solution is then an S-integral point on one of finitely many curves aw³ + bz³ = 1 of genus 1. The theorem of Siegel on integral points, which rests on Diophantine approximation, gives finiteness. The linear forms in logarithms of Baker make the solutions computable, as the quotation says.
+
+**Wikipedia:** [S-unit](https://en.wikipedia.org/wiki/S-unit). It says: “The S-unit equation is a Diophantine equation u + v = 1 with u and v restricted to being S-units of K (or more generally, elements of a finitely generated subgroup of the multiplicative group of any field of characteristic zero). The number of solutions of this equation is finite and the solutions are effectively determined using estimates for linear forms in logarithms as developed in transcendental number theory.”
+
+**Sources:**
+
+- [J.-H. Evertse, On equations in S-units and the Thue–Mahler equation, Inventiones Mathematicae 75 (1984) 561–584](https://doi.org/10.1007/BF01388644)
+
 ### Hilbert symbols complete local classification
 
 **Remember:** Multiply one Hilbert sign for each pair of diagonal coefficient positions.
@@ -3858,6 +3876,24 @@
 - [M. Eichler, Eine Verallgemeinerung der Abelschen Integrale, Mathematische Zeitschrift 67 (1957) 267–298](https://doi.org/10.1007/BF01258863)
 - [G. Shimura, Sur les intégrales attachées aux formes automorphes, Journal of the Mathematical Society of Japan 11 (1959) 291–311](https://doi.org/10.2969/jmsj/01140291)
 
+### A continuous ℓ-adic representation of a Galois group fixes a lattice, because the group is compact
+
+**Remember:** A continuous homomorphism from a Galois group to the invertible matrices over the ℓ-adic numbers.
+
+*Rules out counterexamples.* MSC 11F80 (Galois representations), 11R32. arXiv math.NT, math.RT. Level 3: graduate.
+
+**Definition.** Let G be the Galois group of a Galois extension of fields, for example G<sub>K</sub> = Gal(K̄/K). With the Krull topology, in which the subgroups that fix a finite extension are the open neighbourhoods of the identity, G is compact. An ℓ-adic representation of G is a continuous homomorphism ρ : G → GL(V), where V is a vector space of finite dimension n over the field ℚ<sub>ℓ</sub> of ℓ-adic numbers. Some authors also allow a finite extension of ℚ<sub>ℓ</sub>. A lattice in V is the ℤ<sub>ℓ</sub>-module spanned by a basis of V.
+
+**Problem.** Every ℓ-adic representation ρ of G fixes a lattice L: ρ(g)L = L for all g in G. In a basis of L, every ρ(g) is a matrix in GLₙ(ℤ<sub>ℓ</sub>). So its characteristic polynomial has coefficients in ℤ<sub>ℓ</sub>, and reduction modulo ℓ gives a representation of G on L/ℓL. Compactness is needed: the representation m ↦ ℓᵐ of the discrete group ℤ on ℚ<sub>ℓ</sub> fixes no lattice.
+
+**How the definition helps.** Continuity turns the compactness of G into a finiteness statement (our own account of the standard proof). Take any lattice L₀. The matrices that send L₀ onto itself form an open subgroup of GL(V). So the elements g with ρ(g)L₀ = L₀ form an open subgroup H of G. Because G is compact, H has finite index. So there are only finitely many lattices ρ(g)L₀. Their sum is a lattice, and G permutes the summands, so G fixes the sum. The work is the compactness of G, which comes from infinite Galois theory. The fixed lattice is not unique, and two choices can have reductions that are not isomorphic.
+
+**Wikipedia:** [Galois representation](https://en.wikipedia.org/wiki/Galois_representation). It says: “These are representations over a finite field of characteristic ℓ. They often arise as the reduction mod ℓ of an ℓ-adic representation.”
+
+**Sources:**
+
+- [J.-P. Serre, Abelian ℓ-adic Representations and Elliptic Curves, A K Peters, 1998 (first edition W. A. Benjamin, 1968)](https://doi.org/10.1201/9781439863862)
+
 ### An unramified representation is one Frobenius matrix
 
 **Remember:** Inertia does nothing, so Frobenius says everything.
@@ -3873,6 +3909,24 @@
 **Wikipedia:** [Galois representation](https://en.wikipedia.org/wiki/Galois_representation). It says: “A Galois module ρ : G → Aut(V) is said to be unramified if ρ(I<sub>w</sub>) = {1}.”
 
 **Sources:** none listed.
+
+### At a place of good reduction not above ℓ the Tate module is unramified, and Frobenius acts as the Frobenius map of the reduced abelian variety
+
+**Remember:** Unramified at v: the inertia group at v acts trivially, so a Frobenius element at v acts by one matrix up to conjugation.
+
+*True by definition.* MSC 11F80 (Galois representations), 11G10, 14K15. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let K be a number field, v a finite place with residue field of q elements, and ρ : G<sub>K</sub> → GL(V) a continuous representation of G<sub>K</sub> = Gal(K̄/K). Choose a place w of K̄ above v. The decomposition group D<sub>w</sub> is the set of σ in G<sub>K</sub> that fix w. The inertia group I<sub>w</sub> is the set of σ in D<sub>w</sub> that act trivially on the residue field of w. The representation ρ is unramified at v if ρ(I<sub>w</sub>) = 1. A Frobenius element Frob<sub>w</sub> is an element of D<sub>w</sub> that acts on the residue field as x ↦ x<sup>q</sup> (an arithmetic Frobenius).
+
+**Problem.** The condition does not depend on w, and the characteristic polynomial of ρ(Frob<sub>w</sub>) depends only on v. Let A be an abelian variety (a connected projective group variety) over K, and T<sub>ℓ</sub>A its Tate module, the inverse limit of the groups A\[ℓⁿ\] of points over K̄ killed by ℓⁿ. Suppose v does not divide ℓ and A has good reduction at v: it extends to an abelian scheme over the valuation ring R of v. Then T<sub>ℓ</sub>A is unramified at v, and Frob<sub>w</sub> acts on it as the q-th power Frobenius endomorphism of the reduction acts on the Tate module of the reduction.
+
+**How the definition helps.** Changing w conjugates D<sub>w</sub>, I<sub>w</sub> and Frob<sub>w</sub>, and two choices of Frob<sub>w</sub> differ by an element of I<sub>w</sub>, which ρ sends to 1. For the Tate module, let 𝒜 be the abelian scheme over R (our own account, after Serre and Tate). Since ℓ is a unit in R, multiplication by ℓⁿ on 𝒜 is finite and étale; this is where the work is. So reduction is a bijection from A\[ℓⁿ\] to the points of the reduction killed by ℓⁿ, and it commutes with D<sub>w</sub>. The group I<sub>w</sub> acts trivially on the target, so it acts trivially on T<sub>ℓ</sub>A. Frob<sub>w</sub> raises the coordinates of a reduced point to the q-th power, which is what the Frobenius endomorphism does. The converse is the criterion of Néron, Ogg and Shafarevich in the quote.
+
+**Wikipedia:** [Néron–Ogg–Shafarevich criterion](https://en.wikipedia.org/wiki/N%C3%A9ron%E2%80%93Ogg%E2%80%93Shafarevich_criterion), [Galois representation](https://en.wikipedia.org/wiki/Galois_representation). It says: “In mathematics, the Néron–Ogg–Shafarevich criterion states that if A is an elliptic curve or abelian variety over a local field K, and ℓ is a prime not dividing the characteristic of the residue field of K, then A has good reduction if and only if the ℓ-adic Tate module T<sub>ℓ</sub> of A is unramified.”
+
+**Sources:**
+
+- [J.-P. Serre and J. Tate, Good reduction of abelian varieties, Annals of Mathematics 88 (1968) 492–517](https://doi.org/10.2307/1970722)
 
 ### Continuity gives every complex Galois representation finite image
 
@@ -3921,6 +3975,25 @@
 **nLab:** [Weil-Deligne representation](https://ncatlab.org/nlab/show/Weil-Deligne+representation). It says: “N is a nilpotent monodromy operator”
 
 **Sources:** none listed.
+
+### Over a finite residue field, Frobenius forces an open subgroup of inertia to act unipotently on every ℓ-adic representation with ℓ ≠ p
+
+**Remember:** On an open subgroup of inertia, ρ(g) is the exponential of t(g) times one nilpotent matrix N.
+
+*Rules out counterexamples.* MSC 11F80 (Galois representations), 11S15, 11S20. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let K be a field complete for a discrete valuation, with perfect residue field k of characteristic p, and let ℓ ≠ p be a prime. The inertia group I is the subgroup of G<sub>K</sub> = Gal(K̄/K) that acts trivially on the residue field of K̄. Its largest pro-ℓ quotient is isomorphic to ℤ<sub>ℓ</sub>; call the quotient map t : I → ℤ<sub>ℓ</sub>. A continuous representation ρ of G<sub>K</sub> on a finite-dimensional ℚ<sub>ℓ</sub>-vector space V has a monodromy operator if there is a nilpotent linear map N of V with ρ(g) = exp(t(g)N) for all g in an open subgroup of I. The pair of N and ρ with this factor removed is the Weil–Deligne representation of ρ.
+
+**Problem.** If k is finite, every such ρ has a monodromy operator, so an open subgroup of I acts by unipotent matrices. This is Grothendieck's ℓ-adic monodromy theorem. It holds more generally when no finite extension of k contains all ℓ-power roots of unity. It fails for k algebraically closed: then G<sub>K</sub> = I, and g ↦ (1 + ℓ)<sup>t(g)</sup> is a continuous character with infinite image on every open subgroup, while the only unipotent 1 × 1 matrix is 1.
+
+**How the definition helps.** A finite residue field gives a Frobenius element φ, and conjugation by φ multiplies t by q, because φ raises roots of unity of order prime to p to the q-th power (our own account, after Serre and Tate). Replace K by a finite extension so that, in a basis of a fixed lattice, every ρ(g) is congruent to 1 modulo ℓ². These matrices form a pro-ℓ group, so ρ on I factors through t. Let X = ρ(c) with t(c) = 1. Then ρ(φ)Xρ(φ)⁻¹ = X<sup>q</sup>, so the q-th power map permutes the eigenvalues of X. So each eigenvalue is a root of unity, in a finite extension of ℚ<sub>ℓ</sub>, congruent to 1 modulo ℓ², and so it is 1. So X is unipotent, and N = log X. Over an algebraically closed k there is no φ.
+
+**Wikipedia:** [Galois representation](https://en.wikipedia.org/wiki/Galois_representation). It says: “If the residue characteristic of K is different from ℓ, Grothendieck's ℓ-adic monodromy theorem sets up a bijection between ℓ-adic representations of W<sub>K</sub> (over ℚ̄<sub>ℓ</sub>) and Weil–Deligne representations of W<sub>K</sub> over ℚ̄<sub>ℓ</sub> (or equivalently over ℂ).”
+
+**Sources:**
+
+- [J.-P. Serre and J. Tate, Good reduction of abelian varieties, Annals of Mathematics 88 (1968) 492–517](https://doi.org/10.2307/1970722)
+- [P. Deligne, Les constantes des équations fonctionnelles des fonctions L, in: Modular Functions of One Variable II, Lecture Notes in Mathematics 349, Springer, 1973, 501–597](https://doi.org/10.1007/978-3-540-37855-6_7)
 
 ### Residual semisimplification removes lattice dependence
 
@@ -3978,6 +4051,25 @@
 
 - [J.-P. Serre and J. Tate, Good reduction of abelian varieties, Annals of Mathematics 88 (1968), from page 492](https://doi.org/10.2307/1970722)
 
+### The Tate modules of an abelian variety form a compatible system: the Frobenius polynomial at a good place has integer coefficients and does not depend on ℓ
+
+**Remember:** One representation for each prime ℓ, with the same rational Frobenius polynomial at each good place.
+
+*Makes the theorem clean to state or prove.* MSC 11F80 (Galois representations), 11G10, 14K15. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let K be a number field and G<sub>K</sub> = Gal(K̄/K). For each prime ℓ let ρ<sub>ℓ</sub> be a continuous representation of G<sub>K</sub> on a vector space of fixed dimension n over ℚ<sub>ℓ</sub>. Following Serre, the family (ρ<sub>ℓ</sub>) is strictly compatible if there is a finite set S of finite places of K with two properties. First, ρ<sub>ℓ</sub> is unramified at every place v outside S that does not divide ℓ: the inertia group at v acts trivially. Second, at such v the characteristic polynomial of an arithmetic Frobenius element (it acts as x ↦ x<sup>q</sup> on the residue field) has rational coefficients and does not depend on ℓ.
+
+**Problem.** Let A be an abelian variety (a connected projective group variety) of dimension g over K, and T<sub>ℓ</sub>A its Tate module, the inverse limit of the groups of points over K̄ killed by ℓⁿ. The representations on T<sub>ℓ</sub>A ⊗ ℚ<sub>ℓ</sub> form a strictly compatible system of dimension 2g, with S the places of bad reduction, and the polynomials have coefficients in ℤ. Example: for y² = x³ − x over ℚ and v = 5 the polynomial is x² + 2x + 5 for every ℓ ≠ 5. The curve has 8 points modulo 5, and 1 + 2 + 5 = 8.
+
+**How the definition helps.** The definition says which numbers must agree, so the claim can be checked one place at a time. At a good place v not dividing ℓ, an arithmetic Frobenius element acts on T<sub>ℓ</sub>A as the Frobenius endomorphism π of the reduction (our own account). The work is a theorem of Weil. For an endomorphism α of an abelian variety, the characteristic polynomial P of α on the Tate module has integer coefficients, and P(m) is the degree of m − α for every integer m. The degree does not mention ℓ, and these values fix P. Also P(1) = deg(1 − π) is the number of points of the reduction.
+
+**Wikipedia:** [Compatible system of ℓ-adic representations](https://en.wikipedia.org/wiki/Compatible_system_of_%E2%84%93-adic_representations). It says: “Prototypical examples include the cyclotomic character and the Tate module of an abelian variety.”
+
+**Sources:**
+
+- [J.-P. Serre, Abelian ℓ-adic Representations and Elliptic Curves, A K Peters, 1998 (first edition W. A. Benjamin, 1968)](https://doi.org/10.1201/9781439863862)
+- [J. S. Milne, Abelian Varieties, in: G. Cornell and J. H. Silverman (editors), Arithmetic Geometry, Springer, 1986, 103–150](https://doi.org/10.1007/978-1-4613-8655-1_5)
+
 ### The Weil pairing gives the determinant
 
 **Remember:** The Weil pairing turns the determinant line into roots of unity.
@@ -4028,6 +4120,44 @@
 
 - [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
 
+### A number field has only finitely many elliptic curves with good reduction outside a given finite set of places
+
+**Remember:** Good reduction outside S: at each place not in S, some Weierstrass equation with integral coefficients has unit discriminant.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11G05 (Elliptic curves over global fields), 14H52, 11G10. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let K be a number field and S a finite set of places of K that contains the archimedean places. An elliptic curve E over K has good reduction at a finite place v if E has a Weierstrass equation y² + a₁xy + a₃y = x³ + a₂x² + a₄x + a₆ with coefficients in the valuation ring of v and with discriminant Δ a unit there. The curve E has good reduction outside S if it has good reduction at every place not in S. Every elliptic curve over K has good reduction outside some finite S, because one equation has only finitely many places in its denominators and in Δ.
+
+**Problem.** For given K and S, only finitely many isomorphism classes of elliptic curves over K have good reduction outside S (Shafarevich). Over ℚ none has good reduction everywhere (Tate), and exactly 24 have good reduction outside 2 (Ogg). A bound on the j-invariant would not give finiteness: the curves dy² = x³ − x, for squarefree d &gt; 0, all have j = 1728, and no two are isomorphic over ℚ.
+
+**How the definition helps.** The definition bounds the primes in the discriminant, and the proof shows that this is enough (our own account of the proof in Silverman). Enlarge S so that it contains the places above 2 and 3 and the ring R<sub>S</sub> of elements integral outside S is a principal ideal domain. Then each curve has an equation y² = x³ + Ax + B with A, B in R<sub>S</sub> and Δ = −16(4A³ + 27B²) a unit of R<sub>S</sub>. The units of R<sub>S</sub> form a finitely generated group, so Δ lies in one of finitely many classes modulo 12th powers. Scaling x and y by u² and u³, with u a unit, divides Δ by u¹² and moves it to a fixed representative D. Then (−48A, −864B) is a point of Y² = X³ − 1728D with coordinates in R<sub>S</sub>, and it determines the curve. The work is Siegel's theorem: there are finitely many such points.
+
+**Wikipedia:** [Faltings' theorem](https://en.wikipedia.org/wiki/Faltings%27_theorem). It says: “Igor Shafarevich conjectured that there are only finitely many isomorphism classes of abelian varieties of fixed dimension and fixed polarization degree over a fixed number field with good reduction outside a fixed finite set of places.”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+- [A. P. Ogg, Abelian curves of 2-power conductor, Proceedings of the Cambridge Philosophical Society 62 (1966) 143–148](https://doi.org/10.1017/S0305004100039670)
+
+### An elliptic curve over a number field has a global minimal Weierstrass equation exactly when its Weierstrass class in the class group is trivial
+
+**Remember:** One equation with integer coefficients that is minimal at every prime at once; its differential dx/(2y + a₁x + a₃) is the Néron differential.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11G05 (Elliptic curves over global fields), 11R29, 14H52. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let K be a number field with ring of integers 𝒪<sub>K</sub>, and E an elliptic curve over K. A Weierstrass equation of E is y² + a₁xy + a₃y = x³ + a₂x² + a₄x + a₆, with discriminant Δ. The equation is minimal at a prime 𝔭 if its coefficients are integral at 𝔭 and the valuation of Δ at 𝔭 is as small as possible. The minimal discriminant 𝔇 of E is the ideal that has this least valuation at every 𝔭. A global minimal equation has coefficients in 𝒪<sub>K</sub> and is minimal at every prime. A Néron differential of E is the differential dx/(2y + a₁x + a₃) of a global minimal equation.
+
+**Problem.** For every Weierstrass equation of E, the ideal (Δ) equals 𝔇𝔞¹² for a fractional ideal 𝔞, and the class of 𝔞 in the ideal class group of K is the same for all equations. E has a global minimal Weierstrass equation exactly when this class is trivial. So every elliptic curve over a field of class number 1, such as ℚ, has one. Over ℚ two global minimal equations differ by a change of variables with u = ±1, so the Néron differential is unique up to sign. The curve y² = x³ + 125 over ℚ(√−10) has no global minimal equation.
+
+**How the definition helps.** A change of variables x = u²x′ + r, y = u³y′ + su²x′ + t divides Δ by u¹², so it changes 𝔞 by the principal ideal (u). So the class of 𝔞 is well defined, and it is trivial when a global minimal equation exists. The converse is the work: if 𝔞 = (u), the Chinese remainder theorem finds r, s and t that suit all primes at once. In the example, Δ = −2⁴3³5⁶. Here (2) = 𝔮², 3 stays prime, and (5) = 𝔭² with 𝔭 = (5, √−10). The valuation of Δ is 8 at 𝔮 and 3 at 3, so the equation is minimal there. At 𝔭 the valuation is 12, and the change with u = √−10 gives y² = x³ − 1/8, with a discriminant that is a unit at 𝔭. So 𝔞 = 𝔭, which is not principal, since x² + 10y² = 5 has no integer solution (our own computation).
+
+**Wikipedia:** [Néron differential](https://en.wikipedia.org/wiki/N%C3%A9ron_differential). It says: “In mathematics, a Néron differential, named after André Néron, is an almost canonical choice of 1-form on an elliptic curve or abelian variety defined over a local field or global field. … For an elliptic curve of the form y²+a₁xy+a₃y=x³+a₂x²+a₄x+a₆ the Néron differential is dx/(2y+a₁x+a₃)”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+- [A. Néron, Modèles minimaux des variétés abéliennes sur les corps locaux et globaux, Publications Mathématiques de l'IHÉS 21 (1964), 5–128](https://doi.org/10.1007/BF02684271)
+
 ### Asking both curves of a Heegner point for the same order makes its subgroup a kernel of endomorphisms, so the point is defined over the ring class field
 
 **Remember:** Same order on both ends makes the isogeny's kernel the 𝔫-torsion.
@@ -4047,6 +4177,24 @@
 - [B. H. Gross and D. B. Zagier, Heegner points and derivatives of L-series, Inventiones Mathematicae 84 (1986) 225–320](https://doi.org/10.1007/BF01388809)
 - [J. H. Silverman, Advanced Topics in the Arithmetic of Elliptic Curves, Graduate Texts in Mathematics 151, Springer, 1994](https://doi.org/10.1007/978-1-4612-0851-8)
 
+### Away from j = 0 and 1728, the twists of an elliptic curve are its quadratic twists, one for each class of nonzero elements modulo squares
+
+**Remember:** Replace y² by dy²: the new curve is isomorphic to the old one after adjoining the square root of d.
+
+*True by definition.* MSC 11G05 (Elliptic curves over global fields), 11G07, 14H52. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let K be a field of characteristic not 2 or 3 with separable closure K̄. Let E be an elliptic curve over K with equation y² = f(x), where f is a cubic polynomial with distinct roots. A twist of E is an elliptic curve over K that becomes isomorphic to E over K̄; this is the same as having the same j-invariant. For d in K<sup>×</sup>, the quadratic twist E<sup>d</sup> is the curve dy² = f(x).
+
+**Problem.** The map (x, y) ↦ (x, y√d) is an isomorphism from E<sup>d</sup> to E over K(√d). If j(E) is not 0 or 1728, then every twist of E is isomorphic over K to a quadratic twist, and E<sup>d</sup> and E<sup>e</sup> are isomorphic over K exactly when d/e is a square. So the twists of E match the group K<sup>×</sup>/K<sup>×2</sup>. Let R be a discrete valuation ring with odd residue characteristic, fraction field K and uniformizer π. If E has good reduction, then E<sup>π</sup> has additive reduction, and it has good reduction over K(√π).
+
+**How the definition helps.** Twists are classified by what the Galois group does to an isomorphism. Let φ be an isomorphism from a twist to E over K̄. For σ in the Galois group, σ(φ)∘φ⁻¹ is an automorphism of E. If j is not 0 or 1728, the only automorphisms are ±1, so σ ↦ σ(φ)∘φ⁻¹ is a homomorphism to the group ±1. Such homomorphisms match K<sup>×</sup>/K<sup>×2</sup>: the class of d gives σ ↦ σ(√d)/√d, which is what φ(x, y) = (x, y√d) produces (our own account). The work is the general theorem that twists match a Galois cohomology set H¹ of the automorphism group. The condition on j excludes y² = x³ − x, with j = 1728. Its twist by −1 is isomorphic to it over K through (x, y) ↦ (−x, y), even when −1 is not a square, and its twists match K<sup>×</sup>/K<sup>×4</sup>. For the last claim, the twist by π has a discriminant of valuation 6 and c₄ divisible by π².
+
+**Wikipedia:** [Twists of elliptic curves](https://en.wikipedia.org/wiki/Twists_of_elliptic_curves). It says: “The two elliptic curves E and E<sup>d</sup> are not isomorphic over K, but rather over the field extension K(√d).”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+
 ### Defining L-factors by ℓ-adic cohomology makes isogenous elliptic curves share them
 
 **Remember:** Rational cohomology cannot see an isogeny, so the factors agree.
@@ -4064,6 +4212,25 @@
 **Sources:**
 
 - [Jean-Pierre Serre and John Tate, Good reduction of abelian varieties (1968)](https://doi.org/10.2307/1970722)
+
+### For a curve of genus 1 the period divides the index, and each of them is 1 exactly when the curve has a rational point
+
+**Remember:** The index is the least positive degree of a rational divisor; the period is the least positive degree of a divisor class that the Galois group fixes.
+
+*True by definition.* MSC 11G05 (Elliptic curves over global fields), 14H52, 14G05. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let C be a smooth projective geometrically integral curve of genus 1 over a field K. An elliptic curve is such a curve with a chosen K-rational point. The index of C is the least positive degree of a divisor on C defined over K. The period of C is the least positive degree of a divisor class on C over a separable closure of K that the Galois group fixes. The Jacobian E of C is an elliptic curve that acts on C simply transitively, and the period is also the order of the class of C in the group H¹(K, E) of curves with such an action (the Weil–Châtelet group).
+
+**Problem.** The period divides the index. The curve C has a K-rational point exactly when its period is 1, and exactly when its index is 1. Over every field the index also divides the square of the period, and Clark and Sharif showed that every pair allowed by these two rules occurs over some number field. Over ℚ, the plane cubic 3x³ + 4y³ + 5z³ = 0 of Selmer has no rational point, and a line cuts out a divisor of degree 3 on it, so its index and its period are both 3.
+
+**How the definition helps.** With both numbers defined as least degrees, the first claim is immediate: a divisor defined over K has a class that the Galois group fixes, and the degrees of the fixed classes form a subgroup of ℤ, generated by the period (our own account). If the index is 1, there is a divisor D of degree 1 over K. By the Riemann–Roch theorem on a curve of genus 1, the functions with poles bounded by D form a space of dimension 1, so D is equivalent to an effective divisor of degree 1, which is a rational point. If the period is 1, the fixed class of degree 1 is a K-point of the scheme Pic¹ of classes of degree 1, and for genus 1 this scheme is C itself. The work is to show that the two descriptions of the period agree, and the bound by the square of the period.
+
+**Paper or page:** [Period and index of genus one curves over number fields](https://arxiv.org/abs/0810.5760), [Period, index and potential sha](https://arxiv.org/abs/0811.3019). It says: “The period of a curve is the smallest positive degree of Galois-invariant divisor classes. The index is the smallest positive degree of rational divisors.”
+
+**Sources:**
+
+- [S. Lang and J. Tate, Principal homogeneous spaces over abelian varieties, American Journal of Mathematics 80 (1958) 659–684](https://doi.org/10.2307/2372778)
+- [E. S. Selmer, The Diophantine equation ax³ + by³ + cz³ = 0, Acta Mathematica 85 (1951) 203–362](https://doi.org/10.1007/BF02395746)
 
 ### Local-condition Selmer groups sit between rational points and Tate–Shafarevich torsion
 
@@ -4170,6 +4337,25 @@
 - [A. Wiles, Modular elliptic curves and Fermat's Last Theorem, Ann. of Math. 141 (1995) 443–551](https://doi.org/10.2307/2118559)
 - [C. Breuil, B. Conrad, F. Diamond and R. Taylor, On the modularity of elliptic curves over Q: wild 3-adic exercises, J. Amer. Math. Soc. 14 (2001) 843–939](https://doi.org/10.1090/S0894-0347-01-00370-8)
 
+### The n-division field of an abelian variety is Galois with group inside the invertible matrices over ℤ/n, and it is unramified where the reduction is good and n is a unit
+
+**Remember:** The fixed field of the kernel of the Galois action on the points killed by n; it is K with the coordinates of these points adjoined.
+
+*True by definition.* MSC 11G05 (Elliptic curves over global fields), 11F80, 11G10. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety (a connected projective group variety) of dimension g over a field K, and n ≥ 1 an integer that the characteristic of K does not divide. The group A\[n\] of points over a separable closure K̄ killed by n is isomorphic to (ℤ/n)<sup>2g</sup>, and G<sub>K</sub> = Gal(K̄/K) acts on it. A choice of basis makes this a homomorphism ρ from G<sub>K</sub> to GL(2g, ℤ/n), the invertible matrices over ℤ/n. The n-division field K(A\[n\]) is the fixed field of the kernel of ρ. It is also the field generated over K by the coordinates of the points of A\[n\].
+
+**Problem.** The extension K(A\[n\])/K is finite and Galois, and ρ embeds its Galois group in GL(2g, ℤ/n). If K is a number field, K(A\[n\]) is unramified at every finite place of good reduction that does not divide n. If A has a polarization over K of degree prime to n, for example if A is an elliptic curve or a Jacobian, then K(A\[n\]) contains the n-th roots of unity. For y² = x³ − 2 over ℚ and n = 2 the division field is ℚ(∛2, √−3). It is ramified only at 2 and 3, the primes of bad reduction.
+
+**How the definition helps.** The definition makes the first claim a tautology: the kernel of a homomorphism to a finite group is open and normal. The work is the structure of A\[n\]: multiplication by n is finite and étale of degree n<sup>2g</sup> (our own). At a place of good reduction not dividing n, A\[n\] extends to a finite étale group scheme over the valuation ring, so inertia acts trivially on A\[n\]. A polarization is an isogeny from A to its dual that comes from an ample line bundle. If its degree is prime to n, it turns the Weil pairing into a perfect pairing A\[n\] × A\[n\] → μₙ that is onto and commutes with G<sub>K</sub> (our own). So an element that fixes A\[n\] fixes μₙ. The quoted paper shows that, over ℚ, this field equals ℚ(ζₙ) only for n = 2, 3, 4 or 5.
+
+**Paper or page:** [Elliptic Curves with abelian division fields](https://arxiv.org/abs/1511.08578). It says: “In particular, we classify all curves E/ℚ such that ℚ(E\[n\]) is as small as possible, that is, when ℚ(E\[n\])=ℚ(ζₙ), and we prove that this is only possible for n=2,3,4, or 5.”
+
+**Sources:**
+
+- [E. González-Jiménez and Á. Lozano-Robledo, Elliptic curves with abelian division fields, Mathematische Zeitschrift 283 (2016) 835–859](https://doi.org/10.1007/s00209-016-1623-z)
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+
 ### Torsors encode local failure
 
 **Remember:** No rational origin means a nonzero torsor class.
@@ -4204,6 +4390,62 @@
 
 **Sources:** none listed.
 
+### A Weierstrass equation with integral coefficients whose discriminant has valuation below 12 is minimal
+
+**Remember:** A minimal Weierstrass equation has all its coefficients in R and a discriminant of the least possible valuation.
+
+*True by definition.* MSC 11G07 (Elliptic curves over local fields), 14H52. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K and valuation v. An elliptic curve E over K has Weierstrass equations y² + a₁xy + a₃y = x³ + a₂x² + a₄x + a₆. The discriminant Δ is a fixed polynomial in the aᵢ, and it is not zero. Two Weierstrass equations of E differ by a change of variables x = u²x′ + r, y = u³y′ + su²x′ + t with u ≠ 0, and then Δ = u¹²Δ′. An equation is minimal if all aᵢ lie in R and v(Δ) is as small as possible among such equations.
+
+**Problem.** A minimal equation exists. Two minimal equations differ by a change of variables with u a unit of R and r, s, t in R. An equation with all aᵢ in R and v(Δ) &lt; 12 is minimal. For example, y² = x³ + p has Δ = −2⁴3³p², so it is minimal over ℚₚ for every prime p.
+
+**How the definition helps.** The definition takes the least element of a set of non-negative integers, so a minimal equation exists. By Δ = u¹²Δ′, the values of v(Δ) differ by multiples of 12. So a value below 12 cannot drop and stay non-negative (our own account). Two minimal equations have the same v(Δ), so u is a unit, and the formulas for the new coefficients force r, s and t into R. The work is the fact that any two Weierstrass equations differ by such a change, which comes from the Riemann–Roch theorem. The test v(Δ) &lt; 12 is sufficient, but not necessary. When the residue characteristic is not 2 or 3, an equation over R is minimal exactly when v(Δ) &lt; 12 or v(c₄) &lt; 4. Here c₄ is the polynomial in the aᵢ with j = c₄³/Δ (our own check with the short form y² = x³ + Ax + B). The equation y² = x³ + p⁶ is not minimal: x = p²x′, y = p³y′ turns it into y² = x³ + 1.
+
+**Wikipedia:** [Conductor of an elliptic curve](https://en.wikipedia.org/wiki/Conductor_of_an_elliptic_curve). It says: “We consider a minimal equation for E: a generalised Weierstrass equation whose coefficients are p-integral and with the valuation of the discriminant ν<sub>p</sub>(Δ) as small as possible.”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+
+### An elliptic curve has potential good reduction exactly when inertia acts on the Tate module through a finite quotient
+
+**Remember:** Good reduction: inertia acts trivially on the Tate module. Potential good reduction: an open subgroup of inertia acts trivially.
+
+*True by definition.* MSC 11G07 (Elliptic curves over local fields), 11F80, 14K15. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let R be a complete discrete valuation ring with fraction field K and perfect residue field of characteristic p, and let K̄ be a separable closure of K. The inertia group I is the subgroup of the Galois group of K̄ over K that acts trivially on the residue field of K̄. Let E be an elliptic curve over K and ℓ ≠ p a prime. The Tate module T<sub>ℓ</sub>(E) is the inverse limit of the groups of points of order dividing ℓⁿ, a free ℤ<sub>ℓ</sub>-module of rank 2 with a Galois action. E has good reduction if it has a Weierstrass equation over R with unit discriminant. It has potential good reduction if it has good reduction over the valuation ring of some finite extension of K.
+
+**Problem.** The criterion of Néron, Ogg and Shafarevich says that E has good reduction exactly when I acts trivially on T<sub>ℓ</sub>(E). The potential form says that E has potential good reduction exactly when I acts on T<sub>ℓ</sub>(E) through a finite quotient group. For p ≥ 5, inertia acts on the Tate module of y² = x³ + p over ℚₚ through a cyclic group of order 6. For p odd, the image of inertia is infinite for y² = x³ + x² + p.
+
+**How the definition helps.** 'Potential' and 'finite quotient' are the same step on the two sides of the criterion. For a finite extension K′ of K, the inertia group I′ of K′ is a subgroup of finite index in I. If E has good reduction over K′, then I′ acts trivially, so I acts through a finite quotient. Conversely, let the kernel H of the action of I have finite index. Then H is open in I, and Galois theory gives a finite extension K′ whose inertia group is H. So E has good reduction over K′ (our own account). The work is all in the criterion. In the example v(Δ) = 2, so E gets good reduction over an extension of ramification index 12/gcd(12, 2) = 6 and over none of smaller index. The image is cyclic because this ramification is tame.
+
+**Wikipedia:** [Néron–Ogg–Shafarevich criterion](https://en.wikipedia.org/wiki/N%C3%A9ron%E2%80%93Ogg%E2%80%93Shafarevich_criterion), [Potential good reduction](https://en.wikipedia.org/wiki/Potential_good_reduction). It says: “In mathematics, the Néron–Ogg–Shafarevich criterion states that if A is an elliptic curve or abelian variety over a local field K, and ℓ is a prime not dividing the characteristic of the residue field of K, then A has good reduction if and only if the ℓ-adic Tate module T<sub>ℓ</sub> of A is unramified.”
+
+**Sources:**
+
+- [J.-P. Serre and J. Tate, Good reduction of abelian varieties, Annals of Mathematics 88 (1968), 492–517](https://doi.org/10.2307/1970722)
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+
+### An elliptic curve has potential good reduction exactly when its j-invariant is integral
+
+**Remember:** Potential good reduction means good reduction after some finite extension of the field.
+
+*Makes the theorem clean to state or prove.* MSC 11G07 (Elliptic curves over local fields), 14H52. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let R be a complete discrete valuation ring with fraction field K and perfect residue field. An elliptic curve E over K has good reduction if it has a Weierstrass equation with coefficients in R whose discriminant Δ is a unit of R. E has potential good reduction if it has good reduction over the valuation ring R′ of some finite extension K′ of K. The j-invariant of E is j = c₄³/Δ, where c₄ is a fixed polynomial in the coefficients. It is the same for every Weierstrass equation of E.
+
+**Problem.** E has potential good reduction exactly when j(E) lies in R. So y² = x³ + p, with j = 0, has potential good reduction over ℚₚ, although for p ≥ 5 its reduction over ℚₚ has a cusp. For p odd, y² = x³ + x² + p has j = −256/(p(4 + 27p)), which is not in ℤₚ. So this curve has bad reduction over every finite extension of ℚₚ.
+
+**How the definition helps.** One direction holds because j does not see the field extension. If E has good reduction over R′, then c₄ lies in R′ and Δ is a unit of R′, so j = c₄³/Δ lies in R′ ∩ K = R. The converse is a computation (our own account of the proof in Silverman). Let the residue characteristic be different from 2, and adjoin the points of order 2. Then E has an equation y² = x(x − 1)(x − λ) with j = 256(λ² − λ + 1)³/(λ²(λ − 1)²). If j is integral, this relation makes λ integral. Also λ and λ − 1 are units: otherwise the numerator would be a unit and the denominator would not. So the equation has the unit discriminant 16λ²(λ − 1)². In residue characteristic 2 one uses a point of order 3 and the equation y² + αxy + y = x³.
+
+**Wikipedia:** [Potential good reduction](https://en.wikipedia.org/wiki/Potential_good_reduction). It says: “For elliptic curves, potential good reduction is equivalent to the j-invariant being an algebraic integer.”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+- [J.-P. Serre and J. Tate, Good reduction of abelian varieties, Annals of Mathematics 88 (1968), 492–517](https://doi.org/10.2307/1970722)
+
 ### Frobenius lines detect local isogenies
 
 **Remember:** At good reduction, a Frobenius eigenline is a rational isogeny kernel.
@@ -4222,6 +4464,24 @@
 
 - [Local points on twists of X(p) with applications](https://arxiv.org/abs/2509.04294v3)
 
+### Good and multiplicative reduction survive every finite extension, and a suitable finite extension removes additive reduction
+
+**Remember:** Semistable means that a minimal equation reduces to a cubic with no cusp: nonsingular or with a node.
+
+*True by definition.* MSC 11G07 (Elliptic curves over local fields), 14H52, 14D10. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K. Let E be an elliptic curve over K, and reduce a minimal Weierstrass equation of E (coefficients in R, discriminant Δ of least valuation) to the residue field. E has semistable reduction if the reduced cubic is nonsingular (good reduction) or has a node, a double point with two different tangent lines (multiplicative reduction). The other case, a cusp, is additive reduction. In terms of the equation, E is semistable exactly when Δ or c₄ is a unit of R. Here c₄ is the polynomial in the coefficients with j = c₄³/Δ.
+
+**Problem.** Let R be complete with perfect residue field of characteristic p, and let K′ be a finite extension of K. Good reduction over K stays good over K′, and multiplicative reduction stays multiplicative. Every E has semistable reduction over some finite extension of K. For p ≥ 5, y² = x³ + p has additive reduction over ℚₚ. Over ℚₚ(ϖ) with ϖ⁶ = p, the change x = ϖ²x′, y = ϖ³y′ gives y² = x³ + 1, with good reduction.
+
+**How the definition helps.** The test 'Δ or c₄ is a unit' survives extension. A minimal equation over R has coefficients in the valuation ring R′ of K′. A change of variables to a minimal equation over R′ divides Δ by u¹² and c₄ by u⁴, with u in R′. If Δ or c₄ is a unit, then u is a unit. So the equation stays minimal over R′, and it reduces to the same cubic (our own account). For additive reduction both valuations are positive and leave room for u. The work is in the existence claim. For p ≠ 2 one adjoins the points of order 2, writes E as y² = x(x − 1)(x − λ), and reads the reduction from λ. For p = 2 one uses a point of order 3. For abelian varieties the same statement is Grothendieck's semistable reduction theorem, which is deep.
+
+**Wikipedia:** [Semistable abelian variety](https://en.wikipedia.org/wiki/Semistable_abelian_variety). It says: “A semistable elliptic curve may be described more concretely as an elliptic curve that has bad reduction only of multiplicative type. … The semistable reduction theorem for E may also be made explicit: E acquires semistable reduction over the extension of F generated by the coordinates of the points of order 12.”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+
 ### Inertia detects good reduction
 
 **Remember:** A prime divides the conductor exactly when inertia moves the Tate module.
@@ -4239,6 +4499,61 @@
 **Sources:**
 
 - [Jean-Pierre Serre and John Tate, Good Reduction of Abelian Varieties (1968)](https://doi.org/10.2307/1970722)
+
+### Ogg's formula computes the conductor exponent from the minimal discriminant and the number of components of the special fibre
+
+**Remember:** Two minus the dimension of the part of the Tate module fixed by inertia, plus a wild term.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11G07 (Elliptic curves over local fields), 11S15, 11F80. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let K be a finite extension of ℚₚ with valuation v, and let E be an elliptic curve over K. Let ℓ ≠ p be a prime, and let V be the Tate module of E tensored with ℚ<sub>ℓ</sub>, a 2-dimensional space over ℚ<sub>ℓ</sub> with an action of the Galois group. The inertia group I is the subgroup that acts trivially on the residue field. The conductor exponent is f = ε + δ. The tame part is ε = 2 − dim V<sup>I</sup>, where V<sup>I</sup> is the subspace fixed by I. The wild part δ is the Swan conductor of the points of order ℓ: a non-negative integer that measures the action of the wild inertia group, the pro-p Sylow subgroup of I. Neither part depends on ℓ.
+
+**Problem.** The tame part ε is 0 for good reduction, 1 for multiplicative reduction and 2 for additive reduction. The wild part δ is 0 unless p is 2 or 3 and the reduction is additive. Ogg's formula says that f = v(Δ) + 1 − m. Here Δ is the minimal discriminant, and m is the number of irreducible components, over the algebraic closure of the residue field, of the special fibre of the minimal regular model of E. For y² = x³ + p with p ≥ 5, v(Δ) = 2 and m = 1, so f = 2.
+
+**How the definition helps.** The Galois definition lets Ogg's formula be stated: it reads a Galois invariant from an equation. I acts trivially exactly at good reduction (Néron, Ogg and Shafarevich). For multiplicative reduction I fixes one line, and for additive reduction no nonzero vector. For p ≥ 5 the curve gets good or multiplicative reduction over a tamely ramified extension. The wild inertia group lies in the inertia group of that extension, so it acts trivially on the points of order ℓ, and δ = 0 (our own account). The proof of Ogg's formula is hard. Ogg checked the cases one by one, and his proof left gaps in residue characteristic 2. Saito gave a uniform proof for every residue characteristic.
+
+**Wikipedia:** [Conductor of an elliptic curve](https://en.wikipedia.org/wiki/Conductor_of_an_elliptic_curve). It says: “The tame ramification part ε is defined in terms of the reduction type: ε=0 for good reduction, ε=1 for multiplicative reduction and ε=2 for additive reduction. … The exponent of the conductor is related to other invariants of the elliptic curve by Ogg's formula: f<sub>p</sub> = ν<sub>p</sub>(Δ) + 1 − n, where n is the number of components (without counting multiplicities) of the singular fibre of the Néron minimal model for E.”
+
+**Sources:**
+
+- [A. P. Ogg, Elliptic curves and wild ramification, American Journal of Mathematics 89 (1967), 1–21](https://doi.org/10.2307/2373092)
+- [T. Saito, Conductor, discriminant, and the Noether formula of arithmetic surfaces, Duke Mathematical Journal 57 (1988), 151–173](https://doi.org/10.1215/S0012-7094-88-05706-7)
+
+### On the Tate curve the points of finite order come from roots of unity and roots of q, so inertia acts on the Tate module by unipotent matrices
+
+**Remember:** The elliptic curve whose points are the nonzero numbers modulo the powers of q, with \|q\| &lt; 1.
+
+*True by definition.* MSC 11G07 (Elliptic curves over local fields), 14G22, 11F80. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let K be a finite extension of ℚₚ with absolute value \| \| and algebraic closure K̄. Let q in K satisfy 0 &lt; \|q\| &lt; 1. The Tate curve E<sub>q</sub> is the elliptic curve y² + xy = x³ + a₄x + a₆, where a₄ = −5q − 45q² − … and a₆ = −q − 23q² − … are fixed power series in q with integer coefficients. Its j-invariant is 1/q + 744 + …, so \|j\| &gt; 1. Tate's theorem gives a surjective group homomorphism K̄<sup>×</sup> → E<sub>q</sub>(K̄) with kernel q<sup>ℤ</sup>, the powers of q. This map commutes with the Galois group of K̄ over K.
+
+**Problem.** Let ℓ be a prime different from p. The Tate module T<sub>ℓ</sub>(E<sub>q</sub>) is the inverse limit of the groups of points of order dividing ℓⁿ, a free ℤ<sub>ℓ</sub>-module of rank 2. The inertia group I is the subgroup of the Galois group that acts trivially on the residue field of K̄. In a suitable basis every σ in I acts on T<sub>ℓ</sub>(E<sub>q</sub>) by a matrix with rows (1, b) and (0, 1), with b = b(σ) in ℤ<sub>ℓ</sub>, and b is not always 0. So inertia acts by unipotent matrices, and not trivially.
+
+**How the definition helps.** The quotient K̄<sup>×</sup>/q<sup>ℤ</sup> turns points of finite order into numbers. Put N = ℓⁿ. The points of order dividing N are the classes of the numbers u with u<sup>N</sup> in q<sup>ℤ</sup>. A primitive N-th root of unity ζ and an N-th root Q of q generate them. An element σ of I fixes ζ, because roots of unity of order prime to p generate unramified extensions. It sends Q to ζ<sup>b</sup> Q for some b. The field K(Q) is ramified when N does not divide v(q), so b is not always 0 (our own account). The work is Tate's theorem: the series converge, and the map is a homomorphism onto E<sub>q</sub>(K̄) that commutes with the Galois group. Every elliptic curve over K with split multiplicative reduction is isomorphic to one Tate curve.
+
+**Wikipedia:** [Tate curve](https://en.wikipedia.org/wiki/Tate_curve). It says: “If in addition q is non-zero then there is an isomorphism of groups from k\*/q<sup>ℤ</sup> to this elliptic curve, taking w to (x(w),y(w)) for w not a power of q, … and taking powers of q to the point at infinity of the elliptic curve.”
+
+**Sources:**
+
+- [J. H. Silverman, Advanced Topics in the Arithmetic of Elliptic Curves, Graduate Texts in Mathematics 151, Springer, 1994](https://doi.org/10.1007/978-1-4612-0851-8)
+
+### Split or nonsplit decides whether the reduced curve has q − 1 or q + 1 nonsingular points over the field with q elements
+
+**Remember:** Split means that the two tangent lines at the node are defined over the residue field; nonsplit means that they are conjugate.
+
+*True by definition.* MSC 11G07 (Elliptic curves over local fields), 11G20, 11G40. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K and residue field k. An elliptic curve E over K has multiplicative reduction if a minimal Weierstrass equation (coefficients in R, discriminant of least valuation) reduces to a cubic Ẽ over k with a node. A node is a double point with two different tangent lines. The reduction is split if both tangent lines are defined over k. It is nonsplit if they are conjugate over a quadratic extension of k.
+
+**Problem.** Let k be the finite field 𝔽<sub>q</sub>. Let N be the number of nonsingular points of Ẽ over 𝔽<sub>q</sub>, with the point at infinity. Then N = q − 1 for split multiplicative reduction and N = q + 1 for nonsplit multiplicative reduction. For additive reduction, where Ẽ has a cusp, N = q. For q odd and c ≠ 0, y² = x³ + cx² has a node at (0, 0) with tangent lines y² = cx², so it is split exactly when c is a square in 𝔽<sub>q</sub>.
+
+**How the definition helps.** The definition says what the Galois group does to the two branches at the node, and the count follows from that. Lines through the node give a map from the projective line onto Ẽ. The map is one to one, except that two points lie over the node, one for each tangent line. The projective line has q + 1 points over 𝔽<sub>q</sub>. In the split case the two points over the node are defined over 𝔽<sub>q</sub>, and removing them leaves q − 1. In the nonsplit case they are conjugate, so no point over 𝔽<sub>q</sub> is removed. Only one point lies over a cusp, so there N = q (our own account). So a = q − N is 1, −1 or 0. This a is the number that a prime of bad reduction puts in the factor 1/(1 − a q<sup>−s</sup>) of the L-function; the quote states the sign for curves over ℚ.
+
+**Wikipedia:** [Hasse–Weil zeta function](https://en.wikipedia.org/wiki/Hasse%E2%80%93Weil_zeta_function). It says: “in the case of multiplicative reduction aₚ is ±1 depending on whether E has split (plus sign) or non-split (minus sign) multiplicative reduction at p.”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
 
 ### Tate quotients reveal triangular actions
 
@@ -4265,6 +4580,99 @@
 \\end{pmatrix} .  \\\]”
 
 **Sources:** none listed.
+
+### The Kodaira symbol names the special fibre of the minimal regular model, and for residue characteristic at least 5 the valuations of Δ and j decide it
+
+**Remember:** The symbol is the shape of the special fibre of the minimal regular model: Iₙ is a cycle of n lines.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11G07 (Elliptic curves over local fields), 14J27, 14D06. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let R be a complete discrete valuation ring with fraction field K, valuation v and perfect residue field k of characteristic p. Let E be an elliptic curve over K. Its minimal regular model 𝒞 is a proper flat scheme over R with generic fibre E. It is regular (every local ring is a regular local ring), and no component of its special fibre can be contracted to a regular point. The Kodaira symbol of E names the special fibre of 𝒞 over the algebraic closure of k. I₀ is a smooth curve of genus 1. I₁ is a cubic with a node, and Iₙ for n ≥ 2 is a cycle of n projective lines. II is a cubic with a cusp, III is two projective lines tangent at one point, and IV is three projective lines through one point. I₀\*, Iₙ\*, IV\*, III\* and II\* are trees of projective lines, some with multiplicity above 1.
+
+**Problem.** The special fibre of 𝒞 is always one of these configurations (Kodaira and Néron). Let p ≥ 5, let Δ be the discriminant of a minimal Weierstrass equation and let j be the j-invariant. If v(j) ≥ 0, then v(Δ) is 0, 2, 3, 4, 6, 8, 9 or 10, and the symbol is I₀, II, III, IV, I₀\*, IV\*, III\* or II\*, in that order. If v(j) = −n &lt; 0, then either v(Δ) = n and the symbol is Iₙ, or v(Δ) = n + 6 and the symbol is Iₙ\*. So y² = x³ + p has the symbol II.
+
+**How the definition helps.** The minimal regular model exists and is unique, so the symbol is an invariant of E. This is what lets the theorem be stated. A Weierstrass equation is not enough, because its special fibre is always one cubic. The proof is long. The list comes from intersection theory on 𝒞: the components of the fibre have a negative semi-definite intersection matrix, and the fibre has arithmetic genus 1 (our own account). For p = 2 and 3 the table fails, and Tate's algorithm finds the symbol.
+
+**Wikipedia:** [Elliptic surface](https://en.wikipedia.org/wiki/Elliptic_surface), [Tate's algorithm](https://en.wikipedia.org/wiki/Tate%27s_algorithm). It says: “Kodaira and Néron independently classified the possible fibers, and Tate's algorithm can be used to find the type of the fibers of an elliptic curve over a number field. … Tate's algorithm can be greatly simplified if the characteristic of the residue class field is not 2 or 3; in this case the type and c and f can be read off from the valuations of j and Δ (defined below).”
+
+**Sources:**
+
+- [J. Tate, Algorithm for determining the type of a singular fiber in an elliptic pencil, in Modular Functions of One Variable IV, Lecture Notes in Mathematics 476, Springer, 1975, 33–52](https://doi.org/10.1007/BFb0097582)
+- [J. H. Silverman, Advanced Topics in the Arithmetic of Elliptic Curves, Graduate Texts in Mathematics 151, Springer, 1994](https://doi.org/10.1007/978-1-4612-0851-8)
+
+### The nonsingular points of a cubic with a node form the multiplicative group, and those of a cubic with a cusp form the additive group
+
+**Remember:** Reduce a minimal equation: no singular point is good reduction, a node is multiplicative and a cusp is additive.
+
+*Makes the theorem clean to state or prove.* MSC 11G07 (Elliptic curves over local fields), 14H52, 14G20. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K, residue field k and valuation v. Let E be an elliptic curve over K. Reduce the coefficients of a minimal Weierstrass equation of E, one with coefficients in R and a discriminant Δ of least valuation. The result is a cubic curve Ẽ over k with at most one singular point. E has good reduction if Ẽ is nonsingular, multiplicative reduction if Ẽ has a node (a double point with two different tangent lines), and additive reduction if Ẽ has a cusp (a double point with one tangent line).
+
+**Problem.** The reduction type depends only on E. The nonsingular points of Ẽ over the algebraic closure k̄ form a group under the chord and tangent rule: three points on one line add to zero. This group is isomorphic to the multiplicative group k̄<sup>×</sup> when Ẽ has a node, and to the additive group of k̄ when Ẽ has a cusp. For y² = x³ + x² in characteristic not 2, an isomorphism is (x, y) ↦ (y − x)/(y + x). For y² = x³ it is (x, y) ↦ x/y.
+
+**How the definition helps.** Minimality is what makes the type a property of E. Two minimal equations differ by a change of variables with a unit scaling factor, so they reduce to isomorphic cubics. A non-minimal equation can give the wrong type: for p ≥ 5, y² = x³ + p⁶ has a cusp modulo p, but it is the curve y² = x³ + 1 with good reduction. The types are named after the groups, and the group computation is short. A line through the singular point meets the cubic in one more point, so its slope is a coordinate on the nonsingular points. In this coordinate, three points on a line have product 1 at a node and sum 0 at a cusp (our own account). For a minimal equation, good reduction is v(Δ) = 0, multiplicative reduction is v(Δ) &gt; 0 and v(c₄) = 0, and additive reduction is v(Δ) &gt; 0 and v(c₄) &gt; 0, where c₄ is the polynomial with j = c₄³/Δ.
+
+**Wikipedia:** [Hasse–Weil zeta function](https://en.wikipedia.org/wiki/Hasse%E2%80%93Weil_zeta_function), [Semistable abelian variety](https://en.wikipedia.org/wiki/Semistable_abelian_variety). It says: “If p divides Δ but not c₄ then E has multiplicative bad reduction at p. If p divides both Δ and c₄ then E has additive bad reduction at p. … Roughly speaking, the condition of multiplicative reduction amounts to saying that the singular point is a double point, rather than a cusp.”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+
+### The Néron model of an elliptic curve is the smooth part of its minimal regular model
+
+**Remember:** Take the minimal regular model of the curve and remove the points where it is not smooth over R.
+
+*Makes the theorem clean to state or prove.* MSC 11G07 (Elliptic curves over local fields), 14K15, 14H52. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K, and let E be an elliptic curve over K. The minimal regular model of E is the proper flat scheme 𝒞 over R with generic fibre E that is regular (every local ring is regular) and in which no component of the special fibre can be contracted to a regular point. It exists and is unique. Its smooth part is the open set where 𝒞 → Spec R is smooth. The Néron model of E is the smooth separated scheme of finite type over R with generic fibre E to which every morphism from the generic fibre of a smooth R-scheme extends in exactly one way.
+
+**Problem.** The smooth part of the minimal regular model is the Néron model of E, and the smooth part of a minimal Weierstrass model is its identity component. Example: for p odd, the model y² = x³ + x² + p² over ℤₚ is not regular at the node (0, 0) of its reduction, because the equation lies in the square of the maximal ideal there. The Néron model has two copies of the multiplicative group as special fibre (type I₂). The point (0, p) reduces into the copy without the unit element.
+
+**How the definition helps.** On points, a regular model has the mapping property. Since 𝒞 is proper, every K-point of E extends to an R-point of 𝒞. Since 𝒞 is regular, an R-point meets the special fibre only where 𝒞 is smooth. The scheme xy = π, regular and not smooth at x = y = 0, shows why: in a solution over R one of x and y is a unit. So E(K) is the set of R-points of the smooth part. The rest is harder (our own summary; the quote states the theorem). The translations of E extend to the minimal regular model, which is unique, and give the smooth part a group law. Weil's extension theorem then gives the mapping property for all smooth schemes. The work is the existence and uniqueness of the minimal regular model.
+
+**Wikipedia:** [Néron model](https://en.wikipedia.org/wiki/N%C3%A9ron_model), [Tate's algorithm](https://en.wikipedia.org/wiki/Tate%27s_algorithm). It says: “Its subscheme of smooth points over R is the Néron model, which is a smooth group scheme over R but not necessarily proper over R.”
+
+**Sources:**
+
+- [J. H. Silverman, Advanced Topics in the Arithmetic of Elliptic Curves, Graduate Texts in Mathematics 151, Springer, 1994](https://doi.org/10.1007/978-1-4612-0851-8)
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
+
+### The points with nonsingular reduction form a subgroup that maps onto the nonsingular points of the reduced curve
+
+**Remember:** E₀(K) holds the points that reduce to a nonsingular point, and E₁(K) holds the points that reduce to the zero point.
+
+*Rules out counterexamples.* MSC 11G07 (Elliptic curves over local fields), 14G20. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let R be a discrete valuation ring with fraction field K, perfect residue field k and maximal ideal 𝔪. Let E be an elliptic curve over K with a minimal Weierstrass equation: the coefficients lie in R and the discriminant has the least valuation. Let Ẽ be the cubic over k with the reduced coefficients. A point of E(K) has projective coordinates \[x : y : z\] in R, not all in 𝔪, and reducing them gives a point of Ẽ(k). E₀(K) is the set of points whose reduction is a nonsingular point of Ẽ. E₁(K) is the set of points whose reduction is the zero point \[0 : 1 : 0\].
+
+**Problem.** Let R be complete. Then E₀(K) is a subgroup of E(K), and reduction is a surjective group homomorphism from E₀(K) onto Ẽ<sup>ns</sup>(k), the group of nonsingular points of Ẽ over k. Its kernel is E₁(K). So E₀(K)/E₁(K) ≅ Ẽ<sup>ns</sup>(k).
+
+**How the definition helps.** E₀(K) is cut out so that two tools work on it. The first tool is lines. Three points on a line add to zero, and a line over K reduces to a line over k. So reduction respects the group law on E₀(K) (our own account). The work here is the count of multiplicities when several points reduce to one point. The second tool is Hensel's lemma. It lifts a nonsingular point of Ẽ over k to a point over R, and this gives surjectivity; it needs completeness. The singular point must stay out: it lies in no group, and Hensel's lemma does not apply to it. So the filtration splits E(K) into three parts: the finite group E(K)/E₀(K), the group E₀(K)/E₁(K) over k, and E₁(K), the points of a formal group. On y² = x³ + p over ℚₚ no point reduces to the singular point (0, 0): then y² − x³ would have valuation at least 2, and p has valuation 1. So there E₀(K) = E(K).
+
+**Wikipedia:** [Tate's algorithm](https://en.wikipedia.org/wiki/Tate%27s_algorithm). It says: “It returns the exponent fₚ of p in the conductor of E, the type of reduction at p, the local index cₚ=\[E(ℚₚ):E⁰(ℚₚ)\], where E⁰(ℚₚ) is the group of ℚₚ-points whose reduction mod p is a non-singular point.”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+
+### The Tamagawa number is v(Δ) for split multiplicative reduction and at most 4 in every other case
+
+**Remember:** Count the cosets of the points with nonsingular reduction inside all the points over K.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11G07 (Elliptic curves over local fields), 11G05, 14K15. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let R be a complete discrete valuation ring with fraction field K, valuation v and finite residue field k. Let E be an elliptic curve over K, and reduce a minimal Weierstrass equation (coefficients in R, discriminant Δ of least valuation) to a cubic over k. Let E₀(K) be the subgroup of the points of E(K) whose reduction is a nonsingular point of that cubic. The Tamagawa number of E is the index c = \[E(K) : E₀(K)\].
+
+**Problem.** The index c is finite. If E has split multiplicative reduction, so that the cubic has a node whose two tangent lines are defined over k, then E(K)/E₀(K) is cyclic of order v(Δ). If the reduction is nonsplit multiplicative, then c is 1 or 2. If it is good or additive, then c is at most 4. For p odd, y² = x³ + x² + pⁿ has split multiplicative reduction over ℚₚ with v(Δ) = n, so c = n.
+
+**How the definition helps.** The number can be stated only once E₀(K) is defined, and E₀(K) needs the minimal equation. Finiteness is short: E(K) is compact, and E₀(K) is an open subgroup (our own account). The values come from the Néron model, a smooth separated group scheme over R with generic fibre E to which every map from a smooth R-scheme extends. E(K)/E₀(K) is the group of components of its special fibre that are defined over k. This uses Hensel's lemma, and Lang's theorem for the finite field k. The classification of Kodaira and Néron gives ℤ/n for multiplicative reduction with v(Δ) = n, and a group of order at most 4 for additive reduction. In the nonsplit case Frobenius acts on ℤ/n by −1, so c is 1 for n odd and 2 for n even. In the split case E is a Tate curve: E(K) is K<sup>×</sup>/q<sup>ℤ</sup> with v(q) = v(Δ), and E₀(K) is the image of the units of R.
+
+**Wikipedia:** [Tate's algorithm](https://en.wikipedia.org/wiki/Tate%27s_algorithm), [Birch and Swinnerton-Dyer conjecture](https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture). It says: “It returns the exponent fₚ of p in the conductor of E, the type of reduction at p, the local index cₚ=\[E(ℚₚ):E⁰(ℚₚ)\], where E⁰(ℚₚ) is the group of ℚₚ-points whose reduction mod p is a non-singular point. … cₚ is the Tamagawa number of E at a prime p dividing the conductor N of E (computed by Tate's algorithm).”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+- [J. Tate, Algorithm for determining the type of a singular fiber in an elliptic pencil, in Modular Functions of One Variable IV, Lecture Notes in Mathematics 476, Springer, 1975, 33–52](https://doi.org/10.1007/BFb0097582)
 
 ### The Tate quotient displays torsion
 
@@ -4362,6 +4770,61 @@
 
 **Sources:** none listed.
 
+### An abelian variety with complex multiplication has potential good reduction at every prime, because inertia acts on its Tate module through a finite group
+
+**Remember:** The variety has good reduction after some finite extension of the field.
+
+*True by definition. Confidence: medium.* MSC 11G10 (Abelian varieties of dimension &gt; 1), 11G15, 14K15. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let R be a henselian discrete valuation ring with fraction field K and residue field k of characteristic p. An abelian variety A over K has good reduction if it is the generic fibre of an abelian scheme over R, a smooth proper group scheme with connected fibres. It has potential good reduction if it gets good reduction over the integral closure of R in some finite extension of K. For a prime ℓ ≠ p, the inertia group I (the part of the Galois group of K that fixes the maximal unramified extension) acts on the Tate module T<sub>ℓ</sub>A, the inverse limit of the points of order dividing ℓⁿ.
+
+**Problem.** A has potential good reduction exactly when I acts on T<sub>ℓ</sub>A through a finite group. An abelian variety over a number field with complex multiplication has potential good reduction at every prime. Here complex multiplication means that End(A) ⊗ ℚ, over an algebraic closure, contains a commutative semisimple algebra of dimension 2·dim A. So the j-invariant of an elliptic curve with complex multiplication is an algebraic integer.
+
+**How the definition helps.** The criterion of Néron, Ogg and Shafarevich says that good reduction is trivial action of inertia, and the definition allows a finite extension. The inertia group of a finite extension has finite index in I, and conversely the kernel of a finite image is such an inertia group (our own account, after Serre and Tate; the quote gives the case of elliptic curves). For complex multiplication, pass to a finite extension over which the endomorphisms are defined. The Galois group then acts through the commutative group of units of the algebra. By local class field theory, inertia acts through the units of a local field, a finite group times a pro-p group. A pro-p group has finite image on T<sub>ℓ</sub>A because ℓ ≠ p.
+
+**Wikipedia:** [Potential good reduction](https://en.wikipedia.org/wiki/Potential_good_reduction), [Néron–Ogg–Shafarevich criterion](https://en.wikipedia.org/wiki/N%C3%A9ron%E2%80%93Ogg%E2%80%93Shafarevich_criterion). It says: “For elliptic curves, potential good reduction is equivalent to the j-invariant being an algebraic integer.”
+
+**Sources:**
+
+- [J.-P. Serre and J. Tate, Good reduction of abelian varieties, Annals of Mathematics 88 (1968) 492–517](https://doi.org/10.2307/1970722)
+
+### Dividing a rational point by n gives a Galois cocycle, and this embeds A(K)/nA(K) in H¹(K, A\[n\])
+
+**Remember:** Send a point P to the cocycle σ ↦ σ(Q) − Q, where nQ = P.
+
+*True by definition.* MSC 11G10 (Abelian varieties of dimension &gt; 1), 11G05, 12G05. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety (a connected projective group variety) over a field K. Let n ≥ 1 be an integer that the characteristic of K does not divide. Let K̄ be a separable closure, G<sub>K</sub> = Gal(K̄/K), and A\[n\] the group of points of A(K̄) killed by n. Multiplication by n is onto on A(K̄), so 0 → A\[n\] → A(K̄) → A(K̄) → 0 is an exact sequence of modules for G<sub>K</sub>. The Kummer map sends a point P of A(K) to the class of the cocycle σ ↦ σ(Q) − Q, where Q is a point of A(K̄) with nQ = P. Its target H¹(K, A\[n\]) is the first cohomology group of G<sub>K</sub> acting on A\[n\]: cocycles modulo coboundaries.
+
+**Problem.** The Kummer map fits into an exact sequence 0 → A(K)/nA(K) → H¹(K, A\[n\]) → H¹(K, A)\[n\] → 0, where the last group is the classes in H¹(K, A(K̄)) killed by n. So a point P is n times a point of A(K) exactly when its Kummer class is 0. When K is finite, H¹(K, A) = 0 by a theorem of Lang, so the Kummer map is an isomorphism from A(K)/nA(K) to H¹(K, A\[n\]).
+
+**How the definition helps.** The sequence is the long exact cohomology sequence of the short exact sequence in the definition, cut after H¹ (the quote does this for an elliptic curve). It reads A(K) → A(K) → H¹(K, A\[n\]) → H¹(K, A) → H¹(K, A), where the outer maps are multiplication by n and the connecting map is the Kummer map. The work is in the definition: multiplication by n must be onto on points over the separable closure (our own). It is onto over an algebraic closure, because it is a surjective morphism with finite kernel. It is étale when the characteristic does not divide n, so the preimages of a point over K̄ are again points over K̄. The group H¹(K, A) classifies torsors under A, and it is the hard term.
+
+**Wikipedia:** [Kummer theory](https://en.wikipedia.org/wiki/Kummer_theory). It says: “Choosing an algebraic extension L/K and taking cohomology, we obtain the Kummer sequence for E: 0 → E(L)/mE(L) → H¹(L, E\[m\]) → H¹(L,E)\[m\] → 0.”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+- [S. Lang, Algebraic groups over finite fields, American Journal of Mathematics 78 (1956) 555–563](https://doi.org/10.2307/2372673)
+
+### Homomorphisms of abelian varieties embed in the maps of Tate modules, so Hom(A, B) is free of rank at most 4 · dim A · dim B
+
+**Remember:** The Tate module is the inverse limit of the points killed by ℓⁿ, a free ℤ<sub>ℓ</sub>-module of rank 2 dim A with a Galois action.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11G10 (Abelian varieties of dimension &gt; 1), 14K05, 14K15. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety of dimension g over a field k (a proper, geometrically integral group scheme over k), and let ℓ be a prime different from the characteristic p of k. Let A\[ℓⁿ\] be the group of points of A, over a separable closure of k, that ℓⁿ kills. The Tate module T<sub>ℓ</sub>A is the inverse limit of the groups A\[ℓⁿ\] under multiplication by ℓ. It is a free ℤ<sub>ℓ</sub>-module of rank 2g, and the Galois group of k acts on it. A homomorphism f : A → B gives a ℤ<sub>ℓ</sub>-linear map T<sub>ℓ</sub>f from T<sub>ℓ</sub>A to T<sub>ℓ</sub>B.
+
+**Problem.** Let A and B be abelian varieties over k and let ℓ ≠ p. The natural map Hom(A, B) ⊗ ℤ<sub>ℓ</sub> → Hom(T<sub>ℓ</sub>A, T<sub>ℓ</sub>B) is injective. So Hom(A, B) is a free abelian group of rank at most 4 · dim A · dim B. For an elliptic curve E the ring End(E) has rank at most 4, and a supersingular elliptic curve over an algebraically closed field of characteristic p has rank exactly 4.
+
+**How the definition helps.** The Tate module turns a homomorphism into a 2 dim B × 2 dim A matrix over ℤ<sub>ℓ</sub>, and the bound is the number of entries. Injectivity before tensoring is easy. If T<sub>ℓ</sub>f = 0, then f kills every point of ℓ-power order. These points are dense in A, so f = 0 (our own). Injectivity after tensoring with ℤ<sub>ℓ</sub> is the work, because homomorphisms that are independent over ℤ must stay independent over ℤ<sub>ℓ</sub>. It needs two facts (Milne, chapter I, Lemmas 10.6 and 10.16 and Theorem 10.15). First, Hom(A, B) is finitely generated. The proof uses the degree, a polynomial function on End(A) ⊗ ℚ that is a positive integer on every nonzero endomorphism of a simple A, so End(A) is discrete. Second, a homomorphism that kills A\[ℓⁿ\] is ℓⁿ times a homomorphism. So an integer combination of a basis that is close to 0 in the ℓ-adic sense has coefficients divisible by a high power of ℓ.
+
+**Wikipedia:** [Tate module](https://en.wikipedia.org/wiki/Tate_module), [Supersingular variety](https://en.wikipedia.org/wiki/Supersingular_variety). It says: “Classical results on abelian varieties show that if K has characteristic zero, or characteristic ℓ where the prime number p ≠ ℓ, then T<sub>p</sub>(G) is a free module over Z<sub>p</sub> of rank 2d, where d is the dimension of G. … An elliptic curve E over a field of characteristic p &gt; 0 is supersingular if and only if its endomorphism ring is an order in a quaternion algebra, giving it rank 4 rather than the rank 2 typical of ordinary elliptic curves.”
+
+**Sources:**
+
+- [J. S. Milne, Abelian Varieties (v2.00), course notes, 2008](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+
 ### Rational Tate modules invert isogenies
 
 **Remember:** Invert integers, and the reverse isogeny becomes an inverse.
@@ -4377,6 +4840,43 @@
 **nLab:** [Tate module](https://ncatlab.org/nlab/show/Tate+module). It says: “of the directed diagram given by kernels of the endomorphisms of A defined by multiplication by pⁿ”
 
 **Sources:** none listed.
+
+### The n-Selmer group of an abelian variety over a number field is finite, because its classes are unramified outside a finite set of places
+
+**Remember:** The classes in H¹(K, A\[n\]) that come from a local point at every place.
+
+*True by definition.* MSC 11G10 (Abelian varieties of dimension &gt; 1), 11G05, 11R34. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety (a connected projective group variety) of dimension g over a number field K, n ≥ 1, and A\[n\] the group of points of A(K̄) killed by n. For each place v, with completion K<sub>v</sub>, the local Kummer map sends a point P of A(K<sub>v</sub>) to the class of the cocycle σ ↦ σ(Q) − Q in H¹(K<sub>v</sub>, A\[n\]), where nQ = P. The n-Selmer group of A is the set of classes in H¹(K, A\[n\]) whose restriction to H¹(K<sub>v</sub>, A\[n\]) lies in the image of the local Kummer map, for every v. It contains A(K)/nA(K), through the Kummer classes of the points of A(K).
+
+**Problem.** The n-Selmer group is finite. So A(K)/nA(K) is finite (the weak Mordell–Weil theorem). Let S be the finite set of the archimedean places, the places dividing n, and the places of bad reduction, where A extends to no abelian scheme over the valuation ring. Then every Selmer class is unramified outside S: it restricts to 0 on the inertia group at each place outside S.
+
+**How the definition helps.** The definition puts A(K)/nA(K) inside a group cut out by local conditions (our own account). At a place v outside S, A has good reduction and n is a unit. So each Q with nQ = P is defined over the maximal unramified extension of K<sub>v</sub>, and the local Kummer class of P is unramified. Let L = K(A\[n\]), the field generated by the points of A\[n\]; it is finite and Galois over K. A Selmer class restricts to a homomorphism Gal(K̄/L) → A\[n\]. The fixed field of its kernel has degree at most n<sup>2g</sup> over L and is unramified outside the places above S. By the theorem of Hermite and Minkowski, where the work is, there are finitely many such fields. So finitely many homomorphisms occur. The kernel of restriction to L is the finite group H¹(Gal(L/K), A\[n\]).
+
+**Wikipedia:** [Selmer group](https://en.wikipedia.org/wiki/Selmer_group). It says: “The Selmer group in the middle of this exact sequence is finite and effectively computable. This implies the weak Mordell–Weil theorem, which states that its subgroup B(K)/f(A(K)) is finite.”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+
+### The part of the Tate module fixed by inertia is the Tate module of the special fibre of the Néron model
+
+**Remember:** The inertia-fixed part of T<sub>ℓ</sub>A is made of the points of ℓ-power order that are defined over the maximal unramified extension.
+
+*True by definition. Confidence: medium.* MSC 11G10 (Abelian varieties of dimension &gt; 1), 14K15, 11F80. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let R be a henselian discrete valuation ring with fraction field K and residue field k of characteristic p ≥ 0, and let ℓ ≠ p be a prime. Let A be an abelian variety over K. Its Tate module T<sub>ℓ</sub>A is the inverse limit of the groups of points of A of order dividing ℓⁿ over a separable closure of K. The inertia group I is the subgroup of the Galois group of K that fixes the maximal unramified extension K<sup>ur</sup> of K. Let 𝒩 be the Néron model of A, the smooth group scheme of finite type over R with generic fibre A to which morphisms from smooth R-schemes extend, and 𝒩<sub>k</sub> its special fibre.
+
+**Problem.** Reduction gives an isomorphism from the part T<sub>ℓ</sub>(A)<sup>I</sup> fixed by I to the Tate module of 𝒩<sub>k</sub>, defined in the same way over a separable closure of k. So the rank of T<sub>ℓ</sub>(A)<sup>I</sup> is 2a + t, where a and t are the dimensions of the abelian variety and of the torus in the identity component of 𝒩<sub>k</sub> over an algebraic closure of k. The rank is 2·dim A exactly when A has good reduction: this is the criterion of Néron, Ogg and Shafarevich.
+
+**How the definition helps.** A point fixed by I is a point over K<sup>ur</sup>, the fraction field of the strict henselization R<sup>sh</sup> of R. R<sup>sh</sup> is a limit of étale extensions, and the Néron model commutes with them, so A(K<sup>ur</sup>) = 𝒩(R<sup>sh</sup>). Multiplication by ℓⁿ is étale on 𝒩, so the points of order dividing ℓⁿ form an étale scheme over R<sup>sh</sup>. Since R<sup>sh</sup> is henselian, its points over R<sup>sh</sup> match its points over the residue field, a separable closure of k (our own account of a lemma of Serre and Tate; the quote states the criterion). For the rank, an abelian variety of dimension a has ℓ<sup>2na</sup> points of order dividing ℓⁿ, a torus of dimension t has ℓ<sup>nt</sup>, and a unipotent group and a finite group add nothing. The work left for the criterion is that a = dim A forces good reduction.
+
+**Wikipedia:** [Néron–Ogg–Shafarevich criterion](https://en.wikipedia.org/wiki/N%C3%A9ron%E2%80%93Ogg%E2%80%93Shafarevich_criterion). It says: “In mathematics, the Néron–Ogg–Shafarevich criterion states that if A is an elliptic curve or abelian variety over a local field K, and ℓ is a prime not dividing the characteristic of the residue field of K, then A has good reduction if and only if the ℓ-adic Tate module T<sub>ℓ</sub> of A is unramified.”
+
+**Sources:**
+
+- [J.-P. Serre and J. Tate, Good reduction of abelian varieties, Annals of Mathematics 88 (1968) 492–517](https://doi.org/10.2307/1970722)
+- [S. Bosch, W. Lütkebohmert and M. Raynaud, Néron Models, Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 21, Springer, 1990](https://doi.org/10.1007/978-3-642-51438-8)
 
 ### Counting CM curves by ideal classes makes their j-invariants algebraic, and one of them generates the Hilbert class field
 
@@ -4558,6 +5058,24 @@
 
 - [J. H. Silverman, The Arithmetic of Elliptic Curves, Graduate Texts in Mathematics, Springer (2009)](https://doi.org/10.1007/978-0-387-09494-6)
 
+### The zeta function of a curve of genus g over a field with q elements has 2g inverse roots of absolute value √q, and this gives the Hasse–Weil bound
+
+**Remember:** Put the point counts over all extension fields in one power series; it is a rational function with 2g inverse roots of size √q.
+
+*Makes the theorem clean to state or prove.* MSC 11G20 (Curves over finite and local fields), 14G15, 14G10. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let C be a smooth projective curve over the finite field 𝔽<sub>q</sub> that stays irreducible over an algebraic closure. Let g be its genus, the dimension of the space of regular differential forms on C. Let Nₘ be the number of points of C with coordinates in the field with qᵐ elements. The zeta function of C is the power series Z(C, t) = exp(∑ Nₘtᵐ/m), summed over m ≥ 1.
+
+**Problem.** The zeta function is a rational function: Z(C, t) = P(t)/((1 − t)(1 − qt)), where P(t) = (1 − α₁t)⋯(1 − α<sub>2g</sub>t) has integer coefficients. Each αᵢ is a complex number of absolute value √q (Weil; the Riemann hypothesis for curves over finite fields). So Nₘ = qᵐ + 1 − (α₁ᵐ + ⋯ + α<sub>2g</sub>ᵐ), and \|Nₘ − qᵐ − 1\| ≤ 2g·q<sup>m/2</sup>. For m = 1 this is the Hasse–Weil bound \|\#C(𝔽<sub>q</sub>) − q − 1\| ≤ 2g√q. The bound is attained: the curve y² + y = x³ over the field with 4 elements has genus 1 and 9 = 4 + 1 + 2·2 points.
+
+**How the definition helps.** The zeta function packs all the counts Nₘ into one object. The bound is then the triangle inequality: take the logarithm of both sides of the formula for Z and compare the coefficients of tᵐ (our own account). The work is in the two theorems about Z. That Z is rational with a numerator of degree 2g follows from the Riemann–Roch theorem. That \|αᵢ\| = √q is the deep part. Weil proved it with the intersection theory of the surface C × C, and Stepanov and Bombieri later gave an elementary proof. The bound shows that C has a rational point when q &gt; 4g². For small q a curve can have none (our own check): y² = −(x² + 1)(x⁴ + 1) over the field with 3 elements has genus 2, and it has no rational point, not even at infinity.
+
+**Wikipedia:** [Hasse's theorem on elliptic curves](https://en.wikipedia.org/wiki/Hasse%27s_theorem_on_elliptic_curves). It says: “If the number of points on the curve C of genus g over the finite field 𝔽<sub>q</sub> is \#C(𝔽<sub>q</sub>), then \|\#C(𝔽<sub>q</sub>) − (q+1)\| ≤ 2g√q. This result is again equivalent to the determination of the absolute value of the roots of the local zeta-function of C, and is the analogue of the Riemann hypothesis for the function field associated with the curve.”
+
+**Sources:**
+
+- [H. Stichtenoth, Algebraic Function Fields and Codes, 2nd edition, Graduate Texts in Mathematics 254, Springer, 2009](https://doi.org/10.1007/978-3-540-76878-4)
+
 ### Weighting supersingular curves by one over their automorphisms gives the total (p − 1)/24
 
 **Remember:** Count each curve as one over the number of its symmetries, and the answer is a degree.
@@ -4576,6 +5094,25 @@
 
 - [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
 - [N. M. Katz and B. Mazur, Arithmetic Moduli of Elliptic Curves, Annals of Mathematics Studies 108, Princeton University Press, 1985](https://doi.org/10.1515/9781400881710)
+
+### A geometrically irreducible variety of dimension d over a field with q elements has about qᵈ points, and the word geometrically is needed
+
+**Remember:** Geometrically irreducible of dimension d over a field with q elements means about qᵈ rational points, with an error smaller by a factor of about √q.
+
+*Rules out counterexamples. Confidence: medium.* MSC 11G25 (Varieties over finite and local fields), 14G15, 14G05. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let 𝔽<sub>q</sub> be a finite field with q elements. Let X be a variety over 𝔽<sub>q</sub>, here a closed subscheme of the projective space ℙⁿ over 𝔽<sub>q</sub>. It is geometrically irreducible if it stays irreducible over an algebraic closure of 𝔽<sub>q</sub>. Its dimension d and its degree D are measured over the algebraic closure: D is the number of points in which a general linear subspace of codimension d meets X. The set X(𝔽<sub>q</sub>) holds the points of X with coordinates in 𝔽<sub>q</sub>.
+
+**Problem.** Let X be geometrically irreducible of dimension d and degree D in ℙⁿ. Then \|\#X(𝔽<sub>q</sub>) − qᵈ\| ≤ (D − 1)(D − 2)·q<sup>d−1</sup>·√q + C·q<sup>d−1</sup>, where the constant C depends only on n, d and D (Lang and Weil, 1954). So X has a point over every finite extension of 𝔽<sub>q</sub> that is large enough. The word geometrically is needed. Let q be odd and let a be a non-square in 𝔽<sub>q</sub>. The curve x² = ay² in ℙ² is irreducible over 𝔽<sub>q</sub>. It has the single point (0 : 0 : 1) over 𝔽<sub>q</sub> and over each extension of odd degree. Over the extension of degree 2 it is a pair of lines.
+
+**How the definition helps.** The estimate reduces to curves (our own summary). For d = 1 it follows from the Hasse–Weil bound \|N − q − 1\| ≤ 2g√q for a smooth projective curve of genus g with N rational points, because a curve of degree D in projective space has genus at most (D − 1)(D − 2)/2. For larger d one cuts X by hyperplanes defined over 𝔽<sub>q</sub> and counts the points slice by slice. A theorem of Bertini type shows that most slices are again geometrically irreducible, and the few bad slices go into the term C·q<sup>d−1</sup>. A variety that is irreducible over 𝔽<sub>q</sub> and not geometrically irreducible is, over the algebraic closure, a union of conjugate pieces. A rational point lies on all of them, so the rational points lie in a closed set of smaller dimension. The work is the Hasse–Weil bound and the count of bad slices.
+
+**Paper or page:** [Étale cohomology, Lefschetz Theorems and Number of Points of Singular Varieties over Finite Fields](https://arxiv.org/abs/0808.2169). It says: “Moreover, we prove the Lang-Weil inequality for affine as well as projective varieties with an explicit description and a bound for the constant appearing therein.”
+
+**Sources:**
+
+- [S. Lang and A. Weil, Number of points of varieties in finite fields, American Journal of Mathematics 76 (1954) 819–827](https://doi.org/10.2307/2372655)
+- [S. R. Ghorpade and G. Lachaud, Étale cohomology, Lefschetz theorems and number of points of singular varieties over finite fields, Moscow Mathematical Journal 2 (2002) 589–631](https://doi.org/10.17323/1609-4514-2002-2-3-589-631)
 
 ### Weil numbers list the isogeny classes of elliptic curves over 𝔽ₚ: one for each integer a with \|a\| &lt; 2√p
 
@@ -4596,6 +5133,24 @@
 - [T. Honda, Isogeny classes of abelian varieties over finite fields, J. Math. Soc. Japan 20 (1968)](https://doi.org/10.2969/jmsj/02010083)
 - [J. Tate, Endomorphisms of abelian varieties over finite fields, Invent. Math. 2 (1966)](https://doi.org/10.1007/BF01404549)
 - [W. C. Waterhouse, Abelian varieties over finite fields, Ann. Sci. École Norm. Sup. 2 (1969)](https://doi.org/10.24033/asens.1183)
+
+### The genus sorts the curves over a number field: no points or infinitely many, a finitely generated group, or finitely many points
+
+**Remember:** The genus is the number of independent regular differential forms on the curve, and over ℂ it is the number of handles of its surface.
+
+*Makes the theorem clean to state or prove.* MSC 11G30 (Curves of arbitrary genus or genus ≠ 1 over global fields), 14G05, 14H25. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Here a curve over a field K is a smooth projective scheme of dimension 1 over K that is geometrically integral: it stays irreducible and without nilpotent functions over an algebraic closure of K. The genus g of a curve C is the dimension of the K-vector space of regular differential forms on C. The genus does not change when K is extended. When K lies in ℂ, it is the number of handles of the compact surface C(ℂ). A smooth plane curve of degree d has genus (d − 1)(d − 2)/2.
+
+**Problem.** Let C be a curve of genus g over a number field K. If g = 0, then C(K) is empty, or C is isomorphic to the projective line and C(K) is infinite. If g = 1, then C(K) is empty, or C is an elliptic curve and C(K) is a finitely generated abelian group (the Mordell–Weil theorem). If g ≥ 2, then C(K) is finite (Faltings, 1983; before that, the Mordell conjecture). For example, for each n ≥ 4 the Fermat curve xⁿ + yⁿ = zⁿ has genus at least 3, so it has finitely many points over each number field.
+
+**How the definition helps.** The genus is computed over the algebraic closure, so it knows nothing about the arithmetic of K. The definition makes it possible to state that this one number still governs the rational points. The three proofs differ greatly (our own summary). For g = 0 the curve is a conic, and the lines through one rational point give all the others. For g = 1 a rational point makes C a group, and the proof uses descent and heights. For g ≥ 2 the proof is hard. Faltings proved a conjecture of Shafarevich: up to isomorphism, finitely many abelian varieties over K of a given dimension, with a polarization of a given degree, have good reduction outside a given finite set of primes. A construction of Parshin turns this into the finiteness of C(K). No known proof bounds the size of the points.
+
+**Wikipedia:** [Faltings' theorem](https://en.wikipedia.org/wiki/Faltings%27_theorem). It says: “Faltings' theorem is a result in arithmetic geometry, according to which a non-singular algebraic curve of genus greater than 1 over the field ℚ of rational numbers has only finitely many rational points.”
+
+**Sources:**
+
+- [G. Faltings, Endlichkeitssätze für abelsche Varietäten über Zahlkörpern, Inventiones Mathematicae 73 (1983) 349–366](https://doi.org/10.1007/BF01388432)
 
 ### Branch partitions survive Galois action
 
@@ -4628,6 +5183,25 @@
 **Wikipedia:** [Dessin d'enfant](https://en.wikipedia.org/wiki/Dessin_d%27enfant). It says: “Any two Belyi pairs (X,f) that lead to combinatorially equivalent dessins d'enfants are biholomorphic”
 
 **Sources:** none listed.
+
+### The Weil bound makes the Euler product of the L-function of an abelian variety converge for Re s &gt; 3/2
+
+**Remember:** At each place take the characteristic polynomial of Frobenius on the inertia-fixed part of the dual Tate module, put in q to the power −s, invert, and multiply over all places.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11G40 (L-functions of varieties over global fields; Birch-Swinnerton-Dyer conjecture), 11G10, 14G10. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety (a connected projective group variety) of dimension g over a number field K, v a finite place with residue field of q elements, and ℓ a prime that v does not divide. Let T<sub>ℓ</sub>A be the Tate module, the inverse limit of the groups of points over K̄ killed by ℓⁿ, and H = Hom(T<sub>ℓ</sub>A, ℚ<sub>ℓ</sub>) its dual. Let H(v) be the part of H fixed by an inertia group at v. Let F be a geometric Frobenius: the inverse of an element of the decomposition group that acts on the residue field as x ↦ x<sup>q</sup>. The local factor is L<sub>v</sub>(A, s) = 1/det(1 − q<sup>−s</sup>F) on H(v). The L-function L(A, s) is the product of the local factors.
+
+**Problem.** At a place v of good reduction, L<sub>v</sub>(A, s) is the product of the 2g factors 1/(1 − αq<sup>−s</sup>), where α runs over the eigenvalues of the Frobenius endomorphism of the reduction, and each α has absolute value √q (Weil). So the Euler product converges absolutely for Re s &gt; 3/2. For an elliptic curve the factor is 1/(1 − aq<sup>−s</sup> + q<sup>1−2s</sup>), where q + 1 − a is the number of points of the reduction.
+
+**How the definition helps.** Taking the inertia-fixed part gives a factor at every place (our own account). At a good place inertia acts trivially, and the arithmetic Frobenius acts on T<sub>ℓ</sub>A as the Frobenius endomorphism π of the reduction. Its inverse, acting on the dual H, has the same eigenvalues as π. The work is Weil's theorem: these are algebraic integers of absolute value √q, independent of ℓ. Then \|αq<sup>−s</sup>\| is q to the power 1/2 − Re s, and the sum of these over all places converges when Re s − 1/2 &gt; 1. At the finitely many bad places the polynomial also has integer coefficients independent of ℓ: Grothendieck proved this in SGA 7, Exposé IX, with the Néron model (our own).
+
+**Wikipedia:** [Elliptic curve](https://en.wikipedia.org/wiki/Elliptic_curve), [Hasse–Weil zeta function](https://en.wikipedia.org/wiki/Hasse%E2%80%93Weil_zeta_function). It says: “This product converges for Re(s) &gt; 3/2 only.”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+- [J.-P. Serre and J. Tate, Good reduction of abelian varieties, Annals of Mathematics 88 (1968) 492–517](https://doi.org/10.2307/1970722)
 
 ### Ample heights detect torsion
 
@@ -4733,6 +5307,25 @@
 
 - [André Néron, Quasi-fonctions et hauteurs sur les variétés abéliennes (1965)](https://doi.org/10.2307/1970644)
 - [Joseph H. Silverman, The Arithmetic of Elliptic Curves, Chapter VIII (2009)](https://doi.org/10.1007/978-0-387-09494-6)
+
+### The canonical height is a positive definite quadratic form on A(K) ⊗ ℝ, so the points modulo torsion form a lattice and the regulator is positive
+
+**Remember:** The height pairing is the bilinear form of the canonical height, and the regulator is the determinant of its matrix on a basis of the points modulo torsion.
+
+*Makes the theorem clean to state or prove.* MSC 11G50 (Heights), 11G10, 14K15. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety over a number field K: a smooth projective connected group variety, such as an elliptic curve. Let L be an ample line bundle on A that is symmetric: inversion pulls L back to a bundle isomorphic to L. A height h of L measures the size of the coordinates of a point in an embedding given by L. The canonical (Néron–Tate) height is ĥ(P) = lim h(nP)/n², a quadratic form on the group A(K). Its pairing is ⟨P, Q⟩ = (ĥ(P + Q) − ĥ(P) − ĥ(Q))/2, so that ⟨P, P⟩ = ĥ(P); some authors leave out the factor 1/2. The regulator is the determinant of the matrix of the numbers ⟨Pᵢ, Pⱼ⟩ for a basis P₁, …, Pᵣ of A(K) modulo torsion.
+
+**Problem.** The group A(K) is finitely generated (Mordell–Weil), so V = A(K) ⊗ ℝ is a real vector space of finite dimension r. The form ĥ extends to a positive definite quadratic form on V. So A(K) modulo torsion is a lattice in the Euclidean space V, and the regulator is the square of the volume of a fundamental cell of this lattice, so it is positive.
+
+**How the definition helps.** A height h is a quadratic form only up to a bounded error, so it has no determinant. The canonical height is an exact quadratic form, and this makes the regulator possible to define. Positive definite on V says more than ĥ(P) &gt; 0 for every point P of infinite order (our own remarks from here). The form (x − √2·y)² is positive at every nonzero point of ℤ² and is not positive definite on ℝ². The theorem of Northcott excludes this: only finitely many points of A(K) have height below a given bound. If ĥ vanished in some direction of V, the theorem of Minkowski on lattice points in convex sets would give infinitely many lattice points of small value. The work is in the Mordell–Weil theorem, in the limit that defines ĥ, and in the theorem of Northcott.
+
+**Wikipedia:** [Néron–Tate height](https://en.wikipedia.org/wiki/N%C3%A9ron%E2%80%93Tate_height). It says: “If the abelian variety A is defined over a number field K and the invertible sheaf is symmetric and ample, then the Néron–Tate height is positive definite in the sense that it vanishes only on torsion elements of the Mordell–Weil group A(K). More generally, ĥ<sub>L</sub> induces a positive definite quadratic form on the real vector space A(K)⊗ℝ.”
+
+**Sources:**
+
+- [A. Néron, Quasi-fonctions et hauteurs sur les variétés abéliennes, Annals of Mathematics 82 (1965) 249–331](https://doi.org/10.2307/1970644)
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
 
 ### With the height read from the minimal polynomial, only finitely many numbers have bounded height and degree
 
@@ -7035,6 +7628,24 @@
 
 **Sources:** none listed.
 
+### Inverting finitely many primes of a ring of integers removes their classes from the class group, so a suitable ring of S-integers is a principal ideal domain
+
+**Remember:** The S-integers are the elements of K that are integral at every prime outside S.
+
+*True by definition. Confidence: medium.* MSC 11R04 (Algebraic numbers; rings of algebraic integers), 11R29, 13F10. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let K be a number field with ring of integers 𝒪<sub>K</sub>, and let S be a finite set of nonzero prime ideals of 𝒪<sub>K</sub>. The ring of S-integers 𝒪<sub>K,S</sub> is the set of x in K with v(x) ≥ 0 for the valuation v of every prime 𝔭 outside S. Here v(x) is the exponent of 𝔭 in the factorization of the ideal generated by x. For K = ℚ and S the primes 2 and 3, it is the ring ℤ\[1/6\]. Many authors also put the infinite places of K in S; this does not change the ring.
+
+**Problem.** The ring 𝒪<sub>K,S</sub> is a Dedekind domain, and its spectrum is the open subscheme of Spec 𝒪<sub>K</sub> with the points of S removed. Its ideal class group is the class group of 𝒪<sub>K</sub> modulo the classes of the primes in S. The class group of 𝒪<sub>K</sub> is finite, so one can choose a finite S whose primes generate it, and then 𝒪<sub>K,S</sub> is a principal ideal domain. For example, ℤ\[√−5\] has class number 2, and the class of 𝔭 = (2, 1 + √−5) generates its class group. Since 𝔭² = (2), the ring ℤ\[√−5, 1/2\] is a principal ideal domain.
+
+**How the definition helps.** The definition describes the functions on the curve Spec 𝒪<sub>K</sub> that may have poles at the points of S. So the ring is the coordinate ring of an open set, and the quoted fact applies: removing a closed point divides the class group by the class of the point. As a ring, 𝒪<sub>K,S</sub> is 𝒪<sub>K</sub> with one element a inverted, where the ideal (a) is a power of the product of the primes in S. Such a power is principal because the class group is finite (our own). The definition does not help with the hard part, the finiteness of the class group (Minkowski's geometry of numbers).
+
+**Wikipedia:** [Divisor (algebraic geometry)](https://en.wikipedia.org/wiki/Divisor_%28algebraic_geometry%29). It says: “Let Z be a closed subset of X. If Z is irreducible of codimension one, then Cl(X − Z) is isomorphic to the quotient group of Cl(X) by the class of Z. … For R the ring of integers of a number field, the divisor class group Cl(R) := Cl(Spec R) is also called the ideal class group of R. It is a finite abelian group.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
 ### Lattice-index ideal norms make principal ideal norms absolute field norms
 
 **Remember:** Multiplication scales the lattice by the absolute value of its determinant.
@@ -7066,6 +7677,24 @@
 **Wikipedia:** [Algebraic integer](https://en.wikipedia.org/wiki/Algebraic_integer), [Quadratic integer](https://en.wikipedia.org/wiki/Quadratic_integer). It says: “In contrast, Z\[√−3\] is not even a Dedekind domain.”
 
 **Sources:** none listed.
+
+### Tensoring an extension of global fields with a completion gives the product of the completions at the places above
+
+**Remember:** A place is an absolute value up to equivalence, and the completion at the place is the field of limits of Cauchy sequences.
+
+*True by definition.* MSC 11R04 (Algebraic numbers; rings of algebraic integers), 12J10, 11S15. arXiv math.NT. Level 3: graduate.
+
+**Definition.** An absolute value on a field K is a multiplicative map x ↦ \|x\| to the real numbers ≥ 0 that is 0 only at 0 and satisfies \|x + y\| ≤ \|x\| + \|y\|. A place v of a global field K is a class of nontrivial absolute values that give the same topology. The completion K<sub>v</sub> is the field of limits of Cauchy sequences of K for v. It is a local field: ℝ, ℂ, a finite extension of the p-adic numbers ℚₚ, or a field of Laurent series over a finite field.
+
+**Problem.** Let L be a finite separable extension of a global field K, and let v be a place of K. Then L ⊗<sub>K</sub> K<sub>v</sub> is isomorphic to the product of the completions L<sub>w</sub> over the places w of L above v. If L = K(α), then the places above v match the irreducible factors over K<sub>v</sub> of the minimal polynomial of α. For example, x² − 2 has the roots 3 and 4 modulo 7, so it splits over ℚ₇, and ℚ(√2) has two places above 7. Over ℝ, x³ − 2 is a linear factor times a quadratic factor, so ℚ(∛2) has one real place and one complex place.
+
+**How the definition helps.** Completion is a base change, which is easy to compute. Write L = K\[x\]/(g). Then L ⊗<sub>K</sub> K<sub>v</sub> is K<sub>v</sub>\[x\]/(g). The Chinese remainder theorem splits it into the fields K<sub>v</sub>\[x\]/(h), one for each irreducible factor h of g over K<sub>v</sub>. The factors are different because g is separable. Each of these fields is a finite extension of the complete field K<sub>v</sub>, so exactly one absolute value on it extends v, and it is complete. L is dense in it, so it is the completion of L at a place above v. Each place above v arises once, because L is dense in the product (our own account; the quote is the case K = ℚ). The work is the unique extension of an absolute value from a complete field.
+
+**Wikipedia:** [Tensor product of fields](https://en.wikipedia.org/wiki/Tensor_product_of_fields). It says: “This idea applies also to K ⊗<sub>ℚ</sub> ℚₚ, where ℚₚ is the field of p-adic numbers. This is a product of finite extensions of ℚₚ, in 1–1 correspondence with the completions of K for extensions of the p-adic metric on ℚ.”
+
+**Sources:**
+
+- [J. Neukirch, Algebraic Number Theory, Grundlehren der mathematischen Wissenschaften 322, Springer, 1999](https://doi.org/10.1007/978-3-662-03983-0)
 
 ### Torus quotients preserve Mahler measure
 
@@ -7525,6 +8154,25 @@
 
 **Sources:** none listed.
 
+### The decomposition group at a place is the Galois group of the completed extension, so local Galois groups sit inside the global one
+
+**Remember:** The decomposition group at w holds the automorphisms that keep the absolute value w, so they extend to the completion at w.
+
+*True by definition. Confidence: medium.* MSC 11R32 (Galois theory), 11S20, 11S15. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let L be a finite Galois extension with group G of a global field K (a number field, or the function field of a curve over a finite field). A place is a class of equivalent absolute values. Let v be a place of K and w a place of L above v, with completions K<sub>v</sub> and L<sub>w</sub>. The group G permutes the places above v. The decomposition group D<sub>w</sub> is the stabilizer of w in G. For a finite place it is the set of σ that map the prime ideal of w to itself.
+
+**Problem.** Each σ in D<sub>w</sub> extends by continuity to an automorphism of L<sub>w</sub> over K<sub>v</sub>. This gives an isomorphism from D<sub>w</sub> to Gal(L<sub>w</sub>/K<sub>v</sub>), and L<sub>w</sub> is Galois over K<sub>v</sub> of degree \|D<sub>w</sub>\|. In the limit over all L, a place of a separable closure K<sup>sep</sup> above v gives an injective homomorphism from the absolute Galois group of K<sub>v</sub> to that of K, with image a decomposition group. For ℚ(√−1) over ℚ and the infinite place, D<sub>w</sub> = G = Gal(ℂ/ℝ), generated by complex conjugation.
+
+**How the definition helps.** By definition D<sub>w</sub> holds the automorphisms that are isometries for w, and an isometry of a dense subfield extends to the completion. The map is injective because L is dense in L<sub>w</sub>. It is onto, because an automorphism of L<sub>w</sub> over K<sub>v</sub> maps L to itself (L is normal over K) and keeps the only absolute value that extends v. For the degree, L ⊗<sub>K</sub> K<sub>v</sub> is the product of the completions at the places above v. G permutes these places transitively, so they have the same degree, and there are \|G\|/\|D<sub>w</sub>\| of them. So \[L<sub>w</sub> : K<sub>v</sub>\] = \|D<sub>w</sub>\|, and L<sub>w</sub> is Galois over K<sub>v</sub> (our own account; the quote gives the order of D<sub>w</sub>). The limit statement also needs Krasner's lemma: K<sup>sep</sup> and K<sub>v</sub> together generate a separable closure of K<sub>v</sub>.
+
+**Wikipedia:** [Splitting of prime ideals in Galois extensions](https://en.wikipedia.org/wiki/Splitting_of_prime_ideals_in_Galois_extensions). It says: “By the orbit-stabilizer formula this number is also equal to \|G\|/\|D<sub>Pⱼ</sub>\| for every j, where D<sub>Pⱼ</sub>, the decomposition group of Pⱼ, is the subgroup of elements of G sending a given Pⱼ to itself. Since the degree of L/K and the order of G are equal by basic Galois theory, it follows that the order of the decomposition group D<sub>Pⱼ</sub> is ef for every j.”
+
+**Sources:**
+
+- [J.-P. Serre, Local Fields, Graduate Texts in Mathematics 67, Springer, 1979](https://doi.org/10.1007/978-1-4757-5673-9)
+- [J. Neukirch, Algebraic Number Theory, Grundlehren der mathematischen Wissenschaften 322, Springer, 1999](https://doi.org/10.1007/978-3-662-03983-0)
+
 ### The Frobenius class has the cycle type of the factorization modulo p
 
 **Remember:** Change the prime above p, and Frobenius changes by a change of basis.
@@ -7540,6 +8188,27 @@
 **Wikipedia:** [Chebotarev density theorem](https://en.wikipedia.org/wiki/Chebotarev_density_theorem). It says: “the Frobenius element of a prime (ideal), which is in fact an associated conjugacy class C of elements of the Galois group G”
 
 **Sources:** none listed.
+
+### The Galois group of the maximal extension unramified outside S is a fundamental group, and by Hermite and Minkowski it has finitely many open subgroups of each index
+
+**Remember:** K<sub>S</sub> is the union of all finite extensions of K that are unramified at every prime outside S.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11R32 (Galois theory), 14F35, 11R29. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let K be a number field and S a finite set of places of K that contains all infinite places. A finite extension L of K is unramified at a prime 𝔭 of K if 𝔭 factors in the ring of integers of L into different primes, each to the power 1. The field K<sub>S</sub> is the union, in an algebraic closure, of all finite extensions of K that are unramified at every prime outside S. Its Galois group over K is G<sub>K,S</sub>. Let 𝒪<sub>K,S</sub> be the ring of S-integers: the elements of K that are integral at every prime outside S.
+
+**Problem.** The Hermite–Minkowski theorem: for each n, the number field K has only finitely many extensions of degree n that are unramified outside S. So G<sub>K,S</sub> has only finitely many open subgroups of each index. For K = ℚ with no finite prime in S, Minkowski proved more: every number field other than ℚ is ramified at some prime. So the étale fundamental group of Spec ℤ is trivial.
+
+**How the definition helps.** The field K<sub>S</sub> turns a finiteness theorem about fields into a property of one group, and the group is a fundamental group. By the quoted proposition, the fundamental group of a normal integral scheme is the Galois group of the union of the finite extensions in which the scheme is unramified. For Spec 𝒪<sub>K,S</sub> this union is K<sub>S</sub> (our own). The infinite places are in S because a scheme has no points for them, so an étale cover may turn a real place complex. The definition does not help to prove the theorem. First, the discriminant of an extension of degree n that is unramified outside S is bounded (our own). Second, only finitely many number fields have a discriminant below a given bound, by Minkowski's theorem on lattice points.
+
+**Wikipedia:** [Hermite–Minkowski theorem](https://en.wikipedia.org/wiki/Hermite%E2%80%93Minkowski_theorem). It says: “In mathematics, especially in algebraic number theory, the Hermite–Minkowski theorem states that for any integer N there are only finitely many number fields, i.e., finite field extensions K of the rational numbers Q, such that the discriminant of K/Q is at most N. … This inequality also shows that the discriminant of any number field strictly bigger than Q is not ±1, which in turn implies that Q has no unramified extensions.”
+
+**Paper or page:** [Fundamental Groups of Schemes, Proposition 58.11.3](https://stacks.math.columbia.edu/tag/0BQM). It says: “Let X be a normal integral scheme with function field K. Then the canonical map (58.10.6.1) Gal(K<sup>sep</sup>/K) = π₁(η, η̄) ⟶ π₁(X, η̄) is identified with the quotient map Gal(K<sup>sep</sup>/K) → Gal(M/K) where M ⊂ K<sup>sep</sup> is the union of the finite subextensions L such that X is unramified in L.”
+
+**Sources:**
+
+- [J. Neukirch, A. Schmidt and K. Wingberg, Cohomology of Number Fields, 2nd edition, Grundlehren der mathematischen Wissenschaften 323, Springer, 2008](https://doi.org/10.1007/978-3-540-37889-1)
+- [J. Neukirch, Algebraic Number Theory, Grundlehren der mathematischen Wissenschaften 322, Springer, 1999](https://doi.org/10.1007/978-3-662-03983-0)
 
 ### Restricted products put Poitou–Tate duality in one sequence
 
@@ -8168,6 +8837,25 @@
 - [Guillermo Mantilla-Soler, Density questions on arithmetic equivalence (2021)](https://arxiv.org/abs/2106.01166v1)
 - [N. Tschebotareff, Die Bestimmung der Dichtigkeit einer Menge von Primzahlen, welche zu einer gegebenen Substitutionsklasse gehören (1926)](https://doi.org/10.1007/BF01206606)
 
+### Frobenius elements exist in infinite extensions unramified outside a finite set, and by Chebotarev they are dense in the Galois group
+
+**Remember:** The Frobenius at an unramified prime fixes a prime above it and raises residues to the power of the residue field size; it is defined up to conjugation.
+
+*Makes the theorem clean to state or prove.* MSC 11R45 (Density theorems), 11R32, 11F80. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let K be a number field and S a finite set of primes of K. Let L be a Galois extension of K, finite or infinite, with group G, that is unramified outside S: for a prime v outside S and a prime w of L above v, only the identity of G fixes w and acts trivially on the residue field of w. Let q be the size of the residue field of v. The Frobenius element Frob<sub>w</sub> is the one element of G that fixes w and acts on the residue field of w by x ↦ x<sup>q</sup>. The Frobenius class Frob<sub>v</sub> is the conjugacy class of Frob<sub>w</sub>, which does not depend on w.
+
+**Problem.** The set of all elements Frob<sub>w</sub>, for the primes w of L above the primes of K outside S, is dense in the profinite group G. This set is the union of the classes Frob<sub>v</sub> for v outside S. So a continuous homomorphism from G to a Hausdorff group is determined by its values on these elements. For example, let L be the largest extension of ℚ that is unramified at every prime p ≠ ℓ. The ℓ-adic cyclotomic character, the action of G on the roots of unity of ℓ-power order, is the only continuous character of G with values in the units of ℤ<sub>ℓ</sub> that sends Frob<sub>p</sub> to p for every prime p ≠ ℓ.
+
+**How the definition helps.** The class Frob<sub>v</sub> maps to the Frobenius class of v in Gal(M/K) for every finite Galois extension M of K inside L. A subset of a profinite group is dense exactly when it maps onto every finite quotient. So density says, for each M, that every element of Gal(M/K) is a Frobenius element of some prime. That is the Chebotarev density theorem, whose proof is hard and uses L-functions. The definition makes the statement possible for infinite extensions. The rest is topology: two continuous maps to a Hausdorff space that agree on a dense set are equal (our own). A character to an abelian group has one value on each class.
+
+**Wikipedia:** [Chebotarev density theorem](https://en.wikipedia.org/wiki/Chebotarev_density_theorem). It says: “For every prime v of K not in S there is an associated Frobenius conjugacy class F<sub>v</sub>. … A consequence of this version of the theorem is that the Frobenius elements of the unramified primes of L are dense in G.”
+
+**Sources:**
+
+- [J.-P. Serre, Abelian l-Adic Representations and Elliptic Curves, A K Peters, 1997](https://doi.org/10.1201/9781439863862)
+- [J. Neukirch, Algebraic Number Theory, Grundlehren der mathematischen Wissenschaften 322, Springer, 1999](https://doi.org/10.1007/978-3-662-03983-0)
+
 ### Adele rings extend by tensoring
 
 **Remember:** An extension just tensors the adeles once more.
@@ -8395,6 +9083,25 @@
 
 **Sources:** none listed.
 
+### The places of the function field of a curve over a finite field are its closed points, so the product formula says that a principal divisor has degree 0
+
+**Remember:** A global field is a finite extension of ℚ or of the field 𝔽<sub>q</sub>(t) of rational functions over a finite field.
+
+*True by definition.* MSC 11R58 (Arithmetic theory of algebraic function fields), 14H05, 14G15. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** A global field is a number field, that is, a finite extension of ℚ, or a global function field: a finite extension of the field 𝔽<sub>q</sub>(t) of rational functions over a finite field. A global function field K is the function field of a smooth projective curve C over a finite field. A place of K is a class of nontrivial absolute values on K; two absolute values are in one class if they give the same topology.
+
+**Problem.** Let C be a smooth projective geometrically integral curve over 𝔽<sub>q</sub> with function field K. Then the places of K match the closed points of C. The point x gives the absolute value \|f\|ₓ = q<sup>−deg(x)·ordₓ(f)</sup>. Here ordₓ(f) is the order of vanishing of f at x, and deg(x) is the degree of the residue field of x over 𝔽<sub>q</sub>. So the product formula, which says that the product of \|f\|ₓ over all x is 1 for nonzero f, says that the divisor of f has degree 0.
+
+**How the definition helps.** The curve turns places into points. Every integer is 0 or a unit in K, so an absolute value is bounded on the integers and is non-archimedean. Its elements of absolute value at most 1 form a valuation ring 𝒪 that contains 𝔽<sub>q</sub>. C is proper, so the valuative criterion gives a point x whose local ring lies in 𝒪, with its maximal ideal inside that of 𝒪. The point x is closed because 𝒪 is not K. C is smooth, so the local ring at x is a discrete valuation ring, and no smaller valuation ring of K contains it. So 𝒪 is the local ring at x (our own account). For the product formula the work is that a principal divisor has degree 0: f is a finite map to ℙ¹, and its fibres over 0 and ∞ have the same degree.
+
+**Wikipedia:** [Algebraic number theory](https://en.wikipedia.org/wiki/Algebraic_number_theory), [Global field](https://en.wikipedia.org/wiki/Global_field). It says: “For example, let k = 𝔽<sub>q</sub> and X/k be a smooth, projective, algebraic curve. The function field F = k(X) has many absolute values, or places, and each corresponds to a point on the curve. … In each case, one has the product formula for non-zero elements x: ∏<sub>v</sub> \|x\|<sub>v</sub> = 1, where v varies over all valuations of the field.”
+
+**Sources:**
+
+- [M. Rosen, Number Theory in Function Fields, Graduate Texts in Mathematics 210, Springer, 2002](https://doi.org/10.1007/978-1-4757-6046-0)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
 ### Invertible ideals give the Picard group of an order
 
 **Remember:** At a nonmaximal order, keep only ideals with inverses.
@@ -8429,6 +9136,26 @@
 
 - [Daniel Quillen, Higher algebraic K-theory I (1973)](https://doi.org/10.1007/BFb0067053)
 - [Daniel Quillen, On the cohomology and K-theory of the general linear groups over a finite field (1972)](https://doi.org/10.2307/1970825)
+
+### A local field with finite residue field has exactly one unramified extension of each degree, and Frobenius generates its Galois group
+
+**Remember:** An unramified extension keeps π as a uniformizer and has a separable residue field extension of the same degree.
+
+*True by definition.* MSC 11S15 (Ramification and extension theory), 11S20, 12J25. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let K be complete for a discrete valuation, with ring of integers R, uniformizer π and residue field k. A finite extension L of K is again complete for a discrete valuation. Its ramification index e is the valuation of π in L, where a uniformizer of L has valuation 1. Its residue degree f is the degree of its residue field over k, and \[L : K\] = e·f. The extension is unramified if e = 1 and the residue field of L is separable over k.
+
+**Problem.** Let k be finite with q elements. Then for each n ≥ 1, the field K has exactly one unramified extension of degree n inside a fixed separable closure. A primitive root of unity of order qⁿ − 1 generates it. It is Galois over K with a cyclic Galois group, generated by the Frobenius automorphism, which sends each of these roots of unity ζ to ζ<sup>q</sup>. For example, the unramified quadratic extension of ℚ₂ is ℚ₂(√5) = ℚ₂(√−3), which holds a primitive cube root of unity.
+
+**How the definition helps.** The definition lets the residue field control the extension. Reduction matches the finite unramified extensions of K with the finite separable extensions of k, as the quoted text says. A finite field has exactly one extension of each degree, and its Galois group is cyclic, generated by x ↦ x<sup>q</sup>. The roots of unity of order qⁿ − 1 lift because they are simple roots modulo π (our own account). The work is Hensel's lemma, which needs K complete or henselian. The separability condition excludes K = 𝔽ₚ(t)((π)) with a root of xᵖ − πx − t. This extension of degree p has e = 1, but its residue field 𝔽ₚ(t<sup>1/p</sup>) is inseparable over k (our own).
+
+**Wikipedia:** [Finite extensions of local fields](https://en.wikipedia.org/wiki/Finite_extensions_of_local_fields). It says: “When L/K is unramified, by (iv) (or (iii)), G can be identified with Gal(ℓ/k), which is finite cyclic. The above implies that there is an equivalence of categories between the finite unramified extensions of a local field K and finite separable extensions of the residue field of K.”
+
+**Paper or page:** [More on Algebra, Definition 15.113.7](https://stacks.math.columbia.edu/tag/09E9). It says: “we say the extension L/K is unramified with respect to A if eᵢ = 1 and the extension κ(𝔪ᵢ)/κ<sub>A</sub> is separable for all i”
+
+**Sources:**
+
+- [J.-P. Serre, Local Fields, Graduate Texts in Mathematics 67, Springer, 1979](https://doi.org/10.1007/978-1-4757-5673-9)
 
 ### A primitive Dirichlet character is ramified exactly at the primes of its modulus
 
@@ -8604,6 +9331,42 @@
 
 - [Jean-Pierre Serre, Local Fields](https://doi.org/10.1007/978-1-4757-5673-9)
 
+### The ramification groups cut a local Galois group into cyclic and abelian pieces, so it is solvable when the residue field is finite
+
+**Remember:** Gᵢ holds the automorphisms that act as the identity on the ring of integers modulo the (i + 1)-st power of its maximal ideal.
+
+*True by definition.* MSC 11S15 (Ramification and extension theory), 11S20. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let K be complete for a discrete valuation, with residue field k of characteristic p &gt; 0. Let L be a finite Galois extension of K with group G, whose residue field l is separable over k. Let R<sub>L</sub> be the ring of integers of L, with valuation v<sub>L</sub>, which is 1 on a uniformizer. For an integer i ≥ −1, the i-th ramification group Gᵢ is the set of σ in G with v<sub>L</sub>(σ(x) − x) ≥ i + 1 for all x in R<sub>L</sub>. So G₋₁ = G, and G₀ is the inertia group: the elements that act trivially on l.
+
+**Problem.** The Gᵢ are normal subgroups of G, they decrease, and Gᵢ is trivial for large i. The quotient G/G₀ is Gal(l/k). The quotient G₀/G₁ is cyclic of order prime to p, and for i ≥ 1 the quotient Gᵢ/Gᵢ₊₁ is abelian and killed by p. So G₁ is the only Sylow p-subgroup of G₀, and G₀ is solvable. If k is finite, G/G₀ is cyclic, so G is solvable. For ℚ₂(√−1) over ℚ₂ the nontrivial element lies in G₁ and not in G₂. For ℚ₂(√2) it lies in G₂ and not in G₃.
+
+**How the definition helps.** The definition compares σ with the identity modulo powers of the maximal ideal, and each step lands in a known group. Fix a uniformizer Π of L. The map σ ↦ σ(Π)/Π sends G₀/G₁ into the group l<sup>×</sup> of nonzero residues. For i ≥ 1 it sends Gᵢ/Gᵢ₊₁ into a copy of the additive group of l. A finite subgroup of l<sup>×</sup> is cyclic of order prime to p, and l is killed by p. The work is to show that these maps are injective homomorphisms. This uses one element that generates R<sub>L</sub> over R, which exists because l is separable over k. In the examples R<sub>L</sub> is generated by Π, so σ is in Gᵢ exactly when v<sub>L</sub>(σ(Π) − Π) ≥ i + 1. Here σ moves Π = 1 + √−1 and Π = √2 by −2√−1 and −2√2, of valuations 2 and 3 (our own).
+
+**Wikipedia:** [Ramification group](https://en.wikipedia.org/wiki/Ramification_group). It says: “G₀/G₁ is cyclic of order prime to p … Gᵢ/Gᵢ₊₁ is a product of cyclic groups of order p. In particular, G₁ is a p-group and G₀ is solvable.”
+
+**Sources:**
+
+- [J.-P. Serre, Local Fields, Graduate Texts in Mathematics 67, Springer, 1979](https://doi.org/10.1007/978-1-4757-5673-9)
+
+### The totally ramified extensions of a complete discretely valued field are the extensions by a root of an Eisenstein polynomial
+
+**Remember:** Totally ramified: the residue field does not grow. Eisenstein: π divides every lower coefficient and π² does not divide the constant term.
+
+*True by definition.* MSC 11S15 (Ramification and extension theory), 11S05, 12J25. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let K be complete for a discrete valuation v, with ring of integers R, residue field k and uniformizer π, so v(π) = 1. A finite extension L of K of degree n has one valuation that extends v, and its ramification index e is the index of the value group of K in that of L. The extension is totally ramified if e = n; equivalently, the residue field of L is still k. A polynomial xⁿ + a₁xⁿ⁻¹ + … + aₙ over R is an Eisenstein polynomial if π divides every aᵢ and π² does not divide aₙ.
+
+**Problem.** A root Π of an Eisenstein polynomial of degree n generates a totally ramified extension L = K(Π) of degree n, so the polynomial is irreducible. The root Π is a uniformizer of L, and the ring of integers of L is R\[Π\]. Conversely, if L is totally ramified over K and Π is any uniformizer of L, then L = K(Π) and the minimal polynomial of Π is an Eisenstein polynomial. For example, if ζ is a primitive p-th root of unity, then ζ − 1 is a root of the Eisenstein polynomial ((x + 1)ᵖ − 1)/x over ℤₚ, so ℚₚ(ζ) is totally ramified of degree p − 1.
+
+**How the definition helps.** Both conditions are about valuations. Let Π be a root of an Eisenstein polynomial of degree n. Then v(Π) &gt; 0. In Πⁿ = −(a₁Πⁿ⁻¹ + … + aₙ), every term on the right except aₙ has value above 1, and v(aₙ) = 1. So v(Π) = 1/n, and e ≥ n ≥ \[K(Π) : K\] ≥ e. Conversely, let Π be a uniformizer of a totally ramified L. The powers 1, Π, …, Πⁿ⁻¹ have values that differ modulo ℤ, so they form a basis of L over K and of its ring of integers over R. All conjugates of Π have value 1/n, so its minimal polynomial is an Eisenstein polynomial (our own account; the quote covers Galois extensions). No separability is needed. The work is the uniqueness of the extended valuation.
+
+**Wikipedia:** [Finite extensions of local fields](https://en.wikipedia.org/wiki/Finite_extensions_of_local_fields). It says: “Again, let L/K be a finite Galois extension of nonarchimedean local fields with finite residue fields l/k and Galois group G. The following are equivalent. L/K is totally ramified. G coincides with its inertia subgroup. L = K\[π\] where π is a root of an Eisenstein polynomial.”
+
+**Sources:**
+
+- [J.-P. Serre, Local Fields, Graduate Texts in Mathematics 67, Springer, 1979](https://doi.org/10.1007/978-1-4757-5673-9)
+
 ### Trace duals make differents multiply
 
 **Remember:** Trace duals compose because traces compose.
@@ -8659,6 +9422,24 @@
 - [Ramification groups of some finite Galois extensions of maximal nilpotency class over local fields of positive characteristic](https://arxiv.org/abs/2102.07928v4)
 - [Jean-Pierre Serre, Local Fields (1979)](https://doi.org/10.1007/978-1-4757-5673-9)
 
+### Wild inertia is the pro-p Sylow subgroup of inertia, and the tame quotient is the limit of the roots of unity of order prime to p
+
+**Remember:** Wild inertia fixes every n-th root of π with n prime to p; the tame character records the root of unity by which inertia moves these roots.
+
+*True by definition.* MSC 11S15 (Ramification and extension theory), 11S20. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let R be a henselian discrete valuation ring with uniformizer π, fraction field K and residue field k of characteristic p &gt; 0. Let G<sub>K</sub> be the Galois group of a separable closure K<sup>sep</sup> over K. The inertia group I is the subgroup of G<sub>K</sub> that acts trivially on the residue field of K<sup>sep</sup>. For n prime to p, an element σ of I multiplies an n-th root of π by an n-th root of unity. Its reduction tₙ(σ) is an n-th root of unity in a separable closure k<sup>sep</sup> of k. Together the tₙ form the tame character t. The wild inertia group P is the kernel of t, and the tame inertia group is I/P.
+
+**Problem.** The group P is a normal pro-p subgroup of G<sub>K</sub>. The character t is an isomorphism from I/P to the inverse limit of the n-th roots of unity in k<sup>sep</sup> over n prime to p. This limit is the product over the primes ℓ ≠ p of the groups ℤ<sub>ℓ</sub>(1), built from the roots of unity of ℓ-power order. So I/P has no p-part, and P is the only Sylow pro-p subgroup of I. Every continuous homomorphism from I to a pro-ℓ group with ℓ ≠ p factors through the quotient ℤ<sub>ℓ</sub>(1). If k has q elements and τ in G<sub>K</sub> lifts x ↦ x<sup>q</sup>, then τστ⁻¹ ≡ σ<sup>q</sup> modulo P for σ in I.
+
+**How the definition helps.** Defining P as the kernel of an explicit character names I/P. The quoted lemma says that t is onto with kernel P, that P is a pro-p group, and that t(τστ⁻¹) = τ(t(σ)); here its group D is G<sub>K</sub>. Our t is its canonical map, computed on the roots π<sup>1/n</sup> (our own). If τ lifts Frobenius, then τ(t(σ)) = t(σ)<sup>q</sup> = t(σ<sup>q</sup>), and t is injective on I/P. A pro-p group maps trivially to a pro-ℓ group, and so does each factor ℤ<sub>r</sub>(1) with r ≠ ℓ (our own). The work is to show that P is a pro-p group: over the maximal unramified extension, a finite extension of degree prime to p is generated by an n-th root of π.
+
+**Paper or page:** [Fundamental Groups of Schemes, Lemma 58.13.6](https://stacks.math.columbia.edu/tag/0BUB), [More on Algebra, Lemma 15.114.5](https://stacks.math.columbia.edu/tag/09EE). It says: “The inertia group I fits into a canonical exact sequence 1 → P → I → I<sub>t</sub> → 1 such that P is a normal subgroup of D, P is a pro-p-group if the characteristic of κ<sub>A</sub> is p &gt; 1 and P = {1} if the characteristic of κ<sub>A</sub> is zero, there exists a canonical surjective map θ<sub>can</sub> : I → lim<sub>n prime to p</sub> μ<sub>n</sub>(κ<sup>sep</sup>) whose kernel is P, which satisfies θ<sub>can</sub>(τστ⁻¹) = τ(θ<sub>can</sub>(σ)) for τ ∈ D, σ ∈ I, and which induces an isomorphism I<sub>t</sub> → lim<sub>n prime to p</sub> μ<sub>n</sub>(κ<sup>sep</sup>).”
+
+**Sources:**
+
+- [J.-P. Serre, Local Fields, Graduate Texts in Mathematics 67, Springer, 1979](https://doi.org/10.1007/978-1-4757-5673-9)
+
 ### De Rham representations admit tensor products
 
 **Remember:** Tensor invariant bases to get another invariant basis.
@@ -8674,6 +9455,25 @@
 **nLab:** [p-adic Hodge theory](https://ncatlab.org/nlab/show/p-adic+Hodge+theory). It says: “If the dimension of V is equal to the dimension of V₍dR₎, we say that V is de Rham.”
 
 **Sources:** none listed.
+
+### A Kummer class of order prime to p is unramified exactly when n divides the valuation of the element
+
+**Remember:** A class in H¹ is unramified if it becomes 0 on the inertia group.
+
+*True by definition. Confidence: medium.* MSC 11S25 (Galois cohomology), 11S15, 12G05. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let K be a field complete for a discrete valuation v, with valuation ring R, uniformizer π and perfect residue field of characteristic p. Let G<sub>K</sub> = Gal(K̄/K) for a separable closure K̄. The inertia group I is the subgroup that acts trivially on the residue field of K̄; its fixed field K<sup>ur</sup> is the maximal unramified extension of K. Let M be a finite G<sub>K</sub>-module. A class in the Galois cohomology group H¹(K, M) is unramified if its restriction to H¹(I, M) is 0.
+
+**Problem.** Let n be prime to p, and μₙ the group of n-th roots of unity in K̄. Kummer theory gives H¹(K, μₙ) ≅ K<sup>×</sup>/K<sup>×n</sup>: an element a goes to the class of σ ↦ σ(b)/b with bⁿ = a. The class of a is unramified exactly when n divides v(a). So the unramified classes are the image of the units, R<sup>×</sup>/R<sup>×n</sup>. The condition on n is needed: for K = ℚₚ with p odd, 1 + p is a unit, but its class in H¹(K, μₚ) is ramified.
+
+**How the definition helps.** Restricting to I is passing from K to K<sup>ur</sup>, so the class of a is unramified exactly when a is an n-th power in K<sup>ur</sup> (our own account). If v(a) = nm, then a = π<sup>nm</sup>u with u a unit. The polynomial xⁿ − u has distinct roots modulo π, because n is prime to p, and the residue field of K<sup>ur</sup> is separably closed. So Hensel's lemma, where the work is, gives a root in K<sup>ur</sup>. Conversely, if a = bⁿ with b in K<sup>ur</sup>, then v(a) = n·v(b), and v(b) is an integer because K<sup>ur</sup> is unramified over K. In the bad example, a p-th root of 1 + p in K<sup>ur</sup> would be congruent to 1 modulo p, and then its p-th power would be congruent to 1 modulo p².
+
+**Wikipedia:** [Kummer theory](https://en.wikipedia.org/wiki/Kummer_theory). It says: “By Hilbert's Theorem 90 H¹(L, K̄<sup>×</sup>) = 0, and hence we get an isomorphism δ: L<sup>×</sup>/(L<sup>×</sup>)<sup>m</sup> ≅ H¹(L, K̄<sup>×</sup>\[m\]). This is the Kummer map.”
+
+**Sources:**
+
+- [J.-P. Serre, Local Fields, Graduate Texts in Mathematics 67, Springer, 1979](https://doi.org/10.1007/978-1-4757-5673-9)
+- [J.-P. Serre, Galois Cohomology, Springer Monographs in Mathematics, Springer, 1997](https://doi.org/10.1007/978-3-642-59141-9)
 
 ### Cartier duals detect missing roots
 
@@ -10807,6 +11607,65 @@
 
 - [Chuangqiang Hu and Xiao-Min Huang, Drinfeld Module and Weil pairing over Dedekind domain of class number two](https://arxiv.org/abs/2312.16919)
 
+### Over a number field every Galois-equivariant map of Tate modules comes from homomorphisms of abelian varieties, so equal local factors force an isogeny
+
+**Remember:** A homomorphism of abelian varieties acts on the points of ℓ-power order, so it gives a map of Tate modules that commutes with Galois.
+
+*Makes the theorem clean to state or prove.* MSC 11G10 (Abelian varieties of dimension &gt; 1), 14K02, 11F80. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** Let A and B be abelian varieties (connected projective group varieties) over a field K, and ℓ a prime different from the characteristic of K. The Tate module T<sub>ℓ</sub>A is the inverse limit of the groups A\[ℓⁿ\] of points over K̄ killed by ℓⁿ. It is a free ℤ<sub>ℓ</sub>-module of rank 2·dim A, with an action of G<sub>K</sub> = Gal(K̄/K). A homomorphism A → B induces a map T<sub>ℓ</sub>A → T<sub>ℓ</sub>B that commutes with G<sub>K</sub>. This gives a map from Hom(A, B) ⊗ ℤ<sub>ℓ</sub> to the group Hom<sub>G</sub>(T<sub>ℓ</sub>A, T<sub>ℓ</sub>B) of such maps.
+
+**Problem.** Let K be a number field. Then this map is an isomorphism, and G<sub>K</sub> acts semisimply on T<sub>ℓ</sub>A ⊗ ℚ<sub>ℓ</sub> (Faltings). So if A and B have the same local factor of the L-function at almost all places, there is an isogeny A → B over K: a surjective homomorphism with finite kernel. The Galois action is needed: for an elliptic curve E over ℚ without complex multiplication, End(E) = ℤ, but the ℤ<sub>ℓ</sub>-linear maps from T<sub>ℓ</sub>E to itself have rank 4.
+
+**How the definition helps.** The definition makes the theorem possible to state; the proof is hard. Faltings uses a new height to show that, up to isomorphism, only finitely many abelian varieties are isogenous to A. The corollary is short (our own account). Equal local factors give dim A = dim B and equal Frobenius polynomials at almost all places. By Chebotarev these Frobenius elements are dense, so the two representations on the Tate modules ⊗ ℚ<sub>ℓ</sub> have the same traces. Both are semisimple, and in characteristic 0 a semisimple representation is fixed by its traces. So they are isomorphic, and by the theorem some element of Hom(A, B) ⊗ ℚ<sub>ℓ</sub> is invertible. Hom(A, B) ⊗ ℚ is dense there, so a rational combination is invertible too, and an integer multiple of it is an isogeny.
+
+**Wikipedia:** [Tate conjecture](https://en.wikipedia.org/wiki/Tate_conjecture), [Tate module](https://en.wikipedia.org/wiki/Tate_module). It says: “In particular, an abelian variety A is determined up to isogeny by the Galois representation on its Tate module H₁(A<sub>kₛ</sub>,ℤ<sub>ℓ</sub>).”
+
+**Sources:**
+
+- [G. Faltings, Endlichkeitssätze für abelsche Varietäten über Zahlkörpern, Inventiones Mathematicae 73 (1983) 349–366](https://doi.org/10.1007/BF01388432)
+- [J. Tate, Endomorphisms of abelian varieties over finite fields, Inventiones Mathematicae 2 (1966) 134–144](https://doi.org/10.1007/BF01404549)
+
+### The Cassels–Tate pairing of a Jacobian is antisymmetric but not always alternating, so a finite Tate–Shafarevich group has order a square or twice a square
+
+**Remember:** A pairing of Ш with itself into ℚ/ℤ; alternating means ⟨x, x⟩ = 0, antisymmetric means only ⟨x, y⟩ = −⟨y, x⟩.
+
+*Rules out counterexamples. Confidence: medium.* MSC 11G10 (Abelian varieties of dimension &gt; 1), 11G30, 14H40. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** Let A be an abelian variety over a number field K. Its Tate–Shafarevich group Ш(A) is the group of classes in H¹(K, A) that become 0 in H¹(K<sub>v</sub>, A) for every completion K<sub>v</sub>. The Cassels–Tate pairing Ш(A) × Ш(A<sup>∨</sup>) → ℚ/ℤ, with A<sup>∨</sup> the dual abelian variety, is bilinear, with the divisible classes as kernel. A polarization is an isogeny λ : A → A<sup>∨</sup> over K that over K̄ is x ↦ t<sub>x</sub><sup>\*</sup>L ⊗ L⁻¹ for an ample line bundle L; L need not be defined over K. A principal polarization is an isomorphism, and it gives a pairing ⟨x, y⟩ on Ш(A). It is antisymmetric if ⟨x, y⟩ = −⟨y, x⟩, and alternating if ⟨x, x⟩ = 0.
+
+**Problem.** Let A be the Jacobian of a smooth projective geometrically connected curve X of genus g over K, with its canonical principal polarization. Then the pairing is antisymmetric, and some class c with 2c = 0 has ⟨x, x⟩ = ⟨x, c⟩ for all x. Also ⟨c, c⟩ = N/2, where N is the number of places v at which X has no divisor of degree g − 1 defined over K<sub>v</sub> (Poonen and Stoll). If Ш(A) is finite, its order is a square when N is even and twice a square when N is odd. For an elliptic curve N = 0.
+
+**How the definition helps.** The definition separates two properties that differ only at the prime 2 (our own account). A finite group with a nondegenerate alternating pairing has square order. With antisymmetry alone, x ↦ ⟨x, x⟩ is a homomorphism with values 0 and 1/2, and nondegeneracy gives c. If ⟨c, c⟩ = 1/2, then c splits off a factor of order 2, and the pairing is alternating on the rest. For a Jacobian, c is the class of the torsor of divisor classes of degree g − 1, on which the theta divisor is defined over K. The work is the construction of the pairing, its nondegeneracy, and the local computation of ⟨c, c⟩. Poonen and Stoll give a curve of genus 2 over ℚ whose Jacobian has Ш of order 2.
+
+**Wikipedia:** [Tate–Shafarevich group](https://en.wikipedia.org/wiki/Tate%E2%80%93Shafarevich_group). It says: “If the abelian variety has a principal polarization then the form on Ш is skew symmetric which implies that the order of Ш is a square or twice a square (if it is finite), and if in addition the principal polarization comes from a rational divisor (as is the case for elliptic curves) then the form is alternating and the order of Ш is a square (if it is finite).”
+
+**Paper or page:** [The Cassels-Tate pairing on polarized abelian varieties](https://arxiv.org/abs/math/9911267). It says: “In the case that A is the Jacobian of some curve, a down-to-earth version of the result allows us to determine effectively whether \#Ш(A) (if finite) is a square or twice a square.”
+
+**Sources:**
+
+- [B. Poonen and M. Stoll, The Cassels–Tate pairing on polarized abelian varieties, Annals of Mathematics 150 (1999) 1109–1149](https://doi.org/10.2307/121064)
+- [J. W. S. Cassels, Arithmetic on curves of genus 1. IV. Proof of the Hauptvermutung, Journal für die reine und angewandte Mathematik 211 (1962) 95–112](https://doi.org/10.1515/crll.1962.211.95)
+
+### The tame part of the conductor exponent of an abelian variety is the toric rank plus twice the unipotent rank
+
+**Remember:** Count the dimensions of the Tate module that inertia does not fix, and add a term for wild ramification.
+
+*True by definition. Confidence: medium.* MSC 11G10 (Abelian varieties of dimension &gt; 1), 14K15, 11S15. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** Let K be a complete discretely valued field with perfect residue field k of characteristic p, and let A be an abelian variety of dimension g over K. For a prime ℓ ≠ p, let V be the Tate module T<sub>ℓ</sub>A tensored with ℚ<sub>ℓ</sub>, a vector space of dimension 2g on which the Galois group of K acts. Let I be the inertia group and V<sup>I</sup> the subspace that I fixes. The conductor exponent of A is f = ε + δ. The tame part is ε = 2g − dim V<sup>I</sup>. The wild part δ is the Swan conductor of the points of order ℓ: an integer ≥ 0 that measures how the wild inertia group, the largest pro-p subgroup of I, acts on them.
+
+**Problem.** Let t and u be the toric and the unipotent rank of A: the dimensions of the torus and of the unipotent group in the identity component of the special fibre of the Néron model (the smooth group scheme over the valuation ring with generic fibre A to which morphisms from smooth schemes extend). Then ε = t + 2u. So f = 0 exactly when A has good reduction. If A has semi-abelian reduction (u = 0), then δ = 0 and f = t. For an elliptic curve, f is 0, 1 or 2 + δ for good, multiplicative or additive reduction.
+
+**How the definition helps.** The fixed space V<sup>I</sup> comes from the Tate module of the special fibre of the Néron model, so its dimension is 2a + t, where a is the abelian rank. The ranks add up to g, so ε = 2(a + t + u) − (2a + t) = t + 2u. For semi-abelian reduction, (σ − 1)² = 0 on T<sub>ℓ</sub>A for every σ in I, so σ<sup>ℓ</sup> = 1 + ℓ(σ − 1) acts trivially on the points of order ℓ. The wild inertia group is a pro-p group with ℓ ≠ p, so it acts trivially on these points, and δ = 0 (our own account; the quote takes the formula as the definition). The work is in the lemma on V<sup>I</sup> and the criterion for semi-abelian reduction.
+
+**Wikipedia:** [Conductor of an abelian variety](https://en.wikipedia.org/wiki/Conductor_of_an_abelian_variety). It says: “The order of the conductor at P is f<sub>P</sub> = 2u<sub>P</sub> + t<sub>P</sub> + δ<sub>P</sub>, where δ<sub>P</sub> ∈ ℕ is a measure of wild ramification.”
+
+**Sources:**
+
+- [J.-P. Serre and J. Tate, Good reduction of abelian varieties, Annals of Mathematics 88 (1968) 492–517](https://doi.org/10.2307/1970722)
+- [A. Grothendieck, with M. Raynaud and D. S. Rim, Groupes de monodromie en géométrie algébrique (SGA 7 I), Lecture Notes in Mathematics 288, Springer, 1972](https://doi.org/10.1007/BFb0068688)
+
 ### For a torus the Shimura variety is a group, so the class group acts simply transitively on elliptic curves with complex multiplication
 
 **Remember:** When the group is commutative, the double quotient is a quotient group, and the Hecke action is its multiplication.
@@ -11330,6 +12189,25 @@
 **Paper or page:** [Specialization of canonical heights on abelian varieties](https://arxiv.org/abs/2110.07664v1). It says: “In particular, there exists a canonical height”
 
 **Sources:** none listed.
+
+### The Faltings height does not change under extension of the number field when the reduction is semi-abelian
+
+**Remember:** The degree of the line of invariant top-degree differential forms on the Néron model, with the size of a form given by its integral against its conjugate.
+
+*True by definition. Confidence: medium.* MSC 11G50 (Heights), 14G40, 14K15. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** Let F be a number field with ring of integers 𝒪, and let A be an abelian variety of dimension g over F with Néron model 𝒩 over 𝒪, the smooth group scheme with generic fibre A to which morphisms from smooth 𝒪-schemes extend. Let ω be the 𝒪-module of invariant differential forms of degree g on 𝒩, projective of rank 1. For α in ω and an embedding σ of F into ℂ, put ‖α‖² = 2<sup>−g</sup>·\|∫ α ∧ ᾱ\| over the complex torus that σ makes from A. The Faltings height is h(A) = (log \#(ω/𝒪α) − Σ log ‖α‖)/\[F : ℚ\], summed over all σ, for any α ≠ 0. Other authors change the constant 2<sup>−g</sup>, which shifts h.
+
+**Problem.** Let L be a finite extension of F, and write A<sub>L</sub> for A over L. Then h(A<sub>L</sub>) ≤ h(A). If A has semi-abelian reduction at every prime (the identity component of each special fibre of 𝒩 is an extension of an abelian variety by a torus), then h(A<sub>L</sub>) = h(A). So the stable height, the height over an extension with semi-abelian reduction everywhere, depends only on A over an algebraic closure. Such an extension exists by Grothendieck's semistable reduction theorem.
+
+**How the definition helps.** The height is built from the Néron model, so it changes only as far as the Néron model does. Let 𝒩′ be the Néron model over the ring of integers 𝒪′ of L. The mapping property gives a morphism 𝒩 ⊗ 𝒪′ → 𝒩′, and pulling forms back embeds ω′ in ω ⊗ 𝒪′. So \[L : ℚ\]·h(A<sub>L</sub>) is \[L : ℚ\]·h(A) minus the logarithm of the index of ω′. An invariant form is determined at the unit section, so ω sees only the identity component. With semi-abelian reduction the identity component commutes with every base change, so the index is 1 (our own account; the quote says only that the height is that of a metrized line bundle). The work is that base change theorem.
+
+**Wikipedia:** [Height function](https://en.wikipedia.org/wiki/Height_function). It says: “The Faltings height of an abelian variety defined over a number field is a measure of its arithmetic complexity. It is defined in terms of the height of a metrized line bundle.”
+
+**Sources:**
+
+- [G. Faltings, Endlichkeitssätze für abelsche Varietäten über Zahlkörpern, Inventiones Mathematicae 73 (1983) 349–366](https://doi.org/10.1007/BF01388432)
+- [G. Faltings, Finiteness theorems for abelian varieties over number fields (English translation), in: G. Cornell and J. H. Silverman (editors), Arithmetic Geometry, Springer, 1986, 9–26](https://doi.org/10.1007/978-1-4613-8655-1_2)
 
 ### Alternating Kummer products give symmetric powers
 
@@ -14920,6 +15798,25 @@
 **Sources:**
 
 - [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+
+### Under local Tate duality the unramified classes of an unramified module of order prime to p and those of its dual annihilate each other exactly
+
+**Remember:** H¹ of M pairs perfectly with H¹ of Hom(M, μ), with values in ℚ/ℤ.
+
+*True by definition.* MSC 11S25 (Galois cohomology), 12G05. arXiv math.NT. Level 4: research.
+
+**Definition.** Let K be a field complete for a discrete valuation with finite residue field of characteristic p, and G<sub>K</sub> = Gal(K̄/K). Let M be a finite G<sub>K</sub>-module of order prime to the characteristic of K, and M′ = Hom(M, μ) its Tate dual, where μ is the group of roots of unity in K̄. Local Tate duality says that the cup product H¹(K, M) × H¹(K, M′) → H²(K, μ) = ℚ/ℤ is a perfect pairing, and that H⁰ pairs perfectly with H². Let I be the inertia group, the subgroup of G<sub>K</sub> that acts trivially on the residue field of K̄. M is unramified if I acts trivially on it, and a class in H¹ is unramified if it restricts to 0 on I.
+
+**Problem.** Suppose M is unramified and its order is prime to p. Then the unramified classes in H¹(K, M) and those in H¹(K, M′) are exact annihilators of each other. The condition on p is needed. For K = ℚₚ with p odd and M = ℤ/p, the dual is μₚ, and 0 is its only unramified class. So the annihilator of the unramified classes is all of H¹(K, ℤ/p), of order p², while the unramified classes there have order p.
+
+**How the definition helps.** The definition gives one half (our own account). An unramified class comes from the cohomology of the Galois group of the residue field, generated by the Frobenius element F. A cup product of two such classes comes from H² of this group with torsion coefficients, which is 0. The other half is a count. The unramified classes of M form the group M/(F − 1)M, which has the order of H⁰(K, M). M′ is also unramified, so its unramified classes are as many as H⁰(K, M′), which duality matches with H²(K, M). Tate's Euler characteristic formula, where the work is, gives \#H⁰ · \#H² = \#H¹ for M of order prime to p. So each group is the whole annihilator of the other. In the example, I fixes only 1 in μₚ.
+
+**Wikipedia:** [Local Tate duality](https://en.wikipedia.org/wiki/Local_Tate_duality). It says: “The theorem states that the pairing Hⁱ(K,A) × H²⁻ⁱ(K,A′) → H²(K,μ) = ℚ/ℤ given by the cup product sets up a duality between Hⁱ(K, A) and H²⁻ⁱ(K, A′) for i = 0, 1, 2.”
+
+**Sources:**
+
+- [J.-P. Serre, Galois Cohomology, Springer Monographs in Mathematics, Springer, 1997](https://doi.org/10.1007/978-3-642-59141-9)
+- [J. Neukirch, A. Schmidt and K. Wingberg, Cohomology of Number Fields, 2nd edition, Grundlehren der mathematischen Wissenschaften 323, Springer, 2008](https://doi.org/10.1007/978-3-540-37889-1)
 
 ### Drinfeld division points detect norms
 

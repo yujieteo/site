@@ -4718,6 +4718,25 @@
 
 - [A. Borel, Linear Algebraic Groups, 2nd edition, Graduate Texts in Mathematics 126, Springer (1991)](https://doi.org/10.1007/978-1-4612-0941-6)
 
+### Tori over a field are the same as lattices with a Galois action, and the norm-one torus of a quadratic extension is ℤ with the action by −1
+
+**Remember:** A group scheme that becomes a product of multiplicative groups over a separable closure; its characters there form a lattice with a Galois action.
+
+*True by definition.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 14L15. arXiv math.AG, math.GR. Level 3: graduate.
+
+**Definition.** Let K be a field with separable closure Kˢ and G<sub>K</sub> = Gal(Kˢ/K). A torus over K is a group scheme T over K that becomes isomorphic to a product 𝔾ₘʳ of multiplicative groups over Kˢ. It is split if T ≅ 𝔾ₘʳ over K. The character group X(T) is the group of homomorphisms T → 𝔾ₘ over Kˢ. It is isomorphic to ℤʳ, and G<sub>K</sub> acts on it through a finite quotient.
+
+**Problem.** T ↦ X(T) is an anti-equivalence from the tori over K to the finitely generated free abelian groups with a continuous action of G<sub>K</sub>. T is split exactly when the action is trivial. Let L be a separable quadratic extension of K with automorphism σ ≠ 1. The points of the norm-one torus over a K-algebra A are the z in (A ⊗<sub>K</sub> L)<sup>×</sup> with z·σ(z) = 1. Its character group is ℤ, and σ acts by −1. For L = K(√d), in characteristic not 2, it is the curve x² − dy² = 1. Since ℤ has only the automorphisms ±1, every torus of dimension 1 is 𝔾ₘ or such a norm-one torus.
+
+**How the definition helps.** The definition says that T is a form of 𝔾ₘʳ: it becomes 𝔾ₘʳ over Kˢ. Galois descent classifies such forms by the action of G<sub>K</sub> on the characters, which for 𝔾ₘʳ are the monomials and form ℤʳ (our own summary). The work is in Galois descent, and in the theorem that a group that becomes 𝔾ₘʳ over an algebraic closure already does so over Kˢ, so that the two definitions in use agree. For the norm-one torus, L ⊗<sub>K</sub> L ≅ L × L, so a point over L is a pair (a, b) with ab = 1. The character (a, b) ↦ a generates X(T), and σ exchanges a and b = a⁻¹, so σ acts by −1 (our own check).
+
+**Wikipedia:** [Algebraic torus](https://en.wikipedia.org/wiki/Algebraic_torus). It says: “The functor of taking weights is an antiequivalence between the category of tori over K with algebraic homomorphisms and the category of finitely generated torsion free abelian groups with an action of the absolute Galois group of K. … Any F-torus of rank one is either split or isomorphic to the kernel of the norm of a quadratic extension.”
+
+**Sources:**
+
+- [A. Borel, Linear Algebraic Groups, second edition, Graduate Texts in Mathematics 126, Springer, 1991](https://doi.org/10.1007/978-1-4612-0941-6)
+- [W. C. Waterhouse, Introduction to Affine Group Schemes, Graduate Texts in Mathematics 66, Springer, 1979](https://doi.org/10.1007/978-1-4612-6217-6)
+
 ### Defining the Deligne torus by its points shows that its real characters are the powers of the norm
 
 **Remember:** Tensor ℂ with ℂ and you get two copies of ℂ, which conjugation swaps.
@@ -4735,6 +4754,25 @@
 **Sources:**
 
 - [P. Deligne, Théorie de Hodge II, Publ. Math. IHÉS 40 (1971)](https://doi.org/10.1007/BF02684692)
+
+### A torus over a nonarchimedean local field has a compact group of points exactly when it is anisotropic
+
+**Remember:** Split: every character is defined over K. Anisotropic: only the trivial character is defined over K.
+
+*True by definition. Confidence: medium.* MSC 20G25 (Linear algebraic groups over local fields and their integers), 20G15, 14L15. arXiv math.NT, math.GR. Level 3: graduate.
+
+**Definition.** Let K be a field with separable closure Kˢ. A torus T over K is a group scheme that becomes a product 𝔾ₘʳ of multiplicative groups over Kˢ. Its character group X(T), the group of homomorphisms T → 𝔾ₘ over Kˢ, is a copy of ℤʳ with an action of Gal(Kˢ/K). The characters defined over K are the fixed ones. T is split if every character is defined over K, and anisotropic if only the trivial character is.
+
+**Problem.** Let K be a nonarchimedean local field: complete for a discrete valuation, with finite residue field, such as ℚₚ or 𝔽ₚ((t)). Let T be a torus over K. Then T(K), with the topology of K, is compact exactly when T is anisotropic. For example 𝔾ₘ(K) = K<sup>×</sup> is not compact. The elements of norm 1 in a separable quadratic extension L are the points of an anisotropic torus; they are units of the ring of integers of L and form a compact group.
+
+**How the definition helps.** The characters turn the question into one about valuations (our own proof; the quote covers only characteristic 0). Let T split over a finite Galois extension L with group Γ and valuation w. A point x of T(K) is a homomorphism X(T) → L<sup>×</sup> that commutes with Γ. So w ∘ x is a Γ-fixed homomorphism X(T) → ℤ. If no nonzero character is fixed, no nonzero homomorphism X(T) → ℤ is fixed either (use a Γ-invariant inner product on X(T) ⊗ ℚ). So x takes values in the units of the ring of integers of L, which form a compact group because the residue field is finite, and T(K) is closed in a compact group. Conversely, a fixed character χ ≠ 0 comes with a cocharacter λ : 𝔾ₘ → T over K such that χ ∘ λ is t ↦ tᵐ with m ≠ 0. So χ(T(K)) holds all m-th powers in K<sup>×</sup>, an unbounded set. The work is in the anti-equivalence of tori with Galois lattices.
+
+**Wikipedia:** [Reductive group](https://en.wikipedia.org/wiki/Reductive_group), [Algebraic torus](https://en.wikipedia.org/wiki/Algebraic_torus). It says: “For a connected linear algebraic group G over a local field k of characteristic zero (such as the real numbers), the group G(k) is compact in the classical topology (based on the topology of k) if and only if G is reductive and anisotropic. … A torus is said to be anisotropic if its F-rank is zero.”
+
+**Sources:**
+
+- [A. Borel, Linear Algebraic Groups, second edition, Graduate Texts in Mathematics 126, Springer, 1991](https://doi.org/10.1007/978-1-4612-0941-6)
+- [V. Platonov, A. Rapinchuk and I. Rapinchuk, Algebraic Groups and Number Theory, second edition, Cambridge University Press, 2023](https://doi.org/10.1017/9781139017756)
 
 ### Lattices turn the Cartan decomposition of GLₙ into elementary divisors
 
