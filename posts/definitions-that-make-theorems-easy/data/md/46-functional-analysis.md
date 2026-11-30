@@ -485,6 +485,24 @@
 
 - [K. Castillo, J. Petronilho, Classical orthogonal polynomials revisited, arXiv:2110.00401 (2021)](https://arxiv.org/abs/2110.00401v1)
 
+### For p &lt; 1 the space Lᵖ\[0, 1\] has no continuous linear functional except zero
+
+**Remember:** For p &lt; 1 drop the pth root: the distance between f and g is the integral of \|f − g\|ᵖ.
+
+*Makes the theorem clean to state or prove.* MSC 46A16 (Not locally convex spaces (metrizable topological linear spaces, locally bounded spaces, quasi-Banach spaces, etc.)), 46E30. arXiv math.FA. Level 3: graduate.
+
+**Definition.** Let 0 &lt; p &lt; 1. The space Lᵖ\[0, 1\] is the set of measurable functions f on \[0, 1\] with ∫\|f\|ᵖ finite, where functions that agree almost everywhere count as equal. The expression (∫\|f\|ᵖ)<sup>1/p</sup> is not a norm: for the indicator functions f of \[0, ½\] and g of \[½, 1\] it is 1 for f + g but 2<sup>−1/p</sup> for each of f and g, and 2·2<sup>−1/p</sup> &lt; 1. Instead one uses the distance d(f, g) = ∫\|f − g\|ᵖ, without the root. It obeys the triangle inequality because (a + b)ᵖ ≤ aᵖ + bᵖ for a, b ≥ 0, and it makes Lᵖ\[0, 1\] a complete metric space in which addition and scalar multiplication are continuous.
+
+**Problem.** Let 0 &lt; p &lt; 1. The only continuous linear functional on Lᵖ\[0, 1\] is 0, and the only nonempty open convex subset is the whole space (Day). So the Hahn–Banach theorem gives nothing here.
+
+**How the definition helps.** The proof uses only the rule d(cf, 0) = \|c\|ᵖd(f, 0) with p &lt; 1. Suppose φ is continuous and linear with φ(f) = 1. Choose s with ∫₀ˢ\|f\|ᵖ equal to half of ∫\|f\|ᵖ, and write f = g + h, where g is f on \[0, s\] and 0 elsewhere. One of \|φ(g)\| and \|φ(h)\| is at least ½, say \|φ(g)\|. Then f₁ = 2g has \|φ(f₁)\| ≥ 1 and d(f₁, 0) = 2<sup>p−1</sup>d(f, 0). Repeating gives fₙ → 0 with \|φ(fₙ)\| ≥ 1, against continuity (our own account of the standard proof). For p ≥ 1 the factor 2<sup>p−1</sup> is at least 1. The cut needs a measure without atoms: on ℓᵖ with p &lt; 1 each coordinate is a continuous linear functional.
+
+**Wikipedia:** [Lp space](https://en.wikipedia.org/wiki/Lp_space). It says: “The only nonempty convex open set in Lᵖ(\[0, 1\]) is the entire space. Consequently, there are no nonzero continuous linear functionals on Lᵖ(\[0, 1\]); the continuous dual space is the zero space.”
+
+**Sources:**
+
+- [M. M. Day, The spaces Lᵖ with 0 &lt; p &lt; 1, Bulletin of the American Mathematical Society 46 (1940), 816–823](https://doi.org/10.1090/S0002-9904-1940-07308-2)
+
 ### The weak-\* topology makes the dual unit ball compact
 
 **Remember:** Pointwise tests put the dual ball inside a compact product.
@@ -3142,6 +3160,24 @@
 **Sources:**
 
 - [Hiroshi Takai, On a duality for crossed products of C\*-algebras, Journal of Functional Analysis 19 (1975) 25–39](https://doi.org/10.1016/0022-1236(75)90004-X)
+
+### The Bost–Connes system has partition function ζ(β) and changes phase at β = 1
+
+**Remember:** A KMS state lets two factors change places if one of them is first moved by the imaginary time iβ; for Bost–Connes the time moves μₙ by the phase n<sup>it</sup>.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L55 (Noncommutative dynamical systems), 11M06, 82B10. arXiv math.OA, math.NT. Level 4: research.
+
+**Definition.** Let A be a C\*-algebra with a group σₜ of automorphisms, the time evolution. A KMS state at inverse temperature β is a state φ (a positive linear functional with φ(1) = 1) with φ(a·σ<sub>iβ</sub>(b)) = φ(ba) for all a, b in a dense subalgebra on which σₜ extends to complex t; for matrices it is the Gibbs state. The Bost–Connes algebra is the universal C\*-algebra with isometries μₙ (n ≥ 1) and unitaries e(r) (r in ℚ/ℤ) such that μₙμₘ = μₙₘ, μₙ\*μₘ = μₘμₙ\* for coprime n and m, e(r)e(s) = e(r + s), and μₙe(r)μₙ\* is the mean of the e(s) with ns = r. It acts on the Hilbert space with basis ε₁, ε₂, … by μₙε<sub>k</sub> = ε<sub>nk</sub> and e(r)ε<sub>k</sub> = exp(2πikr)ε<sub>k</sub>. Its time evolution is σₜ(μₙ) = n<sup>it</sup>μₙ, σₜ(e(r)) = e(r), given by the operator H with Hε<sub>k</sub> = (log k)ε<sub>k</sub>.
+
+**Problem.** Here Tr(exp(−βH)) = ∑ k<sup>−β</sup> = ζ(β), which is finite exactly for β &gt; 1. Bost and Connes proved that for 0 &lt; β ≤ 1 there is exactly one KMS state at inverse temperature β. For β &gt; 1 the KMS states form a simplex whose extreme points correspond to the elements of the Galois group of the field of all roots of unity over ℚ, and each extreme point is a Gibbs state with partition function ζ(β).
+
+**How the definition helps.** The KMS condition makes sense at β ≤ 1, where the trace of exp(−βH) is infinite and the Gibbs formula Tr(a·exp(−βH))/Tr(exp(−βH)) gives no state. It also gives a first step for free. Take a = μₙ\* and b = μₙ. Since σ<sub>iβ</sub>(μₙ) = n<sup>−β</sup>μₙ and μₙ\*μₙ = 1, every KMS state has φ(μₙμₙ\*) = n<sup>−β</sup>. Here μₙμₙ\* is the projection onto the ε<sub>k</sub> with n dividing k, and n<sup>−β</sup> is the chance that n divides k when k has probability k<sup>−β</sup>/ζ(β) (our own). The work is the uniqueness for β ≤ 1 and the completeness of the list for β &gt; 1.
+
+**Wikipedia:** [Bost–Connes system](https://en.wikipedia.org/wiki/Bost%E2%80%93Connes_system). It says: “In mathematics, a Bost–Connes system is a quantum statistical dynamical system related to an algebraic number field, whose partition function is related to the Dedekind zeta function of the number field.”
+
+**Sources:**
+
+- [J.-B. Bost and A. Connes, Hecke algebras, type III factors and phase transitions with spontaneous symmetry breaking in number theory, Selecta Mathematica 1 (1995), 411–457](https://doi.org/10.1007/BF01589495)
 
 ### The continuous core forgets states
 

@@ -5523,6 +5523,25 @@
 
 - [Yuri Burago, Mikhail Gromov, and Grigori Perelman, A.D. Alexandrov spaces with curvature bounded below (1992)](https://doi.org/10.1070/RM1992v047n02ABEH000877)
 
+### Asking for a quadratic Cheeger energy makes the heat flow linear and excludes non-Euclidean norms
+
+**Remember:** RCD(K, ∞) means the entropy is K-convex along Wasserstein geodesics and the Cheeger energy obeys the parallelogram law.
+
+*Rules out counterexamples. Confidence: medium.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 49Q22, 30L99. arXiv math.MG, math.DG. Level 4: research.
+
+**Definition.** A metric measure space is a complete separable metric space with a measure 𝔪 that is at most exp(cr²) on balls of radius r. Its Cheeger energy is Ch(f) = ½∫\|Df\|² d𝔪, where \|Df\| is the smallest function that bounds the rate of change of f along almost every curve. The space is infinitesimally Hilbertian (Gigli) if Ch(f + g) + Ch(f − g) = 2Ch(f) + 2Ch(g). It is CD(K, ∞), the Lott–Sturm–Villani bound Ricci ≥ K, if any two probability measures of finite entropy and finite second moment are joined by a geodesic for the Wasserstein distance W₂ along which the entropy ∫ ρ log ρ d𝔪 is K-convex. RCD(K, ∞) means both.
+
+**Problem.** The heat flow, the gradient flow of Ch in L²(𝔪), is linear exactly when the space is infinitesimally Hilbertian. ℝⁿ with any norm and Lebesgue measure is CD(0, ∞), but infinitesimally Hilbertian only for a norm from an inner product. On an RCD(K, ∞) space the heat flow Hₜ acts on probability measures of finite second moment, with W₂(Hₜμ, Hₜν) ≤ exp(−Kt)·W₂(μ, ν) (Ambrosio, Gigli and Savaré).
+
+**How the definition helps.** Ch is convex with Ch(cf) = c²Ch(f), and the gradient flow of such a function is linear exactly when it is a quadratic form (our own). On normed ℝⁿ, \|Df\| is the dual norm of the derivative, so Ch is quadratic only if that norm obeys the parallelogram law (our own). The entropy condition holds for every norm, so only the energy condition excludes these Finsler spaces. The work is the theory of Ambrosio, Gigli and Savaré: on a CD(K, ∞) space the heat flow is also the W₂ gradient flow of the entropy, and when Ch is quadratic this flow contracts W₂.
+
+**Paper or page:** [Metric measure spaces with Riemannian Ricci curvature bounded from below](https://arxiv.org/abs/1109.0222). It says: “In this paper we introduce a synthetic notion of Riemannian Ricci bounds from below for metric measure spaces (X,d,m) which is stable under measured Gromov-Hausdorff convergence and rules out Finsler geometries. It can be given in terms of an enforcement of the Lott, Sturm and Villani geodesic convexity condition for the entropy coupled with the linearity of the heat flow.”
+
+**Sources:**
+
+- [L. Ambrosio, N. Gigli and G. Savaré, Metric measure spaces with Riemannian Ricci curvature bounded from below, Duke Mathematical Journal 163 (2014), 1405–1490](https://doi.org/10.1215/00127094-2681605)
+- [N. Gigli, On the differential structure of metric measure spaces and applications, Memoirs of the American Mathematical Society 236 (2015), no. 1113](https://doi.org/10.1090/memo/1113)
+
 ### Encoding comparisons by graphs shows each nontrivial one implies an Alexandrov comparison
 
 **Remember:** Edges shorten and nonedges lengthen in the comparison space.

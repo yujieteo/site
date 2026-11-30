@@ -1061,6 +1061,25 @@
 
 **Sources:** none listed.
 
+### The Borel sum of Euler's divergent series solves x²y′ + y = x, with error at most N!·xᴺ⁺¹
+
+**Remember:** Divide the nth coefficient by n!, sum the new series, then put each n! back with a Laplace integral.
+
+*True by definition.* MSC 40G10 (Abel, Borel and power series methods), 34M30, 44A10. arXiv math.CA. Level 3: graduate.
+
+**Definition.** Let ∑ aₙxⁿ⁺¹ (n ≥ 0) be a formal power series. Its Borel transform is B(t) = ∑ aₙtⁿ/n!. Suppose that B converges near 0, continues analytically along the positive real axis, and grows at most exponentially there. The Borel sum is then the Laplace integral f(x) = ∫₀<sup>∞</sup> exp(−t/x)B(t) dt for small x &gt; 0. The integral puts each n! back, because ∫₀<sup>∞</sup> exp(−t/x)tⁿ dt = n!·xⁿ⁺¹.
+
+**Problem.** Euler's series ∑ (−1)ⁿ n! xⁿ⁺¹ diverges for every x ≠ 0, and term by term it satisfies x²y′ + y = x. Its Borel sum f(x) = ∫₀<sup>∞</sup> exp(−t/x)/(1 + t) dt solves this equation for x &gt; 0. For every N ≥ 0 and every x &gt; 0, f(x) differs from the sum of the first N terms by at most N!·xᴺ⁺¹.
+
+**How the definition helps.** The Laplace integral turns multiplication of B by t into x²·d/dx. So the equation becomes (1 + t)B = 1, and B(t) = 1/(1 + t) (our own). For the error, write 1/(1 + t) as ∑<sub>n&lt;N</sub> (−t)ⁿ plus (−t)ᴺ/(1 + t). The first part gives the first N terms. The last part is at most tᴺ in absolute value, so its integral is at most N!·xᴺ⁺¹ (our own). This is the simplest case of Watson's lemma. Watson's theorem gives uniqueness: bounds of this kind on a sector of opening more than π determine the function.
+
+**Wikipedia:** [Borel summation](https://en.wikipedia.org/wiki/Borel_summation). It says: “This function has an asymptotic expansion as z tends to 0 that is given by the original divergent series. This is a typical example of the fact that Borel summation will sometimes "correctly" sum divergent asymptotic expansions.”
+
+**Sources:**
+
+- [É. Borel, Mémoire sur les séries divergentes, Annales scientifiques de l'École normale supérieure 16 (1899), 9–131](https://doi.org/10.24033/asens.463)
+- [G. N. Watson, A theory of asymptotic series, Philosophical Transactions of the Royal Society of London, Series A 211 (1912), 279–313](https://doi.org/10.1098/rsta.1912.0007)
+
 ### Banach limits average periodic sequences
 
 **Remember:** Shifts are invisible, so every phase of the period counts equally.

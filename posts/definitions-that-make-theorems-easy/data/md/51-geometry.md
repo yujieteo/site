@@ -1041,6 +1041,24 @@
 
 - [B. Grünbaum, An enduring error, Elemente der Mathematik 64 (2009) 89–101](https://doi.org/10.4171/EM/120)
 
+### The Schläfli symbol {p, q, r} turns the regular polytopes of dimension 4 into an angle count with six solutions
+
+**Remember:** In {p, q, r}, each face has p sides, q faces meet at each vertex of a cell, and r cells meet at each edge.
+
+*Makes the theorem clean to state or prove.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15, 52B11. arXiv math.MG. Level 2: later undergraduate.
+
+**Definition.** The Schläfli symbol is defined one dimension at a time. {p} is the regular polygon with p sides. {p, q} is the regular polyhedron whose faces are {p}, with q of them at each vertex; the cube is {4, 3}. {p, q, r} is the regular polytope of dimension 4 whose 3-dimensional faces, called cells, are {p, q}, with r of them around each edge; the cube of dimension 4 is {4, 3, 3}.
+
+**Problem.** Schläfli's theorem: there are exactly six convex regular polytopes of dimension 4, with the symbols {3, 3, 3}, {4, 3, 3}, {3, 3, 4}, {3, 4, 3}, {5, 3, 3} and {3, 3, 5}. A symbol {p, q, r} can occur only if r times the dihedral angle of {p, q} (the angle between two faces at an edge) is less than 2π, that is, if sin(π/p) sin(π/r) &gt; cos(π/q).
+
+**How the definition helps.** The symbol turns the question into arithmetic (our own calculation). The r cells around an edge must leave a gap to fold into the fourth dimension, as the q faces at a vertex of a polyhedron do. The dihedral angles of the tetrahedron, cube, octahedron, dodecahedron and icosahedron are about 70.5°, 90°, 109.5°, 116.6° and 138.2°. So r is 3, 4 or 5 for the tetrahedron, only 3 for the other three, and impossible for the icosahedron: six symbols. Four cubes fill exactly 2π and tile space as {4, 3, 4}. The work is to build each polytope, above all {3, 4, 3}, {5, 3, 3} and {3, 3, 5}, with 24, 120 and 600 cells. Schläfli found them in 1850–1852, and his book appeared in 1901.
+
+**Wikipedia:** [Schläfli symbol](https://en.wikipedia.org/wiki/Schl%C3%A4fli_symbol), [Regular 4-polytope](https://en.wikipedia.org/wiki/Regular_4-polytope). It says: “A regular 4-dimensional polytope, with r {p,q} regular polyhedral cells around each edge is represented by {p,q,r}.”
+
+**Sources:**
+
+- [L. Schläfli, Theorie der vielfachen Kontinuität, Birkhäuser, Basel, 1901 (written 1850–1852)](https://doi.org/10.1007/978-3-0348-5118-3)
+
 ### Affine combination operations make barycentres independent of an origin
 
 **Remember:** Weighted combinations are basic operations, so no origin is ever chosen.

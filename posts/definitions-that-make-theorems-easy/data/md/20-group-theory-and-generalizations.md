@@ -2577,6 +2577,25 @@
 
 - [Brauer, R., Nesbitt, C. (1941). On the modular characters of groups. Annals of Mathematics 42.](https://doi.org/10.2307/1968918)
 
+### The Brauer lift of a representation over a field with q elements is fixed by the q-th Adams operation
+
+**Remember:** Lift each eigenvalue of a matrix over a finite field to a complex root of unity and add the lifts.
+
+*True by definition. Confidence: medium.* MSC 20C20 (Modular representations and characters), 19L20, 19D06. arXiv math.RT, math.KT. Level 3: graduate.
+
+**Definition.** Let q be a power of a prime, and let K be an algebraic closure of 𝔽<sub>q</sub>. Fix a one-to-one homomorphism θ from the nonzero elements of K to the complex roots of unity. Let ρ be a representation of a finite group G by n × n matrices over 𝔽<sub>q</sub>. Its Brauer lift is the function χ on G with χ(g) = θ(λ₁) + … + θ(λₙ), where λ₁, …, λₙ are the eigenvalues of ρ(g) in K. The Adams operation ψ<sup>k</sup> sends a function f on G to the function g ↦ f(g<sup>k</sup>).
+
+**Problem.** The Brauer lift χ is a virtual character of G, that is, an integer combination of characters of complex representations (Green). It satisfies ψ<sup>q</sup> χ = χ: χ(g<sup>q</sup>) = χ(g) for every g. Example: GL₂(𝔽₂) is the symmetric group S₃. For its own 2 × 2 matrices, χ is 2 on the identity and on the elements of order 2, and −1 on the elements of order 3. So χ = 1 + σ − ε, where σ is the irreducible character of degree 2 and ε is the sign.
+
+**How the definition helps.** The rule ψ<sup>q</sup> χ = χ is immediate from the definition. The characteristic polynomial of ρ(g) has coefficients in 𝔽<sub>q</sub>, so λ ↦ λ<sup>q</sup> permutes its roots with their multiplicities. So the eigenvalues of ρ(g<sup>q</sup>) are those of ρ(g) in another order (our own argument). The work is Green's theorem that χ is a virtual character. Quillen used both facts. The Brauer lift gives a map from the classifying space of GLₙ(𝔽<sub>q</sub>) to the homotopy fixed points of ψ<sup>q</sup> on the space BU of complex K-theory, and from this map he computed the K-groups of 𝔽<sub>q</sub>.
+
+**Wikipedia:** [Modular representation theory](https://en.wikipedia.org/wiki/Modular_representation_theory), [Adams operation](https://en.wikipedia.org/wiki/Adams_operation). It says: “Once a choice of such a bijection is fixed, the Brauer character of a representation assigns to each group element of order coprime to p the sum of complex roots of unity corresponding to the eigenvalues (including multiplicities) of that element in the given representation.”
+
+**Sources:**
+
+- [J. A. Green, The characters of the finite general linear groups, Trans. Amer. Math. Soc. 80 (1955), 402–447](https://doi.org/10.1090/S0002-9947-1955-0072878-2)
+- [D. Quillen, On the cohomology and K-theory of the general linear groups over a finite field, Ann. of Math. 96 (1972), 552–586](https://doi.org/10.2307/1970825)
+
 ### Projective representations become ordinary ones on a central extension
 
 **Remember:** Enlarge the group by scalars and the scalar ambiguity disappears.
@@ -5473,6 +5492,25 @@
 
 - [Yanbo Li, Kai Meng Tan, Cores and weights of multipartitions and blocks of Ariki-Koike algebras, arXiv:2408.10626 (2025)](https://arxiv.org/abs/2408.10626v3)
 
+### Soergel bimodules turn the quadratic relation of the Hecke algebra into a splitting of bimodules
+
+**Remember:** B is R ⊗ R over the invariants of the reflection, shifted by 1, and the tensor product over R plays the product of the Hecke algebra.
+
+*True by definition. Confidence: medium.* MSC 20C08 (Hecke algebras and their representations), 20F55, 18N25. arXiv math.RT. Level 4: research.
+
+**Definition.** Take S₂ = {1, s}. Let R = ℝ\[x\] with x in degree 2, let s send x to −x, and let R₀ = ℝ\[x²\] be the invariants. Let B be the graded R-bimodule R ⊗ R, tensored over R₀, with the grading moved down by 1. Soergel bimodules are the direct summands of direct sums of shifts of R, B, B ⊗ B, … (tensor over R). For a Coxeter group W, R is the polynomial ring of a representation and there is one such B for each simple reflection. The Hecke algebra of S₂ has basis 1, H over ℤ\[v, v⁻¹\], with H·H = (v⁻¹ − v)H + 1.
+
+**Problem.** In the Hecke algebra of S₂, b = H + v satisfies b·b = (v + v⁻¹)b, and for bimodules B ⊗ B ≅ B(1) ⊕ B(−1), where (1) moves the grading down by 1. Soergel's theorem: let W act faithfully on a finite-dimensional space over an infinite field of characteristic not 2, with exactly the reflections fixing a hyperplane. Then the indecomposable Soergel bimodules, up to shift, match the elements of W, and their classes form a ring isomorphic to the Hecke algebra.
+
+**How the definition helps.** Over R₀ the ring R is free with basis 1 and x, in degrees 0 and 2. So B ⊗ B splits into two copies of R ⊗ R, and a count of degrees gives B(1) ⊕ B(−1) (our own computation). In the Hecke algebra, b·b = H·H + 2vH + v² = (v + v⁻¹)b. The indecomposables R and B match the basis 1, b. The work is Soergel's classification for a general W.
+
+**Paper or page:** [Diagrammatics for Soergel categories](https://arxiv.org/abs/0902.4700). It says: “The monoidal category of Soergel bimodules can be thought of as a categorification of the Hecke algebra of a finite Weyl group.”
+
+**Sources:**
+
+- [W. Soergel, Kazhdan–Lusztig-Polynome und unzerlegbare Bimoduln über Polynomringen, Journal of the Institute of Mathematics of Jussieu 6 (2007) 501–525](https://doi.org/10.1017/S1474748007000023)
+- [B. Elias and G. Williamson, The Hodge theory of Soergel bimodules, Annals of Mathematics 180 (2014) 1089–1136](https://doi.org/10.4007/annals.2014.180.3.6)
+
 ### Equal traces of powers detect representations agreeing on a finite-index subgroup
 
 **Remember:** Take powers before taking traces.
@@ -6223,6 +6261,25 @@
 **Sources:**
 
 - [Armand Borel and Harish-Chandra, Arithmetic subgroups of algebraic groups (1962)](https://doi.org/10.2307/1970210)
+
+### The Tamagawa number of SLₙ is 1, and this is the volume formula ζ(2)ζ(3)⋯ζ(n) for SLₙ(ℝ)/SLₙ(ℤ)
+
+**Remember:** Measure the adelic points with one rational invariant form at all places at once, and take the volume of the quotient by the rational points.
+
+*True by definition.* MSC 20G35 (Linear algebraic groups over adèles and other rings and schemes), 11R56, 22E40. arXiv math.NT, math.RT. Level 4: research.
+
+**Definition.** Let G be a semisimple group of matrices defined over ℚ, such as SLₙ. The adele ring 𝔸 consists of the lists (x, x₂, x₃, x₅, …) with x real, x<sub>p</sub> in the p-adic numbers ℚₚ, and x<sub>p</sub> in ℤₚ for all but finitely many primes p. A nonzero invariant differential form ω of top degree on G with rational coefficients gives a measure on G(ℝ) and on each G(ℚₚ), using Lebesgue measure on ℝ and giving ℤₚ volume 1. Their product is the Tamagawa measure on G(𝔸). By the product formula it does not change when ω is multiplied by a nonzero rational number. The Tamagawa number τ(G) is the volume of G(𝔸)/G(ℚ).
+
+**Problem.** For every n ≥ 2, τ(SLₙ) = 1 (Weil). This is the same statement as the volume formula of Minkowski and Siegel: SLₙ(ℝ)/SLₙ(ℤ) has volume ζ(2)ζ(3)⋯ζ(n). Here the measure of a set E in SLₙ(ℝ) is n times the Lebesgue measure of the cone of all tg with g in E and 0 ≤ t ≤ 1, in the space of all n × n matrices. For n = 2 the volume is ζ(2) = π²/6.
+
+**How the definition helps.** By strong approximation, every element of SLₙ(𝔸) is a matrix in SLₙ(ℚ) times an element of SLₙ(ℝ) × ∏ SLₙ(ℤₚ). So τ(SLₙ) is the volume of SLₙ(ℝ)/SLₙ(ℤ) times the product of the volumes of the SLₙ(ℤₚ). The form ω with integer coefficients gives the cone measure on SLₙ(ℝ). It gives SLₙ(ℤₚ) the volume (number of elements of SLₙ(𝔽ₚ))/p<sup>n²−1</sup> = (1 − p⁻²)(1 − p⁻³)⋯(1 − p⁻ⁿ). By the Euler product, the product over p is 1/(ζ(2)ζ(3)⋯ζ(n)) (our own calculation). The work is the volume computation itself.
+
+**Wikipedia:** [Tamagawa number](https://en.wikipedia.org/wiki/Tamagawa_number). It says: “Weil's conjecture on Tamagawa numbers states that the Tamagawa number τ(G) of a simply connected (i.e. not having a proper algebraic covering) simple algebraic group defined over a number field is 1.”
+
+**Sources:**
+
+- [A. Weil, Adeles and Algebraic Groups, Progress in Mathematics 23, Birkhäuser, 1982](https://doi.org/10.1007/978-1-4684-9156-2)
+- [C. L. Siegel, A mean value theorem in geometry of numbers, Ann. of Math. 46 (1945), 340–347](https://doi.org/10.2307/1969027)
 
 ### The congruence kernel turns the congruence subgroup problem into a finiteness statement
 

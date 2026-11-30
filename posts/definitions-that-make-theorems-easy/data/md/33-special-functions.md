@@ -1229,6 +1229,24 @@
 
 - [Don Zagier, The Dilogarithm Function (2007)](https://doi.org/10.1007/978-3-540-30308-4_1)
 
+### The product formula for the quantum dilogarithm gives the pentagon identity in three lines
+
+**Remember:** The quantum dilogarithm is the product of 1 − qⁿx over n ≥ 0, so replacing x by qx removes the factor 1 − x.
+
+*True by definition.* MSC 33B30 (Higher logarithm functions), 05A30, 17B37. arXiv math.QA, math-ph. Level 3: graduate.
+
+**Definition.** Let q be a complex number with \|q\| &lt; 1, or a formal variable. The quantum dilogarithm is the infinite product ϕ(x) = (1 − x)(1 − qx)(1 − q²x)⋯. Removing the first factor gives ϕ(x) = (1 − x)ϕ(qx). The name comes from the limit q → 1: log ϕ(x) = −∑ xᵏ/(k(1 − qᵏ)), which is close to −Li₂(x)/(1 − q), where Li₂(x) = ∑ xᵏ/k² is the dilogarithm.
+
+**Problem.** Let u and v be variables that do not commute and satisfy uv = qvu, and work with power series in u and v. Then ϕ(v)ϕ(u) = ϕ(u)ϕ(−vu)ϕ(v) (Faddeev and Kashaev). This is the pentagon identity: two factors on one side and three on the other.
+
+**How the definition helps.** The relation uv = qvu gives u f(v) = f(qv) u for every power series f. With ϕ(v) = (1 − v)ϕ(qv) this gives ϕ(v) u ϕ(v)⁻¹ = (1 − v)u = u − vu. So conjugation by ϕ(v) sends ϕ(u) to ϕ(u − vu). The terms a = u and b = −vu satisfy ab = qba, and for such a pair ϕ(a)ϕ(b) = ϕ(a + b), which is Schützenberger's identity. So ϕ(v)ϕ(u)ϕ(v)⁻¹ = ϕ(u)ϕ(−vu), and this is the claim (our own account of the standard proof). The work is Schützenberger's identity, a form of the q-binomial theorem for variables that do not commute. As q → 1 the pentagon identity becomes the five-term relation of the dilogarithm, and that limit needs more analysis (our own remark).
+
+**Wikipedia:** [Quantum dilogarithm](https://en.wikipedia.org/wiki/Quantum_dilogarithm). It says: “Let u,v be "q-commuting variables", that is elements of a suitable noncommutative algebra satisfying Weyl's relation uv=qvu. Then, the quantum dilogarithm satisfies Schützenberger's identity ϕ(u)ϕ(v)=ϕ(u+v), Faddeev-Volkov's identity ϕ(v)ϕ(u)=ϕ(u+v−vu), and Faddeev-Kashaev's identity ϕ(v)ϕ(u)=ϕ(u)ϕ(−vu)ϕ(v).”
+
+**Sources:**
+
+- [L. D. Faddeev and R. M. Kashaev, Quantum dilogarithm, Modern Phys. Lett. A 9 (1994), 427–434](https://doi.org/10.1142/S0217732394000447)
+
 ### Reflection gives Pfaff’s transformation
 
 **Remember:** Reflect the averaging density, then factor out one minus z.

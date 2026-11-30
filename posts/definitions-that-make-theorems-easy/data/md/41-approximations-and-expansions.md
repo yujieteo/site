@@ -718,6 +718,24 @@
 
 - [Stanislav Morozov, Nikolai Zamarashkin, Eugene Tyrtyshnikov, On the algorithm of best approximation by low rank matrices in the Chebyshev norm (2022)](https://arxiv.org/abs/2201.12301v1)
 
+### On a Lefschetz thimble the phase is constant, so for x &gt; 0 the Airy integral is one decaying integral
+
+**Remember:** A thimble is the set of points that flow down to a critical point along the steepest descent of Re S; on it Im S is constant, so exp(−S) does not oscillate.
+
+*True by definition. Confidence: medium.* MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 33C10, 58K05. arXiv math.CA, hep-th. Level 3: graduate.
+
+**Definition.** Let S be a polynomial in one complex variable t, and let p be a critical point with S″(p) ≠ 0. The Lefschetz thimble J<sub>p</sub> is the curve of points whose path of steepest descent for Re S tends to p. Along such a path Im S stays constant, by the Cauchy–Riemann equations. So on J<sub>p</sub> the number S − S(p) is real and at least 0, and exp(−S) has constant phase.
+
+**Problem.** Write Ai(x) = (1/2πi)∫ exp(−S) dt with S(t) = xt − t³/3, along a path from infinity at angle −π/3 to infinity at angle π/3. For x &gt; 0 the path can be moved to the thimble through √x, the right branch of the hyperbola u² − v²/3 = x in t = u + iv. So Ai(x) = exp(−(2/3)x<sup>3/2</sup>)/(2√π x<sup>1/4</sup>) · (1 + O(x<sup>−3/2</sup>)) as x → +∞. For x &lt; 0 the path is the sum of the thimbles through ±i√\|x\|, and Ai(x) is close to cos((2/3)\|x\|<sup>3/2</sup> − π/4)/(√π \|x\|<sup>1/4</sup>).
+
+**How the definition helps.** On a thimble the integral is exp(−S(p)) times a real decaying integral, so Laplace's method gives its size. Here S(√x) = (2/3)x<sup>3/2</sup> and S″(√x) = −2√x, and the Gaussian integral gives 1/(2√π x<sup>1/4</sup>) (our own calculation). The work is topology: which sum of thimbles is the given path? If the critical points are simple with different values of Im S, the thimbles are an integer basis of the paths whose ends go where Re S → +∞ (our own statement of a standard result). When two values of Im S agree the coefficients can jump: this is the Stokes phenomenon.
+
+**Wikipedia:** [Method of steepest descent](https://en.wikipedia.org/wiki/Method_of_steepest_descent). It says: “One version of the method of steepest descent deforms the contour of integration C into a new path integration C′ so that the following conditions hold: C′ passes through one or more zeros of the derivative g′(z), the imaginary part of g(z) is constant on C′.”
+
+**Sources:**
+
+- [E. Witten, Analytic continuation of Chern–Simons theory, arXiv:1001.2933 (2010)](https://arxiv.org/abs/1001.2933)
+
 ### Peano kernels isolate quadrature error
 
 **Remember:** Apply the error to truncated powers once, then reuse the kernel.

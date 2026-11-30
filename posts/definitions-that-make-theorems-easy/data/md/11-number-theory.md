@@ -1264,6 +1264,24 @@
 
 - [R. D. Carmichael, Note on a new number theory function, Bulletin of the American Mathematical Society 16 (1910), 232–238](https://doi.org/10.1090/S0002-9904-1910-01892-9)
 
+### The first case of Fermat's last theorem for the exponent p can fail only if p is a Wieferich prime
+
+**Remember:** For an odd prime p, Fermat's little theorem says that p divides 2<sup>p−1</sup> − 1; a Wieferich prime is one whose square divides it.
+
+*Makes the theorem clean to state or prove.* MSC 11A41 (Primes), 11D41, 11A07. arXiv math.NT. Level 2: later undergraduate.
+
+**Definition.** For an odd prime p, Fermat's little theorem says that p divides 2<sup>p−1</sup> − 1. A Wieferich prime is a prime p such that p² divides 2<sup>p−1</sup> − 1. The only known Wieferich primes are 1093 and 3511. For example, 1093² = 1194649 divides 2<sup>1092</sup> − 1.
+
+**Problem.** Wieferich's theorem (1909): let p be an odd prime and let x, y, z be integers with xᵖ + yᵖ = zᵖ, none of them divisible by p. Then p is a Wieferich prime. So if p is not a Wieferich prime, the equation has no solution in which none of x, y, z is divisible by p. This statement is the first case of Fermat's last theorem for p.
+
+**How the definition helps.** The definition turns a statement about all triples x, y, z into one congruence: compute 2<sup>p−1</sup> modulo p². Mirimanoff proved in 1910 that a first-case solution also forces p² to divide 3<sup>p−1</sup> − 1. Neither 1093 nor 3511 passes this second test (our own calculation), so the first case holds for them too. The work is in Wieferich's proof, a long calculation with the congruences of Kummer and Mirimanoff for a first-case solution, which involve Bernoulli numbers (our own). Wiles later proved Fermat's last theorem for every exponent by other methods (our own).
+
+**Wikipedia:** [Wieferich prime](https://en.wikipedia.org/wiki/Wieferich_prime). It says: “Let p be prime, and let x, y, z be integers such that xᵖ + yᵖ + zᵖ = 0. Furthermore, assume that p does not divide the product xyz. Then p is a Wieferich prime.”
+
+**Sources:**
+
+- [A. Wieferich, Zum letzten Fermatschen Theorem, J. reine angew. Math. 136 (1909), 293–302](https://doi.org/10.1515/crll.1909.136.293)
+
 ### The product definition of primes makes factorization unique
 
 **Remember:** A prime that divides a product divides a factor, which you can cancel.
@@ -1396,6 +1414,22 @@
 
 **Sources:** none listed.
 
+### The generating function shows that the odd Bernoulli numbers vanish and gives Euler's formula for ζ(2k)
+
+**Remember:** Bₙ is n! times the coefficient of tⁿ in t/(eᵗ − 1).
+
+*True by definition.* MSC 11B68 (Bernoulli and Euler numbers and polynomials), 11M06. arXiv math.NT, math.CA. Level 2: later undergraduate.
+
+**Definition.** The Bernoulli numbers Bₙ are defined by the power series t/(eᵗ − 1) = ∑ Bₙtⁿ/n!, summed over n ≥ 0. So B₀ = 1, B₁ = −1/2, B₂ = 1/6, B₄ = −1/30 and B₆ = 1/42. Another definition is B₀ = 1 with the recursion that the sum of C(n+1, k)·B<sub>k</sub> over 0 ≤ k ≤ n is 0 for each n ≥ 1, where C(n+1, k) is a binomial coefficient. A third definition takes them from the formulas for the sums 1ᵐ + 2ᵐ + ⋯ + nᵐ.
+
+**Problem.** For every odd n ≥ 3, Bₙ = 0. For every integer k ≥ 1, the sum ζ(2k) = 1 + 1/2<sup>2k</sup> + 1/3<sup>2k</sup> + ⋯ equals (−1)<sup>k+1</sup> (2π)<sup>2k</sup> B<sub>2k</sub> /(2·(2k)!). So ζ(2) = π²/6 and ζ(4) = π⁴/90 (Euler).
+
+**How the definition helps.** Add t/2 to the generating function: t/(eᵗ − 1) + t/2 = (t/2)(eᵗ + 1)/(eᵗ − 1). The right-hand side does not change when −t replaces t, so its power series has no odd terms. The added t/2 changes only the term with B₁, so Bₙ = 0 for odd n ≥ 3. Now put t = 2πiz. The right-hand side becomes πz·cot(πz), so the coefficient of z<sup>2k</sup> in πz·cot(πz) is (−1)ᵏ (2π)<sup>2k</sup> B<sub>2k</sub> /(2k)! (our own). Euler's partial fractions for the cotangent give πz·cot(πz) = 1 − 2∑ζ(2k)z<sup>2k</sup>, summed over k ≥ 1 (our own). Comparing the coefficients gives the formula. The work is the partial fraction expansion of the cotangent. The recursion does not show why the odd Bernoulli numbers vanish (our own).
+
+**Wikipedia:** [Particular values of the Riemann zeta function](https://en.wikipedia.org/wiki/Particular_values_of_the_Riemann_zeta_function), [Bernoulli number](https://en.wikipedia.org/wiki/Bernoulli_number). It says: “For the even positive integers n, one has the relationship to the Bernoulli numbers Bₙ: ζ(n) = (−1)<sup>n/2+1</sup>(2π)ⁿBₙ/(2(n!)).”
+
+**Sources:** none listed.
+
 ### Change of polynomial basis makes the Stirling matrices inverse
 
 **Remember:** Changing basis back undoes the first change.
@@ -1429,6 +1463,25 @@
 **Paper or page:** [Sum over k of m choose k by -1<sup>m-k</sup> by k to the n](https://proofwiki.org/wiki/Sum_over_k_of_m_choose_k_by_-1^m-k_by_k_to_the_n). It says: “∑ₖ (m choose k) (−1)ᵐ⁻ᵏ kⁿ = m! {n brace m}”
 
 **Sources:** none listed.
+
+### The radical counts distinct roots, and the Mason–Stothers bound gives Fermat's last theorem for polynomials
+
+**Remember:** The radical of f is the product of the different irreducible factors of f, so its degree counts the roots of f without multiplicity.
+
+*Makes the theorem clean to state or prove.* MSC 11C08 (Polynomials in number theory), 11D41, 12E05. arXiv math.NT, math.AC. Level 2: later undergraduate.
+
+**Definition.** The radical rad(f) of a nonzero polynomial f over a field is the product of the different monic irreducible factors of f. Over ℂ its degree is the number of different roots; the radical of t³(t − 1)² is t(t − 1). In characteristic 0, rad(f) is f/gcd(f, f′) up to a constant, because a root of multiplicity m of f has multiplicity m − 1 in the derivative f′.
+
+**Problem.** Mason–Stothers theorem: let a, b and c be polynomials over a field with no common factor, not all with derivative zero, such that a + b = c. Then each of the degrees of a, b and c is at most deg rad(abc) − 1. Consequence: over a field of characteristic 0 and for n ≥ 3, no polynomials x, y, z without a common factor, not all constant, satisfy xⁿ + yⁿ = zⁿ.
+
+**How the definition helps.** The radical makes the bound possible to state, and the derivative proves it (Snyder's proof; our own account). W = ab′ − a′b equals ac′ − a′c and is not zero. The pairwise coprime polynomials gcd(a, a′), gcd(b, b′) and gcd(c, c′) all divide W, so their degrees add up to at most deg a + deg b − 1. Since deg gcd(f, f′) ≥ deg f − deg rad(f), this gives deg c ≤ deg rad(abc) − 1, and the same for a and b. For Fermat, apply it to xⁿ, yⁿ, zⁿ: n·deg x ≤ deg x + deg y + deg z − 1, and the same for y and z; adding gives n &lt; 3 (our own). For integers the matching bound is the open abc conjecture (our own).
+
+**Wikipedia:** [Mason–Stothers theorem](https://en.wikipedia.org/wiki/Mason%E2%80%93Stothers_theorem). It says: “Let a(t), b(t), and c(t) be relatively prime polynomials over a field such that a + b = c and such that not all of them have vanishing derivative. Then max{deg(a), deg(b), deg(c)} ≤ deg(rad(abc)) − 1.”
+
+**Sources:**
+
+- [W. W. Stothers, Polynomial identities and Hauptmoduln, Quart. J. Math. Oxford Ser. (2) 32 (1981), 349–370](https://doi.org/10.1093/qmath/32.3.349)
+- [R. C. Mason, Diophantine Equations over Function Fields, London Mathematical Society Lecture Note Series 96, Cambridge University Press, 1984](https://doi.org/10.1017/CBO9780511752490)
 
 ### An integer basis describes all solutions of a linear equation
 
@@ -1701,6 +1754,24 @@
 **Paper or page:** [Bound for Difference of Irrational Number with Convergent](https://proofwiki.org/wiki/Bound_for_Difference_of_Irrational_Number_with_Convergent). It says: “\|x − Cₙ\| &lt; 1/(qₙ qₙ₊₁)”
 
 **Sources:** none listed.
+
+### A period is fixed by finitely many rational numbers, so there are only countably many periods
+
+**Remember:** A period is the integral of a rational function over a region cut out by polynomial inequalities, with rational numbers as the only coefficients.
+
+*True by definition.* MSC 11J81 (Transcendence (general theory)), 14F40. arXiv math.NT, math.AG. Level 2: later undergraduate.
+
+**Definition.** A period is a complex number whose real part and imaginary part are integrals of the following kind. The integrand is a rational function with rational coefficients. The region is a part of ℝⁿ given by polynomial inequalities with rational coefficients. The integral converges absolutely. Two small examples are log 2, the integral of dx/x over 1 ≤ x ≤ 2, and π, the integral of dx dy over the disc x² + y² ≤ 1.
+
+**Problem.** The set of periods is countable, so almost every complex number is not a period. Every algebraic number is a period, and so are π, log 2 and ζ(3) = 1 + 1/2³ + 1/3³ + …. The number π is not algebraic, so the periods form a set strictly between the algebraic numbers and ℂ.
+
+**How the definition helps.** The definition uses only a finite list of rational numbers, the coefficients of the integrand and of the inequalities. There are countably many such lists, so the periods are countable (our own argument). To show that a number is a period, write one integral. The length of the interval x ≥ 0, x² ≤ 2 is √2, and the same idea works for every real algebraic number. The integral of dx dy dz/((1 − x)yz) over 0 &lt; x &lt; y &lt; z &lt; 1 is ζ(3) (our own check). The hard direction is to prove that a number is not a period: this is open for e, 1/π and Euler's constant. Every period is computable, so Chaitin's constant, which no algorithm computes, is not a period.
+
+**Wikipedia:** [Period (number theory)](https://en.wikipedia.org/wiki/Period_%28number_theory%29). It says: “The ring of periods 𝒫 lies in between the fields of algebraic numbers ℚ̄ and complex numbers ℂ and is countable.”
+
+**Sources:**
+
+- [M. Kontsevich and D. Zagier, Periods, in Mathematics Unlimited — 2001 and Beyond, Springer, 2001, 771–808](https://doi.org/10.1007/978-3-642-56478-9_39)
 
 ### Continuous averages reduce equidistribution to individual Fourier waves
 
@@ -2549,6 +2620,24 @@
 
 - [F. Diamond and J. Shurman, A First Course in Modular Forms, Graduate Texts in Mathematics 228, Springer, 2005](https://doi.org/10.1007/978-0-387-27226-9)
 
+### The modular surface has area π/3, so a torsion-free subgroup of PSL₂(ℤ) has index divisible by 6
+
+**Remember:** An arithmetic group is the integer points of a matrix group, up to finite index; its locally symmetric space is Γ∖G(ℝ)/K.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11F06 (Structure of modular groups and generalizations; arithmetic groups), 22E40, 20H10. arXiv math.NT, math.GR. Level 3: graduate.
+
+**Definition.** Let G be a group of matrices defined by polynomial equations with rational coefficients, such as SL₂. A subgroup of G(ℚ) is arithmetic if it is commensurable with G(ℤ): their intersection has finite index in both. The symmetric space of G is X = G(ℝ)/K, with K a maximal compact subgroup; for SL₂ it is the upper half-plane ℍ = SL₂(ℝ)/SO(2) with the hyperbolic metric (dx² + dy²)/y². The locally symmetric space of an arithmetic group Γ is the quotient Γ∖X. If Γ is torsion-free (no element of finite order except 1), the quotient is a manifold.
+
+**Problem.** SL₂(ℤ)∖ℍ is not compact, but its hyperbolic area is π/3. If Γ has index m in PSL₂(ℤ), which is SL₂(ℤ) modulo ±1, then Γ∖ℍ has area mπ/3. If Γ is also torsion-free, then Γ∖ℍ is a surface of Euler characteristic −m/6, so 6 divides m. For the matrices congruent to the identity modulo 2, m = 6 and the surface is a sphere with three punctures.
+
+**How the definition helps.** The quotient gets its area from ℍ, so its area is that of a fundamental domain (our own account). For SL₂(ℤ) this is the triangle \|z\| ≥ 1, \|Re z\| ≤ 1/2, with angles π/3, π/3 and 0, and a hyperbolic triangle with angles A, B, C has area π − A − B − C. A subgroup of index m has a fundamental domain made of m copies. For torsion-free Γ the Gauss–Bonnet theorem says that the area is −2π times the Euler characteristic, an integer. For a general G, Borel and Harish-Chandra proved finite volume by reduction theory.
+
+**Wikipedia:** [Arithmetic group](https://en.wikipedia.org/wiki/Arithmetic_group), [Modular group](https://en.wikipedia.org/wiki/Modular_group). It says: “a theorem due to Borel and Harish-Chandra states that an arithmetic subgroup in a semisimple Lie group is of finite covolume (the discreteness is obvious).”
+
+**Sources:**
+
+- [A. Borel and Harish-Chandra, Arithmetic subgroups of algebraic groups, Ann. of Math. 75 (1962), 485–535](https://doi.org/10.2307/1970210)
+
 ### A one-dimensional space of modular forms forces E<sub>4</sub><sup>2</sup> = E<sub>8</sub>
 
 **Remember:** Two vectors in a line are proportional, so compare one coordinate.
@@ -3349,6 +3438,24 @@
 
 - [Rankin, Contributions to the theory of Ramanujan’s function τ(n) and similar arithmetical functions (1939)](https://doi.org/10.1017/S0305004100021095)
 
+### Continued fractions write every modular symbol as a sum of Manin symbols
+
+**Remember:** A modular symbol is a path between two cusps, taken up to Γ; the Manin symbol of g runs from g(0) to g(∞).
+
+*True by definition. Confidence: medium.* MSC 11F67 (Special values of automorphic L-series, periods of automorphic forms, cohomology, modular symbols), 11F75, 11A55. arXiv math.NT. Level 3: graduate.
+
+**Definition.** A cusp is a rational number or ∞. Let Γ be a subgroup of finite index in SL₂(ℤ); the matrix with rows (a, b), (c, d) sends z to (az + b)/(cz + d). The modular symbols of weight 2 for Γ form the abelian group generated by symbols {α, β}, one for each pair of cusps, with the relations {α, β} + {β, γ} = {α, γ} and {gα, gβ} = {α, β} for g in Γ. For g in SL₂(ℤ), the Manin symbol of g is {g(0), g(∞)}. It depends only on the coset Γg.
+
+**Problem.** Manin's theorem: the Manin symbols generate the modular symbols for Γ. There is one Manin symbol for each coset of Γ, so finitely many symbols generate the group. For example {0, 3/7} = {0, 1/2} + {1/2, 3/7}, and the two terms are the Manin symbols of the matrices with rows (1, 0), (2, 1) and (3, −1), (7, −2).
+
+**How the definition helps.** The first relation turns the theorem into a fact about continued fractions (our own account). Every symbol is {∞, β} − {∞, α}. Join ∞ = 1/0 to β through the convergents of the continued fraction of β; for 3/7 the chain is ∞, 0, 1/2, 3/7. Neighbours p/q and p′/q′ in the chain satisfy pq′ − p′q = ±1, so a matrix in SL₂(ℤ) sends 0 and ∞ to them, and each step is plus or minus a Manin symbol. The harder part of Manin's work lists all relations among the Manin symbols.
+
+**Wikipedia:** [Modular symbol](https://en.wikipedia.org/wiki/Modular_symbol). It says: “Informally, {α,β} represents a homotopy class of paths from α to β in the upper half-plane.”
+
+**Sources:**
+
+- [Ju. I. Manin, Parabolic points and zeta-functions of modular curves, Math. USSR Izv. 6 (1972), 19–64](https://doi.org/10.1070/IM1972v006n01ABEH001867)
+
 ### Cusp divisors add periods
 
 **Remember:** Shared endpoints cancel as terms of a divisor.
@@ -3902,6 +4009,24 @@
 **Wikipedia:** [Galois representation](https://en.wikipedia.org/wiki/Galois_representation), [Cyclotomic character](https://en.wikipedia.org/wiki/Cyclotomic_character). It says: “Unlike Artin representations, ℓ-adic representations can have infinite image.”
 
 **Sources:** none listed.
+
+### A height and a finite quotient E(K)/2E(K) make the Mordell–Weil group finitely generated by descent
+
+**Remember:** The Mordell–Weil group is the group of points with coordinates in K, and its rank is the number of copies of ℤ in it.
+
+*True by definition. Confidence: medium.* MSC 11G05 (Elliptic curves over global fields), 14G05, 11G50. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let E be an elliptic curve over a number field K, for example y² = x³ + ax + b with a and b in K and 4a³ + 27b² ≠ 0. Its Mordell–Weil group E(K) is the set of points with coordinates in K and the point at infinity, with the group law in which three points on a line add to zero. By the Mordell–Weil theorem E(K) ≅ ℤ<sup>r</sup> ⊕ T with T finite, and r is the rank. Over ℚ, y² = x³ − x has four points and rank 0, and y² = x³ − 2 has an infinite cyclic group, generated by (3, 5), and rank 1.
+
+**Problem.** Let A be an abelian group and h a real function on A with three properties. For each Q in A there is a constant C<sub>Q</sub> with h(P + Q) ≤ 2h(P) + C<sub>Q</sub> for all P. There is a constant C with h(2P) ≥ 4h(P) − C for all P. For each B only finitely many P have h(P) ≤ B. If A/2A is finite, then A is finitely generated (the descent theorem). A height function on E(K) has the three properties.
+
+**How the definition helps.** Choose representatives Q₁, …, Q<sub>m</sub> of the classes of A/2A. Write a point P as P = 2P₁ + Qᵢ, then P₁ = 2P₂ + Qⱼ, and so on. The two inequalities give h(P₁) ≤ (h(P) + C′)/2 for one constant C′, so the heights fall below a fixed bound (our own). So the Qᵢ and the finitely many points below that bound generate A. The work is in the two inputs: the weak Mordell–Weil theorem, that E(K)/2E(K) is finite, and the height on E(K), which comes from the height of the x-coordinate (our own). The order of E(K)/2E(K) is 2<sup>r</sup> times the number of points P with 2P = 0, and this is how the rank is found in practice (our own).
+
+**Wikipedia:** [Mordell–Weil theorem](https://en.wikipedia.org/wiki/Mordell%E2%80%93Weil_theorem). It says: “Mordell succeeded in establishing the finiteness of the quotient group E(ℚ)/2E(ℚ) which forms a major step in the proof.”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
 
 ### Asking both curves of a Heegner point for the same order makes its subgroup a kernel of endomorphisms, so the point is defined over the ring class field
 
@@ -4609,6 +4734,24 @@
 - [André Néron, Quasi-fonctions et hauteurs sur les variétés abéliennes (1965)](https://doi.org/10.2307/1970644)
 - [Joseph H. Silverman, The Arithmetic of Elliptic Curves, Chapter VIII (2009)](https://doi.org/10.1007/978-0-387-09494-6)
 
+### With the height read from the minimal polynomial, only finitely many numbers have bounded height and degree
+
+**Remember:** The height of a/b in lowest terms is max(\|a\|, \|b\|), and the Northcott property says that a bound on the height leaves finitely many numbers.
+
+*True by definition.* MSC 11G50 (Heights), 11R06, 11R04. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** The height of a rational number a/b in lowest terms is H(a/b) = max(\|a\|, \|b\|). For an algebraic number α, write its minimal polynomial with coprime integer coefficients as c(x − α₁)⋯(x − α<sub>d</sub>). The height of α is H(α) = (\|c\|·∏max(1, \|αᵢ\|))<sup>1/d</sup>. For a/b the polynomial is bx − a, and the two definitions agree. The height of a point of projective space with coprime integer coordinates is the largest absolute value of a coordinate. A set of algebraic numbers has the Northcott property when, for every B, it has only finitely many elements of height at most B.
+
+**Problem.** For all numbers B and d there are only finitely many algebraic numbers of degree at most d and height at most B (Northcott). So ℚ and every number field have the Northcott property. A consequence is a theorem of Kronecker: a nonzero algebraic integer whose conjugates all have absolute value at most 1 is a root of unity.
+
+**How the definition helps.** The coefficient of x<sup>d−k</sup> in the minimal polynomial is ±c times a sum of at most 2<sup>d</sup> products of k of the αᵢ. Each product has absolute value at most ∏max(1, \|αᵢ\|), so every coefficient has absolute value at most 2<sup>d</sup> H(α)<sup>d</sup> ≤ (2B)<sup>d</sup> (our own). The coefficients are integers, so there are finitely many polynomials. In Kronecker's theorem, α and all its powers are algebraic integers of degree at most d and height 1, so two powers are equal and α is a root of unity (our own). The work lies in the other form of the definition, a product over all absolute values of a number field (our own).
+
+**Wikipedia:** [Douglas Northcott](https://en.wikipedia.org/wiki/Douglas_Northcott), [Height function](https://en.wikipedia.org/wiki/Height_function). It says: “there are only finitely many algebraic numbers of bounded degree and bounded height.”
+
+**Sources:**
+
+- [D. G. Northcott, An inequality in the theory of arithmetic on algebraic varieties, Proc. Cambridge Philos. Soc. 45 (1949), 502–509](https://doi.org/10.1017/S0305004100025202)
+
 ### Ordered integrals split at junctions
 
 **Remember:** A path junction cuts the sequence of integration times once.
@@ -4735,6 +4878,24 @@
 **Paper or page:** [Metric uniform distribution on analytic curves](https://arxiv.org/abs/2509.06909v1). It says: “Then for almost every x ∈ ℝ the sequence (aₙx) is uniformly distributed modulo 1.”
 
 **Sources:** none listed.
+
+### One recurrence with an integer solution and a rational solution proves that ζ(3) is irrational
+
+**Remember:** Apéry's recurrence n³uₙ = (34n³ − 51n² + 27n − 5)uₙ₋₁ − (n − 1)³uₙ₋₂ divides by n³ at each step, and still the solution that starts 1, 5 stays in the integers.
+
+*True by definition. Confidence: medium.* MSC 11J72 (Irrationality; linear independence over a field), 11B37, 11M06. arXiv math.NT. Level 3: graduate.
+
+**Definition.** A recurrence of Apéry type is a linear recurrence with polynomial coefficients that has a solution in integers, although each step divides by a polynomial in n. Apéry's recurrence is n³u<sub>n</sub> = (34n³ − 51n² + 27n − 5)u<sub>n−1</sub> − (n − 1)³u<sub>n−2</sub>. The solution with u₀ = 1, u₁ = 5 is the sequence of Apéry numbers a<sub>n</sub>, the sum over k from 0 to n of C(n,k)²C(n+k,k)², where C(n,k) is the binomial coefficient. It starts 1, 5, 73, 1445. The solution with u₀ = 0, u₁ = 6 is a sequence b<sub>n</sub> of rational numbers that starts 0, 6, 351/4.
+
+**Problem.** The number ζ(3) = 1 + 1/2³ + 1/3³ + … is irrational (Apéry, 1978).
+
+**How the definition helps.** Both sequences satisfy one recurrence, so w<sub>n</sub> = a<sub>n−1</sub>b<sub>n</sub> − a<sub>n</sub> b<sub>n−1</sub> satisfies n³w<sub>n</sub> = (n − 1)³w<sub>n−1</sub>, and w<sub>n</sub> = 6/n³. Divide by a<sub>n</sub> a<sub>n−1</sub> and sum: b<sub>n</sub>/a<sub>n</sub> increases to a limit, and the limit minus b<sub>n</sub>/a<sub>n</sub> is the sum of 6/(k³a<sub>k</sub> a<sub>k−1</sub>) over k &gt; n, which is about 1/(a<sub>n</sub>)². The recurrence gives the growth: a<sub>n</sub> grows like αⁿ, where α = (1 + √2)⁴ ≈ 33.97 is the larger root of x² − 34x + 1 (our own account). The work is in three facts: the explicit sums satisfy the recurrence, the limit is ζ(3), and 2(L<sub>n</sub>)³ b<sub>n</sub> is an integer, where L<sub>n</sub> is the least common multiple of 1, …, n, about eⁿ. If ζ(3) = p/q, then 2(L<sub>n</sub>)³(p a<sub>n</sub> − q b<sub>n</sub>) is a positive integer of size about (e³/α)ⁿ. This tends to 0 because e³ ≈ 20.09 &lt; α, a contradiction (our own summary).
+
+**Wikipedia:** [Apéry's theorem](https://en.wikipedia.org/wiki/Ap%C3%A9ry%27s_theorem). It says: “Nevertheless, Apéry showed that even after multiplying a<sub>n</sub> and b<sub>n</sub> by a suitable integer to cure this problem the convergence was still fast enough to guarantee irrationality.”
+
+**Sources:**
+
+- [A. van der Poorten, A proof that Euler missed … Apéry's proof of the irrationality of ζ(3), Math. Intelligencer 1 (1979), 195–203](https://doi.org/10.1007/BF03028234)
 
 ### Powered intervals give approximation dimension
 
@@ -5750,6 +5911,24 @@
 **Sources:**
 
 - [Dennis A. Hejhal, The Selberg Trace Formula for PSL(2,ℝ), volume I (1976).](https://doi.org/10.1007/BFb0079608)
+
+### The zeta-regularised product of all positive integers is √(2π)
+
+**Remember:** The regularised product of the aₙ is exp of minus the derivative at s = 0 of ∑ aₙ⁻ˢ, which is the usual product for a finite list.
+
+*True by definition.* MSC 11M36 (Selberg zeta functions and regularized determinants; applications to spectral theory, Dirichlet series, Eisenstein series, etc. (explicit formulas)), 58J52, 11M06. arXiv math.NT, math.SP. Level 3: graduate.
+
+**Definition.** Let a₁, a₂, … be positive numbers, and put ζ<sub>A</sub>(s) = ∑ aₙ⁻ˢ. Suppose that the sum converges when the real part of s is large, and that the function continues analytically to a neighbourhood of s = 0. The zeta-regularised product of the aₙ is exp(−ζ<sub>A</sub>′(0)). For a finite list this is the usual product, because the derivative of a⁻ˢ at s = 0 is −log a. The zeta-regularised determinant of an operator, such as a Laplacian, is the zeta-regularised product of its eigenvalues (Ray and Singer).
+
+**Problem.** The zeta-regularised product of 1, 2, 3, … is √(2π). The zeta-regularised determinant of the operator −d²/dx² on the functions on \[0, L\] that vanish at both ends is 2L.
+
+**How the definition helps.** The definition turns an infinite product into one derivative of a zeta function. So the first claim is the classical value ζ′(0) = −½ log 2π (our own remark). For the second claim the eigenvalues are (nπ/L)² for n = 1, 2, 3, …, with eigenfunctions sin(nπx/L). So ζ<sub>A</sub>(s) = (L/π)<sup>2s</sup> ζ(2s), and with ζ(0) = −½ this gives ζ<sub>A</sub>′(0) = 2 log(L/π) ζ(0) + 2ζ′(0) = −log 2L (our own calculation). The work is the analytic continuation of ζ to s = 0 and its two values there, which come from the functional equation. Some rules of finite products fail: multiplying each aₙ by c multiplies the regularised product by c to the power ζ<sub>A</sub>(0), which is c<sup>−1/2</sup> for the positive integers (our own).
+
+**Wikipedia:** [Zeta function regularization](https://en.wikipedia.org/wiki/Zeta_function_regularization). It says: “Another method defines the possibly divergent infinite product a₁a₂.... to be exp(−ζ′<sub>A</sub>(0)).”
+
+**Sources:**
+
+- [D. B. Ray and I. M. Singer, R-torsion and the Laplacian on Riemannian manifolds, Adv. Math. 7 (1971), 145–210](https://doi.org/10.1016/0001-8708(71)90045-4)
 
 ### Degree bounds primitive factor counts
 
@@ -6976,6 +7155,25 @@
 
 - [Kenkichi Iwasawa, On Γ-extensions of algebraic number fields, Bulletin of the American Mathematical Society 65 (1959)](https://doi.org/10.1090/s0002-9904-1959-10317-7)
 
+### Writing the Iwasawa algebra as ℤₚ\[\[T\]\] shows that each nonzero element has finitely many zeros
+
+**Remember:** It is the limit of the group rings of the finite quotients of ℤₚ, and it is ℤₚ\[\[T\]\] once a generator is named 1 + T.
+
+*True by definition. Confidence: medium.* MSC 11R23 (Iwasawa theory), 13F25, 13J05. arXiv math.NT, math.AC. Level 3: graduate.
+
+**Definition.** Let Γ be a group isomorphic to the additive group ℤₚ of p-adic integers, and let γ generate a dense subgroup of Γ. The Iwasawa algebra Λ of Γ is the inverse limit of the group rings ℤₚ\[Γ/Γₙ\], where Γₙ is the subgroup of index pⁿ. Sending γ to 1 + T identifies Λ with ℤₚ\[\[T\]\], the ring of formal power series in T with coefficients in ℤₚ. A distinguished polynomial is a polynomial in T with leading coefficient 1 and all other coefficients divisible by p.
+
+**Problem.** Every nonzero f in ℤₚ\[\[T\]\] is in exactly one way a product f = p<sup>μ</sup> × P × u, with μ ≥ 0 an integer, P a distinguished polynomial and u a power series that has an inverse (the p-adic Weierstrass preparation theorem). So f has exactly λ zeros x with \|x\| &lt; 1 in an algebraic closure of ℚₚ, counted with multiplicity, where λ is the degree of P. For example (1 + T)ᵖ − 1 is distinguished, and its zeros are the p numbers ζ − 1 with ζᵖ = 1.
+
+**How the definition helps.** A power series with an inverse has a unit of ℤₚ as constant term, so \|u(x)\| = 1 when \|x\| &lt; 1 (our own). A root x of a distinguished polynomial has \|x\| &lt; 1, because otherwise the leading term would be larger than every other term (our own). So the zeros of f are the roots of P. The theorem is about power series, so it needs the description Λ = ℤₚ\[\[T\]\], and its proof is division with remainder by a distinguished polynomial (our own). Iwasawa applied μ and λ to class groups: in a tower of number fields with Galois group ℤₚ, the exponent of p in the nth class number is μpⁿ + λn + ν for large n.
+
+**Wikipedia:** [Iwasawa algebra](https://en.wikipedia.org/wiki/Iwasawa_algebra), [Weierstrass preparation theorem](https://en.wikipedia.org/wiki/Weierstrass_preparation_theorem). It says: “the Iwasawa algebra Λ(G) is isomorphic to the ring of the formal power series ℤₚ\[\[T\]\] in one variable over ℤₚ. The isomorphism is given by identifying 1 + T with a topological generator of G.”
+
+**Sources:**
+
+- [K. Iwasawa, On Γ-extensions of algebraic number fields, Bull. Amer. Math. Soc. 65 (1959), 183–226](https://doi.org/10.1090/S0002-9904-1959-10317-7)
+- [L. C. Washington, Introduction to Cyclotomic Fields, 2nd edition, Graduate Texts in Mathematics 83, Springer, 1997](https://doi.org/10.1007/978-1-4612-1934-7)
+
 ### Counting infinite places makes the unit rank places minus one
 
 **Remember:** Count each real embedding once and each conjugate pair of nonreal embeddings once.
@@ -6991,6 +7189,24 @@
 **Wikipedia:** [Dirichlet's unit theorem](https://en.wikipedia.org/wiki/Dirichlet%27s_unit_theorem). It says: “There will be r + 1 Archimedean places of K, either real or complex.”
 
 **Sources:** none listed.
+
+### Cyclotomic units are units by a geometric sum, and their index in the real units is the class number h⁺
+
+**Remember:** A cyclotomic unit is a unit built from the numbers 1 − ζ<sup>a</sup> and the roots of unity.
+
+*True by definition.* MSC 11R27 (Units and factorization), 11R18, 11R29. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let p be an odd prime and ζ a primitive pth root of unity. The units of the ring ℤ\[ζ\] are its elements whose inverse also lies in ℤ\[ζ\]. The cyclotomic units of ℚ(ζ) are the units that are products of powers of −ζ and of the numbers 1 − ζ<sup>a</sup> with 0 &lt; a &lt; p. They form the group generated by −ζ and the quotients (1 − ζ<sup>a</sup>)/(1 − ζ) with 1 &lt; a &lt; p. For p = 5 and ζ = e<sup>2πi/5</sup>, the cyclotomic unit 1 + ζ = (1 − ζ²)/(1 − ζ) equals −ζ³ times the golden ratio (1 + √5)/2.
+
+**Problem.** For each a with 1 &lt; a &lt; p, the number (1 − ζ<sup>a</sup>)/(1 − ζ) is a unit of ℤ\[ζ\]. The cyclotomic units have finite index in the group of all units of ℤ\[ζ\]. More exactly, the real cyclotomic units have index h⁺ in the group of real units of ℤ\[ζ\], where h⁺ is the class number of the real subfield ℚ(ζ + ζ⁻¹) (Kummer). The same holds for prime powers in place of p, but not for every n.
+
+**How the definition helps.** The quotient is the geometric sum 1 + ζ + ⋯ + ζ<sup>a−1</sup>, so it lies in ℤ\[ζ\]. Choose b with ab ≡ 1 modulo p. Then the inverse (1 − ζ<sup>ab</sup>)/(1 − ζ<sup>a</sup>) is the geometric sum 1 + ζ<sup>a</sup> + ⋯ + ζ<sup>a(b−1)</sup>, which also lies in ℤ\[ζ\] (our own). So the definition gives explicit units, where Dirichlet's unit theorem only gives the rank (p − 3)/2. The work is the index formula. Its proof writes the regulator of the cyclotomic units, a determinant of logarithms, as a product of values L(1, χ), and compares it with the analytic class number formula (our own).
+
+**Wikipedia:** [Cyclotomic unit](https://en.wikipedia.org/wiki/Cyclotomic_unit). It says: “The index of this subgroup of real cyclotomic units (those cyclotomic units in the maximal real subfield) within the full real unit group is equal to the class number of the maximal real subfield of the cyclotomic field.”
+
+**Sources:**
+
+- [L. C. Washington, Introduction to Cyclotomic Fields, 2nd edition, Graduate Texts in Mathematics 83, Springer, 1997](https://doi.org/10.1007/978-1-4612-1934-7)
 
 ### Prime valuations count S-unit rank
 
@@ -7154,6 +7370,24 @@
 
 - [Richard Dedekind, Über die Discriminanten endlicher Körper, Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen 29 (1882)](http://gdz.sub.uni-goettingen.de/en/dms/load/img/?IDDOC=39145)
 
+### The Minkowski bound makes the class group finite and reduces its computation to a few small primes
+
+**Remember:** Every ideal class contains an ideal of norm at most (n!/nⁿ)(4/π)<sup>r₂</sup>√\|d\|.
+
+*True by definition.* MSC 11R29 (Class numbers, class groups, discriminants), 11H06. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let K be a number field of degree n with discriminant d and with r₂ pairs of complex embeddings. Its Minkowski bound is the number M<sub>K</sub> = (n!/nⁿ)(4/π)<sup>r₂</sup>√\|d\|. The ideal class group of K is the group of nonzero fractional ideals of its ring of integers modulo the principal ideals. Its order is the class number, which is 1 exactly when the ring has unique factorization. For an imaginary quadratic field of discriminant d the bound is (2/π)√\|d\|.
+
+**Problem.** Every ideal class of K contains an ideal of the ring of integers of norm at most M<sub>K</sub>. So the class group is finite, and the classes of the prime ideals of norm at most M<sub>K</sub> generate it. For ℚ(√−19) the bound is about 2.77 and no ideal has norm 2, so the class number is 1. For ℚ(√−5) the bound is about 2.85, and the one ideal of norm 2 is not principal, so the class number is 2.
+
+**How the definition helps.** An ideal of norm m contains m, so it divides (m), and (m) has finitely many divisors. So finitely many ideals have norm at most M<sub>K</sub>. The integers of ℚ(√−19) are ℤ\[w\] with w² − w + 5 = 0, which has no root modulo 2, so (2) is a prime ideal of norm 4 (our own). In ℤ\[√−5\] the ideal (2, 1 + √−5) has norm 2 and is not principal, because x² + 5y² = 2 has no integer solution (our own). The work is the first statement. It comes from Minkowski's theorem that a convex symmetric region of large volume contains a nonzero point of a lattice, applied to an ideal as a lattice in ℝⁿ (our own). Since M<sub>K</sub> ≥ 1, the bound also gives \|d\| &gt; 1 when n &gt; 1, so some prime ramifies in every number field other than ℚ.
+
+**Wikipedia:** [Minkowski's bound](https://en.wikipedia.org/wiki/Minkowski%27s_bound). It says: “every class in the ideal class group of K contains an integral ideal of norm not exceeding Minkowski's bound”
+
+**Sources:**
+
+- [J. Neukirch, Algebraic Number Theory, Grundlehren der mathematischen Wissenschaften 322, Springer, 1999](https://doi.org/10.1007/978-3-662-03983-0)
+
 ### The narrow class group decides which primes a norm form represents
 
 **Remember:** Signs matter for norm forms, so count ideals with positive generators.
@@ -7219,6 +7453,25 @@
 **Wikipedia:** [Narrow class group](https://en.wikipedia.org/wiki/Narrow_class_group). It says: “where now Pₖ⁺ is the group of totally positive principal fractional ideals”
 
 **Sources:** none listed.
+
+### With conductors of characters, the discriminant of an abelian number field is a product over its characters
+
+**Remember:** The conductor of χ is the smallest modulus f such that χ(a) depends only on a modulo f.
+
+*Makes the theorem clean to state or prove.* MSC 11R29 (Class numbers, class groups, discriminants), 11R18, 11R42. arXiv math.NT. Level 3: graduate.
+
+**Definition.** A Dirichlet character modulo m is a homomorphism χ from (ℤ/mℤ)<sup>×</sup> to the nonzero complex numbers. Its conductor f<sub>χ</sub> is the smallest divisor f of m such that χ(a) depends only on a modulo f. For example, the character modulo 8 that sends 1 and 5 to 1 and sends 3 and 7 to −1 has conductor 4. An abelian number field K (Galois over ℚ, with commutative Galois group) lies in a cyclotomic field ℚ(ζₘ), whose Galois group is (ℤ/mℤ)<sup>×</sup>. The characters of K are the \[K:ℚ\] Dirichlet characters modulo m that are trivial on the subgroup that fixes K.
+
+**Problem.** Let K be a finite abelian extension of ℚ. Then the absolute value of the discriminant of K is the product of the conductors of the characters of K. For ℚ(ζₚ) with p an odd prime, one character has conductor 1 and the other p − 2 have conductor p, so the discriminant is ±p<sup>p−2</sup>. For ℚ(ζ₈) the conductors are 1, 4, 8 and 8, and the discriminant is 256.
+
+**How the definition helps.** One proof compares functional equations (our own). The zeta function of K is the product of the L-functions L(s, χ) of its characters, each taken modulo its conductor. Complete each function with its gamma factors, which agree on the two sides, and with \|d\|<sup>s/2</sup> or f<sub>χ</sub><sup>s/2</sup>, where d is the discriminant. The completed zeta function is then (\|d\|/∏f<sub>χ</sub>)<sup>s/2</sup> times the product of the completed L-functions. Both are unchanged under s ↦ 1 − s up to a constant of absolute value 1, so \|d\|/∏f<sub>χ</sub> = 1 (our own). The work is the product formula, which needs the splitting of every prime in K, and the functional equations. Hasse proved the formula for abelian extensions, Artin for all Galois extensions.
+
+**Wikipedia:** [Conductor–discriminant formula](https://en.wikipedia.org/wiki/Conductor%E2%80%93discriminant_formula). It says: “is a formula calculating the relative discriminant of a finite Galois extension L/K of local or global fields from the Artin conductors of the irreducible characters Irr(G) of the Galois group G = G(L/K).”
+
+**Sources:**
+
+- [H. Hasse, Führer, Diskriminante und Verzweigungskörper relativ-Abelscher Zahlkörper, J. reine angew. Math. 162 (1930), 169–184](https://doi.org/10.1515/crll.1930.162.169)
+- [L. C. Washington, Introduction to Cyclotomic Fields, 2nd edition, Graduate Texts in Mathematics 83, Springer, 1997](https://doi.org/10.1007/978-1-4612-1934-7)
 
 ### Decomposition groups turn counting prime factors into orbit counting
 
@@ -7374,6 +7627,24 @@
 
 **Sources:** none listed.
 
+### For the modulus m∞ of ℚ, the ray class group is the group of units modulo m
+
+**Remember:** Take the ideals prime to 𝔪, modulo the principal ideals with a generator that is 1 modulo 𝔪 and positive where 𝔪 says so.
+
+*True by definition.* MSC 11R37 (Class field theory), 11R29. arXiv math.NT. Level 3: graduate.
+
+**Definition.** A modulus 𝔪 of a number field K is an ideal 𝔪₀ of its ring of integers together with a set of real embeddings of K. For ℚ the moduli are m and m∞, where m is a positive integer and ∞ stands for the real embedding. Write a ≡ 1 mod 𝔪 when a is a quotient of two integers of K that are prime to 𝔪₀ and congruent modulo 𝔪₀, and a is positive in each listed embedding. The ray class group of 𝔪 is the group of fractional ideals (quotients of nonzero ideals) prime to 𝔪₀, divided by the subgroup of principal ideals (a) with a ≡ 1 mod 𝔪.
+
+**Problem.** For ℚ and the modulus m∞, the ray class group is isomorphic to (ℤ/mℤ)<sup>×</sup>, the group of units modulo m. The isomorphism sends the ideal generated by a/b, for positive integers a and b prime to m, to the class of ab⁻¹. For the modulus m without ∞, the ray class group is (ℤ/mℤ)<sup>×</sup> modulo ±1. For every number field and every modulus, the ray class group is finite.
+
+**How the definition helps.** Every fractional ideal of ℚ prime to m has exactly one positive generator a/b, so the map is well defined and onto. Its kernel is the set of ideals (a/b) with a ≡ b modulo m, which is the subgroup in the definition because a/b is positive (our own). Without ∞ the generator −a/b also counts, so a and −a give one class (our own). In general the ray class group maps onto the class group, with kernel a quotient of the finite group (O/𝔪₀)<sup>×</sup> × {±1}ʳ, where O is the ring of integers and r is the number of listed embeddings (our own). So the work is the finiteness of the class group.
+
+**Wikipedia:** [Ray class field](https://en.wikipedia.org/wiki/Ray_class_field). It says: “If K is the field of rational numbers, m is a nonzero rational integer, and S comprises the archimedean place of K, then the ray class group of (m) and S is isomorphic to the group of units of ℤ/mℤ, and the ray class field is the field generated by the mth roots of unity.”
+
+**Sources:**
+
+- [J. Neukirch, Algebraic Number Theory, Grundlehren der mathematischen Wissenschaften 322, Springer, 1999](https://doi.org/10.1007/978-3-662-03983-0)
+
 ### Herbrand quotients make the first inequality computable
 
 **Remember:** Divide the size in Tate degree zero by the size in degree one.
@@ -7442,6 +7713,42 @@
 **Wikipedia:** [Ray class field](https://en.wikipedia.org/wiki/Ray_class_field). It says: “They are sometimes easier to handle theoretically because they are all quotients of a single group, and thus easier to compare.”
 
 **Sources:** none listed.
+
+### The primes x² + 5y² are the primes that split completely in ℚ(√−5, i)
+
+**Remember:** A prime splits completely when it breaks into as many different prime ideals as the degree of the field.
+
+*True by definition. Confidence: medium.* MSC 11R37 (Class field theory), 11E25, 11R44. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let K be a number field of degree n over ℚ, with ring of integers O. A prime number p splits completely in K when the ideal pO is a product of n different prime ideals. Each of them then has residue field 𝔽ₚ. For example 5 = (2 + i)(2 − i) splits completely in ℚ(i), and 3 does not, because 3 stays prime there. In the same way, a prime ideal 𝔭 of K splits completely in an extension L of K when 𝔭 becomes a product of \[L:K\] different prime ideals of L.
+
+**Problem.** Let p be a prime number other than 2 and 5. Then p = x² + 5y² for some integers x and y exactly when p splits completely in the field ℚ(√−5, i). This happens exactly when p ≡ 1 or 9 modulo 20. For example 29 = 3² + 5·2² and 41 = 6² + 5·1².
+
+**How the definition helps.** Write K = ℚ(√−5), with ring of integers ℤ\[√−5\]. For p other than 2 and 5, p = x² + 5y² exactly when (p) is the product of the two principal prime ideals generated by x + y√−5 and x − y√−5 (our own). The Hilbert class field H of K, its largest abelian extension that is unramified everywhere, is ℚ(√−5, i). A prime ideal of K splits completely in H exactly when it is principal. So p = x² + 5y² exactly when p splits completely in H (our own). H is generated by ℚ(i) and ℚ(√5), so this means p ≡ 1 modulo 4 and p ≡ ±1 modulo 5 (our own). The prime 3 splits in K but not in H, and 3 is not of the form x² + 5y². The work is class field theory, which gives the Hilbert class field.
+
+**Wikipedia:** [Hilbert class field](https://en.wikipedia.org/wiki/Hilbert_class_field), [Splitting of prime ideals in Galois extensions](https://en.wikipedia.org/wiki/Splitting_of_prime_ideals_in_Galois_extensions). It says: “Every prime ideal P of O<sub>K</sub> decomposes into the product of h<sub>K</sub>/f prime ideals in O<sub>E</sub>, where f is the order of \[P\] in the ideal class group of O<sub>K</sub>.”
+
+**Sources:**
+
+- [D. A. Cox, Primes of the Form x² + ny²: Fermat, Class Field Theory, and Complex Multiplication, 2nd edition, Wiley, 2013](https://doi.org/10.1002/9781118400722)
+
+### The ray class fields of ℚ are the cyclotomic fields, so class field theory contains the Kronecker–Weber theorem
+
+**Remember:** The ray class field is the abelian extension where exactly the primes of the trivial ray class split completely.
+
+*True by definition.* MSC 11R37 (Class field theory), 11R18, 11R20. arXiv math.NT. Level 3: graduate.
+
+**Definition.** A modulus 𝔪 of a number field K is an ideal of its ring of integers with a set of real embeddings; for ℚ the moduli are m and m∞. A prime ideal is in the trivial ray class of 𝔪 when it is a principal ideal (a) with a ≡ 1 modulo the ideal and a positive in the listed embeddings. The ray class field of 𝔪 is the finite abelian extension L of K (Galois, with commutative Galois group) in which a prime ideal not dividing 𝔪 splits completely, into \[L:K\] different prime ideals, exactly when it is in the trivial ray class. The conductor of an abelian extension is the smallest modulus whose ray class field contains it.
+
+**Problem.** The ray class field of ℚ for the modulus m∞ is the cyclotomic field ℚ(ζₘ), where ζₘ is a primitive mth root of unity. So the theorem of class field theory that every finite abelian extension lies in a ray class field gives, for ℚ, the Kronecker–Weber theorem: every finite abelian extension of ℚ lies in some ℚ(ζₘ).
+
+**How the definition helps.** The definition asks only for a splitting law. For ℚ(ζₘ) the law is classical: a prime p not dividing m splits completely exactly when p ≡ 1 modulo m, that is when (p), with its positive generator p, is in the trivial ray class of m∞ (our own). A Galois extension is fixed by its set of primes that split completely (Bauer, from Chebotarev's density theorem), so ℚ(ζₘ) is the ray class field (our own). The work is in the theorems of class field theory that each ray class field exists and that every finite abelian extension lies in one.
+
+**Wikipedia:** [Ray class field](https://en.wikipedia.org/wiki/Ray_class_field). It says: “Every finite abelian extension of a number field is contained in one of its ray class fields.”
+
+**Sources:**
+
+- [J. Neukirch, Algebraic Number Theory, Grundlehren der mathematischen Wissenschaften 322, Springer, 1999](https://doi.org/10.1007/978-3-662-03983-0)
 
 ### The transfer reduces the principal ideal theorem
 
@@ -7949,6 +8256,25 @@
 
 **Sources:** none listed.
 
+### For ℚ every Hecke character is a Dirichlet character times a power of the absolute value
+
+**Remember:** A Hecke character is a continuous character of the ideles that is 1 on the numbers of the field.
+
+*True by definition.* MSC 11R56 (Adèle rings and groups), 11R42, 11R37. arXiv math.NT. Level 3: graduate.
+
+**Definition.** An idele of ℚ is a list x = (r, x₂, x₃, x₅, …) with r a nonzero real number and each xₚ a nonzero p-adic number, where xₚ is a p-adic unit for all but finitely many p. The ideles form a group, and each nonzero rational number q gives the idele (q, q, q, …). The absolute value of x is \|x\| = \|r\|·∏\|xₚ\|ₚ. A Hecke character of ℚ is a continuous homomorphism from the ideles to ℂ<sup>×</sup> that is 1 on the rational ideles. For a number field K the definition is the same, with the completions of K.
+
+**Problem.** Every Hecke character of ℚ can be written in exactly one way as χ(x) = χ₀(x)·\|x\|<sup>s</sup>, with s a complex number and χ₀ a Hecke character of finite order. The Hecke characters of finite order correspond one to one to the primitive Dirichlet characters. So the Hecke characters of ℚ are the Dirichlet characters times the powers of the absolute value.
+
+**How the definition helps.** Every idele x is in exactly one way a product q·t·u: q is a rational idele, t is a positive real number in the real coordinate, and u has real coordinate 1 and a p-adic unit at each p (our own). This uses unique factorization in ℤ and the fact that the units of ℤ are ±1. A Hecke character is 1 on q, so it is a pair of continuous characters. The character of the positive real numbers is t ↦ t<sup>s</sup>. The character of the compact group of the u is trivial on the u that are congruent to 1 modulo some N, so it is a character of (ℤ/Nℤ)<sup>×</sup>, a Dirichlet character (our own). Also \|x\| = t, because \|q\| = 1. Other fields have more: on ℚ(i), α ↦ (α/\|α\|)⁴ gives a Hecke character of infinite order that is not of this form (our own).
+
+**Wikipedia:** [Hecke character](https://en.wikipedia.org/wiki/Hecke_character). It says: “For the field of rational numbers, the idele class group is isomorphic to the product of positive reals ℝ⁺ with all the unit groups of the p-adic integers. So a quasicharacter can be written as product of a power of the norm with a Dirichlet character.”
+
+**Sources:**
+
+- [E. Hecke, Eine neue Art von Zetafunktionen und ihre Beziehungen zur Verteilung der Primzahlen. Erste Mitteilung, Math. Z. 1 (1918), 357–376](https://doi.org/10.1007/BF01465095)
+- [E. Hecke, Eine neue Art von Zetafunktionen und ihre Beziehungen zur Verteilung der Primzahlen. Zweite Mitteilung, Math. Z. 6 (1920), 11–51](https://doi.org/10.1007/BF01202991)
+
 ### Ideles with almost all unit coordinates have unique normalized representatives over ℚ
 
 **Remember:** One rational factor cancels every finite valuation and fixes the real sign.
@@ -7964,6 +8290,24 @@
 **nLab:** [group of ideles](https://ncatlab.org/nlab/show/group+of+ideles). It says: “The idele class group may be expressed as ℚ× ∖ 𝔸ℚ× ≃ (0,∞) × ∏ₚ ℤₚ×.”
 
 **Sources:** none listed.
+
+### Locally constant functions of compact support make the p-adic Fourier transform a finite computation
+
+**Remember:** On ℚₚ it is a locally constant function that vanishes outside a compact set, the p-adic stand-in for a smooth function that decays fast.
+
+*True by definition.* MSC 11R56 (Adèle rings and groups), 43A25, 11S40. arXiv math.NT, math.CA. Level 3: graduate.
+
+**Definition.** A Schwartz–Bruhat function on the p-adic numbers ℚₚ is a complex function that is locally constant and vanishes outside a compact set. It is a finite linear combination of indicator functions of balls a + pⁿℤₚ. On ℝ it is a Schwartz function: a smooth function that decays, with all its derivatives, faster than every power of 1/\|x\|. On the adeles of ℚ it is a finite sum of products of such local functions, with the indicator function of ℤₚ for all but finitely many p.
+
+**Problem.** Let ψ(x) = exp(2πi{x}), where {x} is the p-adic fractional part of x: the rational number in \[0, 1) with a power of p as denominator and x − {x} in ℤₚ. Put f̂(y) = ∫ f(x)ψ(xy) dx, where ℤₚ has volume 1. The transform of the indicator function of a + pⁿℤₚ is p⁻ⁿψ(ay) for y in p⁻ⁿℤₚ and 0 for other y. So the Fourier transform maps Schwartz–Bruhat functions on ℚₚ to Schwartz–Bruhat functions, and the indicator function of ℤₚ is its own transform.
+
+**How the definition helps.** Only finitely many balls occur, so it is enough to transform one indicator function (our own). On the ball, ψ(xy) = ψ(ay)ψ(zy) with z in pⁿℤₚ. The integral of the character z ↦ ψ(zy) over the compact group pⁿℤₚ is its volume p⁻ⁿ when the character is trivial, that is when y is in p⁻ⁿℤₚ, and 0 otherwise (our own). On ℝ the same theorem needs integration by parts (our own). On the adeles these functions satisfy Poisson summation: the sum of f(x) over the rational numbers x equals the sum of f̂(x). Tate applied it to the zeta integral of f(x)\|x\|<sup>s</sup> over the ideles to prove the functional equations of Hecke L-functions (our own).
+
+**Wikipedia:** [Schwartz–Bruhat function](https://en.wikipedia.org/wiki/Schwartz%E2%80%93Bruhat_function). It says: “In the non-archimedean case it says that the Fourier transform of a locally constant compactly supported function is again locally constant and compactly supported.”
+
+**Sources:**
+
+- [F. Bruhat, Distributions sur un groupe localement compact et applications à l'étude des représentations des groupes p-adiques, Bull. Soc. Math. France 89 (1961), 43–75](https://doi.org/10.24033/bsmf.1559)
 
 ### The idele class group states Artin reciprocity as one theorem
 
@@ -8595,6 +8939,25 @@
 
 **Sources:** none listed.
 
+### One p-adic L-function passes through Bᵢ/i and a character sum, so the two are congruent modulo p
+
+**Remember:** It is the continuous p-adic function whose value at 1 − n is the L-value of χω⁻ⁿ at 1 − n with the Euler factor at p removed.
+
+*True by definition. Confidence: medium.* MSC 11S40 (Zeta functions and L-functions), 11R23, 11B68. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let p ≥ 5 be a prime. The Teichmüller character ω sends an integer a prime to p to the (p−1)th root of unity ω(a) in the p-adic integers ℤₚ with ω(a) ≡ a modulo p. A Dirichlet character ψ has generalized Bernoulli numbers B<sub>n,ψ</sub>, with L(1 − n, ψ) = −B<sub>n,ψ</sub>/n. For trivial ψ and n ≥ 2 they are the Bernoulli numbers Bₙ. For a nontrivial power ψ of ω, B<sub>1,ψ</sub> is 1/p times the sum of ψ(a)·a over 0 &lt; a &lt; p. Let i be even with 0 &lt; i &lt; p − 1. The Kubota–Leopoldt p-adic L-function Lₚ(s, ωⁱ) is the continuous function on ℤₚ with Lₚ(1 − n, ωⁱ) = −(1 − ψ(p)pⁿ⁻¹)B<sub>n,ψ</sub>/n for every integer n ≥ 1, where ψ = ω<sup>i−n</sup>, and ψ(p) is 1 for trivial ψ and 0 otherwise.
+
+**Problem.** Kubota and Leopoldt proved that this function exists. Its values lie in ℤₚ, and any two of its values are congruent modulo p. Comparing n = 1 with n = i gives B<sub>1,ψ</sub> ≡ Bᵢ/i modulo p for ψ = ω<sup>i−1</sup>. For p = 5 and i = 2, both sides are congruent to 3 modulo 5.
+
+**How the definition helps.** The integers 1 − n are dense in ℤₚ, so the definition leaves no choice (our own). The factor 1 − ψ(p)pⁿ⁻¹ removes the Euler factor at p; without it the values do not fit one continuous function. At n = i the value is −(1 − p<sup>i−1</sup>)Bᵢ/i, and at n = 1 it is −B<sub>1,ψ</sub> with ψ = ω<sup>i−1</sup> (our own). Since p − 1 does not divide i, Bᵢ/i is p-integral, and p<sup>i−1</sup> ≡ 0 modulo p, so the congruence follows (our own). The work is the existence of the function, and the fact that in its power series in s − 1 every coefficient after the first is divisible by p (Washington, Chapter 5).
+
+**Wikipedia:** [P-adic L-function](https://en.wikipedia.org/wiki/P-adic_L-function). It says: “The Kubota–Leopoldt p-adic L-function Lₚ(s, χ) interpolates the Dirichlet L-function with the Euler factor at p removed.”
+
+**Sources:**
+
+- [T. Kubota and H.-W. Leopoldt, Eine p-adische Theorie der Zetawerte. Teil I: Einführung der p-adischen Dirichletschen L-Funktionen, J. reine angew. Math. 214/215 (1964), 328–339](https://doi.org/10.1515/crll.1964.214-215.328)
+- [L. C. Washington, Introduction to Cyclotomic Fields, 2nd edition, Graduate Texts in Mathematics 83, Springer, 1997](https://doi.org/10.1007/978-1-4612-1934-7)
+
 ### Brauer invariants equate period and index
 
 **Remember:** Period and index are both the invariant's denominator.
@@ -8719,6 +9082,24 @@
 
 - [Duality for condensed cohomology of the Weil group of a p-adic field](https://arxiv.org/abs/2402.05565v1)
 
+### Teichmüller representatives split the p-adic units into roots of unity times 1 + pℤₚ
+
+**Remember:** ω(a) is the root of unity of order dividing p − 1 that is congruent to a modulo p.
+
+*True by definition.* MSC 11S85 (Other nonanalytic theory), 11R23, 11A07. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let p be an odd prime and let ℤₚ be the ring of p-adic integers. For a p-adic unit a, the Teichmüller representative ω(a) is the only solution of x<sup>p−1</sup> = 1 in ℤₚ with x ≡ a modulo p. It depends only on a modulo p. The map ω, read as a map from (ℤ/pℤ)<sup>×</sup> to the p-adic units, is the Teichmüller character. For p = 5, ω(2) is the square root of −1 in ℤ₅ that is congruent to 2 modulo 5, and ω(2) ≡ 57 modulo 125.
+
+**Problem.** For an odd prime p, the map a ↦ (ω(a), a/ω(a)) is an isomorphism from the group of p-adic units to the product of the group of (p−1)th roots of unity and the group 1 + pℤₚ. The first group is cyclic of order p − 1, and the second is isomorphic to the additive group ℤₚ. For p = 2 the same holds with ±1 and 1 + 4ℤ₂.
+
+**How the definition helps.** Hensel's lemma lifts each simple root modulo p of a polynomial to exactly one root in ℤₚ. Modulo p the polynomial x<sup>p−1</sup> − 1 has the p − 1 nonzero residues as simple roots, so ω(a) exists and is unique (our own). The product ω(a)ω(b) is a root that is congruent to ab, so it equals ω(ab), and ω is a homomorphism (our own). It splits the reduction map from the p-adic units onto (ℤ/pℤ)<sup>×</sup>, whose kernel is 1 + pℤₚ, and this gives the product (our own). The other definition, ω(a) = lim a<sup>pⁿ</sup>, needs a proof that the limit exists. The work is Hensel's lemma, and the p-adic logarithm that identifies 1 + pℤₚ with ℤₚ (our own).
+
+**Wikipedia:** [Teichmüller character](https://en.wikipedia.org/wiki/Teichm%C3%BCller_character). It says: “The multiplicative group of p-adic units is a product of the finite group of roots of unity and a group isomorphic to the p-adic integers.”
+
+**Sources:**
+
+- [N. Koblitz, p-adic Numbers, p-adic Analysis, and Zeta-Functions, 2nd edition, Graduate Texts in Mathematics 58, Springer, 1984](https://doi.org/10.1007/978-1-4612-1112-9)
+
 ### Artin–Schreier sheaves encode lifted characters
 
 **Remember:** Functions that twist by ψ under translation pick up the trace.
@@ -8841,6 +9222,25 @@
 **Sources:**
 
 - [Davis, M. (1973). Hilbert's tenth problem is unsolvable. American Mathematical Monthly 80, 233–269.](https://doi.org/10.1080/00029890.1973.11993265)
+
+### The Rédei symbol links three primes, and the primes 13, 61 and 937 are linked like the Borromean rings
+
+**Remember:** From p₁ and p₂ build a field of degree 8 with the symmetry group of the square; the symbol is 1 if p₃ splits completely in it and −1 if not.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11A15 (Power residues, reciprocity), 11R32, 57K10. arXiv math.NT, math.GT. Level 4: research.
+
+**Definition.** Let p₁, p₂, p₃ be different primes, all ≡ 1 modulo 4, each a square modulo each of the others. Choose integers x, y, z with no common factor such that x² = p₁y² + p₂z², y is even and x − y ≡ 1 modulo 4. Then k = ℚ(√p₁, √p₂, √α), with α = x + y√p₁, is a Galois extension of ℚ of degree 8 with the symmetry group of the square as Galois group, and only p₁ and p₂ ramify in it. The Rédei symbol \[p₁, p₂, p₃\] is 1 if p₃ splits into 8 primes in k, and −1 if not. To compute it, take s with s² ≡ p₁ modulo p₃: the symbol is 1 exactly when x + ys is a square modulo p₃ (if p₃ divides x + ys, use −s).
+
+**Problem.** Rédei's theorem (1939): the symbol does not depend on the choice of x, y, z, and it does not change when the primes are permuted. For 13, 61 and 937 each is a square modulo the others and the symbol is −1: they are unlinked in pairs and linked as a triple, like the Borromean rings.
+
+**How the definition helps.** The definition makes a reciprocity law for three primes possible to state. Morishita showed that it is the version for primes of Milnor's triple linking number of three knots, which is not zero for the Borromean rings (our own). The symmetry is not visible in the definition, where p₃ has a different part; it is the work of Rédei's proof. Example (our own calculation): 23² = 13·6² + 61·1², 23 − 6 = 17, and modulo 937, 386² ≡ 13 and 23 + 6·386 ≡ 465, which is not a square. Some solutions with y odd give +1, so the normalisation is needed (our own check).
+
+**Wikipedia:** [Borromean rings](https://en.wikipedia.org/wiki/Borromean_rings), [Arithmetic topology](https://en.wikipedia.org/wiki/Arithmetic_topology). It says: “The triple of primes (13, 61, 937) are linked modulo 2 (the Rédei symbol is −1) but are pairwise unlinked modulo 2 (the Legendre symbols are all 1).”
+
+**Sources:**
+
+- [L. Rédei, Ein neues zahlentheoretisches Symbol mit Anwendungen auf die Theorie der quadratischen Zahlkörper. I, J. reine angew. Math. 180 (1939), 1–43](https://doi.org/10.1515/crll.1939.180.1)
+- [M. Morishita, Milnor invariants and Massey products for prime numbers, Compos. Math. 140 (2004), 69–83](https://doi.org/10.1112/S0010437X03000137)
 
 ### Continued fractions with minus signs make the half-line a terminal coalgebra
 
@@ -9407,6 +9807,99 @@
 
 - [Wee Teck Gan and Shuichiro Takeda, A proof of the Howe duality conjecture](https://doi.org/10.1090/jams/839)
 
+### The vector of coset theta functions is modular for SL₂(ℤ), so each one is modular for Γ(N)
+
+**Remember:** A vector-valued modular form is a vector of functions that SL₂(ℤ) mixes by a fixed representation, here the Weil representation on L′/L.
+
+*True by definition. Confidence: medium.* MSC 11F27 (Theta series; Weil representation; theta correspondences), 11F11, 11E45. arXiv math.NT. Level 4: research.
+
+**Definition.** Let L be a positive definite lattice of even rank n with every ⟨v, v⟩ even, L′ its dual (the vectors with integer product with all of L) and D = L′/L, with Q(γ) = ⟨γ, γ⟩/2 modulo 1. The Weil representation ρ of SL₂(ℤ) acts on the space with basis vectors e(γ), γ in D. The matrix T of z ↦ z + 1 multiplies e(γ) by e<sup>2πiQ(γ)</sup>, and the matrix S of z ↦ −1/z sends e(γ) to i<sup>−n/2</sup>\|D\|<sup>−1/2</sup> times the sum of e<sup>−2πi⟨γ,δ⟩</sup> e(δ) over δ. A vector-valued modular form of weight k for ρ is a holomorphic map F to this space, bounded as Im τ → ∞, with F(gτ) = (cτ + d)ᵏ ρ(g)F(τ) for g in SL₂(ℤ) with bottom row (c, d).
+
+**Problem.** Let θ(γ) be the sum of e<sup>πiτ⟨v,v⟩</sup> over the vectors v in the coset γ. Then the sum of θ(γ)e(γ) is a vector-valued modular form of weight n/2 for ρ. If N is the least positive integer with N·Q(γ) = 0 for all γ, then ρ is trivial on Γ(N), the matrices congruent to the identity modulo N, so each θ(γ) is a modular form of weight n/2 for Γ(N).
+
+**How the definition helps.** T and S generate SL₂(ℤ), so the vector rule needs only two checks (our own account). On the coset γ every ⟨v, v⟩/2 is Q(γ) plus an integer, which gives the rule for T, and Poisson summation gives the rule for S. One θ(γ) alone has no such rule, because S mixes the cosets, so a direct proof must first find its subgroup. The work is that the formulas for T and S define a representation of SL₂(ℤ) that is trivial on Γ(N).
+
+**Paper or page:** [Weil representations associated to finite quadratic modules](https://arxiv.org/abs/1108.0202). It says: “To a finite quadratic module, that is, a finite abelian group D together with a non-singular quadratic form Q:D → Q/Z, it is possible to associate a representation of either the modular group, SL(2,Z), or its metaplectic cover, Mp(2,Z), on C\[D\], the group algebra of D. This representation is usually called the Weil representation associated to the finite quadratic module.”
+
+**Sources:**
+
+- [R. E. Borcherds, Automorphic forms with singularities on Grassmannians, Invent. Math. 132 (1998), 491–562](https://doi.org/10.1007/s002220050232)
+- [F. Strömberg, Weil representations associated to finite quadratic modules, arXiv:1108.0202](https://arxiv.org/abs/1108.0202)
+
+### Overconvergence makes Uₚ compact, which rules out a continuum of eigenvalues
+
+**Remember:** An overconvergent form is a p-adic modular form that still converges a fixed distance into the supersingular discs.
+
+*Rules out counterexamples. Confidence: medium.* MSC 11F33 (Congruences for modular and p-adic modular forms), 11F85. arXiv math.NT. Level 4: research.
+
+**Definition.** Fix a prime p ≥ 5. The ordinary locus of the p-adic modular curve of level 1 is the set of elliptic curves whose reduction modulo p is not supersingular; it is the curve minus finitely many open discs. A p-adic modular form of weight k is a p-adic analytic section of the bundle of weight k forms over this locus. It is overconvergent if it extends to a region \|E<sub>p−1</sub>\| ≥ p<sup>−r</sup> for some r &gt; 0, where the Eisenstein series E<sub>p−1</sub> has absolute value 1 exactly on the ordinary locus. The operator Uₚ sends ∑ aₙ qⁿ to ∑ a<sub>pn</sub> qⁿ.
+
+**Problem.** For an integer k and a small r &gt; 0, Uₚ is a compact operator on the p-adic Banach space of overconvergent forms of weight k on the region for r. So its nonzero eigenvalues are finite in number or tend to 0, and each has a finite-dimensional generalised eigenspace. On all p-adic modular forms of weight 12 this fails: every λ with \|λ\| &lt; 1 is an eigenvalue of Uₚ.
+
+**How the definition helps.** Uₚ maps forms on the region for r to forms on the larger region for pr, and restriction to the smaller region is compact (our own summary). The work is this enlargement, which uses the canonical subgroup of an elliptic curve. For the bad example (our own check), let V send ∑ aₙ qⁿ to ∑ aₙ q<sup>pn</sup>, so that Uₚ V = 1. Put g = Δ − VUₚΔ, with Δ = ∑ τ(n) qⁿ, so that Uₚ g = 0. Then f = g + λVg + λ²V²g + ⋯ converges and Uₚ f = λf. Coleman used compactness to prove that an overconvergent eigenform of integer weight k with \|λ\| &gt; p<sup>−(k−1)</sup> is classical, of level p.
+
+**Wikipedia:** [P-adic modular form](https://en.wikipedia.org/wiki/P-adic_modular_form), [Overconvergent modular form](https://en.wikipedia.org/wiki/Overconvergent_modular_form). It says: “Overconvergent p-adic modular forms are similar to the modular forms defined by Katz, except that the form has to be defined on a larger collection of elliptic curves.”
+
+**Sources:**
+
+- [N. M. Katz, p-adic properties of modular schemes and modular forms, in Modular Functions of One Variable III, Lecture Notes in Mathematics 350, Springer, 1973, 69–190](https://doi.org/10.1007/978-3-540-37802-0_3)
+- [R. F. Coleman, Classical and overconvergent modular forms, Invent. Math. 124 (1996), 215–241](https://doi.org/10.1007/s002220050051)
+
+### Harmonic means that ξ of the form is holomorphic, so ξ sends harmonic Maass forms to modular forms
+
+**Remember:** A harmonic weak Maass form is modular of weight k, grows at most like e<sup>Cy</sup>, and is killed by the weight k Laplace operator.
+
+*True by definition.* MSC 11F37 (Forms of half-integer weight; nonholomorphic modular forms), 11F12. arXiv math.NT. Level 4: research.
+
+**Definition.** Let k be an even integer and τ = x + iy in the upper half-plane. A weakly holomorphic modular form of weight k for SL₂(ℤ) is a holomorphic f with f((aτ + b)/(cτ + d)) = (cτ + d)ᵏ f(τ) whose expansion in q = e<sup>2πiτ</sup> has only finitely many negative powers of q, such as j = 1/q + 744 + ⋯. A harmonic weak Maass form of weight k is a smooth f with the same rule, with f = O(e<sup>Cy</sup>) as y → ∞ for some C, and with Δₖ f = 0. Here Δₖ = −y²(∂²/∂x² + ∂²/∂y²) + iky(∂/∂x + i∂/∂y).
+
+**Problem.** Let ξₖ(f) be 2iyᵏ times the complex conjugate of ∂f/∂τ̄. Then ξₖ sends the harmonic weak Maass forms of weight k onto the weakly holomorphic modular forms of weight 2 − k, and its kernel is the weakly holomorphic forms of weight k. For example ξ₂ sends E₂(τ) − 3/(πy), with E₂ = 1 − 24(q + 3q² + 4q³ + ⋯), to the constant 3/π.
+
+**How the definition helps.** The Laplace operator factors as Δₖ = −ξ<sub>2−k</sub> ∘ ξₖ, and ξ<sub>2−k</sub> kills exactly the holomorphic functions. So Δₖ f = 0 says exactly that ξₖ(f) is holomorphic. The chain rule gives the weight 2 − k, and the growth condition allows only finitely many negative powers of q. That the map is onto is the work, due to Bruinier and Funke. The forms that ξₖ sends to cusp forms make a smaller space, with a stronger growth condition.
+
+**Wikipedia:** [Harmonic Maass form](https://en.wikipedia.org/wiki/Harmonic_Maass_form). It says: “Since Δₖ = −ξ<sub>2−k</sub>ξₖ, the image of a harmonic Maass form is weakly holomorphic.”
+
+**Sources:**
+
+- [J. H. Bruinier and J. Funke, On two geometric theta lifts, Duke Math. J. 125 (2004), 45–90](https://doi.org/10.1215/S0012-7094-04-12513-8)
+
+### Quantum modular forms give Kontsevich's series, defined only at roots of unity, a modular law
+
+**Remember:** A quantum modular form lives on the rational numbers, and its failure to be modular is a smooth function.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11F37 (Forms of half-integer weight; nonholomorphic modular forms), 11F99, 57K16. arXiv math.NT. Level 4: research.
+
+**Definition.** A quantum modular form of weight k (Zagier, 2010) is a function f on the rational numbers, not on the upper half-plane. For each matrix in SL₂(ℤ) with rows (a, b), (c, d), the difference f(x) − ε(cx + d)<sup>−k</sup> f((ax + b)/(cx + d)), with ε a root of unity that depends on the matrix, must extend from the rational numbers to a continuous, smooth or real-analytic function on the real line minus finitely many points. Zagier left the kind of smoothness open on purpose.
+
+**Problem.** Kontsevich's series F(q) = 1 + (1 − q) + (1 − q)(1 − q²) + ⋯ is a finite sum when q is a root of unity; for example F(−1) = 3. Put φ(x) = e<sup>πix/12</sup> F(e<sup>2πix</sup>) for rational x. Zagier proved that φ(x + 1) = e<sup>πi/12</sup> φ(x) and that φ(x) + (ix)<sup>−3/2</sup> φ(−1/x) extends to a smooth function on ℝ that is real-analytic away from 0. So φ is a quantum modular form of weight 3/2.
+
+**How the definition helps.** Only the new definition can state this. F has no values on the upper half-plane: for \|q\| &lt; 1 its terms tend to ∏(1 − qⁿ), not to 0, so the series diverges. The definition asks only that the error in the modular law be a nice function, which makes sense on the rational numbers. The work is Zagier's 'strange identity' (our own summary). Near each root of unity, F agrees to all orders with a 'half-derivative' of the Dedekind eta function, a modular form of weight 1/2, and this gives the weight 2 − 1/2 = 3/2.
+
+**Paper or page:** [A "Strange" Vector-Valued Quantum Modular Form](https://arxiv.org/abs/1304.1210). It says: “These are functions that are not necessarily defined on the upper half plane but a priori are defined only on a subset of ℚ, and whose obstruction to modularity is some analytically "nice" function. Motivated by Zagier's example of the quantum modularity of Kontsevich's "strange" function F(q), we revisit work of Andrews, Jimenez-Urroz, and Ono to construct a natural vector-valued quantum modular form whose components are similarly "strange".”
+
+**Sources:**
+
+- [D. Zagier, Vassiliev invariants and a strange identity related to the Dedekind eta-function, Topology 40 (2001), 945–960](https://doi.org/10.1016/S0040-9383(00)00005-7)
+
+### Siegel modular forms of weight 8 cannot tell E₈ ⊕ E₈ from D₁₆⁺ until degree 4
+
+**Remember:** A Siegel modular form has a symmetric matrix variable Z and the factor det(CZ + D)ᵏ in place of (cz + d)ᵏ.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11F46 (Siegel modular groups; Siegel and Hilbert-Siegel modular and automorphic forms), 11F27, 11H06. arXiv math.NT. Level 4: research.
+
+**Definition.** The Siegel upper half-space of degree g is the set of symmetric complex g × g matrices Z with positive definite imaginary part. A Siegel modular form of degree g and weight k is a holomorphic F on it with F((AZ + B)(CZ + D)⁻¹) = det(CZ + D)ᵏ F(Z) for every integer symplectic matrix with g × g blocks A, B, C, D. For g = 1 it must also be bounded as Im Z grows; for g ≥ 2 this is automatic (Koecher). The theta series of degree g of an even unimodular lattice L in ℝⁿ (L equals its dual and every ⟨v, v⟩ is even) is the sum of e<sup>πi tr(GZ)</sup> over the g-tuples of vectors of L, with G their matrix of inner products. It has weight n/2.
+
+**Problem.** Up to rotation there are two even unimodular lattices in ℝ¹⁶, E₈ ⊕ E₈ and D₁₆⁺. Their theta series agree in degree 1, 2 and 3, so for g ≤ 3 the two lattices have the same number of g-tuples of vectors with any given inner products. Their theta series differ in degree 4.
+
+**How the definition helps.** Both series are Siegel modular forms of weight 8 with constant term 1. For g ≤ 3 these forms make a space of dimension 1 (the table on the page Siegel modular form), so the series agree. Witt proved degree 2 in 1941, and Igusa and Kneser later proved degree 3 independently (our own summary of the history). In degree 4 the space has dimension 2 (Poor and Yuen), and Igusa (1981) showed that the difference is a nonzero multiple of the Schottky form, a cusp form of weight 8 (the quote writes E₁₆ for D₁₆⁺).
+
+**Wikipedia:** [Schottky form](https://en.wikipedia.org/wiki/Schottky_form), [Siegel modular form](https://en.wikipedia.org/wiki/Siegel_modular_form), [Siegel theta series](https://en.wikipedia.org/wiki/Siegel_theta_series). It says: “Igusa (1981) showed that it is a multiple of the difference θ₄(E₈ ⊕ E₈) − θ₄(E₁₆) of the two genus 4 theta functions of the two 16-dimensional even unimodular lattices and that its divisor of zeros is irreducible.”
+
+**Sources:**
+
+- [J. Igusa, Schottky's invariant and quadratic forms, in E. B. Christoffel (Aachen/Monschau, 1979), Birkhäuser, 1981, 352–362](https://doi.org/10.1007/978-3-0348-5452-8_24)
+- [C. Poor and D. S. Yuen, Dimensions of spaces of Siegel modular forms of low weight in degree four, Bull. Austral. Math. Soc. 54 (1996), 309–315](https://doi.org/10.1017/s0004972700017779)
+
 ### A three-block product excludes exceptional zeros
 
 **Remember:** Four copies of a real zero overwhelm three poles.
@@ -9618,6 +10111,24 @@
 
 - [D. Ben-Zvi, Y. Sakellaridis, A. Venkatesh, Relative Langlands Duality (2024)](https://arxiv.org/abs/2409.04677)
 
+### A shift by (n − 1)/2 separates L-algebraic from C-algebraic, and the weight of a modular form decides which it is
+
+**Remember:** L-algebraic: integer exponents at the real place; C-algebraic: integers shifted by (n − 1)/2 for GLₙ.
+
+*Makes the theorem clean to state or prove. Confidence: low.* MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 11R39, 11F80. arXiv math.NT, math.RT. Level 4: research.
+
+**Definition.** Let π be an automorphic representation of GLₙ over ℚ. Its component at the real place has a Langlands parameter, an n-dimensional representation of the Weil group of ℝ. On the nonzero complex numbers z this parameter is a sum of n characters z ↦ z<sup>aⱼ</sup> z̄<sup>bⱼ</sup> with aⱼ − bⱼ an integer. Buzzard and Gee call π L-algebraic if every aⱼ is an integer, and C-algebraic if every aⱼ lies in (n − 1)/2 + ℤ. For a general reductive group the shift is half the sum of the positive roots. C-algebraic is what Clozel called algebraic.
+
+**Problem.** For GLₙ, π is L-algebraic exactly when its twist by \|det\|<sup>(n−1)/2</sup> is C-algebraic. So the two notions agree for odd n, and for GL₁ both give the algebraic Hecke characters; for even n no π is both. For a cuspidal Hecke eigenform of weight k ≥ 2, with the unitary normalisation, a₁ = −b₁ = (k − 1)/2 and a₂ = −b₂ = −(k − 1)/2, so π is C-algebraic for even k and L-algebraic for odd k.
+
+**How the definition helps.** The first statement is immediate (our own account; the quoted abstract only announces the conjectures). Twisting by \|det\|ˢ multiplies each character by (z z̄)ˢ, so it adds s to every aⱼ and bⱼ. For Δ, of weight 12, the exponents are ±11/2, and the twist by \|det\|<sup>1/2</sup> gives the L-algebraic exponents 6 and −5. The work lies in attaching Galois representations to such π, as Deligne did for Δ. Buzzard and Gee conjecture that every L-algebraic π has one, and this is open in general.
+
+**Paper or page:** [The conjectural connections between automorphic representations and Galois representations](https://arxiv.org/abs/1009.0785). It says: “We state conjectures on the relationships between automorphic representations and Galois representations, and give evidence for them.”
+
+**Sources:**
+
+- [K. Buzzard and T. Gee, The conjectural connections between automorphic representations and Galois representations, arXiv:1009.0785](https://arxiv.org/abs/1009.0785)
+
 ### Arthur parameters index the discrete spectrum of GLₙ by SL₂ blocks
 
 **Remember:** Add an SL₂, and split the space into its blocks.
@@ -9743,6 +10254,27 @@
 
 - [A. Borel and H. Jacquet, Automorphic forms and automorphic representations, Proc. Sympos. Pure Math. 33, Part 1 (1979)](https://doi.org/10.1090/pspum/033.1/546598)
 
+### A well-rounded lattice has no short vectors, so the well-rounded retract has a compact quotient
+
+**Remember:** A lattice is well-rounded when its shortest nonzero vectors span the whole space.
+
+*True by definition. Confidence: medium.* MSC 11F75 (Cohomology of arithmetic groups), 11H55, 20J06. arXiv math.NT, math.GT. Level 4: research.
+
+**Definition.** A lattice in ℝⁿ is the set of integer combinations of a basis. Its minimal vectors are its shortest nonzero vectors, and it is well-rounded if they span ℝⁿ: the square lattice is, a long thin rectangular one is not. Let X be the space of lattices of covolume 1 with an oriented basis, up to rotation. SLₙ(ℤ) acts on X by change of basis, and for n = 2, X is the upper half-plane. The well-rounded retract W is the set of well-rounded lattices in X.
+
+**Problem.** Soulé for n = 3 and Ash for all n proved that X deforms onto W by a retraction that commutes with SLₙ(ℤ), that W has dimension n(n − 1)/2, and that W modulo SLₙ(ℤ) is compact, while X modulo SLₙ(ℤ) is not. So a torsion-free subgroup of finite index in SLₙ(ℤ) (one with no element of finite order except 1) has no cohomology above degree n(n − 1)/2. For n = 2, W is the tree formed by the images of the arc \|τ\| = 1, \|Re τ\| ≤ 1/2.
+
+**How the definition helps.** Compactness comes from the definition (our own account). A well-rounded lattice of covolume 1 has n independent vectors of the minimal length m. The box they span has volume at most mⁿ, and this volume is a positive integer multiple of the covolume, so m ≥ 1. No vector is short, and Mahler's criterion gives compactness. The work is the retraction: if the minimal vectors span only a subspace, shrink the orthogonal directions until a new minimal vector appears, and repeat. W is contractible like X, and a torsion-free subgroup acts freely on it.
+
+**Wikipedia:** [Mahler's compactness theorem](https://en.wikipedia.org/wiki/Mahler%27s_compactness_theorem). It says: “The assertion of Mahler's theorem is equivalent to the compactness of the space of unit-covolume lattices in ℝⁿ whose systole is larger or equal than any fixed ε&gt;0.”
+
+**Paper or page:** [Failure of the well-rounded retract for Outer space and Teichmüller space](https://arxiv.org/abs/2303.07893). It says: “The well-rounded retract for SL<sub>n</sub>(ℤ) is defined as the set of flat tori of unit volume and dimension n whose systoles generate a finite-index subgroup in homology. This set forms an equivariant spine of minimal dimension for the space of flat tori.”
+
+**Sources:**
+
+- [A. Ash, Small-dimensional classifying spaces for arithmetic subgroups of general linear groups, Duke Math. J. 51 (1984), 459–468](https://doi.org/10.1215/S0012-7094-84-05123-8)
+- [C. Soulé, The cohomology of SL₃(ℤ), Topology 17 (1978), 1–22](https://doi.org/10.1016/0040-9383(78)90009-5)
+
 ### L² cohomology makes Zucker's theorem statable: square-integrable forms on a locally symmetric variety see the intersection cohomology of its compactification
 
 **Remember:** Square-integrable forms ignore the cusps the way intersection cohomology does.
@@ -9762,6 +10294,25 @@
 - [S. Zucker, L² cohomology of warped products and arithmetic groups, Inventiones Mathematicae 70 (1982) 169–218](https://doi.org/10.1007/BF01390727)
 - [L. Saper and M. Stern, L²-cohomology of arithmetic varieties, Annals of Mathematics 132 (1990) 1–69](https://doi.org/10.2307/1971500)
 
+### Restriction to the cusp splits H¹ of SL₂(ℤ) into cusp forms, their conjugates and one Eisenstein class
+
+**Remember:** Cuspidal classes vanish on the stabiliser of every cusp; Eisenstein classes are the complement seen there.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11F75 (Cohomology of arithmetic groups), 11F67, 11F11. arXiv math.NT. Level 4: research.
+
+**Definition.** Let Γ = SL₂(ℤ), let k ≥ 4 be even, and let V be the complex polynomials in X and Y that are homogeneous of degree k − 2, with Γ acting by linear change of variables. H¹(Γ, V) is the space of maps c from Γ to V with c(gh) = c(g) + g·c(h), modulo the maps g ↦ g·v − v. The cuspidal cohomology is the kernel of the restriction to the stabiliser of the cusp ∞, which is generated by −1 and the matrix T of z ↦ z + 1. The Eisenstein cohomology is a complement of it that the Hecke operators preserve.
+
+**Problem.** The Eichler–Shimura isomorphism: a modular form f of weight k gives the class of the map that sends g to the integral of f(z)(X − zY)<sup>k−2</sup> dz from z₀ to g·z₀. The cusp forms and their complex conjugates fill the cuspidal cohomology, so it is isomorphic to Sₖ ⊕ S̄ₖ, with Sₖ the space of cusp forms. The Eisenstein series Eₖ spans the Eisenstein cohomology. So H¹(Γ, V) has dimension 2 dim Sₖ + 1, which is 3 for k = 12.
+
+**How the definition helps.** The definition by restriction makes the sizes easy to check (our own account). The H¹ of the stabiliser of ∞ is V modulo the image of T − 1, which is a line, so the cuspidal cohomology has codimension at most 1. SL₂(ℤ) is built from cyclic groups of orders 4 and 6 glued along ±1, and counting fixed vectors gives dim H¹ = 11 − 5 − 3 = 3 for k = 12. This fits 2 · 1 + 1, because Δ spans S₁₂ (our own count). The work is that the map from Sₖ ⊕ S̄ₖ is one-to-one, by the Petersson inner product, and that the class of Eₖ is nonzero at the cusp.
+
+**Wikipedia:** [Eichler–Shimura isomorphism](https://en.wikipedia.org/wiki/Eichler%E2%80%93Shimura_isomorphism). It says: “the Eichler cohomology group H¹<sub>P</sub>(G,M) is defined to be the kernel of the map from H¹(G,M) to Π<sub>c</sub> H¹(G<sub>c</sub>,M), where the product is over the cusps c of a fundamental domain of G, and G<sub>c</sub> is the subgroup fixing the cusp c.”
+
+**Sources:**
+
+- [M. Eichler, Eine Verallgemeinerung der Abelschen Integrale, Math. Z. 67 (1957), 267–298](https://doi.org/10.1007/BF01258863)
+- [G. Shimura, Sur les intégrales attachées aux formes automorphes, J. Math. Soc. Japan 11 (1959), 291–311](https://doi.org/10.2969/jmsj/01140291)
+
 ### Crystalline periods detect good reduction
 
 **Remember:** At p, crystalline replaces unramified as the test for good reduction.
@@ -9779,6 +10330,27 @@
 **Sources:**
 
 - [Coleman and Iovita, The Frobenius and monodromy operators for curves and abelian varieties](https://doi.org/10.1215/s0012-7094-99-09708-9)
+
+### Crystalline representations are the same as weakly admissible filtered φ-modules
+
+**Remember:** V is crystalline when the G-fixed part of B<sub>crys</sub> ⊗ V has dimension dim V over K₀.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11F80 (Galois representations), 14F30, 11S20. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** Let K be a finite extension of ℚₚ, K₀ its largest subfield unramified over ℚₚ, and G the absolute Galois group of K. Fontaine's ring B<sub>crys</sub> has an action of G, a Frobenius map φ, and a filtration after extending scalars to K. A continuous representation V of G on a finite-dimensional ℚₚ-vector space is crystalline if D(V), the part of B<sub>crys</sub> ⊗ V fixed by G, has dimension dim V over K₀. Then D(V) is a filtered φ-module: a K₀-vector space with a bijection φ, semilinear for the Frobenius of K₀, and a finite decreasing filtration Filⁱ of K ⊗ D(V).
+
+**Problem.** Let t<sub>N</sub>(D) be the p-adic valuation of the determinant of φ, and t<sub>H</sub>(D) the sum of i·dim(Filⁱ/Filⁱ⁺¹). D is weakly admissible if t<sub>H</sub>(D) = t<sub>N</sub>(D) and t<sub>H</sub>(D′) ≤ t<sub>N</sub>(D′) for every subspace D′ stable under φ. Colmez and Fontaine proved that V ↦ D(V) is an equivalence from crystalline representations to weakly admissible filtered φ-modules. In dimension 1, with φ(e) = λe and the filtration jumping only at i, this says that λ has valuation i. For the cyclotomic character, D is spanned by t⁻¹ ⊗ v, where t lies in Fil¹ and φ(t) = pt, so λ = 1/p and i = −1.
+
+**How the definition helps.** The definition turns a Galois representation into linear algebra: weak admissibility tests two integers on each subspace stable under φ. Fontaine proved that each D(V) is weakly admissible and that V ↦ D(V) is fully faithful (our own account). The work is the converse, "weakly admissible implies admissible" (our own). The line with λ = 1 and i = −1 fails the test, so no crystalline character gives it.
+
+**Wikipedia:** [P-adic Hodge theory](https://en.wikipedia.org/wiki/P-adic_Hodge_theory). It says: “Similarly, to formulate a conjecture explaining Grothendieck's mysterious functor, Fontaine introduced a ring B<sub>cris</sub> with G<sub>K</sub>-action, a "Frobenius" φ, and a filtration after extending scalars from K₀ to K.”
+
+**Paper or page:** [Slope filtration on Banach-Colmez spaces](https://arxiv.org/abs/1610.09822). It says: “We give a new proof of the "weakly admissible implies admissible" theorem of Colmez and Fontaine describing the semi-stable p-adic representations.”
+
+**Sources:**
+
+- [P. Colmez and J.-M. Fontaine, Construction des représentations p-adiques semi-stables, Inventiones Mathematicae 140 (2000) 1–43](https://doi.org/10.1007/s002220000042)
+- [J.-M. Fontaine, Sur certains types de représentations p-adiques du groupe de Galois d'un corps local; construction d'un anneau de Barsotti–Tate, Annals of Mathematics 115 (1982) 529–577](https://doi.org/10.2307/2007012)
 
 ### Determinants retain small-characteristic information
 
@@ -11066,6 +11638,24 @@
 - [A shifted Mahler measure identity for Boyd's family, Lemma 2.1](https://arxiv.org/abs/2202.09974)
 - [Yang, Liu and Tang, A Mahler Measure Identity Involving a Genus 2 Family, Section 1](https://ccj.pku.edu.cn/Article/DownLoad?id=364490499&type=ArticleFile)
 
+### The weight 3 polylogarithmic complex selects the combinations of trilogarithm values that give the Dedekind zeta value of F at 3
+
+**Remember:** Send the symbol {x} to {x} ⊗ x, with the first factor in the pre-Bloch group; the higher Bloch group is what this map sends to 0.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11G55 (Polylogarithms and relations with K-theory), 19F27, 11R42. arXiv math.NT, math.KT. Level 4: research.
+
+**Definition.** Let F be a field, and tensor all groups with ℚ. The group B₂(F) has one generator {x}₂ for each x in F other than 0 and 1, and the five-term relations of the dilogarithm. Goncharov's polylogarithmic complex of weight 3 is B₃(F) → B₂(F) ⊗ F<sup>×</sup> → Λ³F<sup>×</sup> with maps {x}₃ ↦ {x}₂ ⊗ x and {x}₂ ⊗ y ↦ (1 − x) ∧ x ∧ y. Here B₃(F) has generators {x}₃ and relations from functional equations of the trilogarithm. The kernel of the first map is the higher Bloch group of weight 3. Zagier's single-valued trilogarithm is ℒ₃(z) = Re(Li₃(z) − log\|z\| Li₂(z) + ⅓ log²\|z\| Li₁(z)), where Li<sub>n</sub>(z) = ∑ zᵏ/kⁿ.
+
+**Problem.** Goncharov's theorem. Let F be a number field with discriminant d, r₂ pairs of complex embeddings and Dedekind zeta function ζ<sub>F</sub>. Let σ₁, …, σ<sub>m</sub> be its real embeddings and one embedding from each complex pair. Then there are rational combinations y₁, …, y<sub>m</sub> of symbols {x} with x in F, each sent to 0 by {x} ↦ {x}₂ ⊗ x, such that ζ<sub>F</sub>(3) is a nonzero rational multiple of π<sup>3r₂</sup> \|d\|<sup>−1/2</sup> det(ℒ₃(σ<sub>i</sub>(y<sub>j</sub>))). For F = ℚ, ζ(3) = −(4/3)ℒ₃(−1).
+
+**How the definition helps.** The complex makes the statement possible: one value ℒ₃(x) has no simple relation to ζ<sub>F</sub>(3), and the theorem needs the combinations that the first map sends to 0 (our own remark). The work is Goncharov's map from K₅(F) ⊗ ℚ to the higher Bloch group, built from configurations of 6 points in the projective plane. ℒ₃ composed with this map is a nonzero rational multiple of the Borel regulator, which Borel's theorem relates to ζ<sub>F</sub>(3) (our own summary). For ℚ, −1 has finite order, so {−1} is in the kernel, and Li₃(−1) = −¾ζ(3).
+
+**Wikipedia:** [Bloch group](https://en.wikipedia.org/wiki/Bloch_group). It says: “Via substituting dilogarithm by trilogarithm or even higher polylogarithms, the notion of Bloch group was extended by Goncharov (Goncharov 1991) and Zagier (Zagier 1990).”
+
+**Sources:**
+
+- [A. B. Goncharov, Geometry of configurations, polylogarithms, and motivic cohomology, Adv. Math. 114 (1995), 197–318](https://doi.org/10.1006/aima.1995.1045)
+
 ### Three terms compute next-to-Milnor cohomology
 
 **Remember:** Next to the top degree, cohomology is a kernel modulo trilogarithm images.
@@ -12129,6 +12719,25 @@
 
 - [On Some Unramified Families of Motivic Euler Sums](https://arxiv.org/abs/2309.06925v3)
 
+### Mixed Tate motives over ℤ bound the number of independent multiple zeta values of each weight
+
+**Remember:** A mixed Tate motive over ℤ is built by extensions from the powers ℚ(n) of the motive of 2πi, and no step of it has a period such as log 2.
+
+*True by definition. Confidence: medium.* MSC 11M32 (Multiple Dirichlet series and zeta functions and multizeta values), 14F42, 19E15. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** The Tate motive ℚ(−1) is the motive of the first cohomology of the line minus 0, and its period is 2πi. The motives ℚ(n) are its tensor powers and their duals. A mixed Tate motive over ℚ has a filtration whose successive quotients are sums of copies of the ℚ(n). It is a mixed Tate motive over ℤ if every subquotient that is an extension of ℚ(n) by ℚ(n+1) splits; a non-split one has a period such as log 2. In this category the extensions of ℚ(0) by ℚ(n) form a space of dimension 1 for odd n ≥ 3 and 0 for other n, and there are no higher extensions.
+
+**Problem.** The multiple zeta value ζ(n₁, …, n<sub>r</sub>), with n₁ ≥ 2, is the sum, over integers k₁ &gt; … &gt; k<sub>r</sub> ≥ 1, of 1 divided by the product of the powers kᵢ<sup>nᵢ</sup>, and its weight is n₁ + … + n<sub>r</sub>. The values of weight k span a ℚ-vector space of dimension at most d<sub>k</sub>, where d₀ = 1, d₁ = 0, d₂ = 1 and d<sub>k</sub> = d<sub>k−2</sub> + d<sub>k−3</sub> (Terasoma; Deligne and Goncharov). In weight 8 there are 64 values, and d₈ = 4.
+
+**How the definition helps.** Each multiple zeta value of weight k is a period of a mixed Tate motive over ℤ, built from the paths from 0 to 1 on the line minus 0 and 1. By the extension groups, the symmetry group of the category has a free Lie algebra with one generator in each odd degree 3, 5, 7, …, and ζ(2) adds a variable of degree 2. Counting words in these gives 1/(1 − t² − t³), whose coefficients are the d<sub>k</sub> (our own summary). The work is the construction of the category, Borel's ranks of the K-groups of ℤ, which give the extension groups, and the proof that the path motive is unramified. Equality with d<sub>k</sub> is open.
+
+**Paper or page:** [Mixed Tate Motives and Multiple Zeta Values](https://arxiv.org/abs/math/0104231). It says: “In this paper, we construct an object of the abelian category of mixed Tate motive associated to multiple zeta values. as a consequence, we prove the inequality of the dimension of the vector space generated by multiple zeta values, which is conjectured by Zagier.”
+
+**Sources:**
+
+- [P. Deligne and A. B. Goncharov, Groupes fondamentaux motiviques de Tate mixte, Ann. Sci. École Norm. Sup. (4) 38 (2005), 1–56](https://doi.org/10.1016/j.ansens.2004.11.001)
+- [T. Terasoma, Mixed Tate motives and multiple zeta values, Invent. Math. 149 (2002), 339–369](https://doi.org/10.1007/s002220200218)
+
 ### Odd single zeta values have a two-term coaction
 
 **Remember:** One letter 1 leaves no nontrivial proper coaction term.
@@ -12291,6 +12900,24 @@
 **Sources:**
 
 - [Supercongruences of multiple harmonic q-sums and generalized finite/symmetric multiple zeta values](https://arxiv.org/abs/2012.07067v2)
+
+### The coaction on motivic multiple zeta values proves that the values with arguments 2 and 3 span all multiple zeta values
+
+**Remember:** A motivic multiple zeta value is ζ(n₁, …, n<sub>r</sub>) kept as an integral that the symmetry group of mixed Tate motives over ℤ can move, and the coaction records how it moves.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11M32 (Multiple Dirichlet series and zeta functions and multizeta values), 14F42, 16T05. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** The multiple zeta value ζ(n₁, …, n<sub>r</sub>), with n₁ ≥ 2, is the sum, over integers k₁ &gt; … &gt; k<sub>r</sub> ≥ 1, of 1 divided by the product of the powers kᵢ<sup>nᵢ</sup>, and its weight is n₁ + … + n<sub>r</sub>. It is an iterated integral of dt/t and dt/(1 − t) from 0 to 1. The motivic value ζ<sup>m</sup>(n₁, …, n<sub>r</sub>) is this integral kept as a motivic period, on which the symmetry group of mixed Tate motives over ℤ acts. These span a ℚ-algebra H graded by weight, and the period map from H to ℝ sends each ζ<sup>m</sup> to ζ. The action is a coaction Δ from H to A ⊗ H, where A is H modulo ζ<sup>m</sup>(2), with an explicit formula (Goncharov, Brown).
+
+**Problem.** Brown's theorem (2012): the motivic multiple zeta values ζ<sup>m</sup>(n₁, …, n<sub>r</sub>) with every n<sub>i</sub> equal to 2 or 3 are a basis of H. So every multiple zeta value is a ℚ-linear combination of the values ζ(n₁, …, n<sub>r</sub>) of the same weight with every n<sub>i</sub> equal to 2 or 3, as Hoffman conjectured. In weight 4, ζ(4) = (4/3)ζ(2,2) and ζ(3,1) = (1/3)ζ(2,2).
+
+**How the definition helps.** A linear relation between real numbers cannot be tested, but a relation between motivic values can: apply the coaction and compare the parts of lower weight. With this tool Brown proves, by induction on the number of 3s, that the motivic values with arguments 2 and 3 are linearly independent. The induction step needs a formula of Zagier for ζ(2, …, 2, 3, 2, …, 2). There are d<sub>k</sub> lists of 2s and 3s with sum k, where d<sub>k</sub> = d<sub>k−2</sub> + d<sub>k−3</sub>, and the weight k part of H has dimension at most d<sub>k</sub> (Terasoma; Deligne and Goncharov). So the values are a basis, and the period map gives the spanning statement (our own summary).
+
+**Paper or page:** [Mixed Tate motives over ℤ](https://arxiv.org/abs/1102.1312). It says: “We prove a conjecture by M. Hoffman which states that every multiple zeta value is a ℚ-linear combination of ζ(n<sub>1</sub>,..., n<sub>r</sub>) where n<sub>i</sub> ∈ {2,3}.”
+
+**Sources:**
+
+- [F. Brown, Mixed Tate motives over ℤ, Ann. of Math. 175 (2012), 949–976](https://doi.org/10.4007/annals.2012.175.2.10)
 
 ### Top-depth stuffle becomes shuffle
 
@@ -14199,6 +14826,25 @@
 **Sources:**
 
 - [Ramification groups of some finite Galois extensions of maximal nilpotency class over local fields of positive characteristic](https://arxiv.org/abs/2102.07928v4)
+
+### Fixed vectors stay independent over B, so Fontaine's module of fixed vectors has at most the dimension of V
+
+**Remember:** Tensor V with B and take the G-fixed vectors: V is B-admissible when they span B ⊗ V, which happens exactly when their dimension is dim V.
+
+*Makes the theorem clean to state or prove.* MSC 11S20 (Galois theory), 14F30, 11F80. arXiv math.NT. Level 4: research.
+
+**Definition.** Let a group G act linearly on a finite-dimensional vector space V over a field E, and by ring automorphisms on a commutative E-algebra B with fixed ring F. Fontaine's D<sub>B</sub>(V) is the F-module of the elements of B ⊗ V fixed by G. V is B-admissible if the natural map α from B ⊗ D<sub>B</sub>(V), a tensor product over F, to B ⊗ V is an isomorphism. In p-adic Hodge theory, E = ℚₚ, G is the Galois group of an algebraic closure of a finite extension K of ℚₚ, and B is a period ring: ℂₚ, B<sub>HT</sub> or B<sub>crys</sub>.
+
+**Problem.** If B is a field, then F is a field, α is injective, and dim<sub>F</sub> D<sub>B</sub>(V) ≤ dim<sub>E</sub> V, with equality exactly when V is B-admissible; Fontaine proved the same for B<sub>HT</sub> and B<sub>crys</sub>, which are not fields. Let G act on the line ℚₚ(1) by the cyclotomic character χ, its action on roots of unity of p-power order. For ℂₚ, the completed algebraic closure of K, F = K and D<sub>B</sub>(ℚₚ(1)) = 0 (Tate). For B<sub>HT</sub> = ℂₚ\[t, 1/t\] with g(t) = χ(g)t, t⁻¹ ⊗ v spans D<sub>B</sub>(ℚₚ(1)), so ℚₚ(1) is admissible for B<sub>HT</sub>.
+
+**How the definition helps.** Take d₁, …, dᵣ in D<sub>B</sub>(V), independent over F, and a relation ∑ bᵢdᵢ = 0 over B with the fewest nonzero terms and one bᵢ = 1. Apply g and subtract: the shorter relation ∑ (g(bᵢ) − bᵢ)dᵢ = 0 is trivial, so all bᵢ are in F, against independence. So α is injective, and dimensions over B give the bound (our own account). For other rings this injectivity is part of Fontaine's definition of a regular ring, and the work is to prove it. The example rests on Tate's theorem on the fixed elements of ℂₚ and its twists.
+
+**Wikipedia:** [B-admissible representation](https://en.wikipedia.org/wiki/B-admissible_representation). It says: “If B is a field, it is automatically regular. When B is regular, dim<sub>F</sub> D<sub>B</sub>(V) ≤ dim<sub>E</sub> V with equality if, and only if, α<sub>B,V</sub> is an isomorphism.”
+
+**Sources:**
+
+- [J.-M. Fontaine, Sur certains types de représentations p-adiques du groupe de Galois d'un corps local; construction d'un anneau de Barsotti–Tate, Annals of Mathematics 115 (1982) 529–577](https://doi.org/10.2307/2007012)
+- [J. T. Tate, p-Divisible groups, in Proceedings of a Conference on Local Fields (Driebergen, 1966), Springer, 1967, 158–183](https://doi.org/10.1007/978-3-642-87942-5_12)
 
 ### Drinfeld division points detect norms
 

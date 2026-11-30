@@ -748,6 +748,25 @@
 
 **Sources:** none listed.
 
+### Counting the states of the fermionic Fock space in two ways gives the Jacobi triple product
+
+**Remember:** A state is the set of all negative half-integers changed in finitely many places; the charge counts the changes with sign and the energy adds their sizes.
+
+*True by definition. Confidence: medium.* MSC 17B65 (Infinite-dimensional Lie (super)algebras), 05A19, 11P84. arXiv math.QA, math.CO. Level 3: graduate.
+
+**Definition.** A state is a set S of half-integers that contains finitely many positive ones and misses finitely many negative ones. The fermionic Fock space F, or infinite wedge, has one basis vector for each state: the wedge product of vectors vₛ for s in S, in decreasing order. The vacuum is the set of all negative half-integers. The charge of S is the number of its positive elements minus the number of missing negative ones. The energy of S is the sum of the absolute values of these elements.
+
+**Problem.** Counting the basis of F by charge and energy in two ways gives the Jacobi triple product identity ∏ (1 − qⁿ)(1 + zq<sup>n−½</sup>)(1 + z⁻¹q<sup>n−½</sup>) = ∑ zᵐq<sup>m²/2</sup>, with the product over n ≥ 1 and the sum over all integers m. Both sides are formal power series in q<sup>½</sup> with coefficients in ℤ\[z, z⁻¹\].
+
+**How the definition helps.** Each half-integer n − ½ is in S or not, and each −(n − ½) is missing or not; each change adds charge ±1 and energy n − ½. So ∏ (1 + zq<sup>n−½</sup>)(1 + z⁻¹q<sup>n−½</sup>) counts the states. The states of charge m match the partitions. For m &gt; 0 the state of least energy is the vacuum with ½, 3/2, …, m − ½ added, of energy m²/2, and a partition of N says how far to move its elements up, which adds N. So the count is also ∑ zᵐq<sup>m²/2</sup>/∏ (1 − qⁿ) (our own account of a standard proof). The boson–fermion correspondence explains the factor: as a module over the Heisenberg algebra, the charge m part of F is a polynomial ring in x₁, x₂, … with xₙ of energy n.
+
+**Wikipedia:** [Fock space](https://en.wikipedia.org/wiki/Fock_space). It says: “The boson–fermion correspondence identifies certain bosonic and fermionic Fock representations and is a central example of the role of Fock space in representation theory.”
+
+**Sources:**
+
+- [V. G. Kac, Infinite-Dimensional Lie Algebras, third edition, Cambridge University Press, 1990](https://doi.org/10.1017/CBO9780511626234)
+- [V. G. Kac, A. K. Raina and N. Rozhkovskaya, Bombay Lectures on Highest Weight Representations of Infinite Dimensional Lie Algebras, second edition, World Scientific, 2013](https://doi.org/10.1142/8882)
+
 ### Witt brackets inherit Jacobi
 
 **Remember:** Use commutators of operators and Jacobi comes from composition.
@@ -1123,6 +1142,24 @@
 **Sources:**
 
 - [Jean-Louis Loday. Dialgebras (2001).](https://doi.org/10.1007/3-540-45328-8_2)
+
+### The free dendriform algebra on one generator has the planar binary trees as a basis
+
+**Remember:** Split an associative product into a left half ≺ and a right half ≻, with three relations whose sum is the associative law.
+
+*Makes the theorem clean to state or prove.* MSC 17A30 (Nonassociative algebras satisfying other identities), 18M70, 05C05. arXiv math.RA, math.QA. Level 4: research.
+
+**Definition.** A dendriform algebra is a vector space with two bilinear products ≺ and ≻ such that, with x ∗ y = x ≺ y + x ≻ y, (x ≺ y) ≺ z = x ≺ (y ∗ z), (x ≻ y) ≺ z = x ≻ (y ≺ z) and (x ∗ y) ≻ z = x ≻ (y ≻ z). The three relations add up to the associativity of ∗. Example: with I(f) the integral of f from 0 to x, put f ≺ g = f·I(g) and f ≻ g = I(f)·g on continuous functions. A planar binary tree is a rooted tree drawn in the plane in which each inner vertex has two branches above it.
+
+**Problem.** Loday's theorem: the free dendriform algebra on one generator has a basis indexed by the planar binary trees with at least one inner vertex. Its part of degree n, which the products of n copies of the generator span, has dimension the Catalan number (2n)!/(n!(n+1)!). The first values are 1, 2, 5, 14. The free associative algebra on one generator has dimension 1 in each degree.
+
+**How the definition helps.** The relations bring every product to a normal form, and the normal forms are the trees (our own account). Call the generator a. A tree with left part l and right part r stands for l ≻ a ≺ r, with empty parts left out; the second relation says that this needs no brackets, and the other two rewrite every other product. In degree 3 there are 8 products and 3 independent relations, which leaves 5 (our own count). The work is to show that the trees are independent. Loday defines ≺ and ≻ on trees by grafting and checks the relations.
+
+**Paper or page:** [Dialgebras](https://arxiv.org/abs/math/0102053). It says: “The sum of these two operations defines a new operation which is associative. The free dendriform algebra can be described in terms of planar binary trees.”
+
+**Sources:**
+
+- [J.-L. Loday, Dialgebras, in Dialgebras and Related Operads, Lecture Notes in Mathematics 1763, Springer, 2001, 7–66](https://doi.org/10.1007/3-540-45328-8_2)
 
 ### Zinbiel symmetrization is associative
 
@@ -1749,6 +1786,44 @@
 **Sources:**
 
 - [Jean-Louis Koszul, Crochet de Schouten-Nijenhuis et cohomologie, Astérisque S131 (1985) 257–271](http://www.numdam.org/item/?id=AST_1985__S131__257_0)
+
+### Opers on a disc are the operators ∂² − q, and they describe the centre of affine sl₂ at the critical level
+
+**Remember:** An SL₂-oper is a rank 2 bundle with a connection and a line that the connection moves as far as it can.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 17B67 (Kac-Moody (super)algebras; extended affine Lie algebras; toroidal Lie algebras), 14D24, 34M03. arXiv math.QA, math.AG. Level 4: research.
+
+**Definition.** An SL₂-oper on a complex curve has three parts: a vector bundle E of rank 2 with a fixed trivialisation of its determinant; a connection ∇ on E, a rule for differentiating sections, that respects the trivialisation; and a line subbundle L that ∇ moves as far as it can. This means that the map from L to (E/L) ⊗ K that sends s to ∇s modulo L is an isomorphism, where K is the bundle of 1-forms. On a disc with coordinate t, write ∂ = d/dt.
+
+**Problem.** On a disc, every SL₂-oper has a frame, unique up to sign, in which ∇ = ∂ + A with A the matrix with rows (0, q), (1, 0). So the opers on a disc are the operators ∂² − q. Feigin and Frenkel proved that for the affine Lie algebra of sl₂ (the central extension of the loops in sl₂) at the critical level, −2 for the trace form, the centre of the completed enveloping algebra is the algebra of functions on the operators ∂² − q with q a formal Laurent series., that is, on the PGL₂-opers on the punctured disc.
+
+**How the definition helps.** The first statement is a short calculation from the definition (our own). Take a section s of L with s ∧ ∇s equal to the fixed generator of the determinant; it is unique up to sign. In the frame (s, ∇s) the matrix has the stated form, with ∇²s = q·s. Under t = φ(u), q becomes q(φ(u))φ′(u)² − ½S(φ), with S the Schwarzian derivative, so q is not a quadratic differential, and the oper is the object that does not depend on the coordinate. The work is the proof of Feigin and Frenkel, which uses Wakimoto modules.
+
+**Paper or page:** [Lectures on Wakimoto modules, opers and the center at the critical level](https://arxiv.org/abs/math/0210029). It says: “We then use Wakimoto modules to identify the center of the completed universal enveloping algebra of an affine Kac-Moody algebra at the critical level with the algebra of functions on the space of opers for the Langlands dual group on the punctured disc. These results were originally obtained by B. Feigin and the author.”
+
+**Sources:**
+
+- [B. Feigin and E. Frenkel, Affine Kac–Moody algebras at the critical level and Gelfand–Dikii algebras, Int. J. Mod. Phys. A 7, Suppl. 1A (1992), 197–215](https://doi.org/10.1142/S0217751X92003781)
+- [A. Beilinson and V. Drinfeld, Opers, arXiv:math/0501398](https://arxiv.org/abs/math/0501398)
+
+### The roots of affine sl₂ turn the Weyl denominator formula into the Jacobi triple product
+
+**Remember:** Loops in 𝔤, plus a central c that enters \[a tᵐ, b tⁿ\] only when m + n = 0, plus the derivation t·d/dt.
+
+*Makes the theorem clean to state or prove.* MSC 17B67 (Kac-Moody (super)algebras; extended affine Lie algebras; toroidal Lie algebras), 11P84, 17B10. arXiv math.RT, math.QA. Level 4: research.
+
+**Definition.** Let 𝔤 be a simple complex Lie algebra, such as sl₂, the 2 × 2 complex matrices of trace 0. Its loop algebra is the space of Laurent polynomials in t with coefficients in 𝔤. The affine Lie algebra adds a central element c and the derivation d = t·d/dt, with \[a tᵐ, b tⁿ\] = \[a, b\] tᵐ⁺ⁿ plus m⟨a, b⟩c when m + n = 0, where ⟨a, b⟩ is the invariant form of 𝔤. Its roots are the nonzero joint eigenvalues of d and of the diagonal matrices. For sl₂ with roots ±α they are ±α + nδ for all integers n and nδ for n ≠ 0, where δ records the power of t.
+
+**Problem.** The denominator formula of Weyl and Kac for the affine Lie algebra of sl₂ is the Jacobi triple product identity: the product over n ≥ 1 of (1 − qⁿ)(1 − zqⁿ⁻¹)(1 − z⁻¹qⁿ) equals the sum over all integers m of (−1)ᵐ zᵐ q<sup>m(m−1)/2</sup>. For 𝔤 of rank r it gives Macdonald's identities, where the roots nδ give the factor ∏(1 − qⁿ)ʳ.
+
+**How the definition helps.** The denominator formula equates a product over the positive roots with an alternating sum over the Weyl group, and the affine algebra lets it apply to infinitely many roots. Put z = e<sup>−α</sup> and q = e<sup>−δ</sup>. The positive roots α + nδ (n ≥ 0), −α + nδ (n ≥ 1) and nδ (n ≥ 1) give the three factors. The Weyl group is infinite dihedral and gives one term for each m (our own check, also numerically). The derivation d tells the roots α + nδ apart. The work is Kac's proof of the character formula for these algebras.
+
+**Wikipedia:** [Weyl character formula](https://en.wikipedia.org/wiki/Weyl_character_formula), [Affine Lie algebra](https://en.wikipedia.org/wiki/Affine_Lie_algebra), [Macdonald identities](https://en.wikipedia.org/wiki/Macdonald_identities). It says: “Similarly there is a denominator identity for Kac–Moody algebras, which in the case of the affine Lie algebras is equivalent to the Macdonald identities. In the simplest case of the affine Lie algebra of type A₁ this is the Jacobi triple product identity”
+
+**Sources:**
+
+- [V. G. Kac, Infinite-dimensional Lie algebras and Dedekind's η-function, Funct. Anal. Appl. 8 (1974), 68–70](https://doi.org/10.1007/BF02028313)
+- [I. G. Macdonald, Affine root systems and Dedekind's η-function, Invent. Math. 15 (1972), 91–143](https://doi.org/10.1007/BF01418931)
 
 ### Associated varieties make integrable affine vertex algebras C₂-cofinite
 

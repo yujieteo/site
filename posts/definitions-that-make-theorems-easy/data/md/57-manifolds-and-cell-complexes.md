@@ -3700,6 +3700,27 @@
 - [Dror Bar-Natan, On the Vassiliev knot invariants, Topology (1995)](https://doi.org/10.1016/0040-9383(95)93237-2)
 - [Joan S. Birman and Xiao-Song Lin, Knot polynomials and Vassiliev's invariants, Inventiones Mathematicae (1993)](https://doi.org/10.1007/BF01231287)
 
+### Khovanov homology detects the unknot, which is not known for the Jones polynomial
+
+**Remember:** Put a copy of V = ⟨1, x⟩ on every circle of every smoothing, merge by multiplying, split by Δ, and take homology.
+
+*Makes the theorem clean to state or prove.* MSC 57K18 (Homology theories in knot theory (Khovanov, Heegaard-Floer, etc.)), 57K10, 57R58. arXiv math.GT. Level 4: research.
+
+**Definition.** Take a knot diagram with n crossings. Each crossing can be smoothed in two ways, so there are 2ⁿ smoothings, each a set of circles, at the corners of a cube. Let V be the free abelian group on 1 and x. A corner gets one tensor factor V for each circle. Along an edge two circles merge or one splits. A merge maps 1 ⊗ 1 to 1, 1 ⊗ x and x ⊗ 1 to x, and x ⊗ x to 0. A split maps 1 to 1 ⊗ x + x ⊗ 1 and x to x ⊗ x. With signs these maps give a differential, and Khovanov homology is its homology. The reduced version keeps the terms in which a marked circle carries x.
+
+**Problem.** Khovanov homology does not depend on the diagram (Khovanov). A knot in the 3-sphere is the unknot exactly when its reduced Khovanov homology has rank 1 (Kronheimer and Mrowka). For the trefoil the rank is 3. It is not known whether the Jones polynomial, the graded Euler characteristic of Khovanov homology, detects the unknot.
+
+**How the definition helps.** A homology group, unlike a polynomial, can start a spectral sequence, and the rank can only go down along it. Kronheimer and Mrowka build one from reduced Khovanov homology to instanton knot homology, which they identify with sutured instanton homology. That homology was known to have rank more than 1 for every nontrivial knot. Check: the unknot has a diagram with one circle, so its reduced complex is ℤ (our own check). The work is in gauge theory.
+
+**Wikipedia:** [Khovanov homology](https://en.wikipedia.org/wiki/Khovanov_homology). It says: “Although the Khovanov homology detects the unknot, it is not yet known if the Jones polynomial does.”
+
+**Paper or page:** [Khovanov homology is an unknot-detector](https://arxiv.org/abs/1005.4346). It says: “We prove that a knot is the unknot if and only if its reduced Khovanov cohomology has rank 1.”
+
+**Sources:**
+
+- [P. B. Kronheimer and T. S. Mrowka, Khovanov homology is an unknot-detector, Publications Mathématiques de l'IHÉS 113 (2011) 97–208](https://doi.org/10.1007/s10240-010-0030-y)
+- [M. Khovanov, A categorification of the Jones polynomial, Duke Mathematical Journal 101 (2000) 359–426](https://doi.org/10.1215/S0012-7094-00-10131-7)
+
 ### Khovanov’s graded chain groups recover the Jones polynomial
 
 **Remember:** Each circle becomes a space of graded dimension q + q⁻¹.

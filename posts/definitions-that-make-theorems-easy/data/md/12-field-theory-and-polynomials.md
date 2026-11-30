@@ -1632,6 +1632,25 @@
 
 **Sources:** none listed.
 
+### Elementary extensions make it a theorem that exp(−x²) has no elementary antiderivative
+
+**Remember:** Start from the rational functions and adjoin algebraic elements, logarithms and exponentials, finitely many times.
+
+*Makes the theorem clean to state or prove.* MSC 12H05 (Differential algebra), 26A36. arXiv math.AC, math.CA. Level 3: graduate.
+
+**Definition.** A differential field is a field F with an additive map f ↦ f′ such that (fg)′ = f′g + fg′. Its constants are the elements with f′ = 0. An elementary extension of F is reached from F in finitely many steps. Each step adjoins one element t that is algebraic over the field so far, or a logarithm (t′ = u′/u) or an exponential (t′ = u′t) of an element u of the field so far. An elementary function is an element of an elementary extension of the field ℂ(x) of rational functions with the usual derivative.
+
+**Problem.** Liouville's theorem, in Rosenlicht's form: let F be a differential field of characteristic 0, and let f in F have an antiderivative in an elementary extension of F with the same constants. Then f = v′ + ∑ cᵢuᵢ′/uᵢ for some v and nonzero uᵢ in F and constants cᵢ of F. So for rational functions f and g with g not constant, f·exp(g) has an elementary antiderivative exactly when f = a′ + ag′ for a rational function a. For exp(−x²) this asks for 1 = a′ − 2xa, which has no rational solution.
+
+**How the definition helps.** Without the definition, 'no closed form' means nothing, because the allowed steps are not fixed; with it, the claim is about a tower of fields. With F = ℂ(x, t) and t = exp(−x²), comparing the terms of degree 1 in t reduces the theorem to 1 = a′ − 2xa (our own summary). A pole of a of order k gives a′ a pole of order k + 1 that 2xa cannot cancel, so a is a polynomial; if a ≠ 0, 2xa has larger degree than a′ (our own). The work is Liouville's theorem, proved by Liouville in the 1830s; Rosenlicht gave an algebraic proof by induction on the steps.
+
+**Wikipedia:** [Liouville's theorem (differential algebra)](https://en.wikipedia.org/wiki/Liouville%27s_theorem_%28differential_algebra%29). It says: “Liouville's theorem states that if an elementary function has an elementary antiderivative, then the antiderivative can be expressed only using logarithms and functions that are involved, in some sense, in the original elementary function.”
+
+**Sources:**
+
+- [M. Rosenlicht, Integration in finite terms, The American Mathematical Monthly 79 (1972), 963–972](https://doi.org/10.1080/00029890.1972.11993166)
+- [M. Rosenlicht, Liouville's theorem on functions with elementary integrals, Pacific Journal of Mathematics 24 (1968), 153–161](https://doi.org/10.2140/pjm.1968.24.153)
+
 ### Fixed constants preserve solution dimension
 
 **Remember:** A full set of solutions needs no extra constants.
@@ -1953,6 +1972,43 @@
 **Sources:**
 
 - [F. Richman, The fundamental theorem of algebra: a constructive development without choice, Pacific Journal of Mathematics 196 (2000) 213–230](https://doi.org/10.2140/pjm.2000.196.213)
+
+### Resolvent degree turns Bring's reduction of the quintic into the statement RD(5) = 1
+
+**Remember:** RD(n) is the smallest d such that a root of the general polynomial of degree n is a composite of algebraic functions of at most d variables.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 12E12 (Equations in general fields), 12F10, 14E05. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Work over ℂ. The resolvent degree of a finite extension L/K of finitely generated fields is the smallest d with a tower K = K₀ ⊂ K₁ ⊂ … ⊂ Kᵣ such that L embeds in Kᵣ over K and each step adjoins a root of a polynomial whose coefficients lie in a subfield of transcendence degree at most d. RD(n) is the resolvent degree of the extension of ℂ(a₁, …, aₙ) by a root of xⁿ + a₁xⁿ⁻¹ + … + aₙ. So it is the smallest d such that a root is a composite of algebraic functions of at most d variables.
+
+**Problem.** For 2 ≤ n ≤ 5, RD(n) = 1: up to degree 4 by the formulas in radicals, and in degree 5 by Bring's reduction of the quintic to x⁵ + x + a. For every n ≥ 5, RD(n) ≤ n − 4. Brauer proved that RD(n) ≤ n − r for n ≥ (r − 1)! + 1, and Wolfson improved these bounds.
+
+**How the definition helps.** A radical is an algebraic function of one variable, so a formula in radicals is a tower with one variable at each step. Bring's substitution removes the terms x⁴, x³ and x² of a quintic by solving equations of degree at most 3, and a rescaling leaves x⁵ + x + a. In degree n the same steps leave n − 4 parameters (our own summary). The tower matters: in one step the quintic needs two parameters, because the essential dimension of S₅ is 2. Only upper bounds are proved: no proof is known that RD(n) &gt; 1 for any n, and Hilbert's 13th problem asks whether RD(7) = 3.
+
+**Paper or page:** [Tschirnhaus transformations after Hilbert](https://arxiv.org/abs/2001.06515), [Resolvent degree, Hilbert's 13th Problem and geometry](https://arxiv.org/abs/1803.04063). It says: “Let RD(n) denote the minimum d for which there exists a formula for the roots of the general degree n polynomial using only algebraic functions of d or fewer variables.”
+
+**Sources:**
+
+- [R. Brauer, On the resolvent problem, Annali di Matematica Pura ed Applicata 102 (1975), 45–55](https://doi.org/10.1007/BF02410594)
+- [B. Farb and J. Wolfson, Resolvent degree, Hilbert's 13th Problem and geometry, L'Enseignement Mathématique 65 (2020), 303–376](https://doi.org/10.4171/LEM/65-3/4-2)
+
+### Compressions restrict to subgroups, so the general polynomial of degree n needs at least ⌊n/2⌋ parameters
+
+**Remember:** The essential dimension of G is the smallest dimension of a variety with a faithful G-action onto which a faithful linear representation maps densely by a rational map that commutes with G.
+
+*True by definition. Confidence: medium.* MSC 12F10 (Separable extensions, Galois theory), 14L30, 20B30. arXiv math.AG, math.GR. Level 4: research.
+
+**Definition.** Fix a field k of characteristic 0, a finite group G and a faithful linear representation V of G. A compression of V is a rational map that commutes with G from V onto a dense subset of a variety Y on which G acts faithfully. The essential dimension ed(G) is the smallest dimension of such a Y, and it does not depend on V. For the symmetric group Sₙ, ed(Sₙ) is the fewest parameters to which a substitution y = c₀ + c₁x + … + cₙ₋₁xⁿ⁻¹, with each cᵢ rational in the coefficients, reduces the general polynomial of degree n. For example, z = (p/q)y turns y³ + py + q into z³ + mz + m with m = p³/q², so ed(S₃) = 1.
+
+**Problem.** Theorem of Buhler and Reichstein, in characteristic 0. For every n, ed(Sₙ) ≥ ⌊n/2⌋, and ed(Sₙ) ≤ n − 3 for n ≥ 5. Also ed(S₄) = ed(S₅) = 2 and ed(S₆) = 3.
+
+**How the definition helps.** With compressions the essential dimension is monotone: a compression for G is one for each subgroup H, so ed(H) ≤ ed(G) (our own). With substitutions this is not visible. The group Sₙ contains a product of ⌊n/2⌋ copies of ℤ/2, generated by disjoint transpositions. So the lower bound follows from the theorem that this product has essential dimension ⌊n/2⌋, which is where the work is. The upper bound is a compression onto the sets of n points of the projective line up to its automorphisms, a variety of dimension n − 3 (our own summary). The two bounds give ed(S₅) and ed(S₆).
+
+**Wikipedia:** [Essential dimension](https://en.wikipedia.org/wiki/Essential_dimension). It says: “The essential dimension of the symmetric group Sₙ (viewed as an algebraic group over k) is known for n ≤ 5 (for every base field k), for n = 6 (for k of characteristic not 2) and for n = 7 (in characteristic 0).”
+
+**Sources:**
+
+- [J. Buhler and Z. Reichstein, On the essential dimension of a finite group, Compositio Mathematica 106 (1997), 159–179](https://doi.org/10.1023/A:1000144403695)
 
 ### Derivations replace automorphisms in the Galois theory of purely inseparable extensions
 

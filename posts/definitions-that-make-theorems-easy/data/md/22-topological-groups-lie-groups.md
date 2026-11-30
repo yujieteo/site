@@ -829,6 +829,25 @@
 
 **Sources:** none listed.
 
+### The squared Vandermonde density turns integrals over U(n) into integrals over diagonal matrices
+
+**Remember:** The Weyl discriminant is the Jacobian of (g, t) ↦ gtg⁻¹; for U(n) it is the squared Vandermonde product ∏\|tⱼ − tₖ\|².
+
+*True by definition. Confidence: medium.* MSC 22E30 (Analysis on real and complex Lie groups), 28C10, 60B20. arXiv math.RT, math.PR. Level 3: graduate.
+
+**Definition.** Let G be a compact connected Lie group and T a maximal torus, each with its invariant measure of total mass 1. For the unitary group U(n), T is the group of diagonal matrices t with entries t₁, …, tₙ on the unit circle. Every element of G is conjugate to an element of T. The Weyl discriminant D(t) is the determinant of 1 − Ad(t) on the tangent space of G at 1 modulo that of T, where Ad(t) is conjugation by t. It is the Jacobian of the map (gT, t) ↦ gtg⁻¹ from (G/T) × T to G. For U(n), D(t) is the product of \|tⱼ − tₖ\|² over j &lt; k.
+
+**Problem.** The Weyl integration formula: if f is continuous on G and constant on conjugacy classes, the integral of f over G is 1/\|W\| times the integral of f(t)D(t) over T, where W is the Weyl group, of order n! for U(n). So the eigenvalues of a random unitary matrix have density (1/n!) ∏\|tⱼ − tₖ\|² on T. For SU(2), with eigenvalues e<sup>iθ</sup> and e<sup>−iθ</sup>, θ in \[0, π\] has density (2/π) sin²θ.
+
+**How the definition helps.** Since D is a Jacobian, the formula is the change of variables for the map (gT, t) ↦ gtg⁻¹. A matrix with distinct eigenvalues has \|W\| preimages, one for each order of the eigenvalues, and the other matrices have measure 0. The work is to compute the Jacobian. For U(n), Ad(t) multiplies the matrix entry in place (j, k) by tⱼ/tₖ, so D(t) is the product of 1 − tⱼ/tₖ over j ≠ k, and the factors for (j, k) and (k, j) multiply to \|tⱼ − tₖ\|² (our own calculation).
+
+**Wikipedia:** [Weyl integration formula](https://en.wikipedia.org/wiki/Weyl_integration_formula). It says: “In mathematics, the Weyl integration formula, introduced by Hermann Weyl, is an integration formula for a compact connected Lie group G in terms of a maximal torus T.”
+
+**Sources:**
+
+- [H. Weyl, Theorie der Darstellung kontinuierlicher halb-einfacher Gruppen durch lineare Transformationen. I, II, III, Math. Z. 23 (1925), 271–309, and 24 (1926), 328–376 and 377–395](https://doi.org/10.1007/BF01506234)
+- [B. C. Hall, Lie Groups, Lie Algebras, and Representations, 2nd edition, Graduate Texts in Mathematics 222, Springer, 2015](https://doi.org/10.1007/978-3-319-13467-3)
+
 ### The orbital integral of the integer-matrix function counts lattices
 
 **Remember:** Count the bases in which the matrix and its inverse have integer entries.
@@ -862,6 +881,25 @@
 **Sources:**
 
 - [M. R. Bridson and A. Haefliger, Metric Spaces of Non-Positive Curvature, Grundlehren der mathematischen Wissenschaften 319, Springer, 1999](https://doi.org/10.1007/978-3-662-12494-9)
+
+### The Weyl character formula gives the dimension of every irreducible representation as a product
+
+**Remember:** The character is the alternating sum of e<sup>w(λ+ρ)</sup> over the Weyl group, divided by the same sum for λ = 0.
+
+*Makes the theorem clean to state or prove.* MSC 22E46 (Semisimple Lie groups and their representations), 17B10. arXiv math.RT. Level 3: graduate.
+
+**Definition.** The character of a representation V of the unitary group U(n) sends g to the trace of g on V; its values at the diagonal matrices t, with entries t₁, …, tₙ, determine it. The irreducible representations V(λ) are indexed by their highest weights, integers λ₁ ≥ ⋯ ≥ λₙ. The Weyl character formula says that the character of V(λ) at t is a quotient of two n × n determinants, with (j, k) entry tⱼ<sup>λₖ+n−k</sup> above and tⱼ<sup>n−k</sup> below. For a compact connected Lie group it is the sum of sgn(w) e<sup>w(λ+ρ)</sup> over the Weyl group divided by the sum of sgn(w) e<sup>wρ</sup>, with ρ half the sum of the positive roots.
+
+**Problem.** The Weyl dimension formula: the dimension of V(λ) is the product of (λⱼ − λₖ + k − j)/(k − j) over the pairs j &lt; k, and in general the product of ⟨λ + ρ, α⟩/⟨ρ, α⟩ over the positive roots α. For SU(2) the representation of highest weight m has character sin((m + 1)θ)/sin θ and dimension m + 1. For U(3) and λ = (2, 1, 0) the formula gives 2 · 2 · 2 = 8.
+
+**How the definition helps.** The dimension is the character at the identity, but there both determinants are zero. The character is a polynomial in t, so put tⱼ = x<sup>n−j</sup> for a real number x. Then both determinants are Vandermonde determinants, in the numbers x<sup>λₖ+n−k</sup> and x<sup>n−k</sup>, and each is a product of differences. For a pair j &lt; k the quotient of the two factors tends to (λⱼ − λₖ + k − j)/(k − j) as x → 1 (our own calculation). The work is the character formula itself, which Weyl proved with his integration formula.
+
+**Wikipedia:** [Weyl character formula](https://en.wikipedia.org/wiki/Weyl_character_formula). It says: “The specialization is not completely trivial, because both the numerator and denominator of the Weyl character formula vanish to high order at the identity element, so it is necessary to take a limit of the trace of an element tending to the identity, using a version of L'Hôpital's rule.”
+
+**Sources:**
+
+- [H. Weyl, Theorie der Darstellung kontinuierlicher halb-einfacher Gruppen durch lineare Transformationen. I, II, III, Math. Z. 23 (1925), 271–309, and 24 (1926), 328–376 and 377–395](https://doi.org/10.1007/BF01506234)
+- [B. C. Hall, Lie Groups, Lie Algebras, and Representations, 2nd edition, Graduate Texts in Mathematics 222, Springer, 2015](https://doi.org/10.1007/978-3-319-13467-3)
 
 ### A commutative Hecke algebra gives an irreducible spherical representation one line of fixed vectors
 
@@ -1414,6 +1452,25 @@
 **Paper or page:** [The local Langlands conjecture](https://arxiv.org/abs/2510.00632v1). It says: “admits a unique irreducible quotient J(P,σ,ν).”
 
 **Sources:** none listed.
+
+### The Iwahori subgroup has two orbits on the p-adic projective line, so it sees the Steinberg representation
+
+**Remember:** Iwahori: the matrices in GLₙ(ℤₚ) that are upper triangular modulo p; parahoric: block upper triangular modulo p.
+
+*True by definition. Confidence: medium.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 20G25, 20C08. arXiv math.RT, math.NT. Level 4: research.
+
+**Definition.** In GLₙ(ℚₚ), the standard Iwahori subgroup I is the set of matrices in GLₙ(ℤₚ) that are upper triangular modulo p. A parahoric subgroup of GLₙ(ℚₚ) is a conjugate of the inverse image in GLₙ(ℤₚ) of a group of block upper triangular matrices in GLₙ(𝔽ₚ). Write K for GLₙ(ℤₚ), the largest one. For a general reductive group the parahoric subgroups come from the facets of its Bruhat–Tits building.
+
+**Problem.** Let GL₂(ℚₚ) act on the locally constant complex functions on the projective line ℙ¹(ℚₚ). The Steinberg representation is this space modulo the constant functions. It has no nonzero vector fixed by K, and its vectors fixed by I form a line.
+
+**How the definition helps.** The definition makes this an orbit count (our own account). K acts transitively on ℙ¹(ℚₚ), so the K-fixed functions are constant. I is the stabiliser in K of the point (1 : 0) modulo p and has two orbits: the points that reduce to (1 : 0) and the rest. So the I-fixed functions form a plane. Taking vectors fixed by a compact open subgroup is exact, so the quotient has an I-fixed line and no K-fixed vector. The general theorems carry the work. Iwahori and Matsumoto showed that a Chevalley group over a p-adic field is the disjoint union of the double cosets IwI, with w in its affine Weyl group. Borel showed that an irreducible admissible representation has a nonzero I-fixed vector exactly when it is a subquotient of a principal series induced from an unramified character.
+
+**Wikipedia:** [Iwahori subgroup](https://en.wikipedia.org/wiki/Iwahori_subgroup). It says: “Roughly speaking, an Iwahori subgroup of an algebraic group G(K), for a local field K with integers O and residue field k, is the inverse image in G(O) of a Borel subgroup of G(k).”
+
+**Sources:**
+
+- [N. Iwahori and H. Matsumoto, On some Bruhat decomposition and the structure of the Hecke rings of p-adic Chevalley groups, Publ. Math. IHÉS 25 (1965), 5–48](https://doi.org/10.1007/BF02684396)
+- [A. Borel, Admissible representations of a semi-simple group over a local field with vectors fixed under an Iwahori subgroup, Invent. Math. 35 (1976), 233–259](https://doi.org/10.1007/BF01390139)
 
 ### A Tannakian dual group is functorial in automorphisms of G
 

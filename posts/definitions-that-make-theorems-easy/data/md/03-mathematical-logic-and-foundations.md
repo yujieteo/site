@@ -5050,6 +5050,25 @@
 
 - [Brent Cody, Large cardinal ideals (arXiv 2021)](https://arxiv.org/abs/2102.09591v1)
 
+### Martin's Maximum fixes the size of the continuum at ℵ₂, which Martin's axiom leaves open
+
+**Remember:** It is Martin's axiom for ℵ₁ dense sets, asked of every partial order that keeps the stationary subsets of ω₁ stationary, which is the largest class possible.
+
+*Makes the theorem clean to state or prove.* MSC 03E57 (Generic absoluteness and forcing axioms), 03E50, 03E35. arXiv math.LO. Level 4: research.
+
+**Definition.** Let P be a partially ordered set. A subset D is dense if every element of P has an element of D below it. A filter is a nonempty upward-closed subset in which any two elements have a common lower bound. Martin's axiom for ℵ₁ says: if P has no uncountable set of elements, no two with a common lower bound, then for any ℵ₁ dense sets some filter meets them all. Martin's Maximum says the same for every P that preserves stationary sets: subsets of ω₁ that meet every closed unbounded subset, and that must keep this property after forcing with P. For every other P the statement fails, hence the name.
+
+**Problem.** Theorem of Foreman, Magidor and Shelah (1988): Martin's Maximum implies that the continuum 2<sup>ℵ₀</sup> is equal to ℵ₂. They also proved that Martin's Maximum is consistent with the axioms of set theory if the existence of a supercompact cardinal is. Martin's axiom for ℵ₁ implies only that the continuum is at least ℵ₂.
+
+**How the definition helps.** The axiom is stronger when it covers more partial orders. The lower bound needs only Martin's axiom for the finite partial functions from ω to {0, 1}: a filter that meets ℵ₁ suitable dense sets gives a function different from ℵ₁ given ones (our own). The upper bound is the work. It needs partial orders without the countable chain condition, which Martin's Maximum allows; Foreman, Magidor and Shelah prove 2<sup>ℵ₁</sup> = ℵ₂, and 2<sup>ℵ₀</sup> ≤ 2<sup>ℵ₁</sup> (our own account). Asperó and Schindler proved in 2021 that the stronger Martin's Maximum⁺⁺ implies Woodin's axiom (∗) (our own).
+
+**Wikipedia:** [Martin's maximum](https://en.wikipedia.org/wiki/Martin%27s_maximum). It says: “MM implies that the value of the continuum is ℵ₂ and that the ideal of nonstationary sets on ω₁ is ℵ₂-saturated.”
+
+**Sources:**
+
+- [M. Foreman, M. Magidor and S. Shelah, Martin's maximum, saturated ideals, and non-regular ultrafilters. Part I, Ann. of Math. 127 (1988), 1–47](https://doi.org/10.2307/1971415)
+- [D. Asperó and R. Schindler, Martin's Maximum⁺⁺ implies Woodin's axiom (∗), Ann. of Math. 193 (2021), 793–835](https://doi.org/10.4007/annals.2021.193.3.3)
+
 ### Strong extensionality makes simulations unique
 
 **Remember:** Two elements that nothing can tell apart, step by step forever, are equal.

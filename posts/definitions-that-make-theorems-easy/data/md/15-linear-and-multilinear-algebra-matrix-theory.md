@@ -2942,6 +2942,27 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Perron, O. (1907). Zur Theorie der Matrices. Mathematische Annalen 64.](https://doi.org/10.1007/BF01449896)
 
+### Total positivity of an n × n matrix needs only n² of its minors
+
+**Remember:** A matrix is totally positive when the determinant of every square submatrix is positive.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A15. arXiv math.RA, math.CO. Level 2: later undergraduate.
+
+**Definition.** A minor of a matrix is the determinant of the square submatrix on k chosen rows and k chosen columns. A real n × n matrix is totally positive if every minor is positive. The matrix with rows (1, 1) and (1, 2) is totally positive: its five minors are 1, 1, 1, 2 and 1. A minor is initial if its rows are consecutive, its columns are consecutive, and it uses the first row or the first column. Each position is the lower right corner of exactly one initial minor, so there are n² initial minors.
+
+**Problem.** A real n × n matrix is totally positive if and only if its n² initial minors are positive (Gasca and Peña; Fomin and Zelevinsky). The matrix has C(2n, n) − 1 minors in all, where C(2n, n) is the binomial coefficient, so for n = 3 the test uses 9 minors of 19.
+
+**How the definition helps.** The definition asks for every minor, and the theorem shows that n² of them control the rest: every minor is a quotient of two polynomials with positive coefficients in the initial minors (our own summary). For rows (a, b) and (c, d) with determinant Δ, the initial minors are a, b, c and Δ, and d = (Δ + bc)/a. For rows (1, 1, 1), (1, 2, 4), (1, 3, 9) the initial minors are 1, 1, 1, 1, 1, 1, 2, 1 and 2, so the matrix is totally positive (our own check). The formulas come from paths in a planar network. Fock and Goncharov used Lusztig's positivity in other groups to define higher Teichmüller spaces.
+
+**Wikipedia:** [Totally positive matrix](https://en.wikipedia.org/wiki/Totally_positive_matrix). It says: “a totally positive matrix is a square matrix in which all the minors are positive: that is, the determinant of every square submatrix is a positive number.”
+
+**Paper or page:** [Total positivity: tests and parametrizations](https://arxiv.org/abs/math/9912128). It says: “An introduction to total positivity (TP), with the emphasis on efficient TP criteria and parametrizations of TP matrices.”
+
+**Sources:**
+
+- [M. Gasca and J. M. Peña, Total positivity and Neville elimination, Linear Algebra and its Applications 165 (1992), 25–44](https://doi.org/10.1016/0024-3795(92)90226-Z)
+- [S. Fomin and A. Zelevinsky, Total positivity: tests and parametrizations, The Mathematical Intelligencer 22 (2000), 23–33](https://doi.org/10.1007/BF03024444)
+
 ### Preserving the symplectic form forces determinant one
 
 **Remember:** Preserve ω and you preserve its top wedge power, the volume.

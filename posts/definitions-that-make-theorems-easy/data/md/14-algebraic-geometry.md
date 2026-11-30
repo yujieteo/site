@@ -1891,6 +1891,43 @@
 
 - [Jochen Heinloth, Notes on differentiable stacks, Mathematisches Institut, Seminars, Universität Göttingen (2004–05) 1–32](https://math.nyu.edu/~tschinke/WS04/pdf/heinloth.pdf)
 
+### The 2-fibre product of a point with itself over BG is the group G
+
+**Remember:** A point of the 2-fibre product is a point of each factor and an isomorphism between their two images.
+
+*True by definition. Confidence: medium.* MSC 14A20 (Generalizations (algebraic spaces, stacks)), 18N10, 55R10. arXiv math.AG, math.CT. Level 3: graduate.
+
+**Definition.** Let 𝒳, 𝒴 and 𝒵 be categories fibred in groupoids over a category 𝒞, and let f: 𝒳 → 𝒵 and g: 𝒴 → 𝒵 be functors over 𝒞. An object of the 2-fibre product 𝒳 ×<sub>𝒵</sub> 𝒴 over an object U of 𝒞 is a triple (x, y, α): an object x of 𝒳 over U, an object y of 𝒴 over U, and an isomorphism α: f(x) → g(y) over the identity of U. An arrow is a pair of arrows of 𝒳 and 𝒴 over the same arrow of 𝒞 that commutes with the isomorphisms α. The ordinary fibre product asks for f(x) = g(y).
+
+**Problem.** Let G be a topological group and BG the category of principal G-bundles over all spaces. A space X stands for the category of maps U → X. A principal G-bundle P over X gives a functor X → BG, and the trivial bundle gives pt → BG. Then X ×<sub>BG</sub> pt is equivalent to the space P. For X = pt this gives pt ×<sub>BG</sub> pt = G.
+
+**How the definition helps.** An object over U is a map u: U → X with an isomorphism from the pullback of P along u to the trivial bundle U × G. Such an isomorphism is the same as a section of the pullback, that is, a map U → P that lifts u. Only identity arrows lie over the identity of U, so we get the space P (our own check). The isomorphism α holds all the information: the ordinary fibre product of pt with itself over BG is a point (our own). The work is that the triples are universal among squares that commute up to a chosen isomorphism, which the quoted lemma proves.
+
+**Paper or page:** [Categories, Lemma 4.32.3](https://stacks.math.columbia.edu/tag/0040). It says: “an object of 𝒳 ×<sub>𝒮</sub> 𝒴 is a quadruple (U, x, y, f), where U ∈ Ob(𝒞), x ∈ Ob(𝒳<sub>U</sub>), y ∈ Ob(𝒴<sub>U</sub>), and f : F(x) → G(y) is an isomorphism in 𝒮<sub>U</sub>”
+
+**Sources:**
+
+- [G. Laumon and L. Moret-Bailly, Champs algébriques, Springer, 2000](https://doi.org/10.1007/978-3-540-24899-6)
+
+### A variety with rational singularities has the same line bundle cohomology as its resolution
+
+**Remember:** A singularity is rational if the functions on a resolution have no higher cohomology over it.
+
+*Rules out counterexamples. Confidence: medium.* MSC 14B05 (Singularities in algebraic geometry), 14J17, 14E15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let X be a normal variety over a field of characteristic 0. A resolution of X is a proper map f: Y → X from a smooth variety that is an isomorphism over a dense open set. The higher direct image Rⁱf∗𝒪<sub>Y</sub> is the sheaf on X that records the ith cohomology of functions on the preimages of small open sets. X has rational singularities if Rⁱf∗𝒪<sub>Y</sub> = 0 for all i &gt; 0 for one resolution, and then for every resolution. The cone x² + y² + z² = 0 is rational; the cone x³ + y³ + z³ = 0 is not: R¹f∗𝒪<sub>Y</sub> has dimension 1 at the vertex.
+
+**Problem.** Let X be a projective variety with rational singularities over a field of characteristic 0, f: Y → X a resolution and L a line bundle on X. Then Hⁱ(X, L) ≅ Hⁱ(Y, f\*L) for every i, where f\*L is the pullback. This fails for the cubic cone in ℙ³: for L = 𝒪, H¹ is 0 on the cone and has dimension 1 on its resolution. In characteristic 0 rational singularities are Cohen–Macaulay (Kempf), and quotients of smooth affine varieties by finite or reductive groups have rational singularities (Viehweg, Boutot).
+
+**How the definition helps.** The definition is made for this proof. On a normal variety f∗𝒪<sub>Y</sub> = 𝒪<sub>X</sub>, so f∗f\*L = L and Rⁱf∗f\*L = L ⊗ Rⁱf∗𝒪<sub>Y</sub> = 0 for i &gt; 0, and the Leray spectral sequence gives the isomorphism (our own). For the cubic cone, the resolution replaces the vertex by a curve of genus 1, which gives the nonzero R¹f∗𝒪<sub>Y</sub> (our own check). The work is the independence of the resolution and the proofs that given singularities are rational.
+
+**Wikipedia:** [Rational singularity](https://en.wikipedia.org/wiki/Rational_singularity). It says: “a scheme X has rational singularities, if it is normal, of finite type over a field of characteristic zero, and there exists a proper birational map f : Y → X from a regular scheme Y such that the higher direct images of f∗ applied to 𝒪<sub>Y</sub> are trivial.”
+
+**Sources:**
+
+- [G. Kempf, F. Knudsen, D. Mumford and B. Saint-Donat, Toroidal Embeddings I, Lecture Notes in Mathematics 339, Springer, 1973](https://doi.org/10.1007/BFb0070318)
+- [J.-F. Boutot, Singularités rationnelles et quotients par les groupes réductifs, Inventiones Mathematicae 88 (1987), 65–68](https://doi.org/10.1007/BF01405091)
+
 ### Regular local rings are domains, so the components of a regular scheme never cross
 
 **Remember:** At each point the maximal ideal needs only as many generators as the dimension of the local ring.
@@ -2290,6 +2327,42 @@
 **Sources:**
 
 - [Alexander Grothendieck, Techniques de construction et théorèmes d'existence en géométrie algébrique IV, les schémas de Hilbert, Séminaire Bourbaki 6 (1960–1961), exposé 221](http://www.numdam.org/item/SB_1960-1961__6__249_0/)
+
+### The Hilbert scheme of n points of a smooth surface is smooth of dimension 2n
+
+**Remember:** A point of the Hilbert scheme of n points is an ideal whose quotient ring has dimension n.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14C05 (Parametrization (Chow and Hilbert schemes)), 14J10. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let k be an algebraically closed field and R = k\[x, y\]. A point of the Hilbert scheme of n points of the plane is an ideal I of R such that R/I has dimension n over k. For n distinct points, I is the ideal of the polynomials that vanish at them. When points collide, the ideal keeps a direction: (x, y²) and (x², y) are different points for n = 2. For a scheme X, a map from a scheme T to the Hilbert scheme of n points of X is a closed subscheme of T × X whose functions are locally free of rank n over the functions on T.
+
+**Problem.** Fogarty's theorem. Let X be a smooth connected quasi-projective surface over an algebraically closed field. Then the Hilbert scheme of n points of X is smooth and irreducible of dimension 2n. In dimension 3 this fails: the Hilbert scheme of 4 points of 3-space is irreducible of dimension 12, but its tangent space at (x, y, z)² has dimension 18.
+
+**How the definition helps.** The definition by families gives the tangent space at I: the R-linear maps from I to R/I (our own). At I = (x, y²) such a map sends x and y² to any two elements of R/I, which has basis 1, y, so the dimension is 4 = 2n (our own check). At (x, y, z)² the relations between the six generators force their images into the span of x, y, z, so the dimension is 6 · 3 = 18 (our own check). The work is Fogarty's two steps: every point is a limit of n distinct points, and every tangent space has dimension 2n. Together they give smoothness.
+
+**Wikipedia:** [Hilbert scheme](https://en.wikipedia.org/wiki/Hilbert_scheme). It says: “For example, one might expect the Hilbert scheme of d points (more precisely dimension 0, length d subschemes) of a scheme of dimension n to have dimension dn, but if n ≥ 3 its irreducible components can have much larger dimension.”
+
+**Sources:**
+
+- [J. Fogarty, Algebraic families on an algebraic surface, American Journal of Mathematics 90 (1968), 511–521](https://doi.org/10.2307/2373541)
+
+### Cutting and pasting defines a ring in which counting points over a finite field is a homomorphism
+
+**Remember:** Cut a variety into a closed piece and the rest and add the two classes; multiply classes by taking the product of varieties.
+
+*True by definition.* MSC 14C15 ((Equivariant) Chow groups and rings; motives), 14G15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Fix a field k. A variety over k is a space glued from finitely many solution sets of polynomial equations with coefficients in k. The Grothendieck ring K₀(Var<sub>k</sub>) is the abelian group with one generator \[X\] for each variety X and two kinds of relations: \[X\] = \[Y\] when X and Y are isomorphic, and \[X\] = \[Z\] + \[X − Z\] when Z is a closed subvariety of X. The product is \[X\]·\[Y\] = \[X × Y\]. The class of a point is 1, and 𝕃 is the class of the affine line 𝔸¹.
+
+**Problem.** Let k be the finite field 𝔽<sub>q</sub>. Sending \[X\] to the number of points of X with coordinates in 𝔽<sub>q</sub> gives a well-defined ring homomorphism from K₀(Var<sub>k</sub>) to ℤ. Over every field, \[ℙⁿ\] = 1 + 𝕃 + 𝕃² + … + 𝕃ⁿ. So the projective space ℙⁿ has 1 + q + … + qⁿ points over 𝔽<sub>q</sub>.
+
+**How the definition helps.** The ring is given by generators and relations. So a rule that gives a number to each variety is a ring homomorphism as soon as it respects the relations. Counting points does: the points of X are those of Z together with those of X − Z, and a point of X × Y is a pair of points (our own check). For ℙⁿ, a hyperplane is a closed copy of ℙⁿ⁻¹ and its complement is 𝔸ⁿ, with class 𝕃ⁿ, so induction gives the sum (our own). The work moves into the study of the ring itself, which is hard: over ℂ the class 𝕃 is a zero divisor (Borisov, 2014).
+
+**Wikipedia:** [Motivic zeta function](https://en.wikipedia.org/wiki/Motivic_zeta_function). It says: “For example if k is a finite field and A=ℤ is the ring of integers, then μ(X)=\#(X(k)) defines a motivic measure, the counting measure.”
+
+**Sources:**
+
+- [L. Borisov, Class of the affine line is a zero divisor in the Grothendieck ring, arXiv:1412.6194 (2014)](https://arxiv.org/abs/1412.6194)
 
 ### Pure motives are the universal target of Weil cohomologies
 
@@ -2699,6 +2772,24 @@
 
 **Sources:** none listed.
 
+### Chern classes put the Néron–Severi group inside H², so the Picard number is at most the Hodge number of type (1, 1)
+
+**Remember:** NS(X) is line bundles up to algebraic equivalence; over ℂ it is the set of classes in H²(X, ℤ) that line bundles reach.
+
+*True by definition.* MSC 14C22 (Picard groups), 14C30, 14C20. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let X be a smooth projective variety over ℂ. The Picard group Pic(X) is the group of line bundles up to isomorphism. Its subgroup Pic⁰(X) holds the classes that an algebraic family joins to the trivial bundle (algebraic equivalence). The Néron–Severi group is NS(X) = Pic(X)/Pic⁰(X), and its rank ρ(X) is the Picard number. Over ℂ, NS(X) is also the image of the first Chern class c₁ from Pic(X) to H²(X, ℤ).
+
+**Problem.** NS(X) is a finitely generated abelian group, and ρ(X) ≤ h<sup>1,1</sup>(X), the dimension of the part of H²(X, ℂ) of Hodge type (1,1). More exactly, NS(X) is the group of classes in H²(X, ℤ) whose image in H²(X, ℂ) has type (1,1) (Lefschetz). So ρ(ℙ²) = 1, ρ(ℙ¹ × ℙ¹) = 2, and ρ ≤ 20 for a complex K3 surface. In characteristic p NS(X) is still finitely generated (Néron), but some K3 surfaces have ρ = 22.
+
+**How the definition helps.** By GAGA, analytic line bundles are algebraic, so the exponential sequence 0 → ℤ → 𝒪 → 𝒪<sup>×</sup> → 0 gives an exact sequence H¹(X, 𝒪) → Pic(X) → H²(X, ℤ) → H²(X, 𝒪), with c₁ in the middle. So NS(X) lies in H²(X, ℤ), which is finitely generated because X is a compact manifold. The last map is the projection to the (0,2) part, and a real class with no (0,2) part has no (2,0) part, by complex conjugation (our own account). The work is to match the algebraic definition: the image of H¹(X, 𝒪) is exactly Pic⁰(X) (our own).
+
+**Wikipedia:** [Néron–Severi group](https://en.wikipedia.org/wiki/N%C3%A9ron%E2%80%93Severi_group). It says: “The first arrow is the first Chern class on the Picard group c₁: Pic(V) → H²(V, ℤ), and the Neron-Severi group can be identified with its image.”
+
+**Sources:**
+
+- [P. Griffiths and J. Harris, Principles of Algebraic Geometry, Wiley, 1978 (reprinted 1994)](https://doi.org/10.1002/9781118032527)
+
 ### Properness algebraizes holomorphic line bundles
 
 **Remember:** Proper means compact analytically, and compactness is where GAGA works.
@@ -2945,6 +3036,25 @@
 **Paper or page:** [On exact sequences of Hodge theoretic fundamental groups](https://arxiv.org/abs/2503.13307). It says: “Then 𝕍 is of finite monodromy.”
 
 **Sources:** none listed.
+
+### Counting each elliptic curve with weight 1/\|Aut\| gives the moduli stack the Euler characteristic −1/12
+
+**Remember:** A point of the moduli stack is an elliptic curve with its automorphism group, and it counts as 1 over the order of that group.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14D23 (Stacks and moduli problems), 14H52, 11F11. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** An elliptic curve over a base S is a smooth proper family of curves of genus 1 over S with a chosen section. The moduli stack M<sub>1,1</sub> assigns to each S the groupoid of elliptic curves over S and their isomorphisms. Over ℂ every elliptic curve is ℂ/(ℤ + ℤτ) for some τ in the upper half-plane ℍ, and two values of τ give isomorphic curves exactly when a matrix in SL₂(ℤ) carries one to the other. So M<sub>1,1</sub> is the quotient of ℍ by SL₂(ℤ) in which each point keeps its stabiliser, the automorphism group of the curve. Its orbifold Euler characteristic weights each piece by 1 over the order of this group.
+
+**Problem.** The orbifold Euler characteristic of M<sub>1,1</sub> over ℂ is −1/12, the value ζ(−1) of the Riemann zeta function. The j-line ℂ, whose points are the isomorphism classes of elliptic curves, has Euler characteristic 1.
+
+**How the definition helps.** No finite cell complex has Euler characteristic −1/12, so the statement needs the stack. The curve with τ = i has 4 automorphisms, the curve with τ = e<sup>2πi/3</sup> has 6, and all others have 2. The j-line minus these two points has Euler characteristic −1, so the count is −1/2 + 1/4 + 1/6 = −1/12 (our own). A second count agrees: the matrices congruent to the identity modulo 3 form a subgroup of index 24 that acts freely on ℍ, the quotient is a sphere minus 4 points, and −2/24 = −1/12 (our own). The work is that the count does not depend on such choices (our own).
+
+**Wikipedia:** [Moduli stack of elliptic curves](https://en.wikipedia.org/wiki/Moduli_stack_of_elliptic_curves). It says: “Then, the moduli stack of elliptic curves over ℂ is given by the stack quotient ℳ<sub>1,1</sub> ≅ \[SL₂(ℤ)\\𝔥\]”
+
+**Sources:**
+
+- [J. Harer and D. Zagier, The Euler characteristic of the moduli space of curves, Inventiones Mathematicae 85 (1986), 457–485](https://doi.org/10.1007/BF01390325)
+- [R. Hain, Lectures on Moduli Spaces of Elliptic Curves, arXiv:0812.1803](https://arxiv.org/abs/0812.1803)
 
 ### Deligne–Mumford stacks are exactly the stacks with unramified diagonal
 
@@ -3726,6 +3836,25 @@
 
 - [Yevsey Nisnevich, The completely decomposed topology on schemes and associated descent spectral sequences in algebraic K-theory, in: Algebraic K-Theory: Connections with Geometry and Topology, NATO ASI Ser. C 279, Kluwer (1989) 241–342](https://doi.org/10.1007/978-94-009-2399-7_11)
 
+### The trace formula writes every point count as a signed sum of nth powers of finitely many numbers
+
+**Remember:** Points over 𝔽<sub>qⁿ</sub> are the fixed points of the nth power of Frobenius, and traces count fixed points.
+
+*Makes the theorem clean to state or prove.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14G15, 11G25. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let X be a separated scheme of finite type over 𝔽<sub>q</sub>, and X̄ the same equations over an algebraic closure. The Frobenius map F of X̄ raises each coordinate to the qth power, so the fixed points of Fⁿ are the points of X over 𝔽<sub>qⁿ</sub>. For a prime ℓ not dividing q, F acts on the ℓ-adic cohomology groups with compact supports Hⁱ<sub>c</sub>(X̄, ℚ<sub>ℓ</sub>), which are finite-dimensional and 0 unless 0 ≤ i ≤ 2 dim X. The trace formula says that \#X(𝔽<sub>qⁿ</sub>) = ∑ (−1)ⁱ tr(Fⁿ \| Hⁱ<sub>c</sub>(X̄, ℚ<sub>ℓ</sub>)).
+
+**Problem.** The formula holds for every such X and every n ≥ 1 (Grothendieck). So \#X(𝔽<sub>qⁿ</sub>) = ∑ ±αⁿ over the eigenvalues α of F, with sign (−1)ⁱ on Hⁱ<sub>c</sub>. For the line minus the origin, qⁿ − 1 comes from q on H²<sub>c</sub> and 1 on H¹<sub>c</sub>. For an elliptic curve the count is qⁿ + 1 − αⁿ − βⁿ with αβ = q, so the count over 𝔽<sub>q</sub> fixes all others. The curve y² = x³ − x has 4 points over 𝔽₃, with the point at infinity, so α = √−3 and β = −√−3. Its counts over 𝔽₃, 𝔽₉, 𝔽₂₇ and 𝔽₈₁ are 4, 16, 28 and 64.
+
+**How the definition helps.** The trace of the nth power of a matrix is the sum of the nth powers of its eigenvalues, so one list of eigenvalues serves every n. Each fixed point counts once, because the derivative of x ↦ x<sup>q</sup> is 0 and so the graph of Fⁿ meets the diagonal transversally (our own account). For an elliptic curve H¹ has dimension 2, and αβ = q by Poincaré duality (our own). The work is the construction of ℓ-adic cohomology with compact supports and the proof of the formula.
+
+**Wikipedia:** [Grothendieck trace formula](https://en.wikipedia.org/wiki/Grothendieck_trace_formula). It says: “the Grothendieck trace formula expresses the number of points of a variety over a finite field in terms of the trace of the Frobenius endomorphism on its cohomology groups.”
+
+**Sources:**
+
+- [P. Deligne, Cohomologie étale (SGA 4½), Lecture Notes in Mathematics 569, Springer, 1977](https://doi.org/10.1007/BFb0091516)
+- [A. Grothendieck, Cohomologie ℓ-adique et fonctions L (SGA 5), edited by L. Illusie, Lecture Notes in Mathematics 589, Springer, 1977](https://doi.org/10.1007/BFb0096802)
+
 ### Twisting by roots of unity makes Poincaré duality canonical
 
 **Remember:** Twist by roots of unity, and orientations come for free.
@@ -3886,6 +4015,24 @@
 
 - [Yu. I. Manin, The theory of commutative formal groups over fields of finite characteristic, Russian Math. Surveys 18 (1963)](https://doi.org/10.1070/RM1963v018n06ABEH001142)
 - [M. Demazure, Lectures on p-divisible groups, Lecture Notes in Mathematics 302, Springer, 1972](https://doi.org/10.1007/BFb0060741)
+
+### Defining π₁ by finite étale covers gives π₁(Spec ℤ) = 1 and makes π₁ of a finite field ℤ̂
+
+**Remember:** π₁ is the group that permutes the fibres of all finite étale covers at once.
+
+*True by definition.* MSC 14F35 (Homotopy theory and fundamental groups in algebraic geometry), 11R32, 11S20. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** A finite étale cover of a connected Noetherian scheme X is a finite, flat and unramified map Y → X. Fix a geometric point of X, a map to X from Spec of a separably closed field; the fibre of a cover is its finite set of points over it. The étale fundamental group π₁(X) is the group of ways to permute all fibres at once that commute with all maps of covers. It is profinite, and finite étale covers of X are the same as finite sets with a continuous action of π₁(X) (Grothendieck).
+
+**Problem.** For a field k, π₁(Spec k) is the Galois group of a separable closure of k over k. For a finite field it is ℤ̂, the inverse limit of the groups ℤ/n, with the Frobenius map x ↦ x<sup>q</sup> as a topological generator. The group π₁(Spec ℤ) is trivial: every finite étale cover of Spec ℤ is a disjoint union of copies of Spec ℤ.
+
+**How the definition helps.** With covers in the definition, each statement is a list of covers. A connected cover of Spec k is Spec of a finite separable extension, so the first statement is Galois theory. 𝔽<sub>q</sub> has one extension of each degree, with a cyclic Galois group generated by Frobenius (our own account). A connected cover of Spec ℤ is Spec of the ring of integers of a number field of degree n in which no prime ramifies, so its discriminant d is ±1. Minkowski's bound \|d\| ≥ (π/4)ⁿ(nⁿ/n!)² exceeds 1 for n ≥ 2, so the field is ℚ (our own). The work is Grothendieck's theorem and Minkowski's bound.
+
+**Wikipedia:** [Étale fundamental group](https://en.wikipedia.org/wiki/%C3%89tale_fundamental_group). It says: “Essentially by definition, the fundamental group of k can be shown to be isomorphic to the absolute Galois group Gal(k<sup>sep</sup>/k).”
+
+**Sources:**
+
+- [A. Grothendieck and M. Raynaud, Revêtements étales et groupe fondamental (SGA 1), Lecture Notes in Mathematics 224, Springer, 1971](https://doi.org/10.1007/BFb0058656)
 
 ### Defining π₁ by unramified Galois extensions makes the function-field Galois map surjective
 
@@ -4324,6 +4471,24 @@
 
 **Sources:** none listed.
 
+### The exponential in the zeta function of a variety turns point counts into an Euler product
+
+**Remember:** Take exp of ∑ Nₘtᵐ/m; each closed point of degree d then gives the factor 1/(1 − tᵈ).
+
+*True by definition.* MSC 14G10 (Zeta functions and related questions in algebraic geometry (e.g., Birch-Swinnerton-Dyer conjecture)), 11G25, 11M38. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let X be a variety over a finite field 𝔽<sub>q</sub>, and Nₘ the number of points of X with coordinates in 𝔽<sub>qᵐ</sub>. The zeta function of X is the power series Z(X, t) = exp(∑ Nₘtᵐ/m), summed over m ≥ 1. The Frobenius map raises each coordinate to the qth power. A closed point of degree d is a set of d points of X over an algebraic closure that the Frobenius map permutes in one cycle; their coordinates lie in 𝔽<sub>qᵈ</sub>.
+
+**Problem.** Z(X, t) is the product of the factors 1/(1 − tᵈ), one for each closed point of X, where d is its degree. So the coefficient of tⁿ counts the ways to choose closed points, repeats allowed, of total degree n. For the affine line Z = 1/(1 − qt). For projective space Nₘ = 1 + qᵐ + ⋯ + q<sup>nm</sup>, so Z(ℙⁿ, t) = 1/((1 − t)(1 − qt)⋯(1 − qⁿt)).
+
+**How the definition helps.** A closed point of degree d gives d points to Nₘ when d divides m, and none otherwise. So its share of ∑ Nₘtᵐ/m is ∑ d·t<sup>dk</sup>/(dk) = −log(1 − tᵈ), and the exponential makes this 1/(1 − tᵈ). Shares add, so factors multiply; the 1/m and the exponential are chosen for this (our own account). On the affine line the closed points are the irreducible polynomials with leading coefficient 1, and the product is unique factorisation: 1/(1 − qt) counts the qⁿ such polynomials of degree n (our own). The product costs nothing; the work is Dwork's theorem that Z is rational.
+
+**Wikipedia:** [Local zeta function](https://en.wikipedia.org/wiki/Local_zeta_function). It says: “An infinite product formula for Z(X, t) is Z(X, t) = ∏ (1 − t<sup>deg(x)</sup>)⁻¹. Here, the product ranges over all closed points x of X, and deg(x) is the degree of x.”
+
+**Sources:**
+
+- [A. Weil, Numbers of solutions of equations in finite fields, Bulletin of the American Mathematical Society 55 (1949) 497–508](https://doi.org/10.1090/S0002-9904-1949-09219-4)
+
 ### Zeta coefficients count symmetric powers
 
 **Remember:** An effective zero-cycle is a multiset of geometric points fixed by Frobenius.
@@ -4631,6 +4796,25 @@
 - [J. Tate, Rigid analytic spaces, Invent. Math. 12 (1971)](https://doi.org/10.1007/BF01403307)
 - [S. Bosch, U. Güntzer and R. Remmert, Non-Archimedean Analysis, Grundlehren der mathematischen Wissenschaften 261, Springer, 1984](https://doi.org/10.1007/978-3-642-52229-1)
 
+### Coefficients that tend to 0 give a Tate series finitely many zeros on the closed unit disc
+
+**Remember:** Tate series have coefficients that tend to 0, so after scaling each one is a polynomial modulo the elements of size less than 1.
+
+*Rules out counterexamples. Confidence: medium.* MSC 14G22 (Rigid analytic geometry), 32P05, 13F25. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let K be a field that is complete for a nonarchimedean absolute value, one with \|a + b\| ≤ max(\|a\|, \|b\|), such as ℚₚ. The Tate algebra K⟨x⟩ is the ring of power series f = ∑ aₖxᵏ with aₖ in K and \|aₖ\| → 0. These are exactly the series that converge on the closed unit disc \|x\| ≤ 1. The Gauss norm is ‖f‖ = max \|aₖ\|.
+
+**Problem.** Let f ≠ 0 be in K⟨x⟩, and let s be the largest index with \|aₛ\| = ‖f‖. Then f is a unit of K⟨x⟩ times a polynomial of degree s with leading coefficient 1 (Weierstrass preparation). So f has exactly s zeros with \|x\| ≤ 1 in an algebraic closure of K, counted with multiplicity. The largest value of \|f\| on that closed disc is ‖f‖ (maximum modulus principle).
+
+**How the definition helps.** Scale f so that ‖f‖ = 1. Only finitely many coefficients then have absolute value 1, so modulo the elements of absolute value less than 1, f is a nonzero polynomial of degree s. Where this polynomial is not 0, \|f\| = 1 (our own account). The work is Weierstrass division by f with a remainder of degree less than s: completeness makes the corrections converge. The condition excludes log(1 + x), which converges on \|x\| &lt; 1 and vanishes at ζ − 1 for every root of unity ζ of p-power order, so it has infinitely many zeros; its coefficients ±1/k do not tend to 0 (our own example).
+
+**Wikipedia:** [Restricted power series](https://en.wikipedia.org/wiki/Restricted_power_series). It says: “As above, let g be a ξₙ-distinguished series of order s. Then there exist a unique monic polynomial f ∈ T<sub>n−1</sub>\[ξₙ\] of degree s and a unit element u ∈ T<sub>n</sub> such that g = f u.”
+
+**Sources:**
+
+- [J. Tate, Rigid analytic spaces, Inventiones Mathematicae 12 (1971) 257–289](https://doi.org/10.1007/BF01403307)
+- [S. Bosch, U. Güntzer and R. Remmert, Non-Archimedean Analysis, Grundlehren der mathematischen Wissenschaften 261, Springer, 1984](https://doi.org/10.1007/978-3-642-52229-1)
+
 ### Completing a Huber pair does not change its adic spectrum
 
 **Remember:** A continuous valuation cannot tell a ring from its completion.
@@ -4856,6 +5040,25 @@
 
 - [M. Hochster, Prime ideal structure in commutative rings, Trans. Amer. Math. Soc. 142 (1969)](https://doi.org/10.1090/S0002-9947-1969-0251026-X)
 - [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### With admissible covers, every analytic function on the rigid projective line is constant
+
+**Remember:** Only finite covers by affinoid pieces are admissible, so a function on the projective line is two power series that agree on the circle.
+
+*Rules out counterexamples. Confidence: medium.* MSC 14G22 (Rigid analytic geometry), 32P05, 30G06. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let K be a complete nonarchimedean field such as ℚₚ. An affinoid algebra A is a quotient of a Tate algebra K⟨x₁, …, xₙ⟩, the ring of power series whose coefficients tend to 0. The affinoid space Sp A is the set of maximal ideals of A; Sp K⟨x⟩ is the closed unit disc. An affinoid subdomain is a subset, such as {\|f\| ≤ 1} or {\|f\| ≥ 1}, that is an affinoid space through which every map of affinoid spaces into it factors. Here the admissible open sets are the affinoid subdomains and the admissible covers are the finite covers by them.
+
+**Problem.** Glue the discs Sp K⟨x⟩ and Sp K⟨y⟩ along the circles \|x\| = 1 and \|y\| = 1 by y = 1/x. The result is the rigid projective line, and the two discs are an admissible cover of it. Every analytic function on it is constant. On ℙ¹(ℚₚ) with its usual topology this fails: the function that is 1 on \|x\| ≤ 1 and 0 elsewhere is locally a power series.
+
+**How the definition helps.** A function is a pair f = ∑ aₖxᵏ and g = ∑ bₖyᵏ, over k ≥ 0, that agree on the circle. Functions on the circle are the series ∑ cₖxᵏ over all integers k with cₖ → 0 both ways, each in one way, so aₖ = bₖ = 0 for k ≥ 1 (our own account). The step function needs the cover by \|x\| ≤ 1 and \|y\| &lt; 1, which is not admissible: an affinoid piece inside \|y\| &lt; 1 has a largest \|y\| below 1, but \|y\| &lt; 1 has points with \|y\| as close to 1 as we like (our own). The work is Tate's acyclicity theorem: functions glue along admissible covers.
+
+**Wikipedia:** [Rigid analytic space](https://en.wikipedia.org/wiki/Rigid_analytic_space). It says: “The topology on affinoids is subtle, using notions of affinoid subdomains (which satisfy a universality property with respect to maps of affinoid algebras) and admissible open sets (which satisfy a finiteness condition for covers by affinoid subdomains).”
+
+**Sources:**
+
+- [J. Tate, Rigid analytic spaces, Inventiones Mathematicae 12 (1971) 257–289](https://doi.org/10.1007/BF01403307)
+- [S. Bosch, Lectures on Formal and Rigid Geometry, Lecture Notes in Mathematics 2105, Springer, 2014](https://doi.org/10.1007/978-3-319-04417-0)
 
 ### Finite covers detect Galois
 
@@ -5133,6 +5336,24 @@ $$”
 **Sources:**
 
 - [Robin Hartshorne, Generalized divisors on Gorenstein curves and a theorem of Noether, Journal of Mathematics of Kyoto University 26 (1986) 375–386](https://doi.org/10.1215/kjm/1250520873)
+
+### Tame covers obey the Riemann–Hurwitz count, so the affine line in characteristic p has no tame covers
+
+**Remember:** Tame means that no ramification index over the missing points is divisible by p.
+
+*Rules out counterexamples.* MSC 14H30 (Coverings of curves, fundamental group), 14F35, 14G17. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let k be an algebraically closed field of characteristic p &gt; 0, X a smooth projective curve over k, and U the complement of finitely many points. A connected finite étale cover V → U of degree n extends to a map Y → X of smooth projective curves. A point y of Y over a missing point has a ramification index e<sub>y</sub>, the order to which a local coordinate at the missing point vanishes at y. The cover is tame if no e<sub>y</sub> is divisible by p. The tame fundamental group of U is the quotient of π₁(U) that classifies the tame covers.
+
+**Problem.** The tame fundamental group of the affine line over k is trivial: the affine line has no connected tame cover of degree n &gt; 1. Its full π₁ is large. The equation yᵖ − y = x gives a connected étale cover of degree p (Artin–Schreier), wild at ∞. The covers yᵖ − y = xᵐ, for m ≥ 1 prime to p, are infinitely many different covers with group ℤ/p, so π₁ is not topologically finitely generated.
+
+**How the definition helps.** For a tame cover the Riemann–Hurwitz formula has its classical form: 2g(Y) − 2 = n(2g(X) − 2) + ∑ (e<sub>y</sub> − 1). Here X is the projective line, g(X) = 0, and the only missing point is ∞. With r points over ∞, the e<sub>y</sub> add up to n, so 2g(Y) − 2 = −2n + n − r. The left side is at least −2 and r ≥ 1, so n = 1 (our own account). At a wild point the term is larger: for yᵖ − y = x, Y is the y-line, n = p, r = 1, and the term at ∞ is 2p − 2 (our own). The work is the Riemann–Hurwitz formula with its wild term.
+
+**Wikipedia:** [Étale fundamental group](https://en.wikipedia.org/wiki/%C3%89tale_fundamental_group). It says: “The tame fundamental group of some scheme U is a quotient of the usual fundamental group of U which takes into account only covers that are tamely ramified along D, where X is some compactification and D is the complement of U in X. For example, the tame fundamental group of the affine line is zero.”
+
+**Sources:**
+
+- [A. Grothendieck and M. Raynaud, Revêtements étales et groupe fondamental (SGA 1), Lecture Notes in Mathematics 224, Springer, 1971](https://doi.org/10.1007/BFb0058656)
 
 ### Keeping the principal polarization lets the Jacobian determine the curve
 
@@ -6240,6 +6461,24 @@ $$”
 **Sources:**
 
 - [Manfred Einsiedler, Mikhail Kapranov, Douglas Lind, Non-archimedean amoebas and tropical varieties, Journal für die reine und angewandte Mathematik 601 (2006) 139–157, arXiv math/0408311](https://arxiv.org/abs/math/0408311)
+
+### Defining the multiplicity of a crossing as an area makes the tropical Bézout theorem an area count
+
+**Remember:** A tropical curve is the set of points of the plane where the minimum of the linear terms is attained at least twice.
+
+*True by definition. Confidence: medium.* MSC 14T15 (Combinatorial aspects of tropical varieties), 14T10, 14N10. arXiv math.AG, math.CO. Level 3: graduate.
+
+**Definition.** A tropical polynomial in x and y is the minimum of finitely many terms c + ix + jy, with c real and i, j ≥ 0 integers. Its tropical curve is the set of points where at least two terms attain the minimum. It has degree d if every exponent pair (i, j) has i + j ≤ d and (0, 0), (d, 0), (0, d) occur. The weight of an edge is the number of integer steps along the segment of exponent pairs of its minimal terms. The tropical line min(a + x, b + y, c) is three rays from (c − a, c − b), to the east, north and south-west. Tropicalisation turns a polynomial over a valued field into one, with valuations as constants.
+
+**Problem.** The tropical Bézout theorem. Let two tropical curves of degrees d and e meet in finitely many points, none of them a vertex of either curve. Count a crossing of edges with weights m and m′ and shortest integer directions u and v with multiplicity m·m′·\|det(u, v)\|. Then the curves meet in d·e points, counted in this way.
+
+**How the definition helps.** With this multiplicity the theorem is an area count. The union of the curves is the curve of the ordinary sum of the two tropical polynomials, dual to a division of the triangle with vertices (0, 0), (d + e, 0), (0, d + e). The vertices of the two curves give cells of total area d²/2 and e²/2, and each crossing gives a parallelogram of area m·m′·\|det(u, v)\|. The triangle has area (d + e)²/2, so the parallelograms have total area d·e (our own account). The lines with vertices (0, 0) and (2, 1) meet only at (1, 0), with directions (−1, −1) and (1, 0) and determinant 1 (our own check).
+
+**Wikipedia:** [Tropical geometry](https://en.wikipedia.org/wiki/Tropical_geometry). It says: “Equivalently, V(F) is the set of points where the minimum among the terms of F is achieved at least twice.”
+
+**Sources:**
+
+- [J. Richter-Gebert, B. Sturmfels and T. Theobald, First steps in tropical geometry, in Idempotent Mathematics and Mathematical Physics, Contemporary Mathematics 377, American Mathematical Society, 2005, 289–317, arXiv:math/0306366](https://doi.org/10.1090/conm/377/06998)
 
 ### A quasi-compact and quasi-separated scheme has the underlying space of an affine scheme
 
@@ -7841,6 +8080,24 @@ $$”
 
 - [James Carlson, The geometry of the extension class of a mixed Hodge structure](https://doi.org/10.1090/pspum/046.2/927981)
 
+### Pure weight quotients make every morphism of mixed Hodge structures strict, so the category is abelian
+
+**Remember:** Two filtrations, the weights W going up and the Hodge filtration F going down, such that F makes each quotient Wₙ/Wₙ₋₁ a pure Hodge structure of weight n.
+
+*Rules out counterexamples.* MSC 14C30 (Transcendental methods, Hodge theory (algebro-geometric aspects)), 32S35, 18E10. arXiv math.AG. Level 4: research.
+
+**Definition.** A pure Hodge structure of weight n is a finite-dimensional rational vector space H with a splitting of H ⊗ ℂ into subspaces H<sup>p,q</sup>, p + q = n, with complex conjugation exchanging H<sup>p,q</sup> and H<sup>q,p</sup>. A mixed Hodge structure is such a space H with an increasing weight filtration Wₙ of H and a decreasing Hodge filtration Fᵖ of H ⊗ ℂ, such that F induces a pure Hodge structure of weight n on each quotient Wₙ/Wₙ₋₁, with Fᵖ the sum of the H<sup>a,b</sup> with a ≥ p. A morphism is a rational linear map that respects both filtrations. It is strict if f(H) ∩ Wₙ = f(Wₙ) for every n, and the same for each Fᵖ.
+
+**Problem.** Deligne's theorem: every morphism of mixed Hodge structures is strict for both filtrations. So mixed Hodge structures form an abelian category, with the kernels and cokernels of vector spaces. In particular, a bijective morphism is an isomorphism.
+
+**How the definition helps.** For one filtration this fails: the identity of ℚ, from the filtration with W₀ = 0, W₁ = ℚ to the one with W₀ = ℚ, is bijective but not strict (our own). Purity of the weight quotients excludes such maps. Deligne splits H ⊗ ℂ into subspaces I<sup>p,q</sup>, built from W, F and the conjugate of F, with Wₙ ⊗ ℂ the sum of the I<sup>p,q</sup> with p + q ≤ n and Fᵖ the sum of the I<sup>a,b</sup> with a ≥ p (our own account). Every morphism respects these splittings, so it is strict. The work is the construction of the splitting.
+
+**Wikipedia:** [Hodge structure](https://en.wikipedia.org/wiki/Hodge_structure). It says: “Mixed Hodge structures form an abelian category. The kernels and cokernels in this category coincide with the usual kernels and cokernels in the category of vector spaces, with the induced filtrations.”
+
+**Sources:**
+
+- [P. Deligne, Théorie de Hodge II, Publ. Math. Inst. Hautes Études Sci. 40 (1971), 5–57](https://doi.org/10.1007/BF02684692)
+
 ### The Mumford–Tate group turns sub-Hodge structures into invariant subspaces and Hodge endomorphisms into commuting maps
 
 **Remember:** The smallest rational group that contains the action of ℂ<sup>×</sup>.
@@ -8325,6 +8582,24 @@ $$”
 **Sources:**
 
 - [Edward Frenkel, Lectures on the Langlands Program and Conformal Field Theory (2005)](https://arxiv.org/abs/hep-th/0512172)
+
+### The arcs on an irreducible variety form an irreducible space in characteristic 0
+
+**Remember:** An m-jet solves the equations of the variety in polynomials modulo tᵐ⁺¹, and an arc solves them in power series in t.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14E18 (Arcs and motivic integration), 14B05, 12H05. arXiv math.AG. Level 4: research.
+
+**Definition.** Let X be a variety in affine n-space over a field k, cut out by f₁ = … = fᵣ = 0. An m-jet of X is an n-tuple of polynomials in t of degree at most m that satisfies every equation modulo tᵐ⁺¹. The coefficients of the m-jets form the mth jet scheme Xₘ, so X₀ = X and X₁ is the union of the tangent spaces of X. An arc of X is an n-tuple of power series in t that satisfies every equation. The arc space is the inverse limit of the jet schemes under the maps that forget the top coefficient, and its points are the arcs.
+
+**Problem.** Kolchin's theorem. Let X be a variety, not assumed irreducible, over a field of characteristic 0. Then the arc space of X is irreducible exactly when X is irreducible. Jet schemes can be reducible: for the curve y² = x³, X₁ has two components of dimension 2. In characteristic p the theorem fails for the irreducible surface xᵖ = yᵖz.
+
+**How the definition helps.** The theorem needs a space whose points are the arcs. For y² = x³, a 1-jet is a point (x, y) of the curve and a vector (a, b) with 2yb = 3x²a. At the origin every (a, b) is allowed, and this plane is a second component (our own check). Arcs do not see it: an arc through the origin is (u², u³) for a power series u, so its tangent vector is 0 (our own). On xᵖ = yᵖz an arc with y ≠ 0 has z = (x/y)ᵖ, a series in tᵖ, so the arcs in the line x = y = 0 are not all limits of such arcs (our own check). The work is to show, in characteristic 0, that every arc in the singular set is a limit of arcs outside it.
+
+**Paper or page:** [Irreducibility for log arc schemes](https://arxiv.org/abs/1401.5393). It says: “We characterise when the log arc scheme of a fine log scheme (X, M), with X a variety over a field of characteristic zero, is irreducible. This generalises the theorem of Kolchin that the (ordinary) arc scheme of X is irreducible exactly when X is irreducible.”
+
+**Sources:**
+
+- [S. Ishii and J. Kollár, The Nash problem on arc families of singularities, Duke Mathematical Journal 120 (2003), 601–620](https://doi.org/10.1215/S0012-7094-03-12034-7)
 
 ### Generalized pairs make adjunction hold for log canonical centers of any codimension
 
@@ -8862,6 +9137,24 @@ $$”
 - [Christian Haesemeyer, Descent properties of homotopy K-theory, Duke Mathematical Journal 125 (2004) 589–619](https://doi.org/10.1215/S0012-7094-04-12534-5)
 - [Denis-Charles Cisinski, Descente par éclatements en K-théorie invariante par homotopie, Annals of Mathematics 177 (2013) 425–448](https://doi.org/10.4007/annals.2013.177.2.2)
 
+### Compactly supported cohomology in degree i raises weights by at most i
+
+**Remember:** Weight w means that every Frobenius eigenvalue at a point x has absolute value N(x)<sup>w/2</sup>, where N(x) is the size of the residue field.
+
+*Makes the theorem clean to state or prove.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14G15, 11G25. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let X be a scheme of finite type over 𝔽<sub>q</sub> and ℓ a prime not dividing q. An ℓ-adic sheaf ℱ on X has at each closed point x a stalk, a finite-dimensional space over ℚ̄<sub>ℓ</sub>, the algebraic closure of the ℓ-adic numbers, on which Frobenius Frob<sub>x</sub> acts. A lisse sheaf is one that comes from a representation of the étale fundamental group. Let N(x) be the size of the residue field at x, and ι an isomorphism from ℚ̄<sub>ℓ</sub> to ℂ. ℱ is ι-pure of weight w if \|ι(α)\| = N(x)<sup>w/2</sup> for each eigenvalue α of each Frob<sub>x</sub>; pure if this holds for every ι, with w an integer; and mixed of weights ≤ w if a finite filtration has pure quotients of weights ≤ w.
+
+**Problem.** Weil II (Deligne): if f: X → Y is a map of schemes of finite type over 𝔽<sub>q</sub> and ℱ is mixed of weights ≤ w, then each Rⁱf<sub>!</sub>ℱ, the direct image with compact supports, is mixed of weights ≤ w + i. For Y a point and ℱ constant, of weight 0, each Frobenius eigenvalue on Hⁱ<sub>c</sub> of X over an algebraic closure has absolute value q<sup>j/2</sup> with j ≤ i. For an elliptic curve E this gives \|\#E(𝔽<sub>q</sub>) − q − 1\| ≤ 2√q. Weights can drop: on H¹<sub>c</sub> of the punctured line the eigenvalue is 1.
+
+**How the definition helps.** The definition puts every Frobenius eigenvalue on one scale, so a theorem can say how maps move it, for any X and coefficients. For E the eigenvalues α, β on H¹ have absolute value at most √q, and \#E(𝔽<sub>q</sub>) = 1 − α − β + q; for the punctured line, q − 1 is q from H²<sub>c</sub> minus 1 from H¹<sub>c</sub> (our own). The work is Deligne's proof, which reduces to curves.
+
+**Wikipedia:** [Weil conjectures](https://en.wikipedia.org/wiki/Weil_conjectures). It says: “Deligne's theorem states that if f is a morphism of schemes of finite type over a finite field, then Rⁱf<sub>!</sub> takes mixed sheaves of weight ≤ β to mixed sheaves of weight ≤ β + i.”
+
+**Sources:**
+
+- [P. Deligne, La conjecture de Weil. II, Publications Mathématiques de l'IHÉS 52 (1980) 137–252](https://doi.org/10.1007/BF02684780)
+
 ### Counting only finitary sheaves bounds the cohomological dimension by a space part plus a Galois part
 
 **Remember:** Dimension of the space plus dimension of the worst Galois group.
@@ -8917,6 +9210,25 @@ $$”
 
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
 - [V. G. Berkovich, Étale cohomology for non-Archimedean analytic spaces, Publ. Math. Inst. Hautes Études Sci. 78 (1993), 5–161](https://doi.org/10.1007/BF02712916)
+
+### In a smooth proper family the specialisation map is an isomorphism, so point counts modulo p give Betti numbers
+
+**Remember:** The specialisation map takes a class on the special fibre to a small étale neighbourhood and restricts it to a nearby fibre.
+
+*Makes the theorem clean to state or prove.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14F25, 14G15. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let f: X → S be a proper map of Noetherian schemes and ℓ a prime invertible on S. For a geometric point s of S, a point with values in a separably closed field, proper base change makes Hⁱ(X<sub>s</sub>, ℤ/ℓⁿ) of the fibre X<sub>s</sub> the stalk at s of the sheaf Rⁱf∗(ℤ/ℓⁿ). A geometric point t specialises to s if it lies over the strict localisation of S at s, the limit of the étale neighbourhoods of s. A class at s lives on such a neighbourhood and restricts to t: this is the specialisation map Hⁱ(X<sub>s</sub>, ℤ/ℓⁿ) → Hⁱ(X<sub>t</sub>, ℤ/ℓⁿ).
+
+**Problem.** If f is smooth and proper, every specialisation map is an isomorphism, and each Rⁱf∗(ℤ/ℓⁿ) is locally constant. So if X is smooth and projective over ℤ\[1/N\] and p does not divide Nℓ, X modulo p has the same ℓ-adic Betti numbers as the complex manifold X(ℂ). For example, the Grassmannian of planes in 4-space has 1 + q + 2q² + q³ + q⁴ points over 𝔽<sub>q</sub> and Betti numbers 1, 0, 1, 0, 2, 0, 1, 0, 1 over ℂ.
+
+**How the definition helps.** Over Spec ℤ\[1/Nℓ\], the fibre over an algebraic closure of ℚ specialises to the fibre over one of 𝔽ₚ, and Artin's comparison theorem passes to ℂ (our own account). Frobenius eigenvalues on Hⁱ have absolute value q<sup>i/2</sup> (Deligne), so in the trace formula different degrees cannot cancel: a count ∑ aⱼqʲ for every power q of p forces dim H<sup>2j</sup> = aⱼ and no odd cohomology (our own). The work is the two base change theorems. Smoothness is needed: when smooth cubics degenerate to a nodal cubic, H¹ drops from rank 2 to rank 1.
+
+**Paper or page:** [Étale Cohomology, Lemma 59.94.4](https://stacks.math.columbia.edu/tag/0GKD). It says: “Then for every geometric point s̄ of S and every geometric point t̄ of Spec(𝒪<sup>sh</sup><sub>S, s̄</sub>) the specialization map sp : (Rf∗ℱ)<sub>s̄</sub> → (Rf∗ℱ)<sub>t̄</sub> is an isomorphism.”
+
+**Sources:**
+
+- [M. Artin, A. Grothendieck and J.-L. Verdier (eds.), Théorie des topos et cohomologie étale des schémas (SGA 4), Tome 3, Lecture Notes in Mathematics 305, Springer, 1973](https://doi.org/10.1007/BFb0070714)
+- [P. Deligne, La conjecture de Weil. I, Publications Mathématiques de l'IHÉS 43 (1974) 273–307](https://doi.org/10.1007/BF02684373)
 
 ### Linear phases isolate zero fibers
 
@@ -8992,6 +9304,24 @@ $$”
 **Sources:**
 
 - [B. Bhatt and A. Mathew, The arc-topology, Duke Math. J. 170 (2021), no. 9, 1899–1988](https://doi.org/10.1215/00127094-2020-0088)
+
+### The geometric monodromy group of a pure lisse sheaf has a semisimple identity component
+
+**Remember:** Take the image of the geometric fundamental group in GL(V) and close it under polynomial equations.
+
+*Makes the theorem clean to state or prove. Confidence: low.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14D05, 11G25. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let X be a smooth, geometrically connected variety over 𝔽<sub>q</sub>, X̄ the same variety over an algebraic closure, and ℓ a prime not dividing q. A lisse sheaf ℱ on X is a continuous representation of the étale fundamental group π₁(X) on a finite-dimensional space V over ℚ̄<sub>ℓ</sub>, the algebraic closure of the ℓ-adic numbers. Its geometric monodromy group G<sub>geom</sub> is the Zariski closure of the image of π₁(X̄) in GL(V), the smallest subgroup defined by polynomial equations that contains it.
+
+**Problem.** Deligne (Weil II): suppose ℱ is ι-pure: for one isomorphism ι from ℚ̄<sub>ℓ</sub> to ℂ and one real w, each Frobenius eigenvalue α at each closed point x has \|ι(α)\| = N(x)<sup>w/2</sup>, where N(x) is the size of the residue field. Then V is a direct sum of irreducible representations of π₁(X̄), and the identity component of G<sub>geom</sub> is semisimple: its only connected solvable normal subgroup is 1. So in rank 1 G<sub>geom</sub> is finite, and in rank 2 it is finite or contains SL₂. In odd characteristic, the H¹ of the curves y² = x(x − 1)(x − λ) over the λ-line minus 0 and 1 has G<sub>geom</sub> = SL₂.
+
+**How the definition helps.** A connected semisimple subgroup of GL₁ is trivial, and one of GL₂ is trivial or SL₂ (our own). In the example the determinant is trivial on π₁(X̄), and the image is infinite because the curve gets a node at λ = 0 (our own). The work is Deligne's: class field theory makes the largest connected solvable normal subgroup of the identity component unipotent for every lisse sheaf, and purity makes ℱ semisimple on X̄, which kills that subgroup (our own account).
+
+**Wikipedia:** [Weil conjectures](https://en.wikipedia.org/wiki/Weil_conjectures). It says: “An argument of Kazhdan and Margulis shows that the image of the monodromy group acting on E, given by the Picard–Lefschetz formula, is Zariski dense in a symplectic group and therefore has the same invariants, which are well known from classical invariant theory.”
+
+**Sources:**
+
+- [P. Deligne, La conjecture de Weil. II, Publications Mathématiques de l'IHÉS 52 (1980) 137–252](https://doi.org/10.1007/BF02684780)
 
 ### The pro-étale site makes ℓ-adic coefficients genuine sheaves
 
@@ -9575,6 +9905,25 @@ $$”
 **Sources:**
 
 - [Can Yaylali, Derived F-zips, arXiv:2208.01517 (2024), Épijournal de Géométrie Algébrique, Volume 8 (April 11, 2024) epiga:10375](https://arxiv.org/abs/2208.01517v5)
+
+### Forms with logarithmic poles along a normal crossings divisor compute the cohomology of the complement
+
+**Remember:** Allow the forms dz/z along the divisor and nothing worse: both ω and dω have at most simple poles.
+
+*True by definition.* MSC 14F40 (de Rham cohomology and algebraic geometry), 14C30, 32S35. arXiv math.AG, math.CV. Level 4: research.
+
+**Definition.** Let X be a complex manifold and D a divisor with normal crossings: near each point there are coordinates z₁, …, zₙ in which D is the set where z₁z₂⋯zₖ = 0. A logarithmic 1-form is a combination of dz₁/z₁, …, dzₖ/zₖ, dzₖ₊₁, …, dzₙ with holomorphic coefficients. A logarithmic p-form is a sum of wedge products of p logarithmic 1-forms. With the exterior derivative they form the logarithmic de Rham complex Ω<sup>•</sup>(log D) on X.
+
+**Problem.** Deligne's theorem: the cohomology of U = X − D with complex coefficients is the cohomology of X with coefficients in the complex Ω<sup>•</sup>(log D). For X smooth projective, the forms with at most m factors dzᵢ/zᵢ give the classes of weight at most k + m in Hᵏ(U). Example: on the Riemann sphere with D = {0, ∞}, dz/z spans H¹ of the punctured plane, with weight 2.
+
+**How the definition helps.** The definition contains exactly the forms that are needed. Near a point of D, U is a product of k punctured discs and n − k discs, with cohomology the exterior algebra on the classes of the logarithmic forms dzᵢ/zᵢ (our own). The proof is a local check that the logarithmic complex has this cohomology too. Equivalently, ω is logarithmic if ω and dω have at most simple poles along D. Each Ωᵖ(log D) is a vector bundle on X itself, so Hodge theory on compact X applies (our own). The work moves to Hironaka's resolution, which puts a smooth U inside such an X, and to the independence of the weights from X (our own).
+
+**Wikipedia:** [Logarithmic form](https://en.wikipedia.org/wiki/Logarithmic_form). It says: “Deligne proved a holomorphic analog of de Rham's theorem in terms of logarithmic differentials. Namely, Hᵏ(X, Ω<sub>X</sub><sup>•</sup>(log D)) ≅ Hᵏ(X−D, C), where the left side denotes the cohomology of X with coefficients in a complex of sheaves, sometimes called hypercohomology.”
+
+**Sources:**
+
+- [P. Deligne, Équations différentielles à points singuliers réguliers, Lecture Notes in Mathematics 163, Springer, 1970](https://doi.org/10.1007/BFb0061194)
+- [P. Deligne, Théorie de Hodge II, Publ. Math. Inst. Hautes Études Sci. 40 (1971), 5–57](https://doi.org/10.1007/BF02684692)
 
 ### Middle cohomology inherits perfect duality
 
@@ -12346,6 +12695,25 @@ $$”
 
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
 
+### Formal models up to admissible blow-ups are the same as quasi-compact rigid spaces
+
+**Remember:** A formal model is a formal scheme over the valuation ring whose generic fibre, where π is inverted, is the rigid space.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 14D15. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let R be a complete valuation ring of rank 1 with fraction field K, and π a nonzero element with \|π\| &lt; 1. An admissible formal R-scheme is glued from formal spectra Spf A, with A a quotient of R⟨x₁, …, xₙ⟩ (power series whose coefficients tend to 0) by a finitely generated ideal and π not a zero divisor in A. Its generic fibre is the rigid space glued from the affinoid spaces of the algebras A\[1/π\]. A formal model of a rigid space X is such a scheme with generic fibre X. An admissible blow-up is the blow-up of a finitely generated ideal that locally contains a power of π.
+
+**Problem.** Raynaud's theorem: the generic fibre is an equivalence from quasi-compact admissible formal R-schemes, with admissible blow-ups made invertible, to quasi-compact and quasi-separated rigid spaces over K. For example, Spf ℤₚ⟨x⟩ is a formal model of the closed unit disc over ℚₚ, and so is its blow-up in (p, x), with charts Spf ℤₚ⟨x, u⟩/(x − pu) over \|x\| ≤ \|p\| and Spf ℤₚ⟨x, v⟩/(xv − p) over \|p\| ≤ \|x\| ≤ 1.
+
+**How the definition helps.** A rigid space has many formal models, so an equivalence must make some maps of models invertible. Admissible blow-ups keep the generic fibre and change only the fibre modulo π: in the example, a line becomes a line and a projective line that meet in a point (our own example). The work is the converse: after an admissible blow-up, every map of rigid spaces and every finite cover by affinoid pieces comes from formal models (our own account).
+
+**Wikipedia:** [Rigid analytic space](https://en.wikipedia.org/wiki/Rigid_analytic_space). It says: “In particular, he showed that the category of quasi-compact quasi-separated rigid spaces over k is equivalent to the localization of the category of quasi-compact admissible formal schemes over R with respect to admissible formal blow-ups.”
+
+**Sources:**
+
+- [S. Bosch and W. Lütkebohmert, Formal and rigid geometry. I. Rigid spaces, Mathematische Annalen 295 (1993) 291–317](https://doi.org/10.1007/BF01444889)
+- [S. Bosch, Lectures on Formal and Rigid Geometry, Lecture Notes in Mathematics 2105, Springer, 2014](https://doi.org/10.1007/978-3-319-04417-0)
+
 ### On a sheafy analytic affinoid adic space, vector bundles are finite projective modules
 
 **Remember:** Locally free on Spa(A, A<sup>+</sup>) means projective over A.
@@ -14113,6 +14481,25 @@ $$”
 
 - [R. Bott, Homogeneous vector bundles, Ann. of Math. 66 (1957) 203–248](https://doi.org/10.2307/1969996)
 
+### The totally nonnegative Grassmannian is a closed ball, cut into positroid cells
+
+**Remember:** Keep the subspaces whose maximal minors are all nonnegative; a cell records which minors are positive.
+
+*Makes the theorem clean to state or prove.* MSC 14M15 (Grassmannians, Schubert varieties, flag manifolds), 15B48, 05E14. arXiv math.CO, math.AG. Level 4: research.
+
+**Definition.** A k-dimensional subspace of ℝⁿ is the row space of a k × n matrix of rank k. Its Plücker coordinates are the k × k minors of the matrix; another matrix for the same subspace multiplies them all by one nonzero number. The totally nonnegative Grassmannian Gr<sub>≥0</sub>(k, n), or positive Grassmannian, is the set of subspaces whose Plücker coordinates can all be made ≥ 0 at once. A positroid cell is the set of its points whose positive coordinates are a given set. For k = 1 the space is a simplex, and the cells are its open faces.
+
+**Problem.** Each nonempty positroid cell is homeomorphic to an open ball (Postnikov). The whole space Gr<sub>≥0</sub>(k, n) is homeomorphic to a closed ball of dimension k(n − k) (Galashin, Karp and Lam). For example Gr<sub>≥0</sub>(2, 4) has 33 cells: 6, 12, 10, 4 and 1 of dimensions 0, 1, 2, 3 and 4, and 6 − 12 + 10 − 4 + 1 = 1 is the Euler characteristic of a ball.
+
+**How the definition helps.** For k = 1 the theorem is the simplex with its open faces. Gr(2, 4) is the set of points of projective 5-space with p₁₃p₂₄ = p₁₂p₃₄ + p₁₄p₂₃. A set of coordinates is a cell exactly when this equation has a solution positive on the set and 0 off it, and 33 sets pass (our own count). The work is large. Postnikov parametrised each cell by positive weights on a planar network. Galashin, Karp and Lam used a flow from the cyclic shift of the columns that moves the space into its interior and contracts it to a point, which forces a closed ball (our own summary).
+
+**Paper or page:** [The totally nonnegative Grassmannian is a ball](https://arxiv.org/abs/1707.02010). It says: “We prove that three spaces of importance in topological combinatorics are homeomorphic to closed balls: the totally nonnegative Grassmannian, the compactification of the space of electrical networks, and the cyclically symmetric amplituhedron.”
+
+**Sources:**
+
+- [A. Postnikov, Total positivity, Grassmannians, and networks, arXiv:math/0609764 (2006)](https://arxiv.org/abs/math/0609764)
+- [P. Galashin, S. N. Karp and T. Lam, The totally nonnegative Grassmannian is a ball, Advances in Mathematics 397 (2022), 108123](https://doi.org/10.1016/j.aim.2021.108123)
+
 ### Betti-number h-vectors make unimodality a consequence of hard Lefschetz
 
 **Remember:** The h-vector of a polytope is its toric variety's Betti numbers.
@@ -14167,6 +14554,24 @@ $$”
 
 - [J. L. Kass and K. Wickelgren, An arithmetic count of the lines on a smooth cubic surface, Compositio Mathematica 157 (2021) 677–709](https://doi.org/10.1112/S0010437X20007691)
 - [J. Barge and F. Morel, Groupe de Chow des cycles orientés et classe d'Euler des fibrés vectoriels, Comptes Rendus de l'Académie des Sciences, Série I 330 (2000) 287–290](https://doi.org/10.1016/S0764-4442(00)00158-0)
+
+### The wonderful model of the braid arrangement is the moduli space of stable curves of genus 0 with marked points
+
+**Remember:** Record, for each irreducible flat, the direction in which a point of the complement leaves the flat, and take the closure of all these records.
+
+*True by definition. Confidence: medium.* MSC 14N20 (Configurations and arrangements of linear subspaces), 52C35, 14H10. arXiv math.AG, math.CO. Level 4: research.
+
+**Definition.** Take finitely many hyperplanes through 0 in a complex vector space V, meeting only in 0, and let M be the set of points of the projective space ℙ(V) on none of them. A flat is an intersection of some of the hyperplanes. It is irreducible if the linear forms of the hyperplanes through it cannot be split into two nonempty groups whose spans meet only in 0. The wonderful model of De Concini and Procesi is the closure of the image of M in ℙ(V) times the spaces ℙ(V/G), over the irreducible flats G ≠ 0. Equivalently, blow up ℙ(V) along the irreducible flats in order of dimension, points first.
+
+**Problem.** The wonderful model is a smooth projective variety that contains M as an open set. The rest is a divisor with normal crossings, with one smooth component for each irreducible flat G ≠ 0 (De Concini and Procesi). For the hyperplanes x<sub>i</sub> = x<sub>j</sub> in ℂⁿ modulo the constant vectors, with n ≥ 3, the model is the moduli space M̄<sub>0,n+1</sub> of stable curves of genus 0 with n + 1 marked points. For n = 4 it is ℙ² blown up at the 4 points where three of the 6 lines meet, with 6 + 4 = 10 boundary curves.
+
+**How the definition helps.** A closed subset of a product of projective spaces is compact, so the definition gives a compactification at once. The factor ℙ(V/G) records the direction in which a point leaves the flat G (our own remark). The work is the proof that the closure is smooth with normal crossings. For n = 4, the 3 points where only two lines meet are reducible flats, so they are not blown up. A point of M is a list of n distinct numbers up to shift and scaling, that is, n + 1 distinct points of the projective line with the last one at ∞ (our own summary).
+
+**Paper or page:** [On models of the braid arrangement and their hidden symmetries](https://arxiv.org/abs/1406.1304). It says: “The De Concini-Procesi wonderful models of the braid arrangement of type A<sub>n−1</sub> are equipped with a natural S<sub>n</sub> action, but only the minimal model admits an 'hidden' symmetry, i.e. an action of S<sub>n+1</sub> that comes from its moduli space interpretation.”
+
+**Sources:**
+
+- [C. De Concini and C. Procesi, Wonderful models of subspace arrangements, Selecta Math. (N.S.) 1 (1995), 459–494](https://doi.org/10.1007/BF01589496)
 
 ### A Calabi–Yau threefold makes moduli of stable sheaves have virtual dimension zero
 

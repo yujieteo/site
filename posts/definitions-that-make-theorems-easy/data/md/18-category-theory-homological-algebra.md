@@ -1221,6 +1221,24 @@
 - [Francis Borceux, G. M. Kelly, A notion of limit for enriched categories, Bulletin of the Australian Mathematical Society 12 (1975) 49–72](https://doi.org/10.1017/S0004972700023637)
 - [G. M. Kelly, Basic Concepts of Enriched Category Theory, LMS Lecture Note Series 64 (1982); Reprints in Theory and Applications of Categories 10 (2005)](http://www.tac.mta.ca/tac/reprints/articles/10/tr10abs.html)
 
+### Fibred in groupoids makes an object over U the same as a map from U
+
+**Remember:** Every arrow of the base lifts to any object above its target, and an arrow into that object factors through the lift in exactly one way.
+
+*True by definition.* MSC 18D30 (Fibered categories), 14A20. arXiv math.CT, math.AG. Level 3: graduate.
+
+**Definition.** Let p: 𝒮 → 𝒞 be a functor. An object or arrow of 𝒮 lies over its image under p. The category 𝒮 is fibred in groupoids over 𝒞 if two conditions hold. First, for every arrow f: V → U of 𝒞 and every object x over U, some arrow y → x lies over f. Second, for arrows y → x and z → x of 𝒮 and an arrow h: p(z) → p(y) that makes the triangle in 𝒞 commute, exactly one arrow z → y lies over h and makes the triangle in 𝒮 commute. The objects over U and the arrows over the identity of U form a groupoid, the fibre 𝒮(U).
+
+**Problem.** The 2-Yoneda lemma. Let 𝒞/U be the category of arrows V → U, over 𝒞 by V → U ↦ V. Take the functors G: 𝒞/U → 𝒮 over 𝒞, with the natural transformations that lie over identity arrows. Sending G to its value on the identity of U is an equivalence from this category to 𝒮(U).
+
+**How the definition helps.** The two conditions are what the inverse functor needs (our own). Given x over U, choose an arrow to x over each arrow V → U. This defines G on objects, and the second condition defines G on arrows in exactly one way. So an object over U is the same as a map from U to 𝒮. The other definition gives a groupoid for each U, a pullback functor for each arrow and comparison isomorphisms for composites. The work went into the theorem that the two definitions agree (our own).
+
+**Paper or page:** [Categories, Lemma 4.41.2 (2-Yoneda lemma)](https://stacks.math.columbia.edu/tag/004B), [Categories, Definition 4.35.1](https://stacks.math.columbia.edu/tag/003T). It says: “Let 𝒮 → 𝒞 be fibred in groupoids. Let U ∈ Ob(𝒞). The functor Mor<sub>Cat/𝒞</sub>(𝒞/U, 𝒮) ⟶ 𝒮<sub>U</sub> given by G ↦ G(id<sub>U</sub>) is an equivalence.”
+
+**Sources:**
+
+- [A. Vistoli, Notes on Grothendieck topologies, fibered categories and descent theory, arXiv:math/0412512](https://arxiv.org/abs/math/0412512)
+
 ### In Grothendieck fibrations, the coherence of pseudofunctors comes for free
 
 **Remember:** Ask only that pullbacks exist; the universal property picks them and glues them.
@@ -1239,6 +1257,24 @@
 
 - [Alexander Grothendieck, Revêtements étales et groupe fondamental (SGA 1), exposé VI, LNM 224 (1971), arXiv:math/0206203](https://arxiv.org/abs/math/0206203)
 - [Angelo Vistoli, Notes on Grothendieck topologies, fibered categories and descent theory (2004), arXiv:math/0412512](https://arxiv.org/abs/math/0412512)
+
+### The Grothendieck construction of a diagram of categories has the homotopy colimit as its classifying space
+
+**Remember:** The objects are the pairs (c, x) with x in F(c), and a map is a map f of C with a map from F(f)(x) to x′.
+
+*True by definition. Confidence: medium.* MSC 18D30 (Fibered categories), 55U35, 18N50. arXiv math.CT, math.AT. Level 3: graduate.
+
+**Definition.** Let F be a functor from a small category C to small categories. Its Grothendieck construction ∫F has as objects the pairs (c, x) of an object c of C and an object x of F(c). A map (c, x) → (c′, x′) is a map f: c → c′ with a map F(f)(x) → x′ in F(c′). The projection ∫F → C is a coCartesian fibration: the map (f, identity) from (c, x) to (c′, F(f)(x)) is a best lift of f, through which every map out of (c, x) over a composite g∘f factors uniquely over g. A Cartesian fibration is the same with arrows reversed.
+
+**Problem.** Thomason's theorem: the classifying space of ∫F is naturally homotopy equivalent to the homotopy colimit over C of the classifying spaces of the F(c). For a group G acting on a set X, ∫F is the action groupoid, and the theorem gives the Borel construction EG ×<sub>G</sub> X.
+
+**How the definition helps.** The construction makes one category from a diagram, so a homotopy colimit becomes a classifying space. When every F(c) is a set the theorem holds by definition: a string of n maps in ∫F is a string c₀ → ⋯ → cₙ with a point of F(c₀), which is a simplex of the Bousfield–Kan simplicial replacement (our own check). Example: for ∗ ← {a, b} → ∗, ∫F has four objects and four other maps, forming a circle, the homotopy pushout (our own check). For categories the work is Thomason's proof.
+
+**Paper or page:** [coCartesian fibrations and homotopy colimits](https://arxiv.org/abs/2205.13686). It says: “We thereby generalize Thomason's classical result which states that the homotopy colimit of a diagram of categories has the homotopy type of (the classifying space of) the Grothendieck construction of the diagram of categories.”
+
+**Sources:**
+
+- [R. W. Thomason, Homotopy colimits in the category of small categories, Mathematical Proceedings of the Cambridge Philosophical Society 85 (1979) 91–109](https://doi.org/10.1017/S0305004100055535)
 
 ### Defining a functor by a representation gives its action on morphisms for free
 
@@ -2169,6 +2205,25 @@
 **Sources:**
 
 - [The Stacks Project, Sites Modules, Lemma 18.26.1.](https://stacks.math.columbia.edu/tag/0GMW)
+
+### The stack condition glues principal bundles, so bundles on the circle are conjugacy classes
+
+**Remember:** Objects on the sets of a cover, with isomorphisms on overlaps that agree on triple overlaps, glue to one object, and so do arrows.
+
+*True by definition. Confidence: medium.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 14A20, 55R10. arXiv math.AG, math.CT. Level 3: graduate.
+
+**Definition.** Let 𝒮 be a category fibred in groupoids over topological spaces, with a groupoid 𝒮(U) for each space U and restriction to open subsets. Then 𝒮 is a stack if, for every open cover {Uᵢ} of every U, two things glue. Arrows: isomorphisms between two objects over U, given on each Uᵢ and equal on overlaps, come from exactly one isomorphism over U. Objects: objects xᵢ over Uᵢ with isomorphisms φᵢⱼ: xᵢ → xⱼ on overlaps such that φᵢₖ = φⱼₖφᵢⱼ on triple overlaps (a descent datum) come from an object over U. The stackification of 𝒮 is the stack of objects that are locally in 𝒮, with the sheafified arrows.
+
+**Problem.** Let G be a topological group. Principal G-bundles, spaces over U with a G-action that look locally like V × G → V, form a stack BG. For a discrete group G, the principal G-bundles on the circle correspond, up to isomorphism, to the conjugacy classes of G. So for G not trivial the trivial bundles alone are not a stack, and their stackification is BG.
+
+**How the definition helps.** A bundle is defined by a local condition, so objects glue (our own). Cover the circle by two arcs. Over an arc every bundle of a discrete group is trivial. The arcs overlap in two intervals, so a descent datum is a pair (g, h) in G. New trivialisations change (g, h) to (bga⁻¹, bha⁻¹), so g⁻¹h changes to a conjugate, and its class is the only invariant (our own count). In algebraic geometry the gluing of objects is the hard part: it is descent for modules along faithfully flat maps (our own).
+
+**Paper or page:** [Stacks, Definition 8.4.1](https://stacks.math.columbia.edu/tag/026F), [Stacks, Lemma 8.9.1](https://stacks.math.columbia.edu/tag/02ZP). It says: “for any covering 𝒰 = {fᵢ : Uᵢ → U}<sub>i ∈ I</sub> of the site 𝒞, any descent datum in 𝒮 relative to 𝒰 is effective.”
+
+**Sources:**
+
+- [A. Vistoli, Notes on Grothendieck topologies, fibered categories and descent theory, arXiv:math/0412512](https://arxiv.org/abs/math/0412512)
+- [G. Laumon and L. Moret-Bailly, Champs algébriques, Springer, 2000](https://doi.org/10.1007/978-3-540-24899-6)
 
 ### Defining K₀ of triangulated categories by triangles makes shifts negate classes
 
@@ -4744,6 +4799,25 @@
 
 - [Jacob Lurie, Higher Topos Theory, Annals of Mathematics Studies 170 (2009), arXiv:math/0608040](https://arxiv.org/abs/math/0608040)
 
+### Inner horn fillers are composites: unique in a nerve, unique up to a contractible choice in a quasi-category
+
+**Remember:** Ask every inner horn for a filler: exactly one filler gives the nerve of a category, at least one gives a quasi-category.
+
+*True by definition.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 55U10. arXiv math.CT, math.AT. Level 3: graduate.
+
+**Definition.** A simplicial set X has a set of n-simplices for each n ≥ 0 (points, arrows, triangles and so on) with face and degeneracy maps. The horn Λᵏ\[n\] is the boundary of the n-simplex Δ\[n\] without the face opposite the vertex k. It is inner if 0 &lt; k &lt; n. A quasi-category is a simplicial set in which every inner horn has a filler: each map Λᵏ\[n\] → X with 0 &lt; k &lt; n extends to Δ\[n\]. For n = 2 the horn is two arrows f: x → y and g: y → z, and a filler is a triangle whose third side is a composite of g and f.
+
+**Problem.** The nerve of a category, whose n-simplices are the strings of n composable arrows, is a quasi-category in which every inner horn has exactly one filler. Conversely, a simplicial set with this property is isomorphic to the nerve of a category. In every quasi-category X the restriction map Fun(Δ\[2\], X) → Fun(Λ¹\[2\], X) is a trivial Kan fibration, so the composites of two arrows form a contractible space (Joyal).
+
+**How the definition helps.** So a quasi-category is a nerve with 'exactly one filler' weakened to 'at least one'. In a nerve the filler for n = 2 is g∘f, and the unique fillers for n = 3 give (h∘g)∘f = h∘(g∘f) (our own check). Outer horns are left out on purpose. In a nerve, a filler of the outer horn made of f: x → y and the identity of x is a left inverse of f, so all horns fill only for a groupoid. The work moves into Joyal's theorem.
+
+**Wikipedia:** [Quasi-category](https://en.wikipedia.org/wiki/Quasi-category). It says: “The nerve of a category is a quasi-category with the extra property that the filling of any inner horn is unique. Conversely a quasi-category such that any inner horn has a unique filling is isomorphic to the nerve of some category.”
+
+**Sources:**
+
+- [J. M. Boardman and R. M. Vogt, Homotopy Invariant Algebraic Structures on Topological Spaces, Lecture Notes in Mathematics 347, Springer, 1973](https://doi.org/10.1007/BFb0068547)
+- [A. Joyal, Quasi-categories and Kan complexes, Journal of Pure and Applied Algebra 175 (2002) 207–222](https://doi.org/10.1016/S0022-4049(02)00135-4)
+
 ### Marked simplicial sets make Cartesian fibrations exactly the fibrant objects
 
 **Remember:** Mark the edges that should be Cartesian, and the model structure can see them.
@@ -7276,6 +7350,25 @@
 
 - [B. Toën, The homotopy theory of dg-categories and derived Morita theory, Invent. Math. 167 (2007) 615–667](https://doi.org/10.1007/s00222-006-0025-y)
 
+### Keeping the homotopy of a contraction gives a formula for the differential after a perturbation
+
+**Remember:** A contraction is a small complex M inside a large complex N, a projection p back to M, and a homotopy h between the identity of N and the projection onto M.
+
+*True by definition. Confidence: medium.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 55U15, 16E45. arXiv math.AT, math.KT. Level 4: research.
+
+**Definition.** A contraction of a chain complex N with differential d onto a complex M with differential d<sub>M</sub> is a pair of chain maps i: M → N and p: N → M with pi = 1, with a map h: N → N of degree +1 such that ip − 1 = dh + hd, hh = 0, hi = 0 and ph = 0. So the homotopy h is part of the data. A perturbation is a map δ: N → N of degree −1 with (d + δ)² = 0. It is small if the series A = δ + δhδ + δhδhδ + ⋯ has finitely many nonzero terms on each element, for example when δh is nilpotent.
+
+**Problem.** The perturbation lemma: let δ be a small perturbation of N. Then d<sub>M</sub> + pAi is a differential on M, and the maps i + hAi, p + pAh and h + hAh form a contraction of N with the differential d + δ onto M with the differential d<sub>M</sub> + pAi. So the homology of N for d + δ is the homology of M for d<sub>M</sub> + pAi.
+
+**How the definition helps.** The theorem gives formulas because h is part of the definition; knowing only that M and N have the same homology, one cannot follow a change of d to M. The term pδhδi goes into N, applies δ, goes back with h, applies δ again and projects to M. The proof is a direct check with the series A (our own). Without the side conditions the formulas still give a differential, chain maps and a homotopy, but pi = 1 can fail (our own; checked on random examples). The work moves to finding a simple h and proving that δ is small, usually with a filtration that δ lowers and h keeps (our own).
+
+**Paper or page:** [Algebraic Morse theory and homological perturbation theory](https://arxiv.org/abs/1311.5803). It says: “We show that the main result of algebraic Morse theory can be obtained as a consequence of the perturbation lemma of Brown and Gugenheim.”
+
+**Sources:**
+
+- [V. K. A. M. Gugenheim, On the chain-complex of a fibration, Illinois J. Math. 16 (1972), 398–414](https://doi.org/10.1215/ijm/1256065766)
+- [M. Crainic, On the perturbation lemma, and deformations, 2004, arXiv:math/0403266](https://arxiv.org/abs/math/0403266)
+
 ### Morita equivalence lets a thick generating subcategory replace the whole dg category
 
 **Remember:** Morita equivalence sees only what thick closure can build.
@@ -8655,6 +8748,24 @@
 - [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 - [P. Balmer and G. Favi, Gluing techniques in triangular geometry, Q. J. Math. 58 (2007) 415–441](https://doi.org/10.1093/qmath/ham002)
 
+### The degree zero cohomology of Kontsevich's graph complex is the Grothendieck–Teichmüller Lie algebra
+
+**Remember:** Graphs with all vertices of at least three edges, in degree 2(v − 1) − e, with a differential that splits one vertex into two.
+
+*Makes the theorem clean to state or prove.* MSC 18G85 (Graph complexes and graph homology), 53D55, 18M70. arXiv math.QA, math.AT. Level 4: research.
+
+**Definition.** Kontsevich's graph complex GC₂ is a complex of vector spaces over ℚ. It is spanned by connected graphs in which every vertex has at least three edges. Each graph carries an ordering of its edges, and an odd permutation of the ordering changes its sign; so a graph with a symmetry that permutes its edges oddly is 0. A graph with v vertices and e edges has degree 2(v − 1) − e. The differential, of degree 1, sends a graph to the signed sum of the graphs made by splitting one vertex into two joined by a new edge. Inserting one graph into a vertex of another gives a Lie bracket.
+
+**Problem.** Willwacher's theorem: the cohomology of GC₂ in degree 0 is isomorphic, as a Lie algebra, to the Grothendieck–Teichmüller Lie algebra 𝔤𝔯𝔱₁. This is Drinfeld's Lie algebra of Lie series in two variables that satisfy an antisymmetry, a hexagon and a pentagon equation. For example the tetrahedron, with 4 vertices and 6 edges, has degree 0 and is a cocycle, and its class corresponds to the element σ₃ of 𝔤𝔯𝔱₁.
+
+**How the definition helps.** The definition is combinatorial, so a cocycle can be checked by hand. Splitting a vertex of the tetrahedron always leaves a vertex with fewer than three edges, so the differential is 0. Every symmetry permutes its six edges evenly, so the graph is not 0 (our own check). For j ≥ 2 the wheel with 2j + 1 spokes is not a cocycle by itself, but σ<sub>2j+1</sub> corresponds to a cocycle that contains it. The theorem is far from the definition: Willwacher's proof goes through the deformations of the Gerstenhaber operad, the homology of the little 2-discs operad (our own summary).
+
+**Paper or page:** [M. Kontsevich's graph complex and the Grothendieck-Teichmueller Lie algebra](https://arxiv.org/abs/1009.1654). It says: “We show that the zeroth cohomology of M. Kontsevich's graph complex is isomorphic to the Grothendieck-Teichmueller Lie algebra grt₁. The map is explicitly described.”
+
+**Sources:**
+
+- [T. Willwacher, M. Kontsevich's graph complex and the Grothendieck–Teichmüller Lie algebra, Inventiones mathematicae 200 (2015), 671–760](https://doi.org/10.1007/s00222-014-0528-x)
+
 ### Defining bimonads through their algebras makes those algebras tensor together
 
 **Remember:** The bimonad's tensor product already lives on its algebras.
@@ -9055,6 +9166,25 @@
 
 - [Frobenius Monoidal Functors of Dijkgraaf-Witten Categories and Rigid Frobenius Algebras](https://arxiv.org/abs/2303.04493v2)
 
+### Making Drinfeld centres trivial turns non-degenerate braided fusion categories into a group
+
+**Remember:** Two categories are Witt equivalent when they agree after each is multiplied by a Drinfeld centre.
+
+*True by definition.* MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 18M15, 11E81. arXiv math.QA, math.CT. Level 4: research.
+
+**Definition.** Work over an algebraically closed field of characteristic 0. A fusion category is a semisimple tensor category with finitely many simple objects, duals and a simple unit. A braiding is a natural isomorphism X ⊗ Y → Y ⊗ X satisfying the hexagon axioms. It is non-degenerate if the unit is the only simple object whose double braiding with every Y is the identity. The Drinfeld centre Z(A) of a fusion category A has as objects the objects X of A with a compatible natural isomorphism X ⊗ Y → Y ⊗ X; it is non-degenerate braided. C and D are Witt equivalent if C ⊠ Z(A) ≃ D ⊠ Z(B) as braided categories for some fusion categories A, B; here ⊠ is the Deligne product.
+
+**Problem.** Witt classes form an abelian group under ⊠. The inverse of the class of C is C with the reversed braiding, and a category lies in the unit class exactly when it is a Drinfeld centre (Davydov, Müger, Nikshych and Ostrik).
+
+**How the definition helps.** Let C′ be C with the reversed braiding. Müger proved C ⊠ C′ ≃ Z(C). Drinfeld centres are trivial by definition, so C′ is the inverse of C. This copies the Witt group of quadratic forms, where q ⊕ (−q) is hyperbolic. The work is Müger's equivalence, and the proof that only centres are trivial, which uses étale algebras.
+
+**Paper or page:** [The Witt group of non-degenerate braided fusion categories](https://arxiv.org/abs/1009.2117). It says: “We give a characterization of Drinfeld centers of fusion categories as non-degenerate braided fusion categories containing a Lagrangian algebra. Further we study the quotient of the monoid of non-degenerate braided fusion categories modulo the submonoid of the Drinfeld centers and show that its formal properties are similar to those of the classical Witt group.”
+
+**Sources:**
+
+- [A. Davydov, M. Müger, D. Nikshych and V. Ostrik, The Witt group of non-degenerate braided fusion categories, Journal für die reine und angewandte Mathematik 677 (2013) 135–177](https://doi.org/10.1515/crelle.2012.014)
+- [M. Müger, On the structure of modular categories, Proceedings of the London Mathematical Society 87 (2003) 291–308](https://doi.org/10.1112/S0024611503014187)
+
 ### Modularity prevents singular torus rotation
 
 **Remember:** A transparent extra color gives the torus rotation a redundant row.
@@ -9240,6 +9370,25 @@
 
 - [G. S. H. Cruttwell, M. A. Shulman, A unified framework for generalized multicategories, Theory Appl. Categ. 24 (2010) 580–655, arXiv:0907.2460](https://arxiv.org/abs/0907.2460)
 
+### Algebras over the homology of the moduli spaces of genus 0 curves are solutions of the WDVV equations
+
+**Remember:** A hypercommutative algebra has one symmetric product of n elements for each n ≥ 2, given by the fundamental class of the space of stable genus 0 curves with n + 1 marked points.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 18M70 (Algebraic operads, cooperads, and Koszul duality), 14H10, 53D45. arXiv math.AG, math.QA. Level 4: research.
+
+**Definition.** A stable curve of genus 0 with n + 1 marked points is a tree of projective lines with n + 1 distinct marked points, where each line has at least three points that are marked or meet another line. These curves form the moduli space M̄<sub>0,n+1</sub>, a compact complex manifold of dimension n − 2. Their rational homology, with the maps that glue the last marked point of one curve to a marked point of another, is the hypercommutative operad. In an algebra over it, the fundamental class of M̄<sub>0,n+1</sub> gives a symmetric operation (x₁, …, xₙ) of degree 2(n − 2).
+
+**Problem.** Getzler: the operations (x₁, …, xₙ) generate the operad, and all relations follow from ∑ ±((a, b, x<sub>S</sub>), c, x<sub>T</sub>) = ∑ ±(a, (b, c, x<sub>S</sub>), x<sub>T</sub>), with both sums over the splittings of x₁, …, xₙ into two groups, n ≥ 0. Kontsevich and Manin: on a finite-dimensional graded vector space over ℚ with a nondegenerate symmetric pairing, such an algebra with ⟨(x₁, …, xₙ), xₙ₊₁⟩ symmetric in all entries is the same as a formal power series with terms of degree at least 3 that solves the WDVV equations.
+
+**How the definition helps.** M̄<sub>0,4</sub> is the projective line, and its three points where the curve breaks are homologous. Pulled back to M̄<sub>0,n+1</sub>, this gives the relations; for n = 0 it says that (a, b) is associative. The series is the sum over n ≥ 2 of ⟨(x, …, x), x⟩/(n + 1)!, and WDVV says that the sum over m of (a, b, t, …, t)/m!, with m entries t, is an associative product for every t (our own summary). The work is Keel's theorem that the boundary divisors generate the cohomology of M̄<sub>0,n+1</sub>, with relations from M̄<sub>0,4</sub> and from divisors that do not meet.
+
+**Paper or page:** [Operads and moduli spaces of genus 0 Riemann surfaces](https://arxiv.org/abs/alg-geom/9411004), [Gromov-Witten classes, quantum cohomology, and enumerative geometry](https://arxiv.org/abs/hep-th/9402147). It says: “We study a pair of dual operads which arise in the study of moduli spaces of pointed genus 0 curves (this duality is similar to that between commutative and Lie algebras). These operads are both quadratic, and even Koszul, and arise in the theory of quantum cohomology.”
+
+**Sources:**
+
+- [M. Kontsevich and Yu. Manin, Gromov–Witten classes, quantum cohomology, and enumerative geometry, Communications in Mathematical Physics 164 (1994), 525–562](https://doi.org/10.1007/BF02101490)
+- [E. Getzler, Operads and moduli spaces of genus 0 Riemann surfaces, in The Moduli Space of Curves, Progress in Mathematics 129, Birkhäuser, 1995, 199–230](https://doi.org/10.1007/978-1-4612-4264-2_8)
+
 ### Formality of the little disks operad makes every Poisson n-algebra quantizable
 
 **Remember:** Once Eₙ equals its homology, Poisson data are already Eₙ data.
@@ -9386,6 +9535,27 @@
 **Sources:**
 
 - [Peter T. Johnstone, Fibrations and partial products in a 2-category, Applied Categorical Structures 1 (1993) 141–179](https://doi.org/10.1007/BF00880041)
+
+### The Gray tensor product makes pseudonatural transformations the internal hom of 2-categories
+
+**Remember:** A 2-functor out of A ⊗ B is a 2-functor from A into the 2-category of 2-functors out of B and pseudonatural transformations.
+
+*True by definition. Confidence: medium.* MSC 18N10 (2-categories, bicategories, double categories), 18D15, 18N20. arXiv math.CT. Level 4: research.
+
+**Definition.** A strict 2-category has objects, arrows, and 2-cells between parallel arrows. A pseudonatural transformation between 2-functors F, G: B → C gives an arrow F(b) → G(b) for each object b and an invertible 2-cell in the naturality square of each arrow of B, with coherence conditions. Ps(B, C) is the 2-category of 2-functors, pseudonatural transformations and the maps between these. The Gray tensor product A ⊗ B has arrows (f, b) and (a, g) for arrows f: a → a′ of A and g: b → b′ of B, and an invertible 2-cell between (f, b′)∘(a, g) and (a′, g)∘(f, b) for each such pair.
+
+**Problem.** The Gray tensor product makes the category of strict 2-categories and 2-functors symmetric monoidal closed, with internal hom Ps(B, C) (Gray; Gordon, Power and Street). For the category 𝟚 with one arrow 0 → 1, 𝟚 × 𝟚 is a commuting square and 𝟚 ⊗ 𝟚 is a square filled by an invertible 2-cell.
+
+**How the definition helps.** The relations of A ⊗ B are chosen so that a 2-functor A ⊗ B → C is the same as a 2-functor A → Ps(B, C). So the internal hom is Ps(B, C) by construction. For the cartesian product the internal hom has only strict natural transformations, whose squares commute exactly. Check: a 2-functor 𝟚 → Ps(𝟚, C) is a pseudonatural transformation between two arrows of C, that is a square with an invertible 2-cell (our own check). The work is the proof that ⊗ is associative and symmetric.
+
+**Wikipedia:** [3-category](https://en.wikipedia.org/wiki/3-category). It says: “The Gray tensor product f ⊗ g weakens this so that we merely have a 2-morphism from u to v. Some authors require this 2-morphism to be an isomorphism, amounting to replacing lax with pseudo in the theory.”
+
+**Paper or page:** [The Gray tensor product via factorisation](https://arxiv.org/abs/1508.07789). It says: “We show that this factorisation can be obtained without using a concrete presentation of the Gray tensor product, but merely its defining universal property, and use it to give another proof that the Gray tensor product forms part of a symmetric monoidal structure.”
+
+**Sources:**
+
+- [J. W. Gray, Formal Category Theory: Adjointness for 2-Categories, Lecture Notes in Mathematics 391, Springer, 1974](https://doi.org/10.1007/BFb0061280)
+- [R. Gordon, A. J. Power and R. Street, Coherence for tricategories, Memoirs of the American Mathematical Society 117 no. 558 (1995)](https://doi.org/10.1090/memo/0558)
 
 ### Clubs over the lax slice map fully faithfully to monads
 
@@ -9885,6 +10055,25 @@
 
 - [Jacob Lurie, Higher Topos Theory, Annals of Mathematics Studies 170 (2009), arXiv:math/0608040 (shape theory)](https://arxiv.org/abs/math/0608040)
 
+### Completeness makes taking vertices an equivalence from complete Segal spaces to quasi-categories
+
+**Remember:** A Segal space is complete when its space of objects is its space of equivalences.
+
+*Rules out counterexamples. Confidence: medium.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 55U35, 18N40. arXiv math.AT, math.CT. Level 4: research.
+
+**Definition.** A simplicial space X has a simplicial set Xₙ for each n ≥ 0, with face and degeneracy maps. It is a Segal space if it is Reedy fibrant, a technical condition, and for n ≥ 2 the map from Xₙ to the fibre product of n copies of X₁ over X₀ is a weak homotopy equivalence. So X₀ is a space of objects, X₁ a space of arrows, and X₂ gives composition up to homotopy. An arrow is an equivalence if it has an inverse up to homotopy. A Segal space is complete if the degeneracy map from X₀ to the space of equivalences in X₁ is a weak homotopy equivalence.
+
+**Problem.** Send a simplicial space X to the simplicial set of the vertices of the Xₙ. This functor is a right Quillen equivalence from Rezk's model structure, whose fibrant objects are the complete Segal spaces, to Joyal's model structure, whose fibrant objects are the quasi-categories (Joyal and Tierney).
+
+**How the definition helps.** In Rezk's model structure a map of complete Segal spaces is a weak equivalence exactly when it is one in each degree. Completeness is what makes this work. The nerve of the category with two objects and an isomorphism between them is a Segal space that is not complete. On vertices its map to a point is an equivalence of quasi-categories, but in degree 0 it sends two points to one (our own check). The work is the proof of Joyal and Tierney.
+
+**Paper or page:** [Quasi-categories vs Segal spaces](https://arxiv.org/abs/math/0607820). It says: “We show that complete Segal spaces and Segal categories are Quillen equivalent to quasi-categories.”
+
+**Sources:**
+
+- [C. Rezk, A model for the homotopy theory of homotopy theory, Transactions of the American Mathematical Society 353 (2001) 973–1007, arXiv:math/9811037](https://arxiv.org/abs/math/9811037)
+- [A. Joyal and M. Tierney, Quasi-categories vs Segal spaces, arXiv:math/0607820 (2006)](https://arxiv.org/abs/math/0607820)
+
 ### Countable toposes let the opposite of a presentable category be a topos
 
 **Remember:** Ask Giraud's axioms only for countable colimits.
@@ -10171,6 +10360,43 @@
 
 - [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press, 2009](https://doi.org/10.1515/9781400830558)
 
+### The differential graded nerve is a quasi-category because a missing inner face solves a linear equation
+
+**Remember:** Give one map for each set of at least two vertices; its differential is a signed sum, over the inner vertices, of 'leave the vertex out' minus 'compose through it'.
+
+*True by definition. Confidence: medium.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18G35, 18G80. arXiv math.CT, math.AT. Level 4: research.
+
+**Definition.** A differential graded category C has a chain complex Map(X, Y) of maps between any two objects, and composition obeys the Leibniz rule. Use homological degrees, so d lowers the degree by 1. An n-simplex of the differential graded nerve N(C) is a list of objects X₀, …, Xₙ and, for each subset I of {0, …, n} with at least two elements, a map f(I) of degree \|I\| − 2 from the object at the least element of I to the object at the greatest. The differential of f(I) is a fixed signed sum, over the inner elements k of I, of f(I without k) minus the composite of the maps for the two parts of I that meet at k. So a 2-simplex is maps f, g, h of degree 0 with zero differential and a map z of degree 1 with dz = g∘f − h.
+
+**Problem.** For every differential graded category C, N(C) is a quasi-category (Lurie). If C is pretriangulated in the sense of Bondal and Kapranov, so that it has shifts and cones, then N(C) is stable (Faonte).
+
+**How the definition helps.** To fill an inner horn at k one needs f(I) for I = {0, …, n} and for I without k. The equation for I contains f(I without k) once, with sign ±1 and outside every composite, because k is inner. So put f(I) = 0 and solve for the other map. Its own equation then follows from d∘d = 0 (our own summary of Lurie's proof). An outer face occurs only inside a composite, so outer horns do not fill this way. The work goes into the stable case.
+
+**Paper or page:** [Simplicial nerve of an A-infinity category](https://arxiv.org/abs/1312.2127). It says: “We prove that if a differential graded category is pretriangulated in the sense of A.I.Bondal-M.Kapranov, then its nerve is a stable infinity category in the sense of J.Lurie.”
+
+**Sources:**
+
+- [G. Faonte, Simplicial nerve of an A-infinity category, Theory and Applications of Categories 32 (2017) 31–52, arXiv:1312.2127](https://arxiv.org/abs/1312.2127)
+
+### The homotopy coherent nerve loses nothing: its left adjoint gives back every mapping space
+
+**Remember:** An n-simplex of the coherent nerve is a simplicial functor out of the n-simplex whose maps from i to j are the nerve of the subsets of {i, …, j} that contain both ends.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18D20, 55U35. arXiv math.CT, math.AT. Level 4: research.
+
+**Definition.** A simplicial category has a simplicial set Map(x, y) of maps between any two objects. Let ℭ\[Δⁿ\] be the simplicial category with objects 0, …, n in which Map(i, j), for i ≤ j, is the nerve of the set of subsets of {i, …, j} that contain i and j, ordered by inclusion. Composition is the union of subsets. The homotopy coherent nerve N(C) of a simplicial category C has the simplicial functors ℭ\[Δⁿ\] → C as its n-simplices. A 2-simplex is three maps f: x → y, g: y → z, h: x → z and a path in Map(x, z) from h to g∘f.
+
+**Problem.** N has a left adjoint ℭ, and the pair is a Quillen equivalence between Joyal's model structure on simplicial sets and Bergner's model structure on simplicial categories (Lurie; Joyal). So if every Map(x, y) of C is a Kan complex, the counit ℭ\[N(C)\] → C is the identity on objects and a weak homotopy equivalence on every mapping space.
+
+**How the definition helps.** The definition is half of an adjunction: a map K → N(C) is the same as a simplicial functor ℭ\[K\] → C, where ℭ\[K\] is glued from the ℭ\[Δⁿ\]. So one can state that going to the nerve and back changes no mapping space. Check: if every Map(x, y) is a set, N(C) is the usual nerve, since each Map(i, j) of ℭ\[Δⁿ\] is connected (our own check). The work is the computation of the mapping spaces of ℭ\[K\] (our own account).
+
+**Wikipedia:** [Quasi-category](https://en.wikipedia.org/wiki/Quasi-category). It says: “it has been proved by Lurie that the two have natural model structures that are Quillen equivalent”
+
+**Sources:**
+
+- [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press, 2009](https://doi.org/10.1515/9781400830558)
+- [J. E. Bergner, A model category structure on the category of simplicial categories, Transactions of the American Mathematical Society 359 (2007) 2043–2058](https://doi.org/10.1090/S0002-9947-06-03987-0)
+
 ### A Stefanich ring is a string of categories, so commutative rings embed by construction
 
 **Remember:** Each level is the endomorphisms of the unit of the next level.
@@ -10373,6 +10599,25 @@
 **Sources:**
 
 - [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
+### Every map of finite pointed sets is an inert map followed by an active map, in one way up to a bijection
+
+**Remember:** An inert map only throws elements away and renames the rest; an active map throws nothing away.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N70 (∞-operads and higher algebra), 18A32, 55P48. arXiv math.CT, math.AT. Level 4: research.
+
+**Definition.** Let ⟨n⟩ be the set {∗, 1, …, n}, and take maps f: ⟨m⟩ → ⟨n⟩ with f(∗) = ∗. Say f throws i away if f(i) = ∗. The map f is inert if each of 1, …, n has exactly one preimage: f throws some elements away and renames the others. It is active if only ∗ goes to ∗: f throws nothing away, but can merge elements and miss elements. In the simplex category Δ, a map \[m\] → \[n\] is inert if it is an interval inclusion i ↦ i + a, and active if it sends 0 to 0 and m to n.
+
+**Problem.** Every map of finite pointed sets is an inert map followed by an active map, and two such factorizations differ by exactly one bijection of the middle set. Every map of Δ is an active map followed by an inert map, in exactly one way. So the Segal condition, that X(⟨n⟩) is the product of n copies of X(⟨1⟩), can be stated with inert maps alone.
+
+**How the definition helps.** The middle set must be the set of elements that f does not throw away (our own proof). In Δ the middle object is the interval from f(0) to f(m). Example: let f: ⟨3⟩ → ⟨2⟩ send 1 and 2 to 1 and 3 to ∗. For a commutative monoid M, f gives (x, y, z) ↦ (xy, e): the inert part forgets z, and the active part multiplies (our own example). So inert maps state the Segal condition and active maps carry the operations; Lurie's ∞-operads build on this.
+
+**Paper or page:** [The decomposition space perspective](https://arxiv.org/abs/2409.19061). It says: “We begin by defining decomposition spaces using the active-inert factorization system on the simplicial category, and show their equivalence to 2-Segal spaces.”
+
+**Sources:**
+
+- [H. Chu and R. Haugseng, Homotopy-coherent algebra via Segal conditions, arXiv:1907.03977 (2019)](https://arxiv.org/abs/1907.03977)
+- [I. Gálvez-Carrillo, J. Kock and A. Tonks, Decomposition spaces, incidence algebras and Möbius inversion I: basic theory, Advances in Mathematics 331 (2018) 952–1015, arXiv:1512.07573](https://arxiv.org/abs/1512.07573)
 
 ### The free 2-ring on one object makes a map out of it the same as one object
 

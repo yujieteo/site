@@ -3,14 +3,14 @@ title: Definitions that make theorems easy
 date: 2026-11-27
 draft: false
 split: true
-summary: 10029 cases where a well-chosen definition makes a theorem easy to state or to prove. The cases come from the nLab, from Wikipedia, and from research papers and ProofWiki in the TheoremSearch data set.
+summary: 10148 cases where a well-chosen definition makes a theorem easy to state or to prove. The cases come from the nLab, from Wikipedia, and from research papers and ProofWiki in the TheoremSearch data set.
 summary: Each entry gives the definition in plain words, a line to remember it by, the problem it solves and how it solves it. It also gives a quote from the page or paper that supports it, and the original papers.
 summary: Some definitions make a result true by definition. Some rule out a known counterexample. Most let a theorem be stated with no exceptions, or make a long proof short.
 summary: An AI model found and wrote the entries. A second pass checked them, and a third pass rewrote them in plain English. Nobody checked them by hand.
 ---
 A good definition does part of the work of a theorem. Take the number 1. If 1 were a prime number, the factorization of 6 would not be unique: 6 = 2 · 3 = 1 · 2 · 3. So the definition of a prime leaves 1 out, and the theorem needs no exception.
 
-This page collects 10029 cases of this kind, in 63 subjects of the Mathematics Subject Classification. Open an entry to read it. Each subject also has its own page, listed under "Sections" at the end. Each entry gives the definition in plain words, the problem it solves, how it solves it, a quote that supports it, and the original papers.
+This page collects 10148 cases of this kind, in 63 subjects of the Mathematics Subject Classification. Open an entry to read it. Each subject also has its own page, listed under "Sections" at the end. Each entry gives the definition in plain words, the problem it solves, how it solves it, a quote that supports it, and the original papers.
 
 ## How to read an entry
 
@@ -24,7 +24,7 @@ Each entry has the same parts, in the same order:
 - **Quote and pages.** A sentence from the nLab, Wikipedia, or a paper or page in the TheoremSearch data set that supports the entry, and links to the pages.
 - **Sources.** Papers on the definition or the theorem. Most are the original papers. A few are surveys, books or histories.
 
-The entries come from three places. 2074 come from the [nLab](https://ncatlab.org/nlab/show/HomePage), a wiki on category theory and the mathematics around it. 4366 come from [Wikipedia](https://en.wikipedia.org/). 3589 come from the [TheoremSearch data set](https://huggingface.co/datasets/uw-math-ai/theorem-search-dataset) ([paper](https://arxiv.org/abs/2602.05216)). It holds 1.34 million theorem statements from openly licensed arXiv papers, ProofWiki, the Stacks Project and some open textbooks. Use the source menu to see one source at a time.
+The entries come from three places. 2074 come from the [nLab](https://ncatlab.org/nlab/show/HomePage), a wiki on category theory and the mathematics around it. 4449 come from [Wikipedia](https://en.wikipedia.org/). 3625 come from the [TheoremSearch data set](https://huggingface.co/datasets/uw-math-ai/theorem-search-dataset) ([paper](https://arxiv.org/abs/2602.05216)). It holds 1.34 million theorem statements from openly licensed arXiv papers, ProofWiki, the Stacks Project and some open textbooks. Use the source menu to see one source at a time.
 
 ## Tags and order
 
@@ -38,11 +38,11 @@ The entries are always in the same order. They are sorted first by the main MSC 
 
 ## Three kinds of help
 
-**True by definition** (5274 entries). The definition builds the result in. The [homotopy hypothesis](#the-homotopy-hypothesis-is-a-tautology-or-a-theorem-depending-on-definitions) says that ∞-groupoids are the same as spaces. If you define an ∞-groupoid to be a space, the hypothesis is "of course a tautology", as the nLab says. This kind of definition does not remove the work. It moves the work into a second theorem. That theorem says that the new definition agrees with the old one, or that the objects you care about meet the definition. Take [Weil cohomology](#weil-cohomology-gives-rationality-and-the-functional-equation-of-zeta-functions). The Lefschetz trace formula follows from the axioms. The hard part is to prove that ℓ-adic cohomology satisfies the axioms.
+**True by definition** (5336 entries). The definition builds the result in. The [homotopy hypothesis](#the-homotopy-hypothesis-is-a-tautology-or-a-theorem-depending-on-definitions) says that ∞-groupoids are the same as spaces. If you define an ∞-groupoid to be a space, the hypothesis is "of course a tautology", as the nLab says. This kind of definition does not remove the work. It moves the work into a second theorem. That theorem says that the new definition agrees with the old one, or that the objects you care about meet the definition. Take [Weil cohomology](#weil-cohomology-gives-rationality-and-the-functional-equation-of-zeta-functions). The Lefschetz trace formula follows from the axioms. The hard part is to prove that ℓ-adic cohomology satisfies the axioms.
 
-**Rules out counterexamples** (1906 entries). The definition adds a condition that removes a known bad case. Then the theorem holds with no exceptions. [Brown representability](#brown-representability-needs-connected-pointed-spaces) is false for spaces that are not connected. Freyd and Heller found a counterexample with Thompson's group F. If the definition asks for connected spaces with a base point, the theorem is true.
+**Rules out counterexamples** (1915 entries). The definition adds a condition that removes a known bad case. Then the theorem holds with no exceptions. [Brown representability](#brown-representability-needs-connected-pointed-spaces) is false for spaces that are not connected. Freyd and Heller found a counterexample with Thompson's group F. If the definition asks for connected spaces with a base point, the theorem is true.
 
-**Makes the theorem clean to state or prove** (2849 entries). The definition lets you state the theorem at all, or it makes a long argument short. Take the [compactly generated spaces](#compactly-generated-spaces-make-the-exponential-law-hold-for-all-spaces). For any two of them, maps X × Y → Z are the same as maps X → Map(Y, Z). For all topological spaces, this is true only for some X and Y.
+**Makes the theorem clean to state or prove** (2897 entries). The definition lets you state the theorem at all, or it makes a long argument short. Take the [compactly generated spaces](#compactly-generated-spaces-make-the-exponential-law-hold-for-all-spaces). For any two of them, maps X × Y → Z are the same as maps X → Map(Y, Z). For all topological spaces, this is true only for some X and Y.
 
 ## Patterns that repeat
 
@@ -76,7 +76,7 @@ The list is long, but it is not complete. It contains only cases where the page 
 
 ## Entries
 
-::figure kind=definitions alt="A list of 10029 entries with a search box, filters for kind, MSC2020 subject, arXiv category, level and source, and a button that copies the matching entries as notes." caption="Open an entry to read it. The filters are kept in the address, so a filtered list can be shared."
+::figure kind=definitions alt="A list of 10148 entries with a search box, filters for kind, MSC2020 subject, arXiv category, level and source, and a button that copies the matching entries as notes." caption="Open an entry to read it. The filters are kept in the address, so a filtered list can be shared."
 
 ## 00 General and overarching topics; collections
 
@@ -5229,6 +5229,25 @@ The list is long, but it is not complete. It contains only cases where the page 
 
 - [Brent Cody, Large cardinal ideals (arXiv 2021)](https://arxiv.org/abs/2102.09591v1)
 
+### Martin's Maximum fixes the size of the continuum at ℵ₂, which Martin's axiom leaves open
+
+**Remember:** It is Martin's axiom for ℵ₁ dense sets, asked of every partial order that keeps the stationary subsets of ω₁ stationary, which is the largest class possible.
+
+*Makes the theorem clean to state or prove.* MSC 03E57 (Generic absoluteness and forcing axioms), 03E50, 03E35. arXiv math.LO. Level 4: research.
+
+**Definition.** Let P be a partially ordered set. A subset D is dense if every element of P has an element of D below it. A filter is a nonempty upward-closed subset in which any two elements have a common lower bound. Martin's axiom for ℵ₁ says: if P has no uncountable set of elements, no two with a common lower bound, then for any ℵ₁ dense sets some filter meets them all. Martin's Maximum says the same for every P that preserves stationary sets: subsets of ω₁ that meet every closed unbounded subset, and that must keep this property after forcing with P. For every other P the statement fails, hence the name.
+
+**Problem.** Theorem of Foreman, Magidor and Shelah (1988): Martin's Maximum implies that the continuum 2<sup>ℵ₀</sup> is equal to ℵ₂. They also proved that Martin's Maximum is consistent with the axioms of set theory if the existence of a supercompact cardinal is. Martin's axiom for ℵ₁ implies only that the continuum is at least ℵ₂.
+
+**How the definition helps.** The axiom is stronger when it covers more partial orders. The lower bound needs only Martin's axiom for the finite partial functions from ω to {0, 1}: a filter that meets ℵ₁ suitable dense sets gives a function different from ℵ₁ given ones (our own). The upper bound is the work. It needs partial orders without the countable chain condition, which Martin's Maximum allows; Foreman, Magidor and Shelah prove 2<sup>ℵ₁</sup> = ℵ₂, and 2<sup>ℵ₀</sup> ≤ 2<sup>ℵ₁</sup> (our own account). Asperó and Schindler proved in 2021 that the stronger Martin's Maximum⁺⁺ implies Woodin's axiom (∗) (our own).
+
+**Wikipedia:** [Martin's maximum](https://en.wikipedia.org/wiki/Martin%27s_maximum). It says: “MM implies that the value of the continuum is ℵ₂ and that the ideal of nonstationary sets on ω₁ is ℵ₂-saturated.”
+
+**Sources:**
+
+- [M. Foreman, M. Magidor and S. Shelah, Martin's maximum, saturated ideals, and non-regular ultrafilters. Part I, Ann. of Math. 127 (1988), 1–47](https://doi.org/10.2307/1971415)
+- [D. Asperó and R. Schindler, Martin's Maximum⁺⁺ implies Woodin's axiom (∗), Ann. of Math. 193 (2021), 793–835](https://doi.org/10.4007/annals.2021.193.3.3)
+
 ### Strong extensionality makes simulations unique
 
 **Remember:** Two elements that nothing can tell apart, step by step forever, are equal.
@@ -6845,6 +6864,24 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### Lagrange inversion gives the power series of the Lambert W function, and its coefficients count rooted trees
+
+**Remember:** W undoes the map w ↦ w·exp(w).
+
+*True by definition.* MSC 05A15 (Exact enumeration problems, generating functions), 05C05, 30B10. arXiv math.CO, math.CA. Level 2: later undergraduate.
+
+**Definition.** The Lambert W function is the inverse of the map w ↦ w·exp(w), so W(x)·exp(W(x)) = x. Near x = 0 exactly one branch is analytic with W(0) = 0: the principal branch. The tree function is T(x) = −W(−x). It satisfies T = x·exp(T).
+
+**Problem.** For \|x\| &lt; 1/e the principal branch is W(x) = ∑ (−n)ⁿ⁻¹xⁿ/n! = x − x² + (3/2)x³ − (8/3)x⁴ + ⋯, summed over n ≥ 1, and the radius of convergence is exactly 1/e. So T(x) = ∑ nⁿ⁻¹xⁿ/n!, and nⁿ⁻¹ is the number of rooted trees on the vertices 1, …, n. Dividing by the n choices of root gives Cayley's formula nⁿ⁻² for trees on n labelled vertices.
+
+**How the definition helps.** W is an inverse function, so Lagrange's inversion theorem gives each coefficient in one line. If w = x·g(w) with g(0) ≠ 0, the coefficient of xⁿ in w is 1/n times the coefficient of wⁿ⁻¹ in g(w)ⁿ. Here g(w) = exp(−w), so the coefficient is (1/n)·(−n)ⁿ⁻¹/(n − 1)! = (−n)ⁿ⁻¹/n! (our own calculation). The equation T = x·exp(T) also says what T counts: a rooted tree is a root, giving the factor x, with a set of rooted trees attached, giving exp(T) for series of the form ∑ cₙxⁿ/n!. The ratio test gives the radius 1/e. The work is in Lagrange's theorem and in the rule that 'a set of' becomes exp.
+
+**Wikipedia:** [Lambert W function](https://en.wikipedia.org/wiki/Lambert_W_function). It says: “Cayley's formula states that the number of tree graphs on n labeled vertices is nⁿ⁻², so that the number of trees with a designated root vertex is nⁿ⁻¹.”
+
+**Sources:**
+
+- [R. M. Corless, G. H. Gonnet, D. E. G. Hare, D. J. Jeffrey and D. E. Knuth, On the Lambert W function, Advances in Computational Mathematics 5 (1996), 329–359](https://doi.org/10.1007/BF02124750)
+
 ### Marked starts give the ballot probability even for repeated words
 
 **Remember:** Count starting positions even when two starts read the same votes.
@@ -7012,6 +7049,42 @@ $$x + y = z$”
 **Wikipedia:** [Gaussian binomial coefficient](https://en.wikipedia.org/wiki/Gaussian_binomial_coefficient). It says: “Although the formula at first appears to be a rational function, it actually is a polynomial, because the division is exact in Z\[q\].”
 
 **Sources:** none listed.
+
+### Putting q = 1 in the number of complete flags over a field with q elements gives the number of permutations
+
+**Remember:** Count over the field with q elements, get a polynomial in q, and put q = 1: vector spaces become finite sets and GLₙ becomes the symmetric group.
+
+*Makes the theorem clean to state or prove.* MSC 05A30 (q-calculus and related topics), 14A23, 20G40. arXiv math.CO, math.AG. Level 2: later undergraduate.
+
+**Definition.** No field has one element, because a field needs 0 ≠ 1. The name stands for a rule of translation: a vector space of dimension n over the field with one element is a set of n elements, a subspace is a subset, and GLₙ is the symmetric group Sₙ. Tits suggested such a geometry in 1956. The rule is tested by counting over the field 𝔽<sub>q</sub> with q elements. Write \[k\] for 1 + q + ⋯ + q<sup>k−1</sup>, the number of lines through 0 in a space of dimension k over 𝔽<sub>q</sub>, and \[n\]! for \[1\]\[2\]⋯\[n\]. At q = 1 these are k and n!.
+
+**Problem.** A complete flag in a vector space V of dimension n over 𝔽<sub>q</sub> is a chain of subspaces V₁ ⊂ V₂ ⊂ ⋯ ⊂ Vₙ = V with dim Vᵢ = i. The number of complete flags is \[n\]!, a polynomial in q. Its value at q = 1 is n!, which is the number of chains of subsets of sizes 1, 2, …, n in a set of n elements and the order of Sₙ. For n = 3 and q = 2 there are 3·7 = 21 complete flags.
+
+**How the definition helps.** The rule makes the statement possible: without it, there is nothing to count at q = 1. The count is an induction: choose V₁ in \[n\] ways and pass to V/V₁ (our own). The reason why q = 1 gives Sₙ is the Bruhat decomposition (our own). It sorts the complete flags into cells, one for each permutation w, with q<sup>ℓ(w)</sup> elements in the cell of w, where ℓ(w) counts the inversions of w. At q = 1 each cell counts once. The work is this decomposition, which holds for every split reductive group with its Weyl group (our own).
+
+**Wikipedia:** [Field with one element](https://en.wikipedia.org/wiki/Field_with_one_element). It says: “There are n! permutations of a set with n elements, and \[n\]!<sub>q</sub> maximal flags in F<sub>q</sub>ⁿ”
+
+**Sources:**
+
+- [O. Lorscheid, 𝔽₁ for everyone, Jahresber. Dtsch. Math.-Ver. 120 (2018), 83–116](https://doi.org/10.1365/s13291-018-0177-x)
+
+### The q-Pochhammer symbol counts partitions with bounded parts, so the Durfee square gives a series for all partitions
+
+**Remember:** The symbol (a;q) with index n is the product of the n factors 1 − a, 1 − aq, …, 1 − aqⁿ⁻¹.
+
+*True by definition.* MSC 05A30 (q-calculus and related topics), 11P84, 05A17. arXiv math.CO, math.NT. Level 2: later undergraduate.
+
+**Definition.** For an integer n ≥ 0, the q-Pochhammer symbol is (a;q)<sub>n</sub> = (1 − a)(1 − aq)⋯(1 − aqⁿ⁻¹), with (a;q)<sub>0</sub> = 1. The symbol (a;q)<sub>∞</sub> is the product of 1 − aqᵏ over all k ≥ 0, for \|q\| &lt; 1 or as a formal power series. The case a = q is (q;q)<sub>n</sub> = (1 − q)(1 − q²)⋯(1 − qⁿ). Expand each factor 1/(1 − qʲ) as a geometric series. Then the coefficient of qᵐ in 1/(q;q)<sub>n</sub> is the number of partitions of m into parts of size at most n.
+
+**Problem.** The sum of q<sup>n²</sup>/((q;q)<sub>n</sub>)² over all n ≥ 0 equals 1/(q;q)<sub>∞</sub>, the series ∑ p(m)qᵐ in which p(m) is the number of all partitions of m. For example the coefficient of q⁴ on the left is 4 from n = 1 and 1 from n = 2, and p(4) = 5.
+
+**How the definition helps.** By the definition, 1/(q;q)<sub>n</sub> counts the partitions with parts of size at most n. It also counts the partitions with at most n parts, because flipping the diagram of dots of a partition exchanges the two conditions. Each partition has a largest square of n × n dots in the corner of its diagram, the Durfee square. The dots to the right of the square form a partition with at most n parts, and the dots below it form a partition with parts of size at most n. So the partitions with a Durfee square of side n have the series q<sup>n²</sup>/((q;q)<sub>n</sub>)², and the sum over n counts each partition once. The work moves into this cutting of the diagram.
+
+**Wikipedia:** [Durfee square](https://en.wikipedia.org/wiki/Durfee_square), [Q-Pochhammer symbol](https://en.wikipedia.org/wiki/Q-Pochhammer_symbol). It says: “where x<sup>k²</sup> is the size of the Durfee square, and (1−x<sup>i</sup>)² represents the two sections to the right and below a Durfee square of size k (being two partitions into parts of size at most k, equivalently partitions with at most k parts).”
+
+**Sources:**
+
+- [G. E. Andrews, The Theory of Partitions, Cambridge University Press, 1984](https://doi.org/10.1017/CBO9780511608650)
 
 ### A fixed point turns one design level into the next lower one
 
@@ -8812,6 +8885,25 @@ $$x + y = z$”
 **Sources:**
 
 - [G.-C. Rota, On the foundations of combinatorial theory I. Theory of Möbius functions, Z. Wahrscheinlichkeitstheorie verw. Gebiete 2 (1964) 340–368](https://doi.org/10.1007/BF00531932)
+
+### Ribbon graphs with edge lengths cut the moduli space of curves into cells
+
+**Remember:** A ribbon graph is a graph with a cyclic order of the half-edges at each vertex, and its faces are the boundary circles of the thickened graph.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 32G15, 57M15. arXiv math.GT, math.CO. Level 3: graduate.
+
+**Definition.** A ribbon graph is a finite connected graph, with loops and multiple edges allowed, and a cyclic order of the half-edges at each vertex. Thickening vertices to discs and edges to untwisted bands, in the cyclic order, gives an oriented surface whose boundary circles are the faces. In terms of half-edges, a face is a cycle of the rule: cross the edge to its other half-edge, then move to the next half-edge in the cyclic order. Gluing a disc to each face gives a closed surface of genus g with V − E + F = 2 − 2g.
+
+**Problem.** Let g ≥ 0 and n ≥ 1 with 2g − 2 + n &gt; 0. Take the ribbon graphs of genus g with n numbered faces and at least three half-edges at every vertex. Each gives a cell of positive edge lengths, divided by the automorphisms of the graph, and cells are glued where edges with no cycle shrink to length 0. This space is homeomorphic to M<sub>g,n</sub> × (0, ∞)ⁿ, where M<sub>g,n</sub> is the moduli space of Riemann surfaces of genus g with n marked points (Harer, Mumford, Thurston, Penner).
+
+**How the definition helps.** The genus is a count of cycles. Join two vertices by three edges. With the same cyclic order at both vertices the rule has one cycle of length 6, so 2 − 3 + 1 = 2 − 2g gives g = 1. With opposite orders it has three cycles, and g = 0 (our own check). A graph with three half-edges at every vertex has 6g − 6 + 3n edges, the real dimension of M<sub>g,n</sub> plus n (our own count). The work is the map from surfaces to graphs, by Strebel's quadratic differentials or by hyperbolic geometry (our own summary).
+
+**Wikipedia:** [Ribbon graph](https://en.wikipedia.org/wiki/Ribbon_graph). It says: “In the other direction, from a ribbon graph one may find the faces of its corresponding embedding as the components of the boundary of the topological surface formed by the ribbon graph.”
+
+**Sources:**
+
+- [M. Kontsevich, Intersection theory on the moduli space of curves and the matrix Airy function, Communications in Mathematical Physics 147 (1992), 1–23](https://doi.org/10.1007/BF02099526)
+- [J. L. Harer, The virtual cohomological dimension of the mapping class group of an orientable surface, Inventiones Mathematicae 84 (1986), 157–176](https://doi.org/10.1007/BF01388737)
 
 ### Rooted maps have no automorphisms, so they are easy to count
 
@@ -13922,6 +14014,24 @@ $$x + y = z$”
 
 - [R. D. Carmichael, Note on a new number theory function, Bulletin of the American Mathematical Society 16 (1910), 232–238](https://doi.org/10.1090/S0002-9904-1910-01892-9)
 
+### The first case of Fermat's last theorem for the exponent p can fail only if p is a Wieferich prime
+
+**Remember:** For an odd prime p, Fermat's little theorem says that p divides 2<sup>p−1</sup> − 1; a Wieferich prime is one whose square divides it.
+
+*Makes the theorem clean to state or prove.* MSC 11A41 (Primes), 11D41, 11A07. arXiv math.NT. Level 2: later undergraduate.
+
+**Definition.** For an odd prime p, Fermat's little theorem says that p divides 2<sup>p−1</sup> − 1. A Wieferich prime is a prime p such that p² divides 2<sup>p−1</sup> − 1. The only known Wieferich primes are 1093 and 3511. For example, 1093² = 1194649 divides 2<sup>1092</sup> − 1.
+
+**Problem.** Wieferich's theorem (1909): let p be an odd prime and let x, y, z be integers with xᵖ + yᵖ = zᵖ, none of them divisible by p. Then p is a Wieferich prime. So if p is not a Wieferich prime, the equation has no solution in which none of x, y, z is divisible by p. This statement is the first case of Fermat's last theorem for p.
+
+**How the definition helps.** The definition turns a statement about all triples x, y, z into one congruence: compute 2<sup>p−1</sup> modulo p². Mirimanoff proved in 1910 that a first-case solution also forces p² to divide 3<sup>p−1</sup> − 1. Neither 1093 nor 3511 passes this second test (our own calculation), so the first case holds for them too. The work is in Wieferich's proof, a long calculation with the congruences of Kummer and Mirimanoff for a first-case solution, which involve Bernoulli numbers (our own). Wiles later proved Fermat's last theorem for every exponent by other methods (our own).
+
+**Wikipedia:** [Wieferich prime](https://en.wikipedia.org/wiki/Wieferich_prime). It says: “Let p be prime, and let x, y, z be integers such that xᵖ + yᵖ + zᵖ = 0. Furthermore, assume that p does not divide the product xyz. Then p is a Wieferich prime.”
+
+**Sources:**
+
+- [A. Wieferich, Zum letzten Fermatschen Theorem, J. reine angew. Math. 136 (1909), 293–302](https://doi.org/10.1515/crll.1909.136.293)
+
 ### The product definition of primes makes factorization unique
 
 **Remember:** A prime that divides a product divides a factor, which you can cancel.
@@ -14054,6 +14164,22 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### The generating function shows that the odd Bernoulli numbers vanish and gives Euler's formula for ζ(2k)
+
+**Remember:** Bₙ is n! times the coefficient of tⁿ in t/(eᵗ − 1).
+
+*True by definition.* MSC 11B68 (Bernoulli and Euler numbers and polynomials), 11M06. arXiv math.NT, math.CA. Level 2: later undergraduate.
+
+**Definition.** The Bernoulli numbers Bₙ are defined by the power series t/(eᵗ − 1) = ∑ Bₙtⁿ/n!, summed over n ≥ 0. So B₀ = 1, B₁ = −1/2, B₂ = 1/6, B₄ = −1/30 and B₆ = 1/42. Another definition is B₀ = 1 with the recursion that the sum of C(n+1, k)·B<sub>k</sub> over 0 ≤ k ≤ n is 0 for each n ≥ 1, where C(n+1, k) is a binomial coefficient. A third definition takes them from the formulas for the sums 1ᵐ + 2ᵐ + ⋯ + nᵐ.
+
+**Problem.** For every odd n ≥ 3, Bₙ = 0. For every integer k ≥ 1, the sum ζ(2k) = 1 + 1/2<sup>2k</sup> + 1/3<sup>2k</sup> + ⋯ equals (−1)<sup>k+1</sup> (2π)<sup>2k</sup> B<sub>2k</sub> /(2·(2k)!). So ζ(2) = π²/6 and ζ(4) = π⁴/90 (Euler).
+
+**How the definition helps.** Add t/2 to the generating function: t/(eᵗ − 1) + t/2 = (t/2)(eᵗ + 1)/(eᵗ − 1). The right-hand side does not change when −t replaces t, so its power series has no odd terms. The added t/2 changes only the term with B₁, so Bₙ = 0 for odd n ≥ 3. Now put t = 2πiz. The right-hand side becomes πz·cot(πz), so the coefficient of z<sup>2k</sup> in πz·cot(πz) is (−1)ᵏ (2π)<sup>2k</sup> B<sub>2k</sub> /(2k)! (our own). Euler's partial fractions for the cotangent give πz·cot(πz) = 1 − 2∑ζ(2k)z<sup>2k</sup>, summed over k ≥ 1 (our own). Comparing the coefficients gives the formula. The work is the partial fraction expansion of the cotangent. The recursion does not show why the odd Bernoulli numbers vanish (our own).
+
+**Wikipedia:** [Particular values of the Riemann zeta function](https://en.wikipedia.org/wiki/Particular_values_of_the_Riemann_zeta_function), [Bernoulli number](https://en.wikipedia.org/wiki/Bernoulli_number). It says: “For the even positive integers n, one has the relationship to the Bernoulli numbers Bₙ: ζ(n) = (−1)<sup>n/2+1</sup>(2π)ⁿBₙ/(2(n!)).”
+
+**Sources:** none listed.
+
 ### Change of polynomial basis makes the Stirling matrices inverse
 
 **Remember:** Changing basis back undoes the first change.
@@ -14087,6 +14213,25 @@ $$x + y = z$”
 **Paper or page:** [Sum over k of m choose k by -1<sup>m-k</sup> by k to the n](https://proofwiki.org/wiki/Sum_over_k_of_m_choose_k_by_-1^m-k_by_k_to_the_n). It says: “∑ₖ (m choose k) (−1)ᵐ⁻ᵏ kⁿ = m! {n brace m}”
 
 **Sources:** none listed.
+
+### The radical counts distinct roots, and the Mason–Stothers bound gives Fermat's last theorem for polynomials
+
+**Remember:** The radical of f is the product of the different irreducible factors of f, so its degree counts the roots of f without multiplicity.
+
+*Makes the theorem clean to state or prove.* MSC 11C08 (Polynomials in number theory), 11D41, 12E05. arXiv math.NT, math.AC. Level 2: later undergraduate.
+
+**Definition.** The radical rad(f) of a nonzero polynomial f over a field is the product of the different monic irreducible factors of f. Over ℂ its degree is the number of different roots; the radical of t³(t − 1)² is t(t − 1). In characteristic 0, rad(f) is f/gcd(f, f′) up to a constant, because a root of multiplicity m of f has multiplicity m − 1 in the derivative f′.
+
+**Problem.** Mason–Stothers theorem: let a, b and c be polynomials over a field with no common factor, not all with derivative zero, such that a + b = c. Then each of the degrees of a, b and c is at most deg rad(abc) − 1. Consequence: over a field of characteristic 0 and for n ≥ 3, no polynomials x, y, z without a common factor, not all constant, satisfy xⁿ + yⁿ = zⁿ.
+
+**How the definition helps.** The radical makes the bound possible to state, and the derivative proves it (Snyder's proof; our own account). W = ab′ − a′b equals ac′ − a′c and is not zero. The pairwise coprime polynomials gcd(a, a′), gcd(b, b′) and gcd(c, c′) all divide W, so their degrees add up to at most deg a + deg b − 1. Since deg gcd(f, f′) ≥ deg f − deg rad(f), this gives deg c ≤ deg rad(abc) − 1, and the same for a and b. For Fermat, apply it to xⁿ, yⁿ, zⁿ: n·deg x ≤ deg x + deg y + deg z − 1, and the same for y and z; adding gives n &lt; 3 (our own). For integers the matching bound is the open abc conjecture (our own).
+
+**Wikipedia:** [Mason–Stothers theorem](https://en.wikipedia.org/wiki/Mason%E2%80%93Stothers_theorem). It says: “Let a(t), b(t), and c(t) be relatively prime polynomials over a field such that a + b = c and such that not all of them have vanishing derivative. Then max{deg(a), deg(b), deg(c)} ≤ deg(rad(abc)) − 1.”
+
+**Sources:**
+
+- [W. W. Stothers, Polynomial identities and Hauptmoduln, Quart. J. Math. Oxford Ser. (2) 32 (1981), 349–370](https://doi.org/10.1093/qmath/32.3.349)
+- [R. C. Mason, Diophantine Equations over Function Fields, London Mathematical Society Lecture Note Series 96, Cambridge University Press, 1984](https://doi.org/10.1017/CBO9780511752490)
 
 ### An integer basis describes all solutions of a linear equation
 
@@ -14359,6 +14504,24 @@ $$x + y = z$”
 **Paper or page:** [Bound for Difference of Irrational Number with Convergent](https://proofwiki.org/wiki/Bound_for_Difference_of_Irrational_Number_with_Convergent). It says: “\|x − Cₙ\| &lt; 1/(qₙ qₙ₊₁)”
 
 **Sources:** none listed.
+
+### A period is fixed by finitely many rational numbers, so there are only countably many periods
+
+**Remember:** A period is the integral of a rational function over a region cut out by polynomial inequalities, with rational numbers as the only coefficients.
+
+*True by definition.* MSC 11J81 (Transcendence (general theory)), 14F40. arXiv math.NT, math.AG. Level 2: later undergraduate.
+
+**Definition.** A period is a complex number whose real part and imaginary part are integrals of the following kind. The integrand is a rational function with rational coefficients. The region is a part of ℝⁿ given by polynomial inequalities with rational coefficients. The integral converges absolutely. Two small examples are log 2, the integral of dx/x over 1 ≤ x ≤ 2, and π, the integral of dx dy over the disc x² + y² ≤ 1.
+
+**Problem.** The set of periods is countable, so almost every complex number is not a period. Every algebraic number is a period, and so are π, log 2 and ζ(3) = 1 + 1/2³ + 1/3³ + …. The number π is not algebraic, so the periods form a set strictly between the algebraic numbers and ℂ.
+
+**How the definition helps.** The definition uses only a finite list of rational numbers, the coefficients of the integrand and of the inequalities. There are countably many such lists, so the periods are countable (our own argument). To show that a number is a period, write one integral. The length of the interval x ≥ 0, x² ≤ 2 is √2, and the same idea works for every real algebraic number. The integral of dx dy dz/((1 − x)yz) over 0 &lt; x &lt; y &lt; z &lt; 1 is ζ(3) (our own check). The hard direction is to prove that a number is not a period: this is open for e, 1/π and Euler's constant. Every period is computable, so Chaitin's constant, which no algorithm computes, is not a period.
+
+**Wikipedia:** [Period (number theory)](https://en.wikipedia.org/wiki/Period_%28number_theory%29). It says: “The ring of periods 𝒫 lies in between the fields of algebraic numbers ℚ̄ and complex numbers ℂ and is countable.”
+
+**Sources:**
+
+- [M. Kontsevich and D. Zagier, Periods, in Mathematics Unlimited — 2001 and Beyond, Springer, 2001, 771–808](https://doi.org/10.1007/978-3-642-56478-9_39)
 
 ### Continuous averages reduce equidistribution to individual Fourier waves
 
@@ -15207,6 +15370,24 @@ $$x + y = z$”
 
 - [F. Diamond and J. Shurman, A First Course in Modular Forms, Graduate Texts in Mathematics 228, Springer, 2005](https://doi.org/10.1007/978-0-387-27226-9)
 
+### The modular surface has area π/3, so a torsion-free subgroup of PSL₂(ℤ) has index divisible by 6
+
+**Remember:** An arithmetic group is the integer points of a matrix group, up to finite index; its locally symmetric space is Γ∖G(ℝ)/K.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11F06 (Structure of modular groups and generalizations; arithmetic groups), 22E40, 20H10. arXiv math.NT, math.GR. Level 3: graduate.
+
+**Definition.** Let G be a group of matrices defined by polynomial equations with rational coefficients, such as SL₂. A subgroup of G(ℚ) is arithmetic if it is commensurable with G(ℤ): their intersection has finite index in both. The symmetric space of G is X = G(ℝ)/K, with K a maximal compact subgroup; for SL₂ it is the upper half-plane ℍ = SL₂(ℝ)/SO(2) with the hyperbolic metric (dx² + dy²)/y². The locally symmetric space of an arithmetic group Γ is the quotient Γ∖X. If Γ is torsion-free (no element of finite order except 1), the quotient is a manifold.
+
+**Problem.** SL₂(ℤ)∖ℍ is not compact, but its hyperbolic area is π/3. If Γ has index m in PSL₂(ℤ), which is SL₂(ℤ) modulo ±1, then Γ∖ℍ has area mπ/3. If Γ is also torsion-free, then Γ∖ℍ is a surface of Euler characteristic −m/6, so 6 divides m. For the matrices congruent to the identity modulo 2, m = 6 and the surface is a sphere with three punctures.
+
+**How the definition helps.** The quotient gets its area from ℍ, so its area is that of a fundamental domain (our own account). For SL₂(ℤ) this is the triangle \|z\| ≥ 1, \|Re z\| ≤ 1/2, with angles π/3, π/3 and 0, and a hyperbolic triangle with angles A, B, C has area π − A − B − C. A subgroup of index m has a fundamental domain made of m copies. For torsion-free Γ the Gauss–Bonnet theorem says that the area is −2π times the Euler characteristic, an integer. For a general G, Borel and Harish-Chandra proved finite volume by reduction theory.
+
+**Wikipedia:** [Arithmetic group](https://en.wikipedia.org/wiki/Arithmetic_group), [Modular group](https://en.wikipedia.org/wiki/Modular_group). It says: “a theorem due to Borel and Harish-Chandra states that an arithmetic subgroup in a semisimple Lie group is of finite covolume (the discreteness is obvious).”
+
+**Sources:**
+
+- [A. Borel and Harish-Chandra, Arithmetic subgroups of algebraic groups, Ann. of Math. 75 (1962), 485–535](https://doi.org/10.2307/1970210)
+
 ### A one-dimensional space of modular forms forces E<sub>4</sub><sup>2</sup> = E<sub>8</sub>
 
 **Remember:** Two vectors in a line are proportional, so compare one coordinate.
@@ -16007,6 +16188,24 @@ $$x + y = z$”
 
 - [Rankin, Contributions to the theory of Ramanujan’s function τ(n) and similar arithmetical functions (1939)](https://doi.org/10.1017/S0305004100021095)
 
+### Continued fractions write every modular symbol as a sum of Manin symbols
+
+**Remember:** A modular symbol is a path between two cusps, taken up to Γ; the Manin symbol of g runs from g(0) to g(∞).
+
+*True by definition. Confidence: medium.* MSC 11F67 (Special values of automorphic L-series, periods of automorphic forms, cohomology, modular symbols), 11F75, 11A55. arXiv math.NT. Level 3: graduate.
+
+**Definition.** A cusp is a rational number or ∞. Let Γ be a subgroup of finite index in SL₂(ℤ); the matrix with rows (a, b), (c, d) sends z to (az + b)/(cz + d). The modular symbols of weight 2 for Γ form the abelian group generated by symbols {α, β}, one for each pair of cusps, with the relations {α, β} + {β, γ} = {α, γ} and {gα, gβ} = {α, β} for g in Γ. For g in SL₂(ℤ), the Manin symbol of g is {g(0), g(∞)}. It depends only on the coset Γg.
+
+**Problem.** Manin's theorem: the Manin symbols generate the modular symbols for Γ. There is one Manin symbol for each coset of Γ, so finitely many symbols generate the group. For example {0, 3/7} = {0, 1/2} + {1/2, 3/7}, and the two terms are the Manin symbols of the matrices with rows (1, 0), (2, 1) and (3, −1), (7, −2).
+
+**How the definition helps.** The first relation turns the theorem into a fact about continued fractions (our own account). Every symbol is {∞, β} − {∞, α}. Join ∞ = 1/0 to β through the convergents of the continued fraction of β; for 3/7 the chain is ∞, 0, 1/2, 3/7. Neighbours p/q and p′/q′ in the chain satisfy pq′ − p′q = ±1, so a matrix in SL₂(ℤ) sends 0 and ∞ to them, and each step is plus or minus a Manin symbol. The harder part of Manin's work lists all relations among the Manin symbols.
+
+**Wikipedia:** [Modular symbol](https://en.wikipedia.org/wiki/Modular_symbol). It says: “Informally, {α,β} represents a homotopy class of paths from α to β in the upper half-plane.”
+
+**Sources:**
+
+- [Ju. I. Manin, Parabolic points and zeta-functions of modular curves, Math. USSR Izv. 6 (1972), 19–64](https://doi.org/10.1070/IM1972v006n01ABEH001867)
+
 ### Cusp divisors add periods
 
 **Remember:** Shared endpoints cancel as terms of a divisor.
@@ -16560,6 +16759,24 @@ $$x + y = z$”
 **Wikipedia:** [Galois representation](https://en.wikipedia.org/wiki/Galois_representation), [Cyclotomic character](https://en.wikipedia.org/wiki/Cyclotomic_character). It says: “Unlike Artin representations, ℓ-adic representations can have infinite image.”
 
 **Sources:** none listed.
+
+### A height and a finite quotient E(K)/2E(K) make the Mordell–Weil group finitely generated by descent
+
+**Remember:** The Mordell–Weil group is the group of points with coordinates in K, and its rank is the number of copies of ℤ in it.
+
+*True by definition. Confidence: medium.* MSC 11G05 (Elliptic curves over global fields), 14G05, 11G50. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let E be an elliptic curve over a number field K, for example y² = x³ + ax + b with a and b in K and 4a³ + 27b² ≠ 0. Its Mordell–Weil group E(K) is the set of points with coordinates in K and the point at infinity, with the group law in which three points on a line add to zero. By the Mordell–Weil theorem E(K) ≅ ℤ<sup>r</sup> ⊕ T with T finite, and r is the rank. Over ℚ, y² = x³ − x has four points and rank 0, and y² = x³ − 2 has an infinite cyclic group, generated by (3, 5), and rank 1.
+
+**Problem.** Let A be an abelian group and h a real function on A with three properties. For each Q in A there is a constant C<sub>Q</sub> with h(P + Q) ≤ 2h(P) + C<sub>Q</sub> for all P. There is a constant C with h(2P) ≥ 4h(P) − C for all P. For each B only finitely many P have h(P) ≤ B. If A/2A is finite, then A is finitely generated (the descent theorem). A height function on E(K) has the three properties.
+
+**How the definition helps.** Choose representatives Q₁, …, Q<sub>m</sub> of the classes of A/2A. Write a point P as P = 2P₁ + Qᵢ, then P₁ = 2P₂ + Qⱼ, and so on. The two inequalities give h(P₁) ≤ (h(P) + C′)/2 for one constant C′, so the heights fall below a fixed bound (our own). So the Qᵢ and the finitely many points below that bound generate A. The work is in the two inputs: the weak Mordell–Weil theorem, that E(K)/2E(K) is finite, and the height on E(K), which comes from the height of the x-coordinate (our own). The order of E(K)/2E(K) is 2<sup>r</sup> times the number of points P with 2P = 0, and this is how the rank is found in practice (our own).
+
+**Wikipedia:** [Mordell–Weil theorem](https://en.wikipedia.org/wiki/Mordell%E2%80%93Weil_theorem). It says: “Mordell succeeded in establishing the finiteness of the quotient group E(ℚ)/2E(ℚ) which forms a major step in the proof.”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
 
 ### Asking both curves of a Heegner point for the same order makes its subgroup a kernel of endomorphisms, so the point is defined over the ring class field
 
@@ -17267,6 +17484,24 @@ $$x + y = z$”
 - [André Néron, Quasi-fonctions et hauteurs sur les variétés abéliennes (1965)](https://doi.org/10.2307/1970644)
 - [Joseph H. Silverman, The Arithmetic of Elliptic Curves, Chapter VIII (2009)](https://doi.org/10.1007/978-0-387-09494-6)
 
+### With the height read from the minimal polynomial, only finitely many numbers have bounded height and degree
+
+**Remember:** The height of a/b in lowest terms is max(\|a\|, \|b\|), and the Northcott property says that a bound on the height leaves finitely many numbers.
+
+*True by definition.* MSC 11G50 (Heights), 11R06, 11R04. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** The height of a rational number a/b in lowest terms is H(a/b) = max(\|a\|, \|b\|). For an algebraic number α, write its minimal polynomial with coprime integer coefficients as c(x − α₁)⋯(x − α<sub>d</sub>). The height of α is H(α) = (\|c\|·∏max(1, \|αᵢ\|))<sup>1/d</sup>. For a/b the polynomial is bx − a, and the two definitions agree. The height of a point of projective space with coprime integer coordinates is the largest absolute value of a coordinate. A set of algebraic numbers has the Northcott property when, for every B, it has only finitely many elements of height at most B.
+
+**Problem.** For all numbers B and d there are only finitely many algebraic numbers of degree at most d and height at most B (Northcott). So ℚ and every number field have the Northcott property. A consequence is a theorem of Kronecker: a nonzero algebraic integer whose conjugates all have absolute value at most 1 is a root of unity.
+
+**How the definition helps.** The coefficient of x<sup>d−k</sup> in the minimal polynomial is ±c times a sum of at most 2<sup>d</sup> products of k of the αᵢ. Each product has absolute value at most ∏max(1, \|αᵢ\|), so every coefficient has absolute value at most 2<sup>d</sup> H(α)<sup>d</sup> ≤ (2B)<sup>d</sup> (our own). The coefficients are integers, so there are finitely many polynomials. In Kronecker's theorem, α and all its powers are algebraic integers of degree at most d and height 1, so two powers are equal and α is a root of unity (our own). The work lies in the other form of the definition, a product over all absolute values of a number field (our own).
+
+**Wikipedia:** [Douglas Northcott](https://en.wikipedia.org/wiki/Douglas_Northcott), [Height function](https://en.wikipedia.org/wiki/Height_function). It says: “there are only finitely many algebraic numbers of bounded degree and bounded height.”
+
+**Sources:**
+
+- [D. G. Northcott, An inequality in the theory of arithmetic on algebraic varieties, Proc. Cambridge Philos. Soc. 45 (1949), 502–509](https://doi.org/10.1017/S0305004100025202)
+
 ### Ordered integrals split at junctions
 
 **Remember:** A path junction cuts the sequence of integration times once.
@@ -17393,6 +17628,24 @@ $$x + y = z$”
 **Paper or page:** [Metric uniform distribution on analytic curves](https://arxiv.org/abs/2509.06909v1). It says: “Then for almost every x ∈ ℝ the sequence (aₙx) is uniformly distributed modulo 1.”
 
 **Sources:** none listed.
+
+### One recurrence with an integer solution and a rational solution proves that ζ(3) is irrational
+
+**Remember:** Apéry's recurrence n³uₙ = (34n³ − 51n² + 27n − 5)uₙ₋₁ − (n − 1)³uₙ₋₂ divides by n³ at each step, and still the solution that starts 1, 5 stays in the integers.
+
+*True by definition. Confidence: medium.* MSC 11J72 (Irrationality; linear independence over a field), 11B37, 11M06. arXiv math.NT. Level 3: graduate.
+
+**Definition.** A recurrence of Apéry type is a linear recurrence with polynomial coefficients that has a solution in integers, although each step divides by a polynomial in n. Apéry's recurrence is n³u<sub>n</sub> = (34n³ − 51n² + 27n − 5)u<sub>n−1</sub> − (n − 1)³u<sub>n−2</sub>. The solution with u₀ = 1, u₁ = 5 is the sequence of Apéry numbers a<sub>n</sub>, the sum over k from 0 to n of C(n,k)²C(n+k,k)², where C(n,k) is the binomial coefficient. It starts 1, 5, 73, 1445. The solution with u₀ = 0, u₁ = 6 is a sequence b<sub>n</sub> of rational numbers that starts 0, 6, 351/4.
+
+**Problem.** The number ζ(3) = 1 + 1/2³ + 1/3³ + … is irrational (Apéry, 1978).
+
+**How the definition helps.** Both sequences satisfy one recurrence, so w<sub>n</sub> = a<sub>n−1</sub>b<sub>n</sub> − a<sub>n</sub> b<sub>n−1</sub> satisfies n³w<sub>n</sub> = (n − 1)³w<sub>n−1</sub>, and w<sub>n</sub> = 6/n³. Divide by a<sub>n</sub> a<sub>n−1</sub> and sum: b<sub>n</sub>/a<sub>n</sub> increases to a limit, and the limit minus b<sub>n</sub>/a<sub>n</sub> is the sum of 6/(k³a<sub>k</sub> a<sub>k−1</sub>) over k &gt; n, which is about 1/(a<sub>n</sub>)². The recurrence gives the growth: a<sub>n</sub> grows like αⁿ, where α = (1 + √2)⁴ ≈ 33.97 is the larger root of x² − 34x + 1 (our own account). The work is in three facts: the explicit sums satisfy the recurrence, the limit is ζ(3), and 2(L<sub>n</sub>)³ b<sub>n</sub> is an integer, where L<sub>n</sub> is the least common multiple of 1, …, n, about eⁿ. If ζ(3) = p/q, then 2(L<sub>n</sub>)³(p a<sub>n</sub> − q b<sub>n</sub>) is a positive integer of size about (e³/α)ⁿ. This tends to 0 because e³ ≈ 20.09 &lt; α, a contradiction (our own summary).
+
+**Wikipedia:** [Apéry's theorem](https://en.wikipedia.org/wiki/Ap%C3%A9ry%27s_theorem). It says: “Nevertheless, Apéry showed that even after multiplying a<sub>n</sub> and b<sub>n</sub> by a suitable integer to cure this problem the convergence was still fast enough to guarantee irrationality.”
+
+**Sources:**
+
+- [A. van der Poorten, A proof that Euler missed … Apéry's proof of the irrationality of ζ(3), Math. Intelligencer 1 (1979), 195–203](https://doi.org/10.1007/BF03028234)
 
 ### Powered intervals give approximation dimension
 
@@ -18408,6 +18661,24 @@ $$x + y = z$”
 **Sources:**
 
 - [Dennis A. Hejhal, The Selberg Trace Formula for PSL(2,ℝ), volume I (1976).](https://doi.org/10.1007/BFb0079608)
+
+### The zeta-regularised product of all positive integers is √(2π)
+
+**Remember:** The regularised product of the aₙ is exp of minus the derivative at s = 0 of ∑ aₙ⁻ˢ, which is the usual product for a finite list.
+
+*True by definition.* MSC 11M36 (Selberg zeta functions and regularized determinants; applications to spectral theory, Dirichlet series, Eisenstein series, etc. (explicit formulas)), 58J52, 11M06. arXiv math.NT, math.SP. Level 3: graduate.
+
+**Definition.** Let a₁, a₂, … be positive numbers, and put ζ<sub>A</sub>(s) = ∑ aₙ⁻ˢ. Suppose that the sum converges when the real part of s is large, and that the function continues analytically to a neighbourhood of s = 0. The zeta-regularised product of the aₙ is exp(−ζ<sub>A</sub>′(0)). For a finite list this is the usual product, because the derivative of a⁻ˢ at s = 0 is −log a. The zeta-regularised determinant of an operator, such as a Laplacian, is the zeta-regularised product of its eigenvalues (Ray and Singer).
+
+**Problem.** The zeta-regularised product of 1, 2, 3, … is √(2π). The zeta-regularised determinant of the operator −d²/dx² on the functions on \[0, L\] that vanish at both ends is 2L.
+
+**How the definition helps.** The definition turns an infinite product into one derivative of a zeta function. So the first claim is the classical value ζ′(0) = −½ log 2π (our own remark). For the second claim the eigenvalues are (nπ/L)² for n = 1, 2, 3, …, with eigenfunctions sin(nπx/L). So ζ<sub>A</sub>(s) = (L/π)<sup>2s</sup> ζ(2s), and with ζ(0) = −½ this gives ζ<sub>A</sub>′(0) = 2 log(L/π) ζ(0) + 2ζ′(0) = −log 2L (our own calculation). The work is the analytic continuation of ζ to s = 0 and its two values there, which come from the functional equation. Some rules of finite products fail: multiplying each aₙ by c multiplies the regularised product by c to the power ζ<sub>A</sub>(0), which is c<sup>−1/2</sup> for the positive integers (our own).
+
+**Wikipedia:** [Zeta function regularization](https://en.wikipedia.org/wiki/Zeta_function_regularization). It says: “Another method defines the possibly divergent infinite product a₁a₂.... to be exp(−ζ′<sub>A</sub>(0)).”
+
+**Sources:**
+
+- [D. B. Ray and I. M. Singer, R-torsion and the Laplacian on Riemannian manifolds, Adv. Math. 7 (1971), 145–210](https://doi.org/10.1016/0001-8708(71)90045-4)
 
 ### Degree bounds primitive factor counts
 
@@ -19634,6 +19905,25 @@ $$x + y = z$”
 
 - [Kenkichi Iwasawa, On Γ-extensions of algebraic number fields, Bulletin of the American Mathematical Society 65 (1959)](https://doi.org/10.1090/s0002-9904-1959-10317-7)
 
+### Writing the Iwasawa algebra as ℤₚ\[\[T\]\] shows that each nonzero element has finitely many zeros
+
+**Remember:** It is the limit of the group rings of the finite quotients of ℤₚ, and it is ℤₚ\[\[T\]\] once a generator is named 1 + T.
+
+*True by definition. Confidence: medium.* MSC 11R23 (Iwasawa theory), 13F25, 13J05. arXiv math.NT, math.AC. Level 3: graduate.
+
+**Definition.** Let Γ be a group isomorphic to the additive group ℤₚ of p-adic integers, and let γ generate a dense subgroup of Γ. The Iwasawa algebra Λ of Γ is the inverse limit of the group rings ℤₚ\[Γ/Γₙ\], where Γₙ is the subgroup of index pⁿ. Sending γ to 1 + T identifies Λ with ℤₚ\[\[T\]\], the ring of formal power series in T with coefficients in ℤₚ. A distinguished polynomial is a polynomial in T with leading coefficient 1 and all other coefficients divisible by p.
+
+**Problem.** Every nonzero f in ℤₚ\[\[T\]\] is in exactly one way a product f = p<sup>μ</sup> × P × u, with μ ≥ 0 an integer, P a distinguished polynomial and u a power series that has an inverse (the p-adic Weierstrass preparation theorem). So f has exactly λ zeros x with \|x\| &lt; 1 in an algebraic closure of ℚₚ, counted with multiplicity, where λ is the degree of P. For example (1 + T)ᵖ − 1 is distinguished, and its zeros are the p numbers ζ − 1 with ζᵖ = 1.
+
+**How the definition helps.** A power series with an inverse has a unit of ℤₚ as constant term, so \|u(x)\| = 1 when \|x\| &lt; 1 (our own). A root x of a distinguished polynomial has \|x\| &lt; 1, because otherwise the leading term would be larger than every other term (our own). So the zeros of f are the roots of P. The theorem is about power series, so it needs the description Λ = ℤₚ\[\[T\]\], and its proof is division with remainder by a distinguished polynomial (our own). Iwasawa applied μ and λ to class groups: in a tower of number fields with Galois group ℤₚ, the exponent of p in the nth class number is μpⁿ + λn + ν for large n.
+
+**Wikipedia:** [Iwasawa algebra](https://en.wikipedia.org/wiki/Iwasawa_algebra), [Weierstrass preparation theorem](https://en.wikipedia.org/wiki/Weierstrass_preparation_theorem). It says: “the Iwasawa algebra Λ(G) is isomorphic to the ring of the formal power series ℤₚ\[\[T\]\] in one variable over ℤₚ. The isomorphism is given by identifying 1 + T with a topological generator of G.”
+
+**Sources:**
+
+- [K. Iwasawa, On Γ-extensions of algebraic number fields, Bull. Amer. Math. Soc. 65 (1959), 183–226](https://doi.org/10.1090/S0002-9904-1959-10317-7)
+- [L. C. Washington, Introduction to Cyclotomic Fields, 2nd edition, Graduate Texts in Mathematics 83, Springer, 1997](https://doi.org/10.1007/978-1-4612-1934-7)
+
 ### Counting infinite places makes the unit rank places minus one
 
 **Remember:** Count each real embedding once and each conjugate pair of nonreal embeddings once.
@@ -19649,6 +19939,24 @@ $$x + y = z$”
 **Wikipedia:** [Dirichlet's unit theorem](https://en.wikipedia.org/wiki/Dirichlet%27s_unit_theorem). It says: “There will be r + 1 Archimedean places of K, either real or complex.”
 
 **Sources:** none listed.
+
+### Cyclotomic units are units by a geometric sum, and their index in the real units is the class number h⁺
+
+**Remember:** A cyclotomic unit is a unit built from the numbers 1 − ζ<sup>a</sup> and the roots of unity.
+
+*True by definition.* MSC 11R27 (Units and factorization), 11R18, 11R29. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let p be an odd prime and ζ a primitive pth root of unity. The units of the ring ℤ\[ζ\] are its elements whose inverse also lies in ℤ\[ζ\]. The cyclotomic units of ℚ(ζ) are the units that are products of powers of −ζ and of the numbers 1 − ζ<sup>a</sup> with 0 &lt; a &lt; p. They form the group generated by −ζ and the quotients (1 − ζ<sup>a</sup>)/(1 − ζ) with 1 &lt; a &lt; p. For p = 5 and ζ = e<sup>2πi/5</sup>, the cyclotomic unit 1 + ζ = (1 − ζ²)/(1 − ζ) equals −ζ³ times the golden ratio (1 + √5)/2.
+
+**Problem.** For each a with 1 &lt; a &lt; p, the number (1 − ζ<sup>a</sup>)/(1 − ζ) is a unit of ℤ\[ζ\]. The cyclotomic units have finite index in the group of all units of ℤ\[ζ\]. More exactly, the real cyclotomic units have index h⁺ in the group of real units of ℤ\[ζ\], where h⁺ is the class number of the real subfield ℚ(ζ + ζ⁻¹) (Kummer). The same holds for prime powers in place of p, but not for every n.
+
+**How the definition helps.** The quotient is the geometric sum 1 + ζ + ⋯ + ζ<sup>a−1</sup>, so it lies in ℤ\[ζ\]. Choose b with ab ≡ 1 modulo p. Then the inverse (1 − ζ<sup>ab</sup>)/(1 − ζ<sup>a</sup>) is the geometric sum 1 + ζ<sup>a</sup> + ⋯ + ζ<sup>a(b−1)</sup>, which also lies in ℤ\[ζ\] (our own). So the definition gives explicit units, where Dirichlet's unit theorem only gives the rank (p − 3)/2. The work is the index formula. Its proof writes the regulator of the cyclotomic units, a determinant of logarithms, as a product of values L(1, χ), and compares it with the analytic class number formula (our own).
+
+**Wikipedia:** [Cyclotomic unit](https://en.wikipedia.org/wiki/Cyclotomic_unit). It says: “The index of this subgroup of real cyclotomic units (those cyclotomic units in the maximal real subfield) within the full real unit group is equal to the class number of the maximal real subfield of the cyclotomic field.”
+
+**Sources:**
+
+- [L. C. Washington, Introduction to Cyclotomic Fields, 2nd edition, Graduate Texts in Mathematics 83, Springer, 1997](https://doi.org/10.1007/978-1-4612-1934-7)
 
 ### Prime valuations count S-unit rank
 
@@ -19812,6 +20120,24 @@ $$x + y = z$”
 
 - [Richard Dedekind, Über die Discriminanten endlicher Körper, Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen 29 (1882)](http://gdz.sub.uni-goettingen.de/en/dms/load/img/?IDDOC=39145)
 
+### The Minkowski bound makes the class group finite and reduces its computation to a few small primes
+
+**Remember:** Every ideal class contains an ideal of norm at most (n!/nⁿ)(4/π)<sup>r₂</sup>√\|d\|.
+
+*True by definition.* MSC 11R29 (Class numbers, class groups, discriminants), 11H06. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let K be a number field of degree n with discriminant d and with r₂ pairs of complex embeddings. Its Minkowski bound is the number M<sub>K</sub> = (n!/nⁿ)(4/π)<sup>r₂</sup>√\|d\|. The ideal class group of K is the group of nonzero fractional ideals of its ring of integers modulo the principal ideals. Its order is the class number, which is 1 exactly when the ring has unique factorization. For an imaginary quadratic field of discriminant d the bound is (2/π)√\|d\|.
+
+**Problem.** Every ideal class of K contains an ideal of the ring of integers of norm at most M<sub>K</sub>. So the class group is finite, and the classes of the prime ideals of norm at most M<sub>K</sub> generate it. For ℚ(√−19) the bound is about 2.77 and no ideal has norm 2, so the class number is 1. For ℚ(√−5) the bound is about 2.85, and the one ideal of norm 2 is not principal, so the class number is 2.
+
+**How the definition helps.** An ideal of norm m contains m, so it divides (m), and (m) has finitely many divisors. So finitely many ideals have norm at most M<sub>K</sub>. The integers of ℚ(√−19) are ℤ\[w\] with w² − w + 5 = 0, which has no root modulo 2, so (2) is a prime ideal of norm 4 (our own). In ℤ\[√−5\] the ideal (2, 1 + √−5) has norm 2 and is not principal, because x² + 5y² = 2 has no integer solution (our own). The work is the first statement. It comes from Minkowski's theorem that a convex symmetric region of large volume contains a nonzero point of a lattice, applied to an ideal as a lattice in ℝⁿ (our own). Since M<sub>K</sub> ≥ 1, the bound also gives \|d\| &gt; 1 when n &gt; 1, so some prime ramifies in every number field other than ℚ.
+
+**Wikipedia:** [Minkowski's bound](https://en.wikipedia.org/wiki/Minkowski%27s_bound). It says: “every class in the ideal class group of K contains an integral ideal of norm not exceeding Minkowski's bound”
+
+**Sources:**
+
+- [J. Neukirch, Algebraic Number Theory, Grundlehren der mathematischen Wissenschaften 322, Springer, 1999](https://doi.org/10.1007/978-3-662-03983-0)
+
 ### The narrow class group decides which primes a norm form represents
 
 **Remember:** Signs matter for norm forms, so count ideals with positive generators.
@@ -19877,6 +20203,25 @@ $$x + y = z$”
 **Wikipedia:** [Narrow class group](https://en.wikipedia.org/wiki/Narrow_class_group). It says: “where now Pₖ⁺ is the group of totally positive principal fractional ideals”
 
 **Sources:** none listed.
+
+### With conductors of characters, the discriminant of an abelian number field is a product over its characters
+
+**Remember:** The conductor of χ is the smallest modulus f such that χ(a) depends only on a modulo f.
+
+*Makes the theorem clean to state or prove.* MSC 11R29 (Class numbers, class groups, discriminants), 11R18, 11R42. arXiv math.NT. Level 3: graduate.
+
+**Definition.** A Dirichlet character modulo m is a homomorphism χ from (ℤ/mℤ)<sup>×</sup> to the nonzero complex numbers. Its conductor f<sub>χ</sub> is the smallest divisor f of m such that χ(a) depends only on a modulo f. For example, the character modulo 8 that sends 1 and 5 to 1 and sends 3 and 7 to −1 has conductor 4. An abelian number field K (Galois over ℚ, with commutative Galois group) lies in a cyclotomic field ℚ(ζₘ), whose Galois group is (ℤ/mℤ)<sup>×</sup>. The characters of K are the \[K:ℚ\] Dirichlet characters modulo m that are trivial on the subgroup that fixes K.
+
+**Problem.** Let K be a finite abelian extension of ℚ. Then the absolute value of the discriminant of K is the product of the conductors of the characters of K. For ℚ(ζₚ) with p an odd prime, one character has conductor 1 and the other p − 2 have conductor p, so the discriminant is ±p<sup>p−2</sup>. For ℚ(ζ₈) the conductors are 1, 4, 8 and 8, and the discriminant is 256.
+
+**How the definition helps.** One proof compares functional equations (our own). The zeta function of K is the product of the L-functions L(s, χ) of its characters, each taken modulo its conductor. Complete each function with its gamma factors, which agree on the two sides, and with \|d\|<sup>s/2</sup> or f<sub>χ</sub><sup>s/2</sup>, where d is the discriminant. The completed zeta function is then (\|d\|/∏f<sub>χ</sub>)<sup>s/2</sup> times the product of the completed L-functions. Both are unchanged under s ↦ 1 − s up to a constant of absolute value 1, so \|d\|/∏f<sub>χ</sub> = 1 (our own). The work is the product formula, which needs the splitting of every prime in K, and the functional equations. Hasse proved the formula for abelian extensions, Artin for all Galois extensions.
+
+**Wikipedia:** [Conductor–discriminant formula](https://en.wikipedia.org/wiki/Conductor%E2%80%93discriminant_formula). It says: “is a formula calculating the relative discriminant of a finite Galois extension L/K of local or global fields from the Artin conductors of the irreducible characters Irr(G) of the Galois group G = G(L/K).”
+
+**Sources:**
+
+- [H. Hasse, Führer, Diskriminante und Verzweigungskörper relativ-Abelscher Zahlkörper, J. reine angew. Math. 162 (1930), 169–184](https://doi.org/10.1515/crll.1930.162.169)
+- [L. C. Washington, Introduction to Cyclotomic Fields, 2nd edition, Graduate Texts in Mathematics 83, Springer, 1997](https://doi.org/10.1007/978-1-4612-1934-7)
 
 ### Decomposition groups turn counting prime factors into orbit counting
 
@@ -20032,6 +20377,24 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### For the modulus m∞ of ℚ, the ray class group is the group of units modulo m
+
+**Remember:** Take the ideals prime to 𝔪, modulo the principal ideals with a generator that is 1 modulo 𝔪 and positive where 𝔪 says so.
+
+*True by definition.* MSC 11R37 (Class field theory), 11R29. arXiv math.NT. Level 3: graduate.
+
+**Definition.** A modulus 𝔪 of a number field K is an ideal 𝔪₀ of its ring of integers together with a set of real embeddings of K. For ℚ the moduli are m and m∞, where m is a positive integer and ∞ stands for the real embedding. Write a ≡ 1 mod 𝔪 when a is a quotient of two integers of K that are prime to 𝔪₀ and congruent modulo 𝔪₀, and a is positive in each listed embedding. The ray class group of 𝔪 is the group of fractional ideals (quotients of nonzero ideals) prime to 𝔪₀, divided by the subgroup of principal ideals (a) with a ≡ 1 mod 𝔪.
+
+**Problem.** For ℚ and the modulus m∞, the ray class group is isomorphic to (ℤ/mℤ)<sup>×</sup>, the group of units modulo m. The isomorphism sends the ideal generated by a/b, for positive integers a and b prime to m, to the class of ab⁻¹. For the modulus m without ∞, the ray class group is (ℤ/mℤ)<sup>×</sup> modulo ±1. For every number field and every modulus, the ray class group is finite.
+
+**How the definition helps.** Every fractional ideal of ℚ prime to m has exactly one positive generator a/b, so the map is well defined and onto. Its kernel is the set of ideals (a/b) with a ≡ b modulo m, which is the subgroup in the definition because a/b is positive (our own). Without ∞ the generator −a/b also counts, so a and −a give one class (our own). In general the ray class group maps onto the class group, with kernel a quotient of the finite group (O/𝔪₀)<sup>×</sup> × {±1}ʳ, where O is the ring of integers and r is the number of listed embeddings (our own). So the work is the finiteness of the class group.
+
+**Wikipedia:** [Ray class field](https://en.wikipedia.org/wiki/Ray_class_field). It says: “If K is the field of rational numbers, m is a nonzero rational integer, and S comprises the archimedean place of K, then the ray class group of (m) and S is isomorphic to the group of units of ℤ/mℤ, and the ray class field is the field generated by the mth roots of unity.”
+
+**Sources:**
+
+- [J. Neukirch, Algebraic Number Theory, Grundlehren der mathematischen Wissenschaften 322, Springer, 1999](https://doi.org/10.1007/978-3-662-03983-0)
+
 ### Herbrand quotients make the first inequality computable
 
 **Remember:** Divide the size in Tate degree zero by the size in degree one.
@@ -20100,6 +20463,42 @@ $$x + y = z$”
 **Wikipedia:** [Ray class field](https://en.wikipedia.org/wiki/Ray_class_field). It says: “They are sometimes easier to handle theoretically because they are all quotients of a single group, and thus easier to compare.”
 
 **Sources:** none listed.
+
+### The primes x² + 5y² are the primes that split completely in ℚ(√−5, i)
+
+**Remember:** A prime splits completely when it breaks into as many different prime ideals as the degree of the field.
+
+*True by definition. Confidence: medium.* MSC 11R37 (Class field theory), 11E25, 11R44. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let K be a number field of degree n over ℚ, with ring of integers O. A prime number p splits completely in K when the ideal pO is a product of n different prime ideals. Each of them then has residue field 𝔽ₚ. For example 5 = (2 + i)(2 − i) splits completely in ℚ(i), and 3 does not, because 3 stays prime there. In the same way, a prime ideal 𝔭 of K splits completely in an extension L of K when 𝔭 becomes a product of \[L:K\] different prime ideals of L.
+
+**Problem.** Let p be a prime number other than 2 and 5. Then p = x² + 5y² for some integers x and y exactly when p splits completely in the field ℚ(√−5, i). This happens exactly when p ≡ 1 or 9 modulo 20. For example 29 = 3² + 5·2² and 41 = 6² + 5·1².
+
+**How the definition helps.** Write K = ℚ(√−5), with ring of integers ℤ\[√−5\]. For p other than 2 and 5, p = x² + 5y² exactly when (p) is the product of the two principal prime ideals generated by x + y√−5 and x − y√−5 (our own). The Hilbert class field H of K, its largest abelian extension that is unramified everywhere, is ℚ(√−5, i). A prime ideal of K splits completely in H exactly when it is principal. So p = x² + 5y² exactly when p splits completely in H (our own). H is generated by ℚ(i) and ℚ(√5), so this means p ≡ 1 modulo 4 and p ≡ ±1 modulo 5 (our own). The prime 3 splits in K but not in H, and 3 is not of the form x² + 5y². The work is class field theory, which gives the Hilbert class field.
+
+**Wikipedia:** [Hilbert class field](https://en.wikipedia.org/wiki/Hilbert_class_field), [Splitting of prime ideals in Galois extensions](https://en.wikipedia.org/wiki/Splitting_of_prime_ideals_in_Galois_extensions). It says: “Every prime ideal P of O<sub>K</sub> decomposes into the product of h<sub>K</sub>/f prime ideals in O<sub>E</sub>, where f is the order of \[P\] in the ideal class group of O<sub>K</sub>.”
+
+**Sources:**
+
+- [D. A. Cox, Primes of the Form x² + ny²: Fermat, Class Field Theory, and Complex Multiplication, 2nd edition, Wiley, 2013](https://doi.org/10.1002/9781118400722)
+
+### The ray class fields of ℚ are the cyclotomic fields, so class field theory contains the Kronecker–Weber theorem
+
+**Remember:** The ray class field is the abelian extension where exactly the primes of the trivial ray class split completely.
+
+*True by definition.* MSC 11R37 (Class field theory), 11R18, 11R20. arXiv math.NT. Level 3: graduate.
+
+**Definition.** A modulus 𝔪 of a number field K is an ideal of its ring of integers with a set of real embeddings; for ℚ the moduli are m and m∞. A prime ideal is in the trivial ray class of 𝔪 when it is a principal ideal (a) with a ≡ 1 modulo the ideal and a positive in the listed embeddings. The ray class field of 𝔪 is the finite abelian extension L of K (Galois, with commutative Galois group) in which a prime ideal not dividing 𝔪 splits completely, into \[L:K\] different prime ideals, exactly when it is in the trivial ray class. The conductor of an abelian extension is the smallest modulus whose ray class field contains it.
+
+**Problem.** The ray class field of ℚ for the modulus m∞ is the cyclotomic field ℚ(ζₘ), where ζₘ is a primitive mth root of unity. So the theorem of class field theory that every finite abelian extension lies in a ray class field gives, for ℚ, the Kronecker–Weber theorem: every finite abelian extension of ℚ lies in some ℚ(ζₘ).
+
+**How the definition helps.** The definition asks only for a splitting law. For ℚ(ζₘ) the law is classical: a prime p not dividing m splits completely exactly when p ≡ 1 modulo m, that is when (p), with its positive generator p, is in the trivial ray class of m∞ (our own). A Galois extension is fixed by its set of primes that split completely (Bauer, from Chebotarev's density theorem), so ℚ(ζₘ) is the ray class field (our own). The work is in the theorems of class field theory that each ray class field exists and that every finite abelian extension lies in one.
+
+**Wikipedia:** [Ray class field](https://en.wikipedia.org/wiki/Ray_class_field). It says: “Every finite abelian extension of a number field is contained in one of its ray class fields.”
+
+**Sources:**
+
+- [J. Neukirch, Algebraic Number Theory, Grundlehren der mathematischen Wissenschaften 322, Springer, 1999](https://doi.org/10.1007/978-3-662-03983-0)
 
 ### The transfer reduces the principal ideal theorem
 
@@ -20607,6 +21006,25 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### For ℚ every Hecke character is a Dirichlet character times a power of the absolute value
+
+**Remember:** A Hecke character is a continuous character of the ideles that is 1 on the numbers of the field.
+
+*True by definition.* MSC 11R56 (Adèle rings and groups), 11R42, 11R37. arXiv math.NT. Level 3: graduate.
+
+**Definition.** An idele of ℚ is a list x = (r, x₂, x₃, x₅, …) with r a nonzero real number and each xₚ a nonzero p-adic number, where xₚ is a p-adic unit for all but finitely many p. The ideles form a group, and each nonzero rational number q gives the idele (q, q, q, …). The absolute value of x is \|x\| = \|r\|·∏\|xₚ\|ₚ. A Hecke character of ℚ is a continuous homomorphism from the ideles to ℂ<sup>×</sup> that is 1 on the rational ideles. For a number field K the definition is the same, with the completions of K.
+
+**Problem.** Every Hecke character of ℚ can be written in exactly one way as χ(x) = χ₀(x)·\|x\|<sup>s</sup>, with s a complex number and χ₀ a Hecke character of finite order. The Hecke characters of finite order correspond one to one to the primitive Dirichlet characters. So the Hecke characters of ℚ are the Dirichlet characters times the powers of the absolute value.
+
+**How the definition helps.** Every idele x is in exactly one way a product q·t·u: q is a rational idele, t is a positive real number in the real coordinate, and u has real coordinate 1 and a p-adic unit at each p (our own). This uses unique factorization in ℤ and the fact that the units of ℤ are ±1. A Hecke character is 1 on q, so it is a pair of continuous characters. The character of the positive real numbers is t ↦ t<sup>s</sup>. The character of the compact group of the u is trivial on the u that are congruent to 1 modulo some N, so it is a character of (ℤ/Nℤ)<sup>×</sup>, a Dirichlet character (our own). Also \|x\| = t, because \|q\| = 1. Other fields have more: on ℚ(i), α ↦ (α/\|α\|)⁴ gives a Hecke character of infinite order that is not of this form (our own).
+
+**Wikipedia:** [Hecke character](https://en.wikipedia.org/wiki/Hecke_character). It says: “For the field of rational numbers, the idele class group is isomorphic to the product of positive reals ℝ⁺ with all the unit groups of the p-adic integers. So a quasicharacter can be written as product of a power of the norm with a Dirichlet character.”
+
+**Sources:**
+
+- [E. Hecke, Eine neue Art von Zetafunktionen und ihre Beziehungen zur Verteilung der Primzahlen. Erste Mitteilung, Math. Z. 1 (1918), 357–376](https://doi.org/10.1007/BF01465095)
+- [E. Hecke, Eine neue Art von Zetafunktionen und ihre Beziehungen zur Verteilung der Primzahlen. Zweite Mitteilung, Math. Z. 6 (1920), 11–51](https://doi.org/10.1007/BF01202991)
+
 ### Ideles with almost all unit coordinates have unique normalized representatives over ℚ
 
 **Remember:** One rational factor cancels every finite valuation and fixes the real sign.
@@ -20622,6 +21040,24 @@ $$x + y = z$”
 **nLab:** [group of ideles](https://ncatlab.org/nlab/show/group+of+ideles). It says: “The idele class group may be expressed as ℚ× ∖ 𝔸ℚ× ≃ (0,∞) × ∏ₚ ℤₚ×.”
 
 **Sources:** none listed.
+
+### Locally constant functions of compact support make the p-adic Fourier transform a finite computation
+
+**Remember:** On ℚₚ it is a locally constant function that vanishes outside a compact set, the p-adic stand-in for a smooth function that decays fast.
+
+*True by definition.* MSC 11R56 (Adèle rings and groups), 43A25, 11S40. arXiv math.NT, math.CA. Level 3: graduate.
+
+**Definition.** A Schwartz–Bruhat function on the p-adic numbers ℚₚ is a complex function that is locally constant and vanishes outside a compact set. It is a finite linear combination of indicator functions of balls a + pⁿℤₚ. On ℝ it is a Schwartz function: a smooth function that decays, with all its derivatives, faster than every power of 1/\|x\|. On the adeles of ℚ it is a finite sum of products of such local functions, with the indicator function of ℤₚ for all but finitely many p.
+
+**Problem.** Let ψ(x) = exp(2πi{x}), where {x} is the p-adic fractional part of x: the rational number in \[0, 1) with a power of p as denominator and x − {x} in ℤₚ. Put f̂(y) = ∫ f(x)ψ(xy) dx, where ℤₚ has volume 1. The transform of the indicator function of a + pⁿℤₚ is p⁻ⁿψ(ay) for y in p⁻ⁿℤₚ and 0 for other y. So the Fourier transform maps Schwartz–Bruhat functions on ℚₚ to Schwartz–Bruhat functions, and the indicator function of ℤₚ is its own transform.
+
+**How the definition helps.** Only finitely many balls occur, so it is enough to transform one indicator function (our own). On the ball, ψ(xy) = ψ(ay)ψ(zy) with z in pⁿℤₚ. The integral of the character z ↦ ψ(zy) over the compact group pⁿℤₚ is its volume p⁻ⁿ when the character is trivial, that is when y is in p⁻ⁿℤₚ, and 0 otherwise (our own). On ℝ the same theorem needs integration by parts (our own). On the adeles these functions satisfy Poisson summation: the sum of f(x) over the rational numbers x equals the sum of f̂(x). Tate applied it to the zeta integral of f(x)\|x\|<sup>s</sup> over the ideles to prove the functional equations of Hecke L-functions (our own).
+
+**Wikipedia:** [Schwartz–Bruhat function](https://en.wikipedia.org/wiki/Schwartz%E2%80%93Bruhat_function). It says: “In the non-archimedean case it says that the Fourier transform of a locally constant compactly supported function is again locally constant and compactly supported.”
+
+**Sources:**
+
+- [F. Bruhat, Distributions sur un groupe localement compact et applications à l'étude des représentations des groupes p-adiques, Bull. Soc. Math. France 89 (1961), 43–75](https://doi.org/10.24033/bsmf.1559)
 
 ### The idele class group states Artin reciprocity as one theorem
 
@@ -21253,6 +21689,25 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### One p-adic L-function passes through Bᵢ/i and a character sum, so the two are congruent modulo p
+
+**Remember:** It is the continuous p-adic function whose value at 1 − n is the L-value of χω⁻ⁿ at 1 − n with the Euler factor at p removed.
+
+*True by definition. Confidence: medium.* MSC 11S40 (Zeta functions and L-functions), 11R23, 11B68. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let p ≥ 5 be a prime. The Teichmüller character ω sends an integer a prime to p to the (p−1)th root of unity ω(a) in the p-adic integers ℤₚ with ω(a) ≡ a modulo p. A Dirichlet character ψ has generalized Bernoulli numbers B<sub>n,ψ</sub>, with L(1 − n, ψ) = −B<sub>n,ψ</sub>/n. For trivial ψ and n ≥ 2 they are the Bernoulli numbers Bₙ. For a nontrivial power ψ of ω, B<sub>1,ψ</sub> is 1/p times the sum of ψ(a)·a over 0 &lt; a &lt; p. Let i be even with 0 &lt; i &lt; p − 1. The Kubota–Leopoldt p-adic L-function Lₚ(s, ωⁱ) is the continuous function on ℤₚ with Lₚ(1 − n, ωⁱ) = −(1 − ψ(p)pⁿ⁻¹)B<sub>n,ψ</sub>/n for every integer n ≥ 1, where ψ = ω<sup>i−n</sup>, and ψ(p) is 1 for trivial ψ and 0 otherwise.
+
+**Problem.** Kubota and Leopoldt proved that this function exists. Its values lie in ℤₚ, and any two of its values are congruent modulo p. Comparing n = 1 with n = i gives B<sub>1,ψ</sub> ≡ Bᵢ/i modulo p for ψ = ω<sup>i−1</sup>. For p = 5 and i = 2, both sides are congruent to 3 modulo 5.
+
+**How the definition helps.** The integers 1 − n are dense in ℤₚ, so the definition leaves no choice (our own). The factor 1 − ψ(p)pⁿ⁻¹ removes the Euler factor at p; without it the values do not fit one continuous function. At n = i the value is −(1 − p<sup>i−1</sup>)Bᵢ/i, and at n = 1 it is −B<sub>1,ψ</sub> with ψ = ω<sup>i−1</sup> (our own). Since p − 1 does not divide i, Bᵢ/i is p-integral, and p<sup>i−1</sup> ≡ 0 modulo p, so the congruence follows (our own). The work is the existence of the function, and the fact that in its power series in s − 1 every coefficient after the first is divisible by p (Washington, Chapter 5).
+
+**Wikipedia:** [P-adic L-function](https://en.wikipedia.org/wiki/P-adic_L-function). It says: “The Kubota–Leopoldt p-adic L-function Lₚ(s, χ) interpolates the Dirichlet L-function with the Euler factor at p removed.”
+
+**Sources:**
+
+- [T. Kubota and H.-W. Leopoldt, Eine p-adische Theorie der Zetawerte. Teil I: Einführung der p-adischen Dirichletschen L-Funktionen, J. reine angew. Math. 214/215 (1964), 328–339](https://doi.org/10.1515/crll.1964.214-215.328)
+- [L. C. Washington, Introduction to Cyclotomic Fields, 2nd edition, Graduate Texts in Mathematics 83, Springer, 1997](https://doi.org/10.1007/978-1-4612-1934-7)
+
 ### Brauer invariants equate period and index
 
 **Remember:** Period and index are both the invariant's denominator.
@@ -21377,6 +21832,24 @@ $$x + y = z$”
 
 - [Duality for condensed cohomology of the Weil group of a p-adic field](https://arxiv.org/abs/2402.05565v1)
 
+### Teichmüller representatives split the p-adic units into roots of unity times 1 + pℤₚ
+
+**Remember:** ω(a) is the root of unity of order dividing p − 1 that is congruent to a modulo p.
+
+*True by definition.* MSC 11S85 (Other nonanalytic theory), 11R23, 11A07. arXiv math.NT. Level 3: graduate.
+
+**Definition.** Let p be an odd prime and let ℤₚ be the ring of p-adic integers. For a p-adic unit a, the Teichmüller representative ω(a) is the only solution of x<sup>p−1</sup> = 1 in ℤₚ with x ≡ a modulo p. It depends only on a modulo p. The map ω, read as a map from (ℤ/pℤ)<sup>×</sup> to the p-adic units, is the Teichmüller character. For p = 5, ω(2) is the square root of −1 in ℤ₅ that is congruent to 2 modulo 5, and ω(2) ≡ 57 modulo 125.
+
+**Problem.** For an odd prime p, the map a ↦ (ω(a), a/ω(a)) is an isomorphism from the group of p-adic units to the product of the group of (p−1)th roots of unity and the group 1 + pℤₚ. The first group is cyclic of order p − 1, and the second is isomorphic to the additive group ℤₚ. For p = 2 the same holds with ±1 and 1 + 4ℤ₂.
+
+**How the definition helps.** Hensel's lemma lifts each simple root modulo p of a polynomial to exactly one root in ℤₚ. Modulo p the polynomial x<sup>p−1</sup> − 1 has the p − 1 nonzero residues as simple roots, so ω(a) exists and is unique (our own). The product ω(a)ω(b) is a root that is congruent to ab, so it equals ω(ab), and ω is a homomorphism (our own). It splits the reduction map from the p-adic units onto (ℤ/pℤ)<sup>×</sup>, whose kernel is 1 + pℤₚ, and this gives the product (our own). The other definition, ω(a) = lim a<sup>pⁿ</sup>, needs a proof that the limit exists. The work is Hensel's lemma, and the p-adic logarithm that identifies 1 + pℤₚ with ℤₚ (our own).
+
+**Wikipedia:** [Teichmüller character](https://en.wikipedia.org/wiki/Teichm%C3%BCller_character). It says: “The multiplicative group of p-adic units is a product of the finite group of roots of unity and a group isomorphic to the p-adic integers.”
+
+**Sources:**
+
+- [N. Koblitz, p-adic Numbers, p-adic Analysis, and Zeta-Functions, 2nd edition, Graduate Texts in Mathematics 58, Springer, 1984](https://doi.org/10.1007/978-1-4612-1112-9)
+
 ### Artin–Schreier sheaves encode lifted characters
 
 **Remember:** Functions that twist by ψ under translation pick up the trace.
@@ -21499,6 +21972,25 @@ $$x + y = z$”
 **Sources:**
 
 - [Davis, M. (1973). Hilbert's tenth problem is unsolvable. American Mathematical Monthly 80, 233–269.](https://doi.org/10.1080/00029890.1973.11993265)
+
+### The Rédei symbol links three primes, and the primes 13, 61 and 937 are linked like the Borromean rings
+
+**Remember:** From p₁ and p₂ build a field of degree 8 with the symmetry group of the square; the symbol is 1 if p₃ splits completely in it and −1 if not.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11A15 (Power residues, reciprocity), 11R32, 57K10. arXiv math.NT, math.GT. Level 4: research.
+
+**Definition.** Let p₁, p₂, p₃ be different primes, all ≡ 1 modulo 4, each a square modulo each of the others. Choose integers x, y, z with no common factor such that x² = p₁y² + p₂z², y is even and x − y ≡ 1 modulo 4. Then k = ℚ(√p₁, √p₂, √α), with α = x + y√p₁, is a Galois extension of ℚ of degree 8 with the symmetry group of the square as Galois group, and only p₁ and p₂ ramify in it. The Rédei symbol \[p₁, p₂, p₃\] is 1 if p₃ splits into 8 primes in k, and −1 if not. To compute it, take s with s² ≡ p₁ modulo p₃: the symbol is 1 exactly when x + ys is a square modulo p₃ (if p₃ divides x + ys, use −s).
+
+**Problem.** Rédei's theorem (1939): the symbol does not depend on the choice of x, y, z, and it does not change when the primes are permuted. For 13, 61 and 937 each is a square modulo the others and the symbol is −1: they are unlinked in pairs and linked as a triple, like the Borromean rings.
+
+**How the definition helps.** The definition makes a reciprocity law for three primes possible to state. Morishita showed that it is the version for primes of Milnor's triple linking number of three knots, which is not zero for the Borromean rings (our own). The symmetry is not visible in the definition, where p₃ has a different part; it is the work of Rédei's proof. Example (our own calculation): 23² = 13·6² + 61·1², 23 − 6 = 17, and modulo 937, 386² ≡ 13 and 23 + 6·386 ≡ 465, which is not a square. Some solutions with y odd give +1, so the normalisation is needed (our own check).
+
+**Wikipedia:** [Borromean rings](https://en.wikipedia.org/wiki/Borromean_rings), [Arithmetic topology](https://en.wikipedia.org/wiki/Arithmetic_topology). It says: “The triple of primes (13, 61, 937) are linked modulo 2 (the Rédei symbol is −1) but are pairwise unlinked modulo 2 (the Legendre symbols are all 1).”
+
+**Sources:**
+
+- [L. Rédei, Ein neues zahlentheoretisches Symbol mit Anwendungen auf die Theorie der quadratischen Zahlkörper. I, J. reine angew. Math. 180 (1939), 1–43](https://doi.org/10.1515/crll.1939.180.1)
+- [M. Morishita, Milnor invariants and Massey products for prime numbers, Compos. Math. 140 (2004), 69–83](https://doi.org/10.1112/S0010437X03000137)
 
 ### Continued fractions with minus signs make the half-line a terminal coalgebra
 
@@ -22065,6 +22557,99 @@ $$x + y = z$”
 
 - [Wee Teck Gan and Shuichiro Takeda, A proof of the Howe duality conjecture](https://doi.org/10.1090/jams/839)
 
+### The vector of coset theta functions is modular for SL₂(ℤ), so each one is modular for Γ(N)
+
+**Remember:** A vector-valued modular form is a vector of functions that SL₂(ℤ) mixes by a fixed representation, here the Weil representation on L′/L.
+
+*True by definition. Confidence: medium.* MSC 11F27 (Theta series; Weil representation; theta correspondences), 11F11, 11E45. arXiv math.NT. Level 4: research.
+
+**Definition.** Let L be a positive definite lattice of even rank n with every ⟨v, v⟩ even, L′ its dual (the vectors with integer product with all of L) and D = L′/L, with Q(γ) = ⟨γ, γ⟩/2 modulo 1. The Weil representation ρ of SL₂(ℤ) acts on the space with basis vectors e(γ), γ in D. The matrix T of z ↦ z + 1 multiplies e(γ) by e<sup>2πiQ(γ)</sup>, and the matrix S of z ↦ −1/z sends e(γ) to i<sup>−n/2</sup>\|D\|<sup>−1/2</sup> times the sum of e<sup>−2πi⟨γ,δ⟩</sup> e(δ) over δ. A vector-valued modular form of weight k for ρ is a holomorphic map F to this space, bounded as Im τ → ∞, with F(gτ) = (cτ + d)ᵏ ρ(g)F(τ) for g in SL₂(ℤ) with bottom row (c, d).
+
+**Problem.** Let θ(γ) be the sum of e<sup>πiτ⟨v,v⟩</sup> over the vectors v in the coset γ. Then the sum of θ(γ)e(γ) is a vector-valued modular form of weight n/2 for ρ. If N is the least positive integer with N·Q(γ) = 0 for all γ, then ρ is trivial on Γ(N), the matrices congruent to the identity modulo N, so each θ(γ) is a modular form of weight n/2 for Γ(N).
+
+**How the definition helps.** T and S generate SL₂(ℤ), so the vector rule needs only two checks (our own account). On the coset γ every ⟨v, v⟩/2 is Q(γ) plus an integer, which gives the rule for T, and Poisson summation gives the rule for S. One θ(γ) alone has no such rule, because S mixes the cosets, so a direct proof must first find its subgroup. The work is that the formulas for T and S define a representation of SL₂(ℤ) that is trivial on Γ(N).
+
+**Paper or page:** [Weil representations associated to finite quadratic modules](https://arxiv.org/abs/1108.0202). It says: “To a finite quadratic module, that is, a finite abelian group D together with a non-singular quadratic form Q:D → Q/Z, it is possible to associate a representation of either the modular group, SL(2,Z), or its metaplectic cover, Mp(2,Z), on C\[D\], the group algebra of D. This representation is usually called the Weil representation associated to the finite quadratic module.”
+
+**Sources:**
+
+- [R. E. Borcherds, Automorphic forms with singularities on Grassmannians, Invent. Math. 132 (1998), 491–562](https://doi.org/10.1007/s002220050232)
+- [F. Strömberg, Weil representations associated to finite quadratic modules, arXiv:1108.0202](https://arxiv.org/abs/1108.0202)
+
+### Overconvergence makes Uₚ compact, which rules out a continuum of eigenvalues
+
+**Remember:** An overconvergent form is a p-adic modular form that still converges a fixed distance into the supersingular discs.
+
+*Rules out counterexamples. Confidence: medium.* MSC 11F33 (Congruences for modular and p-adic modular forms), 11F85. arXiv math.NT. Level 4: research.
+
+**Definition.** Fix a prime p ≥ 5. The ordinary locus of the p-adic modular curve of level 1 is the set of elliptic curves whose reduction modulo p is not supersingular; it is the curve minus finitely many open discs. A p-adic modular form of weight k is a p-adic analytic section of the bundle of weight k forms over this locus. It is overconvergent if it extends to a region \|E<sub>p−1</sub>\| ≥ p<sup>−r</sup> for some r &gt; 0, where the Eisenstein series E<sub>p−1</sub> has absolute value 1 exactly on the ordinary locus. The operator Uₚ sends ∑ aₙ qⁿ to ∑ a<sub>pn</sub> qⁿ.
+
+**Problem.** For an integer k and a small r &gt; 0, Uₚ is a compact operator on the p-adic Banach space of overconvergent forms of weight k on the region for r. So its nonzero eigenvalues are finite in number or tend to 0, and each has a finite-dimensional generalised eigenspace. On all p-adic modular forms of weight 12 this fails: every λ with \|λ\| &lt; 1 is an eigenvalue of Uₚ.
+
+**How the definition helps.** Uₚ maps forms on the region for r to forms on the larger region for pr, and restriction to the smaller region is compact (our own summary). The work is this enlargement, which uses the canonical subgroup of an elliptic curve. For the bad example (our own check), let V send ∑ aₙ qⁿ to ∑ aₙ q<sup>pn</sup>, so that Uₚ V = 1. Put g = Δ − VUₚΔ, with Δ = ∑ τ(n) qⁿ, so that Uₚ g = 0. Then f = g + λVg + λ²V²g + ⋯ converges and Uₚ f = λf. Coleman used compactness to prove that an overconvergent eigenform of integer weight k with \|λ\| &gt; p<sup>−(k−1)</sup> is classical, of level p.
+
+**Wikipedia:** [P-adic modular form](https://en.wikipedia.org/wiki/P-adic_modular_form), [Overconvergent modular form](https://en.wikipedia.org/wiki/Overconvergent_modular_form). It says: “Overconvergent p-adic modular forms are similar to the modular forms defined by Katz, except that the form has to be defined on a larger collection of elliptic curves.”
+
+**Sources:**
+
+- [N. M. Katz, p-adic properties of modular schemes and modular forms, in Modular Functions of One Variable III, Lecture Notes in Mathematics 350, Springer, 1973, 69–190](https://doi.org/10.1007/978-3-540-37802-0_3)
+- [R. F. Coleman, Classical and overconvergent modular forms, Invent. Math. 124 (1996), 215–241](https://doi.org/10.1007/s002220050051)
+
+### Harmonic means that ξ of the form is holomorphic, so ξ sends harmonic Maass forms to modular forms
+
+**Remember:** A harmonic weak Maass form is modular of weight k, grows at most like e<sup>Cy</sup>, and is killed by the weight k Laplace operator.
+
+*True by definition.* MSC 11F37 (Forms of half-integer weight; nonholomorphic modular forms), 11F12. arXiv math.NT. Level 4: research.
+
+**Definition.** Let k be an even integer and τ = x + iy in the upper half-plane. A weakly holomorphic modular form of weight k for SL₂(ℤ) is a holomorphic f with f((aτ + b)/(cτ + d)) = (cτ + d)ᵏ f(τ) whose expansion in q = e<sup>2πiτ</sup> has only finitely many negative powers of q, such as j = 1/q + 744 + ⋯. A harmonic weak Maass form of weight k is a smooth f with the same rule, with f = O(e<sup>Cy</sup>) as y → ∞ for some C, and with Δₖ f = 0. Here Δₖ = −y²(∂²/∂x² + ∂²/∂y²) + iky(∂/∂x + i∂/∂y).
+
+**Problem.** Let ξₖ(f) be 2iyᵏ times the complex conjugate of ∂f/∂τ̄. Then ξₖ sends the harmonic weak Maass forms of weight k onto the weakly holomorphic modular forms of weight 2 − k, and its kernel is the weakly holomorphic forms of weight k. For example ξ₂ sends E₂(τ) − 3/(πy), with E₂ = 1 − 24(q + 3q² + 4q³ + ⋯), to the constant 3/π.
+
+**How the definition helps.** The Laplace operator factors as Δₖ = −ξ<sub>2−k</sub> ∘ ξₖ, and ξ<sub>2−k</sub> kills exactly the holomorphic functions. So Δₖ f = 0 says exactly that ξₖ(f) is holomorphic. The chain rule gives the weight 2 − k, and the growth condition allows only finitely many negative powers of q. That the map is onto is the work, due to Bruinier and Funke. The forms that ξₖ sends to cusp forms make a smaller space, with a stronger growth condition.
+
+**Wikipedia:** [Harmonic Maass form](https://en.wikipedia.org/wiki/Harmonic_Maass_form). It says: “Since Δₖ = −ξ<sub>2−k</sub>ξₖ, the image of a harmonic Maass form is weakly holomorphic.”
+
+**Sources:**
+
+- [J. H. Bruinier and J. Funke, On two geometric theta lifts, Duke Math. J. 125 (2004), 45–90](https://doi.org/10.1215/S0012-7094-04-12513-8)
+
+### Quantum modular forms give Kontsevich's series, defined only at roots of unity, a modular law
+
+**Remember:** A quantum modular form lives on the rational numbers, and its failure to be modular is a smooth function.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11F37 (Forms of half-integer weight; nonholomorphic modular forms), 11F99, 57K16. arXiv math.NT. Level 4: research.
+
+**Definition.** A quantum modular form of weight k (Zagier, 2010) is a function f on the rational numbers, not on the upper half-plane. For each matrix in SL₂(ℤ) with rows (a, b), (c, d), the difference f(x) − ε(cx + d)<sup>−k</sup> f((ax + b)/(cx + d)), with ε a root of unity that depends on the matrix, must extend from the rational numbers to a continuous, smooth or real-analytic function on the real line minus finitely many points. Zagier left the kind of smoothness open on purpose.
+
+**Problem.** Kontsevich's series F(q) = 1 + (1 − q) + (1 − q)(1 − q²) + ⋯ is a finite sum when q is a root of unity; for example F(−1) = 3. Put φ(x) = e<sup>πix/12</sup> F(e<sup>2πix</sup>) for rational x. Zagier proved that φ(x + 1) = e<sup>πi/12</sup> φ(x) and that φ(x) + (ix)<sup>−3/2</sup> φ(−1/x) extends to a smooth function on ℝ that is real-analytic away from 0. So φ is a quantum modular form of weight 3/2.
+
+**How the definition helps.** Only the new definition can state this. F has no values on the upper half-plane: for \|q\| &lt; 1 its terms tend to ∏(1 − qⁿ), not to 0, so the series diverges. The definition asks only that the error in the modular law be a nice function, which makes sense on the rational numbers. The work is Zagier's 'strange identity' (our own summary). Near each root of unity, F agrees to all orders with a 'half-derivative' of the Dedekind eta function, a modular form of weight 1/2, and this gives the weight 2 − 1/2 = 3/2.
+
+**Paper or page:** [A "Strange" Vector-Valued Quantum Modular Form](https://arxiv.org/abs/1304.1210). It says: “These are functions that are not necessarily defined on the upper half plane but a priori are defined only on a subset of ℚ, and whose obstruction to modularity is some analytically "nice" function. Motivated by Zagier's example of the quantum modularity of Kontsevich's "strange" function F(q), we revisit work of Andrews, Jimenez-Urroz, and Ono to construct a natural vector-valued quantum modular form whose components are similarly "strange".”
+
+**Sources:**
+
+- [D. Zagier, Vassiliev invariants and a strange identity related to the Dedekind eta-function, Topology 40 (2001), 945–960](https://doi.org/10.1016/S0040-9383(00)00005-7)
+
+### Siegel modular forms of weight 8 cannot tell E₈ ⊕ E₈ from D₁₆⁺ until degree 4
+
+**Remember:** A Siegel modular form has a symmetric matrix variable Z and the factor det(CZ + D)ᵏ in place of (cz + d)ᵏ.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11F46 (Siegel modular groups; Siegel and Hilbert-Siegel modular and automorphic forms), 11F27, 11H06. arXiv math.NT. Level 4: research.
+
+**Definition.** The Siegel upper half-space of degree g is the set of symmetric complex g × g matrices Z with positive definite imaginary part. A Siegel modular form of degree g and weight k is a holomorphic F on it with F((AZ + B)(CZ + D)⁻¹) = det(CZ + D)ᵏ F(Z) for every integer symplectic matrix with g × g blocks A, B, C, D. For g = 1 it must also be bounded as Im Z grows; for g ≥ 2 this is automatic (Koecher). The theta series of degree g of an even unimodular lattice L in ℝⁿ (L equals its dual and every ⟨v, v⟩ is even) is the sum of e<sup>πi tr(GZ)</sup> over the g-tuples of vectors of L, with G their matrix of inner products. It has weight n/2.
+
+**Problem.** Up to rotation there are two even unimodular lattices in ℝ¹⁶, E₈ ⊕ E₈ and D₁₆⁺. Their theta series agree in degree 1, 2 and 3, so for g ≤ 3 the two lattices have the same number of g-tuples of vectors with any given inner products. Their theta series differ in degree 4.
+
+**How the definition helps.** Both series are Siegel modular forms of weight 8 with constant term 1. For g ≤ 3 these forms make a space of dimension 1 (the table on the page Siegel modular form), so the series agree. Witt proved degree 2 in 1941, and Igusa and Kneser later proved degree 3 independently (our own summary of the history). In degree 4 the space has dimension 2 (Poor and Yuen), and Igusa (1981) showed that the difference is a nonzero multiple of the Schottky form, a cusp form of weight 8 (the quote writes E₁₆ for D₁₆⁺).
+
+**Wikipedia:** [Schottky form](https://en.wikipedia.org/wiki/Schottky_form), [Siegel modular form](https://en.wikipedia.org/wiki/Siegel_modular_form), [Siegel theta series](https://en.wikipedia.org/wiki/Siegel_theta_series). It says: “Igusa (1981) showed that it is a multiple of the difference θ₄(E₈ ⊕ E₈) − θ₄(E₁₆) of the two genus 4 theta functions of the two 16-dimensional even unimodular lattices and that its divisor of zeros is irreducible.”
+
+**Sources:**
+
+- [J. Igusa, Schottky's invariant and quadratic forms, in E. B. Christoffel (Aachen/Monschau, 1979), Birkhäuser, 1981, 352–362](https://doi.org/10.1007/978-3-0348-5452-8_24)
+- [C. Poor and D. S. Yuen, Dimensions of spaces of Siegel modular forms of low weight in degree four, Bull. Austral. Math. Soc. 54 (1996), 309–315](https://doi.org/10.1017/s0004972700017779)
+
 ### A three-block product excludes exceptional zeros
 
 **Remember:** Four copies of a real zero overwhelm three poles.
@@ -22276,6 +22861,24 @@ $$x + y = z$”
 
 - [D. Ben-Zvi, Y. Sakellaridis, A. Venkatesh, Relative Langlands Duality (2024)](https://arxiv.org/abs/2409.04677)
 
+### A shift by (n − 1)/2 separates L-algebraic from C-algebraic, and the weight of a modular form decides which it is
+
+**Remember:** L-algebraic: integer exponents at the real place; C-algebraic: integers shifted by (n − 1)/2 for GLₙ.
+
+*Makes the theorem clean to state or prove. Confidence: low.* MSC 11F70 (Representation-theoretic methods; automorphic representations over local and global fields), 11R39, 11F80. arXiv math.NT, math.RT. Level 4: research.
+
+**Definition.** Let π be an automorphic representation of GLₙ over ℚ. Its component at the real place has a Langlands parameter, an n-dimensional representation of the Weil group of ℝ. On the nonzero complex numbers z this parameter is a sum of n characters z ↦ z<sup>aⱼ</sup> z̄<sup>bⱼ</sup> with aⱼ − bⱼ an integer. Buzzard and Gee call π L-algebraic if every aⱼ is an integer, and C-algebraic if every aⱼ lies in (n − 1)/2 + ℤ. For a general reductive group the shift is half the sum of the positive roots. C-algebraic is what Clozel called algebraic.
+
+**Problem.** For GLₙ, π is L-algebraic exactly when its twist by \|det\|<sup>(n−1)/2</sup> is C-algebraic. So the two notions agree for odd n, and for GL₁ both give the algebraic Hecke characters; for even n no π is both. For a cuspidal Hecke eigenform of weight k ≥ 2, with the unitary normalisation, a₁ = −b₁ = (k − 1)/2 and a₂ = −b₂ = −(k − 1)/2, so π is C-algebraic for even k and L-algebraic for odd k.
+
+**How the definition helps.** The first statement is immediate (our own account; the quoted abstract only announces the conjectures). Twisting by \|det\|ˢ multiplies each character by (z z̄)ˢ, so it adds s to every aⱼ and bⱼ. For Δ, of weight 12, the exponents are ±11/2, and the twist by \|det\|<sup>1/2</sup> gives the L-algebraic exponents 6 and −5. The work lies in attaching Galois representations to such π, as Deligne did for Δ. Buzzard and Gee conjecture that every L-algebraic π has one, and this is open in general.
+
+**Paper or page:** [The conjectural connections between automorphic representations and Galois representations](https://arxiv.org/abs/1009.0785). It says: “We state conjectures on the relationships between automorphic representations and Galois representations, and give evidence for them.”
+
+**Sources:**
+
+- [K. Buzzard and T. Gee, The conjectural connections between automorphic representations and Galois representations, arXiv:1009.0785](https://arxiv.org/abs/1009.0785)
+
 ### Arthur parameters index the discrete spectrum of GLₙ by SL₂ blocks
 
 **Remember:** Add an SL₂, and split the space into its blocks.
@@ -22401,6 +23004,27 @@ $$x + y = z$”
 
 - [A. Borel and H. Jacquet, Automorphic forms and automorphic representations, Proc. Sympos. Pure Math. 33, Part 1 (1979)](https://doi.org/10.1090/pspum/033.1/546598)
 
+### A well-rounded lattice has no short vectors, so the well-rounded retract has a compact quotient
+
+**Remember:** A lattice is well-rounded when its shortest nonzero vectors span the whole space.
+
+*True by definition. Confidence: medium.* MSC 11F75 (Cohomology of arithmetic groups), 11H55, 20J06. arXiv math.NT, math.GT. Level 4: research.
+
+**Definition.** A lattice in ℝⁿ is the set of integer combinations of a basis. Its minimal vectors are its shortest nonzero vectors, and it is well-rounded if they span ℝⁿ: the square lattice is, a long thin rectangular one is not. Let X be the space of lattices of covolume 1 with an oriented basis, up to rotation. SLₙ(ℤ) acts on X by change of basis, and for n = 2, X is the upper half-plane. The well-rounded retract W is the set of well-rounded lattices in X.
+
+**Problem.** Soulé for n = 3 and Ash for all n proved that X deforms onto W by a retraction that commutes with SLₙ(ℤ), that W has dimension n(n − 1)/2, and that W modulo SLₙ(ℤ) is compact, while X modulo SLₙ(ℤ) is not. So a torsion-free subgroup of finite index in SLₙ(ℤ) (one with no element of finite order except 1) has no cohomology above degree n(n − 1)/2. For n = 2, W is the tree formed by the images of the arc \|τ\| = 1, \|Re τ\| ≤ 1/2.
+
+**How the definition helps.** Compactness comes from the definition (our own account). A well-rounded lattice of covolume 1 has n independent vectors of the minimal length m. The box they span has volume at most mⁿ, and this volume is a positive integer multiple of the covolume, so m ≥ 1. No vector is short, and Mahler's criterion gives compactness. The work is the retraction: if the minimal vectors span only a subspace, shrink the orthogonal directions until a new minimal vector appears, and repeat. W is contractible like X, and a torsion-free subgroup acts freely on it.
+
+**Wikipedia:** [Mahler's compactness theorem](https://en.wikipedia.org/wiki/Mahler%27s_compactness_theorem). It says: “The assertion of Mahler's theorem is equivalent to the compactness of the space of unit-covolume lattices in ℝⁿ whose systole is larger or equal than any fixed ε&gt;0.”
+
+**Paper or page:** [Failure of the well-rounded retract for Outer space and Teichmüller space](https://arxiv.org/abs/2303.07893). It says: “The well-rounded retract for SL<sub>n</sub>(ℤ) is defined as the set of flat tori of unit volume and dimension n whose systoles generate a finite-index subgroup in homology. This set forms an equivariant spine of minimal dimension for the space of flat tori.”
+
+**Sources:**
+
+- [A. Ash, Small-dimensional classifying spaces for arithmetic subgroups of general linear groups, Duke Math. J. 51 (1984), 459–468](https://doi.org/10.1215/S0012-7094-84-05123-8)
+- [C. Soulé, The cohomology of SL₃(ℤ), Topology 17 (1978), 1–22](https://doi.org/10.1016/0040-9383(78)90009-5)
+
 ### L² cohomology makes Zucker's theorem statable: square-integrable forms on a locally symmetric variety see the intersection cohomology of its compactification
 
 **Remember:** Square-integrable forms ignore the cusps the way intersection cohomology does.
@@ -22420,6 +23044,25 @@ $$x + y = z$”
 - [S. Zucker, L² cohomology of warped products and arithmetic groups, Inventiones Mathematicae 70 (1982) 169–218](https://doi.org/10.1007/BF01390727)
 - [L. Saper and M. Stern, L²-cohomology of arithmetic varieties, Annals of Mathematics 132 (1990) 1–69](https://doi.org/10.2307/1971500)
 
+### Restriction to the cusp splits H¹ of SL₂(ℤ) into cusp forms, their conjugates and one Eisenstein class
+
+**Remember:** Cuspidal classes vanish on the stabiliser of every cusp; Eisenstein classes are the complement seen there.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11F75 (Cohomology of arithmetic groups), 11F67, 11F11. arXiv math.NT. Level 4: research.
+
+**Definition.** Let Γ = SL₂(ℤ), let k ≥ 4 be even, and let V be the complex polynomials in X and Y that are homogeneous of degree k − 2, with Γ acting by linear change of variables. H¹(Γ, V) is the space of maps c from Γ to V with c(gh) = c(g) + g·c(h), modulo the maps g ↦ g·v − v. The cuspidal cohomology is the kernel of the restriction to the stabiliser of the cusp ∞, which is generated by −1 and the matrix T of z ↦ z + 1. The Eisenstein cohomology is a complement of it that the Hecke operators preserve.
+
+**Problem.** The Eichler–Shimura isomorphism: a modular form f of weight k gives the class of the map that sends g to the integral of f(z)(X − zY)<sup>k−2</sup> dz from z₀ to g·z₀. The cusp forms and their complex conjugates fill the cuspidal cohomology, so it is isomorphic to Sₖ ⊕ S̄ₖ, with Sₖ the space of cusp forms. The Eisenstein series Eₖ spans the Eisenstein cohomology. So H¹(Γ, V) has dimension 2 dim Sₖ + 1, which is 3 for k = 12.
+
+**How the definition helps.** The definition by restriction makes the sizes easy to check (our own account). The H¹ of the stabiliser of ∞ is V modulo the image of T − 1, which is a line, so the cuspidal cohomology has codimension at most 1. SL₂(ℤ) is built from cyclic groups of orders 4 and 6 glued along ±1, and counting fixed vectors gives dim H¹ = 11 − 5 − 3 = 3 for k = 12. This fits 2 · 1 + 1, because Δ spans S₁₂ (our own count). The work is that the map from Sₖ ⊕ S̄ₖ is one-to-one, by the Petersson inner product, and that the class of Eₖ is nonzero at the cusp.
+
+**Wikipedia:** [Eichler–Shimura isomorphism](https://en.wikipedia.org/wiki/Eichler%E2%80%93Shimura_isomorphism). It says: “the Eichler cohomology group H¹<sub>P</sub>(G,M) is defined to be the kernel of the map from H¹(G,M) to Π<sub>c</sub> H¹(G<sub>c</sub>,M), where the product is over the cusps c of a fundamental domain of G, and G<sub>c</sub> is the subgroup fixing the cusp c.”
+
+**Sources:**
+
+- [M. Eichler, Eine Verallgemeinerung der Abelschen Integrale, Math. Z. 67 (1957), 267–298](https://doi.org/10.1007/BF01258863)
+- [G. Shimura, Sur les intégrales attachées aux formes automorphes, J. Math. Soc. Japan 11 (1959), 291–311](https://doi.org/10.2969/jmsj/01140291)
+
 ### Crystalline periods detect good reduction
 
 **Remember:** At p, crystalline replaces unramified as the test for good reduction.
@@ -22437,6 +23080,27 @@ $$x + y = z$”
 **Sources:**
 
 - [Coleman and Iovita, The Frobenius and monodromy operators for curves and abelian varieties](https://doi.org/10.1215/s0012-7094-99-09708-9)
+
+### Crystalline representations are the same as weakly admissible filtered φ-modules
+
+**Remember:** V is crystalline when the G-fixed part of B<sub>crys</sub> ⊗ V has dimension dim V over K₀.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11F80 (Galois representations), 14F30, 11S20. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** Let K be a finite extension of ℚₚ, K₀ its largest subfield unramified over ℚₚ, and G the absolute Galois group of K. Fontaine's ring B<sub>crys</sub> has an action of G, a Frobenius map φ, and a filtration after extending scalars to K. A continuous representation V of G on a finite-dimensional ℚₚ-vector space is crystalline if D(V), the part of B<sub>crys</sub> ⊗ V fixed by G, has dimension dim V over K₀. Then D(V) is a filtered φ-module: a K₀-vector space with a bijection φ, semilinear for the Frobenius of K₀, and a finite decreasing filtration Filⁱ of K ⊗ D(V).
+
+**Problem.** Let t<sub>N</sub>(D) be the p-adic valuation of the determinant of φ, and t<sub>H</sub>(D) the sum of i·dim(Filⁱ/Filⁱ⁺¹). D is weakly admissible if t<sub>H</sub>(D) = t<sub>N</sub>(D) and t<sub>H</sub>(D′) ≤ t<sub>N</sub>(D′) for every subspace D′ stable under φ. Colmez and Fontaine proved that V ↦ D(V) is an equivalence from crystalline representations to weakly admissible filtered φ-modules. In dimension 1, with φ(e) = λe and the filtration jumping only at i, this says that λ has valuation i. For the cyclotomic character, D is spanned by t⁻¹ ⊗ v, where t lies in Fil¹ and φ(t) = pt, so λ = 1/p and i = −1.
+
+**How the definition helps.** The definition turns a Galois representation into linear algebra: weak admissibility tests two integers on each subspace stable under φ. Fontaine proved that each D(V) is weakly admissible and that V ↦ D(V) is fully faithful (our own account). The work is the converse, "weakly admissible implies admissible" (our own). The line with λ = 1 and i = −1 fails the test, so no crystalline character gives it.
+
+**Wikipedia:** [P-adic Hodge theory](https://en.wikipedia.org/wiki/P-adic_Hodge_theory). It says: “Similarly, to formulate a conjecture explaining Grothendieck's mysterious functor, Fontaine introduced a ring B<sub>cris</sub> with G<sub>K</sub>-action, a "Frobenius" φ, and a filtration after extending scalars from K₀ to K.”
+
+**Paper or page:** [Slope filtration on Banach-Colmez spaces](https://arxiv.org/abs/1610.09822). It says: “We give a new proof of the "weakly admissible implies admissible" theorem of Colmez and Fontaine describing the semi-stable p-adic representations.”
+
+**Sources:**
+
+- [P. Colmez and J.-M. Fontaine, Construction des représentations p-adiques semi-stables, Inventiones Mathematicae 140 (2000) 1–43](https://doi.org/10.1007/s002220000042)
+- [J.-M. Fontaine, Sur certains types de représentations p-adiques du groupe de Galois d'un corps local; construction d'un anneau de Barsotti–Tate, Annals of Mathematics 115 (1982) 529–577](https://doi.org/10.2307/2007012)
 
 ### Determinants retain small-characteristic information
 
@@ -23724,6 +24388,24 @@ $$x + y = z$”
 - [A shifted Mahler measure identity for Boyd's family, Lemma 2.1](https://arxiv.org/abs/2202.09974)
 - [Yang, Liu and Tang, A Mahler Measure Identity Involving a Genus 2 Family, Section 1](https://ccj.pku.edu.cn/Article/DownLoad?id=364490499&type=ArticleFile)
 
+### The weight 3 polylogarithmic complex selects the combinations of trilogarithm values that give the Dedekind zeta value of F at 3
+
+**Remember:** Send the symbol {x} to {x} ⊗ x, with the first factor in the pre-Bloch group; the higher Bloch group is what this map sends to 0.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11G55 (Polylogarithms and relations with K-theory), 19F27, 11R42. arXiv math.NT, math.KT. Level 4: research.
+
+**Definition.** Let F be a field, and tensor all groups with ℚ. The group B₂(F) has one generator {x}₂ for each x in F other than 0 and 1, and the five-term relations of the dilogarithm. Goncharov's polylogarithmic complex of weight 3 is B₃(F) → B₂(F) ⊗ F<sup>×</sup> → Λ³F<sup>×</sup> with maps {x}₃ ↦ {x}₂ ⊗ x and {x}₂ ⊗ y ↦ (1 − x) ∧ x ∧ y. Here B₃(F) has generators {x}₃ and relations from functional equations of the trilogarithm. The kernel of the first map is the higher Bloch group of weight 3. Zagier's single-valued trilogarithm is ℒ₃(z) = Re(Li₃(z) − log\|z\| Li₂(z) + ⅓ log²\|z\| Li₁(z)), where Li<sub>n</sub>(z) = ∑ zᵏ/kⁿ.
+
+**Problem.** Goncharov's theorem. Let F be a number field with discriminant d, r₂ pairs of complex embeddings and Dedekind zeta function ζ<sub>F</sub>. Let σ₁, …, σ<sub>m</sub> be its real embeddings and one embedding from each complex pair. Then there are rational combinations y₁, …, y<sub>m</sub> of symbols {x} with x in F, each sent to 0 by {x} ↦ {x}₂ ⊗ x, such that ζ<sub>F</sub>(3) is a nonzero rational multiple of π<sup>3r₂</sup> \|d\|<sup>−1/2</sup> det(ℒ₃(σ<sub>i</sub>(y<sub>j</sub>))). For F = ℚ, ζ(3) = −(4/3)ℒ₃(−1).
+
+**How the definition helps.** The complex makes the statement possible: one value ℒ₃(x) has no simple relation to ζ<sub>F</sub>(3), and the theorem needs the combinations that the first map sends to 0 (our own remark). The work is Goncharov's map from K₅(F) ⊗ ℚ to the higher Bloch group, built from configurations of 6 points in the projective plane. ℒ₃ composed with this map is a nonzero rational multiple of the Borel regulator, which Borel's theorem relates to ζ<sub>F</sub>(3) (our own summary). For ℚ, −1 has finite order, so {−1} is in the kernel, and Li₃(−1) = −¾ζ(3).
+
+**Wikipedia:** [Bloch group](https://en.wikipedia.org/wiki/Bloch_group). It says: “Via substituting dilogarithm by trilogarithm or even higher polylogarithms, the notion of Bloch group was extended by Goncharov (Goncharov 1991) and Zagier (Zagier 1990).”
+
+**Sources:**
+
+- [A. B. Goncharov, Geometry of configurations, polylogarithms, and motivic cohomology, Adv. Math. 114 (1995), 197–318](https://doi.org/10.1006/aima.1995.1045)
+
 ### Three terms compute next-to-Milnor cohomology
 
 **Remember:** Next to the top degree, cohomology is a kernel modulo trilogarithm images.
@@ -24787,6 +25469,25 @@ $$x + y = z$”
 
 - [On Some Unramified Families of Motivic Euler Sums](https://arxiv.org/abs/2309.06925v3)
 
+### Mixed Tate motives over ℤ bound the number of independent multiple zeta values of each weight
+
+**Remember:** A mixed Tate motive over ℤ is built by extensions from the powers ℚ(n) of the motive of 2πi, and no step of it has a period such as log 2.
+
+*True by definition. Confidence: medium.* MSC 11M32 (Multiple Dirichlet series and zeta functions and multizeta values), 14F42, 19E15. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** The Tate motive ℚ(−1) is the motive of the first cohomology of the line minus 0, and its period is 2πi. The motives ℚ(n) are its tensor powers and their duals. A mixed Tate motive over ℚ has a filtration whose successive quotients are sums of copies of the ℚ(n). It is a mixed Tate motive over ℤ if every subquotient that is an extension of ℚ(n) by ℚ(n+1) splits; a non-split one has a period such as log 2. In this category the extensions of ℚ(0) by ℚ(n) form a space of dimension 1 for odd n ≥ 3 and 0 for other n, and there are no higher extensions.
+
+**Problem.** The multiple zeta value ζ(n₁, …, n<sub>r</sub>), with n₁ ≥ 2, is the sum, over integers k₁ &gt; … &gt; k<sub>r</sub> ≥ 1, of 1 divided by the product of the powers kᵢ<sup>nᵢ</sup>, and its weight is n₁ + … + n<sub>r</sub>. The values of weight k span a ℚ-vector space of dimension at most d<sub>k</sub>, where d₀ = 1, d₁ = 0, d₂ = 1 and d<sub>k</sub> = d<sub>k−2</sub> + d<sub>k−3</sub> (Terasoma; Deligne and Goncharov). In weight 8 there are 64 values, and d₈ = 4.
+
+**How the definition helps.** Each multiple zeta value of weight k is a period of a mixed Tate motive over ℤ, built from the paths from 0 to 1 on the line minus 0 and 1. By the extension groups, the symmetry group of the category has a free Lie algebra with one generator in each odd degree 3, 5, 7, …, and ζ(2) adds a variable of degree 2. Counting words in these gives 1/(1 − t² − t³), whose coefficients are the d<sub>k</sub> (our own summary). The work is the construction of the category, Borel's ranks of the K-groups of ℤ, which give the extension groups, and the proof that the path motive is unramified. Equality with d<sub>k</sub> is open.
+
+**Paper or page:** [Mixed Tate Motives and Multiple Zeta Values](https://arxiv.org/abs/math/0104231). It says: “In this paper, we construct an object of the abelian category of mixed Tate motive associated to multiple zeta values. as a consequence, we prove the inequality of the dimension of the vector space generated by multiple zeta values, which is conjectured by Zagier.”
+
+**Sources:**
+
+- [P. Deligne and A. B. Goncharov, Groupes fondamentaux motiviques de Tate mixte, Ann. Sci. École Norm. Sup. (4) 38 (2005), 1–56](https://doi.org/10.1016/j.ansens.2004.11.001)
+- [T. Terasoma, Mixed Tate motives and multiple zeta values, Invent. Math. 149 (2002), 339–369](https://doi.org/10.1007/s002220200218)
+
 ### Odd single zeta values have a two-term coaction
 
 **Remember:** One letter 1 leaves no nontrivial proper coaction term.
@@ -24949,6 +25650,24 @@ $$x + y = z$”
 **Sources:**
 
 - [Supercongruences of multiple harmonic q-sums and generalized finite/symmetric multiple zeta values](https://arxiv.org/abs/2012.07067v2)
+
+### The coaction on motivic multiple zeta values proves that the values with arguments 2 and 3 span all multiple zeta values
+
+**Remember:** A motivic multiple zeta value is ζ(n₁, …, n<sub>r</sub>) kept as an integral that the symmetry group of mixed Tate motives over ℤ can move, and the coaction records how it moves.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11M32 (Multiple Dirichlet series and zeta functions and multizeta values), 14F42, 16T05. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** The multiple zeta value ζ(n₁, …, n<sub>r</sub>), with n₁ ≥ 2, is the sum, over integers k₁ &gt; … &gt; k<sub>r</sub> ≥ 1, of 1 divided by the product of the powers kᵢ<sup>nᵢ</sup>, and its weight is n₁ + … + n<sub>r</sub>. It is an iterated integral of dt/t and dt/(1 − t) from 0 to 1. The motivic value ζ<sup>m</sup>(n₁, …, n<sub>r</sub>) is this integral kept as a motivic period, on which the symmetry group of mixed Tate motives over ℤ acts. These span a ℚ-algebra H graded by weight, and the period map from H to ℝ sends each ζ<sup>m</sup> to ζ. The action is a coaction Δ from H to A ⊗ H, where A is H modulo ζ<sup>m</sup>(2), with an explicit formula (Goncharov, Brown).
+
+**Problem.** Brown's theorem (2012): the motivic multiple zeta values ζ<sup>m</sup>(n₁, …, n<sub>r</sub>) with every n<sub>i</sub> equal to 2 or 3 are a basis of H. So every multiple zeta value is a ℚ-linear combination of the values ζ(n₁, …, n<sub>r</sub>) of the same weight with every n<sub>i</sub> equal to 2 or 3, as Hoffman conjectured. In weight 4, ζ(4) = (4/3)ζ(2,2) and ζ(3,1) = (1/3)ζ(2,2).
+
+**How the definition helps.** A linear relation between real numbers cannot be tested, but a relation between motivic values can: apply the coaction and compare the parts of lower weight. With this tool Brown proves, by induction on the number of 3s, that the motivic values with arguments 2 and 3 are linearly independent. The induction step needs a formula of Zagier for ζ(2, …, 2, 3, 2, …, 2). There are d<sub>k</sub> lists of 2s and 3s with sum k, where d<sub>k</sub> = d<sub>k−2</sub> + d<sub>k−3</sub>, and the weight k part of H has dimension at most d<sub>k</sub> (Terasoma; Deligne and Goncharov). So the values are a basis, and the period map gives the spanning statement (our own summary).
+
+**Paper or page:** [Mixed Tate motives over ℤ](https://arxiv.org/abs/1102.1312). It says: “We prove a conjecture by M. Hoffman which states that every multiple zeta value is a ℚ-linear combination of ζ(n<sub>1</sub>,..., n<sub>r</sub>) where n<sub>i</sub> ∈ {2,3}.”
+
+**Sources:**
+
+- [F. Brown, Mixed Tate motives over ℤ, Ann. of Math. 175 (2012), 949–976](https://doi.org/10.4007/annals.2012.175.2.10)
 
 ### Top-depth stuffle becomes shuffle
 
@@ -26857,6 +27576,25 @@ $$x + y = z$”
 **Sources:**
 
 - [Ramification groups of some finite Galois extensions of maximal nilpotency class over local fields of positive characteristic](https://arxiv.org/abs/2102.07928v4)
+
+### Fixed vectors stay independent over B, so Fontaine's module of fixed vectors has at most the dimension of V
+
+**Remember:** Tensor V with B and take the G-fixed vectors: V is B-admissible when they span B ⊗ V, which happens exactly when their dimension is dim V.
+
+*Makes the theorem clean to state or prove.* MSC 11S20 (Galois theory), 14F30, 11F80. arXiv math.NT. Level 4: research.
+
+**Definition.** Let a group G act linearly on a finite-dimensional vector space V over a field E, and by ring automorphisms on a commutative E-algebra B with fixed ring F. Fontaine's D<sub>B</sub>(V) is the F-module of the elements of B ⊗ V fixed by G. V is B-admissible if the natural map α from B ⊗ D<sub>B</sub>(V), a tensor product over F, to B ⊗ V is an isomorphism. In p-adic Hodge theory, E = ℚₚ, G is the Galois group of an algebraic closure of a finite extension K of ℚₚ, and B is a period ring: ℂₚ, B<sub>HT</sub> or B<sub>crys</sub>.
+
+**Problem.** If B is a field, then F is a field, α is injective, and dim<sub>F</sub> D<sub>B</sub>(V) ≤ dim<sub>E</sub> V, with equality exactly when V is B-admissible; Fontaine proved the same for B<sub>HT</sub> and B<sub>crys</sub>, which are not fields. Let G act on the line ℚₚ(1) by the cyclotomic character χ, its action on roots of unity of p-power order. For ℂₚ, the completed algebraic closure of K, F = K and D<sub>B</sub>(ℚₚ(1)) = 0 (Tate). For B<sub>HT</sub> = ℂₚ\[t, 1/t\] with g(t) = χ(g)t, t⁻¹ ⊗ v spans D<sub>B</sub>(ℚₚ(1)), so ℚₚ(1) is admissible for B<sub>HT</sub>.
+
+**How the definition helps.** Take d₁, …, dᵣ in D<sub>B</sub>(V), independent over F, and a relation ∑ bᵢdᵢ = 0 over B with the fewest nonzero terms and one bᵢ = 1. Apply g and subtract: the shorter relation ∑ (g(bᵢ) − bᵢ)dᵢ = 0 is trivial, so all bᵢ are in F, against independence. So α is injective, and dimensions over B give the bound (our own account). For other rings this injectivity is part of Fontaine's definition of a regular ring, and the work is to prove it. The example rests on Tate's theorem on the fixed elements of ℂₚ and its twists.
+
+**Wikipedia:** [B-admissible representation](https://en.wikipedia.org/wiki/B-admissible_representation). It says: “If B is a field, it is automatically regular. When B is regular, dim<sub>F</sub> D<sub>B</sub>(V) ≤ dim<sub>E</sub> V with equality if, and only if, α<sub>B,V</sub> is an isomorphism.”
+
+**Sources:**
+
+- [J.-M. Fontaine, Sur certains types de représentations p-adiques du groupe de Galois d'un corps local; construction d'un anneau de Barsotti–Tate, Annals of Mathematics 115 (1982) 529–577](https://doi.org/10.2307/2007012)
+- [J. T. Tate, p-Divisible groups, in Proceedings of a Conference on Local Fields (Driebergen, 1966), Springer, 1967, 158–183](https://doi.org/10.1007/978-3-642-87942-5_12)
 
 ### Drinfeld division points detect norms
 
@@ -28857,6 +29595,25 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### Elementary extensions make it a theorem that exp(−x²) has no elementary antiderivative
+
+**Remember:** Start from the rational functions and adjoin algebraic elements, logarithms and exponentials, finitely many times.
+
+*Makes the theorem clean to state or prove.* MSC 12H05 (Differential algebra), 26A36. arXiv math.AC, math.CA. Level 3: graduate.
+
+**Definition.** A differential field is a field F with an additive map f ↦ f′ such that (fg)′ = f′g + fg′. Its constants are the elements with f′ = 0. An elementary extension of F is reached from F in finitely many steps. Each step adjoins one element t that is algebraic over the field so far, or a logarithm (t′ = u′/u) or an exponential (t′ = u′t) of an element u of the field so far. An elementary function is an element of an elementary extension of the field ℂ(x) of rational functions with the usual derivative.
+
+**Problem.** Liouville's theorem, in Rosenlicht's form: let F be a differential field of characteristic 0, and let f in F have an antiderivative in an elementary extension of F with the same constants. Then f = v′ + ∑ cᵢuᵢ′/uᵢ for some v and nonzero uᵢ in F and constants cᵢ of F. So for rational functions f and g with g not constant, f·exp(g) has an elementary antiderivative exactly when f = a′ + ag′ for a rational function a. For exp(−x²) this asks for 1 = a′ − 2xa, which has no rational solution.
+
+**How the definition helps.** Without the definition, 'no closed form' means nothing, because the allowed steps are not fixed; with it, the claim is about a tower of fields. With F = ℂ(x, t) and t = exp(−x²), comparing the terms of degree 1 in t reduces the theorem to 1 = a′ − 2xa (our own summary). A pole of a of order k gives a′ a pole of order k + 1 that 2xa cannot cancel, so a is a polynomial; if a ≠ 0, 2xa has larger degree than a′ (our own). The work is Liouville's theorem, proved by Liouville in the 1830s; Rosenlicht gave an algebraic proof by induction on the steps.
+
+**Wikipedia:** [Liouville's theorem (differential algebra)](https://en.wikipedia.org/wiki/Liouville%27s_theorem_%28differential_algebra%29). It says: “Liouville's theorem states that if an elementary function has an elementary antiderivative, then the antiderivative can be expressed only using logarithms and functions that are involved, in some sense, in the original elementary function.”
+
+**Sources:**
+
+- [M. Rosenlicht, Integration in finite terms, The American Mathematical Monthly 79 (1972), 963–972](https://doi.org/10.1080/00029890.1972.11993166)
+- [M. Rosenlicht, Liouville's theorem on functions with elementary integrals, Pacific Journal of Mathematics 24 (1968), 153–161](https://doi.org/10.2140/pjm.1968.24.153)
+
 ### Fixed constants preserve solution dimension
 
 **Remember:** A full set of solutions needs no extra constants.
@@ -29178,6 +29935,43 @@ $$x + y = z$”
 **Sources:**
 
 - [F. Richman, The fundamental theorem of algebra: a constructive development without choice, Pacific Journal of Mathematics 196 (2000) 213–230](https://doi.org/10.2140/pjm.2000.196.213)
+
+### Resolvent degree turns Bring's reduction of the quintic into the statement RD(5) = 1
+
+**Remember:** RD(n) is the smallest d such that a root of the general polynomial of degree n is a composite of algebraic functions of at most d variables.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 12E12 (Equations in general fields), 12F10, 14E05. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Work over ℂ. The resolvent degree of a finite extension L/K of finitely generated fields is the smallest d with a tower K = K₀ ⊂ K₁ ⊂ … ⊂ Kᵣ such that L embeds in Kᵣ over K and each step adjoins a root of a polynomial whose coefficients lie in a subfield of transcendence degree at most d. RD(n) is the resolvent degree of the extension of ℂ(a₁, …, aₙ) by a root of xⁿ + a₁xⁿ⁻¹ + … + aₙ. So it is the smallest d such that a root is a composite of algebraic functions of at most d variables.
+
+**Problem.** For 2 ≤ n ≤ 5, RD(n) = 1: up to degree 4 by the formulas in radicals, and in degree 5 by Bring's reduction of the quintic to x⁵ + x + a. For every n ≥ 5, RD(n) ≤ n − 4. Brauer proved that RD(n) ≤ n − r for n ≥ (r − 1)! + 1, and Wolfson improved these bounds.
+
+**How the definition helps.** A radical is an algebraic function of one variable, so a formula in radicals is a tower with one variable at each step. Bring's substitution removes the terms x⁴, x³ and x² of a quintic by solving equations of degree at most 3, and a rescaling leaves x⁵ + x + a. In degree n the same steps leave n − 4 parameters (our own summary). The tower matters: in one step the quintic needs two parameters, because the essential dimension of S₅ is 2. Only upper bounds are proved: no proof is known that RD(n) &gt; 1 for any n, and Hilbert's 13th problem asks whether RD(7) = 3.
+
+**Paper or page:** [Tschirnhaus transformations after Hilbert](https://arxiv.org/abs/2001.06515), [Resolvent degree, Hilbert's 13th Problem and geometry](https://arxiv.org/abs/1803.04063). It says: “Let RD(n) denote the minimum d for which there exists a formula for the roots of the general degree n polynomial using only algebraic functions of d or fewer variables.”
+
+**Sources:**
+
+- [R. Brauer, On the resolvent problem, Annali di Matematica Pura ed Applicata 102 (1975), 45–55](https://doi.org/10.1007/BF02410594)
+- [B. Farb and J. Wolfson, Resolvent degree, Hilbert's 13th Problem and geometry, L'Enseignement Mathématique 65 (2020), 303–376](https://doi.org/10.4171/LEM/65-3/4-2)
+
+### Compressions restrict to subgroups, so the general polynomial of degree n needs at least ⌊n/2⌋ parameters
+
+**Remember:** The essential dimension of G is the smallest dimension of a variety with a faithful G-action onto which a faithful linear representation maps densely by a rational map that commutes with G.
+
+*True by definition. Confidence: medium.* MSC 12F10 (Separable extensions, Galois theory), 14L30, 20B30. arXiv math.AG, math.GR. Level 4: research.
+
+**Definition.** Fix a field k of characteristic 0, a finite group G and a faithful linear representation V of G. A compression of V is a rational map that commutes with G from V onto a dense subset of a variety Y on which G acts faithfully. The essential dimension ed(G) is the smallest dimension of such a Y, and it does not depend on V. For the symmetric group Sₙ, ed(Sₙ) is the fewest parameters to which a substitution y = c₀ + c₁x + … + cₙ₋₁xⁿ⁻¹, with each cᵢ rational in the coefficients, reduces the general polynomial of degree n. For example, z = (p/q)y turns y³ + py + q into z³ + mz + m with m = p³/q², so ed(S₃) = 1.
+
+**Problem.** Theorem of Buhler and Reichstein, in characteristic 0. For every n, ed(Sₙ) ≥ ⌊n/2⌋, and ed(Sₙ) ≤ n − 3 for n ≥ 5. Also ed(S₄) = ed(S₅) = 2 and ed(S₆) = 3.
+
+**How the definition helps.** With compressions the essential dimension is monotone: a compression for G is one for each subgroup H, so ed(H) ≤ ed(G) (our own). With substitutions this is not visible. The group Sₙ contains a product of ⌊n/2⌋ copies of ℤ/2, generated by disjoint transpositions. So the lower bound follows from the theorem that this product has essential dimension ⌊n/2⌋, which is where the work is. The upper bound is a compression onto the sets of n points of the projective line up to its automorphisms, a variety of dimension n − 3 (our own summary). The two bounds give ed(S₅) and ed(S₆).
+
+**Wikipedia:** [Essential dimension](https://en.wikipedia.org/wiki/Essential_dimension). It says: “The essential dimension of the symmetric group Sₙ (viewed as an algebraic group over k) is known for n ≤ 5 (for every base field k), for n = 6 (for k of characteristic not 2) and for n = 7 (in characteristic 0).”
+
+**Sources:**
+
+- [J. Buhler and Z. Reichstein, On the essential dimension of a finite group, Compositio Mathematica 106 (1997), 159–179](https://doi.org/10.1023/A:1000144403695)
 
 ### Derivations replace automorphisms in the Galois theory of purely inseparable extensions
 
@@ -32164,6 +32958,25 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### A strict p-ring is determined by its residue ring, and its elements are series of Teichmüller representatives
+
+**Remember:** A strict p-ring is p-adically complete, has no p-torsion and is perfect modulo p, so it is the ring of Witt vectors of its residue ring.
+
+*True by definition. Confidence: medium.* MSC 13F35 (Witt vectors and related rings), 11S15, 13J10. arXiv math.AC, math.NT. Level 3: graduate.
+
+**Definition.** Fix a prime p. A ring of characteristic p is perfect if x ↦ xᵖ is a bijection. A strict p-ring is a commutative ring A in which p is not a zero divisor, which is the inverse limit of the rings A/pⁿA, and whose residue ring A/pA is perfect; ℤₚ is the first example. The Teichmüller representative \[x\] of x in A/pA is the limit of aₙ<sup>pⁿ</sup>, where aₙ in A reduces to the pⁿth root of x.
+
+**Problem.** Let A be a strict p-ring with residue ring R. Each element of A is in exactly one way a sum ∑ \[xₖ\]pᵏ over k ≥ 0 with xₖ in R. If A′ is a strict p-ring with residue ring R′, each ring homomorphism R → R′ is the reduction of exactly one ring homomorphism A → A′. So R fixes A up to unique isomorphism: A is the ring W(R) of Witt vectors. For q = pᶠ, W(𝔽<sub>q</sub>) is ℤₚ with a root of unity of order q − 1 adjoined.
+
+**How the definition helps.** The definition serves one lemma: if a ≡ b modulo pᵏ with k ≥ 1, then aᵖ ≡ bᵖ modulo pᵏ⁺¹. So \[x\] exists, does not depend on the aₙ, and \[xy\] = \[x\]\[y\] (our own account). For the series, x₀ is the residue of a, and a − \[x₀\] = pa′ for one a′ only, since p is not a zero divisor; repeat with a′. A lift of φ: R → R′ sends \[x\] to \[φ(x)\], so the series fixes it. The work is the existence of W(R) and of the lift, through Witt's polynomials for the digits of a sum. Perfectness matters: ℤₚ\[√p\] is complete with residue field 𝔽ₚ but is not ℤₚ, and modulo p it is 𝔽ₚ\[t\]/(t²), which is not perfect (our own example).
+
+**Wikipedia:** [Witt vector](https://en.wikipedia.org/wiki/Witt_vector). It says: “This operation identifies the set of integers in ℤₚ(η) with infinite sequences of elements of ω(𝔽<sub>q</sub><sup>×</sup>) ∪ {0}.”
+
+**Sources:**
+
+- [J.-P. Serre, Local Fields, Graduate Texts in Mathematics 67, Springer, 1979](https://doi.org/10.1007/978-1-4757-5673-9)
+- [E. Witt, Zyklische Körper und Algebren der Charakteristik p vom Grad pⁿ. Struktur diskret bewerteter perfekter Körper mit vollkommenem Restklassenkörper der Charakteristik p, Journal für die reine und angewandte Mathematik 176 (1937) 126–140](https://doi.org/10.1515/crll.1937.176.126)
+
 ### Defining δ-rings by a p-derivation makes Frobenius lifts ring maps
 
 **Remember:** δ is the Frobenius lift minus the pth power, over p.
@@ -32749,6 +33562,24 @@ $$x + y = z$”
 - [J. Borger, The basic geometry of Witt vectors, I: The affine case, 2008, arXiv:0801.1691](https://arxiv.org/abs/0801.1691)
 - [J. Borger, Lambda-rings and the field with one element, 2009, arXiv:0906.3146](https://arxiv.org/abs/0906.3146)
 
+### Elements of the Habiro ring have a value at every root of unity, and the values determine the element
+
+**Remember:** Allow infinite sums of polynomial multiples of (1 − q)(1 − q²)⋯(1 − qⁿ); at a root of unity all but finitely many terms are zero.
+
+*Makes the theorem clean to state or prove.* MSC 13B35 (Completion of commutative rings), 57K16, 11B65. arXiv math.AC, math.QA. Level 4: research.
+
+**Definition.** Write (q)ₙ for the polynomial (1 − q)(1 − q²)⋯(1 − qⁿ). The Habiro ring is the inverse limit of the rings ℤ\[q\]/((q)ₙ). So an element is an infinite sum a₀ + a₁(q)₁ + a₂(q)₂ + ⋯ with each aₙ a polynomial with integer coefficients. If ζ is a root of unity of order m, then (q)ₙ is zero at ζ for every n ≥ m. So the sum is finite at ζ and has a value in ℤ\[ζ\]. Example: Kontsevich's series F = 1 + (q)₁ + (q)₂ + ⋯ has F(1) = 1 and F(−1) = 3.
+
+**Problem.** Habiro's theorems: an element of the Habiro ring is determined by its values at all the roots of unity. Also, for each single root of unity ζ, an element is determined by its power series in q − ζ, which has coefficients in ℤ\[ζ\].
+
+**How the definition helps.** The definition makes the theorems possible to state. A power series in q − 1 has no value at q = −1, and Kontsevich's series diverges for \|q\| &lt; 1, because its terms tend to a nonzero infinite product (our own). In the Habiro ring each value is a finite sum. If ζ has order m, then (q − ζ)ʲ divides (q)ₙ for n ≥ jm, so the sum is also a power series in q − ζ (our own). So the elements behave like holomorphic functions on the set of roots of unity. The work is the injectivity. Habiro proves it with completions of ℤ\[q\] along products of powers of cyclotomic polynomials (our own account).
+
+**Paper or page:** [Cyclotomic completions of polynomial rings](https://arxiv.org/abs/math/0209324). It says: “We show that any element of Z\[q\]<sup>N</sup> is uniquely determined by its power series expansion in q−ζ for each root ζ of unity. We also show that any element of Z\[q\]<sup>N</sup> is uniquely determined by its values at the roots of unity.”
+
+**Sources:**
+
+- [K. Habiro, Cyclotomic completions of polynomial rings, Publ. Res. Inst. Math. Sci. 40 (2004), 1127–1146](https://doi.org/10.2977/prims/1145475444)
+
 ### Flatness makes weakly étale maps compose and survive base change
 
 **Remember:** Weakly étale: the map and its multiplication map are both flat.
@@ -32967,6 +33798,25 @@ $$x + y = z$”
 **Sources:**
 
 - [Tobias Dyckerhoff, Compact generators in categories of matrix factorizations, Duke Math. J. 159 (2011) 223–274](https://doi.org/10.1215/00127094-1415869)
+
+### The derived tensor product is an animated ring, so Tor is a graded-commutative ring
+
+**Remember:** An animated ring is a commutative ring in each simplicial degree, taken up to the maps that are isomorphisms on all homotopy groups.
+
+*True by definition. Confidence: medium.* MSC 13D03 ((Co)homology of commutative rings and algebras (e.g., Hochschild, André-Quillen, cyclic, dihedral, etc.)), 13D07, 18G31. arXiv math.AC, math.AG. Level 4: research.
+
+**Definition.** A simplicial commutative ring A is a sequence of commutative rings A₀, A₁, A₂, … with face maps Aₙ → Aₙ₋₁ and degeneracy maps Aₙ → Aₙ₊₁ that are ring maps and satisfy the simplicial identities. The alternating sum of the face maps makes A a chain complex, and πᵢ(A) is its ith homology. Animated rings are these objects with every map that is an isomorphism on all πᵢ made invertible. For ring maps R → A and R → B, the derived tensor product is the simplicial ring with rings Pₙ ⊗ B over R, where P is a simplicial R-algebra of polynomial rings with π₀(P) = A and no other homotopy.
+
+**Problem.** Let R → A and R → B be maps of commutative rings. Then the groups Torᵢ(A, B) over R form a graded-commutative ring: ab = (−1)<sup>ij</sup> ba for a of degree i and b of degree j. For R = k\[x\] over a field k and A = B = k = R/(x), this ring is k\[ε\]/(ε²) with ε of degree 1.
+
+**How the definition helps.** The derived tensor product is again a simplicial commutative ring, and its πᵢ are the Torᵢ(A, B), because every Pₙ is a free R-module (our own). The homotopy groups of every simplicial commutative ring form a graded-commutative ring, as the quoted page shows. So the product on Tor needs no construction from resolutions with a product (our own). In the example, multiplication by x resolves k, so Tor₀ = Tor₁ = k and Tor₂ = 0 (our own check). The work is Quillen's theorem that P exists and that the result does not depend on P (our own).
+
+**Wikipedia:** [Simplicial commutative ring](https://en.wikipedia.org/wiki/Simplicial_commutative_ring). It says: “Then the ring structure of A gives π∗A = ⊕<sub>i ≥ 0</sub> πᵢA the structure of a graded-commutative graded ring as follows.”
+
+**Sources:**
+
+- [D. G. Quillen, Homotopical Algebra, Lecture Notes in Mathematics 43, Springer, 1967](https://doi.org/10.1007/BFb0097438)
+- [K. Česnavičius and P. Scholze, Purity for flat cohomology, arXiv:1912.10932](https://arxiv.org/abs/1912.10932)
 
 ### Complete intersection dimension gives Serre's criterion for complete intersections
 
@@ -35406,6 +36256,43 @@ $$x + y = z$”
 
 - [Jochen Heinloth, Notes on differentiable stacks, Mathematisches Institut, Seminars, Universität Göttingen (2004–05) 1–32](https://math.nyu.edu/~tschinke/WS04/pdf/heinloth.pdf)
 
+### The 2-fibre product of a point with itself over BG is the group G
+
+**Remember:** A point of the 2-fibre product is a point of each factor and an isomorphism between their two images.
+
+*True by definition. Confidence: medium.* MSC 14A20 (Generalizations (algebraic spaces, stacks)), 18N10, 55R10. arXiv math.AG, math.CT. Level 3: graduate.
+
+**Definition.** Let 𝒳, 𝒴 and 𝒵 be categories fibred in groupoids over a category 𝒞, and let f: 𝒳 → 𝒵 and g: 𝒴 → 𝒵 be functors over 𝒞. An object of the 2-fibre product 𝒳 ×<sub>𝒵</sub> 𝒴 over an object U of 𝒞 is a triple (x, y, α): an object x of 𝒳 over U, an object y of 𝒴 over U, and an isomorphism α: f(x) → g(y) over the identity of U. An arrow is a pair of arrows of 𝒳 and 𝒴 over the same arrow of 𝒞 that commutes with the isomorphisms α. The ordinary fibre product asks for f(x) = g(y).
+
+**Problem.** Let G be a topological group and BG the category of principal G-bundles over all spaces. A space X stands for the category of maps U → X. A principal G-bundle P over X gives a functor X → BG, and the trivial bundle gives pt → BG. Then X ×<sub>BG</sub> pt is equivalent to the space P. For X = pt this gives pt ×<sub>BG</sub> pt = G.
+
+**How the definition helps.** An object over U is a map u: U → X with an isomorphism from the pullback of P along u to the trivial bundle U × G. Such an isomorphism is the same as a section of the pullback, that is, a map U → P that lifts u. Only identity arrows lie over the identity of U, so we get the space P (our own check). The isomorphism α holds all the information: the ordinary fibre product of pt with itself over BG is a point (our own). The work is that the triples are universal among squares that commute up to a chosen isomorphism, which the quoted lemma proves.
+
+**Paper or page:** [Categories, Lemma 4.32.3](https://stacks.math.columbia.edu/tag/0040). It says: “an object of 𝒳 ×<sub>𝒮</sub> 𝒴 is a quadruple (U, x, y, f), where U ∈ Ob(𝒞), x ∈ Ob(𝒳<sub>U</sub>), y ∈ Ob(𝒴<sub>U</sub>), and f : F(x) → G(y) is an isomorphism in 𝒮<sub>U</sub>”
+
+**Sources:**
+
+- [G. Laumon and L. Moret-Bailly, Champs algébriques, Springer, 2000](https://doi.org/10.1007/978-3-540-24899-6)
+
+### A variety with rational singularities has the same line bundle cohomology as its resolution
+
+**Remember:** A singularity is rational if the functions on a resolution have no higher cohomology over it.
+
+*Rules out counterexamples. Confidence: medium.* MSC 14B05 (Singularities in algebraic geometry), 14J17, 14E15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let X be a normal variety over a field of characteristic 0. A resolution of X is a proper map f: Y → X from a smooth variety that is an isomorphism over a dense open set. The higher direct image Rⁱf∗𝒪<sub>Y</sub> is the sheaf on X that records the ith cohomology of functions on the preimages of small open sets. X has rational singularities if Rⁱf∗𝒪<sub>Y</sub> = 0 for all i &gt; 0 for one resolution, and then for every resolution. The cone x² + y² + z² = 0 is rational; the cone x³ + y³ + z³ = 0 is not: R¹f∗𝒪<sub>Y</sub> has dimension 1 at the vertex.
+
+**Problem.** Let X be a projective variety with rational singularities over a field of characteristic 0, f: Y → X a resolution and L a line bundle on X. Then Hⁱ(X, L) ≅ Hⁱ(Y, f\*L) for every i, where f\*L is the pullback. This fails for the cubic cone in ℙ³: for L = 𝒪, H¹ is 0 on the cone and has dimension 1 on its resolution. In characteristic 0 rational singularities are Cohen–Macaulay (Kempf), and quotients of smooth affine varieties by finite or reductive groups have rational singularities (Viehweg, Boutot).
+
+**How the definition helps.** The definition is made for this proof. On a normal variety f∗𝒪<sub>Y</sub> = 𝒪<sub>X</sub>, so f∗f\*L = L and Rⁱf∗f\*L = L ⊗ Rⁱf∗𝒪<sub>Y</sub> = 0 for i &gt; 0, and the Leray spectral sequence gives the isomorphism (our own). For the cubic cone, the resolution replaces the vertex by a curve of genus 1, which gives the nonzero R¹f∗𝒪<sub>Y</sub> (our own check). The work is the independence of the resolution and the proofs that given singularities are rational.
+
+**Wikipedia:** [Rational singularity](https://en.wikipedia.org/wiki/Rational_singularity). It says: “a scheme X has rational singularities, if it is normal, of finite type over a field of characteristic zero, and there exists a proper birational map f : Y → X from a regular scheme Y such that the higher direct images of f∗ applied to 𝒪<sub>Y</sub> are trivial.”
+
+**Sources:**
+
+- [G. Kempf, F. Knudsen, D. Mumford and B. Saint-Donat, Toroidal Embeddings I, Lecture Notes in Mathematics 339, Springer, 1973](https://doi.org/10.1007/BFb0070318)
+- [J.-F. Boutot, Singularités rationnelles et quotients par les groupes réductifs, Inventiones Mathematicae 88 (1987), 65–68](https://doi.org/10.1007/BF01405091)
+
 ### Regular local rings are domains, so the components of a regular scheme never cross
 
 **Remember:** At each point the maximal ideal needs only as many generators as the dimension of the local ring.
@@ -35805,6 +36692,42 @@ $$x + y = z$”
 **Sources:**
 
 - [Alexander Grothendieck, Techniques de construction et théorèmes d'existence en géométrie algébrique IV, les schémas de Hilbert, Séminaire Bourbaki 6 (1960–1961), exposé 221](http://www.numdam.org/item/SB_1960-1961__6__249_0/)
+
+### The Hilbert scheme of n points of a smooth surface is smooth of dimension 2n
+
+**Remember:** A point of the Hilbert scheme of n points is an ideal whose quotient ring has dimension n.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14C05 (Parametrization (Chow and Hilbert schemes)), 14J10. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let k be an algebraically closed field and R = k\[x, y\]. A point of the Hilbert scheme of n points of the plane is an ideal I of R such that R/I has dimension n over k. For n distinct points, I is the ideal of the polynomials that vanish at them. When points collide, the ideal keeps a direction: (x, y²) and (x², y) are different points for n = 2. For a scheme X, a map from a scheme T to the Hilbert scheme of n points of X is a closed subscheme of T × X whose functions are locally free of rank n over the functions on T.
+
+**Problem.** Fogarty's theorem. Let X be a smooth connected quasi-projective surface over an algebraically closed field. Then the Hilbert scheme of n points of X is smooth and irreducible of dimension 2n. In dimension 3 this fails: the Hilbert scheme of 4 points of 3-space is irreducible of dimension 12, but its tangent space at (x, y, z)² has dimension 18.
+
+**How the definition helps.** The definition by families gives the tangent space at I: the R-linear maps from I to R/I (our own). At I = (x, y²) such a map sends x and y² to any two elements of R/I, which has basis 1, y, so the dimension is 4 = 2n (our own check). At (x, y, z)² the relations between the six generators force their images into the span of x, y, z, so the dimension is 6 · 3 = 18 (our own check). The work is Fogarty's two steps: every point is a limit of n distinct points, and every tangent space has dimension 2n. Together they give smoothness.
+
+**Wikipedia:** [Hilbert scheme](https://en.wikipedia.org/wiki/Hilbert_scheme). It says: “For example, one might expect the Hilbert scheme of d points (more precisely dimension 0, length d subschemes) of a scheme of dimension n to have dimension dn, but if n ≥ 3 its irreducible components can have much larger dimension.”
+
+**Sources:**
+
+- [J. Fogarty, Algebraic families on an algebraic surface, American Journal of Mathematics 90 (1968), 511–521](https://doi.org/10.2307/2373541)
+
+### Cutting and pasting defines a ring in which counting points over a finite field is a homomorphism
+
+**Remember:** Cut a variety into a closed piece and the rest and add the two classes; multiply classes by taking the product of varieties.
+
+*True by definition.* MSC 14C15 ((Equivariant) Chow groups and rings; motives), 14G15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Fix a field k. A variety over k is a space glued from finitely many solution sets of polynomial equations with coefficients in k. The Grothendieck ring K₀(Var<sub>k</sub>) is the abelian group with one generator \[X\] for each variety X and two kinds of relations: \[X\] = \[Y\] when X and Y are isomorphic, and \[X\] = \[Z\] + \[X − Z\] when Z is a closed subvariety of X. The product is \[X\]·\[Y\] = \[X × Y\]. The class of a point is 1, and 𝕃 is the class of the affine line 𝔸¹.
+
+**Problem.** Let k be the finite field 𝔽<sub>q</sub>. Sending \[X\] to the number of points of X with coordinates in 𝔽<sub>q</sub> gives a well-defined ring homomorphism from K₀(Var<sub>k</sub>) to ℤ. Over every field, \[ℙⁿ\] = 1 + 𝕃 + 𝕃² + … + 𝕃ⁿ. So the projective space ℙⁿ has 1 + q + … + qⁿ points over 𝔽<sub>q</sub>.
+
+**How the definition helps.** The ring is given by generators and relations. So a rule that gives a number to each variety is a ring homomorphism as soon as it respects the relations. Counting points does: the points of X are those of Z together with those of X − Z, and a point of X × Y is a pair of points (our own check). For ℙⁿ, a hyperplane is a closed copy of ℙⁿ⁻¹ and its complement is 𝔸ⁿ, with class 𝕃ⁿ, so induction gives the sum (our own). The work moves into the study of the ring itself, which is hard: over ℂ the class 𝕃 is a zero divisor (Borisov, 2014).
+
+**Wikipedia:** [Motivic zeta function](https://en.wikipedia.org/wiki/Motivic_zeta_function). It says: “For example if k is a finite field and A=ℤ is the ring of integers, then μ(X)=\#(X(k)) defines a motivic measure, the counting measure.”
+
+**Sources:**
+
+- [L. Borisov, Class of the affine line is a zero divisor in the Grothendieck ring, arXiv:1412.6194 (2014)](https://arxiv.org/abs/1412.6194)
 
 ### Pure motives are the universal target of Weil cohomologies
 
@@ -36214,6 +37137,24 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### Chern classes put the Néron–Severi group inside H², so the Picard number is at most the Hodge number of type (1, 1)
+
+**Remember:** NS(X) is line bundles up to algebraic equivalence; over ℂ it is the set of classes in H²(X, ℤ) that line bundles reach.
+
+*True by definition.* MSC 14C22 (Picard groups), 14C30, 14C20. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let X be a smooth projective variety over ℂ. The Picard group Pic(X) is the group of line bundles up to isomorphism. Its subgroup Pic⁰(X) holds the classes that an algebraic family joins to the trivial bundle (algebraic equivalence). The Néron–Severi group is NS(X) = Pic(X)/Pic⁰(X), and its rank ρ(X) is the Picard number. Over ℂ, NS(X) is also the image of the first Chern class c₁ from Pic(X) to H²(X, ℤ).
+
+**Problem.** NS(X) is a finitely generated abelian group, and ρ(X) ≤ h<sup>1,1</sup>(X), the dimension of the part of H²(X, ℂ) of Hodge type (1,1). More exactly, NS(X) is the group of classes in H²(X, ℤ) whose image in H²(X, ℂ) has type (1,1) (Lefschetz). So ρ(ℙ²) = 1, ρ(ℙ¹ × ℙ¹) = 2, and ρ ≤ 20 for a complex K3 surface. In characteristic p NS(X) is still finitely generated (Néron), but some K3 surfaces have ρ = 22.
+
+**How the definition helps.** By GAGA, analytic line bundles are algebraic, so the exponential sequence 0 → ℤ → 𝒪 → 𝒪<sup>×</sup> → 0 gives an exact sequence H¹(X, 𝒪) → Pic(X) → H²(X, ℤ) → H²(X, 𝒪), with c₁ in the middle. So NS(X) lies in H²(X, ℤ), which is finitely generated because X is a compact manifold. The last map is the projection to the (0,2) part, and a real class with no (0,2) part has no (2,0) part, by complex conjugation (our own account). The work is to match the algebraic definition: the image of H¹(X, 𝒪) is exactly Pic⁰(X) (our own).
+
+**Wikipedia:** [Néron–Severi group](https://en.wikipedia.org/wiki/N%C3%A9ron%E2%80%93Severi_group). It says: “The first arrow is the first Chern class on the Picard group c₁: Pic(V) → H²(V, ℤ), and the Neron-Severi group can be identified with its image.”
+
+**Sources:**
+
+- [P. Griffiths and J. Harris, Principles of Algebraic Geometry, Wiley, 1978 (reprinted 1994)](https://doi.org/10.1002/9781118032527)
+
 ### Properness algebraizes holomorphic line bundles
 
 **Remember:** Proper means compact analytically, and compactness is where GAGA works.
@@ -36460,6 +37401,25 @@ $$x + y = z$”
 **Paper or page:** [On exact sequences of Hodge theoretic fundamental groups](https://arxiv.org/abs/2503.13307). It says: “Then 𝕍 is of finite monodromy.”
 
 **Sources:** none listed.
+
+### Counting each elliptic curve with weight 1/\|Aut\| gives the moduli stack the Euler characteristic −1/12
+
+**Remember:** A point of the moduli stack is an elliptic curve with its automorphism group, and it counts as 1 over the order of that group.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14D23 (Stacks and moduli problems), 14H52, 11F11. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** An elliptic curve over a base S is a smooth proper family of curves of genus 1 over S with a chosen section. The moduli stack M<sub>1,1</sub> assigns to each S the groupoid of elliptic curves over S and their isomorphisms. Over ℂ every elliptic curve is ℂ/(ℤ + ℤτ) for some τ in the upper half-plane ℍ, and two values of τ give isomorphic curves exactly when a matrix in SL₂(ℤ) carries one to the other. So M<sub>1,1</sub> is the quotient of ℍ by SL₂(ℤ) in which each point keeps its stabiliser, the automorphism group of the curve. Its orbifold Euler characteristic weights each piece by 1 over the order of this group.
+
+**Problem.** The orbifold Euler characteristic of M<sub>1,1</sub> over ℂ is −1/12, the value ζ(−1) of the Riemann zeta function. The j-line ℂ, whose points are the isomorphism classes of elliptic curves, has Euler characteristic 1.
+
+**How the definition helps.** No finite cell complex has Euler characteristic −1/12, so the statement needs the stack. The curve with τ = i has 4 automorphisms, the curve with τ = e<sup>2πi/3</sup> has 6, and all others have 2. The j-line minus these two points has Euler characteristic −1, so the count is −1/2 + 1/4 + 1/6 = −1/12 (our own). A second count agrees: the matrices congruent to the identity modulo 3 form a subgroup of index 24 that acts freely on ℍ, the quotient is a sphere minus 4 points, and −2/24 = −1/12 (our own). The work is that the count does not depend on such choices (our own).
+
+**Wikipedia:** [Moduli stack of elliptic curves](https://en.wikipedia.org/wiki/Moduli_stack_of_elliptic_curves). It says: “Then, the moduli stack of elliptic curves over ℂ is given by the stack quotient ℳ<sub>1,1</sub> ≅ \[SL₂(ℤ)\\𝔥\]”
+
+**Sources:**
+
+- [J. Harer and D. Zagier, The Euler characteristic of the moduli space of curves, Inventiones Mathematicae 85 (1986), 457–485](https://doi.org/10.1007/BF01390325)
+- [R. Hain, Lectures on Moduli Spaces of Elliptic Curves, arXiv:0812.1803](https://arxiv.org/abs/0812.1803)
 
 ### Deligne–Mumford stacks are exactly the stacks with unramified diagonal
 
@@ -37241,6 +38201,25 @@ $$x + y = z$”
 
 - [Yevsey Nisnevich, The completely decomposed topology on schemes and associated descent spectral sequences in algebraic K-theory, in: Algebraic K-Theory: Connections with Geometry and Topology, NATO ASI Ser. C 279, Kluwer (1989) 241–342](https://doi.org/10.1007/978-94-009-2399-7_11)
 
+### The trace formula writes every point count as a signed sum of nth powers of finitely many numbers
+
+**Remember:** Points over 𝔽<sub>qⁿ</sub> are the fixed points of the nth power of Frobenius, and traces count fixed points.
+
+*Makes the theorem clean to state or prove.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14G15, 11G25. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let X be a separated scheme of finite type over 𝔽<sub>q</sub>, and X̄ the same equations over an algebraic closure. The Frobenius map F of X̄ raises each coordinate to the qth power, so the fixed points of Fⁿ are the points of X over 𝔽<sub>qⁿ</sub>. For a prime ℓ not dividing q, F acts on the ℓ-adic cohomology groups with compact supports Hⁱ<sub>c</sub>(X̄, ℚ<sub>ℓ</sub>), which are finite-dimensional and 0 unless 0 ≤ i ≤ 2 dim X. The trace formula says that \#X(𝔽<sub>qⁿ</sub>) = ∑ (−1)ⁱ tr(Fⁿ \| Hⁱ<sub>c</sub>(X̄, ℚ<sub>ℓ</sub>)).
+
+**Problem.** The formula holds for every such X and every n ≥ 1 (Grothendieck). So \#X(𝔽<sub>qⁿ</sub>) = ∑ ±αⁿ over the eigenvalues α of F, with sign (−1)ⁱ on Hⁱ<sub>c</sub>. For the line minus the origin, qⁿ − 1 comes from q on H²<sub>c</sub> and 1 on H¹<sub>c</sub>. For an elliptic curve the count is qⁿ + 1 − αⁿ − βⁿ with αβ = q, so the count over 𝔽<sub>q</sub> fixes all others. The curve y² = x³ − x has 4 points over 𝔽₃, with the point at infinity, so α = √−3 and β = −√−3. Its counts over 𝔽₃, 𝔽₉, 𝔽₂₇ and 𝔽₈₁ are 4, 16, 28 and 64.
+
+**How the definition helps.** The trace of the nth power of a matrix is the sum of the nth powers of its eigenvalues, so one list of eigenvalues serves every n. Each fixed point counts once, because the derivative of x ↦ x<sup>q</sup> is 0 and so the graph of Fⁿ meets the diagonal transversally (our own account). For an elliptic curve H¹ has dimension 2, and αβ = q by Poincaré duality (our own). The work is the construction of ℓ-adic cohomology with compact supports and the proof of the formula.
+
+**Wikipedia:** [Grothendieck trace formula](https://en.wikipedia.org/wiki/Grothendieck_trace_formula). It says: “the Grothendieck trace formula expresses the number of points of a variety over a finite field in terms of the trace of the Frobenius endomorphism on its cohomology groups.”
+
+**Sources:**
+
+- [P. Deligne, Cohomologie étale (SGA 4½), Lecture Notes in Mathematics 569, Springer, 1977](https://doi.org/10.1007/BFb0091516)
+- [A. Grothendieck, Cohomologie ℓ-adique et fonctions L (SGA 5), edited by L. Illusie, Lecture Notes in Mathematics 589, Springer, 1977](https://doi.org/10.1007/BFb0096802)
+
 ### Twisting by roots of unity makes Poincaré duality canonical
 
 **Remember:** Twist by roots of unity, and orientations come for free.
@@ -37401,6 +38380,24 @@ $$x + y = z$”
 
 - [Yu. I. Manin, The theory of commutative formal groups over fields of finite characteristic, Russian Math. Surveys 18 (1963)](https://doi.org/10.1070/RM1963v018n06ABEH001142)
 - [M. Demazure, Lectures on p-divisible groups, Lecture Notes in Mathematics 302, Springer, 1972](https://doi.org/10.1007/BFb0060741)
+
+### Defining π₁ by finite étale covers gives π₁(Spec ℤ) = 1 and makes π₁ of a finite field ℤ̂
+
+**Remember:** π₁ is the group that permutes the fibres of all finite étale covers at once.
+
+*True by definition.* MSC 14F35 (Homotopy theory and fundamental groups in algebraic geometry), 11R32, 11S20. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** A finite étale cover of a connected Noetherian scheme X is a finite, flat and unramified map Y → X. Fix a geometric point of X, a map to X from Spec of a separably closed field; the fibre of a cover is its finite set of points over it. The étale fundamental group π₁(X) is the group of ways to permute all fibres at once that commute with all maps of covers. It is profinite, and finite étale covers of X are the same as finite sets with a continuous action of π₁(X) (Grothendieck).
+
+**Problem.** For a field k, π₁(Spec k) is the Galois group of a separable closure of k over k. For a finite field it is ℤ̂, the inverse limit of the groups ℤ/n, with the Frobenius map x ↦ x<sup>q</sup> as a topological generator. The group π₁(Spec ℤ) is trivial: every finite étale cover of Spec ℤ is a disjoint union of copies of Spec ℤ.
+
+**How the definition helps.** With covers in the definition, each statement is a list of covers. A connected cover of Spec k is Spec of a finite separable extension, so the first statement is Galois theory. 𝔽<sub>q</sub> has one extension of each degree, with a cyclic Galois group generated by Frobenius (our own account). A connected cover of Spec ℤ is Spec of the ring of integers of a number field of degree n in which no prime ramifies, so its discriminant d is ±1. Minkowski's bound \|d\| ≥ (π/4)ⁿ(nⁿ/n!)² exceeds 1 for n ≥ 2, so the field is ℚ (our own). The work is Grothendieck's theorem and Minkowski's bound.
+
+**Wikipedia:** [Étale fundamental group](https://en.wikipedia.org/wiki/%C3%89tale_fundamental_group). It says: “Essentially by definition, the fundamental group of k can be shown to be isomorphic to the absolute Galois group Gal(k<sup>sep</sup>/k).”
+
+**Sources:**
+
+- [A. Grothendieck and M. Raynaud, Revêtements étales et groupe fondamental (SGA 1), Lecture Notes in Mathematics 224, Springer, 1971](https://doi.org/10.1007/BFb0058656)
 
 ### Defining π₁ by unramified Galois extensions makes the function-field Galois map surjective
 
@@ -37839,6 +38836,24 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### The exponential in the zeta function of a variety turns point counts into an Euler product
+
+**Remember:** Take exp of ∑ Nₘtᵐ/m; each closed point of degree d then gives the factor 1/(1 − tᵈ).
+
+*True by definition.* MSC 14G10 (Zeta functions and related questions in algebraic geometry (e.g., Birch-Swinnerton-Dyer conjecture)), 11G25, 11M38. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let X be a variety over a finite field 𝔽<sub>q</sub>, and Nₘ the number of points of X with coordinates in 𝔽<sub>qᵐ</sub>. The zeta function of X is the power series Z(X, t) = exp(∑ Nₘtᵐ/m), summed over m ≥ 1. The Frobenius map raises each coordinate to the qth power. A closed point of degree d is a set of d points of X over an algebraic closure that the Frobenius map permutes in one cycle; their coordinates lie in 𝔽<sub>qᵈ</sub>.
+
+**Problem.** Z(X, t) is the product of the factors 1/(1 − tᵈ), one for each closed point of X, where d is its degree. So the coefficient of tⁿ counts the ways to choose closed points, repeats allowed, of total degree n. For the affine line Z = 1/(1 − qt). For projective space Nₘ = 1 + qᵐ + ⋯ + q<sup>nm</sup>, so Z(ℙⁿ, t) = 1/((1 − t)(1 − qt)⋯(1 − qⁿt)).
+
+**How the definition helps.** A closed point of degree d gives d points to Nₘ when d divides m, and none otherwise. So its share of ∑ Nₘtᵐ/m is ∑ d·t<sup>dk</sup>/(dk) = −log(1 − tᵈ), and the exponential makes this 1/(1 − tᵈ). Shares add, so factors multiply; the 1/m and the exponential are chosen for this (our own account). On the affine line the closed points are the irreducible polynomials with leading coefficient 1, and the product is unique factorisation: 1/(1 − qt) counts the qⁿ such polynomials of degree n (our own). The product costs nothing; the work is Dwork's theorem that Z is rational.
+
+**Wikipedia:** [Local zeta function](https://en.wikipedia.org/wiki/Local_zeta_function). It says: “An infinite product formula for Z(X, t) is Z(X, t) = ∏ (1 − t<sup>deg(x)</sup>)⁻¹. Here, the product ranges over all closed points x of X, and deg(x) is the degree of x.”
+
+**Sources:**
+
+- [A. Weil, Numbers of solutions of equations in finite fields, Bulletin of the American Mathematical Society 55 (1949) 497–508](https://doi.org/10.1090/S0002-9904-1949-09219-4)
+
 ### Zeta coefficients count symmetric powers
 
 **Remember:** An effective zero-cycle is a multiset of geometric points fixed by Frobenius.
@@ -38146,6 +39161,25 @@ $$x + y = z$”
 - [J. Tate, Rigid analytic spaces, Invent. Math. 12 (1971)](https://doi.org/10.1007/BF01403307)
 - [S. Bosch, U. Güntzer and R. Remmert, Non-Archimedean Analysis, Grundlehren der mathematischen Wissenschaften 261, Springer, 1984](https://doi.org/10.1007/978-3-642-52229-1)
 
+### Coefficients that tend to 0 give a Tate series finitely many zeros on the closed unit disc
+
+**Remember:** Tate series have coefficients that tend to 0, so after scaling each one is a polynomial modulo the elements of size less than 1.
+
+*Rules out counterexamples. Confidence: medium.* MSC 14G22 (Rigid analytic geometry), 32P05, 13F25. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let K be a field that is complete for a nonarchimedean absolute value, one with \|a + b\| ≤ max(\|a\|, \|b\|), such as ℚₚ. The Tate algebra K⟨x⟩ is the ring of power series f = ∑ aₖxᵏ with aₖ in K and \|aₖ\| → 0. These are exactly the series that converge on the closed unit disc \|x\| ≤ 1. The Gauss norm is ‖f‖ = max \|aₖ\|.
+
+**Problem.** Let f ≠ 0 be in K⟨x⟩, and let s be the largest index with \|aₛ\| = ‖f‖. Then f is a unit of K⟨x⟩ times a polynomial of degree s with leading coefficient 1 (Weierstrass preparation). So f has exactly s zeros with \|x\| ≤ 1 in an algebraic closure of K, counted with multiplicity. The largest value of \|f\| on that closed disc is ‖f‖ (maximum modulus principle).
+
+**How the definition helps.** Scale f so that ‖f‖ = 1. Only finitely many coefficients then have absolute value 1, so modulo the elements of absolute value less than 1, f is a nonzero polynomial of degree s. Where this polynomial is not 0, \|f\| = 1 (our own account). The work is Weierstrass division by f with a remainder of degree less than s: completeness makes the corrections converge. The condition excludes log(1 + x), which converges on \|x\| &lt; 1 and vanishes at ζ − 1 for every root of unity ζ of p-power order, so it has infinitely many zeros; its coefficients ±1/k do not tend to 0 (our own example).
+
+**Wikipedia:** [Restricted power series](https://en.wikipedia.org/wiki/Restricted_power_series). It says: “As above, let g be a ξₙ-distinguished series of order s. Then there exist a unique monic polynomial f ∈ T<sub>n−1</sub>\[ξₙ\] of degree s and a unit element u ∈ T<sub>n</sub> such that g = f u.”
+
+**Sources:**
+
+- [J. Tate, Rigid analytic spaces, Inventiones Mathematicae 12 (1971) 257–289](https://doi.org/10.1007/BF01403307)
+- [S. Bosch, U. Güntzer and R. Remmert, Non-Archimedean Analysis, Grundlehren der mathematischen Wissenschaften 261, Springer, 1984](https://doi.org/10.1007/978-3-642-52229-1)
+
 ### Completing a Huber pair does not change its adic spectrum
 
 **Remember:** A continuous valuation cannot tell a ring from its completion.
@@ -38371,6 +39405,25 @@ $$x + y = z$”
 
 - [M. Hochster, Prime ideal structure in commutative rings, Trans. Amer. Math. Soc. 142 (1969)](https://doi.org/10.1090/S0002-9947-1969-0251026-X)
 - [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### With admissible covers, every analytic function on the rigid projective line is constant
+
+**Remember:** Only finite covers by affinoid pieces are admissible, so a function on the projective line is two power series that agree on the circle.
+
+*Rules out counterexamples. Confidence: medium.* MSC 14G22 (Rigid analytic geometry), 32P05, 30G06. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let K be a complete nonarchimedean field such as ℚₚ. An affinoid algebra A is a quotient of a Tate algebra K⟨x₁, …, xₙ⟩, the ring of power series whose coefficients tend to 0. The affinoid space Sp A is the set of maximal ideals of A; Sp K⟨x⟩ is the closed unit disc. An affinoid subdomain is a subset, such as {\|f\| ≤ 1} or {\|f\| ≥ 1}, that is an affinoid space through which every map of affinoid spaces into it factors. Here the admissible open sets are the affinoid subdomains and the admissible covers are the finite covers by them.
+
+**Problem.** Glue the discs Sp K⟨x⟩ and Sp K⟨y⟩ along the circles \|x\| = 1 and \|y\| = 1 by y = 1/x. The result is the rigid projective line, and the two discs are an admissible cover of it. Every analytic function on it is constant. On ℙ¹(ℚₚ) with its usual topology this fails: the function that is 1 on \|x\| ≤ 1 and 0 elsewhere is locally a power series.
+
+**How the definition helps.** A function is a pair f = ∑ aₖxᵏ and g = ∑ bₖyᵏ, over k ≥ 0, that agree on the circle. Functions on the circle are the series ∑ cₖxᵏ over all integers k with cₖ → 0 both ways, each in one way, so aₖ = bₖ = 0 for k ≥ 1 (our own account). The step function needs the cover by \|x\| ≤ 1 and \|y\| &lt; 1, which is not admissible: an affinoid piece inside \|y\| &lt; 1 has a largest \|y\| below 1, but \|y\| &lt; 1 has points with \|y\| as close to 1 as we like (our own). The work is Tate's acyclicity theorem: functions glue along admissible covers.
+
+**Wikipedia:** [Rigid analytic space](https://en.wikipedia.org/wiki/Rigid_analytic_space). It says: “The topology on affinoids is subtle, using notions of affinoid subdomains (which satisfy a universality property with respect to maps of affinoid algebras) and admissible open sets (which satisfy a finiteness condition for covers by affinoid subdomains).”
+
+**Sources:**
+
+- [J. Tate, Rigid analytic spaces, Inventiones Mathematicae 12 (1971) 257–289](https://doi.org/10.1007/BF01403307)
+- [S. Bosch, Lectures on Formal and Rigid Geometry, Lecture Notes in Mathematics 2105, Springer, 2014](https://doi.org/10.1007/978-3-319-04417-0)
 
 ### Finite covers detect Galois
 
@@ -38648,6 +39701,24 @@ $$”
 **Sources:**
 
 - [Robin Hartshorne, Generalized divisors on Gorenstein curves and a theorem of Noether, Journal of Mathematics of Kyoto University 26 (1986) 375–386](https://doi.org/10.1215/kjm/1250520873)
+
+### Tame covers obey the Riemann–Hurwitz count, so the affine line in characteristic p has no tame covers
+
+**Remember:** Tame means that no ramification index over the missing points is divisible by p.
+
+*Rules out counterexamples.* MSC 14H30 (Coverings of curves, fundamental group), 14F35, 14G17. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let k be an algebraically closed field of characteristic p &gt; 0, X a smooth projective curve over k, and U the complement of finitely many points. A connected finite étale cover V → U of degree n extends to a map Y → X of smooth projective curves. A point y of Y over a missing point has a ramification index e<sub>y</sub>, the order to which a local coordinate at the missing point vanishes at y. The cover is tame if no e<sub>y</sub> is divisible by p. The tame fundamental group of U is the quotient of π₁(U) that classifies the tame covers.
+
+**Problem.** The tame fundamental group of the affine line over k is trivial: the affine line has no connected tame cover of degree n &gt; 1. Its full π₁ is large. The equation yᵖ − y = x gives a connected étale cover of degree p (Artin–Schreier), wild at ∞. The covers yᵖ − y = xᵐ, for m ≥ 1 prime to p, are infinitely many different covers with group ℤ/p, so π₁ is not topologically finitely generated.
+
+**How the definition helps.** For a tame cover the Riemann–Hurwitz formula has its classical form: 2g(Y) − 2 = n(2g(X) − 2) + ∑ (e<sub>y</sub> − 1). Here X is the projective line, g(X) = 0, and the only missing point is ∞. With r points over ∞, the e<sub>y</sub> add up to n, so 2g(Y) − 2 = −2n + n − r. The left side is at least −2 and r ≥ 1, so n = 1 (our own account). At a wild point the term is larger: for yᵖ − y = x, Y is the y-line, n = p, r = 1, and the term at ∞ is 2p − 2 (our own). The work is the Riemann–Hurwitz formula with its wild term.
+
+**Wikipedia:** [Étale fundamental group](https://en.wikipedia.org/wiki/%C3%89tale_fundamental_group). It says: “The tame fundamental group of some scheme U is a quotient of the usual fundamental group of U which takes into account only covers that are tamely ramified along D, where X is some compactification and D is the complement of U in X. For example, the tame fundamental group of the affine line is zero.”
+
+**Sources:**
+
+- [A. Grothendieck and M. Raynaud, Revêtements étales et groupe fondamental (SGA 1), Lecture Notes in Mathematics 224, Springer, 1971](https://doi.org/10.1007/BFb0058656)
 
 ### Keeping the principal polarization lets the Jacobian determine the curve
 
@@ -39755,6 +40826,24 @@ $$”
 **Sources:**
 
 - [Manfred Einsiedler, Mikhail Kapranov, Douglas Lind, Non-archimedean amoebas and tropical varieties, Journal für die reine und angewandte Mathematik 601 (2006) 139–157, arXiv math/0408311](https://arxiv.org/abs/math/0408311)
+
+### Defining the multiplicity of a crossing as an area makes the tropical Bézout theorem an area count
+
+**Remember:** A tropical curve is the set of points of the plane where the minimum of the linear terms is attained at least twice.
+
+*True by definition. Confidence: medium.* MSC 14T15 (Combinatorial aspects of tropical varieties), 14T10, 14N10. arXiv math.AG, math.CO. Level 3: graduate.
+
+**Definition.** A tropical polynomial in x and y is the minimum of finitely many terms c + ix + jy, with c real and i, j ≥ 0 integers. Its tropical curve is the set of points where at least two terms attain the minimum. It has degree d if every exponent pair (i, j) has i + j ≤ d and (0, 0), (d, 0), (0, d) occur. The weight of an edge is the number of integer steps along the segment of exponent pairs of its minimal terms. The tropical line min(a + x, b + y, c) is three rays from (c − a, c − b), to the east, north and south-west. Tropicalisation turns a polynomial over a valued field into one, with valuations as constants.
+
+**Problem.** The tropical Bézout theorem. Let two tropical curves of degrees d and e meet in finitely many points, none of them a vertex of either curve. Count a crossing of edges with weights m and m′ and shortest integer directions u and v with multiplicity m·m′·\|det(u, v)\|. Then the curves meet in d·e points, counted in this way.
+
+**How the definition helps.** With this multiplicity the theorem is an area count. The union of the curves is the curve of the ordinary sum of the two tropical polynomials, dual to a division of the triangle with vertices (0, 0), (d + e, 0), (0, d + e). The vertices of the two curves give cells of total area d²/2 and e²/2, and each crossing gives a parallelogram of area m·m′·\|det(u, v)\|. The triangle has area (d + e)²/2, so the parallelograms have total area d·e (our own account). The lines with vertices (0, 0) and (2, 1) meet only at (1, 0), with directions (−1, −1) and (1, 0) and determinant 1 (our own check).
+
+**Wikipedia:** [Tropical geometry](https://en.wikipedia.org/wiki/Tropical_geometry). It says: “Equivalently, V(F) is the set of points where the minimum among the terms of F is achieved at least twice.”
+
+**Sources:**
+
+- [J. Richter-Gebert, B. Sturmfels and T. Theobald, First steps in tropical geometry, in Idempotent Mathematics and Mathematical Physics, Contemporary Mathematics 377, American Mathematical Society, 2005, 289–317, arXiv:math/0306366](https://doi.org/10.1090/conm/377/06998)
 
 ### A quasi-compact and quasi-separated scheme has the underlying space of an affine scheme
 
@@ -41356,6 +42445,24 @@ $$”
 
 - [James Carlson, The geometry of the extension class of a mixed Hodge structure](https://doi.org/10.1090/pspum/046.2/927981)
 
+### Pure weight quotients make every morphism of mixed Hodge structures strict, so the category is abelian
+
+**Remember:** Two filtrations, the weights W going up and the Hodge filtration F going down, such that F makes each quotient Wₙ/Wₙ₋₁ a pure Hodge structure of weight n.
+
+*Rules out counterexamples.* MSC 14C30 (Transcendental methods, Hodge theory (algebro-geometric aspects)), 32S35, 18E10. arXiv math.AG. Level 4: research.
+
+**Definition.** A pure Hodge structure of weight n is a finite-dimensional rational vector space H with a splitting of H ⊗ ℂ into subspaces H<sup>p,q</sup>, p + q = n, with complex conjugation exchanging H<sup>p,q</sup> and H<sup>q,p</sup>. A mixed Hodge structure is such a space H with an increasing weight filtration Wₙ of H and a decreasing Hodge filtration Fᵖ of H ⊗ ℂ, such that F induces a pure Hodge structure of weight n on each quotient Wₙ/Wₙ₋₁, with Fᵖ the sum of the H<sup>a,b</sup> with a ≥ p. A morphism is a rational linear map that respects both filtrations. It is strict if f(H) ∩ Wₙ = f(Wₙ) for every n, and the same for each Fᵖ.
+
+**Problem.** Deligne's theorem: every morphism of mixed Hodge structures is strict for both filtrations. So mixed Hodge structures form an abelian category, with the kernels and cokernels of vector spaces. In particular, a bijective morphism is an isomorphism.
+
+**How the definition helps.** For one filtration this fails: the identity of ℚ, from the filtration with W₀ = 0, W₁ = ℚ to the one with W₀ = ℚ, is bijective but not strict (our own). Purity of the weight quotients excludes such maps. Deligne splits H ⊗ ℂ into subspaces I<sup>p,q</sup>, built from W, F and the conjugate of F, with Wₙ ⊗ ℂ the sum of the I<sup>p,q</sup> with p + q ≤ n and Fᵖ the sum of the I<sup>a,b</sup> with a ≥ p (our own account). Every morphism respects these splittings, so it is strict. The work is the construction of the splitting.
+
+**Wikipedia:** [Hodge structure](https://en.wikipedia.org/wiki/Hodge_structure). It says: “Mixed Hodge structures form an abelian category. The kernels and cokernels in this category coincide with the usual kernels and cokernels in the category of vector spaces, with the induced filtrations.”
+
+**Sources:**
+
+- [P. Deligne, Théorie de Hodge II, Publ. Math. Inst. Hautes Études Sci. 40 (1971), 5–57](https://doi.org/10.1007/BF02684692)
+
 ### The Mumford–Tate group turns sub-Hodge structures into invariant subspaces and Hodge endomorphisms into commuting maps
 
 **Remember:** The smallest rational group that contains the action of ℂ<sup>×</sup>.
@@ -41840,6 +42947,24 @@ $$”
 **Sources:**
 
 - [Edward Frenkel, Lectures on the Langlands Program and Conformal Field Theory (2005)](https://arxiv.org/abs/hep-th/0512172)
+
+### The arcs on an irreducible variety form an irreducible space in characteristic 0
+
+**Remember:** An m-jet solves the equations of the variety in polynomials modulo tᵐ⁺¹, and an arc solves them in power series in t.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14E18 (Arcs and motivic integration), 14B05, 12H05. arXiv math.AG. Level 4: research.
+
+**Definition.** Let X be a variety in affine n-space over a field k, cut out by f₁ = … = fᵣ = 0. An m-jet of X is an n-tuple of polynomials in t of degree at most m that satisfies every equation modulo tᵐ⁺¹. The coefficients of the m-jets form the mth jet scheme Xₘ, so X₀ = X and X₁ is the union of the tangent spaces of X. An arc of X is an n-tuple of power series in t that satisfies every equation. The arc space is the inverse limit of the jet schemes under the maps that forget the top coefficient, and its points are the arcs.
+
+**Problem.** Kolchin's theorem. Let X be a variety, not assumed irreducible, over a field of characteristic 0. Then the arc space of X is irreducible exactly when X is irreducible. Jet schemes can be reducible: for the curve y² = x³, X₁ has two components of dimension 2. In characteristic p the theorem fails for the irreducible surface xᵖ = yᵖz.
+
+**How the definition helps.** The theorem needs a space whose points are the arcs. For y² = x³, a 1-jet is a point (x, y) of the curve and a vector (a, b) with 2yb = 3x²a. At the origin every (a, b) is allowed, and this plane is a second component (our own check). Arcs do not see it: an arc through the origin is (u², u³) for a power series u, so its tangent vector is 0 (our own). On xᵖ = yᵖz an arc with y ≠ 0 has z = (x/y)ᵖ, a series in tᵖ, so the arcs in the line x = y = 0 are not all limits of such arcs (our own check). The work is to show, in characteristic 0, that every arc in the singular set is a limit of arcs outside it.
+
+**Paper or page:** [Irreducibility for log arc schemes](https://arxiv.org/abs/1401.5393). It says: “We characterise when the log arc scheme of a fine log scheme (X, M), with X a variety over a field of characteristic zero, is irreducible. This generalises the theorem of Kolchin that the (ordinary) arc scheme of X is irreducible exactly when X is irreducible.”
+
+**Sources:**
+
+- [S. Ishii and J. Kollár, The Nash problem on arc families of singularities, Duke Mathematical Journal 120 (2003), 601–620](https://doi.org/10.1215/S0012-7094-03-12034-7)
 
 ### Generalized pairs make adjunction hold for log canonical centers of any codimension
 
@@ -42377,6 +43502,24 @@ $$”
 - [Christian Haesemeyer, Descent properties of homotopy K-theory, Duke Mathematical Journal 125 (2004) 589–619](https://doi.org/10.1215/S0012-7094-04-12534-5)
 - [Denis-Charles Cisinski, Descente par éclatements en K-théorie invariante par homotopie, Annals of Mathematics 177 (2013) 425–448](https://doi.org/10.4007/annals.2013.177.2.2)
 
+### Compactly supported cohomology in degree i raises weights by at most i
+
+**Remember:** Weight w means that every Frobenius eigenvalue at a point x has absolute value N(x)<sup>w/2</sup>, where N(x) is the size of the residue field.
+
+*Makes the theorem clean to state or prove.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14G15, 11G25. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let X be a scheme of finite type over 𝔽<sub>q</sub> and ℓ a prime not dividing q. An ℓ-adic sheaf ℱ on X has at each closed point x a stalk, a finite-dimensional space over ℚ̄<sub>ℓ</sub>, the algebraic closure of the ℓ-adic numbers, on which Frobenius Frob<sub>x</sub> acts. A lisse sheaf is one that comes from a representation of the étale fundamental group. Let N(x) be the size of the residue field at x, and ι an isomorphism from ℚ̄<sub>ℓ</sub> to ℂ. ℱ is ι-pure of weight w if \|ι(α)\| = N(x)<sup>w/2</sup> for each eigenvalue α of each Frob<sub>x</sub>; pure if this holds for every ι, with w an integer; and mixed of weights ≤ w if a finite filtration has pure quotients of weights ≤ w.
+
+**Problem.** Weil II (Deligne): if f: X → Y is a map of schemes of finite type over 𝔽<sub>q</sub> and ℱ is mixed of weights ≤ w, then each Rⁱf<sub>!</sub>ℱ, the direct image with compact supports, is mixed of weights ≤ w + i. For Y a point and ℱ constant, of weight 0, each Frobenius eigenvalue on Hⁱ<sub>c</sub> of X over an algebraic closure has absolute value q<sup>j/2</sup> with j ≤ i. For an elliptic curve E this gives \|\#E(𝔽<sub>q</sub>) − q − 1\| ≤ 2√q. Weights can drop: on H¹<sub>c</sub> of the punctured line the eigenvalue is 1.
+
+**How the definition helps.** The definition puts every Frobenius eigenvalue on one scale, so a theorem can say how maps move it, for any X and coefficients. For E the eigenvalues α, β on H¹ have absolute value at most √q, and \#E(𝔽<sub>q</sub>) = 1 − α − β + q; for the punctured line, q − 1 is q from H²<sub>c</sub> minus 1 from H¹<sub>c</sub> (our own). The work is Deligne's proof, which reduces to curves.
+
+**Wikipedia:** [Weil conjectures](https://en.wikipedia.org/wiki/Weil_conjectures). It says: “Deligne's theorem states that if f is a morphism of schemes of finite type over a finite field, then Rⁱf<sub>!</sub> takes mixed sheaves of weight ≤ β to mixed sheaves of weight ≤ β + i.”
+
+**Sources:**
+
+- [P. Deligne, La conjecture de Weil. II, Publications Mathématiques de l'IHÉS 52 (1980) 137–252](https://doi.org/10.1007/BF02684780)
+
 ### Counting only finitary sheaves bounds the cohomological dimension by a space part plus a Galois part
 
 **Remember:** Dimension of the space plus dimension of the worst Galois group.
@@ -42432,6 +43575,25 @@ $$”
 
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
 - [V. G. Berkovich, Étale cohomology for non-Archimedean analytic spaces, Publ. Math. Inst. Hautes Études Sci. 78 (1993), 5–161](https://doi.org/10.1007/BF02712916)
+
+### In a smooth proper family the specialisation map is an isomorphism, so point counts modulo p give Betti numbers
+
+**Remember:** The specialisation map takes a class on the special fibre to a small étale neighbourhood and restricts it to a nearby fibre.
+
+*Makes the theorem clean to state or prove.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14F25, 14G15. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let f: X → S be a proper map of Noetherian schemes and ℓ a prime invertible on S. For a geometric point s of S, a point with values in a separably closed field, proper base change makes Hⁱ(X<sub>s</sub>, ℤ/ℓⁿ) of the fibre X<sub>s</sub> the stalk at s of the sheaf Rⁱf∗(ℤ/ℓⁿ). A geometric point t specialises to s if it lies over the strict localisation of S at s, the limit of the étale neighbourhoods of s. A class at s lives on such a neighbourhood and restricts to t: this is the specialisation map Hⁱ(X<sub>s</sub>, ℤ/ℓⁿ) → Hⁱ(X<sub>t</sub>, ℤ/ℓⁿ).
+
+**Problem.** If f is smooth and proper, every specialisation map is an isomorphism, and each Rⁱf∗(ℤ/ℓⁿ) is locally constant. So if X is smooth and projective over ℤ\[1/N\] and p does not divide Nℓ, X modulo p has the same ℓ-adic Betti numbers as the complex manifold X(ℂ). For example, the Grassmannian of planes in 4-space has 1 + q + 2q² + q³ + q⁴ points over 𝔽<sub>q</sub> and Betti numbers 1, 0, 1, 0, 2, 0, 1, 0, 1 over ℂ.
+
+**How the definition helps.** Over Spec ℤ\[1/Nℓ\], the fibre over an algebraic closure of ℚ specialises to the fibre over one of 𝔽ₚ, and Artin's comparison theorem passes to ℂ (our own account). Frobenius eigenvalues on Hⁱ have absolute value q<sup>i/2</sup> (Deligne), so in the trace formula different degrees cannot cancel: a count ∑ aⱼqʲ for every power q of p forces dim H<sup>2j</sup> = aⱼ and no odd cohomology (our own). The work is the two base change theorems. Smoothness is needed: when smooth cubics degenerate to a nodal cubic, H¹ drops from rank 2 to rank 1.
+
+**Paper or page:** [Étale Cohomology, Lemma 59.94.4](https://stacks.math.columbia.edu/tag/0GKD). It says: “Then for every geometric point s̄ of S and every geometric point t̄ of Spec(𝒪<sup>sh</sup><sub>S, s̄</sub>) the specialization map sp : (Rf∗ℱ)<sub>s̄</sub> → (Rf∗ℱ)<sub>t̄</sub> is an isomorphism.”
+
+**Sources:**
+
+- [M. Artin, A. Grothendieck and J.-L. Verdier (eds.), Théorie des topos et cohomologie étale des schémas (SGA 4), Tome 3, Lecture Notes in Mathematics 305, Springer, 1973](https://doi.org/10.1007/BFb0070714)
+- [P. Deligne, La conjecture de Weil. I, Publications Mathématiques de l'IHÉS 43 (1974) 273–307](https://doi.org/10.1007/BF02684373)
 
 ### Linear phases isolate zero fibers
 
@@ -42507,6 +43669,24 @@ $$”
 **Sources:**
 
 - [B. Bhatt and A. Mathew, The arc-topology, Duke Math. J. 170 (2021), no. 9, 1899–1988](https://doi.org/10.1215/00127094-2020-0088)
+
+### The geometric monodromy group of a pure lisse sheaf has a semisimple identity component
+
+**Remember:** Take the image of the geometric fundamental group in GL(V) and close it under polynomial equations.
+
+*Makes the theorem clean to state or prove. Confidence: low.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14D05, 11G25. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let X be a smooth, geometrically connected variety over 𝔽<sub>q</sub>, X̄ the same variety over an algebraic closure, and ℓ a prime not dividing q. A lisse sheaf ℱ on X is a continuous representation of the étale fundamental group π₁(X) on a finite-dimensional space V over ℚ̄<sub>ℓ</sub>, the algebraic closure of the ℓ-adic numbers. Its geometric monodromy group G<sub>geom</sub> is the Zariski closure of the image of π₁(X̄) in GL(V), the smallest subgroup defined by polynomial equations that contains it.
+
+**Problem.** Deligne (Weil II): suppose ℱ is ι-pure: for one isomorphism ι from ℚ̄<sub>ℓ</sub> to ℂ and one real w, each Frobenius eigenvalue α at each closed point x has \|ι(α)\| = N(x)<sup>w/2</sup>, where N(x) is the size of the residue field. Then V is a direct sum of irreducible representations of π₁(X̄), and the identity component of G<sub>geom</sub> is semisimple: its only connected solvable normal subgroup is 1. So in rank 1 G<sub>geom</sub> is finite, and in rank 2 it is finite or contains SL₂. In odd characteristic, the H¹ of the curves y² = x(x − 1)(x − λ) over the λ-line minus 0 and 1 has G<sub>geom</sub> = SL₂.
+
+**How the definition helps.** A connected semisimple subgroup of GL₁ is trivial, and one of GL₂ is trivial or SL₂ (our own). In the example the determinant is trivial on π₁(X̄), and the image is infinite because the curve gets a node at λ = 0 (our own). The work is Deligne's: class field theory makes the largest connected solvable normal subgroup of the identity component unipotent for every lisse sheaf, and purity makes ℱ semisimple on X̄, which kills that subgroup (our own account).
+
+**Wikipedia:** [Weil conjectures](https://en.wikipedia.org/wiki/Weil_conjectures). It says: “An argument of Kazhdan and Margulis shows that the image of the monodromy group acting on E, given by the Picard–Lefschetz formula, is Zariski dense in a symplectic group and therefore has the same invariants, which are well known from classical invariant theory.”
+
+**Sources:**
+
+- [P. Deligne, La conjecture de Weil. II, Publications Mathématiques de l'IHÉS 52 (1980) 137–252](https://doi.org/10.1007/BF02684780)
 
 ### The pro-étale site makes ℓ-adic coefficients genuine sheaves
 
@@ -43090,6 +44270,25 @@ $$”
 **Sources:**
 
 - [Can Yaylali, Derived F-zips, arXiv:2208.01517 (2024), Épijournal de Géométrie Algébrique, Volume 8 (April 11, 2024) epiga:10375](https://arxiv.org/abs/2208.01517v5)
+
+### Forms with logarithmic poles along a normal crossings divisor compute the cohomology of the complement
+
+**Remember:** Allow the forms dz/z along the divisor and nothing worse: both ω and dω have at most simple poles.
+
+*True by definition.* MSC 14F40 (de Rham cohomology and algebraic geometry), 14C30, 32S35. arXiv math.AG, math.CV. Level 4: research.
+
+**Definition.** Let X be a complex manifold and D a divisor with normal crossings: near each point there are coordinates z₁, …, zₙ in which D is the set where z₁z₂⋯zₖ = 0. A logarithmic 1-form is a combination of dz₁/z₁, …, dzₖ/zₖ, dzₖ₊₁, …, dzₙ with holomorphic coefficients. A logarithmic p-form is a sum of wedge products of p logarithmic 1-forms. With the exterior derivative they form the logarithmic de Rham complex Ω<sup>•</sup>(log D) on X.
+
+**Problem.** Deligne's theorem: the cohomology of U = X − D with complex coefficients is the cohomology of X with coefficients in the complex Ω<sup>•</sup>(log D). For X smooth projective, the forms with at most m factors dzᵢ/zᵢ give the classes of weight at most k + m in Hᵏ(U). Example: on the Riemann sphere with D = {0, ∞}, dz/z spans H¹ of the punctured plane, with weight 2.
+
+**How the definition helps.** The definition contains exactly the forms that are needed. Near a point of D, U is a product of k punctured discs and n − k discs, with cohomology the exterior algebra on the classes of the logarithmic forms dzᵢ/zᵢ (our own). The proof is a local check that the logarithmic complex has this cohomology too. Equivalently, ω is logarithmic if ω and dω have at most simple poles along D. Each Ωᵖ(log D) is a vector bundle on X itself, so Hodge theory on compact X applies (our own). The work moves to Hironaka's resolution, which puts a smooth U inside such an X, and to the independence of the weights from X (our own).
+
+**Wikipedia:** [Logarithmic form](https://en.wikipedia.org/wiki/Logarithmic_form). It says: “Deligne proved a holomorphic analog of de Rham's theorem in terms of logarithmic differentials. Namely, Hᵏ(X, Ω<sub>X</sub><sup>•</sup>(log D)) ≅ Hᵏ(X−D, C), where the left side denotes the cohomology of X with coefficients in a complex of sheaves, sometimes called hypercohomology.”
+
+**Sources:**
+
+- [P. Deligne, Équations différentielles à points singuliers réguliers, Lecture Notes in Mathematics 163, Springer, 1970](https://doi.org/10.1007/BFb0061194)
+- [P. Deligne, Théorie de Hodge II, Publ. Math. Inst. Hautes Études Sci. 40 (1971), 5–57](https://doi.org/10.1007/BF02684692)
 
 ### Middle cohomology inherits perfect duality
 
@@ -45861,6 +47060,25 @@ $$”
 
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
 
+### Formal models up to admissible blow-ups are the same as quasi-compact rigid spaces
+
+**Remember:** A formal model is a formal scheme over the valuation ring whose generic fibre, where π is inverted, is the rigid space.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 14D15. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let R be a complete valuation ring of rank 1 with fraction field K, and π a nonzero element with \|π\| &lt; 1. An admissible formal R-scheme is glued from formal spectra Spf A, with A a quotient of R⟨x₁, …, xₙ⟩ (power series whose coefficients tend to 0) by a finitely generated ideal and π not a zero divisor in A. Its generic fibre is the rigid space glued from the affinoid spaces of the algebras A\[1/π\]. A formal model of a rigid space X is such a scheme with generic fibre X. An admissible blow-up is the blow-up of a finitely generated ideal that locally contains a power of π.
+
+**Problem.** Raynaud's theorem: the generic fibre is an equivalence from quasi-compact admissible formal R-schemes, with admissible blow-ups made invertible, to quasi-compact and quasi-separated rigid spaces over K. For example, Spf ℤₚ⟨x⟩ is a formal model of the closed unit disc over ℚₚ, and so is its blow-up in (p, x), with charts Spf ℤₚ⟨x, u⟩/(x − pu) over \|x\| ≤ \|p\| and Spf ℤₚ⟨x, v⟩/(xv − p) over \|p\| ≤ \|x\| ≤ 1.
+
+**How the definition helps.** A rigid space has many formal models, so an equivalence must make some maps of models invertible. Admissible blow-ups keep the generic fibre and change only the fibre modulo π: in the example, a line becomes a line and a projective line that meet in a point (our own example). The work is the converse: after an admissible blow-up, every map of rigid spaces and every finite cover by affinoid pieces comes from formal models (our own account).
+
+**Wikipedia:** [Rigid analytic space](https://en.wikipedia.org/wiki/Rigid_analytic_space). It says: “In particular, he showed that the category of quasi-compact quasi-separated rigid spaces over k is equivalent to the localization of the category of quasi-compact admissible formal schemes over R with respect to admissible formal blow-ups.”
+
+**Sources:**
+
+- [S. Bosch and W. Lütkebohmert, Formal and rigid geometry. I. Rigid spaces, Mathematische Annalen 295 (1993) 291–317](https://doi.org/10.1007/BF01444889)
+- [S. Bosch, Lectures on Formal and Rigid Geometry, Lecture Notes in Mathematics 2105, Springer, 2014](https://doi.org/10.1007/978-3-319-04417-0)
+
 ### On a sheafy analytic affinoid adic space, vector bundles are finite projective modules
 
 **Remember:** Locally free on Spa(A, A<sup>+</sup>) means projective over A.
@@ -47628,6 +48846,25 @@ $$”
 
 - [R. Bott, Homogeneous vector bundles, Ann. of Math. 66 (1957) 203–248](https://doi.org/10.2307/1969996)
 
+### The totally nonnegative Grassmannian is a closed ball, cut into positroid cells
+
+**Remember:** Keep the subspaces whose maximal minors are all nonnegative; a cell records which minors are positive.
+
+*Makes the theorem clean to state or prove.* MSC 14M15 (Grassmannians, Schubert varieties, flag manifolds), 15B48, 05E14. arXiv math.CO, math.AG. Level 4: research.
+
+**Definition.** A k-dimensional subspace of ℝⁿ is the row space of a k × n matrix of rank k. Its Plücker coordinates are the k × k minors of the matrix; another matrix for the same subspace multiplies them all by one nonzero number. The totally nonnegative Grassmannian Gr<sub>≥0</sub>(k, n), or positive Grassmannian, is the set of subspaces whose Plücker coordinates can all be made ≥ 0 at once. A positroid cell is the set of its points whose positive coordinates are a given set. For k = 1 the space is a simplex, and the cells are its open faces.
+
+**Problem.** Each nonempty positroid cell is homeomorphic to an open ball (Postnikov). The whole space Gr<sub>≥0</sub>(k, n) is homeomorphic to a closed ball of dimension k(n − k) (Galashin, Karp and Lam). For example Gr<sub>≥0</sub>(2, 4) has 33 cells: 6, 12, 10, 4 and 1 of dimensions 0, 1, 2, 3 and 4, and 6 − 12 + 10 − 4 + 1 = 1 is the Euler characteristic of a ball.
+
+**How the definition helps.** For k = 1 the theorem is the simplex with its open faces. Gr(2, 4) is the set of points of projective 5-space with p₁₃p₂₄ = p₁₂p₃₄ + p₁₄p₂₃. A set of coordinates is a cell exactly when this equation has a solution positive on the set and 0 off it, and 33 sets pass (our own count). The work is large. Postnikov parametrised each cell by positive weights on a planar network. Galashin, Karp and Lam used a flow from the cyclic shift of the columns that moves the space into its interior and contracts it to a point, which forces a closed ball (our own summary).
+
+**Paper or page:** [The totally nonnegative Grassmannian is a ball](https://arxiv.org/abs/1707.02010). It says: “We prove that three spaces of importance in topological combinatorics are homeomorphic to closed balls: the totally nonnegative Grassmannian, the compactification of the space of electrical networks, and the cyclically symmetric amplituhedron.”
+
+**Sources:**
+
+- [A. Postnikov, Total positivity, Grassmannians, and networks, arXiv:math/0609764 (2006)](https://arxiv.org/abs/math/0609764)
+- [P. Galashin, S. N. Karp and T. Lam, The totally nonnegative Grassmannian is a ball, Advances in Mathematics 397 (2022), 108123](https://doi.org/10.1016/j.aim.2021.108123)
+
 ### Betti-number h-vectors make unimodality a consequence of hard Lefschetz
 
 **Remember:** The h-vector of a polytope is its toric variety's Betti numbers.
@@ -47682,6 +48919,24 @@ $$”
 
 - [J. L. Kass and K. Wickelgren, An arithmetic count of the lines on a smooth cubic surface, Compositio Mathematica 157 (2021) 677–709](https://doi.org/10.1112/S0010437X20007691)
 - [J. Barge and F. Morel, Groupe de Chow des cycles orientés et classe d'Euler des fibrés vectoriels, Comptes Rendus de l'Académie des Sciences, Série I 330 (2000) 287–290](https://doi.org/10.1016/S0764-4442(00)00158-0)
+
+### The wonderful model of the braid arrangement is the moduli space of stable curves of genus 0 with marked points
+
+**Remember:** Record, for each irreducible flat, the direction in which a point of the complement leaves the flat, and take the closure of all these records.
+
+*True by definition. Confidence: medium.* MSC 14N20 (Configurations and arrangements of linear subspaces), 52C35, 14H10. arXiv math.AG, math.CO. Level 4: research.
+
+**Definition.** Take finitely many hyperplanes through 0 in a complex vector space V, meeting only in 0, and let M be the set of points of the projective space ℙ(V) on none of them. A flat is an intersection of some of the hyperplanes. It is irreducible if the linear forms of the hyperplanes through it cannot be split into two nonempty groups whose spans meet only in 0. The wonderful model of De Concini and Procesi is the closure of the image of M in ℙ(V) times the spaces ℙ(V/G), over the irreducible flats G ≠ 0. Equivalently, blow up ℙ(V) along the irreducible flats in order of dimension, points first.
+
+**Problem.** The wonderful model is a smooth projective variety that contains M as an open set. The rest is a divisor with normal crossings, with one smooth component for each irreducible flat G ≠ 0 (De Concini and Procesi). For the hyperplanes x<sub>i</sub> = x<sub>j</sub> in ℂⁿ modulo the constant vectors, with n ≥ 3, the model is the moduli space M̄<sub>0,n+1</sub> of stable curves of genus 0 with n + 1 marked points. For n = 4 it is ℙ² blown up at the 4 points where three of the 6 lines meet, with 6 + 4 = 10 boundary curves.
+
+**How the definition helps.** A closed subset of a product of projective spaces is compact, so the definition gives a compactification at once. The factor ℙ(V/G) records the direction in which a point leaves the flat G (our own remark). The work is the proof that the closure is smooth with normal crossings. For n = 4, the 3 points where only two lines meet are reducible flats, so they are not blown up. A point of M is a list of n distinct numbers up to shift and scaling, that is, n + 1 distinct points of the projective line with the last one at ∞ (our own summary).
+
+**Paper or page:** [On models of the braid arrangement and their hidden symmetries](https://arxiv.org/abs/1406.1304). It says: “The De Concini-Procesi wonderful models of the braid arrangement of type A<sub>n−1</sub> are equipped with a natural S<sub>n</sub> action, but only the minimal model admits an 'hidden' symmetry, i.e. an action of S<sub>n+1</sub> that comes from its moduli space interpretation.”
+
+**Sources:**
+
+- [C. De Concini and C. Procesi, Wonderful models of subspace arrangements, Selecta Math. (N.S.) 1 (1995), 459–494](https://doi.org/10.1007/BF01589496)
 
 ### A Calabi–Yau threefold makes moduli of stable sheaves have virtual dimension zero
 
@@ -51053,6 +52308,27 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Perron, O. (1907). Zur Theorie der Matrices. Mathematische Annalen 64.](https://doi.org/10.1007/BF01449896)
 
+### Total positivity of an n × n matrix needs only n² of its minors
+
+**Remember:** A matrix is totally positive when the determinant of every square submatrix is positive.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A15. arXiv math.RA, math.CO. Level 2: later undergraduate.
+
+**Definition.** A minor of a matrix is the determinant of the square submatrix on k chosen rows and k chosen columns. A real n × n matrix is totally positive if every minor is positive. The matrix with rows (1, 1) and (1, 2) is totally positive: its five minors are 1, 1, 1, 2 and 1. A minor is initial if its rows are consecutive, its columns are consecutive, and it uses the first row or the first column. Each position is the lower right corner of exactly one initial minor, so there are n² initial minors.
+
+**Problem.** A real n × n matrix is totally positive if and only if its n² initial minors are positive (Gasca and Peña; Fomin and Zelevinsky). The matrix has C(2n, n) − 1 minors in all, where C(2n, n) is the binomial coefficient, so for n = 3 the test uses 9 minors of 19.
+
+**How the definition helps.** The definition asks for every minor, and the theorem shows that n² of them control the rest: every minor is a quotient of two polynomials with positive coefficients in the initial minors (our own summary). For rows (a, b) and (c, d) with determinant Δ, the initial minors are a, b, c and Δ, and d = (Δ + bc)/a. For rows (1, 1, 1), (1, 2, 4), (1, 3, 9) the initial minors are 1, 1, 1, 1, 1, 1, 2, 1 and 2, so the matrix is totally positive (our own check). The formulas come from paths in a planar network. Fock and Goncharov used Lusztig's positivity in other groups to define higher Teichmüller spaces.
+
+**Wikipedia:** [Totally positive matrix](https://en.wikipedia.org/wiki/Totally_positive_matrix). It says: “a totally positive matrix is a square matrix in which all the minors are positive: that is, the determinant of every square submatrix is a positive number.”
+
+**Paper or page:** [Total positivity: tests and parametrizations](https://arxiv.org/abs/math/9912128). It says: “An introduction to total positivity (TP), with the emphasis on efficient TP criteria and parametrizations of TP matrices.”
+
+**Sources:**
+
+- [M. Gasca and J. M. Peña, Total positivity and Neville elimination, Linear Algebra and its Applications 165 (1992), 25–44](https://doi.org/10.1016/0024-3795(92)90226-Z)
+- [S. Fomin and A. Zelevinsky, Total positivity: tests and parametrizations, The Mathematical Intelligencer 22 (2000), 23–33](https://doi.org/10.1007/BF03024444)
+
 ### Preserving the symplectic form forces determinant one
 
 **Remember:** Preserve ω and you preserve its top wedge power, the volume.
@@ -52003,6 +53279,27 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **nLab:** [additively idempotent semiring](https://ncatlab.org/nlab/show/additively+idempotent+semiring). It says: “Due to idempotence the addition is a join with respect to this partial order”
 
 **Sources:** none listed.
+
+### When addition is the maximum, every power map x ↦ xⁿ is an endomorphism
+
+**Remember:** Add by taking the maximum and multiply by adding; then x + x = x, which is the rule 1 + 1 = 1.
+
+*True by definition. Confidence: medium.* MSC 16Y60 (Semirings), 15A80, 12K10. arXiv math.RA, math.AG. Level 2: later undergraduate.
+
+**Definition.** A semiring has an addition and a multiplication that satisfy the axioms of a ring with 1, except that elements need not have negatives, and 0·x = 0. It has characteristic one, or is idempotent, if 1 + 1 = 1; then x + x = x for every x. A semifield is a commutative semiring in which every nonzero element has an inverse for multiplication. The tropical semifield is ℝ ∪ {−∞} with the sum max(x, y) and the product x + y. Its zero is −∞ and its one is the number 0.
+
+**Problem.** In the tropical semifield, and in every semifield of characteristic one, (x + y)ⁿ = xⁿ + yⁿ for all x and y and every integer n ≥ 1. So every map x ↦ xⁿ is an endomorphism of the semifield. In the tropical semifield it is the map that multiplies a real number by n.
+
+**How the definition helps.** In the tropical semifield the identity says n·max(x, y) = max(nx, ny). In general, x + x = x removes the binomial coefficients, so (x + y)ᵐ is the sum of all xⁱyʲ with i + j = m (our own). For m = 2n − 1 each term has i ≥ n or j ≥ n, so (x + y)<sup>2n−1</sup> = (xⁿ + yⁿ)(x + y)<sup>n−1</sup>. Cancel (x + y)<sup>n−1</sup>, which is invertible unless x = y = 0 (our own). Without inverses this fails: for polynomials with coefficients in {0, 1} and 1 + 1 = 1, (x + y)² has the extra term xy. In characteristic p the identity needs n to be a power of p (our own).
+
+**Wikipedia:** [Tropical semiring](https://en.wikipedia.org/wiki/Tropical_semiring). It says: “In idempotent analysis, the tropical semiring is a semiring of extended real numbers with the operations of minimum (or maximum) and addition replacing the usual ("classical") operations of addition and multiplication, respectively.”
+
+**Paper or page:** [Characteristic one, entropy and the absolute point](https://arxiv.org/abs/0911.3537). It says: “We show that the mathematical meaning of working in characteristic one is directly connected to the fields of idempotent analysis and tropical algebraic geometry and we relate this idea to the notion of the absolute point.”
+
+**Sources:**
+
+- [A. Connes and C. Consani, Characteristic one, entropy and the absolute point, 2009, arXiv:0911.3537](https://arxiv.org/abs/0911.3537)
+- [J.-É. Pin, Tropical semirings, in Idempotency, Cambridge University Press, 1998, 50–69](https://doi.org/10.1017/CBO9780511662508.004)
 
 ### Bimodules as modules over the enveloping algebra form an abelian category
 
@@ -54466,6 +55763,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [Vladimir Drinfeld, Quantum groups, Proc. ICM 1986, Vol. 1 (1987) 798–820; expanded version J. Soviet Math. 41 (1988) 898–915](https://doi.org/10.1007/BF01247086)
 - [Shahn Majid, Quasitriangular Hopf algebras and Yang–Baxter equations, Int. J. Mod. Phys. A 5 (1990) 1–91](https://doi.org/10.1142/S0217751X90000027)
 
+### Homomorphisms to the Krasner hyperfield are the prime ideals, and homomorphisms to the sign hyperfield are the orderings
+
+**Remember:** A hyperfield is a field in which the sum of two elements is a nonempty set of elements; in the Krasner hyperfield {0, 1} the sum of 1 and 1 is {0, 1}.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16Y20 (Hyperrings), 12K99, 14A15. arXiv math.AG, math.AC. Level 4: research.
+
+**Definition.** A hyperfield is like a field, except that the sum x ⊞ y is a nonempty set of elements. The nonzero elements form an abelian group under multiplication, 0·x = 0, ⊞ is commutative and associative, x ⊞ 0 = {x} and a(x ⊞ y) = ax ⊞ ay; each x has exactly one −x with 0 in x ⊞ (−x), and x ∈ y ⊞ z implies z ∈ x ⊞ (−y). The Krasner hyperfield 𝕂 is {0, 1} with 1 ⊞ 1 = {0, 1}. The sign hyperfield 𝕊 is {−1, 0, 1} with 1 ⊞ 1 = {1}, (−1) ⊞ (−1) = {−1} and 1 ⊞ (−1) = {−1, 0, 1}. A homomorphism f from a ring keeps 0, 1 and products, and f(x + y) lies in f(x) ⊞ f(y).
+
+**Problem.** Let R be a commutative ring. Sending f to the set where f is 0 is a bijection from the homomorphisms R → 𝕂 to the prime ideals of R. Let K be a field. Sending f to the set where f is 1 is a bijection from the homomorphisms K → 𝕊 to the orderings of K, each given by its set of positive elements.
+
+**How the definition helps.** The definition makes prime ideals and orderings into points with values in a hyperfield, as Jun's theorem in the quote does for schemes. Both bijections are direct checks (our own). In 𝕂, 0 ⊞ 0 = {0} makes the zero set of f an ideal, products make its complement closed under multiplication, and 1 ⊞ 1 = {0, 1} puts no condition on other sums. In 𝕊, 0 = f(1 + (−1)) forces f(−1) = −1, and 1 ⊞ 1 = {1} says that sums of positive elements are positive. The work is in checking the axioms; 𝕊 is Krasner's quotient of ℝ by the positive numbers (our own).
+
+**Paper or page:** [Geometry of hyperfields](https://arxiv.org/abs/1707.09348). It says: “We then prove that; (1) when H is the Krasner hyperfield, X(H) is homeomorphic to the underlying space of X, (2) when H is the tropical hyperfield and X is of finite type over a complete non-Archimedean valued field k, X(H) is homeomorphic to the underlying space of the Berkovich analytificaiton X<sup>an</sup> of X, and (3) when H is the hyperfield of signs, X(H) is homeomorphic to the underlying space of the real scheme X<sub>r</sub> associated with X.”
+
+**Sources:**
+
+- [A. Connes and C. Consani, The hyperring of adèle classes, J. Number Theory 131 (2011), 159–194](https://doi.org/10.1016/j.jnt.2010.09.001)
+- [M. Baker and N. Bowler, Matroids over partial hyperstructures, Adv. Math. 343 (2019), 821–863](https://doi.org/10.1016/j.aim.2018.12.004)
+
 ### Totally nonnegative integers turn the narrow class group into a Picard group
 
 **Remember:** Allow only integers nonnegative at every real embedding.
@@ -55236,6 +56552,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### Counting the states of the fermionic Fock space in two ways gives the Jacobi triple product
+
+**Remember:** A state is the set of all negative half-integers changed in finitely many places; the charge counts the changes with sign and the energy adds their sizes.
+
+*True by definition. Confidence: medium.* MSC 17B65 (Infinite-dimensional Lie (super)algebras), 05A19, 11P84. arXiv math.QA, math.CO. Level 3: graduate.
+
+**Definition.** A state is a set S of half-integers that contains finitely many positive ones and misses finitely many negative ones. The fermionic Fock space F, or infinite wedge, has one basis vector for each state: the wedge product of vectors vₛ for s in S, in decreasing order. The vacuum is the set of all negative half-integers. The charge of S is the number of its positive elements minus the number of missing negative ones. The energy of S is the sum of the absolute values of these elements.
+
+**Problem.** Counting the basis of F by charge and energy in two ways gives the Jacobi triple product identity ∏ (1 − qⁿ)(1 + zq<sup>n−½</sup>)(1 + z⁻¹q<sup>n−½</sup>) = ∑ zᵐq<sup>m²/2</sup>, with the product over n ≥ 1 and the sum over all integers m. Both sides are formal power series in q<sup>½</sup> with coefficients in ℤ\[z, z⁻¹\].
+
+**How the definition helps.** Each half-integer n − ½ is in S or not, and each −(n − ½) is missing or not; each change adds charge ±1 and energy n − ½. So ∏ (1 + zq<sup>n−½</sup>)(1 + z⁻¹q<sup>n−½</sup>) counts the states. The states of charge m match the partitions. For m &gt; 0 the state of least energy is the vacuum with ½, 3/2, …, m − ½ added, of energy m²/2, and a partition of N says how far to move its elements up, which adds N. So the count is also ∑ zᵐq<sup>m²/2</sup>/∏ (1 − qⁿ) (our own account of a standard proof). The boson–fermion correspondence explains the factor: as a module over the Heisenberg algebra, the charge m part of F is a polynomial ring in x₁, x₂, … with xₙ of energy n.
+
+**Wikipedia:** [Fock space](https://en.wikipedia.org/wiki/Fock_space). It says: “The boson–fermion correspondence identifies certain bosonic and fermionic Fock representations and is a central example of the role of Fock space in representation theory.”
+
+**Sources:**
+
+- [V. G. Kac, Infinite-Dimensional Lie Algebras, third edition, Cambridge University Press, 1990](https://doi.org/10.1017/CBO9780511626234)
+- [V. G. Kac, A. K. Raina and N. Rozhkovskaya, Bombay Lectures on Highest Weight Representations of Infinite Dimensional Lie Algebras, second edition, World Scientific, 2013](https://doi.org/10.1142/8882)
+
 ### Witt brackets inherit Jacobi
 
 **Remember:** Use commutators of operators and Jacobi comes from composition.
@@ -55611,6 +56946,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Jean-Louis Loday. Dialgebras (2001).](https://doi.org/10.1007/3-540-45328-8_2)
+
+### The free dendriform algebra on one generator has the planar binary trees as a basis
+
+**Remember:** Split an associative product into a left half ≺ and a right half ≻, with three relations whose sum is the associative law.
+
+*Makes the theorem clean to state or prove.* MSC 17A30 (Nonassociative algebras satisfying other identities), 18M70, 05C05. arXiv math.RA, math.QA. Level 4: research.
+
+**Definition.** A dendriform algebra is a vector space with two bilinear products ≺ and ≻ such that, with x ∗ y = x ≺ y + x ≻ y, (x ≺ y) ≺ z = x ≺ (y ∗ z), (x ≻ y) ≺ z = x ≻ (y ≺ z) and (x ∗ y) ≻ z = x ≻ (y ≻ z). The three relations add up to the associativity of ∗. Example: with I(f) the integral of f from 0 to x, put f ≺ g = f·I(g) and f ≻ g = I(f)·g on continuous functions. A planar binary tree is a rooted tree drawn in the plane in which each inner vertex has two branches above it.
+
+**Problem.** Loday's theorem: the free dendriform algebra on one generator has a basis indexed by the planar binary trees with at least one inner vertex. Its part of degree n, which the products of n copies of the generator span, has dimension the Catalan number (2n)!/(n!(n+1)!). The first values are 1, 2, 5, 14. The free associative algebra on one generator has dimension 1 in each degree.
+
+**How the definition helps.** The relations bring every product to a normal form, and the normal forms are the trees (our own account). Call the generator a. A tree with left part l and right part r stands for l ≻ a ≺ r, with empty parts left out; the second relation says that this needs no brackets, and the other two rewrite every other product. In degree 3 there are 8 products and 3 independent relations, which leaves 5 (our own count). The work is to show that the trees are independent. Loday defines ≺ and ≻ on trees by grafting and checks the relations.
+
+**Paper or page:** [Dialgebras](https://arxiv.org/abs/math/0102053). It says: “The sum of these two operations defines a new operation which is associative. The free dendriform algebra can be described in terms of planar binary trees.”
+
+**Sources:**
+
+- [J.-L. Loday, Dialgebras, in Dialgebras and Related Operads, Lecture Notes in Mathematics 1763, Springer, 2001, 7–66](https://doi.org/10.1007/3-540-45328-8_2)
 
 ### Zinbiel symmetrization is associative
 
@@ -56237,6 +57590,44 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Jean-Louis Koszul, Crochet de Schouten-Nijenhuis et cohomologie, Astérisque S131 (1985) 257–271](http://www.numdam.org/item/?id=AST_1985__S131__257_0)
+
+### Opers on a disc are the operators ∂² − q, and they describe the centre of affine sl₂ at the critical level
+
+**Remember:** An SL₂-oper is a rank 2 bundle with a connection and a line that the connection moves as far as it can.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 17B67 (Kac-Moody (super)algebras; extended affine Lie algebras; toroidal Lie algebras), 14D24, 34M03. arXiv math.QA, math.AG. Level 4: research.
+
+**Definition.** An SL₂-oper on a complex curve has three parts: a vector bundle E of rank 2 with a fixed trivialisation of its determinant; a connection ∇ on E, a rule for differentiating sections, that respects the trivialisation; and a line subbundle L that ∇ moves as far as it can. This means that the map from L to (E/L) ⊗ K that sends s to ∇s modulo L is an isomorphism, where K is the bundle of 1-forms. On a disc with coordinate t, write ∂ = d/dt.
+
+**Problem.** On a disc, every SL₂-oper has a frame, unique up to sign, in which ∇ = ∂ + A with A the matrix with rows (0, q), (1, 0). So the opers on a disc are the operators ∂² − q. Feigin and Frenkel proved that for the affine Lie algebra of sl₂ (the central extension of the loops in sl₂) at the critical level, −2 for the trace form, the centre of the completed enveloping algebra is the algebra of functions on the operators ∂² − q with q a formal Laurent series., that is, on the PGL₂-opers on the punctured disc.
+
+**How the definition helps.** The first statement is a short calculation from the definition (our own). Take a section s of L with s ∧ ∇s equal to the fixed generator of the determinant; it is unique up to sign. In the frame (s, ∇s) the matrix has the stated form, with ∇²s = q·s. Under t = φ(u), q becomes q(φ(u))φ′(u)² − ½S(φ), with S the Schwarzian derivative, so q is not a quadratic differential, and the oper is the object that does not depend on the coordinate. The work is the proof of Feigin and Frenkel, which uses Wakimoto modules.
+
+**Paper or page:** [Lectures on Wakimoto modules, opers and the center at the critical level](https://arxiv.org/abs/math/0210029). It says: “We then use Wakimoto modules to identify the center of the completed universal enveloping algebra of an affine Kac-Moody algebra at the critical level with the algebra of functions on the space of opers for the Langlands dual group on the punctured disc. These results were originally obtained by B. Feigin and the author.”
+
+**Sources:**
+
+- [B. Feigin and E. Frenkel, Affine Kac–Moody algebras at the critical level and Gelfand–Dikii algebras, Int. J. Mod. Phys. A 7, Suppl. 1A (1992), 197–215](https://doi.org/10.1142/S0217751X92003781)
+- [A. Beilinson and V. Drinfeld, Opers, arXiv:math/0501398](https://arxiv.org/abs/math/0501398)
+
+### The roots of affine sl₂ turn the Weyl denominator formula into the Jacobi triple product
+
+**Remember:** Loops in 𝔤, plus a central c that enters \[a tᵐ, b tⁿ\] only when m + n = 0, plus the derivation t·d/dt.
+
+*Makes the theorem clean to state or prove.* MSC 17B67 (Kac-Moody (super)algebras; extended affine Lie algebras; toroidal Lie algebras), 11P84, 17B10. arXiv math.RT, math.QA. Level 4: research.
+
+**Definition.** Let 𝔤 be a simple complex Lie algebra, such as sl₂, the 2 × 2 complex matrices of trace 0. Its loop algebra is the space of Laurent polynomials in t with coefficients in 𝔤. The affine Lie algebra adds a central element c and the derivation d = t·d/dt, with \[a tᵐ, b tⁿ\] = \[a, b\] tᵐ⁺ⁿ plus m⟨a, b⟩c when m + n = 0, where ⟨a, b⟩ is the invariant form of 𝔤. Its roots are the nonzero joint eigenvalues of d and of the diagonal matrices. For sl₂ with roots ±α they are ±α + nδ for all integers n and nδ for n ≠ 0, where δ records the power of t.
+
+**Problem.** The denominator formula of Weyl and Kac for the affine Lie algebra of sl₂ is the Jacobi triple product identity: the product over n ≥ 1 of (1 − qⁿ)(1 − zqⁿ⁻¹)(1 − z⁻¹qⁿ) equals the sum over all integers m of (−1)ᵐ zᵐ q<sup>m(m−1)/2</sup>. For 𝔤 of rank r it gives Macdonald's identities, where the roots nδ give the factor ∏(1 − qⁿ)ʳ.
+
+**How the definition helps.** The denominator formula equates a product over the positive roots with an alternating sum over the Weyl group, and the affine algebra lets it apply to infinitely many roots. Put z = e<sup>−α</sup> and q = e<sup>−δ</sup>. The positive roots α + nδ (n ≥ 0), −α + nδ (n ≥ 1) and nδ (n ≥ 1) give the three factors. The Weyl group is infinite dihedral and gives one term for each m (our own check, also numerically). The derivation d tells the roots α + nδ apart. The work is Kac's proof of the character formula for these algebras.
+
+**Wikipedia:** [Weyl character formula](https://en.wikipedia.org/wiki/Weyl_character_formula), [Affine Lie algebra](https://en.wikipedia.org/wiki/Affine_Lie_algebra), [Macdonald identities](https://en.wikipedia.org/wiki/Macdonald_identities). It says: “Similarly there is a denominator identity for Kac–Moody algebras, which in the case of the affine Lie algebras is equivalent to the Macdonald identities. In the simplest case of the affine Lie algebra of type A₁ this is the Jacobi triple product identity”
+
+**Sources:**
+
+- [V. G. Kac, Infinite-dimensional Lie algebras and Dedekind's η-function, Funct. Anal. Appl. 8 (1974), 68–70](https://doi.org/10.1007/BF02028313)
+- [I. G. Macdonald, Affine root systems and Dedekind's η-function, Invent. Math. 15 (1972), 91–143](https://doi.org/10.1007/BF01418931)
 
 ### Associated varieties make integrable affine vertex algebras C₂-cofinite
 
@@ -57742,6 +59133,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [Francis Borceux, G. M. Kelly, A notion of limit for enriched categories, Bulletin of the Australian Mathematical Society 12 (1975) 49–72](https://doi.org/10.1017/S0004972700023637)
 - [G. M. Kelly, Basic Concepts of Enriched Category Theory, LMS Lecture Note Series 64 (1982); Reprints in Theory and Applications of Categories 10 (2005)](http://www.tac.mta.ca/tac/reprints/articles/10/tr10abs.html)
 
+### Fibred in groupoids makes an object over U the same as a map from U
+
+**Remember:** Every arrow of the base lifts to any object above its target, and an arrow into that object factors through the lift in exactly one way.
+
+*True by definition.* MSC 18D30 (Fibered categories), 14A20. arXiv math.CT, math.AG. Level 3: graduate.
+
+**Definition.** Let p: 𝒮 → 𝒞 be a functor. An object or arrow of 𝒮 lies over its image under p. The category 𝒮 is fibred in groupoids over 𝒞 if two conditions hold. First, for every arrow f: V → U of 𝒞 and every object x over U, some arrow y → x lies over f. Second, for arrows y → x and z → x of 𝒮 and an arrow h: p(z) → p(y) that makes the triangle in 𝒞 commute, exactly one arrow z → y lies over h and makes the triangle in 𝒮 commute. The objects over U and the arrows over the identity of U form a groupoid, the fibre 𝒮(U).
+
+**Problem.** The 2-Yoneda lemma. Let 𝒞/U be the category of arrows V → U, over 𝒞 by V → U ↦ V. Take the functors G: 𝒞/U → 𝒮 over 𝒞, with the natural transformations that lie over identity arrows. Sending G to its value on the identity of U is an equivalence from this category to 𝒮(U).
+
+**How the definition helps.** The two conditions are what the inverse functor needs (our own). Given x over U, choose an arrow to x over each arrow V → U. This defines G on objects, and the second condition defines G on arrows in exactly one way. So an object over U is the same as a map from U to 𝒮. The other definition gives a groupoid for each U, a pullback functor for each arrow and comparison isomorphisms for composites. The work went into the theorem that the two definitions agree (our own).
+
+**Paper or page:** [Categories, Lemma 4.41.2 (2-Yoneda lemma)](https://stacks.math.columbia.edu/tag/004B), [Categories, Definition 4.35.1](https://stacks.math.columbia.edu/tag/003T). It says: “Let 𝒮 → 𝒞 be fibred in groupoids. Let U ∈ Ob(𝒞). The functor Mor<sub>Cat/𝒞</sub>(𝒞/U, 𝒮) ⟶ 𝒮<sub>U</sub> given by G ↦ G(id<sub>U</sub>) is an equivalence.”
+
+**Sources:**
+
+- [A. Vistoli, Notes on Grothendieck topologies, fibered categories and descent theory, arXiv:math/0412512](https://arxiv.org/abs/math/0412512)
+
 ### In Grothendieck fibrations, the coherence of pseudofunctors comes for free
 
 **Remember:** Ask only that pullbacks exist; the universal property picks them and glues them.
@@ -57760,6 +59169,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Alexander Grothendieck, Revêtements étales et groupe fondamental (SGA 1), exposé VI, LNM 224 (1971), arXiv:math/0206203](https://arxiv.org/abs/math/0206203)
 - [Angelo Vistoli, Notes on Grothendieck topologies, fibered categories and descent theory (2004), arXiv:math/0412512](https://arxiv.org/abs/math/0412512)
+
+### The Grothendieck construction of a diagram of categories has the homotopy colimit as its classifying space
+
+**Remember:** The objects are the pairs (c, x) with x in F(c), and a map is a map f of C with a map from F(f)(x) to x′.
+
+*True by definition. Confidence: medium.* MSC 18D30 (Fibered categories), 55U35, 18N50. arXiv math.CT, math.AT. Level 3: graduate.
+
+**Definition.** Let F be a functor from a small category C to small categories. Its Grothendieck construction ∫F has as objects the pairs (c, x) of an object c of C and an object x of F(c). A map (c, x) → (c′, x′) is a map f: c → c′ with a map F(f)(x) → x′ in F(c′). The projection ∫F → C is a coCartesian fibration: the map (f, identity) from (c, x) to (c′, F(f)(x)) is a best lift of f, through which every map out of (c, x) over a composite g∘f factors uniquely over g. A Cartesian fibration is the same with arrows reversed.
+
+**Problem.** Thomason's theorem: the classifying space of ∫F is naturally homotopy equivalent to the homotopy colimit over C of the classifying spaces of the F(c). For a group G acting on a set X, ∫F is the action groupoid, and the theorem gives the Borel construction EG ×<sub>G</sub> X.
+
+**How the definition helps.** The construction makes one category from a diagram, so a homotopy colimit becomes a classifying space. When every F(c) is a set the theorem holds by definition: a string of n maps in ∫F is a string c₀ → ⋯ → cₙ with a point of F(c₀), which is a simplex of the Bousfield–Kan simplicial replacement (our own check). Example: for ∗ ← {a, b} → ∗, ∫F has four objects and four other maps, forming a circle, the homotopy pushout (our own check). For categories the work is Thomason's proof.
+
+**Paper or page:** [coCartesian fibrations and homotopy colimits](https://arxiv.org/abs/2205.13686). It says: “We thereby generalize Thomason's classical result which states that the homotopy colimit of a diagram of categories has the homotopy type of (the classifying space of) the Grothendieck construction of the diagram of categories.”
+
+**Sources:**
+
+- [R. W. Thomason, Homotopy colimits in the category of small categories, Mathematical Proceedings of the Cambridge Philosophical Society 85 (1979) 91–109](https://doi.org/10.1017/S0305004100055535)
 
 ### Defining a functor by a representation gives its action on morphisms for free
 
@@ -58690,6 +60117,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [The Stacks Project, Sites Modules, Lemma 18.26.1.](https://stacks.math.columbia.edu/tag/0GMW)
+
+### The stack condition glues principal bundles, so bundles on the circle are conjugacy classes
+
+**Remember:** Objects on the sets of a cover, with isomorphisms on overlaps that agree on triple overlaps, glue to one object, and so do arrows.
+
+*True by definition. Confidence: medium.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 14A20, 55R10. arXiv math.AG, math.CT. Level 3: graduate.
+
+**Definition.** Let 𝒮 be a category fibred in groupoids over topological spaces, with a groupoid 𝒮(U) for each space U and restriction to open subsets. Then 𝒮 is a stack if, for every open cover {Uᵢ} of every U, two things glue. Arrows: isomorphisms between two objects over U, given on each Uᵢ and equal on overlaps, come from exactly one isomorphism over U. Objects: objects xᵢ over Uᵢ with isomorphisms φᵢⱼ: xᵢ → xⱼ on overlaps such that φᵢₖ = φⱼₖφᵢⱼ on triple overlaps (a descent datum) come from an object over U. The stackification of 𝒮 is the stack of objects that are locally in 𝒮, with the sheafified arrows.
+
+**Problem.** Let G be a topological group. Principal G-bundles, spaces over U with a G-action that look locally like V × G → V, form a stack BG. For a discrete group G, the principal G-bundles on the circle correspond, up to isomorphism, to the conjugacy classes of G. So for G not trivial the trivial bundles alone are not a stack, and their stackification is BG.
+
+**How the definition helps.** A bundle is defined by a local condition, so objects glue (our own). Cover the circle by two arcs. Over an arc every bundle of a discrete group is trivial. The arcs overlap in two intervals, so a descent datum is a pair (g, h) in G. New trivialisations change (g, h) to (bga⁻¹, bha⁻¹), so g⁻¹h changes to a conjugate, and its class is the only invariant (our own count). In algebraic geometry the gluing of objects is the hard part: it is descent for modules along faithfully flat maps (our own).
+
+**Paper or page:** [Stacks, Definition 8.4.1](https://stacks.math.columbia.edu/tag/026F), [Stacks, Lemma 8.9.1](https://stacks.math.columbia.edu/tag/02ZP). It says: “for any covering 𝒰 = {fᵢ : Uᵢ → U}<sub>i ∈ I</sub> of the site 𝒞, any descent datum in 𝒮 relative to 𝒰 is effective.”
+
+**Sources:**
+
+- [A. Vistoli, Notes on Grothendieck topologies, fibered categories and descent theory, arXiv:math/0412512](https://arxiv.org/abs/math/0412512)
+- [G. Laumon and L. Moret-Bailly, Champs algébriques, Springer, 2000](https://doi.org/10.1007/978-3-540-24899-6)
 
 ### Defining K₀ of triangulated categories by triangles makes shifts negate classes
 
@@ -61265,6 +62711,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Jacob Lurie, Higher Topos Theory, Annals of Mathematics Studies 170 (2009), arXiv:math/0608040](https://arxiv.org/abs/math/0608040)
 
+### Inner horn fillers are composites: unique in a nerve, unique up to a contractible choice in a quasi-category
+
+**Remember:** Ask every inner horn for a filler: exactly one filler gives the nerve of a category, at least one gives a quasi-category.
+
+*True by definition.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 55U10. arXiv math.CT, math.AT. Level 3: graduate.
+
+**Definition.** A simplicial set X has a set of n-simplices for each n ≥ 0 (points, arrows, triangles and so on) with face and degeneracy maps. The horn Λᵏ\[n\] is the boundary of the n-simplex Δ\[n\] without the face opposite the vertex k. It is inner if 0 &lt; k &lt; n. A quasi-category is a simplicial set in which every inner horn has a filler: each map Λᵏ\[n\] → X with 0 &lt; k &lt; n extends to Δ\[n\]. For n = 2 the horn is two arrows f: x → y and g: y → z, and a filler is a triangle whose third side is a composite of g and f.
+
+**Problem.** The nerve of a category, whose n-simplices are the strings of n composable arrows, is a quasi-category in which every inner horn has exactly one filler. Conversely, a simplicial set with this property is isomorphic to the nerve of a category. In every quasi-category X the restriction map Fun(Δ\[2\], X) → Fun(Λ¹\[2\], X) is a trivial Kan fibration, so the composites of two arrows form a contractible space (Joyal).
+
+**How the definition helps.** So a quasi-category is a nerve with 'exactly one filler' weakened to 'at least one'. In a nerve the filler for n = 2 is g∘f, and the unique fillers for n = 3 give (h∘g)∘f = h∘(g∘f) (our own check). Outer horns are left out on purpose. In a nerve, a filler of the outer horn made of f: x → y and the identity of x is a left inverse of f, so all horns fill only for a groupoid. The work moves into Joyal's theorem.
+
+**Wikipedia:** [Quasi-category](https://en.wikipedia.org/wiki/Quasi-category). It says: “The nerve of a category is a quasi-category with the extra property that the filling of any inner horn is unique. Conversely a quasi-category such that any inner horn has a unique filling is isomorphic to the nerve of some category.”
+
+**Sources:**
+
+- [J. M. Boardman and R. M. Vogt, Homotopy Invariant Algebraic Structures on Topological Spaces, Lecture Notes in Mathematics 347, Springer, 1973](https://doi.org/10.1007/BFb0068547)
+- [A. Joyal, Quasi-categories and Kan complexes, Journal of Pure and Applied Algebra 175 (2002) 207–222](https://doi.org/10.1016/S0022-4049(02)00135-4)
+
 ### Marked simplicial sets make Cartesian fibrations exactly the fibrant objects
 
 **Remember:** Mark the edges that should be Cartesian, and the model structure can see them.
@@ -63797,6 +65262,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [B. Toën, The homotopy theory of dg-categories and derived Morita theory, Invent. Math. 167 (2007) 615–667](https://doi.org/10.1007/s00222-006-0025-y)
 
+### Keeping the homotopy of a contraction gives a formula for the differential after a perturbation
+
+**Remember:** A contraction is a small complex M inside a large complex N, a projection p back to M, and a homotopy h between the identity of N and the projection onto M.
+
+*True by definition. Confidence: medium.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 55U15, 16E45. arXiv math.AT, math.KT. Level 4: research.
+
+**Definition.** A contraction of a chain complex N with differential d onto a complex M with differential d<sub>M</sub> is a pair of chain maps i: M → N and p: N → M with pi = 1, with a map h: N → N of degree +1 such that ip − 1 = dh + hd, hh = 0, hi = 0 and ph = 0. So the homotopy h is part of the data. A perturbation is a map δ: N → N of degree −1 with (d + δ)² = 0. It is small if the series A = δ + δhδ + δhδhδ + ⋯ has finitely many nonzero terms on each element, for example when δh is nilpotent.
+
+**Problem.** The perturbation lemma: let δ be a small perturbation of N. Then d<sub>M</sub> + pAi is a differential on M, and the maps i + hAi, p + pAh and h + hAh form a contraction of N with the differential d + δ onto M with the differential d<sub>M</sub> + pAi. So the homology of N for d + δ is the homology of M for d<sub>M</sub> + pAi.
+
+**How the definition helps.** The theorem gives formulas because h is part of the definition; knowing only that M and N have the same homology, one cannot follow a change of d to M. The term pδhδi goes into N, applies δ, goes back with h, applies δ again and projects to M. The proof is a direct check with the series A (our own). Without the side conditions the formulas still give a differential, chain maps and a homotopy, but pi = 1 can fail (our own; checked on random examples). The work moves to finding a simple h and proving that δ is small, usually with a filtration that δ lowers and h keeps (our own).
+
+**Paper or page:** [Algebraic Morse theory and homological perturbation theory](https://arxiv.org/abs/1311.5803). It says: “We show that the main result of algebraic Morse theory can be obtained as a consequence of the perturbation lemma of Brown and Gugenheim.”
+
+**Sources:**
+
+- [V. K. A. M. Gugenheim, On the chain-complex of a fibration, Illinois J. Math. 16 (1972), 398–414](https://doi.org/10.1215/ijm/1256065766)
+- [M. Crainic, On the perturbation lemma, and deformations, 2004, arXiv:math/0403266](https://arxiv.org/abs/math/0403266)
+
 ### Morita equivalence lets a thick generating subcategory replace the whole dg category
 
 **Remember:** Morita equivalence sees only what thick closure can build.
@@ -65176,6 +66660,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 - [P. Balmer and G. Favi, Gluing techniques in triangular geometry, Q. J. Math. 58 (2007) 415–441](https://doi.org/10.1093/qmath/ham002)
 
+### The degree zero cohomology of Kontsevich's graph complex is the Grothendieck–Teichmüller Lie algebra
+
+**Remember:** Graphs with all vertices of at least three edges, in degree 2(v − 1) − e, with a differential that splits one vertex into two.
+
+*Makes the theorem clean to state or prove.* MSC 18G85 (Graph complexes and graph homology), 53D55, 18M70. arXiv math.QA, math.AT. Level 4: research.
+
+**Definition.** Kontsevich's graph complex GC₂ is a complex of vector spaces over ℚ. It is spanned by connected graphs in which every vertex has at least three edges. Each graph carries an ordering of its edges, and an odd permutation of the ordering changes its sign; so a graph with a symmetry that permutes its edges oddly is 0. A graph with v vertices and e edges has degree 2(v − 1) − e. The differential, of degree 1, sends a graph to the signed sum of the graphs made by splitting one vertex into two joined by a new edge. Inserting one graph into a vertex of another gives a Lie bracket.
+
+**Problem.** Willwacher's theorem: the cohomology of GC₂ in degree 0 is isomorphic, as a Lie algebra, to the Grothendieck–Teichmüller Lie algebra 𝔤𝔯𝔱₁. This is Drinfeld's Lie algebra of Lie series in two variables that satisfy an antisymmetry, a hexagon and a pentagon equation. For example the tetrahedron, with 4 vertices and 6 edges, has degree 0 and is a cocycle, and its class corresponds to the element σ₃ of 𝔤𝔯𝔱₁.
+
+**How the definition helps.** The definition is combinatorial, so a cocycle can be checked by hand. Splitting a vertex of the tetrahedron always leaves a vertex with fewer than three edges, so the differential is 0. Every symmetry permutes its six edges evenly, so the graph is not 0 (our own check). For j ≥ 2 the wheel with 2j + 1 spokes is not a cocycle by itself, but σ<sub>2j+1</sub> corresponds to a cocycle that contains it. The theorem is far from the definition: Willwacher's proof goes through the deformations of the Gerstenhaber operad, the homology of the little 2-discs operad (our own summary).
+
+**Paper or page:** [M. Kontsevich's graph complex and the Grothendieck-Teichmueller Lie algebra](https://arxiv.org/abs/1009.1654). It says: “We show that the zeroth cohomology of M. Kontsevich's graph complex is isomorphic to the Grothendieck-Teichmueller Lie algebra grt₁. The map is explicitly described.”
+
+**Sources:**
+
+- [T. Willwacher, M. Kontsevich's graph complex and the Grothendieck–Teichmüller Lie algebra, Inventiones mathematicae 200 (2015), 671–760](https://doi.org/10.1007/s00222-014-0528-x)
+
 ### Defining bimonads through their algebras makes those algebras tensor together
 
 **Remember:** The bimonad's tensor product already lives on its algebras.
@@ -65576,6 +67078,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Frobenius Monoidal Functors of Dijkgraaf-Witten Categories and Rigid Frobenius Algebras](https://arxiv.org/abs/2303.04493v2)
 
+### Making Drinfeld centres trivial turns non-degenerate braided fusion categories into a group
+
+**Remember:** Two categories are Witt equivalent when they agree after each is multiplied by a Drinfeld centre.
+
+*True by definition.* MSC 18M20 (Fusion categories, modular tensor categories, modular functors), 18M15, 11E81. arXiv math.QA, math.CT. Level 4: research.
+
+**Definition.** Work over an algebraically closed field of characteristic 0. A fusion category is a semisimple tensor category with finitely many simple objects, duals and a simple unit. A braiding is a natural isomorphism X ⊗ Y → Y ⊗ X satisfying the hexagon axioms. It is non-degenerate if the unit is the only simple object whose double braiding with every Y is the identity. The Drinfeld centre Z(A) of a fusion category A has as objects the objects X of A with a compatible natural isomorphism X ⊗ Y → Y ⊗ X; it is non-degenerate braided. C and D are Witt equivalent if C ⊠ Z(A) ≃ D ⊠ Z(B) as braided categories for some fusion categories A, B; here ⊠ is the Deligne product.
+
+**Problem.** Witt classes form an abelian group under ⊠. The inverse of the class of C is C with the reversed braiding, and a category lies in the unit class exactly when it is a Drinfeld centre (Davydov, Müger, Nikshych and Ostrik).
+
+**How the definition helps.** Let C′ be C with the reversed braiding. Müger proved C ⊠ C′ ≃ Z(C). Drinfeld centres are trivial by definition, so C′ is the inverse of C. This copies the Witt group of quadratic forms, where q ⊕ (−q) is hyperbolic. The work is Müger's equivalence, and the proof that only centres are trivial, which uses étale algebras.
+
+**Paper or page:** [The Witt group of non-degenerate braided fusion categories](https://arxiv.org/abs/1009.2117). It says: “We give a characterization of Drinfeld centers of fusion categories as non-degenerate braided fusion categories containing a Lagrangian algebra. Further we study the quotient of the monoid of non-degenerate braided fusion categories modulo the submonoid of the Drinfeld centers and show that its formal properties are similar to those of the classical Witt group.”
+
+**Sources:**
+
+- [A. Davydov, M. Müger, D. Nikshych and V. Ostrik, The Witt group of non-degenerate braided fusion categories, Journal für die reine und angewandte Mathematik 677 (2013) 135–177](https://doi.org/10.1515/crelle.2012.014)
+- [M. Müger, On the structure of modular categories, Proceedings of the London Mathematical Society 87 (2003) 291–308](https://doi.org/10.1112/S0024611503014187)
+
 ### Modularity prevents singular torus rotation
 
 **Remember:** A transparent extra color gives the torus rotation a redundant row.
@@ -65761,6 +67282,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [G. S. H. Cruttwell, M. A. Shulman, A unified framework for generalized multicategories, Theory Appl. Categ. 24 (2010) 580–655, arXiv:0907.2460](https://arxiv.org/abs/0907.2460)
 
+### Algebras over the homology of the moduli spaces of genus 0 curves are solutions of the WDVV equations
+
+**Remember:** A hypercommutative algebra has one symmetric product of n elements for each n ≥ 2, given by the fundamental class of the space of stable genus 0 curves with n + 1 marked points.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 18M70 (Algebraic operads, cooperads, and Koszul duality), 14H10, 53D45. arXiv math.AG, math.QA. Level 4: research.
+
+**Definition.** A stable curve of genus 0 with n + 1 marked points is a tree of projective lines with n + 1 distinct marked points, where each line has at least three points that are marked or meet another line. These curves form the moduli space M̄<sub>0,n+1</sub>, a compact complex manifold of dimension n − 2. Their rational homology, with the maps that glue the last marked point of one curve to a marked point of another, is the hypercommutative operad. In an algebra over it, the fundamental class of M̄<sub>0,n+1</sub> gives a symmetric operation (x₁, …, xₙ) of degree 2(n − 2).
+
+**Problem.** Getzler: the operations (x₁, …, xₙ) generate the operad, and all relations follow from ∑ ±((a, b, x<sub>S</sub>), c, x<sub>T</sub>) = ∑ ±(a, (b, c, x<sub>S</sub>), x<sub>T</sub>), with both sums over the splittings of x₁, …, xₙ into two groups, n ≥ 0. Kontsevich and Manin: on a finite-dimensional graded vector space over ℚ with a nondegenerate symmetric pairing, such an algebra with ⟨(x₁, …, xₙ), xₙ₊₁⟩ symmetric in all entries is the same as a formal power series with terms of degree at least 3 that solves the WDVV equations.
+
+**How the definition helps.** M̄<sub>0,4</sub> is the projective line, and its three points where the curve breaks are homologous. Pulled back to M̄<sub>0,n+1</sub>, this gives the relations; for n = 0 it says that (a, b) is associative. The series is the sum over n ≥ 2 of ⟨(x, …, x), x⟩/(n + 1)!, and WDVV says that the sum over m of (a, b, t, …, t)/m!, with m entries t, is an associative product for every t (our own summary). The work is Keel's theorem that the boundary divisors generate the cohomology of M̄<sub>0,n+1</sub>, with relations from M̄<sub>0,4</sub> and from divisors that do not meet.
+
+**Paper or page:** [Operads and moduli spaces of genus 0 Riemann surfaces](https://arxiv.org/abs/alg-geom/9411004), [Gromov-Witten classes, quantum cohomology, and enumerative geometry](https://arxiv.org/abs/hep-th/9402147). It says: “We study a pair of dual operads which arise in the study of moduli spaces of pointed genus 0 curves (this duality is similar to that between commutative and Lie algebras). These operads are both quadratic, and even Koszul, and arise in the theory of quantum cohomology.”
+
+**Sources:**
+
+- [M. Kontsevich and Yu. Manin, Gromov–Witten classes, quantum cohomology, and enumerative geometry, Communications in Mathematical Physics 164 (1994), 525–562](https://doi.org/10.1007/BF02101490)
+- [E. Getzler, Operads and moduli spaces of genus 0 Riemann surfaces, in The Moduli Space of Curves, Progress in Mathematics 129, Birkhäuser, 1995, 199–230](https://doi.org/10.1007/978-1-4612-4264-2_8)
+
 ### Formality of the little disks operad makes every Poisson n-algebra quantizable
 
 **Remember:** Once Eₙ equals its homology, Poisson data are already Eₙ data.
@@ -65907,6 +67447,27 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Peter T. Johnstone, Fibrations and partial products in a 2-category, Applied Categorical Structures 1 (1993) 141–179](https://doi.org/10.1007/BF00880041)
+
+### The Gray tensor product makes pseudonatural transformations the internal hom of 2-categories
+
+**Remember:** A 2-functor out of A ⊗ B is a 2-functor from A into the 2-category of 2-functors out of B and pseudonatural transformations.
+
+*True by definition. Confidence: medium.* MSC 18N10 (2-categories, bicategories, double categories), 18D15, 18N20. arXiv math.CT. Level 4: research.
+
+**Definition.** A strict 2-category has objects, arrows, and 2-cells between parallel arrows. A pseudonatural transformation between 2-functors F, G: B → C gives an arrow F(b) → G(b) for each object b and an invertible 2-cell in the naturality square of each arrow of B, with coherence conditions. Ps(B, C) is the 2-category of 2-functors, pseudonatural transformations and the maps between these. The Gray tensor product A ⊗ B has arrows (f, b) and (a, g) for arrows f: a → a′ of A and g: b → b′ of B, and an invertible 2-cell between (f, b′)∘(a, g) and (a′, g)∘(f, b) for each such pair.
+
+**Problem.** The Gray tensor product makes the category of strict 2-categories and 2-functors symmetric monoidal closed, with internal hom Ps(B, C) (Gray; Gordon, Power and Street). For the category 𝟚 with one arrow 0 → 1, 𝟚 × 𝟚 is a commuting square and 𝟚 ⊗ 𝟚 is a square filled by an invertible 2-cell.
+
+**How the definition helps.** The relations of A ⊗ B are chosen so that a 2-functor A ⊗ B → C is the same as a 2-functor A → Ps(B, C). So the internal hom is Ps(B, C) by construction. For the cartesian product the internal hom has only strict natural transformations, whose squares commute exactly. Check: a 2-functor 𝟚 → Ps(𝟚, C) is a pseudonatural transformation between two arrows of C, that is a square with an invertible 2-cell (our own check). The work is the proof that ⊗ is associative and symmetric.
+
+**Wikipedia:** [3-category](https://en.wikipedia.org/wiki/3-category). It says: “The Gray tensor product f ⊗ g weakens this so that we merely have a 2-morphism from u to v. Some authors require this 2-morphism to be an isomorphism, amounting to replacing lax with pseudo in the theory.”
+
+**Paper or page:** [The Gray tensor product via factorisation](https://arxiv.org/abs/1508.07789). It says: “We show that this factorisation can be obtained without using a concrete presentation of the Gray tensor product, but merely its defining universal property, and use it to give another proof that the Gray tensor product forms part of a symmetric monoidal structure.”
+
+**Sources:**
+
+- [J. W. Gray, Formal Category Theory: Adjointness for 2-Categories, Lecture Notes in Mathematics 391, Springer, 1974](https://doi.org/10.1007/BFb0061280)
+- [R. Gordon, A. J. Power and R. Street, Coherence for tricategories, Memoirs of the American Mathematical Society 117 no. 558 (1995)](https://doi.org/10.1090/memo/0558)
 
 ### Clubs over the lax slice map fully faithfully to monads
 
@@ -66406,6 +67967,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Jacob Lurie, Higher Topos Theory, Annals of Mathematics Studies 170 (2009), arXiv:math/0608040 (shape theory)](https://arxiv.org/abs/math/0608040)
 
+### Completeness makes taking vertices an equivalence from complete Segal spaces to quasi-categories
+
+**Remember:** A Segal space is complete when its space of objects is its space of equivalences.
+
+*Rules out counterexamples. Confidence: medium.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 55U35, 18N40. arXiv math.AT, math.CT. Level 4: research.
+
+**Definition.** A simplicial space X has a simplicial set Xₙ for each n ≥ 0, with face and degeneracy maps. It is a Segal space if it is Reedy fibrant, a technical condition, and for n ≥ 2 the map from Xₙ to the fibre product of n copies of X₁ over X₀ is a weak homotopy equivalence. So X₀ is a space of objects, X₁ a space of arrows, and X₂ gives composition up to homotopy. An arrow is an equivalence if it has an inverse up to homotopy. A Segal space is complete if the degeneracy map from X₀ to the space of equivalences in X₁ is a weak homotopy equivalence.
+
+**Problem.** Send a simplicial space X to the simplicial set of the vertices of the Xₙ. This functor is a right Quillen equivalence from Rezk's model structure, whose fibrant objects are the complete Segal spaces, to Joyal's model structure, whose fibrant objects are the quasi-categories (Joyal and Tierney).
+
+**How the definition helps.** In Rezk's model structure a map of complete Segal spaces is a weak equivalence exactly when it is one in each degree. Completeness is what makes this work. The nerve of the category with two objects and an isomorphism between them is a Segal space that is not complete. On vertices its map to a point is an equivalence of quasi-categories, but in degree 0 it sends two points to one (our own check). The work is the proof of Joyal and Tierney.
+
+**Paper or page:** [Quasi-categories vs Segal spaces](https://arxiv.org/abs/math/0607820). It says: “We show that complete Segal spaces and Segal categories are Quillen equivalent to quasi-categories.”
+
+**Sources:**
+
+- [C. Rezk, A model for the homotopy theory of homotopy theory, Transactions of the American Mathematical Society 353 (2001) 973–1007, arXiv:math/9811037](https://arxiv.org/abs/math/9811037)
+- [A. Joyal and M. Tierney, Quasi-categories vs Segal spaces, arXiv:math/0607820 (2006)](https://arxiv.org/abs/math/0607820)
+
 ### Countable toposes let the opposite of a presentable category be a topos
 
 **Remember:** Ask Giraud's axioms only for countable colimits.
@@ -66692,6 +68272,43 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press, 2009](https://doi.org/10.1515/9781400830558)
 
+### The differential graded nerve is a quasi-category because a missing inner face solves a linear equation
+
+**Remember:** Give one map for each set of at least two vertices; its differential is a signed sum, over the inner vertices, of 'leave the vertex out' minus 'compose through it'.
+
+*True by definition. Confidence: medium.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18G35, 18G80. arXiv math.CT, math.AT. Level 4: research.
+
+**Definition.** A differential graded category C has a chain complex Map(X, Y) of maps between any two objects, and composition obeys the Leibniz rule. Use homological degrees, so d lowers the degree by 1. An n-simplex of the differential graded nerve N(C) is a list of objects X₀, …, Xₙ and, for each subset I of {0, …, n} with at least two elements, a map f(I) of degree \|I\| − 2 from the object at the least element of I to the object at the greatest. The differential of f(I) is a fixed signed sum, over the inner elements k of I, of f(I without k) minus the composite of the maps for the two parts of I that meet at k. So a 2-simplex is maps f, g, h of degree 0 with zero differential and a map z of degree 1 with dz = g∘f − h.
+
+**Problem.** For every differential graded category C, N(C) is a quasi-category (Lurie). If C is pretriangulated in the sense of Bondal and Kapranov, so that it has shifts and cones, then N(C) is stable (Faonte).
+
+**How the definition helps.** To fill an inner horn at k one needs f(I) for I = {0, …, n} and for I without k. The equation for I contains f(I without k) once, with sign ±1 and outside every composite, because k is inner. So put f(I) = 0 and solve for the other map. Its own equation then follows from d∘d = 0 (our own summary of Lurie's proof). An outer face occurs only inside a composite, so outer horns do not fill this way. The work goes into the stable case.
+
+**Paper or page:** [Simplicial nerve of an A-infinity category](https://arxiv.org/abs/1312.2127). It says: “We prove that if a differential graded category is pretriangulated in the sense of A.I.Bondal-M.Kapranov, then its nerve is a stable infinity category in the sense of J.Lurie.”
+
+**Sources:**
+
+- [G. Faonte, Simplicial nerve of an A-infinity category, Theory and Applications of Categories 32 (2017) 31–52, arXiv:1312.2127](https://arxiv.org/abs/1312.2127)
+
+### The homotopy coherent nerve loses nothing: its left adjoint gives back every mapping space
+
+**Remember:** An n-simplex of the coherent nerve is a simplicial functor out of the n-simplex whose maps from i to j are the nerve of the subsets of {i, …, j} that contain both ends.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18D20, 55U35. arXiv math.CT, math.AT. Level 4: research.
+
+**Definition.** A simplicial category has a simplicial set Map(x, y) of maps between any two objects. Let ℭ\[Δⁿ\] be the simplicial category with objects 0, …, n in which Map(i, j), for i ≤ j, is the nerve of the set of subsets of {i, …, j} that contain i and j, ordered by inclusion. Composition is the union of subsets. The homotopy coherent nerve N(C) of a simplicial category C has the simplicial functors ℭ\[Δⁿ\] → C as its n-simplices. A 2-simplex is three maps f: x → y, g: y → z, h: x → z and a path in Map(x, z) from h to g∘f.
+
+**Problem.** N has a left adjoint ℭ, and the pair is a Quillen equivalence between Joyal's model structure on simplicial sets and Bergner's model structure on simplicial categories (Lurie; Joyal). So if every Map(x, y) of C is a Kan complex, the counit ℭ\[N(C)\] → C is the identity on objects and a weak homotopy equivalence on every mapping space.
+
+**How the definition helps.** The definition is half of an adjunction: a map K → N(C) is the same as a simplicial functor ℭ\[K\] → C, where ℭ\[K\] is glued from the ℭ\[Δⁿ\]. So one can state that going to the nerve and back changes no mapping space. Check: if every Map(x, y) is a set, N(C) is the usual nerve, since each Map(i, j) of ℭ\[Δⁿ\] is connected (our own check). The work is the computation of the mapping spaces of ℭ\[K\] (our own account).
+
+**Wikipedia:** [Quasi-category](https://en.wikipedia.org/wiki/Quasi-category). It says: “it has been proved by Lurie that the two have natural model structures that are Quillen equivalent”
+
+**Sources:**
+
+- [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press, 2009](https://doi.org/10.1515/9781400830558)
+- [J. E. Bergner, A model category structure on the category of simplicial categories, Transactions of the American Mathematical Society 359 (2007) 2043–2058](https://doi.org/10.1090/S0002-9947-06-03987-0)
+
 ### A Stefanich ring is a string of categories, so commutative rings embed by construction
 
 **Remember:** Each level is the endomorphisms of the unit of the next level.
@@ -66894,6 +68511,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
+### Every map of finite pointed sets is an inert map followed by an active map, in one way up to a bijection
+
+**Remember:** An inert map only throws elements away and renames the rest; an active map throws nothing away.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N70 (∞-operads and higher algebra), 18A32, 55P48. arXiv math.CT, math.AT. Level 4: research.
+
+**Definition.** Let ⟨n⟩ be the set {∗, 1, …, n}, and take maps f: ⟨m⟩ → ⟨n⟩ with f(∗) = ∗. Say f throws i away if f(i) = ∗. The map f is inert if each of 1, …, n has exactly one preimage: f throws some elements away and renames the others. It is active if only ∗ goes to ∗: f throws nothing away, but can merge elements and miss elements. In the simplex category Δ, a map \[m\] → \[n\] is inert if it is an interval inclusion i ↦ i + a, and active if it sends 0 to 0 and m to n.
+
+**Problem.** Every map of finite pointed sets is an inert map followed by an active map, and two such factorizations differ by exactly one bijection of the middle set. Every map of Δ is an active map followed by an inert map, in exactly one way. So the Segal condition, that X(⟨n⟩) is the product of n copies of X(⟨1⟩), can be stated with inert maps alone.
+
+**How the definition helps.** The middle set must be the set of elements that f does not throw away (our own proof). In Δ the middle object is the interval from f(0) to f(m). Example: let f: ⟨3⟩ → ⟨2⟩ send 1 and 2 to 1 and 3 to ∗. For a commutative monoid M, f gives (x, y, z) ↦ (xy, e): the inert part forgets z, and the active part multiplies (our own example). So inert maps state the Segal condition and active maps carry the operations; Lurie's ∞-operads build on this.
+
+**Paper or page:** [The decomposition space perspective](https://arxiv.org/abs/2409.19061). It says: “We begin by defining decomposition spaces using the active-inert factorization system on the simplicial category, and show their equivalence to 2-Segal spaces.”
+
+**Sources:**
+
+- [H. Chu and R. Haugseng, Homotopy-coherent algebra via Segal conditions, arXiv:1907.03977 (2019)](https://arxiv.org/abs/1907.03977)
+- [I. Gálvez-Carrillo, J. Kock and A. Tonks, Decomposition spaces, incidence algebras and Möbius inversion I: basic theory, Advances in Mathematics 331 (2018) 952–1015, arXiv:1512.07573](https://arxiv.org/abs/1512.07573)
 
 ### The free 2-ring on one object makes a map out of it the same as one object
 
@@ -67110,6 +68746,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Wikipedia:** [Algebraic K-theory](https://en.wikipedia.org/wiki/Algebraic_K-theory). It says: “K₁(A) is the abelianization of the infinite general linear group”
 
 **Sources:** none listed.
+
+### Dividing by elementary matrices makes K₁ of a field or of ℤ equal to the group of units
+
+**Remember:** K₁(R) is the group of invertible matrices of any size, where two matrices are equal if row additions turn one into the other.
+
+*True by definition.* MSC 19B99 (Whitehead groups and K<sub>1</sub>), 19B14. arXiv math.KT, math.RA. Level 3: graduate.
+
+**Definition.** Let R be a ring with 1. The group GL(R) is the union of the groups GLₙ(R) of invertible n × n matrices, where A is identified with the larger matrix that has A in the top left corner, 1 in the new diagonal place and 0 elsewhere. An elementary matrix is the identity matrix plus one entry off the diagonal; multiplying by it adds a multiple of one row to another. These matrices generate the subgroup E(R). The Whitehead lemma says that E(R) is the commutator subgroup of GL(R). So K₁(R) = GL(R)/E(R) is the largest abelian quotient of GL(R), which is the other usual definition.
+
+**Problem.** If R is a field, or a Euclidean domain such as ℤ or the polynomial ring F\[x\] over a field F, then the determinant gives an isomorphism from K₁(R) to the group of units R<sup>×</sup>. So K₁(ℤ) = {1, −1}, K₁(ℚ) = ℚ<sup>×</sup> and K₁(F\[x\]) = F<sup>×</sup>.
+
+**How the definition helps.** With K₁(R) = GL(R)/E(R) the theorem is row reduction. Over a Euclidean domain, row additions run the Euclidean algorithm on a column and bring every matrix of determinant 1 to the identity. So E(R) is the group SL(R) of matrices of determinant 1, and the determinant from GL(R) onto R<sup>×</sup> has kernel SL(R) (our own account). The work is the Whitehead lemma. An elementary matrix is a commutator with the help of a third row, and a commutator, enlarged by an identity block, is a product of elementary matrices. Both steps need larger matrices: in GL₂(𝔽₂) = S₃ the commutator subgroup has order 3, but E₂(𝔽₂) is the whole group (our own).
+
+**Wikipedia:** [Whitehead's lemma](https://en.wikipedia.org/wiki/Whitehead%27s_lemma). It says: “The name "Whitehead's lemma" also refers to the closely related result that the derived group of the stable general linear group is the group generated by elementary matrices.”
+
+**Sources:**
+
+- [J. Milnor, Introduction to Algebraic K-Theory, Annals of Mathematics Studies 72, Princeton University Press, 1971](https://doi.org/10.1515/9781400881796)
 
 ### The Bloch complex exposes K₂
 
@@ -70630,6 +72284,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [A. B. Goncharov and D. Rudenko, Motivic correlators, cluster varieties and Zagier’s conjecture on ζ of F at 4](https://annals.math.princeton.edu/articles/22927)
 
+### The classes that define the Borel regulator generate the stable real cohomology of SL(N, ℤ)
+
+**Remember:** Send a K-theory class to group homology by the Hurewicz map, then evaluate an invariant differential form of degree 2n − 1 on it.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 11F75, 11R70. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** For a ring R and m ≥ 1, the K-group K<sub>m</sub>(R) is the mth homotopy group of Quillen's space made from the group GL(R) of invertible matrices of all sizes. The Hurewicz map sends it to the homology of GL(R). For n ≥ 2 and N ≥ n, Borel chose a class b<sub>n</sub> of degree 2n − 1 in the continuous real cohomology of GL<sub>N</sub>(ℂ), given by an invariant differential form on GL<sub>N</sub>(ℂ)/U(N). The Borel regulator of an element of K<sub>2n−1</sub>(ℂ) is the value of b<sub>n</sub> on its Hurewicz image. Each embedding of a number field into ℂ gives one on the K-groups of its ring of integers.
+
+**Problem.** Borel's theorem (1974): for each degree k and every large enough N, the real cohomology H<sup>k</sup>(SL<sub>N</sub>(ℤ); ℝ) is the degree k part of the exterior algebra on the restrictions of b₃, b₅, b₇, …, which have degrees 5, 9, 13, …. So this cohomology is 0 in degrees 1 to 4, and the restriction of b₃ spans it in degree 5.
+
+**How the definition helps.** The regulator pairs K-groups with invariant differential forms, so a question on K-groups becomes one on forms (our own remark). An invariant form on X = SL<sub>N</sub>(ℝ)/SO(N) is closed and passes to the quotient of X by SL<sub>N</sub>(ℤ), which has the real cohomology of SL<sub>N</sub>(ℤ). The work is Borel's proof that, in degrees small compared with N, each class comes from exactly one invariant form, although the quotient is not compact. These forms give the cohomology of SU(N)/SO(N), which in low degrees is the exterior algebra. With the Milnor–Moore theorem, K<sub>m</sub>(ℤ) has rank 1 for m = 5, 9, 13, … and 0 for other m ≥ 1.
+
+**Paper or page:** [Computing Borel's Regulator](https://arxiv.org/abs/0908.3765). It says: “We present an infinite series formula based on the Karoubi-Hamida integral, for the universal Borel class evaluated on H<sub>2n+1</sub>(GL(ℂ)).”
+
+**Sources:**
+
+- [A. Borel, Stable real cohomology of arithmetic groups, Ann. Sci. École Norm. Sup. (4) 7 (1974), 235–272](https://doi.org/10.24033/asens.1269)
+
 ### The local invariant of the Brauer group is a square-zero class in K(1)-local K-theory of ℚₚ
 
 **Remember:** Character times unit equals the invariant class ε, and ε² = 0.
@@ -71363,6 +73035,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Daniel S. Freed, Michael J. Hopkins and Constantin Teleman, Loop groups and twisted K-theory I, J. Topology 4 (2011) 737–798](https://doi.org/10.1112/jtopol/jtr019)
+
+### A Mayer–Vietoris sequence computes the twisted equivariant K-theory of SU(2) as its Verlinde ring
+
+**Remember:** A twisted bundle is glued on overlaps only up to a line bundle; for SU(2) with twist n that line bundle is Lⁿ on the conjugacy class of trace 0.
+
+*True by definition. Confidence: medium.* MSC 19L50 (Twisted K-theory; differential K-theory), 19L47, 22E67. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** Let a compact Lie group G act on a space X. Equivariant K-theory is built from complex vector bundles on X with a compatible action of G; for a point it is the representation ring R(G). A twist is a class in H³<sub>G</sub>(X; ℤ), and twisted K-theory uses bundles glued on overlaps only up to line bundles that the twist fixes. For SU(2) acting on itself by conjugation, a twist is an integer n. The Verlinde ring at level k ≥ 0 is the ring of positive energy representations of the loop group at level k under fusion. For SU(2) it is ℤ\[V\]/(Symᵏ⁺¹V), where V is ℂ² and SymʲV is its jth symmetric power.
+
+**Problem.** Let G = SU(2) act on itself by conjugation, and let n ≥ 1. The K-theory of G twisted by n is 0 in degree 0, and in degree 1 it is ℤ\[V\]/(Symⁿ⁻¹V) as a module over R(G) = ℤ\[V\], free of rank n − 1. With n = k + 2 it is the Verlinde ring at level k. This is the first case of the Freed–Hopkins–Teleman theorem: for compact, simple, simply connected G, the K-theory of G twisted by k plus the dual Coxeter number, in degree dim G, is the Verlinde ring at level k, as rings.
+
+**How the definition helps.** A twist is gluing data, so the group is the cokernel of one map. Cover G by invariant balls around 1 and −1; each gives R(G). The overlap contracts to the conjugacy class of trace 0, which is G/T for the diagonal circle T, and gives R(T) = ℤ\[L, L⁻¹\], where V restricts to L + L⁻¹. The twist glues by Lⁿ, so Mayer–Vietoris gives 0 → K⁰ → R(G) ⊕ R(G) → R(T) → K¹ → 0 with the injective map (a, b) ↦ a − Lⁿb. R(T) has basis 1, L over R(G), and Lⁿ = Symⁿ⁻¹V·L − Symⁿ⁻²V, so the cokernel is R(G)/(Symⁿ⁻¹V) (our own calculation of the case Freed proves). The work is the general theorem and the agreement of the products.
+
+**Paper or page:** [The Verlinde algebra is twisted equivariant K-theory](https://arxiv.org/abs/math/0101038). It says: “In joint work with M. Hopkins and C. Teleman we find a new description of the Verlinde algebra associated to a compact Lie group. In this expository account we describe twisted K-theory, prove the theorem for the group SU(2), and motivate the general theorem using ideas in topological field theory.”
+
+**Sources:**
+
+- [D. S. Freed, The Verlinde algebra is twisted equivariant K-theory, Turkish Journal of Mathematics 25 (2001), 159–167, arXiv:math/0101038](https://arxiv.org/abs/math/0101038)
+- [D. S. Freed, M. J. Hopkins and C. Teleman, Loop groups and twisted K-theory I, Journal of Topology 4 (2011), 737–798](https://doi.org/10.1112/jtopol/jtr019)
 
 ### Character averaging gives nondegenerate pairings
 
@@ -74490,6 +76181,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Brauer, R., Nesbitt, C. (1941). On the modular characters of groups. Annals of Mathematics 42.](https://doi.org/10.2307/1968918)
 
+### The Brauer lift of a representation over a field with q elements is fixed by the q-th Adams operation
+
+**Remember:** Lift each eigenvalue of a matrix over a finite field to a complex root of unity and add the lifts.
+
+*True by definition. Confidence: medium.* MSC 20C20 (Modular representations and characters), 19L20, 19D06. arXiv math.RT, math.KT. Level 3: graduate.
+
+**Definition.** Let q be a power of a prime, and let K be an algebraic closure of 𝔽<sub>q</sub>. Fix a one-to-one homomorphism θ from the nonzero elements of K to the complex roots of unity. Let ρ be a representation of a finite group G by n × n matrices over 𝔽<sub>q</sub>. Its Brauer lift is the function χ on G with χ(g) = θ(λ₁) + … + θ(λₙ), where λ₁, …, λₙ are the eigenvalues of ρ(g) in K. The Adams operation ψ<sup>k</sup> sends a function f on G to the function g ↦ f(g<sup>k</sup>).
+
+**Problem.** The Brauer lift χ is a virtual character of G, that is, an integer combination of characters of complex representations (Green). It satisfies ψ<sup>q</sup> χ = χ: χ(g<sup>q</sup>) = χ(g) for every g. Example: GL₂(𝔽₂) is the symmetric group S₃. For its own 2 × 2 matrices, χ is 2 on the identity and on the elements of order 2, and −1 on the elements of order 3. So χ = 1 + σ − ε, where σ is the irreducible character of degree 2 and ε is the sign.
+
+**How the definition helps.** The rule ψ<sup>q</sup> χ = χ is immediate from the definition. The characteristic polynomial of ρ(g) has coefficients in 𝔽<sub>q</sub>, so λ ↦ λ<sup>q</sup> permutes its roots with their multiplicities. So the eigenvalues of ρ(g<sup>q</sup>) are those of ρ(g) in another order (our own argument). The work is Green's theorem that χ is a virtual character. Quillen used both facts. The Brauer lift gives a map from the classifying space of GLₙ(𝔽<sub>q</sub>) to the homotopy fixed points of ψ<sup>q</sup> on the space BU of complex K-theory, and from this map he computed the K-groups of 𝔽<sub>q</sub>.
+
+**Wikipedia:** [Modular representation theory](https://en.wikipedia.org/wiki/Modular_representation_theory), [Adams operation](https://en.wikipedia.org/wiki/Adams_operation). It says: “Once a choice of such a bijection is fixed, the Brauer character of a representation assigns to each group element of order coprime to p the sum of complex roots of unity corresponding to the eigenvalues (including multiplicities) of that element in the given representation.”
+
+**Sources:**
+
+- [J. A. Green, The characters of the finite general linear groups, Trans. Amer. Math. Soc. 80 (1955), 402–447](https://doi.org/10.1090/S0002-9947-1955-0072878-2)
+- [D. Quillen, On the cohomology and K-theory of the general linear groups over a finite field, Ann. of Math. 96 (1972), 552–586](https://doi.org/10.2307/1970825)
+
 ### Projective representations become ordinary ones on a central extension
 
 **Remember:** Enlarge the group by scalars and the scalar ambiguity disappears.
@@ -77386,6 +79096,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Yanbo Li, Kai Meng Tan, Cores and weights of multipartitions and blocks of Ariki-Koike algebras, arXiv:2408.10626 (2025)](https://arxiv.org/abs/2408.10626v3)
 
+### Soergel bimodules turn the quadratic relation of the Hecke algebra into a splitting of bimodules
+
+**Remember:** B is R ⊗ R over the invariants of the reflection, shifted by 1, and the tensor product over R plays the product of the Hecke algebra.
+
+*True by definition. Confidence: medium.* MSC 20C08 (Hecke algebras and their representations), 20F55, 18N25. arXiv math.RT. Level 4: research.
+
+**Definition.** Take S₂ = {1, s}. Let R = ℝ\[x\] with x in degree 2, let s send x to −x, and let R₀ = ℝ\[x²\] be the invariants. Let B be the graded R-bimodule R ⊗ R, tensored over R₀, with the grading moved down by 1. Soergel bimodules are the direct summands of direct sums of shifts of R, B, B ⊗ B, … (tensor over R). For a Coxeter group W, R is the polynomial ring of a representation and there is one such B for each simple reflection. The Hecke algebra of S₂ has basis 1, H over ℤ\[v, v⁻¹\], with H·H = (v⁻¹ − v)H + 1.
+
+**Problem.** In the Hecke algebra of S₂, b = H + v satisfies b·b = (v + v⁻¹)b, and for bimodules B ⊗ B ≅ B(1) ⊕ B(−1), where (1) moves the grading down by 1. Soergel's theorem: let W act faithfully on a finite-dimensional space over an infinite field of characteristic not 2, with exactly the reflections fixing a hyperplane. Then the indecomposable Soergel bimodules, up to shift, match the elements of W, and their classes form a ring isomorphic to the Hecke algebra.
+
+**How the definition helps.** Over R₀ the ring R is free with basis 1 and x, in degrees 0 and 2. So B ⊗ B splits into two copies of R ⊗ R, and a count of degrees gives B(1) ⊕ B(−1) (our own computation). In the Hecke algebra, b·b = H·H + 2vH + v² = (v + v⁻¹)b. The indecomposables R and B match the basis 1, b. The work is Soergel's classification for a general W.
+
+**Paper or page:** [Diagrammatics for Soergel categories](https://arxiv.org/abs/0902.4700). It says: “The monoidal category of Soergel bimodules can be thought of as a categorification of the Hecke algebra of a finite Weyl group.”
+
+**Sources:**
+
+- [W. Soergel, Kazhdan–Lusztig-Polynome und unzerlegbare Bimoduln über Polynomringen, Journal of the Institute of Mathematics of Jussieu 6 (2007) 501–525](https://doi.org/10.1017/S1474748007000023)
+- [B. Elias and G. Williamson, The Hodge theory of Soergel bimodules, Annals of Mathematics 180 (2014) 1089–1136](https://doi.org/10.4007/annals.2014.180.3.6)
+
 ### Equal traces of powers detect representations agreeing on a finite-index subgroup
 
 **Remember:** Take powers before taking traces.
@@ -78136,6 +79865,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Armand Borel and Harish-Chandra, Arithmetic subgroups of algebraic groups (1962)](https://doi.org/10.2307/1970210)
+
+### The Tamagawa number of SLₙ is 1, and this is the volume formula ζ(2)ζ(3)⋯ζ(n) for SLₙ(ℝ)/SLₙ(ℤ)
+
+**Remember:** Measure the adelic points with one rational invariant form at all places at once, and take the volume of the quotient by the rational points.
+
+*True by definition.* MSC 20G35 (Linear algebraic groups over adèles and other rings and schemes), 11R56, 22E40. arXiv math.NT, math.RT. Level 4: research.
+
+**Definition.** Let G be a semisimple group of matrices defined over ℚ, such as SLₙ. The adele ring 𝔸 consists of the lists (x, x₂, x₃, x₅, …) with x real, x<sub>p</sub> in the p-adic numbers ℚₚ, and x<sub>p</sub> in ℤₚ for all but finitely many primes p. A nonzero invariant differential form ω of top degree on G with rational coefficients gives a measure on G(ℝ) and on each G(ℚₚ), using Lebesgue measure on ℝ and giving ℤₚ volume 1. Their product is the Tamagawa measure on G(𝔸). By the product formula it does not change when ω is multiplied by a nonzero rational number. The Tamagawa number τ(G) is the volume of G(𝔸)/G(ℚ).
+
+**Problem.** For every n ≥ 2, τ(SLₙ) = 1 (Weil). This is the same statement as the volume formula of Minkowski and Siegel: SLₙ(ℝ)/SLₙ(ℤ) has volume ζ(2)ζ(3)⋯ζ(n). Here the measure of a set E in SLₙ(ℝ) is n times the Lebesgue measure of the cone of all tg with g in E and 0 ≤ t ≤ 1, in the space of all n × n matrices. For n = 2 the volume is ζ(2) = π²/6.
+
+**How the definition helps.** By strong approximation, every element of SLₙ(𝔸) is a matrix in SLₙ(ℚ) times an element of SLₙ(ℝ) × ∏ SLₙ(ℤₚ). So τ(SLₙ) is the volume of SLₙ(ℝ)/SLₙ(ℤ) times the product of the volumes of the SLₙ(ℤₚ). The form ω with integer coefficients gives the cone measure on SLₙ(ℝ). It gives SLₙ(ℤₚ) the volume (number of elements of SLₙ(𝔽ₚ))/p<sup>n²−1</sup> = (1 − p⁻²)(1 − p⁻³)⋯(1 − p⁻ⁿ). By the Euler product, the product over p is 1/(ζ(2)ζ(3)⋯ζ(n)) (our own calculation). The work is the volume computation itself.
+
+**Wikipedia:** [Tamagawa number](https://en.wikipedia.org/wiki/Tamagawa_number). It says: “Weil's conjecture on Tamagawa numbers states that the Tamagawa number τ(G) of a simply connected (i.e. not having a proper algebraic covering) simple algebraic group defined over a number field is 1.”
+
+**Sources:**
+
+- [A. Weil, Adeles and Algebraic Groups, Progress in Mathematics 23, Birkhäuser, 1982](https://doi.org/10.1007/978-1-4684-9156-2)
+- [C. L. Siegel, A mean value theorem in geometry of numbers, Ann. of Math. 46 (1945), 340–347](https://doi.org/10.2307/1969027)
 
 ### The congruence kernel turns the congruence subgroup problem into a finiteness statement
 
@@ -79193,6 +80941,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### The squared Vandermonde density turns integrals over U(n) into integrals over diagonal matrices
+
+**Remember:** The Weyl discriminant is the Jacobian of (g, t) ↦ gtg⁻¹; for U(n) it is the squared Vandermonde product ∏\|tⱼ − tₖ\|².
+
+*True by definition. Confidence: medium.* MSC 22E30 (Analysis on real and complex Lie groups), 28C10, 60B20. arXiv math.RT, math.PR. Level 3: graduate.
+
+**Definition.** Let G be a compact connected Lie group and T a maximal torus, each with its invariant measure of total mass 1. For the unitary group U(n), T is the group of diagonal matrices t with entries t₁, …, tₙ on the unit circle. Every element of G is conjugate to an element of T. The Weyl discriminant D(t) is the determinant of 1 − Ad(t) on the tangent space of G at 1 modulo that of T, where Ad(t) is conjugation by t. It is the Jacobian of the map (gT, t) ↦ gtg⁻¹ from (G/T) × T to G. For U(n), D(t) is the product of \|tⱼ − tₖ\|² over j &lt; k.
+
+**Problem.** The Weyl integration formula: if f is continuous on G and constant on conjugacy classes, the integral of f over G is 1/\|W\| times the integral of f(t)D(t) over T, where W is the Weyl group, of order n! for U(n). So the eigenvalues of a random unitary matrix have density (1/n!) ∏\|tⱼ − tₖ\|² on T. For SU(2), with eigenvalues e<sup>iθ</sup> and e<sup>−iθ</sup>, θ in \[0, π\] has density (2/π) sin²θ.
+
+**How the definition helps.** Since D is a Jacobian, the formula is the change of variables for the map (gT, t) ↦ gtg⁻¹. A matrix with distinct eigenvalues has \|W\| preimages, one for each order of the eigenvalues, and the other matrices have measure 0. The work is to compute the Jacobian. For U(n), Ad(t) multiplies the matrix entry in place (j, k) by tⱼ/tₖ, so D(t) is the product of 1 − tⱼ/tₖ over j ≠ k, and the factors for (j, k) and (k, j) multiply to \|tⱼ − tₖ\|² (our own calculation).
+
+**Wikipedia:** [Weyl integration formula](https://en.wikipedia.org/wiki/Weyl_integration_formula). It says: “In mathematics, the Weyl integration formula, introduced by Hermann Weyl, is an integration formula for a compact connected Lie group G in terms of a maximal torus T.”
+
+**Sources:**
+
+- [H. Weyl, Theorie der Darstellung kontinuierlicher halb-einfacher Gruppen durch lineare Transformationen. I, II, III, Math. Z. 23 (1925), 271–309, and 24 (1926), 328–376 and 377–395](https://doi.org/10.1007/BF01506234)
+- [B. C. Hall, Lie Groups, Lie Algebras, and Representations, 2nd edition, Graduate Texts in Mathematics 222, Springer, 2015](https://doi.org/10.1007/978-3-319-13467-3)
+
 ### The orbital integral of the integer-matrix function counts lattices
 
 **Remember:** Count the bases in which the matrix and its inverse have integer entries.
@@ -79226,6 +80993,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [M. R. Bridson and A. Haefliger, Metric Spaces of Non-Positive Curvature, Grundlehren der mathematischen Wissenschaften 319, Springer, 1999](https://doi.org/10.1007/978-3-662-12494-9)
+
+### The Weyl character formula gives the dimension of every irreducible representation as a product
+
+**Remember:** The character is the alternating sum of e<sup>w(λ+ρ)</sup> over the Weyl group, divided by the same sum for λ = 0.
+
+*Makes the theorem clean to state or prove.* MSC 22E46 (Semisimple Lie groups and their representations), 17B10. arXiv math.RT. Level 3: graduate.
+
+**Definition.** The character of a representation V of the unitary group U(n) sends g to the trace of g on V; its values at the diagonal matrices t, with entries t₁, …, tₙ, determine it. The irreducible representations V(λ) are indexed by their highest weights, integers λ₁ ≥ ⋯ ≥ λₙ. The Weyl character formula says that the character of V(λ) at t is a quotient of two n × n determinants, with (j, k) entry tⱼ<sup>λₖ+n−k</sup> above and tⱼ<sup>n−k</sup> below. For a compact connected Lie group it is the sum of sgn(w) e<sup>w(λ+ρ)</sup> over the Weyl group divided by the sum of sgn(w) e<sup>wρ</sup>, with ρ half the sum of the positive roots.
+
+**Problem.** The Weyl dimension formula: the dimension of V(λ) is the product of (λⱼ − λₖ + k − j)/(k − j) over the pairs j &lt; k, and in general the product of ⟨λ + ρ, α⟩/⟨ρ, α⟩ over the positive roots α. For SU(2) the representation of highest weight m has character sin((m + 1)θ)/sin θ and dimension m + 1. For U(3) and λ = (2, 1, 0) the formula gives 2 · 2 · 2 = 8.
+
+**How the definition helps.** The dimension is the character at the identity, but there both determinants are zero. The character is a polynomial in t, so put tⱼ = x<sup>n−j</sup> for a real number x. Then both determinants are Vandermonde determinants, in the numbers x<sup>λₖ+n−k</sup> and x<sup>n−k</sup>, and each is a product of differences. For a pair j &lt; k the quotient of the two factors tends to (λⱼ − λₖ + k − j)/(k − j) as x → 1 (our own calculation). The work is the character formula itself, which Weyl proved with his integration formula.
+
+**Wikipedia:** [Weyl character formula](https://en.wikipedia.org/wiki/Weyl_character_formula). It says: “The specialization is not completely trivial, because both the numerator and denominator of the Weyl character formula vanish to high order at the identity element, so it is necessary to take a limit of the trace of an element tending to the identity, using a version of L'Hôpital's rule.”
+
+**Sources:**
+
+- [H. Weyl, Theorie der Darstellung kontinuierlicher halb-einfacher Gruppen durch lineare Transformationen. I, II, III, Math. Z. 23 (1925), 271–309, and 24 (1926), 328–376 and 377–395](https://doi.org/10.1007/BF01506234)
+- [B. C. Hall, Lie Groups, Lie Algebras, and Representations, 2nd edition, Graduate Texts in Mathematics 222, Springer, 2015](https://doi.org/10.1007/978-3-319-13467-3)
 
 ### A commutative Hecke algebra gives an irreducible spherical representation one line of fixed vectors
 
@@ -79778,6 +81564,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Paper or page:** [The local Langlands conjecture](https://arxiv.org/abs/2510.00632v1). It says: “admits a unique irreducible quotient J(P,σ,ν).”
 
 **Sources:** none listed.
+
+### The Iwahori subgroup has two orbits on the p-adic projective line, so it sees the Steinberg representation
+
+**Remember:** Iwahori: the matrices in GLₙ(ℤₚ) that are upper triangular modulo p; parahoric: block upper triangular modulo p.
+
+*True by definition. Confidence: medium.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 20G25, 20C08. arXiv math.RT, math.NT. Level 4: research.
+
+**Definition.** In GLₙ(ℚₚ), the standard Iwahori subgroup I is the set of matrices in GLₙ(ℤₚ) that are upper triangular modulo p. A parahoric subgroup of GLₙ(ℚₚ) is a conjugate of the inverse image in GLₙ(ℤₚ) of a group of block upper triangular matrices in GLₙ(𝔽ₚ). Write K for GLₙ(ℤₚ), the largest one. For a general reductive group the parahoric subgroups come from the facets of its Bruhat–Tits building.
+
+**Problem.** Let GL₂(ℚₚ) act on the locally constant complex functions on the projective line ℙ¹(ℚₚ). The Steinberg representation is this space modulo the constant functions. It has no nonzero vector fixed by K, and its vectors fixed by I form a line.
+
+**How the definition helps.** The definition makes this an orbit count (our own account). K acts transitively on ℙ¹(ℚₚ), so the K-fixed functions are constant. I is the stabiliser in K of the point (1 : 0) modulo p and has two orbits: the points that reduce to (1 : 0) and the rest. So the I-fixed functions form a plane. Taking vectors fixed by a compact open subgroup is exact, so the quotient has an I-fixed line and no K-fixed vector. The general theorems carry the work. Iwahori and Matsumoto showed that a Chevalley group over a p-adic field is the disjoint union of the double cosets IwI, with w in its affine Weyl group. Borel showed that an irreducible admissible representation has a nonzero I-fixed vector exactly when it is a subquotient of a principal series induced from an unramified character.
+
+**Wikipedia:** [Iwahori subgroup](https://en.wikipedia.org/wiki/Iwahori_subgroup). It says: “Roughly speaking, an Iwahori subgroup of an algebraic group G(K), for a local field K with integers O and residue field k, is the inverse image in G(O) of a Borel subgroup of G(k).”
+
+**Sources:**
+
+- [N. Iwahori and H. Matsumoto, On some Bruhat decomposition and the structure of the Hecke rings of p-adic Chevalley groups, Publ. Math. IHÉS 25 (1965), 5–48](https://doi.org/10.1007/BF02684396)
+- [A. Borel, Admissible representations of a semi-simple group over a local field with vectors fixed under an Iwahori subgroup, Invent. Math. 35 (1976), 233–259](https://doi.org/10.1007/BF01390139)
 
 ### A Tannakian dual group is functorial in automorphisms of G
 
@@ -90822,6 +92627,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### Hodge symmetry makes the number of holomorphic 1-forms half the first Betti number
+
+**Remember:** The number h<sup>p,q</sup> is the dimension of the degree q cohomology of the holomorphic p-forms; on a Kähler manifold, complex conjugation exchanges p and q.
+
+*True by definition. Confidence: medium.* MSC 32Q15 (Kähler manifolds), 14C30, 58A14. arXiv math.AG, math.CV. Level 3: graduate.
+
+**Definition.** The Hodge number h<sup>p,q</sup> of a compact complex manifold X is the dimension of H<sup>q</sup>(X, Ωᵖ), the qth cohomology of the sheaf of holomorphic p-forms; h<sup>p,0</sup> counts the independent holomorphic p-forms. Let X be Kähler: it has a Hermitian metric whose 2-form is closed, as every smooth projective variety has. Then Hᵏ(X, ℂ) is the direct sum of subspaces H<sup>p,q</sup>, p + q = k, of dimension h<sup>p,q</sup>, and complex conjugation sends H<sup>p,q</sup> onto H<sup>q,p</sup>. So h<sup>p,q</sup> = h<sup>q,p</sup> (Hodge symmetry).
+
+**Problem.** On a compact Kähler manifold, the number of independent holomorphic 1-forms is half the first Betti number, so it depends only on the topology. The Iwasawa manifold has first Betti number 4 and three independent holomorphic 1-forms, so it has no Kähler metric, although its odd Betti numbers are even.
+
+**How the definition helps.** For k = 1, H¹(X, ℂ) = H<sup>1,0</sup> ⊕ H<sup>0,1</sup>, where H<sup>1,0</sup> is the space of holomorphic 1-forms, and symmetry makes the first Betti number 2h<sup>1,0</sup>. The Iwasawa manifold is the group of upper triangular complex 3 × 3 matrices with 1 on the diagonal, divided by the left action of those with entries in ℤ\[i\]. With z₁, z₂ the entries next to the diagonal and z₃ the corner, dz₁, dz₂ and dz₃ − z₁dz₂ are independent holomorphic 1-forms, and the last is not closed (our own); on a compact Kähler manifold every holomorphic form is closed. The work is the Hodge decomposition, by harmonic forms (our own).
+
+**Wikipedia:** [Hodge theory](https://en.wikipedia.org/wiki/Hodge_theory), [Iwasawa manifold](https://en.wikipedia.org/wiki/Iwasawa_manifold). It says: “Among the properties of Hodge numbers are Hodge symmetry h<sup>p,q</sup> = h<sup>q,p</sup> (because H<sup>p,q</sup>(X) is the complex conjugate of H<sup>q,p</sup>(X)) and h<sup>p,q</sup> = h<sup>n−p,n−q</sup> (by Serre duality).”
+
+**Sources:**
+
+- [C. Voisin, Hodge Theory and Complex Algebraic Geometry I, Cambridge University Press, 2002](https://doi.org/10.1017/CBO9780511615344)
+
 ### Kähler closedness excludes Hopf obstruction
 
 **Remember:** A closed Kähler form gives one harmonic theory for both complex derivatives.
@@ -94079,6 +95902,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Joseph Bernstein, The analytic continuation of generalized functions with respect to a parameter, 1972](https://doi.org/10.1007/bf01077645)
 
+### Regular singularities exclude the connection with solution eᶻ, and then the monodromy determines an algebraic connection
+
+**Remember:** At a regular singular point the bundle extends so that the connection has at most a simple pole, d + A(t) dt/t; the canonical extension has the eigenvalues of A(0) with real part in \[0, 1).
+
+*Rules out counterexamples.* MSC 32S40 (Monodromy; relations with differential equations and D-modules (complex-analytic aspects)), 34M35, 14F10. arXiv math.AG, math.CA. Level 4: research.
+
+**Definition.** Let Y be a compact Riemann surface, S a finite subset and X = Y − S. A connection ∇ on an algebraic vector bundle on X differentiates sections, with ∇(fs) = df·s + f∇s; its horizontal sections solve ∇s = 0. It has a regular singularity at a point of S, with coordinate t, if the bundle extends over the point with a basis in which ∇ = d + A(t) dt/t, with A holomorphic at t = 0. Deligne's canonical extension is the one such extension in which every eigenvalue of A(0) has real part in \[0, 1).
+
+**Problem.** Deligne's theorem (1970), for curves: taking horizontal sections is an equivalence from the algebraic vector bundles with connection on X, regular singular at every point of S, to the local systems of finite-dimensional complex vector spaces on X. The condition is needed: on the affine line, d and d − dz have isomorphic local systems but are not isomorphic.
+
+**How the definition helps.** The condition makes analytic maps algebraic. Near S, horizontal sections of a regular singular connection grow at most like a power of 1/\|t\|, so a horizontal map between two such bundles is meromorphic at S and hence algebraic (our own). The horizontal sections of d − dz are the multiples of eᶻ, which grows faster than every power at ∞. For existence, the canonical extension extends the bundle of a local system over Y, with exp(−2πiA) equal to the monodromy near each point of S (our own). Serre's GAGA theorem makes it algebraic (our own). The work is in the growth estimate and in GAGA.
+
+**Wikipedia:** [Riemann–Hilbert correspondence](https://en.wikipedia.org/wiki/Riemann%E2%80%93Hilbert_correspondence). It says: “there is a functor Sol called the local solutions functor, that is an equivalence from the category of flat connections on algebraic vector bundles on X with regular singularities to the category of local systems of finite-dimensional complex vector spaces on X.”
+
+**Sources:**
+
+- [P. Deligne, Équations différentielles à points singuliers réguliers, Lecture Notes in Mathematics 163, Springer, 1970](https://doi.org/10.1007/BFb0061194)
+
 ### Crossings contribute no zeta factor
 
 **Remember:** Crossings give torus fibers, and tori have zero Lefschetz numbers.
@@ -95851,6 +97692,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Don Zagier, The Dilogarithm Function (2007)](https://doi.org/10.1007/978-3-540-30308-4_1)
+
+### The product formula for the quantum dilogarithm gives the pentagon identity in three lines
+
+**Remember:** The quantum dilogarithm is the product of 1 − qⁿx over n ≥ 0, so replacing x by qx removes the factor 1 − x.
+
+*True by definition.* MSC 33B30 (Higher logarithm functions), 05A30, 17B37. arXiv math.QA, math-ph. Level 3: graduate.
+
+**Definition.** Let q be a complex number with \|q\| &lt; 1, or a formal variable. The quantum dilogarithm is the infinite product ϕ(x) = (1 − x)(1 − qx)(1 − q²x)⋯. Removing the first factor gives ϕ(x) = (1 − x)ϕ(qx). The name comes from the limit q → 1: log ϕ(x) = −∑ xᵏ/(k(1 − qᵏ)), which is close to −Li₂(x)/(1 − q), where Li₂(x) = ∑ xᵏ/k² is the dilogarithm.
+
+**Problem.** Let u and v be variables that do not commute and satisfy uv = qvu, and work with power series in u and v. Then ϕ(v)ϕ(u) = ϕ(u)ϕ(−vu)ϕ(v) (Faddeev and Kashaev). This is the pentagon identity: two factors on one side and three on the other.
+
+**How the definition helps.** The relation uv = qvu gives u f(v) = f(qv) u for every power series f. With ϕ(v) = (1 − v)ϕ(qv) this gives ϕ(v) u ϕ(v)⁻¹ = (1 − v)u = u − vu. So conjugation by ϕ(v) sends ϕ(u) to ϕ(u − vu). The terms a = u and b = −vu satisfy ab = qba, and for such a pair ϕ(a)ϕ(b) = ϕ(a + b), which is Schützenberger's identity. So ϕ(v)ϕ(u)ϕ(v)⁻¹ = ϕ(u)ϕ(−vu), and this is the claim (our own account of the standard proof). The work is Schützenberger's identity, a form of the q-binomial theorem for variables that do not commute. As q → 1 the pentagon identity becomes the five-term relation of the dilogarithm, and that limit needs more analysis (our own remark).
+
+**Wikipedia:** [Quantum dilogarithm](https://en.wikipedia.org/wiki/Quantum_dilogarithm). It says: “Let u,v be "q-commuting variables", that is elements of a suitable noncommutative algebra satisfying Weyl's relation uv=qvu. Then, the quantum dilogarithm satisfies Schützenberger's identity ϕ(u)ϕ(v)=ϕ(u+v), Faddeev-Volkov's identity ϕ(v)ϕ(u)=ϕ(u+v−vu), and Faddeev-Kashaev's identity ϕ(v)ϕ(u)=ϕ(u)ϕ(−vu)ϕ(v).”
+
+**Sources:**
+
+- [L. D. Faddeev and R. M. Kashaev, Quantum dilogarithm, Modern Phys. Lett. A 9 (1994), 427–434](https://doi.org/10.1142/S0217732394000447)
 
 ### Reflection gives Pfaff’s transformation
 
@@ -98138,6 +99997,45 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [V. Mikhailets, V. Molyboga, One-dimensional Schrödinger operators with singular periodic potentials, Methods Funct. Anal. Topology 14 (2008), no. 2, 184–200, arXiv:0805.1000](https://arxiv.org/abs/0805.1000)
+
+### The Stokes filtration sorts solutions by growth in each direction and classifies irregular singular points
+
+**Remember:** In each direction, order the solutions by their exponential growth along that ray; the Stokes phenomenon is that this order changes with the direction.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34M40 (Stokes phenomena and connection problems (linear and nonlinear) for ordinary differential equations in the complex domain), 34M35, 33C10. arXiv math.CA, math.AG. Level 4: research.
+
+**Definition.** Take a linear differential equation with a pole, here at z = ∞. Its formal solutions carry factors e<sup>φ</sup>, where each exponent φ is a polynomial in a root of z. For the Airy equation y″ = zy the exponents are ±(2/3)z<sup>3/2</sup>. For a direction θ and an exponent φ, let L(θ, φ) be the space of solutions y on a small sector around θ such that e<sup>−φ</sup>·y grows at most like a power of \|z\|. For fixed θ these spaces form the Stokes filtration. A Stokes filtered local system is a local system on the circle of directions with such a filtration at each θ that comes, near θ, from a splitting into pieces labelled by the exponents.
+
+**Problem.** Theorem of Deligne and Malgrange. A meromorphic connection near a point is a finite-dimensional vector space over the convergent Laurent series with a derivation that obeys the Leibniz rule. Sending it to the Stokes filtered local system of its solutions is an equivalence of categories.
+
+**How the definition helps.** A local system alone records only the monodromy, and the Airy equation has trivial monodromy at ∞, because its solutions are entire. So the theorem needs the filtration. With ω = e<sup>2πi/3</sup>, the decaying solutions on the three sectors of angle 2π/3 are the lines of Ai(z), Ai(ωz) and Ai(ω²z). Any two are independent, and Ai(z) + ωAi(ωz) + ω²Ai(ω²z) = 0 (our own check against the standard formulas). The work is the theorem of Hukuhara and Turrittin that on each small sector every formal solution is the asymptotic expansion of a true solution (our own summary).
+
+**Wikipedia:** [Stokes phenomenon](https://en.wikipedia.org/wiki/Stokes_phenomenon). It says: “In complex analysis the Stokes phenomenon, discovered by Sir George Gabriel Stokes, is where the asymptotic behavior of functions can differ in different regions of the complex plane.”
+
+**Paper or page:** [Introduction to Stokes structures](https://arxiv.org/abs/0912.2762). It says: “The purpose of these lectures is to introduce the notion of a Stokes-perverse sheaf as a receptacle for the Riemann-Hilbert correspondence for holonomic D-modules. They develop the original idea of P. Deligne in dimension one, and make it enter the frame of perverse sheaves.”
+
+**Sources:**
+
+- [C. Sabbah, Introduction to Stokes Structures, Lecture Notes in Mathematics 2060, Springer, 2013](https://doi.org/10.1007/978-3-642-31695-1)
+
+### The two lateral Borel sums of Euler's series differ by exactly 2πi·exp(1/x)
+
+**Remember:** A series is resurgent when its Borel transform continues past isolated singular points; each such point ω adds a term with exp(−ω/x).
+
+*True by definition. Confidence: medium.* MSC 34M40 (Stokes phenomena and connection problems (linear and nonlinear) for ordinary differential equations in the complex domain), 34M30, 40G10. arXiv math.CA, math-ph. Level 4: research.
+
+**Definition.** The Borel transform of a formal series ∑ aₙxⁿ⁺¹ is B(t) = ∑ aₙtⁿ/n!. The series is resurgent if B converges near 0 and continues analytically along every path that avoids a closed discrete set of singular points. Its Borel sum in the direction θ integrates exp(−t/x)B(t) along the ray of angle θ; it jumps when the ray crosses a singular point ω. The alien derivative at ω measures the singularity of B there; at a simple pole that is first on its ray it is 2πi times the residue (Écalle's normalisation). A trans-series is a formal sum of power series in x times terms exp(−ω/x).
+
+**Problem.** Euler's series ∑ (−1)ⁿ n! xⁿ⁺¹ is resurgent: its Borel transform is 1/(1 + t), with one simple pole, at t = −1. Let x &lt; 0. The Borel sums along the rays just above and just below the negative real axis both solve x²y′ + y = x. The first minus the second is exactly 2πi·exp(1/x), which tends to 0 faster than every power of x as x → 0.
+
+**How the definition helps.** The pole lies between the two rays, so the difference is a counterclockwise integral around it, and the residue theorem gives 2πi·exp(1/x) (our own calculation). This is the alien derivative 2πi at ω = −1 times exp(−ω/x). The general solution is the trans-series ∑ (−1)ⁿ n! xⁿ⁺¹ + C·exp(1/x), and crossing the pole only changes C: this is the Stokes phenomenon (our own). The work is Écalle's theory: if the singular set is closed under addition, products of resurgent series are resurgent, and alien derivatives obey the product rule.
+
+**Paper or page:** [Introduction to 1-summability and resurgence](https://arxiv.org/abs/1405.0356). It says: “A power series is said to be resurgent when its Borel transform is convergent and has good analytic continuation properties: there may be singularities but they must be isolated. The analysis of these singularities, through the so-called alien calculus, allows one to compare the various Borel-Laplace sums attached to the same resurgent 1-summable series.”
+
+**Sources:**
+
+- [D. Sauzin, Introduction to 1-summability and resurgence, arXiv:1405.0356 (2014)](https://arxiv.org/abs/1405.0356)
+- [C. Mitschi and D. Sauzin, Divergent Series, Summability and Resurgence I: Monodromy and Resurgence, Lecture Notes in Mathematics 2153, Springer, 2016](https://doi.org/10.1007/978-3-319-28736-2)
 
 ### Time gaps weight delta integrals
 
@@ -108268,6 +110166,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### The Borel sum of Euler's divergent series solves x²y′ + y = x, with error at most N!·xᴺ⁺¹
+
+**Remember:** Divide the nth coefficient by n!, sum the new series, then put each n! back with a Laplace integral.
+
+*True by definition.* MSC 40G10 (Abel, Borel and power series methods), 34M30, 44A10. arXiv math.CA. Level 3: graduate.
+
+**Definition.** Let ∑ aₙxⁿ⁺¹ (n ≥ 0) be a formal power series. Its Borel transform is B(t) = ∑ aₙtⁿ/n!. Suppose that B converges near 0, continues analytically along the positive real axis, and grows at most exponentially there. The Borel sum is then the Laplace integral f(x) = ∫₀<sup>∞</sup> exp(−t/x)B(t) dt for small x &gt; 0. The integral puts each n! back, because ∫₀<sup>∞</sup> exp(−t/x)tⁿ dt = n!·xⁿ⁺¹.
+
+**Problem.** Euler's series ∑ (−1)ⁿ n! xⁿ⁺¹ diverges for every x ≠ 0, and term by term it satisfies x²y′ + y = x. Its Borel sum f(x) = ∫₀<sup>∞</sup> exp(−t/x)/(1 + t) dt solves this equation for x &gt; 0. For every N ≥ 0 and every x &gt; 0, f(x) differs from the sum of the first N terms by at most N!·xᴺ⁺¹.
+
+**How the definition helps.** The Laplace integral turns multiplication of B by t into x²·d/dx. So the equation becomes (1 + t)B = 1, and B(t) = 1/(1 + t) (our own). For the error, write 1/(1 + t) as ∑<sub>n&lt;N</sub> (−t)ⁿ plus (−t)ᴺ/(1 + t). The first part gives the first N terms. The last part is at most tᴺ in absolute value, so its integral is at most N!·xᴺ⁺¹ (our own). This is the simplest case of Watson's lemma. Watson's theorem gives uniqueness: bounds of this kind on a sector of opening more than π determine the function.
+
+**Wikipedia:** [Borel summation](https://en.wikipedia.org/wiki/Borel_summation). It says: “This function has an asymptotic expansion as z tends to 0 that is given by the original divergent series. This is a typical example of the fact that Borel summation will sometimes "correctly" sum divergent asymptotic expansions.”
+
+**Sources:**
+
+- [É. Borel, Mémoire sur les séries divergentes, Annales scientifiques de l'École normale supérieure 16 (1899), 9–131](https://doi.org/10.24033/asens.463)
+- [G. N. Watson, A theory of asymptotic series, Philosophical Transactions of the Royal Society of London, Series A 211 (1912), 279–313](https://doi.org/10.1098/rsta.1912.0007)
+
 ### Banach limits average periodic sequences
 
 **Remember:** Shifts are invisible, so every phase of the period counts equally.
@@ -109059,6 +110976,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Stanislav Morozov, Nikolai Zamarashkin, Eugene Tyrtyshnikov, On the algorithm of best approximation by low rank matrices in the Chebyshev norm (2022)](https://arxiv.org/abs/2201.12301v1)
+
+### On a Lefschetz thimble the phase is constant, so for x &gt; 0 the Airy integral is one decaying integral
+
+**Remember:** A thimble is the set of points that flow down to a critical point along the steepest descent of Re S; on it Im S is constant, so exp(−S) does not oscillate.
+
+*True by definition. Confidence: medium.* MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 33C10, 58K05. arXiv math.CA, hep-th. Level 3: graduate.
+
+**Definition.** Let S be a polynomial in one complex variable t, and let p be a critical point with S″(p) ≠ 0. The Lefschetz thimble J<sub>p</sub> is the curve of points whose path of steepest descent for Re S tends to p. Along such a path Im S stays constant, by the Cauchy–Riemann equations. So on J<sub>p</sub> the number S − S(p) is real and at least 0, and exp(−S) has constant phase.
+
+**Problem.** Write Ai(x) = (1/2πi)∫ exp(−S) dt with S(t) = xt − t³/3, along a path from infinity at angle −π/3 to infinity at angle π/3. For x &gt; 0 the path can be moved to the thimble through √x, the right branch of the hyperbola u² − v²/3 = x in t = u + iv. So Ai(x) = exp(−(2/3)x<sup>3/2</sup>)/(2√π x<sup>1/4</sup>) · (1 + O(x<sup>−3/2</sup>)) as x → +∞. For x &lt; 0 the path is the sum of the thimbles through ±i√\|x\|, and Ai(x) is close to cos((2/3)\|x\|<sup>3/2</sup> − π/4)/(√π \|x\|<sup>1/4</sup>).
+
+**How the definition helps.** On a thimble the integral is exp(−S(p)) times a real decaying integral, so Laplace's method gives its size. Here S(√x) = (2/3)x<sup>3/2</sup> and S″(√x) = −2√x, and the Gaussian integral gives 1/(2√π x<sup>1/4</sup>) (our own calculation). The work is topology: which sum of thimbles is the given path? If the critical points are simple with different values of Im S, the thimbles are an integer basis of the paths whose ends go where Re S → +∞ (our own statement of a standard result). When two values of Im S agree the coefficients can jump: this is the Stokes phenomenon.
+
+**Wikipedia:** [Method of steepest descent](https://en.wikipedia.org/wiki/Method_of_steepest_descent). It says: “One version of the method of steepest descent deforms the contour of integration C into a new path integration C′ so that the following conditions hold: C′ passes through one or more zeros of the derivative g′(z), the imaginary part of g(z) is constant on C′.”
+
+**Sources:**
+
+- [E. Witten, Analytic continuation of Chern–Simons theory, arXiv:1001.2933 (2010)](https://arxiv.org/abs/1001.2933)
 
 ### Peano kernels isolate quadrature error
 
@@ -112784,6 +114719,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [K. Castillo, J. Petronilho, Classical orthogonal polynomials revisited, arXiv:2110.00401 (2021)](https://arxiv.org/abs/2110.00401v1)
 
+### For p &lt; 1 the space Lᵖ\[0, 1\] has no continuous linear functional except zero
+
+**Remember:** For p &lt; 1 drop the pth root: the distance between f and g is the integral of \|f − g\|ᵖ.
+
+*Makes the theorem clean to state or prove.* MSC 46A16 (Not locally convex spaces (metrizable topological linear spaces, locally bounded spaces, quasi-Banach spaces, etc.)), 46E30. arXiv math.FA. Level 3: graduate.
+
+**Definition.** Let 0 &lt; p &lt; 1. The space Lᵖ\[0, 1\] is the set of measurable functions f on \[0, 1\] with ∫\|f\|ᵖ finite, where functions that agree almost everywhere count as equal. The expression (∫\|f\|ᵖ)<sup>1/p</sup> is not a norm: for the indicator functions f of \[0, ½\] and g of \[½, 1\] it is 1 for f + g but 2<sup>−1/p</sup> for each of f and g, and 2·2<sup>−1/p</sup> &lt; 1. Instead one uses the distance d(f, g) = ∫\|f − g\|ᵖ, without the root. It obeys the triangle inequality because (a + b)ᵖ ≤ aᵖ + bᵖ for a, b ≥ 0, and it makes Lᵖ\[0, 1\] a complete metric space in which addition and scalar multiplication are continuous.
+
+**Problem.** Let 0 &lt; p &lt; 1. The only continuous linear functional on Lᵖ\[0, 1\] is 0, and the only nonempty open convex subset is the whole space (Day). So the Hahn–Banach theorem gives nothing here.
+
+**How the definition helps.** The proof uses only the rule d(cf, 0) = \|c\|ᵖd(f, 0) with p &lt; 1. Suppose φ is continuous and linear with φ(f) = 1. Choose s with ∫₀ˢ\|f\|ᵖ equal to half of ∫\|f\|ᵖ, and write f = g + h, where g is f on \[0, s\] and 0 elsewhere. One of \|φ(g)\| and \|φ(h)\| is at least ½, say \|φ(g)\|. Then f₁ = 2g has \|φ(f₁)\| ≥ 1 and d(f₁, 0) = 2<sup>p−1</sup>d(f, 0). Repeating gives fₙ → 0 with \|φ(fₙ)\| ≥ 1, against continuity (our own account of the standard proof). For p ≥ 1 the factor 2<sup>p−1</sup> is at least 1. The cut needs a measure without atoms: on ℓᵖ with p &lt; 1 each coordinate is a continuous linear functional.
+
+**Wikipedia:** [Lp space](https://en.wikipedia.org/wiki/Lp_space). It says: “The only nonempty convex open set in Lᵖ(\[0, 1\]) is the entire space. Consequently, there are no nonzero continuous linear functionals on Lᵖ(\[0, 1\]); the continuous dual space is the zero space.”
+
+**Sources:**
+
+- [M. M. Day, The spaces Lᵖ with 0 &lt; p &lt; 1, Bulletin of the American Mathematical Society 46 (1940), 816–823](https://doi.org/10.1090/S0002-9904-1940-07308-2)
+
 ### The weak-\* topology makes the dual unit ball compact
 
 **Remember:** Pointwise tests put the dual ball inside a compact product.
@@ -115441,6 +117394,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Hiroshi Takai, On a duality for crossed products of C\*-algebras, Journal of Functional Analysis 19 (1975) 25–39](https://doi.org/10.1016/0022-1236(75)90004-X)
+
+### The Bost–Connes system has partition function ζ(β) and changes phase at β = 1
+
+**Remember:** A KMS state lets two factors change places if one of them is first moved by the imaginary time iβ; for Bost–Connes the time moves μₙ by the phase n<sup>it</sup>.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L55 (Noncommutative dynamical systems), 11M06, 82B10. arXiv math.OA, math.NT. Level 4: research.
+
+**Definition.** Let A be a C\*-algebra with a group σₜ of automorphisms, the time evolution. A KMS state at inverse temperature β is a state φ (a positive linear functional with φ(1) = 1) with φ(a·σ<sub>iβ</sub>(b)) = φ(ba) for all a, b in a dense subalgebra on which σₜ extends to complex t; for matrices it is the Gibbs state. The Bost–Connes algebra is the universal C\*-algebra with isometries μₙ (n ≥ 1) and unitaries e(r) (r in ℚ/ℤ) such that μₙμₘ = μₙₘ, μₙ\*μₘ = μₘμₙ\* for coprime n and m, e(r)e(s) = e(r + s), and μₙe(r)μₙ\* is the mean of the e(s) with ns = r. It acts on the Hilbert space with basis ε₁, ε₂, … by μₙε<sub>k</sub> = ε<sub>nk</sub> and e(r)ε<sub>k</sub> = exp(2πikr)ε<sub>k</sub>. Its time evolution is σₜ(μₙ) = n<sup>it</sup>μₙ, σₜ(e(r)) = e(r), given by the operator H with Hε<sub>k</sub> = (log k)ε<sub>k</sub>.
+
+**Problem.** Here Tr(exp(−βH)) = ∑ k<sup>−β</sup> = ζ(β), which is finite exactly for β &gt; 1. Bost and Connes proved that for 0 &lt; β ≤ 1 there is exactly one KMS state at inverse temperature β. For β &gt; 1 the KMS states form a simplex whose extreme points correspond to the elements of the Galois group of the field of all roots of unity over ℚ, and each extreme point is a Gibbs state with partition function ζ(β).
+
+**How the definition helps.** The KMS condition makes sense at β ≤ 1, where the trace of exp(−βH) is infinite and the Gibbs formula Tr(a·exp(−βH))/Tr(exp(−βH)) gives no state. It also gives a first step for free. Take a = μₙ\* and b = μₙ. Since σ<sub>iβ</sub>(μₙ) = n<sup>−β</sup>μₙ and μₙ\*μₙ = 1, every KMS state has φ(μₙμₙ\*) = n<sup>−β</sup>. Here μₙμₙ\* is the projection onto the ε<sub>k</sub> with n dividing k, and n<sup>−β</sup> is the chance that n divides k when k has probability k<sup>−β</sup>/ζ(β) (our own). The work is the uniqueness for β ≤ 1 and the completeness of the list for β &gt; 1.
+
+**Wikipedia:** [Bost–Connes system](https://en.wikipedia.org/wiki/Bost%E2%80%93Connes_system). It says: “In mathematics, a Bost–Connes system is a quantum statistical dynamical system related to an algebraic number field, whose partition function is related to the Dedekind zeta function of the number field.”
+
+**Sources:**
+
+- [J.-B. Bost and A. Connes, Hecke algebras, type III factors and phase transitions with spontaneous symmetry breaking in number theory, Selecta Mathematica 1 (1995), 411–457](https://doi.org/10.1007/BF01589495)
 
 ### The continuous core forgets states
 
@@ -119930,6 +121901,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [B. Grünbaum, An enduring error, Elemente der Mathematik 64 (2009) 89–101](https://doi.org/10.4171/EM/120)
 
+### The Schläfli symbol {p, q, r} turns the regular polytopes of dimension 4 into an angle count with six solutions
+
+**Remember:** In {p, q, r}, each face has p sides, q faces meet at each vertex of a cell, and r cells meet at each edge.
+
+*Makes the theorem clean to state or prove.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15, 52B11. arXiv math.MG. Level 2: later undergraduate.
+
+**Definition.** The Schläfli symbol is defined one dimension at a time. {p} is the regular polygon with p sides. {p, q} is the regular polyhedron whose faces are {p}, with q of them at each vertex; the cube is {4, 3}. {p, q, r} is the regular polytope of dimension 4 whose 3-dimensional faces, called cells, are {p, q}, with r of them around each edge; the cube of dimension 4 is {4, 3, 3}.
+
+**Problem.** Schläfli's theorem: there are exactly six convex regular polytopes of dimension 4, with the symbols {3, 3, 3}, {4, 3, 3}, {3, 3, 4}, {3, 4, 3}, {5, 3, 3} and {3, 3, 5}. A symbol {p, q, r} can occur only if r times the dihedral angle of {p, q} (the angle between two faces at an edge) is less than 2π, that is, if sin(π/p) sin(π/r) &gt; cos(π/q).
+
+**How the definition helps.** The symbol turns the question into arithmetic (our own calculation). The r cells around an edge must leave a gap to fold into the fourth dimension, as the q faces at a vertex of a polyhedron do. The dihedral angles of the tetrahedron, cube, octahedron, dodecahedron and icosahedron are about 70.5°, 90°, 109.5°, 116.6° and 138.2°. So r is 3, 4 or 5 for the tetrahedron, only 3 for the other three, and impossible for the icosahedron: six symbols. Four cubes fill exactly 2π and tile space as {4, 3, 4}. The work is to build each polytope, above all {3, 4, 3}, {5, 3, 3} and {3, 3, 5}, with 24, 120 and 600 cells. Schläfli found them in 1850–1852, and his book appeared in 1901.
+
+**Wikipedia:** [Schläfli symbol](https://en.wikipedia.org/wiki/Schl%C3%A4fli_symbol), [Regular 4-polytope](https://en.wikipedia.org/wiki/Regular_4-polytope). It says: “A regular 4-dimensional polytope, with r {p,q} regular polyhedral cells around each edge is represented by {p,q,r}.”
+
+**Sources:**
+
+- [L. Schläfli, Theorie der vielfachen Kontinuität, Birkhäuser, Basel, 1901 (written 1850–1852)](https://doi.org/10.1007/978-3-0348-5118-3)
+
 ### Affine combination operations make barycentres independent of an origin
 
 **Remember:** Weighted combinations are basic operations, so no origin is ever chosen.
@@ -122290,6 +124279,25 @@ a parallelogram.”
 **Sources:**
 
 - [B. Grünbaum, Are your polyhedra the same as my polyhedra?, in Discrete and Computational Geometry, Algorithms and Combinatorics 25, Springer (2003) 461–488](https://doi.org/10.1007/978-3-642-55566-4_21)
+
+### The canonical form of a convex polytope is the volume of its dual, so it has no zeros inside
+
+**Remember:** The canonical form has a simple pole along each boundary piece, and its residue there is the canonical form of that piece; a point has form ±1.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 52B11 (n-dimensional polytopes), 14M15, 14P10. arXiv hep-th, math.CO. Level 4: research.
+
+**Definition.** A positive geometry is a closed region in the real points of a complex projective variety of dimension m that has exactly one canonical form Ω. This is a rational m-form with only simple poles, along the boundary pieces, whose residue on each piece is the canonical form of that piece, again a positive geometry. A point has Ω = ±1, and \[a, b\] has Ω = dx/(x − a) − dx/(x − b). The amplituhedron is the image of the k-planes in ℝⁿ with all k × k minors ≥ 0 under an n × (k + m) matrix with positive maximal minors. For k = 1 it is the convex hull of the n rows in ℙᵐ, which has the faces of a cyclic polytope.
+
+**Problem.** Let P be a convex polytope of dimension m in ℝᵐ ⊂ ℙᵐ. Then P is a positive geometry. At an interior point x its canonical form is Ω = ±m!·vol(Q) dx₁ ∧ … ∧ dx<sub>m</sub>, where Q = {ξ : ξ·(p − x) ≤ 1 for all p in P} is the dual polytope seen from x (Arkani-Hamed, Bai and Lam). So Ω has no zeros inside P.
+
+**How the definition helps.** The definition makes the form unique: by induction on m two forms have the same residues, so their difference has no poles, and ℙᵐ has no nonzero m-form without poles (our own). For the interval, Q = \[−1/(x − a), 1/(b − x)\] has length (b − a)/((x − a)(b − x)), the coefficient of Ω. For the triangle with vertices (1, 0), (0, 1), (−1, −1) and x = 0, Ω = 9 dx ∧ dy, and Q has vertices (1, 1), (1, −2), (−2, 1) and area 9/2 (our own check). The work is to show that the dual volume has the right poles and residues.
+
+**Paper or page:** [Positive Geometries and Canonical Forms](https://arxiv.org/abs/1703.04541). It says: “The connection between the geometry and physics is provided by a unique differential form canonically determined by the property of having logarithmic singularities (only) on all the boundaries of the space, with residues on each boundary given by the canonical form on that boundary.”
+
+**Sources:**
+
+- [N. Arkani-Hamed, Y. Bai and T. Lam, Positive geometries and canonical forms, Journal of High Energy Physics 2017 (2017), no. 11, 039](https://doi.org/10.1007/JHEP11(2017)039)
+- [N. Arkani-Hamed and J. Trnka, The Amplituhedron, Journal of High Energy Physics 2014 (2014), no. 10, 030](https://doi.org/10.1007/JHEP10(2014)030)
 
 ### Cobar signs cancel repeated Dehn maps
 
@@ -127926,6 +129934,25 @@ a parallelogram.”
 **Sources:**
 
 - [Yuri Burago, Mikhail Gromov, and Grigori Perelman, A.D. Alexandrov spaces with curvature bounded below (1992)](https://doi.org/10.1070/RM1992v047n02ABEH000877)
+
+### Asking for a quadratic Cheeger energy makes the heat flow linear and excludes non-Euclidean norms
+
+**Remember:** RCD(K, ∞) means the entropy is K-convex along Wasserstein geodesics and the Cheeger energy obeys the parallelogram law.
+
+*Rules out counterexamples. Confidence: medium.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 49Q22, 30L99. arXiv math.MG, math.DG. Level 4: research.
+
+**Definition.** A metric measure space is a complete separable metric space with a measure 𝔪 that is at most exp(cr²) on balls of radius r. Its Cheeger energy is Ch(f) = ½∫\|Df\|² d𝔪, where \|Df\| is the smallest function that bounds the rate of change of f along almost every curve. The space is infinitesimally Hilbertian (Gigli) if Ch(f + g) + Ch(f − g) = 2Ch(f) + 2Ch(g). It is CD(K, ∞), the Lott–Sturm–Villani bound Ricci ≥ K, if any two probability measures of finite entropy and finite second moment are joined by a geodesic for the Wasserstein distance W₂ along which the entropy ∫ ρ log ρ d𝔪 is K-convex. RCD(K, ∞) means both.
+
+**Problem.** The heat flow, the gradient flow of Ch in L²(𝔪), is linear exactly when the space is infinitesimally Hilbertian. ℝⁿ with any norm and Lebesgue measure is CD(0, ∞), but infinitesimally Hilbertian only for a norm from an inner product. On an RCD(K, ∞) space the heat flow Hₜ acts on probability measures of finite second moment, with W₂(Hₜμ, Hₜν) ≤ exp(−Kt)·W₂(μ, ν) (Ambrosio, Gigli and Savaré).
+
+**How the definition helps.** Ch is convex with Ch(cf) = c²Ch(f), and the gradient flow of such a function is linear exactly when it is a quadratic form (our own). On normed ℝⁿ, \|Df\| is the dual norm of the derivative, so Ch is quadratic only if that norm obeys the parallelogram law (our own). The entropy condition holds for every norm, so only the energy condition excludes these Finsler spaces. The work is the theory of Ambrosio, Gigli and Savaré: on a CD(K, ∞) space the heat flow is also the W₂ gradient flow of the entropy, and when Ch is quadratic this flow contracts W₂.
+
+**Paper or page:** [Metric measure spaces with Riemannian Ricci curvature bounded from below](https://arxiv.org/abs/1109.0222). It says: “In this paper we introduce a synthetic notion of Riemannian Ricci bounds from below for metric measure spaces (X,d,m) which is stable under measured Gromov-Hausdorff convergence and rules out Finsler geometries. It can be given in terms of an enforcement of the Lott, Sturm and Villani geodesic convexity condition for the entropy coupled with the linearity of the heat flow.”
+
+**Sources:**
+
+- [L. Ambrosio, N. Gigli and G. Savaré, Metric measure spaces with Riemannian Ricci curvature bounded from below, Duke Mathematical Journal 163 (2014), 1405–1490](https://doi.org/10.1215/00127094-2681605)
+- [N. Gigli, On the differential structure of metric measure spaces and applications, Memoirs of the American Mathematical Society 236 (2015), no. 1113](https://doi.org/10.1090/memo/1113)
 
 ### Encoding comparisons by graphs shows each nontrivial one implies an Alexandrov comparison
 
@@ -136187,6 +138214,25 @@ a parallelogram.”
 
 - [J. P. May et al., Equivariant Homotopy and Cohomology Theory, CBMS Regional Conference Series in Mathematics 91, AMS (1996)](https://doi.org/10.1090/cbms/091)
 
+### Localisation applied to the constant 1 shows that a circle action cannot have exactly one fixed point
+
+**Remember:** The integral of an equivariantly closed form is a sum over the fixed points, each term divided by the product of the weights there.
+
+*True by definition. Confidence: medium.* MSC 55N91 (Equivariant homology and cohomology in algebraic topology), 57S15, 53D20. arXiv math.DG, math.SG. Level 3: graduate.
+
+**Definition.** Let the circle ℝ/2πℤ act smoothly on a compact oriented manifold M of dimension 2n, with vector field X. An equivariant form is a polynomial α in a variable u whose coefficients are invariant differential forms. It is equivariantly closed if dα = u·ι<sub>X</sub> α, where ι<sub>X</sub> is contraction with X. If the fixed points are isolated, the localisation formula of Atiyah–Bott and Berline–Vergne says ∫<sub>M</sub> α = (2π)ⁿ ∑ α₀(p)/(uⁿw₁(p)⋯wₙ(p)) over the fixed points p. Here ∫<sub>M</sub> takes the part of degree 2n, α₀ is the part of degree 0, and the weights wᵢ(p) are the integer speeds at which the circle turns n planes spanning the tangent space at p, oriented to match M.
+
+**Problem.** If the circle acts smoothly on a compact oriented manifold of dimension 2n ≥ 2 with isolated fixed points, then ∑ 1/(w₁(p)⋯wₙ(p)) = 0 over the fixed points p. So there cannot be exactly one fixed point. For the rotation of the 2-sphere the sum is 1/1 + 1/(−1).
+
+**How the definition helps.** The constant α = 1 is equivariantly closed. Its integral is 0, since it has no part of degree 2n, and α₀ = 1 at each fixed point, so the formula gives the identity (our own). Orientation is needed: the rotation of the 2-sphere passes to the real projective plane with one fixed point (our own). The definition lets Stokes' theorem prove the formula: off the fixed points, once division by u is allowed, α is d − u·ι<sub>X</sub> applied to another form. So only small spheres around the fixed points remain, and their limit gives the weights.
+
+**Wikipedia:** [Localization formula for equivariant cohomology](https://en.wikipedia.org/wiki/Localization_formula_for_equivariant_cohomology). It says: “In differential geometry, the localization formula states that for an equivariantly closed equivariant differential form α on an orbifold M with a torus action and for a sufficient small ξ in the Lie algebra of the torus T, we have (1/d<sub>M</sub>)∫<sub>M</sub> α(ξ) = ∑<sub>F</sub> (1/d<sub>F</sub>)∫<sub>F</sub> α(ξ)/e<sub>T</sub>(F)(ξ) where the sum runs over all connected components F of the set Mᵀ of fixed points”
+
+**Sources:**
+
+- [M. F. Atiyah and R. Bott, The moment map and equivariant cohomology, Topology 23 (1984), 1–28](https://doi.org/10.1016/0040-9383(84)90021-1)
+- [N. Berline and M. Vergne, Zéros d'un champ de vecteurs et classes caractéristiques équivariantes, Duke Mathematical Journal 50 (1983), 539–549](https://doi.org/10.1215/S0012-7094-83-05024-X)
+
 ### Localizing the equivariant Euler class makes the Euler characteristic count fixed points
 
 **Remember:** Each isolated fixed point contributes its Euler class divided by itself, which is one.
@@ -136527,6 +138573,25 @@ a parallelogram.”
 - [Stefan Schwede and Brooke Shipley, Stable model categories are categories of modules, Topology 42 (2003) 103–153](https://doi.org/10.1016/S0040-9383(02)00006-X)
 - [Brooke Shipley, HZ-algebra spectra are differential graded algebras, American Journal of Mathematics 129 (2007) 351–379](https://doi.org/10.1353/ajm.2007.0014)
 
+### Evaluating a Γ-space on spheres gives a spectrum, and every connective spectrum arises in this way
+
+**Remember:** A Γ-space is a functor on finite pointed sets; extend it to spheres to get a spectrum.
+
+*True by definition. Confidence: medium.* MSC 55P47 (Infinite loop spaces), 55P42, 19D23. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** Let ⟨n⟩ be the pointed set {∗, 1, …, n}. A Γ-space is a functor X from finite pointed sets to pointed spaces with X(⟨0⟩) a point. It is very special if the maps ⟨n⟩ → ⟨1⟩ that keep one element give a weak homotopy equivalence X(⟨n⟩) → X(⟨1⟩)ⁿ, and the components of X(⟨1⟩) form a group. An abelian group A gives the Γ-space ⟨n⟩ ↦ Aⁿ, in which a map adds the entries sent to the same element. A Γ-space extends, degree by degree, to pointed simplicial sets, so it has a value X(Sⁿ) on each sphere. A spectrum is a sequence of pointed spaces with a map from the suspension of each one to the next.
+
+**Problem.** For every Γ-space X the spaces X(S⁰), X(S¹), … form a connective spectrum, one with no homotopy groups in negative degrees. Every connective spectrum arises from a very special Γ-space, and the homotopy category of Γ-spaces, with stable equivalences inverted, is equivalent to that of connective spectra (Segal; Bousfield and Friedlander).
+
+**How the definition helps.** Functoriality gives the maps from the suspension of X(Sⁿ) to X(Sⁿ⁺¹), so the spectrum comes for free. Check: for an abelian group A, the value on Sⁿ is the free simplicial A-module on Sⁿ with the base point set to 0. By the Dold–Kan correspondence its only homotopy group is A in degree n, so it is K(A, n) (our own check). The work is the proof of Bousfield and Friedlander that no information is lost.
+
+**Paper or page:** [Units of equivariant ring spectra](https://arxiv.org/abs/0912.4346). It says: “It is well known that very special Γ-spaces and grouplike E<sub>∞</sub> spaces both model connective spectra.”
+
+**Sources:**
+
+- [G. Segal, Categories and cohomology theories, Topology 13 (1974) 293–312](https://doi.org/10.1016/0040-9383(74)90022-6)
+- [A. K. Bousfield and E. M. Friedlander, Homotopy theory of Γ-spaces, spectra, and bisimplicial sets, in Geometric Applications of Homotopy Theory II, Lecture Notes in Mathematics 658, Springer, 1978, 80–130](https://doi.org/10.1007/BFb0068711)
+
 ### Segal's condition makes Γ-spaces model infinite loop spaces
 
 **Remember:** X of n points is n copies of X of one point.
@@ -136672,6 +138737,24 @@ a parallelogram.”
 **Sources:**
 
 - [A. K. Bousfield, The localization of spectra with respect to homology, Topology 18 (1979) 257–281](https://doi.org/10.1016/0040-9383(79)90018-1)
+
+### Iterated integrals detect the commutator of two loops, which ordinary line integrals cannot
+
+**Remember:** Pull the forms back to \[0, 1\] and integrate their product over the ordered times t₁ ≤ t₂ ≤ … ≤ tₙ.
+
+*True by definition. Confidence: medium.* MSC 55P62 (Rational homotopy theory), 58A10, 14F35. arXiv math.AT, math.DG. Level 3: graduate.
+
+**Definition.** Let ω₁, …, ωₙ be smooth 1-forms on a manifold, and let γ be a piecewise smooth path with parameter t in \[0, 1\]. Write the pullback of ω<sub>i</sub> to \[0, 1\] as f<sub>i</sub>(t) dt. Chen's iterated integral ∫<sub>γ</sub> ω₁…ωₙ is the integral of f₁(t₁)f₂(t₂)…fₙ(tₙ) over the region 0 ≤ t₁ ≤ t₂ ≤ … ≤ tₙ ≤ 1. For n = 1 it is the usual line integral.
+
+**Problem.** Let ω₁, ω₂ be closed 1-forms and let α, β be loops at one base point. The iterated integral of ω₁ω₂ over the commutator loop αβα⁻¹β⁻¹, run with α first, is ∫<sub>α</sub> ω₁ · ∫<sub>β</sub> ω₂ − ∫<sub>β</sub> ω₁ · ∫<sub>α</sub> ω₂. On the plane minus 0 and 1, take ω₁ = dz/z, ω₂ = dz/(z − 1), α once counterclockwise around 0 only and β once counterclockwise around 1 only. The value is (2πi)² = −4π², so the commutator loop cannot be shrunk to a point, although every line integral of a closed 1-form over it is 0.
+
+**How the definition helps.** For γ followed by δ, the ordered times both lie on γ, both lie on δ, or the first lies on γ and the second on δ. So ∫<sub>γδ</sub> ω₁ω₂ = ∫<sub>γ</sub> ω₁ω₂ + ∫<sub>γ</sub> ω₁ · ∫<sub>δ</sub> ω₂ + ∫<sub>δ</sub> ω₁ω₂. Reversing a path reverses the order of the forms, and ∫<sub>γ</sub> ω₁ω₂ + ∫<sub>γ</sub> ω₂ω₁ = ∫<sub>γ</sub> ω₁ · ∫<sub>γ</sub> ω₂. With these rules every term for αβα⁻¹β⁻¹ cancels except the two products (our own calculation). The work is the invariance under homotopy. By Stokes' theorem it holds when both forms are closed and ω₁ ∧ ω₂ = 0, as for any two multiples of dz (our own check).
+
+**Paper or page:** [Iterated integrals on the Legendre family of elliptic curves](https://arxiv.org/abs/2507.13790). It says: “K.T. Chen showed that iterated integrals give comparison isomorphisms between the cohomologies of bar complexes and fundamental group rings.”
+
+**Sources:**
+
+- [K.-T. Chen, Iterated path integrals, Bull. Amer. Math. Soc. 83 (1977), 831–879](https://doi.org/10.1090/S0002-9904-1977-14320-6)
 
 ### Minimal Sullivan models are unique and show the rational homotopy groups
 
@@ -137190,6 +139273,24 @@ a parallelogram.”
 - [J. Adem, The iteration of the Steenrod squares in algebraic topology, Proceedings of the National Academy of Sciences 38 (1952) 720–726](https://doi.org/10.1073/pnas.38.8.720)
 - [J. F. Adams, On the non-existence of elements of Hopf invariant one, Annals of Mathematics 72 (1960) 20–104](https://doi.org/10.2307/1970147)
 
+### The triple Massey product shows that the Borromean rings are linked although every linking number is 0
+
+**Remember:** When ab = 0 and bc = 0, choose s with ds = αβ and t with dt = βγ; the Massey product is the class of sγ ± αt.
+
+*Makes the theorem clean to state or prove.* MSC 55S30 (Massey products), 57K10. arXiv math.AT, math.GT. Level 3: graduate.
+
+**Definition.** Let a, b, c be cohomology classes of a space with ab = 0 and bc = 0, and let p be the degree of a. Choose cocycles α, β, γ for them and cochains s and t with ds = αβ and dt = βγ. Then sγ − (−1)ᵖαt is a cocycle, and the triple Massey product ⟨a, b, c⟩ is its class. Other choices change the class by an element ax + yc, so ⟨a, b, c⟩ is defined up to such elements.
+
+**Problem.** Let a₁, a₂, a₃ be the classes of degree 1 of the complement of the Borromean rings in 3-space, where aᵢ sends a loop to its linking number with ring i. Every product aᵢaⱼ is 0, because each two rings have linking number 0. But ⟨a₁, a₂, a₃⟩ is defined with no ambiguity and is not 0, while for three unlinked circles it is 0. So the Borromean rings cannot be pulled apart.
+
+**How the definition helps.** The cohomology rings of the two complements are isomorphic: the groups agree by Alexander duality, and all products of classes of positive degree are 0 (our own). So cup products cannot tell the links apart. The Massey product does not change under homotopy equivalence, and the complement of three unlinked circles is homotopy equivalent to a wedge of circles and 2-spheres, where every Massey product is 0 (our own). The ambiguity a₁x + ya₃ is 0 because all products of degree 1 classes vanish. The work is the computation of ⟨a₁, a₂, a₃⟩, which uses surfaces bounded by the rings (our own summary).
+
+**Wikipedia:** [Massey product](https://en.wikipedia.org/wiki/Massey_product). It says: “If u, v, and w are 1-cochains dual to the 3 rings, then the cup product of any pair is a multiple of the corresponding linking number and so zero, while the Massey product of all three elements is non-zero, showing that the Borromean rings are linked.”
+
+**Sources:**
+
+- [W. S. Massey, Higher order linking numbers, Journal of Knot Theory and Its Ramifications 7 (1998), 393–414](https://doi.org/10.1142/S0218216598000206)
+
 ### Truncation keeps lower cutoff
 
 **Remember:** Once only lower groups matter, an earlier higher cutoff makes no difference.
@@ -137656,6 +139757,25 @@ a parallelogram.”
 **Sources:**
 
 - [P. S. Hirschhorn, Model Categories and Their Localizations, Mathematical Surveys and Monographs 99, American Mathematical Society, 2003](https://doi.org/10.1090/surv/099)
+
+### Quillen's Theorem A is the cofinality theorem for the homotopy colimit of a diagram of points
+
+**Remember:** Take a copy of X(c₀) for each string of arrows c₀ → ⋯ → cₙ and realize; when every X(c) is a point this is the nerve.
+
+*True by definition. Confidence: medium.* MSC 55U35 (Abstract and axiomatic homotopy theory in algebraic topology), 18N40, 19D06. arXiv math.AT, math.CT. Level 3: graduate.
+
+**Definition.** Let X be a diagram of spaces on a small category C. Its simplicial replacement has as n-simplices the disjoint union of one copy of X(c₀) for each string c₀ → c₁ → ⋯ → cₙ of arrows of C. The homotopy colimit of X is the geometric realization of the simplicial replacement (Bousfield and Kan). If every X(c) is a point, the simplicial replacement is the nerve of C and the homotopy colimit is the classifying space BC. A functor F: C → D is homotopy final if for each object d of D the comma category d ↓ F, of pairs of an object c and an arrow d → F(c), has a contractible classifying space.
+
+**Problem.** If F: C → D is homotopy final, then for every diagram X of spaces on D the map from the homotopy colimit of X∘F to the homotopy colimit of X is a weak homotopy equivalence. For the diagram of points this is Quillen's Theorem A: then F induces a homotopy equivalence BC → BD.
+
+**How the definition helps.** With this definition BC is the homotopy colimit of the diagram of points, so Theorem A is the cofinality theorem for one diagram. Check: if D has a terminal object t, the inclusion of t is homotopy final, since d ↓ F is the single arrow d → t. So the homotopy colimit of X is X(t) up to weak equivalence (our own check). For homotopy limits one needs F ↓ d instead. The work is the cofinality theorem.
+
+**Wikipedia:** [Quillen's theorems A and B](https://en.wikipedia.org/wiki/Quillen%27s_theorems_A_and_B), [Homotopy colimit and limit](https://en.wikipedia.org/wiki/Homotopy_colimit_and_limit). It says: “If f: C → D is a functor such that the classifying space B(d ↓ f) of the comma category d ↓ f is contractible for any object d in D, then f induces a homotopy equivalence BC → BD.”
+
+**Sources:**
+
+- [D. Quillen, Higher algebraic K-theory: I, in Higher K-Theories, Lecture Notes in Mathematics 341, Springer, 1973, 85–147](https://doi.org/10.1007/BFb0067053)
+- [A. K. Bousfield and D. M. Kan, Homotopy Limits, Completions and Localizations, Lecture Notes in Mathematics 304, Springer, 1972](https://doi.org/10.1007/978-3-540-38117-4)
 
 ### Smash products are associative in a convenient category of spaces
 
@@ -138790,6 +140910,24 @@ a parallelogram.”
 - [Paul G. Goerss and Michael J. Hopkins, Moduli spaces of commutative ring spectra, in Structured Ring Spectra, London Mathematical Society Lecture Note Series 315, Cambridge University Press (2004) 151–200](https://doi.org/10.1017/CBO9780511529955.009)
 - [Jacob Lurie, Elliptic Cohomology II: Orientations (2018 preprint)](https://www.math.ias.edu/~lurie/papers/Elliptic-II.pdf)
 
+### Nullstellensatzian rings are the algebraically closed fields, and the same test finds the Lubin–Tate theories
+
+**Remember:** A is Nullstellensatzian if every nonzero finitely presented algebra over A maps back to A over A.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 55N22, 13B25. arXiv math.AT, math.AC. Level 4: research.
+
+**Definition.** An object of a category is compact if maps out of it commute with filtered colimits. For commutative algebras over a ring A, the compact objects are the finitely presented algebras A\[x₁, …, xₙ\]/(f₁, …, fₘ). An object A that is not terminal is Nullstellensatzian if every compact object B under A that is not terminal has a map B → A under A (Burklund, Schlank and Yuan). For commutative rings the terminal object is the zero ring.
+
+**Problem.** A nonzero commutative ring is Nullstellensatzian exactly when it is an algebraically closed field. Chromatic Nullstellensatz (Burklund, Schlank and Yuan): fix a prime p and a height n ≥ 1. A commutative ring spectrum (E∞-ring) that is local for the telescope T(n) is Nullstellensatzian among such ring spectra exactly when it is the Lubin–Tate theory E(L) of an algebraically closed field L of characteristic p, built from the universal deformation of a formal group of height n over L.
+
+**How the definition helps.** For rings the proof is short (our own). An algebraically closed field passes by Hilbert's Nullstellensatz. Conversely, if A passes and a ≠ 0, a map A/(a) → A under A would send a to 0 and to a, so A/(a) = 0 and a is a unit. For monic f of degree at least 1, A\[x\]/(f) is nonzero, so it maps to A and f has a root. The definition needs no polynomials, so it makes sense for ring spectra. The work is the proof that E(L) passes and nothing else does.
+
+**Paper or page:** [The Chromatic Nullstellensatz](https://arxiv.org/abs/2207.09929). It says: “We show that Lubin–Tate theories attached to algebraically closed fields are characterized among T(n)-local 𝔼<sub>∞</sub>-rings as those that satisfy an analogue of Hilbert's Nullstellensatz.”
+
+**Sources:**
+
+- [R. Burklund, T. M. Schlank and A. Yuan, The Chromatic Nullstellensatz, arXiv:2207.09929 (2022)](https://arxiv.org/abs/2207.09929)
+
 ### Picard spectra let Galois descent compute Picard groups of ring spectra
 
 **Remember:** Make Pic a spectrum, then descend it like any limit.
@@ -138899,6 +141037,24 @@ a parallelogram.”
 
 - [Maria Basterra, André–Quillen cohomology of commutative S-algebras, Journal of Pure and Applied Algebra 144 (1999) 111–143](https://doi.org/10.1016/S0022-4049(98)00051-6)
 - [Jacob Lurie, Higher Algebra (2017 preprint)](https://www.math.ias.edu/~lurie/papers/HA.pdf)
+
+### The even filtration is the Postnikov filtration for even rings and the Adams–Novikov filtration for the sphere
+
+**Remember:** The nth step is the limit, over all maps from A to even rings B, of the part of B in degrees 2n and above.
+
+*True by definition. Confidence: medium.* MSC 55P43 (Spectra with additional structure (E<sub>∞</sub>, A<sub>∞</sub>, ring spectra, etc.)), 19D55, 55T15. arXiv math.AT, math.KT. Level 4: research.
+
+**Definition.** A commutative ring spectrum A, or E∞-ring, has a homotopy group πₖ(A) for each integer k. It is even if πₖ(A) = 0 for all odd k. Complex bordism MU is even, and so is every commutative ring. The sphere spectrum 𝕊 is not, since π₁(𝕊) = ℤ/2. For a spectrum B let P(n, B) be its Postnikov cover that keeps the homotopy groups in degrees 2n and above. The even filtration of A has as its nth step filⁿ(A) the limit of P(n, B) over all maps of commutative ring spectra A → B with B even (Hahn, Raksit and Wilson).
+
+**Problem.** If A is even, filⁿ(A) = P(n, A). For the sphere, filⁿ(𝕊) is the limit of P(n, −) over the cosimplicial diagram MU, MU ⊗ MU, …, and its spectral sequence is the Adams–Novikov spectral sequence, reindexed. For a p-quasisyntomic commutative ring R, the p-complete even filtration on THH(R) is the motivic filtration of Bhatt, Morrow and Scholze (Hahn, Raksit and Wilson).
+
+**How the definition helps.** If A is even, the identity of A is an initial object of the diagram, so the limit is P(n, A) with no proof. The other cases reduce to this by descent along evenly faithfully flat maps A → B: the filtration of A is the limit of the filtrations of the tensor powers of B over A. The map 𝕊 → MU is such a map, and all tensor powers of MU are even. The work is this descent theorem.
+
+**Paper or page:** [A motivic filtration on the topological cyclic homology of commutative ring spectra](https://arxiv.org/abs/2206.11208). It says: “We give an alternate construction of these filtrations that applies also when R is a well-behaved commutative ring spectrum; for example, we can take R to be 𝕊, MU, ku, ko, or tmf.”
+
+**Sources:**
+
+- [J. Hahn, A. Raksit and D. Wilson, A motivic filtration on the topological cyclic homology of commutative ring spectra, arXiv:2206.11208 (2022)](https://arxiv.org/abs/2206.11208)
 
 ### Thom spectra as colimits make n-fold loop maps give Eₙ ring spectra
 
@@ -139671,6 +141827,25 @@ a parallelogram.”
 - [Gaiane Panina, Maksim Turevskii, Minimal triangulations of circle bundles, Funct. Anal. Appl. 59 (2025) 430–439, arXiv:2311.04214](https://arxiv.org/abs/2311.04214)
 - [N. Mnëv, Minimal triangulations of circle bundles, circular permutations, and the binary Chern cocycle, J. Math. Sci. 247 (2020) 696–710](https://doi.org/10.1007/s10958-020-04832-y)
 
+### The Dixmier–Douady class of a bundle of projective spaces ℙ(ℂⁿ) is killed by n
+
+**Remember:** Lift the gluing maps from PU(n) to U(n); the circle-valued amount by which the lifts fail to compose on triple overlaps is the class.
+
+*True by definition. Confidence: medium.* MSC 55R10 (Fiber bundles in algebraic topology), 46M20, 16K50. arXiv math.AT, math.KT. Level 4: research.
+
+**Definition.** Let X be a paracompact Hausdorff space. A bundle with fibre the projective space ℙ(ℂⁿ) is glued by maps g<sub>ij</sub> from Uᵢ ∩ U<sub>j</sub> to PU(n) = U(n)/U(1), the unitary matrices up to a phase. On a fine enough cover each g<sub>ij</sub> lifts to a map ĝ<sub>ij</sub> into U(n), and ĝ<sub>ij</sub> ĝ<sub>jk</sub> = c<sub>ijk</sub> ĝ<sub>ik</sub> for circle-valued functions c<sub>ijk</sub>. The c<sub>ijk</sub> form a Čech 2-cocycle. Its class δ in H² of the sheaf of continuous circle-valued functions, which is H³(X, ℤ), is the Dixmier–Douady class.
+
+**Problem.** The class satisfies nδ = 0. It is 0 exactly when the bundle is the bundle ℙ(E) of lines in a complex vector bundle E. On a finite CW complex every class of finite order in H³(X, ℤ) is the class of such a bundle for some n (Serre). So on the 3-sphere, where H³ = ℤ, every such bundle is some ℙ(E).
+
+**How the definition helps.** The class is a cocycle, so one determinant gives nδ = 0. Put d<sub>ij</sub> = det ĝ<sub>ij</sub>. Determinants turn the gluing rule into (c<sub>ijk</sub>)ⁿ = d<sub>ij</sub> d<sub>jk</sub> / d<sub>ik</sub>, a coboundary (our own). If c<sub>ijk</sub> = λ<sub>ij</sub> λ<sub>jk</sub> / λ<sub>ik</sub> for circle-valued λ<sub>ij</sub>, the lifts ĝ<sub>ij</sub>/λ<sub>ij</sub> compose exactly and glue a vector bundle E (our own). The work is in Serre's converse. For the projective space of an infinite-dimensional Hilbert space every class in H³(X, ℤ) occurs, by Kuiper's theorem.
+
+**Paper or page:** [Twisted K-theory](https://arxiv.org/abs/math/0407054). It says: “Twisted complex K-theory can be defined for a space X equipped with a bundle of complex projective spaces, or, equivalently, with a bundle of C\*-algebras. Up to equivalence, the twisting corresponds to an element of H³(X;ℤ).”
+
+**Sources:**
+
+- [J. Dixmier and A. Douady, Champs continus d'espaces hilbertiens et de C\*-algèbres, Bulletin de la Société mathématique de France 91 (1963), 227–284](https://doi.org/10.24033/bsmf.1596)
+- [M. Atiyah and G. Segal, Twisted K-theory, arXiv:math/0407054 (2004)](https://arxiv.org/abs/math/0407054)
+
 ### Covering spaces as families of sets make classification follow from 1-truncation
 
 **Remember:** A covering space is a set that varies with the point of X.
@@ -139743,6 +141918,27 @@ a parallelogram.”
 
 - [I. Ryu, T. Yang, Connected components of the space of type-preserving representations, arXiv:2507.07391 (2025)](https://arxiv.org/abs/2507.07391)
 - [W. M. Goldman, Topological components of spaces of representations, Invent. Math. 93 (1988) 557-607](https://doi.org/10.1007/bf01410200)
+
+### The Fulton–MacPherson compactification makes configuration spaces an operad, and on a line it gives the associahedra
+
+**Remember:** Remember the direction between each two points and the ratio of distances among each three, and take the closure.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 55R80 (Discriminantal varieties and configuration spaces in algebraic topology), 18M75. arXiv math.AT, math.GT. Level 4: research.
+
+**Definition.** Let C(k) be the space of k ≥ 2 distinct labelled points of ℝⁿ up to translation and positive scaling. Send a configuration to the unit vector from p to q for each two of its points, and to \|p − q\| / \|p − r\| for each three. This lands in a product of spheres and copies of \[0, ∞\]. The Fulton–MacPherson compactification FM(k) is the closure of the image. A boundary point records which points have collided and, for each group of collided points, its shape under a microscope.
+
+**Problem.** FM(k) is a compact manifold with corners of dimension nk − n − 1, with interior C(k), so it is homotopy equivalent to C(k) (Sinha). Putting one configuration at a point of another makes the FM(k) an operad (Getzler and Jones), weakly equivalent to the little n-discs operad (Salvatore). For n = 1 each of the k! components is an associahedron: a point, an interval, a pentagon for k = 2, 3, 4.
+
+**How the definition helps.** C(k) itself is no operad: a configuration has no size, so it cannot be put at a point of another. The limit points supply this, since a collided group is a configuration put at a point (our own account). Check for n = 1, k = 3: for a &lt; b &lt; c the only invariant is t = (b − a)/(c − a), and t = 0, t = 1 are the bracketings (ab)c and a(bc) (our own check). The ratios matter: with directions alone one gets Kontsevich's version, which is not a manifold with corners (Sinha).
+
+**Wikipedia:** [Fulton–MacPherson compactification](https://en.wikipedia.org/wiki/Fulton%E2%80%93MacPherson_compactification). It says: “the Fulton–MacPherson compactification of the configuration space of n distinct labeled points in a compact complex manifold is a compact complex manifold that contains the configuration space as an open dense subset and is constructed in a canonical way.”
+
+**Paper or page:** [Manifold theoretic compactifications of configuration spaces](https://arxiv.org/abs/math/0306385). It says: “We stratify the canonical compactification, identifying the diffeomorphism types of the strata in terms of spaces of configurations in the tangent bundle, and give completely explicit local coordinates around the strata as needed to define a manifold with corners.”
+
+**Sources:**
+
+- [W. Fulton and R. MacPherson, A compactification of configuration spaces, Annals of Mathematics 139 (1994) 183–225](https://doi.org/10.2307/2946631)
+- [D. P. Sinha, Manifold-theoretic compactifications of configuration spaces, Selecta Mathematica 10 (2004) 391–428](https://doi.org/10.1007/s00029-004-0381-7)
 
 ### Internally defined equivariant principal bundles restrict to fixed loci
 
@@ -143903,6 +146099,27 @@ a parallelogram.”
 
 - [Dror Bar-Natan, On the Vassiliev knot invariants, Topology (1995)](https://doi.org/10.1016/0040-9383(95)93237-2)
 - [Joan S. Birman and Xiao-Song Lin, Knot polynomials and Vassiliev's invariants, Inventiones Mathematicae (1993)](https://doi.org/10.1007/BF01231287)
+
+### Khovanov homology detects the unknot, which is not known for the Jones polynomial
+
+**Remember:** Put a copy of V = ⟨1, x⟩ on every circle of every smoothing, merge by multiplying, split by Δ, and take homology.
+
+*Makes the theorem clean to state or prove.* MSC 57K18 (Homology theories in knot theory (Khovanov, Heegaard-Floer, etc.)), 57K10, 57R58. arXiv math.GT. Level 4: research.
+
+**Definition.** Take a knot diagram with n crossings. Each crossing can be smoothed in two ways, so there are 2ⁿ smoothings, each a set of circles, at the corners of a cube. Let V be the free abelian group on 1 and x. A corner gets one tensor factor V for each circle. Along an edge two circles merge or one splits. A merge maps 1 ⊗ 1 to 1, 1 ⊗ x and x ⊗ 1 to x, and x ⊗ x to 0. A split maps 1 to 1 ⊗ x + x ⊗ 1 and x to x ⊗ x. With signs these maps give a differential, and Khovanov homology is its homology. The reduced version keeps the terms in which a marked circle carries x.
+
+**Problem.** Khovanov homology does not depend on the diagram (Khovanov). A knot in the 3-sphere is the unknot exactly when its reduced Khovanov homology has rank 1 (Kronheimer and Mrowka). For the trefoil the rank is 3. It is not known whether the Jones polynomial, the graded Euler characteristic of Khovanov homology, detects the unknot.
+
+**How the definition helps.** A homology group, unlike a polynomial, can start a spectral sequence, and the rank can only go down along it. Kronheimer and Mrowka build one from reduced Khovanov homology to instanton knot homology, which they identify with sutured instanton homology. That homology was known to have rank more than 1 for every nontrivial knot. Check: the unknot has a diagram with one circle, so its reduced complex is ℤ (our own check). The work is in gauge theory.
+
+**Wikipedia:** [Khovanov homology](https://en.wikipedia.org/wiki/Khovanov_homology). It says: “Although the Khovanov homology detects the unknot, it is not yet known if the Jones polynomial does.”
+
+**Paper or page:** [Khovanov homology is an unknot-detector](https://arxiv.org/abs/1005.4346). It says: “We prove that a knot is the unknot if and only if its reduced Khovanov cohomology has rank 1.”
+
+**Sources:**
+
+- [P. B. Kronheimer and T. S. Mrowka, Khovanov homology is an unknot-detector, Publications Mathématiques de l'IHÉS 113 (2011) 97–208](https://doi.org/10.1007/s10240-010-0030-y)
+- [M. Khovanov, A categorification of the Jones polynomial, Duke Mathematical Journal 101 (2000) 359–426](https://doi.org/10.1215/S0012-7094-00-10131-7)
 
 ### Khovanov’s graded chain groups recover the Jones polynomial
 
