@@ -47,19 +47,49 @@ SUSPECT = re.compile(r"\b(?:promotion|half price|was|used to|usually|previously|
 HEADING = re.compile(r"<h[1-6]\b[^>]*>(.*?)</h[1-6]\s*>", re.I|re.S)
 
 
+NUMBERED = re.compile(r"^\s*\d{1,3}\s*[.)\-:]\s+")
+POSTAL = re.compile(r"\b(?:Singapore|SG|S)\s*[(,]?\s*(\d{6})\b", re.I)
+UNIT = re.compile(r"#\s*(B?\d{1,2})\s*[-–]\s*([a-z]?\d{1,4}[a-z]?)", re.I)
+GUIDE = re.compile(r"\b(?:food guide|where to (?:eat|dine)|(?:best|\d+)\s+.{0,40}(?:restaurants|cafes|cafés|stalls|places))\b", re.I)
+BOLD_HEADER = re.compile(r"<p\b[^>]*>\s*<(?:strong|b)\b[^>]*>(\s*\d{1,3}\s*[.)]\s*[^<>]+)</(?:strong|b)>\s*</p>", re.I)
+
+
+def units(text):
+    return {f"#{floor}-{unit}".upper() for floor, unit in UNIT.findall(text)}
+
+
 def branch_section(post, a, it, ad, body):
     name = norm(it["name"])
-    if len(a["items"]) == 1 and name in norm(post["title"] + " " + post["url"]):
-        return body
-    headings = list(HEADING.finditer(post["html"]))
+    source = BOLD_HEADER.sub(r"<h3>\1</h3>", post["html"])
+    headings = list(HEADING.finditer(source))
+    titles = [plain(h[1]) for h in headings]
+    codes = set(POSTAL.findall(body))
     for i, h in enumerate(headings):
-        heading = norm(re.sub(r"^\s*\d+\s*[.)-]?\s*", "", plain(h[1])))
-        if heading != name:
+        if norm(NUMBERED.sub("", titles[i])) != name:
             continue
-        end = headings[i+1].start() if i+1 < len(headings) else len(post["html"])
-        section = plain(post["html"][h.end():end])
-        if ad["postal"] in section:
+        end = headings[i+1].start() if i+1 < len(headings) else len(source)
+        section = plain(source[h.end():end])
+        section_codes = set(POSTAL.findall(section))
+        section_units = units(section)
+        if ad["unit"] and section_units and ad["unit"].upper() not in section_units:
+            continue
+        if section_codes == {ad["postal"]} or (
+            codes == {ad["postal"]} and ad["unit"] and ad["unit"].upper() in section_units
+        ):
             return section
+    # A mall guide can yield just one parsed address (the mall's footer).
+    # Never use the guide body as if it described that single venue.
+    if (len(a["items"]) != 1 or len(it["addrs"]) != 1 or (codes and codes != {ad["postal"]})
+            or sum(bool(NUMBERED.match(t)) for t in titles) >= 2
+            or GUIDE.search(post["title"]) or len(units(body)) > 1):
+        return ""
+    title_match = name in norm(plain(post["title"]))
+    slug_match = name in norm(post["url"])
+    opening_match = any(name in norm(t) for t in titles[:2])
+    # SethLui keeps a reviewed outlet's full address in structured venue
+    # metadata outside the WordPress body. Both title and slug must then agree.
+    if (title_match and slug_match) or (codes and slug_match and opening_match):
+        return body
     return ""
 
 
@@ -85,6 +115,8 @@ def save(filename, columns, rows):
 
 
 def main():
+    if not (CACHE / "parsed/eatbook.jsonl").is_file() or not (CACHE / "posts/eatbook.jsonl").is_file():
+        raise SystemExit("The parsed archive and original publisher posts are required.")
     places = read(ROOT / "research/singapore-food/derived/places.tsv")
     branch = defaultdict(list)
     for p in places:
@@ -104,6 +136,8 @@ def main():
         name = place_names[d["place_id"]]
         if name in bad_names or (name, norm(d["dish"])) in bad_pairs:
             ambiguous.add((d["place_id"], d["article_id"], d["dish"], "publisher attribution rejected in eye check"))
+    fit_rows = read(ROOT / "research/singapore-food/derived/dishes.tsv")
+    verified = set()
     result = {}
     for path in sorted((CACHE / "parsed").glob("*.jsonl")):
         original = CACHE / "posts" / path.name
@@ -147,6 +181,18 @@ def main():
                 if it["how"] == "title" and name not in norm(a["url"].split("/")[-2]):
                     continue
                 section = branch_section(post, a, it, ad, body)
+                if not section:
+                    continue
+                aid = articles[a["url"]]["article_id"]
+                for dish, amount, mark, note in it["prices"]:
+                    # The legacy extractor always reads a parenthesised price after the dish.
+                    # Recheck the same pair in this branch section, including ranges and sizes.
+                    value = re.escape(f"{amount:g}") + (r"(?:\.0{1,2})?" if amount == int(amount) else r"0?")
+                    scope_price = re.compile(r"(?<!\w)" + re.escape(dish) + r"\s*[([]([^()\[\]]{0,100})[)\]]", re.I)
+                    for match in scope_price.finditer(section):
+                        if "$" in match[1] and re.search(r"(?<![.\d])" + value + r"(?![.\d])", match[1]):
+                            verified.add((p["id"], aid, norm(dish)))
+                            break
                 for dish, amount, mark, quote in extra_items(section):
                     if (name, norm(dish)) in bad_pairs:
                         continue
@@ -161,13 +207,18 @@ def main():
                         continue
                     val = re.escape(f"{amount:g}") + (r"(?:\.0{1,2})?" if amount == int(amount) else r"0?")
                     pat = re.compile(r"(?<!\w)" + re.escape(dish) + r"\s*\(\s*S?\$\s*" + val + r"\s*" + re.escape(mark) + r"\s*\)", re.I)
-                    spans = list(pat.finditer(body))
+                    spans = list(pat.finditer(section))
                     if len(spans) != 1:
                         continue
                     row = (p["name"], p["postal"], p["unit"], dish, f"{amount:.2f}", mark, a["published"], a["url"], spans[0][0])
                     key = (p["id"], norm(dish))
                     if key not in result or row[6:8] > result[key][6:8]:
                         result[key] = row
+    already_flagged = {(pid, aid, norm(dish)) for pid, aid, dish, _ in ambiguous}
+    for d in fit_rows:
+        key = d["place_id"], d["article_id"], norm(d["dish"])
+        if key not in verified and key not in already_flagged:
+            ambiguous.add((key[0], key[1], d["dish"], "dish and amount unconfirmed in branch-specific publisher section"))
     save("quoted_prices.tsv", ["name","postal","unit","dish","sgd","mark","published","url","quotation"], result.values())
     save("ambiguous_prices.tsv", ["place_id","article_id","dish","reason"], ambiguous)
 
