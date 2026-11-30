@@ -3452,6 +3452,26 @@ $$”
 - [Anton Deitmar, Remarks on zeta functions and K-theory over F1, 2006, arXiv:math/0605429](https://arxiv.org/abs/math/0605429)
 - [Graeme Segal, Categories and cohomology theories, Topology 13 (1974) 293–312](https://doi.org/10.1016/0040-9383(74)90022-6)
 
+### Remembering the tensor product makes quasi-coherent sheaves a full invariant of a scheme
+
+**Remember:** The ring is the endomorphisms of the unit; the tensor category remembers the gluing too.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14A15 (Schemes and morphisms), 18M05, 14A30. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** For a scheme X let QCoh(X) be the category of quasi-coherent sheaves with its tensor product; for X = Spec A it is the category of A-modules. Regard QCoh(X) as a symmetric monoidal presentable abelian category, and take as maps the functors that preserve colimits and the tensor product.
+
+**Problem.** On quasi-compact quasi-separated schemes the functor X ↦ QCoh(X) is fully faithful: maps of schemes Y → X are the same as tensor functors QCoh(X) → QCoh(Y) that preserve colimits (Brandenburg–Chirvasitu). Stefanich extended this to quasi-compact quasi-separated Artin stacks with affine diagonal. By contrast, the ring of global functions cannot tell the projective line from a point.
+
+**How the definition helps.** With the tensor product kept, the structure sheaf is the unit object and its endomorphisms are the global functions, so the category contains the ring and much more (our own). An affine scheme is recovered because the category of A-modules with its tensor product determines A; the theorem extends this to glued objects (our own). The work is in the proof that every tensor functor is pullback along a map, which uses the quasi-compact and quasi-separated hypotheses (our own; the notes only cite the theorems). This is the first step on the way to Stefanich rings: replace a ring by a category with a tensor product, and then by a string of such categories, one for each level.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “we can fully capture the geometry of (qcqs) schemes”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [M. Brandenburg and A. Chirvasitu, Tensor functors between categories of quasi-coherent sheaves, Journal of Algebra 399 (2014) 675–692](https://doi.org/10.1016/j.jalgebra.2013.09.050)
+- [G. Stefanich, Tannaka duality and 1-affineness, arXiv:2311.04515 (2023)](https://arxiv.org/abs/2311.04515)
+
 ### Treat Spec A as a locale or ∞-topos, not a topological space
 
 **Remember:** Keep the lattice of opens of Spec A; forget whether it has enough points.
@@ -3700,6 +3720,24 @@ $$”
 
 - [B. Toën, Derived algebraic geometry, EMS Surv. Math. Sci. 1 (2014) 153–240](https://doi.org/10.4171/EMSS/4)
 
+### Affineness of a map of Gestalten can be checked on a cover
+
+**Remember:** Glue the rings by a limit, level by level, and the algebra glues with them.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18F20, 14G22. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A map X′ → X of Gestalten is a cover (an effective epimorphism) if X is the colimit of the Čech nerve of the map: X′, the fibre product of X′ with itself over X, and so on. No topology is chosen; this is the tautological topology. A map Y → X is n-affine if Y is given over X by one commutative algebra in the category O(X)<sub>n+1</sub>.
+
+**Problem.** Let X′ → X be a cover. A map f: Y → X is n-affine if and only if its base change to X′ is n-affine; the same holds for n-prim, n-proper, n-suave and n-étale. For example, let X be the closed unit disc of dimension 2 over ℚ<sub>p</sub>, seen as a Gestalt over the solid p-adic numbers, and let U be the part where \|x<sub>1</sub>\| ≥ 1/p or \|x<sub>2</sub>\| ≥ 1/p. Then U is not affinoid, since it has cohomology in degree 1, but as a Gestalt U is 0-affine, given by the nonconnective E<sub>∞</sub>-algebra of its global functions.
+
+**How the definition helps.** A countable colimit of Gestalten is a countable limit of Stefanich rings, and that limit is computed level by level. So the mth category of O(X) is the limit of the mth categories over the Čech nerve, and a compatible family of commutative algebras on the nerve is a commutative algebra in the limit. That is the proof for n-affine; the other cases use that the adjoints commute with base change. For schemes with the fpqc topology, the same statement for affine maps is a theorem of descent theory (our own), and in rigid geometry there is no good notion of affine map at all. In the example, three rational subsets cover X, and U meets each of them in an affinoid set or the empty set. That such classical covers are covers of Gestalten comes from the map from analytic stacks to Gestalten (our own).
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “the properties of morphisms introduced above are local with respect to the tautological topology.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
 ### An exact Liouville form makes shifted cotangent stacks closed by construction
 
 **Remember:** An exact form needs no closing homotopies.
@@ -3717,6 +3755,79 @@ $$”
 **Sources:**
 
 - [Damien Calaque, Shifted cotangent stacks are shifted symplectic, Ann. Fac. Sci. Toulouse Math. 28 (2019) 67–90](https://doi.org/10.5802/afst.1593)
+
+### Asking affineness at every level makes the diagonal lower it by exactly one
+
+**Remember:** One step to the diagonal, one level less of affineness.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14A20, 18N65. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A map f: Y → X of Gestalten is n-affine if Y is given over X by one commutative algebra in the category O(X)<sub>n+1</sub>, with all higher levels of O(Y) its iterated module categories. In the literature, 1-affineness (Gaitsgory) is a statement about one level only: sheaves of categories on Y are the modules over the category of quasi-coherent sheaves. The definition for Gestalten asks the same at every higher level.
+
+**Problem.** Let f be a map of Gestalten that is n-proper. Then f is (n+1)-affine if and only if its diagonal is n-affine. For example, over the rational numbers the classifying object Bⁿ⁺¹(ℤ/2) is not n-affine for any n ≥ 0.
+
+**How the definition helps.** With affineness asked at every level, the notion is stable under base change and diagonals, so the statement can be an equivalence and can be used in an induction (our own). One direction is a short lemma: a map that is (n+1)-affine and n-prim and has an (n+1)-affine section is n-affine. The other direction is where the work is; it uses that the map from Y to its (n+1)-affine truncation is surjective. The result extends theorems of Gaitsgory on 1-affineness and results in Stefanich's thesis. The example follows by induction from the fact that B(ℤ/2) is not 0-affine: over ℚ its algebra of functions is just ℚ, as for a point, because 2 is invertible.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “passing to the diagonal drops the level of affineness by precisely one”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [D. Gaitsgory, Sheaves of categories and the notion of 1-affineness, in Stacks and Categories in Geometry, Topology, and Algebra, Contemporary Mathematics 643 (2015) 127–225](https://doi.org/10.1090/conm/643/12899)
+
+### Asking every diagonal to be prim gives proper maps a cancellation rule
+
+**Remember:** Proper means prim, with the diagonal prim, and its diagonal prim, and so on.
+
+*Rules out counterexamples.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14A20, 18N65. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A map f: A → B of Stefanich rings is n-prim if pushforward along f is a right adjoint to pullback inside the higher categories of A, from level n+1 on. It is n-proper if f and all its iterated diagonals (the multiplication map from B ⊗<sub>A</sub> B to B, then the diagonal of that map, and so on) are n-prim.
+
+**Problem.** Let f: A → B be n-proper and let g: B → C be any map. Then g is n-proper if and only if the composite A → C is n-proper, and the same holds with n-prim in place of n-proper. Also n-proper maps are stable under base change and under countable colimits. The diagonals are needed: the notes state, without proof, that the de Rham stack of a variety over a field of characteristic 0 is 0-prim over the field, but its diagonal is not 0-prim.
+
+**How the definition helps.** The diagonals are in the definition because the proof needs them. The map g factors as B → B ⊗<sub>A</sub> C → C. The first map is a base change of A → C. The second is a base change of the diagonal of f. So g is prim once the composite and the diagonal of f are prim, and the diagonal of f is prim by definition. Separated morphisms of schemes have the same cancellation rule for the same reason (our own comparison). The work is in the stability of n-prim maps under base change and composition. An n-affine, countably presented map is n-proper, because n-affine maps are stable under diagonals.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “the notion of n-prim is not stable under passing to diagonals”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### Asking every diagonal to be suave keeps étale Stefanich algebras closed under countable limits
+
+**Remember:** Étale means suave, with the diagonal suave, and its diagonal suave, and so on.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18N65, 18B25. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A map of Stefanich rings is n-suave if pullback has a left adjoint inside the higher categories from level n+1 on, with one more adjoint for the coalgebra that results. The map is n-étale if it and all its iterated diagonals are n-suave.
+
+**Problem.** Every countable limit of n-étale algebras over a Stefanich ring A is n-étale over A, and base change commutes with these limits. So the n-étale Gestalten (Stefanich rings with the arrows reversed) over a base are closed under countable gluing; this is the key step in the theorem that they form a countable version of an ∞-topos, a category that behaves like a category of sheaves. Every bi-countably presented fpqc stack is 1-étale, so in practice one fixed small n is enough.
+
+**How the definition helps.** A limit of suave algebras is suave, but a topos also needs fibre products, and the fibre product of two maps involves their diagonals. With the diagonals in the definition, the proof shows two things: every map between n-étale Gestalten over the base is n-suave, and functions on a fibre product are the tensor product of the functions (a Künneth formula). Then the condition on diagonals holds for the limit too. The work is in that proof, which goes by descent from representable objects. Étale maps also have a cancellation rule: if f is n-étale, then g is n-étale if and only if the composite of f and g is n-étale.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “Any countable limit of n-étale Stefanich A-algebras is itself n-étale over A.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### Asking for the right adjoint inside the next level makes proper base change automatic
+
+**Remember:** An adjunction inside a 2-category survives every 2-functor.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18N10, 14F08. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let f: A → B be a map of Stefanich rings. At each level, pullback is a functor from A<sub>m</sub> to B<sub>m</sub>, and it has a right adjoint, pushforward, as a plain functor. The map f is n-prim if, for all m ≥ n+1, this adjunction exists inside the higher category A<sub>m+1</sub>: the unit map from 1 to the algebra (B/A)<sub>m</sub>, which is a map between two objects of A<sub>m+1</sub>, has a right adjoint there. Then pushforward preserves colimits and is linear over A<sub>m</sub>.
+
+**Problem.** If f: A → B is n-prim and g: A → C is any map of Stefanich rings, then the base change of f along g is n-prim, and pushforward along f commutes with base change along g at all levels m ≥ n. Composites of n-prim maps are n-prim.
+
+**How the definition helps.** An adjunction inside a 2-category is a unit, a counit and two triangle identities, so every functor of 2-categories carries it to an adjunction. Base change along g is such a functor from A<sub>m+1</sub> to C<sub>m+1</sub>. It sends the adjunction for f to the adjunction for the base change of f, and that is the base change formula. In algebraic geometry, base change and the projection formula for pushforward are separate theorems with hypotheses; here their formal part comes with the definition (our own comparison). The work is in the check that the base-changed algebras again form a Stefanich ring, with each level the endomorphisms of the unit of the next. Every n-affine and countably presented map is n-prim.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “In particular, n-prim maps are stable under base change and composition.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### Blow-ups defined by virtual Cartier divisors commute with every base change
 
@@ -3754,6 +3865,44 @@ $$”
 
 - [Jacob Lurie, Derived Algebraic Geometry XIV: Representability Theorems (2012 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XIV.pdf)
 
+### Countably generated linear categories descend along every faithfully flat cover
+
+**Remember:** Put the countability on the categories, and the covers need none.
+
+*Rules out counterexamples.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14F08, 18F20. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** For an E<sub>∞</sub>-ring A let 1Pr<sub>A</sub> be the category of D(A)-linear categories that are ℵ₁-presentable, with the linear functors that preserve colimits and ℵ₁-compact objects, and let (n+1)Pr<sub>A</sub> be the modules over nPr<sub>A</sub>. The usual definition takes all presentable D(A)-linear categories and all colimit-preserving linear functors.
+
+**Problem.** For every n ≥ 0 the functor A ↦ nPr<sub>A</sub> (with 0Pr<sub>A</sub> = D(A)) is a hypersheaf for the fpqc topology: for every faithfully flat hypercover of A, the category nPr<sub>A</sub> is the limit of the categories on the cover. There is no countability condition on the cover. With the usual definition this fails already for n = 1; the notes cite counterexamples of Zelich and of Aoki.
+
+**How the definition helps.** The size condition moves from the covers to the categories. A faithfully flat map is an ℵ₁-filtered colimit of countably presented faithfully flat maps, and in 1Pr such colimits commute with countable limits, so the theorem reduces to covers that are countably presented. For such covers the proof goes by induction on n. For n = 0 it is descent for modules, in a strong form that also gives descent along the exceptional pullback functors (the right adjoints of pushforward). For n ≥ 1 pullback has a linear left adjoint. For n = 1 the strong form for modules finishes the step; for n ≥ 2 a duality argument reduces it to level n − 1. The work is in the case n = 0, which follows arguments of Mathew.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “we do not need to put it on the fpqc covers”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [A. Mathew, The Galois group of a stable homotopy theory, Advances in Mathematics 291 (2016) 403–541](https://doi.org/10.1016/j.aim.2015.12.017)
+
+### Covers of Gestalten are the descendable maps, by a theorem and not by a choice
+
+**Remember:** A map is a cover when the unit can be built from its pushforward in finitely many steps.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18F10, 55P43. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** A map Y → X of Gestalten is surjective if it is an effective epimorphism: X is the colimit of the Čech nerve of the map. A map is 0-prim if pullback has a right adjoint inside the Stefanich ring at every categorical level above 0, and eventually suave if pullback has suitable left adjoints at all levels above some m. A commutative algebra R in a stable category with a tensor product is descendable (Mathew) if the unit object can be built from objects of the form R ⊗ M by finitely many cofibres, shifts and retracts.
+
+**Problem.** Let X be a 0-prim Gestalt whose category O(X)<sub>1</sub> is stable, and let f: Y → X be 0-prim and eventually suave. Then f is surjective if and only if the pushforward of the unit, an algebra in O(X)<sub>1</sub>, is descendable. For example, over a stable base, the closed immersion of affine schemes defined by a nilpotent ideal is a cover of Gestalten, since Mathew showed that it is descendable.
+
+**How the definition helps.** In scheme theory one first chooses which maps are covers, for example the faithfully flat ones, and then proves descent for them. For Gestalten the covers are fixed by the category, so the question of which maps are covers has a theorem as its answer. Mathew showed that descendable maps satisfy descent for modules; the theorem says that, under the conditions above, they are exactly the covers. The work is in a criterion for suave maps: f is surjective if pullback to Y detects isomorphisms, and, one level down, it is enough that the unit is a retract of an object in the image of the exceptional pushforward from Y. That step uses a lemma on retracts in presentable (∞,2)-categories, and a reduction to the case that f is 0-affine.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “Now we can also relate surjectivity to the notion of descendability of Mathew”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [A. Mathew, The Galois group of a stable homotopy theory, Advances in Mathematics 291 (2016) 403–541](https://doi.org/10.1016/j.aim.2015.12.017)
+
 ### Defining complete modules by orthogonality makes completion a left adjoint
 
 **Remember:** Complete means: only the zero map comes in from a local module.
@@ -3771,6 +3920,42 @@ $$”
 **Sources:**
 
 - [Jacob Lurie, Derived Algebraic Geometry XII: Proper Morphisms, Completions, and the Grothendieck Existence Theorem (2011 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XII.pdf)
+
+### Defining Gestalten as the opposite of Stefanich rings removes the choice of a topology
+
+**Remember:** Every Gestalt is affine, and gluing Gestalten is taking a limit of their rings.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18N65, 18F10. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A Stefanich ring is a sequence A = (A<sub>0</sub>, A<sub>1</sub>, A<sub>2</sub>, …) in which A<sub>n</sub> is a symmetric monoidal presentable (∞,n)-category (for n = 0, a commutative monoid in spaces), and A<sub>n</sub> is identified with the endomorphisms of the unit object of A<sub>n+1</sub>; an ordinary ring R gives (R, D(R), …), with D(R) the derived category of R-modules. The category Gest of Gestalten is the opposite of the category StRing of Stefanich rings, and O(X) is the Stefanich ring of a Gestalt X. This copies the definition of affine schemes as the opposite of commutative rings. For schemes one must then choose a Grothendieck topology (Zariski, étale, fpqc and others) and pass to sheaves in order to glue.
+
+**Problem.** For every Stefanich ring A and every n ≥ 0, the opposite of the category of n-étale A-algebras is a countably (∞,1)-topos, a topos in Lurie's sense in which only countable colimits are asked for (Scholze–Stefanich). Here n-étale means that pullback has well-behaved left adjoints at every categorical level above n, for the map and all its iterated diagonals. So Gestalten that are n-étale over a fixed base can be glued along countable diagrams inside the category, gluing commutes with base change, and the covers are the effective epimorphisms of this topos.
+
+**How the definition helps.** The duality between geometry and algebra holds by definition, as it does for affine schemes. The new point is that no colimits need to be added: a countable colimit of Gestalten is a countable limit of Stefanich rings, which exists and is computed level by level. The work is the theorem that such limits of n-étale algebras stay n-étale and commute with base change. For ordinary commutative rings both statements are very false. The notes name ambidexterity, the agreement of left and right adjoints of pullback one categorical level up, as the key phenomenon. Schemes and stacks map to Gestalten by X ↦ (O(X), D(X), …).
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “it is no longer necessary to choose a Grothendieck topology, or pass to sheaves”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### Defining n-affine maps as an essential image makes them closed under colimits
+
+**Remember:** An n-affine algebra is one algebra at level n; every higher level is its modules.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18N65, 18N70. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let A be a Stefanich ring. A commutative algebra R in the category A<sub>n+1</sub> gives an A-algebra: at the next level take the image in A<sub>n+2</sub> of the category of R-modules in A<sub>n+1</sub>, then do the same again, and so on. This functor from CAlg(A<sub>n+1</sub>) to Stefanich rings under A is fully faithful and is a left adjoint. An A-algebra B is n-affine if it lies in the essential image; then B is known from one algebra, written (B/A)<sub>n</sub>, in A<sub>n+1</sub>.
+
+**Problem.** The n-affine A-algebras are closed under all small colimits, in particular under tensor products. They are also stable under base change, and for maps f: A → B and g: B → C with f n-affine, g is n-affine if and only if the composite A → C is. So n-affine maps are stable under composition, base change and passage to diagonals. If B is n-affine over A, then for every m ≥ n the category B<sub>m+1</sub> is the category of modules over the algebra (B/A)<sub>m</sub> in A<sub>m+1</sub>.
+
+**How the definition helps.** A left adjoint preserves colimits, so the image of a colimit of algebras in A<sub>n+1</sub> is the colimit of the images; the notes call this step clear. Base change follows from a commutative square of such functors. The work is in the proof that the functor is fully faithful (Proposition 6.2). That proof uses that A<sub>n</sub> is the endomorphisms of the unit of A<sub>n+1</sub>, and that a functor of 2-categories keeps adjunctions. The statement about B<sub>m+1</sub> also uses that module categories over countably presented algebras are dualizable. Over the Stefanich ring of a commutative ring k, a 0-affine algebra is a commutative algebra in the derived category D(k), so the notion extends affine morphisms of schemes (our own).
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “In particular, n-affine maps are stable under composition, base change, and passage to diagonals.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### Defining quasi-coherent sheaves as a limit of module categories makes pullback automatic
 
@@ -3900,6 +4085,25 @@ $$”
 
 - [Jacob Lurie, Spectral Algebraic Geometry (2018 preprint)](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf)
 
+### From sheaves of categories upward, the Künneth formula holds for all countably glued stacks
+
+**Remember:** One level up all maps are étale; two levels up all maps are proper.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14F08, 14A20. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** For a commutative ring A let D(A) be its derived category, let 1Pr<sub>A</sub> be the category of D(A)-linear presentable categories, and let (n+1)Pr<sub>A</sub> be the modules over nPr<sub>A</sub>. These satisfy descent for faithfully flat covers. So for a stack X one defines nPr<sub>X</sub> as the limit over the affine schemes that map to X; 1Pr<sub>X</sub> is the category of sheaves of categories on X. The string (O(X), D(X), 1Pr<sub>X</sub>, 2Pr<sub>X</sub>, …) is the Stefanich ring of X.
+
+**Problem.** Let Y → X ← Y′ be maps of fpqc stacks that are countable colimits of affine schemes. For n ≥ 2 the tensor product of (n−1)Pr<sub>Y</sub> and (n−1)Pr<sub>Y′</sub> over nPr<sub>X</sub> is (n−1)Pr of the fibre product Y ×<sub>X</sub> Y′. So the functor from such stacks to Gestalten (Stefanich rings with the arrows reversed) preserves fibre products and countable colimits. The notes point out that the same formula for D, or for functions, needs strong assumptions on Y and Y′.
+
+**How the definition helps.** The reason is a gain of adjoints with the level. For a bi-countably presented map f (over each affine scheme, a countable colimit of countably presented affine schemes), pullback on nPr has a linear left adjoint when n ≥ 1, and when n ≥ 2 this left adjoint is also the right adjoint (Theorem 5.2). A pushforward that is linear and commutes with base change gives the Künneth formula by the formal argument of six-functor formalisms. General maps of countable colimits of affines are approximated by bi-countably presented ones, and the properties pass to the limit (Corollary 5.4). The work is in the affine case and in the descent theorem, which rests on arguments of Mathew. The slogan is that everything becomes affine after enough categorification. It is not literally true: the stack BⁿG<sub>m</sub> is n-affine and not (n−1)-affine.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “Thus, for n ≥ 1 “all maps are étale”, while for n ≥ 2 “all maps are proper”.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [D. Gaitsgory, Sheaves of categories and the notion of 1-affineness, in Stacks and Categories in Geometry, Topology, and Algebra, Contemporary Mathematics 643 (2015) 127–225](https://doi.org/10.1090/conm/643/12899)
+
 ### Hochschild homology is functions on the derived self-intersection of the diagonal
 
 **Remember:** Intersect the diagonal with itself using the derived fibre product.
@@ -3918,6 +4122,25 @@ $$”
 
 - [Bertrand Toën, Gabriele Vezzosi, S¹-equivariant simplicial algebras and de Rham theory, 2009, arXiv:0904.3256](https://arxiv.org/abs/0904.3256)
 - [David Ben-Zvi, David Nadler, Loop spaces and connections, Journal of Topology 5 (2012), arXiv:1002.3636](https://arxiv.org/abs/1002.3636)
+
+### In Gestalten the de Rham stack is the 0-truncation of the variety
+
+**Remember:** Nilpotent directions are homotopy, and truncation removes them.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14F40, 14F10. arXiv math.AG. Level 4: research.
+
+**Definition.** Let X be a variety over a field k of characteristic 0. Its de Rham stack X<sub>dR</sub> is the stack made from the functor that sends a k-algebra R to X(R<sub>red</sub>), where R<sub>red</sub> is R modulo its nilpotent elements; quasi-coherent sheaves on X<sub>dR</sub> are D-modules on X. In an (∞,1)-topos every object X has a 0-truncation π<sub>0</sub> X, the universal map from X to an object with no higher homotopy. Here X is regarded as a Gestalt over the Gestalt of the derived category D(k).
+
+**Problem.** The map X → X<sub>dR</sub> identifies X<sub>dR</sub> with the 0-truncation π<sub>0</sub> X in Gestalten.
+
+**How the definition helps.** In Gestalten a closed immersion defined by a nilpotent ideal is a cover, because Mathew showed that it is descendable, and descendable maps are covers. So X → X<sub>dR</sub> is surjective: every point of X<sub>dR</sub> lifts to X after such a cover. In the same way X maps onto the formal completion of the diagonal in X × X. That completion is a sub-Gestalt of X × X, so the 0-truncation of X is the quotient of X by it, and this quotient is X<sub>dR</sub>. With the fpqc topology on schemes, a nilpotent immersion is not a cover, so the de Rham stack is a separate construction there (our own). The work is in the descendability of nilpotent immersions and in the theorem that descendable maps are covers of Gestalten.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “identifies X<sub>dR</sub> as the 0-truncation X<sub>dR</sub> = π<sub>0</sub> X in Gestalten”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [A. Mathew, The Galois group of a stable homotopy theory, Advances in Mathematics 291 (2016) 403–541](https://doi.org/10.1016/j.aim.2015.12.017)
 
 ### In K-theory, the virtual class is the class of the structure sheaf
 
@@ -3955,6 +4178,24 @@ $$”
 **Sources:**
 
 - [Jacob Lurie, Derived Algebraic Geometry XIV: Representability Theorems (2012 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XIV.pdf)
+
+### Keeping every categorical level tells B²G<sub>m</sub> apart from a point
+
+**Remember:** A stack that hides at level n shows itself at level n+1.
+
+*Rules out counterexamples. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14A20, 14D23. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** The Stefanich ring of a stack X is the whole string (O(X), D(X), 1Pr<sub>X</sub>, 2Pr<sub>X</sub>, …): functions, quasi-coherent sheaves, sheaves of categories, sheaves of 2-categories, and so on. Earlier proposals for geometry built on categories keep one level only, usually D(X) with its tensor product.
+
+**Problem.** A map between countably presented presheaves on analytic rings becomes an isomorphism of analytic stacks if and only if it gives an isomorphism of Stefanich rings; the notes state this as a Fact. No fixed level is enough. Over a field k, with the étale topology, pullback along the map from B²G<sub>m</sub> to a point is an equivalence on quasi-coherent sheaves, and pullback along the map from B³G<sub>m</sub> to a point is an equivalence on sheaves of categories.
+
+**How the definition helps.** The stack BⁿG<sub>m</sub> carries a canonical invertible sheaf of linear (∞,n−1)-categories, the analogue of the tautological line bundle on BG<sub>m</sub>. It is an object of (n−1)Pr<sub>X</sub>, and the notes show for n = 2 and 3 that the levels below do not see BⁿG<sub>m</sub>. So any fixed finite number of levels misses some stack, and the definition must keep them all. With all levels kept, the passage from geometry to algebra loses no isomorphisms; the notes state this as a Fact and do not prove it there. The stack B²G<sub>m</sub> occurs in practice: a map from a scheme X to it is a class in H²(X, G<sub>m</sub>), which for regular X is a Brauer class.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “the only possibility to reflect all geometric objects in terms of (higher) algebra”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### Keeping the tensor product lets perfect complexes recover the scheme
 
@@ -3994,6 +4235,42 @@ $$”
 
 - [Jacob Lurie, Derived Algebraic Geometry V: Structured Spaces, 2009, arXiv:0905.0459](https://arxiv.org/abs/0905.0459)
 
+### On Gestalten, a line bundle with trivial swap is locally trivial
+
+**Remember:** Even shifts of the unit are trivial on a periodic cover; only the sign of the swap survives.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 14C22, 55P43. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Work over the Gestalt of the derived category D(ℚ). The Picard object Pic sends a Gestalt Y to the space of invertible objects of the level-one category of O(Y), the “line bundles” on Y. For a line bundle L, the exchange of the two factors of L ⊗ L is an automorphism of square 1; this gives a map from Pic to μ<sub>2</sub>, the group of square roots of 1.
+
+**Problem.** The maps from the classifying object of G<sub>m</sub> to Pic and from Pic to μ<sub>2</sub> form a fibre sequence of sheaves of spectra on Gestalten over D(ℚ). So a line bundle whose swap is the identity is trivial on a cover. For example, the shifted complex ℚ\[2n\] is a locally trivial line bundle, and ℚ\[1\] is not.
+
+**How the definition helps.** Let L have trivial swap. Then the symmetric groups act trivially on the tensor powers of L, so the sum B of all tensor powers of L, positive and negative, is a commutative algebra, and L becomes trivial over B. The map from the Gestalt of B to the base is a cover because the unit splits off B. In scheme theory this cover is not available: for the Zariski or fpqc topology on Spec ℚ, the complex ℚ\[2\] is an invertible object that no cover makes trivial (our own). The covers of Gestalten are fixed by the category, and they include this periodic algebra. The work is in the criterion that a split unit gives a cover, and in the vanishing of the symmetric group actions, which uses that the base is rational.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “However, the proof shows that for even n, these classes are locally trivial in Gestalten.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### Open and closed immersions of Gestalten are coidempotent coalgebras and idempotent algebras
+
+**Remember:** A closed piece is an algebra with A ⊗ A = A; the open complement is what is left of the unit.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18M05, 18N65. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A map Y → X of Gestalten is an injection if its diagonal Y → Y ×<sub>X</sub> Y is an isomorphism. An open immersion is a 0-étale injection, and a closed immersion is a 0-proper injection; 0-étale and 0-proper ask that pullback has suitable left or right adjoints at every categorical level, for the map and all its diagonals. An idempotent algebra in a category with a tensor product is a commutative algebra A whose multiplication A ⊗ A → A is an isomorphism, and a coidempotent coalgebra C is one whose comultiplication C → C ⊗ C is an isomorphism.
+
+**Problem.** The n-proper injections into a Gestalt X correspond exactly to the idempotent algebras in the category O(X)<sub>n+1</sub>, and the n-étale injections correspond exactly to the coidempotent coalgebras. Let C be the coalgebra of an n-étale injection Y → X, and suppose that n ≥ 1 or that O(X)<sub>1</sub> has a zero object. Then the cofibre A of C → 1 is an idempotent algebra, and its Gestalt is the complement of Y in X: the maps S → X with S ×<sub>X</sub> Y empty.
+
+**How the definition helps.** For an injection the diagonal is an isomorphism, so the conditions on diagonals hold automatically: n-étale is the same as n-suave, and n-proper is the same as n-prim and as n-affine. The tensor square of the algebra of Y over X describes Y ×<sub>X</sub> Y, which is Y, so the algebra is idempotent; the same argument works for the coalgebra. For the complement, A ⊗ C = 0, so a map S → X factors through the Gestalt of A exactly when C vanishes on S, that is, when S misses Y. The work is in the converse: every coidempotent coalgebra comes from an injection. For schemes, open subsets come from a topology on a set of points; here they are described by algebra alone (our own).
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “An open immersion of Gestalten is a 0-étale injection.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
 ### Over an E∞-ring, the monoid ring on ℕ is a flat polynomial ring and the free algebra is not
 
 **Remember:** The free algebra on one generator carries all the symmetric groups; the monoid ℕ carries none.
@@ -4011,6 +4288,42 @@ $$”
 **Sources:**
 
 - [Jacob Lurie, Spectral Algebraic Geometry (2018 preprint)](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf)
+
+### Suave maps of Stefanich rings make limits commute with base change
+
+**Remember:** A suave algebra has a coalgebra behind it, and limits of algebras are colimits of coalgebras.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18N10, 18N65. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A map f: A → B of Stefanich rings is n-suave if, for all m ≥ n+1, the unit map from 1 to the algebra (B/A)<sub>m</sub> has a left adjoint inside the higher category A<sub>m+1</sub>, and the counit of the coalgebra that these left adjoints produce has a right adjoint. The coalgebra is the image of the unit under the left adjoint of pullback one level up. Its dual is the algebra (B/A)<sub>m</sub>, and it plays the part of homology (our own gloss).
+
+**Problem.** A countable limit of n-suave A-algebras is n-suave. For every map A → C of Stefanich rings, base change from A to C commutes with countable limits of n-suave A-algebras. The notes remark that such statements are very false for ordinary commutative rings; for example, a tensor product does not commute with infinite products (our own example).
+
+**How the definition helps.** For a suave algebra, base change is computed on the coalgebra: pull the coalgebra back and then take the dual. A limit of algebras corresponds to a colimit of coalgebras, and pullback functors preserve colimits. So the limit commutes with base change because, on the coalgebra side, it is a colimit. The work is in a lemma on presentable (∞,2)-categories: a map into a countable limit has a left adjoint when each component has one, and that left adjoint is the colimit of the component adjoints. In geometric terms, a countable colimit of n-suave Gestalten over X is again n-suave and commutes with pullback.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “At the level of usual commutative rings, such statements are very false.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### The affine line of Gestalten represents the functions at level zero
+
+**Remember:** A map to the affine line is a function, because the free algebra on x maps to any element.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 55P43, 18N70. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Over a base Gestalt X = Gest(A), the affine line A¹ is the 0-affine Gestalt of the free commutative (E<sub>∞</sub>-) algebra on one generator x over A<sub>0</sub>; 0-affine means that it is given by one commutative algebra at the lowest level. A second version, G<sub>a</sub>, is the Gestalt of the polynomial algebra over A<sub>0</sub>. The multiplicative versions GL<sub>1</sub> and G<sub>m</sub> are defined in the same way with x made invertible.
+
+**Problem.** For every Gestalt Y over X, the maps from Y to A¹ over X form the space O(Y)<sub>0</sub> of level-zero functions on Y, and the maps to GL<sub>1</sub> form its invertible elements. Both A¹ and G<sub>a</sub> are 0-affine, and hence 0-proper and 1-étale. Over ℚ the two versions agree. Over ℤ they differ: the free E<sub>∞</sub>-algebra on x contains the group homology of all symmetric groups.
+
+**How the definition helps.** A map of commutative algebras out of the free algebra on x is a choice of one element; that is the definition of free. A map from Y to a 0-affine Gestalt over X is the same as a map from its algebra to the level-zero algebra of Y over X, because the functor from algebras to Stefanich rings is left adjoint to taking that level-zero algebra. So the statement is the universal property, read in Gestalten. The other choice, the polynomial algebra G<sub>a</sub>, represents this functor only after base change to ℚ (our own). The two differ because, in homotopy theory, a strictly commuting polynomial variable is not free: in the free E<sub>∞</sub>-algebra the part of degree n is the homotopy orbits of the symmetric group Σ<sub>n</sub>.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “After base change to Q, the two versions of the polynomial algebra agree.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### The cotangent complex of a map of E∞-rings detects equivalences above π₀
 
@@ -4048,6 +4361,24 @@ $$”
 
 **Sources:** none listed.
 
+### The real number object of Gestalten is sheaves on the real line
+
+**Remember:** Build the reals by Cauchy sequences inside the topos, and get the real line as a space.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18B25, 26E40. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Every topos with an object of natural numbers has an object of Cauchy real numbers: the object of Cauchy sequences of rational numbers with a fixed rate of convergence, divided by the null sequences, all formed inside the topos. Work in Gestalten over the Gestalt of D(𝕊), the category of modules over the sphere spectrum. A space T such as ℝ gives the 1-affine Gestalt whose level-one category is the category of sheaves on T with values in D(𝕊); 1-affine means that the Gestalt is determined by that category.
+
+**Problem.** The object of Cauchy real numbers in Gestalten over D(𝕊) is the Gestalt of the category of sheaves on the real line ℝ with values in D(𝕊). It is 1-affine, and it is the image of ℝ under the functor from light condensed anima to Gestalten.
+
+**How the definition helps.** The theorem can be stated because Gestalten form a topos, in which the construction of the real numbers makes sense, and because a category of sheaves is the level-one part of a Stefanich ring. The internal object of Cauchy sequences is the Gestalt of sheaves on the space of Cauchy sequences, a closed part of a countable product of 1-affine Gestalten. Its map to the real line is surjective, because a cover of ℝ by Cantor sets factors through it, and the fibre over 0 is the object of null sequences. The work is in the descendability of the pushforward along this cover, which the notes check with a criterion of Clausen. It needs the stable base D(𝕊): over the base of spaces, the notes do not know whether the map is surjective.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “As an important example, we can identify the internal real number object.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
 ### Torsion modules and complete modules over an E∞-ring form equivalent categories
 
 **Remember:** Torsion and complete are the two orthogonals of local, so they match.
@@ -4066,6 +4397,24 @@ $$”
 
 - [W. G. Dwyer and J. P. C. Greenlees, Complete modules and torsion modules, American Journal of Mathematics 124 (2002) 199–220](https://doi.org/10.1353/ajm.2002.0001)
 - [Jacob Lurie, Derived Algebraic Geometry XII: Proper Morphisms, Completions, and the Grothendieck Existence Theorem (2011 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XII.pdf)
+
+### Working over D(k), not its connective part, makes Zariski covers into covers of Gestalten
+
+**Remember:** To glue from open pieces you need a shift, and only a stable category has one.
+
+*Rules out counterexamples.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18G80, 18F10. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let k be a field. The base Gestalt can be the Gestalt of the full derived category D(k), which is stable, or the Gestalt of its connective part D<sub>≥0</sub>(k), the complexes in non-negative homological degrees. A map of Gestalten is surjective if it is an effective epimorphism.
+
+**Problem.** Cover the affine line Spec k\[T\] by the two open sets where T ≠ 0 and where T ≠ 1. Over D<sub>≥0</sub>(k), the map from the disjoint union of the two Gestalten to the Gestalt of k\[T\] is not surjective. After base change to D(k) it is surjective.
+
+**How the definition helps.** For a surjection of this kind, the objects pushed forward from the cover must generate the target category under colimits. The module k\[T\] receives no nonzero map from a connective module over either of the two localized rings, so no colimit of such modules is k\[T\]. In D(k) the module k\[T\] is the fibre of a map between such modules, and in a stable category a fibre is a shifted cofibre, hence a colimit (our own gloss). So the choice of the base decides the outcome: over the stable base, the fpqc descent theorem shows that Zariski covers, and fpqc covers in general, become covers of Gestalten. The work is in that descent theorem, essentially due to Mathew, and in the criterion for surjectivity. Most later examples in the notes are over a stable base.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “Zariski covers are not usually covers in D<sub>≥0</sub>(k)”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### Étale maps of E∞-rings are determined by what they do on π₀
 
@@ -4934,6 +5283,24 @@ $$”
 - [S. Mukai, Duality between D(X) and D(X̂) with its application to Picard sheaves, Nagoya Mathematical Journal 81 (1981) 153–175](https://doi.org/10.1017/S002776300001922X)
 - [D. Huybrechts, Fourier–Mukai Transforms in Algebraic Geometry, Oxford University Press (2006)](https://doi.org/10.1093/acprof:oso/9780199296866.001.0001)
 
+### Covers for a six-functor formalism are covers of Gestalten
+
+**Remember:** Descent for sheaves with compact support is surjectivity after transmutation.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18F10, 14A30. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let D be a six-functor formalism on a category C, and let \[X\]<sub>D</sub> be the transmutation of X, a Gestalt whose level-one category is D(X). A family of maps Y<sub>i</sub> → X satisfies universal !-descent if, after every pullback, D(X) is the limit of the categories D on the Čech nerve of the family, taken along the exceptional pullback functors.
+
+**Problem.** If a family Y<sub>i</sub> → X satisfies universal !-descent, then the map from the disjoint union of the Gestalten \[Y<sub>i</sub>\]<sub>D</sub> to \[X\]<sub>D</sub> is an effective epimorphism. So the transmutation extends to the countably presented sheaves for the D-topology, the Grothendieck topology that Scholze's earlier six-functor lectures attach to D, and the extension preserves countable colimits and finite limits.
+
+**How the definition helps.** A 1-étale map of Gestalten is surjective exactly when a certain colimit over its Čech nerve, formed in the level-two category, is the unit. For a transmutation the level-two category is the category of kernels, which is generated by the objects that come from C. Testing the colimit against these objects gives the !-descent condition, so !-descent gives a cover. For an uncountable family, the unit is countably compact, so a countable subfamily already gives a cover. The work is in the general criterion for surjectivity of suave maps. The D-topology was first introduced as extra structure for each D; the notes remark that it was secretly the canonical topology of Gestalten.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “one was actually secretly already seeing the canonical topology on Gestalten.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
 ### Defining Hochschild homology through the category makes Hodge diagonals derived invariants
 
 **Remember:** An invariant of the category cannot tell derived equivalent varieties apart.
@@ -4989,6 +5356,25 @@ $$”
 **Sources:**
 
 - [Paul Seidel and Richard Thomas, Braid group actions on derived categories of coherent sheaves, Duke Mathematical Journal 108 (2001) 37–108](https://doi.org/10.1215/S0012-7094-01-10812-0)
+
+### Every six-functor formalism is quasi-coherent sheaves on a Gestalt
+
+**Remember:** Build the Gestalt whose level-one category is D(X), then read D back off.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 14A30, 18N65. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A six-functor formalism D on a category C of spaces gives each X a presentable category D(X) with a tensor product, with pullbacks and with pushforwards with compact support, and these satisfy base change. Its category of kernels K<sub>D</sub> has the objects of C as objects and D(X × Y) as the category of maps from X to Y. The transmutation of X is the Gestalt \[X\]<sub>D</sub> of the Stefanich ring (D(X), K<sub>D,X</sub>, …), where K<sub>D,X</sub> is the category of kernels over X and the higher terms repeat the construction. The construction is due to Stefanich.
+
+**Problem.** The functor X ↦ \[X\]<sub>D</sub> from C to Gestalten preserves finite limits. For every map f in C, the map \[f\]<sub>D</sub> is 1-étale and 1-proper. The level-one category of functions on \[X\]<sub>D</sub> is D(X), with its pullbacks and its tensor product. So the pullback and tensor part of D is the composite of the transmutation and the functor that takes a Gestalt to its level-one category, its “quasi-coherent sheaves”.
+
+**How the definition helps.** The Stefanich ring is built with D(X) at level one, so the last statement holds by construction. Before, such factorizations were found one formalism at a time, for example D-modules through the de Rham stack (our own example). With Gestalten as the geometric objects, the factorization always exists and involves no choice. The work is in showing that the iterated categories of kernels form a Stefanich ring and that fibre products go to fibre products. The second point needs the higher levels, because a Künneth formula can fail at the level of kernels. Whether the !-functors can also be read off the Gestalt is only partly answered in the notes.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “in fact completely canonical, when taking Gestalten as the notion of geometric objects”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+- [G. Stefanich, Categorification of sheaf theory, arXiv:2511.09553 (2025)](https://arxiv.org/abs/2511.09553)
 
 ### Point objects let Dᵇ(X) determine X with ample or anti-ample ω
 
@@ -6033,6 +6419,24 @@ $$”
 **Sources:**
 
 - [Carlo Mazza, Vladimir Voevodsky and Charles Weibel, Lecture Notes on Motivic Cohomology (2006)](https://www.claymath.org/library/monographs/cmim02.pdf)
+
+### Gestalten let motives be stated as a moduli problem of rings
+
+**Remember:** A theory of motives is an affine line: smooth, contractible, and cut into 0 and the units.
+
+*Makes the theorem clean to state or prove. Confidence: low.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14A30, 14D23. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** A Ringgestalt over a Gestalt S is a commutative ring object in Gestalten over S. The stable motivic homotopy theory SH of Morel and Voevodsky is a six-functor formalism on separated schemes of finite type over ℤ, and its transmutation gives a Gestalt \[Spec ℤ\]<sub>SH</sub>. Open and closed immersions and 1-affine maps of Gestalten are defined by adjoints in the Stefanich ring, and cohomologically smooth means 0-suave with an invertible dualizing complex, using the six-functor formalism on Gestalten from the appendix to Lecture IX.
+
+**Problem.** The Gestalt \[Spec ℤ\]<sub>SH</sub> represents the functor that sends a Gestalt S over D(𝕊) to the space of Ringgestalten R over S with two properties. First, R is 1-affine, cohomologically smooth and homologically contractible over S. Second, the zero section is a closed immersion, the inclusion of the units of R is an open immersion, and each of the two is the complement of the other. This is a theorem of Aoki, which the notes announce for his thesis.
+
+**How the definition helps.** SH is the initial six-functor formalism that is stable, satisfies excision and makes the affine line contractible (Drew–Gallauer). The conditions on R say the same things about one ring object: contractible is invariance under the affine line, and the division into 0 and the units is excision (our own reading). The statement needs a category of geometric objects in which a six-functor formalism is itself an object and in which these words have a meaning; Gestalten are such a category. The work is Aoki's proof, which is not in the notes. A first step is in the notes: \[Spec ℤ\]<sub>SH</sub> is 2-affine, and its level-two category is generated by the affine spaces, from which an injection into the moduli of Ringgestalten follows.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “giving a precise sense in which the whole theory of motives comes from Ringgestalten.”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### Proper motives agree with compact supports
 
@@ -7493,6 +7897,24 @@ $$”
 **Sources:**
 
 - [Néron models of Jacobians over bases of arbitrary dimension](https://arxiv.org/abs/2103.06917v3)
+
+### Cartier duality for Gestalten is a perfect duality with no finiteness condition
+
+**Remember:** The dual is the maps into GL<sub>1</sub>, and GL<sub>1</sub> remembers invertible objects at every level.
+
+*Makes the theorem clean to state or prove.* MSC 14L15 (Group schemes), 14A30, 55P42. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Fix a Gestalt X. A spectrum object over X is a sequence M<sub>0</sub>, M<sub>1</sub>, … of commutative group objects in Gestalten over X with M<sub>n</sub> the loop object of M<sub>n+1</sub>. The spectrum object GL<sub>1</sub> sends a Gestalt Y to the invertible objects of each level of O(Y): invertible functions, line bundles, invertible sheaves of categories, and so on. The Cartier dual M\* of M is the internal object of maps from M to GL<sub>1</sub>.
+
+**Problem.** Let M be a spectrum object whose terms are all n-étale over X for some n. Then M\* exists and is again of this kind, and the map from M to the dual of M\* is an isomorphism (Scholze–Stefanich). The functor M ↦ M\* is an equivalence between the n-étale spectrum objects and the opposite of the n-proper ones. For example, over the Gestalt of D(𝕊), modules over the sphere spectrum, ℤ is Cartier dual to G<sub>m</sub>, the Gestalt of 𝕊\[t, t⁻¹\].
+
+**How the definition helps.** Classical Cartier duality needs finite flat group schemes, and Pontryagin duality needs locally compact groups (our own). Here the only condition is n-étale for some n. Two choices make this possible: spectrum objects in place of groups, so that the classifying objects of a group are included, and a target GL<sub>1</sub> that has a term at every categorical level. Given the equivalence, biduality takes three lines: maps from N to the double dual of M are pairings of N and M\* into GL<sub>1</sub>, which are maps from M\* to N\*, which are maps from N to M. The work is in the equivalence, which the notes prove in Lectures XI and XII. Its first step shows that the maps from an n-suave group G to the level-n part of GL<sub>1</sub> form the n-affine Gestalt of the homology of G at level n, made into an algebra by the group law.
+
+**Paper or page:** [P. Scholze, Geometry and Higher Category Theory (lecture notes, February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf). It says: “We note that this result imposes virtually no finiteness hypothesis on M!”
+
+**Sources:**
+
+- [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
 ### Right-invariant derivations are determined by their values at the identity
 

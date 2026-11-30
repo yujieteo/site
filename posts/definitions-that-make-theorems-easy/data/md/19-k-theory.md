@@ -1732,6 +1732,45 @@
 
 - [Ofer Gabber, K-theory of Henselian local rings and Henselian pairs (1992)](https://doi.org/10.1090/conm/126/00509)
 
+### K(1)-local K-theory of a ring does not change when p is inverted
+
+**Remember:** K(1)-local K-theory at p only sees the ring away from p.
+
+*Makes the theorem clean to state or prove.* MSC 19D50 (Computations of higher K-theory of rings), 19D55, 55P60. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** For a ring A, the perfect complexes whose cohomology is killed by a power of p form the kernel of Perf(A) → Perf(A\[1/p\]). Nonconnective K-theory is a localizing invariant: it turns such a kernel and quotient into a fiber sequence. So the K-theory of this kernel is the fiber of K(A) → K(A\[1/p\]).
+
+**Problem.** For every ring A, the map K(A) → K(A\[1/p\]) becomes an equivalence after K(1)-localization at p.
+
+**How the definition helps.** The localization sequence turns the theorem into a vanishing statement for one category, the complexes killed by a power of p. For A = ℤ, Quillen's dévissage identifies the K-theory of that category with K(𝔽ₚ), whose K(1)-localization is zero (our own illustration). For general A the vanishing is the theorem. Bhatt, Clausen and Mathew prove it with prismatic cohomology, and Land, Mathew, Meier and Tamme by homotopy theory. So K(1)-local K-theory cannot see the p-adic geometry of A, and Selmer K-theory adds TC to see it.
+
+**Paper or page:** [Remarks on K(1)-local K-theory](https://arxiv.org/abs/2001.11622). It says: “states that L<sub>K(1)</sub>K(R) is insensitive to inverting p on R”
+
+**Sources:**
+
+- [B. Bhatt, D. Clausen and A. Mathew, Remarks on K(1)-local K-theory, Selecta Mathematica 26 (2020), no. 3](https://doi.org/10.1007/s00029-020-00566-6)
+- [M. Land, A. Mathew, L. Meier and G. Tamme, Purity in chromatically localized algebraic K-theory, Journal of the American Mathematical Society (2024)](https://doi.org/10.1090/jams/1043)
+
+### Module structures over K(𝔽ₚ) make K(1)-local K-theory vanish in characteristic p
+
+**Remember:** A module over the zero ring is zero.
+
+*Makes the theorem clean to state or prove.* MSC 19D50 (Computations of higher K-theory of rings), 19D55, 55P60. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** K(1)-localization L<sub>K(1)</sub> at a prime p is L₁ followed by p-completion. Algebraic K-theory is multiplicative: for a commutative ring R and an R-linear stable ∞-category 𝒞, the spectrum K(𝒞) is a module over the ring spectrum K(R).
+
+**Problem.** For every 𝔽ₚ-linear stable ∞-category 𝒞, such as the perfect complexes over an 𝔽ₚ-algebra, L<sub>K(1)</sub>K(𝒞) = 0.
+
+**How the definition helps.** K(𝒞) is a module over K(𝔽ₚ), so its K(1)-localization is a module over L<sub>K(1)</sub>K(𝔽ₚ). If that ring is zero, then 1 = 0 acts on the module, and the module is zero (our own wording). So one computation for 𝔽ₚ covers every 𝔽ₚ-linear category. Quillen proved that K₀(𝔽ₚ) = ℤ and that the groups K<sub>n</sub>(𝔽ₚ) for n &gt; 0 are finite of order prime to p. So the p-completion of K(𝔽ₚ) is Hℤₚ, and L<sub>K(1)</sub>Hℤₚ = 0 because L₁Hℤₚ is rational. The work is Quillen's computation. So K(1)-local K-theory sees nothing in characteristic p, and Selmer K-theory uses TC there.
+
+**Paper or page:** [Remarks on K(1)-local K-theory](https://arxiv.org/abs/2001.11622). It says: “When A is simple p-torsion (i.e., an 𝔽ₚ-algebra), this follows from Quillen's calculation \[Qui72\] of the K-theory of finite fields, in particular that K(𝔽ₚ; ℤₚ) ≃ Hℤₚ.”
+
+**Sources:**
+
+- [B. Bhatt, D. Clausen and A. Mathew, Remarks on K(1)-local K-theory, Selecta Mathematica 26 (2020), no. 3](https://doi.org/10.1007/s00029-020-00566-6)
+- [D. Quillen, On the cohomology and K-theory of the general linear groups over a finite field, Annals of Mathematics 96 (1972) 552–586](https://doi.org/10.2307/1970825)
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+
 ### Reduction removes the constant defect
 
 **Remember:** Kill the constant \[x\] + \[1−x\], and complements become negatives.
@@ -1750,6 +1789,44 @@
 
 - [Andrei A. Suslin, K₃ of a field and the Bloch group (1990), §1](https://www.maths.dur.ac.uk/users/herbert.gangl/Suslin_K3_Bloch_group.pdf)
 - [Wenhuan Huang, A full-rank subgroup of Bloch Groups of CM Fields (2025), Lemma 1 and Theorem 2](https://arxiv.org/abs/2507.05792v2)
+
+### A multiplicative cyclotomic trace makes Selmer K-theory multiplicative
+
+**Remember:** A pullback of rings along ring maps is a ring.
+
+*Makes the theorem clean to state or prove.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 18M05, 55P43. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** A localizing invariant E is multiplicative if it has natural maps E(𝒞) ⊗ E(𝒟) → E(𝒞 ⊗ 𝒟) that are associative, commutative and unital up to coherent homotopy. Then E(R) is a commutative ring spectrum for each commutative ring R, and E(𝒞) is a module over it when 𝒞 is R-linear.
+
+**Problem.** Selmer K-theory is multiplicative. So K<sup>Sel</sup>(R) is a commutative ring spectrum for each commutative ring R, the map K(R) → K<sup>Sel</sup>(R) is a ring map, and a pairing of categories 𝒞 ⊗ 𝒟 → ℰ gives a pairing K<sup>Sel</sup>(𝒞) ⊗ K<sup>Sel</sup>(𝒟) → K<sup>Sel</sup>(ℰ).
+
+**How the definition helps.** Selmer K-theory is a pullback of multiplicative functors along multiplicative maps, so it inherits products, and a pullback of ring spectra along ring maps is a ring spectrum (our own). K-theory, TC and the cyclotomic trace are multiplicative by the work of Blumberg, Gepner and Tabuada. L₁ is tensoring with the ring spectrum L₁𝕊, so it keeps products. The work is the multiplicativity of the trace. The product makes the Artin map statable: Clausen pairs Selmer K-theory of the category lc<sub>𝒫</sub> of locally compact modules with Selmer K-homology, through K<sup>Sel</sup>(lc<sub>𝒫</sub>) ⊗ dK<sup>Sel</sup>(lc<sub>ℤ</sub>) → dK<sup>Sel</sup>(𝒫).
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “Since K-theory, TC-theory, and the trace map between them are multiplicative with respect to the tensor product in PerfCat<sub>ℤ</sub> (\[BGT2\]), the theory K<sup>Sel</sup> of the introduction is also multiplicative.”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+- [A. J. Blumberg, D. Gepner and G. Tabuada, Uniqueness of the multiplicative cyclotomic trace, Advances in Mathematics 260 (2014) 191–232](https://doi.org/10.1016/j.aim.2014.02.004)
+
+### Away from p Selmer K-homology is the K(1)-local dual, and at p it is the dual of TC
+
+**Remember:** One corner of the pushout wins on each side of p.
+
+*True by definition.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 19F05. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** The p-adic Selmer K-homology dK<sup>Sel</sup>(𝒞) is the homotopy pushout of d<sub>K(1)</sub>K(𝒞) ← d<sub>K(1)</sub>TC(𝒞) → d<sub>TC</sub> TC(𝒞), where d<sub>K(1)</sub> and d<sub>TC</sub> are duality functors. In a pushout of spectra, if both terms on one leg vanish, or if one leg is an equivalence, then the pushout is the remaining corner.
+
+**Problem.** If 𝒞 is linear over ℤ\[1/p\], then d<sub>K(1)</sub>K(𝒞) → dK<sup>Sel</sup>(𝒞) is an equivalence. If 𝒞 is linear over 𝔽ₚ, then d<sub>TC</sub> TC(𝒞) → dK<sup>Sel</sup>(𝒞) is an equivalence.
+
+**How the definition helps.** Both claims are read off the pushout square. If 𝒞 is linear over ℤ\[1/p\], then TC(𝒞) is a module over TC(ℤ\[1/p\]), whose p-completion is zero. Both dualizing objects are p-complete, so both duals of TC(𝒞) vanish (our own step). If 𝒞 is linear over 𝔽ₚ, the K(1)-localization of the fiber of K → TC is a module over L<sub>K(1)</sub>K(𝔽ₚ) = 0, so d<sub>K(1)</sub>TC(𝒞) → d<sub>K(1)</sub>K(𝒞) is an equivalence. The work is Quillen's computation of K(𝔽ₚ). For étale-sheafified K-theory, the same split into a part away from p and a part at p rests on the theorems of Thomason and of Geisser and Hesselholt (our own comparison, after Clausen's Remark 0.5). For a ring such as ℤ, all three corners contribute, as in the definition of a Selmer group.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “Both claims are immediate from the pushout square defining dK<sup>Sel</sup>.”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+- [D. Quillen, On the cohomology and K-theory of the general linear groups over a finite field, Annals of Mathematics 96 (1972) 552–586](https://doi.org/10.2307/1970825)
 
 ### Coinvariants restore ordinary pre-Bloch groups
 
@@ -1901,6 +1978,25 @@
 
 - [Thomas Nikolaus and Peter Scholze, On topological cyclic homology](https://people.mpim-bonn.mpg.de/scholze/CyclotomicSpectra.pdf)
 
+### Defined on categories, Selmer K-theory has localization sequences that sheafified K-theory lacks
+
+**Remember:** A quotient of categories gives a fiber sequence.
+
+*True by definition.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 18F25, 19E08. arXiv math.KT, math.CT. Level 4: research.
+
+**Definition.** A sequence 𝒜 → ℬ → 𝒞 of small stable ∞-categories is a Verdier sequence if 𝒜 is a full subcategory of ℬ and 𝒞 is the quotient ℬ/𝒜, up to direct summands. A localizing invariant is a functor to spectra that sends every Verdier sequence to a fiber sequence. Nonconnective algebraic K-theory and TC are localizing invariants.
+
+**Problem.** Selmer K-theory is a localizing invariant. For a commutative ring R and an element f, it gives a fiber sequence from K<sup>Sel</sup> of the perfect complexes over R that vanish over R\[1/f\], to K<sup>Sel</sup>(R), to K<sup>Sel</sup>(R\[1/f\]).
+
+**How the definition helps.** K and TC send Verdier sequences to fiber sequences. L₁ preserves fiber sequences, and a pullback of fiber sequences is a fiber sequence (our own). So Selmer K-theory inherits the property from K-theory and TC. Étale K-theory, the étale sheafification of K-theory, is defined only on schemes and their relatives, not on categories, so the statement has no meaning for it. Clausen and Mathew show that étale K-theory agrees with Selmer K-theory in degrees ≥ −1. So in those degrees étale K-theory is the homotopy of a localizing invariant.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “by definition only depends on the category of perfect complexes”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [A. J. Blumberg, D. Gepner and G. Tabuada, A universal characterization of higher algebraic K-theory, Geometry &amp; Topology 17 (2013) 733–838](https://doi.org/10.2140/gt.2013.17.733)
+
 ### Defining Hochschild homology by derived loops gives it a circle action
 
 **Remember:** Loops can be rotated, so functions on loops carry a circle action.
@@ -1938,6 +2034,45 @@
 
 - [Zhouhang Mao, Perfectoid rings as Thom spectra, arXiv:2003.08697 (2021)](https://arxiv.org/abs/2003.08697)
 - [Bhargav Bhatt, Matthew Morrow and Peter Scholze, Topological Hochschild homology and integral p-adic Hodge theory, Publ. Math. IHÉS 129 (2019)](https://doi.org/10.1007/s10240-019-00106-9)
+
+### For p-henselian rings, K(1)-local TC is K(1)-local K-theory of the ring with p inverted
+
+**Remember:** For p-henselian rings, the middle corner of Selmer K-theory is K(1)-local K-theory of the generic fiber.
+
+*Makes the theorem clean to state or prove.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 13J15, 14F30. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** A commutative ring R is henselian along p if p lies in every maximal ideal and every root modulo p of a monic polynomial over R, at which the derivative is a unit modulo p, lifts to a root in R. K(1)-localization L<sub>K(1)</sub> at p is localization at complex K-theory followed by p-completion.
+
+**Problem.** For every commutative ring R that is henselian along p, there is a natural equivalence L<sub>K(1)</sub>TC(R) ≃ L<sub>K(1)</sub>K(R\[1/p\]).
+
+**How the definition helps.** Two theorems meet in the spectrum L<sub>K(1)</sub>K(R). Clausen, Mathew and Morrow show that the fiber of the trace K → TC, taken modulo p, is the same for R and for R/p. For the 𝔽ₚ-algebra R/p both K and TC are modules over K(𝔽ₚ), so their K(1)-localizations vanish, and so L<sub>K(1)</sub>K(R) ≃ L<sub>K(1)</sub>TC(R). Purity gives L<sub>K(1)</sub>K(R) ≃ L<sub>K(1)</sub>K(R\[1/p\]) (our own summary). So for such R, the corner L₁TC of Selmer K-theory becomes, after p-completion, the K(1)-local K-theory of R\[1/p\]. The work is in the two theorems; the proof of purity uses prismatic cohomology.
+
+**Paper or page:** [Remarks on K(1)-local K-theory](https://arxiv.org/abs/2001.11622). It says: “Let R be any commutative ring which is henselian along (p). Then there is a natural equivalence L<sub>K(1)</sub>TC(R) ≃ L<sub>K(1)</sub>K(R\[1/p\]).”
+
+**Sources:**
+
+- [B. Bhatt, D. Clausen and A. Mathew, Remarks on K(1)-local K-theory, Selecta Mathematica 26 (2020), no. 3](https://doi.org/10.1007/s00029-020-00566-6)
+- [D. Clausen, A. Mathew and M. Morrow, K-theory and topological cyclic homology of henselian pairs, Journal of the American Mathematical Society 34 (2021) 411–473](https://doi.org/10.1090/jams/961)
+
+### For p-henselian rings, Selmer K-theory at p is topological cyclic homology
+
+**Remember:** Near p, only TC survives.
+
+*Makes the theorem clean to state or prove.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 13J15, 19D50. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** A commutative ring R is p-henselian if p lies in every maximal ideal and every simple root modulo p of a monic polynomial over R lifts to a root in R. Every p-adically complete ring is p-henselian. Selmer K-theory K<sup>Sel</sup> is the homotopy pullback of L₁K → L₁TC ← TC.
+
+**Problem.** For a p-henselian commutative ring R, the map K<sup>Sel</sup>(R) → TC(R) is an equivalence after p-completion.
+
+**How the definition helps.** In a pullback square, K<sup>Sel</sup> → TC is an equivalence as soon as the opposite side L₁K → L₁TC is one. After p-completion that side is L<sub>K(1)</sub>K(R) → L<sub>K(1)</sub>TC(R), where L<sub>K(1)</sub> is L₁ followed by p-completion (our own wording). Clausen, Mathew and Morrow prove that the fiber of K → TC modulo p is the same for R and for R/p. For R/p, both terms are modules over K(𝔽ₚ), and L<sub>K(1)</sub>K(𝔽ₚ) = 0 by Quillen's computation, so their K(1)-localizations vanish. The work is in those two theorems.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “It follows that in this case, we have that the top horizontal arrow in (14) is an equivalence”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [D. Clausen, A. Mathew and M. Morrow, K-theory and topological cyclic homology of henselian pairs, Journal of the American Mathematical Society 34 (2021) 411–473](https://doi.org/10.1090/jams/961)
+- [D. Quillen, On the cohomology and K-theory of the general linear groups over a finite field, Annals of Mathematics 96 (1972) 552–586](https://doi.org/10.2307/1970825)
 
 ### Groups need no logarithmic correction
 
@@ -1992,6 +2127,24 @@
 **Sources:**
 
 - [Federico Binda, Tommy Lundemo, Doosung Park and Paul Arne Østvær, Logarithmic Prismatic Cohomology via Logarithmic THH](https://arxiv.org/abs/2306.01368v2)
+
+### Localization at complex K-theory changes nothing rationally, so Selmer K-theory is K-theory rationally
+
+**Remember:** Rationally the pullback collapses back to K.
+
+*True by definition.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 55P60. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** The rationalization T<sub>ℚ</sub> of a spectrum T inverts every prime, so π<sub>n</sub>(T<sub>ℚ</sub>) = π<sub>n</sub>(T) ⊗ ℚ. Selmer K-theory K<sup>Sel</sup> is the homotopy pullback of L₁K → L₁TC ← TC, where L₁ is Bousfield localization at complex K-theory.
+
+**Problem.** For every small stable ∞-category 𝒞, the map K(𝒞) → K<sup>Sel</sup>(𝒞) is an equivalence after rationalization. So K<sub>n</sub>(𝒞) ⊗ ℚ ≅ π<sub>n</sub>(K<sup>Sel</sup>(𝒞)) ⊗ ℚ for every integer n.
+
+**How the definition helps.** Rationalization preserves homotopy pullbacks. For every spectrum T the map T<sub>ℚ</sub> → (L₁T)<sub>ℚ</sub> is an equivalence, because the fiber of T → L₁T has zero complex K-theory and hence zero rational homology. So the side TC<sub>ℚ</sub> → (L₁TC)<sub>ℚ</sub> of the rationalized square is an equivalence, and the opposite side K<sub>ℚ</sub> → (K<sup>Sel</sup>)<sub>ℚ</sub> is one too (our own steps). This depends on the choice of L₁: with K(1)-localization in its place, which kills all rational information, the pullback would not recover K rationally (our own remark). So K-theory and Selmer K-theory differ only in torsion information, which is seen after completion at a prime.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “the rationalization of K<sup>Sel</sup> is simply the rationalization of K”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
 
 ### Periodic cyclic homology ignores positive gradings, unlike cyclic homology
 
@@ -2138,6 +2291,62 @@
 
 - [Jens Hornbostel and Doosung Park, Real Topological Hochschild Homology of Perfectoid Rings, arXiv:2310.11183 (2025)](https://arxiv.org/abs/2310.11183)
 
+### Selmer K-homology is a pushout of duals, so it turns quotients of categories into fiber sequences
+
+**Remember:** Dualize each corner of the pullback and glue.
+
+*True by definition.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 19F05, 55M05. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** Fix a prime p. Clausen defines two duality functors on spectra, d<sub>K(1)</sub> for K(1)-local spectra and d<sub>TC</sub> for modules over TC(ℤ), both close to p-adic Anderson duality, and a natural map d<sub>K(1)</sub> → d<sub>TC</sub>. The Selmer K-homology dK<sup>Sel</sup>(𝒞) of a ℤ-linear stable ∞-category 𝒞 is the homotopy pushout of d<sub>K(1)</sub>K(𝒞) ← d<sub>K(1)</sub>TC(𝒞) → d<sub>TC</sub> TC(𝒞). It dualizes the pullback that defines Selmer K-theory.
+
+**Problem.** Selmer K-homology sends every Verdier sequence ℳ → 𝒩 → 𝒫 of ℤ-linear stable ∞-categories to a fiber sequence dK<sup>Sel</sup>(𝒫) → dK<sup>Sel</sup>(𝒩) → dK<sup>Sel</sup>(ℳ). So X ↦ dK<sup>Sel</sup>(X) is a cosheaf for the Nisnevich topology on quasi-compact quasi-separated schemes.
+
+**How the definition helps.** K and TC send Verdier sequences to fiber sequences. Each duality functor is a mapping spectrum, so it turns fiber sequences around, and a pushout of fiber sequences of spectra is a fiber sequence (our own). So the property holds by construction. The theory is meant to be dual to étale-sheafified K-theory, which is not defined for a general category and so has no such property. The work is the stronger statement that Selmer K-homology is a cosheaf for the étale topology.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “which satisfies localization, i.e. it sends fiber-cofiber sequences to fiber-cofiber sequences”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+
+### Selmer K-theory changes under a nilpotent ideal exactly as K-theory does
+
+**Remember:** The gap between K and Selmer K depends only on the trace fiber.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 19D50. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** Let F be the fiber of the cyclotomic trace K → TC. Selmer K-theory K<sup>Sel</sup> is the homotopy pullback of L₁K → L₁TC ← TC. So the fiber of K<sup>Sel</sup> → TC is L₁F, and the fiber of K → K<sup>Sel</sup> is the fiber of F → L₁F (our own deduction).
+
+**Problem.** Let A be a ring and I a nilpotent ideal. Then the square with corners K(A), K<sup>Sel</sup>(A), K(A/I) and K<sup>Sel</sup>(A/I) is a homotopy pullback. So the fibers of K(A) → K(A/I) and of K<sup>Sel</sup>(A) → K<sup>Sel</sup>(A/I) agree.
+
+**How the definition helps.** The definition makes the fiber of K → K<sup>Sel</sup> a functor of F alone. The theorem of Dundas, Goodwillie and McCarthy says that F(A) → F(A/I) is an equivalence. Then L₁F and the fiber of F → L₁F are unchanged too, and a square whose horizontal fibers agree is a pullback (our own steps). Clausen and Mathew use the same argument for a connective ring spectrum A and the ring π₀(A). The work is the theorem on F.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “Using the Dundas-Goodwillie-McCarthy theorem \[DGM13\] twice, we have a homotopy pullback square”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [B. I. Dundas, T. G. Goodwillie and R. McCarthy, The Local Structure of Algebraic K-Theory, Algebra and Applications 18, Springer (2013)](https://doi.org/10.1007/978-1-4471-4393-2)
+
+### Selmer K-theory commutes with filtered colimits of rings, because TC modulo p does
+
+**Remember:** A union of rings gives the colimit of their Selmer K-theories.
+
+*Makes the theorem clean to state or prove.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 19D50. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** A functor from rings to spectra commutes with filtered colimits if its value on a filtered colimit of rings, such as an increasing union, is the colimit of its values. Algebraic K-theory has this property. Topological cyclic homology is built with an inverse limit, and it does not.
+
+**Problem.** The functor R ↦ K<sup>Sel</sup>(R) commutes with filtered colimits of rings. So the stalk of Selmer K-theory at a geometric point is its value on the strictly henselian local ring there.
+
+**How the definition helps.** A map of spectra is an equivalence if it is one rationally and modulo every prime. Rationally, Selmer K-theory is K-theory. Modulo p it is the pullback of L₁K/p → L₁TC/p ← TC/p, and L₁ commutes with all colimits, so everything rests on TC/p (our own expansion of the quoted step). The work is the theorem of Clausen, Mathew and Morrow that TC modulo p commutes with filtered colimits. It is not formal, since limits and filtered colimits of spectra do not commute in general.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “we reduce to the claim that TC/p commutes with filtered colimits for any prime p”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [D. Clausen, A. Mathew and M. Morrow, K-theory and topological cyclic homology of henselian pairs, Journal of the American Mathematical Society 34 (2021) 411–473](https://doi.org/10.1090/jams/961)
+
 ### TC⁻ over 𝕊\[z\] gives Breuil–Kisin modules
 
 **Remember:** Frobenius pullback agrees with the module once E is inverted.
@@ -2281,6 +2490,25 @@
 **Sources:**
 
 - [Bjørn Dundas, Thomas Goodwillie and Randy McCarthy, The Local Structure of Algebraic K-Theory](https://doi.org/10.1007/978-1-4471-4393-2)
+
+### Where p is invertible, Selmer K-theory at p is K(1)-local K-theory
+
+**Remember:** No p in the ring, no TC at p.
+
+*True by definition.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 19F27, 55P60. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** Fix a prime p. The p-completion of a spectrum is the limit of its quotients modulo pⁿ. K(1)-localization L<sub>K(1)</sub> at p is L₁ followed by p-completion. Selmer K-theory K<sup>Sel</sup> is the homotopy pullback of L₁K → L₁TC ← TC.
+
+**Problem.** Let 𝒞 be a stable ∞-category on which p is invertible, such as the perfect complexes over a ring in which p is invertible. Then the p-completion of K<sup>Sel</sup>(𝒞) is L<sub>K(1)</sub>K(𝒞), Thomason's K(1)-local K-theory.
+
+**How the definition helps.** The definition is chosen so that, away from p, Selmer K-theory is the theory Thomason already studied. If p is invertible on 𝒞, then it is invertible on the topological Hochschild homology of 𝒞, and so on TC(𝒞). It is then invertible on L₁TC(𝒞) as well. A spectrum on which p is invertible has zero p-completion, so after p-completion only L₁K(𝒞) is left (our own steps after the first). This identification is formal. The deep input is Thomason's theorem that L<sub>K(1)</sub>K has étale descent and, for suitable schemes, is computed from étale cohomology.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “In this case, p is also invertible on THH(C) and hence on TC(C).”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [R. W. Thomason, Algebraic K-theory and étale cohomology, Annales scientifiques de l'École normale supérieure 18 (1985) 437–552](https://doi.org/10.24033/asens.1495)
 
 ### Scaling erases split square-zero ideals
 
@@ -2552,6 +2780,24 @@
 
 - [Robert Thomason, Algebraic K-theory and étale cohomology (1985)](https://doi.org/10.24033/asens.1495)
 
+### Defining the Artin map by pulling back one class makes it natural in the field
+
+**Remember:** Send a locally compact module to the pullback of the fundamental class.
+
+*True by definition.* MSC 19F05 (Generalized class field theory (K-theoretic aspects)), 11R37, 19D55. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** For a ℤ-linear stable ∞-category 𝒫, lc<sub>𝒫</sub> is the category of ℤ-linear functors from 𝒫 to lc<sub>ℤ</sub>, the derived category of locally compact abelian groups. The Artin map K(lc<sub>𝒫</sub>) → dK<sup>Sel</sup>(𝒫) sends the class of a functor M: 𝒫 → lc<sub>ℤ</sub> to the pullback of the fundamental class j ∈ dK<sup>Sel</sup>(lc<sub>ℤ</sub>) along M.
+
+**Problem.** The Artin maps form a natural transformation of functors of 𝒫. So they commute with the maps induced by extensions of fields and by completion at a place. For a finite, local or global field F, the map on π₁ gives the classical Artin map to G<sub>F</sub><sup>ab</sup>, after pro-p completion and up to a sign convention.
+
+**How the definition helps.** Pullback along a functor is natural by definition. So the compatibility of Artin maps with field extensions and completions, which the classical theory proves with norm and transfer computations, costs nothing here (our own comparison). Reciprocity also costs nothing, because principal ideles act trivially in the K-theory of locally compact modules. The work is in three places: the class j, the isomorphism of π₁dK<sup>Sel</sup>(F) with the abelianized Galois group, and one check for ℚₚ that the map is the classical one.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “We define a functorial “Artin map” attached to any small ℤ-linear stable ∞-category, which in the case of perfect complexes over a global field F recovers the usual Artin map from the idele class group of F to the abelianized absolute Galois group of F.”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+
 ### Dividing out divisible elements separates Kₙ
 
 **Remember:** Divisible elements are invisible to Galois groups, so divide them out first.
@@ -2625,6 +2871,62 @@
 
 - [Ivan Fesenko and Masato Kurihara (eds.), Invitation to Higher Local Fields, Geometry and Topology Monographs 3 (2000)](https://doi.org/10.2140/gtm.2000.3)
 - [Kazuya Kato, Existence theorem for higher local fields, in Invitation to Higher Local Fields (2000)](https://doi.org/10.2140/gtm.2000.3.165)
+
+### One class over ℤ, built from J-homomorphisms, determines every Artin map
+
+**Remember:** A real sphere and a p-adic sphere that agree over the integers.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 19F05 (Generalized class field theory (K-theoretic aspects)), 55Q50, 11R37. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** Let Pic be the spectrum of invertible modules over the p-complete sphere spectrum. The real J-homomorphism K(ℝ) → Pic sends a real vector space to the p-completed sphere that is its one-point compactification. The p-adic J-homomorphism K(ℤₚ) → Pic sends a finite free ℤₚ-module M to the invertible spectrum that controls duality for the classifying space of M.
+
+**Problem.** The two J-homomorphisms agree on K(ℤ). With the fiber sequence dK<sup>Sel</sup>(lc<sub>ℤ</sub>) → dK<sup>Sel</sup>(ℝ) → dK<sup>Sel</sup>(ℤ), this agreement gives a class j in π₀dK<sup>Sel</sup>(lc<sub>ℤ</sub>), and every Artin map is a pullback of j.
+
+**How the definition helps.** By the fiber sequence, a point of dK<sup>Sel</sup>(lc<sub>ℤ</sub>) is a point of dK<sup>Sel</sup>(ℝ) with a nullhomotopy of its image in dK<sup>Sel</sup>(ℤ). The real J-homomorphism gives the point. The p-adic J-homomorphism gives a point of the TC part of dK<sup>Sel</sup>(ℤ), and the agreement of the two over ℤ glues these into the nullhomotopy. For a lattice M in a real vector space V, both spectra describe duality on the torus V/M, which is why they agree (our own summary of a remark in the paper). The work is this product formula for J-homomorphisms, from an earlier paper of Clausen.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “Thus, to construct a point in dK<sup>Sel</sup>(lc<sub>ℤ</sub>), it is enough to construct a point in dK<sup>Sel</sup>(ℝ) and a nullhomotopy of the image of that point in dK<sup>Sel</sup>(ℤ).”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+- [D. Clausen, p-adic J-homomorphisms and a product formula, arXiv:1110.5851 (2011)](https://arxiv.org/abs/1110.5851)
+
+### The first Selmer K-homology group of a number field is its abelianized Galois group
+
+**Remember:** Degree 1 of the dual theory is the Galois group made abelian.
+
+*Makes the theorem clean to state or prove.* MSC 19F05 (Generalized class field theory (K-theoretic aspects)), 11R37, 11R34. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** For a scheme X, the group H₁(X<sub>ét</sub>; ℤₚ) is the Pontryagin dual of H¹(X<sub>ét</sub>; ℚₚ/ℤₚ). It is the largest abelian pro-p quotient of the étale fundamental group, and for a field F it is the pro-p completion of G<sub>F</sub><sup>ab</sup>, the abelianized absolute Galois group. Selmer K-homology has a spectral sequence that starts from étale homology, with an edge map e: H₁(X<sub>ét</sub>; ℤₚ) → π₁dK<sup>Sel</sup>(X).
+
+**Problem.** The edge map is an isomorphism for X = Spec F when F is a field of virtual mod p Galois cohomological dimension at most 2. So π₁dK<sup>Sel</sup>(F) is the pro-p completion of G<sub>F</sub><sup>ab</sup> when F is a finite field, a local field or a number field.
+
+**How the definition helps.** Dualizing turns the descent spectral sequence of Selmer K-theory, which starts from Galois cohomology, into one that starts from Galois homology, and H₁ sits on its edge (our own summary). Classes of higher cohomological degree could disturb the edge, and the bound 2 rules them out. So the target of the Artin map becomes a homotopy group of a functor of the category of F-vector spaces. The work is étale descent for the dual theory and the dimension bounds. For number fields these rest on the local-global principle for central simple algebras.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “coming from an etale descent spectral sequence and Galois cohomological dimension estimates on F (Theorem 2.15)”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+
+### Two Eilenberg swindles prove that principal ideles act trivially in locally compact K-theory
+
+**Remember:** F is discrete, the adeles modulo F are compact, so F<sup>×</sup> counts for nothing.
+
+*Makes the theorem clean to state or prove.* MSC 19F05 (Generalized class field theory (K-theoretic aspects)), 11R56, 22B05. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** For a global field F, lc<sub>F</sub> is the stable ∞-category of complexes of locally compact abelian groups with an action of F. The adele ring 𝔸<sub>F</sub> is an object of it. An idele a ∈ 𝔸<sub>F</sub><sup>×</sup> acts on this object by an automorphism, and an automorphism of an object has a class in π₁K(lc<sub>F</sub>).
+
+**Problem.** The map 𝔸<sub>F</sub><sup>×</sup> → π₁K(lc<sub>F</sub>) is trivial on F<sup>×</sup>. So it defines a homomorphism from the idele class group 𝔸<sub>F</sub><sup>×</sup>/F<sup>×</sup> to π₁K(lc<sub>F</sub>). Clausen states that this homomorphism is an isomorphism and leaves the proof out.
+
+**How the definition helps.** The sequence F → 𝔸<sub>F</sub> → 𝔸<sub>F</sub>/F is exact, and an element of F<sup>×</sup> acts on all three terms. By additivity, its class on 𝔸<sub>F</sub> is the sum of its classes on F and on 𝔸<sub>F</sub>/F (our own wording). F is discrete, so it has countable sums, and an Eilenberg swindle kills its class; 𝔸<sub>F</sub>/F is compact, and a swindle with countable products kills its class. So reciprocity, which here is the triviality on F<sup>×</sup>, needs no computation. For number fields, later work of Braunling, Henrard and van Roosmalen confirms that the idele class group is the first K-group of locally compact F-vector spaces. The work moved to the comparison of π₁ of Selmer K-homology with the Galois group.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “The first term is discrete and hence trivial in K-theory by an Eilenberg swindle with direct sums; the last term is compact and hence trivial in K-theory by an Eilenberg swindle with direct products.”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+- [O. Braunling, R. Henrard and A.-C. van Roosmalen, A non-commutative analogue of Clausen's view on the idèle class group, arXiv:2109.04331 (2021)](https://arxiv.org/abs/2109.04331)
 
 ### Milnor norms pass constant factors
 
@@ -2703,6 +3005,45 @@
 - [C. C. Moore, Group extensions of p-adic and adelic linear groups, Publications Mathématiques de l'IHÉS 35 (1968) 5–70](https://doi.org/10.1007/BF02698923)
 - [A. S. Merkurjev, On the torsion in K₂ of local fields, Annals of Mathematics 118 (1983) 375–381](https://doi.org/10.2307/2007033)
 - [O. Braunling, R. Henrard and A.-C. van Roosmalen, A non-commutative analogue of Clausen's view on the idèle class group, arXiv:2109.04331 (2021)](https://arxiv.org/abs/2109.04331)
+
+### A dualizing spectrum makes K(1)-local K-theory of ℚₚ its own dual
+
+**Remember:** Local duality is one equivalence of spectra, R ≃ dR.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 55M05, 11S25. arXiv math.KT, math.AT. Level 4: research.
+
+**Definition.** Let Pic be the spectrum of invertible modules over the p-complete sphere spectrum, and let ω be its K(1)-localization. The dual of a spectrum X is d(X) = map(X, ω), the spectrum of maps from X to ω. For odd p this is p-adic Anderson duality on K(1)-local spectra, so π₋ₙ d(M) is built from Hom(π<sub>n</sub> M, ℤₚ) and Ext(π<sub>n−1</sub> M, ℤₚ).
+
+**Problem.** Let R be the K(1)-localization of K(ℚₚ). The p-adic J-homomorphism gives a map j: R → ω, and the map R → d(R) that sends x to the map y ↦ j(xy) is an equivalence. For odd p it follows that π₋₁R ≅ Hom(π₁R, ℤₚ): the continuous characters G → ℤₚ of the Galois group of ℚₚ are the homomorphisms from the p-completion of ℚₚ<sup>×</sup> to ℤₚ (our own reading).
+
+**How the definition helps.** Duality is defined as a mapping spectrum, so a duality theorem is the statement that one map of spectra is an equivalence, and that can be checked on homotopy groups. Clausen checks it with a descent spectral sequence for d(R), where the product becomes the cup product in the Galois cohomology of ℚₚ, so the claim becomes local Tate duality (our own summary). For odd p, the exact sequence for n = 1 has the term Ext(π₀R, ℤₚ), which vanishes because π₀R ≅ ℤₚ ⊕ ℤₚ is free. Since j sends ε to 2\[S¹\], the resulting pairing is ±2 times the reciprocity pairing ϕ(x), and 2 is a unit for odd p (our own check). The work is that classical duality and the construction of j. For p = 2 the dual differs from Anderson duality by a twist.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “Thus on K(1)-local spectra d<sub>K(1)</sub> is a W-twist of p-adic Anderson duality”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+- [D. Clausen, p-adic J-homomorphisms and a product formula, arXiv:1110.5851 (2011)](https://arxiv.org/abs/1110.5851)
+
+### A fracture square at p shows why Selmer K-theory is named after Selmer groups
+
+**Remember:** Étale classes away from p, with an integrality condition at p.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 19D55, 11R34. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** A localizing invariant is a functor from small stable ∞-categories to spectra that sends each sequence 𝒜 → ℬ → ℬ/𝒜 to a fiber sequence. K-theory, TC and Selmer K-theory are localizing invariants. For a ring R, write R̂ for its p-adic completion.
+
+**Problem.** Let R be a commutative ring in which p is not a zero divisor, and let R̂ be its p-adic completion. Then K<sup>Sel</sup>(R) is the homotopy pullback of K<sup>Sel</sup>(R\[1/p\]) → K<sup>Sel</sup>(R̂\[1/p\]) ← K<sup>Sel</sup>(R̂). For R = ℤ the three corners are K<sup>Sel</sup> of ℤ\[1/p\], ℚₚ and ℤₚ.
+
+**How the definition helps.** A localizing invariant turns R → R\[1/p\] and R̂ → R̂\[1/p\] into fiber sequences. In both, the fiber is the invariant of the perfect complexes killed by a power of p. This category is the same for R and R̂, so the square is a pullback. After p-completion, K<sup>Sel</sup>(R\[1/p\]) is K(1)-local K-theory, which Thomason's theorem relates to étale cohomology. K<sup>Sel</sup>(R̂) is TC(R̂), because R̂ is p-henselian. So a class in K<sup>Sel</sup>(R) is roughly a class of étale type away from p that meets a condition at p. A Selmer group is defined in the same way: Galois cohomology classes with a local condition at each prime (our own comparison, after the quoted remark).
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “The theory L₁K plays the role of Galois cohomology, and gluing on TC plays the role of imposing integrality conditions over Spec(ℤₚ).”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [B. Bhatt, D. Clausen and A. Mathew, Remarks on K(1)-local K-theory, Selecta Mathematica 26 (2020), no. 3](https://doi.org/10.1007/s00029-020-00566-6)
 
 ### Absolute values forget unitary monodromy
 
@@ -2849,6 +3190,26 @@
 
 - [Armand Borel, Cohomologie de SLₙ et valeurs de fonctions zêta aux points entiers (1977)](https://www.numdam.org/item/ASNSP_1977_4_4_4_613_0/)
 
+### Defining Selmer K-theory as a pullback of three étale sheaves makes it an étale sheaf
+
+**Remember:** Glue étale K-theory away from p to TC at p.
+
+*Makes the theorem clean to state or prove.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 19D55, 14F20. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** For a scheme X, K(X) is the nonconnective algebraic K-theory spectrum of its perfect complexes, TC(X) is its topological cyclic homology, and the cyclotomic trace is a natural map K → TC. Let L₁ be Bousfield localization at complex K-theory: it keeps only what complex K-theory can detect. Selmer K-theory K<sup>Sel</sup>(X) is the homotopy pullback of L₁K(X) → L₁TC(X) ← TC(X).
+
+**Problem.** On quasi-compact quasi-separated schemes, Selmer K-theory is a sheaf for the étale topology. Algebraic K-theory itself is not.
+
+**How the definition helps.** A sheaf condition says that a map into a limit is an equivalence. Limits commute with pullbacks, so a pullback of sheaves is a sheaf (our own wording). The real work is in the three corners. L₁K and L₁TC are étale sheaves by a theorem of Clausen, Mathew, Naumann and Noel that extends work of Thomason. TC is an étale sheaf by a theorem of Geisser and Hesselholt. The other route to an étale sheaf is to sheafify K-theory, but the result no longer depends only on the category of perfect complexes.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “it follows now that the pullback K<sup>Sel</sup> is an étale sheaf”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+- [D. Clausen, A. Mathew, N. Naumann and J. Noel, Descent in algebraic K-theory and a conjecture of Ausoni–Rognes, Journal of the European Mathematical Society 22 (2020) 1149–1200](https://doi.org/10.4171/JEMS/942)
+
 ### Direct limits give function-field regulators
 
 **Remember:** Shrink to a common open subset to compare regulator classes.
@@ -2924,6 +3285,25 @@
 
 - [Ningchuan Zhang, Borel’s rank theorem for Artin L-functions](https://arxiv.org/abs/2209.10044v2)
 
+### K(1)-local K-theory of ℚₚ holds the units in degree 1 and the Galois characters in degree −1
+
+**Remember:** Odd homotopy groups are first Galois cohomology groups with Tate twists.
+
+*Makes the theorem clean to state or prove.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 11S25, 11S31. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** Let G be the absolute Galois group of ℚₚ, and let ℤₚ(j) be the j-th Tate twist: the group ℤₚ, on which G acts by the j-th power of its action on the p-power roots of unity. Let R be the K(1)-localization of K(ℚₚ). Thomason's descent spectral sequence starts from the groups H<sup>s</sup>(G; ℤₚ(j)) and converges to π<sub>2j−s</sub> R.
+
+**Problem.** For n = 2j − 1 odd, π<sub>n</sub> R = H¹(G; ℤₚ(j)). So π₁R = H¹(G; ℤₚ(1)), which Kummer theory identifies with the p-completion of ℚₚ<sup>×</sup>, and π₋₁R = H¹(G; ℤₚ) is the group of continuous homomorphisms G → ℤₚ.
+
+**How the definition helps.** The field ℚₚ has cohomological dimension 2, so only s = 0, 1, 2 occur and the spectral sequence has no differentials. Each odd degree then receives exactly one group. So the two sides of local class field theory, the units of the field and the characters of its Galois group, are homotopy groups of one spectrum, two degrees apart (our own reading). The work is Thomason's theorem that K(1)-local K-theory has étale descent.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “For n = 2j − 1 odd, there is a canonical identification πₙR = H¹(BG<sub>ℚₚ</sub>; ℤₚ(j)).”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+- [R. W. Thomason, Algebraic K-theory and étale cohomology, Annales scientifiques de l'École normale supérieure 18 (1985) 437–552](https://doi.org/10.24033/asens.1495)
+
 ### Monodromy gives tame reciprocity
 
 **Remember:** Transport around a loop in a flat bundle multiplies by a scalar.
@@ -2961,6 +3341,25 @@
 **Sources:**
 
 - [Vladimir Voevodsky, On motivic cohomology with ℤ/ℓ-coefficients (2011)](https://doi.org/10.4007/annals.2011.174.1.11)
+
+### On strictly henselian local rings, K-theory and Selmer K-theory agree from degree −1 up
+
+**Remember:** Locally in the étale topology, Selmer K-theory is K-theory.
+
+*Makes the theorem clean to state or prove.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 13J15, 19D50. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** A local ring A is strictly henselian if its residue field is separably closed and every simple root in the residue field of a monic polynomial over A lifts to a root in A. These rings are the stalks of the étale topology: the stalk of an étale sheaf at a geometric point is its value on such a ring, when the sheaf commutes with filtered colimits.
+
+**Problem.** Let A be a strictly henselian local ring with residue field k. Then K(A) → K<sup>Sel</sup>(A) is an isomorphism on homotopy groups in degrees ≥ −1. For a prime p, the p-completion of K<sup>Sel</sup>(A) is the p-completion of TC(A) if k has characteristic p, and is non-canonically equivalent to p-completed complex K-theory KU if not.
+
+**How the definition helps.** At residue characteristic p, A is p-henselian, so K<sup>Sel</sup>(A) is TC(A) after p-completion. Clausen, Mathew and Morrow identify this with p-completed connective K-theory. For other p, Gabber–Suslin rigidity moves the question to the complex numbers. There Suslin's theorem gives connective complex K-theory ku modulo p, and ku → KU is an isomorphism in degrees ≥ 0. Degree −1 needs two more facts: the map is a rational equivalence, and K<sub>−1</sub>(A) = 0 by a theorem of Drinfeld. The work is in the rigidity theorems.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “Then the map K(A) → K<sup>Sel</sup>(A) is an isomorphism on homotopy in degrees ≥ −1.”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [D. Clausen, A. Mathew and M. Morrow, K-theory and topological cyclic homology of henselian pairs, Journal of the American Mathematical Society 34 (2021) 411–473](https://doi.org/10.1090/jams/961)
 
 ### Picard–Fuchs operators remove period choices
 
@@ -3073,6 +3472,24 @@
 - [A shifted Mahler measure identity for Boyd's family, Lemma 2.1](https://arxiv.org/abs/2202.09974)
 - [Yang, Liu and Tang, A Mahler Measure Identity Involving a Genus 2 Family, Section 1](https://ccj.pku.edu.cn/Article/DownLoad?id=364490499&type=ArticleFile)
 
+### Tate twists name the homotopy sheaves that Selmer K-theory adds to TC
+
+**Remember:** In even degree 2q the extra sheaf is the q-th Tate twist, away from p.
+
+*Makes the theorem clean to state or prove.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 14F20, 19D55. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** On schemes where p is invertible, the Tate twist ℤ/pⁿ(q) is the étale sheaf μ<sup>⊗q</sup>, the q-th tensor power of the sheaf μ of pⁿ-th roots of unity, with the dual sheaf used for q &lt; 0. For an étale sheaf of spectra F, the homotopy sheaf π<sub>d</sub><sup>ét</sup> F is the sheafification of U ↦ π<sub>d</sub> F(U).
+
+**Problem.** On every quasi-compact quasi-separated scheme X, the map π<sub>d</sub><sup>ét</sup>(K<sup>Sel</sup>/pⁿ) → π<sub>d</sub><sup>ét</sup>(TC/pⁿ) is surjective. Its kernel is zero for odd d. For d = 2q it is the sheaf ℤ/pⁿ(q) on the open set where p is invertible, extended by zero to X.
+
+**How the definition helps.** A bare group ℤ/pⁿ would lose the Galois action, and the twist records it, so one formula holds on every X. On a stalk of residue characteristic different from p, Selmer K-theory modulo pⁿ is complex K-theory modulo pⁿ, which repeats with period 2. Its group in degree 2 maps by the Bockstein isomorphism to the pⁿ-th roots of unity, because units of a local ring are its K₁. On a stalk of residue characteristic p, Selmer K-theory modulo pⁿ is TC modulo pⁿ, so the kernel is zero there. The work is the computation of the stalks.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “For d = 2q even, F<sub>d</sub> = j<sub>!</sub>ℤ/pⁿℤ(q) with j the open inclusion of the characteristic ≠ p locus of X into X.”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+
 ### Tate twists repeat K-group p-ranks
 
 **Remember:** A twist’s weight matters only modulo the order of the cyclotomic action.
@@ -3145,6 +3562,24 @@
 
 - [A. B. Goncharov and D. Rudenko, Motivic correlators, cluster varieties and Zagier’s conjecture on ζ of F at 4](https://annals.math.princeton.edu/articles/22927)
 
+### The local invariant of the Brauer group is a square-zero class in K(1)-local K-theory of ℚₚ
+
+**Remember:** Character times unit equals the invariant class ε, and ε² = 0.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 11S25, 11S31. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** Let G be the absolute Galois group of ℚₚ and R the K(1)-localization of K(ℚₚ). The group π₀R is an extension of H⁰(G; ℤₚ) = ℤₚ by H²(G; ℤₚ(1)). The invariant map of local class field theory identifies H²(G; ℤₚ(1)) with ℤₚ, and ε is the class that goes to 1.
+
+**Problem.** The ring π₀R is ℤₚ\[ε\]/ε². The class ε is the product f · \[p\], where f ∈ π₋₁R is the unramified character that sends Frobenius to 1, and \[p\] ∈ π₁R is the class of the unit p of ℚₚ.
+
+**How the definition helps.** Thomason's spectral sequence is multiplicative, so products in the homotopy of R are cup products in Galois cohomology. The class ε lies in filtration 2 of the spectral sequence, so ε² lies in filtration 4. That part is zero because G has cohomological dimension 2, so ε² = 0. The cup product of the unramified character with the Kummer class of p is the class with invariant 1; this is the standard computation of the invariant of a cyclic algebra (our own summary). More generally, Clausen finds \[x\] · \[ϕ\] = ϕ(x) ε for units x of ℤₚ and characters ϕ of ℤₚ<sup>×</sup>. So the reciprocity pairing of characters with units becomes multiplication in a ring spectrum. The work is local class field theory.
+
+**Paper or page:** [A K-theoretic approach to Artin maps](https://arxiv.org/abs/1703.07842). It says: “The ring π₀R is ℤₚ\[ε\]/ε².”
+
+**Sources:**
+
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+
 ### Three tame symbols prove the Steinberg relation
 
 **Remember:** Transport scalars around loops of a flat bundle form the regulator.
@@ -3200,6 +3635,44 @@
 
 - [Ningchuan Zhang, Borel's rank theorem for Artin L-functions](https://arxiv.org/abs/2209.10044)
 - [Armand Borel, Cohomologie de SLₙ et valeurs de fonctions zêta aux points entiers (1977)](https://www.numdam.org/item/ASNSP_1977_4_4_4_613_0/)
+
+### Virtual cohomological dimension bounds the degrees where K-theory differs from Selmer K-theory
+
+**Remember:** Above the Galois dimension, K-theory already has étale descent.
+
+*Makes the theorem clean to state or prove.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 12G10, 19D50. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** The mod p cohomological dimension of a field k is the largest n for which Hⁿ(G, M) ≠ 0 for some p-primary torsion module M of the absolute Galois group G. The virtual dimension vcdₚ(k) is the same number for k with a square root of −1 adjoined. It differs from the first only when p = 2 and k has an ordering, which gives G an element of order 2.
+
+**Problem.** Let k be a field, p a prime that is not the characteristic of k, and d = vcdₚ(k). Then the fiber of K(k) → K<sup>Sel</sup>(k), localized at p, has homotopy groups only in degrees ≤ d − 4. A number field F has d = 2 for every p, so K<sub>n</sub>(F) ≅ π<sub>n</sub> K<sup>Sel</sup>(F) for all n ≥ 0 (our own corollary).
+
+**How the definition helps.** The number d is the degree above which Galois cohomology vanishes, and above it the layers of K-theory modulo p become étale sheaves. The fiber of K → K<sup>Sel</sup> is torsion, because the map is a rational equivalence, so it is enough to bound it modulo p. Modulo p, K<sup>Sel</sup>(k) is K(1)-local K-theory. The norm residue theorem of Voevodsky and Rost identifies the layer of weight n of K-theory modulo p with étale cohomology cut off above degree n, and for n ≥ d nothing is cut off. For p = 2 and a field with an ordering, the proof also needs the nilpotence of the Hopf map. The result is essentially due to Rosenschon and Østvær, and the work is the norm residue theorem.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “The map K(k)<sub>(p)</sub> → K<sup>Sel</sup>(k)<sub>(p)</sub> induces an equivalence on (d − 2)-connective covers: more precisely, its homotopy fiber is concentrated in degrees ≤ d − 4.”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [A. Rosenschon and P. A. Østvær, The homotopy limit problem for two-primary algebraic K-theory, Topology 44 (2005) 1159–1179](https://doi.org/10.1016/j.top.2005.04.004)
+
+### Étale K-theory, the sheafification of K-theory, is Selmer K-theory in degrees ≥ −1
+
+**Remember:** Sheafify K-theory and you get, nearly, an explicit pullback.
+
+*Makes the theorem clean to state or prove.* MSC 19F27 (Étale cohomology, higher regulators, zeta and L-functions (K-theoretic aspects)), 19E08, 14F20. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** Étale K-theory K<sup>ét</sup> is the étale sheafification of the presheaf of spectra X ↦ K(X). It is the universal étale sheaf of spectra with a map from K. Sheafification of spectra has no simple formula: it is a transfinite iteration of Čech constructions.
+
+**Problem.** For every quasi-compact quasi-separated scheme X, the natural map K<sup>ét</sup>(X) → K<sup>Sel</sup>(X) is an isomorphism on homotopy groups in degrees ≥ −1.
+
+**How the definition helps.** Selmer K-theory is an étale sheaf with a map from K, so the universal property of sheafification gives the map K<sup>ét</sup> → K<sup>Sel</sup> at once (our own wording). The theorem then replaces an object with no formula by an explicit pullback that depends only on the category of perfect complexes. So, in degrees ≥ −1, étale K-theory regains what sheafification seemed to destroy, such as pushforwards along proper maps and a meaning for a general category. The work is the comparison on stalks, the control of hypercompleteness, and a reduction to schemes of finite type over ℤ.
+
+**Paper or page:** [Hyperdescent and étale K-theory](https://arxiv.org/abs/1905.06611). It says: “Our main results show that étale K-theory is very close to a noncommutative invariant called Selmer K-theory, which is defined at the level of categories.”
+
+**Sources:**
+
+- [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
+- [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
 
 ### Larger residue fields preserve Witt presentations
 
